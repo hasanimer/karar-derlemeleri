@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2022/1520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817743200)
+
 Davalı/davacı .... vekili 29.04.2021 tarihli karşı davaya cevap dilekçesinde özetle;karşı davanın arabuluculuğa başvurulması zorunlu olan davalardan olduğunu, arabuluculuğa başvurulmadığından dava şartının gerçekleşmediğini; karşı dava dilekçesinde bildirilen icra takiplerinin hissesini devreden .... aleyhine yapıldığını, devreden üyenin yaptığı itirazın iptali için devralana karşı dava açılamayacağını ve icra inkar tazminatı istenemeyeceğini; itirazın iptali davasının süresinde açılmadığını; davaya konu alacak miktarının hesabında 2011 yılı öncesi için iddia edilen borçların bulunup bulunmadığının belli olmadığını, bu döneme ilişkin davanın hâlâ İzmir 4.
 
 …
@@ -32,6 +34,8 @@ Davalı/davacı .... vekili 29.04.2021 tarihli karşı davaya cevap dilekçesind
 Dosya kapsamına, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davanın ticari dava olup dava tarihi itibariyle zorunlu arabuluculuğa tabi bulunmasına ve davacı kooperatif tarafından davadan önce arabuluculuğa başvurulmamış olmasına ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmamasına göre davacının aşağıdaki bentlerin kapsamı dışında kalan diğer istinaf itirazları yerinde görülmemiştir.
 
 ## Kayseri BAM 6. HD 2021/2273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713714600)
 
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE VERMİŞ OLDUĞU CEVAP DİLEKÇESİNDE ÖZETLE:
 Davacı tarafından dosyaya sunulan araduluculuk Tulanağında anlaşamama tutanağına konu edilen talebin ticari uyuşmazlık olarak belirtildiğini, bu sebeple de anlaşmama tutanağının dava şartını kapsayıp kapsamadığı konusunda belirsizlik bulunduğunu, müvekkilinin kooperatife olan borcunu ödediğini ve 2011 yılında kat mülkiyeti tapusunu aldığını, müvekkilini davalı kooperatifin üyesi olmadığını, zira 2011 yılında tapuyu aldıktan sonra kooperatif tarafından yapılan genel kurul toplantıları ve hazirun listesinde isminin bulunmadığını, genel kurula davet edilmediğini, davacının da müvekkilinin genel kurula davet etmeyerek müvekkilinin kooperatiften çıktığını ve ilişiğinin kesildiğini onayladığını,müvekkilinin yeniden üye olmak gibi bir talebinin ve başvurusunun bulunmadığını, genel kurul tutanakları ve hazirun cetvellerinin resmi belge olduğunu, yıllarca hazirun listesinde yer almayan kooperatiften çıkan ve tekrar üye olma talebi de bulunmayan müvekkilinin davacı tarafından kendiliğinden hazirun listesine eklenerek genel kurulda borç çıkartılmasının hukuka aykırı olduğunu, davacı tarafından kesin maliyetler tespit edilerek ve belirlenen kesin maliyet bedellerinin müvekkili tarafından

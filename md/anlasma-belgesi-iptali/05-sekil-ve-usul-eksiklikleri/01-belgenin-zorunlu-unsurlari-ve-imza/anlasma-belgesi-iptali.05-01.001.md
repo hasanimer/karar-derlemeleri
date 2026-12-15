@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163306600)
+
 Davacı vekili; müvekkilinin alt işveren davalı ... Yemek ve San. Tic.
 
 …
@@ -55,6 +57,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 9. HD 2025/10402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207340700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, davalı işverenlere ait işyerinde 23.10.2017-05.07.2021 tarihleri arasında saç ekim hemşiresi olarak kesintisiz çalıştığını, davalı ... Sağlık Tes. ve İşl. San. ve Tic.
 
 …
@@ -71,6 +75,8 @@ Estetik Şirketine devredildiğinin kabul edilmesi gerekir.
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/7562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204081000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıların Ukrayna'daki işyerinde 15.05.2020-15.12.20 20... .03.2021-10.12.2021 tarihleri arasında topograf olarak çalıştığını, iş sözleşmesi sonlandırılırken baskı altında toplu olarak evrak imzalatıldığını, inceleme imkânı tanınmadığını, evrakları imzalamadan pasaport ve diğer belgelerin verilmeyeceğinin belirtildiğini, davacının arabuluculuk belgesi imzaladığından dahi haberdar olmadığını ve anlaşma belgesinde hiçbir bedel olmadığını, müvekkilinin hiçbir suretle fizikî olarak arabuluculuk toplantısına katılmadığını, arabulucu ile görüşmediği ve arabulucu tarafından telefon vasıtasıyla aranmadığını, müvekkilinin hiçbir alacak almayarak anlaşmasının olağan olmadığını, işverence arabuluculuk tutanağının ibra vasfına sokulmaya çalışıldığını, tüm bu nedenlerle arabuluculuk anlaşma belgesinin geçersiz olduğunu, iş sözleşmesinin işveren tarafından ihbarsız ve tazminatsız olarak haksız feshedildiğini, işçilik alacaklarının ödenmediğini ileri sürerek ihtiyari arabuluculuk son tutanağının (anlaşma belgesinin) iptali ile kıdem tazminatı, ihbar tazminatı, ücret, yıllık ücretli izin, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil
 ücreti alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
@@ -93,6 +99,8 @@ Dairemize intikal eden dosyalardan, taraflar arasında henüz bir uyuşmazlık b
 
 ## Yargıtay 9. HD 2024/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000233000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı işveren bünyesinde 04.03.2020-24.....2022 tarihleri arasında aralıksız çalıştığını, müvekkilinin iradesi fesada uğratılarak ve üzerinde baskı kurularak davalı işveren tarafından ihtiyari arabuluculuk tutanaklarının imzalatıldığını, arabuluculuk işlemlerinin usulüne uygun olarak yapılmadığını, davalı işveren tarafından hazırlanan ihtiyari arabuluculuk tutanaklarının zorla imzalatıldığını, bunun en büyük ispatının ihtiyari arabuluculuk tutanaklarındaki imza eksikliği olduğunu, davalı işverenin amacının müvekkilinin hak etmiş olduğu işçilik alacaklarını ödememek olduğunu ileri sürerek ihtiyari arabuluculuk tutanaklarının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -113,6 +121,8 @@ nedeniyle kapatılmasının talep edildiğinin görüldüğü, 6325 ... Hukuk Uy
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2021/4007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653136400)
 
 Davacı vekili, müvekkilinin, davalıya ait işyerinde yürürlükte bulunan toplu iş sözleşmelerinden doğan ücret ve ücret farkı, ikramiye, sosyal yardım alacağı, 6772 sayılı Kanun'dan kaynaklanan ilave tediye alacağı ile fazla çalışma, hafta tatili, genel tatil ve izin ücretlerinin toplu iş sözleşmelerine uygun şekilde hesaplanmadığını ve ödenmediğini ileri sürerek, öncelikle toplu iş sözleşmeleri uyarınca ödenmesi gerekli yevmiyelerinin belirlenmesini, dava konusu alacaklardan varsa yapılan ödemelerin mahsup edilmesini ve bakiye miktarların belirlenerek işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
 
@@ -136,6 +146,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 15. HD 2016/2440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226246400)
+
 Davalı yüklenici cevabında, davacı idarece kesin hesabın sözleşme eki Yapım İşleri Genel Şartnamesi (YİGŞ) hükümlerine aykırı olarak çıkarıldığını, anılan şartnamenin 41. maddesi hükmüne aykırı olarak kesin metraj ve hesapların hazırlanmasına davet edilmediği gibi 60 günlük inceleme süresi de tanınmadığını, muhtelif tarihli dilekçelerle fazla imalâtların kesin hesaba dahil edilmesini ve ödenmesini talep etmelerine rağmen dahil edilmediğini, bu konudaki itirazlarının da haksız şekilde reddedildiğini savunarak davanın reddini istemiştir.
 
 Mahkemece birinci bilirkişi kurulundan 01.08.2012 tarihli asıl, 31.12.2014 tarihli ek, ikinci bilirkişi kurulundan da 13.05.2013 tarihli asıl, 21.07.2014 tarihli ek raporlar aldırılmış, 21.07.2014 tarihli ek rapordaki değerlendirme ve hesapların usule yasaya ve Yargıtay'ın kararlılık kazanmış içtihatlarına uygun olduğu kabul edilerek davanın kabulüne, 1.145.395,53 TL alacağın 11.08.2011 temerrüt tarihinden itibaren ticari reeskont faiziyle birlikte davalıdan tahsiline karar verilmiş, karar, davalı vekili tarafından temyiz edilmiştir.
@@ -150,6 +162,8 @@ Taraflar arasında iş artışına ilişkin anlaşma tutanağı imzalanmaması y
 SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalı yararına BOZULMASINA …
 
 ## Ankara BAM 27. HD 2026/365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204350100)
 
 Taraflar arasında iş artışına ilişkin anlaşma tutanağı imzalanmaması ya da idarenin yazılı talebinin bulunmaması fazla imalât bedelinin ödenmesine engel teşkil etmez. Hakedişlere itiraz edilmemesi de, hakedişe girmeyen fazla imalât bedeline ilişkin talep hakkını ortadan kaldırmaz..." Yargıtay 15.Hukuk Dairesi 2015/6182 E. 2016/2440 K. "...Yanlar arasındaki sözleşme birim fiyat esasıyla imzalanmış olup, sözleşmenin 28. maddesinde öngörülmeyen durumlar nedeniyle iş artışının zorunlu olması halinde Yapım İşleri Genel Şartnamesi’nin hükümlerinin uygulanacağı belirtilmiş olup hesaplamaların buna göre yapılması gerektiği halde bilirkişi raporlarında hesaplamanın bu düzenlemelere uygun yapılmadığı esasen, hesaplamanın neye göre yapıldığı husus da açıklanmış değildir.
 Ayrıca, bedeli ödendiği iddia edilen projenin getirtilip incelenerek, sözleşme dışı yapılan işler için gerekli olup olmadığı, gerekli ise yukarıda açıklanan Yapım İşleri Genel Şartnamesi maddesi uyarınca bedelinin hesaplanarak sonucuna göre karar verilmesi yerine proje bedelinin yüklenici tarafından ödendiğine dair dosyada herhangi bir bilgi olmadığı gerekçesi ile bu konuda inceleme yapmayan bilirkişi raporunun hükme esas alınması da hatalıdır. Bu hali ile hesaplamanın nasıl yapıldığı belirlenemeyen ve proje konusunda eksik bir başka deyişle denetime elverişli olmayan bilirkişi raporuna dayanılarak hüküm kurulması doğru olmamıştır. Sözleşme eki olan ve sözleşme tarihinde yürürlükte bulunan Yapım İşleri Genel Şartnamesi’nin 22. maddesinde birim fiyat ile ihale edilen yapım işlerinde sözleşme bedelinin %20'sine kadar olan işlerin süre hariç sözleşme ve ihale dokumanındaki hükümler çerçevesinde aynı yükleniciye yaptırılabileceği öngörülmüştür.

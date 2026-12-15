@@ -73,6 +73,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile Mahkemenin 18.10.2023 tarihli
 
 ## Yargıtay HGK 2025/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174666100)
+
 Davalı ...
 
 …
@@ -84,6 +86,8 @@ Bir yerin imar ve ihya ile kazanılabilmesi için öncelikle taşınmazın orman
 Asıl ve birleşen davanın davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2024/81 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012669700)
 
 Davacı vekili dava dilekçesinde; dava konusu taşınmazların 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazların Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun tespiti ile bu hususun tapu kaydına şerh verilmesini talep etmiştir.
 
@@ -105,6 +109,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2022/1889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870371800)
+
 Davacı ... vekili ... Asliye Hukuk Mahkemesine sunduğu 25.07.2003 havale tarihli dava dilekçesinde; ... ilçesi ... köyü ... mevkiinde bulunan ve doğusu:..., batısı:yol, güneyi:...... kuzeyi:yol ile çevrili dava konusu yaklaşık 600 m2 yüzölçümündeki taşınmazı uzun bir zamandan beri atalarından tevarüsen (miras kalma) malik sıfatıyla aralıksız ve çekişmesiz şekilde zilyedinde bulunduran .........’dan 06.11.1996 tarihinde müvekkilinin satın aldığını, taşınmazın müvekkili adına tesciline hukukî ve fiili bir engelin bulunmadığını ileri sürerek taşınmazın müvekkili adına tesciline karar verilmesini istemiştir.
 
 …
@@ -124,6 +130,8 @@ Birleştirilen davada davacılar ... ve arkadaşları vekili ile davalı ... İd
 
 ## Yargıtay HGK 2022/1888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870282400)
+
 Davalı ... vekili 31.03.1978 tarihli cevap dilekçesinde; dava konusu taşınmaz ile davacıların hukukî ve fiili hiçbir ilgilerinin bulunmadığını, dayanılan tapu kayıtlarının çekişmeli taşınmazı kapsamadığını, müvekkilinin ... köyünün kurulduğu yüzyıllardan beri taşınmaz üzerinde halefiyet yoluyla ve malik sıfatıyla nizasız fasılasız zilyetliğini devam ettirdiğini, öte yandan dayanılan tapu kayıtlarının hukukî kıymetini yitirdiğini, tapu intikallerinin usulsüz olduğunu belirterek davanın reddini savunmuş, yargılamanın devamı sırasında ...’in ölümü üzerine tüm mirasçıları davaya dahil edilmiştir.
 
 …
@@ -136,6 +144,8 @@ Bozma kararından sonra mahkemece 15.06.2016 tarihli celsede; "Yargıtay 20. Huk
 
 ## Yargıtay HGK 2022/1636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858597500)
+
 7\. ...
 Kadastro Mahkemesinin 08.10.2015 tarihli ve 2013/684 E., 2015/299 K. sayılı kararı ile; bir yerin imar-ihya ile kazanılabilmesi için öncelikle taşınmazın orman sayılmayan ve kamu hizmetine tahsis edilmeyen devletin hüküm ve tasarrufu altında bulunan taşlık, orman sayılmayan çalılık, makilik, fundalık, nehir ve çay gibi akarsuların eski (terk edilmiş, metruk) yatakları gibi arazilerden olması ve emek ve para sarfedilerek tarım arazisi hâline getirilmesinin gerektiği, ekime, dikime ve ürün yetiştirmeye müsait olmayan yerlerin ihya edilecek taşınmazlar olduğu, emek ve masraf gerektirmeyen, zilyetliğin sürdürülmesi seviyesindeki taşınmazın daha verimli hâle getirilmesi gibi çalışmaların imar ve ihya sayılmayacağı, bu tür yerlerin imar-ihyaya gerek olmaksızın TMK’nın 713/1 ve Kadastro Kanunu’nun 14. maddeleri gereğince kazanılmalarının mümkün olduğu, somut olayda 02.09.2014, 20.10.2014 ve 12.06.2015 tarihlerinde icra edilen keşifler esnasında dinlenen mahalli bilirkişi ve tanık beyanları, 30.09.2014, 30.10.2014 ve 29.06.2015 havale tarihli teknik bilirkişi raporları ile toplanan diğer delillerden; orman sayılmayan ve kamu hizmetine tahsis edilmeyen devletin hüküm ve tasarrufu altında
 bulunan yerlerden olan dava konusu taşınmazla ilgili davacılar ve birleşen davada dahili davalıların ortak miras bırakanı tarafından 1973 yılında zemini temizlemek, deliceleri aşılamak ve ıslah etmek, yeni zeytin fidanı dikmek suretiyle başlatılan imar ve ihyanın yaklaşık beş yıl sürdükten sonra 1978 yılında tamamlandığı ve bu tarihten sonra davacılar ve birleşen davada dahili davalılar tarafından eklemeli olarak otuz yılı aşkın süre ile nizasız ve fasılasız olarak zilyetliğin sürdürüldüğü, dolayısıyla taşınmazla ilgili olarak davacılar ve birleşen davada dahili davalılar yararına 3402 sayılı Kanun’un 14 ve 17. maddeleri uyarınca mülk edinme koşullarının gerçekleşmiş olduğu, hâl böyle olunca başkaca araştırma yapılmaksızın davacı ve birleşen dahili davalı tarafın sabit olan davasının kabulü, davalı ve birleşen davacı tarafın sübut bulmayan davasının ise reddinin gerektiği gerekçesiyle davasının kabulü ile; davaya konu ... ili, ... ilçesi, ... mevkii, 1177 ada, 261 parsel sayılı taşınmazın davalı Maliye Hazinesi adına olan tespitinin iptali ile tespitteki niteliği ile tamamı 24 pay kabul edilerek, 6 payının davacılardan ..., 3 payının ..., 3 payının ..., 3 payının ..., 3 payının
@@ -147,10 +157,14 @@ Davalı-birleşen davada davacı Hazine vekilinin temyiz itirazlarının kabulü
 
 ## Yargıtay HGK 2015/2729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329906100)
+
 Yukarıda belirtilen kanunların getirdiği bu yeni düzenlemeler ışığında somut olaya bakıldığında; dava konusu taşınmazların bulunduğu yerde 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi uyarınca orman kadastro çalışmalarının yapıldığı, kadastro ekiplerince dava konusu taşınmazların orman niteliğiyle Hazine adına tesbit ve tescil edildiği ve kamu malı niteliğini kazandığı, 3402 sayılı Kanunun 16/D maddesinde "Devletin hüküm ve tasarrufu altında bulunan ormanlar, bu kanunda hüküm bulunmayan hallerde, özel kanunları hükümlerine tâbi olduğu"nun belirtildiği, bu nedenle ormanlar hakkında özel kanun olan 6831 sayılı Kanun hükümlerinin uygulanması gerektiği ve 6831 sayılı Kanunun 11/1. maddesinde de "orman kadastrosunun kesinleşmesinden sonra tapulu taşınmazlarda tapu sahiplerinin 10 yıllık hak düşürücü süre içinde dava açabilecekleri" hükmünün bulunduğu, bu ilkelerin H.G.K.'nun 08.06.2005 gün ve 2005/20 - 327 E.- 377 K. sayılı ve 28.06.2006 günlü 2006/20 - 467 E. - 494 K. sayılı kararlarında da aynen benimsendiği anlaşılmakla, davacının zilyetliğe dayanarak açtığı davanın açıklanan nedenlerle reddine karar verilmesi gerekirken, davanın kabulüne karar verilmesi usûl ve
 kanuna aykırıdır...)
 
 ## Yargıtay HGK 2015/2536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329279000)
 
 Mahkemece, taşınmaz içerisinde orman ürünü veren ağaç ve ağaççıkların bulunduğu, öncesinin resmi belgelerde orman olduğu gerekçesiyle davanın reddine karar verilmiş; davacıların temyizi üzerine Özel Dairece yukarıda başlık bölümünde yer alan nedenlerle hüküm bozulmuş; mahkemece, önceki kararın gerekçeleri genişletilmek suretiyle direnilmiştir.
 
@@ -164,9 +178,13 @@ SONUÇ : Davacıların temyiz itirazlarının kabulü ile, direnme kararının y
 
 ## Yargıtay HGK 2015/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115814900)
+
 Yukarıda belirtilen yasaların getirdiği bu yeni düzenlemeler ışığında somut olaya bakıldığında; dava konusu taşınmazın bulunduğu yerde 3402 sayılı Yasanın 4. maddesi uyarınca orman kadastro çalışmalarının yapıldığı, kadastro ekiplerince dava konusu taşınmazın orman niteliğiyle Hazine adına tesbit ve tescil edildiği ve kamu malı niteliğini kazandığı, 3402 sayılı Yasanın 16/D maddesi hükmünde "Devletin hüküm ve tasarrufu altında bulunan ormanlar, bu yasada hüküm bulunmayan hallerde, özel yasaları hükümlerine tabi olduğu"nun belirtildiği, bu nedenle ormanlar hakkında özel yasa olan 6831 sayılı Yasa hükümlerinin uygulanması gerektiği ve 6831 sayılı Yasanın 11/1. maddesinde de orman kadastrosunun kesinleşmesinden sonra tapulu taşınmazlarda tapu sahiplerinin 10 yıllık hak düşürücü süre içinde dava açabilecekleri hükmünün bulunduğu, bu ilkelerin H.G.K.'nun 08.06.2005 gün 2005/20, 327, 377 sayılı ve 28.06.2006 gün 2006/20, 467, 494 sayılı kararlarında da aynen benimsendiği anlaşılmakla davacının zilyetliğe dayanarak açtığı davanın açıklanan nedenle reddine karar verilmesi gerekirken, davanın kısmen kabulüne karar verilmesi usul ve yasaya aykırıdır....)
 
 ## Yargıtay HGK 2013/1611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77621400)
 
 (...Hükmüne uyulan Yargıtay 20.Hukuk Dairesi’nin 04/02/2010 gün ve 2009/18739-2010/1167 E.-K. numaralı bozma ilamında özetle: “Mahkemece çekişmeli taşınmazın kazandırıcı zamanaşımı zilyetliği yoluyla edinilecek yerlerden olduğu, davalı yararına kazandırıcı zamanaşımı zilyetliği yoluyla edinme koşullarının oluştuğunun belirlendiği gerekçesiyle davanın kabulüne karar verilmişse de Hazine tarafından taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddia edildiği ve çekişmeli parsel devlet ormanına sınır olduğu halde, taşınmazın orman sayılan yerlerden olup olmadığı yöntemince araştırılmamıştır.
 
@@ -175,6 +193,8 @@ Yukarıda belirtilen yasaların getirdiği bu yeni düzenlemeler ışığında s
 haritasında, ..ada ..nolu parselin tamamının açık renkli orman sayılmayan alanlar içinde kaldığı, parselin iki tarafında bulunan ziraat parsellerinin devamı olduğu ve orman sayılmayan yerlerden olduğu, eski tapu kaydının bulunmaması, geldisinin orman toprağı olmaması nedenlerinden dolayı, 6831 sayılı Orman Yasasının 1.maddesine göre, itiraza konu alanın orman sayılmayan yerlerden olduğu” kanaatine varılmış, mahkemece; dava konusu taşınmazın 1958 tarihli memleket haritasında orman sayılmayan açık alanlarda kaldığı, zirai bilirkişi raporuna göre tarım arazisi mahiyetinde bulunduğu ve orman niteliği arzetmediği, zilyetlikle kazanılacak yerlerden olduğu, yine parselin güneyinde dere ve derenin ötesinde bulunan . ada . nolu parselin tutanağının kesinleştiği, yine parselin kuzeyinde bulunan ..ada..nolu parselin tutanağının kesinleşerek tapuya tescil edilmiş olduğu, buna göre parselin orman içi açıklık mahiyetinde olmadığı, kadastro tutanağı kesinleşen parsellerle bir bütün olarak orman bütünlüğünü bozucu mahiyette bulunmadığı ve davalı lehine kazandırıcı zamanaşımına ilişkin koşulların oluştuğu kanaati ile davanın reddine ve tespit gibi davalı adına tespit ve tesciline karar verilmiş …
 
 ## Yargıtay HGK 2012/826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77448500)
 
 Mahkemece, taşınmazların orman sayılmayan yerlerden ve davalı kişi yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gerekçesiyle 155 ada 33, 34 ve 39 parseller yönünden davacı Hazinenin davasının tamamen reddine, 155 ada 31 parsel yönünden ise kısmen kabul ve kısmen reddine karar verilmiş ise de, mahkemece, delillerin takdirinde hataya düşülmüştür. Şöyle ki; çekişmeli taşınmazların bulunduğu yörede orman kadastrosu 1966 yılında seri usulüne göre, her hangi bir köy ya da belde sınırı esas alınmadan ve isimleri belirlenen orman bazında yapılıp kesinleşmiştir.
 
@@ -192,6 +212,8 @@ SONUÇ: Davacı Hazine vekilinin temyiz itirazlarının kabulü ile, direnme kar
 
 ## Yargıtay HGK 2012/78 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62883900)
+
 Mahkemece davacı yararına kazandırıcı zamanaşımı zilyetliği şartlarının gerçekleştiği kabul edilerek davanın kabulüne karar verilmiş ise de yapılan inceleme ve araştırma hüküm kurmaya yeterli değildir. Çekişmeli taşınmazların bulunduğu yörede orman kadastrosu yapılıp yapılmadığı araştırılmadığı gibi taşınmazların orman sayılan yerlerden olup olmadığı da araştırılmamıştır.
 
 …
@@ -208,6 +230,8 @@ S O N U Ç : Davalı Hazine ve A. Belediye Başkanlığının temyiz itirazları
 
 ## Yargıtay HGK 2010/527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76977800)
+
 Mahkemece yapılan keşif ve alınan raporlara göre, sabit görülmeyen davanın reddine karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
 
 …
@@ -220,6 +244,8 @@ Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulunun 07.01.1948 gün ve 1
 S O N U Ç: Davacı Hazine vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda açıklanan ve Özel Daire bozma kararında yer alan nedenlerden dolayı HUMK.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76956100)
 
 Davacı D.. B.., dava konusu 271 parsel sayılı taşınmazın önce babasına ait olduğunu, onun ölümünden sonra kardeşleriyle aralarında yaptıkları rızai taksim sonucu kendisine kaldığını, yaklaşık olarak 4500 m2 miktarındaki taşınmazın tarım ve kültür arazisi olup orman idaresi ve Maliye ile ilgisi bulunmadığını ileri sürerek orman vasfı ile Hazine adına kayıtlı olan 271 parsel sayılı taşınmazın tapusunun iptali ile adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -234,6 +260,8 @@ SONUÇ:Davalı Hazine vekili ve Orman idaresi vekilinin temyiz itirazlarının k
 
 ## Yargıtay HGK 2006/284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16049700)
+
 Yörede 17.09.1951 tarihinde başlanıp üç gün sonra 20.09.1951 tarihlerinde tamamlandığı bildirilen Komisyon Başkanı Lütfü ve üye Cahit'ten oluşan iki kişilik komisyonca Makilik Sahalar Sınırlama Tutanağı başlığıyla XVIII numaralı maki poligonu tutanağının düzenlendiği ve tutanakta herhangi bir ölçü ve açı değeri gösterilmeden Gebze İlçesinin birçok köyünün yerleşim yerini, bu köylerin tarım arazilerini, mer'alarını Devletin hüküm ve tasarrufu altında bulunan dereleri, dağları, tepeleri, kayalıkları, tahdidi yapılmış ve yapılmamış ormanları bu poligon içinde gösterir şekilde sınırları 1/25000 ölçekli memleket haritası üzerinde kabataslak çizilerek gösterildiği, aynı komisyon tarafından 15.02.1952 tarihinde bir tutanak daha düzenlenerek İzmit İli Merkez, Gebze, Karamürsel ve Kandıra İlçelerinde 23, Tuzla-Mollafeneri Bucağında 1 adet ki, toplam 24 adet poligon içinde binlerce hektar arazi hakkında düzenlenen sınırlama tutanağında, her poligonun yüzölçümü ile niteliğinin gösterildiği, dava ve temyize konu araziyi ilgilendiren ve birçok köyün yerleşim yerini ve arazilerini içine alan XVIII numaralı poligonun 22.262 Hektar yüzölçümünde olduğu belirtildikten sonra sonuçta "... bu XVIII
 sayılı poligon sahası içinde köylülere ait tapulu ve tapusuz ziraat arazisi bulunmakla beraber makilik ile örtülü sahalar üzerinde tarla açma mümkündür." şeklinde belirtme yapıldığı, aynı belirtmenin diğer poligonlar yönünden de tekrarlandığı, 22.03.1996 gün ve 1993/5-1 sayılı Y.İ.B.B.G.K. kararında "3116 sayılı Yasa'nın 5653 sayılı Yasa ile değiştirilen 1. maddesinin (e) fıkrası uyarınca çıkartılan makiliklerle orman sınırlarının birleştiği yerlerde Orman Sınırlarının Tespitine Ait Yönetmelik ile bu yönetmelik uyarınca kurulan maki komisyonları yasal olup, yaptıkları işlemlerin de geçerli olduğu, orman sınırlaması kapsamında iken sözü edilen komisyonlar tarafından makilik alan olarak belirlenen taşınmazlar hakkında özel yasalar gereğince oluşturulan tapulara değer verilmesi gerektiği" kabul edilmişse de yasa (3116 sayılı Yasa'nın 5653 sayılı Yasa ile değişik 5. maddesi) ve yönetmelik hükümlerine göre kurulmayan, yasa ve bu yönetmelikte (o tarihte yürürlükte olan Orman Tahdit Yönetmeliği ile 17.08.1950 tarihli Makilik ve Orman Sahalarının Birleştiği Yerlerde Orman Sınırlarının Tespitine Ait Yönetmelik) belirtilen usul ve esaslara uygun olarak makiye ayırma çalışması yapmadığından
 (Yönetmeliğin 1. maddesinde açıkça yazılı olduğu gibi Makilik ve Orman Sahalarının birleştiği hatlar üzerindeki ormanlar ile makilik sahaların sınırları tespit edilmediğinden) komisyonların işlemlerine değer verilemeyeceği, bir an için makiye ayırma işleminin geçerliliği kabul edilse bile, sözü edilen İçtihadı Birleştirme Kararında açıkça "orman sınırlandırma kapsamında iken komisyonlar tarafından makilik alan olarak belirlenen taşınmazlar hakkında özel yasalar gereğince oluşturulan tapulara değer verilmesi gerektiği" Y.İ.B. Kararının konusu olduğundan ve somut olayda maki çalışmasının yapıldığı 1951 tarihinde çekişmeli taşınmazın, orman sınırlama kapsamında bulunmaması ve dayanılan tapu kaydı özel yasalar gereğince oluşturulmaması nedeniyle YKD'nin Ekim 2002 sayısında yayınlanan HGK'nın 27.02.2002 gün ve 2002/1-19-97 sayılı kararında kabul edildiği gibi, makiye ayırma işleminin davacı yararına bir hak doğurmayacağı, 02.09.1986 tarihli Resmi Gazete'de yayımlanan ve orman kadastrosunun yapıldığı 1994 yılında yürürlükte olan Orman Kadastro Yönetmeliği'nin 28. maddesindeki;
@@ -243,6 +271,8 @@ sayılı poligon sahası içinde köylülere ait tapulu ve tapusuz ziraat arazis
 Sonuç: Davalılar Orman Genel Müdürlüğü, Çevre ve Orman Bakanlığı ve Maliye Hazinesi vekillerinin temyiz itirazlarının kabulüyle direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK'nın 429. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay HGK 2005/536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76919800)
 
 Dava konusu taşınmazın Devletin hüküm ve tasarrufu altında olan yerlerden olduğu, bir kamu hizmetine tahsis edilmediği, imar planı kapsamında bulunmadığı belirgin olup, tespit edilmesi gereken husus, buranın orman sayılan yerlerden olup olmadığı hususudur.
 

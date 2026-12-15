@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2011/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77275900)
+
 Davalı vekili, dava konusu taşınmazın tapu kaydından da anlaşıldığı üzere taşınmazın vekil edenine ait olduğunu, kooperatif üyeliğinden kaynaklanan tüm yükümlülüklerin vekil edeni tarafından yerine getirildiğini, muvazaa iddiasının yazılı delille kanıtlanması gerektiğini, tanık dinletilmesine de olur vermediklerini belirterek davanın reddine karar verilmesini savunmuştur.
 
 …
@@ -43,6 +45,8 @@ Dairemizin kararlılık kazanmış içtihatlarına göre; bir eş, evlilik mües
 
 ## Yargıtay HGK 2009/615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77115200)
+
 Davalı vekili, kooperatif amacının henüz gerçekleşmediğini, konut yapılamayan 54 ortağın bulunduğunu, alınan kararın Yasa ve anasözleşmeye uygun olduğunu savunarak davanın reddini istemiştir.
 
 Mahkemece, toplanan kanıtlar ve bilirkişi raporuna göre, daha önceki genel kurulda alınan tasfiye kararından dönülmesi yönündeki dava konusu genel kurul kararının toplantı ve karar nisabı yönünden Yasa’ya aykırı olmadığı, dava konusu edilen genel kooperatifin henüz ana sözleşmesinde yazılı iş ve işlemleri tamamlayamadığı, tüm ortaklar açısından ferdileşme işlemlerinin ikmal edilmediği fiilen eksik bırakılmış bir kısım inşaatların henüz teslim edilmediğinden önceki tasfiye kararından dönülmesinde Yasa ve anasözleşmeye aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -62,6 +66,8 @@ Kooperatifin önceki genel kurul kararlarına rağmen, sonradan aksi yönde kara
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK.un 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2008/714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16751500)
 
 Mahkemece daha önce 1990/37 Esas, 1997/13 Karar sayılı 21.05.1997 günlü kararla davacı hazinenin 155 parsel sayılı taşınmaza yönelik olarak açtığı davanın reddine, taşınmazın tespitteki hisseleri oranında davalı ... ve arkadaşları adına tesciline, 145 parsel sayılı taşınmaza yönelik davanın ise kısmen kabulü ile, 25.04.1997 günlü fen bilirkişi rapor ve krokisinde A ve B harfleri ile işaretli toplam 302,75 M2 taşınmaz bölümünün tescil harici bırakılmasına, geri kalan bölümün tespit gibi davalı ... ve arkadaşları adına tesciline karar verilmiş, hüküm davacı hazine ve müdahil kooperatif tarafından temyiz edilmiş, Yargıtay 17.
 
@@ -114,6 +120,8 @@ Davalı kooperatifin faaliyetini sonlandırıp tasfiye halinde olduğunun anlaş
 
 ## Yargıtay 2. HD 2025/12020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189903900)
+
 Diğer yandan, kadının, adına kayıtlı kooperatif hissesinin satışından elde edilen paranın tasfiye konusu taşınmaz için harcadığını iddia ettiği; ancak kooperatif hissesinin satışından elde edilen paranın sadece işbu taşınmaz yönünden yapılan hesaplamada dikkate alınması gerekirken, hükme esas alınan bilirkişi raporunda tasfiye konusu tüm malların toplam edinilmiş mal değerine oranı üzerinden değer artış payı alacağının hesaplandığı anlaşılmaktadır. O halde, Mahkemece, kadın adına kayıtlı kooperatif hissesinin satışından elde edilen paranın öncelikle, işbu taşınmazın edilmesine mi iyileştirilmesine mi kullanıldığı belirlendikten sonra kooperatif hissesinin satışından elde edilen para ile yapılan katkı karşılığında değer artış payı alacağının belirlenmesi gerekirken yazılı şekilde karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
 
 Son olarak, işbu taşınmaz için 01.01.2002 tarihinden sonra kooperatife yapılan ödemeler yönünden artık değere katılma alacağı hesaplanırken taşınmazın tasfiyede esas alınacak değeri, yasal düzenlemeler ve Dairemizin ilkelerine aykırı şekilde, taşınmazın karar tarihinden (03.05.2024) yaklaşık bir buçuk yıl önceki (Kasım/2022) belirlenen güncel değerlerine göre artık değere katılma alacağının hesaplanması doğru olmamıştır. O halde, Mahkemece, tasfiye konusu taşınmazın tasfiye (önceki karar bozulmakla değer güncelliğini yitirdiğinden bozma sonrası yeni karar tarihine en yakın tarihteki) tarihi itibariyle sürüm (rayiç) değerleri belirlendikten sonra, belirlenecek değere göre hesaplanacak artık değere katılma alacağının kabulüne karar verilmesi gerekirken, yazılı şekilde karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
@@ -123,6 +131,8 @@ Son olarak, işbu taşınmaz için 01.01.2002 tarihinden sonra kooperatife yapı
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının birleşen dava yönünden 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154476200)
 
 Davacılar vekili; müvekkilleri ve davalının yapı kooperatifi kurmak amacıyla haricen anlaştıklarını, davalının kendisine arsayı temin etmesini söylemesi üzerine Sahilkent 300 parsel nolu taşınmaz içerisinde bulunan arsayı müvekkilleri adına vekaleten satın alarak inşaata başladığını, arsa üzerine iki adet betonarme binanın zemin+4+çatı olmak üzere başlanıldığını ve inşaatın tamamlanma aşamasına geldiğini, davalının şu anda her iki binanın inşaatının da kendisi tarafından yapılmış gibi tavır ve tutum içerisine girdiğini, müvekkillerinin inşaattan paylarına düşen daire ve dükkanları teslim etmeye yanaşmadığını, inşaatın bitirilmesi için gerekli tüm masrafların müvekkilleri tarafından davalıya ödendiğini, yapılan ödemelerin arsa bedeli ve inşaatın tamamlanmasına yetecek miktarda olmasına rağmen davalının ilave ücret istemesi üzerine taraflar arasında uyuşmazlıklar meydana geldiğini, arsa üzerine yapılan inşaatlar yönünden taraflar arasında adi ortaklık ilişkisi bulunduğunu ileri sürerek; taraflar arasındaki adi ortaklığın fesih ve tasfiyesine karar verilmesini talep etmiştir.
 
@@ -138,6 +148,8 @@ süresi içinde davalı vekili karar düzeltme isteminde bulunmuştur.
 
 ## Yargıtay 6. HD 2024/5021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116929200)
+
 Mahkemece bozmaya uyularak yapılan yargılama sonucunda, asıl davada davanın kısmen kabulüne, birleşen 2004/97 Esas sayılı davada davanın kabulüne, birleşen 2004/506 Esas sayılı davada, dava konusuz kaldığından karar verilmesine yer olmadığına, birleşen 2004/1024 Esas sayılı davada, davacı tarafından talep edilen 10.000,00 TL alacak kaleminden 2.492,41 TL'lik kısıma denk gelecek bağımsız bölümler asıl davada arsa sahipleri uhdesinde bırakılarak karar verildiğinden 2.492,41 TL'lik kısım yönünden dava konusuz kaldığından karar verilmesine yer olmadığına, bakiye 7.507,59 TL'lik kısım yönünden davanın kabulüne dair verilen karar, asıl davada davacı ve birleşen davalarda davalı olan kooperatif vekili tarafından yasal süresinde temyiz edilmiştir.
 
 …
@@ -152,6 +164,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacı ve birleşen dava
 
 ## Yargıtay 6. HD 2024/4650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112808300)
+
 Mahkemece; kooperatif ortaklığına dayalı tapu iptali ve tescil mümkün olmaz ise tazminat istemli asıl ve birleşen davalarda, davacının kooperatif ortaklığının kanıtlanamadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -161,6 +175,8 @@ Ayrıca asıl dava tasfiye halindeki kooperatif aleyhine ikame edildiğinden ve 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle asıl davada davalı tasfiye memurları ... ve ... mirasçısı ... vekillerinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, yerel mahkeme kararının HUMK'un 438/son maddesi uyarınca gerekçesi değiştirilerek ve hüküm fıkrasının "asıl dava bakımından" yargılama giderlerini düzenleyen 1,2,3 ve 4 numaralı bentlerindeki "davalılardan" ibareleri hükümden çıkarılıp yerlerine "asıl davada davalı kooperatiften" ibarelerinin yazılmasına ve kararın bu hali ile HUMK'un 438/7 maddesi uyarınca DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112601800)
 
 Davalı kooperatif tasfiye memuru ... cevap dilekçesinde özetle; dava açılmasına kendisinin sebebiyet vermediğini, kooperatifin yedek üyesi olduğunu, asıl üyelerin toplantılara katıldığını, kendisinin bir oy hakkı olduğunu belirterek, davanın reddini istemiştir.
 
@@ -177,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesi kararı ile bu kar
 
 ## Yargıtay 6. HD 2024/4026 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112023800)
+
 İlk Derece Mahkemesince; kooperatif genel kurul kararının iptali davasında, 04.11.2021 tarihli genel kurulda davalı kooperatife ait taşınmazların ortaklara konut yapılması şartı ile devredildiği, alınan kararın kooperatifin amacına uygun olduğu, kooperatif ortağı olan davacının genel kurula kendisinin katılmadığı, yerine temsilen başkasının katıldığı, alınan karara muhalefet şerhi koyulmadığı, ayrıca genel kurulun yok sayılmasını gerektirecek şekil ve usul eksikliğinin bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -186,6 +204,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Samsun Bölge Adliye Mahkemesi 3. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109154400)
 
 Davacılar vekili, davacıların davalı kooperatifin üyelerini olduğunu, 19.06.2016 tarihli genel kurulun Kooperatifler Kanunu'nun emredici hükümlerine aykırı olduğunu, toplantı ve karar nisabının sağlanmadığını, ayrıca toplantıya çağrı usulünün ve toplantı gündeminin de yasal şartları taşımadığını ileri sürerek, kooperatifin 19.06.2016 tarihli genel kurul kararlarının mutlak butlanla sakat olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -204,6 +224,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda(1) no.lu bentte açıklanan nedenlerle davalı vekilinin tüm, davacılar vekilinin diğer temyiz itirazlarının reddine ( 2) no.lu bentte açıklanan nedenlerle ilk derece mahkemesi kararı ile bu karara karşı yapılan istinaf başvurusunun esastan reddine ilişkin kararın usul ve yasaya aykırı olması nedeniyle HMK'nın 373/1. maddesi gereğince İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi kararı KALDIRILARAK; ilk derece mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 2. HD 2024/2773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061618000)
 
 Davalı vekili cevap, ikinci cevap dilekçelerinde özetle; dava dilekçesinde dayanılan vakıaların gerçeği yansıtmadığını, davalı erkeğin evlilik tarihinden önce kooperatife üye olduğunu, borçlarının evlilik birliği içerisinde anne ve babasının yardımı ve çekilen kredi ile ödendiğini, borcun halen ödenmeye devam ettiğini, taşınmazın 48.500,00 TL'si için kredi çekildiğini, kalan 37.000,00 ve 15.000,00 TL'sinin ise iki taksit halinde kooperatife banka kanalıyla havale edildiğini, kredi ödemelerine davalı erkeğin anne ve babası tarafından maddî olarak yardım edildiği, dava konusu taşınmazın borçlarını ödeyebilmek amacıyla satıldığını, ziynet eşyaları yönünden ise miktarları ve harcanma sebepleri ile ilgili olarak hatalı bilgi verildiğini, davacı kadına 4 adet bilezik takıldığını, 1 tanesinin davacının babası tarafından borç alındığını, tarafların düğününde 32 adet çeyrek altın, 4 adet bilezik takıldığını, ortak çocuğun doğumunda ise 3 adet çeyrek altın getirildiğini, ziynetlerin bir kısmının evlilik birliği içerisinde ortak çocukların ihtiyaçları için bozdurulduğunu, bir kısmının davacı kadının ortak konuttan ayrılırken yanında götürüldüğünü, kalan kısmının ise ortak konuta 2014 yılında
 giren hırsız tarafından alındığını, çeyiz senedinde belirtilen eşyaların çeyiz olarak verilmediğini, tarafların davalı erkeğin anne ve babası ile birlikte yaşadığını, kurulu düzenin bulunduğunu ve çeyiz senedinde geçen eşyaların alınmadığını iddia ederek davanın reddine karar verilmesini talep etmiştir.

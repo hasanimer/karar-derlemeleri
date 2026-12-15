@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/3177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109237200)
+
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili talebiyle başlatılan icra takibine itirazın iptâli, takibin devamı ve icra inkar tazminatının tahsili istemine ilişkindir.
 
 …
@@ -40,6 +42,8 @@ ayrıca daha önceden yapılan imalâtlar da dikkate alınarak davalı tarafınd
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/7555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003482100)
 
 Davacı vekili dava dilekçesinde; müvekkillerinin müşterek çocuklarının 01.07.2011 tarihinde down sendromlu olarak dünyaya geldiğini, hamilelik süresince müvekkili ...'nin gebelik takibinin Dr. Zekai ... Kadın Hastalıkları Hastanesi tarafından yapıldığını, gebeliğin 16 ncı haftasında sigortalı Dr. ... tarafından muayene edildiğini, down sendromunun tespiti bakımdan önemli olan bu ayda müşterek çocuğun down sendromlu olup olmadığının tespit edilmesi ve tespiti halinde istenmeyen gebeliği sonaldırabilmek mümkünken bu imkandan davalının sigortalı doktorun tıbbi ... eksikliği nedeniyle yararlanamadığını, belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik ... ... için 10.000,00 TL iş göremezlik tazminatı ve 50.000,00 TL manevi tazminat, anne ... için 50.000,00 TL manevi, ... ... için 50.000,00 TL manevi tazminatın verilmesini talep etmiştir.
 
@@ -64,6 +68,8 @@ Yeniden usulüne uygun kesin mehil verilerek sonucuna göre karar verilmesi gere
 
 ## Yargıtay 11. HD 2023/4596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954500900)
+
 Davacı dava dilekçesinde;
 2014 yılı Eylül ayında davalı bankada yatırım hesabı açtırmak için sözleşme imzaladığını, 12.09.2014 tarihinden itibaren de mail adresine Bizim Menkul Değerler A.Ş (BMD)’den hisse bilgileri gelmeye başladığını, 24.11.2014'de Trabzonspor hisse senedi almak istediğinde internet ekranına “yatırım hesabının bulunmadığı” bilgisi düştüğünü, müşteri temsilcisini aradığını, ancak banka şubesine yönlendirildiğini, BMD’yi aradığında 12.09.2014 tarihinde yatırım hesabının açılmış olduğunun söylendiğini, 25.11.2014’de tekrar sonuç alamadığını ve şubeden yeniden müracaatta bulunması gerektiği söylendiğinden 26.11.2014 tarihinde davalı banka ile ikinci bir sözleşme imzaladığını, davalı banka çalışanlarının ihmali davranışları nedeniyle 4 gün gecikme ile hisse senedi alabildiğini, Trabzonspor hisse senetlerini 4,19 TL'den alacağı yerde zaman kaybı ile 5,92 TL'ye yükseldiğini ve 43.237,00 TL zarara uğratıldığını, Türkiye Finans Genel Müdürlüğü ile Türkiye Katılım Bankaları Birliği Müşteri Şikayetleri Hakem Heyeti'ne başvurduğunu ancak bir sonuç alamadığını ileri sürerek şimdilik 10.000,00 TL alacağın yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle
 talebini 39.705,44 TL’ye yükseltmiştir.
@@ -86,6 +92,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/3538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946757700)
+
 Davacı vekili dava dilekçesinde; davacı ile davalı arasında ticari ilişki bulunduğunu, davacı tarafından cari hesap ilişkisinde davalıya emaneten her biri 55.000,00 TL bedelli olan 4 adet çek verildiğini, davalının teslim ettiği mal ve hizmet olmamasına rağmen çekleri iade etmediğini, vadesi geldiğinde ibraz edilip, arkaları yazdırılarak iki ayrı icra dosyasından takibe konulduğunu, takiplerin haksız ve kötüniyetle yapıldığını ileri sürerek davacının söz konusu takiplere konu çekler nedeniyle davalıya borçlu olmadığının tespitine, takiplerin iptaline, çeklerin iadesine ve davalı aleyhine %20 oranında kötüniyet tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -101,6 +109,8 @@ Davacı dava dilekçesinin deliller kısmında davalının ticari defterlerine d
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 1. HD 2023/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892209900)
 
 Davacı dava dilekçesinde, Şanlıurfa ili, Birecik ilçesi, Dışlık Mahallesi çalışma alanında bulunan güneyi maliki olduğu 13 parsel sayılı taşınmaz, batısı tapulama harici taşınmaz ve 13 parsel sayılı taşınmaz, doğusu ise kendisine ait 14 parsel sayılı taşınmaz olan 99.951,69 m2 yüz ölçümlü tescil harici bırakılan alanın 30 yılı aşkın süredir nizasız ve fasılasız kendisi tarafından maliki olduğu taşınmazlarla birlikte kullanıldığını ileri sürerek dava konusu alanın adına tesciline karar verilmesini istemiştir.
 
@@ -122,6 +132,8 @@ Davalı Hazine vekilinin değinilen yön itibariyle yerinde görülen temyiz iti
 
 ## Yargıtay 11. HD 2022/8381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860371100)
+
 Bölge adliye mahkemesince, dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, başvuru konusu markanın kapsamından çıkarılan mallar ile kısmi redde mesnet marka kapsamındaki mallarının aynı/aynı tür olduğu, davaya konu markalar arasında 6769 sayılı SMK'nın 5/1-ç maddesi anlamında ayırt edilemeyecek derecede benzerlik bulunduğu, davacının 2002/07911 sayılı "Wind" ibareli markasının, kapsamında; dava konusu 3. sınıfta yer alan "Deri, vinil, metal ve ahşap için patlatma ve bakım ürünleri: cilalar, bakım kremleri, cilalama amaçlı vakslar" emtiası bulunmadığından müktesep hak teşkil etmeyeceği,davacı markasının tanınmış olmasının da başvurunun tesciline imkan vermeyeceği, İlk Derece Mahkemesi'nce alınan bilirkişi raporunun denetime açık ve hüküm kurmaya elverişli bulunduğu, mahkemece ek rapor ya da yeni bir bilirkişi raporu alınmamasında bir isabetsizlik olmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine karar verilmiştir.
 
 …
@@ -132,6 +144,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 
 ## Yargıtay 6. HD 2022/4065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806944500)
+
 Bu durumda mahkemece yapılacak iş; 6100 sayılı HMK’nın 281/3. maddesi hükmünce gerçeğin ortaya çıkması için davalı-karşı davacı defterine kayıtlı olmayan makbuzların ve bu makbuzların bilgilerinin liste haline belirlenmesi ile dosya kapsamında bulunan 31.03.2007 tarihli Yönetim Kurulu 2006 Yılı Faaliyet Raporu ve 08.04.2007 tarihli Genel Kurul Toplantı Tutanağı içeri de değerlendirilerek ödemeler konusunda mali müşavir bilirkişiden ek rapor alınması, rapor sunulduğunda isticvaba konu vakıaları açıkça gösterecek şekilde makbuzların listesi ile birlikte makbuz örnerkleri de eklenerek iflas idaresine HMK’nın 171/2. maddesi gereğince sonuçlarını hatırlatır isticvap davatiyesi gönderilmesi ve sonucuna göre hüküm kurulmasından ibarettir.
 
 …
@@ -139,6 +153,8 @@ Bu durumda mahkemece yapılacak iş; 6100 sayılı HMK’nın 281/3. maddesi hü
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı-karşı davacının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davalı-karşı davacı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2022/3235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791936400)
 
 Davacı, davalıya ait Akçaabat ilçesi Yenimahalle'de bulunan 1 ada 2 parsel sayılı taşınmazın idarece belirlenen kıyı kenar çizgisi içinde kaldığını ileri sürerek, taşınmazın kıyıda kalan kısmının tapusunun iptaline karar verilmesini istemiştir.
 
@@ -155,6 +171,8 @@ Davalı, davanın reddini savunmuştur.
 Açıklanan nedenlerle; davacı vekilinin yerinde görülen temyiz itirazlarının kabulü ile tavzihe ilişkin ek kararın (6100 sayılı Yasa'nın geçici 3. maddesi yollaması ile) 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 7. HD 2022/1767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744183300)
 
 Davacı vekili, dava konusu ... parselde (bölgede ikinci defa yapılan imar uygulaması ile güncel hali 25165 ada 7 parsel) kayıtlı taşınmazın 500 m²'lik kısmının 1990 yılında davacı tarafından ...'den satın alındığını açıklayarak, dava konusu taşınmazın 500 m2’lik ev ve bahçesinin davacıya ait olduğunun tespiti ile tapu kaydının iptali ve davacı adına tesciline, mümkün olmadığı takdirde davacı tarafından ödenen bedelin ve taşınmaz üzerine yapılan masrafların davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -174,6 +192,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalı ... vekilinin
 
 ## Yargıtay 5. HD 2021/12633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705406900)
+
 Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... İli, ... İlçesi, ... Köyü 164 ada 19 parsel sayılı taşınmazın zemininin 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesine, üzerinde bulunan yapılara ise aynı Kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesine ve tespit edilen bedelin bloke ettirilerek davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun davacı idare yönünden esastan reddine, davalı yönünden kabulü ile değerlendirme tarihine ait resmi veriler doğrultusunda hesaplama yapan bilirkişi ek raporu esas alınmak suretiyle kamulaştırma bedeli yönünden hükmün düzeltilerek 6100 sayılı HMK'nın 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir.
 
 …
@@ -181,6 +201,8 @@ Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; a
 Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HMK'nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 9. HD 2021/8381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692348600)
 
 Davacı vekili, müvekkilinin 07.09.2011 tarihinde işine son verilmesi üzerine açılan davada ... Anadolu 16. İş Mahkemesi’nin 2010/504 esas 2013/58 sayılı kararı ile feshin geçersizliğine hükmedildiği, Yargıtay denetiminden geçerek kesinleşen karar doğrultusunda yasal süresi içinde işe başlatılması için davalı tarafa başvurulduğunu, bu başvuruya olumlu yanıt verilerek işe başlamaya davet edilmişse de işe başlatma kararının samimi olmadığını iddia ederek farkı kıdem ve ihbar tazminatı, boşta geçen süre ücreti, iş güvencesi tazminatı ve yıllık ücretli izin alacaklarının tahsilini talep etmiştir.
 
@@ -202,6 +224,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepden dolayı BOZULMASINA …
 
 ## Yargıtay 6. HD 2021/1793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712456100)
+
 Doktrinde, bilirkişi raporuna itiraz edilmemesinin usuli kazanılmış hak oluşturmayacağını savunan görüşler de mevcuttur. Alihocagil (2018)’de; Umar (2014) ve Toraman vd. (2017) na dayandırdığı açıklamasında; “Doktrinde, bilirkişi raporunun herhalükarda serbestçe değerlendirilmesi gerektiği ve bu sebeple rapora karşı itiraz edilmemesi veya başka bir fiil sonucu usuli kazanılmış hakkın doğumundan bahsedilmesinin doğru olmayacağının savunulduğu da görülmektedir” demektedir. (ALİHOCALIGİL, Ö., B., Medeni Usul Hukukunda Bilirkişi Raporunun Hazırlanması ve Bilirkişi Raporuna İtiraz, Erzincan Binali Yıldırım Üniversitesi Hukuk Fakültesi Dergisi, XXII, 2018, s.547-588) Bu görüş temelini, HMK’nın 282. maddesindeki; “ Hâkim, bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir” düzenlemesine dayandırmaktadır. Bu düzenleme gereği, hakim raporu diğer deliller ile birlikte serbestçe değerlendireceğinden rapora itiraz edilmese bile usuli kazanılmış hak doğmayacağı savunulmaktadır. Hakim, raporu değerlendirerek yeni rapor ya da ek rapor alınmasına karar verebilecek ve yeni alınan rapora göre karar verebilecektir.
 
 Fakat Yargıtayın yerleşik içtihatlarında; HMK’nın 281. maddesi ve 282. maddesi ayrı ayrı değerlendirilmektedir. Bu durumda; hakimin HMK’nın 282. maddesi uyarınca, raporu diğer deliller ile birlikte serbestçe değerlendireceği ama bilirkişi raporuna itiraz edilmemesi halinde ikinci bilirkişi raporu veya ek rapor, birinci rapora itiraz edenin daha da aleyhine olursa, ilk rapora itiraz etmeyen taraf bakımından HMK’nın 281. maddesi gereği ilk bilirkişi raporu kesinleştiğinden itiraz eden taraf lehine usulî kazanılmış hak doğduğu kabul edilmektedir. Ayrıca aleyhe olan hususların kabul edilmediği beyan edilse bile itiraz nedenleri gösterilerek ek ya da yeni rapor alınmasının talep edilmediği ve rapora göre karar verilmesinin talep edildiği durumlarda da usuli kazanılmış hakkın ortaya çıktığı benimsenmiştir. (Emsal, Yargıtay Hukuk Genel Kurulu’nun 18.02.2021 tarih, 2018/10(21)- 94 esas, 2021/111 karar sayılı ilamı, kapatılan Yargıtay 17. Hukuk Dairesi’nin 13.09.2017 tarih, 2016/14455 esas , 2017/7655 karar sayılı ilamı)
@@ -211,6 +235,8 @@ Fakat Yargıtayın yerleşik içtihatlarında; HMK’nın 281. maddesi ve 282. m
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle Bölge Adliye Mahkemesi kararının HMK 373/1. maddesi gereğince kaldırılarak ilk derece mahkemesi hükmünün davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2021/1643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710809400)
 
 Davalı vekili, iş artışının davalı tarafından karşılanacak kısmının yüklenici payına ilave edildiğini ve kesin hakediş ile yüklenicinin alacak hanesine yansıtıldığını, Kocaeli Büyükşehir Belediyesine satışı yapılan dairelerin satış fiyatları ve indirim oranlarını gösteren fiyat tablosunun davacı firmayı münferit imzası ile temsil ve ilzama yetkili ... tarafından imzalandığını, satışların bu fiyatlar üzerinden yapıldığını ve kesin hesabın imza altına alınan fiyatlar doğrultusunda yapıldığını, dava konusu alacak iddialarının geçici kabul ve kesin kabul süreçlerinde itiraza konu olmadığını belirterek, davanın reddini istemiştir.
 
@@ -231,6 +257,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentte açıklanan nedenlerle davacı vek
 
 ## Yargıtay 8. HD 2021/1607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642010600)
+
 Davacılar vekili, dava konusu 5777 ada 28 parsel, 1823 ada 85, 95, 96 parsel sayılı taşınmazların 1/3 paylı olarak davacıların murisleri ..., ... ve ... adlarına tapuda kayıtlı olduğunu, davalı Belediyenin bu taşınmazlara yola katmak suretiyle fiilen el attığını belirterek, 08/05/2012 tarihinden geriye dönük 5 yıllık 10.000 TL ecrimisilin kademeli yasal faiziyle birlikte davalıdan tahsilini talep etmiş, 02.03.2015 tr dilekçesi ile talebini 71.160 TL olarak güncellemiştir.
 
 Davalı vekili, öncelikle görev yönünden, aksi takdirde esastan davanın reddini savunmuştur.
@@ -244,6 +272,8 @@ Dava, ecrimisil isteğine ilişkindir.
 01.01.2014 – 01.14.2014 dönemi için 4.029 TL’nin 01.04.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak, mirasçılık payları oranında davacılara verilmesine” yazılmasına, ayrıca hükme 6. bent olarak, “Bilirkişiler ..., ... ve ... tarafından düzenlenen 06.01.2015 tarihli bilirkişi ek raporunun kararın eki sayılmasına” bendinin eklenmesine, hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 438/7.
 
 ## Yargıtay 8. HD 2020/8372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636357100)
 
 Davacı vekili, dava konusu taşınmazın 264,00 m2' lik kısmına davalılarca hiç bir akdi kanuni sebebe dayanılmaksızın dükkan yapılarak müdahale edildiği öne sürülerek 01.01.2005-31.08.2010 tarihleri arasına ilişkin 29.268,00 TL ecrimisilin faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -262,6 +292,8 @@ Bu durumda, Mahkemece, taşınmaz üzerindeki muhdesatların davalıların muris
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile HUMK’un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 15. HD 2020/2992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613383500)
 
 Bu durumda mahkemece keşfe bağlı olarak rapor düzenleyen bilirkişi kurulundan davacının tapu iptâl ve tescil talebinde bulunduğu ... ... ... Mah. ... ada ... parsel sayılı taşınmazdaki 6 nolu bağımsız bölümün 30.10.2014 dava tarihi itibariyle mahalli piyasa rayiçleri ile bedeli konusunda ek rapor alınarak, saptanacak bu değer üzerinden eksik harcı tamamlaması için davacıya süre verilip süresi içerisinde harcın tamamlanmaması halinde HMK'nun 150. maddesi uyarınca işlemden kaldırılıp 3 aylık süresi içinde harcın tamamlanıp davanın yenilenmemesi halinde davanın açılmamış sayılmasına karar verilmesi, süresi içinde harcın ikmâl edilmesi halinde yargılamaya devam edilerek işin esası hakkında sonucuna uygun bir hüküm kurulması gerekirken, kamu düzeninden olan değere göre nisbi harç yatırılması gerektiği hususu gözden kaçırılarak davanın sonuçlandırılması doğru olmadığı gibi, davacı adına tescili gerekirken davalı ... adına oluşturulan tapu kaydının iptâline karar verildiğine göre davacı adına oluşturulan bağımsız bölümün tapu kaydının da iptâl edilerek davalı adına
 

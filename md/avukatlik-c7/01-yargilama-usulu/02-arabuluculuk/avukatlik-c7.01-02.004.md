@@ -33,6 +33,8 @@ Madde hükmünden de açıkça anlaşılacağı üzere 16/2-c maddesi uyarıca t
 
 ## İstanbul BAM 13. HD 2023/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869718700)
+
 Yargıtay Hukuk Genel Kurulu'nun 2003/9-12E , 2003/55K,05.02.2003 Tarihli kararında"... bilirkişinin delilleri takdir yetkisinin bulunmadığı, delillerin takdir yetkisinin yalnız hakime ait olduğu, bilirkişinin sadece mahkemece tespit edilmiş olan maddi vakalar hakkında görüş bildirebileceği açıktır...Ne var ki, delillerin takdiri mahkemeye ait olup, bilirkişinin kendisine verilen görevi aşarak delilleri değerlendirmesi ve buna göre rapor düzenlemesi yukarıda açıklanan kanun hükümlerine aykırı olduğu gibi, hukuki bir sonuç da doğurmamaktadır.
 Bu nedenle mahkemenin, davacı vekilinin bilirkişi raporuna itiraz etmemesi nedeniyle davalı yararına, usulü. kazanılmış hak oluştuğu yönündeki direnmesi isabetsizdir." denildiğini, Bilirkişi raporuna karşı 11/03/2020 tarihinde itiraz ve davaya ilişkin beyanlarını içerir dilekçe sunduklarını; bu beyanlarında, müvekkili şirketin ticari defter ve belgelerinin Kartal Sosyal Güvenlik Kurumunda bulunduğunu ve bilirkişice incelenmesi için defterlerin iadesi beklenilmesinin ya da kurumdan celbinin gerektiğini belirttiklerini, buna rağmen mahkemece bilirkişi raporuna itirazları ve dosyaya sunulan beyanları dikkate alınmadan eksik inceleme ve değerlendirmelerde bulunarak davanın kısmen reddine kısmen kabulüne karar verildiğini; oysaki, T.C. Yargıtay 22. Hukuk Dairesi'nin E. 2019/5678, K.2019/20807, T. 11.11.2019 sayılı kararında " bilirkişi raporuna itiraz dilekçesinde bilirkişi tarafından dava konusu olayın yanlış değerlendirildiğini, yapılan tespitlere dosya kapsamındaki veriler değerlendirilmeden ulaşıldığını , yapılan itirazların değerlendirilerek yeniden bilirkişi raporu alınmasını talep etmiştir.
 Bozma sonrası yapılan yargılama sırasında da davacı vekili yeni bir bilirkişi raporu alınmasını talep etmiştir. Davacının bilirkişi raporuna itirazlarını karşılar mahiyette inceleme yapılmaksızın, itiraza uğramış bilirkişi raporuna değer verilerek sonuca gidilmesi isabetli değildir.
@@ -46,6 +48,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 14. HD 2022/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782917700)
+
 Yukarıdaki açıklamalara göre, TTK’nın 5/A maddesi ile getirilen düzenlemede, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulması bir dava şartı olarak kabul edilmiştir. Davanın konusunun birden fazla talebe ilişkin olması ve bunlardan bir kısmının bir miktar para alacağına, bir kısmının ise parasal olmayan taleplere ilişkin olması halinde, yani HMK'nın 110. maddesi anlamında bir dava yığılması ve talepler arasında da HMK'nın 166. maddesi anlamında bağlantı bulunması halinde, uyuşmazlığın ne şekilde çözümleneceğine ilişkin bir hüküm bulunmamakta ise de Anayasamız uyarınca, uyuşmazlığın çözümünde asıl olanın mahkeme yargısı olduğu dikkate alındığında, aralarında bağlantı bulunan ve miktara tabi olan ve olmayan talepleri bir arada içeren talep yığılmasının söz konusu olduğu davaların zorunlu arabuluculuğa tabi olmaksızın mahkemece çözüme kavuşturulması gerekir.
 Somut olayda davacı vekili, davalı yönetim kurulu üyelerinin şirketi kötü yönetmesi nedeniyle bir miktar paranın yöneticilerden alınarak şirkete ödenmesine ilişkin sorumluluk (tazminat) davası yanında, davalı yöneticilerin TTK'nın 630. maddesi uyarınca azli talebini de ileri sürdüğünden, bu nitelikteki davaların bir bütün olarak ve işin esasına girilerek mahkemece çözüme kavuşturulması gerektiği halde, ilk derece mahkemesince bir birine sıkı sıkıya bağlı olan taleplerin tefrik edilerek, tazminata ilişkin uyuşmazlığın zorunlu arabuluculuğa tabi olduğu gerekçesiyle davanın usulden reddine karar verilmesi doğru olmamıştır (Emsal nitelikte, Yargıtay 11.Hukuk Dairesi 2019/3611 E- 2020/4734 K 04/11/2020 T). Davadaki her iki talebin aynı vakıalardan kaynaklanması nedeniyle talepler arasında HMK'nın 166. maddesinde belirlenen nitelikte bir bağlantı bulunması nedeniyle aynı vakıalardan kaynaklanan taleplere ilişkin davaların tefrikinin de yerinde olmadığı anlaşılmış, bu husus dairemizce HMK'nın 353/1.a.5 maddesi gereğince re'sen dikkate alınmıştır.
 
@@ -54,6 +58,8 @@ Somut olayda davacı vekili, davalı yönetim kurulu üyelerinin şirketi kötü
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.4. maddesi uyarınca, işin esası incelenmeksizin, İlk Derece Mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2022/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731863000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 17/06/2021 tarih ve 2020/797 Esas - 2021/578 Karar sayılı kararında;"....Davamızda, gerek sunulan belgelerde gerekse dava dilekçesi içeriğinde arabulucuya başvurulduğu ortaya konulmamış olduğundan dava açılmadan evvel arabulucuya başvurulmadığının kabul edilmesi gerektiği kanaatine varılmakla, davanın dava şartı yokluğu sebebiyle usulden reddi gerektiği sonucuna ulaşılarak ..."gerekçesi ile, Dava şartı yokluğu nedeniyle HMK'nın 114/2 yollamasıyla TTK'nın 5/a maddesi uyarınca davanın USULDEN REDDİNE, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -71,6 +77,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 43. HD 2021/1363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706212300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ İlk derece mahkemesince, davanın ticari kredi sözleşmesinden kaynaklı alacak istemine ilişkin olup, zorunlu arabuluculuğa tabi olduğu, her ne kadar davalı hakkında Bakırköy 1.
 
 …
@@ -85,6 +93,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 16. HD 2020/1804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599815000)
+
 …
 
 : Uyuşmazlık; menfi tespit davasında arabuluculuk dava şartının uygulanıp uygulanamayacağının tespitine ilişkindir. 01.01.2019 tarihinde yürürlüğe giren 6102 sayılı Kanun'un 5/A. maddesinde "dava şartı olarak arabuluculuk" başlığı ile; "Bu Kanun'un 4. maddesinde ve diğer kanunlarda belirtilen ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır" şeklinde düzenleme yapılmıştır. TTK'nın 5/A maddesine göre, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı ise de; menfi tespit davaları alacak davası mahiyetinde değerlendirilemeyecek olup somut olay yönünden davacı tarafın arabulucuya başvuru zorunluluğu bulunmamaktadır. (Y.19HD'nin 2020/85 Esas, 2020/454 Karar sayılı, 13.02.2020 Tarihli ilamı da aynı doğrultudadır). Açıklanan nedenle davacı vekilinin istinaf isteminin kabulü ile HMK'nin 353/(1).a.4,6. maddesi uyarınca kararın kaldırılmasına karar vermek gerekmektedir.
@@ -92,6 +102,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davacı vekilinin istinaf isteminin KABULÜNE, 2-BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ'nin 09/03/2020 tarihli, 2019/476 E, 2020/229 K. Sayılı kararının 6100 sayılı HMK'nın 353/1.a.4, 353/1.a.6 maddeleri gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/1686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591244700)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE Dava, itirazın kaldırılması ve iflas talebine ilişkindir. Dosya kapsamından, temlik edenin davalı şirket hakkında İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyası ile iflas yolu ile adi takip başlattığı, ödeme emrinin borçlu şirkete 30/10/2018 tarihinde tebliğ edildiği, borçlunun yasal süresinde takibe itirazı üzerine takibin durduğu, takip konusu alacağı temlik alan davacının 24/09/2019 tarihinde arabuluculuğa başvurduğu, ancak sonuç alınamadığı ve 25/10/2019 tarihinde anlaşmazlık tutanağı düzenlendiği, eldeki davanın 19/11/2019 tarihinde açıldığı anlaşılmaktadır.Mahkemece, davanın ödeme emrinin tebliğinden itibaren bir yıllık hak düşürücü sürede açılmadığı gerekçesiyle davanın reddine karar verilmiştir. Davacı vekili, alacak vekalet sözleşmesinden kaynaklandığından, tarafların üzerinde serbestçe tasarruf edebileceklerini, bu nedenle dava şartı olan arabulucuk yoluna başvurduklarını, arabulucukta geçen sürenin hak düşürücü sürenin hesabında dikkate alınmayacağını belirterek kararın kaldırılmasını talep etmiştir. Öncelikle eldeki davada, dava şartı olarak arabuluculuk şartının uygulanıp uygulanmayacağının tartışılması gerekir.
 19/12/2018 tarihinde Resmi Gazete’de yayımlanan 7155 sayılı Abonelik Sözleşmesinden Kaynaklanan Para Alacaklarına İlişkin Takibin Başlatılması Usulü Hakkındaki Kanun’un 20. maddesi ile 6102 sayılı Türk Ticaret Kanunu’nun 5. maddesine ek düzenleme getiren 5/A maddesi ile “(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. (2) Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlandırır. Bu süre zorunlu hâllerde arabulucu tarafından en fazla iki hafta uzatılabilir. “ hükmü getirilmiştir. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 07.06.2012 tarihinde kabul edilerek, 22.06.2012 tarihli Resmî Gazetede yayımlanmıştır.
@@ -113,6 +125,8 @@ Dava; davalı kooperatif tarafından davacı kooperatif ortağı hakkında yapı
 Ticari uyuşmazlıklarla ilgili açılan davalarda 01.01.2019 tarihinden itibaren arabuluculuk dava şartı haline gelmiş olup, 6325 Sayılı Kanunun 18/A-2 Maddesindeki "Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi nedeniyle, arabulucuya başvurulmadan dava açıldığı anlaşıldığından davanın usulden reddine karar verilmesinde hukuka aykırılık bulunmamakla birlikte davada kendisini vekil ile temsil ettiren davalı yararına 1136 sayılı Avukatlık Kanunu 5.maddesi uyarınca karar tarihi itibariyle uygulanması gereken A.A.Ü.T. 7/2 ve ikinci kısım ikinci bölüm uyarınca davalı vekilinin çalışması karşılığı vekalet ücretine hükmedilmesi gerekirken davalı tarafa sehven tebligat yapıldığı gerekçesiyle vekalet ücreti tayin olunmamasında hukuka uygunluk bulunmadığı sonuç ve kanaatiyle davalının istinaf talebinin kabulü ile ilk derece mahkemesi kararının kaldırılmasına, HMK'nın 353/1.b.2.maddesi gereğince yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2020/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601927900)
 
 …
 

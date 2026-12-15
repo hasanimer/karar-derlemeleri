@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790218700)
+
 Davacı vekili dava dilekçesinde; davalıların anne ve çocukları olup, davalılar ... ve ...’ın, ... Teknik Donanım San. ve Tic.
 
 …
@@ -46,6 +48,8 @@ Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumluluğunu artıran de�
 
 ## Yargıtay 11. HD 2024/2977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039171700)
+
 Davalı ... vekili cevap dilekçesinde özetle; kefalet sözleşmesinin geçersiz olduğunu, kefalet tarihinin bulunmadığını, sözleşmede belirtilen kefalet miktarının gerçeği yansıtmadığını, müvekkili tarafından boş olarak imzalanan sözleşmede kefalet miktarının sonradan rızası hilafına doldurulduğunu, müvekkilinin kefalet miktarını kendi el yazısı ile yazmadığını, müvekkilinin asıl borçlu şirket ortaklığından 11.08.2014 tarihinde ayrıldığını ve bu hususu davacı bankaya bildirdiğini beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -61,6 +65,8 @@ Her ne kadar kefalet sözleşmesindeki imza müvekkiline ait ise de, kefalet sö
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087096100)
 
 Davacı vekili; davalı ...'ın ...
 
@@ -84,6 +90,8 @@ Davacı tarafın faize yönelik temyiz itirazının kabulü ile Mahkeme kararın
 
 ## Yargıtay 11. HD 2022/8988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857048800)
+
 Davacı vekili, davalının müvekkili banka ile dava dışı asıl borçlu arasında imzalanan genel kredi sözleşmesini müteselsil kefil sıfatıyla imzaladığını, bu sözleşmeden kaynaklanan alacağın tahsili için davalı aleyhine başlatılan takibin davalının haksız itirazı üzerine durduğunu ileri sürerek, itirazın iptaline ve icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, müvekkilinin genel kredi sözleşmesini imzaladığını, kredi kartı ve diğer kredilere kefaletinin bulunmadığını, davacının mükerrer icra takibi başlattığını, kefalet sözleşmesinde kefilin sorumlu olduğu sürenin belirtilmediğini savunarak, davanın reddine karar verilmesini istemiştir.
@@ -103,6 +111,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin red
 
 ## Yargıtay 11. HD 2022/5632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838155100)
+
 Mahkemece, davalı gerçek kişinin imzası bulunan kefalet sözleşmesinde “müşterek müteselsil” ibaresinin kefilin el yazısı ile yazılmadığı belirtilmek suretiyle sözleşmenin müteselsil kefalete ilişkin olmadığı, davalı gerçek kişinin bu durumda sözleşme kefili sayılması (adi kefil) gerektiği açıklandıktan sonra, TBK’nın 586. maddesine değinilmek suretiyle adi kefil kabul edilen davalı ... hakkındaki davanın reddine karar verildiği anlaşılmaktadır.
 
 Mahkeme gerekçesi, TBK’nın 583. maddesinde öngörülen şekil koşulları bakımından dosya kapsamıyla sabit ve çekişmesiz maddi olgularla bağdaşmadığı gibi bu koşulların kapsamı bakımından da hatalı değerlendirmeye dayanmaktadır. Mahkeme gerekçesinde, kefalet sözleşmesinde “müşterek müteselsil” ibaresinin kefilin el yazısı ile yazılmadığı belirtilmiştir. Karar, “müşterek” kavramına yer verilmesi nedeniyle farklı yönde bir kavram karmaşasına yol açmış durumdadır. Nitekim, TBK’nın 583. maddesinde, “müşterek” ve hatta “kefil” ibarelerinin kefilin el yazısı ile yazılması gibi bir zorunluluk öngörülmemiş olup kefaletin müteselsil kefalet olarak kabulü için sadece “müteselsil” sıfatının yahut bu anlama gelen bir ifadenin kefilin el yazısı ile yazılması gerektiği ifade edilmektedir.
@@ -113,6 +123,8 @@ Uyuşmazlık konusu olup uygulamada sıklıkla görüldüğü gibi, Kamu Aydınl
 Mahkemesince, davalı gerçek kişinin imzası bulunan kefalet sözleşmesinde "Müşterek Müteselsil "ibaresinin kefilin el yazısı ile yazılmadığı belirtilmek suretiyle sözleşmenin müteselsil kefalete ilişkin olmadığı, davalı gerçek kişinin bu durumda sözleşme kefili sayılması (âdi kefalet) gerektiği belirtilerek 6098 sayılı TBK'nın 586. maddesine değinilmek suretiyle âdi kefil kabul edilen davalı ... hakkındaki davanın reddine karar verildiği anlaşılmaktadır.
 
 ## Yargıtay 11. HD 2022/4510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794665600)
 
 Davacı vekili, davalı şirket ile davacı banka arasında 09.07.2011. 04.07.2017 ve 20.12.2012 tarihli 3 adet genel kredi sözleşmesi imzaladığını, bu sözleşmeleri, davalı gerçek kişilerin müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıklarını, gönderilen ihtarnameye rağmen sözleşmeler kapsamında kullandırılan kredilerden doğan alacak ödenmediğinden tahsili için başlatılan icra takibine davalıların itirazının haksız olduğunu ileri sürerek İstanbul Anadolu 16. İcra Müdürlüğü'nün 2012/22567 sayılı dosyasına yapılan itirazın iptaline ve İcra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -133,6 +145,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/4612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670380900)
+
 Davacı vekili, davacının, davalı banka tarafından dava dışı ...'a 2007 yılında kefil olduğunu belirterek, borcun yapılandırılması için protokol imzalatıldığını, daha sonra davacının kendisine fotokopisi verilen kredi kartı kefalet sözleşmesini incelediğinde sözleşme üzerindeki yazıların farklı kişilerden sadır olduğunu, sonradan doldurulduğunu ve imzasının kendisine ait olmadığını ileri sürerek, davacının davalı bankaya borcu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının kredi kartı kefalet sözleşmesi nedeniyle dava dışı ...'un borcuna kefil olduğunu, davacının daha sonra bankaya müracaat ederek protokol gereğince borcu yapılandırarak taksitlere bağladığını, davacının iyiniyetli olmadığını savunarak, davanın reddini istemiştir.
@@ -149,6 +163,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/4116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670241900)
+
 İlk derece mahkmesince yapılan yargılama ve benimsenen bilirkişi raporuna göre, davalı-birleşen dava davacısı banka ile dava dışı Ardu Turizm ... Ltd. Şti. arasında akdedilen Genel Kredi Sözleşmesi uyarınca kullandırılacak kredinin teminatı olarak davacı adına kayıtlı taşınmaz üzerine banka lehine 200.000-TL bedelli ipotek tesis edildiği, ipotek senedi 2.maddesi uyarınca, davacının ipotek miktarı borçtan müşterek ve müteselsil kefil olarak sorumlu olduğu, tapuda hukuken geçerli ipotek akit tablosunun düzenlenmiş olduğu ve davacı tarafından resmi senedin tüm sayfalarının “okudum” ibaresi ile imzalanmış olduğu,
 
 …
@@ -159,6 +175,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, asıl davada davacı- birleşen davada d
 
 ## Yargıtay 3. HD 2019/938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485185600)
+
 Mahkemece, davalının müteselsil kefil sıfatıyla 6098 sayılı TBK'nun 586. maddesi gereğince kiralayanla birlikte kira borçlarından sorumlu olduğu, ancak kira sözleşmesinin 01/03/2014 başlangıç tarihli ve 1 yıl süreli olması doğrultusunda kefilin sorumluluğunun da bu 1 yıl ile sınırlı olduğu, 6098 sayılı TBK'nun 600. maddesi gereğince süreli kefalette kefilin sürenin sonunda borcundan kurtulacağı, kira sözleşmesinin 28/02/2015 tarihinde sona erdiği ve davacı alacaklının kira sözleşmesinin sona ermesinden sonra 21/04/2015 tarihinde takip başlattığı, bu tarih itibariyle kefilin borcundan kurtulmuş olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı tarafça temyiz edilmiştir.
 
 Somut uyuşmazlık, davalının itirazın iptaline konu icra takibine konu alacaktan sorumlu olup olmadığına ilişkindir. Davacının kiraya veren, davalının ise kefil sıfatıyla imzaladığı sözleşme 26/02/2014 tarihli olup, sözleşme tarihinde 6098 sayılı Türk Borçlar Kanunu yürürlüktedir. Kanunun 581 ve devamındaki maddelerinde kefalet sözleşmesi düzenlenmektedir. TBK'nın kefalet sözleşmesinin şeklini düzenleyen 583. maddesinin ilk fıkrasında "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır." hükmü getirilmiş ve kefalet sözleşmesinin geçerliliği bakımından şekli koşullar öngörülmüştür.
@@ -167,6 +185,8 @@ Taraflar arasında imzalanan kira sözleşmesinde davalının bilgisayar yazıs�
 SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz itirazlarının reddi ile yerel mahkeme kararının gerekçesi düzeltilerek ONANMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 8. HD 2018/12760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424361400)
 
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın kaldırılması istemine ilişkindir.
 
@@ -177,6 +197,8 @@ Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itira
 SONUÇ: Yukarıda açıklanan nedenlerle davacı alacaklı vekilinin karar düzeltme talebinin kısmen kabulü ile Dairemizin 18/12/2017 gün ve 2017/4394 Esas, 2017/17010 Karar sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 19. HD 2017/2962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393168800)
 
 Davacı vekili; müvekkili banka ile dava dışı arasındaki genel kredi sözleşmesine davalının müteselsil kefil sıfatıyla imza attığını, kredi borçlarının ödenmemesi üzerine asıl borçlu ve kefil davalı ile dava dışı diğer kefil aleyhine 5.İcra Müdürlüğünün 2014/6279 Esas sayılı dosyası üzerinden icra takibi başlattıklarını, icra takibine davalının haksız itirazda bulunması nedeniyle hakkındaki icra takibini durdurduğunu ileri sürerek , davalının itirazının iptali ile takibin devamına ve %20 oranında icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -189,6 +211,8 @@ Dava genel kredi sözleşmesinden doğan alacağın kefaleti bulunan davalıdan 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/10936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230567400) ⚠ Bedesten künyesindeki karar tarihi (17.06.2016) metindeki hüküm tarihiyle (18.06.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, dava dışı şirketin davacıya olan borçlarına kefil olan davalılar aleyhine kefalet sorumlulukları nedeniyle başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
@@ -206,6 +230,8 @@ Somut olayda davalılar, dava dışı ....ile davacı ....arasındaki ticari ili
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 18. HD 2015/13045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192517400)
 
 6101 Sayılı Türk Borçlar Kanununun Yürürlük ve Uygulanma Şekli Hakkında Kanunun 1. maddesinde “Türk Borçlar Kanununun yürürlüğe girdiği tarihten önceki fiil ve işlemlere, bunların hukuken bağlayıcı olup olmadıklarına ve sonuçlarına, bu fiile ve işlemler hangi kanun yürürlükte iken gerçekleşmişse, kural olarak o kanun hükümleri uygulanır. Ancak, Türk Borçlar Kanunun yürürlüğe girmesinden sonra bu fiil ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye, Türk Borçlar Kanunu hükümlerine tabidir.
 "düzenlemesine yer verilmiş olup, davalı ...'ın iradesi gözetilerek düzenlenen Eylül 2008 tarih ve 20245 yevmiye numaralı yüklenme senedinde davalı ...'ın davalı ...'ın okulla ilişiğinin kesilmesi halinde bu öğrenci adına tahakkuk edecek okul masraflarını sarf tarihinden itibaren tahsil tarihine kadar geçen süre içinde hesap edilecek kanuni faizi ile birlikte 134.722,101 YTL geçmemek üzere müteselsil kefil ve müşterek borçlu sıfatıyla ödeyeceğini taahhüt etmiş olup, davalı ...'ın kefaletname uyarınca ... masraflarından sorumlu tutulması gerekirken kefalet senedinin taraf iradeleri gözetilmeksizin doğrudan kanunla belirlenmiş işlem niteliğinde olduğu, 6098 sayılı Borçlar Kanunu hükümlerinin uygulanması gerektiği, kefalet senedinde davalının el yazısı ile yazılmış müteselsil kefil olduğu anlamına gelecek bir beyanı bulunmadığı gibi eşininde imzasının mevcut olmadığı gerekçesiyle reddi doğru görülmemiştir.

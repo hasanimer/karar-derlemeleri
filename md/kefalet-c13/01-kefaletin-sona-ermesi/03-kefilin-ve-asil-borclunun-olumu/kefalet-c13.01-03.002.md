@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/15191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028129300)
+
 Davacı vekili, müvekkilinin kefili olduğu ve aynı zamanda murisi olan babası...nin vefatından önce satın aldığı traktör için Denizbank A.Ş.’den kredi kullandığını, bu kredi için Deniz Emeklilik ve Hayat A.Ş.’den hayat sigortası yapıldığını, sigorta priminin ödendiğini, traktör taksitleri ödenmeye devam ederken kredi borçlusu ve sigortalı...nin vefat ettiğini, yapılan müracaata rağmen sigorta şirketinin ödeme yapmadığını, kalan borcu davacının ödemek zorunda kaldığını ileri sürerek, 10.000 TL tazminatın 01/10/2008 tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, muris ...adına düzenlenmiş, 13.11.2007 – 13.11.2008 tarihleri arasını kapsayan bir adet Yıllık Kredi Hayat Sigortası Poliçesinin olduğunu, sigorta sözleşmesinin tanzimi sırasında...nin sağlık beyan formunu gerçeğe aykırı doldurduğunu savunarak davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle yerel mahkeme kara
 
 ## Yargıtay 6. HD 2013/11668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538004400)
+
 Davacı kiralayan vekili, 29.09.2011 günlü dava dilekçesi ile Davacı ... ve davadan önce öldüğü anlaşılan ... hakkında açtığı davada; Davalıların 01/07/2005-31/12/2006 tarihleri arasında müvekkillerinin kiracısı olduğunu, kira parasını ödememeleri nedeniyle daha önce 25.01.2007 tarihinde ... 1 İcra Müd. 2007/265 E. sayılı dosyası ile 8775 TL kira alacağına ilişkin olarak icra takibi yapıldığını, davalıların 1680 TL sini kabul ederek ödediklerini, alacağın 7095,00 TL faiz ve masraflarının ödenmediğini belirterek davalıların bakiye kalan 7095 TL alacağın ödeme tarihlerinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini istemiştir.
 
 …
@@ -50,6 +54,8 @@ Temyize konu dava ise 22.02.2012 tarihinde kefilin mirasçıları hakkında kefa
 SONUÇ:Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/9320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570913800)
 
 Mahkemece dosya kapsamına göre; suların sağlıksız olması ve bu suların satılmasında zorlanamayacakları için davalıların sözleşmeyi feshinin haklı oldukları gerekçesiyle asıl ve birleşen davalarda ayrı ayrı cezai şart talebinin redlerine, asıl dosyada davacının cari hesap alacağı 6.941,42 TL ve promosyon destek bedeli 11.152,84 TL'nin toplamı 18.094,26 TL'nin dava tarihinden itibaren işleyecek ticari faizi ile birlikte asıl davadaki davalılardan müştereken ve müteselsilen tahsiline diğer taleplerinin reddine, birleşen davada, davalı tali bayiye karşılıksız verilen 500 bidon su bedelinin, sözleşmenin ayakta kaldığı süre dikkate alınarak yapılan oranlaması sonucu 740.08 TL'nin dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan alınmasına, diğer taleplerinin reddine karar verilmiş, hüküm asıl ve birleşen davadaki davacı vekili ile asıl davadaki davalılar vekili ve birleşen davadaki davalı şirket vekilince temyiz edilmiştir.
 
@@ -65,11 +71,15 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle asıl davada davalı ..
 
 ## Yargıtay 12. HD 2012/30550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61293400)
+
 Ancak borçlu muris C. I., 12.7.2010 tarihli duruşmada kredi borcunun kısmen kefili tarafından ödendiğini, ancak bu paranın kefil olan alacaklıya verildiğini beyan ettiğinden, mahkemece öncelikle muris mirasçıları olan borçlulardan kabul edilen borç miktarı sorularak, sonucuna göre karar verilmesi gerekirken, borçlunun takip öncesi borcunu ödediğini gösteren belge sunmadığından bahisle itirazın kaldırılmasına karar verilmesi isabetsizdir.
 
 SONUÇ :Mirasçı borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/22351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61666400)
 
 1581 Sayılı Kanunun 12.maddesine göre; "Kooperatiflerin kredi ile ilgili alacak senetleri, kayıtları ve her türlü taahhütname ve sözleşmeler ortağın oturduğu veya kooperatifin bulunduğu köy veya mahalle ihtiyar heyetleri tarafından parasız olarak tasdik olunur. Bu suretle tasdik olunan senetler ve belgeler İİK.nun 38. maddesinde yazılı belgeler hükmündedir" . İİK.nun 38. maddesine göre ise; "Mahkeme huzurunda yapılan sulhler, kabuller ve para borcu ikrarını havi re'sen tanzim edilen noter senetleri ve temyiz kefaletnameleri ile icra dairesindeki kefaletler, ilamların icrası hakkındaki hükümlere tabidir". Dolayısıyla 1581 Sayılı Kanunu'nun 12.maddesinde belirtilen nitelikte Tarım Kredi borç senedine dayanılması halinde ayrıca ilama gerek bulunmaksızın ilamlı icra yolundan yararlanılabilir. Ancak maddede açıkca, söz konusu senetlerin köy veya mahalle ihtiyar heyetleri tarafından tasdik edilmesi halinde ilam niteliğini kazanabileceği vurgulanmıştır. Şehir Ve Kasabalardaki Mahalli Muhtar Ve İhtiyar Kurulları Tüzüğünün 4. maddesinde; "mahalle muhtar ve ihtiyar kurulu, bir muhtar ve dört üyeden kurulur ... " hükmü yer almaktadır.
 
@@ -78,6 +88,8 @@ Somut olayda, borçlu murisin takip dayanağı 431 nolu sözleşmede müşterek 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2012/17582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819077200)
 
 Davalılar vekili cevabında, kapatılıp sicilden terkin edilen ... ve Ortağı Adi Ortaklığı ile davacı arasında 01.06.2009 tarihinde akdedilen Satış Noktası Sözleşmesine müşterek borçlu ve müteselsil kefil sıfatıyla müvekkili şirketi temsilen şirket ünvanı altında yönetim kurulu başkanı ...'ın imza attığını ancak müvekkili şirketin ünvanı altında yönetim kurulu başkanı ile yönetim kurulu üyelerinden herhangi birinin müşterek söz edecekleri imzalarla temsil ve ilzam edilmesine oybirliği ile karar verildiğini, bu nedenle sözleşmeyi kefil sıfatıyla imzalayan ...'ın şirketi tek başına temsil ve ilzama yetkisi bulunmadığını, müvekkili şirket açısından davanın husumetten reddi gerektiğini, esas yönünden de davanın reddi gerektiğini savunarak davanın reddini istemiştir.
 
@@ -88,6 +100,8 @@ Dava dayanağı 01.06.2009 tarihli satış noktası sözleşmesi incelendiğinde
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/14190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806436300)
 
 Davacı vekili, müvekkili bankanın asıl borçlu davalı şirket ile müşterek borçlu ve müteselsil kefiller ... ve ... arasındaki genel kredi sözleşmeleri gereğince çek karnesi verildiğini, keşide edilen ihtara rağmen çek yapraklarının iadesi gerçekleşmediği için bankanın sorumlu olduğu meblağın depo edilmesi amacıyla girişilen icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına %40 icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -100,6 +114,8 @@ Tarafların imzalarını içeren genel kredi sözleşmelerinin 4.8 maddesinde �
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/3749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805960900)
 
 Davalı, ... cevap dilekçesinde ...'ın aldığı taşıt kredisine kefil olduğunu bu kredinin ödenip kapatıldığını ...'ın Ticari Krediye kefil olmadığını belirterek davanın reddini istemiştir.
 
@@ -114,6 +130,8 @@ Alınan bilirkişi raporunda ve mahkeme kararında davalının bu savunması üz
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/1566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037206900)
 
 Davacılar vekili, davacılardan ...'nun babası ...'nun 05.12.2007 tarihinde davalı bankadan kredi çektiğini, diğer davacıların kefil olduklarını, bankanın kredi sözleşmesine istinaden ...'ya hayat sigortası yaptığını, gerekli masrafları da aldığını, ancak kredi çekildiği sırada davaya konu 05.12.2007 hayat sigortaları başvuru formunun düzenlenmediğini, ...'nun 05.12.2008 tarihinde vefat ettiğini, poliçe başlangıç tarihinden önce var olan hastalığın gizlendiği gerekçesiyle borcun sigorta şirketi tarafından karşılanmadığını, fotokopisi ibraz olunan hayat sigortaları başvuru formundaki imzanın ...'ya ait olmadığını ileri sürerek sahte olarak düzenlenmiş bu belgeye istinaden davaya konu kredi borcundan sorumlu ve borçlu olmadıklarına karar verilmesini talep ve dava etmiştir.
 
@@ -131,6 +149,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin
 
 ## Yargıtay 3. HD 2011/13366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962006800)
+
 Mahkemece, taşınmazın 4.11.2009 tarihinde tahliye edildiği, akdin 14.12.2009 tarihinden itibaren yenilenmediği, bu tarihten itibaren bir ay içinde dava açılması gerektiği, davanın BK.’nun 493. maddesi gereğince bir aylık hak düşürücü süre içinde açılmadığı gerekçesi ile reddine karar verilmiştir.
 
 …
@@ -143,6 +163,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 12. HD 2010/12052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65468100)
+
 İİK.nun 45.maddesi asıl borçlular ile ilgili olarak düzenlenmiş olup, alacağı rehinle temin edilen bir kimsenin “rehni veren” hakkında doğrudan doğruya genel haciz yolu ile takibe geçilmesini önlemekte ve rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile, alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceğine ilişkin bulunmaktadır. Hemen belirtelim ki, İİK.nun 45.maddesi borçlu için getirilmiş bir kural olup, kefiller hakkında uygulanmaz. Borçlar Kanununun 487.maddesinde ise, "kefil, borçlu ile beraber müteselsil kefil ve müşterek-müteselsil borçlu sıfatı ile veya bu gibi diğer bir sıfatla borcun ifasını deruhte etmiş ise alacaklı, asıl borçluya müracaat ve rehinleri nakde tahvil ettirmeden evvel kefil aleyhine takibat icra edebilir." hükmü yer almaktadır. Borçlar Kanunun açıklanan hükmüne ve takip dayanağı kredi sözleşmesi içeriğinde kefaletin müteselsil olduğunun yazılmasına göre, şikayetçi borçlunun murisi M.D.Ş.müteselsil kefil olup, mirasçiları aleyhinde yukarıda belirtilen ilkeler doğrultusunda takip yapılması mümkün bulunduğundan, borçlu A.
 Ş. hakkında usulsuz takip yapıldığından bahisle hacizlerin kaldırılmasına karar verilmesi isabetsizdir. (HGK.nun 14.10.1972 tarih, 215/841 sayılı kararı – Prof Dr. ... ve İflas Hukuku C:3-S:2395)
 
@@ -151,6 +173,8 @@ O halde, kredi sözleşmesine dayanılarak genel haciz yoluyla müşterek borçl
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2009/10772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833036900)
 
 Davacı, dava dışı ... ile imzalamış oldukları Bireysel kredi sözleşmesini, davalılar ... ve ...'ın da müşterek borçlu, müteselsil kefil sıfatıyla imzaladığını, asıl borçlu ... 'ın ölümü nedeniyle kredi borcunun ödenmemesi üzerine,borçlunun mirasçılarından davalı ... ile birlikte müteselsil kefil olan diğer davalılardan tahsilde tekerrür olmamak kaydıyla 3.312.38 TL'nin 28.03.2008 tarihinden itibaren işleyecek %23.40 sözleşme değişken temerrüt faizi,106.65 ihtarname masrafı ve %5 BSMV ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -168,6 +192,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalıların sair temyiz 
 
 ## Yargıtay 19. HD 2009/4400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886965900)
+
 Mahkemece, kefalet şerhinde kefalet miktarı belirtilmeyen ve sözleşmenin birinci sayfasında kefillerin imzasını taşımayan genel kredi sözleşmelerine dayanan ihtiyati haciz istemlerinin reddine, kefalet şerhinde kefalet miktarı belirtilen genel kredi sözleşmesinden dolayı yapılan ihtiyati haciz talebinin kabulüne karar verilmiş, karar ihtiyati haciz isteyen vekilince temyiz edilmiştir.
 
 İhtiyati haciz istemine konu dosya içeriğinde mevcut genel kredi sözleşmelerinin birinci sayfasında sözleşmedeki kredi limitleri rakamsal olarak belirlenmiş olup, sözleşmenin son sayfasında kefillerin ad ve soyadları ile imzaları mevcuttur. Ayrıca, “Kefalet” başlıklı sözleşmenin 18’inci maddesinin 1’inci fıkrasında da “Bu sözleşmenin sonunda imzası bulunan kefil veya kefiller, Bankaya Müşterinin bu kredi sözleşmesinden ötürü veya gerek yalnız olarak, gerek diğer kişilerle birlikte Bankaya karşı nakdi ve gayrinakdi kredilerden ve sair sebeplerden borçlandığı ve borçlanacağı tutarları sözleşmenin ilgili bölümünde belirtilen miktara kadar müteselsil kefil olarak tekeffül ve garanti eder …
@@ -179,6 +205,8 @@ hükmü bulunmaktadır. Bu açıklamalar çerçevesinde kredi borçlarından sor
 SONUÇ : Yukarıda açıklanan nedenle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/11969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17235100)
 
 Davacı, davalılardan A........ Y......'a vermiş olduğu ödünç karşılığında, adı geçen kişi tarafından, alacaklısı A...... Y......, borçluları da diğer davalılar olan 1.5.1999 tanzim ve 1.6.1999 vade tarihli 15.000.000.000 TL bedelli bononun imzalanarak kendisine verildiğini, vadesinde ödenmeyen bonodan kaynaklanan alacağının tahsili için başlatmış olduğu icra takibine ise itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -199,6 +227,8 @@ Bu noktada bonoda borçlu sıfatıyla imzaları bulunan davalıların hukuki dur
 SONUÇ: 1. bentte açıklanan nedenlerle davacı tarafın davalılardan H. Ö.... Ç.... hakkında verilen hükme yönelik temyiz itirazlarının reddine, diğer davalılar hakkında verilen karar yönünden ise temyiz edilen hükmün 2. ve 3. bentler gereğince temyiz eden davacı taraf yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/3890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889423600)
 
 Davacılar vekili dava dışı borçlu ... ...’ya ait taşınmazın satışından sonra düzenlenen sıra cetvelinde müvekkillerinin işçi alacağı niteliğindeki alacaklarına, İcra ve İflas Kanunu’nun 206 ncı maddesine aykırı olarak üst sıranın verilmediğini ileri sürerek sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
 

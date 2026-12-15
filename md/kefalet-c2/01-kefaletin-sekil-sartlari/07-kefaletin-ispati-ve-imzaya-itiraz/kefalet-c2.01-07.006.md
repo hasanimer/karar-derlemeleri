@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/1113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175499300)
+
 Mahkemece; bilirkişi kök ve ek raporu hükme esas alınarak, davanın kısmen kabulü ile; davalıların Ankara 6.
 
 …
@@ -37,6 +39,8 @@ Dava; taraflar arasında imzalanan genel kredi sözleşmesine dayalı olarak kul
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178807000)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili aleyhine İstanbul 2. İcra Dairesinin ...
 
@@ -64,6 +68,8 @@ kanaat getirilmiştir.İlk derece mahkemesi ile çoğunluk görüşünde dile ge
 
 ## Kayseri BAM 6. HD 2025/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143995100)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 …
@@ -78,6 +84,8 @@ Bu nedenle ihtiyati tedbir dolayısıyla davalının alacağını geç almış o
 Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 10/02/2025 tarih ve 2024/230E. - 2025/110K.Sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157006800)
 
 Davalı vekili, davanın bir aylık hak düşürücü süre içerisinde açılmadığını, ilk davanın arabuluculuk dava şartı yokluğundan sonra red edilmesi üzerine açılan eldeki dava yönün İİK 308/b'de öngörülen bir aylık sürenin geçtiğini, davalı şirketin davacının kefaleti ile dava dışı ... Bankası A.Ş.
 
@@ -97,6 +105,8 @@ Tarafların istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 ma
 
 ## İstanbul BAM 44. HD 2025/907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161003500)
+
 Maddesi uyarınca şikayet konusu yapılacağı, yazılı belge sunulmazsa iddianın borca itiraz kapsamında değerlendirileceği, davacı tarafça İİK 170/a. Maddesi kapsamında değerlendirme yapılabilecek bir anlaşma sunulmadığı, aynı zamanda ödeme belgesi de sunulmadığı, icra mahkemelerinin dar yetkili olması ve şekli inceleme ile karar vermesi gerektiği anlaşılmış olmakla davacı tarafın ispatlanamayan davasının reddine" karar verildiği , İstinaf başvurusunun usulden reddine karar verildiği ve temyiz üzerine Yargıtay 12. Hukuk Dairesi' nin 2021/2659 - 2021/3907 tarihli kararı ile onamak suretiyle 01/04/2021 tarihinde kesinleşmiş olduğu görülmüştür. Aynı şekilde İstanbul Anadolu 3. İcra Hukuk Mahkemesi'nin 2021/200 Esas - 2022/130 Karar İle borçlu ... tarafından açılan borca itiraz davasının da istinaf incelemesinden geçerek reddedildiği anlaşılmaktadır.
 Davacı tarafın dayandığı 18/01/2018 tarihli protokolün aslının ibraz edilemediği, belgedeki imzanın davalı tarafından inkar edildiği, belgeye dayanan davacının imzanın davalıya ait olduğunu ispat ile mükellef olduğu, fotokopi belge üzerinden imzanın aidiyeti tespit edilemeyeceğinden söz konusu protokolün uyuşmazlığın çözümü bakımından delil vasfının bulunmadığı anlaşılmıştır. Kambiyo senetleri temel hukukî ilişkiden bağımsız bir nitelik taşır ve soyut bir borç ikrarı içerir. Aksi belirtilmediği durumlarda, kambiyo senedinin mevcut asıl borç ilişkisinden doğan alacağın ifasını teminen, bu alacağın ifasının gerçekleştirilmesi uğruna düzenlendiği kabul edilir. İhdas nedeni belirtilen senedin talil edilmesi halinde bu iddianın yazılı delil ile kanıtlanması gereklidir. Senedin teminat amaçlı verildiğinin kabul edilebilmesi için, neyin teminatı olarak verildiğinin senet metninden veya 2004 Sayılı Kanun'un 169/a maddesinde öngörülen bir belge ile teminat senedi olduğunun kanıtlanması gerekir. (Yargıtay Hukuk Genel Kurulunun 24.02.2010 tarihli ve 2010/19-67 E., 2010/99 K.; 28.03.2018 tarihli ve 2017/12-1140 E., 2018/563 K.;
 11.02.2020 tarihli ve 2017/12-743 E., 2020/129 K. ile 15.09.2020 tarihli ve 2017/12-269 E., 2020/591 K. sayılı kararları) .
@@ -109,6 +119,8 @@ Dava konusu senedin TTK 776.maddesi uyarınca zorunlu unsurlara havi bono vasfı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul Anadolu 13. Asliye Ticaret Mahkemesi'nin 12/10/2022 tarih ve 2022/184 E., 2022/693 K. sayılı kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160702500)
 
 Davalı; açılan davayı kabul etmediğini, 2014 yılında 15.000-TL ödeyerek satın aldığı dükkanda satıcı adına kayıtlı ve ... Bankasına ait bir pos cihazının bulunduğunu, bu cihazı kendisinin üzerine almak için bankaya gittiklerini, bankada birtakım evrakları imzalaması gerektiğinin kendisine bildirilmesi ve banka yetkililerinin de kendisine imzalanacak belgeler hakkında güven telkin eden sözler söylemesi ile söz konusu belgenin imzalandığını beyanla davanın reddini istemiştir.
 
@@ -132,6 +144,8 @@ Maddesi düzenlemesine de işaret edilerek kaldırma kararı verilmesi üzerine,
 B)1-Davalının istinaf başvurusunun KABULÜNE, Ankara 4. Asliye Ticaret Mahkemesi'nin 23/11/2023 tarih 2023/491 Esas 2023/846 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159813100)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Yapılan yargılama neticesinde ve tüm dosya kapsamı birlikte değerlendirildiğinde; davacı banka ile dava dışı ...
 

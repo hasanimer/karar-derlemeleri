@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/1409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814104700)
+
 İhtiyati tedbir talep eden haksız çıktığı taktirde karşı tarafın ve üçüncü kişilerin bu yüzden uğrayacakları muhtemel zararları karşılamak için teminat göstermelidir, teminat tutarını ve şeklini hakim serbestçe tayin eder. İhtiyati tedbirin kabulü kararına karşı itiraz ile; ihtiyati tedbirin şartlarına, mahkemenin yetkisine ve teminata ilişkin olarak kararı veren Mahkeme'ye itiraz edilebilir. İtiraz sebeplerinin açıkça gösterilmesi gerekir ve itiraza konu tüm delillerin dilekçeye eklenmesi gerekir.
 İlk derece Mahkemesi tarafından davacının ihtiyati tedbir talebi karşısında, dava konusu özel ve teknik bilgi gerektirmekle dosya bilirkişiye tevdi edilmiş; bilirkişi tarafından davacı tarafın dosyaya sunmuş olduğu emsal ürünlerle dava konusu el konulan rulmanlar ve kutular karşılaştırıldığında ürün kutuları ve etiketleri arasında farklılıklar olduğu, orijinalliğe yönelik kesin sonucun laboratuvar incelemesi ile sağlanabileceği, keşif esnasında el konulan rulmanların piyasa değerinin net olarak belirlenmesinin mümkün olmadığı, bununla birlikte toplam tahmini değerinin KDV hariç 2.500.000,00 TL- 3.000.000,00 TL civarında olabileceği, davacıya ait “...” markalarının davalı tarafından ticari amaçla bulundurulan çeşitli rulman ürünlerinde aynen veya çok benzer şekilde taklit olarak kullanıldığı, bu durumun da SMK'nın 29/1.
 Maddesi gereği marka hakkına tecavüz oluşturduğu, dava konusu taklit kullanımın tüketici gözünde davacı ile davalılar arasında ticari ilişki var olduğu algısını yaratabileceği, tüketicide oluşacak bu karıştırılmanın TTK'nın 55/1-a-4 maddesi anlamında haksız rekabet oluşturacağı algısını yaratabileceği, tüketicide oluşacak bu karıştırılma nedeniyle TTK'nın 55/1-A-4 maddesi anlamında haksız rekabet oluşturacağı, bu tespitler karşısında SMK'nın 149/1-f maddesi gereğince el konulan taklit ürünlerin üzerlerindeki markaların silinmesi veya sınai mülkiyet haklarına tecavüzün önlenmesi için kaçınılmaz ise imhasının talep edilebileceği, teknik olarak raporlanmıştır.
@@ -33,6 +35,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## Gaziantep BAM 11. HD 2022/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804912900)
+
 Mahkemece birleştirilen 2019/244 Esas sayılı dosyada takibe konu çek nedeniyle Adana Cumhuriyet Başsavcılığı'nca aldırılan bilirkişi raporunda imzanın davalı elini ürünü olmadığı görüldüğünden bu davanın reddine karar verildiği açıklanmış ise de hükme esas alınan Adana Cumhuriyet Başsavcılığı'nın .......Esas sayılı dosyasında aldırılan grafoloji uzmanı bilirkişi raporunda .....Esas sayılı dosyanın dayanağı olan ......çek no.lu .....keşide tarihli senette .... kaşesi üzerinde bulunan ... adına atılı ciranta imzasının ...'nın eli ürünü olduğu belirtilmiş olup mahkeme kararında bilirkişi raporuna aykırı bir sonuca varılmış, bu husus çelişki yaratmıştır.
 
 Öte yandan dava tarihi itibariyle yürürlükte bulunan 6100 sayılı HMK'nun 266/1. maddesinde "Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir" düzenlemesine yer verilmiştir. Kanun'un açık metninde de görüldüğü üzere, teknik bilgi gerektiren bir konuda, sadece tarafların talebinin bulunması halinde değil, mahkemenin de re'sen bilirkişi incelemesi yaptırması mümkündür. Ne var ki mahkemece 2019/244 Esas sayılı dosyadaki çekte yer alan imzanın da 2019/245 Esas sayılı dosyada yer alan senetteki imzaya benzediği, 2019/245 esas sayılı dosya kapsamındaki senet için yaptırılan bilirkişi incelemesinin 2019/244 Esas sayılı dosyadaki çek bakımından da geçerli olabileceği, bu durumda 2019/244 Esas sayılı dosyanın dayanağı olan çekteki imzanın da davalının eli ürünü olmadığı kabul edilerek bu dosya bakımından da davanın reddine karar verilmesi bilirkişi raporu ile çeliştiği gibi çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren bu hususta ihtimale binaen karar verilmesi de doğru olmamıştır.
@@ -40,6 +44,8 @@ Mahkemece birleştirilen 2019/244 Esas sayılı dosyada takibe konu çek nedeniy
 Bu durumda mahkemece, senetlerin keşide tarihlerinden önceki tarihe yakın davalının uygulamaya elverişli imzalarını taşıyan belgeler (resmi kurum ve kuruluşlarda bulunan imza örnekleri) getirtilerek ve imza incelemesine yeterli yazı ve imza örnekleri alınarak senet asılları ile birlikte ... imzalarının davalının eli ürünü olup olmadığı konusunda imza incelemesi yaptırılarak (HMK 211.maddesine uygun olarak) rapor alınıp Adana 17. Asliye Ceza Mahkemesi'nin 2020/101 Esas sayılı kovuşturma dosyası da incelenerek oluşacak sonuca göre karar verilmesi gerekirken, taraf delilleri toplanmadan, soruşturma dosyası celp edilmeden ve imza inkarı hususunda gerekli araştırma ve inceleme yapılmadan, eksik inceleme ile davanın reddine karar verilmesi doğru olmamıştır.
 
 ## İstanbul BAM 14. HD 2022/1270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815908600)
 
 Bilindiği üzere 6100 sayılı HMK’nın 293.maddesinde düzenlenen uzman görüşü, tarafların uyuşmazlığın aydınlanabilmesi, anlaşılabilmesi ve iddia ve savunmaların ispatı için kendisinin belirlediği özel ve teknik bilirkişiden bir konuda bilgi alması olarak düzenlenmiş olup, uygulamada özel bilirkişi adı da verilmektedir.Taraflar kendi menfaatlerini koruyabilmek ve alınan bilirkişi raporundan tatmin olmamaları halinde olayın tam olarak aydınlanmasını sağlamak ve doğru ve adil kararın verilmesi için uzman görüşü alıp mahkemeye ibraz edebilecektir.Mahkeme özellikle özel ve teknik bilgiyi gerektiren konularda, tarafın sunduğu uzman görüşünün dava konusuyla ilgili olması halinde mutlaka dikkate almak ve değerlendirmek zorundadır.Bu anlamda alınan bilirkişi raporuna, taraflardan biri, uzman görüşüne dayanmak suretiyle itiraz etmiş ve bu itirazlar mahkeme tarafından hiç değerlendirmeye alınmamış ve itirazlar gerekçeli bir şekilde karşılanmamış ise uzman görüşüne dayanan tarafın 6100 sayılı HMK’nın 27.Anayasa’nın 36.ve Avrupa İnsan Hakları Sözleşmesi’nin 6.maddesinde düzenlenen adil yargılanma hakkının en önemli unsuru olan hukuki dinlenme hakkını ihlal etmiş olabilecektir.Dosyaya ibraz edilen
 uzman görüşlerinin kısmen de olsa farklılıklar içermiş olması nedeniyle, mahkemece yasal düzenleme kapsamında, uzman görüş raporunu hazırlayan uzman kişinin duruşma da dinlenilmesinden ve kararda yer verilmesinde hukuka aykırılık görülmemiştir.
@@ -51,6 +57,8 @@ TBK'nın 219.maddesi gereğince satıcı, alıcıya karşı her hangi bir suretl
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1.maddesi uyarınca, davacılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 22. HD 2022/1222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782645100)
 
 Davacı vekili, yüklenici olan müvekkili ile iş sahibi davalı arasında, 22.02.2011 tarihinde inşaat yapım sözleşmesi imzalandığını, yapılan imalatlar nedeniyle bir çok hakediş yapıldığını, faturaların tanzim edildiğini ve dava konusu olan hakedişe kadar tüm hakedişlerin davalı tarafından ödendiğini, müvekkilinin alacağından dolayı 34 nolu hakediş raporu ve buna bağlı olarak düzenlediği 14.04.2017 tarihli faturayı Karşıyaka 7.
 
@@ -92,6 +100,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 14/09/2020 tarih ve 2017/505 Esas- 2020/4
 
 ## İzmir BAM 20. HD 2022/1093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782685600)
+
 Davalı vekili cevap dilekçesinde özetle; dava dilekçesinde bahsi geçen ... plaka sayılı aracın müvekkili şirket nezdinde 18/07/2014-2015 tarihli arasında meydana gelebilecek rizikolara karşı T-52370893-0-0 nolu KTK ZMMS poliçesi ile teminat altına alındığını, sigortalısının kusuru oranında olmak üzere maddi zararlarda araç başına azami 29.000-TL teminat limiti ile sınırlı olduğunu, yapılan araştırmalar neticesinde meydana gelen hasarın beyan edilen şekilde gerçekleşmediği kanaati ile davacının tazminat talebinin reddedildiğini, davacı yanın kazanın beyan edildiği şekilde meydana geldiği hususunu ispat etmesi gerektiğini belirterek; davacının açmış olduğu davanın reddine, müvekkili şirketin davanın açılmasına sebebiyet vermediği için masraf ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -118,6 +128,8 @@ Bu durumda mahkemece, kaza tespitine ilişkin tutanağın aksinin ve hasarın te
 Davacı vekilinin istinaf itirazlarının KABULÜ ile; İzmir 2. Asliye Ticaret Mahkemesi'nin 02/07/2019 tarihli 2016/1016 Esas ve 2019/842 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2022/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805817400)
 
 Davacı vekili, müvekkili ile davalılar arasında maaş ödemelerine ilişkin protokol imzalandığını, sözleşmeye göre davalıların 93 adet personelinin ödemelerinin banka aracılığı ile yapılacağını, personel sayısının 80 kişinin altına düşmesi durumunda yapılan ödemenin geri ödeneceğini, davalı firmaya 23 ay boyunca 80 kişinin altında ödeme yapıldığını, yalnızca 2 ay 93 kişinin üzerinde ödemede bulunulduğunu, davalıların protokolün 8. maddesindeki taahhütlerine uymadığını, protokolün çalışmaz hale geldiğini, 10.022 Usd tutarındaki alacağın ödenmesi için ihtarname düzenlendiğini, davalının ödemede bulunmadığını ileri sürerek, 10.022 Usd’nin davalının temerrüde düştüğü tarihten itibaren devlet bankalarının Usd para birimi ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiziyle birlikte tahsilini talep ve dava etmiştir.
 
@@ -155,6 +167,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile; Konya 3. Asliye Ticaret Mah
 
 ## Sakarya BAM 7. HD 2022/768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751411600)
+
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Açılan davanın REDDİNE ...
 
 …
@@ -167,6 +181,8 @@ Davalı tarafça, istinaf dilekçesine karşı cevap dilekçesi verilmemiştir.
 
 ## İstanbul BAM 46. HD 2022/633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741222500)
+
 Dava; davacının yetkili temsilcisinin banka işlemi için davalı bankanın Mecidiyeköy Şubesinde bulunduğu sırada parasının çalınması nedeniyle uğranılan zararın tazmini istemine ilişkindir.
 
 …
@@ -177,6 +193,8 @@ Hukuk Dairesi 2007/1289 E. - 2008/2691 K. ) Bu itibarla, davacı vekilinin istin
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Davacının istinaf başvurusunun KABULÜNE, HMK m. 353/1-a-6 uyarınca İSTANBUL 7. ASLİYE TİCARET MAHKEMESİnin 25/06/2019 tarihli ve 2018/230E.- 2019/426K. kararının ORTADAN KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2022/527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769821500)
 
 Davalı vekil; Davacının, tek başına dava açma ehliyeti bulunmadığından davanın bu yönüyle reddinin gerektiği, keza sözleşmenin 6.2.1 maddesinde, ihtilaf halinde konunun Hakeme intikal ettirileceği hususunun bulunduğunu, dava konusu olayın Hakem kararı ile çözümlenmiş olması nedeniyle davanın bu yönüyle de reddinin gerektiğini, “...
 

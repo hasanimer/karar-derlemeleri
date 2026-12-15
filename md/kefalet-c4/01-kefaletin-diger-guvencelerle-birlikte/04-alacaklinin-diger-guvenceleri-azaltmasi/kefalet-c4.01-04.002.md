@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/8513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567473700)
+
 Davacı vekili, genel kredi sözleşmesinden kaynaklanan alacaklarını tahsil için girişilen icra takibine davalının haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 Davalı vekili cevabında, müvekkilinin yalnızca 11.11.1996 tarih ve 100.000 Amerikan Doları bedelli kredi sözleşmesini kefil sıfatıyla imzaladığını, başka herhangi bir sözleşmenin tarafı olmadığını, kullanılan kredinin ödenerek borcun teminatı olan ipoteğin fek edildiğini savunarak davanın reddi ile lehlerine tazminata karar verilmesini istemiştir.
@@ -34,6 +36,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve ö
 
 ## Yargıtay 19. HD 2013/7177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810360900)
+
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre davalıların dava dışı şirket ile davacı banka arasında akdedilen genel kredi sözleşmesine müteselsil kefil oldukları, kredi borcunun ödenmemesi halinde davalının kefalet limitleri kapsamında ödenmeyen borçtan ve kendi temerrüdünün hukuki sonuçlarından sorumluluklarının bulunduğu gerekçesiyle davanın kısmen kabulü ile davalıların Bursa 8.
 
 …
@@ -43,6 +47,8 @@ Davacı banka kredi sözleşmesinin kefilleri davalılar hakkında teminata mür
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/11708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806427400)
 
 Davacı vekili, dava dışı ...nün davalı bankaya ipotek karşılığı kredi başvurusunda bulunduğu, bankaca talebi kabul edilerek, davalı bankanın anlaşmalı olduğu sigorta eksperi görevlendirilerek kıymet takdir ekspertiz raporu alındığını ve teminat olarak gösterilen taşınmazın üzerindeki kıymetlerle birlikte 485.000,00 olduğunun raporda belirtildiğini, bu miktar üzerinden davalı banka lehine iptotek tesis edildiğini, davacının, kullanılacak kredi karşılığında ipotek verilmiş olması ve kullanılacak kredi miktarının ipotekle karşılanabileceğini düşünerek kefaleti kabul edip, kefil olarak kredi sözleşmesini imzaladığını, davalı tarafından hesabın kesildiği ve banka alacağının ödenmesine ilişkin gönderilen ihtarname üzerine, davacının bankaya müracat ederek borçlunun taşınmazı üzerine konulmuş olan ipoteğin kendisine devri halinde borcu ödeyebileceğini bildirdiğini, taşınmazın kıymet takdirinin yeniden yaptırıldığını ve taşınmazın rayiç değerinin 70.000,00 TL olduğunun tespit edildiğini, iki rapor arasındaki değer farkının makul olarak kabul edilebilecek bir fark olmadığını, davalı bankanın gerçeğe aykırı olarak düzenlettiği ekspertiz raporu ile daha sonra ikinci kez yaptırdığı ekspertiz
 raporundan sonra borçludan güvence veya ödeme istememekle davacı kefilin durumunu ağırlaştırdığını, bu durumda davalı bankanın davacı kefile başvurma hakkını yitirdiğini, bu nedenle davalı bankanın davacı kefilden bir alacağı olmadığını iddia ederek borçlu olmadıklarının tespiti ile taahhütnamedeki kefilliğin iptaline karar verilmesini talep ve dava etmiştir.
@@ -63,6 +69,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/10133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060867000)
+
 Davacı vekili, müvekkiline ait taşınmazın, dava dışı ...'ın davalı bankadan kullandığı kredinin teminatı için davalı banka lehine 45.000,00 TL bedelle ipotek edildiğini, ancak bu borcun tamamen kapanmasına rağmen davalı bankanın ipoteği kaldırmadığını ileri sürerek davalı lehine tesis edilmiş bulunan ipoteğin kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı cevap vermemiştir.
@@ -79,6 +87,8 @@ SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz itirazının kabu
 
 ## Yargıtay 19. HD 2011/15919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815172900)
+
 Mahkemece, toplanan delillere göre, Halk Bankası tarafından ...'a kullandırılan ticari nakit kredisi için dava konusu taşınmaz üzerinde 160.000 TL.'lik ipotek tesis edildiği, kefil olmaları nedeniyle davalı ... Ltd.
 
 …
@@ -92,6 +102,8 @@ Müteselsil kefiller temlik aldıkları ipoteklerin bir kısmını kaldırmışs
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/7338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753329400)
 
 Davacı, dava dışı ... ... tarafından davalı bankadan alınan taşıt kredisine kefil olduğunu, kredi borcu nedeniyle aleyhinde icra takibi başlatıldığını, kendisinin sağır ve dilsiz olduğunu, bu nedenle bu şekilde borçlanmasının yasal olmadığını ileri sürerek kredi sözleşmesinin feshi ile borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -109,6 +121,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenle kararın davacı yararına BOZULMA
 
 ## Yargıtay 19. HD 2011/4431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809313800)
+
 Davacı vekili, kredi borçlusu dava dışı ...Ltd.Şti.nin 03.10.2006 tarihli Genel Ticari Kredi Sözleşmesine dayalı kredi borcunu ödemeyince hakkında icra takibi başlattıklarını, kefil olan davalı hakkında da takibe girişildiğini, davalı şirketin takibe haksız olarak itiraz ederek takibin durmasına neden olduğunu ileri sürerek davalının itirazının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın ticaret mahkemesinde açılması gerektiğini, yetkili olan kişinin kefil olarak şirketi borçlandırıcı işlem yapmaya yetkili olmadığını, şirket ana sözleşmesinin buna izin vermediğini belirterek davanın reddini istemiştir.
@@ -122,6 +136,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve ö
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebeplerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/1920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884585900)
 
 Davacı davalı bankadan aldığı, krediye karşılık tarlalarını ipotek ettirdiğini, borcunun tamamen ödenmesine rağmen ipoteğin davalı tarafından kaldırılmadığını, gerekçe olarak da dava dışı...’a olan kefilliği nedeniyle ipoteğin kaldırılmadığının davalı yanca belirtildiğini ancak kendisinin mağdur olduğunu ileri sürmüş ve ipoteğin kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -217,6 +233,8 @@ Somut olayda dava dışı şirketin kullanmış olduğu kredilerden kaynaklı bo
 2)-Mersin 2. Asliye Ticaret Mahkemesi'nin 2022/... esas 2023/... karar sayılı kararının HMK.'nin 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2026/1166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209076000)
 
 Davalı vekili cevap dilekçesi ile; yetki ve zamanaşımı itirazında bulunduğunu, teminatın azaltılması iddiasının doğru olmadığını, müvekkilinin basiretli bir tacir gibi davrandığını, 218 adet aracın piyasa değeri tahsil edilerek rehinlerin kaldırıldığını, tahsil edilen paraların kredi borçlarına mahsup edildiğini, dolayısıyla kefil aleyhine bir işlem yapılmadığını, 218 adet aracın rehinlerinin kaldırılması karşılığında 15.168.886,00.TL ödeme yapıldığını, Adana 4. Sulh Hukuk Mahkemesi'nin 2019/...
 

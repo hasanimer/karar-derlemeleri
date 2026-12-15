@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116326900)
+
 Olduğu, borçlu şirket kaşesi dışında , davacı adı ve soyadının yer aldığı, senetler üzerinde 2 adet imza atılmış olduğu görülmektedir. Bursa 7. İcra Hukuk Mahkemesinin 2019/30 Esas sayılı dosyasında,... sayılı takip dosyasına dayanak yapılan bonolardaki imzanın davacının eli ürünü olmadığına dayalı takibin iptali davası açıldığı, grafoloji uzmanı bilirkişiden alınan rapor ve ek raporda; takibe dayanak yapılan 18 adet bononun ön yüzlerinde ödeyecek bölümlerinde atılı olan tüm imzaların ... eli ürünü olduğunun tespit edildiği, takip borçlusu belirtilen şirket kaşesi üzerinde senetlerde imza bulunmadığından şirketin borçtan sorumlu olmayacağı, bonolardaki açığa atılı imzaların davacı eli ürünü olduğu, davacının asıl borçlu olarak senetleri imzaladığı gerekçesi ile davanın reddine karar verildiği, Bursa BAM 6. H.D'nin 2021/3642 - 2022/1506 sayılı kararı ile istinaf talebinin reddine karar verildiği ,Yargıtay 12. H.D'nin 2022/10367- 2023/2973 sayılı ve 02.05.2023 tarihli kararı ile onanmak suretiyle kesinleştiği anlaşılmıştır.
 Yine TTK'nun 778. maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 701 ve 702. maddeleri gereğince, keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır.... için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekli değildir. TTK'nun 778. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 678. maddesi gereğince;Temsile yetkili olmadığı hâlde bir kişinin temsilcisi sıfatıyla bir poliçeye imzasını koyan kişi, o poliçeden dolayı bizzat sorumludur; bu poliçeyi ödediği takdirde, temsil olunduğu kabul edilen kişinin haiz olabileceği haklara sahip olur. Yetkisini aşan temsilci için de hüküm böyledir.Hukukî niteliği itibariyle ...,kambiyo senetlerine özgü teminat işlevi olan bir kambiyo taahhüdüdür. Türk Ticaret Kanunu’nun 702. maddesinin 1. fıkrasında aval verenin, kimin için taahhüt altına girmişse aynen onun gibi sorumlu olduğu düzenlenmiştir. Avalistin Türk Ticaret Kanunu’nun 724. maddesinin 1. fıkrası uyarınca hamile karşı müteselsil borçlu sıfatıyla sorumludur.
 
@@ -31,6 +33,8 @@ Hemen belirtmek gerekir ki, aval veren kişinin teminat altına aldığı borç,
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 25/04/2022 tarih ve 2020/552 E. 2022/281 K. sayılı kararına karşı davacı vekil tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2025/157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120039400)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava; taraflar arasındaki kat karşılığı inşaat sözleşmesinden kaynaklanan gecikme tazminatı ve eksik işler bedelinin tahsili talebine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karara karşı davalılar vekili tarafından istinaf talebinde bulunulmuştur.Davacı arsa maliki vekili; taraflar arasında, Kadıköy ...
 Noterliği'nin 25/01/2005 tarih ... yevmiye sayılı Düzenleme Şeklinde Gayrimenkul Satış Vaadi Kat Karşılığı İnşaat Yapım Sözleşmesinin akdedildiğini, davalı ...'nun sözleşmeyi kefil sıfatı ile imzaladığını, sözleşme ile yapılacak villaların %30'unun arsa sahibine, %70'inin yükleniciye ait olmasına karar verildiğini, davalı şirketin hiçbir haklı nedene dayanmadan; projeleri ve inşaat ruhsatının arsa sahiplerince kendilerine hazır olarak teslim edilmiş olmasına rağmen, işi sözleşmede öngörülen 24 aylık sürede tamamlamadığını, bu durumun 15/09/2007 tarihli durum değerlendirme raporu ile sabit olduğunu, sözleşmenin 9/C maddesinde, villaların inşaatının süresinde bitirilmediği takdirde, ilk 6 aylık için villa başına her ay 1.000,00 USD, ikinci 6 ay için 1.500,00 USD 'nin arsa sahiplerine müteahhit firma tarafından ödeneceği, ödemede temerrüte düşülmesi halinde ABD doları bazında %1 ve TL bazında da %10 gecikme faizinin uygulanacağının kararlaştırıldığını, inşaatın bitirilmesi için 4 yıl daha beklenmesine rağmen işin bitirilmemesi üzerine; Beyoğlu ...
@@ -82,6 +86,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 17. HD 2025/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105253500)
+
 İLK DERECE MAHKEMESİ KARARI Bakırköy 1 Asliye Ticaret Mahkemesi'nin 2023/608 esas ve 2023/1209 karar sayılı ilamı ile yetkisizlik kararı verilerek dosyanın İstanbul Anadolu Nöbetçi Asliye Ticaret Mahkemesine gönderildiği ve İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2024/78 esasını aldığı, bu mahkemenin 30/01/2024 tarihli kararı uyarınca mahkemelerinin yetkisizliğine karar verildiği anlaşılmıştır.
 
 …
@@ -96,6 +102,8 @@ Baskı, sh. 148) Somut uyuşmazlıkta, davacıların dosyaya sunulu ön projeler
 
 ## İstanbul BAM 45. HD 2025/16 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105818200)
+
 Şubesi nezdindeki ... numaralı EURO hesabına, “Borç Olarak Gönderilen. Verilen Borcun 32/34 Tebliğ 13. Maddesi Uyarınca” açıklamasıyla 14.03.2022 tarihinde 100.000,00 EURO yatırıldığı anlaşıldığı, davacı banka tarafından söz konusu tutarın 18.03.2022 tarihinde davalı şirketin davacı banka ...
 Şubesinde mevcut ... numaralı EURO hesabına aktarıldığı, aynı tarihte de TL‘ye çevrilerek elde edilen 1.622.919,50 TL‘nin hesapta mevcut 1,27 TL ile birlikte, 1.521.483,27 TL ‘sinin takip tahsilatı, 101.437,50 TL'sinin ise KGF Tahsilatı, adı altında davalı firmanın takip borçlarına mahsup edildiği, davalı şirketin, mahkemenin 22/04/2021 tarih ve 2021/242 E., 2021/533 K. sayılı (kesinleşen) kararına göre ilk taksit ödemesinin yapılacağı tarihte, bankanın zaten taksit tutarını aşar bir şekilde tahsilat yaptığı gerekçesiyle davacı bankaya herhangi bir taksit ödemesi gerçekleştirmediği anlaşıldığı,Davalı ... şirketinin konkordato projesine olumlu oy veren davacı banka, kefil ...’a konkordatodan bağımsız bir şekilde müracaat edebilmek için İİK m.303, f.2’de öngörülen prosedürü yerine getirdiği, bu nedenle davacı banka, davalı ... şirketinin tasdik edilen konkordato projesinden bağımsız bir şekilde kefil ...’a müracaat etme hakkına sabit olduğu, yukarıda açıklandığı üzere, davacı banka, kefil...’ın kendi hesabına yatırdığı 100 bin EURO’yu davalı ... şirketinin hesaplarına virmanlamış ve sonrasında EURO bakiyeyi TL’ye çevirerek davalı ... şirketinin kredi borçlarından mahsup ettiği,
 davacı bankanın kredi tahsilatına konu ettiği 100 bin EURO kefil ...’ın hesaplarından alındığından ve davacı banka İİK m.303, f.2’de öngörülen prosedürü işletmesine bağlı olarak kefil ...’a tasdik edilen konkordato projesinden bağımsız bir şekilde müracaat hakkına sahip olduğundan, davalı şirketin, davacı bankanın kefil...’dan yaptığı tahsilatı gerekçe göstererek konkordato 1. taksit ödemesini gerçekleştirmemesi dayanaksız olduğu, dolayısıyla, davacı banka yönünden İİK m.308/e uyarınca konkordatonun kısmen feshi koşulları oluştuğu" yönünde tespit ve değerlendirmede bulunmuşlardır.Davalı şirket vekili her ne kadar davacı bankanın, kefil ...'ın hesabına gelen bir bedeli, davalı şirketin borcuna mahsup ettiğini ileri sürmüş ise de davacının bankanın, kefil ... hesabına yatırılan 100.000,00 Euro'nun, davalı firmanın borcuna istinaden mapsup edildiğine ilişkin açıkça bir ikrarı bulunmamaktadır.
@@ -106,6 +114,8 @@ Taksit alacağı ödenmediğinden davacı banka yönünden konkordatonun kısmen
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/2353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105997300)
 
 Davalı vekili cevap dilekçesinde özetle; hukuki dayanaktan yoksun davanın reddinin gerektiğini, asıl borçlu ... Temizlik ...
 
@@ -127,6 +137,8 @@ sözleşmede ilk sözleşmeye kefil olan kefilin imzasının bulunmaması halind
 
 ## Adana BAM 9. HD 2024/2345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109369800)
+
 Davacı vekili dava dilekçesi ile; müvekkil bankanın ... Şubesi ile borçlu ... arasında Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi'ne istinaden ... nolu taksitli ticari kredi ve ... nolu ticari kredili mevcduat kredisi, bankacılık hizmetleri sözleşmesine istinaden ise kredi kartı açıldığı ve kullandırıldığını, borçlu ile imzalanan sözleşmeler uyarınca kullandırılan kredilerin geri ödenmemesi üzerine ....Noterliği'nin 07/03/2019 tarih, ... yevmiye nolu ve ... yevmiye numaralı ihtarnamesi keşide edilerek takibe ve davaya konu borcun ödenmesinin ihtar edildiğini, ihtarnamelere rağmen borçluların borçlarını ödenmediği ve müvekkili bankanın alacağının muaccel hale geldiğini, müvekkil banka alacağının ödenmemesi üzerine asıl borçlu ... ile müteselsil kefili ... hakkında, müvekkil banka alacağının tahsili için
 
 ....
@@ -142,9 +154,13 @@ anlaşılmıştır.
 
 ## İstanbul BAM 18. HD 2024/2295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084457500)
+
 Şti. ve kefili davalı ... olan Mahkememizin 2024/ 96 Esas sayılı davasında iptali istenen bononun dayanağı sözleşmenin hukuken geçersizliği ile geçersiz sayılan sözleşme uyarınca keşide edilmiş olması nedeniyle bononun da iptaline karar verilmesi talebiyle dava konusu edildiği, ...'ın talebine binaen verilen ihtiyati tedbir kararının bonoyu kefil olarak imzalamak zorunda kalan bononun kefili davalı ... yönünden de verilmesinin gerektiği, Mahkememizin 24.01.2024 tarihli 2024/16 Değişik İş sayılı kararı ile davalının geçersiz sayılan bonodaki geçersiz kefilliğinin bulunduğu, talebe konu 31/12/2023 vade tarihli 2.000.000,00 TL bedelli bono kapsamında karşı taraf tarafından yapılacak olan icra takiplerinin durdurulmasına karar verildiği, bu nedenlerle davalı ... aleyhinde hukuken geçersiz sayılan sözleşme ve 31.12.2023 vade tarihli 2.000.000,00 TL bedelli, keşidecisi ..., lehdarı davalı ... Şti. Ve kefili davalı ... olan, Mahkememizin 2024/ 96 Esas sayılı davası ile iptali istenen bononun hükümsüz olduğunun, dava konusu hükümsüz sayılan bonodaki davalının kefilliğinin de hukuken geçersiz sayılarak iptaline ve geçersiz sayılmasına, Tekirdağ İcra Dairesinin ...
 
 ## İzmir BAM 20. HD 2024/1978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109101100)
 
 Davalılar ... ve ... vekili cevap dilekçesinde özetle; haksız ve hukuki mesnetten yoksun davanın reddi gerektiğini, şöyle ki; müvekkili ...'nın, kefil olduğu borcu ödediğini, alacaklı bankanın faizli anapara borcuna karşılık, yasa dışı biçimde faizin faizi uygulamasına giriştiğini, sözde kat ihtarından sonra da iki kez tahsilat yapan (dekontları ekte bulunan) alacaklı bankanın iyi niyetinden söz etmenin olanaklı olmadığını, müvekkillerinin davacı banka tarafından mağdur edildiğini, hukuka aykırı ihtiyati haciz işlemleri ile muhatap olunmasına sebebiyet verildiğini, banka dekontlarıyla borcun bulunmadığına ilişkin ödeme olgusu da ortaya konulmuş iken davalı banka tarafından işbu davanın ikamesinde hukuki dayanağın olmadığını beyanla, davanın reddine, hukuka aykırı icra takibi nedeniyle davacı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/5 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867248900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı şirketin ve dava dışı ... A.Ş.'nin kurucu ortağı olduğunu, müvekkilinin davalı şirketin ortağı olmasının tek sebebinin müvekkilinin kurucu ortağı olduğu dava dışı ... A.Ş. tarafından imal edilen ürünlerin davalı şirket tarafından pazarlanması olduğunu, buna karşılık davalı şirketin kuruluş amacına aykırı olarak dava dışı ...
 
 …
@@ -36,6 +38,8 @@ AŞ'nin uyuşmazlık dönemi olan 2012 yılından birleşen davada dava tarihi 1
 A.Ş. ye 234.642,21 TL borçlu olduğunun belirlendiği, iki şirket arasındaki ticari ilişkilerin 2013 yılında ciddi bir azalmaya uğramiş olup 2014 yılında ise tamamen bittiği, diğer taraftan ... ... A.Ş. nin diğer müşterilerinden olan dava dışı ... ... San. Tic. Ltd. Şti. ile olan ticari ilişkileri de 2013 yılında ciddi bir azalmaya uğradığı, davalı ... ... A.Ş. 2013 yılından itibaren satışlarının ve karının ciddi miktarda düştüğü, davacı şirketin 2013 yılından itibaren aralarındaki alım-satım miktarının ve karının düşmesindeki esas etkenin ticari ve ekonomık şarîlardan kaynaklandığı, davalının sır saklama yükümlülüğünü ve rekabet yasağını ihlal ettiğinin somut olarak ispatlanamadığı, gerek davacı şirketin gerekse dava dışı ... AŞ ile. ... ..Ltd. Şti'nin aynı yıllarda satışlarının düşerek azaldığı, bunun sebebinin de ekonomik ve ticari şartlardan kaynaklandığı bildirilmiştir.
 
 ## İstanbul BAM 13. HD 2022/1586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826080200)
 
 Hâkim, aşırı nitelikteki rekabet yasağını, bütün durum ve koşulları serbestçe değerlendirmek ve işverenin üstlenmiş olabileceği karşı edimi de hakkaniyete uygun biçimde göz önünde tutmak suretiyle, kapsamı veya süresi bakımından sınırlayabilir. Somut olay değerlendirildiğinde; taraflar arasındaki sözleşmede rekabet yasağına ilişkin bir kayıt bulunmadığı taraflar arsındaki sözleşmenin incelenmesinden ve davacı vekilinin beyanından anlaşılmaktadır. Dolayısıyla davacı şirketin TBK'nın 444. maddesine göre rekabet yasağı kaydına dayanarak tazminat talep etme imkanı davalılar ... ve ...'dan bulunmamaktadır. Davacı taraf, davalılardan ...'in bilerek ve isteyerek ... ve ... firmalarının müşteri porföyünden yanlış yönlendirme yaparak çıkarılması iddiasını ileri sürmüşse de bu iddiasına ilişkin mail yazışmaları delil olarak dosyaya ibraz etmiştir. Davacı şirketin kendisinin yazdığı bir mailin tek başına, davalı ...'in bilerek ve isteyerek şirkete zarar verici eylem yürüttüğünün ortaya konulması için yeterli değildir.
 Davacı kayıp konteynerlerin davalı ...'in talimatıyla davalı şirkete tahsis edildiğini ve eski çalışanlarının müşterilerini katmak yoluyla onlardan aldığı bilgi ve sırları paylaşarak haksız rekabet yapılmasını iddia etmişse de bu hususta tanık ...un konteyner depolama ve kiralama işi yaptığını, davacıya ait bir konteynırın maddi hata ile ...'a kiralanmış olduğunu, daha sonra durum anlaşılınca bunun kira bedelinin ...'dan alındığını ve davacıya ödendiğini beyan etmiştir. Dosya kapsamına celp edilen ... ile davalılar arasındaki faturalar ve yazışmalar incelendiğinde; davacının dava dışı ... firmasına konteyner kirası ve ardiye bedeli adı altında fatura kestiği, dava dışı şirketin davalı ...şirketine konteyner kira bedeli adı altında faturalar düzenlediği, faturaların açıklama bölümlerinde yer alan konteyner kirası ifadelerinin yanında "... kodunu faturalarda ortak kod olarak görüldüğü, bu kodun konteynerın sahibini gösteren uluslararası taşıma kodu olmasının muhtemeldir. Davacıya ait bir konteynerın onun rızası olmadan davalılardan ...tarafından kullanıldığı sabittir.
@@ -57,6 +61,8 @@ Mahkeme istinafa konu kararında özetle; sır saklama yükümlülüğüne iliş
 
 ## İstanbul BAM 17. HD 2022/1257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822908900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, iddia, savunma ve bilirkişi raporuna göre; davacıların ret oyu kullanıp tutanağın sonunda muhalefet şerhini tutanağa yazdırdıkları, tutanağın 5. maddesinde kapalı otoparkların yapımı konusunda önceden yapılan üçlü protokolün işlemesine mani olan ve İstanbul Anadolu 2.
 
 …
@@ -66,6 +72,8 @@ Ortakların bireysel olarak kullanabileceği hakları, ortaklıktan çıkma hakk
 
 ## İstanbul BAM 3. HD 2021/2468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686340100)
+
 Bu düzenleme şöyledir:“Yönetim yetkisi olmasa bile, her ortağın, ortaklığın işleyişi hakkında bilgi alma, defter ve kayıtlarını inceleme, bunlardan örnek alma ve mali durumu hakkında özet çıkarma hakkı vardır. Aksine sözleşmeler kesin olarak hükümsüzdür ” Doktrinde hakim olan görüşe göre " denetleme hakkı öyle mutlak bir ortaklık hakkıdır ki, ortak kendisine düşen sözleşmesel yükümlülüklerini, örneğin sermaye koyma borcunu yerine getirmemiş olsa bile, yine de bu hakkını kullanabilir.. Ayrıca, ortağın denetleme hakkını kullanması bakımından belli bir bilgiyi edinmek hususundaki özel menfaatini ispat etmesine gerek yoktur. Bu itibarla ortak, özel bir ekonomik ve hukuki menfaatini ispat etmesine gerek olmaksızın, denetleme hakkını kullanabilir. Davada davacı ortağın denetleme hakkı bakımından özel bir menfaatini ispat etmesine gerek yoktur. Onun adi ortaklık ilişkisini ve bu ilişkide ortak sıfatına sahip olduğunu ispat etmesi yeterlidir. Buna karşılık idarecilerinse denetleme hakkının sınırlandırılması veya reddedilmesini haklı kılan sebepleri ispat etmeleri gerekir.
 Bu şekilde verilen mahkeme kararına denetleme hakkının yükümlüleri ister uzman tarafından temsilen denetleme hakkı kullanılsın, isterse uzmandan ortak yardımcı olarak yararlansın, uzman genellikle yasal olarak sır saklamakla yükümlü olacağı için, onun denetleme sırasında öğrendiği sırları ifşa etmek suretiyle sır saklama yükümünü ihlal etmesi durumunda, o uzman için özel kanunda bu yükümlülüğün ihlali için düzenlenen yaptırımlar varsa, bunlar uygulama alanı bulur. Ayrıca ortaklık da bu uzmana karşı TBK 49 çerçevesinde başvurarak ortaya çıkan zararlarının tazminini isteyebilir. 3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’nun 43. maddesi gereğince sır saklamakla yükümlüdürler. Şayet ortaklar uzmanın şahsında anlaşamazlarsa, bu durumda mahkemeye atama için başvurabilirler. şekilde temsilen veya yardımcı olarak uzmanı atayan ortağın da bu uzmanın sır saklama yükümünü ihlali nedeniyle ortaya çıkan zararlardan dolayı TBK 116’ya göre, sorumluluğu söz konusu olabilir.
 
@@ -73,6 +81,8 @@ Söz konusu uzman icra ettiği meslek gereğince bu yükümlülüğe tabiyse, or
 Şu halde, mahkemece dosyaya sunulan ihtarnamelerden denetleme hakkının kullanılamadığı anlaşılmasına göre davacının faydalanacağı uzmanın kimliğini sorarak kanunen sır saklama yükümlülüğü taşıyan kişi olması durumunda denetleme ve örnek hakkı tanınması, sır saklama yükümlülüğü olmayan kişiyse gizlilik sözleşmesinin imzalanmamasının bu durumda değerlendirilmesi, tarafların uzman konusunda anlaşıp anlaşamadıklarının tespit ile anlaşamamaları halinde gerektiğinde uzmanı kendisi belirleme suretiyle karar verilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya uygun değildir. Bu itibarla; davacının istinaf başvurusunun kabulü ile, ilk derece mahkeme kararının HMK 353/1-b-2 maddesi uyarınca düzeltilerek, yeniden esas hakkında; "davanın kabulü ile davacı tarafa dava konusu adi ortaklığa ait defter kayıtlarının inceleme ve örnek alma konusunda yetki verilmesine" dair aşağıdaki şekilde karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 14. HD 2021/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715404700)
 
 …
 
@@ -89,6 +99,8 @@ Sözleşmenin "diğer şartlar " başlıklı 4.maddesinin incelenmesinde; person
 
 ## İstanbul BAM 3. HD 2020/1368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608002600)
+
 İle 14.01.2008 tarihli temlik sözleşmesinin düzenlenerek Bakırköy ...İcra Müdürlüğü'nün ... , ... esas ve İstanbul ...İcra Müdürlüğü'nün ... esas sayılı takip dosyalarındaki alacakların temlik alındığını, fabrikanın Bakırköy ...İcra Müdürlüğü'nün ... esas sayılı takip dosyası ile cebri icra yolu ile satıldığını ve müvekkilinin başka alıcı çıkmaması nedeni ile kiracı olduğu taşınmazı ihale yolu ile satın alındığını, müvekkilinin 06.12.2004 tarihli Finansal Yeniden Yapılandırma Sözleşmesinde herhangi bir taahhüdünün bulunmadığını, bulunmadığı gibi davaya dayanak yapılan 20.10.2007 tarihli protolonünün müvekkili tarafından imzalanmadığı, daha önce aynı protokol nedeni ile şirketin diğer ortağı tarafından açılan Bakırköy 8ATM'nin 2012/97 esas sayılı davasının red edilerek kesinleştiğini, davanın fotokopi belgeye dayalı olarak açıldığını, belgenin üretilmiş olmasının ihtamal dahilinde olduğunu, aslı ibraz edilmeyen fotokopi üzerinden imza incelemesi yapılamayacağı gibi böyle bir belgenin yazılı delil başlangıcı dahi olamayacağını savunarak davanın reddine karar verilmesini talep etmiştir. İlk derece mahkemesi tarafından yapılan yargılama sonunda;
 " dava, 20.10.2007 tarihli protoklden kaynaklanan alacağın tahsili istemine ilişkindir.Mahkememizce verilen kesin süreye rağmen davacı yan protokol aslını ibraz etmeyerek, protokol aslının davalı vekili Avukat ...'de olduğunu ileri sürmüştür. Mahkememizce HMK.221. Maddesi gereğince 3. Kişiye muhtıra çıkarılmış, 3. Kişinin 06.11.2017 tarihli dilekçesi ile protokol aslının kendisinde bulunmadığını beyan etmesi karşısında protokol aslı elde edilememiştir. 1136 sayılı kanunun 36. Maddesi dikkate alınarak 3. Kişinin avukatlık mesleğini icra etmesi nedeni ile tanık olarak dinlenmesine gerek görülmemiştir. Davacı vekili, protokolün davalı şirket adına ... tarafından imzalandığını ileri sürerek anılan kişinin imza yönünden isticvabını talep etmesi karşısında, ...'ın 2011 yılında şirketteki payını 3. Kişiye devir ederek şirket ortaklığından ayrılması ve bu hususun şirket pay defterine işlenerek ticaret sicilinde ilan edilmesi karşısında anılan kişinin şirketi temsil ve ilzam yetkisinin bulunmaması karşısında HMK.'nın 170./1.
 
@@ -96,6 +108,8 @@ Maddesi gereğince ...'ın isticvap edilemeyeceği sonucuna varılarak davacı t
 Diğer yandan, aynı sözleşme kapsamında davacı şirketin diğer ortağı tarafından başlatılan takip üzerine davalının takibe itiraz ettiği, itirazın iptali sağlamak amacı ile Bakırköy 8.ATM'nin 2012/97 esas sayılı dava dosyasında temlik alan tarafından açılan davanın benzer gerekçeler ile reddine ilişkin kararın kesinleştiği, belirtilen kararın dosyadaki tarafların aynı olmaması nedeni ile kesin hüküm oluşturmamasına rağmen dosyamız açısından güçlü delil olduğu" gerekçesiyle davanın reddine karar verilmiştir. sunucuna varılarak davacının kanıtlanmayan davasının reddine ilişkin aşağıdaki şekilde Karara karşı davacı tarafça istinaf kanun yoluna başvurulmuştur.
 
 ## İstanbul BAM 13. HD 2020/672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585307400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk derece Mahkemesi 28/05/2019 tarih ve 2018/573 Esas - 2019/208 Karar sayılı kararında; " ... davalıların iddia edilen eylemlerinin iş akdi sürerken meydana gelmiş olması iş akdinin fiilen davalıların bu eylemlerinden sonra sonlandırıldığı anlaşılmakta olup uyuşmazlığın iş ilişkisinden ve iş sözleşmesinin yüklediği sır saklama ve özen ve sadakat borcu ile rekabet yasağına aykırılık iddiasından kaynaklandığından mahkememizin görevsiz olduğu kanaatine varılmıştır...."gerekçesi ile; ''1-Davacının davasının HMK 114/1-c ve 115/2 maddesi gereğince görev dava şartı yokluğundan USULDEN REDDİNE, 2-Görevli mahkemenin İSTANBUL İŞ MAHKEMESİ olduğuna,'' karar verilmiş ve karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
 

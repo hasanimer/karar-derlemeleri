@@ -36,6 +36,8 @@ Bu sebeple bankacı bilirkişilerin 26/07/2012 tarihli kredi genel sözleşmesin
 
 ## İstanbul BAM 17. HD 2018/2229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457240000)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkil bankanın Ankara Şubesi ile davalı kredi borçlusu/lehtarı ... ve San. A.Ş. arasında Genel Kredi Sözleşmesi ve Bankacılık İşlemleri Sözleşmesi akdedildiğini, diğer davalı/kefillerinde bu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıklarını, davalı şirket lehine 1.125.000.-TL ve 7.100.-TL tutarında 2 adet teminat mektubu verildiğini, bu mektupların halen meri olduklarını, ayrıca davalı şirkete çek karnesi verildiğini, genel kredi sözleşmesinin 31.2/e-2 m. uyarınca bankanın depo talebinde bulunma hak ve yetkisinin bulunduğunu, Genel Kredi Sözleşmesinin verdiği yetkiye istinaden Ankara ...
 
 …
@@ -52,6 +54,8 @@ Bu nedenle mahkemece, davalı şirket ile kefillere ilişkin davaların tefrik e
 
 ## İstanbul BAM 13. HD 2018/1074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454568200)
+
 Davacı vekili dava dilekçesi ile, davalılardan ...'in 12/05/2011 ile 25/06/2015 tarihleri arasında müvekkili şirketi temsil ve imzaya yetkili olduğunu, 25/06/2015 tarihinde istifa ettiğini, bu davalının imza yetkisine haiz olmadığı tariihte imza yetkisinin bulunduğu tarihi esas alan tarih yazılmak suretiyle 5 adet senedi düzenleyip eski şirket kaşesini kullanarak diğer davalı ...'ye verdiğini, davalı ...'nin de bu senetlere dayanarak müvekkili hakkında kefil sıfatı ile icra takibi başlattığını, müvekkili şirketin takip konusu alacağa ilişkin hiç bir mal veya hizmet alım satımı olmadığını ileri sürerek, davanın kabulü ile müvekkili şirketin borçlu olmadığının tespitine %20 den aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili cevap dilekçesi ile, davacının dilekçesinde de belirttiği üzere davacı şirketin takibe konu senetleri kefil sıfatı ile imzaladığını, zaten müvekkilinin, davacıdan olan alacağının ticari bir ilişkiden kaynaklandığını ileri sürmediğini, davacı şirketin senet üzerindeki imzasının kefil sıfatı ile atılmış olduğu konusunda taraflar arasında bir ihtilaf olmadığından dolayı davacı şirketin ticari defterleri üzerinde inceleme yapılmasının hiçbir sonuç doğurmayacağını, davacı şirketin ortakları arasında bir ihtilaf mevcut olduğunu ancak ortaklar arasındaki ihtilafın müvekkiline karşı ileri sürülmesinin mümkün olmadığını, senetler üzerindeki davacı şirketin kefil sıfatı ile imzasının şirket yetkilisi tarafından atıldığını, davacının hukuken müvekkiline borçlu olduğunu, açılan davanın yalnızca borçtan kaçmaya ve zaman kazanmaya yönelik olduğunu savunarak, davanın reddi ile davacı aleyhine %20 den az olmamak üzere tazminata hükmedilmesini talep etmiştir.
@@ -66,6 +70,8 @@ işletme konusu dışında kendi şahsi borcu için senet düzenleyerek, davacı
 Davalı ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417460700)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, kredi sözleşmesi döneminde müteselsil kefil ...'nın eş rızasının alınmadığını, diğer davalı yönünden kefalet sözleşmesinin geçerli olduğu ,davalı ....hakkındaki davanın reddine, davalı ... yönünden açılan davanın kabulü ile, İstanbul ... İcra Dairesinin ... sayılı dosyasında davalı ...'nın vaki itirazının iptaline , 25.704-TL asıl alacak olmak üzere toplam 25.998,36- TL üzerinden devamına, alacağın %20 si üzerinden hesaplanan 5.199,67 -TL icra inkar tazminatının davalı .... 'dan tahsiline , davalıların kötüniyet tazminatı talebinin reddine karar verilmiştir.
 

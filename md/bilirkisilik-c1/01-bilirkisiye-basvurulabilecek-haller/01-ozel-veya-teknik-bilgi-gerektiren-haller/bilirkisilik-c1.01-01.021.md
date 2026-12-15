@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2013/3625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555561400)
+
 Davacı vekili, müvekkilinin trafik sigortacısı olduğu davalı adına kayıtlı aracı dava dışı sürücünün ehliyetsiz olarak kullanması sırasında 26.06.2009 tarihinde meydana gelen kazada, müvekkilinin diğer aracın kasko sigortacısına ödediği 11.952 TL tazminatın rücuen tahsili amacıyla başlatılan takibe davalının itiraz ettiğini ileri sürerek, itirazın iptalini ve % 40 inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı, araç kendi adına tescilli ise de kaza tarihinden önce sattığını savunarak, davanın reddini istemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle, davalının 
 
 ## Yargıtay 14. HD 2013/3530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647393400)
+
 Dava, iş makinası ile yaptırılan hafriyat çalışması sonucu oluşan komşuluk hukukuna aykırı davranışın giderilmesi isteğine ilişkindir.
 
 Davalı, kot farkı ve eğimin doğal etkenlerle oluştuğunu davanın reddini savunmuştur.
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2013/2958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259598000)
+
 Davacı dava dilekçesinde, davalının yaptığı Köylü sitesinde bulunan 26 nolu daire için 1993-1998 arası 925,00 TL ödediği halde 20.03.2003 tarihinde üçüncü kişiye sattığı ileri sürülerek öncelikle tapu iptali ve tescil olmadığı takdirde ödenen miktarın taşınmazın bedeline oranlanmak suretiyle bulunacak bedelin tahsili istenilmiş, mahkemece, davanın kısmen kabulü ile 4 517,66 TL’nin tahsili cihetine gidilmiş, hüküm, süresinde davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -67,6 +73,8 @@ HUMK.nun 275 ve onu izleyen (yeni HMK.266 md.) maddeleri gereğince çözümü �
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2013/2905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485369100)
 
 Davacılar vekili, müvekkillerinin murisinin davalı ....’ye ait otobüste yolcu iken aracın arıza yapması nedeniyle davalı ...’in sürücüsü olduğu araca yolcu ve bagajların nakledilmesi sırasında diğer davalıların işleteni ve sürücüsü oldukları tırın çarpması sonucu vefat ettiğini, bu nedenle müvekkillerinin manevi olarak zarara uğradıklarını ileri sürerek, davacı eş için ....000,00 TL, diğer davacıların her biri için ....000,00 TL olmak üzere toplam 100.000,00 TL manevi tazminatın temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -87,6 +95,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalılar vekillerinin temyiz itirazlar
 
 ## Yargıtay 15. HD 2013/2501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256174400)
+
 Dava, 818 Sayılı Borçlar Kanunu'nun 355 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmış olup, haksız olarak irat kaydedildiği iddia edilen teminat mektup bedelinin istirdadı istemine ilişkindir.
 
 …
@@ -96,6 +106,8 @@ Bu durumda çözümü özel ve teknik bilgiyi gerektirdiğinden mahkemece konusu
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/1778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527318300)
 
 Davacı vekili, müvekkiline kasko sigortalı araca, davalıların maliki ve sürücüsü olduğu aracın çarptığını, araçta meydana gelen 20.115,85 TL hasar bedelinin müvekkili tarafından sigortalıya ödendiğini, davalı tarafın trafik sigortası tarafından müvekkiline 17.500 TL ödeme yapıldığını, kazanın meydana gelmesinde davalı sürücünün tam kusurlu olduğunu iddia ederek TTK'nun 1301. maddesi uyarınca bakiye hasar bedeli 2.615,83 TL tazminatın ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 7. HD 2013/1032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407637500)
+
 Hemen belirtmek gerekir ki; yargılamada sağlıklı bir sonuca ulaşılması için özel ve teknik bilgiyi gerektiren konularda görüşüne başvurulan bilirkişilerin yargı denetimi konumunda bulunmayıp, görevlerinin mahkemelerce kendilerinden istenilen hususlarda rapor düzenlemekle sınırlı olduğu, bilirkişi görüşünün de hakimi bağlamadığı ve serbestçe takdir edileceği gibi hakimin takdirinin ve yargısının da Yargıtay tarafından denetleneceği kuşkusuzdur.
 
 …
@@ -118,6 +132,8 @@ Hemen belirtmek gerekir ki; yargılamada sağlıklı bir sonuca ulaşılması i�
 Mahkemece bozma kararına uyulduğu halde gerekleri tümü ile yerine getirilmeden yazılı şekilde hüküm kurulması isabetsiz, davalılardan ... Genel Müdürlüğünün temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün (2) numaralı bentte açıklanan nedenlerle BOZULMASINA peşin ödenen harcın istek halinde temyiz eden davalıya iadesine …
 
 ## Yargıtay 14. HD 2013/797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642364800)
 
 Davacı, davalının çatı katındaki dairesinin çatı saçak ve balkon sularını atık kanalına kaçak şekilde bağlaması nedeniyle taşan sulardan aynı apartmanın 1. katında bulunan dairesinin ve eşyalarının zarar gördüğünü ileri sürerek 7.500 TL tazminatın davalıdan tahsilini istemişlerdir.
 
@@ -139,6 +155,8 @@ SONUÇ: Temyiz itirazlarının yukarıda açıklanan nedenlerle kabulü ile hük
 
 ## Yargıtay 17. HD 2013/659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/252362100)
+
 Davacı vekili müvekkiline ait, davalıya kasko sigortalı aracın tek taraflı trafik kazası sonucu hasarlandığını, davalı ... şirketinin ... priminin ödenmemesi nedeniyle hasar bedelini tazmin etmediğini belirterek ....772,63 TL hasar tutarının kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, hasar miktarına itiraz ederek poliçe primleri ve peşinatının hasardan sonra ödendiğini ve bu sebeple sorumluluğun başlamamış olması nedeniyle davanın reddini savunmuştur.
@@ -153,6 +171,8 @@ SONUÇ : Yukarıda (...) nolu bentte açıklanan nedenlerle davalı vekilinin sa
 
 ## Yargıtay 11. HD 2013/461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/250769200)
+
 Davacı vekili, davalı şirketin 17. ve 19.sınıflar için 2009/20326 sayılı "..." ibareli marka başvurusu üzerine müvekkilinin "..." ibareli markalarını dayanak göstererek yaptığı itirazın TPE YİDK tarafından nihai olarak reddedildiğini, oysa “..." ibaresinin tescili halinde müvekkiline ait "..." ibareli marka ile karışıklığa yol açacağını, müvekkiline ait "..." markasının tanınmışlığından ve itibarından haksız olarak yararlanacağını ve markanın itibarını zedeleyeceğini ileri sürerek, TPE YİDK’nun kararının iptaline, başvurunun tescil edilmesi halinde hükümsüzlüğünün tespiti ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
 
 Davalı TPE vekili, davanın reddini istemiştir.
@@ -164,6 +184,8 @@ O halde, mahkemece yukarıda açıklanan hususlar yeterince tartışılmaksızı
 SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekillerinin temyiz itirazlarının kabulü ile kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/251269400)
 
 Davacı vekili, müvekkili ile davalı arasında güvenli gelecek sigorta poliçesi düzenlendiğini, TSK'da uzman çavuş olarak görev yapan müvekkilinin OSAS hastalığına yakalandığını ve bu nedenle malulen emekli edildiğini, poliçe kapsamında kalan bu hastalığı için müvekkilinin davalı şirkete müracaat etmesine rağmen kendisine herhangi bir ödeme yapılmadığını ileri sürerek, 10.000 TL'nin 28.03.2007 tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -181,6 +203,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2013/106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/244919300)
+
 Davacı vekili, müvekkiline ait işyerinin davalı tarafından "İşyeri Paket Sigorta Poliçesi" ile sigortalandığını, rögarın tıkanıp sigortalı işyerinde su basmasına sebep olduğunu, bir kısım kumaş ve giysilerin hasar gördüğünü ileri sürerek 12.000,00 TL sigorta tazminatının davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, hasarın teminat dışında kaldığını, talep edilen hasar bedelinin fahiş olduğunu, davacının zararını fatura dışında satıcı firmaların defter ve dayanak belgeleri ile de ispatlaması gerektiğini savunarak davanın reddini istemiştir.
@@ -195,6 +219,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 12. HD 2012/30003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60608300)
+
 Takibe dayanak senet aslının incelenmesinde, çıplak gözle vade tarihi 12.12.2008 olarak görülüyor ise de 8 rakamı üzerinde git gel olduğu açıkça anlaşıldığından vade tarihindeki bu görüntünün tahrifat niteliğinde olup olmadığı, özel ve teknik bilgiyi gerektiren bir husus olup, bilirkişi incelemesi ile ortaya çıkacaktır.
 
 …
@@ -203,12 +229,16 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. CD 2012/28872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959097600)
+
 Gençlik ve Spor Genel Müdürlüğünün 29/08/2005 tarihli yazısında organizasyonda emniyet ve sağlıkla ilgili ( ambulans, doktor, vs) tedbirlerin il müdürlüklerince alınacağının belirtilmiş olması, Adıyaman Gençlik ve Spor müdürü olan ...nın yarışlarda can kurtaran ve tekne bulundurmadıklarını, sanıkların ise görevlerinin yarışmaların triatlon kurallarına uygun yapılıp yapılmadığını kontrol ve sonuçları ilan etmek olduğunu belirtmiş olmaları karşısında, cankurtaran ve yeteri kadar can simidinin bulunmamasınında ölümle neticelenen olayda etken olmasından dolayı ihmali görülen gençlik ve spor genel müdürlüğü görevlilerininde kusurlu olabileceği düşüncesinden haraketle boğulan yüzücülerle ilgili olarak triatlon yarışmalarına katılmaya uygun sportif eğitim alıp almadıkları, bu eğitimlerinin lisansa bağlanıp bağlanmadığı konusunda araştırma yapılmadan ve 5271 sayılı CMK'nın 63/1. maddesinde "çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verilebileceği” belirtilmiş olup hükme esas alınan bilirkişi raporunun makine, inşaat ve elektrik mühendislerinden oluşan iş güvenliği uzmanı heyet tarafından düzenlendiği, meydana gelen olayın
 spor müsabakasına ilişkin olması, işin spor konusunda teknik ve özel bir bilgiyi gerektirdiğinin anlaşılması karşısında, üniversitelerin ilgili kürsülerinden oluşturulacak bilirkişi heyetinden mütala alınması gerektiği gözetilmeden iş güvenliği uzmanlarında alınan rapor ile yetinilerek eksik inceleme ile hüküm tesisi, …
 
 Kanuna aykırı, sanık ... müdafi, sanık ... müdafi ve sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 3. HD 2012/24784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476890200)
 
 Noterlik Yasasının 162.maddesi uyarınca, noterlerin zarardan sorumlu tutulabilmeleri için kusurlu olmalarının gerekmediği tartışmasızdır. Diğer bir anlatımla, tüm kusursuz sorumluluk hallerinde olduğu üzere, zarar gören, davalının kusurunu kanıtlamak zorunda değildir. Kusursuz sorumluluğun, kusurlu sorumluluktan tek farkı bu noktada toplanmaktadır. Bu bağlamda, zarar gören kusurlu sorumlulukta olduğu üzere zararını, zararla eylem arasındaki uygun illiyet bağını kanıtlamak zorundadır. Kusursuz sorumluluğun tüm hallerinde, uygun illiyet bağının zarar görenin veya 3.kişinin ağır kusuru ile beklenmeyen bir halin varlığı durumunda kesileceği, teoride ve yargısal kararlarda kabul edilmiş bulunmaktadır.
 Aksi halde risk veya şart nazariyesi öne çıkacak ve zararın varolduğu her halde, kusursuz sorumlu olanın sorumluluğu yoluna gidilecektir ki, böyle bir sonuç hukukumuzda kabul edilmemiştir.Somut olayda; ... 'da ... plakalı aracın 27.02.2008'de çalındığı, bu araca ... ismini kullanan birisinin ... plakalı aracın motor ve şase numarasını bastırdığı, gerçek ... 'un kimlik bilgilerini temin ederek aracı noterde ... 'e (davacı şirket yetkilisi) sattığı, eski plakanın 2... yeni plakanın ... olduğu, ... 'de gerçek ... 'un aracını ... ''a sattığı, araç kaydının araştırıldığında tüm evrakların ... 'e ... plakalı araca gittiğinin anlaşıldığı, bu aracın incelenmesinde motor ve şasideki Orijinal rakamların kazılarak ... plakalı aracın numaralarının basıldığı, ... iken ... yapıldığı, ... ismini kullanan kişi hakkında sahtecilik ve dolandırıcılık suçlarından soruşturma yapıldığı, soruşturma dosyasına sunulan01.05.2008 tarihli ...
@@ -220,6 +250,8 @@ Mahkemece bu yönler üzerinde durulmadan yazılı şekilde davanın tümden red
 
 ## Yargıtay 3. HD 2012/23083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491369500)
+
 Davacı vekili; davacının...köyü 704 parsel sayılı taşınmazda yaklaşık 240 dekar hissesinden 160 dekar yer kullandığını, ve 1786 numaralı parselde 161 dekar hissesi bulunduğu halde hiç kullanamadığını, davacının hisselerinin davalılar tarafından haksız şekilde tasarruf edildiğini, başkalarına kiraya verip haksız kazanç elde ettiklerini belirterek fazlaya dair hakları saklı kalmak kaydıyla 2003-2004-2005-2006 ve 2007 yıllarına ait toplam 15.000,00-TL. ecrimisil bedelinin yasal faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -230,6 +262,8 @@ O halde, mahallinde her iki taşınmaz başında yeniden bilirkişi ile keşif y
 
 ## Yargıtay 3. HD 2012/22543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487634000)
+
 Bilindiği üzere, Türk yargı sisteminde hâkim kendiliğinden bir davayı inceleyip, uyuşmazlığı çözemez. Bunun kaçınılmaz sonucu olarak da, hâkim tarafların istekleri (taraflarca hazırlama ilkesi) ile bağlı tutulmuştur(HUMK m.72, 75, HMK. m. 24,25). Taraflarca hazırlama ilkesinin uygulandığı davalarda deliller kural olarak taraflarca gösterilir; hâkim delillere kendiliğinden başvuramaz. Ancak, hâkim bilirkişi deliline kendiliğinden (resen) başvurabilir(HUMK. m.275, HMK. m. 266).
 
 Bundan başka hâkim, davanın her safhasında, iki tarafın iddiaları sınırları dâhilinde olmak üzere, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında tarafları dinleyebilir ve gerekli delillerin gösterilmesini ve verilmesini emredebilir(HUMK. m. 75/3, HMK. m 31 - Prof. Dr. Baki Kuru; Hukuk Muhakemeleri Usulü, Baskı: İstanbul 2001, Cilt:2 Sf: 1922).Davada, mirasbırakanın vasiyetnameyi düzenlediği tarihte fiil ehliyetinin bulunmadığı ileri sürülmüştür. Fiil ehliyeti yokluğu; yaş küçüklüğü, akıl hastalığı, akıl zayıflığı, sarhoşluk gibi salt biyolojik nedenlere değil, aynı zamanda bilinç, idrak, irade gibi psikolojik unsurlara da bağlı olduğundan, akıl hastalığı, akıl zayıflığı gibi biyolojik ve buna bağlı psikolojik nedenlerin belirlenmesi, çok zaman hâkimlik mesleğinin dışında özel ve teknik bilgi gerektirmektedir.Hele fiil ehliyetinin nisbi bir kavram olması, kişiye, eylem ve işleme göre değişmesi bu yönde en yetkili sağlık kuruluşu olan Adli Tıp Kurumundan rapor alınmasını da zorunlu kılmaktadır. Esasen TMK. nun 409/2. maddesinde de, akıl hastalığı veya akıl zayıflığının bilirkişi raporu ile belirleneceği hüküm altına alınmıştır.
@@ -237,6 +271,8 @@ Bundan başka hâkim, davanın her safhasında, iki tarafın iddiaları sınırl
 Şu durumda, ehliyetsiz olduğu ileri sürülen mirasbırakanın vasiyetname tarihine yakın günlerde ve sonrasında tedavi görüp görmediği hususunda tarafların bilgisine başvurularak varsa doktor raporları, hasta müşahede kâğıtları ve film grafilerinin eksiksiz getirtilmesi, sonrasında işlem tarihinde mirasbırakanın fiil ehliyetinin olup olmadığının tesbiti için Adli Tıp Kurumundan rapor alınması ve oluşacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirmeye dayalı olarak davanın reddedilmesi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK. nun 428. maddesi gereğince BOZULMASINA ve şimdilik diğer yönlerin incelenmesine yer olmadığına …
 
 ## Yargıtay 11. HD 2012/21267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067241800)
 
 Davacılar vekili, KARMAP şirketi ile Ayvalı-Çoruh Hidro Elektrik Santrali Projesi ile ilgili olarak tahmini kamulaştırma bedellerinin tespiti ve raporlanmasına ilişkin anlaşmaya göre 1550 adet taşınmazın tespit ve raporlamasının yapılacağının kararlaştırıldığını, ilk etapta 30 parsele ilişkin raporlamanın yapılarak teslim edildiğini, ücretinin alındığını; daha sonra 319 adet taşınmazın tespiti ve raporlanmasının yapılarak bilgisayardan çıktı alınacak şekilde şirket bilgisayarına yine tüm 1550 adet taşınmazın da tespitinin yapıldığını ancak ikinci etapta yapılan 319 adet tespit ve raporlamanın kendilerinden izinsiz bir şekilde çoğaltılarak üzerlerine başka ziraat mühendislerinin isimlerinin yazıldığını ve diğer tespitlerinin de ücretlerini alamadıklarını ileri sürerek; FSEK 68 tazminatı ile diğer telif ücreti alacakları açısından 2.000,00 TL ve telif tazminatı olarak 6.000,00 TL'nın davalılardan müşterek ve müteselsilen tahsilini talep ve dava etmiş; ıslah dilekçesi ile müştemilat tespit bedeli talebini 59.960,00 TL'ye telif tazminatını ise 89.400,00 TL'ye yükseltmiştir.
 

@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2017/7590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377493500)
+
 Davacı vekili, genel kredi sözleşmesinden kaynaklanan alacaklarını tahsil için giriştikleri icra takibine dayalı kefillerin haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 Davalılar vekili cevap dilekçesinde, dava konusu teminat mektuplarının muhatabı asıl borçlu şirketin iflasının açıldığını, davacı bankanın alacağını iflas masasından talep etmesi gerektiğini, müvekkillerinin davacıyla imzaladığı kredi sözleşmesine göre herhangi bir borçları kalmadığını, alacağın zamanaşımına uğradığını, teminat mektuplarının toplam bedelinin 39.046, TL olduğu halde bankanın usul ve yasaya aykırı olarak mektup muhataplarına ödediği 182.451 TL'yi talep ettiğini, davacının kendi kusurlu davranışı sonucu uğradığı zararı müvekkillerinden tazmin etme yolunda olduğunu savunarak davanın reddini istemiştir.
@@ -35,6 +37,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 12. HD 2015/11065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396808400)
+
 Alacaklı banka tarafından, ipotek borçlusu vefat ettiğinden mirasçıları aleyhine, konut kredisi sözleşmesi nedeniyle düzenlenen gayrimenkul ipoteğinin paraya çevrilmesi yolu ile ilamlı takip başlatıldığı ,mirasçı aynı zamanda kredi sözleşmesinde kefil olan borçlu vekilinin borcun tüketici kredisinden kaynaklandığı, muaccel olup olmadığının değerlendirilmesi gerektiği,icra emrinde kefil olarak belirtilmiş olunmasının hukuka aykırı olduğunu, asıl borçlu ve teminatlara başvurulmadan kefilden borcun ifasının istenilemeyeceğini kendisine icra emri gönderilemeyeceğini ileri sürerek icra emrinin iptali aksi halde TMK 625.madde gereğince talikine karar verilmesi istemi ile icra mahkemesine başvurduğu,mahkemece istemin süre aşımı nedeni ile reddine karar verildiği anlaşılmaktadır.Borçlunun başvurusu İİK.nun 16/2. maddesi kapsamında şikayet niteliğinde olup, icra mahkemesine süresiz başvuru hakkı bulunmaktadır.
 
 …
@@ -42,6 +46,8 @@ Alacaklı banka tarafından, ipotek borçlusu vefat ettiğinden mirasçıları a
 tüketici kredisinden kaynaklanması halinde, borçlunun temerrüde düşüp düşmediği, alacağın muaccel olup olmadığı, ne miktarının tahsil edilebilir olduğu faiz miktar ve oranlarının tespiti, tüketici yasası koşullarında yargılama yapılmasını gerektirmekte olup, İİK.nun 68/b ve 150/ı maddelerinin tüketici kredilerinde uygulanma olanağı bulunmamaktadır. Alacağın varlığı ve miktarı 6502 sayılı Tüketici Kanunu kapsamında yargılama yapılmasını zorunlu kılar. Öte yandan kredi sözleşmesinin kefili aleyhine ipoteğin paraya çevrilmesi yolu ile takip başlatılamayacağından şikayetçinin bu sıfatla takipte borçlu gösterilmesi doğru değildir. Somut olayda, “Konut Finansmanı Sözleşmesi” kapsamında tüketici kredisi niteliğinde olan borca dayalı olarak ipoteğin paraya çevrilmesi yolu ile takibe geçilip borçluya İİK.nun 150/ı maddesi kapsamında icra emri gönderilmiştir.Şikayet süreye tabi olmayıp işin esasına girilerek yukarıda belirtilen ilke ve kurallar uyarınca bir karar verilmesi gerekirken süre aşımından red kararı verilmesi isabetsizdir. SONUÇ: Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2010/2499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814294500)
 
 Davacı vekili, müvekkili ile dava dışı ... arasında yapılan kredi kartı üyelik sözleşmesini davalının garanti eden sıfatıyla imzaladığını, bu nedenle dava dışı asıl borçlunun kredi kartı ile yaptığı harcamalardan davalının da sorumlu olduğu, alacağın tahsili için yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu ileri sürerek itirazın iptaline, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -92,6 +98,8 @@ Dava, itirazın iptali istemine ilişkindir.
 …
 
 ## İstanbul BAM 14. HD 2022/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785112700)
 
 Dosya içerisindeki 26.02.2019 tarihli kredi sözleşmesinde kredi limitinin 350.000 TL, asıl borçlunun ... olduğu, ...'in ise 350.000 TL brüt dahilinde müteselsil kefil sıfatıyla imzasının bulunduğu, yine ...'in söz konusu kredi borcu kapsamında kendisine ait bir taşınmazı ipotek verdiği görülmektedir. 08.09.2017 tarihli kredi sözleşmesinde; kredi limitinin 250.000 TL, asıl borçlunun ... olduğu, ...'in ise 500.000 TL brüt dahilinde müteselsil kefil sıfatıyla imzasının bulunduğu görülmektedir. Dosyada bulunan 14.09.2017 tarihli ipotek akit tablosunun incelenmesinde; banka alacağının müteselsil kefile ait ... Mahallesi, ... ada, ... parsel, ... arsa paylı, ... kat, ... no'lu taşınmaz üzerine, borçlu .... ile Banka arasında kullanılmış ve kullanılacak her türlü krediyle gerek kefalet ve garanti sözleşmeleri gerekse keşideci, ciranta ve/veya aval veren sıfatıyla kambiyo senetlerinden doğmuş ve doğabilecek borçlardan 340.000 TL'ye olan kısmı ile birinci derecede ipotekle teminat altına alındığı anlaşılmaktadır. İstanbul ... İcra Dairesinin ... Esas sayılı icra dosyasının incelenmesinde; takip tarihinin 11.02.2022 olduğu, alacaklının ...
 Bankası, borçluların ..., ..., takibe konu toplam alacağın 375.917,73 TL takip sebebinin 07.09.2017 ve 26.02.2019 tarihli genel kredi sözleşmeleri ile Ankara ...Noterliğinin 05.11.2011 tarihli ... yevmiye numaralı hesap kat ihtarnamesi şeklinde belirtildiği görülmüştür. İstanbul Gayrimenkul Satış İcra Dairesinin ... Esas sayılı icra dosyasının incelenmesinde; ipoteğin paraya çevrilmesi yolu ile yapılan takip tarihinin 04.02.2022 olduğu, alacaklının ... Bankası, borçluların ..., ... oldukları, takibe konu toplam alacağın 340.000 TL şeklinde gösterildiği ve verilen taşınmazın ... adına kayıtlı, Balıkesir ili Burhaniye ilçesi, ... Mahallesi, ... ada ... parsel , ... kat,... no'lu bağımsız dönüm olarak gösterildiği görülmektedir. İİK'nın 257/1. maddesi gereğince rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir.

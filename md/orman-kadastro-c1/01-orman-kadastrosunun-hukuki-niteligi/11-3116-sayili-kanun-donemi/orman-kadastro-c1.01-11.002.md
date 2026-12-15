@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2006/284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16049700)
+
 5- 1944 tarihli tahdit tutanaklarında çekişmeli taşınmaz üzerindeki orman örtüsü ile, bitişik Devlet Ormanları üzerindeki orman örtüsünün aynı olduğu açıklandığı gibi, bilirkişilerin uyguladığı, 1940 ve 1968 tarihli hava fotoğrafları ile 1957 tarihli memleket haritasında da çekişmeli taşınmaz üzerindeki orman bitki örtüsünün, bitişik Devlet Ormanlarındaki orman örtüsü ile aynı özellikte olduğunun bildirildiği, davacının 04.04.1997 tarihli dava dilekçesinde de davaya konu taşınmazın niteliğinin orman olduğu kabul edilmekle birlikte Devlet Ormanı olmayıp, tapulu özel orman olduğu ve 5658 sayılı Yasa hükümlerine göre iadeye tabi bulunduğunun iddia edildiği, bir an için bu iddianın doğruluğu kabul edilse bile 13.07.1945 tarihinde yürürlüğe giren 4785 sayılı Yasa'nın 1. maddesinin "Bu kanunun yürürlüğe girdiği tarihte varolan gerçek veya tüzel özel kişilere, vakıflara ve köy, belediye, özel idare kamu tüzel kişilerine ilişkin bütün ormanlar bu kanun gereğince devletleştirilmiştir.
 Bu ormanlar hiçbir işlem ve bildirime lüzum olmaksızın Devlete geçer." hükmü gereğince, yasanın yürürlüğe girdiği tarihte çekişmeli taşınmazın mülkiyetinin hiçbir bildirime gerek olmadan Devlete geçtiği, 3116 sayılı Yasa hükümlerine göre 1944 yılında Devlet ormanlarının tahdidi yapılırken çekişmeli taşınmaz da bitişikteki ormanlar gibi Devlet Ormanı olarak tahdit edildiği halde sonradan "... tapu senediyle tasarruf iddia edilmiş olduğundan sahipleri adına tahdit edildiği"nin 1944 tarihli tutanağa yazıldığı, tahdit sırasında tapu kaydının sınırları irdelenip uygulama yapılmadığı ve soyut olarak tapulu olduğu gerekçesiyle Devlet Ormanı sayılmayarak, özel orman olarak "sahipleri adına tahdit edildiği" aslında dava konusu taşınmaz tapu kaydı kapsamı dışında bulunduğundan özel orman koşullarını taşımadığı ve Devlet Ormanı olduğu, iddia edildiği gibi, özel orman olduğu kabul edilse bile 4785 sayılı Yasa gereğince Devletleştirildiği ve bu yasanın yürürlüğe girdiği 13.07.1945 tarihinde yasa gereği mülkiyetinin Hazine'ye geçtiği 31.03.1950 tarihinde yürürlüğe giren 5658 sayılı Yasa'nın 1. maddesi ile "09.07.1945 tarihli ve 4785 sayılı Kanunla Devletleştirilmiş ormanlardan, Devlet ormanları
 içinde olmayan ve etrafı tarla, bağ, bahçe gibi kültür arazisi, özel orman, şehir, kasaba, köy mer'ası ve Orman Kanunu'nun birinci maddesine göre orman sayılmayan yerlerle çevrili olmak şartıyla Devlet Ormanlarından tamamen ayrılmış bulunan köy, belediye tüzel kişiliklerine ve gerçek kişilere ait ormanlar; sahipleri veya mirasçıları istedikleri takdirde geri verilir." hükmü getirilmiş ise de, çekişmeli taşınmazın orman sayılan yerler ile bitişik ve çevrili olup, Devlet ormanlarından tamamen ayrılmadığından, iadeye tabi özel orman kabul edilemeyeceği (H.G.K.'nın 27.12.1989 gün ve 1989/16-659/695 sayılı kararı), …
@@ -31,6 +33,8 @@ içinde olmayan ve etrafı tarla, bağ, bahçe gibi kültür arazisi, özel orma
 Sonuç: Davalılar Orman Genel Müdürlüğü, Çevre ve Orman Bakanlığı ve Maliye Hazinesi vekillerinin temyiz itirazlarının kabulüyle direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK'nın 429. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay HGK 2000/1755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16119700)
 
 Ancak, "3116 sayılı Orman Kanununun Bazı maddelerinin Değiştirilmesine ve bu Kanuna Bazı Maddeler Eklenmesine Dair 24.3.1950 tarihli olup 3.5.1950 tarihinde yürürlüğe giren 5653 sayılı Kanunun 1/f fıkrasında kural olarak makiliklerin orman sayılmadığı açıklanmıştır. Bu fıkranın son bendinde 43.maddeye atıfta bulunarak hangi makiliklerin orman olduğu belirtilmiştir.
 
@@ -61,6 +65,8 @@ Yukarıda açıklanan nedenlerle, temyiz olunan İlk Derece Mahkemesi kararını
 
 ## Yargıtay 8. HD 2025/4544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170389100)
+
 Davacı ... İdaresi dava dilekçesinde; taşınmazın orman sayılan yerlerden olduğunu ileri sürerek, orman vasfında Hazine adına tescilini talep etmiştir.
 
 İlk Derece Mahkemesince yapılan yargılama sonunda; "... davacı ... İdaresinin 02.10.1958 tarihli ve 4501/1902 sayılı yazıları ile itirazdan vazgeçilmiş olduğu bildirildiği ..." gerekçesiyle itirazın reddi ile tespitin aynen tesciline karar verilmiş; hüküm davacı ...
@@ -78,6 +84,8 @@ Davacı ... İdaresi vekilinin temyiz itirazlarının kabulü ile temyiz olunan 
 
 ## Yargıtay 8. HD 2024/4909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075185200)
+
 Bölge Adliye Mahkemesi kararı, davacı ... İdaresi vekili tarafından, dava konusu yerin 3116 sayılı ve 6831 sayılı Kanuna göre orman sayılan yerlerden olduğu, 4785 sayılı Kanun ile devletleştirilen ve 5658 sayılı Kanun ile iadeye tabi olmayan yerlerden olduğu, davanın kabulünün gerektiği gerekçeleriyle temyiz edilmiştir.
 
 …
@@ -85,6 +93,8 @@ Bölge Adliye Mahkemesi kararı, davacı ... İdaresi vekili tarafından, dava k
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/3683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058206500)
 
 Verilen karar davacılar vekilince istinaf edilmiş, İstanbul Bölge Adliye Mahkemesince; " dava konusu taşınmazların 3116 Sayılı Orman Kanununa göre orman tahdit uygulaması ile 1940 yılında 3 nolu tahdit komisyonu tarafından tamamının orman sınırları içinde bırakıldığı, tahdit uygulamasının bu şekilde kesinleştiği ve 03/07/1947 tarih 41 sıra numarası ile tapuya tescil edildiği, daha sonra 1958 tarihinde 2613 sayılı Kanuna göre yapılan arazi kadastro çalışması sırasında 24.04.1958 tarihli Komisyon Kararı ile orman niteliği ile Hazine adına tespit gördüğü, 24.04.1958 tarihli Komisyon kararına göre davacıların dayanak zabıt kayıtlarının kesinleşen orman sınırları içerisinde kaldığı gerekçesiyle tespitin yapıldığı, bu komisyon kararına karışı tapu maliklerince açılan davanın Beykoz 1. Asliye Hukuk Mahkemesinin 1961/1057 Esas 1968/48 Karar sayılı ilamı ile davacıların dayanağı tapu kayıtlarının kesinleşen orman sınırları içerisinde kaldığı ve iktisaplarının hukuki kıymetini kaybettiği gerekçesiyle davanın reddedildiği ve kararın kesinleştiği anlaşılmakla davacıların dava konusu taşınmazların adlarına tesciline yönelik davanın reddine karar verilmesinde bir isabetsizlik bulunmamaktadır.
 Davacıların dava konusu taşınmazların 6292 sayılı Kanun kapsamında iadesine veya tazminata hükmedilmesine yönelik talipleri bakımından ise, davacıların dayanağı tapu kaydının bir mahkeme kararı ile iptal edilmediği, 1940 yılında yapılan orman tahdit çalışmaları neticesinde, taşınmazların orman tahdit sınırları içerisine alındığı, bu tahdit işlemine karşı dava açılmadığı ve tahdidin kesinleştiği, bu nedenle davacıların dayanağı tapu kayıtlarının hukuki niteliklerini kaybettiği, 6292 sayılı Kanun'un 7. Maddesinde belirtilen taşınmazlardan olmadığı anlaşılmakla ilk derece mahkemesi kararının dayandığı gerekçeye göre vakıa ve hukuki değerlendirmede usul ve yasaya aykırı bir durum bulunmadığından istinaf başvurusunun esastan reddine" karar verilmiştir.
@@ -95,6 +105,8 @@ SONUÇ: Açıklanan sebeplerle; temyiz olunan Bölge Adliye Mahkemesi kararını
 
 ## Yargıtay 8. HD 2024/3555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057922700)
+
 Yargılama sonunda İlk Derece Mahkemesince;
 "davaya konu taşınmazın bulunduğu yer ile ilgili olarak 3116 sayılı Kanuna göre yapılan orman kadastrosunun geçerli olduğu ve dava konusu taşınmazın 3116 sayılı Kanun gereği yapılan orman kadastrosu tespitinin kesinleştiği, Karamürsel Kadastro Mahkemesinin 1993/89 Esas, 1994/15 Karar sayılı dava dosyası ile davacı ... tarafından davalı Hazine aleyhine açılan tesipite itiraz davasının yapılan yargılaması sonucunda davanın reddine, dava konusu olan Karadere köyü 102 ada 17 parselin tesbit gibi davalı ... adına tapuya tesciline" karar verildiği, verilen kararın 16.05.1996 tarihinde kesinleştiği, davaya konu taşınmazın bulunduğu yerde 2012 yılında orman kadastrosu yapıldığı, Yalova Kadastro Mahkemesinin 2013/246 Esas sayılı dosyası ile yapılan inceleme sonucunda da dava konusu yerin devlet ormanı ve eylemli orman olduğunun tespit edildiği, Orman İdaresinin şerhlerin kaldırılması talebinin asli müdahale talebi ile ileri sürülemeyeceği gerekçesiyle, davacının davasının reddine, asli müdahil Orman İdaresi vekilinin dava konusu taşınmaz üzerindeki şerhin kaldırılması yönündeki talebinin reddine karar verilmiş, karara karşı davacı ile asli müdahil Orman İdaresi vekili tarafından istinaf
 yoluna başvurulmuş, Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesince, Karamürsel Asliye Hukuk Mahkemesinin 2008/183 Esas, 2008/371 Karar sayılı kararı ile "davacının daha önceden kendi adına kayıtlı iken kadastro çalışmaları sonunda Hazine adına orman vasfı ile tespitine karar verilen taşınmazının bulunduğu köyde, 1978 yılında 1744 sayılı yasa uyarınca yapılan uygulamaların ikinci kadastro sayılarak iptal edilmesi nedeniyle, bu çalışmalardaki orman belirlemelerini esas alarak çalışmaları tamamlanan genel arazi kadastrosunun da iptalinin mümkün olmadığı, davacının talebinin hukuki dayanaktan yoksun olduğu, davacının 102 ada 17 parselin aynına ilişkin bir davasının bulunmaması nedeniyle asli müdahil Orman İdaresinin bu taşınmaz üzerindeki banka ipoteğinin kaldırılması istemiyle açmış olduğu davasının da bu aşamada dinlenebilirliğinin olmadığı, davacının ve asli müdahilin davalarının reddine dair mahkeme kararında usul ve esas yönünden yasaya aykırı bir husus bulunmadığı gerekçesiyle davacı ... asli müdahil Orman İdaresinin istinaf talebinin esastan reddine" karar verilmiş olup, bu kez hüküm davacı ile asli müdahil Orman İdaresi vekili tarafından temyiz edilmiştir.
@@ -104,6 +116,8 @@ yoluna başvurulmuş, Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesince, Karamü
 SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/1224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059853200)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davacı ve müdahillerin davasının reddine, 2105 parselin ... mirasçıları adına tesciline yönelik istem açısından görev yönünden usulden reddi ile Mahkemenin görevsizliğine karar verilmiştir.
 
@@ -123,6 +137,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... mirasçısı ... vekili, m
 
 ## Yargıtay 8. HD 2024/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035933500)
+
 İlk Derece Mahkemesince, bozma ilâmına uyularak yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -140,6 +156,8 @@ yapısı, eğimi ve çevresinin incelenmesi sonucu belirlenmesi gerektiği halde
 Davacı ... İdaresi vekili ile bir kısım davalılar vekillerinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 sayılı Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035869400)
 
 Davacılar vekili, müvekkillerinin ...
 
@@ -161,6 +179,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 8. HD 2022/8274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847216000)
+
 Davacı Hazine vekili, 3402 sayılı Kadastro Kanunu'nun geçici 8. maddesi kapsamında yapılan kadastro çalışmasında, dava konusu 104 ada 40 parsel sayılı taşınmazın davalı adına tespit edildiğini, davaya konu taşınmazın niteliği itibariyle zilyetlikle kazanılacak yerlerden olmadığını, ilk kadastro çalışmalarında da orman içerisinde kaldığından tescil harici bırakıldığını, senetsizden zilyetliğin ancak orman kadastrosunun aplikasyonu kesinleştikten itibaren başlaması gerektiği gözetildiğinde 20 yıllık zilyetlik süresinin dolmadığını açıklayarak, davalı adına yapılan tespitin iptali ile taşınmazın Hazine adına tescilini talep etmiştir.
 
 Mahkemece; davanın reddine, dava konusu ... İli Silivri İlçesi...Köyü 104 ada 40 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
@@ -177,6 +197,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı Hazine vekilinin temyiz itirazl
 
 ## Yargıtay 20. HD 2020/544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591479000)
+
 Davacı ... vekili; ... ili, ... ilçesi, ... mahallesi sınırları içerisinde bulunan yaklaşık on dekar büyüklüğündeki tescilsiz tarlanın, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının müvekkili yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre müvekkili adına tescilini talep ve dava etmiştir.
 
 …
@@ -188,6 +210,8 @@ Davacı ... vekili; ... ili, ... ilçesi, ... mahallesi sınırları içerisinde
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekili ve davalı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2019/6910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560897000)
 
 Davacı Orman Yönetimi, 16.04.2014 havale tarihli dilekçesi ile.....144 ada 10 (eski 978) parsel sayılı 2829 m2 yüzölçümlü tarla niteliğindeki taşınmazın kesinleşen orman sınırı içinde kaldığı, öncesi ve eylemli durumu itibarıyle de orman olduğu, taşınmaz hakkında .... 2. Asliye Hukuk Mahkemesinde açılan kamulaştırma davasına müdahil olmak istedikleri halde, bu taleplerinin reddedildiği iddiasıyla, taşınmazın tapu kaydının iptali, orman niteliğiyle Hazine adına tescili, şerhlerin silinmesi istemiyle dava açmıştır.
 

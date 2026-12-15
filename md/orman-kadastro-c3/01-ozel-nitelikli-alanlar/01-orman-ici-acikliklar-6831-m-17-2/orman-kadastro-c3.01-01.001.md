@@ -41,6 +41,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2023/1059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964757400)
+
 Davacı vekili; Muğla ili, ... ilçesi, ... Köyünde bulunan 232 ada 1 parsel sayılı taşınmazın orman içi açıklık, taşlık, kayalık vasfında olduğunu, bu nedenle dava konusu taşınmazın zilyetlikle kazanılmasının mümkün olmadığını, buna rağmen hatalı şekilde davalılar adına kadastro tespit işleminin yapıldığını, dolayısıyla davalılar adına yapılan tespitin iptalinin gerektiğini ileri sürerek kadastro tespit tutanağındaki davalılar adına yapılan tespitin iptali ile taşınmazın hazine adına tespit ve tesciline karar verilmesini talep etmiştir.
 
 …
@@ -62,6 +64,8 @@ Davacı vekili ile asli müdahil vekilinin temyiz itirazlarının kabulüyle dir
 …
 
 ## Yargıtay HGK 2023/359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920352000)
 
 Davacı vekili dava dilekçesinde; Artvin ili Borçka ilçesi Düzköy Köyü 108 ada 1, 145 ada 11,146 ada 1, 151 ada 1, 176 ada 1, 186 ada 6, 191 ada 2, 217 ada 20 ve 284 ada 8 parsel sayılı taşınmazların kadastro çalışmaları sonucu ... adına tespit edildiğini, söz konusu tespitin yerinde olmadığını, 3402 sayılı Kanun’un 16 ve 18. maddeleri uyarınca Hazine adına tescil edilmesi gerektiğini ileri sürerek söz konusu taşınmazların Düzköy Köyü tüzel kişiliğine ait olduğunu gösterir 10.01.2012 tarihinde askıya çıkan kadastro tespitlerinin iptali ile taşınmazların ve üzerindeki müştemilatın Hazine adına tesciline karar verilmesini talep etmiştir.
 
@@ -85,6 +89,8 @@ Davacı Hazine temsilcisinin temyiz itirazlarının kabulü ile direnme kararın
 
 ## Yargıtay HGK 2022/1886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870395600)
+
 Davacılar ... ve arkadaşları vekili ... Kadastro Mahkemesine sunduğu 02.08.1991 havale tarihli dava dilekçesinde; ... ilçesi ... köyü kadastro çalışmaları neticesinde davalı adına tespit gören dava konusu 289, 295, 308, 357, 420 ve 427 parsel sayılı taşınmazların müvekkilleri ile murislerine ait 07.02.1962 tarihli ve 1, 2 ve 3 numarada kayıtlı kadim ve sahih tapu kayıtları içerisinde kaldığını, bilirkişilerin yalan beyanı ile davalı adına tespit gördüğünü, dayandıkları tapu kayıtları geldisinin icareteynli ...
 
 …
@@ -99,6 +105,8 @@ Davacılar ... ve arkadaşları vekili ile müdahil davacılar Hazine ve Orman �
 
 ## Yargıtay HGK 2022/1885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870287500)
+
 Davacılar ... ve arkadaşları vekili ...
 
 …
@@ -106,6 +114,8 @@ Davacılar ... ve arkadaşları vekili ...
 Kadastro Mahkemesinin 05.04.2001 gün ve 1996/11-16 sayılı kesinleşen kararının Hazineyi ve o dosyada taraf olmayanları bağlamayacağı düşünülmemiş, taşınmazların devletleştirilmeye tâbi devlet ormanı olup olmadığı, ya da devletleştirilen ormanların içinde yer alan orman içi açıklığı olup olmadığı yöntemince araştırılmamış, bilirkişilere yörede 1967 yılında seri bazında yapılan orman tahdit hattı ile irtibatlı kroki düzenlettirilmemiş, dava konusu taşınmazların devletleşen orman alanlarıyla bağlantısı ve konumu gösterilmemiş, seri bazda yapılan tahditte seri dışında kalan taşınmazlarda orman kadastro komisyonlarınca orman incelemesi yapılmadığından, orman sayılan yerlerden olup olmadığı, eski tarihli resmi belge niteliğindeki memleket haritası, hava fotoğrafları incelettirilmemiş olup, bir kısmı tapu malikleri davacılar ile aralarında aynı nitelikte davalar bulunan yerel bilirkişi ve tanıkların sözlerine atıf yapan teknik bilirkişi raporlarına dayanılarak hüküm kurulmuş olması da isabetsizdir.
 
 ## Yargıtay HGK 2022/1779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870283500)
 
 Davacı ... İdaresi vekili ...
 
@@ -119,6 +129,8 @@ Mahkemece, davacı gerçek kişilerin tapu kayıtlarının zilyetleri yararına 
 İdaresi tarafından açılan davanın reddine, dava konusu 353 ada 1 ve 354 ada 1 parsel sayılı taşınmazların kadastro tespit tutanaklarındaki vasıfla 4 pay kabul edilerek ¼ payın ..., ¼ payın ..., ¼ payın ... ve ¼ payın ... adına (... mirasçıları) tespit ve tapuya tesciline, taşınmazların 1. derece doğal sit alanında kaldığının tapu kütüğünün beyanlar hanesinde gösterilmesine karar verilmiştir.
 
 ## Yargıtay HGK 2022/1775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870284900)
 
 Davacılar ... ve arkadaşları vekili ... Kadastro Mahkemesine sunduğu 02.08.1991 havale tarihli dava dilekçesinde; ... ilçesi ... köyü kadastro çalışmaları neticesinde davalılar adına tespit gören dava konusu 275 parsel sayılı taşınmazın müvekkilleri ile murislerine ait 07.02.1962 tarih ve 1, 2, 3 numarada kayıtlı kadim ve sahih tapu kayıtları içerisinde kaldığını, bilirkişilerin yalan beyanı ile davalı adına tespit gördüğünü, dayandıkları tapu kayıtları geldisinin ...
 
@@ -137,6 +149,8 @@ Kadastro Mahkemesinin 24.08.2016 tarihli ve 2016/4 E., 2016/55 K. sayılı karar
 davalılar adına tespit edildiği, müdahil davacı Hazinenin davaya konu taşınmazın orman içi açıklık vasfında olduğundan bahisle orman vasfı ile Hazine adına tescilini talep ettiği, dosya kapsamına, kesinleşmiş orman kadastro tutanak ve haritası ile memleket haritaları, hava fotoğrafları ve amenajman planı uygulanmasına dayalı araştırma inceleme ve keşif sonucu düzenlenen bilirkişi raporlarıyla çekişmeli parselin 1967 yılında yapılıp kesinleşen orman kadastrosu sınırları dışında kaldığı, 2. madde ve 2/B uygulamaları ile orman dışına çıkarılan yerlerden olmadığı, ayrıca taşınmazın orman içi açıklık vasfında olmadığı, çekişmeli taşınmaza komşu olan taşınmazların nitelik yitirdikleri gerekçesiyle orman sınırı dışına çıkarıldıkları gerekçesiyle davacılar ... ve arkadaşlarının davalarının reddine yönelik eski kararda direnilmesine, davacılar ... ve arkadaşları ile müdahil davacı Hazinenin davasının reddine, dava konusu 275 parsel sayılı taşınmazın kadastro tespit tutanağındaki tespit gibi tapuya tesciline, müdahil davacılar ... ve ...'ın davalarına yönelik mahkemenin görevsizliğine karar verilmiştir.
 
 ## Yargıtay HGK 2022/1656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870302500)
 
 Davacı ... vekili ... Asliye Hukuk Mahkemesine sunduğu 18.09.1995 havale tarihli dava dilekçesinde; müvekkilinin, ... ilçesi ... köyü ... mevkiinde bulunan ve doğusu:..., batısı:..., güneyi:... ... vereseleri, kuzeyi:... çayı ile çevrili yaklaşık 2000 m2 yüzölçümündeki taşınmazı 30 yıldan daha uzun zamandan beri malik sıfatıyla nizasız ve fasılasız zilyetliğinde bulunduran ...’dan 03.10.1994 tarihli senetle; yine aynı mevkide bulunan ve doğusu:..., batısı:... ..., güneyi:..., kuzeyi:... taşınmazları ile çevrili yaklaşık 1000 m2 yüzölçümündeki taşınmazı 30 yıldan daha uzun zamandan beri malik sıfatıyla nizasız ve fasılasız zilyetliğinde bulunduran ...’den 04.09.1995 tarihli senetle devraldığını, tarla niteliğindeki bu iki taşınmazı satın aldığı tarihten bu yana kullandığını ileri sürerek anılan taşınmazların müvekkili adına tesciline karar verilmesini istemiştir.
 
@@ -159,6 +173,8 @@ Muteriz davacılar ... ve arkadaşları vekili ile davalı Hazine vekili ve dava
 
 ## Yargıtay HGK 2022/1655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869682300)
+
 Davacı vekili Marmaris Asliye Hukuk Mahkemesine sunduğu 11.10.1990 havale tarihli dava dilekçesinde; Marmaris ilçesi Hisarönü köyü Değirmenyanı mevkiinde bulunan ve doğusu: ..., batısı: ...., güneyi:...taşınmazları ve kuzeyi: Erköz çayı ile çevrili dava konusu yaklaşık 3.000m2 yüzölçümündeki taşınmazı müvekkilinin 08.10.1990 tarihinde satın alarak kullanmaya başladığını, müvekkilinin dava konusu taşınmazın aralıksız, çekişmesiz ve malik sıfatıyla zilyedi olduğunu, zincirleme zilyetlik süresinin 30 yılı aştığını ileri sürerek sınırları belirtilen taşınmazın müvekkili adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -175,6 +191,8 @@ alınmalı, yerel bilirkişi ve tanıklardan çiftlik tapu kayıtlarına tutunan
 Davacılar Y. ... ve ... ... vekili, davacılar ... ve arkadaşları vekili ve davalı Hazine vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçe ve nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2022/1559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870220300)
 
 Davacı ... vekili ... Asliye Hukuk Mahkemesine sunduğu 19.11.1990 havale tarihli dava dilekçesinde; ... ilçesi ... köyü ... mevkiinde bulunan ve doğusu: su arkı, batısı: devlet ormanı, güneyi: eski orman, kuzeyi: ... taşınmazı ile çevrili yaklaşık 2000 m2 yüzölçümündeki taşınmazı müvekkilinin 21.08.1990 tarihinde zilyetliğini devir almak suretiyle satın aldığını, müvekkilinin anılan taşınmazı aralıksız, çekişmesiz ve malik sıfatıyla zincirleme olarak 25 yılı aşkın bir süredir kullandığını ileri sürerek taşınmazın müvekkili adına tesciline karar verilmesini istemiştir.
 
@@ -197,6 +215,8 @@ Davacı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının (§
 
 ## Yargıtay HGK 2022/784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792557300)
+
 Davacı ... İdaresi Temsilcisi dava dilekçesinde; davaya konu taşınmazın bulunduğu bölgede 3402 sayılı Kadastro Kanunu'nun 5304 sayılı Kanun'la değişik 4. maddesi gereğince yapılan kadastro çalışmaları sırasında 101 ada 1 numaralı orman parselinin O.S.
 
 …
@@ -217,6 +237,8 @@ Direnme kararının yukarıda gösterilen nedenlerden dolayı, HMK’nın geçic
 
 ## Yargıtay HGK 2021/1607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737194900)
+
 Davacı vekili dava dilekçesinde; davalı hakkında 11.04.2010 tarihinde 6831 sayılı Kanun’a muhalefet etme suçundan dolayı suç tutanağı düzenlenerek hakkında kamu davası açıldığını, davanın derdest olduğunu, ceza mahkemesinde alınan bilirkişi raporu ile idare tarafından hesaplanan tazminat raporu arasında farklılık doğduğunu, eksik hesaplama yapıldığından ceza mahkemesi tarafından alınan bilirkişi raporunun müvekkili idare tarafından kabul edilmediğini, anılan raporun kesin delil olmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 26.826,09TL maddi zararın suç tarihi olan 11.04.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -233,6 +255,8 @@ Davalının temyiz itirazlarının kabulü ile direnme kararının Özel Daire b
 
 ## Yargıtay HGK 2021/1471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729447400)
+
 Davacılar vekili dava dilekçesinde; dava konusu 331 ada 57 ve 63 parsel sayılı taşınmazların müvekkillerinin ve öncesinde mirasbırakanlarının yaklaşık 70-80 yıldır nizasız fasılasız zilyetliklerinde bulunduğunu ancak kadastro çalışmaları sırasında davalı Hazine adına tespit edildiğini ileri sürerek Hazine adına olan tapu kayıtlarının iptali ile müvekkilleri adına 1/2'şer hisseli olarak tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
 …
@@ -248,6 +272,8 @@ O yerde orman kadastrosu kesinleşmiş olsun olmasın, taşınmazların 6831 say
 Davalı Hazine vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle, gerekçeli kararın hüküm fıkrasının 3 ve 4. bentlerinin çıkartılarak, yerine “Marmaris ilçesi, Bozburun Beldesi, 331 ada 57 parsel hakkındaki davanın kabulüne, 331 ada 63 parsel hakkındaki davanın ise kısmen kabulüne, dava konusu 331 ada 57 parsel sayılı taşınmazın tamamının, 331 ada 63 parsel sayılı taşınmazın ise fen bilirkişi raporunda (A) harfi ile gösterilen 122,07 m2'lik kısmının tapu kayıtlarının iptaline …
 
 ## Yargıtay HGK 2021/1407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724739100)
 
 Davacı ... İdaresi vekili dava dilekçesinde; davaya konu taşınmazın bulunduğu bölgede 3402 sayılı Kadastro Kanunu'nun 5304 sayılı Kanun'la değişik 4. maddesi gereğince yapılan kadastro çalışmaları sırasında, 101 ada 1 nolu orman parselinin bitişiğinde 407-417 numaralı orman sınır noktalarını çevreleyen poligon içerisinde kalan sahanın orman dışı alan olarak bırakıldığını, davaya konu yerin 1971 yılı memleket haritaları ve hava fotoğraflarında 6831 sayılı Kanun'un 1. maddesi gereğince orman sayılan yerlerden olduğunu ileri sürerek O.S.
 

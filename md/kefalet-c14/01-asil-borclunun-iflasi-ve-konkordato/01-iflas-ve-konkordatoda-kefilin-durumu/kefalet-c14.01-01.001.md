@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 3. D. 2023/4599 E., 2024/1160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058925700)
+
 Dava konusu istem: Davacının banka hesaplarına, kanuni temsilcisi olduğu … Gaz İşletmeleri ve Taşımacılık Anonim Şirketinden alınamayan 2017 ve 2018 yıllarına ait muhtelif kamu alacağının tahsili amacıyla uygulanan hacizlerin kaldırılması istemine ilişkindir.
 
 …
@@ -32,6 +34,8 @@ Bilindiği üzere, kesinleşmiş, vadesi geçtiği halde ödenmeyerek kamu alaca
 Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Yargıtay HGK 2021/1146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724699800)
 
 Kefalet sözleşmesinin fer’îliği kefilin alacaklıya karşı borçludan daha ağır şartlarda sorumlu olmamasını, borçlunun savunma araçlarını ileri sürerek ifadan kaçabildiği durumlarda kural olarak kefilin de aynı olanaklardan yararlanmasını gerekli kılar. Kefil kendisine tebliğ edilmeyen hesap özetine karşı kefalet sözleşmesindeki imzasının kendisine ait olmadığını iddia edebileceği gibi kredi sözleşmesinin altındaki ve hesap özetinin dayanağı olan diğer belge ile makbuzlardaki imzaların kredi borçlusuna ait olmadığını ve bu nedenle kefalet sorumluluğunun söz konusu miktar bakımından geçerli olamayacağını da TBK’nın 591. maddesi gereğince ileri sürebilir. Kefil kefalet ilişkisinden kaynaklanmakta olan def'îleri de ileri sürebilir. Bu durumda yasal süresinde itiraz edilmesi hâlinde kefile gönderilen hesap özeti ve ekleri İİK’nın 68/b maddesinin 3. fıkrası uyarınca aynı Kanun’un 68. maddesinin 1. fıkrasında belirtilen itirazın kaldırılmasını sağlayan belge sayılamayacaktır.
 
@@ -56,6 +60,8 @@ Davacı kadın vekilinin sair temyiz itirazlarının reddine, temyiz itirazları
 
 ## Yargıtay 6. HD 2025/3247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180131000)
+
 Davalılar tarafından cevap dilekçesi sunulmamıştır.
 
 …
@@ -72,6 +78,8 @@ Davacı banka ile davalı şirketler arasındaki genel kredi sözleşmesi ticari
 
 ## Yargıtay 6. HD 2025/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142842200)
+
 Davalı idare vekili asıl davada ve birleşen 2021/146 Esas sayılı davada cevap dilekçesinde özetle, İdare ile Sabuncubeli Yatırım ve İşletme A.Ş. arasında akdedilen sözleşmenin, finansmanı Görevli Şirket tarafından temin edilecek yatırımın, Görevli Şirket tarafından gerçekleştirilmesi, yine sözleşme ile belirlenen süre işletilmesi, işletme süresi sonunda da her türlü borçtan ari bakımlı ve çalışır durumda idareye devrini öngören kendine özgü yapısı olan bir sözleşme olduğunu,Yap-İşlet-Devret modeli ve sözleşmesi gereği; sözleşmenin imzalanmasını müteakip Görevli Şirketin yatırımın gerçekleşmesi için gerekli finansmanı temin ettiğinde kreditör ile imzaladığı kredi sözleşmesini idareye sunacağını, Görevli Şirketin yatırım süresince yaptığı işler karşılığını kreditörden alacağını, kullanılan kredinin geri ödemesinin de yatırımın işletmeye açılması ile elde edilen gelirlerden Görevli Şirket tarafından yapılacağını, ancak sözleşmenin herhangi bir nedenle sona ermesi halinde, kullanılan kredinin İdare veya Hazine Müsteşarlığı tarafından üstlenileceğini, bu projede de üstlenim ve fesih şartlarını düzenleyen, davalı idare, ana kredi kuruluşu sıfatıyla Ziraat Bankası...Şubesi (Banka) ve
 Görevli Şirket arasında “Uygulama Sözleşmesine İlişkin Doğrudan Hükümler ve Borç Üstlenim Sözleşmesi (Borç Üstlenim Sözleşmesi)” imzalandığını, bu sözleşmenin 6.5. maddesinin “İdare ve Görevli Şirket, Uygulama Sözleşmesini akdederken, Proje'nin finansmanının önemine binaen Görevli Şirket'in Kredi Sözleşmesi tahtındaki yükümlülüklerinin de Görevli Şirket'in Uygulama Sözleşmesi altında ve Proje'ye ilişkin asli yükümlülükleri arasında yer alması gerektiği anlayışıyla söz konusu yükümlülükleri de Uygulama Sözleşmesi tahtında kapsamak niyetinde olduklarını beyan ederler.
 
@@ -84,6 +92,8 @@ Görevli Şirketin ana hissedarı ve garantörü konumunda olan Koçoğlu İnş.
 
 ## Yargıtay 12. HD 2024/6546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072166000)
+
 İİK'nın 149. maddesine göre ise icra müdürü borçluya ve taşınmaz üçüncü şahıs tarafından rehnedilmiş veya taşınmazın mülkiyeti üçüncü şahsa geçmişse ayrıca bunlara birer icra emri gönderir. Bu maddeye göre, kredi sözleşmesi kefillerine icra emri gönderilemez. Alacaklı, kefillere karşı haciz (veya iflas) yolu ile ayrı bir takip yapabilir.
 
 …
@@ -91,6 +101,8 @@ Görevli Şirketin ana hissedarı ve garantörü konumunda olan Koçoğlu İnş.
 Şikayetçilerin temyiz itirazlarının kısmen kabulü ile Sakarya Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 22.12.2023 tarih ve 2023/1254 E. - 2023/1561 K. sayılı kararının hüküm bölümünün B bendinin para cezasına ilişkin 2 numaralı fıkrasında yazılı " davacılardan" ibaresinin silinerek hükümden çıkartılmasına, yerine “ davacılar ... Otomotiv ... Ltd. Şti., ... Oto ... Ltd. Şti. ve ...’den” ibarelerinin yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca (ONANMASINA)
 
 ## Yargıtay 11. HD 2024/3186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053144000)
 
 Davacı vekili dava dilekçesinde; davalıların müvekkili bankanın Konya Ticari Şubesinden kredi kullanan ..... Tarım Makinaları San. ve Tic. Ltd.
 
@@ -108,6 +120,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/2573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051556500)
+
 Davalı vekili cevap dilekçesinde; MK'nun 2 nci maddesi aykırı olarak, hakkın kötüye kullanılması suretiyle,müvekkilerini temerrüde düşürmeye çalışıp, gabin unsurları içeren EK 14'te sunulu sözleşmeleri imzalatmaya çalışarak projeye el koyma amacında olduklarını, 26.03.2012 tarihli Beşiktaş 6.
 
 …
@@ -120,6 +134,8 @@ genel takip yolu ile takip yapılabileceği, kefil, borçlu ile beraber mütesel
 Davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2023/10822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114454400)
 
 Davacı vekili dava dilekçesinde; davacı şirket yetkilisi dava dışı ...'in sevk ve idaresinde bulunan, davalı şirkete genişletilmiş kasko sigorta poliçesi ile sigortalı aracın 10.10.2009 tarihinde karıştığı çift taraflı trafik kazası sonucu hasarlandığını, davalı şirkete başvuruda bulunulmasına rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL hasar bedelinin ihbar tarihinden itibaren işleyecek avans faiziyle tahsilini talep etmiştir.
 
@@ -139,6 +155,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddiyle temyiz olunan Bölge Adli
 
 ## Yargıtay 11. HD 2023/5399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954516000)
+
 Davacı vekili dava dilekçesinde; diğer davalıların müşterek borçlu ve müteselsil kefilliği ile davalı Elmas Oto Servis ve Tic. A.Ş.’ye müvekkilince kredi kullandırıldığını, borçluların sorumluluklarını yerine getirmemesi sebebiyle hesabın kat edilip icra takibi başlatıldığını, davalıların takibe haksız ve kötü niyetle itiraz ettiklerini, müvekkilinin sözleşme hükümleri doğrultusunda belirlediği en yüksek faiz oranı olan %32’nin %50 fazlası %48 temerrüt faizi talep etmesi sebebiyle faize yönelik itirazların hukuki bir temelinin bulunmadığını ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini talep etmiştir.
 
 …
@@ -156,6 +174,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 6. HD 2023/3376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982911300)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirketin konkordato projesinin tasdik edildiğini ve kesinleştiğini, komiser raporunda ve ödeme protokolünde alacağın eksik gösterildiğini, ödemenin projede taraf olmayan ...’a yapılmasını kabul edilemeyeceğini, davalının adi ortaklık alacağını kendi alacağı gibi aktifine yazdırdığını, ayrıca hakedişin temlik verilip konkordatonun gizlendiğini ileri sürerek konkordatonun davacı şirket yönünden feshini istemiştir.
 
 …
@@ -171,6 +191,8 @@ Dava İİK’nın 308/e maddesi uyarınca konkordatonun kısmen feshi talebine i
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980448800)
 
 Davacı, davalı ... ile banka arasında 18.11.1993 tarihli konut kredi sözleşmesi imzalandığını ve adı geçen davalıya 37.500 Amerikan doları tutarında kredi kullandırıldığını, diğer davalı ...'ın da kredi sözleşmesini müşterek borçlu, müteselsil kefil sıfatı ile imzaladığını, kredinin teminatı olarak taşınmaz ipotek tesis edildiğini, davalı borçlu aleyhine ilk olarak ipoteğin paraya çevrilmesi yolu ile takip başlatılmış ise de, kredi ve dosya borcu tahsil ve dosya infaz edilmeden 19.11.1996 tarihi itibarı ile bankanın iflasının açılması nedeni ile takibe devam edilemediğinden işlemlerin durdurulduğunu ve borcun ödenemediğini, daha sonra iflas idaresi tarafından davalıya ihtarname keşide edilerek toplam 54,192 Amerikan doları ve yasal takip masraflarından kaynaklanan toplam 1.165.731.772 TL'nin ödenmesinin talep edildiğini, ancak davalıların bu miktarı da ödemediklerini, bunun üzerine davalılar hakkında ...
 
@@ -188,6 +210,8 @@ Faiz verilmesi şart edilmiş ise kefil, ancak işlemekte olan faiz ile beraber 
 
 ## Yargıtay 6. HD 2022/4293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819163700)
+
 Davacı şirket vekili; müvekkilinin borçlarını vadesi geldiği halde ödeyemez duruma geldiğini, ödeme güçlüğüne düştüğünü ve konkordato ön projesinde yazıldığı şekilde borçlarını ödemek istediğini ileri sürerek, 3 aylık konkordato geçici mühleti verilmesini ve gerekli tedbirlere hükmedilmesini dava ve talep etmiştir.
 
 Mahkemece tüm dosya kapsamında; alacaklılar toplantısının yapıldığı, davacı tarafın konkordato projesinin oylamaya sunulduğu, nisabın değerlendirilmesinde İİK'nın 302. maddesindeki hususların gözetildiği, konkordato projesinin adi alacaklılar yönünden yasanın aradığı oranın üzerinde bir çoğunlukla kabul edildiği, yine borçlunun teklifinin alacak miktarı itibariyle rehinli alacaklılar yönünden yasanın aradığı oranın üzerinde bir çoğunlukla kabul edildiği, projenin davacının mal varlığı ile uyumlu olduğu, konkordatonun tasdiki halinde alacaklıların eline geçecek miktarın iflas koşullarına göre daha fazla olacağı sonucuna varıldığı, bu nedenlerle konkordatonun tasdiki şartlarının oluştuğu gerekçesiyle konkordato projesinin tasdikine karar verilmiştir.
@@ -201,6 +225,8 @@ Somut olayda projede geçen ve alacaklılar tarafından toplantıda oylanarak, �
 SONUÇ: Yukarıda açıklanan nedenlerle, Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesinin, 22.12.2021 tarihli, 2021/750 Esas, 2021/2140 Karar sayılı kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/6789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429180600)
 
 Davacı; davalılardan Mustafa ile 2014 tarihinde evlendiklerini, davalının kendisine kötü davrandığını, şiddet uyguladığını, küfür ve hakaret ettiğini, kendisine ait çeyiz senedinde belirtilen ziynetleri de zorla elinden alıp iade etmediğini, ev eşyalarının da davalıların tasarrufunda kaldığını ileri sürerek, ziynet eşyalarının ve diğer eşyaların aynen, yoksa bedellerinin tahsiline karar verilmesini talep etmiştir.
 
@@ -219,6 +245,8 @@ Somut olayda davaya konu olan ''Çeyiz Senedi'' başlıklı adi yazılı belge i
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz eden davalı ...'nın sair temyiz itirazlarının reddine, ikinci bendde açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davalı ... yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2018/5759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423892200)
 
 Davacı, davalının babasının vefat etmeden önce borç olarak altın aldığını, bedelini ödenmediğini, davalının babasının borcuna karşılık senet verdiğini ancak senet bedelini ödemediğini ileri sürerek senet bedeli olan 7.000,00 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/21419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693021400)
+
 Davacı vekili, müvekkili şirketin acentesi olan davalı şirketin acenteliğinin 06.05.2009 tarihli fesihname ile sona erdirildiğini ve 4.2.2009 tarihli mutabakata göre acente cari borç toplamının 237.342,06 TL olduğunun imza altına alındığını, diğer davalıların garanti sözleşmesi uyarınca acentenin tüm borçlarına garantör olduklarını, 06.05.2009 tarihi itibariyle de davalı acentenin davacıya olan borcunun 169.185,85 TL olduğunun belirlendiğini ileri sürerek, şimdilik bu meblağın tahsilde tekerrüre meydan vermemek kaydı ile temerrüt faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, müvekkili şirketin mutabakat formunda yada 6.5.2009 tarihli ihtarnamede belirtilen miktarda borcunun bulunmadığını, taraflar arasında borç konusunda bir mutabakatın bulunmadığını, davacının iddia ettiği alacağının 50.000 TL tutarındaki kısmı için 25.08.2009 ödeme yapıldığını savunarak, davanın reddini istemiştir.
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle, davalılardan şirket vek
 
 ## Yargıtay 15. HD 2012/5214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763370100)
+
 Mahkemece, davalı ... 'ın diğer şirketler arasındaki sözleşmeyi “kefil” sıfatıyla imzaladığı; ancak, kefalet limiti sözleşmede gösterilmediğinden, Borçlar Kanunu'nun 484. maddesi hükmü gereğince, kefaletin geçersiz olduğu gerekçesiyle birleşen davanın reddine karar verilmiştir. Borçlar Kanunu'nun 110. maddesi hükmü gereğince, bir üçüncü kişinin edimini başka birine borçlanan kimse, edimin bu üçüncü kişi tarafından yerine getirilmemesinden doğan zararın tazmini ile yükümlü olur.
 
 …
@@ -55,6 +59,8 @@ SONUÇ: Yukarıda 1. bentte belirtilen nedenlerle davalı şirket vekilinin tüm
 
 ## Yargıtay 11. HD 2011/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014613000)
+
 Davalı vekili Tüketici mahkemesinin görevli olduğunu savunmuş, garanti sözleşmesi unsurları taşımayan sözleşmenin geçersiz olduğunu belirterek davanın reddini talep etmiştir.
 
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre davalının, dava dışı ...’ya davacı bankaca tahsis edilen kredi kartı üyelik sözleşmesinde garantör sıfatı ile imzasının bulunduğu, davalının sorumluluk miktarının 200,00 TL. olduğu, daha sonra davacı bankaca dava dışı ...’ya verilen kredi kartı limit artışından davalının haberdar edilmediği, limit artışlarında davalının muvafakatinin alınmamasından dolayı davalının sorumlu olduğu 200,00 TL. lik kısım dışındaki borçlardan da sorumluluğunun bulunmadığı, davalının da icra dosyasına yaptığı itirazında borcun 200,00 TL. lik kısmına bir itirazının olmadığı sonucuna varıldığından davanın REDDİNE karar verilmiştir.
@@ -66,6 +72,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2009/5225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885211400)
 
 Davacı vekili, taraflar arasındaki ticari ilişkiye dayalı olarak müvekkili şirketin davalıya mal gönderip teslim ettiğini, ancak fatura bedellerinin ödenmediğini, dava dilekçesinde davalı ...’in davalı şirket adına mal bedellerine karşılık kefil olduğunu bildirmiş, ise de yargılama aşamasında davalı ...'in 3. Kişinin fiilini taahhüt eden durumunda olduğunu bildirerek alacağın tahsili için girişilen icra takibine haksız olarak itiraz edildiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2009/1310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883495200)
+
 Davalılar vekili, davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, “ davalıların sözleşmeye göre bulundukları taahhüdün kefalet olduğu, BK.nun 484.maddesi gereğince sözleşmede kefalet limiti gösterilmediğinden davalıların davacı bankaya borçlu bulunmalarının söz konusu olamayacağı” gerekçesiyle subuta ermeyen davanın reddine karar verilmiş, hükmün davacı vekili tarafından temyiz edilmiştir.
@@ -95,6 +105,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 19. HD 2008/4207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888429500)
+
 Dava, Kredi Kartları Sözleşmesini imzalayan asıl kredi borçlusu ve garantörü hakkında başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
 Davalılar vekili, davanın reddini istemiştir.
@@ -106,6 +118,8 @@ Uyuşmazlık konusu Garanti Sözleşmesi Kredi Kartı Sözleşmesinden ayrı ola
 SONUÇ: Yukarıda açıklanan nedenlerle HUMK’nun 438./son maddesi uyarınca hükmün belirtilen gerekçe ile düzeltilerek ONANMASINA …
 
 ## Yargıtay 15. HD 2007/7359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860375400)
 
 Davacılar tarafından eldeki temyize konu dava açılmadan önce 02.04.2002 tarihinde davalılara gönderilen ihtarnamede, Kat Karşılığı İnşaat Sözleşmesinin tek taraflı olarak feshedildiği bildirilmiştir. Az yukarıda açıklandığı gibi, Kat Karşılığı İnşaat Sözleşmesi arsa payının devrini içermesi nedeniyle karşı tarafın kabulü yoksa, tek taraflı feshedilemez, feshe hakim karar verir. Mahkemece fesihle ilgili taraf iradelerinin birleşip birleşmediği araştırılmamış, fesih konusunda tarafların beyanları alınmamıştır.
 
@@ -133,6 +147,8 @@ Davacı ve davalı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddes
 
 ## İstanbul BAM 14. HD 2026/346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198924000)
+
 Davacı vekili 21.10.2020 tarihli ıslah dilekçesinde özetle; her iki davalı için talep edilen 100.000,00- tutarındaki kâr kaybının, davalı şirket bakımından 585.550,00 TL arttırılarak,₺ davalı şirket için bu alacağın toplamda 685.550 TL'ye yükseltildiğini ileri sürerek, müvekkilinin mahrum kaldığı kâr açısından geçerli olmak kaydı ile dava dilekçesinde istenen 100.000,00 TL kâr kaybının fesih tarihi olan 17.02.2016 tarihinden itibaren sen yüksek mevduata ticari faiziyle birlikte davalılardan tahsiline, ıslahla artırılan miktara ıslah tarihinden itibaren aynı faizin uygulanarak davalı şirketten tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -145,6 +161,8 @@ Garantör olarak imzalandığı kabul edildiğinde ise TBK'nın 603.maddesine g�
 
 ## İstanbul BAM 43. HD 2026/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192396000)
+
 Dava, bayilik sözleşmesinin süresinden önce haksız feshedildiği iddiasına dayalı kar kaybı ve cezai şart istemine ilişkindir.
 
 …
@@ -154,6 +172,8 @@ Bu nedenle davalıların aksi yöndeki istinaf istemi yerinde görülmemiştir.2
 Anılan düzenlenmeye 6098 sayılı Türk Borçlar Kanunu'nun 128.maddesinde “Üçüncü kişinin fiilini üstlenme” başlığı altında da yer verilmiş olup, garanti sözleşmesi herhangi bir şekle tabi tutulmadığı gibi verilen garantinin belli bir limite bağlanmış olması da öngörülmemiştir. Öte yandan 818 sayılı Borçlar Kanunu'nun 497. maddesi hükmü uyarınca kefil, borçluya ait def’ileri alacaklıya karşı ileri sürebilme hakkında sahipken, garanti sözleşmesinde teminat veren kişiye bu hak tanınmış değildir. Kefalette, kefilin sorumluluğu asıl borcun geçerli oluşuna ve devamına bağlı iken, bir tür üçüncü kişinin fiilini taahhüt niteliğini taşıyan garanti sözleşmesi, bağımsızlık ilkesi gereğince bu koşullara tabi tutulmamıştır.
 
 ## Adana BAM 9. HD 2025/2047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175169500)
 
 Davalı vekili, davacı tarafın ....İcra Müdürlüğü'nün 2009/10175 esas sayılı dosyasında başlattığı takibin haksız ve hukuka aykırı olduğunu, davacı tarafça sözleşme yapıldığını, sözleşmeye göre cari hesap alacağının zamanında ödenmemesi halinde ihtara gereksinim duymaksızın teminat mektuplarının nakde dönüştürülebileceğini, bu nedenle ödenmeyen tutarlar nedeniyle teminat mektuplarının nakde dönüştürüldüğünü, davacı tarafından ileri sürülen düzenli tahsil edildiği iddiasının gerçeği yansıtmadığını, bu nedenlerle davanın reddini, %40'tan aşağı olmamak üzere kötü niyet tazminatına ve yargılama gideri ile ücreti vekaletin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -166,6 +186,8 @@ Davacı tarafından dava ve birleşen davalarda, davalı şirket ile dava dış�
 Teminat mektubu, mevzuatımızda açıkça düzenlenmemiştir. Pozitif bir temele dayanmayan teminat mektubu kurumu, ticari hayatın bir gereği olarak ve sözleşme serbestisi kapsamında vücut bulmuştur. Muhatap, lehtar ve garanti eden olmak üzere bünyesinde üçlü bir ilişki içeren teminat mektubu, (doktrinde tartışmalar mevcut olmakla birlikte) esas olarak üçüncü kişinin fiilini taahhüt niteliğinde olması nedeniyle bir tür garanti sözleşmesidir. 11.06.1969 Tarih 1969-4 Esas-1969-6 Karar sayılı İçtihadı Birleştirme Kararında da teminat mektubunun mahiyeti itibariyle BK'nın 110. Maddesinde (TBK madde 128) sözü edilen üçüncü kişinin fiilini taahhüt niteliğinde bir garanti sözleşmesi olduğu kabul edilmiştir. Yargıtayın yerleşik uygulamasında da teminat mektubunun BK'nın 110. Maddesi (TBK madde 128 ) çerçevesinde bir garanti sözleşmesi olduğu yönü benimsenmiştir. Banka teminat mektubu ile garanti eden banka, kayıtsız ve şartsız bir ödeme yükümlülüğü altına girmemekte, aksine üçüncü kişi durumunda bulunan lehtarın edimini ifa etmemesi ya da sair rizikoların ortaya çıkması halinde muhatabın uğrayacağı zararları teminat altına almayı amaçlamaktadır.
 
 ## İstanbul BAM 13. HD 2025/1578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170627700)
 
 Dava; taraflar arasında akdedilen 20/11/2017 tarihli "Protokol"ün kefalet sözleşmesi niteliğinde olduğu ve kefalet sözleşmesinin şekil şartlarını taşımaması sebebiyle geçersiz olduğu iddiasıyla protokol kapsamında davacılar tarafından davalıya verilen bonolardan dolayı davacıların borçlu olmadığının tespiti ile ödenen bono bedellerinin tahsili talebine ilişkindir.
 
@@ -182,6 +204,8 @@ Yine doktrin ve uygulamada belirlenmiş olan ana kıstaslara gelince; bunlardan 
 Davacıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160554000)
 
 Fabrikası mekanik işlerinin yapılmış ve bitmiş olduğunun tespite ilişkin talebimizden feragat ettiklerinin (vazgeçtiklerinin) beyan edildiği, yargılama sırasında 31/12/2021 uyap kayıt tarihli davanın tam ıslahı sonrası sunulan yeni dava dilekçesi ile teminat mektubuna borçtan sorumlu olmadığı ve icra takibine konu borçtan davacının davalı bankanın taşınmazı ihale alabilecek kadar borçlu olmadığının tespitine karar verilmesini talep etmiştir. Mahkemece davacı vekilinin tam ıslahı ve yeni dava dilekçesini içerir dilekçesinnin HMK'nın 177/3 maddesi uyarınca davalıya tebliğ edilmediği ve yeni dava dilekçesine göre dilekçe teati aşamasının tamamlanmadığı gibi davacının yeni dava dilekçesindeki tüm talepleri ve dava değeri açıklattırılmak, taleplerinin niteliğine göre yargılama yapılmak suretiyle talepleri hakkında olumlu/olumsuz karar verilmediği ve usule aykırı davranıldığı anlaşılmakla kamu düzeninden olan bu husus Dairemizce resen gözetilmiştir. Kabule göre de; 13.12.1967 tarihli,1966/16 Esas, 1967/7 Karar sayılı ve 11.06.1969 tarihli, 1969/4 Esas, 1969/6 Karar sayılı İBK'da, banka teminat mektuplarının hukuki niteliği itibariyle garanti sözleşmesi olduğu belirtilmiştir.
 Anılan 1967 tarihli İBK'da "...Bankanın sıfatı teminat veren olduğundan, taahhüdü esas sözleşmeyi yapan taraflardan ve esas akitten ayrı ve tamamen müstakildir. Bankanın taahhüdü lehtarın borcunun geçerliliğine ve varlığına bağlı olmaksızın garanti taahhüdü olarak tecessüm eder. Bir kimse, asıl borçlunun ileri sürebileceği itirazlara bakılmaksızın borcun yerine getirilmemesinden doğan zararın tazminini kabul etmesi halinde o kimseye garanti veren durumundadır. Üçüncü şahsın fiilini garanti eden, yani bu şahsın bir şey yapacağını başkasına vadeden şahıs müstakil bir taahhüt altına girmiştir." denilmiştir. Her iki içtihadı birleştirme kararında, teminat mektuplarının mahiyeti itibariyle 818 sayılı Borçlar Kanunu'nun 110. maddesindeki (6098 sayılı TBK'nın 128.maddesindeki) "üçüncü şahsın fiilini taahhüt" niteliğinde bir garanti sözleşmesi olduğu belirtilmiştir.

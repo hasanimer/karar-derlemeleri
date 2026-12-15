@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2022/1218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779450300)
+
 Davalı ... vekili, müvekkilinin Hisse Devir ve Ortaklığın Sona Erdirilmesi Şartlarını içeren Sözleşmeden kaynaklanan tüm yükümlülüklerini yerine getirdiğini, ... Madencilik Enerji Nakliye Tarım Hay.San.
 
 …
@@ -38,6 +40,8 @@ Davacı vekili ve davalı ... vekilinin istinaf itirazlarının 6100 sayılı HM
 
 ## Ankara BAM 21. HD 2022/1075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815571200)
+
 Davacı vekili dava dilekçesinde özetle; borçlu ... Turizm A.Ş. ile ... A.Ş. ... şubesi arasında 11.10.2012 tarihli 13.000.000 TL meblağlı ve 29.04.2014 tarih 15.000.000.TL meblağlı genel kredi sözleşmeleri imzalandığını, müşterek müteselsil borçlulardan ...
 
 …
@@ -53,6 +57,8 @@ Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Ankara 15. İcra Müdürlüğünün 2015/20582 esas sayılı dosyasının incelenmesinde; davacı alacaklı banka tarafından davalı borçlular aleyhine 1.189.000,00 TL asıl alacak, 18.777,00 TL işlemiş faiz olmak üzere toplam 1.207.777,00 TL alacağın tahsili ve 915.940,00 TL lik teminat mektubunun blokesi amacıyla takip başlatıldığı, takip talebinin Not 3 kısmında davalı ... Turizm Tic. A.Ş'nin nakit riskinin 729.000,00 TL ve temerrüdünden, gayrinakit riskin 540.000,00 TL'lik kısmından sorumlu olduğunun açıkça yazıldığı, borçluların süresinde itiraz etmesi üzerine takibin durduğu ve İİK'nın 67.maddesinde öngörülen 1 yıllık hak düşürücü süre içerisinde işbu itirazın iptali davasının açıldığı görülmüştür.
 
 ## Ankara BAM 21. HD 2022/1049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807820800)
 
 Mahkemece, taraflar arasında akdedilen genel kredi sözleşmesinde müşterinin teminat mektubu bedelini bankaya yatırmayı taahhüt ettiğine yönelik hüküm bulunduğu, davalı kefiller yönünden ise sözleşmede teminat mektubu bedelinin depo edilmesine yönelik açık hüküm bulunmadığı gerekçesiyle davalı şirket hakkındaki davanın kabulüne, muhatabı ... olan 31/05/2012 tarihli ... numaralı 50.000,00 TL bedelli kesin teminat mektubu bedelinin davacı bankada açılacak faiz getirmeyen bir hesapta depo edilmesine, diğer davalılar hakkında açılan davanın reddine karar verilmiştir.
 
@@ -74,6 +80,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 43. HD 2022/958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812538100)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, açılan davanın davacı bankanın dava dışı ...
 
 …
@@ -87,6 +95,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı ... vekilini
 
 ## Ankara BAM 21. HD 2022/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784098800)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili Banka ile davalı ... Tic.Ltd.Şti. arasında imzalanan Genel Kredi Sözleşmesine istinaden dava dışı ... Bilişim ...
 
 …
@@ -97,6 +107,8 @@ Bu durumda davacı bankanın gerek asıl dava konusu ilamsız icra takibinde ger
 Bu durumda davacı vekilinin asıl ve birleşen davada hüküm altına alınan gerek icra inkar tazminatı gerekse vekalet ücreti yönünden eksik veya hatalı hesaplama yapılmadığı da anlaşılmış olmakla davacı vekilinin asıl ve birleşen davada bu konudaki istinaf sebebinin de reddi gerekmiştir.
 
 ## İstanbul BAM 43. HD 2022/823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777834400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince ihtiyati haciz talebi hakkında yapılan inceleme ve değerlendirme sonunda, "Davanın itirazın İptali davası olduğu, yargılamanın konusunun takip ve dava tarihleri itibariyle davacının iddia ettiği alacağın varlığı miktarına ilişkin olduğu, davacının takip ve dava tarihi itibariyle varlığını iddia ettiği ve işbu ihtiyati haciz talebine konu ettiği gayrinakdi alacakların takip ve dava tarihleri itibariyle muaccel olmadıkları, dava tarihi itibariyle muaccel olmayan alacağın dava tarihinden sonra muaccel olduğu iddiası ile ihtiyati haciz talep edilemeyeceği, nitekim dava tarihinden sonra doğmuş veya doğacak alacakların işbu yargılamanın konusunu da oluşturmadığı anlaşılmakla; davacı vekilinin koşulları oluşmayan ihtiyati haciz isteminin reddine," karar verilmiştir.
 
@@ -130,6 +142,8 @@ Davalılar vekilinin istinaf başvurularının kabulü ile Ankara 13. Asliye Tic
 
 ## İstanbul BAM 12. HD 2022/771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779106000)
+
 …
 
 : Dava;davacı- alacaklı banka tarafından , davalı- asıl borçlu şirket ile ... AŞ arasında imzalanan genel kredi sözleşmesine diğer davalı- borçluların müteselsil kefil olduğu kefalet sözleşmeleri uyarınca teminat mektubu kredi hesabı bakiye alacağından kaynaklanan ''7.516,80-TL asıl alacak+ 34.599,82-TL işlemiş faiz+1.889,99-TL BSMV olmak üzere 44.001,61-TL nakit alacak ile 3.070-TL gayri nakit alacağın deposu istemiyle 26.07.2012 tarihinde başlatılan İstanbul ... İcra Dairesi'nin ... Esas sayılı ilamsız takibe karşı davalı- borçluların ödeme emrine vaki itirazının iptali istemine ilişkindir. Davalı asıl borçlu şirket tarafından imzalanan 09.07.1997 tarihli genel kredi sözleşmesi ile 05.08.1997 kredi ek sözleşmesi kapsamında davalı şirketin davacı nezdinde teminat mektubu kredisi hesabı bulunmaktadır. Diğer davalılar genel kredi sözleşmelerine ayrı ayrı müteselsil kefil sıfatıyla nakit , gayri nakit alacaklara 5.000-TL ve 5.500-TL olmak üzere toplam 10.500-TL'ye kadar müteselsil kefil olmuşlardır.
@@ -143,6 +157,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalılar ... Ltd. Şti. v
 
 ## İstanbul BAM 13. HD 2022/742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772641200)
+
 Dava, genel kredi sözleşmesi, ticari taşıt kredi sözleşmesi ve ticari kredi kartı sözleşmesinden kaynaklı alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptaline ilişkindir.
 
 …
@@ -154,6 +170,8 @@ Dava, genel kredi sözleşmesi, ticari taşıt kredi sözleşmesi ve ticari kred
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 15. Asliye Ticaret Mahkemesi'nin 04/07/2019 tarih ve 2018/103 Esas - 2019/703 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2022/716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752335700)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile diğer kefil ve asıl borçlu adına kayıtlı dört adet taşınmaz üzerinde davacı banka lehine ipotek tesis edildiğini, .... İcra Müdürlüğünün ....
 
@@ -168,6 +186,8 @@ Garanti sözleşmesi niteliğinde olması nedeniyle banka teminat mektubu ile te
 Banka teminat mektubu, garanti sözleşmesi niteliğinde temel ilişkiden bağımsız bir borç/alacak ilişkisi yaratan ve tarafları banka ve muhatap olan bir sözleşme olmasına rağmen, bazı konular yönünden üçlü bir ilişkiyi de bünyesinde barındırır. Bu üçlü ilişkide muhatap; hem temel ilişkinin hem de banka teminat mektubu sözleşmesinin tarafıdır. Garanti alan muhatabın, bankaya karşı herhangi bir yükümlülüğü bulunmamaktadır. Yalnızca, riskin gerçekleşmesi durumunda banka teminat mektubunu ibraz ederek bankadan garanti edilen bedeli tahsil etme hak ve yükümlülüğüne sahiptir. Ancak lehtar, temel ilişkide muhataba karşı sorumlu olmakla beraber, bankaya karşı da teminat mektubundaki bedelin ödenmesi halinde kendisine rücu edilebileceği hususunda yükümlülük altına girmektedir.
 
 ## İstanbul BAM 45. HD 2022/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778028100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece;
 "...Mahkememizce yapılan yargılama sırasında toplanan deliller ve hükmü esas alınan ve bankacı bilirkişiler ... ve ... tarafından düzenlenen kök ve ek raporlar ile tüm dosya kapsamının birlikte değerlendirilmesi neticesinde davacı banka tarafından her ne kadar dava dilekçesinde davalı müflis şirket iflas idaresi tarafından davalı müflisin kefaletten kaynaklı alacağının masaya kaydedildiği, ancak davalının asıl borçlu olarak imzalamış olduuğu genel kredi sözleşmelerinden kaynaklanan kredi borcunun da bulunduğu, bu nedenle müflis iflas masası tarafından reddedilen bakiye kısmınında iflas masasına kayıt ve kabulüne karar verilmesi talep edilmiş ise de, davacı banka tarafından müflis şirket iflas masasına müracaat edilen dilekçenin incelenmesinden sadece müflis davalı şirketin kefaletinden kaynaklanan alacağın iflas masasına kayıt ve kabulü için talep de bulunulduğu, davalının asaleten imzalamış olduğu genel kredi sözleşmelerinden dolayı herhangi bir talebin bulunmadğı, bu nedenle iflas masası tarafından da sadece dilekçe ekinde davalının kefil olarak imzalamış olduğu genel kredi sözleşmeleri esas alınarak, bu sözleşmelerde ki kefalet limiti ile bağlı kalınarak talebin kabulüne karar

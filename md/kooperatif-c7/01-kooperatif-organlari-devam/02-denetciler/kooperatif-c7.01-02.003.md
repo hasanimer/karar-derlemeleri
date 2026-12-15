@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/6798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118801600)
+
 Davacı, davalı kooperatifin 25.06.2014 tarihli genel kurulunda 2013 yılı yönetim ve denetim kurulu üyelerinin kendi ibralarında ve bilanço, gelir gider cetvellerinin oylanmasında oy kullanmalarının yasa ve anasözleşmeye aykırı olduğunu, Bakanlıktan gönderilen talimata aykırı hususların gündeme alındığını, Bakanlık talimatı ile gündeme alınarak genel kurulun onayına sunulması gereken hususların gündeme alınmadığını, Ankara 2.
 
 …
@@ -42,12 +44,16 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacının diğe
 
 ## Yargıtay 23. HD 2015/6719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119062000)
+
 Bu durumda, mahkemece, yargılama giderleri ile ilgili iddia edilen zararın herbir davanın sonunda verilen kararın kesinleştiği tarihte oluştuğu, buna göre 2012 yılından önce yapılan genel kurullarda alınan ibra kararının, ancak herbir genel kurul tarihinden önce üyelik tespiti kararının kesinleşmesi ve ibra edilen faaliyet raporlarında ve bilançoda yargılama giderleri olarak açıkça gösterilmesi halinde geçerli sonuç doğurmasının ve davanın reddine dayanak yapılmasının mümkün olduğu gözetilerek kesinleşme tarihlerinin belirlenmesi, 20.05.2012 tarihli genel kurulda görüşülen ve oylanan bilanço, gelir gider raporu ile yönetim ve denetim kurulu faaliyet raporu ile varsa soruşturma raporu, üyeliğe haksız kabul edilmeme hususu ile ilgili yöneticiler hakkında açılmış ceza davası var ise buna ilişkin dosya getirtilerek, 4. gündem maddesinin iptali istenen genel kurulda oylanan faaliyet raporlarında ve bilançoda yer alan yargılama giderleri değerlendirilip, 1163 sayılı Kooperatifler Kanunu'nun 86. maddesine dayalı olan ve 11.06.2008 tarihli ve 26903 sayılı Resmi Gazete’de yayımlanmış olan tebliğlerde belirtilen şartlara uygun olarak düzenlenip düzenlenmediği, raporların gerekli tebliğ ve
 ilan işlemlerinin usulüne uygun yapılıp yapılmadığı, ibranın gerçek anlamda yapılıp yapılmadığı hususlarında açıklamalı, gerekçeli ve denetime elverişli rapor alınması, oluşacak uygun sonuç dairesinde, tarafların iddiaları ve savunmaları ile 6762 sayılı TTK'nın 327., 354. ve 380. madde hükümleri de değerlendirilerek bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı gerekçeye dayanılarak yazılı şekilde hüküm tesisi doğru görülmemiştir.
 
 SONUÇ: Yukarıda (1a) numaralı bentte açıklanan nedenlerle, asıl davada davacılar vekilinin temyiz itirazlarının reddine, (1b) numaralı bentte açıklanan nedenlerle, asıl dava yönünden verilen hükmün, davacılar B.. Y.., N.. D.., Ö.. U.., E.. K.., E.. K.., İ.. P.., E.. P.. ve L.. İ.. yönünden gerekçesi değiştirilerek ve hüküm fıkrasının 1. bendindeki, "asıl davanın ve" ibaresi çıkarılarak, yerine "asıl davada davacılar B.. Y.., N.. D.., Ö.. U.., E.. K.., E.. K.., İ.. P.., E.. P.. ve L.. İ.. yönünden, HMK'nın 114/2 ve 115/2. maddesi uyarınca, davanın usulden; davacılar F.. Y.., Ha...., K.. O.. ve E.. O.. yönünden ise esastan ve " ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2015/6213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118883900)
 
 Davacı vekili, davalı kooperatifin 30.12.2013 tarihinde yapılan olağan genel kurul toplantısına çağrının usulüne uygun yapılmadığını, müvekkilinin toplantıya usulüne uygun olarak çağrılmadığını, bu hususun anasözleşme hükümlerine ve iyiniyet esaslarına aykırılık teşkil ettiğini, tasfiye kurulu başkanı Ş... ve üye D.... ortaklardan genel kurul kararı olmadan aidat topladıklarını, bu aidatları hesaplara intikal ettirmediklerini, kooperatifin elektrik ve su aboneliğinin kapanmadığını, Babaeski Vergi Dairesi'ne Harita ve Kadastro mühendisinden kesilen stopaj ve diğer kesintilerin ödenmediğini ileri sürerek, 30.12.2013 tarihli genel kurul toplantısında alınan tüm kararların iptaline, aksi düşünülür ise 5, 6, 7 ve 8 nolu kararların iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -70,6 +76,8 @@ Toplam 7 ortaklı davalı kooperatifte, 4 ortağın toplantıya katıldığı, i
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) ve (3) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/4905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203304100)
 
 Davacı vekili, müvekkili murisinin davalı kooperatif üyesi olduğunu, davalı kooperatif tarafından mirasçılar hakkında takibe girişildiğini ancak takibe konu borcun ödendiğini ileri sürerek, borçlu olmadığının tespiti ile takibin iptaline ve %40 kötüniyet tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, tarafların temyiz itirazlarının kab
 
 ## Yargıtay 23. HD 2015/3230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199858400)
+
 Davacılar vekili, davalının davacı kooperatifin eski başkanı olduğunu, görevi sırasında 4.279,00 TL'yi zimmetine geçirdiğini ve ... Ağır Ceza Mahkemesi'nin 2009/63 E. sayılı dosyasıyla hüküm giydiğini, karar sonrasında etkin pişmanlık gereğince bu miktarı ödediğini, fakat davalının işbu parayı zimmetine geçirdiği tarih olan 10.03.2002 tarihi ile etkin pişmanlık gereğince paranın ödendiği tarih arasındaki yasal faizden de sorumlu olduğunu, bu nedenle hakkında .... İcra Müdürlüğü'nün 2010/5829 E. sayılı dosyasıyla icra takibi başlatıldığını, takibe itiraz nedeniyle takibin durduğunu ileri sürerek, itirazın 8.500,00 TL'lik kısmı için iptali ile %40 icra inkâr tazminatının tahsilini talep ve dava etmiş, 27.06.2013 tarihli ıslah dilekçesi ile itirazın 8.427,97 TL'ye ilişkin kısmının iptalini, bu miktarın 4.279,00 TL'sine takip tarihinden itibaren faiz yürütülmesini istemiştir.
 
 Davalı vekili, .... Ağır Ceza Mahkemesi'nin 2009/63 E. sayılı kararıyla müvekkilinin zimmetinde sayılan 4.279,00 TL'nin ... şirketine ödenen bir alacak olduğunu, fakat şirketin bu ödemeyi muhasebeleştirmemiş olması nedeniyle müvekkilinin yedinde sayıldığını, müvekkilinin itibarının zedelenmemesi için bu miktarın yeniden ödendiğini, bu nedenle faiz istemenin kötüniyetli olduğunu ve talebin zamanaşımına uğradığını savunarak, davanın reddini ve %40 kötüniyet tazminatının tahsilini istemiştir.
@@ -112,9 +122,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2015/3086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200774600)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. maddesinin yollamasıyla 6762 sayılı TTK'nın 341. maddesi uyarınca sorumluluk davasının denetçiler tarafından ya da denetçilerin tümü tarafından verilen vekaletname ile vekil tarafından açılması ve takip edilmesi gerekir.
 
 ## Yargıtay 23. HD 2015/1963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201332300)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre; davacı kooperatifin uğramış olduğu toplam 352.048,07 TL zararın; 305.160,43 TL'sinden davalı kooperatif başkanı ...'ın münferiden, 37.614,38 TL'sinden davalılar kooperatif başkanı ... ile diğer yönetim kurulu üyeleri ..., ..., ... ve ...'in müşterek ve müteselsilen, 9.273,26 TL'sinden ise davalılar kooperatif başkanı ... ile diğer yönetim kurulu üyeleri ..., ..., ..., ... ve ...'in müşterek ve müteselsilen sorumlu oldukları gerekçesiyle, asıl ve birleşen davaların kabulüne karar verilmiştir.
 
@@ -129,6 +143,8 @@ Somut olayda, dava yönetim kurulu üyelerinin vermiş olduğu vekaletname ile v
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/1954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202087000)
 
 Davacı vekili, davalının kooperatif yönetim kurulu üyesi olarak görev yaptığı dönemde kooperatif aleyhine bir takım haksız kazançlar temin ettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL'nin davalıdan tahsilini talep ve dava etmiştir.
 
@@ -149,6 +165,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2015/1538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200297800)
+
 Davacı vekili, müvekkili tarafından davalıya ödenmiş olan iş avansının iadesi amacıyla başlattıkları icra takibine davalının itirazının haksız olduğunu ileri sürerek, itirazın iptali ile %20 'den az olmamak üzere icra inkâr tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -165,10 +183,14 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin temy
 
 ## Yargıtay 23. HD 2015/1340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199581800)
+
 Dosya kapsamından davacı kooperatifin 09.03.2002 tarihli genel kurul toplantısında denetim kurulu üyeliklerine ... ve ...'ın atandığı, 08.04.2002 tarihinde açılan dava dilekçesine denetim kurulu üyeleri adına eklenen vekaletnamede ise ... ve ... imzalarının bulunduğu, Dairemizin 26.02.2014 tarihli geri çevirme kararı ile 1163 sayılı Kooperatifler Kanunu'nun 98. maddesinin yollamasıyla ...'nın 341. maddesi uyarınca sorumluluk davasının denetçiler ya da denetçilerin vekili tarafından açılmış olması ve takip edilmesi gerektiği belirtilerek, Ticaret Sicil Memurluğu'ndan davacı kooperatifin en son denetim kurulu üyelerinin isim ve adresleri sorularak; adı geçen avukata denetim kurulu üyelerinin tamamının denetçi sıfatıyla verdikleri vekaletname var ise sunulmasının temini, vekaletname sunulamaz ise gerekçeli karar, davacılar vekilinin temyiz dilekçesi ile geri çevirme kararının isimleri bildirilecek olan kooperatif denetim kurulu üyelerinin her birine kooperatif tüzel kişiliğinin denetçileri sıfatıyla tebliğe çıkarılması, denetim kurulu üyelerine usulüne uygun olarak tebliği ile işlemeye başlayan temyiz süresinin beklenmesi, denetim kurulu üyelerinin tamamı tarafından süresinde kaleme
 alınması gereken temyiz dilekçesi sunulması halinde eklenmesi, temyiz etmemeleri halinde temyize muvafakat edip etmedikleri hususunda temyiz süresi içinde imzalı yazılı dilekçe vermeleri halinde usulüne uyan kimlik tespiti de yapılarak, bu hususun bir tutanak ile belirlenmesi, temyiz dilekçesinin ya da temyiz dilekçesini benimsediklerini yazılı olarak beyan etmeleri halinde bu dilekçenin davalılar vekiline tebliği ile temyize cevap süresinin beklenmesi ve hükmün temyiz edilmesi halinde temyiz dilekçesinin eklenmesi istenilmiş ise de hükmü davacı kooperetif denetim kurulu üyeleri adına temyiz eden, Av. ...'ın son denetim kurulu üyelerinin verdiği vekaletnameyi ibraz edemediğini açıkladığı, yine geri çevirme kararı doğrultusunda son denetim kurulu üyeleri olarak bildirilen ... ve ...'e gerekçeli karar, Av. ... tarafından sunulan temyiz dilekçesi ve Dairemiz geri çevirme kararı tebliğ edilmesine rağmen adı geçenlerce hükmün temyiz edilmemiş olduğu ya da temyiz dilekçesinin benimsendiğine dair bir dilekçe sunulmadığı anlaşılmıştır.
 
 ## Yargıtay 23. HD 2015/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202995700)
 
 Davacı kooperatif denetçileri vekili, davalıların kooperatifin eski yöneticileri olduklarını, davacı kooperatifin 31.05.2012 tarihinde yapılan genel kurul toplantısından sonra kooperatif belgeleri üzerine yapılan ön incelemede hesaplarda tutarsızlık bulunduğunun anlaşıldığını ileri sürerek, belirsiz alacak olarak şimdilik 1,00 TL kooperatif zararının davalılardan tahsilini talep ve dava etmiştir.
 
@@ -189,6 +211,8 @@ Bu durumda mahkemece, davanın gelindiği aşamada kooperatifi temsil ile yetkil
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı kooperatif denetçileri vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/3276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114074400)
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; dava konusu olan bağımsız bölümün kooperatif yönetim kurulu tarafından alınan 1989 tarihli karar ile kur'aya tabi tutulmaksızın davacıların murisi adına tahsis edildiği ve dairenin murise 1990 tarihinde teslim edildiği, ancak kat mülkiyetine geçilirken taşınmazın kooperatif üyesi olan davalı Y..
 

@@ -106,6 +106,8 @@ Bu durumda Mahkemece, davacının delil olarak davalı kooperatif kayıtlarına 
 
 ## Sakarya BAM 7. HD 2026/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204135600)
+
 Davacı vekili dava dilekçesinde özetle; davacının davalı kooperatifin üyesi olduğunu, davalı kooperatifin 29.05.2013 tarih 2013/5 sayılı çıkarma kararı ile kooperatife borçlu olduğu iddiası ile ihraç edildiğini, ihraç kararının Gebze 4. Noterliği ... yevmiye nolu 31.10.2013 tarihli ihtarnamesi ile bildirildiği, ihtarnamenin 02.12.2013 tarihinde davacıya tebliğ edildiğini, davalı kooperatifin yapılan her genel kurulda tekrar tekrar aynı borca ilişkin ihraç kararı verildiğini, kooperatifin daha önce de mükerrer nedenlerle almış olduğu ihraç kararları hakkında bu ihraç kararlarının iptaline yönelik davaların taraflarınca açıldığını, Kadıköy 2.Asliye Ticaret Mahkemesi'nin 2006/125 Esas sayılı dosyası ile müvekkili hakkında görülen davanın lehlerine sonuçlanarak ihraç kararının iptaline karar verildiğini, kararın kesinleştiği, Gebze 2. Asliye Hukuk 2012/594 E.
 
 …
@@ -144,6 +146,8 @@ Birleşen dava yönünden; davacı vekilinin istinaf başvurusunun KABULÜ ile H
 
 ## İstanbul BAM 17. HD 2025/1626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185320800)
+
 Mahkemece; mevcut dava ve bir kısım birleşen dava heyetli olarak görülmüş ise de; birleşmeden sonra 09/02/2011 tarih ve 6110 sayılı Kanunun 13. maddesi ile asliye ticaret mahkemelerinin tek hakimli olacağı düzenlemesinin getirildiği ve dosyanın tek hakimli olarak devam ettiği anlaşıldığından davacı vekillerinin dosyanın heyetli görülmesi gerektiği yönündeki itirazlarının yerinde görülmediği, mevcut dosya davacısı ve birleşen dosya davacılarının 05/06/2005 tarihli olağan genel kurulun 5 nolu gündem maddesinde alınan küçük çarşı grubunu temsil eden 28 adet dükkan sahibi ortaklardan kooperatif aleyhine elde ettikleri rant kadar 90.000,00 TL ödeme kararının kesinleşen Bakırköy 2.
 
 …
@@ -165,6 +169,8 @@ Bakırköy 6. Asliye Ticaret Mahkemesinin 2014/326 Esas, 2024/909 Karar sayılı
 …
 
 ## İstanbul BAM 17. HD 2025/1571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183700400)
 
 Davacı dava dilekçesinde özetle; müvekkilinin davalı kooperatifin ortağı ve aynı zamanda denetçisi olduğunu, davalı kooperatifin 2019 ve 2020 yıllarına ilişkin 12/08/2021 tarihli olağan genel kurul toplantısında dilekçesinde ayrıntılı olarak bildirdiği şekilde birçok sorun ve usulsüzlük yaşandığını, denetçi olarak önceden yapılan usulsüzlük uyarılarının ve taleplerinin dinlenmediğini, kanuna aykırı kararlar alındığını ileri sürerek dilekçesinde ayrıntılı olarak bildirdiği nedenlerle davalı kooperatifin 12/08/2021 tarihli Olağan Genel Kurul'unun iptaline karar verilmesini talep ve dava etmiştir.
 

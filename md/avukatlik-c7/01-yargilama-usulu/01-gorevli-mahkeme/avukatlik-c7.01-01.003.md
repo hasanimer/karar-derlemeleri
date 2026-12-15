@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2010/16894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778351700)
+
 Davacı, dava dışı ... ......en olan alacağının tahsili için, vekili olan davalının, ... 10.İcra Müdürlüğünün 2003/357 esas sayılı dosyası üzerinden takip başlattığını, davalının, satış aşamasına gelindiğinde, kendisinin bilgisi ve rızası dışında dosya borçlusuyla 62.500,00YTL üzerinden protokol imzaladığını, protokol gereğince tahsil etmiş olduğu 30.000,00 YTL'nin 25.000,00 YTL’lik kısmını ödediğini, bakiye 5.000,00 YTL'lik kısmını ise ödemediğini, tahsilatla ilgili hesap ve bilgi vermeyen davalıyı 16/06/2004 tarihli azilname ile azlettiğini, azilden sonra da borçlu tarafından yapılan ödemelerin kendisine iade edilmediğini, davalının uhdesinde bulunan 35.092,00 YTL’nin tahsili için başlatmış olduğu icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 icra inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davcının bilgisi ve rızası ile dava dışı takip borçlusu ile protokol imzalandığını, davacının protokol dahil tüm belgeleri teslim alarak kendisini 1.7.2004 tarihli tutanakla ibra ettiğini savunarak, davanın reddini dilemiş, karşı dava ile, davacıya vekaleten tahsil etmiş olup, hapis hakkını kullanmak suretiyle elinde tutmuş olduğu 22.500,00 TL’nin, fazlaya ilişkin hakları saklı kalmak suretiyle, kendisine aidiyeti yönünde karar verilmesini talep etmiş, ... bu dava ile birleştirilen ... 5. asliye Hukuk Mahkemesine ait 2005/49 esas sayılı dava ile de, 22.500,00 TL vekalet ücreti ve masraf alacağının tahsilini talep etmiştir.
@@ -36,6 +38,8 @@ SONUÇ : 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazların
 
 ## Yargıtay 14. HD 2007/12555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852212300) ⚠ Bedesten künyesindeki karar tarihi (24.10.2007) metindeki hüküm tarihiyle (25.10.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Dava, geçit hakkı istemine ilişkindir.
 
 …
@@ -45,6 +49,8 @@ Davanın görevsizlik, yetkisizlik nedeniyle reddine ya da dava nakline veya aç
 SONUÇ: Yukarıda 1 numaralı bentte yazılı nedenlerle davalı ... vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bent uyarınca, hüküm fıkrasına 4. bent olarak "Avukatlık Asgari Ücret Tarifesi gereğince kendisini vekille temsil ettiren davalı yararına 200.00 YTL avukatlık ücreti takdiriyle bu bedelin davacıdan alınarak davalı tarafa verilmesine" cümlesinin eklenmesine, hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 20. HD 2007/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898968300)
 
 H.Y.U.Y.'nın 25. maddesine göre yargı yeri belirlenmesi için her ne kadar karşılıklı olarak verilip kesinleşen görevsizlik kararı gerekli ise de, somut olayda; yasada yapılan değişiklik gözönüne alındığında, Baro Hakem Kurulları mevcut olmadığından, dosyanın ilk açıldığı ... 1. Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
 
@@ -111,6 +117,8 @@ Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182568300)
+
 Davalı vekili cevap dilekçesinde özetle; uyuşmazlık konusunda görevli mahkemenin İş Mahkemeleri olduğunu, esasa ilişkin olarak müvekkilinin davacı şirkette çalışırken kendisine yapılan mobing sebebi ile istifaya zorlandığını ve baskılara dayanamayarak istifa ettiğini, iddia edildiği gibi ...
 
 …
@@ -135,10 +143,14 @@ Kimya Enerji Sanayi Ticaret Limited Şirketi'nin ticari defterlerinin birlikte i
 
 ## Samsun BAM 2. HD 2025/1759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186218600)
+
 Çarşamba 5.Asliye Hukuk Mahkemesi kararında özetle; " Dava, davalılar hakkında kambiyo senetlerine mahsus takip yolu ile icra takibine konu edilen senede dayalı alacağın aradan geçen zamana rağmen ödenmediğinden meydana gelen zararın tahsili istemine ilişkin olduğunu, taraflar arasındaki uyuşmazlığın kambiyo senetlerine özgü haciz yolu ile icra takibine konu edilen alacağın aradan geçen zamana rağmen ödenmediğinden meydana gelen zararın tahsili istemine ilişkin olduğu kambiyo senetleri, 6102 sayılı TTK'nın 670 ve devamı maddelerinde düzenlendiği, bu nedenle, TTK'da düzenlenmiş olan kambiyo senedinden kaynaklanan hukuk davaları, mutlak ticari dava olup, davaya bakma görevinin Asliye Ticaret Mahkemesine ait olduğu, HSK Genel Kurulunun 07/07/2021 tarihli ve 608 sayılı kararı ile Samsun Asliye Ticaret Mahkemelerinin yargı çevresinin Samsun ilinin mülki sınırları olarak belirlendiği ve kararın 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği, eldeki davanın da TTK'nın 4.
 Maddesinde belirlenen ticari davalardan olduğu, davacı vekilince işbu davanın "Asliye Ticaret Mahkemesi" sıfatıyla açılmış bulunduğu, Mahkemelerin kanunla düzenlenen görev kuralları kamu düzenine ilişkin ve 6100 sayılı HMK'nun 114/1-c ve 115 maddeleri gereğince dava şartlarından olup davanın her aşamasında istek olmaksızın resen gözetileceği anlaşıldığından mahkemenin görevsizliğine" şeklinde görevsizlik kararı vermiştir.
 
 ## İstanbul BAM 14. HD 2025/1400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178866400)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili hakkında Bakırköy 8. İcra Müdürlüğünün ... Esas sayılı dosyası ile takip başlatıldığını, takibin hukuka aykırı olarak kesinleştiğini, davalının yetkili hamili olduğu ve keşidecisi Metin ..., ciranta davacı ... ... olan bonolara ilişkin icra tehdidi altında bulunulması sebebiyle ödeme yapılmak durumunda kalındığını iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla Bakırköy 8.
 
@@ -164,6 +176,8 @@ Davacı ve davalı vekilleri tarafından ileri sürülen istinaf başvuru nedenl
 
 ## İstanbul BAM 8. HD 2024/1864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092701300)
+
 Hal böyle olunca; dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesiyle çıkarılan sonuç ve oluşturulan hükümde usul ve yasaya aykırı bir yön bulunmamasın ve özellikle az yukarıda açıklanan yasal düzenlemeler nedeniyle, prim borçlusu sigorta şirketine ait prim borçlarının ödenmesinden davacının sorumluluğu yoluna gidilemeyecek olmasına; bundan ayrı eldeki davanın başlangıçta iş mahkemesi nezdinde açıldığı, iş mahkemesince verilen görevsizlik kararına karşı istinaf yasa yoluna başvurulması üzerine İBAM 33.HD. Başkanlığı'nca yapılan istinaf incelemesi neticesinde verilen 15/05/2019 gün ve 2019/901 Esas-2019/1125 Karar sayılı ilamla, taraflar arasındaki uyuşmazlığı çözmekle görevli mahkemenin asliye ticaret mahkemesi olduğu, iş mahkemelerinin görevi kapsamında kalmadığı açıklanarak, davanın açıldığı İstanbul 36.
 İş Mahkemesi'nce verilen görevsizlik kararına karşı gidilen istinaf başvurusunun esastan reddine karar verildiği ve bu suretle de göreve ilişkin uyuşmazlığın çözüme kavuşturulmuş bulunduğu anlaşılmış olmasına göre, davalı kurumun açıklanan hususları amaçlayan istinaf başvurusunun yerinde olmadığı, reddi gerektiği sonucuna varılmıştır. 2-Davalı kurumun vekalet ücretine ilişkin istinaf itirazlarına gelince; İlk derece mahkemesi karar tarihinde yürürlükte bulunan, AAÜT'nin 13.maddesinde "Bu Tarifenin 2.bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti davanın görüldüğü mahkeme için bu Tarifenin 2.kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla, bu Tarifenin 3.kısmına göre belirlenir." şeklinde düzenleme mevcut ise de;
 
@@ -172,6 +186,8 @@ Hal böyle olunca; dosya içerisindeki bilgi ve belgelere, mahkeme kararının g
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 6. Asliye Ticaret Mahkemesi'nin 15/09/2020 tarih ve 2019/448 Esas - 2020/508 Karar sayılı kararına karşı davalı kurum vekili tarafından yapılan istinaf başvurusunun yukarıda (2) sayılı bentte açıklanan nedenlerle KABULÜNE, öteki istinaf itirazlarının ise (1) sayılı bentte gösterilen sebeplerle REDDİNE, a/İstinaf yasa yoluna başvuran davalı kurum harçtan muaf olduğundan bu hususta karar verilmesine yer olmadığına, b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul 6. Asliye Ticaret Mahkemesi'nin 15/09/2020 tarih ve 2019/448 Esas - 2020/508 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032319700)
 
 San. ve Tic A.Ş.'ye yapacağı ödemeler doğrultusunda yazara ilgili ödeme aktarılacaktır.” ifadesinin yer aldığı, Mahkemece her ne kadar protokol gereği ödemenin her bir bölümün yayın kasetinin yayıncı kuruluşa tesliminden itibaren en geç 45 gün içinde yayıncıya yapılacağının kararlaştırıldığı, davalının bu hükmü kabul etmekle dava dışı şirketin fiilini taahhüt ettiğinin kabulünün gerektiği gibi belirlenen bu kesin vade kapsamında -bu süre içerisinde- alınan ücretin aktarılması gerektiği gerekçesi ile hüküm kurulmuş ise de, bu hükmün davacı ve davalı arasındaki kesin vadeye ilişkin olmadığı, dava dışı ve davalı arasındaki alacağa ilişkin sürenin belirli hali getirildiği ve davacıya bunun bilgisinin verilmesinin niteliğinde olduğu, dava dışı yapımcı şirketten ödeme gerçekleşmeden davacının alacak hakkının doğmayacağının protokol hükümlerinden anlaşıldığı, aksi yorumun protokol kapsamı ile bağdaşmadığı, dosya kapsamı ile ... Ltd. Şti. tarafından yapılması gereken ödeme gerçekleşmediğinin sabit olduğu, davalı tarafça ... Ltd. Şti.'ne karşı İstanbul ... İcra Müdürlüğü'nün ...
 Esas Sayılı dosyası ile icra takibi başlatıldığı ve icra takibinin başlama süresinin makul süre olduğu, davacının alacak hakkının protokol gereği doğmaması sebebiyle davanın reddi gerekirken kabulüne karar verilmesinin hukuka uygun olmadığı anlaşılmakla, davalı vekilinin bu yöndeki istinaf başvurusunun kabulü gerektiği anlaşılmıştır. Vekalet ücretinin hangi esaslara göre belirleneceği 4667 sayılı Avukatlık Kanununda Değişiklik Yapılmasına Dair Kanunun 81/son maddesi, Avukatlık Asgari Ücret Tarifesinin 7. maddesi ve 21.6.1966 tarihli ve 1966/9-9 sayılı Yargıtay İçtihadı Birleştirme Kararında gösterilmiştir. İlk Derece Mahkemesi tarafından, eğer süresi içerisinde gönderme talebi yapıldı ise dosyanın görevli Mahkemeye gönderileceği ve esas dosyada verilen karar sonucu vekalet ücreti takdir edileceği, bu aşamada mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, esastan sonuçlanmayan davada yargılama giderini düzenleyen HMK 331/2.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/9389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112322800)
+
 Davalı Kurum vekili cevap dilekçesinde; müvekkili Kurum kararının usul ve yasaya uygun olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -34,6 +36,8 @@ kağıt ürünler, yapıştırıcılar, kalemler, silgiler, kırtasiye tipi bant
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekillerinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102793900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin "BU OYUNCAKLARIN HEPSİ BENİM'' ibareli tanınmış markanın sahibi olduğunu, davalı şirketin "Bu oyun benim" ibareli marka başvurusuna anılan markasına ve başvurunun ayırt edicilik vasfını haiz olmadığı gerekçeleriyle yaptığı itirazının nihai olarak reddedildiğini, oysa dava konusu başvurunun 6769 sayılı Sınai Mülkiyet Kanunu'nun (6769 sayılı Kanun) 5 inci maddesinin 1 inci fıkrasının (b) bendi anlamında ayırt ediciliği haiz bulunmadığını, ayrıca dava konusu başvuru ile müvekkilinin marka işaretleri arasında benzerlik bulunduğu gibi başvurunun tescil edilmek istendiği mal ve hizmetlerin müvekkilinin markası kapsamında yer alan mal ve hizmetlerle aynı veya ilişkili olduğunu, dava konusu marka başvurusunun kötü niyetli olduğunu, davacıya ait markanın tanınmış olduğunu bu nedenle benzer olmayan mal ve hizmetler açısından da korunması gerektiğini belirterek 2020-M-9829 sayılı YİDK kararının iptalini ve tescili halinde dava konusu markanın hükümsüzlüğüne karar verilmesini talep etmiştir.
 
@@ -52,6 +56,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi i
 
 ## Yargıtay 11. HD 2024/5778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064910400)
+
 Davacı vekili dava dilekçesinde; davacı adına tescilli "Aqua Bra" ve "Aqua Form" ibareli markaların bulunduğunu, davalı gerçek kişinin ise 2018/46607 sayılı "Aqua Walks" ibareli marka başvurusunu yaptığını, bu başvuruya yapılan itirazın önce Markalar Dairesi Başkanlığı, sonrasında ise YİDK tarafından reddedildiğini, oysa dava konusu başvuru ile müvekkili markalarının yazılış ve seslendiriliş bakımından son derece benzer olduklarını, bu benzerliğin, her iki markanın tüketicilerin zihninde bıraktıkları genel intiba açısından iltibasa neden olacağını, hem davacı markalarının hem de dava konusu başvurunun asli unsurunun "Aqua" kelimesinden oluştuğunu, "Aqua" ibaresinin davacı tarafından 23.03.1999 tarihinde marka olarak tescil ettirildiğini ve yaklaşık 21 yıldır aktif olarak kullanıldığını, bu kullanım sonucu kendi sektörünün en büyük firmaları arasında yer alan müvekkili şirketin markasının tanınmış marka haline geldiğini, başvuru sahibinin "Aquawalks" ibaresini müvekkili ile aynı ve benzer mallar için marka başvurusuna konu ederek davacıya ait markayı taklit ettiğini ve buna bağlı olarak haksız kazanç elde etme yoluna gittiğini, dava konusu marka başvurusunun tescil edilmesi halinde
 bu markanın müvekkili şirketin ve tescilli markalarının kazanmış olduğu tanınmışlıktan haksız bir biçimde faydalanması sonucunu doğuracağını ileri sürerek, YİDK'in 2019-M-3730 sayılı kararının, 25 inci sınıfta yer alan “koruyucu amaçlar olanlar hariç her türlü malzemeden yapılmış iç-dış giysiler, çoraplar” malları yönünden iptaline, marka tescil edilmiş ise hükümsüzlüğüne karar verilmesini talep etmiştir.
 
@@ -68,6 +74,8 @@ Hukuk Dairesinin 2021/1686 E., 2022/6029 K. sayılı ilamının da bu yönde old
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018123900)
 
 1\.
 
@@ -87,6 +95,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2023/7260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990066900)
+
 Davacı-karşı davalı vekili dava dilekçesinde; müvekkilinin, 11.09.2008 tarihli belge ile "... EKOL ÇOCUK DÜNYASI ...
 
 …
@@ -103,6 +113,8 @@ mesleğinin gerektirdiği genel ve hukuki bilgisi ile çözümlenmesi mümkün o
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965264900)
 
 Davacı dava dilekçesinde; Yıldırım Eczanesi’nin sahibi olduğunu, kurumca Sosyal Güvenlik Kurumu kapsamındaki kişilerin Türk Eczacıları Birliği üyesi eczanelerden ilaç teminine ilişkin 2009 protokolüne göre bir adet reçeteden dolayı hakkında 250 TL cezai şart tahsili ve 3 ay süreyle sözleşmesinin feshi cezası uygulandığını, bu işlemin hukuka aykırı olduğu iddiasıyla tedbir talep ederek Mardin 1.
 
@@ -121,6 +133,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 11. HD 2022/8670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874405400)
+
 Davalı Türk Patent ve Marka Kurumu vekili, müvekkili kurum kararının usul ve yasaya uygun olduğunu savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -138,6 +152,8 @@ Enerji içecekleri (alkolsüz) mallarının bir araya getirilmesi hizmetleri;
 SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/7317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848532900)
 
 Davacı vekili, müvekkili şirketin ARÇELİK ve ÇELİK ibareli tanınmış markaların sahibi olduğunu, davalının 21.07.2017 tarihinde "ÇELİKLEŞTİRİYORUZ" ibareli marka tescil başvurusunda bulunduğunu, 2015/62742 kod numarası verilen başvuruya müvekkilince iltibas, tanınmışlık ve kötü niyet vakıalarına dayanarak başvurunun reddi istemi ile itirazda bulunulduğunu, itirazlarının Markalar Dairesi Başkanlığı tarafından reddedildiğini, bu karara yaptıkları itirazın ise YİDK tarafından kısmen yerinde görüldüğünü ve dava konusu başvuru ile müvekkiline ait 2002/29662 sayılı marka arasında iltibas tehlikesi bulunduğu gerekçesiyle başvuru kapsamından 42. sınıfta yer alan bir kısım hizmetlerin çıkarıldığını, oysa başvuru konusu işaretin, müvekkilinin itirazına mesnet tüm markaları ile görsel ve sesçil olarak aynı umumi intibayı bıraktıklarını, bu nedenle başvurunun tescilinin müvekkilinin ARÇELİK ve ÇELİK esas ve ayırt edici unsurlu markaları ile iltibasa sebebiyet vereceğini, anılan markanın müvekkili markasının ününden yararlanabileceğini, emsal alınabilecek birçok kesinleşmiş mahkeme kararı bulunduğunu ileri sürerek, YİDK'in 2017-M-5903 sayılı kararının iptaline, tescili halinde dava konusu
 markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
@@ -161,6 +177,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekillerinin temyiz istemle
 
 ## Yargıtay 3. HD 2020/6613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617922000)
+
 Davacı; davalı kurumun atıksu abonesi olduğunu, ticari işletmesinin bulunduğu mevkide temiz ve atık su şebekesi bulunmadığını, sondaj ile çıkardığı doğal kaynak suyunu açmış olduğu foseptik çukurunda biriktirdiğini ve buradaki suyu ücretini ödemek suretiyle davalı kurumdan temin ettiği vidanjör ile boşalttığını, buna rağmen davalı kurumun tamir ücreti, şebeke katılım ücreti ve kirlilik önleme payı tahsil etmesinin haksız olduğunu belirterek; dava tarihinden geriye doğru beş yıllık dönemde tahsil edilen tamir ücreti, şebeke katılım ücreti ve kirlilik önleme payı bedelinden şimdilik 100 TL'nin ticari faizi ile birlikte davalı kurumdan tahsilini talep etmiş, 22/07/2014 tarihli ıslah dilekçesi ile (şebeke katılım ücreti ve kirlilik önleme payı yönünden) talebini 47.165 TL'ye yükseltmiştir.
 
 Davalı; tahsil edilen bedellerin yasa ve yönetmelik hükümlerine uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -177,6 +195,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereği
 
 ## Yargıtay 1. HD 2020/3009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648636800)
+
 Dava, tenkis istemine ilişkindir.
 
 Davacı, mirasbırakan ...'ın, 54 ada 41 parseldeki 3 katlı tarihi evini ve 539 ada 10 parseldeki 7 nolu bağımsız bölümü davalı ...'ne 1016 ada 90 parseldeki dairesini davalı ... Derneği’ne, değerli mücevheratlarını davalı ... Müzesi'ne vasiyet ettiğini, bu işlemlerle saklı payının zedelendiğini ileri sürerek tenkise karar verilmesini istemiştir.
@@ -192,6 +212,8 @@ Bir başka husus, bilirkişi heyeti, mirasbırakanın tablolarının satışın�
 Tarafların yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/9390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559067800)
 
 Davacı alacaklı vekili, davalı borçlu ... hakkında takip başlatıldığını, borçlunun alacağı karşılayacak mal varlığı bulunmadığı ve hakkındaki takipleri sonuçsuz bırakmak için dava konusu taşınmazını 02.05.0212 tarihinde davalı ...'e onun da 20.07.2012 tarihinde davalı ...'e devrettiğini belirterek bu tasarrufların iptaline karar verilmesini istemiştir.
 
@@ -213,6 +235,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin tem
 
 ## Yargıtay 11. HD 2019/6977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546680400)
+
 Davacı vekili, müvekkili şirketin Avrupa'nın ve Türkiye'nin ilk kıvırcık yolluk ve paspas üretimi yapan şirketi olduğunu, "KIVIRCIK PASPAS" ve "KIVIRCIK" ibareli tescilli markalarının bulunduğunu, bu ibarenin aynı zamanda müvekkilinin ticaret unvanının ayırt edici kısmını oluşturduğunu, "www.kivircikpaspas.com.tr" alan adınının da müvekkili adına tescilli olduğunu, davalı şirketin "SERMAT KIVIRCIK PASPAS+şekil" ibaresinin tescili için diğer davalı Kuruma başvurduğunu, 2014/105739 kod numarası verilen başvuruya müvekkilince yapılan itirazın davalı Kurum tarafından nihai olarak reddedildiğini, oysa başvuru konusu ibare ile müvekkili markaları arasında iltibasa yol açacak düzeyde benzerlik bulunduğunu, öte yandan müvekkilinin ticaret unvanı ve alan adı nedeniyle de başvurunun tescilinin mümkün olmadığını, başvurunun kötü niyetle yapıldığını ileri sürerek, YİDK'in 2016-M-1118 sayılı kararının iptaline, davalı markasının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
 
 Davalı TPMK vekili, Kurum kararının usul ve yasaya uygun olduğunu, başvuru konusu ibare ile davacının itirazına mesnet markalar arasında iltibasa yol açacak düzeyde bir benzerliğin bulunmadığını savunarak, davanın reddini istemiştir.
@@ -233,6 +257,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 8. HD 2018/20261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468381700)
+
 Davacı vekili, dava konusu 372, 374 ve 376 parsel sayılı taşınmazların vekil edeni tarafından 2004 yılında ihale ile satın alındığını, 2004-2005 yıllarında dava konusu taşınmazlar üzerine şeker fabrikasından çıkan pancar artığı toprağın (,,,,,,,,) döküldüğünü, taşınmazlar üzerinde bu nedenle tarım yapamadığını belirterek dava konusu taşınmazlara davalı tarafından yapılan haksız müdahalenin men'ine, taşınmazlar üzerindeki toprağın kal’ine ve eski hale getirilme masraflarının tazminine karar verilmesini istemiş, 23/10/2008 tarihli celse de, men'i müdahale ve kal’e ilişkin taleplerinden feragat ettiklerini beyan etmiştir.
 
 Davalı ...Ş vekili, dava konusu taşınmazların daha önce şeker fabrikalarına ait iken 01/11/2004 tarihinde davacıya satıldığını, bu taşınmazların 1998 yılından 2004 yılına kadar şeker fabrikalarının atık dökme alanı olarak kullanıldığını, davacının bu hususu bilerek burayı aldığını, davacı dava konusu yerleri satın aldıktan sonra söz konusu atık dökme işinin ... Nakliyat A.Ş. tarafından yapıldığını bu nedenle ,,,,,,,, dava konusu taşınmazlara dökülüp dökülmediğinin tam olarak tespit edilemediğini, davanın bahsi geçen şirkete yöneltilmesi gerektiğini belirterek davanın reddini savunmuştur.
@@ -252,6 +278,8 @@ Somut olayda, davacının talebi, dava konusu taşınmazlara davalılar tarafın
 SONUÇ: Açıklanan nedenlerle, davacı vekilinin temyiz itirazları yerinde olduğundan kabulü ile Yerel Mahkeme hükmünün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/7144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463808300)
 
 Davacı vekili, müvekkilinin kek ve ambalajlarını içeren 1999/...
 

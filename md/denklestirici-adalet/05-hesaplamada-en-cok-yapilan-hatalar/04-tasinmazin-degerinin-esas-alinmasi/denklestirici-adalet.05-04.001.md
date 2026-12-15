@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2010/668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77167600)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davalılar Orman Genel Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü aleyhine açılan davanın reddine, davalı H... S...
@@ -34,6 +36,8 @@ Davacı, zapta karşı tekeffül hükümlerine dayanarak eldeki davayı açmış
 Yukarıda belirtilen taşınmazların vatandaşlar adına tapuya bağlanmasına ilişkin yasalar ile tescile karar veren mahkemelerin uyguladığı yasaların sonradan Anayasa Mahkemesi kararları gereğince iptal edilmiş olmaları veya anılan taşınmazlarla ilgili yeni yasal düzenlemeler yapılması Anayasa Mahkemesi kararlarının geriye doğru uygulanamayacak olması yanında, yanlış da olsa yasa ile veya yasalara dayanan kesinleşmiş yargı kararları ile oluşan kazanılmış haklara etkisi olmaz. Tapu kayıtlarının yargı yolu ile bedelsiz olarak iptaline karar verilemez. Zira yargının görevi yasaları uygulamaktır. Yasalar gereğince devlet kurumları tarafından tesis ve tescil edilen veya yasaları uygulayan mahkeme kararları gereğince kişiler adına tescil edilen tapu kayıtlarının iptaline karar vermek yasaları uygulamamak veya diğer bir deyişle yargının yasama organının üzerine çıkarak yetkili ve görevli olmadığı halde yasalara aykırı karar vermek olur.
 
 ## Yargıtay 5. HD 2024/6881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067411400)
 
 Mahkemece bozma kararına uyularak yeniden yapılan yargılama sonunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -55,6 +59,8 @@ Davalı Hazine vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi 
 
 ## Yargıtay 13. HD 2016/1360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221771500)
+
 Davacı, davalıdan 03.02.1994 tarihinde adi senetle davalıya ait taşınmazı 1.000 TL bedel karşılığında satın aldığını, tapuda devrin gerçekleştirilmediğini, adi senetle satın aldığı arsanın adına hükmen tescilini, eğer bu mümkün olmazsa davalıya ödemiş olduğu bedelin bugünkü değeri üzerinden iadesine karar verilmesini, istemiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -68,6 +74,8 @@ Az yukarıda yapılan açıklamalar ışığında somut olayda, davacının daya
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Ankara BAM 24. HD 2025/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123774000)
 
 Dava, davalı kooperatif tarafından davacıya yapılan taşınmaz devrinin gerçekleşmemesi nedeniyle taşınmaz bedeli ve yapılan masrafların tahsili istemine ilişkindir.
 

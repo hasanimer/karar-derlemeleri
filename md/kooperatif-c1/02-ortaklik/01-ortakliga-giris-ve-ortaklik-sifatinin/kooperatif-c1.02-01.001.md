@@ -31,6 +31,8 @@ Davacı, Birlik olarak gönüllülük esasına ve 5200 sayılı Tarımsal Üreti
 
 ## Danıştay 8. D. 2018/962 E., 2022/8405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891227700)
+
 Yönetmeliğin 18. maddesinin 1. fıkrası yönünden; kooperatiflere ortak olma, üyelikten çıkma, kooperatif ortaklığının devri şartlarının 1163 sayılı Kooperatifler Kanununda düzenlendiği, dava konusu düzenlemede ise, aracı alanın, bu alımla birlikte ticari taşıma hakkı ve varsa kooperatifteki üyelik hakkının da yeni sahibi olacağı yönünde karar alınmak suretiyle, kooperatif ortaklığı (üyeliği) yönüyle, Kanun'da yer almayan bir düzenlemeye yer verildiği, bir kooperatif üyesi olan bir kişinin ticari taşıma hakkını satması durumunda, devralan kişinin salt aracı devir almasıyla bu kooperatife üye olamayacağı, 1163 sayılı Kanunun ilgili hükümleri uyarınca devralan kişinin ortaklık niteliklerini taşıması gerektiği gibi kooperatif yönetim kurulunca ortaklığa kabul kararı verilmesi gerektiği, dolayısıyla, düzenlemenin "ve varsa kooperatifteki üyelik hakkının da yeni sahibi olur." kısmında hukuka uyarlık bulunmadığı, fıkranın diğer kısımlarında ise hukuka aykırılık bulunmadığı; Yönetmeliğin 18. maddesinin 4. fıkrası yönünden; anılan düzenlemeyle, icra yolu ile satışlarda;
 İcra Dairelerince, araç bedeli ile ticari taşımacılık hakkı bedelinin ayrı ayrı belirtilerek ilana çıkılması suretiyle, araç ile birlikte ticari taşımacılık hakkının da satılıp satılmadığı yönünden ortaya çıkacak ihtilafların önleneceği, bahsi geçen düzenlemenin Kooperatifler Kanununun 19. maddesinin son fıkrasına da aykırılık teşkil etmediği; Yönetmeliğin 20. maddesinin 4. fıkrası yönünden; dava konusu düzenlemede, faaliyetine ara vermiş olanlarla ilgili idarenin vermiş olduğu ticari faaliyetin sona erdirilmesine ilişkin kararlar ile ilgili hiçbir şekilde hak talebinde bulunulamayacağı belirtilerek, kişilerin Anayasal güvence altına alınan hak arama hürriyetini kısıtlayıcı şekilde düzenleme getirildiği, Anayasa hükmüne aykırılık teşkil eden ikinci cümlede hukuka uyarlık bulunmadığı;
 
@@ -39,6 +41,8 @@ Yönetmeliğin 18. maddesinin 1. fıkrası yönünden; kooperatiflere ortak olma
 …Bölge İdare Mahkemesi … İdari Dava Dairesinin …gün ve E:…, K:…sayılı kararının, davaya konu Tekirdağ Büyükşehir Belediyesi Toplu Ulaşım Sistemi Yönetmeliğinin 6. maddesinin 4. fıkrasının (a) bendi yönünden oyçokluğuyla, 7. maddesinin 2. fıkrasının (a), (b), (c) ve (ç) bentleri, 8. maddesinin 6. fıkrası yönünden oybirliğiyle temyize konu kararın BOZULMASINA …
 
 ## Yargıtay HGK 2023/530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919404600)
 
 26\. 2004 sayılı Kanun’un 94 üncü maddesinin birinci fıkrası “Bir intıfa hakkı veya taksim edilmemiş bir miras veya bir şirket yahut iştirak halinde tasarruf edilen bir mal hissesi haczedilirse icra dairesi, yerleşim yerleri bilinen ilgili üçüncü şahıslara keyfiyeti ihbar eder. Bu suretle borçlunun muayyen bir taşınmazdaki tasfiye sonundaki hissesi haczedilmiş olursa icra memuru haciz şerhinin taşınmazın kaydına işlenmesi için tapu sicil muhafızlığına tebligat yapar. (Ek cümleler: 17/7/2003-4949/25 md.) Anonim şirketlerde paylar için pay senedi veya pay ilmühaberi çıkarılmamışsa, borçlunun şirketteki payı icra dairesi tarafından şirkete tebliğ olunarak haczedilir. Bu haczin şirket pay defterine işlenmesi zorunludur; ancak haciz, şirket pay defterine işlenmemiş olsa bile şirkete tebliğ tarihinde yapılmış sayılır. Haciz, icra dairesi tarafından tescil edilmek üzere Ticaret Siciline bildirilir. Bu durumda haczedilen payların devri, alacaklının haklarını ihlâl ettiği oranda batıldır. Haczedilen payların satışı, taşınır malların satışı usulüne tâbidir. Diğer taşınırlarda icra dairesi başkasına devre mâni tedbirleri alır. (Mülga üçüncü cümle:
 17/7/2003-4949/25 md.)” hükmünü içermekte olup, bu hükümde belirtilen hisseden maksat borçlunun sahip bulunduğu bir şirket hissesi ve elbirliği mülkiyeti (iştirak hâlinde mülkiyet) hissesidir. Şirket hissesinden maksat ise hisse senedine bağlı olmayan şirket hisseleridir; yani kollektif şirket, âdi komandit şirket, limited şirket hisseleri ile kooperatif hissesidir.
@@ -51,6 +55,8 @@ Böylece, borçlunun haczedilen kâr payı, faiz, tasfiye payı ve şirket hisse
 Direnme kararının Özel Daire bozma kararında gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2023/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919426900)
 
 İlk Derece Mahkemesince verilen kararın davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince davacılar vekilinin istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına, davanın kabulü ile davacıların murisi ...'ın kooperatife üye olduğunun tespitine karar verilmiştir.
 
@@ -74,6 +80,8 @@ B bendinde (§4-32) gösterilen gerekçelerle, davalı vekilinin temyiz itirazla
 
 ## Yargıtay HGK 2017/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402881300)
+
 Davalı vekili, ....'in üç aylık hak düşürücü süre içerisinde dava açmadığını, davacının davada taraf ehliyeti bulunmadığını, ortaklığa kabul edildiğine ilişkin yönetim kurulu kararı da olmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, dosya kapsamına göre; davacının dava dışı ....'in ortaklıktan çıkarılmasına ilişkin yönetim kurul karının iptaline ilişkin dava hakkı olmadığı, ayrıca ortaklığa kabul edildiğine ilişkin usulüne uygun olarak alınmış bir kararın da bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -95,6 +103,8 @@ Bilindiği üzere yeter sayı; bir kurulun toplanabilmesi veya karar alabilmesi 
 Bu durumda, iptali istenen 08.10.2011 tarihli Yönetim Kurulu Kararı ile dava dışı ....'in kooperatiften ihracına karar verilmiş olduğundan bu kararın iptalini ancak dava dışı .... talep edebilir. .... hakkında verilen ihraç kararının iptalini istemekte davacının hiçbir hukuki yararı bulunmamaktadır. Davacı, ....'in ihracına ilişkin kararın iptalini sağlasa dahi Kooperatifler Kanunu'nun 14/2 maddesi gözönüne alındığında bu iptal kararı davacının ortak olduğunun tespiti için yeterli olmayacaktır. Davacı, kooperatif ortağı olduğu iddiasında ise açması gereken dava ortak olduğunu tespitine ilişkin bir dava olmalıdır. Ancak böyle bir davada ortaklık hakkını usulen devralıp almadığı incelenip araştırılacak ve olumlu sonuçlandığı takdirde kooperatife karşı ortaklık iddiasında bulunabilecektir. Hukuki yarar, dava şartıdır. Dava şartı gerek davanın açıldığı tarihte gerekse davanın devamı esnasında gerçekleşmemiştir. Bu nedenle davanın reddine ilişkin mahkeme kararı doğru olmakla onanması gerektiği görüşünde olduğumuzdan Sayın Çoğunluğun değişik bozma gerekçesine katılmıyoruz.
 
 ## Yargıtay HGK 2015/2597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328480500)
 
 Davalı vekili, davacının müvekkili kooperatifin üyesi olmadığını, 212 nolu ortaklığın davacının murisi ...'a ait olduğunu, ancak üye kayıt defterinde murisin isminin üzerinin çizilerek davacının isminin yazıldığını davacının istifasından sonra fark ettiklerini, davacıya yapılan her hangi bir devir olmadığı gibi, temsilci atandığına ilişkin belgenin de bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -137,6 +147,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/4311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199222500)
+
 Davacı vekili dava dilekçesinde; davalı kooperatifin yönetim kurulunun 21.11.2012 tarihli 2012/ 09... .11.2012 tarihli 2012/10 sayılı kararları ile 16 no.lu ortak olarak kooperatifin ortaklığına kabul edildiğini, ortaklık senetlerinin düzenlenerek müvekkiline verildiğini, müvekkilinin kooperatif yönetimi ile yapılan ortaklık sözleşmesinde belirtildiği üzere peşin-sabit ödemeli ortak olduğunu, kendisine tahsis edilen 6. kat 611 no.lu 2+1 daire için 265.000,00 TL, 6. kat 612 no.lu 1+1 daire için 215.000,00 TL ortaklık bedelini peşin ve nakit olarak makbuz karşılığında ödediğini, kat irtifakı devrinin yapılmadığını, inşaatlara taahhüt edilen tarihte başlanmadığını, kooperatifin toplantılarına çağrılmadığını, kooperatif evraklarının eski başkan tarafından kaçırıldığını öğrendiğini ileri sürerek; davalı kooperatifin peşin ve sabit ödemeli ortağı olduğunun tespitine ve ortaklığın tesciline karar verilmesini talep etmiştir.
 
 …
@@ -155,6 +167,8 @@ Davalı vekili cevap dilekçesinde; davacının sabit ödemeli ortak olmadığı
 
 ## Yargıtay 6. HD 2024/5079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112782000)
+
 Davacı vekili dava dilekçesinde özetle; davacının, davalı Kooperatifin 01.11.2008 tarihli yönetim kurulu kararı ile kooperatif inşaatının kalıp işçiliğini yapan ve bunun karşılığında peşin ödemeli üye olan ...'dan bu üyeliği 04.03.2010 tarihinde borçsuz olarak devraldığını, 2008'den 2014 yılına kadar üyelik aidatı talep edilmediğini, 2014 yılında 15.000,00 Türk Lirası talep edildiğini, ancak itiraz ettiğini, 2015 yılında ise mahkeme masrafı adı altında 2.500,00 Türk Lirası ödediğini yine bu tarihten sonra da aidat alınmadığını, ancak 26.08.2018 tarihli genel kurulun 4. maddesi ile kat irtifakı tapularının alınabilmesi için giriş kat daireler için 165.000,00- Türk Lirası ödenmesine karar verildiğini ileri sürerek, anılan kararın iptali ya da yok hükmünde olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı tarafça süresi içerisinde cevap dilekçesi verilmemiş ancak davalı kooperatif temsilcileri verdikleri beyan dilekçeleri ve sözlü beyanlarında, her ne kadar 01.11.2008 tarihli yönetim kurulu kararı ile kalıp işçiliği karşılığı 65.000,00 Türk Lirası bedel biçilen bir dairenin ...' ya anahtar teslimi verilmesine ve başkaca herhangi bir ödeme yaptırılmamasına karar verilmiş ise de, gerek kooperatif ana sözleşmesinde hüküm bulunmaması gerekse 1163 sayılı Kooperatifler Kanunu'nun 42' nci maddesi gereği taşınmaz devirlerinin genel kurulun tekelinde olması ve bu yönde bir genel kurul kararı olmaması nedenleriyle yönetim kurulu kararının hukuken geçersiz olduğunu, Yargıtay bozma ilamı üzerine Konya 1.
@@ -172,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Konya Bölge Adliye Mahkemesi 6. Hukuk 
 
 ## Yargıtay 6. HD 2024/4171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112008000)
+
 İlk Derece Mahkemesi kararı davalılar S.S. Aktif Konut Yapı Kooperatifi, davalı ..., davalı ... vekillerince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 19.11.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -181,6 +197,8 @@ Kamu düzenine aykırılık halleri ile uyulan bozma ilamının içeriği ve usu
 SONUÇ: Yukarıda açıklanan nedenlerle, ilk derece mahkemesi kararına ilişkin asıl ve birleşen davada davalı kooperatif, birleşen davada davalı ... ve ... vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094671500)
 
 İlk Derece Mahkemesince, kooperatif üyeliğinin tespiti davasıda yapılan yargılama sonucunda; davacı ...' in açtığı davanın aktif husumet yokluğu nedeni ile reddine, davacı ... ve ...'ın açtığı davanın esastan reddine karar verilmiş, karar davacılar vekilince istinaf edilmiştir. İstanbul Bölge Adliye Mahkemesi 45.
 

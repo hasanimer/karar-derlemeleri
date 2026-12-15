@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay CGK 2021/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736694600)
+
 2659 sayılı Adli Tıp Kurumu Kanunu’nun Adli Tıp Kurumu Genel Kurulunun görevlerinin belirtildiği 15’inci maddesinin a) fıkrasında 'Adli tıp ihtisas kurulları ve ihtisas daireleri tarafından verilip de mahkemeler, hâkimlikler ve savcılıklarca kapsamı itibarıyla yeterince kanaat verici nitelikte bulunmadığı, sebebi de belirtilmek suretiyle bildirilen işleri,' f) fıkrasında; 'Adli tıp ihtisas kurulları ile Adli Tıp Kurumu dışındaki sağlık kuruluşlarının verdikleri rapor ve görüşler arasında ortaya çıkan çelişkileri, konu ile ilgili uzman üyelerin katılımıyla inceler ve kesin karara bağlar.' şeklinde hükümler bulunmaktadır.
 
 …
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Ankara 3. Asliye Ceza Mahkemesinin 30.06.2016 tarihli ve 1203-1084 sayılı direnme kararına konu hükmünün, eksik araştırmayla hüküm kurulması isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay HGK 2019/330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510863300)
 
 Davacı vekili, davacının davalı işyerinde 15.07.1999-07.04.2011 tarihleri arasında çalıştığını, iş sözleşmesinin işverence haksız feshedildiğini ileri sürerek; kıdem tazminatı, ihbar tazminatı alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay CGK 2018/639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499397200)
+
 Tanık olan Av. .....’ın bu görüşmeden sonra konuyu resmi mercilere intikal ettirmesi halinde hakimin rüşvet istediği yönündeki vahim iddiasını destekleyecek hiçbir delili bulunmadığı için kendisi hakkında iftira suçundan TCK.nın 267. Md gereği 1 yıldan 4 yıla kadar hapis cezası ile cezalandırılabileceğini düşündüğünden ve korktuğundan olacak ki resmi mercilere ihbar edememiş ancak bu olaydan sıyrılabilmek için dosyadaki vekillikten çekilmiştir. Bir süre sonra sanığın kendisini tekrar makam odasına çağırması üzerine kendisine de yönelebilecek suçlamalara karşı hem meşru savunma hakkını kullanabilme hem de kaybolma ve bir daha elde edemeyeceği bir delilin teminine yönelik telefonunun ses kayıt tuşuna basarak sanık olan hakimin odasına gitmiştir. Sanığın dosyada mevcut ses kaydı tape şekline dönüştürülmüş. (Ses kaydının dosyadaki okunan tapesinde sanığın 30.000 Euro istediğine dair beyanlar vardır) ancak sesin sanığa ait olup olmadığı araştırılmamış, ses kaydı resmi bilirkişi olabilecek bir mercide incelettirilmemiş ve mahkeme tarafından bizzat dinlenmemiştir.
 (Ses kaydı mevcut olmadığından tarafımızdan da dinlenememiştir.) Sanık elde ettiği bu ses kaydını başka bir nedenle soruşturma için adliyeye müfettiş gelene kadar yaklaşık 7 ay boyunca hiçbir şekilde ifşa etmemiş kullanmamıştır. Muhtemelen korkusundan ve başına iş açabileceği düşüncesinden bu kadar süre bekleyip bu delili HSYK müfettişine uzun süre sonra vermiş olması şikayete tabi olmayan bu suçun soruşturulmasını önlemeyeceği gibi kayıt edilmesinden sonra uzunca süre bu delilin saklanması delilin yasal olarak kayıt edilmiş olmasına halel getirmeyeceğini mevcut bu ses kaydının yetkili bir bilirkişiden incelettirilip, mahkeme heyetince dinlendikten sonra tüm delillerle birlikte dosyada karar verilmesi gerektiğini düşündüğümden bu ses kaydının hükme esas alınabileceği kanaatinde olduğumdan çoğunluğun aksi yöndeki görüşüne katılmıyorum", …
 
@@ -66,12 +72,16 @@ Yargıtay 5. Ceza Dairesinin 05.10.2016 tarihli ve 8-8 sayılı beraat hükmün�
 
 ## Yargıtay CGK 2018/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430649400)
+
 İtirazımıza konu olan kamu davasına konu somut olayda son eylem tarihinden itibaren bu sürenin beklenmesinde ayrıca zorunluluk bulunmaktadır. Adli Tıp Kurumu 6. İhtisas Kurulunun sayısız kararında vurgulandığı üzere rızayla giren cinsel ilişkilerde saptanan ruh sağlığı bozukluğunun 'erken yaşta yaşanan cinsel deneyime bağlı olabileceği gibi olay sonrası ortaya çıkan ve cinsel ilişkinin mağdurun ailesi ve yakın çevresinde öğrenilmesi ile baş gösteren psikososyal çatışma ve streslerden de kaynaklanabileceği ve bunun ayrımının kurulca yapılmasının mümkün olmadığı' belirtilmektedir. Somut olay ise bunun tipik bir örneğidir. Zira mağdure sanıkla evlenceği düşüncesiyle rızayla cinsel ilişkiye girmiş, atılı suçun başka bir olay nedeniyle ortaya çıkması üzerine durum ailesi ve yakın çevresince öğrenilmiştir. Bu meyanda hükme esas alınan ve Akdeniz Üniversitesince tanzim olunan rapordaki ‘...yaşadığı sosyokültürel çevrenin de etkisiyle okulu bırakmış olup evlenmeyi düşünmesi de gözönünde bulundurularak ruh sağlığının kalıcı olarak bozulduğu...’ yolundaki tespiti de ayrıca dikkat çekicidir.
 TCK'nın 103/6. maddesinin tatbikatında illiyet bağının mevcudiyetinin hassasiyetle değerlendirilmesi, doğrudan eyleme bağlı olmayan eylemin dolaylı sonuçlarının faili yüklenmesine olanak bulunmamaktadır. Bu itibarla mağdurede tespit olunan ruhsal durumun doğrudan doğruya ve müstakilen cinsel istismar suçunun işlenmesi sonucu ortaya çıkıp çıkmadığının belirlenmesi için yapılacak muayenede mağdurun eyleme maruz kalmaktan kurtulduğu son eylem tarihinden itibaren 6 aylık sürenin beklenmesini somut olay yönünden evveliyetle zorunlu kılmaktadır.
 
 Arz ve izah olunmaya çalışılan tüm bu gerekçelerle, ruh sağlığının bozulup bozulmadığı hususunun tespiti için yapılacak muayenenin tarihinin belirlenmesinde, ilk eylem tarihinden itibaren 6 aylık sürenin geçmiş olması ile iktifa olunamayacağı, Akdeniz Üniversitesi Adli Tıp Ana Bilim Dalı Başkanlığınca son eylem tarihinden itibaren 6 aylık sürenin geçmesi beklenilmeden, 19.11.2012 tarihinde yapılan muayeneye dayanılarak tanzim olunan 14.05.2013 tarihli raporun hükme esas alınmaya elverişli nitelikte bir rapor olmadığı değerlendirilmektedir. Mağdurenin Adli Tıp Kurulu ilgili ihtisas kuruluna veya Adli Tıp Kurumu Kanunu 7 ve 23. maddelerine uygun şekilde teşekkül edecek bir üniversite hastanesine muayene için yeniden sevki ile ruh sağlığının bozulup bozulmadığı konusunda rapor alınması gerektiği gözetilmeden eksik inceleme ile TCK'nın 103/6. maddesinin tatbikinin usul ve kanuna aykırı olduğu” görüşüyle itiraz kanun yoluna başvurmuştur.
 
 ## Yargıtay CGK 2018/302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430649400)
 
 Anılan Kanunda yer alan Altıncı İhtisas Kurulu ile yükseköğretim kurumları veya birimleri hakkındaki düzenlemeler arasında, ruh sağlığının bozulup bozulmadığı konusundaki adli raporların olaydan belirli bir süre sonra düzenlenmesi gerektiğine ilişkin bir hüküm yer almamaktadır. Ancak, gerek Adli Tıp Kurumu Altıncı İhtisas Kurulu gerekse yükseköğretim kurumları veya birimlerince sürdürülen uygulamaya göre, cinsel dokunulmazlığa karşı işlenen suçlarda ruh sağlığının bozulup bozulmadığı ile ilgili raporların 18 yaşından küçükler hakkında suç tarihinden itibaren en az 6 ay, 18 yaşından büyükler hakkında ise suç tarihinden itibaren en az 1 yıl sonra verildiği görülmektedir.
 
@@ -80,6 +90,8 @@ Bu husus, mağdurun TCK'nun 103/6. maddesi kapsamında ruh sağlığının bozul
 
 ## Yargıtay CGK 2018/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431778800)
+
 Raporları hükme esas alınan ve resmî bilirkişi listesinde bulunup bulunmadıkları anlaşılmayan ziraat bilirkişisi ....ve kadastro bilirkişisi ...'in yeminlerinin yaptırılmaması suretiyle 5271 sayılı CMK'nun 54 ve 64/6. maddelerine aykırı davranılması" isabetsizliğinden bozulmasına karar verilmiştir.
 
 …
@@ -87,6 +99,8 @@ Raporları hükme esas alınan ve resmî bilirkişi listesinde bulunup bulunmad�
 Hukuki değerden yoksun bulunan Yargıtay 15. Ceza Dairesinin 29.05.2014 tarihli ve 23021-10751 sayılı bozma kararının KALDIRILMASINA …
 
 ## Yargıtay CGK 2016/288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325908700)
 
 Mahkemece Cumhuriyet savcılığının 2008/65683 sayılı dosyası ve İzmir 5. Asliye Ticaret Mahkemesinin dosyaları incelendikten sonra sanığın, olayda gerçekte şikayet konusu iki adet senetteki imzaların taklit edilmediğini, imzaların kendisine ait olduğunu bildiği halde katılanlar hakkında Cumhuriyet Başsavcılığına şikayette bulunarak haklarında resmi belgede sahtecilik suçundan dolayı soruşturma yapılmasına neden olduğu gerekçesiyle iftira suçundan cezalandırılmasına karar verildiği, …
 
@@ -102,6 +116,8 @@ Belgede sahtecilik suçlarında sahtecilik olgusunun saptanması özel ve teknik
 
 ## Yargıtay CGK 2016/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232328500)
+
 Nitekim bu husus, adli işlerde bilirkişi olarak görevlendirilen Adli Tıp Kurumunun kuruluş ve çalışma usullerinin düzenlendiği 2659 sayılı Adli Tıp Kurumu Kanununun 23/C–3. maddesinde; "Adli Tıp Genel Kurulu kararları nihai olmakla beraber mahkemelerin delilleri serbestçe takdir hususundaki yetkilerini kısıtlamaz" şeklinde hüküm altına alınmıştır.
 
 Adli Tıp Kurumu Kanununun "Fizik İhtisas Dairesinin Görevleri" başlığını taşıyan 21. maddesi; "Mahkemeler ile hâkimlikler ve savcılıklar tarafından gönderilen silah, mermi, yazı (grafolojik - daktiloskopik), fotograf, resim, imza, imza niteliğini taşıyan parmak izleri ile radyolojik, radyoizotop, klimatolojik, diğer fiziksel materyal ve olaylarla ilgili olarak incelemeler yaparak sonucunu bir raporla tespit etmek" şeklinde düzenlenmiş, …
@@ -111,6 +127,8 @@ Adli Tıp Kurumu Kanununun "Fizik İhtisas Dairesinin Görevleri" başlığını
 Kocaeli 1. Sulh Ceza Mahkemesinin 17.04.2013 gün ve 146-334 sayılı hükmünün, sanığın suçta kullandığı bıçağın taşınmasının ve bulundurulmasının suç teşkil edip etmediği hususunda polis ya da jandarma kriminal dairesinden veya başka bir kurum ya da bilirkişiden yeni bir rapor alındıktan sonra sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay HGK 2015/794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111717300)
 
 Dava, yargılamanın yenilenmesi istemine ilişkindir.
 
@@ -134,9 +152,13 @@ olduğu, davanın esası dikkate alındığında bozma kararına sıkı sıkıya
 
 ## Yargıtay CGK 2015/386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176585400)
+
 Uyuşmazlığın çözümünde sağlıklı bir hukuki sonuca varılabilmesi için yargılama sürecinde alınan raporlar arasında çelişki bulunması halinde bu durumun nasıl giderileceğine ilişkin olarak adalet işlerinde resmi bilirkişi olarak görevlendirilen Adli Tıp Kurumunun kuruluş şekli ve işleyişiyle ilgili hükümleri kapsayan 2659 sayılı Adli Tıp Kurumu Kanununun ilgili düzenlemelerinin değerlendirilmesi gerekmektedir.
 
 ## Yargıtay CGK 2015/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176993500)
 
 1- ... Üniversitesi Tıp Fakültesi Çocuk Psikiyatrisi Anabilim Dalının çocuk psikiyatristi anabilim dalı başkanı, öğretim üyesi ve uzman doktorundan oluşan üç kişilik heyet tarafından düzenlenen 28.12.2009 tarihli, mağdurun olay nedeniyle ruh sağlığının bozulduğuna ilişkin rapor yeterli görülmeyerek, Adli Tıp Kurumu ilgili ihtisas kurulu veya Adli Tıp Kurumu Kanununun 7, 23 ve 31. maddeleri gereğince usulüne uygun şekilde teşekkül ettirilmiş Yüksek Öğretim Kurumlarından veya birimlerine bağlı hastanelerden, sanıkların eylemi nedeniyle mağdurun beden veya ruh sağlığının bozulup bozulmadığı hususunda, rapor alındıktan sonra sonucuna göre sanıklar hakkında TCK'nun 103/6. maddesinin uygulanıp uygulanmayacağına karar verilmesi gerektiği gözetilmeyip, anılan rapora dayanılarak yazılı şekilde hüküm kurulması, …
 
@@ -150,9 +172,13 @@ Uyuşmazlığın çözümünde sağlıklı bir hukuki sonuca varılabilmesi içi
 
 ## Yargıtay CGK 2014/548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464335700)
+
 2659 sayılı Adli Tıp Kurumu Kanununun 16. maddesi uyarınca cinsel dokunulmazlığa karşı suçlar ile ilgili olarak rapor düzenlemekle görevli Adli Tıp Kurumu Altıncı Adli Tıp İhtisas Kurulunca, adli tahkikat dosyasının tetkik edilmesi, gözlem altında tutulan katılan ...'ın muayenesinin yapılması ve Şarkikaraağaç ile Isparta Devlet Hastanelerince tanzim edilen raporların da göz önünde bulundurulması suretiyle düzenlenen 13.07.2011 günlü raporda ise, "mağduru bulunduğu olaydan kaynaklanmış ruh sağlığını bozacak mahiyet ve derecede travma sonrası stres bozukluğu ve kişilik değişikliği saptandığı, buna göre Aşır oğlu 15.09.1988 doğumlu ...'ın 2002 ve öncesinde mağduru bulunduğu olay nedeniyle ruh sağlığının bozulduğu" bilgilerinin yer aldığı, …
 
 ## Yargıtay CGK 2014/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83967400)
 
 Somut olayda, sağ olarak doğduktan sonra öldüğü anlaşılan bebeğin ölüm nedeninin belirlenmesi hususunun uzmanlık gerektiren özel ve teknik bir konu olduğu açıktır. 2659 sayılı Adli Tıp Kurumu Kanununun 1. maddesi uyarınca adli konularda resmi bilirkişilik yapmak üzere görevlendirilen Adli Tıp Kurumunca bilimsel verilere göre bebeğin ölüm nedeninin belirlenmesi gerekmektedir. Aynı kanunun 15. maddesi uyarınca ihtisas kurullları tarafından düzenlenip, kapsamı itibarıyla yeterince kanaat verici nitelikte bulunmayan raporların, nedeni gösterilmek suretiyle Adli Tıp Genel Kurulunca incelenip karara bağlanması gerekmektedir.
 
@@ -162,6 +188,8 @@ Bu nedenle, eksik araştırmaya dayalı olarak verilen yerel mahkeme hükmünün
 
 ## Yargıtay CGK 2014/284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83992900)
+
 Sair temyiz itirazlarının reddine, ancak; Adli Tıp Kurumu Kanununun 7 ve 23. maddelerine göre, suç tarihinde çocuk olduğu anlaşılan mağdurun muayenesi ve hakkındaki raporun düzenlenmesi sırasında, inceleme konusunun uzmanı olan çocuk psikiyatristi bulundurulması gerektiği halde bünyesinde çocuk ve ergen psikiyatrisi bulunmadığından usulüne uygun teşekkül etmeyen Adli Tıp 6. İhtisas Kurulu tarafından düzenlenen rapora dayanılarak yazılı şekilde hüküm kurulması" isabetsizliğinden bozulmasına karar verilmiştir.
 
 …
@@ -170,6 +198,8 @@ Usul ve kanuna uygun bulunan Kozan Ağır Ceza Mahkemesinin 23.05.2013 gün ve 4
 
 ## Yargıtay CGK 2014/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83990600)
+
 Bağcılar Eğitim ve Araştırma Hastanesi tarafından düzenlenen 27.10.2011 günlü, 1851335 sayılı raporda mağdureye travma sonrası stres bozukluğu ve depresif nöbet tanısı konularak izlendiğinin bildirilmesi karşısında, mağdurenin ruh sağlığının olay sonucunda bozulup bozulmadığı hususunda, Adli Tıp Kurumu ilgili İhtisas Kurulu yada Adli Tıp Kurumu Kanununun 7, 23 ve 31. maddeleri gereğince usulüne uygun şekilde teşekkül ettirilmiş yüksek öğrenim kurumları veya birimlerine bağlı hastanelerden rapor alındıktan sonra, TCK'nun 103/6. maddesinin tatbikine gerek olup olmadığına karar verilmesi gerektiği halde, bu husus araştırılıp belirlenmeden yazılı şekilde hükme varılması" isabetsizliğinden bozulmasına karar verilmiştir.
 
 …
@@ -177,6 +207,8 @@ Bağcılar Eğitim ve Araştırma Hastanesi tarafından düzenlenen 27.10.2011 g
 İstanbul Anadolu 6. Ağır Ceza Mahkemesinin 18.06.2013 gün ve 166-220 sayılı direnme hükmünün, mağdurenin ruh sağlığının bozulup bozulmadığına ilişkin Adli Tıp Kurumu 6. İhtisas Kurulundan veya Adli Tıp Kurumu Kanununun 7, 23 ve 31. maddeleri uyarınca usulüne uygun şekilde teşekkül ettirilmiş yüksek öğrenim kurumları veya birimlerine bağlı hastanelerinden rapor alınmadan eksik araştırmayla hüküm kurulması isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay CGK 2014/161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83976500)
 
 Mağdure Bengisu ve Beste'nin beden ve ruh sağlığının bozulup bozulmadığına ilişkin Adli Tıp Kurumu 6.
 İhtisas Kurulunun 25.12.2009 tarihli raporunda 15.02.2001 doğumlu olan Bengisu ..'in 23.11.2009 tarihinde yapılan muayenesi ve dava dosyasının tetkiki sonucunda ruh sağlığını bozacak mahiyet ve derecede travma sonrası stres bozukluğu denilen psikiyatrik bozukluğun tespit edildiği, buna göre 08.07.2009 tarihinde mağduru bulunduğu olay nedeniyle ruh sağlığının bozulduğu, 29.04.2001 doğumlu ...'nin yapılan muayenesi ve dosyanın tetkiki sonucu ruh sağlığını bozacak mahiyet ve derecede bir psikopatolojik araz saptanmadığı, buna göre mağduru bulunduğu olay nedeniyle ruh sağlığının bozulmadığının mütalaa edildiği, ...'in mağduru bulunduğu olay nedeniyle ruh sağlığının bozulduğuna dair raporda tereddüt hasıl olduğundan dosyanın tıbbi belgelerle birlikte Adli Tıp Kurumu Genel Kuruluna sevk edilip mağdurenin beden ve ruh sağlığının bozulup bozulmadığı hususunda rapor alındığı, 01.03.2012 tarihli raporda; yapılan görüşme ve dava dosyasının tetkiki sonucunda, mağduresi bulunduğu olaydan kaynaklı, ruh sağlığını bozacak mahiyet ve derecede travma sonrası stres bozukluğu denilen psikiyatrik bozukluğun tespit edildiği, ruh sağlığının bozulduğunun oybirliği ile mütalaa edildiği, ayrıca TCK'nun
@@ -188,6 +220,8 @@ Kanununun 7, 23 ve 31. maddeleri uyarınca uygun şekilde teşekkül eden bir he
 Fethiye Ağır Ceza Mahkemesinin 12.09.2013 gün ve 238-234 sayılı hükmünün, basit cinsel istismar suçundan mağdurelerin ruh sağlıklarının bozulup bozulmadığına ilişkin adli raporun, somut olayın üzerinden altı ay geçtikten sonra yapılan muayene neticesinde verilmesi gerektiğinin gözetilmemesi isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay HGK 2014/144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84067200)
 
 Davacı vekili, dava dilekçesinde, davacıya ait ziynet eşyalarının davalıda kaldığını,evden ayrılırken götürme imkanı bulamadığını belirterek ziynet eşyalarının bedeli olan 31.119.- TL'nin tahsilini talep etmiştir. Davalı vekili, cevap dilekçesinde, davacının tüm çeyiz eşyaları ile birlikte ziynet eşyalarını da aldığını, buna ilişkin davacı imzasını taşıyan yazılı belge olduğunu belirterek davanın reddini savunmuştur. Mahkemece davalı tarafından ibraz edilen davacı imzasını taşıyan belge ile davacının ziynet eşyalarının tümünü davalıdan teslim aldığı ve davalıdan davacının ziynet alacağı kalmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -209,9 +243,13 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay CGK 2014/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83968600)
+
 Adli işlemlerde resmi bilirkişi olarak görevlendirilen Adli Tıp Kurumunun kuruluş ve çalışma şeklinin düzenlendiği 2659 sayılı Adli Tıp Kurumu Kanununun "İhtisas kurullarının görevleri" başlıklı 16. maddesinin (f) bendi; " Altıncı Adli Tıp İhtisas Kurulu: Genel ahlak ve aile düzeni aleyhine işlenen cürümler, nesep cürümleri, çocuk düşürme veya düşürtme cürümleri, Türk Ceza Kanununun 53, 54, 55 ve 57 nci maddeleri ile 58 inci maddesinin üçüncü fıkrasının dışındaki hususlar ve cinsel iktidar tespiti ile fiile karşı koyup koyamayacağı hususlarının tespitine ve yaş belirlemesine ilişkin işlemler, hakkında bilimsel ve teknik görüşlerini bildirmek.", …
 
 ## Yargıtay CGK 2014/75 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83974900)
 
 Kabule göre de; Adli Tıp Kurumunun bilinen istikrarlı uygulamalarına göre de, mağdurun ruh sağlığındaki bozulmanın cezada artırım nedeni olabilmesi için eylem sonucunda mağdurun ruh sağlığının bozulup bozulmadığına ilişkin tespitin, suç tarihinden itibaren en az 6 ay geçtikten sonra Adli Tıp kurumu ilgili ihtisas kurulu ya da Adli Tıp Kurumu Kanunun 7, 23 ve 31. maddeleri gereğince usulüne uygun şekilde teşekkül ettirilmiş Yüksek Öğrenim Kurumları veya birimlerine bağlı hastanelerden rapor alınarak yapılması gerektiği gözetilmeden, 03.09.2010 tarihinde gerçekleşen olay nedeniyle mağdurun ruh sağlığının bozulduğuna dair İstanbul Adli Tıp Kurumu 6. İhtisas Kurulunca 26.01.2011 günü yapılan muayeneye istinaden 25.02.2011 tarihinde düzenlenen rapora dayanılarak verilen cezanın TCK’nun 103/6. maddesiyle artırıma tâbi tutulması” isabetsizliklerinden oyçokluğu ile bozulmasına karar verilmiş, …
 
@@ -225,9 +263,13 @@ mağduriyetine yol açacağı, bu eyleme zorla maruz kalmış bir çocuğun ruh 
 
 ## Yargıtay CGK 2013/405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76361200)
+
 Çoğunluk görüşüne katılmayan Genel Kurul üyesi A. Kınacı; "2659 sayılı Adli Tıp Kurumu Kanununun 7. maddesinin birinci fıkrasının ilk cümlesine göre, ihtisas kurullarında 1 başkan ile 2 adlî tıp uzmanının bulunması zorunludur. Aynı maddenin (f) bendine göre ise, ayrıca bu bentte sayılanlardan 2 üyenin daha kurula katılması gerekir. Bu iki üyeden birinin görüşülen konuda uzman olması şarttır.
 
 ## Yargıtay CGK 2012/1865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52039500)
 
 …
 
@@ -238,6 +280,8 @@ mağduriyetine yol açacağı, bu eyleme zorla maruz kalmış bir çocuğun ruh 
 Ankara 7. Ağır Ceza Mahkemesinin 29.05.2012 gün ve 155-168 sayılı direnme hükmünün BOZULMASINA …
 
 ## Yargıtay CGK 2012/33 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71061800)
 
 Adalet işlerinde resmi bilirkişi olarak görevlendirilen Adli Tıp Kurumunun kuruluş ve çalışma şekli 25.02.2003 tarihli Resmi Gazetede yayımlanarak, yayımından üç ay sonra yürürlüğe giren 4810 sayılı Yasa ile köklü değişikliklere uğramış bulunan 2659 sayılı Yasa ile düzenlenmiştir.
 

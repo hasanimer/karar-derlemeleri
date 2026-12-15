@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2021/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668186700)
+
 …
 
 -7x12.36 = 86.50-TL faiz işledi 14.847.5 +86.5 = 14.934-TL -14.934 – 4.990 = 9.944-TL 02.05.2012 itibariyle BAKİYE BORÇ -3.ödeme 04.09.2012 tarihinde 5.999-TL - 02.05.2012 itibariyle bakiye 9.944x%30.4 =3.023-TL /365 =8.28-TL günlük faiz-Ödeme tarihinden (02.05.2012) 3.ödeme tarihi olan 04.09.2012 arası 122 gün 122X8.28 = 1.010-TL faiz işledi 9.944+ 1.010 = 10.954-TL -10.954 – 5.999 = 4.955 -TL 04.09.2012 itibariyle BAKİYE BORÇ TAKİP TARİHİ 10.07.2014 son ödemenin yapıldığı tarih 04.09.2012 arasında 786 gün var .
@@ -34,6 +36,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Tarafların istinaf başvurusunun KI
 
 ## İstanbul BAM 44. HD 2021/576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661006800)
+
 Yürürlükte bulunan 818 Sayılı Borçlar Kanunu’nun 487. maddesindeki düzenlemeye göre kefalet sözleşmesinin, feri nitelik taşıması sebebiyle, asıl borcun sona ermesiyle birlikte kefaletinde kendiliğinden sona ereceğini, müteselsil (zincirleme) kefalet sözleşmesinde kefillerin asıl borçlu ile birlikte zincirleme sorumluluğu taahhüt ettiklerini, müvekkilinin 17.03.2006 tarihli ... ve ... yevmiye numaralı Finansal Kiralama sözleşmesinde imzasının bulunması nedeniyle sadece bu sözleşme için müteselsilen kefil olduğunu ve bu kefilliği ile ilgili borcu ödediğinden, borçtan ve tüm ferilerinden kurtulduğunu, ilk sözleşme için verilen ipoteğin sınırsız sorumluluk olarak görülerek imzalamadığı sözleşmeler için de teminat olacağına yönelik karar kurulduğunu, kiralama sözleşmesi kapsamında kiralayan ile kiracı arasında yeni bir sözleşme yapılsa dahi, kefile ihbar edilerek ipoteğin ve kefilliğin devam edip etmediğinin kefile bildirilmesi gerektiğini, başkaca finansal kiralama sözleşmeleri için aynı kefaletin, aynı ipoteğin geçerli olacağına yönelik hüküm konulmasının Borçlar Kanunu'nun emredici nitelikteki ipoteğin belirli ve feri olacağı ilkesine, ticari hayatın güvenilir ve belirli olması
 ilkelerine aykırı olduğunu, TBK'da kiralama sözleşmeleri kapsamında verilen teminatın sözleşme süresi boyunca geçerli olduğu ve sadece o sözleşme süresi boyunca hüküm ifade ettiği, kefilin sorumluluğun genişletilmesine yönelik konulacak olan hükümlerin sonuç doğurmayacağı ve herhangi bir hüküm teşkil etmeyeceğinin açıkça ifade edildiğini, somut olayda müvekkilinin imzası bulunan sözleşmeye ilişkin borçlarını yerine getirmesine rağmen davalının teminatları kaldırmadığını, müvekkilini haberi dahi olmadığı başka sözleşmelerden sorumlu tuttuğunu, İpotek aktinin 5. sayfasında, “iş bu sözleşmeden dolayı kiracının doğmuş ve doğacak tüm borçlarının teminatı olarak yukarıda ikametgâh ve nüfus bilgileri verilen ... San. Ve Tic. Ltd. Şti., ...’ın müşterek borçlu ve müteselsil kefil sıfatıyla kefaletleri alınacaktır. Ayrıca İstanbul İli ... İlçesi ... Mevkii, ... Pafta ... Parsel No’da ... Oğlu ... adına kayıtlı bulunan gayrimenkul üzerine 1.
 
@@ -45,6 +49,8 @@ Tic. arasında 3 ayrı finansal kiralama sözleşmesi akdedildiğini, 5911 sayı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı ... vekilinin istinaf isteminin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince REDDİNE, 1/a-İstinaf yasa yoluna başvuran davacı ... tarafından peşin olarak yatırılan 62,80 TL maktu istinaf karar ve ilam harcından Harçlar Kanunu gereğince alınması gereken 59,30 TL'nın mahsubu ile Hazineye gelir KAYDINA, bakiye 3,50 TL'nın talebi halinde kendisine İADESİNE,2- Davacı ... A.Ş vekilinin, esas davaya ilişkin istinaf isteminin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince REDDİNE, 2/a-Davacı ... A.Ş'nin esas davaya ilişkin istinaf talebi yönünden alınması gereken 3.240,00 TL harçtan peşin alınan 778,60 TL'nın mahsubu ile bakiye 2.461,40 TL'nın ...A.Ş'den tahsili ile Hazineye İRAD KAYDINA 3- Birleşen İstanbul 16. ATM'nin 2014/1341 Esas sayılı davası yönünden davacı vekilinin istinaf isteminin KABULÜ ile, İstanbul 5. Asliye Ticaret Mahkemesi'nin 03/04/2017 tarih ve 2014/425 E. 2017/216 K. Kararının 6100 Sayılı HMK'nın 353/1-a/6. hükmü gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577297500)
 
 Dava, ticari genel kredi sözleşmesi kapsamında destek kredisi, şirket kredi kartı, borçlu cari hesabı, kredili mevduat hesabından kaynaklı alacağın tahsili için yapılan icra takibine itiraz üzerine açılan itirazın iptali davasıdır.
 
@@ -60,6 +66,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalıların istinaf başvuruların�
 
 ## İstanbul BAM 17. HD 2019/1577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527835400)
+
 Davalılar vekili cevap dilekçesinde özetle:" Her bir müvekkil şirket hakkında iflas taleplerinin ayrı ayrı değerlendirilmesi gerektiğini, şirketlerin iki farklı tüzel kişiliğe haiz olduğunu, bu şirketlerin aynı borçlu lehine farklı garanti sözleşmeleriyle garanti vermeleri iflas davalarının birIikte açılmasına gerekçe yapılamayacağını, dava bakımından muhafaza tedbiri alınmasına gerek olmadığını, muhafaza tedbiri alınması gerektiği kanaatinde olunması halinde, teminat istenmesinin zaruri olduğunu, ayrıca "Ödemelerin tatil edilmesi sebebine dayalı olarak iflas talepli dava ikamesi için aranan ön koşul davacının alacaklı olması gerektiğini, bankanın müvekkil şirketlerden alacaklı olduğu iddiasının tek dayanağı garanti sözleşmeleri olduğuna göre öncelikle davacı bankanın bu sözleşmeler uyarınca müvekkil şirketlerden alacaklı bulunmasının hukuken mümkün olup olmadığı hususunun değerlendirilmesi gerektiğini, davacı bankanın müvekkil şirketlerden alacaklı olduğu iddiasını dayandırdığı garanti sözleşmesi, kefalet sözleşmesi mahiyetinde olduğu ve bu sözleşmelerin amacı kefalete yönelik olup müvekkil şirketlerin iradesi kefalet amacına yönelik olup sözleşmelerdeki taahhütleri kefalet
 olduğunu, geçerli bir kefalet sözleşmesi kurulmadığından davanın reddine, yargılama giderleri ve vekalet ücretinin davacı yana tahmiline karar verilmesini talep etmiştir.
 
@@ -73,6 +81,8 @@ Lehtarın talebi üzerine usulüne uygun, zamanında ve gayrikabili rücu olarak
 Garantör bunları tek ve asıl borçlusuymuş gibi garantörden tahsil edilir ve talep üzerine garantörü tarafından ödenir.'' hükümleri garanti verenlerin kefaletteki gibi ferdi değil aksine tam anlamıyla asli ve bağımsız bir taahhüt altına girdikleri görülmüştür. Oysa kefalet sözlemelerinde, kredi alanın ehliyetsizliği, kredi sözleşmesinin geçersiz olması sonucuna göre geçersiz sözleşmeden hiçbir borç doğmaz ve fer' i bir taahhüt altında bulunan kefilde hiçbir şekilde sorumlu tutulamazken teminat verenler bu halde dahi sorumlu olmayı üstlendiklerine göre taahhüdün garanti sözleşmesi niteliği taşıdığı kabul edilmiştir.Garanti sözleşmesi 2.2 de davalı şirketin sorumlunun asıl borçlunun borcunu ifada temerrüde düşmesine bağlamış olması ve def'i ve itirazlarda peşinen feragat edilmesi bu sözleşmenin kefalet sözleşmesi olması sonucunu doğurmayacağı bilakis alacaklıya karşı temel borç ilişkisinden kaynaklan tüm def'i ve itirazları ileri sürmekten tümüyle ve peşinen feragat edilmiş olması, taahhüdün asli nitelik taşıdığı yolunda güçlü bir delil niteliğinde olduğundan verilen taahhüdün garanti olarak nitelendirilmesi gerekmektedir.
 
 ## İstanbul BAM 14. HD 2019/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483039400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi 01/02/2018 tarihli, 2015/731 Esas - 2018/89 Karar sayılı kararında, "...İki rapor arasında çelişki olması nedeniyle ayrıca kefalet beyanındaki yazı ve rakamların ... eli ürünü olup olmadığının tespiti amacıyla dosya 3 kişilik grafolog bilirkişi heyetine tevdi edilmiş alınan rapor incelendiğinde kefalet beyanındaki imzanın ... eli ürünü olmadığı, ayrıca kefalet beyanındaki yazı ve rakamların da ... eli ürünü olmadığının tespit edildiği görülmüştür.
 

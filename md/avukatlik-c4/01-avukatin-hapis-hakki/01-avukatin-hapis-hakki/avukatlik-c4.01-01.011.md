@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2009/5950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16818000)
+
 Davacı şirket, davalı avukatın şirketin vekili sıfatıyla üçüncü kişiden olan ipotek alacaklarının tahsili için İstanbul Dokuzuncu İcra Müdürlüğü'nün 1996/7243 E. sayılı takip dosyası üzerinden takip başlattığını, icra dosyasına üçüncü kişi tarafından çeşitli tarihlerde olmak üzere toplam 17.000,00 Dolar karşılığının yatırılmış olmasına ve bu paraların davalı tarafından da çekilmiş olmasına rağmen, şirkete ödenmediğini, ödenmeyen bedelin tahsili için başlatmış oldukları icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davacı şirketin 100'e yakın işinde vekil olarak görev yaptığını, takip etmiş olduğu dava ve işlere ilişkin masraf ve vekalet ücretlerinin ödenmediğini, sözü geçen icra dosyasından tahsil etmiş olduğu bedelin bir kısmını davacı şirketin temsilcisine ödediğini, diğer kısmını ise, gerek bu dosyadan, gerekse diğer dosyalardan hak etmiş olduğu avukatlık ücretlerine mahsup ettiğini, kaldı ki alacağın da zamanaşımına uğradığını, davanın kabulü halinde ise, 1994-1999 yılları arasında davacı şirket ve davacı şirket temsilcileri adına yürütmüş olduğu dava ve takipler nedeniyle hak etmiş olduğu vekalet ücretlerinin de alacaktan mahsubunun gerektiğini savunarak, davanın reddini dilemiştir.
@@ -41,6 +43,8 @@ S o n u ç: 1. bent gereğince davalının temyiz itirazlarının reddine, temyi
 
 ## Yargıtay 1. HD 2009/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78243400)
+
 Davacı, komşu 7 sayılı parsel maliki davalıya ait binanın maliki olduğu 8 sayılı parsele taşkın bulunduğunu ileri sürerek, elatmanın önlenmesi, yıkım ve ecrimisil istemiştir.
 
 Davalı, davanın reddini savunmuştur.
@@ -57,6 +61,8 @@ Hal böyle olunca, kendi arzu ve iradesi dışında idari kararla oluşan bir du
 
 ## Yargıtay 12. HD 2008/13010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71762100)
+
 İİK.nun 270. maddesi gereğince kiralayan evvelce yapılması lazım gelen icra takibi yapmadan haiz olduğu hapis hakkının muvakkaten nuhafazası için icra dairesinin yardımını isteyebilir. Kiralayanın kiraya ait eşyalar üzerindeki hapis hakkı İİK.nun 23 ve 270. maddeleri gereği rehinli alacak niteliğindedir. Ancak temerrüt nedeniyle icra mahkemesince tahliyesine karar verilen borçlu hakkında alacaklı tarafça 2006/8280 sayılı tahliyeye ilişkin takip dosyasında İİK.nun 270. maddesinde tanınan hakkın kullanılmadığı görülmüştür. 18.04.2007 tarihli karar temerrüt nedeniyle kira aktinin feshine ilişkin olup borçlu şirketin tahliyesine karar verilmiştir. Bu ilamda alacağa ilişkin bir hüküm bulunmamaktadır. Alacaklının Bakırköy 3. İcra Hukuk Mahkemesi’nin 2006/1484 E. Sayılı dosyasında 18.04.2007 tarihinde verilen tahliye kararına dayanarak aynı dosya üzerinden borçlunun mecurdan tahliyesi için Çorlu İcra Müdürlüğü’ne talimat yazılmasını 07.08.2007 tarihinde icra müdürlüğünden talep etmiştir. İcra müdürlüğünce talep doğrultusunda işlem yapılmış ise de;
 10.08.2007 tarihinde borçlu şirket vekili İstanbul Asliye Ticaret Mahkemesi’nden 13.12.2006 tarihinde alınan iflasın ertelenmesi kararını icra müdürlüğüne ibrazla takibin durdurulmasını istemiştir. İcra müdürlüğünce de 13.08.2007 tarihinde anılan karar doğrultusunda takip durdurulmuştur. Bu kararın iptali için alacaklının icra mahkemesine yaptığı şikayet üzerine icra mahkemesince kira alacağının İİK.nun 206/1 maddesinde belirtildiği gibi rehinli alacak olduğundan bahisle şikayetin kabulüne karar verilmiştir.
 
@@ -68,6 +74,8 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2008/10420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71591200)
+
 Borçlunun 3 kişi Bankadaki alacağı-mevduatı İ.İ.K.’nun 106/2.maddesi gereğince menkul hükmündedir. Bu nedenle bankadaki mevduatın haczi menkul haczi gibi icra müdürlüğünce Bankaya yazılacak yazı ile de haczedilebilir (H.G.K. 1.12.1999 tarih 1999/12-1003/1017 sayılı kararı). İ.İ.K.’nun 88.maddesinin üst başlığında da açıkça belirtildiği gibi bankaya haciz ihbarnamesi gönderilmesi bankadaki mevduatın borçluya ödenmesini önleyen muhafaza tedbiridir. Bu nedenle mevduatın haczi için haciz yazısı dışında bankaya ayrıca İ.İ.K.’nun 89.maddesi gereğince haciz ihbarnamesi tebliği şart değilse de mevduatın 3.kişi nezdinde alacak niteliğini de arz etmesi sebebi ile sözü edilen madde doğrultusunda haciz ihbarnamesi gönderilmesi sureti ile haczedilmesine de yasal bir engel bulunmamaktadır. Bu işlem yapıldığı taktirde İ.İ.K.’nun 89 ve bunu izleyen maddelerindeki hukuki sonuçlar doğar. İ.İ.K.’nun 89.maddesindeki koşulları taşımayan haciz yazısı gönderilmesi halinde ise anılan maddedeki sonuçlar doğmaz ve borç bankanın zimmetinde sayılmaz.
 
 Somut olayda icra dairesinin borçlunun bankadaki mevduatının haczi için doğrudan haciz yazısı gönderdiği tespit edilmiştir. Haciz yazısının icra dairesinde yazıldığı tarihte haciz tamamlanmış olacağından 3.kişi durumundaki bankanın haciz yazısına karşı (mevduat üzerinde rehin ve hapis hakkının olduğunu ileri sürmesi) (istihkak iddiasi) niteliğindedir. Bu durumda icra müdürünün İİK'nun 99.maddesindeki kurallara göre işlem yapması gerekirken paranın bankadan istenmesi yasaya aykırıdır. O halde, mahkemece şikayetin kabulü yerine reddi isabetsizdir. Mahkeme kararının bu nedenle bozulması gerekirken onandığı anlaşıldığından şikayetçi vekilinin karar düzeltme istemi kabul edilmelidir.
@@ -76,6 +84,8 @@ SONUÇ :Şikayetçi vekilinin karar düzeltme isteminin kabulü ile Dairemizin 1
 
 ## Yargıtay 19. HD 2008/1505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885975300)
+
 Davalı vekili, olayda hapis hakkı şartlarının oluşmadığını, davacı ile aralarında ilişki bulunmadığını, araç mülkiyetinin 3226 sayılı Yasa gereği müvekkiline ait olup, tahsili istenen alacaktan sorumlu olmadıklarını bildirerek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, iddia, savunma, icra hukuk hakimliği kararı, icra dosyası olayda TMK.’ nun 950. madde gereği hapis hakkı koşullarının oluşmaması, finansal kiralama konusu malın borçlu ... ...’ ın borcundan ötürü haczedilemeyeceği ve hapis hakkı kullanılamayacağı, biçer döver mülkiyetinin davalı şirkete ait olması ve davalı ile borçlu ... ... arasında ortaklıkta bulunmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -83,6 +93,8 @@ Mahkemece, iddia, savunma, icra hukuk hakimliği kararı, icra dosyası olayda T
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2008/758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886553300)
 
 Davacı satıcı ...AŞ. 20.07.2004 tarihinde İstanbul 13.İcra Müdürlüğünün 2004/11477 sayılı dosyasında davalı (alıcı) R...AŞ. hakkında yaptığı icra takibinde 29.12.2003 tarihli satış sözleşmesinden kaynaklanan bakiye alacağının, 2004/11478 sayılı icra dosyasında yaptığı icra takibinde de 26.04.2004 tarihli sözleşmeden doğan alacak ile 29.12.2003 tarihli sözleşmenin finansman farkı faturasından kaynaklanan alacağın tahsilini istemiş, takiplere yapılan itiraz üzerinede İstanbul 14.Ticaret Mahkemesinin 2004/84 Esasında kayıtlı itirazın iptali davası ile İstanbul 6.Ticaret Mahkemesi'nin 2005/279 Esasında kayıtlı itirazın iptali davasını açmış ve her iki dosya birleştirilmiştir.
 
@@ -93,6 +105,8 @@ Davalı R...AŞ. vekili asıl davaya karşı verdiği cevap ve karşı dava dile
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle araçların ayıplı olmadığının anlaşılmasına, davacının hapis hakkı uygulamasında yasaya aykırı bir yön bulunmamasına ve alacak likit olduğundan İİK'nun 67.maddesi gereğince davacı lehine icra inkar tazminatına hükmedilmesinde bir isabetsizlik olmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı ... AŞ. yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davalıdan alınarak, anılan davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 05.02.2008 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 1. HD 2007/7754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78205800)
 
 Davacılar, paydaşı oldukları ..parsel sayılı taşınmazın davalılar tarafından ekilip biçildiğini, üzerinde bulunan meyve ağaçları ile bağın kesilerek haksız olarak müdahalede bulunduklarını ileri sürerek, el atmanın önlenmesi,tazminat ve ecrimisil isteminde bulunmuşlardır.
 
@@ -162,6 +176,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 13. HD 2026/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197462000)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili ile İsviçre'de yerleşik .... şirketi arasında iplik alım satımı hususunda 90 gün akreditif ödemeli CIF satış anlaşmasına varıldığını, davalı .... firmasının .........'den temin edeceğini bildirdiği anlaşmaya konu malları parsiyel halde teslim etmeyi taahhüt ettiğini, parsiyel teslimi konu ipliğin bir bölümünün taşınması için 1 ve 2 nolu davalılarla anlaşıldığını, davalıların anlaşmaya konu 304.819.20 USD tutarında 95.256 kg ipliği ........... limanından yükleyip ...
 
 …
@@ -174,6 +190,8 @@ davacının malların limana gelmesine rağmen davalı tarafından haksız olara
 Davalılar ... A.S ve ... ANONİM ŞİRKET'inin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/67 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189527800)
 
 Davalı vekili cevap dilekçesinde özetle; itirazın iptali davasının bir yıllık hak düşürücü süre içerisinde açılmadığını, müvekkilinin cari hesap ve ticari defter kayıtlarına göre davacıya borcu bulunmadığını, davacının faturaya konu hizmetin ifasını ispatlamak zorunda olduğunu, davacı tarafından gönderilen 18.04.2019 tarihli 70.603,61 TL bedelli faturanın 30.04.2019 tarihinde davacıya ihtarname ile gönderildiğini, anacak bu faturanın davacı tarafından 03.05.2019 tarihinde ihtarname ile müvekkiline iade edildiğini, sözleşmenin 3.
 

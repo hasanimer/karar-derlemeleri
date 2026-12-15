@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2023/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864705700)
+
 Davacı idare vekili dava dilekçesinde; ... Mahallesi 262 ada 40 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Bölge Adliye Mahkemesi kaldırma kararı öncesinde ilk karara esas alınan bil
 Taraf vekillerinin temyiz itirazları yerinde olduğundan, temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/16013 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974469500)
 
 Davacı vekili; 12.07.2017 tarihinde davacı idaresindeki araç ile davalıya trafik sigortalı aracın karıştığı çift taraflı kazada davacının yaralanarak malul kaldığını ve ömür boyu bakıma muhtaç hale geldiğini beyanla, fazlaya ilişkin hakları saklı kalmak üzere 11.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; yargılamada talebini 89.734,00 TL'ye artırmıştır.
 
@@ -60,6 +64,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle re'sen, (2) numara
 
 ## Yargıtay 4. HD 2022/10467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835171600)
+
 Davalı vekili, talebin usulden ve esastan reddi gerektiğini savunmuştur.
 
 …
@@ -71,6 +77,8 @@ Sigorta Tahkim Komisyonu Bilirkişilik Yönetmeliği’nin 4/d maddesi ve 28. ma
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin, (3) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 5. HD 2022/9340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786250700)
 
 Dava, kamulaştırmasız el atmanın önlenmesi ve kal, bu mümkün olmadığı takdirde kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -86,11 +94,15 @@ Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan n
 
 ## Yargıtay 12. HD 2022/7993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785611700)
+
 O halde, 21.03.2017 rapordaki tespit alacaklı lehine, 09.02.2018 tarihli rapordaki tespit borçlu lehine olduğu, daha sonra aldırılan raporların bu iki rapor arasındaki çelişkiyi gidermediği, çelişkinin giderilmesi için grafoloji alanında uzman üç kişilik ehil bilirkişi kurulundan rapor aldırılmak suretiyle oluşacak sonucuna göre karar verilmesi gerekirken, çelişki giderilmeksizin eksik inceleme ile yazılı şekilde sonuca gidilmesi isabetsizdir.
 
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nin 17.11.2021 tarih ve 2021/1052 E. - 2021/2605 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 4. HD 2022/7581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807594500)
 
 Davacı vekili, müvekkiline ait ve davalının kasko sigortacısı olduğu aracın 05/10/2018 tarihinde seyir halindeyken arızalanıp elektrik aksamının yanması sonucu hasara uğradığını, davalı sigortacıya yapılan başvurunun reddedildiğini belirtilerek 152.720,00 TL maddi tazminatın davalı taraftan tahsiline karar verilmesini talep etmiştir …
 
@@ -107,6 +119,8 @@ Dava, kasko sigorta poliçesi gereği tazminat istemine ilişkindir.
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti Kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/6217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793112100)
 
 Davacı; davalının 20/02/2005 tanzim tarihli ve 20/05/2005 vade tarihli 15.000 TL bedelli bir senetten dolayı alacaklı olduğu iddiası ile aleyhine icra takibi yaptığını, adına kayıtlı taşınmazlar üzerine haciz koydurduğunu, bu taşınmazlarla ilgili kıymet takdiri yapıldığını, satış baskısı altında tüm dosya borcunu masrafları ile alacaklı görünen davalıya ödediğini ve söz konusu senedi aldığını, senedi incelediğinde ise imzanın kendisine ait olmadığını fark ettiğini, olayla ilgili savcılığa da müracaat ettiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, icra baskısı altında ödemek zorunda kaldığı 15.000 TL'nin davalıdan tahsilini talep etmiştir.
 
@@ -130,6 +144,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereği
 
 ## Yargıtay 1. HD 2022/5634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847218900)
+
 Davacı ..., çekişmeli 116 ada 1 parsel sayılı taşınmazın babasından kendisine taksimen kaldığı ve lehine zilyetlikle iktisap koşullarının oluştuğu iddiasına dayanarak dava açmıştır.
 
 …
@@ -146,6 +162,8 @@ Davalı Hazine, çekişmeli taşınmazların köyün mülkiyetinde olan yerlerde
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün açıklanan nedenlerden ötürü 6100 sayılı Yasa'nın geçici 3.maddesi yollaması ile 1086 sayılı HUMK.'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 7. HD 2022/4118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795553000)
 
 Dava, suya elatmanın önlenmesi ve ecrimisil istemlerine ilişkindir.
 
@@ -166,6 +184,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 5. HD 2022/3715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741203100)
+
 Dava, kusurlu çatma (deniz kazası) sonucu teknede meydana gelen değer kaybının tazmini istemine ilişkindir.
 
 …
@@ -174,6 +194,8 @@ Bodrum 1. Asliye Hukuk (Asliye Ticaret Mahkemesi Sıfatıyla) Mahkemesi’nce, d
 Bu durumda, mahkemece, gerekirse yeni bir bilirkişi raporu almak suretiyle, raporlar arasındaki çelişkinin giderilmesi ve sonucuna göre bir karar verilmesi gerekirken, yazılı olduğu şekilde eksik incelemeye dayalı olarak karar verilmesi doğru olmamış ve davalılar yararına bozmayı gerektirmiştir.” gereğine değinilerek hükmün bozulmasına karar verilmiştir.
 
 ## Yargıtay 6. HD 2022/1972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766321000)
 
 Dava, eser sözleşmesinden kaynaklanmakta olup, edimin ayıplı ifası nedeniyle iş bedelinin iadesi, söküm ve taşıma bedelinin mümkün olmadığı takdirde ayıp giderim bedelinin tahsili istemine ilişkindir.
 
@@ -191,6 +213,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz iti
 
 ## Yargıtay 6. HD 2022/1576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750622100)
+
 Hükmüne uyulan bozma ilamı uyarınca alınan bilirkişi raporunda, bozmadan önce alınan bilirkişi kök ve ek raporuna teknik açıdan hiçbir şekilde iştirak edilmediği belirtilmek sureti ile, “işin bina çevresi betonarme perdelerin arka toprak tarafı dış yüzeyinde yapılan uygulama olup, yalıtım tabakası dışında yaklaşık 1,00 m. mesafedeki bina kazı çukuru iksa perdesi (düşey fore kazıklı yatay arka zemine gergi ankrajlı göğüsleme kirişli iksa sistemi) arasında kalan yaklaşık 1,00 m. genişliğindeki boşluğun, yalıtım tabakasına en ufak bir zarar vermeyecek, akıcı ince taneli, içinde hiçbir sivri cisim, tane ve farklı malzeme artığı olmayan dolgu malzemesi ile doldurulması gerekmekte iken, az maliyetli olacak şekilde, itinasız bir şekilde yüksekten bırakmak sureti ile herhangi çıkma hafriyat artığı toprak, moloz v.s ile yapmış olduğu, meydana gelen yatay basınç etkisi neticesi içindeki sivri taneli istenmeyen cisim ve (kalıp artıkları, tel, demir parçaları v.s gibi) ve malzemeler vasıtası ile sika pvc su yalıtım membran tabakasının delinmesi gerçekleşmiş ve su geçirir hale gelmiştir.
 Daha sonra gelen yer altı suları da buradan yalıtım tabakası arkasına geçerek betonarme perdenin ek yerleri, soğuk derzleri ve kalıp gergi çubukları (tie-rod) deliklerinden bina iç mekanına sızmış ve özellikle -5. ve -6. kat bodrum duvarlarında ve döşeme üzerinde ıslanmalar ve su birikmelerine sebep olmuştur” tespiti yapılmıştır. Bu durumda bozmadan önce alınan raporda ayıplar nedeni ile yüklenici kusurlu bulunmuşken, bozmadan sonra alınan raporda yükleniciye atfı kabil kusurunun bulunmadığı değerlendirildiğinden raporlar arası çelişki mevcuttur.
 
@@ -199,6 +223,8 @@ HMK'nın 281/3. maddesi hükmünce mahkemece maddi gerçeğin ortaya çıkması 
 SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz isteminin kabulü ile hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2022/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761379000)
 
 Davacı, kadastro çalışmaları sonucunda adına tespit ve tescil edilmesi gereken dava konusu taşınmazların tespit harici kaldığını, bu taşınmazlara 40 yıldan fazla süredir malik sıfatıyla zilyet olduğunu ileri sürerek, dava konusu taşınmazların adına tesciline karar verilmesini istemiştir.
 
@@ -218,6 +244,8 @@ Açıklanan nedenlerle; tarafların yerinde bulunan temyiz itirazlarının kabul
 
 ## Yargıtay 10. HD 2022/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758969600)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 Mahkemece, ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
@@ -234,6 +262,8 @@ Somut uyuşmazlıkta rucuan tazminata konu olayda kurumun iki sigortalısı ölm
 
 ## Yargıtay 7. HD 2022/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732526400)
+
 Davalı, davanın reddini savunmuştur.
 
 Mahkemece; elatmanın olmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -247,6 +277,8 @@ O halde; mahkemece, dosyada mevcut bilirkişi raporları arasındaki çelişki g
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/13073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727365200)
 
 Davacı, davalı şirketten 09.12.2011 tarihli fatura ile 12.500 adet okitsu cinsi mandalina fidesi satın aldığını, 2011 yılında ... ilçesi sınırlarında bulunan ilgili parsellere 11.435 kökü diktiğini, 3.222 fidenin kökünün bozuk çıkması nedeniyle istenen randımanın alınamadığını, 3.222 fidenin okitsu cinsi olmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla fidelerin bedeli için 10.000,00 TL, dikim masrafı için 1.000,00 TL, fidelerin bakım, sulama ve gübreleme giderleri için 1.000,00 TL, 2013 ve 2014 yılları için ürünlerin farklı cins olmasından kaynaklı zararı için 1.000,00 TL, son üç yıl için elde edilemeyen gelirler bakımından 1.000,00 TL olmak üzere toplam 14.000,00 TL’nin dava tarihi itibariyle yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, 03.06.2015 tarihli ıslah dilekçesi ile taleplerini; fidelerin bedeli için 12.888,00 TL, dikim masrafları için 8.000,00 TL, fidelerin bakım masrafları için 20.000,00 TL, elde edilemeyen gelirler ve mahrum kalınan gelirler için 161.100,00 TL olmak üzere toplam 201.988,00 TL’ye yükseltmiştir.
 
@@ -268,6 +300,8 @@ Hâl böyle olunca, mahkemece; öncelikle tarafların iddia ve savunmaları doğ
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2021/13049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719621100)
 
 Davacı Hazine, taşınmazın orman vasfında olduğu iddiasına dayanarak, tapu kaydının iptali ile taşınmazın orman niteliğiyle adına tescili istemiyle dava açmıştır.
 

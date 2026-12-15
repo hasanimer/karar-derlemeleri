@@ -41,6 +41,8 @@ yerinde görülmemiştir.
 
 ## Ankara BAM 23. HD 2026/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207779200)
+
 Davacı özetle: Yaklaşık 20 yıldır davalı kooperatifin üyesi olarak aidat ödediğini, kur'a sonucu dava konusu taşınmazın adına çıktığını, halen taşınmazın zilyedi olduğunu, davalı kooperatif yönetiminin taşınmazı üçüncü kişiye hukuka aykırı ve usulsüz şekilde devir ve tescil ettiğini iddia ederek, ... parsel, 7 nolu bağımsız bölümün tapu kaydının iptali ile adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -61,6 +63,8 @@ Davacıya isabet eden 5. Blok 7 nolu bağımsız bölümün de yer aldığı 37 
 
 ## Kayseri BAM 6. HD 2026/694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202353200)
+
 Davacı vekili dava dilekçesinde özetle: müvekkili kooperatifin 31/10/2023 tarihli genel kurul kararıyla kesin maliyet hesap raporu çıkarıldığı ve tarafların bu rapora muvafakat ettiklerini, maliyet raporlarının üyelere ayrı ayrı tebliğ edildiğini, yapılan tebligatlara rağmen tarafların kooperatife olan borçlarını ödemekten imtina ettiklerini davalı ...'nin işbu borcu ödememek için halen kooperatif ile ilişiği kesilmediği halde kooperatife ait iş yerinin dava dışı ...'a danışıklı olarak devrettiğini, borçlarının ödenmemesi üzerine davalı aleyhine Kayseri Genel İcra Dairesinin ... esas sayılı dosyası üzerinden takip başlatıldığını, davalının yaptığı kötü niyetli itiraz üzerine takibin durduğundan bahisle fazlaya ilişkin dava ve talep hakları saklı kalmak kaydıyla davalı yanın icra dosyasına yaptığı haksız ve kötü niyetli itirazının iptali ile takibin devamına, dava dışı ...
 
 …
@@ -74,12 +78,16 @@ Kayseri 1. Asliye Ticaret Mahkemesi'nin istinafa konu edilen 07/01/2026 tarih ve
 
 ## İstanbul BAM 37. HD 2025/1964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157265600)
+
 K A R A R Dava,22 Mart 2022 tarihli Kooperatif Olağan Genel Kurulunda toplu yapı ile ilgili kararların iptali, yönetim planının kat mülkiyeti kanununa aykırı maddelerin iptali, toplu yapı yönetim planının 35. Maddesinin iptali ve mahkemece tedbiren yönetici atanması talebine ilişkindir.Küçükçekmee 2. Sulh Hukuk Mahkemesince"...Somut olayda, dava konusu sitenin birden fazla taşınmaz üzerinde kurulu olduğu, siteyi oluşturan diğer parseller ile ilgili her hangi bir irtibat şerhinin bulunmadığı, dava konusu ... ada ... parsel sayılı taşınmazın diğer parseller ile irtibatının bulunduğu ve kat mülkiyetine geçtiğine ilişkin KMK'nın 66.ve 67. maddelerine uygun irtibat şerhinin tapu kaydında bulunmadığı ve sadece toplu yapı yönetimi oluşturmanın kat mülkiyeti kanununun uygulanması için yeterli olmadığı anlaşıldığından uyuşmazlığın genel hükümlere göre Asliye Hukuk Mahkemesinde çözümlenmesi gerektiği kanaati ile mahkememizin görevsizliğine, Küçükçekmece Nöbetçi Asliye Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. Küçükçekmece 10.
 Asliye Hukuk Mahkemesi"...6102 sayılı Türk Ticaret Kanununda kooperatifler ayrıca ayrıntılı olarak düzenlenmemiş olmasına rağmen kooperatiflerin ticaret şirketi olduğu açıkça düzenlenmiş ve 124. Madde gerekçesinde de açıkça kooperatifin ticaret şirketi olduğu vurgulanmıştır.Davacı, öncelikle davalı kooperatifin 22 Mart 2022 tarihli Kooperatif Olağan Genel Kurulunda toplu yapı ile ilgili kararların ve yönetim planının kat mülkiyeti kanununa aykırı maddelerin iptali, toplu yapı yönetim planının 35. Maddesinin iptali ve mahkemece tedbiren yönetici atanması talebinde bulunduğu, davalı kooperatiye karşı açılan davanın niteliği ve tarafların sıfatı itibariyle davada Asliye Ticaret Mahkemelerinin görevli olacağı .." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 4.
 Asliye Ticaret Mahkemesince"...Dava, 22 Mart 2022 tarihli Kooperatif Olağan Genel Kurulunda toplu yapı ile ilgili kararların iptali, yönetim planının kat mülkiyeti kanununa aykırı maddelerin iptali istemine ilişkin olup Kat Mülkiyeti Kanununun Ek 1. maddesi uyarınca, bu yasadan doğan her türlü uyuşmazlığın değerine bakılmaksızın sulh hukuk mahkemesince çözümleneceği gözetildiğinde, görev dava şartı eksikliği nedeniyle davanın usulden reddi..." gerekçesiyle görevsizlik kararı verilmiştir. Kooperatifler Kanunu 81/2. Maddesinde "Yapı kooperatifleri, anasözleşmede gösterilen işlerin tamamlanması ve ferdi mülkiyete geçilip konutların ve/veya işyerlerinin ortaklar adına tescil edilmesiyle amacına ulaşmış sayılır ve dağılır.
 " hükmünü amirdir.634 sayılı Kat mülkiyeti kanunun uygulanabilmesi için, ana taşınmazın üzerinde kurulu bulunduğu bir parselde kat mülkiyeti kurulmuş veya bir parselde kat irtifakı kurulup, yapı tamamlanıp, bağımsız bölümlerin üçte ikisi fiilen kullanılmaya başlanmış veyahut birden fazla parselde Kat mülkiyeti veya Kat irtifakı kurulup toplu yapı yönetimine geçilmiş olması gerekmektedir.634 sayılı Kat Mülkiyeti Kanunu'nun Ek 1. maddesinde, bu Kanunun uygulanmasından doğacak her türlü anlaşmazlığın Sulh Hukuk Mahkemesinde çözümleneceği hükme bağlanmıştır.Bu durumda somut olayda davacı koopratif üyesi ile kooperatif arasında bir uyumazlık bulunmayıp, bağımsız bölüm maliki olan davacı ile davalı site yönetimi arasındaki kat mülkiyetinden kaynakladığı ancak, dava konusu taşınmazın bulunduğu sitenin birden fazla parsel üzerinde kurulu olduğu, toplu yapıyı oluşturan imar parselleri ve ortak yerlerin birbirleriyle irtibatlandırılmadığı, güncel Yargıtay içtihatları doğrultusunda toplu yapıyı oluşturan imar parsellerinin ve ortak yerlerin birbiriyle irtibatlandırılmaması sebebiyle davanın genel hükümler uyarınca Asliye Hukuk Mahkemesinde görülmesi gerekmektedir.
 
 ## İstanbul BAM 45. HD 2025/1413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185706100)
 
 Davacı vekili ihtiyati tedbir talepli dilekçesi ile ; Davalı kooperatifin 07.05.2025 tarihli Genel Kurul toplantısında alınan 10, 11 ve 13 numaralı gündem maddelerindeki kararların öncelikle usul ve yasaya aykırı olması nedeniyle mutlak butlanla yok hükmünde sayılmasına ve butlanının tespiti veya iptali istemli dava açtıklarını, 07.05.2025 tarihli Genel Kurul Toplantısı'nda alınan tüm kararların yürütülmelerinin durdurulması şeklinde tedbir kararı verilmesini talep etmiştir.Mahkemenin 09/10/2025 tarihli ara kararı ile;
 "...07.05.2025 tarihli Genel Kurul Toplantısı'nda alınan tüm kararların yürütülmelerinin durdurulması için tedbir kararı verilmesini talep etmiş ise de; ihtiyati tedbir kararı verebilmek için hâkimin somut sebep göstermesi ve ihtiyati tedbir kararının haklılığını ortaya koyacak delil değerlendirmesi yapması ve yaklaşık ispat ölçüsüne yaklaşması gerekli olup haklılık konusunda yaklaşık ispat ölçüsü kriterine uyulmadığı, davanın niteliği gereği konunun yargılamayı gerektirdiği, dosyada henüz bilirkişi raporu alınmadığı, taraflarca açılan davalarla da bu dava bakımından bilirkişi kurulu tarafından etkisi irdelenmediği, davanın esasını çözer mahiyette tedbir kararı verilemeyeceği" gerekçesiyle ihtiyati tedbin talebinin reddine karar verilmiştir.Verilen karara karşı davacı vekilince istinaf edilmiş olup istinaf nedeni olarak;
@@ -98,6 +106,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## İstanbul BAM 17. HD 2025/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155820300)
+
 Maddesinde hüküm altına alındığı üzere ortaklık senedi düzenlenip kendilerine verileceğine, sitenin site yönetimi tarafından yönetilmesine en uygun site yönetim planının gözden geçirilerek gerekli değişikliklerin yapıldıktan sonra tapuya tescil edileceğine, kooperatifin ortak mallarının ortalar lehine en iyi nasıl değerlendirileceği konularında çalışma yapmak konusunda yönetim kuruluna yetki verilmesine yönetim kurulun yapacağı çalışmaların tamamlanması akabinde olağanüstü genel kurul toplantısı yapılarak bu hususta karar alınmasına dair alınan kararın 3 red oyuna karşılık 848 kabul oyu ile oy çokluğu ile karar verildiği, alınan bu kararda karar nisabı yönünden bir aykırılık bulunmadığı gibi söz konusu bu maddede kooperatif ana sözleşme değişikliğine gidilmek suretiyle İşletme Kooperatifi veya Kat Mülkiyeti Kanunu çerçevesinde kat malikleri kurulu eliyle yönetilmek hususunda sadece çalışma yapmak ve genel kurul gündemine ve üyeler önüne bu konuyu getirmek üzere yönetime yetki verildiğinden alınan kararın usul ve yasaya aykırı olmadığı kanaatine varılmakla davacı ... vekilinin bu yöndeki istinaf sebebi yerinde görülmemiştir.
 
 …
@@ -105,6 +115,8 @@ Maddesinde hüküm altına alındığı üzere ortaklık senedi düzenlenip kend
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının yukarıda belirtilen nedenlerle KISMEN KABULÜ ile, Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/416 Esas, 2021/329 Karar sayılı ve 22/04/2021 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161166500)
 
 Nitekim bu kişilerle ilgili 22/08/2023 tarih ve 2023/14 tarihli yönetim kurulu kararıyla ve 2023 yönetim kurulu faaliyet raporuyla 2024 tarihinden itibaren tüm ödemelerde mutabık kalındığı yönünde karar alınmıştır. Ayrıca kooperatifin tasfiye halinde olduğu da nazara alındığında, 29 kişiye çağrı yapılmamasının ise nisabı ve karar sonucunu değiştirmeyeceği tespit edilmiştir. Açıklanan nedenlerle davacının hazirun listesine yönelik itirazları yerinde görülmemiştir. Davacı tarafça 10, 11 ve 17 no.lu kararların ek ödeme ihdası niteliğinde olup nitelikli çoğunlukla karar alınması gerektiğini ileri sürülmüştür. 1163 sayılı Kooperatifler Kanununun 31.maddesinde "Anasözleşme, ortakları ek ödemelerle yükümlendirebilir. Ancak, ek ödemelerin yalnız bilanço açıklarını kapatmada kullanılması şarttır. Ek ödeme yükleme sınırsız olabileceği gibi belirli miktarlarla veya iş hacmi ile veya paylarla orantılı olarak sınırlandırılabilir.", 52.maddesinde "Ortakların şahsi sorumluluklarının ağırlaştırılması veya ek ödeme yükümleri ihdası hakkında alınacak kararlar için bütün ortakların 3/4'ünün rızası gereklidir." düzenlemeleri yer almaktadır.Genel kurul toplantısında alınan kararlar incelendiğinde;10.
 Gündem maddesi; "Kooperatif ortaklarından alınan tapu paraları hakkında bilgi verilmesi ve vadesi geçen alacakların durumunun görüşülerek gerekli kararların alınması" olup, genel kurul toplantısında "Vadesi geçen alacakların tapu paralarını ödeyenlerden (ödemeyenlerden yazılması gerekirken sehven ödeyenler şeklinde tutanağa geçtiği düşünülmektedir) gecikme yasal faiz alınmasına oy birliği ile karar verildi." şeklinde karar alınmış,11. Gündem maddesi; "Büyükşehir belediyesine ait arsanın durumunun görüşülerek gerekli kararların alınması" olup genel kurul toplantısında "Büyükşehir Belediyesine ait arsanın alınmasına oy birliği ile karar verildi. Arsanın alınması kesinleşmesi durumunda bir sonraki genel kurulda birim m²'sinin görüşülmesine oy birliği ile karar verildi." şeklinde karar alınmış, 17.
@@ -120,6 +132,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacının istinaf ba�
 
 ## Ankara BAM 24. HD 2025/258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123774000)
+
 Dava, davalı kooperatif tarafından davacıya yapılan taşınmaz devrinin gerçekleşmemesi nedeniyle taşınmaz bedeli ve yapılan masrafların tahsili istemine ilişkindir.
 
 …
@@ -130,6 +144,8 @@ Davalı kooperatif yönetim kurulunun taşınmaz devrine ilişkin karar tarihide
 
 ## İstanbul BAM 45. HD 2024/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999899300)
+
 Beykoz Cumhuriyet Başsavcılığı'nın 2016/3110 Sorş. no.lu dosyasında 24/11/2016 tarihinde "......'nın üzerine atılı imar kirliliğine neden olmak suçuyla ilgili olarak, şüphelinin oturduğu daireyi 2012 yılında satın aldığının ve teras katında yapılan genişletmenin de 20/10/2000 tarihinden önceki bir tarihte yapıldığının tespit edilmesi nedeniyle bu işlemin şüpheli tarafından yapılmadığının ve yaptırılmadığının anlaşıldığı, dolayısıyla bu genişletmeyle ilgili eylemin şüpheli tarafından gerçekleştirilmediği, ayrıca yapılan işlemin TCK'nın 184. maddesinin yürürlüğe girdiği 12/10/2004 tarihinden önce yapılması nedeniyle imar kirliliğine neden olmak suçundan herhangi bir işlem yapılamayacağı, yine şüphelinin yapmış olduğu diğer alüminyum korkuluk ve buzlu camı kaldırdığı ve bu bölümü ruhsata ve imar planına uygun hale getirdiği, bu durumda bu eylemle ilgili olarak da şüpheli hakkında TCK'nın 184/5. maddesi uyarınca kamu davası açılamayacağı anlaşıldığından şüpheli hakkında kamu adına kovuşturmaya yer olmadığına..." dair karar verilmiştir.
 Tapu ve belediye kayıtları;Beykoz Tapu Sicil Müdürlüğünden gelen yazı cevabında; davacı kooperatif adına kayıtlı taşınmazlar üzerinde kat irtifakı ve kat mülkiyeti kurulmadığından proje, yönetim planı ve bağımsız bölüme ilişkin tapu kaydının olmadığı, bu nedenle ana taşınmazların tapu kayıtlarının gönderildiği bildirilmiştir. Kooperatif adına kayıtlı ... ilçesi ... Mah. ... Mevkii, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... ve ... parsel, ... ada 1 parsel sayılı taşınmazlara ait tapu kayıtları incelendiğinde arsa vasfıyla kooperatif adına kayıtlı olduğu tespit edilmiştir. Beykoz Belediye Başkanlığından; taşınmazın imar durum belgesinin ve yapı izin belgesinin gönderildiği belirtilmiş, yapı ruhsatının altlığı mimari projeye arşiv kayıtlarında rastlanmadığı yönünde cevap verilmiştir.Tanık beyanları; Davacı tanıkları kooperatif müdürü ile teknik işler müdürü olup davalı tarafından projeye aykırı imalatlar yapıldığını beyan etmiştir.
 
@@ -138,6 +154,8 @@ Tapu ve belediye kayıtları;Beykoz Tapu Sicil Müdürlüğünden gelen yazı ce
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881150500)
 
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin ortağı olarak, 14/02/2016 tarihinde yapılan genel kurul toplantısına katılıp, gündemin 4, 5, 6, 7, 8 ve 9. maddelerinde alınan kararlarda olumsuz oy kullandıklarını, davalı kooperatif tarafından, ... İlçesi ... Ada ...
 

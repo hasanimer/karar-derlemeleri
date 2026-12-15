@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2008/7536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895024500)
+
 Bu nedenle; öncelikle çekişmeli taşınmazın bulunduğu alanı gösteren 1952 yılında düzenlenen geniş kadastro paftasının (tescil harici alanların ne olarak bırakıldıklarını ve şahıslar adına tapuda kayıtlı oldukları belirtilen taşınmazların sınırlarını gösteren) aslına uygun olarak çıkarılmış örneğinin, Kadastro Müdürlüğünden ağaçlandırma çalışmalarına ilişkin evrakların, Orman İşletmesinden kesinleşen orman sınırları içinde kalan ... ve ...
 Devlet Ormanlarının tapuda kayıtlı olup olmadığı Orman İşletme Müdürlüğünden sorularak; tapuda kayıtlı ise, buna ilişkin tapu kayıt örneğinin getirtilmesi, bundan sonra mahkemece, önceki bilirkişiler dışında halen ... ve Orman Bakanlığı ve bağlı birimlerinde görev yapmayan bu konuda uzman yüksek orman mühendisleri arasından seçilecek üç mühendis ,ziraat mühendisi ve bir harita mühendisinden veya olmadığı takdirde bir tapu ... memurundan oluşturulacak bilirkişi kurulu aracılığıyla yeniden yapılacak keşifte 02 Eylül 1986 tarihli Resmi Gazetede yayınlanan 6831 Sayılı Orman Yasasına Göre Orman Kadastrosu ve Aynı Yasanın 2/B Maddesinin uygulanması Hakkındaki Yönetmeliğin 54. maddesi uyarınca hazırlanan Orman Kadastrosu Teknik İzahnamesinin 49. maddesinde yazılı “orman sınır noktası ve hatların uygulanmasında tutanaklardan, orman kadastro haritasından, ... fotoğraflarından, varsa ölçü karnelerinden, nirengi, poligon, röper noktalarından yararlanılır.
 Sınırlama tutanakları ile orman kadastro haritaları arasında çekişme olduğunda ölçü değerleri ve tutanaktaki ifadeler arazinin durumuna göre incelenir, hangisi daha çok uyum gösteriyorsa ve gerçek duruma uygun ise o esas alınır.” hükmü ile 15.07.2004 tarihli Resmi Gazetede yayınlanan Orman Kadastrosunun Uygulanması Hakkında Yönetmeliğin “Teknik İşler” başlıklı Dokuzuncu Bölümde yazılı esaslar göz önünde bulundurularak uygulama yapılmalı, yerel bilirkişi beyanlarına başvurularak yerinde bulunmayan orman sınır noktaları, bulunanlardan hareketle tutanak ve haritalarda yazılı mevkii, yer, kişi isimleri ile açı ve mesafelere göre, orman kadastrosu, 1952 tarihinde düzenlenen arazi kadastro paftası, en eski tarihli memleket haritası ve ... fotoğrafı, orman tahditine ilişkin tutanak ve haritalarının düzenlenmesinde kullanılan ... fotoğrafları ve memleket haritalarından yararlanılarak, değişik açı ve uzaklıklardaki en az 6-7 adet orman sınır noktası bulunup röperlenmeli, anlatılan yöntemle bulunan orman kadastrosu, kadastro paftası ve memleket haritası ve ... fotoğrafı aynı ölçeğe çevrilerek ölçekler eşitlenmeli, bu belgelerin çakıştırılması ile çekişmeli taşınmazın dava dilekçesi ekinde
@@ -32,9 +34,13 @@ SONUÇ: Yukarıda açıklanan nedenler ile davacı Hazinenin temyiz itirazların
 
 ## Yargıtay 20. HD 2008/3759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894982500)
+
 İncelenmesine gerek görülen ve çekişmeli taşınmazların bulunduğu yerde dava tarihinden önce 1973 yılında yapılan orman kadastrosuna ve daha sonra 1995 yılında Yeşilkuşak Ağaçlandırma Projesi kapsamındaki yerlerin içinde bulunduğu taşınmazlar hakkında yapılan orman kadastrosuna ilişkin çalışma sonuçlarının askı ilan tutanaklarının onaylı örneğinin, Orman İşletme Müdürlüğünden istenerek dosyaya konulması, …
 
 ## Yargıtay 20. HD 2008/275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892166600)
 
 Davacılar vekili, Mamak, ... Köyü 455 parselin 65.000 m2 yüzölçümündeki bölümünün murisleri ... ... tarafından 1941 yılında köy muhtarlığından (Köy Tüzelkişiliğine ait olan meradan) satın alındığını, 1973 yılındaki vefatına kadar zilyet edildiğini, ancak daha sonra Hazine adına tapuya tescil edildiğini bildirerek bu bölüme ilişkin tapunun iptali ile adlarına tescilini istemişlerdir. Mahkemece, taşınmazın orman olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili ve dahili davalı ...
 
@@ -45,6 +51,8 @@ Davacılar vekili, Mamak, ... Köyü 455 parselin 65.000 m2 yüzölçümündeki 
 Orman Yönetimi yararına Avukatlık Asgari Ücret Tarifesi gereğince tek vekalet ücretinin takdir edilmesi gerekirken, mahkemece bu husus gözardı edilerek sadece davalı Hazine yararına vekalet ücreti takdir edilmiş olması doğru değil ise de, bu yanılgının giderilmesi hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasında yazılı "720 YTL. vekalet ücretinin davacılardan alınıp davalıya verilmesine" cümlesinin hükümden çıkarılarak; yerine, "720 YTL. vekalet ücretinin davacılardan alınıp 1/2 pay oranında davalılar Hazine ve Orman Yönetimine verilmesine" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/son maddesi gereğince düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 20. HD 2007/947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901196800)
 
 Davacı ... 15.10.2002 günlü dilekçesi ile Eldeş Köyü Öte ... Mevkiinde ve 89 numaralı vergi kaydı kapsamında bulunan 3 hektar yüzölçümündeki taşınmazın, 1991 yılında ölen dedesi ... ... 'nin zilyetliğinde iken, 1986 yılında Orman Bakanlığı ve ...
 
@@ -63,6 +71,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; ... ve Orman Yönetimi vekillerinin te
 
 ## Yargıtay 20. HD 2006/17347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904206200)
+
 Davacı Orman Yönetimi, 178 Sayılı Yasa Hükmündeki Kararnamenin 13/d maddesi gereğince, 1988 yılında Milli Emlak Genel Müdürlüğü tarafından ağaçlandırılmak ve orman yetiştirilmek amacıyla tahsis edilen ve 1995 yılında yapılıp 08.06.1998 - 08.12.1998 tarihleri arasında ilan edilerek kesinleşen orman kadastrosunda orman sınırları içinde bulunan ... Köyü 18037 ada 1 sayılı parselin tapu kaydının iptali ile orman niteliğinde Hazine adına tescilini ve elatmanın önlenmesini istemiştir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı Orman Yönetimi vekili tarafından temyiz edilmiştir.
 
 …
@@ -75,9 +85,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetiminin temyiz itir
 
 ## Yargıtay 20. HD 2006/15981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904651400)
+
 Yapılan incelemede, dosya içerisindeki bilirkişi raporunda dava konusu taşınmazın bulunduğu bölgede Orman İdaresi tarafından 1980 yılında ağaçlandırma çalışması yapıldığı belirtildiğinden, buna ilişkin varsa tahsis belgeleri ve haritaların ilgili yerlerden getirtilip (Orman Yönetimi ve Hazine) dosya içine konulduktan sonra birlikte gönderilmesi gerekmektedir.
 
 ## Yargıtay 20. HD 2006/15487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902249000)
 
 Davacı, 30/01/2004 tarihli dava dilekçesinde sınırlarını bildirdiği ... Köyü Taşlıyurt mevkiinde bulunan yaklaşık 10 dönüm yükölçümündeki taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. ..., taşınmazı temlik yoluyla satın aldığı iddiasıyla davaya katılmış, davalı Hazine, taşınmazın Medeni Yasanın 713/6. maddesi gereğince Hazine adına tescilini talep etmiştir. Mahkemece davanın reddine karar verilmiş, hüküm temlik alan ... ile Hazine vekili tarafından temyiz edilmiştir.
 
@@ -91,9 +105,13 @@ Hazine, gerçek kişi tarafından açılan tescil davasına, taşınmazın Orman
 
 ## Yargıtay 20. HD 2006/10223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901634200)
+
 Dosyada bulunan ...Orman İşletme Müdürlüğünün 14/01/2005 tarih 167 sayılı yazısında çekişmeli parsellerin 1986 yılında ağaçlandırılması nedeni ile 16 - 18 yaşında kızılçam- karaçam ormanı ile kaplı halde olduğu (Bu husus dosyadaki fotoğraflardan da anlaşılmaktadır), 4999 Sayılı Yasa gereğince orman sınırları içine alınması için gerekli işlemlerin yapılacağı belirtilmiş, yine...Orman İşletme Müdürlüğünün 25/05/2005 tarih 1540 sayılı yazı ile Milli Emlak Genel Müdürlüğünden tahsis hususunda olumlu veya olumsuz bir cevap alınamadığı, bu yerin tahsisinin mutlaka talep edileceği belirtilmektedir.
 
 ## Yargıtay 20. HD 2006/8158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902716200)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin bozma kararında özetle; "Davacı, 26/01/1989 tarihinde Asliye Hukuk Mahkemesinde tapu kaydı ile kendilerine ait taşınmazda Orman Yönetiminin ağaçlandırma yaptığı iddiası ile elatmanın önlenmesi istemiyle dava açmış, orman tahdit çalışmaları 21/03/1989 tarihinde ilan edildiğinden ve dava orman tahdidine itiraza dönüştüğünden görevsizlikle kadastro mahkemesine aktarılmıştır. Yargılama sırasında arazi kadastrosu girmesi nedeniyle dava konusu taşınmaz, 119 ada 41 ila 51 ve 52 parsel olarak tesbit görmüştür. Mahkemece 52 parsel yönünden orman niteliğini taşıdığından davanın reddine, diğer parseller yönünden ise dava konusu olmadığından kadastro tutanaklarının kadastro müdürlüğüne gönderilmesine karar verilmiş, kararın temyiz edilmesi üzerine Dairemizce 52 parsel yönünden hükmün onanmasına, diğer parseller yönünden olumlu olumsuz bir hüküm kurulması gerekirken kadastro müdürlüğüne devredilmesinin usul ve yasaya aykırı olduğu" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve dava konusu ...
 Köyü 119 ada 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 ve 51 sayılı parsellerin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -103,6 +121,8 @@ Köyü 119 ada 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 ve 51 sayılı parsellerin
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 18. HD 2006/887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883950900)
 
 Davacı vekili 7.12.2004 tarihli dilekçesinde; vakfın yaptırdığı dinlenme tesisleri inşaatı için 61.271.852.016 TL. fazla ödeme yapılması, foseptik çukurunun kullanılamaz hale gelmesi ve vakfa tahsis edilen araziye gerekli araştırma yapılmadan dikilen fidanların kuruması sebebiyle, vakfı zarara uğratan vakıf yöneticilerinin görevden alınmalarını istemiştir.
 
@@ -115,6 +135,8 @@ Ağaçlandırmak üzere vakfa tahsis edilen arazinin daha önce yangın geçirip
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Ankara BAM 31. HD 2025/877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181882600)
 
 Davacı vekili; Müvekkili Kurum ... tarafından Ankara 3. As. Tic.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2024/7627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049450500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait işyerinde inşaat ustası olarak 23.03.2006-12.08.2021 tarihleri arasında kesintisiz olarak çalıştığını, davacının çalışmalarının sigortaya eksik bildirilmesi üzerine hizmet tespit davası açıldığını, 12.08.2021 tarihinde iş sözleşmesinin haksız feshedildiğini, davacının çalıştığı döneme ait haklarını talep ettiğini ancak işveren tarafından iradesi sakatlanmak suretiyle ihtiyari arabuluculuk görüşmesine çağrıldığını, davalının davacıyı çalışmasının 1999 yılından önce olmaması ve 15 yıl fiilen çalışmadığı gibi tamamen mesnetsiz gerekçelerle kıdem tazminatına hak kazanmadığını söyleyerek yanlış bir şekilde yönlendirip kandırdığını, ihtiyari arabuluculuk anlaşma belgesinde yer alan "işverenlikte önce 2011-2019 tarihleri arasında çalıştığı ancak o döneme ait tüm ücret ve tazminatlarını alarak iş akdinin sona erdiği ve karşılıklı ibralaştıklarını teyit etmişlerdir." ibaresinin hukuka aykırı şekilde tutanağa geçirildiğini, davacının hiçbir dönemde işçilik alacaklarını alamadığını, söz konusu ihtiyari arabuluculuk anlaşma tutanağının iptal edilmesi gerektiğini, davacının arabuluculuğa usulüne uygun bir başvurusu olmadığı gibi
 yapıldığı belirtilen görüşmelerin de usulüne uygun yapılmadığını ileri sürerek usulsüz ihtiyari arabuluculuk anlaşma, ilk ve son tutanaklarının iptaline karar verilmesini talep etmiştir.
 
@@ -45,6 +47,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2024/4231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021077000)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -67,6 +71,8 @@ Davacı vekili ve davalı ... Şirketi vekilinin yerinde görülmeyen tüm temyi
 
 ## Yargıtay 9. HD 2024/3897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045294800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait yurt dışı şantiyelerinde 24.06.2019-18.01.2020 tarihleri arasında alçı boya ustası olarak 1.500,00 USD ücret karşılığında çalıştığını, iş sözleşmesinin davalı tarafça haklı neden olmaksızın feshedildiğini ve ödenmeyen alacakları bulunduğunu ileri sürerek ihbar tazminatı, fazla çalışma, ulusal ... ve genel tatil ücreti ile hafta tatili ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -84,6 +90,8 @@ Dosyada bulunan "ihtiyari arabuluculukta arabuluculuk anlaşma belgesi-tutanağ�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2024/1930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009998400)
 
 Davalı vekili cevap dilekçesinde; davanın belirsiz alacak davası olarak açılmasında hukuki yarar bulunmadığını, zamanaşımı def'inde bulunduklarını, müvekkili Şirket ile davacı arasında alacakların ödenmesi hususunda arabulucu nezdinde anlaşma yapıldığını, bu anlaşma çerçevesinde müvekkili Şirket tarafından kararlaştırılan alacakların davacının hesabına yatırıldığını, davacının ...-...
 
@@ -106,6 +114,8 @@ Kanun'un 39 uncu maddesinde düzenlenen 1 yıllık hak düşürücü sürenin so
 
 ## Yargıtay 9. HD 2024/1621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024468200)
+
 Davalı vekili cevap dilekçesinde; davacı yan tarafından davanın 1 yıllık hak düşürücü sürede açılmadığını, davacı ile davalının yetkilendirilen arabulucu önünde serbest iradeleriyle bir arabuluculuk anlaşması düzenlediğini, davacı tarafın, alacağını 4.000,00 TL ile sınırlandırdığını ve bu bedeli de arabulucu önünde tahsil ettiğini, açılan davanın bu açıdan da haksız ve açık kanun hükmüne aykırı olduğunu, arabuluculuk konusunda gerekli bilgilendirmelerin yapıldığını, arabulucunun görevini bağımsız ve tarafsız bir şekilde yerine getirdiğini, davacının haklarını aldığı ve anlaştığı bir hususta, anlaşma tutanağının iptalini talep etmek suretiyle kanunun amir hükmüne aykırı davrandığını savunarak davanın reddini istemiştir.
 
 …
@@ -121,6 +131,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; a
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2023/19015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116715400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait işyerinde gemi kaptanı olarak çalıştığını, davalı işverenin baskısıyla müvekkiline imzalattırılan arabuluculuk belgelerinde arabuluculuk görevini üstlenen kişinin işverenin önceden ayarlamış olduğu arabulucu olduğunu, arabulucunun emredici kanuni düzenlemeler gereği yapması gereken bilgilendirmeleri yapmadığını, arabuluculuk tutanağının hazır bir şekilde davacının önüne konularak fabrika binasının içerisinde arabulucunun yokluğunda imzalatıldığını, arabulucu ile müvekkilinin herhangi bir görüşme gerçekleştirmediğini, hukuksuz şekilde düzenlenmiş olan arabuluculuk adı altındaki tutanakta belirtilen adrese müvekkilinin hiç çağrılmadığını ve o adreste bir toplantı yapılmadığını, arabulucunun bulunmadığı bir ortamda imzalatılan bu belgenin hiçbir hukuki geçerliliğinin bulunmadığını ileri sürerek ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -143,6 +155,8 @@ davalının anlaşmalı arabulucusu izlenimi verdiği, arabulucu tarafından ayd
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2023/8010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917976500)
 
 Davalı vekili cevap dilekçesinde; arabuluculuk nezdinde anlaşılan hususlarda dava açılmasının mümkün olmadığını, taraflarca iş sözleşmesinin her iki tarafında da haklarını güvenceye alacak ve hukuki niteliği olacak şekilde sonlandırılması için 28.08.2019 tarihinde arabulucuya başvurularak arabuluculuk anlaşma tutanağının düzenlendiğini, davacı tarafın tüm alacaklarının işbu arabuluculuk görüşmesiyle tutanağa bağlandığını, arabuluculuk faaliyeti sonucunda anlaşmaya varılması hâlinde üzerine anlaşma yapılan hususlar hakkında taraflarca dava açılamayacağını, davacı tarafından arabuluculuk sürecinin geçersiz olduğu ve iradesinin fesada uğratıldığı yönündeki iddiaların ... dışı olduğunu savunarak davanın reddini istemiştir.
 

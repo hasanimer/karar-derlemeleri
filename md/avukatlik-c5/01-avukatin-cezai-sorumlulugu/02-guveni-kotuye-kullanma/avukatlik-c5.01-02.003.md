@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. CD 2018/6294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450456200)
+
 Noterliği'nin 18/07/2006 tarih, 88265 yevmiye nolu vekaletnamesi ile katılanın temsilcisi olduğu...l Yapım ve Org. Tic. Ltd. Şti'ne vekil kılınıp ahzu kabz yetkisi verildiği, sanığın İstanbul 1. İcra Müdürlüğü'nün 2008/26807 Esas sayılı takip dosyasında alacaklı vekili sıfatıyla 25/12/2008'de 156.341,10 TL, 27/01/2009'da 150.378,90 TL, 26/02/2009'da 150.378,90 TL, 26/03/2009'da 150.378,90 TL olacak şekilde toplam 607.477,80 TL parayı tahsil ettiği halde katılana ödeme yapmadığı, sanığın 02/02/2010 tarihinde azledilmesinden sonra katılanın diğer vekillerince durumun anlaşıldığı, sanığın katılanla görüşüp 4 ayrı senet verdiği ve 21/05/2010 tarihinde 200.000 TL parayı havale ettiği, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia ve kabul edildiği olayda; sanık savunması, katılan beyanı ile tüm dosya kapsamından atılı suçun sübut bulduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiş; katılanın yargılama aşamasında şikayetçi olduğunu, katılan vekilinin 20/09/2013 tarihli oturumda tevsii tahkikat taleplerinin bulunmadığını beyan ettiğinin anlaşılması karşısında; tebliğnamedeki bozma istemli düşünceya iştirak edilmemiştir.
 
 …
@@ -28,6 +30,8 @@ Noterliği'nin 18/07/2006 tarih, 88265 yevmiye nolu vekaletnamesi ile katılanı
 Bozmayı gerektirmiş, katılan vekilinin ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat …
 
 ## Yargıtay 15. CD 2017/23582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385683000)
 
 …
 
@@ -39,11 +43,15 @@ Bozmayı gerektirmiş, sanıklar müdafiilerinin temyiz itirazları bu itibarla 
 
 ## Yargıtay 15. CD 2017/9470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/337443800)
+
 Sanıkların katılan ile baba bir kardeş oldukları, katılanın babalarından miras yoluyla kalan taşınmazlarla ilgili işlemleri yapması için sanık ...'ı .... Noterliği'nin 05.08.2005 tarihli vekaletnamesi ile vekil olarak tayin ettiği, daha sonra yine .....Noterliği'nin 11.04.2006 tarihli azilnamesi ile vekillikten azlettiği, bu azilnamenin 13.04.2006 tarihinde bizzat sanık ...'a tebliğ edildiği, sanığın buna rağmen almış olduğu vekaletname ile ....köyünde bulunan 101 ada 26 parsel ve 102 ada 19 parselde bulunan taşınmazları anne baba bir kardeşi olan diğer sanık ...'a sattığı, bu suretle sanık ...'ın hizmet nedeniyle güveni kötüye kullanma ve kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarını, sanık ...'ın ise kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçunu işlediğinin iddia olunduğu olayda; tüm dosya kapsamından taraflar arasındaki sorunun hukuki ihtilaf mahiyetinde olduğu gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin atılı suçların oluştuğuna yönelik temyiz itirazlarının reddi ile hükümlerin ONANMASINA …
 
 ## Yargıtay 15. CD 2017/145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296464900)
 
 …
 
@@ -53,6 +61,8 @@ Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen deli
 
 ## Yargıtay 23. CD 2016/9359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/275006800)
+
 Hizmet nedeniyle güveni kötüye kullanma suçu açısından değerlendirildiğinde, söz konusu paraların sanık tarafından tahsil edildiğinde doğmuş olan avukatlık ücreti bulunup bulunmadığı, yapılmış herhangi bir masraf bulunup bulunmadığı varsa ne kadar olduğu ve vekil edenin ödediği masraf miktarı da dikkate alınarak hapis hakkını kullanmayı gerektirir bir alacak bulunup bulunmadığının denetime olanak sağlayacak şekilde belirlenmesi; gerekirse bu hususta bilirkişi incelemesi yaptırılıp sanığın işlemlerini görevlerinin gereklerine ve yasal yönteme aykırı davranıp davranmadığı dosyadaki kanıtlara ve mevzuata göre ayrı ayrı değerlendirilmesi; sanığın 31/01/2011 tarihli duruşmada parayı katılana verdiğini gören tanıklarının olduğunu beyan etmesi karşısında, duruşma tutanağında belirtilen şahısların duruşmaya çağrılarak tanık olarak beyanlarına başvurulması; katılanın talimatı ile katılan adına para yatırdığını iddia ettiği ... isimli şahsın tespit edilerek tanık olarak dinlenmesi ve tüm bunların sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiğinin gözetilmemesi, …
 
 …
@@ -60,6 +70,8 @@ Hizmet nedeniyle güveni kötüye kullanma suçu açısından değerlendirildiğ
 Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun'un 33.maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/4348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220199200)
 
 Davacı vekili, müvekkili ile davalının dava dışı limited şirketin ortakları olduklarını, davalının aynı zamanda şirketin müdürlüğünü de yaptığını, müvekkilinin, şirketin konu ve amacına uygun olarak gayrimenkul alınması ve işletilmesi için Türkiye'deki hesaplarından para çekilmesi konusunda davalıya vekaletname verdiğini, bu kapsamda müvekkilinin toplam 8.061.000 USD'yi Türkiye'deki kendi hesabına ya da doğrudan davalının banka hesabına gönderdiğini, davalının kendi hesabına gönderilen parayı aldığını, ayrıca müvekkilinin Türkiye'deki hesaplarına gönderilen parayı da kendisine verilen vekaletnameye dayalı olarak çektiğini, daha sonra bu paraların davalı tarafından şirket için değil kendi menfaatine kullanıldığının öğrenilmesi üzerine davalının vekillikten azledildiğini, davalının davaya konu eylemleri nedeniyle hakkında güveni kötüye kullanma suçundan suç duyurusunda bulunulduğunu ileri sürerek, 8.061.000 USD'nin, davalının vekillikten azledildiği tarihten itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -75,6 +87,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün tem
 
 ## Yargıtay 5. CD 2016/3718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213427700)
+
 …
 
 ... Barosuna kayıtlı avukat olan sanıkların, görevi kötüye kullanma ve güveni kötüye kullanma suçlarından mahkumiyetlerine karar verilmiş ise de, ceza yargılaması sonucunda mahkumiyet kararı verilebilmesi için suç oluşturan fiilin sanıklar tarafından işlendiğinin hiç bir kuşkuya yer bırakmayacak, herkesi inandıracak biçimde kanıtlanması ve şüphenin masumiyet karinesinin gereği olarak sanıklar lehine değerlendirilmesi gerektiği (Anayasa m. 38/4, Avrupa İnsan Hakları Sözleşmesi m. 6/2, İnsan Hakları Evrensel Beyannamesi m. 11, Medeni ve Siyasi Haklar Sözleşmesi m.
@@ -86,17 +100,23 @@ Kanuna aykırı, sanıklar müdafii ile O yer Cumhuriyet Savcısının temyiz it
 
 ## Yargıtay 23. CD 2016/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145740300)
+
 İçtihat Metni"Katılanın ayrıldığı şirketten olan işçi alacaklarının tahsili için avukat olan sanıklara vekalet verdiği, sanıkların iş mahkemesine açtıkları alacak davasının katılanın lehine sonuçlandığı ve sanıkların mahkeme ilamını icra takibine koydukları, borçlu şirketin icra dosyasına yatırdığı 53.000 TL'nin 50.351,36 TL'sini tahsil eden sanıkların katılanın hesabına 21.925 TL yatırdıkları ve kalan miktarı, Avukatlık Kanunu'nun 164/2. maddesinde öngörülen % 25 oranını aşacak şekilde, vekalet ücretine mahsuben uhdelerinde tutmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri iddia olunan olayda; taraflar arasında dava açılmadan önce yazılı avukatlık ücret sözleşmesi yapıldığı ve sanıkların bu sözleşmeye istinaden kalan miktarı avukatlık ücreti olarak uhdelerinde tuttukları anlaşıldığından unsurları itibariyle oluşmayan hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat kararlarında bir isabetsizlik görülmemiştir.
 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sanıklar hakkındaki hükmün ONANMASINA …
 
 ## Yargıtay 15. CD 2015/29239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172961800)
+
 Sanığın savunması, tanık beyanları, alınan bilirkişi raporu ve davaya konu olan takip dosyalarının incelenmesinde; sanığın takip ettiği dosyalara yaptığı masraf ve vekalet ücreti toplamının 10.027,37 TL olduğu, tahsil ettiği paralar düşüldüğünde sanık avukatın 6.142,21 TL alacağının olduğu, katılanın iddiası olan, sanık avukata belgesiz olarak da para verdiği, yani toplamda 6.700,00 TL paranın kendisinden çıkmış olduğunun kabul edilmesi halinde dahi (toplam alacak olan 10,027,37-6.700,00=4.327,37 TL) sanığın alacaklı durumda bulunduğu, katılan adına icra müdürlüğünün 2010/580 E. sayılı dosyasına yatan parayı avukatlık ücreti yatana kadar elinde tutma hakkı olduğu yine dosya kapsamında, sanık avukatın azledilmesinde bir kusuru bulunmadığı anlaşılmakla üzerine atılı hizmet nedeniyle güveni kötüye kullanma ve görevi kötüye kullanma suçlarının yasal unsurları itibariyle oluşmadığından verilen beraat kararında bir isabetsizlik görülmemiştir.
 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA …
 
 ## Yargıtay 15. CD 2015/1111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173908600)
 
 Hizmet nedeniyle güveni kötüye kullanma ve görevi ihmal suçlarından şüpheliler Avukat ... ile ... haklarında, 1136 sayılı Avukatlık Kanunu’nun 59. maddesi uyarınca kovuşturma açılmasına yer olmadığına dair, ... (...)... Ağır Ceza Mahkemesinin 08/10/2012 tarihli ve 2012/338 esas, 2012/307 sayılı kararma vaki itirazın reddine ilişkin mercii...Ağır Ceza Mahkemesinin 15/10/2014 tarihli ve 2014/387 değişik iş sayılı karar aleyhine Yüksek ... Bakanlığınca verilen 21.11.2014 gün ve 2013/20610/70143 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 02.12.2014 gün ve 2014/386647 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
 
@@ -106,15 +126,21 @@ Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde gör�
 
 ## Yargıtay 15. CD 2014/21403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318654000)
+
 Sanığa yüklenen suçun Avukatlık mesleğinin gereği olan hukuki yardım niteliğinde olmayıp, katılanın devraldığı işletmeye ait kurumsal borçların ödenmesi için kendisine verilen paraların bir kısmını mal edinmeye yönelik olduğu, bu haliyle sanığın eyleminin TCK'nın 155/1 maddesinde belirtilen basit güveni kötüye kullanma suçunu oluşturduğu anlaşıldığından; sanık hakkında TCK'nın 155/2.
 
 ## Yargıtay 15. CD 2014/19144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/314923500)
 
 Katılanın ticari ilişkiler nedeniyle tanık ...'dan 50000 Euro alacağı doğduğu, bu alacağının tahsili için, sanığa noterden vekalet verdiği, sanık ile ilgili olarak olumsuz duyumlar alan katılanın ertesi gün sanığı vekillikten azlettiği, sanığın katılandan almış olduğu vekalete dayanarak katılanın tanık ...'dan olan 50000 Euro alacağın tahsiline ilişkin 21.03.2007 tarihli ibranamenin düzenlendiği, sanığın katılana ödenmek üzere, vekalete istinaden tanık ...'dan tahsil etmiş olduğu parayı katılana ödemediği somut olayda, hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ve sanık müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA …
 
 ## Yargıtay 15. CD 2014/16910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/313988800)
 
 Avukat olan sanığın Niğde Baro Başkanlığı'nda kayıtlı olarak görev yaptığı, katılanın 08/03/2006 tarihinde vermiş olduğu vekaletname ile icra takiplerini yürütmek üzere sanığı vekil tayin ettiği, sanığın bu vekaletnameye istinaden alacaklı vekili sıfatı ile Niğde İcra Müdürlüğü nezdinde başlatmış olduğu 29 adet icra takip dosyasında borçlular tarafından ödenen 7.005.40 TL'yi peyderbey çeşitli tarihlerde çekerek tahsil ettiği, tahsillerden katılanı haberdar etmediği, söz konusu bu icra dosyalarında yaptığı masraflar ve hak ettiği vekalet ücretinin toplam 4.208.71 YTL olduğu, kalan 2.796.69 YTL'yi makul süre içerisinde şikayetçi iş sahibine iade etmesi gerektiği halde uhdesinde tutmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda, katılan ile sanık arasında yazılı bir ücret sözleşmesi bulunmayıp sanığa her hangi bir ücret ve masraf ödendiğine dair delil bulunmadığı, şikayet tarihi itibari ile katılanın alacaklı olduğu ve sanığın vekilliğini yaptığı suça konu icra takiplerinin halen devam etmekte olduğu, bu halde sanık tarafından dava ve icra takiplerinin takip edilerek vekillik görevinin icra edildiğinin anlaşılması karşısında sanığın,
 kendisine ücret ödenmediğinden bahisle hapis hakkını kullandığına yönelik savunmasının aksine suç kastıyla hareket ettiğine dair mahkumiyetine yeter nitelikte delil bulunmadığı gibi taraflar arasındaki uyuşmazlık hukuki mahiyette olup suçun unsurları itibariyle oluşmadığına yönelik kabulde bir isabetsizlik görülmemiştir.
@@ -123,11 +149,15 @@ Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin
 
 ## Yargıtay 15. CD 2014/13356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/312530400)
+
 Sanık avukat ...'nın, kaydının baro levhasından silinmesine karar verilen avukat ...'dan aldığı yetki belgesinin geçerli olmadığı anlaşılmış ise de; sanığın suç tarihi itibariyle avukatlık mesleği yapmasına engel bir durumu bulunmadığı gibi katılan ...'in de dava ve işlerini sanığın takip etmesinde herhangi bir itirazının bulunmaması karşısında, sanığın katılan ...'e yönelik tek bir eylemi nedeniyle birden fazla suçun oluşmasına sebebiyet verdiği ve bunlardan en ağır olanıyla cezalandırılması gerektiği ve sanık hakkında da ağır olan hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyet kararı verildiği anlaşıldığından, TCK'nın 44. maddesine aykırı olacak şekilde sanık hakkında ayrıca 1136 sayılı Kanun'a muhalefet suçundan da mahkumiyet kararı verilmesi, …
 
 Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 5. CD 2014/3863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95527700)
 
 Avukat olan sanığın, takibi ile yetkilendirildiği işin Avukatlık Kanununun 35/A maddesinde belirtilen ve münhasıran avukatlar tarafından üstlenilerek yürütülecek işlerden olmadığı da gözetildiğinde, müştekinin annesi A.. Y..'ın emeklilik işlemlerinin yapılması amacı ile kendisine vekaletname ile prim borcu olarak ödenmek üzere 7.000 TL verilmesine karşın, SGK nezdinde parayı yatırmayıp sahibine de iade etmeyerek uhdesinde tutmak biçiminde gerçekleşen eyleminin TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması, …
 
@@ -137,9 +167,13 @@ Kanuna aykırı ve sanık müdafiin temyiz itirazları bu itibarla yerinde gör�
 
 ## Yargıtay 5. CD 2014/3836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/250439700)
+
 İddianame içeriğine göre özetle "sanığın, şikayetçi adına alacaklı sıfatı ile icra takibi yaptığı ve alacağa mahsuben tahsil ettiği çek bedelini paraya ihtiyacı olduğu gerekçesi ile birkaç gün sonra teslim ederim diyerek parayı şikayetçiye teslim etmeyerek görevi kötüye kullanma suçunu" işlediği iddia edilmiş ve sevk maddesi olarak 1136 sayılı Avukatlık Kanununun 59/1. maddesi delaletiyle TCK'nın 257/1. maddeleri gösterilmiş ise de, niteleme ve anlatımın suç tarihine göre hizmet nedeniyle güveni kötüye kullanma suçuna yönelik olduğu, Yargıtay Kanununun 14. maddesi ve yukarıda açıklanan Ceza Daireleri Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelemesini yapmakla görevli dairenin belirlenmesinde, yanlış gösterilen sevk maddelerinin değil vasfı iddianame metninde açıkça anlatılan güveni kötüye kullanma suçunun dikkate alınması gerektiği ve bu durumda temyiz inceleme görevinin Yüksek 15. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, 07/04/2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 5. CD 2014/3224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84082100)
 
 Dosya içerisinde bulunan vekaletname, serbest meslek makbuzu, banka havale belgesi örnekleri ile katılan ve tanık beyanlarına göre; katılanın davacı sıfatıyla bulunduğu Devrek 2.
 Asliye Hukuk Mahkemesinin 2008/32 Esas sayılı tapu iptali ve tescil davasını takip etmek amacıyla aralarındaki sözlü anlaşma gereği vekaletname alan avukat sanığın 1200 TL vekalet ücreti aldığı halde, vekaletnameyi ilgili dava dosyasına sunmadığı ve 09/02/2010 tarihli duruşmaya mazeretsiz katılmayarak HMUK 409/5. maddesi gereğince dosyanın işlemden kaldırılmasına, yasal süre içerisinde yenileme talebinde bulunmayarak da davanın açılmamış sayılmasına sebebiyet verdiği, bu eylemlerinin TCK'nın 257/2. maddesine uyan ihmali davranışla görevi kötüye kullanma suçunu, ayrıca sanığın dosyanın işlemden kaldırılmasından sonra avukatlık görevinin sağladığı güveni kötüye kullanmak suretiyle keşif yapılacağını beyanla masraf adı altında para talep edip, katılanın bu nedenle 12/04/2010 günü banka havalesi ile gönderdiği 289 Avro parayı mal edinmesi eyleminin ise aynı Kanunun 250/2. maddesine uyan ikna suretiyle irtikap suçunu oluşturacağı gözetilmeden suç vasfında hataya düşülerek ve her iki eylem birleştirilerek yazılı şekilde hüküm kurulması, …
@@ -148,9 +182,13 @@ Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğ�
 
 ## Yargıtay 15. CD 2012/34685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737711200)
+
 Sanıklar ... ve ...'a yüklenen Hizmet Nedeniyle Güveni Kötüye Kullanma suçunun gerektirdiği cezalarının miktar ve nev’i itibariyle tabi olduğu oldukları 765 sayılı TCK’un 102/4.maddesine göre hesaplanan beş yıllık asli dava zamanaşımının; sorgularının yapıldığı 01/03/2007 ve 05/03/2007 tarihlerinden temyiz inceleme tarihi arasında, sanık ... 'na yüklenen Hizmet Nedeniyle Güveni Kötüye Kullanma ve Avukatlık Kanununa Muhalefet suçlarının gerektirdiği cezaların miktar ve nev’i itibariyle tabi olduğu oldukları 765 sayılı TCK’un 102/4 ve 104/2.maddelerine göre hesaplanan 7 yıl 6 aylık kesintili dava zamanaşımının suç tarihinden inceleme tarihi arasında gerçekleştiği anlaşılmakla; 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321.maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’un 223/8.maddesi uyarınca DÜŞMESİNE, 16/04/2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. CD 2012/23842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984115300)
 
 Avukatlık Kanunu'nun 163/1. maddesinde, avukatlık sözleşmesinin serbestçe düzenlenebileceği ve yazılı olmayan sözleşmelerin genel hükümlere göre ispatlanacağının öngörülmesi, sanığın vekalet ücretinin bir kısmını peşin aldığını ve vekaletname verildiğinde davayı açacağını kabulü karşısında; katılan ile sanık arasında avukatlık sözleşmesinin oluştuğu ve eylemin güveni kötüye kullanma suçu kapsamında değerlendirilmesi gerekirken, yasal ve yeterli olmayan gerekçe ile yazılı şekilde hüküm tesisi, …
 
@@ -158,11 +196,15 @@ Yasaya aykırı, sanık ... müdafii ve O Yer Cumhuriyet Savcısının temyiz ne
 
 ## Yargıtay 11. CD 2010/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094355300)
+
 Bursa 1.Ağır Ceza Mahkemesinin 27.12.2001 gün ve 2000/188E. 2001/520 K.
 Sayılı ilamıyla sanık ... hakkında verilen 7.5.1999 tarihinde işlenmiş olan hizmet nedeniyle güveni kötüye kullanmak suçundan mahkumiyet hükmünün Dairemizin 8.10.2003 tarihli kararı ile onanarak kesinleştiği; hükümlü adına vekili Av.....ı'nın kesinleşen bu hükme yönelik olarak 23.11.2004 havale tarihli dilekçesiyle "yargılamanın yenilenmesi" talebinde bulunduğu, istemin 11.5.2006 tarihli ara kararıyla reddedildiği vekilin bu red kararına karşı 16.5.2006 havale tarihli dilekçesiyle itirazda bulunduğu, CMK.nun 268/2.maddesi uyarınca düzeltme kararı verilmeyerek kararın itiraz merciince incelendiği ve Bursa 2.Ağır Ceza Mahkemesinin 23.5.2006 gün ve 2006/452 müt.sayılı kararı ile itirazın reddedildiği, vekilin kendisine tebliğ olunan itirazın reddi kararını yasal süresi içinde 11.10.2006 havale tarihli dilekçesiyle "temyiz" ettiği; temyiz dilekçesini alan Bursa 1.Ağır Ceza Mahkemesi 13.10.2006 gün ve 2006/469 E.sayılı kararıyla "itiraz üzerine merciince verilen kararlar kesin niteliktedir." gerekçesiyle anılan temyiz dilekçesini reddettiği ve nihayetinde hükümlü müdafiinin 6.11.2006 havale tarihli dilekçesiyle sözügeçen 13.10.2006 günlü red kararını temyiz ettiği dosya kapsamından
 anlaşıldığı cihetle; 1412 sayılı CMUK.nun 303.maddesi uyarınca itiraz üzerine verilen kararlar kesin nitelikte olup temyiz yeteneği bulunmadığından (CMK.271) mahkemenin bu hususu nazara alarak hükümlü müdafiinin 11.10.2006 havale tarihli dilekçesiyle vaki temyiz istemini 13.10.2006 tarihli kararıyla red etmesinde bir isabetsizlik görülmediğinden anılan 13.10.2006 gün ve 2006/469 E.sayılı red kararının istem gibi ONANMASINA, 26.01.2010 gününde oybirliğiyle karar verildi.
 
 ## İzmir BAM 20. HD 2023/885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905453400)
 
 Mahkemece yapılan yargılama sonucunda; yukarıda yazılı gerekçelerle davanın reddine karar verildiği, karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
@@ -177,6 +219,8 @@ Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2022/1053 Esas - 2023/1
 
 ## İstanbul BAM 16. HD 2023/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879958300)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; "...Davalı ... her ne kadar, dava dilekçesinde belirtilen iddiaları kabul etmiş ise de; 18/02/2021 tarihli celsede, diğer davalı olan şirkete borçlu olduğunu, bu borçtan abisi olan davacının da bilgisinin olduğunu, davacı ve davalı bu süre içinde yargılandıkları davalarının bulunduğunu beyan etmiş olmakla davacının davalının borçlarını bilebileceği, davacının, davalıya kambiyo senedine ilişkin düzenleme yetkisi içeren vekalet vermesinin ve davalının da vekaletname kullanımı bakımından kendi kusurunu gerekçe göstererek aleyhine delil oluşturmaya çalışmasının hayatın olağan akışına aykırılık teşkil edeceğinden ve tarafların üzerinde serbestçe tasarruf edebileceği davalarda kabulün hüküm doğuracağından davalının kabul beyanına itibar edilmemiştir.
 
 …
@@ -187,6 +231,8 @@ Ne var ki hazırlık soruşturması sonunda davalı şirket ve dava dışı şah
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 2-Bakırköy 7. Asliye Ticaret Mahkemesi'nin 18/02/2021 tarih,2018/290 E. -2021/199 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/1222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704096500)
 
 Dava, İİK 171 vd maddelerinde düzenlenmiş olan, Kambiyo Senetlerine Özgü İflas Yoluyla Takip sonucu, borçlunun borcu ödememesi, itiraz veya şikayette bulunmaması sonucu açılan iflas istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2014/306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110494100)
+
 Davacı vekili, davalılarla dava dışı Y.. İnş.San.Tic.Ltd.Şti arasında arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, müvekkilinin yüklenici ile yaptığı 26.12.1996 tarihli devir sözleşmesi uyarınca inşaatın yapımına başladığını, yüklenicinin yaptığı imalat bedelinin ödenerek ibralaşıldığını, arsa sahiplerince 2010 yılında inşaatın yürütülmesi için verilen vekaletten müvekkilinin azledildiğini, yüklenici ile arsa sahiplerinin karşılıklı olarak arsa payı karşılığı inşaat sözleşmelerini feshettiklerini ve arsa sahiplerinin başka bir yüklenici ile arsa payı karşılığı inşaat sözleşmesi yaptığını ileri sürerek, sözleşmenin feshi ile müvekkili tarafından yapılan imalatın tespiti ile şimdilik 20.000,00 TL'niin tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, müvekkilleri ile dava dışı yüklenici arasında düzenlenen sözleşmelerde ciro ve devir yasağı bulunduğunu, yapılan bir kısım imalatın kaçak ve projeye aykırı olduğunu savunarak, davanın reddini istemiştir.
@@ -40,6 +42,8 @@ Tüm bu sebeplerle davacının aktif dava ehliyetinin, bulunmaması sebebiyle da
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalılar vekilinin temyiz itirazlarının kabulü ile hükmün, davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/21326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565184000)
 
 Davacı avukat olduğunu, davalı kooperatif ile 13.10.2009 günlü avukatlık ücret sözleşmesi düzenlendiğini, kooperatife karşı diğer arsa sahiplerinin açtığı davada ve kooperatifin arsa sahiplerine karşı açtığı davada kooperatif vekili olarak yer aldığını, ancak kooperatif ile arsa sahiplerinin dava dışında 16.7.2010 günlü protokolle sulh olmaları üzerine davaların takipsiz bırakılarak açılmamış sayılmasına karar verildiği, kendisinin haksız olarak 17.5.2011 tarihinde azledildiği, Avukatlık Kanununun 165.maddesine göre her iki tarafı sözleşme ve kanuni vekalet ücretinden müştereken ve müteselsilen sorumlu olduklarını belirterek 2009/325 esas sayılı dava dosyası nedeniyle ücreti vekalet alacağı için başlattığı icra takibine yapılan itirazın iptali ile icra inkar tazminatına hükmedilmesine, icra takibine konu olmayan 2010/126 esas sayılı dava dosyası nedeniyle ücreti vekalet alacağından dolayı 30.000 TL nin tahsiline karar verilmesini talep etmiş, 5.4.2012 tarihli ıslah dilekçesi ile fazlaya ilişkin hakları saklı kalarak, 2009/325 esas sayılı dava dosyası nedeniyle yasal ve sözleşme vekalet ücreti alacağına konu icra takibinin 50.058 TL üzerinden devamı ve % 40 icra inkar tazminatının
 tahsiline, 2010/126 esas sayılı dava nedeniyle ücreti vekalet alacağı için 6.670 TL sinin yasal vekalet ücreti olarak tahsiline, sözleşme vekalet ücretinin ise davalı kooperatife kazandırdığı menfaat esas alınarak bilirkişi tarafından hesaplanacak meblağın tahsiline karar verilmesini, istemiştir.
@@ -60,6 +64,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenle davacının sair davalının tüm 
 
 ## Yargıtay 23. HD 2013/6395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510097800)
+
 Davacı vekili, müvekkilinin üyesi olduğu dava dışı kooperatif ile arsa sahibi sıfatıyla davacı ve oğlu olan davalı arasında üç arsa üzerinde inşaat yapılması ve bu inşaatlardan arsa sahiplerine birer daire verilmesi konusunda protokol akdedildiğini, sonrasında kooperatif ile dava dışı şirket arasında inşaat yapım sözleşmesi imzalandığını, müvekkilinin bu şirketin ortaklarından olduğu gibi kooperatif üyesi olarak tüm yükümlülüklerini yerine getirdiğini, üye kayıt defterine davacının tapusunun verileceği yönünde şerh yazıldığını, bitirilen bağımsız bölüm tapularının bir takım sıkıntılar nedeniyle davalı adına yazıldığını, davalının davacıya verdiği vekaletname ile birkaç kooperatif üyesine tapularının verildiğini, vekaletten azledilmesi nedeniyle müvekkiline üyeliğinden dolayı verilmesi gereken dairenin tapusunun teslim edilmediğini ileri sürerek, davalı adına kayıtlı olan ... ili, ... ilçesi, ... köyü, 271 ada, ... parsel sayılı taşınmaz üzerindeki ... numaralı bağımsız bölüm tapusunun iptali ile davacı adına tesciline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, uyuşmazlığın inanç sözleşmesine dayandığından yazılı delille ispat edilmesi gerektiğini, resmi işlemle taşınmazın müvekkili adına tescil edildiğini savunarak, davanın reddine karar verilmesini istemiştir.
@@ -77,6 +83,8 @@ Bu aşamadan sonra ise mahkemece, uyuşmazlığa ve sözleşmeye konu taşınmaz
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2013/5144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647439000)
 
 Davacı, ... ilçesi 639 ada 2 parsel sayılı taşınmazın ... Belediyesi tarafından ... ... Konut Yapı Kooperatifler Birliğine tahsis edildiğini, adı geçen birliğin taşınmazı tahsis ettiği birlik üyesi S.S. ...
 
@@ -96,6 +104,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2013/3853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/257459800)
+
 Davacı ile davalılardan ... ve ...arasında düzenlenen 24.02.2005 tarihli protokolde, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca ...... Evleri Konut Yapı Kooperatifi’nce yapımı taahhüt edilen inşaattan 1. kat 4 nolu bağımsız bölümün davacıya satışı kararlaştırılmış, 21.02.2005 tarihinde anılan dairenin tapusu davacıya devredilmiştir. Eldeki davada bu protokole dayanılarak arsa sahipleri ve yüklenicilerden gecikme tazminatı ile eksik ve ayıplı imalât bedeli istenmektedir. Arsa sahipleri ile ...... Evleri Konut Yapı Kooperatifi arasında 13.12.1998 tarihinde asıl, 08.02.2002 tarihinde arsa payı karşılığı inşaat sözleşmesi imzalanmış, 22.07.2004 tarihinde ise bu sözleşmeler feshedilerek 22416 ada 1 parsel üzerinde 10 adedi arsa sahiplerine 12 adedi kooperatife verilmek üzere yeni bir inşaat sözleşmesi imzalanmış, 29.06.2006 tarihinde ...... Evleri Konut Yapı Kooperatifi, tüm hak ve sorumlulukları ile birlikte sözleşmeyi .... Yapı Kooperatifi’ne devretmiş, devralan kooperatif ile arsa sahipleri arasında 04.08.2007 ve 05.12.2011 tarihlerinde protokoller imzalanmak suretiyle devire onay verilmiştir.
 Davacı satış protokolüne dayanarak gecikme tazminatı ve eksik iş bedeli istemiş ise de, arsa sahipleriyle arasındaki akdî ilişki gayrimenkul satışına ilişkin olup 818 Sayılı Borçlar Yasası’nın satış hükümlerinin uygulanması gerekir. Davalı arsa sahipleri ile kooperatifler arasındaki ilişki ise anılan Yasa’nın 355 ve devamı maddelerinde düzenlenen eser sözleşmelerinin bir türü olan arsa payı karşılığı inşaat sözleşmesidir. Davacının dayandığı daire satışı konusundaki protokolde, arsa sahiplerinin eser sözleşmesinden kaynaklanan hak ve alacaklarını davacıya temlik ettikleri belirtilmediği gibi, aksine gününde teslimin gerçekleşmemesi halinde kooperatiften arsa sahiplerinin alacakları tazminatları makul sürede davacı satın alana ödemeyi taahhüt ettikleri anlaşılmaktadır. Nitekim 05.12.2011 tarihli protokolde de gecikme tazminatına karşılık arsa sahiplerine kooperatifçe 40.000,00 TL tazminat ödenmesi kabul edilmiştir. Öte yandan davacının dairesinin yargılama aşamasında tamamlanarak 15.02.2010 tarihinde eksiksiz teslim edildiği davacının imzasının bulunduğu tutanak içeriği ile de sabit olmuştur.
 Bu durumda davacının, kendi akidine gidebileceği ve satış sözleşmesine göre arsa sahiplerinden gecikme tazminatı isteyebileceği kabul edilerek davanın arsa sahipleri yönünden incelenip varsa gecikme tazminatının hesaplanarak arsa sahiplerinden tahsiline, davalı kooperatiflerden ...... Evleri Konut Yapı Kooperatifi’nin sözleşmeyi devretmesi nedeniyle,....Konut Yapı Kooperatifi’nin ise davacıyla akdî ilişkisi bulunmadığından husumeti bulunmadığı nedeniyle davanın reddine, eksik ve ayıplı imalâtların ise yargılama aşamasında tamamlandığı gözetilerek bu hususta davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına, ancak arsa sahiplerinin davanın açılmasına sebebiyet verdiklerinden yargılama giderlerinden sorumlu tutulmalarına karar verilmesi gerekirken, bu hususlar üzerinde durulmadan yazılı şekilde hükme varılması usul ve yasaya aykırı olmuştur.
@@ -106,6 +116,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının diğer temyiz itir
 
 ## Yargıtay 23. HD 2013/3052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490298300)
+
 Davacı vekili, davalı kooperatif ile dava dışı ... arasında kat karşılığı inşaat sözleşmesi yapıldığını, arsa sahibi ...'e arsa payı karşılığı verilen C Blok, ... nolu bağımsız bölümün müvekkili tarafından ...'den davalı kooperatifin onayı ile satın aldığını ancak davalı kooperatifin ....08.2009 tarihli ihtarnamesi ile müvekkilinin kooperatife ....989,00 TL aidat, 109.037,80 TL faiz olmak üzere toplam 140.026,80 TL borcunu bir ay içerisinde ödemesinin istenildiğini, müvekkilinin halefi arsa sahibinin bütün yükümlülüklerini yerine getirdiğini ileri sürerek, müvekkilinin davalıya borçlu olmadığının tespitine, ... numaralı bağımsız bölümün tapu kaydının iptal edilerek müvekkili adına tesciline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ...'in böyle bir üyeliği olmadığını, ...'in kooperatifin inşaat yaptığı D blok arsasının sahibi olduğunu, sözleşme gereği verilecek dairelerin D bloktan verileceğini, dolayısıyla davacının da, ona bir hak devretmiş görünen ...' in de gerçekte devraldıkları geçerli bir hakkı olmadığını, kooperatif kayıtlarında davacının üye olarak gözüktüğünü, bu nedenle aidat ödemelerini yapması gerektiğini savunarak, davanın reddini istemiştir.
@@ -115,6 +127,8 @@ Davalı vekili, ...'in böyle bir üyeliği olmadığını, ...'in kooperatifin 
 Dosyadaki yazılara, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre ve özellikle bozma sonrası yapılacak yargılamada dava dışı ... ile davalı kooperatif arasında yapıldığı belirtilen arsa payı karşılığı inşaat sözleşmesinin getirtilip inceleneceğinin tabii olmasına göre, Dairemizin HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
 
 ## Yargıtay 23. HD 2013/2243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452209600)
 
 Davacı vekili, müvekkilinin 16.03.2006 tarihli sözleşme ile davalı kooperatif bünyesinde bulunan 22 no'lu daire payını diğer davalı ...'den kooperatif yetkililerinin kaşe imzası ile satın aldığını, davalı ...'ün de bu hisseyi ... isimli şahıstan yine kooperatif yetkilileri huzurunda satın aldığını, dava dışı ... ile davalı kooperatif arasında düzenleme şeklinde daire karşılığı inşaat ve satış vaadi sözleşmesi bulunduğunu, müvekkilinin kooperatife üyelik kaydını yaptırdığını, kooperatifçe dosya devir ücreti adı altında 400,00 TL tahsilat yapıldığını, müvekkilinin alınan hisseye karşılık davalı ...'ye 17.000,00 Euro ödeme yaptığını, müvekkiline ev tahsisi yapılmadığı gibi ödediği paranın da iade edilmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL'nin müştereken ve müteselsilen yasal faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -135,6 +149,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 23. HD 2013/1299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477276500)
+
 Davacı vekili, müvekkili kooperatifin üyelerine konut yaptığını ve arsa sahiplerine arsa karşılığı daire verdiğini, davalının da aralarında bulunduğu arsa sahipleriyle ....04.2006 tarihinde arsa payı karşılığı inşaat sözleşmesi yapıldığını, taraflar arasındaki bu sözleşmeye göre arsa sahibi ile kooperatif üyelerinin aynı konumda olduğu ve inşaatın bitimini müteakip çekilecek kura üzerine daire sahibi olacaklarının kararlaştırıldığını, dairelerin değerleri belirlenerek kura sonunda arsa sahiplerine isabet edecek dairelerin kat farkı olursa üyeler gibi bu kat farkını ödeyeceklerinin öngörüldüğünü, davalının, kat farkı nedeniyle oluşan ....500,00 TL'yi müvekkiline ödememesi üzerine davalı aleyhine takibe geçildiğini, davalının yapılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazının iptali ile %40 oranda ... inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacı kooperatifin, taraflar arasında düzenlenen arsa payı karşılığı inşaat sözleşmesine aykırı davrandığını sözleşmeye göre, müvekkili de dahil olmak üzere diğer arsa sahiplerinin .... ve .... kat normal dairelerden kendi aralarında kura çekmesi gerektiğini, sözleşmeye göre tercihli daire hakkı olan arsa sahibi.... hariç diğer arsa sahiplerinin kura sonrası oluşacak kat farklarını kooperatife vereceklerini, kooperatifin de arsa sahiplerine bu bedelleri aktaracağını, bu durumda kooperatifin sadece aracılık yapacağını, arsa sahipleri kooperatif üyesi olmadığı için kooperatif üyeleri gibi değerlendirilmeyeceğini, buna rağmen tüm arsa sahiplerinin kat farkı ödeyeceğinin kararlaştırıldığını, bazı arsa sahiplerinin kooperatife ödediği kat farkı bedellerinin diğer arsa sahiplerine verilmediği gibi paralarının akıbetinin ne olduğunun anlaşılamadığını, davanın hukuki dayanağının bulunmadığını savunarak, davanın reddine, %40 oranında kötüniyet tazminatının tahsiline karar verilmesini talep etmiştir.
@@ -149,6 +165,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2012/10609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794884200)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 Davacı, davalı kooperatifin daireyi zamanında teslim edememesinden kaynaklanan kira bedellerinin tahsili için icra takibi yaptığını ve yapılan takibe itiraz edildiği ileri sürerek itirazın iptalini talep etmiştir.
@@ -159,6 +177,8 @@ Arsa pay sahibi davacının, davalı yüklenici kooperatif ile kat karşılığ�
 
 ## Yargıtay 15. HD 2012/7361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517840200)
+
 2-... Aşağı ... mahallesi ... mevkiinde kain 6173 parsel sayılı taşınmaz davacıların murisi ... adına kayıtlı iken muris ile davalı ... arasında, 10.08.1998 tarihli gayrimenkul kat karşılığı ön sözleşmesi düzenlenmiş, bu sözleşmeyle 10.881 m2 miktarındaki 1 pafta, 6173 parsel sayılı taşınmazın ...'a kat karşılığı olarak verildiği, taşınmaz üzerine 64 daire karşılığı inşaat yapılacağı kararlaştırılmış, bu sözleşmeye dayanılarak 6173 parsel sayılı taşınmazın tapusu 17.08.1998 tarihinde davalı ...'a devredilmiştir. Tapunun devrinden bir gün sonra ... ile ... arasında ... 4. Noterliği'nin 18.08.1998 gün ve 40263 yevmiye sayılı Düzenleme Şeklinde Gayrimenkul Satış Vaadi Sözleşmesi düzenlenmiş, bu sözleşmeyle ... 6173 sayılı taşınmazın tamamı 200 pay kabul edilerek 64/200 payına tekabül edecek toplam 64 bağımsız bölümün alıcısı bulunan ...'ye satışını vaad etmiştir. Taşınmazın tapu kaydının ...'a devri ve sonradan yapılan 18.08.1998 tarihli satış vaadi sözleşmesi başlangıçta ön sözleşme şeklinde yapılan 10.08.1998 tarihli sözleşmedeki edimin ifası amacına yöneliktir.
 Buna göre davalı ..., yüklenici sıfatıyla taşınmaz üzerine 6 blok halinde inşaat yapacak ve 2 bloktan toplam 64 daireyi arsa sahibi sıfatıyla davacıların murisi ...'ye teslim edecektir. Daha sonra ... ile davalı kooperatif arasında düzenlenen 22.12.1998 tarihli sözleşme kat karşılığı inşaat sözleşmesi olarak düzenlenmiş ise de, yüklenici ...'ın kat karşılığı inşaat sözleşmesinden doğan edimlerinin kooperatife devri niteliğindedir. Davalı kooperatif bu sözleşmeye dayanarak 6 blok halindeki inşaatlara başlamış, keşif tarihi itibariyle A blok %45, B blok %90, C blok %8, D blok %12, E blok %4 seviyesinde olup, F blok inşaatına ise hiç başlanmamıştır. Blokların tamamı nazara alındığında inşaatların ikmâl oranının %26,5 olduğu anlaşılmakta olup, davalı kooperatif inşaatları bu seviyede iken durdurulmuştur. Davalı kooperatifin 26.06.2000 tarihinde kurduğu kat irtifakında dava konusu olmayan 61 adet daireyi davacıların murisi ... adına tapuya tescil ettirmesi de 22.12.1998 tarihli sözleşmenin devir sözleşmesi niteliğinde olduğunun, gerçekte arsa sahibinin ... değil ... olduğunun kabul edildiği anlamına gelir.
 
@@ -167,6 +187,8 @@ Buna göre davalı ..., yüklenici sıfatıyla taşınmaz üzerine 6 blok halind
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı kooperatifin tüm temyiz itirazlarının reddine, 2. bent uyarınca hükmün temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/7154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555816900)
 
 Davacı vekili, müvekkili kooperatifin eski denetim kurulu üyesi ... ile kooperatifin eski yönetimi arasında, 27.12.2005 tarihli arsa payı karşılığı inşaat yapım sözleşmesi düzenlendiğini, kooperatifin 10.02.2004 tarihli olağan genel kurulunun 7. maddesinde verilen yetkilerin eski yönetim kurulu tarafından aşıldığını, yönetim kuruluna sadece arsa alma veya arsa payı karşılığı inşaat yapma yetkisi verildiğini, sözleşme konusu yerin tarla olduğunu, söz konusu taşınmazın imara girmediğini, kadastro parseli olduğunu, taşınmazın imar parseli olması için belediyeye 810 m² ortaklık payı verilmesi gerektiğini, sözleşmenin genel kurulca verilen yetki aşılarak yapıldığını, arsa sahibine genel kurulca belirlenen orandan daha fazla daire devrinin taahhüt edildiğini, kooperatif yöneticileri ile başka bir kooperatif görevlisi arasında sözleşme yapılamayacağını ileri sürerek, sözleşmenin feshini, geçersiz sözleşmeye dayanılarak alınan şeylerin iadesini talep ve dava etmiştir.
 
@@ -183,6 +205,8 @@ Somut olayda, yüklenici kooperatifin, 10.01.2004 tarihinde yapılan genel kurul
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/6988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524076900)
 
 Davalı arsa sahipleri ... ve...ile davalı şirket arasında 17.01.2000 tarihinde düzenleme şeklinde kat karşılığı inşaat sözleşmesi imzalanmış, bu sözleşmedeki yetkiye istinaden davalı yüklenici şirket 11.05.2001 tarihli sözleşmeyle kat karşılığı inşaat sözleşmesinden doğan tüm haklarını davacı kooperatife devretmiştir. Devir sözleşmesinde arsa sahibi davalılar yer almamış, sözleşmenin 17. maddesinde yüklenicinin arsa sahiplerine karşı birinci derecede sorumlu oldukları, taahhüdün devrinin sözkonusu olmadığı belirtilmiştir. Sözleşme gereği taşınmazlar üzerine 47 adet villa ve 1 adet sosyal tesis yapılacak olup, 32 adet villa kooperatife, 15 adet villa ise arsa sahiplerine ait olacaktır. Dava konusu olan 336 ada 5 parseldeki A numaralı (Tapu kaydına göre 5 nolu parseldeki 1 nolu bağımsız bölüm) villanın sözleşme gereği davalı yüklenici şirkete ait olduğu ve 11.05.2001 tarihli devir sözleşmesi ile davacı kooperatife verileceği ihtilâfsızdır.
 Sözkonusu villa 01.03.2006 tarihinde davalı arsa sahipleri ... ve ... adına vekaleten hareket eden, dosyada mevcut olan ticaret sicil kaydına göre, şirket ortağı olduğu anlaşılan yüklenici ...tarafından davalı ... ...'e tapuda satış yoluyla devredilmiştir. Davalı yüklenici şirket vekili bu devrin gerçek satış iradesini yansıtmadığını, …

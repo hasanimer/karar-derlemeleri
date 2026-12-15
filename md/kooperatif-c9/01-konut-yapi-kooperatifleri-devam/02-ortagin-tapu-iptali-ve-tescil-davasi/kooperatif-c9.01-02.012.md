@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2009/870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853644400)
+
 Yanlar arasındaki 15.05.1996 tarihli kat karşılığı inşaat sözleşmesine göre inşaatın sözleşmenin imzalanmasını müteakip en geç 36 ay zarfında bitirilip teslimi gerekmektedir. Davacı dairesi süresinde teslim edilmediği takdirde sözleşmeye göre her geçen ay için 500 DM cezai şart ödeneceği kabul ve taahhüt edilmiştir. Sözleşme tarihinden itibaren 36 aylık ifa süresi 16.05.1999 tarihinde sona ermekte olup sözleşme dışı işler nedeniyle 5 aylık sürenin de ilâvesiyle teslim tarihi 16.10.1999 iken tapunun kooperatife geç devredilmesi nedeniyle ayrıca 7 aylık sürenin teslim süresine eklenmesi doğru olmamıştır. Sözleşmenin 2. maddesinde en geç 31.05.1996 tarihine kadar tapunun kooperatife devredileceği yazılı ise de kooperatif tarafından tapunun devri talep edilmediğinden ve davacı arsa sahibi tapu devriyle ilgili olarak temerrüde düşürülmediğinden 7 aylık süre sözleşmenin ifa süresine eklenerek teslim tarihinin 16.05.2000 olarak belirlenmesi doğru olmamış, 16.10.1999 tarihinden fiili teslim tarihi olan 30.06.2002 tarihine kadar geçen süre için BK’nın 161/son maddesi de gözetilerek cezai şarta hükmedilmesi yönünden kararın bozulması gerekmiştir.
 
 …
@@ -29,6 +31,8 @@ Yanlar arasındaki 15.05.1996 tarihli kat karşılığı inşaat sözleşmesine 
 SONUÇ:Yukarıda 1. bendde yazılı nedenlerle davalı ve karşı davacı yüklenicinin tüm, davacı ve karşı davalı arsa sahibinin sair temyiz itirazlarının reddine, 2 ve 3. bentlerde açıklanan nedenlerle hükmün temyiz eden davacı ve karşı davalı arsa sahibi yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853642800)
 
 Dosyadaki bilgi ve belgeler ile Kütahya 1. Asliye Hukuk Mahkemesi’nin 2003/1254 E. ve 2004/192 K. sayılı dosyasının içeriğinden, davacılara verilecek 18 adet kiler niteliğindeki depoların yapılmadığı, bunların yerine 5 adet ticari depo yapıldığı, bu depoların davacı arsa sahiplerine teslim edildiği, kat irtifakı kurulması aşamasında kooperatifin budepoları, kooperatif başkanı olan ... adına tescil ettirdiği belirlenmiştir. Arsa sahiplerine verilmesi kararlaştırılan ve daha sonra yapılmadığı anlaşılan 18 adet kiler niteliğindeki depo yerine dava konusu 5 adet ticari deponun yapılıp arsa sahiplerine teslim edildiği ve bu ticari depoların arsa sahiplerinin olduğu mahkemenin de kabulündedir. Mahkemece ticari depoların bedellerinin tahsiline karar verilirken, depoların tapuda 3. kişi ... adına kayıtlı olmaları nedenine dayanılmıştır. Arsa sahiplerince sözleşme şirketle yapılmış, ancak inşaatın kooperatife yaptırılabileceği kabul edilmiş bulunduğuna göre, davacılara ait depoların adlarına tescilde gerek şirketin gerek kooperatifin sorumlulukları bulunmaktadır.
 Davalı ... görünüşe göre 3. kişi konumundadır. ...’ın tapu iptâli-tescil davası yönünden sorumlu tutulmaması, adına kayıtlı depoların tapu kayıtlarının iptâl edilmemesi için Türk Medeni Kanunu’nun 1023. maddesi uyarınca iyiniyetli olarak tapuda malik olması gerekir. Dosyadaki dava konusu ticari depolara ait tapu kayıtlarının incelenmesinden, kat irtifakı kurulması aşamasında, kat irtifakını kuran kooperatifin ticari depoları ... adına tescil ettirmesiyle adı geçen kişinin malik olduğu anlaşılmıştır. Davalı ...’ın kooperatif yöneticisi ve başkanı olduğu da dikkate alındığında TMK’nın 1023. maddesi uyarınca iyiniyetli kabul edilmesine imkân bulunmamaktadır.
@@ -39,11 +43,15 @@ SONUÇ:Yukarıda 1. bendde açıklanan nedenlerle davalı şirketin temyiz itira
 
 ## Yargıtay 2. HD 2008/14934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80596500)
+
 Dava boşanan eşler arasında taşınmaza katkı iddiasına dayalı tazminata yöneliktir. Tarafların 1977 yılında evlenip 2003 yılında boşandıkları, dava konusu taşınmazın kooperatif olarak inşaatının 1993-1997 arası sürdüğü ve 1997 yılında mesken olarak davalı kadın adına tapuya tescil edildiği belirlenmiştir. Dava konusu ev önceki Medeni Kanun döneminde edinilmiştir. Mahkemece katkı oranları hesaplanırken 743 sayılı Türk Kanunu Medenisinin 152. maddesi hükmünün dikkate alınmaması ve davacının 1993 yılında kendi adına satın aldığı otomobil bedelinin bilirkişi raporunda değerlendirilmemesi suretiyle eksik inceleme ile hüküm kurulması doğru görülmemiştir.
 
 SONUÇ: Temyiz edilen kararın yukarıda gösterilen sebeple BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/14500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895105800)
 
 Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü 233 ada 3, 4, 13 ve 14 parsel numaralı taşınmazların belgesizden davalı adına tesbit ve tescil edildiğini, ancak orman içi açıklık niteliğinde olduklarını bildirerek orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece, 3 ve 4 parseller hakkındaki dava tefrik edildikten sonra 13 ve 14 parseller bakımından kesin hüküm nedeniyle davanın reddine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
 
@@ -57,6 +65,8 @@ Davacı hazine taşınmazın orman sayılan yer olduğu ve 6831 sayılı yasanı
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 05/11/2008 günü oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2008/9723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897010400)
 
 Davacı, ... Asliye Hukuk Mahkemesinin 1988/297-1989/389 E.K. sayılı tescil ilamı gereğince adlarına kaydedilen 01.06.1990 tarih 1 sayılı zeytinli tarla niteliğindeki tapu kaydına dayanarak yörede 1999 yılında yapılan aplikasyon ve 2/B madde uygulaması çalışması sırasında ... Köyündeki taşınmazının orman sınırı içine alınması işleminin yanlış olduğunu, taşınmaz üzerinde ...
 
@@ -72,6 +82,8 @@ dayandığı tapu kaydının yörede 2000 yılında kadastro tespit tutanakları
 …
 
 ## Yargıtay 21. HD 2008/8038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81754400)
 
 Davacı, SSK.'ya tabi çalışmaları nedeniyle iptal edilen sürelerde tarım Bağ-Kur sigortalısı olduğunun karar verilmesini istemiştir.
 
@@ -89,11 +101,15 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/7287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857354300)
+
 D Blokta 10 nolu daire yerine 12 nolu dairenin kooperatif adına tescili hatalı olup kararın bu yönden bozulması gerekmiş ise de bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
 
 SONUÇ:Yukarıda (1.) bendde yazılı nedenlerle davalılar ..., ..., ..., , ..., ... ve ...’ın temyiz itirazlarının reddine, (2.) bent uyarınca yerel mahkeme kararının hüküm fıkrası birinci bendi ilk satırında yer alan “D Blok 4-5-6-7-11-12-15-16 ve 17 nolu" ibarelerinin hüküm fıkrasından çıkarılmasına yerine “D Blok 4-5-6-7-10-11-15-16 ve 17 nolu” ibarelerinin yazılmasına, hükmün değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 20. HD 2008/5753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898666200)
 
 İncelenen dosya kapsamına ve mahkemece uyulan bozma kararı gereğince yapılan keşif sonucu uzman bilirkişiler ile harita mühendisi ve ... elamanı bilirkişilerin raporlarıyla çekişmeli ... Köyü 359 sayılı parselin kesinleşmiş orman kadastrosu sınırları içindeki Devlet Ormanı, ... Köyü 338 sayılı parselin ise 1942 yılında yapılıp kesinleşen orman kadastrosu sınırları içindeyken 1744 Sayılı Yasa hükümlerine göre 1978 yılında yapılıp kesinleşen 2. madde uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığı, ..., ..., ... ve S.S. ...
 Yapı Kooperatifinin tutunduğu Şubat 1328 tarih ve 176 sıra numuralı sicilden gelen tapu kayıtlarının, ekli 04.06.2007 tarihli rapor ve krokide çekişmeli 338 sayılı parselin (A) ile gösterilen 68443 m2 yüzölçümündeki bölüm ile dava dışı 1594 sayılı 5077 m2 yüzölçümündeki parseli kapsadığı, aynı krokide (B) ile gösterilen 73792 m2 yüzölçümündeki bölümün ise sözü edilen tapu kaydının yüzölçümü ile geçerli kapsamı dışında kaldığı belirlenerek orman sayılan yerlerin kamulaştırılamayacağı, orman sayılana yerler ile Hazine adına orman sınırları dışına çıkarılan yerlerde imar uygulaması yapılamayacağı gözetilerek, yukarıda sözü edilen Dairenin bozma kararında değinildiği gibi kamulaştırmaya ve imar uygulamasına dayalı ifrazlar ve tevhitlerin iptaline, ...
@@ -101,6 +117,8 @@ Köyü 359 sayılı parselin orman niteliğiyle Hazine, 338 sayılı parselin tu
 Konut Yapı Kooperatifi içinde 24000/73520 pay olarak adlarına tapuya tesciline karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasında 1. bendde yer alan "11 ada 1 parselle 12 ada 2 parseldeki imar uygulaması ile" cümlesi hükümden çıkartılarak, bunun yerine "111 ada 1 parselle 112 ada 2 sayılı parsellerdeki imar uygulamasıyla" cümlesinin hükmün ikinci bendinde yer alan "14494/73520 pay ..., 19570/73520 pay ..., 10380/73520 pay ..., 24000/73520 pay S.S.... Yapı Kooperatifi adına hisseleri oranında kayıt ve tesciline" cümlesi hükümden çıkartılarak, bunun yerine "14493/68443 payın ..., 19570/68443 payın ..., 10380/68443 pay ..., 24000/68443 payın S.S.... Yapı Kooperatifi adına tapuya kayıt ve tesciline" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7.
 
 ## Yargıtay 14. HD 2008/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844178500)
 
 Mahkemece temliken tescil talebiyle açılan davanın reddine, birleşen davanın kabulü ile davacı ve davalı kooperatifin 206 ada 18 parsel sayılı taşınmaza bina yaparak oluşan elatmasının kal suretiyle önlenmesine karar verilmiştir.
 
@@ -115,6 +133,8 @@ Diğer taraftan, somut olayda; yine taraflar arasındaki Dörtyol Asliye Hukuk M
 Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriği ile mahkemenin takdirine göre davacı ve bileşen davanın davalısı kooperatifin bütün temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA …
 
 ## Yargıtay 21. HD 2007/15574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79884000)
 
 Davacı, SSK.'ca giriş kaydının 01.11.1996 olarak düzeltilmesine ve bu tarihe kadar tarım sigortalılığının tesbitine karar verilmesini istemiştir.
 
@@ -132,6 +152,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/11459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914240000)
+
 Davacı Hazine 24.06.2005 tarihli dilekçesiyle, ... Köyü 332 sayılı parselin , 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisindeyken, 1988 yılında yapılan ve kesinleşen 3302 Sayılı Yasanın 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartıldığını, taşınmazın kesinleşen orman sınırları içinde olduğu göz önünde bulundurulmadan 1970 yılında yapılan genel kadastro sırasında tapu kaydı ile gerçek kişiler adına tesbiti kesinleşen taşınmazın ifrazıyla dava konusu parselin davalı şirket adına tapu kaydı oluşturulduğunu, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki davalı adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece davanın kesin REDDİNE karar verilmiş, Hüküm davalı kurum tarafından temyiz edilmiştir.
 
 …
@@ -142,6 +164,8 @@ işlemi yok hükmünde olup, bu tür taşınmazlar hakkında M.Y.'nın 1023. (93
 1025.(933)”, 6831 Sayılı Yasanın değişik 2 ve 2/B madde uygulaması sonucu nitelik kaybı nedeniyle Hazine adına orman sınırları dışına çıkarılan taşınmazların, Anayasanın 170. maddesinde belirtilen kamu hizmetinin yerine getirilmesi için 2924 Sayılı Yasa gereği Orman Bakanlığının emrine geçeceği, başka bir amaçla özel mülikeye konu edilemeyeceği, H.G.K.’nın 21.02.1990 gün ve 1989/1-700-101 sayılı, 05.05.1999 gün ve 1999/1-302 -258 sayılı ve aynı gün 1999/1-304 -260 ve 30.06.1999 gün ve 1999/1-544-561 sayılı kararlarında kabul edildiği gibi, Hazinenin devletin hüküm ve tasarrufu altındaki yer iddiası ile açacağı iptal davaları 3402 Sayılı Yasanın 12/3 maddesindeki 10 yıllık hak düşürücü süreye tabi olmadığı hususları gözetilerek, Hazinenin davasının kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/09/2007 günü oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2007/10895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914324700)
 
 Davacı Hazine, 14/04/2006 tarihli dava dilekçesiyle ... Köyü (Mahallesi) 9197 ada 4 parsel sayılı taşınmazın, 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisindeyken, 1989 yılında 6831 Sayılı Yasanın 2/B madde uygulaması sonucu kesinleşen işlemle Hazine adına orman sınırları dışına çıkartıldığını, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki davalı sendika adına olan tapu kaydının iptaliyle Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı sendika tarafından temyiz edilmiştir.
 
@@ -154,6 +178,8 @@ Arsa niteliğinde ve 3000 m2 yüzölçümünde, tapuda davalı adına kayıtlı 
 Anayasanın 170. maddesinde belirtilen kamu hizmetinin yerine getirilmesi için 2924 Sayılı Yasa gereği Orman Bakanlığının emrine geçeceği, başka bir anlatımla, Orman Bakanlığına tahsis edilmiş sayılacağından 3402 Sayılı Yasanın 17. maddesi ve yine yasalar gereği Hazineye kalan yerler olması nedeniyle, aynı yasanın 18. maddesi hükmü karşısında, orman rejimi dışına çıkarma işlemi Hazine adına yapılacağından, 2896 ve 3302 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarılan taşınmazların Kazandırıcı zamanaşımı yoluyla edinilmesine olanak bulunmadığı, H.G.K.’nın 21.02.1990 gün ve 1989/1 - 700 - 101 sayılı, 05.05.1999 gün ve 1999/1 - 302 - 258 sayılı ve aynı gün 1999/1 - 304 - 260 ve 30.06.1999 gün ve 1999/1 - 544 - 561 sayılı kararlarında kabul edildiği gibi, Hazinenin devletin hüküm ve tasarrufu altındaki yer iddiası ile açacağı iptal davaları 3402 Sayılı Yasanın 12/3 maddesindeki 10 yıllık hak düşürücü süreye tabi olmadığı hususları gözetilerek, Hazinenin davasının kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2007/7756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860217700)
 
 Davacı vekili davada, yanlar arasında; ...Noterliğince doğrudan düzenlenen 06.08.1996 tarihli, 18728 yevmiye numaralı ve “Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi” yapıldığını ve ...
 
@@ -173,6 +199,8 @@ zorunlu İmar Yasası hükümlerince arsa sahiplerinin istemleri kabul edilemez.
 
 ## Yargıtay 14. HD 2007/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850971400)
+
 Mahkemece davanın kabulüne karar verilmiş, hükmü davalı vekili temyiz etmiştir.
 
 Eldeki davanın tarafları, kooperatif üyeliğini satın aldığını savunan davacı ve ferdileştirme ile adına tapuda tescil yapılan davalı olup, sonuçta mahkemece kurulacak hüküm kooperatifin hukukunu da etkileyeceğinden dava dışı S.S. ... Konut Yapı Kooperatifinin de davada taraf olarak yer alması zorunludur. Bu durumda dava dışı S.S. ... Konut Yapı Kooperatifine husumet yöneltilmeli, harçlı dava dilekçesi ile davaya katılmalı veya aleyhine ayrı bir dava açılırsa bu dava dosyası ile birleştirilmeli, taraf sıfatıyla savunmaları alınmalı, delilleri toplanmalı ve nihayet sonucuna göre bir hüküm kurulmalıdır. Mahkemece bu eksiklik giderilmeden eksik taraf teşkili ile verilen karar bozulmalıdır.
@@ -180,6 +208,8 @@ Eldeki davanın tarafları, kooperatif üyeliğini satın aldığını savunan d
 SONUÇ: Davalının temyiz itirazlarının yukarıda açıklanan nedenle kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2007/3546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78741800)
 
 Davacı 24.9.1998 tarihini takip eden 1.10.1998 tarihinden itibaren tarım Bağ-Kur sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
 
@@ -192,6 +222,8 @@ Davaya konu olayda da, davacının 1999 yılında tarımsal faaliyetine ilişkin
 SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 20. HD 2006/14404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907652500)
 
 Davacı ..., Asliye 1. Hukuk Mahkemesinin 04.11.2003 ... ve 2003/26-981 sayılı kararı ile Zekeriya Köy 13 sayılı parselden ifraz sonucu oluşan 7 pafta 1471 ila 1487 sayılı parsellere ilişkin Hazinenin açtığı davanın "taşınmazların 1984 yılında 2896 Sayılı Yasaya göre yapılan orman kadastrosunda orman sınırları içinde iken 1988 yılında 3302 Sayılı Yasanın 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkarıldığından tapu kayıtlarının iptaline ve taşınmazların Hazine adına tesciline" dair kararın 20. Hukuk Dairesinin 13.05.2004 ... ve 2004/2017-5316 sayılı onanıp kesinleştiği, gerek mahkeme, gerekse 20.
 
@@ -209,6 +241,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı gerçek kişinin temyiz itiraz
 
 ## Yargıtay 20. HD 2006/13295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909695800)
+
 Davacı ..., ... Köyü, ... mevkiinde bulunan 324 ada 1 parsel sayılı 13052 m2 yüzölçümündeki taşınmazın, yörede 1946 yılında yapılıp kesinleşen orman kadastro sınırları içinde kaldığı iddiasıyla davalı adına olan tapu kaydının iptali ve orman niteliği ile Hazine adına tescilini, davalının el atmasının önlenmesini istemiştir. Mahkemece davanın KABULÜNE, çekişmeli parselin tapu kaydının iptaline ve orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, davalının el atmasının önlenmesine karar verilmiş, hüküm davalı şirket tarafından temyiz edilmiştir.
 
 …
@@ -222,6 +256,8 @@ Açıklanan hususlar gözetilerek davanın kabulüne karar verilmesinde isabetsi
 
 ## Yargıtay 21. HD 2006/6616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77148900)
+
 Davacı, 1.1.1985 tari ve devamında bulunan ve zorunlu SSK'ya tabi 15.2.1987 tarihinde 44 gün, 1989 yılında 45 gün ve 1990 yılında 42 gün olmak üzere toplam 131 gün SSK sigortası çıktıktan sonra kalan Tarım Bağ-Kur sigortalılığının tesbitine karar verilmesini istemiştir.
 
 …
@@ -233,6 +269,8 @@ Yapılan incelemede, davacının verdiği 8.2.2005 tarihli bildirge üzerine 1.1
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2006/5881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76971300)
 
 Davacı, ilk prim kesintisinin yapıldığı tarihi takip eden aybaşından itibaren 2926 sayılı Yasa kapsamında zorunlu tarım Bağ-Kur sigortalısı sayılması gerektiğinin tesbitine karar verilmesini istemiştir.
 

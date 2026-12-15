@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/10042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033975200)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, anasözleşmenin 7. maddesine göre orman emvali taşıma işinin ortaklara verilmesi gerektiğini, talip olmalarına rağmen orman emvali taşıma işinin 3. kişilere verildiğini ileri sürerek, taşıma işine ilişkin sözleşmenin iptalini talep ve dava etmiş, sonradan ıslah dilekçesinde, taşıma işinin Sütçüler Noterliği'nin 19.10.2007 tarih ve 476 yevmiye numaralı vekaletnamesiyle verildiğini belirterek, vekaletnamenin Iptalini istemiştir.
 
 Davalılar, orman işletme tarafından orman emvalinin 20 gün içinde taşınmasının istendiğini, davacının tek kamyonu olması nedeniyle emvalin 1/3 kısmının taşınmasının teklif edildiğini, bunu kabul etmediğini ileri sürerek davanın reddini istemiştir.
@@ -36,6 +38,8 @@ Sözleşmelerin nispiliği ilkesi gereğince, mutlak butlan hali dışında söz
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ...'in temyiz itirazlarının Kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/9983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032020300)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, çekilen kura ile diğer ortaklara daireleri teslim edildiği halde müvekkiline haksız olarak dairesini teslim edilmediğini, bu nedenle oluşan kira kaybından davalı kooperatif ve yöneticilerin sorumlu olduklarını ileri sürerek, fazlaya ilişkin hakları saklı olarak şimdilik 13.000,00 TL’nin davalılardan tahsilini talep ve dava etmiştir.
 
@@ -57,6 +61,8 @@ SONUÇ: Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 11. HD 2010/8502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027171800)
+
 Davacı vekili asıl ve birleşen davalarda, davalıların müvekkili kooperatifin önceki dönem başkan ve yöneticileri olduklarını, davalılar tarafından kabul edilen hakediş ile gerçek maliyet arasında % 100’ün üzerinde fark bulunduğunu, sözleşme yapılan dava dışı şirketin işi kararlaştırılan zamanda işi bitirmediğinden geciktiği her gün için ceza ödemesi gerekirken bu konuda dava açmayarak ve dava dışı şirkete haksız ödeme yaparak da kooperatifi zarara uğratmış olduklarını ileri sürerek, davalılar ..., ..., ... ve ...’ya karşı açılan asıl davada ve davalı ...’ya karşı açılan birleşen davada fazlaya ilişkin haklar saklı kalmak kaydıyla 1.000.000.000.-TL’nın, adı geçenlerin tümüne karşı açılan birleşen davada ise 65.786.000.000.-TL’nın faizleriyle birlikte davalılardan tahsilini talep ve dava etmiştir.
 
 …
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 11. HD 2010/8255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025893200)
+
 Davalılar vekili, yapılan işlemlerin genel kurul kararlarına uygun olduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -84,6 +92,8 @@ Her ne Kadar mahkemece, davacının zarara uğradığını iddia ettiği koopera
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2010/2322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009761100)
 
 Davacı vekili,davalıların yönetim kurulu üyesi oldukları kooperatifin 825,00 TL’na yapılabilecek boya işini 20.000,00 TL'ye yaptırmak suretiyle kooperatifi zarar uğrattıklarını ileri sürerek, 19.125,00 TL’nin davalılardan tahsilini talep ve dava etmiştir.
 
@@ -101,6 +111,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme itir
 
 ## Yargıtay 21. HD 2009/3403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83831200)
+
 Davacı, Kurum tarafından yaşlılık aylığına konulan haczin ve kesintilerin kaldırılmasına karar verilmesini istemiştir.
 
 …
@@ -115,9 +127,13 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 16. HD 2008/8018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863853700)
+
 Yargıtay ilamlarına karşı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesi uyarınca kararın tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabilir. Uyuşmazlık, kooperatif eski yöneticilerinin neden oldukları zararların karşılanması için tazminat istemine ilişkindir. Uyuşmazlığın çözümünde 1163 Sayılı Kooperatifler Kanunu uygulanacağından anılan yasanın 99. maddesi gereğince dava basit yargılama yöntemine tabidir. HUMK’nun 176/11 maddesi gereğince basit yargılama yöntemine tabi davalarda süreler adli tatilde de işler. Yargıtay ilamı karar düzeltme isteyenlerden davacı ... vekiline 06.08.2008 tarihinde tebliğ edilmiş, karar düzeltme dilekçesi ise yasal süre geçtikten sonra 05.09.2008 tarihinde verilmiştir. Bu nedenle davacı ...
 
 ## Yargıtay 15. HD 2008/7184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857250900)
 
 Dava, kat karşılığı inşaat sözleşmesinin feshinden kaynaklanan imalât bedeli alacağından feragatı içeren ibranamenin feshi ile imalât bedelinin tahsiline ilişkindir.
 
@@ -131,6 +147,8 @@ Yanlar arasındaki uyuşmazlık konusu yukarıda bahsi geçen davacı kooperatif
 SONUÇ: Yukarıda 1. bendde açıklanan nedenle davacı kooperatifin sair temyiz itirazları ile davalı ...’a yönelik temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davacı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/2055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858269400)
 
 Hakkında tahsil kararı verilen davalı ... , davacı kooperatif yönetim kurulu üyesidir. Bu sıfatla hakkında sorumluluk davası açılabilmesi için 1163 sayılı Kooperatifler Kanunu’nun 98. maddesinin yaptığı yollama nedeniyle Türk Ticaret Kanunu’nun 341. maddesi uyarınca Kooperatif Genel Kurulu’nca dava açılabilmesi için karar alınması ve davanın da denetçiler tarafından açılması gerekir. Bu husus dava ön şartlarından olup mahkemece HUMK’nın 38 ve 39. maddeleri mucibince davacıya mehil verilmeli, eksiklikler giderildiği takdirde dava şimdiki gibi kabul edilmeli, aksi takdirde dava şartının bulunmaması nedeniyle ... aleyhindeki dava reddedilmelidir.
 

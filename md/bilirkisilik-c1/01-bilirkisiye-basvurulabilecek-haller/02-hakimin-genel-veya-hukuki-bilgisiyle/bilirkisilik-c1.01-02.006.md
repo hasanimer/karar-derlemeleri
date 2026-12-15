@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2006/23148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67818800)
+
 Takip dayanağı alacağın ilamdan kaynaklanması halinde fazlaya ilişkin hak saklı tutulmasa dahi zamanaşımı süresi sonuna kadar bakiye alacak için takip yapılabilir. Keza noksan istenen faizde bu kurallara tabidir. Mahkemece HUMK.nun 275. madde gereğince çözümü özel veya teknik bir bilgiyi gerektiren hallerde bilirkişi görüşünün alınmasına karar verilebilir. Ancak Hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan konularla bilirkişi dinlenemez. Somut olayda gözlendiği gibi icra mahkemesince kendisine ait olan hukuki mütaalada bilirkişiye başvurması doğru değildir. Ancak dayanak ilam nedeniyle ne miktar ödeme yapıldığı ve istenebilecek faiz miktarının ne olduğu HBK. 84. maddesinde uygulanmak suretiyle bilirkişiye tesbit ettirildikten sonra oluşacak sonuca göre bir karar vermekten ibaretken eksik rapora dayalı istemin reddine ilişkin hüküm kurulması doğru olmadığından mahkeme kararının bozulması gerekirken onandığı anlaşılmakla alacaklı vekilinin karar düzeltme talebinin kabulü gerekmektedir.
 
 SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 10.7.2006 tarih 06/12664 - 06/15086 karar sayılı onama kararının kaldırılmasına ve mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 20. HD 2006/12730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904541500)
 
 Hakim hukuki bilgisi ile çözemeyeceği konularda, konunun uzmanı bilirkişilerin teknik görüşüne başvurabilir. Bilirkişinin hukuki görüşü ile bağlı kalınmayıp, bilirkişinin teknik görüşü serbestçe taktir edilmelidir. Mahkeme, hükme dayanak yapılan bilirkişi kurulunun çekişmeli parselin ... bölümünün yüksek eğimli makilik olduğu yönündeki teknik görüşüne değer verildiğine ve 6831 Sayılı Yasanın 1/J maddesi gereğince bu tür yerler orman sayıldığına göre, bilirkişinin bildirdiği hukuki görüşü ile bağlı kalınmadan, taşınmazın bu bölümünün yüzölçümü belirlenip, orman niteliğiyle Hazine adına tescil edilmelidir.
 
@@ -35,6 +39,8 @@ O halde, mahkemece dosya yeminleri tahtında önceki bilirkişilere verilerek, �
 SONUÇ : Yukarıda açıklanan nedenlerle; Orman Yönetimi ve Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 05.10.2006 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 19. HD 2006/5956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889648100)
 
 Davalı vekili, müvekkilinin İtalyan tabiyetinde olduğunu, ihtilafa İtalyan hukukunun uygulanması gerektiğini, İstanbul Mahkemeleri yetkisiz olup, ifa yeri mahkemesi İtalyan/Esine Mahkemelerinin yetkili olduğunu belirtmiş ve yetkisizlik kararı verilmesini istemiş, ayrıca gönderilen ipliklerin de belirlenen kriterlere uymadığını, ayıplı olduğunu belirterek davanın reddini savunmuştur.
 
@@ -47,6 +53,8 @@ Açıklanan bu nedenle işin esasına girilerek uyuşmazlığın çözümlenmesi
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2002/4443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16299900)
 
 HUMK.nun 275. maddesi hükmünce, çözümü özel veya teknik bilgiyi gerektiren hallerde, mahkemenin bilirkişi oy ve görüşünü alması zorunludur. Nitekim, mahkemece de bu yola başvurularak üç ayrı bilirkişiden; 7.4.2000, 19.11.2000 ve 26.3.2001 günlü raporlar alınmış, ancak sonuçta bu raporlarla bağlı kalınmayarak hüküm tesis edilmiştir. Bilirkişi oy ve görüşünün alınması gereği duyulduktan sonra, sorunun hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi olanaksızdır. Şayet mevcut raporlarda noksan ve müphem hususlar varsa 283. madde hükmünce ek rapor alınabileceği gibi, raporlar yeterli görülmezse 284. madde uyarınca yeniden bilirkişi incelemesi yaptırma olanağı mevcuttur. Mahkemece orta yerde yasanın hakime tanıdığı seçenekler dururken ve işin halli bilirkişi incelemesini gerektirirken bunlar bir yana bırakılarak teknik olan konuda genel ve hukuki bilgi ile çekişmenin giderilmesi doğru olmadığından karar bozulmalıdır.
 
@@ -94,6 +102,8 @@ Usûl ve yasaya uygun İstanbul ... .... Fikri Ve Sınai Haklar Hukuk Mahkemesi'
 
 ## Sakarya BAM 7. HD 2026/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204762300)
+
 Davalı vekili cevap dilekçesinde özetle; davalı hakkında davacı şirket tarafından 25/12/2019 tarihinde Kocaeli İcra Dairesi'nin 2019/179530 Esas sayılı dosyası ile 50.354,74 USD değerinde ilamsız icra takibi başlatıldığı, davalı tarafından 26/12/2019 tarihinde takibe, borca, faize, faiz türüne, borcun tüm ferilerine açıkça itiraz edildiğini ve takibin durduğunu, bunun üzerine davacı şirket tarafından takibin devamı adına mahkemede itirazın iptali davası açıldığını, davacı taraf dava dilekçesinde davalının, davacı şirket ile arasında akdedilmiş olan sözleşmeye aykırı davranışları nedeniyle sözleşmede belirtilen cezai şartı ödemesi gerektiğini ve bu nedenle hakkında icra takibi başlatıldığını iddia ettiğini, davacı tarafın, davalının sözleşmeye aykırı davranışlar sergilediği iddiasına asla katılmadıklarını, tarafların davalının 12/07/2018 tarihli boşanma hükümlerine istinaden hiçbir ücret ödemeden hayatı borunca alman ayak sağlığı merkezi isim hakkını ve sistemi kullanması konusunda anlaştıklarını, davacının iddialarının aksine davacı şirket tarafından anlaşma maddeleri davalının aleyhine ihlal edildiğini belirterek görülmekte olan itirazın iptali davasının reddine, İİK 67/2 uyarınca
 takibinde haksız ve kötü niyetli olan davacının takip miktarının %20'sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -108,6 +118,8 @@ takibinde haksız ve kötü niyetli olan davacının takip miktarının %20'sind
 Bilirkişi incelemesine, tarafların talebi üzerine veya re'sen karar verilebilir ise de, bu yol istisnai nitelikte olup, her uyuşmazlıkta başvurulması gereken zorunlu bir usul değildir. Bilirkişi raporları, hakimi bağlayıcı nitelikte olmayıp, hakim tarafından serbestçe takdir edilir. Bununla birlikte, hükme esas alınacak bilirkişi raporunun; somut verilere dayalı, gerekçeli, denetime elverişli, tarafların iddia ve savunmalarını karşılar nitelikte ve çelişkilerden uzak olması gerekmektedir.
 
 ## İstanbul BAM 44. HD 2026/337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195744900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin “...” olarak kullandığı ... ve ikon karakterli tiplemenin davalı tarafından tasarlandığını, ... tarafından ... ... firmasıyla logodan oyuncak imaline karar verilmiş olduğunu, tipleme özgün eserinİn fikri haklarının devrine ve kullanımına dair 20/05/2004 tarihli bir sözleşmenin bulunduğunu, sözleşmenin FSEK kapsamındaki eserlerle sınırlı olduğunu, 20/05/2004 tarihli sözleşmenin hile ve aldatmanın varlığı ile sakatlandığını, ...’in ... (T.
 
@@ -126,6 +138,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemes
 
 ## İstanbul BAM 44. HD 2025/1316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182765100)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkillerinin "..." adlı bir senaryo hikayesi (sinopsis) yazdıklarını, sinopsisinin kendilerine ait olduğunu 24/01/2013 tarihinde Kadıköy 24.
 
 …
@@ -140,6 +154,8 @@ hükümde aykırılık bulunmadığı, birleşen dosya yönünden de istinaf ist
 Usûl ve yasaya uygun İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemesi'nin 12/06/2025 tarih ve 2022/30 E., 2025/102 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161868400)
 
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesi kararıyla;"Somut olayda benzerlik de tespit edilmeyen davalı tescillerinin kötüniyetli olduğundan bahsedilemeyeceği, söz konusu nedene dayanarak da hükümsüzlük talebinin kabul edilemeyeceği kanaati hasıl olmuştur.Yine yukarıda zikredilen gerekçeler ile davalılardan...
 
@@ -160,6 +176,8 @@ Hakim hukuki bilgisi ile çözümleyemeyeceği konularda teknik görüş almak i
 Teminat senedi olarak öngörülen 3.000.000,00 TL lik bononun menfi tesbit davasını açanlar tarafından kefil olarak değil borçlu ve ciranta olarak imzalandığı anlaşılmış, bu nedenle kefeletin geçerli olmadığına ilişkin savunmalara değer verilememiş, bu bononun lehtar ve temlik alan tarafından kötü niyetle icraya konulduğu ispat edilemediğinden kötü niyet tazminatı isteminin ve cezai şartın taktiri konusu yargı yoluyla hal edilip bu nedenle cezai şart alacağı likit olarak kabul edilemeyeceğinden, icra takibi alacaklısının menfi tesbit davasında icra inkar tazminatı isteminin kabul" edilmediği gerekçesiyle "1-Mahkememizin 2012/711 Esasına kayıtlı asıl dosyada davanın KABULÜ ile; Ankara 6. İcra Müdürlüğünün 2012/14274 sayılı dosyasında takibe konulan ve cezai şart nedeniyle tanzim edildiği anlaşılan 3.000.000,00 TL bedelli bono nedeniyle Borçlar Kanunun 182. Maddesine göre cezai şart miktarı ve cezai şart ile mükellef şirketin ekonomik ve mali durumu dikkate alınarak davacılar ... ... Ltd. Şti., ... ... Ltd.
 
 ## İstanbul BAM 19. HD 2025/89 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109330200)
 
 Bu durumda senedin hizmet nedeniyle verildiğini beyan eden, senet üzerindeki ihdas nedeninin talil eden davalı tarafın ispat yükünü üzerine aldığı, davalı tarafça senedin nakden değil, hizmet karşılığı verildiğinin ispatlanması gerektiği, dosya kapsamı itibariyle bono ile yapılan 20.000,00 TL’lik ödemenin sözleşme uyarınca yapıldığının ispatlanamaması nedeniyle kabul edilen alacaktan mahsup yapılmamış, 33.210,00 TL asıl alacak yönünden davanın kabulüne, davalının takip tarihinden önce temerrüde düşürülmemiş olması nedeniyle işlemiş faiz yönünden talebin reddine, dava İİK.nun 67. maddesi uyarınca açılan itirazın iptali davası olup, hüküm altına alınan alacak bilinebilir, bir başka deyişle likit olduğundan hükmedilen miktarın % 20'si oranında İİK.nun 67. maddesi uyarınca davacı yararına tazminata hükmedilmesine..."gerekçesiyle davanın kısmen kabulüne karar verildiği görülmüştür.Davalının istinaf sebeplerinin incelenmesinde, taraflar arasında 26/04/2014 tarihli “Hukuki Danışmanlık ve Ücret Sözleşmesi” imzalandığı, sözleşme ile hukuki danışmanlık ücretinin aylık 3.000TL + KDV olarak belirlendiği, davacı, sözleşme gereğince davalıların danışmanlık ücretinin tamamını ödemediklerini,
 davalılar ise davacının hukuki danışmanlık hizmeti vermediğini, bono ile ücret ödemesi yaptıklarını savunmaktadır.HUMK'nın 275. ve devamı maddelerinde; “bilirkişilik" müessesesi düzenlenmiş olup, anılan maddede mahkemenin çözümü özel veya teknik bir bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına karar vereceği düzenlendikten sonra 286.maddede de bilirkişinin oy ve görüşünün hâkimi bağlamayacağı düzenlenmiş ise de işin çözümünde teknik bilgi ve birikimin gerekliliğine inanılarak bilirkişi incelemesi yaptırıldığına göre verilen raporlar çelişkili ise mahkeme HUMK'nun 283.maddesi hükmüne dayalı olarak, bilirkişiden açıklama ya da ek rapor isteyebileceği gibi 284.maddesi hükmüne dayalı olarak yeni bir bilirkişi heyeti oluşturularak yeni bir rapor alabilir.HMK'nın 266.maddesi hükmüne göre, çözümü özel veya teknik bir bilgiyi gerektiren konularda bilirkişi oy ve görüşünün alınması zorunludur.

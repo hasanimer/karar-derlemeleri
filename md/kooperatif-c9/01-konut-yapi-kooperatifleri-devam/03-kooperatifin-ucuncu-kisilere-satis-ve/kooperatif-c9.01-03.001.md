@@ -28,6 +28,8 @@ Anılan karar Yargıtay denetiminden geçerek kesinleşmesine ve Hazine aleyhine
 
 ## Danıştay 9. D. 2021/1336 E., 2021/4747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700036200)
+
 İSTEMİN KONUSU : Davacı kooperatif adına, üçüncü kişilere gerçekleştirilen arsa teslimine (satışına) ilişkin katma değer vergisi hesaplanmadığı yolunda düzenlenen vergi inceleme raporu uyarınca re'sen tarh edilen; tekerrür hükümleri uygulanmak suretiyle artırılan bir kat vergi ziyaı cezalı 2014/Aralık dönemi katma değer vergisinin kaldırılması istemiyle açılan davayı kabul eden …
 
 …
@@ -52,6 +54,8 @@ Bölge İdare Mahkemesi ... Vergi Dava Dairesinin …
 
 ## Danıştay 8. D. 2017/7060 E., 2020/4593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632701400)
+
 Dosyanın incelenmesinden; Rektörlük Makamı'nın görevlendirme yazısından önce davacının Üniversite ile Bakanlık arasında yapılan protokolde ve Üniversite ile Kooperatif arasında yapılan protokolde imzasının bulunmadığı, 28/07/2005 tarihinde faaliyete geçen … Araştırma ve Proje Kooperatifinin kuruluşunda, genel kurulunda, yönetim kurulunda ve kooperatifin diğer organları da dahil hiçbir organında görevli/yetkili olarak yer almadığı ve imzasının bulunmadığı, imzalanan protokollerden çok sonra davacının görevlendirildiği açıktır. Ayrıca proje sorumlusu olarak hangi yetki ve sorumluluklara sahip olduğunun bilgisinin ise;
 Bakanlık ile Üniversite arasında imzalanan protokolde, Kooperatifin ana sözleşmesinde veya Rektörlük Makamı'nın görevlendirme yazısında yer almadığı da dosyadaki yer alan bilgi ve belgelerden anlaşılmış olup, davacının hem Bakanlık ile hem de Kooperatif ile imzalanan protokollerde imzasının bulunmadığı, projenin yürütülmesi kapsamında mevzuata ve Bakanlık ile imzalanan 23/12/2005 tarihli protokol hükümlerine aykırı olarak, tahsil edilecek gelir ve proje kapsamında belirtilen işlemlerin yürütülmesi için Rektörlüğe devredilen ve Rektörlükçe veya Üniversitenin Döner Sermaye İşletmesi tarafından kullanılması gereken yetkinin ... ... ve Proje Kooperatifine devri konusunda gerekli uyarıyı yapmasının beklenebileceği bir görev ve yetkisinin bulunmadığı sabit olduğundan, davacıya isnat edilen fiilde herhangi bir kusurunun bulunmadığı ve disiplin yönünden sorumlu tutulamayacağı açıktır.
 
@@ -63,11 +67,15 @@ sayılı kararında davacının üzerine atılı görevi kötüye kullanma suçu
 
 ## Danıştay 13. D. 2019/300 E., 2020/2555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627388900)
+
 6362 sayılı Sermaye Piyasası Kanunu'nda pay sahibi sayısı en az beş yüz olan kooperatif veya kooperatif birliklerinin kapsama alındığı, dava konusu Tebliğ ile yasal düzenlemenin genişletildiği, kendisine ortak olan kooperatiflerin pay sayısı tek başına ya da toplam olarak en az beş yüz olan kooperatif birliklerinin de halka arz olunmuş sayılmaya ilişkin düzenleme kapsamına alındığı, Kanun'da birlikler içindeki kooperatiflerin pay sahipliğinin toplamının esas alınması yönünde bir ifadenin bulunmadığı, Tebliğ’de Kanun'daki koşullara ek olarak “yönetim kontrolüne sahip olunması” durumunda da halka arz olunmuş sayılacağının düzenlendiği, dava konusu Tebliğ ile atıfta bulunulan Ortaklıkların Kanun Kapsamından Çıkarılması ve Paylarının Borsada İşlem Görmesi Zorunluluğuna İlişkin Esaslar Tebliği (II-16.1)'nde genel kurul kararı ile Kanun kapsamından çıkma imkânı getirildiği, ancak dava konusu Tebliğ'in 9. maddesinin ikinci ve üçüncü fıkralarında, II-16.1 sayılı Tebliğ'in 6.,7.,8. ve 9. maddelerine göre kanun kapsamından çıkarılmanın düzenlendiği, genel kurul kararı ile kanun kapsamından çıkma hakkının kooperatif ve kooperatif birliklerine tanınmadığı, bu durumun eşitlik ilkesine aykırı
 olduğu, şirketin hissedarı bulunan kooperatif birliğinin özel nitelikteki 4572 sayılı Tarım Satış Kooperatif ve Birlikleri Hakkında Kanun uyarınca faaliyetini yürüttüğü, kâr amacı güden sermaye şirketi niteliğinde olmadığı, kooperatifin sermayesini oluşturan ortaklık paylarının sermaye şirketlerinin paylarından farklılık gösterdiği, tarım satış kooperatiflerinde ortaklık paylarının alınıp satılamadığı, rehin ve haciz konusu edilemediği, belli şartlar haricinde devredilemediği, bir ortağın birden fazla ortaklık hakkını temsil edemediği, sınırlı sayıda ortağın sermaye payının çoğunluğunu elinde tutarak yönetim kontrolüne sahip olmasının mümkün olmadığı, birlik ve kooperatiflere ait anonim ortaklıkların çalışma konuları ve faaliyetleri nedeniyle üçüncü kişilerin pay sahibi olması için elverişli bir organizasyon yapısına sahip olmadığı, Tebliğ hükümlerinin tarım satış kooperatifleri ve/veya kooperatif birliklerine ve bu tüzel kişiliklerin yüzde elli ve üzerinde sermayesini temsil eden paylarına sahip olduğu anonim ortaklıklara uygulanmasının hukuka aykırı olduğu, Tebliğ'in 1. maddesinin birinci fıkrasında belirtilen kooperatif ve kooperatif birlikleri tanımlarının kapsamına özel kanun
 hükümlerine göre kurulan tarım satış kooperatifleri ve birliklerinin girmediği ileri sürülmüştür.
 
 ## Danıştay 3. D. 1996/4204 E., 1998/496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17482200)
 
 Yapı kooperatiflerinde amaç ortaklara konut temini olduğundan, sahip olunan arsaların veya inşa edilen konutların ortak olmayan üçüncü kişilere satılması ortak dışı işlem niteliğindedir. Bu şekilde yapılan gayrimenkul satışlarından elde edilen kazancın, kurumlar vergisinin konusunu oluşturan kazançlardan olduğu kuşkusuzdur. Bu nedenle, muafiyet şartlarından herhangi birini kaybeden kooperatiflerin aktiflerine dahil bir gayrimenkulün satışı ile ticari bir işletmenin bilançosuna kayıtlı gayrimenkulün satışı arasında fark olmadığından, bu işlem sonucu meydana gelecek nüspet farkın vergilendirilmesi gerekmektedir.
 
@@ -79,6 +87,8 @@ itibaren uygulanacağının belirtilmiş olması karşısında Kanun koyucunun g
 Açıklanan nedenlerle, yükümlü temyiz isteminin kabulüyle … Vergi Mahkemesinin … gün ve E:…, K:… sayılı kararının bozulmasına …
 
 ## Danıştay 3. D. 1996/147 E., 1997/2359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17541000)
 
 İstemin Özeti : Davacı kooperatifin sahibi bulunduğu arsayı ortaklar dışında kalan üçüncü şahsa satmak suretiyle muafiyet şartlarını ihlal ettiğinin tespit edilmesi üzerine düzenlenen vergi inceleme raporuna dayanılarak 1992 takvim yılı için adına salınan kurumlar vergisi ile kesilen kaçakçılık cezasına karşı açılan davayı;
 5422 sayılı Kurumlar Vergisi Kanununun muaflıklara ilişkin 7.maddesinin 16.bendine göre, kooperatiflerin esas olarak kurumlar vergisi mükellefi sayıldığı ancak kurumlar vergisinden muaf tutulmalarının kanunen belli edilen şartları bir arada taşımaları ile mümkün olduğu, bu nedenle esas mukavelelerinde maddede anılan kayıt ve şartlara yer vermekle beraber bu kayıt ve şartlara fiilen uymayan kooperatiflerin kurumlar vergisi muafiyetinden yararlanamayacağı, bu durumda, kooperatifin sahibi bulunduğu arsayı üçüncü kişiye satarak elde ettiği gelirin bir kısmının ortaklara dağıtılması, bir kısmının bankaya yatırılması suretiyle faiz geliri sağlanması davacı kooperatifin esas amacıyla bağdaşmadığı gibi, yapılan muamele ortak dışı işlem sayılacağından Kurumlar Vergisi Kanununun 7/16.maddesinde öngörülen, münhasıran ortaklarla iş görülmesi şartının ihlal edilmesi karşısında muafiyetten yararlandırılmayarak kurumlar vergisine tabi tutulmasında yasaya aykırılık görülmediği, ancak matrah farkı davacı kooperatifin kanuni defter ve belgelerinin incelenmesiyle saptandığından ve olayın içeriğine göre davacı kooperatifin kaçakçılık kastının bulunmadığı sonucuna varıldığından, kesilen kaçakçılık
@@ -94,6 +104,8 @@ Açıklanan nedenlerle davacı temyiz isteminin kabulü ile … Mahkemesinin …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 1992/266 E., 1993/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17779700)
+
 Kurumlar Vergisi Kanununda belirli şartlarla kooperatiflere tanınan muafiyet yanında, Kanunun 8.maddesinin 2 işaretli fıkrasında Kurumlar Vergisi istisnasına da yer verilmiştir. Bu düzenlemeden, Kurumlar Vergisi muafiyeti için gerekli şartalara sahip olan bir kooperatifin bu şartlardan birini kaybettiğinde Kurumlar Vergisine tabi olacağı, ancak kazancı içinde Kurumlar Vergisi istisnası kapsamına giren unsurlar varsa bunların vergi dışında tutulacağı anlaşılmaktadır.
 
 Olayda tasfiye halindeki kooperatifin bir kısım arsası 1985 yılı içinde satılarak ... lira satış bedeli elde edilmiş, ayrıca daha önceki yıllarda kamulaştırma ve tasfiye nedeniyle yapılan satışlardan elde edilen bedelin bankaya yatırılmasıyla 1985 yılında ... lira faiz geliri elde edilmiş ve toplam ... lira 1985 yılı kurum kazancı olarak ihtirazi kayıtla beyan edilmiştir.Yapı kooperatiflerinde amaç ortaklara konut temini olduğundan, sahip olunan arsaların veya inşa edilen konutların ortak olmayan üçüncü kişilere satılması ortak dışı işlem niteliğindedir.
@@ -103,6 +115,8 @@ Olayda tasfiye halindeki kooperatifin bir kısım arsası 1985 yılı içinde sa
 Açıklanan nedenlerle, ... Vergi Mahkemesinin ... günlü ve ısrar kararının vergi matrahı ile ilgili iddialar incelenerek yeni bir karar verilmek üzere bozulmasına karar verildi.
 
 ## Yargıtay HGK 2015/2597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328480500)
 
 Davalı vekili, davacının müvekkili kooperatifin üyesi olmadığını, 212 nolu ortaklığın davacının murisi ...'a ait olduğunu, ancak üye kayıt defterinde murisin isminin üzerinin çizilerek davacının isminin yazıldığını davacının istifasından sonra fark ettiklerini, davacıya yapılan her hangi bir devir olmadığı gibi, temsilci atandığına ilişkin belgenin de bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -127,6 +141,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar�
 
 ## Yargıtay HGK 2014/646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84455300)
+
 Davalı, davaya cevap vermeyip, yargılamaya da katılmamıştır.
 
 Mahkemece, yapılan yargılama sonunda davacının talebinin, davalı kooperatife ödediği aidat bedelinin kur'a da kendisine isabet eden bağımsız bölümün başkasına satılması nedeni ile tahsili istemine ilişkin olduğu, dava konusu bağımsız bölümün tapulu olup, satışının yapılabilmesi için genel kurul kararının bulunması ve resmi satış işleminin şart olduğu, somut olayda bu iki şartın birlikte bulunmadığı için satış işleminin geçerli olmadığı gerekçesiyle, konusu olmayan davanın reddine karar verilmiştir.
@@ -140,6 +156,8 @@ Dava, kooperatif üyeliğinden çıkarılan davacının, davalı kooperatife öd
 Hukuk Genel Kurulu'ndaki görüşme sırasında, işin esasının incelenmesinden önce, Özel Daire bozma ilamında belirtilen hususlarda Mahkemece “davalı kooperatife müzekkere yazılarak dava dışı 3. kişi ...’ın kooperatif üyesi olup olmadığı, davacıya ait hissenin satılıp satılmadığı, ayrıca kooperatife ait tüm defter kayıt ve belgeleri sunması, davacı vekiline kooperatif üyeliğinden ihraca ilişkin belge ve bilgileri sunması veya ilgili notere ait bilgileri sunması, aynı konuda Ticaret Sicil Memurluğuna müzekkereler yazılmasına” karar verildiği, yazılan müzekkerelere cevap verilmemiş ise de, Mahkemece bozma ilamında belirtilen hususların araştırılması için müzekkereler yazılması eylemli uyma olup olmadığı, böylece mahkemece verilen direnme kararının gerçekte yeni hüküm niteliğinde olup olmadığı; dolayısıyla hükmü temyizen inceleme görevinin Hukuk Genel Kurulu'nca mı, yoksa Özel Dairece mi yapılması gerektiği hususu ön sorun olarak değerlendirilmiştir.
 
 ## Yargıtay HGK 2013/839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77411600)
 
 Davalılar G. A. ve B.U.vekilleri, davacı ve vekiline taksitlerin ödenmesi için noterden ihtar çekildiğini, davacının ödeme yaptığını ispatlaması gerektiğini, kooperatifin elinde geçmiş dönemlere ait herhangi bir belge ve defter bulunmadığını savunarak, davanın reddini istemişlerdir.
 
@@ -161,6 +179,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2008/714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16751500)
+
 Mahkemece daha önce 1990/37 Esas, 1997/13 Karar sayılı 21.05.1997 günlü kararla davacı hazinenin 155 parsel sayılı taşınmaza yönelik olarak açtığı davanın reddine, taşınmazın tespitteki hisseleri oranında davalı ... ve arkadaşları adına tesciline, 145 parsel sayılı taşınmaza yönelik davanın ise kısmen kabulü ile, 25.04.1997 günlü fen bilirkişi rapor ve krokisinde A ve B harfleri ile işaretli toplam 302,75 M2 taşınmaz bölümünün tescil harici bırakılmasına, geri kalan bölümün tespit gibi davalı ... ve arkadaşları adına tesciline karar verilmiş, hüküm davacı hazine ve müdahil kooperatif tarafından temyiz edilmiş, Yargıtay 17.
 
 …
@@ -168,6 +188,8 @@ Mahkemece daha önce 1990/37 Esas, 1997/13 Karar sayılı 21.05.1997 günlü kar
 Kural olarak genel kurul kararlarının sonuçları içe dönük olup, bu kararlar iyiniyetli üçüncü kişiler yönünden sonuç doğurmazlarsa da; bilimsel görüşlerde de ifade edildiği üzere (Bkz. Poroy/Tekinalp/Çamoğlu; Ortaklıklar ve Kooperatif Hukuku, Güncelleştirilmiş 9. Baskı,Beta Yayınları,İstanbul,2003, sayfa:410 ve devamı Zafer Saka, Anonim Ortaklıklarda Genel Kurul, Vedat Kitapçılık, İstanbul 2004, sayfa: 204) genel kurul kararının, kooperatif ile üçüncü kişiler arasındaki sözleşmenin geçerlilik koşulu veya unsuru niteliğinde olduğu durumlarda dışa dönük sonuçlar da doğurabilmesine; 1163 sayılı Kooperatifler Kanunu’nun 42/6.maddesi uyarınca, kooperatife ait taşınmazın satılabilmesi için kooperatif genel kurulunun bu konuda karar almasının gerekli olmasına ve böyle bir kararın varlığının, alıcı üçüncü kişi ile yapılacak satış sözleşmesinin geçerlilik koşulunu oluşturmasına göre …
 
 ## Yargıtay HGK 2008/375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76746400)
 
 Davalının hissedar olduğu kooperatife ilişkin aidatların davacı tarafından ödendiği, davalı adına olan kooperatif hissesinin bilahare davacı kocaya geçtiği ve onun tarafından üçüncü kişiye satıldığı, ancak davalı E..Ö.. (D..) tarafından, eşi H..Ö..ün başkanı olduğu kooperatife ve hisseyi satın alan üçüncü kişiye karşı açılan Burhaniye Asliye Hukuk Mahkemesinin 1997/68 esas, 1999/219 karar sayılı dava sonunda, hisse devrinin Kooperatifler Kanununun 19. maddesine aykırı olması nedeniyle geçerli olmadığı, bu nedenle üçüncü kişiye satışın da geçerli olmadığı gerekçesiyle davanın kabulüne, davacı E.. O..'ün kooperatif üyesi olduğunun tespitine, üçüncü kişi adına kayıtlı olan tapunun iptali ile davacı adına tesciline karar verildiği, kararın 21.9.2000 tarihinde kesinleştiği anlaşılmaktadır. Davacı, davalı ile evli iken kendisi adına kayıtlı kooperatif hissesinin iptali sonucu iade etmek zorunda kaldığını, kooperatife yükümlülüklerin kendisi tarafından yerine getirildiğini ileri sürerek kooperatif hissesinin raiç bedeli 10.000.000.000 TL.nın tahsilini istemiştir.
 Dava katkı payından dolayı alacak istemine ilişkin olup davacının evlilik birliği devam ederken çalıştığında tereddüt bulunmadığı ancak davalının da ailesinin maddi olanaklarının iyi olduğu, bankadan kredi çektiği ve dikiş dikmek suretiyle gelirinin de bulunduğu dosyadaki belge ve delillerden anlaşılmaktadır. Böyle olunca mahkemece davalının aile bütçesine katkısıyla dava konusu taşınmaz hissesinin alınmasında katkısının ne olabileceği konusunda taraf delilleri toplanıp araştırılıp gerektiğinde bilirkişi vasıtasıyla katkı oranı ve miktarı belirlenerek sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir. .. ) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
@@ -178,6 +200,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay 12. HD 2023/4573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933484800)
+
 Melikgazi Tapu Müdürlüğünden gelen 12.06.2023 tarihli yazı cevabı ekinde bulunan tapu kayıtlarının incelenmesinden, toplu ipoteğe konu olup asıl borçlu kooperatif adına kayıtlı bir kısım taşınmazlar ile ferdileşme sonucu üçüncü kişilere devri yapılan bir kısım taşınmazlardaki ipoteğin takip tarihi itibariyle devam ettiği, ancak bu taşınmazlar hakkında TMK'nın 873/3 maddesi uyarınca takip başlatılmadığı anlaşılmıştır.
 
 …
@@ -185,6 +209,8 @@ Melikgazi Tapu Müdürlüğünden gelen 12.06.2023 tarihli yazı cevabı ekinde 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985072200)
 
 Davalı vekili cevap dilekçesinde özetle; davalı kooperatif ile davacı arsa sahibi arasında akdedilen arsa payı karşılığı inşaat sözeşmesine göre davacının paydaşı olduğu 28800 ada 5 parselde bulunan 66,5 m² hisseli arsasına karşılık kendisine yapılacak inşaattan 0,49 oranında daire payı verileceğini kararlaştırıldığını, belirleyeceği bedeli bir daire verilmesine yeterli arsa payı olmayan arsa sahiplerinin kooperatife ödemesi halinde eksik arsa payının tamamlanabileceğini ancak arsa sahiplerinin bu hakkını devirden itibaren 1 yıl içinde kullanmaları gerektiğini, belediye hissesinin kooperatife 04.06.2014 tarihinde devredildiğini, davacının devirden yaklaşık 4 yıl sonra eldeki davayı ikame ettiğini, davacı ve diğer arsa sahiplerinin dava konusu taşınmazdaki paylarını dava dışı ...'e devrettiklerini ve 30.08.2019 tarihinde düzenlenen ibraname ile davalıyı ibra ettiklerini savunarak, davanın reddini istemiştir.
 
@@ -202,6 +228,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 15. HD 2019/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491551400)
+
 Asıl ve birleşen ... Asliye Hukuk Mahkemesi’nin 2014/507 Esas sayılı dosyasında davalılardan ...’ın davalı yüklenici kooperatif yanında .... 2. Noterliği’nde imzalanan 06.02.207 gün, 666 yevmiye nolu Düzenleme Şeklinde Gayrımenkul Satış Vaadi ve Kat Karşılığı İnşaat sözleşmesini müşterek ve müteselsil borçlu olarak imzaladığı, bu sözleşmeden kaynaklanan arsa sahiplerinin alacaklarına karşı kooperatif ile birlikte borç altına girdiği ve taraflar arasında kefalet ilişkisi bulunmadığından asıl ve birleşen ... Asliye Hukuk Mahkemesi’nin 2014/507 Esas sayılı dosyasında davalı ...’ın davalı kooperatif ile birlikte sorumlu tutulması gerekirken hukuki nitelendirmenin adi kefalet ilişkisi olarak yapılması nedeni ile hakkında davanın reddine karar verilmesi doğru olmamıştır.
 
 Arsa sahipleri adına kayıtlı iken şuyulandırma sonucu 159 ada 5 parsel numarasını alan ve 2. kez şuyulandırma görerek oluşan parsellerden 225 ada 2 parsel numarasını alan arsa, davalı kooperatif tarafından dava dışı 3. kişiye satılmıştır. Arsa sahipleri bu taşınmazda inşaat yapılmış olsaydı kendilerine düşecek bağımsız bölümlerin bedellerini inşaat yapılmadığı ve arsa satıldığından talep edemezler ise de; çoğun içerisinde az da vardır ilkesi uyarınca bu parselin satış bedelinden arsa payına düşecek kısımları talep edebileceklerdir. Satılan taşınmaz ile ilgili arsa paylarına göre davacıların isteyebilecekleri miktarın tespit edilip hüküm altına alınması gerekirken inşaat yapılmayan taşınmazda varsayıma dayalı olarak hesaplama yaparak arsa sahiplerine düşecek bölümlerin değerine göre tazminat belirleyen bilirkişi raporuna göre karar verilmesi de usul ve yasaya aykırı olmuştur.
@@ -211,6 +239,8 @@ Arsa sahipleri adına kayıtlı iken şuyulandırma sonucu 159 ada 5 parsel numa
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. ve 3. bent uyarınca davacıların, 4. bent uyarınca tarafların temyiz itirazlarının kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/3001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426625600)
 
 Davacı vekili, arsa sahibi müvekkili ile davalı kooperatif arasında imzalanan arsa payı karşılığı inşaat sözleşmesine göre davalı kooperatifin edimini eksik yaptığını ve sözleşmeye göre paylaşıma aykırı davranarak...... parselde kayıtlı taşınmaz üzerindeki 2. ada a blok 5 nolu daireyi davalı ... adına muvazaalı olarak herhangi bir bedel alınmaksızın devrettiğini ileri sürerek, dava konusu taşınmazın tapu iptalini ve müvekkili adına ... adına olan tapu kaydının iptali ile davacı adına tapuya tescilini, talebinin reddi halinde ise fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 tl'nin 13.11.2012 temerrüt tarihinden tahsil tarihine kadar temerrüt faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -232,6 +262,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/7212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202116400)
+
 Davalı arsa maliki ... vekili, müvekkilinin yüklenici ile yapmış olduğu arsa payı karşılığı inşaat sözleşmesini feshettiğini, yüklenicinin feshe ilişkin ihtarnameye herhangi bir cevap vermediğini, bu tarihten sonra da inşaata devam etmediğini savunarak, davanın reddini istemiştir.
 
 …
@@ -247,6 +279,8 @@ Diğer yandan, asıl davada, yüklenici kooperatif tarafından, sözleşmeye day
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, taraf vekillerinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, taraf vekillerinin temyiz itirazlarının kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/21377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103268700)
 
 Davacı,dava dışı Kırklareli Barajı Sulama Kooperatifinin tasarrufunda bulunan suyu,2.5.2011 tarihli taahhütname ile çeltik ekimi yapmak üzere kullanma hakkını aldıklarını, davalının bu suyu çeltik ekimi için çiftçilerine kullandırdığı halde, bedelini ödemediğinden bahisle, 7.050 TL nin avans faizi ile tahsiline karar verilmesini talep etmiştir.
 

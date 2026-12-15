@@ -52,6 +52,8 @@ evraklarının da celp edilmediği) anlaşılmakla birlikte yukarıda belirtilen
 
 ## İstanbul BAM 44. HD 2026/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209592800)
+
 Davalı .... Şti.
 
 …
@@ -78,6 +80,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 9. HD 2026/711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202994700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -89,6 +93,8 @@ Bu nedenle hükme esas alınan aktüerya raporunda hesaplamanın TRH 2010 Yaşam
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203968500)
 
 Aldırılan raporda, çekteki keşideci imzanın ...'a eli ürünü olmadığı, takliden atılmış imza niteliğinde olduğu belirtilmiştir.Senetteki imzanın borçluya ait olduğunun ispat külfeti senet elinde olup, takibe başlayan ve imzanın borçluya ait olduğunu iddia eden alacaklıya aittir.
 (HGK 26/04/2006 tarih, 2006/12-259 E., 2006/231 K. sayılı kararı) Bu durumda “imzanın sahte olması” iddiası senedin hükümsüzlüğüne yönelik olup, her hamile (iyiniyetli olsa dahi) karşı ileri sürülebilen mutlak def’i olarak kabul edilmektedir.Yargıtay kararlarına göre, çekte sahtecilik iddiasının mutlak defi olarak herkese karşı sürülebileceği, burada ispat yükünün çekteki imzanın davacıya ait olduğunu iddia eden tarafa ait olacağı, somut olayda mahkemece alınan raporda incelemesi yapılan mukayese belge ve imza örneklerinin senet keşide tarihine yakın tarihlere ait oldukları, beyaz ışık ve değişik açılarda verilen ışık ışınları, yüksek çözünürlük (scanner) tarayıcı, bilgisayar analiz programları kullanılarak, grafolojik, grafometrik ve kaligrafik esaslar dahilinde yapılan mukayeseli inceleme yapıldığı, imzanın genel kabul görmüş karakteristik tanı unsurlarından; işleklik derecesi, alışkanlıklar, tersim biçimi, istif, doğrultu, seyir, hız ve baskı derecesi bakımından değerlendirildiği, bilirkişi raporlarının teknik yeterliliğe haiz ve dosya kapsamına uygun oldukları bu sebeple bu yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.Yerleşmiş Yargıtay uygulamaları uyarınca Adli
@@ -103,6 +109,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 30/11/20
 
 ## Ankara BAM 27. HD 2026/543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208544500)
+
 Noterliği aracılığıyla 24.12.2018 tarih ve 19274 yevmiye numaralı ihtarnamesi ile gönderdiği ve sayılan hususlarda davalı borçlu Şirkete ihtarat yapılmışsa da davalı borçlu Şirketin yine herhangi bir ödeme yapmadığı, davalı tarafın "doğal gaz hattının imalatını sözleşmeye uygun şekilde eksiksiz ve ayıpsız bir şekilde yaptığı, onun öncesinde herhangi bir şekilde kendisine uyarı verilmediği" şeklindeki beyanların gerçeği yansıtmadığı, yargılama sürecinde, tanzim olunan 03.11.2020 tarihli bilirkişi raporunda müvekkil ile davalı taraf ticari defterlerinin incelendiği, kayıtların birbirini tutup tutmadığının kontrol edildiği, taraflarınca düzenlenen iade faturası ve dosya incelemesinde yapılan işin kusurlu olduğuna dair tutulan tutanağın tespit edildiği, raporun sonuç kısmının 9. maddesiyle, davalı tarafından yapılan işlerin hatalı ve kusurlu olduğunun tespitinin defter incelemesi yapan bilirkişinin uzmanlık alanına girmediği ve ayrı bir uzmanlık gerektirdiği ve bu hususta ayrıca inceleme yapılması gerektiğinin bildirildiği, ne var ki davanın esasını oluşturan ayıplı ifa iddiasına ilişkin olarak uzman bilirkişiden rapor alınmaksızın hüküm tesis edildiği; söz konusu eksikliğin, 2024/375
 Esas sayılı dosyada da giderilmediği ve bu suretle eksik incelemeye dayalı olarak yeniden hatalı hüküm kurulduğu, Başkent Doğalgaz Dağıtım Gayrimenkul Yatırım Ortaklığı İşletme Direktörlüğü'nün GM-2021-50001011-622.03-E.24044 Sayı ve 2020/64 Esas Konulu "İlgi müzekkerenize konu Ankara Fen Lisesine ait ...-BB-0 numaralı adres için ... Mimarlık Mühendislik Dış Ticaret Ve Sanayi Limited Şirketi tarafından sunulmuş herhangi bir proje kaydının bulunmadığı, Yazımız tarihi itibari ile sistemlerimizde ... Mimarlık Mühendislik Dış Ticaret Ve Sanayi Limited Şirketi unvanı ile kayıtlı sertifikalı herhangi bir firmamızın bulunmadığı, İlgili adres için kazan tadilat projesinin; sertifikalı ... Mühendislik İth. İhr. Taah. Tic. Ltd.
 
@@ -112,6 +120,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince es
 
 ## İstanbul BAM 44. HD 2026/457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202233500)
+
 Sınıflarda tescilli sahibi olduğu davaya konu el konulan ürünlerin bilirkişi raporuna göre taklit ürünler olduğu, aynı zamanda el konulan ürünlerin prezervatif olması sebebiyle insan sağlığını tehlikeye atabilecek nitelikte ürünlerde olduğu, bilirkişi raporlarına göre ürünlerin taklit olduğu belirtildiğinden bu husus mahkemenin uzmanlık alanı dışında olduğundan bu yönüyle bilirkişi raporlarının gerekçeli ve hükme elverişli olması karşısında mahkemece tecavüzün varlığı hususunda mahkemece hükme esas alındığı davalının savunmalarının değerlendirilmesi bakımından ise davalı tarafından davaya konu ürünleri dava dışı ... firmasından sipariş etmediğini, firmacı yanlış ürün gönderildiğini iddia etmiş ise de buna ilişkin sadece 10/02/2022 tarihli Mersin Gümrük Müdürlüğüne yazılmış dilekçeyi delil olarak sunmuş fakat dava dışı ... firması ile ilgili başka bir ürün siparişi verdiği ve ürünün yanlış gönderildiğine dair herhangi bir yazılı delil sunmadığı, davaya konu ürünlerin Gümrük Müdürlüğüne teslimi ile birlikte tecavüz fiilinin gerçekleştiği, davalının bu tarihten sonraki iadeye ilişkin taleplerinin delillendirilmediği gibi soyut iddialar olup kanıtlanamadığı, bu sebeple itibar
 edilmediği, davaya konu ürünlerin davalı şirket adına gönderildiği, diğer davalı ...'ın da davalı şirket yetkilisi olması sebebiyle tecavüz eyleminden sorumlu olduğu, yine davaya konu ürünlerin prezervatif ürünler olup insan sağlığını doğrudan etkileyebilecek nitelikte taklit olması halinde insan sağlığına zarar verebileceği, ürünler üzerinde davacıya ait markaların bulunması, sebebiyle bu durumun davacının marka hakkına yönelik itibar kaybına yol açabileceği, davacı tarafından SMK 149. Maddesi uyarınca manevi tazminat talebinde bulunabileceği, ürünlerin sayısı, niteliği, tarafların sosyal ekonomik tespit tutanağı da dikkate alınarak davacı tarafça talep edilen 10.000,00 TL manevi tazminatın da dosya kapsamına uygun olduğu bu sebeple manevi tazminat yönünden de davanın kabulüne" karar verilmiştir.Davalı ... Vekili İstinaf Dilekçesinde Özetle;
 
@@ -120,6 +130,8 @@ edilmediği, davaya konu ürünlerin davalı şirket adına gönderildiği, diğ
 Usûl ve yasaya uygun İstanbul Anadolu 2. Fikri Ve Sınai Haklar Hukuk Mahkemesi'nin 05/10/2023 tarih ve 2022/72 E., 2023/205 K. sayılı kararına karşı Davalı ... vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198870400)
 
 Davalı vekili cevap dilekçesinde; huzurdaki davada ispat yükünün davacıda olduğunu, yangın sigortalı işyerinde meydana geldiğinden işyerinin elektrik tesisatına ilişkin hususların tespitinin gerekli ve zorunlu olduğunu, hasar fotoğraflarından işyeri elektrik tesisatının hasarlı olduğunun anlaşıldığını, elektrik tesisatının yönetmeliğe uygunluğu ve kaçak akım rölesi bulunup bulunmadığı dahi belli değil iken müvekkiline kusur atfedilemeyeceğini, müvekkilinin dondurma ve buzkrem ürünlerinin satışı ile iştigal ettiğini ve bir derin dondurucu üreticisinden dolapları satın alarak satış noktalarına ariyeten bıraktığını, dondurma dolabının üretimden kaynaklı ayıplı olduğunun davacı tarafından ispatının zorunlu olduğunu, ancak bu iddianın da gerçeklikten uzak olduğunu, zira dolabın hiçbir arızası olmadan uzun süre sigortalının marketinde çalışır vaziyette bulunduğunu, davacının gerçek zararı ispatla yükümlü olduğunu, yangının dolaptan kaynaklandığına ilişkin maddi bulguya dayalı bir tespitin bulunmadığını, yangının çıkış nedeninin kesin olarak belirlenebilmesi için iş yeri elektrik tesisatının Elektrik İç Tesisleri Yönetmeliğine uygun olması yasal bir zorunluluk olduğunu, oysa itfaiye
 raporu, ekspertiz raporu ve davacı tarafından aldırılan tespit raporunda bu yöne ilişkin bir tespit ve değerlendirme olmadığını dava konusu olayda müvekkiline yüklenebilecek herhangi bir kusur bulunmadığını belirterek davanın reddine karar verilmesini savunmuştur.
@@ -142,6 +154,8 @@ Ancak Dairemizce kararın bu sebeple kaldırılıp yeniden hüküm tesis edilmes
 
 ## İstanbul BAM 12. HD 2026/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194082300)
+
 Levha ile kapatılmış olması, 24 saat güvenlik görevlisi bulunması ve gece aydınlatma yapılması gerektiği şeklinde belirtilmiştir. İkinci raporundaki güvenlik uzmanı bilirkişi tarafından, bu kloza göre yeterli güvenlik önlemlerinin alındığı tespiti yapılmıştır. Davalının savunmasını dayandırdığı olay yerindeki görevlilerin işvereni olan şirket ile inşaat yüklenicisi dava dışı şirket arasında danışmanlık ve gözetim hizmeti sözleşmesi bulunduğu, sözleşmede gözetim hizmeti verecek şirketin hırsızlığın önlenmesi hususunda yükümlülük üstlendiği görülmüştür. Bu nedenle görevlilerin işvereni şirket ile davacı arasında menfaat çatışması bulunduğundan, görevlilerin olay yerinde yeterli aydınlatma olmadığı yönündeki beyanlarına benimsenmediği gibi davalı bu hususta objektif bir delil sunmamıştır. Bu nedenle ikinci bilirkişi heyetinin tespitlerinin yerinde olduğu kabul edilmiştir. İlk bilirkişinin uzmanlık alanının sadece sigorta olduğu gözetildiğinde, ilgili uzmanlardan oluşan ikinci bilirkişi raporuyla esasen çelişki arz etmediği anlaşılmıştır.Aynı sebeple elektrik mühendisi bilirkişinin zarar tutarına ilişkin kadri maruf tespiti de hükme yeterli bulunmuştur.
 21/07/2020 olay tarihi ve 14/07/2021 dava tarihi itibariyle TTK'nın 1420. maddesindeki 2 yıllık zamamaşımı dolmamıştır.Davalı, davaya konu çalınmış mallar üzerinde dava dışı bankanın dain-i mürtehini bulunduğu hususunda delil sunmadığından ve aksi yönde bir tespit bulunmadığından, sigortalı davacının aktif husumetinin bulunduğu anlaşılmaktadır.Yine muafiyetin olay tarihindeki kurdan hesaplanmasında; TTK 1472'ye göre temerrütün 05/09/2020 tarihinde oluştuğundan bu tarihten ve işin mahiyeti gereği avans faiz uygulanmasında ve kabul edilen davada davalı aleyhine hükmedilen yargılama giderleri ile vekalet ücretinde hata bulunmadığı görülmüştür.
 
@@ -150,6 +164,8 @@ Levha ile kapatılmış olması, 24 saat güvenlik görevlisi bulunması ve gece
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196473600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 14/03/2023 tarih ve 2022/209 Esas - 2023/272 Karar sayılı kararında;"...... İstanbul Bölge adliye Mahkemesi 13.Hukuk Dairesi'nin 2020/199 Esas 2022/238 sayılı ilamı doğrultusunda mahkememizce, tensiben davacı tarafa Ticari Şartlar Anlaşmasının not bölümünde belirlenen ...
 

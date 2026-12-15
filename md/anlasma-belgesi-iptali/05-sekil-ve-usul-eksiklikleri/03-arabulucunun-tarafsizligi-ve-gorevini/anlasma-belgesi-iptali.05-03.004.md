@@ -35,6 +35,8 @@ Tüm bu anlatılanlara göre somut olayda, dava açılmadan önce 05/06/2023 tar
 
 ## Sakarya BAM 3. HD 2026/818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203472400)
+
 Davacı vekili dava dilekçesinde, davacı şirkete ait 67 ... plakalı araç ile 22.08.2024 tarihli kazada, davalı ruhsat sahibi ...'a ait, diğer davalı ...'ın sürücüsü olduğu 54 ... plakalı ticari aracın çarpması nedeniyle aracın ağır hasar gördüğünü, değer kaybı meydana geldiğini, kazanın meydana gelmesinde davalı araç sürücüsünün %100 kusurlu olduğunu beyan ederek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 95.000,00 TL maddi tazminatın fatura tarihi olan 03.09.2024 tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesinde, zamanaşımı, görev ve yetki itirazları bulunduğunu beyan ederek davanın usul ve esastan reddini talep etmiştir.
@@ -56,6 +58,8 @@ usul ekonomisi gözetildiğinde; dava şartının yerine getirildiği kabul edil
 
 ## İstanbul BAM 8. HD 2026/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189376500)
+
 Davacı vekili dava dilekçesinde özetle; davalıya ait ... plaka sayılı aracın firari sürücüsünün kusuru ile meydana gelen 11/06/2018 günlü trafik kazasında, vekil edeni şirketin maliki bulunduğu ... plakalı aracın hasarlandığını, müvekkili aracında meydana gelen hasar bedelinin davalıya ait aracın ZMM sigortacısı tarafından karşılanmaması üzerine araç onarımının müvekkili tarafından gerçekleştirildiğini ve bunun için 6.531,30-TL ödeme yapıldığını, ayrıca vekil edeninin kaza neticesinde 400,00-TL kazanç kaybı ve 4.100,00-TL değer kaybı zararına uğradığının da yaptırmış oldukları ekspertiz incelemesiyle belirlendiğini, müvekkilinin uğradığı zararın davalı tarafından giderilmesi gerektiğini, bu nedenle davalı aleyhine İstanbul 31.
 
 …
@@ -74,6 +78,8 @@ faaliyetini sona erdirir ve son tutanağı düzenleyerek durumu derhal adliye ar
 1/İstanbul 14. Asliye Ticaret Mahkemesi'nin 19/10/2021 gün ve 2019/685 Esas - 2021/898 Karar sayılı kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140848600)
 
 Davacı vekili dava dilekçesinde özetle; 03.08.2019 tarihinde, davacının eşi ...'nın, ... idaresindeki, davalı şirkete zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ... plakalı kamyonun kasasında seyir halinde iken alt geçitten geçildiği esnada kafasını geçide çarparak hayatını kaybettiğini belirterek fazlaya ilişkin hakkı saklı kalmak kaydıyla şimdilik 100,00 TL destekten yoksun kalma tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesi ile talebini 390.000,00-TL’ye yükseltmiştir.
 
@@ -98,6 +104,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-a-6 maddesi gereğince ka
 
 ## Ankara BAM 21. HD 2025/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140005300)
+
 Davalı; açılan davayı kabul etmediğini, yetki, görev, zamanaşımı, hak düşürücü süre, taraf ehliyeti, hukuki yarar yokluğu, iş bölümü, derdestlik ve husumet yönünden itirazlarını sunduklarını, açılan davanın öncelikle usulden reddi gerektiğini, aksi halde ise, emsal Milas 1.
 
 …
@@ -109,6 +117,8 @@ Davacı ... Kurumuna bağlı bulunan ... İşletmeleri (...) ile ...
 Davacı kurum tarafından, yukarıda hüküm bölümünde belirtilen söz konusu İş Mahkemesi ilamları ve arabuluculuk anlaşmaları uyarınca ödenen işçilik alacaklarına ilişkin tarafların sorumluluğunun kapsamının tespiti ile tayinini belirleyebilmek için öncelikle ... İşletmeleri , ... İşletmeleri ile ... İşletmelerinin, davalı ...'a devri ile ilgili düzenlemelerin, idari kararların ve varsa taraflar arasında imzalanan devir sözleşmelerinin incelenmesi gerekecektir.
 
 ## İstanbul BAM 9. HD 2024/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066551900)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -125,6 +135,8 @@ Buna göre arabuluculuk faaliyeti sonunda imzalanan anlaşma belgesinin taraflar
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033425900)
 
 Gerçek bir arabuluculuk süreci yürütülmediğini, görünüşte arabuluculuk tutanakları düzenlenmekle yetinildiğini, taraflar arasında müzakere yapılmadığını, müzakere yapıldığına dair tutanaklarda bir kayıt olmadığını, gerçek anlamda bir arabuluculuk süreci yürütülmediği için davanın kabulüne karar verilmesi gerekirken reddine karar verilmesine itiraz ettiğini, arabulucu görevinin gereği olarak gabinin varlığını fark etmesi üzerine sürece müdahale etmeli ve buna izin vermemesi gerektiğini, kaldı ki arabuluculuk görüşmelerinde zararın tespiti için herhangi bir rapor alınmamış soyut bir şekilde zararın tespiti yapıldığını, buradan da görüleceği üzere arabuluculuk süreci usul ve yasaya uygun olmadığını, asla kabul anlamına gelmemekle birlikte bu tutanağın geçerli olduğu bir an bile düşünüldüğü zaman tutanak ibra sözleşmesi niteliğinde olacağını, arabuluculuk sürecinden davacının bilgisi olmadığını, taraflar arabuluculuk sürecine usulünce davet edilmediğini, arabuluculuk süreci 6325 sayılı Yasa ve mevzuat hükümlerine uygun olarak yürütülmediğini, arabulucunun aydınlatma yükümlülüğünü dikkate alarak davacıya bilgi vermesi gerekeceğini, arabuluculuk son tutanağı da usul ve yasaya uygun
 olmadığını, tutanak usulüne uygun olmadığından 6325 sayılı Yasa ve çıkartılan yönetmeliğe aykırı olarak tanzim edildiği, hangi tazminat türü için ne kadar ödeme yapıldığı muallakta bırakıldığı, gerçek anlamda bir arabuluculuk sürecinin yürütülmediği de dikkate alınarak arabuluculuk tutanaklarının iptali gerektiğini belirterek istinaf yasa yoluna başvurmuştur. HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda: Dava, 10.09.2020 tarihli ve ... sayılı arabuluculuk tutanağının iptali ile tazminat istemine ilişkindir.
@@ -179,6 +191,8 @@ dosya içeriği ve toplanan delillere göre manevi tazminat tutarlarının müte
 Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2021/1200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670263600)
 
 389/1'de yer alan tehlikenin oluştuğunu, yaklaşık ispatın yerine getirildiğini belirterek kararın ortadan kaldırılmasına, davanın kabulü ile taşınmazın bağımsız bölümleri üzerine ihtiyati tedbir talebinin kabulüne karar verilmesini talep etmiştir.
 Davalı vekili istinaf cevap dilekçesi ile; taraflar arasında düzenlenen 09.09.2020 tarihli protokol ve 10.09.2020 tarihli arabuluculuk anlaşma belgesi sonrasında davanın konusuz kaldığını, müvekkilinin, arabuluculuk anlaşma metni kapsamında üstlendiği tüm edimleri yerine getirdiğini; davacı tarafın, 05.01.2021 tarihli dilekçesi ile arabuluculuk anlaşma tutanağını kabul ettiğini; davacının 05.01.2021 tarihli dilekçesindeki beyanının bağlayıcı olduğunu; müvekkilinin, arabuluculuk anlaşması ile üstlendiği edimlerinin tamamını ifa ettiğini; bu kapsamda, anlaşmada devretme yükümlülüğüne girdiği taşınmazları davacıya veya davacıya iş yapan taşeronlara, davacının yazılı onayı ile devrettiğini; davacının müvekkiline vermiş olduğu 12 adet talimat-makbuz müvekkilinin protokol ve arabuluculuk anlaşma belgesinin gereklerini ifa ettiğini gösterdiğini; dava konusu ihtilafın bütün boyutlarının anlaşma ile çözüme kavuşturulduğunu belirterek davacı tarafın istinaf talebinin reddini talep etmiştir. 6100 sayılı HMK'nın 313/1 maddesine göre;

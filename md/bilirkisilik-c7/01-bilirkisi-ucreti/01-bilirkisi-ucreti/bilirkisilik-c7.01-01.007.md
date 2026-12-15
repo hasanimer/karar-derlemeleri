@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2013/3907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/257681000)
+
 Mahkemece, davacının davasını kanıtlamasına imkân tanınması için 03.10.2011 tarihli oturumda ... ve M...Bakanlığı ...Komutanlığı'na yazılacak yazı cevaplarının gelmesinden sonra bilirkişi incelemesi yapılmasına karar verilmiş, bilirkişi ücretinin yatırılması için davacı tarafa 15 günlük kesin süre verilerek, verilen kesin süre içerisinde masraf yatırılmaması halinde bilirkişi incelemesine ilişkin delilden vazgeçilmiş sayılacağı ve davanın mevcut delil durumuna göre karara bağlanacağı davacı tarafa ihtar edilmiştir. Davacı taraf,...Kurumu ve ...
 
 …
@@ -35,6 +37,8 @@ Kural olarak, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 94. maddesi uyarınca,
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulüyle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/1055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/242990900)
 
 Dava, haksız eyleme dayalı maddi tazminat istemine ilişkindir.
 
@@ -54,6 +58,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 7. HD 2013/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/242849400)
+
 Davacı ..., muris .... (....) ......'ın tek mirasçısının ... olduğunu öne sürerek mirasçılık belgesi verilmesini talep etmiştir.
 
 Mahkemece yapılan yargılama sonucunda; 6100 Sayılı HMK'nun 120. madde uyarınca davacı tarafa taraf adedinin 5 katı tutarında 60.00 TL. davetiye gideri, 205.00 TL. keşif gideri, 50.00 TL sair giderler, 150.00 TL. bilirkişi ücreti olmak üzere 465.00 TL'yi yatırması amacı ile iki haftalık kesin süre verildiği halde davacı tarafından yatırılmadığı gerekçesiyle HMK'nun 114. maddesi gereğince davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -66,11 +72,15 @@ Hal böyle olunca; eldeki davanın açılış tarihi gözetildiğinde tarifede y
 
 ## Yargıtay 12. HD 2013/104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55466100)
+
 İİK'nun 170. maddesinin üçüncü fıkrasının ilk cümlesine göre; "İcra mahkemesi 68/a maddesinin dördüncü fıkrasına göre yapacağı inceleme sonunda, inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir." Senetteki imzanın borçluya ait olduğunu ispat külfeti senet elinde olup, takibe başlayan ve imzanın borçluya ait olduğunu iddia eden alacaklıya aittir (HGK'nun 26.04.2006 tarih 2006/12-259 E, 2006/231 K. sayılı kararı). Bu konuda borçluya süre verilmek sureti ile sonuca gidilemez. Mahkemece yapılacak iş, alacaklıya bilirkişi ücretini yatırması için usulüne uygun kesin süre vermek ve oluşacak sonuca göre hüküm kurmaktan ibaret olup, ispat külfeti kendisinde olmayan borçluya süre verilip daha sonra da bilirkişi ücretinin yatırılmaması ve imza örneklerinin sunulmaması nedeni ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/31865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57084400)
 
 Adalet Bakanlığı'nca çıkarılan ve 30.09.2011 tarihli 28070 sayılı Resmi Gazetede yayımlanan gider avansı tarifesinin 3. maddesinde; "Davacı, bu tarifede gösterilen gider avansını dava açarken mahkeme veznesine yatırmak zorundadır. Gider avansı her türlü tebligat ve posta ücretleri, keşif giderleri, bilirkişi ve tanık ücretleri gibi giderleri kapsar" hükmü yer almakta olup, tarifenin 4. maddesinde dava açılırken davacının ödemesi gereken avanslar gösterilmiştir. 4. maddenin (ç) bendinde, dava dilekçesinde bilirkişi deliline dayanılmış olması halinde Bilirkişi Ücret Tarifesinde davanın açıldığı mahkeme için öngörülen bilirkişi ücreti de yer almaktadır.
 
@@ -80,17 +90,23 @@ SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2012/28015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57599700)
+
 Somut olaya bakıldığında, mahkemece 25.10.2011 tarihli celse ara kararında, şikayetçi borçlu belediyeye bilirkişi ücretini yatırması için kesin süre verildiği ve verilen süre içerisinde bilirkişi ücreti yatırılmadığından ispatlanamayan davanın reddine karar verilmiş ise de, ara kararının verildiği 2.10.2011 tarihi itibariyle 6100 Sayılı HMK yürürlüğe girmiş olup, derhal uygulanırlık ilkesi uyarınca somut olayda da uygulanması gerekmektedir.
 
 Bu durumda mahkemece HMK'nun 120. maddesi gereği bilirkişi ücretini de kapsayacak şekilde gider avansı tarifesinde belirlenen tutarı yatırması için şikayetçi borçluya kesin süre verilmesi, verilecek süre içerisinde gider avansının yatırılmaması durumunda ise HMK'nun 115. maddesinin 2. fıkrası gereğince davanın usulden reddine karar verilmesi gerekirken yazılı gerekçe ile davanın esastan reddi yönünde hüküm tesisi isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2012/22599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61905200)
+
 Ayrıca alacaklı geçmiş günler faizi olarak %52,5 oranında faiz istemiş, bunu da sözleşmeye dayandırmışsa da alacaklının dayandığı genel kredi sözleşmesinde takip konusu senede açıkça bir atfın olmadığından alacaklı ancak 3095 sayılı yasanın 2.maddesi uyarınca avans faizi isteyebilir. Anılan faiz hesabı da hakim tarafından basit bir hesaplama ile belirlenebilecekken bu konuda borçlulara bilirkişi ücretinin yatırılması için kesin süre verilerek sonuca gidilmesi isabetsizdir.
 
 SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 10. HD 2012/12030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129048800)
 
 Dava, işyerinde geçirdiği rahatsızlığın iş kazası olduğunun tespiti istemine ilişkindir.
 
@@ -110,6 +126,8 @@ S O N U Ç: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA 
 
 ## Yargıtay 4. HD 2012/6964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501894000)
+
 Davacı, davalı sürücünün neden olduğu ...... kazasında yaralandığını ve sakat kaldığını ileri sürerek uğradığı maddi ve manevi zararın ödetilmesini istemiştir.
 
 Davalı, usul ve esas yönden davanın reddi gerektiğini savunmuştur.
@@ -126,11 +144,15 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peş
 
 ## Yargıtay 12. HD 2012/5545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63876600)
+
 İİK.nun 170/3.maddesi uyarınca, icra mahkemesi, 68/a-4. fıkrasına göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir. TMK.nun 6. maddesine göre taraflardan her biri iddiasını ispata mecburdur. İmzaya itirazda ispat külfeti alacaklıya aittir (HGK.nun 20.4.2006 tarih ve 2006/12-223 E.¬2006/235 K.sayılı kararı). Diğer bir deyişle alacaklı, takip dayanağı bonoda keşideciye atfen atılan imzanın onun eli ürünü olduğunu, itiraz halinde ispat etmek zorundadır. İspat yükünü ters çevirecek bir uygulamaya gidilemeyeceğinden, alacaklı yerine borçlu tarafa kesin süre vermek suretiyle yazılı şekilde sonuca gidilmesi doğru değildir. Bu durumda mahkemece, yukarıda belirtilen Hukuk Genel Kurulu kararı da dikkate alınarak, alacaklıya söz konusu bilirkişi ücretinin yatırması için kesin süre tanınmalı, ondan sonra oluşacak sonuca göre bir karar verilmelidir. Eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2011/2497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790274200)
 
 Davacı vekili, müvekkiline ait ticari araca, davalının malik/sürücüsü olduğu aracın tam kusurlu çarpması sonucu hasarlandığını belirterek, hasar bedeli, değer kaybı ve kazanç kaybı olmak üzere toplam 8.500.00 TL ile 258.00 TL tespit giderinin, olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -150,6 +172,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, davalının mirasçıla
 
 ## Yargıtay 19. HD 2010/8963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816805900)
+
 Mahkemece davalının kefil olup kefalet limiti ve kendi temerrüdünün hukuki sonuçlarından sorumlu olduğu, kefalet limitinin gösterilmediği, ilk sözleşmede kredi limiti 25.000.000 TL olduğu için takibin 25.00 TL üzerinden devamı gerektiği, asıl borçlunun geçici 5. maddeden yararlanmak için davacı bankaya başvuruda bulunmadığı, icra takip dosyasında davalının 25.00 TL’ye itirazının iptaline, % 40 icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
 …
@@ -160,6 +184,8 @@ SONUÇ : Yukarıda (1) sayılı bentte sayılan nedenlerle taraf vekillerinin di
 
 ## Yargıtay 15. HD 2010/4002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775238800)
+
 HUMK'nın 275. maddesi hükmü uyarınca mahkeme çözümü özel veya teknik bir bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir. Gerçeğin belirlenebilmesi için gerekli görülmesi halinde hakim, yeniden bilirkişi incelemesi yaptırabilir (HUMK 284. madde). Özetle açıklanan hukuksal çerçevede somut olaya dönüldüğünde mahkemece, bilirkişi incelemesi yapılmasına karar verilmiş olması doğrudur. Bilirkişi ücretinin takdirinde de hakim yetkilidir (HUMK 285. madde). Nevar ki; HUMK'nın 163. maddesi hükmü gereğince, kesin süreden söz edilebilmesi için ara kararında taraflarca yapılması gereken işler ayrıntılı bir şekilde belirlendikten sonra, ara kararının yerine getirilmemesi durumunda ne gibi işlem yapılacağının da usulünce taraflara duyurulması gerekir. Mahkemenin keşif yapılmasına ilişkin ara kararı incelendiğinde, HUMK 163. madde hükmüne uygun olmadığı sonucuna varılmaktadır. Çünkü, sözü edilen kararda keşif için gerekli keşif ücreti gösterilmediği gibi, mahkeme heyetinin ücreti tutarı ve tebligat masrafı da açıklanmamıştır. O halde, davacının mükellefiyet ve sorumluluklarının sınırını açıkça göstermeyen bir ara kararına dayanarak dava reddedilemez.
 Hakim, davayı en az giderle ve en kısa zamanda çözmek zorundadır (Anayasa 141/3 madde, HUMK 77. maddesi). Bu emredici hukuk kuralı gözetilerek mahkemece keşif yapılmalı; bilirkişi incelemesi yaptırılmalıdır.
 
@@ -168,6 +194,8 @@ Hakim, davayı en az giderle ve en kısa zamanda çözmek zorundadır (Anayasa 1
 SONUÇ: Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulüne, kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830757700)
 
 Davacı, davalıdan murisinden intikal eden taşınmazın tamamını satın alıp bedelini ödediğini, kadastro tesbitine itiraz davasında 1/3 hissenin adına tesciline karar verildiğini ileri sürerek 2/3 hissesine karşılık gelen şimdilik 5.001 YTL.nin faizi ile ödetilmesine karar verilmesini istemiştir.
 
@@ -185,6 +213,8 @@ SONUÇ:Yukarıda açıklanan gerekçelerle kararın davacı yararına BOZULMASIN
 
 ## Yargıtay 12. HD 2008/19124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69693000)
+
 Somut olayda bononun vade tarihinden takip tarihine kadar talep edilebilecek işlemiş faiz miktarının hesaplanması ve takip tarihinden sonrası için işleyecek faiz oranının belirlenmesi hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile ve basit bir hesaplama ile mümkün olup çözümü özel ve teknik bir bilgiyi gerektirmemektedir. Mahkemece anılan konuda bilirkişi incelemesine karar verilmesi ve hakkın zayi olması gibi ağır bir müeyyideye bağlanan kesin süre tayin edilmesi yukarıda açıklanan yasa hükümlerine uygun değildir.
 
 O halde, 3095 Sayılı Kanunun 4/a maddesi gereğince Devlet Bankalarının Amerikan Doları ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranları Merkez Bankasından sorulup şikayet konusu işlemiş faiz miktarı ve işleyecek faiz oranı Hakimlikçe denetlenerek sonucuna göre bir karar verilmesi gerekirken bilirkişi ücreti yönünden kesin süreye uyulmadığından bahisle istemin reddi isabetsizdir.
@@ -193,17 +223,23 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2008/8567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72102200)
+
 Dairemizin yerleşik içtihatlarında ve HGK'nun 26.04.2006 tarih ve 2006/12-259 E, -231 K.sayılı kararlarında da açıklandığı üzere imzanın borçluya ait olduğunu kanıtlama külfeti alacaklıya aittir. Bu durumda, mahkemece borçlu tarafından yatırılmayan bilirkişi ücretinin alacaklıya yatırtılarak gerekli incelemenin yaptırılarak sonuca gidilmesi gerekirken yazılı gerekçe ile itirazın reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/7621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73499600)
+
 Borçlu keşideci hakkındaki kambiyo senetlerine mahsus haciz yolu ile icra takibinde takibe dayanak yapılan senetlerin altındaki imzanın kendisine ait olmadığından bahisle imza itirazında bulunmuştur. Mahkemece borçluya verilen kesin sürede bilirkişi ücretini yatırılmadığından bahisle itirazı reddedilmiş ise de; borçlu vekili bilirkişi ücretinin süresinde yatırıldığını iddia etmiş ve 16.11.2006 tarihli 100,00 YTL'lik makbuz fotokopisini temyiz dilekçesine eklemiştir. Bu durumda hak zayiine meydan verilmemesi bakımından mahkemece borçlunun bilirkişi ücretini kendisine verilen 7 günlük kesin sürede yatırıp yatırmadığı araştırılıp sonucuna göre karar verilmesi gerekir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 15. HD 2007/7586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861597000)
 
 Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan takibe itirazın iptâli istemine ilişkindir.
 
@@ -216,6 +252,8 @@ SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davacının tüm, davalının d
 …
 
 ## Yargıtay 19. HD 2006/11610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912101400)
 
 Dava, satıştan kaynaklanan alacağın tahsili için girişilen icra takibine yönelik itirazın iptali ve icra inkar tazminatı talebine ilişkindir.
 

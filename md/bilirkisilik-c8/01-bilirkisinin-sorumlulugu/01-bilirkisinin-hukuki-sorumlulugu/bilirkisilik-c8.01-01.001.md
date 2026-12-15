@@ -24,6 +24,8 @@ Başvurucu Şirket; patentin hükümsüzlüğüne karşı aleyhine açılan dava
 
 ## Danıştay 10. D. 2022/6144 E., 2023/6084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047083300)
+
 24/11/2016 tarih ve 29898 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6754 sayılı Bilirkişilik Kanunu'nun 18. maddesi dayanak alınarak hazırlanan, 03/08/2017 tarih ve 30143 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Bilirkişilik Yönetmeliği'nin 89. maddesi ile 08/04/2012 tarih ve 28258 sayılı Resmî Gazete’de yayımlanan Bölge Adliye Mahkemesi Adli Yargı Adalet Komisyonlarınca Bilirkişi Listelerinin Düzenlenmesi Hakkında Yönetmelik ile 01/06/2005 tarih ve 25832 sayılı Resmî Gazete’de yayımlanan Ceza Muhakemesi Kanununa Göre İl Adli Yargı Adalet Komisyonlarınca Bilirkişi Listelerinin Düzenlenmesi Hakkında Yönetmelik'in yürürlükten kaldırıldığı, anılan mülga Yönetmelik'ler uyarınca bilirkişiliğe ilişkin iş ve işlemlere yönelik adli yargı ilk derece mahkemesi adalet komisyonu başkanlıklarına ait karar verme yetkisinin ise Bilirkişilik Kanunu ve Bilirkişilik Yönetmeliği uyarınca Adalet Bakanlığı bünyesinde oluşturulan ve yine Adalet Bakanlığınca temsil edilen bilirkişilik bölge kurullarına devredildiği anlaşılmaktadır.
 
 …
@@ -32,6 +34,8 @@ Dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 10. D. 2017/2400 E., 2022/3438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940636700)
+
 04/02/2011 tarih ve 27836 sayılı Resmî Gazete'de yayımlanan yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun "Bilirkişiye başvurulmasını gerektiren hâller" başlıklı 266. maddesinde, "Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Ancak genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukukî bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz. Hukuk öğrenimi görmüş kişiler, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu belgelendirmedikçe, bilirkişi olarak görevlendirilemez." hükümleri bulunmaktadır.
 
 6754 sayılı Bilirkişilik Kanunu'nun 18. maddesine dayanılarak hazırlanan 03/08/2017 tarih ve 30143 sayılı Resmî Gazete'de yayımlanan Bilirkişilik Yönetmeliği'nin "Tanımlar" başlıklı 4. maddesinde, "...f) Daire Başkanlığı: Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü bünyesinde kurulan Bilirkişilik Daire Başkanlığı,..." şeklinde tanımlanmış;
@@ -39,6 +43,8 @@ Dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin … tarih ve E:…
 "Bilirkişiliğe başvuru ve kabul şartları" başlıklı 38. maddesinde ise, "(1) Bilirkişilik başvurusunda bulunacak gerçek kişilerde aşağıdaki nitelikler aranır:...
 
 ## Danıştay 10. D. 2017/3245 E., 2022/3437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862426200)
 
 Aynı Yasa'nın 6.maddesinin 2. fıkrasının (d) bendinde, ''Bilirkişilik temel eğitimine ilişkin usul ve esasları belirlemek, eğitim verecek eğitim ve öğretim kurumları ile diğer kurumların niteliklerini belirlemek ve bunlara izin vermek, bu kurum ve kuruluşları listelemek ve elektronik ortamda yayımlamak.'' Bilirkişilik Daire Başkanlığının görevleri arasında sayılmıştır.
 
@@ -68,9 +74,13 @@ Bilirkişinin kasten veya ağır ihmal suretiyle düzenlemiş olduğu gerçeğe 
 
 ## Yargıtay 6. HD 2024/2885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086906000)
+
 Dava dosyası içindeki bilgi ve belgelere, kararın dayandığı delillerle Kanuna uygun gerektirici nedenlere ve özellikle Bölge Adliye Mahkemesince İlk Derece Mahkemesi sıfatıyla yapılan yargılamaya göre verilen kararda bir isabetsizlik olmadığının anlaşılmasına ve özellikle HMK’nın 285. maddesi hükmüne göre bilirkişinin hukuki sorumluluğunu doğuracak koşulların oluşmamasına göre davacı vekilinin yerinde olmayan bütün temyiz istemlerinin reddiyle kararın ONANMASINA, aşağıda yazılı harcın temyiz edenden alınmasına, 6100 sayılı Kanunun 372. maddesi hüküm uyarınca işlem yapılmak üzere dosyanın İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesine gönderilmesine, 24.09.2024 tarihinde kesin olarak oy birliğiyle karar verildi …
 
 ## Yargıtay 4. HD 2023/8351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000151400)
 
 Davacı vekili dava dilekçesinde; İstanbul 4. Asliye Hukuk Mahkemesi'nin 2015/248 Esas sayılı dosyasında müvekkili aleyhine açılan alacak davasında, bilirkişiden hesap raporu alındığını, bilirkişi tarafından raporda açık hesap hatası yapıldığını, fakat mahkemece bu raporun hükme esas alınarak müvekkili aleyhine tazminat ödenmesi yönünden karar verildiğini, bu kararın derecattan geçerek kesinleştiğini belirterek 6100 sayılı HMK’nın 285 inci maddesinde düzenlenen bilirkişilerin hukuki sorumluluğu nedeniyle 61.561,38 TL maddi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -88,6 +98,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/7350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003399500)
+
 Davacı asil dava dilekçesinde; cari hesaptan kaynaklanan nakdi ve gayri nakdi borcu olduğu iddiasıyla hakkında açılan davalarda düzenlenen bilirkişi raporlarının gerçeğe aykırı olduğunu ve bu nedenle zarara uğramasına neden olduklarını ileri sürerek raporların görevin kötüye kullanılarak gerekli belgeler olmaksızın düzenlendiğinin tespitini talep etmiştir.
 
 …
@@ -103,6 +115,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davacıya talebini
 Davacı asilin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989654700)
 
 Davacı vekili dava dilekçesinde özetle; Ankara 20 Asliye Hukuk Mahkemesinin 2010/231 E. Sayılı dosyasında davalılar ..., ... ve ... aleyhine Bodrum 2. Asliye Ceza Mahkemesinin 2004/368 E. sayılı dosyasına sundukları raporlarında bilinçli, kasıtlı ve mahkemeyi yanıltmak amacıyla hatalı tespit ve beyanda bulundukları, sanıkların beraat etmelerine ve yapılan inşaatların ayıplı kalmasına sebebiyet verdiklerinden bahisle maddi ve manevi tazminat talepli dava açtığını, 28.11.2011 tarih ve 2011/511 K. sayılı karar ile davanın reddine karar verildiğini, kararın Yargıtay 4.
 
@@ -120,19 +134,27 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 3. HD 2023/3242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980412400)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; davanın bilirkişinin hukuki sorumluluğundan kaynaklanan ve Devlet aleyhine açılan tazminat davası olduğu, bilirkişi raporunun ... kazasından kaynaklanan maddi ve manevi tazminat davasında alındığı anlaşılmıştır.
 
 ## Yargıtay 4. HD 2023/2737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947530800)
+
 Dosya içeriğine göre bilirkişinin hukuki sorumluluğuna dayalı manevi tazminat davasından kaynaklanan uyuşmazlığa ilişkin 10.000,00 TL manevi tazminat talebinde bulunulduğu, Bölge Adliye Mahkemesinin ilk derece mahkemesi sıfatıyla yaptığı yargılama sonucunda davanın reddine karar verildiği anlaşılmakla Bölge Adliye Mahkemesince reddedilen ve temyize konu edilen toplam miktar 10.000,00 TL olup Bölge Adliye Mahkemesinin karar tarihi olan 2020 yılı itibari ile kesinlik sınırı olan 72.070,00 TL’nin altında kalmaktadır.
 
 ## Yargıtay 4. HD 2022/16408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949409600)
 
 İlk derece mahkemesi olarak İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesince; davanın uzama sebebinin bilirkişinin geç rapor sunması veya yanlış rapor sunmasından değil, gerek asıl dosyaya iki kez birleşen dosya bulunması, birleşen dosyalardaki taraflar yönünden de mahkemesince ilgili bilirkişiden yeniden rapor aldırılması bunun haricinde davalı tarafın ıslaha karşı yapmış olduğu zamanaşımı defi yönünden de bilirkişiden ek rapor aldırılması, hakeza tarafların raporlara yapmış oldukları itirazlar yönünden de yine dosyanın bilirkişiye tevdi edilmiş olması, bilirkişi raporları ayrı ayrı incelendiğinde taraf vekillerinin itirazlarının karşılandığı, aynı şekilde mahkemesince verilen talimat doğrultusunda raporların muntazam olarak düzenlendiği, davacı tarafın HMK'nın 285. maddesi uyarınca bilirkişinin kasten veya ağır ihmal suretiyle gerçeğe aykırı rapor düzenlendiğine ilişkin somut delillerini beyan edememiş olduğu, davasını ispatlayamadığı gerekçesiyle davacının maddi ve manevi tazminat davasının reddine dair verilen karar davacı vekili tarafından temyiz edilmiştir.
 
 Dosyadaki yazılara, kanuna uygun gerektirici nedenlere göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA …
 
 ## Yargıtay 4. HD 2022/12749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922509100)
 
 Davalı vekili, bilirkişinin hukuki sorumluluğu doğabilmesi için yasada aranan koşulların mevcut olayda gerçekleşmediğini, bilirkişi raporunun sunulduğu alacak davasında yargılamanın henüz sonuçlanmadığını, davacının uğradığı zarar olgusunun oluşmadığını belirterek davanın reddedilmesi gerektiğini savunmuştur.
 
@@ -142,9 +164,13 @@ SONUÇ: Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gere
 
 ## Yargıtay 5. HD 2022/6383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754129800)
+
 Her ne kadar HİİK tarafından Kat Mülkiyeti Kanunu kapsamında değerlendirilerek dairemize temyiz incelemesi için gönderilmiş ise de, HİİK'nın nitelemesinde maddi hataya düşülerek uyuşmazlığın Kat Mülkiyeti Kanunu'ndan kaynaklı olduğunun belirtildiği anlaşılmakla sehven yapılan bu hata da dikkate alındığında temyiz inceleme görevi haksız fiilden kaynaklı tazminat ve Hâkimlerin sorumluluğundan kaynaklanıp Devlet aleyhine açılan davalar ile buna ilişkin rücu davaları sonucu verilen hüküm ve kararların (uyuşmazlık konusu bilirkişilerin sorumluluğundan kaynaklanan tazminat davalarına paralellik gösterdiği öğretide de kabul edilmekle ) temyiz incelemesini yapma görevi Yargıtay Kanunu'nun 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 4. Hukuk Dairesi'ne aittir.
 
 ## Yargıtay 4. HD 2021/7881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798633000)
 
 Davacılar vekili; dava dışı ... isimli kişi tarafından müvekkilleri aleyhine açılan alacak davasında, ihbar olunan ve feri müdahil bilirkişilerden hesap raporu alındığını, bilirkişiler tarafından raporda açık hesap hataları yapıldığını, fakat mahkemece bu raporun hükme esas alınarak ...'a tazminat ödemelerine karar verildiğini, bu kararın derecattan geçerek kesinleştiğini belirterek, 6100 sayılı HMK’nın 285. maddesinde düzenlenen bilirkişilerin hukuki sorumluluğu nedeniyle 82.048,00 TL maddi ve davacıların her biri için 10.000,00’er TL olmak üzere toplam 30.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmişlerdir.
 
@@ -159,6 +185,8 @@ Davacılar vekili; dava dışı ... isimli kişi tarafından müvekkilleri aleyh
 SONUÇ:Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 1. HD 2021/4184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718278000)
 
 Dava, tescil istemine ilişkindir.
 
@@ -178,6 +206,8 @@ amacına uygun olarak tarım arazisi niteliğiyle zilyetliğine ne zaman başlan
 
 ## Yargıtay 4. HD 2016/4044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209475100)
+
 Dava; maddi tazminat istemine ilişkindir.
 
 …
@@ -193,6 +223,8 @@ Somut olayda; icra dairesince satışa esas olarak alınan bilirkişi raporunda 
 SONUÇ: Temyiz olunan kararın,yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 29/03/2016 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2014/13605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348292800)
 
 Davacı vekili, müvekkilinin, yaptığı araştırma geliştirme çalışmaları sonunda "imatinib mesilat" etken maddesi vepatent aldığını, patentinin, tercümeleri sunulmak suretiyle tarafından da patent belgesi ile koruma altına alındığını, patente nezdinde itiraz edildiği, yapılan değerlendirmelerden sonra tüm itirazların reddedildiğini, ilaç üretimi ve satışı ile uğraşan dava dışı nezdinde itiraz etme hakkına sahip iken karşılığı olan TR 2007/06715 sayılı patentin hükümsüzlüğü için dava açtığını, davalıların bu dava kapsamında bilirkişi olarak atandıklarını, düzendikleri rapor ve ek raporlarda gerçeğe aykırı beyanda bulunduklarını, bu durumu ortaya çıkaran itirazların reddine yönelik kararını ve bu kararda yer alan bilimsel tespitleri keyfi olarak dikkate almadıklarını, bilirkişi raporlarına itiraz dilekçelerinin hazırlanması için müvekkilinin teknik uzmanlardan danışmanlık hizmeti aldığını, görevli avukatlara saat başı ücret ödediğini ve kendi uzmanlarını çalıştırdığını, bu giderlere lüzumsuz yere katlanmak zorunda kaldığını, bilirkişilerin gerçeğe aykırı raporlarının mahkeme tarafından hükme esas alınması halinde devlete karşı dava açılabileceğini, ancak raporun hükme esas alınmaması
 halinde zarardan devletin sorumluluğu bulunmadığını ileri sürerek, davalıların hükümsüzlük davası kapsamında bilirkişi raporu düzenlediklerinin, raporlarda gerçeği aykırı beyanda bulunduklarının, görevlerini ihlal ve ihmal ettiklerinin, müvekkilinin zarara uğradığının, bu zararın miktarının tespitini ve şimdilik 50.000 TL'nin davalılardan tahsilini talep ve dava etmiştir.

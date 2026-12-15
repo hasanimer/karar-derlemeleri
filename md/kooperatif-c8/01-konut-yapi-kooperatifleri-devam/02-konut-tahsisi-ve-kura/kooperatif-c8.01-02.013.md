@@ -48,11 +48,15 @@ Ayrıca davacının davalı kooperatifler birliğinin üyesi olmadığı, daval�
 
 ## İstanbul BAM 37. HD 2026/870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203881700)
+
 Dava, Alacak (Satım Sözleşmesinden Kaynaklanan) talebine ilişkindir.
 
 İstanbul Anadolu 50. Asliye Hukuk Mahkemesince,"...kooperatif üyesi olan davalının, kendi adına kayıtlı olan davaya konu kooperatif hisselerin ve üyelik nedeniyle tahsis edilen taşınmazların davacıya devrine dair noter onaylı hisse devri sözleşmesi akdedildiği, ancak davalının edimini yerine getirmediği iddiasıyla davanın açıldığı anlaşılmaktadır. Bu nedenle taraflar arasındaki uyuşmazlık, 1163 sayılı Kooperatifler Kanunu'ndan kaynaklanmakta olup 1163 sayılı Kooperatifler Kanunu 99 maddesinde; "Bu kanunda düzenlenen hususlardan doğan hukuk davaları, tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılır." hükmüne yer verilmiştir. Yasa hükmünden de anlaşıldığı üzere taraflar tacir olmasa da yalnızca bu kanundan doğan uyuşmazlıklarda Asliye Ticaret Mahkemelerinin görevli olacağı düzenlenmiştir. Bu nedenle dava, kooperatif hissesi devir vaadi sözleşmesinden kaynaklı müspet zararın tazmini iddiasıyla açıldığından görevli mahkeme 1163 sayılı yasanın 99.maddesi uyarınca Asliye Ticaret Mahkemesidir..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Kayseri BAM 6. HD 2026/763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202551600)
 
 Davalı vekili dosyaya sunduğu cevap dilekçesinde; davacının yükümlülüklerini tam olarak yerine getirmediği için tapu devrinin gerçekleştirilmediğini, davanın reddine karar verilmesini talep etmiştir.
 
@@ -93,6 +97,8 @@ Mali müşavir, inşaat mühendisi ve nitelikli hesaplama uzmanı bilirkişi tar
 Açıklanan nedenlerle; ilk derece mahkemesi kararı usul ve yasaya uygun olduğundan davalı ve ihbar olunan vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun 353/1-b.1 bendi gereğince ayrı ayrı esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 21. HD 2026/614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209120700)
 
 Davalı S.S. ... Konut Yapı Kooperatif'e 29/10/2023 tarihinde usulüne uygun tebliğ yapılmış olup, davalı tarafça dosyaya cevap dilekçesi sunulmamıştır.
 
@@ -144,6 +150,8 @@ Davacı vekili ve davalı vekilinin İlk Derece Mahkemesi kararına ilişkin ist
 
 ## İstanbul BAM 45. HD 2026/363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199591300)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "...Davacının, Kooperatifler Kanunu ve ana sözleşme hükümlerine göre 06.11.1995 tarih ve 12 sayılı yönetim kurulu kararı ile asıl davalı kooperatif ortaklığına kabul edildiği; bu ortaklığı gereği 1995 ve 1996 yıllarında düzenlenen tahsilat makbuzları gereği kooperatife aidat ödediği;
 25.10.1996 tarih 15 sayılı yönetim kurulu kararı ile villa sahibi ortaklara tahsis edilecek villa arsasının bulunmaması nedeniyle villa arsası yerleşim planları kesinleşinceye kadar kooperatif bünyesinden çıkarılmasına karar verildiği ve kooperatifin 1997 tarihinden sonraki tüm genel kurul genel kurul hazirun cetvellerinde davacının kooperatif ortağı bulunmadığı, davacı tarafından bu karara karşı herhangi bir dava açmadığı; davalı kooperatifin 1995 yılından itibaren devam eden yıllara ilişkin genel kurul kararlarında tüm üyelerinden aldat, alt yapı, üşt birlik aidatı, arsa bedeli vb gibi ödemelerin tahsiline karar verildiği; genel kurul kararlarıyla kararlaştırılan akçeli yükümlülükleri yerine getirme yükümlülüğü bulunan davacının davalı kooperatife uzun süre uğramadığı, alidat borcunun bulunup bulunmadığını takip etmediği, 1995 ve 1996 yıllarında ödediği toplam 500,00 TL aidatın kooperatif tarafından davacıya iade edildiği, ortaklıktan çıkarıldıktan sonraki yıllarda bir aidat ödemesinin mevcut olmadığı, bu haliyle üyeliğinin sona erdiğinin zımnen kendisinin de kabul etmiş olduğu, eylemli olarak ortaklıktan çıkma iradesini sergilediği ve üyeliğin iptaline yönelik dava açmadığı; bu
 haliyle davacının taleplerinin iyiniyet kuralına uygun düşmediği mahkememizce kabul edilmiştir.
@@ -165,6 +173,8 @@ Davacı ise 1996 yılından asıl davanın açıldığı 2013 yılına kadar ge�
 Davacı vekilinin asıl ve birleşen dava yönünden istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200037700)
 
 Birinci fıkrada, kooperatif ortaklığına girmek isteyen gerçek ve tüzel kişilerin, kooperatif ana sözleşmesi hükümlerinin bütün hak ve ödevleri ile birlikte kabul ettiklerini belirten bir yazı ile kooperatif yönetim kuruluna başvurulacağı, İkinci fıkrada, yönetim kurulunun, ortaklar ile ortak olmak için müracaat edenlerin anasözleşmede gösterilen ortaklık şartlarını taşıyıp taşımadığını araştırmak zorunda olduğuna yer verilmiştir.Ayrıca kooperatif ortaklığı, kooperatif yetkili organlarının bu hususta alacağı açık bir kararla gerçekleşebileceği gibi, bu hususta açık bir karar olmasa bile kooperatifin bu kişi ile üyesi sıfatıyla yazışmalar yapması, onu genel kurullara çağırması, belirli miktarda ödeme kabul etmesi veya konut tahsis ve teslim etmesi ve tadilata izin vermesi, tahliye etmemesi, ecri misil istememesi şeklinde somut ilişkiler ile zımnen de gerçekleşebilir. (Yargıtay Hukuk Genel Kurulu 11/11/2015 tarih 2014/23-649 Esas 2015/2597 Karar sayılı ilamı).Somut olayda; Davalı ...
 Kooperatifinin 16.04.2006 tarihinde yapılan genel kurulun 13 nolu kararı ile ihracı kesinleşen ortaklardan boşalan konutlara asgari 25.000.00 TL fark alınarak yeni üye kaydının yapılmasına oy çokluğu ile karar verilmesi üzerine Davalı ... kooperatif yönetim kurulunun 10.03.2008 tarih 2 sayılı kararı ile ihracı kesinleştiğinden bahisle ...'a tahsis edilen ... nolu dairenin 40.000.00 TL bedel ile davacı ...'ya satılmasına, yeni üye ...'ya tahsis edilen ... nolu dairede oturanların tahliyesi ve gereken her türlü davayı açması için yetki verilmesi suretiyle davacı ...'nun kooperatif üyeliğine kabul edildiği, davacının üzerine düşen akçeli yükümlülükleri yerine getirdiği, taraflar arasında bu konuda bir ihtilaf bulunmadığı ancak davacıya tahsis edilen taşınmazın devrinin fiilen ve hukuken imkansızlığı nedeniyle davalı kooperatifin üzerine düşen edimini yerine getirmediği anlaşılmaktadır. Davalı vekili, davacının, kendi isteği ile kooperatiften ayrıldığı, ödenen bedelin kendisine iade edildiğini ileri sürmüştür. 1163 sayılı Kooperatifler Kanunu'nun 10. maddesinde; Her ortağın kooperatiften çıkma hakkı bulunduğu, 12. maddesinde;

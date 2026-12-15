@@ -37,9 +37,13 @@ Avukat olan davacı hakkında "Konuk olarak katıldığı ...'nin ... adlı prog
 
 ## Danıştay 10. D. 2023/4844 E., 2025/2720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201972400)
+
 DAVALININ SAVUNMASI : Davalı idare tarafından, davaya konu düzenlemede yer verilen Sağlıkta Bilgilendirme Tanıtım Faaliyetleri İl Değerlendirme Komisyonunun sağlık hizmetlerini yürütmekle görevli kişi, kurum ve kuruluşların reklam faaliyetlerinin ilgili mevzuat hükümlerine uygunluğu yönünden değerlendirmesini yapacak olan komisyon olduğu, kamu avukatının anılan komisyonda görevlendirilmesinin mevzuata aykırı olmadığı, düzenlemenin üst hukuk normlarına ve hizmetin gereklerine uygun olarak tesis edildiği, hukuka aykırı ve iptali gerektirir bir husus bulunmadığı belirtilerek davanın reddi gerektiği savunulmaktadır.
 
 ## Danıştay 8. D. 2024/5771 E., 2024/5460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112362900)
 
 Dava dosyasının incelenmesinden; dava dilekçesinin 'Konu' kısmında, 09/08/2024 tarih ve 32687 sayılı Resmî Gazete’de yayımlanan Türkiye Barolar Birliği Avukatlık Reklam Yasağı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin belirtilen madde, ifade ve bentlerinin iptali isteminde bulunulduğu, 'Açıklamalar' kısmında, 7. maddesinin (C) fıkrasında yer alan "zorunlu hallerde" ifadesinin, belirsiz ve soyut bir nitelik taşıdığı, "Ancak iş elde etme amacıyla, ulaşılması herkes için mümkün olan genel ve soyut içerikli bilgiler paylaşmak suretiyle yayın yapamazlar" ifadesinin, düzenlemenin temel amacıyla tamamen çeliştiği, "iş elde etme amacı" ifadesinin son derece öznel olduğu, "Ulaşılması herkes için mümkün genel ve soyut bilgi” kavramının son derece belirsiz ve yoruma açık bir ifade olduğu, 7. maddesinin (Ç) bendinde yer alan "her ne sıfat altında olursa olsun veya bir parçası oldukları yayınlarda" ifadesinin avukatların ifade özgürlüğünü ve kişisel haklarını kısıtladığı, "reklam sayılabilecek her türlü davranıştan" ifadesinin belirsiz olduğu, 11. maddesinde yer alan "ün kazanma amacıyla reklam yoluyla iş elde etmeye yönelik girişim ve eylemler"in neler olduğunu belirleyen somut
 ve ayrıntılı bir düzenlemenin yönetmelikte yer almadığı, "üçüncü kişiler tarafından yapılan reklam sayılabilecek eylemleri önleme yükümlülüğü" ise, avukatları, kontrol edemedikleri durumlar nedeniyle sorumlu tutmakta ve orantısız bir yükümlülük getirdiği, 12. maddesinde yer alan "Bu Yönetmelik kapsamında olanlar; haklarında reklam yasağının ihlal edildiğini tespit eden kesinleşmiş Disiplin Kurulu kararının tebliğinden itibaren ihlali derhal sona erdirmekle yükümlüdürler.
@@ -52,6 +56,8 @@ Yeniden açılacak dava için ayrıca harç alınmayacağının ve aynı yanlı�
 
 ## Danıştay 8. D. 2024/1502 E., 2024/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127308800)
+
 İlk Derece Mahkemesi kararının özeti:...İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacının bir yıllık avukatlık stajını yaptığı dönemde 657 sayılı Kanun'a tabi memur olarak çalıştığı, bu hususun 1136 sayılı Kanun'un 72.maddesi kapsamındaki yasak işlerden olduğu ve stajın geçerliliği için anılan maddede yer alan yazılı şartlara tabi olunacağı, ancak, 10/05/2001 tarihinde yürürlüğe giren 4667 sayılı Kanun'la Avukatlık Kanunu'na getirilen geçici düzenlemeden yürürlük tarihi itibarıyla, 09/05/2000-09/05/2001 tarihleri arasında avukatlık stajını tamamlayan davacının da yararlanması gerektiği sonucuna varılmakla, ilgili hakkında 1136 sayılı Kanun'un 72.maddesine göre işlem yapılamayacağı anlaşıldığından Türkiye Barolar Birliği'nin... tarih ve E:..., K:... sayılı kararında hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -59,6 +65,8 @@ Yeniden açılacak dava için ayrıca harç alınmayacağının ve aynı yanlı�
 Davacının ... Gümrük Müşavirleri Derneğine yazdığı bir yazı nedeniyle adı geçen dernek tarafından reklam yasağı yönetmeliğine aykırı hareket ettiği iddiası ile şikayet edildiği, ... Barosu Başkanlığının SGK'dan bilgi talebinde bulunması üzerine ilgilinin 27.04.2000-31.05.2001 tarihleri arasında Gümrük Genel Müdürlüğünde başkontrolör olarak görev yaptığı anlaşıldığından ... Barosu Yönetim Kurulunun ...tarih ve ...sayılı kararı ile Avukatlık Kanununun 72/g maddesi uyarınca elde edilen gelirin 3 katı tutarının baro muhasebe servisine yatırılması, aksi takdirde Baro levhasından kaydının silineceğinin bildirilmesine karar verildiği, bu karara karşı davacı tarafından yapılan itiraz üzerine ise; Avukatlık Kanununda Değişiklik Yapılmasına Dair 4667 sayılı Kanunun Geçici 1. maddesi gereği ilgilinin baro levhasından kaydının silinemeyeceği ancak ilgiliden sadece staj yaptığı sırada elde ettiği gelirin üç katının ödenmesinin talep edilebileceği gerekçesi ile reddedilmesine ilişkin Türkiye Barolar Birliği Yönetim Kurulunun ... tarih ve E:...K:... sayılı kararının iptali istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1830 E., 2024/1165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048284100)
 
 Davacı Baronun, dava konusu düzenlemenin amacı ve dayanakları da dikkate alınarak hukuk uyuşmazlıklarının alternatif çözüm yollarından olan arabuluculuk müessesesinin usul ve esaslarının belirlenmesine ilişkin mevzuat doğrultusunda düzenlenen meslek etik kurallarına karşı dava açmakta ehliyetli olduğu sonucuna varıldığından, davalı idarenin aksi yöndeki iddiasına itibar edilmediği, …
 
@@ -72,6 +80,8 @@ Yukarıda özetlenen gerekçeyle kısmen davanın reddi, kısmen iptale ilişkin
 
 ## Danıştay 10. D. 2018/62 E., 2022/6437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904980800)
+
 22/06/2012 tarih ve 28331 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun "Amaç ve kapsam" başlıklı 1. maddesinin birinci fıkrasında, "Bu Kanunun amacı, hukuk uyuşmazlıklarının arabuluculuk yoluyla çözümlenmesinde uygulanacak usul ve esasları düzenlemektir." kuralına yer verilmiş; "Tanımlar" başlıklı 2. maddesinin birinci fıkrasının (b) bendinde, "arabuluculuk", sistematik teknikler uygulayarak, görüşmek ve müzakerelerde bulunmak amacıyla tarafları bir araya getiren, onların birbirlerini anlamalarını ve bu suretle çözümlerini kendilerinin üretmesini sağlamak için aralarında iletişim sürecinin kurulmasını gerçekleştiren, tarafların çözüm üretemediklerinin ortaya çıkması hâlinde çözüm önerisi de getirebilen, uzmanlık eğitimi almış olan tarafsız ve bağımsız bir üçüncü kişinin katılımıyla ve ihtiyarî olarak yürütülen uyuşmazlık çözüm yöntemi şeklinde tanımlanmış; "Görevin özenle ve tarafsız biçimde yerine getirilmesi" başlıklı 9. maddesinde, "(1) Arabulucu görevini özenle, tarafsız bir biçimde ve şahsen yerine getirir.
 (2) Arabulucu olarak görevlendirilen kimse, tarafsızlığından şüphe edilmesini gerektirecek önemli hâl ve şartların varlığı hâlinde, bu hususta tarafları bilgilendirmekle yükümlüdür. Bu açıklamaya rağmen taraflar, arabulucudan birlikte talep ederlerse, arabulucu bu görevi üstlenebilir yahut üstlenmiş olduğu görevi sürdürebilir. (3) Arabulucu, taraflar arasında eşitliği gözetmekle yükümlüdür. (4) Arabulucu, bu sıfatla görev yaptığı uyuşmazlıkla ilgili olarak açılan davada, daha sonra taraflardan birinin avukatı olarak görev üstlenemez." hükmüne; "Reklam yasağı" başlıklı 10. maddesinde, "Arabulucuların iş elde etmek için reklam sayılabilecek her türlü teşebbüs ve harekette bulunmaları ve özellikle tabelalarında ve basılı kâğıtlarında arabulucu, avukat ve akademik unvanlarından başka sıfat kullanmaları yasaktır.
 
@@ -81,11 +91,15 @@ Yukarıda özetlenen gerekçeyle kısmen davanın reddi, kısmen iptale ilişkin
 
 ## Danıştay 10. D. 2016/15694 E., 2021/3681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689013300)
+
 DAVALININ_SAVUNMASI :
 Usul yönünden, 2014 yılında yayınlanan tebliğe karşı uygulama işlemi olmaksızın 2016 yılında açılan davanın süresinde olmadığı; esas yönünden, marka tesciline ilişkin başvuruların ülkemizin taraf olduğu uluslar arası sözleşmelere, 556 sayılı KHK ve anılan KHKnın uygulama yönetmeliğine göre yapıldığı, TBB Reklam Yasağı Yönetmeliğinin avukatları kapsadığı, yönetmeliğe aykırı davranan avukatların disiplin sorumluluğunun doğacağı, TPE açısından bağlayıcılığı olmadığı, 1995 yılında yürürlüğe giren ve aynı yıl ülkemizin de imzaladığı Fikri Mülkiyet Hakları Anlaşmasının (TRIPS) 15/4 maddesinde; uygulanacak mal veya hizmetlerin niteliğinin markanın tesciline hiçbir şekilde engel olmayacağının belirtildiği, 1883 yılında imzalanıp son şeklini 1979 yılında alan ve ülkemizin 1925 yılında taraf olduğu Sınai Mülkiyetin Korunmasına ilişkin Paris Sözleşmesinin 7. maddesinde; bir ticaret markasını kullanacak malların mahiyetinin markanın tesciline hiçbir şekilde engel teşkil etmeyeceğinin belirtildiği, markaların tescili amacıyla malların ve hizmetlerin uluslar arası sınıflandırmasının (Nis Sınıflandırmasının) 1957 yılında imzalanan ve ülkemizin 1995 yılında taraf olduğu Nis anlaşması ile
 oluşturulduğu, 556 sayılı KHK nın 24. maddesinde sınıflandırmanın uluslar arası esaslara göre yapılacağının belirtildiği, KHK nın uygulama yönetmeliğinin dayanakları arasında TRIPS, Paris Sözleşmesi ve Nice Anlaşmasına da yer verildiği, yönetmelikte tescile konu mal ve hizmetlerin Nis Anlaşmasına göre sınıf numaralarının başvuru dilekçesinde yer alması gereken bilgilerden sayıldığı, Nis Sınıflandırmasında 45. Sınıfın sınıf başlığının “Legal Servises” “hukuk hizmetleri” olarak yer aldığı, 10/01/2017 tarihinde yürürlüğe giren 6769 sayılı Sınai Mülkiyet Kanununun 11/3 maddesinde mal ve hizmetlerin uluslar arası sınıflandırılmasına ilişkin Nis Anlaşmasına göre sınıflandırılacağının belirtildiği, dava konusu tebliğ 2016/2 sayılı tebliğ ile yürürlükten kaldırıldığından davanın konusuz kaldığı savunulmaktadır.
 
 ## Danıştay 8. D. 2007/9224 E., 2008/1793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18355800)
 
 1136 sayılı Avukatlık Yasasının Reklam Yasağı başlıklı 55.maddesinde, avukatların iş elde etmek için reklam sayılabilecek her türlü teşebbüs ve harekette bulunmalarının yasak olduğu belirtilmiş, bu yasaklara ilişkin esasların da ... Barolar Birliğince düzenlenecek yönetmelikle belirleneceği kurala bağlanmış, bu Yasa maddesine dayanılarak çıkarılan 21.11.2003 gün ve 25296 sayılı Resmi Gazetede yayımlanan ... Barolar Birliği Reklam Yasağı Yönetmeliğinin 10.maddesinde, bu yönetmelik kapsamında olanların, ülke içinde ve dışında işbirliği yaptıkları ve başka kentlerdeki avukatları, ortak avukat bürolarını ve avukatlık ortaklıklarını, "İrtibat Bürosu" ve benzeri tanımlarla, işbirliğini geliştirecek ve süreklilik kazandıracak biçimde açıklayamayacakları, duyuramayacakları kuralı yer almıştır.
 
@@ -94,6 +108,8 @@ oluşturulduğu, 556 sayılı KHK nın 24. maddesinde sınıflandırmanın ulusl
 Açıklanan nedenlerle; davanın reddine …
 
 ## Danıştay 8. D. 2004/1118 E., 2004/4575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17932500)
 
 1136 sayılı Avukatlık Yasasının 55. maddesinde; avukatların iş elde etmek için, reklam sayılabilecek her türlü teşebbüs ve harekette bulunmaları ve özellikle tabelalarında ve basılı kağıtlarında avukat unvanı ile akademik unvanlarından başka sıfat kullanmalarının yasak olduğu yolunda, emredici ve kapsamı geniş bir hükme yer verilmiş, mesleğin düzen ve geleneklerini korumak, yasaların avukatlara tanıdığı hakların gerçekleşmesine ve yüklediği görevleri tam ve şerefli bir şekilde yerine getirmek amacıyla oluşturulan Meslek Kurallarının 7. maddesinde, avukatın sadece adres değişikliğini, reklam niteliği taşımayacak biçimde ilan edebileceği, 8. maddesinde de, kendisine iş sağlama niteliğindeki her davranıştan çekineceği kuralları getirilmiştir.
 
@@ -104,6 +120,8 @@ Açıklanan nedenlerle; davanın reddine …
 Açıklanan nedenlerle, ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 1995/1883 E., 1997/579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18273100)
 
 İstemin Özeti : Avukat olan davacının kart vizitinde "yalnız Danıştay ve Yargıtay (Temyiz Mahkemesindeki) davaların duruşmalarına girilir" ibaresinin yazılı olduğu davacının bu kartviziti kullandığı ve dağıttığı nedeniyle Avukatlık Yasasının 55 ve Meslek kurallarının 7 ve 8. maddelerinde düzenlenen reklam yasağı ile iş edinmeye ilişkin her türlü davranıştan kaçınılmayı vurgulayan hükümlere aykırı hareket ettiği ve daha öncede aynı eylemlerle ceza aldığı ve bu tutumunda ısrar ettiği nedeniyle Avukatlık Yasasının 135/3. maddesi uyarınca
 

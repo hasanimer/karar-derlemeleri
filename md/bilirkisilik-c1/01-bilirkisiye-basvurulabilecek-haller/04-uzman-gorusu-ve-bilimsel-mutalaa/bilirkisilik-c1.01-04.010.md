@@ -86,6 +86,8 @@ imzaladığı sözleşme ile profesyonel ve etkin yönetim hizmeti almak olduğu
 
 ## Adana BAM 3. HD 2026/1173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202891400)
+
 Dava, trafik kazası sonucunda araçta oluşan değer kaybı, hasar bedeli ve ikame araç bedelinin tazmini talebine ilişkindir.
 
 …
@@ -160,6 +162,8 @@ A.Ş.'ye tebliğ edildiği ve 15/01/2009 tarihinde temerrüdün oluştuğu, bu t
 imzalarına nispetle, ...'in eli mahsulü olmasının mümkün görülmediği belirtilmiştir.Alacaklı ... Bankası A.Ş. tarafından 16/02/2009 tarihinde borçlular .... A.Ş., ... ve .... Şti. hakkında İstanbul 14. İcra Müdürlüğünün ... sayılı dosyası ile başlatılan icra takibine; 415.548,30 TL asıl alacak, 39.269,31 TL temerrüt faizi (muacceliyetten takip tarihine kadar yıllık %126), 1.963,46 TL faizin %5 gider vergisi, 6.787,00 TL akdi faiz (13/01/2009-20/01/2009 tarihleri arası %84) ve 226,12 TL noter masrafı olmak üzere toplam 463.794,19 TL nakit alacak ve 20.060,00 TL gayrinakit alacak (depo talep edilen) konu edilmiştir. İcra müdürlüğünce müflis ....
 
 ## İstanbul BAM 3. HD 2026/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202877500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin tekstil işiyle uğraştığını, kabul anlamına gelmemek şartıyla müvekkili şirketin elektrik faturası ödememek için profesyonel şekilde sayaca ve ekipmanlarına müdahale edildiği iddiası ile kaçak elektrik kullandığı gerekçesiyle davalı tarafından kaçak elektrik kullanım tespit tutanağının düzenlendiğini, bunun üzerine toplam 778.707,67-TL'lik 2 adet borç tahakkuk ettirildiğini, bu borcu müvekkilinin icra takibi başlatıldığında öğrendiğini, takibe itiraz edildiğini, davalı tarafından herhangi bir itirazın iptali davasının ikame edilmediğini, davalı tarafça herhangi bir ihtarname gönderilmeden söz konusu borcun tahakkuk ettirildiğini, müvekkilinin kaçak elektrik kullanımının tespit edildiğine dair herhangi bir bilgisinin dahi olmadığını, tespit tutanağının alt kısmında da belirtildiği üzere 3 nüsha olarak düzenleneceği ve bir nüshasında ilgiliye teslim edileceği belirtilmesine rağmen sadece davalı şirket personellerince düzenlenen tutanağın mevcut olduğunu, müvekkilinin yüksek miktarda elektrik faturalarını düzenli olarak ödediğini, Büyükçekmece 2.İcra Müdürlüğü'nün ...
 

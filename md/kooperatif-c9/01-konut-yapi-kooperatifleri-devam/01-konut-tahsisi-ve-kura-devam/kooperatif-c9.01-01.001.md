@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2024/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095530800)
+
 Davalı tarafından süresi içerisinde cevap dilekçesi sunulmamıştır.
 
 …
@@ -35,6 +37,8 @@ Bu ilkelere göre, davalı taraf beyanlarından anlaşıldığı üzere kooperat
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan asıl ve birleşen dava davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/1531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116915300)
 
 Davacı vekili dava dilekçesinde özetle; ... Sendikası ile ... adına ... arasında 20/09/2017 tarihinde toplu iş sözleşmesi imzalandığını, bahsi geçen 17. Dönem İş Sözleşmesinin Kantinler ve Tüketim Koop.
 
@@ -67,6 +71,8 @@ Mahkemece davacı adına davacının eşi tarafından imzalandığı ileri sür�
 
 ## İstanbul BAM 17. HD 2024/1350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089413800)
+
 Farklı bir bilirkişi tarafından sunulan 24/12/2019 tarihli raporda, kooperatife ait defterler üzerinde devam eden başka davaların olması sebebi ile yeniden inceleme yapılamadığı ve incelemenin dosya üzerindeki mevcut belgelere göre yapıldığı, ayrıca inceleme yapılması için başkaca bir bilgi ve belgeye de ihtiyaç duyulmadığı, davalının ödemek zorunda olduğu aidat miktarları genel kurul kararlarına göre yeniden incelenerek talep tarihi itibariyle her aidatın aylık % 1,5 üzerinden (her ne kadar genel kurul toplantılarında gecikme faizi aylık %5 olarak belirlenmiş ise de sözleşme faizi yasal faizin (Yıllık %9) iki katını geçemiyeceğinden genel kurulda kararlaştırılan aidatlara dava tarihine kadar olmak üzere yıllık %18, aylık %1,5 olarak hesaplanması gerektiğinden) hesaplama yapıldığında sonuç olarak 1. daire için ana para 50.220 TL, faiz 27.044 TL olmak üzere toplam 77.264 TL, 2. daire için ana para 44.720 TL, faiz 22.163 TL olmak üzere toplam 66.883 TL, davacının her iki daire için toplam ana para ve faiz alacağının 144.143 TL olduğu, davalı vekilinin mevcut bilirkişi raporuna ve davanın esasına ilişkin itirazlarının incelenmesinde ise davacı kooperatif ve müteahhidi ile taşeronu
 olan davalı arasında düzenlenen Kartal ...
 
@@ -83,6 +89,8 @@ ortaklığı sürekli devam eden bir ilişki olduğundan kooperatif ile ortağı
 14.maddesindeki Kooperatifin krediden faydalanmayan ortaklarının durumunun görüşülmesi maddesinde; ... sanayi kooperatifine ortak olan krediden faydalanmayan ortaklar için istenilen belgeleri teslim eden aidat, alt yapı ve arsa bedelini ödeyen arsalarını alma hakkı kazanan ortaklarımıza kooperatif yönetimince gösterilecek .... Mah.... ada . parsele yapacakları dükkanları yer ve yön pozisyonları kura usülü ile belirleyip tip projeye uymak şartı ile kooperatif gözetiminde yapılmak sureti ile talep halinde isteyen toplu isteyen bireysel olarak inşaat yapma izni verilmesini, inşaat bedelini ve ilgili giderleri krediden faydalanmayan ortaklar kendileri karşılamasını için yönetim kuruluna yetki verilmesine, …
 
 ## İzmir BAM 20. HD 2024/1279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070332200)
 
 Davacı vekili dava dilekçesinde özetle; davalının davacı kooperatif tarafından ... ili ... ilçesinde inşaa edilen binalardaki ... Bloktan bir bağımsız bölüme ilişkin ortaklığı 02/07/2012 tarihinde devralarak kooperatife üye olduğunu, bilahare kooperatife 20/07/2014 tarihinde gönderdiği ihtarname ile ortaklığı devrettiğini ve kooperatif ile ilgisinin kalmadığını bildirdiği ve üye kaydını sildirdiğini, bu süreçten sonra davalının üyeliğinin taraflar arasında ihtilaf konusu olduğunu, davalının üyeliğin tespiti için İzmir 4.
 
@@ -111,6 +119,8 @@ Davacı vekili ve davalı vekilinin İzmir 1. Asliye Ticaret Mahkemesinin 28/01/
 
 ## İstanbul BAM 17. HD 2024/1202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080269700)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davacıların kura çekerek adlarına kooperatif tarafından tahsis edilen dairelerin becayiş ile davalılardan aynı zamanda yüklenici firma olan müflis ....
 
 …
@@ -121,6 +131,8 @@ Hukuk Mahkemesi 2018/249 Esas sayılı dosyasının celbedilerek incelenmesi ger
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın ve ... ile müflis ..... A.Ş. istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-Kaldırma nedenine göre davalı ... Ortaklığının istinaf başvurusunun bu aşamada incelenmesine YER OLMADIĞINA,3-İstanbul 14. Asliye Ticaret Mahkemesinin 2018/424 Esas, 2020/922 Karar, 29/12/2020 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064905900)
 
 Talep eden, ispat ölçüsü düşürülmüş olsa dahi, bir ispat faaliyetinde bulunmak, bu çerçevede delillere dayanmak ve tam olmasa da iddia ettiği hususların gerçekliğini kuvvetle muhtemel olduğunu gösterecek şekilde ispat etmek durumundadır. Şu halde, ispat ölçüsünün düşürülmesi, tedbirin koşullarının, özellikle tedbire esas olan hakkın hüküm altına alınabilmesi için maddi hukuk kurallarında öngörülen koşul vakıaların bir kısmının incelenmeyeceği ya da üstün körü inceleneceği anlamına gelmemektedir. Zira ispat ölçüsü, incelemenin kapsamına değil, hakimdeki usuli kanaatin derecesine ilişkindir... Şüphesiz, talep eden bir ispat faaliyetinde bulunmuşsa bunu tam ispat seviyesinde aramamak gerekir; fakat tamamen ispatsız veya delile dayanmayan bir faaliyet de afaki tehlike olgusuna dayanılarak yeterli kabul edilemez (Pekcanıtez Usul, Cilt.III, s.2476, 2477). Dava, kooperatif üyeliği nedeniyle tahsis edilen bağımsız bölümlerin bulunduğu taşınmaz hakkında yıkım kararı verildiği iddiası ile bağımsız bölümlere tekabül eden arsa payının, arsa sahipleri adına olan tapu kaydının iptal edilerek davacı adına tescil edilmesi istemine ilişkindir.
 Dava konusu bağımsız bölümlerin bulunduğu taşınmaza ilişkin tapu kaydı incelendiğinde, "arsa" vasfındaki taşınmazın, davalı kooperatif dışında diğer davalılar adına çeşitli paylar oranında tapuda kayıtlı olduğu tespit edilmiştir. Dava konusu yapılar, 14/10/2022 tarihli "Riskli Bina Tespit Raporu İnceleme Formu" başlıklı belgelerde "riskli yapı" olarak tespit görmüştür. Tuzla Belediye Başkanlığı Plan ve Proje Müdürlüğü'nün 21/11/2022 tarihli yazısı ile İstanbul-Tuzla İlçesi, ... Mahallesi, ... Caddesi, No:...-...-...-... (A-B-C-H Blok) kapı numaralı adreslerde ... ada ... parsel sayılı yerdeki ...-...-...-... Yapı Kimlik Numaralı, mülkiyeti ...-... ve hissedarlarına ait binalar için düzenlenen raporlar gereği binaların riskli yapı olarak tespit edildiği, 6306 sayılı Kanunun 3. Maddesinin 2. Fıkrası ile 21/06/2019 ve 30808 Sayılı Resmi Gazetede yayınlanan Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanunun Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik'in 7. Maddesinin 4.
@@ -133,6 +145,8 @@ Sanayi ve Ticaret Limited Şirketi – ... Sanayi ve Ticaret Limited Şirketi M�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Bir kısım davalılar vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 2024/24 Esas (derdest) sayılı 20/03/2024 tarihli ara kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/1139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030742800)
 
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ:Dairemizce HMK'nın 355. maddesi uyarınca istinaf nedenleriyle ve resen kamu düzeniyle sınırlı olarak istinaf incelemesi yapılmıştır.Dava, kooperatif üyeliğine dayalı tapu iptal ve tescil istemine ilişkindir. Dava konusu uyuşmazlık davacının kooperatife karşı edimlerini yerine getirip getirmediği ve tapu iptal ve tescil şartlarının oluşup oluşmadığı hususundadır.Dava konusu olayda; davacı, davalı ...Kooperatifi üyesi olup kendisine tahsis edilen dairesinin de kendisine teslim edildiğini, ancak bu dairenin kooperatifin davalı yükleniciye borçlarına karşılık davalı yükleniciye satıldığını, taşınmaz tapusunun verilmediğini ileri sürerek davaya konu taşınmazın tapusunun iptal ve tescil kararı verilmesini talep etmiştir.
 
@@ -147,6 +161,8 @@ Numaralı bendinde ileri sürdüğü taşınmazın davalı şirket adına olan t
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 06/12/2023 tarih ve 2014/657 E - 2023/1096 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067667200)
 
 Yeni bir belgenin ele geçirilmiş olmasının yargılamanın yenilenmesi sebebi teşkil edebilmesi için, belgenin davanın bakıldığı sırada mevcut olması, hükmü etkileyecek nitelikte olması, belgenin hükmün verilmesinden sonra ele geçirilmesi, belgenin yargılama sırasında bir mücbir sebepten veya lehine hüküm verilen tarafın eyleminden dolayı elde edilememiş olması gerekmektedir (Kuru, s. 5176 vd.). Sadece mevcut belgenin sonradan bulunmuş olması vakıası, başlı başına yargılamanın yenilenmesi sebebi olarak kabul edilemez. Mücbir sebepten maksat, tarafın elinde olmayan ve bütün çabalarına rağmen aşamadığı bir engel ile karşı karşıya kaldığını iddia ve ispat etmelidir..." Yargılamanın iadesi talebine konu dosya incelendiğinde;
 Davacı ... vekili 31/08/2000 tarihli dava dilekçesi ile; müvekkili ve davalılardan ... arasında imzalanan 08/11/1985 tarihli sözleşme gereği ...'e ait 10 kooperatif payından 4 payın müvekkiline tahsis olunduğunu iddia ederek ...'in kooperatif payına ve ona tahsis edilmiş edilecek 5000m2 yüz ölçümlü taşınmazlar ile sair alacak ve haklarından %40 oranında müvekkilinin hak sahibi olduğunun tespiti ile kooperatif kayıtlarında tesciline karar verilmesini talebiyle ... ve S.S. Depo Ardiyeciler Top İş Yeri Yapı Kooperatifi aleyhine dava açılmıştır. Yapılan yargılama neticesinde İstanbul 5. Asliye Ticaret Mahkemesi'nin 10/11/2003 tarihli 2000/1048 E. 2003/1447 K. sayılı kararı ile; davanın kabulü ile davalılardan ...'e ait 10 kooperatif payından 4'üne tekabül eden 4000 m2 arsanın davacı adına tahsisi ile kooperatif kayıtlarına tesciline karar verilmiştir. Kararın temyiz edilmesi üzerine Yargıtay 11. Hukuk Dairesi'nin 03/03/2005 tarihli 2004/3927 E.

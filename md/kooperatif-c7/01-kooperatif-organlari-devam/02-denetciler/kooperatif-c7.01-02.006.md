@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/3069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015197000)
+
 Davacı vekili, davalılardan ...'ün müvekkili kooperatifin 05.06.2004 tarihli genel kurul toplantısından önceki yönetim kurulu başkanı, diğer davalı ...'in ise 2004 yılı sonuna kadar görev yapan müdürü olduğunu, davalıların müvekkili kooperatifi temsilen ... lehine keşide ettikleri 15.06.2003 keşide tarihli iki adet bono ile müvekkilini borçlandırdıklarını, gerçekte müvekkili ile ... arasında hiçbir hukuki ilişkinin bulunmadığını, öğrendiklerine göre bu bonoların Sinan tarafından ...'den haricen alınan 3 adet araç karşılığında düzenlendiğini, müvekkilinin bonolara dayanılarak girişilen icra takibi dolayısıyla dava dışı ciro yoluyla hak sahibi ...'a toplam (33.950) YTL ödendiğini ve davalıların böylece sebepsiz zenginleştiğini ileri sürerek, anılan meblağın dava tarihinden itibaren yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep ve dava etmiştir.
 
 Davalılar ...vekili ile ..., ayrı ayrı dava konusu senetlerin davacı kooperatif adına ...'den alınan borç karşılığında teminat amacıyla düzenlendiğini, dolayısıyla kooperatifin kendi borcunu ödediğinden herhangi bir sebepsiz zenginleşmenin sözkonusu olmadığını savunarak davanın reddini istemiş, davalılardan ...vekili ayrıca dava konusu senetlerin kooperatif hesaplarında gözükmediğini, ancak kooperatif adına alınan borçların "emanet alınan" adıyla defterlere kaydedildiğini, bu paraları kooperatife müvekkilinin getirdiğini, kooperatifin ...'den borç aldığı savunması kabul edilmezse emanete alınan paralar dolayısıyla müvekkilinin kooperatiften olan alacağının, dava konusu miktarı karşılayacak kadarının takas-mahsubunu istemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekili
 
 ## Yargıtay 15. HD 2010/1581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773500000)
+
 Davacı ... ile davalılar 1-... 2-... 3-...
 
 …
@@ -50,9 +54,13 @@ SONUÇ:Yukarıda 1. bentte yazılı nedenlerle diğer karar düzeltme taleplerin
 
 ## Yargıtay 16. HD 2009/1712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860211700)
+
 1163 sayılı Kooperatifler Kanunu’nun 98. maddesi yollamasıyla TTK.’nın 341/2. maddesi hükmüne göre, davanın denetçiler tarafından açılması ve yargılamanın bu şekilde sürdürülmesi gereklidir. Bu nedenle, temyiz isteminin incelenebilmesi için, HUMK'nun 39. ve 40. maddeleri kapsamında kooperatif denetçilerinin davaya ve bu bağlamda temyiz istemine katılımlarının sağlanması gereklidir. Bu nedenle, davacı kooperatif denetçilerinden temyiz istemine muvafakatinin sağlanması amacıyla süre verilmesi ve bu işlem tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17.03.2009 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 15. HD 2007/3832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860510800)
 
 Dava, eser sözleşmesi nedeniyle yapılan fazla ödemelerin iadesi ve birleştirilen dava da 24 nolu hakediş bedelinin tahsili istemlerine ilişkindir.
 
@@ -139,6 +147,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince es
 
 ## İstanbul BAM 17. HD 2026/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198468700)
+
 Davalı vekili cevap dilekçesinde özetle;
 20 Mart 2019 tarihinde gerçekleşen olağan genel kurulda toplam 11 madde ile belirlenen gündemin yasaya uygun olarak toplantı öncesinde taahhütlü posta yolu ile tüm üyelere gönderildiğini, yapılan Olağan Genel Kurula 588 adet üyeden 151 adet üyenin asaleten, 107 adet üyenin de vekaleten katıldığını, toplam genel kurula katılan üye sayısı 258 olmakla yasanın aradığı toplantı yeter sayısına ulaşılarak genel kurulun gerçekleştirildiğini, 1163 Sayılı Kooperatifler Kanunun 53. maddesine göre genel kurul kararının iptali istemi ile dava açılmasının ilk şartının toplantıda alınan karara muhalefetin tutanağa geçirilmesi olduğunu, gündemde yer alan 8. maddeye muhalif olduğunu Divan Başkanlığına hitaben yazılı dilekçesi ile bildiren davacı ...'ın toplantı sonunda genel kurulu izlemekle görevli hükümet komiserleri nezdinde yüksek sesle çağrılıp telefonla aranmasına rağmen toplantı mahallinde olmadığı tespit edildiğinden toplantı tutanağında muhalefet şerhinin bulunmadığını, bu durumda davacı ... yönünden davanın reddi gerektiğini, 20.03.2019 tarihli genel kurulda kabul edilen 8. maddenin tamamen aynı sözleşmenin, aynı konunun müzakere edilmesi olduğunu, aynı hususu bizzat kendilerinin
 yönetimde olduğu 2017 döneminde genel kurula sunduklarını, yapılan 2017 yılı genel kurul toplantı tutanağında görüleceği üzere aynı hususun bizzat yönetim kurulu olarak kendilerinin gündeme alarak toplantı da gündem maddesi olarak görüştüklerini, dava konusu yaptıkları hususun daha önce bizzat kendilerince teklif edilmesi nedeniyle davacıların bu durumu aslında kabul ettiklerini, ortaklar aleyhine sebepsiz zenginleşmeye yol açacak ortak iradesi dışında bir karar alınmadığını, taraflar arasındaki 14.12.2010 tarihli Düzenleme Şeklinde Arsa Payı Karşılığı Kat Yapım Sözleşmesi ile adi yazılı şekilde 14.12.2010 tarihinde tanzim olunan noterden tasdik edilen Düzenleme Şeklinde Arsa Payı Karşılığı Kat Yapım Sözleşmesine Ek Sözleşme ile müteahhit ... tarafından...
@@ -158,6 +168,8 @@ Bu sebeple, dava konusu genel kurulda alınan gündemin 8. Maddesine ilişkin ka
 
 ## İstanbul BAM 17. HD 2026/151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193220700)
+
 Davacı vekili dava dilekçesi ile; davalı ... ve müteveffa ...'a ait arsa üzerinde davalı kooperatifin yapacağı kat karşılığı inşaat için müvekkili yapı denetim şirketi ile 19.03.2004 tarihinde yapı denetim hizmet sözleşmesi düzenlendiğini, 25.03.2004 tarihinde yapı ruhsatı alınması ile fiilen inşaatın başladığını ve müvekkili şirketin yapı denetim hizmeti vermeye devam ettiğini, hakedişlerinin ödenmemesi üzerine belediyeye yaptıkları başvuru sonucunda, .....
 
 …
@@ -168,6 +180,8 @@ Bu nedenle her ne kadar yapı denetim sözleşmesi davalı arsa malikleri taraf�
 Bu nedenle ilk derece mahkemesi kararı kaldırılarak davalı kooperatif yönünden davanın husumet yokluğu nedeniyle reddine karar verilmesi gerekir.Öte yandan davalı gerçek kişilerin istinaf başvurusunun yapılmamış sayılmasına karar verilmesi nedeniyle davalı gerçek kişiler aleyhine hükmedilen alacak tutarı yönünden davacı şirket lehine usuli kazanılmış hak doğduğu, bu nedenle davalı gerçek kişilerin % 90 oranında inşaat seviyesi üzerinden tespit edilen yapı denetim ücretinden sorumlu olduğu gözetildiğinde davalı gerçek kişiler yönünde davanın kabulü gerekmiştir.
 
 ## Adana BAM 9. HD 2025/2266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180763600)
 
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin 2014 hesap yılına ait genel kurulunun 15/03/2015 tarihinde yapıldığını, müvekkili ...'ın toplantıya katılarak yönetim ve denetim kurulu raporlarında, bilanço ve diğer konulara itiraz ederek toplantı tutanağına şerh düşülmesini istediğini, ... Bankası A.Ş. ... Şubesi'nin 12.04.2013 tarihli yazısı ile; davalı kooperatifin ödemesi gereken ve kooperatife kullandırılan 3.400.122,00 TL'lik kredinin 30.06.2013 tarihi itibariyle itfaya bağlanması gerektiğinin bildirildiğini, ...
 

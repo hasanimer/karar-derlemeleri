@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2441 E., 2025/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209718400)
+
 Yönetmelik'in 16. maddesinin 12. fıkrası, "Hakem, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Hakemler hakkındaki yasaklılık ve ret sebepleriyle ilgili kurallar, bilirkişiler bakımından da uygulanır. Bu kapsamda, hakem ve bilirkişi ile taraf ve bilirkişi arasındaki ilişki bakımından 17 nci ve 18 inci maddeler kıyasen uygulanır. Komisyon Müdürü Müsteşarlığın belirleyeceği esaslar çerçevesinde her yıl hakemlerin başvuracakları bilirkişi listesini düzenler. Bilirkişiler bu listelerden seçilir. Bilirkişiye, sarf etmiş olduğu emek ve mesaiyle orantılı bir ücret ile varsa diğer giderleri ödenir. Bu konuda, Adalet Bakanlığınca çıkarılan ve her yıl güncellenen tarifenin asliye ticaret mahkemelerinde görülecek işler için uygulanacak kısmı esas alınır.
 Komisyon Müdürü, Müsteşarlığın belirleyeceği esaslar çerçevesinde söz konusu tarifenin uygulanmasına ilişkin işlemleri yürütür." şeklinde iken, 14/06/2018 tarih ve 30451 sayılı Resmi Gazete'de yayımlanan dava konusu Yönetmelik değişikliği ile "Hakem, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Hakemler hakkındaki yasaklılık ve ret sebepleriyle ilgili kurallar, bilirkişiler bakımından da uygulanır. Bu kapsamda, hakem ve bilirkişi ile taraf ve bilirkişi arasındaki ilişki bakımından 17 nci ve 18 inci maddeler kıyasen uygulanır. Komisyon Başkanlığı Müsteşarlığın belirleyeceği esaslar çerçevesinde her yıl hakemlerin başvuracakları bilirkişi listesini düzenler. Müsteşarlığın belirleyeceği esaslar doğrultusunda bilirkişiler bu listelerden seçilir. Bilirkişi ücret tarifesi Komisyon Başkanlığının görüşü alınarak Müsteşarlıkça belirlenir. Fiilen sigorta hakemliği ya da itiraz hakemliği yapan kişi, Komisyon tarafından oluşturulan bilirkişi listesinde yer alamaz." şeklinde değiştirildiği, …
 
@@ -30,6 +32,8 @@ Komisyon Müdürü, Müsteşarlığın belirleyeceği esaslar çerçevesinde sö
 Yukarıda özetlenen gerekçeyle kısmen davanın reddine …
 
 ## Danıştay 4. D. 2023/5362 E., 2024/7190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132536000)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda; dosyadaki bilgi ve belgelerle, bilirkişi raporunda yer verilen tespitler birlikte değerlendirildiğinde, dava konusu 12/07/2016 - 20/06/2017 dönemi için 229.594,80.-TL ecrimisil istenilmesine ilişkin 20/07/2017 tarih ve 102070 sayıl ecrimisil ihbarnamesinin, 26.304,28-TL'lik kısmının hukuka uygun olduğu, bu tutarı aşan 203.290,52 TL'lik kısmında ise hukuka uyarlılık bulunmadığı sonucuna varılmıştır.
 
@@ -44,6 +48,8 @@ Bu durumda, davaya konu ihbarname ile; davacı kooperatife ait teknelerin deniz 
 
 ## Danıştay 13. D. 2022/1784 E., 2024/4841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187237600)
+
 Davacı tarafından uyuşmazlığın çözümü için bilirkişi incelemesi yaptırılması gerektiği ileri sürülmüş ise de, olayın çözümü özel ve teknik bilgiyi gerektirmediğinden bilirkişi incelemesine gerek görülmediği, davacının ... pay piyasasında gerçekleştirdiği işlem ve eylemlerin Piyasa Bozucu Eylemler Tebliği'nin 5. maddesinde yer alan, önemli veya etkili kabul edilebilecek nitelikte alım veya satım yapılması, emir verilmesi, fiyat yükseltici, fiyat düşürücü işlemler yapılması niteliğinde ve dolayısıyla piyasa bozucu eylemler kapsamında olduğu ve davacı tarafından bu işlemler neticesinde 1.541.218,87-TL net realize menfaat elde edildiği anlaşıldığından, idari para cezası uygulanmasına ilişkin dava konusu Kurul kararında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -51,6 +57,8 @@ Davacı tarafından uyuşmazlığın çözümü için bilirkişi incelemesi yapt
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 13. D. 2019/1699 E., 2024/4661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185876700)
 
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince;
 Mahkeme tarafından dava konusu tarife üzerinde bilirkişi incelemesi yaptırılmasına karar verildiği ve tayin edilen bilirkişi tarafından ihale şartnamesi ve sözleşme hükümlerine de dayalı inceleme sonrası düzenlenen bilirkişi raporunun hükme esas alındığı, anılan bilirkişi görevlendirmesinin, aydınlığa kavuşturulması gereken, özel veya teknik bilgi isteyen konular belirlenip, çerçevesi ve kapsamı Mahkemece belirlenen sınırlar içerisinde bilirkişi görüşü alınması niteliğinde olmayıp ''bilirkişilerin gerekli incelemeyi yaparak tarafların iddia ve savunmaları da dikkate alınarak, dava konusu işlemin konuyu düzenleyen mevzuata uygun olup olmadığı yolunda hazırlanacak bilimsel gerekçelere dayalı raporun'' istenilmesinden ibaret olduğu, bu haliyle bilirkişiye yüklenen görevin hakimin yetkisi kapsamında olması nedeniyle mevzuata uygun olmadığı, bilirkişi raporu içerik olarak incelendiğinde, davalı idare ile davacı şirket arasında yapılan ihale sonucunda 06/04/2004 tarihinde lisans alarak Sivas dağıtım bölgesinde dağıtım faaliyetini yürütmeye hak kazanan davacı şirketin, ihale şartnamesinde belirtilen sürecin 06/04/2012 tarihinde sona ermesi neticesinde, Kurul tarafından yapılan
@@ -62,6 +70,8 @@ Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik istin
 
 ## Danıştay 13. D. 2021/4087 E., 2024/3720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180728400)
+
 Öte yandan, her ne kadar davacı tarafından uyuşmazlığın çözümü için bilirkişi incelemesi yaptırılması gerektiği ileri sürülmekte ise de, olayın çözümünün özel ve teknik bilgiyi gerektirmediği anlaşıldığından, söz konusu iddiaya itibar edilmediği belirtilmiştir.
 
 …
@@ -69,6 +79,8 @@ Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik istin
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:...sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 4. D. 2023/5798 E., 2024/3262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085568500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda; davalı idarece ...
 
@@ -84,6 +96,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/3107 E., 2024/1759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108279900)
+
 Konunun özel ve teknik bilgi gerektirdiği dikkate alınarak mahkemece anılan soru üzerinde yaptırılan inceleme sonucu düzenlenen bilirkişi raporunda söz konusu soruya ilişkin olarak; soruda herhangi bir hatanın bulunmadığı ancak idarece doğru cevap seçeneği olarak açıklanan “E" seçeneğinin değil “C” seçeneğinin doğru cevap olduğu yönünde tespit ve değerlendirmelere yer verildiği, cevap anahtarında idarece doğru olarak belirlenen seçenek dışında cevap seçenekleri arasındaki başka bir seçeneğin doğru olduğunun tespiti durumunda, idarece doğru olarak belirlenen seçenek dikkate alınarak değerlendirme yapılabileceğinden, bu hususun sorunun iptalini gerektirmeyeceği, davacının anılan sorunun iptaline yönelik isteminin reddi gerektiği, …
 
 …
@@ -91,6 +105,8 @@ Konunun özel ve teknik bilgi gerektirdiği dikkate alınarak mahkemece anılan 
 İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, kararın kaldırılması, davanın reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA oyçokluğuyla …
 
 ## Danıştay 4. D. 2023/11036 E., 2024/204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056018900)
 
 Uyuşmazlığın; 7269 sayılı Kanun uyarınca heyelan afeti nedeniyle afete maruz bölge ilan edilmesine ilişkin olması ve çözümünün özel ve teknik bilgiyi gerektirmesi nedeniyle, Danıştay Altıncı Dairesinin 08/12/2021 tarih ve E:2021/8207 sayılı ara kararıyla keşif ve bilirkişi incelemesi yaptırılmasına karar verilmesi üzerine, Naip Üye …
 
@@ -103,6 +119,8 @@ tarafından re'sen seçilen bilirkişiler; Prof. Dr.
 'dan oluşan bilirkişi kurulu ile birlikte mahallinde 14/03/2022 tarihinde gerçekleştirilen keşif ve bilirkişi incelemesi sonucunda düzenlenen raporda özetle; Afete maruz bölge ilan edilen alanda, Germav formasyonuna ait kil-kiltaşı-marn içerisinde geçmişte heyelan oluştuğu, dava konusu işlem ve keşif tarihi itibarıyla da mevcut olduğu ve hareketine devam ettiği belirtilmiştir. Mevcut heyelanın hareket türünün “kayma” olduğu, yakın geçmişte hareket etmesi ve halen de hareketine devam etmesi nedeniyle “aktif heyelan” özelliği taşıdığı, aktif heyelanın belirtileri olan tansiyon çatlakları, ağaçlardaki eğilme ve heyelanın üst kısmında topoğrafya eğiminin azalmasının açıkça görülebildiği, aktif heyelan niteliğinde olması nedeniyle alanda heyelan riskinin bulunduğu, hareketinin özellikle yağışlı dönemlerde artmasının beklendiği, ayrıca heyelanın kapladığı alanın bilinmediği açıklanmıştır.
 
 ## Danıştay 10. D. 2023/4642 E., 2023/8586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066869400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; tekneyi kontrole giden S.G.
 
@@ -118,6 +136,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 4. D. 2023/11980 E., 2023/6681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049161000)
+
 Müdahil (davalı yanında) tarafından, davanın süresinde açılmadığı, Mahkeme kararında gerekçeye yer verilmemiş olduğu, bilirkişi raporunda dava konusu işlemin teknik olarak yeterli ve uygun olduğu yolunda görüş bildirildiği, Mahkemece çözümü özel ve teknik bilgiyi gerektiren bir konuda bilirkişi raporunun aksine karar verilmesinin hukuka aykırı olduğu, Mahkemece nakliye yolu hususunda ek rapor alınarak karar verilmesi gerektiği halde bunun yapılmadığı, söz konusu yol güzergahının bilirkişi heyetince gözleme dayalı olarak incelenmediği, nakliye güzergahı olarak köy yolu dışında ayrı ve bağımsız bir yolun da mevcut olduğu, köy yolunun proje alanına ulaşım ve nakliye amacıyla kullanılmadığı, gerekli orman izinleri alınmak ve projesi İl Özel İdaresince onaylanmak suretiyle köy yolu haricinde farklı bir güzergahtan sadece proje alanı için kullanılmak üzere alternatif bir yolun halihazırda açılmış olduğu, Mahkeme kararı nedeniyle iş ve çalışma hürriyetinin kısıtlandığı ileri sürülmektedir.
 
 KARŞI TARAFIN SAVUNMASI :
@@ -130,6 +150,8 @@ Bu durumda, dava konusu "ÇED Gerekli Değildir" kararının Mahkemece iptali ne
 
 ## Danıştay 4. D. 2023/11039 E., 2023/5901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042906600)
+
 Dosyanın incelenmesinden, Mülga Afet İşleri Genel Müdürlüğü'nün 25/04/1987 tarihli jeolojik etüt raporunda; meskun alan ile Devrekani Çayı arasındaki tarım arazilerinde heyelan görüldüğü, kayaların iri bloklar halinde koparak meskun saha içerisine düştüğü, 12 konuttan sadece 5'inde ikamet edildiği, diğer konutların bakımsızlıktan virane halde olduğu, ikamet edilen 5 konutun nakledilmesinin gerektiği, Gündoğdu Mahallesinde düşmeye müsait binlerce küplük kaya parçalarının mevcut olduğu, kaya düşmesinin tedbirlerle önlenmesinin ekonomik bulunmadığı hususlarının belirtildiği davaya konu alanın, 05/01/1989 gün ve 89/13674 sayılı Bakanlar Kurulu Kararı ile 7269 sayılı Kanunun 2. maddesi uyarınca afete maruz bölge olarak ilan edildiği ,anılan Bakanlar Kurulu Kararı ile kabul edilen koordinatsız kroki halinde olan afete maruz bölge sınırı yerinde koordinat alınarak sayısallaştırılması amacıyla Kastamonu Valiliği İl Afet ve Acil Durum Müdürlüğünce hazırlanan 31/03/2021 tarihli jeolojik etüt raporunda;
 19/03/2021 tarihinde söz konusu alanın incelenerek güncel durum tespitinin yapıldığı ve paftasına aktarıldığı, yapılan incelemede bölgenin büyük bir bölümünün halen aktif bir heyelan ve kaya düşmesi etkisi içinde kaldığının belirlendiği, 25/04/1987 tarihli jeolojik etüt raporu ekinde koordinatsız kroki halinde olan afete maruz bölge sınırının güncel durum tespitiyle sayısallaştırılmasının yapıldığı, alan için yeniden afete maruz bölge kararı alınması gerektiği hususlarının belirtildiği, 31/03/2021 tarihli jeolojik etüt raporuna dayanılarak, ... tarih ve ... sayılı Cumhurbaşkanı Kararı ile; Kastamonu İli, Cide İlçesi, ... Köyü, ... Mahallesi sınırları içerisinde bulunan alanın 7269 sayılı Umumi Hayata Müessir Afetler Dolayısıyla Alınacak Tedbirlerle Yapılacak Yardımlara Dair Kanunun 2. ve 14. maddeleri uyarınca afete maruz bölge olarak ilan edildiği dava konusu Cumhurbaşkanı Kararının davacılara ait taşınmazlar yönünden iptali istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
@@ -137,6 +159,8 @@ Dairesince uyuşmazlığın 7269 sayılı Kanun uyarınca heyelan ve kaya düşm
 ağaçların muhafaza edilmesinin çok önemli olduğu, herhangi bir şekilde bu ağaçların kesilmesi veya yangın vb. afetler dolayısıyla ağaçların yok olması durumunda, gelecekte oluşabilecek kaya düşmesinin yapılara kadar ulaşmasının olası olabileceği, özet olarak; paleo heyelanın insan tarafından tetiklenmesi veya kaya blokları ile yapılar arasındaki ağaçların yok olması durumunda, alanda heyelan ve kaya düşme riskinin bulunduğu, bu tür tetiklemeler ve insan etkisinin olmadığı durumda ise, keşif alanında böylesine bir heyelan ve kaya düşme riskinin beklenmediği, dava konusu işlem ve keşif tarihi itibarıyla, heyelan ve kaya düşme riski bulunmadığının belirtildiği görülmüştür.
 
 ## Danıştay 6. D. 2023/3015 E., 2023/4512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957675600)
 
 DANIŞTAY TETKİK HAKİMİ …
 
@@ -147,6 +171,8 @@ DANIŞTAY TETKİK HAKİMİ …
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 2. D. 2023/2174 E., 2023/3685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026657500)
 
 İlk Derece Mahkemesi Kararının Özeti :
 
@@ -161,6 +187,8 @@ sağlamadığı, yeniden sınava alınması gerektiği gerekçesiyle; dava konus
 …İdare Mahkemesince verilen …günlü, E:…, K:…sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize tabi ilk kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2022/6215 E., 2023/3631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976151500)
 
 İdare Mahkemesince verilen …
 
@@ -190,6 +218,8 @@ sayılı kararda, dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve
 
 ## Danıştay 7. D. 2020/295 E., 2023/2629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007575200)
+
 İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, davalı idarece yaptırılan bilirkişi incelemesi üzerine düzenlenen rapor ile uyuşmazlık konusu eşyanın … gümrük tarife istatistik pozisyonunda yer aldığı tespit edildiğinden dava konusu işlemin vergilere ilişkin kısmında hukuka aykırılık bulunmadığı; ithal olunan eşyanın, beyanname ve eki belgelerin incelenmesi suretiyle gerçekte hangi pozisyon ve orana tabi olduğunun tespitinin, idarece kendiliğinden yapılabilecek durumda olması karşısında; olayda, idareye sunulan bilgi ve belgelerin, eşya için uygulanacak gümrük vergi oranının belirlenebilmesi bakımından, eksik veya yanlış ya da yanıltıcı olduğu konusunda herhangi bir iddianın bulunmaması karşısında, davacı adına ceza kararı alınmasında hukuka uyarlık bulunmadığı gerekçesiyle kısmen davanın reddine, kısmen de dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -201,6 +231,8 @@ Yargılama Hukukunda, bilirkişi, davanın çözümünün gerektirdiği özel ve
 Kararın, ek tahakkuka ilişkin hüküm fıkrasının ise BOZULMASINA …
 
 ## Danıştay 10. D. 2022/4192 E., 2023/1474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990339600)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -217,6 +249,8 @@ Davanın kabulüne ilişkin … İdare Mahkemesi kararına yönelik olarak yapı
 
 ## Danıştay 10. D. 2019/8772 E., 2023/945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987805000)
+
 Dava konusu Yönetmeliğin iptali istenen 4 maddesinin 1. fıkrasının (b) bendinde "Bilirkişi: Çözümü; uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde oy ve görüşünü sözlü ya da yazılı olarak vermesi için başvurulan kişi veya kuruluş şeklinde tanımlanmış olup davacı tarafından madde de yeralan "kuruluş" ifadesiyle bilirkişi yapmak amacıyla kurulacak olan bir şirketin ilerde sakınca doğuracağı gerekçesiyle anılan ifadenin iptali talep edilmekte ise de 6100 sayılı Kanunun 268. maddesinin ikinci fıkrasında da görüş bildirmekle yükümlü kılınan kuruluşlara görevlendirildikleri konularda bilirkişi olarak başvurulacağı şeklinde düzenlendiği hususu gözönüne alındığında Yönetmelik maddesinin dayanağı Kanun hükmüne paralel şekilde düzenlenmiş olduğu anlaşılmakta olup söz konusu düzenleme çözümü özel ve teknik bilgiyi gerektiren hallerde sadece gerçek kişilerden değil, konunun uzmanı olan kuruluşlardan da bilirkişi olarak yararlanmayı mümkün kılmaktadır.
 
 Yönetmeliğin 7. maddesinin 1. fıkrasının (b) bendinde yer alan "Bilişkişilik yapacağı alanda en az üç yıllık mesleki deneyime sahip olmak", (c) bendinde "Devlete karşı işlenen suçlar" ibaresinin ve (ğ) bendinde yer alan "... Meslek kuruluşunun mevzuatına göre bilirkişilik yapabilmek için uzmanlık alanını gösteren sertifika, uzmanlık belgesi, yetki belgesi ve benzerlerinin alınmasının zorunlu olduğu hallerde bu belgeye sahip olmak" ibaresinin hukuka aykırı olduğu, soyut ve haksız uygulamalara sebebiyet vereceğini davacı iddia etmekte ise de; madde metni ile bilirkişi listesine kabul edilebilmek için gerekli şartlar sayılmıştır.Bilirkişilik kurumunda mesleğinde belli bir yeteneğe ve deneyime sahip olanların bilirkişi olarak görevlendirilmesinin amaçlandığı hususu gözönüne alındığında ve "Devlete karşı işlenen suçlar", 5237 sayılı Türk Ceza Kanununun dördüncü kısmında düzenlenmiş olup bu düzenlemenin 657 sayılı Yasanın 48.maddesinde Devlet memurluğuna alınacaklar için aranan genel şartlarla da paralellik göstermesi karşısında davacının iddiasına itibar edilemez.
@@ -228,6 +262,8 @@ Dava konusu Yönetmelik'in 13. maddesinin 2. ve 3. fıkrası yönünden DAVANIN 
 …
 
 ## Danıştay 6. D. 2019/21933 E., 2022/10274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885488600)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 

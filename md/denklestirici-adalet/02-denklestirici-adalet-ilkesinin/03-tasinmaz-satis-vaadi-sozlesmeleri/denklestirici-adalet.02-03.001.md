@@ -71,6 +71,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 7. HD 2023/1874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933427100)
+
 Davalı ... Tasarım Proje İnş.
 
 …
@@ -83,9 +85,13 @@ Açıklanan sebeplerle taraf vekillerinin yerinde görülmeyen tüm temyiz itira
 
 ## Yargıtay 15. HD 2020/166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565502700)
+
 Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle davacının davalı ... ile birlikte yüklenici ... ile aralarında bulunan satış vaadi sözleşmesine göre ödemiş olduğu bedeli denkleştirici adalet ilkesine göre ...'dan talep etme hakkı olmasının tabii bulunmasına göre HUMK’nın 440.
 
 ## Yargıtay 13. HD 2018/8978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468301600)
 
 Davacı, davalı ile ... ...ilçesi .... mah.
 
@@ -106,6 +112,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 13. HD 2015/16151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175952300)
+
 Davacı, davalıların inşa ettiği binadan daire satın aldığını, taşınmazın eksik işlerini kendisinin tamamladığını,ancak tapuda ferağ verilmediğini ileri sürerek, yaptırdığı imalatlar bedeli ve taşınmaz değeri olarak toplam 80.000,00 TL'nin faizi ile ödetilmesine karar verilmesini istemiştir …
 
 Davalılar, davanın reddini dilemiştir.
@@ -119,6 +127,8 @@ Mahkemece,davanın kısmen kabulüne karar verilmiş;hüküm,davacı ve davalı 
 SONUÇ:Yukarıda açıklanan 1. bent gereğince davalının tüm, davacının diğer temyiz itirazlarının reddine,2.bent gereğince hükmün davacı lehine BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/3983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144001500)
 
 Davacı vekili, dava dilekçesinde; davalı arsa sahipleri İffet ve H.. A.. ile davalı yüklenici .. .San. AŞ. arasında düzenlenen 14.10.2005 tarihli "Satış Vaadi Şeklinde Düzenlenen Hasılat Paylaşımlı Konut Yapım Sözleşmesi" gereğince konutların satışından elde edilecek hasılatın %77'si yapımcıya, %23'ü arsa maliklerine ait olacağı konusunda anlaşma sağlandığını, bu sözleşme gereğince yüklenici şirketin daire satışına başladığını, davacının 31.07.2006 tarihli sözleşme ile yüklenici davalı ...San.
 
@@ -141,6 +151,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2014/16134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88465400)
+
 Davacı vekili dava dilekçesinde, davacının davalı ...'a ait arsada yapılan binanın 8. nolu dairesini davalı H.. vekili A.. A..'dan satış vaadi sözleşmesi ile 20.12.1996 tarihinde 70.000.000 TL ye satın aldığını, daha sonra davalı A.. A..'ın daireyi vekaleten dava dışı O..
 
 …
@@ -159,6 +171,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 13. HD 2009/11649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835046000)
+
 Davacı, davalı satıcıdan 17.01.2000 tarihli Taşınmaz Mal Satış Vaadi Sözleşmesi ile 131 ada, 2 parsel sayılı arsa vasfındaki taşınmazı satış bedelinin tamamını ödeyerek satın aldığını, satıştan bir süre sonra davalının imarlı arsa olarak sattığı arsanın da içinde bulunduğu taşınmazların tapu kayıtlarının iptali için Hazine tarafından dava açıldığını, dava sonucu ... Asliye Hukuk Mahkemesinin 2002/205 esas ve 2003/81 karar sayılı ilamı ile arazinin kumluk olması ve arazinin imar ve ifraza tabi tutulamayacağı gerekçesiyle Hazine adına tesciline karar verildiğini, bu karar ile zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla taşınmazın kıymet takdiri yapılarak tespit edilecek değeri ile birlikte dava tarihinden itibaren reeskont faiziyle davalıdan tahsilini istemiştir.
 
 Davalı, davacının dava konusu yerle ilgili dava olduğunu bilerek satın aldığını, tescil kararının bu yeri kapsamadığını, aksi kanaat olsa bile sorumluluklarının sadece sözleşmede yazılı bedel ile sınırlı olduğunu savunarak davanın reddini dilemiştir.
@@ -175,6 +189,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına
 
 ## Yargıtay 13. HD 2007/13359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839921400)
+
 Davacı, davalının gerek kendisi gerekse murislerinden düşen hisseyi 5.5.1997 tarihli noterde düzenlenen satış vaadi sözleşmesi ile satın alıp bedelini ödediğini, ferağı verilmeyince cebri tescil davası açtığını ancak bu gayrimenkullerin izale-i şüyuu davası sonucu satıldığını, satış dosyasında taşınmazların belirlenen değeri 9.460 YTL.nın faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, davacının ancak sözleşmedeki bedeli talep edebileceğini savunarak, davanın reddini dilemiştir.
@@ -186,6 +202,8 @@ Taraflar arasında düzenlenen 5.5.1997 tarihli gayrimenkul satış vaadi sözle
 SONUÇ: Açıklanan nedenlerle temyiz olunan mahkeme kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16485300)
 
 Davacı, davalılarla aralarında düzenlenen gayrimenkul satış vaadi sözleşmesine dayanarak açtığı tescil davasında, 389. parselle ilgili davasının,,bu., parsel açısından sözleşmenin geçersiz olduğundan bahisle mahkemece red edildiğini, bu parselle ilgili ödediği para nedeniyle davalıların sebepsiz zenginleştiğini bildirip, akdin ifasının imkansız olduğunun anlaşıldığı tarihteki, ödediği bedelin ulaştığı değerin tesbitiyle, şimdilik 10.000.000.00 TL tazmi- natın tahsilini istemiştir.
 
@@ -204,11 +222,15 @@ Sonuç: Birinci bent gereği sair temyiz itirazlarının reddine, ikinci bent ge
 
 ## İstanbul BAM 37. HD 2024/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002572000)
+
 K A R A R Malkara Asliye Hukuk Mahkemesince, "...işbu dava tarihinin 01/09/2021 tarihinden sonra olduğu ve yukarıda açıklandığı üzere Tekirdağ Asliye Ticaret Mahkemesinin yargı çevresinin ise Tekirdağ ili mülki sınırları olarak belirlenmesine karar verildiği ve faaliyete de 01/09/2021 tarihinden itibaren geçtiğinden Asliye Ticaret Mahkemesi sıfatıyla bakılması gereken iş bu dosyanın Tekirdağ Asliye Ticaret Mahkemesine görevsizlik ile gönderilmesine..." denilmek suretiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "...dava ve satış vaadi sözleşmesine konu taşınmazın mesken niteliği ile davalı kooperatif adına tapuda kayıtlı olduğu dosyada mevcut tapu kaydından anlaşılmaktadır. Davacı ile davalı kooperatif arasında dava konusu mesken niteliğindeki taşınmaza ilişkin satış vaadi sözleşmesi akdedildiği, satış vaadi sözleşmesinin usul ve yasaya uygun şekilde noterde resmi şekilde düzenlendiği sabittir. Davacının davalı kooperatifin ortağı ve üyesi olduğu iddia edilmemiş, buna ilişkin belge, bilgi ve kayıt sunulmamıştır.
 Davacı ile davalı kooperatif arasında ortaklık ve üyelik ilişkisi bulunmadığından uyuşmazlığın 1163 sayılı Kooperatifler Kanunun 99.maddesine göre ticari dava olduğunun ve uyuşmazlığın çözümünde asliye ticaret mahkemesinin görevli olduğunun kabulü ile mümkün değildir. Davacı ile davalı kooperatif arasında imzalanan gayrimenkul satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil davasında görevli mahkeme genel mahkeme olup asliye hukuk mahkemesidir. Davaya bakmaya Malkara Asliye Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir. Dava, davacıların murisi ile davalılar arasında yapıldığı iddia olunan kat karşılığı inşaat sözleşmesine istinaden davacının murisine kura ile bırakılacak 3 adet bağımsız bölümden teslim edilen 2 adet taşınmaz haricinde kalan 1 adet taşınmazın tapusunun devredilmediği gerekçesiyle davalı kooperatifin elinde kalan 3 numaralı bağımsız bölümün tapusunu iptali ile mümkün olmadığı takdirde tazminat ve ayrıca, kura çekme imkanı kalmadığından 3 numaralı bağımsız bölümün diğer taşınmazlara göre değerinin düşük olması halinde denkleştirici adalet ilkesine göre tespit edilecek değer farkının tahsili istemine ilişkindir.
 1163 sayılı Kooperatifler Kanunu'nun 99. maddesi uyarınca Kooperatifler Kanunu'ndan kaynaklanan hukuk davalarının tarafların sıfatlarına bakılmaksızın ticari dava olduğu kabul edilmişse de, taraflar arasındaki uyuşmazlığın, kat karşılığı inşaat sözleşmesinden kaynaklanmış olması ve davacılar murisinin kooperatif ortağı olmayıp, arsa maliki olması ve yine, kooperatifler kanunda düzenlenen herhangi bir husustan kaynaklanan uyuşmazlığın bulunmuyor olması karşısında, Kooperatifler Kanunu'nun anılan hükmünün somut olayda uygulama yeri bulunmamaktadır. Davacıların murisinin tüketici sıfatı da bulunmadığına göre taraflar arasında münakid olduğu iddia olunan mülkiyeti nakil borcu doğuran sözleşmeye dayalı açılan davaya bakmak görevi HMK 2. maddesi uyarınca genel mahkeme olan asliye hukuk mahkemesidir.
 
 ## İstanbul BAM 44. HD 2021/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644687100)
 
 Taraflar arasındaki uyuşmazlık, adi yazılı taşınmaz satış vaadi sözleşmesinin feshi nedeniyle, davacı-birleşen davalı tarafından sözleşme kapsamında ödenen bedelin iadesinin gerekip gerekmediği, bu sözleşmenin altında tarafların gerçek iradelerine uyan başka bir sözleşme olup olmadığı, var ise bu sözleşmeye üstünlük tanınması gerekip gerekmediği, üstünlük tanınır ise, davalı-birleşen davacının bu sözleşme kapsamında bir zarara uğrayıp uğramadığı, zarar miktarının ne olduğu, bu miktarın davacı birleşen davalı tarafından ödenmesi gerekip gerekmediği noktalarında toplanmaktadır. Dosyaya sunulu iki ayrı taşınmaz satış vaadi sözleşmesi incelendiğinde; sözleşme konusunun, Pendik ... mahallesi ... mevkii ... pafta ... ada ... parselde kayıtlı taşınmazın sözleşmedeki şartlarla satıcı (her iki sözleşme yönünden ayrı ayrı ... firması ve ... firması) tarafından alıcıya (... Tic. Ltd.
 Şti.) devredilmesi olduğu, davalı-birleşen davacı ... firması için taşınmaz hisse satış bedelinin 2.244.800,00 TL, davalı-birleşen davacı ... firması için taşınmaz hisse satış bedelinin 2.475.000,00 TL olduğu, bedelin 15.03.2008-15.11.2011 arasında kalan dönemler için vadeli senetler ile ödeneceğinin kararlaştırıldığı görülmüştür. Gerek davacı-birleşen davalı taraf ve gerekse karşı tarafın aşamalardaki beyanları dikkate alındığında, taşınmaz satış vaadi sözleşmesinin altında sözlü olarak başka bir sözleşme yapıldığı hususunda bir ihtilaf bulunmamaktadır. Öyleyse taşınmaz satış vaadi sözleşmesi görünürdeki sözleşmedir. Esasen tarafların gerçek iradelerinin ortaya konulması, uyuşmazlığın çözümü bakımından çok önemlidir. Bilindiği üzere sözleşme; iki tarafın karşılıklı ve birbirine uygun surette irade açıklamasıyla meydana gelmekte olup, bir tarafın bir şeyi teklif etmesi (icap-öneri) ve karşı tarafın onu kabul etmesi (kabul) ile sözleşme kurulur. Hukukumuzda sözleşmeye bağlılık (Ahde Vefa-Pacta Sund Servanda) ve sözleşme serbestliği ilkeleri kabul edilmiştir. Bu ilkelere göre, sözleşme yapıldığı andaki gibi aynen uygulanmalıdır.

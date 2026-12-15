@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2024/20 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988357600)
+
 Davacı vekili, 10.07.2018 tarihinde davalılardan ... Sigorta AŞ’ne zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ...’e ait sevk ve idaresindeki ... plakalı araçla davalı ...
 
 …
@@ -42,6 +44,8 @@ Davalılar ... Sigorta AŞ vekili ile ... Sigorta AŞ vekilinin istinaf başvuru
 
 ## İstanbul BAM 9. HD 2023/2303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984477200)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -59,6 +63,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin isti
 
 ## İstanbul BAM 19. HD 2023/2215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955714000)
+
 Dosya incelendiğinde davanın itirazın iptali talebinden ibaret olduğu, taraflar arasındaki uyuşmazlığın davacı tarafından davalıya 100.000,00 TL ödünç paranın davalı tarafından ödenip ödenmediği hususlarından kaynaklandığı tespit edilmiştir. İlk derece mahkemesince, tarafların sunmuş oldukları deliller dosya arasına alınarak tarafların iddia ve savunmaları kapsamında bilirkişi incelemesi yaptırıldığı görülmüştür.
 İlk derece mahkemesince "...Dosya kapsamından taraflar arasında süregelen bir ticari ilişki olduğu, davacının alacağının tahsili istemiyle icra dosyasında takip yaptığı, davalının yasal süresi içerisinde yaptığı itiraz üzerine takibin durmasına karar verildiği, davacının davalıya 100.00,00 TL borç verdiği hususunda davalının kabulü olduğu, davalının bu borca karşılık senet verildiği ve o senedin de icra dosyası kanalıyla ödendiği iddiasına yukarıda açıklanan gerekçelerle itibar edilmediği, bu haliyle davacı tarafın takip konusu miktar bakımından davalıdan alacaklı olduğunu ispat ettiği anlaşılmakla, düzenlenen uzman bilirkişi raporunun da mahkememizce dosya kapsamına uygun ve denetime elverişli bulunması nedeniyle davacı tarafın davalıdan 100.000,00 TL alacağının bulunduğu sabit olmuştur..." gerekçesiyle davanın kabulüne karar verildiği görülmüştür. TMK nun "I. İspat yükü" başlıklı 6. Maddesinde, " Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür." şeklinde düzenlendiği, HMK nun "İspatın konusu" başlıklı 187.
 Maddesinde " (1) İspatın konusunu tarafların üzerinde anlaşamadıkları ve uyuşmazlığın çözümünde etkili olabilecek çekişmeli vakıalar oluşturur ve bu vakıaların ispatı için delil gösterilir. (2) Herkesçe bilinen vakıalarla, ikrar edilmiş vakıalar çekişmeli sayılmaz.", "İkrar" başlıklı 188. Maddesinde, " (1) Tarafların veya vekillerinin mahkeme önünde ikrar ettikleri vakıalar, çekişmeli olmaktan çıkar ve ispatı gerekmez. (2) Maddi bir hatadan kaynaklanmadıkça ikrardan dönülemez. (3) Sulh görüşmeleri sırasında yapılan ikrar tarafları bağlamaz." şeklinde düzenlenmiştir. İçeriği itibariyle ise ikrar, basit (adi), vasıflı (mevsuf) ve bileşik (mürekkep) ikrar olarak üçe ayrılır.
@@ -69,6 +75,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Dairemiz ilk derece mahkemesi kararı
 
 ## İstanbul BAM 14. HD 2023/2147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981009100)
+
 Nitekim taraflar arasındaki email yazışmalarında yeni yer bulunması konusunun ele alındığı, davalı tarafından farklı tarihlerde davacının henüz yer bulamaması sebebiyle ek süreler verildiği de görülmektedir. Sonuç olarak, basiretli bir tacir gibi hareket etmek yükümlülüğü bulunan davacının, Protokol ve eki yatırım inşaat işi programı kapsamında taahhüt ettiği yükümlülüklerini yerine getiremediği anlaşıldığından mahkemece sözleşmenin feshinin haksız olmadığı ve davalının hakkını kötüye kullanmadığı yönündeki tespiti ile davanın reddine karar verilmesi usul ve yasaya uygun olmuştur. Davacı taraf, mücbir sebep iddiasında bulunmuş ise de, davacı bu iddiasını ispat edemediği gibi bu iddiasını ispat etmiş olsa dahi Protokolde standart ve yükümlülüklerin yerine getirilmesi için öngörülen iki yıllık süreye mücbir sebep ve olağanüstü hallerin de dahil olduğu, davacının bu hallerde dahi standartları iki yıllık sürede yerine getireceğini taahhüt ettiği nazara alındığında bu yöndeki istinaf sebebi yerinde görülmemiştir.
 Davacı taraf her ne kadar, Protokolü tek taraflı dayatma ile imzaladığını ileri sürmekte ise de, iradesinin bu şekilde fesada uğratıldığına dair süresi içinde başvurusunun bulunduğuna ilişkin bir delili de dosyaya sunamadığından aksi yöndeki istinaf sebepleri yerinde görülmemiştir. Öte yandan, uzman görüşü, bilirkişi raporu gibi takdiri delil olup takdiri mahkemeye aittir. Bu nedenle takdiri delil niteliğindeki uzman görüşü ile bilirkişi raporu arasındaki çelişkinin giderilmesi için bilirkişi raporu alınmasına gerek olmadığından davacı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir. Ayrıca mahkemece hükme esas alınan bilirkişi raporu hüküm kurmaya elverişli olduğundan yeni veya ek rapor alınması yönündeki istinaf sebebi de yerinde değildir.
 
@@ -77,6 +85,8 @@ Davacı taraf her ne kadar, Protokolü tek taraflı dayatma ile imzaladığını
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2023/2135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984696600)
 
 Dava davacının dava dışı şirketteki hisselerini davalıya devretmesinden doğan hisse devir bedeli alacağına ilişkindir.
 
@@ -94,6 +104,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyar
 
 ## İstanbul BAM 14. HD 2023/2131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979509200)
+
 Dr. ... tarafından düzenlenen uzman görüşünde; uyuşmazlığa konu olan mutlak getirili fonun serbest bir fon olduğu ve niteliği itibariyle garantili olmadığı, serbest fonların doğurduğu yükümlülükleri, serbest iradelerin doğrultusunda tarafların belirleyeceği, somut olayda mutlak getirili fonun, yatırım kuruluşunun stratejisinin mutlak getiri sağlamak doğrultusunda kurmayı taahhüt ettiği bir fon olarak ortaya çıktığını, fonun unvanının yatırım stratejisine uygun olması gerektiği ve yatırımcının bilgilendirildiği strateji belgesinin de yanlış, yanıltıcı veya eksik olmaması gerektiği, IBR fonunun negatif getiri ve nedenlerin dikkate alındığında, fonun yatırım stratejisine uygun şekilde yönetilmediği sonucuna varılarak zararın tazmini gerektiği bildirilmiştir. Davacı tarafından dosyaya sunulan Prof.
 Dr. ... tarafından düzenlenen uzman görüşünde; davalı şirket ile portföy yöneticilerinin davacıyı yeterince bilgilendirmedikleri, davacının iradesine aykırı şekilde riskli yatırımların tercih edildiği, USD bazında sabit ama mutlak getiri yerine kur hareketlerinden kazanç sağlamaya çalışıldığı belirtilmiştir.İlk derece mahkemesince kök ve ilk ek rapor ile ikinci ek rapor arasındaki çelişkiler değerlendirilmediği gibi uzman görüşleri de değerlendirilmeden karar verilmiştir. HMK'nın 293. maddesine göre uzman görüşü de hukuk davalarında deliller arasında kabul edilmiştir. Bu nedenle tarafların hukuki dinlenme hakkının sağlanması ve kararın gerekçesinin yasaya uygun olması için uzman görüşlerinin de mahkemece diğer deliller gibi değerlendirilmesi gerekir. Mahkemece uzman görüşlerinin değerlendirilmemesi usule aykırı olmuştur. Mahkemece alınan kök ve ilk ek rapor ile ikinci ek rapor arasında sonucu itibariyle önemli çelişkiler bulunduğu gibi, ikinci ek rapor da kendi içinde çelişkiler içermektedir.
 
@@ -103,6 +115,8 @@ Sözleşme ilişkisi davacı ile davalı şirket arasında olduğuna göre, dava
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 3. HD 2023/2094 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912567100)
 
 Dava, ayıplı araç tamirinden kaynaklanan tazminat talebine ilişkindir.
 
@@ -132,6 +146,8 @@ Bu durumda mahkemece son raporu düzenleyen bilirkişi heyetinden, iddia, savunm
 
 ## İstanbul BAM 13. HD 2023/1885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973567600)
+
 27deki sınırlamalara uygun davranmak şartıyla taraflar arasında serbestçe belirlenebileceği, Avrasya bakımından bu bedeli belirlemenin münhasıran yönetim kurulunun yetkisi içinde kaldığı, sorunun genel kurula getirilmesinin sadece istişare mahiyeti taşıdığı, bu kararların hükümsüzlüğünün ileri sürülmesinin düşünülemeyeceği, Anonim ortaklıkta kârın faaliyet gelirlerinden giderlerin çıkartılması suretiyle belirleneceği, bu bağlamda gemi kira sözleşmeleri uyarınca tekne sahiplerine ödenen kira bedeli/hakkedişin anonim ortaklık hesapları bakımından "gider" niteliği taşıdığı, hiçbir şekilde "kâr" dağıtımı olarak tanımlanamayacağı, Dolayısıyla dava konusu kararların TK m.
 408/2-(d) gereğince genel kurulun devredilemez yetkileri arasında sayılan "yıllık kâr üzerinde tasarruf"ta bulunma işlemi ile en küçük bir ilgisinin bile kurulamayacağı," hususları ile diğer hususların mütalaa edildiğini, Yukarıda bahsedilen hukuki mütalaadaki bu değerlendirmelerin, yerel mahkeme tarafından hatalı olarak gerekçeli kararda değerlendirmediğini; hiçbirisinin dikkate alınmadığını ve hükme esas alınan bilirkişi raporu ile hukuki mütalaa arasındaki çelişkilerin giderilmediğini; salt taraflarınca itiraza uğrayan Bilirkişi Raporlarındaki hatalı tespitlerin hükme esas alınarak karar verildiğini; aşağıda yer verilen Yerleşik Yargıtay Kararları uyarınca, mahkemece yapılan bilirkişi incelemesi neticesinde ortaya çıkan bilirkişi raporu ile taraflardan biri tarafından dosyaya sunulan uzman görüşü arasında çelişkiler bulunması halinde, çelişkilerin giderilmesi amacıyla dosyanın "yeni bir bilirkişi heyetine" tevdii edilmesi gerektiğine hükmettiğini ve bunun gerekçesi olarak, uzman görüşü sunan tarafın adil yargılanma hakkının ihlali oluşabileceğine vurgu yapıldığını ve esaslı itiraza uğrayan rapora dayanılarak uzman görüşün gerekçeli kararda değerlendirilmeden tartışılmadan karar
 verilmesininin bozma sebebi olarak görüldüğünü (Yargıtay 15. Hukuk Dairesi, 2015/5127 E. ve 2016/4635 K. sayılı ve 10.11.2016 tarihli kararı, Yargıtay 15. Hukuk Dairesinin 2020/3360 E., 2021/1893 K. sayılı ve 22.4.2021 tarihli kararı, Gaziantep Bölge Adliye Mahkemesi 13.
@@ -144,6 +160,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## İstanbul BAM 12. HD 2023/1820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992420200)
+
 Dinlenen tanık beyanlarından; davacı şirketi davalı şirket ortağı ... bey'in kötülediği beyan edilmiş ise de,adı geçenin şirket ortağı olmadığı her iki şirketle çalışan acente olduğu ve davacıdan pirimlerini alamadığı için sözleşme bitimine kadar bekleyip davalı ile çalışmaya karar verdiğini beyan ettiği, dinlenen tanıkların esasenweb site sebebi ile yanılarak davalı ile iş yapıldığına ilişkin beyanlarının olmadığı, sözlü olarak irtibat kurulması ve tarafların ayrılması nedeniyle fark etmeden davalı ile de çalışıldığının bildirildiği, tarafların ortaklık bitimi her iki yan tanık beyanlarından sanayi ve ticarethane tarifesi olarak müşterilerini paylaştıklarının anlaşıldığı, davalı şirket yetkilisi ... tarafından bizzat davacı şirketin kötülendiği , davacının marka ve ticari unvanına yönelik kötüleyici, incitici veya yanıltıcı sözler sarf edildiğini kanaatine varılacak bir beyan olmadığından davacı vekilinin kötüleme fiilinin ispatlandığına yönelik istinaf sebebi yerinde bulunmamıştır.Bilirkişi incelemesinde 2018 yılı rapor tarihi itibari ile tarafların internet sitelerinin tamamiyle farklı olduğu, ancak dosyaya sunulan teknik uzman mütalaası ile geriye dönük incelemede " www...com"
 isimli sitenin en eski kayıtlı görüntüsünün 2.11.2014 tarihi olduğu, arşiv kayıtlarında biz kimiz bölümünde ... isminin yazılı olduğu,en altta sahiplik bilgilerinde Web site haklarının ...'ye ait olduğunun belirtildiği, menü, alt menü, ve ana görsellerin ana sayfada yer alan tanıtım yazılarının, tekil sayfalarda yer alan makale ve görsellerin birebir kopyalandığı, haklı sebep ve teknik zorunluluk olmaksızın karıştırılmaya yol açacak şekilde kullanıldığı belirlenmiştir. Haksız rekabet sayılan bazı durumlar TTK'nın 55. maddesinde sayılmış olup, somut uyuşmazlık bakımından önem arzeden TTK'nın TTK 55/1-a-4 deki " Başkasının malları iş ürünleri faaliyetleri veya işleri ile karıştırılmaya yol açan önlemler almak" haksız rekabet olarak nitelendirilmiştir.
 
@@ -152,6 +170,8 @@ isimli sitenin en eski kayıtlı görüntüsünün 2.11.2014 tarihi olduğu, ar�
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/1803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973992600)
 
 Dava; davacı kooperatifin kefaleti ile kooperatif ortağının kullanmış olduğu kredinin davacı kooperatif tarafından ödenmiş olması sebebiyle ödenen bedellerin kooperatif ortağı olan asıl borçlunun mirasçılarından tahsili için başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058401200)
+
 Dava, genel kredi sözleşmesinden kaynaklı nakdi ve gayrınakdi 19 adet çek kanuni karşılık tutarının depo edilmesi için yapılan icra takibine vaki itirazın iptaline ilişkindir.
 
 …
@@ -38,6 +40,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2024/882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037266900)
+
 15.04.2016 tarihinde 3.000.000 TL limitli genel kredi ve gayrinakdi kredi sözleşmesi imzalandığı, davalının da 3.000.000 TL limit ile müteselsil kefil olarak 15.05.2017 tarihinde 1.000.000 TL ilave limit ile toplam kefalet limitinin 4.000.000 TL' ye yükseltilmiş olduğu, davalının kefaletinin TBK. 583. maddesinde belirtilen şekil şartlarına uygun olduğundan kefalet limiti dahilinde sorumluluğu bulunduğu anlaşılmıştır. Temerrüt tarihi açısından yapılan değerlendirmede, davacı bankanın asıl borçlu ve kefile gönderilmiş Bakırköy ... Noterliği’nin 16.02.2018 tarih ... Yev. no.lu ihtarnamesi ile, dava dışı asıl borçlunun 28.02.2018 tarihinde temerrüde düştüğü ancak müteselsil kefile yapılan tebligatın bila ikmal iade edildiği anlaşılmıştır. İhtarın gönderildiği adres davalı tarafından genel kredi sözleşmesinde belirtilen adrestir. TBK'nın 117.maddesi gereğince kural olarak muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer. İİK'nın 68/b maddesi ile genel kredi sözleşmesinin asıl borçluları yönünden düzenleme yapılmıştır. Yasa maddesinde;
 “Borçlu cari hesap veya kısa, orta, uzun vadeli kredi şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi kullanan tarafın kredi sözleşmesinde belirttiği adresine, borçlu cari hesap sözleşmesinde belirtilen dönemleri veya kısa, orta, uzun vadeli kredi sözleşmelerinde yazılı faiz tahakkuk dönemlerini takip eden onbeş gün içinde bir hesap özetini noter aracılığı ile göndermek zorundadır. Sözleşmede gösterilen adresin değiştirilmesi, yurt içinde bir adresin noter aracılığıyla krediyi kullandıran tarafa bildirilmesi halinde sonuç doğurur; yeni adresin bu şekilde bildirilmemesi halinde hesap özetinin eski adrese ulaştığı tarih tebliğ tarihi sayılır” hükmü yer almaktadır. Kefil, kefalet ettikleri sözleşmelerden dolayı asıl borçlunun borcundan kefalet limiti kapsamında tüm feriler dahil olmak üzere ( temerrüt faizi, masraflar ) sorumludur. Bunun dışında kefil temerrüde düşürülmüş ise asıl borçtan kefalet limiti ve kendi temerrüdünün hukuki sonuçları ile de sorumludur. Kefil hakkında icra takibi yapılabilmesi için ayrıca kendisine temerrüt ihtarında bulunulmasına gerek yoktur.
 
@@ -49,6 +53,8 @@ Müşteri sözleşme ve ekleri kapsamındaki borçlarını kararlaştırılan va
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038048300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı vekilinin aynı gerekçelerle ihtiyati haciz talep etmiş ve uzman görüşü sunmuş ise de; bu uzman görüşünün istinaf aşamasında da dosyada bulunduğu ve İstanbul BAM 12. Hukuk Dairesince yaklaşık ispat için yeterli görülmediği, buna göre İstanbul BAM 12.
 
@@ -63,6 +69,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden davacı vek
 
 ## İstanbul BAM 12. HD 2024/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041328400)
+
 …
 
 : Dava,genel kredi sözleşmesinden doğan alacağın tahsili için yapılan icra takibine vaki itirazın iptaline ilişkindir. Davalı alacaklı banka tarafından icra takibinde ,ticari kredi ve kredi kartı alacağı ayrıştırılmadan 85.173,65 -TL asıl alacak olmak üzere 227,61 -TL ihtarname gideri , 606- TL ihtiyati haciz vekalet ücreti ,121-TL ihtiyati haciz masrafı, 10.080,83- TL takipten evvel işlemiş faiz, 504,04- TL BSMV olmak üzere toplam 96.713,13TLnin tahsili için 31.10.2019 tarihinde icra takibi başlatılmıştır. İcra dosyasında mevcut ihtiyati haciz kararında 606- TL vekalet ücreti ile 117,50- TL yargı giderine hükmedilmiştir. İhtiyati haciz kararı her iki davalının sorumlu olduğu borç miktarı 36.500,71 -TL için verildiğinden her iki borçlu bakımından hesaba katılması gerekmektedir. Davalı alacaklı banka ; 19.9.2019 tarih ... yevmiye nolu ihtarname ile her iki borçluya ihtarname keşide ederek 6090 -TL 3 adet çek tazmin bedeli 27.028,18 -TL rotatif krediden olmak üzere 36.500,71- TL alacak talebinde bulunmuş,hesap kat ihtarı asıl borçluya sözleşmedeki adresine gönderilmiş ise de ;20.9.2019 tarihinde yapılamadığından iade edilmiştir.
@@ -74,6 +82,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 17. HD 2024/830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049703800)
+
 Tekstil isimli firmaya verdiği, konkordatoya tabi alacaklıların alacaklarının ödenmesinde kullanılabilecek olan kaynaklarla konkordatoya tabi borçların ancak %4,13'ünün ödenebildiği, şirketin ise konkordato ön projesinde konkordatoya tabi borçların %75'ini 2025, 2026 ve 2027 yıllarında 9 taksitte ödenmesini teklif ettiği, ortaya çıkan bu tablonun, sunulan konkordato ön projesinin hiçbir şekilde hayata geçme ihtimalinin bulunmadığını açıkça ortaya koyduğu, ticari defterlerden tespit edilen usulsüzlüklerin, şirketin konkordato kurumundan faydalanmaya layık olmadığını gösterdiği, Mahkemece iflas koşullarının oluştuğuna kanaat getirilmesi durumunda, İİK m.308, f.2 uyarınca tasfiyenin basit tasfiye usulune göre yürütülmesine karar verilebileceği, ... ve ... ise, derdest dosyadan konkordato talep eden ... şirketinin ortakları ve yetkilileri olduğu, bu kişilerin, ... şirketinin finans kurumlarına olan müteselsil kefaletleri nedeniyle konkordatoya başvurduğu, ... konkordatoyu başarıya ulaştırabilmesinin tamamıyla ... şirketinin konkordatoyu başarıya ulaştırmasına bağlı olduğu, ... şirketinin konkordatoyu başarıya ulaştırabilmesi mümkün olmadığından, ... de konkordatoyu başarıya
 ulaştırmasının mümkün olmadığı, ... ve ... tacir sıfatını haiz olduklarına dair herhangi bir veriye ulaşılamadığı bildirilmiştir.
 
@@ -82,6 +92,8 @@ ulaştırmasının mümkün olmadığı, ... ve ... tacir sıfatını haiz olduk
 308/2 maddesi uyarınca, konkordato süreci iflâsla sonuçlandığı takdirde, iflâs kararını veren mahkemenin, tasfiyenin basit veya adi tasfiye usulüne göre yapılmasına karar vereceği düzenlenmiştir. Her ne kadar somut olayda Mahkemece tesis edilen kararda tasfiye usulü belirlenmemiş ise de, düzenlenen bilirkişi raporunda tasfiyenin basit tasfiye usulune göre yürütülmesine karar verilebileceğinin belirtildiği gibi tasfiye işlemlerini yürüten Bakırköy ... İcra Dairesinin ... İflas sayılı dosyasında da basit tasfiye usulünün uygulanmasına karar verildiği anlaşılmıştır. Ayrıca iflas kararı ile birlikte iflas açılarak müflis şirketin tasfiye işlemlerine başlandığından esası etkilemeyecek nitelikte olan kaldırma kararlarının iflas prosedürünü sekteye uğratacağı ve daha sonrasında verilecek iflas kararı ile iflas yeniden açılacağından ilave zaman ve masraf kaybına yol açtığı dikkate alındığında bu husus kaldırma sebebi yapılmamıştır. Açıklanan sebeplerle, ilk derece mahkemesince tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davacılar vekili ile alacaklı ... Tic. Ltd. Şti. vekilinin istinaf başvurularının ayrı ayrı esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2024/820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034846900)
 
 Şti.’ne 27.02.2017 tarihinde Kredi Garanti Fonu Kefaleti ile 36 ay vadeli 250.000,00 TL kredi kullandırdığı, Kullandırılan kredinin vadesinde ödenememiş üzerine, kredi borçlusunun talebi ile kredi ... sayılı taksitli ticari kredi hesabından, aylık % 1,33 (yıllık % 15,96 ) akdi faiz oranı üzerinden 20.03.2020 valör tarihli 24 ay taksit ödemeli, 50.812,60 TL olarak yapılandırdığı, ... numaralı kredi hesabından %29 faiz oranı ile KGF kefaleti ile kullandırılan kredinin 3. yıl komisyon ödemesi olarak 01.03.2021 tarihinde 214,15 TL tahsil edilmek suretiyle nakit kredi kullandırıldığı, Kredi geri ödeme planında belirtilen taksitlerin süresinde ödenmemesi nedeniyle Beşiktaş ... Noterliğinden 05.08.2021 tarih, ... yevmiye numarası ile gönderilen hesap kat ihtarnamesinin kredi borçlusu ve müteselsil kefil borçlunun adresine 18.08.2021 tarihinde ulaştığı, ancak tebliğ edilemeden iade olduğu, Kredi borçlusu ... Elektrik ve ... Sanayi ve Ticaret Ltd.
 Şti.’ne İİK.68/b maddesi gereğince 18.08.2021 tarihinde tebliğ edilmiş sayılacağı, Ödeme için 7 gün süre verildiğinden temerrüt 25.08.2021 çarşamba günü mesai bitim saati itibariyle başlayacağı, İİK.68/b maddesi kredi borçluları için uygulanabileceği, müteselsil kefiller için uygulanamayacağı dikkate alındığında müteselsil kefil ...’ün temerrütü takip tarihi olan 12.08.2021 tarihi itibariyle başlayacağı, Keza, ... nolu kredi hesabı için gönderilen ihtarnamenin de kredi borçlusu ... Elektrik ve ... Sanayi ve Ticaret Ltd.
@@ -94,6 +106,8 @@ tarihlerinde tebliğ edilmiş sayılmış olmakla, icra takibi henüz verilen 7 
 MUHALEFET ŞERHİ Dava, genel kredi sözleşmesinden kaynaklı alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptaline ilişkin olup …
 
 ## İzmir BAM 17. HD 2024/817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019482900)
 
 Davalı vekili Mahkememize ibraz ettiği 28.12.2018 tarihli cevap dilekçesinde; davacı tarafın iddialarının kabulünün mümkün olmadığını ve haksız davanın reddi gerektiğini, işbu davanın istanbul Mahkemelerinde ikame edilmesi gerektiği ve bu nedenle davada yetkisizlik karan verilmesi gerektiğini, Davacının İddialannm tamamıyla gerçek dışı olduğunu, müvekilinin hiç bir şekilde başka bir marka ile anlaşma yapmadığı ve başka bir markanın birasını işletmesinde satmadığını, bu hususun davalı şirketin şirket defterlerinin incelenmesi sonucunda açığa çıkacağını, müvekkilinin basiretli bir tacir gibi davranarak sözleşmeden doğan yükümlülüklerini eksiksiz bir şekilde ifa ettiğini, buna karşılık davacı tarafın yükümlülüğü olan sözleşme konusu biralan temin etme borcunu gereği gibi ifa edemediğini, davacı tarafın çok sık işçi değiştirmesinden dolayı müvekkili şirket tarafından verilen bira siparişlerinde gecikme olduğu ve hiç bir siparişin zamanında gelmemeye başladığım, bu hususun müvekkili şirketin ticaret hayatını olumsuz yönde etkilediğini ancak yine de müvekkil şirket tarafından sözleşmeye aykın davranamadığını, müvekkilinin bu konu hakkındaki şikayetim ...
 
@@ -115,6 +129,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## Ankara BAM 21. HD 2024/787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046249100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile dava dışı asıl kredi borçlusu ...Şti. arasında davalının müteselsil kefaleti ile genel kredi ve teminat sözleşmesi imzalandığı, sözleşme uyarınca kredi hesapları açıldığı ve krediler kullandırıldığı, dava dışı kredi borçlusunun, kredi borçlarını ödememesi üzerine kredi hesapları kapatılarak davalı ile dava dışı asıl borçlu ile müteselsil kefil borçlulara Bartın 1.
 
 …
@@ -134,6 +150,8 @@ Bartın İcra Müdürlüğü’nün 2019/4787E. sayılı takip dosyasının ince
 Ankara 4. Asliye Ticaret Mahkemesi'nin 05/10/2022 tarih ve 2021/365 Esas 2022/730 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030218700)
 
 Ltd Şirketi arasında 03.06.2011 tarihinde yetkili satıcılık sözleşmesinin kurulduğu, sözleşmede davalı şirketin yetkili satıcı olarak yer aldığı, sözleşmenin 18.maddesinde, İstanbul Mahkemelerinin ve İcra Dairelerinin tek yetkili yer olarak belirlendiği, sözleşmesinin konusunun 1.maddede, yetkili satıcı tarafından ... markasının ününe yakışır bir şekilde belirtilen sistem dahilinde listede belirtilen ... tarafından dağıtımı yapılan ürünlerin tüketiciye sunumu olarak belirtildiği, cari hesap sözleşmesinin 5.maddede düzenlendiği, davalı şirket tarafından davacı şirket adına 24.06.2008 tarihinde resmi senet ile birinci derecede ... taşınmaz hissesi üzerine ipotek tesis edildiği, ipotek senedinde 10 nolu meskenin tamamının ... adına kayıtlı iken davacı şirketin ticaretiyle iştigal eden davalı şirketin satın aldığı ve bundan böyle satın alacağı emtia ve taraflar arasındaki sözleşmeden kaynaklanan reklam-dekorasyon ve cezai şart nedeniyle davacı şirkete borçlandığı ve bundan böyle borçlanacağı meblağın 100.000,00 TL'lik kısmına müşterek borçlu müteselsil kefil olduğu, davacı şirketin ticari defterlerinin tek taraflı delil kabul edildiği hususlarına yer verildiği, 13.10.2003 tarihli
 ipotek belgesinde ise Samsun merkezde bulunan ... parsel numaralı taşınmazdaki 10 nolu mesken için davalılardan ... tarafından ipotek tesis edildiği, ipotek bedelinin birinci derecede ve 60.000.000,00 TL olduğu, 10.10.2013 tarihli ipotek belgesi ile davalılardan borçlu ... tarafından Samsun ili Atakum ilçesindeki mevcut parseldeki bağımsız mesken yönünden 150.000,00 TL bedelli ipotek tesis edildiği, ipotek sözleşmelerinin tamamının davalılardan şirket yararına gerçekleştirilmiş olduğu, davacı şirket tarafından davalılara Bakırköy ...
@@ -161,6 +179,8 @@ Bu sebeple ilk derece mahkemesince alınan bilirkişi raporunda dava konusu kred
 Davacının gayri nakdi alacak olarak çek yaprak bedellerinin depo edilmesi talebi açısından ise davalı ... müteselsil kefil olup müteselsil kefillerin bankanın yasa gereği ödemekle yükümlü oldukları çek yaprak bedellerinden sorumlu tutulabilmesi için sözleşmede bu konuda açık bir hükmün bulunması gerekir. Ancak 04/07/2018 tarihli genel kredi sözleşmesi hükümleri incelendiğinde davalı kefilin çek yaprağı depo bedelleri yönünden sorumlu olduğuna dair açık bir hükme rastlanmamıştır. Sözleşmenin ''Çek Karnesi Verilmesine Bağlı Gayrinakdi Kredi'' başlığı altındaki 9.21 maddesi asıl borçluya yönelik bir hüküm olduğundan davacının davalı ... hakkındaki gayrı nakdi alacak olarak çek yaprak bedellerinin depo edilmesi talebinin ise reddine karar verilmesi gerekmektedir.
 
 ## İstanbul BAM 13. HD 2024/732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026911000)
 
 Bankası T.A.O.’nun İzmit Şubesi ile dava dışı ... arasında, dava dışı ...’in müteselsil kefaleti ile 13.04.2018 tarihinde 2.00.000 TL limitli ... sayılı Kredi Genel Sözleşmesi akdedildiği, bu sözleşmede davalı ...’in müteselsil kefil olarak imzasının bulunmadığı, Kredi Sözleşmesinin; “Hesapların Kesilmesi, Temerrüt ve Borçlara Muacceliyet Verilmesi, Sözleşmenin Feshi” başlıklı 11/2. maddesinde, “Müşteri, işbu Sözleşme ve ekleri kapsamında herhangi bir borcunu vadesinde veya vadesinden önce Banka’ca yapılacak bildirim üzerine eksiksiz olarak ödemediği takdirde, ödenmeyen borç ayrıca protesto keşidesine, ihtarname gönderilmesine, mehil tayinine velhasıl hiçbir kanuni takip ve teşebbüs icrasına mahal kalmaksızın muaccel ve Müşteri mütemerrit olur. Bu halde Müşteri Banka’nın ilk talebi üzerine muaccel olan borcunu faizi ve bilcümle ferileri ile birlikte Banka’ca bildirilecek süre içinde ödemeyi kabul ve taahhüt eder.
 Aksi halde, Müşteri’nin Banka’ya olan tüm borçları muaccel hale gelir.” ve “Temerrüt Faiz Oranı” başlıklı 12. maddesinde, “Müşteri’nin temerrüde halinde Banka, vadesinde ödenmeyen anapara ile hesaba tahakkuk ettirilmiş olan fakat zamanında ödenmeyen faiz, komisyon, ücret, masraf, fon kesintisi, vergi ve diğer eklentileri ister tahakkuk ettirildikleri hesapta, isterse ayrı bir hesapta takip edilsin, bunlardan oluşan meblağa, Banka’ca kredilere uygulanan en yüksek faiz oranına bu oranın % 50’sinin ilavesi suretiyle bulunacak oran üzerinden faiz uygulama yetkisine sahiptir.” hükümlerinin yer aldığı anlaşılmıştır. 3.b. Kredilerin Kullandırılması: Dava dışı borçluya kullandırılan krediler şu şekildedir: 3.b.1)Davacı ... Bankası T.A.O.’nun, İzmit Şubesi ile dava dışı ... arasında imzalanan 04.12.2017 tarih ve ... sayılı Kredi Genel Sözleşmesi uyarınca, ... ’e, lehine teminat mektubu verilerek ... risk numarası ile gayri nakit kredi kullandırıldığı ve adına ... numaralı ticari kredili mevduat hesabı açıldığı ve ... numaralı ticari kredi kartları verilerek kullandırıldığı anlaşılmıştır.3.b.2)Davacı ....

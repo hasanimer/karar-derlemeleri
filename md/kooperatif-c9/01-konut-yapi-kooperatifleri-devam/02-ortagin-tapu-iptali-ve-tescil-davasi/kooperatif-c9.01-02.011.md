@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2010/4715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546118100)
+
 Davacı vekili, evlilik birliği içinde edinilen ve davalı adına tapuda kayıtlı bulunan 15017 ada 1 parseldeki 75 numaralı dubleks meskenin alımında vekil edeninin katkısının bulunduğunu, 1147 ada 28 parseldeki 14 numaralı meskenin 1/2 payı üzerinde ise yasa gereği katılma alacağı hakkı olduğunu açıklayarak fazlaya ilişkin hakları saklı kalmak üzere dubleks mesken için 50.000 TL, 14 numaralı mesken için 25.000 TL.nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, uyuşmazlık konusu her iki taşınmazın da kişisel malı olduğunu, davacının alımlarda bir katkısının bulunmadığını açıklayarak davanın reddine karar verilmesini savunmuştur.
@@ -36,6 +38,8 @@ Davacı vekilinin temyiz itirazlarının açıklanan nedenle kabulü ile hükmü
 
 ## Yargıtay 15. HD 2010/4290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775384100)
+
 Davacı ...; yargılamanın iadesine karar verilen Niğde 1. Asliye Hukuk Mahkemesi'nin 2002/359 Esas sayılı davasında; adına kayıtlı bulunan ... nolu parseldeki C1 Blok 9, 12 ve 16 nolu daireler ile C3 Blok 13 nolu dairenin 1/3 payının iptâli ile davalı kooperatif adına tescilini, davalı kooperatif adına kayıtlı bulunan C1 Blok 13 nolu dairenin 1/3 payı ile C3 Blok 9, 12 ve 16 nolu dairelerin tapularının da iptâli ile adına tescilini istemiştir.
 
 …
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar SS Hilal Konut Yap
 
 ## Yargıtay 15. HD 2010/4261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774824800)
+
 Her ne kadar sözleşmede üzerine inşaat yapılacak taşınmaz aynen “33 pafta 2079 adadaki 10.0404 m2’lik gayrimenkul” şeklinde tanımlanmış ve dava sırasında arsa sahipleri 2079 parsel alanının esasen 11.040 m2 olup bu miktarın 1000 m2’sinin yüklenici kooperatife devrini amaçlamadıklarını ileri sürmüşlerse de, dosya kapsamında mevcut bulunan 29.07.1986 tarihli akit tablosundan arsa sahiplerinin tapuda “bizzat” 11.040 m2 miktarlı ... parseli kooperatife devretmeleri, yine sözleşmede taşınmazın kısmen devrinin kararlaştırıldığına ilişkin herhangi bir ifadeye yer verilmemiş olması, hatta taşınmaz üzerinde bulunan arsa sahiplerine ait müştemilatın gerektiğinde yıkılarak kendilerine inşaatın bitimine kadar bir dairenin kiralanacağının belirtilmesi karşısında anılan savunmanın yerinde olmadığı anlaşılmıştır.
 
 Yanlar arasında düzenlenen ve uyuşmazlığın kaynağını oluşturan 25.06.1986 tarihli sözleşmede arsa devri karşılığında bağımsız bölüm teslimi taahhüt edilmiş olmakla hukuki niteliğince BK’nın 355 ve devamı maddelerinde düzenlenen eser sözleşmelerinin kendine özgü bir türü olan arsa payı karşılığı inşaat sözleşmesidir. Bahsi geçen sözleşmelerin tapu devri taahhüdü içermeleri nedeniyle BK’nın 213, MK’nın 706, Tapu Kanunu’nun 26 ve Noterlik Kanunu’nun 60. madde hükümleri gereğince bizzat tapu memuru huzurunda veya noter aracılığı ile düzenleme şeklinde yapılmaları geçerlik koşuludur. 25.06.1986 günlü sözleşme bu geçerlik koşuluna uygun olmayıp adi yazılı şekilde düzenlendiği için ilke olarak geçersiz ise de arsa sahiplerince devri taahhüt edilen taşınmaz 29.07.1986 tarihinde kooperatif adına tescil edilmiş olduğundan artık şekil eksikliğinin ileri sürülmesi hakkın kötüye kullanılmasını teşkil edeceği için (MK.2.m.) Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun 30.09.1988 T., 1987/2 E., 1988/2 K. sayılı içtihadı birleştirme kararı gereği anılan sözleşmenin geçerli hale geldiğinin kabulü zorunludur.
@@ -57,6 +63,8 @@ Yanlar arasında düzenlenen ve uyuşmazlığın kaynağını oluşturan 25.06.1
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı-birleşen dava davacıları arsa sahiplerinin diğer temyiz itirazlarının reddine, 2. ve 3. bentler uyarınca hükmün davalı-birleşen dava davacıları arsa sahipleri yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2010/1651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633404800)
 
 Davacı, ... Küçük Sanayi Sitesi Kooperatifindeki 88 numaralı dükkanın 1/2 hissesinin kooperatif üyesi olan dava dışı ...’ndan eşi ... ile davalı ...’ın devraldığını, davalı ...’ün 1/2 payı 05.10.2004 tarihinde kendisine devrettiğini, bu yüzden 88 numaralı dükkanın 1/2 payının davalı adına olan tapu kaydının iptali ve adına tescilini, kooperatif üyeliğinin hükmen tespitini istemiştir.
 
@@ -71,6 +79,8 @@ Görüldüğü üzere taraflar arasındaki uyuşmazlık dava dışı ... Küçü
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 8. HD 2010/1591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519401600)
 
 Davacı vekili, davalı ile evlilikleri sırasında ortak kazançla elde edilen ve davalı adına alınan Karşıyaka Küçükçiğli köyü 1123 ada 1 parsel üzerindeki binanın 10 numaralı meskeni, ... köyünde 227 ada 10 parsel numaralı arsa ve ... plakalı araç alımlarında vekil edeninin katkısı olduğunu açıklayarak 50.000 TL. katkı payı alacağının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -88,11 +98,15 @@ Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazları yerinde g�
 
 ## Yargıtay 11. HD 2010/1308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009070000)
+
 Davadaki ana istem, davacı ile ortaklık ilişkisi veya başkaca dolaysız sözleşme bağı bulunmayan arsa malikine ait taşınmazın üzerinde inşa edilen nomine edilmiş bağımsız bölümün tapu kaydının iptali ve davacı adına temliken tesciline yönelik olup, davacı taraf ile ortağı bulunduğu davalı kooperatif arasındaki ortaklık statüsünden kaynaklanan veya bu sıfata bağlı doğrudan bir talebe dayanmamaktadır. Davanın bu niteliğine nazaran, temel istemin ilişkin bulunduğu taşınmazın kain olduğu Beylikdüzü'nün sınırları içindeki Büyükçekmece İlçesi'nin Bakırköy Ticaret Mahkemesi'nin yetki alanı içerisinde kalmasına nazaran uyuşmazlığın esasına girilmek gerekirken, HUMK'nun 13/1.maddesinde düzenlenen ve kamu düzenine ilişkin bulunmakla kendiliğinden gözetilmek gereken yetki kuralı gözden kaçırılmak suretiyle yazılı olduğu gibi hüküm kurulması doğru görülmemiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının kamu düzenine temas eden kesin yetki yönünden BOZULMASINA …
 
 ## Yargıtay 10. HD 2010/465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492152300)
 
 Davacı; teslim edilen ürün bedellerinden yapılan tevkifatlar nedeniyle ilk tevkifatı takip eden aybaşından itibaren, tescil tairihine kadarki dönemde 2926 sayılı Yasa kapsamında ......sigortalısı olduğunun tespitini istemiştir.
 
@@ -108,6 +122,8 @@ SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 20. HD 2009/17077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894333300)
+
 Davacı Hazine 08.02.2006 tarihli dilekçesiyle, ... Köyü (Mahallesi) 27460 ada 4 sayılı parselin, 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisindeyken, 1988 yılında yapılan ve kesinleşen 3302 Sayılı Yasanın 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartıldığını, taşınmazın kesinleşen orman sınırları içinde olduğu göz önünde bulundurulmadan dava konusu parselin davalılar adına tapuya kayıt edildiğini, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki davalılar adına olan bu tapu kaydının iptalini ve Hazine adına tescilini istemiştir.
 
 …
@@ -119,6 +135,8 @@ Arsa niteliğindeki ve 4046 m2 yüzölçümünde tapuda paylı olarak davalılar
 Yasanın 2/2 maddesinin “Orman sınırları dışına çıkartılan bu yerler Devlete ait ise Hazine adına, hükmi şahsiyeti haiz amme müesseselerine ait ise bu müesseseler adına, hususi orman ise sahipleri adına orman sınırları dışına çıkartılır. Uygulama kesinleştikten sonra tapuda kesin tashih ve tescil işlemi yapılır.” Hükmü gözetilerek, Hazine adına tapuya tesciline karar verilen çekişmeli parsellerin tapu kaydının beyanlar hanesine 6831 Sayılı Yasanın 2/B Maddesi gereğince Hazine adına orman sınırları dışına çıkarıldığına ilişkin şerh yazılmasına karar verilmesi gerekirken, bu niteliği belirtilmeden Hazine adına tapuya tescil edilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasında birinci bendde dördüncü satırda yer alan “…davacı adına TAPUYA TESCİLİNE” cümlesinden sonra gelmek üzere “bu bölümün tapu kaydının beyanlar hanesine, 6831 Sayılı Yasanın 2/B Maddesi gereğince Hazine adına orman sınırları dışına çıkarıldığının yazılmasına” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA …
 
 ## Yargıtay 20. HD 2009/16698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893474800)
 
 Davacı vekili, ... Köyü 133 ada 40 parselin (yenilemeden önce 770 parsel) öncesi itibariyle orman olduğu ve 1991'de yapılan orman kadastro çalışmasında da 2/B madde sahasında kaldığı halde, 1988'de yapılan arazi kadastrosunda gerçek kişi adına tescil edildiğini bildirerek, taşınmazın tapu kaydının iptalini ve 2/B niteliği ile Hazine adına tescilini istemiştir. Mahkemece, davalı S.S....
 
@@ -136,6 +154,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarının kabul
 
 ## Yargıtay 21. HD 2009/13704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870221700)
+
 Davacı, 1.11.1996 tarihinden itibaren tarım ... sigortalısı olduğunun tespiti ile borcu bulunduğu yönündeki işlemin iptaline, isteğe bağlı sigortalılığının tespitine karar verilmesini istemiştir.
 
 …
@@ -149,6 +169,8 @@ Yapılan incelemede davacının 01.05.1981-31.01.1989 tarihleri arasında 506 sa
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2009/9803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867411700)
 
 Davacı, ilk kesinti tarihinden itibaren tarım ... sigortalısı olduğunun tespitine karar verilmesini istemiştir.
 
@@ -168,6 +190,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2009/6262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864509200)
+
 Davacı,1.1.1987-23.6.1992 tarihleri arasında tarım ... sigortalısı olduğunun karar verilmesini istemiştir.
 
 …
@@ -180,6 +204,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/5820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854869800)
+
 Davacı arsa sahibi sözleşme uyarınca inşaatların 5 yıl içerisinde bitirilip iskânı alınması gerektiğini, inşaat ruhsatı 29.12.1999 tarihinde alınmış olmakla 29.12.2004 tarihinde iskânı alınarak teslim edilmesi gereken binaların bu güne kadar teslim edilmediğini, kira kaybının konut başına aylık asgâri 250,00 TL’den 15 ay için 131.250,00 TL olduğunu ileri sürerek şimdilik 15.000,00 TL’nin yasal faiziyle birlikte tahsilini istemiş, mahkemece sözleşmeye göre işin süresi temel vizesinin alındığı tarihten itibaren 5 yıl olup temel vizesi 19.04.2004 tarihinde alındığından işin bitim tarihinin 19.04.2009 olduğu, davanın ise süre dolmadan 21.04.2006 tarihinde açıldığı gerekçesiyle gecikme tazminatı talebi reddedilmiştir.
 
 …
@@ -189,6 +215,8 @@ Yanlar arasındaki 26.06.2002 tarihli sözleşmenin 21. maddesinde inşaatların
 SONUÇ: Yukarıda (1.) bendde yazılı nedenlerle davacının diğer temyiz itirazlarının reddine, (2.) ve (3.) bentlerde açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/4642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854834100)
 
 Davacı yüklenici kooperatif eldeki temyize konu davada, “taraflar arasında yapılan inşaat sözleşmesi gereği 991 ada 8 nolu parselde yapılmış olan inşaatın sözleşme gereği %35 oranında davalıya ait dairelerinin hükmen belirlenmesini, kat irtifakı tesisiyle hükmen tesbit edilen bu bağımsız bölümlerin taraflar adına tesciline karar verilmesini” istemiştir.
 
@@ -204,6 +232,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın taraflar yararına BOZULMASINA
 
 ## Yargıtay 20. HD 2009/4133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896258400)
+
 Davacı vekili, ..... Köyü 1289 parsel sayılı 12645,04 m2 yüzölçümünde davalı gerçek kişi adına tapuda kayıtlı olan ve davalı kooperatif lehine ipotek şerhi bulunan taşınmazın yörede yapılan orman kadastrosunda orman sınırları içinde kaldığını belirterek tapu kaydının iptali ile Hazine adına tapuya tescilini, davalının elatmasının önlenmesini ve ipoteğin kaldırılmasını talep etmiştir. Mahkemece davanın kabulü ile çekişmeli taşınmazın (A) işaretli 2725.71 m2 yüzölçümündeki bölümün tapu kaydının iptali ile orman vasfında Hazine adına tapuya tesciline, davalının bu bölümler üzerindeki elatmasının önlenmesine ve davalı kooperatif lehine konulan ipoteğin kaldırılmasına karar verilmiş, hükmün davalı gerçek kişi tarafından temyiz edilmesi üzerine Yargıtay 20.
 
 …
@@ -216,6 +246,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 15. HD 2009/3366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854954500)
+
 Yukarıda özetlenen hukuksal çerçeve ve maddi olgular dahilinde uyuşmazlığa dönülürse; taraflar arasında düzenlenen 10.09.1999 günlü sözleşmede işin süresi temel atma tarihinden itibaren 24 ay olarak kararlaştırılmasına ve 2000 yılında imar parselleri tapuya tescil edilerek yapılaşma açısından herhangi bir yasal engel kalmamasına rağmen davalı yüklenici kooperatifin makul sürede işe başlamadığı, belediyeden gelen yazı cevaplarına göre başladığı inşaatı da ruhsatsız-kaçak şekilde devam ettirdiği, aradan geçen pek uzun zamanın artık davacının katlanabileceği tahammül sınırlarını aştığı, bu suretle davalının sözleşme ile yüklendiği edim borcunu ifada temerrüde düştüğü ve temerrüde düşmesinde herhangi bir kusuru olmadığını kanıtlayamadığı, keza bu süreçte davacının da herhangi bir kusurunun olmadığı anlaşılmakla davacı ifa yerine geçen olumlu zararının tahsilini istemekte haklıdır. Ne var ki, mahkemece, oluşan bu zararın tesbiti için bilirkişi heyetinden alınan raporda, hesaplama dava tarihi esas alınarak yapıldığı gibi yapı açısından birim fiyatlar, arsa içinse rayiç değer baz alındığından ve toplamı üzerinden bedel belirlendiğinden bu raporun hükme dayanak yapılması mümkün değildir.
 Bu nedenle HUMK’nın 284. maddesi hükmünce bilirkişi heyetinden yeniden ek rapor alınarak, yargılama sırasında edimin yerine getirilmesi gereken tarih olarak belirlenen ve davacı yanca da karşı çıkılmayan 06.07.2002 tarihi itibariyle davacıya verilmesi gereken üç dairenin bitmiş haldeki rayiç değerleri tesbit ettirilmeli ve davacının da sözleşme ile devretmeyi yüklendiği taşınmaz payının davalı …
 
@@ -224,6 +256,8 @@ Bu nedenle HUMK’nın 284. maddesi hükmünce bilirkişi heyetinden yeniden ek 
 SONUÇ:Yukarıda (1.) bendde açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddinde, (2.) bent uyarınca hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/1534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855475300)
 
 Daire’miz bozma ilâmının IV. fıkrasında Hatice’ye ait daire ve ortak yerlerde eksik ve ayıplı imalât varsa tescilin bunların bedelinin ödenmesi şartına bağlanması gerektiği belirtilmiştir. Yanlar arasında Isparta 2. Noterliğinde düzenlenen 20.07.2001 gün 10956 yevmiye nolu düzenleme şeklinde gayrimenkul satış vaadi sözleşmesi ile 6.500 USD bedel karşılığı A Blok 4. kat arka bloktaki daireyi davalı-k.davacı ..., davacı-k.davalı kooperatiften satın almıştır. Aynı sözleşmede bu bedelden 5.000 USD’sinin alındığı, kalan 1.500 USD’sinin ödenmeyeceği, bunun karşılığında kooperatifin daire içinde yapılacak masraflara karışmayacağı, 1.500 USD’nin dairenin içerisinde yapılacak masrafları Hatice’nin yapmasından dolayı kendisine bırakıldığı kararlaştırılmıştır. Bu durumda kooperatifin sorumlu olacağı eksik ve kusurlu işlerin belirlenmesinde sözleşme hükümlerinin dikkate alınması zorunlu olduğundan ortak alanlardaki eksik ve kusurlu imalâtların davalı-karşı davacı arsa sahibinin hissesi oranında bedelinin ödenmesi koşuluyla kooperatif adına tescil kararı verilmelidir.
 

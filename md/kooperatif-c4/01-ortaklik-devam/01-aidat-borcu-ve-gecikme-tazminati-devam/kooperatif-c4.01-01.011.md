@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946985000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... 03.03.2017 tarih ve 2017/8 sayılı yönetim kurulu kararı ile davacının Beyoğlu ...
 
 …
@@ -37,6 +39,8 @@ Ancak ,iddianamelerdeki borç miktarı gerçek borçtan borçtan az ise veya ön
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE,2-İstanbul 13. Asliye Ticaret Mahkemesi'nin, 2018/1176 Esas, 2019/1017 Karar sayılı ve 26/12/2019 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/1082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920389400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davaya konu icra dosyasındaki borcun ödendiği ve bu sebeple davanın konusuz kaldığı anlaşılmakla konusuz kalan davanın esası hakkında bir karar verilmesine yer olmadığına karar vermek gerekmiş, HMK 331. maddesinde esastan sonuçlanmayan davada yargılama gideri düzenlenmiş olup, 1. fıkrasında davanın konusuz kalması nedeniyle esastan karar verilmeyen hallerde davanın açıldığı tarihteki haklılık durumuna göre yargılama giderlerinin takdir edilerek hükmedileceği belirtilmiştir. Bu nedenle yargılama giderlerinin bu madde kapsamında değerlendirilmesi ve dava tarihindeki haklılık durumuna göre hükmedilmesi gerekir.
 
@@ -61,6 +65,8 @@ binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/
 
 ## Kayseri BAM 6. HD 2023/998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899618400)
+
 Davalı vekili cevap dilekçesinden özetle; Müvekkilinin davacı kooperatiften 2013 yılında bedelini peşin ödemek suretiyle bir adet daire satın aldığını, 2018 yılında söz konusu daireyi üçüncü kişiye devir ve temlik ettiğini, alım satım işlemlerinde herhangi bir takyidat ve şerh olmadığını, davalıya kooperatif üyeliğinden kaynaklanan kura ile tahsis edilmiş ve tapuda devredilmiş bir taşınmaz olmadığını, davalının kooperatif üyeliğinden kaynaklanan bir hukuki sorumluluğu ve borcu olmadığını, davacı talebinin zamanaşımına uğradığını, satış işleminden sonra davalı adına aidat, geçici veya kesin maliyet altında bir talep olmadığını, üye olduğuna ilişkin toplantıya çağrı, kura çekimi, ihtar, aidat borç vb bildirim yapılmadığını, kesin maliyet borcuna ilişkin bir ihtar ve bildirim yapılmadığını belirterek haksız ve mesnetsiz davanın reddine, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Dosya kapsamı dikkate alındığında 7410 sayılı kanunun 2. Maddesi ile değişik 1163 sayılı kooperatifler kanununa eklenen geçici 11.
@@ -75,6 +81,8 @@ Maddesinin Anayasa Mahkemesinin 16/03/2023 tarih 2022/126 Esas 2023/29 sayılı 
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 21/03/2023 tarih ve 2021/959 E - 2023/218 K sayılı kararın KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911558200)
 
 Davalı vekili cevap dilekçesinde özetle; davacının babasının kooperatifin eski yönetiminde görev almış olduğunu, dava konusu genel kurul toplantısının 26 ortaktan 24'ünün katılımı ile gerçekleştirildiğini, herbir itiraza dair ayrı ayrı cevap verilmekle; gündemin 3. maddesinde faaliyet raporu ile denetim raporunun usule uygun olarak okunduğunu, davacının faaliyet raporunda okunan giderler tablosunda yer alan su ve buhar giderleri ile elektrik bakım onarım, çevre bakım sondaj kuyusu temizliği, dalgıç pompa montajı avukatlık, güvenlik, kırtasiye, muhasebe, inşaat ferdileşme giderleri ve vergi resim, harçlara itiraz edip muhalefet şerhi koyduğunu, bu kararlar yeterli çoğunlukla alındığından itiraz ve muhalefet şerhinin uygun olmadığını, giderlerin tümünün faturalı olduğunu, gerekçelerinin de genel kurulda tek tek izah edildiğini, elektrik giderlerinin ödenme şekline dair sistemin kendilerince yeni oluşturulmadığını, davacının babasının yönetimde olduğu zamandan beri bu şekilde uygulanmakta olup hiçbir ortak tarafından yeni bir sistemin de önerilmiş olmadığını, verilmiş olan avansların bu yönetim döneminde verilmeyip önceye dayalı olduğunu, geçmiş genel kurullarda yapılmayan itirazların
 bu genel kurulda yapılmasının kötüniyetli olduğunu, şerefiye bedeli bakımından da durumun böyle olduğunu, zira 1992 yılında kura çekimi yapılıp her ortağın dört tip projeden birini seçip temel hariç konutunu buna göre yaptırdığını, bu nedenle kura çekiminde şerefiye bedelinin gündeme getirilmeyip yıllardır ikamet edilmekte iken şimdi gündeme getirilmesinin iyiniyetle bağdaşmadığını, davalardan feragat edilmesinin de önceki yönetim dönemlerinde gerçekleşmiş olduğunu, aylık %2 gecikme oranının önceki yönetim döneminde genel kurula bağlanmış bir konu olduğunu, 45 konut için yapılan yönetim planının kooperatifin 26 ortaklı güncel hali için uygulanamayacağı açık olup bu nedenle yeni yönetim planına ihtiyaç duyulduğunu, yeni su kuyusu ve orman sınırına tel çit nedeniyle ek ödeme kararı alındığını, iptali istenen genel kurul kararlarından hiçbirisinin yasa ve anasözleşme hükümlerine aykırı olmadığını, karar nisaplarının fazlasıyla sağlandığını, ortakların çoğunluğunun isteği doğrultusunda alınan kararların iptalinin yersiz olduğunu beyanla, davanın reddine karar verilmesini talep etmiştir.
@@ -95,6 +103,8 @@ Davacı vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 2. Asliye Tic
 
 ## İstanbul BAM 45. HD 2023/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919278100)
+
 Kooperatif ana sözleşmesinde ve ortak kayıt defterinde yazılı bir kayıt bulunmadığından ve ortak ödemelerin 1999'da eşitlendiği ve bir kısım ortakların geç ödemelerine rağmen gecikme faizi tahhakuk ettirilmediği cihetle ödemlerde düzensizlik görüldüğünden A grup ortaklara 28 dubleks daire talebi yerinde olmayıp bu durum ortaklar arasındaki haksızlığı artıracağından ve eşitliği bozacağından ilk sözleşme yapılırken alınan genel kurul kararı gereği 168 normal balkonlu dairenin yine ilk sözleşmede belirlenen bölgelerdeki bloklardan alınması şeklinde geçerliliğinin korunmasının ortaklar menfeatine uygun olduğundan faaliyet raporu D74.-5. maddelerinin gerçeği yansıtmadığı, her iki sözleşmenin zamanında yerine getirilmediği hususu sabit olup ceza-i şartların ikinci sözleşmenin IV. maddesi ve X. maddesi gereğince inşaatın arsa sahibine teslimi 31.12.2010 tarihinde öngörülmüş ve tahliye süresince oluşabilecek geçikmelerin varlığı halinde bu süre 6 ay uzatılacağından ve sözleşmede 'bu süre hiçbir gerekçe ile altı ayı geçmeyecektir' hükmü nazara alınarak altı ay ilavesi ile 30.06.2011 tarihi itibari ile dairelerin teslimi talep edilmesi gerektiği halde söz konusu iptali talep edilen faaliyet
 raporunda 'en geç yıl sonuna (2010) kadar inşaata başlanacağı, 2011 yılı sonunda kooperatif üyelerine evlerini anahtar teslimi verilebileceğinin ileri sürmesi yapılan sözleşme hükümlerinin öncelikle kooperatif tarafından uygulanmadığını göstermekte olup; faaliyet raporunun B/4, maddesinin iptalinin ortak menfeatlerine göre uygun olduğu, ayrıca dosya içeriğinden anlaşılacağı üzere inşaata hiç başlanmadığı göz önüne alındığında IV. ve X. maddelerdeki cezai şartın talep hakkının doğduğu, yönetimin bu konuda gecikme cezası isteme veya fesih hakkını kullanmaması yolundaki tutumuna ilişkin faaliyetide yerinde görülmemiştir. Ayrıca faaliyet raporu C maddesi kararının 1 sıra no.lu MSUGT gereği mali tablolar ilkesinde belirtilen açıklık ilkesine uygun düzenlenmemiş olduğu tespit edilmiştir.
 
@@ -102,6 +112,8 @@ Takdir sayın mahkemenize ait olmak üzere yukarıda tetkik ve değerlendirmesin
 Sanatkarları Konut Yapı Kooperatifinin 2008 Yılı Yönetim Kurulu Faaliyet Raporunun içerisinde mevcut bilançonun Maliye Bakanlığının 26.12.1992 tarih ve 21447 sayılı Resmi Gazetede yayınlanan 1 sıra nolu Muhasebe Sistemi Uygulama Genel Tebliği gereği Mali Tablolar ilkesinde belirtilen açıklık ilkesine uygun olarak düzenlenmediği" sonucuna varıldığından, buna bağlı olarak 7 no.lu genel kurul kararının kanuna aykırılık sebebiyle iptali açısından gereken koşullarının oluştuğunun Sayın Mahkemenizin takdirleri dahilinde olduğu, teknik açıdan kök rapordaki görüşün muhafaza edildiği, mali değerlendirmede 1 no.lu sonuçta belirtilen tashihin hukuki sonucu ve bu cümleden olarak davalı kooperatifin genel kurulunda alınan 7 no.lu kararın iptal edilebilirliğinin mahkemenin hukuki değerlendirmesine sunulması dışında, söz konusu mali ve teknik görüşlerin sonucu olan hukuki konularda, hukuki değerlendirme mahkemeye ait olmak üzere kök rapordaki sonuçtan farklı bir sonuca varılmadığı'' yönünde beyan ve mütalaada bulunmuşlardır.
 
 ## Ankara BAM 23. HD 2023/915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909060300)
 
 Davacı vekili müvekkilinin davalı kooperatifin ... numaralı paylarına sahip olduğunu, bu ortaklıkları nedeniyle kooperatife olan herhangi bir borcunun bulunmadığını ve yeni yönetim tarafından tahakkuk ettirilmiş olan faiz borcunun da zamanaşımına uğramış olması nedeniyle müvekkilinden tahsil edilemeyeceğini ileri sürerek müvekkili tarafından kooperatife haksız olarak ödenen ve kooperatif nezdinde sebepsiz zenginleşmeye yol açan 169 numaralı pay için 2.186,-TL ve 173 numaralı pay için 1.510,-TL tutarın ödeme tarihinden itibaren yasal faizi ile birlikte müvekkiline iadesine karar verilmesini talep ve dava etmiştir.
 
@@ -124,6 +136,8 @@ Ankara 12. Asliye Ticaret Mahkemesi'nin 2018/72 E., 2019/152 K sayılı dava dos
 
 ## İzmir BAM 11. HD 2023/687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889940600)
+
 Dava, kooperatif üyeliğinin düşürülmesine ilişkin yönetim kurulu kararının iptali ve davacıya tahsis edilen konutun tapuda müvekkili adına tescili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne, davacının davalı kooperatif ortaklığının düşürülmesine ilişkin yönetim kurulu kararının iptaline, davacıya tahsis edilen taşınmazın davacı adına tescili isteminin ise reddine karar verilmiştir.
 
 …
@@ -136,6 +150,8 @@ verilmediğinin tespit edildiği yönünde görüş bildirilmiştir.
 Taraf vekillerinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2023/657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890708800)
 
 Davacı vekilinin davalı ... tarafından müvekkili aleyhine Kayseri 1. İcra Dairesinin 2015/17310 sayılı dosyası üzerinden 14.132,31 TL asıl alacak için ilamsız takip başlatıldığını, müvekkilinin süresi içerisinde takibe itiraz edemediğini, müvekkilinin davalı kooperatife bütün borçlarını ödeyerek 04.02.2013 günü evinin tapusunu aldığını ileri sürerek müvekkilinin borçlu olmadığının tespiti ile davalının kötü niyet tazminatı ile mahkum edilmesini talep ve dava etmiştir.
 
@@ -156,6 +172,8 @@ Ana sözleşme hükümlerinin 1163 sayılı Kooperatifler Kanununa, Anayasa'ya a
 HMK m. 353/1-b.1 gereğince Kayseri 2. Asliye Ticaret Mahkemesi'nin 2018/440 E., 2019/440 K sayılı dava dosyasında verdiği 10.05.2019 tarihli kararına yönelik davacı vekilinin İSTİNAF BAŞVURU SEBEPLERİNİN ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2023/502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921936900)
 
 İlk Derece Mahkemesince, asıl dava bakımından davanın 3 aylık hak düşürücü süre içerisinde açıldığı, davacıya çekilen ihtarların usulüne uygun olmaması nedeniyle kooperatiften çıkarma kararının haklı olmadığı gerekçesiyle davanın kabulü ile kooperatiften çıkarma kararının iptaline, davacının kooperatife toplam 20.639,00-TL borçlu olduğunun tespitine, birleşen 2017/250 Esas sayılı dosyada, kooperatif ana sözleşmesinin 21 ve 23. maddelerine göre aidat miktarlarının genel kurul tarafından belirlendiğini, genel kurulda yönetim ve denetim kurulu faaliyet raporları ile bilançonun ayrı ayrı reddedilmesi genel kurulca belirlenen aidatların iptal edildiği sonucunu doğurmayacağı davacının genel kurulda onaylanmayan bilançoya göre ödeme yapan ortaklar adına paraların iadesini talep etmeye yetkisinin bulunmadığı gerekçesiyle davanın reddine, birleşen 2015/156 Esas sayılı dava dosyasında, genel kurulda sarf edilen sözlerin hakaret unsuru içermediğinden manevi tazminat şartlarının oluşmadığı gerekçesiyle manevi tazminat talebinin reddine, eksik imalat nedeniyle 500,00-TL tazminat talebinin kabulüne, davacının gecikmiş aidat ve işlemiş faiz borcu bulunduğu için geç teslim tazminatı talep
 edemeyeceği, faklı etapta daire teslimi nedeniyle tazminat talep edilse de daireler arasında bir değer farkı bulunmadığından bu yönlere ilişkin isteğinde yerine olmadığı gerekçesiyle reddine karar verildiği, karara karşı birleşen davalarda davacı ve asıl dava ile birleşen 2015/156 Esas sayılı dosyada davalı vekili tarafından istinafa başvurulduğu anlaşılmaktadır.

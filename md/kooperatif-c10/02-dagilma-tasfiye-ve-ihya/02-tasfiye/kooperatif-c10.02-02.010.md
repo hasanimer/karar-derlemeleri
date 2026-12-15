@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/3588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539787200)
+
 Davacı, davalı kooperatif tasfiye kurulunun, tasfiyeyi tamamlamak yerine ek proje ve kaçak inşaatlar yaparak, sorumlu olmamasına rağmen bu işler ile ilgili olarak üyelere ek ödeme yükümlülüğü getirdiğini, tasfiye kurulunun yetkisi dışına çıkarak hakkında ihraç kararı verdiğini, ihtarnamelere konu borcun aylar itibariyle tutarı ve faiz oranlarının kesin bir şekilde belirlenmediğini, ihraç kararı verilmesinden sonra kendisi hakkında icra takibi başlatıldığını, bunun yeni bir ihtar anlamına geldiğini, icra takibinin sonuçsuz kalması halinde çıkarma kararı verilebileceğini ileri sürerek, ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ihtarnamelerin kanuna uygun olduğunu, yapılan ek işlerin kooperatifin menfaatine bulunduğunu savunarak, davanın reddini istemiştir.
@@ -44,6 +46,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle, davalı vekilin temyiz itirazlarının
 
 ## Yargıtay 12. HD 2012/3115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59105300)
+
 Mahkeme kararı Dairemizce …
 
 …
@@ -55,6 +59,8 @@ Somut olayda şikayetçi kooperatife ait sözleşmenin 20. maddesi incelendiğin
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2012/1061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529399300)
 
 Davacı, ... Asliye Hukuk Mahkemesi' nin 17.11.1983 tarih, 1983/273 Esas 266 Karar sayılı hükmü ile davalı kooperatifin feshine karar verildiğini, kararda tasfiye memuru atanmadığını, yönetim kurulunun ise tasfiyeyi gerçekleştirmediğini, bu nedenle davalı kooperatifin ticaret sicilindeki kaydının halen devam ettiğini ileri sürerek, yeni tasfiye kurulu atanmasını talep ve dava etmiştir.
 
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kab
 
 ## Yargıtay 23. HD 2012/342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527361900)
+
 Davacı vekili, davalı kooperatif ile müvekkilleri arasında akdedilen inşaat sözleşmesinin haksız feshi nedeniyle uğradıkları munzam zararın tazmini amacıyla açtıkları davada, kooperatifin ihyası için taraflarına süre verildiğini, kooperatifen ihyasında hukuki menfaatleri bulunduğunu ileri sürerek, davalı kooperatifin ihyasına karar verilmesini talep ve dava etmiştir.
 
 Davalılar tasfiye kurulu memurları ..., ...,..., tasfiye kurulu üyeliklerinin 29.09.2005 tarihinde sona erdiğini, kendilerinden sonra tasfiye kurulu üyeliğine seçilen kişilerin tasfiye işlemlerini tamamladıklarını savunarak, davanını reddini istemişler, diğer davalılar davaya cevap vermemiştir.
@@ -87,6 +95,8 @@ Bu tür davalarda husumetin kooperatifin en son görev yapan tasfiye kurulu üye
 SONUÇ: Yukarıda açıklanan nedenlerle, davalılar ..., ...'in temyiz itirazlarının kabulü ile hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2012/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521490800)
 
 Davacı ... vekili, boşanma davası ile açtığı davasında, evlilik birliği içinde edinilerek davalı adına kayıtlanan üç parça taşınmaz üzerinde vekil edeninin mal rejiminin tasfiyesinden kaynaklanan hakkı bulunduğunu açıklayarak Davutlar Köyü 541 ada 1 parselde 3 nolu mesken bakımından davalıya ait tapu kaydının iptali ile vekil edeni adına tesciline, mümkün olmazsa kişisel mal kabul edilerek mal rejiminden kaynaklanan alacak hakkının davalıdan tahsiline, Avcılar 21630 parselin tamamı ile 4509 parselin 1100/14443 payı (21636 parsel) bakımından yasa gereği tasfiyeden doğacak alacak hakkının davalıdan tahsiline karar verilmesini, fazlaya ilişkin haklarının saklı tutulmasını ve alacaklar için dava tarihinden geçerli faize hükmedilmesini istemiş, dava değerini 100.000 TL olarak bildirmiştir.
 
@@ -107,6 +117,8 @@ Bu durumda kooperatiften davalı adına edinilen 3 nolu mesken üzerinde davacı
 Davacı vekilinin temyiz itirazları yukarıda açıklanan nedenlerle yerinde görüldüğünden kabulü ile usul ve kanuna aykırı bulunan hükmün 3 nolu meskenle ilgili katkı payı alacağı isteği ve faize ilişkin bölümleri bakımından 6100 sayılı HMK.nun Geçici 3.maddesi yollaması ile 1086 sayılı HUMK.nun 428.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2011/5254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567762600)
 
 Davacı ... vekili dava dilekçesinde; vekil edeni ile davalı ...’in 17.7.1992 tarihinde evlendiklerini, evlilik birliği içerisinde eşler ortak kazançlarıyla oturdukları gayrimenkul ile yatırım amacıyla ... ve ...’da iki tane yazlık aldıklarını, kooperatif üyeliklerinden edindiklerini, kooperatiflere üye olan kişinin davalı olduğunu, evlilik öncesinde tarafların mal varlıklarının bulunmadığını, aylık kazançlarının birbirlerine yakın olduğunu, eşlerin ... 1. Asliye Hukuk Mahkemesinin 10.4.2003 tarih ve 2003/281 Esas, 2003/483 Karar sayılı kararıyla boşandıklarını, davacının ...
 
@@ -129,6 +141,8 @@ Aynı şekilde ...’da bulunan taşınmaz bakımından geri çevirme üzerine d
 Davacı vekilinin karar düzeltme isteği ...’daki taşınmazın bütünü, ...’daki taşınmazın ise 1.1.2002 tarihine kadarki bölümü bakımından yerinde olduğundan kabulü ile Dairenin 18.1.2010 tarih ve 2009/4286 Esas, 2010/44 Karar sayılı onama ilamının belirtilen kısımlar bakımından kaldırılmasına …
 
 ## Yargıtay 8. HD 2011/4249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529904900)
 
 Davacı – davalı ... vekili dava dilekçesinde; vekil edeni ile davalı ...’ın Karşıyaka 1.
 
@@ -155,6 +169,8 @@ Davacı – karşı davalı ... vekilinin karar düzeltme isteğinin açıklanan
 
 ## Yargıtay 8. HD 2011/3080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531290300)
+
 Davacı ... vekili; evlilik birliği içinde alınarak davalı adına tescil edilen 140 ada 71 parseldeki 1 nolu tripleks villanın alımında vekil edeninin katkısı bulunduğunu açıklayarak 2.500 TL katkı payı alacağının dava tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, isteğini harcını da yatırdığı 5.7.2010 tarihli dilekçe ile ıslah ederek 30.000 TL.ye yükseltmiştir. Birleşen dosyada ise kadının katkısının en fazla %25 oranında olduğunu açıklamıştır.
 
 Davalı ... vekili, davacı erkeğin alımda katkısı olmadığını, villanın tamamen vekil edeninin kendi birikimleri ve ailesinin katkısı ile alındığını açıklayarak davanın reddine karar verilmesini savunmuş, birleşen dosya ile açtığı davasında ise,evlilik içinde alınan ve erkek adına tescil edilen 593 ada 228 parsel üzerindeki binanın 1 nolu meskeninin alımında vekil edeninin ziynetleri ve maaşı ile katkıda bulunduğunu açıklayarak meskenin yarı payına isabet eden 20.000 TL katkı payı alacağının dava tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, fazlaya ilişkin haklarını saklı tutmuştur.
@@ -170,6 +186,8 @@ Açıklanan nedenlerle davacı-karşı davalı ... vekilinin temyiz itirazları 
 
 ## Yargıtay 23. HD 2011/1797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559076000)
+
 Davalı vekili, müvekkilinin davacı kooperatife toplam 78.698,75 TL ödemede bulunması gerekirken, 85.604,00 TL ödeme yaptığını, toplam 6.905,25 TL fazla ödemede bulunduğunu, davacı kooperatif yönetiminin yapılmayan masraflar, alınmayan malzemeler için gider kalemleri gösterdiğini, davacı kooperatifin hayali olarak borçlandırıldığını, usulsüzlükler ve yolsuzluklar yapıldığını, bunların suç teşkil ettiğini müvekkilinin diğer ortaklar kadar ödemede bulunduğunu ifade ederek davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma, bilirkişi kurulu raporu ve tüm dosya içeriğine göre, uyuşmazlığın hakkında alınan ihraç kararı kesinleşen davalı üye adına ferdileşme sırasında tescil edilen bağımsız bölümlerin tapu kayıtlarının iptali ile davacı kooperatif adına tescilinden kaynaklandığı davalı tarafça açılan kooperatif üyeliğinden ihraç kararının iptali davasında, mahkemece yetkisizlik kararı verildiği ve süresi içinde yetkili mahkemeye başvurulmadığı, bu nedenle davalı hakkındaki ihraç kararının kesinleştiği, böylece davalının ortaklıktan kaynaklanan haklarının sona erdiğinden ferdileşme nedeni ile davalı adına tescil edilen dava konusu bağımsız bölümlerin davacı kooperatife iadesinin gerektiği nedeni ile davanın kabulüne karar verilmiştir.
@@ -183,6 +201,8 @@ Bu durumda mahkemece tasfiye halinde bulunan kooperatif yönetim kurulunca ortak
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2011/1410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763305600)
 
 Dava, Borçlar Kanunu'nun 355 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmış olup, iş bedelinin ödenmeyen kısmının tahsili istemine ilişkindir.
 
@@ -201,11 +221,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ...'nin diğer karar 
 
 ## Yargıtay 2. HD 2010/10154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81226200)
+
 Dava konusu taşınmaz kooperatife üyelik yoluyla edinilmiş olup, üyelik 1995 yılında davalı koca adına gerçekleşmiştir. Taraflar arasında mal ayrılığı rejiminin geçerli olduğu 1995-1.1.2002 tarihleri arasında kooperatif ödentilerine davacı kadının bir katkısı olduğu kanıtlanamamıştır. 1.1.2002 tarihinden boşanma dava tarihi olan 21.9.2005 tarihine kadar ise taraflar arasında edinilmiş mallara katılma rejimi geçerlidir. Mahkemece 1.1.2002 tarihi ile mal rejiminin sona erdiği boşanma davasının açılma tarihi olan (TMK.m.225/2) 21.9.2005 tarihleri arasında kooperatife davalı tarafından yapılan ödemeler dikkate alınarak, bu tarihte yapının gerçekleşme oranı belirlenerek, rejimin sona erdiği sıradaki kooperatif hissesinin niteliklerine göre tasfiye anındaki (TMK.m.235) değerinin dikkate alınarak buna göre hesaplama yapılması gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 
 SONUÇ:Temyiz edilen hükmün 2.bentte gösterilen sebeplerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/2882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014023300)
 
 Davacı vekili, müvekkili kooperatifin amacını gerçekleştirerek tasfiye kararı aldığını, Ancak 86 ve 88 nolu parsellerdeki arsaların ortaklara devrinin sağlanmasından sonra tasfiyenin tamamlanacağını, davet edilmelerine rağmen davalıların tapu sicil müdürlüğünde işlem yapmaya yanaşmadıklarını, bu nedenle tasfiye sürecinin uzadığını, bu süreç içerisinde oluşan masraflardan davalıların sorumlu olduklarını ileri sürerek, 3.078,55 YTL’nın temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -222,6 +246,8 @@ Bu itibarla, mahkemece yukarıda yazılı hususlar gözönüne alınarak, davaya
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalılar vekilinin diğer temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/6527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856131600)
 
 İşlerin yapımı sırasında kooperatifçe davacıya gönderilen 01.12.2004 tarihli ihtarnamede sözleşmeye aykırı imalât yapıldığı ileri sürülerek işlerin durdurulması istenmiş, bu yazıda akdin feshedildiğinden sözedilmemiştir. Bilahare yanlar arasında imzalanan 31.12.2004 tarihli iki adet belge ile işlerin tamamlandığı davacıdan alınan teminat kesintilerinin SSK’dan ilişiksiz belgesi getirildiğinde iade edileceği belirtilmiş ve davacının yaptığı tüm imalâtın bedeli yazılmıştır. Bu gelişme ve imzalanan belgeler dikkate alındığında yanlar arasındaki akdin tasfiye ile sona erdiğinin kabulü gerektiğinden mahkemece haksız fesih nedeniyle talep olunan ve mahkemece kısmen kabulüne karar verilen kâr kaybına ilişkin davanın reddine karar verilmesi gerekirken istemin kısmen kabulü doğru olmamış, kararın bozulması uygun bulunmuştur.
 

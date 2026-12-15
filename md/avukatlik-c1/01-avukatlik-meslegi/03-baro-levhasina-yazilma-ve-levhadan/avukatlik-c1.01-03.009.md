@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2003/267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16450400)
+
 Mahkemece davacı vekilinin dava dilekçesine eklediği vekaletname fotokopisine baro pulu yapıştırmamış olduğu bu eksikliğin yasada öngörülen ve verilen on günlük süre içerisinde de giderilmediği gerekçeleri ile davacıya ait vekaletnamenin işleme konulmamasına ve bunun sonucu olarak davanın açılmamış sayılmasına karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -41,6 +43,8 @@ Bütünüyle değerlendirildiğinde, söz konusu yasa hükmünün, avukat stajye
 SONUÇ : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının açıklanan değişik gerekçeyle HUMK.nun 429. maddesi gereğince ( BOZULMASINA )
 
 ## Yargıtay 1. HD 2025/4106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183198500)
 
 Mahkemece verilen karar, davacı ... mirasçılarından ... ve ... ile davacılar ... ve ... vekili tarafından duruşma istekli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 17.06.2025 Salı günü duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -68,9 +72,13 @@ Davacı ... mirasçılarından ... ve ... ile davacılar ... ve ... vekilinin ye
 
 ## Yargıtay 9. HD 2025/2732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137687800)
+
 Bu itibarla, vekâletnamenin düzenlendiği 05.04.2021 tarihinde ve tebligatın yapıldığı 25.11.2024 tarihinde Avukat ...'ın baro kaydının olup olmadığının ve baro kaydı var ise hangi tarihten itibaren hangi baroya kayıtlı olduğunun Kars Barosu ve Türkiye Barolar Birliğinden sorularak ilgili belgelerin temini ile temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
 
 ## Yargıtay 8. HD 2024/3023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048724100)
 
 Bundan ayrı olarak, bilindiği üzere 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 11 inci maddesinin 1 inci fıkrasına göre vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Aynı Kanun'un 7/a maddesine göre baro levhasına yazılı avukatların elektronik tebligat adresi almaları zorunlu ise de, 1136 sayılı Avukatlık Kanunu’nun (1136 sayılı Kanun) Ek 1 inci maddesine göre kamu kurum ve kuruluşları ile kamu iktisadi teşebbüslerinde asli ve sürekli olarak avukatlık görevinde çalışanların baro levhasına yazılmaları isteklerine bağlıdır. Yine 7201 sayılı Kanun'un 7/a maddesinin 3 üncü fıkrasına göre, birinci ve ikinci fıkra hükümlerine göre elektronik yolla tebligatın zorunlu bir sebeple yapılamaması hâlinde bu Kanunda belirtilen diğer usullerle tebligat yapılır.
 
@@ -79,6 +87,8 @@ Bundan ayrı olarak, bilindiği üzere 7201 sayılı Tebligat Kanunu'nun (7201 s
 S O N U Ç : Yukarıda açıklanan nedenlerle, temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038880800)
 
 Davacılar vekili dava dilekçesinde; davalı tarafından müvekkillerinden ... aleyhine girişilen icra takibine konu çekteki imza ve yazının müvekkili ...’e ait olmadığı gibi, müvekkilinin davalıya herhangi bir borcunun bulunmadığını, icra takibinin diğer müvekkilleri Hasan ve ... yönünden iptalinin gerektiğini, zira yapılan sahtecilikle çekin kambiyo vasfını yitirdiğini, çekin ön yüzünden anlaşılacağı üzere müvekkili ...’ün çeki dava dışı şirket Söz-Pa Paz. İnş.
 
@@ -96,6 +106,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 7. HD 2023/4296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969141600)
+
 Davacı vekili dava dilekçesinde; mirasbırakan ...'in Kocaeli 4. Noterliği 09.11.2018 tarih ve 18073 yevmiye numaralı vasiyetnamesinin Kocaeli 2. Sulh Hukuk Mahkemesi 2019/332 Esas ... dosyada açılıp okunduğunu, vasiyetnamenin itiraza uğramayarak kesinleştiğini belirterek vasiyetnamenin tenfizini talep etmiştir.
 
 …
@@ -111,6 +123,8 @@ Tebligat Kanunu'na 11.01.2011 tarihli ve 6099 ... Kanun'un ikinci maddesi ile ek
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963541500)
 
 1\.
 
@@ -130,6 +144,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının, asıl ve birleşen 2016/383 E
 
 ## Yargıtay 4. HD 2022/2566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791525800)
+
 Davacı vekili dava dilekçesinde özetle; davalı ...
 
 …
@@ -145,6 +161,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 4. Hu
 
 ## Yargıtay 12. HD 2022/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739284900)
+
 7201 sayılı Tebligat Kanunu'nun 11. ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 18. maddeleri gereğince vekil ile takip edilen işlerde tebligatın vekile yapılması zorunludur.
 
 Öte yandan, 7201 sayılı Tebligat Kanunu’nun Elektronik Tebligat başlıklı 7/a maddesinin 1. fıkrasında; “Aşağıda belirtilen gerçek ve tüzel kişilere tebligatın elektronik yolla yapılması zorunludur.” Yine aynı maddenin 1. fıkrasının 9. bendine göre de; baro levhasına yazılı avukatların bu kapsamda olduğu, 4. fıkrasında ise “Elektronik yolla tebligat, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılır.” hükmüne yer verilmiştir.
@@ -154,6 +172,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 4. Hu
 SONUÇ : Alacaklının temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanunla değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi .... Hukuk Dairesi'nin 22.10.2021 tarih ve 2021/2291 E. - 2021/2705 K. sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 21. HD 2019/3142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522181400)
 
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -167,6 +187,8 @@ Davacı vekili tarafından sunulan temyiz dilekçesi yönünden yapılan incelem
 
 ## Yargıtay 12. HD 2017/9178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350384900)
+
 Kural olarak dava hakkı, o hakkın sahibi olan kimseye aittir. Başvuru tarihinde yürürlüğe girmiş bulunan HMK'nun 71. maddesinde, dava açmaya ehil olan kişinin davasını bizzat yahut atayacağı vekil aracılığıyla ikame ve takip edeceği açıklanmıştır. Anılan hüküm uyarınca hak sahibi davayı bizzat açabileceği gibi vekil aracılığıyla da açabilir. 1136 sayılı Avukatlık Kanunu’nun 35.maddesine göre de, dava açmak hakkının yalnız baroya kayıtlı avukata ait olduğu hususu düzenlenmiştir. Somut olayda; dava tarihi itibari ile borçlu şirketin yetkilisi ... olup, şirket adına talepte bulunan ...dava açma ehliyeti ve dava açma konusunda vekalet ehliyeti olmayan bir kişidir. Bu nedenle şirket adına icra mahkemesinde şikayette bulunma, borca ve imzaya itiraz etme yetkisi bulunmamaktadır.
 
 …
@@ -174,6 +196,8 @@ Kural olarak dava hakkı, o hakkın sahibi olan kimseye aittir. Başvuru tarihin
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2016/2304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229780900)
 
 Davacılar, davalı avukatın alacaklarının tahsili için dava dışı Tefirom Şirketi aleyhine Ankara 28. İcra Müdürlüğünün 2013/9671 esas sayılı dosyası üzerinden başlatılan icra takibini vekil olarak üstlendiğini, bu takibe borçlunun itirazı üzerine Ankara 5. Asliye Ticaret Mahkemesinde 2009/455 esas sayılı itirazın iptali davasını açtığı, takip edip sonuçlandırdığını ve tahsil ettiği alacağından avukatlık ücreti vs. gider adı altında fazla ücret kesintisi yaptığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL’nin davalıdan tahsilini talep etmiştir.
 
@@ -193,6 +217,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 8. HD 2014/10072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98677200)
+
 1136 sayılı Avukatlık Asgari Ücret Tarifesi 9. maddesinde; tahliye davalarında bir yıllık kira bedeli tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak miktarın tamamı, vekalet ücreti olarak hükmolunur. Bu miktarlar, tarifenin ikinci kısmının ikinci bölümünde davanın görüldüğü mahkemeye göre belirlenmiş bulunan ücretten az olamayacağı düzenlemesi bulunmaktadır.
 
 …
@@ -200,6 +226,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 SONUÇ; Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemiz'in 10.12.2013 tarih ve 2013/12133 Esas, 2013/18748 Karar sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 3. HD 2014/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87908300)
 
 Davacı (Vakıflar Genel Müdürlüğü) vekili dilekçesinde; davalının, davacı kurumun kadrolu avukatı olarak görev yapması nedeniyle 657 sayılı Devlet Memurları Kanununun 146.maddesi gereğince ödenmesi gereken vekalet ücretinin, limite bağlı olmaksızın ödendiği ileri sürülerek, limit harici yapılan 14.652,07 TL’nin davalı avukata ödeme tarihlerinden itibaren işleyecek yasal faizleriyle birlikte tahsilini talep etmiştir.
 
@@ -224,11 +252,15 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 2. HD 2013/7845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/260839700)
+
 10.2011 tarihinde, Tebligat Kanununun 35. maddesi gereğince davacı asile tebliğ edildiği, bu tebliğ esas alınarak hükmün 01.11.2011 tarihinde kesinleştirildiği, ... Barosunun dosyada bulunan yazısında davacı vekili Avukat ...'nın ruhsatnamesinin geri alındığının ve adının bir daha yazılmamak üzere baro levhasından silindiğinin bildirildiği anlaşılmaktadır.
 
 İstanbul Barosunun adı geçen avukat ile ilgili kararının kesinleşip kesinleşmediğinin araştırılması, kesinleşme ile bir örneğinin gönderilmesinin sağlanması ve bu durum sebebiyle davacıya Avukatlık Kanununun 42. maddesi uyarınca başka bir vekilinin görevlendirilip görevlendirilmediğinin de sorulup cevapla birlikte gönderilmesinin sağlanması amacıyla dosyanın mahalli mahkemesine İADESİNE oybirliğiyle karar verildi. 21.03.2013 (Per.)
 
 ## Yargıtay 13. HD 2013/5735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538834700)
 
 Davacı, davalı ile İhtiyaç Kredi Sözleşmesi imzalayarak davalıya kredi kullandırdıklarını, davalının sözleşme şartlarına uymayarak kredi borçlarını geri ödemediği gibi kredi alacağının tahsili için başlattıkları icra takibine de haksız olarak itiraz ettiğini ileri sürerek, davalının icra takibine vaki itirazının iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -242,6 +274,8 @@ Dosyada mevcut ... Barosu Başkanlığının 26.3.2010 tarihli yazısı ile Av..
 
 ## Yargıtay 10. HD 2013/450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246086200)
+
 1136 sayılı Avukatlık Kanununun 72. maddesinde, topluluk sigortası primlerinin topluluk sözleşmesinde gösterilen zamanlarda ödenmemesinin baro levhasından silinme nedeni sayıldığı; anılan Kanunun 73. maddesinde ise, 72. maddeye göre levhadan silinmeyi gerektiren hallerin sona erdiğini ispat eden avukatın levhaya yeniden yazılmak hakkını kazanacağı belirtilmiştir. ... silinmemiş olan davacının, primi ödenmiş topluluk sigorta sürelerinin yaşlılık aylığı şartlarının belirlenmesinde gözetilmesi gerekir.
 
 …
@@ -249,6 +283,8 @@ Dosyada mevcut ... Barosu Başkanlığının 26.3.2010 tarihli yazısı ile Av..
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2012/19143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58508400)
 
 HMK'nun 77/1. maddesi gereğince; "Vekaletnamenin aslını veya onaylı örneğini vermeyen "avukat" dava açamaz ve yargılama ile ilgili hiçbir işlem yapamaz. Şu kadar ki, gecikmesinde zarar doğabilecek hallerde mahkeme, vereceği kesin bir süre içinde vekaletnamesini getirmek şartıyla avukatın dava açmasına veya usul işlemleri yapmasına izin verebilir. Bu süre içinde vekaletname verilmez veya asıl taraf yapılan işlemleri kabul ettiğini dilekçe ile mahkemeye bildirmezse dava açılmamış sayılır". Anılan maddede yer verilen ve vekaletnamesi olmadan yaptığı yargılama ile ilgili görevin geçerli kabul edilmesine imkan tanınan vekilin baroya kayıtlı avukat olması zorunludur.
 
@@ -259,6 +295,8 @@ Avukatlık Kanunu’nun 35/1. maddesinde ise; "Yargı yetkisini haiz bulunan org
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 1. HD 2012/6360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79211000)
 
 Dava, tapu iptal ve tescil olmadığı takdirde bedel isteğine ilişkindir.
 
@@ -273,6 +311,8 @@ Hemen belirtilmelidir ki, yukarıda değinilen 28.11.2011 tarihli "uzlaşma ve s
 Davacının, bu yöne ilişkin temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/16892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773415200)
 
 Davacılar, 1997 yılından itibaren davalının vekilliğini üstlendiklerini, çeşitli icra takipleri başlatıp davalar açtıklarını, ancak davalı tarafından 29.7.2003 tarihinde haksız olarak azledildiklerini, vekalet ücretlerinin de ödenmediğini ileri sürerek, alacaklarının tahsili için başlatmış oldukları icra takibine yapılan itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemişlerdir.
 

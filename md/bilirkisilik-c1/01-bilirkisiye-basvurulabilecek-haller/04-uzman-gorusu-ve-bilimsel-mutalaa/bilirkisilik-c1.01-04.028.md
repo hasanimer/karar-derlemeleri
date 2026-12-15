@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/1701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948211600)
+
 Sigorta AŞ ile düzenlenen "Trafik Pert Total Araç Mutabakatı" ile 38.000,00 TL olarak belirlendikten sonra bilirkişi raporu ile tespit edildiği üzere bu miktardan sovtaj bedeli düşülmek suretiyle 24.250,00 TL olarak davacıya ödenmiş olması nedeniyle davacının aracın hasar görmesi nedeniyle bakiye herhangi bir tazminat alacağının kalmadığı, ayrıca davacı her ne kadar aracın işletilememiş olmasından kaynaklanan zararın da tahsilini talep etmiş ise de pert total araçlarda tamir mümkün olmadığından olağan tamir süresince yoksun kalınan bir zararın da söz konusu olamayacağı bu nedenle davacının bu yönüyle de herhangi bir zararın tazminini talep edemeyeceği anlaşıldığından davacının davasının reddine karar vermek gerekmiştir. Davalı - karşı davacının, karşı davasına gelince davacı her ne kadar ... plakalı aracın pert total olması nedeniyle 140.000,00 TL'nin davacı - karşı davalı işleten ile kazaya karışan ... plakalı aracın işletilmesinden kaynaklanan sorumluluğu trafik sigorta poliçesi ile sigorta güvencesine alan davalı ... Sigorta AŞ'den ve ... plakalı aracın kasko sigortacısı davalı ...
 Sigorta AŞ'den tahsilini talep etmiş ise de denetime açık ve hüküm kurmaya elverişli kusur bilirkişi raporu ile vaki kazada ... plakalı araç sürücüsü ...'in %100 kusurlu olduğunun tespit edilmiş olması karşısında davalı - karşı davacının ... plakalı aracın pert total olmasından kaynaklı ve bilirkişilerce tespit edilen 101.000,00 TL zararın kendi kusurundan kaynaklanmış olması nedeniyle 2918 sayılı yasanın 86. maddesi kapsamında bu zararın karşı davalı ... ve ... plakalı aracın işletilmesinden kaynaklanan sorumluluğu sigorta güvencesine alan davalı ... Sigorta AŞ'den talep etme hakkına sahip olmadığı ve ... plakalı aracın davalı ... Sigorta A.Ş tarafından kasko sigorta poliçesi ile sigortalanmış olduğu iddiası ile bu davalıya karşı dava açılmış ise de dosya kapsamıyla ... plakalı aracın davalı ...
 
@@ -34,6 +36,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Davacı-karşı davalı vekilinin
 
 ## İstanbul BAM 13. HD 2023/1700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964573800)
+
 TL hesaplarından 10 kez nakit çekim işlemi,TL hesabından 10 kez nakit çekme,26.06.2013 tarihli 10.000 TL nakit çekim işlem dekontu,24.07.2013 tarihli 29.160 TL nakit çekim işlem dekontu,28.08.2014 tarihli 20.000 TL nakit çekim işlem dekontu, ... hesaplarına ortaklar adına 36 kez nakit yatırma işlemi,TL hesaplarına; 2013'de 8 işlem,2014'de 16 işlem,2015'de 6 işlem,olmak üzere 30 defa nakden para yatırdığı,Euro hesaplarına 2014 yılında 6 kez nakden para yatırdığı,... hesaplarına en az 6 kez nakit yatırma/çekme işlemi TL hesabından 1 defa nakit çekme işlemi, ... şirketi hesaplarına davacı ... adına en az 5 kere nakit para yatırma işlemi olduğunun net bir şekilde ortaya konmuşken, davanın esasını çözecek bu detayların hiçbir şekilde incelenmediğini, Mahkemenin incelenmesi yönünde görevlendirme yapmışsa da bilirkişi heyetinin buna direnip görevi yerine getirmemiş olmasına ve bu hususun taraflarından dosyaya sunulan Prof.
 Dr. ... imzalı uzman görüşü ile de vurgulanmasına rağmen Yerel mahkemenin yeni bir bilirkişi raporu almadan ve yukarıda belirtilen hususların tek tek incelettirilmesini sağlamadan hüküm tesis etmiş olmasının eksik ve hatalı inceleme yapıldığını gösterdiğini, bu şekilde hüküm tesisinin açıkça usule ve yasaya aykırı olduğunu; Dosyaya taraflarınca HMK madde 293 kapsamında sunulan ve Galatasaray Üniversitesi Hukuk Fakültesi Medeni Usul Ve İcra-iflas Hukuku Ana Bilim Dalı Öğretim Üyesi Prof.
 
@@ -45,6 +49,8 @@ Dr. ... imzalı olarak HMK madde 293 kapsamında dosyaya sundukları Uzman Gör�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 14. Asliye Ticaret Mahkemesi'nin 06/01/2022 tarih ve 2018/822 Esas 2022/3 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/1649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978998800)
 
 Davacı vekili dava dilekçesinde; 03/02/2019 tarihinde davacının, caddede yayalara yeşil ışık yandığı sırada, yaya geçidinden karşıdan karşıya geçmeye çalıştığı sırada davalı sürücü ...’ün, sevk ve idaresindeki araçla davacıya çarparak ağır derecede yaralanmasına ve sakat kalmasına sebebiyet verdiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla davacının bakım masrafları ve SGK kapsamında karşılanmayan ve sair giderler dahil tedavi giderleri için şimdilik 100,00 TL, kazanç kaybı için şimdilik 100,00 TL, çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar için şimdilik 1.000,00 TL, ekonomik geleceğin sarsılmasından doğan kayıplar için şimdilik 1.000,00 TL tazminatın kaza tarihi olan 03.02.2019'dan itibaren işleyecek avans faiziyle, değilse yasal faiziyle birlikte, davalı sigorta şirketinin sorumluluğu poliçe limitiyle sınırlı olmak üzere müştereken ve müteselsil sorumluluk kapsamında davalılardan alınarak davacıya ödenmesine karar verilmesini talep etmiş, ıslah dilekçesi ile davacının geçici iş göremezlik talebini 8.780,49 TL, sürekli iş gücü kaybı talebini 154.942,77 TL olarak artırmıştır.
 
@@ -69,6 +75,8 @@ Davacı vekili, davalı ... Sigorta A.Ş. vekili, davalılar ... vekilinin istin
 
 ## Ankara BAM 35. HD 2023/1628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972913400)
+
 Davacı vekili dava dilekçesinde; 02.03.2018 tarihinde Kastamonu ilinde Üniversite içerisinden Gölköy istikametine seyir halinde iken davalı sigorta şirketi tarafından sigortalı ... plaka sayılı araç ile davacı yayaya çarpması sonucu meydana gelen trafik kazasından yaralanan davacı için şimdilik 500,00-TL geçici iş göremezlik, 500,00-TL sürekli iş göremezlik tazminatı olmak üzere toplam 1.000,00-TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalı sigorta şirketinden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -89,6 +97,8 @@ Her iki rapor arasında, trafik kazasına ilişkin benzer yaralanmalar tespit ed
 
 ## İstanbul BAM 45. HD 2023/1519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966843400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Dosyadaki deliller değişik iş dosyası ve alınan bilirkişi heyet raporlarına göre davalı ...'in dava tarihine kadar gerçekleştirmiş olduğu imalat işlerinde sözleşmeden doğan diğer taahhütlerini de yerine getirmediği sözlemedeki edimi eksik ifa ettiği yanında söz konusu bağımsız bölümleri de geç teslime sebep olduğu anlaşılmıştır.Eksik iş, sözleşme ve eklerine göre yapılması kararlaştırıldığı halde tam yapılmayan iştir. Mahkememizce yapılan inceleme ve alın raporlarda ve değişik iş dosyasında da anlaşılacağı üzere, davacı şirket tarafından satın alınan ve adına kat irtifak tapuları ile tescil edilen 20 adet dairelerin (... blokta 3 adet 50.
 
 …
@@ -103,6 +113,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 44. HD 2023/1442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971475800)
+
 Ürünü Raf Testi Araştırması’ndan derlenerek oluşturulduğunu, bir tarafın belli bir bedel karşılığı hazırlatmış olduğu ve objektifliğini ispatlamanın mümkün olmadığı işbu raporun delil olarak dikkate alınmasının hakkaniyete aykırı bir durum teşkil edeceğini istinaf talebinin tümden reddine karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Markaya tecavüzün ve haksız rekabetin tespiti, meni ve refi talepli davada, ilk derece mahkemesince davanın reddine karar verildiği, davacı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır.
 
 Davacıya ait ... tescil numaralı "..." markasının 22.03.1999 tarihinde tescil edildiği, sonraki tarihlerden itibaren farklı ambalaj şekil markalarının tescil edildiği, TÜRKPATENT nezdinde T/02607 sayılı kararla '..." ibareli markanın 10.01.2014 tarihinden beri tanınmış marka olarak tescilli olduğu anlaşılmıştır.Davalıya ait ...arkası, ... markası ile ... oyuncaklı çikolata ambalaj şekil markasının ve sözcük markalarının tescilli olduğu anlaşılmıştır.Davacı vekilinin dava dilekçesi ekinde davalının zaman içerisindeki markasal kullanımlarını ve ürün ambalajlarını, ticari sunumuna ilişkin ürün görsellerini sunduğu, daha sonra rapora itiraz dilekçesinde de, davalının marka kullanımının zaman içerisinde değişerek davacı markasına yaklaştırıldığını ileri sürdüğü, bu hususta dosyaya uzman görüşü sunduğu, ancak ilk derece mahkemesince itirazları ve çelişkiyi giderecek şekilde ek rapor yada yeni bir rapor alınmadan karar verildiği anlaşılmıştır.6100 Sayılı HMK 353/1-a-6 maddesinde;
@@ -112,6 +124,8 @@ dayalı olarak davanın reddine karar verilmesi doğru görülmediğinden davac�
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile;2- Bakırköy 1. Fikri Ve Sınaî Haklar Hukuk Mahkemesi'nin 26/11/2019 tarih, 2018/268 E. 2019/403 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/1391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954638000)
 
 Davalı şirket vekili, kazaya karışan aracın müvekkili şirket nezdinde ZMSS poliçesi ile ölüm halinde şahıs başına 360.000,00 TL limit ile sınırlı olmak kaydıyla kaza tarihi itibariyle sigortalı olduğunu, kabul anlamına gelmemek kaydı ile davacıların destekten yoksun kaldıklarını kanıtlamaları kaydı ile sorumluluklarının sigortalı araç sürücüsünün kusuru ve gerçek zarar ile sınırlı olduğunu belirterek davanın reddini talep etmiştir.
 
@@ -139,6 +153,8 @@ Davacılar vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100
 
 ## Ankara BAM 31. HD 2023/1131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949995700)
+
 Davalı vekili tarafından verilen davaya cevap dilekçesinde özetle;
 Davacının talep etmiş olduğu alacakların zamanaşımına uğradığını, ihale sözleşmesi ve proje kapsamında davacıya ödenmesi gereken herhangi bir ücret bulunmadığını, davacı tarafın dava dilekçesinde ihale dokümanı ekinde yer alan uygulama projelerine istinaden anahtar teslim götürü bedel ile ihaleye çıkıldığını, projeye istinaden teklif edilen bedelin 6.990.000 TL+KDV olduğunu, müvekkili şirket tarafından ihale dokümanı eki olan uygulama projelerinde değişikliğe gidildiğini, yeni revize projelerin hazırlandığını, revize proje çerçevesinde 423.509,39 TL değerindeki işin proje kapsamından çıkarıldığını, 1.113.509,39 TL değerindeki mukayeseli keşif raporu ile proje kapsamına eklendiğini, müvekkili şirketin revize proje ile yapılması istenen işlerin bir kısmını %10 kapsamına sokup, mukayeseli keşif ile davacıya ödenmiş olduğunu ve bir kısmının bedelinin ise %10 kapsamı dışında kaldığı için hiçbir şekilde ödenmemiş olduğunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu'nun sözleşme türlerini belirleyen 6/a maddesi ile anahtar teslimi götürü bedel sözleşmenin çerçevesinin belirlendiğini, bu durumda işin tamamı için isteklinin teklif ettiği toplam bedel üzerinden anahtar teslimi götürü bedel
 ile sözleşme yapılabildiğini, bu tanımın ayrıca Yapım İşleri Genel Şartnamesinin 4 üncü maddesinde de şu şekilde tanımlandığını; "Anahtar teslimi götürü bedel sözleşme: Uygulama projeleri ve bunlara ilişkin mahal listelerine dayalı olarak, işin tamamı için yüklenicinin teklif ettiği toplam bedel üzerinden yapılan sözleşmeyi” Yapım İşleri Genel Şartnamesinin 12/4 maddesinde "...idare, sözleşme konusu işlerle ilgili proje v.b. teknik belgelerde, değişiklik yapılmaksızın işin tamamlanmasının fiilen imkansız olduğu hallerde, işin sözleşmede belirtilen niteliğine uygun bir şekilde tamamlanmasını sağlayacak şekilde gerekli değişiklikleri yapmaya yetkilidir.
@@ -158,6 +174,8 @@ Yapılması gereken iş; gerekirse önceki bilirkişiler dışında uzman bir bi
 Ankara 10. Asliye Ticaret Mahkemesi'nin 17/03/2021 tarihli ve 2018/1001 Esas 2021/154 Karar sayılı kararının 6100 sayılı HMK’nun 353/1-a-4 ve a-6 maddeleri gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/1077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967722900)
 
 Köyünde bulunan ... parsel sayılı taşınmazın hisse devir sözleşmesinin imzalandığı 2012 yılından önceki bir tarih olan 2008 yılında satışının yapıldığı ve taşınmazların satış tarihindeki döviz karşılığının, davacının iddiasındaki işlem tutarları ile örtüşmediği anlaşılmaktadır. Dinlenen tanıklar da çekin tanzimine ve tanzim nedenine ilişkin birbirinden farklı ve duyuma dayalı bilgilerini ifade etmişlerdir. Tüm bu hususlar gözetildiğinde davacı, çekin veriliş sebebine ilişkin temel ilişkiyi ispatlayamamıştır. Bu nedenle mahkemece davanın reddine karar verilmesinde isabetsizlik görülmemiştir. Bu yönlere ilişkin davacı vekilinin istinaf sebepleri yerinde değildir. Davacı vekilinin istinaf dilekçesinde 23.11.2017 tarihli uzman görüşü hiç değerlendirilmeden karar verilmesi sonucu hukuki dinlenilme haklarının ihlal edildiğine ilişkin istinaf sebebi yönünden yapılan değerlendirmede; dosya kapsamında bulunan taraflarca sunulan hukuki görüşlerin herhangi bir bağlayıcılığı bulunmamaktadır. HMK'nın 293. maddesinde uzman görüşü bir tür delil olarak düzenlenmiştir. Somut olayda sunulan uzman görüşü teknik bir konuya ilişkin olmayıp hukuki meseleye ilişkindir.
 HMK'nın 33. maddesi uyarınca hakim Türk hukukunu resen uygular. Dosyadaki delillerin hukuki nitelemesi ve delillere tecrübe kuralı uygulanarak maddi vakıaların tespiti, niteliği itibariyle yargılama faaliyeti olup mahkemeye aittir. Bu nedenle davacı vekilinin bu yöne ilişkin istinaf sebebi yerinde görülmemiştir.

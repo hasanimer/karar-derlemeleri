@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009890600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili Banka ile ....Şti. arasında genel nakdi ve gayrinakdi kredi sözleşmeleri imzalandığını, bu sözleşmeye ...’nun müşterek borçlu ve müteselsil kefil sıfatıyla imza attığını, kullandırılan kredilerin geri ödenmemesi üzerine hesapların kat edilip ihtarname keşide edildiğini, ihtara rağmen ödeme yapılmaması nedeniyle asıl borçlu ve davalı kefil hakkında Ankara 13. İcra Müdürlüğünün 2019/14540 esas saytlı dosyasından genel haciz yoluyla takibe geçildiğini, davalının kötü niyetli olarak alacağa ve tüm ferilerine itirazı üzerine takibin durduğunu iddia ederek takip talebinde belirtilen toplam 277.179,46 TL alacağın şimdilik 150.000 TL’lik kısmı için itirazın iptali ile takibin devamına, %20 den az olmamak üzere icra inkar tazminatının davalıdan tahsiline hükmedilmesini talep ve dava etmiştir.
 
 …
@@ -46,6 +48,8 @@ Yukarıda açıklandığı üzere, temerrüt için hesap kat ihtarının kefile 
 HD'nin emsal nitelikteki 07.12.2015 tarih ve 2015/3357 Esas-2015/16301 Karar sayılı kararı ile 08.03.2016 tarihli ve 2015/12924 Esas-2016/4207 Karar sayılı emsal nitelikteki kararları da bu yöndedir.
 
 ## İstanbul BAM 44. HD 2024/172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998371900)
 
 Mah. ... ... Cad. No:... Ereğli Konya adresine çıkarıldığı, adresin kapalı olması sebebiyle tebligatın ikmal edilmeksizin iade olduğu anlaşıldığını, Beyoğlu .... Noterliği tarafından müteselsil kefil ... ... mah. ... sok. No:... Ereğli /Konya adresine finansal kiralama ve faktoring sözleşmesinin feshine ilişkin ihtarnamenin tebliğe çıkarıldığını muhatabın işe gitmiş olması sebebiyle adreste bulunmadığını tebliğ imkansızlığı gözetilerek 7201 sayılı tebligat kanunun 21. Maddesi uyarınca mahalle muhtarına ihtarnamenin tebliğ edildiği ve kapıya 2. Nolu haber kağıdının yapıştırıldığı belirtilerek akdin feshine ilişkin ihtarnamenin tebliğ edildiği bildirildiğini, ... tarımın ticaret siciline kayıtlı şirket adresine çıkarılmış ancak adresin kapalı olmasından dolayı tebligat iade edildiğini, 2. Kez tebligat yapılmadığını, ... sözleşmede gösterilen şirket adresinden tamamen farklı ikametgah adresine çıkarılan tebligatın Tebligat kanununun 21. Madde hükmü uyarınca yapılan tebligatın GHG tarım adına yapılmış gibi kabulü mümkün olmayacağını, Müteselsil kefil ... ... mahallesi ... adresine çıkarılan tebligatta usulüne uygun bir şekilde yapılmadığını, muhatabın evde olmadığı için muhtara 21.mad.
 Hükmünce tebligat yapıldığını, muhatabın geçici yada sürekli olarak mı ikametgahında olmadığı, tekrar dönüp dönmeyeceğinin araştırılarak belirtilmediği en yakın komşusunun tespiti ile isminin bildirilmediği dolayısı ile ... yapılan tebligatında usulsüz olduğunu, her iki müvekkili yönünden de usulsüz tebligatlar yapıldığını, açılan dava şartı yokluğundan usul ve yasaya aykırı olduğunu, Akdin feshinin usulüne uygun olarak gerçekleştiğinin kabul edilmesi durumunda ise finansal kiralama sözleşmesini gerçekleştiren aracılık eden ...ltd.
@@ -79,6 +83,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 45. HD 2024/151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996791600)
+
 Mahkemece kesin mühlet ve konkordato taleplerinin reddine karar verilmiştir. İİK'nın 286/1.a maddesinde "borçlunun talebiyle birlikte borçlarını hangi oranda veya vadede ödeyeceğini, bu kapsamda alacaklıların alacaklarından hangi oranda vazgeçmiş olacaklarını, ödemelerin yapılması için borçlunun mevcut mallarını satıp satmayacağını, borçlunun faaliyetine devam edebilmesi ve alacaklılara ödemelerini yapabilmesi için gerekli mali kaynağın sermaye artırımı veya kredi temini yoluyla yahut başka yöntem kullanılarak sağlanacağını gösteren ön proje ibraz etmesi" gerektiği ifade edilmiştir.
 
 …
@@ -91,6 +97,8 @@ Davacıların, sundukları revize projenin kendilerine özgü konkordato tedbiri
 Davacılar vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996405700)
 
 Davacı vekili, alacaklı tarafından müvekkili ve diğer borçlular ... Müh. İnş.
 
@@ -106,6 +114,8 @@ Taraflar arasında imzalanan 02/01/2017 tarihli ve " Daire Satış Sözleşmesi"
 
 ## İstanbul BAM 43. HD 2024/128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007763200)
+
 Dava kredi sözleşmesine dayanan itirazın iptali istemine ilişkindir.
 
 …
@@ -116,6 +126,8 @@ tüm sayfalarını içerecek şekilde) mahkemeye celb edilip hükme esas alınan
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992657500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 05/04/2021 tarih ve 2019/105 Esas - 2021/343 Karar sayılı kararı ile; " Dava; taraflar arasında düzenlenen bankacılık sözleşmelerine binaen davalı banka tarafından ticari kredi tahsis ve değerlendirme komisyonu adı altında ve haksız olarak kesildiği iddia olunan bedellerin tahsili istemi ile açılan alacak davasıdır.Dosya kapsamındaki dava dilekçesi ve ekleri, Arabuluculuk Son Tutanağı, Genel Kredi Sözleşmesi, bilirkişi raporu, müzekkere cevapları ve dosyanın tümü hep birlikte incelenmiştir. Mahkememizce 28/10/2019 tarihli celse ara kararı gereğince dosyanın bankacı bilirkişiye tevdii edilmesine karar verilmiş, bilirkişi ...
 
@@ -141,6 +153,8 @@ sorumlu olduğu anlaşılmıştır.
 
 ## Kayseri BAM 6. HD 2023/2067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966548200)
+
 Davalılar vekilinin cevap dilekçesinden özetle; davacı ile dava dışı ...Ltd. Şti. arasındaki sözleşmenin 27.04.2012 tarihinde yapıldığını ve ...
 
 …
@@ -157,6 +171,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin is
 
 ## İstanbul BAM 12. HD 2023/1992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997352400)
+
 Şti., kefiller ... ile ... ve kredi borcu için şirket lehine ipotek vermiş dava dışı ...'dan talep edildiği, gayri nakit alacağın deposunun istenildiği, ihtarın davalı muhataplara tebliğ edilemeden iade edildiği, alacaklı banka tarafından aynı alacakların talep edildiği, 02/06/2010 tarihli hesap kat ihtarını ve borcun tebliğden itibaren bir gün içinde banka hesabına ödenmesi depo edilmesi talepli ihtarnameyi yine asıl borçlu şirkete ve ipotek borçlusu dava dışı ...'a göndermiştir. Bu ihtarname, davalı şirkete 04/06/2010 günü tebliğ edilerek verilen süre sonu itibariyle 08/06/2010 tarihinde temerrüde düştüğü hususu kesinleşmiştir. Temlik eden bankanın 01/12/2008 tarihi itibariyle 233.146,01-TL alacağı bulunduğu hususu kesinleşmiştir. İlk derece mahkemesi bir gerekçe göstermeden bu alacağa dava tarihinden itibaren, borçlu şirket bakımından da 08/10/2010 temerrüt tarihi itibariyle tesbit edilen 286.068,46-TL asıl alacağın tahsiline karar verilmiş ise de temerrüt tarihi ile davada talep tarihi olan 05/09/2011 tarihi arasında faiz isteminin neden red edildiği açıklanmadan bu kısım bakımından faiz talebi red edilmiştir.
 Krediye uygulanan akdi faiz ve temerrüt faiz oranları kesinleşmiştir. Ancak davacı davalı asıl borçlu şirket hakkında 286.068,46-TL asıl alacağı yanında temerrüt tarihine kadar işleyecek faizini de talep etmiştir. Davacının talebi asıl borçlu şirket bakımından 286.068,46-TL olarak kesinleşmiştir. Davada davacı tarafça 08/06/2010-05/09/2011 arası yıllık %60 oran üzerinden 216.458,47-TL temerrüt faizi, 10.822,92-TL %5 gider vergisinin tahsili talep edilmiştir. Bu kısma yönelik temlik alan davacı vekilinin istinaf sebebi yerindedir. Hüküm çelişki içindedir. Buna göre asıl kredi borçlusu şirketin 08/06/2010 temerrüt tarihinden 05/09/2011 tarihine kadar ( 1 yıl 2 ay 27 gün olmak üzere 286.068,46%60:360x447 gün) %60 oranında temerrüt faizi ve %5 gider vergisine hükmedilmesi gerekir. 213.493,28-TL işlemiş faiz ve faizin %5'i oranında da 10.674,66-TL BSMV olmak üzere toplam 510.236,40-TL alacak tutarı hesaplanmıştır.Müteselsil kefil davalılara çıkartılan ilk kat ihtarı tebliğ edilememiş, ikinci ihtar da müteselsil kefillere çıkarılmamıştır.
 
@@ -171,6 +187,8 @@ Alacağın bir kısmı KMH alacağından ibaret ise de temerrüt ve kısmi ödem
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Temlik eden davacı ... A.Ş. vekilinin istinaf başvurusunun HMK m.353(1)b-1 uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972909400)
 
 …
 

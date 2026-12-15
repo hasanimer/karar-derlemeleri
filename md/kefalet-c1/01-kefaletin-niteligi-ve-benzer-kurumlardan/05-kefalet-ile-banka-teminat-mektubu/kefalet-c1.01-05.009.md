@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/1166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161000000)
+
 AŞ şirketinin ise kefil olduğu, genel kredi sözleşmesinin 4.maddesinde; gayri nakdi krediler üst başlığı ile teminat mektubu ve garanti, garanti akreditifi, konti garanti, kefalet kredisi açılması başlığı ile 30.1.maddede; bankanın bu sözleşme ile açtığı kredinin tümünü veya bir bölümünü teminat mektubu vb kefalet kredisi olarak kullandırabileceği, teminat mektubu kredisinin müşterinin bankaya bildireceği bilumum yerli ve yabancı gerçek veya tüzel kişilere hitaben geçici, kesin ve avans teminat mektubu şeklinde veya diğer resmi veya özel ihtiyaç ve formüllere göre bankaca teminat mektupları düzenlenmek suretiyle kullandırılabileceğinin belirtildiği, devamı maddelerde teminat mektubu ile ilgili ayrıntılı düzenlemelere yer verildiği, sözleşmenin 37.maddesinde; kredinin teminat karşılığı kullandırılması başlığı ile bankanın bu sözleşme ile açtığı krediyi kısmen veya tamamen uygun göreceği her türlü teminat özellikle ticari senet vb karşılığında kullandırabileceği ifadelerine yer verildiği, sözleşmenin 50.2.maddesinin üst başlığında müşteri düzenlemesi ile 50.2.10.maddesinde, kredilerden doğan taahhütlerini yerine getirmesine mani olacağı yahut tehlikeye sokacağı açıkça anlaşılan
 herhangi bir olayın vuku bulması veya iktisadı şartlarda değişiklik olması hallerinde herhangi bir yazılı ihtarda bulunulması ve başkaca bir bildirimde bulunulmasına gerek kalmaksızın kredinin muaccel hale geleceği, buna göre sözleşmenin feshi ile kredinin kat edilmesine, bankanın yetkili olduğunun kabul edileceği, bankanın bu maddeye atıfla haklarını kullanmaya karar vermesi halinde temerrüt faizine dair hükümler saklı kalmak kaydıyla sayılan sebeple bankanın uğradığı zararların masrafları, primleri ve cezaların tazminini, teminat mektuplarının iadesini veya gayri nakdi risk tutarlarının depo edilmesini talep edebileceği, ayrıca belirtilen hallerden birinin varlığı durumunda bankanın sözleşmeyi fesih etme yetkisinin bulunduğunun bildirildiği, genel kredi sözleşmesinin 2.120.000,00 USD tutarında olduğu, dava dışı şirketin müteselsil kefalet limitinin aynı tutarda olduğu, davacı banka tarafından genel kredi sözleşmesine istinaden 06.06.2014 tarihinde ...
 
@@ -62,6 +64,8 @@ Yerel Mahkemece isabetli olarak 05.03.2019 tarihli protokoldeki imzanın davacı
 
 ## Ankara BAM 21. HD 2025/1127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183618900)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı ... İnş Ltd. Şti şirketi ile müvekkili banka arasında imzalanan genel kredi sözleşmesi neticesinde kredi kullandırıldığı, davalıların kredinin kullanıldığı dönemde şirket ortağı ve kefil olduklarını, süresi içerisinde borcun ödenmemiş olması sebebiyle davalılar aleyhine Ankara 11.
 
 …
@@ -83,6 +87,8 @@ Ankara 11. İcra Müdürlüğü'nün 2021/7825 Esas sayılı takip dosyasında; 
 Türk Borçlar Kanunu'nun 586. maddesi; “ Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir.” hükmüne haiz olup bu yasal düzenlemede, kefilin takip edilebilmesi, asıl borçluya ihtar gönderilip sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması şartlarına bağlanmış bulunmaktadır.
 
 ## Adana BAM 9. HD 2025/1050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152309600)
 
 Davalı vekili cevap dilekçesinde özetle; dava konusu takip tarihi 10/08/2020 tarihi olduğunu, dava konusu takibe konu olan bono, dava-dışı asıl-borçlu ...'nin müvekkilime olan borçlarının ödenmesi için bir ödeme aracı olarak teslim edildiğini, dava konusu senedin taraflarınca doldurulduğu iddiası ise absürt ve gerçek dışı olduğunu, muhtemel ki davacıyı temsil eden hukuk bürosunun kendisine takip için teslim edilen boş yada eksik senetleri doldurmakla ilgili tecrübesine güvenerek olsa gerek gerçek dışı iddiada bulunduklarını, boş yada eksik senedin avukat yada yanında çalışan bir kimse tarafından doldurulması ve sonrasında senette ki imzanın sahte çıkması durumunda olası bir ceza kovuşturmasına avukatın da dahil olacağının bilinmesinde yarar olacağını, borçlunun müvekkil bankaya olan borçlarını ödememesi nedeniyle borçlu ile birlikte davacı hakkında da Adana 2.
 
@@ -109,6 +115,8 @@ alacak" niteliğinde olduğu ve gayrinakdi alacakların sadece "depo" talebine k
 
 ## İstanbul BAM 13. HD 2025/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161005700)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 04/11/2021 tarih ve 2020/353 Esas - 2021/748 Karar sayılı kararında;"Dava, müflis bankaca düzenlenen teminat mektuplarının hükümsüz kaldığı iddiası ile teminatını teşkil etmek üzere verilen ipoteklerin fekki talebine ilişkindir.Mahkememizce, davanın, zorunlu arabuluculuğa ilişkin dava şartı yokluğundan usulden reddine dair verilen 2019/474 Esas ve 2019/707 Karar sayılı kararının, İstanbul Bölge Adliye Mahkemesi 13.
 
 …
@@ -122,6 +130,8 @@ Hukuk dairesinin 2009/3110 esas, 2010/9296 karar sayılı ilamında; belirtildi�
 
 ## İstanbul BAM 13. HD 2025/979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154167000)
+
 Şti. arasındaki bütün anlaşmalardan dolayı davacının davalı ...'ye karşı doğacak borçlarına, 1.500.000 TL kefalet limiti ile sınırlı olmak üzere 10 yıllık süre için kefalet yükümlülüğüne girdiği, davalının uhdesinde bulunan teminatlarının paraya çevrilmesine muvafakat edeceğini taahhüt ettiği anlaşılmıştır.6098 sayılı T.B.K.nun 583(1)maddesi hükmü uyarınca, kefalet sözleşmesinin geçerliliğinin yazılı şekle tabi olduğu ve ayrıca sözleşmede kefilin sorumlu olacağı belirli miktarın el yazısıyla gösterilmesi ve kefalet tarihinin gösterilmesi gerekmektedir. Bu halde taraflar arasında düzenlenen 16.05.2016 tarihli sözleşme, kefalet sözleşmesinin geçerlilik şartlarını haiz olsa da mahkememiz heyetince yapılan değerlendirmelerde, dava konusu uyuşmazlığın bu noktada ... A.Ş. tarafından davalıya verilen dava konusu teminat mektubunun, davacının kefil olduğu kefalet sözleşmesinden doğan sorumluluğunu kapsayıp kapsamayacağı noktasında toplanmaktadır.
 Nitekim mahkememizce aldırılan mali bilirkişi raporlarına göre, dava tarihi olan 15.12.2018 tarihi itibariyle dava dışı ...' ın davalıya 1.642.466,66 TL tutarında borcu bulunduğu, dava tarihinden sonra 17.10.2019 tarihi itibariyle asıl borçlunun davalıya herhangi bir borcu bulunmadığı anlaşılmıştır.Bu halde dava konusu teminat mektubunun kefalet sözleşmesinin de teminatını oluşturduğu kanaatine varılması durumunda dava tarihi olan 15.12.2018 tarihi itibariyle henüz teminat mektubunun iadesini talep etme hakkına sahip olmadığı kanaatine varılacak aksi halde davanın kabulü yoluna gidilecektir.
 Nitekim davacının asaleten borçlu olduğu 12.12.2013 tarihli akaryakıt sözleşmesi, 07.07.2015 tarihli protokol ile de sonlandırılmıştır.Mahkememizce nihai olarak varılan kanaate göre, dava konusu teminat mektubunun 17.02.2014 tarihli olduğu, kefalet sözleşmesinin ise 16.05.2016 tarihli olduğu, bu halde kefalet ilişkisinin teminat mektubundan sonra kurulduğu, teminat mektubu kapsamındaki risklerin daha sonradan değiştirilemeyeceği, birden fazla hukuki ilişki varsa her bir hukuki ilişki için ayrı ayrı teminat mektubu düzenlenmesi gerekeceği kanaatine varıldığından davacının davasının kabulü ile ... Bankası A.Ş ... Şubesi tarafından ...
@@ -134,6 +144,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun KAB
 
 ## Sakarya BAM 7. HD 2025/959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142678200)
+
 İlk derece mahkemesince talebin kısmen kabulüne karar verilmiştir.
 
 …
@@ -143,6 +155,8 @@ A.Ş. lehine nakdi ve teminat mektubu gereğince gayri nakdi ve ayrıca çek kar
 Hukuk Dairesinin 2015/15233 esas 2016/575 karar sayılı ilamı) Bu durumda mahkemece hesap özetleriyle belgelendirilen 522.463,47 TL yanında 1.045.912,00 TL’lik teminat mektubu ödemesi yönünden de talebin kabulüne karar verilmesi gerekirken bu talebin reddine karar verilmesi isabetli değildir.
 
 ## Adana BAM 9. HD 2025/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143612200)
 
 Davacı vekili dava dilekçesi özetle; müvekkili banka ile dava dışı ... Şti arasında aktedilen sözleşme gereği krediler kullandırıldığını ve davalıların da sözleşmelerde kefaletinin bulunduğunu, sözleşme hükümlerinin yerine getirilememesi nedeniyle 23/02/2015 de kredi hesaplarının kat edildiği ve Mersin 7.
 
@@ -158,6 +172,8 @@ Yukarıda yapılan açıklamalar karşısında somut olaya gelindiğinde, dava k
 Bu durumda mahkemece davalı kefiller ..., ... ve ... yönünden genel kredi sözleşmesinde kefillerin çekten ve teminat mektubundan kaynaklanan gayri nakdi alacağın depo edilmesinden sorumlu olduğuna yönelik açık bir hüküm bulunmadığı gözetilerek, gayri nakdi alacağa yönelik davalı kefiller ..., ... ve ... yönünden açılan davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı vekilinin bu yöndeki istinaf sebebi yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2025/765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158887700)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... A.Ş.'ne muhtelif genel kredi sözleşmesi gereğince krediler kullandırıldığını, davalı borçlu .....n 1. maddede sözü edilen genel kredi sözleşmelerini müşterek borçlu müteselsil kefil sıfatıyla imzalamış olduğununu, borcun tamamından davacı bankaya karşı hukuken sorumlu olduklarını, sözleşmelerden doğan borcun ödenmemesi üzerine davacı banka tarafından karşı taraf kefillere hesap kat ihtarnamesi keşide edilerek ilgili hesapların kat edildiğinin bildirildiğini, kredi borçlarının ödenmesi gerektiğini, aksi halde yasal takibe geçileceğinin ihtar edildiğini, borcun ihtarnamenin tebliğine karşın ödenmemesi üzerine davacı banka alacaklarının tahsilini teminen 15.10.2020 tarihinde (fazlaya ilişkin haklarımız saklı kalmak ve tahsilde tekerrür etmemek kaydıyla) karşı taraflar kefiller aleyhine Ankara 1.
 

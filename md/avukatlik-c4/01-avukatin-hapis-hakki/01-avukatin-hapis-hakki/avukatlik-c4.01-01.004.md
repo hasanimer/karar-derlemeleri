@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2018/3996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420328700)
+
 Davacı, avukat olduğunu, davalılar tarafından verilen vekaletnamelere istinaden bir kısım senetlerin tahsili amacıyla takip başlatıldığını, takip toplamının % 12’si üzerinden vekalet ücreti ödeneceğinin kararlaştırıldığını, takip dosyası masraflarının düzenli ve tam olarak kendisine ödenmemesi nedeniyle tüm haciz ve gerektiğinde muhafaza masraflarının kendisi tarafından karşılandığını, yapılan bu masraflar ile bir kısım vekalet ücretinin tahsilat yapılan dosyalardan mahsup edilerek tahsil edilebildiğini, davalı ...’in kendisinden habersiz bir şekilde dosya borçluları ile görüşerek borçlulara hesap çıkarttığını, bilgisi dışında tahsilat, taksitlendirme veya indirim yapılmasının öğrenilmesi üzerine aralarında anlaşmazlık çıktığını, davalı ...’e 23.12.2010 tarihinde iadeli taahhütlü mektup göndererek tüm borç ve alacak tablosu ile davalıların alacaklısı bulunduğu dosya numaraları ve davalıların ödemesi gereken tutarlara ilişkin hususların bildirilmek istendiğini, ancak davalının tebliğden imtina ettiğini, daha sonra 28.12.2010 tarihli ihtarname ile azledildiğini, yapılan azlin haksız olduğunu ileri sürerek itirazın iptali ile takibin devamına, davalılar aleyhine icra inkar tazminatına
 hükmedilmesine karar verilmesini istemiştir.
 
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün 
 
 ## Yargıtay 13. HD 2018/3413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413346500)
+
 Mahkemece, asıl davanın reddine, birleşen davanın ise kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
 
 Asıl davada davacı yönetim, davalı avukat tarafından hapis hakkı kullanılarak uhdesinde tutulan paranın iadesine ilişkin başlatılan takibe vaki itirazın iptalini istemiş, birleşen davada ise davacı avukat yönetim tarafından haksız yere azledildiğini ileri sürerek ödenmeyen ücretlerinin tahsili amacıyla başlatılan takibe vaki itirazın iptalini istemiştir. Mahkemece; asıl davacı- birleşen davalı yönetimin, avukatı hapis hakkını kullanması ve bunun yanında başka sebepler de göstermek suretiyle azlettiğini, temel azil sebebinin hapis hakkının kullanımına ilişkin olduğunu, azlin ise haksız olduğu kabul edilerek asıl davanın reddine, birleşen davanın ise kabulüne karar verilmiştir. Bu durumda davada öncelikle çözümlenmesi gereken husus azlin haklı olup olmadığına ilişkindir. Asıl davacı-birleşen davalı yönetim azil nedeni olarak icra dosyasından tahsil edilip de yönetime ödenmeyen para dışında, yönetim kurulu üyelerine hakaret edilmesi, ... 9. Asliye Ticaret Mahkemesi'nin 2010/567 E sayılı dava dosyasının 13.9.2011 tarihli duruşmasına mazeretsiz olarak katılmaması da azil sebepleri olarak belirtilmiştir.
@@ -52,6 +56,8 @@ Mahkemece her ne kadar azlin haklı olup olmadığı değerlendirilmiş ise de, 
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın asıl davacı-birleşen davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/2673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411603200)
 
 Davacı, avukatı olan davalının, adına yürüttüğü takipte tahsil ettiği parayı kendisinden habersiz ve usulsüz şekilde uhdesinde tuttuğunu, iadesini sağlamak için başlattığı takibe haksız itiraz ettiğini ileri sürerek itirazın iptaline ve icra inkar tazminatı takdirine karar verilmesini istemiştir.
 
@@ -73,9 +79,13 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı-karşı daval
 
 ## Yargıtay 15. HD 2018/1979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425292200)
+
 Mahkemece, taraflar arasında düzenlenen 30.10.2009 tarihli arsa payı karşılığı inşaat sözleşmesinin feshine, men'i müdahale talebinin, davalı yüklenici kooperatif yararına 129.939,25 TL hapis hakkı tanımak suretiyle kabulüne, davanın kira ve benzeri alacaklarla ilgili davasının açılmamış sayılmasına karar verilmiş, davalı kooperatif vekilince süresinde temyiz yoluna başvurulmuştur. Davalı kooperatiften temyiz karar harcı olarak hüküm altına alınana miktar üzerinden ve davalı kooperatiften temyiz ettiği hususlar yönünden istinaf karar yerine temyiz harcı yatırılması gerektiğinden, Harçlar Kanunu'nun 32. maddesi uyarınca eksik harç tamamlanmadıkça müteakip işlemler yapılamaz. 1086 sayılı HUMK'nın 434/III. maddesinde de temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, eksik ödeme yapılması halinde 7 günlük kesin süre verilerek tamamlanmasının isteneceği düzenlendiğinden, HUMK'nın 434/III. maddesine göre işlem yapılarak, 68,60 TL'lik harcın tamamlatılması gerekmektedir.
 
 ## Yargıtay 19. HD 2018/312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409016100)
 
 Davacı vekili, davalının, davacı kurumun 36 hesap nolu müşterisi olduğunu, taraflar arasında 07.08.2000 ve 19.06.2006 tarihli aracılık çerçeve sözleşmeleri ile muhtelif tarihli hisse alım kredi sözleşmeleri imzalandığını, Sermaye Piyasası Kurulu tarafından davalıya 03.06.2010 tarihi mesai saati bitimi itibariyle borsada işlem yapma yasağı getirildiğini, davalının aracı kurum davacıya karşı borcunun 53.236.572,46 TL olduğunu ve bu miktarı aşan kredi ve temerrüt riskinin oluştuğunu, bunun üzerine davacı aracı kurumun rehin ve hapis haklarını kullanarak DOHOL ve PETKM hisse senetlerini borsada re’sen satarak alacağını tahsil ettiğini, ancak davalının şikayeti üzerine Sermaye Piyasası Kurulu tarafından davacı aracı kuruma 801.248,00 TL idari para cezası kesildiğini, sonrasında davalının davacı aracı kurumu İMKB’ye şikayet ettiğini, İMKB Yönetim Kurulu tarafından PETKM ve DOHOL hisse senetlerinin şikayet başvurusunun yapıldığı 31.03.2011 tarihli günlük ağırlıklı ortalama fiyatları üzerinden tespit edilecek tutarının ödeme tarihine kadar işleyecek faizi ile davacı aracı kurum tarafından davalıya ödenmesine karar verildiğini, oysa davacı aracı kurumun hisse senetleri üzerindeki hapis ve
 rehin hakkını kullanarak bu senetleri re’sen sattığını, İMKB Yönetim Kurulu’nun haksız olarak davalıyı alacaklı kıldığını, davalının kusurlu olduğunu iddia ederek davacı aracı kurumun davalının talep ettiği tutarda (dava tarihi itibariyle 21.456.906,00 TL) borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
@@ -90,6 +100,8 @@ Bölge Adliye Mahkemesince, zarar miktarına ilişkin uzman kurullarca yapılan 
 Dosyadaki yazılara, temyize konu ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi kararının dayandığı delillerle gerektirici sebeplere, delillerin takdirinde herhangi bir hukuka aykırılık bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi’nin 22.06.2017 gün, 2017/845 E.-2017/891 K. sayılı kararının ONANMASINA …
 
 ## Yargıtay 13. HD 2017/12482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389687100)
 
 Davacı, davalının 18.2.2012 tarihinde verdiği vekaletle, 2010/162 esasta görülen kamulaştırmasız el atma nedeni ile tazminat davasını takip edip sonuçlandırdığını, mahkemece verilen kararı da icraya koyduğunu, bu aşamada borçlu tarafından icra dosyasına yatırılan bedelden 420.814,74 TL. karşı yan vekalet ücretini mahsup ederek bakiyesini davalı hesabına havale ettiğini, ancak her iki dosya için de sözleşme vekalet ücreti ödenmediğinden fazla hakları saklı kalarak 4.000.000 TL. vekalet ücreti alacağının dava tarihinden itibaren yasal faizi ile ödetilmesini istemiştir.
 
@@ -108,6 +120,8 @@ SONUÇ: Yukarıda açıklanan 1. bent gereğince, davacının tüm, davalının 
 
 ## Yargıtay 13. HD 2017/12297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387685900)
+
 Davacı, davalı avukata verdiği vekaletnameye istinaden alacaklısı olduğu yedi adet senet için icra takibi başlatıldığını, dosyaların açılış masraflarını ile birlikte ... 1. İcra Müdürlüğü’nün 2009/5215 E. sayılı dosya için alınan ihtiyati haciz kararı gereğince 1.750,00 TL teminat bedeli, ...
 
 …
@@ -122,6 +136,8 @@ Bu durumda mahkemece yeni bir bilirkişi raporu alınarak davalının usulüne u
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/11889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387842300)
 
 Davacı, davalının eski avukatı olduğunu, davalının ... . İcra Müdürlüğünün 2011/8806 esas sayılı dosyasından 273.900.TL tahsilat yaptığı, icra dosyasından tahsil ettiği paranın ödenmesi için çekilen ihtara rağmen davalı tarafça ödeme yapılmadığı ileri sürerek icra dosyasından tahsil edilen meblağın 40.000,00.TL 'sinin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -142,6 +158,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 13. HD 2017/11748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385441000)
+
 Davacı ... Metal San ve Tic. Ltd.
 
 …
@@ -159,6 +177,8 @@ Dairemizin uygulamalarına göre, sulh olunması halinde mahkemece gerçek sulh 
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle asıl dava davalısının sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle temyiz olunan hükmün asıl dava davalısı, 3 nolu bentte açıklanan nedenlerle asıl dava davacısı, 4 nolu bentte açıklanan nedenlerle birleşen dava davacısı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2017/6620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/340879000)
 
 Davacı alacaklı vekili, davalı Bankaya gönderilen haciz ihbarnamesine verilen cevapta borçlunun bankalarında bulunan hesapları üzerinde rehin ve hapis hakkı olduğu belirtildiğinden İİK’nun 99. maddesi gereğince 3. kişinin istihkak iddiasının reddine karar verilmesini istemiştir.
 
@@ -178,6 +198,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı 3. kişi 
 
 ## Yargıtay 19. HD 2017/6322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/368280000)
+
 Davalı vekili, davacının dava dışı ... A.Ş.'nin hesabına yaptığı 94.340 TL ödeme havalesinde herhangi bir açıklamanın bulunmadığını, bu sebeple aynı gün adı geçen şirketin yazılı talimatı ile söz konusu paranın dava dışı...Ltd.
 
 …
@@ -188,6 +210,8 @@ A.Ş.'nin hesabına 03/02/2012 tarihinde yatırılan 25.000,00 TL'nin aynı tari
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2017/6255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352863300)
 
 Davacı, üçüncü şahıstan temlik aldığı alacağının tahsili için davalı avukata vekalet verdiğini, temlik sözleşmesinde davalı avukatın görevlendirileceğinin ve verilecek ücretin düzenlendiğini fakat davalının gerekli özen yükümlülüğüne uymadığını bu nedenle azlettiğini, tahsil ettiği 10696,95 TL yi uhdesinde tuttuğunu ve hesap vermediğini, takip ettiği dosyalar için fazladan 2500 TL masraf aldığını, sözleşme gereği iade etmesi gereken 10.000 TL teminat miktarını iade etmediğini, icra dosyalarında sıra cetveline itiraz etmediğini, borçlunun bir kısım taşınmazlarında haciz istemediğini, kıymet takdir raporuna itiraz etmediğini bu şekilde alacağını tahsil etmesini engellediğini ve kendisini 30.000 TL zarara uğrattığını ileri sürerek, bu alacaklarının tahsiline karar verilmesini istemiş fazlaya ilişkin haklarını saklı tutarak dava değerini 53196,95 TL olarak göstermiştir.
 

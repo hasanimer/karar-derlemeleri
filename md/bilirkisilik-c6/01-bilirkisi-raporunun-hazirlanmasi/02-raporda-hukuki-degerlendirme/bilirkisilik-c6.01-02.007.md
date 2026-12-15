@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2021/148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634246500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 18/12/2018 tarih ve 2017/1123 Esas - 2018/1309 Karar sayılı kararında;"...Davacının iddiası ve davalı tarafın savunması , dosyadaki bilgi ve belgeler ve dava konusu konusu uyuşmazlık ile sınırlı olarak yapılan yargılama sonunda ;taraflar arasındaki resmi kayıtlara yansıyan ticari ilişkiye göre, dava konusu senedin -davacının iddiasının aksine-ifa uğruna veya sipariş senedi olarak düzenlenmediği, kıymetli evrak vasfı taşıyan senedin "illetten mücerret olduğu ve kayıtsız şartsız borç ikrarı içerdiği, bedelinin ödendiğine dair delil sunulmadığı gözetilerek,bedelsizlik nedeniyle menfi tespit /istirdat talebini içerir iş bu davanın reddine karar verilip..."gerekçesi ile, Davacının her iki davalı aleyhine açtığı DAVANIN REDDİNE, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -39,6 +41,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 16. HD 2020/1867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606178500)
+
 223 gereğince ayıp ortaya çıkınca, hemen bildirim yapılması gerektiği, bilirkişi heyetince yapılan keşif ve incelemeler neticesinde 0,9 mm ürün yerine 0,75 mm ürün verilmesinin gizli bir ayıp olmadığı kanaatine varıldığı, ayrıca teslim edilen ürünlerin 0.9 mm'lik olması halinde de ürünlerin kopmasının gene gizli ayıp teşkil etmediği kanaatine varıldığı, davacı alıcının ihbar süresini kaçırması nedeniyle malın bedeline ve kargo ücretine talep edemeyeceği sonucuna varılabileceğini, manevi zarar için hukuka aykırı bir fiil ve bu fiil nedeniyle uğranılan bir manevi zararın varlığının olması gerektiği, dava konusu olayda ikinci talep edilen hususun, davalı satıcının teklifteki fiyatı değiştirmesi nedeniyle sözleşmeye aykırı davranmasına ilişkin olduğu, söz konusu teklifin hukuki niteliği tespit edilmesi gerektiği, teklif incelendiğinde ürün ve metre fiyatı bulunduğunun görüldüğü, ancak bu teklifin icap niteliğini değiştirmediği, karşı tarafa metreyi belirleme yetkisi verildiği, söz konusu teklifin hukuki niteliği itibari ile “icap” teşkil ettiği, icabı yapan icabı ile bağlı olduğu, karşı tarafın kabul etmesi ile sözleşme kurulmakta olduğu, ancak dava konusu olayda ilk teklifin
 yapılmasından sonra sözleşmenin kurulmasına yönelik bir kabul beyanı bulunduğuna dair belge bulunmadığı, sipariş verilseydi bu anlamda kabul niteliğini taşıyacağı, fiyat teklifi değiştirildikten sonra da icabın değiştirilmeyeceğine ilişkin bir beyan bulunmayıp eski fiyattan sipariş de verilmediği, teknik bilirkişi incelemesinde, üçüncü kişiden alınan ürünlerin ve niteliğinin teklif verilen üründen farklı olduğu sonucuna ulaşıldığı, tüm bu açıklananlar ışığında davacının fiyat değişikliği nedeniyle zarara uğradığı yönündeki talebinin değerlendirilmesinin mahkemenin taktirinde olduğu sonuç ve kanaati bildirilmiştir.
 
@@ -50,6 +54,8 @@ Davacı tarafça sunulan aynı tarihli teklif yazısında ise aynı nitelikte ü
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2020/359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614461700)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, haksız rekabet teşkil ettiği ileri sürülen vakıaların devam etmekte olmasına göre, zamanaşımı itirazının yerinde görülmediği, alınan bilirkişi kurulunun oy çokluğuyla düzenlenen 29/08/2016 tarihli raporlarında davalının eylemlerinin haksız rekabet teşkil etmediğinin bildirildiği, ayrıksı raporda ise, haksız rekabet koşullarının bulunduğunun belirtildiği, bilirkişi raporu hüküm kurmaya elverişli bulunmadığı, davacının maddi tazminat talebinin hesabının yapılması için 22/05/2018 tarihli oturumda davacı vekiline sonuçları da hatırlatılarak kesin süre verildiği, ancak davacı tarafça kesin süre içinde ve sonraki duruşmaya kadar bilirkişi ücretini yatırmadığı gerekçesiyle ispat edilemeyen davanın reddine karar verilmiştir.Bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -68,6 +74,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 14. HD 2019/1285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538304300)
+
 Marina işletmesinin sağladığı hizmetlere ait ücretlerin bir bölümü, Marina fiyat listesinde belirtilmiştir. Uygulanan tüm ücretlerin basılı fiyat listesinde belirtilmesi zorunluluğu olmayıp, Marina hizmetlerine ilişkin ücretler Marina işletme gereklerine göre, yeniden belirlenebilir. Bu durumda yeniden belirlenen ve ilan edilen/bildirilen ücretler geçerli olur.” denilmiştir.Yine aynı sözleşmenin 21. maddesinde;
 “..bağlama sözleşmesi süresi bitiminde, sözleşme yenilemeye gelmeyen veya imtina gösteren tekne sahiplerine ait tekne sözleşmeleri, daha önce yapılan sözleşme süresi kadar ve o andaki geçerli bir günlük birim fiyatlarına göre hesaplanır ve sözleşme kendiliğinden yenilenir..”şeklinde hüküm yer almaktadır.Yukarı açıklanan hususlar gözetildiğinde, dava konusu fatura dönemine ilişkin olarak dosyaya sunulan 30.11.2014 tarihli 107235 nolu sözleşmede davacının imzasının bulunmadığı, sözleşmenin kendiliğinden uzadığı ve ondaki ücret tarifesinin uygulandığı, davacıya tahakkuk ettirilen ücretin sözleşmeye uygun olduğu, fahiş olmadığı dosya kapsamına sunulan deliller ve alınan bilirkişi raporları ile sabit olduğundan ilk derece mahkemesinin kararı ve gerekçesi yerindedir.HMK'nın 282. maddesindeki yasal düzenleme uyarınca hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir.
 Dosyada alınan bilirkişi raporları arasında hukuki değerlendirme yönünden farklılıklar olup, hukuki değerlendirme mahkemeye ait olduğundan mahkemece bilirkişi raporundaki tespitler de dikkate alınarak diğer delillerle birlikte değerlendirilip, gerekçesi yazılmak suretiyle hüküm kurulduğu anlaşılmış olmakla bu yöndeki istinaf sebebi yerinde görülmemiştir.
@@ -77,6 +85,8 @@ Dosyada alınan bilirkişi raporları arasında hukuki değerlendirme yönünden
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK 353/1.b.1.maddesi uyarınca, istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2019/267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479079800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama alınan bilirkişi raporları sonucunda; davacının muvazaanın varlığını yazılı delillerle kanıtlayamadığı, devir işlemlerinin ikrah altında yapıldığı iddiasının kanıtlanmadığı, resmi devir senetlerinde davacının hisse satış bedellerini tahsil ettiğinin yazılı olup bu resmi senetlerin aksinin davacı tarafından kanıtlamadığı gerekçesiyle, davalı ... aleyhindeki davanın esastan reddine; diğer davalılar hisse devir işleminin tarafı olmadıklarından, bu davalılar hakkındaki davanın pasif husumet ehliyeti yokluğu nedeniyle redine karar verilmiştir.
 

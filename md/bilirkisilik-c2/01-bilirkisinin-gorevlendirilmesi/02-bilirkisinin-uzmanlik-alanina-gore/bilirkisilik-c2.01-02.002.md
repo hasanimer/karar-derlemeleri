@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/5000 E., 2024/6991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152324400)
+
 İlk Derece Mahkemesi kararının özeti:
 Temyize konu kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlene rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, basit tadilatta alan kısıtlaması olmaması nedeniyle tadilat gören alanının büyüklüğünün faaliyetin basit tadilat olmadığı anlamına gelmeyeceği, tadilatların müdahil şirketin mülkiyetinde olan bağımsız bölümler ile yönetim planı ile tahsis edilen alanda yapıldığı, bina kontur gabarisinde bir artış bulunmadığı, tadilatlar ile binanın taşıyıcı sistemine zarar verilip verilmediği hususunun, tüm dekorasyon işleminin tamamlanması nedeniyle anlaşılamadığı, fakat davalı idarece tadilat esnasında yapılan kontrollerde projesine aykırı bir hususa rastlanılmadığının belirtildiği, ticari faaliyete ilk kez 2001 yılında başlandığı ve geçen sürede gerek fiziksel yıpranma, gerekse işletme verimliliği açısından tadilat ve fonksiyon değişikliği ihtiyacı oluşmasının doğal olduğu, dava konusu yerde yürütülen faaliyetin basit tadil ve onarım kapsamında kaldığı açık olduğundan bu yönde davacıya izin verilmesine ilişkin dava konusu işlem ile imar mevzuataına herhangi bir aykırılık taşımayan ve imar planında ticari fonksyiona haiz olan yer için
 düzenlenen işyeri açma ve çalışma ruhsatında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -41,6 +43,8 @@ Bu durumda, dava konusu basit tadil ve onarım izninine yönelik yukarıda anıl
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2024/3495 E., 2024/6276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121622000)
 
 Kararda detaylarıyla yer verilen Bilirkişi Raporunun incelenmesinden; raporda yer verilen tespit ve değerlendirmelerin, uzmanlık alanları bakımından ayrı ayrı değerlendirme yapılmaksızın, projeye ilişkin ÇED Raporunda ve eki olan diğer raporlarda yer verilen çevresel etkilere ilişkin çalışmaların, raporlamaların ve ÇED Raporunda verilen taahhütlerin tekrarı niteliğinde olduğu, projenin çevreye olabilecek olumsuz etkilerinin tespiti ile bu çevresel etkilerin en aza indirilmesi için yeterli olup olmayacağı hususunun belirlenmesi konusunda kapsamlı teknik ve yeterli bilimsel veri içermediği, Nihai ÇED Raporunun tekrarı niteliğinde olduğu, bununla birlikte, entegre projeyi oluşturan unsurlar bakımından da kümülatif bir değerlendirme yapılıp yapılmadığının incelenmediği görülmektedir.
 
@@ -69,6 +73,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 8. D. 2023/402 E., 2024/5350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119855200)
+
 İlk Derece Mahkemesi kararının özeti:...İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda; dosyadaki bilgi ve belgeler ile bilirkişi raporunun değerlendirilmesi neticesinde davacının ilan edilen profesör kadrosuna atanma istemiyle yaptığı başvurunun reddedilmesine yönelik işlem ile bu kadrolardan birine ...'nın atanmasına ilişkin işlemde hukuka aykırılık bulunmadığı sonucuna varılarak davanın reddine karar verilmiştir.
 
 …
@@ -85,11 +91,15 @@ Anayasa Mahkemesi'nin muhtelif kararlarında; bilirkişi raporundaki inceleme y�
 
 ## Danıştay 10. D. 2020/67 E., 2024/4070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122374900)
+
 5684 sayılı Sigortacılık Kanunu'nun "Sigortacılıkta tahkim" başlıklı 30. maddesinde; sigorta ettiren veya sigorta sözleşmesinden menfaat sağlayan kişiler ile riski üstlenen taraf arasında sigorta sözleşmesinden veya güvence hesabından faydalanacak kişiler ile güvence hesabı arasında doğan uyuşmazlıkların çözümü amacıyla Türkiye Sigorta, Reasürans ve Emeklilik Şirketleri Birliği nezdinde Sigorta Tahkim Komisyonu oluşturulacağı, Komisyona bağlı çalışmak üzere bir müdür ve iki müdür yardımcısı, raportörler ile yeterli sayıda personel görevlendirileceği, Komisyonun yapısı ve görevleri ile Komisyon müdürü ve Komisyon müdür yardımcılarının nitelikleri, çalışma usûl ve esasları, raportörlerin, sigorta hakemlerinin çalışma usûl ve esasları, kararların ne şekilde düzenleneceği, Komisyona başvuru esasları, sigorta hakemleri listesi tutulmasına ve bütçeye ilişkin esaslar ile katılım ücreti gibi hususların yönetmelikle belirleneceği, Kanunda hüküm bulunmayan hallerde Hukuk Usûlü Muhakemeleri Kanununun hükümlerinin, sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı hükümleri yer almıştır.
 
 Anılan Kanun hükmü uyarınca çıkartılan ve 18/04/2019 tarih ve 30749 sayılı Resmî Gazete'de yayımlanan Sigorta Tahkim Komisyonu Bilirkişilik Yönetmeliği'nin bilirkişi olarak atanacak kişilerde aranılan niteliklerin sayıldığı "Uzmanlık alanları" başlıklı 16. maddesinin 1. fıkrasının (a) bendinde, "Sakatlık/destekten yoksun kalma ve diğer beden zararlara bağlı tazminatlarının hesaplanmasında görevlendirilmesi için aktüer veya yardımcı aktüer ile ünversitelerin ilgili bölümlerinde görev yapan öğretim üyesi" denilmek suretiyle sakatlık/destekten yoksun kalma ve diğer beden zararlara bağlı tazminatlarının hesaplanmasında görevlendirilecek bilirkişilerde, aktüer veya yardımcı aktüer ile ünversitelerin ilgili bölümlerinde görev yapan öğretim üyesi olma koşulu getirilmiştir.
 
 ## Danıştay 4. D. 2023/10303 E., 2024/3974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095161300)
 
 İlk Derece Mahkemesi kararının özeti: Danıştay bozma kararı üzerine İdare Mahkemesince verilen kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, toplulaştırmaya giren parsellerden % 4 ortak tesislere katılım payı alındığı, bu katılım payının tamamen yol, kanal, tahliye kanalı ve ortak tesis gibi kamu ortak alanları için kullanıldığı, uygulama sonucu kapanan kadastral yolların da yine bu kamu ortak alanları için kullanıldığı, oluşturulan indeks (derece) katsayılarına göre dağıtım öncesi ve sonrası hesaplamaların doğru yapıldığı ve bu toprak dereceleri bakımından davacıya eşdeğer parseller tahsis edildiği, dava konusu edilen ... ve ... sayılı parsellerin tek parça haline getirilmesinin mümkün olmadığı, dava konusu toplulaştırma işleminin dağıtım ilke ve esaslarına, kamu yararına ve ilgili mevzuata uygun olduğu sonucuna varılmıştır.
 
@@ -103,6 +113,8 @@ Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararın
 
 ## Danıştay 4. D. 2024/1384 E., 2024/2937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070682500)
+
 ÇED süreci sonunda verilecek kararların yargısal denetimi yapılırken, seçilecek bilirkişiler arasında bir çevre mühendisinin bulunması, diğer bilirkişilerin ise projenin bulunduğu çevrenin özelliklerine göre ve proje tanıtım dosyası ve ÇED raporunu hazırlayan kişilerin uzmanlık alanları da dikkate alınmak suretiyle belirlenmesi önemli bir gereklilik olmakla birlikte; böyle bir heyet tarafından hazırlanacak bilirkişi raporunun, dava konusu proje kapsamında öngörülen faaliyetin çevresel etkilerinin ve bu etkilerin minimize edilmesi için Proje Tanıtım Dosyası ya da ÇED Raporu içinde yer verilen önlemlerin yeterli olup olmadığının tespit edilerek değerlendirilmesi açısından, tarafları tatmin edici düzeyde hazırlanmasının da önemli bir gereklilik olduğu açıktır. Belirtilen hususların sağlanması, adil bir yargılama yapılması açısından önem arz etmektedir.
 
 …
@@ -110,6 +122,8 @@ Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararın
 Uyuşmazlıkta; her ne kadar İdare Mahkemesince, bilirkişi raporunun ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesi sonucunda, yapılması planlanan 45.000 adet/dönem kapasiteli etlik piliç yetiştirme tesisine ait proje alanının hemen bitişiğinde yer alan 100 adet büyükbaş hayvan yetiştiriciliği çiftliği ile birlikte çevreye ne tür olumsuz etkiler olabileceği yönünden proje tanıtım dosyasında yeterli veri bulunmadığı ve kümülatif etkinin göz ardı edildiği ve proje tanıtım dosyasında alanda endemik ve korunması gereken flora ve fauna türlerine yer verildiği, bu türlerin projeden etkilenmemesi için hangi önlemlerin alınacağı yönünden yeterli korumaya ve önleme yer verilmediği, bu nedenle anılan proje tanıtım dosyası dayanak alınarak tesis edilen dava konusu "ÇED Gerekli Değildir "kararında hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş ise de; hükme esas alınan bilirkişi raporunda proje alanının hemen bitişiğindeki 100 adet büyük baş hayvan yetiştiriciliği çiftliği ile dava konusu tesisin birlikte çalışması ihtimaline istinaden …
 
 ## Danıştay 4. D. 2024/275 E., 2024/2001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067278200)
 
 Anonim Şirketi tarafından kurulması planlanan "Zilan Regülatörü ve HES (6,32 MWm/6,07 MWe) Proje Revizyonu ve Kapasite Artışı" projesine ilişkin Çevre ve Şehircilik Bakanlığının …
 
@@ -125,6 +139,8 @@ Bu durumda, dava konusu "ÇED Gerekli Değildir" kararının Mahkemece iptali ne
 
 ## Danıştay 4. D. 2024/696 E., 2024/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059621100)
+
 6100 sayılı Kanun'un yukarıda yer verilen hükümleri uyarınca, çözümü hukuk dışında teknik bilgiyi gerektiren hallerde Mahkemelerce bilirkişiye başvurulabileceği, bilirkişi raporunun hükme esas alınabilecek yeterlikte olmadığının anlaşılması veya taraflarca yapılan itirazları karşılamaması halinde bilirkişilerden ek rapor istenilebileceği veya yeniden bilirkişi incelemesi yaptırılabileceği açık olup, mahkemenin birden çok bilirkişi görevlendirmesi halinde, bilirkişilerin konuyu birlikte müzakere ederek değerlendirmeleri ve görüşlerine başvurulan konuda ortak bir sonuç bildirmeleri gerekmektedir.
 
 Olayda;
@@ -138,6 +154,8 @@ Ayrıca; bilirkişilerce ÇED raporunda eksik, yetersiz veya çelişkili hususla
 Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/3230 E., 2023/9268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097097000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -153,6 +171,8 @@ Bu durumda; dava konusu uyuşmazlığın, konu ile ilgili uzman akademisyenler d
 
 ## Danıştay 10. D. 2019/11811 E., 2023/7363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062916300)
+
 Davalı Türkiye Sigorta, Reasürans ve Emeklilik Şirketleri Birliği Başkanlığı tarafından, usûle ilişkin olarak, Kurumlarının 5684 sayılı Kanun uyarınca faaliyet gösteren kamu kurumu niteliğinde bir meslek kuruluşu olduğu, Sigorta Tahkim Komisyonunun ise aynı Kanun uyarınca faaliyet gösteren bir kurum olduğu, bu nedenle, huzurda görülmekte olan davada idarelerinin taraf sıfatını haiz olmadığı; esasa ilişkin olarak, Sigorta Tahkim Komisyonunun adli yargıya alternatif bir yargılama mekanizması oluşturduğu, bu kapsamda tahkime özgü bilirkişilik usûl ve esaslarının dava konusu Yönetmelik ile belirlendiği, mevzuatın verdiği yetki uyarınca davacının başvurusunun değerlendirilmesinin hukuka uygun olduğu, davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -166,9 +186,13 @@ Sigorta Tahkim Komisyonu tarafından yayımlanan Sigorta Tahkim Bilirkişileri 2
 
 ## Danıştay 6. D. 2023/1717 E., 2023/6435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008873500)
+
 KARŞI TARAFIN SAVUNMASI: 1- Davalı idare tarafından; proje alanı yakınlarında çeşitli konutlarda çatlak ve hasar meydana geldiği yönündeki bilirkişi raporundaki tespitin çevre mühendisliğinin uzmanlık alanı olmadığı, ayrıca Kalkım Balıklı Kaplıcası dava konusu projenin etki alanında kalmaması nedeniyle Doğa Koruma ve Milli Parklar Genel Müdürlüğü ile Tabiat Varlıklarını Koruma Genel Müdürlüğünün projeye ilişkin olumlu görüşlerinin bulunduğu, nitekim ÇED raporunda da proje alanına 2.750 m mesafede bulunan Kaplıcanın, alınacak önlemlerle etkilenmeyeceğinin değerlendirildiği, sonuç olarak ÇED raporunda projenin çevre üzerindeki muhtemel olumsuz etkileri ile alınması gerekli önlemelere yer verildiği, dava konusu kararın hukuka uygun olduğu belirtilerek istemin reddi gerektiği savunulmuştur.
 
 ## Danıştay 4. D. 2023/12380 E., 2023/5933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042906100)
 
 Uyuşmazlıkta; davacılar tarafından, ...numaralı jeotermal kaynaklar ve doğal mineralli sular işletme ruhsat sahası içerisinde 12 adet üretim kuyusu ve 10 adet reenjeksiyon kuyusu açılmasının, yardımcı kaynak olarak GES ve RES yapılmasının, ...numaralı Yeniköy arama ruhsat sahasında ise 1 adet arama kuyusunun açılmasının planlandığı, ancak ...numaralı ruhsat alanının büyük bir kısmının Tahtalı Barajı uzun mesafeli koruma alanında ve Tahtalı Barajı uzun mesafeli dere mutlak koruma alanında, kısmen de havza dışında kaldığı, ...numaralı ruhsat alanının kısmen Tahtalı Barajı uzun mesafeli koruma alanında ve büyük bir kısmının da havza dışında kaldığı, söz konusu ruhsatlara karşı açılan davalarda Mahkemelerce yürütmenin durdurulmasına karar verilmesi nedeniyle ÇED Olumlu kararının dayanaksız kaldığı, ayrıca projenin Orhanlı vadisinin su kaynaklarını tehdit ettiği ileri sürülmüş ise de, bu kararların henüz kesinleşmediği gibi, bilirkişi raporunda da proje kapsamındaki tüm etkinliklerin Tahtalı Barajı uzun mesafeli koruma alanı dışında kaldığı, dolayısıyla ÇED raporundaki taahhütlere uyulması durumunda dava konusu projenin yüzey suyu ve yeraltı suyu kullanımına olumsuz etkisinin olmayacağı
 belirtilmiş olup, diğer uzmanlık alanları (çevre, kimya, jeoloji) itibarıyla da projenin muhtemel çevresel etkilerine karşı alınması gerekli önlemlerin yeterli bulunduğunun dikkate alındığında, bilirkişi raporunda faunayla ilgili yapılan değerlendirmelere yönelik davalı yanında müdahilin uyuşmazlığın esasını etkileyebilecek nitelikteki (yukarıda yer verilen) itirazlarının açıklığa kavuşturulması ve ÇED raporunda eksik olarak tespit edilen hususların bulunması durumunda, bu hususların ÇED raporunun tamamını kusurlandırıp kusurlandırmayacağının da değerlendirilmesi gerektiği sonucuna varılmıştır.
@@ -183,6 +207,8 @@ Temyize konu ...İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararının
 
 ## Danıştay 4. D. 2023/12865 E., 2023/5775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038467900)
+
 Uyuşmazlıkta, iptali istenilen ÇED gerekli değildir kararının ilişkin olduğu dip tarama projesinin "Yakamoz Yat Limanı ve Çekek Yeri" projesi kapsamında yapılması planlanan liman havzasının derinliğini artırmak böylece limandan yararlanacak yatların yanaşma kapasitesine uygun draft derinliğini sağlamak amacıyla gerçekleştirilmek istendiği, "Yakamoz Yat Limanı ve Çekek Yeri" projesi için Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından verilen … tarihli, … sayılı ''Çevresel Etki Değerlendirmesi (ÇED) Olumlu'' kararının iptali yolunda verilen Mahkeme kararlarının Dairemizin E:2023/11994 ve E:2023/12010 sayılı dosyalarında yapılan temyiz incelemesi neticesinde yeniden yaptırılacak keşif ve bilirkişi incelemesi sonucunda düzenlenecek rapor dikkate alınmak suretiyle işin esası hakkında yeniden karar verilmesi gerektiği gerekçesiyle bozulduğu göz önünde bulundurulduğunda, aynı sahada gerçekleştirilmesi planlanan her iki projenin çevresel etkilerinin aynı bilirkişi heyetiyle keşif ve bilirkişi incelemesi yaptırılarak ve bir bütün halinde değerlendirilerek belirlenmesi suretiyle hazırlanacak bilirkişi raporlarında birbirleriyle çelişen tespit ve kanaatlere yer verilmesinin önüne
 geçileceği ve bu şekilde hazırlanan bilirkişi raporları hükme esas alınmak suretiyle verilecek Mahkeme kararının tereddüte yer vermeyecek şekilde sonuca ulaşılmasını sağlayacağı açıktır.
 
@@ -195,6 +221,8 @@ Temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 6. D. 2023/3022 E., 2023/5633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000992200)
+
 Dosyanın incelenmesinden; söz konusu projenin turizm koruma ve gelişim bölgesi içerisinde, tarım ve orman vasıflı arazilerde, 4342 sayılı Mera Kanunu ve 3573 sayılı Zeytinciliğin Islahı ve Yabanilerin Aşılattırılması Hakkındaki Kanun kapsamında bulunan arazilerde gerçekleştirileceği, bu anlamda proje ve etki alanının jeolojik, çevresel ve coğrafi özelliklerinin incelenmesi gerektiğinin açık olduğu, temyize konu kararda ise; "hava kalitesi, dağılım modellemesi raporu" ile " toz yayılım modellemesi"nin PTD ekinde yer almadığı gerekçesiyle dava konusu işlemin iptaline karar verildiği, Mahkeme kararında eksik olduğu belirtilen bu rapor ve modellemenin müdahil tarafından, CD ortamında PTD ile birlikte davalı idareye sunulduğunun ileri sürüldüğü ve temyiz dilekçesi ekinde bir örneğinin de bakılan dosyaya ibraz edildiği anlaşılmaktadır.
 
 Bu itibarla, İdare Mahkemesince; her ne kadar davalı idarenin beyanı da dikkate alınarak "hava kalitesi, dağılım modellemesi raporu" ile " toz yayılım modellemesi" nin PTD ekinde yer almadığından bahisle dava konusu işlemin iptaline karar verilmiş ise de; davalı yanında müdahilin temyiz dilekçesinde, eksik olduğu belirtilen bu rapor ve modellemenin CD ortamında PTD ekinde davalı idareye sunulduğu beyan edilerek bir örneğinin de dilekçe ekinde dosyaya ibraz edildiği görüldüğünden, CD ortamında sunulan bu bilgi ve belgelerin ne zaman hazırlandığının, PTD ile birlikte mi yoksa daha sonra mı idareye sunulduğunun İdare Mahkemesince araştırılması gerekmektedir.
@@ -205,6 +233,8 @@ Araştırma sonucunda temyize konu kararın gerekçesinde belirtilen bu rapor ve
 Uyuşmazlıkta; PTD' de yer almadığından bahisle dava konusu işlemin iptaline neden olan rapor ve modellemenin temyiz aşamasında dosyaya sunulduğu anlaşıldığından …
 
 ## Danıştay 4. D. 2023/12350 E., 2023/5311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025823000)
 
 İlk Derece Mahkemesi kararının özeti: İdare Mahkemesince verilen kararda; davacı şirketin uhdesinde bulunan, Antalya İli, Serik İlçesi, …Mahallesi hudutlarında bulunan …sicil sayılı II-B grubu Maden (Mermer) Ocağı projesi ile ilgili olarak ÇED Yönetmeliği kapsamında hazırlanan ÇED projesiyle ilgili olarak, planlanan alanda, çevre, doğa, bitki örtüsü açısından ve 3573 sayılı Kanun kapsamında sakınca olmadığı, özetlenen bilirkişi raporu ve dosyada yer alan diğer bilgi ve belgelerden anlaşıldığından, davacı tarafından yapılan başvurunun, ÇED sürecinin sonlandırılarak proje tanıtım dosyasının iade edilmek suretiyle reddine ilişkin tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 

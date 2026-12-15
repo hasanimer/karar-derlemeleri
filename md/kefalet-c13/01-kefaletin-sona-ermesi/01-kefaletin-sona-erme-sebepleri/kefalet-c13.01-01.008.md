@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/1277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930111300)
+
 Dava, davalıların imzaladığı ileri sürülen genel kredi sözleşmesi çerçevesinde, davalı asıl borçlu ve davalı kefiller hakkında başlatılan takibe yönelik itiraz sonucunda duran takibin devamı için açılan itirazın iptali davasıdır.
 
 …
@@ -42,6 +44,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının (Temlik Alan Şirket) i
 
 ## Ankara BAM 21. HD 2023/994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918269400)
+
 Davalılar vekili cevap dilekçesinde özetle; davacının müvekkili ... ... şirketi ve ... hakkında aynı alacağa ilişkin kambiyo senetlerine dayalı icra takibi başlattığını, müvekkili...'un 2015 yılında şirket ortaklığından ayrıldığını, müvekkillerinin birlikte davacı bankaya müracaat ederek davalı...'un sorumlu olmadığı yeni bir kredi sözleşmesi düzenlenmesini talep ettiklerini, yapılan bu sözleşme kapsamında müvekkili...’un kefaleti bulunmadığını, anılan müvekkili hakkında yapılan takibin kötüniyetli olduğunu, takibe konu alacağın 28/01/2016 tarihli sözleşmeden kaynaklandığını, kredi sözleşmesi çerçevesinde ...
 
 …
@@ -56,6 +60,8 @@ Alınan ek raporda, yerinde inceleme yetkisi verilmişse de tüm belgeler dosyad
 
 ## İstanbul BAM 12. HD 2023/952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907357200)
+
 Davacı tarafından şirket hisselerinin üçüncü kişiye devredilmiş olması, davacının ortak sıfatını ortadan kaldıran bir işlem ise de, ipotek veren sıfatıyla sorumluluğunu ortadan kaldırmadığı, davacı, davalı bankanın ipoteğin ortak sıfatıyla alındığı, ortak sıfatının sona ermesinin ardından ipoteğin de kaldırılacağı yönünde bir taahhüdü olduğunu yönünde de bir bilgi ve belgenin bulunmadığı, bu kapsamda özellikle davacının dava dışı şirketin ortağı olduğu dönemde kullanılan krediler ile sınırlı olmak üzere teminat oluşturan bir ipotek kurulmadığı, genel nitelikte bir ipotek hakkı oluşturduğu, şirketin önceki kredi borcu devam ederken, şirket hisselerini devralan kişi tarafından tekrar kredi kullanıldığı ve söz konusu kredi hakkında takibe geçildiğinde, geçmiş döneme ilişkin taksitli kredi borcu davacı tarafından ödenerek ipoteğin fekki bankadan istenmiş, ancak banka tarafından ipoteğin fek edilmediği,ipotek hakkının paraya çevrilmekle ortadan kalktığı ,ancak davacının satış bedeli üzerinden istirdadını talep etmekle ipotek hakkının sona erip ermediğinin belirlenmesi gereklidir.İstirdat istemi aynı zamanda menfi tesbit istemini de içerdiği gözetilerek ipoteğin kapsamı ,ikinci kredi
 borcunu teminat altına alıp almadığı belirlenmelidir.Şirketin ortak yapısının ve unvanının değiştirilmesinin ipotek borcuna hiç bir etkisi bulunmamaktadır. Ayni teminat teşkil eden ipotek ,fek edilmediği müddetçe şirketin borçlarını teminat altına aldığından fek edilmediği müddetçe şirketin daha sonra kullandığı kredilere de teminat teşkil etmektedir. İpoteğin ilk kullanılan ve ödenen krediye özgülenmediği anlaşıldığından davacı vekilinin ipoteğin ortaklıtan ayrılma ile sona erdiğine ilişkin aksi yöndeki istinaf sebebi yerinde görülmemiştir. Davacı tarafından imzalanan genel kredi sözleşmesinin 3.2.1 maddesinde açıkça "müşteriden alınacak olan teminatların belirli bir kredi için verildiği açıkça belirtilmedikçe asaleten ve kefaleten vadesi gelmiş veya gelmemiş müşterinin bankaya olan tüm borçlarının tümü için teminat teşkil edeceği" düzenlenmiştir.
 
@@ -64,6 +70,8 @@ Açıklanan sebeplerle; davacının kefalet verdiği 2013 tarihli genel kredi s�
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901323400)
 
 İcra takibine konu edilen nakit kredinin kullandırım talep formu ve kredi dekontuna göre 03.09.2014 tarihinde 600.000- TL üzerinden 24 ay vadeli Yıllık %11,20 akdi faiz oranı üzerinden 24 ay vadeli olarak kullandırıldığı, bakiye diğer kredilerinde 02.09.2014 tarihli Yeni Genel kredi Sözleşmesinin imza tarihinde devirle gelmediği tespit edilmiş olup alacağın 28.05.2013 tarihli genel kredi sözleşmesinden değil 02.09.2014 tarihli genel kredi sözleşmesinden kaynaklandığı belirlenmiştir. 28.05.2013 tarihli genel kredi sözleşmesi kapama işlemi ile sonlandırılmıştır. Her ne kadar Davacı taraf 28.05.2013 tarihli sözleşmenin 02.09.2014 tarihli genel kredi sözleşmesinin devamı niteliğinde olduğu iddia edilmiş ise de her iki sözleşme birbirinden ayrı ve bağımsız hükümler ihtiva eden çerçeve niteliğindeki genel kredi sözleşmesidir. İlk sözleşmede borç kapatılarak sözleşmeye son verilmiş olup bu sözleşmede kefil olarak gözüken ... yönünden kefalet de sona ermiştir. 02.09.2014 tarihli genel kredi sözleşmesinde Davalının kefalete ilişkin imzası ve sorumluluğu bulunmamaktadır.
 
@@ -76,6 +84,8 @@ Davacı banka ile dava dışı şirket arasında ilk sözleşme ile başlayan il
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880213000)
 
 Davalı vekili cevap dilekçesinde özetle;müvekkili bankanın ... Şubesi nezdinde, ... lehine genel kredi sözleşmelerine ticari hesap ve business ticari kart hesabı, borçlu cari hesabı, doğrudan borçlandırma hesabı açıldığını ve krediler kullandırıldığını, davacı ...
 
@@ -90,6 +100,8 @@ Noterliğinin ... tarih ve ... yevmiye nolu ihtarnamesi ile davalı bankaya ... 
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 07/11/2022 tarih ve 2019/895 E - 2022/870 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacının istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886502400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Somut olayda, davacı ile devren birleşen ... Bank A.Ş.
 
@@ -114,6 +126,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davalı vekilinin istin
 
 ## Adana BAM 9. HD 2023/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913361300)
+
 Davalı vekili tarafından verilen istinaf dilekçesi ile; müvekkili ile ... arasındaki anlaşmazlık neticesinde müvekkil adına kayıtlı ... İli, ...
 
 …
@@ -131,6 +145,8 @@ Maddesinde kefalet sözleşmelerinin ne şekilde sona ereceği düzenlenmiş olu
 icra takibinin 550.000,00.TL asıl alacak üzerinden başlatıldığı, bu nedenle, mahkemece, davanın kabulüne karar verilmiş olmasının usul ve yasaya uygun olup, davalı vekilinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 14. HD 2023/291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875865400)
 
 Hukuk Dairesinin birçok kararında kabul edildiği gibi kefalete konu borcun tamamen ödenip kredi ilişkisinin tasfiye edilmesi ve bu kredi sözleşmesine konu teminat bonosunun iade edilmesinden sonra, borçlu tarafından bankayla yapılan yeni bir genel kredi sözleşmesi çerçevesinde kredi kullanılması ve bu kredi sözleşmesine önceki kefillerden başka kefillerin kefaletinin alınması, bu kredi kapsamında kredi limitine uygun bir bono alınması halinde, artık kefalet ilişkisinin sona erdiği ve bankanın yeni teminatlarla bağımsız bir kredi ile kefalet sözleşmesinin ilişkisine girdiği kabul edilmelidir. Bu kabul tarzı TMK'nın 2. maddesinde belirtilen dürüstlük ilkesine uygun olduğu gibi, aksi kabul dürüstlük ilkesine aykırı olacaktır. Nitekim temlik eden bankada düzenlenen 2010 yılındaki genel kredi sözleşmesine bağımsız bir sözleşme olduğu, bu kredi sözleşmesi ile borçlu şirketin yeni bir kredi limiti tahsis edildiği, bu genel kredi sözleşmenin 2006 yılındaki genel kredi sözleşmesinin eki veya tamamlayıcı olmadığı kredi sözleşmesinden anlaşılmaktadır.
 2010 yılındaki kredinin düzenlendiği tarihte yürürlüke bulunan 818 sayılı BK'nın 492. maddesi gereğince asıl borç herhangi bir şekilde sakıt olunca kefil beri olur hükmü gereğince asıl borç sona erdiğinde kefilin sorumluluğu bulunmamaktadır. Bu nedenle davacının 2006 yılında düzenlenen genel kredi sözleşmesi için vermiş olduğu kefaletin sona erdiği ve artık davacının bu borçtan sorumlu tutulamayacağına ilişkin ilk derece mahkemesinin karar ve gerekçesi yerinde olup davalı vekilinin tüm istinaf başvuru nedenlerinin reddine karar verilmiştir. Davacı vekilinin istinaf başvurusunun incelenmesinde; İİK'nın 72/5. maddesi gereğince davanın borçlu lehine hükme bağlanması halinde, borçluya menfi tespit davası açmaya zorlayan haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebiyle uğradığı zararın da alacaklıdan tahsiline karar verilir. Madde de vurgulanan husus takibin haksız olması yanında kötü niyetli olmasıdır.

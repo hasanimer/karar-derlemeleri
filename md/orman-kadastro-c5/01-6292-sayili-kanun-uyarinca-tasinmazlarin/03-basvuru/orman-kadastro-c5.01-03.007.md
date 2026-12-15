@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2018/3917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427280000)
+
 Davacılar vekili 23/06/2014 tarihli dava dilekçesi ile; ...ili ... ilçesi ... mahallesi ... tarlasında bulunan 2396 parselin 14000 m2 zeytinlik vasfı ile davacılar adına tapuda tescil edildiği, ... tarafından davacılar aleyhine ...1.
 
 …
@@ -34,6 +36,8 @@ isabetsizlik bulunmadığı anlaşıldığına göre, yerinde görülmeyen temyi
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle, davalı Hazinenin temyiz itirazlarının reddi ile hükmün 5412 parsel sayılı taşınmaz bakımından ONANMASINA …
 
 ## Yargıtay 20. HD 2018/2692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424595000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... ili, ... ilçesi, ... köyü, ... mevkii, ... pafta, 1389 parsel sayılı taşınmazı 08/09/1998 tarihinde iyiniyetli .... şahıs olarak satın almış ve tapuda adına tescil edildiğini, müvekkili adına tescilin yapıldığı tarihte tapu kaydında herhangi bir orman şerhi bulunmadığını, dava dışı Orman Genel Müdürlüğü, söz konusu taşınmazın Devlet ormanı sınırları içinde kaldığı iddiasıyla müvekkiline karşı tapu iptal davası açıldığını, söz konusu dava, ... ....
 
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacının temyiz itirazlarının kab
 
 ## Yargıtay 16. HD 2018/1807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426230800)
+
 Yargıtay bozma ilamında özetle; "202 sayılı parsele uygulanan tapu kayıtları getirtilip, 202 sayılı parsel ile çekişmeli parsellerin ilgisi saptanarak, çekişmeli parsellerin davacıların kullanımında olup olmadığı, kullanımları varsa şekli ve süresi ve bu kullanım şeklinin hukukça korunmaya değer olup olmadığı hususlarında araştırma, inceleme ve keşif yapılması, ziraat uzmanı bilirkişi ve fen elemanı bilirkişiden bilimsel verileri içeren detaylı rapor alınması, bu konularda yerel bilirkişi ve tanık beyanlarına başvurulması, 6292 sayılı “Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanunun 7/b. maddesi hükmü çerçevesinde de değerlendirme yapılarak ve oluşacak sonuca göre bir karar verilmesi" gereğine değinilmiştir.
 Mahkemece bozma ilamına uyularak yapılan yargılama sonunda Cumhuriyet Mahallesi 2403 ada 74 sayılı parsel hakkında açılan davanın feragat nedeni ile reddine, aynı yer 2403 ada 54 sayılı parsel hakkında açılan davanın kabulü ile, tapunun beyanlar hanesine davacılar ... ve ...'in kullanımında olduğuna dair şerh düşülmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
 
@@ -60,6 +66,8 @@ Mahkemece bozma ilamına uyularak yapılan yargılama sonunda Cumhuriyet Mahalle
 2403 ada 74 parsel sayılı taşınmaz hakkındaki davalı Hazine vekilinin temyiz itirazlarına gelince, bu parsel hakkındaki dava feragat nedeniyle reddildiğine göre davalı Hazine yararına maktu vekalet ücretine hükmedilmesi gerekirken bu hususta karar verilmemiş olması isabetsiz olup, davalı Hazine vekilinin temyiz itirazlarının kabulü ile 2403 ada 74 parsel sayılı taşınmaz hakkındaki hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405118900)
 
 Mahkemece davanın hukuki yarar yokluğu nedeni ile reddine karar verilmişse de;eksik inceleme ile hüküm kurulmuştur. Şöyle ki; davacı kullanım kadastrosu sırasında lehine kullanıcı şerhi verilen taşınmaza karşı tapu kaydına dayanarak tescil istemli dava açmış olup, mahkemece davacının dayandığı tapu kaydı ilk tesisinden itibaren tüm tedavülleri ile birlikte dosyaya getirtilip uygulanmamış, dayanak tapu kaydının 26.04.2012 tarihli Resmî Gazetede yayımlanarak yürürlüğe giren 6292 sayılı Kanunun 7. maddesi kapsamındaki tapulardan olup olmadığı, bu tapu kaydına dayalı olarak taşınmazın bedelsiz iadesi için davacının başvurusu bulunup bulunmadığı araştırılmamıştır.
 
@@ -71,6 +79,8 @@ bozulmasına karar verilmiştir.
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü le hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2017/3425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/326716900)
 
 Davacı vekili 29.01.2014 tarihli dilekçe ile; müvekkilinin maliki olduğu ... ilçesi, ...mevkii 4272 parsel sayılı taşınmazın 182,35 m² yüzölçümlü kesiminin ... 1. Asliye Hukuk Mahkemesinin 2006/207 E. - 2008/498 K. sayılı kararıyla orman olduğu gerekçesiyle bedelsiz olarak hükmen tapusunun iptaline karar verildiğini, 194,25 m² yüzölçümlü bölümünün ...
 
@@ -90,6 +100,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı Hazine vekilinin temyiz itiraz
 
 ## Yargıtay 1. HD 2017/2752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358901800)
+
 Davacı, ... adına kayıtlı 93 parsel (yeni 109 ada 2 parsel) sayılı taşınmazın, 6292 sayılı Kanuna göre davalı ... adına satışı yapılarak tapuda tescil edildiğini, 2014/5768 sayılı Bakanlar Kurulu Kararı ile kararda gösterilen belirli bölge alanları içerisinde kalan taşınmazların ... 3.
 
 …
@@ -107,6 +119,8 @@ Davacı vekilinin bu yöne ilişkin temyiz itirazları yerindedir. Kabulüyle h�
 
 ## Yargıtay 16. HD 2017/1317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353899600)
+
 Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 2814 parsel sayılı ....018,46 metrekare yüzölçümündeki taşınmaz, tutanağın edinme bölümünde 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı, kadastro tutanağının beyanlar hanesine ise, ...'nın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ... taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Yargılama sırasında Hazine, taşınmaz üzerinde kimsenin zilyetliği bulunmadığını öne sürerek tutanağın beyanlar hanesindeki şerhin iptali istemiyle davaya katılmıştır.
 Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tarla vasfıyla Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'un fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili ile davalı ... vekili tarafından temyiz edilmiş, yapılan temyiz incelemesi neticesinde, karar müdahil Hazinenin talebi hakkında olumlu ve olumsuz bir karar verilmediği belirtilerek katılan Hazine'nin talebi hakkında da; 6292 sayılı Yasa hükümleri de nazara alınarak mahkemece bir karar verilmesi gereğine değinilerek bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davacı ...'un davasının reddine, müdahil Hazine'nin davasının durdurulmasına, davaya konu ... İli, ... İlçesi, ...
 Köyü, 2814 parsel sayılı taşınmazın mülkiyetine ilişkin bir dava bulunmadığından uygulama kadastrosu sonucu düzenlenen tespit tutanağında belirtilen geometrik şekil vasıf ve yüzölçümüyle, tespit gibi Hazine adına tapuya tescili için kadastro tutanaklarının Tapu Müdürlüğüne gönderilmesine, tapu kaydına, taşınmazın kadastro tutanağının beyanlar hanesinde yer alan kullanıcı şerhine yönelik olarak Hazine tarafından Kadastro Mahkemesinde açılmış bir dava bulunduğu ve bu davanın 6292 sayılı Yasa'nın .... maddesi uyarınca durdurulduğu şerhinin yazılmasına, esasın bu şekilde kapatılmasına, 6292 sayılı Yasa uyarınca gerekli başvuruların süresi içerisinde yapılmaması halinde bu yasaya göre işlemlerin sonuçlandırılamaması durumunda Hazine tarafından davaya devam edilmesinin talep edilmesi halinde davanın yeniden ele alınmasına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
@@ -116,6 +130,8 @@ Köyü, 2814 parsel sayılı taşınmazın mülkiyetine ilişkin bir dava bulunm
 Hazine adına tescil edilir. Somut olayda; çekişmeli taşınmaz ...'nın fiili kullanımında bulunduğu belirtilerek Hazine adına tescil edilmiş, davacı ... taşınmazın kendi fiili kullanımında olduğu iddiasında bulunmuş, Hazine davaya müdahil olarak taşınmazın kullanımsız olarak tescil edilmesi talebinde bulunmuştur. Mahkemenin önceki tarihli hükmü Hazine'nin davası hakkında olumlu olumsuz bir karar verilmediği gerekçesi ile bozulmuş, bozma sonrasında verilen hükümde ise davacının gerekçesi açıklanmayarak davacının davasının reddine karar verilmiştir. Anayasamızın 141/.... maddesi uyarınca, mahkemelerin bütün kararları gerekçeli olmak zorunda olduğu gibi, 6100 sayılı HMK'nın 297/c maddesi uyarınca hükmün, gerekçesini de içermesi gerekmektedir. Gerekçe, toplanan delillerin tartışılıp değerlendirilerek mahkemece tefhim edilen hüküm sonucuna nasıl ulaşıldığının açıklanmasıdır. Gerekçeli karar hakkı, adil yargılanma hakkının bir unsurudur. Somut olaya gelince; mahkemece davacının davasının reddine karar verilmiş ise de kararda hangi sebeple reddedildiğine dair bir gerekçe yer almadığından davacı vekilinin temyiz itirazları açıklanan nedenle yerinde görüldüğünden hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/12380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/320471800)
 
 Mahkemece, davacının kullanımının bulunmadığı, satış vaadine konu taşınmazın 1038 ada 111 sayılı parsel olduğu ve davacıya devrinin yapıldığı gerekçesiyle davanın reddine karar verilmiş, hükmün davacı vekili tarafından temyizi üzerine Yargıtay 20. Hukuk Dairesinin 17/03/2015 gün ve 2014/10519 -2015/1638 sayılı kararıyla bozulmuştur.
 
@@ -131,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; tarafların temyiz itirazlarının kab
 
 ## Yargıtay 16. HD 2015/13877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397586300)
+
 Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1874 ada 36 parsel sayılı 31082,99 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı Hazine, davalı adına olan fiili kullanım şerhinin kaldırılması talebiyle dava açmıştır.
 Mahkemece yapılan yargılama sonunda davacı Hazine tarafından açılan davanın 6292 sayılı Yasa'nın 9/2 hükmü uyarınca durdurulmasına, durdurulan çekişmeli 1874 ada 36 parsel sayılı taşınmaz hakkında hak sahipleri veya ilgilileri tarafından 6292 sayılı Kanunda belirtilen süreler içerisinde gerekli başvuruların yapılmaması veya başvuru yapılmasına rağmen yükümlülüklerin yerine getirilmemesi hâlinde davaya devam olunarak genel hükümlere göre karar verilmesine, tapu kaydına, kadastro tutanağının beyanlar hanesinde yer alan kullanıcı şerhine yönelik olarak Hazine tarafından açılmış, bir dava bulunduğu ve bu davanın 6292 sayılı Kanun'un 9. maddesi uyarınca durdurulduğu şerhinin ara kararı ile konulduğundan bu konuda karar verilmesine yer olmadığına karar verilmiş; hüküm, davacı Hazine vekili ve davalı ... vekili tarafından temyiz edilmiştir.
 
@@ -140,12 +158,16 @@ göre, taraf vekillerinin sair temyiz itirazları yerinde değildir. Ancak; 6292
 
 ## Yargıtay 16. HD 2015/10988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126886500)
+
 Kullanım kadastrosu sırasında G./Y. Köyü çalışma alanında bulunan 574 ada 1 ve 2 parsel sayılı sırasıyla 14.570.57 ve 18.490.17 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve Cavit fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacılar F.. A.. ve müşterekleri, taşınmazın müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak dava açmışlardır. Yargılama sırasında Hazine vekili çekişmeli taşınmaz üzerindeki kullanıcı şerhinin terkini talebinde bulunmuştur. Mahkemece yapılan yargılama sonunda davacıların davasının reddine, asli müdahil Hazinenin talebi yönünden davanın durdurulmasına, taşınmazların mülkiyetine ilişkin bir dava bulunmadığından davaya konu M. İli T.İlçesi G./Y.
 Mahallesi 574 ada 1 ve 574 ada 2 parsel sayılı taşınmazların tespit gibi Hazine adına tapuya tescili için kadastro tutanaklarının Tapu Müdürlüğüne gönderilmesine; tapu kaydına, taşınmazın kadastro tutanağının beyanlar hanesinde yer alan kullanıcı şerhine yönelik olarak Hazine tarafından Kadastro Mahkemesinde açılmış bir dava bulunduğu ve bu davanın 6292 sayılı yasanın 9. maddesi uyarınca durdurulduğu şerhinin yazılmasına, esasın bu şekilde kapatılmasına, 6292 sayılı Yasa uyarınca gerekli başvuruların süresi içerisinde yapılmaması halinde bu yasaya göre işlemlerin sonuçlandırılamaması durumunda Hazine tarafından davaya devam edilmesinin talep edilmesi halinde davanın yeniden ele alınmasına, karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
 
 Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 16. HD 2015/3828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186695700)
 
 Yargıtay bozma ilamında özetle; “6292 sayılı Kanun'un 9/2. maddesinde Hazine tarafından açılan davaların durdurulacağı hükmünün yer aldığı açıklanarak; müdahil davacı Hazine'nin davası yönünden söz konusu yasa hükmü uyarına işlem yapılması” gereğine değinilmiştir.
 Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davacılar ... ve müştereklerinin davasının reddine, müdahil davacı Hazine'nin davasının durdurulmasına; yargılama sırasında yörede 3402 sayılı Yasa'nın 22/a maddesi gereğince çalışma yapılmış olduğundan 224 ada 1 parsel sayılı taşınmazın, uygulama kadastrosu sonucu düzenlenen 13.11.2013 tarihli tespit tutanağında belirtildiği şekliyle 224 ada 1 parsel olarak ve 1.687,52 m2 yüzölçümüyle, 225 ada 1 parsel sayılı taşınmazın uygulama kadastrosu sonucu düzenlenen 13.11.2013 tarihli tespit tutanağında belirtildiği şekliyle 225 ada 1 parsel olarak ve 3.109,57 m2 yüzölçümüyle tespit gibi Hazine adına tapuya tescili için kadastro tutanaklarının Tapu Müdürlüğüne gönderilmesine, tapu kaydına taşınmazın kadastro tutanağının beyanlar hanesinde yer alan kullanıcı şerhine yönelik olarak Hazine tarafından Kadastro Mahkemesinde açılmış bir dava bulunduğu ve bu davanın 6292 sayılı Yasa'nın 9. maddesi uyarınca durdurulduğu şerhinin yazılmasına, esasın bu şekilde kapatılmasına, 6292 sayılı Yasa uyarınca gerekli başvuruların süresi içerisinde yapılmaması halinde bu yasaya göre işlemlerin sonuçlandırılamaması durumunda Hazine tarafından davaya
@@ -155,11 +177,15 @@ Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 
 ## Yargıtay 16. HD 2015/2017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/187704700)
+
 Kullanım kadastrosu sırasında ..... Köyü çalışma alanında bulunan 1871 ada 27 parsel sayılı 31.781,45 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1997 tarihinden itibaren ...'in fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı Hazine vekili taşınmaz üzerindeki kullanıcı şerhinin silinmesi talebi ile dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın durdurulmasına, 6292 sayılı Yasa'da belirtilen süreler içerisinde gerekli başvurular yapılmazsa veya gerekli yükümlülükler yerine getirilmezse davaya devam olunmasına, tapu kaydının beyanlar hanesindeki şerhe yönelik dava bulunduğu ve 6292 sayılı Yasa gereği davanın durdurulduğu yolundaki şerh ara karar ile konulduğundan bu konuda karar verilmesine yer olmadığına karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
 
 Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak; dava açılmakla tutanak itirazlı hale geldiğine ve Kadastro Mahkemesince sicil oluşturulması zorunlu olduğuna göre; taşınmazın mülkiyetine ilişkin bir dava bulunmadığı göz önüne alınarak sicil oluşturulması gerektiğinin göz ardı edilmesi isabetsiz ise de, bu isabetsizliğin giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın hüküm bölümünün 1. fıkrasındaki "durdurulmasına" sözcüğünden sonra gelmek üzere "çekişmeli taşınmazın tarla vasfı ile Hazine adına tesciline" sözcüklerinin yazılmasına, ve kararın hüküm fıkrasının DÜZELTİLMİŞ bu şekli ile ONANMASINA …
 
 ## Yargıtay 20. HD 2015/2005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/197591600)
 
 Mahkemece, tapu kaydının iptal nedeninin zilyetlikle kazanma koşullarının oluşmaması olduğundan, davanın reddine karar verilmiş, hüküm davacılar ile davacılardan ... vekili tarafından temyiz edilmiştir.
 
@@ -173,6 +199,8 @@ Bir başka değişle, davacı tarafça açılacak tapu iptal ve tescil davasınd
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ...'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/4641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107421700)
 
 Mahkemece; Aydıncık B.. B.. yönünden davanın reddine, davacı kooperatifin tescil talebinin reddine, tazminat isteminin kabulü ile davacı kooperatifin uğramış olduğu zarar ve arsa bedelinden oluşan toplam 1.712.399,16.-TL' tazminatın, dava tarihi olan 10/07/2008 tarihinden itibaren işleyecek kanunî faizi ile birlikte davalı M..
 

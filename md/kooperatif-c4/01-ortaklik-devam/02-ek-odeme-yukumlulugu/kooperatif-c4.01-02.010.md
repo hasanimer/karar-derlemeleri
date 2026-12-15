@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572933800)
+
 Dosya kapsamından; dava konusu 21/05/2011 tarihli davalı kooperatifin 2010 hesap yılı olağan genel kurul toplantısında, 17 madde üzerinde görüşüldüğü ve kararlar alındığı, toplantının 15.maddesinde kooperatif ortak alanlarının kullanımını düzenleyen site yönetim kurallarına aykırı hareket edenlere para cezası uygulama yetkisinin yönetim kuruluna verilmesine, uygulanacak para cezası miktarının tespiti hakkında önerge verildiği, önergenin beşinci maddesinde, ortak alanlara mal koyarak işgal eden firmalara eskiden uygulandığı gibi ilk defasında, 500,00 TL, ikinci uyarıda, 1.000,00 TL, üçüncü defada ise 2.000,00 TL ceza kesilmesine devam edilmesinin önerildiği, önergenin oy birliği ile kabul edildiği, davalı kooperatif vekili aracılığı ile 05/01/2017 tarihinde davacı şirkete yazılan yazıda; kooperatif ticaret merkezinin 19 kapı numaralı iş yeri önüne, yaya yoluna, iş yeri arkasına, saçak arkasına, otopark alanına, ara ve ana yola mal ve araç koyarak kooperatifin 21/05/2011 tarihinde yapılan 31.olağan genel kurul toplantısının 15.maddesinde alınan karara aykırı hareket ettiklerinin belirtildiği, yönetim kurulunca alınan kararın yerine getirilmesi için süre verilerek haksız uygulamanın
 sona erdirilmesinin istendiği, yapılan uyarının dikkate alınmaması üzerine firmaya kesilen 3.500,00 TL'lik ceza bedelinin cari hesaba borç olarak kaydedildiğinin belirtildiği, cezanın en geç 20/01/2017 tarihine kadar ödenmesi ve başkaca cezalar kesilmemesi için haksız uygulamaya son verilmesi hususunun ifade edildiği, ihtar sonrasında davacılar tarafından iş bu davanın açılmış olduğu anlaşılmıştır.
 
@@ -32,6 +34,8 @@ Yine mutlak butlan ile geçersiz olduğu iddiası ise, somut olaydaki alınan ka
 
 ## İstanbul BAM 17. HD 2019/1995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540065400)
+
 Ek raporda, genel kurulca borcu olmayanların 2009 yılı kura çekimine katılacakları şeklinde genel kurul kararı ve bu karar gereğince davacının kura çekimine katılmış olmasının davacının eski bütün borçlarının ödenmiş olduğu anlamına gelmeyeceği , kooperatif yasal defterlerinde böyle bir ödemenin gözükmediği , bu aidatlara ait herhangi bir ödeme belgesinin sunulmadığı öte yandan bir konutun veya taşınmazın ortağa tahsis edilmiş olmasının , kendiliğinden mülkiyet hakkının ona geçmesi sonucunu doğurmayacağı , ortağın kooperatife karşı tapu iptal ve tescil İsteminde bulunabilmesi için öncelikle talep tarihi itibarı İle ortaklığa karşı olan tüm borçlarını yerine getirmiş olması gerektiği , ayrıca zamanaşımı süresinin işlemeyeceği Yargıtay emsal ilamları gereği olduğu belirtilmiştir.Davacı karşı davalı vekili 14.06.2017 tarihli zapta geçen beyanında, raporların iddialarını destekler mahiyette olduğunu , kiranın kooperatiften istenmesinin mümkün olmadığını, müvekkili tarafından müteahhit firmaya karşı açılmış dava olduğunu , davanın temyiz aşamasında bulunduğunu , bu davada ki tahsil edilecek bedelin kooperatif kasasına girip üyelere paylaştırılacak bir bedel olduğunu ifade
 etmiştir.Davalı karşı davalılar vekili ise aynı celsede zapta geçen beyanında , önceki beyanlarını tekrar etmiş ve açılan davanın reddi ile karşı davanın kabulüne karar verilmesini istemiştir.Yapı kooperatifi ortaklığı , taşınmaz mal edinmeye yönelik bir yatırımdır.Doğaldır ki ortak , sahip olacağı taşınmaz karşılığı bazı ödemeler yapacaktır . Genel olarak , kooperatif ortaklarının , konut ve işyeri edinmek amacı ile kooperatife yaptıkları bütün ödemeleri konut veya işyerinin maliyetini oluşturmaktadır. Uygulamada kooperatif ile ortak arasındaki anlaşmazlıklarının çoğunun ödemelere ilişkin olduğu görülmektedir. Bilindiği üzere ortaklardan tahsil edilecek miktar , zaman ve ödeme koşullarının belirlenmesi genel kurulun devir ve terk edemeyeceği yetkileri arasında sayılmıştır.( Anasözleşme 23/6) .Ortağın kooperatife olan borcu , genel kurul kararına göre saptanmaktadır .Yukarıda ifade edildiği üzere, yapı kooperatifleri ortaklarına konut ve işyeri inşaa etmek amacıyla kurulur.
 
@@ -41,6 +45,8 @@ Bilirkişiler , rapor ve ek raporlarında , her bir genel kurul kararlarında be
 
 ## İstanbul BAM 15. HD 2019/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471701200)
+
 Dava, eksik ödendiği ileri sürülen şerefiye bedelinin tahsili istemine ilişkindir.
 
 …
@@ -49,6 +55,8 @@ Tic.AŞ ve devralan yüklenici ....San.Tic.Ltd.Şti arasında düzenlenen adi ya
 İlk bilirkişi kurulunca düzenlenen tarihsiz raporda, şerefiyenin daha değerli bölümleri alan ortakların daha az değerli bölümleri alan ortaklara yaptıkları ek ödeme olduğunu, gerek Kooperatifler Kanunu'nda gerekse Konut Yapı Kooperatifleri Tip Anasözleşmesinin 61. Maddesinde şerefiye bedellerinin tespit edilmesi konusunda kooperatif üyesi olmayanlara, örneğin kooperatife yapmış olduğu bir iş karşılığında herhangi bir firmaya ya da bir şirkete verilmesi kararlaştırılmış konut ya da iş yerleri için daha farklı veya düşük şerefiye bedeli belirlenebileceği ile ilgili açık veya örtülü bir düzenlemenin yer almadığını belirtmişlerdir.
 
 ## İstanbul BAM 17. HD 2018/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395150900)
 
 Davalı davaya cevap vermemiş, vekili ön inceleme duruşmasında ödeme iddiasında bulunmuş dekont sunmak üzere süre vermiş ise de bu konuda herhangi bir delil sunmamıştır. Tahkikat aşamasında da üyeliği devrettiğini, genel kurula katılmadığını, iş yerini satın alan şahsın da toplantıya katılmadığını, borçtan haberdar olmadığını ve borcu olmadığını belirterek davanın reddini istemiştir.
 
@@ -61,6 +69,8 @@ Dava; Kooperatifin 31/08/2015 tarihli Olağanüstü Genel Kurul toplantısında 
 Sonuç olarak yukarıda yapılan açıklamalar ışığında ilk derece mahkemesinin kararında usul veya esas yönünde hukuka aykırılık bulunmadığından 6100. Sayılı HMK'nun 354/1. Maddesi gereğince dosya üzerinde yapılan inceleme sonucunda, HMK'nun 353/1b.1 maddesi gereğince istinaf başvurusunun esastan reddine karar vermek gerekmiş olup …
 
 ## İstanbul BAM 17. HD 2018/354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395160200)
 
 Davacı vekili 09.07.2013 tarihli dava dilekçesinde, müvekkilinin davalı kooperatifin 15 numaralı üyesi olduğunu, bu üyelik karşılığında kooperatifin yapılacak inşaatlarında, 2. Blokta 1.
 

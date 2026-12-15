@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2025/233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134650000)
+
 Davalı vekili cevap dilekçesinde özetle; davaya konu edilen ödemenin tarihinin 18/04/2018 olduğunu, bu haliyle zamanaşımı ve hak düşürücü süreler geçmiş olup davanın usulden reddi gerektiğini, sözkonusu kredilerin ticari krediler olduğunu, davanın haksız, kötü niyetli ve hukuki dayanaktan yoksun olup reddi gerektiğini, davacı ...'nin ... Tic.
 
 …
@@ -44,6 +46,8 @@ Davacı vekilinin İzmir 2. Asliye Ticaret Mahkemesi'nin 2021/328 Esas - 2022/32
 
 ## Ankara BAM 21. HD 2025/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158309400)
+
 Davalı yana dava dilekçesinin tebliğ edildiği, davaya karşı cevap verilmediği görülmüştür.
 
 …
@@ -65,6 +69,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2025/145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124053000)
+
 Davalılar vekili cevap dilekçesinde özetle; dosya kapsamında alınmış olan ve davacı tarafından dayanak olarak kullandığı bilirkişi raporunun gerçekten uzaklık arz ettiğini, raporda çelişki bulunduğunu, hesaplanan asıl alacak miktarının müvekkilleri yönünden kabul edilemeyeceğini, müvekkili ...'ın kefil olduğu miktar sözleşmede gösterilmediğinden kefaletinin geçersiz olduğunu bildirerek davanın reddini istemiştir.
 
 …
@@ -85,6 +91,8 @@ Hal böyle olunca, mahkemece davalı gerçek kişi ...'ın dava konusu genel kre
 
 ## İstanbul BAM 13. HD 2025/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119184600)
+
 Sayılı ilamında "...davacıların kefil olarak yer aldıkları 80.000,00 TL limitli kredi sözleşmesi kapsamındaki kredi borcunun davalı bankaca tahsil edildiği, davacılardan ...'ın adına kayıtlı taşınmaz üzerinde banka lehine kurulan ipotek hakkının da banka istemiyle terkininin davacıların sorumlulukları bulunmadığını teyit ettiği gibi, ipoteğin fekkinden sonraki süreçte davacıların kefil olarak yer almadıkları ikinci kredi sözleşmesi kapsamında dava dışı şirketin davalı bankaya olan kredi borçlarından davacıların sorumlu tutulamayacağı gerekçesiyle davanın kabulüne, davacıların davalıya borçlu olmadığı..." hükmünden de anlaşılacağı üzere somut olayda şahsi kefaletin sona erdiğini, İpoteklerin fekki gerekirken taşınmazların üzerinde ipoteklerin devam etmesinin hakkaniyete aykırı olduğunu, Borçlar Kanunu'nun 77 ve ardından gelen maddelerindeki düzenlemelere göre, sebepsiz zenginleşme; geçerli olmayan ve tahakkuk etmemiş yahut varlığı sona ermiş bir nedene ya da borçlu olunmayan şeyin hataen verilmesine dayalı olarak gerçekleşebileceğini, sebepsiz zenginleşme, bunlardan hangisi yoluyla gerçekleşmiş olursa olsun, Borçlar Kanununun 77. maddesine göre: haklı bir sebep olmaksızın başkasının
 zararına mal elde eden kimsenin onu geri vermek zorunda olduğunu, O halde somut olaya yukarıdaki bilgiler ışığında bakıldığında bedelsiz kalan ipoteklerin davalı bankayı sebepsiz zenginleştirdiğini, bundan yarar sağlama gayretinde olan bankanın açıkça kötü niyetli olduğu kabul edilip ipoteklerin fekki gerektiğini, Müvekkilinin şahsi kefilliğinin hesap kat ihtarına konu edilen 4 adet kredi açısından geçerli olmadığına yönelik beyanları; Somut uyuşmazlığa konu "müvekkilinin şahsi kefilliğinin sona ermesi gerektiğine dair iddia ve talepleri incelenmeden evvel müvekkilinin somut olaydaki konumunun belirlenmesinin önem arz ettiğini, Müvekkilinin hiçbir suretle ... San. Ltd.
 
@@ -93,6 +101,8 @@ zararına mal elde eden kimsenin onu geri vermek zorunda olduğunu, O halde somu
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 19. Asliye Ticaret Mahkemesinin 23/09/2021 Tarih ve 2020/44 Esas- 2021/673 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106825800)
 
 818 sayılı Borçlar Kanunun 484. maddesinde kefaletin şartları: yazılı şekilde yapılması, kefilin sorumlu olduğu belirli bir miktarın açıkça gösterilmesi, kefalet edilen geçerli bir borcun olması ve kefilin fiil ehliyetine sahip olması şeklinde söylenebilir. Somut olayda da davalı gerçek kişilerin kefalet sözleşmelerinin geçerli olduğuna kanaat getirilmiştir. Davalılar vekilinin zaman aşımı itirazlarına yönelik olarak yapılan değerlendirmede, fon alacaklarında zamanaşımı süresinin yirmi yıl olduğu kuralı, ilk kez 4389 sayılı Bankalar Kanunu’na eklenen ve 26.12.2003 tarihinde yürürlüğe giren ek 3. maddeyle getirildiği için söz konusu maddenin yürürlüğe girdiği tarihte henüz zamanaşımı süresini doldurmamış tüm Fon alacaklarına ilişkin zamanaşımı süresi yirmi yıla uzamıştır.
 Dolayısıyla, 4389 sayılı Bankalar Kanunu’ ndan kaynaklanan Fon alacaklarına ilişkin dava ve takiplerde zamanaşımı süresi, anılan Kanun’a eklenen ek 3. maddenin yürürlüğe girdiği 26.12.2003 tarihinden itibaren yirmi yıl olmuştur.01.11.2005 tarihinde yürürlüğe giren 5411 sayılı Bankacılık Kanunu’nun 141. maddesinde de mülga 4389 sayılı Bankalar Kanunu’nun ek 3. maddesine benzer bir hükme yer verilerek 5411 sayılı Bankacılık Kanunu’ndan kaynaklanan Fon alacaklarına ilişkin dava ve takiplerde zamanaşımı süresinin yirmi yıl olduğu düzenlenmiş bulunmaktadır.Somut olayda, genel kredi sözleşmesi ile ilgili icra takibinin de 28.06.2013 yılında başlatıldığı dikkate alındığında, 20 yıllık zamanaşımı süresi dolmadığından davalılar vekilinin zamanaşımı süresinin dolduğuna ilişkin defiine itibar edilmemiştir.Gerçek kişi kefiiler yönünden hak düşürücü süre yönünden de değerlendirme yapılması gereklidir. TBK nun Uygulama Şekli Hakkındaki 6101 sayılı kanunun 1. maddesinin son cümlesinde ''...TBK nun yürürlüğe girmesinden sonra bu fiili ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye TBK nun hükümlerine tabidir.'' denilmiştir.
@@ -108,6 +118,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 61
 
 ## İstanbul BAM 12. HD 2024/1948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110304600)
+
 Bu haliyle somut olayda kefalet sözleşmesinde kefilin el yazısı ile yazılmamış olsa da müteselsil ibaresi de yer aldığından, davalı ...'ın kefaletinin 6098 sayılı TBK'nın 586. maddesinde düzenlenen müteselsil kefalet niteliğinde olduğunun kabulü gerekmektedir. (Yargıtay HGK nın 2019/(19)11-254 esas,2022/584 karar sayılı,21.04.2022 tarihli ilamı aynı yöndedir.) TBK'nın 586. maddesi uyarınca, kefil yükümlülük altına girmeyi kabul etmişse, alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir. Davadan evvel açılan icra takipleri kapsamında asıl borçlunun ödeme güçlüğü içinde bulunduğu açıktır.Müteselsil kefile başvuru koşulları oluştuğundan davalının aksi yöndeki istinaf nedeni yerinde değildir.Davalının ortaklığının sona ermesi de kefaletin sona ermesine yol açmaz.Arabulucu anlaşamama tutanağı davalılara ulaşılamadığından davalının yokluğunda düzenlenmiştir.
 6325 sayılı HUAK'nun 18/A-6 maddesinde, arabuluculuğa başvuran tarafın, kendisine ve elinde bulunması hâlinde karşı tarafa ait her türlü iletişim bilgisini arabuluculuk bürosuna vereceği, büronun tarafların resmî kayıtlarda yer alan iletişim bilgilerini araştırmaya da yetkili olduğu, ilgili kurum ve kuruluşların, büro tarafından talep edilen bilgi ve belgeleri vermekle yükümlü olduğu düzenlenmiştir. 7. Fıkrada ise taraflara ait iletişim bilgilerinin, görevlendirilen arabulucuya büro tarafından verileceği, arabulucunun bu iletişim bilgilerini esas alacağı, ihtiyaç duyduğunda kendiliğinden araştırma da yapabileceği, elindeki bilgiler itibarıyla her türlü iletişim vasıtasını kullanarak görevlendirme konusunda tarafları bilgilendireceği ve ilk toplantıya davet edeceği, bilgilendirme ve davete ilişkin işlemlerini belgeye bağlayacağı düzenlenmiştir. Görüldüğü gibi arabuluculuğa başvuran tarafın sürece ilişkin tek yükümlülüğü kendisine ve elinde bulunması hâlinde karşı tarafa ait her türlü iletişim bilgisini arabuluculuk bürosuna vermekten ibarettir.
 
@@ -118,6 +130,8 @@ Başvuru ile başlayan arabuluculuk sürecinde, tarafların iletişim bilgilerin
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ...'ın istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093619100)
 
 Dava, davacı tarafından davalı şirkete verilen pazarlama katkı payının sözleşmenin feshi sonucunda kıstelyevm usulü belirlenen kısmının tahsili için yapılan icra takibine vaki itirazın iptali talebine ilişkindir.
 
@@ -135,6 +149,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurus
 
 ## İzmir BAM 11. HD 2024/1639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069148200)
+
 Somut olayda, davacı banka ile dava dışı asıl borçlu ... Şti. arasında 04.12.2007 tarihli Genel Kredi Sözleşmesini davalının müteselsil borçlu ve müteselsil kefil sıfatıyla imzalanmış ve alacağın tahsili amacıyla İzmir 2. İcra Müdürlüğünün 2019/13694 E. sayılı dosyası ile davalı borçlu aleyhine takibe başlanmış ise de, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un 1. maddesine uyarınca somut olayda uygulanması gereken 6098 sayılı Türk Borçlar Kanununun 598. maddesi uyarınca 10 yıllık kefalet süresinin dolduğu, kefaletin uzatıldığına veya yeni bir kefalet verildiğine dair herhangi bir delilin de dosyaya sunulmadığı, bu itibarla kefalet tarihi olan 04.12.2017 tarihi ile icra takip tarihi arasındaki süre dikkate alındığında, yasada belirtilen 10 yıllık sürenin dolması nedeniyle kefaletin kendiliğinden ortadan kalktığı, bu şekilde davalının kefaletten kaynaklı sorumluluğunun kalmadığı değerlendirilmiştir. Bu nedenle davalı vekilinin istinaf itirazları yerinde görülmemiştir.
 
 …
@@ -142,6 +158,8 @@ Somut olayda, davacı banka ile dava dışı asıl borçlu ... Şti. arasında 0
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072347300)
 
 Dava, davalı bankaca davalı aleyhine başlattığı kambiyo senedine özgü icra takibi nedeniyle davacının borçlu olmadığının tespiti ve yapılan ödemenin istirdatına ilişkindir.
 
@@ -159,6 +177,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddes
 
 ## İzmir BAM 11. HD 2024/1051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032472200)
+
 Dava, genel kredi sözleşmesi kapsamında alacağın tahsili istemi ile yapılan takibe vaki itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne, karar verilmiştir.
 
 …
@@ -171,6 +191,8 @@ maddesinin dördüncü fıkrasındaki düzenlemenin müteselsil kefilleri kapsam
 Davalı ...'in istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027240100)
 
 Dava, genel kredi sözleşmelerinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine vâki itirazın iptali istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178060800)
+
 Davacı vekili vermiş olduğu 02/03/2020 tarihli dilekçesi ile; Yapılandırılan kredilerin 20.385.000 TL ve 2.140.000 USD olduğunu, ödenmesi gereken başarı priminin (20.385.000 TL X %3) = 611.500 TL ve (2.140.000 USD X %3) = 64.200 USD hesaplandığını, davalıların başarı priminini ödememeleri üzerine TL alacak için ödeme ihtarının keşide ve tebliğ edildiği Kadıköy 1.
 
 …
@@ -49,6 +51,8 @@ Davacı vekilinin ve davalı vekilinin istinaf isteminin 6100 sayılı HMK'nın 
 
 ## İzmir BAM 20. HD 2025/1096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164757900)
+
 Davalılar usulüne uygun olarak çıkartılan tebligatlara rağmen davaya cevap vermemiştir.
 
 …
@@ -66,6 +70,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 Davalılar vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2021/735 Esas - 2022/617 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158589100)
 
 Davalılar usulüne uygun davetiye tebliğine rağmen dosyaya herhangi bir cevap dilekçesi sunmamıştır.
 
@@ -102,6 +108,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İzmir BAM 11. HD 2025/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132247400)
+
 Davalı ... ve ... vekili istinafa cevap dilekçesi ile tarafların istinaf başvurusunun reddini talep etmiştir.
 
 …
@@ -115,6 +123,8 @@ HD'nin 29.03.2023 tarih ve 2023/1239 E., 2023/1935 K.) kabul ve red edilen dava 
 Davacı ve davalı ...'nın istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128467100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 12/02/2025 (Ara Karar Tarihi) tarih ve 2025/41 Esas (Derdest Dava Dosyası) sayılı kararında; ''....Mahkememizce yapılan değerlendirmede, ihtiyati haciz kararına konu alacak iddiasının kefilin rücu hakkına dayandığı, davacı tarafın borçlu adına ödeme yaptığı ve rücu hakkı bulunduğu, ihtiyati haciz kararı verilebilmesi için alacağının varlığının yaklaşık olarak ispatlanması gerektiği ve yine alacağın muaccel olması ve rehinle temin edilmemiş olması gerektiği, somut olayda dosyaya sunulan belgelerden davacı tarafın kefil sıfatıyla ödeme yaptığı, alacağın varlığı ve miktarı hususunda ihtiyati haciz kararı verilmesini sağlayacak derecede yaklaşık olarak ispatlandığı, alacağın rehinle temin edildiğine dair bir delil bulunmadığı, ihtiyati haczin şartlarının gerçekleştiği, itiraz eden davalının itirazında ihtiyati haczin dayandığı sebeplere ilişkin herhangi bir itirazda bulunmadığı, bu sebeple mahkememizce gösterilen sebeplere hasren tetkikat yapılmasının da mümkün olmadığı, bu sebeple ihtiyati haczin kaldırılmasını gerektirir bir hukuki durum bulunmadığı kanaatine varılmış, ihtiyati haciz kararına itirazın reddine karar
 verilmiştir...."gerekçesi ile, ''1-Mahkememizin 15/01/2025 tarih ve tensip tutanağı 15 nolu bendiyle verilen ihtiyati haciz kararına davalı tarafça yapılan itirazın REDDİNE,'' karar verilmiş ve karara karşı ihtiyati hacze itiraz eden davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -130,6 +140,8 @@ Sonuç itibariyle, ilk derece mahkemesi karar ve gerekçesinde yasa ve usule ayk
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125690400)
 
 7.) Zarar görenin tatmin edilmesine yönelik olan bu iki hukuksal kavramdan halefiyetin, alacaklı ve kendi borcunu ifa ederek alacaklıyı tatmin eden kişi arasında; rücûnun ise ifada bulunarak alacaklıyı tatmin eden kişi ile borçlu arasında kurulduğunu,Borçlar Kanununda, kefile de halefiyet ve rücu haklarının tanınmış olduğunu; kefil alacaklıya yaptığı ödeme oranında, alacağa bağlı haklara halef olduğu gibi, malvarlığında meydana gelen azalma sebebiyle esas borçluya rücu da edebileceğini,Yine bu kapsamda Borçlar Kanun'nun 167. ve 587.
 Maddelerine binaen müteselsil borçlu ve kefillerin kendisine düşen paydan fazla ödeme yaptığı takdirde, asıl borçlu haricinde diğer müteselsil borçlu ve kefillere payları oranında rücû etmelerinin mümkün olduğunu,Niza konusu takipte de, davalı takibin sebebi olarak müteselsil borca binaen yapmış olduğunu beyan ettiği ödemenin kendi payını aşan kısmını davacı müvekkilinden istediğini, kefil ile esas borçlu arasındaki hukuki ilişkiden doğan istem ve defiler, rücunun şartlarından olan alacaklıya ödeme yapılması, rücu edilebilecek alacak kalemleri, borçlu olunan paranın ve sorumlu olunan paya düşen borcun miktarı noktalarının tetkik edilmesinin gerektiğini; hükümde ve hükme esas alınan raporlarda bu hususların gereği gibi değerlendirilmediğini, Bilirkişi raporlarında ve hükümde incelenmeyen beyan ve itirazlarının üç ana başlık altında toplandığını, bu üç başlığın kısaca şöyle olduğunu, İç İlişkinin Halefiyete Dayalı Rücu Hakkını Engelleyici Etkisi, Borcun İfa Edilmesi, Rücu Edilebilecek Alacak Kalemleri.
@@ -148,6 +160,8 @@ kısacası kredinin kim, niçin ve ne amaçla kullanıldığı, bankanın müşt
 HÜKÜM : Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun KABULÜ ile;İstanbul 3. Asliye Ticaret Mahkemesi'nin 16/03/2022 ve 2020/614 Esas ve 2022/203 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118362200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davaya konu alacak isteğinin dayandığı hukuksal nedenin TBK 77-82 maddelerinde düzenlenen sebepsiz zenginleşme niteliğinde olduğu, sebepsiz zenginleşmeden doğan alacak için istem hakkının, 6098 Sayılı TBK un 82 inci maddesine göre, hak sahibinin geri isteme hakkı olduğunu öğrendiği tarihten başlayarak iki yılın (mülga 818 Sayılı BK un 66. maddesinde bir yıl) her halükarda zenginleşmenin gerçekleştiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrayacağının hüküm altına alındığı, davaya konu olayda, kredi borcunun ödemesinin 20/01/2012 tarihinde gerçekleştirildiği dolayısıyla sebepsiz zenginleşme olgusunu bilen davacının, borcun ödendiği 20/01/2012 tarihinde yapmış olduğu ödemeyi istemesinin mümkün hale geldiği, bu durumda, davacının talep hakkının doğduğu 20/01/2012 tarihinin zamanaşımı süresinin başlangıcı olarak kabul edilmesi gerekeceğinden, takibin açıldığı 2020 tarihinde yasada öngörülen iki yıllık zamanaşımı süresi tamamlandığı gerekçesiyle davacının davasının, alacağın zamanaşımına uğraması nedeniyle reddine karar verilmiştir.
 

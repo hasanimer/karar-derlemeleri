@@ -39,6 +39,8 @@ Bu bağlamda gabinin kabulü için sözleşmede edim ve karşı edim arasındaki
 
 ## İzmir BAM 11. HD 2026/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206608100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı vekili Av..... imzalı 21.07.2020 tarihli arabuluculuk anlaşma tutanağı içeriğinde, davalı sigorta şirketi tarafından davacı tarafa 11.11.2018 tarihli kaza ile ilgili olarak geçici iş göremezlik, sürekli iş göremezlik, tedavi, geçici-sürekli bakıcı gideri ve maddi tazminat alacakları kapsamında 133.400,00 TL maddi tazminatın 07.08.2020 tarihine kadar davacı vekilinin hesabına aktarılacağının ve belirtilen kalemler bakımından sigorta şirketinin ibra edildiğinin bildirildiği ve belge içeriğinde bu kaza ile ilgili başka alacağının kalmadığının belirtildiği, sigorta şirketince ödemenin yapıldığı, davacının eldeki davayı, “zararının ödenen miktardan fazla olduğu” iddiasıyla bakiye zarar için 22.05.2023 tarihinde açtığı, dava tarihi itibarıyla 2918 sayılı KTK’nın 111/2 maddesindeki iki yıllık hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -57,6 +59,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## Ankara BAM 26. HD 2026/567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205051600)
+
 Davalı vekili cevap dilekçesinde, davacının avukat ile temsil edildiği bir arabuluculuk süreci sonunda imzalanan anlaşma tutanağının iptali için dava açmakta hukuki yararının bulunmadığını ve davanın bu nedenle dava şartı yokluğundan usulden reddi gerektiğini, İstanbul Bölge Adliye Mahkemesi'nin 2022/1021 E. sayılı kararına göre avukat yardımından yararlanan bir kişinin gabin iddiasında bulunamayacağını, ayrıca gabin ve hatanın aynı davada ileri sürülemeyeceğini, esasa ilişkin olarak ise davacının avukatının imzasını taşıyan usulüne uygun bir anlaşma belgesinin gabin veya hataya konu olmasının mümkün olmadığını, Yargıtay 4.
 
 …
@@ -67,6 +71,8 @@ Hukukumuzda, kural olarak, taraflar arasında hukuki iş ve işlemlerde sözleş
 
 ## İstanbul BAM 15. HD 2026/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201225200)
+
 Mahkemece 05.06.2024 tarihli karar ile; davacının her ne kadar; taraflar arasında 20/12/2022 tarihinde ... numaralı İhtiyari Arabuluculuk anlaşma tutunağının, davacı şirket yetkilileri tarafından özgür iradeleriyle imzalamadığı, hile ile ve korkutularak arabuluculuk sürecine ve imzalara zorlandıkları iddia edilmişse de; İhtiyari Arabuluculuk anlaşma tutunağında, taraflara arabuluculuk görüşmeleri ile ilgili taraflara bilgilendirme ve aydınlatma yapıldığı, söz konusu tutanağın taraflarca ve arabulucu tarafından ihtirazi kayıtsız imzalandığının görüldüğünü, İhtiyari Arabuluculuk Son Oturum Tutanağı başlıklı belgede; ihtiyari arabuluculuk görüşmelerinin 6325 sayılı Kanun 17.maddesi çerçevesinde 20/12/2022 tarihinde anlaşma ile sona erdiğinin yazılı olduğu, davacı vekilinin davacının iradesinin fesada uğratıldığı iddiasını ispata yarar delil dosyaya sunmadığı, tanık beyanlarınında tek başına iddiaların ispatına elverişli olmadığı, HMK' nun 190.maddesine göre ispat yükü kendi üzerinde olan davacı tarafın davasını ispatlayamadığı, gerekçesi ile davanın reddine karar verilmiştir.Davacı vekili istinaf dilekçesi ile; davacı şirketin, ...
 Şti. ile akdettiği anlaşma uyarınca inşaat işlerini fiilen ifa etmekte olup, davalı tarafın inşaata ilişkin herhangi bir katkısı veya faaliyeti bulunmadığını, buna rağmen taraflar arasında 20.12.2022 tarihinde düzenlenen ... sayılı ihtiyari arabuluculuk tutanağının, davacının tüm hak ve yetkilerini davalıya devretmeyi öngören, muvazaalı ve kanunun emredici hükümlerine açıkça aykırı bir belge niteliğinde olduğunu, tutanağın imzalanmasından önce taraflar arasında herhangi bir ticari veya hukuki ilişkinin mevcut olmadığını, davacı şirket yetkililerinin hile ve korkutma altında imzaya zorlandıklarını, bu suretle irade fesadına maruz kaldıklarını ve ayrıca tutanağın aşırı yararlanma (gabin) ile de sakatlandığını, bu durumun tanık beyanları ile ispatlandığını, belirterek; yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur.Uyuşmazlık; 6098 sayılı Türk Borçlar Kanunun 470. ve devamı maddelerinde düzenlenen eser özleşmesinden kaynaklanmaktadır. Somut uyuşmazlıkta davacı vekili; davacı ile dava dışı ....
 
@@ -75,6 +81,8 @@ Mahkemece 05.06.2024 tarihli karar ile; davacının her ne kadar; taraflar aras�
 BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 05/06/2024 tarih, 2023/569 Esas, 2024/607 Karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/1674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174707200)
 
 Davalılar vekili cevap dilekçesinde özetle; davacının dava dilekçelerinde ileri sürdüğü husus ve istemlerin hiçbirinin kabul edilebilir nitelikte olmadığını beyan etmiş, asıl dosyadaki cevaplarına benzer şekilde savunmada bulunmuştur.
 
@@ -110,6 +118,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uy
 Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Bursa BAM 13. HD 2023/1714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943431400)
 
 Davalı Quick Sigorta A.Ş vekili cevap dilekçesinde; taraflardan ...'ın Sigorta A.Ş.'den(adı geçen sigorta şirketi,sigortalısı ve araç sürücüsü dahil) kanuna ve sözleşmeye dayanan hiçbir isim ve nam altında alacağının kalmadığı, (MANEVİ TAZMİNAT HARİÇ OLMAK ÜZERE)17.06.2019 tarihinde meydana gelen trafik kazasına ilişkin 02.02.2019-02.02.2020 vadeli ... ayılı Karayolları Zorunlu Mali Mesuliyet Sigorta Poliçesinden anlaşılan tutarın ödenmesi ile iş bu kaza ile ilgili sürekli kısmi iş göremezlik, sürekli tam iş göremezlik, geçici iş göremezlik, sürekli bakıcı gideri, geçici bakıcı gideri, tedavi gideri, ilaç gideri, yol gideri(maddi tazminat)alacağı talebinde bulunmayacağı hususunda tarafların anlaştıklarını, yapılan bu ödeme ile müvekkil şirketin sorumluluğunun sona erdiğini, yapılan ödeme ile davanın reddine karar verilmesini talep etmiştir.
 

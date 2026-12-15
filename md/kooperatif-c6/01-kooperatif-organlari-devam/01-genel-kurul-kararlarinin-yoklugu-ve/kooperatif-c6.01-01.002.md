@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/1452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476885800)
+
 Davacı, ortağı olduğu davalı kooperatifin ....01.2012 tarihinde genel kurul toplantısında alınan kararların 09.02.2012 tarihli ticaret sicil gazetesinde yayınlanarak geçerlilik kazandığını, toplantının toplantı nisabı aranmaksızın yapıldığını, alınan bazı kararlarla yönetim kurulu ve denetçilerin ibra edildiğini, bilançonun onaylandığını, kooperatif üyelerine ek aidat yükümlülüğü getirildiğini, bu kararların tasfiye amacının dışında olup kooperatif üyelerinin .../...'ü toplantı nisabı ile toplanılan genel kurul toplantısında alınması gerektiğini, dava konusu toplantının bu nisaba uyulmayarak ... üye ile toplanılan genel kurulda alındığından mutlak butlan ile batıl olduğunu ileri sürerek, ....01.2012 tarihli genel kurul toplantısında alınan yönetim kurulu, denetçinin ibrası ve bilançonun onaylanmasına ilişkin ... numaralı, ek aidat yükümlülüğü getirilmesine ilişkin ... numaralı, tüketici kredisinin onaylanmasına ilişkin ... numaralı kararların mutlak butlanla batıl olduğunun tesbitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın bir aylık hak düşürücü süre içinde açılmadığını,ayrıca davalı kooperatif tasfiye halinde olduğundan toplantı nisabı aranmaksızın toplanılıp kararların oyçokluğu ile alındığını savunarak,davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kab
 
 ## Yargıtay 23. HD 2013/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472405800)
+
 Davacı vekili, müvekkilinin arsa sahipleri ile yaptığı sözleşme uyarınca toplam 44 konut ürettiğini, ... adedini davalının da aralarında bulunduğu ortaklarına dağıttığını, davalının, ortaklığı devam ederken kendisine ... numaralı dairenin tahsis edildiğini, ....06.2004 tarihli genel kurul öncesinde inşaatın bitirilmesi hususunda görüşmeler yapıldığını, kararlaştırılan ödentiler karşılığında tapu devirlerinin yapıldığını, o tarihteki yönetimce başka ödentiler talep edilmeyeceği yönünde ibranameler verildiğini, davalının da ....500,00 TL karşılığı senet verdikten sonra istifa ettiğini, ortakların yapması öngörülen ödentilerin miktar ve değerlerinin anılan genel kurulda onaylandığını, oysa ki kooperatifin borçlarının olduğunu, kesin hesap çıkarılmadığını, ........2004 tarihli olağanüstü genel kurulda ayrılan ortakların ödemesi gerekli ödentilerin tespit edildiğini, ibranamenin danışıklı olduğunu, istifanın yükümlülüklerden kaçma amacını taşıdığını ileri sürerek, ....990,00 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, talebin zamanaşımına uğradığını, müvekkilinin üzerine düşen tüm borçları ödediğini, sonrasında, tapuda taşınmaz mülkiyetinin devredildiğini, son taksitin de ödendiğini, tüm borçlarından ibra edildiğini, ibranın genel kurul tarafından onandığını, bir borcunun bulunmadığını savunarak, davanın reddini istemiştir.
@@ -52,6 +56,8 @@ olup olmadığı ve varsa miktarı saptanarak oluşacak sonuç çerçevesinde bi
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/6604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555507500)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre, davacılar ..., ..., ..., ..., ..., ..., ..., ... ve...'nin ... ...'ın toplantıya katıldıkları, fakat 12. maddeye muhalefet şerhi koymadıkları, bu sebeple anılan kararın iptalini talep edemeyecekleri, genel kurulun daha önce aldığı kararın yeni bir kararla kısmen veya tamamen ortadan kaldırması veya sakat bir karar dahi olsa bir kararla düzeltmesinin mümkün olduğu, buna göre yeni aidat talep edilmesi nedeniyle ortakların müktesep haklarının ihlâlinden de söz edilemeyeceği, 13. ve 21. gündem maddelerinde alınan kararların ek ödeme niteliğinde olmayıp, nitelikli çoğunluk gerektirmediği, iptal talebine konu genel kurul kararlarının usulüne uygun olduğu gerekçesiyle asıl ve birleşen davaların reddine karar verilmiştir.
 
@@ -68,6 +74,8 @@ Asıl davada davacının 27.11.1998 tarihli olağanüstü genel kurulun 9. madde
 SONUÇ:Yukarıda (1a) numaralı bentte açıklanan nedenlerle, kararın asıl davada davacılar ..., ..., ..., ....,.... ..., ..., ..., ..., ..., ..., ..., ..., ... bakımından yasa gereği (re'sen); (2b) numaralı bentte açıklanan nedenlerle asıl davada davacı...'nin, (3b) numaralı bentte açıklanan nedenlerle birleşen davada davacı...vekilinin temyiz itirazlarının kabulü ile hükmün.... ve .... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/5800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281754700)
 
 Davacı vekili, davalı kooperatifin genel kurul toplantısını müvekkiline bildirmediğini, genel kurul toplantısında 11. madde altında alınan karar ile dairesi bitmiş borcu olmayan üyelere tapularının verilmesi için karar alınmasına rağmen hiç bir borcu kalmayan müvekkilinden 22.000,00 TL tutarında para istendiğini, bu genel kurula müvekkilinin katılımını sağlamayan davalı kooperatifin 09.01.2010 tarihli genel kurul kararının ahlaka, adaba ve anasözleşme hükümlerine aykırı batıl bir karar olduğunu ileri sürerek, 09.01.2010 tarihli genel kurul kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -88,6 +96,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2012/4631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549736800)
+
 Davacı vekili, davacının, davalı kooperatifin 10.06.2007 tarihinden önceki denetim kurulu üyelerinden olduğunu, yönetim kurulunun toplantı nisabı olmadan olağanüstü genel kurul kararı aldığını, genel kurulda alınan kararların anasözleşmeye ve yasaya aykırı olduğunu ileri sürerek,10.06.2007 tarihli olağanüstü genel kurulda alınan kararlarının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -104,6 +114,8 @@ SONUÇ:Yukarıda (1) no'lu bentte açıklanan nedenlerle, davacı vekilinin temy
 
 ## Yargıtay 23. HD 2012/2116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532384700)
+
 Davalı vekili, davalı kooperatifin 08.02.2009 tarihli genel kurulunda alınan kararların, kanuna, anasözleşmeye ve iyiniyet kurallarına aykırı olmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, tarafların iddia ve savunmaları, toplanan kanıtlar, bilirkişi raporu ve tüm dosya kapsamına göre, belediyece iskan verilemeyeceğinin bildirilmiş olmasına karşın, 08.02.2009 tarihli genel kurulda, alt yapı için aylık 850,00 TL aidat toplanması yönünde karar alınmasıyla inşaatın devamının amaçlandığı, bu kararın sunulan mahkeme kararlarına göre yoklukla malul olduğu, muhalefet şerhi aranmaksızın iptalinin isenebileceği, mevcut ortaklara yetecek kadar konut bulunmamasına rağmen boş üyelikler için giriş aidatının belirlenmesinin kanuna, anasözleşmeye ve iyiniyet kurallarına aykırı olduğu gerekçesiyle, asıl ve birleşen davann kabulü ile 08.02.2009 tarihli genel kurulda alınan 6/C ve 6/E numaralı kararların iptaline karar verilmiştir.
@@ -119,6 +131,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen davada davacı
 
 ## Yargıtay 23. HD 2012/2003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531765500)
+
 Her ne kadar davacıların davalı kooperatiften istifa ettikleri ve üyelik sıfatlarının kalmadığı anlaşılsa da kendi durumlarını ilgilendiren konularda dava açma haklarının olduğu kuşkusuzdur. Ancak davacıların davalı kooperatiften istifa ettikten ve bundan sonra davalı kooperatife bağlantılarının devam ettiğine ve zımnen üyeliğe kabul edildiklerine ilişkin bir delil sunulmadığından, mahkemenin üyeliğin devam ettiğine ilişkin kabulü yerinde değildir. Hal böyle olunca, davacıların üye olmaması nedeni ile genel kurula çağrılmamalarında ve yokluklarında karar alınmasında isabetsizlik bulunmamaktadır. Kooperatife üye olmayan kişiler yönünden kooperatif genel kurulu ancak genel giderlere katılma ve istifadan önce doğmuş olan kooperatif borçlarından, anasözleşme ve genel hükümlere göre karar alabilir. Davacıların önceki borçlarından ötürü ibra edildikleri ve konu ile ilgili ibranameler düzenlendiği iddiaları bulunmaktadır.
 
 Bu durumda, mahkemece, davalı kooperatifle tüm eski üyeler arasında ibraname düzenlenip düzenlenmediği, bunların kabul edilip edilmediği, ayrıca bu ibranamelerle birlikte hepsinin davalı kooperatife para yatırıp yatırmadığı, istifa eden kişilerden yeniden kooperatifin eski borçlarından ötürü para istenip istenmediği, üzerinde durulup tartışılarak ayrıca ibranameden sonraki genel giderler yönünden taşınmazları ellerinde tuttukları süre içinde katılma yükümlülükleri olduğu gözetilerek tüm deliller birlikte değerlendirilip, uygun sonuç dairesinde bir karar verilmesi gerekirken, eksik incelemeye dayalı yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
@@ -126,6 +140,8 @@ Bu durumda, mahkemece, davalı kooperatifle tüm eski üyeler arasında ibraname
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı kooperatif vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/5845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023518700)
 
 Davacılar vekili, müvekkillerinin davalı kooperatifin ortakları olduğunu, 09.05.2006 tarihinde kooperatife ortak alımına ilişkin olarak verilen yönetim kurulu kararında müvekkillerinden kooperatif yönetim kurulu üyesi olan ...’ın imzasının taklit edilmiş olduğunu, üç kişiden oluşan yönetim kurulunun karar vermesi için üç kişi ile toplanıp, iki kişi ile karar vermesi gerektiğini, bu durumda ortak kayıtlarının yasaya aykırı olarak gerçekleştirilmiş bulunduğunu, bu nedenle ortaklıkları geçersiz bulunan kişilerin katılımı ile yapılan 29.06.2007 tarihli genel kurulun geçersiz olduğunu ileri sürerek, davalı kooperatife ortak olarak kaydedilen 18 kişinin ortaklıklarının geçersizliği ile 29.06.2007 tarihinde yapılan kooperatif genel kurulunun batıl olduğunun tespitini talep ve dava etmiş, yargılama sırasında ortaklıklarının geçersiz olduğu iddia edilen 18 kişinin davaya dahil edilmesi istenilerek dava dilekçesinin bu kişilere tebliğini istemiştir.
 
@@ -145,6 +161,8 @@ Buna göre, dahili davalıların ortaklığa kabulüne ilişkin olarak alınmı�
 SONUÇ: Yukarıda açıklanan nedenlerle dahili davalılar vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/5546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021142300)
 
 Davacı vekili, davalı kooperatifin üyesi olduğunu, 22.06.2005 tarihli genel kuruldan önce bilanço ve çalışma raporunun üyelerin incelemesine verilmediğini, anılan genel kurulda zorunlu olmasına rağmen denetim kurulu atanmadığını, bu durumda yönetim kurulu çalışma raporunun ibrasının da geçerli olmadığını, kooperatifin tüm mal varlığının devrine ilişkin kararın yasaya aykırı olduğunu, tasfiye kurulunun sekiz yıldan buyana genel kurul toplantısı yapmadığını, kooperatifi zarara uğrattıklarını ileri sürerek, genel kurulda alınan kararların iptaline ve tasfiye memurlarının azline karar verilmesini talep ve dava etmiştir.
 

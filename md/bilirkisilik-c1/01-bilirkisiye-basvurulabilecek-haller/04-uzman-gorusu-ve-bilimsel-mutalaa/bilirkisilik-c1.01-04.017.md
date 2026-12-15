@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184211500)
+
 Davacı-karşı davalı vekili tarafından süresinde istinaf yoluna başvurulmuş olup, istinaf dilekçesinde özetle; müvekkili şirketin 2014/04121 sayılı tasarımı yenilik vasfına haiz olduğunu, davalı‐Karşı davacı tarafından müvekkilinin tescilli tasarımının başvuru tarihinden evvel piyasada var olduğu ve Müvekkilin tasarımına benzer olduğu iddia edilen dış cephe tasarımlarından ...Binası, Sheffield ... Binası ve ... Merkez Binası'nın müvekkilinin tescilli tasarımından farklı olarak algılandıklarının bilirkişi raporu ve Mahkeme kararı ile teyit edildiğini, müvekkilinin tescilli tasarımına benzer olduğu iddia edilen ve karşı davanın kabulüne gerekçe gösterilen tek dış cephe tasarımı ...
 
 …
@@ -42,6 +44,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 1. Fikri ve Sınai Haklar Hukuk Mahkemes
 
 ## İstanbul BAM 12. HD 2025/1517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177399600)
+
 Almanya'da görülmüş dava ile eldeki davanın tarafları ve hukuki sebebi farklı olduğundan derdestliğin bulunmadığı; tenfizine de karar verilmiş ve davalının tarafı olmadığı yabancı mahkeme kararıyla davalının yöneticisi olduğu şirketin, davacıdan aldığı 1.000.000-Euro borcun ödenmediği ve şirketin davacıya söz konusu bedeli kararlaştırılan faiziyle ödeyeceği hususlarında uyuşmazlık açısından delil teşkil ettiği; davacının Almanya vatandaşı olduğu, Türkiye Cumhuriyeti ile Almanya Devleti arasında Hukuki ve Ticari Mevaddı Adliyeye Müteallik Münasebetı Mütekabiliye Dair Mukavelenamenin 2. maddesine göre teminat muafiyeti bulunmadığından davalı ... vekilinin davacıdan yabancılık teminatı alınmasına gerek bulunmadığı; tarafı ve hukuki sebebi farklı olan kabulle sonuçlanmış yabancı mahkeme kararına istinaden, eldeki davanın açılmasında hukuki yararın bulunmadığının söylenemeyeceği; davalı ... vekilinin dosyaya sunduğu uzman görüşünün bilirkişi heyetinin 2. ek raporda değerlendirildiği ve bu kapsamda adil yargılanma hakkının ihlal edildiğinin söylenemeyeceği; Yargıtay 11.
 HD'nin 14/02/2006 tarihli ilamının somut olayda uygulanabileceği; mahkemece nihai kararda varılan sonuca göre yeterli gerekçenin bulunduğu ve sorumluluğun ortaya konulduğu; eldeki davada dava dışı şirketin alacaklısı olan davacı, uğradığı doğrudan zararı talep ettiği için aktif husumet ehliyeti bulunduğu; bilirkişi heyetinin kök ve ek raporlarında farklı müesseselere ilişkin yaptıkları açıklamalarda hükme tesir eden bir çelişki bulunmadığı; dava dışı şirketin, davacıdan borç olarak aldığı 1.000.000-Euro'yu ödediğine dair dosyada bir delil bulunmadığı; dava dışı şirket alacaklısı olan davacı, uğradığı doğrudan zararı talep ettiği için davaya konu işlemin gerçekleştirildiği tarihte şirket yöneticisi olan davalı ...'in pasif husumet ehliyetinin bulunduğunun kabulünün gerektiği anlaşıldığından, davalı ... vekilinin usule ilişkin olarak ileri sürdüğü istinaf nedenleri benimsenmemiştir.Davacının, davalıların yöneticisi olduğu dava dışı ... ... AŞ'ye 11/03/2013 tarihli sözleşme kapsamında 1.000.000-Euro borç verdiği ve borcun ödenmediği konusunda bir uyuşmazlık bulunmamaktadır.
 
@@ -50,6 +54,8 @@ HD'nin 14/02/2006 tarihli ilamının somut olayda uygulanabileceği; mahkemece n
 Davalı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185689700)
 
 Davalı vekili cevap dilekçesi ile ; Davacının iddia konusu olan hasarın oluşmasının nedeninin, ... Makinaya ait binanın yapım hatasından ve kendi zemininden kaynaklı olduğu ve yetkililerinin bilgisi olduğu, bu konuda imzalı ve kaşeli yazısı olduğu,, ...
 
@@ -88,6 +94,8 @@ Dava tarihi itibariyle yürürlükte bulunan 6100 sayılı HMK'nun 266/1. maddes
 
 ## İstanbul BAM 44. HD 2025/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182793900)
+
 Davalı vekili cevap dilekçesinde özetle; usule ilişkin olarak yetki, hak düşürücü süre/zamanaşımı bakımlarından itirazlarda bulunmuşlar, esas bakımından davalının tescilli "..." ibareli markalarını nizasız ve fasılasız olarak 2011 yılından beri kullanarak ayırt edici nitelik kazandırıldığını, davalı markaları ile davacı markalarının benzer olmadığını, markaların yazılış ve söyleniş olarak birbirlerinden farklı ve ayırt edici olduğunu, davacı markalarının tanınmış olmasının huzurdaki dava kapsamında etkisi ve anlamı bulunmadığını, davalının "..." markalı ürünlerinin bilinçli tüketici kitlesine sahip olan ...'da uzun yıllardır satışa sunulduğunu, tüketici nezdinde tanınmış ve bilinmiş hale geldiğini, ayrıca https://www.tazedirekt.com/ sitesinde uzun yıllardır online satışı yapıldığını, davacının kötü niyetli olup davalı aleyhine sürekli olarak davalar ikame ettiğini, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -108,6 +116,8 @@ Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 1. Fikri ve 
 
 ## İstanbul BAM 44. HD 2025/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182778700)
+
 Davalılar/Birleşen Dava Davacıları vekili istinaf dilekçesinde özetle; Mahkemece verilen kararın usul ve yasaya aykırı olduğunu, mahkemece gerekçeli kararda yer verilen taraflarca gösterilen delillerin toplandığı ve tüm usuli eksikliklerin giderildiği iddiası gerçeği yansıtmadığını, uyuşmazlığın aydınlatılması için elzem olan ve delil listelerinde yer verilmiş hayati deliller toplanmadığını ve eksik inceleme sonucu karar verildiğini, talepleri üzerine dava dışı üçüncü kişi olan ...
 
 …
@@ -124,6 +134,8 @@ Madde gereğince delil olarak mahkemece serbestçe değerlendirileceği anlaşı
 Davalılar/birleşen dava davacısı vekilinin istinaf isteminin KABULÜ ile;2- İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemesi'nin 27/12/2022 tarih, 2019/250 E. 2022/237 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177622400)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı sigortalının işyerinde poliçe konusu emtiaların ... poliçe numaralı "... ... Sigorta Poliçesi ile 04.06.2015-04.06.2016 tarihli dönem için sigortalandığını, 17.05.2016 tarihinde sigortalı şirketin faaliyet gösterdiği adreste, UPS odasından başlayan patlama sonucu yangın meydana geldiğini, yangın alarmının çalmasıyla birlikte işyeri personelinin patlama sesinin UPS odasından geldiğini anlayınca UPS içinin alev aldığını görüp ilk müdahaleyi yaparak yangını söndürdüklerini, daha sonra birkaç patlama sesinin geldiğini ve UPS'in tekrar alev almasıyla fabrikada ciddi anlamda maddi hasarın oluştuğunu, davalı şirket aleyhine İstanbul Anadolu 4.İcra Müdürlüğü ...E.
 
@@ -145,6 +157,8 @@ PK ...Merkez Beldesi Merkez Köy /Bucak Yunus Emre Manisa'' olarak belirtilmişt
 Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2017/1256 E. 2021/196 K. Sayılı 09/11/2017 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/1222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172864800)
 
 Davacı vekili dava dilekçesinde; 20.03.2023 tarihinde, davalı sigorta şirketi tarafından ZMM sigorta poliçesi ile sigortalanan ... plakalı araç sürücüsü ...'in, davacının da içinde yolcu olarak bulunduğu sürücü ...’in idaresindeki araca %100 oranında kusurlu olarak çarpmasıyla meydana gelen kazada davacının yaralandığını belirterek, şimdilik 70.000,00 TL kalıcı iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı ile 100,00 TL bakıcı gideri tazminatının davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 1.200.000-TL sürekli iş göremezlik tazminatı, 15.012-TL bakıcı gideri tazminatı olmak üzere toplam 1.215.012–TL olarak artırmıştır.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683054700)
+
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili olmadığı takdirde taşınmaz bedelinin tahsili istemine ilişkindir.
 
 …
@@ -40,12 +42,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacı vekilinin isti
 
 ## İstanbul BAM 17. HD 2021/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627398100)
+
 2015/33 Karar ve 12.01.2015 tarihli ilamı ile reddedildiği, kararın kesinleştiği, davalı kooperatif anasözleşmesinin, toplu işyeri yapı kooperatifi anasözleşmesi olarak düzenlendiği, kooperatifin kuruluşunun 1994 yılı olduğu, anasözleşmenin 2. maddesinde, tüzel kişiliğin kazanılması ve anasözleşme değişikliği olduğu, maddede, anasözleşmede yapılacak değişikliklerin kuruluş usulüne tabi olduğunun belirtildiği, 23. madede, en yetkili organın genel kurulun görev ve yetkilerine yer verildiği, 8. bentte, ana sözleşmede yapılması öngörülen değişiklikler hakkında karar vermek ve devamı bentlerde diğer görev ve yetkilerine yer verildiği, maddenin son fıkrasında ise, genel kurulun, belirtilen görev ve yetkilerini devir ve terk edemeyeceği gibi kooperatifin amaçları ile ilgili her türlü işler hakkında da karar verebileceğinin ifade edildiği, 38. maddede kararların iptalinin düzenlendiği, yönetim kurulunun görev ve yetkilerinin ise 44. maddesinde düzenlendiği, 61. maddede, işyeri bedellerinin tespitine yer verildiği, ilk fıkrada, arsa bedeli ile alt ve üst yapı, inşaat, ortak alan ve tesisler maliyetinin ve genel giderlerden her işyerine düşecek olan para ile hesaplanmak suretiyle
 işyerlerinin geçici maliyetlerinin bulunacağı, bunlardan sonra yönetim kurulu kararı ile oluşturulacak en az üç kişilik teknik heyet tarafından, işyerlerinin, yapı durumu ve sair özelliklerine göre kıymet takdir edileceği, ikinci fıkrada, teknik heyet kararının bir rapora bağlanarak, tanzim tarihi ve imzaların doğruluğu bakımından noterce onaylandıktan sonra yönetim kuruluna tevdi edileceği ve diğer hususların yer aldığı, kooperatif anasözleşmesinin tadil edildiği, 25.11.2008 tarihinde tescil edildiği, eski şeklinde 6. maddede, kooperatif amacının ortakların işyeri ihtiyacını karşılamak iken yeni şeklinde 6. maddede, amaç ve faaliyet konuları olarak, kooperatifin amacının, ortakların işyeri ve konut ihtiyaçlarını karşılamak olarak tadil edildiği, davalı kooperatifin 02.03.2010 tarihli, kooperatife ait anasözleşmenin, 1, 3, 6, 7, 8, 22, 14, 23, 43, 44, 58, 59, 61, 62, 63, 64, 65 ve 82’ci maddelerinin kooperatif türünün değişikliği sonucunu doğuracak şekilde bir değişiklik yapılması talebinin, T.C Sanayi ve Ticaret Bakanlığı Teşkilatlandırma Genel Müdürlüğünün 21.04.2010 tarihi cevabı İle daha önce kooperatife ait anasözleşmede talep edilen izin doğrultusunda anasözleşmenin, 1, 3, 6,
 7, 8, 14, 23, 43, 44, 53, 59, 61, 62, 63, 64, 65 ve 82.maddelerinin değiştirilmesine bakanlık tarafından izin verildiği, değişikliğin genel kurulda kabulü sonrasında tescil işleminin yapıldığı, bu kapsamda kooperatif amacının ortaklarının konut ve işyeri ihtiyaçlarını karşılamak şeklinde tanımlandığı, bu defa talep edilen değişiklikle birlikte kooperatif amacının tekrar değiştirilerek ortakların konut ihtiyaçlarını karşılamanın amaçlanmak istendiği, değişiklik talebinin bu aşamada uygun görülmediğinin belirtildiği, devamında, ortakların menfaatlerine aykırı bir durumun ortaya çıkmayacağının belirlenmesi halinde kooperatifin hali hazırdaki mevcut anasözleşmesinin konut yapı kooperatifi örnek anasözleşmesi ile değiştirilmesinde bir sakıncanın bulunmadığının belirtildiği anlaşılmıştır.1163 sayılı Kooperatifler Kanununun 53. maddesinde, toplantıda hazır bulunupta kararlara aykırı kalarak keyfiyeti tutanağa geçiren veya oyunu kullanmasına haksız olarak müsaade edilmeyen yahut toplantı çağrısının usulü dairesinde yapılmadığını veyahut gündemin gereği gibi ilan veyahut tebliğ edilmediğini yahutta genel kurul toplantısına katılmaya yetkili olmayan kimselerin karara katılmış olduğunu iddia
 eden pay sahiplerinin, yönetim kurulunun ve yönetim kurulu üyeleri ile denetim kurulu üyelerinin şahsi sorumluluklarına mucip olduğu takdirde her birinin kanuna, ana sözleşme hükümlerine ve iyiniyet esaslarına aykırı olduğu iddiası ile genel kurul kararları aleyhine toplantıyı kovalayan günden itibaren bir ay içinde mahkemeye başvurabileceği, kararların bozulması ve şartları üst başlığı ile düzenlenmiştir.
 
 ## İstanbul BAM 17. HD 2020/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583951200)
 
 Dava, kooperatifin ek tasfiye ile ihyası istemine ilişkindir.
 
@@ -58,6 +64,8 @@ Dava tarihinde yürürlükte bulunan 6102 sayılı TTK’nun 547. maddesinde “
 Aynı gerekçede, yeniden tescil isteğinde bulunabilmesi, ek tasfiye yapılabilmesinin üç ana şartın gerçekleşmesine bağlı olduğu, bu şartların örnek olarak verilen hallerde aranacağı, bunların, yeniden tescil isteğinin korunmaya değer bir menfaate dayanması, istemin ve ilgili delillerin inandırıcı olmalarının yeterli olduğu, ispatın şart olmadığı, yeniden tescil isteğinin amaca ulaşmakta kullanılacak tek yol olması gerektiği, silme kararına karşı, bir alacağın veya aktifin varlığı kanaat doğuracak şekilde belgelendirilerek, silme kararının iptalinin dava olunması olarak belirtilmiştir.6102 sayılı TTK nın geçici 7 /1. fıkrasında “ Bu Kanunun yürürlüğe girdiği tarihten itibaren iki yıl içinde aşağıdaki halleri tespit edilen ya da bildirilen anonim ve limited şirketler ile kooperatiflerin tasfiyeleri ve sicilinden kayıtlarının silinmesi, ilgili kanunlardaki tasfiye usulüne uyulmaksızın bu madde uyarınca yapılır “ düzenlenmesine yer verilmiştir. Fıkrada geçen durumlar arasında d) bendinde “ Sebebi ne olursa olsun aralıksız son beş yıla ait olağan genel kurul toplantıları yapılamayan anonim şirketler ve kooperatifler ...” e yer verilmiştir.
 
 ## İstanbul BAM 17. HD 2020/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572822800)
 
 Dava, kooperatifin kurucu üye sıfatıyla üyeliğinin tespiti istemine ilişkindir.
 

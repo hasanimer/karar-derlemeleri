@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2026/717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203712000)
+
 Limited şirketine ait hesabın ilk açıldığı tarihten, hesabın kat edildiği tarihe kadarki süreç yönünden imzalan tüm GKS’nin celbinin gerektiğini, Genel Kredi Sözleşmelerinin celbi halinde, davacıların hangi sözleşmeye dayalı sorumlu tutuldukları, bu sözleşmede imzalarının olup olmadığı ve sorumlu tutulan sözleşme sonrasında dava dışı şirketle yapılmış ve davacıların kefaletini ortadan kaldıran başka bir GKS’nin var olup olmadığının ortaya çıkacağını, Genel Kredi Sözleşmelerinin cari hesap şeklinde kredi sözleşmeleri olduğunu, Kefilin sadece kendi temerrüdünün hukuki sonuçları ve kefalet limiti ile sorumlu olduğunu, kefilin sadece imzaladığı Genel Kredi Sözleşmesine istinaden geri ödemesi yapılmamış kredilerden sorumlu olduğunu, kefil olduğu Genel Kredi Sözleşmesi dışında başkaca herhangi bir borçtan sorumlu tutulamayacağını, kefil olduğu Genel Kredi Sözleşmesinde bu yönde bir madde bulunmasının bu sonuca etkili olmayacağını, Davacılar yönünden davalı bankaca tek yanlı düzenlenen GKS içeriğinde “gerçek kişi kefiller asıl borcun ilgili kanun hükmünde yazılı bulunan süre dahilinde son bulmamış olması halinde kefaletlerini yenileyeceklerini kabul ederler” yönündeki hükmün geçersiz
 olduğunu, TBK md. 166/son. hükmüıgı kefalet hukuku için de geçerli olduğunu, iki tarafın anlaşarak bu anlaşmaya taraf olmayan üçüncü kişinin hukuki durumunu ağırlaştıramayacağını, alacaklı ile asıl borçlunun yapacağı kefilin sorumluluğunun kapsamını genişletecek her türlü anlaşma için kefilin onayına ihtiyaç olduğunu, nitekim TBK md.
 
@@ -49,6 +51,8 @@ Anılan hüküm asıl borçluya yönelik olup, davacıya kat ihtarının tebliğ
 
 ## İstanbul BAM 44. HD 2025/1782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185752200)
+
 Davalı vekili cevap dilekçesinde özetle; davalının, davacı şirketle veya dava dışı ... uluslararası Taş...şirketiye mali veya hissedar anlamına gelebilecek hiçbir bağı ve ilişkisi bulunmadığını, dava dışı ... şirketinin davalının babası tarafından kurulduğunu, davalının babasının sağlık sorunları çıkınca da davalının kız kardeşi ... tarafından yönetildiğini, ...'nun yine dava dışı ... davacı ... Turizm San.
 
 …
@@ -68,6 +72,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 15/03/20
 
 ## İstanbul BAM 14. HD 2025/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179928400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile dava dışı borçlu ... Gıda İth. İhr.
 
 …
@@ -84,6 +90,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, her iki taraf vekillerinin istinaf başvur
 
 ## İstanbul BAM 13. HD 2025/778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144009000)
+
 A.Ş. arasında akdedilen genel kredi sözleşmelerinin davalı ...'nun müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığı, sözleşmenin 4.2. maddesinde müşterinin temerrüte düşmesi halinde temerrüt faizinin uygulanacağının belirlendiği ve sözleşme koşullarına göre akdi faiz oranının %36 olduğu, (36x2=72) davacı bankanın takip talebinde %72 temerrüt faiz talebinin yerinde olduğunun belirtildiği, davacı bankanın takip tarihi itibari ile tahsilde tekerrür olmamak kaydı ile 2.495.656,97-TL asıl alacak, 237.919,39-TL işlemiş faiz, 11.895,96-TL BSMV olmak üzere toplam 2.745.472,23-TL alacaklı olduğunun hesaplandığı, ...'nun BK 589 kapsamında kafelet limitini (3.500.000,00-TL) aşmayacak şekilde sorumlu olduğu, takip tarihinden başlamak üzere 2.495.656,97-TL asıl alacak tamamen ödeninceye kadar yıllık %72 oranında temerrüt faizi ve bu faiz üzerinden %5 gider vergisinin davalı taraftan istenebileceği...diğer yandan kurumun Kredi Verene karşı kefaletinin tazmininden doğan alacağı tamamen tahsil edilinceye kadar yararlanıcı ve kefilleri aleyhine başlatılmış bulunan kanuni takibi sürdürmek Kredi Verenin yükümlülüğünde olduğundan davacı banka ile davalı kefil arasında imzalanan sözleşme
 geçerli olup davalı vekilinin müvekkili davalı ...’nun ... destekli kredi sözleşmesinde imzası bulunmadığını yönündeki itirazının yerinde olmadığı, davacı banka dava dilekçesinde davaya konu edilen borcun %85'i davacıya ... A.Ş. tarafından ödendiğini yani davacı alacağının %85 ini tahsil etmiş olmakla, bu kısım için kendilerine karşı alacaklı sıfatını kaybetmediğini. bahsi geçen ... A.Ş. ve davacı ... Bankası A.Ş. arasındaki, yani ... A.Ş. arasındaki protokolün davalı borçluyu bağlayacağını, bu itibarla, davacı banka alacağının %85'lik kısmını tahsil etmiş olmakla mükerrer tahsilat olmayacağı, protokolde yer alan "Kurum’un kefaletinin tazmininden sonra, Kredi Verenin diğer kredileri için alınan teminatlardan sağlanan tahsilatlar hariç olmak üzere;
 
@@ -95,6 +103,8 @@ Kredi Veren tarafından, Kurum’un kefaleti ile kullandırılan krediler için 
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalıların ek karara yönelik yapmış oldukları istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153161100)
 
 Şti arasında 11/04/2017 tarihli 2.000.000,00-TL limitli genel kredi sözleşmesi yapıldığı, davalının sözleşmeyi 2.500.000,00-TL kefalet limiti dahilinde müteselsil kefil sıfatıyla imzaladığı, yazılı eş rıza beyanı alınarak yapılan kefalet sözleşmesinin TBK'nun 583 ve 584 maddeleri uyarınca geçerli olduğu, genel kredi sözleşmesi kapsamında kredi lehdarı şirkete taksitli ticari kredi, iskonto kredisi, borçlu cari hesap kredisi ve kredili mevduat hesabı kredisi ve kredi kartı kullandırıldığı, çek karnesi verildiği, taksitli ticari kredilere ait kredilerin 2018 yılı haziran ayından itibaren ödenmemeleri nedeniyle kredi hesabının kat edildiği, kat ihtarında davalı kefil ...yönünden sadece ..., ..., ..., ..., ..., ...,..., ... nolu krediler olmak üzere toplam sekiz adet ticari kredi nedeniyle talepte bulunulduğu, kat ihtarının dava dışı asıl borçluya 06/08/2018 tarihinde, davalı kefile ise 04/08/2018 tarihinde tebliğ edildiği anlaşılmıştır. 6102 sayılı TTK’nun 7. maddesinin 1. fıkrasının 2. cümlesinde: “Ancak, kefil ve kefillere, tahahhüt veya ödemenin yapılmadığı veya yerine getirilmediği ihbar edilmeden temerrüt faizi yürütülemez.” hükmüne yer verilmiştir. Yargıtay 19.
 Hukuk Dairesi'nin 2018/3501 esas 2019/3769 Karar sayılı, 12/06/2019 tarihli ilamının konuya ilişkin bölümü aşağıdaki şekildedir: "TTK yasa tasarısının 7. maddesinin 1. fıkrasına eklenen 2. cümle ilgili olarak kanunlaşma sürecinde verilen önerge ve kanunun gerekçesinde kefile alacağın ve borcun yerine getirilmediğinin ihbarı gerektiği, ihbar edilmeden asıl borçlunun temerrüdü yönünden kefillerden temerrüt faizi istenemeyeceği belirtilmiştir. Eklenen bu fıkra 6762 sayılı Eski TTK’nunda bulunmayan yeni bir hükümdür.6102 sayılı TTK’nun yürürlükte olduğu dönem içerisindeki kefillere yönelik alacağın tahsili yönündeki hukuki işlemlerde bu hükmün uygulanması gerekir. Buna göre asıl borçlunun borcunu ödemediği müteselsil kefile ihbar edilmedikçe asıl borçlunun temerrüdü nedeniyle oluşan temerrüt faizinden müteselsil kefil sorumlu tutulamaz.
@@ -108,6 +118,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 610
 
 ## İstanbul BAM 43. HD 2025/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152747200)
+
 Şti. arasında 27.07.2012 tarihinde 300.000 TL limitli genel kredi sözleşmesi imzalandığı, sözleşmesinin davalı ... ve dava dışı ... tarafından 27.07.2012 tarihinde müteselsil kefil sıfatıyla imzalandığı, müteselsil kefillerin her birinin kefalet limitinin 300.000 TL olduğu, davalı kefil ...'in eş muvafakatnamesi verdiği, sözleşme kapsamında dava dışı asıl borçlu şirkete rotatif kredi ve ticari kredili mevduat hesabı kullandırıldığı anlaşılmaktadır.Dava ve icra takibine konu kredi borcuna ilişkin olarak davacı banka, Üsküdar ...Noterliğinin 12.12.2018 tarih ... yevmiye numaralı ihtarnamesi ile 02.11.2018 tarihinde hesabı kat ettiğini belirterek ödeme için 1 günlük süre vermiş, davalıya 14.12.2018 tarihinde ihtarname tebliğ edilmiş, ödeme yapılmaması nedeniyle 17.12.2018 tarihinde davalı yönünden temerrüt oluşmuştur.Davacı takip alacaklısı tarafından, davalı ve dava dışı asıl borçlu ve kefil hakkında ... sayılı takip dosyasında “1.014,112.87 TL... vade tarihi 12.12.2018 45,733.04 TL Ticari KMH Vade Tarihi 12.12.2018 152.25 TL Protesto Masrafı Vade Tarihi 12.12.2018" sebebine dayalı olarak 1.014,112.87 TL Rotatif kredi, 40.008,84 TL işlemiş faiz , 45,733,04 TL Ticari KMH, 606,23 TL
 işlemiş faiz , 152,25 TL protesto masrafı, 2.030,75 TL BSMV olmak üzere toplam 1.102.643,98 TL alacağın tahsilde tekerrür etmemek kaydıyla tahsili ve 20.800 TL gayri nakit alacağın depo edilmesi istemiyle 28.12.2018 tarihinde ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca 300.000 TL üzerinden itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. Dava dışı asıl borçlu şirket ve kefil tarafından İstanbul 2. Asliye Ticaret Mahkemesinde 2018/1034 Esas sayılı dosyasında konkordato davası ikame edilmiş olup, yapılan yargılama sonunda davanın feragat nedeniyle karar verildiği, verilen kararın istinaf edilmeksizin kesinleştiği anlaşılmıştır. İİK'nun 303/1.
 
@@ -120,6 +132,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR:Yukarıda açıklanan nedenlerle:1-Davalının stinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151059400)
 
 Davalı vekili cevap dilekçesinde özetle; davalı ...'in 24/07/2016 tarihinden bu yana Sincan Ceza İnfaz Kurumunda tutuklu olduğunu, 7201 Sayılı Tebligat Kanunu'nun 19. maddesi uyarınca davalıya tebligat yapılması gerekirken; Yargıtay 12.
 

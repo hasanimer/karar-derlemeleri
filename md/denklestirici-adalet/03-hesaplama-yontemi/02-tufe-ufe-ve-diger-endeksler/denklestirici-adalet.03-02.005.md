@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2014/15789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/291359600)
+
 Davacı vekili dava dilekçesinde; davalının müvekkili ile yaptığı 31/10/2007 tarihli harici sözleşme ile İstanbul ili, Kartal ilçesi,... mahallesi, ... pafta,... parseldeki ...m2'lik arsa vasıflı kendi adına kayıtlı gayrimenkulü satım borcu üstlendiğini, sözleşmede 200.000,00 TL alım bedelini alıcı müvekkilden tahsil ettiğini ve bu taşınmaz üzerinde hiç bir hak ve alacağının kalmadığını, istediğinde tapuda devir işlemini yapacağını ve tanıklar huzurunda beyan ettiğini, arsanın tapu kaydının kendi adına geçirilmesini talep ettiğinde olumsuz yanıt aldıklarını, müvekkilinin 31/10/2007 tarihinde davalıya ödemiş olduğu satış bedelini davalının 14/06/2011 tarihinde iade ettiğini, bu süre zarfında taşınmazın değerinin arttığını ve geçen süre zarfında müvekkilinin maddi kayba uğradığını, davalıya İstanbul...Noterliğinin 27/06/2011 tarih 2011/02242 yevmiye nolu ihtarname gönderildiğini, davalının ihtarnameyi 29/06/2011 tarihinde tebellüğ etdiğini, beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla 10,000,00 TL tazminatın davalı taraftan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -38,6 +40,8 @@ Aksi takdirde kısmi iade durumu oluşacak, iade dışındaki zenginleşme iade 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2014/12983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88263000)
 
 Davacılar vekili dava dilekçesi ile davacıların davalıdan taşınmaz aldıklarını,1994 yılında 100 milyon TL ödediklerini, davalıya ihtar gönderildiğini, fazlaya ilişkin hakların saklı olduğunu belirterek 6.000.00.- TL'nın yasal faizi ile tahsiline karar verilmesini talep etmiştir .
 
@@ -57,6 +61,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 8. HD 2014/9449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98655800)
+
 Dava, tapulu taşınmazın haricen satın alınması nedeniyle tapu iptali ve tescil, olmadığı taktirde geçersiz sözleşmeye dayalı bedelin tahsili isteğine ilişkindir.
 
 Yerel mahkemece 24.11.2009 tarih ve 2009/115 Esas, 2009/644 Karar sayılı kararıyla tapu iptali ve tescil davasının reddine, 32,18 TL taşınmaz bedelinin davalıdan tahsiline karar verilmesi ve hükmün davalı İbrahim vekili tarafından temyiz edilmesi üzerine Dairenin 23.11.2010 tarih ve 2010/2744 Esas, 2010/5584 Karar sayılı ilamı ile 10.04.1992 tarih ve 7/4 sayılı Yargıtay İçtihadı Birleştirme Kararı ile Anayasa’nın 141.maddesi gerekçe gösterilmek suretiyle kısa kararla gerekçeli kararın farklı olduğu (kısa kararda 47.963 TL, gerekçeli kararda ise 32,18 TL yönünden karar verilmiştir) gerekçesiyle usulden hükmün bozulmasına karar verilmiştir.
@@ -70,6 +76,8 @@ Saptanan ve oldukça karmaşık olan bedelle ilgili bu somut olgular karşısın
 Davalı vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabulüyle hükmün 6100 sayılı HMK’nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK’nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/5607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88153600)
 
 Davalı vekili cevap dilekçesinde; davacının davasının yersiz ve hukuki mesnetten yoksun olduğunu, dayanılan belgenin geçerliliğinin bulunmadığını; zira, gayrimenkul hakkında yapılan sözleşmelerin resmi şekilde yapılması gerektiğini; kaldı ki, davacının tutanağa rağmen taahhüdünü yerine getirmediğini, sadece iki aylık bir ödeme yapmış olduğunu savunarak; davanın reddini istemiştir.
 
@@ -86,6 +94,8 @@ Denkleştirici adalet kuralı gereğince iadeye karar verilirken, satış bedeli
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2013/32870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499866700)
 
 Davacı, davalılardan ... ile imzaladığı Zilyetlik Devir Sözleşmesine istinaden satın aldığı taşınmazın, tapusunun alınmasına rağmen kendisi adına devir yapılmadığını ileri sürerek, taşınmazın adına tesciline, mümkün olmazsa taşınmazın rayiç bedelinin tahsiline karar verilmesini istemiştir.
 
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itira
 
 ## Yargıtay 3. HD 2013/16628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/261099100)
+
 Davacılar vekili dilekçesi ile; davalıların murisi ile davacılar arasında 4 parça taşınmazın (6.750.000.000 TL bedel karşılığında) satılması ile ilgili olarak, 14.10.1998 tarihinde sözleşme yapıldığını; 250.000.000 TL’sinin peşin ödendiğini ve 26.10.1998 tarihinde de bakiyesinin ödenerek tapudan devir işleminin yapıldığını; ancak, murisin ehliyetsizliği ileri sürülerek tapu iptali ve tescil davası açıldığını ve tapuların iptal edildiğini; kararda, taşınmaz bedeli ile ilgili sebepsiz zenginleşmeye dayalı dava hakkının saklı tutulmasına da karar verildiğini; bu nedenle, davacıların ödedikleri paranın (toplam 38.824 TL olarak) faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -119,6 +131,8 @@ Hukuken geçersiz sözleşmeler, haksız iktisap kuralları uyarınca tasfiye ed
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2013/9975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/439557900)
 
 Davacı ... vekili, davalılardan ... ile davacı arasında yapılan 13.09.2006 tarihli satış sözleşmesi gereğince ...
 
@@ -136,6 +150,8 @@ Başka bir ifadeyle tapulu taşınmazın harici satışına değer verilemez ve 
 Açıklanan nedenle davalı ... vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile Usul ve Kanuna aykırı bulunan hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollaması ile HUMK’nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 14. HD 2013/2187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644025400)
 
 Davacı, adi yazılı satış sözleşmesi ile dava konusu eczane ve altındaki deponun satışının vaat edilmesine rağmen tapuda yalnızca eczanenin devrinin yapıldığını, deponun ise devrinin yapılmadığını ileri sürerek dava konusu ikinci bodrum kat 13 numaralı deponun tapu kaydının iptali ile adına tescilini, bu istemi kabul edilmediği takdirde tazminat istemiştir.
 
@@ -155,6 +171,8 @@ SONUÇ: Temyiz itirazlarının yukarıda açıklanan nedenlerle kabulü ile hük
 
 ## Yargıtay 3. HD 2012/23284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493685800)
+
 Davalı cevap dilekçesinde; dava konusu taşınmazı davacıya 3.000,00 TL'ye sattığını, davacının kendisine yalnızca 1.000,00 TL ödeme yaptığını; bakiye satış parasının ödenmemesi üzerine 2009 yılı Aralık ayında taşınmazı dava dışı 3. kişiye sattığını, davacının alacağının zamanaşımına uğradığını savunmuştur. Karşı dava dilekçesinde ise; davacının 1998 ile 2010 yılları arasında dava konusu taşınmazda oturduğunu, yakıt giderlerini ödemediğini, site yönetiminin haciz tehdidi nedeniyle davacıya ait yakıt giderlerini kendisinin ödemek zorunda kaldığını belirterek; ödediği 7.245,00 TL'nin 10.10.2008 tarihinden itibaren işleyen yasal faizi ile birlikte davacıdan tahsilini talep etmiştir.
 
 …
@@ -167,6 +185,8 @@ Bilirkişi raporunda yalnızca davacının davalıya ödediği 1.000,00 TL'nin 0
 O halde mahkemece yapılması gereken iş; davalının (karşı davacının) ecrimisil talebini değerlendirerek; hasıl olacak sonuç dairesinde olumlu ya da olumsuz bir karar vermek olmalıdır.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz olup bu nedenlerle yerinde olan temyiz itirazlarının kabulü ile hükmün HUMK. nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2012/22675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259821200)
 
 Davacı vekili dava dilekçesinde; davacının taşınmazı 500 TL’ye köy senedi ile aldığını, davalıların tapuyu devretmediklerini, taşınmazı başkasına sattıklarını, aldıkları parayı iade etmediklerini belirterek denkleştirici adalet ilkesi gereğince dava tarihi itibari ile ortaya çıkacak değerin davacıya ödenmesine karar verilmesini talep etmiştir.
 
@@ -188,12 +208,16 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2012/16096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536801300)
+
 Taraflar arasında düzenlenen 12.04.2007 tarihli harici gayrimenkul satım akdine göre 150 m2 arsanın 8.500 TL'ye davalı tarafından davacıya satıldığı ve tapu kaydına göre dava konusu taşınmazın dava dışı Hazine adına kayıtlı olduğu anlaşılmaktadır.Hükme esas alınan bilirkişi raporuna göre, 12.04.2007 tarihinde ödenen 8.500 TL nın 09.05.2011 dava tarihindeki TÜFE'ye göre güncellemesi ile 11.594 TL olduğu açıklanmıştır.Geçerli bir sebebe dayanılmaksızın bir kişinin mal varlığından diğerine kayan değerlerin iadesi “Denkleştirici Adalet” düşüncesine dayanmaktadır. Bu husus, hakkaniyetin ve adaletin bir gereğidir. Bu bakımdan iadeye karar verilirken, satış bedeli olarak verilen paranın alım gücünün ilk ödeme günündeki alım gücüne ulaştırılması ve bu şekilde iadeye karar verilmesi uygun olacaktır.
 Aksi halde kısmi iade durumu oluşacak., iade dışındaki zenginleşme iade borçlusunun yedinde haksız zenginleşme olarak kalacak, iade borçlusunun iade de direnmesine neden olacaktır.Davada, geçersiz sözleşme gereğince ödenen bedelin sebepsiz zenginleşme hükümlerine göre denkleştirici adalet ilkesi gereğince tahsili talep edilmektedir.Denkleştirici adalet ilkesi, haklı bir sebep olmaksızın başkasının mal varlığından istifade ederek, kendi malvarlığını artıran kişinin elde ettiği kazanımı geri vermek zorunda olduğunu ve gerçek bir eski hale getirme yükümlülüğü bulunduğunu ifade eder.Bunun için, taşınmazın satıldığı 12.04.2007 tarihindeki satış bedelinin, 09.05.2011 dava tarihi itibariyle ulaştığı alım gücünün çeşitli ekonomik etkenlerin, enflasyon, ÜFE, altın ve döviz kurlarındaki artış, işçi ve memur maaş artışları ortalaması alınarak hesaplanması gerekir.
 
 Mahkemece; bu konuda uzman bilirkişi incelemesi yaptırılarak, yukarıdaki ilke ve esaslara, yerleşik Yargıtay içtihatlarına uygun alınacak rapor doğrultusunda karar verilmesi gerekirken, yeterli olmayan bilirkişi raporuna göre hüküm kurulması doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2012/15938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537972000)
 
 Davacılar; murislerinin zilyetliğinde bulunan taşınmazın bedelini davalı belediyeye ödemek suretiyle murislerinin taşınmazın mülkiyetini kazandığını, hazinenin açtığı tapu iptal davası sonucunda tapunun iptal edilerek, taşınmazın hazine adına tescil edildiğini, davalı belediyenin en azından aldığı bedeli iade etmesi gerektiğini belirterek; fazlaya ilişkin haklarını saklı tutarak 40.000,00 TL'nin en son taksitin ödenme tarihi olan 16.04.2001 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı belediyeden tahsilini talep etmiştir.Mahkemece; davanın kısmen kabulü cihetine gidilerek; 836.12 TL'nin 01.04.2010 tarihinden itibaren değişen oranlardaki yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
 
@@ -207,6 +231,8 @@ Dosyadaki belgelerden ve bilirkişi raporundan; davalıya arsa borcu bedeli olar
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2009/4176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832446800)
 
 Davacı, 600.00 YTL ödemek suretiyle adi yazılı sözleşme ile davalıdan taşınmaz satın aldığını, ancak davalının tapuyu devir etmediğini, açtığı tapu iptal tescil davasınında reddedildiğini ileri sürerek 29.1.1999 tarihinde ödediği 600.00 YTL'nin dava tarihi itibariyle denkleştirici adalet ilkeleri uyarınca ulaştığı alım gücünden fazlasını saklı tutarak 15.000.00 YTL'sini tahsilini istemiştir.
 
@@ -222,6 +248,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının diğer
 
 ## Yargıtay 15. HD 2008/1100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858557400)
+
 Taşınmaz malın üçüncü kişinin zaptı sebebiyle ödenen bedelinin yani iş bedeline mahsuben ödenen bedelinin kapsamının belirlenmesinde “denkleştirici adalet kurallarının” gözetilmesi gerekmektedir. O halde, davacının 1.349.652.000 TL. (1.349,65 YTL) ödeme tarihinden iadesinin istendiği icra takip tarihi olan 30.06.2004 tarihine kadar denkleştirici adalet ilkelerine göre “enflasyon, tüketici fiyat endeksi, altın ve döviz kurları ile işçi ve memur maaşlarındaki artışların ortalamaları alınarak” ulaştığı alım gücü uzman bilirkişi kuruluna inceleme yaptırılarak, gerekçeli ve denetime elverişli bilirkişi raporuyla saptanıp, taleple de bağlı kalınarak mahkemece belirlenecek bu miktara hükmedilmesi gerekir.
 
 …
@@ -229,6 +257,8 @@ Taşınmaz malın üçüncü kişinin zaptı sebebiyle ödenen bedelinin yani i�
 SONUÇ:Yukarıda (1.) bentte belirtilen nedenle davalı tarafın tüm, davacı vekilinin sair temyiz itirazlarının reddine, (2.) bentte açıklanan sebeplerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839286500)
 
 Davacı, davalıya ait 170 parsel için 28.4.1987 tarihinde tapu tahsis belgesi verildiğini, 20.6.1996 tarihinde satışa çıkarıldığını, bedelini ödeyerek satın aldığını, tescil aşamasında hazineye ait olduğunun ortaya çıktığını ve bu kez hazineye 12 070 000 000 TL ödeyerek yeniden satın aldığını ileri sürerek bu bedelin davalıdan faizi ile tahsiline karar verilmesini istemiştir.
 

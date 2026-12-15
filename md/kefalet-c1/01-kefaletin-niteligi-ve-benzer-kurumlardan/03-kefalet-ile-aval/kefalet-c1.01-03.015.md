@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2022/799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765248600)
+
 …
 
 : Dava, İİK 72.maddesi uyarınca açılan menfi tespit davasıdır. Davalı taraf davacı ve diğer çek borçluları aleyhine kambiyo senetlerine özgü yolla icra takibi başlatmış, davacı taraf ise söz konusu çekler nedeniyle borçlu olmadığını iddia etmiştir. Takip ve dava konusu çeklerde davacının ismi yer almamakla birlikte dava konusu çeklerin ön yüzündeki aval şerhlerinden davacının çeklerde aval veren olduğu anlaşılmaktadır. Nitekim ilk derece mahkemesince verilen gerekçeli kararda da davacının çeklerde aval veren olarak yer aldığı belirtilmiştir. Bilindiği üzere TTK 702/2 maddesi gereğince aval veren kişinin teminat altına aldığı borç şekle ait noksandan başka bir sebepten dolayı batıl olsa da, aval verenin taahhüdü geçerlidir. Dolayısıyla davacının davasının bu gerekçe ile reddi gerekmekte olup, mahkeme kararı sonucu itibariyle doğru olduğundan gerekçedeki bu yanlışlığa değinilmekle yetinilmiştir. Açıklanan bu husus gözetildiğinde davacı vekilinin istinaf taleplerinin reddi gerekmiştir.
@@ -30,6 +32,8 @@ Davalı vekilinin katılma yoluyla yaptığı istinaf talebi yönünden yapılan
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı ve davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782069900)
 
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece, davalı Müflis ... Bankası AŞ yönünden; bankanın, İstanbul ...İcra Dairesi'nin ...
 
@@ -49,9 +53,13 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... vekilinin istinaf başvuru
 
 ## Ankara BAM 21. HD 2022/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774819800)
+
 Bilirkişi raporunda taraflarca imzalanan sözleşmelerde çek kredisi ile ilgili bir düzenlemeye rastlanmadığı yönündeki değerlendirmenin hatalı olduğunu, 27/01/2012 tarihli sözleşmenin 3.1.maddesinde, kefillerin nakdi ve gayri nakdi kredilerden doğmuş ve doğacak tüm borçlar için 7.500.000,00 TL'ye kadar, 23/08/2016 tarihli ve 21/03/2017 tarihli sözleşmenin 3.12.maddesinde yine kefillerin gayri nakdi kredilerin faiz getirmeyen bir hesapta bloke edilmek üzere bankanın depo talep edebileceğine ilişkin düzenleme yapıldığını, aynı sözleşmede kefillerin çek yasal sorumluluk bedellerinin ve teminat mektubu bedelleri gibi gayri nakdi kredilerin depo talebinin yerine getirilmesinde sorumlu olacaklarının açıkça kabul ve beyan ettiklerini, 5411 sayılı Bankalar Kanununda gayri nakdi kredi kavramına bir tanım getirildiğini, banka tarafından verilen teminat mektupları, kefaletler, aval, ciro ve benzeri işlemlerin gayri nakdi kredi olarak kabul edildiğini, kanundan kaynaklanan bu sorumluluk sözleşmede belirtilmediğinden bahisle yok sayılamayacağını, …
 
 ## Ankara BAM 21. HD 2022/563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784255500)
 
 Davacı vekili dava dilekçesinde özetle; dava konusu icra takibine esas, davalı bankanın lehtarı, keşidecisi dava dışı ... Proje İnş. San.
 
@@ -73,6 +81,8 @@ Diğer taraftan, davacı aval verenin sorumluluğu, fer'i nitelikteki kefalete g
 
 ## İstanbul BAM 3. HD 2022/463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730279000)
+
 Dava konusu senetlerin vadesi dolmasına rağmen davacının herhangi bir ödeme girişiminde bulunmadığını, bu süre zarfında otobüsü de çalıştırıp gelir elde ettiklerini, dava konusu aracın trafik kurallarını ihlal ettiği ve reşit olmayan bir çocuğun kullanması neticesinde Kocaelinde hizmet vermekte olan bir otoparkda bağlanarak müvekkili tarafından teslim alındığını, müvekkili ile davacı arasında düzenlenen otobüs satışına ilişkin sözleşmeden davacının sözleşme ile bağdaşmayan eylemleri ve temerrüdü sebebiyle dönüldüğünü, hayata geçirilemeyen sözleşmeden dolayı müvekkilinin söz konusu aracı işletip geliri elde edemediği gibi davacıların zilyedi olduğu döneme ilişkin trafik cezalarını ödemek zorunda kaldığını, ve geçen süre zarfında aracın değerinin düşmesinden dolayı 50.000,00 TL daha düşük bir bedelle satmak zorunda kaldığından bahisle davacının kötü niyetli olarak açmış oldukları davanın reddine, taraflar arasında imza edilen sözleşme gereği üzerine düşün edimleri yerine getirmemesi sebebi ile davacının temerrüde düşmesi sonucu haklı olarak sözleşmeden dönüldüğünün tespitine, sözleşmenin hükümsüz kalması sebebiyle müvekkilinin uğradığı tüm zararlarının tespitine karar verilmesini
 talep etmiştir.İlk Derece Mahkemesi tarafından; Davalının davanın reddi, sözleşmeden dönüldüğünün tespiti , zarar tespiti istemine ilişkin 20.09.2017 tarihli celsede belirsiz alacak olarak 100.000,00 TL zarar tespiti ve tazmini istemine dair davalı beyanı karşısında karşı dava harcının tamamlanması için 9 nolu ara karar ile ihtarat yapılmış, harcın yatırılmadığı anlaşılmakla 19.03.20218 tarihli celsede karşı dava dosyası tefrik edilerek asıl dava yönünden davaya devam edilmiştir. İlk Derce Mahkemesi tarafından yapılan yargılama sonunda;" İİK 72 ile TMK 6 ve 7 ile HMK 187- 293. maddeleri gereğince ispat hususuna ve ispat kurallarına dikkat edilmiştir. Saptanan ve hukuksal durum karşısında; tarafların isticvapları sonucu karşılıklı ikrarlarının bulunduğu anlaşılmıştır.
 
@@ -80,6 +90,8 @@ Tarafların resmi şekilde yapılması gereken araç alım satımına dair adi y
 Davacıların davasının kabulüne;Keşidecisi ... olan 19/02/2016 keşide tarihli düzenleme yeri İstanbul olan kefili (avalisti)... olan ödeme tarihi 15/03/2016 olan 125.000,00 TL bedelli lehtarı ... olan senet ile bedeli 75.000 TL olan aynı bilgilere sahip senet nedeniyle davacıların davalı tarafa borçlu olmadığının tespitine, senetlerin aynen davacılara iadesine karar verilmiştir. Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.
 
 ## İstanbul BAM 44. HD 2022/427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738639900)
 
 Asıl borcun muaccel olması, alacaklı veya borçlunun önceden süre içeren bildirimde bulunmasına bağlıysa, kefalet borcu için bu süre, bildirimin kefile yapıldığı tarihte işlemeye başlar." Somut olayda, davacı hakkında finansal kiralama sözleşmesinden kaynaklı kefalet sözleşmesine dayalı olarak takip başlatıldığı anlaşılmaktadır. Mahkemece talep İİK'nın 72/3. maddesi gereğince değerlendirilerek talebin reddine karar verilmiştir. İlk derece mahkemesince ihtiyati tedbir talebinin reddine dair verilen ara karar üzerine davacı vekili tarafından istinaf kanun yoluna başvurulmuştur. Uyuşmazlık davacının müşterek borçlu kefil olup olmadığı, aval veren olup olmadığı, kefaletin geçerli olup olmadığı, davalılar tarafından başlatılan icra takiplerinden dolayı sorumlu olup olmadığı, ihtiyati tedbir talebinin yerinde olup olmadığı hususlarında toplanmaktadır. Kefalet sözleşmesinin geçerli olması, genel hükümlerin yanında, Türk Borçlar Kanunu'nun 583. ve 584. maddelerde kefalet sözleşmesi için öngörülen koşulların varlığına bağlıdır. Aval ise poliçe, çek ve bonoya özgü bir tür kambiyo taahhüdüdür.
 Hemen belirtilmelidir ki, kambiyo senetleri bakımından kendine özgü bir teminat türü olarak aval müessesesi kabul edildiğinden, bono üzerinde "kefil" yazıyor olması, bu taahhüdü kefalet haline dönüştürmez. Olayımıza gelince; Taraflar arasındaki finansal kira sözleşmesinde davacı sözleşmeyi "kefil" sıfatıyla imzalamış olup, sözleşme ekinde yer alan kambiyo senetlerinde de imzasının bulunduğu açıkça anlaşılmaktadır. Ancak ön yüzde yer alan imza dolayısıyla davacının aval veren olup olmadığının tartışılması gerekmektedir.
@@ -91,6 +103,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 16. HD 2022/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739376700)
+
 …
 
 : Talep, ihtiyati hacze ilişkindir. Dairemiz önüne gelen uyuşmazlık ise ihtiyati hacze itirazın kısmen kabulü, kısmen reddi kararına yöneliktir. İhtiyati haciz kararına itiraz hususu İİK'nın 265.maddesinde düzenlenmiştir. Buna göre ihtiyati haczin dayandığı sebeplere, yetkiye ve teminata karşı itiraz edilebilecektir. Somut olayda borçlu tarafın itirazlarının İİK'nın 265. Maddesindeki sebeplerden olmadığı, taraflar arasında görülebilecek menfi tespit davasında ileri sürülebilecek hususlar olduğu anlaşıldığından ihtiyati hacze itiraz eden borçlular vekilinin istinaf talepleri yerinde değildir. İhtiyati haciz talep eden tarafından bonolara dayalı olarak ihtiyati haciz istenildiği, mahkemece de ihtiyati haciz kararı verildiği anlaşılmıştır. Borçlulardan ... A.Ş.nin ihtiyati hacze dayanak yapılan bonolarda keşideci, diğer borçlular ..., ..., ..., ...'un aval olduğu görülmüştür. Mahkemece her ne kadar borçlulardan ... yönünden kefaletin geçerli olmaması nedeniyle ihtiyati haciz kararı kaldırılmış ise de, bilindiği üzere aval müessesesi kefaletten farklıdır. Kefalette eş rızası gerekmekte ise de, aval de böyle bir zorunluluk yasada düzenlenmemiştir. Yargıtay uygulaması da bu yöndedir.
@@ -99,6 +113,8 @@ Dolayısıyla mahkemenin bu konuda hatalı değerlendirme yaparak borçlu ... y�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Borçlular ... A.Ş, ..., ..., ... vekilinin istinaf talebinin REDDİNE, 2-ihtiyati haciz isteyen vekilinin istinaf talebinin KABULÜNE, 3-İstanbul 6. Asliye Ticaret Mahkemesi'nin 09/11/2021 tarih, 2021/623 E - 2021/621 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745731400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava, bonolara dayalı alacak davasıdır. Mahkememizce incelenen bonoların tamamında davalımız bonoları 'KEFİL' sıfatıyla imzalamıştır.
 
@@ -115,6 +131,8 @@ Ancak gerekçede bahsi geçen yanlışlık düzeltilmiş ve isabetli şekilde so
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 45. HD 2022/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735416200)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Davalı ...A.Ş tarafından verilen cevap dilekçesinde ayrıca iflas erteleme talebinde bulunulduğu, mahkemece 26/11/2015 tarihli duruşmada iyileştirme projesini sunması için davalı vekiline süre verildiği, keza 16/06/2016 tarihli duruşmada da aynı mahiyette tekrar süre verildiği, 07/12/2017 tarihli celsede bu defa iki haftalık kesin süre verildiği, iyileştirme projesini ibraz etmediği takdirde dosyadaki mevcut deliller dikkate alınarak gereken kararın verileceği ihtarının yapıldığı buna rağmen sunulmaması nedeniyle karşı dava olan iflas erteleme talebine yönelik davanın reddine karar vermek gerekmiştir. Davalı şirketin merkez adresinin ...
 
@@ -140,6 +158,8 @@ Davacı aval veren ile davalı şirket arasında işçi-işveren ilişkisi bulun
 Davacının istinaf talebinin KABULÜ ile; Konya Asliye ... Ticaret Mahkemesi'nin 02/05/2019 tarih ... Esas ... Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/1936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700927500)
 
 …
 

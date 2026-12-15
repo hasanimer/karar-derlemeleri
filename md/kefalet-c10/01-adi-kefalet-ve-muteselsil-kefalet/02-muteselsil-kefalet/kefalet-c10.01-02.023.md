@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/50 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113905100)
+
 Dava, ticari kredinin yeniden yapılandırılmasına dair sözleşme tarihi itibari ile bakiye kredi borç miktarının, kredi hesap kat tarihi itibari ile kredi borç tutarının , faiz oranının ve toplam borç tutarının tespiti ile fazladan ödenen bedelin tahsili istemlerine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın reddine karar verilmiş; bu karara karşı, davacı vekili yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Taraflar arasında, davacıların müştereken ve müteselsilen kefil olduğu, genel kredi sözleşmesinin varlığı, kredi sözleşmesi kapsamında davalı banka tarafından davalılar hakkında ipoteğin paraya çevrilmesi yolu ile icra takibi başlatılmış olduğu konusunda herhangi bir uyuşmazlık mevcut değildir. Uyuşmazlık, bilirkişi raporunun davanın niteliğine ve dosya kapsamına uygun olup olmadığı, mahkeme tarafından davacıların rapora itirazlarının değerlendirilip değerlendirilmediği ile kararın usul ve yasaya uygun olup olmadığına ilişkindir. Dosya kapsamından, davacılardan kredi müşterisi ...
 Ltd Şirketi ile davalı bankanın İstanbul ... Caddesi Şubesi arasında 03.10.2018 tarihinde kredi sözleşmesinin gerçekleştirildiği, taraflar arasında 13.11.2011 tarihinde gerçekleştirilen kredi genel sözleşmesi tutarınında 750.000,00 TL olduğu, söz konusu kredi sözleşmesinde davacı gerçek kişilerin kredi tutarı oranında müştereken ve müteselsilen kefil oldukları, 13.11.2015 tarihli kefil kabul beyanlarının yer aldığı, davalı banka tarafından davacılara Beşiktaş ... Noterliğinde düzenlenen 11.01.2019 tarihli ihtarnamenin gönderildiği, söz konusu ihtarnamede banka şubesi ile şirket arasında imzalanan kredi sözleşmeleri uyarınca davacı ...
 
@@ -39,6 +41,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-HMK'nın 353/1.b.1. maddesi uyarın
 
 ## İstanbul BAM 17. HD 2025/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105253500)
+
 İLK DERECE MAHKEMESİ KARARI Bakırköy 1 Asliye Ticaret Mahkemesi'nin 2023/608 esas ve 2023/1209 karar sayılı ilamı ile yetkisizlik kararı verilerek dosyanın İstanbul Anadolu Nöbetçi Asliye Ticaret Mahkemesine gönderildiği ve İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2024/78 esasını aldığı, bu mahkemenin 30/01/2024 tarihli kararı uyarınca mahkemelerinin yetkisizliğine karar verildiği anlaşılmıştır.
 
 …
@@ -49,6 +53,8 @@ Gerçek kişiler ... ve ...'ın kefil ve rehinli malın maliki sıfatıyla borç
 "..Konkordato isteminde bulunan her bir davacı için ayrı konkordato ön projesi sunulmalı, İİK’nın 305. maddesinde konkordatonun tasdiki için aranan şartlar her bir davacı için ayrı ayrı değerlendirilmelidir. Somut olayda, davacılar ... ve ... ayrı konkordato ön projesi sunmuş olsa da ödeme planları ve ödeme tekliflerinin davacı şirketin projesiyle aynıdır. Öte yandan davacı gerçek kişiler, davacı şirketin konkordato projesine nakit finansması sağlayarak ve alacaklarından vazgeçerek katkı sağlayacaklarını beyan etmektedir. Oysa kendi ticari mevcudiyetleri dahi bizatihi şirkete bağlı olduğu gibi konkordatoya tabi olan borçları için ayrı bir kaynakları, malvarlıkları ve özgün projeleri bulunmamaktadır. Bu durumda İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi tarafından davacı gerçek kişiler yönünden konkordatonun tasdikine karar verilmesi doğru görülmemiş hükmün bu nedenle bozulması gerekmiştir..." (Yargıtay 6. Hukuk Dairesinin 2022/571 Esas 2022/4223 Karar sayılı ilamı). Somut olayda, konkordato talep eden ..., ...
 
 ## Adana BAM 9. HD 2024/2353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105997300)
 
 Davalı vekili cevap dilekçesinde özetle; hukuki dayanaktan yoksun davanın reddinin gerektiğini, asıl borçlu ... Temizlik ...
 
@@ -70,6 +76,8 @@ sözleşmede ilk sözleşmeye kefil olan kefilin imzasının bulunmaması halind
 
 ## Adana BAM 9. HD 2024/2345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109369800)
+
 Davacı vekili dava dilekçesi ile; müvekkil bankanın ... Şubesi ile borçlu ... arasında Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi'ne istinaden ... nolu taksitli ticari kredi ve ... nolu ticari kredili mevcduat kredisi, bankacılık hizmetleri sözleşmesine istinaden ise kredi kartı açıldığı ve kullandırıldığını, borçlu ile imzalanan sözleşmeler uyarınca kullandırılan kredilerin geri ödenmemesi üzerine ....Noterliği'nin 07/03/2019 tarih, ... yevmiye nolu ve ... yevmiye numaralı ihtarnamesi keşide edilerek takibe ve davaya konu borcun ödenmesinin ihtar edildiğini, ihtarnamelere rağmen borçluların borçlarını ödenmediği ve müvekkili bankanın alacağının muaccel hale geldiğini, müvekkil banka alacağının ödenmemesi üzerine asıl borçlu ... ile müteselsil kefili ... hakkında, müvekkil banka alacağının tahsili için
 
 ....
@@ -84,6 +92,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2024/1890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112704000)
 
 Şti ve ...'na çekilen Gebze ...Noterliğinin 12.03.2019 tarih ve ... yevmiye sayılı ihtamamesi ile kredi hesabının 12.03.2019 tarihinde kat edilerek 24 saat içinde nakdi alacağın ödenmesi, gayrinakdi çek taahhüt bedelinin ve teminat mektubu bedellerinin depo edilmesi ihtar olunmuştur. İhtarnamenin davalılara 14.03.2019 tarihinde tebliğ edildiği, davalı kredi borçlusu ve kefillerin 16.03.2019 tarihi itibariyle temerrüde düştükleri anlaşılmıştır.Davacı takip alacaklısı tarafından, davalı kredi borçluları .... Şti.firm, ... Şti, ...
 Şti ve ... hakkında ...s sayılı takip dosyasında "kredi sözleşmesi ve sari belgeler" sebebine dayalı olarak asıl alacak yönünden 55.876 TL asıl alacak, 2.860 TL işlemiş gecikme cezası, 96.117 TL gayrinakdi alacağın depo edilmesi, alacağın 96.117 TLlik kısmı borçlu lehine verilen ve halen meri olan gayrinakdi kredilerden kaynaklandığından takip, alacağın bu kısmı için depo amaçlı yapılmış olup, bu alacağın depo edilmesinden önce tazmin edilmesi halinde takibi bu alacak için de tahsil amacıyla devam edileceği ve bu alacağa tazmin tarihinden itibaren aylık %2.5870 oranında gecikme cezası işletilmesi istemiyle 19.04.2019 tarihinde ilamsız icra takibi başlatılmış, davalıların itirazı üzerine takip durmuştur. Davaya ve takibe konu kefalet sözleşmesi için sözleşmenin imzalandığı tarihte yürürlükte olan 6098 sayılı Türk Borçlar Kanunu'nun kefalete ilişkin hükümleri uygulanacaktır. Kefalet sözleşmesi alacaklı ile kefil arasında kurulan ve alacaklıya kişisel güvence sağlayan bağımsız nitelikte bir borç ilişkisidir.
@@ -100,6 +110,8 @@ Davacının dava tarihinden önce süresi biten ve tazmin edilmeyen teminat mekt
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2024/1865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086239900)
 
 Davalı vekili cevap dilekçesi ile; Davalı banka ile dava dışı asıl borçlu ... arasında birçok Genel Kredi ve Teminat Sözleşmesi imzalandığını, bu sözleşmelere istinaden asıl kredi borçlusuna taksitli ticareti kredi, esnek ticari hesaptan kredi kullandırımı, ticari nitelikli ...
 
@@ -118,6 +130,8 @@ Kredi Kartı Kredisi olarak kullandırabileceğini kabul eder hükmü bulunduğu
 
 ## İstanbul BAM 12. HD 2024/1799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093622600)
+
 …
 
 : Talep, ihtiyati haciz kararına itiraza ilişkindir. İİK'nın 257/1.maddesine göre, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı... ihtiyati haciz talebinde bulunabilir. İİK'nın 265. maddesi hükmüne göre "borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir. Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder." İİK’nın 45/1 maddesi “Rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı yalnız rehinin paraya çevrilmesi yoluyla takip yapabilir. Ancak rehinin tutarı borcu ödemeye yetmezse alacaklı kalan alacağını iflas veya haciz yoluyla takip edebilir.” hükmünü içermektedir. İhtiyati haciz kararına itiraz eden borçlular vekili; alacağın rehinle teminat altına alındığını, genel kredi sözleşmelerinde Anadolu Mahkemelerinin yetkili kılındığını ileri sürerek, devam eden ipotekli takip dosyasının numarasını bildirerek ihtiyati haciz kararına itiraz etmiştir.
@@ -128,6 +142,8 @@ Genel kredi sözleşmesinin yetki şartına ilişkin29 maddelerinde yetkili mahk
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden borçlular vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/1764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097931300)
 
 Davalılar ... ve ...'in süresinde davaya cevap vermediği, ancak vekilleri tarafından sunulan beyan dilekçesinde özetle; davacı banka ile davadışı ... San ve Tic.
 
@@ -149,6 +165,8 @@ Davalı ... (...) ... vekilinin istinaf itirazlarının KABULÜ ve davacı vekil
 
 ## İstanbul BAM 14. HD 2024/1748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104440800)
+
 Şubesi ile davalı şirket arasında 03.10.2017 tarihli 1.500.000,00 TL bedelli ve 21.12.2017 tarihli 3.500.000,00 TL bedelli genel kredi sözleşmelerinin imzalandığı, davalı gerçek kişinin sözleşmede müştereken ve müteselsil kefil olarak yer aldığı, kredi sözleşmesinin 3.maddesinde, teminatlarla ilgili hükümlerin düzenlendiği, 3.5.maddesinin kredinin kefalet karşılığı kullandırılması ve kefillerin sorumluluğu başlığını taşıdığı, 3.5.1.maddesinde, sözleşmede imzası bulunan kefillerin birbirlerinden bağımsız olarak ayrı ayrı müteselsil kefil sıfatıyla kefalet vermeyi kabul edecekleri, kefalet limiti sınırlı olmak üzere müteselsil kefaletin ana para ve akdi faizine, mer'i teminat mektupları, çek kredisi gibi tüm gayri nakdi kredileri bilcümle işlemiş işleyecek temerrüt faizlerini, fonları, komisyonları, her türlü masrafları, gayri nakdi kredilerinin depo edilmesinin talep edilebileceğini kabul ve taahhüt ettiğinin belirtildiği, temerrüt faizinin sözleşmenin 2.7 maddesinde düzenlendiği, tebligat adresinin 6.3.maddesinde düzenlendiği, maddede müşteri ve kefillerin sözleşmede yer alan hususların yerine getirilmesi ve bankaca gerekli tebligatın yapılabilmesi için yazılı yerin kanuni
 ikametgah kabul edildiği, belirtilen adresin yazılmaması halinde sicil dosyalarında son adreslerinin yerleşim yeri olarak kabul edileceği, herhangi bir değişikliğin noter aracılığıyla bankaya bildirilmedikçe doğan zarardan bankanın sorumlu olmayacağının belirtildiği, davacı banka tarafından davalılara 21.08.2019 tarihinde Üsküdar ... Noterliğinde düzenlenen ihtarnamenin keşide edildiği, 19.08.2019 tarihi itibariyle kredi borcunun ödenmemesi sebebiyle kat edilmiş olduğu ve diğer alacak kalemlerine yer verildiği, kat ihtarnamesinin davalılara tebliğ edilemediği, davacı banka tarafından davalılar hakkında ... sayılı dosyasında, 248.495.92 TL rotatif, 46.567,46 TL işlemiş faiz, 3.105,93 TL rotatif, 582,04 TL işlemiş faiz ve 2.357,47 TL BSMV olmak üzere toplam 301.108,83 TL alacak ile 185.230,00 TL gayri nakdi alacağın tahsili amacıyla 04.12.2019 tarihinde ilamsız icra takibi başlattığı, takip öncesinde nakdi alacaklar için İstanbul 6.
 
@@ -159,6 +177,8 @@ Asliye Ticaret Mahkemesinin 2019/1562 Değişik İş sayılı dosyasında, 09.12
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 11. HD 2024/1734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073980500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka ile dava dışı ... Ltd.
 

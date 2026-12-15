@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2009/10919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833085600)
+
 Davacı, davalının vekili sıfatıyla, Türkiye İmar Bankası A.Ş.’de değerlendirilen mevduatının ödenmemesi nedeniyle ... 6.İdare Mahkemesinin 2004/1621 E. sayılı dosyası üzerinden iptal ve tam yargı davası açarak takip ettiğini, ne var ki davalının TMSF ile haricen uzlaşma sağlaması sonucunda davayı takip imkanı kalmadığını, davalı tarafından 300.000.000 TL vekalet ücretinin ödenmesine rağmen, bakiye vekalet ücretinin ise ödenmediğini, 2.1.2008 tarihinde keşide etmiş olduğu ihtarın sonuçsuz kaldığı gibi, alacağının tahsili için başlattığı icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davacı avukatla imzalanan 18.3.2004 tarihli avukatlık ücret sözleşmesi gereğince davadan vazgeçme durumunda öngörülen 300.000.000 TL vekalet ücretini davacıya ödediğini, herhangi bir borcu kalmadığını savunarak, davanın reddini dilemiştir.
@@ -50,6 +52,8 @@ Davalı vekili; davanın reddini istemiştir.
 Bir kimsenin Türkiye'de avukatlık yapabilmesi için Türk hukuk fakültelerinden birinden mezun olması veya yabancı memleket hukuk fakültesinden mezun olup da Türkiye hukuk fakülteleri programlarına göre noksan kalan derslerden başarılı sınav vermiş bulunması, avukatlık stajını tamamlayarak staj bitim belgesi almış bulunması ve baroya kayıtlı olması gerekir (AvK m.3, 4, 6). Baroya kayıt üzerine avukata bir ruhsat verilir (AvK m.9).
 
 ## İstanbul BAM 45. HD 2021/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640185300)
 
 522 ) Buna göre konkordatonun tasdiki kararları ancak toplantıda kabul oyu kullanmayan ve tasdik duruşmasına kadar itirazlarını bildiren alacaklılar tarafından istinaf edilebileceği gözetildiğinde (İİK m.308/a) itiraz eden alacaklı ... A.Ş dışındaki diğer alacaklıların istinaf hakkı bulunmadığından HMK'nın 346/(1) ve 352/(1)-b maddeleri uyarınca istinaf taleplerinin reddine karar verilmiştir. İtiraz eden ..., her ne kadar alacaklılar toplantısında oy kullanmamış ise de konkordatoya yazılmış ve fakat toplantıya gelmemiş ya da toplantıya gelip tutanağı imzalamamış olan alacaklıların kural olarak konkordatoyu reddettikleri sayılacağından istinaf hakkı bulunduğu kabul edilmiştir. Alacaklı banka vekili, istinaf nedenlerinden, alacaklarının eksik ve hatalı gösterildiğini iddia etmiştir.
 Borçlu hakkında kesin mühlet verilmesinden sonra komiser tarafından İİK'nın 288. maddesinde; yapılacak ilanla alacaklılar alacaklarını bildirmeye davet olunacağı (İİK.m.289), İİK'nın 300. maddesinde; komiser, iddia olunan alacaklar hakkında borçluyu açıklamada bulunmaya davet edeceği, İİK'nın 302/6. maddesinde; gereği çekişmeli alacakların hesaba katılıp katılmamasına ve ne oranda katılacağına mahkemenin karar vereceği düzenlenmiştir.Burada konkordatoyu inceleyecek olan mahkemenin bu talep üzerine vereceği karar, sadece konkordatonun nisabına dahil olmak bakımından bir sonuç doğuracaktır. Mahkemenin çekişmeli alacağın konkordatoya dahil olmasına ilişkin kararı maddi anlamda kesin hüküm teşkil etmeyecektir. Nitekim İİK 302/6 maddesinde çekişmeli alacaklılar bakımından ileride mahkemenin vereceği hükümlerin saklı olduğu ifade edilmiş olup bu bağlamda İİK 308/b bendinde alacakları itiraza uğramış olan alacaklılar, tasdik kararının ilan tarihinden itibaren bir ay içinde dava açabileceği hüküm altına alınmıştır.

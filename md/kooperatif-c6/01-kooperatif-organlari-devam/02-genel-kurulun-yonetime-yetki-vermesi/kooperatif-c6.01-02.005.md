@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2011/1009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561865500)
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin ortağı olduğunu, 05.11.1994 tarihli genel kurul toplantısında emanet komisyonu üyesi olarak seçilen kişilere inşaat maliyetinin % 13 oranında huzur hakkı ödenmesinin kararlaştırıldığını, bu kararın mutlak butlanla malül olduğunu ileri sürerek, anılan kararın batıl olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacıların aktif husumet ehliyeti olmadığını, anılan genel kurul kararının usule uygun olduğunu savunarak davanın reddini istemiştir.
@@ -37,6 +39,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre, genel kurul kararının emr
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/12436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046385300)
 
 Davacı vekili, müvekkilinin ...’tan pay devralarak yalnızca elektrik, su ve çevre düzenlemesi ile ilgili yükümlülükleri yerine getirmek üzere 07.04.2005 tarihli yönetim kurulu kararı ile davalı kooperatifin ortaklığına kabul edildiğini, davalı kooperatifin 27.08.2006 tarihli Genel Kurul toplantısında alınan karar gereğince 09.09.2006 tarihli yazı ile müvekkilinden ödemekle yükümlü olmadığı SSK primleri, vergi, v.b. gibi harcamaları da hesaba katarak ödeme talep ettiğini ve sonrasında haklarında takip başlatıldığını, takibe itiraz ettiklerini, 24.06.2007 tarihli Genel Kurul toplantısında müvekkilinin yasal harcamalar ile imalat masraflarını da içeren miktarda aidat ödemesi yönünde karar verildiğini, müvekkilinin ret oyu kullandığını ve iptali için dava açtığını ileri sürerek, 8.000 YTL borçlu olmadığının ve ayrıca 07.04.2005 tarihli Yönetim Kurulu kararı gereği davalı kooperatife olan borç miktarının tespit edilmesini talep ve dava etmiştir.
 
@@ -57,6 +61,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, yerel mahkeme kararının davacı lehi
 
 ## Yargıtay 14. HD 2010/7665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768865200)
+
 Dava, icap ve icabın kabulü suretiyle oluşan sözleşme nedeniyle tapu iptali ve tescil istemine ilişkindir.
 
 Davalı kooperatif, davanın reddini savunmuştur.
@@ -75,6 +81,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/6499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023071000)
+
 Davacı vekili, müvekkilinin ortağı bulunduğu davalı kooperatife ait taşınmazların dava dışı Garanti Koza İnş.San.Tic.A.Ş.’ne kanuna ve anasözleşmeye aykırı olarak satıldığını ileri sürerek, taşınmazların satış ve tapuda devri ile ilgili işlemlerin yokluğunun tespitini talep ve dava etmiştir.
 
 Davalı vekili, dava dışı şirketle 1995 yılında plazaların inşaatı konusunda sözleşme yapıldığını, ekonomik kriz nedeni ile inşaatın durduğunu, 19.04.2003 tarihli genel kurulda plazaların kapsadığı arsanın ana taşınmazdan ifrazı ve 26.000.000 USD'den aşağı olmamak üzere satılması kararı alındığını, 1 yıllık süre içinde teklif verenin olmaması nedeniyle 31.03.2004 tarihinde dava dışı şirketle sözleşme yapıldığını, 05.06.2004 tarihli genel kurulda sözleşmenin kabul edildiğini, hukuka aykırı durumun olmadığını savunarak, davanın reddini istemiştir.
@@ -89,6 +97,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2010/2322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009761100)
+
 Davacı vekili,davalıların yönetim kurulu üyesi oldukları kooperatifin 825,00 TL’na yapılabilecek boya işini 20.000,00 TL'ye yaptırmak suretiyle kooperatifi zarar uğrattıklarını ileri sürerek, 19.125,00 TL’nin davalılardan tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, davacı iddialarının gerçeği yansıtmadığını savunarak, davanın reddini istemiştir.
@@ -101,6 +111,8 @@ Mahkemece bu olgular ve olasılıklar üzerinde durulmamış, 2006 ve 2007 yıl�
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme itirazlarının kabulü ile Dairemizin 23.03.2009 tarih ve 2007/14815 Esas, 2009/3425 Karar sayılı onama ilamının kaldırılarak, yerel mahkeme kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/1772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008897800) ⚠ Bedesten künyesindeki karar tarihi (16.02.2010) metindeki hüküm tarihiyle (09.02.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar ... ..., ..., ..., ... ve ... vekili, arsa satışını emlakçıdan öğrendiklerini, yöneticilerle aralarında herhangi bir ilişkinin bulunmadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
 
@@ -120,6 +132,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin da
 
 ## Yargıtay 14. HD 2009/14431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850696900)
+
 Davacı vekili, davalı kooperatif adına kayıtlı bulunan 307 ada 1 parsel sayılı, 10.692.m2 arsanın satış bedelinin ödenmeyen bölümü karşılığı ve Kooperatif Genel Kurulu kararları gereğince, kat irtifakı kurularak bağımsız bölümler haline getirilen ve üzerlerinde bina bulunmayan 11 adet arsa tapu kaydının iptali ile davacı adına bedelsiz olarak tescilini istemiştir.
 
 …
@@ -136,6 +150,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 15. HD 2009/4940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855074100)
+
 1163 Sayılı Kooperatifler Kanunu’nun 42. maddesinin 7. bendinde imalât ve inşaat işlerinin yaptırılma yöntemini belirlemek, kooperatif genel kurulunun devir ve terk edemeyeceği yetkileri arasında sayılmıştır. Yine aynı Kanunun 59. maddesinin 6. fıkrasında yönetim kurulu üyeleri ve kooperatif personelinin ortaklık işlemleri dışında kendisi veya başkası namına bizzat ve dolaylı olarak kooperatifle kooperatif konusuna giren bir ticari muamele yapamayacağı hükmü getirilmiştir. Yanlar arasında düzenlenen 30.11.2001-20.02.2002 ve 25.06.2002 tarihli sözleşmelerin imzalanmasından önce …
 
 Kooperatif Genel Kurulunca inşaatın yapılması yöntemi ile ilgili alınmış bir karar bulunmamaktadır. 11.01.2002 tarihinde yönetim kurulunca işin davacıya yaptırılmasına karar verilmiş ise de; anılan yasa maddesi gereğince genel kurulun bu yetkisini devir ve terk imkânı bulunmadığından sözkonusu yönetim kurulu kararı geçerli olmadığı gibi, daha sonra yapılan genel kurullarda sözkonusu sözleşmelere açıkça icazet verilmediğinden 30.11.2001, 20.02.2002 ve 25.06.2002 tarihli sözleşmeler 1163 Sayılı Yasanın 42/7 maddesi uyarınca geçersizdir. Diğer yandan yüklenici şirket yetkilisi ... Türk dosyadaki nüfus kaydına göre, 11.08.2002 tarihinde iş sahibi kooperatifin yönetim kurulu başkanının kızıyla evlenmiş olup, aralarında damat-kayınpeder ilişkisi kurulmuştur. Bu hal yönetim kurulu başkanının, dolaylı olarak kooperatifle kooperatif konusuna giren bir konuda ticari muamele yapması niteliğinde olduğundan 30.01.2003, 15.02.2003 ve 18.03.2003 tarihli sözleşmeler de 1163 sayılı Kanunun 59/VI. maddesine göre bağlayıcı değildir.
@@ -149,6 +165,8 @@ SONUÇ:Yukarıda (1.) bendde açıklanan nedenlerle davacı yüklenicinin diğer
 
 ## Yargıtay 15. HD 2009/2175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16804400)
+
 Mahkeme gerekçesinde de kabul edildiği üzere tapuda pay devri içeren inşaat yapım sözleşmelerinin geçerli olabilmesi için, TMK’nın 706, BK’nın 213, TK’nın 26 ve NK’nın 60. maddeleri uyarınca resmî şekilde yapılması gerekmektedir. Bu husus sözleşmelerin geçerlilik şartı olup mahkemece re’sen gözetilmelidir. Öte yandan 1163 Sayılı Kooperatifler Kanunu’nun 42. maddesi uyarınca, kooperatife ait inşaat yapım işlerinin yaptırılma yöntemini belirleme yetkisi kooperatif genel kuruluna aittir. Genel kurulca kararlaştırılmayan yapım şekline uyulmaması da sözleşmeyi geçersiz kılmaktadır. Nevar ki 03.07.1997 tarihinde başlayan ve davacının da kabulünde olduğu üzere dava tarihine kadar %99 seviyesine getirilen bir yapım işine ait sözleşmenin inşaatın tamamına yakınının bitmesi ve aradan 9 yıl geçtikten sonra geçersizliğinin ileri sürülmesi TMK’nın 2. maddesinde belirlenen iyiniyet kurallarıyla bağdaşmayacaktır. Bu safhada sözleşmenin geçersizliğine dayanılması hakkın kötüye kullanılması olup hukuk düzeninin bu davranışı korumayacağı ortadadır.
 
 …
@@ -156,6 +174,8 @@ Mahkeme gerekçesinde de kabul edildiği üzere tapuda pay devri içeren inşaat
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2008/6419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846636400)
 
 Davacı, 5552 ada 2 parsel sayılı taşınmazda dava dışı Yakutiye Belediyesine ait payın bedelini ödemesi karşılığı davalının yapmakta olduğu binalardan üçüncü kat 14 numaralı bağımsız bölümün adına tescilinin kararlaştırıldığını, edimini yerine getirdiği halde davalının adı geçen taşınmazı üçüncü kişilere devretmeye hazırlandığından ihtiyati tedbir kararı verilerek mülkiyetin tespiti ile adına tescilini istemiştir.
 
@@ -175,6 +195,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 14. HD 2008/5685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845754200)
+
 Dava, yargılamanın yenilenmesi istemine ilişkindir.
 
 Davalı, yargılamanın yenilenmesi için yasanın öngördüğü 1 ve 3 aylık sürelerin geçtiğini, esas bakımından ise davanın reddini savunmuştur.
@@ -186,6 +208,8 @@ Somut uyuşmazlıkta, davacının yargılamanın yenilenmesi nedeni olarak ileri
 Görülüyor ki, davacının yargılamanın yenilenmesi nedenleri olarak bildirdiği hallerin hiçbirisi HUMK.nun 445.maddesinin yargılamanın yenilenmesi sebebi olarak kabul ettiği on bentten hiçbirisine uygun değildir. Kısaca, ortada yargılamanın yenilenmesini gerektirir bir neden yoktur. Davanın, bundan dolayı reddi gerekirken, mahkemece yargılamanın yenilenmesi nedeni varmış da bu nedenler süresinde ileri sürülmemiş gibi bir nedenle davayı reddetmesi doğru değildir. Ancak, hüküm sonuçta davanın reddine ilişkin bulunduğundan temyiz olunan kararın gerekçesi HUMK.nun 438/son maddesince yukarıda yazılı olduğu şekilde düzeltilerek davacının bütün temyiz itirazlarının reddi ile …
 
 ## Yargıtay 15. HD 2007/8251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860442500)
 
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca tapu iptâli ve tescil istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2016/561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230032000)
+
 Davacı vekili, dava dilekçesi ile; davacının, davalıların murisi olan ... ile yaptığı 23/10/1991 tarihli sözleşme ile 500 m2 taşınmazı (eski TL ile) 10.000.000 TL ödeyerek satın aldığını; devrin sağlanmadığını, imar çalışmaları sonucu yeni parseller oluştuğunu ileri sürerek; davaya konu taşınmazın tapu kaydının iptali ile davacı adına tesciline; bu mümkün olmaz ise, denkleştirici adalet ilkesi uygulanarak, ödenen 10.000.000 TL'nın günümüzde ulaştığı değerin davalılardan müteselsilen dava tarihinden itibaren işleyecek reeskont faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiş, fazlaya ilişkin haklarını saklı tutmuştur. Davacı vekili ıslah dilekçesi ile, talep sonucunu 16.173.69 TL ye yükseltmiştir.
 
 Davalı ..., cevap dilekçesi ile; babalarının bu yeri davalı ...'e verdiğini, kendisinin bir ilgisinin olmadığını belirterek; davanın reddini istemiştir.
@@ -42,6 +44,8 @@ Mahkemece, raporlar arasındaki çelişki giderilmeden, eksik inceleme ile karar
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 9. HD 2015/22304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/168044400)
 
 Yerel mahkemece, davanın kabulüne karar verilmiştir.
 
@@ -66,6 +70,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/20258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146496100)
+
 Davacı-karşı davalı vekili dava dilekçesinde; taraflar arasında yapılan harici taşınmaz satım sözleşmesi nedeni ile davacı müvekkilinin davalıya 2004 yılında 500 dolar kapora ödediğini ve kalan 8000 dolar bedelin de 2007 tarihinde ödenmesini kararlaştırdıklarını, davalının taşınmazın anahtarını müvekkiline teslim ettiğini, müvekkilinin de kendisine ait olduğunu düşündüğü bu taşınmaz içerisine birtakım inşaat işleri de dahil olmak üzere pekçok masraf yaptığını ve iki yıl boyunca da kiraya verdiğini, ancak davalının bu taşınmazı üçüncü bir şahsa satarak tapusunu devrettiğini, bunun üzerine müvekkilinin bu taşınmazı, satın alan kişilere anahtarı ile birlikte teslim etmek zorunda kaldığını belirterek, dava konusu taşınmazın tapusunun iptali ile davacı adına tescilini ve fazlaya ilişkin hakları saklı kalmak üzere, ödediği kapora ile yaptığı masraflara karşılık olmak üzere 10.000 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı-karşı davacı vekilicevap ve karşı dava dilekçesinde; müvekkili davalının dava konusu evini satmak için davacıya bir söz vermediğini ve kapora da almadığını, taraflar arasında yapılmış bir satış sözleşmesi bulunsa dahi bu sözleşmenin resmi şekilde yapılmadığı için geçersiz olduğunu, davacının bu taşınmaza masraf yaptığına dair iddiasının gerçeği yansıtmadığını, ayrıca davanın müvekkili davalıya ait bu taşınmazı iki yıl boyunca kiraya vererek gelir elde ettiğini anca müvekkilinin talebine rağmen bu kira bedellerini müvekkiline iade etmediğini belirterek, asıl davanın reddini, karşı davaları bakımında ise 1.800 TL kira alacağının 2004 yılından itibaren işleyecek yasal faizi ile karşı davalı-davacıdan tahsilini talep etmiştir. davacıya taşınmaz satışı konusunda hi davanın reddini istemiştir.
@@ -82,6 +88,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 8. CD 2015/19232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155295800)
+
 CMK.nun 63. maddesi uyarınca çözümü; uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşüne başvurulabilir. Hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenmez. CMK.nun 66. maddesi gereğince bilirkişi incelemesi yaptırılmasına ilişkin kararda uzmanlık, özel veya teknik bilgi gerektiren konularda bilirkişiden hangi hususların aydınlığa kavuşturulması istendiği, bilirkişiye verilen görevin neler olduğu açıkça belirtilmelidir. Suçun sabit olup olmadığı, sanık tarafından işlenip işlenmediği, unsurları veya suç kastı yönünden bilirkişiye başvurulması olanaksız olup, hakimin çözmesi gereken konu veya konuların bilirkişiye tevdi edilerek verilen raporun karara esas alınması da CMK.nun 63 ve devamı maddelerine aykırıdır.
 
 …
@@ -89,6 +97,8 @@ CMK.nun 63. maddesi uyarınca çözümü; uzmanlığı, özel veya teknik bilgiy
 Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay 3. HD 2015/17538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132930200)
 
 Davalı vekili, cevap dilekçesinde; davacının, abone olmaksızın tarımsal amaçlı elektrik enerjisi kullandığını; bu sebeple, hakkında kaçak tutanağı düzenlendiğini ve buna dayalı olarak borç tahakkuk ettirildiğini savunarak; davanın reddini istemiştir.
 
@@ -103,6 +113,8 @@ O halde, mahkemece yapılacak iş; uyuşmazlığın çözümünün, özel ve tek
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 4. HD 2015/15168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398901000)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -124,6 +136,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA ve p
 
 ## Yargıtay 3. HD 2015/13741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/142033400)
+
 Davalı cevap dilekçesinde;kendisine ait hayvanların davacıya ait tarlaya zarar vermeleri sonrasında davacı tarafından yaptırılan delil tespiti ile zararın 985,53 TL olarak belirlendiğini,ancak daha sonra davacının kullanımındaki bu tarlaya başka hayvanların da zarar verdiğini,bunun sonrasında bilirkişiden ek rapor alındığını ve bu nedenle zarar miktarının 3.472,82 TL olarak belirlendiğini,bu nedenle kendisinin ilk raporda belirlenen 985,53 TL'lik zararı ödemeyi kabul ettiğini savunarak, davacının fazlaya ilişkin talebinin reddini istemiştir.
 
 Mahkemece;davanın kabulü ile,4.075,62 TL maddi tazminatın 3.472,82 TL'sinin 12.07.2013 tarihinden itibaren işleyecek yasal faizi ile,bakiyesinin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya verilmesine karar verilmiş,hüküm süresi içinde davalı tarafından temyiz edilmiştir.
@@ -139,6 +153,8 @@ Diğer taraftan HMK 266. md. hükmüne göre, çözümü özel ve teknik bir bil
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2015/12677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200504100)
 
 Davacı vekili; müvekkillerinin ... nezdinde 6.3.2012 tarih 2012/02517 sayılı “Atlet tipi poşet verme ve açma yapılanması” isimli faydalı modelin sahibi bulunduğunu, davalılardan ...'in müvekkil ...'nın okul arkadaşı olduğunu, davalı ...'in müvekkillerine ait faydalı modelin geliştirilmesi aşamasında müvekkil şirket bünyesinde çalıştığını, diğer davalı ...'in de davalı ...'in arkadaşı olduğunu, müvekkil şirkete ait faydalı modelin geliştirilmesi safhasında kısmen yardım ettiğini, davalıların patent başvurusu sırasında tüm haklarını müvekkil şirkete devrettiklerini, dava konusu faydalı modelin bu nedenle müvekkili şirket adına tescil edildiğini, ... ve ...'in müvekkil şirketten 7.12.2012 tarihinde ayrılarak davalı şirketi kurduklarını, kurdukları şirket aracılığıyla müvekkil şirket adına tescilli faydalı model belgesine konu ürünün aynısını üretip sattıklarını ileri sürerek davalıların eyleminin müvekkilinin faydalı model belgesine tecavüz teşkil ettiğinin tespitine, tecavüz teşkil eden ürünlere el konulup imhasına, fazlaya dair haklar saklı kalmak kaydıyla 551 sayılı KHK'nın 140/b maddesi uyarınca 1.000,00 TL maddi 24.000,00 TL manevi tazminatın davalılardan tahsiline karar
 verilmesini talep ve dava etmiş 30.1.2014 havale tarihli ıslah dilekçesi ile 1.000,00 TL olan maddi tazminat talebini 2.613,00 TL'ye çıkartıp bu miktarın dava tarihinden itibaren işleyecek faiziyle birlikte tahsiline karar verilmesini istemiştir.
@@ -156,6 +172,8 @@ HMK'nın 266. maddesinde mahkemece, çözümü hukuk dışında, özel veya tekn
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/11066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128693200)
 
 Davacı vekili, müvekkiline kasko sigortalı araçta meydana gelen 47.697,00 TL hasar bedelinin sigortalıya ödendiğini, davalıların olayda tamamen kusurlu olduğunu, davalı .....Kopyalama Sistemleri Ltd.Şti'ne ait aracın Zorunlu Mali Mesuliyet Sigorta (....) şirketi (.... Sigorta A.Ş.) tarafından 5.000,00 TL ödendiğini, aracın hurdasının 8.276,00 TL'sına satıldığını belirterek bakiye 34.421,00 TL'nın ödeme tarihinden işleyecek reeskont faiziyle davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -175,6 +193,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair te
 
 ## Yargıtay 17. HD 2015/8882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186111400)
+
 Davacı vekili, davalı şirkete kasko sigortalı müvekkiline ait aracın tek taraflı kazada ağır şekilde hasarlandığını, ihbara rağmen davalının zararı karşılamadığını, eksper raporuna göre aracın pert olduğunu, aracın hasarlı haliyle serviste bulunduğunu belirterek şimdilik 30.000 TL'nın kaza tarihinden işleyecek avans faiziyle davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, araçta rehin hakkı olduğunu, davacının aktif dava ehliyetinin bulunmadığını, araştırma raporuna göre aracın kiralık kullanıldığını, bu halin teminat kapsamında bulunmadığını, temerrüde düşmediklerini, kaza tarihinden faiz istenemeyeceğini, davacının talebi üzerine tensiple birlikte keşif kararı verilip araç üzerinde inceleme yapıldığını ve hasar raporu düzenlendiğini, kendilerinin yokluğunda haber verilmeden yapılan keşif ve raporu kabul etmediğini, bilirkişinin uzman olmadığını belirterek davanın reddini savunmuştur.
@@ -191,6 +211,8 @@ Anahtar teslim deyimi aracın piyasada geçerli olan peşin değerini (vergi, re
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açklanan nedenlerle davalı.... vekilinin temyiz itirazının kabulü ile hükmün davalı sigorta şirketi lehine BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/8400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134486700)
 
 Davacı vekili, müvekkilinin 2002/00832 sayılı "e. ş." konulu tasarımın sahibi olduğunu, davalı şirketin 2010/06426 numaralı başvuru ile diğer davalı TPE’ne iki adet "e. b. ş." tasarımı başvurusunda bulunduğunu, başvuruya yaptıkları itirazın TPE YİDK tarafından reddedildiğini, oysa davalı şirketin başvurusuna konu tasarımların davacının tasarımı karşısında, yeni ve ayırt edici olmadığını ileri sürerek TPE YİDK kararının iptalini, davalının tasarımının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
 
@@ -215,6 +237,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazların�
 
 ## Yargıtay 12. CD 2015/8348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162110100)
+
 2-5271 sayılı Ceza Muhakmesi Kanunu'nun 63/1 ve devamı maddelerinde bilirkişinin atanması ve görevleri kapsamında, çözümü uzmanlığı ve özel veya teknik bilgiyi gerektirmeyen, davacının tutuklu kaldığı sürenin, mahkeme heyeti tarafından belirlenmesi gerektiği gözetilmeden, maddi tazminat miktarının tayin ve tespitine esas alınan bilirkişi raporunda, davacı lehine hükmedilecek maddi tazminatın, davacının tutuklandığı 22.10.2007 tarihi ile tahliye olduğu 07.02.2008 tarihleri arasında tutuklu kalınan 108 gün yerine, 109 gün üzerinden hesaplandığının dikkate alınmaması, …
 
 …
@@ -222,6 +246,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazların�
 İsabetsiz olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161800500)
 
 Davalı vekili, faturaya itiraz süresine ilişkin olarak davacı tarafın beyanlarının doğru olmadığını, fatura itiraz tarihinin ekte sunulan posta alındısından da anlaşılacağı üzere 05.03.2012 tarihi olduğunu, davacının iddialarının asılsız olduğunu, sözleşme tarafı olarak müvekkili şirketin kabul edilmesinin mümkün olmadığını, çünkü imza sirküleri incelendiğinde bu imzanın şirket yetkililerine ait olmadığının açıkça görüleceğini, davacı şirket çalışanları tarafından gerçek dışı telkinlerle sözleşme olmadığı ve herhangi bir bağlayıcılığı olmadığı söylenerek davalı şirket çalışanlarına imza attırıldığını, sözleşmenin bu hali ile hükümsüz olduğunu, yine davacının iddialarının aksine davalı şirketin davacıdan herhangi bir hizmet almadığını, yapılan görüşmelerin tamamının ön görüşme niteliğindeki birkaç küçük biraraya gelmeden ibaret olduğunu, davacının almış olduğu teşvik incelendiğinde daha önceki yıllarda da bu konuda teşvikler aldığını, konu hakkında bilgi sahibi olduğu hususlarının anlaşılacağını, ....adlı siteye giriş için gerekli olan şifrenin, müvekkilinin hiçbir talebi olmadan davacının inisiyatifiyle açıldığını savunarak, davanın reddine karar verilmesini istemiştir.
 

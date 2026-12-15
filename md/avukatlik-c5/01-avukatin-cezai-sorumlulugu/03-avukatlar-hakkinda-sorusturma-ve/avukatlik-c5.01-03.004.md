@@ -21,11 +21,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. CD 2010/4451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094804100)
+
 2942 sayılı Kamulaştırma Kanunu'nun 31/e maddesinde düzenlenen kamulaştırma bedelinin tamamının veya bir kısmının avukat veya adına hareket edenlere ait olacağının kararlaştırılması yasağına aykırı olarak sanığın müvekkiliyle avukatlık ücret sözleşmesi yapması şeklindeki fiil, 1136 sayılı Avukatlık Kanununun 58.maddesi kapsamında avukatların görevlerinden doğan veya görev sırasında işledikleri suçlardan olduğu cihetle, anılan Yasanın 59/1-2.maddesi hükmüne aykırı olarak sanık avukat hakkında soruşturma ve kovuşturma izni alınmadan davanın açılmış olması karşısında eksikliğin giderilmesi için 5271 sayılı CMK'nın 223/8.maddesi uyarınca yargılamanın durmasına karar verilmesi gerektiği düşünülmeden duruşmaya devamla yazılı şekilde hüküm tesisi, …
 
 Yasaya aykırı, sanık müdafiilerinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. CD 2010/1975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095701900)
 
 2-1136 sayılı Avukatlık Kanunu'nun 58. maddesinin 1. fıkrasında yer alan; "Avukatların avukatlık veya Türkiye Barolar Birliği yada baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlarından dolayı haklarında soruşturma, Adalet Bakanlığının vereceği izin üzerine, suçun işlendiği yer Cumhuriyet savcısı tarafından yapılır." şeklindeki düzenlemeye rağmen, suçun işlendiği yer Cumhuriyet başsavcılığınca Adalet Bakanlığından izin almadan şüpheli Avukat ... hakkında doğrudan soruşturma yapmak suretiyle kovuşturmaya yer olmadığına dair karar verilmesi, Karşısında, itirazın kabulü yerine yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 06.05.2009 gün ve 2009/5319/26782 sayılı kanun yararına bozmaya atfen Yargıtay C. Başsavcılığının 01.06.2009 gün ve KYB.2009130031 sayılı ihbarnamesiyle daireye ihbar ve dava evrakı tevdii kılınmakla incelenip gereği görüşüldü:
 
@@ -34,6 +38,8 @@ Yasaya aykırı, sanık müdafiilerinin temyiz itirazları bu itibarla yerinde g
 1136 sayılı Avukatlık Kanunu’nun 58. maddesinin 1. fıkrasında yer alan “Avukatların avukatlık veya Türkiye Barolar Birliği ya da baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlardan dolayı haklarında soruşturma, Adalet Bakanlığının vereceği izin üzerine, suçun işlendiği yer Cumhuriyet savcısı tarafından yapılır” şeklindeki düzenlemeye karşın, şüpheli Avukat ... hakkında Adalet Bakanlığından izin alınmadan Kemalpaşa Cumhuriyet Başsavcılığınca adı geçen şüpheli hakkında doğrudan soruşturma yapılmak suretiyle kovuşturmaya yer olmadığına karar verilmiş olduğu gözetilerek, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesi isabetsiz olup, kanun yararına bozma istemine atfen düzenlenen ihbarnamenin ikinci bendindeki düşünce bu nedenle yerinde görülmekle, Kemalpaşa Cumhuriyet Başsavcılığınca düzenlenen 04.08.2008 gün ve 2006/447 soruşturma, 2008/600 sayılı kovuşturmaya yer olmadığına dair karara vaki itirazın reddine ilişkin mercii Karşıyaka 1. Ağır Ceza Mahkemesi Başkanlığınca verilen 18.11.2008 gün ve 2008/1507 müteferrik sayılı kararının şüpheli Avukat ... yönünden CMK’nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. CD 2009/11761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16955600)
 
 Belirli bir kesime karşı soykırım derecesinde adaletsizlik uygulanmaktadır" biçimindeki sözlerle yakınan Aydoğan'a yokluğunda hakaret ettiği iddiasıyla Cumhuriyet Savcılığı'na verilen şikayet dilekçesi üzerine Adalet Bakanlığı'nca önce soruşturma, daha sonra da kovuşturma izni verildiği, Ordu Cumhuriyet Başsavcılığının Avukatlık Yasası'nın 59. maddesinin 2. fıkrasının amir hükmü uyarınca iddianame düzenleyerek yetkili mahkemeden son soruşturmanın açılmasına karar verilmesini istediği görülmektedir. Avukatlık Yasası'nın 59. maddesinde belirtilen iddianamenin, Ceza Yargılama Yasası'nın 170. maddesi kapsamında bir iddianame olarak değerlendirilip değerlendirilemeyeceğinin ön sorun olarak irdelenmesi gerekmektedir. Avukatlık Yasası'nın 59. maddesi uyarınca düzenlenen iddianame, dava açan belge niteliğinde değildir. Bu husus, anılan yasa maddesinin son fıkrasında açık biçimde belirtilmiştir. Avukatlık Yasası'na göre dava açan belge, son soruşturmanın açılması kararıdır. Bu karar verildikten sonra kovuşturma aşaması ve yargılama başlayacaktır.
 Avukatlık Yasası'nın 59. maddesindeki iddianame, şüpheli hakkında yargılama yapılmasını sağlayacak nitelikte bir belge olmadığından, CYY'nin 174/1-a maddesi gereğince iadesine de karar verilemeyecektir.
@@ -44,6 +50,8 @@ Ordu Ağır Ceza Mahkemesi'nin dosya içerisinde bulunan veya sonradan toplayaca
 Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce yapılan açıklamalar ışığında yerinde görüldüğünden, görevliye hakaret suçundan şüpheli Cevat hakkında düzenlenen iddianamenin iadesi kararına karşı yapılan itirazın reddine ilişkin, Giresun Ağır Ceza Mahkemesi'nce verilip kesinleşen 06.03.2008 tarih ve 2008/185 sayılı kararın, 5271 sayılı CYY'nin 309. maddesi uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2007/7446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842503800)
 
 Davacı, 24.1.2003 tarihli sözleşme ile davalının vekilliğini üstlendiğini, ... 3.Asliye Hukuk Mahkemesinin 2003/98 E. sayılı dosyası ile davalının eşi ... aleyhine boşanma davası açtığını, ancak davayı takip ettiği sırada 2.6.2003 tarihinde davalı tarafından haksız olarak azledildiğini ileri sürerek, sözleşme gereğince kararlaştırılan 75.000.000.000 TL vekalet ücreti alacağının azil tarihinden itibaren faizi ile birlikte ödetilmesine karar verilmesini istemiştir.
 

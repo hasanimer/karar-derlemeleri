@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2019/131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471494600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ticaret kredi borçlusu davalı ... Tekstil Dış Tic. Ltd.
 
 …
@@ -52,6 +54,8 @@ Bu sebeple bankacı bilirkişilerin 26/07/2012 tarihli kredi genel sözleşmesin
 
 ## İstanbul BAM 16. HD 2018/1403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408377800)
+
 03.07.2016 tarihli bilirkişi raporunda, "sözleşmede gösterilen kefalet limitinin 2.000.000 TL olduğu, temerrüt tarihi itibarıyla hesaplanan asıl borç toplamının 1.223.552,79 TL olduğu, dolayısıyla asıl borç kefaletten daha az olduğundan, davalı borçlu kefillerin borcun tamamından tahsilde tekerrür olmamak kaydıyla sorumlu olduğu, ...ve kredilerden davalı şirket hariç, diğer davalıların sorumlu olduğu miktarın 1.300.210,54 TL olduğu davalı kredi lehdarı ...Şirketinin sorumlu olduğu miktarın 300.210,54 TL olduğu, ...i'nin TBK 584.maddesi kapsamında, kefalet akdi sıhhat koşulları teşekkül etmediğinden bu kısmen kefaleten borçtan sorumlu olmadığı" görüşü açıklanmıştır.
 
 26.102016 tarihli ek raporda ise, "sözleşmenin 5.3 maddesi gereği davalı ...Şirketinin adres değişikliğini noter aracılığıyla hemen davacıya bildirimemesi nedeniyle kat ihtarında bir usulsüzlük bulunamadığı, kat ihtarına karşı davalının iadeli-taahhütlü posta ile itiraz edilmiş oluşu nedeniyle alacağının kesinleşmemiş sayılabileceği, takip tarihi itibariyla alacak miktarının, 18.07.2014 tarihinde yapılan 500.000 TL'lik ödeme düşüldükten ve 18.11.2014 itibariyla banka kaynağına dönüşen....bank kredisi ve faiz ve vergiler, masraflar dikkate alındıktan sonra 959.817,94 TL olduğu görüşü açıklanmıştır.
@@ -64,6 +68,8 @@ Mahkeme 08.12.2016 tarihinde, "davalı ... hakkındaki davanın reddine, davalı
 Yukarıda açıklanan gerekçe ile, 6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2018/749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417825900)
 
 Davacı vekili, müvekkili banka ile davalı şirket arasında akdedilen genel kredi sözleşmesinde diğer davalının müşterek borçlu müteselsil kefil sıfatıyla yer aldığını, kredi sözleşmesi uyarınca kredi kullandırıldığını, borcun ödenmemesi üzerine hesabın kat edilerek borçlulara ihtarname keşide edildiğini, alacağın tahsili için davalılar aleyhine girişilen icra takibine itiraz sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -85,6 +91,8 @@ Hal böyle olunca, davacının davalı asıl borçlu şirket ile akdettiği her 
 HMK'nun 353/1.a.6. maddesi uyarınca, İlk Derece Mahkemesinin kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2018/614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405270600)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; alacağın ipotekle teminat altına alınmış olduğundan ihtiyati haciz talebinin reddine oyçokluğu ile karar verilmiştir.
 

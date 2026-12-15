@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/1920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977384100)
+
 Şirketinin davalı şirketten almış olduğu ve alacağı petrol ürünlerinin bedelleri, krediler ariyeten almış olduğu teçhizat ve mevcut veya akdedilecek sözleşmedeki hükümler, şartı cezalar ve alacakların faizleri dahil her ne sebep ve suretle olursa borçlu bulunduğu ve ileride borçlanacağı meblağların azami 100.000,00 TL kısmının teminatını teşkil etmek üzere %10 faizi, fekki şirket tarafından bildirilinceye kadar süreli olmak üzere ayrıca ipotek verenin ipotek limiti tutarında müşterek müteselsil borçlu ve kefil olarak davacı adına kayıtlı taşınmaz üzerinde ikinci derecede ipotek tesis edilmesini kabul ve taahhüt etmiş olduğunun belirtildiği, dava dışı bayi ... Ltd şirketi tarafından davalı şirkete, Kadıköy ...
 Noterliğinde düzenlenen 31.08.2012 tarihli ihtarname gönderilerek, 17.12.2009 tarihli bayilik sözleşmesinin tek taraflı olarak feshedildiği, teminat olarak verilen çeklerin iadesinin talep edildiği, ihtarname içeriğinde ,davalı şirketin taahhüt ettiği vadeli satışları yerine getirmediği, şirketin satışlarını yerine getirememesi nedeniyle zor durumda kaldığı, bu durumun 06.01.2012 tarihli ihtarname ile belirtildiği, ayrıca şirkete verilen boş çeklerin mal teslimi olmamasına rağmen davalı şirket tarafından kredi faaliyetleri için kullanıldığı, bu nedenle şirketin bankalar nezdindeki ticari kredileri ve faaliyetlerinin olumsuz etki ettiği belirtilerek 7 gün içinde 6 adet çekin iade edilmesi ve teminat olarak verilen taşınmaz üzerindeki ipoteğin kaldırılması, bu şartlarla şirkete olan 30.676,01 TL ticari borcun ödenerek tüm ticari faaliyetlerin sonlandırılmak istenildiğinin belirtildiği, dava dışı bayi tarafından davalı şirkete gönderilen 06.01.2012 tarihli ihtarnamede, 17.12.2009 tarihli bayilik sözleşmesine istinaden teminat amacıyla verilen çeklerin teslim alındığı, çeklerin iade edilmesinin gerektiği, bayilik sözleşmesine aykırı olarak mal verilmesinin kesilmiş olduğu şirketin
 sözleşmeye güvenerek birçok iş aldığı, mal verilmesinin kesilmesinden sonra malların zamanında teslim edilemediği, ticari itibarının zedelendiği hususlarına yer verilerek 7 adet çekin tesliminin belirtildiği, davalı şirket tarafından, dava dışı bayi ...
@@ -34,6 +36,8 @@ Esas sayılı dosyasında 20.02.2014 tarihinde dava dışı bayi ve davalı hakk
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2023/1527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964409900)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili banka ile kurulmuş kredi ilişkisinden kaynaklanan borçların teminatının ipotekli taşınmazın oluşturması ve işbu taşınmaz hakkında yapılmış bir takipten dolayı müvekkil bankanın tazminata hükmedilmesi talebi hukuken mümkün olmadığını, ipoteğin teminatını oluşturduğu borcun ödendiği yönündeki iddia gerçek dışı olduğunu belirterek davanın reddini talep etmiştir.
 
@@ -54,6 +58,8 @@ Taraf vekillerinin istinaf başvurusunun ayrı ayrı HMK'nın 353/(1)-b.1 maddes
 
 ## İstanbul BAM 13. HD 2023/1492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941874000)
+
 Mahkemece tapu sicil müdürlüğünden eksiksiz ipotek resmi senedi örneği getirtilerek, ipotekle teminat altına alınan alacağın kapsamı bu senede göre değerlendirilmek gerekirken, taraflarca dosyaya sunulan, ıslak imzalı aslı gibidir şerhi içermeyen fotokopi belge üzerinden sonuca gidilmesi hatalı olmuştur.Asıl davaya yönelik mahkeme kabulüne göre de, asıl davanın menfi tespit değil, ipoteğin fekki istemine ilişkin olduğu, mahkemenin hükme dayanak aldığı yevmiye tarihi ve numarası içeren ipotek senedine göre; dava dışı ... Şirketi'nin müşterek borçlu müteselsil kefil sıfatıyla açılmış veya açılacak olan bilcümle kredilerden dolayı doğmuş veya doğacak bütün borçlarının teminatını teşkil etmek ve fekki banka tarafından bildirilinceye dek devam etmek üzere banka lehine ipotek tesis edildiği, bankacı bilirkişilerden alınan ve dosya üzerinden tanzim edilen iki ayrı raporda da ... Şirketi'nin bankaya kredi borcu bulunmadığının bildirildiği, ancak raporların her ikisinin de ipoteğin fekki koşullarının oluşup oluşmadığını tespite yeterli veri içermediği anlaşılmış olup, mahkemece bankanın ticari defter ve kayıtları üzerinde bankacı bilirkişiye inceleme yaptırılarak, dava dışı ...
 Şirketi'nin, muaccel borcu bulunmasa dahi, banka ile devam eden bir genel kredi ilişkisi olup olmadığının, yine banka ile müteselsil borçlu veya müteselsil kefil sıfatıyla devam eden bir kefalet ilişkisi bulunup bulunmadığının tespiti gerekirken, şirketin bankaya kredi borcu bulunmadığından bahisle, eksik inceleme ile ipoteğin fekkine karar verilmiş olması yerinde olmamıştır. Mahkemece karar başlığına birleşen dava bilgilerinin yazılmadığı, bu eksikliğin 6100 Sayılı Kanunun, hükmün kapsamına ilişkin 297. maddesinin birinci fıkrasının a ve b bentlerine aykırı olduğu anlaşılmış olup, bu husus eleştirilmekle yetinilmiştir.
 
@@ -62,6 +68,8 @@ Mahkemece tapu sicil müdürlüğünden eksiksiz ipotek resmi senedi örneği ge
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl davada davalı birleşen davada davacı vekilinin, asıl ve birleşen davaya yönelik istinaf başvurusunun KABULÜ ile; İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 12/01/2021 tarih ve 2017/794 Esas - 2021/20 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939834200)
 
 Mahkemece 01/01/2022 tarihli karar ile dilekçeye ekli taraflar arasında imzalanan Genel Kredi Sözleşmesi ve ihtarname sureti incelenmekle; borcun vadesinde ödenmediği, alacağın rehinle temin olunmadığı anlaşıldığından, talebin kabulü ile 167.552.334,09 TL alacağın temini için yukarıda adı geçen borçluların menkul, gayrimenkul mal varlığı ile üçüncü şahıslardaki hak ve alacaklarından haczi kabil ve borca yeter miktardaki kesiminin İİK nun 257/1 maddesi uyarınca ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
@@ -74,6 +82,8 @@ Dosya kapsamında bulunan ipotek resmi senetlerinin incelenmesinde, söz konusu 
 İhtiyati hacize itiraz eden vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880213000)
 
 Davalı vekili cevap dilekçesinde özetle;müvekkili bankanın ... Şubesi nezdinde, ... lehine genel kredi sözleşmelerine ticari hesap ve business ticari kart hesabı, borçlu cari hesabı, doğrudan borçlandırma hesabı açıldığını ve krediler kullandırıldığını, davacı ...
 
@@ -89,6 +99,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 07/11/2022 tari
 
 ## İstanbul BAM 13. HD 2022/1386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815273800)
+
 A.Ş ye verilen teminat mektubu esas Borçlu Şirket ile muhatap şirket arasında yapılan inşaat sözleşmesine dayandığını, inşaat Sözleşmesine göre ise, teminatın nakde çevrilmesinin ön koşulu yüklenicinin edimini yerine getirmesi koşuluna bağlı olup, yüklenici edimini sözleşmeye uygun yerine getirmediğinden tahsil kabiliyeti olmadığını, bu bakımdan alacak likit olmadığından davaya konu takip talebi yoluyla takip edilemeyeceğini, henüz nakde çevrilmemiş teminat mektupları ve akreditif bedellerinin depo edilmesine ilişkin talebin ise yerleşmiş yargı kararlarına göre hukuki dayanağı olmadığını, (19. HD 21.9.2004, 293/8986 (Deynekli/Kısa s.738); 19. HD 2.7.2001, 1147/5122 (Uyar, c.3, s.4363-4364).
 Ayrıca dava istemlerinden bir diğeri olan henüz tazmin edilmeyen mektup bedellerinin depo edilmesinin borçlusu müvekkilleri değil, lehine teminat mektubu verilen ve kontrgarantiyi amir sıfatıyla imzalayan kredi borçlusu olduğunu, bu hususun incelenmediğini,Esas borçlunun borcunu ödeyemez duruma düşmesinde alacaklı kusurunun bulunup bulunmadığının, bir başka deyişle, hukuki geçerli bir temerrüdün gerçekleşip gerçekleşmediğinin kefiller açısından değerlendirilmeksizin TBK 20-25 hükümleri uyarınca geçerli olmayan sözleşme maddelerini esas alarak müvekkillerinin sorumlu tutulması hukuka aykırı olduğunu, Müvekkilleri Genel Kredi Sözleşmesi maddeleri uyarınca müşterek borçlu müteselsil kefil kabul edildiği fakat davacı talebinin, Alacaklının Kefilin Güvencelerine TBK’nun 592 Maddesindeki özen yükümlülüğünü gösterip göstermediği açısından, değerlendirilmediğini, Açıklanan fer’i nitelikteki kefalet Kefile, borçlunun alacaklıya karşı ileri sürebileceği bütün def’ileri, alacaklıya karşı ileri sürme hakkını vereceğini, (TBK 591 m.f.1) ayrıca alacaklıya karşı TBK’nun 592.
 
@@ -100,6 +112,8 @@ P.) BK 592/1. maddeye göre alacaklı, kefalet sırasında var olan veya daha so
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... terekesi tasfiye memurunun istinaf başvurusunun 6100 sayılı HMK' nın 352 maddesi gereğince USULDEN REDDİNE,2-Davalılar ..., ..., ..., ..., ..., ... Tic. Ltd. Şti., ...Tic. A.Ş. vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2021/1395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690355400)
 
 Dava, ipoteğin kaldırılması istemine ilişkindir.
 
@@ -113,12 +127,16 @@ Karşıyaka Asliye Ticaret Mahkemesi’nce verilen 06/03/2020 tarih ve 2019/380 
 
 ## İstanbul BAM 14. HD 2020/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579996500)
+
 Mahkemece banka kayıtları üzerinde yapılan inceleme sonucu alındığı anlaşılan bilirkişi rapor içeriğinde de işaret edildiği üzere, banka tarafından tahsil kabiliyeti yüksek çeklerin kredi lehtarı şirkete iade edilip, tahsil kabiliyeti olmayan çeklerin alındığına dair herhangi bir kayda rastlanılmadığı, bu hususun iddia eden davalı yanca kanıtlanmadığı da gözetildiğinde, davalı vekilinin, müvekkilinin şirket ortaklığından ayrıldığı tarih itibariyle mevcut kredi borcunun teminat olarak verilen çeklerle karşılandığı, TBK 592. maddesi kapsamında davacı banka tarafından borcun çoğalmasına sebep olunup, kefilin sorumluluğunun arttırıldığının kabulü gerekeceği yönündeki istinaf nedeni yerinde görülmemiştir.Yukarıda davacı vekilinin istinaf başvurusu kapsamında yapılan inceleme ile ulaşılan sonuç doğrultusunda, davalı vekilinin davacı banka tarafından, müvekklince kefillikten feragat edildikten sonra şirkete kredi kullandırılmasında kötü niyet olup, bu nedenle müvekkilinin kredi borcundan sorumlu tutulmaması gerektiği yönündeki istinaf nedeni yerinde görülmemiştir.Davacının takip konusu alacağı kredi borcunun tahsiline ilişkin olup, likit alacak olmakla, kabul edilen tutar yönünden davacı
 lehine İİK 67. maddesi uyarınca inkar tazminatı verilmesi gerekeceğinden, davalı vekilinin aksi yöndeki istinaf başvuru nedeni de yerinde değildir.Bu açıklamalar ışığında davalı vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine, davacı vekilinin istinaf başvurusunun ise kısmen kabulü ile HMK 353/1-b2 maddesi uyarınca istinafa konu kararın kaldırılarak; davanın kısmen kabulüne dair aşağıdaki hüküm verilmiştir.
 
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine; davacı vekilinin istinaf başvurusunun ise HMK'nın 353/1.b.2. maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararın kaldırılarak işin esası hakkında Dairemizce yeniden hüküm verilmesine …
 
 ## İstanbul BAM 14. HD 2019/1608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555960800)
 
 Dava, davalı asıl kredi borçlusu .... A.Ş. ile banka arasındaki kredi sözleşmeleri kapsamında verilen teminat mektuplarının nakde çevrilmesi sürecinde, banka tarafından ödenen komisyon bedeli, gecikme faizi ile yargılama giderinin tahsili için asıl borçlu ve müteselsil kefiller aleyhine başlatılan ilamsız icra takibine vaki itirazın İİK'nın 67. maddesi uyarınca iptali ve icra inkar tazminatının tahsili istemine ilişkindir. Mahkemece, yazılı gerekçeyle davanın kısmen kabulüne karar verilmiş, karara karşı bir kısım davalılar vekili ve davacı vekilince istinaf başvurusunda bulunulmuştur.İstinaf incelemesi HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır.
 Bir kısım davalılar ... vekili ... tarafından 30.04.2018 tarihli davacı tarafça müvekkilleri aleyhine sunulan istinaf talebine cevap dilekçesi sunulduğu, dilekçe içeriğinde zaman aşımı ve hak düşürücü süreler yönünden tüm davalılar vekillerince yapılan itirazların resen dikkate alınıp değerlendirilmesi istenilmişse de; söz konusu dilekçenin konu bölümünde davacı istinaf dilekçesine cevap dilekçesi olarak belirtildiği, ayrıca istinaf harcı da yatırılmadığı dikkate alınarak, söz konusu dilekçenin davacı istinafına cevap dilekçesi olarak kabulü gerekmiş, ayrıca istinaf başvuru dilekçesi olarak değerlendirilmemiştir. Davacı tarafından dava konusu alacağa dayanak Pakistan Hükümetine verilen teminat mektubu bedelinin, asıl kredi borçlusunun başvurusu sonucu, mahkemece verilen ihtiyati tedbir kararı kapsamında ödenmediği anlaşılmaktadır. Bu durumun asıl borçlunun tedbir kararı talep etmesinden kaynaklanmış olması nedeniyle, davacının ilk talepte teminat mektubu ödemesinin yapılmayarak kefillerin durumunun ağırlaştırıldığı yönündeki bir kısım davalılar vekilinin istinaf başvurusu yerinde görülmemiştir.
@@ -132,6 +150,8 @@ Yine bilirkişi raporunda işaret edildiği üzere davacının takipte istediği
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 12. HD 2018/523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407664900)
 
 TBK 592. Maddesi gereği alacaklının kefilin durumunu ağırlaştırmadan kaçınma yükümlülüğü vardır. Kefil teminatların elden çıkması nispetinde uğradığı zarar ve ziyanı alacaklıdan talep edebileecği gibi ,bu zarar ve ziyanı bir defi olarak da ileri sürebilir. O nispette alacaklıya ödemeden kaçınabilir.Bu yükümlülük çerçevesinde alacaklının sadece belli işlemlerden kaçınmakla kalmayıp bazı müspet eylemlerde de bulunması gerekir. Teminatı saklama bakımından alacaklının bir vekil gibi özen göstermesi gerekir. Somut olayda alacaklının ... Şirketinden aldığı teminat senetleri ile ilgili olarak zamanında ihtiyati haciz talep etmediği,ihtiyati haciz kararını zamanında icraya koymadığı dava dışı şirketin taşınmazlarını kaçırmasına sebebiyet vermek suretiyle kefilin zararına hareket ettiği gerekçesi ile "senet bedelleri tutarında "menfi tespit davası açıldığı menfi tespit davasının itiraza konu edilmeyen davacının istinaf dilekçesinde açıkça beyan ettiği üzere İstanbul ....
 İcra Dairesinin ... esas sayılı dosyasında itiraz etmediği 123.000-TL lik borç için menfi tespit davası açtığı , TBK 592. maddesine göre dava açmakta hukuki yararı bulunduğu gibi takibin kesinleşmesi takip hukuku açısından geçerli olup maddi hukuk açısından davacının davalıya borçlu olduğunu göstermediği, takip kesinleşse bile kesinleşen takibe konu borç yönünden menfi tespit davası açılmasına engel bir durum bulunmadığı, davacının elde ki davayı açmakta hukuki yararı olduğu anlaşılmakla; ilk derece mahkemesinin davanın usulden reddine ilişkin kararında isabet bulunmadığından kararın kaldırılarak iddia ve savunma çerçevesinde davanın taraflarınca gösterilen deliller toplanarak ve davanın esası ilgili olarak yargılama yapılarak sonucuna göre bir karar verilmek üzere dosyanın ilk derece mahkemesine iadesine karar vermek gerekmiştir.

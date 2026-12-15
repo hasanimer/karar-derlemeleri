@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2017/1473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353639400)
+
 Davacı vekili; müvekkilinin davalı kooperatife üye olduğunu, kooperatif yönetim kurulunca alınan kararla peşin ödemeli ortak olduğunu ve kendisine bitmemiş dairesi için 2007 Ocak ayından başlamak üzere aylık 300,00 TL kira ödemesi yapılmasına karar verildiğini, buna rağmen davalı kooperatif yönetim kurulunca müvekkiline 20.08.2012 tarihinde, 21.02.2010 tarihli genel kurul kararı çerçevesinde dairenin maliyet bedelinin 100.000,00 TL olduğunu ve bakiye 77.000,00 TL borcu olduğunu ve ödenmesinin talep edildiğini ileri sürerek, müvekkilinin 77.000,00 TL borçlu olmadığının tespiti ile kooperatif yönetim kurulunun 22.08.2006 tarihli kararı gereğince 2007 yılı Ağustos ayından başlamak üzere aylık 300,00 TL kira ödemesinin yönetim kurulu kararı çerçevesinde 2008 yılı günün koşullarına göre belirlenecek kiranın belirsiz alacak davası olarak şimdilik ve fazlaya ilişkin talep ve dava hakkı saklı kalmak kaydıyla 1.500,00 TL'nin davalı kooperatiften yasal faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif vekili, yönetim kurulunun kooperatif bünyesine peşin ödemeli ortak alma ve kira ödemesi kararlaştırma yetkisinin genel kurulca verilmesi gerektiğini, böyle bir yetkinin yönetim kuruluna verilmediğini ve eşitlik ilkesi gereği açılan davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2016/2438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237360100)
+
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, asıl davada davacının davalı kooperatifin üyesi olduğuna dair Yargıtay denetiminden geçerek kesinleşmiş mahkeme kararı bulunduğu, o tarihte davalı kooperatif ferdileşmeye geçmediğinden tapu kaydının tesciline dair mahkemece karar verilemediği, sonraki tarihlerde ferdileşme işleminin tamamlandığı, tescil için herhangi bir engelin kalmadığı, kesinleşmiş mahkeme kararına muhalif karar verilemeyeceği, ancak iyiniyetli üçüncü kişi konumundaki birleştirilen dosyanın davacısı ...'ın, her ne kadar iyiniyetli olsa da aynı taşınmaz için iki ayrı tescil kararı verilemeyeceğinden tescil talebinin reddinin gerektiği, günün rayiç bedeli üzerinden davalı kooperatiften maddi değerinin tahsiline yönelik talebinin ise somutlaştırılamadığı, miktar ve değerinin belirtilmediği, bu doğrultuda talebin harçlandırılmadığı gerekçesiyle, asıl davada davanın kabulü ile ....adına kayıtlı bulunan.... no'lu bağımsız bölüm şeklindeki dairesinin tapu kaydının malik hanesindeki davalı kooperatif isminin terkini ile davacı ... adına tesciline, birleşen davada davanın reddi ile davacı ...’ın davalı kooperatife yönelik maddi haklarının saklı tutulmasına karar
 verilmiştir.
 
@@ -50,6 +54,8 @@ Kural olarak, kooperatif ortağının, kendisine tahsis edilmiş olan konutun ta
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davalı vekilinin temyiz itirazlarının kabulü ile hükmün, asıl davada davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/2316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237509200)
 
 Davacı vekili, müvekkili kooperatif tarafından inşa ettirilen meskenlerden 48 adedinin işgal edildiğini, davalının 22/3 kapı numaralı meskende haksız olarak oturduğunu ileri sürerek, davalının tahliyesi ile ecrimisil alacağının tahsilini talep ve dava etmiştir.
 
@@ -71,6 +77,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2016/1774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247469900)
+
 Davacı vek. devredilen taşınmaz üzerinde hazinenin 605,64 m2 hissesinin bulunduğu, davalı kooperatifin şuyulandırılan herbir taşınmaz üzerinde hazinenin hissesi olmasına rağmen belediyeden inşaat ruhsatı aldığı, işyerlerinin anasözleşmenin 6. maddesine uygun olarak üyelerine teslim ettiği, hazinenin belediye, tapu idaresi ve davalı kooperatifin elbirliği ile devre dışı bırakıldığı, davalı kooperatif, davacı üyelerinin tapu alamaması üzerine defterdarlık makamına 29.8.2006 tarihinde müracaat ederek, kooperatifçe davacılara tahsis edilen taşınmazda bulunan hazine hissesini satın almak istediği, ancak sorunun hazinenin bedel istemesi veyahut, davalı kooperatifin trampa teklif etmesi çözülemediği, davacıların tahsis edilen hazine hissesi nedeniyle hazineye 58.500,00 TL ecrimisil ödediği, 03.01.2012 tarihinde 636.000,00 TL ödeyerek hazinenin hissesini satın aldıkları, diğer üyelerle eşit konumda olan davacı üyelerine karşı üstlendiği sorumluğunu yerine getiremediği, bozma sonrasında yapılan incelemede bozma ilamı gereği araştırılacak bir husus kalmadığı, bozma öncesi alınan bilirkişi raporlarının dosya kapsamına uygun olduğu gerekçesiyle, davanın kabulüne karar verilmiştir.
 
 …
@@ -84,6 +92,8 @@ Bu durumda, mahkemece, yukarıda anılan hususlar ve Kooperatifler Kanunu'nun 23
 SONUÇ:Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237744600)
 
 Davacı vekili, müvekkilinin davalı kooperatiften dükkan satın aldığını, tüm satış bedelini ödemesine rağmen taşınmazın müvekkiline teslim edilmediğini, başvuruların sonuçsuz kalması üzerine noterden taşınmazın tapu devri ve teslimi ile geciken ayların kirasının ödenmesi hususunda kooperatife ihtarname keşide edildiğini ancak davalının herhangi bir gecikme olmadığı yönde olumsuz cevap verdiğini, davalının teslim edimini yerine getirmemesi nedeniyle müvekkilinin zarara uğradığını, taşınmazın tesliminde 15 ay gecikildiğini, taşınmazın emsal kiralarının aylık 1.500,00 TL olduğunu ileri sürerek, fazlaya ilişkin talep ve dava hakkı saklı kalarak şimdilik 10.000,00 TL tazminatın faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -102,6 +112,8 @@ Bu itibarla, öncelikle daha önce bozma ilamında belirtilen hususlar tek tek i
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/25 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231214700)
 
 Davacı vekili, dava değerini 10.000,00 TL. göstererek, taraflar arasında 04.07.2005 tarihinde yapılan sözleşme ile müvekkilinin davalı kooperatife üyeliğinin ve kooperatif tarafından inşa edilecek sitede davacıya daire tahsisi yapılmasının kararlaştırıldığını, müvekkilinden daire bedeli karşılığı toplam 35.000,00 TL para tahsil edildiğini, inşaatın tamamlanıp hak sahiplerine daire teslim edilmiş olmasına rağmen daire teslim borcunun yerine getirilmediğini, 40.Noterliği'nin 2011/209 yevmiye numaralı ihtarnamesi ile davalı taraftan dairenin teslimi bu mümkün değil ise ödenen paranın faizi ile birlikte geri verilmesini talep edildiğini fakat davalı tarafın ihtarnameye cevap vermediğini, daireyi teslim etmediğini, parayı da ödemediğini, 3.
 
@@ -128,6 +140,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/6847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118879900)
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin üyesi olan A.... mirasçısı olduklarını, müvekkillerinin murisine kooperatif tarafından tahsis edilen 4b blok 10 nolu işyerinin murislerinin ölümünden sonra kendilerine verilmediğini, gerekçe olarak murislerinin üyeliğinin iptal edildiğinin bildirildiğini, oysa kendilerine bildirilmiş bir ihraç kararının bulunmadığını ileri sürerek, 10 no'lu işyerinin müvekkillerine teslimine, işyerini şimdiye kadar kullanamamaları nedeniyle müvekkilerinin uğradığı zarara karşılık şimdilik 2.500,00 TL'nin ve işyerinin kira gelirinden mahrum olmaları nedeniyle 6.000,00 TL kira bedelinin davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -146,6 +160,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/4524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201935200)
+
 Davacı vekili, müvekkilinin 14.07.2004 tarihinde davalı kooperatife üye olup, Ekim 2009 tarihi itibariyle kooperatif üyeliğinden istifa ettiğini, üye olduğu dönem içerisinde davalı kooperatife toplam 21.700,00 TL aidat ödemesinde bulunduğunu, ancak davalı kooperatif tarafından ödemede bulunulmadığını ve ödemelerin 3 yıl süre ile ertelendiğinin bildirildiğini, ayrıca ödemelerin ertelenmesi ile ilgili 3 yıllık sürenin de tamamlanmış olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL'nin temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, kooperatif ortaklığından ayrılan üyelerin birikmiş sermaye paylarının ve aidatlarının ödenmesinin 3 yıla kadar ertelenmesine dair genel kurul kararının mevcut olduğunu savunarak, davanın reddini istemiştir.
@@ -159,6 +175,8 @@ Ortaklardan olan aidat alacağının tahsili amacıyla işlem yapmayan yönetimi
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer karar düzeltme istemlerinin reddine, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 16.06.2014 tarih ve 1695 E., 4610 K. sayılı onama ilamı kaldırılarak, yerel mahkeme kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/3966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201883200)
 
 Davalılar vekili, davalıların toplu ödeme yaptıklarını, takibin dayanağı olan genel kurul kararının batıl olduğunu savunarak, asıl ve birleşen davanın reddini istemiştir.
 
@@ -178,6 +196,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşe
 
 ## Yargıtay 23. HD 2015/2089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202709300)
+
 Davacı vekili, müvekkilinin 20.05.2000 tarihinde davalı kooperatife üye olduğunu, B blok 3. normal kat 34 nolu dairenin verileceğinin belirtildiğini, 31.05.2001 tarihinde borcunun tamamını toplu olarak ödediğini, diğer üyelere konutların dağıtıldığını ancak davacıya konut tahsis edilmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla konutun rayiç değeri olan 25.000,00 TL'nin konutların ortaklara tahsis edildikleri tarihten itibaren faizi ile birlikte tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacının ödeme yaptığını iddia ettiği tarihten 10 yıl sonra hak iddiasında bulunduğunu, tapu kayıtlarının çıkartılmadığını, arsa sahibi ile davalı arasındaki uyuşmazlığın çözülmediğini, inşaatın tamamlanmadığını, davacının yükümlülüklerini ifa etmediğini savunarak, davanın reddini istemiştir.
@@ -195,6 +215,8 @@ Bu incelemenin sonucuna göre, davacıya tahsisi yapılan dairenin bulunduğu ve
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/2044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200792700)
 
 Davacı, davalı kooperatifin üyesi olduğunu, kooperatife olan tüm borçlarını ödemesine rağmen, on yıldır fiilen kullandığı konutun tapusunun verilmediğini ileri sürerek, davalı kooperatif adına kayıtlı bulunan 66 ada, 1 parselde kayıtlı taşınmazdan tahsisi yapılması gereken 31 no'lu dairenin tapusunun ferdileştirilerek adına tapuya kayıt ve tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -214,6 +236,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazının 
 
 ## Yargıtay 23. HD 2015/1620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199858600)
+
 Davacı vekili, asıl ve birleşen iki davada, müvekkilinin davalı kooperatif üyesi ve 7. Blok 26. numaralı işyeri sahibi olduğunu, kooperatif genel kurul kararları ile müvekkilinin dükkanının ön bahçe bölümüne tecavüz eder şekilde yeni bir yapılaşma yapıldığını, bununla haksız olarak işyerinin değerinin ve alanının küçülmesine neden olunacağını ileri sürerek, bu hususa ilişkin 27.06.2004, 30.01.2005 ve 29.01.2006 tarihli genel kurul kararlarının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -229,6 +253,8 @@ Bu durumda, mahkemece yukarıda ayrıntılı olarak izah edilen hususlar hakkın
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin asıl ve birleşen davalar açısından temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397182400)
 
 Davacı vekili, müvekkili ile davalılardan .... arasında 29.08.1995 tarihinde ...
 
@@ -248,6 +274,8 @@ Bu durumda mahkemece, kooperatif uygulamaları ve inşaat konusunda uzman bilirk
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... Sınai Ürünleri Üretim ve Paz. Tic. Ltd. Şti. vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, taraf vekillerinin temyiz itirazlarının kabulü ile hükmün, taraflar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/7179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118465900)
 
 Davacı vekili, müvekkilinin davalı kooperatifin imal ettiği, İzmir İli Konak İlçesi 31062 ada 12 parselde kayıtlı bulunan 2 no'lu dükkanı peşin bedelle satın alarak ortak olduğunu, bu işlemin 06.01.1996 tarihli genel kurulda onaylandığını, 31.05.2001 tarihinde teslimi gereken dükkanın teslim edilmediğini, 16.11.2002 tarihli protokol ile müvekkiline ait dükkanın arsa sahiplerine bırakıldığını ileri sürerek, öncelikle anılan dükkanın müvekkiline teslimine, mümkün olmaması halinde dükkan bedeli olarak şimdilik 50.000,00 TL ile dükkanın zamanında teslim edilmemesi nedeniyle 3.000,00 TL kira tazminatının tahsiline karar verilmesini talep ve dava etmiş, ıslahla kira tazminatı istemini 3.025,00 TL’ye çıkartmıştır.
 

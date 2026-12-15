@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151059400)
+
 Davalı vekili cevap dilekçesinde özetle; davalı ...'in 24/07/2016 tarihinden bu yana Sincan Ceza İnfaz Kurumunda tutuklu olduğunu, 7201 Sayılı Tebligat Kanunu'nun 19. maddesi uyarınca davalıya tebligat yapılması gerekirken; Yargıtay 12.
 
 …
@@ -60,6 +62,8 @@ ticari kredi sözleşmesinden dolayı sorumlu olmayacakları, dava basit yargıl
 
 ## Kayseri BAM 6. HD 2025/353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117457700)
+
 Davalı vekili cevap dilekçesinde özetle; davacının takip dosyasında davalıdan 2.629.234 TL alacak talep ettiğini, davalının tek ortaklı limited şirket olduğunu, şirket sahibi ...'nun 01.07.2022 tarihinde vefat ettiğini, murisin vefatı ile şirketle ilgili tüm hakların 10 yaşındaki kızı ...'ya geçtiğini, davacı şirketin sahibi ve yetkili müdürü olan ...'ın muris ...'nun kardeşi olduğunu, ...'ın uzun dönem davalı şirketin yetkili müdürlüğünü icra ettiğini, davalı şirket aleyhine yürüttüğü müdürlük görevine 10.10.2022 tarihli genel kurul ile son verildiğini, muris ...'nun vefatı sonrası şirketin varlığından haberdar olunması üzerine şirketin defter ve kayıtlarının temini hususunda birçok girişimde bulunulduğunu, uzun süre belgelerin teslim edilmediğini, o dönemde şirketin müdürü olarak görev yapan ve aynı zamanda davacı şirketin sahibi de olan ...'dan hiçbir yasal düzenlemede yer almamasına rağmen izin alınması gerektiği yönünde bildirim yapıldığını, şirkete ait defter ve kayıtların 11.10.2022 tarihinde teslim edildiğini, şirket kayıtlarında yapılan incelemelerde suç teşkil eden eylemlerin bulunduğunun tespit edildiğini ve bu amaçla Kayseri Cumhuriyet Başsavcılığına suç duyuruşunda
 bulunulduğunu, defter tesliminden önce muhasebe kayıtlarında birçok oynama yapıldığını ve davalı şirketin borçlu gibi gösterilmeye çalışıldığını, şirket defterlerinin teslimi öncesi 07.10.2022 ile 11.10.2022 tarihleri arasında şirket kayıtlarına bir kısım fatura ve senet giriş-çıkış yapıldığını, davacının alacaklı olduğunu iddia ettiği tutarların muhasebe girişlerinin de bu tarihlerde yapıldığını ve davalı şirketin borçluymuş gibi gösterildiğini, daha sonra icra takibi başlatıldığını, yapılan icra takibine adeta kılıf uydurulduğunu, bu hususun şirket kayıtları üzerinde yapılacak inceleme ile ortaya çıkacağını, küçüğe intikal eden şirketin muhasebe kayıtları ile oynanarak şirketin borçlu gösterilmeye ve küçüğün miras haklarını elde etmesinin engellenmeye çalışıldığını belirterek davanın reddine karar verilmesini mahkemeden talep etmiştir.
 
@@ -75,6 +79,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 14. HD 2025/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125051300)
+
 AŞ tarafından davacıya bilgi verildiği, davacı ve davalı şirket ile davalı gerçek kişiler arasında 15.10.2018 tarihinde "Özel Sektör Borçlanma Aracı İtfa Sözleşmesi" imzalandığı, sözleşmesinin 1.maddesinde, tarafların belirtildiği, davalı şirketin ihracatçı, davalı gerçek kişilerin kefil, davacının ise yatırımcı olarak yer aldığı ve sözleşmenin konusunun 2.maddede belirtildiği, söz konusu maddede, yatırımcının sahibi olduğu toplam 2.000.000,00 TL nominal değere sahip olan ihracatçı tarafından ihraç edilen Özel Sektör Borçlanma Aracının ana para ve birikmiş faiz tutarının sözleşmede belirlenecek ödeme planına uygun olarak ödenmesine yönelik tarafların hak ve yükümlülüklerini düzenlemeyi konu ettiği hususuna yer verildiği, devamında borçlanma aracının ödemesinin zamanında yapılmaması nedeni ile borcun yenilenmeyeceği sadece devam eden borca ilişkin yeni bir ödeme planı sunulacağı, 3.maddede tarafların yükümlülükleri başlığı ile 3.1.maddede, ihracatçının 28.09.2018 tarihinde ... aracılığı ile kamuya yapmış olduğu özel durum açıklamasında ifade ettiği üzere ihraç ettiği ve detayları verilen borçlanma aracından kaynaklanan toplam borcunun 2.000.000,00 TL'lik kısmının yatırımcıya
 ödenemediği, ihracatçı ve kefillerin yatırımcıya olan borcun sözleşme tarihi itibari ile toplam 2.000.000,00 TL tutarında olduğu, kayıtsız ve şartsız kabul, ikrar ve beyan ettikleri, 3.2.maddede, borçlanma aracının ana para itfa tarihinden fiili ödeme tarihine kadar geçecek 245 günlük süre için uygulanacak yıllık basit faiz oranının %38 oranında olacağı, alacağın vadesinde ödenmemesi ya da yatırımcı, ihracatçı veya kefiller aleyhine derhal icra takibi başlatılmakta dahil olmak üzere her türlü kanuni yola müracaat hakkını kazanacağı, yatırımcının herhangi bir ihbar/ihtara gerek kalmaksızın alacağın tahsili amacı ile ihracatçı ve kefillere karşı takiplere başvurulabileceğinin 3.4.maddede belirtildiği, 4. maddede teminat başlığı ile; ihraç edilen borçlanma aracının ana para ve birikmiş faiz tutarının vadesinde ödemesi için 2.510.137,00 TL tutarına kadar 15.10.2018 tarihinden itibaren 10 yıl süre ile tesis edilecek diğer kefaletlerden bağımsız ve münhasır olarak müştereken ve müteselsil kefil olduğu, ... ve ortağı olduğu ihracatçının müştereken ve müteselsil kefil olduğu, aynı maddenin ayrı ayrı her bir paragrafında diğer davalı gerçek kişiler yönünden de şirket ortağı olarak
 müştereken ve müteselsil kefilliklerine ilişkin kefalet limitleri, tarih ve müştereken müteselsil ifadelerinin el yazılı olmak üzere düzenlendiği, sözleşmede davalı gerçek kişilerinin her birinin şirket ortağı olarak yer aldığı, davalı şirkete ait 30.10.2018 tarihli imza sirkülerine göre, şirketin 24.08.2016 tarihinde yapılan olağan genel kurul toplantısında ,davalılardan ...'ın yönetim kurulu başkanı, ...'nin yönetim kurulu başkan yardımcısı, ...'ın yönetim kurulu üyesi, ...'ın yönetim kurulu üyesi olarak üç yıl süre ile görevlendirildikleri, imza yetkilerine ilişkin düzenlemeye yer verildiği, sicil bilgilerine göre yönetim kurulu üyelerinin sözleşme tarihinde yönetim kurulu üyeliklerinin ve şirket ortaklıklarının mevcut olduğu, ...
@@ -87,6 +93,8 @@ AŞ'de bulunan davacıya ait hesap durumuna göre 12.09.2019 tarihinde itfa stop
 HÜKÜM:Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.2 hükmü uyarınca davalıl gerçek kişiler vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının vekalet ücreti yönünden düzeltilmek üzere kaldırılmasına …
 
 ## Ankara BAM 21. HD 2025/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130412700)
 
 Davacı vekili dava dilekçesinde özetle; davacı banka ile borçlu ... Mobilya Pazarlama San. ve Tic. A.Ş. arasında 02/02/2015 tarihli 1.500.000,00 TL ve 22/05/2018 tarihli 4.000.000,00 TL tutarlı genel kredi sözleşmeleri imzalanıp kredi kullandırıldığını, diğer davalıların müteselsil kefil olarak sözleşmeleri imzaladıklarını, kredinin zamanında ödenmemesi nedeniyle davalılar hakkında, Ankara 9.
 
@@ -113,6 +121,8 @@ sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130436400)
+
 Mahkemece; Hesap ekstrelerinde yapılan incelemede 07/03/2011 tarihinde ... şirketinden alınan yakıtlar için DBS kredisi kullanılmaya başlandığı ve son faturanın 07/06/2018 tarihinde düzenlendiği, bu tarihe kadar yapılan çok sayıda alımda hesap bakiyesi yeterli olmadığından krediden karşılanmak suretiyle ödemenin yapıldığı, kredi hesabına 188,00-TL ve 381,00-TL olarak davacı tarafça iki ödeme yapıldığı, ödeme sonrası kredi hesap bakiyesinin 8.816,95-TL ve 31/12/2018 tarihinde hesap kat sonrası asıl alacak, faiz ve BSMV toplamının 9.625,13-TL olduğunun, davalı alacağı ise 15.386,47-TL bilirkişi tarafından hesaplandığı, davacı ... tarafından kefalet sözleşmesindeki yazıların kendisine ait olmadığı iddiası üzerine yapılan bilirkişi incelemesinde iddianın doğru olduğu anlaşılmışsa da sözleşme eski Borçlar Kanunu döneminde imzalanmış olduğundan kefalet sözleşmesinin geçerli olduğunun anlaşıldığı gerekçesiyle; "davanın reddine" ilişkin karar verilmiş, karara karşı davacılar tarafından istinaf kanun yoluna başvurulmuştr.
 
 …
@@ -133,6 +143,8 @@ yukarıda belirtilen söz konusu alacağın karşılığını teşkil ettiği a�
 Davacılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118897000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi kararında; "Dava, genel kredi sözleşmesine ilişkin kefaletin sahteliği iddiasına dayalı menfi tespit istemine ilişkindir. Mahkememizce bankacı bilirkişiden alınan raporda; davaya konu İstanbul ...
 
@@ -158,6 +170,8 @@ Dosya kapsamı itibariyle davalının davaya konu edilen genel kredi sözleşmes
 
 ## İstanbul BAM 44. HD 2025/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108817700)
+
 Bank Amasya Şubesi ... seri numaralı 07/08/2024 keşide tarihli 200.000,00 TL bedelli çekin talep edene faturaya bağlı alacağın ödeme aracı olarak tevdii edildiği, söz konusu çekin keşidecisinin Life Tarım şirketi, lehtarının ... olduğu sırasıyla lehtar , ..., ve ... tarafından ciro edildiği , muhata ibrazında çekin keşideci imzası tutmadığından işlem yapılmadığı , itiraz eden borçlunun faktoring sözleşmesinde taraf veya müteselsil kefil sıfatı bulunmadığı görülmektedir. Çekten kaynaklanan borcun alacaklısı borçlunun yerleşim yerinde, birden fazla borçlu bulunması halinde borçlulardan birinin yerleşim yerinde, çekin keşide yerinde, ödeme yerinde ihtiyati haciz talebinde bulunabilir. Öte yandan, HMK nun 17. maddesinde yer alan yasal düzenleme ile tacirler veya kamu tüzel kişileri aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında bir veya birden fazla mahkemeyi sözleşmeyle yetkili kılabilirler. Taraflarca aksi kararlaştırılmadıkça dava sadece sözleşmeyle belirlenen bu mahkemelerde açılır. HMK nun 7/1. maddesine göre, davalı birden fazla ise dava, bunlardan birinin yerleşim yeri mahkemesinde açılabilir.
 Somut olayda, mahkemece talebin dayanağı olan Faktoring sözleşmesindeki çeşitli hükümler başlıklı 25 . maddesinde İstanbul mahkemelerinin yetkili olacağının düzenlendiği gerekçesiyle borçlulardan ...'ın yetki itirazının reddine karar verilmiş ise de, itiraz eden borçlunun talebin dayanağı olan çekin lehtarı olduğu, karara esas sözleşmenin tarafı ve kefili olmadığı, borçlunun tarafı olmadığı sözleşmedeki yetki kaydının kendisini bağlamayacağı, borçluların hiç birinin adresinin İstanbul olmadığı, dolayısıyla İstanbul mahkemelerinin sözleşmedeki yetki kaydı gereği sözleşmenin tarafı ...Ltd.
 
@@ -166,6 +180,8 @@ Somut olayda, mahkemece talebin dayanağı olan Faktoring sözleşmesindeki çe�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- İtiraz eden vekilinin istinaf isteminin KABULÜ ile,2- İstanbul 7. Asliye Ticaret Mahkemesinin 2024/1666 D.İş sayılı 14.10.2024 tarihli ek kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/63 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107464000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı ...'in dava dışı banka ile 30.000,00 TL limitli genel kredi sözleşmesine dayalı olarak 03/08/2017 tarihinde 9.250,00 TL'yi ticari kredi kullandığı, banka tarafından kefalet ilişkisine binaen davacı-kefilin hesabından 8.000,00 TL kredi borcuna mahsup yapıldığı, söz konusu bedelin faizi ile birlikte toplam 8.230,79 TL olarak davacı yanca davalıya rücu edilebileceği anlaşılmakla davanın kabulü ile, Çine İcra Müdürlüğü'nün 2020/54 takip sayılı dosyasına davalı tarafından yapılan itirazın iptali ile takibin kaldığı yerden devamına, asıl alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 

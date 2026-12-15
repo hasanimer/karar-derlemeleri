@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2011/652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055321100)
+
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine itirazın iptali ve %40 tazminat isteğine ilişkindir.
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda (2) ve (3) No’lu bentte açıklanan nedenlerle hükmün BOZU
 
 ## Yargıtay 13. HD 2010/9305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778953000)
+
 Davacı dava dışı ...'in davalı ile yaptığı 1.5.2004-31.12.2004 dönemini kapsayan kira sözleşmesine kefil olduğunu, kira sözleşmesinin kefil olunan dönemin bittiği halde yenilenen dönem için de sorumluluğu uzatılarak ödenmeyen kira alacaklarının kendisinden de talep edildiğini bildirerek borçlu olmadığının tesbitine karar verilmesini talep etmiştir.
 
 Davalı davanın reddini dilemiştir.
@@ -54,12 +58,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 6. HD 2010/2417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629532400)
+
 Takibe dayanak yapılan ve karara esas alınan 01.07.2004 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davalılardan ... icra müdürlüğüne yapmış olduğu itirazında kefil sıfatıyla sorumluluğun bir yıl olduğunu savunmuştur. Borçlar Kanununun kefaleti düzenleyen 483 ve takip eden maddeleri gereğince kefilin sorumlu tutulabilmesi için süre ve miktar itibariyle sorumluluk kapsam ve sınırını bilmesi veya bilebilecek durumda olması gerekmektedir. Taraflar arasında uyuşmazlık konusu olmayan anılan sözleşmesinin kefalete ilişkin 9. maddesinde, kefilin müşterek ve müteselsil kefil olduğu ve kefaletin ilk kira dönemi ve devam eden dönemler için devam edeceği kararlaştırılmıştır. Ancak, kefilin sorumlu olabilmesi için kefalet süresinin belirli olması ve kira miktarının da belirli ve muayyen olması gerekir. Nitekim Yargıtay Hukuk Genel Kurulu'nun 22.03.2006 gün ve 2006/6-78 Esas, 2006/88 Karar sayılı kararları da bu doğrultudadır. Sözleşmede müteselsil kefilin uzayan kira dönemindeki sorumlu olduğu süre ve miktar belli ve muayyen olmadığından kefilin sorumlu tutulması mümkün değildir.
 Bu durumda mahkemece, kefil yönünden istemin reddine karar verilmesi gerekirken, kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
 
 SONUÇ: Yukarıda yazılı nedenlerle davalı ...'nun temyiz itirazlarının kabulü ile kararın müteselsil kefil ... yönünden BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine 04.03.2010 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 19. HD 2009/9718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886985500)
 
 Dava, kredi kartı üyelik sözleşmesine kefil sıfatıyla imza koyan davalının, ödeme emrine itirazının iptali istemine ilişkindir.
 

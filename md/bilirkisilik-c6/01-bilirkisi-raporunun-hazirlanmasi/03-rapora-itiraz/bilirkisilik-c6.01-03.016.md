@@ -47,6 +47,8 @@ Ankara Batı Asliye Ticaret Mahkemesi'nin 01/06/2022 tarih 2021/659 Esas 2022/50
 
 ## İstanbul BAM 13. HD 2025/1235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160846700)
+
 Davalı vekili cevap dilekçesinde özetle; Davacının, ... Elekt.
 
 …
@@ -63,6 +65,8 @@ Dava, satım sözleşmesi uyarınca ödenen bedellerin, sözleşme konusu jenera
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2025/1056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173933900)
 
 Davacı vekili; taraflar arasında Ağrı Suçatağı 300 Yataklı Devlet Hastanesi İnşaatı Yapım işi sözleşmesi düzenlendiğini, davalı şirket işçilerinden ...'nın işçilik alacaklarının tahsili amacıyla davacı aleyhine açtığı Ağrı 1.
 
@@ -84,6 +88,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince es
 
 ## İstanbul BAM 3. HD 2025/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131102500)
+
 Seçenek kısmında da belirtildiği üzere yapılan ödemelerin fatura tarihinden önce tahakkuk eden alacakla mahsup edilmesi gerektiği kanaatine varılmış davacının icra takip öncesi faiz talebi var ise de, davalının ödemekle yükümlü bulunduğu gecikme faizini oluşturan genel kurul kararına davalı katılmışsa karar tarihi, kararın alındığı toplantıya katılmamışsa bu kararın veya işletme projesinin kendisine tebliğ edildiği veyahut başka bir biçimde borcunu öğrendiği tarih esas alınmak suretiyle 6098 sayılı Türk Borçlar Kanununun 120. maddesine göre temerrüt faizi hesaplanması gerektiğinden davalının takip tarihi öncesi temerrüde düşürüldüğü anlaşılamadığından faiz yönünden talep red edildiği,borcun ödendiğine ilişkin ispat külfetinin davalı tarafa geçtiği ancak davalı yanın bu hususta dosyaya bir delil sunmadığı anlaşılmakla; davalının yapmış olduğu itirazın bilirkişi raporunda belirtilen alacak miktarı gözetilerek iptaline, takibin kaldığı yerden devamına, alacak yerleşik içtihatlar gereği likit bir alacak olarak kabul edildiğinden İİK md.67 gereğince icra inkar tazminatına karar verilmesi gerektiği gerekçesi ile;
 "Davacının davasının KISMEN KABULÜ ile, 1-Davalı tarafından Çorlu İcra Müdürlüğü'nün ... İcra sayılı dosyasında yapmış olduğu itirazının iptali ile icra takibinin 287.875,75 TL asıl alacak üzerinden devamına, fazlaya ilişkin istemin reddine, 2-İtirazın iptaline ve takibin devamına karar verilen hükmolunan alacağın %20'si oranında (57.575,15 TL) icra inkar tazminatının davalıdan alınarak davacıya verilmesine" karar vermiştir. Kararı davalı vekili istinaf etmiştir.İstinaf dilekçesinde; OSB de kiracı olan davalı hakkında atık deşarj bedelinin yönetim kurulu tarafından belirlenebileceği,genel kurul tarafından bu konuda karar alınamayacağı,kiracılar ile katılımcıların atıksu giderlerine katılıma ilişkin yükümlülüklerinin kim tarafından ve nasıl belirleneceği OSB Kanunu'nun 66/7.
 
@@ -91,6 +97,8 @@ Maddesinde ve OSBUY'un 16. maddesinde yer aldığı,ilgili maddeler;“OSB Kanun
 Belirtilen hizmetlerden yararlanmadıkları gerekçesi ile yönetim aidatlarının ödenmesinden kaçınılamaz.”hükümleri bulunduğunu,ayrıca bu konuda yönetim kurulu kararı da bulunmadığını,takibe konu faturaların hesaplamasının doğru yapılmadığını,itiraz edilen faturaların ispat gücü olmadığını,OSB genel kurulunun yetki aşımı yaparak ayrıca arttırım yaptığını,faturalardaki birim fiyatların neye göre belirlendiğinin anlaşılamadığını,hükme dayanak bilirkişi raporunun bakanlık raporuna tamamen zıt olduğunu,alınan bilirkişi raporuna itirazlarının değerlendirilmediği,ek rapor alınmadığı,buna rağmen mahkemenin gerekçeli kararında ek rapor alınmış gibi belirtildiğini beyanla kararın kaldırılmasını ve davanın reddini talep etmiştir.6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;
 
 ## Sakarya BAM 7. HD 2025/915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145871500)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında bir yıllık otogaz bayilik sözleşmeleri imzalandığını, son sözleşmenin 08/01/2022 tarihinde sona erdiğini, davacının sözleşme sona ermesine rağmen karşılık emanet olarak LPG tank ve tank üstü tesisatı verildiği ve bu ekipmanın iade edilmediği gerekçesiyle bu davayı ikame ettiğini, tankın üretim yılının 2000 olduğunu, tankın amortisman ve faydalı ömrünün 15 yıl olduğunu, davacı şirketin yapmış olduğu yatırım sözleşmesinin yerine getirilmesinin davacı şirketin ürünlerinin satılması amacı ile yapılan yatırımlar olup, dolayısı ile davacı şirketin de işletmesinin bir parçası olduğunu, bu nedenle sözleşme süresi ne olursa olsun iadesi istenemeyecek yatırımlar olduğunu beyan ederek davanın reddini talep etmiştir.
 
@@ -130,6 +138,8 @@ sayılı kararının HMK'nın 353/1-a.6 maddesi gereğince kaldırılmasına …
 
 ## İzmir BAM 11. HD 2025/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144333900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, p oliçelerin düzenlendiği tarih itibariyle yürürlükte olan Devlet Destekli Bitkisel Ürün Sigortası Genel Şartlarının A.3.1.1.
 
 …
@@ -147,6 +157,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 3. HD 2025/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123274900)
+
 DAVALILAR VEKİLİNİN İTİRAZLARI İTİRAZ-1: Müvekkiller tarafından kaçak elektrik kullanılmamıştır. Bilirkişi raporunda müvekkiller aleyhine hesaplanan 23.442,77 TL kaçak elektrik faturasını kabul etmiyoruz.CEVAP-1: Yerleşik Yargıtay Kararlarında davacı şirketin iki elemanının tanzim ettiği kaçak elektrik tutanağının kaçak elektrik kullanıldığının kanıtı için yeterli olduğu yer almaktadır.Davalı şirketin, ...
 
 …
@@ -157,6 +169,8 @@ dosyasının mahkemesine gönderilmesi gerektiği anlaşılmakla aşağıdaki ş
 
 ## İstanbul BAM 13. HD 2025/585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144277200)
+
 Madde metninde gerçek değerin ne olduğu düzenlenmemiş, gerekçesinde gerçek değerin en azından bilanço değerini ifade ettiği belirtilmiş, Yargıtay kararları ile şirket öz varlığının, karar tarihine en yakın tarihteki rayiç değeri üzerinden hesaplama yapılması gerektiği içtihat edilmiştir.Hukuk Muhakemeleri Kanunu'nun 281. maddesinin birinci fıkrasında, tarafların Mahkemeden bilirkişi raporunda eksik gördükleri hususların tamamlatılmasını, belirsizlik gösteren hususların açıklattırılmasını veya yeni bir bilirkişi atanmasını talep edebilecekleri, ikinci fıkrasında ise Mahkemece bilirkişi raporundaki eksiklik veya belirsizliğin tamamlanması ya da açıklığa kavuşturulması için bilirkişiden ek rapor alınabileceği gibi bilirkişinin duruşmada sözlü olarak açıklamada bulunmasına da karar verilebileceği düzenlenmiştir.Yapılan bu açıklamalardan sonra somut olaya dönüldüğünde; her ne kadar şirketin haklı sebeple feshi veya ortaklıktan çıkma davası ile ortaklar kurulu kararının iptali davasının her ikisi de basit yargılamaya tabi ve ortaklık ile ortak arasında görülen davalar ise de, her iki davanın konularının, yargılama sırasında toplanacak deliller ile yargılama sonucunda verilecek kararların
 birbirinden farklı olması, birinde verilecek kararın diğerinin neticesini etkileyebileceği gözetilerek Mahkemece, asıl davada davalı şirketin haklı sebeple feshi veya ortaklıktan çıkma talebinin tefriki ile ayrı bir esasa kaydedilmesine, yargılamaya bu esas üzerinden devam edilmesine karar verilmesi gerekirken, her iki talep yönünden birlikte yargılama yapılması ve karar verilmesi hatalı olmuştur.Davacı tarafından, asıl davada 07/04/2021 tarihli ortaklar kurulu kararının iptali gerekçesi olarak bu toplantının yapılmasına dair alınan kararın usulüne uygun olarak alınmış bir karar olmadığının yanında toplantıda yasal nisaplara uyulmadan karar alındığı, birleşen davada ise 20/05/2021 tarihli ortaklar kurulu kararının iptali gerekçesi olarak, bu toplantının yapılmasına dair alınan kararın usulüne uygun olarak alınmış bir karar olmadığı ve toplantıda yasal nisaplara uyulmadan karar alındığına ek olarak, toplantı gündeminde yer almayan bir konuda karar alınarak davacının müdürlük yetkisinin kaldırılmasına karar verildiği, gündem maddesinde olmayan bir konuda karar alınamayacağı iddia edilmişken Mahkemece, her iki davadaki iptal talebi yönünden yalnızca davalının müdürler kurulu başkanı
 olması sebebiyle tek başına ortaklar kurulunu toplantıya çağırabileceği, bu nedenle toplantı yapılmasına ilişkin alınan karar ile davetin usulüne uygun olduğu belirtilerek talebin reddine karar verildiği, alınan kararların nisabı ve birleşen davada gündemde bulunmayan konu hakkında karar alındığına yönelik iddialar yönünden ise herhangi bir değerlendirme yapılmadığı anlaşılmıştır.Mahkemece dosya kapsamında görevlendirilen bilirkişi heyetinden kök ve itirazlar üzerine ek rapor alınmış, atanan kayyım tarafından da dosyaya 6 adet rapor sunulmuştur.
@@ -166,6 +180,8 @@ olması sebebiyle tek başına ortaklar kurulunu toplantıya çağırabileceği,
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Taraf vekillerinin istinaf başvurusunun KABULÜ ile; Bakırköy 5. Asliye Ticaret Mahkemesi'nin 08/03/2023 Tarihli, 2021/391 Esas ve 2023/221 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2025/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124783500)
 
 Davalı ...
 
@@ -182,6 +198,8 @@ Dava, trafik kazasında meydana gelen maluliyetten kaynaklı kalıcı iş görem
 Anılan ilkenin uygulama alanının zaman içinde yine içtihat yoluyla genişletildiği ve yukarıda belirtilen içtihadı birleştirme kararlarıyla oluşturulan ilk çerçevesinin ötesine geçirildiği, bu bağlamda sadece bozma ve bozmaya uyma kararları ekseninde uygulanan bir usul kuralı olmaktan çıkarılarak bu ilkenin uygulanması suretiyle yargılama sürecinde taraflar, mahkeme ya da Yargıtay tarafından yapılan herhangi bir usul işlemi ile taraflardan biri lehine doğmuş ve kendisine uyulması zorunlu olan böyle bir hakkın oluştuğundan söz edilebileceği yönünde bir yaklaşımın benimsendiği görülmüştür. Nitekim bu kapsamda yargılama sürecinde taraflardan birinin bilirkişi raporuna itiraz etmemesinin -bilirkişi raporunun süresi içinde itiraz etmeyen taraf aleyhine kesinleştiği kabulünden hareketle- itiraz eden taraf lehine usuli kazanılmış hak oluşturmasının da Yargıtay içtihadıyla kabul edilerek anılan ilkenin uygulama alanına dâhil edilen hâllerden biri olduğu anlaşılmaktadır (bkz. § 28).
 
 ## İstanbul BAM 13. HD 2025/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129772600)
 
 Arasında düzenlenerek aşağıdaki ödeme planı ve ürün özellikleri konusunda karşılıklı mutabakata varılarak anlaşılmıştır'' başlıklı sözleşme ibraz edildiği ve sözleşme altının ... ve ... tarafından imzalandığı, bu belgenin mahkemece incelenip bu belgenin tarafları bağlayıp bağlamadığı hususunun tartışılıp değerlendirilmediği, eksik inceleme ve yetersiz gerekçe ile karar verildiği anlaşılmıştır.Bu nedenle mahkemece,davacı/birleşen dosya davalısı ... vekilinin itirazının dayanağını teşkil eden uzman görüşüne ilişkin raporun HMK’nın 293. maddesi çerçevesinde incelemeye tabi tutularak ve aralarında Güneş Enerjisi Santralleri Projelerinin yapımı ve denetimi konusunda uzman bilirkişininde bulunduğu heyetten davacı/birleşen dosya davalısı ... vekilinin önceki bilirkişi raporlarına karşı verdiği beyan dilekçelerindeki itirazlarını da karşılar nitelikte ve yukarıda belirtilen sözleşme hükümleri de değerlendirilip yeni rapor alınıp oluşacak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde ve eksik incelemeye dayalı olarak hüküm kurulması yerinde görülmemiştir.Dairemizce verilen kararın mahiyeti gereği davalı/birleşen dosya davacılar vekilinin istinaf sebepleri
 değerlendirilmemiştir.Açıklanan nedenlerle, davacı/birleşen dosya davalısı ... vekilinin istinaf başvurusunun kabulü ile, ilk derece mahkemesi kararının HMK'nın 297, 353/1-a.6 maddeleri uyarınca kaldırılmasına, Dairemizce verilen kararın mahiyeti gereği davalı/birleşen dosya davacılar vekilinin istinaf sebeplerinin incelenmesine yer olmadığına, yukarıdaki açıklamalar doğrultusunda dosyanın davanın yeniden görülmesi için mahkemesine iadesine karar verilmesi gerektiği kanaatine varılarak, aşağıdaki hüküm kurulmuştur.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/9383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112320300)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ...Ş. arasında imzalanan kredi genel sözleşmesinde diğer davalıların müteselsil kefil olarak yer aldığını, anılan sözleşme uyarınca davalı şirkete 437.000,00 TL bedelli teminat mektubu verildiğini, teminat mektubunun halen mer'i olduğunu, kredi borcunun ödenmediğini, kredi hesabının kat edildiğini ileri sürerek, 437.000,00 TL'lik teminat mektubu bedelinin davacı bankada faiz getirmeyen bir hesapta (işbu teminat mektubunun dava sırasında nakde dönüşmesi halinde tazmin tarihinden itibaren davacı bankanın kısa vadeli kredilere uyguladığı en yüksek faiz oranının %50 fazlası üzerinden gecikme faizi yürütülerek %5 BSMV ile birlikte faiz artışları da tatbik edilerek tahsil edilmesi kaydıyla) depo edilmesine karar verilmesini talep etmiş; daha sonra davaya konu teminat mektubunun tazmin edildiğini belirterek bedelinin davalılardan tahsilini istemiştir.
 
 …
@@ -38,6 +40,8 @@ davasına dönüştürüldüğünden, kural olarak yargılama aşamasında nakde
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127596200)
 
 Davacı vekili dava dilekçesinde; davacı ile davalı arasında akaryakıt satışına ilişkin 31.12.2014 tarihli ve 5 yıl süreli bayilik sözleşmesi akdedildiğini, bu sözleşmeye istinaden davalı ... Eurasia Petrol A.Ş.'ye, davacı tarafından ... Bankası Bornova Şubesinden 20.08.2015 tarih, 15.12.2019 vadeli, 700.000,00 TL bedelli teminat mektubunun verildiğini, taraflar arasındaki bayilik sözleşmesinin 14.06.2018 tarihinde davalı tarafından ...
 
@@ -63,6 +67,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin
 
 ## Yargıtay 11. HD 2024/8291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101206000)
+
 Davacı vekili dava dilekçesinde; müvekkili bankanın Sivas şubesi ile davalı ... İnş.Tah. ...Ltd.Şti. arasında genel kredi sözleşmesi imzalandığını, davalı şirkete kredi kullandırıldığını, diğer davalıların sözleşmenin müteselsil kefili olduklarını, borcun ödenmemesi üzerine Beyoğlu 48. Noterliğinin 11.12.2019 tarihli ihtarnamesi ile hesabın kat edildiğini, kat ihtarına rağmen borcun ödenmemesi üzerine alacağın tahsiline yönelik olarak Sivas İcra Müdürlüğünün 2020/1256 E. sayılı dosyası ile 13.01.2020 tarihinde icra takibine başlatıldığını, davalıların haksız ve yersiz olarak takibe itiraz ettiklerini ve takibin durdurulduğunu ileri sürerek haksız itirazın iptaline karar verilmesini talep etmiştir.
 
 …
@@ -84,6 +90,8 @@ Ltd. Şti. yönünden kısmen kabulü, diğer davalılar yönünden kabulü ile 
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108632000)
 
 Davacı vekili dava dilekçesinde; ... Bank ile dava dışı müflis ... Sabun ve Kimya Sanayi Ticaret A.Ş. arasında kredi sözleşmesi imzalandığını, davalıların bu sözleşmeyi müteselsil kefil olarak imzaladıklarını, Bankacılık Düzenleme ve Denetleme Kurumu'nun 26.12.2001 tarihli kararı ile ...
 
@@ -109,6 +117,8 @@ VI.SONUÇ:Yukarda (1) numaralı bentte açıklanan nedenlerle karşı davalı ..
 
 ## Yargıtay 11. HD 2024/5443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064743600)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile dava dışı Sinerji Ziraat Tarımsal Pazarlama A.Ş. ile 21.12.2016, 03.05.2017, 20.02.2017 ve 01.03.2018 tarihli Genel Kredi Sözleşmeleri ile nakdi ve gayri nakdi kredi tahsis edildiğini ve kullandırıldığını, davalı ...'ın 21.12.2016, 20.02.2017 ve 03.05.2017 tarihli Genel Kredi Sözleşmelerine müşterek borçlu müteselsil kefil olarak imzaladığını, müteselsil kefilin asıl borçlunun müvekkili bankaya doğmuş ve doğacak her türlü borcundan sorumlu olduğunu, borçluların müvekkili bankaya borcunu ödemediğini, bunun üzerine Ankara 12.
 
 …
@@ -126,6 +136,8 @@ taksitli ticari kredi yönünden yapılan incelemede bu kredinin davalının imz
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990108100)
 
 Davacı vekili dava dilekçesinde; müvekkili banka ile davalı şirket arasında imzalanan 23.08.2017 tarihli 4.250.000,00 TL'lik kredi sözleşmesine dayalı kredi kullandırıldığını, diğer borçluların sözleşmeyi müteselsil kefil sıfatı ile imzaladıklarını, ... ve ...'ın şirketin ortağı olduklarını, ayrıca Fiba 98 ... Ltd. Şti.'nin 50.000,00 TL'lik bir adet teminat mektubundan borçluların kefaleten sorumlu olduklarını, krediye ilişkin yükümlülüklerin yerine getirilmemesi üzerine 01.11.2018 tarihli ihtarname ile hesabın kat edildiğini, kat ihtarına rağmen ödeme yapılmaması üzerine takibe geçildiğini, ödeme emrinin tebliği üzerine borca itiraz edildiğini, itirazın haksız olduğunu belirterek, itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -146,6 +158,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2023/6122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981996400)
+
 Davacı vekili asıl davaya ilişkin dava dilekçesinde; taraflar arasında franchising ve alt kira sözleşmesi imzalandığını, aradan 3 ay geçmeden davalının franchising sözleşmesini tek taraflı ve haksız feshederek teminat mektuplarını paraya çevirdiğini, müvekkilinin sözleşme süresince elde edeceği kardan mahrum kaldığını ileri sürerek haksız fesih nedeniyle müvekkilinin uğradığı zarardan şimdilik 10.000,00 TL'nin, teminat mektubu bedelinden şimdilik 5.000,00 TL'nin, haksız fesih nedeniyle mahrum kaldığı kardan şimdilik 5.000,00 TL'nin en yüksek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -163,6 +177,8 @@ Bu itibarla, Mahkemece, asıl davadaki teminat mektubu bedelinin iadesi ve birle
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/5891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981928700)
 
 Davacı vekili dava dilekçesinde; müvekkili banka ile davalı borçlular arasında 08.02.2011 tarihinde genel kredi sözleşmesi akdedildiğini, davalıların bu sözleşmeyi müşterek borçlu ve müteselsil kefil olarak imzaladıklarını, sözleşmeye dayanarak krediler ve gayri nakdi krediler sağlandığını, nakdi ve gayri nakdi kredi borçları ödenmeyince hesap kat' edilerek ihtarname gönderildiğini, borcun ödenmemesi üzerine başlatılan icra takibine davalıların itirazının iptaline ve icra inkar tazminatına karar verilmesini talep etmiştir.
 

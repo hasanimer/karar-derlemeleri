@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/8441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161957300)
+
 Davacı kooperatif yetkilisi kooperatifin 3 yıl süreyle genel kurul yapmadığını, 3 yıl geçtikten sonra kooperatifin tasfiye istemli olarak geçmiş yılları da kapsayacak biçimde genel kurul yapacağından bahisle ...
 
 …
@@ -40,6 +42,8 @@ Dava, 01.07.2012 tarihinden sonra açılmış olup, 1163 sayılı Kooperatifler 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle, davacı kooperatif yetkililerinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle hükmün gerekçesi değiştirilerek ve hüküm fıkrasının 1. bendi çıkarılarak, yerine 1. bent olarak "Davacının kooperatifin faal olduğunun tespiti istemine yönelik davasının HMK'nın 114/1-h ve 115/2. maddeleri uyarınca hukuki yarara ilişkin dava şartı noksanlığı bulunduğundan, genel kurulun ticaret siciline tesciline ilişkin davasının erken açılması nedeniyle reddine" ibarelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2015/6410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118979700)
 
 Davacılar vekili, müvekkili N.. Y..'ın 12.08.1992 tarihinde davalı kooperatife üye olduğunu, 09.12.1995 tarihinde hissesini kardeşi F... devrettiğini, davalı kooperatifçe devre göre işlem yapmadan, müvekkili F....kendi ortaklığından gelen daire teslim edilmesine rağmen, davacı kardeşinden devraldığı hisseye göre teslim edilmesi gereken dairenin teslim edilmediğini, müvekkili F....tarafından Bakırköy 20. Noterliği'nce 1997/22448 yevmiye numarası ile ihtarname gönderildiğini, fakat sonuç alınamadığını, müvekkili N..
 
@@ -61,9 +65,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2015/5976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119111100)
+
 Asıl ve birleşen davalarda davacılarca ayrı ayrı arsa paylarına ilişkin tapu iptal ve tescil istemlerinin reddi kararı temyiz edilmiş olup, davacılarca her bir davacı yönünden ayrı ayrı maktu temyiz karar harcı ve temyiz yoluna başvurma harcı yatırılması; asıl ve birleşen davalarda davalı kooperatifçe üç ayrı davadaki kooperatifin feshi ve kooperatife tasfiye memuru atanmasına ilişkin hüküm temyiz edildiğinden, birleşen iki ayrı dava yönünden daha maktu temyiz karar harcı ve temyiz yoluna başvurma harcı yatırılması gerekmektedir. Asıl ve birleşen davalarda davacılar vekilinden hangi davacı yönünden harç yatırdığı, davalı vekilinden de hangi dava yönünden harç yatırdığı sorularak, asıl ve birleşen davalarda davacılar vekiline diğer davacılar yönünden, asıl ve birleşen davalarda davalı vekiline diğer iki dava yönünden maktu temyiz harcı ile temyiz yoluna başvurma harçlarının yatırılması için HUMK'nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde aynı hüküm uyarınca mahkemece bir karar verilmesi, harçları yatan davalar yönünden dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi, için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2015/1924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202076700)
 
 Davacı vekili, müvekkilinin 11.04.1998 tarihinde hisse devri suretiyle davalı kooperatife ortak olarak kabul edildiğini, kooperatifin 1998 yılında yapılan genel kurul toplantısında fazla yapılan on adet dairenin satışına karar verilmesi üzerine davalı ile imzaladığı 30.10.1999 tarihli sözleşmeyle bahçe katı 2 nolu daireyi, 300,25 TL fark bedel ödemek ve 57 nolu hissesinden vazgeçmek suretiyle satın aldığını, 57 nolu hissesini bedel almaksızın kooperatife devrettiğini, müvekkilinin kısmen hisse devri, kısmen de nakit ödeme yaparak daireyi satın aldığını, diğer kat maliklerine daireleri 01.06.2003 tarihinde teslim edilmesine rağmen tüm yükümlülüklerini yerine getiren müvekkiline teslimin gerçekleşmediğini, kömürlük niteliğinde olan dava konusu taşınmaz konuta dönüştürülmesi sonucunda bağımsız bölüm haline getirilmiş ise de belediyenin kömürlük bölümünün konuta dönüştürülmesinin mümkün olmadığını belirttiğini ileri sürerek, E Blok bahçe katı 2 nolu taşınmazın tapu kaydının iptali ile, müvekkili adına tescilini, tescilin mümkün olmaması durumunda; fazlaya ilişkin hakları saklı kalmak üzere, tamamlanmış daire bedeli olarak 5.000,00 TL’nin ve kira kaybı bedeli olarak 1.000,00 TL'nin
 01.06.2003 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiş, ıslah yoluyla daire bedeli talebini 45.000,00 TL'ye ve kira kaybı talebini 7.907,53 TL'ye artırmıştır.
@@ -82,6 +90,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2015/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397180700)
+
 Davacı vekili, kooperatifin feshi ve tasfiye heyeti atanması talepli açılan davada mahkemenin kabul kararı verdiğini, iki talebin de hükme bağlanması gerekirken sadece kooperatifin tasfiyesine şeklinde hükme geçmesinin açık hata olduğunu, kooperatifin ticaret sicil kayıtlarından silinebilmesi için tasfiyesi tamamlanan kooperatifin feshine de karar verilmesi gerektiğini ileri sürerek, hüküm kısmında yazan ''S.S. ... Köyü Sulama Kooperatifin TASFİYESİNE'' kısmının düzeltilerek ''S.S. ... Köyü Sulama Kooperatifinin FESHİNE ve TASFİYESİNE'' şeklinde düzeltilmesi hususunda tavzih kararı verilmesini talep etmiştir.
 
 …
@@ -97,6 +107,8 @@ Kabule göre de; tasfiye kararı kooperatifin feshini de içermektedir. Somut ol
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202515400)
 
 Davacı vekili, komisyon marifetiyle yapılan inceleme sonunda davalı kooperatifin genel kurul toplantılarını 1995 yılından bu yana yapmadığından kanuni organlarını teşekkül ettiremediğinin saptandığını, tanzim edilen inceleme raporu ile davalı kooperatifin kurulduğu tarihten itibaren herhangi bir faaliyette bulunmadığı gibi bu tarihten sonra da herhangi bir çalışma yapamayacağının tespit edildiğini ileri sürerek, davalı kooperatifin kendiliğinden münfesih sayıldığının tespiti ile kooperatife tasfiye heyeti atanmasına karar verilmesini talep ve dava etmiştir.
 
@@ -114,6 +126,8 @@ Mahkemece, kooperatif tüzel kişiliğinin sona ermesine ilişkin önemli sonuç
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202889700)
 
 Davacı vekili, müvekkilinin davalıdan B Blok, 13 no'lu daireyi toplam 97.009.00 TL bedelle 27.02.2007 tarihinde satın aldığını, davalı tarafından müvekkiline herhangi bir genel kurula çağrı yapılmaksızın 30.06.2007 tarihli cari işlem dayanak gösterilerek icra takibi yapıldığını, .... Asliye Ticaret Mahkemesi'nin 2009/350 Esas sayılı dosyası ile davalı kooperatifin iflasına karar verildiğini ileri sürerek, müvekkilinin davalıya borçlu olmadığının tespiti için açtıkları davaya esas olmak üzere takibe dayanak genel kurul kararının iptalini talep ve dava etmiştir.
 
@@ -136,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2014/18980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372886600)
+
 Dava, kooperatifin faaliyetinin devam ettiğinin tespiti istemine ilişkindir.
 
 …
@@ -143,6 +159,8 @@ Dava, kooperatifin faaliyetinin devam ettiğinin tespiti istemine ilişkindir.
 Somut olayda, davacı kooperatif 20 yıllık süre ile kurulduğunu, sürenin sona ermesi nedeniyle sürenin uzatılmasını ve kooperatif faaliyetinin devam ettiğinin tespitini talep etmiş olup, davacının kooperatif faaliyetinin devamının tespiti talep edilmiş olması nedeniyle uyuşmazlık Kooperatifler Hukukuna göre çözümlenecektir. Kooperatifler Kanunu'nun 99. maddesine göre de bu davalar ticari dava niteliğindedir. Buna göre uyuşmazlığın Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 19. HD 2014/16023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107371400)
 
 Dava, Genel Tarımsal Kredi Sözleşmesine istinaden kullandırılan kredinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -160,6 +178,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2014/15260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101273800)
+
 Mahkemece, bozma üzerine, davanın kabulüne karar verilmiştir.
 
 …
@@ -171,6 +191,8 @@ Mahkemece, bozma üzerine, davanın kabulüne karar verilmiştir.
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/14393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102922100)
 
 Davacı bakanlık,davalı kooperatif ile yapılan hibe sözleşmesine göre projenin süresi içinde yerine getirilmemesi nedeniyle sözleşmenin 14.2. maddesine dayanılarak fesih hakkının kullanıldığını,14.3.maddesine göre davalıya ödenen 74.948 TL'nin 15.09.2008 tarihinden itibaren yasal faizi ile tahsiline karar verilmesini talep etmiştir.
 
@@ -188,11 +210,15 @@ SONUÇ:Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle temyiz edilen 
 
 ## Yargıtay 12. HD 2014/10251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86646600)
+
 Düzce Ticaret Sicil Müdürlüğüne ait 04.07.2013 tarihli yazıdan kooperatifin 04.09.2007 yılında tasfiyeye girdiği ve 20.11.2008 tarihinde de tasfiye kararı alınarak kaydının silindiği anlaşılmıştır.Borçlu kooperatifin ticaret sicil kaydı silinmekle artık tüzel kişiliği sona ermiştir.Tüzel kişiliği sona ermiş kooperatife ise yenileme emri gönderilemez. Mahkemece bu husus gözetilerek tüzel kişiliği sona ermiş kooperatife yenileme emri gönderilmesi ile ilgili işlemin iptaline karar verilmesi gerekirken talebin reddi isabetsiz olmakla kararın bu nedenle bozulması gerekirken temyiz talebinin İİK nun 363. madde kapsamında kalmadığı belirtilerek reddine karar verildiği görülmekle anılan husus yönünden karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ :Şikayetçilerin karar düzeltme istemlerinin kısmen kabulü ile dairemizin 16.01.2014 tarih ve 2014/1166 esas - 2014/957 karar sayılı temyiz dilekçesinin reddine ilişkin kararın borçlu kooperatife yenileme emri gönderilmesine yönelik taleple ilgili olarak kaldırılmasına …
 
 ## Yargıtay 8. HD 2014/10055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/324484400)
 
 Mahkemece, ilamlı takipte İİK'nun 33. maddesi gereğince imza inkarının incelenemeyeceği, sözleşme hükümleri gereğince, borç senetlerinden birinin ödenmemesi halinde takip eden senetlerin muaccel hale geleceği ve borçlunun temmerrüde düşeceğinin kararlaştırıldığı, yine kanuni takibe düşene kadar işleyecek faizin ana paraya eklenerek (kapitalize edilerek) faiz işletileceği kabul edildiğinden ve de sözleşmenin 9.maddesinin 5. bendinde borcun asıl borçlu yönünden muaccel hale gelmesi halinde hiç bir ihtara gerek kalmaksızın kefil ve müteselsil borçlular yönünden de muaccel hale geleceği hususları kabul edildiğinden, borçlunun davasının reddine karar verilmiş, hüküm, borçlu vekili tarafından temyiz edilmiştir.
 
@@ -203,6 +229,8 @@ Dairemizce; 17.03.2004 tarih, 65 nolu Kredi Genel Sözleşmesi'nin 9/1 maddesind
 SONUÇ: Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 21.05.2013 tarih ve 2013/4441 Esas, 2013/7594 Karar sayılı bozma kararının kaldırılmasına …
 
 ## Yargıtay 23. HD 2014/8200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119148700)
 
 Davacı vekili, davalıların 2004-2005 yıllarında müvekkili kooperatifin yönetim kurulu üyesi olarak görev yaptıklarını, 04.09.2005 tarihli genel kurula üyelerin herbirinin 11.000,00 TL ödeme yapması halinde, eksik imalatların ve stopajların ödeneceği hususunda rapor sunduklarını, genel kurulda da bu doğrultuda karar alındığını, ancak davacıların eksik imalatları tamamlamadıkları gibi stopajları da ödemediklerini, eksik imalatlar yönünden ayrıca bir başka mahkemede dava açıldığını, müvekkili kooperatifin zamanında ödenmeyen stopajlar için toplam 74.194,37 TL gecikme cezası ödemek zorunda kaldığını, bu zararın meydana gelmesinde, zorunlu sayıyı tamamlamak amacıyla yönetim kurulu üyeliğine seçilen ve seçilirken hiçbir işle ilgilenmeyecekleri açıkça belirtilen davalılar C.. T.. ve G. K.'ın herhangi bir kusurunun bulunmadığını, diğer davalılar İ..
 
@@ -222,6 +250,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı İ.. G..'
 
 ## Yargıtay 23. HD 2014/6902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117907200)
+
 Kooperatif borçlarından dolayı ortağın sorumluluğu anasözleşme ve Kooperatifler Kanunu ile sınırlıdır. Nitekim, 1163 Sayılı Kooperatifler Kanunu'nun 28. maddesinde, "Anasözleşmede aksine hüküm olmadıkça kooperatif, alacaklılarına karşı yalnız mameleki ile sorumludur" hükmüne yer verilmiştir. Bu düzenleme, kooperatiften alacaklı olan kişilerin kooperatif ortaklarının kişisel malvarlığına başvurma imkanını ortadan kaldırmıştır. Aksine düşünce kooperatiflerin kuruluş amaç ve mahiyetine aykırı düşer. Zira, kooperatifin borcundan dolayı ortak, ancak kooperatifin iflası veya diğer sebeplerle dağılması hallerine ilişkin anasözleşmede belirtilen kurallar dahilinde sorumlu tutulabilir. Anılan 28. maddede yer alan kuralın aksine bir düzenleme, anılan Kanun'un 29, 30, ve 31. madde hükümleri uyarınca anasözleşme ile getirilebilir. Aynı Kanun'un 33, 35, 36. maddelerinde özellikle kooperatifin iflası veya diğer sebeplerle dağılması hallerine ilişkin anılan kuralın istisnalarına yer verilmiştir. Davalı kooperatif anasözleşmesinin 20. maddesi "Her ortak, kooperatifin borçlarına karşı, taahhüt ettiği pay tutarı kadar sorumludur.
 Kooperatiften ilişkisi kesilen ortağın sorumluluğu, ayrıldığı tarihten itibaren iki yıl devam eder. Kooperatife giren her ortak, girişinden önce doğmuş olan kooperatif borçlarından dolayı diğer ortaklar gibi sorumlu olur.
 
@@ -234,6 +264,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 10. HD 2014/5063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343211100)
+
 5510 sayılı Kanunun 53. maddesinin uyuşmazlık konusu dönemde yürürlükte bulunan düzenlemesine göre, önce başlayan sigortalılığa geçerlilik tanınması gerekmekte ise de; dosyadaki belgelerden, davacının, S.S. Elazığ Pancar Ekicileri Kooperatif kaydının sona erdiği 14.01.2010 tarihinden itibaren tarımsal faaliyetinin bulunmadığı esas alındığında, çakışan sigortalılıktan da bahsedilemeyecek olup; Mahkemece, anılan yasal düzenleme ve davacının tarımsal faaliyetine dayalı sigortalılığının 14.01.2010 tarihinde sona erdiği gözetilmeksizin, hatalı gerekçe ile Kanunun 4/1-a maddesi kapsamındaki sigortalılığın başladığı 25.01.2010 tarihi sonrası için tarım sigortalılığının iptaline karar vermiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
 
 …
@@ -241,6 +273,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 S O N U Ç : Hüküm fıkrasında yazılı “25.01.2010” tarihi silinerek yerine “14.01.2010” tarihinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2014/3185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105739800) ⚠ Bedesten künyesindeki karar tarihi (08.05.2014) metindeki hüküm tarihiyle (20.05.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, davalının kusuru nedeniyle inşaata geç başlanmasından kaynaklanan maliyet artışı ile gecikmeye dayalı üyelerine ödenen kira bedelleri ve mahrum kalınan kira gelirinin tahsili istemine ilişkin olup, mahkemece maliyet artışına yönelik talep kısmen kabul edilmiş, diğer talepler reddedilmiş, karar taraf vekillerince temyiz edilmiştir.
 
@@ -251,6 +285,8 @@ Bu durumda mahkemece yukarıda tarih ve sayısı belirtilen encümen kararının
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/2474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113081900)
 
 Davacı vekili, davalı kooperatifin kurucu ortakların katılımı ile 02.06.2005 tarihinde yapılan genel kurul toplantısında tasfiye kararı verildiğini, tasfiye kararından sonra 05.06.2005 tarihinde müvekkili dahil tüm kurucuların ortaklıktan ayrılmak için dilekçe vererek istifa ettiğini, ileri sürerek, müvekkilinin 05.06.2005 tarihinden itibaren davalı kooperatife ortak ve yönetim kurulu üyesi olmadığının tespiti ile davalı kooperatifinin münfesih olması sebebiyle kaydının ticaret sicilden terkinine karar verilmesini talep ve dava etmiştir.
 

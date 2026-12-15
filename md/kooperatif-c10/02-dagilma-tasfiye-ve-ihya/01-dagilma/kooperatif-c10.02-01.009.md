@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2008/22752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69874200)
+
 Alacaklı kooperatifin 08.09.2006 tarihinde feshedildiği ve sözkonusu feshin 13.09.2006 tarihinde Ticaret Sicil Gazetesinde ilan edildiği dikkate alındığında, fesih ile kooperatifin tüzel kişiliği sona ereceğinden vekile verilen vekaletde fesih ile sona erer. Bu durumda kooperatif adına, kooporatif alacağının tasfiye memurları tarafından takip edilmesi gerekir. Vekalet ilişkisi sona erdiğinden kooperatif adına takip başlatan vekilin yetkisinin son bulmuş sayılması gerektiğinden, bu takibi başlatamaz. Mahkemece şikayetin kabulü yerine reddine karar verilmesi isabetsizdir.
 
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 15. HD 2008/7265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857312700)
 
 Arsa sahiplerince açılan karşı ve birleşen davada menfi zararlar da talep edilmiştir. BK’nın 108/II. maddesindeki “Bundan başka borçlu kendisine hiçbir kusurun isnat edilemeyeceğini ispat edemezse alacaklı akdin hükümsüzlüğünden mütevellit zararın tazminini de talep edebilir.” şeklindeki hüküm uyarınca ve sözleşme yüklenici kooperatifin kusuruyla feshedildiğinden arsa sahipleri yükleniciden menfi (olumsuz) zararlarının tazminini de isteyebilirler. Menfi zarar, sözleşmenin kurulması ve işin görülmesi için yapılan giderler ile yoksun kalınan kazançlar, diğer bir ifadeyle feshedilen sözleşmeye göre edimin yerine getirileceği düşüncesiyle daha elverişli koşullarla sözleşme yapma olanağından yoksun kalındığı için –kaçırılmış fırsat nedeniyle- doğan zararlardan ibarettir.
 
@@ -35,6 +39,8 @@ Arsa sahiplerince açılan karşı ve birleşen davada menfi zararlar da talep e
 SONUÇ:Yukarıda (1.) bendde yazılı nedenlerle tarafların diğer temyiz itirazlarının reddine, diğer bentler uyarınca kabulü ile hükmün (2.) bent uyarınca davacı-karşı ve birleşen dosya davalısı kooperatif, (3.) bent gereğince de davalı-karşı ve birleşen dosya davacısı arsa sahipleri yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2008/4665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845986900)
 
 Davalılar, davacı yanla bağlayıcı bir sözleşmeleri olmadığını, mülkiyet aktarımı isteminin biçim koşuluna uymadığından dinlenemeyeceğini, kaldı ki sözleşmeyi fesh ettiklerini, aynı konuda Yargıtay denetiminden geçerek kesinleşen dava bulunduğunu, açılan bu davanın da reddini savunmuştur.
 
@@ -50,6 +56,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle temyiz olunan kararın gerekç
 
 ## Yargıtay 15. HD 2008/3798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859149000)
+
 Taraflar arasındaki 26.06.1999 tarihli “taşeronluk sözleşmesi” başlıklı sözleşmenin 7. maddesinin 6.c bendinde kooperatifin yazılı onayı dışında işin başkasına devri fesih nedeni olarak kabul edilmiştir.
 
 Dosyada bulunan tarihsiz “Taşeronluk Sözleşmesi” başlıklı belgenin davacı yüklenici şirket ile dava dışı ... arasında imzalandığı anlaşılmaktadır. Bu sözleşme ile davacı şirketin davalı kooperatife ait yüklendiği işleri yüklenici olarak ...’na yaptırmayı amaçladığı anlaşılmaktadır. Davalı iş sahibi kooperatif 15.10.1999 tarihli ihtarnameyle sözleşmeyi fesh etmiştir. Taraflar arasındaki sözleşmenin yukarıda belirtilen 7. maddesinin 6.c maddesindeki işin kooperatifin yazılı onayı dışında başkasına devredilmesinin yasaklanmış olması ve devrin haklı fesih nedeni kabul edilmesi karşısında, davalı iş sahibi kooperatif sözleşmeyi feshinde haksız sayılamaz. Davacı ile dava dışı ... arasındaki sözleşmeye davalı kooperatifin yazılı onayı olduğu ispatlanamamıştır. Davalı kooperatifin davacı ile aralarındaki sözleşmeyi feshettikten sonra, ... ile yeni bir sözleşme yapması onay olarak kabul edilemez. Bu durumda sözleşmenin feshine neden olan davacı yüklenicinin cezai şart isteminin reddine karar verilmesi gerekirken davacının sözleşmenin devri istemi üzerinde durulmadan yazılı şekilde cezai şart isteminin de kabulüne karar verilmesi doğru olmamıştır.
@@ -60,6 +68,8 @@ Ayrıca davalı ... kooperatifi tacir sayılamayacığına göre, cezai şartta 
 SONUÇ: Yukarıda 1. bentde yazılı nedenlerle davacının tüm, davalı kooperatifin sair temyiz itirazlarının reddine, 2. bend gereğince kararın davalı iş sahibi kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/11810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856240900)
 
 Davacı S.S. ... Konut Yapı Kooperatifi; 1303 parsel üzerinde kurulmuş davalı S.S. ... Yapı Kooperatifinin, 1303 parselin kuzeydoğusunda bulunan yolun yaklaşık 200 m2’lik kısmını tel örgü ile çevirerek kapattığını belirterek yola el atmanın önlenmesini talep etmiştir.
 
@@ -73,6 +83,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2007/1307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858337900)
+
 Hükmüne uyulan bozma ilâmı esas itibariyle mahkemece yapılan eksik incelemenin giderilmesine yönelik olup, bozma sonrasında bu amaçla 14.02.2005 tarihli asıl ve 21.06.2005 tarihli ek raporlar alınmışsa da, bu raporlar bozma gereklerini ve yapılan itirazları karşılamaktan uzak olduğu gibi Yargıtay denetimine de elverişli bulunmamaktadır. Örneğin bozma ilâmında 6019 sayılı kararnamenin uygulanıp uygulanmayacağının tesbiti açısından yüklenicinin bu konuda usulüne uygun bir başvurusunun olup olmadığının kooperatif kayıtlarından da incelenmesi gereğine değinildiği halde kooperatif kayıtlarında herhangi bir inceleme yapılmamış, alt geçit inşaatında eksik ve ayıplar bulunduğu bildirilerek yapılacak değerlendirmede bunun da nazara alınması gerektiği belirtilmiş ise de bunlar ve benzeri bir çok konuda hiçbir hesaplamaya girilmemiş, hatta kooperatifin fazla ödeme talebine ilişkin davası hakkında, akdi feshettiğinden bahisle hiçbir inceleme yapılmayarak bozma kapsamı dışına çıkılmış, mahkemece verilen ara kararında da bu rapora istinaden hüküm tesis edilemeyeceği ifade edildiği halde aynı raporun esas alınıp hüküm tesisi yoluna gidilmesi usul ve yasaya aykırı olmuştur.
 Şu halde mahkemece yapılacak iş, dava konusu hakkında uzman ve tecrübeli, üç kişilik yeni bir bilirkişi heyeti oluşturularak, gerektiğinde mahallinde keşif de yaptırılması suretiyle uyulan bozma ilâmındaki hususları ve tarafların itirazlarını karşılayacak şekilde, denetime elverişli rapor alınarak, mahkemece de raporun denetimi yapılarak sonucuna uygun bir karar verilmesinden ibarettir.
 
@@ -82,6 +94,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden taraflar yararına 
 
 ## Yargıtay 12. HD 2006/19024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75513700)
+
 S.S. ..P...yeri Seyyar Satıcıları Dayanışma ve İşletme Kooperatifi, icra takibinde borçlu sıfatını taşımaktadır. Kooperatif üyesi olan şikayetçi 3.şahıs H...Ç..'e bu takip dosyasından İİK'nun 89. maddesine göre düzenlenen haciz ihbarnamesinin gönderildiği anlaşılmaktadır. Kooperatifleri düzenleyen özel Kanunlarda açıklık olmayan veya hüküm bulunmayan hallerde Kanun koyucu genel nitelikteki 1163 sayılı Kooperatifler Kanunu hükümlerine uyulmasını esas almıştır (11.HD. 04.04.1978 tarih 1978/1081 E., 1776 K.). 1163 sayılı Yasanın 28. maddesinde "ana sözleşmede aksine hüküm olmadıkça kooperatif alacaklılarına karşı yalnız mameleki ile sorumludur" düzenlemesine yer verilmiştir. Bu düzenleme kooperatif ortaklarının, kooperatiften alacaklı olan kişilerin şahsen kendilerine başvurma imkanını ortadan kaldırmıştır. Aksine düşünce kooperatiflerin kuruluş amaç ve mahiyetlerine aykırı düşer. Zira kooperatifin borcundan dolayı ortak, ancak kooperatifin iflası veya dağılması hallerinde ve ana sözleşmede belirtilen kurallar dahilinde sorumlu tutulabilir.
 
 …
@@ -89,6 +103,8 @@ S.S. ..P...yeri Seyyar Satıcıları Dayanışma ve İşletme Kooperatifi, icra 
 SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 21. HD 2006/11316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77539800)
 
 Davacı 1.11.1998 tarihinden itibaren zorunlu esnaf Bağ-Kur sigortalılığı haricinde kalan sürede tarım Bağ-Kur sigortalısı olduğunun ve halen tarım Bağ-Kur sigortalılıgğının devam ettiğinin tesbitine karar verilmesini istemiştir.
 
@@ -152,6 +168,8 @@ Noterliği 20.06.2018 tarih ve ... yevmiye sayılı istifaya ilişkin ihtarını
 
 ## İstanbul BAM 17. HD 2025/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183700300)
+
 Davalı vekili cevap dilekçesinde;
 27.07.2018 tarihli genel kurulda alınan kararların iptalini gerektiren bir sebep bulunmadığını, davacı tarafın ferdileşme ve tasfiye ile genel kurul kararlarının iptali taleplerinin birlikte görülemeyeceğinden tefriki gerektiğini, davacının kooperatifin ferdileştirilmesini ve tasfiyesini isteme hakkı olmadığı gibi bunu gerektirecek bir sebebin de bulunmadığını, kooperatifin süresinin sona ermediğini, ferdileşme hususunda karar vermeye yetkili kooperatif genel kurulu tarafından 09.07.2007 tarihli olağan genel kurul toplantısında alınan ferdileşme kararının açılan iptal davası neticesinde paylaşımda şerefiyelerin hesaba katılmadığı gerekçesiyle iptal edildiğini, bundan sonra ise davacının da aralarında bulunduğu ortaklar tarafından ferdileşme kararı verilmesi, şerefiyelerin de dahil edildiği güncellenen paylaşım cetvelinin iptali, yine ferdileşme ve tapu iptali ve tescil taleplerine ilişkin davalar açıldığını, halihazırda derdest davalar ve dağıtım tablolarında davacı da dahil kooperatif pay sahipleri arasında tam bir mutabakat sağlanamadığından ferdileşmenin tamamlanamadığını, ferdileşme ve tasfiyenin şartları oluşmadığı gibi Mahkemenin, bu konuda yetkili genel kurul ve yönetim
 kurulu yerine geçerek karar veremeyeceğini, aynı konu ile ilgili İstanbul 11.
@@ -186,6 +204,8 @@ Dava, davacının kooperatif ortaklığından çıkarılmasına ilişkin yöneti
 Dosyanın tetkikikinde; ... Noterliğinin ... tarih ... yevmiye sayılı ihtarname ile, davalı kooperatifin yönetim kurulu tarafından, davacının genel kurul kararı ile ödemesi gereken 2020 yılı 5.000,00 TL , 2021 yılı 12.000,00 TL, 2022 yılı 3.000,00 TL olmak üzere toplam 20.000,00 TL aidat borcunu ödemediği iddiasıyla kooperatif ana sözleşmesinin 14. maddesine dayanarak 1. ihtarname gönderildiği, ihtarnamede belirtilen ve ana sözleşmenin 14. maddesinde düzenlenen 31/03/2022 tarihine kadar borcun ödenmemesi üzerine; davacıya bu defa ... Noterliği ... tarih ... yevmiye ile 2020 yılı 5.000,00 TL , 2021 yılı 12.000,00 TL, 2022 yılı 3.000,00 TL olmak üzere toplam 20.000,00 TL aidat borcunu ödenmesi ihtarlı ikinci ihtarnamenin gönderildiği, ana sözleşmenin 14. maddesinin son fıkrasında belirlenen bir aylık bekleme süresi sonunda davalı yönetim kurulu tarafından, davacının ödemesi icap eden aidat ve gecikme faizinin ödenmemesi nedeniyle ... Noterliğinden ... tarih ... yevmiye ile 08/06/2022 tarih 5 sayılı kararı ile davacının kooperatif ortaklığının sona erdirilmesine karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 17. HD 2025/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183696100)
 
 İlk derece mahkemesince; tüm dosya kapsamının tetkikinde, davacı vekilince, davalı kooperatifin ana sözleşmedeki tüm işlerini tamamladığı ve herhangi bir amaç ve işlevinin kalmadığından bahisle, Kooperatifler Kanununun 98. maddesi atfı ile TTK'nun 529. maddesi gereğince, dağılmış olduğunun tespitine karar verilmesini talep ettiği, oysa davalı kooperatif ana sözleşmesine göre, tüm ortaklara işyerlerinin devri kooperatifin kuruluş amacı olup dosyaya suretleri sunulan derdest tapu iptali ve tescil istemleri davaları dikkate alındığında, tüm ortaklar yönünden bu amacın gerçekleşmediğinin tespit edildiği, davacı tarafça ileri sürülen iddianın sübut bulmadığı, bunun yanı sıra davalı kooperatifin davacısı ve davalısı bulunduğu derdest hukuk davalarının da bulunduğu gerekçelerine istinaden davanın reddine dair karar verilmiştir.
 

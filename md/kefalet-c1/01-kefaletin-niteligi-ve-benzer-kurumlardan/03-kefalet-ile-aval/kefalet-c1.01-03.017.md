@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654388300)
+
 Bu nedenle davalının bu istinaf istemi yönünden Mahkeme gerekçesinin hukuka uygun olmadığına kanaat edilmiştir.Ancak bununla birlikte, Aval verenin borcu bağımsız bir borçtur, bir diğer ifade ile feri nitelikte değildir. Aval ile teminat altına alınan borç geçersiz olsa bile, aval verenin sorumluluğu devam eder. Aval veren kişinin teminat altına aldığı borç, şekle ait noksandan başka bir sebepten dolayı batıl olsa da, aval verenin taahhüdü geçerlidir. Yani lehine aval verilenin borcu geçersiz olsa bile, aval veren bu geçersizliği ileri süremez. Lehine aval verilenin mevcut olmaması, ehliyetsiz olması ya da imzasının sahte olması hâlinde de aval verenin sorumluluğu devam eder. TTK’nın 702. maddesinin 2. fıkrası gereğince aval veren, sadece kambiyo senedindeki zorunlu şekil eksikliğini ileri sürebilir (20.04.2018 tarihli ve 2017/4 E., 2018/5 K. sayılı İçtihadı Birleştirme Kararı). Somut olaya gelince; dava konusu senetlerin bono niteliğinde olup kambiyo vasfı taşıdığı, bono borçlusunun tüzel kişi olması hâlinde, yetki belgesinde şirketi temsile yetkili şahısların bonoyu imzalamış olmasına ve usulünce kaşe basılmış olmasına dikkat edilmelidir.
 Bu durumda, bonodan doğan sorumluluk doğrudan doğruya temsil edilen tüzel kişiye ait olur. Yetkisiz imza hâlinin düzenlendiği TTK’nın 778. maddesinin 1. fıkrası uyarınca bonolarda da uygulanması gereken aynı Kanunun 678. maddesi “Temsile yetkili olmadığı hâlde bir kişinin temsilcisi sıfatıyla bir poliçeye imzasını koyan kişi, o poliçeden dolayı bizzat sorumludur; bu poliçeyi ödediği takdirde, temsil olunduğu kabul edilen kişinin haiz olabileceği haklara sahip olur. Yetkisini aşan temsilci için de hüküm böyledir.” şeklindedir. Somut olayda; borçlu şirket, aval verenin yetkisiz bir şekilde senede imza altına aldığı yönünde itirazda bulunmuştur.Tarafların ileri sürmüş olduğu maddi vakıaların hukuki nitelendirmesini yapmak yani somut olay ya da ilişki bağlamında işlerlik kazanacak hukuk kurallarını araştırıp bulup uygulamasını gerçekleştirmek, hâkim tarafından kendiliğinden yerine getirilmesi gereken bir görevdir (6100 sayılı HMK'nın 33. maddesi).
 
@@ -37,6 +39,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere; 1- Davalı ... Tic. Ltd.
 
 ## İstanbul BAM 16. HD 2020/2225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621944000)
+
 G E R E K Ç E: Dava, İİK'nun 67.maddesi uyarınca açılan itirazın iptali davasıdır. Davacı taraf, adi senede dayalı olarak davalı aleyhine genel haciz yoluyla ilamsız icra takibi başlatmış, davalı taraf ise takibe itiraz etmiştir. Davacı taraf, dava dilekçesinde her ne kadar 6102 Sayılı TTK'nun 732 (6762 Sayılı TTK'nın 644) maddesine dayandığını belirtmiş ise de, anlatım taraflara niteleme ise Hakime aittir. 6102 Sayılı TTK'nın 732.maddesinde düzenlenen sebepsiz zenginleşme hükümlerinin uygulanabilmesi için ortada zamanaşımına uğramış kambiyo senedi bulunması gerekir. Oysa gerek takip dosyasındaki, gerekse dava dosyasında davacı vekili tarafından delil listesi ekinde sunulan senet örneğinin incelenmesinde, dava konusu senette keşide yerinin bulunmadığı anlaşılmakta olup söz konusu senet bu haliyle adi senet niteliğinde olup kambiyo senedi niteliğini taşımamaktadır. Dolayısıyla somut olayda 6102 Sayılı TTK'nun 732 (6762 Sayılı TTK'nın 644) maddesindeki sebepsiz zenginleşme hükümlerinin uygulama yeri bulunmamaktadır. Ayrıca ... dışındaki davalıların aval veren olarak kabul edilip bu kişilerin sorumlu olmayacakları yolundaki gerekçe de hatalıdır.
 Zira dava konusu senet kambiyo senedi niteliğinde olmadığından diğer davalılar aval veren olarak değerlendirilemeyecektir. Takip ve dava konusu senedin adi senet niteliğinde olduğu ve ödeme vaadi içerdiği görülmüştür. Senedi düzenleyenlerin davalılar, alacaklısı ise davacıdır. Dolayısıyla davalılar senet bedelinden sorumludur. İlk derece mahkemesince davalılardan ... hakkındaki dava kabul edilmiş olup kararı sadece davacı vekili istinaf etmiştir. Bu durumda diğer davalılar ... ile ...'in senet bedelini ödediklerini usulüne uygun delillerle ispatlamaları gerekir. Bu hususun ispatı bakımından davalılar ... ile ...'e ispat olanağı tanınarak tüm deliller birlikte değerlendirildikten sonra varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken hatalı değerlendirme ve eksik inceleme sonucu yazılı şekilde karar verilmesi usul ve yasaya aykırıdır. Yukarıda yapılan açıklamalar gözetildiğinde davacı vekilinin istinaf talebinin kabulü gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
@@ -45,6 +49,8 @@ Zira dava konusu senet kambiyo senedi niteliğinde olmadığından diğer daval�
 MUHALEFET ŞERHİ Davacı vekili, davalıların zamanaşımına uğrayan bono nedeniyle sebepsiz zenginleştiğinden bahisle açılmıştır. Davacının ıslah talebi bulunmadığı gibi, yargılama sırasında davalıların muvaffakatı ile HMK 141. Madde gereğince iddialarını da genişletmemiştir. TTK 644. Madde de; zamanaşımına uğrayan bonolara dayalı sebepsiz zenginleşme davasının hamil tarafından keşideciye karşı, bir yıllık zamanaşımı süresi içinde açılması gerektiği düzenlenmekle, somut olayda hamil davacı, kefillere karşı başvuru hakkını yitirdiğinden, mahkemenin davalı kefiller ... ve ... hakkında açılan davanın reddine karar vermesi yerinde olduğundan …
 
 ## İstanbul BAM 12. HD 2020/1389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627718400)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; davalı bankanın, davacının geri alma iradesine muvafakat verdiğinin görülmediği, bu haliyle davacının, kefaletten vazgeçmesinin hukuki sonuç doğurmadığı gerekçesiyle açılan davanın reddine karar verilmiştir.
 
@@ -77,6 +83,8 @@ anlaşıldığından davalının istinaf başvurusunun HMK 353/1.b.1 maddesi ger
 
 ## İstanbul BAM 14. HD 2020/1152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613479000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; ''... Toplam 37 adet teminat mektubu bedeli olan 1.457.033,50 TL ve 150.000 USD nin ( yabancı para gayri nakit alacağın fiili ödeme günündeki TCMB efektif satış kuru Türk Lirası karşılığının) davacı banka nezdinde açılacak faizsiz bir hesaba davalı şirket tarafından depo edilmesine daha sonra tazmin edilerek nakde dönüşmesi halinde tazmin tarihinden tahsil tarihine kadar işleyecek yıllık %76,50 temerrüt faizi ve faizin %5 BSMV si ile tahsili şeklinde takibin devamına karar vermek gerekmiştir.
 
 …
@@ -91,6 +99,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madd
 
 ## İstanbul BAM 16. HD 2020/330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572515100)
+
 …
 
 : Dava ihtiyati hacze itirazın reddine ilişkin ilk derece mahkemesi kararının istinafından ibarettir.2004 sayılı İİK.'nun ihtiyati haciz şartlarını düzenleyen 257 nci maddesinde vadesi gelmiş ve rehinle temin edilmemiş bir para borcunun alacaklısının borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını, alacakları ile diğer haklarını ihtiyaten haczettirebileceği belirtilmiştir.İhtiyati haczin bir para alacağının ödenmesini güvence altına alan tedbir niteliğinde bir kurum olması nedeniyle mahkemece bu yöndeki istem değerlendirilirken yaklaşık ispat kurulanına göre hareket edilmelidir. 2004 sayılı İİK'nın 258/1. maddesi hükmüne göre ihtiyati haciz kararı verilebilmesi için mahkemenin ''alacağın varlığı hakkında kanaat edinmiş olması'' yeterlidir. Mahkemenin ''alacağın varlığına kanaat edinmiş olmasından'' anlaşılması gereken alacağın usul hukuku kurallarına göre kesin veya tam olarak ispat edilmesi değildir. Diğer hukuki himaye tedbirlerinde olduğu gibi ihtiyati hacizde de amaç davaya ilişkin yargılamadan farklı olarak, maddi hukuka dayanan hak bakımından nihai bir karar verip, uyuşmazlığı esastan sona erdirmek değildir.
@@ -99,6 +109,8 @@ Hukuk Dairesinin 14/01/2015 gün ve 2014/18273 Esas, 2015/284 Karar sayılı kar
 5-Senetlerin boş olarak düzenlendiği hususu ihtiyati haciz yargılamasının konusunu teşkil etmemektedir. Şartları varsa ve kanıtlanabilirse ancak menfi tespit davasının konusunu oluşturacak bir savunmadır. 6-KHK ile asıl borçlu şirket ve ortaklarının durumundan farklı olarak eldeki ihtiyati hacizde kambiyo senedine dayalı bir aval verenini sorumluluğu söz konusu olmakla talep edilemezlik iddiaları yerinde değildir. İhtiyati hacze itirazda itiraz nedenleri sınırlı olup, alacağın rehinle temin edildiği yönündeki iddialar dışındaki iddialar geniş bir yorumla ihtiyati haczin dayanağına itiraz olarak kabul edildiğinde dahi ilk derece mahkemesi kararı yerinde olup, açıklanan tüm gerekçeler ile ihtiyati hacze itirazın reddine dair ilk derece mahkemesi kararı yerinde olmakla istinaf edenlerin tüm istinaf taleplerinin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2020/275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577169700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 5.500.000-euro karşılığı 35.575.500-TL alacak yönünden borçluların taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacakları üzerine %15 teminat karşılığı ihtiyati haciz konulmasına karar verilmiştir.
 
@@ -113,6 +125,8 @@ Buna göre TBK 586 maddesinde düzenlenen kefile başvurabilmenin şartları ara
 HÜKÜM :Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz edenler vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2020/245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615534600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...Komiser heyetince sunulan 19.02.2020 tarihli rapor ile ... A.Ş., ...
 

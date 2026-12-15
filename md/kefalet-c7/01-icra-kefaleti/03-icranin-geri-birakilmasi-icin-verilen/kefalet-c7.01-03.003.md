@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/32285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103181900)
+
 Davacı, SGK dan aylık maaşının yattığı davalı bankadan arkadaşlarının baskısı ile iki kefili teminat göstererek ihtiyaçları için tüketici kredisi çektiğini, kredinin düzenli ödenmesi için otomatik ödeme talimatı verdiğini, kefillerinin düzenli ödeme yapmadığı için tekrar bankaca hesabına bloke konulduğunu, 5434 sayılı yasaya göre muris babasından dolayı bağlanan aylığına haciz ya da bloke konulamayacağını bu yüzden maaş hesabına konulan blokenin kaldırılmasını istemiştir.
 
 Davalı, davacı hakkında bir takip ve haciz bulunmadığını, kredi sözleşmesi ve ekine göre bankanın virman takas, mahsup hakkı bulunduğunu, davacının talebinin dürüstlük kuralına aykırı olduğunu savunarak davanın reddini dilemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda izah edilen sebeplerle davalının temyiz isteğinin kabulüyl
 
 ## Yargıtay 11. HD 2014/19923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102274200)
+
 Mahkemece tüm dosya kapsamına göre, alacaklı banka tarafından düzenlenen muacceliyet ihtarnamesinde, alacağın 3. kişi tarafından rehinle temin edilmiş olduğu anlaşıldığı gerekçesiyle istemin reddine karar verilmiştir.
 
 …
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen (alacaklı) vek
 
 ## Yargıtay 19. HD 2014/14528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107207800)
+
 Davalı vekili, ipotek resmi senedinin 1. maddesindeki müşterek borçlu müteselsil kefalet hükmü gereğince davacıların borcun tamamından sorumlu olduklarını, davacılar tarafından dava dışı S. Y.'a verilen vekaletnamede “... ilgili bankalar nezdinde temsile, kredi sözleşmeleri ve taahhütnameleri imzaya...” şeklinde ibareler bulunduğunu, davacıların takibe itiraz etmediklerini, bir anlamda vekilin işlemlerine icazet verildiğini bildirerek davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere göre, davacılar tarafından dava dışı S. Y.'a verilen vekaletname ile bankalar nezdinde kredi sözleşmeleri ve taahhütnameler imzalama yetkisi verildiği, vekaletnamenin süreli olmayıp ipotek resmi senedinin düzenlendiği tarihe kadar vekilin azledildiğine dair dosyaya bir delil sunulmadığı, dava dışı S.
@@ -64,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/13159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107356400)
+
 Mahkemece yapılan yargılama sonucunda, davadışı şirket ile davacı arasındaki sözleşmeye istinaden davadışı asıl borçlu lehine 1 adet 10.820-TL bedelli teminat mektubu verilerek gayrinakdi kredi kullandırıldığı, kullandırılan kredi şartlarına uyulmaması üzerine hesabın kat edilerek müteselsil kefil olan davalılara kat ihtarnamesinin gönderildiği, 30.06.2010 tarihi itibari ile temerrütün gerçekleştiği, davalılar aleyhine icra takibine geçilerek komisyon borcundan dolayı nakit alacağın ödenmesinin ve meri teminat mektubu bedelleri bakımından da gayrinakdi alacağın depo edilmesinin istenmiş olduğu, davalı kefillerin asıl borçlu şirketin ortaklığından ayrılmış olmasının kefilliği sona erdirmeyeceği, teminat mektubu iade edilinceye kadar bankanın komisyon talep hakkı bulunduğu, uygulamada ve 01.06.2003 tarihinden sonra davacı banka tarafından alınan kararda yıllık %2 devrevi minimum komisyon uygulanacağı belirtildiğinden borçlu lehine olarak yıllık %2 oranı üzerinden komisyon oranının uygulanması gerektiği, sözleşmenin 44. maddesi gereğince %105 üzerinden temerrüt faizi uygulanması gerektiği halde, davacı tarafça %44 oranı üzerinden temerrüt faizi talep edildiği, sözleşmenin 13 ve 20.13
 maddeleri gereğince davalıların meri teminat mektubundan dolayı komisyon borcundan ve depo talebinden sorumlu olup kefalet limitlerinin alacak miktarının üzerinde bulunduğu, gümrük teminat mektupları yönünden güncellenmiş değer üzerinden depo talep edilmiş ise de, gümrük teminat mektubu üzerindeki bedelin azami bir rakam olup kesin tutarın ancak tazmin tarihi itibari ile hesaplanmasının mümkün olduğu, tazmin halinde gecikme zammı ve faizinin hesaplanabileceği, depo talebinde ise bu durumun dikkate alınamayacağı, bu nedenle sadece mektup üzerinde belirtilen miktar konusunda depo kararı verilebileceği gerekçeleriyle davanın kısmen kabulü ile, tahsilde tekerrür olmamak üzere, icra dosyasına yapılan itirazın kısmen iptaline, takibin, nakdi alacak yönünden;
 44.483,94-TL üzerinden 13.126,52-TL asıl alacağa takip tarihinden itibaren asıl alacağa işleyecek %44 temerrüt faizi %5 gider vergisi ile tahsiline, gayrinakdi alacak yönünden; meri teminat mektup bedeli 10.820-TL'nin deposunu teminen talepnamedeki diğer koşullarla devamına, nakdi alacağa ilişkin fazla istemin reddine, alacağın likit olması nedeni ile hükmolunan nakdi alacak miktarı üzerinden %20 oranında hesaplanan 8.896,78-TL icra inkar tazminatının davalılardan tahsiline, davacının tazminattan muaf olması nedeniyle davalı tarafın kötüniyet tazminat talebinin reddine karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
@@ -73,6 +81,8 @@ maddeleri gereğince davalıların meri teminat mektubundan dolayı komisyon bor
 SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/12207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107215200)
 
 Dava, bankadan temlik alınan genel kredi sözleşmelerinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -90,6 +100,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalılar vekili ile
 
 ## Yargıtay 19. HD 2014/9551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107183900)
+
 Davacı vekili, müvekkili banka ile dava dışı T. Yemek Üretim AŞ. arasında yapılan Genel Kredi Sözleşmesini davalının müşterek borçlu ve müteselsil kefil olarak imzaladığını, dava dışı anılan şirketin keşide ettiği 3 adet çekin asgari sorumluluk bedelinin depo edilmesi, masrafın tahsili için yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu ileri sürerek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -102,6 +114,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına 
 
 ## Yargıtay 19. HD 2014/8731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107030800)
+
 Mahkemece, T.. K.. yönünden davacı banka lehine 01.03.2012 tarihli 250.000 TL bedelli ipotek tesis edilmiş olduğu gerekçesiyle talebin reddine karar verilmiş, kararı ihtiyati haciz isteyen (davacı) vekili temyiz etmiştir.
 
 İcra ve İflâs Kanunu'nun 257’nci maddesi uyarınca, alacağın rehinle temin edilmesi hâlinde borçlu hakkında ihtiyati haciz kararı verilemez. Aleyhine ihtiyati haciz istenen T.. K.. müteselsil kefil olup, Türk Borçlar Kanunu’nun 586’ncı maddesi uyarınca alacak ipotekle temin edilmiş olsa bile aleyhine ihtiyati haciz istenmesine bir engel bulunmamaktadır. İpoteğin müteselsil kefaletin teminatı olarak düzenlenmesi durumunda müteselsil kefil hakkında ihtiyati haciz istenemez.
@@ -111,6 +125,8 @@ Somut olayda genel kredi sözleşmesinin asıl borçlusu T. K. olup, dosya içer
 SONUÇ: Yukarıda açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/1079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107188100)
 
 Davacı vekili, davalılardan müteselsil kefil sıfatı imzaladıkları genel kredi sözleşmesinden kaynaklanan borcun ödenmemesi nedeniyle girişilen icra takibine itiraz ettiklerini itirazın haksız ve yersiz olduğunu ileri sürerek iptali ile takibin devamına ve %20'den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -130,6 +146,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2013/19771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481799100)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
 Davalı vekili; müvekkilinin iradesinin sadece 260.000-TL ipotek verme yönünde olduğu, ipotek bedeline ek olarak 260.000-TL bedel için kefil olma iradesinin bulunmadığını, davacının ipotek senedinde müvekkilinin iradesini sakatladığını belirterek davanın reddini savunmuştur.
@@ -142,6 +160,8 @@ Uyuşmazlık tacirler arasında düzenlenen genel kredi sözleşmesi ve bu sözl
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 22. HD 2013/19751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780665100)
 
 Davacılar vekili, müvekkillerinden davacı ...'ın davalıya ait işyerinde satış elemanı olarak çalıştığını, davacının işe girebilmek için davalı işverenin isteği üzerine boş teminat senedine imza attığını, ağabeyi davacı ...'ın da anılan senede kefil olarak imza attığını, davacı işçi ...'ın iş sözleşmesinin haklı sebep olmadan feshedildiğini ve fakat işverence teminat senedi olarak hazırlanan senedin iade edilmediğini, davalı işverenin anılan senet üzerine 25.000,00 TL bedel yazarak haksız ve kötüniyetli olarak icra takibi başlattığını beyanla, Ankara 19. İcra Müdürlüğünün 2010/7325 sayılı icra takibine konu senetten kaynaklı müvekkillerinin borcu bulunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -157,6 +177,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/17511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483144400)
+
 Davacı vekili, Bankacılık Düzenleme ve Denetleme Kurulunun kararı ile tüm aktif ve pasifleri ile müvekkili bankanın bünyesinde birleştirilmiş olan ... Bank A.Ş. ... şubesinden davalı tarafın kefaleti ile kullanılan kredilerden doğan alacağın tahsili için davalı hakkında yaptıkları icra takibinin itiraz üzerine durduğunu belirterek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini istemiştir.
 
 …
@@ -168,6 +190,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA
 
 ## Yargıtay 19. HD 2013/15718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492934700)
+
 Davalı vekili, kredi miktarının aslında 10.000 TL olup bu miktarda kredi kullanılıp bedeli ödendiği halde davacının sözleşmede boş bırakılan limit kısmına sonradan 50.000 TL yazdığını, sonradan davadışı borçluya başka kredilerin kullandırıldığını kredi borcunun katedilmesi üzerine davacı yanca talep edilen 28.024,00 TL ana paranın banka yararına verilen ipotekli gayrimenkullerin davadışı üçüncü kişilere satışı yapılmak suretiyle 28.092,00 TL olarak asıl borçlu tarafından alacaklıya ödendiğini ve ipoteklerin kaldırıldığını bildirerek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece; benimsenen bilirkişi raporu doğrultusunda İİK 45. maddesine aykırı şekilde ipoteğin paraya çevrilmesi yoluyla takibin sonuçlandırılmadan davaya konu takibin yapılması doğru olmadığı gibi, dosya kapsamı irdelendiğinde kalan alacak yönünden ipotek tutarının borcu karşıladığı ancak bankanın satış için dört sene beklediği, bir kısım taşınmazlar yönünden ipoteği kaldırdığı ve kefili bilgilendirmeden sorumluluğunu arttırdığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -178,6 +202,8 @@ Mahkemece; benimsenen bilirkişi raporu doğrultusunda İİK 45. maddesine aykı
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/10701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535804300) ⚠ Bedesten künyesindeki karar tarihi (10.06.2013) metindeki hüküm tarihiyle (15.07.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; aynı ihtarname ile alacağın asıl borçlu ve kefillerden talep edilmesinin TBK'nın 586/1. maddesinde yer alan yasal düzenlemeye aykırı olduğu, davalı kefil yönünden alacağın henüz istenebilir olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -193,6 +219,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/7536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012468400)
+
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, genel kredi sözleşmesinin teminatı olarak kefil ...’nın taşınmazında ipotek tesis edildiği, takip talebinde de bu husus belirtilerek icrai hacze dönüştürüldüğü, rehinle temin edilmiş bir alacak bulunduğu, ihtiyati haczin şartlarının oluşmadığı gerekçesiyle itirazın kabulü ile ihtiyati haciz kararının İİK’unun 265/4 maddesi gereğince kaldırılmasına karar verilmiştir.
 
 …
@@ -204,6 +232,8 @@ Buna göre, ipoteğin asıl borçlu lehine verilmesi halinde bu durumun anılan 
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz talep eden alacaklı banka vekilinin temyiz itirazının kabulü ile kararın alacaklı banka yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2012/3124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553096400)
 
 Mahkemece, davanın reddine karar verilmiştir.
 
@@ -226,6 +256,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 12. HD 2009/14955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68054500)
+
 6.3.2007 tarihinde yürürlüğe giren 5582 Sayılı Kanunla 4077 Sayılı Kanuna eklenen 10/B maddesinin 8.fıkrasına göre, "Kullanılan finansmanın teminatı olarak şahsi teminat verildiği hallerde, konut finansmanı kuruluşu, asıl borçluya ve diğer teminatlara başvurmadan, kefilden borcun ifasını isteyemez". Bu husus kamu düzenine ilişkin olup mahkemece kendiliğinden gözetilir.
 
 …
@@ -233,6 +265,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 SONUÇ :Borçlu M...Y... vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/17708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70601600)
 
 Borçlu muteriz A.... kredi sözleşmesinin müteselsil kefilidir. Kredi sözleşmesinin müteselsil kefil tarafından alacaklı yararına verilen rehnin kefaletin teminatı olarak değil kredi sözleşmesinin teminatı şeklinde düzenlenmesi durumunda, müteselsil kefilin sorumluluğu rehin limiti ile sözleşmedeki kefalet limitini kapsadığından hakkında ayrı ayrı takip yapılabilir. Bunun ötesinde tahsilde tekerrüre meydan verilmemek kaydı ile takip yapıldığı da gözden uzak tutulmamalıdır. Hukuk Genel Kurulu’nun 14.10.1972 tarih ve 215/841 sayılı kararında da benimsendiği gibi İİK.nun 45. madesi asıl borçlular için sevkedilme olup alacağı rehinle temin edilen bir kimsenin rehni veren hakkında doğrudan doğruya genel haciz yolu ile takibe geçmesini önlemektedir. BK.nun 487. maddesinde ise (kefil borçlu ile beraber müteselsil kefil ve müşterek müteselsil borçlu sıfatı ile veya bu gibi diğer bir sıfatla borcun ifasını deruhte etmiş ise; alacaklı asıl borçluya müracaat ve rehinleri nakte tahvil ettirmeden evvel kefil aleyhine takibat icra edilebilir.) denilmektedir.
 Yasa koyucu anılan madde ile alacaklının haklarını güvece altına almak istemiş ve ona asıl borçluyu takip etmese ve rehin gibi alacağın sağlam teminatına müracaatta bulunmasa dahi, doğrudan kefili takip etmesi hakkını vermiştir. Bu durumda kredi sözleşmesine dayanılarak genel haciz yolu ile kefil hakkında takip yapılmasında bir usulsüzlük bulunmamıştır.

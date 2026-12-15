@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698319900)
+
 Dava, İİK 285 vd maddelerinde düzenlenen konkordato talebidir.
 
 …
@@ -37,6 +39,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1- Alacaklılar ..., ...
 
 ## İstanbul BAM 45. HD 2021/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692617400)
+
 01/06/2020 tarihli ara karar ile 7226 Sayılı Yasa'nın Geçici 1.maddesi ve 30/04/2020 tarih 31114 sayılı Resmi Gazete'de yayımlanan 2480 Sayılı Cumhurbaşkanı Kararı gereğince 22/03/2020-15/06/2020 tarihleri arasında duran ve işlemeyen konkordato mühletinin 16/06/2020 tarihinden itibaren durduğu süre kadar uzatılmasına ve bu sürenin bitim tarihi olan 02/08/2020 tarihinden itibaren 2 aylık ek geçici mühlet verilmesine karar verilmiştir. Konkordato komiser heyeti tarafından sunulan 09/03/2020 tarihli ön raporda; davacı ...'ın toplam şahsi borcunun 493.800,00 TL alacaklarının 578.077,00 TL, davacı ...'ın şahsi borcunun 32.200,00 TL, davacı ...'ın şahsi borcunun 64.000.00 TL olduğu, davacı ...'ın adına kayıtlı 6 adet taşınmazından 5 adedinin, davacı ...'ın ise tek taşınmazının ... Limited Şirketinin bankalardan kullanmış olduğu krediler nedeniyle ipotekli olduğu, davacı ... adına kayıtlı taşınmaz bulunmadığı, davacıların borçlarına kefil oldukları ...
 Limited Şirketinin finansal verilerine göre borca batık olmadığı, şirketin sunmuş olduğu ön projenin finansal verileri ile uyumlu olduğu, İİK 286.maddede yer alan belgelerin şirket yetkilileri tarafından sunulduğu, şirketin konkordato projesinin belirtilen hedefler doğrultusunda başarı ihtimalinin yüksek olduğu, konkordato sürecinin tamamlanmasından sonra şirketin borçlarını ödeyebilecek durumda olması nedeniyle davacıların şirket borçlarına karşı kefaletlerinin de ortadan kalkacağı belirtilmiştir. Davacılar tarafından ayrı ayrı sunulan 18/08/2020 tarihli revize projede; Davacıların konkordato talebi, ...
 Limited Şirketinin özellikle banka borçlarına davacıların müşterek ve müteselsil kefil olmasından kaynaklandığı için bu kefillik nedeniyle davacıların maruz kaldığı takiplerden dolayı şahsi borçlarının da gecikmeye girdiği ancak davacıların birlikte şahsi borçlarını ödemek için Borçlar Kanunu'nun 620. maddesine göre Adi Ortaklık Sözleşmesi yapacakları, adi ortaklıklar tüzel kişiliğinin bulunmamasından dolayı gelir veya kurumlar vergisi mükellefi olmadığı için bu şekilde elde edilecek gelirden şirket ile ilişkisi olmayan şahsi borçların ödeneceği, adi ortaklığın merkezinin ...'a ait olan ... Mah ... Sok No:...
@@ -50,6 +54,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ... ve ...'ı
 
 ## İstanbul BAM 12. HD 2021/931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670667300)
+
 …
 
 : TBK nun 586/2. maddesi gereğince; ''Alacak teslime bağlı taşınır rehni veya alacak rehni ile güvenceye alınmışsa ,rehnin paraya çevrilmesinden önce kefile başvurulamaz.Ancak alacağın rehnin paraya çevrilmesi yoluyla tamamen karşılanamayacağının önceden hakim tarafından belirlenmesi veya borçlunun iflas etmesi veya konkordato mehli verilmesi hallerinde rehnin paraya çevrilmesinden öncede kefile başvurulabilir." Anonim şirket hisse rehni TMK 939 vd.maddeleri uyarınca teslime bağlı taşınır rehnii hükümlerine tabiidir. 2 Eylül 2015 tarihinde rehin veren ... A.Ş., ... ve ... A.Ş. İle alacaklı banka arasında ... AŞ hisselerinin 1.derecede rehnedildiğine dair rehin sözleşmesi imzalanmıştır. ... AŞ deki hisseleri borca karşılık rehin verilen ... A.Ş.'nin 112.500 adet hisseyi temsilen ilmühaberler ihtiyati haciz isteyen alacaklıya teslim edilmiştir.
@@ -60,6 +66,8 @@ Alacaklı vekili hisse senetlerinin alacağı karşılamayacağını ileri sürm
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden alacaklı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664200800)
 
 Maddesi gereğince SMMM bilirkişi ...'dan alınan raporda; davaya konu icra dosyalarındaki bonoların, davacının 2014 yılı kayıtlarında kayıtlı olmadığı, davacının ticari defterlerinin sahibi lehine delil niteliği taşıdığı, davalının sunduğu 2014 yılı bilgisayar çıktılarında da davaya konu senetlerin kaydının bulunmadığının mütalaa edildiği, taraf defter kayıt ve belgelerinin hususiyetlerinin değerlendirildiği görülmüştür.6098 Sayılı TBK.'nun 74. Maddesine göre; Hâkim, zarar verenin kusurunun olup olmadığı, ayırt etme gücünün bulunup bulunmadığı hakkında karar verirken, ceza hukukunun sorumlulukla ilgili hükümleriyle bağlı olmadığı gibi, ceza hâkimi tarafından verilen beraat kararıyla da bağlı değildir. Aynı şekilde, ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da hukuk hâkimini bağlamaz. Davacı şirket A.Ş. olup, ortaklarından ayrı bir tüzel kişiliği vardır. Her ne kadar şirket yetkilisi (aynı zamanda ortak) ... hakkında da dava açılmış ise de; ortağın haksız fiili sübuta ermesi halinde şirketin ortağa sorumluluk davası açması mümkündür. Kaldı ki, henüz ortak hakkındaki dava devam etmektedir.
 Davanın kambiyo senedine dayanması ve imzanın şirket adına atılması nedeniyle şirket tüzel kişiliği bakımından senedin bağlayıcı olup olmayacağı şirketin borç altına girip girmeyeceğinin irdelenmesi gerekmektedir. Bilirkişi raporu, ceza dosyası, sanık ifadeleri ve tüm dosya kapsamına göre senetlerin lehtarı olan ...San. Tic. Ltd. Şti.'nin davacı şirketten alacaklı olmadığı, dava konusu senetlerin davacının ticari defterlerine kayıtlı olmadığı sabittir. 2014 yılında davacı şirket ile davalı .... Ltd. Şti. arasında faturaya dayalı bir alışveriş bulunmamaktadır. Davacı şirketin defter kayıtlarında davalı firmanın 01/01/2014 tarih 1 yevmiye numarasıyla açılış kaydının 2013 yılından devreden borç olarak 6.892,24 TL olarak, kapanış kaydının ise 31/12/2014 tarih, ... yevmiye kaydı ile aynı miktarda 27/03/2014 vadeli bono ile borcun sıfırlanmış olduğu, bu şekilde yıl sonu kapanışının yapılmak suretiyle kayıtlara işlendiği görülmüştür.
@@ -87,6 +95,8 @@ Kefiller tarafından konkordato talebinde bulunulmadığından ve asıl borçlu 
 
 ## İstanbul BAM 17. HD 2021/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633239800)
+
 Dava, İİK 285 vd maddelerinde düzenlenen konkordato talebidir.
 
 …
@@ -96,6 +106,8 @@ Adi borçlu ( tacir olmayan) ayrıca alacaklılarının bir listesini vermeli ve
 
 ## İstanbul BAM 17. HD 2020/2211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621045800)
+
 Dava, İİK 285 vd maddelerinde düzenlenen konkordato talebidir.
 
 …
@@ -104,6 +116,8 @@ A.Ş ‘nin ...‘a olan 20.759.941,98 TL kredi borcuna karşılık ipotek veril
 İİK 305. madde gereğince kabul edilmesi gerektiği, ... alacağının nisaba eklenmemesinin kabul edilmemesi halinde reddi gerektiği belirtilmiştir. Mahkemece, yukarıda ayrıntılı şekilde belirtildiği üzere, konkordato talebinin, davacılar, ... A.Ş ve ... yönünden kabul edilerek tasdikine, diğer davacılar yönünden ise kesin mühletin kaldırılmasına ve talebin reddine karar verilmiştir. Konkordato komiser raporları, dosya kapsamına uygun, yeterli, gerekçeli ve mahkeme heyet talebi doğrultusunda, gerektiğinde alternatif görüş bildirilmiş olduğundan, buna dair istinaf nedenlerinin isabetli olmadığı kanaatine varılmıştır. 2004 sayılı İcra ve İflas Kanunun 305. madde başlığı ise “ Konkordatonun tasdiki Şartları “ dır.
 
 ## İstanbul BAM 17. HD 2020/1425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586020400)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE Dava, hukuki niteliği itibariyle 7101 sayılı Kanun ile değişik İİK'nın 285 ve devamı maddeleri gereğince geçici mühlet ve akabinde kesin mühlet kararı verilerek konkordatonun tasdikine ilişkindir.Mahkemece, davacı gerçek kişilerin kesin mühlet ve konkordato taleplerinin reddine karar verilmiş, karara karşı davacılar vekili istinaf yoluna başvurmuştur. 2004 sayılı İİK'nın 285. maddesinde, yetkili ve görevli mahkeme düzenlenmiş, yasada iflasa tabi olan borçlu için, İİK'nın 154. maddesine atıf yapılarak ilgili maddenin birinci veya üçüncü fıkradaki yazılı yerlerdeki, iflasa tabi olmayan borçlu için yerleşim yerindeki asliye ticaret mahkemesinin yetkili ve görevli olduğu vurgulanmıştır. Somut olayda, davanın, iflasa tabi olmayan davacı gerçek kişilerin yerleşim yerindeki asliye ticaret mahkemesinde açıldığı ve 6100 sayılı Hukuk Muhakemeleri Kanunun 74. maddesinde belirtilen şekilde davacılar vekilinin konkordato ile ilgili özel yetkinin mevcut olduğu anlaşılmıştır.
 Dosya kapsamından, gerçek kişi davacıların, ortağı oldukları şirketlerin borçlarına kefil oldukları, davacıların konkordato tasdiki davasının, şirketler ile birlikte aynı dava dilekçesinde açıldığı, mahkemece İİK'nın 286. maddesinde sayılan belgelerin eksiksiz olarak sunulduğu belirtilerek davacı gerçek kişiler ve şirketler lehine 30/05/2019 tarihinden geçerli olmak üzere 3 aylık geçici mühlet kararı verildiği, 29/08/2019 tarihli duruşmada 30/08/2019 tarihinden geçerli olmak üzere geçici mühletin süresinin 2 ay daha uzatıldığı, 30/10/2019 tarihli duruşmada borçlu şirketler için 1 yıllık kesin süre verildiği, davacı gerçek kişiler yönünden ise dosyanın tefrik edilerek davacıların kesin mühlet ve konkordato taleplerinin reddine karar verildiği görülmektedir.İİK 289. maddesinde, konkordatonun başarıya ulaşmasının mümkün olduğunun anlaşılması halinde borçluya 1 yıllık kesin mühlet verileceği düzenlenmiştir. Borçlunun iyileşmesi ve konkordatonun tasdiki ihtimali "konkordatonun başarı şansı" kavramı altında ifade edilmiştir. Başarı olasılığı kavramından anlaşılan husus, konkordato projesinin gerçekleşme şansına sahip görülmesidir.
@@ -117,6 +131,8 @@ Tüzel kişi ve kefillerinin konkordato taleplerini aynı dilekçede birleştiri
 konkordato projesinden ayrı olup, şirketlerin projesinin başarısına bağlanmış değildir. Ancak bankalara olan toplam 81.115.606,24 TL kefalet riski için ayrı miktarlarla sorumlu alan davacıların konkordato projelerinin, kefalet borcunun tamamını, belirli paylarda ve birlikte ödenmesine dayandığı görülmektedir. Ancak tüm kefillerin birlikte ve belirli paylarla 81.115.606,24 TL borcun ödenmesine ilişkin bütçe öngörmesi yeterli olmayıp, kefillerin her birinin ayrı ayrı kefalet riski nedeniyle ödemesi gereken miktar için bütçe oluşturması gerekir. Zira konkordatonun tasdiki için gerekli koşulların her bir borçlunun şahsında gerçekleşmesi gerekir. Kefalet borcu için davacıların birlikte kısmi ödeme ile kefalet riskinin tamamen ödenmesine dair teklifi, konkordato tasdiki için gerekli şartların her bir borçlunun şahsında gerçekleşmesi ilkesi ile bağdaşmayacağından mahkemece davacıların kesin mühlet talebinin reddine karar verilmesi yerindedir. Açıklanan nedenler ile ilk derece mahkemesi kararı usul ve esas yönünden hukuka uygun olduğundan, davacılar vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2020/816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587254600)
 
 Ticaret Limited Şirketi ile ...'ın da "müteselsil kefil" sıfatıyla imzaladığı "Genel Kredi Sözleşmesinin" örneği ile kredi hesabının kat edildiğine ilişkin ihtarnamenin davalılara noter vasıtasıyla tebliğ edildiğine ilişkin tebligat belgelerinin bulunduğu, diğer taraftan dava dilekçesi içeriğinde sözedilen İstanbul ... İcra Müdürlüğünün 2019/3461 (E) sayılı takip dosyasının Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden incelenmesinde ise; davalılardan ...'a ait olan, tapunun Tekirdağ İli, Marmara Ereğlisi İlçesi, ... Mahallesi, ... ada, ... parsel ve Tekirdağ İli, Marmara Ereğlisi İlçesi, ... parsel sırasında kayıtlı bulunan iki adet taşınmaz üzerine, adı geçen davalının kefaletlerinin teminatı olarak, davalı ... ile davacı ... AŞ arasında, 24.09.2018 günü 3.600.000,00 TL limitli ipotek tesisine ilişkin resmi senet düzenlenerek tapu siciline tescil edildiği, davacı ... AŞ tarafından davalı ... ile dava dışı ... Ticaret AŞ aleyhine İstanbul ... İcra Müdürlüğünün ... (E) sırasında kayıtlı ipoteğin paraya çevrilmesi yoluyla takibe başlandığı, buna karşın dava konusu kredi sözleşmesi bakımından davalı ...
 Limited Şirketinin kefalet sorumluluğunu temin eder biçimde, bulunduğu ileri sürülen borcun rehinle teminat altına alındığına dair kanıt bulunmadığı anlaşılmıştır. 2004 sayılı İcra İflas Kanununun (İİK) 257'nci maddesinin 1'inci fıkrası uyarınca; rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir. Aynı Kanunun 258'inci maddesine göre; ihtiyati hacze 50'nci maddeye göre yetkili mahkeme tarafından karar verilir. Alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeğe mecburdur. Anılan Kanunun 45'inci maddesi hükmüne göre de, rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı, yalnız rehinin paraya çevrilmesi yoluyla takip yapabilir.

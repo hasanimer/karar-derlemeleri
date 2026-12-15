@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2023/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887384400)
+
 Davacı vekili; 06.04.2016 tarihinde plakası ve sürücüsü tespit edilemeyen aracın davacı yayaya çarparak yaralanmasına neden olduğunu, davalıya başvurmalarına rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı tutularak 500,00 TL sürekli ve geçici işgöremezlik tazminatın dava itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 10.02.2020 tarihli ıslah dilekçesi ile sürekli iş göremezlik tazminatını 19.173,94 TL’ye, geçici iş göremezlik tazminatını 7.429,13 TL’ye yükseltmiştir.
 
 Davalı vekili, davacının eksik belgeyle davalıya başvurmuş olması nedeniyle davanın usulden reddini, sorumluluklarının gerçek zarar, sürücünün kusuru ve limit dahilinde olduğunu bu nedenle öncelikle davacı tarafından kendisine çarpan aracın cinsinin, plakasının, sürücüsünün, zararın, kusurun ispatlanmasını, kusur ve zarar yönünden ATK’dan rapor alınmasını, davacı memur olduğundan SGK tarafından yapılan ödemelerin sorulmasını, geçici işgöremezlik tazminatın teminat dışı olduğunu belirterek davanın reddini savunmuştur.
@@ -42,6 +44,8 @@ Davalı vekilinin istinaf başvurusunun HMK.nın 353/1-a-6 maddesi gereğince ka
 
 ## Ankara BAM 31. HD 2023/208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870167400)
+
 Davacı vekili ; müvekkili şirket ile davalı şirket arasındaki 30/03/2013 tarihinde sözleşme ile 1 adet dik milli, 900'lük kırıcı, 1 adet 1000x17.000 bant konveyörü, 1 adet 1000x18.000 bant konveyörü, 800'lük 15.000 bant konveyörünün 24/04/2013 tarihinde teslimi konusunda anlaştıklarını, günlük 500 TL gecikme cezası kararlaştırıldığını, sözleşmede yazılı makine ve aksamlarının bedelinin 160.000 TL+KDV olarak belirlendiğini, müvekkilinin sözleşme bedelinin bir miktarını peşin, bir kısmını ise çek ve senetlerle ödediğini, en son ...
 
 …
@@ -61,6 +65,8 @@ Dairemizin 23/11/2021 tarihli ilamında 3 madde halinde kararın kaldırılması
 O halde Mahkemece yapılacak işlem; son bilirkişi heyetine dava konusu makineler konusunda uzman 3 makine mühendisi bilirkişi de eklenerek rapor alınması; 23/11/2021 tarihli kaldırma kararımız madde madde incelenerek fiziki oran yöntemiyle hak edilen iş bedelinin bulunması, zarar taleplerinin niteliğinin ve seçimlik hakların tartışılması, gerekirse davacı tarafa HMK'nın 31. Maddesi kapsamında açıklama yaptırılması, ıslah yönünden zamanaşımı def'inin tartışılması, dosyadaki bilgi ve belgeler değerlendirilerek raporlar arasındaki çelişkinin giderilmesi ile ulaşılacak sonuca göre karar verilmesinden ibaret olacaktır.
 
 ## İstanbul BAM 45. HD 2023/112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864481400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ..Davalılardan ...'in kullandığı, diğer davalı ...'a ait iş yerinde yangın çıktığı, yangının yıldırım vb. harici bir sebepten kaynaklanmadığı, her ne kadar meteoroloji uzmanın yer almadığı kök raporda yangının yıldırım kaynaklı olduğu görüşü bildirilmiş ise de Meteoroloji Mühendisi Bilirkişi ...'un düzenlemiş olduğu raporda belirtildiği üzere olay anında şimşek/yıldırım olgusunun bulunmadığının teknik olarak ve kesin biçimde saptanmış olduğu, davalı ...'in kullandığı işyerinin tamamen yanmış olması sebebiyle, kesin yangın sebebinin belirlenemediği ancak davalı ...'in faaliyet gösterdiği ve yanması kolay hammaddelerin bulunduğu yerde yangının çıkmasının engellenmesi ve çıkan yangının söndürülmesi konusunda yeterli altyapının oluşturulmadığının sabit olduğu, bu nedenle hem ... malikinin hem kiracı sıfatıyla kullanıcı ...'in meydana gelen zarardan sorumlu olduğu sonucuna ulaşıldığı, Bilirkişi raporunda yangın sebebiyle davacı sigortacının, sigortalısının makine, tesisat, emtia, demirbaş ve dekorasyon hasarı değerlendirilip tespit edilerek mahkememizce rapor ve ek rapor hüküm vermeye elverişli görülerek davanın belirlenen tutar üzerinden kabulü
 " gerekçesi ile davanın kısmen kabulü ile 1.435.161,11-TL tazminatın (492.926,36-TL'sinin 21/03/2013, 942.234,75-TL'sinin 16/05/2013 tarihinden itibaren değişen oranda avans faiziyle birlikte) davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
@@ -87,6 +93,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı tarafın istinaf talebinin 
 
 ## İzmir BAM 11. HD 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847130900)
+
 Her ne kadar istinaf eden tarafça dosyada alınan raporlar arasında çelişki bulunduğu, çelişkinin giderilmesi için yeniden rapor alınması gerektiği istinaf nedeni olarak ileri sürülmüş ise de, kazanın meydana geldiği yerde kavşakta yollardan birinin üstün olduğunu gösteren trafik işaretinin bulunmadığı, bu nedenle ATK tarafından yolların eş değer olduğu kabul edilerek KTK'nun kavşaklarda geçiş ile ilgili 57.maddesinin c bendi dikkate alınarak olayın değerlendirildiği, Sigorta Tahkim Kurulu'na verilen raporda ve Sigorta Bilgi ve Gözetim Merkezi kayıtlarındaki değerlendirmede ise davacı aracının seyrettiği yolun anayol, davalı aracının geliş yolunun tali yol olduğunun kabul edildiği, olay yerindeki yol isimlerinden davacı aracının seyrettiği yolun cadde, diğer aracın geliş yolunun sokak olduğu belirtildiği, dosya içerisindeki olay yeri fotoğraflar incelendiğinde fiziki olarak cadde olarak isimlendirilen davacı aracının seyir yolunun anayol niteliğinde olduğunun görüldüğü, bu hususun olaydan sonra tanzim edilen kaza tespit tutanağı ile de sabit olduğu değerlendirilmekle davalı tarafın kusura ilişkin istinaf nedenleri yerinde değildir.
 
 Yine değişik iş dosyasındaki hasarlı parçalar yönünden alınan raporla dosyada alınan raporun farklı olduğunu, bilirkişilerce değerlendirilmediği ileri sürülmüş ise de, dava konusu aracın sağ ön kapısı, sağ ön çamurluk değişimi ve marşbiyel onarımını içerir hasar tespitlerinin birbiriyle uyumlu olduğu görülmüş, bu itibarla davalı tarafın hasarlı parçaların farklı olduğuna ilişkin istinaf nedeni yerinde değildir.
@@ -97,6 +105,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 3. HD 2022/3164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838458600)
+
 Dava ,kaçak elektrik faturaları nedeniyle menfi tespit talebine ilişkindir.
 
 …
@@ -104,6 +114,8 @@ Dava ,kaçak elektrik faturaları nedeniyle menfi tespit talebine ilişkindir.
 Ayrıca kaçak kullanımın başladığı tarih tüketimin en düşük olduğu 10/04/2020 tarihi olarak açıkça belirlendiğinden,davacı hakkında son işlem tarihi olarak belirtilen 15/03/2020 ile 10/04/2020 tarihi arasında 26 gün için kaçak ek tüketim hesabı yapılması gerektiği de açıktır. Bu doğrultuda davacı otelde harici hat çekilerek kaçak elektrik kullanıldığı belirlenmekle,aksinin ispat edilemediği, kaçak ve kaçak ek tahakkuk bedeline dair davalı tahakkuk hesaplarının ilgili yönetmelik hükümlerine ve mevzuata uygun olduğu, bu doğrultuda alınan bilirkişi heyet ek raporunun hüküm kurumaya elverişli bulunduğu anlaşılmıştır. Uzman raporu konusunda ise,bilirkişi raporu ile arasındaki çelişkinin giderilmesini gerektirir bir durumun olmadığı anlaşılmakla,davacının davasının ispat edilemediği görülmüştür. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## Kayseri BAM 3. HD 2022/1960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838209900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİİlk derece mahkemesince yapılan yargılama sonucunda; açılan davanın kısmen kabulü ile; 5.397,95 TL değer kaybı tazminatının 20/12/2019 tarihinden, 12.980,65 TL hasar bedeline ilişkin tazminatın ise 13/12/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacı tarafa verilmesine, (Davalı ... A.Ş'nin İhtiyari Mali Mesuliyet Sigorta Poliçesi kapsamında sorumlu tutulmasına), fazlaya ilişkin faiz isteminin reddine dair karar verildiği görülmüştür.
 
@@ -120,6 +132,8 @@ Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartları’nın A-1.madd
 
 ## Kayseri BAM 3. HD 2022/1760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825642100)
+
 Raporlar arasında çelişki olduğu takdirde çelişkinin mahkemece Karayolları Genel Müdürlüğü Trafik kürsüsünden seçilecek heyetten ya da İTÜ trafik kürsüsünden seçilecek heyetten rapor aldırılmak suretiyle çelişkinin giderilmesi gerekir.Somut olayda, Ankara ATK'dan kusur raporu alınmış, alınan 19/12/2018 tarihli kusur raporunda dava dışı ... 'ın sevk ve idaresindeki ... plaka sayılı otomobil ile davacının içerisinde yolcu olarak bulunduğu dava dışı ... 'ın sevk ve idaresindeki ... plaka sayılı motorsikletin çarpışması neticesinde yaralanmalı ve maddi hasarlı trafik kazasının meydana gelmesinde davacının yolcu olarak içerisinde bulunduğu ... plaka sayılı motorsikleti sevk ve idare eden dava dışı ... 'ın %25 oranında, ... plaka sayılı otomobili sevk ve idare eden dava dışı ... 'ın ise %75 oranında kusurlu olduğunun, rapor edilmiş olduğu, anlaşılmakla; sürüş kurallarına göre kusur tanzimi yapılmış olduğu, yolcu konumunda olan davacının sürüş kurallarına ilişkin herhangi bir kusuru söz konusu olmadığından kusur raporları arasında çelişki var olsa bile çelişkinin giderilmesinin bu dava dosyası açısından pratik bir önemi olmadığı, davacı yolcu haricinde kalan sürücü - işleten ve ZMMS
 sigortalarının müteselsil sorumluluk gereğince birbirlerine karşı açacakları rücu davalarında iç ilişkiye ilişkin sorumluluğun tayini bakımından önemli olduğu anlaşılmakla, davalı ... vekilinin kusur raporlarındaki çelişkinin giderilmesi gerektiği yönündeki istinafının yerinde olmadığı görülmüştür.Tazminattan indirim sebeplerini düzenleyen, Türk Borçlar Yasasının 52. maddesinde (Borçlar Kanunu 44. madde) öngörülen sebepler, daha çok zarar görenle ilgilidir. "Hiç kimsenin kendi kusurundan yararlanamayacağı" yönündeki genel hukuk ilkesinin etkisiyle, maddede sayılan belirli hal ve durumlarda tazminattan indirim yapılması mümkün bulunmaktadır.Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde söz konusu olan müterafik kusur Borçlar Kanunu'nun 44. maddesinde (6098 sayılı TBK md. 52. md.) düzenlenmiştir.
 
@@ -128,6 +142,8 @@ sigortalarının müteselsil sorumluluk gereğince birbirlerine karşı açacakl
 1-) Davalının istinaf başvurusunun KISMEN KABULÜ İLE; 6100 sayılı HMK'nın 353/1-a/6. maddesi gereğince Kayseri 1. Asliye Ticaret Mahkemesi'nin 2018/279 Esas 2021/727 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/1660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835055400)
 
 BİRLEŞEN İSTANBUL 4. ATM ' NİN 2015/1240 ESAS SAYILI DOSYASI YÖNÜNDEN, Davanın KABULÜ İLE, 3.407,22 TL geçici iş göremezlik tazminatı ve 70.860,93 TL sürekli iş göremezlik tazminatı olmak üzere toplam 74.268,65 TL maddi tazminatın dava tarihi olan 28/12/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Sigorta A.Ş ' den alınarak davacıya ödenmesine, karar verilmiştir. Karara karşı davacı vekili, davalı ... vekili ve davalı ... Sigorta Anonim Şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.
 Davacı vekilinin istinaf nedenleri; hüküm altına alınan tazminatlar bakımından, faiz cinsinin hatalı belirlendiği, bu nedenle ilk derece mahkemesince verilen kararın vekil edeni yararına kaldırılması gerektiği , buna karşılık davalıların istinaf itirazlarının yerinde olmadığı, ancak davalı tarafın istinaf itirazlarının kabulü ile yeniden bir yargılama yapılacak olur ise vekil edeninin uğradığı gerçek maluliyet oranının, esasen hükme esas alınan raporda belirtilenden esasen fazla bulunması nedeniyle, aleyhe olan hususları kabul etmedikleri ve maluliyet ve kusur oranlarında bir değişiklik olması halinde zarar hesaplamasının güncel asgari ücretlerdeki değişikliklerin gözetilerek yeniden yapılmasını istediklerine ilişkindir.Davalı ... vekili istinaf nedenleri; hükme esas alınan maluliyete ilişkin raporun, kaza tarihinde yürürlükte bulunan yönetmelik hükümlerine göre düzenlenmediği, kusura ilişkin belirleme ve kabulün de hatalı olduğu, talep konusu kazaya ilişkin olan bir başka hak sahibinin İstanbul 1.
@@ -145,6 +161,8 @@ HÜKÜM/ Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 
 ## Kayseri BAM 3. HD 2022/1516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813033300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama sonucunda; davanın kabulü ile, 38.100,21 TL kalıcı iş göremezlik tazminatı, 4.683,00 TL geçiçi iş göremezlik tazminatı ile 2.558,40 TL bakıcı gideri olmak üzere toplam 45.341,61 TL tazminat bedelinin davalı sigorta şirketinden temerrüt tarihi olan 16/12/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsili ile davacıya verilmesine dair karar verildiği görülmüştür.
 
 …
@@ -161,6 +179,8 @@ bakıcı gideri ve SGK sorumluluğunda olmayan (belgesiz) tedavi giderleri de an
 1-) Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2022/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785949800)
 
 O halde, mahkemece yukarıda belirtilen hususlarda inceleme yapılmak suretiyle, ...'a yazı yazılarak karşı davacı yüklenicinin üzerine aldığı işin davacı taşerona ait kısmı ile ilgili tüm belgeler getirtilerek, fazla kamulaştırma yapılıp yaplmadığı, yapılmış ise miktarın tespit edilmek suretiyle kusur ve sorumlunun belirlenmesi, santralin 17-22 Nisan 2012 tarihleri arasındaki dönemde kapalı olmasının sorumluluğunun kime ait olduğunun belirlenmesi ve bilirkişi heyeti raporları arasındaki çelişkiler giderilmek suretiyle sonucuna göre karar verilmesi gerekir.
 

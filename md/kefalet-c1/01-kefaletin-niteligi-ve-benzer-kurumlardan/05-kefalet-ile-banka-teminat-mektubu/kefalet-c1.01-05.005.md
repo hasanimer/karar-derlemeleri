@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/11926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040971800)
+
 Davalı ... vekili, imza inkarında bulunarak davanın reddini istemiştir.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin tüm
 
 ## Yargıtay 19. HD 2010/1834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812810700)
+
 Dava nakit alacağın tahsili, gayri nakdi alacakların ise depo edilmesi talebiyle girişilen takibe vaki itirazın iptali istemine ilişkindir.
 
 Davalı ... ile şirket vekili davanın süresinde açılmadığını, bedeli alınan teminat mektupları için yeniden depo talep edildiğini ve harici garantinin 30.11.1988’de sona erdiğini; diğer davalı ... vekili ise davanın süresinde açılmadığını, kredi sözleşmesindeki imzaların müvekkili eli ürünü olmadığını, teminat mektuplarının tazmin edilmediğini, borçlarının bulunmadığını, İcra ve İflas Kanunu'nun 68/b maddesine uygun bir ihtar gönderilmediğini, faiz oranının fahiş olduğunu, takip dayanağı sözleşmenin belirtilmediğini bildirerek davanın reddi gerektiğini savunmuştur.
@@ -53,6 +57,8 @@ Somut olayda davalı kefiller, diğer davalı şirketin borçlarına kefil olduk
 SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/5406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860070500)
 
 Dava; davalı ...bank’ın avans teminat mektubunun bedelinin depo ettirilmesi için giriştiği icra takibi üzerine açılmıştır. Davada davacının kefil olduğu sözleşmenin akim kaldığı iddiasına dayanılmıştır. Davalı ... ile sözleşme imzalayan şirket davada taraf değildir. Bu sözleşmenin yürürlükte olup olmadığı ve feshedilip edilmediği araştırılmamıştır. Araştırma sonucunda sözleşmenin feshedildiği ve teminat mektubu muhatabı ile bankanın bir alacağının kalmadığı anlaşılırsa bu takdirde davacının borçlu olmadığının tesbitine ve mektubun bankaya iadesine karar verilmelidir. Şayet sözkonusu sözleşme feshedilmemiş ise, teminat mektubunun iadesi, davalı ...’ca davalı bankaya bildirilmedikçe bankanın teminat mektubu bedelinin depo edilmesini isteyebileceğinin kabulü gerekir.
 Bu nedenle öncelikle teminat mektubunun verildiği sözleşme gereğince davacının kefil olduğu şirkete avans ödemesi yapılıp yapılmadığı, davalı bankanın teminat mektubu nedeniyle komisyon vs. alacaklarının bulunup bulunmadığı bilirkişi incelemesi yaptırılarak varsa bankanın alacak miktarı saptanmalı, teminat mektubu nedeniyle bir borç bulunmadığı tesbit edilirse davacının icra takibinden dolayı borçlu olmadığının tespitine karar verilmesi ile yetinilmeli, teminat mektubunun iadesi istemi reddedilmelidir. Aksi takdirde bankanın ve davalı ...’ın alacağı avans miktarı ile sınırlı olarak dava reddedilip kalan kısım için davanın kabulüne karar verilmelidir. Bu hususlar üzerinde durulmadan eksik inceleme ile yazılı şekilde hüküm tesisi doğru olmamış kararın bozulması uygun bulunmuştur.

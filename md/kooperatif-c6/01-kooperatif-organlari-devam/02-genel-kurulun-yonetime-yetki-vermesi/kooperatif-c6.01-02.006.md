@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194520900)
+
 Davalı kooperatif vekili cevap dilekçesi ile;
 Davalı kooperatifin 2006 yılında ferdileşmeyi gerçekleştirmesi nedeniyle ana yapıda uygulanması gereken kanunun kat mülkiyeti kanunu olduğundan davanın görevli sulh hukuk mahkemesinde görülmesi gerektiğini, iddiaları kabul anlamına gelmemek kaydıyla kanunda öngörülen süre yönünden ve davadaki tüm talepler yönünden zamanaşımı itirazında bulunduklarını, kooperatif bünyesinde ferdileşme sonucu bağımsız bölüm tapularını alan üyelerin mülkiyet haklarının kısıtlanmasının mümkün olmadığını, tapusunu alan üyelere veya kiracılarına işyeri açma ve çalışma ruhsatlarının Belediye tarafından verildiğini ve davalı kooperatifin ruhsat verme yönünden söz sahibi olmadığını bu nedenle dava konusu uyuşmazlığın muhatabının kooperatif olmadığından aktif husumet yokluğu nedeniyle reddinin gerektiğini, ana yapıda uygulanması gereken kanunun kat mülkiyeti kanunu olduğunun tartışmasız olduğundan dava konusunun tamamen mülkiyet ile ilgili olduğunu, davacı yanca kooperatif yönetim planına aykırı davranan kat maliklerine karşı dava açma haklarının bulunduğunu bu nedenle huzurdaki davanın kooperatife karşı açılmasının MK 2 maddesine aykırılık teşkil ettiğini, Tekstilkent yerleşkesinde 4000 nin üzerinde iş yeri
 olduğu bu işyerlerinin mülkiyetinin şahıslara ait olduğu, dolayısıyla her malik işyerini kiraya verirken veya kendi kullanırken kooperatif yönetiminden izin almadığını, davalı kooperatif tarafından Esenler Belediyesine 03.06.2010 tarih ve ... kayıt nolu, 19.09.2011 tarih ve 1026 nolu,22.02.2012 tarih ve ... nolu dilekçeler ile başvurulduğunu ve davacı kooperatifte bulunan işyerlerine yönetim planına uygun olarak ruhsat verilmesinin istendiğini, bu durumda kooperatifin yönetim planına aykırı olarak tekstil dışında faaliyet gösterilmesine izin verdiğinden bahsedilemeyeceğini, herhangi bir işyeri satın almış bir malikin taşınmazın değerinin artmadığı düşüncesiyle kooperatif yönetimine yada yapı müteahhidine dava açabileceğini ancak bu halde sonucun hiçbir hukuki alt yapısının olamayacağını, şu anda dahi tekstilkent yerleşkesinde doluluk oranının %60 civarında olduğunu, doluluk oranının düşük olması halinde taşınmaz değerinin de artmayacağının bir realite olduğunu, taşınmazın değerinin artmaması konusunda davacının kendi kusuru ile dahi zarar edebileceği ortada iken davacı yanın kötü niyetli şekilde 2006 yılından bu yana rızası ile sahip olduğunu ve dava konusu iddia ve taleplerine
@@ -54,6 +56,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, BAKIRKÖY 5. ASLİYE TİCAR
 
 ## Erzurum BAM 3. HD 2026/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207712500)
+
 Dava, kooperatif yöneticilerinin sorumluluğundan kaynaklı tazminat talebine ilişkindir.
 
 …
@@ -68,6 +72,8 @@ Maddesi kapsamında müteveffa davalılar tarafından usul ve yasaya aykırı ye
 ...-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/...-b-... maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183700300)
 
 Davalı vekili cevap dilekçesinde;
 27.07.2018 tarihli genel kurulda alınan kararların iptalini gerektiren bir sebep bulunmadığını, davacı tarafın ferdileşme ve tasfiye ile genel kurul kararlarının iptali taleplerinin birlikte görülemeyeceğinden tefriki gerektiğini, davacının kooperatifin ferdileştirilmesini ve tasfiyesini isteme hakkı olmadığı gibi bunu gerektirecek bir sebebin de bulunmadığını, kooperatifin süresinin sona ermediğini, ferdileşme hususunda karar vermeye yetkili kooperatif genel kurulu tarafından 09.07.2007 tarihli olağan genel kurul toplantısında alınan ferdileşme kararının açılan iptal davası neticesinde paylaşımda şerefiyelerin hesaba katılmadığı gerekçesiyle iptal edildiğini, bundan sonra ise davacının da aralarında bulunduğu ortaklar tarafından ferdileşme kararı verilmesi, şerefiyelerin de dahil edildiği güncellenen paylaşım cetvelinin iptali, yine ferdileşme ve tapu iptali ve tescil taleplerine ilişkin davalar açıldığını, halihazırda derdest davalar ve dağıtım tablolarında davacı da dahil kooperatif pay sahipleri arasında tam bir mutabakat sağlanamadığından ferdileşmenin tamamlanamadığını, ferdileşme ve tasfiyenin şartları oluşmadığı gibi Mahkemenin, bu konuda yetkili genel kurul ve yönetim
@@ -87,6 +93,8 @@ Kooperatifin 09/07/2007 tarihinde yapılan genel kurulunda bu bağımsız bölü
 1163 sayılı Kooperatifler Kanununun 81. maddesinin 2. fıkrasının son cümlesinde, konut kooperatiflerinde yapı kullanma izninin alınmasını müteakip en geç bir yıl içinde ortakların Kat Mülkiyeti Kanununa göre ferdi münasebet işlerinin sonuçlandırılacağı düzenlenmiş ise de, ferdileşmeye karar verme yetkisi kooperatif genel kuruluna ait bir yetki olduğundan bu konuda genel kurulun iradesinin yerine geçilerek mahkemece bir karar tesisi mümkün değildir. Bu nedenle, mahkemece dosya kapsamında yer alan delillerin tartışılması sonucu maddi olay ve hukuki değerlendirme ile neticeten tesis edilen hükümde usul ve yasaya aykırı bir yön bulunmadığından davacının istinaf başvurusu yerinde görülmediğinden mahkemece tesis edilen karar isabetli olmuştur.Açıklanan sebeplerle, ilk derece mahkemesince tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davacı tarafın istinaf başvurusunun reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2025/1468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183695900)
 
 Davalı vekili cevap dilekçesinde özetle; dava konusu uyuşmazlığın müvekkili Kooperatifin Yönetim Planından kaynaklandığını KMK dan kaynaklanan davalarda sulh hukuk mahkemesinin görevli olduğunu, bu nedenle davanın görevsizlikten reddi gerektiğini, davacının adresinin dava dilekçesinde belirtilmediğini, eksik unsurlar hakkında gereğinin yapılmasını talep ettiklerini, davacının dilekçesinde ikna etme faaliyetinin kim tarafından icra edildiğine değinilmediğini, soyut yöndeki bu iddianın hükme esas alınamayacağını, iş bu dava konusu uyuşmazlık ile ilgili Kooperatif Ana sözleşmesine hüküm bulunmadığını, ilgili Kanun uyarınca işyeri açma ve çalıştırma ruhsatlarını vermeye yetkili merciin Esenler Belediyesi olduğunu, bu sebeple müvekkiline husumet yöneltilemeyeceğinden davanın husumetten reddi gerektiğini, 9207 sayılı yönetmeliğin 5/b-2 maddesi gereğince umuma açık istirahat ve eğlence yerleri için yapılacak başvurularda yönetim planının mutlaka incelenmesi gerektiğini, ancak bu yerler dışında kalan işyerleri için yönetim planının incelenmesi ve ona uygun karar verilmesi zorunluluğu bulunmadığını, müvekkilinin değinilen hükümlere göre bir kısım dilekçeler ile Esenler Belediyesine
 başvuruda bulunarak yönetim planına uygun ruhsat verilmesinin rica edildiğini, bu durumda müvekkilinin tekstil faaliyeti dışında faaliyet göstermesine göz yumduğundan bahsedilemeyeceğini, müvekkili Kooperatif bünyesinde bulunan işyerlerinde sadece tekstil faaliyeti ile uğraşmanın günün ekonomik koşullarında oldukça zor olduğunu, bugün da hi doluluk oranı % 60 larda olan müvekkili kooperatifte faaliyeti sadece tekstil ürünleri ticareti ile sınırlandırmanın doluluk oranının % 60 lardan % 30 lara gerilemesine ve davacının taşınmazının değerinin şimdiki değerden daha az olmasına sebep olacağını, dava tarihi itibariyle müvekkili kooperatif bünyesinde bulunan işyerlerinde gösterilen faaliyet türlerine bakıldığında görüleceği üzere işyerlerinin çoğunun tekstil faaliyeti dışında faaliyet gösterdiğini, 8 Blokta toplam 462 dükkandan sadece 62 tanesinin tekstil faaliyeti ile uğraştığının tespit edildiğini, hiç bir kooperatif ortağının da mezkur fiili duruma itiraz etmediğini, kooperatif ortaklarından çoğunun bizzat kendileri veya kiracılarının tekstil faaliyeti dışında faaliyet gösterdiğini, bu durumda çoğunluğun menfaatinin korunup eşitliğin gözetilip davanın reddi gerektiğini, müvekkili
@@ -109,6 +117,8 @@ Taraf vekillerinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin
 
 ## İzmir BAM 11. HD 2025/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168574300)
+
 Dava, asıl ve birleşen davalar davalı kooperatif genel kurul kararının iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle asıl ve birleşen davaların reddine karar verilmiştir.
 
 …
@@ -121,6 +131,8 @@ Maddesine aykırı olmadığı, bu nedenle dava konusu genel kurul kararının i
 Asıl davada davacı vekili ve birleşen davada davacı vekili istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167341400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : İlk derece mahkemesince iddia, savunma ve toplanan tüm delillere göre; asıl dava yönünden davacı nın dava konusu davalı kooperatif 2019 ve 2020 hesap yıllarına ait 07/08/2021 tarihinde yapılan olağan genel kurul toplantısına katılmadığı, tutanata muhalefet şerhi bulunmadığı, iptal talep edilen;
 Madde 12 ve Madde 15-(Dava dilekçesinde sehven madde 16. olarak yazılmış) ilgili alınan kararların kanunun emredici nitelikte veya yokluk hali ile ilgili iddia bulunmadığından iptali talebinin aktif sıfat yokluğu nedeniyle usulden reddine karar verildiği, kanunun emredici nitelikte veya yokluk hali ile ilgili iddialar yönünden incelemede ise genel kurul toplantısının kooperatif ilk altı ay içerisinde yapılmamasının cezai olarak sorumluluğu düzenlendiği, bu süre içerisinde genel kurul toplantısının yapılmamasının, hukuki olarak genel kurulu toplantısını tamamen iptal edeceğine yada yok hükmünde olacağına ilişkin yasal düzenleme bulunmadığı, bakanlık temsilcisinin görevlendirilmesi için, davalı kooperatifçe Muğla Çevre ve Şehircilik İl Müdürlüğüne başvuru yapıldığı, 14/07/2021 tarihli ödeme makbuzunun yatırıldığı, 07.08.2021 Tarihli genel kurul toplantı tutanağında yazıldığı üzere, Bakanlık temsilcisinin çağrıya rağmen toplantıya katılmadığı, bakanlık temsilcisi çağrılmasına rağmen çoğunluk sağlandığı için toplantıya 1 saat beklendikten sonra başlanıldığının belirtildiği kanun ve usule aykırılık bulunmadığı, 07/08/2021 tarihli toplantı tutanağı incelendiğinde başlangıçta kooperatifin

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/62 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989155400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacı tarafından 09/07/2014 tarihinde yapılan alacak kayıt talebinde 29.364,941,37 TL alacak kayıt talebinde bulunulduğu, iflas idaresi tarafından 03/10/2014 tarihinde verilen karar ile alacağın 15.949.923,39 TL'lik kısmının kabulü ile 4.sıraya alınmasına, bakiye 13.415.017,98 TL fahiş gecikme zammı ve kur farkından kaynaklanması sebebiyle işin halli muhakemeyi gerektirdiği gerekçesiyle reddine karar verildiği, davacı ile müflis ... Tic.
 
 …
@@ -41,6 +43,8 @@ tarihli 1.500.000,00 bedelli USD cinsi genel kredi sözleşmeleri imzalanarak bu
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/41 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986936800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 09/12/2020 tarih ve 2020/63 Esas - 2020/674 Karar sayılı kararında;"Dava; hukuki niteliği itibariyle, dava dışı ... Tic.
 
@@ -97,6 +101,8 @@ Bu durumda mahkemece bilirkişiden uygulanması gereken komisyon oranının tesp
 
 ## Erzurum BAM 3. HD 2023/2081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975264900)
+
 Davalı vekili cevap dilekçesinde özetle; davada Yusufeli mahkemeleri ve icra dairelerinin yetkili olduğunu, borcun teminatı olarak 2 adet aracın rehin alındığını ve rehin yolu ile satış gerçekleşmeden kendisi hakkında takibe geçilmesinin hatalı olduğunu, kendisinin kefil olurken bu teminatlara güvenerek kefil olduğunu, ancak kendilerinin rızası alınmadan bu rehinlerin kaldırıldığını, yine rızası olmadan beton pompasının teminattan çıkartıldığını, pandemi kapsamında takip süresinin uzatılmış olmasına rağmen takibe girişilmesinin yasaya aykırı olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -117,6 +123,8 @@ Davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1
 
 ## İstanbul BAM 12. HD 2023/1952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984690500)
+
 Dava, genel kredi sözleşmesinden kaynaklanan teminat mektubu komisyonlarından doğan alacağın tahsili ve 78,36-TL teminat mektubu bedelinin depo edilmesi amacıyla başlatılan takibe yönelik itirazın iptali istemine ilişkindir.
 
 …
@@ -130,6 +138,8 @@ Bu durumda davalıların itirazının 210,98-TL asıl alacak, 8,30-TL işlemiş 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun kabulüne; İstanbul 9. Asliye Ticaret Mahkemesi'nin 10/12/2019 Tarih 2015/432 Esas - 2019/1544 Karar sayılı kararının HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulü ile …
 
 ## İzmir BAM 13. HD 2023/1841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947026500)
 
 Davalı avukatı tarafından verilen yanıt dilekçesi ve ikinci yanıt dilekçesinde özetle; dava konusu alacağın ve taleplerin zamanaşımına uğradığını; esas yönden ise taraflar arasındaki akdin ifası sırasında meydana gelen kazalardan kaynaklı derdest davalar bulunduğunu, davacının sözleşmede müşterek müteselsil kefil sıfatını haiz olduğunu, bu davalar nedeniyle davacının üstüne düşen edimleri yerine getirmemiş olduğunu, davacının müşterek ve müteselsil kefil olduğu çocuklarının çalıştırdıkları ve işvereni oldukları işçilerin kazalarından sorumlu bulunduklarını bildirerek davanın reddini savunmuştur.
 
@@ -145,6 +155,8 @@ Yukarıda yapılan açıklamalar ışığında davalı tarafından dava konusu t
 Karşıyaka Asliye Ticaret Mahkemesi'nin 30/05/2019 Tarih ve 2017/641 E.2019/349 K. sayılı kararı usul ve yasaya uygun bulunmakla davalı vekilinin istinaf isteminin 6100 sayılı HMK 353/(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987342700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile asıl borçlu ... Hizmetleri Ltd.Şti arasında Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalandığını, diğer davalıların da bu alacağa müşterek borçlu/müteselsil kefil olduklarını, asıl borçlunun yükümlülüğünü yerine getirmemesi sebebiyle davalılara Ankara 37.Noteri aracılığıyla ihtarname keşide edildiğini, borcun ödenmemesi üzerine Ankara 3.Asliye Ticaret Mahkemesinden ihtiyati haciz kararı alınarak Ankara 19.İcra Müdürlüğünün 2015/10629 sayılı dosyasında icra takibi yapıldığını, davalıların takibe itiraz ederek takibin durmasına neden olduklarını,davalıların itirazlarının yasal dayanağının olmadığını iddia ederek itirazın iptali ile takibin devamına, %20 inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava edilmektedir.
 

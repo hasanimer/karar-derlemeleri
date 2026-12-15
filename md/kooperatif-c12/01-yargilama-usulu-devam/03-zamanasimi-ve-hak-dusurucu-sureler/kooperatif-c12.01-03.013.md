@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877184600)
+
 Şu halde davacının, derdest davada taraf teşkilinin saplanabilmesi ve yargılamanın yürütülmesini temin bakımından ihya talep etmekte hukuki yararı mevcuttur. Türk Ticaret Kanunu'nun geçici 7. maddesinde belirtilen şartların gerçekleşmesi halinde ticaret sicil müdürlüğü tarafından şirket veya kooperatifin sicil kaydı re'sen terkin edilmekle birlikte, bu işlemden önce TTK'nın geçici 7/4-a maddesi uyarınca, kapsam dahilindeki şirket ve kooperatiflerin ticaret sicilindeki kayıtlı son adreslerine, sicil kayıtlarına göre şirket veya kooperatifi temsil ve ilzama yetkilendirilmiş kişilere ve ilan edilmek üzere aynı gün Türkiye Ticaret Sicili Gazetesi Müdürlüğü'ne ihtar gönderilmesi gerekmektedir.Somut uyuşmazlıkta şirketin, 6102 sayılı TTK'nın geçici 7. maddesi kapsamında kaldığından bahisle davalı sicil müdürlüğünce 31.07.2013 tarihinde sicilden terkin edildiği, Ticaret Sicil Gazetesi'nde ilan yapıldığı, ancakancak şirkete ve yetkilisine tebligat yapıldığına dair herhangi bir delil sunulmadığı, celbedilen sicil dosyasın içerisinde de tebliğe ilişkin belge bulunmadığı anlaşılmıştır.
 Yapılan terkin işlemi, TTK'nun Geçici 7/4 fıkrasındaki usule uygun olmadığından, Geçici 7/15 fıkrasında düzenlenen ve terkinden itibaren işlemeye başlayacağı öngörülen beş yıllık hak düşürücü sürenin somut dava yönünden uygulanması mümkün değildir. Mahkemece bu husus gözden kaçırılarak davanın hak düşürücü sürenin dolması nedeniyle reddi yerinde olmamış, davacı vekilinin bu yöndeki istinaf başvurusu yerinde bulunmuştur. TTK'nın geçici 7/1. maddesinde; "Bu Kanunun yürürlüğe girdiği tarihten itibaren iki yıl içinde aşağıdaki halleri tespit edilen ya da bildirilen anonim ve limited şirketler ile kooperatiflerin tasfiyeleri ve ticaret sicilinden kayıtlarının silinmesi, ilgili kanunlardaki tasfiye usulüne uyulmaksızın bu madde uyarınca yapılır." denilmek suretiyle madde kapsamına giren şirketlerle ilgili yapılacak tasfiye işlemlerinde başka bir yasal düzenlemenin kıyasen uygulanamayacağı kabul edilmiştir.
 
@@ -30,6 +32,8 @@ Yapılan terkin işlemi, TTK'nun Geçici 7/4 fıkrasındaki usule uygun olmadı�
 HÜKÜM: Yukarıda açıklanan gerekçelerle;1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul Anadolu 12 Asliye Ticaret Mahkemesi'nin 15/09/2021 tarih 2021/360 Esas - 2021/694 Karar sayılı kararının HMK'nın 353/1-b-2 maddesi gereğince KALDIRILMASINA ve dairemizce yeniden esas hakkında hüküm kurularak; Davanın KABULÜ İLE …
 
 ## İstanbul BAM 45. HD 2023/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858221300)
 
 2018/440 K. sayılı ilamında; "...Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; istifasını noter kanalı ile kooperatife bildiren ortağın, istifanın kooperatife ulaştığı tarihten önceki döneme ait aidat borcu ve buna bağlı gecikme faizinden sorumlu tutulup tutulamayacağı; istifadan haberdar olan davacı kooperatifin dava açmakta hukuki yararının bulunup bulunmadığı noktalarında toplanmaktadır.Uyuşmazlığın çözümü için öncelikle Kooperatifler Kanunu'nun aidat ödeme yükümlülüğüne ve çıkma payı alacağına ilişkin hükümlerinin irdelenmesinde yarar vardır. 1163 sayılı Kooperatifler Kanunu'nun 13. maddesinde ortağın ana sözleşmeye uygun olarak istifa etmesine rağmen kooperatifin istifayı kabulden kaçınması hâlinde ortağın çıkma dileğini noter aracılığı ile kooperatife bildirmesiyle çıkmanın gerçekleşeceği düzenlenmiş olup, davacı kooperatif ana sözleşmesinin 13. maddesinde de bu hükme paralel bir düzenleme yer almıştır. Ortağın istifa bildirimi yenilik doğurucu nitelikte olup, kooperatife ulaştığı anda sonuç doğurur.
 Bu durumda ortağın yenilik doğurucu nitelikteki istifa iradesini ilk olarak noter vasıtasıyla kooperatife duyurması ortaklıktan çıkmanın gerçekleşmesi için yeterlidir. Ne var ki 1163 sayılı Kooperatifler Kanunu'nun 16/son maddesindeki “…ortaklık hak ve yükümlülükleri, çıkarılma kararı kesinleşinceye kadar devam eder.” düzenlemesi uyarınca, kooperatif ortağının aidat borçlarından kaynaklanan sorumluluğu, istifanın noter ihtarı ile kooperatife ulaştığı ya da ihracın kesinleştiği tarihe kadar devam eder. Zira1163 sayılı Kooperatifler Kanunu’nun 23. maddesi uyarınca ortaklar, kanunun kabul ettiği esaslar dâhilinde hak ve vecibelerinde eşit olup, üyelerin ödemeleri arasındaki bu eşitliğin istifanın ulaştığı ya da ihracın kesinleştiği tarih itibariyle bu şekilde sağlanması gerekir. Görüleceği üzere kural olarak ortak, üyesi olduğu davacı kooperatifin belirlediği inşaat finansmanı ve genel giderlere ilişkin aidat borçlarının, sonradan istifa etmiş ya da ihraç edilmiş olsa dahi istifanın ulaştığı ya da ihracın kesinleştiği tarihe kadar doğan kısmından sorumludur.
@@ -45,6 +49,8 @@ Somut dosya bakımında, davalı hakkında dava açıldıktan sonra yargılama a
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2019/609 E. 2022/847 K. sayılı ve 13/09/2022 karar tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/2 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853215400)
 
 Davacı vekili dava dilekçesinde özetle; davacı ...'nin, davalı kooperatifteki huzur hakkı alacaklarını tahsil edemediğini, alacağı tahsil etmek üzere icra takibi (İzmir 27. İcra Müdürlüğü, 2017/7074) başlatıldığını ancak takibin yersiz olarak itiraz edildiğinden sonuç alınamadığını, toplanacak delillerle, itirazın yersiz olduğunun açıkça görüleceğini, huzur hakkı alacağının tahsili için böyle bir dava açılmasının zorunlu hale geldiğini ileri sürerek, davacının huzur hakkı alacaklarının, takip tarihinden itibaren işlemiş ve işleyecek ticari faizi ile birlikte davalı kooperatiften tahsil edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -72,6 +78,8 @@ Davacı vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 2018/1493 Esas - 2020/4
 
 ## Sakarya BAM 7. HD 2022/2052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829965800)
+
 İlk derece mahkemesince; "... Davanın 6100 Sayılı HMK'nın 114/2 ve 115/2 maddeleri gereğince USULDEN REDDİNE ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -96,6 +104,8 @@ TTK’nın geçici 7. maddesinin 2. fıkrası “davacı veya davalı sıfatıyl
 
 ## İstanbul BAM 45. HD 2022/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847959700)
+
 Genel kurul kararlarının iptali için dava açabilecek kişiler ve dava açma süresi 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiş olup, genel kurul toplantısında hazır bulunup da, karara aykırı kalarak keyfiyeti tutanağa geçiren ortağın toplantıyı kovalayan günden başlamak üzere bir ay içinde dava açabileceği belirtilmiştir. Davacılar, dava konusu genel kurul kararının iptali davalarını, bir aylık hak düşürücü süre içerisinde açmışlardır. ( Birleşen davalar her ne kadar 30/03/2015 tarihinde açılmış ise de 28/03/2015 günü Cumartesi gününe denk geldiğinden bir aylık hak düşürücü sürenin son günü, 30/03/2015 pazartesi gününe uzatılmış olmakla birleşen davaların da süresinde açıldığı anlaşılmıştır) Genel kurul kararının iptali için aranan koşullar, 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiştir. İptali talep edilen gündem maddelerinden 4. maddeye yönelik her bir davacı tarafça muhalefet edildiği ve muhalefet şerhinin tutanağa geçilmiş olduğu, red oyunun kullanıldığı, dava açma koşulunun yerine getirildiği, ancak yönetim ve denetim kurulunun seçimine ilişkin 10.
 Maddeye sadece asıl davacı ... tarafından muhalefet edildiği ve muhalefet şerhin tutanağa geçirildiği anlaşılmıştır. Bu nedenle birleşen davalarda, iptali istenen yönetim ve denetim kurulunun seçimine ilişkin 10. Maddesine, davacıların muhalefet şerhi ve imzasının olmadığı, bu itibarla1163 sayılı Kooperatifler Kanunun 53. maddesi gereğince, dava konusu genel kuruldaki kararın iptali davası açamayacağı anlaşıldığından, 10. Maddeye yönelik talebin HMK.'nın 114/2 ve 115/2 maddeleri uyarınca dava şartı yokluğundan usulden reddine karar verilmesi gerekirken işin esasına geçilmesi hatalı olmuştur. Gündem maddeleri incelendiğinde;
 
@@ -107,6 +117,8 @@ Bununla beraber bilançoda bazı hususlar belirtilmemekte veyahut bilanço şirk
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacıların istinaf başvurularının KABULÜNE,2-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin, 2015/451 Esas, 2019/209 Karar sayılı ve 27/02/2019 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/1256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767831600)
 
 Davalı vekili cevap dilekçesinde özetle; itirazın iptali davasının kısmi dava şeklinde açılmasının mümkün olmadığını, alacaklı tarafından takip konusu yapılan ve itiraz edilen alacak miktarının belirli olduğundan alacaklı itiraz edilen alacağı fazlaya ilişkin hakları saklı kalmak kaydıyla itirazın iptali davası açamayacağını, açılan davanın “hukuki yarar” yokluğu nedeniyle usulden reddi gerektiğini, somut olayda, davacının alacaklıların takip konusu yaptıkları alacak niteliği itibariyle bölünebilir ise de, davacıların takip konusu yaptığı ve davalının itiraz ettiği alacak miktarının davacılar açısından belirli olduğunu, bu nedenle kısmi davaya konu edilemeyeceğini, Gaziantep 14.
 
@@ -123,6 +135,8 @@ hüküm tesis edilmiş olsa da; anılı raporun vakıanın gereklerine uygun ola
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/01/2022 tarih ve 2021/279 E - 2022/17 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2022/1073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835893600)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince Yargıtay 11. Hukuk Dairesinin 20/11/2017 tarih 2016/8629 Esas 2017/6341 Karar sayılı ilamında uyarınca resen terkin kararının geçerli olabilmesi için TTK'nın geçici 7.
 
@@ -141,6 +155,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 43. HD 2022/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835922100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; geçici 7. maddenin 15. bendi uyarınca hukuki menfaati bulunanların haklı sebebe dayanarak silinme tarihinden itibaren 5 yıl içinde ihya isteyebileceği, bu maddedeki sürenin hak düşürücü süre niteliğinde olduğu, hak düşürücü sürenin geçtiğini mahkemenin resen gözetmesi gerektiğini, davacının dava açmakta hukuki menfaati bulunuyor ise de, ihya davası 12/07/2019 tarihinde açılmış olup, şirketin sicil kaydının silindiği 24.09.2013 tarihinden itibaren 5 yıllık hak düşürücü süre geçtikten sonra bu davanın açıldığı gerekçesiyle hak düşürücü süre yönünden davanın reddine karar verilmiştir.
 
 …
@@ -153,6 +169,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 17. HD 2022/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813653800)
+
 …
 
 : Dava; kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Davacı tarafça davalı hakkında İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı dosyasında 6.020,00 TL asıl alacak ve 293,16 TL faiz olmak üzere toplam 6.313,16 TL'nin tahsili amacıyla 12/01/2015 tarihinde ilamsız icra takibi başlattığı, davalının takibe ve borca karşı itirazda bulunduğu, davacının ise İİK 67. maddesi gereğince bir yıllık hak düşürücü süre içerisinde itirazın iptali davasını açtığı anlaşılmıştır. Bilirkişi ... tarafından sunulan 30/03/2016 tarihli raporda, davacı kooperatifin Anadolu ... İcra Dairesinin ... Esas sayılı dosyasında takibin dayanağı olarak 29/06/2014 tarihli genel kurulun 6 no.lu gündem maddesi ile alınan kararı gösterdiğini, alınan kararın "01.11.2011 ile 30.04.2012 tarihleri arasında 6 aylık döneme ait aidatları ödemeyen üyelerin ödemeleri aylık tutar başına 275,00 TL.
@@ -163,6 +181,8 @@ Alınmasına, 01/05/2012 ile 30/04/2013 tarihleri arasında 12 aylık döneme ai
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere, 1- Davalı vekilinin istinaf başvurusunun KABULÜNE, 2- İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 2015/407 Esas, 2018/828 Karar ve 06/11/2018 tarihli kararının HMK 353/1b-2.maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/1049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783494900)
 
 Davalı ..., kooperatifteki görevinin 02.07.2009-29.05.2011 tarihleri arasında olup 31.12.2012 tarihli kasa açığı sırasında görevde olmadığı için sorumlu tutulamayacağını savunarak, davanın reddini istemiştir.
 

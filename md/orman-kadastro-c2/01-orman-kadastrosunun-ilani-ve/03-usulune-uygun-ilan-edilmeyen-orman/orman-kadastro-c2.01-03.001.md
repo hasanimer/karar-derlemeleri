@@ -38,6 +38,8 @@ Yukarıda açıklanan nedenlerle, temyiz olunan İlk Derece Mahkemesi kararını
 
 ## Yargıtay 20. HD 2020/12 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567870800)
+
 Davacılar kadastro mahkemesine ibraz ettikleri 19/03/2014 havale tarihli dilekçe ile; ... ilçesi, ... köyü 25 parsel sayılı taşınmazın 1954 yılında 5543 sayılı İskan Kanunu hükümlerine göre muris ...'ye tahsis edilerek adına tapuya tescil edildiğini, Orman Yönetimi tarafından tapu iptal tescil davası açıldığı ve ... Tapulama Mahkemesinin kararı ile taşınmazın orman sayılmayan yerlerden olduğunun tespit edilerek davanın reddedildiğini ve kesinleştiğini, dava konusu taşınmazın bulunduğu alanda 1954 yılında kadastro çalışmasının yapıldığını ve tapuladığını, 3402 sayılı Kadastro Kanununun 22. maddesi gereğince ikinci kez kadastro çalışmasının yapılmasının mümkün olmadığını, taşınmazın ezelden beri tarımsal maksatla kullanıldığını, ...
 
 …
@@ -50,6 +52,8 @@ edilmesi hâlinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yet
 
 ## Yargıtay 20. HD 2017/6722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467827100)
+
 Çekişmeli taşınmazlardan 208 parsel sayılı taşınmaz ile 230 parsel sayılı taşınmazın (B) harfli bölümü haricinde kalan taşınmazlara yönelik davacıların temyiz itirazları incelendiğinde; çekişmeli taşınmazların bulunduğu ... köyünde 1964 yılında yapılan orman tahdidinin, orman kadastro komisyonunca ... köyünde ilan edildiği; ancak dosyasına konması için köy ihtiyar heyetince düzenlenip orman kadastro komisyonuna verilmesi gereken askı ilan tutanağının köy ihtiyar heyetince düzenlenmemesinde ısrar edilmesi üzerine bu ilan belgesi yerine geçmek üzere 27.10.1964 tarihinde orman kadastro komisyonunca düzenlenen belgenin dosyasına eklendiği, ilanın yapıldığının 11.11.1964 tarihinde ...
 Belediyesince belediye hoparlöründen okunmak ve belediye ilan tahtasına asılmak suretiyle duyurulduğu, ... köyü tüzel kişiliği ya da köylüler tarafından 1964 yılında yapılıp ilan edilen orman kadastrosunun iptali için her hangi bir dava açılmadığı, 1964 yılında yapılan ilk orman kadastrosundan sonra gerek Orman Yönetimi gerekse gerçek kişiler tarafından açılan davalarda 1964 yılında yapılan orman kadastrosu sonuçlarının ilan edilmediğine ilişkin bir iddia ya da savunma yapılmadığının bu köye ilişkin dava dosyalarından anlaşıldığı, bu sebeple davacıların tahdidin usulüne uygun olarak ilan edilmediğine ilişkin temyiz itirazlarının yerinde olmadığı ve yörede 1964 yılında yapılan orman kadastrosunun kesinleşmiş olduğu anlaşılmıştır. Usulüne uygun olarak yapılan araştırma sonucu bu taşınmazların 1964 yılında yapılan ve kesinleşen tahdide göre orman sınırları içinde bırakıldığı belirlenmiş olup, davacıların tapu kaydına veya zilyetliğe dayalı olarak orman niteliğindeki bu taşınmazların adlarına tescil edilmelerini istemelerinde hukuki olanak bulunmadığından temyiz itirazlarının reddine karar verilmiştir.
 
@@ -57,11 +61,15 @@ SONUÇ : Yukarıda 1 ve 2 numaralı bentlerde açıklanan nedenlerle davalı Haz
 
 ## Yargıtay 20. HD 2017/6722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467827100)
+
 Belediyesince belediye hoparlöründen okunmak ve belediye ilan tahtasına asılmak suretiyle duyurulduğu, ... köyü tüzel kişiliği ya da köylüler tarafından 1964 yılında yapılıp ilan edilen orman kadastrosunun iptali için her hangi bir dava açılmadığı, 1964 yılında yapılan ilk orman kadastrosundan sonra gerek Orman Yönetimi gerekse gerçek kişiler tarafından açılan davalarda 1964 yılında yapılan orman kadastrosu sonuçlarının ilan edilmediğine ilişkin bir iddia ya da savunma yapılmadığının bu köye ilişkin dava dosyalarından anlaşıldığı, bu sebeple davacıların tahdidin usulüne uygun olarak ilan edilmediğine ilişkin temyiz itirazlarının yerinde olmadığı ve yörede 1964 yılında yapılan orman kadastrosunun kesinleşmiş olduğu anlaşılmıştır. Usulüne uygun olarak yapılan araştırma sonucu bu taşınmazların 1964 yılında yapılan ve kesinleşen tahdide göre orman sınırları içinde bırakıldığı belirlenmiş olup, davacıların tapu kaydına veya zilyetliğe dayalı olarak orman niteliğindeki bu taşınmazların adlarına tescil edilmelerini istemelerinde hukuki olanak bulunmadığından temyiz itirazlarının reddine karar verilmiştir.
 
 SONUÇ : Yukarıda 1 ve 2 numaralı bentlerde açıklanan nedenlerle davalı Hazine ve müdahil Orman Yönetiminin temyiz itirazlarını kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/9706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812768000)
 
 Davacı ... Yönetimi vekili, 21/02/2013 havale tarihli dilekçesiyle, dava konusu 113 ada 43 sayılı parselin 1995 yılında kesinleşen orman tahdidi içinde kaldığı iddiasıyla, taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tescili istemiyle dava açmıştır.
 
@@ -77,6 +85,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetimi vekilinin karar 
 
 ## Yargıtay 20. HD 2014/7912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379619700)
+
 Davacı ... Yönetimi vekili, 21/02/2013 havale tarihli dilekçesiyle, dava konusu 125 ada 33 sayılı parselin kesinleşen orman tahdidi içinde kaldığı iddiasıyla, taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tescili istemiyle dava açmıştır.
 
 Mahkemece davanın kabulüne ve dava konusu,125 ada 33 sayılı parsel sayılı taşınmazın 02/05/2013 tarihli fen bilirkişi raporuna ekli krokide (A) harfi ile gösterilen 712,41 m² yüzölçümündeki bölümünün tapu kaydının iptali ile bu bölümün orman vasfıyla Hazine adına tapuya tescili ile davalının bu bölüme müdahalesinin menine ve parselin geriye kalan bölümünün aynı parsel sayısıyla davalı üzerinde bırakılmasına karar verilmiş, davacı ... Yönetimi vekilinin temyizi üzerine hüküm dairece onanmış; davacı ...
@@ -90,6 +100,8 @@ Orman tahdidine ilişkin olarak dosya arasında belirtilen bu belgeler dışınd
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetimi vekilinin karar düzeltme itirazlarının kabulü ile Dairemizin, 20/03/2014 gün ve 2014/1808 - 2014/3303 sayılı ONAMA kararı KALDIRILARAK, 16/05/2013 gün ve 2013/56-2013/83 sayılı yerel mahkeme kararının yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Sakarya BAM 7. HD 2025/240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129096900)
 
 İlk derece mahkemesince, davacının çekin zilyetliğini devralmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

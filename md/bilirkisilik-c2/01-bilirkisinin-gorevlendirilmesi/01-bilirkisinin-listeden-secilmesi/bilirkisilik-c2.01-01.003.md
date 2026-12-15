@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2025/16785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195081500)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davanın haksız olduğunu, 506 sayılı Kanun ve 5510 sayılı Kanun'a aykırı olduğunu, 506 sayılı Kanun'un 77. maddesi birinci fıkarasında bir iş karşılığı olsun veya olmasın para biçiminde yapılan ödelemerin primlerin hesabında esas alınacağını, ikinci fıkrasında prim ödemesinde nazara alınmayacak olan ödemelerin sayıldığını, 5510 sayılı Kanun'un 80. maddesi (b) ve (c) bendlerine göre ayni yardım olarak değerlendirlmesi mümkün olmayan ödemelerin prime tabi tutulması gerektiğinin açık olduğunu, hukuki dayanaktan yoksun olan davanın reddinin gerektiğini beyan etmiştir.
 
 …
@@ -39,6 +41,8 @@ Anılan Kanun'un "Bilirkişilerin Görevlendirilmesi" başlıklı 268. maddesi i
 Temyiz olunan İlk Derece Mahkemesi kararının yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/16644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203222000)
 
 Davacı vekili dava dilekçesinde; 22.04.2022 tarihinde davacının yolcu olduğu araç ile davalı ... şirketine trafik sigorta poliçesi ile sigortalı aracın karıştığı trafik kazasında davacının yaralandığını belirterek belirsiz alacak olarak 108.000,00 TL sürekli iş göremezlik tazminatı ile 750,00 TL rapor ücreti olmak üzere toplam 108.750,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -58,6 +62,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 1. CD 2025/6622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185460800)
+
 Sanığın kovuşturma aşamasındaki savunmasında ve temyiz dilekçesi içeriğinde olayın yaşandığı işletmeye ait kamera kayıtlarını kolluğa teslim ettiğini ve bunların da incelenmesini istediğini belirtmesi karşısında; Maddi gerçeğin belirlenmesi, sanığın suça ne şekilde iştirak ettiğinin ve düzeyinin tespiti, olayların başlamasına neden olan maddi vakıaların belirlenmesi amacıyla, olay gününe ait olup olay anı ve öncesine ait tüm kamera kayıtlarının görüntü kalitesinin ileri teknoloji ile iyileştirmesi sağlanmak suretiyle, denetime olanak sağlayacak şekilde Adli Yargı Adalet Komisyonunca oluşturulan bilirkişi listesinden seçilecek 3 kişilik uzman bilirkişi heyetine gönderilerek, anılan hususlarda ayrıntılı rapor tanzimi ile elde edilecek görüntülerin ve alınacak raporun, sanığın ve mağdurun da hazır bulunduğu oturumda izlenmesi, rapor ve görüntülerin ilgililerine gösterilerek teyidinin yapılmak sureti tutanağa bağlanması gerektiğinin gözetilmeyerek eksik inceleme ile karar verilmesi hukuka aykırı bulunmuştur.
 
 …
@@ -65,6 +71,8 @@ Sanığın kovuşturma aşamasındaki savunmasında ve temyiz dilekçesi içeri�
 Gerekçe bölümünde açıklanan nedenle sanığın temyiz istemi eksik inceleme nedeniyle yerinde görüldüğünden Adana Bölge Adliye Mahkemesi 13. Ceza Dairesinin 21.10.2024 tarihli ve 2024/1320 Esas, 2024/1695 Karar sayılı kararının, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133420900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -91,6 +99,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 9. HD 2024/15293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105611000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -111,6 +121,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 5. CD 2024/10337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123159500)
+
 Diyarbakır Adlî Yargı Adalet Komisyonu bilirkişi listesinde yer alıp Diyarbakır 4. Asliye Ceza Mahkemesinin 2012/600 ve Diyarbakır 11. Asliye Ceza Mahkemesinin 2016/308 Esas sayılı dava dosyaları kapsamında hesap bilirkişisi olarak görevlendirilen sanığın, bilirkişi raporlarını süresi içerisinde ilgili Mahkemelere teslim etmemesi şeklinde gerçekleşen eylemlerinin 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 257/2. maddesi kapsamında ihmalî davranışla görevi kötüye kullanma suçunu oluşturduğu gözetilmeden aynı Kanun'un 257/1. maddesi uyarınca hüküm kurulması, …
 
 …
@@ -118,6 +130,8 @@ Diyarbakır Adlî Yargı Adalet Komisyonu bilirkişi listesinde yer alıp Diyarb
 Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi de gözetilmek suretiyle 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 321 ve 326/son maddeleri gereğince hükmün BOZULMASINA 09.10.2024 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2024/8556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103765300)
 
 Davacı vekili dava dilekçesinde; müvekkili ile ağabeyi davalı ...'in ... Pastörize Yumurta Tavukçuluk İç ve Dış Tic. Ltd.
 
@@ -137,6 +151,8 @@ V. SONUÇ: Yukarıda açıklanan nedenlerle, davacının, davalı şirketin temy
 
 ## Yargıtay 1. CD 2024/4119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051848400)
+
 Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan ve dosya kapsamına göre yeterli olduğu anlaşılan delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, hükme esas alınan ve reddedilen delillerin açıkça gösterildiği, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, sanığın soruşturma aşamasında müdafi eşliğinde alınan savunması ve bununla uyumlu otopsi raporu karşısında, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, görüntü izleme tutanağını düzenleyen bilirkişinin sonraki tarihte bilirkişi listesinden çıkartılmasının dosyadaki diğer kanıtlar da değerlendirildiğinde suçun sübutuna ve vasfına bir etkisi bulunmadığından eksik araştırma nedeni olabilecek bir usule aykırılık bulunmadığı, Adli Tıp Kurumu Gözlem İhtisas Kurulu ve 4.
 İhtisas Kurulundan alınan raporlarda bir çelişki bulunmadığı anlaşılmakla sanığın atılı suça ilişkin cezai ehliyetinin bulunduğu, sanığın öldürme kararını ne zaman aldığının ve belli bir hazırlıkla eylemlerini gerçekleştirdiğinin kesin olarak saptanamadığı, oluşan şüpheli durumun sanık aleyhine yorumlanamayacağı, bu itibarla tasarlamanın koşullarının bulunmadığı, olayın gerçekleşme şekline göre meşru savunma ve sınırın aşılması koşullarının oluşmadığı, dosya içeriğinden varlığı anlaşılan, maktulden sanığa yönelen ve haksız tahrik oluşturan eylemin doğru olarak belirlenip derecesinin isabetli biçimde tayin edildiği, takdirî indirimin Mahkemenin takdir yetkisi kapsamında, yasal, yerinde ve yeterli gerekçelerle uygulanmamasına karar verildiği, yargılama sonucunda oluşan kanaat ve takdire göre ceza yaptırımının yasal bağlamda ve gerekçesi gösterilerek belirlendiği anlaşıldığından, sanık ve müdafi ile katılanlar vekilinin temyiz sebeplerinin incelenmesinde hükümde hukuka aykırılık bulunmamıştır.
 
@@ -145,6 +161,8 @@ Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, 
 temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden aynı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğname’ye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 7. HD 2024/3202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049696400)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -166,6 +184,8 @@ Mahkeme kararının, hüküm fıkrasının 1 numaralı bendi çıkartılarak yer
 
 ## Yargıtay 4. HD 2023/12600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118171000)
+
 Davacı vekili dava dilekçesinde; davalının zorunlu trafik sigortacısı olduğu aracın karıştığı 12.05.2013 tarihli trafik kazası sonucunda araçta yolcu konumundaki davacının yaralandığını belirterek, belirsiz alacak olarak 4.750,00 TL sürekli iş gücü kaybı tazminatı ve 250,00 TL geçiçi bakıcı giderinin davalıdan tahsiline karar verilmesini talep etmiş; talebini 65.685,50 TL olarak arttırmıştır.
 
 …
@@ -184,6 +204,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 4. HD 2023/6274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000587700)
+
 Davacı vekili dava dilekçesinde; davalı şirkete sigortalı araç sürücüsünün kusuru sonucu meydana gelen kazada araçta yolcu olarak bulunan davacı desteğinin vefat ettiğini belirterek fazlaya dair hakları saklı kalmak kaydıyla 30.000 TL nin davalıdan tahsilini talep etmiş, 02.03.2020 tarihli bedel arttırım dilekçesi ile talebini 71.397.06 TL'ye yükseltmiştir.
 
 …
@@ -200,6 +222,8 @@ Uyuşmazlık Hakem Heyetinin 03.03.2020 tarih ve K-2020/17743 sayılı kararına
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/5580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994435000)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -218,6 +242,8 @@ kararının bozulmasına" karar verilmiştir.
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985504300)
 
 Davacı vekili; müvekkillerinin oğlu ...'in 05.01.2013 tarihinde davalıya ait ...adlı ... yerinden torpil diye adlandırılan patlayıcı maddeyi satın aldığını, küçük ...'in davalıdan aldığı torpili evinin önünde patlatmak istediğini, torpil maddesinden birini ateşlediğini ve uzağa fırlattığını, diğer torpilin yanmadığını bunun üzerine ...'in torpilin düştüğü yere gittiğini, torpili yerden almadan tekrar kibrit ile ateşlediğini, torpili ateşledikten sonra kalkmaya fırsat bulamadan torpilin patladığını, patlama sonucu ...'in sol gözünü kaybettiğini, müvekkillerin oğlu ...'in olay tarihinde 13 yaşında olduğunu, proteknik maddelerin kırtasiyelerde satışının yasak olduğunu, davalının bu satış yasağına uymadığını, 13 yaşındaki küçüğe patlayıcı madde satarak dava konusu olayın meydana gelmesine sebebiyet verdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 60.000,00 TL maddi tazminat ile manevi üzüntülerinin bir nebze olsun giderilebilmesi için 40.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -243,6 +269,8 @@ Yukarıda açıklanan sebeplerle mevcut durum itibariyle bilirkişi raporu alın
 
 ## Yargıtay 4. HD 2022/13034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904288100)
+
 Davacı vekili; davalı nezdinde zorunlu trafik sigortalı aracın 05.11.2018 tarihinde yaya olan davacıya çarparak yaralanmasına neden olduğunu belirterek ve fazlaya ilişkin haklarını saklı tutarak, 10.000,00 TL tazminat talep etmiş, yargılama sırasında talebini 48.698,81 TL'ye yükseltmiştir.
 
 …
@@ -258,6 +286,8 @@ Hakem Heyetince; yukarıda belirtilen açıklamalar ışığında, kaza tarihi t
 SONUÇ: Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 10. HD 2022/9812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806072800)
 
 Dava, hacizli taşınmazın kıymet takdirine itiraz ve yeniden kıymet takdiri istemine ilişkindir.
 

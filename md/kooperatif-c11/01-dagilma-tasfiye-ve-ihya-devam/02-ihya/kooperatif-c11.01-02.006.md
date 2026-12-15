@@ -53,6 +53,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı tasfiye memuru vekilinin istinaf 
 
 ## İstanbul BAM 17. HD 2025/1655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185202200)
+
 Davacı vekili dava dilekçesinde; tasfiye halinde olan davalı kooperatifin 18.11.2023 tarihinde olağanüstü genel kurul toplantısı yaptığını, müvekkilinin kooperatif üyesi ...'in torunu ve yasal mirasçısı olmasına rağmen genel kurul toplantısına çağrılmadığını, toplantı gün ve saati ile, toplantı yeri ve gündem maddelerinin müvekkiline bildirilmediğini, genel kurulda alınan karara göre 15703 ada, 104 parsel sayılı taşınmazın satılmasına karar verildiğini, kararın uygulanması halinde müvekkilinin mülkiyet hakkının ihlal edileceğini ileri sürerek genel kurul kararının iptalini ve tedbiren taşınmazın satış ve tasfiyesinin durdurulmasını talep ve dava etmiştir.
 
 …
@@ -61,6 +63,8 @@ Zira herhalükarda söz konusu taşınmazın satılarak davalı kooperatifin tas
 Buna göre eldeki dosyada da ilk derece mahkemesinin Dairemiz kararındaki gerekçe ile tedbir talebini reddetmesi yerinde olmuştur.Açıklanan sebeplerle, ilk derece mahkemesi ara kararında isabetsizlik bulunmadığından, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2025/1307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182474200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, 2399 terk sicil nolu Tasfiye Halinde ... Kooperatifinin, 29/04/2001 tarihli olağan genel kurulunda 2000 yılı hesap döneminin görüşüldüğü, 28/12/2001 tarihinde tescil edilen 23/12/2001 tarihli olağanüstü genel kurul ile terkin edildiği, tasfiye memurlarının son yönetim kurulu üyeleri davalılar olduğu, yönetim kurulu üyeleri dışında tasfiye memurları olmadığı, ihyası istenen kooperatif hakkında Kuşadası 3.
 
@@ -84,6 +88,8 @@ Davalılar ... ve ...'nin ve davalı ...'nin istinaf başvurularının Hukuk Muh
 
 ## İstanbul BAM 12. HD 2025/1108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159341800)
+
 …
 
 : Dava, 6102 sayılı TTK.'nın geçici 7. maddesi uyarınca Ticaret Sicil Müdürlüğünce resen terkin edilen şirketin ihyası davasıdır. TTK'nın geçici 7. madde kapsamında terkin edilen münfesih halde olmayan şirketler bakımından ihya kararı ile birlikte tasfiye memuru atanmasına gerek olmadığı yolunda bir uygulama var iken; Yargıtay HGK ve 11.HD'nin bu konuya ilişkin olarak sınırlı ihyasına karar verilen şirketlere tasfiye memuru atanmasının kanunun amacına uygun olacağı yönünde bozma kararları verilmiştir. (Yargıtay HGK'nın 2023/11-338 esas, 2024/3 karar sayılı 24.01.2024 tarihli ilamı, Yargıtay 11. HD'nin 22.03.2022 tarihli, 2020/8099 esas, 2022/2190 karar sayılı ilamı) Anılan kararlar nedeniyle Dairemizce de sınırlı olarak ihya edilen şirketlere tasfiye memuru atanması kanunun amacına uygun olacağından tasfiye memuru atanması gerekmediği yolundaki mevcut uygulamadan dönülmüştür.
@@ -95,6 +101,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı İstanbul Ticaret Sicili müd�
 
 ## Tekirdağ BAM 4. HD 2025/990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173314000)
+
 Mahkemece, "Davanın kabulü ile, 1-.......Ticaret Sicil Müdürlüğü'nün ...... numarasında kayıtlı iken Türkiye Ticaret Sicili Gazetesi'nin ............ tarih ....... sayılı ilanı ile terkin edilen ................. Şirketi'nin ihyasına; Türk Ticaret Kanunu'nun 547/2. maddesi uyarınca ek tasfiye işlemlerinin ve eksik bırakılan işlemlerin yapılması için şirket ortağı olan......'ün tasfiye memuru olarak atanmasına, tasfiye memuruna ücret takdirine yer olmadığına; Kararın kesinleşmesine müteakiben .......
 
 …
@@ -105,6 +113,8 @@ Yargıtay 11 Hukuk Dairesi'nin E.2024/4996, K.2024/7128 sayılı ve E.2024/4995,
 
 ## İzmir BAM 11. HD 2025/944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150788900)
+
 6102 sayılı TTK'nın geçici 7. maddesinin 15. fıkrasında, ticaret sicilinden kaydı silinen şirket veya kooperatifin alacaklıları ile hukuki menfaatleri bulunanların haklı sebeplere dayanarak mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilecekleri düzenlenmiştir. 6102 sayılı TTK ile fiilen sona ermiş ancak şeklen devam eden ortaklıkların ortadan kaldırılması düşünülmüş olup, bu amaçla geçici 7. madde ile özel bir düzenleme getirilmiştir. Ayrıca bu hükme dayanılarak "Münfesih Olmasına veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler ile Kooperatiflerin Tasfiyelerine ve Sicil Kayıtlarının Silinmesine İlişkin Tebliğ" de çıkarılmıştır. Kanun koyucu, 6102 sayılı Kanun'un geçici 7. maddesinin 15. fıkrasında "ihya" terimini kullanmakla birlikte, hüküm aynı Kanun'un 547. maddesine paralel "ek tasfiye" niteliğindedir. 6102 sayılı Kanun'un geçici 7. maddesi, ihyaya (ek tasfiyeye) karar verilmesi durumunda tasfiye memuru atanması yönünde bir hüküm içermemekle birlikte aynı Kanun'un 547. maddesinde olduğu gibi mahkemece sınırlı olarak ihyaya karar verilmeli ve aynı zamanda tasfiye memuru da atanmalıdır.
 Zira geçici 7. maddenin amacı, kapsamına giren ortaklıkların bir an önce ticaret sicilinden silinmesi ve ihtilafların azaltılmasına yönelik bulunduğundan aksi yöndeki uygulama yasanın amacına aykırıdır. (Yargıtay 11. HD 25.09.2023 tarihli 2023/4063 E. 2023/5283 K.)
 
@@ -113,6 +123,8 @@ Zira geçici 7. maddenin amacı, kapsamına giren ortaklıkların bir an önce t
 Aydın Asliye Ticaret Mahkemesinin 08.01.2025 gün ve 2024/589 E. 2025/12 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159768800)
 
 …
 
@@ -126,6 +138,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## Adana BAM 9. HD 2025/682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138168100)
+
 Dava , rücuen tazminat talebine ilişkindir.
 
 …
@@ -137,6 +151,8 @@ Mahkemece, davanın açıldığı 08/02/2022 tarihinde, davacı şirketin aktif 
 Somut olayda, ticaret sicil müdürlüğünce, davacı şirketin, dava tarihinde sicilden terkin edildiği, bu haliyle davacı şirketin tüzel kişiliği bulunmamakta ise de, ticari şirketlerin ve kooperatiflerin mahkemeden ihya kararı alarak tekrar tüzel kişiliklerini kazanmaları ve dava şartlarından olan taraf ve dava ehliyeti noksanlığının HMK'nın 115/2. maddesinin ikinci cümlesi uyarınca giderilmesi mümkün olup, davacı tarafından, Gaziantep 2. Asliye Ticaret Mahkemesi'nin 2024/... E. sayılı dosyasında ihya davası açıldığı anlaşılmış olup, anılan davanın neticesi beklenerek sonucuna göre bir karar verilmesi gerekirken, eksik incelemeye dayalı olarak yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
 
 ## Adana BAM 9. HD 2025/589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134895200)
 
 Davacı vekili dava dilekçesinde özetle; Merkezi ...'da bulunan ... Plastik Tarım Orman İnş. Oto.
 
@@ -158,6 +174,8 @@ Somut olayda, ... Ticaret Sicil Müdürlüğü tarafından dava dosyasına sunul
 
 ## Adana BAM 9. HD 2025/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123942700)
+
 Davalı ... cevap dilekçesinde özetle; İşbu mesnetsiz davanın öncelikle dava şartı yokluğundan usulden reddine, aksi takdirde esastan reddine, yargılama, harç ve giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -173,6 +191,8 @@ Dava, kooperatifin ihyası istemine ilişkindir.
 Yukarıdaki açıklamalar ışığında dosyanın incelenmesinde, davacılar tarafından açılan ve görülmekte olan davaların yargılamasında taraf teşkilinin sağlanabilmesi yönünden kooperatifin ihyasını talep etmekte davacıların hukuki yararının bulunduğu, ihya talebinin kooperatifin kayıtlı olduğu ticaret sicil müdürlüğü yanında tasfiye memurlarına da yöneltilmesi gerektiği, istinaf başvurusunda bulunan davalı tasfiye memuru ... vekilinin kooperatif genel kurulunun usul ve yasaya uygun olduğuna ve kooperatifin borcunun bulunmadığına ilişkin iddialarının eldeki ihya davasının konusu olmadığından bu davada incelenemeyeceği, buna göre davanın niteliği göz önüne alındığında ilk derece mahkemesince kooperatifin ihyasına karar verilmesinde isabetsizlik bulunmadığı anlaşıldığından davalı tasfiye memuru ... vekilinin istinaf sebepleri görülmemiştir.
 
 ## İstanbul BAM 12. HD 2025/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118652900)
 
 TTK'nın geçici 7 maddesi uyarınca ticaret sicilininden terkin edilen şirketler bakımından açılacak ihya davalarında davanın sadece ticaret siciline yöneltilmesi gerektiği yerleşik yargı uygulamasıdır. Aksi yönde bir karar verilmemiş, şirket ortaklarına dava yöneltildiğinde pasif husumet yokluğundan ret kararı verilmektedir. TTK'nın geçici 7 madde uygulamasının başladığı tarihten itibaren aynı husus vurgulanmıştır. (Yargıtay 11 HD nin 2024/2019esas,3382 karar 25.04.2024 tarihli kararı vdleri.) Bu nedenle tasfiye memuru vekilinin taraf teşkili sağlanmadığı yolunda ki istinaf nedeni yerinde değildir. Ne var ki; ihyasına karar verilen Bakırköy 2. ATM'nin 2019/1022 E. 2020/122 K., 5/2/2020 Tarihli kararı ile Büyükçekmece 3. Asliye Hukuk Mahkemesi 2016/399 E.
 Sayılı dosyası ile sınırlı olarak ihyasına, tasfiye memuru olarak şirket yetkilisi ...'in atanmasına karar verildiği, şirketin daha sonra ihyasına karar verildiği hususunun Müdürlükçe 21/05/2020 tarihinde resen tescil edildiği, şirketin ihyası nedeniyle unvanına "Tasfiye Halinde" ibaresinin eklendiği, böylelikle şirketin ek tasfiye halinde bulunduğu, ancak ihya kararı sınırlı verildiğinden davacının açtığı derdest dava nedeniyle ihya talebinde hukuki yararı bulunmaktadır. Mahkemenin derdest dava dosyası ile sınırlı olarak tüzel kişiliğin ihyasına ilişkin karara yönelik istinaf sebepleri yerinde görülmemiş, ancak tasfiyesi istenen şirkete daha evvel tasfiye memuru olarak ... atandığı, kararın kesinleştiği halde bir şirkete gerekmediği halde iki ayrı tasfiye memuru atanması, doğru görülmemiştir. 29/5/2024 tarihli ve 32560 sayılı RG’de yayımlanarak yürürlüğe giren TTK'nın geçici 7. maddesine (15) fıkradan sonra eklenen, (Ek cümle:23/5/2024-7511/16 madde) Bu maddede öngörülen usule uygun olarak kaydı silinen şirket veya kooperatifin ihyasına ilişkin yapılacak yargılamada ilgili ticaret sicili müdürlüğü aleyhine yargı gideri ve vekalet ücretine hükmolunamaz." cümlesi ilave edilmiştir.

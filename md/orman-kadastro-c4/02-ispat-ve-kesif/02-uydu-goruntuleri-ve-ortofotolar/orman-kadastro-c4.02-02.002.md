@@ -93,6 +93,8 @@ giderilmeli, dava konusu taşınmazların orman tahdidi içinde bulunduğunun an
 
 ## Yargıtay 8. HD 2026/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205909300)
+
 Davacı Hazine vekili asıl dava dosyasına sunduğu dava dilekçesinde; dava dilekçesine ekli listede belirtilen parsellerin ifraz edilerek davalı ... Belediyesi adına tespit edildiğini ileri sürerek, yapılan tespitlerin iptali ile taşınmazların Hazine adına tescilini talep etmiştir.
 
 …
@@ -121,6 +123,8 @@ bilgiler içermeyen, yalnızca dava konusu taşınmaz üzerindeki bitki türleri
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2026/90 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203779700)
 
 Davacı ... Kadastro Mahkemesine verdiği dava dilekçesinde; Sakarya ili ... ilçesi ...
 
@@ -153,6 +157,8 @@ bildirir ayrıntılı ve gerekçeli rapor ve kroki alınması; ziraatçi bilirki
 (2) numaralı bentte açıklanan nedenlerle, davalı Hazine vekili, ... mirasçıları ile müdahil ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA;
 
 ## Yargıtay 8. HD 2026/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203738200)
 
 Davacı ... vekili dava dilekçesinde; dava konusu taşınmazda kullanım kadastrosu çalışmaları yapıldığını ancak zilyet hanelerinin boş bırakıldığını, yaklaşık 40 yıldır müvekkilinin kullandığını, 2010 yılına kadar tarım arazisi olarak, 2010 yılından sonra depo olarak kullanıldığını belirterek, kadastro tespitlerinin iptalini ve beyanlar hanesine müvekkili ...'ın zilyetliğinde olduğuna ilişkin şerh düşülerek tapuya tesciline karar verilmesini talep etmiştir.
 

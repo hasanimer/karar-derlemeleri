@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197495000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "Davacı vekili tarafından icra takibine dayanak belge olarak sunulan tüketici hakem heyeti kararının İİK'nın 177 nci maddesinin birinci fıkrasının 4 ncü bendinde belirtilen ilamlardan olmadığı anlaşıldığından davanın dayanak belgeye ilişkin özel dava şartı noksanlığı nedeniyle İİK'nın 177/4 ncü maddesi yollamasıyla HMK'nın 114/2 ve 115/2.maddeleri uyarınca usulden reddine" karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Davacı ile müdahale talep edenler vekilinin istinaf başvurusunun 6100 sayıl�
 
 ## İstanbul BAM 45. HD 2024/1627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095070300)
+
 Karşı taraf bu davete icabet eder ve uzlaşma sağlanırsa, uzlaşma konusunu, yerini, tarihini, karşılıklı yerine getirmeleri gereken hususları içeren tutanak, avukatlar ile müvekkilleri tarafından birlikte imza altına alınır.Bu tutanaklar 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununun 38 inci maddesi anlamında ilâm niteliğindedir. ",İİK 38. maddesinde; "Mahkeme huzurunda yapılan sulhlar, kabuller ve para borcu ikrarını havi re'sen tanzim edilen noter senetleri, istinaf ve temyiz kefaletnameleri ile icra dairesindeki kefaletler, ilamların icrası hakkındaki hükümlere tabidir. Bu maddedeki icra kefaletleri müteselsil kefalet hükmündedir." düzenlemelerine yer verilmiştir.Yargıtay Hukuk Genel Kurulu'nun 20/10/2022 tarihli 2019/12-501 E. 2022/1346 K. sayılı ilamında açıklandığı gibi; "...İlam niteliğindeki belgelerin ilâmlı icra takibinin dayanağını oluşturabilmesi için hak sahiplerinin haklarını açık ve kesin olarak başka bir ifade ile çekişmeden uzak bir biçimde ortaya koyması gerekir. Kanun koyucu ilam niteliğindeki belgeleri sadece icra edilebilirlik açısından ilâmlarla aynı hukukâ rejime tâbi tutmuştur. Nitekim hükümet gerekçesinde de bu duruma açıkça işaret edilmiştir.
 Bu hâl ise ilâmlarla, ilâm niteliğinde belgelerin hukuki nitelik ve gördükleri işlev açısından birbirinden farklı olduklarını açıkça ortaya koyar. Her iki kurum arasındaki temel farklılık ilamların ilke olarak maddi anlamda kesin hüküm gücüne sahip olmasına karşılık ilam niteliğindeki belgelerin bu özellikten yoksun bulunması noktasında toplanır. İİK dışında münferit özel kanunlarda da ilâm niteliğinde belge öngören düzenlemelere yer verilmesiyle, alacaklıların alacaklarına ilâmların icrası için öngörülen hukukî rejimden yararlanmak suretiyle daha kolay bir biçimde kavuşmalarının sağlanması amaçlanmıştır. İlâm niteliğindeki belgelerin ilâmlı icraya konu edilebilmesi onları “ilam” gücüne kavuşturmaz (Tanrıver, Süha: İlamlı İcra Takibinin Dayanakları ve İcranın İadesi, Ankara 1996, s.
 
@@ -46,6 +50,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin isti
 
 ## İstanbul BAM 3. HD 2023/1769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901890000)
+
 Aleyhine icra kefaletinin geçersizliği geçersiz olduğunun tespiti ile icra takibinin müvekkili yönünden iptaline karar verilmesine talep ettiği mahkemece dosya üzerinden yapılan inceleme sonunda kefalet tutanağının TBK'nın 583 /584. Maddelerinde belirtilen şartlarda düzenlenmediğinden şekil eksikliği nedeniyle icra emrinin ve buna bağlı yapılan işlemlerin iptaline karar verildiği anlaşılmaktadır. Tüm bunlara göre yapılan hukuki değerlendirmede davacı şirket tarafından haciz sırasında ödeme yapıldığı bu ödemeden sonra bakiye borç için icra kefaletinde bulunulduğu, icra mahkemesince icra kefaletinin geçersizliği nedeniyle iptali isteminin genel mahkemelerde ileri sürebileceğinden bahisle icra kefili ...
 (...) yönünden icra emrinin ve icra kefili sıfatıyla yapılan işlemelerin iptaline karar verildiği, dava konusu olan ve davacı tarafça iadesi istenen 20.000,00 TL'nin davacı şirket hesabından icra dosyasına havale edildiği, haciz tutanağı içeriğine göre davacı şirket yetkilisinin haciz sırasındaki malların muhafaza altına alınmasını önleme amacıyla ödeme yaptığının açık olduğu davacı tarafça istihkak davası açılabileceği buna ilişkin dosya kapsamında davacı tarafça ileri sürülen husus olmadığı, haciz mahallinde borçlu adına tespit edilen belgeler de nazara alındığında yapılan ödemeden dava dışı şirketin zenginleşmiş olduğu anlaşılmaktadır. İadesi istenen bedel davalı şirket hesabından yapılmış olup işlemi yetkilinin yapmış olmasının yetkilinin şahsı adına ödeme yaptığı anlamına gelmeyeceğinden ve ödemenin davacı ...'ın (...) haciz sırasındaki icra kefaletini şahsı adına kabul ettiği ödemenin ise bu kabul beyanındaki kefalete ilişkin olmadığı nazara alındığında davacı ... (..) yönünden aktif husumet ehliyetinin olmadığı anlaşılmaktadır. Şu halde; davacı ...
 (...) yönünden davanın aktif husumet yokluğu nedeniyle usulden reddine, davacı şirket yönünden ise; esastan reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya uygun değildir. Bu itibarla davalının istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince kabulü ile ilk derece mahkeme kararının kaldırılmasıyla aşağıdaki şekilde yeniden esas hakkında karar vermek gerekmiştir.
@@ -53,6 +59,8 @@ Aleyhine icra kefaletinin geçersizliği geçersiz olduğunun tespiti ile icra t
 K A R A R: Yukarıda açıklanan nedenlerle; A-Davalının istinaf talebinin kabulüyle HMK 353/1-b-2 maddesi gereğince karar kaldırılarak yeniden esas hakkında; 1- Davacı ... (...) yönünden husumet dava şartı yokluğu nedeniyle usulden reddine, 2- Davacı Şirket yönünden davanın reddine …
 
 ## Ankara BAM 21. HD 2022/977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784264600)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirketin taksitli ticari kredi, borçlu cari hesap ve gayrinakdi çek kredisi şeklinde işleyen krediler kullandığını, kredi borçlarının ödenmemesi ve borçlular hakkında çok sayıda takip başlatıldığı duyumunun alınması ve borçluların mallarını kaçırmaya çalıştıklarının öğrenilmesi nedenleriyle kredilerin kat edildiğini, noter aracılığıyla borçlulara ihtarname gönderdiklerini, borçluların ödeme yapmaması nedeniyle Eskişehir 8.İcra Müdürlüğünün 2017/7546 esas sayılı dosyasından takip yaptıklarını, davalı borçlunun takibe itiraz ettiğini ileri sürerek davalının itirazının iptaline, dava değerinin %20'sinden az olmamak üzere tazminat ödemesine karar verilmesini talep ve dava etmiştir.
 
@@ -70,6 +78,8 @@ Eskişehir 8. İcra Dairesinin 2017/7546 Esas sayılı dosyasının incelenmesin
 
 ## İzmir BAM 21. HD 2022/768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745766900)
+
 Taraflar arasındaki icra kefaletine konu alacak kambiyo senedinden kaynaklanmaktadır. Kambiyo senetlerinden doğan uyuşmazlıklar 6102 sayılı TTK'nın 4. maddesi kapsamında ticari davanın konusunu oluşturur. Aynı kanunun 7. maddesinde düzenlenen “Ticari Teselsül Karinesi” uyarınca ticari işlere kefalet müteselsil kefalet olarak kabul edilmiştir. Bu itibarla somut olay bakımından uyuşmazlığın 6102 sayılı TTK'nın 6335 sayılı Yasa ile değişik 5. maddesi uyarınca ticaret mahkemesinin görevine girdiğinin kabulü gerekir.
 
 Somut olayda icra kefaletine konu alacağın dayanağı bonoya ilişkindir. Bu durumda; kambiyo senedinden kaynaklanan alacağın tahsili için girişilen takipte icra kefili olan davacının, icra kefaleti İcra ve İflâs Kanunu’nun 38.maddesinin birinci fıkrasındaki hüküm nedeniyle müteselsil kefalet hükmündedir. İcra kefaleti takip hukukuna ilişkin bir müessese olmakla birlikte, aslında kefalet sözleşmelerinin, icra hukukundaki görünümü olup somut olayda TTK'nın 7. maddesindeki ticari teselsül hükümleri gözetilerek uyuşmazlığın Asliye Ticaret Mahkemesinin görevine girdiğinden davanın asliye ticaret mahkemesinde görülüp sonuçlandırılması gerekmektedir.
@@ -79,6 +89,8 @@ Somut olayda icra kefaletine konu alacağın dayanağı bonoya ilişkindir. Bu d
 Davacının istinaf başvurusunun kabulü ile, İzmir 6. Asliye Ticaret Mahkemesinin 27.09.2021 tarih ve 2021/268 Esas -2021/496 Karar sayılı kararının HMK'nin 353/1-a.3 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2021/2246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728768200)
 
 Davalı vekili cevap dilekçesinde özetle; davalı ... tarafından Kocaeli 4. İcra Müdürlüğü'nün 2011/5100 Esas sayılı icra dosyasından Güröz Teknik ve Sosyal Hizmetler San.
 

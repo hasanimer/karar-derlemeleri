@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2023/13635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957307600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ Somut uyuşmazlıkta; davacıya ihtiyari arabuluculuk tarihinde ödendiği uyuş
 Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2021/14240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704488500)
 
 Davacı vekili dosyaya sunduğu dilekçe ile dava dışı ... Belediyesi ile davalı arasında alt üst işveren ilişkisi olduğundan bahisle ... Belediye Başkanlığının davaya davalı sıfatı ile dahil edilmesi için dilekçe vermiştir.
 
@@ -82,6 +86,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 
 ## İstanbul BAM 43. HD 2025/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160934000)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,"Mahkememizce tüm dosya kapsamında yapılan değerlendirme sonucunda; davacı tarafından takibe konu edilen 3 adet faturanın davalının defterlerinde yer aldığı görülerek, davacının takibe konu ettiği faturalara konu malları davalıya teslim ettiğine karar verilerek, ispat yükünün davalı tarafa geçtiği ve davalı tarafın takibe konu faturaların ödendiğini ispat etmesi gerekirken, buna ilişkin herhangi bir belge sunulmadığından, davalının ispat yükünü yerine getirmediğine karar verilmiş ve davalı tarafın cevap dilekçesinde yemin deliline dayandığı görülerek davalı vekiline yemin delili hatırlatılmış ve davalı vekilince sunulan yemin metni davacı şirket yetkilisine tebliğ edilmiş ve 01/06/2021 tarihli celsede davacı şirket yetkilisine faturalara konu malları teslim ettiğine ve herhangi bir ödeme almadığına dair yemin eda ettiğinden, davacının davasının asıl alacak yönünden kabulüne karar verilmiş ve işlemiş faiz talebi yönünden ise davalı tarafın takip öncesinde davacı tarafça temerrüte düşürülmediği görülerek bu talep yönünden davanın reddine karar
 verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.Öte yandan İİK' nın 67/2.maddesinde itirazın iptali davasında borçlu- davalının itirazın haksızlığına karar verildiği taktirde borçlunun diğer tarafın talebi üzerine iki tarafın durumu ve davanın ve hükmolunan şeyin tahammülüne göre hükmolunan meblağın %20' sinden aşağı olmamak üzere uygun bir tazminatla mahkum edileceği düzenlenmiş olup, somut olayda takip konusu alacak likittir.
 
@@ -93,6 +99,8 @@ Bu durumda davalı davacının cari hesaba konu faturalarını benimseyerek tica
 KARAR:Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2025/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114939300)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -107,6 +115,8 @@ Buna göre, kararlaştırılan sözleşmelerdeki bedeller birim fiyatlı götür
 
 ## İstanbul BAM 53. HD 2025/12 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108856100)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, taraflar arasındaki 25/01/2024 tarihli Betonarme İşleri Yapım Sözleşmesi" uyarınca, davalı taşeronun iş programının gerisinde kaldığı ve şantiyeyi terk ettiği, bu nedenle davacının zarara uğradığı, davalının bu haksız iş terki nedeniyle taraflar arasındaki sözleşmenin davacı tarafından 14.05.2024 tarihli ihtarnameyle feshedildiği, davalının terki sonrasında işçilerinin ödenmemiş maaşlarının (1.852,500,00-TL ) davacı tarafından ödenmek zorunda kalındığı iddiasıyla, bu meblağın davalıdan tahsili için başlatılan icra takibine yapılan itirazın iptali talebine ilişkin olup, bu kapsamda, davalı hakkında ihtiyati haciz kararı verilmesi de talep edilmiştir. Mahkemece 02.10.2024 tarihli ara kararla, alacağın yargılamayı gerektirdiği gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
 Davacı vekili istinafında, dava dilekçesindeki anlatımlarını tekrar etmiş ve takibe/davaya konu ödemelerin sunmuş oldukları dekontlarla sabit olduğunu, buna göre davalı şirketin ihtara rağmen vadesi gelmiş para borcunu müvekkili şirkete ödemediğinin izahtan vareste olduğunu, ayrıca davalı şirketin borçlarını ödememek adına mal kaçırma girişiminde bulunma riskinin de yüksek olduğunu, davalı şirket yetkililerine ulaşılamadığını, somut olayda davalı şirketin hakediş ödemelerinin bir şartı olarak yapması gerektiği halde çalışanlarına ücretlerini ödememesi nedeniyle müvekkili şirketin asıl iş veren sıfatıyla ödeme yapmak zorunda kaldığını ve davalıya buna dair gönderilen 14.05.2024 tarihli ihtara rağmen davacıya buna dair bir ödeme yapılmadığından vadesi gelmiş bir borcun bulunduğunu, buna göre İİK'nın 257.maddesinde ihtiyati haciz için aranan koşulların gerçekleştiğini belirterek, istinafa konu ara kararın kaldırılarak, ihtiyati haciz taleplerinin kabulüne karar verilmesini talep etmiştir.
 İhtiyati haczi düzenleyen İ.İ.K.'nın 257. maddesi uyarınca, rehinle temin edilmemiş ve vadesi gelmemiş bir para borcunun alacaklısı, borçlunun yedinde veya 3. şahısta olan menkuller ve gayri menkul mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebileceği, borçlunun muayyen ikametgahı yoksa veya borçlu taahhütlerinden kurtulmak maksadıyla mallarını gizlemeye kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa, borcun vadesi gelmemiş olsa bile ihtiyati haciz istenebileceği düzenlenmiştir. İhtiyati haciz talep eden, öncelikle dilekçesinde dayandığı ihtiyati haciz sebebini açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak, yasal delillerle ispat etmek zorundadır.
@@ -118,6 +128,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 45. HD 2024/1627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095070300)
+
 Bu protokolün taraflarca imzalanmasını takiben vade ve tutarları gösterilen borcun bu vade ve tutarlara uygun bir şekilde ifası ile birlikte ...A.Ş'nin bütün alacakları tamamen ödenmiş olarak kabul edilecektir." şeklinde açıklanmıştır. Davacıya yapılacak toplam 244.024,00 CHF ödemenin 21/06/2021-22/05/2023 tarihleri arasında 24 taksit halinde, ilk 23 taksitin aylık 10.000,00 CHF, 22/05/2023 tarihli son taksitin 14.024,00 CHF olarak ödenmesi konusunda tarafların anlaştıkları, ödemelerden birbirini takip eden 2 (iki) taksite ait ödemenin vadesinde ve belirlenen tutarda ödenmemesi halinde müteakip taksitlerin tamamının muacceliyet kesbedeceği, ödemeler tamamen yapıldığı takdirde 09/12/2019 tarihli Donanım ve Yazılım Alım Sözleşmesi'nden ödenmemiş hiçbir borç kalmayacağı ve tarafların bu sözleşme nedeniyle birbirlerini ibra etmiş olarak kabul edecekleri belirtilmiştir.
 Davacı tarafça sunulan dekontlara göre ilk 13 taksidi karşılığı olan 130.000,00 CHF'nin davacıya ödendiği anlaşılmıştır.Davalı vekili tarafından sözleşme ve yapılan ödemeler inkar edilerek ticari defter ve kayıtların incelenmesi talep edilmiştir.İddia ve savunma hakkı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun hukuki dinlenilme haklı başlıklı 27. maddesi ile usul hukukumuza yansıtılmıştır.Anılan maddenin birinci fıkrasında davanın taraflarının kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip oldukları belirtildikten sonra maddenin ikinci fıkrasında bu hakkın "açıklama ve ispat hakkı"nı da içerdiği vurgulanmıştır.Davanın taraflarının usul hukuku hükümlerine aykırı şekilde yargılama ile ilgili olarak bilgi sahibi olunmasının engellenmesi, açıklama ve ispat hakkını kullanmalarının kısıtlanması, hukuki dinlenilme hakkının ihlali sonucunu doğurur. Anayasanın 36. maddesinde ve Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılanma hakkının en önemli unsuru hukuki dinlenilme hakkıdır.
 
@@ -126,6 +138,8 @@ Davacı tarafça sunulan dekontlara göre ilk 13 taksidi karşılığı olan 130
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2022/1097 E. 2023/628 K. Sayılı 14/06/2023 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071258400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince ihtiyati tedbir talebi hakkında yapılan inceleme ve değerlendirme sonunda, "davacının tedbir talebinin dava konusu aracın davacıya tedbiren teslimine ilişkin olduğu, yine davacının dava dilekçesindeki talep sonucunun (dava konusunun) aynı aracın davacı adına tescili ve teslimi şeklinde olduğu, davanın kabul edilmesi durumunda elde edilecek menfaatin tedbir yoluyla elde edilmesinin hukuken mümkün olmadığı, zira hükmün sonuçlarını hasıl edecek nitelikte (hüküm niteliğinde) tedbir kararı verilemeyeceği, kaldı ki talebin yargılamayı gerektiği, mevcut delil itibariyle yaklaşık ispat unsurunun da yerine getirilmediği kanaatine varılmış, davacının tedbir talebinin reddine," karar verilmiştir.
 
@@ -164,6 +178,8 @@ Somut olayda; tarafların uyuşmazlık konusu ile ilgili arabuluculuk aşamasın
 
 ## İstanbul BAM 53. HD 2024/308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014603000)
+
 Esas sayılı dosyası ile icra takibi başlatılmış olduğunu, davalı yanca icra takibine böyle bir borcun bulunmadığından bahisle itiraz edildiğini beyanla; asıl alacak tutarı olan 16.000,00 TL üzerinden itirazın iptali ile takibin devamına, asıl alacağa takip tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline, %20 den aşağı olmamak kaydıyla icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.Davalı vekili cevabında, dava dilekçesinde de belirtildiği gibi bir kısım ayakkabıların üretilip satılması için taraflar arasında bir sözleşme yapılmış olduğunu, müvekkilinin sözleşmeye uygun olarak üzerine düşen edimi yerine getirmiş olduğunu ve zamanında sözleşmede belirtilen ayakkabıların üretimini gerçekleştirip teslime hazır hale getirmiş olduğunu, ancak davacı şirketin üretilen ayakkabıları teslim almamış olduğunu ve müvekkilinin büyük bir maddi kayba uğramasına neden olduğunu, dolayısıyla davacı şirketin sözleşme konusu ayakkabıları teslim almayarak edimini yerine getirmemiş olduğunu, sözleşmenin yapıldığı tarih üzerinden 3 yılı aşkın bir süre geçmesine rağmen müvekkiline fesih beyanını içeren herhangi bir ihtarname çekilmemiş olduğunu,
 dava dilekçesinin ikinci maddesinde davacı tarafın sözleşmenin karşılıklı olarak feshedildiğinden bahsedilmiş olduğunu, ancak müvekkili tarafından sözleşmenin feshedilmediğini, davacı tarafın sözleşmeyi feshettiğine ilişkin bir ihtarının olmaması ve ayrıca teslime hazır ürünleri almayarak kusurlu duruma düşmesi sebebiyle verilen kaporayı isteme hakkı olmadığını belirterek; davanın reddine, davacı hakkında asıl alacağın %20 sinden aşağı olmamak üzere tazminatına hükmedilmesine karar verilmesini talep etmiştir.Mahkemece, taraflar arasında sözlü bir sözleşme ilişkisi bulunmakla birlikte kararlaştırılan bir teslim tarihi bulunmadığı, davalı tanık beyanlarına göre davalını üretim yükümlülüğünü yerine getirdiği, malların süresinde teslim edilmediğini ispat yükü üzerinde bulunan davacının bu iddiasını tespit edemediği, feshe veya malların teslim edilmesine yönelik bir ihtarın bulunmadığı, verilen nakit paranın kapora niteliğinde olduğu ve davacının davalının kusurunu ispatlayamadığı, yemin deliline de dayanmadığı gerekçesiyle, davanın reddine karar verilmiştir.Davacı vekili istinafında, dava dilekçesindeki beyanlarını tekrar etmiş, taraflar arasında imzalanan sipariş ve anlaşma belgesinin
 dava dilekçesi ekinde yer aldığını, mahkemenin bunun aksine kabulünün hatalı olduğunu, bu anlaşma belgesinde ürünlerin teslim tarihinin ve anlaşma bedelinin açıkça yazılı olduğunu, buna rağmen salt davalı tanık beyanlarına göre hüküm kurulmasının hukuka aykırı olduğunu, nakit olarak verilen 15.000-TL'nin kapora olarak nitelendirilerek davanın reddinin hatalı olduğunu, bu bedelin ön avans niteliğinde bir sözleşme bedeli parçası olduğunu, kaldı ki 15.000-TL'lik nakit ödeme kapora olarak kabul edilse bile bakiye 1.000-TL alacakları kaldığını, ispat külfeti davalıda olduğu, halde mahkemece "davacının davalının kusurunu ispatlayamadığı" gerekçesiyle davanın reddine karar verilmesinin usul ve yasaya aykırı olduğunu, davalının, sözleşmeye aykırı hareket ederek ürünleri teslim borcunu yerine getirmediğinden sözleşme bedelinin 28.000-TL'lik kısmını taraflarına iade ettiğini, bu hususun dahi davalının sözleşmeye aykırı davrandığını ve taraflar arasındaki sözleşmenin sonlandırıldığının ispatı olduğunu, bakiye 16.000-TL'yi ise iade etmediğini, davalının cevap dilekçesinde ileri sürmüş olduğu "ayakkabıları sözleşmeye uygun olarak üretip teslime hazır hale getirmiş olmasına rağmen müvekkili
@@ -175,6 +191,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1-Davalı vekilinin isti
 
 ## İstanbul BAM 12. HD 2023/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882354300)
+
 …
 
 : Talep, ihtiyati haciz talep eden alacaklının borçlulardan ...Ltd. Şti. firmasından olan arabulucu anlaşma tutanağına bağlanan alacağı nedeniyle, borçlular arasında organik bağ bulunduğu iddiasına dayalı olarak borçlular hakkında ihtiyati haciz kararı verilmesi istemine ilişkindir. İ.İ.K.'nın 257/1.maddesine göre, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı ihtiyati haciz talebinde bulunabilir. İ.İ.K'nın 258/1. maddesinin 2. cümlesine göre: "İhtiyati haciz kararı verilebilmesi için alacaklı, alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecburdur." Bu madde uyarınca ihtiyati haciz talep eden, İ.İ.K'nun 257/1. maddesi kapsamında bir para borcunun alacaklısı olduğunu, borcun rehinle temin edilmediğini ve borcun vadesinin gelmiş olduğunu yaklaşık olarak mahkemeye kanaat getirecek tarzda ispat etmek durumundadır. Somut olayda; talep eden alacaklının, ...Ltd.
@@ -183,6 +201,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1-Davalı vekilinin isti
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden alacaklı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2021/1508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677151000)
 
 Bu sözleşme kapsamında devam eden süreçte taraflar arasında yaşanan anlaşmazlık üzerine arabuluculuk yoluna başvurulmuş ve bunun neticesinde de taraflar arasında Ankara Arabuluculuk Dairesi'nin 2020/15765 Büro Dosya No, 2020/132513 Arabululucuk Dosya nolu arabuluculuk anlaşma tutanağı imzalanmıştır.İhtiyati haczi düzenleyen İ.İ.K.'nın 257. maddesi uyarınca, rehinle temin edilmemiş ve vadesi gelmemiş bir para borcunun alacaklısı, borçlunun yedinde veya 3. şahısta olan menkuller ve gayri menkul mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebileceği, borçlunun muayyen ikametgahı yoksa veya borçlu taahhütlerinden kurtulmak maksadıyla mallarını gizlemeye kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa, borcun vadesi gelmemiş olsa bile ihtiyati haciz istenebileceği düzenlenmiştir. İ.İ.K.'nın 258. maddesine göre, ihtiyati haciz talep eden, öncelikle dilekçesinde dayandığı ihtiyati haciz sebebini açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak, yasal delillerle ispat etmek zorundadır.Dosya kapsamı değerlendirildiğinde;
 İstinaf dilekçesinde arabuluculuk anlaşma belgesinde "... 01/05/2021 tarihine kadar REDCO Proses...'e sözleşme bedelinin KDV dahil fiyatının bakiye kalan %20'si olan 705.286,00 TL ödeneceği..." hususunun kararlaştırıldığı ve şarta bağlanmadığı belirtilmiş ise de, tutanağın alıntı yapılan ilgili kısmı incelendiğinde o kısımda yazılan metnin "Söz konusu teslim edilen malzemeler en geç 01.04.2021 tarihinde sözleşme ve şartnameye uygun olarak monte edilerek çalıştırılacak. Çalıştırıldıktan 1 ay sonra is 1(bir) ay sonra 01.05.2021 tarihine kadar, sözleşme bedelinin KDV dahil fiyatının bakiye kalan %20'si olan 705.286,00 TL, ...Teknolojileri A.Ş.'nin toplam bedelin %10'u karşılığı şahsi cirolu teminat çekin verilmesine müteakip ....A.Ş.'nin banka hesabına ödenecektir." şeklinde olduğu görülmüştür.

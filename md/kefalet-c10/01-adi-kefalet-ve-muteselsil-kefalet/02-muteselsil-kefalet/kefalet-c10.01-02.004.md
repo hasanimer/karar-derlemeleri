@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2020/7177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623980500)
+
 Davacı vekili, davalılardan ...'ın davacı Kurumda araştırma görevlisi kadrosuna atandığını, davalı ...'ın yüksek lisans programını tamamladıktan sonra 2547 Sayılı Kanunu'nun 35.maddesi gereğince doktora eğitimi yapmak üzere kadrosunun geçici olarak Gazi Üniversitesine aktarıldığını, davalılarca resmi memur huzurunda 28/03/2008 tarihli " Düzenleme Taahhütname ve Kefaletname" imzalandığını davalı ...' ın doktora öğrenimini gördüğü sırada 17/06/2009 tarihinde Üniversitedeki görevinden istifa ettiğini ve istifa nedeniyle kadrosunun boşaltıldığını,Yükseköğretim Kurulu Başkanlığı'nın ve Rektörlük makamının 16/09/2009 tarih ve 6514 Sayılı onayı ile 06/03/2009 tarihli mecburi hizmet borcunun diğer bir üniversiteye aktarılmasının uygun görülmediğine dair karar gereği arada akdedilen taahhütname ve kefaletname hükümleri uyarınca, mecburi hizmet borcunun para borcuna dönüştüğünü, 31.097,92 TL alacak ile 17.479,84 TL % 50 cezai şart olmak üzere asıl alacağın ve 3.861,76 TL faiz borcunun bulunduğu belirlendiğini, asıl alacak ve cezai şart üzerinden işleyecek faizi ile birlikte toplam 52.439,52 TL'nin 17/06/2009 tarihinden itibaren uygulanacak yasal faizi ile birlikte davalılardan müştereken ve
 müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -39,6 +41,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz i
 
 ## Yargıtay 11. HD 2020/5309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632430000)
+
 Davalı vekili, davalının kredi sözleşmesindeki kefalet limiti ile sınırlı olmak üzere kredi borcundan sorumlu olduğunu, bu borcun da ödendiğini, davacının iddia ettiği alacağın davalının imzaladığı kredi sözleşmesinden sonra tesis edildiğini, banka tarafından davalıya gönderilen kat ihtarına karşı cevabi ihtarname gönderildiğini, bankanın bildirdiği borç miktarının kesinleşmediğini ileri sürerek davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama ve benimsenen bilirkişi raporuna göre; davacı banka kredi lehtarına 06.05.2009 tarihinde 80.000,00 TL taksitli ticari kredi kullandırmış ise de, davalının 20.11.2008 tarihi itibariyle kefil olduğu, 32.000,00 TL'lik kredi limitinden mesul tutularak bu limiti aşan kısımdan sorumlu tutulmaması gerekirken 76.004,43 TL üzerinden takip başlatılmasının hatalı olduğu, icra takip tarihi itibariyle kredi limiti olan 32.000,00 TL'den sorumlu olabileceği gerekçesiyle davanın kısmen kabulüne, davacının tazminat talebinin reddine karar verilmiş, hüküm taraf vekillerinin temyizi üzerine Yargıtay 19. Hukuk Dairesi’nin 2015/1911 esas ve 2015/7451 karar sayılı ve 20.05.2015 tarihli ilamında yer alan “Dava, genel kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzalayan davalıya karşı başlatılan ilamsız icra takibine vaki itirazın İİK'nın 67. maddesi hükmü uyarınca iptali istemine ilişkindir.
@@ -51,6 +55,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2020/4016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590917300)
+
 …
 
 ... Nakliyat ve Ticaret Limited Şirketi namına açılmış açılacak tüm krediler nedeniyle bilcümle borçlu hesaplarından herhangi bir sebepten dolayı bankaya karşı doğmuş ve doğacak tüm borçları ile asaleten ve kefaleten doğmuş ve doğacak borçlarının ipotek ile teminat altına alındığı anlaşılmaktadır. Borçlu... Nakliyat ve Ticaret Limited Şirketi'nin,... Endüstriyel ... Ltd. Şti.'nin kullandığı kredi ile ilgili sözleşmede müşterek borçlu müteselsil kefil sıfatıyla imzası bulunduğundan ve kefalet borcu da ipotek kapsamında olduğundan, alacaklının sözkonusu kefalet alacağını talep etmesinde yasaya uymayan bir yön yoktur. Kefalet borcu... Nakliyat ve Ticaret Limited Şirketi'ne ait olup,... Endüstriyel ... Ltd. Şti., lehine ipotek verilen asıl borçlu değildir. Bu nedenle bu şirketin de takipte borçlu gösterilmesi zorunluluğu bulunmamaktadır. Bu durumda alacaklı tarafından bu şirket yönünden takipten feragat edilmesinin takibe etkisi olmayıp, bu nedenle takibin iptaline karar verilmesi doğru değildir.
@@ -61,6 +67,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile ... Bölge Adliye Mahk
 
 ## Yargıtay 15. HD 2020/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648143400)
+
 Bu durumda mahkemece davalı arsa sahibinin müteselsil kefil olarak imzaladığı 01.10.2006 tarihli sözleşmeden sonra davacı ile davalı yüklenici ... arasında Beşiktaş 14. Noterliği’nde imzalanan 05.10.2006 tarihli gayrimenkul satış vaadi sözleşmesiyle, 03.10.2006 tarihli satış vaadi taahhüdü ve süresinde devir ve teslim etmeme halinde öngörülen faiz şartına ilişkin hüküm değiştirildiği ve 05.10.2006 tarihli noterde düzenlenen sözleşmede davalı arsa sahibi borçlu müteselsil kefil ya da borçlunun fiilini taahhüt eden şeklinde yer almadığından davalı arsa sahibi ... yönünden sözleşmeden kaynaklı faiz alacağının tahsili yönündeki talebin reddi ile bu miktara isabet eden harç, ücreti vekâlet ve yargılama giderinden sorumlu tutulmaması gerekirken, davalı arsa sahibini faiz alacağından sorumlu tutacak şekilde davanın kabulü doğru olmamış, kararın bozulması uygun bulunmuştur.
 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı arsa sahibi ...’ın diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davalı ... lehine BOZULMASINA
@@ -68,6 +76,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı arsa sahibi ...’ın
 …
 
 ## Yargıtay 19. HD 2020/720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587910700)
 
 Davacı vekili, davacı banka ile davalı şirket arasında genel nakdi ve gayrinakdi kredi sözleşmesi, business card üyelik sözleşmesi imzalandığını, davalı ...’ün sözleşmeleri müteselsil kefil olarak imzaladığını, genel nakdi ve gayrinakdi kredi sözleşmesinin 10/5 maddesi ile business card üyelik sözleşmesinin 14. maddesinde faiz oranlarının belirlendiğini, davalıların sözleşme gereklerini yerine getirmemesi nedeniyle noterlik kanalı ile borcun ödenmesinin ihtar edildiğini, buna rağmen borcun ödenmediğini, davalıların takibe itiraz ettiğini iddia ederek, itirazın iptaline, takibin devamına ve icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -84,6 +94,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 3. HD 2019/6777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551347100)
+
 Davalılar; 6306 sayılı yasa kapsamında riskli yapı tespiti üzerine davacının kendi rızası ile taşınmazı tahliye ettiğini, tahliye nedeniyle kusurlarının olmadığını, sözleşmede belirtilen cezai şartın davalıların kusuru olmadığından talep edilemeyeceğini; davacının basiretli bir tacir gibi araştırma yapması gerektiğini; 6306 sayılı yasa kapsamı gereği riskli yapı tespitinin 2007 tarihli deprem yönetmeliğine dayandığını; ayrıca, davacının yapmış olduğu dekorasyon ve tadilat bedellerinin istenemeyeceğini, davacının tahliye sırasında yapılan imalatları söküp götürdüğünü savunarak, davanın reddini dilemişlerdir.
 
 Mahkemece; davanın reddine karar verilmiş, hükmün davacı vekili tarafından temyiz edilmesi üzerine; Yargıtay 6.Hukuk Dairesinin 2015/9646 Esas-2016/604 Karar sayılı 02.02.2016 tarihli ilamıyla; “... Olayımızdaki uyuşmazlık; Davalı kiraya verenin taşınmazın ilk kiraya verildiği tarihde kiralananın riskli yapı olduğundan haberdar olup olmadığı ve kiralananı mevcut haliyle bilerek kiralayıp kiralamadığı noktasında toplanmaktadır.
@@ -99,6 +111,8 @@ Bu taahhüt, davalı şirket ve diğer davalılar açısından TBK 195. maddesin
 
 ## Yargıtay 12. HD 2019/6619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514202700)
+
 25.05.2007 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 5661 Sayılı Türkiye Cumhuriyeti Ziraat Bankası Anonim Şirketi ve Tarım Kredi Kooperatifleri Tarafından Kullandırılan Toplu Köy İkrazatı/Grup Kredilerinden Doğan Kefaletin Sona Erdirilmesi Hakkında Kanunun 1.maddesinin 1.fıkrasına göre, bu kanun, “Türkiye Cumhuriyeti Ziraat Bankası Anonim Şirketinden 20/8/2002, Tarım Kredi Kooperatiflerinden 30/1/2004 tarihinden önce birden çok üreticinin/kooperatif ortağının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu olarak toplu köy ikrazatı/grup kredisi şeklinde kullandıkları tarımsal krediler...” hakkında uygulanır. Aynı maddenin 6.fıkrasında ise; “Bu Kanun, toplu köy ikrazatı/grup kredisi şeklinde kullandırılan tarımsal krediler dışındaki kredileri kapsamaz” düzenlemesine yer verilmiştir.
 
 Öte yandan, 5661 Sayılı Kanun'un 3.maddesinde; "Bu Kanun kapsamındaki sözleşmeleri, kredi kullanmadıkları halde müşterek borçlu müteselsil kefil olarak imzalamış olanların kefalet sorumluluğunun bu Kanunun yürürlüğe girdiği (15.05.2007) tarihte son bulacağı" belirtilmiştir. Yine aynı Kanun'un 1.maddesinde de, toplu köy ikrazatı grup kredilerinde kooperatif ortaklarının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatıyla sorumlu olarak kullandıkları tarımsal kredilerin tarifi yapılmıştır. Sözkonusu yasal düzenleme kamu düzenine ilişkin olup mahkemece re’sen gözetilmelidir.
@@ -111,11 +125,15 @@ SONUÇ : Borçlunun temyiz isteminin kabulü ile mahkeme kararının yukarıda y
 
 ## Yargıtay 19. HD 2019/3549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518237600)
+
 Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davalılardan 1-... San. ve Tic. Ltd. Şti. 2-... 3-...'in karar düzeltme isteminin reddine karar vermek gerekmiştir.
 
 Davalı ...'in karar düzeltme talebine gelince, Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle bu davalının genel kredi sözleşmesinde kendisine atfen atılan imza onun eli ürünü değilse de 30.12.2009 tarihli protokolün kefil sıfatıyla imzalandığı bu protokolde atıf yapılan genel kredi sözleşmesindeki borcu da kabul ettiği protokol tarihi itibariyle 6098 sayılı Türk Borçlar Kanunu'nun müteselsil kefilliğe ilişkin şekil koşulları yürürlükte olmaması ve Türk Ticaret Kanunu'nun 7. Maddesi gereğince ticari kefaletin kural olarak müteselsil kefil olması karşısında davalı ...'in müteselsil kefil sayılması gerekirken adi kefil olarak kabulü doğru bulunmamasına göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davalı ...'in karar düzeltme isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 12. HD 2019/2534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481804700)
 
 Mahkemece, takibe dayanak yapılan uzlaşma tutanağında kefillerin ne şekilde borcu ödeyeceğine ilişkin herhangi bir ibarenin bulunmadığı dolayısıyla Avukatlık Kanununun 35/A maddesinde deki hükümleri içermediği gerekçesi ile şikayetin kabulüne ve takibin iptaline karar verilmiş, hüküm alacaklı vekili tarafından temyiz edilmiştir …
 
@@ -128,6 +146,8 @@ Somut olayda ilamlı takibe dayanak yapılan Avukatlık Kanunu'nun 35/A maddesi 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483711300)
 
 Davacı vekili, davacının ortağı olduğu ...Sorumlu Tarımsal Kalkınma Kooperatifine davalı idarenin bir kısım krediler verdiğini, kooperatif tarafından borcun ödenmemesi üzerine doğrudan kefil durumunda olan müvekkili aleyhine haksız başlatılan ... takibine süresinde itiraz edilmemesi üzerine kesinleştiğini, davalının önce kooperatife başvurmasının gerektiği, kooperatif ortaklarının sorumluğunun ise ortaklık paylarıyla sınırlı ve ikinci dereceden olduğunu, davalı idarenin aynı alacaktan dolayı birden fazla ... takibi başlattığını ileri sürerek müvekkilinin ... Müdürlüğünün 2009/254 Esas sayılı ... dosyasında borçlu olmadığının tespiti ile %40 kötü niyet tazminatını talep ve dava etmiştir.
 
@@ -145,6 +165,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2018/12260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468563200)
+
 Tasarruf Mevduatı Sigorta Fonunun kayyum olarak atandığı şirketlerin, müşterek müteselsil borçluluğu kapsayan kefaletler dahil, kefil olduğu borçlarda ise kayyumluğun devamı süresince borcun öncelikle asıl alacaklıdan ya da diğer kefillerden tahsili yoluna gidilir. " hükümlerini getirmiştir.678 sayılı KHK'nın 37. maddesi açıkça ...'nin kayyum olarak atandığı şirketler aleyhine takip yasağı düzenlemesi getirmemiş, borçların tahsilinde izlenecek yolu belirlemiştir.
 
 Somut olayda kredi sözleşmesi ve ihtarnameye dayalı genel haciz yoluyla başlatılan takip söz konusudur. Kredi sözleşmesinin tarafı asıl kredi borçlusu ... Özel Eğitim Öğretim Danış. Ltd. Şti. ve müşterek ve müteselsil kefili...'a yönelik olarak iş bu takibin başlatıldığı görülmüştür. Kaldı ki 678 sayılı KHK'nın 37. maddesi uyarınca şirket ortakları, yöneticiler ya da bunlarla bağlantılı üçüncü gerçek veya tüzel kişilerin şirket borçlarından sorumlu tutulmaları için bu sıfatlar tek başına yeterli olmayıp, şirket lehine kefil olmaları şarttır ve dosya kapsamına göre de TTK. Hükümleri uyarınca kefalet şartı gerçekleşmiştir. Dolayısıyla 678 sayılı KHK'nın 37.maddesi kapsamında ilk derece mahkemesince şikayetin kabulü gerekir.
@@ -154,6 +176,8 @@ Somut olayda kredi sözleşmesi ve ihtarnameye dayalı genel haciz yoluyla başl
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 06.07.2017 tarih ve 2017/789 E.- 1046 K. sayılı kararının KALDIRILMASINA ve Bursa İcra Hukuk Mahkemesi’nin 14.12.2016 tarih ve 2016/1162 E.- 1101 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/11140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463169400)
 
 Davacı; maliki olduğu taşınmaz için akdedilen 15/09/2012 başlangıç tarihli kira sözleşmesinde davalı şirketin kiracı, diğer davalı gerçek kişinin ise müşterek borçlu müteselsil kefil sıfatına sahip olduğu; sözleşmenin 2 yıl süre ile yapıldığı; sözleşmenin 4 maddesine göre kira müddetinin sonunda 15/09/2014 günü mecuru boş olarak teslim etmeleri gerekirken, 11/12/2014 günü teslim aldıklarını, kiracının ve dolayısıyla kefilin kira müddeti sonunda mecuru geç teslim etmeleri durumunda doğacak bir aylık kira bedeli ve tahliyede gecikecek her gün için işleyecek 300 USD kira bedelinin tahsili amacıyla davalılar aleyhine icra takibi başlatıldığını davalıların haksız itirazları nedeniyle takibin durduğunu savunarak, itirazın iptali ile takibin devamına, davalıların alacağın %20'si oranında icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -177,6 +201,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle tarafların sair temyiz 
 
 ## Yargıtay 19. HD 2018/6244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467777300)
+
 Mahkemece,toplanan deliller,yapılan yargılama ve benimsenen bilirkişi raporuna göre,davalının kredi sözleşmesinin tarafı olan dava dışı borçlu şirketin kullandığı krediden kefil sıfatıyla kefalet limiti kapsamında sorumlu olduğu gerekçesiyle bu husus yönünden davanın kabulüne,davacı bankanın kredi kartı kullandırırken borçlu ile ayrı bir sözleşme ile davalı kefilin imzasını almaması,çerçeve sözleşmede yer almamasına rağmen kefalet bölümünde açıklamada bulunarak davalı kefilin imzası bulunmayan kredi kartı sözleşmesi nedeniyle dava dışı firmanın kredi kartı borcundan sorumlu tutulamayacağı gerekçesi ile bu husus yönünden davanın reddine karar verilmiş,hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Mahkemece kredi kartı sözleşmesinde davalının kefalet imzasının bulunmaması sebebiyle davalıdan kredi kartı borcunun tahsili isteminde bulunmayacağı belirtilmiş ise de;davalının da imzasının bulunduğu 05.03.2012 tarihli 100.000,00 TL limitli genel kredi sözleşmesinin 17.maddesinde kefalet ve kefillerin sorumluluğu maddesinde ''... ayrıca bankamız sözleşmesine istinaden verilen kredi kartının kullanımından .... müşterek müteselsil kefil sıfatıyla sorumludur.''hükmünün bulunduğu,yine kredi kartı borcuna dayanak ... kredi kartı sözleşmesinden sonra düzenlenen 09.03.2012 tarihli kredi sözleşmesinin başlık kısmında söz konusu kartın şirket kredi kartı olarak şirket tarafından belirlenecek kart kullananlara sağlanması amacıyla ticari hizmet sözleşmesi ve eki ile ayrılmaz parçasının olduğu,yine 32.maddede aynı hükme yer verildiği hususları dikkate alındığında mahkemece her iki sözleşme hükümlerinin değerlendirilerek sonucuna göre karar verilmesi gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi doğru görülmemiştir.
@@ -184,6 +210,8 @@ Mahkemece kredi kartı sözleşmesinde davalının kefalet imzasının bulunmama
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/4719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428927200)
 
 Bozma kararının gerekçesinde ...'in takibe konu alacağın doğduğu kredi sözleşmesinde müteselsil borçlu müteselsil kefil sıfatı taşıdığı alacaklı olarak takibini yaptığı alacağın bu nedenle aynı zamanda borçlusu olduğu, kefaleti nedeniyle yapılan ödemelerin diğer borçlulara ancak ilamsız takip yolu ile rücu edebileceği, ipoteğin paraya çevrilmesi yoluyla takip yapma hakkının bulunmadığı bu nedenle şikayetin kabulüne karar verilmesi gerektiği yazılıdır. Söz konusu kredi sözleşmesinde ...'in "müteselsil borçlu", "müteselsil kefil" başlığı altında kefil olunan miktar 86.250 TL ibaresi yazarak imzaladağı, görülmekte olup Yargıtay Hukuk Genel Kurulu'nun bir kararında da benimsendiği şekilde sözleşmenin borçlu sıfatı ile değil müteselsil kefil sıfatı ile imzalandığı anlaşılmaktadır. (HGK 30.09.1987, 1986/11-617 E.,1987/684 K.).
 
@@ -195,6 +223,8 @@ Bozma ilamına karşı oyumda belirtilen gerekçelerle icra emrinin iptali ile y
 
 ## Yargıtay 12. HD 2018/1750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408508400)
+
 6098 sayılı Türk Borçlar Kanunu'nun müteselsil kefalet başlıklı 586.maddesi uyarınca; alacaklı, asıl borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden müteselsil kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir.
 
 Takip dayanağı kredi sözleşmesinin asıl borçlusunun Çetin Türk, muteriz borçlu ...’ın ise kredi sözleşmesinin müşterek borçlu ve müteselsil kefili olduğu belirlenmiştir.Takip tarihinden önce alacaklı tarafından asıl borçluya ihtarname gönderildiğine ve ihtar sonuçsuz kaldığına göre, müteselsil kefil olan muteriz borçlu yönünden TBK'nun 586. maddesinde öngörülen takip koşulunun gerçekleştiğinin kabulü gerekir.
@@ -204,6 +234,8 @@ Takip dayanağı kredi sözleşmesinin asıl borçlusunun Çetin Türk, muteriz 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2017/16856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394101700)
 
 Davacı alacaklı 25.06.2012 tanzim ve 01.07.2012 başlangıç tarihli yazılı kira akdine dayanarak 16.04.2014 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile aylık 660,00 TL’den2012 yılı Temmuz ayından Aralık ayına kadarki 6 aylık kira alacağı 3.960,00 TL’nin işlemiş faiziyle tahsilini talep etmiş, ödeme emri davalı kiracı ... Tarım Gıda San. ve Tic. Ltd.Şti.ye 31.07.2014 tarihinde, diğer davalı borçlu kefiller ... ve ...’e 24.04.2014 tarihinde tebliğ edilmiştir.
 
@@ -221,6 +253,8 @@ Davalı kefillerden talep edilen alacak sözleşme ve kefalet süresi içinde ka
 SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün kefiller yönünden İİK'nun 366. ve 6100 sayılı HMK'nın Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2017/14801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382685800)
 
 6098 sayılı TBK nun 583. maddesi hükmüne göre kefaletin geçerli olabilmesi için kefalet süresinin ve kefilin sorumlu olacağı azami miktarın sözleşmede gösterilmesi gerekir. Kefalet süresinin ve kefilin sorumlu olacağı azami tutarın gösterilmemesi halinde kefilin sorumluluğunun ancak kira sözleşmesinde kararlaştırılan kira süresi ile sınırlı olduğunun kabulü gerekir.
 

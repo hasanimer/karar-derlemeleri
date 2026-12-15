@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787356000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece " ... denetçiler kooperatif genel kurulunca seçilir. Tüm denetçilerin istifası nedeniyle denetim organından yoksun kalan kooperatif için, yönetim kurulunun genel kurulu toplantıya çağırarak denetçi seçilmesini sağlaması gerekir.
 
 …
@@ -37,6 +39,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf b
 
 ## İstanbul BAM 45. HD 2022/711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774877600)
+
 Genel kurul kararlarının yokluğu, bunda hukuki yararı bulunan herkes tarafından ve bir süreye bağlı olmaksızın ileri sürülebilir. Yok hükmünde olan genel kurul kararları şeklen meydana gelmemiş olması nedeniyle başlangıçtan itibaren hiçbir hüküm doğurmayacağından, bununla ilgili olarak açılan davalar bir tespit davası niteliğinde olacaktır. Bir genel kurul kararı şekil ve usul açısından geçerli olmakla birlikte, konusu bakımından TBK m. 27.maddesi uyarınca emredici hukuk kurallarına yahut ahlak ve adaba aykırı veya imkansız ise sonucu yine yokluktur. Kanunun; şekil, usul ve konusu bakımından amir hükümlerine karşı gelinmesi, kamu düzeni ve kamu yararının ihlali anlamına geleceğinden böyle bir kararın geçersiz olması, iptal davasının açılmasına bağlı olmayacaktır. Bu tür kararların tespiti herhangi bir süreye bağlı olmaksızın hukuki yararı olan herkes tarafından muhalefet şerhi aranmaksızın ileri sürülebilir. İptal edilebilirlik ise kanuna, esas mukaveleye ve afaki objektif iyi niyet kurallarına aykırılıktır.
 İptal edilebilir kararlar yönünden ise davanın 1 aylık hak düşürücü süre içerisinde açılması, red oyu kullanılması ve iptali talep edilen her bir madde bakımından muhalefet şerhinin sunulması gerekmektedir. Dosyaya ibraz edilen 24/10/2021 tarihli genel kurul toplantı tutanağı ve ekindeki muhalefet şerhleri incelendiğinde davacılardan ...'in gündemin 7, 8,9 ve 10 maddelerine şerh koyduğu anlaşılmıştır. Davaya konu olağan genel kurul toplantısında alınan 8 nolu kararı ile kooperatifin kat mülkiyetine geçilen bir kısım taşınmazları yönünden ferdi mülkiyete geçilmesine karar verildiği, mahkemenin 11/01/2022 tarihli ara kararında ifade edildiği gibi iptali istenilen kararın uygulanması halinde eşitlik ilkesinin bozulabileceğine ve ileride telafisi mümkün olmayan zararların doğabileceğine dair yaklaşık ispat koşulu gerçekleştiğinden birleşen dosya yönünden de 8 nolu gündem maddesinin yürütülmesinin tedbiren durdurulmasına karar verilmesi gerekirken davacıların muhalefet şerhi bulunmadığı gerekçesiyle tüm gündem maddeleri yönünden tedbir talebinin reddine karar verilmesi hatalı olmuştur. Gündemin 7.
 
@@ -49,6 +53,8 @@ Maddesinde, talep, resmi belgeye, başkaca kesin bir delile dayanıyor yahut dur
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere;1-Davalı ... Kooperatifi vekilinin istinaf başvurusu süresinde olmadığından REDDİNE, 2-Davacılar tarafın istinaf başvurusunun KISMEN KABULÜ ile İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 2021/692 Esas sayılı dosyasında verilen 17/03/2022 tarihli ihtiyati tedbir talebinin reddine yönelik ara kararının HMK'nın 353/1-b-2. maddesi uyarınca KALDIRILMASINA ve YENİDEN KARAR VERİLMESİNE …
 
 ## İstanbul BAM 45. HD 2021/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657860200)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
@@ -67,6 +73,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 …
 
 ## İstanbul BAM 14. HD 2019/1101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530975500)
 
 Bu farklılığın, davalının davacıya 13.000.000 USD tutarında bir çek vermiş olmasından, ancak çekin bankadan 12.476.667,15 USD olarak tahsil edilmiş olmasaından kaynaklandığ anlaşılmaktadır. Zaten davalının 13.000.000 USD ödeme savunmasını kanıtlamak üzere istinaf dilekçesi ekinde ek 5 olarak sunulan belge 20.12.2006 keşide tarihli çekin davacıya verilmesine ilişkindir. Salt çekin verilmesi yeterli olmayıp çek bedelinin ne kadarının fiilen ödendiğine bakmak gerekir. Kooperatif kayıtlarına göre çek bedelinin ödenen miktarı davalı ödemesi olarak muhasebeleştirilmiştir. Bu nedenle, davalının 523.332 USD'nin daha borçtan düşülmesi gerektiği yönündeki savunması ve istinaf sebebi yerinde görülmemiştir.Davalı vekili, kooperatif yetkilileri tarafından imzalanmış olan ibra protokolü ile müvekkilinin sözleşmeden doğan tüm edimleri yönünden ibra edildiğini, bu ibra nedeniyle davacının artık dava açma hakkının bulunmadığını ileri sürmüştür.
 Dosyaya sunulan 15.07.2010 tarihli "İBRANAME" başlıklı belgede, 10.000 metrekare ofis binasının sözleşmeye uygun olarak teslim alındığı ve davalının bu borcu nedeniyle tam olarak ibra edildiği yazılıdır.Bu ibranemeyi davacı kooperatif adına imzalayan yönetim kurulu üyelerinin, dosyada mevcut imza sirkülerindeki imzalara göre ... ve ... olduğu anlaşılmaktadır. Anılan kişiler 15.07.2010 tarihinde bu ibranameyi imzalamıştır. Bu yönetim kurulu üyeleri, davacı kooperatifin 28.04.2007 tarihli genel kurulunda üç yıl süreyle seçilmişlerdir. İbra tarihi itibariyle yönetim kurulunun görev süresinin dolduğu anlaşılmaktadır. Takip eden dönem için yeni yönetim kurulunun 25.10.2010 tarihli TSG'nde yayınlanan 16.10.2010 tarihli genel kurulda seçildiği anlaşılmaktadır. Süresi biten yönetim kurulu üyelerinin görevi, yenisi seçilinceye kadar devam eder. Ancak süresi dolan yötim kurulu, sadece acil ve zorunlu yönetim işlerini yapmaya yetkilidir. Kooperatifin oldukça önemli bir inşaat işinin kabulü olağan ve zorunlu bir yönetim işi sayılırsa da böyle bir işte ibra işleminin yapılması olağan, acil ve zorunlu bir yönetim işi olarak kabul edilemez.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 1. HD 2022/8636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878323700)
+
 Hukuk Dairesi 14.11.2017 tarihinde verdiği 2015/11461 Esas, 2017/7837 Karar sayılı kararı ile:
 " 6360 sayılı Yasa uyarınca yasal hasım sıfatına sahip Kahramanmaraş Büyükşehir Belediye Başkanlığı davaya taraf edilip yöntemince taraf teşkili sağlanmadan karar verildiği gibi yapılan araştırma ve incelemenin de eksik olduğu belirtilerek; doğru sonuca varılabilmesi için öncelikle Kahramanmaraş Büyükşehir Belediye Başkanlığına husumet yaygınlaştırılıp dava dilekçesi ve duruşma günü yöntemine uygun şekilde tebliğ edilerek taraf teşkili sağlanmalı, çekişmeli taşınmazın hangi tarihte ve hangi nedenle tescil harici bırakıldığı Kadastro Müdürlüğünden sorularak saptanması, dava tarihinden geriye doğru 15-20-25 yıl öncesine ait beşer yıllık evreler halinde üç ayrı dönemde çekilmiş stereoskopik hava fotoğrafları, aynı tarihler arasında düzenlenen fotoplan, fotometrik ve fotogrametrik paftalar, hava fotoğrafları kullanılarak üretilmiş memleket haritaları ile temin edilebilen en eski ve yeni tarihli uydu fotoğrafları getirtilerek dosya arasına konulması, dava konusu taşınmaza komşu tüm taşınmazların kadastro tespit tutanakları ile varsa tespite dayanak belgeler ve kadastro sonucu oluşan tapu kayıtlarının onaylı örnekleri Tapu Müdürlüğünden getirtilerek dosyaya eklenmesi, dosya bu şekilde
 ikmal edildikten sonra mahallinde yaşlı, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan şahıslar arasından seçilecek yerel bilirkişiler, taraf tanıkları, fen bilirkişisi, 3 kişilik ziraat mühendisi heyeti ile 1 jeodezi ve fotogrametri mühendisi katılımıyla keşif yapılması, keşif sırasında yerel bilirkişiler ve taraf tanıklarından, taşınmazın geçmişte ne durumda bulunduğu, kime ait olduğu, kimden kime nasıl intikal ettiği, kim tarafından ne zamandan beri ne suretle kullanıldığı, taşınmazın öncesinin Devletin hüküm ve tasarrufundaki yerlerden mi yoksa ham toprak mı olduğu, taşınmazda imar-ihyaya ne zaman başlanılıp tamamlandığı, tamamlandığı tarihten dava tarihine kadar Kadastro Kanunu'nun 14. maddesinde belirtilen sürenin geçip geçmediği, çekişmeli taşınmazı çevreleyen taş duvarın hangi tarihte ve kim tarafından yapıldığı, sınırlarında herhangi bir değişiklik olup olmadığı hususları etraflıca sorulup maddi olaylara dayalı olarak açıklattırılması, bilirkişi ve tanık beyanları arasında çelişki olduğu takdirde yüzleştirme yapılmak suretiyle çelişkinin giderilmesi;
@@ -33,6 +35,8 @@ bilirkişisine keşfi takibe imkan verir ve denetime elverişli kroki ve ayrınt
 Açıklanan nedenlerle; davalı ... vekili ile davalı ... vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle, usul ve yasaya, bozma kararının gerekçelerine uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2022/8598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843084000)
 
 Davacı Hazine, çekişmeli taşınmazın imar - ihya edilmediği gibi davalı taraf yararına iktisap koşullarının da gerçekleşmediğini ileri sürerek dava açmıştır.
 
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda belirtilen nedenlerle, davacı Hazine vekilinin yazılı temyi
 
 ## Yargıtay 8. HD 2022/8277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856338800)
+
 Davacı Hazine vekili, 3402 sayılı Kadastro Kanunu'nun geçici 8. maddesi kapsamında yapılan kadastro çalışmasında dava konuısu 104 ada 12 parsel taşınmazın davalı adına tespit edildiğini, davaya konu taşınmazın niteliği itibariyle zilyetlikle kazanılacak yerlerden olmadığını, ilk kadastro çalışmalarında da orman içerisinde kaldığından tescil harici bırakıldığını, senetsizden zilyetliğin ancak orman kadastrosunun aplikasyonu kesinleştikten itibaren başlaması gerektiği gözetildiğinde 20 yıllık zilyetlik süresinin dolmadığını açıklayarak, davalı adına yapılan tespitin iptali ile taşınmazın Hazine adına tescilini talep etmiştir.
 
 Mahkemece, davanın reddine, dava konusu ... İli ...
@@ -65,6 +71,8 @@ Bunlara ek olarak bilirkişi kurulunca; 1957 yılına ait memleket haritası ile
 SONUÇ : Yukarıda açıklanan nedenlerle davacı Hazine vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nın Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2022/8275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864090600)
 
 Davacı Hazine vekili, 3402 sayılı Kadastro Kanunu'nun geçici 8. maddesi kapsamında yapılan kadastro çalışmasında dava konusu 104 ada 2 parsel taşınmazın davalı adına tespit edildiğini, davaya konu taşınmazın niteliği itibariyle zilyetlikle kazanılacak yerlerden olmadığını, ilk kadastro çalışmalarında da orman içerisinde kaldığından tescil harici bırakıldığını, senetsizden zilyetliğin ancak orman kadastrosunun aplikasyonu kesinleştikten itibaren başlaması gerektiği gözetildiğinde 20 yıllık zilyetlik süresinin dolmadığını açıklayarak, davalı adına yapılan tespitin iptali ile taşınmazın Hazine adına tescilini talep etmiştir.
 
@@ -80,6 +88,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı Hazine vekilinin temyiz itirazl
 
 ## Yargıtay 1. HD 2022/7992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877678100)
+
 Davacı ... dava dilekçesinde özetle; hudutlarını dava dilekçesinde belirttiği taşınmaz bölümünün, kadastro sırasında taşlık olması sebebiyle tescil harici bırakıldığını, bu taşınmazı imar-ihya ederek tarıma elverişli hale getirdikten sonra 24-25 yıl boyunca kullandığını, taşınmazda lehine zilyetlikle iktisap koşullarının oluştuğunu ileri sürerek, dava konusu taşınmazın adına tesciline karar verilmesini istemiştir.
 
 …
@@ -94,6 +104,8 @@ Yukarıda açıklanan nedenlerle, davalı Hazine temsilcisinin yerinde bulunan t
 
 ## Yargıtay 1. HD 2022/7888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867710900)
+
 Davacılar vekili karar düzeltme dilekçesinde, çekişmeli taşınmaz bölümleri üzerinde davacılar lehine zilyetlikle iktisap koşulları oluştuğundan ilk derece mahkemesi kararının ve onama kararının doğru olmadığını ileri sürerek kararın düzeltilmesini talep etmiştir.
 
 …
@@ -107,6 +119,8 @@ Açıklanan nedenlerle; davalı Hazine vekilinin temyiz itirazının reddiyle, u
 
 ## Yargıtay 1. HD 2022/7883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891753300)
+
 Davacı vekili, hudutlarını dava dilekçesinde belirttiği taşınmaz bölümün davacı tarafından en az 35-40 yıl kullanıldığını ileri sürerek, taşınmaz bölümün davacı adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -118,6 +132,8 @@ Davacı vekili, hudutlarını dava dilekçesinde belirttiği taşınmaz bölüm�
 Açıklanan nedenlerle; davalılar Hazine ve ... vekillerinin temyiz itirazlarının kabulü ile hükmün açıklanan nedenlerden ötürü 6100 sayılı Yasa'nın geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2022/7852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863046700)
 
 Davacı ..., dava dilekçesi ekinde sunduğu krokide kırmızı olarak taralı gösterdiği 3.371,95 m2’lik yerin daha öncesinde 131 ada 146 ve 150 parsel sayılı taşınmazlar ile bir bütün olarak kendisi tarafından kullanıldığını, anılan yerin ...Köyün'de yapılan kadastro sırasında orman sınırı içine alınarak 131 ada 4 sayılı parsel numarası verildiğini ve Hazine adına kayıt ve tescil edildiğini, bu yeri eskiden beri kendisinin ve öncesinde de babasının kullandığını, yapılan işleminin yanlış olduğunu ileri sürerek, 131 ada 4 parselde davalılar adına kayıtlı olan tapu kaydının iptali ile ayrı bir parsel numarası verilerek kendisi adına tesciline karar verilmesi istemiyle dava açmıştır.
 
@@ -138,6 +154,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazları y
 
 ## Yargıtay 8. HD 2022/7809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854868600)
+
 Davacı Hazine vekili, 3402 sayılı Kadastro Kanunu'nun Geçici 8. maddesi kapsamında yapılan kadastro çalışmasında dava konuısu 104 ada 35 parsel taşınmazın davalı adına tespit edildiğini, davaya konu taşınmazın niteliği itibariyle zilyetlikle kazanılacak yerlerden olmadığını, ilk kadastro çalışmalarında da orman içerisinde kaldığından tescil harici bırakıldığını, senetsizden zilyetliğin ancak orman kadastrosunun aplikasyonu kesinleştikten itibaren başlaması gerektiği gözetildiğinde 20 yıllık zilyetlik süresinin dolmadığını açıklayarak, davalı adına yapılan tespitin iptali ile taşınmazın Hazine adına tescilini talep etmiştir.
 
 Mahkemece, davanın reddine, dava konusu ... İli ...., İlçesi .....,Köyü 104 ada 35 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiştir.
@@ -152,6 +170,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı Hazine vekilinin temyiz itirazl
 
 ## Yargıtay 1. HD 2022/7665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867248200)
+
 Davacı vekili, hudutlarını dava dilekçesinde belirttiği yaklaşık 305,00, 2.320,00 ve 428,00 metrekare yüzölçümlü 3 adet taşınmazı taşlarını temizleyerek davacının imar ihya ettiğini , kayısı bahçesi haline getirdiğini, 50 yılı aşkın zamandır kullandığını ileri sürerek taşınmaz bölümlerinin davacı adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -164,6 +184,8 @@ V.SONUÇ: Açıklanan nedenlerle; davalı Hazine vekilinin temyiz itirazlarını
 
 ## Yargıtay 1. HD 2022/7648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844950400)
+
 Hal böyle olunca; doğru sonuca ulaşılabilmesi için Mahkemece öncelikle, taşınmaz bölümünün imar kapsamında kalıp kalmadığı belirlenerek, çekişmeli taşınmaz bölümlerine ait en eski ve yeni tarihli ortofoto ve uydu fotoğrafları ile Harita Genel Müdürlüğü WEB sitesinin hava fotoğrafı sorgulama sayfasına girilerek taşınmaz bölümlerinin bulunduğu köyü/mahalleyi kapsayacak şekilde hangi yıllara ait hava fotoğrafı bulunduğu araştırılıp belirlenmek ve (denetimin sağlanması bakımından) ilgili sayfanın çıktısı dosya içerisine konulmak suretiyle, buradan elde edilen verilere göre dava tarihinden 15-20-25 yıl öncesine, bulunamadığı takdirde bu tarihlere en yakın tarihlere ait farklı dönemlerde çekilmiş en az üç adet hava fotoğrafı getirtilerek dosya arasına konulmalı, dosya bu şekilde ikmal edildikten sonra mahallinde, yaşlı, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan şahıslar arasından seçilecek yerel bilirkişiler ve taraf tanıkları ile 3 kişilik jeodezi ve fotogrametri uzmanı bilirkişi kurulu ve 3 kişilik ziraat mühendisi bilirkişi kurulu ve fen bilirkişisinin katılımıyla yeniden keşif yapılmalı ve bu keşif sırasında dinlenilecek yerel bilirkişi ve tanıklardan, dava konusu taşınmaz
 bölümlerinin geçmişte ne durumda bulunduğu, ilk olarak ne zaman ve nasıl kullanılmaya başlandığı, imar-ihyaya konu edilip edilmediği, imar-ihyaya konu edilmiş ise ihyanın ne zaman başlayıp bitirildiği, kime ait olduğu, kimden nasıl intikal ettiği hususları etraflıca sorulup maddi olaylara dayalı olarak açıklattırılmalı; komşu taşınmazların dayanak kayıtlarının dava konusu taşınmaz yönünü ne okuduğu belirlenmeli; bilirkişi ve tanık sözleri komşu parsel tutanak ve dayanakları ile denetlenmeli; dinlenen yerel bilirkişi ve tanık beyanlarının çelişmesi halinde gerektiğinde yüzleştirme yapılmak suretiyle çelişki giderilmeye çalışılmalı; ziraat mühendisi bilirkişi kurulundan, taşınmaz bölümlerinin toprak yapısını ve niteliğini, zirai durumunu, üzerinde sürdürülen zilyetliğin şeklini ve süresini, taşınmaz bölümlerinin imar-ihyaya muhtaç yerlerden olup olmadığını, böyle yerlerden iseler imar-ihyaya konu olmaya başladıkları ve ihyalarının tamamlandığı tarihi bildirir, komşu parsellerle karşılaştırmalı değerlendirmeyi ve taşınmaz bölümlerinin değişik yönlerden çekilmiş fotoğraflarını içerir somut verilere ve bilimsel esaslara dayanan, önceki raporları irdeleyen ayrıntılı ve gerekçeli rapor
 alınmalı; jeodezi ve fotogrametri uzmanı bilirkişi kurlundan, hava fotoğraflarının stereoskop aletiyle incelenmesi neticesinde, taşınmaz bölümlerinin sınırlarını ve niteliğini, imar-ihyaları tamamlanmış ise tamamlandığı tarih ile üzerlerinde sürdürülen zilyetliğin başlangıcını, şeklini ve süresini belirtir şekilde ve önceki raporları irdeleyen rapor alınmalı; teknik bilirkişiden, keşfi takibe ve denetlemeye elverişli, dava konusu taşınmaz bölümlerini komşularıyla birlikte gösterir şekilde krokili rapor düzenlettirilmeli ve böylelikle zilyetlikle kazanma şartlarının davacı lehine oluşup oluşmadığı kesin olarak belirlenmeli, bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmelidir.
@@ -173,6 +195,8 @@ alınmalı; jeodezi ve fotogrametri uzmanı bilirkişi kurlundan, hava fotoğraf
 Açıklanan nedenlerle; davalı Hazine vekilinin temyiz itirazlarının kabulü ile yukarıda belirtilen nedenlerle hükmün 6100 sayılı Yasa'nın geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2022/7499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883808400)
 
 Davacı vekili, davacıya babasından kalan ve 1976 yılından bu yana sınırları değişmeksizin kullanılan taşınmazın kadastro çalışmaları sırasında bir kısmının yolda, bir kısmının ise 109 ada 614 parsel sayılı taşınmaz içerisinde kaldığını, davacı adına tespit edilen 109 ada 613 parsel sayılı taşınmazın yüz ölçümünün eksik tespit edildiğini ileri sürerek, tescil harici yerin davacıya ait taşınmaza eklenmesini, 109 ada 614 parsel sayılı taşınmaz içinde kalan bölümün ise tapu kaydının iptali ile davacı adına tesciline karar verilmesini talep etmiştir.
 

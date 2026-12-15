@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2022/87 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733568000)
+
 Davalı vekili cevap dilekçesi ile özetle;
 4721 sayılı TMK'nın 194. maddesinde “eşlerden biri diğer eşin açık rızası bulunmadıkça aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz” düzenlemesinin bulunduğunu, aile konutu iddiasıyla ipoteğin fekkine ilişkin davalarda Aile Mahkemelerinin görevli olduğunu, kabul anlamına gelmemek üzere kefalette ve ipoteğin tesisinde eş rızası bulunmaması nedeniyle geçersizlik iddiasının malik olmayan eş veya kefil olduğu öne sürülen kişinin eşi tarafında ileri sürülebileceğini, oysa bu iddiaların ipotek veren ve kefil olduğu ileri sürülen ... tarafından ileri sürüldüğünü, davacının aktif husumet ehliyetinin bulunmadığını, müvekkili bankanın Hatay/İzmir şubesiyle dava dışı kredi müşterisi ... arasında genel nakdi ve gayri nakdi kredi sözleşmesinin, ticari kredi kartı/business card kredi sözleşmesinin imzalandığını ve kredilerin kullandırıldığını, kredilerin teminatları arasında davacıya ait “pide salonu” niteliğindeki taşınmazın da bulunduğunu, bu taşınmaz üzerine ...'ın bankaya karşı doğmuş ve doğacak tüm borçlarını karşılamak üzere 1. dereceden 170.000,00.TL tutarlı ipotek kurulduğunu, kredi müşterisi ...'ın kredi
 borcunu ödememesi üzerine borçlu ve kefillere İzmir 17.
@@ -61,6 +63,8 @@ Davacı tarafından davalı aleyhine açılan davada, eş rızasının bulunmama
 
 ## Ankara BAM 21. HD 2021/1501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716840300)
+
 İlk derece mahkemesince duruşma açılarak yapılan inceleme sonunda; dosya kapsamına sunulan ve ilgili yerlerden getirtilen bilgi ve belgelerden ipoteğin asıl borçlu ... Sigorta Aracılık Hizmetleri A.Ş. lehine verildiği, kefilin borcunun teminatını teşkil etmediği gerekçesiyle ihtiyati hacze itirazın reddine dair karar verilmiştir.
 
 …
@@ -73,6 +77,8 @@ Noterliği'nin 09/06/2021 tarihli kat ihtarı, asıl borçlu şirketin gerek imz
 Ankara 6. Asliye Ticaret Mahkemesi'nin 24.06.2021 tarih ve 2021/101 D. İş 2021/102 karar sayılı ihtiyati haciz KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/1250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695750500)
 
 Davacı bankanın dava dışı borçlardan işbu alacakları için ipotekleri bulunduğunu ipotekler paraya çevrilmeden kefil hakkında icra takibi yapılmasının haksız ve yasal gerekçeden yoksun olduğunu TBK.’nun 584 maddesi gereğince kefil ...’ın eşinin kefaletinin alınması mükellefiyetine uyulmaması nedeniyle kefilin kefalet imzasının gereksiz bulunduğunun kefil ...’ın şirket ortağı ve yöneticisi olmadığının bu nedenle 27/12/2016 tarih ve 5570 sayılı Kanun ile TBK’nun da yapılan değişiklikle şirket ortak ve yöneticilerine tanınan eşin imzasının alınmaması muafiyetinden de muaf tutulması gerektiğini kefilin kendi işletmesiyle ilgili kefalet imzası vermediğini dava dışı asıl borçlu Karbosa şirketi için kefalet vermiş bulunduğunu uygulanan temerrüt faiz oranının TBK 120 maddesi gereğince ticari temerrüt faiz oranı olan % 10,50 oranının % 100 fazlasının aşmaması gerektiğini yılık % 39 temerrüt faiz oranını yasal gerekçeden yoksun bulunduğunu beyanla davaya cevaplarının kabulüyle açıklanan nedenlerle davanın reddine yargılama giderleri ve avukatlık ücretinin davacıya yükletilmesini karar verilmesini talep edildiği görülmektedir.İlk derece mahkemesince;
 "Davalılardan ... eşinin muvafakat imzasının alınmadan sözleşmeyi kefalet sıfatı ile imzalamasının T.B.K 584. Maddesi uyarınca geçersiz olduğunu savunmuştur. 15/07/2012 tarihinde yürürlüğe giren T.B.K'nun 584/1 fıkrasında; "Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızası ile kefil olabilir; bu rızanın sözleşmenin kurulmasından önce yada en geç kurulması anında verilmiş olması şarttır..." hükmü düzenlenmiştir. T.B.K'nun işbu maddesine 6455 sayılı kanunun 77. Maddesi ile bir fıkra eklenmek sureti ile; "Ticaret sicile kayıtlı ticari işletme sahibi veya ticaret şirketinin ortak yada yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkarlar siciline kayıtlı... Kefaletler için eşin rızası aranmaz" hükmü getirilmiştir.
@@ -137,6 +143,8 @@ Davacı ... davalı vekilinin istinaf başvurularının ayrı ayrı ESASTAN REDD
 
 ## İstanbul BAM 13. HD 2020/515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577812800)
+
 Noterliğinin 24 04.2015 tarih ve ... yevmiye numaralı ihtarnamesi keşide edilerek; ... - ... ve ... nolu Kredi hesaplarından kaynaklanan 21 04.2015 tarihi itibariyle 3.670,69 TL alacağın 1 gün içinde ödenmesini, aksi halde borçlu ve kefil sıfatıyla haklarında yasal yollara başvurulacağı İmzalan sözleşme hükmü gereği temerrüt faizi, faizin BSMV sin fonu .vergisi ve sair yasal ferileriyle birlikte müştereken ve müteselsilin ödemelerini, îhtaren bildirilmiştir, Söz konusu ihtarnamenin Dava kefil ... ile ilgili tebligatın böyle bir adresin olmaması nedeni İle 26.04.2015 tarihinde çıkış merciine iade edildiği noter açıklaması ile tespit edilmiş olup Yargıtay 19.Hukuk Dairesi 2012/13110esas ve 2012/18922 karar nolu Yargıtay İlamında "Davalı,dava konusu genel kredi sözleşmesini müteselsil kefil sıfatı ile imzalamıştır.Davlıya gönderilen hesap kat ihtarnamesinin ‘Gösterilen adresten ayrıldığı ve yeni adresinin bilinmediği gerekçesi ile tebliğ edilemediği dosya içeriğinden anlaşılmaktadır.1.LK.hnun 4949 sayılı yasa ile değişik 68/b maddesinin son cümlesi hükmü kredi borçlusu yönünden uygulanabilir ise de kefil bakımından uygulama yeri bulunmamaktadır.
 Hal böyle oluna somut olay açısından davalının takipten önce temerrüde düşürülmediği ve bu nedenle takip tarihine kadar işlemiş faiz istenmeyeceği gözetilmeksizin mahkemece somut olaya uygun düşmeyen gerekçelerle yazılı şekilde hüküm tesisi doğru görülmemiştir1' hükmü gereği tebligatın yapılamadığının tespiti nedeni ile , davalı - kefil ...' nın da 14.01.2016 Takip tarihi itibariyle temerrüdünün başladığı tespit olunmuştur. Davacı bankaca dava dışı kredi asıl borçlusu ... Ltd, Şti.ne bankanın Sultanbeyli Şubesince ... ticari hesap numarası üzerinden tanzim olunan çek karnesi verilerek çek taahhüt kredisi kullandırılmıştır.
 
@@ -149,6 +157,8 @@ Kefalet sözleşmesinin geçerlilik şartları çerçevesinde, evli kişiler iç
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvuru dilekçesinin 6100 sayılı HMK'nın 352/1. maddesi gereğince USULDEN REDDİNE, 2-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2019/102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696226600)
 
 Davalılar vekili cevap dilekçesinde özetle; Davacı tarafın müvekkiller aleyhine borçlu olmadıkları alacak iddiası ile yapmış oldukları takiplerin taraflarınca yine süresinde itirazla durdurulduğunu, davacının alacak iddiasının bankanın müvekkili ile yapmış bulunduğu iddia edilen genel ve gayri nakdi kredi sözleşmesine dayandığını, davacı alacaklı bankanın müvekkillere kullandırmış olduğu kredilere ilişkin bir takım sözleşmelere imza attırılmış, bu imza atım aşamasının sonrasında müvekkillerinin kullanmış oldukları krediler ödenmiş ve kapatılmış olmasına rağmen daha sonra müvekkiline tekrar kredi kullandırıldığından bahisle hiçbir kredi çeşitlendirilmesi dikkate alınmayarak ödenmiş olan kredinin hiç ödenmemiş gibi ve kredi sözleşmesinde boş olan alanların tarih miktar ve taraf isimleri davacı banka tarafından sonradan doldurulduğunu, bu nedenlerle davalı müvekkillerin borçlu olmadığının tespiti ile davanın reddine davacı alacaklının kötü niyetli olması sebebiyle %20 oranında icra inkar tazminatına mahkum edilmesini talep etmiştir.
 
@@ -165,6 +175,8 @@ Bilindiği üzere genel nakdi ve gayri nakdi kredi sözleşmeleri ticari nitelik
 
 ## İstanbul BAM 12. HD 2019/93 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464676000)
+
 Öte yandan TBK’nun 584.maddesi “Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır.... (Ek fıkra: 28/03/2013-6455 S.K./77. md) Ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmaz.” hükmünü haizdir.
 
 Somut olayda, genel kredi sözleşmesinde evli oldukları belirtilen kefillere atfen imza bulunan kısımda eşlerin rızalarının alındığına dair eş imzalarına rastlanılmamış, ayrıca asıl borçlu şirketin ticaret sicil kaydı incelendiğinde, borçlu ...’nın şirket ortağı ve yetkilisi olduğu görülmüş, ancak borçlu ...’nın şirket yetkilisi veya ortağı(eski ortağı) olduğuna dair bir kayda rastlanılmamıştır. O halde dosya kapsamı itibariyle nakdi alacak talebiyle ilgili olarak borçlu ... yönünden ihtiyati haciz koşullarının oluştuğu, borçlu ... yönünden oluşmadığının kabulü gerekir.
@@ -174,6 +186,8 @@ Somut olayda, genel kredi sözleşmesinde evli oldukları belirtilen kefillere a
 İstanbul 16. Asliye Ticaret Mahkemesinin 30/10/2018 Tarih 2018/1280 D.İş.-2018/1324 K. sayılı kararının HMK 353(1)b-2 gereği borçlu ...’ya yönelik nakdi alacak talebi yönünden KALDIRILMASINA;
 
 ## İstanbul BAM 12. HD 2018/803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417460700)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, kredi sözleşmesi döneminde müteselsil kefil ...'nın eş rızasının alınmadığını, diğer davalı yönünden kefalet sözleşmesinin geçerli olduğu ,davalı ....hakkındaki davanın reddine, davalı ... yönünden açılan davanın kabulü ile, İstanbul ... İcra Dairesinin ... sayılı dosyasında davalı ...'nın vaki itirazının iptaline , 25.704-TL asıl alacak olmak üzere toplam 25.998,36- TL üzerinden devamına, alacağın %20 si üzerinden hesaplanan 5.199,67 -TL icra inkar tazminatının davalı .... 'dan tahsiline , davalıların kötüniyet tazminatı talebinin reddine karar verilmiştir.
 

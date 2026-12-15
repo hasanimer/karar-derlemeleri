@@ -52,6 +52,8 @@ Açıklanan nedenlerle; ilk derece mahkemesi kararı usul ve yasaya uygun bulund
 
 ## İstanbul BAM 14. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205520300)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkili banka ile...A.Ş. arasında 06.07.2020 tarihli ve 12.02.2021 tarihli Genel Ticari Kredi Sözleşmesi imzalandığını, ...'in bu sözleşmeyi 165.000,00 TL limitle sorumlu olacak şekilde müteselsil kefil olarak imzaladığını, kredi borçlusunun kredi koşullarına uymadığı için kredi hesabının ... Noterliğinden 09.09.2021 tarih ve ... yevmiye numarası ile gönderdiği ihtamame ile kat edildiğini, ihtamamenin tebliğine rağmen borcun ödenmemesi üzerine müteselsil kefil ... hakkında .... İcra Müdürlüğü'nün ... esas sayılı dosyasından kefalet limiti ile sınırlı olarak ve kefilin temerrüdünün sonuçlarıyla sınırlı olarak müteselsil kefil ... hakkında haciz yolu ile icra takibi başlattıklarını, ödeme emrinin tebliğ sonrasında borçlunun asıl kredi borçlusu...A.Ş. hakkında Bakırköy 2.
 
 …
@@ -69,6 +71,8 @@ TBK'nın 586. maddesi gereğince; kefil müteselsil kefil, sıfatıyla veya bu a
 HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 45. HD 2026/547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204716100)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, "... Davacı ile ,müflis şirket arasında genel kredi sözleşmesi imzalandığı,müflis şirket tarafından kullanılan kredinin geri ödemesinin yapılmadığı,bilirkişi raporu ve kredi sözleşmeleri dikkate alındığında alacağın varlığının ispat edildiği,alacağın gerçek varlığı yönünde yeterli delillerin bulunduğu" gerekçesiyle davanın kısmen Kabul kısmen Reddi ile; davalı tarafından iflastan sonra yapılan ¨439.000,00 TL" ödemenin mahsubu ile bakiye 746.804,36 TL alacağın müflis ....Şti'nin iflas masasına İİK'nın 235/1 nci maddesi uyarınca kayıt ve kabulüne, davacının fazlaya ilişkin talebinin reddine karar verilmiştir.
 
@@ -98,6 +102,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## İstanbul BAM 45. HD 2026/368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200573700)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, konkordato projesinin tasdiki talebine ilişkin davada, davacı şirketlerin Mahkemenin 2021/585 E. ve 2021/622 E. sayılı dava dosyasında davasının bulunduğu, davacılar ... A.Ş., ... ....
 
 …
@@ -110,6 +116,8 @@ A.Ş. bakımından konkordato projelerinin tasdiki halinde ödemeleri gereken ta
 Alacaklılar ... A.Ş. ve ... Bankası A.Ş. vekillerinin istinaf başvurularının ayrı ayrı KABULÜ ile Tekirdağ Asliye Ticaret Mahkemesinin 2022/411 E. 2024/163 K. sayılı 05/03/2024 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201583000)
 
 Davalı cevap dilekçesinde özetle; husumet, zamanaşımı itirazı bulunduğunu, davacı banka tarafından aleyhine icra takibi başlatıldığını, icra takibine dayanak Genel Kredi ve Teminat Sözleşmesinde ... Tarım Ürünleri Nakliyat ...
 
@@ -127,6 +135,8 @@ Davacı banka ile davalı ... arasında 29/12/2009 tarihli 1.500.000,00 TL bedel
 
 ## İstanbul BAM 45. HD 2026/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192390400)
+
 Mahkemece; "...Somut olayda, Mahkememizce 2025/137 Esas sayılı konkordato dava dosyasında ... ... dışındaki davacılara 1 yıllık kesin mühlet kararı verildiği, bu şahıslar yönünden tefrik edilerek taleplerinin reddine karar verilmiştir.Konkordato talep eden gerçek kişinin konkordato projesinin Şirket konkordatosuna bağlı bir proje olduğu, bir başka ifadeyle, konkordato talep eden gerçek kişinin konkordato projesinin Şirket projesinden bağımsız ve kendi kaynaklarını ortaya koyup buna göre ödeme teklifi öngören bir proje olmadığı, kefalet nedeniyle asıl borç yanında bağımsız bir borç doğduğundan kefilin kendi kaynakları ile kaynaklarıyla orantılı bir teklif yapması gerektiği, keza projede yer alan kefaletten doğan borçlar için herhangi bir teklif yapılmadığının anlaşıldığı, için ... ... yönünden mühletin devamı kararı verilmesinin uygun olmayacağı..." gerekçesiyle geçici mühletin kaldırılarak konkordato talebinin reddine karar verilmiştir.
 
 …
@@ -143,6 +153,8 @@ Konkordato talep eden vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhake
 
 ## İstanbul BAM 45. HD 2026/192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192383900)
+
 Mahkemece; "...Somut olayda, Mahkememizce 2024/981 Esas sayılı konkordato dava dosyasında ... ... dışındaki davacılara 1 yıllık kesin mühlet kararı verildiği, bu şahıslar yönünden tefrik edilerek taleplerinin reddine karar verilmiştir. ... ...'a ait menkul satışı ile konkordato projesinin başarıya ulaşması için borçlu sermaye artılı taahhüdünü yerine getirmesinde destek olacağı altın hesabı üzerinde herhangi bir bloke olup olmadığının anlaşılamadığı şahsın kendisine ait altın satışı ile hali hazırda şirketlere kaynak aktarabileceği konkordato projelerine katkı sağlayabileceği, gerçek kişi ile asıl borçlunun birlikte konkordato talep etmesinin caiz görüldüğü hallere ait özellikleri taşımadığı için ... ... yönünden mühletin devamı kararı verilmesinin uygun olmayacağı..." gerekçesiyle konkordato talebinin reddine karar verilmiştir.
 
 …
@@ -156,6 +168,8 @@ taşımadığı için geçici mühletin devamı kararı verilmesinin uygun olmay
 Konkordato talep eden vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/64 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190004000)
 
 A.Ş. hisselerinin satışından 2.000.000.000,00 TL, ... Şti. hisselerinin satışından 850.565.863,00 TL, ... Şti.'nin hisselerinin satışından ise 106.870.500,00 TL kaynak sağlanacağının belirtildiği, ... şirketinin %80 hissedarının derdest dosyadan konkordato talep eden ... A.Ş.; ... ... ve ...şirketlerinin hisselerinin sahibinin ise derdest dosyadan konkordato talep eden ... olduğu, revize projeye göre bu hisselerin...A.Ş.'ye bedelsiz bir şekilde devredileceği, ... A.Ş. ve ...'den alacaklı olan alacaklıların alacaklarının ödenmesi için kullanılabilecek kaynağın bedelsiz bir şekilde...A.Ş.'ye devrinin (heyetlerinin kanaatine göre) uygun olmadığı, her ne kadar ... A.Ş. ve ...'in borçlarının önemli bir bölümü kefaletten kaynaklı borçlar olsa da bu durumun sonucu değiştirmediği, ...
 A.Ş. ve ...'e ait hisselerin bedelsiz bir şekilde devrinin kefaletten kaynaklı alacaklı olanların haklarını ihlal edeceği, dolayısıyla ilgili şirket hisselerinin bedelsiz bir şekilde...A.Ş.'ye devri ve sonrasında bu hisselerin satışından kaynak sağlanmasına yönelik hedefin hukuken gerçekleştirilebilir olmadığı, şirket yetkilisi ...'in, grup şirketlerin bankalara olan borçlarının müteselsil kefili olduğu, sunulan konkordato revize projesinde, ...'e ait taşınmazların satışından 306.000.000,00 TL kaynak sağlanacağı belirtilmişse de, kefaletten kaynaklı alacaklarının tahsili için ...'in malvarlığına başvurabilecek durumda olan bankaların haklarını ihlal eder şekilde, taşınmaz satışından sağlanabilecek kaynağın tamamının...A.Ş.'ye aktarılmasının hukuken mümkün olmadığı, ayrıca 2026 yılında...A.Ş. için kaynak oluşturacağı belirtilen bu taşınmazların en değerlilerinden olan 185.340.000,00 TL değerindeki Kırklareli ...'de bulunan taşınmazın üzerinde ... AŞ.'nin ...

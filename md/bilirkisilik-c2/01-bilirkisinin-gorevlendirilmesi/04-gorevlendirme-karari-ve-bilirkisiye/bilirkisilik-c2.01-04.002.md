@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2009/3418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869310600)
+
 Davacı vekili dava dilekçesinde, davalıya kasko sigortalı olan müvekkiline ait aracın meydana gelen kaza ile hasarlandığını, sürücüsünün kazada yaralandığını, davalının ihtara rağmen hasar bedeli ve tedavi giderlerini ödemediğini belirterek, fazlaya ilişkin haklarını saklı tutmak kaydıyla araç bedeli 17.250,00TL, tedavi gideri 500,00TL toplam 17.750TL’nin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir …
 
 Davalı vekili cevap dilekçesinde, davacının primlerini zamanında ödemediğinden sözleşmenin fesh olduğunu, hasar miktarına ve temerüd tarihine itiraz ederek davanın reddini istemiştir.
@@ -36,6 +38,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Sakarya BAM 3. HD 2026/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204080300)
+
 Davalı vekili cevap dilekçesinde; davalı taraf, davacının iddialarının asılsız ve hukuki dayanaktan yoksun olduğunu, müvekkili şirketin trafik kurallarına titizlikle uyduğunu ve çalışanlarına gerekli eğitimleri verdiğini, kazada müvekkili şirkete atfedilebilecek bir kusur bulunmadığını, kazanın dışsal nedenlerden kaynaklandığını, üstelik şirket aracının daha fazla zarar gördüğünü, ayrıca, zarar görenin dava açmadan önce sigorta şirketine başvurma yükümlülüğünü yerine getirdiğini ve poliçe kapsamında ödeme yapıldığı halde ek taleplerin haksız olduğunu bu nedenle davanın reddi ve davanın sigorta şirketine ihbarını talep etmiştir.
 
 …
@@ -50,6 +54,8 @@ Raporu serbestçe değerlendirme yetkisi, hakimin, bilirkişinin yerine geçerek
 Öte yandan bilirkişi seçimi de davanın aydınlatılabilmesi açısında önem arz etmektedir. Mahkemece uzmanlık görüşüne ihtiyaç duyulan maddi vakıa veya teknik konunun tüm yönleri ile değerlendirilerek uyuşmazlık konusu alanında uzmanlığı ve alt uzmanlığı olan bilirkişiden uzman görüşü alınabilecektir. Mahkeme, tarafların da görüşünü almak suretiyle bilirkişinin görevlendirilmesine ilişkin kararında, aşağıda belirtilen hususlara yer vermek zorundadır: a) İnceleme konusunun bütün sınırlarıyla ve açıkça belirlenmesi. b) Bilirkişinin cevaplaması gereken sorular. c) Raporun verilme süresi. (HMK 273/1) Bu husus gereksiz bir ya da birden fazla ek rapor alınması nedeni ile gereksiz yargılama giderleri ve uzayan sürelerin önüne geçilebilmesi açısından "usûl ekonomisi ilkesine" hayatiyet kazandırması açısından da önemlidir.
 
 ## İstanbul BAM 13. HD 2026/601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203699200)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirketin konkordato başvurusunda bulunduğunu ve Bakırköy 1. Asliye Ticaret Mahkemesi'nin 2019/462 Esas sayılı dosyası ile davalı-borçlu firmanın 09/09/2021 tarihinde konkordato projesinin tasdikine karar verildiğini, müvekkili Banka'nın 867.099,14 TL alacağı nisaba dahil edilmiş olduğunu, 164.844,11 TL nakdi ve 282.362,50 TL gayri nakdi olmak üzere toplam 447.206,61 TL alacağının nisaba dahil edilmemiş olması nedeniyle İİK 308/b maddesi gereğince iş bu davayı açtıklarını, müvekkili bankanın davalı ....
 
@@ -68,6 +74,8 @@ Sonuç itibariyle; davacının istinaf başvurusunun kabulü ile ilk derece mahk
 Bakırköy ... Asliye Ticaret Mahkemesi'nin ..../05/2023 tarih ve 2021/..... Esas ve 2023/.. Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2020/1057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603772600)
 
 Bu nedenlerle mahkememizin 05.02.2020 tarihli duruşma ara kararında, HMK'nın 281/2.maddesi uyarınca, taraf vekillerinin bilirkişi kurulu raporuna yönelttiği itirazlar tek tek ve gerekçeli olarak karşılanmak üzere ve ayrıca; mahkememizin daha önceki görevlendirme kararında belirtildiği üzere ve uyulan bozma ilamı ile ortaya çıkan usuli kazanılmış haklar dikkate alınarak, bilirkişi kurulunun öncelikle TTK'nın 880/3.maddesi uyarınca, dosyadaki satın alma faturaları da dikkate alınmak suretiyle, emtianın taşıyıcıya teslim edildiği yer ve zamandaki gerçek piyasa değerinin ne olduğunu denetlenebilir bir şekilde tespit etmeleri, davacının alış faturalarındaki değerler piyasa fiyatlarına uyumlu ise bunun gerekçelerinin mahkememizin denetleyebileceği bir şekilde ortaya konulması ve ilk veri olarak, taşıyıcıya teslim edilen tüm emtianın gerçek piyasa değerinin tespit edilmesi, bu tespit yapıldıktan sonra ve uyulan bozma ilamında da belirtildiği üzere hangi emtiaların çalındığı tam olarak tespit edilemediğinden, koli sayısı ve ortalama değer esas alınarak davacının uğradığı zararın TBK'nın 50.maddesi uyarınca hakkaniyete uygun olarak belirlenmesi için bilirkişi kurulundan ek rapor alınmasına
 karar verilmiş, bu görevlendirme üzerine bilirkişi kurulunca, 10.09.2020 tarihli ek rapor düzenlenmiştir. HMK'nın 282. Maddesi uyarınca, bilirkişinin tespit ettiği teknik bulgular, mahkememizce serbetçe değerlendirilmek suretiyle sonuca gidilmiştir. Bilirkişinin vardığı sonuç isabetsiz olmakla birlikte, rapordaki veriler hüküm vermek için resen dikkate alınmış ve sonuca gidilmiştir. Bilirkişi kurulu ek raporundaki tespitlere ve dosya kapsamına göre; Davacının uç piyasadan çeşitli firmalardan aldığı malları yurt dışındaki alıcısına sattığına dair Euro üzerinden düzenlediği fatura, emtianın piyasa değerinin belirlenmesinde dikkate alınamaz. Çünkü, bu faturayla ilgili gümrük belgeleri vs. sunulamadığı gibi davacının tek taraflı olarak düzenlediği faturanın, tazminat hesabına esas alınması mümkün görülmemiştir. Davacı, bu emtiayı iç piyasadan temin etmiş olup satın aldığı şirketlerin faturaları mevcuttur.

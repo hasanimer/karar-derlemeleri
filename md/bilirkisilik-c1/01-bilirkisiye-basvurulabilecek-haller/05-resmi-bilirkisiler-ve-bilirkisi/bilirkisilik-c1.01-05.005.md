@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184182700)
+
 Kısa bir süre sonra Mayıs 2012 sonlarında, firmamızın çok iyi bilinen, ödül kazanmış olan ... mail an process automation, net vault Inhous/cloud compressed ... vs. yazılımı ihlal ederek ... bilişim isimli bir şirket kurdukları ve bizim yazılımlarımıza farklı isimler vererek müşterilerin gözünde sanki bunlar bizim yazılımlarımızdan farklı yazılımlarmış gibi bir illüzyon oluşturarak bu yazılımları bağımsız yazılımlar olarak sunmuşlardır ki bu gerçek dışıdır. Cumhuriyet Savcısı'nın soruşturma sürecinde atadığı resmi bilirkişi tarafından bilirkişi raporu dosyaya sunuldu. Bilirkişi raporunda “... ...” dosyalarında sanıkların şikayetçinin yazılımını ihlal ettiği tespit edilmiştir. Anılan bilirkişi raporu iddianamedeki destekleyici kanıtlardan birisidir." şeklindeki ifadelerdir. Uyuşmazlık bakımından incelenmesi gereken 6102 sayılı Türk Ticaret Kanunu (TTK)'nun 54/2 maddesi "Rakipler arasında veya tedarik edenlerle müşteriler arasındaki ilişkileri etkileyen aldatıcı veya dürüstlük kuralına diğer şekillerdeki aykırı davranışlar ile ticari uygulamalar haksız ve hukuka aykırıdır." şeklinde haksız rekabeti tanımlamış, 55.
 Maddesinde sayılan bazı hallerin haksız rekabet hallerinin başlıcaları olarak örnek kabilinden sayılmıştır.TTK 55/1(a) maddesinde "başkalarını veya onların mallarını, iş ürünlerini, fiyatlarını, faaliyetlerini veya ticari işlerini yanlış, yanıltıcı veya gereksiz yere incitici açıklamalarla kötülemek" haksız rekabet olarak düzenlenmiştir.Yanlış açıklama, içeriği gerçekle bağdaşmayan, belirli bir vakıa veya olay ya da durum hakkında içeriği objektif olarak yanlış olan açıklamalardır. Yanıltıcı beyan, mahiyeti, tarzı ve içeriği birlikte değerlendirildiğinde açıklamanın muhatabının hataya düşmesine sebep olabilecek, yanlış izlenim bırakabilecek açıklamalardır. Gereksiz yere incitici beyan ise, içeriği doğru olmakla birlikte ölçüsüz bir şekilde ve amacını aşarak kişi, faaliyetleri, iş ürünleri vb. hakkında olumsuz intiba yaratan açıklamalardır. Gerçeğe uygun olmayan açıklamalar objektif olarak doğruluğu ve yanlışlığı tespit edilebilen açıklamalardır.
 
@@ -30,6 +32,8 @@ Davacı vekilinin asıl ve birleşen davaya yönelik istinaf başvurusunun HMK'n
 
 ## İstanbul BAM 8. HD 2024/871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033328800)
+
 Karara esas olan sağlık raporunun hem değerlendirme yönünden hatalı hem de yetkisiz kurum tarafından verildiği, Üniversitelerin Adli Tıp Anabilim Dallarının tazminat talepli uyuşmazlıklarda HMK'ya göre resmi bilirkişi sıfatları bulunmadığı, bu nedenle hükme esas alınan rapor Üniversite Adli Tıp Anabilim Dalından alındığından hükme esas alınmasının hatalı olduğu, ATK'dan rapor alınması gerektiği, tedavi sürecindeki bakıcı giderlerinden ve geçici iş göremezlik tazminatından SGK'nın sorumlu olduğundan bu kısımla ilgili talebin reddi gerekirken kabulüne karar verilmesinin hatalı olduğu hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı ile bakıcı gideri istemine ilişkindir.
 22.02.2020 tarihinde dava dışı sürücü ...’nun sevk ve idaresindeki davalı sigorta şirketi nezdinde ZMMS poliçesi ile sigortalı olan ... plakalı araçla seyir halindeyken yaya geçidinde kızıyla birlikte karşıya geçmekte olan davacıya çarparak bedensel engel oranı %40 oranında (sürekli ve sekel halini almış), tedavi süresince 1 ay bakıcı ihtiyacı olacak ve iyileşme süresi 6 aya kadar uzayabilecek şekilde yaralandığı, davacının, sürücünün kusurlu olduğu iddiasıyla aracın sigortacısından maddi tazminat istemiyle eldeki davayı açtığı anlaşılmıştır.
 
@@ -38,6 +42,8 @@ Karara esas olan sağlık raporunun hem değerlendirme yönünden hatalı hem de
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## İstanbul BAM 9. HD 2023/2514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986806000)
 
 Genel şartların ek-3 başlıklı maddelerinde, gerek destekten yoksun kalma tazminatı hesaplaması ve gerekse sürekli sakatlık tazminatı hesaplaması sırasında;
 TRH 2010 yaşam tablosunun dikkate alınacağını, hesaplamalarda iskonto oranının (teknik faizin) 1,8 olarak kabul edileceğini, hesaplamalarda yaralanan kişinin vergilendirilmiş gelirinin belgelenmiş olması halinde dikkate alınabileceğini, belge sunulamaması durumunda ise asgari ücretin dikkate alınacağını, yine tazminat hesaplanırken “ devre başı ödemeli belirli süreli rant” formülünün uygulanacağını nihayetinde hesaplamaya ilişkin standartların hazine müsteşarlığı tarafından belirleneceğinin düzenlendiğini, bilirkişinin raporunda; zarar gören, asgari ücretin üzerinde bir gelir elde ettiğini ispatlayamadığı için gelirinin tazminat hesap raporunun hazırlandığı tarih itibarıyla geçerli asgari ücret olacağının göz ardı etmiş, asgari ücretin iki katı üzerinden hesaplama yaparak davacının talep edebileceği sürekli iş göremezlik tazminatının 250.000,00 TL olabileceğini tespit ettiğini, davacının daimi maluliyet durumunun tespiti adına Adli Tıp Kurumu 2.İhtisas Dairesinden maluliyete ilişkin sağlık raporu alınması gerektiğini, İlk derece mahkemesi kararına esas alınan maluliyet raporunun ise Cumhuriyet Üniversitesi Sağlık hizmetleri Araştırma ve Uygulama Hastanesinden alınmış olduğunu buna
@@ -72,6 +78,8 @@ Davalılar ... ve ...vekilinin tüm istinaf nedenleri yerinde görülmediğinden
 
 ## İstanbul BAM 40. HD 2023/1283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948670800)
+
 ATK 3'üncü Adli Tıp İhtisas Kurulunun 26/7/2017 gün ve 15611 ...'ın 23/8/2014 günü geçirdiği trafik kazasına bağlı yaralanmasının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri kapsamında maluliyetine neden olacak biçimde araz bırakmadığından sürekli maluliyet tayinine yer olmadığı, iyileşme süresinin 23/8/2014 gününden itibaren üç aya kadar uzayabileceği; Adli Tıp 2'nci Üst Kurulunun 12/4/2018 tarihli raporunda ise, davacı ...'ın Eskişehir Devlet Hastanesinde, Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesinde, ... Eğitim ve Araştırma Hastanesinde gördüğü tedavi kapsamında düzenlenen belgeler ve raporlar ile ATK 3'üncü Adli Tıp İhtisas Kurlunda yapılan muayenesi ve incelenen grafisi ile ATK 3'üncü Adli Tıp İhtisas Kurulunun 26/7/2017 gün ve 15611 sayılı raporu da değerlendirilerek 23/8/2014 günü geçirdiği trafik kazasına bağlı yaralanmasının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri kapsamında maluliyetine neden olacak düzeyde olmadığından, sürekli maluliyet tayinine yer olmadığı, iyileşme süresinin kaza tarihinden itibaren üç aya kadar uzayabileceği belirtilmiş;
 Adli Tıp 2'nci Üst Kurulunun 17/10/2018 tarihli yazısında ise, bu haliyle Adli Tıp Kurumu Kanunu'nun 15'nci maddesi kapsamında değerlendirilecek bir husus bulunmadığından dosyanın üst kurul gündemine alınamayacağı belirtilmiştir.
 
@@ -80,6 +88,8 @@ Adli Tıp 2'nci Üst Kurulunun 17/10/2018 tarihli yazısında ise, bu haliyle Ad
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davalı ... Şirketi vekilinin, ilk derece mahkemesinin maddi tazminata ilişkin hükmüne yönelik olduğu anlaşılan istinaf dilekçesinin HMK'nin 352/1-b maddesi gereğince reddine,II-Davalı ... Şirketi vekilinin, yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin manevi tazminata ilişkin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 44. HD 2023/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901247900)
 
 389 gereğince davalıların dava konusu markalar üzerindeki hukuka aykırı kullanımının ivedilikle tespit, önlenmesinin talep edildiğini, davalıların hukuka aykırı kullanımlarının yoğun bir şekilde devam ettiğini, 2023/13 sayılı değişik iş dosyası kapsamında tanzim edilen 28.02.2023 tarihli resmi bilirkişi raporunda davalılara ait mağazada müvekkiline ait ... ve bu markalar ile ayırt edilemeyecek düzeyde benzer "..." ibaresini tek başına ya da "..." ve "..." olarak, müvekkilinin tanınmış markaları/logolarının stilizasyonunu ve yazı tipini kopyalamak suretiyle içeren yaklaşık 6000 (altı bin) adet kot pantolon, 600 (altı yüz) adet gömlek, ceket ve tulum emtiasının tespit edildiğini, tespit edilen marka kullanımlarının müvekkilinin tescilli ve tanınmış olduğu da bilinmekte olan ... yegâne/asli unsurlu markalarının ve müvekkilinin ...
 (...) markasının tescilli olduğu 25. sınıf kapsamındaki emtialara ilişkin olduğunun tespit edildiğini, -Mevcut olayda davalılara ait kullanımların kötü niyetli olduğunun ispat edilmiş olup, tedbir taleplerinin kabulüne karar verilmesi gerektiğini, müvekkili şirkete Ürdün Gümrükleri tarafından yapılan bildirim uyarınca, üretimini davalının yaptığı sahte ... ve ... markalı yüzlerce pantolon cinsi ürünün ülkeye girişi sırasında yakalandığı ve geçici süre ile ürünlere el konulduğu bilgisi verildiğini, yapılan inceleme sonucu ürünlerin orijinal olmadığı, müvekkili izni ve onayı olmaksızın müvekkili markaları kullanılarak üretildiğinin tespit edildiğini, söz konusu sahte ürünlerin davalı tarafından Türkiye'de üretildiği ve yurtdışına ihraç edildiğinin tespit edildiğini, davalıların müvekkillerinin gerçek hak sahibi olduğu, Türkiye'de ve birçok ülkede tescilli ve tanınmış ... markalarını kötü niyetli bir şekilde taklit etmek suretiyle ürün üreterek, depolayarak, satışa arz ederek ve satarak, müvekkili markasına tecavüz ve haksız rekabet yarattığını, -Davalıların müvekkilinin tescilli markalarını birebir aynen kopyalayarak sahte ürün üretimi ve bu ürünlerin yurt dışına ihracatını
@@ -94,6 +104,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun B
 
 ## Sakarya BAM 7. HD 2022/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810869100)
+
 İlk derece mahkemesince; "... Davacıların ihtiyati haciz talebinin reddine ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -106,6 +118,8 @@ Dava adi ortaklığa ödenen sermaye payı ve kar payının tahsili talebine ili
 
 ## İstanbul BAM 17. HD 2022/58 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721614500)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, itiraz eden alacaklıların beyanlarıyla konkordato tasdikine yönelik itirazda bulunmuş iselerde tasdik yargılamasının başlamasından sonra konkordato komiser heyetinden alınan ek raporlar ve özellikle tasdik şartlarına ilişkin olmak üzere bilirkişi kuruluşunun sunmuş olduğu raporlar karşısında davacı şirketler ve gerçek kişi yönünden gerekli şartların oluştuğu, bu suretle İİK m.305. madde hükmünde belirtilen şartlar yönünden gerek konkordato komiser heyetinin ek raporları gerekse bilirkişi kurulunun ayrıntılı raporunun uyum içinde olduğu, bu raporlara itibar etmeye engel bir durumun varlığının ispatlanamadığı, konkordato komiser heyeti ve bilirkişi raporları dikkate alındığında sunulan belge ve kayıtlara göre nisap çoğunluğunun sağlandığının tereddütsüz olarak ortaya konulduğundan itiraz eden alacaklı beyanlarının konkordato tasdikine engel bir yönü bulunmadığı, Yargıtay uygulamasında kabul olunduğu üzere İİK 295. maddesi gereğince, mühlet sırasında rehin ile temin edilmiş alacaklar nedeniyle rehnin paraya çevrilmesi yoluyla takip başlatabileceği veya başlamış olan takiplere devam edebileceği, Yargıtay 19.
 Hukuk Dairesinin 20.10.1993 tarihli 6282/6805 karar sayılı ilamımda da 3. kişi rehninin konkordato nisabında adi alacak olarak gözönünde bulundurulmasına karar verildiği, Yargıtay 15.
 
@@ -114,6 +128,8 @@ Hukuk Dairesinin 20.10.1993 tarihli 6282/6805 karar sayılı ilamımda da 3. ki�
 2018 yılı brüt satış tutarının 15.539.097,18 TL olarak gerçekleşmiş olduğu, konkordato ön projede yer alan tahminlere göre gelecek 5 yılda brüt satış tutarlarının öngörüldüğü, şirketin gelecek yıllarda brüt satış hedefini gerçekleştirmesinin muhtemel gözüktüğü, şirketin nakit akış tablosundaki en önemli nakit giriş kaynağının mağaza satışlarından elde edilecek tahsilatlar olarak gösterildiği, aktif kalemleri oluşturan bilirkişi raporlarının henüz gelmemiş olması ve cari hesap sayısının fazlalığı nedeniyle mutabakat çalışmasının finalize olmaması nedeniyle rayiç değer bilançosunun hazırlanamadığı, şirketlerin TTK 376. maddeye göre borca batıklık durum tespiti yapılamadığından değerlendirme için 2 ay ek süre verilmesi durumunda nihai raporda yapılacağı, davacı ...’ın VUK anlamında 1. sınıf tacir olmadığından, konkordatoya esas ön projede, bilanço, gelir gider hazırlama yükümlülüğü bulunmadığı, ...’ın, ... A.Ş Şirketinin %80 pay sahibi olduğu, ön projede konkordatoya başvuru nedeninin ortağı olduğu ... A.Ş ‘nin borçlarına şahsi kefaletinin bulunması ve şirketin çeklerine şahsi avali bulunması sebebiyle mali durumunun bozulmasına neden olduğu sebebiyle konkordato talebinde bulunduğu …
 
 ## İstanbul BAM 8. HD 2021/1795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701192600)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat isteğine ilişkindir.
 
@@ -131,6 +147,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 
 ## İstanbul BAM 44. HD 2021/1556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722001100)
+
 HMK 323/1-ğ maddesine göre, kanun gereği karşı taraf lehine hükmedilecek vekalet ücreti yargılama gideri kapsamında olup, davanın kabulü halinde, davacının dava sebebiyle sarf ettiği giderler ve AAÜT'ne göre davacı yararına takdir edilecek kanuni vekalet ücretinin davalı taraftan tahsili gerektiğinden, mahkemece de bu yönde karar verildiğinden, yerinde olmayan istinaf sebebinin reddine karar verilmiştir. 5-İmza incelemesine ilişkin rapor, Adli Tıp Grafolojı Uzmanı, Sahtecilik Uzmanı, Kriminal Uzmanı, Adli Belge İnceleme Uzmanı ve Resmi Bilirkişi Dr....tarafından verilmiş olup, imza incelemesine esas olarak, Büyükçekmece ... Noterliği'nce 05 Mayıs 2011 tarih ve ... numaralı olarak düzenlenmiş ...'ya ait bir sayfadan ibaret “İmza Sirküsü” fotokopisi, dava ve takip konusu çek hesabının açıldığı tarihte düzenlenen ...'ya ait ... Müşteri Numaralı “... Bankası Bankacılık Hizmet Sözleşmesi'nin alındığı, imzaların kaligrafik ve karakteristik özellikleri yönünden, stereo mikroskop, lup, büyüteç, çeşitli bilgisayar ekipmanları ve klasik ölçüm aletleri ile grafolojik ve grafometrik yöntemlerle yapılan inceleme yapıldığı tespit edilmiştir.
 Yerleşmiş Yargıtay uygulamaları uyarınca Adli Tıp Kurumu imza incelemesi yönünden son merci olmadığından, mahkemece Adli Tıp Kurumu'ndan rapor alınması zorunlu değildir.
 
@@ -139,6 +157,8 @@ Adli Tıp Grafolojı Uzmanı, Sahtecilik Uzmanı, Kriminal Uzmanı, Adli Belge �
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf isteminin KABULÜNE, 2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2013/494 Esas, 2019/179 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2021/716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679456500)
 
 Davalı vekili cevap dilekçesinde özetle; davacının 2918 sayılı yasanın değişik 97. maddesine göre başvuru şartını yerine getirmediğini, davanın sigortalı araç işletenden ihbarını talep ettikleri, esasa ilişkin olarak sigorta şirketinin sorumluluğunun sigortalının sorumluğunun poliçe limiti ile sınırlı olduğu, yapılan ödemelerin mahsubunun gerektiğini, kusur tespiti için Adli Tıp Kurumundan rapor alınması gerektiğini, maluliyet zararı için Aktüerya siciline kayıtlı bilirkişiden rapor alınmasını talep ettiği, gecici iş göremezlik zararının sigorta poliçesi teminatı dışında bulunduğunu, Sosyal Güvenlik Kurumundan kaza sebebiyle ödeme yapılıp yapılmadığının araştırılması gerektiğini, davacının mütefarik kusurunun bulunup bulunmadığının tespitini gerektiğini, dava tarihinden itibaren faizden sorumlu olduklarını yasal faiz uygulanması gerektiğini bildirerkek davanın usulden ve esasdan reddini talep etmiştir.
 
@@ -159,6 +179,8 @@ Adli Tıp Kurumu 3. İhtisas Kurulu, 2659 sayılı Adli Tıp Kurumu Kanunu’nun
 Davalı hakkında düzenlenen 11/07/2018 tarihli ve 7.823,58 TL tutarlı harç tahsil müzekkeresinin iptaline …
 
 ## İstanbul BAM 8. HD 2019/1536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513852900)
 
 İstinaf nedenleri; ceza yargılaması sonucu beklenilmeden davacı lehine hükmedilen maddi ve manevi tazminatın kabul edilemez olduğu ve karar başlığında ölüm olmadığı halde, davanın niteliğinin ölüm olarak gösterilmiş olmasının da hatalı bulunduğu hususlarına yöneliktir.Dava, trafik kazası sonucunda meydana gelen yaralanmaya bağlı olarak açılmış, geçici ve kalıcı iş göremezlik zararı ile manevi zararın giderilmesi isteğine ilişkindir.İstinaf edenlerin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde; usul ve yasaya aykırı bir yön bulunmamasına, görülmekte olan dosya kapsamında görüşüne başvurulan uzman bilirkişi Makine Yüksek Mühendisi ... tarafından düzenlenen, olaya ve dosyaya uygun denetlenebilir gerekçeler içeren, 27/04/2016 günlü rapordaki belirleme ve değerlendirmelerin, olayla ilgili olarak İstanbul Anadolu 75.Asliye Ceza Mahkemesinde görülen 2017/702 esas sayılı ceza yargılamasında temin edilen ve ATK İstanbul Trafik İhtisas Dairesince düzenlendiği anlaşılan 24/02/2016 günlü kusur bilirkişisi
 raporu ile yine ceza yargılaması sırasında yapılan keşfe bağlı olarak düzenlenen 23/07/2015 günlü kusura ilişkin rapordaki belirleme ve değerlendirmelerle örtüşmesi karşısında hükme esas alınmasında herhangi bir isabetsizlik bulunmadığına, keza görülmekte olan dosya kapsamında alınan ve kaza tarihi itibariyle yürürlükte bulunan yönetmelik hükümleri ile davacının gördüğü tüm tıbbi tedavi evraklarının gözetilmesi sonucunda, konusunda uzman olan ve resmi bilirkişi niteliğinde bulunan ATK 3.İhtisas Dairesince düzenlenen davacının kaza nedeniyle uğradığı beden gücü kaybı oranı nedeniyle, yaralanmasına bağlı iyileşme süresinin ne olduğunu belirleyen 12/10/2015 günlü rapor doğrultusunda asgari ücretin baz alınmasıyla PMF Yaşam Tablosu, progressive rant ve %0 teknik faiz uygulaması ile yapılan aktüer hesaplamanın da herhangi bir yanılgı bulunmamasına, TBK'nun 74.madde hükmüne göre, ceza yargılamasının sonuçlanmasının beklenilmesinin gerekli olmamasına, karar başlığında davanın tazminat davası olarak gösterilmesi ve parantez içinde de "Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat" yazılmasının davanın niteliğini ve değerlendirmesini değiştiren bir etkiye sahip bulunmamasına, kaza anında

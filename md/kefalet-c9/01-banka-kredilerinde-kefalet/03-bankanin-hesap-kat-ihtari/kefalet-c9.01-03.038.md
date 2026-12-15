@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2022/1078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822013700)
+
 Davacı vekili dava dilekçesinde özetle; alacaklı bankanın ... Şubesi ile dava dışı ... Gıda Hay.
 
 …
@@ -40,6 +42,8 @@ Davacı bankanın -4000465241 risk numaralı ticari kredi alacağına ise talebi
 
 ## İstanbul BAM 44. HD 2022/1071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785720200)
+
 Noterliğinin 18.07.2005 tarih ve ... yevmiye numaralı ... sözleşme numaralı finansal kiralama sözleşmesi ve Beşiktaş ... Noterliğinin 16.02.2009 tarih ... yevmiye numaralı tadil sözleşmesi ile finansal kiralama sözleşmesi düzenlendiği, davalıların, sözleşmeyi müşerek ve mütesselsil kefil sıfatıyla imzaladıkları, Sözleşmenin 16. Maddesinde kefalet limitlerinin düzenlendiği, kiralayan davacının alacağı için işlemiş ve işleyecek faizlerden kefillerin tamamen sorumlu olduğunun kabul edildiği, Sözleşmenin 10. maddesinde, sözleşmenin herhangi bir aşamasında ödenmesi icap eden MTV vb. diğer vergilerin kiracı tarafından ödeneceğinin belirlendiği, Sözleşmenin 22. Maddesinde, temerrüt tarihinde ... Bank A.Ş'nın kısa vadeli kredilere uyguladığı en yüksek kredi faiz oranın iki buçuk katı oranında hesaplanacağının belirlendiği, ... Bankasında kısa vadeli kredilere uygulanan en yüksek faiz oranının, gelen müzekkere cevabında %60 olarak faiz uygulandığının bildirildiği, davacı tarafın buna göre %150 oranda faiz talep edebileceği, fakat icra takibinde, yıllık %50 oranında faiz uyguladığı anlaşılmıştır.
 Sözleşme uyarınca dava dışı şirketin ve davalıların kira borcunun bulunmadığı, ancak dava dışı şirket tarafından satın alma opsiyon hakları, kullanılmadığından kiralayanın mülkiyetinin halen davacı tarafta gözüktüğü görülmektedir. Davacı taraf Beşiktaş ... Noterliğinin 01.02.2013 tarihli ... sayılı ihtarname keşide etmiş, ihtarname dava dışı asıl borçluya 05.02.2013 tarihinde, her iki davalıya da 02.05.2013 tarihinde tebliğe çıkarılmış, fakat adres değiştirme nedeniyle ve yine adreslerinin bilinmediğinden iade edildiği anlaşılmış olmakla birlikte, Sözleşmede, kiralayan ile müteselsil kefillerin ödeme planında belirtilen adreslerinin tebligat adresleri olduğu, belirtilen bu adreslere yapılacak olan her türlü tebligatın kendilerine yapılmış olacağı, Tebligat Kanunun 35.
 
@@ -51,6 +55,8 @@ Sözleşmeye göre yukarıda da açıklandığı gibi, sözleşmenin herhangi bi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalılar vekilinin istinaf isteminin KISMEN KABULÜ ile, 2- İstanbul 14. Asliye Ticaret Mahkemesinin 06/02/2017 tarih, 2014/142 E., 2017/68 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/1046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829579500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı şirketin asıl borçlu, davalıların müteselsil kefil sıfatıyla imzaladıkları 31.10.2011 tarihli ve ayrıca davalılardan sadece ...'ın müteselsil kefil sıfatıyla imzaladığı 05.03.2015 tarihli iki adet genel kredi sözleşmesine istinaden asıl borçlu şirkete kullandırılan kredinin vadesinde ödenmemesi üzerine davalı borçlulara keşide olunan Ankara 18. Noterliği'nin 18.12.2015 tarihli kredi hesabı kat ihtarnamesine rağmen kredi borcunun ödenmediğini, bunun üzerine söz konusu kredi alacağının tahsili için başlatılan ilamsız icra takibine davalı şirket ile davalı-borçlu kefil ...'ın ödeme emrine, faiz oranına ve işlemiş faiz alacağına, davalı borçlu kefil ...'ın ise borca ve ferilerine itiraz ettiğini ileri sürerek itirazın iptali ile icra takibinin devamına, %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -64,6 +70,8 @@ Davacı banka ile davalı şirket arasında imzalanan 31.10.2011 ve 05.03.2015 t
 
 ## Ankara BAM 21. HD 2022/1035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812145600)
+
 Mahkemece; davacının HMK 390/3 maddesinde belirtildiği şekilde yaklaşık ispata yarar delil sunulmadığı, alacağın varlığı ve miktarı yargılamayı gerektirdiği gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -75,6 +83,8 @@ Somut olayda, ihtiyati haciz talep eden davacı yanca dava dilekçesi ekinde dav
 İhtiyati haciz talep eden vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782619200)
 
 Davalı vekili cevap dilekçesinde özetle; hak düşürücü süre içinde açılmadığından davanın süre yönünden reddine karar verilmesini, davacının açtığı işbu davanın istirdat davası olup, İİK 72/7. maddesi gereği 1 yıl geçmekle düştüğünü, bu nedenle davanın zamanaşımına uğradığını, davacının imzaladığı genel nakdi kredi sözleşmesi kapsamında bankadaki hesaplarını müvekkili bankaya rehin verdiğini, davacının işbu sözleşmeyi hem dava dışı borçlu şirketi temsil ve ilzam hususunda yetkisi olan şirket müdürü olarak hem de şahsı adına müteselsil kefil olarak imzaladığını, imzaladığı sözleşme ile de müvekkili bankaya müteselsil kefil olarak rehin, hapis, takas ve mahsup hakkı tanıdığını, sözleşme 23.07.2013 tarihinde imzalanmış olup, 2009 yılından beri işbu sözleşme nedeniyle kesinti yapılmasının imkansız olduğunu, şirket yetkili müdürü olan ve ticari kredi sözleşmesini imzalayan davacı tacirin basiretli tacir olarak imzalamış olması gereken sözleşmeden 5 yıl sonra caymak istemesinin hukuka uygun olmadığını, hesaplarının blokesine 3 yıldır müsaade ettikten sonra işbu davayı açmasının kötüniyetli olduğunu, gönderilen 06/07/2015 tarihli ihtarnameye rağmen borç ödenmeyince davalının hesabına bloke
 konulduğunu, blokenin hukuka uygun olduğunu, Yargıtay 19.
@@ -95,6 +105,8 @@ Davalı vekilinin İzmir 1. Asliye Ticaret Mahkemesi'nin 2018/1004 Esas - 2019/1
 
 ## Kayseri BAM 6. HD 2022/1014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758371000)
+
 Taraflar arasında düzenlenen davaya konu genel kredi sözleşmelerinin 12. maddesinde; temerrüt faizi ve oranı başlıklı madde de belirtildiği üzere "Müşterinin temerrüdü halinde banka, vadesinde ödenmeyen ana para (nakde dönüşen gayri nakdi krediler dahil) ile hesaba tahakkuk ettirilmiş olan fakat zamanında ödenmeyen faiz, komisyon, ücret, masraf, fon kesintisi, vergi ve diğer eklentileri ister tahakkuk ettirildikleri hesapta, isterse ayrı bir hesapta takip edilsin, bunlardan oluşan meblağa, bankaca kredilere uygulanan en yüksek faiz oranına bu oranın %50’sinin (yüzde ellisinin) ilavesi suretiyle bulunacak oran üzerinden faiz uygulama yetkisine sahiptir." hükmünün düzenlendiği görülmüştür.
 Davacı banka ile asıl borçlu şirket arasında yapılandırma kredisi için yıllık %18,00 oranında akdi faizi uygulanacağı ödeme planında belirtilmiş olmasına rağmen banka tarafından hesap kat ihtarnamesinde ve takip taleplerinde %39,00 oranında temerrüt faiz oranının talep edildiği, oysaki sözleşmede temerrüt faiz oranının ticari kredi faiz oranının %50 fazlası olarak belirlendiğinden tanzim olunan çek kredileri için bu oranın %26,00 olduğu, yapılandırma kredisi için ise protokolde kararlaştırıldığı üzere yıllık %18,00 olduğu değerlendirilmiştir.Davacı banka tarafından davalıya takip başlatılmadan önce Beşiktaş 26.
 Noterliği'nin ... tarihli ... yevmiye numaralı ihtarnamesi ile hesapları kat ederek toplam 630.295,02-TL nakit kredilerden kaynaklanan alacaklarının tebliğ tarihinden 1 gün içinde ödenmesi, çek yaprakları banka sorumluluk riskinden kaynaklanan 38.140,00-TL gayrinakdi risk tutarınınalacaklarının tebliğ tarihinden 1 gün içinde depo edilmesini, aksi halde yasal yollara başvurularak tahsil yoluna gidileceğinin ihtar etmiş, hesap kat ihtarnamesinin asıl borçlu ve kefil olan tüm davalılara 15/03/2019 tarihinde tebliğ edildiği, ihtarda 1 günlük ödeme süresi verildiği, 1 günlük süre eklendiğinde bulunan 17/03/2019 tarihinin hafta sonuna (Pazar gününe) rastladığı,6098 sayılı TBK'nun 93. Maddesi uyarınca temerrüt tarihinin 19/03/2019 olduğu anlaşılmaktadır.
@@ -107,6 +119,8 @@ Esas sayılı dosyasında yapılandırma kredisi ile çek kredilerinden kaynakla
 B)KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 18/10/2021 tarih ve 2020/408 E - 2021/902 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804878400)
 
 İlk derece mahkemesince duruşma açılarak yapılan inceleme sonunda; ihtiyati hacze itirazın İİK'nın 265.
 
@@ -121,6 +135,8 @@ Ayrıca TBK'nın 590/3.maddesinde ise; "Asıl borcun muaccel olması, alacaklı 
 
 ## İstanbul BAM 14. HD 2022/994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784225400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 11.04.2022 tarihli ek kararıyla; ''...Yukarıda değinilen hukuksal durum ve somut olayın birlikte değerlendirilmesi sonucunda; İstanbul Gayrimenkul Satış İcra Dairesinin ... Esas sayılı dosyası ve İstanbul ili, Ümraniye ilesi, ...
 
 …
@@ -133,6 +149,8 @@ Sunulu belgelerde, kredi borcunun ödenmemesi üzerine, hesabın kat edilerek as
 
 ## Ankara BAM 21. HD 2022/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783948200)
+
 Mahkemece 09/10/2019 tarihli karar ile tüm borçlular yönünden ihtiyati haciz kararı verilmiş, borçluların itirazı üzerine 23/12/2021 tarihli ek karar ile, asıl borçlu şirket yönünden verilen ihtiyati haciz kararının İİK'nun 45.maddesi gözetilerek kaldırılmasına, diğer borçluların ihtiyati hacze itirazının reddine karar verilmiştir.
 
 Dosya kapsamından, ihtiyati haciz talep eden banka ile ... Ltd. Şti. arasında 13.04.2016 tarihli, 3.000.000,00 TL limitli genel kredi sözleşmesi akdedildiği, anılı genel kredi sözleşmesine itiraz edenler ... ve ...'ın müteselsil kefil sıfatıyla imzaladığı, genel kredi sözleşmesini asıl borçlu sıfatıyla imzalayan ...Ltd. Şti.'nin unvanının ...Ltd. Şti. olarak değiştirildiği, genel kredi sözleşmesini müteselsil kefil sıfatıyla imzalayan ...'ın asıl borçlu şirketin yetkili temsilcisi, diğer kefil ...'ın ise bekar olması karşısında kefalet sözleşmesinin TBK. 584.maddesi uyarınca geçerli olduğu, yine kefalet sözleşmesinin TBK. 583.maddesindeki şekli şartları da içerdiği, ihtiyati haciz talep eden bankanın Ankara 38. Noterliği'nin 10.07.2019 tarih ve ... yevmiye numaralı ihtarnamesi ile hesabı kat etmekle alacağın muaccel olduğu, kat ihtarnamesinin asıl borçlu şirketin genel kredi sözleşmesindeki adresine gönderilmekle İİK.
@@ -143,6 +161,8 @@ Dosya kapsamından, ihtiyati haciz talep eden banka ile ... Ltd. Şti. arasında
 İhtiyati hacze itiraz eden borçlular vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/(1).b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784504000)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı borçlu ... Bağlantı Elemanları İç ve Dış Ticaret Ltd.Şti.'nin asıl borçlu davalının müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığı 23.12.2016 tarihli ve 500.000,00 TL limitli genel kredi sözleşmesine istinaden kredi borcun vadesinde ödenmemesi üzerine kredi hesabının müvekkili Banka tarafından 07.06.2018 tarihli ihtarname ile kat edildiğini, bu tarih itibariyle nakdi alacağın 205.206,44 TL, zorunlu çek karşılığı tutarının 12.800,00 TL olduğunu, ödenmeyen kredi borcunun tahsili için başlatılan ilamsız icra takibine haksız itiraz edildiğini ileri sürerek davalı borçlu ... tarafından yapılan haksız itirazın iptali ile takibin devamına ve %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -163,6 +183,8 @@ Dosya kapsamında yer alan genel kredi sözleşmesinin incelenmesinde; davacı i
 İstinafa başvuran davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764113800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 17/12/2019 tarih ve 2018/116 Esas 2019/1381 Karar sayılı Kararı ile; " Tüm dosya kapsamında yapılan incelemede, davacı tarafça, alacağın dava dışı bankadan temlik edildiği, temlik eden banka ile dava dışı ... Ltd.
 

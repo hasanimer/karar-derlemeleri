@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978246700)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Kanun'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğu ve müvekkilinin 30.12.2011 tarihinden önceki zamandan beri taşınmazda zilyet/kullanıcı olduğunun şerh verilmesini talep etmiştir.
 
 …
@@ -34,6 +36,8 @@ Yukarıda belirtilen gerekçelerle davalı Hazine vekilinin temyiz itirazların�
 …
 
 ## Yargıtay HGK 2022/1681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862635000)
 
 Davacı vekili davada dava dilekçesinde; müvekkillerinin murisi sigortalı ...’ün 19.08.2015 tarihinde geçirdiği kaza sebebiyle vefat ettiğini, davalı Kurum müfettişi tarafından düzenlenen 20.10.2016 tarihli ve 93464/26/İR sayılı raporda olayın iş kazası olmadığının belirtildiğini, ... Cumhuriyet Başsavcılığınca bahsi geçen olayın iş kazası olduğunun tespit edildiğini ileri sürerek müvekkillerinin murisi sigortalı ...’ün geçirdiği kazanın iş kazası olduğunun tespitine karar verilmesini talep etmiştir.
 
@@ -50,6 +54,8 @@ Davalı ... vekili cevap dilekçesinde; fiyat usulü ile yapılan şartnameye g�
 Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/1543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115264800)
 
 Mahkemece, davacı Hazinenin açmış olduğu davada, çekişmeli taşınmazın davalıların kullanımında olmadığı kabul edilmek sureti ile davanın kabulüne karar verilmiş ise de; hüküm tarihinden önce, 26.04.2012 tarihli 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9/2. maddesi ile Hazine tarafından kişiler aleyhine açılan davaların durdurulacağı düzenlemesi getirilmiştir. Hal böyle olunca anılan yasa maddesi uyarınca durma kararı verilmesi zorunlu olduğu...)
 
@@ -118,6 +124,8 @@ Zira sözü edilen maddede, tapu ve kadastro veya imar mevzuatına göre ilgilil
 
 ## Yargıtay 8. HD 2026/191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201810200)
+
 Davacı ... vekili kadastro mahkemesine sunduğu dava dilekçesinde; vekil edeni olan davacının, ... ili ... ilçesi ... Mahallesi/köyü 8331 parsel sayılı taşınmazın 416,57 metrekaresini daha önceki zilyedi olan ... ve ... 'den 12... tarihinde bedeli karşılığında satın aldığını, zilyetliğinin 1988 tarihinden itibaren devam ettiğini, ancak kullanım kadastrosu tespitinde bu kısmın eksik yazıldığını ileri sürerek, söz konusu taşınmaz bölümünün davacı adına tapuya tesciline karar verilmesini talep etmiş ve Kadastro Mahkemesince görevsizlik kararı verilerek dava dosyası Asliye Hukuk Mahkemesine gönderilmiştir.
 
 …
@@ -134,6 +142,8 @@ fotoğraflarını da uygulamak suretiyle, 31.12.2011 tarihi ve kullanım kadastr
 Temyiz olunan Bölge Adliye Mahkemesi kararın ONANMASINA …
 
 ## Yargıtay 8. HD 2026/22 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201681900)
 
 Davacı ... İdaresi vekili dava dilekçesinde; dava konusu taşınmazın kadastro çalışması ile orman sınırı dışına çıkarıldığının belirlendiğini, yine dava konusu taşınmazın orman niteliğini taşıdığı halde tapulama çalışmaları sırasında gerçek kişiler adına tapu kaydı oluşturulduğu ve miras yolu ile davalılara geçmiş olduğunun öğrenildiğini iddia ederek, dava konusu taşınmazın davalılar adına olan tapu kaydının iptali ile orman niteliği ile Hazine adına tapuya tesciline, taşınmazın tapu kaydı üzerinde üçüncü kişiler ya da kurumlar lehine şerh bulunması halinde bu şerhlerin terkinine karar verilmesini talep etmiştir.
 
@@ -164,6 +174,8 @@ Orman İdarelerinden orman içi kesim, istif, sürütme ve taşıma, üretim, ge
 
 ## Yargıtay 8. HD 2025/6645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180437000)
+
 Dava konusu taşınmazın bulunduğu, İstanbul ili Çatalca ilçesi ...
 Mahallesinde 766 sayılı Tapulama Kanunu gereğince yapılan ve 1984 yılında kesinleşen tapulama çalışmaları sonucunda, dava konusu 1 47... parsel sayılı taşınmazın orman olduğu gerekçesiyle tespit harici bırakıldığı, 2020 yılında 3402 sayılı Kadastro Kanunu'nun (3402 sayılı Kanun) geçici 8. maddesine göre yapılan çalışmada dava konusu taşınmazın davalı adına tarla vasfıyla 03.06.2020 tarihinde tespitinin yapıldığı, 28.10.2020-26.11.2020 tarihleri arasında askı ilanı suretiyle ilan edildiği, ilan süresinde dava açıldığından kesinleşmediği, 6831 sayılı Orman Kanunu'na (6831 sayılı Kanun) göre 1990 yılında orman kadastrosu ve aynı Kanun'un 2/B maddesi uygulamasının 03.03.1993 tarihinde ilan edilerek kesinleştiği, 2014 yılında 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye ait Tarım Arazilerinin Satışı Hakkında Kanun'un 11. maddesinin 10. fıkrası gereğince fenni hataların düzeltilmesi çalışması yapıldığı, çalışmanın 16.03.2018-15.08.2018 tarihleri arasında ilan edilerek kesinleştiği, dava konusu taşınmazın orman sayılmayan alanda kaldığı anlaşılmıştır.
 
@@ -172,6 +184,8 @@ Mahallesinde 766 sayılı Tapulama Kanunu gereğince yapılan ve 1984 yılında 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin 1. fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/6407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190297900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin dedesi ...'dan 18.12.1992 tarihli zilyet devir senedine göre ... Köyü ... mevkiindeki doğusu ... Mahalle yolu, batısı ... tarlası, güneyi ...
 
@@ -191,6 +205,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 8. HD 2025/5071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171481200)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -204,6 +220,8 @@ taşınmazın niteliğine ve durumuna göre, görülmekte olan davaya etkisinin 
 2 no.lu bentte açıklanan nedenlerle; davacı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/4940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189129300)
 
 Davacı vekili, müvekkili ile davalı arasındaki 14.09.2018 tarihli devir sözleşmesiyle, davalıya ait .. ili, .. İlçesi, .. Mahallesi, 14142 Ada, 20 Parselde bulunan beş yüz elli (550) m² depo ile aynı yerdeki 19 parseldeki hakların müvekkiline devredildiğini, bu konu ile ilgili olarak yapılacak işlemler ile ilgili davalının davacıya noterden muvafakat vermesi gerekli olduğundan devir işlemlerinin tamamlanamadığını, davalı tarafından 13.01.2020 tarihli ...
 
@@ -221,6 +239,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 8. HD 2025/3940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172916700)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -237,6 +257,8 @@ Davacı ... dava dilekçesinde; taşınmazın 2006 yılından itibaren kullanım
 
 ## Yargıtay 8. HD 2025/2152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141050400)
+
 Davacı ... dava dilekçesinde; ... ili ... ilçesi ... Mahallesi çalışma alanında bulunan 186 ada 6 ve 8 parsel sayılı taşınmazların bir bölümünün kendi fiili kullanımında olduğunu ileri sürerek, mezkur kısımların ifraz edilerek 186 ada 7 parsel sayılı taşınmaza eklenmesini talep etmiştir.
 
 İlk Derece Mahkemesince yapılan yargılama sonunda; "... taşınmazların fen bilirkişi raporunda (A) ve (B) harfleri ile gösterilen kısımların davacının kullanımında olduğu ..." gerekçesiyle davanın kabulüne ve bu bölümlerin davacının kullanımında bulunduğunun beyanlar hanesine şerhine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
@@ -246,6 +268,8 @@ Davacı ... dava dilekçesinde; ... ili ... ilçesi ... Mahallesi çalışma ala
 Eldeki davada, dava konusu taşınmazlar, 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun gereğince yapılan satış işlemi neticesinde bir kısım davalılar ve dava dışı kişiler adına intikal etmiş olup, davada Hazinenin taraf sıfatı kalmadığından ve İlk Derece Mahkemesince davalı Hazine aleyhine bir hüküm tesis edilmediğinden, dava Hazinenin temyiz dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 8. HD 2025/1407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145737100)
 
 Davalılar cevaplarında; davanın reddini savunmuşlardır.
 
@@ -261,6 +285,8 @@ Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerleri
 Davacılar ... ... ve ... vekili, birleşen davacı ... vekili, birleşen davacılar Mücahide ve ... vekilinin temyiz itirazları yerinde görülmediğinden reddi ile, Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/1015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141267900)
 
 Davacı vekili özetle; Antalya ili Korkuteli ilçesi ... Mahallesinde kain 86 ada 40 ve 42 parselde kayıtlı taşınmazların 1970 yılından 24.05.2018 tarihine kadar davacının mirasbırakanı olan ...'ın kullanımında olduğunu, akabinde taşınmazları davacının kullandığını, kullanıma yönelik olarak 2/B vasfındaki taşınmazın tapu kütüğüne düşülen ... oğlu ... 'ın 1970 yılından beri kullanımında, işgalinde olduğuna yönelik şerhin 23.11.2016 tarihinde 16018 yevmiye numaralı işlemle terkin edildiğini, ancak şerhin devamında taşınmazın üzerindeki meyve ağaçları ve ev ... oğlu ...
 

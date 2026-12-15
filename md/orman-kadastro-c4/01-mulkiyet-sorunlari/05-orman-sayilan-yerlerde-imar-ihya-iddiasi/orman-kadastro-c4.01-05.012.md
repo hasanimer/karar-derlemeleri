@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2007/5940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898012800)
+
 …
 
 b) Yukarıda (a) bendinde yazılı yerler dışında kalıp da devletleştirme veya kamulaştırmaya da konu olmayan ve memleket haritası, amenajman ve ... fotoğraflarının uygulanması sonucu da orman olarak nitelendirilmeyen yerde kalanlar varsa, onların zilyetlikle edinilmeye elverişli nitelikte bulunup bulunmadığı yönü ile zilyetliğin süre ve biçiminin araştırılması, taşınmazın 1953 yılında yapılan arazi kadastrosu paftasında Devlet ...
@@ -32,6 +34,8 @@ Mahkemece bozma kararına uyulduktan sonra taşınmazın öncesi orman olduğu, 
 Yasa ile özel ve tüzel kişilere ait tüm ormanlar devletleştirilmiş olması nedeniyle 1942 yılında yapılan orman sınırlandırmasının dışında kalan taşınmazların orman niteliğini ve hukuki durumunu saptamakta yeterli olmayacağı, 1953 yılında yapılan kadastro sırasında paftasında Devlet ... Ormanı belirtmesi yapılarak tapulama dışı bırakılan ve resmi belgelerde de orman olduğu saptanan dava konusu taşınmazın 4785 Sayılı Yasa karşısında devletleştirilen orman sayılması nedeniyle bu özelliğini 1993 yılında yapılarak kesinleşen orman kadastrosunda orman sınırları dışında bırakıldığı tarihe kadar sürdüreceğinden, daha önceki tarihlerdeki zilyetliğe değer verilmeyeceği, bu olgunun Hukuk Genel Kurulunun (18.02.1998 gün 1998/8-15 E..-1998/129 K. ve 2000/8-1264 E.-2000/1250 K. sayılı ve 24.10.2001 gün, 2001/8-964 E.-751 K., 2004/8-242 E.-2004/292 K. sayılı) kararları ile de kabul edildiğine ve 18.11.2003 tarihinde yürürlüğe giren 4999 Sayılı Yasayla değişik 6831 Sayılı Yasanın 7. maddesindeki "herhangi bir nedenle orman sınırları dışında bırakılan taşınmazların orman sınırları içine alınabileceği" hükmü de gözetilerek, davanın reddine karar verilmesinde bir isabetsizlik bulunmadığına göre …
 
 ## Yargıtay 20. HD 2007/2140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900467800)
 
 Davacı ... Emlak İnşaat Sanayi Tic Ltd Şti. 05.12.2006 tarihli dilekçesiyle, ...
 
@@ -47,6 +51,8 @@ Yukarıda ikinci bendde açıklanan nedenlerle; davacı gerçek kişinin temyiz 
 
 ## Yargıtay 20. HD 2006/17095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902857300)
+
 …
 
 düzenlettirilmesi; memleket haritası, amenajman ve ... fotoğrafları uzman bilirkişiler eliyle yerine uygulattırılıp; memleket haritası ve kadastro paftası ölçekleri eşitlenip birbiri üzerine aplike edilerek çekişmeli ve komşu taşınmazların memleket haritasına göre, konumunun saptanarak, bu haritalar ile irtibatını duraksamaya yer vermeyecek biçimde gösteren kroki düzenlettirilip, bilimsel verileri bulunan yeterli rapor alınması, açıklanan yöntemle yapılacak araştırma sonucu, taşınmazın orman sayılan yerlerden olmadığı belirlendiği takdirde, bu kez, zilyetlik yolu ile kazanma koşullarının varlığı araştırılması, imar ihya olgusu üzerinde durulması; yapılacak keşifte ... uzman bilirkişi olarak ziraat mühendisine inceleme yaptırılıp,taşınmazın çalılık olarak belirlenen bölümünün ne zaman imar ve ihya edildiği, zilyetlikle kazanılabilecek kültür arazisi olup olmadığı hususlarını içeren rapor alınması, varsa, zilyetlik tanıklarının taşınmaz başında dinlenmesi, imar ihyanın ne zaman başladığı ne zaman tamamlandığı, zilyetliğin ne zaman başladığı, kaç yıl, ne şekilde devam ettiği sorularak, kesin tarih ve olgulara dayalı açık yanıtlar alınıp; tesbit tarihine kadar gerçek kişiler yararına
@@ -57,6 +63,8 @@ zilyetlikle kazanma koşullarının oluşup oluşmadığı belirlenmesi, resmi b
 Yukarıda ikinci bendde açıklanan nedenlerle; Hazinenin temyiz itirazlarının kabulü ile çekişmeli ... Köyü 109 ada 137 sayılı parselin müşterek bilirkişi rapor ve krokisinde (B) ile gösterilen 3119 m2 bölümüne ilişkin hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2006/14502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907241300)
 
 Davacı ... Koop. 27.02.2003 tarihli dilekçesiyle, ...
 

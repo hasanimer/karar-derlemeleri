@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/4035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111910000)
+
 Davalı vekili cevap dilekçesinde özetle; davacıların 14.06.2015 tarihli 2014 yılı olağan genel kurul toplantısına asaleten katıldıkları, gündem maddelerinin tamamının görüşülmesinden sonra divan başkanı tarafından muhalefet şerhi veren olup olmadığının sesli olarak sorulduğu, her iki davacının sadece gündemin 11. maddesinde alınan kararlara karşı muhalefet şerhinde bulunduğu, bunu tutanağa yazdırıp imzaladıkları, iptal konusu yaptığı "Yönetici ve Denetçi Seçimine" dair gündemin 8. maddesinde alınan kararların ve yapılan oylamaların kanuna, ana sözleşme hükümlerine uygun olduğu savunarak, davanın reddini istemiştir.
 
 …
@@ -36,6 +38,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 İlk Derece Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908325800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı kooperatifin B13 no.lu bağımsız bölüme tekabül eden ortaklık hissesinin sahibi olduğunu, İngiltere'de yaşadığını, iki yıl boyunca Türkiye'ye gelemediğini, döndüğünde kooperatif üyeliği hakkında bilgi almak istediğinde kooperatif hissesinin Londra Başkonsolosluğu'nun 09.08.2008 gün 646 no.lu sahte vekaletnamesi ile davalı ... tarafından davalı ...'a ondan da kısa bir süre sonra davalı ...'a satıldığını öğrendiğini, Kuşadası C.
 
@@ -55,6 +59,8 @@ Sahte vekâletnameye istinaden bir işlem yapılması halinde bu işlem temelind
 
 ## Yargıtay 8. HD 2019/5115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646834000)
+
 Davacı Kooperatif vekili, dava konusu 4138 parsel sayılı taşınmaza davalıların tel örgü çekmek suretiyle müdahale ettiklerini ileri sürerek, davalıların müdahalesinin önlenmesine, tel örgülerin kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, Kooperatifin tasfiye halinde olduğunu, davanın yetkili temsilci aracılığıyla açılıp açılmadığının araştırılması gerektiğini ve davanın zamanaşımına uğradığını belirterek, davanın reddine karar verilmesini savunmuştur.
@@ -68,6 +74,8 @@ Hal böyle olunca; Ticaret Sicili Memurluğundan davalı kooperatifin tasfiyesin
 SONUÇ: Davalılar vekilinin temyiz itirazları yukarıda belirtilen nedenlerle yerindedir. Kabulü ile Yerel Mahkeme hükmünün açıklanan nedenlere hasren 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/8353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465864200)
 
 Davacılar, davalı kooperatifle imzalanan avukatlık iş ve ücret sözleşmesi ve hukuki danışmanlık ve ücret sözleşmesi ile davalı kooperatifin dava ve işlerinde vekillik görevini üstlendiklerini, yükümlülüklerini gereği gibi yerine getirdikleri halde davalı tarafından 02.12.2010 tarihinde haksız şekilde azledildiklerini, danışmanlık ücretinin büyük bir kısmı ile hak ettikleri akdi ve yasal vekalet ücretlerininde ödenmediğini, ücretlerin tahsili için davalı aleyhine icra takibi başlattıklarını ileri sürerek, takibe yapılan itirazın iptaline karar verilmesini istemişlerdir.
 
@@ -88,13 +96,19 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davalı yararına BO
 
 ## Yargıtay 23. HD 2016/4021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238220600)
+
 Davacı kooperatifin hükmi şahsiyetini kaybettiği itirazı karşısında, davacı kooperatifin en son ticaret sicil kaydının ilgili ....'nden celbi ile dosya içerisine alınması, sicilden terkin edilmemişse bu bent yönünden işlem yapılmadan dosyanın iadesi, terkin edilmişse, 6102 sayılı TTK'nın 547. maddesi uyarınca son tasfiye memurları veya yönetim kurulu üyelerine kooperatifin ihyası için dava açmak üzere süre verilip, ihyanın sağlanması halinde (kooperatif tasfiye haline geri döneceğinden) en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, Av. ...'a vekalet veren yöneticiler, aynı zamanda en son görevde olan tasfiye memurları ise başka bir işlem yapılmadan dosyanın iade edilmesi; şayet değilse en son tasfiye kurulu üyeleri tarafından Av. ...'a verilmiş bir vekaletname varsa sunulmasının sağlanması, .../...
 
 ## Yargıtay 11. HD 2016/1356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216173700)
+
 Dairemiz kararı ve davacılara ait karar düzeltme dilekçesinin tebliğ edildiği Av. ......a davalı ... Kooperatif Komitesi...(Yeni unvanı,... Uzagromashservice Birliği) ve davalı ... tarafından usulünce verilmiş, geçerli bir vekaletnamenin bulunup bulunmadığı, var ise dosyaya eklenilmesi, geçerli bir vekaletnamenin bulunmaması halinde gerekçeli kararın adı geçen her iki davalıya 7201 sayılı Tebligat Kanunu'na uygun bir şekilde tebliğ edilerek, yasal karar düzeltme süresi beklenildikten sonra karar düzeltme incelemesi için Dairemiz'e gönderilmesi gerekmektedir.
 
 ## Yargıtay 23. HD 2015/5269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201493700)
 
 Davacı kooperatif vekili, müvekkili kooperatifin tasfiye sürecinde olduğunu, davalılardan ..., ... ve ...'ın kooperatifin yönetim kurulu üyeleri olduğunu ve müvekkili kooperatife ait üç adet dükkanı müvekkili kooperatifle hiçbir ilgisi olmayan diğer davalılar ... ve ...'a devrettiklerini, bu kişilerin müvekkili kooperatife hiçbir ödeme yapmadıklarını, genel kurulda satım hususunda yetki alınmadığını, davalı yönetim kurulu üyelerinin usulsüz işlem yapıp müvekkilini zarara uğrattıklarını ileri sürerek, dava konusu üç bağımsız bölümün davalılar ... ve ... adlarına olan tapu kayıtlarının iptali ile müvekkili kooperatif adına tesciline, bunun mümkün olmaması halinde ise fazlaya ilişkin hakları saklı kalmak üzere şimdilik 200.000,00 TL'nin dava tarihinden itibaren yasal faizi ile davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -106,24 +120,34 @@ Davacı kooperatif tarafından davalı .... aleyhine ... Asliye Ticaret Mahkemes
 
 ## Yargıtay 23. HD 2014/3862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115438500)
+
 1163 sayılı Kooperatifler Kanunu'nun 98 ve TTK'nın 450. maddesi yollamasıyla 219/1 maddesi uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini tasfiye memurlarının temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan, davalı kooperatiflerin tasfiyeye girip girmediği, tasfiyeye girmiş ise en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, vekile vekalet veren yöneticiler tasfiye memuru olarak seçilmişlerse bir işlem yapılmadan dosyanın iade edilmesi; aksi durumda ise en son görevde olan tasfiyeye memurları tarafından Av. Z..
 İ..'ya kooperatifi temsilen usulünce verilmiş vekaletname var ise dosyaya sunulmasının temini; vekaletname sunulmaması halinde, gerekçeli karar ve işbu geri çevirme kararının, ''tasfiye halinde koperatif tüzel kişiliğine'' Tebligat Kanunu'nun 12 ve 13. maddeleri ile Yönetmeliğin 20 ve 21. maddelerine uygun şekilde tebliği ile temyiz süresinin beklenmesi, hükmün temyiz edilmesi halinde cevap süresininde beklenmesi, yeni bir dilekçe sunmayıp, temyize muvafakat edip etmedikleri hususunda temyiz süresi içinde imzalı yazılı dilekçe vermeleri halinde usulüne uygun kimlik tespiti de yapılarak bu hususun bir tutanakla belirlenmesi ve bu dilekçenin eklenmesi için dosyanın mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2014/1641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110934300)
 
 1163 sayılı Kooperatifler Kanunu'nun 98. ve dava tarihi itibariyle yürürlükte bululnan TTK'nın 450. maddesi yollamasıyla 219/1. maddesi uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurları temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan, davacı kooperatifin tasfiyeye girip girmediği, tasfiyeye girmiş ise en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, vekile vekalet veren yöneticiler tasfiye memuru olarak seçilmişlerse bir işlem yapılmadan dosyanın iade edilmesi; aksi durumda ise en son görevde olan tasfiye memurlarının münferiden temsile yetkili olanlarından biri ya da müştereken temsile yetkili olanları tarafından anılan avukata kooperatifi temsilen verilmiş vekaletname var ise dosyaya sunulmasının temini; vekaletname sunulmaması halinde, gerekçeli karar, davalı vekilinin temyiz dilekçesi ve işbu geri çevirme kararının, ''tasfiye halinde kooperatif tüzel kişiliğine'' tebliğ edilmesi, Tebligat Kanunu'nun 12 ve 13. maddeleri ile Yönetmeliğin 20 ve 21. maddeleri uyarınca tasfiye memurlarından ya da koşulları oluştuğu takdirde memur veya müstahdemlerinden birine kooperatif adına tebliği ile işlemeye başlayan temyiz ve
 temyize cevap süresinin beklenmesi, kararı münferiden temsile yetkili olanlardan birinin ya da müştereken temsile yetkili olanların tamamının birlikte kaleme almaları gereken dilekçe ile hükmü temyiz etmeleri halinde temyiz dilekçesinin eklenmesi, …
 
 ## Yargıtay 23. HD 2014/1220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110313300)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla TTK'nın 450 ve 219/1. maddeleri uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurlarının temsil etmesi gerektiğinden, ilgili Ticaret Sicil Memurluğu'ndan davalı kooperatifin son sicil kaydı getirtilerek, tasfiye devam ediyorsa (ya da kooperatif sicilden terkin edilmiş ise davacı tarafa kooperatifin ihyası için dava açmak üzere süre verilip, ihyası halinde kooperatif tasfiye haline geri döneceğinden) en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, (avukata vekalet veren yöneticiler, aynı zamanda en son görevde olan tasfiye memurları ise başka bir işlem yapılmadan dosyanın iade edilmesi; şayet değilse) en son tasfiye kurulu üyeleri tarafından gerekçeli karar ile davacılar vekilinin temyiz dilekçesinin tebliğ edildiği anılan avukata verilmiş bir vekaletname varsa sunulmasının sağlanması, bu mümkün olmaz ise gerekçeli kararın, davacılar vekilinin temyiz dilekçesinin ve işbu geri çevirme kararının "tasfiye halindeki kooperatif tüzel kişiliğine" tebliğe çıkartılması, tasfiye memurlarından ya da koşulları oluştuğunda memur veya müstahdemlerinden birine Tebligat Kanunu'nun 12
 ve 13. maddeleri ile Tebligat Kanunu'nun uygulamasına dair Yönetmelik'in 20 ve 21. madde hükümleri uyarınca kooperatif adına tebliğ edilmesi halinde işlemeye başlayan temyiz ve temyize cevap süresi beklendikten sonra, kararı münferiden temsile yetkili olanlardan birinin ya da müştereken temsile yetkili olanların tamamının birlikte kaleme almaları gereken dilekçe ile temyiz etmeleri halinde temyiz dilekçesinin dosyaya eklenmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2014/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109989600)
+
 Bu durumda, 1163 sayılı Kooperatifler Kanunu'nun 98. ve 450. maddeleri yollamasıyla TTK'nın 219/1. maddesi uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurlarının temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan davalı kooperatifin son sicil kaydı getirtilerek, tasfiye girip girmediği ve tasfiye devam ediyorsa en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, tasfiye memurları Avukat ... vekaletname veren yöneticiler değil ise, bu vekile anılan tasfiye memurlarınca verilmiş vekaletname varsa sunulmasının temini, mümkün olmaz ise gerekçeli kararın tasfiye memurlarına tebliği ile temyiz süresi beklendikten sonra, kararı temyiz etmeleri halinde temyiz dilekçesinin, dosyaya eklenmesi ve davacı vekiline tebliği ile temyize cevap süresinin beklenmesinden sonra, …
 
 ## Yargıtay 8. HD 2013/12350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474277500)
 
 Davacı, ... İlçesi, ........ Beldesi, ........ mevkiindeki Devletin hüküm ve tasarrufu altında bulunan ve kıyı kenar çizgisinin deniz yönünde kalan kısma davalı tarafından ........ kaplı ........ dolgu yapmak suretiyle işgal edildiğini ileri sürerek davalının müdahalesinin önlenmesine, muhdesatların kaline karar verilmesini talep ve dava etmiştir.
 
@@ -141,36 +165,52 @@ Davacı tarafın temyiz itirazları açıklanan nedenlerle yerindedir. Kabulüyl
 
 ## Yargıtay 23. HD 2013/8257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526154200)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. ve TTK'nın 450. maddesi yollamasıyla 219/1. maddesi uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurları temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan, davacı kooperatifin tasfiye girip girmediği, tasfiyeye girmiş ise en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, vekile vekalet veren yöneticiler tasfiye memuru olarak seçilmişlerse bir işlem yapılmadan dosyanın iade edilmesi; aksi durumda ise en son görevde olan tasfiye memurlarının münferiden temsile yetkili olanlarından biri ya da müştereken temsile yetkili olanları tarafından anılan avukata kooperatifi temsilen verilmiş vekaletname var ise dosyaya sunulmasının temini; vekaletname sunulmaması halinde, gerekçeli karar, taraf vekillerinin temyiz dilekçeleri ve işbu geri çevirme kararının, ''tasfiye halinde koperatif tüzel kişiliğine'' tebliğ edilmesi, Tebligat Kanunu'nun 12 ve 13. maddeleri ile Yönetmeliğin 20 ve 21. maddeleri uyarınca tasfiye memurlarından ya da koşulları oluştuğu takdirde memur veya müstahdemlerinden birine kooperatif adına tebliği ile işlemeye başlayan temyiz süresinin beklenmesi, kararı münferiden temsile
 yetkili olanlardan birinin ya da müştereken temsile yetkili olanların tamamının birlikte kaleme almaları gereken dilekçe ile hükmü temyiz etmeleri halinde temyiz dilekçesinin eklenmesi, hükmü temyiz etmemeleri halinde temyize muvafakat edip etmedikleri hususunda temyiz süresi içinde imzalı yazılı dilekçe vermeleri halinde usulüne uygun kimlik tespiti de yapılarak bu hususun bir tutanakla belirlenmesi ve bu dilekçenin eklenmesi için dosyanın mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2013/7941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524800900)
+
 Dosya içerisinde mevcut bilgilere göre davalı kooperatifin tasfiyeye girip girmediği konusunda tereddüde düşüldüğünden ve 1163 sayılı Kooperatifler Kanunu'nun 98. ve 450. maddesi yollamasıyla TTK 219/1. maddesi uyarınca, davalarda tasfiye halindeki kooperatif tüzel kişiliğini tasfiye memurları temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan, davacı kooperatifin tasfiyeye girip girmediği, tasfiyeye girmiş ise en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, (vekile vekalet veren yöneticiler tasfiye memuru olarak seçilmemişlerse) anılan tasfiye memurlarınca davacıyı temsil eden vekile verilmiş vekaletname varsa sunulması için süre verilmesi, vekaletname sunulmaması halinde, gerekçeli karar ve davalı vekilinin temyiz dilekçesinin, belirlenecek tasfiye memurlarına tebliği ile temyiz ve temyize cevap süresi beklendikten sonra dosyanın temyiz incelemesi yapılmak üzere, dairemize gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2013/3101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490004700)
 
 Dosyada bulunan ....07.2011 tarihli Ticaret Sicil Memurluğu yazısından, asıl davanın davacısı Tasfiye Halinde S.S. Beykent Konut Yapı Kooperatifi'nin 03.06.2011 tarihinde ticaret sicil kayıtlarından terkin edildiği ve Kooperatif tüzel kişiliğinin sona erdiği anlaşıldığından, gerekçeli kararın davacı kooperatif vekiline tebliği usulsüz olmuştır.
 Bu itibarla mahkemece, asıl davanın taraflarına adı geçen kooperatif hakkında ihya davası açmak üzere yetki verilmesi, açılmış bir dava varsa bunun sonucunun beklenerek ihyasının sağlanması, ihyanın sağlanması halinde tasfiye halinde dönen kooperatifi 1163 sayılı Kooperatifler Kanunu'nun 98. ve TTK'nın 450.maddeleri yollamasıyla aynı Kanun'un 219/... . maddesi uyarınca davalarda temsil yetkisi tasfiye memurlarına ait olduğundan kooperatifin en son görevde olan tasfiye kurulu üyelerinin belirlenerek, bunların gerekçeli kararı tebliğ alan davacı vekiline vekaletname veren yöneticiler olmadığının anlaşılması halinde, anılan tasfiye kurulu üyelerinden alınmış vekaletname varsa ibrazının sağlanması, ibrazı halinde dosyaya eklenmesi, bu mümkün olmaz ise gerekçeli kararın anılan tasfiye kurulu üyelerine tebliği ile temyiz süresinin beklenmesi, kararı temyiz etmeleri halinde temyiz dilekçesinin, vekilin temyiz dilekçesini benimsediklerini yazılı olarak bildirmeleri halinde bu dilekçenin eklenmesi için Dairemize gönderilmek üzere dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2013/1003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474587800)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. ve 450. maddesi yollamasıyla TTK'nın 219/.... maddesi uyarınca, davalarda tasfiye halindeki kooperatif tüzel kişiliğini tasfiye memurları temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan, kooperatifin tasfiyeye girip girmediği, tasfiyeye girmiş ise en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, kooperatif vekili Avukat ...’e, vekalet veren yöneticiler tasfiye memurları değil ise, anılan tasfiye memurlarınca verilmiş vekaletname sunması için süre verilmesi, vekaletname sunulmaması halinde, Dairemizin ....05.2012 tarih ve 858 E, 3689 K. sayılı ilamının belirlenecek tasfiye memurlarına tebliği ile karar düzeltme süresinin beklenmesinden, karar düzeltme dilekçesi vermeleri halinde bu dilekçenin, anılan vekilin karar düzeltme dilekçesini benimsediklerini yazılı olarak bildirmeleri halinde bu dilekçenin dosyaya eklenmesi ve bu dilekçelerin asıl davada davacı-birleşen davada davalı ... Evleri Konut Yapı Kooperatifi vekiline tebliği ile cevap süresinin beklenmesinden, …
 
 ## Yargıtay 23. HD 2013/888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474026700)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. ve 450. maddeleri yollamasıyla TTK'nın 219/.... Maddesi uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurlarının temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan davacı kooperatifin son sicil kaydı getirtilerek, tasfiye devam ediyorsa en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, en son görevde olan tasfiye memurları Avukat ... ve ...'a vekaletname veren yöneticiler değil ise, bu vekillere anılan tasfiye memurlarınca verilmiş vekaletname varsa sunulmasının temini, mümkün olmaz ise gerekçeli kararın tasfiye memurlarına tebliği ile temyiz süresi beklendikten sonra, kararı temyiz etmeleri halinde temyiz dilekçesinin, kararı temyiz eden kooperatif vekilinin temyizini benimsediklerini yazılı olarak bildirmeleri halinde bu dilekçenin dosyaya eklenmesi ve davalı vekiline tebliği ile temyize cevap süresinin beklenilmesi ve dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2013/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248238700)
 
 1163 sayılı Kooperatifler Kanunu'nun 98. ve TTK'nın 450. maddesi yollaması ile TTK'nın 219/1. maddesi uyarınca tasfiye halinde kooperatifi davalarda temsil yetkisi tasfiye memurlarına aittir. Somut uyuşmazlıkta, davalı ... İşletme Kooperatifi tasfiye memurlarınca davalı kooperatifin yönetim kurulu üyelerinden vekalet alan ve gerekçeli kararı tebliğ alan Av. ... ve Av. ...'a verilmiş bir vekaletnameye rastlanmamıştır.
 Buna göre, ilgili Ticaret Sicili Memurluğu'ndan davalı kooperatifin son sicil kaydı getirtilerek, tasfiye devam ediyorsa en son görevde olan tasfiye memurlarının isim ve adreslerinin tesbiti ile anılan yönetim kurulu üyeleri, en son görevde olan tasfiye memurları değil ise adı geçen avukatlara tasfiye memurları tarafından verilmiş bir vekaletname varsa sunulmasının temini, aksi halde gerekçeli kararın, kooperatifin en son görevde olan tasfiye memurlarına, 7201 sayılı Tebligat Kanunu ve 25.01.2012 tarih ve 28184 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun tebliği ile temyiz süresinin beklenmesi ve temyiz edilmesi halinde temyiz dilekçesinin davacı vekiline tebliğ edilerek, temyize cevap süresi beklendikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2012/4203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541576800)
+
 Dava, kooperatif genel kurulunu toplantıya çağırma yetkisi verilmesine ilişkindir. 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollaması ile TTK'nun 450. ve 219. maddeleri uyarınca tasfiyeye giren kooperatifi mahkemelerde ve hariçte temsil yetkisi tasfiye memurlarına aittir. Ancak, davalı kooperatifin tasfiye memurları aynı zamanda vekaleti veren tasfiyeden önceki yöneticilerdir. Bu nedenle vekaletname geçerlidir. Gerekçeli karar, davalı kooperatif vekiline 12.12.2011 tarihinde tebliğ edilmiş, temyiz süresinin dolmasından sonra, tasfiye memurlarının münferiden temsil yetkisi bulunmadığı halde, tasfiye memuru ... tarafından temyiz dilekçesi sunulmuştur. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 1989/3 esas,1990/4 karar sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay tarafından da karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
 
 ## Yargıtay 11. HD 2011/249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008694000)
 
 Davacı vekili, davalıların 27.06.2004 tarihli genel kurul toplantısında 2 yıl süreyle yönetim kurulu başkan ve üyeleri olduğunu, 12.06.2005 tarihli genel kurulda siteye ait arıtma tesisinin yapımına karar verildiğini, yönetim kurulu tarafından işin 35.000 TL bedelle dava dışı Parlar Müh. İnş. Ltd.
 
@@ -191,6 +231,8 @@ Somut olayda, davanın kooperatif denetim kurulu adına dava tarihinde görevli 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/10323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029674700)
 
 Davacı vekili, davalı kooperatifin 30.04.2006 tarihinde yapılan genel kurul toplantısına ait tutanakta 43 asaleten, 26 vekaleten olmak üzere toplam 69 kişinin toplantıya katıldığı belirtilmesine rağmen, Sanayi ve Ticaret Bakanlığı'na verilen hazurun cetvelinde asaleten gelen ortakların 36, vekaleten katılanların ise 34 kişi olduğunun anlaşıldığını, dolayısıyla genel kurul tutanağı ile hazurun cetveli rakamlarının birbiri ile tutarsız olduğunu, ayrıca yönetim ve denetim kurulu üyelerinden vekaleten oy kullananlar bulunduğunu, ortak olmayanların vekaleten oy kullandıklarını, 2004 yılı bilançosunun ve gelir gider tablolarının ve ibranın 2005 yılında görüşülmesine rağmen yeniden görüşüldüğünü, elektrik borcunun ibrasına birçok ortak tarafından muhalefet edildiği halde oybirliği ile karar alınmış gibi tutanaklara geçirildiğini ileri sürerek, genel kurul kararlarının iptalini talep ve dava etmiştir.
 

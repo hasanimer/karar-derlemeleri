@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2021/947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688999200)
+
 Dava, kooperatif alacağı için başlatılan takibe itirazın iptali istemine ilişkindir.
 
 Mahkemece yapılan yargılama sonucunda yukarıda yazılı gerekçelerle davanın kısmen kabulüne karar verildiği, karara karşı davalı tarafından istinaf kanun yoluna başvurulduğu anlaşılmaktadır.
@@ -31,6 +33,8 @@ Mahkemece yapılan yargılama sonucunda yukarıda yazılı gerekçelerle davanı
 Buna ilaveten, davacı kooperatif tarafından sunulan genel kurul kararının 11.maddesinin son kısmında her ortağın bakiye borcunun kendisine tebliğ yoluyla bildirilmesinden itibaren 3 eşit taksitte ödemesine karar verildiği görülmekle birlikte, davalıya bu yönde bir tebligat çıkarılmadan takipte işlemiş faiz istendiği görülmüş olup, davalıya takip öncesinde herhangi bir tebligat, ihtarname gönderildiğine dair belge de sunulmamasına, bu nedenle davalının takip öncesinde temerrüde düşürülmemiş olmasına göre, takipteki tüm borca itiraz etmiş bulunan davalı aleyhine takip öncesi işlemiş faize hükmedilemeyeceğini gözetilmemesi de doğru olmamıştır.
 
 ## İzmir BAM 11. HD 2021/777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665035000)
 
 Dava, davacı hakkında davalı kooperatif yönetim kurulunca verilen ihraç kararının iptali istemine ilişkin olup ilk derece mahkemesince 3 aylık hak düşürücü süre içerisinde açılmaması nedeniyle davanın reddine karar verilmiştir.
 
@@ -45,6 +49,8 @@ Almanya adresine Alman mahkemesince Sözleşmenin 5.maddesinin 1.fıkrasının a
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2021/749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664388700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, bilirkişi raporu içeriğindeki hesaplamaların denetime açık ve dosya kapsamına uygun bulunduğu, davacının, bu tespitlere göre parasal yükümlülüklerini yerine getirmediği, davalı kooperatif tarafından usulüne uygun olarak iki ihtarname ile davacıya parasal yükümlülüklerinin yerine getirmesinin ihtar edildiği, ihtarname içeriğindeki borcun gerçek borcu yansıttığı, ihtarnamelerin tebliğine rağmen davacının borcunu ödemediği, davacı tarafından ihtarnameden sonra yapılan kısmi ödemenin ihtarnamelerin geçerliğine ve çıkarma kararına bir etkisinin olmayacağı, davacının gerek 1163 s.
 
@@ -77,6 +83,8 @@ Kooperatifler Kanunu 27.maddesine göre, parasal yükümlülüklerini 30 gün ge
 
 ## Ankara BAM 23. HD 2021/496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643237700)
+
 Davacı vekili, müvekkilinin Tasfiye Halinde ...'nin 2002 yılından beri üyesi olduğunu, 17.11.2018 tarihinde yapılan yönetim kurulu toplantısında alınan kararla müvekkilinin kooperatiften ihraç edildiğini, ancak alınan kararla müvekkilinin 22.12.2018 tarihine kadar borcunu ödemesi koşulu ile ihraç kararının kaldırıldığını, birikmiş aidat borçlarının ödenmesi hususunda ilk ihtarın 09.12.2018 tarihinde çekildiğini, aidatların ödenmemesinden dolayı icra takibine geçildiğini, akabinde müvekkiline 13.09.2018 tarihli ikinci ihtarnamenin gönderildiğini, ihtarnamede icra takibine konu olan borcun toplam miktarının belirtildiğini, müvekkilinin ikinci ihtar gönderilmeden önce, 12.09.2018 tarihinde davalı kooperatifin hesabına 300,00-TL, kiracısı tarafından 24.09.2018 tarihinde 600,00-TL, 09.10.2018 tarihinde de 7.347,00-TL para havale edildiğini, bu ödemelerle kooperatif aidat borçları sonlandırılmış olmasına rağmen 22.06.2019 tarihli kooperatif genel kurul toplantısında müvekkilinin üyeliğine son verilerek ihracına karar verildiğini, genel kurul toplantı tutanağının müvekkiline 09.08.2018 tarihinde tebliğ edildiğini belirterek 22.06.2019 tarihli kooperatif genel kurul kararında yer alan
 müvekkili hakkındaki ihraç kararının iptaline karar verilmesini talep etmiştir.
 
@@ -91,6 +99,8 @@ Somut olayda dava konusu kooperatif üyeliğinden ihraç kararının iptali iste
 Ankara 5. Asliye Ticaret Mahkemesi'nin ....... E., .......K. sayılı dava dosyasında verdiği 17.12.2020 tarihli kararına yönelik davacı vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## İzmir BAM 20. HD 2021/301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649693800)
 
 Mahkemece, yapılan yargılama, toplanan deliller, alınan bilirkişi raporu ve tüm dosya kapsamına göre, kooperatif üyesi olan davacıya gönderilen 63.800 TL aidat borcunu ödemesi için kendisine gönderilen noter ihtarnamelerinin usulüne uygun olmadığı, kanunda öngörülen süre şartlarına uyulmadığı, bu nedenle usulüne uygun tebliğ edilmeyen ihtarnamelere dayanarak davacının ihracına ilişkin alınan kararın usulsüz olduğu kanaatine varılarak, denetime ve hüküm kurmaya el verişli bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.
 
@@ -109,6 +119,8 @@ Maddesine göre parasal yükümlülüklerini yerine getirmeyen ortakların ihra�
 
 ## İstanbul BAM 17. HD 2021/39 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625212600)
+
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; davalı kooperatif tarafından inşa edilen binaların projeye aykırı imal edildiği, ruhsata uygun olmadığı, kooperatiflerin ortağın konut ihtiyacının giderilmesi karşılığında, ortağın da kooperatife karşı parasal hükümlülükleri yerine getirme zorunluluğu olduğu, taraflardan birinin yükümlülüğünü yerine getiremeyecek durumda bulunması halinde karşı taraftan yükümlülüğünü yerine getirmesinin istenmesinin beklenilemeyeceği gerekçesi ile ... Kooperatifinin 02.07.2015 tarih ve 739 nolu 739 karar nolu davacının ortaklıktan çıkarılmasına ilişkin yönetim kurulu kararının İptaline karar verilmiştir.
 
 …
@@ -122,6 +134,8 @@ Asliye Ticaret Mahkemesi'nin 2015/744 E. sayılı dosyası getirtilerek, sonucun
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf taleplerinin KABULÜNE,2-İstanbul 16. Asliye Ticaret Mahkemesinin 2018/991 Esas, 2020/94 Karar, 13.02.2020 tarihli kararının HMK'nın 353/1.b.2 bendi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/28 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627450600)
 
 İLK DERECE MAHKEMESİ KARARI Bakırköy 2. Asliye Ticaret Mahkemesinin 2016/437 E.
 
@@ -141,6 +155,8 @@ Ancak kooperatifin dağılması, diğer bir kooperatifle birleşmesi veya ana s�
 
 ## İstanbul BAM 17. HD 2020/2134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617007000)
+
 Noterliğine yazılan müzekkereye 18/10/2017 tarihli cevap verildiği, verilen cevapta 20/03/2014 tarihinde Noterlik Daireleri Arşiv Hizmetleri Hakkındaki Yönetmeliğin 16.maddesi uyarınca aynı yönetmeliğin 16/a ve 17/a-b maddeleri gereğince imha edildiğinden gönderilemediğinin bildirildiği, Kaş Asliye Hukuk Mahkemesinin 2014/552 Esas, 2015/421 Karar sayılı kararında dava dışı 24 kişiden oluşan davacı ... üyelerinin davalı ... aleyhine 23/12/2014 tarihinde tapu iptal ve tescil davası açtıkları, açılan davada kooperatifin tasfiye haline girdiği, bu nedenle 11 ve 12 parsel nolu taşınmazların kooperatif adına olan taşınmazın tapu kaydının iptali ile adlarına tescilini talep ettikleri, mahkemece davanın kabulüne dair hüküm tesis edildiği, kooperatif ana sözleşmesinin 14.maddesinde, ortaklıktan çıkarma hususunun düzenlendiği, ihraç kararına esas olan 14/2.fıkrasında ise, parasal yükümlülüklerini otuz gün geciktirmeleri üzerine yönetim kurulunca noter aracılığı ile yapılacak ihtarı takip eden otuz gün içinde bu yükümlülükleri yerine getirmeyenlere yer verildiği, aynı madde de, çıkarma kararının gerekçeli olarak yönetim kurulu karar defteri ile ortaklar defterine kaydedileceği, kararın onaylı
 örneğinin çıkarılan ortağa tebliğ edilmek üzere on gün içinde notere tevdi edileceği, ortağın çıkarma kararının tebliğ tarihinden itibaren üç ay içerisinde iptal davası açabileceği veya genel kurula itiraz edebileceğinin düzenlendiği konusunda taraflar arasında herhangi bir uyuşmazlık yoktur.Uyuşmazlık, davacının kooperatif üyeliğinden ihraç kararının usule uygun olup olmadığıdır.
 
@@ -152,6 +168,8 @@ Aynı yasanın 16. maddesinde ise, ortaklıktan çıkarılma esasları ve itiraz
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere,1-Davacı vekilinin istinaf başvurusunun KABULÜNE,2-Kocaeli 2. Asliye Ticaret Mahkemesinin 2017/395 Esas, 2017/528 Karar ve 19/12/2017 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/1751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595201400)
 
 Dava, kooperatif üyesi olunduğunun tespiti ile kooperatife ödenen bedellerin tahsili istemine ilişkindir.
 
@@ -165,6 +183,8 @@ Kooperatif Ana Sözleşmeleri, 1163 sayılı Kooperatifler Kanunun 27. maddesine
 Eski yöneticiler hakkında açılan ve kesinleşen defter istirdatı, yargılanmanın yenilenmesine konu olan olağan genel kurul kararları, yöneticiler hakkındaki iddia ve ceza soruşturmaları ile kesinleşmemekle birlikte mahkumiyet kararlan, eski yönetici ... uhdesinde olduğu kabul edilerek istirdatına karar verilen defter ve belgelerin feri müdahil tarafından ibraz edilmemesi, ıslak imzalı belgelerin her zaman eski yöneticiler tarafından düzenlenilebilir nitelikte olması, davacının yapmış olduğu ödemelerin varlığının kabulü halinde söz konusu ödemeleri ancak ödediği şahıstan talep edebileceği, düzenlenen belgelerin somut olayın özelliğide dikkate alındığında davacı ... bağlayıcı nitelikte kabul edilemeyeceği, keza ödemeler ile ilgili iddaları da davalı ... bağlayıcı nitelikte olmayacağı kanaatine varılarak davacıların ödeme ile ilgili iddialarının red kararında da bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 17. HD 2020/1421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583755500)
 
 Kooperatif Ana Sözleşmesinin 14/1.4 bendi ise tapuda kendi adlarına tescilinden önce konutlarında yaptıkları tahribat veya tadilatı yazılı ihtara rağmen düzeltmeyen kooperatif ortakları yönetim kurulu kararıyla ortaklıktan çıkarılabileceği hükmü düzenlenmiştir.Dosya kapsamından, davalı kooperatifin düzenlediği 22/12/2014 tarihli ihtarnamede, davacı adına tahsisli C 18 D:1 no.lu dairede balkon duvarının yıkılarak bir kapı oluşturması ve bu şekilde bahçeye iniş için merdiven inşa edilmesi suretiyle imara ve projeye aykırı imalat yapıldığı, bu imalatın ihtarın tebliğinden itibaren 1 aylık süre içinde kaldırılarak düzeltilmesi, aksi halde Kooperatifler Kanunu'nun 16 ve Ana Sözleşme 14/4 maddesi uyarınca kooperatif ortaklığından çıkarılacağı ihtar edilmiş, söz konusu ihtarname davacıya 26/12/2014 tarihinde tebliğ edilmiştir.Kooperatifin 08/05/2016 tarihli genel kurulunda 13. gündem maddesiyle, davacının kooperatif üyeliğinden ihracı ve hakkında tazminat davası açılması hususu görüşülmüş, kooperatif aleyhine kooperatifin amacını gerçekleştirmesini engelleyici iş, işlem, şikayet ve itirazları yapan, kat otoparkı ve işçi koğuşları için yıkım ve para cezası verilmesine sebep olan, bloklarda
 yapılan asansörlerin yıkımı için şikayetçi olan, bu alanlarda yürütülen imar çalışmalarıyla yasal statüye kavuşabilecek iken çalışmaların neticelendirilmesine olanak vermeksizin kooperatif aleyhine yıkım kararı alınmasına neden olan, kooperatif içinde rinc seferi yapan minibüsü gerçeğe aykırı şikayetlerle bağlatan ceza verilmesine sebep olan, pek çok konuda kooperatif çıkarlarına aykırı hareket eden ve ortaklığı çekilmez hale getiren ve ayrıca ruhsat ve projeye aykırı imalatlar yapan, ihtara rağmen aykırılıkları gidermeyen davacının üyelikten ihracı 157 red oyuna karşılık 208 kabul oyu ile kabul edilmiştir.

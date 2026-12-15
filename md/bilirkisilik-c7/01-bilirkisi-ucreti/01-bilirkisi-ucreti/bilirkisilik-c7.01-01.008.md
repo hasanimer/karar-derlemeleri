@@ -100,6 +100,8 @@ Somut olayda, söz konusu hükmün ispat külfeti kendisine düşen taraf aleyhi
 
 ## Ankara BAM 21. HD 2026/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206874900)
+
 Davacı vekili dava dilekçesinde; Müvekkili ...'nin, davalı ..., dava dışı ... ve ...'nin ... İnşaat ve Tic. Ltd.
 
 …
@@ -121,6 +123,8 @@ Asıl dava Ankara 8.Asliye Ticaret Mahkemesi'nin 2020/656 Esas sayılı dosyası
 
 ## İstanbul BAM 9. HD 2026/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195539600)
+
 Bu halde; davacının tacir yada esnaf kaydı olup olmadığının araştırılması ve varsa kayıtların getirtilmesi ayrıca varsa davacının bağlı olduğu Vergi Müdürlüğüne müzekkere yazılarak davacının işletmesi bakımından basit usulde vergilendirilenlerden veya işletme hesabı esasına göre deftere tabi tutanlardan veya ticari bilanço esasına defter tutanlardan veyahut vergiden muaf kişilerden olup olmadığı sorularak gelen yazı cevaplarına göre davacının tacir olup olmadığı tartışılarak, eğer davacı tacir ise davalının da tüzel kişi tacir olması nedeniyle davaya devam edilmesi, tüketici olması halinde Tüketici Mahkemesinin, tacir olmayıp esnaf kaydı bulunması halinde ise Asliye Hukuk Mahkemesinin görevli olacağı değerlendirilerek sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru olmamıştır.Kabule göre de;
 İlk Derece Mahkemesince bilirkişi raporu alınması amacıyla 15/01/2020 tarihli celse ara kararı ile davacı vekiline bilirkişi ücretini yatırmak üzere yasal ihtaratlı kesin süre verilmiş ise de sürenin başlangıcının tam olarak belirtilmediği, 10/07/2020 tarihli celse 2 nolu ara kararında ise ihtarahlı kesin süre verilmediği,17/01/2021 tarihli celsenin 2 nolu ara kararında ise davacının yatırması gereken toplam miktarın belirtilmediği, ara kararların infazında tereddüte yol açacağı ve bu durumda Mahkemece verilen süre içeren ara karar, yukarıda açıklanan niteliklere ve şartlara haiz olmadığından, davacı tarafa kesin süre verildiğinden ve sonuçlarının uygulanması gerektiğinden bahsedilemez. Başka bir ifadeyle mahkemece verilen süre, kesin süre şartlarına haiz olmadığından yazılı olduğu şekilde karar verilmesi doğru olmamıştır.Açıklanan nedenlerle, davacı vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-a/6. maddesi uyarınca İlk Derece Mahkemesi kararının kaldırılmasına, dosyanın yukarıda belirtilen şekilde işlem yapılmak üzere mahkemesine gönderilmesine karar verilmiştir.
 
@@ -129,6 +133,8 @@ Bu halde; davacının tacir yada esnaf kaydı olup olmadığının araştırılm
 Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2026/233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195664600)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin ... ile sözleşme imzaladığını, zemin katta boş olarak bulunan mağazaların birleştirme işleminin müvekkili tarafından ihale ile AVM yönetiminden alındğını, dava konusu su basması olayının dava dışı AVM nin yönetimini üstlenen şirketin iş yapılan mahallin bir yanındaki yangın hattındaki suyu boşaltmasına rağmen diğer yandaki suyu boşaltmamasından kaynaklandığını, suyun boşaltıldığı bilgisi üzerine müvekkilinin söküm esnasında müdalesi sonrasında borunun patlayarak su basmasına neden olduğunu, müvekkilinin AVM yönetiminden izin almaksızın hiç bir iş yapamayacağını, dolayısıyla olayda dava dışı AVM nin yönetimini üstlenen şirketin kusurlu olduğunu, müvekkilinin kusuru bulunmadığını belirterek davanın reddini ve davacının kötüniyet tazminatına hükmedilmesini savunmuştur.
 
@@ -145,6 +151,8 @@ Ben dahil müdahale edemem." şeklinde beyanda bulunmuştur.Mahkemece, tanık di
 göre de, dekorasyon işini yapan davalı şirket çalışanları tarafından çalışma sırasında sprinkler vanasının patlatılması neticesinde hasarın meydana geldiği noktasında bir uyuşmazlığın bulunmadığı, davacı tarafından keşif ve bilirkişi ücreti masrafının yatırılmaması nedeniyle bu delillere dayanılmaktan vazgeçildiği, bu durumda mevcut dosya kapsamındaki delillere göre karar verilmesi gerekeceği, dosya kapsamına göre sigortalının arıza nedeniyle sprinkler vanasının birini kapatmaması nedeniyle suyun boşaltılmaması, davalının da eser sözleşmesi kapsamında üstlendiği işi yaparken gerekli dikkat ve özeni göstermeyerek sprinkler vanasını patlatması neticesinde meydana gelen su baskını olayında tarafların eşit oranda kusurlu oldukları kanaatine varılmakla davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, davalının icra takibine itirazının kısmen iptali ile takibin devamına, alacak likid ve belirlenebilir olmadığından icra inkar tazminatı talebinin reddine, davacı alacaklı takip yapmakta haksız ve kötüniyetli olmadığından davalının kötüniyet tazminatı talebinin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 43. HD 2026/176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198290500)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, ",Dava dosyamızda ispat yükü müdde-i iddiasını ispatla mükelleftir kuralı gereği davacı üzerindedir. Tarafların tacir olduğu hususu göz önünde bulundurularak davacının iddiası noktasında ticari defterleri üzerinde ihtaratlı inceleme kararı verilmiştir.
 

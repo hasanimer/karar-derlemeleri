@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2016/3134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219030200)
+
 Davalı yargılama aşamalarında yinelenen cevap ve beyan dilekçelerinde; kooperatif aidat ve diğer ödemelerini tamamen kendi gelirinden karşıladığını, davalının herhangi katkı ve ödemesinin bulunmadığını savunarak;davanın reddine karar verilmesini istemiştir.
 
 Mahkemece, tarafların gösterilen delilleri toplanıp, keşif ve bilirkişi incelemesi de yapılmak suretiyle alınan 19.06.2013 tarihli bilirkişi raporu hükme esas alınarak;kooperatif üyelik ödemelerine ulaşılamaması nedeniyle, fili bağımsız bölüm olarak kullanılan daire TMK'nun 219. maddesi uyarınca"edinilmiş mal" olarak kabul edilip; karar tarihindeki bilirkişice tespit edilen 110,000 TL.sürüm değernin yarısı olan 55.000 TL'nin davalının artık değere katılma alacağı olduğu belirtilerek; 55.000 TL. için davanın kısmen kabulüne,kira alacağı isteminin reddine karar verilmiş; hüküm, davanın bütünüyle reddine karar verilmesi isteğiyle, davalı vekili tarafından temyiz edilmiştir.
@@ -40,6 +42,8 @@ SONUÇ: Temyiz edilen hükmün yukarda 2. bentte gösterilen sebeple BOZULMASINA
 
 ## Yargıtay 12. HD 2015/29571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403777500)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emri tebliği üzerine borçluların İİK. nun 168/5.maddesinde öngörülen yasal sürede icra mahkemesine yaptıkları başvuruda, takip dayanağı bonoları kooperatif yetkilisi olarak imzaladıklarını ve şahsi sorumlulukları bulunmadığını ileri sürerek takibin iptalini istedikleri, mahkemece borçlu ...’nın şahsi sorumluluğu bulunmadığı nedeniyle adı geçen borçlu yönünden itirazın kabulüne karar verildiği anlaşılmıştır.TTK.'nun 776/1-g maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için "senedi düzenleyenin imzasını" içermesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak öngörülmemiştir. TTK.nun 778. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 678.maddesi gereğince kooperatif yetkilisinin kooperatif kaşesi dışında senet üzerine atmış olduğu imza bizatihi kendisini sorumlu kılar.
 Yine TTK.nun 778.maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 701 ve 702. maddeleri gereğince, keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. Aval için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekli değildir.Senedin keşideci yani düzenleyen bölümünde kooperatif ve kooperatif temsilcisinin (aynı kişinin) elinden çıkmış iki imzasının bulunması halinde ve imzalayanın kooperatif temsilcisi olması durumunda imzalardan kooperatif kaşesi üzerine atılanın kooperatif, açığa atılan diğer imzanın da imza sahibinin şahsı adına atılmış olduğunun kabulü zorunludur. Her iki imzanın da kaşe dışında olması halinde de birisinin kooperatif adına, diğerinin de aval için olduğunun kabulü gerekir.
 Zira, senetteki borçtan sorumlu olmak için keşidecinin tek imzası yeterli olup; birden fazla imza atılmasına gerek bulunmamaktadır.Bu açıklamalar ışığında sorumluluk doğması için keşidecinin atacağı tek imza yeterli olup, bononun ön yüzündeki ikinci imzanın atılması zorunluluğu olmadığından şirket kaşesi dışına atılan imza aval olarak değerlendirilir(HGK. nun 05/10/2011 tarih ve 2011/12-480 sayılı kararı).Somut olayda, takibe konu bonolarda keşideci olarak ... yazılı olup, senetler çift imza ile keşide edilmiştir. Bu durumda, borçlu ... belgeler altındaki imzaları da inkar etmediğine göre; adı geçenin açıkta bulunan ikinci imzasının aval olarak atıldığının ve dolayısıyla da muteriz borçlunun borçtan şahsen sorumlu olduğunun kabulü gerekir.O halde, mahkemece, borçlu ...’nın da itirazının reddine karar verilmesi gerekirken, adı geçen borçlunun itirazının kabulü yönünde hüküm tesisi isabetsizdir.
@@ -50,6 +54,8 @@ SONUÇ : Alacaklının temyiz itirazlarının tümden, borçluların temyiz itir
 
 ## Yargıtay 23. HD 2015/6719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119062000)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla uygulanması gereken, dava tarihinde yürürlükte bulunan 6762 sayılı Türk Ticaret Kanunu'nun 380. maddesi “ Bilançonun tasdikine dair olan umumi heyet kararı, aksine sarahat olmadığı takdirde, idare meclisi azalariyle müdürler ve murakıpların ibrasını tazammun eder. Bununla beraber bilançoda bazı hususlar belirtilmemekte veyahut bilanço şirketin gerçek durumunun görülmesine mani yanlış bir takım hususları ihtiva etmekte ise, idare meclisi azalariyle müdürler ve murakıplar, bilançonun tasdikiyle ibra edilmiş olmazlar.” hükmünü içermektedir. Buna göre ibra, kooperatifin gerçek durumunu yansıtmalıdır. Bilanço ve gelir gider tablosu tüm ayrıntıları ile açıklanıp irdelenmişse, genel kurulca verilen ibra kararı, gerçek anlamda borçtan kurtarma ve aklama niteliğini taşır. İbra, sadece genel kurulun bilgisine sunulan işlemleri içerir. Açıklanmamış, belgeye dayandırılmamış ve vasat yetenekli bir ortağın anlayamayacağı konularda ibra yok sayılır.
 
 İbraya ilişkin genel kurul kararının yasaya, anasözleşmeye veya iyiniyet kurallarına aykırı olması halinde davacının bu kararın iptali hususunda dava açmakta hukuki yararı mevcut olup, bu iddiaların ancak açılacak bir şahsi sorumluluk davasında ileri sürülebileceğinden bahisle iptal davası açmakta hukuki yararın bulunmadığı sonucuna varılamaz. Kaldı ki, ibra kararının neticeleri sadece sorumluluk davası ile ilgili de değildir. Davacı tarafça ileri sürülen hususlardan bir kısmı doğrudan kooperatif zararı ile ilgili bulunduğundan bu hususlar üzerinde durularak iddiaların varid olup olmadığı ve ibra kararı verilmesine engel oluşturup oluşturmayacağı açıklığa kavuşturularak sonucuna göre bir karar verilmesi gerekir. Ayrıca kural olarak ayrıntılı şekilde görüşülerek alınan bir ibra kararı yöneticiler hakkında TTK'nın 341. maddesi kapsamında sorumluluk davası açılmasına engel oluşturacağından, ibra kararının iptali için dava açılmasında hukuki yarar bulunduğu bir …
@@ -59,6 +65,8 @@ SONUÇ : Alacaklının temyiz itirazlarının tümden, borçluların temyiz itir
 SONUÇ: Yukarıda (1a) numaralı bentte açıklanan nedenlerle, asıl davada davacılar vekilinin temyiz itirazlarının reddine, (1b) numaralı bentte açıklanan nedenlerle, asıl dava yönünden verilen hükmün, davacılar B.. Y.., N.. D.., Ö.. U.., E.. K.., E.. K.., İ.. P.., E.. P.. ve L.. İ.. yönünden gerekçesi değiştirilerek ve hüküm fıkrasının 1. bendindeki, "asıl davanın ve" ibaresi çıkarılarak, yerine "asıl davada davacılar B.. Y.., N.. D.., Ö.. U.., E.. K.., E.. K.., İ.. P.., E.. P.. ve L.. İ.. yönünden, HMK'nın 114/2 ve 115/2. maddesi uyarınca, davanın usulden; davacılar F.. Y.., Ha...., K.. O.. ve E.. O.. yönünden ise esastan ve " ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2014/7208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119991200)
 
 Davacı vekili, müvekkilinin ortağı olduğu davalı kooperatifin 17.10.2012 tarihli olağanüstü genel kurul toplantısında sermaye artırım kararı aldığını, genel kurul toplantısına çağrının usulüne uygun olarak yapılmadığını, müvekkilinin sermaye artırım kararını 01.04.2013 tarihinde 13.250,00 TL borçlu olduğunu bildiren faks yolu ile öğrendiğini, müvekkilinin genel kurul gündem maddeleri ile alınan kararları öğrenmek amacıyla gönderdiği ihtarnamelere rağmen kararların ve gündem maddelerinin müvekkiline bildirilmediğini, alınan kararla müvekkilinin yükümlülüğünün ağırlaştırıldığını, usulüne aykırı toplantı ve usulsüz çağrı ile alınmış olan genel kurul kararlarının 1163 sayılı Kanun hükümleri, hukukun genel ilkeleri, hakkaniyet ve dürüstlük kurallarına aykırı olduğunu, kooperatifin ibra edildiğine ilişkin bir karar varsa bunun da iptal edilmesi gerektiğini, genel kurulda alınan diğer kararlarda kanunun aradığı şartların yerine getirip getirilmediğinin ve usulüne uygun çoğunluğun sağlanıp sağlanmadığının incelenemediğini ileri sürerek, 17.10.2012 tarihli genel kurul toplantısında alınan kararların iptalini talep ve dava etmiştir.
 
@@ -80,6 +88,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2014/5493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/120165200)
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin üyesi olduklarını, davalı kooperatifin 25.05.2008 tarihinde yapılan 2007 yılı olağan genel kurul toplantısının usul ve yasaya aykırı olduğunu, alınan kararların anasözleşme ve yasaya aykırı bulunduğunu, toplantı ilanının anasözleşmeye aykırı yapıldığını, toplantı gündeminin ortaklardan saklandığını, yüklenici firma ile yapılan ve ortaklara ek yükümlülük getiren 15.11.2007 tarihli ek sözleşmenin genel kurul gündemine getirilmesinin reddedildiğini, ek sözleşmede dava dışı yüklenici firmaya fazla ödeme yapılmasının kabul edildiğini, bu hususun ilk sözleşme ve Kooperatifler Kanunu'na aykırı olduğunu, ek ödeme hususunun kooperatifin bilançosunda yer almadığını ileri sürerek, genel kurulun 4, 5, 7 ve 8 numaralı gündem maddelerinin yasa, anasözleşme ve iyiniyet kurallarına aykırı olduğunu ileri sürerek, iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif vekili, davanın reddi gerektiğini savunmuştur.
@@ -94,6 +104,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 15. HD 2014/5491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105886300)
+
 Davacı idare her iki davasında, 10.10.2011 tarihli orman suç zaptı ile damgasız ağaçların kesildiğinin belirlendiği iddiasıyla uğranılan zararların tahsilini talep etmiş, davalılar dava konusu bölmede kesim, sürükleme ve taşıma işinin kooperatif ortağı dava dışı Z.. P..'a verildiğini belirterek davanın reddini talep etmiştir. Mahkemece, Cumhuriyet Savcılığı tahkikatı ve açılan ceza davasıyla zarar doğuran eylemin dava dışı ... tarafından gerçekleştirildiği, davalıların zarara neden olan faaliyetlerinin kesin delillerle ispatlanamadığından bahisle asıl ve birleşen davanın reddine karar verilmiştir.
 
 Yukarıdaki açıklamalar ışığında, davalı R.. K..'nın şartnameleri davalı kooperatif başkanı sıfatıyla imzaladığı, şahsi sorumluluğuna dair ayrıca düzenleme bulunmadığı anlaşıldığından bu davalı, hakkındaki davanın reddi doğrudur. Davacı ile davalı SS A.. T.. Kalkınma Kooperatifi arasında ise, kesim, sürükleme ve taşımaya ilişkin eser sözleşmesi bulunmaktadır. Eser sözleşmelerinde yüklenicilerin iş sahibine karşı sadakat ve özen yükümlülükleri vardır. Yükleniciler, sözleşme konusu işlerin ifası sırasında iş sahibinin yararına hareket etmek, işin gerektirdiği her türlü önlemi almak zorundadır. Sadakat ve özen borcunun sonucu olarak yükleniciler üçüncü kişilerin haksız eylemleri ve taşeronların sözleşmeye aykırı davranışları nedeniyle verilen zarardan iş sahibine karşı sorumludurlar. Açıklanan nedenle davalı kooperatif hakkında açılan davanın esası incelenerek sonucuna göre karar verilmesi gerekirken yazılı gerekçeyle davanın reddi doğru olmamıştır.
@@ -103,6 +115,8 @@ Yukarıdaki açıklamalar ışığında, davalı R.. K..'nın şartnameleri dava
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı R.. K..'nın tüm, davacı Orman Genel Müdürlüğü'nün diğer temyiz itirazlarının reddine, 2. bent gereğince kabulüyle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/1201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110714600)
 
 Davacılar vekili, müvekkillerinin annesi S. G..'in davalı kooperatifin üyesi bulunan A.A..'ın üyelik hissesini 2008 yılında 55.000,00 TL bedel ödeyerek satın aldığını, dairenin müvekkillerine fiilen teslim edildiğini ve kiraya verildiğini, ancak kat mülkiyetine geçilirken dava konusu taşınmazın tapusunun kooperatif adına yapıldığını, bu dairenin de kooperatif borcundan dolayı haczedildiğini, bu nedenle tapu iptali ve tescil davası açma imkânları kalmadığını ileri sürerek, şimdilik 100.000,00 TL tazminatın yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiş, ıslah dilekçesiyle istemini 103.275,17 TL’ye artırmıştır.
 
@@ -122,6 +136,8 @@ SONUÇ: Yukarıda 1 no'lu bentte açıklanan nedenlerle, davalı vekilinin temyi
 
 ## Yargıtay 23. HD 2014/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109699800)
+
 Davacı vekili, davalı kooperatifin 62 üyesinden 30 üyesinin katıldığı 22.01.2012 tarihli genel kurul toplantısında 21 ortağın oyu ile 2012 yılı için 3.500,00 TL ek ödeme alınmasının kararlaştırıldığını, ancak bilanço açıklarının kapatılmasında kullanılabilecek olan ek ödemenin, ortakların 3/4'nün çoğunluğu ile kararlaştırılabileceğini, bu açıdan karar nisabı sağlanmadığını ileri sürerek, genel kurulun ek ödeme yükümlülüğü getiren maddesinin mutlak butlan ile batıl olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, genel kurulda alınan kararda, yasaya, anasözleşmeye ve iyiniyet kurallarına aykırı bir yön bulunmadığını savunarak, davanın reddini istemiştir.
@@ -138,6 +154,8 @@ nisabı sağlanmadığından davanın kabulü ile yokluğun tespitine, söz konu
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/5724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506564100)
 
 Davacı vekili, müvekkili kooperatifin ortağı olan davalı hakkında kooperatife olan borçlarından dolayı başlatılan ... takibine davalının haksız olarak itiraz ettiğini, 31...2006 tarihinden 2010 yılı Haziran ayına kadar aidat ödemelerini, ... taksit ödemelerini ve ot ilaçlama ödemelerini yapmadığını ileri sürerek, itirazın iptali ile %40 ... inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -156,6 +174,8 @@ Somut olayda, davalıdan istenen ... ek ödemesi genel kurul kararları ile beli
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/4016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491094100)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi iken üyelikten istifa ettiğini, müvekkilin alacağına karşılık davalı kooperatiften çek ve bono aldığını ve kooperatifi ibra ettiğini ancak davalı kooperatifin ........2000, ........2000, ....01.2001, ....02.2001 ve ....03.2001 tarihli toplam ....038,00 TL bedelli bonoları ödemediğini, başlattığı takibin de zamanaşımı nedeniyle iptal olduğunu ileri sürerek, ....038,00 TL'nin senetlerdeki vade tarihlerinden itibaren reeskont faizi ile birlikte tahsilini talep ve dava etmiştir.
 

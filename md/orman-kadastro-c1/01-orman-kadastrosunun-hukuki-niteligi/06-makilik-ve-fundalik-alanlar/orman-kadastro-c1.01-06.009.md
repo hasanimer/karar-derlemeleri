@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2006/3883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903449200)
+
 Davacı ... 30.10.2000 tarihli dilekçeyle sınırlarını bildirdiği, ... Beldesinde bulunan 8000 m2 yüzölçümündeki taşınmazı 1964 -1965 yıllarında ... ve taşlardan temizleyerek tarla haline getirdiği, yararına kazandırıcı zamanaşımı zilyetliği koşullarının oluştuğu iddiasıyla, Medeni Yasanın 713. maddesi gereğince adına tapuya tescilini istemiş, davayı Orman Yönetimine yaygınlaştırmıştır.
 
 …
@@ -34,6 +36,8 @@ SONUÇ: Davalı Hazine ve Orman Yönetiminin Yukarıda ikinci bendde açıklanan
 
 ## Yargıtay 20. HD 2006/3031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899927400)
+
 Davacı vekili, ... Köyü 1465 parselin ormanla ilgisi bulunmadığı halde tapu kaydına 2/B şerhi konulduğunu iddia ederek şerhin silinmesini istemiş, mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
 
 …
@@ -45,6 +49,8 @@ Gerçekten de fiilen orman olan, ya da Yargıtay Daire kararlarında ve Hukuk Ge
 tahdidi içinde iken ... tevzi yoluyla kişi adına oluştuğu ve 4753 Sayılı Yasada, ormanların tevzi edileceğine dair bir hüküm de bulunmadığından tapu kaydının hukuken değer taşımayacağı ve orman sınırları içerisinde kalan tapulu yerlerle, ... tevzi yoluyla verilen yerlerin hak sahipleri adına tespit ve tescil edileceğine dair 3402 Sayılı Kadastro Yasasının 45/3. fıkrasının Anayasa Mahkemesinin 01.06.1988 gün 1987/31-13 sayılı kararı ile iptal edildiği gibi ... tevzi yoluyla verilen yerlerin orman rejimi dışına çıkartılması halinde hak sahipleri adına tespit ve tesil edileceğini öngören 3402 Sayılı Yasanın 45. maddesinin de 22.02.2005 tarihinde kabul edilen ve 03.03.2005 tarihinde yürürlüğe giren 5304 Sayılı Yasa ile tamamen yürürlükten kaldırıldığı, halen kesinleşen orman kadastrosu sınırları içinde kalmaya devam eden ve 1988 yılında eylemli orman olması nedeniyle 2/B madde uygulamasına konu edilmeyen dava konusu parsel hakkında kişinin açtığı orman kadastrosuna itiraz davasının reddine karar verilmesi usul ve yasaya uygun olduğundan davacının temyiz itirazlarının reddi ile hükmün ONANMASINA aşağıda yazılı onama harcının temyiz edene 07/03/2006 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2006/1811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899946600)
 
 Davacı Hazine ve Orman Bakanlığı ... Köyü, ... Sokağı, 2359 parsel sayılı 4822 m2 yüzölçümünde 5 adet apartman ve arsa niteliğindeki taşınmazın öncesi itibarıyla orman sınırı içindeki yerlerden iken, 6831 Sayılı Yasanın 2/B madde uygulamasıyla Hazine adına orman sınırı dışına çıkarıldığını belirterek, E blok 27 numaralı bağımsız bölümün davalı adına 4/428 paylı olarak kayıtlı tapusunun iptali ile, Hazine adına tescilini istemiştir.
 

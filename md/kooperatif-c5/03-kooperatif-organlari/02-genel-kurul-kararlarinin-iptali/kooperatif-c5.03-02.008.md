@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110762100)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davacının vermiş bulunduğu avukatlık hizmetinden dolayı kooperatife üye kaydedildiği, kendisinden kooperatif üyelerince ödenen aidatların alınmamasına, kooperatif tasfiye edilirken daire kazanan kooperatif üyelerinin ödediği aidatlar ile verdiği ve faturaladığı avukatlık hizmet ücretlerinin takas mahsubu sonunda hesaplama yapılacağı hususunun üye kayıt kararında yer aldığı, bir müddet üyeliğinin devam ettiği, kooperatifin 19/07/2009 tarihli genel kurulunun 9/b maddesinde davacının ihracıyla ilgili bir düzenlemenin bulunmadığı, diğer ortakların ödediği aidat kadar serbest meslek faturası (verdiği avukatlık hizmeti karşılığı) kesmesine karar verildiği, davacı kesmeyince 18/08/2009 ve 18/09/2009 tarihlerinde 2 adet ihtarla bu makbuzları kesmesi, kooperatife göndermesinin bildirildiği, söz konusu makbuzların vekalet ücretinden düşülmek üzere istendiği, 03/11/2009 tarihli 3.
 
 …
@@ -41,6 +43,8 @@ H Ü K Ü M:Gerekçesi yukarıda açıklandığı üzere,1-Davalı vekilinin ist
 
 ## Kayseri BAM 6. HD 2024/2401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092411300)
+
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Tasfiye halinde ...Kooperatifi'nin 23/03/2012 tarihli genel kurulunun 23/09/2012 tarihinde ... Mah. ... Sk.
 
 …
@@ -53,6 +57,8 @@ Davacı vekili tarafından sunulan dava dilekçesinde özetle; Tasfiye halinde .
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/06/2024 tarih ve 2022/283 E - 2024/603 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083708800)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece '' Dava, kooperatif yönetim kurulu kararının iptali davasıdır.Taraflar arasındaki uyuşmazlık; davalı kooperatif yönetim kurulunun davacının payının artırılması talebinin reddine ilişkin kararının usulüne uygun olup olmadığı, kooperatif yönetim kurulu kararlarına karşı dava yolunun açık olup olmadığı, genel kurula müracaat imkanının bulunup bulunmadığı olarak tespit edilmiştir.Davacı ... tarafından İstanbul Anadolu 7. Asliye Ticaret Mahkemesinni 2017/1253 e sayılı dosyası ile açılan davasının mahkememiz esasına kayıtlı dosya ile birleştirilmesine karar verilmiştir.Davacı...tarafından İstanbul Anadolu 1.
 
@@ -72,6 +78,8 @@ Bu çerçevede, taraflar dilekçeleriyle birlikte, tüm delillerini açıkça ve
 H Ü K Ü M:Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekilinin asıl ve birleşen davalar yönünden istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051038500)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
@@ -133,6 +141,8 @@ Davacı vekili ve Davalı vekilinin ilk derece mahkemesi kararına ilişkin isti
 
 ## İstanbul BAM 45. HD 2024/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016771100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Davalı kooperatifin ana sözleşme hükümleri incelendiğinde ise Ana Sözleşmenin 33.maddesinde toplantı nisabının kayıtlı ortakların en az 1/4'ü olarak kabul edildiği, Sözleşmenin 87 maddesinde ise "Tasfiye kurulunun görevleri, tasfiyenin yürütülmesi" başlığı altında 9.bentte gayrımenkul satışının görüşüleceği toplantılar hariç olmak üzere tasfiye süresince yapılacak genel kurul toplantılarında toplantı nisabının aranmayacağının düzenlendiği anlaşılmıştır.
 
 …
@@ -144,6 +154,8 @@ Kurucu-şekli nitelikteki emredici hukuk kurallarına aykırılık hâlinde ise 
 Toprak sahiplerinin kooperatife devir etmesi gereken tapuların kooperatife devri hususunun görüşüldüğü, yapılan sözleşme gereği toprak sahiplerinin belediyeye olan borçlarının kooperatif yönetimi tarafından ödenmesine karar verildiği, 13. Maddesinde ; Büyükşehir Belediyesi'ne ait arsa durumunun görüşüldüğü, Kooperatife ait okul arsasının satılması konusunda ve sığınaktan dönen dairelerden artan kooperatife ait dairelerin satılması için çalışma yapılmasına karar verildiği,14. Maddesinde ; Kullanılmayan kapıcı dairelerin durumu görüşüldüğü, kapıcı dairelerinin yönetim tarafından tadilatının yapılması ve kullanılamaz halde olan kapıcı dairelerinin yönetim kurulu tarafından asgari m² 1250 TL üzerinden satılmasına karar verildiği,15. Maddesinde ; Kooperatif avukatı, mevcut davalarla ilgili genel kurula bilgi verdiği, kooperatif üyelerinden ... hakkında açıklama yaparak suç duyurusunda bulunduğunu genel kurula açıkladığı,16. Maddesinde ; ... Mimarlık firmasıyla yapılan sözleşme ve işlemler ile ilgili bilgi verildiği, ...
 
 ## Kayseri BAM 6. HD 2024/178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987868400)
 
 Maddesinde 30.09.2014 tarihli konut kesin maliyet bedeli hesaplarında yer alan maliyet bedelleri dışında 30.09,2014 tarihinden 31.12.2018 tarihine kadar inşaat maliyet bedellerinin artışına neden olan fülen gerçekleşmiş her türlü gider ile birlikte gerçekleşmiş olan genel yönetim giderlerini karşılamak üzere tüm ortakların 15,05.2019 tarihine kadar 5.000 TL ödeme yapmaları, söz konusu giderlerle ilgili yönetim kurulu tarafından güncellenmiş hesapların kooperatifin internet sitesinde yayınlanmasına ya da taahhütlü mektup ile ortakların bilgilendirilmesinden 1 ay sonra başlamak üzere 10 eşit taksitler halinde ortakların kalan ödemeleri yapmalarına oy birliği ile karar alındığını, genel kurul kararının iptaline yönelik herhangi bir dava açılmadığını, ana sözleşmenin 61.
 Maddesinde belirtildiği şekilde yönetim kurulunun 08,01.2020 tarihli 1322- 1323 sayılı karar ile oluşturulan 3 kişilik teknik heyet görevlendirilerek teknik heyet rapor tanzim tarihi ve imzaların doğruluğu bakımdan güncellenen maliyet hesaplarının Kayseri 1, Noterliğinin ... tarih ve ... yevmiye numarası ile tasdik edildiğini her ortağa çıkarılan hesapların 26.06.2020 tarihinde PTT ile taahhütlü olarak gönderildiğini, tebliğden sonra itiraz olmadığını ve çıkartılan kesin maliyet bedellerinin kesinleştiğini, davalıya 151,586,63 TL güncellenmiş kesin hesap bedelini ve bu bedelin geç ödenmesi halinde aynı genel kurulun 14/b maddesinde karara bağlanan aylık Y41,5 oranında gecikme cezasını davalının ödemediğini, 26.6.2016 tarihli genel kurulun 15. Maddesi kapsamında aylık 500 TL kira ödemesi gerektiğini, 18.06,2017 tarihli ger'ıel kurulun 9, Gündem maddesinde konutlarını erken alan ortakların ödeyecekleri kira bedelinin 750 TL olarak belirlendiğini, 14.04.2019 tarihli genel kurulun 13. Maddesinde ise konutunu erken alan ortakların 2018 yılı için aylık 900 TL;

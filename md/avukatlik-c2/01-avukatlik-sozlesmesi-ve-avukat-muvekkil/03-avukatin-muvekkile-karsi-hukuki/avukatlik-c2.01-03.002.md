@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2022/5945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791587800)
+
 Davacı vekili dava dilekçesinde; davacının davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel iş sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini iddia ederek ödenmeyen ücret, ikramiye, ilave tediye, ulusal bayram ve genel tatil, fazla çalışma ve gece çalışma ücreti fark alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 9. HD 2022/5944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791586300)
 
 Davacı vekili dava dilekçesinde; davacının davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel iş sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini iddia ederek ödenmeyen ücret, ikramiye, ilave tediye, ulusal bayram ve genel tatil, fazla çalışma ve gece çalışma ücreti fark alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -62,6 +66,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 9. HD 2022/5943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791568900)
+
 Davacı vekili dava dilekçesinde; davacının davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel iş sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini iddia ederek ödenmeyen ücret, ikramiye, ilave tediye, ulusal bayram ve genel tatil, fazla çalışma ve gece çalışma ücreti fark alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -81,6 +87,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 9. HD 2022/5942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791567900)
 
 Davacı vekili dava dilekçesinde; davacının davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel iş sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini iddia ederek ödenmeyen ücret, ikramiye, ilave tediye, ulusal bayram ve genel tatil, fazla çalışma ve gece çalışma ücreti fark alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -102,6 +110,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 9. HD 2022/5941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791566400)
+
 Davacı vekili dava dilekçesinde; davacının davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel iş sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini iddia ederek ödenmeyen ücret, ikramiye, ilave tediye, ulusal bayram ve genel tatil, fazla çalışma ve gece çalışma ücreti fark alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -121,6 +131,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 9. HD 2022/5940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791565400)
 
 Davacı vekili dava dilekçesinde; davacının davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel iş sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini iddia ederek ödenmeyen ücret, ikramiye, ilave tediye, ulusal bayram ve genel tatil, fazla çalışma ve gece çalışma ücreti fark alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -142,6 +154,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 7. HD 2022/2405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767843500)
+
 Dava, önalım hakkına dayalı tapu iptali ve tescil istemine ilişkindir.
 
 Davacı vekili; davacının paydaşı olduğu 10805 ada, 2 parsel sayılı taşınmazdaki 5 ve 8 no.lu bağımsız bölümler ile 10806 ada, 4 parsel sayılı taşınmazdaki 2 ve 4 no'lu bağımsız bölümlerde paydaş olan dava dışı ...'ın, sahip olduğu payını 30.07.2013 tarihinde satış suretiyle davalıya devrettiğini beyan ederek; önalım hakkı kapsamında davalı adına olan payların iptaliyle davacı adına tescilini talep etmiştir.
@@ -160,6 +174,8 @@ SONUÇ: Yukarıda; (1) numaralı bentte açıklanan nedenlerle mahkemece tesis e
 
 ## Yargıtay 13. HD 2020/696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586449700)
+
 Davalı, davacıya vekalet ücreti nedeniyle borcu bulunmadığını, azlin haklı olduğunu savunarak davanın reddini dilemiş, birleşen ... 3.
 
 …
@@ -176,6 +192,8 @@ SONUÇ: Yukarıda açıklanan birinci bent gereğince hükmün asıl davada dava
 
 ## Yargıtay 13. HD 2019/7155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514351600)
+
 Davacı; davalı avukata, hakkında işe iade davası açıp takip etmesi konusunda vekaletname verdiğini, davalı avukatın açtığı işe iade istemli tespit davası neticesinde lehine karar verildiğini, davalı avukatın da iş mahkemesinin tazminata konu kararını 14/05/2009 tarihinde tebliğ aldığını ve tarafların temyiz etmemesi sonucu kararın kesinleştiğini, ancak kesinleşmeden itibaren 10 günlük süre içerisinde işe başlatılması başvurusu davalıca gerçekleştirilmediğinden, işverence yapılan fesih geçerlilik kazanmış olup, işe iade, iş güvencesi tazminatı ve boşta geçen süre ücreti ile birlikte iş mahkemesince takdir edilen 8 aylık maaş karşılığının alınamadığını, tüm bu ihmallerden dolayı davalı avukatın azledildiğini, davalının kusurlu davranışları sonucu taraflarınca alınamayan 1.000,00 TL tazminatın dava tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmesini istemiştir.
 
 Davalı, davacı adına açmış olduğu işe iade davasını bitirmekle başka bir işlemin kalmadığını davacıya izah ettiğini, davacının; iş mahkemesi kararını bilgisi olmadan davalıya tebliğe çıkardığını ve 14/05/2009 tarihinde tebliğ edildiğini, bu süre zarfında davacının tarafına bilgi vermediğini, ayrıca davacının İş Mahkemesi dosyasına 25/05/2009 tarihinde tarafına bilgi vermeden Av. ... ve Av. ...yı vekil tayin ettiğini, tüm hukuki işlemleri usulüne uygun şekilde yerine getirmiş olduğu için tarafına herhangi bir şekilde avukatlık mesleği ile ilgili bir kusur atfedilemeyeceğini, davanın reddinine karar verilmesi gerektiğini savunmuştur.
@@ -189,6 +207,8 @@ Tüm bu nedenlerle davacının işe iade başvurusu süresini kaçırıp kaçır
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2019/3348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514848500)
 
 Dava kurum zararı nedeni ile alacak istemine ilişkindir.
 
@@ -204,6 +224,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA 13/0
 
 ## Yargıtay 13. HD 2017/8642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367341100)
+
 Davacı, davalı avukata dava dışı sigorta şirketine karşı açılan tazminat davasının takibi için vekalet verdiğini, davalının 500,00 TL üzerinden önce bir kısmi dava açtığını, yargılama sırasında da ıslah dilekçesi verdiğini, ancak ıslah tarihi itibariyle zamanaşımı dolsuğundan 500,00 TL dışındaki alacağı yönünden davanın reddedildiğini, Hukuk Genel Kurulu kararı ile de bu hususun dosyada kesinleştiğini, davalının kusuru nedeniyle maddi zarar gördüğünü beyanla 16.625,00 TL tazminatın davalıdan faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -216,6 +238,8 @@ Dava, maddi tazminat talebine ilişkin olup, davacı, davalı avukatın kusuru n
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/17837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273595700)
 
 Davacı, avukat olduğunu, davalının çocuklarının maliki olduğu taşınmazın ... Askeri Hava alanı mania kriterleri içinde olması nedeniyle "askeri makamlardan inşaat izni alınması"na ilişkin 1 Temmuz 2008 tarihli avukatlık ücret sözleşmesini davalı avukatın müteselsil borçlu sıfatı ile imzaladığını, aldığı vekaletname ile gerekli makamlara başvurup işi sonuçlandırmasına rağmen, sözleşme ile kararlaştırılan ücretinin ödenmemesi üzerine başlattığı icra takibinin davalının itirazı ile durduğunu ileri sürerek, itirazının iptaline ve inkar tazminatına karar verilmesini istemiştir.
 
@@ -234,6 +258,8 @@ Buna göre davacı avukat, sözleşme ile üzerine almış olduğu arsa vasıfl�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2016/3963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216871600)
 
 Davacı, davalı işyerinde işçi olarak çalışırken iş akdinin işveren tarafından haksız olarak feshedildiğinden bahisle kıdem ve ihbar tazminatı ile bazı işçilik alacaklarının hüküm altına alınmasını istemiştir.
 

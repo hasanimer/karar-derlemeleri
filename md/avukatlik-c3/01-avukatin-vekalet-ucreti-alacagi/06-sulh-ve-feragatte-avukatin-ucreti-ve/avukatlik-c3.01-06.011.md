@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126643100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, Bodrum 4. Asliye Hukuk Mahkemesinin 2021/112 esas sayılı dosyasındaki dava değerinin 292.128,00-TL olduğu, davacı tarafça vekiline 28.898,96-TL ödendiği, ilgili makbuzun sunulduğu, vekalet ücretinin avukatlık asgari ücret tarifesinin 3. kısmı doğrultusunda dava değeri üzerinden hesaplandığı, Bodrum 4.
 
 …
@@ -32,6 +34,8 @@ Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şar
 Nitekim, Avukatlık Kanunu’nun 171/1 maddesinde düzenlenen “Avukat üzerine aldığı işi kanun hükümlerine göre ve yazılı sözleşme olmasa bile sonuna kadar takip eder.” ve “Avukatlık Asgari Ücret Tarifesi”nin 2. maddesinde düzenlenen “...avukatlık ücreti, kesin hüküm elde edilinceye kadar olan dava, iş ve işlemler ücreti karşılığıdır.” hükümleri gereğince de avukat, aksine sözleşme yoksa, işi sonuna kadar takip edip sonuçlandırmadan ücretini talep edemeyeceği amirdir.
 
 ## İstanbul BAM 45. HD 2025/183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118380000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "...2004 sayılı İİK'nun 155 vd. maddesi gereğince iflas yolu ile takipte borçlunun ödeme emrine itiraz etmesi üzerine açılan, borca itirazın kaldırılması ve iflas talepli davada mahkemenin öncelikle tarafların iddia ve savunmalarını genel hükümlere göre inceleyerek davacının alacaklı davalının ise borçlu olup olmadığını maddi hukuk kurallarına göre tespit etmesi gerekir.
 
@@ -50,6 +54,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin isti
 
 ## İstanbul BAM 13. HD 2025/78 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117863600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/07/2024 tarih ve 2024/52 Esas- 2024/541 Karar sayılı kararında;"Dava, İİK m.67 kapsamında itirazın iptali davasıdır.Davalı vekili tarafından sunulan08/07/2024 tarihli dilekçe ile geldikleri noktada müvekkili şirketi ile davacı şirketi arasında 05/06/2024 tarihli ibraname ve sulh protokolü imzalandığını, davanın sulh ve feragat nedeniyle konusuz kaldığına ve karar verilmesine yer olmadığına, yargılama gideri ve vekalet ücretinin davacı üzerine bırakılmasına karar verilmesini talep etmiştir.Davacı vekili 16/07/2024 tarihli duruşmaya katılarak: " Sulh protokolüne bir diyeceğimiz yoktur, ancak vekalet ücreti talebimiz bulunmaktadır, davanın kabulüne karar verilsin.
 
 …
@@ -63,6 +69,8 @@ beyanlar saklı kalmak üzere; İstinaf talebine konu İstanbul 1.
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun KISMEN KABULÜ ile; İstanbul 1. Asliye Ticaret Mahkemesi'nin 16/07/2024 tarih ve 2024/52 Esas 2024/541 Karar sayılı kararının HMK'nın 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058289400)
 
 Davacı vekili dava dilekçesinde özetle, ... Ticaret Anonim Şirketi'nin (bundan böyle ... Şirketi olarak anılacaktır) Tekel Genel Müdürlüğü'nce üretilen mamullerin İzmir'de toptan satıcılığını yapan bir anonim şirket olduğunu, davalıların da bu anonim şirketin yöneticileri ve denetçileri olduklarını, davacının bu şirketin %6 paylı küçük ortağı olduğunu, vakıflarının kuruluş aşamasında ve şirketin belli sermaye artış kararları çerçevesinde ...
 
@@ -86,17 +94,23 @@ Davacı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 2020/163 Esas - 2021/33
 
 ## İstanbul BAM 40. HD 2024/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041067300)
+
 Yapılan açıklamalar ışığında somut uyuşmazlık değerlendirildiğinde, görülmekte olan davaya konu KTK'nin 98'inci maddesinin 2'nci fıkrasından kaynaklanan alacağın, gerek doğrudan AATUHK kapsamında, gerekse 5510 sayılı Kanunun 88'inci maddesinin 16'ncı fıkrası kapsamında bulunmaması nedeniyle davanın kabulüne karar verilmesinde isabetsizlik görülmemiştir. Diğer yandan, eldeki davanın, davacı aleyhine AATUHK kapsamında başlanan takipten kaynaklandığının anlaşılması karşısında, 1136 sayılı Avukatlık Kanununun 168'inci maddesinin 2'nci fıkrası uyarınca, vekille temsil edilen davacı lehine maktu vekâlet ücretine hükmolunmasının yerinde olduğu sonucuna varılmıştır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı ... ve davalı SGK vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi uyarınca ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 12. HD 2023/1531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955102500)
+
 O halde mahkemece; davalının Avukatlık Kanunu'nun 165. maddesi ve içtihadı birleştirme kararı gereğince, sulh olunan 165.000-USD üzerinden Avukatlık Asgari Ücret Tarifesine göre hesaplanacak karşı taraf vekalet ücretinden sorumlu olduğu nazara alınarak karar verilmesi gerekmektedir. 165.000-USD'nin anlaşmaya varıldığı tarihteki kur karşılığının 367.752-TL olduğu, bahsi geçen tarihte geçerli olan Avukatlık Asgari Ücret Tarifesine göre ise dava dışı vekilin 27.265,12-TL karşı yan avukatlık ücretine hak kazandığı anlaşılmaktadır. Davacı ile dava dışı vekil arasında yapılan sulh sözleşmesinin davalıyı bağlamayacağı da dikkate alınarak hesaplanan vekalet ücreti alacağı nedeniyle 1.585,02-TL tahsil harcı da eklendiğinde 28.850,14-TL'nin tahsiline karar verilmesi gerekirken hatalı olarak 36.585,02-TL'ye hükmedilmesi doğru görülmediğinden davalı vekilinin istinaf başvurusunun kabulüne, kararın kaldırılmasına, bahsi geçen hata nedeniyle yeniden yargılama yapılmasına gerek bulunmadığından 28.850,14-TL'nin 16/12/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı şirketten tahsili ile davacı şirkete ödenmesine karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 2020/464 Esas - 2020/507 Karar sayılı 04/12/2020 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA "Davanın kısmen kabulüne; 28.850 …
 
 ## İstanbul BAM 8. HD 2023/342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869602800)
 
 İlk derece mahkemesince yapılan yargılama sonunda; davalı kurumun 22/02/2017 tarih ve ... icra takip kart nolu, ... takip kart nolu, ... sayılı, 84.446.308,80-TL bedelli, 6183 Sayılı Kanuna dayalı ödeme emrine konu ettiği alacağının 5510 Sayılı Kanundan doğan bir kamu alacağı olmadığı, 2918 Sayılı Kanunun 98. maddesine dayalı özel sigortacılık faaliyetinden doğan prim alacağı olduğu, bu nedenle bu alacağın tahsilinde 5510 Sayılı Kanunun 88/16 fıkrası atfı ile 6183 Sayılı Kanuna göre takip yapılamayacağı, yine aynı gerekçe ile dava dışı ... Şigorta A. Ş.'nin yönetim kurulu üyesi olan davacının 5510 Sayılı Kanunun 88/20 fıkrası uyarınca bu alacak nedeniyle müteselsil sorumluluğunun bulunmadığı gerekçesi ile; Davacı tarafça açılan davanın KABULÜNE, davacının; davalı kurum tarafından gönderilen 22/02/2017 tarih ve ... icra takip kart nolu, ... takip kart nolu, ... sayılı, 84.446.308,80-TL bedelli ödeme emri nedeniyle davalı kuruma borçlu olmadığının TESPİTİNE karar verilmiş, verilen karara karşı davalı vekili tarafından yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur. Davalı vekilinin istinaf başvuru sebepleri; davacının ...
 Sigorta A.Ş yönetim kurulu üyesi olduğu, ödeme emrine konu edilen alacak 5510 sayılı kanunun uygulanmasından kaynaklanan bir alacak olup, 6183 sayılı kanuna göre takibinin gerektiği, davacının da ödenmeyen bu alacak nedeniyle 5510 sayılı kanunun 88/20.fk uyarınca müteselsil sorumluluğu bulunduğu, davanın reddine karar verilmesi gerekirken kabulünün hatalı olduğu, müvekkili kurum aleyhine takdir edilen vekalet ücretinin nispi değil maktu vekalet ücreti olması gerektiği, hususlarına ilişkindir. Dava, dava dışı ... Sigorta A.Ş'nin 6111 sayılı yasanın 59.maddesi ile 2918 sayılı KTK'nın 98.maddesinde yapılan değişiklikle trafik kazalarındaki tedavi giderlerinden SGK'nın sorumlu tutulması dolayısıyla SGK'ya aktarılması gereken prim borcunu aktarmaması nedeniyle 5510 sayılı yasanın 88.maddesine dayanılarak ... Sigorta A.Ş'nin yönetim kurulu üyesi olan davacıdan tahsili istemi ile gönderilen ödeme emrine konu alacakla ilgili borçlu olmadığının tespiti ve ödeme emrinin iptali istemine ilişkindir.
@@ -106,6 +120,8 @@ Sigorta A.Ş yönetim kurulu üyesi olduğu, ödeme emrine konu edilen alacak 55
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Yukarıda başlıkta bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle kısmen kabulüne, a/İstinaf eden davalı tarafından, istinaf aşamasında yapılan giderlerin üzerinde bırakılmasına, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 2/İstinaf istemine konu olan İstanbul 8. Asliye Ticaret Mahkemesi'nin 15/04/2021 gün ve 2020/139 Esas - 2021/320 Karar sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2023/286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870454300)
 
 MAHKEMECE: "Karşı davacı ... Şti. vekili tarafından açılan alacak davasının taraflarca takip edilmemesi nedeni ile 27.12.2018 tarihinde karşı davanın işlemden kaldırılmasına karar verildiği; birleştirilen dosyada davacı ....
 
@@ -120,6 +136,8 @@ Avukatlık Kanununun 41/1. Maddesinde ise; " Belli bir işi takipten veya savunm
 Somut olayımızda; her ne kadar ilk derece mahkemesince açılmamış sayılmasına karar verilen birleşen dosyada davalı lehine 2.725,00 TL vekalet ücretine hükmedilmiş ise de; birleşen dosyada davalı vekilinin 27/09/2018 tarihinde vekillik görevinden istifa ettiği, istifa dilekçesinin davalı şirkete TK 35. Maddesine göre usulüne uygun şekilde 05/12/2018 tarihinde tebliğ edildiği, mahkemece kararın 27/06/2019 tarihinde verildiği anlaşılmakla karar tarihinde kendisini davada vekil ile temsil ettirmeyen davalı lehine avukatlık ücretine hükmedilmesi doğru bulunmamıştır. (Yargıtay 20. H.D. nin 2016/1133 esas, 2017/7027 karar sayılı ilamı da aynı doğrultudadır)
 
 ## Adana BAM 6. HD 2022/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783730000)
 
 DAVACI VEKİLİ DAVA DİLEKÇESİNDE ÖZETLE: Müvekkili şirket ile karşı taraf arasında akdedilen 01/07/2016 tarihli “...
 
@@ -154,6 +172,8 @@ Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatına ilişkindir.
 Madde hükmünden de açıkça anlaşılacağı üzere 16/2-c maddesi uyarıca tarifede belirlenen ücret müvekkil ile avukat arasında karalaştırılan akdi vekalet ücretinin miktarına yönelik düzenleme olup,anlaşmazlıkla sonuçlanan arabuluculuk görüşmesinden kaynaklı vekalet ücretinden davalının sorumluluğuna ilişkin düzenleme olmayıp,bu kapsamda düzenlenen görüşmelerden kaynaklı vekalet ücretinden davalının sorumluluğu olmayıp itiraz yersizdir.
 
 ## İstanbul BAM 8. HD 2021/447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639908900)
 
 Anılan vekaletnamenin incelenmesinde, davacı ... tarafından feragat dilekçesi gönderen Av. ... da aralarında bulunduğu bir kaç avukata davadan feragat yetkisini de kapsayan bir vekaletname olduğu ve anılan vekaletnamenin düzenleme tarihinin 28/02/2019 tarihi olduğu ve davadan feragat dilekçesinin gönderildiği 17/07/2019 tarihinden daha önceki bir tarihi taşıdığı görülmüştür.Her ne kadar davalı vekilinin istinaf dilekçesine ekli olarak sunduğu iş bu vekaletnameye göre davacı vekili davadan feragat dilekçesi verdiği 17/07/2019 tarihinde davadan feragate yetkili ise de dayanak iş bu vekaletname davacı vekili tarafından dava dosyasına sunulmuş değildir.Gerek Avukatlık Kanununun ve gerekse HMK'nın davaya vekalete ilişkin hükümleri gözetildiğinde vekaletnamenin ilgili avukat tarafından gerekli harcı ve Baro pulu gideri ödendikten sonra dava dosyasına sunulması gerekir. Diğer yandan Avukatlık Kanunun 27. maddesi gereğince Baro pulu bulunmayan vekaletnamelerin işleme konulması mümkün değildir. Yine bir avukata vekaletname verilmiş olması, onu mutlaka bu görevi kabul ettiği anlamına gelmez.
 Her ne kadar dayanak vekaletname davalı tarafından delil olarak dosyaya sunulabilir ise de bu sunum, davada davacının temsiline imkan verecek nitelikte değildir.Bilindiği üzere davadan feragat, HMK 307. maddesine göre davaya kendiliğinden son veren bir taraf işlemidir ve kesin hükmün sonuçlarını doğurur. Davadan feragat beyanı bizzat davacı asil tarafından yapılabileceği gibi, buna ilişkin özel yetkisinin bulunması koşulu ile vekili tarafından da yapılabilir. Eldeki davada davadan feragat beyanı, davacı asil tarafından değil, davacıyı bu davada temsil etmekte bulunan avukatı tarafından yapılmış ise de, feragat tarihi itibariyle dava dosyasına sunulu vekaletnameye göre, davacı ile olan vekalet ilişkisi vekaletin süreli olması ve vekalet süresinin de dolması nedeniyle sona ermiş bulunmaktadır. Her ne kadar davadan feragat dilekçesinin dosyaya gönderildiği tarih itibariyle feragat dilekçesini gönderen avukatın vekalet görevi ve yetkisi son bulmuş ise de feragat dilekçesinin doğuracağı hukuki sonuçlar dikkate alındığında mahkemece yapılan işlem eksik kalmıştır.

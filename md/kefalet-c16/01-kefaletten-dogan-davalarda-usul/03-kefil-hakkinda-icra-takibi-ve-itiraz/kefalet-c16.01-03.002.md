@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2018/11435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467855000)
+
 Davacı; davalı kirayaveren ile dava dışı ... Gıda.Ltd.Şti. arasında 01.04.2013 başlangıç tarihli bir yıl süreli kira sözleşmesinde kendisinin müşterek müteselsil kefil olduğunu, kendisi hakkında sorumlu olmadığı dönemlere ilişkin icra takipleri başlatıldığını, süresinde itiraz edilmediği için icra takiplerinin kesinleştiğini, icra takipleri yönünden borçlu olmadığının tespiti ve kötü niyet tazminatının tahsilini talep etmiş, yargılama sırasında icra dosyasına ödeme yapıldığını belirterek ödenen miktarın faiziyle istirdadını istemiştir.
 
 …
@@ -30,6 +32,8 @@ Davacı; davalı kirayaveren ile dava dışı ... Gıda.Ltd.Şti. arasında 01.0
 Yukarıda birinci bendde açıklanan nedenlerle davalı tarafın temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün HUMK'nun 428.
 
 ## Yargıtay 13. HD 2018/2095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412469700)
 
 Davacılar, davalı banka ile tüketici kredisi sözleşmesi imzalandığını, kullanılan kredi için ipotek verildiğini, davalı banka tarafından ... 12.İcra Müdürlüğü'nün 2010/8911 sayılı dosyasında ipoteğin paraya çevrilmesi yoluyla ilamsız takibe başlatıldığını, ayrıca ... 12.İcra Müdürlüğünün 2010/8913 Esas, yenileme ile 2012/475 Esas sayılı dosyasında ilamsız takip başlatıldığını, tüketici kanununa göre tüketici kredilerindeki kefaletin adi kefalet sayılmasına rağmen asıl borçlu hakkında aciz vesikası alınmadan kefil ... hakkında takibe geçildiğini, davalının yasanın emredici hükümlerine aykırı davranarak ipotekle garanti altına alınan alacak için ilamsız takip yoluyla icra takibi yaptığını ileri sürerek, takibin iptaline karar verilmesini istemiştir.
 
@@ -46,6 +50,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan kararın 
 
 ## Yargıtay 19. HD 2018/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409367600)
+
 Davalı vekili, davalının dava dışı ... Aydınlatma Ltd.
 
 …
@@ -60,6 +66,8 @@ Ayrıca davalı hakkında yapılan takipte ipoteğin paraya çevrilmesi yoluyla 
 SONUÇ : Yukarıda açıklanan sebeplerle hükmün davalı lehine BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/3968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358473600)
 
 Davacı vekili, davalıların 15/02/2010 tarihli sözleşme ile kiracı olduklarını, sözleşmedeki artış şartına göre kira bedelinin 2012 yılı için 6.062,50 TL, 2013 yılı kira dönemi için 7.578,12 TL olduğunu, kira bedellerinin bazı aylar ödenmediğini, bazı aylar eksik ödendiğini, kira alacağının tahsili için yapılan icra takibine davalıların itirazlarının haksız olduğunu belirterek itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -79,6 +87,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı ve davalının s
 
 ## Yargıtay 19. HD 2017/1056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393415000)
+
 Davalı vekili, müvekkilinin babası ...'ın 18.03.2013 tarihinde 15.000,00-TL'lik taksitli kredisine kefil olduğunu,müvekkilinin ...'ın tüm borçlarından sorumlu olmadığını,bu nedenle 15.000,00-TL'lik kredinin bakiye miktarını kabul ettiğini,bir kısım taksitlerin ödendiğini,borcun takip miktarındaki kadar olmadığını,faiz oranlarının fahiş olduğunu ileri sürerek davanın reddini istemiştir.
 
 Mahkemece, alınan bilirkişi raporuna göre davacı bankanın taksitli ticari krediden dolayı takip tarihi itibariyle 7.368,72-TL'si asıl alacak olmak üzere toplam 7.550,05-TL alacaklı olduğu,davalı ... 'ın kabulünde olan toplam 8.374,20-TL'nin tespit olunan 7.550,05-TL banka alacağından fazla olduğundan bu alacak için itirazın iptaline karar verilmesinin talep olunamayacağı,dava konusu ticari kredili mevduat kredisi borcunun davalının kefalet imzası bulunmayan sözleşmelerden doğduğu ve bundan dolayı sorumlu tutulamayacağı belirtilerek davanın reddine karar verilmiş, hüküm davacı vekilince süresinde temyiz edilmiştir.
@@ -88,6 +98,8 @@ Dava kredi sözleşmesinden kaynaklanan alacağın kefilden tahsili istemiyle ba
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/1035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/317896600)
 
 Yargıtay 6. Hukuk Dairesince “Hükme esas alınan 20.10.2007 başlangıç tarihli ve 5 yıl süreli tripleks villaya ait kira sözleşmesinde kiraya veren ...A.Ş. ve kiracı ... A.Ş. olarak düzenlenmiş davacı ... sözleşmeyi kiracı şirketin temsilcisi ve kefil olarak imzalamıştır. Davalı kiraya veren ...7.İcra Müdürlüğünün 2009/12 esas sayılı takip dosyasında kiracı şirket ve kefil hakkında takip başlatmıştır. Ödeme emri tebliği üzerine kiracı şirket süresinde itiraz ederek takibi durdurmuş, kefil ... ise süresinde takibe itiraz etmediğinden hakkındaki takip kesinleşmiştir. Dava dışı şirketin itirazı üzerine kiraya veren alacaklı ...6.Asliye Ticaret Mahkemesinde, 2010/68 Esas sayılı itirazın iptali davasını açmış yapılan yargılama sonucunda mahkemece kira sözleşmesinin davalılar adına aynı kişi tarafından imzalandığı, kiracı olarak görünen şirketin iki imza ile temsil edilmesi gerektiği, iki imzanın zorunlu olduğu, sözleşmede ise tek imzanın bulunduğu gerekçesiyle şirket yönünden davanın esastan, davacı ... yönünden ise dava şartı yokluğundan reddedildiği bu kararın Yargıtay 6.Hukuk Dairesinin 20.09.2012 tarih ve 2012/12957-12002 E.K.sayılı ilamı ile onanarak kesinleştiği anlaşılmaktadır.
 Uyuşmazlık sözleşmedeki kiracının kim olduğu noktasında toplanmaktadır. Kesinleşen yukarıda tarih ve numarası belirtilen karara göre sözleşmedeki imzanın davacı ...’e ait olduğu kabul edilmektedir. Öte yandan davacı ... 13.05.2014 tarihli oturumda kiralananın şirket adına kiralanması amacıyla evi bir kez gördüğünü ve tek imza ile sözleşmeyi imzaladığını, ancak çift imza ile temsil edildiğini, kiralanan üzerinde hacizler bulunduğundan kiralananın kiralanmasından vazgeçildiğini beyan etmiş ve kira sözleşmesini kiracı ve kefil olarak imzaladığını kabul etmiştir. Bu durumda sözleşmede imzası bulunan davacı ...'in imza sahibinin şahsi sorumluluğu gereğince kiracı olduğunun kabulü gerekir.
@@ -100,6 +112,8 @@ Her ne kadar mahkeme, 28.06.2016 tarihli yeni kararında dava konusu taşınmaz�
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/6213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213324500)
 
 Davacı vekili, müvekkili banka ile dava dışı asıl borçlu ... arasında akdedilen 05/03/2012 tarihli genel kredi sözleşmesine istinaden kredili mevduat hesabının kullandırıldığını, davalının bu sözleşmeye kefil olduğunu, borcun ödenmemesi üzerine girişilen icra takibinin davalının itirazı üzerine durduğunu ileri sürerek, itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -115,6 +129,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/6196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232164700)
+
 Mahkemece,davalıların yetki itirazı reddedilerek, benimsenen bilirkişi raporuna göre B.K.
 
 …
@@ -126,6 +142,8 @@ Dava genel kredi sözleşmesi nedeni ile asıl borçlu ve kefiller aleyhine baş
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/4588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225248400)
 
 Dava, kira sözleşmesinden kaynaklanan alacağın tahsili aacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -144,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100
 
 ## Yargıtay 11. HD 2016/1661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216203900)
+
 Mahkemece tüm dosya kapsamına göre; ihtiyati hacize konu alacağın miktarı ve günümüz şartlarında alım gücü göz önünde bulundurulduğunda, borç miktarı için borçlular tarafından mal varlığının kaçırılarak alacağın tahsilinin imkansız hale getirileceğine ilişkin iddianın yanında somut delil sunulmadığı, bunun yanında, ihtiyati haciz talebine konu borcun başkaca müşterek müteselsil kefiller tarafından ipotek ve rehin verilmek suretiyle teminat altına alındığı görülmekle, teminat altına alınmış alacak hakkında ihtiyati haciz talep edilemeyeceği gerekçesiyle talebin reddine karar verilmiştir.
 
 …
@@ -154,6 +174,8 @@ Bu durumda mahkemece; öncelikle taraflar arasındaki genel kredi sözleşmesi v
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen (alacaklı) vekilinin temyiz itirazının kabulü ile kararın ihtiyati haciz isteyen (alacaklı) yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/1149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209004100)
 
 Takibe dayanak yapılan ve hükme esas alınan 1.1.2006 başlangıç tarihli ve altı yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davalı ... sözleşmeyi müteselsil kefil olarak imzalamıştır. Davacı 5.5.2014 tarihinde başlattığı icra takibi ile davalı kiracı ve kefil hakkında, 2013 yılı yıllık kirası ile 2014 yılı ocak ay kirası 3.033 Avro karşılığı 9,181.19 TL'nin tahsili için takip yapmış davalı borçlunun süresinde yaptığı itiraz üzerine iş bu dava açılmıştır. TBK 583. maddesi (BK. 484.) hükmüne göre kefaletin geçerli olabilmesi için kefalet süresinin ve kefilin sorumlu olacağı miktarın sözleşmede gösterilmesi gerekir. Kefalet süresinin ve kefilin sorumlu olacağı azami tutarın gösterilmemesi halinde kefalet ancak kira sözleşmesinde kararlaştırılan kira süresi için geçerlidir. Öte yandan davalının kefaleti, TBK.nun 600. maddesi uyarınca sınırlı süreli bir kefalet olup anılan yasa hükmünde belirtildiği üzere, kefalet süresinin sonunda kefil borcundan kurtulur (BK.nun 493. maddesine göre de kefalet süresinin bitiminden itibaren bir ay sonra kefalet borcundan kurtulur).
 Davacının dayandığı kira sözleşmesinde de kefilin sorumlu olduğu süre ve kefalet miktarı açıkça kararlaştırılmadığına göre; 1.1.2013 tarihinden sonra yenilenen döneme ait kira parasından kefilin sorumlu tutulması doğru değildir.
@@ -166,11 +188,15 @@ SONUÇ Yukarıda bir nolu bentte açıklanan nedenle kiracı hakkında verilen k
 
 ## Yargıtay 12. HD 2015/29828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404738800)
+
 6098 sayılı Türk Borçlar Kanunu'nun 585. maddesinde yer alan yasal düzenlemeye göre, adi kefalette alacaklı, asıl borçluya başvurmadıkça, kefil aleyhine takip yapamaz. Ancak belirtilen yasa maddesinde sayılan hallerin varlığı halinde doğrudan doğruya kefile başvurulabilir.
 
 Somut olayda, alacaklının, düzenleyeni ..., kefili borçlu ... ve lehtarı ... Taşımacılık” olan ve 45.788TL paranın 30.12.2009 tarihinde ödeneceğine dair matbu bono kullanılarak oluşturulmuş ve keşide tarihi bulunmayan adi yazılı belgeye dayalı olarak takip yapıldığı, bu belgede borçlu ...'in kefil sıfatıyla imzasının bulunduğu ve kefaletin adi kefalet niteliğinde olduğu, belgenin asıl borçlusu ...'dan senet bedelinin tahsili istemi semeresiz kalmadan, kefil ... aleyhine takip yapılamayacağı gibi, takip dayanağı senedin lehtarının ... Taşımacılık” olduğu, lehtar kısmındaki bu ibarenin, lehtarın alacaklı şirket olduğu anlamını taşımadığı ve dolayısıyla alacaklı lehine verilmiş bir kefalet de bulunmadığına göre, itirazın kaldırılması isteminin reddine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/13229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174792800)
 
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, asıl borçlu ... ile icra kefili olan eşi ...'ın icra mahkemesine başvurarak, diğer şikayetleri yanında ödeme emrinin usulsüz tebliğ edildiğini, icra kefiline örnek (4-5) nolu icra emri çıkartılması gerekirken, örnek (10) nolu ödeme emri gönderildiğinden yapılan işlemin usulsüz olduğunu ileri sürdükleri, ayrıca icra kefilliği işleminin de iptalini talep ettikleri, mahkemece, süresinde olmadığı gerekçesiyle tüm istemlerin reddine karar verildiği görülmüştür.
 
@@ -181,6 +207,8 @@ Dairemizin 08/05/2014 tarih ve 2014/10685 E.-2014/13708 K. sayılı bozma ilamı
 SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2015/11357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124275700)
 
 Mahkemece, dosya üzerinden yapılan inceleme neticesinde, ihtiyati haciz isteminin kredi sözleşmelerine dayandığı, alacaklı bankanın bu sözleşmelerden doğan alacaklarının ödenmemesi üzerine borçlulara ihtarname tebliğ edildiği, her ne kadar istekçi vekili borçlu şirketin 46.170,62 TL'sindan, diğer borçluların ise 250.474,60 TL'sindan sorumlu olmak üzere toplam 296.645,22 TL alacakları karşılığında ihtiyati haciz talebinde bulunmuş ise de; 762.500,00 TL'sının teminat altına alındığını İ.İ.K'nın 257.maddesinde rehinle teminat altına alınmayan borcun ihtiyaten haczettirilebileceğinin hüküm altına alındığı gerekçesiyle talep eden vekilinin talebinin kısmen kabulü ile, toplam alacak miktarından teminat altına alınan miktar olan 762.500,00 TL düşüldükten sonra kalan 45.870,62 TL alacak karşılığında borçluların menkul ve gayrimenkul malları ile üçüncü kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verilmiştir.
 
@@ -197,6 +225,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz talep eden vek
 …
 
 ## Yargıtay 13. HD 2015/10693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177127300)
 
 Davacı, dava dışı asıl borçlu ...’ın davalı banka ile düzenlediği tüketici kredisine kefil sıfatıyla imzaladığını, taksitlerin ödenmemesi üzerine davalı banka tarafından kefil sıfatı nedeniyle kendisi aleyhine icra takibi yapıldığını, alacağın asıl borçluya başvurulmadan kendisinden istenemeyeceğini ileri sürerek, borçlu bulunmadığının tespitine ve %40 kötü niyet tazminatına karar verilmesini istemiştir.
 

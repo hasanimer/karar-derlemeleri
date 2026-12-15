@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794748600)
+
 4\.
 
 …
@@ -42,6 +44,8 @@ Davalı Kurum vekilinin temyiz itirazlarının kabulü ile direnme kararının �
 
 ## Yargıtay HGK 2022/50 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768398200)
+
 İcra mahkemesi, şikâyeti incelerken bilirkişiye başvurabilir ve gerekli ise keşif yapabilir. HMK’nın “Bilirkişiye başvurulmasını gerektiren hâller” başlıklı 266. maddesinin 1. fıkrası; “Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Ancak genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukukî bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz. Hukuk öğrenimi görmüş kişiler, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu belgelendirmedikçe, bilirkişi olarak görevlendirilemez.” düzenlemesini içermektedir. Benzer bir düzenleme 24.11.2016 tarihinde yürürlüğe giren 6754 sayılı Bilirkişilik Kanunu’nun 3. maddesinin 3. fıkrasında yer almaktadır.
 
 Somut olayda; alacaklı ... Reklam Turizm San. ve Tic. A.Ş. tarafından borçlu ... Tekstil San. ve Tic. A.Ş. aleyhine başlatılan genel haciz yolu ile ilamsız takipte, ... adresinde 19.11.2014 tarihinde haciz işlemi yapıldığı, haciz tutanağında fabrikanın gezildiği, 600 adet dokuma tarağının haczedilerek muhafaza altına alındığı ve yediemin deposuna götürüldüğünün belirtildiği, şikâyetçi üçüncü kişi vekilinin icra mahkemesine başvurarak hacze konu menkullerin mütemmim cüz/teferruat niteliğinde olduğundan müvekkili bankanın ipoteği kapsamında olduğunu, menkullerin taşınmazlardan ayrı olarak haczinin ve satışının mümkün olmadığını ileri sürerek 600 adet dokuma tarağı üzerindeki haczin kaldırılmasını talep ettiği, icra mahkemesince dokuma taraklarının bulunduğu yediemin deposunda keşif yapılarak, alınan bilirkişi raporuna göre hüküm kurulduğu görülmektedir.
@@ -51,6 +55,8 @@ Somut olayda; alacaklı ... Reklam Turizm San. ve Tic. A.Ş. tarafından borçlu
 Şikâyetçi üçüncü kişi vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/1149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709936600)
 
 Davacı vekili dava dilekçesinde; kırmızı ışık yandığı hâlde kavşaktan geçen davalının aracının müvekkilinin iki yolcu ile seyir hâlinde olan ticari taksisine çarptığını, kazanın davalı tarafın kusurundan kaynaklandığını, Ankara 11. Sulh Hukuk Mahkemesinin 2011/291 D.
 
@@ -73,6 +79,8 @@ Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2021/835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688920100)
+
 Davacı vekili; müvekkili şirketin sigortalısı...Finansal Kiralama A.Ş.'ye ait makinenin Çin'den Nazilli'de bulunan fabrika sahasına sağlam olarak getirildiğini, makinenin fabrika montaj yerine taşınması için davalı ile anlaşma yapıldığını, makinenin davalıya ait vinç yardımıyla indirilirken düşmesi nedeniyle hasara uğradığını, olay neticesinde tespit edilen 549.925 USD hasar bedelinin sigortalısına ibraname karşılığı ödendiğini, müteselsil sorumluluk esaslarına göre halefiyet ilkesi gereğince rücuen tazminat haklarının olduğunu ileri sürerek sigortalıya ödenen 549.925 USD'nin ödeme tarihindeki TL karşılığı olan 1.062.000TL'nin 14.12.2012 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -88,6 +96,8 @@ Bu durumda mahkemece, davalı tarafından kusursuz olduğunun savunulması ve da
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685296200)
 
 Davacı ... San.
 
@@ -110,6 +120,8 @@ Davalı ... Güvenlik Kurumu Başkanlığı vekilinin temyiz itirazlarının kab
 
 ## Yargıtay HGK 2021/735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686453100)
+
 Davacı vekili; müvekkili tarafından Slovenya'ya ihraç edilmek üzere davalının ... Havalimanındaki antreposuna gümrük belge ve beyannamelerinde miktarı yazılı emtianın fatura karşılığı teslim edildiğini, ancak havaalanında çıkan yangının davalının antreposuna sirayet etmesi nedeniyle müvekkiline ait malların da yanarak zayi olduğunu, bugüne kadar müvekkilinin zararının tazmin edilmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 7.919,25 Euro karşılığı 15.718TL’nin 24.05.2006 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -125,6 +137,8 @@ Bu itibarla mahkemece dava konusu uyuşmazlığın sadece hâkimin hukukî bilgi
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685380000)
 
 Davacı vekili dava dilekçesinde; davalı ile imzalanan 21.01.2014 tarihli sözleşme hükümleri yerine getirilmesine rağmen davalının bakiye ... bedelini ödemediğini, bunun üzerine davalı aleyhine icra takibi başlatıldığını, davalının haksız olarak borca ve fer’ilerine itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına ve %20'den az olmamak üzere icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -148,6 +162,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686562100)
+
 Davacı vekili dava dilekçesinde; davalının yüklenicisi olduğu bina ve villa inşaatlarında tesisat ve montaj işlerinin yapılması için davalı şirket adına yetkilisi ... ile 28.09.2007 tarihinde imzalanan sözleşmede imalat işçilik bedellerinin belirlendiğini, müvekkilinin sözleşme dışı ilâve işler de dahil tüm imalatları yaparak işi teslim ettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla davalının inşaatlarında gerçekleştirilen tesisat, montaj ve ek işlerin bedeli olarak şimdilik 208.660TL alacağın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -163,6 +179,8 @@ Dosya kapsamında bulunan delil ve belgelerden 2008 yılında işe başlayan dav
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan genişletilmiş gerekçe ve Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646422200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 18.04.2011 tarihinde davalı şirketten Mercedes Benz marka Sprinter model aracı 79.750TL’ye satın aldığını, aracın 2 yıl garantili olarak satıldığını ve 22.04.2011 tarihinde trafiğe çıktığını, aracın ilk 20.000 km bakımından sonra yağ ikaz lambasının yandığını ve 21.500 km’de uyarı verdiğini, servis kontrolünde yağa mazot karıştığı için yağ artışı gerçekleştiğinin ve araçtan yağ salındığının belirlendiğini, araçtaki yağ sorunu nedeniyle 07.04.2012, 09.07.2012, 11.07.2012 ve 31.07.2012 tarihlerinde servise alındığını, yağ sorununun sürekli tekrar ettiğini, her seferinde davalı tarafından geçici çözümler üretildiğini, Antalya 3. Sulh Hukuk Mahkemesinin 2013/1 D.
 
@@ -185,6 +203,8 @@ Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ve feri müdahil v
 
 ## Yargıtay HGK 2020/905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638625800)
+
 Davacı vekili 25.03.2013 harç tarihli dava dilekçesinde; müvekkiline ait ve davalı şirkete Kasko Sigorta Sözleşmesi ile sigortalanan aracın trafik kazası sonucu tam hasar görerek hurdaya ayrıldığını, hasar talebinin davalı şirketçe poliçe teminatı kapsamı dışında olduğu gerekçesiyle reddedildiğini, ekspertiz incelemesi sonucunda müvekkilinin aracına ait hasar miktarı belirlenmiş ise de, yazılı ve sözlü yapılan tüm taleplere rağmen ekspertiz raporunun kendilerine verilmediğini, davayı belirsiz alacak davası şeklinde açtıklarını ileri sürerek fazlaya ilişkin talep ve dava hakkı saklı kalmak kaydıyla şimdilik 100,00TL hasar bedelinin 17.06.2011 tarihinden itibaren işleyecek ticari temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -205,6 +225,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2020/867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638558800)
+
 Davacı vekili 25.04.2013 tarihli dava dilekçesinde; müvekkili şirkete Kasko Sigortası ile sigortalanan aracın, davalı adına kayıtlı olan aracın ters şeritten ve kontrolsüz şekilde Batı Garajına girmek istemesi neticesinde direksiyon hâkimiyetini kaybederek duvara çarpmasına ve yaralamalı trafik kazasının meydana gelmesine neden olduğunu, davalının aracının hızını azaltmayıp şerit ihlali yapması nedeniyle tamamen kusurlu olduğunu ileri sürerek hasar nedeniyle sigortalısına ödenen 29.701,00TL tazminatın ödeme tarihi olan 13.12.2011 tarihinden itibaren işleyecek ticari avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -222,6 +244,8 @@ Dava, Kasko sigorta sözleşmesinden kaynaklanan rücuen tazminat istemine iliş
 Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2020/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602235500)
 
 3\.
 
@@ -242,6 +266,8 @@ Bu nedenle talebin teminat içinde olduğu hususu kabul edilerek 6100 sayılı H
 ve benimsenen bilirkişi raporuna dayanılarak olayda sigortalı araç sahibi davacının iyi niyet kurallarına aykırı olarak önceden başka yerde ve ağır bir şekilde hasarlanmış olduğu anlaşılan araçtaki zararı, kurgulanmış bir kaza görüntüsü oluşturarak rizikonun yeni gerçekleştiği iddiasıyla, sigortacısından tazmin yoluna başvurduğu, ihbar yanlışlığının teminat dışı olan rizikoyu kasten gizlemeye ve sigortacının rücu hakkını önlemeye yönelik olduğu, davalı sigortacının savunmalarının, yani hasarın ihbar edilen riziko sonucunda oluşmadığı itirazlarının doğrulanmış bulunduğu, rizikonun; dolayısıyla zararın teminat dışı kaldığı iddiasının kanıtlanmış olduğunun kabul edilmesinin gerektiği, her iki aracın davacıya ait olması karşısında öndeki römorkuna zarar verilen araçla ilgili az miktarda bulunan hasar bedelini dava dışı sigortacının poliçe kapsamında ödemiş olmasının davaya bir etkisinin olmayacağı, dinlenen tanıkların çarpışma anını görmedikleri için araçların kaza yapmış haldeki durumları ile ilgili beyanlarının da iddiaların ispatı için yeterli görülmediği gerekçesiyle davanın reddine karar verilmiş; hükmün davacı vekilince temyizi üzerine Özel Dairece; davalı ... şirketinin …
 
 ## Yargıtay HGK 2020/205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602260100)
 
 4\.
 

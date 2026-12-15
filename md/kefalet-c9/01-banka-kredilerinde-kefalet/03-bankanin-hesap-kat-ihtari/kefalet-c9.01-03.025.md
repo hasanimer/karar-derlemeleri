@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2024/820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037401400)
+
 Davalı tarafından verilen istinaf dilekçesi ile; asıl borçlunun kendi bilgisi dışında kefilliğini kullanarak adına borç tahakkuk ettirdiğini, bilirkişi raporunun hatalı olduğunu, mağduriyetinin göz önünde bulundurulmasını, ilk derece mahkemesi kararının kaldırılmasını beyan etmiştir.
 
 …
@@ -47,6 +49,8 @@ Taraflar arasında akdedilen sözleşmede asıl borçlu şirketin ve kefillerin 
 
 ## İstanbul BAM 14. HD 2024/788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032022000)
+
 Dava, İİK'nın 67. maddesi uyarınca, genel kredi sözleşmesinden kaynaklanan banka alacağının asıl borçlu ve müteselsil kefillerden tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali ve icra inkâr tazminatının tahsili taleplerine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Dosya kapsamında bulunan İstanbul ...İcra Müdürlüğünün ...
 Esas sayılı icra dosyasının incelenmesinde; davacı takip alacaklısı tarafından davalı takip borçlusu aleyhine ... no'lu kredi için 865.299,19 TL ana para (temerrüt faiz oranı %49.20'dir), 103.749,67 TL işlemiş %24,60 akdi faiz (21/05/2019- 02/09/2019) 5.187,48 TL %5 BSMV toplamı 974.236,34 TL; ... no'lu kredi için 1.694.483,84 TL ana para (temerrüt faiz oranı %52,80'dir), 258.824,27 TL işlemiş %26,40 akdi faiz (21/05/2019-02/09/2019), 12.941,22 TL %5 BSMV toplamı 1.966.249,33 TL ; ... no'lu kredi için 2.261658,25 TL ana para (temerrüt faiz oranı %52,80'dir), 345.456,76 işlemiş %26.40 akdi faiz (21/05/2019-02/09/2019), 17.272,83 TL %5 BSMV toplamı, 394,99 TL ihtarname masrafı olmak üzere toplam 2.624.782,83 TL olmak üzere toplam 5.565.268,50 TL alacak yönünden 02.09.2019 tarihinde icra takibi başlatıldığı, takip dayanağı olarak kredi sözleşmeleri, ihtarnamelerin gösterildiği, davalı tarafından verilen itiraz dilekçesi ile borcun tamamına ve ferilerine itiraz edildiği, itiraz üzerine takibin durduğu anlaşılmaktadır.
 Dava, genel kredi sözleşmesinden kaynaklanan banka alacağının tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali istemine ilişkin olup, davacı taraf genel kredi sözleşmeleri nedeniyle davalı asıl borçlu ve davalı müteselsil kefillerden alacağı bulunduğunu ileri sürmüş, davalılar borçları bulunmadığını savunmuştur. Dosya kapsamında bulunan belgelerin incelenmesinden; davacı ile davalı asıl borçlu ...
@@ -59,6 +63,8 @@ Davacı vekili, davalıların kullandığı kredilere ilişkin ödeme planların
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2024/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040653600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili hakkında ... Şubesi tarafından Ankara 2.İcra Müdürlüğü'nün 2008/19269 sayılı dosyası ile icra takibi yapıldığını, daha sora alacağın ... AŞ'ye devredildiğini, takibin yenilenerek 2013/6892 sayısını aldığını, müvekkilinin 07/10/2013 tarihli muhtıra tebliği suretiyle takipten haberdar olduğunu, alacağın dava dışı borçlu ...
 
@@ -79,6 +85,8 @@ Buna göre, takip konusu alacağın kredili mevduat hesabından kaynaklandığı
 
 ## İstanbul BAM 43. HD 2024/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038074800)
+
 …
 
 : Dava, genel kredi sözleşmesi kapsamında kullandırılan krediden kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır. Davacı temlik veren ... Bank tarafından, davalı borçlular ile dava dışı ... ve ... Teks. San.Tic.Ve Mağ. A.Ş. hakkında, İstanbul ...İcra Müdürlüğü'nün ... esas sayılı takip dosyasında "kredi sözleşmesi " sebebine dayalı olarak 5.448.279,59 TL asıl alacak ve bu alacağa takip tarihinden itibaren işleyecek temerrüt faizi, %5 faizin gider vergisi ile birlikte ayrıca 913.070,00 TL gayrinakdi alacak ile tahsili istemiyle 21.11.2011 tarihli takip talebi ile ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur. Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. Davalı tarafça temerrüde düşürülmedikleri ve borcun olmadığı savunulmuştur.İstinafa gelen uyuşmazlık temelde, genel kredi sözleşmesi nedeniyle düzenlenen kat ihtarındaki asıl alacak miktarının yerinde olup olmadığı, gayrinakdi kredi alacağından davalıların sorumlu olup olmadıkları noktasındadır.Dosya kapsamındaki delillere göre davacı banka ile davalı ... San. ve Tic.
@@ -92,6 +100,8 @@ Davalı kefillerin kefalet limitleri (temerrüt tarihinde 1 USD =1,8424 TL esas 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044036000)
 
 …
 
@@ -107,6 +117,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2024/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027314700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... tüzel kişilik perdesinin aralanarak davalı ...Ş'nin diğer davalı ...
 
 …
@@ -119,6 +131,8 @@ borçlardan ve kaynağı ne olursa olsun sorumluluklardan kurtulmak için bir ar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2024/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036800500)
 
 Davacı vekili dava dilekçesinde özetle; davacının ... Şubesi ile .... Hizm.
 
@@ -140,6 +154,8 @@ Noterliğinin 06/09/2017 tarihli ... yevmiye nolu ihtarnamesinde kredi kartında
 Somut olayda, kat ihtarnamesinde bakiye kredi borcu davalılardan TL cinsinden talep edilmişse de, banka ile asıl borçlu şirket arasında ......... tarihinde ......... USD . akdedildiği, dava dışı . . ve daval kefil . .. aynı tarihte müşterek borçlu ve müteselsil kefil sıfatıyla ...... USD kefalet limiti ile ..... imza attıkları, ......... tarihinde ..... USD limit artırımı yapılarak ........ toplam limiti ....... USD'ye çıkarıldığı, davalı kefil . ........ ve . . ........ USD kefalet fimiti ile dava dışı .uf ... müşterek borçlu ve müteselsil kefil sıfatıyla ...... dahil oldukları görülmüştür. Yine Banka ile asıl şirket arasında........... limit ile . . ..... USD limit ile ....... tarihinde . .........akdedilmiştir. Diğer yandan kat ihtarnamesine konu .-.. taksitli ticari kredi kalemi ile ...-.. .. kredisinin dövize endeksli kredilerden olduğu, .-.. taksitli ticari kredinin taksitlerinin de dövize endeksli olduğu sabit olup, kurulan yabancı para ipoteğinin geçersizliğinden söz etmek mümkün değildir.
 
 ## İstanbul BAM 43. HD 2024/548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035309400)
 
 Noterliğinin 18.08.2014 tarih ... yevmiye numaralı ihtarnamesinde davalılara ... ve ... numaralı 2 adet borçlu cari hesap ile .., ... ve ... numaralı 3 adet gayri nakdi çek kredisi hesabı için kat ihtarı yapıldığı, ... numaralı borçlu cari hesabın 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 6.000,00 TL anapara, 229,83 TL faiz, 11,50 TL BSMV olmak üzere 6.241,33 TL alacaklı olduğu , ... numaralı borçlu cari hesabın 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 3.000,00 TL anapara, 45,06 TL faiz, 2,26 TL BSMV olmak üzere 3.047,32 TL alacaklı olduğu, ... numaralı gayri nakdi çek kredisi hesabının 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 1.120,00 TL anapara, 84,00 TL faiz, 4,20 TL BSMV olmak üzere 1.208,20 TL alacaklı; ... numaralı gayri nakdi çek kredisi hesabının 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 1.120,00 TL anapara, 42,00 TL faiz, 2,10 TL BSMV olmak üzere 1.164,10 TL alacaklı ; ... numaralı gayri nakdi çek kredisi hesabının 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 1.120,00 TL anapara, 55,44 TL faiz, 2,77 TL BSMV olmak üzere 1.178,21 TL alacaklı olduğu
 belirtilmiştir.Davacı takip alacaklısı tarafından, kredi borçlusu dava dışı şirket ve davalı kefiller hakkında, Bakırköy ... İcra Müdürlüğünün ... Esas sayılı takip dosyasında "kredi " sebebine dayalı olarak çek yasal yükümlülük bedeli ile faiz, BSMV ve masraf dahil olmak üzere toplam 38.447,81 TL üzerinden 11.09.2014 tarihinde ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. Davalılar, kefaletin geçerli olmadığını savunmuşlardır. Davalıların 12.07.2012 ve 19.07.2012 tarihli kredi sözleşmelerinde müteselsil kefil oldukları görülmekle kefalet sözleşmelerinin imzalandığı tarihte yürürlükte olan 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 583.maddesinde "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz.

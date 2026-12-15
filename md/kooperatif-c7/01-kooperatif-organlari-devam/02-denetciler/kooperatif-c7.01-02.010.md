@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2023/871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937384500)
+
 1163 Sayılı Kooperatifler Kanununun 51. maddesinde "Kanun veya anasözleşmede aykırı hüküm bulunmadıkça Genel Kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur. Kooperatifin dağılması veya diğer bir kooperatifle birleşmesi ve anasözleşmenin değiştirilmesi kararlarında fiilen kullanılan oyların 2/3'ü çoğunluğu gereklidir. Anasözleşme, bu kararların alınması için oy çoğunluğu hakkında daha ağır hükümler koyabilir." düzenlemesi yer almaktadır. Buna göre incelemeye konu 6 ve 7 numaralı kararlar 5 red oyu; 10 numaralı karar ise 4 red oyuna karşılık oy çokluğu ile kabul edilmiş olup nitelikli çoğunluk gerektirir nitelikte kararlardan da olmadığından karar nisaplarına uygun şekilde alındıkları anlaşılmıştır.
 Mahkemece, uyuşmazlık ile ilgili bilirkişi heyetinden rapor alındığı görülmüştür.Bilirkişi heyeti tarafından sunulan 27/12/2016 tarihli raporda incelemeye konu genel kurul kararları ile ilgili özet olarak; mali inceleme bölümünde belirtildiği üzere ... firmasının 2013 yılından devreden borcunun 11.150.000,00 TL, alacağının ise 293.000,00 TL olup ... firmasının 11.150.000,00 TL borcunun olmasına karşılık 293.000,00 TL tutarındaki alacak ödemesinin 2015 yılı bütçesine alınmış olmasının izaha muhtaç olduğu, ...
 
@@ -33,6 +35,8 @@ Firmasının 195-verilen avanslar hesabında 12.854.570,00 TL borcu, 320-satıc�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun yukarıda belirtilen nedenler ile KISMEN KABULÜ ile, İstanbul 8. Asliye Ticaret Mahkemesinin 2015/716 Esas, 2019/506 Karar ve 20/06/2019 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900620300)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinin davalı kooperatifin üyeleri olduklarını, 2009 ila 2017 hesap yıllarına ait yapılan 04/11/2018 tarihli kooperatif genel kurul toplantısında alınan kararların yokluk ve butlan ile malul olduklarını, şöyle ki Kooperatif yönetim kurulunca 04/11/2018 tarihinde yapılacak genel kurulun toplantı saatinin karar defterine saat 13 olarak, yine Çevre Şehircilik İl Müdürlüğüne temsilci talebinde bulunurken saat 13 olarak belirtilmesine rağmen, üyelere gönderilen toplantı çağrı kağıtlarında toplantı saatinin 10 olarak belirtildiğini, saat 10 da toplantı yerine gelen birçok üyenin toplantının 13 te yapılacağını duyunca başka programları ve işleri olduklarını ifade ederek toplantı yerini terk ettiklerini ve toplantıya katılmadıklarını, Koop.
 
@@ -61,6 +65,8 @@ kurulunun, denetim kurulunun ibrası, bilanço ve gelir gider hesaplarının ona
 Davalının Karşıyaka Asliye Ticaret Mahkemesinin 18/09/2019 tarihli 2018/664 Esas ve 2019/540 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2023/585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890337400)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın iddialarının gerçeği yansıtmadığını, davacının 2017 yılında gerçekleşen Genel Kurul için açtığı iptal davasının reddolunduğunu, davacının her sene yapılan genel kurul kararlarının iptali için dava açmayı ihtiyat haline getirdiğini, davacının dolandırıcılık suçundan yargılandığını, davacının daha önce kooperatifte yöneticilik yaptığını, yöneticiliğinin bitmesi akabinde sahte senet tanzim ederek kooperatif aleyhine takip yaptığını, kooperatif üyelerine ait 17 adet taşınmazın satışını yapmaya çalıştığını, davacının davasının haksız olduğunu, genel kurul için davacıya iadeli taahhütlü davet mektubu gönderildiğini, haksız ve hukuki mesnetten yoksun davanın reddine karar verilmesini talep ve dava etmiştir.
 
@@ -108,6 +114,8 @@ Tüm dosya kapsamına göre; dava genel kurul kararının iptaline ilişkin olma
 
 ## İzmir BAM 11. HD 2022/1879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840061700)
+
 Davalılar ..., ..., ..., ... ve ... vekili davacı tarafın iddialarının yerinde olmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -127,6 +135,8 @@ Davalı ...'un istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 mad
 
 ## İstanbul BAM 45. HD 2022/1529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854342900)
+
 Şu halde, ispat ölçüsünün düşürülmesi, tedbirin koşullarının, özellikle tedbire esas olan hakkın hüküm altına alınabilmesi için maddi hukuk kurallarında öngörülen koşul vakıaların bir kısmının incelenmeyeceği ya da üstün körü inceleneceği anlamına gelmemektedir. Zira ispat ölçüsü, incelemenin kapsamına değil, hakimdeki usuli kanaatin derecesine ilişkindir... Şüphesiz, talep eden bir ispat faaliyetinde bulunmuşsa bunu tam ispat seviyesinde aramamak gerekir; fakat tamamen ispatsız veya delile dayanmayan bir faaliyet de afaki tehlike olgusuna dayanılarak yeterli kabul edilemez (Pekcanıtez Usul, Prof. Dr.Hakan Pekcanıtez, Prof.Dr. Muhammet Özekes, Doç.Dr.Hülya Taş Korkmaz, Doç.Dr.Mine Akkan, Cilt.III, s.2476, 2477).
 Somut olayda, mahkemece, 6102 sayılı TTK'nın 449. maddesi uyarınca iptal talebine konu 20/03/2022 tarihli genel kurul toplantısının 8 no.lu gündem maddesinin yürütülmesinin geri bırakılmasına ilişkin davacıların talebi hakkında, yazılı görüşlerini bildirmeleri için kooperatif temsilcileri olarak ... ve ...'a tebligat çıkartılmış ise de; ...'un önceki dönem yönetim kurulu üyesi olduğu, 20/03/2022 tarihli genel kurulda yönetim kuruluna ... ile birlikte davacılardan ... ve ...'nun seçildiği, yani dava tarihi itibariyle ...'un yönetim kurulunda yer almadığı ancak yönetim kurulu üyesi olan ... ve ... eldeki davada hasım olduğundan, bu kişilerin görüşlerinin alınamayacağı, ...'ın ise tedbir talebine ilişkin yönetici sıfatıyla yazılı beyanda bulunmadığı, davalı ... temsilen ön inceleme duruşmasına katıldığı ve tedbir hususunda "tedbir talebinin takdirini mahkemeye bırakıyoruz" şeklinde beyan sunduğu anlaşılmıştır.
 1163 sayılı Kooperatifler Kanununun 98. maddesinin yollamasıyla, dava tarihinde yürürlükte bulunan 6102 sayılı Türk Ticaret Kanunu'nun 370. maddesinde "Esas sözleşmede aksi öngörülmemiş veya yönetim kurulu tek kişiden oluşmuyorsa temsil yetkisi çift imza ile kullanılmak üzere yönetim kuruluna aittir. Yönetim kurulu, temsil yetkisini bir veya daha fazla murahhas üyeye veya müdür olarak üçüncü kişilere devredebilir. En az bir yönetim kurulu üyesinin temsil yetkisini haiz olması şarttır." hükmü yer almaktadır.
@@ -137,6 +147,8 @@ Kooperatif ana sözleşmesinin 46. maddesi; "kooperatif adına düzenlenecek evr
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı kooperatif temsilcisi ...'ın istinaf başvurusunun KABULÜ ile İstanbul Anadolu 13. Asliye Ticaret Mahkemesi'nin 2022/282 E. (derdest) 14/09/2022 tarihli tedbir kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/1494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839910800)
 
 Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır." düzenlemesi yer almaktadır. Somut olayda, toplantıya başlanmadan önce genel kurul toplantı tutanağında yapılan tespitlere göre, yönetim kurulu tarafından 1163 Sayılı Kooperatifler Kanununun 26. maddesindeki niteliklere ve ortaklar kayıt defterindeki kayıtlara uygunluğu onaylanıp hazırlanan ve ortakların incelemesine sunulan ortaklar listesinde kayıtlı 180 ortaktan 115 ortağın asaleten ve 13 ortağın vekaleten olmak üzere toplam 128 ortağın toplantıda hazır bulunduğu görülmekle buna göre az önce bahsedilen 1163 Sayılı Kooperatifler Kanunu ve kooperatif anasözleşmesi hükümlerine göre toplantı yeter sayısının mevcut olduğu anlaşılmıştır. Kooperatif anasözleşmesinin "Görüşme ve Karar Nisabı" başlıklı 33/2,3,4 fıkraları "Genel kurulda kararlar, ortaklar cetvelinde imzası bulunanların yarıdan fazlasının oyu ile alınır. Ancak kooperatifin dağılması, diğer bir kooperatifle birleşmesi veya anasözleşmede değişiklik yapılması ile ilgili kararlar ortaklar cetvelinde imzası bulunanların 2/3 çoğunluğu ile verilir.
 Sorumluluk hükümlerinin değiştirilmesine ilişkin genel kurul kararlarında 1163 Sayılı Kooperatifler Kanununun 52. maddesi hükmüne göre işlem yapılır." hükmünü içermektedir. 1163 Sayılı Kooperatifler Kanununun 51. maddesinde ise "Kanun veya anasözleşmede aykırı hüküm bulunmadıkça Genel Kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur. Kooperatifin dağılması veya diğer bir kooperatifle birleşmesi ve anasözleşmenin değiştirilmesi kararlarında fiilen kullanılan oyların 2/3'ü çoğunluğu gereklidir. Anasözleşme, bu kararların alınması için oy çoğunluğu hakkında daha ağır hükümler koyabilir." düzenlemesi yer almaktadır.
@@ -153,6 +165,8 @@ alınmıştır. Bilirkişi heyeti tarafından sunulan 20/03/2017 tarihli raporda
 A.Ş'den almış olduğu 500.000,00 USD'nin Türk Lirasına çevrilmeyen 413.966,02 USD'sinin davalı Kooperatifin döviz hesabında mevcut olduğu, toplantı ve kararlarının iptaline yönelik toplantı ve karar nisaplarının …
 
 ## İstanbul BAM 17. HD 2022/1460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840775100)
 
 Öte yandan 24/05/2015 tarihli genel kurul toplantı tutanağından anlaşılacağı üzere denetim kurulu asıl üyelerinin ... ve ... olmasına rağmen davalı ... yönünden davadan feragata ilişkin sunulan dilekçenin sadece ... tarafından verildiği görülmüştür. Bu durumda davanın dinlenebilmesi şartlarının oluşup oluşmadığı 1163 sayılı Kooperatifler Kanununun 98. maddesi yollaması ile sorumluluk doğuran eylem sebebiyle zararın meydana geldiği tarihte yürürlükte bulunan 6762 sayılı TTK'nun 341. maddesi veya 6102 sayılı TTK'nun 553. ve 555/1 maddesi hükümlerine göre değerlendirilerek ayrıca kooperatif anasözleşmesinde söz konusu davanın açılabilmesi bakımından bir hüküm bulunup bulunmadığı da araştırılarak bu hususlar açıklığa kavuşturulduktan sonra dosya kapsamında bulunan belgelere konu işlemlerin bu anlamda sıhhati de denetlenerek varılacak sonuç çerçevesinde yargılamaya devam olunması gerekir. Ayrıca davalı ...'ün Ankara 8. Sulh Hukuk Mahkemesinin 29/04/2015 tarih ve 2015/269 Esas 2015/374 Karar sayılı kararı ile hapis hali sona erinceye kadar kısıtlanarak babası ...'ün velayeti altına konulmasına karar verilmesine rağmen adı geçen davalı tarafından Ankara ...
 Noterliğinin 03/11/2004 tarih ve ... yevmiye numaralı vekaletnamesi ile Av. ...'ya verilen vekaletnamenin, hem eski tarihli olması hem de vasi tarafından kısıtlı adına verilmemesi sebebiyle usul ve yasaya uygun olup olmadığı dikkate alınmaksızın karar verilmesi doğru değildir. Bu nedenle yasal düzenlemeler dikkate alınarak bu hususun da açıklığa kavuşturulması ve eksiklik varsa giderilmesi gerekir.

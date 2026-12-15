@@ -21,11 +21,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/1070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810029900)
+
 ŞTİ'nin SGK Kayıtlarına göre 31.12.2021 tarihi itibariyle 22 işçisi olup, 28.02.2022 tarihi itibari ile çalışan işçisinin bulunmadığı, şirketin rayiç değerlere göre öz varlığının (-) 12.970.919,87 TL borca batık olduğu, ödenmiş sermayesinin tamamını yitirdiği, nakit sermaye artışı yapılacağına dair somut bir adım veya gelişmenin olmadığı, kaynak gösterilmediği, mali tablolarda taşıt, stok, demirbaş görünüyor ise de fiilen bulunmadığı, ön projede belirtilen ve en önemli kaynak olan stokların teknik bilirkişi tarafından yerinde bulunamadığı, projede tasfiyesi hedeflenen toplam borcun 26.511.212,37 TL gözüktüğü, şirketin üretim tesislerini boşalttığı, ticari faaliyetlerini düşük yoğunlukta al-sat ve aracılık faaliyetleri ile devam ettiği, ön projenin başarı şansının bulunmadığı, talep eden ...
 TİCARET LİMİTED ŞİRKETİ'nin de 31.12.2021 tarihi itibariyle 18 işçisi olup, 28.02.2022 tarihi itibari ile çalışan işçisinin bulunmadığı, şirketin rayiç değerlere göre öz varlığının (-) 4.526.488,48 TL borca batık olduğu, ödenmiş sermayesinin tamamını yitirdiği, nakit sermaye artışı yapılacağına dair somut bir adım veya gelişmenin olmadığı, kaynak gösterilmediği, mali tablolarda taşıt, stok, demirbaş görünüyor ise de fiilen bulunmadığı, ön projede belirtilen ve en önemli kaynak olan stokların teknik bilirkişi tarafından yerinde bulunamadığı, projede tasfiyesi hedeflenen toplam borcun 9.138.599,11 TL gözüktüğü, şirketin üretim tesislerini boşalttığı, ticari faaliyetlerini düşük yoğunlukta al-sat ve aracılık faaliyetleri ile devam ettiği, ön projenin başarı şansının bulunmadığı belirtilmiştir. İİK.nun 292/son maddesi uyarınca mahkemece davacı şirket yetkilisi çağrılarak dinlenmiştir.
 28.02.2018 tarihinde kabul edilip, 15 Mart 2018 tarihli Resmî Gazetede yayınlanarak yürürlüğe giren, “İcra Ve İflas Kanunu ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun'un 13 vd maddelerinde, 2004 sayılı İİK‘nun “Konkordato İle Sermaye Şirketleri ve Kooperatiflerin Uzlaşma Yoluyla Yeniden Yapılandırılması “üst başlığını taşıyan on ikinci babında değişiklikler yapılmış, İflasın ertelenmesi kaldırarak konkordato yeni bir içeriğe kavuşturulmuştur.
 
 ## İzmir BAM 14. HD 2022/943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782547200)
 
 Davacı vekili tarafından verilen dava dilekçesinde özetle;
 Davalı borçlu tarafından müvekkili aleyhine Aliağa İcra Müdürlüğü 2002/1125 sayılı dosya ile ilamsız takip başlattığını, işlemiş faizi ile birlikte toplam 182.093,40 TL alacak talebinde bulunulduğunu, müvekkilinin borca itiraz ettiğini, Aliağa Asliye Hukuk Mahkemesi 2002/ 4921 E sayılı dosya ile itirazın iptali davası açıldığını, müvekkilinin itirazının iptaline karar verildiğini, kararın Yargıtayca bozulduğunu, Bozma kararı üzerine davaya, aym mahkemece 2006/ 335 Esas sayısını üzerinden devam edilmiş ve bu defa mahkemece 31.03.2011 tarihinde 2011/ 166 sayılı kararında hem davalı borçlunun hem de dava dışı 'in müvekkilinden ayrı ayrı 41.879,40 TL şar alacaklı olduğuna hükmedildiğini, davalı borçlu lehine olacak şekilde Aliağa İcra Müdürlüğü 2002/1125 sayılı dosyasına müvekkili tarafından yapılan itirazın 41.879,40 TL kısmının itirazın iptaline karar verildiğini, mahkeme kararının onandığını, müvekkilinin karar düzeltme yoluna gittiğini, karar düzeltme yolunun icra dosyasına etki etmediğini, onama kararı sonucu icra müdürlüğünce haczedilen kooperatif adına kayıtlı taşınmazların satışının talep edildiğini, taşınmazların gerçek mülkiyetinin kooperatif üyelerine ait olduğundan,
@@ -64,6 +68,8 @@ Davacı vekilinin ilk derece mahkemesine sunduğu dava dilekçesinde, ihyasını
 
 ## İzmir BAM 11. HD 2022/712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754706100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia ve tüm dosya kapsamına göre, ihyası istenen şirketin 12.08.2014 tarihinde sicilden silindiği, kararın 18.08.2014 tarihinde ticaret sicil gazetesinde ilan edildiği, ilan tarihi ile dava tarihi olan 10.06.2021 arasında TTK'nın geçici 7/15. maddesinde öngörülen 5 yıllık hak düşürücü sürenin geçtiği, hak düşünücü süre nedeniyle ilgili tebliğin 5/1-d bendi uyarınca usulünce teligat yapılıp yapılmadığının incelenemeyeceği gerekçesiyle davanın hak düşürücü süre nedeniyle reddine karar verilmiştir.
 
 …
@@ -78,6 +84,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile İzmir 5. Asliye Ticaret Mah
 
 ## İstanbul BAM 17. HD 2022/516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752800900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; bilirkişi heyetinde yer alan ayrık rapora göre kooperatifin tahakkuk eden vergi borcuna karşı mahkemeler nezdinde itiraz etmesinin yasal hakkı olduğu, yasal hakkı kullanan yönetim kurulu üyelerinin bu sebeple kooperatifi zarara uğrattığından söz edilemeyeceği, bu kalem kapsamında kooperatifin zarara uğradığı hususunda somut bir tespitin bulunmadığı; alımı yapılmayan ve kullanılmayan kereste malzemelerine ilişkin olduğu ileri sürülen faturaların kooperatif içerisinde yer alan cami için alınan malzemeler olduğu; çit ve asfalt yapımı gibi fahiş bedellerle mal ve hizmet alındığı iddiası ile ilgili somut delil bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -86,6 +94,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile İzmir 5. Asliye Ticaret Mah
 Diğer taraftan bu davada davalıların sorumluluğu yoluna gidilebilmesi için, kooperatifin somut olarak uğradığı zararın ispat edilmesi gerekmektedir. Somut olayda, davalıların kusurlu olduklarının kesin olarak ispat edilemediği, davalıların tahakkuk eden vergiyi ödemek yerine kooperatif lehine yasal yollara başvurma haklarını kullandığı, yasal hakkı kullanan yönetim kurulu üyelerinin bu sebeple kooperatifi zarara uğrattığından söz edilemeyeceği, yasal yollara başvurulmadan doğrudan ödeme yapılması halinde kooperatifin daha karlı hale geçeceğine ilişkin bir delil bulunmadığı; alınan bir kısım malzemelerin kullanılmadığı ve/veya fahiş mal ve hizmet alımı ile kooperatifin zarara uğratıldığı iddiasının ispatlanamadığı, bu kalemler yönünden zararın somut olarak ortaya konulamadığı anlaşıldığından mahkemece davanın reddine karar verilmesinde isabetsizlik görülmemiştir.
 
 ## İzmir BAM 11. HD 2022/232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725333200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre; beş yıllık hak düşürücü süre içerisinde dava açılmadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -101,10 +111,14 @@ Somut ihtilafta ticaret sicilden kaydı silinen kooperatife ait taşınmazın ta
 
 ## İstanbul BAM 15. HD 2022/213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725911900)
+
 Yapı Kayıt Belgesi alan yapılara, talep halinde ilgili mevzuatta tanımlanan ait olduğu abone gurubu dikkate alınarak geçici olarak su, elektrik ve doğalgaz bağlanabilir.Yapı ruhsatı alıp da yapı kullanma izin belgesi almamış veya yapı ruhsatı bulunmayan yapılarda, Yapı Kayıt Belgesi ile maliklerin tamamının muvafakatinin bulunması ve imar planlarında umumi hizmet alanlarına denk gelen alanların terk edilmesi halinde yapı kullanma izin belgesi aranmaksızın cins değişikliği ve kat mülkiyeti tesis edilebilir. Bu durumda, ikinci fıkrada belirtilen bedelin iki katı ödenir..... Yapı Kayıt Belgesi, yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerlidir. Yapı Kayıt Belgesi düzenlenen yapıların yenilenmesi durumunda yürürlükte olan imar mevzuatı hükümleri uygulanır. Yapının depreme dayanıklılığı hususu malikin sorumluluğundadır...' şeklinde olduğunu, geçici 16. Maddedeki yukarıda belirtilen ibarelere bakıldığında yapıların imar mevzuatına uygun hale getirilmesinin imkan dahilinde olduğu hususunun açık olduğunu, 3/07/2021 Tarihli Olağan Genel Kurul Toplantısının 10. Maddesinde alınmış olan kararlarda, "....
 Bu nedenle kooperatifin tapularının tamamının ortak adına ferdileştirilmesi ve diğer gerekli işlemlerin tamamlanmasına müteakip tasfiye sonu genel kurulunun yapılarak kooperatifin sicilden terkin edilmesi gerekmektedir." denildiğini, Kooperatifin 3194 sayılı İmar Kanununun geçici 16.maddesi kapsamında yapı kayıt bedelleri ile imar barışının 2.Etap ödemeleri ile diğer masrafların ödenmesine müteakip tapuların kooperatifin ortakları adına çıkartılacağını, Kooperatifin ferdileştirme sürecine ve bağımsız tapu alabilmek için işlemlere başladığını belirterek, istinaf taleplerinin kabulü ile mahkeme kararının kaldırılmasını talep etmiştir. Davalı vekili istinaf dilekçesinde, ihtiyati haczin reddine ilişkin karar isabetli olsa da, müvekkili lehine vekalet ücretine hükmedilmemiş olduğunu belirterek, yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir.
 
 ## İstanbul BAM 45. HD 2022/166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732403800)
 
 Dava; 20/05/2018 tarihli ve 21/10/2018 tarihli kooperatif genel kuruluna ilişkin usulüne uygun çağrı yapılmadığı, karar nisaplarına uyulmadığı, 20/05/2018 tarihli kooperatif genel kurulunda alınan 11 no'lu kararın ve 21/10/2018 tarihli kooperatif genel kurulunda alınan 4 no'lu kararın hukuka aykırı olduğu iddiası ile iptali istemine ilişkindir.
 
@@ -125,6 +139,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Kayseri BAM 6. HD 2022/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718011100)
+
 İlçesi ... mahallesi ... ada ... parsel A Blok bağımsız bölüm no:10'da kayıtlı bulunan mesken vasıflı daireyi ve tapusunu teslim alan, kooperatif tarafından yapılan olağan genel kurulda üzerine düşen yükümlülüklerini yerine getirmeksizin kooperatif üyeliğinden istifa ettiğini beyan eden davalının hak ve vecibelerde eşitlik ilkesi gereğince ortaklıktan çıkma iradesi ile birlikte ortaklık payı dahil ortaklıktan kaynaklanan tüm hakları (daireyi) kooperatife aynen iade etmesi gerektiği, ancak verilen süre içinde harhangi bir devrin gerçekleştirilmediği, kooperatifin henüz tamamlanmamış ve tasfiye aşamasına geçmemiş oluşu da göz önünde bulundurularak davalının istifası geçerli kabul edilecek ise davalı adına tapuda kayıtlı olan Kayseri ili ...
 İlçesi ... mahallesi ... ada ... parsel A Blok bağımsız bölüm no:10'da kayıtlı bulunan mesken vasıflı taşınmazın tapu kaydının iptali ile davacı adına tesicline karar verilmesini, davalının istifası geçerli kabul edilmez ve halen kooperatif üyesi olduğu kabul edilir ise kooperatifin halen devam etmekte olduğu, tasfiye aşamasına geçmediği ve istifa beyanına karşı davalının da kooperatiften almış olduğu daireyi iade etmediği ve yine üyeliğinin gerektirdiği kesin maliyet bedeli borcu ödeme yükümlülüğünü de ihlal ettiği birlikte düşünüldüğünde davalının istifasının sonuç doğurmayacağı değerlendirilerek kooperatif yönetimi tarafından ana sözleşmenin 61.maddesine göre yeniden hesaplanan kesin maliyet bedelleri sonucunda davalının ödemekle yükümlü olduğu kesin maliyet bedeli için şimdilik 5.000,00 TL'nin arabuluculuk başvurusu tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini, yargılama giderleri ve vekalet ücretinin davalı taraflara yükletilmesini talep ve dava etmiştir.
 
@@ -133,6 +149,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 12/10/2021 tarih ve 2019/938 E - 2021/865 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/22 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717511000)
 
 Dava, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkindir.
 
@@ -166,6 +184,8 @@ Maddeleri uyarınca kooperatif üye sayısı 7'den aşağı düştüğünden yas
 
 ## İstanbul BAM 45. HD 2021/1168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710849000)
+
 Dava, kooperatif üyeliğinden ihraca ilişkin yönetim kurulu kararının iptali istemine ilişkin ilişkindir.
 
 …
@@ -182,6 +202,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 17. HD 2021/1093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688161300)
+
 Dava; kooperatif üyeleri tarafından açılmış olan tapu iptal tescil - tazminat istemine ilişkindir.
 
 …
@@ -194,6 +216,8 @@ Dosyanın incelenmesinden, Dairemizin geri çevirme kararı sonrasında davalı 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacılar vekilinin istinaf başvurusunun hükmün dava dışı kooperatif aleyhine kurulmuş olması ve diğer usuli eksiklikler ile hükmün kaldırılma nedenleri de göz önünde bulundurularak şimdilik incelenmesine YER OLMADIĞINA, 2- Dava dışı merkez adresi ... Caddesi ... Sokak No ... Maltepe İSTANBUL olan S.S İlayda Konut Yapı Kooperatifi tasfiye memurunun istinaf başvurusunun esasa ilişkin hususlar incelenmeksizin KABULÜNE, 3-İstanbul Anadolu 9. Asliye Ticaret Mahkemesinin 2015/168 Esas, 2018/306 Karar ve 21/03/2018 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698465100)
 
 Yönetim ve denetim kurulunun ibrasının görüşüldüğü, yönetim ve denetim kurulu üyelerinin ayrı ayrı yapılan oylamasında oy birliği ile ibra edilmelerine karar verildiği, 5. gündem maddesinin; 2015 yılı tahmini bütçesinin görüşüldüğü, yıllık ödeme aidatının 250,00 TL olarak önerildiği, oy birliği ile önergenin kabulüne karar verildiği, binanın iskanını almak için sorumluluğunu yerine getirmeyen üyeler yönünden yetkili mercilere başvurulması hakkında yönetime yetki verilmesinin oylamaya sunulanarak oy birliği ile kabulüne karar verildiği, 6. gündem maddesinin: Borcunu ödemeyen üyelere geçmiş yıllar genel kurulunda alınan %2 gecikme faizi kararının uygulanması, alacağın tahsili için yönetim kuruluna yetki verilmesi hususunun görüşüldüğü bu madde de kooperatif kanununa göre faiz uygulanmasına oy birliği ile karar verildiği, 7.gündem maddesinin tasfiye kurulunun, 9.gündem maddesinin yönetim ve denetim kurulunun seçimine ilişkin olduğu, 7.maddede;
 7.ve 9.gündem maddelerine geçilmeden önce divan başkanlığına sunulan dilekçe ile değerlendirilerek birlikte görüşüldüğü ifade edilmiş ve yönetim kurulu üyeliğine 1 yıllığına asil olarak ..., ..., ...'in yedek olarak ..., ..., ...'in, denetim kurulu üyeliklerine 1 yıllığına asil olarak ..., ..., yedek olarak ... ve ...'nın seçilmesine oy birliği ile karar verildiği, yönetim kurulu üyelerinin aynı zamanda tasfiye kurulu üyelerin olarak da görev yapmalarına oy birliği ile karar verildiği, 8. gündem maddesinin; Tapu kadastro, belediye, vergi daireleri, mahkemeler, SSK ve bütün resmi daire ve mercilerde kooperatifi temsil etmek, iskan çalışmalarını yürüterek iskan almak için tasfiye kuruluna (yönetim kuruluna) yetki verilmesine oy birliği ile karar verildiği, 9 gündem maddesinin; yönetim ve denetim kurulu üyelerinin seçimine ilişkin olup divana verilen dilekçeye göre 7.ve 9.maddenin bir arada görüşülerek değerlendirildiği belirtilmiş, 10 gündem maddesinin;

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2025/1763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176761200)
+
 Davalı ... A.Ş.
 
 …
@@ -61,6 +63,8 @@ Raporlar arasındaki çelişki giderilmeden karar verilmesi doğru olmadığı g
 
 ## İstanbul BAM 16. HD 2025/1552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187048000)
+
 Davacı vekili dava dilekçesinde özetle; 2016 yılında kurulan müvekkilinin, “...” ibareli markanın gerçek hak sahibi olduğunu, müvekkilinin yoğun olarak kullanmakta olduğu, “...” marka başvurusunun,davalı itirazı üzerine reddedildiğini, davalının “...” şeklinde herhangi bir kullanımı bulunmadığını, davalının 02/05/2017 tarihinde başvurusunu yaptığı markayı bu zamana kadar hiç kullanmadığını, benzer alanda ve benzer marka sınıfı alanında faaliyet gösteren davalının ayırt ediciliği güçlü iş bu markayı, müvekkili alanında tanıttıktan sonra, bire bir aynı sınıfları kapsayacak şekilde tescil konusu yapması iyi niyetli bir eylem olmadığını ileri sürerek, davalı adına tescilli 2017/40111 sayılı davalı markasının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
 
 …
@@ -80,6 +84,8 @@ Dava konusu 2017/40111 no'lu markanın esas unsuru olan “...” ibaresi üzeri
 Davacı vekilinin istinaf talebinin kısmen kabulüne, 2- İstanbul 2. Fikri ve Sınai Haklar Hukuk Mahkemesinin 07/12/2023 gün ve 2021/410 Esas, 2023/131 Karar sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184201100)
 
 Davalı ... vekili cevap dilekçesinde özetle;
 Davacının alacaklı müvekkili ile herhangi bir ticari ilişkisi olmadığını savunarak senetten dolayı bir borcu olmadığını dile getirdiğini, senetten dolayı ortaya çıkan borç ilişkisinin asıl ilişkiden mücerret olduğunu, asıl ilişkideki bağ ortadan kalksa bile kıymetli evraktan kaynaklanan borcun sona ermediğini, senedin tanziminine sebep olan asıl borç ilişkisinin senetten anlaşılmasına imkan bulunmayan kıymetli evrak olduğunu, kıymetli evrakın bir defa doğduktan sonra doğumuna sebep olan ilişkideki bir aksaklık veya bozukluk dahi kıymetli evrakın geçerliliğine etki edemeyeceğini, herhangi bir ihtilaf halinde hamilin, davasını sadece bu kıymetli evraka dayandırabileceğini, temelde yatan asıl borç ilişkisinin varlığını ve mahiyetini ispat zorunda olmadığını, davacının herhangi bir ispat aracı sunamadığını, imza hususunda dahi belirsiz ifadeler kullandığını, hamilin kambiyo senedine dayanması halinde alacağın hukuki nedenini kanıtlamak zorunda olmaması, tam aksine borçlunun böyle bir alacağın var olmadığını kanıtlamak yükü altında bulunması, senedin asıl borçtan bağımsız olduğunu, bunun da senedin niteliği gereği olması gereken bir şey olduğunu, kaldı ki müvekkilinin ciranta sıfatına
@@ -110,11 +116,15 @@ MUHALEFET ŞERHİ: İlk derece mahkemesinin hükme esas aldığı raporlarda dav
 
 ## İstanbul BAM 15. HD 2025/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183950900)
+
 Çalışmasına yönelik işlerin neredeyse tamamı iddia olunduğundan, bahsi geçen zemin kaplamasının CNC olduğu ve malzeme temin sürecinin en az 5 gün gerektirdiği, eski imalatın sökülmesi ve yeni montajın yapılmasının 4 gün süreceği diğer imalatların yapımı için zeminin tamamlanmış olması gerekeceğinden diğer imalatların montajının ise 6 gün süreceği, ... ... ...
 Uygulaması için toplam 15 günlük bir zaman gerektiği, ancak ilgili programın yayına 29 Ağustos 2016 tarihinde eksiksiz ve dekoru tam bir şekilde başlanılmış olmasından ötürü ... tarafından işlerin ayıpsız ve eksiksiz şekilde teslim edilmiş olduğu kanaati hasıl olduğu, bu nedenle karşı davacının talebinin yerinde olmadığı kanaatine varıldığı belirtilmiştir.Uyuşmazlık konusu olay ele alındığında;Eser sözleşmelerinde, işin teslim edildiğini ispat külfeti yükleniciye, iş bedelinin ödendiğinin veya işin eksik ya da ayıplı olarak teslim edildiğini ispat külfeti ise iş sahibine aittir.Her ne kadar davacı/birleşen dava davalısı vekili mahkemece birleşen davada hesaplanan vekalet ücretine yönelik istinaf talebinde bulunmuş ise de, bu hususta ilk derece mahkemesinin değerlendirmesinin usul ve yasaya uygun olduğu anlaşılmakla istinaf talebi reddedilmiştir.Her ne kadar davalı/birleşen dava davacısı vekili istinaf dilekçesinde raporlar arasında çelişki bulunduğu ve çelişkinin giderilmesi gerektiğini ifade etmiş ise de, dosyada mevcut raporlar incelendiğinde gerçekte bir çelişki olmadığı, çelişki gibi görünen durumun son bilirkişi raporunda daha önce dosyada bulunmayan bir kısım delillerin ele
 alınmasından kaynaklandığı, söz konusu deliller incelendiğinde önceki raporlardan farklı bir sonuca ulaşıldığı anlaşılmaktadır. Dolayısıyla raporlar arasında gerçekte bir çelişki bulunmaması nedeniyle davalı/birleşen dava davacısı vekilinin istinaf gerekçesi yerinde görülmemiştir. Diğer yandan davacının delil sunma süresinden sonra yeni delil sunduğunu ileri sürmüş ise de, davacı tarafından sunulan delillere daha önceden aşamalarda dilekçelerde yer verildiği görülmekle bu husustaki itiraz da kabul edilemez bulunmuştur.
 
 ## İstanbul BAM 44. HD 2025/1229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180664400)
 
 Dosya kapsamına göre, hükümsüzlüğü talep edilen davacı-karşı davalı adına TPMK nezdinde 2018/...-2 no ile tescilli tasarım yönünden bilirkişi raporlarından 04.07.2022 tarihli bilirkişi raporunda davaya konu elbise modelinin ... markası tarafından 23.06.2017, 22.11.2017, 19.12.2017, 05.01.2018, 06.02.2018 ve 12.02.2018 tarihlerinde Instagram üzerinden kamuya sunulduğunun tespit edildiği, 03/07/2019 tarihli bilirkişi raporunun, 23/12/2019 tarihli ek raporu ile 04/07/2022 tarihli raporlar arasında çelişki bulunduğu, 04/07/2019 tarihli kök bilirkişi raporunun sonuç kısmında web sitesi üzerinde yapılan teknik incelemede dava konusu tasarımla ilgili görsellerin yayın tarihlerinin dikkate alındığında davacı/karşı davalı ürününün tescil başvurusunun daha eski 20/02/2018 olması sebebiyle yenilik kriteri barındırdığına ve davacı/karşı davalı tarafa ait 2018/... dosya numaralı çoklu tasarım başvurusuna ait 2 numaralı tasarımın yenilik kriteri barındırmasından dolayı hükümsüzlük şartlarının oluşmadığına yer verildiği, 23/12/2019 tarihli ek bilirkişi raporunun sonuç kısmında davalı tarafından sitelerinde yayınlanan ürünlerin yayın tarihinin, davacı/karşı davalı tarafın başvuru tarihi olan
 20.02.2018 tarihinden sonra olması sebebiyle yenilik ve ayırt edicilik kriterini etkilemeyeceğinin belirtildiği, dosyada mevcut bilirkişi raporlarında tamamen farklı görüş bildirildiği, her iki raporda da tasarım uzmanı bilirkişi bulunduğu, uzmanı bilirkişiler tarafından farklı görüş bildirildiğinden raporlar arasında çelişki bulunduğu, mahkemece uzmanlık gerektirdiği halde son rapordaki kanaatin dosya kapsamı ile uyumlu olduğu tespiti yapılmasının yerinde olmadığı, somut uyuşmazlığın çözümünde, davacı-karşı davalı tarafça hükme esas alınan bilirkişi raporuna yapılan itirazların karşılanması ve bu kapsamda raporlar arasında çelişkinin giderilmesi suretiyle oluşacak sonuç çerçevesinde bir karar verilmesi gerektiği, Yargıtay 11.
@@ -126,6 +136,8 @@ H.D'nin 2015/1631 - 2015/8400 17/06/2015 tarihli ilamında da, "mahkemece, bilir
 Davacı-karşı davalı vekilinin istinaf isteminin KABULÜ ile;2- İstanbul 2. Fikri ve Sınai Haklar Hukuk Mahkemesi'nin 15/11/2022 tarih, 2018/438 E. 2022/206 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2025/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184013500)
 
 Davalı vekili tarafından verilen davaya cevap dilekçesinde özetle; İş sahibi sıfatıyla müvekkili şirket ve yüklenici sıfatıyla davacı arasında, 24 Ocak 2019 …
 
@@ -166,6 +178,8 @@ Bu kapsamda yapılan değerlendirmede mahkemece öncelikle ceza dava dosyasını
 
 ## İstanbul BAM 15. HD 2025/973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173599500)
+
 Sayfasında açıkça işaret edildiğini ancak gerekçede olmadığını , idare tarafından tek yanlı düzenlenen 20 no'lu hak edişin esas alınmasının hukuka aykırı olduğun , müvekkilinin kusuru dışındaki gecikmelerden doğan fiyat farkı taleplerinin karşılanmadığını , idareden kaynaklı gecikmeler sebebiyle katlanılan genel giderler ve finansman giderlerinin karşılanması gerektiğini belirterek yerel mahkeme kararınını kaldırılmasını talep etmiştir.Davalı vekili istinafında , idarenin kusurlu olduğu gerekçesinin hatalı olduğunu , idare tarafından haklı nedenle fesih gerçekleştirildiğini , davacının işleri zamanında bitirmediğini ,uyarıldığını , iş gücünü düşürdüğünü , 1.6.2018 tarihli raporda gecikmenin davacı yükleniciden kaynaklandığının tespit edildiğini , yerel mahkemenin 2. Heyetten alınan kök ve ek raporlara dayanıldığını , yeterli gerekçelendirme yapılmadığını , heyet raporları arasında çelişki olduğunu , idare tarafından yeniden ihale yapılmak zorunda kalındığını , 1. ve 2, heyet raporları arasında çelişki olduğunu , anılan çelişkinin giderilmeden karar verildiğini , davacının davasının tamamen reddi gerektiğini belirterek , yerel mahkeme kararının kaldırılmasını talep etmiştir.
 Taraflar arasındaki uyuşmazlık Türk Borçlar Kanunun 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklı alacak davası olup , davacı yüklenici , davalı iş sahibidir. Davacı vekili dava dilekçesinde , davalı ile müvekkilinin arıtma tesisinin inşası için 02.08.2007 tarihinde sözleşme yaptığını , davalının yeri geç teslim ettiğini , geç teslim sebebiyle 1.572.538,60 TL.
 
@@ -174,6 +188,8 @@ Taraflar arasındaki uyuşmazlık Türk Borçlar Kanunun 470 ve devamı maddeler
 Taraf vekillerinin istinaf başvurusunun KABULÜNE, 2-İstanbul 14. Asliye Ticaret Mahkemesi'nin 01/07/2021 tarih, 2016/713 Esas, 2021/629 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 6. HD 2025/826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152094100)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 Davacı tarafın müvekkiline gönderdiği faturaların çalışan tarafından 02.04.2013 tarihinde teslim alındığını ve süresi içinde 10.04.2013 tarihinde noter vasıtası ile faturalara itiraz edildiğini ve faturaların iade edildiğini, davacı ile davalı şirket yetkilisinin yapılacak iş için şantiye sahasına giderek sözlü olarak anlaştıklarını, sözlü anlaşmaya göre malzeme, işçilik, SSK giderleri, kazı ve tüm masraflar, yakıt drenaj borusu, keçe, mıcır, yemek, konaklama ve her türlü gider dahil olmak üzere metretülü 24,00 TL belirlendiğini, davacının günlük 800-1000 metretül kazı yapabileceğini, günlük 500 metretülün altına düşmeyeceğini taahhüt ettiğini, ayrıca malzeme ve tüm işçiliğin kendisi tarafından karşılanacağını kabul ettiğini, yapılacak işin 3000 metretül olduğunu, davacının bütün masrafları kendisi karşılamış gibi faturalar düzenlediğini, davacının 16.02.2013 tarihinde iş alanına gelmesine rağmen personel ve ekipman eksikliği nedeniyle ancak 20.02.2013 tarihinde işe başlayabildiğini, günlük ortalama 100 metre drenaj işi yapabildiğini, 07.03.2013 tarihinde 1563 metre yapılabildiğini, davacının düzenlediği 01.04.2013 tarih ve ... seri numaralı faturada drenaj çalışması ... için bedel
@@ -196,6 +212,8 @@ Mahkemece 16/10/2023 tarihli bilirkişi raporundaki hesaplama esas alınarak hü
 Kaldırma kararı sonrası alınan iki bilirkişi raporunda belirtilen birim (metretül) değerler farklılık göstermesine rağmen mahkemece çelişki giderilmeden ve hükme esas alınan bilirkişi raporunda tespit edilen değerin neden tercih edildiğine dair gerekçeye hükümde yer verilmeden karar verilmiş olması da usul ve yasaya aykırıdır. Mahkemece, öncelikle bilirkişi raporları arasındaki çelişkinin giderilmesi ve hangi rapora neden üstünlük tanındığının gerekçeli kararda belirtilmesi gerekir.
 
 ## Ankara BAM 21. HD 2025/801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159381800)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirketin sorumluluğu altında olan karayolunda, davalı şirket tarafından, gerekli tedbirlerin alınmaması ve karayolunun yapısını trafik güvenliğini sağlayacak şekilde bulundurma yükümlülüğünün ihlal edilmesi ve başı boş köpeğin aniden yola çıkması sonucunda trafik kazasının meydana geldiğini, kaza sonucunda müvekkil şirket sigortalısı ... İlaç Kozmetik San. ve Tic. A.Ş. ne ait ... plakalı araçta hasar meydana geldiğini, söz konusu hasar nedeniyle, müvekkil şirket tarafından, 36645686 nolu poliçe kapsamında, 1459571 numaralı hasar dosyası üzerinden 92.458,79 TL ödeme yapıldığını, müvekkil şirket tarafından davalı/borçlu şirket ve dava dışı Karayolları Genel Müdürlüğü aleyhine, Ankara 19.
 

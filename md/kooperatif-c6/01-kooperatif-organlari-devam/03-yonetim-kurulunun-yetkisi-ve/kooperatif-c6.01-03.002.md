@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2022/4644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767529900)
+
 Alacaklı tarafından borçlu kooperatif hakkında bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlunun icra mahkemesine başvurusunda, kooperatifin temsilinin çift imza ile mümkün olduğu, imzaların yetkililere ait olmadığı, kooperatif müdürlerine de kambiyo senedi keşide etme yetkisi verilmediğinden kooperatifin sorumlu olamayacağını ileri sürerek takibin iptali istemiyle icra mahkemesine başvurduğu, mahkemece istemin kabulü ile takibin durdurulmasına karar verildiği, kararın taraflarca temyizi üzerine Dairemizin 19/11/2012 tarihli ve 2012/17087 E. 2012/33546 K. sayılı kararı ile onandığı, alacaklının karar düzeltme başvurusu üzerine Dairemizin 02/04/2013 tarihli ve 2013/5361 E.
 2013/12522 K. sayılı ilamı ile onama kararının kaldırılarak mahkeme kararının “borçlu kooperatifin anasözleşmesi, karar defterleri getirtilerek anasözleşmesinde yönetim kuruluna böyle bir yetkinin verilip verilmediği, verilmiş ise yetkinin kapsamı, bu yetkinin daha sonra kaldırılıp kaldırılmadığı hususları araştırılarak, dışarıdan atanan müdürlerin kambiyo senedi imzalamaya yetkilerinin olduğunun tespiti halinde anılan kişilerin imza örnekleri toplanıp yöntemince imza incelemesi yaptırılarak oluşacak sonuca göre karar verilmesi” gerektiğinden bahisle bozulduğu, mahkemece yapılan yargılama sonucunda imzaya itirazının kabulüne, takibin borçlu yönünden durdurulmasına, karar kesinleştiğinde takibin borçlu yönünden iptali ile alacaklı aleyhine tazminat ve para cezasına hükmedildiği, kararın alacaklı tarafından temyiz edildiği görülmektedir.
 
@@ -30,6 +32,8 @@ Alacaklı tarafından borçlu kooperatif hakkında bonoya dayalı olarak kambiyo
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Edremit İcra Hukuk Mahkemesi'nin 14/12/2021 tarihli ve 2013/138 E. 2021/419 K. sayılı kararının hüküm bölümünün 1. bendinde yer alan “Davacının imzaya itirazının kabulüne” sözcüklerinin silinerek karar metninden çıkartılmasına, yerine “Davacının borca itirazının kabulüne” sözcüklerinin yazılmasına, hüküm bölümünün para cezasına ilişkin 4. bendinin silinerek karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 9. HD 2020/6950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588867300)
 
 Davacı vekili, davacının 14/09/1999 tarihinden itibaren kesintisiz olarak davalı ... İmar ve İnşaat A.Ş ile T.C. Mersin Büyükşehir Belediyesi 'nde çalıştığını, davacının 14/09/1999 tarihinde davalı ...
 
@@ -47,6 +51,8 @@ Temyiz olunan kararın yukarda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 12. HD 2020/5863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591151200)
+
 Bir adet bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, borçlu icra mahkemesine başvurusunda; Kooperatifin yönetim kurulu üyelerinden herhangi ikisinin imzasıyla temsil edildiğini ancak senette tek imza olduğunu ileri sürerek takibin iptalini istediği, ilk derece mahkemesince; davanın kabulüne, takibin iptali ile tazminata hükmedildiği, kararın alacaklı tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesi'nce ilk derece mahkmesi kararının kaldırılmasına, takibin durdurulmasına, yönetim kurulunun 15.05.2018 tarihli kararında taraflar arasındaki sözleşmeye atıf yapılarak, teminat senedi verilmesinin kabulüne oy birliğiyle karar verildiği, kararın altında tüm yönetim kurulu üyelerinin imzalarının bulunduğu, bu durumda alacaklının kötü niyetli veya ağır kusurlu olduğunun kabul edilemeyeceği nedeniyle koşulları oluşmadığından tazminata hükmedilmesine yer olmadığına karar verildiği, kararın borçlu tarafından tazminatın kaldırılması nedeniyle, alacaklı tarafından ise itirazın reddi gerektiği nedeniyle temyiz edildiği anlaşılmıştır.
 
 …
@@ -54,6 +60,8 @@ Bir adet bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yol
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi’nin 03/04/2019 tarih ve 2019/387 E. - 2019/787 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK’nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/4080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620371600)
 
 Davacı vekili, davalı ... Şirketinin kooperatifin yüklenicisi olduğunu, davalılardan ...'nin kooperatif başkanı, diğer davalıların yönetim kurulu üyesi olarak görev yaparken 10.10.2004 tarihli Olağanüstü Genel Kurulda ibra edilmeyerek görevden uzaklaştırıldıklarını, alınan teftiş kurulu raporuna göre kooperatif hesabına eksik geçirilen ve hiç kaydedilmeyen tutarlar, kooperatife ait olmayan fatura ödemeleri, kooperatif kasasından belge olmaksızın çekilen paralar, kooperatif işleriyle ilgisi olmayan senet tanzimi ve kooperatife tahakkuk ettirilen vergi borçları nedeniyle kooperatifin davalılarca zarara uğratıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL'nin zarar tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -71,6 +79,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin temyiz itirazlar
 
 ## Yargıtay 15. HD 2019/4765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561154400)
+
 Davacı vekili, davalılar ile davacı arasında değişik tarihlerde yapılan sözleşmeler uyarınca davalıların kooperatife ait arsaları mevzii imardan geçirmeyi, imardan önce ve sonra müşavirlik yapmayı taahhüt ettiklerini, ancak davalıların kooperatife yararlı hiçbir iş yapmadıklarını, sözleşmede yapılması kararlaştırılan mevzii imarın yapılmasının İmar Müdürlüğü’nün yazılı bildirimine göre mümkün olmadığının anlaşıldığını bu nedenle davalılara yapılan ödemelerin karşılıksız kaldığını belirterek davalılara yapılan ödemenin iadesine karar verilmesini talep etmiştir.
 
 …
@@ -85,6 +95,8 @@ Bu durumda dava şartı noksanlığının tamamlanması mümkün olduğundan koo
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/1818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497066400)
 
 Davacı vekili, 4.4.2012 tarihinde bir kısım şirket ortakları arasında imzalanan sözleşme ile davalının hisselerinin 1.000.000 TL bedelle satışı ve satış bedelini teminen müvekkili şirketin gayrimenkulü üzerinde davalı lehine 1.000.000 TL bedelli ipotek tesisine karar verildiğini, sözleşmede imza eksiği bulunmasına rağmen 10.4.2012 tarihinde şirket müdürü sıfatıyla ... tarafından hiçbir yönetim kurulu veya genel kurul kararı olmaksızın söz konusu sözleşme hükmüne istinaden müvekkili şirkete ait gayrimenkul üzerine davalı lehine 2. derecede 1.000.000 TL bedelli ipotek tesis edildiğini, anılan işlemin yasaya aykırı olduğunu ileri sürerek, müvekkili şirkete ait dava konusu gayrimenkul üzeirnde tesisi edilen 1.000.000 TL bedelli, 2. derecedeki ipoteğin terkinini talep ve dava etmiştir.
 
@@ -105,6 +117,8 @@ SONUÇ:Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kabul�
 
 ## Yargıtay 23. HD 2018/4678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/446687400)
+
 Yetkisiz ... Asliye Hukuk Mahkemesince, davanın kabulüne dair verilen karar, Dairemizin ......2011 tarih, 2011/1167-2133 E.-K. sayılı ilamıyla bozulmuş, bozma neticesinde yetkisiz ... Asliye Hukuk Mahkemesi'nce verilen karar ile dosya önüne gelen mahkemece, davalı ...'nın davacı ile kooperatifteki hissesine ilişkin noterde hisse devir sözleşmesi yaptığı, ancak davacının üye olma talebi ile ilgili davalı kooperatifin yetkili temsilcisi olan yönetim kurulunun kooperatif defterlerinde kararı tespit edilmediği, davacının delil olarak dayandığı imzasız başvuru dilekçesi ve ......2003 tarih bila no'lu kooperatif yönetim kurulunun kararı gibi görünen ...'nın yönetim kurulu üyeliğinin düşmesine karar verilen fotokopi niteliğindeki belgenin kooperatif .
 
 …
@@ -112,6 +126,8 @@ Yetkisiz ... Asliye Hukuk Mahkemesince, davanın kabulüne dair verilen karar, D
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davada davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2017/4235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392338600)
 
 Davacı feshedilen kooperatife ait taşınmazlarda yapılmakta olan ve karkası bitmiş 8 blok binanın içi ve çevre düzenlemesi olarak bir kısım inşaat işlerini yaptığını, bu işi kooperatif yönetim kurulu üyesi olan ve aynı zamanda inşaatın müteahhitliğini yapan davalının verdiğini belirterek 69.400,00 TL alacağın yasal faiziyle tahsiline karar verilmesini istemiş, 16.02.2015 tarihli ıslah dilekçesiyle talebini 32.468,00 TL artırarak 101.868,00 TL'ye çıkartmış, davalı; kooperatifin yetkilisi sıfatıyla davacı ile iş ilişkisine girdiklerini, inşaatta müteahhitlik yapmasının söz konusu olmadığını belirterek davanın reddini savunmuş, mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
@@ -125,6 +141,8 @@ SONUÇ: Yukarıda yazılı nedenlerle davalı vekilinin temyiz itirazlarının k
 
 ## Yargıtay 15. HD 2017/898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321244500)
+
 Davacı ... Kooperatifi ile davalılar 1-... 2-..., birleşen 2009/733 Esas sayılı davada davacılar 1-...
 
 …
@@ -132,6 +150,8 @@ Davacı ... Kooperatifi ile davalılar 1-... 2-..., birleşen 2009/733 Esas say�
 Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle 05.05.1999 tarihli "Anlaşma ve Taahhütname" başlıklı belge fotokopisinde kooperatif kaşesi üzerinde kooperatif üyeleri ....'ın imzaları mevcut olup, bozmadan sonra yapılan yargılamada isticvap edilen ... imzasını kabul etmekle birlikte, ...imzayı kabul etmediği 05 Temmuz 1996 tarih 4074 sayılı Ticaret Sicil Gazetesi'nde yayınlanan davacı - birleşen dosya davalısı kooperatifin 26.06.1996 tarih 21 no'lu yönetim kurulu kararına göre, en az iki üyenin kooperatif kaşesi üzerine koyacakları çift imza ile kooperatifi temsil ve ilzam etmelerinin mümkün olduğu, ...'ın imzayı inkâr etmesi, belge aslının davalı - birleşen dosya davacısı tarafından ibraz edilememesi sebebiyle, imzanın sıhhati hakkında inceleme yapılması mümkün olmadığı ve bunun sonucu fotokopi belge altındaki kooperatifi temsil ve ilzama yetkili çift imzanın bulunduğunun kanıtlanamaması sebebiyle ispat külfetinin yer değiştirdiğinin kabul edilmesinin mümkün bulunmamasına göre HUMK’nın 440.
 
 ## Yargıtay 19. HD 2015/14564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192915000)
 
 Davalı, davaya cevap vermemiştir.
 
@@ -145,6 +165,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2015/11158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190662600)
+
 Davalı vekili, müvekkilinin dava konusu çekin iyiniyetli meşru hamili olduğunu savunarak davanın reddini istemiştir.
 
 Mahkemece, davacı kooperatifin çift imza ile temsile yönelik itirazını 3.kişilere karşı da ileri sürebileceği, fakat tek imza ile düzenlenmiş başka çekleri itirazsız ödemiş olması halinde tek imza ile çek keşide edilmesini uygulama haline getirmiş ve bu hususta icazet vermiş sayılacağı, davacının daha önceden tek imza ile keşide edilmiş olan dava dışı iki adet çeki itirazsız ödemiş olması nedeniyle uygulamanın mutad hale geldiği, dava konusu çekin kooperatifi bağlayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -155,6 +177,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA �
 
 ## Yargıtay 23. HD 2015/5333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201521100)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollaması nedeniyle kooperatiflerde de uygulanması gereken dava tarihi itibariyle yürürlükte bulunan TTK'nın 319/2. maddesi, "Anasözleşme ile temsil yetkisinin ve idare işlerinin hepsini veya bazılarını idare meclisi üyesi olan murahhaslara veya pay sahibi olmaları zorunlu olmayan müdürlere bırakabilmek için genel kurula veya yönetim kuruluna yetki verilebilir" hükmünü içermektedir. TTK'nın 342. maddesi yukarıda anılan 319/2. maddesi ile birlikte ele alındığında, şirkete müdür olarak atanan kişinin atanma yönteminin anasözleşmede öngörülmüş ve öngörülen şekilde genel kurula veya yönetim kuruluna bırakılmış olması ve tevdi edilen görevin de kooperatifin temsil ve idari, mali işlerinin önemli bir kısmını içermesi gerekir. Esasen, 1163 sayılı Kanun'un 58. maddesi de aynı ilkelere göre düzenlenmiştir. Anasözleşmede müdür atanması konusunda bir hüküm sevkedilmemişse, yönetimde TTK'nın 317. maddesi uyarınca sadece yönetim kurulu yetkilidir.
 
 …
@@ -163,11 +187,15 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, birleşen dava yönü
 
 ## Yargıtay 23. HD 2014/2780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112254400)
+
 2-19.06.1994 tarihli genel kurulun 9. gündem maddesiyle arsa sahibi K.. S.. ile sözleşme yapılmak üzere davalı kooperatif yönetim kuruluna yetki verildiğinden bu yetkiye dayalı olarak taraflar arasında imzalandığı anlaşılan 02.07.1997 tarihli sözleşmenin onaylı örneği,
 
 …
 
 ## Yargıtay 23. HD 2014/2400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111126800)
 
 Davacı vekili, davalı kooperatifin üyesi olan müvekkilinin 30.12.2006 tarihinde kooperatif üyeliğinden ayrıldığını, kooparatif yönetiminin 30.12.2006 tarihinde istifayı kabul ettiğini, kooperatife toplam 19.925,00 TL ödediğini, kooperatif yönetiminin herhangi bir ödemede bulunmadığını ileri sürerek, 19.925,00 TL'nin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -184,6 +212,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına gör
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109317300)
 
 Mahkemece, iddia, kısmen benimsenen bilirkişi raporu ve dosya kapsamına göre; birleşen davada davalı K.. Ö..’ün açtığı davada davaya konu dairenin davalılardan K..
 
@@ -205,6 +235,8 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 23. HD 2013/5684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507089000)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, davalı kooperatif yönetim kurulunun 01.....2008 tarih ve 127 sayılı kararı ile ortaklıktan çıkartıldığını, çıkarma kararının yasaya aykırı ve yok hükmünde olduğunu, kararın davacıya tebliğ edilmediğini, ihtarnamelerde istenilen borç miktarlarının ve dönemlerinin birbirinden farklı olduğunu, borç miktarının net olarak belli olmadığını, gecikme cezasının işletildiği tarih aralığının belirtilmediğini, ayrıca ödenmesi için istenilen borçların da açık açık ve ayrı ayrı belirtilmediğini, istenen aidat, şerefiye borçları ve işletilen gecikme cezası miktarlarının fazla olduğunu, ortaklıktan çıkarma kararında toplantı ve karar yeter sayısının mevcut olmadığını, bu sebeple yok hükmünde olduğunu ileri sürerek, davacının davalı kooperatifin ortaklığından çıkarılmasına ilişkin kararın iptalini ve ortaklıktan kaynaklanan borcunun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ihtarnamenin davacıya usulüne uygun olarak tebliğ edildiğini, her iki ihtar arasında zaman geçtiğinden iki ihtar arasındaki sürede o dönemlerin aidat ödemelerinin birikmiş olabileceğini, kısmi ödeme nedeniyle borç miktarının değişebildiğini, bu durumda ihtarnamelerin geçersiz olmayacağını, ikinci ihtarnamede ilk ihtarnamede talep edilen tutarın niçin arttırıldığının izah edildiğini, ortaklıktan ihraç kararının yeterli çoğunlukta ve usulüne uygun olarak alındığını savunarak, davanın reddini istemiştir.
@@ -217,6 +249,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazl
 
 ## Yargıtay 15. HD 2013/3535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256265100)
+
 Dava, bakiye iş bedelinin tahsili istemine ilişkindir.
 
 …
@@ -226,6 +260,8 @@ Bu tutanağı imzalayan kooperatif başkan ve yönetim kurulu üyeleri tutanağ�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/2281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452300900)
 
 Mahkemece, iddia, savunma, dosya kapsamı ve benimsenen bilirkişi raporuna göre; davacının 14.02.2007 tarihli satış sözleşmesine göre A blok 7 numaralı dairenin satış bedeli olarak davalı ...'ya ödediği anlaşılan 500.00 TL'nin dava tarihi itibariyle güncellenmesi ile bulunan 745.64 TL kadar bu davalının davacı aleyhine sebepsiz zenginleştiği gerekçesiyle, asıl davada davalı ...'dan tahsiline, diğer davalılara yönelik asıl ve birleşen davanın reddine karar verilmiştir.
 
@@ -238,6 +274,8 @@ Mahkemece, iddia, savunma, dosya kapsamı ve benimsenen bilirkişi raporuna gör
 SONUÇ: Yukarıda açıklanan (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin birleşen davaya ve asıl davada davalı ...'ya yönelik tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, asıl davada davalı kooperatife yönelik temyiz itirazlarının kabulü ile hükmün asıl davada davacı yararına BOZULMASINA …
 
 ## Yargıtay 21. HD 2012/7770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599808000)
 
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -254,6 +292,8 @@ Davada husumet, dosyadaki bilgi ve belgelere göre işveren şirket olan ... Yap
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/7491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558621800)
 
 Davacı vekili, davalı aleyhine ödenmeyen 32.250,00 TL aidat asıl borcunun tahsili için başlattıkları icra takibine vaki itiraz üzerine takibinin durduğunu ileri sürerek, itirazın iptaline, takibinin devamına ve %40 inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

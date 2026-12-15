@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2022/271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729858800)
+
 Davacı vekili dava dilekçesinde özetle; davacı banka lehine rehinli, Müflis Bayramoğlu Taş. İnş. Dağ.
 
 …
@@ -55,6 +57,8 @@ Hal böyle olunca, mahkemece alacak temlik sözleşmesi kapsamında karşı tara
 
 ## İstanbul BAM 44. HD 2021/668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666973300)
+
 Noterliği'nin ... yevmiye nolu araç satış sözleşmesi ile ... Ltd. Şti.’ne satılıp teslim edildiğini, aracın halen ... Ltd. Şti. de olduğunu, bu nedenle müvekkiline husumet yöneltilmesinin doğru olmadığını, Mahkemece, kurallara uygun olarak o tarihteki yöneticisi tarafından Noter aracılığı ile satılıp teslim edilen aracın, davalı tarafça bir süre kullandıktan sonra yine kurallara uygun olarak 3. şahsa satılmış olması nedeniyle, hukuksuz bir durumun olmadığı kanaatine varıldığını, Davacı şirketin, kendi yöneticisi ...’in şirketi zarara sokmak için kasten mal satışı yaptığı iddiasında ise, bu konuda müvekkilinin bir kusuru bulunmadığından, davacının, kendi yöneticisinin verdiği zararların tazmini yoluna gitmesi gerektiğini, parası ödenerek noterden satın alınan aracın bedeli şirket kasasına girmiş olmasına rağmen, iptalini istemenin iyi niyet kuralları ile bağdaşmayacağını, Davacının haksız ve mesnetsiz tüm istinaf taleplerinin reddi ile , İstanbul 14. Asliye Ticaret Mahkemesi'nin 12.11 2019 tarihli 2014/312 E. - 2019/1114 K. sayılı kararının onanmasına karar verilmesini talep etmiştir.
 İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Finansal kiralamaya konu olan ... plakalı aracın, şirketin o dönemdeki yöneticisi olan ...’in imzasıyla Beşiktaş ... Noterliği'nin 20.03.2006 tarih ve ... yevmiye numaralı kati satış sözleşmesi ile ...’ya satıldığı, bir yıl sonra 26.03.2007 tarihinde Üsküdar ... Noterliği'nin ... yevmiye nolu araç satış sözleşmesi ile ... Ltd. Şti.’ne satılıp teslim edildiği dosya içerisinde mevcut, araç satış sözleşmesi, trafik kaydı ile tespit edilmiştir. ... plakalı aracın, Beşiktaş ... Noterliği'nin 30/06/2004 tarih ve ... yevmiye numaralı 4 yıl süreli finansal kiralama sözleşmesi ile dava dışı ... Ltd.
 
@@ -70,6 +74,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin isti
 
 ## İstanbul BAM 13. HD 2021/469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644317900)
+
 Buna göre de alacaklı müteselsil borçluların durumunu ağırlaştıracak hareketlerden kaçınmak zorundadır, zira borçlu ödemede bulunduğunda alacaklıya halef olacağından, diğer müteselsil borçlulara başvurabilecektir.Yine 6098 sayılı yasanın 166. maddenin 2. fıkrasında "borçlulardan biri, alacaklıya ifada bulunmaksızın borçtan kurtulmuşsa diğer borçlular bundan ancak durumun veya borcun niteliğinin el verdiği ölçüde yararlanabilirler." şeklindeki hüküm dikkate alındığında dosyamız davacısı tarafından, kredi sözleşmesinin kefili olan ve aynı zamanda aynı kredi sözleşmesinden kaynaklı ipotek veren konumunda bulunan ve davacının kızı ve damadı olan ... ve ...'nin 7.000.000,00 TL'lik taşınmazları üzerinde bulunan birinci sıradaki ipoteği, alacağı temlik aldığı gün feketmiş olması hususunun bu noktada yapılan değerlendirmesinde bunun kredi sözleşmesinin müteselsil kefilleri olan ve kredi sözleşmesinden kaynaklı olarak icra takibine maruz kalan dosyamız davalılarının aleyhine, zararına bir alacaklı hareketi olduğu, zira davalılar tarafından muhtemel ödeme halinde davacının kızı ve damadı olan diğer müteselsil borçlulara yapılacak başvuruda ipoteğin fek edilmiş olması nedeniyle ipoteğe
 başvurma imkanından yoksun bırakmış olduğu sabittir. Her ne kadar davacı tarafça bilahare sunulan beyan dilekçesinde 7.000.000,00 TL'lik ipoteğin fekkine karşılık 834.433,00'er TL kızı ve damadından tahsilatta bulunduğu, bunun toplamda 1.678.866,00 TL ye karşılık gelmesine rağmen bu tahsilata karşılık dava dışı kredi sözleşmesinin müteselsil kefilleri olan ve kredinin kullanıldığı ... A.Ş'nin de hakim ortakları olan kızı ... ve damadı ...'in taşınmazları üzerindeki tahsilatı çok aşan miktarda 7.000.000,00 TL'lik ipoteği fek etmiş olması, davalılar aleyhine bu müteselsil kefil borçluları borçtan kurtamış olduğuna kanaat getirilmiştir. Yine davacının aynı mahiyette ipotek verenlerden ...'nın 1.600.000,00 TL'lik ipoteği de fek ederek dosyamız davalıları aleyhine 6098 sayılı yasanın 166. maddesine aykırı davranmıştır.
 
@@ -78,6 +84,8 @@ başvurma imkanından yoksun bırakmış olduğu sabittir. Her ne kadar davacı 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2020/399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619036000)
 
 Ş.'den alacağın temliki yoluyla devralındığı, Mahkemece yeterli araştırma yapılmadan, kredi sözleşmesindeki imzanın "...kuvvetle muhtemel ...'ın eli ürünü olmadığı hususlarını bildirir kanaat raporudur." şeklindeki muğlak ifade içeren rapor esas alınarak karar verildiği, alacağı temlik yoluyla devralan davalı şirketin kredi sözleşmesi dosya borçlusu veya kefillerinin imzalarının doğruluğunu araştırmasının mümkün olmadığı gibi bu gibi işlemlerde temlik eden bankaya güvenin esas olduğu, temlik alınan alacakların dayanak iş ve işlemlerinin hukuka uygunluğunun alacağı temlik eden bankaya ait olduğu, davalı şirketin davalı banka ile birlikte sorumlu tutulmasının yanlış olduğu, müvekkili şirketin kötü niyetli olmadığı, ayrıca İİK 72/5. maddesi gereğince, % 20 oranında kötü niyet tazminatına hükmedilmesi gerekirken % 40 oranında kötü niyet tazminatına hükmedilmesinin hatalı olduğu hususlarına ilişkindir. Dava, 2004 Sayılı İİK'nın 72/3. maddesi gereğince menfi tespit talebine ilişkin bulunmaktadır. 1)Davaya konu İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı icra takibi, kredi sözleşmesi nedeniyle alacaklı konumunda bulunan davalı ... A. Ş. tarafından başlatılmışsa da; ... Bankası A. Ş.
 Başka icra takip dosyalarındaki alacağı ile birlikte davaya konu icra takip dosyasındaki alacağını Beyoğlu ... Noterliği'nin 29/12/2010 tarih ve ... yevmiye nolu "Tahsili Gecikmiş Alacak Satış Sözleşmesi" ile diğer davalı ... A. Ş.'ye temlik etmiş bulunmaktadır. Bu durumda ... Bankası A. Ş.'nin icra takip dosyasında alacaklı sıfatı sona ermiş, dosyada taraf sıfatı kalmamıştır. Davacı tarafça icra dosyasındaki alacağın temlik edilmesinden yaklaşık 5 yıl sonra 08/06/2015 tarihinde, alacağı temlik eden ... Bankası A. Ş.'ye de husumet yöneltilerek dava açılmış bulunmaktadır. Davalı ... A. Ş.'nin usulüne uygun bir şekilde düzenlenen alacağın temlik sözleşmesi ile dava açılmadan çok önce, icra dosyasındaki alacağını diğer davalı ... Yönetimi A. Ş.'ye temlik etmiş olması nedeniyle açılan davada pasif husumet ehliyeti bulunmamakta olup, davalı ... A.
@@ -89,6 +97,8 @@ Başka icra takip dosyalarındaki alacağı ile birlikte davaya konu icra takip 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- İstanbul 10. Asliye Ticaret Mahkemesi'nin 08/05/2017 tarih ve 2015/625 E., 2017/660 K. sayılı kararına karşı davalı ... A. Ş. vekili tarafından yapılan istinaf talebinin yukarıda (1) nolu bentte gösterilen sebeplerle KABULÜNE, davalı ... A. Ş. vekili tarafından yapılan istinaf talebinin yukarıda (2) nolu bentte gösterilen sebeplerle REDDİNE, (3) nolu bentte gösterilen sebeplerle KABULÜNE, 1/1- Davalı ... A. Ş. tarafından yatırılan 2.030,00 TL nispi istinaf karar ve ilam harcının karar kesinleştiğinde ve talep halinde davalı ...Ş.'ye İADESİNE, 1/2- Davalı ... A.Ş. tarafından yatırılan 2.0229,74 TL nispi istinaf karar ve ilam harcının arar kesinleştiğinde ve talep halinde davalı ... A.Ş.'ye İADESİNE, 1/3- İncelemenin duruşmasız olarak yapılması sebebiyle avukatlık ücreti takdirine YER OLMADIĞINA, 1/4- İstinaf aşamasında davalılar tarafından yapılan yargılama giderlerinin takdiren kendi üzerlerinde bırakılmasına, 2- İstanbul 10. Asliye Ticaret Mahkemesi'nin 08/05/2017 tarih ve 2015/625 E., 2017/660 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2020/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614373100)
 
 Dava, bankanın Fon'a devredilmesine bağlı olarak yöneticilerin karar ve işlemlerinden dolayı bankanın uğramış olduğu zararın tazmini, olmadığı takdirde 4389 sayılı yasanın 17/2 fıkrası gereğince şahsi iflası istemine ilişkindir.
 
@@ -110,6 +120,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 13. HD 2019/1876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559876800)
+
 Dava, genel kredi sözleşmesine dayalı alacağın tahsili için yapılan takipten dolayı borçlu olunmadığının tespiti davasıdır.
 
 …
@@ -121,6 +133,8 @@ Hesap kat ihtarında belirtilen alacak miktarı dikkate alınarak ve müteselsil
 
 ## İstanbul BAM 13. HD 2019/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508086900)
+
 Şti. arasında imzalandığı, iş bu genel kredi sözleşmesinde davalı ... asıl veya müşterek borçlu ya da müteselsil kefil olarak imzasının bulunmadığı, Anadolu ... icra dairelerinin davaya konu takiplerinin dayanağı kredi hesaplarının bu kredi sözleşmesine istinaden açıldığı ve kredilerin kullandırıldığı, takip dayanağı borçların bu kredilerden kaynaklandığı anlaşılmıştır.Buna göre, asıl dava konusu takiplerin dayanağı borçların davalının imzasının bulunmadığı ... nolu 19/08/2013 tarihli genel kredi sözleşmesi kapsamında asıl borçluya kullandırılan krediden kaynaklandığı, 19/08/2013 tarihli iş bu yeni genel kredi sözleşmesi imzalanmadan önce asıl borçlu şirket ile temlik eden banka arasında imzalanmış olan ve davalının da müteselsil kefil olarak imzasının bulunduğu ... nolu 18/03/2010 tarihli genel kredi sözleşmesi ile kullandırılan kredi borcunun ödeme ile kapatıldığı, bankanın asıl borçluya ibraname verdiği, davalının asıl borçlu şirket ortaklığından ayrılmasından sonra temlik eden bankanın Pendik E5 şubesi ile asıl borçlu şirket arasında 19/08/2013 tarihli yeni bir Genel Kredi Sözleşmesi imzalandığı, bu genel kredi sözleşmesinde önceki sözleşmelerin devamı niteliğinde olduğuna
 ilişkin bir kaydın belirtilmediği, bu sözleşmede davalının imzasının bulunmadığı, yeni imzalanan kredi sözleşmesi gereğince kullandırılan kredi borcundan dolayı davalının sorumlu tutulamayacağı (Yargıtay 19 HD'nin 2018/2231-6498 E.K.; 2016/20198 E., 2018/5840 K.; 2016/20187 E., 2018/5839 K.; Yargıtay 11. HD'nin 2017/785 E., 2018/6287 K. sayılı kararları da bu yöndedir), birleşen davanın konusunu oluşturan İstanbul Anadolu .... İcra müdürlüğünün ... E. sayılı takip dosyasının dayanağı olan bononun asıl borçlu şirkete 18/03/2010 tarihli genel kredi sözleşmesi ile kullandırılan kredinin teminatı olarak verildiği, bu bonoda kefil olarak birleşen dava davacısının imzasının bulunduğu, söz konusu bononun teminat olarak verildiğinin gerek bononun tanzim tarihi, gerekse takipte İstanbul Anadolu.... İcra Müdürlüğünün ... E. sayılı ve İstanbul Anadolu .... İcra Müdürlüğünün ...
 
@@ -130,6 +144,8 @@ Her ne kadar asıl davada alacaklının itirazın iptali talebi reddedilmiş, bi
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı / birleşen davada davalının ve davalı / birleşen davada davacının her iki dava yönünden istinaf başvurularının 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490204000)
 
 İcra Müdürlüğünün ... esas sayılı takip dosyası nedeni ile davacının 13.221,74 TL borçlu olmadığının tespitine, 3-Davacının temlik işleminin iptaline ilişkin isteminin ve fazlaya ilişkin istemin her iki dosya yönünden reddine" karar verilmiş, karara karşı davalı ... vekilince istinaf yoluna başvurulmuştur.Davalı ... vekili istinaf başvuru dilekçesi ile:
 Temlik işleminin muvazaalı olmadığı kabul edilerek verilen kararda müvekkili lehine vekalet ücretine hükmedilmesi gerekirken davacı lehine hareket edilmesinin doğru olmadığını, müvekkilinin borçlulardan ....'ın eşi olması ve geçerli kabul edilen dosya alacağını temlik almasının alacaklı ve borçlu sıfatlarının birleştiğini ortaya koymayacağını, dosyaya ibraz edilen banka kayıtlarından da anlaşılacağı üzere müvekkilinin ödemelerini kendi özel hesabından ve kendi mal varlığından yaptığını, ödemenin ... tarafından yapıldığının davacı tarafça ispatlaması gerektiğini, mahkemece bilirkişi raporu aynen kabul edilerek karar verildiğini, verilen kararın çelişkili olduğunu, TBK'nın 581.ve 587. maddeleri uyarınca payından fazla ödeme yapan kefilin diğer kefillere rücu hakkının bulunduğunu, bu durumda ... için müvekkilinin ödeme yapmasına gerek olmadığını, ibraz edilen bilirkişi raporunun denetime elverişsiz olduğunu, takibin Euro ile yapıldığının farkına varılmadığını, takip tarihinden sonra oluşan faiz, vekalet ücreti, harç ve icra giderlerinin de ödemeye dahil olup yapılan hesaplamada sadece takip miktarının esas alındığını, bu durumun mahkemenin hatalı karar verdiğini ortaya koyduğunu,

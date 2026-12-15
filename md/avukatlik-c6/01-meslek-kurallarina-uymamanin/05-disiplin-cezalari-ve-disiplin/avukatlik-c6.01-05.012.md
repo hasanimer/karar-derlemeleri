@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 2. HD 2023/2809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981154000)
+
 Davacı kadın vekili dava dilekçesinde; banka hesabından çekilen para yönünden fazlaya ilişkin hakları saklı kalmak kaydı şimdilik 10.000,00 TL alacağın hesaplardan paranın çekildiği tarihten itibaren faizi ile birlikte davalı ...'dan tahsiline; taşınmazın müvekkilinin ailesinin paraları ile alınması nedeni ile tapusunun iptali ile müvekkili adına kayıt ve tesciline; bunun mümkün olmaması halinde mal rejimi çerçevesinde yarısının tapusunun iptali ile müvekkili adına kayıt ve tesciline: bunun da mümkün olmaması halinde yarısının rayiç bedelinin tazminat olarak müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ vekilin feragatinin geçerli olup olmadığının incelenmediğini, müvekkiline
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2022/4965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850812100)
 
 Dava, gayrimenkul satış vaadi sözleşmesine dayalı tapu iptal ve tescil, olmadığı takdirde tazminat ve zilyetliğin tespiti istemlerine ilişkindir.
 
@@ -60,6 +64,8 @@ HMK'nun 150. maddesinden, hiç bir yorum yapılmasını gerektirmeyecek derecede
 
 ## Yargıtay 3. HD 2020/6403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623643900)
+
 Davacı, davalı kurum tarafından hakkında 170.000,00 TL ceza uygulandığını, yapılan işlemin usul, yasa ve hakkaniyete aykırı olduğunu belirterek davalı kurumca uygulanan kurum zararı, cezai şart ve uyarı cezasının iptaline karar verilmesini talep etmiştir.
 
 Davalı vekili yapılan işlem ve uygulanan cezanın sözleşme hükümlerine uygun olduğunu savunarak davanın reddine karar verilmesini dilemiştir.
@@ -77,6 +83,8 @@ Avukatlık Kanunu'nun 153. maddesine göre, hakkında meslekten çıkarma cezas�
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nun 373/1 maddesi uyarınca temyiz olunan Bölge Adliye Mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2020/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593232900)
 
 Dava, meslek kuruluşu tarafından verilen disiplin cezası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -99,6 +107,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle 
 
 ## Yargıtay 13. HD 2018/10414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479970500)
+
 Davacı, ... 1.Asliye Hukuk Mahkemesi'nin 2012/106 esas sayılı dosyasında davalının avukatı olarak görev yaptığını,ilgili dosyada asıl ve karşı dava olmak üzere iki adet iş için davalının vekaletini üstlendiğini, bu işler için avukatlık ücret sözleşmesi imzaladıklarını, bu sözleşmeye göre asıl dava için 4.000,00 TL üzerinden anlaştıklarını, karşı dava için ise vekalet ücretinin %12 olarak belirlendiğini, eldeki davadaki talebin yalnızca asıl davaya ilişkin olduğunu, karşı dava yönünden haklarını saklı tuttuğunu ancak gerekçe gösterilmeden haksız azledildiğini, alacağın takibi için başlattığı takibe de haksız itiraz edildiğini ileri sürerek, itirazının iptali ile takibin devamına, davalının %20 oranından az olmamak kaydı ile icra inkar tazminatına hükmedilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -115,6 +125,8 @@ Birliği'nce 60 gün içinde İdare Mahkemesi'nde dava yolu açık olmak üzere 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/8908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485278600)
 
 Davacı, 2008 yılında davalı ile aralarında vekalet ilişkisi kurulduğunu, davalının bazı dosyalarını takip ettiğini, dosyalardan birinin halen derdest olduğunu, diğerinin ise sonuçlandığını, davalının kendisini 25.06.2012 tarihinde haksız olarak azlettiğini, hak ettiği vekalet ücretlerinin ödenmediğini, 21.000,00 TL vekalet ücretinin davalıdan faiziyle birlikte tahsiline karar verilmesini istemiş, ıslah dilekçesiyle talebini 48.750,00 TL olarak arttırmıştır.
 
@@ -136,6 +148,8 @@ SONUÇ: Yukarıda 1., 2. ve 3. bentlerde açıklanan nedenlerle hükmün davalı
 
 ## Yargıtay 13. HD 2018/7616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431183100)
+
 Davacılar, davalının ... 3.Noterliği’nin 19.7.2006 tarihli vekaletnamesiyle dava dışı kişiler ile birlikte kendilerini avukat olarak vekil tayin ettiğini ve aralarında 19.7.2006 tarihli avukatlık ücret sözleşmesi düzenlendiğini, bunun üzerine bir kısım davacılar vekili olarak ve vekalet aldığı kişiler adına ... 2.
 
 …
@@ -151,6 +165,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün temyiz eden davacılar yararına 
 
 ## Yargıtay 4. HD 2018/5918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463395400)
+
 Dava, kişilik haklarına saldırıdan kaynaklanan manevi tazminat istemine ilişkindir.
 
 …
@@ -164,6 +180,8 @@ Dosya kapsamından, davacının başvurusu üzerine, ... Barosu Disiplin Kurulun
 SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 04/10/2018 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2017/1219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318132700)
 
 Davacı, ... ... İcra Müdürlüğü'nün 2007/18303 dosyasındaki alacağının borçlu tarafından ödenmemiş olduğundan halen var olduğunun, karşı tarafın iddiasının aksine menfi tespitine karar verilmesinini talep etmiş, alacak miktarının fazlaya ilişkin talep hakkı saklı kalmak kaydı ile 7.200,00 TL olduğunu, bu nedenle ... ... İcra Müdürlüğü'nün 2007//18303 sayılı dosyasındaki alacağın menfi olarak tespitine karar verilmesini talep etmiş; Mahkemece talebin açıklanmasının istenilmesi üzerine fazlaya ilişkin hakları saklı kalmak kaydı ile 7.500,00 TL alacağın davalıdan tahsilini istemiştir.
 
@@ -179,6 +197,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararın
 
 ## Yargıtay 13. HD 2016/1049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217463100)
+
 Davacı avukat olduğunu, davalının vekili olarak boşanma davasını takip ettiğini, vekalet ücretinin ödenmediğini, haksız olarak azledildiğini, kendisine iftira atılarak savcılığa ve baroya şikayet edildiğini, yargılanmak zorunda kaldığını, beraat ettiğini, bu olaylar nedeniyle mesleki, sosyal ve şahsiyet haklarının ihlal edildiğini ileri sürerek, 50.000 TL manevi tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -193,6 +213,8 @@ SONUÇ: Yukarıda birinci bent gereğince diğer temyiz itirazlarının reddine,
 
 ## Yargıtay 9. HD 2015/8232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/158696400)
+
 Yerel mahkemece, davanın reddine karar verilmiştir.
 
 …
@@ -200,6 +222,8 @@ Yerel mahkemece, davanın reddine karar verilmiştir.
 Dosyanın incelemesinde, mahkemece davacının tahsil ettiği vekalet ücretlerini uhdesinde tutması ve davalı tarafa vermemesi nedeniyle iş akdinin haklı nedenle feshedildiğinin kabul edildiği, dosya içeriğine göre davalı tarafın, davacıyı Baro Disiplin Kuruluna ve Cumhuriyet Savcılığına şikayet etmesi nedeniyle taraflar arasındaki güven ilişkisinin zedelendiği ancak fesih sebebine göre haklı fesih niteliğinde olmayıp geçerli fesih olduğu anlaşıldığından davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile sonucu itibariyle doğru olan kararın bu değiştirilmiş gerekçe ile ONANMASINA, 25.02.2015 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 13. HD 2015/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170768200)
 
 Davacı, davalılardan ...‘ın avukatı olarak, diğer davalılar .... ve ... aleyhine ....İcra Müdürlüğüne ait 2010/2218 esas sayılı dosyası üzerinden takip başlattığını, ne var ki tarafların sulh olduklarını, vekaletten haksız olarak azledilip, ücretinin ise ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere şimdilik 20.000,00 TL ücret alacağının faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -218,6 +242,8 @@ O halde mahkemece azlin haklı olup olmadığı konusunda, öncelikle idare mahk
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/41408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103478300)
 
 Davacı, avukat olan davalının Ünye 2.Asliye Hukuk Mahkemesinde muris muvazaasına dayalı tapu iptal ve tescil davasını adına takip ettiğini, onayı ve bilgisi olmadığı halde dava konusu 6 ve 51 nolu parsellerle ilgili taşınmazlardan feragat ettiğini, diğer dava konusu taşınmazlardan hissesini dava sonucunda aldığı halde, feragat edilen parsellerden hissesini alamadığı için maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 3000 TL maddi ve 5000 TL manevi tazminatın yasal faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 

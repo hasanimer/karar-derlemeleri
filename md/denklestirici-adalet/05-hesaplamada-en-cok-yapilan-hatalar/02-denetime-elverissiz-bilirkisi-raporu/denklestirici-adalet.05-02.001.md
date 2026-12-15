@@ -39,6 +39,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 7. HD 2024/3804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096235800)
+
 Denkleştirici adalet ilkesi gereği düzenlenen bilirkişi raporunun hatalı olduğunu, rapor hükme esas alındığı için müvekkilinin zarar gördüğünü beyanla, istinaf sebepleri ile aynı sebeplere dayanarak Bölge Adliye Mahkemesinin kararının kaldırılarak, İlk Derece Mahkemesi kararının bozulmasını talep etmiştir.
 
 …
@@ -46,6 +48,8 @@ Denkleştirici adalet ilkesi gereği düzenlenen bilirkişi raporunun hatalı ol
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092705800)
 
 Davacılar vekili; davacılardan Ahmet ile diğer davacı ...'nin murisi olan ...'nın davalı ile aralarında harici olarak iki adet gayrimenkul zilyetlik devri ve satış sözleşmesi yaptıklarını, buna göre davalının zilyetliğindeki Antalya İli Kumluca İlçesi Çavuşköy Köybük mevki doğusu 1804 - 1805 - 1806 parsel, batısı 2045 parsel, güneyi 2045 parsel ve kuzeyi 1810 ve 1696 parsel olan 22.958 metrekarelik arazinin 1/2'sine tekabül eden 11.479 metrekarelik kısmının güney tarafında kalan kısmını ... ve ...'na zilyetliği ile birlikte sattığını, bu kısmın 4.000 metrekaresini ...'na geriye kalan 7.479 metrekaresini ...'e vermeyi davalının kabul ve taahhüt ettiğini, davalının satış bedelini nakten aldığını, yine sözleşmeye dayanarak aynı yer Mezgittepe mevki 8.000 metrekarelik gayrimenkulün krokide gösterilen ve tapuda 104 ada 9 ve 28 parsellere tekabül eden 2.000 metrekarelik kısmı ...'na geriye kalan 4.000 metrekarelik kısmı ...'e bedeli karşılığında davalının sattığını, parasını peşin aldığını, davacıların zilyetliği ellerinde bulundurduklarını, ancak ifa imkanı olmadığından ferağ işlemini yaptıramadıklarını, bedel ödenmesi taleplerinin de davalıca kabul görmediğini ileri sürerek; satış
 vaadi sözleşmesine konu yerlerin davacılar adına tescilini, tescilin mümkün olmaması halinde dava tarihi itibariyle taşınmazların bedelinin yasal faizi ile davalıdan tahsilini talep etmiş, 25.10.2023 tarihli ıslah dilekçesi ile dava değerini 17.946.595,98 TL'ye çıkartmıştır.
@@ -70,6 +74,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 7. HD 2023/991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897450600)
+
 Davacılar vekili dava dilekçesinde, tarafların babası ve ortak mirasbırakanı ...'nin 05.03.2008 tarihinde öldüğünü, mirasbırakanın sağlığında müvekkillerinden mal kaçırmak amacıyla davalıya Gazinantep ili, Şahinbey ilçesi, Gülpınar Köyü'nde bulunan 108 ada 24 parseli, 116 ada 166 parseli, 107 ada 104 parseldeki 1/2 hisseyi, 114 ada 17 parseldeki 1/2 hisseyi, aynı yer İstiklal Mahallesinde bulunan 3901 ada 1 parseldeki 140/35450 hisseyi, ... plakalı dolmuşu, Cumhuriyet dolmuş hattını, ... plakalı traktörü, ... plakalı Ford Connect marka aracı karşılıksız olarak kazandırdığını, devir tarihlerinde 17-18 yaşlarında olan davalının alım gücünün bulunmadığını, davalının geçimini üzerine aldığı şehir içi dolmuş hattının gelirleriyle sağladığını belirterek mirasçılardan mal kaçırma amaçlı muvazaalı devirlerin iptali ile müvekkilleri adına miras payları oranında tescilini uygun görülmezse terditli tenkisini istemiştir.
 
 …
@@ -85,6 +91,8 @@ Eldeki davada bir kısım tasarruflar bakımından mirasbırakanın davalıya pa
 Davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/3660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791109900)
 
 Davacılar;
 1987 ve 1988 tarihli satış mukaveleleri ile davalıların kök murisi ...'tan satış bedelini ödeyerek zilyetliğini teslim aldıkları taşınmaz üzerine ev yaptıklarını, 28/11/2013 tarihinde belediyeye vergi yatırılacağı, alan kişilerin birleşerek ödemeleri gerektiği söylenerek tüm davacılardan 143 TL tahsil edildiğini, ancak davalıların tapu devrini vermeyip söz konusu taşınmazı dava dışı üçüncü kişiye sattığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 100'er TL'nin davalılardan müştereken ve müteselsilen dava tarihinden itibaren işleyecek yasal faizi ile tahsiliyle davacılara verilmesine, davacı ... hakkında satış tarihinden itibaren bileşik kredi faizi işletilecek ise bu davacı açısından davanın terditli değerlendirilerek dava değerinin şimdilik ve fazlaya ilişkin tüm hakları saklı kalmak kaydıyla o zamanki değerle 100 TL olarak değerlendirilmesine ve faizin satış tarihinden itibaren yürütülmesine, tüm davalılar açısından ödeme tarihinden itibaren faiz işletilmesine karar verilecek ise davanın terditli değerlendirilerek dava değerinin şimdilik ve fazlaya ilişkin tüm hakları saklı kalmak kaydıyla o zamanki değerle 100 TL olarak değerlendirilmesine ve faizin
@@ -104,6 +112,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle taraf vekillerinin sair 
 
 ## Yargıtay 13. HD 2019/12342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645986600)
+
 Davalı, sözleşmenin 18/08/1992 tarihinde tanzim edildiğini, dolayısıyla dava tarihi itibariyle 10 yıllık zaman aşımının dolduğunu, öncelikle bu nedenle esasa girmeden davanın usulden reddi gerektiğini, davacının baştan itibaren taşınmazın durumunu bildiğini, sözleşmenin tapu devri sözleşmesi olmadığını, bilerek ve isteyerek uyuşmazlığa konu zilyetlik devri sözleşmesini yaptığını, sözleşme gereği o tarihte zilyetliğin de davacıya devredildiğini, üzerine düşen yükümlülüğü yerine getirdiğini, tapu kayıtlarının aleni olduğunu belirterek, bu nedenlerle davanın reddini savunmuştur.
 
 Mahkemece, davacının, fazlaya ilişkin haklarının saklı kalmak kaydı ile davasının kabulü ile 9.000,00-TL'nin dava tarihinden itibaren yasal faiziyle birlikte davalıdan alınıp davacıya verilmesine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
@@ -120,6 +130,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan hükmün d
 
 ## Yargıtay 3. HD 2018/10746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469366900)
+
 Davacı; ... İlçesi, ... Mahallesi, ...
 
 …
@@ -129,6 +141,8 @@ Mevkii 70 sayılı parselin 300 m2’lik kısmı olduğu, sözleşme bedelinin 2
 alınarak hüküm tesisi, usul ve yasaya aykırı olup, bozmayı gerektirir.Kabule göre; farklı bilirkişilerden 2 adet raporu alındığı, alınan raporlar arasında hesaplama yöntemi ve sonuca dair çelişkilerin olduğu, mahkemece en son alınan rapora itibar edilerek hüküm kurulduğu, hükme esas alınan raporda, hesaplamaya dahil edilen sözleşme tarihindeki asgari ücret miktarının Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü verileri ile uyuşmadığı anlaşılmıştır.Mahkemece, raporlar arasındaki çelişkinin giderilmesi için önceki bilirkişiler dışında oluşturulacak uzman bilirkişi kurulundan Yargıtay taraf denetimine elverişli ayrıntılı rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerekirken, raporlar arasındaki çelişki giderilmeden, yazılı şekilde hüküm tesis edilmesi doğru görülmemiştir.SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, ikinci bendde açıklanan nedenlerle hükmün HUMK.nun 428.
 
 ## Yargıtay 13. HD 2018/6374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427383000)
 
 Davacı, davalı ile yapılan 11/09/2008 tarihli sözleşme ile inşa edilen "Meritlife Kent" projesinden daire satın aldığını, dairenin teknik şartnameye uygun olarak 31/12/2009 tarihinde teslimi hususunda anlaştıklarını, sözleşmede belirtilen bedeli ödemesine rağmen davalı tarafın konutu 01.11.2011 de, 21 ay geç teslim ettiğini, ayrıca teknik şartname ve kataloglara göre eksik olarak teslim ettiğini, bu dava konusunun ortak alanlara ilişkin eksikler olduğunu ve fazlaya ilişkin hakkı saklı kalmak kaydıyla, 10.000,00TL değer kaybını dava ettiklerini; bununla birlikte, sözleşmeye göre geç teslimde aylık 300USD gecikme cezasının öngörüldüğünü ileri sürerek, toplam 5.400USD'nin dava tarihindeki TL karşılığı olan 10.510,56TL cezai şart alacağını istemiş; 10.09.2014 tarihli ıslah dilekçesi ile alacak talebini, 33.000,00TL değer kaybı ve 10.510,56TL cezai şart alacağı olmak üzere artırmıştır.
 
@@ -147,6 +161,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün temyiz eden davalı yararına
 
 ## Yargıtay 3. HD 2017/17942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388431300)
+
 Davalı; davacının yoğun ısrarı nedeniyle taşınmazı sattığını, taşınmazın 1.844,88 m2 lik kısmının orman olarak tespit gördüğünü, davacının tespite itiraz etmediğini, kendisinden dava açmasını istediğini, tüm masrafları ödeyerek dava açtığını, mahkeme masraflarını ödemediği gibi kötüniyetli olarak dava açtığını savunarak davanın reddini istemiştir.
 
 Mahkemece; denkleştirici adalet ilkesine göre ödediği bedeli talep edebileceği gerekçesiyle bilirkişi raporu doğrultusunda davanın kısmen kabulü ile 8.112,19 TL’nin dava tarihinden itibaren yasal faiziyle davalıdan tahsiline karar verilmiş, hüküm süresi içerisinde davacı vekili tarafından temyiz edilmiştir.
@@ -158,6 +174,8 @@ O halde mahkemece; dava konusu 2.000,00 m2 taşınmaz yönünden 11/10/1989 tari
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nun 428.maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230104100)
 
 Davacı vekili, dava dilekçesi ile; davacının, kendi evi ile komşusu davalının evinin arasına sınır duvarı yaptırmak istediğini, davacının harici sözleşme ile davalının arsasından 34 m2 bölümü (eski TL ile)320000 TL ödeyerek satın aldığını,aldığı yeri kendi arsasına kattığını,buraya duvar ördüğünü; davalının, taşınmazını 3. kişiye sattığını ,bu kişinin duvarın yıkılmasını istediğini ileri sürerek; duvar için 1.000.00.- TL, arsa için 1.000.00. - TL olmak üzere 2.000.00.- TL alacağın sözleşmenin yapıldığı 30/06/2000 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiş,fazlaya ilişkin haklarını saklı tutmuştur.
 
@@ -173,6 +191,8 @@ Ayrıca, yukarıda anılan ilkeler nedeni ile duvar bedelinin de dava tarihine g
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2015/9160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186953300)
 
 Davacı, kardeşi olan davalı ile birlikte 15.6.1996 tarihli sözleşme ile dava dışı müteahhit tarafından yapılacak olan binadan birer adet daire satın aldıklarını, müteahhitin işi bırakması nedeniyle dairelerin tamamlanıp teslim edilemediğini, Almanya’da işçi olarak yaşadığından, daire nedeniyle ödemiş olduğu bedelin tahsili için davalıya 26.12.1989 tarihli vekaletname verdiğini, yurt dışında olduğu sırada davalının, arsa sahibine karşı açmış olduğu davada, mahkemeye sahte bir temlikname ibraz etmek suretiyle, sözleşmeden kaynaklanan tüm alacağın kendisi adına karar altına alınmasını sağladığını, bu durumu öğrenince davalıyı 8.9.2006 tarihinde vekaletten azlettiğini ileri sürerek, davalının tahsil ettiği miktardan kendisine düşen hisse bedeli olan 85.000,00 TL’nin ödetilmesine karar verilmesini istemiştir.
 
@@ -191,6 +211,8 @@ SONUÇ : 1. bent gereğince davalının diğer temyiz itirazlarının reddine, 2
 
 ## Yargıtay 3. HD 2015/5746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140894100)
+
 Davacılar vekili dava dileçesinde, davacıların 1990 yılında davalı belediyeden encümen kararı ile iki kasap dükkanı satın aldıklarını, dükkanlar için ayrı ayrı 70.000.000'er TL satım bedeli ve ayrıca 3.000.000 TL imalat bedeli ödediklerini, dükkanların bulunduğu arazinin hazineye ait olduğunu öğrendiklerini, hazine tarafından ecrimisil talep edildiğini belirterek ödenen bedelin günümüz koşullarına uyarlanarak şimdilik 17.000 TL'nin tahsilini talep etmiştir.
 
 …
@@ -207,6 +229,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2014/7772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88635600)
+
 Davalı savunmasında; davacının dava dilekçesinde iddia ettiği hususların gerçeği yansıtmadığını, davacı tarafın 2005 yılında ödediği bedeli değil bu bedelin dava tarihi itibari ile güncel değerini istemesinin hukuka aykırı olduğunu, davacı tarafından anılan sözleşmelerin imzasından bu güne kadar sözleşmeye konu otelin bulunduğu arsaların satın alınması için hiç bir şekilde herhangi bir bedel ödemediğini beyan ederek, davanın reddine karar verilmesini talep etmiştir.
 
 Mahkemece, davanın kabulüne karar verilmiştir.
@@ -222,6 +246,8 @@ Dava konusu uyuşmazlık, taraflar arasında yapılan geçersiz gayrimenkul sat�
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/2687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88443800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 1993 yılında davalıdan arsa satın aldığını, arsanın orman sınırları içinde kaldığı gerekçesiyle Orman Genel Müdürlüğü tarafından tapu iptal ve tescil davası açıldığını, davada arsa değerinin 8.000,00 TL olarak gösterildiğini, yargılama sonunda mahkemece davanın kabulü cihetine gidilerek müvekkili adına olan tapu kaydının iptaline karar verildiğini belirterek; 8.000,00 TL'nin tapu iptal ve tescil kararının kesinleştiği 24.05.2010 gününden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

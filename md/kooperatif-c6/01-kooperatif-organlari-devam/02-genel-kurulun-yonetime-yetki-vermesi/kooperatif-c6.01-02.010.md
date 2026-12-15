@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2021/1882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695434500)
+
 Kararların oy birliği şart olmayan hallerde tipik özelliği, geçerli çoğunlukla alınmaları halinde karara katılmayan veya aykırı yönde oy kullanan kişileri de birlik ilişkisi içinde yer almaları sonucu bağlamalarıdır. Bu hukuki sonucun konumuz açısından özelliği genel kurul kararına katılmamış ya da çekimser veya muhalif kalmış kooperatif ortaklarının da ortaklık payı dışındaki ödemelerle yükümlü olacaklarıdır. Yukarıda izah edildiği gibi kooperatif üyelerinin alınan genel kurul kararı ile bağlı olduğu açıktır.Konut yapı kooperatifleri örnek ana sözleşmesinde isabetli olarak ortaklık payı dışındaki ödemeler düzenleme konusu yapılmıştır. Buna göre, “ortaklar, taahhüt ve tediye ettikleri ortaklık payı bedelleri dışında, kooperatif amaçlarının gerçekleşmesini sağlamak üzere genel kurulca kararlaştırılacak miktarlardaki, arsa, alt yapı, inşaat ve benzeri gider taksitlerini ödemek zorundadırlar” hükmü konmuştur (m. 21). Görüldüğü gibi, çeşitli amaçlarla toplanabilecek bu ödemelerin taksit ile ödeneceği ifade edilmiştir. Genel hükümler açısından kıyasen uygulanacak olursa bir nevi borcunun birden fazla defada ödenmesinin taksit oluşturacağı ifade edilebilir.
 Somut olayda da inşaat maliyetinin ve ek maliyetinin 24 eşit taksit halinde ödeneceği kararlaştırılmış olup, bu kararın ana sözleşmeye uygun olduğu görülmektedir.Tıpkı miktar konusunda olduğu gibi ortaklık payı dışındaki ödemelerin ifa zamanı konusunda da genel kurul iradesi sınırlandırılmamıştır. Borçların ifa zamanının saptanması Borçlar Kanunu'nun konusu içindedir. Borçlar Kanunu'nun ifa zamanının düzenleyen 90. ve devamında düzenlenen hükümler çerçevesinde, genel kurul ani edim olarak bir defada veya aralıklı şekilde belirli bir zaman ölçüsüne bağlı olarak ifa zamanını belirleyebilir. Somut olayda da borcun 24 eşit taksitte ödeneceği kararlaştırıldığı görülmektedir. Bu anlamda alınan kararın ana sözleşmeye, Kooperatifler Kanunu’na, Borçlar Kanunu’na ve iyi niyet kurallarına uygun olduğu anlaşılmıştır.Davacı kooperatifin önceki genel kurullarında kesin maliyet bedelinin hesaplanmasına karar verilmiştir.
 
@@ -36,6 +38,8 @@ Söz konusu belge düzenlendikten sonra kooperatifin inşaatlarının devam etme
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 13/07/2021 tarih ve 2019/559 E - 2021/689 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2021/1344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714343200)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin yıllardır davalı kooperatifin arsa sahibi üyelerinden olduğunu ve halen kooperatif üyeliğinin devam ettiğini, müvekkilinin üyeliğini arsa sahibi üyelerden .......'dan devir ve satın aldığını ve bina yaptırmayan üyelerden olduğunu, genel kurul kararlarında ve yönetim kurulu kararlarında arsa sahibi üyelerin haklarının ihlal edildiğini, usulsüz genel kurul kararının iptalinin gerektiğini, usulsüz olarak üyelerden talep edilen 5.000,00.-TL ödenmesi kararının da iptalini talep ettiklerini; Bu nedenlerle 24/08/2014 tarihli ....... Genel kurul tüm kararlarının iptaline, yargılama giderleriyle vekil ücretinin davalıya tahmiline karar verilmesini talep ve dava etmiştir.
 
@@ -63,6 +67,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1maddesi 
 
 ## İzmir BAM 20. HD 2021/1296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708145400)
+
 Mahkemece; yapılan yargılama sonucunda yukarıda yazılı gerekçelerle asıl ve birleşen davanın reddine karar verildiği, karara karşı asıl/birleşen dava davacı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmaktadır.
 
 1163 S. Kooperatifler Kanunu' nun 42. maddesine göre genel kurul bu maddede sayılan yetkilerini devir ve terk edemez. Bu maddenin 5.bendinde "Kanun veya anasözleşme ile Genel Kurula tanınmış olan konular hakkında karar vermek" yetkisi de sayılmıştır. Bu konularda yönetim kurulunca alınan kararlar geçersiz olacaktır.
@@ -71,6 +77,8 @@ Aynı Kanunun 59.maddesinde; "Temsile yetkili şahıslar kooperatif namına onun
 Kooperatif ve üst kuruluşlarca tanıtma ve ortak kaydetmek amacıyla yapılacak ilan, reklam ve açıklamalar, eksik ve gerçeğe aykırı olamayacağı gibi, yanıltıcı bilgi ve unsurlar taşıyamaz. Yönetim kurulu üyeleri ve temsile yetkili şahıslar, genel kurulun devredemeyeceği yetkilerini kullanamaz." şeklinde düzenleme yapılmıştır.
 
 ## İstanbul BAM 17. HD 2021/961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680984600)
 
 Dava, kooperatif genel kurul kararı gereğince aidat alacağının tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
@@ -84,6 +92,8 @@ Uygulamada, kooperatif ve ortak arasındaki anlaşmazlıkların çoğunun ödeme
 
 ## İstanbul BAM 17. HD 2021/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667336700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, tasfiye haline girmiş olan kooperatifin ancak tasfiye ile ilgili cari işlemleri yaparak tasfiyeye girmesinden önce başlamış ve bitirilmemiş işleri tamamlayarak tasfiyeyi sonuçlandırması gerektiği, tasfiye memurlarının 22.11.2015 tarihli olağanüstü genel kurulda alınan kararı yerine getirme hakları ve yetkileri bulunmadığı gibi kooperatif yönetim kurulunun da artık tasfiye aşamasında böyle bir yetkisi kalmadığı gerekçesi ile DAVANIN KABULÜ ile davalı Tasfiye Halinde SS Ermankent Konut Yapı Kooperatifi'nin 22.11.2015 tarihli olağanüstü genel kurul toplantısında alınmış olan "Belediyeden arsa alımı hakkındaki" kararın İPTALİNE karar verilmiştir.
 
 …
@@ -96,6 +106,8 @@ Somut uyuşmazlıkta, genel kurul kararında gayrimenkul alımında ve satımın
 H Ü K Ü M: Yukarıda açıklanan gerekçelerle; 1-Davalı tarafın istinaf başvurusunun KABULU İLE, HMK'nun 353/1b-2 maddesi uyarınca İstanbul Anadalou 3. Asliye Ticaret Mahkemesinin 28/03/2018 tarih ve 2015/1165 Esas, 2018/289 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2021/68 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626833200)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; bilirkişi raporu ve tüm dosya kapsamına göre; davacının davalı kooperatifin ortağı olduğu, davacının ödeme emri ile ilgili iddialarını ispat edemediği, davacı tarafın ödeme emrinin tebliğine ilişkin tebligatın usulsüz olduğuna dair icra mahkemesi nezdinde herhangi bir şikayetinin bulunmadığı, bu hali ile kanunun kendisine tanıdığı imkanları kullanmayarak ve herhangi bir ihtirazı kayıt koymaksızın takibe konu alacak miktarını ödeyen davacının tebligat usulsüzlüğü ile ilgili iddiasının dürüstlük kuralına aykırı düştüğü, bunun yanı sıra dava dilekçesinde anlatıldığı şekli ile takibi akim bırakmak için davacının üzerine kayıtlı olduğunu belirttiği bir taşınmazı oğlu ...'a devretmiş olması nedeni ile yapmış olduğu tapu harç ve masraflarının davalı kooperatiften talep edilmesinin yine dürüstlük kuralı ile bağdaşmayacağı, davacının davalı kooperatife aidat borcunun bulunduğu, haksız bir icra takibinin söz konusu olmadığı, manevi tazminat şartlarının oluşmadığından bahisle davanın reddine karar verilmiştir.
 
@@ -116,6 +128,8 @@ Bu ilke ve açıklamalar ışığında somut olay değerlendirildiğinde; daval�
 
 ## İstanbul BAM 17. HD 2021/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625220000)
+
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; bilirkişi raporu ve tüm dosya kapsamına göre; gayrimenkulün satış tarihinde rayiç değerinin 476.478,11 TL olduğu, satış tarihi olan 03.11.2015 tarihinde söz konusu gayrimenkulün davalı şirkete 723.000 TL ye satıldığı, davacıların bu satış nedeniyle herhangi bir zararının söz konusu olmadığı, satışın 17.05.2015 tarihli genel kurulda alınan karara göre yapıldığı, gerekli nisabın sağlandığı, genel kurul kararı aleyhine dava açılmadığı, davacılar vekilinin tapu iptal ve tescile ilişkin talebini atiye bıraktığı, davanın bu haliyle Kooperatif ortağının Kooperatif yöneticilerine karşı yöneticilerin işlem ve eylemi sonucu uğradığı zararın tazminine ilişkin sorumluluk davası olup davalı ...
 
 …
@@ -124,6 +138,8 @@ Gayrimenkulün Tüik Yurtiçi Üretici Fiyat Endeksleri dikkate alınarak satı�
 1163 sayılı Kooperatifler Kanunu'nun 42. maddesine göre, genel kurul bütün üyeleri temsil eden en yetkili organ olup, kanun veya ana sözleşme ile genel kurula tanınmış olan konular hakkında karar verme yetkisini haizdir. Davalılar taşınmazı Kooperatif yetkili kurulunun belirlediği değerin üzerinde satmışlardır. Tüm dosya kapsamına nazaran davacılar, davalıların işbirliği içerisinde hareket ettiklerini iddia etmekle davalı şirket yönünden pasif husumet yokluğu nedeni ile davanın reddi doğru olmamışsa da, istinafa gelen yönünden sonuç itibari ile karar doğru olduğundan davacının istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2020/998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580020400)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, savunma, "...davacılar hakkındaki sorumluluk davası eldeki dava açıldıktan sonra açılmıştır, bu durumda davacıların genel kurul kararının esasa ilişkin nedenlerle iptaline ilişkin dava açmakta hukuki yararı bulunmamaktadır. Ayrıca mahkememizin kooperatif organı yerine geçerek bu organın yetkisinde olan bir konu da karar vermesi olanağı bulunmadığı davacıların hükmen ibrasına ilişkin istemlerininde reddine karar verilmesi gerektiği belirlenmiştir." Gerekçesi ile Genel kurul kararının iptaline ilişkin istemin hukuki yarar yokluğu nedeniyle Usulden Reddine, Hükmen ibraya ilişkin talebin ise esastan Reddine, karar verilmiştir …
 
@@ -134,6 +150,8 @@ Denetim kurulu üyeleri 107 kabul oyuna karşılık oy çokluğu ile ibra edildi
 dava tarihi itibarıyla 6102 Sayılı TTK'na eski 6762 TTK'nın 341. maddesine alınmadığı, 1163 Sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla 6102 Sayılı TTK'nın 555/1 maddesi gereğince davanın davacı kooperatif adına temsilcileri veya vekili tarafından açılması gerektiği, 1163 Sayılı Kooperatifler Kanunu'nun 42/4 maddesinde, yönetim kurulu üyelerinin ibraları hakkında karar verilmesinin de genel kurulun devredilemez görev ve yetkileri arasında sayıldığı, dava tarihi itibariyle yönetim kurulu üyeleri aleyhine kooperatif adına açılacak davayı düzenleyen 6762 Sayılı TTK'nın 341. maddesi yürürlükte bulunmamakta ise de, 1163 Sayılı Kooperatifler Kanunu'nun 98. maddesi gereğince uygulanması gereken 6102 Sayılı TTK'nın yukarıda belirtilen hükmü uyarınca kooperatif tarafından yönetim kurulu üyeleri aleyhine açılan sorumluluk davasının görülebilmesi, genel kurul tarafından bu yönde karar alınmasına bağlı olduğu, bu durumun Yargıtay kararları ile de istikrar kazandığı anlaşılmıştır. ( Yargıtay 23 Hukuk Dairesinin 2018/2398 E.
 
 ## İstanbul BAM 17. HD 2019/1055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509575100)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, dosyaya sunulan belge ve kayıtlarla birlikte bilirkişi heyetinin düzenlemiş olduğu 23/01/2012 tarihli bilirkişi raporlarında, davacıların davalı ...Yapı Kooperatifi ortağı oldukları, davacıların diğer davalılar ile herhangi bir akdi ilişkilerinin bulunmadığı, davalı...yönünden tescil ve alacak taleplerinin davanın erken açılması nedeniyle henüz doğurmadığına ilişkin beyanın yeterli görülerek hükme esas alındığı, her ne kadar yargılama aşamasında İstanbul Anadolu 9.
 

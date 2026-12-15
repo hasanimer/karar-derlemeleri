@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2020/3251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606568000)
+
 Davacı vekili, müvekkilinin 17.10.2001 tarihinde dava dışı ...'ın davalı kooperatifteki ortaklık payını noterde devraldığını, bu devrin kooperatife bildirilerek müvekkilinin ortaklığa kabulünün yapılması talep edildiğinde yönetim kurulu başkanının bağış yapmasını istediğini, bunun üzerine ortaklık işlemlerinin yapılması için noterden ihtar çekildiğini davalı kooperatifin bağış miktarı istemini artırarak müvekkilini ortaklığa kabulden kaçınmaya devam ettiğini ileri sürerek, müvekkilinin davalı kooperatifin ortağı olduğunun tespiti ile fazlaya ilişkin hakları saklı kalmak üzere mahrum kalınan kazanç için 10.000,00 TL tazminatın dava tarihinden itibaren reeskont faizi ile birlikte davalıdan alınmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, talebin zamanaşımına uğradığını, davacının üyelik için öngörülen şartlara haiz olmadığını, taşımacılığa uygun aracının bulunmadığını, taşımacılık işi yapmadığını, talebin fahiş olduğunu savunarak davanın reddini istemiştir.
@@ -33,6 +35,8 @@ Dava, davacının davalı motorlu taşıyıcılar kooperatifinin ortağı olduğ
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/2367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580033900)
 
 Davacılar, davalı ile ... Mah. 174 Ada, 9 parselde kayıtlı bulunan A2 Blok Çatı Katı 34 numaralı dairenin satımı konusunda anlaştıklarını, 14.6.2004 tarihinde noterde gayrimenkul satış vaadi sözleşmesi düzenlendiğini, gayrimenkulün alımı esnasında davalı tarafın hiçbir şekilde dairenin bir borcu olmadığı hususunda taahhütte bulunduğunu, bundan sonra da gayrimenkul ile ilgili olarak kooperatife karşı oluşabilecek tüm borçların kendisine ait olduğunu kabul ettiğini, sözleşmeye konu gayrimenkulden kaynaklanan borçlardan dolayı düzenlenen senetlerin kooperatife ödenerek geri alındığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00TL alacağın senetlerin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemişlerdir.
 
@@ -53,6 +57,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacılar yarar
 
 ## Yargıtay 23. HD 2020/1226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588566600)
+
 Davacılar vekili; müvekkillerinin davalı kooperatifte ortak olduklarını, tüm yükümlülüklerini yerine getirdiklerini, davacılar dışındaki ortakların tapularını aldıklarını, davacıların ise tapularını alamadıklarını, davacıların konutlarının yer aldığı 19.
 
 …
@@ -70,6 +76,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekili
 
 ## Yargıtay 23. HD 2020/117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586610800)
+
 Davacı vekili , davalının müvekkili kooperatifin üyesi olduğunu, üyelik aidat borcu ve gecikmeden kaynaklanan alacaklar nedeni ile hakkında Kayseri 3. İcra Müdürlüğünün 2012/4171 Esas sayılı dosyası ile ilamsız icra takibi başlatıldığını, davalının haksız itirazı nedeni ile takibin durduğunu borcun olmadığı yönündeki itirazların haksız ve kötü niyetli olduğunu ileri sürerek, davalının 13.829,65 TL ana para 6.991,00 TL işlemiş faiz toplam 20.820,65 TL üzerinden itirazının iptaline % 40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın öncelikle zaman aşımı nedeni ile reddi gerektiğini, müvekkilinin kooperatif üyesi sıfatı ile tüm ödemelerini eksiksiz yapıp 2001 yılında tapusunu aldığını, müvekkilinden istenilen aidat ve ferilerin hiç bir maddi temeli olmadığını savunarak davanın reddini istemiştir.
@@ -86,12 +94,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 16. HD 2019/8579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645977000)
+
 Kadastro sırasında,.... Mahallesi çalışma alanında bulunan 100 ada 12 parsel sayılı 9904 metrekare yüzölçümündeki taşınmaz, vergi kaydı, ifraz ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edildikten sonra, ek karar ile ... Asliye Hukuk Mahkemesi'nde dava konusu olduğundan söz edilerek, malik hanesi açık bırakılmak suretiyle tespit edilmiş, adı geçen dava dosyasında, iş bu dosya ile birleştirme kararı verilmeden önce HUMK'nın 409/6. maddesi gereğince davanın açılmamış sayılmasına karar verilmiş ve bu şekilde kesinleşmiştir. Taşınmazların kamulaştırıldığı iddiasına dayanarak Kadastro Komisyonuna yaptığı itirazı redddedilen davacı ..., aynı sebebe dayanarak dava açmıştır. Yargılama sırasında müdahil ... Konut Yapı Kooperatifi, satın almaya dayanarak davaya katılmış ve yapılan uygulama kadastrosu çalışması sonucunda taşınmaz, 8.781,67 metrekare yüzölçümü ile yeni 948 ada 5 parsel olarak belirlenmiştir.
 Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli eski 100 ada 12 parsel, yeni 948 ada 5 parsel nolu taşınmazın kadastro tespitinin iptaline, parselin yüzölçümünün, dosyada mevcut fen bilirkişileri ... ve ... tarafından ortak tanzim edilen 27.11.2017 havale tarihli rapor ve ekli krokide belirtilen toplam 8.782,16 metrekare olarak tespiti ile, ... mirasçıları adına payları oranında tesciline karar verilmiş; davacı ... ve müdahil ... Konut Yapı Kooperatifi Başkanlığı vekilleri tarafından ayrı ayrı temyiz edilen hüküm bozulmuş olup, bu kez davalı ... vekili tarafından karar düzeltme isteminde bulunulmuştur.
 
 Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... vekilinin sair itirazları yerinde değildir. Ancak, Dairemizin 25.06.2019 tarih, 2018/2635 Esas, 2019/4828 Karar sayılı ilamı ile; “Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı ... vekili ve müdahil ... Konut Yapı Kooperatifi Başkanlığı vekilinin sair temyiz itirazlarının yerinde olmadığı, ancak, fen bilirkişileri ... ve ... tarafından hazırlanan 21.11.2017 tarihli raporda, çekişmeli taşınmazın bir bölümünün kamulaştırıldığı, bir bölümünün ise kamulaştırma dışında bırakıldığı belirlendiğine göre, kamulaştırılan kısımlar yönünden mülkiyetin tespitine, kamulaştırma dışında bırakılan bölümler yönünden ise tescile karar verilmesi gerekirken, yazılı şekilde karar verilmesinin isabetsiz olduğu”, belirtilmek suretiyle hükmün bozulmasına karar verilmiş ise de …
 
 ## Yargıtay 23. HD 2019/4736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552254600)
 
 Davacı vekili, davalı ...’in kooperatif muhasebecisi, diğer davalıların ise müvekkili kooperatifin eski yönetim kurulu üyeleri olduğunu, Vergi Dairesinin 2011 yılında tuttuğu tutanaklar neticesinde 2008 yılının değişik dönemlerine ait müvekkili aleyhine birtakım beyannamelerin gereği gibi ya da hiç verilmediği sebebine dayalı olarak usulsüzlük cezaları kesildiğini, 18.06.2014 tarihli Vergi Dairesi yazısı üzerine 09.07.2014 tarihinde yapılan ödemeden usulsüzlük yapıldığı yıllardaki yöneticilerin sorumlu olduğunu ileri sürerek 9.331,93 TL’nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2019/4634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551186900)
+
 Davacı vekili; davalının davacı kooperatifin üyesi olduğunu, kooperatifte iki dairenin maliki olduğunu, yapılan genel kurallarda ödenecek aidat ve ek ödemelerin belirlendiğini, tüm üyelerin genel kurula davet edildiğini ve alınan kararlardan bilgilendirildiklerini, davalının iki dairesinin evvelce tek bir dubleks mesken iken ifraz sonrasında dubleks meskenini iki ayrı müstakil daire haline getirdiğini ve ayrı ayrı numaralandırdığını, davalının tek konutunun aidatını ödediğini, diğer konutunun aidat ve genel kurul kararınca belirtilen sair ek ödemeleri yerine getirmediğini ileri sürerek 4.063,00-TL alacağın genel kurul kararınca belirlenen aylık gecikme faizlerinin de hesaplanarak işlemiş ve davadan sonra işleyecek gecikme faizleriyle birlikte davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
 Davalı vekili taşınmazını ikiye böldüğü için iki adet taşınmazı varmış gibi aidat istenemeyeceğini savunarak davanın reddini istemiştir.
@@ -125,9 +139,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 23. HD 2019/3290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515405700)
+
 Her ne kadar bozma ilamında zamanaşımı süresinin gizli ayıp da olsa 5 yıllık süreye tabi olduğu belirtilmiş ise de, bu gerekçe doğru değildir. Somut olayda, davacının ayıbı davalı kooperatife ilk başvuru tarihi olan 02.02.2003 tarihinde öğrendiği kooperatifin 14.10.2003 tarihinde ayıbı gidermeyeceğini belirtmesine göre bu günden itibaren 5 yıllık zamanaşımı süresi içerisinde dava açması gerekirken zamanaşımı süresi dolduktan sonra 12.03.2012 tarihinde eldeki davayı açmıştır. Bu itibarla, davanın zamanaşımı nedeniyle reddine karar verilmesi gerektiği yönündeki bozma ilamı sonucu itibarıyla doğru olup davacı vekilinin karar düzeltme istemi yerinde değildir.
 
 ## Yargıtay 15. HD 2019/1081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492713800)
 
 Davacı, davalılara karşı ... Asliye Ticaret Mahkemesi'nin 2004/175 Esas 2004/607 Karar sayılı dosyası ile alacak davası açtıklarını, yine aynı mahkemeye açılan 2004/6 Esas 2009/428 Karar sayılı dosyası ile birleştirildiğini, yapılan yargılama sonunda davalı-karşı davacı Kooperatifin davacı-karşı davalıdan toplamda 57.457,52 TL alacağı olduğuna hükmedildiğini, her ne kadar ... Asliye Ticaret Mahkemesi'nin 2004/6 Esas 2009/428 Karar sayılı ilamına göre davacı müvekkilin alacağının 57.457,52 TL'lik kısmı hükmü altına alınmış olsa da, bilirkişi raporları ile tespit edilen alacağın bakiye miktarı olan 123.203,73 TL fazla yapılan ödemenin ve davalılar adına SGK'ya yapılan 186.030,67 TL ödemenin tahsiline karar verilmesini talep etmiştir.
 
@@ -146,6 +164,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalılar yararı
 
 ## Yargıtay 23. HD 2019/687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483702600)
+
 Davacı vekili, davalının halen müvekkili kooperatifin üyesi olduğunu, bu hususun kesinleşmiş mahkeme kararı ile subut bulduğunu, davalının aidat borçlarını ödemediğini, tahsili için girişilen ... takibinin haksız itirazı üzerine durduğunu ileri sürerek itirazın iptali ile ... inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, alacağın zaman aşımına uğradığını, müvekkilinin 1993 yılında üyelikten ayrıldığını ayrıca üst birliğin ancak yaptığı hizmet bedelinin karşılığını talep edebileceğini, davacının mükerrer talepte bulunduğunu, davada müvekkiline husumet düşmeyeceğini savunarak davanın reddini istemiştir.
@@ -160,6 +180,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2018/6148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423201800)
+
 Davacı; davalı kooperatif başkanından 09.12.1993 tarihinde 10.000 TL'ye kooperatif hissesi satın aldığını, aldığı kooperatif hissesini davalının tapuda devretmediğini, kooperatif hissesi olarak ödediği 10.000 TL'yi 09.12.1993 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.Davalı; davanın zamanaşımına uğradığını, davacının alacağının bulunduğunu kabul etmemekle birlikte alacak üzerinden 20 yıldan fazla süre geçtiğinden davanın zamanaşımı nedeniyle reddine karar verilmesini dilemiştir.
 
 Mahkemece; davanın zamanaşımı nedeniyle reddine karar verilmiş, hüküm süresi içinde davacı vekili tarafından temyiz edilmiştir.
@@ -169,6 +191,8 @@ Somut olayda; kooperatiften hisse satın aldığını gösterir 09.12.1993 tarih
 hisse devrinin imkansız hale geldiği tarih itibariyle zamanaşımı süresinin başlayacağı gözetilerek, ifanın imkansız hale geldiği tarih araştırıldıktan sonra zamanaşımı def'inin değerlendirilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir.SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, davacının temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 15. HD 2018/4956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464332800)
 
 Davacı iş sahibi ... 2. Asliye Hukuk Mahkemesi'nin birleşen 2003/857 Esas sayılı dosyasında, yüklenici davalı ile 31.03.1998 tarihinde ... ...
 
@@ -181,6 +205,8 @@ Taraflar arasındaki 31.03.1998 tarihli 44 adet dubleks konut inşaatı ile alt 
 birleşen 2003/857 Esas sayılı davada davacı-birleşen dosya davalısı yüklenici vekilinin diğer temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/3533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431169400)
 
 Davacı vekili; davalı kooperatifin müvekkilini usulsüz olarak kooperatif ortaklığından çıkardığını, .... ve .... ihtarnameler ile çıkarma kararının tebliğ edilmediğini, çıkarma kararının haricen öğrenildiğini, çıkarma kararının hukuki dayanağı bulunmadığını, müvekkilinin tebligat adresini kooperatife bildirmesine rağmen ihtarnamelerin oturmadığı adrese gönderildiğini, mahkeme kararı ile iptal edilen Temmuz ve Aralık ayına ait ....000,00 TL'nin hesaba katıldığını, davacının ... dosyalarına yatırdığı miktarların dikkate alınmadığını ileri sürerek ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -198,6 +224,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2018/3527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431167400)
+
 Davacı vekili; müvekkili kooperatifin davalı aleyhine aidat borcundan dolayı ... takibinde bulunulduğunu, davalı borçlunun süresinde yaptığı itiraz üzerine takibin durduğunu, itirazın haksız ve kötü niyetli olduğunu ileri sürerek itirazın iptali ile takibin devamına, takibe konu 625 TL asıl alacağın takip tarihinden itibaren işleyecek aylık %... faiziyle birlikte tahsiline, davalının %40'tan aşağı olmamak üzere ... inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir …
 
 Davalı vekili, davanın reddini istemiştir.
@@ -214,6 +242,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2017/3294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378510800)
+
 Davacı vekili, davalıların kooperatifin eski yöneticileri olduğunu, yöneticilik yaptıkları dönemde hukuka aykırı olarak sitenin önündeki yeşil alana büfe ve okuma salonu yapıldığını, bu yapı için kooperatif üyelerinden para toplanıp kooperatif bütçesinden ödeme yapıldığını, akabinde açılan davada bahse konu büfe ve okuma salonunun kal'ine karar verildiğini, 18.08.2012 tarihinde yapılan Genel Kurul ile davalılar hakkında dava açılmasına karar verildiğini, bahse konu büfe ve okuma salonunun yapımı için yapılan harcamalar, kal'i için icra dosyasına ödenen rakam ile söküm için harcanan bedel ve kullanılmayan buzdolabı maliyetinin davalılardan tahsilinin gerektiğini ileri sürerek, toplam 104.387,19 TL'nin harcamaların yapıldığı tarihten itibaren faiziyle birlike tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, kooperatif yönetim kurulu üyelerinin sorumluluklarının 2 yıllık zamanaşımına tabi olduğunu, 18.08.2012 tarihinde yapılan genel kurulda davalıların sorumlulukları ile ilgili dava açılmasına ilişkin alınan kararın iptali için dava açıldığını, bu davanın sonucunun beklenmesi gerektiğini, istenilen tazminatında fahiş olduğunu savunarak, davanın reddini istemiştir.
@@ -225,6 +255,8 @@ Somut olayda, davacı kooperatifçe davalı eski yöneticiler aleyhine açılan 
 SONUÇ:Yukarıda açıklanan nedenlerle, davalılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 21.12.2015 tarih ve 2015/2853 Esas, 2015/8302 Karar sayılı bozma ilamının ortadan kaldırılarak, hükmün yukarıda yazılı değişik gerekçe ile BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/2420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199889900)
 
 Davacı, davalı ...'un davalı kooperatifteki bir üyelik hakkını 25.10.1996 tarihinde kendisine devrettiğini, bir üyeliğin 500 m² tarlaya denk geldiğini, bunun değerinin ise 15.000,00 TL olduğunu, kendisinin davalı kooperatif tarafından üyeliğe kabul edilmediğini ileri sürerek, bir üyelik arsa bedelinin davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 

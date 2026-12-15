@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097931300)
+
 Davalılar ... ve ...'in süresinde davaya cevap vermediği, ancak vekilleri tarafından sunulan beyan dilekçesinde özetle; davacı banka ile davadışı ... San ve Tic.
 
 …
@@ -44,6 +46,8 @@ Davalı ... (...) ... vekilinin istinaf itirazlarının KABULÜ ve davacı vekil
 
 ## İstanbul BAM 13. HD 2024/1438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073808300)
+
 Bu kredi sözleşmesi bir çerçeve sözleşme olup bu sözleşme kapsamında kullandırılan kredilerin bir an için ödenerek borç bakiyesinin sıfır olması kefillerin kefaletini sona erdirmez ve tekrar kullandırılan kredilerde yine kefalet miktarı ile sorumlu olmaya devam ederler..." (Ek-3:
 Yargıtay Kararı) Yukarıda bahsedilen Yargıtay içtihatları, kanuni düzenleme ve dava dosyasından temin edilen bilirkişi raporları dikkate alındığında, davalı kefilin imzalamış olduğu 26.10.2011 tarihli genel kredi sözleşmesi çerçeve sözleşmesi olup, genel kredi sözleşmesi adı altındaki çerçeve sözleşmenin mevcut kefalet sorumluluğunun asıl kredi borçlusu şirketin bankadan temin edeceği tüm kredilere sirayet etmekle olup davalı kefilin sorumluluğu yine aynı çerçevede devam edeceğini, Ayrıca yukarıda bahsedilen davalı kefilin imzalamış olduğu, 26.10.2011 tarihli genel kredi sözleşmesinin "Kefalet"i düzenleyen 20.7.1 maddesinde açık bir şekilde sözleşmenin çerçeve sözleşme olduğu ve belirli bir krediye hasredilmemiş olduğu, dava dışı asıl borçlunun müşterinin sözleşmenin imzalanması sonrasında kullandırılan kredilere de teminat oluşturulduğunun, kabul ve taahhüt edildiğini, Yerel Mahkemenin dosyası ile yargılaması yapılan davada Bilirkişiler tarafından düzenlenen raporlar çerçeve sözleşmelerine ilişkin hukuki tanımlama ve değerlendirme yapılmış olup bu hususta bilirkişilerce tanımlamanın tamamıyla davaya konu sözleşmeye uygulanması gereken bir tanımlama olduğunu; davalı kefilin
 imzaladığı 26.10.2011 tarihli sözleşme tam anlamıyla çerçeve sözleşme olup, belli bir krediye hasredilmemiş, kullanılan kredi sonlandığında kendiliğinden sözleşmelerde bulunan kefil sorumluluğunu ortadan kaldırmayan genel kredi sözleşmesi olduğunu; bu hususun dava dosyasında bilirkişi raporlarında açık bir şekilde tespit edildiğini; temlik veren banka ile dava dışı şirket arasında akdedilen ve davalı kefilin müteselsil kefaleti bulunduğu sözleşmenin yukarıda da değinildiği üzere çerçeve sözleşme olup, bu kapsamda davalı kefilin sorumluluğunun 26.10.2011 tarihli genel kredi sözleşmesi kapsamında devam etmekte olduğunu, ...
@@ -57,6 +61,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 13. HD 2024/843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038286300)
+
 Zira, senedin yokluğu ortaklık haklarının doğumunu engelleyici nitelikte değildir. Çıplak payın konu edileceği en önemli işlemlerden biri devirdir. Çıplak payın devri genel hükümler doğrultusunda yapılır. Çıplak payın devrinin adi yazılı bir sözleşme ile yapılması ve sözleşmenin alacağın temliki hükmünde olması yeterlidir. Ancak devrin anonim ortaklığa karşı ileri sürelebilmesi için pay defterine kaydı gereklidir. Davalı tarafından ibraz edilen pay defterinin tetkikinde devrin pay defterine kayıt edildiği anlaşılmıştır. Taraflar arasında yapılan Bakırköy ....Noterliği'nin 05/09/2018 tarih, ... yevmiye no'su ile "senede bağlanmamış anonim şirket pay devri" sözleşmesi ile davacının 600 paya karşılık 600.000 TL değerindeki sermaye payı davalı ... devredilmiş ve devir bedelinin nakden ve peşinen alındığı belirtilmiştir. Hisse devir sözleşmesi ile aynı tarih olan 05/09/2018 tarihinde davacı ve davalı ... arasında "hisse devrinden sonraki ilişkiyi düzenlemeye dair sözleşme" imzalanmış olup, sözleşme ile ...'ın hisselerini ... devrettiği, ... ve ... ... ve onun ortak ya da yetkili olduğu şirketle lehine çeşitli bankalara kefalet verdiği, ...'ın ...
 Tekstil şirketine devrettiği hisseleri istediği zaman geri alabileceği, ancak bu hakkını kullanabilmek için ... ve ... Tekstilden bankalara kendisi ve şirketleri için aldığı kefaleti sona erdirmesinin gerektiği, bunun için kefalet sözleşmeleri uyarınca bankadan aldıkları kredileri ödeyerek kapatmaları ve ... ve .... kefaletinin sona erdiğine dair banka onaylı belgenin ... teslim edilmesinin gerektiği, ...'ın bu yükümlülüğü yerine getirdikten sonra hisselerin iadesini isteyebileceği kararlaştırılmıştır. Taraflar arasında bu sözleşmenin yapıldığı konusunda bir ihtilaf bulunmamaktadır.
 
@@ -68,6 +74,8 @@ Davalı şirket tarafından alınan, tescil ve ilan edilen kararla nama yazılı
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014146600)
 
 Mahkemece, itiraz eden borçlular vekilleri itirazlarında alacağın rehinle temin edilmiş olduğu, İİK'nun 45. maddesi hükmü de gözetilerek ihtiyati haciz kararı verilemeyeceğini bildirdikleri, itiraz eden borçluların ihtiyati haczin dayanağı kredi sözleşmesinin müteselsil kefilleri oldukları, ipotek resmi senetleri incelendiğinde itiraz eden müteselsil kefil borçluların kefaletinin teminatını kapsamadığının anlaşıldığı, İİK'nun 45. madde hükmü de nazara alınarak bu itirazın yerinde görülmediği, itiraz eden şirket vekilinin diğer itirazının şirketin ... ve ...
 
@@ -81,6 +89,8 @@ Mahkemece, itiraz eden borçlular vekilleri itirazlarında alacağın rehinle te
 
 ## İstanbul BAM 13. HD 2024/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005961800)
+
 Dava; genel kredi ve kefalet sözleşmelerine dayalı kredi alacaklarının tahsili amacıyla, davalı kefil aleyhine başlatılan takibe vaki itirazın iptali istemine ilişkin olup, mahkemece davanın kısmen kabulüne karar verilmiş, karara karşı taraf vekilleri tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -93,6 +103,8 @@ Ne varki bu noksanlık yeniden yargılama yapılmasını gerektirmemektedir. Son
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 13. HD 2023/1970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984625600)
 
 Dava, genel kredi ve kefalet sözleşmelerine dayalı alacağın tahsili amacıyla başlatılan ilamsız takibe vaki itirazın iptali istemine ilişkindir.
 
@@ -111,9 +123,13 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunu
 
 ## Gaziantep BAM 11. HD 2023/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973723200)
+
 Dairemizce yapılan inceleme sonucunda; dosyadaki belgelere, kararın dayandığı delillere, duruşma sürecini yansıtan tutanaklara ve gerekçe içeriğine göre, mahkemece taraflar arasındaki uyuşmazlığın somut olayın özelliklerine uygun olarak belirlendiği, yargılamanın HMK'da belirtilen usullere uygun olarak yürütüldüğü, taraflarca gösterilen hükme etki edecek delillerin usulüne uygun olarak toplandığı, delillerin takdirinde ve yasa kurallarının olaya uygulanmasında bir isabetsizlik görülmediği, faiz oranının ......... 6.3 maddesine göre belirlendiği, şirket ortaklık payının devrinin kefaleti kendiliğinden sona erdirmeyeceği, davacı bankanın devreden ortağın kefaletinden vazgeçtiğine dair delil bulunmadığı, kefile kat ihtarının .......... tarihinde tebliğ edildiği, kefilinde kendi temerrütünden ayrıca sorumlu olacağı, kararda kamu düzenine aykırı başkaca bir husus bulunmadığı, kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davalı ...'in istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 13. HD 2023/1277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930111300)
 
 Dava, davalıların imzaladığı ileri sürülen genel kredi sözleşmesi çerçevesinde, davalı asıl borçlu ve davalı kefiller hakkında başlatılan takibe yönelik itiraz sonucunda duran takibin devamı için açılan itirazın iptali davasıdır.
 
@@ -130,6 +146,8 @@ Maddesi uygun düştüğü ölçüde TBK'de öngörülen diğer süreler hakkın
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının (Temlik Alan Şirket) istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897937600)
 
 Dava; şekle aykırılık nedeniyle geçersiz olduğu iddia olunan kefalet sözleşmesine dayalı olarak yapılan ödemenin iadesi istemine ilişkindir.
 
@@ -165,6 +183,8 @@ Hal böyle olunca, mahkemece davalılar ... ve ...'ın kefalet sözleşmesindeki
 Davalılar ... ve ... vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915564300)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin dava dışı asıl borçlu şirket ortaklığından ayrıldığını, şirket ortaklığından ayrılan davalının ayrıldığı tarih itibariyle şirket borçlarından sorumlu olmayacağını bildirerek davanın reddine karar verilmesini istemiştir.
 

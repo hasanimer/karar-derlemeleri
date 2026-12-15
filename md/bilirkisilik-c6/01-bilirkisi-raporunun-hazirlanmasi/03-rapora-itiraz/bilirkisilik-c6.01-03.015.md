@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/3162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185031100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin tekstil atölyesi işletmekte olduğunu, 20.05.2022 tarihinde davalı ... Elektirk Dağıtım Anonim Şirketi'nden geldiğini beyan eden şahısların müvekkilinin iş yerine ait sayacı incelediğini ve yapılan kontrolde ''manyetik müdahale uyarısı'' verilmesi sebebiyle laboratuvar incelemesine gönderileceği söylenerek, sayaç değiştirme tutanağı düzenlendiğini ve mevcut sayacın incelenmek üzere alınarak yerine başka bir sayaç takıldığını, davalı ... Elektrik Dağıtım Anonim Şirketi tarafından 03.06.20221 tarihli ... seri numaralı 96.272,28-TL bedelli ve 03.06.20221 tarihli ... seri numaralı 10.536,71-TL bedelli faturalar düzenlenerek, kaçak elektrik kullandığı iddiasıyla müvekkili adına faturalar düzenlendiğini, söz konusu bu faturaların hukuka aykırı olarak düzenlendiğini, müvekkili, 05.03.2021 tarihinde Yunus Emre Mh.
 
 …
@@ -34,6 +36,8 @@ Mahkemece yeniden yapılan yargılama sonunda ; somut olayda müdahale nedeniyle
 Davacı vekilince verilen istinaf dilekçesinde özetle; Yerel mahkemenin , dava dilekçesi ile bilirkişi raporuna karşı itiraz dilekçesinde belirttikleri hususları dikkate almaksızın, eksik ve çelişkili bilirkişi raporuna dayanarak davanın reddine karar vermiş olduğu …
 
 ## İstanbul BAM 3. HD 2025/3011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183412500)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin esnaf olduğunu, bakkal ve marketler yapılan perakende ticarette faaliyet gösterdiğini, ... sözleşme hesap no ile elektrik aboneliğinin bulunduğunu , faturalarını düzenli bir şekilde ödediğini, sözleşmeye uygun olarak son model ...
 
@@ -60,6 +64,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İzmir BAM 17. HD 2025/2062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194736300)
+
 Davacı vekilinin, Haksız Fesih Sebebiyle “Şimdilik 10.000.00 TL maddi zararı (fazlaya dair hakları saklı kalmak üzere) ile sözleşme süresi sonu olan 15.09.2017 tarihine kadar yoksun bırakılan kazancın temerrüt faizi tahsilini, ayrıca yatırım amacı ile sarf edilen bedellerin yine temerrüt faizi ile tahsilini talep ettiği, …
 
 Davalı Vekili, Davacının ....Merkezi kiralayanı olan ...A.Ş. yönetimine Mart-Nisan-Mayıs 2008 aylarına ait yaklaşık 25.000,00 TL tutarında kira borçlarını, davalının %100 hissedarı olduğu ...Şti. ne olan 15.000,00 TL borçlarını, 6.289,24 TL davalı şirkete olan borcunu ödemediği ve İzmir 12.İcra Müdürlüğü’nün 2008/6616 sayılı takip dosyasında Borç Ödemeden Aciz Vesikası verildiği beyan etmiş davanın reddini savunmuştur.
@@ -78,6 +84,8 @@ Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenler
 
 ## İstanbul BAM 13. HD 2025/2017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184292900)
+
 Davalı vekili cevap dilekçesinde özetle; Müvekkili ... İşletmeleri A.
 
 …
@@ -94,11 +102,15 @@ Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 3. HD 2025/1839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158539800)
+
 Yerleşik Yargıtay içtihatları ve HMK 281.madde uyarınca konusunda uzman başka bir bilirkişi heyetinden yerel mahkeme tarafından rapor aldırılması gerekirken yetersiz ve eksik bilirkişi raporunun hükme esas alınması hatalı olup hukuka aykırıdır.Hükme esas alınan Bilirkişi raporunda davacının kaçak elektrik kullanım miktarı eksik olarak hesaplanmış bu bakımdan hukuka aykırı iş bu istinafa konu karara hükmedilmiştir. Davacının kullanımında olan ... nolu tesisata ait ... adına perakende satış sözleşmesi 27.08.2014 tarihinde sonlandırılmış oluğ ilgili adreste 27.08.2014 tarihinde sonlandırılmış olup ilgili adreste 27.08.2014 -03.08.2018 tarihleri arasında muhtelif tarihlerde yapılan kontrollerde Perakende Satış Sözleşmesi veya ikili anlaşma olmadan tesisatta kayıtlı 16073307 nolu sayaçtan veya sayaç devre dışı bırakılarak direkt bağlı enerji tükettiği tespit edilerek kaçak tutanakları tanzim edilmiştir. Müvekkil şirket tarafından yapılan incelemeler sonucunda davacının ...
 Veya ikili anlaşması olmadan tesisatta kayıtlı ... nolu sayaçtan ve sayaç devre dışı bırakılarak direkt bağlı enerji tüketmesi sebebiyle tanzim edilen tutanaklarda ve fatura bilgilerinde hata olmadığı tespit edilmiştir. Müvekkil şirket tarafından tahakkuk ettirilen faturayı oluşturan diğer kalemler, elektrik piyasasında faaliyet gösteren perakende satış lisansı sahibi dağıtım şirketlerinin kullanıcılarına yansıtacakları tarifeler ''6446 Sayılı Elektrik Piyasası Kanunu'' uyarınca ''Tebliğleri'' ve ''Elektrik Piyasasında Gelir ve Tarife Düzenlemesi Kapsamında Düzenlemeye Tabi Unsurlar ve Raporlamaya İlişkin Esaslar Hakkında Tebliğ'' hükümleri dikkate alınarak belirlenmektedir. Müvekkil şirket tarafından ilgili mevzuat gereğince davacı tarafın kaçak elektrik kullandığı hususu tespit edilmiş ve davacı hakkında mevzuata uygun biçimde gerekli işlemler yapılarak, tüketilen kaçak elektriğin bedeli mevzuat gereği hesaplanarak tahakkuk ettirilmiştir. Davacı taraf istirdat davası ile ödediği bedellerin iadesini talep etmiş ise de bu taleplerinin kabulü mümkün değildir. Davacı ödemelerini yaparken ihtirazi kayıt öne sürmeden ödemiştir.
 Serbest irade ile ve ihtirazi kayıt konulmadan ödenen bedel geri istenemez.
 
 ## İstanbul BAM 13. HD 2025/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174731500)
 
 Davacı vekili dava dilekçesinde özetle; İstanbul 7. İcra Müdürlüğü'nün ...
 
@@ -112,6 +124,8 @@ tarihine ve yine hesap kat tarihinden takip tarihine kadar akdi faiz işletilere
 Davacının istinaf başvurusunun 6100 Sayılı HMK'nın 341. ve 352/1. maddeleri gereğince USULDEN REDDİNE, 2-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 6. HD 2025/1657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182715500)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Dava konusu iş kapsamında keyfi ve tek taraflı hiçbir uygulamanın yapılmadığını, tüm iş ve işlemlerin davacı şirket ile davalı idare arasında imzalanan sözleşmeye uygun olarak yürütüldüğünü, davacı tarafından öne sürülen iddiaların kabulünün mümkün olmadığını, sözleşme şartlarını tek taraflı ve kendi lehine göre yorumladığını, davacıya yapılan ikazlara rağmen işi geciktirdiğini, davalı idare tarafından sözleşmesel bir yükümlülük olarak bu gecikmeler için sözleşme kapsamında gecikme cezasının uygulandığı, davacı firmanını süre uzatımları, kesilen gecikme cezasının ticari temerrüt faizi ile iadesi ve fiyat farkı alacağı taleplerinin kabul edilemeyeceğini belirterek, davanın reddine karar verilmesini, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesini talep etmiştir .
 
@@ -134,6 +148,8 @@ Bilirkişi heyetinin ek raporunda fiyat farkı talebine yönlenik olarak hesap y
 
 ## İstanbul BAM 43. HD 2025/1544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182912400)
+
 Dava, ticari satış sözleşmesi kapsamında ayıp iddiasına dayalı satış bedelinin iadesi olmadığı takdirde ayıp oranında satış bedelinden indirim istemine ilişkindir.
 
 …
@@ -146,6 +162,8 @@ A.Ş. vekilinin istinaf talebinin, istinaf yoluna başvuru hakkı olmaması nede
 İhbar olunan ... ... Tur. Tic. ve San. A.Ş. vekilinin istinaf talebinin, istinaf yoluna başvuru hakkı olmaması nedeniyle 6100 sayılı HMK'nın 352/1. maddesi gereğince USULDEN REDDİNE, 2-Davacı ve davalı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184650800)
 
 H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere ;1-Davacının davasının KISMEN KABULÜNE, davalının davacı adına tescilli "..." esas unsurlu markadan doğan haklarına tecavüzünün tespitine ve men'ine,2-Dava tarihinden itibaren işleyecek yasal faizi ile birlikte takdiren 10.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine, fazlaya dair manevi tazminat talebinin REDDİNE," karar verildiği görülmüştür.İSTİNAF İSTEMİ:
 Davalı asilin süresinde ibraz ettiği istinaf dilekçesinde; davacı tarafça yalnızca 20.000,00 TL manevi tazminat talebiyle ilgili harç yatırıldığını, marka hakkına tecavüzün tespiti ve önlenmesi davasıyla ilgili harç yatırılmadığını, Mahkemece harcın tamamlanması için işlem yapılmadan eksik harçla yargılamaya devam edildiğini,Dava yazılı yargılama usulüne tabii olmasına rağmen, yargılamanın usulüne uygun yürütülmediğini, Kendisine usulüne uygun tebligat yapılmadığını, delil tespiti raporunun kapalı olarak tebliğe çıkartıldığını, ancak tebliğ zarfının üzerine bilirkişi raporuna itiraz hakkına ve süresine ilişkin bir açıklama yazılmadığını, tebligatın usulsüz olduğunu,Ön inceleme tensip tutanağının kendisine tebliğe çıkartıldığı, adreste tanınmadığından iade edildiğini, bu kez Tebligat Kanunun 35. maddesi uyarınca tebligat yapılmasına karar verildiğini, ancak kendisine yalnızca 30/05/2023 tarihli duruşma tutanağın tebliğ edildiğini,Mahkemece adresi araştırılmadan daha önce tebligat yapılan adresine Tebligat Kanunun 35. maddesine göre tebligat yapıldığını, bu durumun hukuki dinlenilme hakkını ihlal ettiğini ve savunma hakkını kısıtladığını,Mahkemece 10/10/2023 tarihli ön inceleme
@@ -175,6 +193,8 @@ ve değerlendirilmesinde bir usulsüzlük görülmemesine, mahkemenin ilamda yaz
 Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/1347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166932600)
 
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

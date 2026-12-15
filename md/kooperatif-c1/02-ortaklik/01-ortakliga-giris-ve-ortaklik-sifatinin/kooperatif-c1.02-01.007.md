@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183143700)
+
 Davalı ...vekili cevap dilekçesinde; müvekkilinin maliki bulunduğu ... Yapı Kooperatifi tarafından yapılan ve bireysel tapulu olarak üyeler adına tescil edilen ...
 
 …
@@ -39,6 +41,8 @@ Davalı ...vekili ve davalı ... ... Yapı Kooperatifi vekilinin istinaf başvur
 …
 
 ## İzmir BAM 11. HD 2025/1071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161012700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece, dosya üzerinden yapılan inceleme neticesinde, davacılar tarafından iş bu dava dilekçesinde bildirilen sebeplerle davalı kooperatif pay defterine yeni kayıt yapılmamasına veya dava sonuna kadar davalı kooperatifin yönetim kurulu karar defteri ile pay defterlerinin mahkeme veznesinde tutulmasına yönelik ihtiyati tedbir kararı verilmesini talep etmiş ise de, ihtiyati tedbir isteyen vekili tarafından sunulan dilekçe ve eki belgeler, davalı kooperatif tarafından sunulan kooperatif kayıtlarının birlikte değerlendirilmesi sonucunda davacı tarafın dava dilekçesindeki iddiaları açısından dava dilekçesi ekinde dosyaya sunulan deliller, davalı kooperatif tarafından sunulan kooperatif kayıtlarının tamamının birlikte incelenmesi kapsamında HMK 390/3.maddesi gereğince yaklaşık ispat koşulu gerçekleşmediği, davalı kooperatife ait tek parça 100 dönüm taşınmaz üzerinde herhangi bir işlem tesis edilmemesine ve herhangi bir tasarrufta bulunulmamasına yönelik ihtiyati tedbir kararı verilmesi talep edilmiş ise de, davalı kooperatife ait olduğu bildirilen taşınmazın bizzat dava konusunu teşkil etmediği, belirtilerek; ihtiyati tedbir talebinin reddine karar verilmiştir.
@@ -92,6 +96,8 @@ Yargıtay 23. Hukuk Dairesinin 18.11.2019 tarih ... E ... K sayılı emsal içti
 
 ## İstanbul BAM 45. HD 2025/827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159971700)
+
 Kooperatifin beyanları ve gelen tüm kayıtlardan da anlaşıldığı üzere davacıya üyeliği gereği tahsis ve tescil edilebilecek bir bağımsız bölüm bulunmaması nedeniyle davalı kooperatifin konut tahsis edemediği ortağından genel kurul kararlarıyla kararlaştırılan aidat alacaklarını gecikme faizleri ile birlikte tahsilini talep etmekte haklı olmayacağı düşünüldüğünden 10.08.2018 tarihli bilirkişi raporuna yönelik cari alacak yönünden itirazların değerlendirilmesi mümkün olmamıştır. Bu bağlamda eksik ödeme yaptığı tespit edilen ve kendisine konut verilmesi mümkün atmayan davacının, davalı kooperatiften üyeliği gereğince tazminat talep etmekte haklı bulunduğu yönünde kök rapordaki görüş ve kanaatlerinde bir değişikliğinin olmayacağı, takdir ve değerlendirmenin ise sayın mahkemeye ait olacağı yönündeki kanaat ve görüşlerini bildirmiştir." şeklinde kanaat bildirilmiştir.İlk Derece Mahkemesince kooperatif mevzuatından kaynaklı nitelikli hesaplama uzmanı, mali müşavir ve gayrimenkul değerleme uzmanından oluşan bilirkişi heyetinden aldırılan 05.10.2022 havale tarihli raporda:"... Davalı ...
 Kooperatifinin 20.04.2022 tarihinde yerinde yapılan incelemede 6102 sayılı TTK'nun 64/3 maddesi uyarınca davalı kooperatifin uyuşmazlıkla ilgili yıllara ait ticari defterlerinden, 1987 döneminden itibaren mevcut olan ticari defterler incelemeye sunulmuş olup tasdik bilgileri yukarıdaki tabloda bilgileri verilmiş olup,Davalının ortaklığa kabul edildiği 1994 yılından itibaren yasal defterleri incelenmiştir.Türk Ticaret Kanununun 82,nci maddesine göre ticari defterlerin, bu defterlere yapılan kayıtların dayanağı olan belgelerin ve mali tabloların saklanma süresini 10 yıldır. VUK Mad:229, 230, 231,232 hükümlerine uygun şekilde tanzim edilmediği, Mevcut haliyle davacının incelenen dönemler itibarı ile ticari defterlerinin lehine delil niteliği bulunmadığı, bu konunda takdir ve değerlemenin Sayın Mahkemenizde olduğu. Davacı ...'nun yapmış olduğu ödemelerin toplamı (991.500.000 TL 420.700.000 TL TEK-İSKİ ödemeleriyle) 1.012.200.000 TL olduğu, Türk lirasından 6 sıfır atılmasıyla ödemelerin Yeni Türk Lirası karşılığı olarak 1.012,20 YTL olduğu, Davacının ödemelerini yaptığı tarihlere göre;
 
@@ -103,6 +109,8 @@ Ortakların kooperatiften konut karşılığı tazminat isteyebilmesi için koop
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı/karşı davalı ve davalı/karşı davacı vekillerinin istinaf başvurularının 6100 sayılı Kanunun 353/1.b.1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124836100)
 
 Dava, kooperatif üyeliğinin tespiti istemine ilişkindir.
 
@@ -119,6 +127,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1.Davalı vekilinin ist
 
 ## İstanbul BAM 17. HD 2025/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109297500)
+
 Asliye Ticaret Mahkemesinde görülen 18.06.2017 tarihli genel kurul kararlarının iptali davasında alınan raporda bilirkişi kurulunun tespitine göre), 195 ve 105 olduğu, dava konusu genel kurul tarihinde ise ortaklar defteri kayıtlarına göre kooperatilin 97 ortağının olduğu, bu azalmanın davalı kooperatifin, tapusunu alan ortaklardan kooperatiften istifa ettiğine dair dilekçe alınmasından ve alınan dilekçelerin yönetim kurulu kararına bağlanarak kayıtlara intikal ettirilmesinden kaynaklandığı, davalı kooperatif tasfiye halinde olup tasfiye halindeki kooperatiflerin toplantı nisabı olmadığından seçimlerin ve kararların oy çokluğuyla alınması yeterli olduğu, buna göre nisabın sağlandığı, ortaklar defterinde isimleri yer almayan davacılar ..., ... ve ...'in ortak olduğu ve olumsuz oy kullandığı kabul edilse dahi seçimlerin ve kararların sonucunun değişmeyeceği, genel kurul tutanağına toplantının yapılmasına ve alınan kararlara muhalif olduğu ifadesini geçirten tek davacının ... olduğu, ancak onun da kararlara muhalif kalma sebeplerini tutanağa geçirmediği, dolayısıyla davacıların iptal davası açma şartını yerine getirmediği, genel kurul gündeminin birleşik 6. maddesinde "..., ...,..."
 adlı kişilerin seçildiği belirtilmesine karşın görevlerinin ne olduğu belirtilmemiş ise de, İstanbul Ticaret Sicili Müdürlüğü'nün gündemin ve cümlenin gelişinden görevin yönetim kurulu üyeliği ve (anasözleşmenin 86. maddesi hükmü çerçevesinde) tasfiye memurluğu olduğunu belirleyerek 11/10/2019 tarihli 9928 sayılı Türkiye Ticaret Sicili Gazetesinde tescil ve ilan ettiğini, bu şekilde bu eksikliğin giderildiği, değerlendirilmesi gereken tek kararın tasfiye bütçesinin "istifa eden ortaklardan aidat alınmadan" kabul edilmesi hakkındaki gündemin 7. maddesine ilişkin olduğu, bu ifadenin Kooperatifler Kanununun 81. maddesinde yer alan "Amacına ulaşarak dağılma sürecine girmiş olan kooperatiflerden çıkan veya çıkarılan ortağın konutu veya işyeri çıkma veya çıkarılma sebebiyle geri alınamaz; ancak, bu eski ortaklar daha sonra oluşabilecek tasfiye masraflarına katılırlar." yönündeki hüküm ile ortakların hak ve vecibelerde eşitliği hükmünü içeren Kooperatifler Kanununun 23.
 
@@ -130,6 +140,8 @@ kullanmadığı, Gündemin "Tasfiye sürecinin 2 yıl süreyle uzatılmasının 
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-İstanbul 20. Asliye Ticaret Mahkemesinin 2019/762 Esas, 2021/191 Karar sayılı 25/02/2021 tarihli kararının HMK'nun 353/1-a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/1952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104560800)
 
 Dava; kooperatif yönetim kurulu kararının yok hükmünde olduğunun tespiti ile iptali istemine ilişkindir.
 

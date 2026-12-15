@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/1525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183695800)
+
 Davalı vekili cevap dilekçesinde özetle; davacıların genel kurul toplantısına katılmalarına rağmen tutanağa şerh koymamaları nedeniyle dava ön şartı yokluğundan davanın reddi gerektiğini, bakanlık temsilcisinin toplantıyı imzalamamasının toplantının geçerliliğini etkilemeyeceğini, bakanlık temsilcisi olmadan da genel kurulun yapılabileceğini, TTK 87.
 
 …
@@ -41,6 +43,8 @@ verilmesi gerekirken yazılı şekilde karar tesisi yerinde olmamıştır.Son ol
 
 ## İstanbul BAM 17. HD 2025/1444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183696100)
+
 İlk derece mahkemesince; tüm dosya kapsamının tetkikinde, davacı vekilince, davalı kooperatifin ana sözleşmedeki tüm işlerini tamamladığı ve herhangi bir amaç ve işlevinin kalmadığından bahisle, Kooperatifler Kanununun 98. maddesi atfı ile TTK'nun 529. maddesi gereğince, dağılmış olduğunun tespitine karar verilmesini talep ettiği, oysa davalı kooperatif ana sözleşmesine göre, tüm ortaklara işyerlerinin devri kooperatifin kuruluş amacı olup dosyaya suretleri sunulan derdest tapu iptali ve tescil istemleri davaları dikkate alındığında, tüm ortaklar yönünden bu amacın gerçekleşmediğinin tespit edildiği, davacı tarafça ileri sürülen iddianın sübut bulmadığı, bunun yanı sıra davalı kooperatifin davacısı ve davalısı bulunduğu derdest hukuk davalarının da bulunduğu gerekçelerine istinaden davanın reddine dair karar verilmiştir.
 
 …
@@ -56,6 +60,8 @@ Somut olayda, davalı kooperatif ana sözleşmesinin "Kooperatifin Amacı ve Ça
 Bahsi geçen 20/01/2021 tarihli raporda, kooperatifin 19/12/2010 tarihinde yapılan olağan genel kurulunda gündemin 8. maddesinde 241 ortağın bulunduğu, kooperatifin 91 oy çokluğu ile tasfiyeden dönmesine ilişkin aldığı kararın 6102 sayılı TTK'nun 548. maddesine aykırı olduğu, buna göre kooperatifin tasfiyeden dönme kararı ve bu kararın Ticaret Sicil Gazetesinde yayınlanmasının kanuna aykırı olduğu, kooperatifin sicilde tekrar tasfiye haline dönmesi veya genel kurulda tasfiyeye girmesi için gündem maddesi eklenmesi gerektiği belirtilmiştir. Ancak kooperatifin 19/12/2010 tarihli genel kurulunda bahsi geçen 8. madde ile alınan kararın iptaline yönelik açılan davada Kadıköy 4. Asliye Ticaret Mahkemesinin 30/04/2012 tarih ve 2011/53 Esas 2012/546 Karar sayılı kararı ile davanın reddine karar verilmiş olup kararın Yargıtay 23. Hukuk Dairesinin 2012/4674 Esas 2012/7554 Karar sayımı ilamı ile onandığı, aynı Dairenin 2013/2132 Esas 2013/4039 Karar sayılı ilamı ile ise karar düzeltme talebinin reddedildiği anlaşılmıştır.
 
 ## İstanbul BAM 45. HD 2025/1429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188424200)
 
 Davalı cevap dilekçesi sunmamıştır.
 
@@ -90,6 +96,8 @@ kaldırılması için nitelikli çoğunluk aranması gerektiği kabul edilmiş i
 
 ## İstanbul BAM 17. HD 2025/1324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174118100)
+
 Davalı vekili tarafından cevap dilekçesinde özetle; Davacı tarafından aidat ödeme yükümlülüğünün yerine getirilmediğini, bu sebeple davacı tarafa üç adet noter ihtarnamesi gönderdiklerini, gönderilen ihtarnamelere rağmen biriken aidat borcunun ödenmemesi üzerine Kooperatif yönetimi tarafından davacının 02.11.2018 tarihinde ihraç edildiğini ve ihtarnamenin davacıya gönderildiğini, ayrıca borç bildiriminin detayının da ihtarname ile davacıya gönderildiğini, ancak üç aylık yasal süre geçtikten sonra davanın açıldığını, süresinde açılmamış olması nedeniyle davanın reddine karar verilmesi gerektiğini, öte yandan gerek davacının gerekse merhum eşinin 15 yılı aşkın süredir kooperatif üyeliğinden kaynaklanan aidat borçlarını ödemediklerini, aidat borcunun ödenmemesinin Kooperatif Kanununa göre ihraç sebebi olduğunu, diğer üyelerin aidat borçlarını düzenli olarak ödediklerini, faiz oranının fahiş olmadığını zira faiz oranının kanuna uygun olarak 2007 yılında genel kurul kararı ile belirlendiğini, tüm bu sebeplerle davacı tarafından açılan davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -107,6 +115,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esas
 
 ## İstanbul BAM 45. HD 2025/1234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183143700)
+
 Davalı ...vekili cevap dilekçesinde; müvekkilinin maliki bulunduğu ... Yapı Kooperatifi tarafından yapılan ve bireysel tapulu olarak üyeler adına tescil edilen ...
 
 …
@@ -121,6 +131,8 @@ Davalı ...vekili ve davalı ... ... Yapı Kooperatifi vekilinin istinaf başvur
 …
 
 ## İstanbul BAM 45. HD 2025/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173708500)
 
 Davalı vekili cevap dilekçesinde; davacıların iptal davası açma süresinin Kooperatifler Kanunu 53. maddesi uyarınca toplantıyı takip eden günden itibaren bir ay olması nedeniyle davanın süresinde açılıp açılmadığının incelenmesi gerektiğini, davacılar tarafından intibak öncesi ana sözleşmesi sunularak mahkemenin yanıltılmaya çalışıldığını, müvekkili kooperatif tarafından en az 30 gün öncesinde, hem iadeli taahhütlü mektupla hem de SMS yoluyla tüm kooperatif üyelerine usulüne uygun çağrı yapıldığını ayrıca yerel gazete de 16.05.2025 tarihinde yayımlandığını, genel kurul toplantısında Bakanlık Temsilcisinin de bulunduğunu, davacının iddia ettiği şekilde vekaletnamelerin kontrol edilmemesi, hazirun cetvelinin ve diğer belgelerin incelemeye sunulmaması gibi bir durumun söz konusu olmadığını, gündem maddelerinin tek tek kooperatif üyeleri ile genel kurulda değerlendirildiğini, müzakere imkanı tanınmadığı iddiasının tamamen asılsız olduğunu, kaldı ki davacıların tüm maddelere muhalefet şerhi eklediğini, genel kurul toplantısına ait tüm belgelerin KOOPBİS sistemine yüklenerek üyelerin incelemesine açıldığını ve 30.05.2025 tarihli sirküler 2025/77 sayılı kısa mesaj ile tüm üyelere bilgi
 mesajı gönderildiğini, ortakların KOOPBİS'e girerek şeffaf ve açık bir şekilde tüm bilgi ve belgelere ulaşmasının sağlandığını, 2024 yılı faaliyet raporunun TTK'nın 515. maddesindeki dürüst resim ilkesine uygun şekilde hazırlanarak denetimden geçirildiğini ve ortakların incelemesine sunulduğunu, bilançoda ve gelir tablosunda ilgili tüm elde edilen kalemlerin tek tek eklendiğini, cironun eksik yanlış veya bilançoda düşük gösterilmesi mümkün olmadığını, 1163 sayılı Kooperatifler Kanunu Gereği İntibak Sonrası Ana Sözleşmenin 44. maddesinde "Yönetim Kurulu, genel kurulca en az bir, en çok dört yıl seçilir ve en az üç üyeden oluşur" ve Ana Sözleşme 55. maddede de "Genel kurulca, en az bir en çok dört yıl için ortaklar arasından veya dışarıdan en az bir veya daha fazla denetim kurulu üyesi seçilir" maddelerinin mevcut olduğunu, davacıların iddiasının tamamen asılsız olup, organ yokluğu bulunmadığını, söz konusu akrabalık ilişkilerinin ikinci derece kan veya kayın hısımlığına girmediğinden, ana sözleşme bakımından yönetim ve denetim kurulu üyeliklerinde herhangi bir engel bulunmadığını, denetim raporlarının ıslak imzalı olduğunu savunarak davanın reddini istemiştir.
@@ -140,6 +152,8 @@ Davacılar vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanu
 
 ## İstanbul BAM 45. HD 2025/1109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179763300)
+
 Davalı ... vekili tarafından sunulan cevap dilekçesinde özetle; birliğin 7388 konutluk yeri bedelini ödeyerek Gürpınar Belediye Başkanlığından tahsisen devraldığını, Belediyeden devir alınarak birlik ortaklıklarına tahsis edilen arsalar üzerinde konut ve iş yeri inşa edildiğini, mesken olarak yapılacak inşaatlarla ilgili alt yapı hizmetlerinin ifası ile ilgili iş ve işlemlerin tamamının birlik tarafından gerçekleştirildiğini, ...Konut Yapı Kooperatifi kendisine tahsis edilen arsa üzerine sözleşmede yazılı şartlar ile kat karşılığı inşaat yapılmak üzere 3. Şahıs...
 
 …
@@ -153,6 +167,8 @@ gereken tutarın gecikme zammı ile birlikte toplam 26.094,20 TL olarak belirlen
 Davacılar ve davalı Tasfiye Halinde ... Konut Yapı Kooperatifi vekillerinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138000300)
 
 Davalı vekili cevap dilekçesinde özetle; davayı kabul etmediklerini, davacının haksız davasının reddini talep ettiklerini, yapımı tamamlanan konutların kesin maliyet bedelinin çıkarıldığını, davalının ödemesini yaparak tapusunu aldığını, davalının hazirun listelerinde yer almadığını, genel kurullara davet edilmediğini, davalının üyeliğinin zımnen sona erdiğini, davalı nezdinde alacağın muaccel olmadığını, davacı talebinin zamanaşımına uğradığını, davacı kooperatif defter ve belgelerinde herhangi bir alacak kaydının olmadığına ilişkin bilirkişi raporları bulunduğunu, davalının borcundan daha fazlasını ödediğinin bilirkişi incelemesi ile ortaya çıkacağını belirterek davanın reddine, yargılama gideri ve avukatlık ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 

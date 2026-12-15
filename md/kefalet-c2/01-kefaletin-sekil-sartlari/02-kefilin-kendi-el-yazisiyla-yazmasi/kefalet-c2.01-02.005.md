@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/1260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182141200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalılardan ... Nakl. Petrol İnş.
 
 …
@@ -44,6 +46,8 @@ Hukuk Dairesi 2015/3357 E., 2015/16301 K. ve 07.12.2015 tarihli ilamı) dikkate 
 
 ## İstanbul BAM 43. HD 2025/1187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170022400)
+
 Maddesi düzenlemeleri birlikte değerlendirildiğinde icra takibinin yetkili icra dairesinde açıldığı anlaşılmakla bu yöne ilişen istinaf istemi yerinde değildir. Davalı tarafça takibe dayanak sözleşme üzerideki imzaları açıkça inkar edilmemiş olmakla bu yönde araştırma yapılması gerektiğine yönelik istinaf istemi yerinde değildir.Davaya konu kredi ve kefalet sözleşmelerinin düzenlendiği tarih itibariyle yürürlükte bulunan 6098 sayılı TBK'nın 583. maddesinin birinci fıkrası; "Kefalet sözleşmesi yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin sorumlu olduğu azami miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısı ile belirtmesi şarttır." hükmünü içerir. Anılan yasal düzenlemede, öngörülen bu şekil kuralı, bir geçerlilik (sıhhat) şartı olup, her zaman ileri sürülebilir. Taraflar arasında düzenlenen Genel Kredi sözleşmesinin bir sayfa kapak, bir sayfa müşteri bilgilendirme sayfası ve 28 sayfadan oluştuğu, sözleşmenin birinci sayfası ve son hükümlerden sonra 19.
 Sayfasında taraf imzalarının bulunduğu, ayrıca müteselsil kefillere ait 20. Sayfasında kefillerin el yazısı ile ad ve soydaları, T.C. kimlik numaraları, yazı ve rakam ile 5.500.000 TL kefalet limiti ve müteselsil kefil olunduğuna dair kayıt, kefalet tarihi ve ve imzaların bulunduğu görülmektedir. Davalı kefilin imzasını içermeyen sözleşme sayfaları ile imzası bulunan sahifelerdin bir bütünlük arzettiği, metin, içerik, anlam ve devam bakımından bütünlük bulunduğu, ayrıca sözleşme bir bütün olarak incelendiğinde sayfalar arasında da bir bütünlüğün bulunduğu görülmektedir. Bu durumda sözleşmenin 1 , 19 ve 20. Sayfalarındaki imzaların sözleşmenin yazılı olması koşulunu sağladığı, GKS'nin bazı sayfalarının imzalanmamış olmasının kefalet sözleşmesinin geçerliliğine bir etkisinin bulunmadığı sonucuna ulaşılmıştır. Bu durumda davalının sözleşmenin geçerliliğine ilişkin istinaf sebepleri yerinde görülmemiştir.(EmsalY 6.
 
@@ -55,6 +59,8 @@ Asıl borçlu yönünden sözleşmede, belirlenen adrese tebligat çıkartılmas
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183618900)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı ... İnş Ltd. Şti şirketi ile müvekkili banka arasında imzalanan genel kredi sözleşmesi neticesinde kredi kullandırıldığı, davalıların kredinin kullanıldığı dönemde şirket ortağı ve kefil olduklarını, süresi içerisinde borcun ödenmemiş olması sebebiyle davalılar aleyhine Ankara 11.
 
@@ -79,6 +85,8 @@ Noterliği'nin 04/06/2021 tarih ve 4810 yevmiye numaralı İhtarnamesi'nin, dava
 
 ## İstanbul BAM 45. HD 2025/1049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178807000)
+
 Davalı vekili cevap dilekçesinde özetle; Müvekkili aleyhine İstanbul 2. İcra Dairesinin ...
 
 …
@@ -102,6 +110,8 @@ Depo kararında takip konusu borç ve fer'ilerinin, depo kararının verildiği 
 kanaat getirilmiştir.İlk derece mahkemesi ile çoğunluk görüşünde dile getirilen ve iştirak edilmeyen "davacı vekilinin 23/12/2019 tarihli dilekçesi" ile bağlı olduğu, bunun sonucuna göre de hükmedilen ilk derece mahkemesi kararının doğru olduğu ve davacı tarafın bu kısma ilişkin istinaf talebinin reddi gerektiği kısmına ve gerekçesine iştirak edilmemiştir.İlk derece mahkemesinin kaldırma öncesi ilk kararından önce yargılama sınasında, davacı vekilleri tarafından 23/12/2019 tarihinde e-imzalı olarak gönderilen dilekçesinde; "...23.12.2019 tarihli dilekçemizde arz ettiğimiz üzere, asıl borçlu hakkında görülen iflâs davasında Bursa 1. Asliye Ticaret Mahkemesi tarafından dosya borcu hesaplattırılmış ve 30.09.2019 tarihi itibarıyle dosya borcu 17.657.363,62.-TL olarak hesaplanarak depo emrine rağmen borcun ödenmemesi üzerine ....11.2019 tarihinde asıl borçlunun iflâsına karar verilmiştir. Gerek asıl borçlu .... ... ve gerekse kefil ... ... ... A.Ş. hakkında aynı tarihte ve aynı tutar için -tahsilde tekerrür olmamak kaydıyla- takip başlatıldığı dikkate alınarak, söz konusu tutar (17.657.363,62.-TL) üzerinden davalı ... ... ... A.Ş.’nin itirazının kaldırılmasına ve bu tutar (17.657.363 …
 
 ## Ankara BAM 21. HD 2025/807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160702500)
 
 Davalı; açılan davayı kabul etmediğini, 2014 yılında 15.000-TL ödeyerek satın aldığı dükkanda satıcı adına kayıtlı ve ... Bankasına ait bir pos cihazının bulunduğunu, bu cihazı kendisinin üzerine almak için bankaya gittiklerini, bankada birtakım evrakları imzalaması gerektiğinin kendisine bildirilmesi ve banka yetkililerinin de kendisine imzalanacak belgeler hakkında güven telkin eden sözler söylemesi ile söz konusu belgenin imzalandığını beyanla davanın reddini istemiştir.
 
@@ -128,6 +138,8 @@ Davalı kefil tarafından, kefaletinin geçersiz olduğu ileri sürülmekte olup
 B)1-Davalının istinaf başvurusunun KABULÜNE, Ankara 4. Asliye Ticaret Mahkemesi'nin 23/11/2023 tarih 2023/491 Esas 2023/846 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138321100)
 
 Yerel mahkemece verilen karar ile;. Bilirkişi tarafından yapılan hesaplamanın taraflar arasındaki sözleşmeye ve sunulan belgelere uygun düştüğünü, bu nedenlerle hesaplamanın hükme esas alındığını, takip talebinde kredi kartından ve diğer kredilerden doğan asıl alacağın tek kalem olarak gösterilmiş olması birlikte davanın kısmen kabulüne karar verildiği anlaşılmıştır.
 

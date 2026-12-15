@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2022/2003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849371700)
+
 Davacı vekili dava dilekçesinde özetle; davalı kooperatife müvekkilinin sözlü olarak başvuru yaptığında müvekkilinin üyelikten çıkarıldığını belirttiklerini, daha sonra ise müvekkilinin Ortaca 1.
 
 …
@@ -56,6 +58,8 @@ Bu durumda mahkemece, kooperatif defter, kayıt ve belgeleri üzerinden, mümkü
 
 ## İstanbul BAM 17. HD 2022/1639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849813900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece 26/07/2022 tarihli ara karar ile, HMK'nun 389. ve devamı maddeleri uyarınca, tedbir talep eden talebinin haklılığını yaklaşık olarak ispat etmek zorunda olduğu, uyuşmazlığı esastan çözen mahiyette tedbir kararı verilebilmesinin tedbir kurumunun ruhuna ve yerleşik içtihada aykırı olduğu, bu çerçevede, yargılama sonunda lehe karar verilse bile hakkın elde edilmesinin önemli ölçüde zorlaşma ihtimali bulunduğu gerekçesiyle davacının tedbir talebinin kısmen kabulüne, davacının kooperatif genel kurulundan ihracına ilişkin 7 nolu kararın yargılama sonuçlanıncaya kadar tedbiren durdurulmasına, diğer tedbir taleplerinin reddine karar verilmiştir.
 
 …
@@ -82,6 +86,8 @@ sürenin dikkate alınmaması gerektiği ve davanın süresin- de açılması se
 
 ## Kayseri BAM 6. HD 2022/1438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777203200)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDE ÖZETLE:Davacı aleyhinde verilen ihraç kararı nedeni ile davacının genel kurula itiraz ettiğini, genel kurula itiraz edildiği takdirde genel kurulda karar alınmadığı sürece kooperatife ve yönetim kuruluna karşı dava açılamayacağını, bu nedenle davanın öncelikle dava şartı yokluğundan usulden reddinin gerektiğini, yönetim kurulu kararı ile ihraç edilen davacının, yapılacak ilk genel kurula itiraz edeceğini noter kanalı ile yönetim kuruluna bildirdiğini, bu bildirimi müteakip davalı kooperatifin 26.12.2021 tarihli genel kurul toplantısına bu hususun gündem maddesi olarak aldığını ancak davacı ile birlikte yönetim kurulu kararı ile ihraç edilmiş üyelerin itirazlarının görüşüleceği 26.12.2021 tarihli genel kurul toplantısının ilgili gündem maddesinin görüşülmesine başlanması ile birlikte davacının durumundaki üyelerle birlikte onlara destek amaçlı bazı üyelerin divan başkanlığı önüne yığılmalarına karşın, kooperatife karşı edimlerini tam olarak yerine getirmiş üyelerin de karşı görüş bildirmeleri üzerine divan önünde oluşan gerginlikler nedeni ile meydana gelen kargaşada yalnızca iki üyenin ihraç işleminin
 onaylandığını, davacı ve aynı durumdaki diğer üyeler hakkında karar alınamadığının genel kurul sona erdiğinde anlaşıldığını, dolayısı ile davacının itirazı hakkında genel kurulda karar alınamaması nedeni ile davacının üyeliğinin devam ettiğini, genel kurula itiraz edildiği takdirde, yönetim kurulunun çıkarma kararı aleyhine itiraz davası açılamayacağını, genel kurulca verilecek gerekçeli karar davacıya tebliğ edilmeden, davacının ihraç kararının iptali davası açma süresinin başlamayacağını, davacının dava açmasında hukuki yararının olmadığını, davacının ihracına gerekçe yapılan geçerli bir genel kurul kararına dayalı borcu bulunup bulunmadığının tespitinin gerektiğini, davacıdan talep edilen ödemelerin kooperatifin kesinleşmiş genel kurul kararlarına dayalı alacak talebinden ibaret olduğunu, kooperatif genel kurulunda alınan kararın iptal edilmediği sürece geçerli olduğunu, davacıyı bağlayacağını, 26.07.2015 tarihinden önceki kooperatif eski yönetim kurulunca aynen davacı yan beyanlarında belirtildiği şekilde genel kurul kararı olmaksızın ortaya çıkartılan 30.09.2014 tarihli farazi konut kesin maliyet hesaplarının ana sözleşmeye ve kooperatifin fiili durumuna aykırı olarak yanlış
 ve eksik hesaplandığını ve toplanan paraların da gerektiği gibi inşaatların yapımına aktarılmadığının tespiti ile birlikte şimdiki yöneticilerin organizasyonu sayesinde kooperatif deneticileri tarafından kooperatif genel kurulu olağanüstü toplanarak, 2005 yılından beridir aralıksız olarak son 10 yıldır görev yapan yöneticilerin görevlerine 26.07.2015 tarihli olağanüstü genel kurul toplantısında son verildiğini, 26.07.2015 tarihinde seçilen davalı kooperatifin yeni seçilen şimdiki yöneticileri tarafından kooperatif defter ve kayıtları üzerinde yapılan incelemelerde önceki yöneticiler tarafından herhangi bir genel kurulda yetki alınmaksızın ortaya çıkarılmış olan 30.09.2014 tarihli maliyet hesaplarının kooperatif değişen ana sözleşmesinin özellikle 61. maddesine aykırı olduğu, kooperatifin bankalara olan kredi borçlarının, SGK ve Vergi Dairesi’ne borçlarının, özellikle taşeronlara verilen usulsüz avansların, ayrılan ortaklara yapılacak ödemeler vb gider kalemlerinin de kooperatifin gerçek durumunu yansıtacak şekilde hesaplara dâhil edilmediğinin tespit edildiğini, devamında bu durumun görüşülmesi için davacının da içinde yer aldığı 308 ortağa çağrı yapılarak, 308 ortağa ait konut
@@ -106,6 +112,8 @@ Kayseri 1. Asliye Ticaret Mahkemesi 'nin 05/04/2022 tarih ve 2022/19 Esas 2022/2
 
 ## Kayseri BAM 6. HD 2022/1429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773856900)
+
 Dosya kapsamında toplanan deliller, somut olayın özelliklerine uygun bilirkişi raporu, ilk derece mahkemesinin olay nitelendirmesi ve gerekçesi nazara alındığında, mahkemece aldırılan bilirkişi raporundaki tespit, hesaplama ve sair değerlendirmelerin dosya içeriğine ve yürürlükteki mevzuata uygun olduğu, mahkemenin kanıtları takdirinde bir isabetsizlik bulunmadığı, davalı ...'in taşınmazı kötü niyetle edindiği kanıtlanamadığından bahisle davalı ... aleyhine açılan davanın reddine, diğer davalı ...'in ise tapu maliki olmadığı ve kooperatiften ihraç kararı kesinleştiğinden dava konusu taşınmazı iade etmekle yükümlü olduğundan bahisle, davacının terditli talebi olan taşınmazın rayiç değerinin tahsili istemi yönünden davanın ... yönünden kabulüne karar verilmesinde herhangi bir isabetsizlik veya usul ve yasaya aykırılık bulunmadığı, bu nedenlerle taraf vekillerinin istinaf sebeplerinin yerinde olmadığı, kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından taraf vekillerinin istinaf başvurusunun HMK'nun 353/1-b.1 maddesi uyarınca esastan reddine dair aşağıdaki gibi hüküm kurulmuştur.
 
 …
@@ -113,6 +121,8 @@ Dosya kapsamında toplanan deliller, somut olayın özelliklerine uygun bilirki�
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 10/03/2022 tarih ve 2019/754 E - 2022/211 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı ve davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/1363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832267800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, davacılar ..., ..., ..., ...'a genel kurul çağrı belgelerinin gönderildiği, ancak bu şahısların genel kurula katılıp alınan kararlara muhalif kalmadıklarından dava açma haklarının bulunmadığı, davacı ...'in ise davalı kooperatifte ortak olduğuna ilişkin dosyaya yeterli kanıt sunulmadığı; davacılar ... ve ...'un genel kurula çağrılmamasının usulü eksikliklik olduğu, ancak sırf bu iki davacının genel kurula davet edilmemesinin sonuca etkili bulunmadığı, toplantıda alınan kararların oy ve karar nisapları göz önünde tutulduğunda bu iki davacı genel kurula katılıp olumsuz oy kullansa dahi bunun sonuca etkili olmadığı, 06/05/2018 tarihli genel kurulda alınan kararların iptali talep edilmiş ise de, genel kurulda alınan kararlarda kanun, ana sözleşme hükümlerine bir aykırılık bulunmadığı gibi, toplantı ve karar nisaplarının yasaya ve ana sözleşmeye uygun olduğu gerekçesiyle davacılar ..., ..., ..., ... ve ... tarafından açılan davanın dava şartı yokluğu nedeniyle usulden reddine, diğer davacılar tarafından açılan davanın ise esastan reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2009/2677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886408100)
+
 Mahkemece, icra takibine vaki itiraz dilekçesinin davacı vekiline tebliğ tarihi olan 10.02.2006 tarihinden itibaren 1 yıllık süre içinde dava açıldığından kredi sözleşmesinin düzenlendiği ve ifa edileceği yerin Suruç İlçesi olduğundan, kredi kartı sözleşmesinin garanti sözleşmelerinden olması nedeniyle davalının zamanaşımı, yetkI, görev itirazlarının reddine, kredi kartı borcunun ödenmemesi nedeniyle takibin haklı olması davalının taahhüdünün geçerli olup, kefil olmak iradesi ile garanti sözleşmesine imza atarak taahhüt altına giren davalının bunu bildiği halde likit borca itiraz etmesinin haklı bir yanının bulunmaması nedeniyle davanın kabulüne, davalının icra takibine itirazının iptaline, takibin devamına, asıl alacak miktarının %40’ı oranında icra inkar tazminatının davalıdan alınıp, davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
 
 Kefilin sorumluluğu, kefalet akdinde ödeyeceği muayyen bir miktarın bulunması ya da 12.04.1944 tarih ve 14-13 sayılı İçtihadı Birleştirme Kararı uyarınca kefalet senedinden böyle muayyen bir miktarın anlaşılmasının mümkün olması koşuluna bağlıdır. Somut olayda, takibe dayanak yapılan “Kredi Kartı Üyelik ve Kredi Sözleşmesi” nde kefil olan davalının sorumlu olduğu kefalet limiti yazılı olmadığı gibi, sözleşme içeriğinde kefilin sorumlu tutulabileceği muayyen bir miktar da bulunmamaktadır.
@@ -31,6 +33,8 @@ BK’nun 484.maddesinde öngörülen koşullara uyulmaması hali akdin geçersiz
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/5398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835868000)
 
 Davacı, Dava dışı ... Tekstil Sanayi Ticaret Ltd.Şti tarafından davalı bankadan çekilen krediye kefil olup ipotek verdiğini, çekilen bu kredi borcunun ödendiğini, ipoteğin fekkini talep etmesine rağmen banka tarafından ipoteğin fek edilmediğini, dava dışı şirkete daha sonra yeni bir kredi açıldığını, yeni kredi sözleşmesinde imzasının bulunmadığını, buna rağmen ödenmeyen bu kredi nedeniyle daha önceki kredi için verilen ipoteğin paraya çevrilmesi yoluyla hakkında takip başlatıldığını ileri sürerek, borçlu olmadığının tespitini istemiştir.
 
@@ -48,6 +52,8 @@ SONUÇ: Davalı tarafça temyiz olunan kararın (1) nolu bentte gösterilen nede
 
 ## Yargıtay 12. HD 2007/7924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73761000)
+
 Borçlar Kanunu 487. maddesine göre kefil, borçlu ile beraber müşterek borçlu ve müteselsil kefil sıfatı ile veya bu gibi diğer bir sıfatla borcun ifasını deruhte etmişse alacaklı asıl borçluya müracaat etmeden ve rehinleri nakte çevirmeden kefil aleyhine icra takibi yapılabileceğini öngörmüştür.
 
 Kredi sözleşmesinin mütesilsil kefili tarafından alacaklı yararına verilen araç rehninin kefaletin tazminatı olarak mı yoksa kredi sözleşmesi borcunun tazminatı olarak mı verildiğinin açıklığa kavuşturulması gerekir. Zira kredi sözleşmesinin teminatı biçiminde düzenlenmesi durumunda İİK.nun 45. maddesinde öngörülen önce rehnin paraya çevrilmesi yolu ile takip yapma zorunluluğu bulunmamaktadır. Borçlar Kanunu 487. maddesi uyarınca kefil alayhinde takip yapılabilir.
@@ -60,11 +66,15 @@ SONUÇ : Borçlu ... vekilinin temyiz itirazlarının kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2006/19513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75709500)
+
 BK.nun 487. maddesine göre alacaklı asıl borçluya müracaat etmeden ve rehinleri nakte tahvil ettirmeden kefiller hakkında icra takibi yapabileceği gibi, asıl kredi borçlusu hakkında da tahsilde tekerrür olmamak üzere rehnin paraya çevrilmesi yolu dışında genel haciz yoluyla icra takibi yapabilir. (H.G.K.nun 18.4.2001 tarih ve 2001/12-354-367 kararda bu doğrultudadır.) Somut olayda, sözü edilen kurala uygun şekilde kredi sözleşmesinin kefilleri hakkında icra takibi yapılmasında ve yapılan bu takipte borçluların taşınmazlarının haczedilmesinde usulsüzlük bulunmamaktadır. Mahkemece şikayetin reddine karar vermek gerekirken, alacaklının BK. nun 487. maddesinden kaynaklanan genel haciz yolu ile takip hakkının sonuçsuz kalmasına yol açar şekilde, asıl kredi borçlusu tarafından, kredi borcu nedeniyle ipotek tesis edilen taşınmaz değerinin kredi borcunu tamamen karşılayacağı gerekçesi ile genel haciz yolu ile yapılan takip dosyasından borçlulara ait taşınmazlara konulan hacizlerin kaldırılması yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2006/6970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891185500)
 
 Dosyada mevcut kredi sözleşmesinin fotokopisinde davalı kefillerin imzaları dışında üçüncü bir imza bulunmaktadır.Bu imzanın borçluya ait olup olmadığı araştırılmadığı ve kredi sözleşmesinin dava dışı bankadaki aslı celbedilerek burada borçlunun imzasının bulunup bulunmadığı üzerinde durulmadan eksik inceleme ile karar verilmesi doğru değildir.
 
@@ -74,6 +84,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle ,davalı vekilinin karar düzeltme istem
 
 ## Yargıtay 19. HD 2006/4553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890747000)
+
 Mahkemece ...'nın hem ipotek borçlusu, hem de müteselsil kefil sıfatıyla sorumlu olduğu gerekçesiyle itirazın reddine karar verilmiş, karar itiraz eden ... vekili tarafından temyiz edilmiştir.
 
 İİK.nun 257/1.maddesine göre alacak muaccel ise ve rehinle temin edilmemişse alacaklı ihtiyati haciz isteyebilir. İhtiyati hacze itiraz eden ... hem kredi sözleşmesine müteselsil kefil olmuş, hem de alacağın teminatını teşkil etmek üzere taşınmazı üzerinde alacaklı lehine ipotek tesis ettirmiştir. İpotek akit tablosunun 2.maddesinde ipotek hem kredi borçlusunun borcunu, hem de kefilin kefaletten doğan borcunu teminat altına aldığı belirtmiştir. İpotek kefilin kefalet borcunun teminatını da teşkil etmesi nedeniyle kefalet borcu teminat altına alınmamıştır. Mahkemece bu yön gözetilerek ihtiyati hacze itirazın kabulü gerekirken yazılı gerekçeyle reddinde isabet görülmemiştir.
@@ -81,6 +93,8 @@ Mahkemece ...'nın hem ipotek borçlusu, hem de müteselsil kefil sıfatıyla so
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2003/5255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16318600)
 
 Davacı vekili, dava dışı V.... Bankasının davalının kefaleti ile yine dava dışı Ş... Ltd.Şti.'ne kullandırdığı krediden kaynaklanan alacağının tamamının müvekkilince ödenerek, alacağın temlik alındığını, temlik alınan alacağın sili için başlatılan icra takibine davalının itiraz ettiğini iddia ederek itirazı talini talep ve dava etmiştir.
 

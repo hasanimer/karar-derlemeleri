@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2024/6708 E., 2025/4273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190684100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile davalı idarece işleme dayanak olarak alınan davacı hakkındaki nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından...
 
 …
@@ -34,6 +36,8 @@ Adana Bilirkişilik Bölge Kurulu da davacının da başvuranlar arasında yer a
 Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 10. D. 2022/1789 E., 2025/2860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175243100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -52,6 +56,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2020/3598 E., 2024/4073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119052000)
+
 Davalı Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanlığı (Hazine ve Maliye Bakanlığı) tarafından, dava konusu düzenlemelerin bilirkişilerin tarafsızlığının sağlanması amacıyla yapıldığı, bilirkişilerin görevlendirme usûlünü belirleme hususunda Sigortacılık Kanunu'nun 30. maddesinin 21. fıkrasına uygun hareket edildiği, anılan fıkraya istinaden Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 12. fıkrasında Bakanlığın belirleyeceği esaslar doğrultusunda bilirkişi listesinden seçim yapılacağının düzenlendiği, sigorta şirketleri ile iş ilişkisi bulunan bilirkişilerin söz konusu şirketlere ait uyuşmazlıkların çözümünde görev almasının önüne geçildiği, 14/04/2020 tarihli yazı ile bu hususun etraflıca açıklandığı, bilirkişi seçimine ilişkin usûlün idarelerince belirleneceği, diğer yandan hakemlerin bilirkişi seçiminde adilane davranmaları gerektiği, bilirkişilerin ise görevlerini ifa ederken tarafsız davranma yükümlülükleri bulunduğu dikkate alındığında mevzuata uygun olan düzenlemelere karşı açılan davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -61,6 +67,8 @@ DÜŞÜNCESİ : Sigorta Tahkim Komisyonu Bilirkişilik Yönetmeliği'nin 22. mad
 Dava konusu işlemlerin tesis edildiği tarih itibarıyla Sigortacılıkta Tahkime İlişkin Yönetmelik'in bilirkişi seçimine yönelik kural ihtiva eden 16. maddesinin 12. fıkrasının 14/06/2018 tarihli Resmî Gazete nüshasında; bütünüyle bilirkişilik konusuna özgü olarak çıkarılan ve bu hâliyle özel düzenleme niteliğinde olan Sigorta Tahkim Komisyonu Bilirkişilik Yönetmeliği'nin ise 18/04/2019 tarihli Resmî Gazete nüshasında yayımlandığı, dolayısıyla her iki Yönetmelik arasında normlar hiyerarşisi bakımından bir altlık-üstlük ilişkisi olmayıp iki Yönetmelik'in de eş düzey düzenlemeler olduğu açık ise de Sigorta Tahkim Komisyonu Bilirkişilik Yönetmeliği'nin, bilirkişilerin seçimi ve atanması bakımından, Sigortacılıkta Tahkime İlişkin Yönetmelik'e nazaran daha "özel" ve "sonraki" düzenleme olduğunda da duraksama bulunmamaktadır.
 
 ## Danıştay 6. D. 2023/6518 E., 2023/9463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043850300)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -86,6 +94,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/13028 E., 2021/10130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701768600)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda, mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan ve taraflara tebliğ edilen bilirkişi raporu ve ek rapora davalı idare vekili tarafından yapılan itirazların raporları kusurlandıracak nitelikte olmadığı görülerek objektif ve bilimsel değerlendirmeyi içeren rapor uyuşmazlığın çözümü açısından yeterli bulunmuş ise de, … Derneği (…) tarafından davacıya ait taşınmazın da içinde bulunduğu ve dava konusu planın üst ölçekli planı olan Küçükçekmece ilçesindeki yaklaşık 159 hektarlık alanı kapsayan 15/05/2015 onay tarihli 1/5000 ölçekli Sefaköy Halkalı Caddesi ve Çevresi Revizyon Nazım İmar Planının tamamının ...
@@ -100,6 +110,8 @@ Temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … 
 
 ## Danıştay 6. D. 2021/1661 E., 2021/3532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660483000)
+
 İlk Derece Mahkemesi kararının özeti: Dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 04/11/2019 tarih ve E:2019/20221, K:2019/10223 sayılı kararıyla bozulması üzerine, bozma kararına uyulmayarak ısrar edilmesi üzerine, Danıştay İdari Dava Daireleri Kurulunun 02/11/2020 tarih ve E:2020/2707, K:2020/2024 sayılı kararıyla, ilk derece mahkemesinde ivedi yargılama usulüyle görülen davalarda temyiz üzerine Danıştayca verilecek bozma kararına karşı ilk derece mahkemesinin ısrar hakkının bulunmadığı, Danıştayın temyiz incelemesi sonucunda verdiği kararın kesin olduğu vurgulandıktan sonra, uyuşmazlık hakkında temyiz incelemesi yapmak ve davanın esası hakkında İdare Mahkemesince verilen karara yönelik temyiz isteminin haklı bulunması halinde, kararı bozmakla kalmayıp, İdare Mahkemesi yerine geçerek gerekli inceleme ve tahkikatı yaparak işin esası hakkında, yeniden, kesin olarak, karar verilmek üzere dosyanın Dairemize gönderilmesine karar verilmiştir.
 
 …
@@ -112,6 +124,8 @@ Dava dosyasının incelenmesinden; ruhsat alanının 25 hektardan fazla olması 
 
 ## Danıştay 15. D. 2016/250 E., 2018/3730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402452900)
+
 İstemin Özeti : 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun hükümleri uyarınca kurulan zarar tespit komisyonları tarafından anılan Kanun hükümleri gereğince yürütülen zarar tespit çalışmalarında "Kadastro Teknisyeni" unvanı ile bilirkişi olarak görevlendirilmiş olan davacının, bilirkişilik görevlerinden kaynaklı hak edişlerinin ödenmesi istemli başvurusunun kısmen reddine ilişkin işlemin iptali istemiyle açılan dava sonucunda, ... 1.
 İdare Mahkemesi'nce; komisyon tarafından bilirkişi olarak görevlendirilen kamu görevlilerine her başvuru dosyası için (500), diğer kişilere her başvuru dosyası için (1000) gösterge rakamının memur aylık katsayısıyla çarpımı sonucu bulunacak miktarı geçmemek üzere ücret belirlenmesi hususunda idareye yetki verildiği, üst sınırın uygulanması bakımından mevzuatta zorunluluk öngörülmediği, davacının bilirkişi olarak görevlendirildiği dosyalarda birden fazla bilirkişinin görevlendirildiği, bu durumda ödenecek bilirkişi ücretinin, bu kişiler arasında paylaştırılması hususunun ise ilgili Yönetmelik hükümlerinin gereği olduğu, bu nedenle bilirkişi ücretinin mevzuata uygun şekilde hesaplandığı gerekçesiyle davanın reddi yolunda verilen kararın, hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -120,6 +134,8 @@ Dava dosyasının incelenmesinden; ruhsat alanının 25 hektardan fazla olması 
 Açıklanan nedenlerle; temyiz isteminin reddine, ... 1. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2015/2219 E., 2018/3722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447676700)
 
 Davacı tarafından, anılan mahkeme kararının hukuka aykırı olduğu ileri sürülerek kararın bozulması istenilmektedir.
 
@@ -135,6 +151,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … tarih ve E: …; K: … say
 
 ## Danıştay 8. D. 2015/4683 E., 2015/6126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98592100)
+
 6525 sayılı Kanun'un 96. maddesi ile 2577 sayılı İdari Yargılama Usulü Kanunu'na eklenen 20/B maddesinde, Millî Eğitim Bakanlığı tarafından yapılan merkezî ve ortak sınavlar hakkında açılan davalara ilişkin özel bir yargılama usulü ögörülmüş olup, bahse konu düzenlemede; ara kararı verilmesi, keşif, bilirkişi incelemesi ya da duruşma yapılması gibi işlemlerin ivedilikle sonuçlandırılacağı, temyiz aşamasında, Danıştayca evrak üzerinde yapılan inceleme sonunda, maddi vakalar hakkında edinilen bilgi yeterli görülürse veya temyiz sadece hukuki noktalara ilişkin ise yahut temyiz olunan karardaki maddi yanlışlıkların düzeltilmesi mümkün ise işin esası hakkında karar verileceği, aksi hâlde gerekli inceleme ve tahkikat yine Danıştay tarafından yapılarak esas hakkında yeniden karar verileceği ve temyiz üzerine verilen kararların kesin olduğu hükme bağlanmıştır.
 
 2577 sayılı Kanun'un 31. maddesinin göndermede bulunduğu 6100 sayılı Hukuk Muhakemeleri Kanunu'nun "Bilirkişiye başvurulmasını gerektiren hâller" başlıklı 266. maddesinde, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, mahkemece, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verileceği, hâkimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağı; “Bilirkişi sayısının belirlenmesi” başlıklı 267. maddesinde, mahkemenin, bilirkişi olarak yalnızca bir kişiyi görevlendirebileceği, ancak gerekçesi açıkça gösterilmek suretiyle, tek sayıda, birden fazla kişiden oluşacak bir kurulun da bilirkişi olarak görevlendirilebileceği; “Bilirkişi raporuna itiraz” başlıklı 281. maddesinde de, mahkemenin, bilirkişi raporundaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için, bilirkişiden ek rapor alabileceği gibi, gerçeğin ortaya çıkması için gerekli görürse, yeni görevlendireceği bilirkişi aracılığıyla tekrar inceleme de yaptırabileceği düzenlenmiştir.
@@ -144,6 +162,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … tarih ve E: …; K: … say
 İdare Mahkemesince verilen karar ve dayandığı gerekçe usul ve kanuna uygun olup, bozulmasını gerektiren bir neden bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıdaki açıklama ile birlikte onanmasına ve yargılama giderlerinin temyiz isteminde bulunan üzerinde bırakılmasına …
 
 ## Danıştay 14. D. 2011/12790 E., 2013/7104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83907700)
 
 Bu açıklamalar ışığında, ÇED süreci sonunda verilecek kararların yargısal denetimi yapılırken, seçilecek bilirkişiler arasında bir çevre mühendisinin bulunması, diğer bilirkişilerin ise projenin bulunduğu çevrenin özelliklerine göre ve Nihai ÇED Raporunu hazırlayan kişilerin uzmanlık alanları da dikkate alınmak suretiyle seçilmesi gerekmektedir. Nihai ÇED raporunda onlarca uzmanın imzası bulunabildiğinden, birebir aynı sayıda ve aynı uzmanlık alanında olmasa dahi, yargılama usulü kurallarının elverdiği ölçüde, usul ekonomisi de gözetilerek bir denge kurulması, seçilecek bilirkişilerin projenin bulunduğu alana ve projeye yapılan itirazlara göre, değerlendirilmesi zorunlu olan ana konu başlıkları bakımından yeterli uzmanlığa sahip olması, tarafları tatmin edici ve adil bir yargılama yapılması açısından bir gerekliliktir.
 
@@ -165,6 +185,8 @@ Açıklanan nedenlerle,… İdare Mahkemesinin … günlü, E:…, K:… sayıl�
 
 ## Yargıtay HGK 2021/657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686178600)
+
 4\.
 
 …
@@ -184,6 +206,8 @@ Davalı Banka vekilinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2021/633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686721200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 01.01.2010-07.12.2010 tarihleri arasında davalılardan ... Grup İnş.
 
 …
@@ -199,6 +223,8 @@ Davalı ...
 (1) ve (2) numaralı uyuşmazlıklar yönünden direnme uygun bulunduğundan davalı ... vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2015/1357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115745800)
 
 Davalı, yaptıkları icra takibinin yerinde olduğunu, dayanak senedin teminat senedi olmadığı gibi, davacının ibraz ettiği ödeme belgesindeki imzanın kendilerine ait olmadığını, borcun ödenmediğini belirterek, davanın reddini talep etmiştir.
 
@@ -233,6 +259,8 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 5. HD 2025/9104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171746100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -253,6 +281,8 @@ Davalı Hazine vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi 
 
 ## Yargıtay 9. HD 2024/9119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053695600)
+
 Davacı vekili dava dilekçesinde; müvekkili Sendikanın talebi üzerine davalı Bakanlıkça davalı Şirketin ..., ... ve ...
 
 …
@@ -269,6 +299,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2024/4271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111760400)
+
 Davacı vekili temyiz dilekçesinde, mahkemece taraflar arasında yapılmış olan Ankara 12. Noterliği'nin 02.09.1998 tarih ve 16877 yevmiye no.lu Kat Karşılığı İnşaat Sözleşmesinin feshine karar verilmiş olup, buna bir diyecekleri olmadığını, taraflar arasında yapılan diğer (Ankara 12.
 
 …
@@ -280,6 +312,8 @@ Mahkemece, asıl davada hüküm altına alınan 10.800,00 TL'nin "davalılardan"
 960 ada 4 parsel sayılı taşınmaz üzerinde bulunan yapı yönünden İmar Kanunu’na ve mimari projesine aykırılık yoktur. Söz konusu yapı yasal durumdadır ve iskân ruhsatı alınmasına uygun haldedir. Bu durum dosyaya alınan birden fazla Bilirkişi Raporları ile de tespit edilmiştir. 3194 sayılı İmar Kanunu’nun geçici 16. maddesine göre Yapı Kayıt Belgesi alınmış yapılarda kat mülkiyeti tesis edilmesinde hukuki engel de bulunmamaktadır.
 
 ## Yargıtay 5. HD 2024/3515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059165800)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097775800)
+
 Taraflar arasında akdedilen 06.02.2018 tarihli Genel Kredi Sözleşmesi’nin "iskonto ve çek, senet iştira kredisi" başlıklı 24. maddesinde 'Müşteri, bu maddede belirtilen hususlara ve bilhassa yabancı banka çeklerinin iştira edilmesi hallerindeki taahhüdüne aykırı hareketinden doğacak mali, hukuki, cezai sorumlulukların kendisine ait bulunduğunu, çeklerin her ne sebeple olursa olsun muhabir banka tarafından ödenmemesi, iade edilmemesi, zayi edilmesi, borcun ödenmemesi nedeniyle çeklerin kendisine iade edilmemesi veya bankaca da takibe konulmaması veya takibe devam edilmemesi nedenleriyle zamanaşımına uğraması halinde bankanın sorumlu olmadığını kabul eder.' hükmü mevcut olup, sözleşmenin 36.1. ve 2. maddelerinde 'Banka, bu Sözleşme ve eklerinden gerek her ne nitelikte olursa olsun her türlü hesaplar, senetler ve taahhütlerinden) dolayı müşterinin, bankaya borçlu bulunduğu paraların tahsili amacı ile müşterî aleyhine dava açmak ya da icra takibi yapmak suretiyle alacaklarını tahsil etmek zorunda kalırsa, bu konuda, takdiri bankaya ait olmak üzere (noter kanalıyla yapılacak her türlü İhtarname ve ihbarnameler de dahil yapacağı her türlü masrafları ve davanın takibin sonuçlandığı
 tarihte yürürlükteki TBB Avukatlık Asgari Ücret Tarifesinin üç katı tutarında avukatlık ücretini, bankanın kendi avukatına daha fazla ücret ödemesi halinde aradaki farkı ödemeyi müşteri ve müşterek borçlu ve müteselsil kefil(ler) kabul ve taahhüt ederler) müşteri kabul ve taahhüt ettiği, müşteri ve müşterek borçlu ve müteselsil kefil(ler) bankanın icra takibatında bulunması halinde tahsil harcını ödemeyi kabul ve taahhüt ederler.' şeklinde düzenleme yapılmıştır. Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.Davalı tarafça, davacı şirketin kendisine devir ve ciro ettiği kıymetli evrakın keşideci hakkında yapılan takip üzerine haricen tahsil olunması neticesinde yapılan takip masraflarının taraflar arasında akdedilen genel kredi sözleşmesinin 24. ve 36. Maddeleri doğrultusunda davacının hesabından tahsil edildiği savunulmuştur.
 
@@ -30,6 +32,8 @@ tarihte yürürlükteki TBB Avukatlık Asgari Ücret Tarifesinin üç katı tuta
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096121500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...İhtiyati haciz kararına itiraz eden senetlerdeki imzanın müvekkili şirket yetkilisine ait olmadığını belirterek itiraz etmiş ise de; bu itirazın İİK'nın 265. maddesinde gösterilen ihtiyati haciz kararına itiraz sebeplerinden olmadığı, başka davaların konusunu oluşturabileceği, zaten bu konuda İcra Hukuk Mahkemesinde dava açıldığının bildirildiği, rehinle borcun temin edildiği, GKS' lerde ipotek alınacağının yazılı olduğu belirtilmiş ise de; ihtiyati haciz konusunun bonolar olduğu ve bu bonoların GKS borcuna istinaden alındığının bonolarda yazmadığı, buna ilişkin iddianın da başka davaların konusu oluşturabileceği ve ihtiyati hacze itiraz konusu yapılamayacağı ve ihtiyati haciz kararı verilebilmesi için gerekli şartların bulunduğu anlaşıldığından ihtiyati haciz kararına itirazın reddine," karar verilmiştir.
 
@@ -45,6 +49,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati hacze itiraz eden vekilini
 
 ## İstanbul BAM 12. HD 2024/1671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085156200)
+
 …
 
 : Davada talep icra takibinden sonra açılan menfi tesbit davasında icra veznesine giren paranın alacaklıya ödenmesinin engellenmesi için verilen ihtiyati tedbir kararına itiraza ilişkindir. İİK nın 72/3.maddesi "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak,... göstereceği teminat karşılığında, mahkemeden icra veznesindeki paranın alacaklıya verilmemesini isteyebilir." 6100 Sayılı HMK 389. Maddesi "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." Aynı yasanın 390/3 Maddesi "tedbir talep eden taraf ... davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır." şeklinde düzenlenmiştir. Geçici hukuki koruma yargılamasını, asıl hukuki koruma yargılamasından ayıran özelliklerden biri ispat ölçüsü noktasındadır.
@@ -56,6 +62,8 @@ Esas sayılı takip dosyasına esas kefalet sözleşmesinin geçersizliği ile m
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun kabulüne; İstanbul 7. Asliye Ticaret Mahkemesi'nin 2024/158 Esas sayılı 10/09/2024 Tarihli ara kararın HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "İhtiyati tedbire itiraz yeniden incelenmek üzere Dairemiz kararının ara kararı veren mahkemeye gönderilmesine" İhtiyati hacze itiraz eden davalı tarafından yatırılan 427 …
 
 ## İstanbul BAM 45. HD 2024/1665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099419400)
 
 Bu durumda mahkemece ilgili Belediyeye yeniden müzekkere yazılıp, dava konusu taşınmazın ruhsat dosyasının, davacı tarafça sözleşme konusu taşınmaza ilişkin yapılan tüm işlem evraklarının, yenileme dahil tüm ruhsatların, işlem talep dilekçelerinin eksiksiz olarak gönderilmesinin istenmesi, söz konusu eksiklik tamamlandıktan sonra, davacı tarafça yapılan iş ve işlemler var ise bunların 09/04/2017 tarihli İmar Yapı Ruhsatı Danışmanlığı Hizmet Sözleşmesinde belirlenen yükümlülükler kapsamında olup olmadığı hususunda ve davacı itirazlarını karşılar şekilde bilirkişi heyetinden ek rapor alınması gerekirken eksik incelemeye dayalı olarak karar verildiğinden, davacı vekilinin asıl dava yönünden istinaf başvurusunun kabulüne karar vermek gerekmiştir. Birleşen dava ise; davalı tarafça sözleşme konusu edimlerin yerine getirilmediği ve davalı tarafa sözleşme gereği verilen çeklerin bedelsiz kaldığı ancak çek bedellerinin ödenmiş olması sebebiyle davalı tarafın sebepsiz zenginleştiği iddiası ile kısmi çek bedellerinin denkleştirici adalet ilkesi uyarınca tahsili istemine ilişkin olup dava kısmi dava şeklinde 50.000,00 TL bedel üzerinden açılmıştır.
 Davacı birleşen davalı, çeklerin birleşen dosya davalısı ...'ye verildiğini, ...'nin sözleşmenin tarafı olmayıp çeklerin sözleşme gereği verildiğine dair herhangi bir protokol ve sözleşmede yapılan bir atıf da bulunmadığı için çeklerin sözleşme gereği verildiği hususunda ispat yükünün birleşen davacı üzerinde olduğunu ileri sürmüştür. Taraflar arasında imzalanan İmar Yapı Ruhsatı Danışmanlığı Hizmet Sözleşmesi'nin davacı birleşen davalı şirket adına birleşen dosya davalısı ... tarafından imzalandığı, 09/11/2017 tarihli İnançlı Temlik ve Teminat Sözleşmesinin 09/04/2017 tarihli sözleşmeye yapılan atıflarla ... ile dava dışı ... San. ve Tic. Ltd.
@@ -71,6 +79,8 @@ Kapsam yönünden, çekişmeli olan maddi vakıanın tamamını kapsıyor ise ta
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1- Asıl dosya davacısı ... San. Ve Tic. Ltd. Şti., birleşen dosya davalıları ... San. Ve Tic. Ltd. Şti., ... ve ... vekilinin, asıl ve birleşen dava yönünden istinaf başvurusunun ayrı ayrı KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2020/332 E. 2022/370 K. sayılı 06/04/2022 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2024/1664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112143000)
 
 Davalılar ..., ... ve ... Geri Dönüşüm ...
 
@@ -92,6 +102,8 @@ Dosya kapsamından, davacı banka ile davalı ... ... ... İnş. San. Ve Tic. Lt
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088465800)
 
 Dosya kapsamından, taraflar arasında 30.06.2012 tarihinde bayilik sözleşmesi imzalandığı, sözleşmede bayinin davalı şirket olduğu ve aynı tarihli protokol düzenlendiği, protokolde istasyon üzerinde 17.04.2008 tarihinde tesis edilen intifa şerhi olduğunun belirtildiği, protokolün 11. maddesinde; önceki yatırım bedelinin iadesi başlığı ile davacının malik veya bayiye protokol imzalanırken mevcut intifa hakkı süresini dikkate alarak istasyona yapmış olduğu yatırımların malike verilen intifa bedelinin 310.000,00 ABD Doları, kalıcı teknik yatırımın 211.836,00 ABD Doları toplam yatırım bedeli tutarının 521.836,00 ABD Doları + KDV olduğu, 17.04.2008 tarihinden itibaren 17 yıllık intifa hakkı süresi esas alınarak yapıldığı, bu bedelin bayinin akdi ve yasal vecibelerini yerine getirmesi için ödendiği, ilk beş yıllık dönemin protokolün 6.maddesi dahilinde akdedilecek sözleşmelerin süresi sonunda yenilenmemesi halinde kalan 8 yıla tekabül eden miktarların hesaplanacak faizi ile birlikte davacı tarafından ABD Doları cinsinden veya fatura tarihindeki TL karşılığı olarak fatura tutarının bayi tarafından davacının kabul edeceği bir ödeme planı sunulmadığı takdirde takip eden 3 ayda ve 3 eşit
 taksitle nakden ve defaten ödeneceği, ikinci 5 yıllık dönem için ödemelerin ve sonraki ödeme şekillerinin belirlendiği, protokolün 12.maddesinde kefalet başlığı ile kefil ...'ün davacının belirleyeceği dağıtıcıdan almış veya alacağı ödünç para, akaryakıt, otogaz ve madeni yağ bedellerinden cezai şart borçlarından vs ilişkilerden doğmuş veya doğacak 399.051,00 ABD Doları kadar müşterek, müteselsil borçlu ve kefil sıfatı ile ödemeyi garanti ettiği hususlarına yer verildiği, davacı şirket tarafından Beyoğlu ...
@@ -128,12 +140,16 @@ itiraz edilmediği, aksine borcun kabul edilerek geri ödeme protokolünün haz�
 
 ## İstanbul BAM 44. HD 2024/1501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065199500)
+
 HMK nun 7/1. maddesine göre, davalı birden fazla ise dava, bunlardan birinin yerleşim yeri mahkemesinde açılabilir. Somut olayda , ihtiyati haciz talep eden ile borçlulardan ... şirketi arasında factoring sözleşmesi bulunduğu, bu sözleşme ile taraflar arasındaki ihtilaflarda İstanbul Mahkemelerinin yetkili kılındığı, 6100 Sayılı HMK'nın 17. maddesine göre yetki kaydının geçerli olduğu , alacaklının borçlu şirket ile aralarındaki sözleşmeye uygun olarak yetkili İstanbul Mahkemesinden talepte bulunduğu, diğer borçlu ...'nin aynı sözleşmede müteselsil kefil sıfatı ile imzaladığı , tacir sıfatına haiz olduğu , teselsül karinesi gereği yetki kaydının bu borçlu yönünden de geçerli ve bağlayıcı olduğu ,somut durumda, alacaklı yetki sözleşmesi ile yetkili kılınan İstanbul mahkemelerinden ihtiyati haciz talep edebileceğinden, mahkemece ihtiyati hacze yapılan itirazın reddine karar verilmesinin dosya kapsamı ve usul uygun olduğu, öte yandan ihtiyati haciz talep edenin sunduğu faktoring sözleşmesi ve çek ile alacağını yaklaşık olarak ispat ettiği, ileri sürülen diğer istinaf nedenlerinin İİK 265.
 Maddesinde tahdidi olarak sayılan nedenlerden olmaması , ihtiyati hacze itirazda esas yargılama konusunu oluşturacak itirazların değerlendirilemeyeceği , iş bu itirazların yargılamayı gerektirdiği dikkate alındığında , ilk derece mahkemesince itirazın reddine dair verilen kararda isabetsizlik söz konusu olmadığından , ihtiyati hacze itiraz eden borçlular vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 18/04/2024 tarih ve 2024/408 D.İş, 2024/436 K. sayılı ek kararına karşı, karşı taraf vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082142100)
 
 15.11.2013 tarihinde Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi, (GNGNKS) imzalandığı; davalı ...'in 15.11.2013 tarihli Genel Kredi Sözleşmesi'ni 170.000,00 TL limitli müteselsil kefil olarak, imzaladığı, 24.01.2014 tarihinde limitin 670.000 TL, 15.05.2014 kefalet tutarında artış ile 2.775.000,00 TL limitli, müteselsil kefil olarak, imzaladığı, davalı ...'in 15.11.2013 tarihli Genel Kredi Sözleşmesi'ni 170.000,00 TL limitli, müteselsil kefil olarak, imzaladığı, 24.01.2014 tarihinde limitin 670.000 TL, 15.05.2014 tarihinde kefalet tutarında artış ile 2.775.000,00 TL limitli, müteselsil! kefil olarak, imzaladığı, davalı ...'in 15.11.2013 tarihli Genel Kredi Sözleşmesi'ni 170.000,00 TL limitli, müteselsil kefil olarak, imzaladığı, 24.01.2014 tarihinde limitin 670.000 TL, 15.05.2014 tarihinde kefalet tutarında artış ile 2.775.000,00 TL limitli, müteselsil kefil olarak, imzaladığının görüldüğü, dava dosyasına sunulan belgeler içerisinde yukarıda belirtilen sözleşmeler dışında taraflar arasında imzalanan sözleşme veya ürün talep formunun görülmediği, davacı bankanın 21.071,80 TL matrah üzerinden, takip tarihinden itibaren borç tamamen ödeninceye kadar takipte yıllık % 40,00 temerrüt
 faizi ve faizin gider vergisini talep edebileceği belirtilmiştir.Mahkemece, davanın kısmen kabulüne karar verilmiştir.Taraflar arasında, genel kredi sözleşmesinin varlığı ve genel kredi sözleşmesinde davalıların müştereken ve müteselsilen kefil olarak yer aldıkları konusunda uyuşmazlık mevcut değildir. Dava İİK 67.maddesinde düzenlenen itirazın iptali davasıdır. İtirazın iptali davasının görülebilmesi için borçlulara usulüne uygun ödeme emrinin tebliği ile birlikte borçlunun ödeme emrine karşı yasanın belirlediği süre içerisinde usulüne uygun şekilde itiraz etmesi gerekmektedir. Somut davada, icra müdürlüğünün mahkemeye vermiş olduğu cevabı yazıdan da anlaşıldığı üzere, davalılardan ...'e ödeme emrinin tebliğ edilemediği, vekaletname sunulmadığı ve takibin devamına karar verilmiş olduğu anlaşılmaktadır.
@@ -145,6 +161,8 @@ faizi ve faizin gider vergisini talep edebileceği belirtilmiştir.Mahkemece, da
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin davalılar vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 13. HD 2024/1473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072530600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 06/10/2021 tarih ve 2020/451 Esas- 2021/560 Karar sayılı kararında; "Dava, alacak davasıdır. Dava dilekçesi, cevap dilekçesi, taraflar arasında yapılan GKS örneği, eş rızasına ilişkin muvafakatname örneği, Beşiktaş ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/13741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807863400)
+
 Davalı vekili; davacı yanın aleyhine girişilen takibe itiraz ettiğini ve bu davayı açmasında hukuki yararı bulunmadığını bildirerek, davanın reddini savunmuştur.
 
 Mahkemece; benimsenen bilirkişi raporu doğrultusunda takibe dayanak olan kredi genel sözleşmesindeki davacı adına atılmış bulunan imzanın davacıya ait olmadığının saptandığından bahisle davanın kabulüne 200.000 TL limitli kredi sözleşmesinden dolayı davacının borçlu bulunmadığını tespitine ve davalı bankanın kötü niyetli olduğu kanıtlanamadığı gerekçesiyle davacı yanın tazminat talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -33,6 +35,8 @@ Dava konusu kredi sözleşmelerinden biri altındaki kefalet imzasının davacı
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/1985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810997100)
 
 Davalı, borcun kendi borcu olmadığını, dava dışı İsmail ...’in elektrik bedeli kullanımının 5.000,00 TL bedeline kefil olduğunu, borcun 1.500,00 TL’sinin ödendiğini, ancak 3.500,00 TL den sorumlu tutulabileceğini beyan ederek davanın reddini talep etmiştir.
 
@@ -46,11 +50,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2011/1174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56505400)
+
 Şu durumda şikayetçi borçlu, .....Ltd.Şti'nin kullandığı veya kullanacağı, doğmuş veya doğacak borçlarının teminatını teşkil etmek üzere ipotek tesis etmiş olup, tesis edilen ipoteğin akit tablosunun ".....bankaya karşı imzaladığı veya imzalayacağı adi ve müteselsil kefaletlerden ...." hükmünü de içerdiği, dolayısıyla ipoteğin, kredi borçlusu ....Ltd.Şti'nin, üçüncü kişiler yönünden (somut olayda diğer kredi borçlusu ...'ya olan kefaleti nedeniyle) bankaya taahhüt ettiği kefalet borcunu da kapsadığı anlaşılmakta olup ipotek belgesinin kapsamına göre, borçlunun bu ipotekten dolayı sorumlu olduğu düşünülmeksizin yazılı şekilde istemin kabulü yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2010/13030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968815200)
 
 Dava, kiralanan meskenin kötü kullanımı nedeniyle tazminat istemine ilişkindir.
 
@@ -64,6 +72,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2010/6241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819377100)
+
 Davalı vekili, davacının baskı altında imzalamış olsa dahi daha sonra yaptığı işlemden gelip vazgeçebileceğini, icra takibinin bile kesinleştiğini bu anlamda kefalet sözleşmesinin geçerli olduğunu bildirerek davanın reddini istemiştir.
 
 Mahkemece toplanan delillere göre, 05.04.2004 tarihli kredi sözleşmesinde davacının imzasının bulunduğu ancak kefalet limitinin gösterilmediğinden sözleşme nedeniyle davacının borçlu olmadığının tespitine, Adapazarı 2. İcra Müdürlüğünün 2004/5224 sayılı icra takibinde usulüne uygun yapılmayan tebligatların iptali, hacizlerin kaldırılmasına yönelik taleplerin görev yönünden reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -73,6 +83,8 @@ Her ne kadar sözleşmede kefalet limiti yazılı değil ise de , kredi limitini
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/9825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887239300)
 
 Davalı, davaya cevap vermemiştir.
 
@@ -176,6 +188,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 3. HD 2026/889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202982700)
+
 Davacı vekili dava dilekçesinde özetle; davalılar aleyhine Merkezi Takip Sistemi'nin 2020/560014 sayılı dosyasından faturaya dayalı alacak için takip başlatıldığını, borçlu şirket ile gerçek kişi tarafından hiçbir gerekçe göstermeksizin haksız ve mesnetsiz olarak borca itiraz edildiğini, davalı şirket ile davacı şirket arasında Elektrik Enerjisi Satış Sözleşmesi akdedildiğini ve bu sözleşmeye bağlı olarak davalı şirketin elektrik kullandığını, davalı/borçlu gerçek kişinin ise, davalı/borçlu şirketin kurucusu ve müdürü olup, davalı/borçlu şirketi münferiden temsile yetkili olduğunu, ayrıca, davacı şirket ile imzalanan Elektrik Enerjisi Satış Sözleşmesi'nde de ticari kefaleti bulunduğunu, buna rağmen takibe haksız ve kötü niyetli olarak itiraz ettiğini, davalı şirketin elektrik tüketimi yapmış olmasına rağmen takibe konu faturaları ödemediğini, imzaladığı sözleşmeye uymadığını, tahakkuk ettirilen faturaya 8 günlük sürede itiraz da etmediğini, davalının gecikmiş fatura borcunu ödememesi üzerine, iade taahhütlü mektupla davalıya hizmet kesme ve ceza bedeli tahakkuk etme ihbarnamesi gönderildiğini, buna rağmen ödeme yapılmadığını beyanla, davalıların haksız itirazlarının iptaline ve
 takibin devamına,davalıların %20'den aşağı olmamak üzere icra inkar tazminatı ödemelerine karar verilmesini talep etmiştir.
 
@@ -215,6 +229,8 @@ Alacağı temlik eden davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1
 
 ## Ankara BAM 21. HD 2026/570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209204300)
+
 Davalılar vekili cevap dilekçesinde özetle; alacağı teminat altına alan ipotek bulunduğunu, davacının ipoteğin paraya çevrilmesi yoluyla takip yapması gerektiğini, müvekkillerinin temerrüde düşmediğini, müvekkili kefillerin kefaletinin banka teminat mektuplarını kapsamadığını, davacı tarafından takibe konu edilen çek yapraklarına ilişkin teminat bedellerini de kabul etmediklerini, tarafların mutabakata vardığı bir faiz oranının da olmadığını, faiz oranının fahiş olduğunu bildirerek davanın reddine istemiştir.
 
 …
@@ -233,6 +249,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Bu durumda mahkemece, takip tarihinden önce tazmin edilmekle, takip tarihi itibarıyla artık nakit alacağa dönüşen iki adet çekten kaynaklanan 3.200,00 TL nakit alacaktan davalı kefillerin sorumlu bulunduğu, anılan miktarın kefillerin kefalet limiti kapsamında kaldığı gözetilerek hüküm kurulması gerekirken bu kısım yönünden yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
 
 ## İstanbul BAM 44. HD 2026/456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202222100)
 
 A.Ş'nin yazısına ait sahteciliğin tespit edildiği bu kefiller yönünden aykırılık bulunmadığı ancak sözleşmenin "VII-Çeşitli Hükümler" başlıklı bölümde yer alan 7.maddesi; "MÜŞTERİ veya herhangi bir borçlu, ...'a vadelerinde ödeme yapmadığı veya borç muaccel olduğu takdirde MÜŞTERİ, bu alacaklar için vade gününden veya muacceliyet tarihinden itibaren ait olduğu döviz cinsi üzerinden aylık %39 oranında temerrüt faizi tahakkuk ettirileceğini; bu oranın ... tarafından her zaman tek yanlı olarak artırılabileceğini tacir sıfatıyla beyan ve kabul ile bu husustaki her türlü dava ve itiraz haklarından şimdiden gayrikabili rücu olarak feragat ettiğini beyan, kabul ve taahhüt eder. Bu oran müteselsil kefiller ve garanti, verenlerin temerrütleri halinde de aynen uygulanır." hükmüne göre diğer davalıların tacir sıfatı nedeniyle sözleşme hükümleri ile bağlı olup genel işlem koşullarına aykırılığın öne sürülemeyeceği bu konudaki istinaf isteminin de yerinde olmadığı anlaşılmıştır.Davacı istinaf istemine ilişkin olarak;
 

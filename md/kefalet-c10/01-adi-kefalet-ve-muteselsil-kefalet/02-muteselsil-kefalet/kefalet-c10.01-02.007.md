@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2015/6077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401403400)
+
 Mahkemece, genel kredi taahhütnamesi/sözleşmesine istinaden borçlu ... San. ve Tic.
 
 …
@@ -33,6 +35,8 @@ Ancak; TBK'nın 586. maddesine göre, genel kredi sözleşmesi için verilen ipo
 SONUÇ:Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen alacaklı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/5590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400763100)
 
 Davacı vekili, müvekkili ile dava dışı ... Hizmeti Ltd. Şti. arasında imzalanan acentelik sözleşmesinin davalılarca müşterek borçlu müteselsil kefil sıfatıyla imzalandığını, tahsil edilen primlerin müvekkil şirkete aktarılmaması üzerine acentelik sözleşmesi feshedilerek davalılar ve dava dışı şirket aleyhine başlatılan icra takibine davalı borçlularca haksız yere itiraz edildiğini ileri sürerek, şimdilik 10.000 TL’lik kısmı için itirazın iptaline, ıslahla toplam 243.000 TL’ye yönelik itirazın iptali ve takibin devamına, %40 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -53,6 +57,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar vekilin
 
 ## Yargıtay 19. HD 2015/5345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193052600)
+
 Davacı vekili 06.10.2010 tarihli ıslah dilekçesi ile, fazlaya ilişkin talep hakları saklı kalmak kaydıyla şimdilik davalı şirketin haksız feshi nedeniyle bayilik sözleşmesinin 19. maddesi uyarınca cezai şart alacağından dolayı 7.500 USD'nin, bayilik protokolünün 9. maddesindeki cezai şart alacağından dolayı 7.500 USD'nin ve sözleşmenin süresinden önce haksız feshi nedeniyle kar mahrumiyetinden kaynaklanan 124.922-TL'nin davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili , taleplerin fahiş olduğunu, davacının hem cezai şart hem de kar mahrumiyeti talep edemeyeceğini, ayrıca cezai şart ve kar mahrumiyetine ilişkin hesaplama yönteminin doğru olmadığını belirterek, davanın reddini savunmuştur.
@@ -63,6 +69,8 @@ talebinin kabulü gerektiği gerekçesiyle davanın kabulü ile; davalı ...'un 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2015/4735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400739700)
 
 Mahkemece, tüm dosya kapsamına göre, müteselsil kefil ...’ın hesap kat ihtarnamesinin çıkarıldığı tarihte ölü olduğu, aleyhine ihtiyati haciz istenen mirasçı ...'a hesap kat ihtarı gönderilmediği gerekçesiyle ... yönünden yapılan talebin reddine, diğer borçlular yönünden ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
@@ -78,6 +86,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen (alacaklı) Bank
 
 ## Yargıtay 19. HD 2015/3918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/197692200)
+
 Mahkemece yapılan yargılamada toplanan delillere ve benimsenen bilirkişi kök ve ek raporlarına göre; 05.04.2006 tarihli kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzalayan davacı ve davalılardan davacı tarafın hissesinden fazla ödediği ve davalıların hisselerine isabet eden borç miktarı kadar davalılara rücu hakkına sahip olduğu, davacının aynı zamanda alacaklı bankaya ödeme yaptığı tarihten itibaren davalılardan faiz isteme hakkı da bulunduğu, her bir davalı hissesine düşen miktar 6.032,55 TL olup davalıların her birinin 6.032,55 TL alacağa yönelik itirazlarının iptali gerektiği gerekçesiyle davanın kabulü ile icra takip dosyasında davalıların payları oranında 6.032,55 TL'ye yönelik itirazlarının iptali ile takibin devamına, asıl alacak üzerinden (6.032,55 TL) %40 icra inkar tazminatının davalılardan alınıp davacıya verilmesine karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
 
 …
@@ -90,6 +100,8 @@ O halde davacı her iki dosya borcu için 30.000 TL ödemiş olduğunu beyan ett
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/1835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147782700)
 
 Dava, kira alacağının tahsili için girişilen icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -104,11 +116,15 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı kefil İ.. Ö..'
 
 ## Yargıtay 6. HD 2015/731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148162700)
+
 Hükme esas alınan 07.09.2011 başlangıç tarihli ve bir yıl süreli sözleşmede kiraya veren M.. E.. adına Annesi D.. K.., kiracı ise ... Plan Seyahat İnşaat Turizm Proje Yönetim Danışmanlık Sanayi Ticaret ve Limited şirketi olup sözleşmeyi T.. S.. müşterek ve müteselsil kefil olarak imzalamıştır. Takibe konu kira bedelleri kefilin sorumlu olduğu süre içinde kalan ay kira bedellere ilişkin bulunduğundan sözleşmeyi kefil olarak imzalayan T.. S.. anahtar teslim tarihi olan 30.03.2012 tarihine kadar kira bedellerinden sorumludur. Bu nedenle sözleşmenin müşterek ve müteselsil kefili olan T.. S..’ın tahliye tarihi 30.03.2012 tarihine kadar kiralardan sorumlu tutulması gerekirken yazılı gerekçeyle bu kefil hakkında da borçlu olmadığının tespitine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan 2 nolu bentte yazılı nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca asıl davaya ilişkin hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148135100)
 
 Dava, kira alacağının tahsili için icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -127,11 +143,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 15. HD 2015/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181858800)
+
 Bu durumda mahkemece öncelikle birleşen ... Asliye Ticaret Mahkemesi'nin 2011/270 Esas sayılı dosyasında nihai olarak talep edilen toplam 100.000,00 TL içerisinde makine ve ekipman bedeli, makine ve ekipman kira bedeli ile manevi tazminat taleplerinden her biri için ne miktarda talepte bulunulduğu söz konusu dosya davacısı alt yükleniciye açıklattırılarak, konusunda uzman teknik bilirkişi kurulundan alınacak raporla alt yükleniciye ait olup, yüklenicinin ...'daki şantiyesine götürülüp kullanılan, sözleşme fesh edilip sözleşmeleri gereğince dava dışı iş sahibince el konulup iade edilmeyen makine ve ekipmanların bu davanın açıldığı 24.02.2011 tarihi itibariyle değeri hesaplattırılıp müteselsil kefilin kefalet limitiyle sorumlu olacağı da dikkate alınarak sonucuna uygun bir karar verilmesi gerekirken bu husus gözden kaçırılarak davanın tümden reddi doğru olmamış, kararın bozulması uygun görülmüştür.
 
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle yüklenici ortak girişim vekilinin tüm, alt yüklenici vekilinin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün alt yüklenici yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/18794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107479400)
 
 Davalı vekili, davacı M.. D..’ın dava dışı E.
 
@@ -150,6 +170,8 @@ Dava, ipoteğin paraya çevrilmesi yoluyla başlatılan takip nedeniyle borçlu 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/18181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102326200)
 
 Davacı vekili, müvekkil bankanın Alanya Şubesi ile asıl borçlu...-4S İnş. Taah. Tic.
 
@@ -170,6 +192,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı (ihtiyati haciz isteyen) vekili
 
 ## Yargıtay 19. HD 2014/17942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107359500)
+
 Davalı vekili, yetkili icra dairesi ve mahkemenin müvekkilinin ikametgah adresi olan Bakırköy icra daireleri ve mahkemeleri olduğunu, sözleşme şekil şartlarına uyulmadığı için kefalet sözleşmesinin müvekkili açısından geçersiz olduğunu savunarak davanın reddi ile kötüniyet tazminatı istemiştir.
 
 Mahkemece, asıl borçlu ve kefillere ihtarın aynı anda çıkarıldığı, TBK. m. 586/f.I hükmüne göre, müteselsil kefile müracaat için, borçlunun ifada gecikmesi ve asıl borçluya gönderilen ihtarın sonuçsuz kalması gerektiği, borçlunun açıkça ödeme güçsüzlüğü içinde olduğunu gösteren olguların delil olarak sunulmadığı, somut olayda alacağın kefilden istenebilme şartlarının gerçekleşmediği gerekçesi ile davanın TBK m.
@@ -181,6 +205,8 @@ Bu durumda mahkemece, davalının kefalet limiti ve kendi temerrüdünün hukuki
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 18. HD 2014/17823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106912000)
 
 Davacı vekili dava dilekçesinde; davalılardan ...’ın... Okulu öğrencisi iken kendi isteğiyle 02.03.2004 tarihinde okuldan ayrıldığını, davalıya eğitimi boyunca 50.665,80 TL masraf yapıldığını ileri sürerek yapılan bu masrafın ilişik kesme tarihinden itibaren faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş; alınan bilirkişi raporunda yargılama sırasında yürürlüğe giren "6000 sayılı Askeri Mahkemeler Kuruluşu Ve Yargılama Usulü Kanunu İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun" ile "6353 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un Geçici 1. maddesi" ile yapılan düzenlemeler çerçevesinde davalıların borcu belirlenmiş ve mahkemece bu rapor doğrultusunda davanın kısmen kabulüne karar verilmiştir.
 
@@ -202,6 +228,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 11. HD 2014/17605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354466700)
+
 Mahkemece istemin kısmen kabulüne karar verilmiş, ihtiyati haciz isteyen alacaklı vekilince temyiz edilen karar, Dairemizin 27.05.2014 günlü kararında yazılı gerekçelerle onanmıştır.
 
 …
@@ -211,6 +239,8 @@ Talep ihtiyati hacze ilişkin olup, aleyhine ihtiyati haciz istenenlerin hem şa
 SONUÇ: Yukarda açıklanan nedenlerle, ihtiyati haciz isteyen (alacaklı) vekilinin karar düzeltme isteminin kabulü ile Dairemizin 27.05.2014 gün ve 2014/7046 Esas, 2014/9794 Karar sayılı onama kararının kaldırılarak mahkeme kararının alacaklı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/16514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107306100)
 
 Davacı vekili, davalı T.. Ltd. Şti. ile imzalanan genel kredi sözleşmesini diğer davalıların müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıklarını, kredinin ödenmemesi üzerine hesabın kat edildiğini, alacağının tahsili için başlatılan ilamsız icra takibine borçlulardan A..
 
@@ -228,6 +258,8 @@ SONUÇ : Yukarıda (1) no'lu bentte açıklanan nedenlerle Ş.. Ö.. ve A.. Ö..
 
 ## Yargıtay 19. HD 2014/13492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107374500)
+
 Davalı vekili, müvekkili ile davalı şirket arasında kontenjan sözleşmesi imzalandığını, müvekkilinin otelini dava dışı üçüncü bir şirkete kiraladığını, davacıya tesisin kiraya verildiğini, sözleşmeyi dilediği takdirde kiracı şirket ile devam edebileceğinin bildirildiğini, davacının haksız kazanç elde etmeye çalıştığını bildirerek davanın reddini istemiştir.
 
 …
@@ -239,6 +271,8 @@ Yukarıda anılan taraflarca imzalanan Turist Temin ve Konaklama Sözleşmesinin
 SONUÇ:Yukarıda açıklanan nedenle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2014/13006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84556500)
 
 Asıl borçlu şirket yönünden, takip konusu asıl alacağın takip tarihinden sonra %32 oranını aşmamak koşuluyla değişen oranlarda avans faizi ile tahsiline karar verildiğine göre, takip tarihinden sonra işleyecek faize ilişkin olarak asıl borçlu yönünden geçerli olan bu hükmün, İİK'nun 38. maddesine göre müteselsil kefil konumunda olan şikayetçi hakkında da uygulanması gerekir.
 

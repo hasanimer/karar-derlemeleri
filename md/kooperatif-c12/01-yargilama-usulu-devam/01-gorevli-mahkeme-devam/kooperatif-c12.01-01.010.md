@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2019/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478601800)
+
 Davacı, 11.07.2014 tarihli dava dilekçesinde, 12.08.2007 tarihinde tasfiye sürecine giren ... Konut Yapı Kooperatifi’nin 27.09.2009 tarihinde tasfiyesinin tescil edildiğini, tasfiyesi gerçekleştirilen kooperatif aleyhine, Büyükçekmece 2.Asliye Hukuk Mahkemesinin 2013/968 Esas, 2014/245 Karar nolu dava dosyası ile açılmış olan tazminat davası olduğunu, davanın henüz kesinleşmediğini, iş bu davada kooperatif için tefrik kararı verildiğini, huzurdaki ihya davasının sonucunun bekleneceğini, devam eden bir tazminat davası olmasına rağmen tasfiye sürecine girilmesi ve kooperatifin tasfiyesi ile kaydının sicilden silinmesinin usul ve yasaya aykırı olduğunu iddia ederek, kooperatifin tüzel kişiliğinin ihyasına karar verilmesini istemiştir.
 
 …
@@ -36,6 +38,8 @@ Aynı gerekçede, yeniden tescil isteğinde bulunabilmesi, ek tasfiye yapılabil
 Söz konusu, dosyanın kesinleşmiş olduğunu gösteren dosya içerisinde bir delil ve iddia mevcut değildir. Yasada açıkça, ek işlemler sonuçlanıncaya kadar, şirketin yeniden tescilinin istenebileceği, bu işlemlerin yapılması için tasfiye memuru atanarak, tescil ve ilan ettirilir düzenlemesi karşısında, mahkemece, davacının talebi gözetilerek, Büyükçekmece 2. Asliye Hukuk Mahkemesinin ilgili dosyasına münhasıran kooperatifin ihyasına dair verilen kararda, somut olayın özelliği ve kooperatife karşı açılan dava tarihide gözetilerek, bir usulsüzlük görülmemiş, yasanın düzenleme ve gerekçesine uygun olduğu kanaatine varılmıştır.Açıklanan nedenlerle, tasfiye sonucu sicilden terkin edilen kooperatifin TTK.nın 547. maddesi gereğince ihyası ve sicile tescilinde bir usulsüzlük görülmediğinden, davalı tasfiye memurlarının istinaf başvurusunun ayrı ayrı reddine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2018/2166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456124100)
 
 Davacı vekili, 29.08.2016 tarihli tüketici mahkemesine açmış olduğu dava dilekçesinde, müvekkilinin davalı kooperatiften 2009 yılında parasını ödeyerek bir villa satın aldığını, müvekkilinin oturduğu villanın 2016 yılında Mayıs ayında yağan yağmurla zemin katından su aldığını, evde büyük hasarlar meydana geldiğini, davalı kooperatife müracaat etmesine rağmen sorunun giderilmediğini, müvekkilinin anlaştığı firma tarafından tadilata başlandığını, evde yapılan kazı tadilat neticesinde evin drenaj tahliye sisteminin, bohçalama sisteminin olmadığının ortaya çıktığını, delil tespiti ve hasar tespiti yaptırıldığını, bilirkişi incelemesi ve keşifte, evin drenaj sisteminin olmadığı, insan sağlığı açısından tehlike arz ettiğinin tespit edildiğini, evde yapılacak tadilat masraflarının ise KDV hariç 42.420,00 TL olduğu sonucuna varıldığını, müvekkilinin Büyükçekmece ... İcra Müdürlüğünün ...
 
@@ -63,6 +67,8 @@ Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/582 Esas, 2018/716 Karar ve 11.06
 
 ## İstanbul BAM 17. HD 2018/1655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447532800)
+
 Dava kooperatif genel kurul kararlarının iptali davasıdır.
 
 Davacı vekilince davalı kooperatifin 11/06/2017 tarihinde yapılan 2016 yılı olağan genel kurul Toplantısının 6, 8, ve 9 nolu kararlarının iptalini ve tedbiren yürütülmesinin durdurulmasını talep ettiği, mahkemece 13/04/2018 tarihli ara kararla davacıların tedbire yönelik talebin kabulü ile davalı kooperatifin 11/06/2017 tarihinde yapılan olağan genel kurul toplantısında alınan 8 ve 9 nolu kararların yürütmesinin geri bırakılmasına karar verildiği, davacı vekilince bu karara süresinde itiraz edildiği ve mahkemece davacının tedbir kararına yönelik itirazının reddine dair 17/05/2018 tarihinde karar verildiği, tedbire itirazın reddine yönelik bu mahkeme kararının da davacı tarafça 02/07/2018 havale tarihli ve süresinde sunulan istinaf dilekçesi ile istinaf edildiği görülmektedir.
@@ -76,6 +82,8 @@ Davacı vekilince davalı kooperatifin 11/06/2017 tarihinde yapılan 2016 yılı
 Bakırköy 3.Asliye Ticaret Mahkemesince verilen 2017/630 Esas, 17/05/2018 tarihli ara kararı ile davalı kooperatifin 11/06/2017 tarihinde yapılan olağan genel kurul toplantısında alınan 8 ve 9 nolu kararların yürütülmesinin geri bırakılmasına dair tedbirin 362/1.f maddesi gereğince KALDIRILMASINA, …
 
 ## İstanbul BAM 18. HD 2018/1501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432869400)
 
 Davacı vekili; Davalı ...'in davacı kooperatifin ortağı olan...'in ... Bankası Kadıköy Şubesinden aldığı 97.000TL krediye karşılık 02/05/2012 tarihli sözleşme ile borçlunun müteselsil kefili sıfatıyla sözleşmeyi imzaladığını, kefalet teminatı olarak adına kayıtlı gayrimenkulünü 500.000TL üst limitle kooperatif lehine ipotek şerhi işlettiğini, ancak buna ilişkin ödeme yapılmadığını, bankaya işlemiş faiz ve masraflarla birlikte tüm borcun ödendiğini ve davacının davalıdan rücuen alacaklı konuma geldiğini, İstanbul Anadolu .... İcra Müdürlüğü'nün ...
 
@@ -93,6 +101,8 @@ HMK m.353/1-b-1 gereğince istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 17. HD 2018/1463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433996100)
+
 Davalı vekili cevap dilekçesinde; Davalı kooperatifin fiili ve ticaret sicilinde kayıtlı adresinin "... Zeytinburnu/İSTANBUL" olup, yetkili mahkemenin Bakırköy Ticaret Mahkemesi olduğunu, davanın yetkisizlik nedeniyle reddine karar verilmesini, davacının yapı denetiminden doğan alacağı ile kooperatife olan borçlarının ayrı hesap ve işlem konusu olduğunu, davacının ortaklık payına düşen ödemeleri 2015 yılından bu yana yapmadığını, davacının takas mahsup hakkı olmasa dahi davalı kooperatiften alacağı olmadığını, davacının itirazının geçerli olmadığını beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -100,6 +110,8 @@ Davalı vekili cevap dilekçesinde; Davalı kooperatifin fiili ve ticaret sicili
 Kooperatif ile ortakları arasında görülen davalarda yetkili mahkeme HMK 14/2. m. maddesi uyarınca kooperatifin ikametgahı sayılan yer mahke- mesidir. Anılan yetki kuralı kamu düzenine ilişkin olup kesindir. Bu durumda, dava tarihi itibariyle davacı kooperatifin ikametgahının Zeytinburnu ilçesi olduğu, Zeytinburnu ilçesinin Bakırköy adli yargı çevresinde bulunduğu, bu davaya bakmaya yetkili mahkemenin de Bakır- köy Asliye Ticaret Mahkemesi olduğu, ayrıca ilk derce mahkemesince yetkisizlik kararıyla birlikte aynı anda yargılama giderleri konusunda hüküm kurulması HMK 331/2 maddesi uyarınca mümkün olmadığı anlaşılmakla, ilk derece mahkemesi kararının yasaya uygun olduğu görüldüğünden davalı vekilinin istinaf başvurusunun HMK 353/1.a.3 ve 353/1.b.1 maddeleri gereğince reddine kesin olarak karar verilmesi gerekmekle aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2018/869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405551800)
 
 Davacılar vekili 20/06/2017 tarihli dava dilekçesi ile 21/05/2017 tarihli Kooperatif Genel Kurul toplantısında alınan kararların iptali talebiyle açtığı davada genel kurulunun 6. gündem maddesinde yer alan "....tahliye taahhütnameleri düzenlemeye kooperatif adına yönetim kuruluna yetki verilmesi" maddesinin uygulanması halinde mağduriyetlere sebebiyet verebileceği, ileride telafisi mümkün olmayan zararların meydana geleceğinden, tahliyeler gerçekleşirse mahkememizce verilecek kararın konusuz kalacağı anlaşıldığından kooperatif yönetim kuruluna verilen bu madde kapsamında yetki itibariyle "Tahliye Taahhütnameleri Düzenlemeye" ilişkin kararın ihtiyati tedbir yoluyla uygulanmasının durdurulmasını talep etmiş, mahkemece 04/12/2017 tarihli ara kararla talep kabul edilerek bu maddenin uygulanmaması için ihtiyati tedbir kararı verilmiş, davalı vekilinin itirazının 14/12/2017 tarihli duruşmada reddi üzerine yasal süre içerisinde istinaf yoluna başvurulmuştur.
 
@@ -112,6 +124,8 @@ Davalı kooperatifin, 21/05/2017 tarihli Olağan Genel Kurul Toplantısının 6.
 Bakırköy 6. Asliye Ticaret Mahkemesinin 04/12/2017 Tarih ve 2017/581 E. . Sayılı İhtiyati Tedbir Ara Kararı ile bu karara karşı davalı vekili tarafından yapılan itirazın reddine ilişkin 10/01/2018 tarihli kararların ayrı ayrı KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398649600)
 
 Davacı vekili dava dilekçesi ile; müvekkillerinin davalı kooperatifin ortağı olduklarını, ortakların kendilerine kura yoluyla tahsis edilen daireleri 7 yıldır malik sıfatıyla kullandıklarını, diğer ortaklara tapularının verildiği halde müvekkillerine tapuların verilmediğini ve diğer davalı ... AŞ tarafından tapular üzerine haciz ve ipotek tesis edildiğini, bu nedenle taşınmaz üzerindeki Ankara ... İcra Md.nün ....sayılı dosyası ile konulan haciz ve davalı banka adına tesis edilen ipoteğin kaldırılarak kooperatifin ortağı olmaları sıfatıyla müvekillerine noter kurası ile tahsis ve teslim edilen "İstanbul İli, ..İlçesi, ..
 

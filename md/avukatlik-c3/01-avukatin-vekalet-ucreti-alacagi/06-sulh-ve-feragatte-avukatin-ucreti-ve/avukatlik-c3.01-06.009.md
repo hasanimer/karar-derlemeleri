@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 21. HD 2013/6608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824163000)
+
 Davacı, ilk kesinti tarihini takip eden aybaşından tarım ... sigortalısı olduğunun tespitine, 6111 sayılı Kanundan yararlandırılmasına karar verilmesini istemiştir.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 2.bendinin siline
 
 ## Yargıtay 6. HD 2013/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/241758300)
+
 Dava, kira alacağının tahsili ve kiralananın tahliyesi amacıyla yapılan takibe vaki itirazın iptali ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -49,6 +53,8 @@ Davanın feragat nedeniyle sona ermesi halinde kural olarak davalı lehine Avuka
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün vekalet ücretine hasren BOZULMASINA …
 
 ## Yargıtay 10. HD 2012/27226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158575100)
 
 Dava, davalı işverene ait işyerinde geçen çalışmalar yönünden itibari hizmet süresinin ve anılan sürenin sigortalılık süresine eklenmesi gerektiğinin tespiti istemine ilişkindir.
 
@@ -65,6 +71,8 @@ Diğer taraftan; 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 423. maddesin
 S O N U Ç : Hükmün; (1) numaralı bendinde yer alan “18.02.1992” tarihinin çıkartılarak yerine “01.01.1995” tarihinin yazılmasına, (5) numaralı bendinde yer alan sözcüklerin çıkartılarak yerine “Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 220,00 TL. dilekçe yazım ücretinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,” sözcüklerinin yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2012/20121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751431900)
 
 Davacılar, davalı şirketle 4.7.2006 tarihinde avukatlık sözleşmesi imzaladıklarını, sözleşmenin ücret konusu bölümünde, 42.500 TL maktu ücret ile açılan davalar neticesinde şirket adına yapılacak tahsilatın KDV, vergiler hariç %7’sinin nispi vekalet ücreti olarak ödenmesinin kararlaştırıldığını, sözleşme kapsamında tüm görevlerini eksiksiz yerine getirdiklerini, ancak dava dışı ... tarafından gönderilen 22.10.2007 tarihli ihtarnamede, “... 9.
 
@@ -86,6 +94,8 @@ SONUÇ:1. bent gereğince davacıların tüm temyiz itirazlarının reddine, tem
 
 ## Yargıtay 21. HD 2012/17670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821861500)
+
 Davacı, davalı işveren tarafından kullandırılmadığı için ücreti ödenen ve sigortaya bildirilmeyen kampanya dinlenme tatili sürelerinin tespitiyle, bu sürelerin sigortalılığına eklenmesine karar verilmesini istemiştir.
 
 …
@@ -104,9 +114,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının (3.) bendinin tü
 
 ## Yargıtay 3. HD 2012/14409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536111900)
+
 Yukarıda açıklanan gerekçeyle davanın davalı iş ortaklığı yönünden reddine karar verilmiş ise de; davacının vekil olduğu icra takibi henüz kesinleşmeden yanların bir araya gelerek, 18.09.2010 tarihli belge ile anlaştıkları, takibe konu olan asıl alacak miktarının alacaklıya ödenmesi karşılığında alacaklı olan davalı ...'in faiz, vekalet ücreti gibi feri alacaklarından feragat ederek davalı iş ortaklığını ibra ettiği anlaşılmaktadır. Bu belge içeriği itibariyle sulh anlaşması niteliğinde olup, icra takibi henüz kesinleşmeden yanlar arasındaki uyuşmazlık sulhle sonuçlanmıştır.O halde; Avukatlık Yasasının 165.maddesi uyarınca sulhle sonuçlanan işlerde her iki tarafın Avukatlık Asgari Ücret Tarifesince belirlenen avukatlık vekalet ücretinin ödenmesi konusunda avukata karşı müteselsilen sorumlu olacakları dikkate alınıp, buna göre hüküm tesisi gerekirken yanılgılı değerlendirme ile yazılı şekilde davanın reddi doğru değildir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 14. HD 2012/13022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246671700)
 
 Davacılar murisleri dedelerinin ... kaydında soyadının yanında parantez içinde yazılı olan ... kelimesinin kaldırılarak ... kaydındaki malik isminin düzeltilmesini talep etmişlerdir. Mahkemece davanın reddine karar verilmiş, davalı idare davada kendisini vekille temsil ettirdiği halde davalı taraf lehine vekalet ücretine hükmedilmemiştir.
 
@@ -117,6 +131,8 @@ Davacılar murisleri dedelerinin ... kaydında soyadının yanında parantez iç
 SONUÇ: Yukarıda açıklanan nedenlerle davalı idare vekilinin karar düzeltme isteminin kabulü ile Dairemizin 13.06.2012 tarihli 2012/7389-8351 Esas ve Karar sayılı onama kararının KALDIRILARAK hükmün 3. Paragrafından sonra gelmek üzere 4. Paragraf olarak "davalı kendisini vekille temsil ettirdiğinden AAÜT' ne göre takdir edilen 1100 TL vekalet ücretinin davacılardan alınarak davalıya verilmesine" cümlesinin eklenmek suretiyle hükmün düzeltilmesine ve bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 20. HD 2012/12368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815497700)
 
 Dava, kadastro tesbitine itiraza ve tescil istemine ilişkindir.
 
@@ -129,6 +145,8 @@ Dava, kadastro tesbitine itiraza ve tescil istemine ilişkindir.
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2012/9306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771602300)
 
 Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitiyle, işçilik alacaklarının tahsiline karar verilmesini istemiştir.
 
@@ -148,6 +166,8 @@ Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını ger
 
 ## Yargıtay 13. HD 2012/2238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627838700)
+
 Hemen belirtmek gerekir ki, davacının, takip etmiş olduğu davanın feragatle sonuçlanmasından sonra azledilmiş olması, dava konusu ücret alacakları yönünden herhangi bir hukuki sonuç doğurmayacağı gibi, mahkemenin kabulü de bu yöndedir. Ne var ki mahkemenin kabulünün aksine, 7 no’lu davalının vekili olan Av ...’ün, tevkil yetkisini içeren vekaletname ile davacı avukatı vekil tayin etmesi üzerine, davacı ile 7 no’lu davalı şirket arasında vekalet ilişkisi kurulmuş olup, davacı avukatın aldığı vekaletle ilgili yasadan doğan yükümlülüklerini, yanında sigortalı olarak çalışan avukatlarla birlikte yerine getirdiği, icra takibi ve itirazın iptali davasını açıp takip ettiği, ancak takip etmekte olduğu davada, davanın taraflarının sulh olmaları nedeniyle davanın feragatle sonuçlandığı anlaşıldığından, Avukatlık Kanununun 165. ve 171/son maddeleri gereğince davacı avukatın ücrete hak kazandığının kabulü gerekir. O halde davacı, 7 no’lu davalıdan, müvekkili sıfatıyla ücret talep edebileceği gibi, davanın sulhle sonuçlanmış olması nedeniyle de, Avukatlık Kanununun 165. maddesine dayanarak, davanın hasım tarafı olan 1-5 no’lu davalılardan da (... vs., ...
 Tekstil Limited Şirketi) söz konusu dava ile sınırlı olmak üzere ücret talep edebilecektir. Zira Avukatlık Kanununun 165. maddesine göre, sulh veya her ne suretle olursa olsun taraflar arasında anlaşma ile sonuçlanan ve takipsiz bırakılan işlerde her iki taraf, avukatlık ücretinin ödenmesi hususunda avukata karşı müteselsilen sorumludurlar. Bu sorumluluk, avukatla müvekkil arasındaki sözleşmeden kaynaklanan (akdi) vekalet ücretini kapsadığı gibi, karşı taraf (hasma tahmili gereken) vekalet ücretini de kapsamaktadır.
 
@@ -156,6 +176,8 @@ Tekstil Limited Şirketi) söz konusu dava ile sınırlı olmak üzere ücret ta
 SONUÇ: 1. bent gereğince davalı ...’ün tüm, davacının diğer temyiz itirazlarının reddine, temyiz edilen hükmün, (2) ve (3) nolu bentlerde açıklanan nedenlerle temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/20210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758025800)
 
 Davacı, davalılardan ...’ın avukatı olduğunu kendisi tarafında diğer davalıya dava açılmak üzere yazılı talimat verildiğini bu talimata istinaden Türkiye Futbol Federasyonu Uyuşmazlık Çözüm Kurulu Başkanlığında dava açtığını ancak tarafların kendisine haber vermeksizin sulh olduklarını neticesinde fazlaya ilişkin haklar saklı kalmak kaydıyla dava dışı sulh olan davalıların 1136 sayılı Avukatlık Kanununun ilgili maddeleri gereğince akdi, kanuni vekalet ücreti ve yargılama giderlerinden müşterek ve müteselsil sorumlu olarak şimdilik 7.500 TL’sinin tahsilini talep etmiştir.
 
@@ -169,6 +191,8 @@ SONUÇ:Yukarıda açıklanan gerekçelerle kararın davacı yararına BOZULMASIN
 
 ## Yargıtay 3. HD 2011/16420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964896800)
+
 Davalı savunmasında , başka avukatlardan paralı yardım almadığını,buna maddi gücünün de bulunmadığını ,dilekçelerini tanıdıkları vasıtası ile yazdırdığını beyan etmiştir.
 
 Türkiye Barolar Birliği Adli Yardım Yönetmeliği’nin 6. maddesinin 2. bölümünde,”..adli yardım isteminin haksız olduğunun sonradan anlaşılması halinde ,görevlendirilen avukata ödenen ücretin iki katı ve yapılmış masrafları yasal faizleri ile birlikte geri vereceğine ilişkin taahhütname alınır.” hususu düzenlenmiştir.Bu hükme dayanılarak da,davalıdan bir taahhütname alınmıştır.
@@ -179,6 +203,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2011/13607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962699100)
+
 Davacı dilekçesinde, davalılardan ...'in vekili olarak, işçi alacağından dolayı diğer davalı şirkete karşı İş Mahkemesinde dava açtığını, ancak daha sonra aralarında anlaşarak müvekkili olan ...'in davadan feragat ettiği ve kendisine hiçbir ücret ödemesi yapılmadığını belirterek 3.925,00.-TL'nin faizi ile davalılardan müştereken ve müteselsilen tahsilini istemiştir. Mahkemece istemin kabulüne karar verilmiştir. Hükmü davalı şirket vekili temyiz etmektedir.
 
 Avukatlık Kanunu'nun 165. maddesine göre sulh ile sonuçlanan (ya da sulhun bir şartı olarak taraflarca öngörülen feragatle sonuçlanan) davalarda; tarafların vekilleriyle yaptıkları vekalet ücreti sözleşmesinden karşı tarafı müteselsil sorumlu tutabilmek için, yapılan vekalet ücreti sözleşmesinin mahkeme önündeki yargılamayı sona erdiren taraf işleminden önce yapıldığının HUMK'un 299. maddesinde öngörüldüğü koşullarda ispat edilmesi gerekir.
@@ -188,6 +214,8 @@ Avukatlık Kanunu'nun 165. maddesine göre sulh ile sonuçlanan (ya da sulhun bi
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 9. HD 2011/8281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17198500)
 
 Mahkemece, davacı tarafından açılan işçilik alacaklarına ilişkin dava, hizmet alım sözleşmesi ile alan taşeron şirketlerin sözleşme sürelerinin bitmesine rağmen işçinin ihaleyi kazanan yeni şirketin çalışanı olarak ara vermeksizin hizmetine devam etmesi halinde bu durumun bir nevi işyerinin devri (iş sözleşmesinin devri gibi) kabul edilmesi nedeniyle, davacının yeni şirkette çalışmaya devam ettiği anlaşıldığından davanın reddine karar verilmiştir.
 
@@ -200,6 +228,8 @@ Mahkemece, davacı tarafından açılan işçilik alacaklarına ilişkin dava, h
 SONUÇ: Yargıtay Cumhuriyet Başsavcılığının Hukuk Usulü Muhakemeleri Kanununun 429/2 maddesine dayalı kanun yararına bozma isteğinin açıklanan sebeplerle kabulü ile hükmün, "sonuca etkili olmamak üzere" BOZULMASINA …
 
 ## Yargıtay 4. HD 2011/2830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659044100)
 
 Dava, avukatlık ücreti alacağı istemine ilişkindir.
 
@@ -221,6 +251,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve p
 
 ## Yargıtay 17. HD 2010/4539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537730400)
+
 Davacı vekili, davalı şirkete trafik sigortalı aracın, müvekkiline ait araca çarparak hasar meydana getirdiğini, davalıya sigortalı aracın sürücüsünün olayda tamamen kusurlu olduğunu belirterek 5.000 TL hasar bedeli ile 2.500 TL değer kaybı ve kazanç kaybı toplamı 7.500 TL'nin dava tarihinden işleyecek faiziyle davalıdan tahsilini talep etmiştir.
 
 Davalı ...Ş vekili Samsun Cumhuriyet Başsavcılığının 2006/5189 sayılı Hazırlık evrakının sonucunun beklenmesini, müvekkiline sigortalı aracın müvekkili şirketten önce iki ayrı sigorta şirketinden daha aynı süreleri kapsar şekilde sigorta edildiğini, çifte sigorta yasağına aykırı davranıldığını bu halde ilk poliçeden sonrakilerin geçersiz sayılacağını belirterek davanın reddini savunmuştur.
@@ -240,6 +272,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle asıl ve birleşen davalar
 
 ## Yargıtay 13. HD 2009/11466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834331400)
+
 Davacı avukat olduğunu, davalının vekilliğini üstlendiğini, aralarındaki sözleşme gereğince 1997 yılından bu yana davalıya hizmet verdiğini, 1.5.2005 tarihinde bir yazı gönderip elindeki 164 adet icra dosyasını geri aldığını, 28.12.2005 tarihinde ikinci bir yazı daha gönderip sözleşmeyi fesh ettiğini bildirdiğini, ihtarnamesinin sonuçsuz kaldığını, 1005 adet icra takip dosyası yönünden karşı tarafa yükletilecek vekalet ücreti ile birlikte davacıdan alacağı bulunduğunu ileri sürmek ve fazlaya ilişkin haklarını saklı tutmak suretiyle tahsil ettiği 134.742 YTL nın mahsubundan sonra şimdilik 110.000YTL vekalet ücreti alacağının tahsiline karar verilmesini istemiştir.
 
 Davalı, davacının performansının düşük kalması nedeniyle aralarındaki sözleşmeyi fesh ettiklerini, sözleşme hükümlerine göre hiçbir ücret isteyemeyeceğini savunarak, davanın reddini savunmuştur.
@@ -258,6 +292,8 @@ Mahkemenin bu yönleri gözardı ederek yetersiz ve denetime elverişli olmayan 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenle kararın temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2009/9 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16798600)
 
 Avukatlık Kanunu'nun 165. maddesi hükmüne göre, sulh ile sonuçlanan işlerde her iki taraf avukatlık ücretinin ödenmesi hususunda avukata karşı müteselsilen sorumludurlar. Ancak, avukat ile müvekkili arasında yapılan ücret sözleşmesinin üçüncü kişi konumundaki hasım taraf yönünden bağlayıcı olabilmesi için, ücret sözleşmesinin yargılamayı sona erdiren taraf işleminden önce yapıldığının HUMK'nın 299. maddesine göre kanıtlanması gerekmektedir. Ücret sözleşmesinin sulh protokolünden önce yapıldığının HUMK'nın 299. maddesi uyarınca ispatlanamadığı hallerde, bu sözleşmenin tarafı olmayan hasım tarafın sorumluluğu, bu ücret sözleşmesi yapılmamış olsa idi Avukatlık Asgari Ücret Tarifesi uyarınca tespit edilebilecek miktar kadardır.
 

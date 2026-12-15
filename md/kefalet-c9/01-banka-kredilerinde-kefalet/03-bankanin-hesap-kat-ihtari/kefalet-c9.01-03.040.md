@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753765800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece toplanan deliller ve bilirkişi raporuna göre, dava dışı ... Ltd.
 
 …
@@ -39,6 +41,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurus
 
 ## Ankara BAM 21. HD 2022/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758343300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı ... Lojistik Madencilik İnş. Turizm ve Dış Tic.
 
 …
@@ -54,6 +58,8 @@ Davacı banka ile davalı asıl borçlu ... Loj. Mad. İnş. Turz. Ve Dış. Tic
 İstinafa başvuran davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730016300)
 
 Davalı ... cevap dilekçesinde özetle; davacının iddia ve talepleri zamanaşımına uğradığından davanın zamanaşımından reddi gerektiğini, ayrıca adresinin Sivas olması nedeniyle Sivas Mahkemelerinin yetkili olduğunu, bu nedenle yetki itirazında bulunduklarını, ayrıca davacı banka ile yapılan kefalet sözleşmesinin kanunda yazılı şekil şartlarına uygun hazırlanmadığından geçersiz olduğunu, davaya konu somut olayda kendisi ve davacı banka arasında imzalanan sözleşmede yalnızca isim ve imzanın kendisine ait olduğunu yazılan tarih, sorumlu olunan miktar ve müteselsil ifadelerinin yer aldığı kısımların kendisi tarafından doldurulmadığını, bu sebeple yazı ve rakam hususunda inceleme yaptırılması gerektiğini bildirerek asılsız ve dayanaksız davanın reddine, takipte haksız ve kötüniyetli olan davacı hakkında %20'den aşağı olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -76,6 +82,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 14/12/2021 tari
 
 ## İstanbul BAM 12. HD 2022/242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731792200)
+
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece, davacı banka tarafından genel kredi sözleşmesinin asıl borçlusu aleyhine ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinde asıl borçlu şirket tarafından açılan dava sonucunda İstanbul 19. İcra Hukuk Mahkemesi kararının Yargıtay 12.
 
 …
@@ -87,6 +95,8 @@ Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; taki
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalılar vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737408100)
 
 Davalı vekili cevap dilekçesinde özetle; davayı kabul etmediklerini, müvekkili bankanın Saruhanlı Şubesi ile dava dışı ... arasında 14/03/2012 tarihlerinde Genel Kredi Sözleşmeleri imzalandığını ve davalılar ... ve ...'nün ise 14/03/2021 tarihli kefaletnameyle iş bu sözleşmeye müşterek borçlu müteselsil kefil olarak imza attıklarını, açılan davanın 1 yıllık hak düşürücü süre zarfında açılmadığını, zamanaşımı süresi geçtikten sonra açılan dava için zamanaşımı itirazında bulunduklarını, davanın reddine karar verilmesini talep ettiklerini, icra takibine konu bononun ifa amaçlı olarak verildiğini, dava dışı ... ile müvekkili banka arasında 14/03/2012 tarihinde ve devamında Genel Kredi Sözleşmeleri imzalandığını, kredi hesapları açıldığını ve kullandırıldığını, davacıların ise iş bu sözleşmelere 14/03/2012 tarihinde kefalet veren konumunda olduklarını, kredi borçlarının ödeme vasıtası olarak tahsilinde ve tahsil edildiği oranda, tahsilat bedeli kredi borcuna mahsup edilmek üzere ve ifa amaçlı olarak, takip konusu senedin müvekkili bankaya teslim edildiğini, dava dışı borçlunun imzalamış olduğu kredi sözleşmesinin koşullarına uymayarak kredi geri ödemelerini yapmaması üzerine kredi
 hesaplarının kat edildiğini, tahsilinde bedeli kredi borcuna mahsup edilmek üzere keşide ve teslim edilmiş olan senedin, vadesi geldiği halde ödenmediğinden tahsilde tekerrür olmamak kaydıyla İzmir 14.
@@ -110,6 +120,8 @@ Davacılar vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 16/09/2021 tarihli 2
 
 ## İstanbul BAM 43. HD 2022/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728476000)
+
 …
 
 : Talep, ihtiyati hacze itiraza ilişkindir. İlk derece mahkemesince, yukarıda açıklanan gerekçe doğrultusunda ihtiyati hacze itirazın reddine karar verilmiş, bu karara karşı, itiraz eden borçlular vekili tarafından yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülen istinaf başvuru sebepleriyle sınırlı olarak ve kamu düzenine aykırılık yönüyle re'sen yapılmıştır. İhtiyati haciz isteyebilmek için İİK’nun 257/1. maddesine göre, alacağın muaccel olması ve rehinle temin edilmemiş olması yeterlidir. İİK'nın 265. maddesinde ihtiyati haciz kararına karşı itiraz sebepleri sınırlı şekilde sayılmış olup, bu sayılanlar dışında başka bir sebebe dayanılarak ihtiyati hacze itiraz edilmesi mümkün değildir. Somut olayda, ihtiyati hacze dayanak 01.08.2019 ve 18.10.2017 tarihli genel kredi sözleşmelerinde ... A.Ş'nin müşteri, diğer borçluların ise müteselsil kefil oldukları anlaşılmakta olup, borçluların iddiasının aksine kefalet beyanlarının 6098 sayılı Türk Borçlar Kanunu'nun kefalete ilişkin düzenlemesine uygun olduğu tespit edilmektedir.
@@ -118,6 +130,8 @@ Alacaklı banka tarafından, kredi ilişkisinin sonlandırılıp hesabın kat ed
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz eden borçlular vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725703400)
 
 …
 
@@ -150,6 +164,8 @@ Ek bilirkişi raporu ve dosya kapsamına göre, takibe dayanak 09/10/2015 tarihl
 
 ## İzmir BAM 11. HD 2022/58 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717842400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, davacı tarafça sunulan belgelerin tek başına alacağın muaccel olduğunu göstermeye yetecek yaklaşık ispat ölçüsünde sayılmadığı ve bunların değerlendirilmesinin alacağın varlığının yargılamayı gerektirdiğinden ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -161,6 +177,8 @@ Somut olayda dosyaya celp olunan icra takip dosyası suretinin tetkikinde davac�
 İhtiyati haciz isteyen davacı vekilinin istinaf başvurusunun KABULÜ ile İzmir 1. Asliye Ticaret Mahkemesinin 30.04.2021 tarih 2021/300 E. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2022/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725254500)
 
 Dava, genel kredi sözleşmesinden kaynaklı nakdi alacağın tahsili ve gayrinakdi alacağın depo edilmesi talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptali istemine ilişkindir.
 
@@ -189,6 +207,8 @@ Dava konusu Ankara 25. İcra Müdürlüğü'nün 2021/9040 Esas sayılı icra ta
 İhtiyati tedbir ve ihtiyati haciz talep eden davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/2072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703548500)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 13.
 

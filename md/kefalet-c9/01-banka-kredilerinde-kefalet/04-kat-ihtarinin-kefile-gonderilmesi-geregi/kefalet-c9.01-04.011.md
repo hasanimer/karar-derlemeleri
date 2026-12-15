@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587254600)
+
 Ticaret Limited Şirketi ile ...'ın da "müteselsil kefil" sıfatıyla imzaladığı "Genel Kredi Sözleşmesinin" örneği ile kredi hesabının kat edildiğine ilişkin ihtarnamenin davalılara noter vasıtasıyla tebliğ edildiğine ilişkin tebligat belgelerinin bulunduğu, diğer taraftan dava dilekçesi içeriğinde sözedilen İstanbul ... İcra Müdürlüğünün 2019/3461 (E) sayılı takip dosyasının Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden incelenmesinde ise; davalılardan ...'a ait olan, tapunun Tekirdağ İli, Marmara Ereğlisi İlçesi, ... Mahallesi, ... ada, ... parsel ve Tekirdağ İli, Marmara Ereğlisi İlçesi, ... parsel sırasında kayıtlı bulunan iki adet taşınmaz üzerine, adı geçen davalının kefaletlerinin teminatı olarak, davalı ... ile davacı ... AŞ arasında, 24.09.2018 günü 3.600.000,00 TL limitli ipotek tesisine ilişkin resmi senet düzenlenerek tapu siciline tescil edildiği, davacı ... AŞ tarafından davalı ... ile dava dışı ... Ticaret AŞ aleyhine İstanbul ... İcra Müdürlüğünün ... (E) sırasında kayıtlı ipoteğin paraya çevrilmesi yoluyla takibe başlandığı, buna karşın dava konusu kredi sözleşmesi bakımından davalı ...
 Limited Şirketinin kefalet sorumluluğunu temin eder biçimde, bulunduğu ileri sürülen borcun rehinle teminat altına alındığına dair kanıt bulunmadığı anlaşılmıştır. 2004 sayılı İcra İflas Kanununun (İİK) 257'nci maddesinin 1'inci fıkrası uyarınca; rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir. Aynı Kanunun 258'inci maddesine göre; ihtiyati hacze 50'nci maddeye göre yetkili mahkeme tarafından karar verilir. Alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeğe mecburdur. Anılan Kanunun 45'inci maddesi hükmüne göre de, rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı, yalnız rehinin paraya çevrilmesi yoluyla takip yapabilir.
 
@@ -33,6 +35,8 @@ HÜKÜM: Gerekçesi açıklandığı üzere; A-Davacılar vekilinin, davalılard
 
 ## İstanbul BAM 13. HD 2020/592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/584354600)
+
 15/11/2017 tarihli oturumda 6100 sayılı HMK' nun 186. maddesi uyarınca sözlü yargılamaya geçilmiş, sözlü yargılamaya ilişkin diyecekleri ve son diyecekleri hazır bulunan taraf vekillerinden sorulmuş; davacı vekili, önceki beyanlarını aynen tekrarla davanın kabulüne, davalı vekili ise davanın reddine karar verilmesini talep etmiştir. Taraflar arasındaki davaya konu uyuşmazlığın; davacı bankanın davalılardan ... Ltd Şti'ne toplam 6.200.000TL bedelli 4 adet genel kredi sözleşmesi ve toplam 8.500.000TL bedelli üç adet kredi çerçeve sözleşmesine istinaden kredi kullandırdığını, diğer davalıların bu sözleşmelerde müşterek borçlu ve müteselsil kefil olduklarını, borçlunun kredi şartlarına uyulmaması ve borçlarını ödememesi nedeni ile hesabın kat edildiğini, asıl borçlu ve kefillere ayrı ayrı ihtarnamelerin keşide edildiğini, buna rağmen borcun ödenmemesi üzerine alacağın tahsili amacı ile yapılan İstanbul ... İcra Müdürlüğü' nün ... Esas sayılı takip dosyasına haksız ve yersiz olarak itiraz ettikleri belirtilerek, işbu itirazın iptali ve asıl alacağın %20' sinden aşağı olmamak üzere icra inkar tazminatı talebine ilişkin olduğu tespit edilmiştir.
 Yapılan yargılama, davacı tarafın iddiaları, davalıların beyanları, icra takip dosyası, tanzim olunan bilirkişi kök rapor ve ek raporu ve tüm dosya kapsamı birlikte değerlendirildiğinde; davacı banka ile davalı asıl borçlu ... Ltd Şti arasında genel kredi sözleşmelerinin imzalandığı, bu genel kredi sözleşmelerini diğer davalılar ... , ..., ... ve ...' un müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıkları, davalı asıl borçlu şirkete kullandırılan kredinin geri ödenmemesi sebebiyle hesabın kat edildiği ve davalılar hakkında İstanbul ...İcra Müdürlüğünün ... takip sayılı dosyası ile ilamsız takip yapıldığı, davalılara çıkartılan ödeme emrinin tebliği üzerine davalılar tarafından süresi içerisinde borca itiraz edildiği ve davacı tarafından yine süresi içerisinde itirazın iptali davasının açıldığı, açılan davanın süresinde ve mahkememizin de görevli olduğu görülmüştür.
 
@@ -41,6 +45,8 @@ Yapılan yargılama, davacı tarafın iddiaları, davalıların beyanları, icra
 İstanbul 10 Asliye Ticaret Mahkemesi'nin 15/11/2017 tarih ve 2014/1531 Esas - 2017/1384 Karar sayılı kararının HMK 353/1-b2 maddesi gereğince KALDIRILMASINA ve Dairemizce esas hakkında yeniden hüküm kurulmak suretiyle; 1)-Davalılardan ...'a nakdi alacak yönünden açılan itirazın iptali davasının KISMEN KABUL / KISMEN REDDİ ile …
 
 ## İstanbul BAM 12. HD 2020/183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569973900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, İİK nun 257. maddesinin 1. fıkrası ve müteakip maddeleri gereğince aleyhine ihtiyati haciz istenilen borçluların, ..., ... A.Ş., ...'un 196.457.486,45-TL ,...'un 17.802.212,35-TL kadar borcuna yetecek miktarda, yedlerinde bulunan menkul ile gayrimenkul malları ile üçüncü şahıslarda olan hak ve alacaklarının haczi caiz olan kısmının ihtiyaten haczine, borç miktarının %15 oranında teminat alınmasına karar verilmiştir.
 
@@ -54,6 +60,8 @@ Ağır Ceza Mahkemesi'nde yargılandığını bu nedenlerle ihtiyati haciz karar
 HÜKÜM: Yukarıda açıklanan nedenlerle: Borçlular vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505888000) ⚠ Bedesten künyesindeki karar tarihi (16.05.2019) metindeki hüküm tarihiyle (15.05.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 01/11/2018 tarih 2018/859 D.iş 2018/930 sayılı EK kararında;"İhtiyati haciz kararı verilebilmesi için yaklaşık ispat yeterli ise de itiraz edenler ... ve ....'in ibraz edilen tüm GKS'lerinde kefil olarak imzalarının bulunmadığı, hesap kat ihtarı ile talep edilen miktarların hangi GKS'den hangi miktarda sorumluğunun doğduğunun ihtiyati haciz talep eden tarafça ispat edecek delillerin sunularak yaklaşık ispatın gerçekleştirilmediği, buna göre hesap kat ihtarındaki miktarların kefilliklerinin olmadığı GKS'den de kaynaklanabileceği anlaşılmış ve bu nedenlerle bu kişiler açısından itirazın tamamen kabulüne karar verilmiştir.İtiraz eden ... açısından ise her iki GKS'de kefil kısmında adına atılmış imzası mevcut ise de hesap kat ihtarında bu sözleşmeler açısından istenen meblağ 71.909,18 TL olmakla GKS'ler gereğince ...'nin sorumlu olduğu kısımlar açsından itirazın reddine, imzası bulunmayan FKS'deki GKS'nin eki şartı bu kefili bağlamadığından FKS gereğince istenen ve GKS gereğince gayri nakdi kredi deposunda kefilin bir yükümlülüğü bulunmadığı..."gerekçesi ile, İtiraz edenler ... ve ...'nin itirazlarının kabulü ile haklarındaki
 ihtiyati haciz kararımızın kaldırılmasına, İtiraz eden ...'nun itirazının kısmen kabulü ile 71.909,18 TL'yi aşan ihtiyati haciz kararının kaldırılmasına, 71.909,18 TL'lik ihtiyati haciz kısmı açısından itirazın reddine karar verilmiş ve karara karşı borçlu ... vekili ile alacaklı vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -72,6 +80,8 @@ Bu borçlunun adına atılı bulunan imzaların eli ürünü olmadığı yolunda
 HÜKÜM : Yukarıda açıklanan nedenlerle; A-Borçlu ... vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2019/486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/494693100)
 
 Anılan hüküm uyarınca kefil, asıl borç ile borçlunun kusur veya temerrüdünün yasal sonuçlarından, kefalet belgesinde belirtilen azami miktara kadar sorumlu olacaktır. Bu açık düzenlemeye göre kefil, kefalet sözleşmesinde gösterilen miktardan daha fazlasıyla sorumlu olmayacaktır. Kefil, kendi temerrüdünden dolayı ortaya çıkan temerrüt faizinden ise herhangi bir sınırlamaya bağlı kalmadan sorumludur. Asıl borçlunun kusur veya temerrüdünün yasal sonuçları, onun borcunu hiç veya gereği gibi ifa etmemesi ya da gecikerek ifası nedeniyle oluşan zararlardır. Asıl borcun para borcu olması durumunda, bu miktarda para ile temerrüt faizi kefilin sorumluluğunun kapsamına dahil olacaktır. Ne var ki, 6102 sayılı TTK’nun 7/1 maddesi uyarınca ticari bir borca kefalet söz konusuysa, kefile taahhüt veya ödemenin yapılmadığı veya yerine getirilmediği ihbar edilmeden temerrüt faizi yürütülemez. Somut olayda, asıl borçlunun sözleşme gereği edimlerini yerine getirmediğinin tespiti üzerine hesap kat edilerek düzenlenen ihtarnamenin asıl borçluya 27.02.2015 tarihinde tebliğ edildiği, davalı kefile ise tebliğ edilemediği görülmüştür.
 Bu durumda kefalet belgesinde belirtilen azami miktar içinde kalsa da davalı kefilin asıl borçlunun temerrüt tarihinden icra takip tarihine kadar işlemiş temerrüt faizi borcundan sorumlu tutulamayacağının, ancak icra takip tarihine kadar işlemiş akdi faiz tutarından sorumlu olduğunun kabulü gerekir. Kredi sözleşmesinden kaynaklı borcun ödenmemesi üzerine davacı banka tarafından borçlulara gönderilen hesap kat ihtarı davalıya tebliğ edilememiştir. İİK'nun 68/b maddesi “Borçlu cari hesap veya kısa, orta ve uzun vadeli kredi şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi kullanan tarafın kredi sözleşmesinde belirttiği adresine, borçlu cari hesap sözleşmesinde belirtilen dönemleri veya kısa, orta, uzun vadeli kredi sözleşmelerinde yazılı faiz tahakkuk dönemlerini takip eden onbeş gün içinde bir hesap özetini noter aracılığı ile göndermek zorundadır.
@@ -103,6 +113,8 @@ Somut olayda; alacaklı banka ile asıl borçlu şirket arasında akdedilen gene
 İhtiyati haciz talep eden vekilinin istinaf başvurusunun İİK'nın 265/son ve HMK'nın 353/1.b.2. maddeleri uyarınca kabulüne, ilk derece mahkemesinin istinafa konu 07.11.2018 tarihli kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2018/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397782200)
 
 Davacı vekili dava dilekçesi ile, .... Ltd. Şti. ile davalı...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2026/29 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189503500)
+
 Davalı vekili; davacı ile yapılan sözleşmeler uyarınca verilen sürenin 31/12/2015 tarihinde dolduğunu, işin tamamlanmadığını, tanınan ek sürede de işin tamamlanmadığını, davacının ödeme talep etmesi üzerine; dış denetim yaptırıldığını alınan rapor doğrultusunda ödeme planı düzenlendiğini, ancak daha sonra bu dış denetimi yapan denetmenin de beyanından anlaşılacağı üzere hesaplamada hatalar yapıldığının anlaşıldığını bu nedenle yeni bir dış denetim yaptırıldığını ve durumun 13/10/2016 tarihli ihtarname ile davacıya bildirildiğini, gelinen bu aşamada, davalı kooperatif yönetiminin, davacı firmanın sözleşme ve mahal listesi temelinde yaptığını beyan ettiği imalatların hiçbirini tam ve eksiksiz olarak yerine getirmediğini tespit ettiğinden ve süreleri de dolduğundan dolayı sözleşmeleri yenilemeyeceğini bildirildiğini, yapılan değerlendirmeler sonucunda davacının değil; müvekkili kooperatifin 823.947,66,00 TL alacaklı olduğunun ortaya çıktığını belirterek davanın reddini talep etmiştir.
 
 …
@@ -36,6 +38,8 @@ sözleşme ve eki şartnameler hükmü gereği hak edişlerle ödeneceği, eğer
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## Adana BAM 9. HD 2025/2620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186192200)
 
 Davalı vekili cevap dilekçesinde özetle; görevlerini yerine getirmeyen davacının müvekkili kooperatif üyeliğinden ihraç işleminin usule, ortaklık ana sözleşmesine ve ... sayılı yasaya uygun bir işlem olduğunu, müvekkili kooperatifte Gümrük ve Ticaret Bakanlığı'na bağlı Kooperatifçilik Genel Müdürlüğü'nün denetimlerde bulunduğunu, Koooperatifçilik Genel Müdürlüğü'nün kararı üzerine davacı ...!nin kooperatif ortağı olarak kaydedilmesi ile muhataba ana sözleşmedeki ortaklık şartlarını sağlaması için ihtarname çekilmesi kararı verildiği, Yönetim Kurulu'nda alınan kararın ifası amacıyla davacıya Adana 11.
 
@@ -56,6 +60,8 @@ Maddesinde belirtilen ortaklık nitelik ve şartlarını ve ortaklık ödevlerin
 
 ## İstanbul BAM 17. HD 2025/1525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183695800)
+
 Davalı vekili cevap dilekçesinde özetle; davacıların genel kurul toplantısına katılmalarına rağmen tutanağa şerh koymamaları nedeniyle dava ön şartı yokluğundan davanın reddi gerektiğini, bakanlık temsilcisinin toplantıyı imzalamamasının toplantının geçerliliğini etkilemeyeceğini, bakanlık temsilcisi olmadan da genel kurulun yapılabileceğini, TTK 87.
 
 …
@@ -72,6 +78,8 @@ verilmesi gerekirken yazılı şekilde karar tesisi yerinde olmamıştır.Son ol
 
 ## İstanbul BAM 17. HD 2025/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182435600)
+
 Davalı tarafından cevap dilekçesi sunulmamıştır.
 
 …
@@ -84,6 +92,8 @@ Kooperatifler Kanunu'nun 86/2 maddesi uyarınca Ticaret Bakanlığının koopera
 "Somut davanın, 1163 sayılı Kooperatifler Kanununun 81/6 maddesi uyarınca kooperatifin kendiliğinden dağıldığının tespiti ve sona ermiş sayılmasına kararı verilmesi istemine ilişkin olduğu, Kooperatifler Kanununun 81/6.maddesine göre, kooperatifin üç yıl üst üste genel kurulunun yapamaması sebebiyle kendiliğinden dağılmış sayılacağı yönündeki düzenleme ile Kooperatifler Kanunu'nun 86/2 maddesi uyarınca Ticaret Bakanlığının kooperatifleri teftiş ve denetim yetkisi ve 86/3 maddesi uyarınca Kooperatiflerin dağılmasını gerektiren sebepleri mahkemeye bildirme görevi dikkate alındığında davanın Bakanlık tarafından açılması gerektiği anlaşılmakla, özel dava şartı yokluğu gerekçesiyle davanın usulden reddine karar verilmesinde bir isabetsizlik görülmemiştir.Açıklanan sebeplerle, ilk derecemahkemesince tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davacı vekilinin istinaf başvurusunun reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2025/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167341400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : İlk derece mahkemesince iddia, savunma ve toplanan tüm delillere göre; asıl dava yönünden davacı nın dava konusu davalı kooperatif 2019 ve 2020 hesap yıllarına ait 07/08/2021 tarihinde yapılan olağan genel kurul toplantısına katılmadığı, tutanata muhalefet şerhi bulunmadığı, iptal talep edilen;
 Madde 12 ve Madde 15-(Dava dilekçesinde sehven madde 16. olarak yazılmış) ilgili alınan kararların kanunun emredici nitelikte veya yokluk hali ile ilgili iddia bulunmadığından iptali talebinin aktif sıfat yokluğu nedeniyle usulden reddine karar verildiği, kanunun emredici nitelikte veya yokluk hali ile ilgili iddialar yönünden incelemede ise genel kurul toplantısının kooperatif ilk altı ay içerisinde yapılmamasının cezai olarak sorumluluğu düzenlendiği, bu süre içerisinde genel kurul toplantısının yapılmamasının, hukuki olarak genel kurulu toplantısını tamamen iptal edeceğine yada yok hükmünde olacağına ilişkin yasal düzenleme bulunmadığı, bakanlık temsilcisinin görevlendirilmesi için, davalı kooperatifçe Muğla Çevre ve Şehircilik İl Müdürlüğüne başvuru yapıldığı, 14/07/2021 tarihli ödeme makbuzunun yatırıldığı, 07.08.2021 Tarihli genel kurul toplantı tutanağında yazıldığı üzere, Bakanlık temsilcisinin çağrıya rağmen toplantıya katılmadığı, bakanlık temsilcisi çağrılmasına rağmen çoğunluk sağlandığı için toplantıya 1 saat beklendikten sonra başlanıldığının belirtildiği kanun ve usule aykırılık bulunmadığı, 07/08/2021 tarihli toplantı tutanağı incelendiğinde başlangıçta kooperatifin
@@ -107,6 +117,8 @@ Muğla Asliye Ticaret Mahkemesinin 21/09/2022 gün ve 2021/247 Esas 2022/815 Kar
 
 ## Adana BAM 9. HD 2025/1118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153310500)
+
 Dava, 1163 sayılı Kooperatifler Kanunu'nun 81/6 maddesi uyarınca davalı kooperatifin fesih ve tasfiyesi istemine ilişkindir.
 
 Davacı, davalı kooperatifin son olağan genel kurul toplantısını 2015 yılı faaliyetlerine ilişkin olarak 17/08/2016 gerçekleştirmiş olduğunu genel kurul toplantısı yaptığını, 1163 sayılı Kooperatifler Kanununun 81'nci maddesinin 6'ncı bendi gereğince üç yıl üst üste olağan genel kurul toplantısının yapılmaması hâlinde kooperatifin dağılacağının düzenlendiğini, ancak kooperatif dağılmış olsa da bu durumun kooperatifin tasfiye edilip sicilden silindiği anlamına gelmediğini ileri sürerek davalı kooperatifin münfesih olduğunun tespitine ve tasfiye heyeti atanmasına karar verilmesini gerektiğini ileri sürmüş, davalı taraf davaya cevap vermemiş, ilk derece mahkemesince hukuki yarar yokluğundan davanın reddine karar verilmiştir.
@@ -120,6 +132,8 @@ Açıklamalar ışığında, bu tasfiyenin sağlanması için tasfiye memurunun 
 2)-Mersin 1. Asliye Ticaret Mahkemesi'nin 07/02/2025 tarih, 2024/1192 Esas, 2025/118 Karar sayılı kararının HMK.'nun 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172030400)
 
 Davalılar vekili cevap dilekçesinde özetle; amacını gerçekleştiren yapı kooperatiflerinin Kooperatifler Kanununun 81. ve kooperatif anasözleşmesinin 82. maddelerine göre, genel kurul kararı ile dağılması mümkün olmakla birlikte müvekkili kooperatifin anasözleşmenin 6. maddesinde belirtilen amaçlarını tamamlamadığını, ortaklar adına tapu tescil işlemleri tamamlanmış ise de, kooperatifin mülkiyetinde halen 242 adet işyeri ve 3 adette arsa vasıflı taşınmazı bulunduğunu, ayrıca su ve doğalgaz tesisleri günün teknolojisine göre yenilenmesi gerektiğinden ilgili kurumlarca kabul edilmediğini ve yeni yönetmelik hükümlerine göre yenilenmesi ve revize edilmesi istenilmekle sitedeki bütün işyerlerine elektrik ve su hizmetlerinin kooperatif üzerinden verildiğini, amacını gerçekleştiren yapı kooperatiflerinin anasözleşme değişikliği yaparak işletme kooperatifine dönüştürülmesi halinde dağılmaya ilişkin hükümler uygulanmayacağından bu doğrultuda prosedürlerin yerine getirilerek ilk yapılacak genel kurulun onayına sunulmak üzere işletme kooperatifine dönüşülmesi için Bakanlıklardan izin alınması sebebiyle kooperatifin hukuki statüsünün devam etmesinin sağlanmış olacağını, kamuoyunda "..." olarak
 bilinen 4000 adet işyerinden oluşan ve 3150 ortağı olan müvekkili kooperatifin tekstil sektöründe faaliyet gösteren kişi ve firmaların oluşturduğu ileriye dönük ülke ekonomisine ve ortaklara yararlı olacak projeleri de geliştirmeyi hedefleyen bir birlikteliğe dayandığını, Tekstilkentte ortaklar adına ferdileşen işyerlerinin dışında ayrıca kooperatifin mülkiyetinde sosyal ve müşterek tesis olarak 242 adet işyeri ve yapılaşacak 3 adet arsası bulunduğunu, bu taşınmazların kooperatifler mevzuatına uygun olarak genel kurul kararı ile sitenin faaliyet konusuna uyan faaliyet gösteren kişi ve firmalara kiraya verildiğini ve kira gelirlerinin kooperatifin genel hizmetlerinde kullanıldığını, arsaların ise yapılaşması ile ilgili çeşitli kamu kurumları nezdinde çalışmalar yürütüldüğünü, zira benzer durumda olan kooperatiflerde aynı doğrultuda uygulama yaparak işyeri yapı kooperatiflerinin ortaklarına daha iyi hizmet vermek ve anasözleşmelerinde amaç ve faaliyet konusu kapsamında diğer iş ve işlemleri yapabilmek için işletme kooperatifine dönüştüklerini, İstanbul'da bulunan ... ve çok sayıda işyeri kooperatifi de bu amaç ve gerekçelerle işletme kooperatifine dönüştüklerini, tüzel kişiliği olan
@@ -138,6 +152,8 @@ niteliği ile kayıtlı olduğu, bu parselde de kat mülkiyetine geçildiği, 16
 Davacı asilin vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152323000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; yapılan işlemlerin öncesinde inşaat ve imar hususunun genel kurulda görüşüldüğü, imara aykırılıklarının giderilmesi ve imar mevzuatına uygun hale getirilmesinin kararlaştırıldığı, bu genel kurul kararlarının ferdileşmeye geçilmeden alındığı, kat mülkiyeti tesis edilmeden ve davacıya ait kat mülkiyeti tapudan verilmeden öncesinde bu işlemlerin yapıldığı, imara ilişkin düzenlemelerin davalının tasarrufu dışında İOSB ve Belediye tarafından imar işlemlerinde davalı kooperatifin herhangi bir kusurunun bulunmadığı, yapılan tüm işlemlerin imar mevzuatına uygun olarak yerine getirildiği, davacıya ait bağımsız bölüm tapusunun verilmesinden önceye ilişkin işlemler ile ilgili doğrudan bir zarar talebinde bulunmasının da mümkün olmadığı gerekçesi ile asıl ve birleşen davanın reddine karar verilmiştir.
 

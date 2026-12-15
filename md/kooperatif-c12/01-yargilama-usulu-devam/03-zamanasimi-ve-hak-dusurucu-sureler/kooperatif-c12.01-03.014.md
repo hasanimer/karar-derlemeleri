@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759921300)
+
 Dava, kooperatif genel kurul kararı gereğince aidat alacağının tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
 …
@@ -38,6 +40,8 @@ kooperatifin tasfiye edilerek sona erdirilmesine kadar kurullarda kararlaştır�
 sözleşmelerine konulan madde ile kooperatifin amacının, ortaklarının konut ihtiyaçlarının karşılanması olacağı hususu belirtilmiştir. Bu amaçlarının gerçekleşmesi doğrultusunda Kooperatif Anasözleşmesi’nin 21,23/6 ve 61. maddesi gereğince konutun ve işyerinin maliyet bedelini genel kurul kararları doğrultusunda ödeme yükümlülüğü bulunmaktadır. Parasal yükümlülük, kooperatife karşı her türlü akçeli yükümlülüğü ifade etmektedir. Uygulamada, kooperatif ve ortak arasındaki anlaşmazlıkların çoğunun ödemelere ilişkin olduğu görülmektedir. Ortaklardan tahsil edilecek miktar, zaman ve ödeme koşullarının belirlenmesi genel kurulun devir ve temlik edemeyeceği yetkileri arasında sayılmıştır.(. 1163 sayılı Kooperatifler Kanunun 42. maddesi, Anasözleşme 23/6 ).Genel kurul bütün ortakları temsil eden en yetkili organdır. Genel kurul kararlarının iptali 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiştir. Genel kurul kararı iptal edilmedikçe taraflar yönünden bağlayıcı olacaktır. Bu açıklamalardan sonra somut dava değerlendirildiğinde, davacının takibe konu ettiği alacak miktarı genel kurul tarafından belirlenmiş, genel kurul kararınının iptaline dair herhangi bir dava açılmamıştır …
 
 ## Adana BAM 9. HD 2022/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741176500)
 
 Davalı ... vekili cevap dilekçesi ile; müvekkilinin 1998-2001 yılları arasında davalı kooperatifte yönetici olarak görev yaptığını, davacının öncelikle kooperatif üyesi olduğunu ve aidat ödediğini ispat etmesi gerektiğini, davacının eğer var ise diğer davalı müteahhide ödediği bedelin davalıyı ve kooperatifi ilgilendirmediğini, şirketten haricen alınan taşınmaz nedeniyle müvekkiline husumet yöneltilemeyeceğini, davacının davalıya bugüne kadar bir talep yöneltmediği, davacı tarafın talebinin zamanaşımına uğradığını, davacının talebini kooperatife karşı yönetme hakkı varken yöneticilere dava açamayacağını, müvekkilinin yargılandığı ceza davasında kooperatifin mütait firmaya borcu olduğunun belirlendiğini bu nedenle öncelikle davanın TTK'nun 309. maddesi gereğince zamanaşımı nedeniyle ve reddine karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ Dava hukuki niteliği itibarıyla "Tazminat (Kooperatif Eski Yöneticileri Hakk�
 
 ## İzmir BAM 11. HD 2022/232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725333200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre; beş yıllık hak düşürücü süre içerisinde dava açılmadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -70,6 +76,8 @@ Somut ihtilafta ticaret sicilden kaydı silinen kooperatife ait taşınmazın ta
 İzmir 5. Asliye Ticaret Mahkemesinin 23.12.2020 tarih 2020/8 E. 2020/706 K. sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729596100)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalı kooperatifin Kocaeli 1. Asliye Ticaret Mahkemesinden, İstanbul Bölge Adliye Mahkemesinde ve Sakarya Bölge Adliye Mahkemesinde devam etmekte olan kooperatif üyeliğinin tespiti davalarının bulunduğu, bu davaların davaya konu mutlak butlan ile batıl olduğu iddia edilen genel kurul gündem maddesinin varlığı sebebiyle kooperatif ile üyeler arasında bağ bulunmadığını, davaya konu genel kurulu ve başkaca bir takım usulsüzlükleri sebebiyle dönemin kooperatif yöneticilerinin halen Kocaeli 2.
 
@@ -95,6 +103,8 @@ Somut olayda; davaya konu edilen 30/11/2008 tarihli olağanüstü genel kurulunu
 
 ## İzmir BAM 14. HD 2022/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723585700)
+
 Davalı ... avukatı tarafından verilen 24.05.2017 tarihli yanıt dilekçesinde özetle; dava konusu senetlerde en son hamilin ... olmadığını, ... olduğunu, ...'ın da senetlerden dolayı borçlu olduğunu, bu nedenle senetlerin yazılı delil başlangıcı dahi sayılamayacağını, kooperatif defter ve kayıtları incelendiğinde dava konusu alacağın müvekkilinden tahsil edildiğinin görüleceğini, dolayısıyla davacıya müvekkilinin borcu bulunmadığını bildirerek davanın reddini savunmuştur.
 
 …
@@ -110,6 +120,8 @@ Dava, kambiyo senedi vasfının zamanaşımına uğramaları nedeniyle yitirmiş
 Karşıyaka Asliye Ticaret Mahkemesi'nin 12.09.2019 tarih ve 2017/244 Esas, 2019/532 Karar sayılı kararının, HMK'nın 353/(1)-a-3. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2022/54 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721199800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 19/02/2018 tarih ve 2017/219 Esas - 2018/113 Karar sayılı kararında; "...Dava; sigorta sözleşmesinden kaynaklı hasarın ödenmiş olması nedeniyle rücuen alacak tahsiline ilişkin yapılan icra takibindeki itirazın iptali davasıdır. Davalı tarafça, zaman aşımı definde bulunulmuş olup, zaman aşımı defi süresinde olduğunda öncelikle bu hususun değerlendirilmesi gerekmiş ve davalıların zaman aşımı defi yerinde görülmeyerek reddine karar verilmiştir.
 
@@ -131,6 +143,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## İstanbul BAM 15. HD 2021/2124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708903500)
+
 Mahkemece 16/11/2017 tarihli karar ile, yanlar arasındaki ilişkinin eser sözleşmesinden kaynaklandığı, dayanak 30/03/2007 tarihli sözleşmede işin bitim tarihinin 30/06/2007 olarak belirlendiğini, sözleşme içeriğinde işin bitim tarihi açıkça yer alıyor ve bu günün geçmesine rağmen eser henüz teslim edilmemiş ise TBK' nın 117/2.maddesi hükmü kapsamında yüklenicinin herhangi bir ihtara gerek kalmaksızın temerrüde düşeceği, uyuşmazlıkta sözleşmede teslim tarihinin belirlendiği, bu nedenle ayrıca bir ihtara gerek bulunmadığı, davalının temerrüde düşmesi için kusurlu olmasının gerekmediği, bu nedenle davalının hastalık mazeretinin temerrüdü engelleyici bir hukuki gerekçe olamayacağı, sözleşmedeki teslim tarihinin kesin vadeli olarak kabul edilmesi gerektiği, bu nedenle muacceliyet sonrası seçimlik hakların kullanılması için süre verilmesine gerek bulunmadığı, dosya içindeki belgeler arasında davacı iş sahibinin sözleşmeyi fesh ettiği ve hangi seçimlik hakkını kullanacağını bildirdiği bir ihtar yada ihbarının bulunmadığı, bu durumda davacının icra talebi tarihinde feshi beyan ettiğinin kabul edilmesi gerektiği, sözleşmeden dönme hakkının kullanılması için ise verilen mehil sonrasında kısa
 sürede dönmek gerektiği, olayda davacı iş sahibi kooperatifin tacir olması nedeni ile şekle uygun bir ihtarda bulunmamış olsa da, işi başka bir kişiye yaptırarak aynen ifayı istemediğini beyan ettiği sonucuna varıldığı, eser sözleşmelerinin feshi halinde açılacak bedel iadesi davalarında Borçlar Kanunu' nun sebepsiz zenginleşme hükümlerine ilişkin zaman aşımı değil, eser sözleşmesine ilişkin zamanaşımı hükümlerinin uygulanacağının istikrar kazandığı, dava konusu sözleşmenin 30/03/2007 tarihli olup TBK'nın yürürlüğe girmesinden önce aktedildiği, BK'nın 126/4.maddesinde eser sözleşmelerinde zamanaşımı süresinin 5 yıl olduğunun düzenlendiği, olayda sözleşme tarihi itibariyle 5 yıllık sürenin 01/07/2012 tarihinde sona ereceği, davacı yanca davalı hakkında yapılan takibin 25/02/2016 olduğu ve kanunda belirlenen istisnai durumların söz konusu olmadığı, davacı yanca zaman aşımı süresinin dolma tarihi olan 01/07/2012' den önce zamanaşımını kesen yada durduran bir eyleminin bulunduğuna yönelik bir belge ya da iddianın bulunmadığı, bu durumda 5 yıllık zamanaşımı süresinin takip tarihinde dolduğu ve kötü niyet tazminatı şartlarının oluşmadığı gerekçesiyle, davanın zaman aşımı yönünden
 reddine, davalının koşulları bulunmayan kötü niyet tazminatının reddine karar verilmiştir.Mahkeme kararına karşı davacı vekilince istinaf kanun yoluna başvurulmuş, Dairemizin 10/07/2020 tarih, 2018/594 Esas, 2020/687 Karar sayılı kararı ile; eser sözleşmelerinin feshi halinde açılacak geri alma davalarında Borçlar Kanunu'nun sebepsiz zenginleşme hükümlerine ilişkin zamanaşımı değil, eser sözleşmesine ilişkin zamanaşımı hükümlerinin uygulanacağı, mahkemece, davalı yüklenicinin işi bitirmek istediği zaman davacı kooperatif tarafından siteye alınmadığı, kalan işin başka bir yükleniciye yaptırıldığı yönündeki iddiası araştırılarak işin yeni yükleniciye verildiği ve davalının siteye alınmadığı tarih saptanarak eser sözleşmelerinde uygulanması gereken 5 yıllık zamanaşımı süresinin hesaplanması gerekirken, 5 yıllık zamanaşımı süresinin sözleşmede işin bitim tarihi olarak kararlaştırılan 30/06/2007 tarihinden başlatılarak 25/02/2016 takip tarihi itibariyle zamanaşımı süresinin dolduğu gerekçesiyle davanın reddine karar verilmesinin hatalı olduğu gerekçesiyle, davacı vekilinin istinaf talebinin kabulü ile mahkeme kararının kaldırılmasına karar verilmiştir.
@@ -143,6 +157,8 @@ davalının ediminin bir kısmını hiç ifa etmediği, bu nedenle TBK'nın 147/
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE, davacı vekilinin istinaf talebinin bu aşamada incelenmesine yer olmadığına, 2-Kocaeli 1. Asliye Ticaret Mahkemesi'nin 01/07/2021 tarih, 2020/347 Esas, 2021/385 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696634100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davalının davacı kooperatif üyesi olduğu, üyelik aidatı nedeniyle davacı tarafından davalı aleyhine Kocaeli ... İcra Müdürlüğünün ... esas sayılı dosyasındaki takibin itiraz sonucu durdurulduğu, genel kurul kararlarında belirlenen aidatlara göre 01/01/2011 ile 31/12/2015 tarihleri arasında davalının ödemesi gereken 60 aylık aidat bedeli olduğu, davacının 700,00 TL aidat ödediği, dava konusu Kocaeli ....
 
@@ -158,6 +174,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın ist
 
 ## İstanbul BAM 45. HD 2021/903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682269800)
+
 Dava; iflasın ertelenmesi davasıdır.
 
 …
@@ -170,6 +188,8 @@ Bu durumda erteleme süresince işleyecek olup mevcut rehinle karşılanamayacak
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Müdahil ... Bankası A.Ş. vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2021/788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665083700)
 
 Dava; davacı kooperatifin yönetim kurulu karar defteri ile evrak ve belgeleri hakkında zayi belgesi verilmesi istemine ilişkin olup, ilk derece mahkemesince, yukarıda açıklanan gerekçeyle, hak düşürücü süre içerisinde açılmaması nedeniyle davanın reddine karar verilmiştir.
 

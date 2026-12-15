@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2017/1045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/326230800) ⚠ Bedesten künyesindeki karar tarihi (05.04.2017) metindeki hüküm tarihiyle (22.03.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin peşin ve nakit ödeme yapan ve tüm aidatlarını bu şekilde ödeyen ortakları olduğunu, söz konusu genel kurul kararının 6. maddesinde müvekkillerinin genel gider ve altyapı dışında ödeme yapmasına karar verildiğini, oysa şartlı ortakların aidat ödeme zorunluluklarının bulunmadığını ileri sürerek, genel kurulun 6. maddesi ile alınan kararın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, genel giderden bina yapımı haricindeki tüm giderlerin anlaşıldığını savunarak, davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2017/313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/301664700)
+
 Mahkemece, birleşen 2011/86, 2010/965, 2011/514 esas sayılı davaların reddine; arsa payı karşılığı inşaat sözleşmesinin kooperatife temlik edildiği, inşaatın kooperatifçe yapıldığı, yapı kullanma izni alınmadığı ancak halen arsa sahipleri üzerinde teminat dairelerinin bulunduğu, kooperatife isabet eden dairelerin ilk yüklenici ve onun talimatıyla diğer davalılara satıldığı, bu satışların kooperatif açısından geçersiz olduğu, davalı üçüncü kişilerin iyiniyet iddiasında bulunamayacakları gerekçesiyle, asıl ve birleşen diğer davaların kabulüne karar verilmiştir.
 
 …
@@ -51,6 +55,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalılar ... ve
 
 ## Yargıtay 20. HD 2016/12482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/282424900)
+
 Dava, sözleşmenin feshi ve tazminat istemine ilişkindir.
 
 …
@@ -58,6 +64,8 @@ Dava, sözleşmenin feshi ve tazminat istemine ilişkindir.
 Eldeki davada, davalı şirket tacir ise de birleşen dosya davacısı kooperatifin tacir olmadığı, uyuşmazlığın tarafların ticari faaliyeti ile ilgili olmadığı ve uyuşmazlığın temelinde kat karşılığı inşaat sözleşmesine aykırılık olduğu anlaşılmakla, uyuşmazlığın asliye hukuk mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 20. HD 2016/11054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/284069100)
 
 Dava, eser sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 
@@ -67,6 +75,8 @@ Dava, eser sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 
 ## Yargıtay 20. HD 2016/8750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281581600)
+
 Dava, kat karşılığı inşaat sözleşmesinden kaynaklanan tazminatın ödenmesi için yapılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 ... 2. Asliye Hukuk Mahkemesince, 1163 sayılı Kooperatifler Kanununun 99/1. maddesinde “Bu kanunda düzenlenen hususlardan doğan hukuk davaları tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılır.” hükmünün yer aldığı ve uyuşmazlığın kooperatif hukukundan kaynaklandığı gerekçesiyle görevsizlik kararı verilmiştir.
@@ -74,6 +84,8 @@ Dava, kat karşılığı inşaat sözleşmesinden kaynaklanan tazminatın ödenm
 ... Asliye Ticaret Mahkemesi ise davacı, davalı kooperatifin ortağı olmadığından, ortaklık talebi de bulunmadığından taraflar arasındaki ihtilafa 1163 sayılı Kooperatifler Kanununun uygulanması ve bu nedenle de davanın ticari dava sayılması mümkün değildir, davanın kat karşılığı inşaat sözleşmesinden kaynaklandığını, bu nedenle, genel mahkeme olarak asliye hukuk mahkemesinin görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 23. HD 2016/5059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280759000)
 
 Davacı vekili, müvekkilinin, davalı ....üyeliğini dava dışı kardeşi H....devraldığını, kur'a ile.... tahsis edilen... dairenin tapusunun, bir kısım davalıların murisi yüklenici....tarafından kooperatife devredilmediğini ve bu dairenin muvazaalı olarak davalı ...'a satıldığını, daha sonra yapılan kur'a çekimi ile müvekkiline C blok 6 no'lu dairenin tahsis ve tapuda tescil edildiğini, ancak bu kez de, ....taşınmaz satış vaadi sözleşmesi ile daire satın alan dava dışı....tarafından açılan dava sonucunda, bu bağımsız bölümün de adı geçen kişi adına tesciline karar verildiğini, yüklenici.... muvazaalı işlemleri nedeniyle müvekkilinin mağdur olduğunu, aleyhine açılan davalar sonucunda yargılama giderlerine mahkum edildiğini, çeşitli kira ve taşınma masrafları yapmak zorunda kaldığını ileri sürerek, ... dairenin bedelinin ve müvekkilinin uğradığı diğer tüm zararlarına karşılık fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000,00 TL'nin davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiş, ıslah yoluyla talebini 64.900,00 TL'ye artırmıştır.
 
@@ -95,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin temyiz itirazlar
 
 ## Yargıtay 23. HD 2016/2136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237636400)
+
 Davacı vekili, müvekkili yüklenici ile davalı arsa sahibi arasında imzalanan 09.05.1997 tarihli arsa payı karşılığı inşaat sözleşmesi uyarınca yapımı kararlaştırılan ... inşaatından, yaptığı harcamalardan doğan hakları saklı kalmak kaydıyla 25.09.2003 tarihli tadil sözleşmesiyle vazgeçildiğini, söz konusu vazgeçilen blok inşaatı ile ilgili harcamaların tahsili için açtığı kısmi davada alacağının 113.091,52 TL olduğunun belirlendiğini ve taleple bağlı kalınarak 50.000,00 TL alacağının hüküm altına alınıp kesinleştiğini ileri sürerek, bakiye 63.091,52 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, alacağın zamanaşımına uğradığını savunarak, davanın reddini istemiştir.
@@ -113,9 +127,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün re'sen B
 
 ## Yargıtay 23. HD 2016/1311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175466000)
+
 2-830 ada 4 parsel sayılı taşınmaz malikleri ile davalı kooperatif arasında yapılan varsa tüm arsa payı karşılığı inşaat sözleşmeleri ile protokol veya anlaşma niteliğindeki diğer belgelerin birlikte gönderilmesi, için dosyanın mahalline geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2016/893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/164757700)
 
 Davacı vekili, taraflar arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, ancak sözleşme gereğince verilmesi gerekenden farklı bağımsız bölümlerin davacıya teslim edildiğini, teslim edilen dairelerde eksik işler bulunduğunu ve tapu masraflarının davacı tarafından ödendiğini ileri sürerek, eksik işler bedeli ve tapu masraflarının tahsili için başlatılan icra takibine vaki itirazın iptali ile icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -131,6 +149,8 @@ Anahtarların arsa sahiplerine teslim edileceği ifadesi de, artık davalı yük
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/167613700)
 
 Davacı vekili, müvekkilinin dava dışı S.S.Konut Yapı Kooperatifi'nin üyesi olduğunu, 04.10.1998 tarihinden beri adı geçen kooperatifin yönetim ve denetim kurulu üyesi olarak görev yapan davalıların, kooperatif genel kurulunda, yüklenici firma ile gizli olarak yaptıkları arsa payı karşılığı inşaat sözleşmesinin, yeterince tartışmaya açmadan kabul edilmesini sağladıklarını, bu sözleşme ile kooperatifin mevcut sosyal tesisi yıkılarak, yeni bir sosyal tesis yapılmasının öngörüldüğünü, ancak sözleşme hükümlerinin kooperatifin aleyhine olduğunu, davalıların bu durumu genel kuruldan gizlediklerini, yüklenici firmaya sözleşme karşılığı olarak verilecek arsanın değerinin alt ve üst sınırları genel kurulca belirlenmeden ihaleye çıkıldığını, bu durumun yasaya aykırı olduğunu, davalıların genel kurulda % 53 oranında kooperatife verileceği açıklanan arsayı daha düşük bir miktarda yükleniciye verdiklerini, kooperatifin 20.200,000,00 TL zarara uğratıldığını, her bir kooperatif üyesinin ise bu sözleşme nedeniyle yaklaşık 74.888,88 TL zarara uğradığını, ayrıca davalıların müşavirlik ve mühendislik firmaları ile muvazaalı sözleşmeler yaparak, iskân ruhsatı alınmamış konutların iskân ruhsatlarının
 alınacağı vaadi ile üyelerden 2.000,00'er TL para topladıklarını, oysaki bu konutların henüz iskân aşamasına gelmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 15.000,00 TL'nin davalılardan müştereken ve müteselsilen tahsilini, iskan ruhsatı alınacağı vaadi üyelerden toplanan 2.000,00 TL yönünden müvekkilinin borçlu bulunmadığının tespitini talep ve dava etmiştir.
@@ -150,9 +170,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 15. HD 2016/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/241786400)
+
 Yanlar arasındaki uyuşmazlık dava dışı arsa sahibi ile davalı kooperatif arasında imzalanan arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanmış olup, dava dışı arsa sahibinden bağımsız bölüm satın alan davacı arsa sahibinden aldığı temliknameye istinaden sözleşme gereğince eksiklerin giderim bedelini talep ettiğinden, kararın temyizen incelenmesi görevi Dairemize ait olmayıp, Yargıtay Yüksek 23. Hukuk Dairesi'nin görev alanında kalmaktadır. 11.04.2015 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Yargıtay Kanunu ile Hukuk Muhakemeleri Kanunu'nda Değişiklik Yapılması Hakkındaki Kanun'un 2. maddesi ile 2797 sayılı Kanun'un 60. maddesinde yapılan değişiklik uyarınca mahkeme kararının temyizen incelenmesinde görevli Dairenin belirlenmesi için dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmektedir.
 
 ## Yargıtay 23. HD 2016/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237092500)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, davalı kooperatifçe yapılan 1 no'lu bloktan davacı adına daire tahsis edildiğini, yapılan anlaşma ile bu daireyi kooperatif yöneticisine ait daire ile takas ederek küçük bloktan bir daire aldığını, müvekkilinin kooperatif üyeliği gereği üyelik aidatları ve diğer ödemeleri yaptığını ancak davalı kooperatifin müvekkiline ait daireyi anlaşma şartlarına uygun olarak teslim etmediğini belirterek, eksik ve ayıplı ifa sebebiyle 20.000,00 TL'nın davalı kooperatiften alınarak davacıya verilmesini talep etmiş, ıslah dilekçesi ile de bu talebi 30.813,75 TL'ye çıkartmış, ayrıca üye olduğunun tespiti ve dairenin davacıya teslimine karar verilmesini istemiştir.
 
@@ -173,6 +197,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalılar vekili
 
 ## Yargıtay 8. HD 2015/21568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400283400)
+
 Davacı vekili, evlilik birliği içinde 1991 ve 1996 yıllarında üye olunan iki adet kooperatifin gerek edinilmesi gerekse aidatların ödenmesine davacının katkıda bulunduğunu, bu taşınmazlar üzerinde 1/2 oranda hak sahibi olduğunu açıklayarak fazlaya ilişkin hakları saklı kalmak üzere şimdilik 10.000 TL katkı payı alacağının yasal faiziyle birlikte davalıdan tahsilini istemiş, harcını da tamamladığı 18.09.2013 tarihli dilekçe ile talebini; dosyada mevcut bilirkişiler raporuyla belirlenen 266.280 TL alacağın dava tarihinden geçerli olmak koşuluyla yasal faiziyle birlikte davalı taraftan tahsili şeklinde ıslah etmiştir.
 
 Davalı vekili, sözü edilen kooperatif üyeliklerinin mal ayrılığı rejimi döneminde edinildiğini, davacının kooperatif üyeliğine ve aidatların ödenmesine herhangi bir katkısının bulunmadığını, davalının davacıdan daha fazla gelire sahip olduğunu, evlilik birliği çerisinde alınan bir kısım mal varlığının da davacı üzerinde kaldığını açıklayarak davanın reddini savunmuştur.
@@ -186,6 +212,8 @@ Yine ... Yapı Kooperatifi ile ilgili hesaplamalarda her ne kadar mal rejiminin 
 SONUÇ: Yukarıda (2) ve (3) numaralı bentlerde gösterilen sebepler ve gerekçelerle HUMK. 440-442 maddeleri uyarınca davalı vekilinin karar düzeltme isteği kısmen yerinde olduğundan kabulü ile Dairemizin 09.12.2014 tarih ve 2014/10017 Esas, 2014/22102 Karar sayılı bozma kararının bu hususlara yönelik olarak ortadan kaldırılmasına …
 
 ## Yargıtay 13. HD 2015/19084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182570100)
 
 Davacılar, davalı ile dava dışı kooperatif arasında imzalanan 01.12.2004 tarihli gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi gereğince davalı Mehmet'in maliki olduğu taşınmazın üzerine dairelerin yapılmasının kararlaştırıldığı, ancak dairelerin imar projesine ve taraflar arasında düzenlenen sözleşme hükümlerine aykırı olarak inşa edildiğini ileri sürerek dairelerdeki eksik işler bedelinden şimdilik her bir davacı için 2.000,00 TL'nin davalıdan tahsiline karar verilmesini istemişlerdir.
 
@@ -202,9 +230,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yarar�
 
 ## Yargıtay 8. HD 2015/18975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143435500)
+
 Mahkeme tarafından yapılan nitelendirmeden de anlaşıldığı üzere taraflar arasındaki uyuşmazlık, Kooperatifler Kanunu'ndan kaynaklanan davacının kat karşılığı daire sözleşmesi gereği daire almaya hakkı olduğu, üyelik devir işlemlerinin geçersiz olup davacının üyelik aidat borcu bulunmadığının tespiti isteğine ilişkin bulunduğuna göre, Yargıtay Kanunu 14. maddesi uyarınca Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (23.) Hukuk Dairesi'nin görevine girmektedir. 11 Nisan 2015 tarihi itibariyle Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Kanun'un 2. maddesi ile değişik 2797 sayılı Kanun'un 60. maddesinin 1. ve 3. fıkraları uyarınca dosyanın görevli daireyi belirlemek üzere HUKUK İŞBÖLÜMÜ İNCELEME KURULU'NA GÖNDERİLMESİNE, 23.10.2015 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2015/12328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141650300)
 
 Davalılar vekilleri, davanın reddini istemiştir.
 
@@ -220,6 +252,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 20. HD 2015/10169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109276900)
+
 Dava, arsa payı karşılığı inşaat sözleşmesinin şekil şartlarına uyulmaması nedeniyle geçersiz olduğu iddiasıyla ve alacağın tahsili için yapılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -227,6 +261,8 @@ Dava, arsa payı karşılığı inşaat sözleşmesinin şekil şartlarına uyul
 Bir hukukî işlemin veya fiilin TTK'nın kapsamında kaldığının kabul edilmesi için kanunun amacı içerisinde yukarıda tanımları verilen bu kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bir hukukî işlemin veya fiilin olması gerekir. Somut olayda, kat karşılığı inşaat sözleşmesinin taraflarından olan kooperatifin arsa sahibi sıfatıyla sözleşme yaptığı, ancak arsa sahibi olmadığı, sözleşmede şekil şartlarına uyulmadığı iddia edilmektedir. Uyuşmazlığın taraflarının tacir olduğu anlaşılmaktadır. Bu durumda, davaya bakmaya asliye ticaret mahkemesi görevlidir.
 
 ## Yargıtay 23. HD 2015/6980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119248000)
 
 Davacı vekili, dava dışı R.. H..'ın arsası üzerine bina yapılması amacıyla davalı S.S. H....Yapı Kooperatifi ile 22.04.2033 tarihli arsa payı karşılığı inşaat sözleşmesi imzaladığını, bu sözleşme ile R..
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2018/1948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499682900)
+
 Dava, menfi tespit istemine ilişkindir.
 
 Davacı vekili müvekkilinin Suadiye Bağdat Cad.
@@ -42,6 +44,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2018/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421446500)
+
 Davalılar, davanın reddini savunmuşlardır.
 
 Mahkemece, davanın reddine karar verilmiştir.
@@ -61,10 +65,14 @@ Yukarıda ( II ) numaralı bentte açıklanan nedenlerle davacı Hazine vekilini
 
 ## Yargıtay CGK 2017/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382611600)
+
 Yüksek Dairenin bozma kararının yerinde olmadığı değerlendirilmektedir. Yerel mahkeme yapmış olduğu yargılama sonucunda dosya kapsamına ve olayın oluşuna uygun bir karar vermiştir. 5271 sayılı CMK'nun 63. maddesi 'Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına re'sen, Cumhuriyet savcısının, katılanın, vekilinin, şüphelinin veya sanığın, müdafiinin veya kanunî temsilcinin istemi üzerine karar verilebilir. Ancak hâkimlik mesleğinin gerektirdiği genel ve hukukî bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemez' şeklindedir. Yüksek Daire uzmanlık gerektiren bir konuda verilmiş olan raporu neden kabul etmediğini kararında açıklamadan ve bu raporu görmezden gelerek yerel mahkeme hükmünün bozulmasına karar vermiştir. Bu şekildeki bir kabulün doğru olmadığı görülmektedir. Eğer uzmanlık gerektiren bir konuda raporlar dikkate alınmayacaksa o zaman bilirkişilik kurumuna gerek bulunmadığının da kabulü gerekmektedir. Sanığının olay sırasındaki hızının kaç kilometre olduğuna ilişkin tarafların beyanlarından başkaca delil bulunmamaktadır. Eğer burada şüpheli bir durum varsa ondan sanığın yararlanması gerekmektedir.
 Ayrıca yağışlı bir havada zeminin aldığı renk ile zeminde bulunan yağ tabakasının renginin ne şekilde birbirinden tefrik edilebileceği de Yüksek Daire kararında açıklanmamıştır. Ya da sanık aracını kaç kilometre hız ile sürseydi bu kazanın olmayacağı da açıklanmamıştır. Sanığın itiraz dilekçesinin ekinde sunduğu ve hükme esas alınan Adli Tıp Kurumu Trafik İhtisas Dairesinin raporu, bu olay nedeniyle Bursa 3. Asliye Hukuk Mahkemesinde görülen dava dosyasına sunulan bilirkişi raporunda ve yine benzer bir başka olay nedeniyle Sakarya 1. Ağır Ceza Mahkemesine sunulan Adli Tıp Kurumu Trafik İhtisas Dairesinin rapor örnekleri de sanığın olayda kusurunun bulunmadığını belirtmektedir.
 
 ## Yargıtay HGK 2017/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294662300)
 
 Davacı 15.01.2013 tarihli dava dilekçesinde 1964 tarihinden beri avukatlık yaptığını Belde-Pet:3 adı ile Samsun'da 25 yıl süreyle akaryakıt istasyonu kurup çalıştırmış olan müvekkillerinin her türlü idari, hukuki, adli ve icrai işlerini bu süre boyunca devamlı takip ettiğini, yirmiye yakın davalarını ilmi müktesebatıyla takip edip kazandığı halde tamamen kötü niyetle müvekkillerinin vekaletten haksız azlettiklerini, açmış olduğu avukatlık ücret alacağının tazmini davasında; mahalli mahkemenin haksız azli gerekçe göstermeden haklı saymak suretiyle haketmiş olduğu gerçek avukatlık ücretini bilirkişi raporuna rağmen kabul etmemesi, sebebiyle uğradığı maddi ve manevi zararını talep ettiğini; bu bağlamda Samsun 1.Asliye Hukuk Mahkemesinin (bundan sonra “mahkeme” olarak anılacaktır.) 2007/209 esasına kayıtlı dava ile haksız azil nedeniyle avukatlık ücretini tahsil edebilmek için dava ettiğini, her birisi resmi kayıtlara geçmiş olan belgelerini yaptığı hukuki hizmetlerle ilgili delillerini sunduğunu, mahkemenin aslı inkar ve tevil edilemeyecek şekilde muhkem olan azlin haksız olması halinde tarafına ödenmesi gereken avukatlık ücretini ve mahkeme masraflarını avukat bilirkişiye
 incelettirdiğini, bu bilirkişinin 10/4/2008 tarihli Avukatlık Asgari Ücret Tarifesine göre hesap yaparak mahkemeye rapor vereceği yerde, Anayasanın 9. maddesini ihlal ederek mahkemeye hukuki görüşler serdettiğini mahkemenin ise bu anayasal ihlale rıza gösterdiğini bir hakimin tümü ile hukuk alanına inhisar eden bir konuda avukattan görüş almasının hakimlik yetki ve sorumluluğunu tartışılır hale getirdiğini Yargıtay'ın birçok dairesinin bu tür sapmalar halinde verdiği sayısız içtihatlarında da hakimin hukuk alanına giren hususlarda bilirkişi raporu alarak hüküm kurması yolundaki kararlarını temelden bozduğunu, bunun için yetkisini kötüye kullanan bilirkişi hakkında savcılığa suç duyurusunda bulunduğunu, mahkemeye de avukat bilirkişiden rapor alınamayacağını beyan ettiğini, buna rağmen mahkeme borçlu çıkararak 17/3/2009 tarih 2007/209 esas ve 2009/106 sayılı kararı verdiğini, içtihatlara temelden aykırı olan bu kararı temyiz ettiğini Yargıtay 13.
@@ -96,6 +104,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile Yargıtay 13. Hukuk D
 
 ## Yargıtay HGK 2016/778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232883500)
+
 Davalı ...Ş. vekili, davacının markasındaki esas/ayırt edici unsurun ... ibaresi olduğunu, “COCOBAR” ibaresinin “Hindistan Cevizli Bar” anlamına geldiğini ve bu ibarenin, ürünün cinsini belirttiğini, davacının markası ile müvekkilinin başvurusunun birbirine benzemediğini savunarak davanın reddini istemiştir.
 
 …
@@ -119,6 +129,8 @@ Yapılan bu açıklamalardan sonra somut olaya gelince; davacı tescilli “...�
 
 ## Yargıtay CGK 2016/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/290554900)
+
 Nitekim 5271 sayılı CMK’nun 63. maddesinde, hâkimin genel ve hukuki bilgisiyle çözemeyeceği, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişi görüşüne başvurulmasının zorunlu olduğu belirtilmiştir.
 
 Belgede sahtecilik suçlarında sahtecilik olgusunun belirlenmesi özel ve teknik bilgiyi gerektirdiğinden, bu tür bir incelemenin öncelikle bünyelerinde grafoloji uzmanı bulunduran resmi kurumlar, bu mümkün olmadığı takdirde ise incelemenin grafoloji uzmanlarına yaptırılması gerekmektedir.
@@ -130,6 +142,8 @@ El yazıları ve imzalar ilgilisine özgü bir takım özellikler taşıdıklar�
 Karşıyaka 6. Asliye Ceza Mahkemesinin 02.10.2014 gün ve 229-381 sayılı direnme hükmünün eksik araştırmayla hüküm kurulması isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay HGK 2015/1096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113141500)
 
 Dava; eser sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 
@@ -149,6 +163,8 @@ HMK’nın 281/2-3.maddesine göre, mahkeme kendiliğinden, bilirkişi raporunda
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda gösterilen değişik nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2014/726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84046800)
 
 Mahkemece, raporlar arasındaki çelişkinin giderilmesi için, işin yapıldığı iş yerinde revizyon döneminde keşif yapılarak, işyerinde yapılan işin niteliği ve üretim aşamalarına göre, davanın yasal dayanağını oluşturan 506 sayılı Yasanın Ek 5/IV. maddesindeki şeker sanayi işyerinin revizyon dönemindeki çalışmaları nedeniyle sigortalının çalıştığı yerle ilgili olarak, 1-Çelik, demir ve tunç döküm, 2-Zehirli, boğucu, yakıcı, öldürücü ve patlayıcı gaz, asit, boya işleriyle gaz maskesi ile çalışmayı gerektiren işlerde, 3-Patlayıcı maddeler yapılmasında, 4-Kaynak işlerinde çalışanların itibari hizmet süresinden yararlandırılması gereğine ilişkin koşulların oluşup oluşmadığı, üretim ve üretimle ilgili teknik ve yardımcı birimlerin birbirlerine bağlantı ve uzaklıkları ile bir bölümdeki fiziksel dış etkenlerden diğer bölümlerdeki çalışanların etkilenme dereceleri de belirlenerek, davacı işçinin işyerinde yapmakta olduğu işin niteliğine göre, hangi zararlı etkenlerden ne şekilde etkilendiği hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde açıklığa kavuşturularak, varılacak sonuca göre karar verilmesi gerekirken, işin yapıldığı iş yerine yönelik inceleme içermeyen bilirkişi raporuna
 dayanılarak hüküm kurulmuş olması isabetsizdir.
@@ -175,6 +191,8 @@ S O N U Ç : Yukarıda yazılı nedenlerle davalı SGK vekilinin temyiz itirazla
 
 ## Yargıtay CGK 2013/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76361900)
+
 Öte yandan, 5271 sayılı CMK'nun 63/1. maddesinde; "Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına re'sen, Cumhuriyet savcısının, katılanın, vekilinin, şüphelinin veya sanığın, müdafiinin veya kanuni temsilcisinin istemi üzerine karar verilebilir" hükmü yer almaktadır. Bu hüküm uyarınca, kızlık zarının mayubiyet oluşturacak şekilde yırtılıp yırtılmadığının belirlenmesi tamamen özel ve tıbbi, teknik bir bilgiyi gerektirmekte olup, bu hususun sanığın ikrarı, mağdur ya da tanık beyanı delil olarak kabul edilmek suretiyle değerlendirilmesi mümkün değildir. Çünkü, uygulamada sık sık karşılaşıldığı üzere, bazı tür kızlık zarlarının yapısı itibariyle bozulmadığı, cinsel birleşmeye rağmen kızlık zarının duhule elverişli ve mağdurenin anatomikman bakire olduğu, uzman olmayan bir kişinin bu konuda yanılabileceği nazara alındığında, maddi gerçeğe ulaşılabilmesi için kızlığın bozulduğunun doktor raporuyla belirlenmesi zorunlu hale gelmektedir.
 
 …
@@ -182,6 +200,8 @@ S O N U Ç : Yukarıda yazılı nedenlerle davalı SGK vekilinin temyiz itirazla
 İsabetsizliklerinden BOZULMASINA …
 
 ## Yargıtay HGK 2011/305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17080100)
 
 Mahkemece, iddia, savunma ve toplanan kanıtlar ve benimsenen bilirkişi raporuna göre, davacıya ait eser niteliğindeki fotoğrafların davalı tarafından izinsiz olarak kullanıldığı, bu fotoğrafların bir vakıf adına çekilmiş olmasının bunlar üzerindeki mali hakların devredildiği sonucunu doğurmayacağı, fotoğrafçılar derneği tarafından bir adet fotoğrafın bedelinin 200 ABD Doları olduğunun bildirildiği, her ne kadar bilirkişi raporları çelişkiliyse de ikinci raporun FSEK'na uygun bulunduğu gerekçesiyle, davanın kısmen kabulüne, 10.800 ABD Doları maddi tazminat ile 3 Milyar TL manevi tazminatın davalıdan tahsiline, döviz cinsindeki tazminatın tahsilinde BK'nun 83'ncü maddesi hükmün dikkate alınmasına karar verilmiştir.
 
@@ -193,6 +213,8 @@ S O N U Ç : Davalı vekillerinin temyiz itirazlarının kabulü ile, direnme ka
 
 ## Yargıtay CGK 2011/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77108300)
+
 Ceza Muhakemesi Kanununun 63. maddesi çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınması öngörülmüştür. Acaba ruh sağlığının bozulması uzmanlığı özel veya teknik bilgiyi gerektiren bir hal midir. İlk bakışta böyle görünse, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözülmesi olanaklı bir durum olarak ta değerlendirebilir. Yargılamayı yapan hakimler heyeti mağdur, ailesi ve yakınlarının görüşlerine başvurarak bu sonucun oluşup oluşmadığını anlayabilirler. Böylece ruh sağlığının bozulması tıbbi bir terim olmasına rağmen belki her zaman bunu tespit etmek için bir uzmana gerek duyulmayabilir.
 
 …
@@ -200,6 +222,8 @@ Ceza Muhakemesi Kanununun 63. maddesi çözümü uzmanlığı, özel veya teknik
 Sivas 2. Ağır Ceza Mahkemesinin 08.04.2008 gün ve 80-54 sayılı hükmünün, mağdure hakkında yasaya aykırı olarak düzenlenen Adli Tıp Kurumu 6. İhtisas Kurulunun 20.07.2007 gün ve 2928 sayılı raporunun hükme dayanak yapılarak, sanık hakkında mahkûmiyet kararı verilmesi isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay HGK 2010/295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16992000)
 
 Davalı Nihat vekili, BK.nun 126/4 ncü maddesi gereğince zamanaşımı süresi dolduktan sonra dava açıldığını, zira zararın ilgili yıllar bilanço ve bütçesi tarihlerinde ortaya çıkması ve anlaşılması gerektiğini, kaldı ki Başbakanlık Teftiş Kurulu ve banka müfettişleri raporları ile de herhangi bir usulsüzlük saptanmadığını, genel kurullarda ibra edildiklerini, ibranın feragat anlamını taşıdığını, banknot makinalarının dünyada iki firmaca üretildiğini ve tüm ülkelerde üstün özellikleri nedeniyle Giori firması makinalarının kullanıldığını, Türkiye'de de 1950 yılından beri anılan firma makinaları ile çalışıldığını, satın alma açısından şartname düzenlenmesinin de mümkün olmadığını, zira üretici firmaların prototip makinalar ürettiklerini, davanın siyasi olduğunu savunarak, reddini istemiştir.
 
@@ -217,6 +241,8 @@ Yukarıda belirtildiği üzere bu husustaki uyuşmazlığın halli özel ve tekn
 Taraf vekillerinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda (I) numaralı bentte gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay CGK 2010/92 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76803000)
 
 Yargıtay C.Başsavcılığınca, bilirkişi incelemesi yapılmaksızın, eksik soruşturma ile karar verildiği belirtilmiş ise de, gerek 1412 sayılı CYUY’nın 66, gerekse 5271 sayılı CYY’nın 63. maddesi uyarınca, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren konularda bilirkişiye başvurulacağı, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi gereken konularda, bilirkişiye başvurulamayacağı, 257. maddedeki, mağduriyet, kamu zararı, haksız kazanç ögelerinin gerçekleşip, gerçekleşmediğinin belirleme hak ve yetkisinin yargılama yapan hakim veya mahkemenin hak ve yetkisinde bulunduğu, somut olayın gerçekleşme tarzı nazara alındığında, bilirkişi incelemesi yapılmasını gerektirir düzeyde bir karmaşıklığın da bulunmadığı, dolayısıyla bir bilirkişi incelemesi yapılmasına gerek olmadığı anlaşılmaktadır.
 

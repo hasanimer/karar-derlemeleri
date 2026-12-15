@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2019/223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473567800)
+
 Davalı ... vekili, davacı kooperatifin, müteahhit ... tarafından kurulduğunu, tüm üyelerin bu kişi tarafından ikna edilerek üye yapıldığını, 2008 yılına kadar hiçbir genel kurulda söz almayan, hiçbir faaliyetten şikayetçi olmayan , tüm genel kurullarda, yönetim ve denetim kurulunu ibra eden üyelerin, müteahhit ortadan kaybolduktan sonra ortaya çıkarak kooperatif yönetimini değiştirmeleri ve olan biten hiçbir şeyden haberleri yokmuş havasında zararlarını, kendilerinden hiçbir farkı olmayan müvekkilinden talep etmelerinin dürüstlük kuralı ile bağdaşmadığının ortada olduğunu, müvekkilinin mağdur olan diğer üyeler gibi aidatlarını ödediğini, müteahhite avans biçiminde yapılan ödemelerin baştan itibaren tüm üyeler tarafından benimsendiğini, genel kurulda alınan ibra kararının kooperatifi bağlayıcı nitelikte olduğunu savunarak davanın reddine karar verilmesini istemiştir.Davalılar ...,...) vekilleri, müvekkili ...n 30.06.2007 tarihli genel kurulda denetçi seçildiğini, 10 ay bu görevde kaldığını, 1 aylık süre içinde dava açılmadığını, KK 98. maddesi anlamında kusursuz olduğunu, müvekkili ..
 
 …
@@ -43,6 +45,8 @@ kooperatifin, 2007 olağan genel kurul toplantısının yapıldığı ve yeni y�
 
 ## İstanbul BAM 17. HD 2018/1917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453036200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, kat karşılığı inşaat sözleşmesi ile inşaat yapım işini üstlenen ...
 
 …
@@ -63,6 +67,8 @@ yükleniciye karşı ne tür defiler ileri sürecekse aynı defileri yeni alacak
 aldığı fakat bilirkişi raporu ve dosyadaki diğer tespitlere göre, davalı ...' nun eser sözleşmesinde belirlenen yükümlülüklerini eksiksiz olarak yerine getirmediği, bu nedenle yükleniciye sözleşme gereği verilmesi taahhüt edilen davacıya ait dairenin de bulunduğu 14 dairenin tapusunun ...Yapı Kooperatifine devredilmediği, her iki tarafa borç yükleyen eser sözleşmesinde edimi yerine getirmeyen tarafa karşı tarafın edimini yerine getirmesinin beklenemeyeceği, olayımızda temlik alan konumundaki davacının, yüklenici davalı ...Kooperatifi yerine geçerek aralarında sözleşmesel ilişki bulunmayan diğer davalıdan talepte bulunmasının şartlarının bulunmadığı, zira TBK 188 maddesine göre arsa sahibinin temlik edene kadar sahip olduğu defileri temlik alana karşı da ileri sürebileceği, davanının ancak yüklenicinin üstlendiği tüm yükümlülüklerini yerine getirmesi halinde tapu maliki görülen üst birliği ifaya zorlayabileceği, bu yükümlülükler yerine getirilmediğinden davacının talebinin haklı olmadığı ve bu doğrultuda verilen ilk derece mahkemesi kararının esas ve usul yönünden hukuka uygun olduğu anlaşıldığından davacının istinaf başvurusunun esastan reddine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2018/657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398649600)
 
 Davacı vekili dava dilekçesi ile; müvekkillerinin davalı kooperatifin ortağı olduklarını, ortakların kendilerine kura yoluyla tahsis edilen daireleri 7 yıldır malik sıfatıyla kullandıklarını, diğer ortaklara tapularının verildiği halde müvekkillerine tapuların verilmediğini ve diğer davalı ... AŞ tarafından tapular üzerine haciz ve ipotek tesis edildiğini, bu nedenle taşınmaz üzerindeki Ankara ... İcra Md.nün ....sayılı dosyası ile konulan haciz ve davalı banka adına tesis edilen ipoteğin kaldırılarak kooperatifin ortağı olmaları sıfatıyla müvekillerine noter kurası ile tahsis ve teslim edilen "İstanbul İli, ..İlçesi, ..
 

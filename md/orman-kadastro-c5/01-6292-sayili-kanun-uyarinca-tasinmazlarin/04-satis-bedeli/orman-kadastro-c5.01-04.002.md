@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3193 E., 2022/3469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998170000)
+
 Davacı tarafından, davalı idareden satışını talep ettiği taşımazlarla ilgili olarak Maliye Hazinesi aleyhine açmış olduğu davada, ...Kadastro Mahkemesince verilen ve 27/05/2013 tarihinde kesinleşen ...tarih ve E:..., K:...sayılı kararla, anılan taşınmazların kendisi ve ailesince çekişmeli de olsa kullanıldığının (zilyedi olduklarının) tespit edilmiş olduğu, satış talebi üzerine, Ceyhan Milli Emlak Müdürlüğünce mahallinde yapılan tespitte ise 6292 sayılı Kanun'da öngörülen kullanım şartını yerine getirmediğinden bahisle başvurusunun reddedildiği, buna göre aynı konuda mahkeme ve idare tarafından yapılan tespitlerin çeliştiği ve dava konusu Genel Tebliğ'de bu gibi durumlarda ne yönde işlem yapılacağına dair herhangi bir düzenleme öngörülmediği, bu nedenle söz konusu eksik düzenlemenin hukuka aykırı olduğunun ileri sürüldüğü, …
 
 …
@@ -35,6 +37,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen süre aşım�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2326 E., 2022/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803033100)
+
 Davalı idarece, 345 sayılı Milli Emlak Genel Tebliği'nin 17. maddesinin 4. fıkrasında yer alan düzenlemeye dayanılarak dava konusu işlemin tesis edildiği, dava dosyasına sunulan savunmada da bu hususa yer verildiği; anılan Tebliğ'in 17. maddesinin 4. fıkrasının birinci cümlesinde, 6292 sayılı Kanun'un 9. maddesinin 2. fıkrasıyla aynı şekilde bir düzenleme getirildiği; Tebliğ'in 17. maddesinin 4. fıkrasının ikinci cümlesinde ise, "Tapu ve Kadastro Genel Müdürlüğü tarafından yapılan çalışmalar sonucunda; güncelleme listelerinde veya kadastro tutanaklarında belirtilen kişilerin kullanıcı olmadıklarına yönelik olarak İdarece açılmış davalar bu kapsamda değerlendirilmeyecektir (...)" hükmüne yer verildiği, …
 
 …
@@ -47,6 +51,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Danı
 
 ## Danıştay 8. D. 2021/3850 E., 2021/6413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735344500)
+
 Bu durumda, 6292 sayılı Yasa uyarınca bedelsiz iade kapsamında olmayan çekişmeli taşınmazın kendi adına satılması talebiyle yapılan başvurunun değerlendirilmesi gerekirken zımnen reddine dair işlemde hukuka uyarlık bulunmamaktadır.
 
 …
@@ -54,6 +60,8 @@ Bu durumda, 6292 sayılı Yasa uyarınca bedelsiz iade kapsamında olmayan çeki
 Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 10. D. 2016/11725 E., 2021/5569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755727900)
 
 Davalı ... tarafından savunma verilmemiştir.
 
@@ -69,6 +77,8 @@ Dava konusu Tebliğin 15. maddesinin 5. fıkrasının son cümlesinin "Kadastro 
 …
 
 ## Danıştay 8. D. 2018/3758 E., 2021/4878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747386000)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince verilen ...tarih ve E:..., K:... sayılı kararda; her ne kadar davacı ilgili idareye başvurarak bir işlem tesis ettirmiş ise de davacının talebinin parsel üzerindeki tahsisin kaldırılması ve kendi adına tescilini havi olduğu dikkate alındığında uyuşmazlığın adli yargı merciince çözümlenmesi gerektiği gerekçesiyle davanın görev yönünden reddine karar verilmiştir.
 
@@ -86,6 +96,8 @@ Bu durumda, söz konusu taşınmazın davacılara bedelsiz olarak iade edilebilm
 
 ## Danıştay 10. D. 2018/4561 E., 2021/3930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692757800)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Danıştay (Kapatılan) Onyedinci Dairesinin 11/11/2015 tarih ve E:2015/9301, K:2015/4693 sayılı bozma kararına uyularak, Mahkemelerinin ara kararına Sultanhanı Belediye Başkanlığı'nca verilen 04/06/2015 tarihli cevabi yazının ekinde yer alan kroki ve belediye meclis kararından uyuşmazlığa konu taşınmazın belediye ve mücavir alan sınırları içerisinde olmadığının anlaşıldığı, tesis edilen dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -97,6 +109,8 @@ Bu nedenle, mücavir alan sınırları içerisinde olup olmadığı hususu kesin
 Dava konusu işlemin iptaline ilişkin …
 
 ## Danıştay 10. D. 2021/904 E., 2021/2033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674317600)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; ilgili mevzuat uyarınca idarenin mülkiyetinde bulunan taşınmazı satıp satmama konusunda takdir hakkı bulunduğu ve Mahkemece idarenin satışa zorlanamayacağı açık olduğundan davacının Diyarbakır ili, Yenişehir ilçesi, … Mahallesi'nde kain, tapunun …ada … parselinde (… eski) kayıtlı ve Hazinenin mülkiyetinde olan taşınmazı satın almak istemiyle yaptığı başvurunun zımnen reddine ilişkin işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -112,6 +126,8 @@ Davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayı
 
 ## Danıştay 8. D. 2019/7906 E., 2021/248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661449900)
+
 İlk Derece Mahkemesi kararının özeti : … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; 6292 sayılı Kanun'a dayanılarak hazırlanan 345 sıra No.lu Milli Emlak Genel Tebliği'nin "İadeden Yararlanacaklardan İstenilecek Belgeler" başlıklı 12/c maddesinde, ilgililerden tapu ferağ işlemleri için T.C. kimlik numarasını içeren nüfus cüzdanının onaylı örneği, üç adet vesikalık fotoğraf, tüzel kişiler için ayrıca, taşınmaz tasarrufuna izinli olduğunu ve temsilcisini gösterir yetki belgesi ile imza sirküleri isteneceği belirtilmek suretiyle, anılan madde kapsamında yapılacak başvuruların tapu kayıtlarında değişiklik meydana getirme kuvvetini haiz olduğunun kabul edildiği; bu durumda, tapu kayıtlarında değişiklik meydana getirebilecek nitelikte açılmış olan işbu davanın görüm ve çözümünün adli yargının görev alanı içinde bulunduğu sonucuna varıldığı gerekçesiyle davanın görev yönünden reddine karar verilmiştir.
 
 …
@@ -123,6 +139,8 @@ Bu durumda, söz konusu taşınmazların davacılara bedelsiz olarak iade edileb
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda yer verilen açıklama ile ONANMASINA …
 
 ## Danıştay 10. D. 2019/7925 E., 2020/6784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668185000)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -136,6 +154,8 @@ Davanın görev yönünden reddine ilişkin temyize konu ... İdare Mahkemesinin
 
 ## Danıştay 8. D. 2016/13300 E., 2020/6033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647511200)
+
 DAVALI …'NIN SAVUNMASI :
 
 …
@@ -147,6 +167,8 @@ Davacı, her ne kadar söz konusu taşınmazların kendine özgü ve korunmasın
 … Mal Müdürlüğü'nce, doğrudan satışı istenilen taşınmazların 1/25000 ölçekli Belek Özel Çevre Düzeni Planı'nda korunması gerekli alanlar içinde kaldığı ve bu alanların planda hassas (B) zonu olarak belirlendiği, 6292 sayılı Kanun'un 6. maddesinin 12. fıkrası uyarınca satılamayacak taşınmazlardan olduğu gerekçesiyle davacı şirketin başvurusu reddedilmiştir.
 
 ## Danıştay 8. D. 2019/7245 E., 2020/5075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634827700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K: … sayılı kararında; her ne kadar dava konusu taşınmazın kadastro çalışmaları sırasında davacı tarafından kullanıldığına ilişkin bir tespite yer verilmemişse de, dava dosyası içerisinde bulunan bilgi ve belgeler ile ...
 
@@ -174,6 +196,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2022/1811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571900)
+
 Davacı asıl dava dilekçesinde; ... ili, ... ilçesi, ... köyü yapılan 106 ada 1 parsel, 115 ada 4 ve 5 parsel, 106 ada 4 parselin kendi fiili kullanımında olduğunu, tespit tutanağında edinme sebebi ve beyanlar hanesinde başka kişilerin isimlerinin yazıldığını ileri sürerek mevcut şerhlerin iptali ile lehine kullanıcı şerhi verilmesine karar verilmesini talep etmiştir.
 
 …
@@ -189,6 +213,8 @@ Beykoz Kadastro Mahkemesinin 25.04.2018 tarihli ve 2018/1 E., 2018/45 K. sayıl�
 Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792233100)
 
 Davacı asıl dava dilekçesinde; İstanbul ili Beykoz ilçesi ... bulunan 1658 ada 7 parsel sayılı taşınmazın sahibi olduğunu, kadastro çalışmaları sırasında taşınmazının metrekaresinin eksik yazıldığını, tespite itiraz ettiğini ileri sürerek yapılacak keşif neticesinde gerekli kararın verilmesini talep etmiş, yargılama aşamasında ilgili kişilerin davaya dahil edilmesini istemiştir.
 
@@ -206,6 +232,8 @@ Dahili davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararın
 
 ## Yargıtay HGK 2015/2672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329645800)
+
 Mahkemece ...nun 375. maddesinin (i) fıkrasına göre "Kararın, İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin veya eki protokollerin ihlali suretiyle verildiğinin, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmiş olması." hususu yargılamanın yenilenmesi nedeni olduğundan yargılamanın yenilenmesi talebinin kabulüne ve taşınmazın özel mülkiyete konu olabilecek yerlerden olduğu, bu yönde kanunî çalışmalar devam etmekte olup, TBMM'nin gündeminde olduğundan ve karardan sonra 26.04.2012 tarihli Resmî Gazetede yayımlanan 6292 sayılı Kanun 7. maddesi ile bu durum kanunî hale getirilmiş olduğundan, mahkemesinin 23/03/2004 tarih ve 2003/25 Esas, 2004/283 Karar nolu karar ile ... adına tescili yapılan Pendik, Kurna Köyü (Eski 1420 Parsel), yeni 158 ada, 5 sayılı parsel'in ... adına olan tapu kaydının iptali ile taşınmazın davalı-karşı davacı ... mirasçıları adına tapuda kayıt ve tesciline karar verilmiş ; hüküm ... ve Orman Yönetimi tarafından temyiz edilmiştir.
 
 …
@@ -218,6 +246,8 @@ Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İl
 Somut olayda ise; mahkeme, 26.04.2012 gün 28275 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6292 sayılı Kanun hükümlerinin, nitelik yitirdiği gerekçesiyle 6831 sayılı Kanunun 2/B maddesi uyarınca orman sınırı dışına çıkarılan yerlerden olduğu gerekçesiyle mahkemenin 03.03.2005 tarihinde kesinleşen 23.03.2004 gün 2003/25-283 sayılı ilamı ile tapu kaydının iptaline karar verilen Kurna Köyü 239 parsel sayılı taşınmaz yönünden değerlendirilmesi gerektiği yönünde yapılan bozma ilamı uyarınca …
 
 ## Yargıtay HGK 2012/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77420500)
 
 Öte yandan; 26.04.2012 gün ve 28275 sayılı Resmî Gazetede yayımlanarak, aynı tarihte yürürlüğe giren 19.04.2012 tarihli ve 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Yasanın “ 2/A veya 2/B belirtmelerinin terkini ve iade edilecek taşınmazlar” başlıklı 7. maddesinin birinci fıkrasının (b) bendi;
 “Özel kanunları gereğince Devlet tarafından kişilere satılan, dağıtılan, trampa edilen, bedelli veya bedelsiz olarak devredilen veya iskânen verilen ya da özelleştirme suretiyle satılanlar ile hisseleri devredilen özel hukuk tüzel kişileri adına kayıtlı olan ancak daha sonra Hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle tapu kütüklerine 2/A veya 2/B belirtmesi konulan taşınmazların tapu kayıtları geçerli kabul edilir, aynı gerekçeyle bu nitelikteki taşınmazlar hakkında dava açılmaz, açılan davalardan vazgeçilir, açılan davalar sonucunda Hazine adına tescil edilenler ise, bu Kanunun yürürlüğe girdiği tarihten itibaren iki yıl içinde ilgilileri tarafından idareye başvurulması hâlinde önceki maliklerine veya kanuni ya da akdî haleflerine bedelsiz olarak iade edilir. Ancak, bu kişilerden taşınmazlarına karşılık daha önce yer verilenlere veya bedeli ödenenlere iade işlemi yapılmaz." şeklindedir. Anılan yasa hükmü gereğince orman sınırları dışına çıkartılan yerlere ait tapu kayıtları geçerli kabul edilmektedir.

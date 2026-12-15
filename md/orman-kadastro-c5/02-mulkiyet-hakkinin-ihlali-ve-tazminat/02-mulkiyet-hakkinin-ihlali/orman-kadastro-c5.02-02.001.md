@@ -46,6 +46,8 @@ Anayasa Mahkemesi ... kararında kısa mesafeli koruma alanında kalan taşınma
 
 ## Danıştay 8. D. 2021/1413 E., 2025/4403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169065800)
+
 Mezkur Anayasa Mahkemesi kararı incelendiğinde, somut norm denetimi yoluyla Mahkemenin önüne gelen düzenlemenin iptaline ilişkin kararın 13. bölümünde, satın alınmak istenen taşınmazın ağaçlandırılmak üzere Orman Genel Müdürlüğüne tahsis edilmesi veya kamu hizmetlerine ayrılması gibi sebeplerle hak sahiplerine satılamaması durumunda talepleri hâlinde hak sahiplerine, hak sahibi oldukları taşınmazın rayiç değerine eş değer öncelikle aynı il sınırları içinde bulunan 2/B alanlarındaki taşınmazın satılabileceği, 14. bölümünde hak sahiplerinin idarenin eşdeğer taşınmazın satışına ilişkin teklifini kabul etmemeleri durumunda doğrudan satış hakkından yararlanamayacakları, başkaca bir talepte bulunamayacakları, hak ve tazminat talep edemeyecekleri ve dava açamayacakları ifade edilerek, bu durumun eşdeğer taşınmaz teklif edilen hak sahipleri açısından Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde düzenlenen etkili başvuru hakkına aykırılık oluşturduğu, bu nedenle 6292 sayılı Kanun'un 6. maddesinin 13. fıkrasının iptaline karar verildiği anlaşılmaktadır. Bu bilgiler ışında iptali istenen düzenlemelerin incelenmesi gerekir.
 
 …
@@ -53,6 +55,8 @@ Mezkur Anayasa Mahkemesi kararı incelendiğinde, somut norm denetimi yoluyla Ma
 Dava konusu Milli Emlak Genel Tebliği'nin 9. maddesinin 3. fıkrasının oybirliği ile İPTALİNE …
 
 ## Danıştay 8. D. 2022/6574 E., 2023/1496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976574000)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -82,6 +86,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2025/130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140759200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin maliki olduğu Kocaeli ili Karamürsel ilçesi ... mahallesi 141 ada 20 parsel sayılı taşınmazın 16.083,67 m2'lik bölümünün Karamürsel Asliye Hukuk Mahkemesinin 2015/183 Esas, 2018/332 Karar sayılı kararı ile orman vasfıyla hazine adına tapuya kayıt ve tescil edildiğini, davacının tapuya güvenerek maliki olduğu taşınmazın elinden çıkması nedeniyle ve kendisine herhangi bir bedel ödenmediği için tazminat şartlarının oluştuğunu ileri sürerek şimdilik 100.000,00 TL tazminatın tapu kaydına şerhin konulduğu tarihten işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, talebini ıslah ile artırmıştır.
 
 …
@@ -97,6 +103,8 @@ Nitekim Avrupa İnsan Hakları Mahkemesi (AİHM), bir taşınmazın orman veya k
 Bu itibarla somut olayın koşullarında; esasında orman niteliğinde bulunması sebebiyle tapusunun iptaline karar verilen davacının …
 
 ## Yargıtay 5. HD 2026/4614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209160300)
 
 Davalı vekili cevap dilekçesinde özetle, İstanbul ili, ..., ... köyü, ... ve ...
 
@@ -127,6 +135,8 @@ Uyuşmazlık; 6292 sayılı Kanun kapsamında yapılan satış işlemi sonucunda
 
 ## Yargıtay 5. HD 2025/12108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179701500)
+
 Davacılar vekili dava dilekçesinde özetle; davacıların maliki olduğu İstanbul ili, ..., ....
 
 …
@@ -143,6 +153,8 @@ açıldığı tarih itibarıyla Anayasa Mahkemesi kararlarında öngörülen mak
 Davacılar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2024/6311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065505600)
 
 Davacılar vekili dava dilekçesinde özetle; 2510 sayılı İskan Kanunu uyarınca iskanen iktisap edilen ...mevkiindeki 1334 parsel numaralı 33.700 m²lik taşınmazın, orman sınırları içinde kaldığı gerekçesiyle... Tapulama Mahkemesinin 29.11.1973 tarihli ve 1957/470 Esas, 1973/24 Karar sayılı kararıyla iptali ile tapulama dışı bırakıldığını akabinde zeytinlik olarak Hazine adına tescil edildiğini tapunun herhangi bir bedel ödenmeksizin alınması suretiyle müvekkillerinin vefat eden ebeveynlerinin mülkiyet hakkının ihlal edildiğini 4721 sayılı Kanun'un 1007 nci maddesi gereğince fazlaya ilişkin hakları saklı tutulmak kaydıyla şimdilik 100,00 TL maddi tazminatının tapunun iptaline dair hükmün kesinleştiği tarihten itibaren işleyecek yasal faiziyle birlikte Hazinede tahsiline karar verilmesini talep etmiştir.
 
@@ -161,6 +173,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 8. HD 2024/4270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102350600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; tapu iptal ve tescil davasının reddine, tazminat davasının kabulüne karar verilmiştir.
 
 …
@@ -172,6 +186,8 @@ Nitekim Anayasa Mahkemesi de bu tür durumlarda başvurucuya ödenmesi gereken t
 SONUÇ : Yukarda (1) numaralı bentte açıklanan nedenlerle; davacı şirketin temyiz itirazlarının redddine, (2) numaralı bentte açıklanan nedenlerle davalı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 5. HD 2023/11822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010036600)
 
 Davacılar vekili dava dilekçesinde özetle; Sakarya ili, Sapanca ilçesi, ... ... Mahallesi 192 parsel sayılı taşınmazın orman tahdit sınırları içerisinde kalan bölümünün değeri ile tahdit sınırları dışında kalan 2 parçadaki değer azalması için belirlenen bedelin değerlendirme tarihinden itibaren işleyecek faiziyle davalı idareden tahsilini talep etmiştir.
 
@@ -188,6 +204,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Davalı Hazine vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2023/11418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003954400)
 
 Davacı dava dilekçesinde özetle; İstanbul ili, Ümraniye ilçesi, ...
 
@@ -207,6 +225,8 @@ Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve k
 
 ## Yargıtay 8. HD 2023/5294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985929400)
+
 Davacılar vekili 11.06.2015 tarihili dava dilekçesinde; müvekkillerinin murisi ...'nin eski 460 parsel ... taşınmazı önce malikinden satın aldıktan sonra davalı Hazinenin Orman iddiasına dayalı olarak açtığı tapu iptal ve tescil talepli dava uyarınca taşınmazın 19.100 m2 lik kısmının idare adına 1125 parsel olarak tescil edildiğini, 1125 parselin bilahare Orman İdaresine devredildiğini, sonrasında taşınmazın orman vasfını kaybettiği belirtilerek tekrar Hazineye devredildiğini, Hazinenin taşınmazın 14.558 m2 lik kısmını 1253 parsel olarak TOKİ'ye devrettiğini, TOKİ'nin bu kısmı üçüncü kişilere sattığını, bakiye 4.542 m2 lik kısmın ise 1254 parsel olarak Hazinenin uhdesinde bırakıldığını, 30.01.2013 tarihinde taşınmazın 6292 ...
 
 …
@@ -223,6 +243,8 @@ dilekçesi ile Türk Medeni Kanunu'nun 1007 inci maddesinde düzenlenen tazminat
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2021/11443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743634100)
 
 Mahkemece yapılan yargılama sonunda, davacı tarafından Avrupa İnsan Hakları Mahkemesi' ne dava açıldığı ve bu mahkemenin 19.01.2010 tarihli kararıyla arsa satım bedeli olarak faizi ile birlikte 2.300 Avro, manevi tazminat olarak ise 2.000 Avro ödenmesine hükmedildiği ve anılan miktarların davacı adına tazmin edildiği, bu itibarla davacının AİHM kararıyla taşınmazın satım bedelini aldığı ve 6292 sayılı Kanun'un 7.maddesinden faydalanamayacağı gerekçesiyle davanın reddine karar verilmiş, hükmün, davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf talebinin Hukuk Muhakemeleri Kanununun 353/(1)-b.1 maddesi gereğince esastan reddine karar verilmiş ve iş bu karar, davacı vekili tarafından temyiz edilmiştir.
 

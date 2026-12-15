@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919524400)
+
 DELİLLER: İlk derece mahkemesince muhasip bilirkişi ...' dan alınan 08.11.2019 tarihli bilirkişi raporunda; •Davacı ...' ın, Dava dışı ... Kulübü Derneği’nin 23/07/2013-11/06/2015 tarihlerinde başkan olarak görev yaptığı, spor kulübüne finansman sağlamak amacıyla davalı ... ile ... Kulübü Derneği arasında 1) 29/07/2013, 2) 08/07/2014, 3) 15/01/2014 tarihli üç adet tutar yazılı faktoring sözleşmelerini Kulüp Başkanı ve müteselsil kefil sıfatıyla ...’ın imzaladığı, • Faktoring Sözleşmelerinin özel şartlar bölümünde üç adet sözleşme azami faktoring hacminin 19.500.000,00 TL olarak sınırlandırıldığı, • Davalı yan; Davacı yandan Faktoring sözleşmeleri kapsamında alacağına teminat olarak 29.07.2013 keşide tarihli 7.000.000,00 TL, 02/05/2013 keşide tarihli 600.000,00 TL, 08/07/2014 keşide tarihli 8.500.000,00 TL, 15.08.2014 keşide tarihli 900.000,00 TL, 24/09/2014 keşide tarihli 3.500.000,00 TL olmak üzere toplam 20.500.000,00 TL tutarında senet/bono aldığı, senetleri bilanço dışı hesaplarda (nazım hesaplarda) teminat senedi olarak yasal defterlerine kaydettiği, • Davalı ...
 Türkiye Futbol Federasyonu adına düzenlenmiş, “naklen yayın bedeli” izahatlı faturaları temlik ederek kredi kullandığı, Bilirkişiliğine ibraz edilen CD içinde bulunan temliknamelerin tespit edilebilen tutar 130.680.000,00 TL olarak hesaplandığı, • Davalı ...’nin dava dışı ... Kulübünden Davacı ...’ın kulüp başkanlığını bıraktığı tarih itibariyle alacağının bulunmadığının tespit edildiği, • 28/11/2018 hesap kat tarihi itibariyle 28.525.706,07 Davalı yanın ...
 
@@ -31,6 +33,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davacı vekilinin istinaf ist
 
 ## İstanbul BAM 13. HD 2023/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894694600)
+
 Asliye Ticaret Mahkemesi’ne konuyla alakalı beyan dilekçesi ve Adli Tıp Kurumu tarafından incelemeye konu ifadelerin mukayese edilebileceği ek belge sunulmuşsa da, mahkeme, araştırılması ve incelemesi gerekir başka bir husus bulunmadığı, “28/07/2015, 1.000.000 $ ve “birmilyondolar” yazılarının davalılara ait olmadığı Adli Tıp Kurumu Raporu ile belirlendiğinden” bahisle görülmekte olan davanın reddine karar verdiğini, Ancak Adli Tıp Kurumu raporunda açıkça yazılı olduğu üzere söz konusu yazılar üzerinde herhangi bir değerlendirmenin yapılamadığını; bu sebeple mahkemenin gerekçeli kararda yazılı olduğu şekilde hüküm kurmasının hatalı olduğunu, Zira 16.03.2020 tarihli beyan dilekçeleri ekinde, “1.000.000 $”, “Bir milyon dolar” ve “28.07.15” ifadelerinin davalılar tarafından yazıldığını Adli Tıp Kurumu’nun da bir raporla tespit edebilmesi adına müvekkili bankanın elinde bulunan mukayese yazıların halihazırda dava dosyasında sunulduğunu, dosyanın tekrardan adli tıp kurumuna gönderilmesi ve ek rapor alınmasının taraflarınca talep edildiğini, Sadece müvekkilinin değil, tüm bankaların müşterileriyle imzaladıkları Genel Kredi Sözleşmelerinde müşteri tarafından doldurulması kanunen zorunlu
 olan kısımların boş bırakılmış olup sözleşmelerin ancak ilgili kısımların müşteri tarafından doldurulması suretiyle imzalanıp yürürlüğe girdiklerini; söz konusu hususun herhangi bir şekilde aksi mümkün olmayıp halihazırda Adli Tıp Kurumunun da tespit ettiği üzere imzaların ve “müteselsil kefil olarak sorumlu olduğumu ve yükümlülük altına girdiğimi kabul ederim.” ifadelerinin davalılar tarafından yazılmış olduğu tespit edilmiş bir genel kredi sözleşmesinde “1.000.000 $”, “Bir milyon dolar” ve “28.07.15” ifadelerinin davalılar tarafından yazılmış olmamasının hayatın olağan akışına aykırı olduğunu, Dosyaya sunulan Genel Kredi Sözleşmesi’nde, tarafların el yazısı karakterlerinin de birbirinden son derece farklı olduğunu; çıplak gözle bakıldığında dahi, özellikle noktalı harflerden ve yazım stilinden 3 el yazısının da farklı kişilere ait olduğunun kolaylıkla anlaşıldığını, İleri sürerek, yerel mahkeme karar kaldırılmasına; İstanbul ...İcra Müdürlüğünün ...
 
@@ -39,6 +43,8 @@ olan kısımların boş bırakılmış olup sözleşmelerin ancak ilgili kısım
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 9. Asliye Ticaret Mahkemesi'nin 22/10/2020 tarih ve 2016/297 Esas - 2020/617 Karar Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2023/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894958000)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan ilamsız icra takibine yönelik itirazın İİK'nın 67.maddesi uyarınca iptali talebine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davacı bankayla davalı borçlu arasında düzenlenen 10.09.2014 tarihli genel kredi sözleşmesine diğer davalı müşterek borçlu ve müteselsil kefil sıfatıyla imzalanmıştır. Dosyada bulunan sözleşme suretinin incelenmesinde kefalet limitinin, kefilin sorumlu olduğu tutarın ve kefalet türünün el yazısıyla yazılması nedeniyle kefalet sözleşmesinin geçerli olduğu, takibin ve davanın sözleşme ile yetkili kılınan icra dairesi ile mahkemede açıldığı, faizin TBK'nın 8.maddesine uygun olarak sözleşmedeki hükümler dikkate alınarak belirlendiği anlaşılmıştır.
 Bankaca kullandırılan kredi borcunun ödenmemesi üzerine Kahramanmaraş ...Noterliğinin 19.02.2018 tarihli ihtarıyla hesabın kat edilerek borcun 24 saat içerisinde ödenmesi talep edilmiş, kat ihtarı kefil ve borçluya 22.02.2018 tarihinde tebliğ edilmiştir. Borcun ödenmemesi üzerine bankaca 08.03.2018 tarihinde İstanbul ...İcra Müdürlüğünün ... Esas sayılı dosyasında 11.063,05 TL asıl alacak, 2.150,80 TL işlemiş faiz, 150,54 TL BSMV, 770,34 TL masraf olmak üzere 114.091,73 TL alacağın tahsili amacıyla takip başlatılmıştır. Davalılar tarafından icra dairesinin yetkisi ile borç ve ferilerine itiraz edilmiş, itiraz ve davanın süresinde olduğu anlaşılmıştır. Mahkemece banka belgeleri üzerinde yapılan bilirkişi incelemesi sonucu alınan raporda, borçluların temerrüte düştüğü tarih sözleşme hükümlerine göre belirlenmiştir. Kat ihtarıyla borçlu şirkete ve kefile ödeme için süre verildiğinden temerrütün ihtarda verilen süreden sonra başladığının kabulü gerekir. Bu nedenle, verilen süre göz ardı edilerek temerrütün daha önce başladığı kabul edilemeyeceğinden davacı vekilinin bu yönlere ilişkin istinaf başvuru nedenleri yerinde değildir. ...
@@ -52,6 +58,8 @@ Hâl böyle olunca, icra takibinden ve davadan sonra yapılan ödemelerin mahsup
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere: HMK'nın 353/1.b.2. maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2023/699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886938600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 10/10/2019 tarih 2019/35 Esas - 2019/922 Karar sayılı kararında; "Dava, İİK.nun 67.maddesi gereği açılan ipoteğin paraya çevirilmesi yoluyla yapılan takipte itirazın iptali istemine ilişkindir. Tarafların bildirdiği deliler toplanmıştır.
 
@@ -75,12 +83,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'in istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2023/684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888992600)
+
 Bu hususta hüküm kesinleştiğinden yeniden davacının müteselsil kefaleti nedeniyle sorumluluğu olduğu hususları kesinleşmiştir. Kesinleşen bu hüküm nedeniyle; davacının müteselsil kefaleti bulunmadığı, bu sebeple ipotekli taşınmazın satışının haksız olduğu iddiaları eldeki davada incelenmesine engel teşkil etmektedir. Kesinleşen mahkeme kararı nedeniyle müteselsil kefalet sorumluluğunun varlığı sabit olduğundan banka tarafından kesinleşen ipoteğin paraya çevrilmesi yoluyla takipte yapılan satışın haksız olup davalıdan tazmini gerektiğine ilişkin istinaf sebebi yerinde görülmemiştir. Davacı aleyhine; açılan kısmi davada dava değeri üzerinden nispi vekalet ücretine hükmedilmesi gerekmekte olup AAÜT'nin 13. Maddesi uyarınca bu miktar maktu vekalet ücretinin altında olamayacağından maktu vekalet ücretine ve tahsiline hükmolunan davalı yargı giderinde hata bulunmadığından bu yöne ilişkin istinaf nedenleri de yerinde bulunmamıştır.
 Davacının zarara uğratıldığını ileri sürdüğü taşınmaz ipoteğin paraya çevrilmesi yoluyla yapılan takipte satılmış olup davacının kefaleten hiçbir sorumluluğu olmasa dahi alacaklının kesinleşen takipte ipotek borçlusu davacıya başvuru hakkı mevcut olup,bu sebeple davacının haksız işlemle zarara uğratıldığı iddiası dinlenemeyecek olup, icra dosyasında İcra Müdürü tarafından yapılan satış işlemlerinin davacı tarafından şikayet yoluyla merci önüne götürüldüğü ve karara bağlandığı anlaşılmakla davanın reddine ilişkin hükümde isabetsizlik görülmemiş, davacının istinaf başvurusunun esastan reddine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı asilin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901323400)
 
 İcra takibine konu edilen nakit kredinin kullandırım talep formu ve kredi dekontuna göre 03.09.2014 tarihinde 600.000- TL üzerinden 24 ay vadeli Yıllık %11,20 akdi faiz oranı üzerinden 24 ay vadeli olarak kullandırıldığı, bakiye diğer kredilerinde 02.09.2014 tarihli Yeni Genel kredi Sözleşmesinin imza tarihinde devirle gelmediği tespit edilmiş olup alacağın 28.05.2013 tarihli genel kredi sözleşmesinden değil 02.09.2014 tarihli genel kredi sözleşmesinden kaynaklandığı belirlenmiştir. 28.05.2013 tarihli genel kredi sözleşmesi kapama işlemi ile sonlandırılmıştır. Her ne kadar Davacı taraf 28.05.2013 tarihli sözleşmenin 02.09.2014 tarihli genel kredi sözleşmesinin devamı niteliğinde olduğu iddia edilmiş ise de her iki sözleşme birbirinden ayrı ve bağımsız hükümler ihtiva eden çerçeve niteliğindeki genel kredi sözleşmesidir. İlk sözleşmede borç kapatılarak sözleşmeye son verilmiş olup bu sözleşmede kefil olarak gözüken ... yönünden kefalet de sona ermiştir. 02.09.2014 tarihli genel kredi sözleşmesinde Davalının kefalete ilişkin imzası ve sorumluluğu bulunmamaktadır.
 
@@ -93,6 +105,8 @@ Davacı banka ile dava dışı şirket arasında ilk sözleşme ile başlayan il
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888339600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka tarafından ... lehine, diğer borçlu davalıların müteselsil kefaleti ile krediler açıldığını ve kullandırıldığını, sözleşme hükümlerinin yerine getirilmemesi üzerine, kredi hesaplarının 01.02.2018 tarihi itibariyle kat edilerek davalı-borçlulara Beyoğlu 48. Noterliği'nin 02.02.2018 tarih, ... yevmiye nolu ihtarnamesinin gönderildiğini, verilen sürede borcun ödenmediğini, davalılar aleyhine Samsun 9.
 
@@ -114,6 +128,8 @@ Samsun İcra Müdürlüğü'nün 2018/31081 esas sayılı dosyası ile alacaklı
 
 ## İstanbul BAM 3. HD 2023/501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863822100)
+
 A.Ş ye teslim edilen mektupların iadesi için üstüne düşen tüm işlemleri idare nezdinde yaptığını, davacının da bu durumu makul karşıladığını, ancak davacının, müvekkilinin kurmak istediği bir ortaklığın ihale mevzuatı gereği gerçekleşmemesi sebebiyle kin ve öfke ile bu davanın ikame edildiğini, müvekkillerinin ... ve ...'nun kefaletlerinin kanuni unsurları taşımadığından kül halinde geçersiz olduğunu ve reddi gerektiğini, cezai şartın doğumu için edimin ifasının kusurlu olarak yerine getirilmemesi şart olup, teminat mektuplarının iade edilmemesinin müvekkili şirketin kusuruna dayanmadığını, bu nedenle cezai şart alacağı, ayrıca teminat mektuplarından kaynaklanan masraf vs gider alacağının doğmadığını, mahkemece, davacı alacağına kanaat getirilmesi halinde müvekkilinin protokolün 3.5 maddesindeki, “... ortaklığın defter ve kayıtlarını ... incelemek istediği zaman kendisine yardımcı olacaktır.” M.5 "yeniden bazı zorlamalar ve ihtilaflar çıkarılması halinde bu ihtilafları çıkaran taraf 2.000.000 TL cezai şart ödemeyi kabul ve taahhüt eder” hükmü gereği, müvekkili lehine doğan 2.000.000 TL cezai şart alacağı ile takas ve mahsubunu talep ettiklerini savunarak davanın reddine karar
 verilmesini talep etmiştir. Mahkeme taraflar arasında noterde düzenlenen “ Kadıköy ...noterliği 30.12.2013/... yevmiye sayılı olarak “Ortak Girişim Ana Sözleşmesi” gereği Pendik ilçesi, ...
 
@@ -124,6 +140,8 @@ Protokol ile düzenlenmiş olduğu ve 27.05.2015 tarihli Protokol ile de ortadan
 A.Ş'ye; toplam 16.764.496,41 TL tutarlı hak ediş faturası kestiği ve sözleşme kapsamında, davacı şirketin hesabında kefil olduğu, 1.175.500 TL tutarlı teminat mektuplarını kullandığı, dava tarihine kadar da davacı şirkete iade olunmadığının belirlendiği,protokol'ün 4.3 nolu maddesi hükmüne göre; ... Şirketi, ... Şirketi'nden aldığı teminat mektuplarının tamamını, sözleşmenin (Protokolün) imzalanmasından sonra, en geç 1 yıl içinde iade edecektir,teminat mektupları hiçbir kesinlikle nakde dönüştürülmeyecektir,bu konuda bütün sorumluluk ... Şirketi'nde olacaktır, böyle bir durumda, nakde dönüşen teminat mektubunun bedelini derhal ve defaten ... Şirketi'ne ödeyeceği gibi, cezai şartı da ödemekle yükümlü olacaktır hükmü bulunduğu,protokol'ün 5 nolu maddesi hükmüne göre; çeklerin karşılıksız çıkması, teminat mektuplarının kısmen veya tamamen nakde dönüştürülmesi veya 1 yıl içinde iade edilmemesi, inşaatın bitirilmesi ve tasfiyesi konusunda, daha önce keşide edilen ihtarnamede olduğu gibi yeniden bazı zorluklar ve ihtilaflar çıkarılması halinde, bu ihtilafları çıkaran taraf 2.000.000 TL cezai şart ödemekle yükümlü olacaktır hükmü bulunduğu,buna göre davalı ... Şirketinin davacı ...
 
 ## Ankara BAM 21. HD 2023/495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888406400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin takip alacaklısına borcunun olduğu, ancak bu borcun ipotek ile teminat altına alındığı, alacaklının alacağı tahsil için öncelikle ipoteğe müracaat etme zorunda olduğu, şayet ipotek limitini aşan miktar varsa bu kısım yönünden ilamsız icra takibinin yapılabileceği, alacaklının müvekkil açısından ipotek limitini aşan bir alacağının olmadığı, müvekkilinin şahsi kefaletini taşıyan iki adet kredi sözleşmesinin bulunduğu, bu iki kredi sözleşmesi için iki ayrı ipotek tesisinin yapıldığı, bunun dışındaki kredi sözleşmelerinde müvekkili...'ün imzasının yer almadığı belirtilerek davacının haksız davasının reddi ile davacının %20'den aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesine karar verilmesi talep edilmiştir.
 
@@ -137,6 +155,8 @@ Ankara 31. İcra Müdürlüğü'nün 2019/15262 sayılı dosyasının incelenmes
 
 ## İstanbul BAM 43. HD 2023/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889122600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "İncelenen tüm dosya kapsamına göre; davalı ve dava dışı iki borçlu aleyhine İstanbul Anadolu ... İcra Müdürlüğünün ...
 
 …
@@ -148,6 +168,8 @@ Davalı tarafın genel kredi sözleşmesi ve kefalet sözleşmesinin geçerli ol
 KARAR: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2023/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883800800)
 
 İLK DERECE MAHKEMESİ KARARI İlk derece Mahkemesince, davacı şirketin borca batık olmaması sebebiyle iflas erteleme talebinin iflas ertelemeye ilişkin dava şartı olan borca batıklık şartının gerçekleşmemiş olduğu, ayrıca davacı şirket için 19/07/2013 tarihinden itibaren verilen ilk tedbir kararından sonra 5 yıllık üst sürenin dolduğu gerekçesiyle davacı şirketin iflas erteleme talebinin reddi ile, halen devam eden tedbirlerin tamamının 15/09/2022 tarihli iş bu hüküm ile birlikte kaldırılmasına dair karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/6 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579546000)
+
 5\.
 
 …
@@ -45,6 +47,8 @@ Davalı mirasçıları vekilinin temyiz itirazlarının kabulü ile direnme kara
 
 ## Yargıtay HGK 2019/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579206600)
+
 Davalı vekili, husumetin çek hamiline karşı yöneltilmesi ve hukuki yolların tüketilmesi gerektiğini, keşidecinin ödemeden men talimatı veremeyeceğini, davacının çek karnesini çaldırdığını bildirdiğini, ancak mahkeme kararı veya tedbir kararı ibraz etmediğini savunarak, davanın reddini istemiştir.
 
 Mahkemece, Dairemiz bozma ilamına uyularak, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının, çekin çalındığı hususunda ilgili zabıta birimlerine müracaat ettiği, davalı bankaya da müracaat ederek önlem alınmasını istediği, 6762 sayılı TTK'nın 711/son maddesi yürürlükten kaldırıldığından davacının bahse konu başvuruları dışında şahsen yapabileceği bir şey olmadığı, bu nedenle davacıya müterafik kusur izafe edilemeyeceği, zararın davalı bankanın özen borcuna aykırı hareketinden kaynaklandığı gerekçesiyle davanın kabulü ile 3.110,00 TL'nin faiziyle tahsiline karar verilmiştir.
@@ -60,6 +64,8 @@ Davacı vekili; davalı banka tarafından müvekkiline verilen çek karnesinin �
 Öte yandan 6762 sayılı TTK’nın 724. (6102 sayılı TTK’nın 812.) maddesi anlamında keşideciye yüklenecek kusurun tespiti bankacılık işlemleriyle ilgili olmadığı için hâkimin hukuki bilgisi ile belirlenebilir bir durumdur. Bu nedenle keşideciye yüklenecek kusurun tespiti sadece hâkimin hukuki bilgisi ile çözümlenebileceği dikkate alınarak 24.11.2016 tarihinde yürürlüğe giren 6754 sayılı Bilirkişilik Kanunu’nun 3/3. maddesinde belirtilen “Genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz” hükmü de göz önüne alındığında bilirkişi incelemesi gerektirmemektedir.
 
 ## Yargıtay HGK 2019/1099 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570986200)
 
 Dava, haciz işleminin iptali istemine ilişkindir.
 
@@ -78,6 +84,8 @@ O hâlde mahkemece, TMK'nın 684, 686 ve 862. maddeleri kapsamında yukarıda be
 SONUÇ: Yukarıda açıklanan nedenlerle direnme kararının değişik gerekçe ve nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512444900)
 
 Davalı vekili, müvekkilinin mal tedarik sözleşmesi yaptığı Tanzanya firmasına fason üretim yaptığını, üretimin ilgili firmanın tescilli markasına dayalı olarak gerçekleştirildiğini bildirerek, davanın reddini savunmuştur.
 
@@ -98,6 +106,8 @@ Bu itibarla yukarıda açıklanan hususlar gözetildiğinde somut uyuşmazlığ�
 Yukarıda (II) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda ve Özel Daire bozma kararında açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512445700)
 
 Davalı vekili cevabında; davalı kurum görevlileri tarafından düzenlenen 22.01.2009 tarihli tutanakta davacı sitenin kuyu suyunu içme suyu olarak kullandığının fotoğraflarla tespit edildiğini, tutanağın İSKİ Tarifeler Yönetmeliğine uygun olduğunu ve tutanakta uygulanan tarifenin kirli suyu uzaklaştırma bedeli olarak işlem gördüğünü belirterek davanın reddini dilemiştir.
 
@@ -124,6 +134,8 @@ S O N U Ç: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2019/459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520326500)
+
 Davalı vekili, kira sözleşmelerine ilişkin iddia ve taleplerin muhatabının otelin kiracısı Mathan Turizm Ltd. Şti. olduğunu, husumetin anılan şirkete yöneltilmesi gerektiğini davacının nakdi borcu nedeniyle toplam beş adet bono verdiğini bildirerek davanın reddini istemiştir.
 
 Mahkemece, çekler yönünden davacının lehtar olduğu, davalının keşidecisi olduğu çeklere dayalı davacının dava açmasının mümkün olmadığı hukuki yarar yokluğundan reddine, karar verilmiş, bedelsizlik iddiası yönünden ise, kanıt yükünün davacıda olduğu ancak ispat yükünün yer değiştirip değiştirmediğinin incelenmesi gerektiği, davalının 24.05.2010 tarihli oturumda; çek bedellerinin davacıya ödendiğini, bono bedeli olarak verdiği paranın bu şekilde ödendiği ve paranın dava dışı ...'e verildiği beyanı karşısında davalı ile ... aleyhine “Bankacılık Kanuna” aykırılıktan dava açıldığı, üç adet çekle ilgili fiktif işlem yapıldığı, çeklerin banka hesabına yatırılarak ödenmediği davacı çek bedellerini ...'e anılan kişinin de davacıya verildiği savunması karşısında bankada ise bir ödeme yapılmayıp işlemin fiktif olduğu, davalının duruşmadaki beyanı ile davacının lehtarı olduğu çekleri verdiği sırada 3.290,000 TL ödediğini kabul ettiği, davalının bu beyanı karışsında ispat külfetinin yer değiştirdiği, davacıya ödeme yapıldığına dair belge bulunmadığı, dava konusu taahhütnamenin ise düzenleniş şeklinin giriş kısmı ile de başka bir amaçla düzenlenmek istendiği şüphesini doğurduğu, bankadan
@@ -144,6 +156,8 @@ Dava, menfi tespit istemine ilişkindir.
 S O N U Ç: Taraf vekillerinin temyiz itirazlarının kabulü ile Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510889300)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
@@ -168,6 +182,8 @@ SONUÇ: Davacı vekilinin ve davalı ... vekilinin temyiz itirazlarının ayrı 
 
 ## Yargıtay HGK 2019/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510764600)
+
 Aynı Kanunun 279. maddesinin 4. fıkrası ise "(Değişik: 3/11/2016-6754/54 md.) Bilirkişi, raporunda ve sözlü açıklamaları sırasında çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar dışında açıklama yapamaz; hâkim tarafından yapılması gereken hukuki nitelendirme ve değerlendirmelerde bulunamaz" hükmü düzenlenmiştir.
 
 03.11.2016 tarih ve 6754 sayılı Bilirkişilik Kanununun 3. maddesinin 2. fıkrası ise "Bilirkişi, raporunda çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar dışında açıklama yapamaz; hukuki nitelendirme ve değerlendirmelerde bulunamaz" hükmünü içermektedir.
@@ -177,6 +193,8 @@ Aynı Kanunun 279. maddesinin 4. fıkrası ise "(Değişik: 3/11/2016-6754/54 md
 SONUÇ: Borçlular vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan bu değişik gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2019/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501852300)
 
 Davalı vekili dilekçesinde; mührün kopuk olması halinde elektrik sayacının doğru çalışmasının engellenebileceğini, bu nedenle kaçak kullanım tutanağının düzenlendiğini belirterek davanın reddini savunmuştur.
 
@@ -200,6 +218,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2019/158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501855300)
+
 Davalı vekili, TBK'nun 72. maddesi gereğince 2 yıllık zamanaşımı süresinin geçtiğini, dava konusu edilen komisyon ve ücretlerin davacı ile banka arasında imzalanan genel kredi sözleşmelerine ve yasal mevzuata uygun olarak tahsil edildiğini savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davacı her ne kadar tahsil edilen ücretlerin haksız şart niteliğinde olduğunu yani genel işlem şartı bulunduğunu iddia etmiş ise de, genel işlem şartlarının 6098 sayılı Borçlar Kanunu'da düzenlenmiş olup taraflar arasındaki sözleşmesinin bu kanunun yürürlüğe girmesinden önce yapılmış olması nedeniyle davacının bu iddiasının yerinde olmadığı, davalı bankanın tahsis komisyonu ve erken ödeme ücretini taraflar arasındaki sözleşmeye göre tahsil ettiğinden davacının bu ücretlerin iadesini isteyemeyeceği, ancak taraflar arasındaki sözleşmede ödeme tablosu değişiklik ücretine ilişkin herhangi bir düzenleme bulunmadığından davalı bankanın bu sebeple yaptığı tahsilatın yerinde görülmediği gerekçesiyle, davanın kısmen kabulü ile 14.142 TL'nın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir.
@@ -222,6 +242,8 @@ Alınan masrafların emsal banka uygulamalarına göre orantılı olup olmadığ
 S O N U Ç: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave nedenlerden dolayı 6217 sayılı Kanun'un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3’üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/86 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498879400)
 
 Davalılar vekili, davacının aktif dava ehliyetini ispatlaması gerektiğini, müvekkili tarafından yapılan çevirinin tamamen farklı olduğunu savunarak davanın reddini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/1919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202100000)
+
 Davacı vekili, müvekkilinin al işveren, davalının ise üst işveren olarak çalıştırdığı işçinin iş kazası geçirdiğini,işçi tarafından müvekkili aleyhine açılan davada 10.000,00 TL maddi ve 10.000,00 TL manevi tazminat istendiğini, alınan raporda müvekkilinin %10, davalı asıl işverenin ise %90 oranında kusurlu olduğunun anlaşılması nedeniyle kazazede işçi tarafından asıl işveren aleyhine de 500,00 TL maddi ve 500,00 TL manevi tazminat istemli dava açtığını, mahkemece birleştirilen davalarda 10.000,00 TL manevi ve 10.398,30 TL manevi tazminatın işverenlerden birlikte tahsiline karar verildiğini, davalıların temyizi üzerine Yargıtay 21.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz itirazının kab
 
 ## Yargıtay 12. HD 2014/28129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87842800)
+
 Borçlu 24.10.2013 tarihli bilirkişi raporuna itiraz ederek yeniden bilirkişi incelemesi yapılmasını talep ettiğine göre masrafın da kendisi tarafından karşılanması gerekir.
 
 Bu durumda mahkemece, borçlunun 24.10.2013 tarihli bilirkişi raporuna ilişkin itirazı yerinde görülerek yeniden bilirkişi incelemesine karar verildiğine göre, masrafı borçlu tarafından karşılanmak üzere yeniden bilirkişi incelemesi yapılarak oluşacak sonuca göre bir karar verilmesi gerekirken, herhangi bir tespit içermeyen Adli Tıp Kurumu raporuna dayalı olarak yazılı şekilde hüküm tesisi isabetsizdir.
@@ -47,6 +51,8 @@ Bu durumda mahkemece, borçlunun 24.10.2013 tarihli bilirkişi raporuna ilişkin
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2014/27508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103218200)
 
 Davacı, avukat olduğunu, davalı Banka ile imzalamış olduğu 14.5.1998 tarihli avukatlık sözleşmesinin, 8.11.2006 tarihli ihtarla, davalı tarafından haksız olarak feshedildiğini, oysa ki tevdi edilen işleri gereği gibi yerine getirip, aylık ve üç aylık raporlarla davalıyı düzenli olarak bilgilendirdiğini, haksız fesih nedeniyle takipten yoksun bırakıldığı dava ve takip dosyaları üzerinden sözleşmede öngörülen ve yargı mercilerince lehine hükmedilecek olan toplam 96.875,56 YTL vekalet ücretinin ödenmesi gerektiğini, ne var ki, ücret alacağının tahsili için göndermiş olduğu 14.11.2006 tarihli ihtardan sonuç alamadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 10.000,00 YTL avukatlık ücretinin 14.11.2006 tarihinden itibaren yasal faizi ile birlikte tahsiline karar verilmesini istemiş, ıslah dilekçesi ile de talep miktarını, 96.875,56 YTL’ye çıkarmıştır.
 
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz
 
 ## Yargıtay 19. HD 2014/17514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107301200)
+
 Davalı vekili, davacı tarafın iki adet cezai şart tazminatı niteliğinde olan ve ayrıca mahrum kaldığı kara ilişkin talebinin yersiz olduğunu, makbuzlardaki imzaların müvekkiline ait olmadığını, davacının kar mahrumiyetinin söz konusu olmadığı gibi talep edilen cezai şartın da yerinde olmadığını savunarak davanın reddi ile haksız çıkmaları halinde davacıda bulunan nakit teminat ve depozito bedellerinin mahsubunu istemiştir.
 
 Mahkemece, alınan bilirkişi raporunda davacının alacaklı olduğunun belirlendiği, rapora karşı davalı yanca herhangi bir beyanda bulunulmayarak konu hakkındaki raporun kesinleştiği, buna karşı davalı yanca 08/04/2014 günlü dilekçe ile rapora karşı itiraz edilmiş ise de, açıklanan hususların alınan rapor karşısında yerinde olmadığı, alınan raporda istemlerin değerlendirildiği, davanın davacı yanca ıslah edilmediği gerekçesi ile davanın kabulü ile tüplerin iade edilmemesinden dolayı 5.000,00 TL, kar kaybı olarak 5.000,00 TL, cezai şart olarak 5.000,00 TL, toplam 15.000,00 TL’nin temerrüt tarihi olan 14/03/2014 tarihinden itibaren değişen oranlarda avans faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, mahkeme kararı süresi içinde davalı vekili tarafından temyiz edilmiştir.
@@ -75,6 +83,8 @@ Bu durumda mahkemece tarafların iddia ve savunmaları, davalı tarafın bilirki
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/16396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88435000)
 
 Davacı vekili dava dilekçesinde; davalıların elektrik tüketim bedellerini ödemediklerini, haklarında başlatılan 48.910,97 TL bedelli icra takibine de haksız yere itiraz ettiklerini belirterek; itirazın iptali ile icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -92,6 +102,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 7. HD 2014/14472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/334892300)
+
 Yerel mahkemece oluşturulan hükmün davacı tarafça temyizi üzerine Dairemizce temyiz isteminin süre yönünden reddine karar verildiği anlaşılmaktadır. Ne var ki karar düzeltme nedeni olarak ileri sürülen yönler ve karar düzeltme dilekçesine ekli tebligat belgeleri incelendiğinde temyiz isteminin süresinde ve karar düzeltme isteminin yerinde olduğu anlaşılmakla, adı geçenin karar düzeltme isteminin kabulü ile, Dairemizce verilen 11.07.2013 gün ve 2012/6625-2013/13100 E.K. sayılı kararın ORTADAN KALDIRILMASINA, …
 
 …
@@ -103,6 +115,8 @@ Yerel mahkemece oluşturulan hükmün davacı tarafça temyizi üzerine Dairemiz
 Mahkemece böylesine bir araştırma ve soruşturma yapılmaksızın, eksik araştırma ve soruşturma ile yazılı şekilde hüküm kurulması isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA peşin alınan temyiz ve karar düzeltme harçlarının istek halinde davacıya iadesine …
 
 ## Yargıtay 11. HD 2014/10609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101844800)
 
 Davacı vekili, İş Mahkemesinde açtığı dava ile, müvekkilinin 01.02.2007-01.04.2008 tarihleri arasında davalı şirkette genel müdür olarak çalıştığını, aylık 6.000 TL olması kararlaştırılan aylık maaşı ödenmediği gibi, ödenmeyen ihbar ve kıdem tazminatı, fazla mesai, yıllık izin, ulusal bayram ve genel tatil günleri çalışmasına için alacaklarının da mevcut olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 3.000 TL'nin davalıdan faiziyle tahsilini talep ve dava etmiş, dava değerini 125.992 TL olarak ıslah etmiştir.
 
@@ -121,6 +135,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin temyi
 
 ## Yargıtay 6. HD 2014/9119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97353100)
+
 Davada dayanılan ve hükme esas alınan 01.07.2012 başlangıç tarihli ve on yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme ile kiralanan eczane olarak kullanılmak üzere davalıya kiralanmıştır. Sözleşmenin kiralanan yerin şimdiki bölümüne göre kiralanan “boş” olarak kiraya verilmiştir. Sözleşmenin özel şartlar bölümü 4. maddesinde kiracının kiralananda mal sahibinin haberi olmadan tadilat yapamayacağı, özel 12. maddesinde kiracının mal sahibine verdiği 1.000 TL güvence parası ile 1.400 TL peşinatı yapacağı tadilata mahsup edemeyeceği, 13. maddesinde kiracının daireyi boşaltıp giderken doğacak herhangi bir zarar ve ziyanı mal sahibinin güvence parasından gidereceği, güvence parasının yapılacak zarar ve ziyanı karşılamaması halinde, aşan kısmı kiracının karşılayacağı ve 22. maddesinde de, kiracı tarafından eczane nedeniyle dükkanın kapı camekanları vs'nin tamiratının yapıldığı, kiracının çıkmasından sonra olduğu gibi mal sahibine bırakılacağı kararlaştırılmıştır. Bu şartlar geçerli olup tarafları bağlar.
 Davalının sözleşme konusu kiralananı kiralayıp, kiralama amacına uygun şekilde bir takım tadilatlar yaptıktan sonra, kullanmaya başlamadan tahliye etmesi üzerine, davacı tarafından Diyarbakır 2. Sulh Hukuk Mahkemesi'nin 2012 / 44 Değişik İş sayılı dosyası ile 01.08.2012 tarihinde tespit yaptırılmış, yapılan inceleme sonucu düzenlenen bilirkişi raporunda kiralananda WC'ye kapı takılması, WC'de sökülen fayansların tekrar yapılması, soyunma kabini yapılması, kolonlara MDF kaplama yapılması, MDF raf yapılması ve dükkanın duvarlarına plastik boya yapılması bedelinin 4.162.96 TL olduğu belirtilmiştir. Bilirkişi raporu davalıya tebliğ edilmemiştir. Davacı 17.09.2012 tarihinde açmış olduğu işbu dava ile, tespit bilirkişisi raporu ile belirlenen zarar miktarının ve tadilatlar nedeniyle mahrum kaldığı iki aylık kira parasının tahsilini talep etmektedir. Yargılama sırasında davalı taraf tespit raporuna itirazlarını bildirmiş ise de, mahkemece yeni bilirkişi incelemesi yaptırılmamıştır.
 
@@ -130,6 +146,8 @@ Bu durumda mahkemece yapılacak iş, tespit raporunda belirlenen bulgulardan har
 SONUÇ:Yukarıda 2 No'lu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/7659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99830500)
 
 Davacı vekili; müvekilinin davalı işveren nezdinde 02/07/2004 tarihinden beri elektrikçi olarak çalıştığını, son dönemlerde müvekkili ile birlikte birçok işçinin alacaklarının eksik ve aksatılarak ödendiğini, bu nedenle müvekkilinin 14/10/2010 tarihinde iş aktini haklı nedenle feshettiğini iddia ederek, kıdem tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -147,6 +165,8 @@ Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/7175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88235200)
+
 Yerel mahkemece yapılan yargılama neticesinde yargılama sürecinde alınan bilirkişi raporu doğrultusunda asıl ve birleşen davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
 …
@@ -158,6 +178,8 @@ Hal böyle olunca; mahkemece dosya konusunda uzman yeni bir bilirkişi ya da bil
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, bilirkişi raporuna vaki temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/7009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118185100)
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; taraflar arasında düzenlenen arsa payı karşılığı inşaat yapım sözleşmesi gereği inşa edilen binanın ortak yerlerindeki eksik ve ayıplı işler bedelinden davacının arsa payına düşen miktarın 10.827,30 TL olduğu, davacıya ait dairelerdeki eksik ve ayıplı işler bedelinin ise 10.720,00 TL olduğu, binanın projeye göre 49,36 m² daha büyük yapıldığı, ilgili belediye yazısına göre binadaki imara aykırılığın tadilat projesi ile ruhsata bağlanamayacağı, bu durumda bina imara uygun hale getirilemeyeceğinden imara uygun hale getirme masrafı talep edilemeyeceği, sözleşmeye göre teslim tarihinin 03.10.2007 olduğu, davalının gecikme sebeplerine dair savunmalarını ispat edemediği, yüklenicinin, arsa malikine düşen bazı daireleri kiraya vermek suretiyle gelir elde ettiği, bu gelirin arsa malikine verildiği savunulmuşsa da bunun ispat edilemediği, davacıya ait bağımsız bölümlerin sözleşmeye göre bitmesi gereken tarihte teslim edilmemesi nedeniyle 40.929,60 TL tazminat alacağının bulunduğu, yüklenicinin binayı projeye aykırı yapmış olması nedeniyle bu aykırılık giderilmeden tapu iptali ve tescil talebinde bulunulamayacağı,
 arsa malikinin teslim aldığı dairelerde kullanıcılar tarafından yapılan hasarların kullanıcılardan talep edilmesi gerektiği gerekçesiyle, asıl ve birleşen davaların reddine karar verilmiştir.
@@ -172,6 +194,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle birleşen 2013/149
 
 ## Yargıtay 23. HD 2014/6779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118242400)
+
 Davacı vekili, müvekkili şirketin sigorta kurumları, bankacılık ve sağlık kurumları gibi kuruluşlarla asistanlık sözleşmeleri yaptığı ve sözleşmeler uyarınca anlaşmalı kurumların müşterilerine bu kurumlarla müşterileri arasındaki anlaşmaların sınırları dahilinde asistanlık hizmeti verdiğini, bu hizmetlerin sağlık alanında ve çekici araç temini, çilingir temini, kiralık araba temini gibi sosyal alanlarda olduğunu, bu itibarla müvekkili ile davalı arasında 01.01.2009 tarihinde “Asistan Hizmet Sözleşmesi” imzalandığını, müvekkilinin bu sözleşme uyarınca davalıdan alacaklı olduğunu, bu alacağın tahsil edilememesi üzerine girişilen takibe davalının haksız olarak itiraz ettiğini, ancak daha sonra davalının müvekkili şirketin büyük hissedarı olan dava dışı şirketin yurtdışındaki banka hesabına dava konusu borçla ilgili 15.536,40 TL ödeme yapıldığını, bu ödemenin muhasebeleştirildiğini, itirazın haksız olduğunu ileri sürerek, itirazın iptali ile %20 tazminata karar verilmesini talep ve dava etmiştir.
 
 …
@@ -185,6 +209,8 @@ Hal böyle olunca, mahkemece konusunda uzman yeni bir bilirkişi heyeti oluştur
 SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/6307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117994100)
 
 Davacı vekili, davalı kooperatif tarafından davacıya isabet etmiş bulunan bağımsız bölümün tesliminin yapılmadığını, İstanbul 4.
 
@@ -206,6 +232,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 3. HD 2014/5760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88192400)
+
 Davalı cevap dilekçesi ile; davaya konu tutanağın düzenlendiği kuyunun sahibinin kendisi olmadığı halde hakkında tutanak düzenlendiğini, kaçak kullanımının olmadığını savunarak davanın reddini dilemiştir.
 
 Mahkemece; davanın kısmen kabulü ile, davacı tarafından davalı hakkında Ş.Urfa 1.icra müdürlüğünün 2008/6674 esas sayılı dosyasında yapılan takibe ilişkin olarak davalının takip konusu alacak miktarı üzerinden yaptığı itirazın 33 270,52 TL asıl alacak ve 823,44 - TL. işlemiş faize yönelik kısma ilişkin itirazın iptaline karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -223,6 +251,8 @@ Somut olayda, hükme esas alınan bilirkişi raporunda, kaçak tutanağının 25
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2014/5728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88186800)
 
 Davacılar vekili, müvekkilleri H. ve S..' ın çocuğu, diğer davacı Sedat'ın kardeşi olan 1993 doğumlu R. Y..'ın 4 Ekim 2009 tarihinde, Çermik İlçesi ...
 
@@ -245,6 +275,8 @@ Bu durumda, hükme esas alınan bilirkişi raporuna gerekçeleri de gözetilmek 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 23. HD 2014/5659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119270600)
 
 Davacılar vekili, müvekkillerinin ortağı olduğu davalı kooperatifin 10.05.2009 tarihinde yapılan genel kurulunun 11. maddesiyle alınan kararla müvekkillerince daha önce ödenen tapu masraflarının yeniden alınmasına karar verildiğini, kararın yasa ve anasözleşmeye aykırı olduğunu ileri sürerek, anılan maddenin iptaline karar verilmesini talep ve dava etmiştir.
 

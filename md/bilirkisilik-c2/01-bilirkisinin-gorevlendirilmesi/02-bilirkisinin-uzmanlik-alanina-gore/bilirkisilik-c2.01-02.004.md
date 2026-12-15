@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6873 E., 2021/5997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796480200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; Mahkemelerince yaptırılan bilirkişi incelemesi sonucunda düzenlenen rapor ile verilen ara kararına istinaden davalı idare tarafından yaptırılan ve dava dosyasına eklenen Hacettepe Üniversitesince düzenlenen bilirkişi raporlarının birlikte değerlendirilmesinden; davacının ilk ameliyatında batında yabancı cisim unutulduğuna ilişkin bulgunun bulunmadığı, dolayısıyla davalı idarenin hizmet kusurunun bulunmadığından davacının maddi ve manevi tazminat istemlerinin kabulüne hukuken olanak bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 10. D. 2019/6790 E., 2021/5854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748392400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olaya yönelik olarak Adli Tıp 2. İhtisas Kurulunca hazırlanan … tarih ve … sayılı rapor ile küçüğün iş gücü kayıp oranına yönelik olarak Adli Tıp 3.
 
 …
@@ -51,6 +55,8 @@ yapılan kalsiyum infüzyonuna bağlı olarak oluşup oluşmadığı, adı geçe
 Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2016/883 E., 2021/4319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718196300)
 
 Davalı idareler savunmalarında; 4737 sayılı Endüstri Bölgeleri Kanununa bağlı olarak çıkarılan 16/12/2004 tarih ve 25672 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Endüstri Bölgeleri Yönetmeliği gereğince işlem tesis edildiği, bu doğrultuda öncelikle Sakarya İli, Karasu İlçesinde bir Otomotiv İhtisas Endüstri Bölgesinin kurulmasının imkanları ve yapılabilirliğini analiz etmek amacıyla Bakanlık Sanayi Bölgeleri Genel Müdürlüğü uzmanlarınca “Karasu Otomotiv İhtisas Endüstri Bölgesi Fizibilite Raporu” hazırlandığı, Karasu Otomotiv İhtisas Endüstri Bölgesi yer seçimi etüt çalışmalarına başlanmasına karar verildiği, bunun üzerine Endüstri Bölgeleri Yönetmeliğinin 5. maddesinin 4. fıkrası kapsamında, 27-28/01/2015 tarihleri arasında Bakanlık teknik elemanları tarafından yerinde incelemeler gerçekleştirilerek Sakarya-Karasu Otomotiv İhtisas Endüstri Bölgesi Yer Seçimi etüt çalışması yapıldığı, Karasu Otomotiv İhtisas Endüstri Bölgesi Yer Seçimi sürecinin mevzuat hükümleri çerçevesinde titizlikle yürütüldüğü, bu amaçla yerinde yapılan çalışmalar neticesinde hazırlanan “Eşik Analizi Haritası” ve “Yer Seçimi Etüt Raporu”nun Sanayi Bölgeleri Genel Müdürlüğü makamına sunulduğu;
 Eşik Analizi Haritasının, Endüstri Bölgeleri Yönetmeliği’nin 7. maddesi çerçevesinde, Otomotiv İhtisas Endüstri Bölgesi yeri, kıyı kenar çizgisi, mevcut karayolu, inşaat halindeki Karasu-Kaynarca karayolu güzergahı, proje halindeki demiryolu hattı, iptal edilen Serbest Bölge sınırları, fay hatları, Acarlar Gölü Longozu Doğal Sit Alanı sınırları, Acarlar Gölü Sulak Alan Koruma Bölgesi Tampon Bölge sınırları, Özel Hüküm Bölgesi sınırları, enerji nakil hatları, trafo merkezi yeri, akarsu, mevcut Karasu Organize Sanayi Bölgesi yeri, sanayi alanları, yerleşim yerleri, Melen projesi içme suyu iletim hattı, ilçe sınırı, Karasu Belediyesi belediye sınırları gibi bölgelerin boyama usulüyle işaretlenerek 1/25.000 ölçekli topoğrafik haritalar kullanılmak suretiyle 1/25.000 ölçekli olarak hazırlandığı; Yer Seçimi Etüt Raporunun ise;
@@ -68,6 +74,8 @@ Bu durumda, gerek 4737 sayılı Endüstri Bölgeleri Kanunu gerekse 3218 sayıl�
 
 ## Danıştay 10. D. 2016/1891 E., 2021/2990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675840400)
+
 5271 Sayılı Ceza Muhakemesi Kanununun 63'üncü maddesinde,"1- Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına re'sen, Cumhuriyet savcısının, katılanın, vekilinin, şüphelinin veya sanığın, müdafiinin veya kanunî temsilcinin istemi üzerine karar verilebilir. Ancak hâkimlik mesleğinin gerektirdiği genel ve hukukî bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemez. (2) Bilirkişi atanması ve gerekçe gösterilerek sayısının birden çok olarak saptanması, hâkim veya mahkemeye aittir. Birden çok bilirkişi atanmasına ilişkin istemler reddedildiğinde de aynı biçimde karar verilir." hükmüne; 64'üncü maddesinde de, "(1) Bilirkişiler, il adlî yargı adalet komisyonları tarafından her yıl düzenlenen bir listede yer alan gerçek veya tüzel kişiler arasından seçilirler. Cumhuriyet savcıları ve hâkimler, yalnız bulundukları il bakımından yapılmış listelerden değil, diğer illerde oluşturulmuş listelerden de bilirkişi seçebilirler. Bu listelerin düzenlenmesine veya listelerde yer verilenlerin çıkarılmalarına ilişkin esas ve usuller, yönetmelikte gösterilir." hükmüne yer verilmiştir.
 
 5271 sayılı Yasanın belirtilen 64'üncü maddesi hükmüne dayanılarak, her yıl için il adli yargı ilk derece mahkemesi adalet komisyonları tarafından düzenlenecek olan bilirkişi listelerinin hazırlanmasında uzmanlık alanlarının belirlenmesini, başvurabilecek olanların niteliklerini, müracaat usulünü, değerlendirme esaslarını, listelerin oluşturulmasını ve gerekli durumlarda bu listelerde yer verilenlerin çıkarılma usul ve esaslarının, düzenlenmesi amacıyla dava konusu olan Ceza Muhakemesi Kanununa Göre İl Adli Yargı Adalet Komisyonlarınca Bilirkişi Listelerinin Düzenlenmesi Hakkında Yönetmelik yürürlüğe konulmuştur.
@@ -78,9 +86,13 @@ Bu durumda, gerek 4737 sayılı Endüstri Bölgeleri Kanunu gerekse 3218 sayıl�
 
 ## Danıştay 10. D. 2021/1293 E., 2021/1785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675294500)
+
 Bu durumda; davacının sigorta eksperi (motorlu araç değer kaybı, motorlu araç sigortaları, hasar tespiti) uzmanlık alanında İzmir Bilirkişilik Bölge Kurulu Listesine eklenmek için yaptığı başvurunun, alanında en az beş yıl fiilen çalıştığına dair belge bulunmadığından bahisle reddine ilişkin işleme karşı yaptığı itirazın reddine dair İzmir Bilirkişilik Bölge Kurulu Başkanlığının 08/03/2019 tarihli kararının iptali istemiyle açılan dava, 2577 sayılı Kanun'un 46. maddesinde sayılan davalar arasında yer almadığından, İzmir Bölge İdare Mahkemesince istinaf başvurusunun reddi yolunda verilen karar her ne kadar temyiz yolu açık olmak üzere verilmişse de kesin olup, temyizen incelenmesine hukuki olanak bulunmamaktadır.
 
 ## Danıştay 2. D. 2021/13705 E., 2021/353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666388300)
 
 Bu durumda Mahkemece; önceki dönem kullanımlarına ilişkin yargı kararlarının da dikkate alınması ve yeniden değerleme oranı kullanılmak suretiyle hesaplama yapılması sonucunda bir karar verilmesi gerekmekte olup, hesaplama konusunda uzman olmayan bilirkişi tarafından ve eksik inceleme ile hazırlanan bilirkişi raporu esas alınmak suretiyle davanın reddi yolunda verilen ... İdare Mahkemesi kararında hukuki isabet bulunmamaktadır.
 
@@ -89,6 +101,8 @@ Bu durumda Mahkemece; önceki dönem kullanımlarına ilişkin yargı kararları
 … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/11319 E., 2020/10958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630691300)
 
 İlk Derece Mahkemesi kararının özeti: Dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 25/10/2017 tarih ve E:2016/6996, K:2017/5573 sayılı kararı ile bozulması üzerine, bozma kararına uyularak dava konusu işlemin iptaline karar verilmiştir.
 
@@ -107,6 +121,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Yargıtay HGK 2023/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915545200)
+
 Bilirkişi raporunun serbestçe değerlendirilmesinde kastedilen; raporda ulaşılan sonuç hakkında taraflarca ileri sürülen iddiaların ispatına dair Kanun’da aranan düzeyde bir kanaatin oluşumu için hâkim tarafından yapılan muhakemedir. Ancak hâkim tarafından hukuka ve hakkaniyete uygun karar tesisinde gerekli olan kanaatin oluşumu için HMK’nın 282 nci maddesi çerçevesinde bilirkişi raporuna ilişkin olarak yapılacak değerlendirmenin, hukuki sınırlar içerisinde ve uyuşmazlık konusu somut vakıaya uygun niteliği haiz olması gerekir.
 
 Başka bir anlatımla; bilirkişinin uzmanlık alanı ve bilgisi, raporun mahkemece tanımlanan görev çerçevesinde düzenlenip raporda varılan sonucun somut olaya uygun ve anlaşılır olup olmadığı, raporun gerekçesi ve tutarlılığı gibi hususların bilirkişi raporunun değerlendirmesinde hâkim tarafından nazara alınması gerekmektedir (..., .../ Üçüncü, Sümeyye Hilal.: Bilirkişilik Kurumu ve Bilirkişi Raporunun Delil Değerine İlişkin Bazı Sorunlar, Hacettepe Üniversitesi Hukuk Fakültesi Dergisi, 2010, C. 10, S. 1, s. 372 vd.). Sözü edilen bu takdir hakkının kapsamı, hâkimin hukuki olmayan özel ve teknik bilgiye ilişkin konularda, doğrudan doğruya kendi yorumuna ve anlayışına göre hüküm verebileceği anlamına da gelmemektedir.
@@ -116,6 +132,8 @@ Başka bir anlatımla; bilirkişinin uzmanlık alanı ve bilgisi, raporun mahkem
 Konkordato talep eden vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794745500)
 
 Davacı vekili dava dilekçesinde; müvekkili tarafından davalılardan ... Sağlık Hizmetleri A.Ş.’nin asıl borçlu, diğer davalının ise kefil olduğu İstanbul 11.
 
@@ -132,6 +150,8 @@ Hukukçuların alanı dışında ayrı bir uzmanlığa sahip olduğunu belgelend
 Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470138600)
 
 Davalı vekili, ESOB tarafından fiyat tarifelerinde hizmetlerin asgari fiyatının belirlenebileceğini, serbest piyasa koşullarına göre fiyat belirleme hakkına sahip olduklarını, yıkıcı fiyat uygulamasının söz konusu olamayacağını, ayrıca müvekkilinin ESOB'ne değil Ticaret Odası üyesi olup, esnaf odalarının kararlarıyla bağlı olmadıklarını savunarak davanın reddini istemiştir.
 
@@ -154,6 +174,8 @@ Hâl böyle olunca, yerel mahkemece somut uyuşmazlığın sadece hâkimin hukuk
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay CGK 2016/288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325908700)
 
 5271 sayılı CYY’nın 64. maddesinin 4. fıkrasında ise yasaların belirli konularda görevlendirdiği resmi bilirkişilerin öncelikle atanacağı hükmüne yer verilip, 2659 sayılı Adli Tıp Kurumu Yasasının 23. maddesinde de; Fizik İhtisas dairesinin görevi 'Mahkemeler ile hakimlikler ve savcılıklar tarafından gönderilen silah, mermi, yazı (Grafolojik-daktiloskopik), fotoğraf, resim, imza, imza niteliğini taşıyan parmak izleri ile radyolojik, radyoizotop, klimatolojik, diğer fiziksel materyal ve olaylarla ilgili olarak incelemeler yaparak sonucunu bir raporla tespit etmek' şeklinde belirtilmiştir.
 
@@ -228,6 +250,8 @@ Somut olayda, karşı davalı tarafın sözleşmenin bu hükmüne göre taahhüt
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davacılar-birleşen davada davalılar vekilinin asıl ve birleşen davaya yönelik temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince asıl ve birleşen davada verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187883200)
 
 Davacı vekili; müvekkili şirketin, .. Büyükşehir Belediye Başkanlığının maliki olduğu .. İli, ..
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2016/14136 E., 2020/6352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648456700)
+
 Diğer taraftan, 5352 sayılı Adli Sicil Kanunu'nun 13/A maddesinde iade istemine konu hakkın ise, ceza mahkemelerinin Türk Ceza Kanunu'nun 53. maddesi uyarınca mahkumiyet kararına bağlı olarak yasakladığı haklar olmayıp; söz konusu mahkumiyet kararı nedeniyle yukarıda ayrıntısına yer verilen bazı özel kanunlardan kaynaklı kısıtlanan haklar olduğu açıktır.
 
 Bu durumda, daha önce Avukatlık Kanunun 5/1. maddesinin (a) bendi kapsamında mahkumiyet hükmü bulunan müdahil avukatın, Kanunun 135/5. ve 136/1. maddeleri uyarınca kesinleşmiş meslekten çıkarma cezası bulunduğundan, Kanunun 5/1. maddesinin (b) bendi yönünden ehliyetsizlik halinin devam ettiği, yargı merciince yasaklanmış hakların geri verilmesi kararının daha önce verilmiş olan meslekten çıkarma cezasını (kesinleşmiş disiplin cezasını) ortadan kaldırıcı mahiyette olmadığı, bununla birlikte müdahil avukat hakkında tesis edilen disiplin cezasından sonra, hakkında yeni bir hukuki durum yaratan yasaklanmış hakların geri verilmesi kararı verildiğinden, bu karar ile birlikte 2577 sayılı İdari Yargılama Usulü Kanunu'nun 10. maddesi kapsamında, daha önce hakkında verilmiş meslekten çıkarma cezasının kaldırılması için ilgili baroya başvuru yapılması halinde yetki ve usulde paralellik ilkesi uyarınca, işlemi tesis eden mercii tarafından (meslekten çıkarma cezası için Baro Disiplin Kurulu) yasaklanmış hakların geri verilmesi kurumunun düzenleniş şekli ve Kanun maddesinin gerekçesi de dikkate alınarak bir değerlendirme yapılacağı tabidir.
@@ -29,6 +31,8 @@ Bu durumda, daha önce Avukatlık Kanunun 5/1. maddesinin (a) bendi kapsamında 
 Danıştay dava daireleri ve İdari veya Vergi Dava Daireleri Kurulları tarafından verilen kararlar hakkında karar düzeltilmesi yoluna başvurulabilmesi 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesinde yazılı nedenlerin bulunmasına bağlıdır.
 
 ## Danıştay 8. D. 2017/6909 E., 2020/5950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643501600)
 
 O halde, bir kişinin işlediği suçtan dolayı verilen ceza mahkumiyetinin infazının tamamlanmasıyla birlikte yoksun kaldığı hak yoksunluklarının kendiliğinden kişiye avdet edeceği açık ise de, 1136 sayılı Kanunun 5/1. maddesinin (a) bendinde yapılan, "TCK'daki süreler geçirilmiş olsa bile" değişikliğinin, 5352 sayılı Kanuna 2006 yılında 13/A maddesinin eklenmesiyle getirilen yasaklanmış hakların geri verilmesi düzenlemesinden sonra 2008 yılında yapıldığı göz önüne alındığında, 1136 sayılı Kanunun 5/1. maddesinin (a) bendindeki "TCK'daki süreler geçirilmiş olsa bile" ifadesiyle maddede belirtilen suçlardan dolayı mahkumiyet halinde mesleğe süresiz olarak girilemeyeceği, ancak yasaklanmış hakların iadesi kararı alınması durumunda madde hükmünde düzenlenen ehliyetsizliğin ortadan kalkacağı anlaşılmaktadır.
 
@@ -39,6 +43,8 @@ Ancak, daha önce Avukatlık Kanunun 5/1. maddesinin (a) bendi kapsamında mahku
 Davalı yanında davaya katılan tarafından 21/12/2017 havale tarihli ek beyan dilekçesi ekinde dosyaya sunulan bilgi ve belgelere göre, … Bölge İdare Mahkemesi ... İdari Dava Dairesinin yukarıda yer verilen istinaf başvurusunun kabulü ile dava konusu işlemin iptaline ilişkin kararı sonrasında anılan yargı kararının uygulanması mahiyetinde Türkiye Barolar Birliği Disiplin Kurulu'nun … tarih ve E:… K:… sayılı kararı ile … Barosu Disiplin Kurulu'nun … tarih ve E:… K:… sayılı müdahil avukatın meslekten çıkarma cezasıyla cezalandırılmasına ilişkin kararının kaldırılmasına karar verildiği ve anılan kararın Adalet Bakanlığı'nın … Olur tarihli ve … sayılı kararı ile onaylandığı anlaşılmaktadır.
 
 ## Danıştay 8. D. 2010/7980 E., 2010/6465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18463100)
 
 Barosuna kayıtlı serbest avukat olarak çalışan davacının kınama cezası ile cezalandırılmasına ilişkin 15/7/2009 gün ve …
 
@@ -71,6 +77,8 @@ Disiplin Kurulunun kararı olduğu ileri sürülerek 2577 sayılı Yasanın 49. 
 İdare Mahkemesince verilen kararın dayandığı gerekçe usul ve yasaya uygun olup, bozulmasını gerektiren bir neden bulunmadığından, temyiz isteminin reddi ile anılan kararın onanmasına ve yargılama giderlerinin temyiz isteminde bulunan üzerinde bırakılmasına 06.12.2010 gününde oybirliği ile karar verildi.
 
 ## Danıştay 1. D. 2008/721 E., 2008/800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18366500)
 
 Öte yandan, 1136 sayılı Avukatlık Kanununun 2 nci maddesinin 3 üncü fıkrasında; yargı organları, emniyet makamları, diğer kamu kurum ve kuruluşları ile kamu iktisadi teşebbüsleri, özel ve kamuya ait bankalar, noterler, sigorta şirketleri ve vakıfların avukatlara görevlerinin yerine getirilmesinde yardımcı olmak zorunda oldukları, kanunlarındaki özel hükümler saklı kalmak kaydıyla, bu kurumların avukatın gerek duyduğu bilgi ve belgeleri incelemesine sunmakla yükümlü oldukları, bu belgelerden örnek alınması vekaletname ibrazına bağlı olduğu ve derdest davalarda müzekkerelerin duruşma günü beklenmeksizin mahkemeden alınabileceği hükme bağlanmak suretiyle de avukatlık görevinin yerine getirilmesi bakımından gereken bilgi ve belgelerin avukatlara verilmesinin bir zorunluluk olduğu kuralına ver verilmiştir.
 
@@ -131,6 +139,8 @@ ehliyetli olan şahsın avukat olmakla birlikte vekalet vermediği avukat taraf�
 
 ## Danıştay 8. D. 2003/5800 E., 2004/2229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17924800)
+
 1136 sayılı Avukatlık Yasasının 34. maddesinde; avukatların; yüklendikleri görevleri, bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve ... Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlü oldukları kuralına yer verilmiş, 134. maddesinde ise, avukatlık onuruna, düzen ve gelenekleri ile kurallarına uymayan veya görevlerinin gerektirdiği dürüstlüğe uygun şekilde davranmayanlar hakkında bu Yasada yazılı disiplin cezalarının uygulanacağı kurala bağlanmıştır.
 
 Öte yandan anılan Yasanın 140. maddesinin 1. fıkrasında, avukat hakkında başlamış olan ceza kovuşturmasının, disiplin işlem ve kararlarının uygulanmasına engel olmayacağı, 2. fıkrasında; disiplin işlem ve kararına konu teşkil edecek bir eylemde bulunmuş olan avukat hakkında aynı eylemlerden dolayı ceza mahkemesinde dava açılmış ise, avukat hakkında disiplin kovuşturmasının, ceza davasının sonuna kadar bekletileceği, 3. fıkrasında da, eylemin işlenmemiş veya sanığı tarafından yapılmamış olması sebebiyle beraat hali müstesna, beraatle sonuçlanmamış bir ceza davasının konusuna giren eylemlerden dolayı disiplin kovuşturması yapılmasının, o eylemin ceza kanunları hükümlerinden ayrı olarak başlı başına disiplin kovuşturmasını gerektirir mahiyette olmasına bağlı olduğu belirtilmiştir.
@@ -142,6 +152,8 @@ Aynı Yasanın 142/1. maddesinde ise; "Baro yönetim kurulunun, disiplin kovuşt
 Açıklanan nedenlerle, ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 2003/1961 E., 2003/3967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17993300)
 
 Avukatlık Kanununun 74/3.maddesinde Baro Yönetim Kurullarının bu maddeye dayanarak verdiği kararlara karşı avukat, kararın kendisine tebliğ tarihinden itibaren 15 gün içinde ... Barolar Birliğine itiraz edebibir hükmü yer almıştır.
 
@@ -185,6 +197,8 @@ Açıklanan nedenlerle ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 1998/6818 E., 2000/4887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17748400)
+
 1136 sayıl Avukatlık Yasasının Avukatlığa Kabulde Engeller Başlıklı 5.maddesinde, aşağıda yazılı durumlardan birinin varlığı halinde, avukatlık mesleğine kabul istemi reddolunur. a)Kesinleşmiş bir kararla yüz kızartıcı bir suçtan veya ağır hapsi gerektiren bir cürümden mutlak olarak yahut kasdi bir cürümden bir sene veya daha ziyade hapis cezası ile hüküm giymek, b)Kesinleşmiş bir disiplin kararı sonucunda hakim,memur veya avukat niteliğini kaybetmiş olmak, c)Avukatlaık mesleğine yaraşmayacak tutum ve davranışları çevresince bilinmiş olmak.
 
 …
@@ -198,6 +212,8 @@ Dosyanın incelenmesinden, … Barosuna kayıtlı avukat olan … 'in, sahtecili
 Açıklanan nedenlerle, … İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 1995/1883 E., 1997/579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18273100)
 
 Uyuşmazlık, Avukat olan davacıya Avukatlık Yasasının 55. ve Meslek Kurallarının 7. ve 8. Maddelerini ihlal ettiği nedeniyle Avukatlık Yasasının 135/3. maddesi uyarınca … lira para cezası ile cezalandırılmasına ilişkin … Barosu Disiplin kurulunun kararından doğmuştur.
 
@@ -215,9 +231,13 @@ Açıklanan nedenlerle ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 1. D. 1990/30 E., 1990/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18069600)
+
 Öte yandan, 1136 sayılı Avukatlık Kanununun 1.maddesi gereğince avukatlık hizmetleri de kamu hizmetlerinden sayılmakta, aynı Yasanın 43.maddesi hükmü gereğince avukatların büro kurmaları zorunlu olup büroların nitelikleri ise barolarca belirlenmektedir. Barolar ise büroların niteliklerini yönetmeliklerle belirlenmekte bu niteliğe uygun bulunmayan büro sahiplerine ise disiplin cezası uygulanmaktadırlar. Bu itibarla avukatlık bürolarının gerek niteliklerinin belirlenmesinde gerekse açılışlarında belediyelerce yapılan herhangi bir hizmet bulunmamaktadır.
 
 ## Yargıtay HGK 2021/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686648400)
 
 4\.
 
@@ -237,6 +257,8 @@ hareket edeceği, yazılı alınmayan talimatların geçersiz olduğu düzenlenm
 
 ## Yargıtay 4. HD 2025/15046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188636900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin avukatlık mesleğini icra ettiğini, .. Şirketi aleyhine Mersin 7. İcra Müdürlüğünün 2006/2728 Esas sayılı takip dosyası ile ilamlı icra takip başlattığını, söz konusu ilamda faiz olmamasına rağmen faiz talep ettiğini, bu nedenle davalı ...
 
 …
@@ -253,6 +275,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan Bölge Adl
 
 ## Yargıtay 3. HD 2024/4235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107980200)
+
 Davacı vekili; müvekkilinin davalı avukata vekalet verdiğini, dava açma masraflarını ve vekalet ücretlerini ödediğini, ancak Edirne İdare Mahkemesinin 2007/460 E. ve 2008/241 E. sayılı dava dosyalarında Mahkemece, masraf istenilmesine rağmen davalının masrafı ödemediği gibi bu durumu kendisine bildirmediğini, davaların açılmamış sayılmasına karar verildiğini, ilgili kararların davalı tarafından temyiz edilmediğini, memuriyetten çıkarma cezasının kesinleştiğini, bu davalarla ilgili bağlantılı ceza davalarından beraat ettiğini, davalının görevini kötüye kullanması ve ihmali davranışı nedeniyle devlet memurluğundan atıldığı gibi emeklilik haklarından da yoksun kaldığını, 15.08.2013 tarihinde davalıyı azlettiğini ileri sürerek 150.000,00 TL manevi tazminat ile, fazlaya ilişkin hakları saklı kalmak kaydıyla 30.000,00 TL yoksun kalınan maaş, 10.000,00 TL emekli ikramiyesi olmak üzere toplamda 40.000,00 TL maddi tazminatın davalıdan faizi ile birlikte tahsilini talep etmiştir.
 
 …
@@ -268,6 +292,8 @@ Dava, kusuru sebebiyle avukatına karşı açılan maddi manevi tazminat istemin
 Karar düzeltme yoluyla incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, davacı hakkında 16.03.2007 tarihinde verilmiş ve davacıya tebliğ edilmiş başka bir memuriyetten çıkarma disiplin cezasının bulunduğunun anlaşılmasına göre, davacı vekilinin karar düzeltme isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2024/3802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114259600)
 
 Davacı vekili; davalı idare ile 08.01.2014 tarihine kadar açılmış ve devam eden dava ve icra davalarının takip edilmesi için doğrudan temin usulüyle 08.01.2014 tarihli avukatlık hizmet sözleşmesi imzalandığını, sözleşmenin 14.01.2015 tarihinde sona erdiğini ve vekillik görevinden azledildiği tarihe kadar tamamı kendisine ait olan Mahkeme ve İcra Daireleri tarafından hükmedilen avukatlık ücretinin ve ayrıca azledildiği tarihe kadar devam eden dava ve icra takipleri henüz devam ettiği için avukatlık ücretlerinin tahsil imkanı kalmadığını, davalı idareden yazı ile talep edilen vekalet ücretinin kendisine yazı ile bildirilmesine rağmen aradan bir yıldan fazla zaman geçmesine rağmen sözleşmeden doğan avukatlık ücretlerinin ödenmediğini ileri sürerek; davalı idareden vekaletiyle üstlendiği dava ve icra takip dosyalarından, karşı taraftan tahsiline hükmedilen ve tahsil edilmeyen avukatlık ücretleri, dava ve icra takipleri devam ettiği için henüz sonuçlanmayan ve karşı tarafa henüz yüklenmemiş ancak haksız azil ile takip ve sonuçlandırma imkanı kalmayan vekalet ücretlerinin, ihale ve sözleşme kapsamı dışında kalan dava ve icra dosyaları nedeni ile ödenmesi gereken avukatlık ücretlerinin,
 yıl içinde yüklenen dava ve işlerin avukatlık asgari ücret tarifesine göre hesaplanacak avukatlık ücretlerinin, Avukatlık Hizmet Sözleşmesinin toplam götürü bedelini aşan kısmı nedeni ile avukatlık ücretleri olmak üzere fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000,00 TL' nin davalı idarenin temerrüde düştüğü 15.01.2015 tarihinden itibaren hesaplanacak faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
@@ -286,6 +312,8 @@ Derece Mahkemelerince hükme esas alınan 05.12.2022 tarihli bilirkişi raporund
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021663000)
 
 Davacı vekili, müvekkilinin davalı avukata dava açması ve açılan davalarda kendisini temsil etmesi için vekalet verdiğini, dava açma masraflarını ve vekalet ücretlerini ödediği halde Edirne İdare Mahkemesi'nin 2007/460 Esas sayılı dosyası ve aynı mahkemenin 2008/241 Esas sayılı dosyası ile açılan davalarda mahkemece, masraf istenilmesine rağmen davalının masrafı ödemediği gibi bu durumu kendisine bildirmediğini ve davaların açılmamış sayılmasına karar verildiğini ve ilgili kararların davalı tarafından temyiz edilmediğini, memuriyetten çıkarma cezasının kesinleştiğini, bu davalarla ilgili bağlantılı ceza davalarından beraat ettiğini, davalının görevini kötüye kullanması ve ihmali davranışı nedeniyle devlet memurluğundan atıldığı gibi emeklilik haklarından da yoksun kaldığını, Zeytinburnu 3.
 

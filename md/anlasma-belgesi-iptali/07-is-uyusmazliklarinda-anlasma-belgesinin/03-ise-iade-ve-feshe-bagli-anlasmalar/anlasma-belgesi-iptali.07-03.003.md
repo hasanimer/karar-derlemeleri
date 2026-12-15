@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/16 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120256000)
+
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 12.02.2011 tarihinde alt işverenler nezdinde elektrik arıza işinde çalışmaya başladığını, sözleşmenin müvekkili tarafından haklı nedenlerle feshedildiğini ileri sürerek kıdem tazminatı ile fazla çalışma, ulusal bayram genel tatil, yıllık izin, asgari geçim indirimi alacaklarının davalı ...'tan tahsilini, birleşen dava dilekçesinde ise; birleşen davanın davalıları ile davacı arasında düzenlenmiş olan 15.02.2019 tarihli ihtiyari arabuluculuk tutanağının iptalini talep etmiştir.
 
 …
@@ -44,6 +46,8 @@ Hiç kuşkusuz anlaşma tutanağının iptalinin istendiği tarihtir. Peki bu ta
 
 ## Yargıtay 9. HD 2024/14790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098796800)
+
 Dosya kapsamına göre; işe iade ve ihtiyari arabuluculuk tutanağının iptali talepli davada, ihtiyari arabuluculuk tutanağının iptali talebinin teftik edildiği ve yargılamasına eldeki davada devam edildiği görülmekle tek başına ihtiyari arabuluculuk tutanağının iptali talebi hakkında verilen kararın kesin olduğundan söz edilemeyeceğinden temyizinin olanaklı bulunduğu kabul edilmelidir. Bu durumda temyiz dilekçesinin reddine ilişkin ek kararın hatalı olduğu anlaşılmakla; 26.07.2024 tarihli ek kararın bozularak ortadan kaldırılması gerekir.
 
 …
@@ -52,6 +56,8 @@ Mahkemece yapılan yargılamada söz konusu taleplerin iki ayrı davanın konusu
 
 ## Yargıtay 9. HD 2024/11528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101664300)
+
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı 14.12.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; İlk Derece Mahkemece davacının iptalini istediği 14.12.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın reddine karar verilmiştir. Davacı vekilinin istinaf başvurusu ise Bölge Adliye Mahkemesi tarafından esastan reddedilmiştir.
 
 …
@@ -59,6 +65,8 @@ Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı 14.12.2021 tarihli iht
 Tüm bu değerlendirmeler karşısında 6325 sayılı Kanun'un 18 inci maddesinin beşinci fıkrasındaki açık hüküm ve 7036 sayılı Kanun'un 3 üncü maddesi birlikte değerlendirildiğinde arabuluculuk anlaşma tutanağına bağlanan konularda sahtecilik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kişilerin arabuluculuk tutanağının iptalini talep edebilecekleri, arabuluculuk anlaşma tutanağının iptali ile buna bağlı olarak işe iade veya alacak talepli iki davanın usul ekonomisi gözetilerek birlikte açılabileceği ancak her iki talebin ayrı ayrı dava niteliğinde görülmesi gerektiği açıktır. Bu nedenle arabuluculuk tutanağının iptaline ilişkin dava tek başına dava konusu edildiğinde temyiz mümkün iken işe iade talepli dava ile birlikte görülmesinde ön sorun kabulü ile verilen kararın temyizinde temyiz yolu açık olmadığı için ret kararı verilmesinin hukuka uygun olmadığı …
 
 ## Yargıtay 9. HD 2024/11526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089303900)
 
 10.2017 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 8 inci maddesinin birinci fıkrasının (a) bendi gereğince 4857 sayılı İş Kanunu'nun (4857 sayılı Kanun) 20 nci maddesi uyarınca açılan fesih bildirimine itiraz davalarında verilen kararlar hakkında temyiz yoluna başvurulamaz. Aynı Kanun'un geçici 1 inci maddesinin dördüncü fıkrasında da ilk derece mahkemeleri tarafından bu Kanun'un yürürlüğe girdiği tarihten önce verilen kararların karar tarihindeki kanun yoluna ilişkin hükümlere tâbi olduğu hususu düzenlenmiştir. Belirtilen düzenlemeler uyarınca ilk derece mahkemelerinden 25.10.2017 tarihinden sonra verilen işe iade davalarındaki kararlar hakkında bölge adliye mahkemesi kararları kesindir, bu kararlara karşı temyiz yoluna başvurulamaz.
 
@@ -72,6 +80,8 @@ Tüm bu değerlendirmeler karşısında 6325 sayılı Kanun'un 18 inci maddesini
 
 ## Yargıtay 9. HD 2024/10897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073172200)
+
 10.2017 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 8 inci maddesinin birinci fıkrasının (a) bendi gereğince 4857 sayılı İş Kanunu'nun 20 nci maddesi uyarınca açılan fesih bildirimine itiraz davalarında verilen kararlar hakkında temyiz yoluna başvurulamaz. Aynı Kanun'un geçici 1 inci maddesinin dördüncü fıkrasında da ilk derece mahkemeleri tarafından bu Kanun'un yürürlüğe girdiği tarihten önce verilen kararların karar tarihindeki kanun yoluna ilişkin hükümlere tâbi olduğu hususu düzenlenmiştir. Belirtilen düzenlemeler uyarınca ilk derece mahkemelerinden 25.10.2017 tarihinden sonra verilen işe iade davalarındaki kararlar hakkında bölge adliye mahkemesi kararları kesindir, bu kararlara karşı temyiz yoluna başvurulamaz.
 
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı 15.02.2022 tarihli ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; Mahkemece davacının iptalini istediği 15.02.2022 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın kabulüne karar verilmiştir.
@@ -79,6 +89,8 @@ Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı 15.02.2022 tarihli iht
 Bu durumda kararın kesin olup olmadığının tespiti bakımından, dava konusu asıl talep hakkında verilecek kararın temyizi kabil olup olmadığının dikkate alınması gerekmektedir.
 
 ## Yargıtay 9. HD 2024/10645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071289100)
 
 Davacı vekili asıl dava dilekçesinde; davacının, davalı işyerinde resepsiyon görevlisi olarak 02.01.2018 tarihinden iş sözleşmesinin haksız olarak feshedildiği 19.12.2022 tarihine kadar çalıştığını, müvekkilin iş sözleşmesinin oldu bittiye getirilmek suretiyle ve planlı bir şekilde otele davet edilen bir arabulucu aracı kılınarak işverenin talepleri doğrultusunda düzenlenen arabuluculuk tutanağı ile feshedildiğini, iş sözleşmesini sonlandırma işleminin müvekkilinin gerçek iradesini yansıtmadığını ileri sürerek iş sözleşmesinin feshini içeren ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -102,6 +114,8 @@ Anlaşma belgesinin geçersizliğinin tespiti işe iade davasında ön sorun ola
 
 ## Yargıtay 9. HD 2024/8858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053603000)
+
 Davacı vekili dava dilekçesinde; davalı tarafın işlettiği ... Tır Parkında müvekkili ile birlikte toplam 16 işçinin çalışması devam ederken davalı işverence tüm işçilere işten çıkarılma tehdidi altında 08.12.2020 tarihinde arabuluculuk anlaşma belgeleri imzalatılıp 23 gün geçtikten sonrada davalı işveren tarafından tır parkındaki tüm çalışanların tek taraflı olarak işlerine son verildiğini, ileri sürerek müvekkili ile birlikte çalışan işçilerin işten çıkarılma tehdidi ve işveren kontrolü altında arabuluculuk sürecindeki iradilik ilkesi bertaraf edilerek imzalatılan 08.12.2020 tarihli arabuluculuk anlaşma belgesinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -123,6 +137,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; s
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2024/1639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045110500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğüne (İSKİ) ait işyerinde, alt işveren davalı Şirket nezdinde çalıştığını, hizmet alım sözleşmesinin süresinin bitmesi nedeniyle işten çıkartıldığını, tutanağı imzalamaz ise İSKİ bünyesinde yeni alt işveren işçisi olarak çalıştırılmayacağı baskısıyla, iradesi sakatlanarak arabuluculuk tutanağı imzalattırıldığını, davalının yüz işçiye aynı anda davalı Şirkete ait işyerindeki tutanak içeriğini okuma ve müzakere yapma olanağı tanınmadan arabuluculuk görüşmesi gerçekleştirdiğini, tutanak içeriği incelendiğinde de görüleceği üzere maktu şekilde hazırlandığını, tutanak içeriğinin çelişkili ve doğmayan haklardan feragat edilmesi şeklinde kanun aykırı olduğu, davacı müvekkilinin herhangi bir başvurusu olmamasına rağmen başvuranın davacı işçi olduğunun belirtildiği, müvekkilinin hiçbir şekilde arabuluculuğa başvurmadığını, arabuluculuk sürecini davalı Şirketin organize ettiğini ileri sürerek 01.12.2020 tarihli, 2020/173709 numaralı ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -147,6 +163,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2024/763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997040000)
+
 10.2017 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7036 ... ... Mahkemeleri Kanunu'nun (7036 ... Kanun) 8 inci maddesinin birinci fıkrasının (a) bendi gereğince 4857 ... ... Kanunu'nun 20 nci maddesi uyarınca açılan fesih bildirimine itiraz davalarında verilen kararlar hakkında temyiz yoluna başvurulamaz. Aynı Kanun'un geçici 1 inci maddesinin dördüncü fıkrasında da ilk derece mahkemeleri tarafından bu Kanun'un yürürlüğe girdiği tarihten önce verilen kararların karar tarihindeki kanun yoluna ilişkin hükümlere tâbi olduğu hususu düzenlenmiştir. Belirtilen düzenlemeler uyarınca ilk derece mahkemelerinden 25.10.2017 tarihinden sonra verilen işe iade davalarındaki kararlar hakkında bölge adliye mahkemesi kararları kesindir, bu kararlara karşı temyiz yoluna başvurulamaz.
 
 Somut uyuşmazlıkta, ... sözleşmesi feshedilen davacı 09.02.2022 tarihli ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; Mahkemece davacının iptalini istediği 09.02.2022 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın reddine karar verilmiştir.
@@ -155,6 +173,8 @@ Bu durumda kararın kesin olup olmadığının tespiti bakımından, dava konusu
 
 ## Yargıtay 9. HD 2023/16308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993286600)
+
 10.2017 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7036 sayılı ... Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 8 inci maddesinin birinci fıkrasının (a) bendi gereğince 4857 sayılı ... Kanunu'nun 20 nci maddesi uyarınca açılan fesih bildirimine itiraz davalarında verilen kararlar hakkında temyiz yoluna başvurulamaz. Aynı Kanun'un geçici 1 inci maddesinin dördüncü fıkrasında da ilk derece mahkemeleri tarafından bu Kanun'un yürürlüğe girdiği tarihten önce verilen kararların karar tarihindeki kanun yoluna ilişkin hükümlere tâbi olduğu hususu düzenlenmiştir. Belirtilen düzenlemeler uyarınca ilk derece mahkemelerinden 25.10.2017 tarihinden sonra verilen işe iade davalarındaki kararlar hakkında bölge adliye mahkemesi kararları kesindir, bu kararlara karşı temyiz yoluna başvurulamaz.
 
 Somut uyuşmazlıkta, ... sözleşmesi feshedilen davacı 09.09.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; Mahkemece, davacının iptalini istediği 09.09.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın reddine karar verilmiştir.
@@ -162,6 +182,8 @@ Somut uyuşmazlıkta, ... sözleşmesi feshedilen davacı 09.09.2021 tarihli iht
 Bu durumda kararın kesin olup olmadığının tespiti bakımından, dava konusu asıl talep hakkında verilecek kararın temyizi kabil olup olmadığının dikkate alınması gerekmektedir.
 
 ## Yargıtay 9. HD 2023/12330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984930700)
 
 Davalı vekili cevap dilekçesinde; müvekkilinin davacı Şirketin eski çalışanı olduğunu, karşı taraf ile yapılan arabuluculuk müzakereleri sonucunda 01.10.2021 tarihli arabuluculuk anlaşma tutanağının imzalandığını, anlaşma belgesinde "Taraflar yürütülen müzakereler sonucunda, muaccel olmuş alacaklar konusunda uzlaşmış olup işçi alacaklarının anlaşılan tutarının yukarıda belirtilen tarihlerde ve miktarlarda ödenmesi karşılığında, hiçbir hak ve alacağı kalmadığından birbirlerine karşı herhangi bir dava açmayacakları konusunda mutabık kalmışlardır" ibaresinin bulunduğunu, arabuluculuk faaliyeti sonrası anlaşmaya varılması hâlinde üzerinde anlaşılan hususlarla ilgili olarak daha sonra dava açılamayacağını, davacının maddi hata iddiasının dinlenemez olduğunu, müvekkilinin işe iade davasından, buna ilişkin ve diğer tüm haklarından vazgeçerek söz konusu anlaşmayı imzaladığını, müvekkilinin, davacı Şirketin vekil ile temsil edildiği bir toplantıya davacı tarafın çağrısı ile katıldığını, herhangi bir aldatma, hile veya baskı unsurunun söz konusu olmadığını savunarak davanın reddini istemiştir.
 
@@ -180,6 +202,8 @@ inci maddesinin beşinci fıkrasında anlaşılan hususlarda taraflarca dava aç
 Anlaşma belgesinin iptaline ilişkin bu dava ile sözleşmenin geçersizliğinin tespitine karar verildiğinde …
 
 ## Yargıtay 9. HD 2023/11628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940839200)
 
 Davacı asıl dava dilekçesinde; davalı işveren tarafından haksız ve kötüniyetli olarak işten çıkarıldığını, işten çıkış kodunun Kuruma Kod 50 olarak bildirildiğini, bu kodun düzeltilmesi için itiraz edince işten çıkarılma kodunun Kod 49'a çevrildiğini, bildirilen kodun açıklamasının ... bulmak için mağduriyetine sebebiyet verdiğini belirterek işten çıkarılma kodunun mevcut duruma uygun olarak düzeltilmesine karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/7160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555988800)
+
 Davacı vekili, müvekkilinin davalı kooperatife üye olarak ödemelerini zamanında yaptığını, daha sonra kooperatif ortaklığından istifa ettiğini ve bu durumu 15.06.2009 tarihli ihtar ile kooperatife bildirdiğini, davacının yerine 07.07.2009 tarihinde yeni ortak alındığını, davacının açtığı alacak davasında 07.07.2009 tarihi itibariyle toplam 27.595,56 TL alacağının bulunduğunun tespit edildiğini, mahkemece yapılan yargılama sonucunda 10.000,00 TL'nin 07.07.2009 tarihinden itibaren faizi ile birlikte tahsiline karar verildiğini, kararın kesinleştiğini, mahkemece tespit edilen kalan bedelin tahsili için davalı aleyhine ilamsız icra takibi başlatıldığını, davalının borca haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini ve % 40 icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacının kooperatif ortaklığından 15.06.2009 tarihinde istifa ederek ayrıldığını, davacının yatırmış olduğu paralar toplamının 27.595,56 TL olduğunu, ancak davacının istifa ettiği tarihine kadar ödemediği parasal yükümlülükler için kooperatife 15.708,66 TL faiz borcu biriktiğini, davacının yatırmış olduğu paralardan birikmiş olan faiz borcu mahsup edildiğinde net 11.886,90 TL alacağının kaldığını, bu paranın da 10.000,00 TL'lık kısmının Mahkeme'nin 2009/427 Esas sayılı dosyasında hüküm altına alındığını, davacının 1.886,90 TL anapara alacağının kaldığını, işlemiş faizinin 314,52 TL olduğunu, bu nedenle takip ile talep edilen anaparanın 15.708,66 TL ve faizin 2.619,54 TL'lik kısmına itiraz etmek zorunda kaldıklarını savunarak, davanın davanın reddi ile % 40 kötüniyet tazminatının tahsilini talep etmiştir.
@@ -35,6 +37,8 @@ Mahkemece, iddia, savunma, tüm dosya kapsamı ve benimsenen bilirkişi raporuna
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/6683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554593800)
 
 Davacı vekili, davalı kooperatifin üyesi olan müvekkillerinin 26.08.2007 tarihinde ölen murisi...'in 27.07.2007 tarih ve 90 sayılı yönetim kurulu kararı ile ortaklıktan ihraç edildiğini, ancak kooperatife ödediği 19.265,25 TL'nin müvekkillerine iade edilmediğini ileri sürerek, 15.05.2008 tarihinde muaccel hale gelen alacağın yasal faizi ile birlikte tahsilini talep ve dava etmiştir.
 
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle, davalı vekilinin di
 
 ## Yargıtay 23. HD 2012/5530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550618400)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, üyeliği boyunca aidatlarını düzenli olarak ödediğini, 12.09.2005 tarihinde kooperatif yönetimine yazılı olarak başvuruda bulunarak ekonomik sıkıntılar nedeniyle kooperatiften ayrılmak istediğini bildirip, ödemelerin iadesini talep ettiğini ancak davalı kooperatifin genel kurul kararı ile ödemelerin 3 yıl ertelendiğini belirterek ödeme yapmadığını, 3 yıl geçmiş olmasına rağmen herhangi bir ödeme yapılmaması nedeniyle davalı kooperatif aleyhine 8.240,00 TL asıl alacağın icra takibi başlatıldığını, davalının takibe haksız olarak itirazda bulunduğunu ileri sürerek, itirazın iptalini ve %40 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının alacağı muaccel olmadan takip başlattığını, alacağın miktarı belirlenirken genel giderlerin yapılan aidat ödemelerden düşülmesi gerektiğini savunarak, davanın reddini istemiştir.
@@ -63,6 +69,8 @@ Bu itibarla öncelikle davacıdan Kooperatifler Kanunu'nun 13. ve anasözleşmen
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/4097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541309800)
 
 Davacı vekili, davalı kooperatifin üyesi olan davacının kooperatif hissesinin bilgisi dışında önce davalı ...'e satıldığını, bu davalının da diğer davalı ...'e devrettiğini, davalılar arasındaki satış ve devirlerin muvazaalı olduğunu ileri sürerek, davalı ... adına olan tapu kaydının iptali ile davacı adına tapuya tescilini, bu mümkün olmadığı takdirde 7.500,00 TL alacağın faiziyle birlikte davalılardan tahsilini, talep ve dava etmiştir.
 
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda (1) Nolu bentte açıklanan nedenlerle, davacı vekilinin tüm
 
 ## Yargıtay 23. HD 2011/2963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690968300)
+
 Davacı vekili, müvekilinin davalı kooperatifin başkanlığını yaptığı süre içinde, Proje ve Mesleki Kontrollük Hizmetleri Sözleşmesi gereği TUS ücreti ile kooperatif üyeliğinden ayrılması nedeniyle ödediği aidattan doğan alacaklarının bulunduğunu, bu alacakların tahsili için başlattığı icra takibine davalı kooperatifçe itiraz edildiğini ileri sürerek, itirazın iptaliyle %40 icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacının hem projeyi çizen, hem uygulayan, hem de denetleyen olmasının kanuna uygun olmadığını, kooperatifi zarara uğratmak için sonradan belge düzenlendiğini, birikmiş aidat alacakları konusunda genel kurulunca alınmış iki yıllık erteleme kararı bulunduğunu savunarak, davanın reddini istemiştir.
@@ -94,6 +104,8 @@ Kooperatif genel kurullarında belirlenen aidat miktarları tüm ortaklar için 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin tüm davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/2753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685127400)
 
 Davacı vekili, müvekkili ile eşinin, davalı kooperatife ayrı ayrı üye olduklarını ve aidatlarını ödediklerini, 30.04.2003 tarihinde eşi Günay Türk'ün kooperatiften istifa ettiğini, ödemiş olduğu aidatların kendisine aktarılmasını talep ettiğini, davalı kooperatifin bunu kabul ettiğini; bazı usulsüz işlemler için davalı kooperatife ihtarname çektiğini, davalı kooperatifin de kendisi hakkında icra takibi yaptığını, bunun üzerine 07.12.2004 tarihinde kooperatiften istifa etmesine rağmen, ödediği aidatların kendisine iade edilmediğini ileri sürerek, 40.000,00 TL' nin davalıdan alınarak kendisine verilmesini talep ve dava etmiştir.
 
@@ -112,6 +124,8 @@ Dosya arasında mevcut başka bir davaya ilişkin olarak verilen bilirkişi rapo
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/1737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558891200)
 
 Davacı vekili, müvekkilinin davalı kooperatif ile iş ilişkisi nedeniyle kooperatifin üyesi haline geldiğini, davalı kooperatifin müvekkiline önce parasal yükümlülüklerini yerine getirmesi için ihraç ihtarlı ihtarname gönderdiğini, daha sonra müvekkilinin üye oluşu esnasında yönetim kurulu imzalarının eksik olduğu gerekçesiyle üyeliğinin kabul edilmediği yolunda ihtarname gönderildiğini, müvekkilinin kooperatife ait dairelerin kapılarını yapıp kapı kasalarını taktığını, bir bloğun dış cephe boyasını yaptığını, davalı kooperatifin kapıların takılmasını engellediğini, bu sebeple zarara uğradığını, üyeliğinin doğmamış kabul edilmesi nedeniyle davalı kooperatifin sebepsiz zenginleştiğini, boya işinin bedelinin ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 10.050,00 TL kooperatif üyeliğinden doğan alacak, 1.000,00 TL kapılar ve bina dış cephe boyasından olan alacak olmak üzere toplam 11.050,00 TL' nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesi talep ve dava edilmiştir.
 
@@ -133,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2011/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687315900)
+
 Davacı vekili, müvekkili şirket ile davalı kooperatif arasında iş ve belirli bir bedel karşılığında daire satış anlaşmasının imzalandığını, müvekkilinin kooperatif üyeliğine kabul edildiğini, davalının davacı şirketin ortağı olan ...’yi üye olarak görüp, ihraç kararı aldığını, ...'nin davalı kooperatif aleyhine çıkma payının tahsili için başlattığı icra takibinde çıkarılan ödeme emrine davalı kooperatifin; ...'nin kooperatif ortağı olmadığı, kooperatif ortağının ... Ür. San. ve Tic.
 
 …
@@ -153,6 +169,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2010/10807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033976300)
+
 Davacı vekili, davalıların müvekkili kooperatifte yönetim kurulu üyesi olarak görev yaptıkları dönemde, bazı ortaklarla anasözleşme ve kanuna aykırı sözleşmeler düzenleyerek aldıkları paralar ile bazı ortakların davalı ...'ın şahsi hesabına gönderdikleri aidatlar ve ortaklardan makbuz karşılığı tahsil edilen bazı aidatları kooperatif hesabına yatırmadıklarını, davalı ...’ın, ayrılan ortağa ödenmek üzere kooperatif kasasından çektiği paranın ilgilisine ödenmediğini, ortaklardan tahsil edilen bazı aidatların hesaplara geç yatırılması nedeniyle kooperatifin zarara uğradığını, davalıların yönetim kurulu üyeliklerinin sona ermesinden sonra kooperatif hesabından para çektiklerini ileri sürerek, 44.749,00.TL'nın davalıların zimmetine geçtiği tarihten itibaren reeskont faizi ile birlikte tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, müvekkillerince, ortaklardan tahsil edilen paraların süresinde hesaplara yatırıldığını, ayrılan ortağa ödenmek için çekilen paranın ilgilisine ödendiğini, yöneticilik görevinin sona ermesinden sonra kooperatif hesabından para çekilmediğini savunarak davanın reddini istemiştir.
@@ -168,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2010/10090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031858500)
+
 Davacı vekili, müvekkili kooperatif ortağı olduğu sırada davalı tarafından aidat karşılığı olarak keşide edilen 23.02.2001 vade tarihli 410,00 YTL bedelli, 25.03.2001 vade tarihli 410,00 YTL bedelli iki adet senet alacağının (faiziyle birlikte toplam 1.932,00 YTL) tahsili için 19.07.2006 tarihinde başlatılan ilamsız takibe haksız itiraz ettiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 …
@@ -179,6 +199,8 @@ Bilirkişi raporlarından, davalının ayrılma payı hesaplanırken davaya konu
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/9632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030619600)
 
 Davacı vekili, müvekkilinin dava dışı ...’un ortaklık payını 27.10.2002 tarihinde devralarak davalı kooperatifin ortaklığı olduğunu, ortaklığın devir tarihi itibariyle eski ortağın 14.960,00 TL ödemesini mevcut olduğunu, devreden ortağın borcunun bulunmadığına ilişkin kooperatifin kendilerine beyanda bulunduğunu, daha sonra müvekkilinin 18.01.2004 tarihinde ortaklıktan istifa ettiğini, ancak çıkma payının kendisine eksik ödendiğini ileri sürerek, ödenmiş olan tüm aidat tutarından fazlaya ilişkin hak saklı olarak şimdilik 20.000,00 TL’nın faiziyle birlikte davalıdan tahsiline kara verilmesini talep ve dava etmiştir.
 
@@ -197,6 +219,8 @@ O halde mahkemece, sahteliği veya imza sahiplerinin imza yetkisinin bulunmadı�
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 16. HD 2009/2373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861740800)
 
 Davacı vekili, müvekkili kooperatifin üyeliğinden istifa eden davalının çıkma payına ilişkin olarak müvekkiline karşı başlattığı icra takibi sonucunda davalıya fazladan para ödendiğini ileri sürerek, şimdilik 4.500,00-YTL'nin temerrüt faiziyle davalıdan tahsilini talep ve dava etmiştir. Davalı vekili, davanın reddini istemiştir. Mahkemece, davalı tarafından, davacı kooperatiften fazla para tahsil edildiği gerekçesiyle davanın kısmen kabulüne, 3.619,89-YTL'nin temerrüt faiziyle davalıdan tahsiline karar verilmiş; hükmü taraf vekilleri temyiz etmiştir.
 

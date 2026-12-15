@@ -41,6 +41,8 @@ Esas- ...Karar sayılı ilamı onandığı, tarafların karar düzeltme talepler
 
 ## İstanbul BAM 17. HD 2023/871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937384500)
+
 Davalı kooperatif tarafından sunulan 22/11/2017 tarihli Yeminli Mali Müşavirlik Özel Amaçlı Raporun da değerlendirildiği bilirkişi heyetinin 2. ek raporunda ise, faaliyet raporunun açık ve anlaşılır bir şekilde düzenlenmediği ve bu yönüyle kanuna aykırı olduğu, bilanço ile finansal tablo ve raporların mevzuat hükümleri çerçevesinde hazırlanmadığı, yapılan sözleşmeler uyarınca ödenen bedellerin karşılığının davalı kooperatife ifa edilip edilmediğinin tespit edilemediği bildirilmiştir. Buna göre artık söz konusu faaliyet raporları ile mali veriler birbirleri ile uyumlu olmadığından gerçeğe uygun bilanço ve gelir gider hesabından söz edilemeyecektir. Bu kapsamda ayrıca, ibra kararının da, usulüne uygun hazırlanmadığı anlaşılan bilanço, faaliyet raporu ve mali verilere dayandığından yerinde olduğundan söz edilemez. Bu nedenle incelemeye konu genel kurulun 6, 7 ve 10 numaralı kararları, kanuna, ana sözleşmeye ve objektif iyiniyet kurallarına aykırı olup Mahkemece iptallerine karar verilmesinde bir isabetsizlik görülmemiştir.
 Öte yandan Mahkemece, davalı kooperatif tarafından sunulan 22/11/2017 tarihli Yeminli Mali Müşavirlik Özel Amaçlı Raporunun da değerlendirilmesi amacıyla bilirkişilerden ek rapor alındığı ve raporda buna yönelik tespitlerin de yer aldığı, 07/01/2013 tarihli genel kurulda alınan kararların iptali talebine ilişkin olduğu dikkate alındığında İstanbul 13.
 
@@ -51,6 +53,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istina
 
 ## Ankara BAM 24. HD 2023/847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896576300)
+
 6102 sayılı Türk Ticaret Kanunu’nun 4.maddesine göre, bir davanın ticarî dava sayılması için ya uyuşmazlık konusu işin, tarafların her ikisinin birden ticari işletmesiyle ilgili olması ya da tarafların tacir olup olmadıklarına veya işin tarafların ticari işletmesiyle ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanunu veya diğer kanunlarda o davaya Asliye Ticaret Mahkemesinin bakacağı yönünde düzenleme bulunması (mutlak ticari dava olması) gerekir.
 
 TTK’nın 4. maddesine göre; ticarî davaların iki grup altında incelenmesi mümkündür. Bunlar; tarafların sıfatına ve işin ticarî işletmeyle ilgili olup olmadığına bakılmaksızın ticarî sayılan davalar (mutlak ticari davalar) ile ticari sayılması için en azından bir ticari işletmeyi ilgilendirmesi gereken davalar ve her iki taraf için de ticari sayılan hususlardan doğan davalar nispi ticari davalardır. Mutlak ticari dava; tarafların tacir olup olmadıklarına ve dava konusu edilen işin ticari nitelikte olup olmadığına bakılmaksızın ticari dava olarak sayılan davalar olup, TTK’nın 4/1. maddesinde a ve f bentlerinde 6 bent halinde sayılan dava türleri mutlak ticari davadır.
@@ -60,6 +64,8 @@ Diğer taraftan, 6102 sayılı Türk Ticaret Kanunu'nun 19/II. maddesi uyarınca
 6335 sayılı Kanun'un 2.maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca, ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır. Diğer taraftan aynı düzenleme gereğince, Asliye Ticaret Mahkemeleri ile diğer hukuk mahkemeleri arasındaki ilişki, 6762 sayılı Türk Ticaret Kanunu’ndan ve 6102 sayılı Türk Ticaret Kanunu’nun 6335 sayılı Kanunla yapılan değişiklikten önceki halinden farklı olarak iş bölümü ilişkisi değil görev ilişkisidir.
 
 ## İzmir BAM 13. HD 2023/820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887854300)
 
 İlk derece mahkemesince, "...Mahkememizin 2020/575 esasına kayıtlanan davanın yeniden yapılan yargılaması sonunda, 03/03/2021 tarih 2021/117 K.sayılı karar ile, "Davalı ... (...) hakkında açılan davanın REDDİNE" karar verildiği ve kararın 06/04/2021 tarihinde kesinleştiği anlaşılmaktadır.
 
@@ -76,6 +82,8 @@ Davanın alacak davası olması olması taşınmazlar hakkında tapu iptali iste
 Karşıyaka Asliye Ticaret Mahkemesinin 2021/50 D.iş 2021/50 D.iş Karar sayılı dosyasından verilen 29/06/2021 tarihli D.iş kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davacının istinaf başvurusunun 6100 sayılı HMK'nın 353(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890300100)
 
 Davalı vekili cevap dilekçesinde özetle; Davacının alacağı kooperatif üyeliğinden çıkmasına dayalı alacak olduğunu, davacının davalı kooperatifte ... numaralı üyesi bulunmaktayken 29/05/2012 tarihinde üyelikten ayrıldığını, davacı tarafla davalı kooperatif arasında yapılan anlaşma uyarınca davacı ile davalı kooperatif arasında 20/04/2013 tarihinde sözleşme - ibraname düzenlendiğini, davacı tarafça dilekçede belirtilen çıkma tarihi olan 2012 yılı esas alındığında bu süre 2017 yılında dolduğunu, tüm bu hususlar dikkate alındığında davacı tarafın alacakları zaman aşımına uğradığını, bu sebeple zaman aşımı itirazında bulunduklarını, davacı tarafça zaman aşımını kesen hiçbir işlem de yapılmadığı açıkça ortada olduğunu, davacı tarafça dava dilekçesiyle davalı kooperatif hakkında Kayseri 3.
 
@@ -96,6 +104,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 22/02/2023 tari
 
 ## İzmir BAM 11. HD 2023/797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896539900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, dosyanın 06.10.2022 tarihli duruşmasına davacı vekilinin katılmayarak mazeret de bildirmemesi nedeniyle işlemden kaldırıldığı, işlemden kaldırılma tarihi olan 06.10.2022 tarihinden itibaren aradan 3 ay geçmiş olmasına rağmen dava taraflarca takip edilip yenilenmediğinden 6100 s.
 
 …
@@ -111,6 +121,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile İzmir 2. Asliye Ticaret Mah
 
 ## İstanbul BAM 17. HD 2023/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916740600)
+
 Aksi takdirde dava, talep sonucunda belirtilen miktar veya değer üzerinden görülüp karara bağlanır." hükmünü içermektedir.Somut dava, 08/06/2011 tarihinde açılarak Kadıköy Asliye Ticaret Mahkemesinin 2011/512 Esas sırasına kaydedilmiştir. Buna göre her ne kadar davacı vekili istinaf dilekçesinde davanın, belirsiz alacak davası olarak açıldığını ileri sürmüş ise de, davanın açıldığı tarih itibariyle HUMK hükümleri yürürlükte olup belirsiz alacak davası, 6100 sayılı HMK ile kabul edilen yeni bir dava türü olduğundan iddia edildiği üzere davanın, belirsiz alacak davası olarak açıldığının kabulüne imkan bulunmamaktadır. O halde Mahkemece de doğru olarak kabul edildiği üzere davacının tazminat talebi yönünden davası kısmi dava niteliğindedir. Somut uyuşmazlık, 1163 sayılı Kooperatifler Kanununun 99/2 maddesi uyarınca basit muhakeme usulüne tabidir. Zaten davanın, basit usule tabi olduğu Mahkemenin tensip tutanağında da belirtilmiştir. Basit yargılama usulü 6100 sayılı HMK'nun 316 vd. maddelerinde düzenlenmiştir. HMK'nun 321/1 maddesi uyarınca, tahkikatın tamamlanmasından sonra, mahkeme tarafların son beyanlarını alır ve yargılamanın sona erdiğini bildirerek kararını tefhim eder.
 Taraflara beyanda bulunabilmeleri için ayrıca süre verilmez. Hükmün verildiği 12/01/2023 tarihli celsede davacı vekili, herhangi bir eksiklik olup olmamasına binaen yazılı süre talep etmiş olup Mahkemenin, söz konusu talebin reddine yönelik gerekçeleri yerindedir. Ayrıca aynı celsede Mahkemece tahkikatın bittiği bildirilerek sözlü yargılama aşamasına geçildiği bildirildikten sonra davacı vekili bu seferde sözlü yargılama için süre talep etmiş olup bu talep de, HMK'nun 321/1 maddesine uygun olmadığından Mahkemece yerinde olarak reddedilmiştir. 6100 sayılı HMK'nun 177/1 maddesi uyarınca, ıslah, tahkikatın sona ermesine kadar yapılabilir. Aynı maddenin 3. fıkrasına göre ise, ıslah, sözlü veya yazılı olarak yapılabilir. Davacı vekilinin ne hükmün verildiği 12/01/2023 tarihli celseden önce ne de bu celsede Mahkemenin tahkikatın bittiğini bildirerek sözlü yargılama aşamasına geçildiğini bildirmesine kadar davasını ıslah etmek yönünden sözlü yada yazılı bir talebi olmamıştır.
 
@@ -119,6 +131,8 @@ Taraflara beyanda bulunabilmeleri için ayrıca süre verilmez. Hükmün verildi
 kabul görmüş ve usul hukukunun vazgeçilmez, ana ilkelerinden biri hâline gelmiştir. Anlam itibariyle, bir davada mahkemenin ya da tarafların yapmış olduğu bir usul işlemi ile taraflardan biri lehine, dolayısıyla diğeri aleyhine doğmuş ve kendisine uyulması zorunlu olan hakkı ifade etmektedir. Örneğin mahkemenin Yargıtay bozma kararına uymasıyla bozma kararı lehine olan taraf bakımından kazanılmış hak doğar. Türk Hukuk Lûgatında da “kazanılmış hak” daha önce yürürlükte olan hükümlere göre bir kişi yararına kazanılmış olan hak şeklinde ifade edilmiştir (Türk Hukuk Lûgatı, Türk Hukuk Kurumu, Cilt I, Ankara 2021, s. 676). Yargıtay içtihatları ile kabul edilen “usulî kazanılmış hak” olgusunun, birçok hukuk kuralında olduğu gibi yine Yargıtay içtihatları ile geliştirilmiş istisnaları bulunmaktadır: a) Mahkemenin bozmaya uymasından sonra yeni bir içtihadı birleştirme kararı (09.05.1960 gün ve 21/9 sayılı YİBK) ya da geçmişe etkili yeni bir kanun çıkması karşısında, Yargıtay bozma kararına uyulmuş olmakla oluşan usulî kazanılmış hak hukukça değer taşımayacaktır. b) Benzer şekilde, uygulanması gereken bir kanun hükmü, hüküm kesinleşmeden önce Anayasa Mahkemesince iptaline karar verilirse …
 
 ## İzmir BAM 11. HD 2023/712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891581900)
 
 Dava, itirazın iptali istemine ilişkin olup ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın yetkisizlik nedeniyle usulden reddine karar verilmiştir.
 
@@ -133,6 +147,8 @@ Bu nedenle davacı tarafın istinaf isteminin kabulü gerekmiştir.
 
 ## İstanbul BAM 17. HD 2023/685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912405000)
+
 İstifası ulaşmayan ya da ihracı kesinleşmeyen, dolayısıyla 1163 sayılı Kooperatifler Kanunu'nun 16/son maddesi uyarınca aidat ödeme yükümlülüğü devam eden ortak çıkma payını dava edemez. Karşı davada davacı vekili, davalı kooperatifçe kendisine ihraç ihtarını içerir birinci ve ikinci ihtarnamelerin gönderilmesi ile kooperatif üyeliğinin ikinci ihtarnamenin tebliği edildiği tarihten bir ay sonra kendiliğinden sona erdiğini ileri sürerek, çıkma payı alacağının tahsilini talep ve dava etmiştir. Karşı davada davacının, 1163 sayılı Kooperatifler Kanunu'nun 16, 27. ve anasözleşmenin 14. madde hükümlerinde yer alan düzenleme karşısında anılan ihtarnamelerin tebliği ile üyeliği kendiliğinden düşmez. Karşı dava tarihinden önce üyelikten ihracına ilişkin alınmış bir karar bulunmamakla birlikte, kooperatif üyeliğinin sona erdiğine ilişkin beyanları ihtiva eden karşı dava dilekçesinin, davalı kooperatife tebliği ile birlikte istifa iradesinin de kooperatife ulaştığının kabulü gerekir..." (Yargıtay 23. Hukuk Dairesinin 2014/4579 Esas 2014/4661 Karar sayılı ilamı).
 "...Somut olayda, davacı tarafça dava tarihinden önce davalı kooperatife istifa bildirimi tebliğ edilmemiş ise de, dava dilekçesinde yer alan, "müvekkilinin kooperatif üyeliğinin devam etmesi kendisinden beklenmez." ibareleri ile ödediği aidatları talep etmesinin, istifa bildirimi niteliğinde olduğunun kabulü gerekir..." (Yargıtay 23. Hukuk Dairesinin 2015/3456 Esas 2015/8542 Karar sayılı ilamı). Somut olayda, davacı, eldeki dava ile kooperatif üyeliği sözleşmesinin iptaline karar verilmesini talep etmiş olup hakim, tarafların ileri sürdükleri maddi vakıalar ve bunlara bağlı netice-i taleplerle bağlı ise de hukuki tavsif hakime ait olduğundan söz konusu talebin, kooperatif ortaklığından ayrıldığının tespiti istemine yönelik olduğunun kabulü gerekir. Davacı, davalı kooperatiften istifaya yönelik iradesini ilk olarak, İstanbul Anadolu 1. Tüketici Mahkemesinin 2014/1333 Esas sırasında kayıtlı davaya ilişkin sunduğu dava dilekçesinde bildirmiştir.
 
@@ -142,6 +158,8 @@ Bu nedenle davacı, istinaf başvurusunda haklıdır.Açıklanan sebeplerle, ilk
 H Ü K Ü M: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 2019/752 Esas, 2020/127 Karar ve 12/02/2020 tarihli kararının HMK 353/1a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2023/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931277400)
 
 Davalı asil cevap dilekçesinde özetle; Kendisinin kooperatif ortağı olmadığını, üyelik için başvuru yapmadığını, sitedeki A/3 daireyi ATA Emlak Ofisi aracılığı ile ...'dan 31.06.2010 tarihinde tapuda satın aldığını, davanın bu şahsa ihbar edilmesini istediğini, Kooperatif üyesi olduğunu 21.6.2011 günlü genel kurul toplantısı çağrısını alınca öğrendiğini; buna karşın önceki döneme ait (SGK, Vergi, yapı denetim..) borçları için 13.500,00- lira, (arsa,emlak vergiler) için istenen 4.500,00- lira, asansör yapımı için istenen 2.000,00 TL ki toplamda 23.750 TL kooperatife ödeme yaptığını, üye olmadığı halde istenen tüm ödemeleri yaptığını, bu icra takibindeki 14.700,00 TL borcu kabul etmediğini, eğer bir borcu varsa da bunun Kasım/2014 ile Ekim/2018 arasındaki döneme ait olabileceğini, yargılama sonunda haksız ve hukuki dayanaktan yoksun olan eldeki davanın reddine ve davacı kooperatif aleyhine %20 den az olmamak üzere haksız takip tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davacıya yükletilmesini talep ve dava etmiştir.
 
@@ -160,6 +178,8 @@ Her ne kadar kooperatif üyeliğinin daire satışı ile kendiliğinden alıcıy
 Bununla birlikte davalının satın aldığı daire ile ilgili şerefiye payının ödenmesi talebinde bulunduğu, şerefiye paylarının ödenmemesi yönünde alınan 2014 yılı genel kurulu kararının iptali hususunda Bursa 2. Asliye Ticaret Mahkemesinin 2014/1262 Esas, 2015/616 Karar sayılı dosyasında dava açtığı, bu dosyanın davacısı olan ...'un dava dilekçesinde davalı kooperatifin üyesi olduğunu, belirttiği, mahkemece davacının davalı kooperatifin üyesi olduğunun kabul edildiği, ilgili dosyada davacının davasının kabulü ile ilgili genel kurul kararının 7.maddesinin iptaline dair karar verildiği, bu suretle davacının kooperatif üyeliğini kendisi tarafından ve davalı kooperatif tarafından kabul edildiği anlaşılmıştır.
 
 ## İzmir BAM 11. HD 2023/583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882086700)
 
 Dava, davacının davalı kooperatiften huzur hakkına ilişkin alacak istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
@@ -182,6 +202,8 @@ Müdürlüğü hakkında açılan davanın pasif husumet ehliyeti yokluğu neden
 
 ## İzmir BAM 11. HD 2023/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879376300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, ...
 
 …
@@ -193,6 +215,8 @@ Ticaret sicilden resen terkini düzenleyen TTK'nın geçici 7. maddesinin 2 fık
 Davacının istinaf başvurusunun KABULÜ ile İzmir 3. Asliye Ticaret Mahkemesinin 04.11.2022 tarih 2022/640 E. 2022/861 K. kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885263700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece "...söz konusu şirketin ihyası için gerekli yasal ve maddi şartların somut olayda gerçekleştiği ve sübut bulan davanın kabulüne karar verilmesi gerektiği kanaatine varılmış olup ek tasfiye işlemlerinin yerine getirilmesi yönünden söz konusu temsilcinin tasfiye memuru olarak atanmasının ve ek tasfiye işlemlerinin tasfiye memuru olarak ... tarafından yapılması uygun görülmüş olup, yargılama gideri yönünden yapılan irdelemeye bağlı olarak: davalı İstanbul Ticaret Sicil Memurluğu, yasal hasım konumunda olup, tasfiyenin usulsüz kapatılmasından dolayı sorumluluğu bulunmadığından.." davanın kabulüne karar verilmiştir.
 

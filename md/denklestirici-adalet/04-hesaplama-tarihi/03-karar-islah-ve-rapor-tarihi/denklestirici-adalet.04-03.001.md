@@ -39,9 +39,13 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle temyiz olunan Bölge Adliy
 
 ## Yargıtay 11. HD 2020/2957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600351600)
+
 Karar tarihinde yürürlükte bulunan HUMK’un 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 09/07/2019 tarihi itibariyle 3.200,00 TL'dir. Davacı vekili, 16.06.1987 tarihinde 1.000.- TL, 14.03.1988 tarihinde 7.750.-TL’yi davalı banka nezdindeki hesabına yatırdığını, hesapta bulunan paranın denkleştirici adalet ilkesi gözetilerek, dava tarihindeki alım gücü değerinin tespiti ve en yüksek mevduat faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemiştir. Islah ile talebinini 3.125.70 TL’nin tahsili olarak belirlemiştir.
 
 ## Yargıtay 23. HD 2018/4344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440461500)
 
 Davacı vekili, davalı kooperatifin ortağı olan davalılardan ...’nin hissesini davalı ...’e 18.05.2002 tarihinde devrettiğini, davalı ...’in de devraldığı hisseyi davacı ...’ye 10.06.2002 tarihinde 15.000,00 TL bedelle devrettiğini, protokolün ... yerine davalı ... tarafından imzalandığını, protokol ile kararlaştırılan 10.000,00 TL’nın peşinen ödendiğini, davalı ... ile davalı ... arasındaki devir protokolüne göre ödemelerin bitmesi halinde devir teslim işleminin yapılacağının kararlaştırıldığını, davalı ...’in davalı ...’ye 25.07.2002 tarihinde yapacağı ödemeyi yapmadığını, davalı kooperatifin davacı ...’yi 26.08.2002 tarihli kararla ortaklığa kabul ettiğini, ortaklığa kabul kararı sonrasında davalı kooperatifin davacıyı hiçbir genel kurul toplantısına çağırmadığı gibi anılan ortaklığa kabul kararının iptal edildiğini, oysaki davacının ihraç edileceğine dair hiçbir ihtarname gönderilmediğini ileri sürerek davacının davalı kooperatifin ortağı olduğunun tespiti suretiyle muarazanın önlenmesine karar verilmesini talep ve dava etmiş, 12.03.2009 tarihli ıslah dilekçesiyle, davayı tamamen ıslah ettiklerini, davacıya tahsis edilen dairenin rayicinin 45.000,00 TL olduğunu belirterek
 öncelikle davacının davalı kooperatif ortağı olduğunun tespitine, olmaması halinde 45.000,00 TL’nın davalılardan ... ve ...’den temerrüt faiziyle tahsiline karar verilmesini istemiştir.
@@ -56,6 +60,8 @@ edilmeyen karar nedeni ile müktesep hakkının oluştuğu ve davalı ... aleyhi
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2014/18281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/304903600)
 
 Davacı ... vekili, davacı ile davalıların muris ...'in mirasçıları olduklarını, muristen kalan taşınmazların öncelikle mirasçılık belgesine göre intikallerinin yapıldığını, sonra kendi aralarında fiili taksim ve denkleştirme gereği paylaşmaya başladıklarını, bu paylaşıma göre ...’daki ortak binanın satılarak parasının paylaşıldığını, yine ...’da 4 katlı binanın mirasçılardan ...’e satıldığını ve ...’in ...’daki tüm paylarını diğer mirasçılara devrettiğini, ...’deki dairenin anne ... adına tescil edildiğini, Kızıltoprak’taki dairenin ...’a, ...’deki dairenin de ...’e satış gösterildiğini, son üç dairenin değerleri oldukça fazla olduğu için dava konusu taşınmazın bulunduğu yer, bina kalitesi ve diğer eksikleri nedeniyle diğerlerine göre değeri oldukça düşük olduğundan dava konusu binadaki hak sahiplerinin denkleştirme gereği binanın apartman daireleri girişindeki 1 ve 2 nolu taşınmazları davacıya sattıklarını, davacının değerler tam denkleşmemişse de sorun çıkarmadığını, bu şekilde dava konusu satış vaadi sözleşmesinin imzalandığını, 1 ve 2 nolu dairelerin satış vaadi gereği davacı tarafından teslim alınarak kiraya verildiğini, davacının asker dönüşü tapuda 1 ve 2 nolu dairelerin
 tapusunu almak istediğini ancak davalıların bazen işlerini bazen belediyedeki bazı sorunları ileri sürerek devre yanaşmadıklarını, davalılardan ...’in de payını davacı yerine diğer mirasçılara devrettiğini, oysa 1 ve 2 nolu dairelerdeki miras haklarının noterde düzenlenen 23.01.2002 tarihli satış vaadi sözleşmesi ile davacıya satışının vaat edildiğini, 5396 ada 12 parsel üzerinde iki paralel binada toplam 16 bağımsız bölüm bulunduğunu, bunlardan giriş …
@@ -75,6 +81,8 @@ Bu durumda Mahkemece satış vaadi sözleşmesinin miras taksim sözleşmesinden
 
 ## Yargıtay 13. HD 2013/3580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536101900)
+
 Davacı; davalının başkanı olduğu Konut Yapı Kooperatifindeki daire hissesini, bütün hak ve vecibeleriyle ... 3. Noterliğinin 27.05.2004 tarihli sözleşmesi ile kendisine devrettiğini, devraldığı daireye yaklaşık 20.000,00 TL masraf yaptığını, daha sonra davalının kooperatif yönetimindeki görevinden ayrıldığını, yeni yönetimin kendisinin kooperatif üyesi olmadığını bildirdiğini, davalı tarafından hile ve desise ile kandırılarak zarara uğratıldığını, dairenin şu andaki değeri kadar zararı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 7.000,00 TL’nin faizi ile birlikte davalıdan tahsilini istemiş, 12.10.2009 tarihli ıslah dilekçesi ile de talebini kooperatif hissesinin rayiç değeri olan 25.000,00 TL ye yükseltmiştir.
 
 Davalı; cevap vermemiştir.
@@ -88,6 +96,8 @@ Karar tarihinde yürürlükte bulunan BK'nun 189 maddesinin birinci bendinde, "s
 SONUÇ: Yukarıda açıklanan nedenle davacının temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/1206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838359300)
 
 Davacı, murisi ..., 1.5.1998 tarihli peşin ödemeli konut tahsis sözleşmesi ile, ... ... ilçesi 3 parselde kayıtlı 8 no’lu daireyi kendisi adına vekaleten, aynı taşınmazın 12 no’lu dairesini de kendisi adına asaleten davalı şirketten satın aldığını, ...12.10.2001 tarihinde vefatı ile tek mirasçısının kendisinin kaldığını, satış bedeli olarak her iki taşınmaz için toplam 74.000 Dolar satış bedeli ile 635.000.000 TL komisyon ödendiğini, ancak bugüne kadar taşınmazlar fiilen teslim edilmediği gibi, tapuda tescil işlemlerinin de yapılmadığını ileri sürerek, söz konusu taşınmazların adına tesciline, tescilin mümkün olmaması halinde ise 74.000 Dolar ile 635.000.000 TL’nin ödeme tarihlerinden itibaren en yüksek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, 8.7.2005 tarihli dilekçe ile de, tapunun adına tescili isteminden vazgeçtiğini bildirerek, ödenen bedelin faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -104,6 +114,8 @@ SONUÇ : Yukarda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davac
 
 ## İstanbul BAM 45. HD 2026/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198539700)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince''... yukarıda tarih ve sayısı belirtilen kararı ile "Dava dosyası, İstanbul 1. Tüketici Mahkemesi'nin 2010/372 Esas 2018/41 Karar sayılı kararına karşı yağılan istinaf başvurusu sonucunda İstanbul Bölge Adliye Mahkemesi 18.
 
 …
@@ -119,6 +131,8 @@ Blok ... numaralı dairenin tapu kaydına rastlanılmadığı, davacı adına te
 satıldığının anlaşıldığı, davacının ödediği konut bedelinin davalı kooperatife aktarılmadığı ve iş bu nedenle kooperatifin davacıya karşı bir yükümlülüğünün bulunmadığı, davacının davalı şirkette ödediği konut bedeli karşılığında sadece davalı şirket davacıya teslim ve temlik etmekle sorumlu olduğu bunun mümkün olmaması halinde davalı şirketin tazminat ödeme yükümlülüğü bulunduğu belirtilerek; davacının 16.09.1997-20.01.2000 tarihleri arasında yaptığı toplam ödemenin 4.640,00 TL olduğu görüşünde bulunulmuştur.
 
 ## Ankara BAM 24. HD 2025/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123774000)
 
 Dava, davalı kooperatif tarafından davacıya yapılan taşınmaz devrinin gerçekleşmemesi nedeniyle taşınmaz bedeli ve yapılan masrafların tahsili istemine ilişkindir.
 

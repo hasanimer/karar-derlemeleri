@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2024/2383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100321300)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili kooperatifin dairelerini almaları için davacılara birçok kez bildirimde bulunduğunu 21.03.2016 ve 16.12.2016 tarihlerinde iki kez ihtar dahi gönderdiğini, davacı...'in şimdiye kadar 110.250,00 TL aidat yatırdığını, dava konu dairenin 31.07.2009 tarihinde fiilen teslim edildiğini, davacı ...'un 109.955,00 TL aidat yatırdığını, dava konu dairenin 31.07.2009 tarihinde fiilen teslim edildiğini, kesin maliyet hesaplarının 2010 yılında yapılan genel kurulda tartışılarak kabul edildiğini, kesin maliyet hesabının her iki davacıya PTT gönderisiyle gönderildiğini, davacıların da 2010 yılında yapılan genel kuruluna katıldıklarını, 855 üyenin bir ay içinde tapularını aldığını, peşin yatırmayan üyelerin üyeliklerinin devam ettiğini, 2010-2017 yılları atasında artan inşaat maliyetleri, denetim ve ısı yalıtım zorunluluğu gibi giderlerden etkilenerek çıkan hesabı ödeyerek davacılar haricindeki 1400 üyenin tapularını alarak kooperatiften ayrıldığını, şu an itibariyle kooperatif üyesi davacı 2 kişinin kaldığını, 2010 yılı maliyetlerine Çevre ve Şehircilik birim fiyatları esasına na göre hesap yapıldığını, buna göre davacı...'in 2010 yılında
 95.621,00 TL olan maliyetinin 2010 yılında tapusunu almadığı için 2016 yılında 121.962,00 TL'ye, davacı ...'un 2010 yılında 101.621,00 TL olan maliyetinin 2010 yılında tapusunu almadığı için 2016 yılında 127.962,00 TL'ye yükseldiğini, ayrıca 12.01.2013 tarihli genel kurulum 17 maddesindeki kira bedeli olarak davacı...'in 8.400,00 TL, davacı ...'un 14.400,00 TL kira parasını kooperatife ödemeleri gerektiğini, bu nedenlerle davanın reddine karar verilmesini istemiştir.
 
@@ -67,6 +69,8 @@ Yukarıdaki ihtarnamelerde özetle; davalı kooperatif tarafından davacıya tah
 
 ## İzmir BAM 20. HD 2024/1827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105427000)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından Seferihisar Sulh Hukuk Mahkemesi 2019/43 Değişik İş nolu dosyası ile delil tespiti yaptırılarak bilirkişi raporu alınan ... İli ...
 
 …
@@ -87,6 +91,8 @@ Davacı vekilinin istinaf itirazlarının KABULÜNE; İzmir 7. Asliye Ticaret Ma
 
 ## İstanbul BAM 17. HD 2024/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103743700)
+
 Kaldı ki Dairemizin kaldırma kararında da, davacının, davalı kooperatifin üyesi olduğu hususunda uyuşmazlığın bulunmadığı tespiti de yapılmıştır. Bu nedenle davacının kooperatif üyesi olmadığına yönelik davalı kooperatif vekilinin itirazlarına itibar edilmemiştir.Uyuşmazlık, davacının tapu iptali ve tescil talebinin yerinde olup olmadığı, dava konusu bağımsız bölümün davacı adına tesciline yönelik şartların bulunup bulunmadığı noktasında toplanmaktadır. Dairemizin kaldırma kararından önce Mahkeme verilen kararda 04/11/2010 tarihli bilirkişi raporu hükme esas alınmıştır.
 Bu raporda, düzenli olarak ödemelerini yapan ortağın ödediği toplam miktar ile davacının tespit edilen ödemelerinin hem dava hem de rapor tarihi itibariyle güncel değerinin hesaplandığı, yine ayrıca davalı kooperatifin 21/06/1998 tarihinde yapılan genel kurulunda davacının B Blok, 1. bodrum kat, ... nolu bağımsız bölüm için 357.246.000 TL ek ödeme yapması şartıyla üyeliğinin devam etmesine karar verilmesi sebebiyle bu miktarın da hem dava hem de rapor tarihi itibariyle güncel değerinin hesaplandığı, sonuç olarak davacının, düzenli ödeme yapan ortağa göre eksik ödediği miktar ile genel kurul kararı gereği belirlenen miktar toplanmak suretiyle davacının borçlu olduğu miktar tespit edilmiştir. Mahkemenin 24/02/2011 tarihli celsesinde ise, bilirkişi raporu tarihi itibariyle davacının güncellenerek tespit edilen 28.118,60 TL aidat bedelini depo etmesine karar verilmesi üzerine davacı tarafından 04/03/2011 tarihinde 28.118,60 TL Mahkeme veznesine depo edilmiştir.
 Yapılan yargılama neticesinde ise davacının tapu iptal tescil talebi kabul edilerek depo edilen bedelin de davalı kooperatife ödenmesine karar verilmiştir.Yapı kooperatiflerinde bir ortağın tapu iptali ve tescil talebinde bulunabilmesi için kooperatife karşı parasal yükümlülüklerini eksiksiz olarak yerine getirmesi gerekir. Kural olarak kooperatife borcu bulunan yani parasal yükümlülüklerini tam olarak yerine getirmeyen ortakların böyle bir hakkı bulunmamaktadır.
@@ -98,6 +104,8 @@ Somut uyuşmazlıkta davacının tapu iptali ve tescil talebi yönünden koopera
 Ancak belirtildiği üzere davalı kooperatifin defter, kayıt ve belgelerini sunmayarak davacının dava tarihi itibariyle kooperatife borcu bulunup bulunmadığı, 1163 sayılı Kanunun 23. maddesinde karşılığını bulan eşitlik kuralı gereğince tapusu verilen diğer üyelerin tapularını aldığı tarihte üyelikten kaynaklı borcu olup olmadığı hususlarının denetlenmesine engel olduğu değerlendirilmiş olup bu durumun davacı lehine yorumlanması gerektiği kabul edilmiştir. Kaldı ki davalı kooperatifin, eşitlik ilkesine aykırı davranıldığı, başka bir anlatımla ödemelerinin tamamını yapıp tapularını alan diğer ortaklara göre davacının eksik ödeme yaptığından bahisle tapu iptal ve tescil isteme hakkının bulunmadığına yönelik bir istinaf sebebi de bulunmamaktadır.
 
 ## İstanbul BAM 45. HD 2024/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075237000)
 
 Dava, kooperatif aidat alacağının tahsili için başlatılan ilamsız icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -114,6 +122,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı asillerin ist
 
 ## Kayseri BAM 6. HD 2024/1141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030757500)
+
 Davacı tarafından açılan haksız ve hukuka aykırı davayı kabul etmediklerini ve reddini talep ettiklerini, davacının aidat alacağını kesinlikle kabul etmemekle birlikte davacı ' 2003 yılından bu yana her yıl alınan genel kurul kararları ile davalıdan muaacel alacağı bulunduğunu belirterek 2003 yılı Ocak ayı itibariyle aidat talebinde bulunmakta olduğunu, dava dilekçesinde de 'Davalının 2003 yılı Ocak Ayından dava tarihinde temerrüde düşen son aidat borcu olan 2022 yılı Mayıs ayına kadar ödemesi lazım gelen aidat borcu, değeri tam olarak hesaplanıncaya kadar şimdilik 9.000-TL'nin davalıdan tahsilini talep ettiklerini, şeklindeki talebi ile kooperatifin kurulduğu tarihten itibaren aidat alacağı talebinde bulunmakta davalının kooperatife ilk üye olduğu tarihle bağlı kalmayıp eşitlik ilkesi esasına dayandığı gerekçesi ile kooperatifin faaliyetine başladığı yıldan itibaren müvekkilden aidat alacağı talebinde bulunmakta olduğunu, davacının davasını kabul etmemekle birlikte kooperatif üyelerinin üyeliklerinin başladığı tarihten yıllar öncesinde eşitlik ilkesi gerekçesi ile faydalanmadığı bir kooperatife aidat ödemekle yükümlü kılınması hukukun hiçbir ilkesi ile bağdaşmadığı gibi hiçbir
 Kanun'da yeri olmayıp Yargıtay kararlarının da bu denli haksız bir düzenlemeye yer verdiği düşünülemez olduğunu, bu mantık ile hareket edildiğinde kooperatifin yıllar önce kurulmasına rağmen son bir kaç yıl önce üye olan bir üye yıllar öncesinin aidatlarında sorumlu tutulacağını, Müvekkilinin yıllar önce davalı kooperatif ile ilişiği kesilmiş olduğunu, ayrıca davacı kooperatiften istifa ettiğini, böylece davacı kooperatife üye olmadığından davacının aidat alacağı talebinde bulunması mümkün olmadığını, yine müvekkillerine verilen taahhütnamelerde kesin maliyet bedeli ödeyerek tapusunu alan üyeden başka hiçbir ad altında para talep edilemeyeceği yönünde genel kurul kararı alınması neticesinde borcunu ödeyip tapusunu alan müvekkilinden daha sonra aidat talep edilmesi müvekkilinin müktesep haklarının açıkça ihlali olup müvekkilinin halen üye kabul edilse dahi bu genel kurul kararı ile şartlı üye statüsünde olup kendisinden aidat, genel gider vs. talep edilemeyeceği edilmesi halinde ise müktesep haklarının da ihlal edileceğinin açık olduğunu, izah edilen nedenlerle davacının haksız ve hukuka aykırı davasının esastan reddini ve zamanaşımı itirazlarının değerlendirilerek zamanaşımından
 davanın reddini, yargılama gideri ve vekalet ücretinin davacı kooperatife yükletilmesini talep etmiştir.
@@ -123,6 +133,8 @@ davanın reddini, yargılama gideri ve vekalet ücretinin davacı kooperatife y�
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 21/02/2024 tarih ve 2022/473 E - 2024/167 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2024/1069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074129900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacıların hissedarı oldukları ... Blokla ilgili tasdik edilen onaylı Mimari proje, elektrik, statik.vb. projelerin dosya ekinde mevcut olduğu ve işyeri olarak düzenlendiği, eşitlik prensibi dahilinde davacıların genel kurul kararında alınan karar gereğince davaya konu ...
 
@@ -135,6 +147,8 @@ Mahkemece alınan bilirkişi raporunda, söz konusu ... ada ... parselde(... blo
 14.04.2003 tarihli Yönetim Kurulunun 5 nolu kararı ile dilatasyon bazında yer talep edenlerden inşaatların kooperatifin şartlarına uygun olarak yapmasına karar verilmiştir. Kooperatife ait diğer dükkanların tamamlanması nedeniyle ferdileşme yoluna gidilebilmesi için davacılara tahsis edilen ... Blok nolu alanın diğer yerlerden ifrazı yoluna gidilmiştir. Bu kapsamda, davacıların dava konusu taşınmaz üzerinde eşitlik prensibi gereği tahsis amacına uygun olarak 58 dairelik blok inşaatı yapmaları gerekirken yapmadıkları anlaşıldığından, mahkemece davacıların tescil talebinin reddedilmesi yerindedir. Açıklanan sebeplerle, ilk derece mahkemesince tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davacılar vekilinin istinaf başvurusunun reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2024/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005898700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, alınan bilirkişi raporu ve tüm dosya kapsamına göre, davalı ...'nın, ortaklıktan doğan yükümlülüklerini yerine getirmediği gerekçesiyle 09.02.2018 tarihinde yapılan genel kurul toplantısında alınan kararla ortaklıktan çıkarıldığı, 05.03.2018 tarihinde ihtarname ile kendisine bildirildiği, tebliğ şerhi işletilmediğinden kararın kendisine tebliğ edildiği tarih tespit edilememiş ise de kararın kendisine tebliğ edildiğini davalının da kabul ettiği, davacı kooperatif tarafından tarım ürünlerini işleme tesisi kurmak amacıyla muhtelif tarihlerde değişik bankalardan kredi kullanıldığı, son olarak 2015 yılında ...ndan 1.400.000,00 TL kredi kullanılarak, hem öteki bankalara olan borçların kapatıldığı, hem de tesisin yapımının tamamlandığı, kredinin kooperatife maliyetinin 1.446.264,00 TL olduğu, kredi taksitlerinin faaliyet gelirleri ile ödendiği, kredi taksitlerini ödeyebilmek için ortaklığı devam edenlerden herhangi bir para talep edilmemesine karşılık, ortaklığı sona erenlerden kredi payı olarak 26.295,00 TL talep edildiği, ortaklıktan ayrılanların tesis üzerinde herhangi bir hakları kalmayacağından kredi taksitleri için ortaklığı devam edenlerden herhangi bir

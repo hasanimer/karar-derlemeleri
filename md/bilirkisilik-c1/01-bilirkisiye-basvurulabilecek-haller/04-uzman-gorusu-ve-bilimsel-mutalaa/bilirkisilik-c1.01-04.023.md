@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078257600)
+
 Davaya konu ... plakalı aracın 2015 model ...marka ... ... model olduğu, kaza tarihinde 81.369KM'de olduğu, aracın hasarlı ve onarım aşamasındaki resimleri incelendiğinde, aracın ön tamponu, motor kaputu, sol ön çamurluk, sol ön teker, sol ön şase ucu, sol sis lambası kısımlarından hasarlı olduğu, davacı tarafından dosyaya sunulan mütalanın kazadan 2 yıl sonra düzenlendiği ve kaza tarihindeki fiyatları dikkate almadığı görülerek bu uzman mütalaasına itibar edilmeyerek ve diğer hususlarda göz önünde bulundurularak, aracın onarımı için gerekli olan parçaların bedelinin 19.066,68 TL olacağı, işçilik bedelinin 2.105,00TL olacağı, KDV dahil toplam bedelin 24.982,58TL olacağına (bilirkişi raporunun 7 ve 8 sayfalarında ayrıntılı olarak yer verilen tabloda ifade edildiği üzere) kanaat edilmiş ve davalı tarafından 08/05/2018 tarihinde, davacıya yapılan 11.316,81TL hasar ödemesi de düşülmek suretiyle davacının, davalıdan 13.665,77TL hasar bedeli talep edebileceğine karar verilmiş ve talep edilen miktara her iki aracında ticari araç olması nedeniyle sigorta şirketinin ödeme yaptığı tarih olan 08/05/2018 tarihinden itibaren avans faizi uygulanmasına karar verilmiş ve aşağıdaki şekilde hüküm
 kurulmuştur." gerekçesiyle; davanın kabulüne karar verilmiştir.Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; ıslah ile arttırılan tutar zamanaşımına uğradığı halde, bu hususun karar yerinde gözetilmemiş olmasının usul ve yasaya aykırı olduğu ve kabule göre de avans faizine hükmedilmesinin hatalı bulunduğu, hususlarına yöneliktir.Dava; trafik kazası neticesinde meydana gelen, araç hasarına dayanılarak açılmış, maddi tazminat isteğine ilişkindir.1-Dosya kapsamından, davalı sigorta şirketi nezdinde ... sigortalı bulunan, ... plaka sayılı aracın sebebiyet verdiği, 02/03/2018 günlü maddi hasarlı trafik kazasında, davacıya ait aracın hasarlandığı, davacı tarafça sigorta şirketine yapılan başvuru neticesinde kendisine 08/05/2018 tarihinde 11.316,81-TL hasar ödemesi yapıldığı, müteakip davacı tarafça kazada hasarlanan araçta oluşan gerçek hasar bedelinin 37.959,04-TL olduğunun, bağımsız ekspertiz raporu ile belirlendiğinden bahisle bu miktarın ödenmesi talebiyle davalı sigorta şirketine 21/02/2020 günlü ihtarname gönderildiği, bu ihtarnameden sonuç alınmaması üzerine de zorunlu arabuluculuğa başvurulduğu ve arabuluculuk başvurusunun
 anlaşmazlıkla sonuçlanması üzerine de, eldeki davanın açıldığı anlaşılmakta olup, açıklanan bu hususlarda taraflar arasında da herhangi bir uyuşmazlık bulunmamaktadır.
@@ -31,6 +33,8 @@ anlaşmazlıkla sonuçlanması üzerine de, eldeki davanın açıldığı anlaş
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-İstanbul 18. Asliye Ticaret Mahkemesi'nin 29/12/2020 tarih ve 2020/269 Esas - 2020/736 Karar sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun yukarıda (2) sayılı bentte açıklanan KABULÜNE, öteki istinaf itirazlarının ise (1) sayılı bentte gösterilen sebeplerle REDDİNE, a-)İstinaf yasa yoluna başvuran davalı sigorta şirketi tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,c-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, d-)İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin ise takdiren üzerinde bırakılmasına, 2-)İstanbul 18. Asliye Ticaret Mahkemesi'nin 29/12/2020 tarih ve 2020/269 Esas - 2020/736 Karar sayılı kararının HMK.m. 353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/1521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084603600)
 
 Davacı vekilinin dava dilekçesinde özetle; Gebze İcra Müdürlüğü 2022/837 Esas sayılı dosyası ile davalı borçlu şirket hakkında ticari ilişkiden kaynaklı 74.156,81-TL ödenmemiş 1 adet e-fatura alacağı tahsili için, 12.01.2022 tarihinde 77.990,11-TL miktarlı icra takibi başlatıldığını, borçlu .... San. ve Tic. Ltd.
 
@@ -48,6 +52,8 @@ Eldeki davada; tüm dosya kapsamı, toplanan deliller, icra takip dosyası, düz
 Noterliği'nin 19864 yevmiye sayılı ihtarnamesi ile ayıp ihbarında bulunduğu anlaşılmakla, neticeten, satışa konu mallar üzerinde yapılan bilirkişi incelemeleri sonrası satışta davacının sattığı malların gizli ayıplı olduğunun uzman bilirkişi raporundan anlaşılması nedeniyle mahkemece davanın reddine karar verilmesi isabetli olmuş, davacı tarafın takip yapmakta kötüniyetli olduğu ispat edilemediğinden, şartları oluşmayan kötüniyet tazminatına hükmedilmesine yer olmadığına şeklinde karar verilmesinde de herhangi bir isabetsizlik görülmemiştir.
 
 ## İzmir BAM 20. HD 2024/1507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091017200)
 
 Davalı tarafa usulüne uygun olarak tebligat yapılmış olup, ancak savunma ve delil sunmadıklarından, münkir kabul edildikleri görülmüştür.
 
@@ -86,6 +92,8 @@ Hukuk Muhakemeleri Kanunu delilleri senet, yemin, tanık, bilirkişi, keşif ve 
 
 ## İstanbul BAM 45. HD 2024/1485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090260100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; ''Birleşen dosyalardan Kadıköy 4.Asliye Ticaret Mahkemesinin 2008/219 Esas sayılı dosyası ile birleşmiş olup, daha sonra birleştiği dosyanın da mahkememizle birleştiği anlaşılan Kadıköy 1.ATM'nin 2008/600 Esas sayılı dosyasının yargılama aşamasında işlemden kalktığı ve 3 aylık süre içerisinde yenilenmediği anlaşılmakla bu dosya yönünden açılmamış sayılmasına karar verilmiştir.
 
 …
@@ -102,6 +110,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Asıl dosyada davacı
 
 ## İstanbul BAM 16. HD 2024/1453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067678300)
+
 …
 
 : Asıl dava, davalıların eyleminin, davacının marka tescilinden doğan haklara tecavüz - haksız rekabet teşkil ettiğinin tespiti, men'i, maddi-manevi-itibat tazminatı talebine ilişkindir. Karşı dava, davalı adına tescilli ... numaralı markanın hükümsüzlüğü ile ceza mahkemesinde el konulan ürünler nedeniyle maddi ve manevi tazminat talebine ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde asıl ve karşı davanın reddine karar verilmiştir. Karar taraf vekilleri tarafından ayrı ayrı istinaf edilmiştir.
@@ -112,6 +122,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle 1-Davacı-karşı davalı vekilinin is
 
 ## İstanbul BAM 18. HD 2024/1449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050874900)
+
 Ltd Şirketi ile davalı arasındaki hizmet sözleşmesi nedeniyle davacının keşide ettiği senedin teminat senedi olması sebebiyle davacının borçlu olmadığına ilişkin menfi tespit davasıdır.Davacı dava konusu senedin şirket yetkilisi olduğu ... Ltd Şirketi ile davalı arasında hizmet alım sözleşmesi kurulduğunu, sözleşmenin teminatı olarak şirket yetkilisi olarak kendisinin senedi düzenleyerek verdiğini iddia etmektedir.Dava konusu yapılan, bir diğer ifade ile davada talep sonucu olarak varlığı ileri sürülen sübjektif bir hakkın var olup olmadığının anlaşılması, maddi hukukun o hakkın doğumunu veya sona ermesini kendisine bağladığı vakıaların doğru olup olmadığının tespit edilmesi sonucunda mümkün olur. Dava konusu hakkın ve buna karşı yapılan savunmanın dayandığı vakıaların var olup olmadıkları hakkında mahkemeye kanaat verilmesi işlemine ispat denir. (Kuru, B.: Hukuk Muhakemeleri Usulü, C.II, 6,b, İstanbul 2001, s. 6196; Postacıoğlu, İ. E./Altay, S.: Medenî Usul Hukuku Dersleri. 7.b, s. 558, n. 1069; Üstündağ, S.: Medeni Yargılama Hukuku, C.I-II, İstanbul 2000, s.612; Tanrıver, S.: Medenî Usûl Hukuku, C.I, Ankara 2016, s.741; Pekcanıtez. H./Atalay. O./Özekes, M.:
 Medenî Usûl Hukuku, 13.b., Ankara 2012, s.538). Vakıa (olgu) kendisine hukuki sonuç bağlanmış olaylardır. Bir vakıanın ispatı için başvurulan araçlara ise delil (kanıt) denir. Hukuk Muhakemeleri Kanunu delilleri senet, yemin, tanık, bilirkişi, keşif ve uzman görüşü olarak sıralamıştır. HMK'nun 266. maddesinde; çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Tarafların bilirkişi incelemesine dayandıkları göz önüne alındığında, davacının iddialarının ve davalının savunmasının değerlendirilmesi için davalı ile dava dışı ...
 
@@ -121,6 +133,8 @@ H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Davacının istinaf
 
 ## İstanbul BAM 17. HD 2024/1425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095979700)
+
 6100 sayılı HMK'nun 293. maddesi uyarınca, tarafların, dava konusu olayla ilgili olarak uzmanından bilimsel mütalaa alabilecekleri düzenlenmiş olup buna göre özel ve teknik konularda tarafların uzman görüşünden yararlanmaları, iddia ve savunmalarını bu görüşlerle desteklemeleri mümkün olmakla birlikte Mahkeme, uzman görüşü ile bağlı olmasa da delil olarak değerlendirmeye tabi tutmak zorundadır.Dava konusu olaya ilişkin düzenlenen 14/08/2019 tarihli uzman raporunda, klimanın güç kontrol biriminin yangında en fazla yanan ve ergiyen kısım olduğundan bahisle yangının, bu birimde meydana gelen bir kısa devre arızasından çıkmış olmasının son derece yüksek bir ihtimal olduğu mütalaa edilmiştir. Bu durumda yangının çıkış sebebine yönelik kesin bir tespit içermeyen ihtimale dayalı bu görüşe göre davalı kusurlu ve sorumlu kabul edilemez.
 Ayrıca İtfaiye Müdürlüğü tarafından düzenlenen 28/07/2019 tarihli yangın raporunda, yangının çıkış nedeninin elektrik kontağı olarak gösterilmesi ve davalının da yangının elektrik tesisatından kaynaklı bir arızadan çıktığını ileri sürmesi karşısında uzman görüşü raporunda, inceleme sadece klima üzerinde gerçekleştirilmiş olup belirtilen kısa devre arızasının elektrik tesisatından kaynaklanıp kaynaklanmadığına yönelik bir tespit de bulunmamaktadır. Olay sebebiyle düzenlenen eksper raporu ile yargılama aşamasında Mahkemece aldırılan ve dosya kapsamında yer alan bilgi, belge ve fotoğraflara göre düzenlendiği anlaşılan bilirkişi heyeti raporu ise farklı bir görüş ve tespit içermemekte olup uzman görüşünde yer verilen değerlendirmeler nazara alınarak hazırlanmıştır. O halde dosya kapsamı ve mevcut delil durumu itibariyle meydana gelen yangın sebebiyle davalının kusurlu olduğu ispatlanamadığından davanın reddine karar verilmesi gerekirken Mahkemece yazılı olduğu şekilde davanın kabulüne karar verilmesi isabetli olmamıştır.
 
@@ -129,6 +143,8 @@ Ayrıca İtfaiye Müdürlüğü tarafından düzenlenen 28/07/2019 tarihli yang�
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere,1-Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 11. Asliye Ticaret Mahkemesinin 2019/839 Esas, 2021/140 Karar sayılı ve 18/02/2021 tarihli kararının HMK'nun 353/1-b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087739600)
 
 Dava; dava dışı sigortalının kiracı olarak bulunduğu işyerinde, üst kattan su sızıntısı nedeniyle meydana gelen hasardan, yapı maliki olarak davalının sorumlu olduğu iddiası ile sigortalıya ödenen hasar bedelinin davalıdan tahsili istemine ilişkindir.
 
@@ -143,6 +159,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın isti
 
 ## İstanbul BAM 13. HD 2024/1363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072108300)
+
 Ayrıca yukarıda belirtilen ve genel kurul kararıyla yapılan kira ödemeleri de ... cari hesabına eklendiğinde tutarın çok yükseldiğinin açık olduğunu, ancak bu hususların hiç incelenmediğini, Tüm bunlarla birlikte bilirkişi raporundaki zarar iddiaların dikkate alınabilmesi için öncelikle dayanaklarının somut olarak ortaya konulması gerektiğini, ayrıca bilirkişilerin, müvekkil şirketin ilgili kanun düzenlemelerinden yararlanmasaydı oluşabilecek riskleri de dikkate alarak bir hesap yapması, ödemeye maruz kalınacak stopajları, vergi incelemesine maruz kalınması halinde doğacak cezalı vergileri ve sair tüm değişkenleri dikkate alıp bir tablo oluşturması ve zarar oluşup oluşmadığını ortaya koyması gerektiğini, 09.04.2018 tarihli bilirkişi raporunun 14. sayfasında aynen "ilgili kanunlar kapsamında yapılacak işlemler, kayıtlar, düzeltmeler; ortakların izni olmaksızın ortakların haklarına halel getirecek nitelikte taşıyamaz" denildiğini, bu açıklamanın Türk Ticaret Kanunu kapsamında hiçbir karşılığı olmadığını, zira genel kurulun devredilmez yetkileri 616 da sayılmış olup, vergi affına ilişkin yasalardan yararlanıp yararlanılmamasına karar verme yetkisi bu kapsamda değildir.
 Dolayısıyla bu hususta ortakların mutabakatının aranmayacağı açık olduğunu, bilakis Türk Ticaret Kanunu nun 623. Maddesinin 3. Fıkrası "Müdürler, kanunla veya şirket sözleşmesi ile genel kurula bırakılmamış bulunan yönetime ilişkin tüm konularda karar almaya ve bu kararları yürütmeye yetkilidirler." düzenlemesi olup, şirketin ilgili birimlerince şirket menfaatine olarak ilgili yasal düzenlemelerden yararlanıldığını,Yukarıda yapılan tüm açıklamalar çerçevesinde bilirkişi raporunda somut veriye dayanmayan, denetime elverişli olmayan, farazi düşünceye (iddiaya) dayalı ve yanlı olarak yapılmış açıklamalara dayanarak karar verilmesinin kabul edilemez olduğunu, Bilirkişi Raporunda Gündemin 3. Maddesinin İptali Konusundaki Görüş Muhasip Bilirkişi Tarafından Yapılan Ve Diğer Bilirkişi Tarafından Denetimden Geçmeyerek Kabul Gören Soyut İddialara Dayanmakta Olup İtiraz Ettiklerini, …
 
@@ -155,6 +173,8 @@ yapılamayacağına ilişkin ayrıntılı açıklamalar içeren İstanbul Bilirk
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 18. Asliye Ticaret Mahkemesi 15/04/2021 tarih ve 2017/668 Esas - 2021/306 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068511500)
 
 Sayılı ilamı ile davacı tarafın takip konusu genel kredi sözleşmesinden dolayı davalılardan bilirkişi tarafından tespit edilen miktar ve faiz oranı yönünden alacaklı olduğunu ispat ettiği anlaşılmakla, düzenlenen uzman bilirkişi raporunun da mahkememizce dosya kapsamına uygun olması ve denetime elverişli bulunması nedeniyle hükme esas alınarak davacı tarafın davalılardan takip konusu genel kredi sözleşmesinden dolayı davacı bankanın davalı borçlu hakkında başlattığı icra takibi kısmen haklı olup, bilirkişi tarafından tespit edilen alacak kalemleri doğrultusunda; davanın kısmen kabulü ile; davalıların İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı takip dosyasına yapmış olduğu itirazın kısmen ayrı ayrı iptali ile, takibin 31.983,84 TL asıl alacak, 653,06 TL işlemiş faiz, 32,65 TL BSMV, olmak üzere toplam 32.669,55 -TL üzerinden takip tarihinden borç tamamen ödeninceye kadar 19.421,42 TL matrah üzerinden %46,80 ve 12.570,40 TL matrah üzerinden %33 temerrüt faizi ile faizin %5 gider vergisi ile birlikte tahsilde tekerrür olmamak kaydıyla aynen devamına, fazlaya ilişkin istemin reddine, asıl alacak likit olduğundan asıl alacağın %20'si (6.396,76 TL) oranındaki icra inkar tazminatının davalılardan alınarak davacıya verilmesine karar verilmiştir. İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesinin 02/03/2023 tarihli 2021/333 E. 2023/361 K. Sayılı ilamı ile; "davalılar ... ve ...'in istinaf başvurularının HMK'nın 349/2. maddesi gereğince feragat nedeniyle reddine, Davalı ...'in istinaf başvurusu yönünden; Mahkemece alınan bankacı bilirkişi raporunda icra takibi ile talep edilen alacak kalemlerinin ayrıştırıldığı, asıl alacak içerisinde sekiz adet çekin ödenen yasal sorumluluk bedellerinin bulunduğu tespit edilmiştir.

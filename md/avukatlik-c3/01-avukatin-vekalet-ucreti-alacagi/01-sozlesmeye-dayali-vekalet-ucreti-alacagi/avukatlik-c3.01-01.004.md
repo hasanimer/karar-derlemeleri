@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/4086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774146300)
+
 Davacı, dava dışı ... ... vekili olarak İstanbul Anadolu 1. İş Mahkemesinin 2012/73 E. Sayılı dosyasıyla işçilik alacağı davasını açtığını, yargılamanın devamı sırasında ... ...'un işveren ile anlaşarak davadan feragat ettiğini ve davadan kazanılması gereken vekalet ücretini ödemediğini, Avukatlık Yasasının 165.
 
 …
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK'nın 428 i
 
 ## Yargıtay 3. HD 2022/1522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756208400)
+
 Mahkemece, asıl davanın kabulüne karşı davanın kısmen kabulüne karar verilmiş, hükme karşı davalı- karşı davacı istinaf yoluna başvurmuştur.
 
 …
@@ -51,6 +55,8 @@ Dosyaya kazandırılan ve aslı mahkeme kasasında muhafaza edilen “Avukatlık
 O halde mahkemece, bu husus değerlendirilerek sonucuna uygun bir karar verilmesi gerekirken yazılı şekilde yanılgılı gerekçe ile hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.
 
 ## Yargıtay 3. HD 2022/655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739051500)
 
 Davacı, davalının Kütahya 1. Noterliğinin 18/07/2016 tarih ve 12139 yevmiye nolu vekaleti ile avukatı olduğunu, ... Asliye Hukuk Mahkemesinin (İş Mahkemesi Sıfatıyla) 2016/1522 esas sayılı dosyasıyla ....
 
@@ -69,6 +75,8 @@ Adalet Bakanlığının 13/12/2021 tarihli yazısında; davacı avukatın ihbar 
 SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının HMK'nın 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz talebinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748100300)
 
 Davacı, davalı ...'in 17/01/2014 tarihinde verdiği vekaletname ile Tire 2. Asliye Hukuk Mahkemesinin 2013/19 esas sayılı boşanma davası ile Tire 2. Asliye Hukuk Mahkemesinin 2014/99 esas sayılı 400.000,00-TL müddeabihli katkı payı alacağı davasını takip etmekteyken, davalıların 07/05/2015 tarihli protokol ile anlaştıklarını ve aynı tarihte protokole dayalı olarak Tire 2.
 
@@ -93,6 +101,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların sair temyi
 
 ## Yargıtay 4. HD 2021/4974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731522800)
+
 Davalılar; davanın reddi gerektiğini savunmuştur.
 
 …
@@ -106,6 +116,8 @@ Dava, 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşıla
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile, "Kendisini vekil ile temsil ettiren davalı lehine karar tarihindeki AAÜT gereğince takdir edilen 750,00TL vekalet ücretinin davacıdan alınarak davalıya verilmesine," ilişkin hüküm fıkrası 5. bendinin hükümden çıkartılmasına, kararın davacı yararına düzeltilmiş bu biçiminin ONANMASINA …
 
 ## Yargıtay 3. HD 2021/4187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667308900)
 
 Davacı; avukat olduğunu, davalıyı ... Anadolu 21. İcra Müdürlüğü’nün 2013/13978, ...
 
@@ -128,6 +140,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen hükmün HUMK.n
 
 ## Yargıtay 3. HD 2021/2589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660162400)
+
 Mahkemece asıl davanın kısmen kabulüne yönelik verilen ilk karar, davalı tarafça temyiz edilmiş kararın, Yargıtay 13. Hukuk Dairesi’nin 19.12.2013 tarihli 2012/16238 Esas, 2012/29120 Karar sayılı ilamı ile onanması üzerine; davalı karar düzeltme talebinde bulunmuş, nihayetinde karar Yargıtay 13.
 
 …
@@ -139,6 +153,8 @@ Anılan karar ile taraflar arasındaki uyuşmazlığın, davalı ile dava dış�
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin Karar Düzeltme talebinin kabulü ile, Dairemizin 11.11.2020 tarihli, 2020/3264 Esas, 2020/6464 Karar sayılı ilamının kaldırılmasına ve mahkeme kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/1805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655549000)
 
 Davacı, alacaklı olduğu bonoların tahsili için davalı avukata vekaletname verdiğini ve bonoları teslim ettiğini, davalının azledilmesine rağmen bonoların kendisine iade edilmediğini, bonoların bedelinin davalıdan tahsili için başlatılan icra takibine de haksız itiraz edildiğini ileri sürerek itirazın iptaline ve %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -159,6 +175,8 @@ SONUÇ: Yukarıda 1. Bentte açıklanan nedenlerle temyiz olunan hükmün davac�
 
 ## Yargıtay 3. HD 2021/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649128000)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece, yetkisizlik kararının yerinde olmadığına ilişkin bozmaya uyularak yapılan yargılama sonucu; davanın kısmen kabulüne, İzmir 1. İcra Dairesi'nin 2011/198 esas sayılı takibinde davalının borca itirazının kısmen iptaline, takip tarihinden itibaren yasal faiziyle 357.822,45-TL'nin tahsili bakımından takibin devamına, fazlaya dair itirazın iptali isteminin reddine, alacak likit olmadığından şartları oluşmayan inkar tazminatı talebinin ve alacaklının kötü niyeti sübuta ermediğinden şartları oluşmayan davalının kötü niyet tazminat talebinin reddine, karar verilmiş, karar davalı tarafça temyiz edilmiştir.
@@ -175,6 +193,8 @@ Dava dışı avukat ile davalı şirket arasında imzalanan ve ücrete ilişkin 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle davalının temyiz itirazının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/1306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579655200)
 
 Davacı avukat, 04.01.2010 tarihli vekaletname ile davalının vekili olarak tayin edildiğini, bu kapsamda davalıya karşı Küçükçekmece 2. Aile Mahkemesi’nde 2009/1578 Esas numarası ile açılan boşanma davasını davalı vekili olarak takip ettiğini, ayrıca bu dava devam ederken iki kez uzaklaştırma kararı aldığını, Küçükçekmece 3. Aile Mahkemesi’nde davalıya karşı açılan 2010/1514 E sayılı katkı payı davasını davalının vekili olarak takip ettiğini, ...
 
@@ -194,6 +214,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenle davalının tüm, davacının sai
 …
 
 ## Yargıtay 4. HD 2020/782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593093900)
 
 Dava, kasten yaralama ve hakaret nedenlerine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -215,6 +237,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen neden
 
 ## Yargıtay 13. HD 2020/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586802300)
+
 Davalılar, kazanılmış olan alacaklarının henüz tahsil edilmediğini, tahsilat sonucunun beklenmesi gerektiğini savunarak davanın reddini dilemişlerdir.
 
 Mahkemece, takibin 3.000,00 TL müvekkillerden alınacak vekalet ücreti, 6.278,00 TL hasımdan alınacak vekalet ücreti, 250,00 TL icra vekalet ücreti ve 1.181,67 TL işlemiş faiz olmak üzere, toplam 10.709,67 TL üzerinden ve sadece asıl alacak olarak nitelendirilen 9.528,00 TL'ye takip tarihinden itibaren yasal faiz uygulanmak suretiyle devamına, 9.528,00 TL üzerinden, %20 icra inkar tazminatının davalılardan tahsili ile davacıya verilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -227,6 +251,8 @@ Asliye Hukuk Mahkemesi’nde görülen davanın 01/04/2009 tarihinde açılıp, 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2. bent gereğince hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/11256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576180400)
 
 Davacı avukat olduğunu, davalıların kendisinden hukuki yardım istemeleri üzerine, davalılara yönelik kambiyo senetlerine mahsus takip yolu ile başlatılan icra takipleri nedeniyle menfi tepit davası açtığını, ayrıca davalı ...’a vekaleten de 3 adet taahhüdü ihlal davalarına girerek takip ettiğini, bu işler için davalı ... ile ücret sözleşmelerinin imzalandığını, ancak vekalet ücretinin ödenmediğini ileri sürerek; 20.2.2014 tarihli sözleşme gereği 5.000,00 TL maktu ücret, 6.900,00 TL karşı yan vekalet ücreti, menfi tespit davası değerinin %5’i oranında olan 3.000,00 TL, 10.11.2014 tarihli sözleşme gereğince de 12.282,74 TL toplamı 27.182,74 TL’nin %18 Kdv’si ile birlikte toplam 32.074,74 TL’nin sözleşme ile belirlenen aylık %15 faizi ile birlikte davalı ...’dan, 900,00 TL’nin ise yasal faizi ile birlikte davalı ...’dan tahsiline karar verilmesini istemiştir.
 
@@ -246,6 +272,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın d
 
 ## Yargıtay 13. HD 2019/9136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591534700)
+
 Davalı, davanın reddini dilemiştir.
 
 …
@@ -260,6 +288,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı-birleşen dosya 
 
 ## Yargıtay 4. HD 2019/5996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561346000)
+
 Davalı, davanın reddedilmesi gerektiğini savunmuştur.
 
 …
@@ -269,6 +299,8 @@ Dosya kapsamından, davacının icra takibine konu alacağı Avukatlık Kanunu�
 SONUÇ: Temyiz olunan kararın yukarıda (2) numaralı bentte açıklanan nedenle hüküm fıkrasının 2. bendinin tamamen çıkarılmasına; davacının diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 12/12/2019 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2018/1399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407227300)
 
 Davacılar, davalının avukatlığını üstlenerek ... Sulh Hukuk Mahkemesi'nin 2000/630 E, ... Asliye Hukuk Mahkemesi'nin 2011/237 E, ...
 

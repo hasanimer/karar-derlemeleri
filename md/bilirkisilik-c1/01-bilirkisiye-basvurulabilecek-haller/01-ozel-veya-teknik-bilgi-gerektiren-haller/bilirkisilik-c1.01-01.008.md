@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2024/11937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116674900)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -44,6 +46,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının yukarıda açıklanan nedenlerle
 
 ## Yargıtay 4. HD 2024/8132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115155900)
+
 Davacı vekili dava dilekçesinde; davalının zorunlu trafik sigortacısı olduğu aracın karıştığı 15.01.2021 tarihli kazada, kaldırımda yaya olarak bulunan davacının yaralandığını, sunulan rapora göre %8 oranında malul kaldığını, davalı tarafça yapılan ödemenin gerçek zararı karşılamadığını belirterek fazlaya dair hakları saklı kalmak kaydıyla toplam 100,00 TL tazminatın davalıdan tahsilini talep etmiş, 02.02.2022 tarihli dilekçesi ile talebini 108.866,60 TL'ye yükseltmiştir.
 
 …
@@ -60,6 +64,8 @@ Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebepl
 
 ## Yargıtay 12. HD 2024/6990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092572600)
+
 Mahkemece davanın kabulüne, icra takibinin durdurulmasına, kötü niyet tazminat talebinin reddine karar verildiği, …
 
 …
@@ -71,6 +77,8 @@ Bilirkişi raporu, hakim veya mahkeme için bağlayıcı nitelikte bir delil de�
 Bodrum 2. İcra Hukuk Mahkemesinin 14.12.2022 tarih ve 2021/85 E. - 2022/923 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/5054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123539000)
 
 İlk Derece Mahkemesi kararına karşı davalı vekilince istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 45.
 
@@ -96,6 +104,8 @@ SONUÇ: Yukarıda (2) numaralı paragrafta açıklanan nedenlerle, davalı vekil
 
 ## Yargıtay 3. HD 2024/3623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095291400)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -115,6 +125,8 @@ Dairenin 21.11.2022 tarihli ve 2022/5159 E., 2022/8768 K. sayılı ilamıyla; bi
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/3181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116500300)
 
 Mahkemece bozmaya uyularak yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
 
@@ -138,6 +150,8 @@ Değerlendirme bölümünün (1) ve (2) numaralı bentlerinde açıklanan sebepl
 
 ## Yargıtay 4. HD 2024/2763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115076400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -157,6 +171,8 @@ Uyuşmazlık konusu hususlar ve hasar bedelinin belirlenmesi özel ve teknik bil
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/13643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115077900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -178,6 +194,8 @@ Davalı ... Elektrik Dağıtım A.Ş vekilinin yerinde görülmeyen tüm temyiz 
 
 ## Yargıtay 8. CD 2023/10070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977291800)
+
 Dava konusu olay; Çorum L Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olan sanığın komidininden elde edilen misina nedeniyle, ceza infaz kurumuna yasak eşya sokma suçunu işlediğine ilişkindir.
 
 …
@@ -194,6 +212,8 @@ Gerekçe bölümünde açıklanan nedenlerle Samsun Bölge Adliye Mahkemesi 8. C
 
 ## Yargıtay 4. HD 2023/8046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038269600)
+
 Davacı vekili dava dilekçesinde; davalı nezdinde işyerim sigorta poliçesi kapsamında teminat altına alınan davacıya ait Enertek Güneş Enerjisi Santrali işyerinde Kasım 2019 - Ekim 2020 dönemindeki fizibilite raporuna göre düşük üretim gerçekleştiğinden poliçe kapsamındaki performans kaybı teminatı dahilinde oluşan 12.613,80 dolar zararın tahsilini talep etmiştir.
 
 …
@@ -209,6 +229,8 @@ Davalı, davacıya cevap vermemiştir.
 Değerlendirme bölümünde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/7966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948140400)
 
 Davacı vekili dava dilekçesinde; 26.09.2019 tarihinde meydana gelen 5,8 büyüklüğündeki deprem nedeniyle davacıya ait konutun ağır hasar gördüğünü, riskli ... olduğunun yetkili kurumca saptanıp tahliyesine karar verildiğini, davalıya yapılan başvuru üzerine 167,37 TL tazminat ödendiğini ancak zararlarının tamamen karşılanmadığını belirterek ve belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 40.001,00 TL tazminatın davalıdan tahsilini talep etmiştir. Talebini bedel artırım dilekçesiyle 78.571 TL'ye artırmıştır.
 
@@ -229,6 +251,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 6. HD 2023/3686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985356000)
+
 Davacılar vekili dava dilekçesinde özetle; Karşıyaka 2. Noterliğinin 28.06.2010 tarihli Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi ve teknik şartnamesi gereğince, İzmir ili, Karşıyaka ilçesi, Şemikler Mah.
 
 …
@@ -245,6 +269,8 @@ Bu durumda mahkemece yapılacak iş; 6100 sayılı HMK'nın 266 ve devamı madde
 Temyiz olunan Bölge Adliye Mahkemesi kararının temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985504300)
 
 Davacı vekili; müvekkillerinin oğlu ...'in 05.01.2013 tarihinde davalıya ait ...adlı ... yerinden torpil diye adlandırılan patlayıcı maddeyi satın aldığını, küçük ...'in davalıdan aldığı torpili evinin önünde patlatmak istediğini, torpil maddesinden birini ateşlediğini ve uzağa fırlattığını, diğer torpilin yanmadığını bunun üzerine ...'in torpilin düştüğü yere gittiğini, torpili yerden almadan tekrar kibrit ile ateşlediğini, torpili ateşledikten sonra kalkmaya fırsat bulamadan torpilin patladığını, patlama sonucu ...'in sol gözünü kaybettiğini, müvekkillerin oğlu ...'in olay tarihinde 13 yaşında olduğunu, proteknik maddelerin kırtasiyelerde satışının yasak olduğunu, davalının bu satış yasağına uymadığını, 13 yaşındaki küçüğe patlayıcı madde satarak dava konusu olayın meydana gelmesine sebebiyet verdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 60.000,00 TL maddi tazminat ile manevi üzüntülerinin bir nebze olsun giderilebilmesi için 40.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -268,6 +294,8 @@ Yukarıda açıklanan sebeplerle mevcut durum itibariyle bilirkişi raporu alın
 
 ## Yargıtay 4. HD 2023/3458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984691000)
+
 Davalı vekili cevap dilekçesinde; sigortalının poliçe başlangıcından önce var olan hastalığını şirkete bildirmediğini, poliçenin tanziminden önce 17.07.2017 tarihinde Giresun Ada Hastanesinde yapılan endoskopi sonucunda gastrit, kös gevşekliği, grade 2 özafajit bulguları tespit edildiğini, beyan edilmeyen bu hastalığın mevcut şartlarda akdi yapmaya engel olduğunu, davacı bunu beyan etmiş olsaydı şirketin riski değerlendirerek ya poliçeyi hiç akdetmeyeceğini ya da şarta bağlı işlem yapacağını, bu sebeble poliçenin iptal edilmediğini ancak “üst gastrointsetinal sistem hastlalıkları kontrol ve komplikasyon tedavisi hariçtir” şeklinde muafiyet uygulaması olduğunu, rahatsızlığın poliçe öncesi varlığının kabul edilmemesi halinde alınması gereken primler ile alınan primler arasındaki oranın hesaplanarak tazminattan belirlenen oranda indirim yapılması gerektiğini belirterek davanın reddini savunmuştur.
 
 …
@@ -283,6 +311,8 @@ Dava Sağlık Sigortası poliçesine dayalı tedavi gideri tazminatına ilişkin
 Değerlendirme bölümünün (2), (3) ve (4) numaralı bentlerinde açıklanan sebeblerle, davalı vekilinin temyiz itirazlarının kabulü ile ... kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985381900)
 
 Davacı vekili; müvekkili şirket ile davalı arasında ... abonelik sözleşmesi akdedildiğini, davalı borçlunun 2019/6-7-8-9-10-11-12 ve 2020/1 dönem faturalarını ödememesi nedeniyle hakkında icra takibi başlatıldığını, davalının takibe haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına, müvekkili şirket lehine inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -301,6 +331,8 @@ Adalet Bakanlığının bu yöne ilişen temyiz itirazının da kabulüne karar 
 Değerlendirme bölümünde yer verilen (1) ve (2) numaralı bentte açıklanan sebeplerle, Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz isteminin kabulü ile kararın bu yönlerden sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964748000)
 
 Davacı; maliki bulunduğu 68 ve 74 parsel sayılı taşınmazları takas etme hususunda dava dışı İstanbul Büyükşehir Belediyesi ile anlaştığını, takas işleminin 68 parsel sayılı taşınmazın tapu kaydı üzerindeki vakıf şerhinin kaldırılması suretiyle gerçekleştirilebileceğinin bildirilmesi üzerine 302.237 TL taviz bedelini 17.04.2008 tarihinde davalı kuruma ödemek zorunda kaldığını, şerhe konu vakfın gayri sahih olması nedeniyle yapılan ödemenin yersiz olduğunu ileri sürerek, 302.237 TL’nin ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
 

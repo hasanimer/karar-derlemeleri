@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/1110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947619300)
+
 İlk Derece Mahkemesi Kararı:Mahkemece; "DAVANIN KISMEN KABULÜNE; - Davalıların İstanbul ... İcra dairesinin ... esas sayılı dosyasına itirazının kısmen iptali ile takibin 19.624,82 TL üzerinden takip tarihinden itibaren yıllık %24.55 faiz yürütülmek suretiyle takibin devamına,-Fazlaya ilişkin talebin reddine,-Hüküm altına alınan alacağın %20'si üzerinden hesaplanan 3.924,96-TL icra inkar tazminatının davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, " karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalılar vekilinin ist
 
 ## İstanbul BAM 44. HD 2023/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896133400)
+
 11/02/2011 tarih ve ... yevmiye nolu Finansal kiralama Tadil Sözleşmesi uyarınca tadil sözleşme gününden önceki bütün alacakların taraflar arasında yapılan sözleşmeyle yeni ödeme planına bağlandığını, bu husus gözetilmeden tadil sözleşmesine aykırı olarak tadil sözleşmesinden sonra davacı yanca tek taraflı olarak düzenlenen temerrüt faizi faturalarının yine sadece davacının ticari defterleri dikkate alınarak geçerli kabul edildiğini, 11/02/2011 tarihli tadil sözleşmesinden sonra 13/01/2014 tarihinde müvekkillerince, borç teminatı olarak verilen ipoteğin fekki için bankanın talepleri doğrultusunda 73.446-EURO ve 200-TL ödendiğini, yani ilk kiralama sözleşmesinden tadil sözleşmesine kadar geçen sürede oluşan alacak ve borçların tadil sözleşmesiyle yeniden düzenlendiğini, ardından da 13/01/2014 tarihinde bankanın bütün alacaklarına kavuşarak ipotek teminatını fekkettiğini, herkesçe malum olduğu üzere hiçbir bankanın hiç bir suretle alacağını tastamam almadan ipoteğini fekketmeyeceğini, bu ödemeyle birlikte borç teminatı ipoteğin, davacı şirketçe kaldırıldığını, davacıya ana para ve faiz borcu kalmadığını, bu husus dikkate alınmadan hüküm kurulmasının hatalı olduğunu, müvekkilinin
 fazla ödemelerinin dikkate alınmadığını, Eldeki davada hakkaniyetli bir hüküm kurulabilmesi için müvekkilinin yaptığı bütün ödemelerin ay-ay sıralı bir şekilde davacının iddialarıyla karşılaştırılması gerektiğini, sadece davalının ticari defterleri dikkate alındığı için müvekkili tarafından yapılan ödemelerin de hangi paranın ana para, hangisinin faiz ve hangi ödemelerin temerrüt faizine dair olduğunun tespiti yapılmadan hüküm kurulduğunu, bu tespiti içeren denetlemeye müsait bir bilirkişi raporu olmadan hüküm kurulmasının hatalı olduğunu beyan ederek, Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, fatura alacağından kaynaklı icra takibine vaki itirazın iptali davasıdır.
 
@@ -52,6 +56,8 @@ Bu durum Yargıtay uygulamalarında sapma göstermeyen şekilde Borçlar Kanunu'
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 3. Asliye Ticaret Mahkemesi'nin 03/07/2019 tarih ve 2014/1316 E., 2019/609 K. sayılı kararına karşı taraf vekillerince yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/1071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785720200)
 
 Noterliğinin 18.07.2005 tarih ve ... yevmiye numaralı ... sözleşme numaralı finansal kiralama sözleşmesi ve Beşiktaş ... Noterliğinin 16.02.2009 tarih ... yevmiye numaralı tadil sözleşmesi ile finansal kiralama sözleşmesi düzenlendiği, davalıların, sözleşmeyi müşerek ve mütesselsil kefil sıfatıyla imzaladıkları, Sözleşmenin 16. Maddesinde kefalet limitlerinin düzenlendiği, kiralayan davacının alacağı için işlemiş ve işleyecek faizlerden kefillerin tamamen sorumlu olduğunun kabul edildiği, Sözleşmenin 10. maddesinde, sözleşmenin herhangi bir aşamasında ödenmesi icap eden MTV vb. diğer vergilerin kiracı tarafından ödeneceğinin belirlendiği, Sözleşmenin 22. Maddesinde, temerrüt tarihinde ... Bank A.Ş'nın kısa vadeli kredilere uyguladığı en yüksek kredi faiz oranın iki buçuk katı oranında hesaplanacağının belirlendiği, ... Bankasında kısa vadeli kredilere uygulanan en yüksek faiz oranının, gelen müzekkere cevabında %60 olarak faiz uygulandığının bildirildiği, davacı tarafın buna göre %150 oranda faiz talep edebileceği, fakat icra takibinde, yıllık %50 oranında faiz uyguladığı anlaşılmıştır.
 Sözleşme uyarınca dava dışı şirketin ve davalıların kira borcunun bulunmadığı, ancak dava dışı şirket tarafından satın alma opsiyon hakları, kullanılmadığından kiralayanın mülkiyetinin halen davacı tarafta gözüktüğü görülmektedir. Davacı taraf Beşiktaş ... Noterliğinin 01.02.2013 tarihli ... sayılı ihtarname keşide etmiş, ihtarname dava dışı asıl borçluya 05.02.2013 tarihinde, her iki davalıya da 02.05.2013 tarihinde tebliğe çıkarılmış, fakat adres değiştirme nedeniyle ve yine adreslerinin bilinmediğinden iade edildiği anlaşılmış olmakla birlikte, Sözleşmede, kiralayan ile müteselsil kefillerin ödeme planında belirtilen adreslerinin tebligat adresleri olduğu, belirtilen bu adreslere yapılacak olan her türlü tebligatın kendilerine yapılmış olacağı, Tebligat Kanunun 35.
@@ -65,6 +71,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalılar vekilinin i
 
 ## İstanbul BAM 16. HD 2022/539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742526600)
+
 …
 
 : Dava, davalılardan ... A.Ş. Tarafından ipoteğin paraya çevrilmesi yoluyla başlatılan takip nedeniyle ipoteğin devri işleminin usulsüz olduğundan bahisle borçlu olunmadığının tespiti ve takibin iptali talebine ilişkindir. Dosya içeriğinde dava dışı ... şirketi ile davalılardan ... A.Ş. Arasında 28/09/2006 tarihinde finansal kiralama sözleşmesi imzalandığı, davacının bu sözleşmede müşterek borçlu müteselsil kefil olarak yer aldığı, aynı zamanda davacının taşınmazı üzerinde davalı ... lehine ipotek tesis ettiği, davalı ... şirketinin 24/02/2009 tarihli ihtarname ile borcun ödenmesini istediği, borcun verilen 60 günlük süre içerisinde ödenmemesi halinde sözleşmenin feshedilmiş sayılacağı hususunun belirtildiği görülmüştür. Davacı taraf davalıyla bir araya gelerek feshin kabulü protokolünün hazırlandığını ileri sürmüş, davacı tarafından sunulan bu belgede davalı ... şirketinin imzasının bulunmadığı, davalı ... tarafından sunulan feshin kabulü protokolün ise 13/11/2019 tarihli olup, bu protokolde davalı ... şirketinin imzasının bulunduğu görülmüştür. Yine dosya içeriğinden dava dışı kiracı şirketin finansal kiralama konusu malları davalı ... şirketine teslim ettiği anlaşılmıştır.
@@ -74,6 +82,8 @@ Gerek alınan 06/02/2018 tarihli ek rapor içeriğinden kiracı şirketin borcun
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771073100)
 
 İhtarın gönderildiği 28/09/2009 tarihi itibariyle yürürlükte olun 3226 Sayılı Finansal Kiralama yasasının 23.maddesinde ''Kiralayan, finansal kiralama bedelini ödemede temerrüde düşen kiracıya verdiği otuz günlük süre içinde de bu bedelin ödenmemesi hâlinde, sözleşmeyi feshedebilir.
 Ancak, sözleşmede, süre sonunda mülkiyetin kiracıya geçeceği kararlaştırılmış ise, bu süre altmış günden az olamaz.'' hükmü mevcut ise de; yasada açıkça belirtildiği üzere, verilecek 30 ve 60 günlük süreler kiracıya gönderilecek ihtarlara ilişkin olup, kefil yönünden sözleşme hükümleri uygulanacağından, finansal kiralama sözleşmesinin Madde 43- İş bu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfali ile imzalamış olan gerçek ve/veya tüzel kişiler, sözleşme ekinde yer alan ödeme planında belirtimiş olan kira bedellerinin toplamından sorumlu olduklarını, bu bedelleri iş bu sözleşmenin diğer maddelerinde ve ödeme planındaki esaslara göre ödemeyi, borçlar vedelerinde ödenmediği takdirde sözleşmenin ilgili hükümleri ile belirlenen oranlarda temerrüt faizi ödemeyi, kiracının temerrüt tarihinin kendileri içinde aynen geçerli olduğunu, kendilerini temerrüde düşürmek için ayrıca bir ihtara gerek olmadığını beyan, kabul ve taahhüt ederler, düzenlemesi karşısında, kefile gönderilecek ihtarnamede ödenmeyen taksitlerin bildirileceğine, 30 ve 60 günlük süre verileceğine ilişkin hüküm bulunmadığından, davacı vekilinin istinaf sebebinin reddine karar verilmesi gerekmiştir.
@@ -89,12 +99,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı ve davalı vek
 
 ## İstanbul BAM 44. HD 2022/353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743244100)
+
 Sayılı dosyasında davalı konumundadır. Bu davadaki talep; Ankara ... Noterliği'nin 18/04/2007 tarihli ... yevmiye numaralı ve Ankara ... Noterliği'nin 20/09/2007 tarihli ... yevmiye numaralı Finansal Kirala Sözleşmelerinde müşterek borçlu müteselsil kefil olarak ...'e atfen atılı imzanın eli mahsulü olmadığının tespitine ilişkindir. Gecikme faizine ilişkin hüküm asıl dava olan İstanbul 9. Asliye Ticaret Mahkemesi'nin 2010/33 esas sayılı davasındaki talep yönünden verildiğinden, davalı ... 2010/33 esas sayılı davada taraf olmadığından, hakkında alacağın tahsiline ilişkin hüküm kurulmamıştır. Davada taraf sıfatı olmayan ve hakkında hüküm kurulmayan şahsın karar aleyhine istinaf yasa yoluna başvurma hakkı olmadığından faiz oranında indirim yapılmasına ilişkin istinaf sebebinin reddi gerekmiştir.
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, asıl dava davacısı ve birleşen dava (temlik alan) davalısı ... A.Ş. Vekilinin ve birleşen dosya davalısı ...'un istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 9. Asliye Ticaret Mahkemesi'nin 08/10/2020 tarih ve 2010/33 E. 2020/541 K. Sayılı kararına karşı asıl dava davacısı ve birleşen dava (temlik alan) davalısı ... A.Ş. vekili ile birleşen dosya davalısı ... tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733617500)
 
 Dava, finansal kiralama sözleşmesinde kefil sıfatı bulunan davalılar hakkında bina vergisi ödenmemesi sebebiyle başlatılan takibe itirazın iptali istemine ilişkindir.
 
@@ -106,6 +120,8 @@ hesaplanmasının yerinde olduğu, her iki taraf tacir olup genel işlem koşull
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 12. Asliye Ticaret Mahkemesi'nin 29/12/2017 tarih ve 2015/838 E., 2017/1228 K. sayılı kararına karşı davalılar ..., ..., ... A.Ş. vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723600400)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 14. Asliye Ticaret Mahkemesi'nin 14.05.2019 tarih ve 2015/635 Esas - 2019/473 Karar sayılı kararıyla; "...davacı ile davalı ve dava dışı borçlular arasında Beşiktaş ...
 
@@ -119,6 +135,8 @@ Sahtelik iddiasının sabit görülmesi halinde noterlik çalışanlarının Not
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 14.Asliye Ticaret Mahkemesi'nin 14/05/2019 tarih, 2015/635 E. - 2019/473K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/1572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680318500)
 
 DELİLLER: Taraflar arasında Beşiktaş ...Noterliğinin 30.07.2018 tarih ve ... Yev.numaralı Finansal Kiralama Sözleşmesi ile davacı kiralayanın davalı kiracıya İstanbul Çekmeköy ... Mev. Tapuda ... pafta ... Ada, ... Parsel numaralı taşınmazı kiraladığı, davalı şirketin sözleşmedeki adresinin "... Mah. ... Bölgesi ...Cad. No:... Ümraniye / İstanbul" olduğu, sözleşmenin 33.maddesinde; "Sözleşmedeki kiracı ve kefil isim ve unvanların karşısındaki adreslerinin kanuni yerleşim yeri olduğunu kabul ettikleri, adresin değişmesi halinde derhal noter aracılığı ile kiralayana bildirme yükümlülüğünün bulunduğu, bildirilmediği takdirde sözleşmedeki yazılı adrese yapılacak tebligatların kendilerine tebliğ edilmiş sayılacağını kabul ve taahhüt ettiklerinin" düzenlendiği görülmüştür. "Beşiktaş ...Noterliğinin 28.05.2018 tarih ve ...
 Yev.numaralı" ihtarnamesinden; davacı kiralayanın davalı kiracı ve kefiller aleyhine dökümü yapılan 891.627,55 TL kira ve temerrüt borcunun 60 gün içerisinde ödenmesi aksi takdirde FKS'nin ve eklerinin ikinci bir ihtara gerekçe kalmaksızın feshedilmiş olacağının ihtar edildiği, ihtarname ekindeki tebliğ şerhinden davalı şirketin sözleşmedeki adresine çıkarılan tebligatın 30.05.2018 tarihinde muhatabın adresten taşınmış olması nedeniyle tebliğ edilemediği, ikinci bir adrese daha tebligat çıkarıldığı, bu adresinde kapalı olması nedeniyle tebligatın, muhtara bırakılarak komşusuna haber verildiğinin yazılı olduğu görülmüştür. Dosya kapsamından davalı şirketin iflas ettiği, mahkemenin İİK 194.madde gereğince ikinci alacaklar toplantısının beklenmesine karar verdiği görülmüştür. Mahkemenin, İflas İdari Memurlarına 08.10.2020 tarihli muhtıra çıkarılarak davacı vekilinin İflas İdaresine 20.06.2019 tarihli dilekçesi ile başvurarak Finansal Kiralamaya konu malların tefrikinin talep ettiğini beyan ettiği bildirilerek, talep hakkında karar verilip verilmediği, verilmiş ise karar örneğinin gönderilmesi, verilmemiş ise sebebinin bildirilmesinin sorulduğu anlaşılmıştır.

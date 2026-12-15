@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157791100)
+
 Karara karşı davacılar muhalefet şerhi eklemişlerdir.-Gündemin "Denetim kurulu raporunun ibra edilmesi" ile ilgili 10. maddesi ile, denetim kurulu raporunun 6 ret oyuna karşılık 24 kabul oyu ile ibra edildiği anlaşılmıştır. Karara karşı davacılar muhalefet şerhi eklemişlerdir. -Gündemin "Yönetim kurulunun hazırlamış olduğu 2019 yılı gelir gider hesabının kabul edilmesi, bilançonun ibra edilmesi" ile ilgili 11. maddesi ile, bilançonun ibrasının 01.01.2019 - 30.06.2019 ve 30.06.2019 - 31.12.2019 dönemi olarak iki ayrı şekilde ibraya sunulduğu, 01.01.2019 - 30.06.2019 arası dönem için 27 ret ve 6 kabul oyuyla ibra edilmediği, 30.06.2019 - 31.12.2019 arası dönemi için hazırlanan yönetim kurulu raporunun ise 27 ret ve 6 kabul oyuyla oyçokluğuyla ibra edildiği anlaşılmıştır.
 Karara karşı davacılar muhalefet şerhi eklemişlerdir.-Gündemin "Kooperatifin taraf olduğu ihtilaflar, yönetim kurulumuz tarafından yapılan şikayetler nedeniyle açılan soruşturmalar, yargıya intikal eden-etmemiş olan ihtilaflar ve yönetim kurulunun işlemleri hakkında bilgi verilmesi, durumun görüşülmesi, ihtitafların halli konusunda gereken kararların alınması ve kooperatif imkanlarından yararlananların ve üyelerin yükümlülüklerinin belirlenmesi" ile ilgili 12. maddesi ile, üyelere ek yükümlülük getirilmediği azıklanarak önceki genel kurullarda belirlenen yükümlülüklerin yerine getirilmesinin istenildiği, ayrıca denetim kurulu raporunda belirtilen konularda azledilen yönetim kurulu hakkında tazminat davası açılması önerisinin müzakereye açılması neticesinde 6 ret oyuna kaşılık 28 kabul oyu ile azledilen yönetim kurulu hakkında denetleme kurulu raporunda belirtilen konularda tazminat davası açılmasına oyçokluğu ile karar verildiği anlaşılmıştır.
 Karara karşı davacılar muhalefet şerhi eklemişlerdir.-Gündemin "2020 tahmini bütçesinin okunması, müzakere edilmesi, kabulü, kalemler arası aktarma yetkisinin verilmesi" ile ilgili 14. maddesi ile, 2020 tahmini bütçesinin müzakere edilerek oylanması neticesinde 25 kabul 6 ret oyuyla kabul edildiği anlaşılmıştır.
@@ -38,6 +40,8 @@ Davacı vekili ise 14/09/2021 tarihli bilirkişi raporuna karşı beyan dilekçe
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Asıl dosya davacısının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b.1 bendi gereğince esastan REDDİNE,2-Birleşen dosya davacılarının istinaf başvurusunun yukarıda belirtilen nedenlerle KABULÜ İLE, İstanbul 20. Asliye Ticaret Mahkemesinin 2020/539 Esas, 2021/651 Karar sayılı dava dosyası ile birleştirilen İstanbul 4.Asliye Ticaret Mahkemesinin 2020/614 Esas, 2020/649 Karar sayılı dosyası hakkında Mahkemece verilen 16/09/2021 tarihli kararın 6100 sayılı HMK'nun 353/1-b.2 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2025/912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138000300)
 
 Davalı vekili cevap dilekçesinde özetle; davayı kabul etmediklerini, davacının haksız davasının reddini talep ettiklerini, yapımı tamamlanan konutların kesin maliyet bedelinin çıkarıldığını, davalının ödemesini yaparak tapusunu aldığını, davalının hazirun listelerinde yer almadığını, genel kurullara davet edilmediğini, davalının üyeliğinin zımnen sona erdiğini, davalı nezdinde alacağın muaccel olmadığını, davacı talebinin zamanaşımına uğradığını, davacı kooperatif defter ve belgelerinde herhangi bir alacak kaydının olmadığına ilişkin bilirkişi raporları bulunduğunu, davalının borcundan daha fazlasını ödediğinin bilirkişi incelemesi ile ortaya çıkacağını belirterek davanın reddine, yargılama gideri ve avukatlık ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -56,6 +60,8 @@ Atm 2023/1112 E VE 2023/1111 K sayılı sayılı dosyalarında alınan bilirkiş
 KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 10/12/2024 tarih ve 2024/7 E - 2024/1115 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140280000)
 
 Davalı cevap dilekçesinde özetle; alınan kararın ve yapılan işlemin sözleşmeye uygun olduğunu, eşitlik ilkesine aykırı olmadığını, davacı ...'nin o tarihte fiilen bir aracı bulunmadığından ve diğer davacılarında fiilen çalışmadığından davacılara mazot desteği yapılmamasının eşitliğe aykırılık oluşturmadığını, nispi eşitliğin nazara alındığını, satılan araçların kooperatifin aktifinin %75'ini oluşturmadığından genel kurul kararının gerekli olmadığını, davanın hak düşürücü süre içerisinde açılmadığını belirterek davanın reddini talep etmiştir.
 
@@ -78,6 +84,8 @@ Davalı kooperatif yönetim kurulu tarafından satılan araçlara ilişkin bedel
 
 ## Sakarya BAM 7. HD 2025/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142315300)
+
 Davalılar vekili cevap dilekçesinde özetle; alacağın varlığının kooperatif bilançosu ile sabit olduğu, yapılan haciz ve tahsilat işlemlerinin usulüne uygun olduğu, bilançonun resmi belge niteliği haiz olduğu, müteveffanın ... ile profesyonel iş ilişkisi dışında bir bağlantı veya anlaşması bulunmadığı, kat maliklerinin aidat yatırmakla yükümlü oldukları, davacının iddia ve taleplerinin tümünün gerçek dışı olup dürüstlük kuralına aykırı olduğu beyanı ile davanın reddini talep etmiştir.
 
 …
@@ -97,6 +105,8 @@ Dava; davacı kooperatifin eski yöneticisi ve davalıların murisinin alacaklar
 Ancak 1163 sayılı Kooperatifler Kanununun 98. maddesinde, bu kanunda aksine açıklama olmayan hallerde TTK.'daki anonim şirketlere ilişkin hükümlerin uygulanacağı belirtilmiş, 6102 sayılı TTK.'nın 395/1. maddesinde yönetim kurulu üyesinin genel kuruldan izin almadan şirketle kendisi veya başkası adına herhangi bir işlem yapamayacağı aksi halde şirketin yapılan işlemin batıl olduğunu ileri sürebileceğini hüküm altına alınmıştır.
 
 ## İstanbul BAM 45. HD 2025/664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160416600)
 
 Kooperatifler Kanunu'nun; toplantı nisabı sağlanmadan alınan kararları (KK m.45, 21, 22); temsile ilişkin hükümlere uyulmaksızın alınan kararları (KK m.49) ve karar nisabına uyulmaksızın alınmış kararlar (KK m.22, 51, 52, 84) emredici kanun hükümlerine aykırılık teşkil ettiğinden mutlak butlanla batıl kararlar olup, somut olayda davalı kooperatifin üye sayısı 2184 olup, asgari toplantı nisabı 546'dır. Gündemin 8 no lu maddesinin görüşülmesinde toplam 559 oy kullanıldığı, 5 oy geçersiz olmak üzere 1. Blok aday listesinin 473 oy aldığı genel kurul toplantı tutanağında belirtilmiştir. Bu haliyle, toplantı nisabının oluştuğu anlaşılmaktadır.
 Toplantı nisabı mevcut olmak kaydıyla , oylama sırasında toplantıda hazır bulunan ve oylamaya katılanların yarıdan bir fazlası ile karar alınacağından ve 473 kabul oyu ile karar nisabının oluştuğu tespit edilmiştir.Davacının usulüne uygun muhalefet şerhinin bulunup/ bulunmadığı yani aktif dava ehliyetine yönelik itirazlar incelendiğinde ise, bilindiği üzere bu davanın ön şartı olarak kooperatif ortağının genel kurulda bizzat veya temsilci vasıtasıyla hazır bulunması ve muhalefetini karar tutanağına yazdırması zorunludur .Bir karara karşı olan ve dava açmayı düşünen ortak , muhalif olduğu kararın altına veya tutanağın sonuna gerekçeli olarak muhalefetini yazdırmak için divan başkanından talepte bulunmalı ve talebini varsa bakanlık temsilcisine de bildirerek muhalefetini tutanağa geçirmesini sağlamalıdır .(bkz.

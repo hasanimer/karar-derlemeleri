@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/11335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043335100)
+
 Davacı vekili, müvekkili kooperatifin ortağı olan davalının ihraç edilmesine ve ihracın kesinleşmesine rağmen kooperatife ait daireyi kullanmaya devam ettiğini ileri sürerek, davalının daireden tahliyesine karar verilmesini talep ve dava etmiştir.
 
 Davalı, açılan davayı kabul etmediğini, ihraç kararının iptali istemli dava açmadığını duruşmada savunmuştur.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2010/5792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020358800)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, hakkında aidat borcunu ödememesi nedeni ile ortaklıktan çıkarma kararı verildiğini, ihraç işlemi tamamlandıktan sonra kooperatife aidat borcu ödediğini ileri sürerek davalı kooperatife ortak olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı hakkında verilen ortaklıktan çıkarma kararının kesinleştiğini, hissesinin açık artırma ile satıldığını savunarak davanın reddini istemiştir.
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 14. HD 2010/4687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769615700)
+
 Mahkemece, dava konusu bağımsız bölümlerin hükmen davalı ... adına tescil edildiği, davacıların yöntemine uygun temlik sözleşmesi bulunmadığı davalı arsa maliki kooperatife herhangi bir ödeme de yapmadıkları gerekçeleriyle davanın reddine karar verilmiştir.
 
 …
@@ -70,6 +76,8 @@ Burada yapılması gereken ilk saptama 1163 sayılı Kooperatifler Kanununun 14/
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/3732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016792300)
 
 Davacı vekili, müvekkilinin davalı kooperatife 08.06.1990 tarihinde ortak olduğunu, ortaklık senedinin bulunduğunu, kendisinin genel kurullara çağrılmadığını, diğer ortaklara sorduğunda önemli bir şeyin olmadığının söylendiğini, daha sonra davalıya dilekçe ile başvurduğunda ortak olmadığının, özlük dosyasının bulunmadığının bildirildiğini, kendisinin ihraç edilmediğini ileri sürerek, müvekkilinin davalının ortağı olduğunun tespiti ile yönetim kurulunun 29.09.2007 tarihli kararının iptaline talep ve dava etmiştir.
 
@@ -89,6 +97,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 21. HD 2009/4247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83857900)
+
 Davacı, ilk kesinti tarihinden itibaren tarım Bağ-Kur sigortalısı olduğunun tespitine karar verilmesini istemiştir.
 
 …
@@ -106,6 +116,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2008/10676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848355900)
+
 Davalı, davanın reddini savunmuştur.
 
 …
@@ -117,6 +129,8 @@ Davalı, davanın reddini savunmuştur.
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/14902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853440100)
 
 Davacı, davalılardan ... Yapı Kooperatifi üyesi olduğunu, 10.9.1980 tarihinde yapılan kura çekimi sonucu 21 sıra 64 numaralı parselin adına tahsis edildiğini, kooperatifin 1985 yılından itibaren aidat ödentilerini kaldırdığını kendisine bildirdiğini, 2004 yılında taşınmazın bulunduğu ... ilçesine dönüşünde kooperatifin tasfiye edildiğini öğrendiğini, bu arada adına tahsis edilen 64 numaralı parselin 634 parsel sayısını aldığını ve tapu kaydının davalı gerçek kişi ... ...’a tescil edildiğini, yolsuz tescilin iptali ile 634 parselin adına tescilini istemiştir.
 
@@ -132,6 +146,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/12341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857211800)
+
 Davalılar davanın reddini savunmuştur.
 
 Mahkemece dava kısmen kabul edilerek davacının kanıtladığı ödemeler tutarı 1852.50 YTL’nin davalılardan tahsiline, fazla istemin reddine karar verilmiştir.
@@ -145,6 +161,8 @@ Somut olayda; davacının kooperatife yapmış olduğu 06.03.2003-30.01.2006 tar
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/2542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852113300)
 
 Mahkemece çekişme konusu A-8 Blok 2 numaralı bağımsız bölüme davalının elatmasının önlenmesine ecrimisil isteminin reddine karar verilmiştir.
 
@@ -162,6 +180,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle hükmün davalı yararına BOZ
 
 ## Yargıtay 14. HD 2007/1934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849260700)
+
 Somut olayda, S.S......,Konut Yapı Kooperatifi üyesi olan davalının üyeliği sebebiyle kooperatiften kazanacağı bağımsız bölümdeki yarı payın mülkiyet hakkını şahsi hakkın kısmen devri suretiyle 04.05.1999 günlü noterde düzenlenen sözleşme ile davacıya temlik ettiği anlaşılmaktadır. Burada tarafların amaçladıkları kooperatif üyeliğinin devri değil, kazanılacak yapıdaki yarı payın mülkiyet hakkının devridir. O yüzden mahkemece kooperatifte ortaklık sıfatının kazanılmasını düzenleyen 1163 sayılı Kooperatifler Kanununun 8.maddesine uygun devir yapılmadığından söz edilerek davanın reddolunması doğru olmamıştır. Kaldı ki, yine anılan Yasanın 14.maddesine göre açıkça yasaklanmadığı sürece kooperatif ortaklığının devri, devralan kişinin devreden ortağın taşıdığı özellikleri taşıması halinde her zaman mümkündür. Zira bu gibi durumlarda kooperatif yönetim kurulu devralan kişiyi ortaklığa kabul etmek zorundadır.
 
 Taraflar arasından 04.05.1999 günlü sözleşmede davalı kooperatif üyesinin bedelini almak suretiyle ilerde tahsis edilecek bağımsız bölümdeki yarı mülkiyeti davacıya temlik ettiği yazıldığından bu tür şahsi hakkın temliki şeklindeki yazılı yapılan devir Borçlar Kanununun 162.maddesi hükmünce hüküm ve sonuç doğurur. Sözleşme konusu bağımsız bölüm temlik işleminden sonra 09.05.2003 tarihinde tahsis suretiyle davalı adına tescil edildiğinden temlik işlemine dayanan davacının isteminin kabulü gerekirken Yasa hükmüne yanlış anlam verilerek davanın reddedilmesi doğru olmamış, bozmayı gerektirmiştir.
@@ -169,6 +189,8 @@ Taraflar arasından 04.05.1999 günlü sözleşmede davalı kooperatif üyesinin
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2006/14135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77772500)
 
 Davacı ilk Bağ-Kur primi kesintisi yapıldığı tarihi takip eden aybaşından itibaren tarım Bağ-Kur sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
 
@@ -229,6 +251,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 yasaya uygun olduğu, kanunun olaya uygulanmasında hata edilmediği, ihtilafın doğru tanımlandığı anlaşmakla; davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi uyarınca esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Ankara BAM 23. HD 2026/582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200201500)
 
 Davacı vekili özetle: Davacının ...'un tek mirasçısı olduğunu, hisse devir sözleşmesi ile sabit olduğu gibi davacının murisi ...'un, davalı kooperatifteki C Blok 17 nolu bağımsız bölümün hisseli olarak yaptırılan alışveriş merkezi ve buna bağlı hissesinin haklarının tamamını ...'ndan devir aldığını ve kooperatif nezdinde devir işlemi yapıldığını, müvekkilinin uzun yıllardır yurtdışında olup, aidat ve diğer ödemelerine devam ettiğini ancak kooperatif genel kurul dahil diğer kooperatif faaliyetleriyle ilgili hiçbir bilgi verilmediğini, Ankara'ya geldiğinde üyelik durumu ile ilgili bilgi istemesine rağmen kendisinin bilgilendirilmediğini, iletilen duruma göre müvekkilinin murisi ...'un üyeliğinin müvekkiline intikal ettiğini iddia ederek, müvekkilinin üyelik vecibelerini yerine getirdiği dikkate alınarak müvekkilinin üye olduğunun tespitine, karar verilmesini talep etmiştir.
 

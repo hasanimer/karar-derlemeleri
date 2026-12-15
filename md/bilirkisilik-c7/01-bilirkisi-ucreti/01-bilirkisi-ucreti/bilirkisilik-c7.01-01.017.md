@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2019/541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498743800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece:01.08.2017 tarihli ara kararı ile bilirkişi incelemesi yapılmasına karar verildiği, bu ara kararın davacı yana 04.08.2017 de tebliğ olunarak tebligat parçasının dosya içine alındığı, eldeki dosyada kesin süreye rağmen davacı yanca bilirkişi ücreti yatırılmadığı, bilirkişi ücretinin 20.10.2017 de yatırıldığı, davalı tarafın kesin süreden sonra yapılan işleme onay vermediğini 23.10.2017 tarihli oturumda açıkça belirttiğinden, davacının bilirkişi inceleme talebinden vazgeçtiğinin kabulü gerektiği, davacının açıkça dava dışı 3.kişiye tevdii olunan paranın davalılardan müteselsilen tahsilini talep ettiği davalıların pasif husumete yönelik taleplerinin değerlendirilmesinin zorunlu olduğu, mevcut delillerle davacı yanın talebinin esasına geçilmesi olanağı bulunmadığı, davalıların husumet itirazının kabulü gerektiği,davalı vekilinin zaman aşımı definde bulundu ise de; 13.12.2017 tarihli oturumda vazgeçtiğinden; öncelikle husemete yönelik değerlendirme yapılıp,davanın davalılara karşı istirdat şeklinde yorumlanarak, davacının davasının reddine karar verilmiştir …
 
 …
@@ -36,6 +38,8 @@ Bu durumda, söz konusu usule uyulmaksızın ve sonuçları hakkında ilgili tar
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; Bakırköy 7.Asliye Ticaret Mahkemesi'nin 13/12/2017 Tarih 2015/1174 Esas 2017/972 Karar sayılı hükmün HMK 353(1)a-6 gereği KALDIRILMASINA;"Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"İstinaf yoluna başvuran davacı tarafından yatırılan 35 …
 
 ## İstanbul BAM 17. HD 2018/1222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416338100)
 
 Davacı vekili, 30.06.2016 tarihli dava dilekçesinde, müvekkili şirketin sinema sektöründe hizmet verdiğini, ihtilaf konusu faturaların keşide edildiği 2012 yılında birtakım hizmetler sunduğunu , keşide edilen faturaların davalı şirkete tevdi edildiğini , davalının faturalara herhangi bir itirazda bulunmadığını, ödeyeceğini söylediğini fakat herhangi bir ödeme gerçekleştirmediğini, keşide edilen faturaya istinaden İstanbul ...İcra Müdürlüğünün ... Esas sayılı dosyasında icra takibi başlatıldığını davalının takibe itiraz ettiğini, İtirazında haksız olduğunu iddia ederek, icra takibine yapılan itirazın iptali ile takibin devamına, %20 den aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -61,6 +65,8 @@ Diğer taraftan , bakiye bilirkişi ücretine dair gider avansının dava şart�
 
 ## İstanbul BAM 8. HD 2018/903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432250900)
+
 Davacı vekilinin istinaf nedenleri ise; hükme esas alınan bilirkişi raporundan da anlaşılacağı üzere, davacının olayın gerçekleşmesinde kusurunun sadece %35 olmasına ve 19/01/2018 tarihli dilekçede vekil edeninin kusuru dışında kalan %65 oranındaki kusur durumuna göre tazminat hesaplaması yapılması isteğinde bulunulmasına rağmen müteselsil sorumluluk ilkelerinin gözardı edilmesi sonucunda, sadece sigortalı araç sürücüsünün kusuruna isabet eden oranda tazminata hükmedilmesinin usul ve yasaya aykırı olduğu ve ayrıca davacıdaki maluliyetin %58 olduğu anlaşılması karşısında, bu oran üzerinden hesaplama ve değerlendirme yapılması gerekirken yazılı biçim ve gerekçeyle bu yöndeki taleplerin karşılanmamasının hatalı bulunduğu, kabule göre de kaldırma gönderme kararından sonra yapılan bilirkişi masraflarının yargılama giderlerinde dikkate alınmadığı hususlarına yöneliktir.
 
 Dava, trafik kazasından kaynaklanan beden gücü kaybı zararının giderilmesi isteğine ilişkindir.
@@ -74,6 +80,8 @@ Bundan ayrı; davacı tarafça Sigorta Tahkim Komisyonu İtiraz Hakam Heyetince 
 İstinaf istemine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 05/03/2018 gün ve 2016/İ.1530-2016/İHK.1876 sayılı kararının KALDIRILMASINA;
 
 ## İstanbul BAM 13. HD 2018/192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396066700)
 
 Davacı vekili dava dilekçesi ile, İstanbul Anadolu .. İcra Müdürlüğü'nün ... Esas sayılı dosyası ile başlatılan icra takibine davalı tarafından itiraz edilmesi üzerine durdurulan takibin devamına, %40'den az olmamak üzere kötü niyet tazminatına hükmedilmesine ve yargılama giderleri ve vekalet ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 

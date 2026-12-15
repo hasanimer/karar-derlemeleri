@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2013/17713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259801100)
+
 Davacı-karşı davalı vekili.... bulunan 6 nolu taşınmazın 1/2 hissesinin ....1/2 hissesinin....dına kayıtlı iken, 05.11.1997 tarihli Gayrimenkul Satış Sözleşmesi ile 190.000 .... karşılığında davacıya satıldığını, 90.000 ....nin... ödendiğini, karşılığında ....e ait olan 1/2 hissenin tapuda 19.11.1997 tarihinde davacı adına tescil edildiğini, 1/2 hisse bedeli olan 100.000... nin .... vekili olan.... ödeneceğinin kararlaştırıldığını, ....davacı tarafından 8 taksit halinde 80.000 ....ödendiğini, bu sırada.... vefat ettiğini ve .... geri kalan 20.000 ....almak istemediği için 20.000 ....ödenemediğini, davacıya taşınmaz devrinin yapılmadığını, .... ödenen 80.000 .... da davacıya iade edilmediğini ileri sürerek, dava konusu taşınmazın ..... adına tescilli 1/2 hissesine ilişkin tapu kaydının iptali ile davacı adına tescilini, bunun mümkün olmaması halinde davacı tarafından ödenen 80.000 DM nin davanın açıldığı tarihteki TL karşılığı olan 70.000,00 TL nin davalılardan alınarak davacıya verilmesi talep ve dava edilmiş, karşı davanın reddi istenmiştir.
 
 Davalı ..., 05.11.1997 tarihli sözleşme gereği davacıdan almış olduğu 80.000... ....hesabına yatırdığını, ....ölmeden önce bu paraları bankadan aldığını, davacıya herhangi bir borcu bulunmadığını bildirerek davanın reddini savunmuştur.
@@ -42,12 +44,16 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2012/22181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521905300)
+
 Bilindiği gibi ülkemizde yaşanan enflasyon uzun yıllar boyu yüksek oranlarda seyretmiş ve paranın değeri (alım gücü) de bununla ters orantılı olarak devamlı düşmüştür. Belli bir miktar paranın aradan geçen zamana bağlı olarak iade günündeki alım gücünün farklı ve çok daha az olduğu bir gerçektir.Uygulanan idare hukuku esaslarına göre yapılan bu sözleşme gereğince, davacının akit tarihinde verdiği paranın aynı miktarda iadesine karar verilmesi, gerçek hayatta büyük sıkıntılara, tutarsızlıklara, adalete karşı var olması gereken güvenin sarsılmasına neden olmuş, kamu vicdanında haklı eleştiri konusu yapılmıştır. Hukuk kuralları, gerçek hayata uygun olduğu, toplumun adalet ihtiyacına cevap verebildiği sürece hayatiyetini devam ettirip, saygınlık sağlar ve hukuk kuralı olma özelliğini korur. O nedenle hukuk kuralları gerçek hayata uygun olarak yorumlanıp uygulanmalıdır.Taraflar arasındaki hukuksal ilişki haksız iktisap kuralları uyarınca tasfiye edilirken denkleştirici adalet kuralı hiç bir zaman göz ardı edilmemelidir. Bu husus hem hakkaniyetin hem gerçek adaletin bir gereğidir.
 Bu bakımdan iadeye karar verilirken satış bedeli olarak verilen paranın alım gücünün ilk ödeme tarihindeki alım gücüne ulaştırılması gerekir.Aksi halde iade dışındaki zenginleşme iade borçlusu yedinde haksız zenginleşme olarak kalacaktır.
 
 Bunun dışında denkleştirici adalet kuralı gereğince davacının ödediği paranın çeşitli ekonomik etkenler nedeniyle azalan alım gücünün, enflasyon, tüketici eşya fiyat endeksi, altın ve döviz kurlarındaki artışlar, memur maaş ve işçi ücretlerindeki artışlar vs. ortalamaları alınarak ödediği tarihten dava tarihine kadar ulaşacağı alım gücünün değerinin ne olabileceği konusunda uzman bilirkişi kurulundan nedenlerini açıklayıcı denetime elverişli rapor alınarak kanun gereğince karşılanamayan zararı bulunduğu takdirde tahsiline karar verilmelidir.Belirtilen nedenlerle yeterli inceleme yapılmadan mahkemece yazılı şekilde karar verilmesi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 30.10.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2012/14570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537188100)
 
 Davada dayanılan 15.10.1992 tarihli sözleşme tapulu taşınmaza ilişkin olmasına rağmen resmi biçimde yapılmadığından geçersizdir (TMK. md.706, BK.213, T.Kanunu Md. 26). O nedenle geçerli sözleşmelerde olduğu gibi taraflarına hak ve borç doğurmaz. Bu durumda davacı, bu geçersiz sözleşme nedeniyle davalıya verdiğini, ancak sebepsiz zenginleşme kuralları nedeniyle geri isteyebilir.Geçerli bir sebebe dayanmaksızın bir kişinin mal varlığından diğerinin mal varlığına kayan değerlerin eksiksiz iadesi denkleştirici adalet düşüncesine dayanır. Denkleştirici adalet ilkesi ise, haklı bir sebep olmaksızın başkasının mal varlığından istifade ederek kendi mal varlığını artıran kişinin elde ettiği bu kazanımı geri verme zorunda olduğunu ve gerçek bir eski hale getirme yükümlülüğü bulunduğunu ifade eder.
 
@@ -57,6 +63,8 @@ Bu bakımdan iadeye karar verilirken satış bedeli olarak verilen paranın alı
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 8. HD 2010/5303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548980900)
 
 Davacı vekili, davalının dip miras bırakanı ...’den intikal eden miras payını 4.5.1972 tarihli senetle vekil edenine sattığını açıklayarak, 486 parselin tapu kaydının davalıya intikal etmesi gereken miras payı oranında iptali ile vekil edeni adına tesciline, olmadığı takdirde ödediği satış bedelinin dava tarihi itibariyle karşılığı 6000 TL'nin yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -72,6 +80,8 @@ Davacı vekilinin, temyiz itirazlarının açıklanan nedenlerle kabulü ile HUM
 
 ## Yargıtay 8. HD 2010/3623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542807200)
+
 Davacı ... vekili, tapu dışı satın almaya dayanarak dava konusu 1247, 1252 ve 1253 parsel sayılı taşınmazların davalılar adına kayıtlı tapu paylarının iptali ile vekil edeni adına tesciline, bu isteklerinin yerinde görülmemesi durumunda taşınmazların güncel değerlerinin ve yapılan yararlı masrafların faizi ile birlikte davalılardan tahsiline karar verilmesini, 13.06.2008 tarihli dilekçe ile de fazlaya ilişkin hakları saklı kalmak üzere her bir davalıdan 1000’er TL’nin Alınmasına karar verilmesini istemiştir.
 
 Davalılar vekili, davanın reddine karar verilmesini savunmuştur.
@@ -86,6 +96,8 @@ Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 15. HD 2008/7095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857444900)
+
 Bunun yanında davanın tarafları arasında düzenlenen 14.04.1999 tarihli eser sözleşmesi uyarınca davalıya ödenen 200.000,000 TL’nin denkleştirici adalet ilkesi uyarınca paranın alım gücünün ilk ödeme tarihindeki alım gücüne ulaştırılması amacı ile güncellenerek davacıya geri ödenmesinin kabulü yerinde ise de seçilen ve bu konuda rapor düzenleyen bilirkişilerin anılan hususta uzman şahıslar olmadığı ve bu kişilerin hazırladığı rapora itibar edilerek hükme varılmasının yerinde bulunmadığı anlaşılmıştır.
 
 …
@@ -93,6 +105,8 @@ Bunun yanında davanın tarafları arasında düzenlenen 14.04.1999 tarihli eser
 SONUÇ:Yukarıda (1.) bendde açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/7565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845866500)
 
 Davacı, davalı kardeşine ait taşınmaz üzerine ortaklaşa bina yaptıklarını, binanın yapımına katkısı nedeniyle kendisine verilmesi karalaştırılan 1 dükkan ve 1 dairenin verilmediğini öne sürerek, binadaki 1/3 hissesine karşılık gelen dava tarihindeki değeri olan harca esas 10.000.000.000 TL'nin tahsiline karar verilmesini istemiştir.
 
@@ -107,6 +121,8 @@ Dairemizin 30.11.2004 tarihli Bozma ilâmına uyulmuş ise de, bozmadan sonra bi
 SONUÇ: Yukarıda açıklanan gerekçe ile temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## İstanbul BAM 45. HD 2026/264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198539700)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince''... yukarıda tarih ve sayısı belirtilen kararı ile "Dava dosyası, İstanbul 1. Tüketici Mahkemesi'nin 2010/372 Esas 2018/41 Karar sayılı kararına karşı yağılan istinaf başvurusu sonucunda İstanbul Bölge Adliye Mahkemesi 18.
 
@@ -124,6 +140,8 @@ satıldığının anlaşıldığı, davacının ödediği konut bedelinin daval�
 
 ## İstanbul BAM 13. HD 2025/1676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180260400)
+
 Dolayısıyla hukukumuzun ve Yargıtay içtihatlarının da kabul ettiği üzere geçersiz hukuki işlem karşılığı yapılan işlemlerde zarar ortaya konulurkar, denkleştirici adalet kuralı ve hakkaniyet gözetilerek, sözleşme tarihinde satış bedeli olarak verilen paranın, taşınmazın iadesinin talep edildiği dava tarihi itibariyle enflasyon, tüketici eşya fiyat endeksi, altın ve döviz kurlarındaki artışlar, memur maaş ve işçi ücretlerindeki artışlar gibi çeşitli ekonomik etkenlerin ortalamaları alınmak sureti ile uyarlama sonucu ulaşacağı alım gücü, paranın reel değeri tespit edilerek, belirlenmesi gerektiği de bilinmektedir.Anlatılan kapsamda bilirkişi heyetine bankacı bilirkişi de eklenmek suretiyle ek rapor alınmasına karar verilmiştir.
 22.12.2023 tarihli 2. bilirkişi ek raporunda, yukarıda bahsedilen denkleştirici adalet ilkesi kapsamında bilirkişi raporunda 669.015,46 TL olarak tespit edilmiş ise de, kamulaştırma davalarında kendi özgü olarak oluşturulan hükümde depo edilen miktarın üçer aylık vadeli hesaplarda nemalandırılması gerekeceği ve bu kapsamda hesaplanan 786.129,58 TL bedelin davalıdan alınarak davacıya verilmesi gerektiği anlaşılmıştır.Davacının munzam zarar yönünden talebinin değerlendirilmesinde ise; 6098 sayılı TBK'nın 131. maddesinde; "(1)Asıl borç ifa ya da diğer bir sebeple sona erdiği takdirde, rehin, kefalet, faiz ve ceza koşulu gibi buna bağlı hak ve borçlar da sona ermiş olur. (2) İşlemiş faizin ve ceza koşulunun ifasını isteme hakkı sözleşmeyle veya ifa anına kadar yapılacak bir bildirimle saklı tutulmuş ise ya da durum ve koşullardan saklı tutulduğu anlaşılmaktaysa, bu faizler ve ceza koşulu istenebilir. (3)Taşınmaz rehnine, kıymetli evraka ve konkordatoya ilişkin özel hükümler saklıdır." düzenlemesi yer almaktadır.
 
@@ -132,6 +150,8 @@ Dolayısıyla hukukumuzun ve Yargıtay içtihatlarının da kabul ettiği üzere
 Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173645000)
 
 Davalı vekili cevap dilekçesinde; müvekkili kooperatifin 1991 tarihinde üzerinde bulunduğu gayrimenkulün o dönem ki sahipleri tarafından kurulduğunu, kooperatifin 4 blok olmak üzere 160 bağımsız bölümden oluştuğunu, uzun süre arsa sahipleri tarafından kooperatif yöneticiliği yapıldığını, akabinde arsa sahipleri tarafından kooperatifin kendilerine borçlandırılarak yönetimin kooperatif üyelerine terkedildiğini, eski arsa sahipleri lehine olan ipoteklerin terkini için bir kısım yargılamanın aleyhe sonuçlandığını, bir kısmının da halen devam ettiğini, müvekkili kooperatifin uzun süre sadece kağıt üzerinde yönetildiğini, olağan genel kurullarının dahi düzenli yapılmadığını ve tasfiye sürecine girdiğini, yeni yönetimin gayrimenkul üzerindeki ipotekler ile iskan alınması için yapılması gereken iş ve işlemlere ilişkin yaptığı çalışmada 2015 tarihi itibariyle üye başına ortalama 80.000,00 TL masraf çıkacağını öngördüğünü, sitenin kentsel dönüşüm çerçevesinde yenilenmesi halinde hem mülklerin değer kazanacağı, hem imar problemlerinin çözüleceği, hem de ipotek borçlarından kurtulma ihtimalinin olduğu düşüncesi ile üyelerin de onay vermesi üzerine bu çerçevede dava dışı ... firması ile anlaşma
 sağlandığını, bu safhaya kadar herhangi bir talebi olmayan davacının, inşaat şirketi tarafından projenin onaylatılmasını müteakip daha önceden site içinde kalan ve dükkan olarak bir değer ifade etmeyen bağımsız bölümüne karşılık yeni projede caddeye tam cepheli yeni iş yerlerinden birini talep ettiğini, bunun iyiniyetli olmadığını, ayrıca bu aşamaya kadar yapılan olağan ve olağanüstü toplantılarda davacının herhangi bir itirazı olmadığı gibi alınan kararların iptali yönelik bir başvurusunun da bulunmadığını, inşaat firması ile yapılan anlaşma uyarınca üyelerin daha büyük ve daha değerli bağımsız bölümlere sahip olacağını ve üyelerin ipoteklerden kaynaklı ödenmesi gereken yaklaşık 80.000,00 TL'den kurtarıldığını, yeni yönetimin oluşup kooperatif tasfiye halinden döndürüldükten sonra toplanan aidatlarda işyeri olması sebebiyle davacıdan daha yüksek bir aidat istenmediğini belirterek davanın reddine karar verilmesini savunmuştur.
@@ -153,6 +173,8 @@ tarafından 01/02/2021 tarihli beyan dilekçesi ekinde sunulan genel kurul tutan
 sonra davalı kooperatifin 2017 yılı hesap yılına ilişkin yapılan 06/05/2018 tarihli olağan genel kurulunda, yönetim kurulunun 2017 yılı faaliyet raporunun okunarak müzakereye açıldığı ve oybirliği ile kabul edildiği dikkate alındığında sözleşmenin okunmadığı, üyelerin bilgilendirilmediği ve paylaşımın üyelerin menfaatine olmadığı iddiaları ile bu toplantıda alınan kararlar aleyhine bir iptal davası açılmadığından davacının 2017 yılında yüklenici ile yapılan sözleşmeyi ve sözleşmede kararlaştırılan paylaşım usulünü benimsediğinin kabulü gerekir. Kaldı ki toplantı tutanağından anlaşılacağı üzere aynı toplantıda dükkana karşılık daire verildiğini ileri sürerek mağdur edildiğini beyan ettiğine göre davacının sözleşmenin içeriğinden ve paylaşım usulünden haberdar olduğu da sabittir. Ayrıca davacının, sadece konut inşa edilmesi amacıyla yönetim kuruluna yetki verildiği iddiası da ispata muhtaçtır. O halde davacının, kendisine dükkan yerine daire tahsis edildiğine ve bu nedenle zarara uğradığına yönelik iddiaları kanıtlanamadığından Mahkemece davanın reddine yönelik tesis edilen karar isabetli olup davacı vekilinin istinaf başvurusu yerinde görülmemiştir.Açıklanan sebeplerle …
 
 ## İstanbul BAM 53. HD 2025/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146720800)
 
 Sonrasında 1 mali müşavir, 3 makine mühendisi ve 1 nitelikli hesaplama uzmanı bilirkişiden oluşan 5 kişilik yeni bilirkişi heyetinden 25/10/2023 tarihli rapor alınmış, bu bilirkişi heyeti raporunda; önceki heyet raporundaki davacı-b.davalı ... Mühendislik-...’ın sözleşme tarihi itibari ile sözleşmeye konu ve ilave imalat bedeli toplamı olan KDV hariç 2.988.774,42 TL, KDV dahil 3.526.753,81 TL tespitinden ve bu toplam tutarın (KDV hariç) 247.313,57 TL’sinin işçilik, 2.741.460,85 TL’sinin malzeme/ürün bedeli olduğundan yola çıkılarak, öncelikle malzeme/ürün bedeli toplamı olan 2.741.460,85 TL’nin sözleşme tarihindeki piyasa rayiç değeri (KDV hariç) 3.810.630,58 TL olarak tespit edilmiş/uyarlanmış, sözleşme tarihi ile hesaplanmış olan 247.313,57 TL (KDV Hariç) işçilik bedeline iskonto uygulanıp uygulanmadığı bilinmediğinden, o tarihte rayiç işçilik bedelinin ne olabileceği konusunda dosyada herhangi bir belge ve tespite yarar somut bir veri bulunmadığından bu tutar sözleşme tarihi itibari ile piyasa rayici olarak da aynen kabul edilmiş, buna göre, sözleşme tarihi olan 09.08.2012 itibari ile malzeme + işçilik olarak işin piyasa rayiç değeri (KDV Hariç):
 3.810.630,58 + 247.313,57 TL = 4.057.944,15 TL olarak hesaplanmış, sonrasında ise sözleşme tarihindeki ürün/malzeme piyasa rayiç fiyatları ve Merkez Bankası Efektif Satış Kuruna göre $, € değişim oranları göz önüne alınarak dava tarihindeki ürün/malzeme piyasa rayiç fiyatları toplamı (KDV Hariç) 3.810.630,58 TL 4.347.167,37 TL olarak, somut başka bir veri bulunamadığından sözleşme ve dava tarihlerindeki asgari ücret verileri ve artış oranı esas alınarak dava tarihindeki işçilik tutarı (KDV Hariç) 284.039,64 TL olarak hesap edilmiş ve buna göre, davacı-b.davalı ... Mühendislik-...’ın sözleşmeye konu ve ilave işlerinin dava tarihi (02/09/2013) itibariyle malzeme + işçilik piyasa rayiç bedelleri toplamının (3.

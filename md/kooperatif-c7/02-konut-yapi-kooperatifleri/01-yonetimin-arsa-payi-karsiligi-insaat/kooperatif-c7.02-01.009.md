@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2009/6466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870766500)
+
 Davacı (üçüncü kişi), Antalya 4.İcra Müdürlüğü’nün 2006/15918 Esas sayılı dosyasında yapılan 07.06.2007 günlü hacze konu inşaat demirinin kendisine ait olduğunu, haciz mahallinin tebligat adresi olmadığını ve bu sırada borçlunun da bulunmadığını, borçlu ... ile davacı şirketin ortağı ... arasında baba-oğul ilişkisinin bulunduğunu,ancak bunun dışında iş ve ortaklık ilişkisinin olmadığını, sunulan fatura,mal teslim ve kantar fişi uyarınca mahcuzun kendisine ait olduğunu kanıtladığını belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına ve tazminata karar verilmesini istemiştir.
 
 …
@@ -34,6 +36,8 @@ Dosya içerisindeki bilgi ve belgelere,mahkeme kararının gerekçesinde, dayan�
 davacı (üçüncü kişi) ... Ltd.Şti.
 
 ## Yargıtay 14. HD 2009/5654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842391100)
 
 Mahkemece, vazgeçme sebebiyle bir kısım davalılar hakkındaki davanın reddine, iradi olarak tapu devrine yanaşmayan davalılar üzerindeki payın iptali ile davacı kooperatif adına tesciline karar verilmiştir.
 
@@ -48,6 +52,8 @@ Arsa sahipleri ile arsa payı karşılığı inşaat yapım sözleşmesi bulunan
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/4807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855034400)
 
 Davacı-karşı davalı SS. Gölbaşak Konut Yapı Kooperatifi, yanlar arasındaki Ankara 18. Noterliğince doğrudan düzenlenen 16.12.2003 tarihli ve 50083 yevmiye numaralı arsa payı karşılığı inşaat sözleşmesinin davalı-karşı davacı SS Anayön Konut Yapı Kooperatifinin haksız feshi sebebiyle uğradığı öne sürülen 45.000,00 TL menfi zarar ve 1.000,00 TL müsbet zararın tazminini talep etmiş, 13.04.2007 tarihli ıslah dilekçesi ile de menfi zarar kapsamında 57.441,00 TL’nin tahsilini istemiştir.
 
@@ -69,11 +75,15 @@ SONUÇ:Yukarıda (1.) bendde belirtilen nedenlerle davacı-karşı davalı SS G�
 
 ## Yargıtay 17. HD 2009/3497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869412300)
+
 Yasanın anılan hükmüne göre ticari davalardan amaç; ortağı ile kooperatif veya kooperatif ile ortağı arasındaki hukuk davalarıdır. Zira, 1163 sayılı Kooperatifler Kanununda tüzel kişiliği haiz olmak üzere ortaklığının belirli ekonomik menfaatlerini ve özellikle meslek veya geçimlerine ait ihtiyaçlarını iş gücü ve parasal katkılarıyla karşılıklı yardım, dayanışma ve kefalet suretiyle sağlayıp korumak amacıyla gerçek ve tüzel kişiler tarafından kurulan kooperatif ile kanun ve ana sözleşmeye göre kooperatife ortak olanlar arasındaki düzenlemeler yapılmıştır. Somut olayda, davacılar davalı kooperatifin ortağı olmadığından, davacılar ile kooperatif arasındaki ilişkinin 1163 sayılı Kooperatifler Kanununun uygulanması suretiyle çözümü ve aralarındaki davanın ticari dava sayılması olanaklı değildir.
 
 Kooperatifle diğer davalı şirket arasındaki 15.05.2004 günlü arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanan şahsi hakkın yüklenici tarafından davacıya temlik edilmesi de, davacı ile kooperatif arasındaki uyuşmazlığa 1163 sayılı Kooperatifler Kanununun uygulanmasını gerektirmez.
 
 ## Yargıtay 15. HD 2009/3081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854611800)
 
 Mahkemece, davanın kabulüne, taraflar arasındaki sözleşmelerin feshine, davacı kooperatifin acz içinde bulunduğunun tespitine, konut inşaatlarının gerçekleşme seviyesinin %10 oranında olduğunun tespitine karar verilmiş ve verilen karar davalı vekilince temyiz edilmiştir.
 
@@ -86,6 +96,8 @@ SONUÇ:Yukarıda açıklanan sebeplerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2009/2361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854766100)
+
 Davacı ... Kepes Yenikent Dağ Evleri Konut Yapı Kooperatifi ile davalılar 1-..... 2-... arasındaki davadan dolayı Karadeniz Ereğli 3.
 
 …
@@ -97,6 +109,8 @@ Davacı yüklenici kooperatif ile davalı ... ve dava dışı diğer arsa sahipl
 SONUÇ:Yukarıda (1.) bendde yazılı nedenlerle davacı kooperatifin tüm, davalı ...’ın diğer karar düzeltme itirazlarının reddine, (2.) bent uyarınca Dairemizin 30.06.2008 gün ve 2007/4543 E., 2008/4395 K. sayılı bozma ilâmının kaldırılarak mahkeme kararının yukarıda açıklanan genişletilmiş sebeplerle davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853995900)
 
 Davacı ... davasında, Edremit 1. Noterliğince düzenleme şeklinde yapılan 17.02.1995 tarih ve 2951 yevmiye numaralı sözleşmenin geriye dönük olarak feshine ve 126.320,00 TL gecikme tazminatının davalı kooperatiften tahsiline karar verilmesini istemiş; davacı ...
 
@@ -111,6 +125,8 @@ SONUÇ:Yukarıda (1.) bendde belirtilen nedenle taraf vekillerinin sair temyiz i
 
 ## Yargıtay 13. HD 2008/8950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839974300)
+
 Davacı, davalılar arasında kat karşılığı inşaat sözleşmesi bulunduğunu, sözleşme gereği davalı yükleniciye düşen 48 nolu meskeni yükleniciden satın aldığını, inşaatın yapılmadığını, mağdur olduğunu ileri sürerek yükleniciye satım bedelinden bakiye dört adet senedin ödenmesinin durdurulmasına, B.K. 358-359.maddesi gereğince yükleniciye ihtar çekilmesine, BK. 109 ve sözleşmenin 3E maddesi uyarınca davalı kooperatife ortak kayıt edilmesine karar verilmesini istemiştir.
 
 …
@@ -122,6 +138,8 @@ Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi
 SONUÇ: Yukarada açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/7184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857250900)
 
 Dava, kat karşılığı inşaat sözleşmesinin feshinden kaynaklanan imalât bedeli alacağından feragatı içeren ibranamenin feshi ile imalât bedelinin tahsiline ilişkindir.
 
@@ -135,6 +153,8 @@ Yanlar arasındaki uyuşmazlık konusu yukarıda bahsi geçen davacı kooperatif
 SONUÇ: Yukarıda 1. bendde açıklanan nedenle davacı kooperatifin sair temyiz itirazları ile davalı ...’a yönelik temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davacı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/3141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856666300)
 
 Dava, arsa payı devri karşılığı inşaat yapım sözleşmesinde kararlaştırılandan fazla yapılan bağımsız bölümler nedeniyle tapu iptâli, tescil ve tazminat istemlerine ilişkindir.
 
@@ -150,9 +170,13 @@ SONUÇ:Yukarıda (1.) bentte açıklanan nedenlerle davacının diğer temyiz it
 
 ## Yargıtay 20. HD 2007/11623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899459100)
+
 Dosya kapsamına, sav ve savunmaya, mahkemece saptanan hukuki niteliğe göre uyuşmazlık, davacı gerçek kişi ile davalı kooperatif arasında yapılan kat karşılığı inşaat sözleşmesinin yerine getirilmemesi nedeniyle açılan tapu iptali ve tescil talebinden kaynaklanmaktadır. Davada Orman Yönetimi taraf olmadığı gibi, orman araştırmasını da gerektirir bir durum bulunmadığından, 2797 Sayılı Yargıtay Yasasının 14. maddesi ve Başkanlar Kurulunun 23.01.1992 tarihli kararı uyarınca temyiz incelemesi Yargıtay Yüksek 15. Hukuk Dairesine ait olup, Dairemizin görevi dışındadır.
 
 ## Yargıtay 15. HD 2007/6976 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859411400)
 
 Yüklenici davalı kooperatif, 2386 ada 4 parsel sayılı olarak tapuya kayıtlı taşınmaza az yukarıda belirtilen kat karşılığı inşaat sözleşmesi gereğince inşaat yapmayı yüklenmiştir. (4) parselin tapu kaydına göre, taşınmaza davacı ..., dava dışı ... ve ... “paylı mülkiyet şeklinde” malik bulunmaktadırlar. Paylı mülkiyete konu taşınmaza, olağan şekilde kullanmanın gerekli kıldığı ölçüyü aşan yapı işlerine girişilmesi, Medeni Yasa’nın 692. maddesi gereğince “olağanüstü tasarruf sayıldığından” oybirliği ile aksi kararlaştırılmış olmadıkça, bütün paydaşların kabulüne bağlıdır. Belirtilen nitelikte inşaat yapımına ilişkin sözleşmenin yapılması veya yapılan sözleşmenin feshi için dava açılması da “olağanüstü tasarruf” sayıldığından yine bütün paydaşların oybirliğiyle karar almalarını gerektirir.
 
@@ -162,6 +186,8 @@ SONUÇ:Yukarıda açıklanan sebeple davacı vekilinin temyiz itirazlarının ka
 
 ## Yargıtay 15. HD 2007/5477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859454000)
+
 Mersin ...Noterliğinde düzenlenen 26.01.1989 tarihli Düzenleme Biçiminde Kat Karşılığı İnşaat Sözleşmesine göre davacılar arsa sahibi, davalı SS Madımak Yapı Kooperatifi ise yüklenicidir. Sözkonusu sözleşme ile davalı kooperatif davacıların da hissedar olduğu taşınmazlar üzerine toplam 84 adet konut inşa etmeyi üstlenmişler sözleşmede konutların paylaşım şekli de belirtilmiştir. Sözleşmedeki paylaşım şekline uygun olarak noterde düzenleme şeklinde kur’a zaptı tanzim edilmiş A1 Blok 8 nolu daire tapuya kooperatif üyelerinden ...’na isabet etmiştir. Tapunun oluşturulması sırasında bloklardaki numarataj değiştirildiğinden ...u’na isabet eden daire tapuya A1 Blok 7 nolu daire olarak işlenmiş davalılar ... ve... bu daireyi 03.08.1999 tarihinde tapu maliki ....’ndan iktisap etmişlerdir. A1 Blok 7 nolu daire tapuda davalılar adına kayıtlı ise de bu dairede fiilen davacılar ikamet etmektedir.
 Davacılar fiili durumun tapu kaydına uygun hale getirilmesini ve sözleşmeye göre kendilerine ait olan A1 Blok 7 nolu daire tapusunun iptâli ile adlarına tescilini talep ettiklerinden uyuşmazlık davacılar ile davalı kooperatif arasında akdedilen 26.01.1988 tarihli kat karşılığı inşaat sözleşmesinden kaynaklanmaktadır. Hal böyle iken, uyuşmazlığın sözleşme hükümleri de nazara alınarak işin esasına girilmek suretiyle çözümlenmesi yerine ihtilafın Kat Mülkiyeti Kanununun uygulanmasından kaynaklandığından bahisle görevsizlik kararı verilmesi doğru olmamıştır.
 
@@ -170,6 +196,8 @@ Davacılar fiili durumun tapu kaydına uygun hale getirilmesini ve sözleşmeye 
 SONUÇ:Yukarıda açıklanan nedenlerle yerel mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/2750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860427700)
 
 Davacı arsa sahipleri feshi kabul etmediklerini, sözleşme uyarınca kendi edimleri olan 177 ada 11 parselin yüklenici şirket adına tesciline hazır olduklarını gerek yargılama sırasında gerekse temyiz dilekçesinde açıklamışlardır. Görüldüğü gibi fesih konusunda taraf iradeleri birleşmemiştir. Davalı yüklenici sözleşmenin feshini sağlamak amacıyla dava açtığını veya elinde feshe ilişkin bir yargı kararı bulunduğunu iddia ve ispat edememiştir.
 

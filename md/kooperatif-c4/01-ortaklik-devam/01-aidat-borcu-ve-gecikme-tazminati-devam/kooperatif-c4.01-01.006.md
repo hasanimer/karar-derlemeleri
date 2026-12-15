@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188424200)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -33,6 +35,8 @@ Davalı cevap dilekçesi sunmamıştır.
 Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesinin 2017/642 E. 2021/1210 K. Sayılı 20/12/2021 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188191600)
 
 Davacı vekili dava dilekçesinde özetle; davalı borçlunun 21/08/2011 tarihli olağanüstü genel kurulda ve 01/02/2015 tarihli olağan genel kurulda alınan karar gereği daire başına düşen borç bedelinin ödenmediğini, davalı borçlunun borcunu ödememesi üzerine Büyükçekmece 1. İcra Müdürlüğünün ... esas sayılı dosyasıyla icra takibi başlatıldığını, davalı tarafın borcun tamamına itiraz etmesi üzerine icra takibinin durduğunu beyanla itirazın iptali ile takibin devamına, kötü niyetli itirazdan dolayı davalının alacağının %40'ından aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ Belgesi ibraz edilmeyen alacak ve borç kayıtlarının hesaba katılmaması hal
 binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir.Yargıtay 11. Hukuk Dairesi'nin 27.12.2021 tarih ve 2021/9035 E. 2021/7367 K. sayılı ilamında da ''... Bölge Adliye Mahkemesi'nce verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nin 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nin 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına'' dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## İstanbul BAM 45. HD 2025/1354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184825100)
 
 Davalı kooperatif vekili asıl ve birleşen davada cevap dilekçesi ile;
 1163 sayılı Kooperatifler Kanunu gereğince genel kurul toplantı çağrısının kanun ve kooperatif ana sözleşmesinde belirlenen çağrı usulüne bağlı kalınarak gerçekleştirilmesi gerektiğini, ancak kooperatif olağanüstü genel kurul toplantı çağrısının usulüne uygun şekilde yapılmamış olması kararların iptali bakımından tek başına yeterli gerekçe teşkil etmediğini, olağanüstü genel kurul toplantısının 5. ve 6.maddelerinde davacılar vekilinin beyan ettiği şekilde gayrimenkul satışı hususunda yönetim kuruluna yetki verilmesi görüşülmediğini ve oylanarak kabulüne karar verilmediğini, aksine, gündemde yer alan ve toplantıda görüşülen maddeler; davalı kooperatifin yıllardır kangren olmuş sorunu olan ...Bankasına olan takriben 36.000.000-TL tutarındaki borç ile özel orman tahdidi sebebiyle tapularına yıllardır kavuşamayan kooperatif üyelerinin önündeki bir fırsat olarak ikamet ettikleri taşınmazların yapı kayıt belgesini olabilmeleri ve akabinde gerekli ödemeleri yapmak ve şartları sağlamak kaydıyla tapu sahibi olabilmeleri için ilgili hususlarda yapılacak ödemeler karşılığında yeni üye kaydının yapılması hususunda yönetim kuruluna yetki verilmesini içerdiğini, alınan kararların hukuka ve ana
@@ -84,6 +90,8 @@ Asıl dosyada bir kısım davacılar vekili ile asıl ve birleşen dosya davalı
 
 ## İstanbul BAM 45. HD 2025/1342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183951000)
+
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle; davacının kooperatife borcu bulunduğunu, borcunu ödemesi için kendisine 2 haklı ihtar çekildiğini, 2 haklı ihtara rağmen borcunu ödememesi nedeniyle yönetim kurulu kararı ile ihraç edildiğini, davanın 3 aylık hak düşürücü süre içinde açılmadığını, bu nedenlerle yasal dayanağı bulunmayan davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -106,6 +114,8 @@ Somut davada, davacının davalı kooperatif üyesi olduğu, üyeliğinin başla
 Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2023/735 E. 2024/548 K. Sayılı 22/05/2024 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 17. HD 2025/1324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174118100)
 
 Davalı vekili tarafından cevap dilekçesinde özetle; Davacı tarafından aidat ödeme yükümlülüğünün yerine getirilmediğini, bu sebeple davacı tarafa üç adet noter ihtarnamesi gönderdiklerini, gönderilen ihtarnamelere rağmen biriken aidat borcunun ödenmemesi üzerine Kooperatif yönetimi tarafından davacının 02.11.2018 tarihinde ihraç edildiğini ve ihtarnamenin davacıya gönderildiğini, ayrıca borç bildiriminin detayının da ihtarname ile davacıya gönderildiğini, ancak üç aylık yasal süre geçtikten sonra davanın açıldığını, süresinde açılmamış olması nedeniyle davanın reddine karar verilmesi gerektiğini, öte yandan gerek davacının gerekse merhum eşinin 15 yılı aşkın süredir kooperatif üyeliğinden kaynaklanan aidat borçlarını ödemediklerini, aidat borcunun ödenmemesinin Kooperatif Kanununa göre ihraç sebebi olduğunu, diğer üyelerin aidat borçlarını düzenli olarak ödediklerini, faiz oranının fahiş olmadığını zira faiz oranının kanuna uygun olarak 2007 yılında genel kurul kararı ile belirlendiğini, tüm bu sebeplerle davacı tarafından açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -148,6 +158,8 @@ Mahkemece, karşı taraf ... tarafından ...'a tarafa .... Noterliğinden aidat 
 TBK'nın 107. maddesi gereği, tevdi mahalli tayin edilmesi için borçlu tarafça verme ediminin gereği gibi önerilmesi, kooperatifin aidat borcunu almaktan kaçınması ve bu suretle alacaklının temerrütünün gerçekleşmesi gereklidir. Somut olayda, her ne kadar tevdi yeri belirlenmesini talep eden, alacaklı tarafça gönderilen ihtarnamde iban numarası belirtilmediğini, cevabı ihtara rağmen de ödeme yapılabilmesi için herhangi bir banka hesabı bildirilmediğini beyanla alacaklının temerrüte düştüğü iddia edilmiş ise de, para borcu olan aidat borcu götürülecek borçlardan olup borçlunun aidat borcunun kooperatif merkezine giderek ödenme imkanı bulunmaktadır. Diğer yandan borçlu taraf, .../... tarihinde gönderilen ihtarnameden sonra işbu talep tarihi olan .../... tarihine kadar hareketsiz kalmış ve dava açarak alacağı çekişmeli hale getirmiş olup yeni bir ihtarname de göndermeden borçlunun .../... tarihli ihtarnameye istinaden alacaklıyı temerrüte düşürdüğünün kabulü mümkün değildir. Bu itibarla, somut olayda, temerrüt koşullarının oluşmadığı anlaşılmakla mahkemece talebin reddine karar verilmesi yerinde görülmüştür.
 
 ## Kayseri BAM 6. HD 2025/1022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142154800)
 
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle; müvekkilinin ana sözleşmenin 64.
 

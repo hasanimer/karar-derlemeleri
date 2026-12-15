@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/18763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039406100)
+
 Davacı vekili, müvekkilinin 06.01.1995 tarihinde yaptığı sözleşme ile temsilcisi bulunduğu “Ester C.” isimli Vitamin üzerindeki haklarını belli bir komisyon karşılığında davalıya devrettiğini , müvekkilinin sözleşme edimini yerine getirdiğini, davalının ise aradan 4 yıl geçtiği halde ruhsat işlemlerini dahi başlatmadığını, ruhsatın alınma süresinin 2-3 ayı geçmediğini, müvekkillinin aynı vitamini başka firmalara devir için teklifler aldığını, ancak kabul etmediğini, davalı ile yapılan görüşmelerin sonuç vermemesi üzerine davalıya Beyoğlu 16.
 
 …
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 1. HD 2013/18514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/260938700)
+
 Dava, ecrimisil isteğine ilişkindir.
 
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.
@@ -51,11 +55,15 @@ Taraf vekillerinin bu yönlere ilişkin temyiz itirazları yerindedir. Kabulüyl
 
 ## Yargıtay 7. CD 2013/17253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068712100)
+
 Sanıklar hakkında her ne kadar soruşturma aşamasında aldırılan ve sanıkların eyleminin aşırma yada kopya olmayıp esinlenme niteliğinde olduğunu belirten bilirkişi raporlarına dayanılarak beraat kararı verilmişse de, dosyanın incelenmesinde aynı hususta İstanbul 1.Fikri Sınai Haklar Hukuk Mahkemesi tarafından verilen 2008/198 Esas sayılı hukuk davasının görülerek karara bağlandığı, hukuk davasında hükme esas alınan bilirkişi raporlarında ise sanıklara atfedilen eylemin intihal niteliğinde olduğunun tespit edildiği cihetle anılan hukuk mahkemesi dava dosyası getirtilerek raporlar arasındaki çelişkinin giderilmesi bakımından gerektiğinde yeniden bilirkişi raporu aldırılarak sonucuna göre sanıkların hukuki durumlarının değerlendirilmesinin gerekmesi, …
 
 Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, hükmün 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/17049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786456500)
 
 Davacılar vekili, müvekkillerinin oğlu ...'in davalının karayolu zorunlu mali mesuliyet sigortacısı olduğu araçta yolcu iken gerçekleşen kazada vefat ettiğini, müvekkillerinin bu suretle murislerinin desteğinden mahrum kaldıklarını ileri sürerek ıslahla birlikte davacı anne ... için 22.279,95 TL, davacı baba ... için 21.019,95 TL destekten yoksun kalma tazminatı ile 10.750 TL cenaze ve defin giderinin temerrüt tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -73,6 +81,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2013/16941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043698300)
+
 Davacı vekili, müvekkili ...’ın Esengül olarak tanınan icracı sanatçı ...’ın mirasçılarından biri olduğunu, davalının hak sahibi olmadığı halde Esengül çalışmalarını piyasaya sürdüğünü, davalıya gönderilen ihtarnameye verilen cevapta söz konusu eserleri...–...’tan devralmaları nedeniyle hak sahibi olduklarını iddia ettiklerini, böyle bir devir sözleşmesi mevcut olsa dahi FSEK’nun 49. maddesi gereğince mirasçılardan yazılı muvafakat alma şartı gerçekleşmediğinden geçersiz olduğunu, ayrıca ... ile... arasında da her hangi bir sözleşme bulunmadığını ileri sürerek, “Esengül” çalışmalarının hak sahibinin kim olduğunun tespitini, tecavüzün ref’ini, mali ve manevi hakların ihlali nedeniyle 8.000 TL maddi, 2.000 TL manevi tazminat olmak üzere toplam 10.000 TL tazminatın davalıdan tahsilini, sözleşme yapılmış olsa idi müvekkilinin isteyebileceği bedelin 3 kat fazlasının davalıdan alınarak müvekkiline verilmesini ve davalının haksız olarak elde ettiği karın müvekkiline devrini talep etmiş, ıslahla toplam 85.537 TL’nin tahsilini talep etmiş ve diğer mirasçılara ait vekaletnameler de dosyaya ibraz edilmiştir.
 
 Davalı vekili, müvekkili tarafından piyasaya sunulan “Esengül” çalışmalarının...–... ile yapılan 01.03.1983 tarihli sözleşmeye binaen alınan müzik eseri işletme belgesine göre gerçekleştirildiğini savunarak, davanın reddini istemiştir.
@@ -85,6 +95,8 @@ Alınan her iki bilirkişi raporuna da taraflarca itiraz edilmiş olup, mahkemec
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine; (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/15721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786395700)
 
 Davacılar vekili, müvekkillerinin desteği Hayrettin idaresindeki araç ile davalılar Yusuf ve ... idaresindeki araçların karıştığı trafik kazasında destek Hayrettin vefat ettiğini belirterek ve fazlaya dair haklarını saklı tutarak asıl davada eş Dilber için 7.000,00.-TL, .. için 4.000,00.-TL olmak üzere toplam 11.000,00.-TL destek tazminatı, ayrıca Dilber için 3.000,00.-TL, ...için 1.000,00.-TL olmak üzere toplam 4.000,00.-TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle tahsilini talep etmiş, karşı davada davacı ... meydana gelen kazada aracının hasarlandığını belirterek 7.062,00.-TL hasar, 2.000,00.-TL değer kaybı ve günlük …
 
@@ -106,6 +118,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekili 
 
 ## Yargıtay 11. HD 2013/15595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029798700)
+
 Davacı vekili, müvekkili nezdinde makine kırılması sigorta poliçesi kapsamında sigorta örtüsü altında bulunan “tuvalet kağıdı makinesinin'' dava dışı Koç Finansal Kiralama AŞ. tarafından dava dışı...Gıda Kağıt Tem.San. Ltd. Şti’ne finansal kiralama sözleşmesi ile kiralandığını, dava dışı...Gıda Kağıt Ltd.
 
 …
@@ -126,6 +140,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2013/15376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028769200)
+
 Davacı vekili, davalı ....’nin imalatçı, diğer davalının ise satıcısı olduğu ekskavatörün müvekkili tarafından makine kırılması sigorta sözleşmesi ile teminat altına alındığını, 21.08.2006 tarihinde meydana gelen hasarın müvekkili tarafından sigortalısına ödendiğini, hasarın üretim hatasından kaynaklandığını, bu nedenle hasar bedelinden davalıların sorumlu olduklarını ileri sürerek, 30.076,34 TL’nin temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiş, yargılama sırasında davalı .... hakkındaki davayı takip etmemiştir.
 
 Davalı...Makine ve Servis San. ve Tic. A.Ş. vekili, davanın reddini istemiştir.
@@ -142,6 +158,8 @@ SONUÇ: Yukarda 1 nolu bentte açıklanan nedenlerle mümeyyiz davalı vekilinin
 
 ## Yargıtay 1. HD 2013/14713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79657400)
+
 Dava, paydaşlar arasında ecrimisil isteğine ilişkindir.
 
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.Dosya içeriğinden ve toplanan delillerden; çekişme konusu 5 adet taşınmazdan 73, 391 ve 556 parsel sayılı taşınmazların 4/16 hisse ile tarafların anneleri olan ortak miras bırakanları ... ile 3/16 şar hisse ile davacılar ve davalılar adına, 231 parsel sayılı taşınmazın veraseten iştirak halinde davacılar ve davalılar adına ve 459 parsel sayılı taşınmazın ise tarafların babaları olan ortak miras bırakanları M.A. adına kayıtlı bulunduğu anlaşılmaktadır.
@@ -153,6 +171,8 @@ Mahkemece, davanın kısmen kabulüne karar verilmiştir.Dosya içeriğinden ve 
 Davacılar vekilinin temyiz itirazları değinilen yönler itibariyle yerindedir. Kabulü ile yerel mahkeme kararının açıklanan nedenlere hasren (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/14418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535170700)
 
 Dava, kira bedelinin tespiti istemine ilişkindir.
 
@@ -172,6 +192,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 19. HD 2013/14187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525188000)
+
 Mahkemece yapılan yargılama sonucunda toplanan delillere göre davacının davalıya fatura konusu malları teslim ettiği ve malların ayıplı olmadığı, mevcut sorunun imalattan kaynaklandığı, dava konusu faturaların itiraz olunmadan davalı defterlerine kaydedildiği, faturalara yasal süre içerisinde itirazda bulunulmadığı gerekçesiyle asıl davanın kısmen kabulü ile davalının Ankara 26.
 
 …
@@ -182,6 +204,8 @@ Mahkemece yapılması gereken iş raporlar arası aykırılığı giderici 3 ki�
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün, temyiz eden davalı karşı davacı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2013/12465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79523400)
 
 Dava, çaplı taşınmaza elatmanın önlenmesi isteğine ilişkin olup, mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
@@ -201,6 +225,8 @@ Davalının bu yönlere değinen temyiz itirazları yerindedir. Kabulü ile hük
 
 ## Yargıtay 19. HD 2013/11084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537514200)
+
 Davalı vekili, müvekkilinin 2006 yılında dava dışı şirkete kefil olduğunu ancak kredi borcunun ödendiğini, müvekkilinin bu kadar yüksek miktarlı bir sözleşmeyi imzalamadığını, sözleşmenin limit kısmının daha sonra doldurulduğunu belirterek davanın reddini istemiştir.
 
 Mahkemece iddia, cevap ve toplanan deliller doğrultusunda davacının ihtarnameye konu hesaplardan başka dava dışı şirkete kredi kullandırıldığına dair bir belge bulunmadığı, kredi sözleşmesinin tek başına imzalanmış olmasının kredi kullandırım işlemini kanıtlamadığı, asıl borçlunun kredi borcundan dolayı sorumlu tutulmaması durumunda davalı kefilinde sorumlu olmayacağı gerekçesiyle davanın reddine ve davacının kötü niyet tazminatına hükmedilmesine karar verilmiş hüküm davacı vekilince temyiz edilmiştir.
@@ -210,6 +236,8 @@ Hükme esas alınan bilirkişi raporu ile daha önceden alınan bilirkişi rapor
 SONUÇ:Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/10403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613499700)
 
 Davacı Hazine, taşınmazın öncesi itibariyle orman olduğu ve zilyetlikle kazanılacak yerlerden olmadığı iddiasıyla dava açmıştır.
 
@@ -227,6 +255,8 @@ Kararıyla yürürlüğe konulan BÖHHBÜY (Büyük Ölçekli Haritalar ve Harit
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı Hazine'nin temyiz itirazlarının kabulü ile usûl ve kanuna uygun olmayan hükmün BOZULMASINA 19/11/2013 günü oy birliği ile karar verildi.
 
 ## Yargıtay 17. HD 2013/7311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611555800)
 
 Davacı vekili, davalı ...’ya ZMSS poliçesi ile sigortalı olan aracın, yaya olan müvekkillerinin kızı...'a çarpması sonucu müvekkilinin yaralandığını belirterek iyileşme süresince yapılan 3.253 TL tedavi gideri, 1.729 TL yol gideri, 480 TL yiyecek masrafı ve 200 TL toplu taşıma ücretinden oluşan toplam 5.662 TL maddi tazminatın dava tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -247,6 +277,8 @@ Alınan raporlar arasında çelişki meydana gelmiş olup, ceza dosyası, mahkem
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle davacılar vekilinin, (3/a-b) nolu bendinde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2013/5746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/260078200)
 
 22.01.2004 tarihli ilk bozma ilâmında hükme esas alınan bilirkişi raporunun yeterli olmadığı açıklanıp yeni bir heyetten rapor alınması gereğine işaret edilmiştir. Bu durumda hükme esas alınacak bilirkişi raporunun tarafların tüm iddia ve savunmalarını cevaplar ve Yargıtay denetimine açık nitelikte olması zorunludur. İlk bozmadan sonra farklı bilirkişilerden iki kez rapor alınmış ancak bu raporlar arasında çelişkiler giderilmeksizin ve hangi gerekçe ile ilk rapora itibar edildiği açıklanmaksızın ilk rapora göre karar verilmesi doğru olmadığı gibi, 03.10.2011 tarihli ikinci bozma ilamından sonra birleşen davanın herhangi bir gerekçe gösterilmeksizin kabulü doğru olmamıştır.
 

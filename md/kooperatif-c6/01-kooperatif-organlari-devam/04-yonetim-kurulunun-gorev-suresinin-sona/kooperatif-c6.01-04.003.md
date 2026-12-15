@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051038500)
+
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -41,6 +43,8 @@ Kanun hükmüne göre toplantı yeter sayısı 49 ncu maddede yazılı usule gö
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2024/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005810700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; müvekkilinin tasfiye memurluğundan istifa etmesi ile kooperatifin organsız kaldığını,kooperatifin tasfiye işlemlerinin tamamlanması için kayyım atanması istemi ile huzurdaki davayı açmış ise de; davacının da içinde bulunduğu görev ve üyelik yönünden yapılan istifalar, kooperatife yeni seçilen organ tarafından usule uygun olarak kabul edilmediği ve 04.09.2021 tarihli genel kurulda 3 yıl süre ile görev verilen ve halen görev süresi dolmamış olan davacının içinde bulunduğu yönetim ve tasfiye kurulu üyelerinin 1163 sayılı kanunun 81 mad hükmü gereği tasfiyeyi sonuçlandırma yükümlüsü oldukları ve davalı kooperatifin tasfiyesi sonuçlanana kadar bu görevlerine devam etmesi gerektiğinden davacı yanın yönetim ve tasfiye kurulu asil ve yedek üyelerinden istifaları sonucu görevlerinin sona erdiğinin tespiti talebi ile birlikte kayyım atanmasına ilişkin talebinin reddine karar verilmiştir.
 
@@ -62,6 +66,8 @@ Somut olayda, davalı borçlunun iflas yolu ile takibe itiraz etmediği ve takib
 
 ## İzmir BAM 11. HD 2023/893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905021800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalı kooperatifin ...nde kayıtlı olduğu, 23/03/2004 tarihinde kurulduğu, 23/03/2004 tarihinde davacının yönetim kurulu üyesi olduğu, bu görevin 09/06/2009 tarihinde sona erdiği, 29/04/2008 tarihinde yapılan genel kurul toplantısında davacının 3 yıl süreliğine yönetim kurulu üyesi olarak seçildiği, 02/05/2009 tarihinde yönetim kurulu üyeliğinin sona erdiği, 29/07/2016 tarihli genel kurul toplantısında ..., ... ve ...'ın 3 yıllığına yönetim kurulu üyesi olarak seçildikleri, davalı kooperatifin 30/06/2018 tarihli genel kurulda tasfiye kararı aldığı, ..., ..., ...'ın 3 yıllığına yönetim kurulu üyesi ve tasfiye memuru olarak seçildikleri, yönetim kurulu üyelerinin ve tasfiye memurlarının 3 yıllık görev sürelerinin dolduğu, genel kurul toplantısının yapılmadığı, davalı kooperatifin ...nde 3 ayrı şubesinin bulunduğu, Didim Şubesi ve Didim 2.
 
 …
@@ -82,6 +88,8 @@ Aydın Asliye Ticaret Mahkemesinin 15.02.2023 tarih 2022/937 Esas 2023/80 Karar 
 
 ## Kayseri BAM 6. HD 2023/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883265700)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 Davalıların kooperatif üyeliğininden çıkarılmasının söz konusu olmadığını, özellikle kooperatif yetkililerinin, davacıların üyeliklerinin devam ettiğini genel kurulda ve diğer zamanlarda belirttiklerini, müvekkili kooperatifçe 06/09/2021 tarihinde yapılan genel kurul toplantısının ve alınan kararların usulüne uygun alınmış kararlar olduğunu, kooperatif üyesi olan herkesin genel kurula davetiye çıkarılarak usulüne uygun bir şekilde çağrıldığını, dolayısıyla genel kurula davet edilmeyen üyenin olmadığını, genel kurul toplantısına gelen her üyenin içeri alındığını, söz hakkı istediklerinde her birinin hem toplantı sırasında hem de toplantı sonrasında dinlendiğini, yine aynı zamanda üyelerden temsilcileri toplantıya gelenlerin de toplantıya katıldıklarını, toplantının büyük bir salonda organize edildiğini ve tüm üyelerin katılımının kolaylıkla sağlanması amacının göz önünde bulundurulduğunu, davacı tarafın dava dilekçelerindeki tüm iddiaların asılsız ve mesnetsiz olduğunu, 06/09/2021 tarihinde gerçekleştirilen genel kurul toplantısının ve alınan kararların 1163 sayılı Kanun hükümlerine uygun nitelikte gerçekleştirildiğini belirterek haksız ve kötüniyetli olarak açılan işbu davanın
 reddine karar verilmesini talep etmiştir.
@@ -92,6 +100,8 @@ Buna göre, 06/09/2021 tarihli olan olağan genel kurulu toplantıda toplantı y
 Limited Şirketi ve kooperatife imalat yapan diğer firmaların yaptıkları inşaat işlerinin maliyet borç ve alacaklarının yeniden değerlendirilmesi, hesap çıkartılması ve gerekirse dava konusu yapabilmek için yönetim kuruluna yetki verilmesi, 8. maddesinin kooperatifin önceki genel kurullarında aldığı yetkilerin aynen devam ettirilmesi, 9. maddenin dönem aidatlarının ve gecikme zammı oranlarının tespiti, 10. maddenin yönetim ve denetim kurulunun huzur hakkının tespiti ve 11. maddesinin dilek, temenniler ve kapanış içerikli olduğu, gündemin 4. maddesinin görüşülmesi sırasında yönetim ve denetim kurulu üyelerinin kendi ibraları ile ilgili olarak yapılan oylamada oy kullanmadıkları, gündemin 2, 3, 4, 5, 6, 7, 8, 9 ve 10. maddelerinin oy birliği ile kabul edildiği, dilek, temenniler ve kapanış içerikli gündemin 11. maddesinde "Söz alan olmadı. Kapanış maddesinde divan başkanlığınca ortaklara alınan kararlara muhalif kalanlar olup olmadığı soruldu. Genel kurul toplantısı ile ilgili olarak ortaklardan herhangi bir muhalefet eden olmadı..." ifadesinin yazdığı görülmüştür.
 
 ## Ankara BAM 21. HD 2023/210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876517600)
 
 Davalı cevap dilekçesinde özetle; sicil müdürlüğüne kayıtlı ... sicil numaralı ...'nin tapu yetki belgesi isteminin yerine getirilmemesi üzerine 26/04/2021 tarihinde dava açıldığını, davacı vekilinin 22/04/2021 tarihinde İl Umumi Hıfzıssıhha Kurulu kararları ve ilgili İç İşleri Bakanlığı Genelgeleri sebebiyle 2020 ve 2021 yılları içinde yapılması planlanan genel kurullarını yapamadığını belirtmiş ve ferdileşme işlemlerini gerçekleştirebilmeleri adına Tapu Yetki Belgesinin düzenlenmesi talebinde bulunduğunu, dava konusu olan kooperatifin bir konut yapı kooperatifi olduğunu, 13.06.2010 tarih ve 27610 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5983 sayılı Kanun ile 1163 sayılı Kooperatifler Kanununa eklenen Geçici 3. madde ve ayrıca 10/07/2018 tarih ve 30474 sayılı Resmi Gazetede yayınlanan Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı 1 Nolu Kararname'nin 107/k maddesi ile yapı kooperatiflerinin ve üst birliklerinin kurulması, işleyişi ve denetlenmesine ilişkin İş ve İşlemleri yürütmek, kuruluş kayıtlarının ve sicillerinin tutulmasını sağlamak ve uygulamaları denetlemek yetki ve görevleri TC Çevre ve Şehircilik Bakanlığı'nın yetkisi dahilinde olduğunu, ticaret sicili
 müdürlüğü tescile dair verilen kararlara karşı açılan davalarda yasadan doğan zorunlu hasım durumunda olduğu, davada taraf gösterilmesinin sebebinin de bu olduğunu bildirerek davanın reddini istemiştir.
@@ -115,6 +125,8 @@ Ankara 8.Asliye Ticaret Mahkemesi'nin 27/05/2021 tarih ve 2021/268 Esas 2021/299
 
 ## Kayseri BAM 6. HD 2022/2763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842819900)
+
 Noterliği kanalı ile gönderdiği ... tarihli ve ... yevmiye no'lu istifaname ile hiç göreve asaleten başlamadan istifa etmesi üzerine yedek üçüncü üyeyi çağırması gereken yönetim kurulunun toplantıya alınmayan ve oy kullandırılmayan ...’ı yedek üçüncü sıradan çağırmak yerine ...’ün sanki istifasını geri alması mümkünmüş gibi onu tekrar yönetime başkan sıfatıyla aldığını, böylelikle yönetimi tekrar üç kişiye tamamladıklarını, oysa bu işlemin kanuna aykırı olup istifa eden, istifası kabul edilen yöneticinin yerine artık sırasıyla yedeklerin çağrılması gerekli olduğunu, bunun bilincinde olarak 31/10/2020 (07/11/2020) tarihinde yapılması gerekli genel kurul için eksilen yönetim kurulu üyelerinin yerine kalan görev süresini tamamlamak üzere yönetim kurulu üyeleri için seçim yapılması maddesini koyduklarını, ancak bu ve bundan sonraki birkaç genel kurulu karar ve girişimi pandemi sebebiyle bu tür toplantıların ertelenmesinden dolayı yapılamadığını, böylelikle yönetim kurulunun varsayılan kanuni süresi dolduğunu, ancak bunun farkında olmayan eski yöneticiler ve istifasını kendi kendisine geçersiz sayan ...'ün klasik genel kurul maddeleri ile ihtarname gereği gündeme alınması gerekli
 maddeleri birkaç kez yenileyerek genel kurul kararı almışlarsa da 17/07/2021 tarihinde yapılan genel kurula kadar genel kurul toplantısı gerçekleştirmenin mümkün olmadığını, 2019’da seçilen yönetim kurulunun eski yönetimden çektiği ihtara rağmen usulünce devir ve teslim ile kooperatif defter, belge ve hesaplarını devralamadıkları için yönetimi tamamlayıp bu uğurda gerekli iş ve işlemleri yapmayı planladıkları için eksik üyeli yönetim kurulu için faaliyet raporu hazırlayamadıklarını, zaten masrafları da ceplerinden karşılayıp hiçbir akçeli işe girişmediklerini, 17/07/2021 günü ise bu nedenlerle 3. maddede ve 4. maddede herhangi bir şey okunmadığını ve tartışılmadığını, bu nedenle karar alınmadığı için bu maddelerle ile ilgili bir diyeceklerinin olmadığını, ancak yedekten çağrılması gerekli 3. yedek konumundaki müvekkili ...’ın yedekten asil listeye çağrılması gerekirken çağrılmamış olması ve elindeki tüm delillere rağmen bir maddi hata bahane edilerek hiç genel kurula alınmamış olmasını dikkat çekici bulduklarını, gündemin 5. maddesinin ibra maddesi olduğunu, bu maddede alınan karar aynen "Yönetim kurulu yapılan oylamada 16 ret oyuna karşılık oy çokluğu ile ibra edilmedi.
 
@@ -123,6 +135,8 @@ maddeleri birkaç kez yenileyerek genel kurul kararı almışlarsa da 17/07/2021
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 26/09/2022 tarih ve 2021/561 E. - 2022/681 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacılar ile davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/1741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807068800)
 
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE: Müvekkili kooperetifin 2010 yılı öncesi kurulduğunu, 1720 ortağı varken tüm üyelerin dairelerini alarak üyelikten ayrıldığını, geriye sadece 9 orlağın kaldığını, üyelerin kendi rızası ile kooperatiften dairelerini alarak ortaklıktan çıktığını, kooperatifin hali hazırda 9 ortağının olduğunu, ...'in kooperatif başkanlığından ayrılalı 4 yıl olduğunu, 4 yıldır kooperatif başkanının ... olup, aralarında herhangi bir akrabalık ilişkisinin olmadığını, davacıların uzun yıllardır kooperatifin ortağı olduğunu, 21/03/2016 ve 16/12/2016 tarihlerinde davacılara daire tapularını almaları için iki kez ihtarname gönderildiğini, buna rağmen davacıların tapularını almadığını, orlaklıktan ayrılmadığını, davacıların iddiaları ilc ilgili Kayseri 8.
 
@@ -142,6 +156,8 @@ Kötü yönetim nedeniyle kooperatife kayyım tayin edilmesi talepli olarak aç�
 Davacılar ... ve ... vekili ile davalı Tasfiye Halinde ... vekilinin yaptığı istinaf başvurularının HMK'nın 353/1-b,1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785958200)
 
 Davalı kooperatife usulüne uygun tebligat yapılmasına rağmen, davaya cevap dilekçesi sunmadığı görülmüştür.
 

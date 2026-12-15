@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026099800)
+
 Olup bononun keşide tarihinin 18/08/2015(tam net değil), ödeme tarihinin 06/12/2015 olduğu,bono arkasında lehtar/cirantanın kaşe ve imzasının olduğu, bononun ihdas nedeni kısmının boş olup ihdas sebebinin yazılmadığı, bono davalı elinde olduğundan ciro yoluyla hamil olduğu anlaşılmıştır. TTK'nun 776. maddesi uyarınca bonolar kayıtsız ve şartsız belli bir bedeli ödeme vaadini içermekte olup, bonoda ihdas nedeninin gösterilmesi gerekmeyip, ihtiyari kayıttır. Bu nedenle bir illete bağlı olması gerekmez ve kural olarak ispat yükü senedin bedelsiz olduğunu ileri süren tarafa aittir. Kambiyo senetlerinde bedelsizlik iddiası ancak kesin delilleri ile ispat edilebilir. Menfi tespit davalarında ispat yükü kural olarak davalı alacaklı üzerindedir. Ancak kambiyo senedine dayalı olarak alacak talebinde bulunulması halinde ispat yükü borçlu olmadığını iddia eden davacı üzerindedir.Dava konusu bonoda davacı kefil (aval veren ) olup imzası davacı tarafça kabul edilmiştir. Bir davada ileri sürülen vakıadan kendi lehine haklar çıkaran taraf o vakıayı ispat etmelidir (TMK m.6).
 Davacı taraf, dava konusu bono nedeniyle davalıya borçlu olmadığını ileri sürdüğüne göre, bono bedelinin ödendiği ve bedelsizlik iddiasının davacı tarafça ispatlanması gerekmektedir. HMK'nın 201. maddesi gereğince yazılı bir belgeye (senede) bağlanmış olan iddiaya karşı def’i olarak ileri sürülen hususların yazılı delille ispatlanması gerekmektedir. Davacı tarafından ileri sürülen hususların tanıkla ispatı mümkün değildir.Davacı tarafça, bono bedelinin ödendiğine dair kredi kartı ekstreleri ve ...
 
@@ -31,6 +33,8 @@ maddesi uyarınca usulüne uygun delillerle kanıtlanamadığı tesbit edilmiş 
 HÜKÜM: Yukarıda açıklanan nedenlerle; A-Davalının istinaf başvurusunun KABULÜ İLE; İstanbul 14. Asliye Ticaret Mahkemesi'nin 12/10/2021 tarih ve 2021/104 Esas - 2021/863 Karar sayılı kararının HMK'nın 353/1-b2 maddesi gereğince KALDIRILMASINA ve dairemizce yeniden esas hakkında hüküm kurularak; 1-Davanın REDDİNE …
 
 ## Adana BAM 9. HD 2024/542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014188900)
 
 Davalı vekili cevap dilekçesi ile; davacı tarafından yargılamaya dayanak olarak gösterilen 15.12.2007 tanzim ve 16.01.2008 vade tarihli bono niteliğini kaybetmiş evrak ile öncesinde .... İcra Müdürlüğü'nün ... sayılı dosyası ile haksız takip başlattığını, sonrasında böyle bir borç olmadığından dolayı alacaklı tarafından dosyanın takipsiz bırakıldığını ve zaman aşımına uğradığını, zaman aşımına uğramasından sonra şikayete başvurulduğunu ve ....
 
@@ -59,6 +63,8 @@ Dava; menfi tespit istemine ilişkindir.
 Davacı takibe konu bonoda avalist olup TTK'nın 702/2. maddesi uyarınca aval veren kişi şekle ait noksanlıktan dolayı borca itirazda bulunabilir. Keşidecinin bonoda imzasının bulunmaması şekle ait noksanlık olup aval veren davacı bu noksanlığı ileri sürebileceğinden aval şerhi geçersizdir. (Yargıtay (Kapatılan) 19.Hukuk Dairesi'nin 08/05/2017 tarih,2016/11423 Esas-2017/3564 Karar sayılı ilamı da bu yöndedir.)
 
 ## İstanbul BAM 44. HD 2024/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008531600)
 
 Bu davalarda, kural olarak, davacının iddiası çoğu kez tüm senet ilgililerine karşı öne sürülebilen mutlak def'ilere dayanmaktadır. Gerek doktrinde ve gerekse uygulamada “imzanın sahte olması”, “senet metninde sahtekarlık (tahrifat) yapılmış olması”, “borçlunun borçlanma ehliyetinin bulunmaması”, “senette zorunlu şekil koşullarının bulunmaması”, “imza sahibinin temsil yetkisinin bulunmaması”, “senedin zamanaşımına uğramış bulunması” vb. defiler senedin hükümsüzlüğüne yönelik olup, her hamile (iyiniyetli olsa dahi) karşı ileri sürülebilen mutlak def’i olarak kabul edilmektedir.
 6102 Sayılı Türk Ticaret Kanunu 'nun 776. maddesi gereğince bononun zorunlu unsurları arasında sayıldığı üzerinde imza bulunması gerektiği, 777. maddesinde ise 776. maddede sayılan unsurları içermeyen bir belgenin bono sayılmayacağı açıklanmış olup yine 6102 sayılı Kanun'un 701/2. maddesinde poliçenin aval veren kişi tarafından imzalanacağının düzenlendiği, bono üzerindeki imzalar hakkında ise , 756 . maddesinde imzaların mutlaka el ile atılması gerektiği, ayrıca el ile atılan imza yerine, mekanik herhangi bir araç veya elle yapılan veya onaylanmış bir işaret veya resmi bir şahadetname kullanılamayacağı düzenlenmiştir. Menfi tespit davasında kural olarak, hukuki ilişkinin varlığını ispat yükü davalı alacaklıdadır. Borçlu borcun varlığını inkar ediyorsa , bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşmektedir.
@@ -96,6 +102,8 @@ Bu kapsamda, davacı tarafça teminat iddiasına dayanak gösterilen 20/07/2017 
 
 ## İstanbul BAM 45. HD 2024/260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017818400)
+
 2014 yılından beri herhangi bir satış yapmayan şirketin, borç tutarının hemen hemen sabit kaldığı görülmektedir.Davalı şirket tarafından yapılan bazı ödemeler dosyaya sunulmuşsa da şirketin 2014 yılından itibaren herhangi bir satış yapmadığı ve borçlarının hemen hemen tamamını ödemediği açık şekilde anlaşılmaktadır.Müdahil ... A.Ş. vekilinin 15.02.2023 tarihli dilekçesinde finansal kiralama sözleşmelerine ilişkin ödemelerin yapılmaması nedeniyle feshedildiği: sözleşmelerin feshi ve kiralanan malların iadesi hususunda açılan davaların, müdahil şirket lehine kesinleştiği öne sürülerek bu hususları destekleyen sözleşmeler, ihtarnameler ve mahkeme kararları dosyaya sunulmuştur. Davacı vekilinin 16.03.2023 tarihli dilekçesiyle de davalının ödemediği icra dosyalarına ilişkin bilgi ve belge dosyaya sunulmuştur. Malatya, Ereğli (Konya), Konya ...-..., İstanbul ...-...- ...- ...- ... - ... - ... - ... - ... - ... - ... - ... - ... Diyarbakır ...-... İcra dairelerinde pekçok icra dosyasının borçlusunun davalı şirket olduğu; yine davalı şirketin kamu kurumları nezdinde borçlu olduğu dava dosyasına bildirilmiştir.
 Dilekçe ekinde dosyaya sunulu belgeler, bu hususu doğrulamaktadır.Ayrıca kök raporda dosyaya ilişkin yapılan tüm tespitlerimiz de geçerliğini korumaya devam etmektedir." şeklinde görüş bildirilmiştir. İstinaf sebeplerinin incelenmesi; İİK'nın 177.maddesi 1. fıkra 2. bent hükmüne göre iflas kararı verilebilmesi için öncelikle iflas talep eden davacının alacaklı sıfatının bulunması, alacağının muaccel olması ve iflası istenen borçlunun muaccel ve çekişmesiz halde olan borçları yönünden genel bir ödeyememe hali içerisinde bulunması gerekmektedir. ...
 
@@ -111,12 +119,16 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin, if
 
 ## İstanbul BAM 35. HD 2024/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002542300)
+
 HMK 4/a maddesi gereğince "kiralanan taşınmazların İcra İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davalar Sulh Hukuk Mahkemesinde" görüleceğinin düzenlenmiştir. Hukuki uyuşmazlıklarda Asliye Hukuk Mahkemelerinin görevi asıl, Sulh Hukuk Mahkemesinin görevi ise istisna olup, özel bir kanun hükmü ile açıkça Sulh Hukuk Mahkemesinde bakılacağı bildirilmeyen bütün dava ve işler Asliye Hukuk Mahkemesinde genel hükümlere göre görüleceği, görev kamu düzenine ilişkin olduğu ve resen inceleneceği, davalının, takip ve dava konusu yaptığı bonolarda davacının avalist olarak imza attığı, davacının yetkilisi olduğu dava dışı kiracı şirket ile imzalanan kira sözlemesindeki alacak için bonoların alındığının iddia edildiği, bu nedenle uyuşmazlığın kira ilişkisi kapsamında değerlendirilmesi gerektiği, görevli mahkemenin Sulh Hukuk Mahkemesi olduğu, mahkemece verilen davanın görev şartı nedeniyle yokluğuna ilişkin kararın yerinde olduğu anlaşılmıştır.
 İlk derece mahkemesinin kararında esası etkileyen bir usul hatası bulunmadığı, vakıa tespitlerinin tam ve doğru olarak yapıldığı, maddi hukuk normlarının doğru olarak uygulandığı, delillerin değerlendirilmesinde de hatalı bir sonuca varılmadığı anlaşıldığından davacının istinaf başvurusunun HMK.353/1-b-1 maddesi gereğince esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İlk derece mahkemesinin kararı usul ve yasaya uygun bulunduğundan, HMK'nın 353/1-b-1 maddesi gereğince davacının istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986372200)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davanın KISMEN KABULÜ ile ,Davalı tarafından İstanbul ... İcra Müdürlüğü'nün ...
 
@@ -148,6 +160,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜNE, ...'nin ... D.İş sayılı d
 
 ## İzmir BAM 17. HD 2023/2292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986919200)
+
 Dava; kambiyo senedine dayanan menfi tespit davasıdır.
 
 …
@@ -169,6 +183,8 @@ Noterliği'nin 35274 yevmiye nolu ve 21/10/2013 tarihli düzenleme şeklinde vek
 İzmir 4. Asliye Ticaret Mahkemesi'nin 20/02/2020 tarih, 2016/1391 Esas ve 2020/147 Karar sayılı kararına karşı davacının istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/2264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984581900)
 
 Dava; davaya konu senetten ve icra takibinden dolayı davacıların davalıya borçlu olmadığının tespiti istemine yönelik menfi tespit davasıdır.
 

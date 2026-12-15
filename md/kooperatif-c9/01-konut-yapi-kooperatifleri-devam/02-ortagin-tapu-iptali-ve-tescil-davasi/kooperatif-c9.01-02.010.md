@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2011/5849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569942200)
+
 Davacı vekili, tarafların 1988 yılında evlendiklerini, evlilik birliği içerisinde edinilen 853 ada 2989 parsel üzerindeki 12 nolu bağımsız bölüm, Mim-Sin Yapı Kooperatifi aracılığı ile edinilen daire ve ... plakalı otomobilin alınmasına, ziynet eşyaları ile dikiş-nakış ve elişi yapmak suretiyle elde ettiği gelir ve birikimlerle katkıda bulunduğunu açıklayarak malvarlığı üzerindeki 1/2 tasfiye alacağının yasal faiziyle birlikte davalıdan alınmasına karar verilmesini istemiştir.
 
 Davalı vekili, davanın yersiz açıldığını, davacının gelir getiren bir işi bulunmadığını,12 nolu bağımsız bölüm ile otomobilinin kişisel mal niteliğinde olduğunu, kooperatif taksitlerinin vekil edeni tarafından ödendiğini, davacıya ait ziynet eşyalarının ise tüp bebek tedavisi için harcandığını açıklayarak davanın reddine karar verilmesini savunmuştur.
@@ -33,6 +35,8 @@ Taraflar 16.05.1988 tarihinde evlenmişler, 06.07.2007 tarihinde açılan davan�
 Davacı vekili ile davalı vekilinin temyiz itirazları bu nedenle yerinde olduğundan kabulü ile hükmün bu bölümünün açıklanan nedenlerle 6100 sayılı HMK.nun Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK.nun 428.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 21. HD 2011/3500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828401900)
 
 Davacı, 1999 yılından itibaren tarım ... sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
 
@@ -50,6 +54,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 8. HD 2011/3080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531290300)
+
 Davacı ... vekili; evlilik birliği içinde alınarak davalı adına tescil edilen 140 ada 71 parseldeki 1 nolu tripleks villanın alımında vekil edeninin katkısı bulunduğunu açıklayarak 2.500 TL katkı payı alacağının dava tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, isteğini harcını da yatırdığı 5.7.2010 tarihli dilekçe ile ıslah ederek 30.000 TL.ye yükseltmiştir. Birleşen dosyada ise kadının katkısının en fazla %25 oranında olduğunu açıklamıştır.
 
 Davalı ... vekili, davacı erkeğin alımda katkısı olmadığını, villanın tamamen vekil edeninin kendi birikimleri ve ailesinin katkısı ile alındığını açıklayarak davanın reddine karar verilmesini savunmuş, birleşen dosya ile açtığı davasında ise,evlilik içinde alınan ve erkek adına tescil edilen 593 ada 228 parsel üzerindeki binanın 1 nolu meskeninin alımında vekil edeninin ziynetleri ve maaşı ile katkıda bulunduğunu açıklayarak meskenin yarı payına isabet eden 20.000 TL katkı payı alacağının dava tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, fazlaya ilişkin haklarını saklı tutmuştur.
@@ -63,6 +69,8 @@ Temyiz edilen bölümlerle ilgili 140 ada 71 parseldeki 1 nolu tripleks villa 9.
 Açıklanan nedenlerle davacı-karşı davalı ... vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile usul ve kanuna uygun bulunmayan hükmün katılma alacağına ilişkin 140 ada 71 parsel üzerindeki 1 nolu villa ile ilgili bölümü bakımından HUMK.nun 428.maddesi gereğince BOZULMASINA ve 239 …
 
 ## Yargıtay 8. HD 2011/2186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532770400)
 
 Davacı ... vekili, evlilik birliği içinde edinilen 586 ada 54 parselde 5 numaralı bağımsız bölüm ile ... plakalı aracın alımına vekil edeninin katkıda bulunduğunu açıklayarak, tapu kaydı ve araca ilişkin tescilin iptali ile 1/2 paylarının vekil edeni adına tescilini; olmadığı takdirde fazlaya ilişkin hakları saklı tutularak 30.000 TL’nin boşanma davasının açıldığı tarihten itibaren yasal faiziyle davalıdan tahsili ile vekil edenine ödenmesine karar verilmesini istemiştir.
 
@@ -81,9 +89,13 @@ Yukarıda açıklanan nedenlerle, davacı vekilleri ile davalı vekilinin temyiz
 
 ## Yargıtay 18. HD 2011/2130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814815100)
+
 Dava konusu taşınmazın tapu kaydında Vergi Dairesi ve Esnaf ve Sanatkarlar Kooperatifi lehine mevcut hacizlerin tespit edilen bedele yansıtılması gerekirken, "haciz ve ipotek şerhlerinden ari olarak" tescile karar verilmiş olması doğru görülmemiş ise de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın (2) nolu hüküm fıkrasının ikinci satırındaki "haciz ve ipotek şerhlerinden ari olarak" sözcüklerinin metinden çıkartılmasına; (1) nolu hüküm fıkrasının sonuna "tapu kaydındaki haciz ve ipoteklerin tespit edilen bedele yansıtılmasına" sözleri ilave edilmek suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harçlarının temyiz edenlere yükletilmesine, 21.02.2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2011/1519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014463400)
 
 Davacı vekili, müvekkilinin 27.05.1998 tarihinde davalı kooperatiften daire satış sözleşmesiyle bir daire satın alarak ortak olduğunu, aldığı bodrum kattaki 1 nolu kuzey yönündeki dairenin 1991 yılında tamamlanarak kendisine teslim edildiğini, bu tarihten itibaren de bu yerde ikamet ettiğini, müvekkilinin sözleşme gereği tüm borçlarını ödediğini ancak dairenin tapuda müvekkili adına tescil işlemlerinin haksız olarak yaptırılmadığını ileri sürerek, anılan konutun müvekkili adına tapuya tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -103,6 +115,8 @@ görülmemiştir.
 SONUÇ: Yukarda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/1316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560260200)
 
 Davacı vekili asıl ve birleşen davada, müvekkilinin ... Yapı Kooperatifinin ortağı olup, tüm borçlarını ödediğini, kooperatif ile yapılan 01.05.1998 tarihli protokol gereğince kooperatif bünyesinde yer alan H Blok 3 nolu dairenin müvekkiline tahsis edildiğini, davacının yurt dışına gidip ardından Erzincan’a yerleştiğinden daireye yerleşmediğini, bunu fırsat bilen davalı ...'ın müvekkiline ait daireyi işgal edip, dört yıldan beri fiilen kullandığını ileri sürerek, davalının müvekkiline ait daireye müdahalesinin men’ine, fuzuli işgal nedeni ile dört yıllık toplam 7.800, TL ecri misil tazminatının faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -124,6 +138,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekili ile davalı ... vekilini
 
 ## Yargıtay 23. HD 2011/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561489600)
+
 Davacılar vekili, müvekillerinin davalı kooperatiften dükkan satın aldığını, sözleşmede kararlaştırılan süre içinde teslim edilmediğini ileri sürerek dükkanın müvekkilleri adına tescilini ve geç teslim nedeniyle uğranılan kira kaybı ve ecrimisil bedeli olarak 10.000,00 TL'nin davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı herhangi bir cevap vermemiştir.
@@ -139,6 +155,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 15. HD 2011/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506860900)
+
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca tapu iptâli ve tescil, bu talebin kabul edilmemesi halinde bağımsız bölümlere karşılık gelen arsa payının tespit edilerek payları oranında arsa sahipleri ve kooperatif adına tapuya kayıt ve tescili istemine ilişkindir.
 
 …
@@ -151,6 +169,8 @@ halükârda davalı arsa sahipleri davanın açılmasına sebep olmadıklarında
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar...ve ...'ın tüm temyiz itirazlarının reddine, 2. bent uyarınca davacının temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2010/17610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475930900)
 
 Davacı.......esintisini takip eden aybaşından 01/04/2004 tarihine kadar olan dönemde ...... sigortalısı olduğunun tespitine karar verilmesini istemiştir.
 
@@ -165,6 +185,8 @@ Dairemizce de benimsenen Yargıtay Hukuk Genel Kurulunun 03.03.2010 tarihli 2010
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2010/14815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769396600) ⚠ Bedesten künyesindeki karar tarihi (28.12.2010) metindeki hüküm tarihiyle (29.12.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı Kooperatif, üst birlik olan davalı ...Konut Yapı Kooperatifleri Birliğinin üyesi olduğunu, birliğe üye olan kooperatiflere tahsis edilmek üzere arsa ofisi aracılığı ile diğer davalı ... adına kayıtlı olan dava konusu taşınmazların üst birlik tarafından adına tahsis edildiğini, ana sözleşme uyarınca tüm edimlerini yerine getirdiğini belirterek çekişme konusu tapu kayıtlarının iptali ile adına tescili isteğinde bulunmuştur.
 
@@ -186,6 +208,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2010/12718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830753500)
+
 Davacı, 1.10.1989-31.5.2006 tarihleri arasında çakışan kısa süreli SSK sigortalılığı haricinde tarım ... sigortalısı olduğunun tespitine karar verilmesini istemiştir.
 
 …
@@ -197,6 +221,8 @@ Yapılacak iş; davacının 01.11.1986 tarihinde tarım ... sigortalısı olarak
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2010/11111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828645700)
 
 Davacı, SSK'lı süreleri hariç 1.1.1985-dava tarihleri arası tarım ... sigortalısı olduğunun tespitine karar verilmesini istemiştir.
 
@@ -214,6 +240,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/6900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023073200)
+
 Davacı vekili, davalı kooperatifin üyesi olan müvekkiline noter tarafından çekilen kura sonucunda A Blok 13 no.lu dairenin isabet ettiğini, tüm borçların ödenmesine ve ortada genel kurul kararlarının bulunmasına rağmen taşınmazın tapudan devrinin yapılmadığını ileri sürerek, dava konusu dairenin davalı kooperatif adına olan tapu kaydının iptali ile müvekkili adına tapuya tesciline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, iddianın yersiz olduğunu, eşitlik kuralına aykırı ve genel kurul kararına dayanmayan sabit bedel protokollerinin kooperatifçe kabul edilemeyeceğini, davacı üyenin aidat borcunun bulunduğunu savunarak, davanın reddini istemiştir.
@@ -227,6 +255,8 @@ Gündem maddesinde, yönetim kurulunun muhtelif ortaklarla kooperatif adına yap
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme itirazının kabulüyle, Dairemiz 2009/10676 E, 2009/11909 K. ve 16.11.2009 tarihli onama ilamının ortadan kaldırılarak kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2010/5957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551481800)
 
 Davacı-karşı davalı vekili, evlilik birliği içinde edinilen Denizli’de 301 ada 151, 382; 1444; 441 ada 2, 1253 ada 26, 1254 ada 7, 4254 ada 6, 4254 ada 7, Manisa’da 471 ada 18, Güllük’de 217 parsel sayılı taşınmazların davalı adına tescil edildiğini, vekil edeninin katkısı bulunduğunu açıklayarak, fazlaya ilişkin hakları saklı tutularak 20.000 TL.alacağın yasal faiziyle davalıdan tahsilini istemiş; 24.4.2007 tarihli ıslah dilekçesiyle talebini 200.000 TL.ye çıkarmış; birleşen Denizli 3.Aile Mahkemesinin 2006/ 418 Esas sayılı dosyada ise yine evlilik birliği içinde edinilerek davalı adına trafik siciline kaydedilen ... ve ... plakalı araçlar nedeniyle fazla talepleri saklı tutularak 20.000 TL.nin yasal faiziyle davalıdan alınarak davacıya ödenmesine karar verilmesini istemiştir.
 
@@ -245,6 +275,8 @@ Yukarıda açıklanan nedenlerle, davacı-karşı davalı ... ile davalı-karş�
 
 ## Yargıtay 11. HD 2010/4892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018992400)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı bulunduğunu, üyelik yükümlülüklerini yerine getirdiği halde kura sonucu müvekkiline tahsis edilen dairenin davalı tarafından müvekkili adına tescil edilmediğini ileri sürerek, müvekkilinin davalı kooperatifin ortağı olduğunun tesbiti ile tahsis edilen dairenin tapu kaydının müvekkili adına tescilini talep ve dava etmiştir.
 
 Davalı vekili, davacının aidat borcu bulunduğunu savunarak, davanın reddini istemiştir.
@@ -262,6 +294,8 @@ O halde mahkemece, kooperatif kayıtları üzerinde inceleme yaptırılarak gere
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 8. HD 2010/4746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546133300)
 
 Davacı ... vekili; evlilik birliği içinde satın alınarak davalı eş adına tescil edilen ... İli Çankaya İlçesi Sağlık Mahallesi dahilindeki 2964 ada 1 parsel 2 nolu bağımsız bölümün, ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2020/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619174200)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesinin kararında; "...Taraflar arasında yukarıda izah edilenlerden de anlaşılacağı üzere tebligatların sözleşmede belirtilen ve kanuni ikametgah adresi olacağı kabul edilen adreslere yapılacağı kararlaştırılmıştır. Dosya kapsamında yer alan ilgili ihtarnamenin davalı şirketin sözleşmede beyan ettiği ve dosya kapsamında belirtilen bu adresin ticaret kaydındaki iş adresi olduğu anlaşılmış ve davalı şirketin kanuni ikametgahı olduğu görülmüş ve ilgili ihtarnamenin bu adrese tebliğ edildiği anlaşılmıştır.Taraflar arasındaki sözleşme uyarınca tebligata ilişkin hükümler Yargıtay 12.
 
 …
@@ -39,6 +41,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 12. HD 2020/1243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618833300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalıların asıl alacağa itirazlarının bilirkişi raporunda gerekçeli ve denetlenebilir şekilde incelendiği, bilirkişi raporunda sonuç itibariyle davacının takipteki tutar kadar talepte bulunabileceği ve mahkemece davalıların temerrüdünün oluşmadığı tespit edildiğinden, davacının takip talebinde işlemiş faiz talep edemeyeceği gerekçesiyle; davanın kısmen kabulü ile davalıların İstanbul Anadolu ...
 
 …
@@ -53,6 +57,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvuru
 
 ## İstanbul BAM 13. HD 2020/1176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601863200)
+
 Limitli iki ayrı busıness card sözleşmesi imzalandığı ve davalı ...'ın müteselsil kefil olarak imzaladığı görülmüştür. Hesabın kat edilmesi, kredi sözleşmesinden kaynaklanan alacağın muacceliyeti için yeterlidir, ayrıca ihtarın tebliği şartı aranmaz. Asıl borçluya gönderilen ihtar, borçlunun temerrüdünün yanı sıra, 6098 sayılı TBK’nın 586'ncı maddesinde öngörülen müteselsil kefilin takibi koşullarının gerçekleşmesi bakımından da gerekli bir unsurdur. Davacı alacaklı banka tarafından Kadıköy ... Noterliğinden çekilen 31/08/2016 tarih ve ... yevmiye nolu ihtarname ile toplam: 30.428,18 TL. Nin tebliğden itibaren işleyecek faiz,fon ve gider vergileri ile birlikte 24 saat içinde nakden ödenmesi, aksi halde yasal yollara başvurulacağı ihtar edilmiş olup ihtarname ve eki hesap özetinin muhataplar asıl borçlu .... İle ve kefil ...'a 07/09/2016 tarihinde tebliğ edildiği anlaşılmıştır. 6098 Sayılı TBK. 117 Maddesinde;'' Muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer.
 Borcun ifa edileceği gün, birlikte belirlenmiş veya sözleşmede saklı tutulan bir hakka dayanarak taraflardan biri usulüne uygun bir bildirimde bulunmak suretiyle belirlemişse, bu günün geçmesiyle; haksız fiilde fiilin işlendiği, sebepsiz zenginleşmede ise zenginleşmenin gerçekleştiği tarihte borçlu temerrüde düşmüş olur. Ancak sebepsiz zenginleşenin iyiniyetli olduğu hâllerde temerrüt için bildirim şarttır,'' hükmü düzenlenmiştir. 6098 sayılı Türk Borçlar Kanunu’nun 117. madde hükmü karşısında, alacaklı bankanın belirlediği tarih kesin vade olup, davalılar vekilinin ödeme için belirlenen sürenin makul olmadığına yönelik istinaf sebebi yerinde görülmemiştir. Takibe konu alacak sözleşmeye dayalı olup, davalıların sorumlu olduğu borç tutarının belirlenebilir özellikte olduğu kuşkusuzdur. Mahkemece, alacağın likit olduğu kabul edilerek davacı lehine icra inkar tazminatına hükmedilmesi usul ve yasaya uygun olduğundan davalılar vekilinin bu yöndeki istinaf sebebi ilk derece mahkemesinin gerekçesi ve değerlendirilmesine göre yerinde görülmemiştir.
 
@@ -61,6 +67,8 @@ HMK 266 maddesindeki "Mahkeme, çözümü hukuk dışında özel veya teknik bil
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600590400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesinin 12/03/2019 tarih ve 2018/51 Esas - 2019/307 Karar sayılı kararı ile; " Davaya Bakırköy .... İcra Dairesi'nin ...
 
@@ -82,6 +90,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 12. HD 2020/761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596150000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, görülmekte olan davada yalnız ipotek veren aleyhine itirazın iptali davası açılmış olup, ayrıca davalı ipotek borçlusuna takipten önce ihtar çekilmemiş olması nedeniyle dava şartı bulunmadığından davanın usulden reddine karar verilmiştir.
 
 …
@@ -95,6 +105,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2020/720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585613700)
+
 Kararlaştırılan yetki şartı Banka tarafından müşterinin veya müteselsil kefil/kefillerin yerleşim yerinin veya mal varlığının bulunduğu veya kredinin nakledildiği şube yerleşim yerindeki mahkeme ve icra müdürlüklerine başvurulmasına ve adli kovuşturma yapılmasına engel değildir.Müşterinin veya kefil/kefillerin Türkiye sınırları içinde veya dışında mal varlığının bulunduğu ve bulunabileceği her yerde ,banka kanuni yollara başvurabilir,'' hükmü düzenlenmiştir.Davacı ... dava dışı asıl borçlu arasında düzenlenen, davalı kefillerin müşterek borçlu-müteselsil kefil sıfatıyla imzaladıkları 04.11.2015 tarihli ikinci genel kredi sözleşmesinin "yetkili Mahkeme ve İcra Müdürlükleri" başlıklı 29. Maddesinde; "sözleşmeden doğacak her türlü anlaşmazlıkların çözümünde ..... Mahkeme ve İcra Müdürlüükleri yetkili olacaktır" hükmü mevcuttur. Yani ikinci sözleşmede bu bölüm boş bırakılmıştır. Ancak yukarıda anılan yerdeki mahkeme ve icra müdürlüklerinin yetkili kılınması,genel mahkemelerin yetkisini bertaraf etmez.
 Kararlaştırılan yetki şartı Banka tarafından müşterinin veya müteselsil kefil/kefillerin yerleşim yerinin veya mal varlığının bulunduğu veya kredinin nakledildiği şube yerleşim yerindeki mahkeme ve icra müdürlüklerine başvurulmasına ve adli kovuşturma yapılmasına engel değildir.Müşterinin veya kefil/kefillerin Türkiye sınırları içinde veya dışında mal varlığının bulunduğu ve bulunabileceği her yerde ,banka kanuni yollara başvurabilir,'' hükmü düzenlenmiştir.HMK m. 17’nin ikinci cümlesine göre; “taraflarca aksi kararlaştırılmadıkça dava sadece sözleşmeyle belirlenen bu mahkemelerde açılır”, bu hükme göre, yetki sözleşmesi (veya yetki şartı) yapan taraflar, aksine bir düzenleme yapmamışlarsa, dava sadece yetki sözleşmesinde kararlaştırılmış olan mahkemede açılabilir. Diğer bir deyişle, aksi belirtilmediği sürece HMK. yetki sözleşmesinde gösterilen mahkemenin münhasır yetkili mahkeme olacağını kabul etmiştir. Ancak her iki sözleşmenin 29 maddesindeki;''....
 
@@ -103,6 +115,8 @@ Kararlaştırılan yetki şartı Banka tarafından müşterinin veya müteselsil
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KABULÜ ile; 1-İstanbul Anadolu 4. Asliye Ticaret Mahkemesi' nin 09/10/2019 tarih ve 2017/452 Esas - 2019/957 Karar sayılı kararının HMK 353/1-a4 maddesi uyarınca KALDIRILMASINA ve dosyanın mahkemesine GÖNDERİLMESİNE …
 
 ## İstanbul BAM 13. HD 2020/448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577503200)
 
 Sayılı dosyasıyla ipoteğin paraya çevrilmesi yoluyla icra takibi başlattığını, sonra 25.06.2019 tarihinde aynı alacaklılık iddiasıyla İstanbul .... İcra Müdürlüğü'nün .... E sayılı dosyasıyla ilamsız icra takibine geçildiğini, dolayısı ile ipoteğin paraya çevrilmesi yolu ile takip sonuçsuz kalıp ya da rehin açığı belgesi alınmadan yapılan iş bu ilamsız takibin ve dayanağı ihtiyati haciz kararının iptali gerektiğini,Ayrıca Yerel Mahkemece, verilen teminatın müvekkilin borcuna ilişkin olmadığı kanaatinin hukuka ve yasaya aykırı olduğunu, dilekçe ekinde ibraz edilen Resmi Senette açıkça görüleceği üzere kefil olan müvekkilinin "..Bankaya karşı imzaladığı ve/veya imzalayacağı adi ve müteselsil kefaletlerden ve diğer her türlü sözleşmelerden, Bankaya teminata.." olmak üzere ipotek tesis ettiğinin görüleceğini, Müvekkilin kendi kefalet borcunu da karşılayacak şekilde İpotek Resmi Senedini imza ettiğini, bu sebeple de Genel Kredi Sözleşmesinde borçlu firmaya müteselsil kefil olan müvekkili aleyhine İİK 45. Maddeye aykırı olarak yapılan icra takibinin iptali ve uygulanan ihtiyati haczin kaldırılmasının talep edildiğini, …
 
@@ -118,6 +132,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz eden borçl
 
 ## İstanbul BAM 43. HD 2020/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617617700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, talepçi vekili tarafından ibraz edilen bilgi ve belgelere göre İİK 257. maddesindeki ihtiyati haciz koşullarının bulunmadığı gerekçesiyle ihtiyati haciz isteminin reddine karar verilmiştir.Bu karara karşı alacaklı/ihtiyati haciz isteyen vekili tarafından ihtiyati haciz yoluna başvurulmuştur.
 
 …
@@ -130,6 +146,8 @@ Ancak mahkemece 2020/216 D.İş dosyasında talep konusu ihtiyati haczin yanılg
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1- Alacaklı vekilinin istinaf başvurusunun KABULÜ İLE; İstinafa konu İlk Derece Mahkemesi kararının HMK 353(1) a-6 gereği KALDIRILMASINA; 2-İhtiyati haciz talebinin 2020/216 D.İş dosyasında değerlendirilmek üzere dosyanın ilk derece mahkemesine GÖNDERİLMESİNE; 3-İstinaf yoluna başvuran alacaklı/davacı tarafça yatırılan istinaf başvuru harcının hazineye gelir kaydına …
 
 ## İstanbul BAM 12. HD 2020/284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577277200)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, asıl kredi borçlusuna hesap kat ihtarının hukuken tebliğ edilmiş hükmünde olduğu, kredi lehtarı asıl borçlu şirket yönünden hesap katının alacağın muaccel olması için yeterli olup, bu borçlu yönünden somut olayda ihtiyati haciz koşulları oluştuğu ve yine hesap kat ihtarnamesi gönderildiğine ve borcun da halen ödenmediği, müteselsil kefiller aleyhine de nakti alacak yönünden ihtiyati haciz talep edilebileceği; ihtiyati haciz talep eden alacaklı bankanın talebine konu 2.555.531,15-TL gayrinakit alacak yönünden yapılan değerlendirmede ise gayrinakit alacak yönünden yapılmış bir ödemenin iddia ve ispat edilmediği, bu haliyle bankanın ödemekle yükümlü olduğu miktar yönünden henüz riskin gerçekleşmediği gerekçesiyle 690.583.683,69-TL nakit alacak yönünden talebin kabulüne, 2.555.531,15-TL gayrinakit alacak yönünden ise talebin reddine karar verilmiştir.
 

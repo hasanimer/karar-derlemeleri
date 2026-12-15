@@ -27,9 +27,13 @@ Bu Kanunun geçici 1 inci maddesinin birinci fıkrası kapsamına girmesine rağ
 
 ## Danıştay 8. D. 2023/760 E., 2024/6841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137241700)
+
 Davacının nihai öğrenim derecesinin doktora olduğu ve doktora öğrenimini başarıyla tamamlayamadığı, bursiyerler arasında eşitsizliği ortadan kaldırmak ve yurt dışı öğrenimlerinde suiistimallerin önüne geçmek amacıyla dava konusu kararın alındığı, kurumlarınca davacının talebinin tamamen reddedilmediği, görev talep tarihine kadar doktora eğitiminden kaynaklanan borcun faiziyle ödenmesi kaydıyla yüksek lisans için mecburi hizmet görevi verileceğinin belirtildiği, idarece borcun mecburi hizmete dönüştürülmesini zorunlu kılan mevzuat hükmünün de bulunmadığı, davacının imzaladığı kefalet senedi uyarınca öğrenimini belirtilen sürede tamamlamakla yükümlü olduğu, 1416 sayılı Kanun’da açıkça başarı ile tamamlanmayan öğrenime karşılık tazminat takibine geçileceğinin düzenlendiği, işlemin hukuka uygun olduğu savunulmaktadır.
 
 ## Danıştay 9. D. 2021/3004 E., 2023/4896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036685900)
 
 Dava konusu istem: Davacı şirket adına, 01/01/2012 tarihinde imzalanan otel kiralama ve yönetim (management) sözleşmelerine ilişkin damga vergisi beyanında bulunulmadığı yolunda alınan takdir komisyonu kararına dayanılarak 2012/Ocak dönemi için re'sen tarh edilen damga vergisi ve kesilen bir kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
 
@@ -43,6 +47,8 @@ Dava konusu istem: Davacı şirket adına, 01/01/2012 tarihinde imzalanan otel k
 
 ## Danıştay 13. D. 2023/2159 E., 2023/4105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041676000)
+
 KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, davacının vekalet verdiği ...'ın yeğeni olduğu ve ... Kapital'in hakim ortağı olan ... Grubu şirketlerinde hissedarlıklarının ve kanuni temsilciliklerinin bulunduğu, davacının vekaletnameyi bilerek ve sonuçlarına katlanmak üzere verdiği, dava konusu şirketin borcundan dolayı 2000 yılında başlatılan icra takibi sonrasında açılan itirazın iptali davasından davacının 2003 yılında imzalanan Finansal Yeniden Yapılandırma Sözleşmesi nedeniyle feragat ettiği ve takibin kesinleştiği, mezkur alacakların takip hukuku çerçevesinde kesinleştiği, davacının kefaletin geçersiz olduğuna ilişkin iddialarını itirazın iptali davasına konu etmediği, Fon Kurulu kararı gereği icra takibinden sarfınazar edildikten sonra dava konusu ödemeye çağrı mektubunun düzenlendiği, ...
 Kapital'in hakim ortak istismarı ile Fon'a devredilmiş bir ...a olduğu, ...a hakim ortaklarının ...a'nın kaynaklarını kendi lehlerine ve ...a zararına sebebiyet verecek şekilde kullandıkları, kefaletteki 10 yıllık hak düşürücü sürenin alacağın takip edilmesini düzenleyen süre olduğu, fiili durumda davacı hakkında kesinleşmiş 10 adet takip bulunduğu, 2021 yılında Grup ve Fon arasında imzalanan sözleşmenin davacı tarafından imzalanmadığı, protokolle ödenmesi taahhüt edilen borcun devam ettiği belirtilerek istemin reddi gerektiği savunulmuştur.
 
@@ -51,6 +57,8 @@ Kapital'in hakim ortak istismarı ile Fon'a devredilmiş bir ...a olduğu, ...a 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun gerekçeli olarak reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan Bölge İdare Mahkemesi kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/250 E., 2021/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678017700)
 
 İdare Mahkemesinin …
 
@@ -75,6 +83,8 @@ Ticaret Mahkemesine bu şekilde ve bankaca vergi mükellefi aleyhine açılan da
 
 ## Yargıtay HGK 2023/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905195400)
+
 Davacı vekili; dava dışı şirket ile yapılan kredi genel sözleşmesini davalının müteselsil kefil olarak imzaladığını, bu sözleşmeden kaynaklanan borcun keşide edilen ihtarnameye rağmen ödenmemesi üzerine davalı kefil hakkında borcun tahsili amacıyla Ereğli 2. İcra Müdürlüğünün 2014/3246 Esas sayılı icra dosyasında ilâmsız icra takibi başlatıldığını, davalı borçlu tarafından haksız olarak itiraz edilerek icra takibinin durdurulduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla, borçlunun itirazının iptaline, takibin devamına, davalı aleyhine asıl alacağın %20’sinden aşağı olmamak üzere icra inkâr tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -90,6 +100,8 @@ Davalı taraf süresi içerinde cevap dilekçesi sunmamış, davalı vekili yarg
 Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77078900)
 
 Dava, doktora eğitiminin tamamlanmasına karşın mecburi hizmetin tamamlanmamasından kaynaklanan alacak istemine ilişkindir.
 
@@ -108,6 +120,8 @@ SONUÇ : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararın�
 
 ## Yargıtay HGK 2010/88 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76706200)
+
 Davalı, ödemenin 11.1.2005 tarihinde yapılmasına rağmen davanın ise bir yıllık zamanaşımı süresinden sonra 27.1.2006 tarihinde açıldığını savunarak, davanın öncelikle zamanaşımı nedeniyle, kabul edilmediği takdirde ise esastan reddini dilemiştir.
 
 Mahkemece, Davacının kefalet limiti ile sorumlu olduğu gerekçesiyle davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -125,6 +139,8 @@ Diğer taraftan, Hukuk Genel Kurulu'ndaki görüşmeler sırasında bir kısım 
 SONUÇ: Açıklanan gerekçeyle; davalı vekilinin temyiz itirazlarının reddi ile temyiz olunan direnme kararının yukarıda açıklanan değişik gerekçelerle ONANMASINA …
 
 ## Yargıtay 11. HD 2025/540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130354700)
 
 Davacı vekili dava dilekçesinde; müvekkili ile borçlu firma ve müteselsil kefil arasında kefalet taahhütnamelerinin imzalandığını, taahhütnamelere istinaden davalıya müvekkili şirket tarafından sağlanan kefaletler ile ... Bankası A.Ş. ve ... Kredi Bankası A.Ş. tarafından kredi kullandırıldığını, davalının bankalar ile akdettiği sözleşmelerden doğan taahhütlerini yerine getirmediğini, bunun üzerine müvekkili tarafından borcun ödendiğini, ihtarnameye rağmen davalının kefalet sözleşmesinden kaynaklanan borcunu müvekkiline ödemediğini, aleyhine yapılan ipoteğin paraya çevrilmesine ilişkin takibe de haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -145,6 +161,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2023/4462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954465700)
+
 Davacı vekili dava dilekçesinde; müvekkili bankanın ...Şubesince Özçağ Makina Tasarım Onarım İnşaat Taahhüt Ltd. Şti.'ne Genel Kredi Sözleşmesi gereğince ticari kredi kullandırıldığını, genel kredi taahhütnamesinde davalı ... Havuçcu ve ... 'ın da müşterek borçlu müteselsil kefil sıfatıyla imzası bulunduğunu, 04.02.2019 tarihli ihtarname ile hesabın kat edildiğini ve ihtarnamenin tüm borçlulara tebliğ edildiğini, borcun ödenmemesi üzerine borçlular hakkında ilamsız takip yapıldığını, borçluların itirazı üzerine takibin durduğunu ileri sürerek itirazların iptali ile takibin devamına, davalılar aleyhine alacağın %20'si oranından aşağı olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalılar üzerine bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -164,6 +182,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/3086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931261800)
+
 Alacaklı temyiz başvurusunda; Bölge Adliye Mahkemesince, İlk Derece Mahkemesi kararının gerekçesinin irdelenmediğini, şikayetin 7 günlük süreye tabi olması gerektiğini ve borçluların bizzat kendi talepleri ile icra müdürlüğü tarafından yapılan kefalet işlemine karşı süresiz şikayet hakları olduğunun kabul edilmesinin, hakkın kötüye kullanılması niteliğinde olduğunu ileri sürerek Bölge Adliye Mahkemesi kararının bozulmasını talep etmiştir.
 
 …
@@ -171,6 +191,8 @@ Alacaklı temyiz başvurusunda; Bölge Adliye Mahkemesince, İlk Derece Mahkemes
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939020900)
 
 Davacı vekili dava dilekçesinde; müvekkili banka ile davalılardan R2 Servis elektrik Elektronik ve Bilgisayar Tekn. San. ve Tic.
 
@@ -190,6 +212,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883029000)
+
 Davacı vekili dava dilekçesinde; davacı banka ile davalı asıl borçlu Mak Mühendislik Sanayi ve Tic. A.Ş. arasında imzalanan genel nakdi ve gayrinakdi kredi sözleşmelerini diğer davalının müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, sözleşmeye istinaden davalı şirkete krediler kullandırıldığını, kredi borcunun ödenmemesi üzerine davalılar hakkında başlatılan takibe davalıların haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına ve davalılar aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -207,6 +231,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2022/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748856000)
+
 Davacı vekili, davacının dava dışı ...'in davalı bankadan kullandığı krediye kefil olduğunu, kefaletine dayalı olarak kendisine ödeme emri tebliğ edildiğinde bu borcu ödediğini, asıl borçlu aleyhine aynı alacak için üç ayrı icra takibi yapıldığını ve bu takiplerle mükerrer tahsilat yapıldığını öğrendiğini, mükerrer tahsilatlar nedeniyle aynı borç için birden fazla vekalet ücreti ve harç ödendiğini, asıl borçlu ile davalı banka arasında tek bir kredi ilişkisi bulunduğunu, Nazilli 2. İcra Dairesi’nin 2012/5593 sayılı dosyasındaki borcun asıl borçlunun taşınmazlarının satışı suretiyle ödenmiş olması nedeniyle Nazilli 2. İcra Dairesi’nin 2012/5594 sayılı dosyasında davacıdan yapılan tahsilatın faiziyle birlikte davacıya ödenmesine, kredi ilişkisi nedeniyle davacının davalıya borcunun olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı vekili davanın reddini istemiştir.
@@ -219,6 +245,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 12. HD 2018/7166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432422100)
+
 İcra kefili ...'in icra mahkemesine başvurusunda; icra kefaletinin yasal şekil şartlarına aykırı olarak düzenlendiğini ileri sürerek kefaletinin geçersizliğine karar verilmesini talep ettiği, mahkemece şikayetin süreden reddedildiği, red kararının Dairemizin şikayetin süreye tabi olmadığı, işin esasının TBK 583. maddesi gözönüne alınarak değerlendirilmesi yönünden bozulduğu, mahkemece bozmaya uyularak, şikayetin kabulü ile icra kefaletinin ve sonrasında alınan taahüdün geçersiz olduğunun tespitine karar verildiği anlaşılmıştır.
 
 İcra kefaletinin geçersizliği nedeniyle iptali istemi, yargılamayı gerektirmesi nedeniyle genel mahkemede ileri sürülebilecek bir husus olup, şikayet yoluyla icra mahkemesine başvurularak icra kefaletinin iptali talep edilemez. Ancak, İİK'nun 38. maddesi uyarınca icra dairesindeki kefaletler, müteselsil kefalet niteliğinde olup, ilamların icrası hakkındaki hükümlere tâbidir. Buna göre ilamlı icra takibine konu edilebilmesi, bir diğer ifade ile icra kefiline icra emri tebliğ edilebilmesi için, icra kefaletinin yasada öngörülen şekil şartlarına uygun olarak yapılmış olması gerekir.
@@ -228,6 +256,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... Anadolu 8. İcra Hukuk Mahkemesi'nin 31.01.2017 tarih ve 2016/270 E. - 2017/74 K. sayılı kararının hüküm bölümünün birinci bendinde yer alan “ ... takip dosyasında alınan 25.06.2014 tarihli icra kefaletinin ve sonrasında alınan taahhüdün geçersiz olduğunun tespitine” kelimelerinin karar metninden çıkarılmasına, yerine "...takip dosyasında düzenlenen icra emrinin ve icra kefili sıfatıyla yapılan işlemlerin iptaline" kelimelerinin yazılmasına …
 
 ## Yargıtay 8. HD 2017/16856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394101700)
 
 Davacı alacaklı 25.06.2012 tanzim ve 01.07.2012 başlangıç tarihli yazılı kira akdine dayanarak 16.04.2014 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile aylık 660,00 TL’den2012 yılı Temmuz ayından Aralık ayına kadarki 6 aylık kira alacağı 3.960,00 TL’nin işlemiş faiziyle tahsilini talep etmiş, ödeme emri davalı kiracı ... Tarım Gıda San. ve Tic. Ltd.Şti.ye 31.07.2014 tarihinde, diğer davalı borçlu kefiller ... ve ...’e 24.04.2014 tarihinde tebliğ edilmiştir.
 
@@ -245,6 +275,8 @@ Davalı kefillerden talep edilen alacak sözleşme ve kefalet süresi içinde ka
 SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün kefiller yönünden İİK'nun 366. ve 6100 sayılı HMK'nın Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/16017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389104400)
 
 Alacaklı tarafından tüketici kredisi ve rehin sözleşmesine dayalı olarak genel haciz yolu ile ilamsız icra takibi başlatıldığı, borçlunun icra mahkemesine başvurusunda; takip konusu borcun rehinle temin edilmiş olması nedeniyle, alacaklının asıl borçluya başvurup rehin tutarı alacağı karşılamaya yetmezse kendisine başvurabileceğini ve takip dayanağı olan kredi kartı alacağı yönünden şikayetçinin kefaleti bulunmadığını ileri sürerek takibin iptalini talep ettiği, mahkemece, İİK'nun 45. maddesinin asıl borçlulara matuf bir düzenleme olup kefiller hakkında uygulanmayacağından bahisle istemin reddine karar verildiği, borçlunun kredi kartı alacağı yönünden sorumluluğu bulunmadığına lişkin talebi yönünden ise herhangibir değerlendirme yapılmadığı görülmüştür.
 

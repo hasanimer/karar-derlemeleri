@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2016/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194932800)
+
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz edilmiştir.
 
 …
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı yüklenici şirket ve
 
 ## Yargıtay 11. HD 2016/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225195400)
+
 Davalılar vekili, müvekkili ...'nin dava dışı ...'nin internet ortamında hayata geçirilmesi planlanan e-projeleri için kurulduğunu, davacı ile davalı ...arasında 07.05.2007 tarihinde ....
 
 …
@@ -46,6 +50,8 @@ Davaya konu uyuşmazlığın çözümünün özel ve teknik bilgiyi gerektirdiğ
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin diğer temyiz itirazlarının reddine; (2) numaralı bentte açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2015/34120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199675900)
 
 Davacı vekili, davacının davalı şirkette topoğraf olarak çalıştığını, iş sözleşmesinin haksız feshedildiğini ileri sürerek fazla çalışma ücreti talebinde bulunmıştur.
 
@@ -68,6 +74,8 @@ Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/30215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/163978300)
+
 Borçlunun yasal süresi içerisinde kıymet takdir raporuna itiraz etmiş ve İİK'nun 128/a maddesi gereğince mahkemece bildirilen keşif masraflarını süresinde yatırmış olması karşısında, mahkemece, yatırılmış olan keşif masrafından karşılanacak parayla keşif aracı temin edilerek ihale konusu taşınmaza gidilip taşınmazın kıymetinin belirlenmesi gerekirken, borçlu vekilinin mahkeme kaleminde hazır olmadığı gerekçesi ile davanın reddi yerinde değildir. Somut olayda, borçlu vekiline şikayetin niteliği gereği keşif masrafının yatırılması dışında yüklenecek bir sorumluluk yoktur.
 
 O halde mahkemece, fesih nedeni olarak ileri sürülen kıymet takdirine ilişkin itirazların konusunda uzman bilirkişi marifeti ile keşif yapılmak suretiyle incelenerek, taşınmazın tespit edilecek değerinin, ihalede esas alınan muhammen bedelin üzerinde olması halinde ihalenin feshine karar verilmesi, muhammen bedelin altında olması halinde ise zarar unsuru oluşmayacağından ihalenin feshi isteminin reddine karar verilmesi gerekirken, eksik inceleme ile hüküm tesisi isabetsizdir.
@@ -75,6 +83,8 @@ O halde mahkemece, fesih nedeni olarak ileri sürülen kıymet takdirine ilişki
 SONUÇ : Davacı borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 9. HD 2015/25197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/160040100)
 
 Yerel mahkemece, davanın kabulüne karar verilmiştir.
 
@@ -93,6 +103,8 @@ Temyiz olunan kararın, yukarıda yazılı nedenden dolayı BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/15434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143192900)
+
 Davalı vekili, cevap dilekçesinde; davanın reddini talep etmiştir.
 
 …
@@ -108,6 +120,8 @@ Hal böyle olunca, mahkemece öncelikle dosyanın ek rapor tanzimi için bilirki
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2015/6918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176565300)
 
 Davacı, davalı ile yapılan iki yıllık sözleşmeye dayalı olarak 2011-2012 sezonundan 150.000 TL peşinat alacağı, 170.271 maç başı alacağı, 1.674 TL asgari ücret alacağı olmak üzere toplam 321.945 TL, 2012-2013 sezonundan 185.000 TL peşinat alacağı, 3.546 TL asgari ücret alacağı olmak üzere 188.546 TL alacağı olduğu, iki yıllık alacağının toplamının 510.491 TL olduğunu, davacı tarafından 2012-2013 sezonu peşinat alacağının ödenmesi için yapılan ihtara rağmen ödeme yapmaması nedeniyle sözleşmeyi haklı olarak feshettiğini, davalı tarafından alacağının ödenmemesi amacıyla haksız olarak 85.000 TL para cezası verildiğini ileri sürerek; 225.000 TL alacağının vade tarihinden itibaren en yüksek reeskont faizi ile davalıdan tahsilini, 250.000 TL sözleşmenni feshi nedeniyle uğradığı kazanç kaybı tazminatı olduğunun tespiti ile şimdilik 50.000 TL'nin davalıdan faizi ile tahsilini ve 85.000 TL para cezasının iptaline karar verilmesini talep etmiştir.
 
@@ -126,6 +140,8 @@ SONUÇ;Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün d
 
 ## Yargıtay 3. HD 2015/5473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140474600)
+
 Davacı vekili, dava dilekçesinde; müvekkilinin, tarımsal sulama abonesi olduğunu; davalı tarafından, müvekkilinin tarımsal sulama amaçlı kaçak elektrik kullandığı belirtilerek, kaçak elektrik bedeli tahakkuk ettirildiğini, kaçak elektrik kullanmadığını ileri sürerek; müvekkkilinin, davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, cevap dilekçesinde; davanın reddini istemiştir.
@@ -142,6 +158,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 23. HD 2015/5405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202027600)
+
 Davacı vekili, müvekkili şirketin borca batık olduğunu ve sunulan iyileştirme projesi uygulandığında bu halden kurtulabileceğini ileri sürerek, İİK nın 179. vd maddeleri uyarınca davacı şirketin iflasının 1 yıl ertelenmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -157,6 +175,8 @@ Bu durumda, mahkemece hükme esas alınan bilirkişi raporunun borca batıklığ
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı şirket yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/5217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200438500)
 
 Davacı vekili, müvekkili ile davalı şirket arasında 10.05.2010 tarihinde imzalanan bakım hizmeti verilmesine ilişkin sözleşmenin davalı tarafından süresinden önce haksız olarak feshedildiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere sözleşmeye aykırılık nedeniyle uğradığı 78.227,92 TL maddi zarar ile 287.852,32 TL müspet zarar toplamı olan 366.080,24 TL'nin avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -176,6 +196,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2015/3726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201094100)
+
 Davacılar vekili, tarafları arasındaki asıl ve ek arsa payı karşılığı inşaat sözleşmesi gereğince davalı yüklenicinin edimlerini yerine getirmediğini, eksik ve kusurlu iş yaptığını, ... Asliye Hukuk Mahkemesi'nin 2006/72 D.İş sayılı dosyası ile bu hususta tespit yapıldığını, yapılan tespitte bir kısım eksikliklerin maddi değerinin belirtilmediğini, bir kısım taleplerin de tespite konu edilmediğini, bu hususların da müvekkillerin hissesi oranında talebe eklenmesi gerektiğini, sözleşme uyarınca teslim tarihi 26.03.2006 tarihinden itibaren her biri aylık 300,00 TL'den 6 aylık kira bedelinin de ödenmediğini ileri sürerek, toplam 60.674,00 TL’nin ticari faizle tahsilini, ıslahla 10.750,00 TL daha eksik iş bedelinin tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin yükümlülüklerini yerine getirdiğini, sözleşme dışı fazla imalat yaptığını ve bunun mahsup edilmesi gerektiğini savunarak, davanın reddini istemiştir.
@@ -193,6 +215,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, taraf vekillerini
 
 ## Yargıtay 15. HD 2015/3154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136230900)
+
 Dava, eser sözleşmesinden kaynaklanmış olup, geç teslim nedeniyle gecikme tazminatı ve eksik iş bedeli ile yüklenici tarafından karşılanması gerekli bir kısım malzeme ve nakliye bedellerinin davalıdan tahsili istemine ilişkindir.
 
 …
@@ -207,6 +231,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin diğer temy
 
 ## Yargıtay 15. HD 2015/2783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184547300)
+
 Gerek dava tarihinde yürürlükte bulunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 284. maddesinde, gerekse yargılama sırasında yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 281/3. maddesinde hakimin gerçeğin ortaya çıkması için yeniden görevlendireceği bilirkişiler aracılığıyla yeniden rapor düzenlenmesini isteyebileceği kabul edilmişse de; bunun için, önceki raporların çelişkili olması ya da raporlar arasında çelişki bulunmasa bile mahkemece birbirini doğrulayan raporların kabul edilmeme ve hükme esas alınmama gerekçesinin açıklanması gerekir. Bu kural, anayasal bir zorunluluk olan mahkeme kararlarının gerekçeli olması zorunluluğunun doğal bir sonucudur. Mahkemenin herhangi bir gerekçe göstermeden birbirini doğrulayan bilirkişi raporlarını hükme esas almaması mümkün değildir. Ayrıca, yeni seçilen bilirkişilerin yapacakları işlerin gösterildiği ya da bilirkişilerden açıklanması istenen hususların sıralandığı ara karar da, gerekçe olarak değerlendirilemez.
 
 Somut olayda; uyuşmazlık konusuyla ilgili olarak tarafların delillerinin toplanmasına müteakip bilirkişiler ... , .... , ....ve Yrd. Doç. Dr. ....'den müteşekkil bilirkişiler kurulundan rapor alınmıştır. Bu kuruldan alınan 14.10.2011 havale tarihli raporda, davacı taşeron şirketin sözleşmenin 3.1-d maddesi gereğince kendisinde bulunan yazılım kaynak kodlarını bilirkişiler kurulunca incelenmek üzere mahkemeye sunması gerektiği, ancak verilen kesin süreye rağmen bu kodların dosyaya ibraz edilmediği, kaynak kodlar incelenmeden sistemin eksiksiz ve ayıpsız bir şekilde çalıştığının tespitinin mümkün olmayacağı, bu durumda da; davacının davasını kanıtlamış sayılamayacağı görüşüne yer verilmiştir. Mahkemece, davacı tarafından bu rapora itiraz edilmesi üzerine dosya bilgisayar programcısı bilirkişi ...., elektrik - elektronik mühendisi bilirkişi ... ve bilgisayar mühendisi bilirkişi....'a tevdi edilmiştir.
@@ -217,6 +243,8 @@ Bu kurulca verilen 01.02.2012 tarihli raporda da; canlı video aktarımı, araç
 SONUÇ: Yukarıda açıklanan nedenlerle davalı yüklenici şirket vekilinin temyiz itirazlarının kabulüyle hükmün davalı yüklenici şirket yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2015/2552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183662300)
 
 Davacı yüklenici davasında; davalı iş sahibi ile imzaladığı 21/05/2009 tarihli eser sözleşmesinin eki “Birim Fiyat Tarifleri Raporu”nda tanımlanan 11.04 Poz nolu “Granüler dolgu imalatı” yaptığını, ancak davalının iş bedelini ödemediğini iddia ederek fazlaya ilişkin haklarını saklı tutmak suretiyle bakiye iş bedeli alacağının tahsilini istemiştir.
 

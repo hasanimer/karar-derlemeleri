@@ -39,6 +39,8 @@ arasındaki sözleşmelerden birinin geçersiz, diğerinin de geçerli olması n
 
 ## İstanbul BAM 13. HD 2023/1120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917185400)
+
 Dava, ipoteğin paraya çevrilmesi yolu ile ilamsız takibe vaki itirazın iptali, takibin devamı ve icra inkar tazminatı taleplerine ilişkindir.
 
 …
@@ -57,6 +59,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## İstanbul BAM 13. HD 2023/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887478000)
+
 Kanunda öngörülen istisnalar dışında, karşı taraf, kanuni karinenin aksini ispat edebilir.” şeklinde düzenlemelere yer verilmiştir. Sözkonusu ispat yükünün kime ait olduğunu belirleme görevi, davanın taraflarına değil, mahkemeye aittir. İspat yüküne ilişkin bu genel kural menfi tespit davaları için de geçerlidir. Yani, menfi tespit davalarında da, tarafların sıfatları değişik olmakla beraber, ispat yükü bakımından bir değişiklik olmayıp, bu genel kural uygulanır. Bu davalarda da bir vakıadan kendi lehine haklar çıkaran (iddia eden) taraf, o vakıayı ispat etmelidir. Menfi tespit davasında borçlu ya borçlanma iradesinin bulunmadığını ya da borçlanma iradesi bulunmakla birlikte daha sonra ödeme gibi bir nedenle düştüğünü ileri sürebilir. Borçlu, borcun varlığını inkar ediyorsa, bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşer. Borçlu varlığını kabul ettiği borcun ödeme gibi bir nedenle düştüğünü ileri sürüyorsa, bu durumda doğal olarak ispat yükü kendisine düşecektir.
 Görülmektedir ki, menfi tespit davasında kural olarak, hukuki ilişkinin varlığını ispat yükü davalı/alacaklıdadır ve alacaklı hukuki ilişkinin (borcun) varlığını kanıtlamak durumundadır.6098 Sayılı Türk Borçlar Kanunun 581 vd. maddelerinde kefalet detaylı ve sıkı şekil kurallarına bağlı olarak düzenlenmiştir. TBK'nun 583. maddesine göre kefalet sözleşmesinin geçerli olabilmesi için; yazılı olması, kefilin sorumlu olduğu azami miktarın, kefalet tarihinin müteselsil kefalet varsa bunu belirtmesi ve tüm bunların kefilin el yazısı ile yazılması gerekir. TBK'nun 584.Maddesi gereğince ise kefilin evli olması durumunda eşinin en geç sözleşmenin kurulması anında açıkça yazılı rızasının bulunması gerekmektedir. Tüm bu şartlar kefalet sözleşmesi için geçerlilik şartı olup herhangi bir eksikliğin bulunması durumunda geçerli bir kefalet sözleşmesinden bahsetmek mümkün olmayacaktır.
 
@@ -71,6 +75,8 @@ Sayfasında; ... sicil numaralı dava dışı kredi borçlusu dava dışı asıl
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877660300)
 
 Davalılar ... ve ... vekili cevap dilekçesinde özetle; müvekkillerinin davacı bankaya bu tutarda borcunun bulunmadığını, kefiller açısından Borçlar Kanunu'na göre geçerli kefalet olmadığını, davacı bankanın asıl borçlu ile olan iş ve işlemlerinde, kefillerin durumlarını ağırlaştıran işlemler yaptığını, bu işlemler için müvekkillerinden ve eşlerinden usulüne uygun rıza alınmaması nedeniyle müvekkillerinin borçtan sorumlu tutulamayacağını, hesabın kat edilmediğini, borcun muaccel hale gelmediğini, davacı tarafından dava dilekçesinde dile getirildiği üzere, asıl borçlu şirket tarafından 4 adet GKS imzalandığını, her bir kredinin borcunun, yeni çekilen kredi tutarından kapatıldığını, dolayısıyla GKS'lere konu borcun sona erdiğini, alacaklının bildirim yükümlülüğünü yerine getirmediğini, temerrüt faizi işletilmesi için gerekli şartların oluşmadığını, talep edilen faizin hukuka aykırı olduğunu beyan ederek davanın reddine, davacı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -88,6 +94,8 @@ Esas (Yeni Esas Kayseri Genel İcra Dairesi'nin ... Esas) sayılı dosyası üze
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 27/12/2022 tarih ve 2019/881 E - 2022/940 K sayılı kararın KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2023/359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887994800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin temlik alacaklısı olduğu .... İcra Dairesinin ... esas sayılı dosyasından gönderilen ödeme emrine borçlular tarafından itiraz edilerek takibin durdurulduğunu, arabuluculuk yoluna başvurulduğunu, ancak anlaşmaya varılamadığını, borçluların borca itirazının haksız ve kötü niyetli olduklarını, borçluların temlik eden alacaklı bankadan kullandığı krediden dolayı borcun olmadığı iddiasında olduklarını, davalıların kat edilen borcu ödemeleri üzerine temlik eden banka tarafından davalılar aleyhine icra takibi başlatıldığını ileri sürerek itiraza uğrayan tüm alacak kalemleri yönünden yapılan itirazın iptaline, takibin devamına, davalıların İİK'nun 67/2. maddesi uyarınca kötü niyet tazminatı ödemelerine karar verilmesini talep ve dava etmiştir.
 
@@ -109,6 +117,8 @@ TBK'nun 584/1. maddesi uyarınca eşlerden biri mahkemece verilmiş bir ayrılı
 
 ## İzmir BAM 11. HD 2022/1907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844157600)
+
 Dava, genel kredi sözleşmelerinden kaynaklanan ve kefil sıfatıyla davacı tarafından asıl alacaklıya ödenen borcun, diğer kefillerden rücuen tahsili istemine ilişkindir.
 
 …
@@ -122,6 +132,8 @@ Davalılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## İstanbul BAM 14. HD 2022/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830150700)
+
 Belirtilen bu düzenlemede kefilin sorumlu olduğu azami miktarın, kefalet tarihinin ve müteselsil kefil olunması durumunda bu sıfatla veya bu anlama gelen herhangi bir ifadenin kefilin el yazısıyla yazılmış olması kefalet sözleşmesinin geçerlilik koşuludur. Somut olayda kefalet sözleşmesindeki imzanın davalıya ait olduğu inkar edilmediği gibi sözleşmede yazılı olan kefalet limiti miktarı, "müteselsil" ibaresi ile kefalet tarihinin kefilin el yazısı ile yazıldığı ve bu şekli ile kefalet sözleşmesinin şekil şartlarının yerine getirildiği, bunun dışında sözleşmede yazılı olan diğer ibarelerin el yazısı ile tekrar yazılmasının gerekli olmadığı anlaşılmıştır. Borçlu şirkete ait sicil kaydının incelenmesinde, davalı kefilin şirketin ortağı ve müdürler kurulu başkanı olduğu, sicil kaydına göre şirketin ilk derece mahkemesi kararından sonra 20.12.2019 tarihinde terkin edildiği, ancak ilk derece mahkemesinin hükmü ve gerekçeli kararın tebliği tarihinde şirketin tüzel kişiliğinin bulunduğu, şirketin sicil adresine gönderilen tebligat üzerine, şirket tarafından istinaf başvurusu yapılmaması nedeniyle kararın şirket açısından kesinleştiği anlaşılmıştır.
 Diğer yandan TBK'nın 584. maddesinde kefalet için kural olarak eş rızası gerekir ise de maddenin ikinci fıkrası kapsamındaki değişiklikler için eşin rızası gerekmez. TBK'nın 584. maddesine 28.3.2013 tarih ve 6455 sayılı Kanun'un 77. maddesiyle eklenen fıkrada ise " Ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmaz." hükmü getirtilmiştir.
 
@@ -130,6 +142,8 @@ Diğer yandan TBK'nın 584. maddesinde kefalet için kural olarak eş rızası g
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2022/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750687600)
 
 Mahkemece, davalı ile banka arasında imzalanan genel kredi sözleşmesinde davacının müteselsil kefil olduğu, kefaletin geçerli olması için eş rızasının gerektiği, davacının kefaletine ilişkin eş rızasının bulunmadığı, TBK'nun 584/3. Maddesindeki istisnai durum gerçekleşmediği, davacının geçersiz kefalet nedeniyle kefil adı altında yaptığı ödemeleri asıl borçludan kefil sıfatıyla talep etmesinin mümkün olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -154,6 +168,8 @@ Ankara Batı Asliye Ticaret Mahkemesi'nin 18/01/2022 tarih ve 2021/789 Esas 2022
 
 ## İstanbul BAM 13. HD 2022/321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734666300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 10/12/2019 tarih ve 2017/329 Esas - 2019/839 Karar sayılı kararında; "...Davalı tarafın getirtilmesini talep ettiği İstanbul 18. Asliye Ticaret Mahkemesinin 2017 / 411 Esas sayılı dosyasının UYAP kaydı istenilmiş ve mahkememizce incelenmiştir.
 
 …
@@ -173,6 +189,8 @@ Bu itibarla, davaya konu GKS.'nin 5570 sayılı Kamu Sermayeli Bankalar Tarafın
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 7. Asliye Ticaret Mahkemesi'nin 10/12/2019 tarih ve 2017/329 Esas 2019/839 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744608600)
 
 Davalı ... vekili cevap dilekçesinde özetle; dava dışı asıl borçlu şirketin KHK kapsamında kapatılarak tüm malvarlığı ve alacaklarına el konulduğunu, KHK'da el konulan şirketin alacak ve borçlarının nasıl yönetileceği konusunda ... yetkilendirildiğini, şirketin alacak ve malvarlığının borçlarının üzerinde olduğunu, davacının kredi alacağı var ise defterdarlığa başvurarak borçlu olduğu iddia olunan şirketin mal varlığı ve alacaklarından kredi alacağını tahsil etmesi gerektiğini, krediyi kullandığı iddia olunan şirket ile ilgili hiçbir girişme bulunulmadan müvekkilleri hakkında icra takibi yapıldığını bildirerek davanın reddini istemiştir.
 

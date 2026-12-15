@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2026/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189780200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı tarafından davacı hakkında iki defa düzenlenen ilk iki ihtarnameden sonra ihraç kararı alınmayıp tekrar birinci ihtarname başlıklı 24/02/2022 tarihli ihtarname düzenlenerek davacıya gönderildiği, bu ihtarnamede ödeme için davacıya 30 gün süre tanındığı, tüm ihtarnamelerde borcun neden kaynaklandığının dönemleri ile birlikte ayrıntılı şekilde açıklanmadığı, davacı ortağın borcunun kaynağını ve tutarını net şekilde bilme ve borcunu ödeme imkanının tanınmadığı, öte yandan, hukuka uygun ve geçerli şekilde alınmış yönetim kurulu kararının bulunmadığı, bu hali ile dava konusu ortaklığın ihracına ilişkin genel kurul kararının usule, kanuna ve ana sözleşmeye aykırı olduğu gerekçesiyle davanın kabulüne, davalı ....genel kurulunun 20/08/2022 tarihli 14.maddesiyle alınan davacının ihracına ilişkin kararın iptaline, davacının kooperatif ortağı olduğunun tespitine karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Parasal yükümlülüklerini yerine getirmeyen üyelerin ihraç prosedürü 1163
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186192200)
 
 Davalı vekili cevap dilekçesinde özetle; görevlerini yerine getirmeyen davacının müvekkili kooperatif üyeliğinden ihraç işleminin usule, ortaklık ana sözleşmesine ve ... sayılı yasaya uygun bir işlem olduğunu, müvekkili kooperatifte Gümrük ve Ticaret Bakanlığı'na bağlı Kooperatifçilik Genel Müdürlüğü'nün denetimlerde bulunduğunu, Koooperatifçilik Genel Müdürlüğü'nün kararı üzerine davacı ...!nin kooperatif ortağı olarak kaydedilmesi ile muhataba ana sözleşmedeki ortaklık şartlarını sağlaması için ihtarname çekilmesi kararı verildiği, Yönetim Kurulu'nda alınan kararın ifası amacıyla davacıya Adana 11.
 
@@ -55,6 +59,8 @@ Maddesinde belirtilen ortaklık nitelik ve şartlarını ve ortaklık ödevlerin
 
 ## Kayseri BAM 6. HD 2025/1812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173874600)
+
 Davalı vekili cevap dilekçesinde özetle;
 Davacı tarafından davalı aleyhine ikame edilen huzurdaki davanın, hukuki dayanaktan yoksun olup işbu davalı aleyhine ikame edilen haksız davanın reddi gerekmekte olduğunu, davacının davalı kooperatifin ... no'lu üyesi olduğunu, davacı hakkında genel anlamda üyelik vasıflarını gereği gibi yerine getirmemesinden kaynaklı olarak yönetim kurulu kararı ile ihraç edilmesine karar verilmiş olduğunu, Yönetim kurulu tarafından verilen bu karar davacının 58.098,00 TL ana para ve genel kurulda alınan karar gereği işlemiş olan 9.348,00 TL gecikme faiziyle birlikte toplamda 67.446,00 TL borcunun bulunması ve işbu borcun ödenmesi ihtaratını içeren iki ayrı ihtarnamenin kendisine tebliğine rağmen ödeme yapmamış olmasından kaynaklanmakta olduğunu, zira davacıya hitaben 27.06.2023 ve 13.07.2023 tarihlerinde iki ayrı ihtarname keşide edilmiş olup bahsi geçen ihtarnamelerin davacıya tebliğ edilmiş olmasına rağmen davacı tarafından hiçbir ödeme yapılmamış olduğunu, söz konusu durumdan dolayı davalı kooperatif merkezinde yönetim kurulu toplanarak davacının üyelik vasıflarını yerine getirmediğinden bahisle 1163 sayılı Kooperatifler Kanunu'nun 16 ve 27. maddeleri ile ana sözleşmenin 14.
 
@@ -70,6 +76,8 @@ olmasından kaynaklı olarak üzerine düşen belli bazı yükümlülükleri bul
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 21/05/2025 tarih ve 2024/2 E - 2025/478 K sayılı kararın KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/1525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159260500)
 
 Davalı asil cevap dilekçesi özetle; bu davaya konu iki adet dairesinin olduğu, kooperatife borçlarının da olduğu, kendisine çıkarılan ödeme planına göre borçlarını ödeyemediği, açılan tapu iptali davasının reddine karar verilmesi talep edilmiştir.
 
@@ -89,6 +97,8 @@ Takip hukukundan kaynaklanan haczin kaldırılması davası, memur muamelesini �
 
 ## İzmir BAM 11. HD 2025/1437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179517700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, 1995 ile 2017 yıllarını kapsayan dönemde, taraflar arasındaki ortaklık ilişkisinin sürdüğünü gösteren bulgulara rastlanmadığı, bu süreçte ....Kooperatifinin Ana Sözleşmedeki amacını gerçekleştirdiği ve kooperatif ortaklarına konutların teslim edildiği, davacının yaklaşık 22 yıl süreyle ortağı olduğu kooperatifle irtibatını kestiği, aidat yükümlülüğü bulunan bir kooperatifte ortağın uzun süre kooperatife uğramaması, aidat borcunun bulunup bulunmadığını takip etmemesi üyeliğinin sona erdiğini zımnen kabul ettiği, diğer anlatımla üyelik haklarından zımnen vazgeçtiği, eylemli olarak ortaklıktan çıkma iradesini yansıttığı, davanın dürüstlük kuralına aykırı olduğu, belirtilerek; davanın reddine karar verilmiştir.
 
 …
@@ -106,6 +116,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## Adana BAM 9. HD 2025/1391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157518800)
+
 Dava; kooperatif üyeliğinin iptal edildiğinin tespiti ve tescili istemine ilişkindir.
 
 Davacı kooperatif; Mersin 2.Sulh Hukuk Mahkemesi'nin 2020/183 E. 2023/2757 K. sayılı 07.12.2023 tarihli kararı ile davalı ... üyeliğinin usulsüzlüğünün tespitine karar verildiği ve hakkında suç duyurusunda bulunulduğu, dolayısıyla; davalı ... üyeliğinin usulsüzlüğünün tespitine hükmedildiğinden bahisle (622) No'lu ... üyeliğinin iptalinin tesciline gerektiğini ileri sürmüş, davalı ise; haksız davanın reddi gerektiğini savunmuş, yazılı gerekçe ile mahkeme tarafından davanın hukuki yarar yokluğundan reddine karar verilmiş, işbu karar karşı davacı kooperatif tarafından istinaf kanun yoluna başvurulduğu anlaşılmıştır.
@@ -116,6 +128,8 @@ Somut olayda, davalı ... üyeliğinin usulsüzlüğünün tespitine hükmedildi
 Sayılı dosyası üzerinden üyeliğin devam edip etmediğinin hali hazırda dava konusu olduğu, bu dava ile üyeliğin devam edip etmediğinin ortaya konacağı, üyeliğin sona erdiği tarihin tespitinde davacının HMK'nıın 106/2. madde hükmünde belirtilen korunmaya değer güncel bir yararının bulunmadığı ve buna dair somut bir gerekçenin ispat da edilemediği gözetilerek, davanın HMK'nın 114/1-h ve 115/2. madde hükümleri uyarınca usulden reddine dair verilen kararının usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## İstanbul BAM 45. HD 2025/1342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183951000)
 
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle; davacının kooperatife borcu bulunduğunu, borcunu ödemesi için kendisine 2 haklı ihtar çekildiğini, 2 haklı ihtara rağmen borcunu ödememesi nedeniyle yönetim kurulu kararı ile ihraç edildiğini, davanın 3 aylık hak düşürücü süre içinde açılmadığını, bu nedenlerle yasal dayanağı bulunmayan davanın reddine karar verilmesini talep etmiştir.
 
@@ -136,6 +150,8 @@ Zira iptal davası süresinin başlaması için kararın ortağa usulüne uygun 
 Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2023/735 E. 2024/548 K. Sayılı 22/05/2024 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 17. HD 2025/1324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174118100)
 
 Davalı vekili tarafından cevap dilekçesinde özetle; Davacı tarafından aidat ödeme yükümlülüğünün yerine getirilmediğini, bu sebeple davacı tarafa üç adet noter ihtarnamesi gönderdiklerini, gönderilen ihtarnamelere rağmen biriken aidat borcunun ödenmemesi üzerine Kooperatif yönetimi tarafından davacının 02.11.2018 tarihinde ihraç edildiğini ve ihtarnamenin davacıya gönderildiğini, ayrıca borç bildiriminin detayının da ihtarname ile davacıya gönderildiğini, ancak üç aylık yasal süre geçtikten sonra davanın açıldığını, süresinde açılmamış olması nedeniyle davanın reddine karar verilmesi gerektiğini, öte yandan gerek davacının gerekse merhum eşinin 15 yılı aşkın süredir kooperatif üyeliğinden kaynaklanan aidat borçlarını ödemediklerini, aidat borcunun ödenmemesinin Kooperatif Kanununa göre ihraç sebebi olduğunu, diğer üyelerin aidat borçlarını düzenli olarak ödediklerini, faiz oranının fahiş olmadığını zira faiz oranının kanuna uygun olarak 2007 yılında genel kurul kararı ile belirlendiğini, tüm bu sebeplerle davacı tarafından açılan davanın reddine karar verilmesini talep etmiştir.
 

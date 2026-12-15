@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2007/7924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73761000)
+
 Kredi sözleşmesinin mütesilsil kefili tarafından alacaklı yararına verilen araç rehninin kefaletin tazminatı olarak mı yoksa kredi sözleşmesi borcunun tazminatı olarak mı verildiğinin açıklığa kavuşturulması gerekir. Zira kredi sözleşmesinin teminatı biçiminde düzenlenmesi durumunda İİK.nun 45. maddesinde öngörülen önce rehnin paraya çevrilmesi yolu ile takip yapma zorunluluğu bulunmamaktadır. Borçlar Kanunu 487. maddesi uyarınca kefil alayhinde takip yapılabilir.
 
 Şayet müşterek ve müteselsil kefil tarafından sözleşmedeki kefaletinin teminatı olarak rehin vermiş ise bu durumda öncelikle İİK 45. maddesi hükmü gereğince rehnin paraya çevrilmesi yolu ile takipte bulunulması zorunludur. Alacaklı, ancak rehinden sonra kalan bakiye alacak için kefil hakkında ilamsız takip yapabilir.
@@ -76,6 +78,8 @@ Mahkemece 18.03.2026 tarihinde ihtiyati haciz talebinin kısmen kabulüne karar 
 
 ## İstanbul BAM 43. HD 2025/1623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183952500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince ihtiyati haciz talebi hakkında yapılan inceleme ve değerlendirme sonunda 03/09/2025 tarihli ara karar ile "...Yukarıda yapılan açıklamalar ışığında; davaya konu Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi, ihtarname, icra dosyası ve tüm dosya kapsamı birlikte değerlendirildiğinde; asıl borçlu ve kefil ... ... ...
 
 …
@@ -95,6 +99,8 @@ Ancak, TMK’nın 940. maddesinin II. fıkrasında “Gerçek veya tüzel kişil
 
 ## İstanbul BAM 12. HD 2025/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167434000)
+
 İcra Dairesinin ... esas sayılı dosyasında ilamsız takip başlatıldığı, takiplerin kesinleştiği, borcun ipotekli taşınmazın satışı ve davacı tarafından yapılan nakit ödeme ile kapatıldığı anlaşılmaktadır.Mahkemece yaptırılan bilirkişi incelemesi sonucunda; davalı bankaca asıl borçlu şirkete yıllık %14,40 akdi ve %39 temerrüt faizli 350.000-TL taksitli ticari kredi kullandırıldığı, taksit ödemelerinin aksaması üzerine borcun 30.11.2012 tarihli protokol ile borcun 331.645,25-TL olarak kabul edilerek yapılandırıldığı, taksitlerin ödenmemesi üzerine hesabın 397.888,56-TL üzerinden 19.11.2013 tarihinde kat edildiği, kat ihtarının borçlu ve kefile ne zaman tebliğ edildiğinin tespit edilememesi karşısında temerrütün ipotekli takip tarihi olan 28.01.2014 tarihinde gerçekleştiği, bankaca toplam 426.715,83-TL üzerinden başlatılan takibin kesinleştiği, davacıya ait ipotekli taşınmazın 24.11.2015 tarihinde 700.000-TL bedelle alacaklı bankaya ihale edildiği, takip tarihi itibariyle banka alacağının 432.978,36-TL olarak hesaplandığı, ancak bankaca takipte daha az olmak üzere 426,715,83-TL alacak talep edildiği, bankaca talep edilen %39 temerrüt faizinin genel kredi ve ipotek sözleşmeleri
 hükümlerine uygun olduğu, icra dosyası kapak hesabında 744.480,80-TL olarak hesaplanan alacaktan 700.000-TL ihale bedelinin düşülmesi sonucu 44.480,80-TL alacak kaldığı, bankaca kalan bu alacağa temerrüt faizinde indirim yapılarak %31,12 oranında temerrüt faizi uygulandığı ve avukatlık ücretinden indirim yapılarak 37.623,54-TL tahsilat yapılmak suretiyle alacağın kapatıldığı, fazla tahsilat bulunmadığı görüşü bildirilmiştir.TBK'nın 586. maddesi uyarınca, kefil yükümlülük altına girmeyi kabul etmişse, alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir.
 
@@ -106,6 +112,8 @@ Yine bankaca ipotekli takipte tahsil edilen tutar düşüldükten sonra kalan al
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181709100)
 
 Mahkemece; ihtiyati haciz talep eden banka tarafından tanzim olunan Kadıköy 35. Noterliği'nin 09/07/2025 tarih, ... yevmiye numaralı ihtarnameden de anlaşıldığı üzere borcun ipotek ile teminat altına alınmasına karşılık asıl borçlu ....
 
@@ -121,6 +129,8 @@ Noterliği'nin 09/07/2025 tarih, ... yevmiye numaralı ihtarnamenin asıl borçl
 İhtiyati haciz talep eden vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178807000)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili aleyhine İstanbul 2. İcra Dairesinin ...
 
@@ -141,6 +151,8 @@ kanaat getirilmiştir.İlk derece mahkemesi ile çoğunluk görüşünde dile ge
 
 ## Ankara BAM 21. HD 2025/576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158347000)
+
 Mahkemece; davalıların davacı bankayla aralarındaki kredi ve kefalet sözleşmesi ve bu sözleşmeler kapsamında belirlenen faiz oranları ve davacı bankanın fiilen uygulamış olduğu faiz oranına göre belirlenen temerrüt faizi gereğince düzenlenen denetime ve hüküm kurmaya elverişli görülen bilirkişi raporuna ve sözleşmede ayrıca ve açıkça gayri nakit alacaklar yönünden depo hükmü bulunmasına göre, davacının takip tarihi itibariyle davalı borçlulardan 157.834,39 TL asıl alacak, 1.634,57 TL işlemiş temerrüt faizi, 81,73 TL BSMV, 1.596,89 TL ihtarname masrafı olmak üzere toplam 161.147,58 TL nakit ve 12.460,00 TL gayri nakid (çek sorumluluk bedeli deposu) bedeli alacaklı bulunduğu, bu itibarla davalıların bu miktar yönünden itirazlarının haksız olduğu, kefalet sözleşmesinin TBK'nun 583. maddesine uygun bulunduğu, haksız görülen itiraza göre de davacı yararına icra inkar tazminatının da verilmesi gerektiği anlaşıldığından , davacının davasının kısmen kabulüne karar verilmiştir.
 
 …
@@ -156,6 +168,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Hal böyle olunca, ipotek limitinin takipte talep edilen alacak miktarını karşıladığı anlaşıldığından eldeki davada kefil olan davalı şirketin kefaletinin teminatı olan ipoteğin paraya çevrilmesi yoluyla takip yapılmadan kefil hakkında İİK 45 madde gereği dava konusu ilamsız icra takibi yapılamayacağı ve ipoteğin bölünmezliği kuralı da dikkate alınarak mahkemece, davalı kefil İlk ... ... şirketi yönünden davacının davasının reddine karar verilmesi gerekirken, davalı hakkında yazılı olduğu şekilde karar verilmesinde isabet görülmemiştir.
 
 ## Ankara BAM 21. HD 2025/499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147637900)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... şubesi ile dava dışı ... Gıda Ürünleri İmalat Pazarlama Tic. Ltd.
 

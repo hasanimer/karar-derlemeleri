@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713808200)
+
 Mahkemece, bilirkişi raporu ve genel kurul kararı gereğince davanın kabulüne karar verilmiştir.
 
 …
@@ -33,11 +35,15 @@ Konut Yapı Kooperatifleri Tip Anasözleşmesinin ... maddesine göre ise, ortak
 
 ## İstanbul BAM 17. HD 2021/1402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713783500)
+
 Asıl dava; davacının davalı kooperatife üye olduğunun tespiti ve ortaklık payına düşen dairenin teslimi, mümkün olmadığı takdirde rayiç bedelinin davalı kooperatiften tahsili, birleşen dava ise davalı kooperatifin 03/05/2014 tarihli genel kurulda alınan kararların iptali istemine ilişkindir. Dosya kapsamından, hisse devir sözleşmelerine göre ... varisleri ...'nun ve ...'nun kooperatif hissesinin tamamının 01/07/2004 tarihinde ... isimli kişiye devrettiği, ... isimli kişinin kooperatifteki hissesini 27/10/2008 tarihinde ... isimli kişiye devrettiği, ... isimli kişinin kooperatif hissesini 22/01/2009 tarihinde ... isimli kişiye devrettiği, ...'ın da Üsküdar ...Noterliğinni 23/01/2009 tarih, ... yevmiye sayılı, hisse devir sözleşmesi ile SS Sıhhıye Yapı Kooperatifindeki hissesinin tamamını davacı ...'a devrettiği, 03/05/2014 tarihinde yapılan genel kurulda 9.gündem maddesinde, ...-...-...-... blokta ... adet konutun noter huzurunda çekilecek kura ile ortaklara dağıtımına karar verildiği, ... nolu üyeliğe isabet eden ...Blok ... nolu dairenin ... varisleri ..., ..., ..., ..., ... ve ...'na tahsis edildiği görülmektedir.
 Mahkemece, asıl ve birleşen davada davacının üye olduğunun tespiti ve dairesinin teslimi, mümkün olmadığı takdirde rayiç bedelinin tahsili ile 03/05/2014 tarihli genel kurulda alınan kararların iptali taleplerinin reddine karar verilmiş, davacı, karara karşı istinaf kanun yoluna başvurmuştur.Taraflar arasındaki uyuşmazlık, muristen intikal eden kooperatif hissesinin devir işleminin geçerli olup olmadığı, davacının davalı kooperatife üye olup olmadığı, daire paylaşımı yapılan genel kurul kararlarının iptalinin gerekip gerekmediği noktalarında toplanmaktadır. Ölümle birlikte mirasçılar terekedeki haklara ve borçlara iştirak halinde mülkiyet esaslarına göre malik olurlar. Bunun sonucu olarak MK'nnın 701 ve 702 maddeleri hükümleri uyarınca, her bir mirasçının hakkı muristen kalan hakkın tamamına saridir. Mirasçıların kalan miras üzerinde tasarruf işlemi yapabilmeleri oybirliği ile karar vermeleri halinde mümkündür. Somut olayda, murise ait kooperatif hissesinin mirasçılardan sadece bir kısmı tarafında ... isimli kişiye devri geçerli olmayıp, hukuki sonuç doğurması mümkün olmadığından davacının kooperatif ortaklığını kazandığından söz edilemez.
 Davalı kooperatifin davacıyı ortak olarak kabul etmesi ve işlem yapması da sonuca etkili değildir. Bu nedenle mahkemece davacının üyeliğinin tespiti, dairenin teslimi ya da değerinin tahsili taleplerinin reddine karar verilmesinde isabetsizlik bulunmadığı gibi, mahkemece dairenin dava tarihi itibarıyla değeri üzerinden harç ve vekalet ücretine hükmetmesinde de hukuka aykırılık bulunmamatadır. Davacının kooperatif üyesi olmadığı anlaşıldığından genel kurul kararının iptalini talep etme hakkı bulunmadığından mahkemece birleşen davanın reddine karar verilmesin de hukuka aykırılık bulunmamaktadır. Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2021/1362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699979700)
 
 Davalı ..., dava konusu daireyi, kirada oturan oğlu için Emlakçı vasıtasıyla satın aldığını, 103.000,00-TL ödediğini, ...’ı tanımadığını, ...’ı evi satın alırken emlakçı vasıtasıyla tanıdığını, danışıklı bir iş yapmadığını, kooperatif hakkında bilgisinin olmadığını, evin tapu kaydında bir sorun olmadığını, tapudaki Devlet kayıtlarına güvenerek daireyi satın aldığını savunarak davanın reddini istemiştir.
 
@@ -62,6 +68,8 @@ Davacı ile davalı kooperatif vekillerinin istinaf başvurularının ayrı ayr�
 
 ## İstanbul BAM 45. HD 2021/1168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710849000)
+
 Dava, kooperatif üyeliğinden ihraca ilişkin yönetim kurulu kararının iptali istemine ilişkin ilişkindir.
 
 …
@@ -75,6 +83,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2021/1120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710854000)
+
 Dava, kooperatif üyeliğinin tespiti ile kura işlemi ve tahsislere ilişkin genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -86,6 +96,8 @@ Bu durumda, yasal mirasçıların ortaklığa devam etmek isteyip istemedikleri 
 Buna göre 15/12/2012 tarihli genel kurulda alınan 8 nolu kararın iptali için muhabere yoluyla 14/01/2013 tarihinde, bir aylık hak düşürücü süre içerisinde davanın açılmış olduğu, ölen ortağın 7 adet üyeliği bulunmasına rağmen genel kurulda daire tahsisi kurasına dahil edilmediği anlaşılmakla kura işlemi ve tahsislere ilişkin 8 nolu kararın iptaline karar verilmesinde hukuka aykırılık görülmemiştir.
 
 ## İstanbul BAM 17. HD 2021/1019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683054700)
 
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili olmadığı takdirde taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -103,6 +115,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacı vekilinin isti
 
 ## İstanbul BAM 45. HD 2021/875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685560800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Davanın 30/03/2016 tarihli duruşma 1. Nolu ara kararı ile "Davacının davalılar arasındaki daire paylaşıma ilişkin protokollerin ve davalıların bu konudaki yönetim kurulu kararının iptaline ilişkin davasının TTK'nun 448.
 
 …
@@ -117,6 +131,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin is
 
 ## İstanbul BAM 45. HD 2021/731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671596800)
+
 Kat ... nolu bağımsız bölüm dahilindeki yerleşimlerin olduğu ve proje kapsamında söz konusu bağımsız bölümler için bodrum katlarında herhangi özel otopark alanı veya depo gibi bağlantılı yer bulunmadığı yönünde tespitte bulunulduğu bilirkişi raporunda belirtilmiştir. 16/06/2015 tarihli davalı kooperatifle ilgili düzenlenen vergi inceleme raporunda, inceleme konusunun KDV olarak yer aldığı, sonuç olarak 14/10/2010 - 2014 tarihleri arasında Şişli, 02/05/2014 tarihinden sonrada Sarıyer Vergi Dairesi Müdürlüğüne bağlı olarak faaliyet gösteren kooperatifin 2014 yılı hesap ve işlemlerinin KDV yönünden tam olarak incelenmesi neticesinde raporun 4.3 bölümünde açıklandığı üzere toplam 9.637.914,07 TL KDV'nin 213 sayılı V.U.K.'un 30. maddesinin 4 ve 6. bentleri gereğince mükellef kurum adına resen tarh edilecek vergiler üzerinden bir kat vergi ziya cezası kesilmesi kararı alınmıştır.
 Davacı ve dava dışı ... tarafından 17/02/2016 tarihli davalı kooperatife noter ihtarnamesi gönderilerek satış sureti ile devri yapılan dairelerin satış bedeli üzerinden hukuka aykırı olarak %18 oranında KDV adı altında tahsil edilen bedelden %1 oranında belirlenen KDV'nin mahsubu ile bakiye bedelinin iadesinin ihtar edilmiştir. Taraflar arasında; davacının davalı kooperatifin üyesi olduğu, kendisine tahsis edilen taşınmazın ferdileşme ile adına tescil edildiği, davalı kooperatif tarafından %18 KDV oranı nispetinde fatura düzenlendiği, KDV bedelinin davacı tarafça ödenmiş olduğu, söz konusu bağımsız bölümlerin ve ana taşınmazın apart otel niteliğinde olduğu hususlarında herhangi bir uyuşmazlık yoktur. Uyuşmazlık; fiilen konut olarak kullanıldığı iddia edilen bağımsız bölüm ile ilgili olarak davalı kooperatif tarafından düzenlenen faturada %18 oranında KDV oranının uygulanmış olmasının ve bu oranda KDV'nin tahsil edilmiş olmasının yerinde olup olmadığıdır. Bilirkişi heyetince düzenlenen raporda özetle; İstanbul 5.
 
@@ -125,6 +141,8 @@ Davacı ve dava dışı ... tarafından 17/02/2016 tarihli davalı kooperatife n
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660968600)
 
 Dava; Davacıların dava konusu olan kooperatif hisselerinin ve bu hisselere ortaklıklarının devam edip etmediği ve bu hisselere tekabül eden dairelerin tahsisi, tapuda tescili ve 11 Aralık 2004 tarihli, 73 sayılı ve 15 Aralık 2004 tarihli, 74 sayılı yönetim kararlarının iptali talebine ilişkindir.
 
@@ -138,6 +156,8 @@ kooperatif defter ve kayıtları üzerinde davacıların ödemelerinin belirlene
 m2sine eklenmesi şartıyla gerçekleştiği ancak her bir ortaklık hissesine tekabül eden bağımsız bölüm, tek tip, 100 m2 olarak müteahhit firmaya inşa ettirildiği, davacılar, 73 ve 74 sayılı yönetim kurulu kararı doğrultusunda genel kuruldan karar çıkartmak istemişlerse de 2011 yılı olağan genel kurulunun 6. Md. İle 20.05.2012 tarihinde davacıların talebi rededildiği buna ilişkin davacıların İstanbul 14. ATM'nin 2012/142 Esas sayı dosya ile açtıkları davada genel kurul kararının iptali talebi de reddedildiği dolayısıyla yönetim kurulu kararlarının uygulanması fiilen ve hukuken imkansız hale geldiği, dolayısıyla söz konusu yönetim kurulu kararları, davalı kooperatifçe yerine getirilmediği ve Kooperatifler Kanunu 23. Maddesi gereğince eşitlik ilkesi de gözetilerek dava konusu yönetim kurulu kararlarının iptali ile yönetim kurulu kararları öncesi davacıların hisseleri oranında üyeliklerinin tespitine karar verilmesinde hukuka aykırılık görülmemiştir. Açıklanan nedenlerle ilk derece mahkemesinin kararında usul ve yasaya aykırı bir yön bulunmadığından, HMK 353/1.b.1 bendi uyarınca davalı vekilinin istinaf başvusunun esastan reddine karar verilmiş aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2021/539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649695100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacıya ... blok 1. katta yer alan 5 nolu dairenin tahsis edildiği, bu projede bodrum katta konut yer almadığı, proje değişikliği ile bodrum katta da konut yapıldığı, ancak değişiklik sonrası davacıya tahsis edilen daire 1. katta yer alan 8 nolu daire olması gerekirken, bir alt kat olan zemin katta 5 nolu dairenin davacıya verilmek istendiği, davacının proje değişikliği nedeniyle hak kaybına uğradığı, davacının seçtiği 1. kattaki dairelerin tümünün sahiplenilmiş olduğu, davacıya seçtiği dairenin eşdeğerde bir dairenin tahsisinin mümkün olmadığı, davacının kendisine verilmesini talep ettiği dairenin dava tarihindeki değerinin 115.000,00 TL olarak hesaplandığı, 12/08/2020 tarihli ek rapor raporda Yargıtay uygulamasına göre yapılan hesaplamada davacının kooperatif ortaklığı sebebiyle yaptığı ödemelerin karşılığında dava tarihi itibariyle 74.83434 TL alacağının bulunduğu gerekçesiyle bu miktarın dava tarihinden işleyecek yasal faizi ile birlikte davalı kooperatiften tahsiline, fazla talebin reddine karar verilmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/3438 E., 2025/1136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169087300)
+
 İlk Derece Mahkemesi kararının özeti:...
 
 …
@@ -39,6 +41,8 @@ Tıbbi ameliyelerde kusur bulunduğu iddiasıyla açılan tam yargı davalarınd
 
 ## Danıştay 8. D. 2021/2799 E., 2024/4784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111614000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; dava konusu alanda davacının işletme ruhsatı ve iznine esas olacak rezerv belirleme yönteminin yetersiz olduğu, maden işletme projesinin madencilik yönünden uygun olmadığı, işletme projesinin özensiz, yetersiz ve hatalı hazırlanmış olduğu bilirkişi raporu ile ortaya konulduğundan, işletme projesinin arza uygun olmadığı ve yeterli ve ekonomik olarak işletebilecek maden olmadığından bahisle davacının arama ruhsatının iptaline yönelik işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -53,6 +57,8 @@ sahada oluşan ortalama cevher tenörüne yer verilmediği, sahadan yıllık ort
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/3362 E., 2024/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066481200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen .. tarih ve E:.., K:… sayılı kararda; Mahkemelerince yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan bilirkişi raporunda ayrıntılı olarak irdelendiği üzere, dava konusu alanda davacının işletme ruhsatı ve iznine esas olacak rezerv belirleme yönteminin yetersiz olduğu, maden işletme projesinin madencilik yönünden uygun olmadığı, işletme projesinin özensiz, yetersiz ve hatalı hazırlanmış olduğu bilirkişi raporu ile ortaya konulduğundan, işletme projesinin arza uygun olmadığı ve yeterli ve ekonomik olarak işletebilecek maden olmadığından bahisle davacının arama ruhsatının iptaline yönelik işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -71,6 +77,8 @@ Davalı idare tarafından, bilirkişi raporunda "Davacı ...'a … ruhsat numara
 
 ## Danıştay 2. D. 2021/563 E., 2023/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954309200)
+
 İlk Derece Mahkemesi Kararının Özeti : …İdare Mahkemesinin temyize konu kararıyla; keşif ve bilirkişi incelemesi giderlerine karşılık istenilen avansın davacı tarafından yatırılmaması nedeniyle davacının iddialarını ispatlayamadığından bahisle dava dosyasında yer alan bilgi ve belgeler doğrultusunda davanın reddine karar verilmiştir.
 
 …
@@ -85,6 +93,8 @@ Bu durumda, keşif ve bilirkişi incelemesi için gider avansı yatırılmayan h
 
 ## Danıştay 8. D. 2018/6989 E., 2022/5942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863325300)
+
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesince verilen … tarih ve E:…, K: … sayılı kararda; dosya kapsamında yer alan bilgi ve belgeler ile … Asliye Ceza Mahkemesi'nin E…. sayılı dosyasından alınan 28.03.2018 tarihli bilirkişi raporu birlikte değerlendirildiğinde; davacı tarafından beton çit ve konteynır konularak işgal edilen sahanın orman sınırları dışında kaldığı anlaşılmış olup; bu durumda görev ve sorumluluk sahası dışında davalı idarece yetkisiz olarak tesis edildiği sonucuna varılan dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesi ile dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -97,9 +107,13 @@ Bu durumda, keşif ve bilirkişi incelemesi için gider avansı yatırılmayan h
 
 ## Danıştay 3. D. 2019/4034 E., 2022/3950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876005000)
+
 Bir davada hukuksal sorunların davaya bakan idari yargı yerince çözüme kavuşturulması, Yargılama Hukukunun temel kuralıdır. Bununla birlikte; kimi zaman, hukuki çözüme ulaşılması, maddi olayın teknik yönünün açıklığa kavuşturulmasına bağlı olabilmektedir. Bu ise, hakimin mesleki bilgisini aşan, teknik bilgi ve uzmanlık isteyen bir uğraş niteliğindedir. Bu yüzden; davada, ilgili Kanun hükümlerinden yararlanarak, bilirkişi incelemesi yaptırılması zorunlu olabilir. Ancak, bu halde bilirkişiden yalnızca teknik bilgi ve uzmanlık gerektiren konularda bilgi ve açıklama istenilmesi, davadaki hukuksal sorunların çözümünün ise bilirkişinin vereceği teknik bilgi ve açıklamaların ışığında idari yargı yerince gerçekleştirilmesi, anılan müessesenin ve Yargılama Hukukunun yukarıda değinilen niteliği gereğidir.
 
 ## Danıştay 8. D. 2018/3777 E., 2022/2300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785515600)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; ...
 
@@ -112,6 +126,8 @@ Bu durumda; davacının, yüksek lisans yaptığı "Avrupa Birliği ve Uluslarar
 2\. ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...gün ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2017/1087 E., 2021/760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681415500)
 
 İlk Derece Mahkemesi kararının özeti: Temyize konu kararda; dava konusu plan değişikliğinin mevzuata aykırı olup olmadığının tespiti amacıyla Mahkemenin 10.06.2015 tarihli ara kararı ile mahallinde keşif ve bilirkişi incelemesi yaptırılmasına karar verildiği, 19.06.2015 tarihli yazıyla davacıdan yatırması istenilen keşif harcı ve bilirkişi ücretinin yatırılmaması üzerine 03.08.2015 tarihli yazı ile davacıdan 2. kez keşif harcı ve bilirkişi ücretini yatırmasının talep edildiği, ancak verilen süre içerisinde yine yatırılmadığı, uyuşmazlığın niteliği gereği bilirkişi incelemesi yapılmadan çözümlenmesine imkan bulunmadığı, davacının ödeme gücü olmasına rağmen talep edilen keşif harcı ve bilirkişi avansını yatırmadığı görüldüğünden, uyuşmazlığın, dosyada mevcut bilgi ve belgelere göre değerlendirildiği ve dava konusu plan değişikliğinin aksi ispatlanamadığından hukuka uygun olduğu sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -131,6 +147,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2016/4031 E., 2020/10939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632930400)
+
 Fiili durumda A-4 yapılaşma koşullu konut adasındaki dava konusu parselin yapılaşma koşulunun BL-4 olarak belirlenip belirlenemeyeceği hususunun imar mevzuatına uygunluğunun çözümü, mahallinde keşif ve bilirkişi incelemesi yaptırılmasını zorunlu kılmakta olup davacının ve davalının plan değişikliği önerisine ilişkin yukarıda özetlenen gerekçeleri de dikkate alınarak mahallinde keşif ve bilirkişi incelemesi yaptırılarak karar verilmesi gerektiğinden, bu husus gözetilmeksizin verilen İdare Mahkemesi kararında isabet görülmemiştir.
 
 …
@@ -139,6 +157,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 10. D. 2001/5294 E., 2003/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18260600)
+
 Düşüncesi : Hukuk Usulü Muhakemeleri Kanununun 275.maddesinde çözümü özel veya teknik bir bilgiyi gerektiren hallerde mahkemece bilirkişinin oy ve görüşünün alınmasına karar verileceği belirtildiğinden, çözümü özel bir alanda bilgi sahibi olmayı gerektiren hallerde bilirkişi incelemesi yaptırılması zorunludur.
 
 …
@@ -146,6 +166,8 @@ Düşüncesi : Hukuk Usulü Muhakemeleri Kanununun 275.maddesinde çözümü öz
 Açıklanan nedenle, davacıların temyiz isteminin kabulüyle, ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının bozulmasına …
 
 ## Danıştay 6. D. 1994/1387 E., 1994/3872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17819700)
 
 Hukuk Usulü Muhakemeleri Kanununun 275. maddesinde ise, mahkemelerin çözümü özel veya teknik bir bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar vereceği, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi olanaklı olan konularda bilirkişi dinlenemeyeceği hükmü öngörülmüştür.
 
@@ -159,6 +181,8 @@ Açıklanan nedenlerle ... İdare Mahkemesinin ... sayılı kararının yukarıd
 
 ## Yargıtay CGK 2023/432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984986100)
+
 Sonuç olarak, Ankara Cumhuriyet Başsavcılığının dijital materyaller üzerinde CMK'nın 134. maddesi gereğince Ankara 4. Sulh Ceza Hâkimliğinden aldığı inceleme kopyalama ve çözümleme kararına istinaden Emniyet Genel Müdürlüğü KOM Daire Başkanlığı uzmanlarınca düzenlenen 18.02.2017 tarihli ByLock raporu, açık kaynaklar, dosyadaki diğer bilgi ve belgeler, yasa, Anayasa ve uluslararası sözleşmeler göz önüne alınarak yapılan tespit ve değerlendirmeler sonucunda; MİT tarafından yasal olarak elde edildiği kabul edilen dijital materyaller üzerinde Ankara Cumhuriyet Başsavcılığının talebi ile CMK'nın 134. maddesi gereğince Ankara 4. Sulh Ceza Hâkimliğinden alınan "inceleme kopyalama ve çözümleme" kararına istinaden bilgisayardaki ve bilgisayar kütüklerindeki iletilerin tespiti işleminde herhangi bir hukuka aykırılık bulunmamaktadır.
 
 Haklarında soruşturma işlemi başlamamış ya da soruşturması devam eden yüz binden fazla şüphelinin delil niteliğinde kişisel bilgisi bulunan Emniyet Genel Müdürlüğü KOM Daire Başkanlığı uzmanları tarafından üzerinde çalışma yapılan ByLock ana sunucusunun, henüz haklarında soruşturma işlemlerine başlanmamış kişiler açısından terör örgütü soruşturmasının selameti, diğer kişilerin ise masumiyet karinesinin korunması bakımından, ana sunucudaki bilgilerin sanıklara teslim edilmemesinde yasaya aykırılık görülmemiştir. Ancak yargılama sürecinde tarafların bu delile karşı somut itirazlarının inceleme ve değerlendirmeye tabi tutulması, gerektiği takdirde bilirkişi incelemesi yapılması zorunluluğu gözden kaçırılmamalıdır.
@@ -168,6 +192,8 @@ Haklarında soruşturma işlemi başlamamış ya da soruşturması devam eden y�
 Yargıtay 3. Ceza Dairesinin 27.03.2023 tarihli ve 5-8 sayılı; sanık ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkûmiyet hükmünün ONANMASINA …
 
 ## Yargıtay HGK 2021/847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686776500)
 
 Davacı vekili 25.02.2014 tarihli dava dilekçesinde; müvekkilinin davalı bankadan kullandığı konut kredisi çerçevesinde 500TL dosya ücreti, 2.690TL referanslı kredi kullandırım bedeli, 360TL ipotek fek ücreti, 27TL ekstre masrafı, 16,90TL tapu masrafı olmak üzere toplam 3.593,90TL'nin haksız olarak kesildiğini, bunun dışında 350TL ekspertiz ücreti tahsil edildiğini ancak bunun ne kadarının ekspere gerçekten ödendiğini bilmediklerini, kesintilerin hiçbir yasal dayanağının bulunmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 3.593,90TL'nin müvekkiline iadesini, 350TL nin ne kadarının ekspere ödendiğinin de bilirkişi marifetiyle tespitini talep etmiştir.
 
@@ -188,6 +214,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay CGK 2020/353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602618300)
+
 Ceza muhakemesinde bir sorunun çözümünün uzmanlığı ya da özel veya teknik bir bilgiyi gerektirip gerektirmediğine, bilirkişi görevlendirmekle yetkili olan Cumhuriyet savcısı veya hâkim karar verecek, bilirkişi kendiliğinden bir rol üstlenemeyecektir. Esasen incelenen davanın bilirkişisi, hâkim veya Cumhuriyet savcısının kendisi olup kural olarak bilgisi, kültürü ve müktesebatı ile önüne gelen bir konuyu çözmek yeteneğine sahiptir. İhtisasla ilgisi bulunmayan hâllerde bilirkişinin mütalaasına başvurulmasında kanuni bir zorunluluk bulunmamaktadır. CMK'nın 63. maddesinde de bilirkişinin oy ve görüşünün alınmasına "Karar verilebileceği" belirtilmek suretiyle bilirkişiye başvurma zorunlu kılınmamıştır.
 
 Bununla birlikte maddi gerçeğe ulaşmayı amaç edinen ceza muhakemesinde bazı durumlarda işin niteliği gereği bilirkişiye başvurulması zorunluluk gösterebilmektedir. Kanun koyucunun uzmanlığa, özel veya teknik bir bilgiye ihtiyaç bulunduğunu baştan kabul ettiği, örneğin; CMK'nın 73. maddesi uyarınca sahte para ve değerler üzerinde inceleme yapılması, 74. maddesi uyarınca şüpheli veya sanığın akıl sağlığının incelenmesi, 75 ve 76. maddeleri uyarınca beden muayenesi ve vücuttan örnek alınması, 78. maddesi uyarınca moleküler ve genetik incelemeler yapılması, 86 ve 87. maddeler uyarınca ölünün adli muayenesi ve otopsi, 89. maddesi uyarınca zehirlenme şüphesi üzerine yapılacak işlemlerde bilirkişi incelemesi yapılması zorunludur. Kanun koyucu bu durumlarda bilirkişi incelemesi yaptırılması zorunluluğunu kendisi belirlemiş ve böylece bilirkişi incelemesi yaptırmaya yetkili olan mercinin, sorunun çözümünün özel ve teknik bilgiyi gerektirip gerektirmediği konusundaki takdir yetkisini ortadan kaldırmıştır.
@@ -199,6 +227,8 @@ Bununla birlikte maddi gerçeğe ulaşmayı amaç edinen ceza muhakemesinde baz�
 İsabetsizliklerinden BOZULMASINA …
 
 ## Yargıtay CGK 2010/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76718100)
 
 Çekin asli unsurlardan sayılan keşide tarihinin tahrif edilip, ödeme ve ibraz süresi geçmiş bulunan çeke işlerlik kazandırılarak icra takibine konu yapıldığının sanık tarafından verilen temyiz dilekçesinde dile getirilmesi ve suça konu çeke istinaden yapılan icra takibine karşı Ankara 13. İcra Mahkemesinde açılmış olan borca itiraz davasında mahkeme tarafından hükme esas alınan bilirkişi raporunda, çekin keşide tarihi bölümünde bulunan paraf şeklindeki imzanın sanık İ. D.. elinden çıkmadığının belirtilmiş olması karşısında, davaya konu çekin hukuki geçerliliği tartışmalı hale gelmiştir. Hukuken geçerliliği tartışmalı hale gelen suça konu çekin karşılıksız çıkmasından dolayı cezalandırılmasına karar verilen sanığın hukuki durumunun belirlenmesi için İcra mahkemesinde yapılan yargılamanın sonucunun beklenmesi veya mahkemece bilirkişi incelemesi yaptırılması zorunludur.
 

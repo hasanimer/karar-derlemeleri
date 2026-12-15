@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775324400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Davacıların talebi, davalı kooperatif üyeliğinden usulsüz olarak çıkarılmaya ve kooperatif üyesinden hisse alınımına dayalı üyeliğin tespiti davasıdır. Davacı ..., 07/12/2020 tarihli dilekçe ile iş bu davadan feragat ettiğini beyan etmiş olmakla davacı ... yönünden açılan davanın feragat nedeni ile reddine karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ Dosyanın incelenmesinde; davacılar vekilince davacıların her biri tarafında
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesinin 2017/832 E. 2021/986 K. Sayılı 26/10/2021 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 ve 355. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785388200)
 
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin 05.09.2012 tarihli genel kurul toplantısının usulsüz olarak yapıldığını, usulsüz olarak kayıt edilen 21 üyenin katılımıyla toplanıldığını, bu kişilerin, toplantıda karar sayısının sağlanmaya çalışılması amacı ile üye yapıldığını, toplantının başında bu 21 kişinin katılımına itiraz edildiğini, bilançonun gerçekleri yansıtmadığını, huzur haklarının 4 yıllık belirlenmesinin doğru olmadığını, üyelerden birinin alacağının bilançoda yer almadığını söylemesine rağmen bu hususta karar alındığını, 7. madde ile yeni üye alınmasının kararlaştırılmasının amaca aykırı olduğunu, çünkü herkesin tapularını aldığını, 8.maddede kooperatif arsalarının satılmasına karar verildiğini, bir taşınmazın da satıldığını, tasfiyeden dönülmesi kararının mevcut duruma uygun olmadığını ileri sürerek tüm kararların iptali ile kararların tedbiren durdurulmasını talep ve dava etmiştir.
 
@@ -67,6 +71,8 @@ Uyuşmazlık,, tasfiye halinde bulunan kooperatife 21 kişinin üye olarak alın
 
 ## İstanbul BAM 45. HD 2022/661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771557900)
+
 İlk defa bildirilen adres, adres kayıt sistemindeki adres olsa dahi, tebliğ evrakının Kanunun 10. maddesine göre normal bir şekilde çıkarılması, Kanunun 20 ve 21. maddesinin birinci fıkrası ile Tebligat Yönetmeliğinin 29. maddesince muhatap lehine olan araştırmalar yapılarak tebligatın kendisine ulaşması ve bilgilendirme işlemlerinin yerine getirilmesi gerekir. Tebligat Kanununun 21. maddesinin birinci fıkrasına göre kendisine tebligat yapılacak kimse veya onun adına tebligatı almaya kanunla yetkili kılınanlardan hiç birisi gösterilen adreste bulunmaz veya tebellüğden çekinirse tebliğ memuru tebliğ olunacak evrakı o yerin muhtar veya ihtiyar heyeti azasından birine yada memuruna imza karşılığı teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine bildirir. İhbarnamenin kapıya yapıştırıldığı tarih tebliğ tarihi sayılır.
 Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 30. maddesinin birinci fıkrası uyarınca, adres kayıt sistemindeki yerleşim yeri adresine meşruhat verilerek çıkarılan tebligatlar hariç olmak üzere, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbirinin gösterilen adreste sürekli olarak bulunmaması durumunda tebliğ memurunun, adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti veya meclisi üyeleri, kolluk amir ve memurlarından araştırarak beyanlarını tebliğ mazbatasına yazıp imzalatması, imzadan çekinmeleri halinde bu durumu yazarak imzalaması gerekeceği; ikinci fıkrasında muhatap ölmüşse veya gösterilen adresten sürekli olarak ayrılmış ve yeni adresi de tebliğ memurunca tespit edilememişse tebligat evrakının, tebligatı çıkaran mercie geri gönderileceği belirtilmiştir. Davalı kooperatif tarafında Beyoğlu ...
 
@@ -78,6 +84,8 @@ Tebliğ belgesi incelendiğinde; gösterilen adresin muhatabın AKS'ndeki adresi
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2022/573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743038200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin....huzurevinde kaldığını, huzurevinin imkanlarıyla kıt kanaat geçindiğini, müvekkilinin .... Şoförler ve Otomobilciler Esnaf Odasına bağlı ticaret siciline .... sicil numarası ile kayıtlı davalı ... geçmişte 4 yılı aşkın bir süre kooperatifin ortak üyesi olarak taksicilik yaptığını, önceleri basit bir taksi durağı olan davalının belli bir süre sonra kooperatifleştiğini, müvekkilinin taksi durağının kooperatifleşmesiyle .... .... hisse satış senedi ile malen bedeli karşılığında ....'ından bir hisse satın alarak kooperatifin hissedarı olduğunu, müvekkilinin ticari faaliyetine son yıllarda ilgili kooperatif üyelerinin engel olmaya çalıştıklarını, müvekkilinin müşteki sıfatıyla yer aldığı ....
 
@@ -99,6 +107,8 @@ Bununla birlikte; ilk derece mahkemesi tarafından davacının kiralık araç ku
 
 ## Kayseri BAM 6. HD 2022/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732511000)
+
 Atm 2021/54 E. sayılı dosyası ile dava dışı ... tarafından 21.04.2019 tarihli genel kurul 10. maddesinin yoklukla malül olduğu talepli dava açıldığını, yokluğun işlemi baştan itibaren geçersiz hale getirdiğini, yani yokluğa dayalı işlemlerin hiç yapılmamış sayıldığını, hukuki bir sonuç da doğurmadığın, her ne kadar bu dosyada davanın reddine karar verilmişse de dosyada verilen bilirkişi raporu neticesinde verilmiş bir karar olduğunu, isimleri belirtilen kişilerin kooperatif ortağı olmadığına dair noter kanalıyla istifa dilekçesi gönderdikleri ve genel kuruldan önce ortaklıktan ayrıldıkları bu sebeple hazirun listesinde bulunmadıklarının belirtildiği, yine 2019 yılı genel kuruluna davet edilmeyen müvekkiline ihtarname gönderdiği ve kooperatife borcu olmadığını ihtarda belirttiği bu sebeple genel kurula davet edilmediğinin belirtildiğini, bir yandan davacı kooperatif tarafından ilişiği kesilen üyelere karşı açılan davalarda kooperatiften konut alan üyenin konutu iade etmedikçe istifasının geçerli olamayacağının belirtildiği, 2021/54 e. sayılı dosyada alınan bilirkişi raporunda 2021/54 e. sayılı dosya davacısı ...'ın kooperatiften istifa ettiği için 2019 yılı genel kurulunda yer
 almadığının belirtildiği, bu sebeple 2021/54 E. sayılı dosyasında hatalı bilirkişi raporuna dayanılarak verilen karar neticesinde eldeki dosyada da genel kurulun toplantı yeter sayısı sağlandığı yönünde tespite varıldığı bu tespitin hatalı olduğu ve 2021/54 E. sayılı dosyada verilen rapor ile eldeki dosyada verilen rapor arasında çelişki olduğunu, 2021/54 E. sayılı dosyada istifa etmesi sebebiyle belirtilen 1-..., 2-... 3-..., 4-..., 5-..., 6-... 7-... 8-..., 9-..., 10-... 11-..., 12-..., 13-..., 14-... 15-... 16-..., 17-..., 18-...19-..., 20-..., 21-..., 22-...
 
@@ -110,6 +120,8 @@ ihlalinin önlenmesi için eşitlik ilkesine uymadığının tespitinin gerekti�
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 22/12/2021 tarih ve 2019/773 E - 2021/1157 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729452300)
 
 Davacı vekili dava dilekçesinde özetle; davacının, davalı kooperatife üye olduğunu ve aidat ödemek suretiyle davalı kooperatiften bir daire sahibi olmak istediğini, ödemelerini düzenli olarak gerçekleştirdiğini, davalı kooperatif tarafından davacıya 26/01/2005 tarihinde Körfez 3.
 
@@ -131,6 +143,8 @@ Dosyada SMMM ve Kooperatif uzmanı bilirkişilerden aldırılan raporlarda; dava
 
 ## Kayseri BAM 6. HD 2022/57 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719248900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda "...Yargılama sonunda tüm dosya kapsamına göre davacının üyesi olan davalıdan kooperatif üyeliğinden kaynaklı kesin maliyet bedeli alacağını talep edebileceği, benimsenen bilirkişi ek raporuna göre davacının talep edebileceği kesin maliyet bedelinin 206.563,92 TL olduğu, kesin maliyet bedelinin tebliğ tarihinden itibaren 1 ay sonra muaccel olacağını, davalıya ilanen yapılan tebligatın 27/07/2019 tarihli olduğu gözönüne alındığında davalı borcuna 28/08/2018 tarihinden itibaren genel kurulda kararlaştırılan yıllık %18 (aylık %1,5) oranı üzerinden gecikme faizi uygulanacağı sonuç ve kanaatine varılmış ve davacının terditli taleplerinden ikinci talebi olan alacak davasının kabulü ile toplam 206.563,92 TL kesin maliyet alacağının, 5.000,00 TL'sine dava tarihi olan 30/10/2019 tarihinden ve 201.563,92 TL'sine ıslah tarihi olan 30/06/2021 tarihinden itibaren işleyecek yıllık % 18 (aylık % 1,5) oranında gecikme faizi ile beraber davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
 …
@@ -150,6 +164,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi 'nin 12/10/2021tarih ve 2019/747 Esas 2021/86
 
 ## Kayseri BAM 6. HD 2021/2289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713647800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında "...Genel kurul kararları, üyeler ile kooperatif arasında yapılmış bir sözleşme niteliğinde olup, kooperatif ve üyeler arasında ayrıca faiz oranları ile ilgili sözleşme yapılmasına gerek olmadan genel kurullarca kararlaştırılan parasal yükümlülüklere ilişkin kararlar daha sonraki yıllarda değiştirilmediği ve iptal edilmediği sürece genel kurula katılmasa dahi tüm üyeleri bağlayacağı, davacı kooperatifin 21/04/2019 tarihli genel kurul toplantısında alınan kararın iptal edildiğine dair itiraz olmadığı gibi bu hususta dosya kapsamında bir delilin de bulunmadığı,bu nedenle alınan genel kurul kararının tüm üyeleri bağlayacağı,Mahkememizce alınan bilirkişi raporunda davalının ödemesi gereken kesin maliyet borcunun 198.630,67- TL olduğunun tespit edildiği, davacı vekilinin ise ıslah dilekçesiyle 198.709,00 TL alacak talebinde bulunduğu anlaşıldığından davacının davasının kısmen kabulüne karar vermek gerekmiştir,..." şeklinde karar verilmiştir.Bu karara karşı davalı vekilince yasal süresinde istinafa başvurulmuştur.
 
 …
@@ -165,6 +181,8 @@ Maddesine bakıldığında konutların geçici maliyetlerinin son etap inşaatla
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 08/10/2021 tarih ve 2019/677 E - 2021/785 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2021/2220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722837100)
 
 Davalı vekili cevap dilekçesinde özetle; davacının talebine zamanaşımı yönünden itiraz ettiklerini, davacının haklarının eksiksiz olarak ödendiğini, başka hak ve alacağının kalmadığını, hesap dökümü ve davacının kabulünde olan ve imzasını taşıyan ibraname ve feragatnameyi dilekçe ekinde sunduklarını, davalının kooperatif tarafından kayıtların incelenmesinde davacının yatırmış olduğu bedeller ile TOKİ'den kullanılan bedel toplamı 28.024,46-TL olarak tespit edildiğini, bu tutarın 7.350-TL bina kullanım bedeli, 7.793-TL TOKİ kesintisi düşüldükten sonra kalan alacağı olan 12.881,35-TL'nin tamamının davacıya ödendiğini, ana sözleşmede özel bir hüküm bulunmadığı takdirde ana sözleşmede bu yönde bir hüküm bulunmadığını, üyelikten ayrılan üyelere Kooperatifler Kanununa göre gecikme faizi talebinde bulunamayacaklarını, açıklanan nedenlerle davanın reddine karar verilmesini talep etmiştir.
 

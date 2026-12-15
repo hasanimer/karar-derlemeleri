@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110060000)
+
 Kaldırma kararı uyarınca eksik harç ikmal edilmiş ve davacının kooperatif üyeliğinden ayrıldığı yıl bilançosuna göre masraf hissesi hesaplanarak davacının alacak miktarının belirlenmesi için ek rapor alınmıştır.Kaldırma kararı uyarınca bilirkişiden alınan 31/08/2023 tarihli ek raporda; davacının 13/11/2012 tarihinde kooperatif üyeliğinden istifa ettiği ve istifa tarihi itibariyle kooperatife toplam 129.480,00 TL ödediği, kök raporda davacının takip tarihi itibariyle davalı kooperatiften 129.480,00 TL ana para, 43.116,84 TL faiz olmak üzere toplamda 172.596,84 TL alacağı olduğu hesaplandığı, BAM kaldırma kararındaki "Kooperatif ortaklığından ayrılan üyenin, ödemiş olduğu aidatın tamamını değil, 1163 sayılı Kooperatifler Kanununun 17/1 maddesi ve ana sözleşmenin 15/1 maddesi gereğince ayrıldığı yıl bilançosuna göre hesaplanacak olan masraf hissesi düşüldükten sonra bakiyesinin iadesini talep hakkını haiz olup, ayrıldığı yıl sonu bilançosunun genel kurulca kabulü suretiyle kesinleşmesinden itibaren bir ayın sonunda bu olacak temerrüt ihtarına gerek kalmaksızın muaccel olur ve talep edilebilir..." hükmü dikkate alınarak, davacının ayrıldığı 2012 yılının bilançosuna göre masraf hissesi
 hesaplandığında; 2012 yılı bilançosunun 06/07/2013 tarihli olağan genel kurul toplantısının 5 nolu gündem maddesinde kabul edildiği ve bir ay sonrasına tekabül eden 05/08/2013 tarihinde kesinleşerek muaccel hale geldiği, davalı kooperatifin 2012 yılı kapanış bilançosu ve detay mizanında ... kodlu yönetim faaliyet giderleri (masraf) toplamının 174.428,12 TL olduğu, genel kurul toplantı hazirun cetvelinde 96 kooperatif üyesi kayıtlı olup, davacıya isabet eden ayrılma payının; 174.428,12 TL/ 96 - 1.816,96 TL olduğu, buna göre davacının; ana para alacağının 129.480,00 TL - 1.816,96 TL = 127.663,04 TL, faiz alacağının ise 127.663,04 TL / 360 x 1364 x 0,09 = 43.533,10 TL olarak hesaplandığı, (davacı talebi 43.116,84 TL olup) davacının takip tarihi itibariyle davalı kooperatiften 127.663,04 TL ana para, 43.116,84 TL faiz olmak üzere toplam 170.779,88 TL alacağı olduğu hususunda görüş bildirilmiştir.
 
@@ -35,6 +37,8 @@ Aynı Kanun'un 17/2.maddesi uyarınca kooperatifin mevcudiyetini tehlikeye düş
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029923700)
 
 Ana sözleşmenin 11.maddesinde ortak olmak isteyen ve gerekli şartları taşıyan kişilerin, ortak olmak için yönetim kuruluna yapacakları yazılı başvuru neticesinde, yönetim kurulunun kararı ile ortaklıklarının kesinleşeceği, yönetim kurulunun başvuran kişilerin 10.maddede yazılı ortaklık şartlarını taşıyıp taşımadıklarının araştırmak zorunda olduğu, 13.maddede ortaklıktan çıkma talebinin yazılı olarak yönetim kuruluna bildirileceği, 13.maddede ortaklığın devri halinde 10.maddedeki şartları taşıyan devralan kişinin yönetim kurulu tarafından ortaklığa kabulünün gerçekleştirileceği düzenlenmiştir. 1163 sayılı Kooperatifler Kanunu'nun "Ortaklığa Girme Şartları Ve Ortak Sayısı" başlıklı 8.maddesinde; "Kooperatif ortaklığına girmek için gerçek kişilerin medeni hakları kullanma yeterliliğine sahip olmaları gerekir. Ortak olmak isteyen gerçek ve tüzelkişiler, kooperatif anasözleşmesi hükümlerini bütün hak ve ödevleriyle birlikte kabul ettiklerini belirten bir yazı ile kooperatif yönetim kuruluna başvururlar. (Ek cümle:21/10/2021-7339/1 md.) Yönetim kurulu başvuruyu bir ay içinde sonuçlandırır ve başvuru sahibine kararı taahhütlü mektupla veya elden imza karşılığında tebliğ eder.
 Kooperatif, ortaklarına kendi varlığı dışında şahsi bir sorumluluk veya ek ödemeler yüklüyor ise ortak olmak isteği, bu yükümlerin yazılı olarak kabul edilmesi halinde değer taşır. Yönetim Kurulu; ortaklar ile ortak olmak için müracat edenlerin anasözleşmede gösterilen ortaklık şartlarını taşıyıp taşımadıklarını araştırmak zorundadır. Yapı kooperatiflerinde konut, işyeri ve ortak sayısı genel kurulca belirlenir.
@@ -96,6 +100,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 17. HD 2022/1161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819766200)
+
 Davacı vekili Bakırköy Tüketici Mahkemesi'ne sunduğu dava dilekçesinde özetle; davalılar ... Kooperatifi ve ... Ltd.
 
 …
@@ -110,6 +116,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 45. HD 2022/660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775265500)
+
 2003 te sattım paramı o zaman her ikisinden aldım. Fakat o tarihte ben Adapazarın'da traktör fabrikasını aldım ve oraya taşındım. Devrini o zaman almadılar. Davacı ... o tarihte vuruldu ve felç oldu o yüzden devrini alamadılar 2006 yılında davalı ... yanıma geldi devrini alalım dedi. Bende yanıma recep geldiği için onun ismine devir yaptık. ... gelseydi devri onun adına yapardım dedi. Diğer davalı kooperatif e bağlı idik. Bütün orada dükkanı olanlar davalı ... kooperatifine üyedir. Fakat ... ne devir işlemlerine nede fiyatlara karışamazlar. Bana gösterilen ve satıcı 23.06.2003 ..., alıcı ... imzalı belge altındaki imza bana aittir. Ne zaman imzaladığımı hatırlamıyorum. Daha sonra o tarihten sonrada düzenlenmiş olabilir. Benim için bir önemi yoktur ben paramı almıştım o tarihten ne kadar sonra imzaladığımı hatırlamıyorum. Başımdan değişik işler geçti. Dünde imzalasam hatırlamam. Bana dükkan bedeli olarak ödenen parayı davacı ve davalı kardeşler birlikte ödemişlerdir.", Tanık ...; "Ben 22 yıldır ... LTD. ŞTİ. De ücretli olarak çalışmaktayım. Bu şirket önce kardeşler ortakdırlar. Davalı ... 2 3 yıl önce ayrıldı. Dava konusu iş yeri diğer tanık ... dan satın alındı.
 Ben o zaman da çalışıyordum zaten aynı yerde ...'in kiracısıydık. 2000 de buraya taşınmıştık daha sonra her ikisi ortak olduğu için elde edilen gelir de yapılan harcamalarda ortakdırlar. Bu dükkanı da ortak olarak satın aldılar. Oraya taşındıktan daha sonra satın almışlardır. Fakat tarihi tam olarak hatırlamıyorum. Satın alındığı tarihte ... felç idi iş yerini bu nedenle ... çalıştırıyordu. Yine ortaklık devam ediyordu. satın alırken iş yeri sahibine para verilirken yanlarında değildim. Ne kara para verildi kim verdi bilemem. ... felçli olduğundan yaz aylarında arada bir geliyordu. Genelde işyerini ... tek başına yürütüyordu. Şirket hesapları banka hesapları ortakdı. Fakat ...'ya ne kadar para verirdi bilmiyorum. Fakat bu nedenle aralarında tartışma olup olmadığını bilmiyorum. ... 2012 yılında ayrılmıştı.
 
@@ -121,6 +129,8 @@ Kooperatif uzmanı ve muhasebe uzmanı bilirkişi heyetinden alınan 02/05/2016 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun bu aşamada incelenmesine YER OLMADIĞINA 2-Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 5. Asliye Ticaret Mahkemesinin 2014/2114 E. 2021/713 K. Sayılı 06/07/2021 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743399700)
 
 Davacı vekili dava dilekçesinde özetle, müvekkilinin kooperatif üyeliğinin 06.02.2012 tarihinde sonlanması nedeniyle, davalı kooperatiften olan 113.012,18-TL alacağının tahsili amacı ile başlattığı Karşıyaka 4.
 
@@ -141,6 +151,8 @@ Açıklanan yasal mevzuat ve Yargıtay uygulamaları dikkate alındığında, da
 
 ## İzmir BAM 11. HD 2021/1015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679346800)
+
 Bilirkişi raporları ve dosya kapsamından; davacı tarafından toplamda 81.636,00 TL ödeme yapıldığı, davacının 2007 Ekim ive 2010 Mart aylarını kapsayan dönemde 32.632,00 TL tutarında aidat ve ara ödeme borcunu ödemediğinden, bu borca genel kurul kararı doğrultusunda 2008/Haziran ayı ve önceki için aylık % 10, 2008 / Temmuz ayı ve sonrası için aylık % 5 üzerinden gecikme faizi hesaplandığı, toplam tutarın ise 28.554,00 TL olduğu ancak 6098 Sayılı Türk Borçlar Kanunu'nun 120/2.maddesi geriye yürütülerek uygulanacağından yıllık faizin % 18 üzerinden hesaplanması gerektiği, bu madde hükmü uyarınca yapılan hesaplamaya göre, davacının davalı kooperatife 2007 Ekim ila 2010 Mart ayları arasında toplam faiz borcunun 7.891,00 TL olması gerektiği, ortaklık ilişkisi 2011 yılında sona erdiğinden, bu yıla ait bilançonun 26.12.2012 tarihindeki genel kurulda ele alındığı, bu genel kurulda 2011 yılına ait hesaplarının ibra edilerek kesinleştiği, bir ay sonra 26.02.2012 tarihinde alacak muaccel olduğu halde, davacıya ödeme yapılmadığı, bu genel kurulda davacının ortalıktan ayrıldığı yıla ait bilanço görüşülerek kesinleştiğinden, 1163 sayılı Kooperatifler Kanunu'nun 17. ve anasözleşme 15. madde
 uyarınca, 2011 yılına ait bilançoya göre giderler toplamı 103.278, 35 TL esas alınarak, 40 ortak sayısına bölünmesiyle mahsup edilecek giderin 2.582, 00 TL olduğu, zimmet suçu işlendiği iddia edilmiş ise de bu suçun işlendiğine ve işlenmiş ise miktara ilişkin bir karar bulunmaması, ayrıca zimmet suçu işleyenlerden tahsil edilmesinin gerekmesi ve tahsil edebilme imkanı bulunması nedeniyle, belirsiz bir duruma dayanarak, ihtimali gider kabul edilerek, mahsup yapılmasının istenmesinin hakkaniyete ve yasal düzenlemelere uygun olmadığı, bilirkişi raporunda davacıya gönderilen ihtarnameler gider toplamının 1.166,17 TL belirlendiği ve raporda davacının yatırdığı 81.636,00 TL 'den ,2012 ylı bilançosundaki giderlere göre davacının payına düşen 2.582,00 TL gider ve kendisine yapılan ihtarlar gideri 1.166,17 TL ile davacının yukarıda açıklanan aidat ödemelerinin gecikmesinden kaynaklanan TBK ' nın 120. maddesi uyarınca tahakkuk eden 7.891, 90 TL gecikme faizinin mahsup edilerek , çıkma payının 69.995, 93 TL , işlemiş faiz alacağının 16.384, 03 TL hesaplandığı ve yapılan bu hesaplamaların yasal düzenlemeler ile dosya kapsamına uygun olduğu, diğer yıllara ait bilançoların yasal düzenlemeler
 gereği dikkate alınmamasının doğru olduğu, her ne kadar davacı ile davalının talebi üzerine düzenlenen tespit raporları çelişkili ise de, ilk derece mahkemesince alınan bilirkişi heyet raporunda inşaat bilirkişisi tarafından çelişkiyi gideren tespitler yapılarak ve % 10 yıpranma payı oranı ve projeye aykırı imalatların uygun hale getirilmesi masrafı, yapılan masraftan mahsup edilerek, davacının 22.123,39 TL alacağının hesaplanmasının dosya kapsamına uygun olduğu, ilk derece mahkemesince hükme esas alınan bilirkişi raporlarının, hüküm kurmaya ve denetime elverişli olduğu anlaşılmaktadır. İlk derece mahkemesince , hükme esas alınan bilirkişi raporlarının hüküm kurmaya, denetime elverişli ve dosya kapsamına uygun düzenlenmesine, alacağın likit olması nedeniyle icra inkar tazminatına hükmedilmesinde bir isabetsizlik bulunmamasına göre, verilen kara hukuka uygun olup, davalı vekilinin vekilinin istinaf itirazları yerinde değildir.
@@ -150,6 +162,8 @@ gereği dikkate alınmamasının doğru olduğu, her ne kadar davacı ile daval�
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640838900)
 
 Dava, kooperatif üyeliğinden kaynaklanan alacağın tahsili amacıyla başlatılan takibe itirazın iptali istemine ilişkindir.
 
@@ -162,6 +176,8 @@ Devir halinde eski ortağın kooperatife karşı tüm hak ve yükümlülükleri 
 Ortak olmak için yöneticilerin istekleri değil, objektif şartların gerçekleşmesi yeterlidir.Kooperatif ortaklığına girmek için gerçek kişilerin medeni hakları kullanma yeterliliğine sahip olmaları gerekir. Ortak olmak isteyen gerçek ve tüzel kişiler, kooperatif ana sözleşmesi hükümlerini bütün hak ve ödevleriyle birlikte kabul ettiklerini belirten bir yazı ile kooperatif yönetim kuruluna başvururlar. Yine açık kapı ilkesi gereği, ortak sıfatını kazanan herkesin kooperatiften çıkma hakkı olduğu gibi, ana sözleşmede açıkça belirtilmiş olan nedenlerle ortağın ihracına karar verilmesi de mümkündür.1163 sayılı KK’nın 14. maddesi uyarınca, kooperatif ortaklığının devredilmesi mümkün olmakla birlikte, ortaklık sıfatı payın devralınması ile doğrudan kazanılamaz.
 
 ## İstanbul BAM 17. HD 2020/1920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601733500)
 
 8\. vd maddelerde yer alan düzenlemenin “14”. maddesi “ Ortağın ölümü ve ortaklığın devri “ dir.Maddede, ortağın ölümü ile ortaklık sıfatının sona ereceği, ana sözleşmede gösterilecek şartlarla ölen ortağın mirasçılarının kooperatifte ortak olarak kalmalarının sağlanacağı belirtilmiş, son fıkrada ise ortaklığın devredilebileceği, yönetim kurulunun, ortaklığı devralan kişinin ortaklık niteliğini taşıması halinde bu kişiyi ortaklığa kabul edeceği belirtilmiştir. Somut davada, mirasçılar ortaklığı davalı gerçek kişiye devretmiş ve kooperatif yönetim kurulu ortaklık şartlarını taşıyan davalıyı kooperatif ortağı olarak kabul etmiştir.
 TMK ‘nın 599. maddesinde, mirasçıların, mirasbırakanın ölümü ile mirası bir bütün olarak, kanun gereğince kazanacakları, aynı yasanın 640. maddesinde, birden çok mirasçı bulunması halinde, mirasın geçmesiyle birlikte paylaşmaya kadar, mirasçılar arasında terekedeki bütün hak ve borçları kapsayan bir ortaklık meydana geleceği, mirasçıların terekeye elbirliğiyle sahip olacakları ve sözleşme veya kanundan doğan temsil ya da yönetim yetkisi saklı kalmak üzere, terekeye ait bütün haklar üzerinde birlikte tasarruf edecekleri, mirasçılardan birinin İstemi üzerine sulh mahkemesinin, miras ortaklığına paylaşmaya kadar bir temsilci atayabileceği belirtilmiştir. Mirasçıların tamamının katılımı ile ortaklık pay devri gerçekleştirilmiş, geçerli şekilde yapılmıştır. Mahkemece alınan 1. ve 3. bilirkişi heyet rapor sonuçları aynı olup, 2. bilirkişi raporunda, bir kısım eksik belgelerin tamamlanması aşamasından sonra rapor düzenleneceği belirtilmiş olduğundan, sonuç olarak raporlar aracında çelişkinin varlığından söz edilemeyecektir. Kaldı ki, bilirkişi raporu takdiri delildir.

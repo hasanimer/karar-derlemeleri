@@ -35,6 +35,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İzmir BAM 4. HD 2025/1958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177752400)
+
 Davalı ... vekili cevap dilekçesinde özetle; kazanın gerçekleşmesinde dava dışı sürücünün kusurlu olduğunu, müvekkilinin kusuru bulunmadığını, davanın asliye ticaret mahkemesinde görülmesi gerektiğini,belirsiz alacak davası açılamayacağını, hatır taşıması bulunduğunu beyanla davanın usulden ve esastan reddine karar verilmesini savunmuştur.
 
 …
@@ -53,6 +55,8 @@ hatır taşımacılığı indirimi yapılarak davalı yararına daha fazla vekal
 
 ## İstanbul BAM 12. HD 2025/1941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183930600)
+
 Davalı şirket davaya cevap vermemiştir.
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacı tarafça şirket yöneticisinin sorumluluğundan kaynaklanan tazminat davası ile birlikte davalı şirket müdürünün azli talebi de bulunulduğundan şirketin davaya dahil edilmesinin sağlandığı, davalı tarafın derdestlik itirazı ve bekletici mesele yapılması talebinin, dava konuları benzer olsa da eldeki talep konusunun 2018-2019 yılları faaliyet dönemine ilişkin olması ve İstanbul 6.
@@ -68,10 +72,14 @@ Davacılar vekili ile davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 
 
 ## İstanbul BAM 37. HD 2025/1891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153964500)
+
 K A R A R Çorlu 4. Asliye Hukuk Mahkemesince, "...uyuşmazlığın kambiyo hukukundan kaynaklandığı, davaya konu senedin vekalet ilişkisine dayalı olduğu veya teminat senedi olduğuna dair herhangi bir ibare bulunmadığı hususları da gözetilmek suretiyle iş bu davada Asliye Ticaret Mahkemesi görevli olduğu.." gerekçesiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "...taraflar arasındaki uyuşmazlığın, kambiyo senedinden değil taraflar arasındaki temel ilişki olan avukatlık hizmet sözleşmesi kapsamında avukatlık hizmet ilişkisi gereğince vekalet ücreti borcuna karşılık olarak verildiği iddia olunan senedin bedelsiz kalıp kalmadığı hususundan kaynaklandığı..." gerekçesiyle görevsizlik yönünde karar vermiştir.6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir.Kambiyo senedinden kaynaklanan davalarda göreve ilişkin değerlendirme yapılırken senedin düzenlenmesine esas temel hukuki ilişki ve tarafların sıfatına da bakılması gerekmektedir.
 Somut olayda, taraflar arasındaki uyuşmazlık, avukatlık sözleşmesi uyarınca verildiği iddia olunan kambiyo senedinin, avukatın haklı nedenle azli nedeniyle, bedelsiz kaldığından bahisle menfi tespit istemine ilişkindir. Uyuşmazlık konusunun ticari dava niteliğinde bulunmadığı, takip edilen muhtelif dava sayısı nazara alındığında bu ilişkinin davacı bakımından tüketici işlemi niteliğinin de bulunmadığı, davanın, TTK uyarınca değil, senedin veriliş sebebinin kanıtlanması kaydıyla, vekalet sözleşmesi ve genel hükümlere göre çözümlenecek olduğu nazara alındığında, mutlak veyahut nisbi nitelikte ticari dava niteliğinde olmayan davaya bakmak görevi asliye hukuk mahkemesine ait bulunmaktadır.
 
 ## İstanbul BAM 45. HD 2025/1209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183112500)
 
 Davalı tarafa dava dilekçesi 22/01/2020 tarihinde tebliğ olunmasına rağmen yasal sürede cevap dilekçesi sunulmamıştır. 23/09/2020 tarihinde sunulan beyan dilekçesinde ise; Müvekkil şirketin ...
 
@@ -89,6 +97,8 @@ Davalı tarafın istinaf başvurusunun HMK'nın 355.maddesi uyarınca KABULÜ il
 
 ## İstanbul BAM 45. HD 2025/427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137466500)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Davacı avukat olup, davalılardan ... İnşaat AŞ ile aralarında vekalet ilişkisi vardır.
 
 …
@@ -103,6 +113,8 @@ Bu halde, vekil ile müvekkilin kendi aralarında düzenlenen yazılı ücret s�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun gerekçe yönünden HMK 353/1.b.2 maddesi uyarınca KABULÜNE, İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin, 10/01/2024 tarih 2023/895 Esas, 2024/6 Karar sayılı kararının HMK'nın 353/1-b.2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118380000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "...2004 sayılı İİK'nun 155 vd. maddesi gereğince iflas yolu ile takipte borçlunun ödeme emrine itiraz etmesi üzerine açılan, borca itirazın kaldırılması ve iflas talepli davada mahkemenin öncelikle tarafların iddia ve savunmalarını genel hükümlere göre inceleyerek davacının alacaklı davalının ise borçlu olup olmadığını maddi hukuk kurallarına göre tespit etmesi gerekir.
 
@@ -124,6 +136,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin isti
 
 ## İstanbul BAM 43. HD 2024/617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019619100)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tedbir talep edilen uyuşmazlık kapsamında ardiye ve depolama ücretinin ödenip ödenmediği hususunda ihtilaf bulunduğu, taraflar arasındaki ticari ilişki kapsamında alacak/borç durumunun yargılamayı gerektiği, depoda bulunan malların ne olduğunun belirtilmediği ya da yakın zamanda bozulma ihtimali bulunan olup olmadığı ve dolasıyla tedbir verilmemesi halinde telafisi imkansız zararın da oluşacağı anlaşılamamakla ihtiyati tedbir şartları oluşmayan tedbir talebinin reddine" karar verilmiştir.
 
 …
@@ -136,6 +150,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-İhtiyati tedbir talep eden davacı v
 
 ## İstanbul BAM 45. HD 2024/460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016325900)
+
 2018/1085 K. sayılı ihtiyati haciz kararına istinaden 27/06/2018 tanzim tarihli, 14/09/2018 vade tarihli, 100.000,00 TL bedelli bonoya dayalı olarak 100.000,00 TL bono, 295,89 TL işlemiş faiz, 200,00 TL bono komisyonu, 585,20 TL ihtiyati haciz tutarı olmak üzere toplam 101.081,09 TL alacağın tahsili istemiyle 26/09/2018 tarihinde kambiyo senetlerine özgü haciz yoluyla icra takibi başlatılmış, ödeme emri davalı şirkete 02/10/2018 tarihinde tebliğ edilmiştir. Borçlu vekili tarafından 02/10/2018 tarihinde alacaklının edimlerini yerine getirmemesine rağmen kötüniyetli olarak bonoyu takibe koyduğu iddia edilerek, takibin iptali istemiyle dava açılmıştır. İstanbul 10. İcra Hukuk Mahkemesinin 05/03/2019 tarihli 2018/898 E. 2019/209 K. sayılı kararı ile "davalı alacaklı tarafından, davacı borçlu aleyhine kambiyo senetlerine özgü yolla icra takibi yapıldığı görülmüştür. Yapılan takibe karşı davacı taraf itirazda bulunmuş ise de, davacının itirazları yargılamayı gerektirdiğinden açılan dava yerinde görülmemiştir" gerekçesiyle reddine karar verilmiş ve alacaklı lehine 550,00 TL vekalet ücretine hükmedilmiştir. Söz konusu kararda hükmedilen vekalet ücreti nedeniyle İstanbul ...
 İcra Müdürlüğü'nün ... E. sayılı takip dosyasında 12/11/2019 tarihinde 550,00 TL üzerinden icra emri düzenlenerek borçlu vekiline 18/11/2019 tarihinde tebliğ edilmiştir. Alacaklı vekili tarafından 16/09/2020 tarihli dilekçe ile İİK'nın 43.maddesi uyarınca takip yolunun bir kereye mahsus olmak üzere kambiyo senetlerine özgü iflas yolu olarak değiştirildiği beyan edilmiş, ödeme emri düzenlenerek borçluya tebliğe çıkartılması talep edilmiş, icra müdürlüğünce 18/09/2020 tarihinde "Alacaklı vekilinin talebinin kabulüne borçluya iflas yolu ile ödeme emri düzenlenerek gönderilmesine, masrafın ilgilisince karşılanmasına İcra Hukuk Mahkemesi itiraz/şikayet yolu açık olmak üzere" karar verilmiştir.
 
@@ -144,6 +160,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-İhtiyati tedbir talep eden davacı v
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017047200)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

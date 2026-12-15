@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2024/10432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100539700)
+
 Davacı vekili; davacının Yapı ve Kredi Bankasında çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 İlk Derece Mahkemesi kararının (5) nolu bendindeki "4.080,00" ibaresinin silinerek yerine "2.040,00" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2024/10430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100536600)
 
 Davacı vekili; davacının Yapı ve Kredi Bankasında çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram ikramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
@@ -60,6 +64,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 
 ## Yargıtay 3. HD 2024/4459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144148600)
+
 Davacılar vekili, taraflar arasındaki bila tarihli avukatlık ücret sözleşmesini iş sahibi sıfatıyla imzalayan ve ..., ..., ... ve ... ile ... mirasçıları olan davalılar aleyhine açtıkları asıl davada; Ankara ili, Çankaya ilçesi, ... Mah.
 
 …
@@ -74,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/4447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109035400)
+
 Davalı vekili; davalının 2007 yılında meydana gelen trafik kazası neticesinde beyin travması geçirdiğini, hukuki anlam ve neticeleri algılama kabiliyetine haiz olmadığını, sözleşmelerin yapıldığı tarihte de müvekkilinin ayırt etme gücüne haiz olmadığını, imzaların ve yazıların müvekkiline ait olup olmadığı hususunda araştırma yapılması gerektiğini, müvekkilinin avukatına güveninin sarsıldığını, taraflar arasında vekalet ücretinin ve yüzdelik kısmın hiç konuşulmadığını, %25'ik bedelin de hiçbir görüşmede sözünün geçmediğini, müvekkiline bu belgelerin davaya girmek için imzalatıldığını savunarak, davanın reddini istemiştir.
 
 …
@@ -86,6 +94,8 @@ Temyiz edenin sıfatına göre hükme esas alınan bilirkişi raporu dosya kapsa
 Temyiz olunan asıl davaya yönelik Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109227100)
 
 İlk derece mahkemesi kararına karşı birleşen dosyada şikayet eden ... vekili ve şikayet olunan ... ve ... vekilince istinaf yoluna başvurulması üzerine, Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi tarafından birleşen dosyalarda şikayetin reddine dair kararların gerekçesinin yeterli ve anlaşılabilir nitelikte olmadığı gerekçesi ile birleşen dosya vekilinin istinaf başvurusunun kabulüne ve kararın kaldırılmasına karar verilmiştir.
 
@@ -101,6 +111,8 @@ Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesinin ilk derece mahkemesince veril
 
 ## Yargıtay 3. HD 2024/3030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107421700)
+
 Mahkemece, davacı avukatın davasını dayandırdığı sözleşme hükümlerinde ön görülen davacı avukatın alacağına kavuşmasını tahsilat üzerinden belirli tutarda ödemeye hak kazanma şeklindeki başarı şartına bağladığı davacı avukatın ücret alacağına kavuşmak için dayanak sözleşmede ön görülen başarı şartının gerçekleşmesi için sarfı gereken azami gayreti göstermediği bu nedenle davalı tarafın davacı avukatın ihmalkar davranarak güvenlerini kaybettiği yönündeki savunmalarına itibar edilmesi gerektiği, davalıların davacı avukatı vekaletten azletmelerinin haklı sebebe dayalı olduğu, vekaletten azle kendi kusuru ile sebebiyet veren davacı avukatın vekalet ücreti alacağını talep edemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -112,6 +124,8 @@ Davacı ile davalılardan ... yönünden bağlayıcılığı bulunan 09.07.2008 
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri kanunu'nun Geçici 3 üncü maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri kanununun (1086 sayılı Kanun) 428 inci maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089977200)
 
 Davacı vekili, alacaklı olduğu bonoların tahsili için davalı avukata vekaletname verdiğini ve bonoları teslim ettiğini, davalının azledilmesine rağmen bonoların kendisine iade edilmediğini, bonoların bedelinin davalıdan tahsili için başlatılan icra takibine de haksız itiraz edildiğini ileri sürerek itirazın iptaline ve %40 icra inkar tazminatına karar verilmesini istemiştir.
 
@@ -134,6 +148,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarı
 
 ## Yargıtay 3. HD 2024/1510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081091300)
+
 Davacı vekili asıl davada; müvekkilinin davalıların 1996 yılında vermiş oldukları vekaletnamelere istinaden Arnavutköy İlçesi, Çilingir Köyünde bulunan 691 parsel sayılı taşınmazın İSKİ mutlak koruma alanı içinde bulunan kısmı için Gaziosmanpaşa 3.
 
 …
@@ -154,6 +170,8 @@ B-Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASIN
 
 ## Yargıtay 10. HD 2023/7141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928169200)
+
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -172,6 +190,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 İlk Derece Mahkemesi kararının (5) nolu bendindeki "1.213,59" ibaresinin silinerek yerine "2.040,00" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/7140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929796200)
 
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
@@ -192,6 +212,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 
 ## Yargıtay 10. HD 2023/7139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928167500)
+
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -210,6 +232,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 İlk Derece Mahkemesi kararının (5) nolu bendindeki "20,00 " ibaresinin silinerek yerine "2.040,00" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/4183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926479600)
 
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 

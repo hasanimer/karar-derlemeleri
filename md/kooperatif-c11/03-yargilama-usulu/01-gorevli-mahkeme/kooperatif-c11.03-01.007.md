@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2009/3497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869412300)
+
 1163 sayılı Kooperatifler Kanununun 99. maddesi uyarınca «bu kanunda düzenlenen hususlardan ... hukuk davaları tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılır».
 
 Yasanın anılan hükmüne göre ticari davalardan amaç; ortağı ile kooperatif veya kooperatif ile ortağı arasındaki hukuk davalarıdır. Zira, 1163 sayılı Kooperatifler Kanununda tüzel kişiliği haiz olmak üzere ortaklığının belirli ekonomik menfaatlerini ve özellikle meslek veya geçimlerine ait ihtiyaçlarını iş gücü ve parasal katkılarıyla karşılıklı yardım, dayanışma ve kefalet suretiyle sağlayıp korumak amacıyla gerçek ve tüzel kişiler tarafından kurulan kooperatif ile kanun ve ana sözleşmeye göre kooperatife ortak olanlar arasındaki düzenlemeler yapılmıştır. Somut olayda, davacılar davalı kooperatifin ortağı olmadığından, davacılar ile kooperatif arasındaki ilişkinin 1163 sayılı Kooperatifler Kanununun uygulanması suretiyle çözümü ve aralarındaki davanın ticari dava sayılması olanaklı değildir.
@@ -29,6 +31,8 @@ Yasanın anılan hükmüne göre ticari davalardan amaç; ortağı ile kooperati
 Kooperatifle diğer davalı şirket arasındaki 15.05.2004 günlü arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanan şahsi hakkın yüklenici tarafından davacıya temlik edilmesi de, davacı ile kooperatif arasındaki uyuşmazlığa 1163 sayılı Kooperatifler Kanununun uygulanmasını gerektirmez.
 
 ## Yargıtay 17. HD 2009/1596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870383400)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -38,9 +42,13 @@ Dava, itirazın iptali istemine ilişkindir.
 
 ## Yargıtay 16. HD 2008/7284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864777800)
+
 Sanıklara isnat edilen suçun oluşması ve tazminata mahkum edilebilmeleri için, öncelikle itiraz tarihi itibarıyla tarafların aralarında kesinleşmiş ve muaccel hale gelmiş alacağın varlığı gerekmektedir. Oysa itirazın yapıldığı 28.04.2004 tarihinden önce asıl borçlu ... Yapı Sanayi Tic.Ltd.Şti tarafından dava dosyamızda üçüncü şahıs ve sanık konumunda bulunan S.S. Hizmetkent Konut Yapı Kooperatifi aleyhine Eskişehir Asliye Ticaret Mahkemesinde 2004/172 esas numarasıyla açılmış ve derdest olan bir alacak davası söz konusudur. Hal böyle olunca, üçüncü şahıs borçlu Hizmetkent Yapı Kooperatifinin borçlu ... Yapı Sanayi Tic.Ltd.Şti.ne kesinleşmiş ve muaccel hale gelmiş bir borcu bulunduğundan söz edilemeyeceğinden açılan tazminat davasının reddine karar verilmesi gerekirken yazılı gerekçelerle kabulüne karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün BOZULMASINA, 17.11.2008 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2008/6609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857669700)
 
 Davacı ... Konut Yapı Kooperatifi ile davalı ... arasındaki davadan dolayı .... Asliye Ticaret Mahkemesince verilen 22.02.2006 gün ve 2005/516-2006/55 sayılı hükmün Daire’mizce onanması üzerine davacı vekilince karar düzeltme isteğinde bulunulmuş ve Daire’mizin 22.04.2008 gün ve 2008/82-2693 sayılı ilamı ile karar düzeltme istemi reddedilmiş olup bu kere davalı vekili tarafından tavzih isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
 
@@ -50,6 +58,8 @@ Asliye Ticaret Mahkemesi’nin 2005/516 Esas, 2006/55 Karar ve 22.02.2006 günl�
 
 ## Yargıtay 12. HD 2007/18053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75316800)
+
 Alacaklı tarafından borçlularca kendisine verilen bonoyu takip konusu yaptığı, takip kesinleştikten sonra borçlu S.S B....Arsa ve Konut Yapı Kooperatifinin bankada bulunan hesabındaki paranın İİK. 99. m. hükümleri uyarınca haczedilmesi üzerine, alacaklı tarafından bu paraya ilişkin olarak Ankara (9.) Asliye Ticaret Mahkemesinde istihkak ve alacak davası açıldığı görülmüştür. Sözkonusu dava sonunda hesapta bulunan 195.000.000.000 TL.nin borçlu kooperatife ait olduğu ve bu paranın parayı çeken diğer davalılardan tahsiline şeklinde mahkemece hüküm kurulduğu anlaşılmıştır. Görüldüğü gibi alacaklının asıl alacağı bonoya dayalı olup ikinci takip, daha sonra ortaya çıkan kooperatif hesabındaki paranın yönetim kurulu üyelerine geçmesi üzerine alınan asliye ticaret mahkemesince verilen alacak kararına dayanmaktadır. Bu durumda, alacaklının ticaret mahkemesi ilamını takip konusu yapmasında mükerrerlik bulunmamaktadır. Zira Ankara 31. İcra Müdürlüğünün 2006/9001 sayılı dosyasından mahkemece hükmedilen asıl alacak takibe konmayıp yargılama gideri ve ücreti vekalet takip konusu yapılmıştır.
 Asıl alacak olan 195.000.000.000 TL.nin eski dosyaya yatırılmış olması sebebiyle ilamda belirtilen borç ödenmiş ise de ilamdaki yargılama giderleri ve ücreti vekalet ödenmediğinden mükerrer takip olmadığından şikayetin reddi yerine kabulü isabetsizdir.
 
@@ -57,11 +67,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 20. HD 2006/14011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910587000)
+
 Dava, İcra İflas Yasasında değişiklik yapan 5092 Sayılı Yasa uyarınca borcun uzlaşma yolu ile yeniden yapılandırılma istemine ilişkindir.
 
 İcra İflas Yasasında değişiklik yapan 12.02.2004 tarih 5092 Sayılı Yasanın 8. madde ile eklenen 309/m. maddesinde muaccel para borçları nedeniyle sermaye şirketi veya kooperatiflerin borçlarının uzlaşma yolu ile yeniden yapılandırma işlemi için muamele merkezinin bulunduğu yer Asliye Ticaret Mahkemesine başvurulacağı hükmü getirilmiştir.
 
 ## Yargıtay 13. HD 2006/8680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850476200)
 
 Davacı, yapı kooperatifi, şantiye elektrik abonesi olduğunu, bireysel aboneliğe geçtikten sonra şantiye aboneliğinin iptali için davalı kuruma başvurduğunu, davalının sayacın bozuk olduğunu ileri sürerek 46.901.350.000 TL borç tahakkuk ettirdiğini ileri sürerek borçsuzluğunun tespitine ödenen 29.811.485.716 TL'nın istirdatın karar verilmesini istemiştir.
 
@@ -75,11 +89,15 @@ SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın davacı yararına B
 
 ## Yargıtay 14. HD 2006/8595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852678900)
+
 Gerçekten dava dışı kooperatif adına tescil edilen 4719 ada 1 parseldeki 1878/2400 pay 3194 sayılı İmar Kanunun 18.maddesi uygulaması ile tescil edilmiştir. Ne varki; eldeki dava imar uygulaması sonucu oluşturulan paya yönelik değil, bu payın daha sonraki aşamada taraflar arasında hatalı dağıtım iddiasına dayalı iptal ve tescil davasıdır. Bu hali ile davaya idare mahkemelerinde değil Adli yargı yerinde bakılmalıdır. Mahkemece, çekişmenin esası incelenerek bir hüküm kurulması yerine uyuşmazlığın vasıflandırılmasında hataya düşülerek yazılı olduğu şekilde görevsizlik kararı verilmesi doğru olmamış hükmün bozulması gerekmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/6727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860126700)
 
 Davacı yüklenici, davalı kooperatif aleyhine 28.05.1998 tarihinde açmış olduğu dava ile yapımını 17.06.1996 tarihli sözleşme ile üstlendiği işin kooperatif tarafından 14.10.1997 tarihinde sözleşmenin haksız olarak feshedildiğini ileri sürerek, hakediş alacağı ve kâr kaybı karşılığı 320.756.613.458 TL.nin fesih tarihinden itibaren faiziyle birlikte tahsiline bu iş için verilen 61 milyar TL tutarında kesin teminatın ihtiyati tedbir kararı içinde geçerli ve yeterli sayılmasına karar verilmesini istemiştir.
 
@@ -89,6 +107,8 @@ Bu amaçla önceki tarihte açılan dava Kayseri Asliye Ticaret Mahkemesi’nin 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/2285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859452200)
 
 Her şeyden önce dava konusu somut olaydaki uyuşmazlık 1163 sayılı Kooperatifler Yasası'ndan kaynaklanmamıştır. Yukarıda açıklandığı üzere ... sözleşmesinden doğmuştur. Davalı tarafça davaya verilen yanıtta iş bölümü itirazında da bulunulmamıştır. İş bölümü itirazı on günlük yanıt süresi içerisinde bildirilmesi gereken ilk itirazdır. Mahkemece re’sen gönderme kararı verilemez. Davanın niteliği gereği Asliye Hukuk mahkemesinde bakılmasına dair yasal bir engel de bulunmamaktadır. Yukarıdan beri yapılan açıklamalar çerçevesinde konu ele alındığında Karamürsel Asliye Hukuk Mahkemesi’nin kararı teknik anlamda bir gönderme kararı olmayıp bir nevi HUMY.nın 193. maddesinin uygulanmasını gerektiren, temyizi ... bir görevsizlik kararıdır.
 
@@ -110,6 +130,8 @@ Bu davaların ihraç kararının tebliğinden itibaren 3 aylık hak düşürüc�
 
 ## Adana BAM 9. HD 2026/1078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207939000)
+
 Davacı vekili dava dilekçesi ile; müvekkil ...'e ....Noterliği'nin 24/09/2020 tarih ve 19830 yevmiye nolu ihtarnamesi ile 55.475,00.TL'nin ödenmesi için 1. ihtar gönderildiğini, .... Noterliği'nin 21/10/2020 tarih ve 21783 yevmiye nolu ihtarnamesi ile 2. ihtarname gönderildiğini, davalı Kooperatif Yönetim Kurulunun 07/01/2021 tarih ve 1 sayılı kararı ile borç bildirimlerindeki borcu ödememeleri nedeni ile ortaklıktan çıkartılma kararı verildiğini, bu karar .... Noterliği'nin 08/01/2021 tarih ve 557 yevmiye nolu ihtarnamesi ile müvekkillerine 15/01/2021 tarihinde tebliğ olduğunu, müvekkili ...'ya ....
 
 …
@@ -128,6 +150,8 @@ Dava, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkindir.
 Hal böyle olunca davalının ihtarnamelerde talep etmiş olduğu bedellerin dayanağı yapılan genel kurul kararlarının iptaline dair açılan bir dava bulunduğu, bu bağlamda davacılara çekilen ihtarlarda talep edilen alacağın dayanağı .... Asliye Ticaret Mahkemesinin 2019/683 Esas ve 2026/359 Karar sayılı dosyasında dava konusu olduğundan işbu dosyanın kesinleşmesi beklenerek ihraç kararına konu alacağın dayanağının bulunup bulunmadığı ve netice itibariyle davacıların kooperatiften ihraç şartının oluşup oluşmadığı hususunda inceleme yapılarak sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile davanın kabulüne dair karar verilmesi doğru görülmemiştir.
 
 ## İstanbul BAM 37. HD 2026/728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203499600)
 
 İstanbul Anadolu27. Asliye Hukuk Mahkemesince, "...davacı ..., kooperatif üyesi ...'nın halefidir. Davalı da aynı kooperatifin üyesidir. Davacı şirket sigortalısının kullanıcısı olduğu daireye su akması nedeniyle oluşan zararın yine kooperatif üyesi olan davalıdan tazminini istemektedir. Bu durumda dava, kooperatif üyeleri arasında olup, uyuşmazlık 1163 sayılı Kooperatifler Kanunundan kaynaklanmaktadır. 1163 sayılı Kooperatifler Kanununun 99. maddesinde ise bu kanundan doğan uyuşmazlıkların ticari dava olduğu hususları düzenlenmiş olduğundan, uyuşmazlığın Asliye Ticaret Mahkemesince çözümlenmesi gerekmektedir...." gerekçesiyle görevsizlik kararı verilmiştir.
 
@@ -152,6 +176,8 @@ Davalı kooperatif yönetim kurulu başkanının ilk derece mahkemesi kararına 
 
 ## Ankara BAM 23. HD 2026/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202201800)
+
 Davacı vekili özetle: Müvekkilinin davalı kooperatif ortaklığından 18.02.2008 tarihinde ayrıldığını, o dönemde hak ettiği çıkma payı (aidat) alacaklarının kendisine ödenmediğini, Ankara 10. Asliye Ticaret Mahkemesi’nin 2015/213 E. sayılı dosyası ile alacak davası açıldığını, şimdilik 10.000,00 TL’nin davalı kooperatiften tahsili talep edildiğini, anılan dosyada alınan bilirkişi raporu ile müvekkilinin davalı kooperatife toplamda 186.400,00 TL ödeme yaptığı ve herhangi bir kesinti yapılmasına gerek olmadan bu çıkma payı alacağının tahsili gerektiği tespit edildiğini, alacağın bu dava dışındaki miktarının 06.05.2009 tarihinden itibaren işlemiş yasal faizi ile birlikte 02.05.2014 tarihinde icra takibine konu edildiğini, ancak davalı kooperatifin Ankara Batı 7.
 
 …
@@ -163,6 +189,8 @@ Davalı vekili özetle: Öncelikle zamanaşımı itirazında bulunduklarını, a
 Ankara 10. Asliye Ticaret Mahkemesi'nin onanan gerekçeli kararında; hükme esas alınan bilirkişi raporu işaret edilmiş ve 2008 yılında kooperatif nezdinde genel gider bulunmadığı ve mahsup yapılmaması gerektiği açıklanmış, bu husus da onama kararı ile kesinleşmiştir.
 
 ## İstanbul BAM 45. HD 2026/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204720400)
 
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, davacı kooperatifin eski yöneticisi olan davalıların, davacı kooperatife zarar verici eylemlerinin bulunduğundan bahisle, bu zararın tazmini istemine yönelik müdür sorumluluk davasında, dava dilekçesinde sorumluluk isnadına gerekçe olarak, davacı kooperatifin eski üyesi ...’ya İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 2013/101 esas sayılı kararı gereğince 77.044,00 TL’nin temyiz aşaması tamamlanmadan, rızaen ödenmesi ile kooperatif zararının oluştuğu, İstanbul Anadolu 12.
 
@@ -188,6 +216,8 @@ Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199695900)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; "Dava, kambiyo senetlerine mahsus iflas yoluyla yapılan takibin kesinleşmesi üzerine İİK 173/3 maddesine göre bu olmadığı takdirde ise ödemelerin tatil edildiği gerekçesine dayalı olarak İİK 177.maddesi kapsamında iflas davasıdır.
 
 …
@@ -199,6 +229,8 @@ Asliye Ticaret Mahkemesi'nin 23.12.2010 tarihli, 2010/138 Esas, 2010/905 Karar s
 Konusuz kalma nedeniyle esas hakkında karar verilmeyen hükümlerde yargılama gideri dava tarihindeki haklılık durumuna göre gözetilir. Somut uyuşmazlıkta dava tarihi itibariyle davacının imzasını havi kambiyo senedinin dayanağını teşkil eden asıl borç ilişkisinde davalı alacağının halen devam ettiği ve dava tarihinden sonra, davacı yanında fer'i müdahil ... A.Ş. tarafından yapılan ödeme nedeniyle davanın konusuz kaldığı dosya içeriğinden anlaşılmaktadır. Bu durumdan davalının dava tarihi itibarıyla haklı olduğu gözetilerek yargılama harç ve giderlerinden davacının sorumlu tutulması gerekirken hatalı değerlendirme ile davalı aleyhine hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmiştir.'' (Yargıtay 11. Hukuk Dairesi 2020/4806 E. 2020/5210 K. sayılı ilam) Öncelikle belirtilmelidir ki, Uyap sisteminde yapılan incelemede, ... Şti. tarafından İstanbul 45.İcra Hukuk Mahkemesi'nin 2022/146 E.
 
 ## İstanbul BAM 45. HD 2026/343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200037700)
 
 Öte yandan, bekletici mesele yapılması gereken kooperatif üyeliğinin tespitine yönelik davada, davanın kabulüne ilişkin kararın kesinleşmesi halinde, bu karar dava dışı kooperatif nezdinde davacının üyeliğine bağlı olan anılan dairenin tahsisinin iptaline ve bu tahsisin davalıya ait olduğuna yönelik sonuç doğuracağından ve davalının o daireye müdahalesinin önlenmesi isteminin reddi gerekeceğinden ve daha sonra bu üyeliğe bağlı daire tapusunun da koşulları oluştuğunda davalı adına tescilini ve kooperatifin davacıya yönelik konut karşılığı tazminat sorumluluğunu gündeme getireceğinden, dava dışı ... Kooperatifi'nin hukukunu etkileyecektir. Anılan kooperatifin yokluğunda görülen davada verilen kararın ona karşı infaz edilmesi olanağı bulunmamaktadır. Davada taraf olmayanın durumu tartışılarak onun leh veya aleyhinde bir karar verilemez. Bu durumda, davacı tarafa anılan kooperatife karşı dava açmak üzere uygun bir süre verilmesi, dava açılması halinde her iki davanın birleştirilerek görülüp tarafların iddia, savunma ve delilleri çerçevesinde bir karar verilmesi gerekirken, kooperatifin yokluğunda yazılı şekilde hüküm kurulması doğru olmamıştır.
 " gerekçesi ile bozulmasına karar verilmiştir. Mahkemece bozma ilamına uyularak yargılamaya devam olunmuş, davacı tarafça bozma ilamı doğrultusunda Küçükçekmece 4. Asliye Hukuk Mahkemesinin 2014/299 E. numaralı huzurdaki dava açılarak Küçükçekmekmece 3. Asliye Hukuk Mahkemesinde görülmekte olan 2014/4 E. Dosyası ile birleştirilmesine karar verilmiş, sonrasında birleşerek görülen Küçükçekmece 4. Asliye Hukuk Mahkemesinin 2014/299 E. Nolu dosyasında görülen davadaki talepler yönünden tefrik kararı verildikten sonra görev açısından davaya bakma görevi Bakırköy Asliye Ticaret Mahkemesi'ne ait olduğundan görevsizlik kararı verilmesi üzerine huzurdaki dava Bakırköy 1. Asliye Ticaret Mahkemesine tevzi olunarak yargılamaya devam olunmuştur.Yargılama aşamasında Bakırköy 8.

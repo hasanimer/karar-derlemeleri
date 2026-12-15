@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2026/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204762300)
+
 Davalı vekili cevap dilekçesinde özetle; davalı hakkında davacı şirket tarafından 25/12/2019 tarihinde Kocaeli İcra Dairesi'nin 2019/179530 Esas sayılı dosyası ile 50.354,74 USD değerinde ilamsız icra takibi başlatıldığı, davalı tarafından 26/12/2019 tarihinde takibe, borca, faize, faiz türüne, borcun tüm ferilerine açıkça itiraz edildiğini ve takibin durduğunu, bunun üzerine davacı şirket tarafından takibin devamı adına mahkemede itirazın iptali davası açıldığını, davacı taraf dava dilekçesinde davalının, davacı şirket ile arasında akdedilmiş olan sözleşmeye aykırı davranışları nedeniyle sözleşmede belirtilen cezai şartı ödemesi gerektiğini ve bu nedenle hakkında icra takibi başlatıldığını iddia ettiğini, davacı tarafın, davalının sözleşmeye aykırı davranışlar sergilediği iddiasına asla katılmadıklarını, tarafların davalının 12/07/2018 tarihli boşanma hükümlerine istinaden hiçbir ücret ödemeden hayatı borunca alman ayak sağlığı merkezi isim hakkını ve sistemi kullanması konusunda anlaştıklarını, davacının iddialarının aksine davacı şirket tarafından anlaşma maddeleri davalının aleyhine ihlal edildiğini belirterek görülmekte olan itirazın iptali davasının reddine, İİK 67/2 uyarınca
 takibinde haksız ve kötü niyetli olan davacının takip miktarının %20'sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -54,6 +56,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 9. HD 2025/2236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187391000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait ... plakalı ticari araçla davalı şirketin maliki olduğu ve diğer davalı ...'nın sürücüsü olduğu ... plakalı aracın 08/01/2015 tarihinde meydana gelen maddi hasarlı trafik kazasında müvekkiline ait aracın büyük hasar gördüğünü, değer kaybı meydana geldiğini, 19.902,00 TL değer kaybı, aracın onarım süresinde 15 gün boyunca çalışmadığı için 5.000,00 TL gelir kaybına uğradığını, aracın hasar bedelinin davalıların sigorta şirketi tarafından karşılandığını, araçta oluşan değer kaybı ile gelir kaybının ödenmesi için Sigorta Tahkim Komisyonu'na başvuruda bulunduklarını, 02/10/2015 tarihli, 2015.
 
 …
@@ -71,6 +75,8 @@ Davacı vekili ile davalı ... Tic. Ltd. Şti. vekilinin istinaf başvurusunun K
 
 ## İstanbul BAM 13. HD 2024/1868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093532600)
+
 Esas sayılı dosyası ile icra takibine geçmesi neticesinde, müvekkili şirketin söz konusu tespit tutanağında yer alan tespitlerin henüz inceleme aşamasında olduğundan, açılan icra takibine herhangi bir icrai işleme maruz kalmamak amacıyla ödeme yaptığını, bu durumun bilirkişi raporunda tespit edildiğini, Şarköy Fabrika Kayıtları henüz inceleme aşamasında olduğundan, inceleme sonucunda alınacak raporun değerlendirilmesi gerekliliğinin hasıl olduğunu, bu nedenle bilirkişi raporunda değerlendirmeye tabi tutulmayan hususların söz konusu olduğunu, yeniden bilirkişi raporu alınıp, dosya içerisinde yer alan tüm belgelerin ve kanıt oluşturacak hususların değerlendirmeye tabi tutulması gerektiğini, Davalı yanın taşıması gerekli ürünleri de sözleşmede belirlenen lokasyonlar arasında yine sözleşmede belirtilen zaman dilimini aşarak geç teslim ettiğinin de müvekkili şirketçe tespit edildiğini, söz konusu geç teslimlere ilişkin sözleşmenin ‘’İŞİN ÖZEL ŞARTLARI’’ başlıklı bölümünün 5.
 Maddesinde kararlaştırılan cezai şart talep edildiğini, geç gelen araçlara ilişkin davalı yana iletilen mailler daha önceki dilekçelerinde de mahkemeye sunulmuş olduğunu, araç giriş çıkış kayıtlarına bakıldığında söz konusu durumun anlaşılacağını, araçların geç geldiklerinin davalı firma tarafından da kabul edildiğini, bu durum da taraflar arasında yapılan sözleşmeye istinaden davalı tarafın işi gereği gibi yapmadığı hususunu kanıtlar nitelikte olduğunu, Her ne kadar ek bilirkişi raporu aldırılsa da dosyadaki bilirkişi raporlarının gerekçeden uzak, inceleme yapılmaksızın oluşturulduğunu, Dosyaya esas alınan tüm bilirkişi raporlarında puantaj kaydı olmadığından bahisle inceleme yapılmadığını, itirazlarının hiçbirinin dikkate alınmadığını, Yüksek Mahkemece incelendiğinde görüleceği üzere, dosyaya tüm delillerinin ve eklerin sunulmasına rağmen hiçbirinin incelenmediğini, mahkemeden yeni bir bilirkişi heyetinden ayrıntılı rapor alınması istenilse de dosya ek rapora götürülerek sürüncemeye uğratıldığını, Yargıtay 22. Hukuk Dairesi 2019/5678 Esas, 2019/20807 Karar sayılı kararında;
 
@@ -86,6 +92,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 43. HD 2024/1085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051881000)
+
 Dava, ticari satım sözleşmesinden kaynaklanan açık hesap alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -97,6 +105,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 17. HD 2024/726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042418400)
+
 30/08/2018 tarihli bilirkişi heyeti raporunda, ... AŞ ve ... AŞ arasında organik bağ bulunduğu ve aralarında muvazaalı olarak asıl işveren-alt işveren ilişkisi olduğu, davacının 53.534,94 TL'lik işçilik alacağının İstanbul ... İflas Müdürlüğünün ... iflas masasına kayıt ve kabulü gerektiği bildirilmiştir. 6100 sayılı HMK'nın 294 vd. maddelerinde hükmün nasıl tesis edileceği ve sonrasında kararın nasıl yazılacağı etraflıca hükme bağlanmıştır. Yargılamanın açık bir şekilde yapılması ve tesis edilen hükmün açıkça belirtilmesi ilke olarak kabul edilmiştir. Bu nedenle hükmün açık, anlaşılır ve şüpheye yer vermeyecek şekilde infazı kabil olarak kurulması ve de en önemlisi sonradan yazılacak gerekçeli kararın kısa karara uygun bulunması gerekir. Aksi halde, yargılamanın açıklığı ilkesi dolayısıyla kamu vicdanı zedelenmiş olacaktır. Kısa karar ile gerekçeli karar arasında çelişki olmaması gerektiği gibi, gerekçe ile hüküm fıkrası arasında da çelişki bulunmaması yasal bir zorunluluk olup HMK’nın 297/2. ve 298/2. maddesinde gerekçeli kararın tefhim edilen hüküm sonucuna aykırı olamayacağı düzenlenmiştir.
 Kararların bu hususlara aykırı oluşturulması mahkeme kararlarına duyulan güveni sarsacağı gibi, verilen kararların hukuki denetiminin yapılmasını da imkansız kılmaktadır (Yargıtay 11. Hukuk Dairesinin 2022/3006 Esas 2022/5241 Karar Sayılı ilamı). Somut olayda, Mahkemece tesis edilen kısa kararda, 53.532,00 TL'nin müflis ... Sanayi AŞ'nin iflas masasına kayıt ve kabulüne karar verilmiş iken gerekçeli kararda ise 53.534,94 TL'nin iflas masasına kayıt ve kabulüne karar verildiği belirtilmiş olup bu şekilde gerekçeli karar ve hüküm arasında çelişki yaratıldığı anlaşılmıştır. 6100 sayılı HMK'nun 298/2 maddesinde belirtildiği üzere gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamayacağından söz konusu madde hükmüne aykırı şekilde tesis edilen karar usul ve yasaya uygun değildir. Kabul şekline göre ise, davacının alacağının tespiti bakımından Mahkemece aldırılan bilirkişi raporunun, yeterli ve denetime elverişli olduğundan söz edilemez.
 
@@ -105,6 +115,8 @@ Zira bilirkişi raporunda bu yönde bir hesaplama yapılmamış olup davacının
 H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davalı ... AŞ iflas idaresi vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2-İstanbul 5. Asliye Ticaret Mahkemesinin 2015/623 Esas 2020/791 Karar ve 08/12/2020 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2024/188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009644600)
 
 Davacı vekili; müvekkillerinin iş ortaklığı kurduğunu, davalı ile iş ortaklığı arasında ticari ilişki kurulduğunu, davalıdan malzeme alındığını, borcun ne şekilde ödeneceğine ilişkin de 28/12/2011 tarihli protokolün düzenlendiğini, protokole göre davalının 655.120,00 TL asıl alacak ve 181.542,00 TL faiz olmak üzere toplam 836.622,00 TL alacağı bulunduğu halde davalı tarafından 1.030,458,00 TL (... şirketi tarafından ödenen 230.458,00 TL ile temlikten ödenen 800.000,00 TL) tahsil edildiğini, davacının yaptığı 193.796,00 TL fazla tahsilatın iadesi için davalıya ihtarname gönderdiğini, ihtarnameye cevap verilmemesi nedeni ile davalı aleyhine Ankara 12.
 
@@ -124,6 +136,8 @@ Birden çok kişinin aynı konuda heyet halinde rapor sunmaları için görevlen
 
 ## İzmir BAM 11. HD 2023/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865739500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacıların ikameti ve kaza yeri İzmir olduğundan davalının yetki itirazı yerinde olmadığı, İzmir 2. Asliye Ticaret Mahkemesi'nin 2014/762 Esas 2017/829 Karar sayılı kararının da talep edilen miktar yönünden derdestlik oluşturmayacağı, kaza tarihi ve icra takip tarihi dikkate alındığında zamanaşımının dolmadığı, kesinleşen dosya kapsamına göre davalı sigorta şirketinin poliçe ve dayanak belgeleri de dikkate alınarak davanın haklı ve yerinde olduğu, belirtilerek; davanın kabulüne karar verilmiştir.
 
 …
@@ -136,6 +150,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 44. HD 2022/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760881000)
+
 Cayma ihbarının tebliğinden itibaren 4 hafta geçtikten sonra caymaya karşı itiraz davası açılamaz. İktisap edenin mali hakkı kullanmamakta kusuru yoksa veya eser sahibinin kusuru daha ağır ise hakkaniyet gerektiği hallerde iktisap eden, münasip bir tazminat isteyebilir. Cayma hakkından önceden vazgeçme caiz olmadığı gibi bu hakkın dermayanını iki yıldan fazla bir süre için meneden takyitler de hükümsüzdür.” düzenlemesi mevcuttur. 1-HMK 279. maddesinde, bilirkişilerin görevlendirildikleri hususlarda raporlarını sunacakları, maddenin son cümlesinde ayrık görüş halinde ayrı rapor halinde sunulabileceği düzenlenmiş olup, bu düzenlemeden raporun ayrık görüş olmadığı taktirde birlikte sunulması gerektiği sonucu çıkarılmaktadır. Yargıtay Hukuk Genel Kurulu'nun 26/03/2019 tarihli 2017/11-152 esas ve 2019/356 karar sayılı kararında belirtildiği üzere; Bilirkişilerin kurul hâlinde görevlendirilmesi durumunda, bir araya gelerek toplantılar yapmak suretiyle işi müzakere etmeleri ve birlikte rapor hazırlamaları kurul hâlinde görevlendirmenin doğası gereğidir.
 Muhalefette kalan bilirkişi bu yapılan müzakereden sonra bilirkişi raporuna karşı oyunu belirten imza attıktan sonra ayrı bir rapor verebilir. Ek rapor düzenlenmesinin talep edilmesi durumunda da aynı usul izlenmeli, eş söyleyişle kararda imzası bulunan tüm bilirkişiler uyuşmazlık konusunu (ve ek raporun talep edilme sebeplerini, iddia ve itirazları) birlikte müzakere etmeli ve aynı yöntemle bilirkişi raporunu düzenleyip, mahkemeye sunmalıdırlar. a- Bilirkişiler ... ve ... dosyaya sundukları 05/02/2015 tarihli dilekçelerinde; bilirkişi olarak dosyayı hazırlamalarına ve diğer bilirkişi ...'nun dosya kendisinde olmasına rağmen 25 gündür kendileri ile irtibata geçmediği, aramalarına ve mesajlarına dönüş yapmadığını bildirip gereğini mahkemeden talep ettikleri, 28/10/2016 tarihli beyan dilekçesi ile bilirkişi ...'na ulaşamadıklarını, beyanla ayrık ek raporlarını sunduklarını belirterek, 28/10/2016 tarihli ayrık ek rapor ibraz ettikleri tespit edilmiştir. Bu hali ile ek rapor tüm heyet tarafından birlikte düzenlenmediğinden HMK'da belirtilen usule uygun değildir.
 
@@ -147,6 +163,8 @@ Usul hükümleri kamu düzenine ilişkin olmaları sebebiyle mahkemece re'sen na
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile, 2- İstanbul 4. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 09/03/2017 tarih ve 2015/25 E. 2017/38 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/1351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705690100)
 
 Takip 24/06/2013 tarihinde yapıldığından, taraflar arasındaki sözleşmede, bir taksit ödenmediğinde diğer taksitlerin muaccel olacağına ilişkin hüküm bulunmadığından ve sözleşmenin feshi koşullarının gerçekleştiği mevcut rapordaki bilgilerle tespit edilemediğinden, mahkemece gerekçesi açıklanmadan rapor gibi karar verilmesi, dosya kapsamına uygun olmadığından, davalı vekilinin istinaf sebebinin kabulüne karar verilmesi gerekmiştir, 3-Bilirkişiler HMK 279/son maddesi uyarınca çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar dışında açıklama yapamaz, hakim tarafından yapılması gereken hukuki nitelendirme ve değerlendirmelerde bulunamaz. Takip konusu alacağın, dava ve takip tarihi itibariyle istenebilir olup olmadığı, mahkeme hakiminin hukuk bilgisi ile çözülmesi gereken hususlardan olup, HMK 266/1 maddesinin ikinci cümlesindeki " ancak genel bilgi ve tecrübeyle yada hakimlik mesleğinin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz" hükmü uyarınca bu konuda bilirkişi raporu alınamayacağından ve bilirkişinin 03/12/2015 tarihli ek raporun 4. bendinde; "Davalı vekiline bir önemli cevabım daha olabilir. ...
 BK eğitmenleri, genellikle ilk Medeni Kanun derslerinde, bir kanun maddesini öğrencilerine adeta ezberletircesine, uzun uzun anlatırlar" sözleri ile HMK 279/son maddesinde belirtilen kapsam dışına çıktığı sabit ise de, sonuca etkili olmadığından, dosyanın hukukçu bilirkişiye tevdii ile bu konuda rapor alınmasına ilişkin istinaf sebebinin reddine karar verilmiştir. 4-Yerleşmiş Yargıtay uygulamaları uyarınca davacı ve davalı ... A.Ş. arasındaki 30/11/2010 tarihli “Alacağın Temliki, Sulh, İbra ve Feragat Sözleşmesi” davacı ile ... A.Ş. arasındaki kar ve zarara katılım sözleşmesinden bağımsız, tek başına uygulanması mümkün bir sözleşme olduğundan, ... hakkındaki tasfiye işlemlerinin beklenmesine gerek olmaksızın takip yapılarak dava açılabileceğinden, davalı vekilinin istinaf sebebinin reddine karar verilmesi gerekmiştir. HMK 355.maddesi gereğince re'sen yapılan inceleme;

@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2024/6642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110724000)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un Geçici 3
 
 ## Yargıtay 20. HD 2017/7815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370686900)
+
 Mahkemece, çekişmeli parselin 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarılan yer niteliğinde tapuda Hazine adına kayıtlıyken, ...
 
 …
@@ -47,6 +51,8 @@ yapılan kadastro işlemine yönelik davanın esasına ilişkin bir karar verilm
 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A. maddesinde "Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dahil, yargılama giderine hükmolunmaz...” hükmü eldeki davanın kabulü halinde uygulanabilecek bir hükümdür. Mahkemece yanlış değerlendirme yapılarak davanın reddine karar verildiği halde davalılar lehine ücreti vekâlete hükmedilmemesi doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden …
 
 ## Yargıtay 20. HD 2010/3072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818604000)
 
 Çekişmeli Yıldırım İlçesi,... Köyü 1990 parsel sayılı 300 m2 yüzölçümündeki taşınmaz, tarla niteliği ile ...... ve arkadaşları adına tapuda kayıtlı iken Hazine tarafından açılan tapu iptali ve tescil davası sonucunda tarla niteliği ile Hazine adına tescil edilmiştir. 2859 Sayılı Yasa gereğince yapılan yenileme kadastrosu sırasında eski 1990; yeni 4214 ada 26 parsel sayılı taşınmaz aynı yüzölçümü ile düzeltme çalışmalarına konu olmuş, yapılan işlem 23/06/2001- 23/07/2001 tarihleri arasında ilan edilmiştir. Orman Yönetimi, taşınmazın kesinleşen orman kadastro sınırları içinde kaldığını ileri sürerek tapusunun iptali ile orman niteliğinde Hazine adına tescili istemi ile kadastro mahkemesinde dava açmıştır.
 Kadastro mahkemesi 2859 Sayılı Yasa hükümlerine göre ülke koordinat sistemine uygun olarak yapılan sayısallaştırma sonucu ölçü, tersimat ve yüzölçüm hatalarının giderilmesine yönelik paftaların yenilenmesine ilişkin yapılan çalışmanın doğru olduğu, 2859 Sayılı Yasanın 5. maddesi gereğince pafta yenileme çalışmalarına karşı açılacak davaların 3402 Sayılı Yasa hükümlerine göre kadastro mahkemesinde çözümlenmesi gerektiği, aynı yasanın 4. maddesi gereğince yenilemenin yalnız teknik çalışmaları kapsayacağı, tapu siciline geçmiş veya geçmemiş mülkiyet ve mülkiyete ilişkin hakların inceleme konusu yapılamayacağı, davanın orman savına dayalı tapu iptali ve tescil davası olup mülkiyete ilişkin olduğu gerekçesi ile dava dilekçesinin reddine, dosyanın görevli sulh hukuk mahkemesine gönderilmesine karar verilmiş, dosya sulh hukuk mahkemesine aktarılmıştır. Sulh hukuk mahkemesi ise taşınmazın dava tarihindeki değerini nazara alarak dosyayı asliye hukuk mahkemesine göndermiştir.

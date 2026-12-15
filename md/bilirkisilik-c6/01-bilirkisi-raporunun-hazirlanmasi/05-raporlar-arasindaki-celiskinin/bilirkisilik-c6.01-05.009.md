@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/7874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542620300)
+
 Davacı, davalı şirketten ... ili, ... İlçesi, ... Mah.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle davalının sair temyiz itirazla
 
 ## Yargıtay 16. HD 2019/7816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567716600)
+
 Hal böyle olunca, doğru sonuca ulaşılabilmesi için mahkemece mahallinde, yerel bilirkişiler, taraf tanıkları ile 3 kişilik ziraat mühendisi bilirkişi kurulu ve fen bilirkişisinin katılımıyla yeniden keşif yapılmalı ve bu keşif sırasında yerel bilirkişi ve tanıklardan, çekişmeli taşınmaz bölümlerinin geçmişte ne durumda bulunduğu, özellikle çekişmeli taşınmaz bölümleri üzerinde foseptik çukuru ve tek katlı serender biçiminde yapı olduğu da gözetilerek, ekonomik amaca uygun zilyetliğin hangi tarihten beri ve hangi tasarruflar ile sürdürüldüğü ve taşınmazın ilk olarak ne zaman ve nasıl kullanılmaya başlandığı, imar-ihya gerektiren yerlerden olup olmadığı, imar-ihya gerektiren yerlerden ise imar-ihyaya konu edilip edilmediği, imar-ihyaya konu edilmiş ise ihyanın ne zaman başlayıp bitirildiği, kime ait olduğu, kimden nasıl intikal ettiği hususlarında maddi olaylara dayalı ayrıntılı bilgi alınmalı, tanık ve yerel bilirkişi ifadeleri bilimsel esaslara ve maddi bulgulara dayanılarak hazırlanan bilirkişi raporlarıyla denetlenmeli; beyanlar arasındaki çelişkiler gerektiğinde yüzleştirme yapılmak suretiyle yöntemince giderilmeye çalışılmalı; ziraat mühendisleri bilirkişi kurulundan, çekişmeli
 taşınmaz bölümlerinin eğimi, niteliği, toprak yapısı, bitki örtüsü, imar-ihya gerektiren yerlerden olup olmadığı, imar-ihya gerektiriyorsa imar ve ihyaya hangi tarihte başlanıp, imar ve ihyanın hangi tarihte tamamlandığı, kullanım durumu hususlarını kesin olarak belirleyen, bilimsel verilere dayalı, sınırındaki taşınmazlarla mukayeseli değerlendirmeyi içeren ayrıntılı ve gerekçeli rapor alınmalı, çekişmeli taşınmaz bölümleri ile çevresinin yakın plan panoramik fotoğrafları çektirilip fotoğraflar üzerinde taşınmazların sınırları kabaca işaretlettirilmeli; fen bilirkişisine, keşfi takibe ve denetlemeye imkan verir rapor ve kroki düzenlettirilmeli; yapılan araştırma ve inceleme neticesinde dava konusu taşınmaz bölümlerinin evveliyatları itibariyle imar-ihyaya muhtaç yerlerden olduklarının anlaşılması halinde, iktisap edilebilmesi için emek ve masraf yapılarak tarıma elverişli hale getirildikten sonra, dava tarihine kadar 20 yıllık kazandırıcı zamanaşımı süresinin davacı taraf lehine nizasız, fasılasız ve malik sıfatıyla geçmesi gerektiği dikkate alınmalı; taşınmaz bölümlerinin öncesinin imar-ihyaya muhtaç yerlerden olmadığının tespit edilmesi halinde ise, 3402 sayılı Yasa'nın 14.
 maddesinde öngörülen zilyetlikle kazanım şartlarının davacı taraf lehine gerçekleşip gerçekleşmediği araştırılmalı, TMK'nın 713/4-5. maddeleri gereğince yasal ilanlar yapılarak üç aylık yasal ilan süresinin dolması beklenilmelidir.
@@ -47,6 +51,8 @@ maddesinde öngörülen zilyetlikle kazanım şartlarının davacı taraf lehine
 Mahkemece bu hususlar gözetilmeksizin yazılı şekilde hüküm kurulması isabetsiz olduğu gibi, kabule göre de, tescil davalarında Hazine ve ilgili kamu tüzel kişilerinin yasal hasım oldukları göz ardı edilerek, davalılar aleyhine yargılama gideri ve vekalet ücretine hükmedilmesi ve mahkeme kararlarının doğru, infazı kabil, infaz sırasında tereddüt oluşturmayacak nitelikte olması gerektiği halde, mahkemece teknik bilirkişi raporunda (F) ve (G) ile kodlanan taşınmaz bölümlerinin 264 adanın en son parsel numarası verilmek suretiyle tesciline karar verilmesine rağmen, bu taşınmaz bölümlerinin kim adına tescil edeceğinin kararda belirtilmemiş olması da isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/6775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519284600)
 
 Davacı vekili, davalı şirket tarafından inşaat çalışmasının kusurlu yürütülmesi nedeniyle, komşu parselde bulunan davacıya sigortalı işyerinin inşaat çukuruna doğru kaydığını ve sigortalı yerde hasar oluştuğunu, sigortalıya 6.419,00 TL ödeyip haklarına halef olduklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 6.419,00 TL'nin ödeme tarihi olan 10.12.2007'den işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 20.11.2014 tarihli ıslah dilekçesiyle taleplerini 10.968,14 TL'ye yükseltmiştir.
 
@@ -61,6 +67,8 @@ Bu durum karşısında mahkemece; davaya konu uyuşmazlığın çözümünün ö
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2019/6077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558539400)
 
 Dava, muris muvazaası hukuksal nedenine dayalı tazminat isteğine ilişkindir.
 
@@ -77,6 +85,8 @@ Hal böyle olunca; yukarıda açıklandığı üzere taraflardan da sorulmak sur
 Tarafların değinilen yönlere ilişkin temyiz itirazlarının kabul ile 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 371/1-ç maddesi uyarınca ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi kararının BOZULMASINA …
 
 ## Yargıtay 1. HD 2019/5497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563629800)
 
 Dava, bağıştan rücu hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
 
@@ -96,6 +106,8 @@ Davalının yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 s
 
 ## Yargıtay 3. HD 2019/5259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514673300)
+
 Davacılar, davalı ile aralarında köfteci dükkanının devri konusunda 09.08.2010 tarihinde bir sözleşme düzenlendiğini, sözleşmenin 2.maddesinde davalının tüm demirbaşlar başta olmak üzere işletmeyi çalışır vaziyette kiracılar olan davacılara teslim etmeyi taahhüt etmesine rağmen pos makinaları, sodexo, multinet, setcart, pascart gibi satış elemanlarının hiçbirini bugüne kadar devretmediğinden ilgili satış araçlarından doğan tüm maddi gelirlerin davalının hesabına aktarıldığını, bundan dolayı da büyük mağduriyete uğradıklarını, işletmenin vergi levhası davalı adına olduğu için davalının yapmış olduğu borçlanmalarından dolayı bankalardan ve 3.şahıslardan idari ve icrai işlemlerle karşı karşıya kaldıklarını, bunun da kendilerini ve işletmeyi ciddi anlamda maddi ve ticari zarara uğrattığını, davalının yükümlülüklerini yerine getirmemesi nedeniyle taraflarınca iadeli taahhütlü olarak ihtarname çekildiğini, davalı tarafça bu ihtarnameye rağmen herhangi bir işlem yapılmadığını, mağduriyetlerinin her geçen gün daha fazla arttığını ileri sürerek, taraflar arasında yapılan sözleşmenin feshine, ve fazlaya dair talep ve dava hakları saklı kalmak kaydıyla şimdilik davalıya sözleşmeyle ödenen
 50.000,00 TL depozito bedelinin iadesine karar verilmesini talep ve dava etmişlerdir.
 
@@ -114,6 +126,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacılar vekilinin sai
 
 ## Yargıtay 1. HD 2019/5030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563054700)
+
 Davacı, mirasbırakan annesi ...’nin mirasçısı olmasına rağmen dava dışı kardeşleri ... ve ... tarafından mirastan ketmedilerek alınan ... 2.
 
 …
@@ -130,11 +144,15 @@ Davacının yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 s
 
 ## Yargıtay 17. HD 2019/4952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515760300)
+
 Hakem heyetince, kazayla ilgili olup tüm tedavi evrakları celbedildikten sonra, yukarıda belirtilen açıklamalar ışığında Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği esas alınarak, Adli Tıp Kurumu 3. İhtisas Kurulundan dosyadaki işgücü kaybı oranlarına ilişkin raporlar arasındaki çelişkilerin giderilmesi hususunda ayrıntılı, gerekçeli ve denetime elverişli rapor alınıp sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının REDDİNE, (2), (3), (4) ve (5) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 5. CD 2019/4812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/516200500)
 
 08/12/2009 tarihli muhasebe kayıtlarına göre stokta görülmesine karşın aynı tarihli sayım tutanağı ile ambarda bulunmadığı tespit edilen malzemelere ilişkin zimmet eylemi yönünden;
 21/12/2009 tarihli iç denetçi, tarihsiz tevdi raporu ve kovuşturma evresinde alınan 11/07/2011 tarihli bilirkişi heyeti raporlarında eksik olduğu belirlenen malzemelerin 7.155 TL değerinde olduğu tespitine yer verildiği halde, soruşturma evresinde alınan 20/05/2010 tarihli bilirkişi raporunda eksik olduğu iddia edilen malzemelerden kod numaralarına göre 1.077,81 TL değerindeki malzemenin ambarda bulunduğu, açık olarak görünen malzemelerin değerinin 6.077,19 TL olduğu yönünde görüş bildirildiği, ayrıca sahte taşınır çıkış fişleri düzenlenmek suretiyle işlendiği iddia olunan zimmet eylemi açısından, 30/09/2010 tarihli bilirkişi raporlarında suça konu bir kısım belgelerde adlarına atfen atılan imzaların.... in eli ürünü olduğunun ancak ...'ın eli ürünü olmadığının bildirilmesi karşısında, söz konusu belgelerde yer alan malzemelerin ...'e teslim edilip edilmediğinin araştırılması, teslim edildiğinin tespiti halinde değerlerinin zimmet miktarından düşülmesi gerektiği nazara alınarak; belirtilen hususların araştırılması sonrasında Sayıştay emekli uzman denetçilerinden oluşturulacak yeni bir bilirkişi heyetinden rapor alınarak önceki raporlar arasındaki çelişkiler giderilmek suretiyle
@@ -146,6 +164,8 @@ Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görülm
 
 ## Yargıtay 15. HD 2019/4611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561187900)
+
 Bu haliyle bozmadan sonra hükme esas alınan rapor ve ek rapor arasında çelişki bulunduğundan, 6100 sayılı HMK’nın 281/3 maddesi uyarınca raporlar arasındaki çelişkinin giderilmesi ve maddi gerçeğin ortaya çıkarılması açısından dosyanın yeniden oluşturulacak teknik bilirkişi heyetine tevdi edilmesi yerine çelişki giderilmeden ve bozma ilamına aykırı şekilde karar verilmesi doğru olmamıştır.
 
 O halde mahkemece yapılması gereken iş, 6100 sayılı HMK’nın 281/3 maddesi uyarınca önceki bilirkişilerden farklı ve konusunda uzman olan teknik bilirkişi heyeti oluşturularak bozma ilamı gereğince sözleşme konusu işin yapıldığı denizaltı ve cihaz üzerinde keşif de yapılarak ... Denizaltısında bulunan cihazın sözleşmeye göre bedeli konusunda gerekçeli ve denetime elverişli rapor alınıp değerlendirilerek, saptanacak bedelin talep edilen avans miktarından mahsubu ile kalan avansın davacıya iadesi ile birlikte davalıya ait ... Tersane Komutanlığı'nın deposunda bulunan 9 adet monte edilmemiş cihazın da davacıya iade edilmesine karar vermekten ibarettir.
@@ -156,11 +176,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz iti
 
 ## Yargıtay 4. HD 2019/3684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521071400)
+
 Asıl ve birleşen davada davacı, davalılardan ...'ın banka şube müdürü, diğer davalı ...'in ise banka amiri olarak görev yaptığını, dava dışı ... adlı müşterinin karşılıksız çekinin ödenmesi ve usulsüz EFT yapılması suretiyle bankanın zarara uğratıldığını, ayrıca çeşitli zamanlarda farklı müşterilere ait hesaplardan mudilerin bilgisi ve rızası olmaksızın başka hesaplara para aktarıldığını, bu paraların davalılarca zimmete geçirildiğini belirterek zararın tazminini istemiştir.Davalılar davanın reddi gerektiğini savunmuşlardır. Mahkemece, alınan bilirkişi raporu doğrultusunda asıl ve birleşen dava için ayrı ayrı hüküm kurulmuştur.Dosyanın incelemesinde; birleşen davaya ilişkin hükme dayanak yapıldığı bildirilen 25/05/2016 ve 21/06/2017 havale tarihli bilirkişi raporlarındaki hesaplamalar ile hüküm altına alınan miktarlar arasında çelişki bulunduğu gibi bozmaya uyulduğu halde tahsilde tekerrür oluşturmama durumunun da gözetilmediği anlaşılmıştır.
 
 Şu halde; mahkemece birleşen davada ki talepler yönünden konusunda uzman bilirkişi marifetiyle raporlar arasındaki çelişkiler nedenleri izah edilerek giderilmeli, Mahkemenin ve Yargıtay'ın denetimine elverişli, gerekçeli bir bilirkişi raporu hazırlanmalıdır. Ayrıca bozma ilamında Ceza dosyalarında tahsil edilen miktar yönünden tahsilde tekerrür olmamak üzere ödetilmesine karar verilmesi gerekirken, bu hususun gözetilmemiş olması da doğru değildir.Mahkemece, açıklanan yönler gözetilmeyerek, yetersiz bilirkişi raporuna göre karar verilmiş olması ve tahsilde tekerrür hususunun gözetilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre sair yönlerin bu aşamada incelenmesine yer olmadığına ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 01/07/2019 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 5. HD 2019/2731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484870100)
 
 Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
 
@@ -176,12 +200,16 @@ Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz istemleri
 
 ## Yargıtay 15. CD 2019/2446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505216700)
+
 Mali müşavir-emekli banka müfettişi tarafından İzmir Filarmoni Derneğine ait tüm defter, belge ve hesapların incelenmesi sonrası düzenlenen 02.08.2011 tarihli bilirkişi raporu ile gelir ve giderler arasında 4.542.50 TL'lik bir fark bulunduğu ve sanık tarafından bu farka ilişkin belge ibraz edilmediği, tespit edilen bu tutarın banka hesabında ya da Dernek kasasında mevcut olmadığı gibi yeni yöneticilere de teslim edilmediği, bu haliyle sanığın uhdesinde olduğunun belirlenmesi ve ... İl Dernekler Müdürlüğü tarafından sunulan 12.10.2010 tarihli raporla gider olarak gösterilen ancak gerçekte gider olmayan belgelerin varlığının tespiti karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespit edilebilmesi amacıyla;
 14.12.2012 tarihli üçlü bilirkişi raporunun sonuç bölümünde sanığın uhdesine para geçirdiğine dair delil bulunmadığı belirtilmiş ise de, 08.08.2011 tarihli iddianamede sanığın üzerine atılı eylemlerin dernek adına harcama yapılmadığı halde karşılığı olmayan giderler gösterilip, fatura bedelleri ödenmediği halde işletme defterlerine bu faturaların gider olarak işlenmesi suretiyle uhdesine para geçirmesi şeklinde ifade edilmesi hususları da dikkate alınarak derneğin banka kayıtlarının, yapılan havale ve eft işlemlerinin incelenmesi, banka kayıtları ile işletme defter harcamalarının karşılaştırılması, usulsüz olduğu iddia olunan gider olarak gösterilen ancak gerçekte gider olmayan kayıtların olup olmadığının belirlenmesi, böylece bilirkişi raporları arasındaki çelişkiler giderilmek suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ile yazılı şekilde beraat kararları verilmesi, …
 
 Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2018/17454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488881000)
 
 Davacılar vekili, maliki oldukları 308 parsel sayılı taşınmazı davalının ağaç dikmek suretiyle tecavüz ettiğini belirterek, elatmanın önlenmesine ve ecrimisile karar verilmesini istemiştir.
 
@@ -201,6 +229,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 5. HD 2018/14457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435114200)
+
 Dava, kamulaştırılan taşınmaz bedelinin arttırılması istemine ilişkindir.
 
 Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -217,6 +247,8 @@ Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan n
 
 ## Yargıtay 5. HD 2018/10790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427113700)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
@@ -230,6 +262,8 @@ Bozma öncesi hükme esas alınan 21.06.2012 tarihli fen bilirkişi raporunda el
 Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/9913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476202000)
 
 Davalı vekili; yetki itirazlarının bulunduğunu, esas yönünden ise; olaydan sonra yapılan ekspertiz incelemesine göre müvekkilinin gereğini yerine getirdiğini ve davacının bu ödemelere karşılık kayıtsız, koşulsuz, tam ve kesin ibra verdiğini, davacının davayı açmasının vermiş olduğu ibranameye aykırılık teşkil ettiğini belirterek davanın reddini savunmuştur.
 
@@ -246,6 +280,8 @@ Bu durumda mahkemece; sigortalı işyerinin depo kısmında stok yapılan yerin 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin tüm, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, (2) ve (3) nolu bentlerde açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/9378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466342300)
 
 Davacı, davalının, 01.012009 başlangıç tarihli 5 yıl süreli kira sözleşmesi ile kiraladığı taşınmazı tahliye ettiğini, kiralananda meydana gelen zararın tespiti amacıyla .....sayılı dosyası ile yaptırılan bilirkişi incelemesinde hasarının 13.750 TL olduğunun tespit edildiğini ve tespit masrafı olarak 737 TL masraf yapıldığını belirterek ve fazlaya dair haklarını saklı tutarak 14.487 TL tutarındaki alacağın faiziyle beraber tahsiline karar verilmesi talep etmiş, mahkemece alınan bilirkişi raporu doğrultusunda, tazminat miktarını ıslah ederek toplam 24.050 TL istemiştir.
 

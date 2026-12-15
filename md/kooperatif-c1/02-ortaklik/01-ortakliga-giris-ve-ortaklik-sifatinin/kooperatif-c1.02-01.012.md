@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814247400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "İstanbul Ticaret Memurluğunca 18/12/1991 tarihinde tescil edilen davalı kooperatifin faaliyet ve amacının ortaklığın konut ihtiyacını karşılamak olarak belirlendiği 2009 yılına ait 13/06/2010 tarihli olağan genel kurul toplantısında "kooperatifin maddi imkansızlık sebebiyle konut yapamadığından dolayı taşınmazların arsa olarak veya hisseli durumda mevcut üyeler adına tahsisleri yapılabilmesi için yönetim kuruluna yetki verilmesi, yönetim kurulu üyelerinin ikisinin birlikte atacağı imzalar ile yetkili kılınmasına" karar verildiği genel kurul cetvelinde davacıların... ada, ... parselde belirtildiği 2010 yılına ait 29/05/2011 tarihli olağan genel kurul toplantısında aynı kararların yeniden alındığı davacıların ... ada, ... parselde cetvelde isimlerinin bulunduğu, 2010, 2011, 2013, 2014, 2015 yıllarına ait 11/06/2016 tarihli olağan genel kurul toplantısında yeni üye kaydı yapıldığı, davacılardan ...'nün sıra kaydının bulunmadığı, ...'nün ... ada,... nolu parselde genel kurul cetvelinde isminin bulunduğu anlaşılmıştır.
 
 …
@@ -38,6 +40,8 @@ Asliye Hukuk Mahkemesi'nin 2014/451 esas nolu dosyasında kooperatif başkanı .
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2016/63 E. 2019/61 K. sayılı .../01/2019 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785396600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının 24/06/2016 tarihinde ortaklıktan çıkarılmasına rağmen davayı ortaklıktan çıkarıldıktan sonra 31/07/2017 tarihinde açtığını, davanın 3 aylık süre içinde açılmadığını, davacı şirketin 18/06/2012 tarihinde Grup Ferdi Kaza Sigorta Poliçesi yaptırarak ortak olduğunu, yaklaşık 6 ay sonra 01/12/2012 tarihinde ise poliçesini iptal ettirerek ortaklıktan ayrıldığını, aradan 3 yıl geçtikten sonra müvekkil kooperatif ortağı aynı zamanda davacı şirket yetkilisi olan ...'ın 1.450 adet payını, ...'ın ise 1.400 adet payını davacı şirkete devrettiklerini bildirdiklerini, pay devrine ilişkin durumun Yönetim Kurulunun 18/09/2015 tarihli 14 sayılı kararı ile tespit edildiğini, bunun üzerine davacıya devredilen toplam 2.850 adet payın pay defterine işlendiğini ve 18/09/2015 tarihi itibariyle davacı şirketin yeniden müvekkili kooperatif ortağı olduğunu, müvekkili kooperatifin tür değiştirme sürecinde (kooperatiften anonim şirkete) Hazine Müsteşarlığınca kooperatif ortak sayısının azaltılması yönünde talimatlar verdiğini, Hazine Müsteşarlığı'nın bu talimatı üzerine 27/04/2016 tarihli yönetim kurulu kararının 8/A fıkrası uyarınca mevcut ortakların bu
 kapsamda davacı şirketin sermaye payının geçmiş yıl zararlarına mahsup edilerek sıfırlanmasına karar verildiğini, 29/04/2016 tarihinde davacı şirkete yazılı bildirimde bulunularak kooperatifin mali bünyesinin güçlendirilmesi için Hazine Müsteşarlığı'nın talimatı doğrultusunda davacı şirkette dahil yüksek paya sahip ortakların sermaye paylarının kooperatifin geçmiş yıl zararlarına mahsup edilmek üzere sıfıra indirildiği ve davacı şirketin mevcut sermayesinin sıfır (0) olduğunun belirtildiğini, ayrıca yeniden pay alması için davette bulunulduğunu, Hazine Müsteşarlığı'nın ilgili yazısı ile müvekkili kooperatifin kapalı kooperatiften açık kooperatife dönüştürüldüğünü, yani kooperatif üyeleri dışındaki 3'üncü kişilere de sigorta poliçesi yapılması imkanı getirildiğini, bu nedenle artık her sigorta poliçesi düzenlettirenin kooperatife ortak alınmaması gerektiğinin belirtildiğini, müvekkili kooperatifin açık kooperatife dönüştükten sonra 01/07/2016 tarihinden sonra yeni ortak kaydı yapılmadığını, Hazine Müsteşarlığının görüş ve talimatlarının müvekkili kooperatif açısından bağlayıcı olduğunu, sermaye payı ve aktif poliçesi bulunmayan diğer ortaklar gibi davacı şirketinde ortaklığının son
@@ -59,6 +63,8 @@ kararına gerek olmaksızın Kanununu 38.maddesi ve ana sözleşme çerçevesind
 
 ## İstanbul BAM 45. HD 2022/838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786149100)
+
 Davalı vekili cevap dilekçesinde özetle; davacının kooperatif üyesi olmadığını, kooperatifçe tanınmadığını ve fiilen de hiç görülmediğini, üye olsaydı dahi iddia edilen tarihlere göre kooperatif ile üye arasındaki alacak ilişkilerinin TTK gereği 5 yıllık zaman aşımına tabi bulunduğundan zaman aşımına uğrayacağını, bu nedenle zamanaşımı itirazında bulunduklarını, davacının dava konusu ettiği A-6 nolu daire hakkında şimdilik 3 kişiye daha ... tarafından sahte belgelerle verilmiş gibi evrak düzenlendiğini, kooperatif dairelerinin tapusunun bulunmadığını, kooperatifin gerçek üyelerinin listesinin 2004 yılında Kadıköy 1.
 
 …
@@ -79,6 +85,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'
 
 ## İstanbul BAM 45. HD 2022/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785081100)
+
 Dava, kooperatif üyelinden kaynaklanan genel kurul kararlarına istinaden proje, imar, iskan, harç, arsa alımı tevhid, proje imar iskan harçları ve tapu giderleri alacağından kaynaklanan itirazın iptali istemine ilişkindir.
 
 …
@@ -88,6 +96,8 @@ Dosya kapsamına göre davalının, kooperatif yönetim kurulunun 11.03.2008 tar
 Maddesi ile; tasfiye halinde olan Kooperatif ile ilgili işlemlerin tamamlanabilmesi için imar izni, kat irtifakı arsa tevhidlerinin yapılması, belediye ruhsat işlemlerin yürütülmesi satışı gerçekleşen belediyeden alınan arsayla tevhidi yapılan arsanın 71.892 TL+6.600 TL 'nin ödenerek tek parsel olarak tapusunun alınarak proje çalışmalarının devamı ve ifraz terkin kat irtifası ve kat mülkiyetinin kurulması, site planın hazırlanması ve tapuya tescili konularında yönetim kurulu başkanının konuşma yaptığı, arsa tevhidleri için 78.492 TL ihtiyaç olduğu, bu nedenle ortaklardan hisse başı 1000 TL toplanması gerektiği, 1000 TL'nin 10/04/2016 tarihinden başlamak üzere 20/04/2016 tarihe kadar ödenmesi hususunda yapılan oylamanın oy birligi ile kabul edildiği, Gündemin 4.
 
 ## İstanbul BAM 45. HD 2022/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786520800)
 
 Dava, yapı denetim hizmet sözleşmesinden kaynaklanan inşaatın süresi içerisinde bitirilememesi nedeniyle ilave hizmet bedeli istemine ilişkindir.
 
@@ -101,6 +111,8 @@ Nitekim yukarıda açıklandığı üzere davacının, bir kısım alacaklarına
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı tarafın istinaf talebinin varılan sonuç itibariyle bu aşamada incelemeye yer olmadığına, 2-İstinaf eden davalıların istinaf başvurularının KABULÜ ile İstanbul 14. Asliye Ticaret Mahkemesi'nin 2017/896 E. 2021/256 K. Sayılı 25/03/2021 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755932400)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesi; 11/10/2016 tarih, 2014/1344 E. 2016/633 K.
 
@@ -117,6 +129,8 @@ Noterliğinin 20.06.2008 tarih ve ... yevmiye nolu ihtarnamesi ile 30.06.2008 ta
 İptal davası açma süresinin başlaması için, kararın ortağa usulüne uygun tebliği zorunludur. Ortağın ihraç kararını haricen öğrenmesi sonuca etkili değildir. Kooperatiften çıkan veya çıkarılan ortaklarla hesaplaşma, 1163 sayılı kooperatifler kanunun 17 maddesinde, " Kooperatiften çıkan veya çıkarılan ortakların kendilerinin yahut mirasçılarının kooperatif varlığı üzerinde haklan olup olmadığı ve bu hakların nelerden İbaret bulunduğu ana sözleşmede gösterilir. Bu haklar, yedek akçeler hariç olmak üzere, ortağın ayrıldığı yıl bilançosuna göre hesaplanır. Kooperatifin mevcudiyetini tehlikeye düşürecek nitelikteki İade ve ödemeler, ana sözleşmede daha kısa bir süre tespit edilmiş olsa bile genel kurulca üç yılı aşmamak üzere geciktirilebilir. Bu durumda kooperatifin muhik bir tazminat isteme hakkı saklıdır. Çıkan veya çıkardan ortaklar ile mirasçılarının alacak ve hakları bunları isteyebilecekleri günden başlayarak beş yıl geçmekle zamanaşımına uğrar," Şeklinde düzenlenmiştir.
 
 ## İstanbul BAM 17. HD 2022/505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753763300)
 
 Dava, kooperatif üyeliğinden ihraç kararına İlişkin yönetim kurulu kararının iptali istemine ilişkindir.
 

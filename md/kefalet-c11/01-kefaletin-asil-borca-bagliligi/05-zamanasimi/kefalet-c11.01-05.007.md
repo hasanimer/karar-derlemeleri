@@ -30,6 +30,8 @@ bir düzenlemeye yer verildiği, kefilin sorumlu tutulabileceği on yıllık sü
 
 ## İstanbul BAM 45. HD 2021/661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671600500)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " davalının zaman aşımı definin Ticaret Kanunun 1268 mad. BK 133/1 ve 135/2 mad. uyarınca reddine karar verilmiştir.
 
 …
@@ -53,6 +55,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurus
 
 ## İstanbul BAM 8. HD 2021/660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648127700)
+
 Bu durumda, dava tarihi olan 24/06/2015 tarihi itibariyle uzamış zamanaşımı süresi dolmuş ise de 10 yıllık genel zamanaşımı süresinin dolmadığı belirgin olduğundan, görülmekte olan dava bakımından 2 yıllık kısa zaman aşımı süresinin ne zaman başladığı ve dolayısı ile de 10 yıllık genel zaman aşımı süresinde açılan dava bakımından kısa süreli zaman aşımı süresinin geçirilip geçirilmediği tespit edilmelidir.Davacı tarafından, davalı sigorta şirketine yapılan 21/02/2014 günlü başvuru sonucunda kendisine ibraname karşılığında, 26/05/2015 tarihinde 3.391,66-TL ödeme yapılmış, davacı ise bu ödemenin zararını karşılamadığını ve yetersiz kaldığını ileri sürerek görülmekte olan davayı 24/06/2015 tarihinde açmıştır.Bu durumda yukarıda açıklanan yasal düzenlemeler gözetildiğinde, davalı sigorta şirketine yapılan başvuru tarihi itibariyle 8 yıllık zamanaşımı süresinin dolmadığı açıktır.
 Her ne kadar ödeme tarihi olan 26/05/2015 tarihi itibariyle 8 yıllık zamanaşımı süresi dolmuş ise de dava tarihinde yürürlükte bulunan 6098 sayılı TBK'nun Zamanaşımının Kesilmesi Başlıklı 154/1 maddesinde "Borçlu borcu ikrar etmişse, özellikle faiz ödemiş veya kısmen ifada bulunmuşsa ya da rehin veya rehin vermiş veya kefil göstermişse" zamanaşımının kesileceği açıklanmıştır.(Benzer düzenleme mülga 818 sayılı Borçlar Kanunu'nun 133.maddesinde de mevcuttur).Borçlunun borcu ikrar etmesi demek, borçlunun borçlu olduğunu gösterir bir irade açıklaması anlamını taşır ve bu irade açıklaması örtülü olarak da yapılabilir.
 
@@ -64,6 +68,8 @@ HÜKÜM: Gerekçe uyarınca;1-Usul ve yasaya uygun olan ve yukarıdaki başlıkt
 …
 
 ## İstanbul BAM 14. HD 2021/560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652610100)
 
 Dosya içerisindeki bilirkişi raporunda davacı tarafından takip ve dava konusu yapılan faturaların davalı ticari defterlerinde yer aldığı, davacının bu faturalar karşılığı 31.12.2015 tarihi itibariyle 26.025 Euro karşılığı olan 73.408,72 TL borçlu gözüktüğü, davacının 24.150 Euro alacak bakiyesini takip ve alacak konusu yaptığı, davalının ...21,..28,...83.nolu konşimento konusu taşımaların navlun ücretinden sorumlu olduğunu bildirmişlerdir. Söz konusu raporda davalının, dava dışı ...
 Ltd. ile arasındaki sözleşme gereğince davaya konu edilen alacağın ödeneceğini belirterek dava dışı ... firmasına yapılan ödemelerle fatura bedellerinin ödendiğini beyan etmiş ise de söz konusu ödemelerin davalı ticari defterlerinde dört farklı tarihte olmak üzere toplamda 16.000 USD olarak yapıldığı ve söz konusu ödemelerin davacı hesabına davalı tarafından borç kaydedildiğine ilişkin herhangi bir tespite rastlanmadığı belirtilmiştir.Dava, deniz taşımacılığından kaynaklı navlun alacağının tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkin olup, 24.11.2014 tarihli ve 17329 numaralı 19.575 Euro bedelli fatura, 24.11.2014 tarihli ve ... numaralı 4.550 Euro bedelli fatura ve 29.11.2014 tarihli 17644 numaralı 25 Euro bedelli faturalar takibe konu edilmiştir.
@@ -79,6 +85,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1.madde
 
 ## İstanbul BAM 19. HD 2020/1846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615929400)
+
 Dairemizce TBK’nun 598. maddesi ile getirilen 10 yıllık sürenin bir zamanaşımı süresi olmadığı, dolayısıyla kesilmesinin veya durmasının söz konusu olamayacağı, 10 yıllık sürenin gerçekleşmesi ile birlikte kefilin yükümlülüğünün kendiliğinden yasa gereği ortadan kalkacağı, hakimin bu süreyi re’sen gözeteceği, sözleşme tarihi olan 05.04.2000’den itibaren kefilin kefalet akdinden dolayı sorumlu olacağı 10 yıllık sürenin sona erdiği, bu sebeple ilk derece mahkemesinin 10 yıllık süreyi esas alarak davayı reddetmesinin yerinde olduğu, ancak bu sürenin zamanaşımı süresi olmayıp, kefilin borçtan sorumlu tutulabileceği süre olduğu gerekçesiyle davacının istinaf taleplerinin reddine ve şahsi kefile karşı 10 yıllık sürenin geçmiş olması nedeniyle davanın reddine yönelik dairemizce kurulan hüküm temyiz incelemesi sonucu bozulmuştur. Yargıtay bozma ilamında, "....05.04.2000 tarihli İşbirliği Sözleşmesi davalı ... tarafından adi kefil olarak imzalanmıştır. Sözleşmenin imzalandığı tarihte yürürlükte bulunan 818 sayılı Borçlar Kanunu’nda gerçek kişi kefillerin kefaletlerinden sorumlu olacakları süre yönünden bir zaman sınırlaması öngörülmemiştir.
 Ancak 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu’nun 598. maddesinin üçüncü fıkrası ile gerçek kişilerin kefaletinin kefalet tarihini takip eden 10 yılın sonunda kendiliğinden sona ereceği düzenlenmiştir. Yine 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 5. maddesinin ikinci fıkrasında, Türk Borçlar Kanunu ile hak düşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olduğunda başlangıç tarihi itibariyle bu süre dolmuşsa, hak sahiplerinin Türk Borçlar Kanununun yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanacakları, ancak, bu ek sürenin, Türk Borçlar Kanununda öngörülen süreden daha uzun olamayacağı öngörülmüştür. Somut olayda davalının 05.04.2000 tarihli adi kefaletinin üzerinden 10 yıl geçmekle 05.04.2010 tarihinde kefaleti kendiliğinden sona ermiş ise de, 6101 sayılı Yürürlük Kanunu gereğince 01.07.2012 tarihinden itibaren 01.07.2013 tarihine kadar kefalet sorumluluğu uzatılmıştır.
 
@@ -87,6 +95,8 @@ Ancak 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanu
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacının istinaf talebinin KISMEN KABULÜNE, İstanbul 7. Asliye Ticaret Mahkemesinin 21/12/2016 tarihli, 2014/1152 Esas, 2016/872 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2019/331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487421900)
 
 Dava, genel kredi sözleşmelerine kefaletten kaynaklanan alacağın tahsili amacıyla açılmış alacak davasıdır.
 
@@ -103,6 +113,8 @@ Davanın 13/05/2015 tarihinde açıldığı, buna göre ek sürenin geçmesinden
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471494600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ticaret kredi borçlusu davalı ... Tekstil Dış Tic. Ltd.
 

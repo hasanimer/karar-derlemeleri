@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119184600)
+
 09/10/2015 tarihinden sonra kullandırılan ve kat ihtarına konu edilen 4 adet kredi için müvekkilinin imzasının bulunmaması nedeniyle müvekkilinin sorumluluğu bulunmadığı gibi müvekkilinin eşinin usulüne uygun olarak alınan yazılı bir rızasının bulunmaması nedeniyle kefalet sözleşmesi geçersiz kabul edilmesi gerekirken yanılgılı bir değerlendirme ile davanın reddine karar verilmesinin hukuka aykırı olduğunu, Müvekkilinin eşinden alınmış olan yazılı rıza yalnızca 900.000 TL'ye (faizlerle birlikte 1.137.106 TL) dair olduğunu, müvekkilinin kefil olduğu kısım dışında yapılan limit arttırım işlemlerinde müvekkilinin imzası ve eşinin yazılı rızasının olmadığını, bilinmelidir ki müvekkilinin kefil olduğu miktar ve müvekkilinin eşinin yazılı olarak rıza gösterdiği miktar üzerine çok fazla limit arttırımında bulunulmuş ve ilgili krediyle kefilliğin niteliği değiştiğini, hatta bu kefilliğin sorumluluk alanına ticari kredi niteliğinde olmayan krediler de dahil edildiğini, davalı bankanın 1.137.106 TL kefilliğinin geçerlilik şartının sağlanması için hazırladığı yazılı rıza beyanında dahi "aşağıda belirtilen tutar ile sınırlı olmak üzere anılan borçlu ile beraber müteselsil kefil olmasına rızam
 olduğunu kabul ve beyan ederim" durumu, usul ve esas yönünden gözler önüne açıkça sermektedir. İşbu huzurdaki dava ve yukarıda yazılan beyanları için emsal niteliğinde olan İSTANBUL BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİNİN 15.01.2021 tarihli 2018/544 E. 2021/54 K. Sayılı ilamında "....Davacı ...'ın 30.10.2012 Tarihli limit artırımına ilişkin sözleşmede eş rızası olmadığından geçersiz ise de; 818 sayılı Kanun'un yürürlükte olduğu tarihte tanzim edilen genel kredi sözleşmesindeki kefaleti geçerlidir. " kararı ile eş rızasının hem ilk kefillik kısmında hem de limit arttırma gibi durumlarda aranması gerektiğine açıklık getirdiğini, Tüm bu durumlar aşikarken davalı bankanın hala müvekkilinin kefaletinin devam ettiğini savunması ne kadar kötü niyetli olduğunun ispatı olduğunu, Gerekçeli kararının "gerekçe" ve "hüküm" kısmı birbiriyle çeliştiğini, Eldeki davada, dava dilekçesinin konu ve netice-i talep kısmından da açıkça anlaşılacağı üzere, iddia ve taleplerinin;
 
@@ -33,6 +35,8 @@ Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadık
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 19. Asliye Ticaret Mahkemesinin 23/09/2021 Tarih ve 2020/44 Esas- 2021/673 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123609900)
 
 Davacı vekili istinaf dilekçesinde özetle; ilk derece mahkemesi kararının hatalı olduğunu, taraflar arasındaki Kefalet sözleşmesinin 2.8. Maddesinde yer alan hükümlere göre kefillerin de depo bedelinden sorumlu olduklarını, yıllık kredi için uygulanan % 29 ile % 34 temerrüt faiz oranları bulunsa da TTK'nın 8. maddesine ve Tebliğ hükümlerine göre kredi sözleşmesinde faiz oranlarının serbestçe belirlenebileceğini, bu durumda TCMB'ye gönderilen en yüksek kredi faiz oranı % 36 ile bunun % 100 fazlası olan % 72 oranının temerrüt faizi olarak kabulü gerektiğini, bu oran dikkate alındığında davanın tam kabulü gerektiğini ileri sürmüştür.
 
@@ -48,6 +52,8 @@ Bu durumda, mahkemece, davacı tarafından asıl borçluya yapılan tebligat ile
 
 ## İstanbul BAM 13. HD 2024/1772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084628400)
+
 Dava, genel kredi sözleşmesinden kaynaklı alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptaline ilişkindir.
 
 …
@@ -61,6 +67,8 @@ Göre %46,80 olarak banka hesaplamasının usule uygun olduğu, takipteki alacak
 
 ## İstanbul BAM 13. HD 2024/1482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072557000)
+
 Bu haliyle dava konusu kefalet sözleşmesinin geçerli bir kefalet sözleşmesi olduğundan bahsedilemeyecektir. Az yukarıda ayrıntılı olarak açıklandığı üzere dosyadaki delil durumu, mukayese imzaları ile uyuşmazlık konusu imza arasında gözle görülür farklılıklar dikkate alındığında yeniden bilirkişi incelemesi yaptırılmasının, kefalet sözleşmesi geçerlilik koşullarını taşımadığından ve eş rıza belgesindeki imzanın davalı eşine ait olup olmadığı hususunın ceza yargılamasının konusu olmadığından ceza yargılamasının bekletici mesele yapılmasının iş bu davanın sonucunu etkilemeyeceği, usulüne uygun eş rızasının alınması ve kefalet sözleşmesinin geçerli olması halinde ceza yargılamasındaki davalının kefalet sözleşmesindeki imzasının sonradan ve hile ile alındığı savunmasının gerçekliğinin tespiti yönünden ceza yargılamasının sonucunun beklenmesi gerektiği, ancak bu haliyle kefalet sözleşmesi geçerli olmadığından ceza yargılamasının iş bu davanın sonucuna etkisinin bulunmadığı anlaşılmakkla, Mahkemece istinaf sebebi olarak gösterilen bu taleplerin ve davanın reddine karar verilmesi isabetli olup, davacı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 …
@@ -68,6 +76,8 @@ Bu haliyle dava konusu kefalet sözleşmesinin geçerli bir kefalet sözleşmesi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024655700)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından davalıya gönderilen ihtara cevap verdiklerini, bahse konu kefalet sözleşmesinin eski tarihli olduğunu, Türk Borçlar Kanunu gereği on yıllık zaman aşımı süresinin dolması ile sona erdiğini, davalının kefil olduğu kredi borçlu ... tarafından tamamen ödenerek kapatıldığını, ihtara konu borçlara kefil olunmadığını, davalının evli olup kefalet sözleşmesine eşinin yazılı onayının bulunmadığını, kefalet sözleşmesinin geçerli olmadığını, davanın reddini, davacının %20'den aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesini talep etmiştir.
 
@@ -91,6 +101,8 @@ Yine davacının kefalet sözleşmesi tanzim tarihinde evli olduğu, 6098 sayıl
 
 ## Adana BAM 9. HD 2024/745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033966800)
+
 Davacı vekili dava dilekçesinde özetle; Davalı hakkında .... İcra Müdürlüğü'nün ... Esas numarası ile icra tabi başlatılmış olduğunu, davalının takibe, borca, faize ve tüm ferilerine itirazda bulunduğunu ve icra takibinin durdurulduğunu, davalının icra takibine yapmış olduğu itirazın yersiz olduğunu, davalının ...
 
 …
@@ -107,6 +119,8 @@ Dava; kredi alacağı için girişilen ilamsız icra takibine vaki itirazın ipt
 
 ## İstanbul BAM 43. HD 2024/548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035309400)
+
 Dosya kapsamına alınan 21.03.2019 tarihli bankacı bilirkişi ek raporunda, davacı tarafın borçlu cari hesapların hangi kredi sözleşmesine bağlı olduğunun ve tarihlerinin yazılı olmadığı, borçlu cari hesapların 19.07.2012 tarihli kredi sözleşmesine göre kullandırılması halinde ...'nun imzaladığı kefalet sözleşmesinin tarihinin 19.07.2012 olması ancak eşi ... rıza verdiği tarihin 20.07.2012 olması sebebiyle kefalet sözleşmesinin TBK'nın 584.maddesine göre geçersiz olacağı, borçlu cari hesapların, ticari kredilerde eş rızasının şart olmasının kaldırıldığı 28.03.2013 tarihinden sonra imzalanan bir kredi sözleşmesine göre kullandırılması halinde ...'nun imzaladığı kefalet sözleşmesinin eş rızası gerekmeksizin geçerli olacağı ve davalıların kefalet sorumluluğunun devam edeceği belirtilmiştir.Davacı vekili dava konusu kredi borcunun 19.07.2012 tarihli sözleşmeye dayandığını, diğer tarihsiz olduğu belirtilen kredi sözleşmesinin 19.07.2012 tarihli kredi sözleşmesinin devamı olarak imzalandığını, imzalanan genel nakdi kredi sözleşmesinin, diğer kefillerin limit arttırım talebi neticesinde imzalandığını beyan etmiş; ek bilirkişi rapora karşı beyan dilekçesinde ise tarihsiz sözleşmelerin
 06.2009 ve 09.2009 tarihli olup, bu hususun genel nakdi ve gayri nakdi kredi sözleşmesinin düzenlenmesine ilişkin esaslar bölümünde açıkça belirtildiğini beyan etmiştir .Hükme esas alınan 29.11.2019 tarihli bankacı bilirkişi raporunda ise ön bilgi formuna göre TBK'nun yürürlüğe girdikten sonra imzalanan 30.12.2012, 19.12.2014 ve 15.12.2015 tarihli Genel Kredi Sözleşmesinden önce taraflar arasında ön bilgi formu imzalanıp sözleşme içeriğinin tetkiki için sözleşmelerin bir sureti kredi lehtarına ve kefillerine 19.07.2012, 12.07.2012 ve tarihsiz 2 adet sözleşme sunulduğu, davalılarca sözleşme akdinden önce sözleşme içeriğini tetkik etme olanağı sağlanmış olduğu için sözleşme içeriğinin davalı yanca kabul edilmiş olması üzerine sözleşme akdinin kurulduğu, davalı kefillerin sözleşmelerde kefalet imzaları bulunduğu için kredilerin hangi sözleşme kapsamında kullandırıldığı yönünde bir ayrıştırma yapılmasına gerek bulunmadığı, davalıların her sözleşme kapsamında kullandırılan kredilerden müteselsilen sorumlu oldukları belirtilmiştir.Somut olayda, dosyaya sunulan banka kayıtları üzerinde bilirkişi incelemesi yaptırılmışsa da hükme esas alınan bilirkişi raporunda davalı tarafın savunmaları
 üzerinde yeterince durulmamıştır.
@@ -116,6 +130,8 @@ Ayrıca davacı tarafça, tarihsiz kredi sözleşmelerinin hangi tarihli olduğu
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2024/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995923400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin.............. arasında imzalanan ticari nitelikli nakdi kredi sözleşmesine kefil olduğunu, davalı bankanın akdedilen kredi sözleşmesi hükümlerinin ihlal edildiği gerekçesiyle ........... tarihinde borçlu ...'ın kredi hesabını kat ettiğini, müteselsil kefil olduğu gerekçesiyle müvekkiline ..........
 
@@ -134,6 +150,8 @@ anlaşıldığından davalı vekilinin istinaf başvurusunun esastan reddine kar
 
 ## Ankara BAM 21. HD 2023/1551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965803600)
+
 İlk derece mahkemesince duruşma açılarak yapılan inceleme sonunda; İİK'nın 265. Maddesi gereği ihtiyati hacze itiraz isteminde; aleyhine ihtiyati haciz kararı verilen borçlu ...'nin ihtiyati haciz kararına dayanak olan kredi sözleşmesinde, müteselsil kefil olduğu, bu sebeple kefaletinden dolayı borçtan sorumlu olduğu, alacağın varlığı yönünden yaklaşık ispat için yeterli delil bulunduğundan onun yönünden itirazın reddine, borçlu ... yönünden ise, borçlu vekilinin de kabulünde olduğu üzere ihtiyati haciz kararı uygulanmadığından, İİK.'nun 261/1. uyarınca karar kendiliğinden kalktığından, bu borçlu yönünden karar verilmesine yer olmadığına, borçlu ... yönünden ise, borçlunun murisi ...
 
 …
@@ -146,6 +164,8 @@ Maddesi gereği eş rızası da aranmayacağından, adı geçenin kefaletinin ş
 İstinafa başvuran ihtiyati hacze itiraz eden ... vekilinin istinaf başvuru sebeplerinin Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/1397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937405900)
 
 Davalı vekili dosyaya sunduğu cevap dilekçesinde özetle; müvekkiline gönderilen tebligatın müvekkilinin o adresten taşınmış olmasına ve iade edilmesine rağmen mernis şerhli olarak gönderildiğini ve tebliğ edildiğini, yapılan tebligatın usulsüz olduğunu, TTK'nun m.5/A hükmü uyarınca ticari uyuşmazlıklarda arabuluculuğa başvuru yapılması zorunlu hale getirilerek dava şartı olarak düzenlendiğini, davacı tarafından arabuluculuk başvurusu yapıldığına dair hukuk uyuşmazlıklarında dava şartı arabuluculuk son tutanağının dosyaya sunulduğunu ancak müvekkilinin toplantıya davet edilmediğini, toplantıdan haberdar olmadığını, davacı tarafından müvekkilimiz hakkında ikame edilen icra takibine dayanak edilen kredi sözleşmesinde asıl borçlunun ...
 
@@ -164,6 +184,8 @@ yayımlandığı" gerekçesi ile eş rızası bulunmadığından bahisle kefalet
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 03/05/2023 tarih ve 2022/631 E - 2023/318 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/1025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948471300)
 
 Bu sebepledir ki; genelde geçici hukuki korumalara, karar verilirken haksız olma ihtimalide dikkate alınarak talepte bulunandan teminat alınması öngörülmüştür.İİK 72. maddesi gereğince ihtiyati talep eden geçici hukuki koruma kararlarının genel olarak düzenlendiği HMK hükümleri uyarınca ihtiyati tedbir kararı verilebilmesinin koşulları kapsamında haklığının yaklaşık olarak ispat etmek zorundadır.6102 sayılı TTK'nın 702/2. maddesinde düzenlenen “aval veren kişinin teminat altına aldığı borç şekle ait noksandan başka bir sebepten dolayı batıl olsa da aval verenin taahhüdü geçerlidir” düzenlemesi mevcuttur.Dairemizin 2022/1174 E-2022/874 K. sayılı ilamı ile menfi tespit davalarında genel kuralın aksine senede dayalı borç ilişkilerinde ispat yükünün senet borçlusunda olduğu, dava konusu bonolarda ihtiyati tedbir isteyen ...'ın avalist, aleyhine ihtiyati tedbir istenen davalının ise lehtar konumunda olduğu, alacaklı banka ile imzalanan kredi sözleşmesine verilen kefalet ve ipoteğin geçerli olmadığı iddiası, ihtiyati tedbir isteyen davacı hakkında kefil sıfatıyla değil avalist olarak talepte bulunulmuş olması karşısında, ihtiyati tedbire konu edilen "İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı dosyası ve bu dosyadan yazılan talimatla açılan Büyükçekmece ... İcra Müdürlüğü'nün ... talimat sayılı dosyasında sorumluluğun kaynağının kambiyo ilişkisi olması nedeniyle yerinde yerinde olmadığı gerekçesiyle ihtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun ve ihtiyati tedbire itirazın kabulü ile ihtiyati tedbirin kaldırılmasına karar verilmiştir.Bu kaldırma kararından sonra ilk derece mahkemesince yapılan yargılama sırasında ATK'dan alınan rapora göre eş muvafakatindeki imzanın kefilin eşi ... ait olmadığı görüşü bildirilmesi üzerine davacılar vekilince yeniden ihtiyati tedbir talebinde bulunması üzerine mahkemece istinaf incelemesine konu ihtiyati tedbir talebinin reddine karar verildiği görülmüştür.Menfi tespit davalarında genel kuralın aksine senede dayalı borç ilişkilerinde ispat yükü senet borçlusundadır.

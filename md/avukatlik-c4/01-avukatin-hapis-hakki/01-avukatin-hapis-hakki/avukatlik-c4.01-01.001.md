@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2021/3204 E., 2021/3136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688657200)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; Sivas Barosu'na kayıtlı avukat olan davacının, müvekkili olan şikayeti hakkında … Aile Mahkemesi tarafından hükmedilen 1.410,00 TL tedbir nafakasını tahsil ederek avukatlıktan doğan alacağına mahsup etmesi eylemiyle Avukatlık Kanunu'nun 34. ve 134. maddeleri ile Türkiye Barolar Birliği Meslek Kurallarının 3. ve 4. maddelerine aykırı davrandığı sonucuna varıldığından, davacının Avukatlık Kanunu'nun 135. maddesinin birinci fıkrası uyarınca uyarı cezasıyla cezalandıırlmasına ilişkin kararında hukuka aykırılık görülmediği sonucuna varılmıştır.
@@ -42,6 +44,8 @@ olanağının bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 8. D. 2016/13906 E., 2020/4458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623071200)
+
 Bu durumda, şikayet tarihi itibarıyla şikayetli avukatların yasal hapis hakkı kapsamında kalan tutar henüz belli olmadığından ve bu hususun ancak adli yargıda karşılıklı açılan davalar neticesinde açıklığa kavuşturulduğu görüldüğünden, avukatların müşteki şirketten olan vekalet ücreti alacaklarına mahsuben icra takip dosyalarından tahsil ettikleri tutarlar üzerinde yasal hapis hakkı uygulayarak söz konusu tutarları uhdelerinde tutmaları sebebiyle kovuşturma izni verilmemesi işleminde hukuka aykırılık bulunmadığı, dolayısıyla bu kısım yönünden Mahkeme kararının onanması gerektiği düşünülmektedir.
 
 Diğer taraftan, toplam 116.808,00 TL alacağın tahsili için başlatılan ... İcra Müdürlüğü'nün 2010/10217 esas sayılı icra takibinde davacı iş sahibinin onayı ve bilgisi olmaksızın 07/05/2010 tarihli protokol ile toplam alacağın 85.000,00 TL'si üzerinden tarafların sulh olmaları iddiası yönünden ise, avukatın üstlendiği işlerin durumu ve olası sonuçları hakkında müvekkilini bilgilendirme zorunluluğunun bulunduğu, bir haktan vazgeçme anlamındaki işlemlerinden dolayı müvekkilinin yazılı muvafakatinin alınmasının zorunlu olduğu, bu hususun avukatın takip ettiği işi özenle ifa etme ve hesap verme yükümlülüğü kapsamında kaldığı, bu nedenle görevin ihmali sonucunu doğurabilecek söz konusu işlem sebebiyle kovuşturma izni verilmesi gerekirken, aksi yönde tesis edilen işlemin hukuka aykırı olduğu, bu nedenle davanın reddine ilişkin İdare Mahkemesi kararının bu kısım yönünden bozulması gerektiği düşünülmektedir.
@@ -51,6 +55,8 @@ Diğer taraftan, toplam 116.808,00 TL alacağın tahsili için başlatılan ... 
 İdare Mahkemesince verilen karar ve dayandığı gerekçe usul ve kanuna uygun olup, bozulmasını gerektiren bir neden bulunmadığından, temyiz isteminin reddi ile anılan kararın onanmasına ve temyiz giderlerinin istemde bulunan üzerinde bırakılmasına …
 
 ## Yargıtay HGK 2019/1052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570945800)
 
 Davalı, davanın öncelikle zamanaşımı, kabul edilmediği takdirde ise esastan reddini dilemiştir.
 
@@ -119,6 +125,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184410400)
+
 Davacı vekili; müvekkilinin noterlik görevine başlamadan önce davalıların vekili olduğunu, avukatlık mesleğinden noterlik mesleğine geçiş yaparken tüm dosyalarına dava dışı Avukat ..'i yetkilendirerek davalardaki hukuki hizmetin aksamadan devamını ve müvekillerinin zarar görmemesini sağladığını, davalıların müvekkiline hiç avukatlık ücreti ödemediklerini, Amasya İcra Dairesinin 2018/346 94... /35073 esas sayılı dosyalardaki 4.000,00 TL kıymet takdiri masrafı dışındaki davalarla ilgili tüm masrafları müvekkiline ödettiklerini, Amasya İcra Dairesinin 2018/24558 esas sayılı dosyasının 27.08.2018 tarihinde infaz olduğunu, dosyadaki 4.106,50 TL'nin müvekkilinin alacağı ücret alacaklarına mahsup edildiğini, davalıların bu hususta da bilgilendirildiğini, davalıların avukatlık ücreti ödeme yükümlülüğünden kaçınmak için 22.05.2019 tarihli azilname ile müvekkili avukatı ve yetkilendirilen avukat Enes'i haksız olarak azlettiklerini, Amasya İcra Dairesinin 2018/24558 esas sayılı dosyadan tahsil olunan paradan müvekkil alacağı mahsup edildiği için müvekkilinin Amasya Cumhuriyet Başsavcılığı 2020/5095 sayılı dosyası ile şikayet konusu yapıldığını, davalıların şikayetinde haksız olduğunu ve
 bakiye ücret borcunu ödemekle yükümlü olduklarını belirterek şimdilik 10.000,00 TL avukatlık ücreti alacağının faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -136,6 +144,8 @@ Nitekim, Avukatlık Kanunu'nun 34. maddesinde, “Avukatlar, yüklendikleri gör
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2024/5789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116748900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davada el atmanın önlenmesi talebinin kabulüne, ecrimisil talebinin kısmen kabulüne, karşı davanın reddine karar verilmiştir.
 
@@ -155,6 +165,8 @@ davanın reddine karar verilmiş, karara karşı davalı-karşı davacı vekili 
 
 ## Yargıtay 3. HD 2024/4269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109111400)
+
 Temyiz olunan Bölge Adliye Mahkemesi kararında; hukuki ilişkinin ve bu ilişki nedeniyle ortaya çıkan uyuşmazlığa uygulanması gereken hukuk kurallarının doğru şekilde belirlendiği, davalı avukatın sözleşmeye aykırı davranışı neticesinde davacının kişilik hakları ihlal edilmediğinden davacı yararına manevi tazminata hükmedilemeyeceği, 1136 sayılı Kanun'un 166 ncı maddesi uyarınca davalı avukatın hapis hakkını kanunun öngördüğü amaca uygun şekilde ve gereği gibi kullanmadığı, kendisine gönderilen paranın bir kısmını yatırmayarak müvekkilinin adli para cezasının hapis cezasına çevrilmesine neden olduğu, bilirkişi raporunda yapılan hesaplamanın yerinde ve denetime elverişli olduğu anlaşılmakla, davacı ve davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar vermek gerekmiştir.
 
 …
@@ -162,6 +174,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararında; hukuki ilişkinin ve bu ilişk
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109094500)
 
 Davacı vekili; müvekkilinin üçüncü şahıstan temlik aldığı alacağının tahsili için davalı avukata vekalet verdiğini, temlik sözleşmesinde davalı avukatın görevlendirileceğinin ve verilecek ücretinin düzenlendiğini, fakat davalının gerekli özen yükümlülüğüne uymadığını, bu nedenle davalıyı azlettiğini, davalının icra dosyasında tahsil ettiği 10.696,95 TL'yi uhdesinde tuttuğunu ve hesap vermediğini, takip ettiği dosyalar için fazladan 2.500,00 TL masraf aldığını, sözleşme gereği iade etmesi gereken 10.000,00 TL teminat miktarını iade etmediğini, icra dosyalarında sıra cetveline itiraz etmediğini, borçlunun bir kısım taşınmazlarında haciz istemediğini, kıymet takdir raporuna itiraz etmediğini bu şekilde alacağın tahsil edilmesini engellediğini ve kendisini 30.000,00 TL zarara uğrattığını ileri sürerek fazlaya ilişkin haklarını saklı tutarak 53.196,95 TL’nin davalıdan tahsilini istemiştir.
 
@@ -179,6 +193,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 24.05.2017 tarihli ve 2015/19231 E.,
 
 ## Yargıtay 6. HD 2024/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058350900)
+
 İlk derece mahkemesince, haciz sıra cetveline karşı açılan asıl ve birleşen itiraz davalarında, davalı ... ve ... San.
 
 …
@@ -188,6 +204,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, istinaf nedenleriyle
 SONUÇ: Yukarıda açıklanan nedenlerle Bursa Bölge Adliye Mahkemesi 5. Hukuk Dairesi kararına ilişkin asıl davada davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2024/613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016572500)
 
 Davacılar vekili; müvekkillerin avukat olduğunu, bugüne kadar davalıyı hiç görmedikleri gibi telefonla dahi konuşmadıklarını, yalnızca müvekkillerden avukat ...'in davalının ... isimli kardeşiyle tanıştığını, bu kişinin murislerinden intikal eden taşınmazla ilgili kamulaştırmasız el atmadan kaynaklı tazminat davası açılmasını istemesi üzerine, ...'ın kendisi de dahil 10 kişi adına düzenlenmiş 02.04.2013 tarihli vekaletnameleri ofise getirerek bahse konu davanın açılmasını istediğini, sadece ... isimli şahısla görüşülmesi nedeniyle doğal olarak sadece onunla vekalet sözleşmesi imzalandığını, geriye kalan 9 kişi ile herhangi bir sözleşme akdedilemediğini, davalı asilden almış oldukları vekaletnameye istinaden Ankara 1. Asliye Hukuk Mahkemesinin 2015/182 esas ve 2016/402 karar sayılı dosyasını, Ankara 17.
 
@@ -202,6 +220,8 @@ Nitekim, Avukatlık Kanununun 34 üncü maddesinde, “Avukatlar, yüklendikleri
 
 ## Yargıtay 12. HD 2023/6955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973286000)
+
 Otopark, garaj gibi yerleri işletenler ile buraya taşıtını bırakmak isteyenler arasında bir sözleşme kurulması gerekmekte olup, bu sözleşme TBK’nun 561. ve devamında düzenlenen genel saklama sözleşmesi olarak nitelendirilir. Bu sözleşme kapsamında işleten kendisine bırakılan taşıtı özenle saklama edimine karşılık taşıtını bırakanın para ödeme borcu altında olduğu açıktır. Burada değinilmesi gereken bir diğer nokta ise bahsi geçen sözleşmenin kurulması için işletene bırakılan taşıtın mülkiyetinin taşıtı bırakana ait olması gerekmemektedir. Sözleşmenin kurulması için TBK böyle bir zorunluluk getirmemekte, zilyetliğin taşıtı bırakana ait olmasını yeterli görmektedir. (Ahmet M. Kılıçoğlu, Borçlar Hukuku Özel Hükümler, Ankara 2019, s. 627) TBK’da aksine bir düzenleme bulunmamaktadır.
 
 Somut olayda, mahkeme kararı ile el konulan teknenin saklanması için şikayetçi ile ... Bakanlığı arasında genel anlamda saklama sözleşmesinin kurulduğu, ücret ödenmesi konusunda sorumluluğun ... Bakanlığı veya tekne malikinde olup olmadığının işletenin hapis hakkına başvurması açısından sonuç doğurmayacağı, sonuçta sunulan saklama hizmeti nedeni ile bir borcun doğduğu, bu borç ödenmediği takdirde TBK’nun 580. maddesi uyarınca işletenin alacağını almak için hapis hakkının bulunduğu, alacağını saklatılan teknenin paraya çevrilmesi yolu ile alacabileceği, aksinin kabulü halinde TBK’daki düzenlemenin hukuki bir yararının olmayacağı, TBK’da hapis hakkının bahsi geçen sözleşme açısından kullanılması yönünden taşıt maliki ile borçlunun aynı kişiler olması gerektiği yönünde bir düzenlemenin de bulunmadığı anlaşılmakla, şikayetçi vekilinin talebinin kabul edilmesi gerekirken ilk derece mahkemesince yazılı şekilde hüküm tesisi isabetsizdir.
@@ -210,6 +230,8 @@ SONUÇ : Şikayetçinin temyiz isteminin kabulü ile yukarıda yazılı nedenler
 
 ## Yargıtay 5. HD 2023/6592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917901000)
+
 İlk Derece Mahkemesince yargılamada verilmiş olan ara kararın istinafı nedeniyle Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesince istinaf incelemesinden geçtiği ve istinaf başvurusunun esastan incelenerek reddine dair karar verildiği, bu nedenlerle 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un (5235 sayılı Kanun) Ek 1 inci maddesi gereğince, en son verilen 16.09.2021 tarihli nihai karara karşı yapılmış yeni istinaf başvurusunu incelemek yetkisi dosyada ilk istinaf incelemesini yapmış olan Ankara Bölge Adliye Mahkemesi 15.
 
 …
@@ -217,6 +239,8 @@ SONUÇ : Şikayetçinin temyiz isteminin kabulü ile yukarıda yazılı nedenler
 Somut olayda, Sivas 3. Sulh Hukuk Mahkemesinin 19.07.2019 tarihli hapis hakkı talebinin reddine ve konulan ihtiyati tedbirin kaldırılmasına ilişkin ara kararının istinaf edilmesi üzerine, incelemenin Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesince yapılarak, 06.11.2019 Tarihli ve 2019/2662 Esas, 2019/2083 Karar sayılı kararıyla davacılar vekilinin istinaf başvurusunun esastan reddine ilişkin karar verildiği anlaşılmaktadır. Bu durumda uyuşmazlığın Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesince görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 11. HD 2023/6389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010303600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Türkiye’de üretilen kişisel bakım ürünlerinin yurtdışına ihracatını yapmakta olan dava dışı ... Kimya şirketinden 71.030,40 USD tutarındaki, ... AŞ’den ise 56.564,20 USD tutarındaki ürünleri satın aldığını, malların Özbekistan’da belirtilen adrese taşınması konusunda davalı .....Ltd.
 
@@ -239,6 +263,8 @@ Ayrıca mallar yurt dışı edildiğinden, Gaziantep Gümrük Müdürlüğü ant
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009549300)
 
 Davacı vekili; müvekkili ile avukat olan davalı arasında ... 1.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157248200)
+
 Davacı vekili dava dilekçesinde; Samsun ili, Bafra ilçesi, ... köyünde tapulama dışı bırakılan 371 ve 372 No.lu parsellerin 20 yıldan uzun zamandır davasız ve aralıksız olarak müvekkili tarafından kullanıldığını ileri sürerek, zilyetliğinde bulunan 16.200 m2 yerin tapusunun müvekkili adına Türk Medeni Kanun’un 713/1. maddesi hükmüne göre tesciline karar verilmesini talep etmiştir.
 
 …
@@ -36,6 +38,8 @@ Bir yerin imar ve ihya ile kazanılabilmesi için öncelikle taşınmazın orman
 (B) bendinde gösterilen sebeplerle davalı Hazine ile ... vekillerinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen değişik gerekçe ve nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825463200) ⚠ Bedesten künyesindeki karar tarihi (27.09.2022) metindeki hüküm tarihiyle (07.09.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı asıl dava dilekçesinde; Dicle ilçesi Ulubaş köyünde bulunan tespit harici taşınmazda meydana getirmiş olduğu fıstık ağaçlarına Eğil-Dicle karayolunun yapımı sırasında kamulaştırma yapılmaksızın el atıldığını ileri sürerek fıstık ağaçlarının kendisine ait olduğunun tespiti ile fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000TL tazminatın davalı ... Müdürlüğünden tahsiline karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ Davacı asılın temyiz itirazlarının reddi ile direnme kararının ONANMASINA
 
 ## Yargıtay HGK 2018/985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411967600)
+
 Mahkemece çekişmeli taşınmazın adına tescil kararı verilen ... ile ... yönünden kazandırıcı zamanaşımı zilyetliği ile iktisap şartlarının gerçekleştiği kabul edilmek suretiyle hüküm kurulmuş ise de yapılan inceleme ve araştırma hüküm kurmak için yeterli değildir.
 
 …
@@ -73,6 +79,8 @@ SONUÇ: Davacı-karşı davalı Hazine vekilinin temyiz itirazlarının kabulü 
 
 ## Yargıtay HGK 2015/2647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329594200)
+
 Davacı, İncirdere Köyü Köyiçi mevkiinde kaîn, içinde iki katlı ahşap ev, ahır bulunan ve sınırları orman, yol ve taşlık olan ve tapu siciline kayıtlı bulunmayan taşınmazı, 06.08.1990 tarihli harici satış senedi ile aldığından, eklemeli kazandırıcı zamanaşımı iddiasına dayalı olarak tapu siciline tesciline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -87,6 +95,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2013/166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52038500)
+
 Mahkemece çekişmeli parsellerin ifraz edildiği Topallı Köyü 316 sayılı parselinin, Göl mevkii 99 sayılı zeytin parseli ile aynı yer olduğu, 99 sayılı zeytin parselinin 3573 Sayılı Yasa hükümlerine göre tahsis ve tapuya tescil edilmişse de, imar ihya koşullarının hiçbir zaman gerçekleşmediği ve yasal koşulları taşımadığı halde, tahsis işlemi yapıldığı gibi, düzenlenen bilirkişi raporlarıyla veriliş amacına aykırı olarak kullanıldığının da belirlendiği gerekçesiyle, davacı gerçek kişinin davasının reddine, Hazinenin davasının ise kabulüne karar verilmiştir.
 
 …
@@ -94,6 +104,8 @@ Mahkemece çekişmeli parsellerin ifraz edildiği Topallı Köyü 316 sayılı p
 11.06.1958 gün ve 1958/8-7 sayılı İçtihadı Birleştirme Kararı ile "deliceliklerin (yabani zeytinliklerin) para ve emek harcanarak zeytinlik durumuna getirilmesinin imar-ihya sayılacağı kabul edilmişse de, sözü edilen içtihadı birleştirme kararının öncesi orman olmayan, başka bir anlatımla orman sınırları dışındaki taşınmazlar hakkında uygulanma olanağı vardır.
 
 ## Yargıtay HGK 2012/826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77448500)
 
 Mahkemece, taşınmazların orman sayılmayan yerlerden ve davalı kişi yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gerekçesiyle 155 ada 33, 34 ve 39 parseller yönünden davacı Hazinenin davasının tamamen reddine, 155 ada 31 parsel yönünden ise kısmen kabul ve kısmen reddine karar verilmiş ise de, mahkemece, delillerin takdirinde hataya düşülmüştür. Şöyle ki; çekişmeli taşınmazların bulunduğu yörede orman kadastrosu 1966 yılında seri usulüne göre, her hangi bir köy ya da belde sınırı esas alınmadan ve isimleri belirlenen orman bazında yapılıp kesinleşmiştir.
 
@@ -108,6 +120,8 @@ SONUÇ: Davacı Hazine vekilinin temyiz itirazlarının kabulü ile, direnme kar
 
 ## Yargıtay HGK 2009/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77114600)
+
 0 halde; dava konusu taşınmazın orman sayılmayan ve zilyetlikle kazanılabilecek yerlerden olduğunun belirlenmesi halinde, dava konusu taşınmaz ve etrafını gösterir ve ilk defa o yerde grafik ya da fotogrametri yöntemiyle düzenlenen 1/5000 ölçekli arazi kadastro paftasının orijinal fotokopi örneği ile taşınmaza bitişik ya da yakın komşu parsellerin, kadastro tespit tutanak örnekleri ve bu parsellere uygulanan tapu ve vergi kayıtları ilk oluşturulduğu günden itibaren tüm gittileri ile, yine en eski tarihli memleket haritası ve hava fotoğrafları ile dava tarihinden 15 - 20 yıl önce iki ayrı tarihte çekilmiş stereoskopik hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları bulunduğu yerlerden istenerek, bu belgeler Ziraat Fakültelerinin toprak bölümünden mezun olan bir ziraat mühendisi, bir Harita-Kadastro (Jeodezi ve Fotogrametri) mühendisi ile bir yüksek orman mühendisinden oluşturulacak bilirkişi kurulu aracılığıyla, dava konusu taşınmaz ile çevresine uygulanıp bu belgelerde dava konusu yer belirlendikten sonra, hava fotoğrafları ve dayanağı haritalar stereoskop aletiyle ve üç boyutlu olarak incelettirilip taşınmazın niteliğinin bu
 belgelerde ne şekilde görüldüğü, imar-ihya ve zilyetliğin hangi tarihte başlanılıp tamamlandığı belirlenmeli, bu belgeler ile kadastro paftası, pafta düzenlenmemişse dava konusu taşınmazın 23/06/2005 gün ve 9070 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan BÖHHBÜY (Büyük Ölçekli Haritalar ve Harita Bilgileri Üretim Yönetmeliği) hükümlerine göre koordinatlı olarak düzenlenecek haritası hem 1/5000 ve hem de 1/25000 ölçeklerinde eşitlenerek kadastro paftası ile düzenlenen harita, komşu ve yakın komşu taşınmazlar da içine alacak şekilde birbiri üzerine aplike edilmek suretiyle çekişmeli taşınmazın konumu, hava fotoğrafları ile orijinal renkli memleket haritaları üzerinde gösterir biçimde bilirkişi kurulundan ayrıntılı ve bilimsel verileri içerir, topografik ve memleket haritalarından yararlanılarak taşınmazın gerçek eğim durumunu gösterir rapor alınmalı, dava konusu taşınmazın orman sayılmayan yerlerden olması veya kesinleşen orman kadastro sınırları dışında kalması ya da orman ve arazi kadastrosunun yapılıp kesinleştiği tarih ile dava tarihi arasında 20 yıldan fazla süre geçmesi o yerin kişiler adına tescili için yeterli olamayacağından bu şekilde yapılacak inceleme sonucu dava
 konusu yerin:
@@ -118,6 +132,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile, direnme kararının
 
 ## Yargıtay HGK 2005/536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76919800)
+
 Yukarıda mahkemece yapılan orman araştırmasında da ayrıntılı olarak değinildiği gibi, yerel mahkemece ilkelere uygun bir biçimde orman araştırması yapılmış ve taşınmazın orman sayılmayan bir yer olduğu saptanmıştır. Gerek Türk Medeni Kanunu’nun 713.maddesi ve gerekse 3402 sayılı Kadastro Kanunu’nun 14 ve 17.maddesinde; imar ihya ile ve zilyetliğe dayanarak taşınmaz kazanımı için bir yerde orman kadastrosunun geçmiş olması gerektiği kuralı yer almamaktadır.
 
 …
@@ -125,6 +141,8 @@ Yukarıda mahkemece yapılan orman araştırmasında da ayrıntılı olarak değ
 S O N U Ç : Davalı Orman Yönetimi ve Hazine vekillerinin temyiz itirazlarının reddi ile, hükmün yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2005/276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76712700)
 
 Davalı Hazine ve Şekerpınar Belediye Başkanlığı vekilleri davanın reddine karar verilmesini savunmuşlardır.
 
@@ -230,6 +248,8 @@ Yukarıda açıklanan nedenlerle, temyiz olunan İlk Derece Mahkemesi kararını
 
 ## Yargıtay 8. HD 2025/6694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191043300)
+
 Davacı vekili 20.04.2009 tarihli dilekçesinde özetle; davacının Burdur ili Çavdır ilçesi ... mevkindeki Batısı ..., ..., ... tarlaları ve kısmen dere, doğusu ...’e ait tarla ve kısmen dere, kuzeyi kısmen çalılık ve kısmen dere, güneyi ... ve ... tarlası ile çevrili 60.000,00 m² miktarındaki araziyi 40 yılı aşkın süredir zilyet ettiğini, tapulama çalışmalarının 1963 yıllarında geçmesine rağmen davacının zilyetinde bulunan yerlerin tapu dışı bırakıldığını, orman kadastrosunda taşınmazın orman alanı dışında olduğunu, davacının 40 yıldan fazla zaman öncesi söz konusu yeri imar ettiğini ve tarla haline getirdiğini ileri sürerek, Burdur ili Çavdır ilçesi ... mevki 60.000,00 m² (60 dönüm) miktarındaki arazinin davacı adına tapuya tesciline karar verilmesini talep etmiştir.
 
 Davalı Hazine vekili 19.11.2009 havale tarihli cevap dilekçesinde özetle: mevzuat gereğince söz konusu taşınmazın Devletin hüküm ve tasarrufunda bulunan yerlerden olduğunu, özel mülkiyete konu olamayacağını, zilyetliğin tapu ve vergi kaydı ile kazanılamayacağını, taşınmazın Hazine adına kayıt edilmesi gerektiğini, zilyetlikle mülkiyetin şartlarının oluşmadığını ileri sürerek, haksız ve dayanaksız açılan davanın reddine karar verilmesini savunmuştur.
@@ -245,6 +265,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 …
 
 ## Yargıtay 8. HD 2025/5605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203117500)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -265,6 +287,8 @@ Davalı Hazine vekili cevap dilekçesinde özetle; davanın reddi ile taşınmaz
 Temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/5426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203177800)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 

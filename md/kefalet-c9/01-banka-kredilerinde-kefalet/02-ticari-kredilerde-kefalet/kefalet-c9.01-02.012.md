@@ -53,6 +53,8 @@ Taraf vekillerinin istinaf başvurusunun HMK'nın 353/(1)-b.3 maddesi gereğince
 
 ## Adana BAM 9. HD 2026/638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201909200)
+
 Davalı vekili cevap dilekçesinde özetle; kredi sözleşmesinin tüketici kredisi olmayıp ticari kredi olduğunu, tarafların da tacir olması ve işin ticari işletme ile ilgili olarak çekilen kredi sözleşmesine dayandığının sabit olduğu, bu nedenle davanın tüketici mahkemelerinde değil, asliye ticaret mahkemelerinin görevli olduğunu, taraflar arasında imzalanan genel kredi sözleşmesi ile davacının müvekkilinden kullandığı kredinin teminatı olarak banka nezdinde bulunan tüm alacakları, mevduat ve bloke hesapları, emekli olması halinde emekli maaşları üzerinde hapis, mahsup ve takas etme yetkisini, müvekkili bankaya verdiğini, müvekkili bankanın bu yetkiyi kullandığını, bu sebeple davanın reddine karar verilmesini talep etmiştir
 
 …
@@ -68,6 +70,8 @@ Dava, hukuki niteliği itibariyle Bireysel Kredi ve Genel Kredi Sözleşmesine d
 Davalı banka ile davacı arasında 24.10.2014 tarihli bireysel kredi sözleşmesi ve davacının müteselsil kefil sıfatıyla imzaladığı 02.05.2014 tarihli genel kredi sözleşmesinin 11. maddesinde, müşterinin banka nezdindeki mevduat hesabından ihbarda bulunulmadan mahsup yapılabileceğinin düzenlendiği, ayrıca davacının kredi bedelinin emekli maaş hesabı ile diğer tüm hesaplarından ödenmesi için kesinti yapılabilmesine yönünde talimat verdiği görüldüğü, hesap ekstresinden de bu talimata uygun olarak emekli maaş hesabından kesintilerin yapıldığı anlaşılmaktadır. Açıklanan sebeplerle davacı, kredi nedeniyle kredi taksit bedellerinin ifası için emekli maaş hesabından kesinti yapılmasına yönelik yazılı talimat verdiği, davacının emekli hesabından yapılan ticari krediye ilişkin kesintilerin genel kredi sözleşmesi hükümlerine ve davacının emekli hesabından yapılan bireysel krediye ilişkin kesintilerin bireysel kredi sözleşmesi hükümlerine uygun olduğunu anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2026/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209706400)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirket tarafından Ankara 5. İcra Hukuk Mahkemesi'nin 2017/747 esas sayılı dosyasından konkordato talepli dava açıldığını ve ilgili mahkeme tarafından 15/03/2018 tarihli karar ile firmaya İİK 287/2 maddesi gereğince 3 ay konkordato mühleti verildiğini, konkordato komiserliği tarafından İİK 292. maddesi gereği ticaret sicil gazetesinde yapılan 24/04/2018 tarihli ilan ile alacaklıların alacaklarını kaydettirmelerinin istenildiğini, müvekkili banka tarafından Ankara 5. İcra Mahkemesi'nin 2017/747 esas sayılı dosyasına 03/04/2018 tarihli dilekçe ile söz konusu davaya müdahale talebinde bulunulduğunu, 18/04/2018 tarihli dilekçe ile de müvekkili bankanın, davalı şirketin kullandığı kredi nedeniyle ve müşterek borçlu müteselsil kefili olduğu ...
 
@@ -90,6 +94,8 @@ Ticaret Mahkemesinin 2018/593 esasına kaydedildiği, mahkemece yapılan yargıl
 
 ## Ankara BAM 21. HD 2026/598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207566300)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı ... ile davacı banka arasında 20.05.2014 tarihli genel kredi sözleşmesi akdedildiğini, davalı ...'in de bu sözleşmeyi müşterek ve müteselsil kefil sıfatıyla imzaladığını, imzalanan bu sözleşmeye istinaden dava dışı 3. kişi ...’a kullandırılan kredi borçlarının ödenmemesi üzerine borçluya ve kefile gönderilen Beşiktaş 1. Noterliği’nin 09.08.2018 tarihli 52088 yevmiye numaralı ihtarnameye rağmen borcun ödenmemesi nedeniyle başlatılan takibin davalının haksız itirazı üzerine durduğu iddia edilerek itirazın iptali ile takibin devamına, alacağın %20’sinden aşağı olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -110,6 +116,8 @@ Ankara 8. Asliye Ticaret Mahkemesi'nin 06/07/2023 tarih ve 2023/89 Esas 2023/437
 
 ## Ankara BAM 21. HD 2026/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206874900)
+
 Davacı vekili dava dilekçesinde; Müvekkili ...'nin, davalı ..., dava dışı ... ve ...'nin ... İnşaat ve Tic. Ltd.
 
 …
@@ -129,6 +137,8 @@ Bu amaçla dosya kapsamında öncelikle asıl ve birleşen dava dosyalarında da
 Asıl dava Ankara 8.Asliye Ticaret Mahkemesi'nin 2020/656 Esas sayılı dosyası, Birleşen Ankara 14. Asliye Ticaret Mahkemesi'nin 2020/610 Esas sayılı dosyası, Ankara 5. Asliye Ticaret Mahkemesi'nin 2020/629 Esas sayılı dosyası, Ankara 4. Asliye Ticaret Mahkemesi'nin 2020/657 Esas sayılı dosyası, Ankara 8. Asliye Ticaret Mahkemesi'nin 2021/37 Esas sayılı dosyası, Ankara 4. Asliye Ticaret Mahkemesi'nin 2021/154 Esas sayılı dosyası,Ankara 7. Asliye Ticaret Mahkemesi'nin 2021/158 Esas sayılı dosyası,Ankara 10. Asliye Ticaret Mahkemesi'nin 2021/165 Esas sayılı dosyası,Ankara 12. Asliye Ticaret Mahkemesi'nin 2021/186 Esas sayılı dosyası,Ankara 1. Asliye Ticaret Mahkemesi'nin 2021/694 Esas sayılı dosyası davacı taraf vekillerinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208041100)
 
 Davalı cevap dilekçesinde özetle; banka ile davacı şirket arasında kredi sözleşmeler akdedildiği, kredilerin teminatı olarak bir kısım taşınmazların ipotek edildiğini, kredilerin vadelerinde ödenmemesi üzerine hesabın kat edilerek Beyoğlu 48. Noterliği 26/04/2019 tarih ve 60537 yevmiye nolu ihtarnamesinin gönderildiğini, ihtarnameye rağmen kredi borcunun ödenmediğini, ilamsız takip yapılması sonucu şirket yetkilisi ve aynı zamanda kefili ...'in dosyaya icra taahhüdünde bulunduğunu, taahhüde rağmen ödeme yapılmayınca ipoteğin paraya çevrilmesi yolu ile Ankara Gayrimenkul Satış İcra Dairesi 2020/637 Esas sayılı dosyası ile takibe başlandığını, Ankara 5.
 
@@ -200,6 +210,8 @@ Bu durumda mahkemece üç kişiden oluşacak bankacı bilirkişi heyetinden alı
 
 ## Kayseri BAM 6. HD 2025/2234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181491200)
+
 Davalılar ...ve ...vekili cevap dilekçesinde özetle; müvekkillerinin davacı bankaya bu tutarda borcunun bulunmadığını, kefiller açısından Borçlar Kanunu'na göre geçerli kefalet olmadığını, davacı bankanın asıl borçlu ile olan iş ve işlemlerinde, kefillerin durumlarını ağırlaştıran işlemler yaptığını, bu işlemler için müvekkillerinden ve eşlerinden usulüne uygun rıza alınmaması nedeniyle müvekkillerinin borçtan sorumlu tutulamayacağını, hesabın kat edilmediğini, borcun muaccel hale gelmediğini, davacı tarafından dava dilekçesinde dile getirildiği üzere, asıl borçlu şirket tarafından 4 adet GKS imzalandığını, her bir kredinin borcunun, yeni çekilen kredi tutarından kapatıldığını, dolayısıyla GKS'lere konu borcun sona erdiğini, alacaklının bildirim yükümlülüğünü yerine getirmediğini, temerrüt faizi işletilmesi için gerekli şartların oluşmadığını, talep edilen faizin hukuka aykırı olduğunu beyan ederek davanın reddine, davacı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
 …
@@ -216,6 +228,8 @@ kurulmuş olmasının hatalı olduğunu, İlk derece mahkemesince kararını kab
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 03/06/2025 tarih ve 2023/391 E - 2025/523 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalıların istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/2177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186981600)
 
 Davalı ... vekili cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, müvekkilinin davacı tarafa herhangi bir borcunun bulunmamakta olduğunu, kefaletin şartları gerçekleşmediğinden, müvekkilinin sorumluluğundan bahsedilmesinin mümkün olmadığını, davacı tarafça dayanılan, Ankara 18.
 

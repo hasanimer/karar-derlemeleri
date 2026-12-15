@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/6558 E., 2024/2261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081292600)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesinin ... tarih ve E:.., K:... sayılı kararı ile davacı hakkında....
 
 …

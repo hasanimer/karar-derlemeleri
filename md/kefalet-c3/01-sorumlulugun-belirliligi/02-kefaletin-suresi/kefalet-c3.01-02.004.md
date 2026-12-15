@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152145100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 28/06/2022 tarihli, 2021/620 Esas - 2022/495 Karar sayılı kararında;"Dava, genel kredi sözleşmeleri kapsamındaki kefaletin TBK 601. Maddesi kapsamında sonlandırılması talebidir.Uyap üzerinden gönderilen İstanbul Anadolu 2.Asliye Ticaret Mahkemesinin 2018/485 esas sayılı dosyası incelendiğinde; dava dışı asıl borçlu ...
 
 …
@@ -42,6 +44,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Tarafların istinaf başvurusunun 610
 
 ## İzmir BAM 11. HD 2025/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132210500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; taraflar arasında şirket çalışanlarının maaş ödemeleri ile ilgili olarak 02.04.2018 düzenleme tarihli 16.02.2018 tarihinde başlayıp 16.02.2021 tarihine kadar yürürlükte olması kararlaştırılan maaş ödemeleri protokolü imzalandığı, protokol hükmü gereği davacı banka tarafından kuruluşların hesabına 21.06.2018 tarihinde 8.000-TL ödeme yapıldığı, bu tutarın ödenmesi sonrası protokolün olağan bitim tarihinden önce davalıar tarafından ihlali nedeni ile kısmen dahi olsa fiilen sona ermesi halinde tutarın tamamının ödendiği tarihe kadar merkez bankası reeskont faiz oranı üzerinden belirlenecek faizi ile birlikte bankanın ilk yazılı talebinde her hangi bir itiraz ileri sürmeksizin derhal bankaya ödemekle yükümlü olduğu, belirtilerek; tahsilde tekerrür olmamak kaydıyla İzmir 5.
 
 …
@@ -59,6 +63,8 @@ Davalıların istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 madd
 
 ## İstanbul BAM 13. HD 2025/477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143029200)
+
 Söz konusu davada davacı ile birlikte diğer birlik yöneticilerine karşı toplam 4.000.000,00 TL'yi aşan birlik zararının tahsilinin talep edildiğini,Yine davacı tarafın şahsi borç ilişkisi nedeniyle birlik yöneticisi olduğu dönemde birlik adına düzenleyerek keşide ettiği kambiyo senetlerinin ödenememesi nedeniyle birlik aleyhine Çatalca İcra Dairesi'nin ..., ..., ..., ..., ...,..., ... sayılı icra dosyalarında icra takibi neticesinde müvekkilin birliğin en temel ihtiyaçları olan bilgisayar ve benzeri eşyaları dahi haczedildiğini; davacı yanın, kamu yararına çalışan birliğin mahvına sebebiyet vermesine rağmen zarar verici eylemlerine devam etmesi kötü niyetini de ortaya koymakta olduğunu,Davacı tarafın dava dilekçesinde belirtmiş olduğu Çatalca İcra Hukuk Mahkemesi'nin 2020/43 esas sayılı dosyasında,...'nün benzer mahiyette olan ve yine kefalet ilişkisi nedeniyle davacının alacaklı olarak açmış olduğu ve süresinde itiraz edilememesi nedeniyle kesinleşen icra takibinde müvekkili birliğin ... Bankası fon hesabına uygulanan hacizlerin, 08/05/2018 tarih ve 30415 sayılı Resmi Gazetede yayımlanan Hayvancılık Desteklemeleri Uygulama Tebliği'nin 23. Maddesinin 2.
 Fıkrası ve 9/05/2020 tarih ve 31122 sayılı Resmi Gazetede yayımlanan 2502 sayılı Cumhurbaşkanlığı kararın Finansman ve Ödemeler Başlıklı 5. Maddesinin 5. Fıkrası ve 14/03/2019 tarih ve 30714 sayılı Resmi Gazetede yayımlanan Çiğ Süt Desteği Ve Süt Piyasasının Düzenlenmesi Uygulama Tebliği'nin 7. Maddesinin 1. Fıkrası kapsamında haczedilemezlik nedeniyle hacizlerin fekkine ilişkin talebin reddine dair ... işlemine karşı şikayet yoluna başvurulduğunu ancak aynı alacağın zarar kapsamında Bakırköy 3.
 
@@ -67,6 +73,8 @@ Fıkrası ve 9/05/2020 tarih ve 31122 sayılı Resmi Gazetede yayımlanan 2502 s
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118362200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davaya konu alacak isteğinin dayandığı hukuksal nedenin TBK 77-82 maddelerinde düzenlenen sebepsiz zenginleşme niteliğinde olduğu, sebepsiz zenginleşmeden doğan alacak için istem hakkının, 6098 Sayılı TBK un 82 inci maddesine göre, hak sahibinin geri isteme hakkı olduğunu öğrendiği tarihten başlayarak iki yılın (mülga 818 Sayılı BK un 66. maddesinde bir yıl) her halükarda zenginleşmenin gerçekleştiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrayacağının hüküm altına alındığı, davaya konu olayda, kredi borcunun ödemesinin 20/01/2012 tarihinde gerçekleştirildiği dolayısıyla sebepsiz zenginleşme olgusunu bilen davacının, borcun ödendiği 20/01/2012 tarihinde yapmış olduğu ödemeyi istemesinin mümkün hale geldiği, bu durumda, davacının talep hakkının doğduğu 20/01/2012 tarihinin zamanaşımı süresinin başlangıcı olarak kabul edilmesi gerekeceğinden, takibin açıldığı 2020 tarihinde yasada öngörülen iki yıllık zamanaşımı süresi tamamlandığı gerekçesiyle davacının davasının, alacağın zamanaşımına uğraması nedeniyle reddine karar verilmiştir.
 
@@ -84,6 +92,8 @@ Davanın dayanağının yukarıda belirtildiği gibi genel kredi sözleşmesine 
 
 ## İstanbul BAM 13. HD 2025/160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117162700)
+
 6098 sayılı TBK nun 598/3. maddesinde düzenlenen kefaletin 10 yıl ile sınırlandırıldığına ilişkin hükmün, bu kanunun Yürürlüğü ve Uygulama Şekli Hakkındaki 6101 Sayılı Kanunun 5/2 maddesi ile öngörülen 1 yıllık ek sürenin hak düşürücü nitelikte olduğu, ... ve ... yönünden hak düşürücü süre yönünden davanın reddi gerektiği sonucuna varıldığını, 6098 sayılı TBK nun Yürürlüğü ve Uygulama Şekli Hakkındaki 6101 Sayılı Kanunun 6. maddesi gerekçesinde öngörülen sürenin hak düşürücü ya da zamanaşımı süresi olmadığı, süreye bağlı hak olduğunun açıkça ifade edildiğini;İşbu kanun ile öngörülen sürenin süreye bağlı hak olduğu 6101 SK. nun 6. madde gerekçesinde de açıklanmasına rağmen, Mahkeme tarafından hak düşürücü süre olarak kabul edilmesinin işbu kanun hükmünün ihlali olduğunu, Kanun ile düzenlenen 1 yıllık süreye bağlı hak kullanımının, dava konusu uyuşmazlık açısından sözkonusu olmadığını, Kanunun yürürlüğe girdiği 01.07.2012 tarihinden önce 10 yıllık kefalet süresi dolmuş olan kefaletlerin 5. maddeye tabi olmayacağını, 01.07.2012 tarihinden önce kefalet süresi 10 yılı doldurmuş olanların kanun gerekçesinde de açıkça belirtildiği üzere 818 sayılı Kanuna tabi olmaya devam
 edeceklerini;Davalılar açısından da kefaletlerin 1998 yılında başladığı gözönüne alındığında 6098 sayılı TBK'nın yürürlüğe girdiği 01.07.2012 tarihinde 10 yıllık sürenin çoktan dolduğunu, bu nedenle 1 yıllık süreye bağlı hakkın kullanılması mümkün olmayıp, 01.07.2013 tarihi itibariyle hak düşürücü sürenin gerçekleştiğinden bahsetmenin mümkün olmadığını, davalılar açısından 818 sayılı BK ile öngörülen sürelerin geçerli olduğunu, Mahkemenin kanuna aykırı olarak verdiği kararın kaldırılması gerektiğini, Doktrinde de 01.07.2012 tarihinden önce 10 yıllık kefillik süresi dolan kefaletlerin 818 sayılı BK'na tabi olduğunun kabul edildiğini, Mahkeme ilamında da yer verilen doktrin görüşlerinin somut olayı izah etmediğini;Müvekkili bankanın ... kapsamında bir banka olup, 5411 SK'nun 141 maddesi ile düzenlenen 20 yıllık zamanaşımı davalılar açısından da geçerli olduğunu, ...’nun 15.06.2001 tarih ve 346 sayılı kararı gereği ... A.Ş. ve... A.Ş.'nin tüm aktif ve pasifi ile ...
 
@@ -95,6 +105,8 @@ Noterliği'nin 28.12.2011 tarihli ... yevmiye nolu ihtarnamesinden itibaren baş
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalı ... A.Ş.'nin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068332500)
 
 Dava, protokole dayalı alacağın tahsili talebine ilişkindir.
 
@@ -135,6 +147,8 @@ kefalet oranında KGF'ye aktaracağı, davacı bankaca usulüne uygun yeniden ya
 
 ## Ankara BAM 21. HD 2024/1155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102516600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile ... ... Ltd.
 
 …
@@ -148,6 +162,8 @@ Bununla birlikte, davalı ...'nin kefalet imzasının bulunduğu 29/03/2011 tari
 Teminat ve kefalet mektupları başlıklı 34. maddesinde; ... sözleşmenin süresiz olmakla beraber bankanın dilediği anda noter kanalıyla veya taahhütlü mektupla ihbar etmek suretiyle sözleşmeyi feshetme veya fesih yoluna gitmeksizin yürürlükteki süreli veya süresiz teminat ve kefalet mektuplarının tamamının veya bir bölümünün ihbar tarihinden itibaren belirleyeceği süre içinde geri verilmesini isteme hakkına sahip olduğu, ... müşterinin kendi lehine ve isteğiyle 3. kişiler lehine verilmiş mektubun tutarı ödenmemiş veya banka henüz kefalet ettiği miktarı ödemeye davet etmemiş olsa dahi;
 
 ## İstanbul BAM 13. HD 2024/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038381500)
 
 Ancak Kurum bu halefiyet hakkını, kefaleti ile kullandırılan kredi tamamen kapatılmadığı ve kredi verenin yararlanıcı ve/veya risk grubu üzerindeki alacağını tamamen tahsil ettiğini bildirmediği sürece kullanmayacağını beyan ve taahhüt eder." düzenlemesini içermektedir. Porotokolün B bölümünde hazine kefaletlerine ilişkin kredi veren kurum ile fon arasındaki ilişkiler düzenlenmiştir. Bu bölümde özkaynak destekli kefaletlere ilişkin yukarıdakine benzer bir halefiyet hükmü bulunmamaktadır. Protokolün C bölümünde Kurum ile kredi veren arasındaki portföy garanti sistemi düzenlenmiş, Protokolün D bölümünde ise Kurum kefaletleri ile kullandırılan kredilerin tazmin, takip ve tahsilat süreçlerine ilişkin Kurum ve kredi veren arasındaki ilişkiler kararlaştırılmıştır. Bu bölümün 4 üncü maddesi ve alt maddelerinde hazine destekli kefaletlerde tazmin, takip ve tahsilat süreçlerine ilişkin genel usul ve esaslar düzenlenmiş olup, davalı yanın istinaf sebebi olarak ileri sürdüğü;
 4.2.1. maddedeki “Kurumun kullandırılan kredilerin temerrüdü halinde, kurumdan alacağı dahil kanuni takip işlemleri kredi veren tarafından yürütülür.” düzenlemesi ile 4.2.3. maddedeki “Kurumun kredi verene karşı kefaletinin tazmininden doğan alacağı tamamen tahsil edilinceye kadar yararlanıcı ve kefilleri aleyhine başlatılmış bulunan kanuni takibi sürdürmek kredi verenin yükümlülüğündedir.” düzenlemeleri hazine destekli kefaletler için geçerlidir. Oysa anılan bölümün 5 inci ana maddesi ve alt maddelerinde düzenlenen özkaynak destekli kefaletlerde tazmin, takip ve tahsilat süreçlerine ilişkin genel usul ve esaslar arasında, kredi veren kurum olan bankaya Fonun kefaletinin tazmininden doğan alacağı tamamen tahsil edilinceye kadar kredi lehdarı ve kefiller aleyhine başlatılmış bulunan kanuni takibi sürdürmek yükümlülüğü yüklenmemiştir.

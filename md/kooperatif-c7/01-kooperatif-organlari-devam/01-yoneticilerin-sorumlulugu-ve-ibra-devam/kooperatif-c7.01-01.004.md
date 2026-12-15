@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009559500)
+
 Taraf sıfatı bu anlamda, def'i değil itiraz niteliğinde olup; taraflarca süreye ve davanın aşamasına bakılmaksızın her zaman ileri sürülebileceği gibi taraflar ileri sürmemiş olsalar bile mahkemece re'sen nazara alınmalıdır..." (Yargıtay (Kapatılan) 15. Hukuk Dairesinin 2020/3014 Esas 2021/2851 Karar sayılı ilamı). Yapılan açıklamalar kapsamında somut olay değerlendirildiğinde, davacının, icra takibi ve davasının dayanağı olan sözleşme, davalı kooperatif ile ... İnş. Ltd. Şti. ve ... İnş. Hafriyat San. Tic. Ltd. Şti.'nin oluşturduğu ... - ... İnşaat Adi Ortaklığı İşletmesi arasında akdedilmiştir. Sözleşmenin 5/D maddesi uyarınca, geç teslim halinde kira bedelini talep hakkı davalı kooperatife aittir. Esasen bu husus, davacının da kabulünde olsa da, davacı, kooperatif yönetim kurulunun, üyeleri lehine bir faaliyette bulunmadığından ve diğer davalı ile birlikte hareket ettiğinden bahisle hak kaybına uğramamak adına kira bedellerinin talep edilmesi zorunluluğu doğduğunu ileri sürmektedir. Ancak kooperatif yöneticilerinin sorumluluğu kapsamında açılacak bir davada ileri sürülebilecek mahiyette olan bu iddianın, işbu dava kapsamında tartışılıp değerlendirilmesi söz konusu olamaz.
 Sözleşmelerin nisbiliği ilkesi gereğince, sözleşme, ancak tarafları arasında hak ve borç doğuracağından, sözleşmeden doğan talep hakkının da, sözleşmenin tarafı olan kişi veya kişilerce yine sözleşmenin tarafı olan kişi veya kişilere karşı ileri sürülmesi gerekir. O halde davacı, talebe dayanak sözleşmenin tarafı olmadığından sözleşmelerin nisbiliği ilkesi gereğince, davanın, aktif husumet (sıfat) yokluğu nedeniyle reddine karar verilmesi gerekirken Mahkemece yazılı olduğu şekilde karar verilmesi doğru olmamıştır. Açıklanan sebeplerle, davacının istinaf başvurusunun kabulü ile, yeniden yargılama yapılmasına gerek olmadığından ilk derece mahkemesi kararının kaldırılarak davanın, aktif husumet (sıfat) yokluğu nedeniyle reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun yukarıda belirtilen nedenlerle KABULÜ ile, İstanbul 5. Asliye Ticaret Mahkemesinin 2019/364 Esas, 2020/67 Karar ve 27/01/2020 tarihli kararının HMK'nun 353/1b-2 maddesi gereğince KALDIRILMASINA ve yeniden esas hakkında HÜKÜM TESİSİNE …
 
 ## İzmir BAM 11. HD 2023/1902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975534600)
 
 Davalı ... vekili, davacıların dava açmakta hukuki yararının bulunmadığını, icra takiplerinin kesinleştiğini, esas yönden ise, müvekkilinin 14.05.2014 tarihinde yönetim kurulu başkanlığından ve asil üyelikten istifa ettiğini, kooperatifin alacaklılarına karşı yalnızca malvarlığı ile sorumlu olduğunu, müvekkilinin herhangi bir kusurunun ve ihmalinin bulunmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -45,6 +49,8 @@ Davalı ..., davalı ... vekili, davalılar .. ve ... vekilinin istinaf başvuru
 
 ## İstanbul BAM 45. HD 2023/1754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978222500)
+
 555/1 madde hükmünce kooperatifte pay sahibi sıfatlarının bulunması nedeniyle şahısları adına huzurda açtıkları bu davayı takip edebilecekleri, bu kişilerin kendi nam ve hesaplarına (şahısları adına) yürüttükleri davaya yönelik davalılarca yapılan husumet itirazının, bu nedenle yerinde olmayacağı, Davalıların görev yaptığı dönemlerde genel kurul bilgisine sunulmayan yanıltıcı işlemlerle 2012, 2013 hesap yılında haklarında alınan ibra kararının bu işlemler yönünden geçerli olmayacağı, bu faaliyet döneminde kooperatife karşı sorumluluklarını gereği gibi yerine getirmeyen, kooperatifin para ve malları üzerinde suç işleyerek onu zarara uğratan veya yönetim kurulu üyesi sıfatıyla üzerine düşen görevleri basiretli bir şeklide yerine getirmeyerek kooperatif tüzel kişiliğinin zarara uğramasına sebebiyet veren, davalıların yeni TTK'nun 553'üncü maddesine göre yönetim kurulu üyeleri, Kanun ve ana sözleşmeden doğan yükümlülüklerini ihlâl ettikleri takdirde, kusurlarının bulunmadığını ispatlamadıkça ilkesi gereği hem şirkete hem pay sahiplerine hem de şirket alacaklılarına karşı verdikleri zarardan sorumlu olacakları, Tüm davalıların 01.01.2014 ile 16.09.2014 tarihi arasındaki görev ve
 faaliyetlerinden dolayı genel kurulca ibra edilmedikleri,Kooperatif ana sözleşmesi ve 1163 savılı kanun çerçevesinde yönetim kurulu üyesi veya ortakların, şahısları adına, kooperatife borç verme, geri tahsil etme, ticari işlem v.b işlemler yapılamayacağından davalıların ibra edildikleri 2012, 2013 hesap yılı görev döneminde (bu dönemde ibra kararı alınmasına rağmen) ve ibra edilmedikleri 2014 hesap yılında kanun ve ana sözleşmeye aykırı olan yukarıda sayılan bu mail işlemlerden birlikte müteselsilen ve müştereken sorumluluğunun bulunduğu, yönünde bilirkişi görüş ve kanaatine ulaşıldığı, Kooperatif muhasebe kayıtlarında, 2012 yılında ... şirketine verilmiş olan çeklerin; aynı gün ... tarafından Bankaya para yatırılarak, ... ve Kooperatif Üyesi ... tarafından tahsil edilmesinin tamamen çelişki olduğu bu işlem sebebiyle kooperatifin 300,000,00 TL zarara uğratıldığı sonuç ve kanaatine ulaşıldığı, Davalı ...'un 14.05.2013 tarihinde toplam 1.205.918,00 TL bedelli senetlerle kooperatiften tahsilat yaptığı ve karşılığında borçlandığı, anılı senetlerin 31.12.2013 tarihinde Kooperatife iade edildiği ve dolayısıyla aynı miktarda ...'un alacaklı olması gerekirken senetlerin iade edilmesi
 karşılığında ... hesabına alacak kaydedilmeyip, kooperatif hesaplarında 128.01.01.01 hes. kodu ile şüpheli tic. alacaklar Bakırköy ...
@@ -58,6 +64,8 @@ verdikleri zarardan sorumlu olmaları sebebiyle davalılardan ...'ırı ...
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/1608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960940000)
 
 Dava, davalı kooperatifin 21/01/2018 tarihli genel kurulunda alınan kararların mutlak butlanla batıl olduğunun tespitine karar verilmesi istemine ilişkindir.
 
@@ -76,6 +84,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2023/1579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959943000)
+
 2015/909 K. sayılı ilamı; "...Dava, kooperatif eski yöneticilerinin 1163 sayılı Kooperatifler Kanunu'nu 62. madde hükmü ve 98. madde yollamasıyla 6102 sayılı TTK'nın 553. (6762 sayılı TTK'nın 336/5.) madde hükmü uyarınca sorumluluğuna dayalı tazminat istemine ilişkindir.1163 sayılı Kooperatifler Kanunu’nun 98. maddesi yollamasıyla dava tarihi itibariyle yürürlükte bulunan 6102 sayılı TTK'nın 555/1. maddesi gereği işbu davanın davacı kooperatif adına temsilcileri ya da vekili tarafından açılması gerekir.Somut olayda dava, yine davacı kooperatif adına kooperatif denetçileri tarafından açılmış olup, 555/1. madde hükmündeki pay sahibi sıfatıyla açılmış değildir. 6762 sayılı TTK'nın 341. madde hükmü, 6102 sayılı TTK'nda yer almadığından, mahkemece, davaya davacı kooperatif temsilcilerinin huzuruyla ya da onların vekilleri marifetiyle devam edilmesi gerekir. Davacı kooperatif anasözleşmesinin 91/m bendinde, yöneticiler hakkında genel kurul kararına dayalı olarak hukuk davası açmak denetçilerin görevleri arasında sayılmış ise de, temyiz dilekçesinde bu maddenin dayanağı olarak gösterilen 1163 sayılı Kooperatifler Kanunu'nun 69. maddesi, anılan 341. madde hükmünü içermemektedir.
 Anılan 69. madde hükmüne rağmen, 98. madde yollamasıyla 341. madde hükmünün, 6762 sayılı TTK döneminde açılan davalar için bu tür davaların usûl yönünden dayanağı olduğu Dairemizin yerleşik uygulamasında kabul edilmektedir.
 
@@ -88,6 +98,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Asıl dava yönünden;
 
 ## İstanbul BAM 17. HD 2023/1338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975155400)
+
 Dava, kooperatif ortaklığından ihraç kararının iptali istemine ilişkindir.
 
 …
@@ -96,6 +108,8 @@ Tüm bunlar dışında, her 3 üyeliğe ilişkin keşide edilen hem birinci hem 
 Öte yandan, davalı kooperatifin 19/01/2013 tarihinde yapılan 2012 yılı olağan genel kurul toplantısında, 01/01/2013 tarihinden itibaren borcunu ödemeyen ortaklara aylık %3 gecikme faizi tahakkuk edilmesi hususunda verilen önerge oy çokluğu ile kabul edilmiş olup bu doğrultuda ihtarnamelerde aylık %3 gecikme faizi uygulandığı anlaşılmış olup davalı kooperatif ise, bu hususun genel kurul kararına uygun olduğunu savunmuştur. 6098 sayılı Türk Borçlar Kanunu'nun 88. maddesinin "Faiz ödeme borcunda uygulanacak yıllık faiz oranı, sözleşmede kararlaştırılmamışsa faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir. Sözleşme ile kararlaştırılacak yıllık faiz oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde elli fazlasını aşamaz." hükmünü içermesinin yanı sıra, aynı kanunun temerrüt faizine ilişkin 120. maddesinde de "Uygulanacak yıllık temerrüt faizi oranı, sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir.
 
 ## İstanbul BAM 45. HD 2023/1093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919430600)
 
 51 uyarınca ibra kararlarında kural olarak, oyların yarıdan bir fazlasına itibar olunur. İbra kararı ile birlikte kooperatifin, ilgili bilanço yılına ait işlemlerden dolayı hiçbir tazminat talebi kalmadığı sonucunu doğurur. Kooperatif genel kurulu, bir kısım yöneticinin ibrasına ve bir kısmının ibra edilmemesine açık ya da zımni olarak karar verebilir. KoopK ve anasözleşmede belirlenen nisapların sağlanması suretiyle toplanan genel kurula, denetçilerin KoopK m. 67 gereğince düzenlemeye mecbur oldukları raporun sunulmaması halinde, KoopK m. 65 uyarınca yönetim kurulunun ibrası hakkında da karar veremez. Dosya kapsamındaki somut olayda iki adet denetçi raporu düzenlendiği ve 24.10.2021 tarihli genel kurul toplantısında oy kullanan 125 üyenin 123'ünün olumlu oyu ile kooperatif yönetim kurulunun ibra edildiği anlaşılmaktadır. Davacı, alınan genel kurul kararının iptalini 24.11.2021 tarihinde talep etmiştir. Süre şartına ek olarak genel kurul kararının iptalini talep eden pay sahibi, kural olarak toplantıda hazır bulunup da kararlara muhalif kalarak muhalefet şerhini tutanağa geçirtmelidir.
 Dosya kapsamında genel kurul kararının iptalini talep eden davacının, süre ve muhalefet şartına uyduğu görülmektedir. Geçerli bir ibra kararı için yılsonu finansal tablolar tüm ayrıntıları ile açıklanıp irdelenmesi gerekmektedir. Kooperatiflerde ibra niteliği itibarıyla menfi bir borç ikrarıdır; diğer bir deyimle tüzel kişilik ilgili kişiden (yönetim kurulu üyesi veya denetçi) alacaklı olmadığını beyan eder. Bu halde genel kurul tarafından verilen ibra kararı, gerçek anlamda borçtan kurtarma ve aklama niteliğinde olur. Genel kurulca alınan ibra kararı, sadece genel kurulun bilgisine sunulan işlemleri içerir. Ancak açıklanmamış, belgeye dayandırılmamış ve ortalama yetenekli bir ortağın anlayamayacağı konularda ise ibra yok sayılır. Bu cephesiyle değerlendirildiğinde davacının iddialarına konu tüm işlemlerin genel kurulun dikkatine sunulduğu görülmektedir. Davacının talebi olan ibra kararının iptali için ilgili genel kurul kararının kanuna, anasözleşmeye veya dürüstlük kuralına aykırı olması gerekir. Genel kurul kararı KoopK'da öngörülen yeterli çoğunlukla alınmıştır.
@@ -145,6 +159,8 @@ Yukarıda da açıklandığı üzere, 1163 sayılı Yasa'nın 98. maddesi yollam
 Bu durum karşısında, mahkemece diğer davalı yöneticiler aleyhine açılan davanın red gerekçesinin yerinde olmadığı zira, davalı yöneticiler yönünden ters çevrilmiş kusur sorumluluğu söz konusu olduğundan ispat yükünün davalı yöneticilerde olup, davalı yöneticilerin sorumluluktan kurtulabilmesi için zararın oluşumunda kusurlarının bulunmadığının ispat edilmesi gerektiği, bu nedenle mahkemenin ispat yükünün davacı üzerinde olduğu ve davacının, davalı yöneticilerin kusurlu olduğunu ispatlayamadığına yönelik red gerekçesi yerinde olmamakla birlikte, taraflar arasında süre gelen davaların bulunması, açılan davalarda verilen kararlar ve kararların kesinleşme süreci de nazara alındığında, davalı yöneticiler yönünden kusurlu bir eylemin bulunmadığı kanaatine varıldığından, işbu davalılar yönünden davanın reddine dair ilk derece mahkemesi kararının sonucu itibariyle yerinde olduğu kanaatine varılmıştır.
 
 ## İstanbul BAM 45. HD 2023/187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879255600)
 
 Dava, kooperatif aidat borcunun tahsili amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 

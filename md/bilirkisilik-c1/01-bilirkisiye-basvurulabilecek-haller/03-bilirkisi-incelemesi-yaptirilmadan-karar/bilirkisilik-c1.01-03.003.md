@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2013/6192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258884700)
+
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle taraf vekillerinin sair temyi
 
 ## Yargıtay 17. HD 2013/3008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547428300)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 26.500 TL hasar bedelinin sigortalıya ödendiğini, davalı sürücü ...'ın olayda tamamen kusurlu olduğunu, aracın hurdasının 9.580 TL.sına satıldığını belirterek bakiye 16.920 TL.nin ödeme tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalı ... olay tarihinde otelde resepsiyon görevlisi olarak çalıştığını, davacıya sigortalı aracın sürücüsü otelde konakladığından aracın anahtarının aracın otoparka çekilmesi için resepsiyona teslim edildiğini, otelde güvenlik görevlisi olarak çalışan davalı ... ile dava dışı ...'un kendisinden aracın anahtarını istediklerini, yetkisi olmadığından bu talebi reddettiğini, kendisi müşteri işlemleri ile uğraşırken anahtarı alıp habersizce gittiklerini ve araçla kaza yaptıklarını olayda kusurunun ve sorumluluğununun bulunmadığını, hasarın fahiş olduğunu belirterek davanın reddini savunmuştur.
@@ -53,6 +57,8 @@ Bu durumda mahkemece, araç hasarı konusunda uzman İTÜ veya Karayolları Gene
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ...'ın sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı ...'ın temyiz itirazlarının kabulü ile hükmün temyize gelen bu davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/2997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/260021700)
 
 Davacılar vekili asıl dava dilekçesinde, davacıların murisi ....'ın tedavi için gittiği Amerika'da hastanede yattığı sırada, davalı oğlu ....'un murisin imzasını taklit ederek davalı .... Bankasında bulunan hesabından faks ile 18.12.2000 tarihinde 240.900 Dolar çektiğini, murisin aynı gün vefat ettiğini, davalının murise ait banka hesabındaki parasını haksız yere aldığını belirterek davacılar ... (murisin ikinci eşi) ve çocuklarının miras payına isabet eden 127.993 Doların davalı ... ve diğer davalı bankadan tahsilini talep etmiştir.
 
@@ -76,6 +82,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 23. HD 2013/1012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474688900)
+
 Davacı vekili, müvekkilinin inşaat ve imalat sektöründe ihalelere katıldığını ve üstlenmiş olduğu ihale taahhütlerini ifa ederek ticaret yaptığını, ülkede hissedilen ekonomik kriz nedeni ile birçok işte zarar ettiğini, kendi imkânları ile şirketini ayakta tutmaya çalıştığını ve süreç içinde borca batık hale geldiğini, bir kısım işlerin tamamlanması ve iyileştirme projesinin hayata geçirilmesi halinde şirketin borçlarını ödemesinin ve olağan ticari hayatına dönmesinin imkân dâhilinde olduğunu ileri sürerek, iflasın bir yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
 
 Mahkemece, iddia, müdahil beyanları, kayyım ve bilirkişi raporları ile tüm dosya kapsamına göre, şirketin borca batık durumda bulunduğu, erteleme tedbirlerine karar verildiği ....08.2009 tarihinden bu yana iyileştirme projesinde öngörülen hedeflerin tutturulamadığı, taahhüt edilen işlerin bir kısmının tamamlanamadığı, bir kısım sözleşmelerin idarelerce feshedildiği, bir kısım istihkakların joint venture lideri tarafından tahsil edildiği ve bitirilen ve bitirilebileceği ileri sürülen işlerin de borca batıklığı sona erdirmeye yetmeyeceği gerekçesiyle davacı şirketin iflasına karar verilmiştir.
@@ -92,11 +100,15 @@ SONUÇ: yukarıda açıklanan nedenle davacı vekilinin temyiz itirazlarının k
 
 ## Yargıtay 3. HD 2012/1760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620976400)
+
 HUMK. nun 275. ve devamı maddelerinde "bilirkişilik" müessesesi düzenlenmiş olup, anılan maddede, mahkemenin, çözümü özel veya teknik bir bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar vereceği düzenlendikten sonra 286. maddede de bilirkişinin oy ve görüşünün hâkimi bağlamayacağı düzenlenmiş ise de işin çözümünde teknik bilgi ve birikimin gerekliliğine inanılarak bilirkişi incelemesi yaptırıldığına göre, verilen raporlar çelişkili ise, mahkemece HUMK. nun 283. maddesi hükmüne dayalı olarak, bilirkişiden açıklama ya da ek rapor istenebileceği gibi 284. maddesi hükmüne dayalı olarak yeni bir bilirkişi heyeti oluşturularak yeni bir rapor alınabilir.
 
 Ancak dosyadaki kanıtlar gözetildiğinde, bilirkişi raporu alınmaksızın tanık beyanları ve faturalar üzerinden davacının talebi doğrultusunda eksik inceleme ile kabule karar verilmesi doğru değildir. O halde mahkemece, olay günü meydana gelen maddi hasarlı trafik kazası nedeniyle davacıya ait araçta oluşan değer kaybının tespiti bakımından uzman bilirkişiden değer kaybına dair rapor alınıp sonucuna göre karar verilmesi gerekir. Anılan yön gözetilmeden salt davacının talebi ile bağlı kalınarak bilirkişi raporu alınmaksızın karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir. Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 19. HD 2011/11699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814786800)
 
 Davalı, davaya cevap vermemiştir.
 
@@ -110,6 +122,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalının diğer tem
 
 ## Yargıtay 6. HD 2011/7338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059194500)
+
 Dava, 2 adet taşınmazın ortaklığının giderilmesine ilişkindir.
 
 …
@@ -119,6 +133,8 @@ Olayımıza gelince; davalı ...'ın yargılama sırasında 14.07.2010 tarihinde
 SONUÇ: Hükmün yukarda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/2339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009769900)
 
 Davacı vekili, müvekkilinin “EA+şekil” ibareli marka başvurusunun davalı idare tarafından “EA”, “EA GAMES” ve “EA SPORT” ibareli markalar nedeniyle kısmen reddedildiğini, yapılan itiraza rağmen TPE Yeniden İnceleme ve Değerlendirme Kurulu tarafından itirazın kısmen reddedildiğini, oysa müvekkili markası ile redde mesnet markalar arasında benzerlik bulunmadığını, müvekkili markanın tanınmış olduğunu ileri sürerek, TPE YİDK’nın 2007-M-968 sayılı kararının iptalini talep ve dava etmiştir.
 
@@ -136,6 +152,8 @@ SONUÇ : Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin diğer
 
 ## Yargıtay 17. HD 2009/3169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868934900)
+
 Davacı vekili dava dilekçesinde, müvekkili şirkete kasko sigortalı araca, davalıların malik ve sürücüsü olduğu aracın, tam kusurlu kullanımı sırasında çarpması sonucu meydana gelen kazada, zarar gören dava dışı araç malikine, poliçe kapsamında 15.860,00TL ödendiğini, 2.750,00TL’nin davalı malikin trafik sigortasından tahsil edildiğini belirterek, 13.110,00TL’nin, ödeme gününden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalılar cevap dilekçelerinde, kusur oranına ve hasar miktarına itiraz ederek davanın reddini savunmuşlardır.
@@ -150,6 +168,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kab
 
 ## Yargıtay 12. HD 2007/11218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73833800)
+
 İİK.nun 170/3. maddesi gereğince mahkemece bilirkişi incelemesi yapılmadan imzanın borçluya ait olmadığına karar verilemez. Kararda İstanbul 9. İcra Mahkemesi'ne sunulan bilirkişi raporunun hükme esas alındığı ifade edilmiş ise de 31.08.2006 tarihli bu rapor takip dayanağı çekle ilgili olmayıp hükme esas alınamaz.
 
 Mahkemece yapılarak iş davanın alacaklı tarafından takip edildiği de gözetilerek borçlunun gönderdiği bilirkişi ücreti ile gerekli inceleme yaptırılıp sonucuna göre bir karar verilmesinden ibarettir. Eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
@@ -157,6 +177,8 @@ Mahkemece yapılarak iş davanın alacaklı tarafından takip edildiği de göze
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2007/7072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892912900)
 
 Dava ve birleşen dava sıra cetvelinin iptali istemine ilişkindir.
 
@@ -172,6 +194,8 @@ SONUÇ: Yukarıda 1 sayılı bentte açıklanan nedenlerle taraf vekillerinin di
 
 ## Yargıtay 15. HD 2007/3218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859036800)
+
 Davalı imalâtın sözleşmeye uygun ve süresinde gerçekleştirilemediğinden teminatın paraya çevrildiğini belirterek davanın reddini savunmuş, birleşen davasında 62.448 USD zararın tahsilini istemiştir. Mahkemece, asıl davanın reddine, birleşen davanın 2.173,55 YTL.sinin kabulüne dair verilen karar taraflarca temyiz edilmiştir.
 
 Arka fren komple tablası, destek plakası ve sabit nokta plakasının seri imalâtına uygun pres kalıplarının yapımı konusunda imzalanan 01.10.1997 tarihli sözleşmenin varlığı uyuşmazlık konusu değildir. Uyuşmazlık, kalıpların sözleşmeye uygun imâl edilip edilmediği noktasındadır. Bu haliyle çözümü özel ve teknik bilgiyi gerektirdiğinden bilirkişi incelemesinin zorunlu olduğu açıktır (HUMK.275.madde). Nitekim mahkemece iki ayrı bilirkişi incelemesi yaptırılarak ekleriyle birlikte dört rapor alınmıştır. Nevar ki alınan bilirkişi raporunda, kalıpların belirtilen teknik problemlerinin giderilmesi durumunda uygun üretim yapılabileceği belirtilmesine karşın yeniden oluşturulan bilirkişi kurulundan alınan ikinci raporda, sadece kalıp yapımı değil, davalının verdiği teknik resim şartlarına uygun …
@@ -181,6 +205,8 @@ Arka fren komple tablası, destek plakası ve sabit nokta plakasının seri imal
 SONUÇ:Yukarıda açıklanan nedenlerle davacı ve karşı davalı ... ve Yedek Parça San.Tic.Ltd.Şti. temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2006/5574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856042700)
 
 Diğer taraftan, HUMK.nun 275.nci maddesi uyarınca yargı önüne getirilen çekişmenin giderilmesi özel ve teknik bilgiyi gerektirmekte ise, o konu hakkında bilirkişi incelemesi yaptırılması zorunludur. Zira hâkim hâkimlik mesleğinin genel bilgisiyle özel ve teknik bir konuyu çözemez. Bu bakımdan da gerek duyulursa Tapu Sicil Müdürlüğünde mevcut çekişme konusu taşınmazın işlem dosyası da incelenerek doğru pay dağılımının nasıl yapılacağı hakkında bilirkişi görüşü alınmalı ayrıntılı ve gerekçeli rapor sağlandıktan sonra soncuna uygun bir hüküm kurulmalıdır. Değinilen yönler üzerinde durulmamış olması usul ve yasaya aykırı olduğundan karar bozulmalıdır.
 
@@ -248,6 +274,8 @@ Dairemizin .. tarihli ilamı ile; "...mahkemece; öncelikle kaçak tahakkukuna i
 
 ## İstanbul BAM 3. HD 2025/3281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185024600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin İnönü Mahallesi, 355 Sk. .... Esenyurt/ İSTANBUL adresinde ... sözleşme hesap no ile ...
 
 …
@@ -257,6 +285,8 @@ Dosyadaki diğer delillerle de iddianın kanıtlanması mümkün olmadığı" ge
 taktirde usulen sayacın bağımsız kurum olan Bilim Sanayi ve Teknoloji İl Müdürlüğü'nden alınmış bir raporun olup olmadığının ...
 
 ## İstanbul BAM 9. HD 2025/1828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178129500)
 
 Davacı vekili dava dilekçesinde özetle; Dava dışı ...Mak. Servisi ve Yedek Par. Tic.
 

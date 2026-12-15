@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163854900)
+
 Davacı vekili dava dilekçesinde; tapuda fındık bahçesi vasfıyla davalılar adına kayıtlı bulunan Düzce ili Akçakoca ilçesi ... Köyü 105 ada 1 parsel sayılı taşınmazın kesinleşmiş orman sınırları dışında kalmasına rağmen evveliyatı itibarıyla orman sayılan yerlerden olduğunu, eski tarihli memleket haritasında orman olarak gözüktüğünü, zilyetlik ile kazanılmasının mümkün olmadığını ileri sürerek dava konusu taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmesini istemiştir.
 
 …
@@ -38,6 +40,8 @@ anlaşıldığı, (A) harfi ile işaretlenen kısım üzerinde hâlen gürgen, k
 
 ## Yargıtay HGK 2022/784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792557300)
+
 Davacı ... İdaresi Temsilcisi dava dilekçesinde; davaya konu taşınmazın bulunduğu bölgede 3402 sayılı Kadastro Kanunu'nun 5304 sayılı Kanun'la değişik 4. maddesi gereğince yapılan kadastro çalışmaları sırasında 101 ada 1 numaralı orman parselinin O.S.
 
 …
@@ -53,6 +57,8 @@ Borçka Kadastro Mahkemesinin 08.02.2013 tarihli ve 2011/42 E., 2013/18 K. sayı
 Direnme kararının yukarıda gösterilen nedenlerden dolayı, HMK’nın geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince usulden BOZULMASINA …
 
 ## Yargıtay HGK 2022/309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784795000)
 
 Davacı vekili 18.11.2009 tarihli dava dilekçesinde; Kahramanmaraş ili Merkez ilçesi Gazipaşa Mahallesi Osman Dede mevkiinde kain, bağ vasıflı, doğusu: ..., batısı: ..., kuzeyi: yol, güneyi: orman olan 3.000 m2'lik taşınmaz dava dışı...’nun otuz yılı aşkın bir süredir malik sıfatıyla zilyetliğinde iken, 26.04.2003 tarihli satış senedi ile müvekkiline satarak teslim ettiğini, zilyetliklerin toplam süresinin nizasız ve fasılasız otuz beş yılı aştığını, taşınmazın üçünçü kişilerle bir ilgisi olmadığı gibi orman sınırlarında da bulunmadığını, 4721 sayılı Türk Medeni Kanunu’nun 713. maddesinde düzenlenen zilyetlikle iktisap şartlarının oluştuğunu ileri sürerek, 3.000 m2'lik taşınmazın müvekkili adına tesciline karar verilmesini talep etmiştir.
 
@@ -70,6 +76,8 @@ Davalı Hazine vekili ile davalı ... vekilinin temyiz itirazlarının kabulü i
 
 ## Yargıtay HGK 2021/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686419100)
+
 Davacı vekili dava dilekçesinde; ... ilçesi ... beldesinde yapılan 6831 sayılı Orman Kanunu'nun 4999 sayılı Kanun ile değişik 7. maddesi ve 3302 sayılı Kanun ile değişik 2/B madde uygulaması çalışmaları kapsamında 346.1112 hektar alanın orman olarak belirlendiğini, 0.2330 hektar alanın da 2/B uygulaması ile Hazine adına orman sınırları dışına çıkarıldığını, uygulama sırasında mahkeme kararı ile Hazine adına tescil edilen çekişmeli ... ilçesi ... beldesi çalılık vasıflı 1010, 1011, 1012 ve 1013 parsel sayılı taşınmazların orman olarak sınırlandırıldıklarını, aynı yerde 4785 sayılı Kanun hükümlerine göre 1949 yılında orman sınırlarının belirlenmesi amacıyla orman tahdidi yapıldığını ve ...
 
 …
@@ -79,6 +87,8 @@ Kadastro Mahkemesinin 30.07.2010 tarihli ve 2009/2 E., 2010/10 K. sayılı karar
 Kanun'un 2/B maddesi gereğince uygulama yapılarak 22.07.2008 tarihinde askı ilanına çıkarıldığı ve çalışmaların 22.01.2009 tarihinde kesinleştiği, eski tarihli memleket haritasında taşınmazların tamamının yeşil renkli alanda kaldığı, rumuzların incelenmesi sonucu orman sayılan yer olarak sınırlandırılan bu alanların orman ağaçları ile kaplı ve evveliyatının da orman olduğunun sabit görüldüğü gerekçesiyle davanın reddine karar verilmiştir.
 
 ## Yargıtay HGK 2015/1162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113466400)
 
 Mahkemece, çekişmeli taşınmazların orman içi açıklığı olduğu gerekçesiyle orman olarak tesciline karar verilmiş ise de, bu kabul dosya kapsamına uygun düşmemektedir. Dava konusu taşınmazlardan 138 ada 2 sayılı parsel, Mayıs 1994 tarih 4 sayılı tapu kaydı revize edilerek tespit edildiğine göre, taşınmazın kayıt kapsamında kaldığının belirlenmesi halinde, tapulu yerler hakkında orman içi açıklığı iddiası dinlenmez.
 
@@ -101,14 +111,20 @@ S O N U Ç : Davalılar vekilinin temyiz itirazlarının kabulü ile direnme kar
 
 ## Yargıtay HGK 2011/313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17079500)
+
 Bu nedenlerle; eylemli biçimde orman niteliğinde bulunan ve 6831 Sayılı Yasanın 1. maddesi gereğince orman olduğu anlaşılan dava konusu taşınmazın (B) ile gösterilen bölümüne de yönelik Orman Yönetiminin davasının kabulüne karar vermek gerekirken, memleket haritası ve hava fotoğraflarında açık alanda bulunduğundan orman sayılmayan yerlerden olduğuna ilişkin bilimsellikten uzak bilirkişi raporu dayanak yapılarak hüküm kurulması usul ve yasaya aykırıdır...)
 
 ## Yargıtay HGK 2009/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077100)
 
 Dava konusu edilen ve davacılar adına ifrazen tescil edilen (A) ve (B) harfleriyle işaretli taşınmazların bilirkişi kurulu raporunda eylemli durumda Palamut meşeleriyle kaplı olduğu açıklandığı gibi, bu konu mahkemenin de kabulündedir.Yine bilirkişi raporunda (A) işaretli bölümün %25-30,(B) işaretli bölümün de % 12 eğimli olduğu, hava fotoğraflarında ormanlık alanda kalıp palamut meşeliği ile kaplı olduğu bildirilmiştir. 6831 Sayılı Yasanın 1-H maddesi hükmüne göre bu tür taşınmazların özel mülk olarak kişiler adına tescil edilebilmesi için, dayanılan tapu kaydının cins ve miktarı ile taşınmazlara uyması gerekir. Davacı, Mart 1931 tarih 52 nolu sicilden gelen Ağustos 1958 tarih 12 nolu 18380 m2 yüzölçümlü palamutluk nitelikli tapu kaydına dayanmıştır. Tapu kaydının Doğusu: .. Çayı ve bazen orman, Batısı: Sümbüloluk Deresi ve bazen orman, Kuzeyi: Dereçatı ve bazen orman, Güneyi: Sahibi senet cihetinden çalılık sınırlıdır.
 Tapunun sınırında yazılı Çınarlı Çayının taşınmazların doğu sınırına 750 ila 1000 metre uzaklıkta Sümbül Deresi sınırının 215 ila 352 metre batısında bulunduğu ve sözü edilen bu dere ve çayın memleket haritasına göre güneyden kuzeye doğru devam ederek dava konusu taşınmazların çok uzağında ve kuzey tarafta birleştiği, bu birleşme yerinin tapu kaydı da sınırındaki Dereçatı olduğu, tapunun miktarı esas alındığında çekişmeli taşınmazlara çok uzakta bir yerde bulunduğu anlaşılmaktadır.
 
 ## Yargıtay HGK 2007/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16034200)
 
 Davacı Orman Yönetimi, çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır.
 

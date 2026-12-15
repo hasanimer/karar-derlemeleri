@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055266100)
+
 Yönetim kurulunun 14/06/2014 tarihinde 2013 hesap yılı genel kurulunun yapılmasına ilişkin karar aldığı, 14/06/2014 tarihinde çoğunluk sağlanamaması halinde 21/06/2014 tarihinde yapılmasına karar verildiği,Gündem maddelerinin ise;(6 nolu) Şerefiye farklarının görüşülüp karar bağlanması, (8 nolu) Kooperatifin daireleriyle ilgili kura çekimi hakkında bilgi verilmesi (genel kurul bitiminde kura çekimi yapılması), (9 nolu) Kura sonucu belirlenecek daireleri üyeler adına tapuya tescil ettirme, ipotek koyma, kaldırma, tedbir koyma, tedbir kaldırma hususunda yönetim kuruluna yetki verilmesi, (10 nolu) Küsürat m2'lerin payına düşen dairelerde hak sahibi olan üyelerin belirlenmesi, yönetim kuruluna yetki verilmesi,8-14/06/2014 tarihinde yapılan 2013 hesap yılına ilişkin genel kurul kararları (dava konusu olup tefrikten sonra asıl davada değerlendirilen kararlar);
 (6) nolu gündem maddesinde; şerefiye farklarının daha önce Yönetim Kurulunca üyelere duyurduğu/gönderdiği şekilde uygulanması konusunun oylamaya sunulduğu, oylama sonucunda 8 ret oyuna karşılık oy çokluğu ile kabul edildiği, şerefiye farklarının üyelerden 30 Haziran 2014, 30 Temmuz 2014 ve 30 Ağustos 2014 tarihine kadar üç eşit taksitte ödenmesinin genel kurula sunularak, oybirliği ile kabul edildiği, (9) nolu gündem maddesinde; kura sonunda kendilerine çıkan daireleri başka üyelerle bacayiş yapmak için 30 Temmuz 2014 tarihine kadar süre tanınmasının oybirliği ile kabul edildiği, (10) nolu gündem maddesinde; kura sonucu belirlenecek dairelerin üyeler adına tapuya tescil ettirmeye, daireler üzerine ipotek koymaya, ipotek kaldırmaya, tedbir koymaya veya kaldırmaya yönetim kuruluna yetki verilmesine 4 ret oyuna karşılık oy çokluğu ile karar verildiği,(11) nolu gündem maddesinde; küsüratlı metrekalere düşen daireler olarak kura çekilen dairelerle ilgili metrekare birim fiyatı 5.000-TL'den az olmamak üzere üye kaydı yapmaya, bunlardan elde edilecek tutarın hazırlanan küsürat hak sahipleri listesinde belirtilen üyelere hisseleri oranında dağıtılmasına, kura dışı kalan ... blok 9.
 Kat 84 nolu daire ile ... blok 1.
@@ -34,6 +36,8 @@ Asliye Ticaret Mahkemesi'nin 2014/1251 E. sayılı işbu dava dosyanın tefrik e
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2024/954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067061900)
 
 1163 sayılı Kooperatifler Kanunu'nun 53. maddesi uyarınca, genel kurulda alınan kararların geçersiz olması (yokluk) hali, oyunu kullanmasına haksız yere izin verilmemesi, çağrılmama, çağrının usulsüzlüğü, gündemin gereği gibi ilan veya tebliğ edilmemesi veya toplantıya ve karara yetkili olmayan kimselerin iştirak etmesi iddiaları dışında yasaya, anasözleşmeye ve iyiniyet kurallarına aykırı olduğu ileri sürülerek iptalleri isteminde bulunabilmek için toplantıya katılan ortağın ret oyu kullanıp, alınan kararlara muhalif kalarak, keyfiyeti tutanağa geçirdikten sonra kararın iptali için toplantıyı kovalayan günden başlamak üzere bir ay içinde dava açması gerekmektedir. "...Bu madde (1163 sayılı Kanununun 53. maddesi) metninden de açıkça anlaşılacağı üzere, kooperatif genel kurul kararlarına karşı dava açabilecek pay sahipleri ve diğer kişilerin muhalefet ettikleri kararlara karşı muhalefet ettiklerini tutanağa geçirtmeleri yeterli olup, ayrıca birde muhalefet gerekçelerini yazdırmaları veya ayrı bir muhalefet şerhi içeren dilekçe vermeleri gibi bir zorunluluk aranmamaktadır.
 Kaldı ki, böyle bir şartın aranması hak arama özgürlüğünü zorlaştıracağında kuşku bulunmamaktadır..." (Yargıtay Hukuk Genel Kurulunun 2013/23-121 Esas 2013/1674 Karar sayılı ilamı). Buna göre muhalefet şerhinin mutlaka gerekçeli olması şart olmayıp muhalefet iradesinin tutanaktan anlaşılması yeterlidir.1163 sayılı Kooperatifler Kanununun 45/3 maddesi uyarınca, yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır. Kanunun 51/1. maddesine göre ise, kanun veya anasözleşmede aykırı hüküm bulunmadıkça, genel kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur. Somut olayda, ortaklar listesinde kayıtlı 465 ortaktan 183 ortağın asaleten 67 ortağın ise vekaleten olmak üzere toplam 250 ortağın genel kurul toplantısında hazır bulunduğu, iptale konu kararların oylanmasına geçmeden önce yeniden yapılan üye sayımında 154 üyenin/vekilin toplantıda hazır bulunduğunun tespit edildiği, iptale konu kararlar nitelikli nisap ile alınması gerekli kararlar olmadığından toplantı ve karar nisabının sağlandığı anlaşılmıştır.
@@ -49,6 +53,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacılar vekilinin is
 
 ## Ankara BAM 13. HD 2024/918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042429600)
+
 Dava, tapu iptali ve tescil istemine ilişkindir.
 
 …
@@ -56,6 +62,8 @@ Dava, tapu iptali ve tescil istemine ilişkindir.
 Ankara 3. Asliye Ticaret Mahkemesi ise; kooperatif aleyhine tapu iptal ve tescili istemi ile açılan davaların Ankara 5. Asliye Hukuk Mahkemesinin 2001/176 esas ve 2001/177 esas sayılı dosyaları ile görüldüğü ve sonuçlandığı, davalı kooperatif ile davacı üyeleri arasında Kooperatifler Kanununun uygulanmasını gerektirir bir uyuşmazlık kalmadığı, eldeki davada uyuşmazlığın muvazaa nedeni ile taşınmazların davalılar arasındaki devrine ilişkin olduğu, dava dışı kooperatif üyeleri ile davalılar arasında aynı hukuki sebebe dayalı olarak görülen davanın da Ankara 15. Asliye Hukuk Mahkemesi'nin 2011/19 esas sayılı dosyasında görülerek sonuçlandırıldığı ve Yargıtay denetiminden geçerek kesinleştiği, TBK'nun 19. maddesi gereğince açılan muvazaa davasının TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olmadığı gerekçesiyle görevsizlik kararı vermiştir.
 
 ## Sakarya BAM 7. HD 2024/776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027493700)
 
 Davalılar ... ve ... vekili cevap dilekçesinde özetle; haksız ve mesnetsiz bir şekilde açılan davanın öncelikli clarak dosya üzerinden yapılacak inceleme ile görevsizliğine, yine dosya üzerinden yapılacak inceleme ile HMK ilgili maddelere uygun olmaksızın ikame edilen davanın usulden reddine, esasa ilişkin beyanları ile takdir edilecek nedenler gözetilerek hukuki mesnetten yoksun ve kötü niyetli davanın esastan reddine karar verilmesini talep etmiştir.
 
@@ -70,6 +78,8 @@ Her ne kadar taraflar aralarında yetki sözleşmesi yaparak uyuşmazlık halind
 
 ## İstanbul BAM 45. HD 2024/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029927200)
+
 1163 sayılı Kooperatifler Kanunu'nun 99/1.maddesinde, bu kanunda düzenlenen hususlardan doğan hukuk davalarının tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılacağı hükmü yer almaktadır. Dava, kooperatif üyesi olduğunun tespiti talep edildiği için görevli mahkeme 1163 sayılı yasanın 99.maddesi uyarınca Asliye Ticaret Mahkemesi olup davalı vekilinin görev yönünden itirazları yerinde görülmemiştir. 6100 sayılı HMK'nın 111.maddesinde; "(1) Davacı, aynı davalıya karşı birden fazla talebini, aralarında aslilik-ferîlik ilişkisi kurmak suretiyle, aynı dava dilekçesinde ileri sürebilir. Bunun için, talepler arasında hukuki veya ekonomik bir bağlantının bulunması şarttır. (2) Mahkeme, davacının asli talebinin esastan reddine karar vermedikçe, fer’î talebini inceleyemez ve hükme bağlayamaz." düzenlemesi yer almaktadır. Terditli dava; davacının aynı davalıya karşı birden fazla talebini aralarında aslilik-ferilik ilişkisi kurmak suretiyle aynı dava dilekçesinde ileri sürdüğü, asıl talebinin kabul görmemesi halinde yardımcı talebi yönünden karar verilmesini istediği dava türüdür.
 Davacı ilk önce asıl talebi hakkında karar verilmesini ister, yardımcı talebini ise asıl talebin reddedilmesi ihtimali için yapar (Medeni Usul Hukuku El Kitabı, Prof. Dr.Baki Kuru, Av.Burak Aydın, Cilt I, s.416). Terditli davada, mahkeme öncelikle asıl talebi inceleyecek ve bir kanaate varacaktır. Mahkeme asıl talebin esastan reddi gerektiği konusunda bir kanaate varmadan fer'i talebi incelemeye başlayamaz ve hükme bağlayamaz. Yani, fer'i talebin incelenip hükme bağlanması, asli talebin mahkemece esastan eddedilmesi gerektiği konusundaki kanaatin oluşumuna bağlıdır. Ancak mahkemenin bu kanaatini bir ara kararıyla açıklaması gerekmez; bu süreç tamamen hakimin ya da mahkemenin karar verme sürecinde bir kesit olup, herhangi bir kararla taraflara özellikle duyurulmasına gerek yoktur. Çünkü hakim, her iki taleple ilgili tahkikat aşamasını ortak bir biçimde bir arada yürütür ve delilleri birlikte değerlendirerek bir karara varır.
 
@@ -81,6 +91,8 @@ Davacı, bir üyenin üyeliğinin iptali ile kendi üyeliğinin tespiti için da
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun sair istinaf sebepleri incelenmeksizin KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2018/287 E. 2020/614 K. sayılı 07/10/2020 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995267800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi’nin 2023/981 E, 2023/987 K sayılı ilamında “… davacının işbu menfi tespit davasının dayanağı olan 7410 sayılı Çevre Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına dair kanunun 2.
 
@@ -95,6 +107,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 01/11/2023 tari
 
 ## Kayseri BAM 6. HD 2024/362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991764400)
+
 Kat ... bağımsız bölüm numaralı dairenin davacı adına tesciline, tescil talebinin reddedilmesi halinde şimdilik 200.000,00-TL (olmak üzere ancak hesaplanacak tazminat miktarına arttırılmak üzere) alacağın sıra cetveline eklenmesine / alacağın kayıt edilmesine, yargılama giderlerinin davalı tarafa tahmiline karar verilmesini dava ve talep etmiştir. Davalı vekili dosyaya sunduğu cevap dilekçesinde; Kayseri 1. Asliye Ticaret Mahkemesi’nin 13.11.2017 tarih ve 2016/573 esas sayılı kararı ile ...
 Yapı Kooperatifi’nin iflasına karar verildiğini, iflas tasfiyesinin Kayseri Genel İcra Müdürlüğü’nün ... iflas sayılı dosyasından yürütüldüğünü, davacı tarafça, iflas dosyasına vermiş oldukları dilekçe ile 200.000,00-TL miktar yönünden iflas masasına alacak kayıt talebinde bulunulduğunu, iflas idaresince alacak kayıt dilekçesi eklerinde herhangi bir belge bulunmadığından ve yalnızca 2014 tarihli genel kurul kararı ve kesin maliyet ödemeleri sunulduğundan alacak talebinin şimdilik reddine karar verildiğini, iflas idaresinin alacağın reddine ilişkin kararının davacı tarafa tebliğ edildiğini, davacının iflas masasına alacak kayıt başvurusunda bulunurken, alacağın dayanağı olarak herhangi bir bilgi veya belge sunmadığını, dolayısıyla alacak kayıt başvurusu hakkında iflas idaresinin vermiş olduğu kararın hukuka uygun olduğunu, söz konusu belgelerin iflas masasına sunulması halinde talebin yeniden değerlendirilebileceğinin davacıya bildirilmesine rağmen bu hususta iflas masasına yeni bir başvuru yapılmadan doğrudan mahkemeye dava açılmış olmasının hakkaniyete ve hukuka aykırı olduğunu, davacının davasının reddi ile yargılama giderlerinin davacı taraf üzerinde bırakılmasını talep
 etmiştir.İddia ve savunmalar, yapılan yargılama, toplanan deliller, hüküm kurmaya elverişli bilirkişi heyet raporu ve tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Yapılan yargılama, toplanan deliller, alınan bilirkişi kök-ek raporları ve tüm dosya kapsamına göre; davalı kooperatifin iflasına karar verildiğinden İİK'nun 198. maddesi uyarınca iflas halinde konusu para olmayan borçlar da para borcuna dönüşeceğinden tapu iptali ve tescil istenemeyeceği anlaşılmakla bu talebin reddi gerekmiştir.
@@ -104,6 +118,8 @@ etmiştir.İddia ve savunmalar, yapılan yargılama, toplanan deliller, hüküm 
 KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/10/2023 tarih ve 2021/933 E - 2023/938 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2024/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002367800)
 
 Dava, kooperatif genel kurulunda alınan kararın iptali istemine ilişkindir.
 
@@ -120,6 +136,8 @@ Salonunun yıkılıp yerine yapılacak inşaatla ilgili olarak; a) Bu taşınmaz
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Davacılar vekilinin istinaf başvurusunun KABULÜNE, yeniden yargılama yapılmasına gerek olmadığından HMK'nun 353/1.b.2 bendi gereğince Bakırköy 6. Asliye Ticaret Mahkemesinin 2018/424 Esas 2019/1096 Karar ve 21/11/2019 tarihli kararının HMK'nun 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/51 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981378800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Tekmil dosya mündericatı birlikte değerlendirildiğinde; "... lk derece Mahkemesi tarafından kararı ile; yapılan genel açıklamalar, yasa maddeleri, dava dilekçesi ve ekinde sunulan deliller birlikte değerlendirildiğinde; eldeki davanın, kooperatif genel kurul kararının iptali istemli olduğu, işbu davada davalı kooperatifin taşınmaz alım satım yetkisinin bizatihi uyuşmazlık konusu olmadığı, HMK'nun 389/1. maddesine göre uyuşmazlık konusu olmayan şeyler üzerine ihtiyati tedbir konulamayacağı, davacının ihtiyati tedbir talebinde HMK'nun 389/1. maddesinin yasal koşullarının bulunmadığı, başka bir anlatımla ihtiyati tedbirin yasaca aranan koşullarının mevcut bulunmadığı sonuç ve kanaatine varılmakla davacı tarafın ihtiyati tedbir talebinin reddine karar verilmiş "1-Davacı tarafın ihtiyati tedbir talebinin REDDİNE," ..." şeklinde karar verilmiştir.
 
@@ -138,6 +156,8 @@ Maddeleri gereğince aranan gerekli ve ayrıca yaklaşık ispata dair yeterli ko
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 04/08/2023 tarih ve 2023/687 E - sayılı ara kararının hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/2391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981305300)
 
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 Davacının 2003 yılından bu yana her yıl alınan genel kurul kararları ile davalıdan muaacel alacağı bulunduğunu belirterek 2003 yılı Ocak ayı itibariyle aidat talebinde bulunduğunu, davalının yıllar önce davalı kooperatif ile ilişiği kesildiğini, ayrıca davacı kooperatiften istifa ettiğini, böylece davacı kooperatife üye olmadığından davacının aidat alacağı talebinde bulunmasının mümkün olmadığını, Yargıtay kararlarına göre inşaatlar devam ederken üyelerden aidat alınacağı belirtildiğinden davacının davasını kabul etmemekle birlikte davacı taraf devam eden inşaatlar sebebiyle davalıdan aidat alacağı talep etmekteyse de kooperatifin devam eden inşaatlarının seviyesinin bilirkişi marifetiyle saptanması ve tamamlanması gereken miktar belirlenmesi ve aidat alacağı miktarının buna göre belirlenmesi ve akabinde genel kurulda bir karar alınarak üyelere tebliği gerektiğini, ayrıca davacı tarafın müvekkilin temerrüde düştüğünden bahsettiğini, bu hususta alınmış ve davalılara tebliğ edilmiş bir genel kurul kararı dahi bulunmadığından temerrüde düştüğü gerekçesi ile dava tarihinden itibaren %18 faiz oranı ile faiz talebinde bulunmasının kanuna aykırı olduğunu, davalının tapusunu uzun yıllar

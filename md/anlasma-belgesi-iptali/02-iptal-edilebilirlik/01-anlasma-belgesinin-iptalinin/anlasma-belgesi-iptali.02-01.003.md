@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/4021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098486600)
+
 Arabuluculuk anlaşma tutanağının ilâm niteliğinde belge kabul edilmesi, “anlaşılan hususlarda taraflarca dava açılamaz” şeklindeki hüküm, 6325 sayılı Kanun'un 18 inci maddesinin dördüncü ve beşinci fıkralarının gerekçesi ve 6325 sayılı Kanun'un Türkiye Büyük Millet Meclisinde 07.06.2012 tarihinde kabul edilen ilk metninde yer almayan 18 inci maddesinin dördüncü ve beşinci fıkralarının görülen ihtiyaç ve lüzum üzerine yaklaşık beş yıl sonra çıkarılan 7036 sayılı Kanun'un 24 ve 35 inci maddeleriyle Kanun'a eklenmiş olması hususları birlikte değerlendirildiğinde; kanun koyucunun açık iradesinin, arabulucu önünde konuşulup anlaşma tutanağına bağlanan hususların, arabuluculuk anlaşma tutanağı hukuken geçerliliğini yitirmeden hiçbir şartta dava konusu edilmesine müsade etmemek olduğu hususunda tereddüt bulunmamaktadır.
 
 Hiç kuşkusuz anlaşma tutanağındaki imzanın sahteliğinin veya taraflardan birisinin iradesinin fesada uğratılmış olduğunun veya arabuluculuk görüşmesinin usulüne uygun yapılmadığının tespiti durumunda, anlaşma tutanağının iptal edilmesi mümkündür ve iptal kararının kesinleşmesi ile birlikte yukarıda değinilen dava açma yasağı ortadan kalkacağından iptal edilen anlaşma tutanağındaki hususlar dava konusu edilebilecektir.
@@ -29,6 +31,8 @@ Yapılan bu açıklamalar ile yukarıda yer verilen mevzuat hükümleri ve gerek
 
 ## Yargıtay 9. HD 2024/1975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038075500)
+
 Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
 
 Somut uyuşmazlıkta davacı ihtiyari arabuluculuk anlaşma belgesinin geçersizliğini ileri sürerek alacaklarının tahsilini talep etmiş; Mahkemece anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra davanın reddine karar verilmiştir.
@@ -36,6 +40,8 @@ Somut uyuşmazlıkta davacı ihtiyari arabuluculuk anlaşma belgesinin geçersiz
 Bu durumda kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmekte olup davacı tarafça iddia edilen hizmet süresi, ücret ile talep edilen alacakların niteliği birlikte dikkate alındığında kararın, reddedilen ve temyize konu edilen miktar bakımından kesinlik sınırını aşacak mahiyette olmadığı anlaşılmıştır.
 
 ## Yargıtay 9. HD 2023/17975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989086200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı işyerinde 01.04.2013-12.10.2018 tarihleri arasında mekanik ustası olarak çalıştığını, müvekkilinin en son net ücretinin 2.000,00 USD olduğunu, ancak davalı işveren tarafından ücretin bir kısmının bankadan bir kısmının ise elden ödendiğini, müvekkilinin ... sözleşmesinin davalı işveren tarafından haksız olarak sona erdirildiğini, davalı işyerinde fazla çalışma yaptığını, işverence hafta tatili izni kullandırılmadığını, müvekkilinin davalı işyerinde çalışmasından kaynaklanan ve karşılığı ödenmeyen bir kısım işçilik alacaklarının bulunduğunu belirterek ihbar ve kıdem tazminatları ile yıllık izin, ücret, ... bayram ve genel tatil, fazla çalışma ve hafta tatili ücreti alacaklarının faizi ile birlikte davalı taraftan tahsiline karar verilmesini talep etmiştir.
 
@@ -57,6 +63,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2023/11652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984314300)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, davalı Şirket ile aralarında asıl işveren alt işveren ilişkisi bulunan dava dışı ... ... İnş. Tic.
 
 …
@@ -76,6 +84,8 @@ Bu açıklamalara göre somut olayda olduğu gibi davalının ihtiyari arabulucu
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2023/11633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971417000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 500 civarında işçi ile birlikte "Maden Açık Ocak İşletmesi ..." adresinde bulunan maden ocağında ... Madencilik İnşaat San. Tic.
 
@@ -99,6 +109,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2023/8727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922074500)
+
 Davacı asıl dava dilekçesinde; davalı Şirkette yaklaşık üç yıl boyunca çalıştığını, ... sözleşmesinin haksız şekilde feshedildiğini, ardından Şirket bünyesinde bulunan ve ücret ödemelerini yapan R.B'nin imzalaması gereken ücret bordrolarının olduğunu ve bu sebeple belirttiği adrese gitmesi gerektiğini söylemesi üzerine 09.01.2020 tarihinde bu adrese gittiğini, kendisine evrak imzalattıklarını, hesabına 500,00 TL ödeme yapıldığını, daha sonra evrakları hukuk bürosuna götürdüğünü ve imzalattırılan evrakların arabuluculuk tutanağı olduğunu öğrendiğini, tutanakta müzakerelerin iki saat sürdüğü ve bilgilendirildiğine dair ibareler bulunduğunu, ancak iki saat orada kalmasının mümkün olmadığını, kendisine açıklama yapılmadığını, hakkının bu yolla gasp edildiğini, bilgisizliğinden faydalandıklarını, yapılan eylemin gabin niteliğinde olduğunu ileri sürerek ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -121,6 +133,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ...
 
 ## Yargıtay 9. HD 2023/8714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921958300)
+
 Davalı ...
 
 …
@@ -136,6 +150,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2023/2405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893193000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 12 Nisan 2019 tarihinden itibaren davalıya ait işyerinde Beden Eğitimi ve Spor öğretmeni olarak çalıştığını, çalıştığı süre boyunca sözleşme ile belirlendiği hâlde ek derslerinin ücretlerinin, yapmış olduğu fazla çalışma ve fazla süreli çalışma alacakları, hafta tatili ücreti, genel tatil ücreti, asgari geçim indirimi alacaklarının ödenmediğini, sözleşme ile belirlenen ücretinin bir kısmının ücret, bir kısmının da ek ders ödemesi olarak davacının hesabına yatırıldığını, çalıştığı dönemde her zaman bir ücret alacaklı şekilde çalıştırıldığını, pandemi döneminde tam ve kesintisiz çalıştığı hâlde sigorta primlerinin eksik bildirildiğini, hem davacının hem de Kurumun zarara uğratıldığını, bu hususta şikâyet yoluna gidildiğini, davalı Kurumun davacının herhangi bir talebi olmadan ihtiyari arabulucuya başvurduğunu, dava konusu arabuluculuk sözleşmesinin davalının talebi ve zorlaması üzerine tutanağın okunmasına dahi izin verilmeyerek imzalatıldığını, sonrasında davacının çalışmaya devam ettiğini, aynı uygulamanın okulda başka öğretmenlere de yapıldığını öğrendiğini, davacının arabulucunun yanına defalarca gitmesi sonucunda ancak arabulucuk
 tutanağının bir suretini 26.05.2021 tarihinde alabildiğini, sözleşmeyi incelemesi sonucunda Burdur 2.
@@ -154,6 +170,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## İstanbul BAM 12. HD 2026/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205007300)
+
 …
 
 : Davacı dava konusu çekin davalıya hatır çeki olarak verildiğini, bahsi geçen çek nedeniyle davalıya borcunun bulunmadığını, bu hususun davalı ile aralarında yapılan adi yazılı protokol ve arabuluculuk anlaşma tutanağı ile sabit olduğunu belirterek davalı bulunan çekin iptaline karar verilmesini talep etmiştir.
@@ -165,6 +183,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 2026/151 Esas - 2026/164 Karar sayılı 17/02/2026 tarihli kararının, HMK'nın 353(1)a-4-6 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 13. HD 2026/133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194599800)
 
 Dava, ticaret sicilden tasfiye suretiyle terkin edilmiş şirketin ek tasfiye işlemlerinin tamamlanması için TTK 547. maddesine göre ihyası talebine ilişkindir.Mahkemece, davanın kabulüne, karar verilmiş ve karara karşı davalı tasfiye memuru vekili tarafından istinaf başvurusunda bulunulmuştur.Davacı vekili dava dilekçesi ile; Davacı müvekkilinin iş akdi, asıl işveren ... A.Ş. tarafından "işin sona erdiği" gerekçesiyle sona erdirilmiş; müvekkilinin en son işçisi olarak gösterildiği davalı taşeron... Şti. tarafından müvekkili işçi aldatılarak 31.03.2024 tarih ve ... numaralı İhtiyari Arabuluculuk Son Tutanağı ve Anlaşma Belgesi imzalattırıldığını, 31.03.2024 tarih ve ...numaralı İhtiyari Arabuluculuk Son Tutanağı'nın ve Anlaşma Belgesi'nin iptaline, anlaşma belgesinde belirtilen bedelin davacının Mart 2024 dönemi ücretinin yarısına denk geldiğinin tespiti talebiyle Ankara 66. İş Mahkemesinin 2025/191 Esas sayılı dosyası ile dava açıldığını, işbu davanın açılması sonrası ise şirketin tasfiyeye girerek İstanbul Ticaret Sicil Müdürlüğü'nden terkin edildiği anlaşıldığını, bu dosyada taraf teşkilinin sağlanması için eldeki davanın açıldığı belirtilmiştir.TTK'nın 547.
 Maddesinde tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğunun anlaşılması halinde şirketin yeniden tescilinin istenebileceği düzenlenmiştir. Yargıtay 11. Hukuk Dairesinin 2014/14921 Esas - 2014/16864 Karar sayılı ilamında da belirtildiği üzere, Türk Ticaret Kanununun 547. maddesi uyarınca açılacak ihya davasının, tasfiye memuru ve ticaret sicil memurluğuna husumet yöneltilerek açılması gerektiği, TTK. 547/2 Maddesinde;'' Mahkeme istemin yerinde olduğuna kanaat getirirse, şirketin ek tasfiye için yeniden tesciline karar verir ve bu işlemlerini yapmaları için son tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak atayarak tescil ve ilan ettirir,'' hükmü düzenlenmiştir. Dosya içinde bulunan ticaret sicil kayıtları incelendiğinde, ihyası talep edilen şirketin 30/05/2025 tarihinde tasfiye suretiyle ticaret sicilden terkin edildiği, tasfiye memurunun ... olduğu anlaşılmıştır.İhyası talep edilen şirket tasfiye neticesinde ticaret sicilden terkin edildiğinden, ihya talepli davanın tasfiye sürecini tamamlayan tasfiye memuru ile yasal hasım olan İstanbul Ticaret Sicil Müdürlüğü'ne karşı yöneltilmesi gerekir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2020/743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585806900)
+
 Dava, hukuki niteliği itibariyle, geçerli bir kefalet sözleşmesi bulunmadığı iddiasına dayalı olarak davalı banka aleyhine İİK'nın 72. maddesi uyarınca açılmış bir menfi tespit davasıdır. İlk derece mahkemesince, yukarıda açıklanan gerekçelerle davanın reddine karar verilmiş, bu karara karşı davacı vekili tarafından yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. İstinaf incelemesi açısından taraflar arasındaki temel uyuşmazlık, tarafların kabulünde olan ipotek dışında ayrı bir kefalet sözleşmesinin bulunup bulunmadığı, ipotek sözleşmesinde yer alan kefalet sözleşmesinin geçerli olup olmadığı, geçerli ise bu kefaletin ipotek limiti olan 60.000,00 TL dışında ve ona ilaveten ek bir 60.000,00 TL'lik kefalet teminatı verip vermediği noktalarında toplanmaktadır. Taraflar arasında tapu sicil müdürlüğünde imzalandığı ihtilafsız olan 01.11.2004 tarihli ipotek resmi senedine göre: Dava dışı kredi asıl borçlusu ...
 İthalat İhracat Limited Şirketi'ni davalı bankadan kullandığı ve kullanacağı her türlü kredileri temin etmek üzere davacıya ait taşınmaz üzerine 60.000,00 TL tutarlı üst limit ipoteği tesis edildiği anlaşılmaktadır. Aynı ipotek sözleşmesinin 5. maddesinde ise "İpotek limiti miktarınca borcun tamamından müştereken ve müteselsilen kefil sıfatıyla da sorumlu olduğunu/ olduklarını kabul ve taahhüt ettiğini/ettiklerini" hükmü yer almaktadır. Taraflar arasında üst limit ipoteğiyle ilgili bir uyuşmazlık bulunmayıp, uyuşmazlık 5. maddedeki anılan kefalet taahhüdünden kaynaklanmaktadır. Yani, davacı taraf, bu kefalet beyanın ipotekten ayrı ve bağımsız bir borç doğurmadığını, ipoteğin limitinin ödenmesi sonucu kefaletten kaynaklanan ayrı bir borç kalmadığını iddia etmekte; davalı taraf ise ipotek ve kefaletin birbirinden ayrı ve bağımsız olduğunu, ipotek limiti dışında ayrıca ve aynı tutarda kefalet borcunun da doğduğunu savunmaktadır.Davalı tarafından ipoteğin paraya çevrilmesi talebiyle İstanbul ... İcra Müdürlüğünün ...
 
@@ -37,6 +39,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. ma
 
 ## İstanbul BAM 12. HD 2019/636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497389900)
+
 Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır.” şeklinde, 584.maddesi “Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır. ...
 
 (Ek fıkra: 28/03/2013-6455 S.K./77. md) Ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, .... için eşin rızası aranmaz.” şeklinde düzenlenmiş olup, somut olayda kredi sözleşmelerinde tüm kefillerin kefalet tarihleri ve kefalet limitleri yazılı olduğu gibi, kefil .... asıl borçlu şirket yetkilisi olduğu ve ....’nin kefil olduğu 35.000.000-TL bedelli sözleşmede eş rızasının alınmış olduğu dikkate alındığında kefalet geçerlilik şartlarının mevcut olduğu anlaşılmaktadır. Kefil olan şirketlerin yetkililerine kefil olmaları yönünde özel yetki verilmediği ve genel kurul kararı alınmadığı yönündeki itirazlar ise İİK 265.maddesi kapsamında olmayıp ancak genel mahkemelerde açılacak bir davada araştırma ve inceleme konusu yapılarak değerlendirilebilecek itirazlardır.Bununla birlikte, TBK nun 586/1. maddesi; '' Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifade ile yükümlülük altına girmeyi kabul etmiş ise alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir.
@@ -50,6 +54,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;İtiraz eden borçlu .... vekilinin is
 
 ## İstanbul BAM 12. HD 2019/533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498754600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece duruşma yapılarak verilen 28.09.2018 tarihli ek karar ile; borçluların müteselsil kefil konumunda iseler de, malik ve ipotek borçlusu olan ... vefatı ile bu murisin yerine kaim olarak ipotek borçlusu ve maliki konumuna geldiklerinden artık ipoteğin malik lehine olan güvencesinden bu mirasçıların da yararlanması gerektiğini, ipotek miktarı 4.000.000-TL olup dosya borcu da 2.355.851-TL olduğu, İİK. 257/1. maddesinde yer alan " İpotek ile temin edilmemiş olma" şartının somut olayda bulunmadığından,itirazın kabulü ile 2018/202-223 E.K.
 
 …
@@ -60,6 +66,8 @@ Alacaklı Banka tarafından 2.630.616,69-TL alacağın tahsili için 06.03.2018 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Alacaklı/ihtiyati haciz isteyen vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479510600)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, İİK.'nun 257.maddesi uyarınca ihtiyati haciz kararı verilebilmesi için ihtiyati hacze konu alacağın rehinle temin edilmemiş olmasının gerekli olduğu, .... kefalet borcunun kendisi tarafından verilen ipotek ile teminat altına alınmış olduğu gerekçesiyle koşulları oluşmayan ihtiyati haciz talebinin reddine karar verilmiştir.
 

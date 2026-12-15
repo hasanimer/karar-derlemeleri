@@ -55,6 +55,8 @@ Adalet Bakanlığı Bilirkişilik Daire Başkanlığının resmi internet sayfas
 
 ## Danıştay 10. D. 2024/3710 E., 2024/4338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187030000)
+
 DAVANIN_KONUSU : Kayseri Bilirkişilik Bölge Kuruluna bağlı bilirkişi olarak görev yapan davacı hakkında ... Ağır Ceza Mahkemesi’nde “Görevi Kötüye Kullanma, Resmi Belgede Sahtecilik, Zimmet ve Kooperatif Yöneticilerinin Kamu Kurumları Zararına Dolandırıcılık” suçlarından dava açıldığından bahisle başlatılan disiplin soruşturması neticesinde 6754 sayılı Bilirkişilik Kanunu'nun 13. maddesinin 1. fıkrasının (c) bendi ile Bilirkişilik Yönetmeliği'nin 48. maddesinin 1. fıkrasının (c) bendi uyarınca bilirkişilik sicil ve listesinden çıkarılmasına ve UYAP ekranında aktif olan rolünün pasifleştirilmesine ilişkin ... tarih ve ... sayılı Kayseri Bilirkişilik Bölge Kurulu kararı ile bu karara karşı yapılan itirazın reddine dair ... tarih ve ... sayılı kararın iptali istenilmiştir.
 
 …
@@ -63,6 +65,8 @@ Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik o
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1918 E., 2024/1224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138152200)
+
 Dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, dava konusu imar planları ve çevre düzeni planının yapımından önce, ilgili koruma bölge kurulu kararıyla uyuşmazlık konusu taşınmazların II. Derece Doğal Sit Alanı olarak belirlendiği, bu nedenle taşınmazlardaki yapılaşma sınırlamasının tek başına planlardan kaynaklanmadığı, taşınmazların sit alanı olarak belirlenmesine dair işlemin ise planların iptali istemiyle açılan işbu dava kapsamında incelenmesine olanak bulunmadığı, …
 
 …
@@ -70,6 +74,8 @@ Dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde d�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 17/11/2022 tarih ve E:2020/2521, K:2022/9883 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2020/1964 E., 2022/7454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848818800)
 
 …
 
@@ -90,6 +96,8 @@ Dava konusu imar planları yönünden DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1469 E., 2022/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877533400)
+
 Bilirkişilik temel uzmanlık alanlarında aranan şartların düzenlenmesi işleminin 04/10/2018 tarihli olduğu, ek uzmanlık alanı eklenmesi talebine yönelik başvurunun reddine ilişkin bireysel işlemin ise 22/01/2019 tarihinde davalı idare internet sitesinde yayımlandığı ve duyuruda, 6754 sayılı Bilirkişilik Kanunu'nun 15/1. maddesi ile Bilirkişilik Yönetmeliği'nin 42/5. ve 39. maddeleri uyarınca tebliğin ilanen yapılacağının belirtildiği, ek uzmanlık alanı eklenmesi talebi reddedilenlerin itirazlarının değerlendirilmesine ilişkin bireysel işlemin ise 27/02/2019 tarihinde davalı idare internet sitesinde yayımlanarak duyurulduğu ve bu duyuruda da 6754 sayılı Bilirkişilik Kanunu'nun 15/1. maddesi ile Bilirkişilik Yönetmeliği'nin 42/5. ve 39. maddeleri uyarınca tebliğin ilanen yapılacağının belirtildiği, davacı tarafından anılan işlemlerin 22/07/2020 tarihinde öğrenildiğinin iddia edildiği ve 08/10/2020 tarihinde bakılmakta olan davanın açıldığı; bu durumda, bilirkişilik mevzuatı uyarınca, ilanen tebliğ edilen ve son uygulanan işlem olan 27/02/2019 tarihli bireysel işlemden itibaren 60 günlük dava açma süresi içinde dava açılmadığı, bu tarihten çok sonra 08/10/2020 tarihinde açılan davanın
 süresinde olmadığı anlaşıldığından, süre aşımı nedeniyle davanın esasının incelenmesi olanağı bulunmadığı, …
 
@@ -98,6 +106,8 @@ süresinde olmadığı anlaşıldığından, süre aşımı nedeniyle davanın e
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Danıştay Onuncu Dairesinin temyize konu 09/06/2021 tarih ve E:2021/395, K:2021/3180 sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2022/1400 E., 2022/1493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816770900)
 
 …
 
@@ -116,6 +126,8 @@ sayılı Ankara Bilirkişilik Bölge Kurulu kararının iptali istemiyle açıla
 Bölge İdare Mahkemesi'nce istinaf başvurusunun reddi yönünde verilen karar her ne kadar Danıştay'a temyiz yolu açık olmak üzere verilmişse de kesin olup, temyizen incelenmesine hukuki olanak bulunmamaktadır.
 
 ## Danıştay 10. D. 2021/6979 E., 2022/1122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880892100)
 
 Ancak; davacının, 6754 sayılı Kanun'un 13/1-(ç) ve 13/2 maddeleri gereğince uyarılmasına ilişkin ... tarih ve ... sayılı Antalya Bilirkişilik Bölge Kurulu kararı ile bu karara yaptığı itirazın reddine ilişkin ... tarih ve ... sayılı Antalya Bilirkişilik Bölge Kurulu kararının 08/09/2020 tarihinde Bilirkişi Daire Başkanlığının internet sitesinde yayınlanan Bilirkişilerin Uyacağı Rehber İlkeler ve Bilirkişi Raporlarında Bulunması Gereken Standartlar başlıklı işlemin uygulama işlemi olarak kabul edilmesi mümkün görülmemekte olup, bu itibarla; iptali istenen Bilirkişilerin Uyacağı Rehber İlkeler ve Bilirkişi Raporlarında Bulunması Gereken Standartlar ile davacının uyarılmasına ilişkin ... tarih ve ... sayılı Antalya Bilirkişilik Bölge Kurulu kararı ve bu karara yaptığı itirazın reddine ilişkin ... tarih ve ... sayılı Antalya Bilirkişilik Bölge Kurulu kararı arasında 2577 sayılı Kanun'un 5. maddesi uyarınca maddi veya hukuki bir bağlılık ya da sebep sonuç ilişkisi bulunmadığından, söz konusu işlemlerin iptali istemiyle tek dilekçe ile dava açılması ve anılan işlemler farklı yargı makamlarının görevinde yer aldığından her üç işlemin yargısal denetiminin de Danıştayda yapılması mümkün
 değildir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2025/1298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183525700)
+
 18/06/2015 tarihli İstanbul Valiliğinden yeni bir ruhsat aldıklarını, davacıya sözleşmedeki edimlerini yerine getirmeye davet ettiğini belirttiği, taraflar arasındaki sözleşmenin 16/06/2014 tarihli olduğu, ruhsatın iptaline 12/04/2013 tarihinde karar verildiği, sözleşmenin 4. maddesinde ruhsatla ilgili idari kurumlarda doğacak sorunlardan ruhsat sahibi davalının sorumlu olacağının ve çalışmanın idare tarafından durdurulması halinde davalının davacıdan hak talep edemeyeceğinin düzenlendiği, somut olayda objektif ifa imkansızlığı olduğunu ve sözleşmenin kesin hükümsüz olduğunu kabul etmenin mümkün olmadığını, söz konusu arazinin; koruma altında, kültür tabiat varlığı gibi hiç bir şekilde maden ruhsatı verilmeyecek bir alan olmadığı, davalının 03/07/2015 tarihinde İstanbul Valliliğinden yeni bir maden ruhsatı aldığı, geçici ifa imkansızlığı bulunduğu, davacının ruhsatın iptal edilmiş olduğunu bilse dahi, davalının bu sorunu çözeceğini vaad ettiği, sözleşmenin 4. maddesine göre bu sorunları gidermeyi üstlendiği, bu durumda; davacı, davalıya süre vererek, kendisinin de belli bir süre sözleşme ile bağlı kalacağını, sözleşmenin yapıldığı tarihten feshe kadar 1 yıl 15 gün süre geçtiğini,
 davacının, davalı tarafın yeni bir ruhsat alarak sorunu çözmesi için beklemesi gereken makul sürenin fazlasıyla geçtiğini, davacının belli bir süre, ahde vefa kapsamında davalının ruhsat sorununu çözmesini beklediği ancak davalının;
 
@@ -36,6 +38,8 @@ Asliye Ceza Mahkemesi 20015/65 E. sayılı derdest dosyada orman alanlarının i
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1-Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182727800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile dava dışı ... INC arasında Ankara 10. Noterliğinin 22/05/2013 tarihli ... yevmiye numaralı ... kiralama sözleşmesinin imzalandığını, davalının sözleşmeyi müteselsil kefil sıfatıyla imzaladığını, ödenmeyen borçların tahsili amacıyla İstanbul 31.
 
@@ -58,6 +62,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile,2-İstanbul 5. Asliye Ticaret Ma
 
 ## İstanbul BAM 44. HD 2025/1263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176648500)
+
 Davacı vekili dava dilekçesinde özetle; davacı ile davalılar arasında faktoring sözleşmesi imzalandığını, bu sözleşmede Tasfiye Halinde k ..A.Ş.'nin borçlu, diğer davalılar ... ve ...’ın müteselsil kefil olarak imzasının bulunduğunu, davalı şirkete bu sözleşmeye istinaden kredi kullandırıldığını, davalı şirketin kullanmış olduğu faktoring kredisi nedeniyle borcunun bulunduğunu fakat davalı şirketin borcunu vadesinde ödemediğini, bunun üzerine davalılara borcun ödenmesi hususunda ihtarname gönderildiğini, bu ihtarnamede belirtilen güne kadar borcun ödenmemesi üzerine Bakırköy 8.
 
 …
@@ -74,6 +80,8 @@ Noterliği'nin 25/12/2018 tarihli ve ... yevmiye numaralı ihtarnamesi ile hesab
 Usûl ve yasaya uygun İstanbul 8. Asliye Ticaret Mahkemesi'nin 06/07/2022 tarih ve 2021/725 E., 2022/463 K. sayılı kararına karşı davalılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179211300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın teminat mektubu verilmesinden kaynaklı ... Gıda şirketinin gayrinakdi kredi ile kredi kartı kredisi kullandığını, davalı Kenan ...'ın şirketin yetkilisi olduğunu, kredi sözleşmelerine müşterek ve müteselsil kefaleti nedeniyle borcun tamamından sorumlu olduğunu, teminat mektubunun muhatabı olan dava dışı şirketin talebi üzerine müvekkili bankanın 500.000,00 TL'yi muhatap şirkete ödediğini, teminat mektubundan kaynaklı 521.666,67 TL ile ticari karttan kaynaklı 285.700,60 TL kredi borcunun ödememesi üzerine 10.09.2021 tarihli ihtarname ile borcun ödenmesini talep ettiklerini, ancak ödeme yapılmadığını, bunun üzerine davalı aleyhine İstanbul 27. İcra Dairesi'nin ...
 
@@ -96,6 +104,8 @@ Karar sayılı kararlarında belirtildiği üzere alacağın muaccel hale gelebi
 
 ## İstanbul BAM 45. HD 2025/1205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183069900)
+
 Davalı iflas masası vekili cevap dilekçesi özetle; iflas kararının 18/04/2018 tarihinde verildiğini, tasfiye işlemlerinin İstanbul Anadolu 3. İcra ve İflas Müdürlüğünün ...
 
 …
@@ -117,6 +127,8 @@ Davacı (kısmen temlik alan) ...'nın istinaf talebinin bu aşamada incelenmesi
 
 ## İstanbul BAM 14. HD 2025/1170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161007400)
+
 Temlik veren banka tarafından kredi borcunun ödenmemesi üzerine hesabın kat edilmesi neticesinde öncelikle ipoteğin paraya çevrilmesi yolu ile takip başlatılmıştır. Takip sonucunda davalıya ait ipotekli taşınmazın satışı neticesinde satış bedeli mahsup edilerek İİK 152 maddesi gereğince bakiye alacak bedeli yönünden rehin açığı belgesi düzenlenmiştir. Davalı aynı zamanda borçtan ipotek veren olarak sorumlu olmakla birlikte şahsi kefaleti de söz konusudur. Kefalet türü müteselsildir. TMK 881.maddede; ipotek düzenlenmiştir. 884.maddesinde; borçtan şahsen sorumlu olmayan rehinli taşınmaz malikinin borçluya ait koşullar içinde borcunu ödeyerek taşınmazın üzerindeki ipoteğin kaldırılmasını isteyebileceği, alacağın borcu ödeyen malike geçeceği belirtilmiştir. Söz konusu maddede açıkça borçtan şahsen sorumlu olmayan rehinli taşınmaz malikinden bahsedilmektedir. İİK 150/f maddesinin ilk fıkrasında ise; muvakkat rehin açığı belgesi başlığı altında, alacaklının satış talebinden sonra takdir edilen ve kesinleşen kıymete göre merhunun alacağı karşılamayacağı anlaşılırsa alacaklının talebi üzerine kendisine açık kalan miktar için bir muvakkat rehin açığı belgesi verileceği düzenlenmiştir.
 Somut olayda, rehin açığı belgesi alacağı karşılanmayan temlik veren banka adına düzenlenmiştir. İİK 150/f-2fıkrada; alacaklının bu belgeye dayanarak borçlunun diğer mallarının haczini icra müdüründen talep edebileceği ifadelerine yer verilmiştir. Yasal düzenleme kapsamında, davalı vekili tarafından istinaf dilekçesinde emsal olarak yer verilen Yargıtay 12. Hukuk Dairesinin ilamlarının esas alınması söz konusu olmayacaktır. Çünkü rehin açığı belgesi davalı adına düzenlenmemiştir. Diğer taraftan davalı aynı borçtan dolayı müteselsil kefil sıfatıyla şahsen sorumludur. Davalı maliki olduğu bağımsız taşınmaza dair banka yararına ipotek tesis ettirmekle birlikte kredi sözleşmesinde müteselsil kefil olarak borçtan şahsen sorumlu olmuştur. TBK'nın müteselsil kefalete ilişkin hükümleri göz önünde bulundurularak icra takibi başlatılmıştır. TBK 586.maddede: müteselsil kefalet düzenlenmiştir.
 
@@ -126,6 +138,8 @@ Davalı vekilinin aksi yöndeki istinaf nedenlerinin reddi gerekmiştir.Açıkla
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2025/1162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169996500)
 
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede;Dava, finansal kiralama sözleşmesinden kaynaklı alacak nedeniyle başlatılan ilamsız icra takibine vaki itirazın iptali istemine ilişkindir. Davacı vekili, müvekkili şirket ile kiracı ... arasında 29.12.2017 tarihli finansal kiralama sözleşmesi imzalandığını, davalı ...’un bu sözleşmeye müşterek borçlu ve müteselsil kefil olarak katıldığını, alacağın tahsili için başlatılan İstanbul 5. İcra Müdürlüğünün ... E. Sayılı dosyasında davalıların takibe itiraz ettiğini, belirterek itirazın iptali, takibin devamı, %20’den az olmamak üzere icra inkâr tazminatına karar verilmesini talep etmiştir. İstanbul 5. İcra Dairesi'nin ... esas sayılı takip dosyasında, alacaklının ... A. Ş., borçlularının ... San. Tic. ve Paz.
 A.Ş. ve ... oldukları, 09/06/2021 tarihli takipte alacak tutarının 668,64 TL asıl alacak ve 31.471,07 TL sözleşmesel faiz alacağı olmak üzere toplam 32.139,71 TL olduğu, ödeme emrinin ...'a 12/06/2021 tarihinde tebliğ edildiği, diğer takip borçlusu şirkete ödeme emrinin tebliğ edilemediği, tebliğatın iade döndüğü, takip borçluları vekilinin 14/06/2021 tarihinde borca ve takibe itiraz ettiği, takibin durdurulmasına karar verildiği, davanın süresinde açıldığı görülmüştür.Davacı şirket tarafından keşide edileri Beyoğlu 24. Noterliğinin 07.05.2019 tarih ... yevmiye numaralı İhtarnamesinde; davalılara 27,.186,38 'IL Kira ile 4.523,00 TL Kira Temerrüt Faizi, 574,89 TL Sigorta ile 47,14 TL Sigorta Temerrüt Faizi, 966,10 TL Masraf ile 225,99 TL Masraf Temerrüt Faizi Borcu olduğu ve toplam borçların ödenmesi için 60 günlük süre verilmiş olduğu ihtar edilmiştir. İhtarnamenin davalılara 09.05.2019 tarihinde tebliğ edilmiş olduğu anlaşılmıştır. Davacı şirket tarafından 24.07.2019 tarihinde İstanbul 36. İcra Dairesinin ... E. Sayılı icra takibinde; 30.403,68 TI. asıl alacak ile 8.719,00 TL. İşlemiş faiz olmak üzere toplam 39.122,68 TL talep edilmiş olduğu anlaşılmaktadır.

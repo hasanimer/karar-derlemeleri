@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978462700)
+
 Yapı Kooperatifi adına tahsis edilen bağımsız bölümü, davacı satın almak suretiyle kooperatife üye olarak kabul edildiği, bağımsız bölümün fiilen tamamlanarak tapuda 30/12/2016 tarihinde kat irtifakı tesis edildiği, davacının ortağı olduğu davalı ... kooperatifin, birleşen dosya davalısı Birlik Kooperatifine borcu bulunduğuna ilişkin bir iddia ileri sürülmediği, buna göre davacının tüm parasal yükümlülüklerini yerine getirdiği anlaşılmakla tapu iptal tescil talebi yönünden, davanın kabulüne karar verilmesi gerekirken dairemizce anlaşılamayan gerekçe ile reddine karar verilmesi hatalı olmuştur. Gecikme faizi oranı yönünden yapılan değerlendirme de 6101 sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunu'nun 7. maddesi yollamasiyle somut olayda da uygulanması zorunlu olan 6098 sayılı TBK'nın 120. maddesi ile temerrüt faizi, temerrüt faizinin üst sınırı ve yürürlüğü düzenlenmiştir.
 " Kooperatif genel kurullarında kararlaştırılan faiz oranı, TBK 120. maddede düzenlenen temerrüt faizine ilişkindir.Davaya konu aidat miktarı kooperatif genel kurul kararlarıyla belirlendiği ve genel kurul kararları da sözleşme niteliğinde olduğundan ve kooperatif ile üyesi arasında ticari ilişki bulunmadığından davacının takip konusu alacak kalemlerine uygulanması gereken azami faiz oranı TBK’nın 120/2. maddesinde düzenlenmiş yıllık temerrüt faiz oranıdır. Dolayısıyla davacı kooperatif genel kurullarında kabul edilmiş temerrüt faiz oranı, faiz borcunun doğduğu tarihte yürürlükte olan mevzuata yani 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un 2/1. maddesine göre belirlenen yasal faiz oranının yüzde yüz fazlasını aşamayacaktır. " ( Yargıtay 23. Hukuk Dairesi'nin 11/02/2015 tarih 2014/7422 E. 2015/766 K.
 
@@ -30,6 +32,8 @@ Sayılı ilamı) Mahkemece her ne kadar, davacıdan gecikme faizi adı altında 
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, HMK' nın 353/1-b-2 bendi uyarınc Bakırköy 1. Asliye Ticaret Mahkemesinin 2018/62 Esas, 2019/1278 Karar ve 09/12/2019 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 45. HD 2023/1694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978337100)
 
 Ancak yapı kooperatiflerinin genel kurul toplantısında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır." hükmünü; 51/1. maddesi ise "Kanun veya anasözleşmede aykırı hüküm bulunmadıkça, genel kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur" hükmünü içermektedir.Toplanan tutanağının incelenmesinde, hazirun cetvelinde kayıtlı 167 ortaktan 68 ortağın asaletten, 15 ortağın vekaleten olmak üzere toplam 83 ortağın toplantıya katıldığı ve bu haliyle toplantı yeter sayısının karşılandığı anlaşılmaktadır. Mutlak butlan (kesin hükümsüzlük) hali işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır. Genel kurul kararlarının yokluğu, bunda hukuki yararı bulunan herkes tarafından ve bir süreye bağlı olmaksızın ileri sürülebilir. Yok hükmünde olan genel kurul kararları şeklen meydana gelmemiş olması nedeniyle başlangıçtan itibaren hiçbir hüküm doğurmayacağından, bununla ilgili olarak açılan davalar bir tespit davası niteliğinde olacaktır.
 Bir genel kurul kararı şekil ve usul açısından geçerli olmakla birlikte, konusu bakımından TBK m. 27. maddesi uyarınca emredici hukuk kurallarına yahut ahlak ve adaba aykırı veya imkansız ise sonucu yine yokluktur. Kanunun; şekil, usul ve konusu bakımından amir hükümlerine karşı gelinmesi, kamu düzeni ve kamu yararının ihlali anlamına geleceğinden böyle bir kararın geçersiz olması, iptal davasının açılmasına bağlı olmayacaktır. Bu tür kararların tespiti herhangi bir süreye bağlı olmaksızın hukuki yararı olan herkes tarafından muhalefet şerhi aranmaksızın ileri sürülebilir. İptal edilebilirlik ise kanuna, esas mukaveleye ve afaki objektif iyi niyet kurallarına aykırılıktır. İptal edilebilir kararlar yönünden ise davanın 1 aylık hak düşürücü süre içerisinde açılması, red oyu kullanılması ve iptali talep edilen her bir madde bakımından muhalefet şerhinin sunulması gerekmektedir. 1163 sayılı Kooperatifler Kanunu'nun 53. maddesinde, kanuna, ana sözleşmeye ve iyi niyet esaslarına aykırı olduğu iddiası ile genel kurul kararları aleyhine bir ay içinde iptal davası açılabileceği düzenlenmiştir. Bir aylık süre hak düşürücü süredir.
@@ -74,6 +78,8 @@ Maddeler yönünden davacının sadece gündemden çıkarılmasını talep etti�
 
 ## İstanbul BAM 45. HD 2023/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919278100)
+
 Kooperatif ana sözleşmesinde ve ortak kayıt defterinde yazılı bir kayıt bulunmadığından ve ortak ödemelerin 1999'da eşitlendiği ve bir kısım ortakların geç ödemelerine rağmen gecikme faizi tahhakuk ettirilmediği cihetle ödemlerde düzensizlik görüldüğünden A grup ortaklara 28 dubleks daire talebi yerinde olmayıp bu durum ortaklar arasındaki haksızlığı artıracağından ve eşitliği bozacağından ilk sözleşme yapılırken alınan genel kurul kararı gereği 168 normal balkonlu dairenin yine ilk sözleşmede belirlenen bölgelerdeki bloklardan alınması şeklinde geçerliliğinin korunmasının ortaklar menfeatine uygun olduğundan faaliyet raporu D74.-5. maddelerinin gerçeği yansıtmadığı, her iki sözleşmenin zamanında yerine getirilmediği hususu sabit olup ceza-i şartların ikinci sözleşmenin IV. maddesi ve X. maddesi gereğince inşaatın arsa sahibine teslimi 31.12.2010 tarihinde öngörülmüş ve tahliye süresince oluşabilecek geçikmelerin varlığı halinde bu süre 6 ay uzatılacağından ve sözleşmede 'bu süre hiçbir gerekçe ile altı ayı geçmeyecektir' hükmü nazara alınarak altı ay ilavesi ile 30.06.2011 tarihi itibari ile dairelerin teslimi talep edilmesi gerektiği halde söz konusu iptali talep edilen faaliyet
 raporunda 'en geç yıl sonuna (2010) kadar inşaata başlanacağı, 2011 yılı sonunda kooperatif üyelerine evlerini anahtar teslimi verilebileceğinin ileri sürmesi yapılan sözleşme hükümlerinin öncelikle kooperatif tarafından uygulanmadığını göstermekte olup; faaliyet raporunun B/4, maddesinin iptalinin ortak menfeatlerine göre uygun olduğu, ayrıca dosya içeriğinden anlaşılacağı üzere inşaata hiç başlanmadığı göz önüne alındığında IV. ve X. maddelerdeki cezai şartın talep hakkının doğduğu, yönetimin bu konuda gecikme cezası isteme veya fesih hakkını kullanmaması yolundaki tutumuna ilişkin faaliyetide yerinde görülmemiştir. Ayrıca faaliyet raporu C maddesi kararının 1 sıra no.lu MSUGT gereği mali tablolar ilkesinde belirtilen açıklık ilkesine uygun düzenlenmemiş olduğu tespit edilmiştir.
 
@@ -84,6 +90,8 @@ Mahkemenin gerekçesinde belirtildiği üzere bekletici mesele yapılan İstanbu
 "1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla uygulanması gereken, dava tarihinde yürürlükte bulunan 6762 sayılı Türk Ticaret Kanunu'nun 380. maddesi “ Bilançonun tasdikine dair olan umumi heyet kararı, aksine sarahat olmadığı takdirde, idare meclisi azalariyle müdürler ve murakıpların ibrasını tazammun eder. Bununla beraber bilançoda bazı hususlar belirtilmemekte veyahut bilanço şirketin gerçek durumunun görülmesine mani yanlış bir takım hususları ihtiva etmekte ise, idare meclisi azalariyle müdürler ve murakıplar, bilançonun tasdikiyle ibra edilmiş olmazlar.” hükmünü içermektedir. Buna göre ibra, kooperatifin gerçek durumunu yansıtmalıdır. Bilanço ve gelir gider tablosu tüm ayrıntıları ile açıklanıp irdelenmişse, genel kurulca verilen ibra kararı, gerçek anlamda borçtan kurtarma ve aklama niteliğini taşır. İbra, sadece genel kurulun bilgisine sunulan işlemleri içerir. Açıklanmamış, belgeye dayandırılmamış ve vasat yetenekli bir ortağın anlayamayacağı konularda ibra yok sayılır.
 
 ## İstanbul BAM 45. HD 2023/695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892613200)
 
 Dava, kooperatif aidat alacağının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -99,6 +107,8 @@ Açıklanan olgular ve 1163 sayılı Kooperatifler Kanunu'nun 53/son maddesinde 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 4. Asliye Ticaret Mahkemesi'nin 2017/592 E. 2018/694 K. sayılı 25/06/2018 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883616700)
 
 Dava, kooperatif üyeliğinden kaynaklı tapu iptal ve tescil davasıdır.
 
@@ -116,6 +126,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 45. HD 2023/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881867200)
+
 Kooperatif uzmanı ... tarafından düzenlenen 29.05.2018 tarihli raporda özetle; Davalı ... KYK'nin 30. 12.2010 tarihinde yapılan 2009 hesap yılı genel kurulunu 6. No'lu gündem maddesinde tapu alan üyelerin dışında kalan üyelerin tapularının arsa sahibinden kooperatife alınması veya kooperatif yönetimince belirtilecek üyelere arsa sahibi kooperatif tarafından tahsisen verilmesinin görüşüldüğü, tapu tahsisen verilmesinin oybirliğiyle kabul edildiği, davalılardan .... Kooperatifi'nin üst birlik olduğu ve diğer davalı ... KYK arasında birlik bağı bulunmayışı, nazara alındığında .... Kooperatifi yönünden ileri sürülen husumet itirazının yerinde olduğu, davalı ...... KYK'nin 11.01.2007 tarih ve 01 sayıda yönetim kurulu kararı ile davacıyı üyelikten ihraç ettiği, davacının içinde bulunduğu bir kısım ortaklar hakkındaki ihraç kararının genel kurul gündemine getirilerek görüşüldüğü ve kooperatifin 01.10.2007 tarihli genel kurul kararıyla davacı ve bir kısım üyelerin ihraçlarına yeniden karar verildiği ancak bu kararın tebliğ edildiğine dair bilgi ve belge bulunmadığı, davacının ihraç kararının iptalini kapsar şekilde Bakırköy 9.
 Asliye Ticaret Mahkemesi'nin 2021/154 E. sayılı dosyasında açılmamış sayılmasına dair verilen karar neticesinde davalı kooperatifin davacı hakkında aldığı ihraç kararın kesinleştiği ve davacının kooperatif üyesi olmadığının kabul edilmesi gerektiği, ihraç kararı kesinleşen kooperatif üyesi olmayan davacının çıkma payının tespiti gerektiği ve yapılan inceleme sonucunda ödeme makbuzlarına göre 57.985,51 TL'nin davacının ödediği ancak 2005 hesap yılı genel kurulunda üyelerden toplanmasına karar verilen 10.500,00 TL'lik ödemeyi yapmadığının kabul ve beyan edildiği," ortaklıktan çıkma durumunda geri iade alacağının 36 ay sonra ödenmesi yönündeki erteleme kararı gereğince (01.10.2007 tarihli olağanüstü genel kurul kararı) alacağın 01.11.2010 tarihinde muaccel olacağı davacının ayrıldığı yıl (2007) kesinleşen genel gider kalemlerinden 70.000,00 TL / 58 üye =1.206,90 TL miktarın davacı alacağından mahsup edilmesi sonucunda 56.778,10 TL tutarındaki geri iade alacağının tahsili gerektiği görüş ve tespitinde bulunulmuştur.
 
@@ -124,6 +136,8 @@ Asliye Ticaret Mahkemesi'nin 2021/154 E. sayılı dosyasında açılmamış say�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE,2-Bakırköy 5. Asliye Ticaret Mahkemesi'nin 2015/1167 Esas, 2018/1039 Karar sayılı ve 19/09/2018 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2023/254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870404600)
 
 Dava; kooperatif üyelik aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
@@ -146,6 +160,8 @@ Davacı kooperatifin 30.06.2000 tarihli genel kurulunda alınan karar, taşınma
 Tüm bu açıklamalardan sonra; davalının davacının kooperatife 20.600,00 TL ödemek suretiyle kooperatif yönetim kurulu kararıyla üye yapıldığı, davalının kooperatifin 30.06.2020 tarihli genel kurul kararına göre B tipi peşin ödemeli üye olduğu, B tipi peşin ödemeli üye statüsünde olan davalının kat farkı, elektrik, su, doğalgaz sayaç ve katılım payları dışında herhangi bir sorumluluğunun bulunmayacağı, genel kurul kararının iptali ve yok hükmünde olduğunun tespitine ilişkin açılan davanın reddine karar verildiği ve kararın Yargıtay denetiminden geçerek kesinleştiği, ilk derece mahkemesince usule uygun, denetime ve karar vermeye elverişli olduğu görülen bilirkişi raporunu hükme esas alarak karar verildiği, mahkemenin uyuşmazlığın tespitine, uygulanacak mevzuat hükümlerine ilişkin belirlemesinin yerinde olduğu, mahkeme kararında usul ve yasaya aykırı bir yön bulunmadığı anlaşıldığından davacının istinaf başvuru talebinin HMK 353/1.b.1 maddesi gereğince esastan reddi gerektiği kanaatine varılmıştır.
 
 ## Sakarya BAM 7. HD 2022/2168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837470600)
 
 Davacılar vekili kooperatif üyeliğinden ihraç kararının henüz kesinleşmemiş olması itibariyle devam eden üyelik hak ve sorumlulukları kapsamında; davacıların kooperatif üyeliğinin aktif hale getirilmesi ve davalı kooperatifçe tek taraflı olarak iptal edilmiş olan D1 Yetki belgelerinin tekrar çıkartılması hususunda ihtiyati tedbir kararı verilmesini istemiştir.
 

@@ -32,6 +32,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle, kıs
 
 ## Danıştay 10. D. 2023/2314 E., 2025/1109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169052900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava konusu işlemin iptali istemi yönünden davanın incelenmeksizin reddine, sulhnamenin iptali isteminin davacılar ...ve ... bakımından ehliyet yönünden reddine, diğer davacılar bakımından reddine, maddi tazminat istemlerinin reddine, manevi tazminat istemlerinin ise kısmen kabulüne, kısmen reddine karar verilmiştir.
 
 …
@@ -46,9 +48,13 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle, kıs
 
 ## Danıştay 3. D. 2024/1963 E., 2025/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151143400)
+
 DÜŞÜNCESİ : Uyuşmazlık, davacı adına 2024/Şubat dönemi için ihtirazi kayıtla verilen beyanname üzerinden tahakkuk ettirilen katma değer vergisinin kaldırılması ve 26/04/2014 tarih ve 28983 sayılı Resmi Gazetede yayımlanan Katma Değer Vergisi Genel Uygulama Tebliği'nin "Avukatlık Ücretleri" başlıklı I-B-4. bölümünde yer alan "...Avukatlar aldıkları bu para için davayı kazanana serbest meslek makbuzu düzenler ve makbuzda alınan tutar üzerinden KDV hesaplayıp ayrıca gösterirler. Mahkeme kararında "KDV hariç" şeklinde bir ifadenin yer almaması halinde, vekalet ücretinin KDV dahil olduğu kabul edilir ve iç yüzde oranı uygulanmak suretiyle hesaplanan KDV, düzenlenen serbest meslek makbuzunda gösterilir." kısmının iptali istemine ilişkindir.
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2024/13 E., 2025/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161912300)
 
 Davacı tarafından, belirtilen nedenlerle Daire kararının bozulması gerektiği ileri sürülmektedir.
 
@@ -66,6 +72,8 @@ Danıştay Dördüncü Dairesinin 08/06/2023 tarih ve E:2021/5005, K:2023/3417 s
 
 ## Danıştay 13. D. 2024/1782 E., 2025/169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143342100)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -79,6 +87,8 @@ Avukatlık Asgari Ücret Tarifesi'nin "Avukatlık ücretinin kapsadığı işler
 Yargılamanın yenilenmesi isteminin reddine ilişkin ...İdare Mahkemesinin... tarih ve E:..., K:... sayılı temyize konu kararının hüküm fıkrasına "Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen ...-TL avukatlık ücretinin davacıdan alınarak davalı idareye verilmesine" ibaresinin eklenmesi suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 5. D. 2024/14865 E., 2024/20182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148238500)
 
 Davacı tarafından; Dava konusu işlemin sivil ölüm sonucu doğurduğu, bu işleme karşı yapılacak hukuki denetimin bağımsız ve tarafsız mahkemelerce yapılması gerektiği, doğal hakim ilkesini ihlal eden özel yetkili mahkemelerce yapılan yargılamanın hukukilikten uzak olduğu, temyize konu kararın hukuka aykırı olduğu iddia edilmektedir.
 
@@ -104,6 +114,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 10. D. 2023/3401 E., 2024/3540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116808800)
+
 Davacı tarafından, "kamu yararı kararı"nın ilgili Bakanlıkça alınması gerekirken Valilik tarafından alındığı, bölgede bulunun diğer OSB'lerin doluluk oranlarına ilişkin bir değerlendirme yapmadan "kamu yararı kararı" verildiği ileri sürülmektedir.
 
 …
@@ -118,6 +130,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 3. D. 2024/1535 E., 2024/2999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086265600)
+
 Dava konusu istem: Davacı adına, komisyon karşılığı sahte fatura düzenlediği yolunda saptamalar içeren vergi tekniği raporunu done alan takdir komisyonu kararlarına dayanılarak 2017 yılının Ocak ila Aralık dönemleri için re'sen salınan üç kat vergi ziyaı cezalı katma değer vergisinin kaldırılması istemine ilişkindir.
 
 …
@@ -129,6 +143,8 @@ Dava konusu istem: Davacı adına, komisyon karşılığı sahte fatura düzenle
 Bakılmakta olan dava, davacı adına komisyon karşılığı sahte fatura düzenlediği yolundaki tespitleri içeren vergi tekniği raporunun done alındığı takdir komisyonu kararına dayanılarak dayanılarak ihtilaflı dönem için yapılan cezalı tarhiyata karşı açılmış; verilen karara yönelik istinaf başvurusunun reddi üzerine davalı idare bu kez temyiz yoluna başvurmuştur. Temyiz başvurusu, çoğunluk görüşüyle, kararın “hukuki denetimle sınırlı” olarak incelenmesi sonucunda bozulmasını gerektirecek bir neden bulunmadığı belirtilerek reddedilmiş ve kararın onanmasına karar verilmiştir.
 
 ## Danıştay 4. D. 2023/5649 E., 2024/2279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069322700)
 
 İlk Derece Mahkemesi kararının özeti: Danıştay bozma kararı üzerine verilen İdare Mahkemesi kararında; keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporu uyarınca, dava konusu taşınmazın işgalinden dolayı davacıdan 153.702,00 TL ecrimisil istenilmesi yerinde olduğu sonucuna varılmıştır. Belirtilen gerekçelerle davanın reddine karar verilmiştir.
 
@@ -143,6 +159,8 @@ Bu durumda; anılan hususun yeniden yargılama yapılmasına ihtiyaç duyulmayan
 Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanun'un 49/1-(b) maddesi uyarınca temyiz edilen kısmının yukarıda belirtildiği şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 10. D. 2022/8838 E., 2024/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083152300)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -162,6 +180,8 @@ Kararın; davacı lehine vekalet ücretine hükmedilmesi, davalı idare lehine t
 
 ## Danıştay 10. D. 2020/1970 E., 2024/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094151800)
+
 Yukarıda yer verilen Kanun hükümlerine dayanılarak, Ceza Muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının talebi üzerine müdafi veya vekillerin görevlendirilmeleri ile bu kişilere yapılacak ödemelere ilişkin usul ve esasları düzenlemek amacıyla Adalet Bakanlığı tarafından hazırlanan "Ceza Muhakemesi Kanunu Gereğince Müdafi ve Vekillerin Görevlendirilmeleri İle Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmelik" 2.3.2007 tarih ve 26450 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiştir. Anılan Yönetmeliğin, "Ücret" başlıklı 8. maddesinde, "(1) Ceza Muhakemesi Kanunu gereğince baro tarafından görevlendirilen müdafi veya vekile Avukatlık Asgari Ücret Tarifesinden ayrık olarak hazırlanacak "Ceza Muhakemesi Kanunu Gereğince Görevlendirilen Müdafi ve Vekillere Yapılacak Ödemelere İlişkin Tarife" gereğince ödenecek meblâğ Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanır. (2) Müdafi veya vekilin görevi gereği yaptığı zorunlu yol giderleri ile kendisi tarafından karşılanması durumunda temyiz, istinaf ve itiraz harçları ayrıca ödenir.
 (3) Müdafi veya vekile Tarife gereğince ödenen meblâğ, zorunlu yol giderleri ve müdafi veya vekil tarafından ödenen temyiz, istinaf ve itiraz harçları yargılama giderlerinden sayılır.", "Tarife" başlıklı 9. maddesinde, "(1) Ceza Muhakemesi Kanunu gereğince baro tarafından görevlendirilen müdafi veya vekile ödenecek meblâğ, Türkiye Barolar Birliğinin görüşü de alınmak suretiyle Adalet ve Maliye Bakanlıkları tarafından her yıl Aralık ayında hazırlanan ve 1 Ocak tarihinden geçerli olmak üzere düzenlenen Tarifede gösterilir.
 
@@ -170,6 +190,8 @@ Tarife ayrıca Resmî Gazete’de yayımlanır.", "Ödemeye ilişkin esaslar" ba
 (2) Zorunlu yol giderlerine de buna ilişkin belge, gider pusulası veya avukatın rayice uygun yazılı beyanı üzerine hak kazanılır. (3) Müdafi veya vekilin; görevlendirme yazısı, katıldığı soruşturma veya kovuşturma evresine ilişkin tutanağın onaylı örneği, evrakın çok sayıda olması hâlinde ilk ve son sayfası ve varsa yapmış olduğu zorunlu yol giderlerine ilişkin belge, gider pusulası veya rayice uygun yazılı beyanı ile serbest meslek makbuzunu baroya vermesi üzerine, baro tarafından bu Yönetmelik ve Tarife hükümlerine göre gerekli incelemeler yapılıp hukukî yardımın yapıldığı Cumhuriyet başsavcılığı veya mahkemelere göre gruplandırılmış ayrıntılı ödeme listeleri geliş tarihi esas alınmak suretiyle en geç on gün içinde hazırlanır ve ekindeki dayanak belgeler ile birlikte soruşturma veya kovuşturmanın yapıldığı yer Cumhuriyet başsavcılığına teslim edilir.(...), (7) Beşinci ve altıncı fıkra gereğince yapılan ödemeler, yargılama giderlerinin hesabında dikkate alınmak üzere soruşturma ya da kovuşturma dosyasına bildirilir. (8) Ödeme emri belgeleri, soruşturma veya kovuşturmanın yapıldığı yer Cumhuriyet başsavcılığınca gecikmeksizin düzenlenir." kuralı yer almıştır.
 
 ## Danıştay 3. D. 2023/2560 E., 2023/5246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039115000)
 
 …
 
@@ -191,6 +213,8 @@ Bakılmakta olan dava, sahte fatura kullanma fiili sebebiyle yapılan vergi ziya
 
 ## Danıştay 4. D. 2022/2168 E., 2023/4067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006761200)
+
 Davacı tarafından temyiz dilekçesinde ileri sürülen iddialar, bozulması istenilen kararın dayandığı gerekçeler karşısında yerinde ve kararın bozulmasını sağlayacak durumda görülmemiştir.
 
 …
@@ -204,6 +228,8 @@ Davacı tarafından temyiz dilekçesinde ileri sürülen iddialar, bozulması is
 Bölge İdare Mahkemesi kararının diğer kısmının ONANMASINA …
 
 ## Danıştay 4. D. 2020/2705 E., 2023/2422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937178600)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -219,6 +245,8 @@ Temyize konu … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3618 E., 2023/658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006144700)
+
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 tarih ve E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
 avukatlık ücretine hükmedileceği şeklindeki düzenleme, hukuka ve hak arama özgürlüğüne aykırı olduğundan bu maddeye ilişkin yürütmenin durdurulması isteminin kabulüne" karar verildiği, …
@@ -230,6 +258,8 @@ Yargı kararları göz önüne alınarak hazırlanan ve 20/11/2021 tarih ve 3166
 Yukarıda özetlenen gerekçeyle kısmen davanın reddine …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3001 E., 2023/655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006186900)
 
 5- 2018 yılı Avukatlık Asgari Ücret Tarifesinin "Avukatlık Ücret Tarifesi" bölümünde yer alan İkinci Kısım, İkinci Bölümünün 23. maddesinin (b) bendinde yer alan, "Duruşmalı işlerde 3.300,00 TL" ibaresi yönünden;
 
@@ -244,6 +274,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/665 E., 2023/128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877526700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacı ...'ın, ...
 
 …
@@ -257,6 +289,8 @@ Bu durumda, Dairelerince yapılan değerlendirmede, ölmüş kişi adına dava a
 Davalı idareler lehine vekalet ücretine hükmedilmemesine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, kararın kaldırılması, A.A.Ü.T. uyarınca belirlenen …TL vekalet ücretinin davayı açan avukattan alınarak davalı idarelere ödenmesi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesinin temyize konu … tarih ve E:…, K:… sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/8785 E., 2023/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925748100)
 
 1136 sayılı Avukatlık Kanunu'nun 164. maddesi uyarınca avukatlık ücreti, avukatın hukukî yardımının karşılığı olan meblâğı veya değeri ifade etmektedir.
 

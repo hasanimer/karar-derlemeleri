@@ -82,6 +82,8 @@ Nitekim söz konusu kararlarda tartışılan gerçekleşmiş bir fesih sonrasın
 
 ## Yargıtay 9. HD 2026/87 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204750700)
+
 Davalı vekili cevap dilekçesinde; hak düşürücü süre içerisinde dava açılmadığını, arabuluculukta anlaşılan hususlar bakımından müvekkili Şirkete dava yöneltilmesinin mümkün olmadığını, davacıya arabuluculuk anlaşmasına istinaden tüm hak ve alacakların eksiksiz bir biçimde banka kanalıyla ödendiğini, davacının serbest iradesi ile ihtirazı kayıt ileri sürmeksizin tutanakları imza altına aldığını, davacının baskı, tehdit vb. şekilde iradesinin sakatlanmasının söz konusu olamayacağını, davacının müvekkili Şirketin genel merkezinde çalıştığını, ...
 
 …
@@ -98,6 +100,8 @@ Dairece oy çokluğuyla, İlk Derece Mahkemesince ihtiyari arabuluculuk tutanağ
 
 ## Yargıtay 9. HD 2025/7494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204050100)
+
 Davalı vekili cevap dilekçesinde; arabuluculuk sürecinde taraflar arasında ihtiyari arabuluculuk yapılarak anlaşmaya varıldığını ve belirtilen ödemelerin eksiksiz olarak yapıldığının açık şekilde belirtildiğini ve hiçbir hak ve alacağının olmadığı konusunda anlaşılmış olmasına rağmen davacının kötüniyetle hareket etmeye devam ederek huzurdaki davayı ikame ettiğini, davacının anlamadan ve okumadan zorla anlaşma belgesini imzalamasının söz konusu olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -109,6 +113,8 @@ Tüm dosya kapsamı dikkate alındığında; arabuluculuk sürecinin şeffaf bir
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/7421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179299900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 21.04.2014-20.05.2019 tarihleri arasında ...
 
@@ -129,6 +135,8 @@ Davacının talebi ile bağlı kalınarak, davacı işçinin sadece davalı ... 
 
 ## Yargıtay 9. HD 2025/5338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175417900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 11.04.2022-11.09.2023 tarihleri arasında davalı işyerinde çalıştığını, iş sözleşmesinin 11.09.2023 tarihinde davalı işveren tarafından haksız olarak feshedildiğini, usule, kanuna ve arabuluculuk ilkelerine aykırı olarak düzenlenen arabuluculuk toplantısı sonucunda müvekkilinin baskı altında kalarak yasal haklarının çok altında bir tutarı almaya zorlandığını, müvekkilinin iş sözleşmesinin haksız olarak feshinden ve uğradığı mobbingden doğan haklarının ikame edilebilmesi için davaya konu arabuluculuk anlaşma tutanağının, davacının iradesinin imza anında sakat olması sebebi ile iptalinin gerektiğini ileri sürerek ihtiyari arabuluculuk faaliyeti sonrası düzenlenen anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -144,6 +152,8 @@ Tüm dosya kapsamı dikkate alındığında; dinlenen taraf tanık beyanları da
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138099100)
 
 Davacı vekili; müvekkilinin 15.11.2017 günü, davalılardan Nidapark İstinye isimli projeden 2. Blok 9 numaralı bağımsız bölümü satın aldığını, noterde 26.01.2018 tarihinde taşınmaz satış vaadi sözleşmesi imzaladığını, sözleşme uyarınca taşınmazın tesliminin 26.01.2018 tarihinden itibaren 36 ay içerisinde olmakla en geç 26.01.2021 tarihinde gerçekleşmesi gerektiğini, ancak teslimin 31.10.2022 tarihinde gerçekleştiğini, 26.01.2021 tarihi ile 31.10.2022 tarihi arasında kalan sürede müvekkilinin uğradığı müspet tüm zararların davalılarca giderilmesi gerektiğini, taraflar arasında yapılan 07.01.2022 tarihli arabuluculuk anlaşma tutanağına göre "SATICI/Taraf 3, Sözleşme'ye konu bağımsız bölümün tesliminde yaşanan gecikme ve bu nedenle ALICI/Taraf 1'in bağımsız bölümünün teslim edileceği tarihe kadar uğradığı ve uğrayacağı tüm kira kaybının tazmini için ALICI'nın TR39 0001 5001 5800 ...
 
@@ -161,6 +171,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 9. HD 2024/11005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101659500)
+
 Davalı vekili cevap dilekçesinde; davacının 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'na (5510 sayılı Kanun) 7438 sayılı Kanun ile eklenen geçici 95 inci madde kapsamında emekliliğini talep ederek kendi isteği ile iş sözleşmesini sonlandırdığını, sözü edilen düzenlemeden faydalanmak isteyenlerin hak kaybına uğramamaları, başvuru yaptıkları ay itibarıyla emekli maaşına hak kazanmaları için salt bilgilendirme amaçlı e-posta gönderildiğini, işçilere gönderilen e-posta içeriğinde hiçbir zorlama söz konusu olmayıp emeklilik imkânından faydalanma düşüncesinde olanlar ibaresi ile başvurunun kişilerin ... iradelerine bırakıldığını, dolayısıyla çalışanlar üzerinde baskı yapılmadığını, davacının irade fesadı iddiasının ve sair iddialarının gerçeği yansıtmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -174,6 +186,8 @@ Bölge Adliye Mahkemesi tarafından da bu olgular kabul edilmesine rağmen somut
 Arabuluculuk yoluyla yapılan anlaşmanın iptaline yönelik dava niteliği itibarıyla bir tespit davasıdır. Bu dava ile borçlar hukuku sözleşmesi niteliğindeki anlaşmanın geçersizliğinin tespiti istenmektedir. Her tespit davasında olduğu gibi burada da 6100 sayılı Kanun'un 106 ncı maddesi uyarınca güncel hukuki yararın varlığı aranacaktır. Davacı söz konusu davayı açmakta güncel hukuki yararının varlığını ortaya koymak durumundadır.
 
 ## Yargıtay 9. HD 2024/10412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067271000)
 
 Davalı vekili cevap dilekçesinde; tarafların ihtiyari arabulucu önünde dava konusu alacaklara ilişkin anlaşma belgesi düzenlediğini, davacının ilk anlaşma belgesinin geçersizliğinin iptali veya geçersizliği yönünde bir karar sunmadan dava açamayacağını, alacakların zamanaşımına uğradığını, davacının belirsiz alacak davası açmasında hukuki yararı bulunmadığını savunarak davanın reddini istemiştir.
 
@@ -191,10 +205,14 @@ Somut olayda İlk Derece Mahkemesince iki davacı tanığının dinlenmesi için
 
 ## Yargıtay 9. HD 2024/10390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067150700)
+
 Bu açıklamalar ışığında belirtmek gerekir ki, başvuru konusu uyuşmazlığın giderilmesi talebine konu davalarda, her bir dosyadaki iddia, savunma ve delil durumuna göre irade bozukluklarının ispatı hususu farklılık gösterebilir. Bu hâlde uyuşmazlığın giderilmesi talebine konu kararlar birbiri ile çelişir gözükmekte ise de bu çelişki; dosya kapsamı, sunulan deliller ve dosyalardaki ispat durumu ile ilgilidir. İspat ise, her bir dosya yönünden ayrı ayrı ele alınması gereken bir husustur. Taraflarca hazırlama ilkesinin uygulandığı davalarda, taraflarca dosyaya sunulan delillerin ayrı ayrı değerlendirilmesi gerektiği, deliller çerçevesinde iddia ile savunmanın ispat edilip edilemediği hususunun ayrı ayrı değerlendirilmesi gerektiği muhakkaktır. Bu bağlamda uyuşmazlığın giderilmesi istemine konu Bölge Adliye Mahkemeleri ve istinaf incelemesine esas İlk Derece Mahkemeleri kararları incelendiğinde; uyuşmazlığın giderilmesi istemine konu dosyalardaki delil ve ispat durumunun aynı olduğu ve buna rağmen farklı sonuca ulaşıldığı hususu belirlenememektedir.
 Bölge Adliye Mahkemelerince dosya kapsamında yer alan deliller ve somut olayın koşulları gözetilerek hüküm tesis edilmesi, bir diğer ifade ile somut olaya özgü nitelikte kararlar verilmesi durumunda, bölge adliye mahkemeleri kararları arasında giderilmesi gereken bir uyuşmazlığın bulunduğundan söz edilemez.
 
 ## Yargıtay 9. HD 2024/9150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053711200)
 
 Davalı vekili cevap dilekçesinde; arabuluculuk anlaşma belgesinin tarafsız bir arabulucu önünde ve tarafların ... iradeleri neticesinde düzenlenerek imza altına alınmış olduğunu, taraflar arasında imzalanan arabulucu belirleme tutanağı ile uyuşmazlığın dava şartı arabuluculuk yoluyla çözümlenmesi için arabulucunun seçildiğini, arabulucu anlaşma belgesine ibraname görünümü kazandırılmaya çalışıldığı ve bu hâliyle de mevzuata uygun bir ibranamenin bulunmadığı yönündeki iddianın yerinde olmadığını savunarak davanın reddini istemiştir.
 
@@ -207,6 +225,8 @@ Dairemizin 18.12.2023 tarihli bozma ilâmı ile; davacının arabulucuya kendisi
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2024/8495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097295100)
 
 Davacı vekili dava dilekçesinde; 18.10.2019 tarihinde davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın başvuru sahibinin yönetimindeki araçla karıştığı trafik kazası sonucu davacının yaralanarak malul kaldığını belirterek 3.740,00 TL bakiye sürekli iş göremezlik tazminatı, 50,00 TL geçici iş göremezlik tazminatı, 50,00 TL geçici bakıcı gideri tazminatı ve 1.260,00 TL rapor ücretinin davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle taleplerini 54.846,43 TL sürekli iş göremezlik tazminatı, 9.899,15 TL geçici iş göremezlik tazminatı, 1.918,80 TL geçici bakıcı gideri tazminatı ve 1.260,00 TL rapor ücreti olarak yükseltmiştir.
 
@@ -224,6 +244,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem H
 
 ## Yargıtay 11. HD 2024/4526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061280300)
+
 Davacı vekili dava dilekçesinde; ...Tarım Ürünleri Gıda Mad. San. ve Tic. Ltd.
 
 …
@@ -239,6 +261,8 @@ Davalı vekili cevap dilekçesinde; davacının dayandığı satış sözleşmes
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2023/19753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117753600)
 
 Davalı vekili cevap dilekçesinde; arabuluculuk anlaşma belgesinin tarafsız bir arabulucu önünde ve tarafların ... iradeleri neticesinde düzenlenerek imza altına alınmış olduğunu, taraflar arasında imzalanan arabulucu belirleme tutanağı ile uyuşmazlığın dava şartı arabuluculuk yoluyla çözümlenmesi için arabulucunun seçildiğini, arabulucu anlaşma belgesine ibraname görünümü kazandırılmaya çalışıldığı ve bu hâliyle de mevzuata uygun bir ibranamenin bulunmadığı yönündeki iddianın yerinde olmadığını savunarak davanın reddini istemiştir.
 
@@ -262,6 +286,8 @@ Bu açıklamalara göre davacının, arabuluculuk anlaşma belgesinin arabulucul
 Anlaşma belgesinin iptaline ilişkin bu dava ile sözleşmenin geçersizliğinin tespitine karar verildiğinde davacının doğrudan alacağına kavuşması ya da işe iadesinin gerçekleşmesi mümkün olmayacaktır. Başka bir anlatımla …
 
 ## Yargıtay 9. HD 2023/17832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986046200)
 
 İlk Derece Mahkemesince yapılan yargılama sonunda davanın reddine karar verilmiştir.
 

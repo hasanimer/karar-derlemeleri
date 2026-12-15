@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/3860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490529800)
+
 Davacı vekili, müvekkili kooperatif ortağı olan davalının, ....04.2010 tarihli genel kurulda alınan karar gereğince tespit edilen kesin maliyet bedelini ödemediğini, alacağın tahsili amacıyla başlatılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile %40 ... inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -39,6 +41,8 @@ Verilen makul süre içinde rapor sunulmaması halinde, yukarıda açıklanan il
 SONUÇ :Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/3747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490492000)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi iken üyelikten ayrıldığını, üyelikten ayrıldığı tarihe kadar yaklaşık ....300,00 TL para yatırdığını, ödemelerin iadesi konusunda ... .... Noterliği'nin ........2010 tarih 53522 yevmiye numaralı ihtarnamesini keşide ettiğini, ihtara rağmen ödeme yapılmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile ....300,00 TL alacağın ödeme yapıldığı tarihten itibaren işleyecek faizi ile davalıdan tahsilini, davalı kooperatif adına kayıtlı gayrimenkuller ile banka hesaplarına tedbir konulmasını talep ve dava etmiştir.
 
@@ -63,6 +67,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2013/3484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489964100)
+
 Davacı vekili, davalı kooperatife ait bir bağımsız bölümün müvekkiline satıldığını ve bedelinin müvekkilinden tahsil edildiğini, yapılan ihtara rağmen bağımsız bölümün tapusunun verilmediğini, taşınmaz üzerinde kooperatif borçları nedeniyle hacizler bulunduğunu ileri sürerek, müvekkiline satılan bağımsız bölümün tapu kaydının iptali ile müvekkili adına tapuya kayıt ve tescilini, olmadığı takdirde şimdilik 150.000,00 TL'nin faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, kooperatif üyesi olan davacının aidat borçlarını ödemediğini, üyelikten kaynaklanan yükümlülüklerini yerine getirdiği takdirde ferdileşmeye geçildikten sonra davacıya talep ettiği dairenin tapusunun verileceğini, şu aşamada tescilin mümkün olmadığını, ortakların borçlarını ödemeleri, işveren arsa sahibi ile ilgili sorunların halledilmesi ve iskân harçlarının alınması sonrasında ferdileşmeye geçileceğini savunarak, davanın reddini istemiştir.
@@ -77,6 +83,8 @@ Yönetim kurulunun ....09.2001 tarihli üyeliğe kabul kararının, ....01.2002 
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/3401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489560300)
 
 Davacı, davalı kooperatifin 1999 yılından beri ortağı olduğunu, 2011 yılında yapılan yıllık olağan genel kurul toplantısının hazirun listesinde isminin olmasına rağmen 31.03.2012 tarihinde yapılan yıllık olağan genel kurul toplantısına davet edilmediği gibi kooperatif yönetim kurulu hazirun listesine isminin yazılmadığını, bu durumu yazılı olarak sorduğunda ortaklık şartını kaybettiğinden dolayı ortaklıktan çıkarıldığına ilişkin imzasız şekilde yazı ile gönderildiğini ileri sürerek, 31.03.2012 tarihinde yapılan yıllık olağan genel genel kurulun iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -96,6 +104,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davacının diğ
 
 ## Yargıtay 23. HD 2013/3010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490273700)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, yönetim kurulunun 09.04.2009 tarihli kararıyla kooperatif üyeliğinden ihraç edilmiş olduğunu, ihraca konu olan 570.00 TL'lik anapara borcunun ....01.2009 tarihinde kooperatifin banka hesabına ödediğini, ihraca esas iki ihtarnamede yer alan borç tutarlarında farklılıklar olduğunu, anaparaya işletilen gecikme faizi alacağının zamanaşımına uğradığını ileri sürerek, davacı hakkında alınan ihraç kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davacının parasal yükümlülüklerini yerine getirmediğini, ihracın haklı olduğunu savunarak, davanın reddine karar verilmesini talep etmiştir.
@@ -109,6 +119,8 @@ Kooperatif genel kurullarında aidat ödemelerinin geciktirilmesi halinde alınm
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle sonucu itibariyle yerinde görülen kararın değişik gerekçe ile ONANMASINA …
 
 ## Yargıtay 23. HD 2013/2766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486634300)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ....04.2006 tarihli yönetim kurulu kararı ile parasal yükümlülüklerini yerine getirmediği gerekçesiyle ihraç edildiğini, ihraca dayanak ihtarnamelerin Kooperatifler Kanunu'nda belirlenen şekilde tanzim edilmediğini, ihtarnamalerde asıl borç ve faiz miktarının ayrıntılı olarak belirtilmesi gerektiğini, toplam miktarın ödenmesini içeren ihtarnamelerin geçerli olmadığını, ihtarnamelerin ve ihraç kararının müvekkiline tebliğ edilmeden,ilgisiz kişilere tebligat yapılmak suretiyle ihraç kararı verildiğini, ihraç kararından yeni haberdar olunduğunu ileri sürerek, ....04.2006 tarih ve 48 sayılı üyelikten ihraç kararının iptalini talep ve dava etmiştir.
 
@@ -130,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2013/2410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486171500)
+
 Davacı vekili, davalı kooperatifin ortağı olan müvekkiline kur'ada... Köyü ... K ... pafta 494 ada ... parsel nolu taşınmaz üzerindeki ... nolu tripleks meskenin isabet ettiğini ileri sürerek, varsa müvekkilinin davalı kooperatife olan borcunun belirlenmesini ve belirlenecek olan bu borcun müvekkili tarafından davalı kooperatif adına depo edilmek suretiyle anılan bağımsız bölümün davalı kooperatif adına olan tapu kaydının iptali ile müvekkili adına tapuya kayıt ve tesciline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -148,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 23. HD 2013/1985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481553600)
+
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, asıl davada davacının tek taraflı düzenlediği istifa beyanı ile ortaklık payı dahil ortaklıktan kaynaklanan tüm haklarını, davalı kooperatife iade etmediği, esasında kooperatifçe yapılan imalatların arsanın mütemmim cüz'ü olduğundan iade etmesinin olanaklı da bulunmadığı,bu nedenle istifa beyanının ortaklıktan çıkma anlamında hukuki sonuç doğurmayacağı gerekçesiyle, asıl davanın reddine; birleşen davada ise, davalı ...'in halen, kooperatif ortağı olması nedeniyle, davacı kooperatifçe yapılan masrafların sebepsiz zenginleşme hükümlerine göre talep edilmesinin mümkün olmadığı gerekçesiyle, birleşen davanın reddine karar verilmiştir.
 
 …
@@ -164,11 +180,15 @@ SONUÇ :Yukarıda (...) numarılı bentte açıklanan nedenlerle asıl davada da
 
 ## Yargıtay 23. HD 2013/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480669600)
+
 Yasa koyucu anılan maddede; Esnaf ve Sanatkarlar Kefalet Kredi Kooperatifi ile bankaların, yurt dışı kredi kuruluşları ve uluslararası kurumlardan temin ettikleri kredilere ait bazı işlemlerden harç alınmayacağını belirttiğine göre; Esnaf ve Sanatkarlar Kefalet Kredi Kooperatifinin, kendi özkaynaklarından veya yurtiçi diğer kredi kurumlarından temin ettikleri kredileri, genel kredi sözleşmesiyle gerçek veya tüzel kişilere teminatlı veya teminatsız olarak kullandırmaları halinde 492 sayılı Kanun'un değişik 123/son maddesindeki istisnadan faydalanmaları olanaklı değildir.
 
 Yukarıda belirtildiği üzere, 492 Sayılı Harçlar Kanunu'nun 123/son maddesindeki harç istisnası yurt dışından alınacak kredilerin geri dönüşümü ile ilgili işlemlerle sınırlı olmak üzere uygulanmaktadır. Nitekim, Anayasa Mahkemesi'nin ....01.2010 tarih, 2008/81 Esas ve 2010/... Karar sayılı ilamı ile ... Hukuk Genel Kurulu'nun ....05.2011 tarih ve ...-288 Esas, 471 Karar sayılı ilamı da bu yöndedir. Hükmü temyiz eden davacı kooperatif vekili tarafından verilen temyiz dilekçesinin temyiz kaydı yapılmış ise de 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca temyiz harcının yatırıldığına dair bilgi ve belge bulunmadığından, temyiz harcı yatırılmışsa buna ilişkin belgenin eklenmesi, yatırılmamışsa yatırılması için HUMK\`nın 434/.... maddesi uyarınca davacı vekiline muhtıra çıkarılması, sonucuna göre gerektiğinde dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi veya aynı madde uyarınca mahkemece bir karar verilmesinden, …
 
 ## Yargıtay 23. HD 2013/1711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479499400)
 
 Davacı vekili, müvekkilinin davalı kooperatifte iki ayrı üyeliğinin olduğunu, bu üyelikleri nedeniyle sahip olduğu dairelerinden birini 1988 yılında, diğerini de 2008 yılında üçüncü kişilere sattığını, davalı kooperatifin yönetim kurulu kararı ile, müvekkilinin site dahilinde, konut maliki, oturma hakkı sahibi, genel hizmet tesislerinden birinin maliki veya kiracısı olmadığı gerekçesiyle müvekkilini üyelikten ihraç ettiğini, ihraç kararına karşı genel kurula yaptıkları itirazın da genel kurulda reddedildiğini, ihraç kararı alınmadan önce müvekkiline uygun bir süre içerisinde daire sahibi olması için ihtar yapılması gerektiğini ileri sürerek, ....02.2010 tarihli yönetim kurulunun ve ....04.2011 tarihli genel kurulun ihraçla ilgili kararlarının iptalini talep ve dava etmiştir.
 
@@ -186,10 +206,14 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 23. HD 2013/1640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478578600)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. ve 450. maddeleri yollamasıyla TTK'nın 219/.... maddesi uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurlarının temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan davalı kooperatifin tasfiye devam ediyorsa en son görevde olan tasfiye memuru ya da memurlarının isim ve adreslerini içeren son sicil kaydının getirtilmesi, en son görevde olan tek tasfiye memuru var ise ve bu memurun davacı ve anılan vekile vekaletname veren diğer yönetici olmaması halinde anılan bu tasfiye memuru tarafından hükmü temyiz eden avukata verilmiş bir vekaletnamenin varsa sunulmasının sağlanması, tek bir tasfiye memuru var ise ve bu davacı olmayıp, anılan vekile vekaletname veren diğer yönetici ise başkaca bir işlem yapılmaksızın dosyanın iade edilmesi; birden fazla tasfiye memuru var ise ve içlerinde davacı ve anılan vekile vekalet veren yönetici olmamak koşulu ile bu memurlar tarafından anılan vekile verilmiş vekaletname varsa sunulmasının sağlanması, anılan şekilde vekaletnamelerin sunulması mümkün olmaz ise kooperatife gerekçeli kararın tebliğe çıkarılması ve davacı dışında tespit edilen tasfiye memuru ya da memurlarına tebliği
 ile temyiz süresi beklendikten sonra, kararı temyiz etmeleri halinde temyiz dilekçesinin, kararı temyiz eden kooperatif vekilinin temyizini benimsediklerini yazılı olarak bildirmeleri halinde bu dilekçenin dosyaya eklenmesi ve bu dilekçelerin davacı vekiline tebliği ile temyize cevap süresinin beklenilmesi ve dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 22. HD 2013/1327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248422500)
 
 Davalı Bakanlık vekili; ... Sendikası tarafından .... işyerinin hangi işkoluna girdiğinin belirlenmesinin talep edildiğini, Bakanlıkça yapılan incelemede anılan işyerinin 1 nolu işkoluna girdiğine karar verildiğini, davacı sendikanın iddialarının yerinde olmadığını savunarak davanın reddine karar verilmesini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2008/6977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886947900)
+
 Davacı- birleştirilen davaların davalısı vekili İstanbul 7.Asliye Ticaret Mahkemesi’ nin 1999/171 esas sayılı dosyasında müvekkilinin karşı tarafın bayisi olduğunu, davalının müvekkiline ihtarname gönderip alacaklı olduğunu bildirdiğini ileri sürerek müvekkilinin borçlu olmadığına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı birleştir
 
 ## Yargıtay 12. HD 2008/4023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71426000)
+
 TTK.nun 613. maddesine göre bononun yüzüne konulan her imza aval niteliğinde olduğundan ve bono üzerine "kefil" ibresi konsa dahi bu, aval olarak nitelendirileceğinden, takip dayanağı senedi kefil sıfatıyla imzalayan muteriz borçluda aval veren sıfatını taşır.
 
 TTK'nun 614.maddesi hükmüne göre aval veren kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumludur. Ayrıca, bonoda lehine aval verilen kimse mutlaka bono borçlusu olmalıdır. Bonoda sorumlu olarak görülmeyen bir kimse için verilen aval geçersizdir (Prof. Dr. ... Evrak Hukuku sayf. 802). Somut olayda, muteriz borçlu senette keşidecinin imzasının bulunmadığını ileri sürmektedir. Keşidecisinin imzasının bulunmaması halinde, keşideci için aval vermiş olan şikayetçi senet bedelinden dolayı sorumlu tutulamaz.
@@ -47,6 +51,8 @@ TTK'nun 614.maddesi hükmüne göre aval veren kimin için taahhüt altına girm
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2007/11239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891464000)
 
 Davalı şirket vekilleri, müvekkilinin sadece (1) adet teminat mektubuna kefil olduğunu, bu borcunda davacı bankaya ödendiğini, ancak davacı bankanın (9) teminat mektubu nedeni ile takibe giriştiğini, ayrıca istenen temerrüt faiz oranının da fazla olduğunu öne sürerek davanın reddi gerektiğini savunmuştur. Diğer davalı vekilleri ise, sözleşmenin limit kısımlarının sonradan doldurulduğunu, bu nedenle kefaletin geçersiz olduğunu, ayrıca müvekkilinin sadece bir sözleşmeye imza attığını, bununda limitinin 151.000.000.-TL. olduğunu, müvekkillinin sorumluluğunun bu miktarla sınırlı olduğunu öne sürerek davanın reddini istemiştir.
 
@@ -60,6 +66,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... Koll.Şti.v
 
 ## Yargıtay 19. HD 2007/8589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889661200)
+
 Mahkemece, iddia, savunma, icra dosyası, benimsenen bilirkişi raporuna göre davanın kısmen kabulüne, davalının itirazının 10.959.41 YTL yönünden iptaline takibin devamına, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
 …
@@ -71,6 +79,8 @@ O halde mahkemece kefil davalının dava dışı ...' ın kredi kartı borcundan
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/7123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842390600)
 
 Davacı, davalının dava dışı şahıs lehine düzenlediği bonoyu kendisinin de kefil olarak imzaladığını, üçüncü şahsın giriştiği takip sonucunda kefilliği nedeniyle icra dosyasına 6.575.000.000 TL ödemek zorunda kaldığını, ileri sürerek bu paranın tahsiline karar verilmesini istemiştir.
 
@@ -84,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararın
 
 ## Yargıtay 18. HD 2007/2975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879056000)
+
 Davacı vekili dava dilekçesinde, davalılardan...'un Kara Harp Okulu öğrencisi iken 6.11.2005 günlü dilekçesiyle okuldan ayrılma talebinde bulunması üzerine okul idaresinin 10.11.2005 günlü yazısıyla 10.11.2005 tarihi itibarıyla davalının ilişiğinin kesildiğini; yükümlüye öğrenciliği döneminde 30.953 YTL. masraf yapıldığını ileri sürerek yapılan bu masrafın sarf tarihinden itibaren yasal faiziyle beraber davalılardan müştereken ve müteselsilen tahsilini istemiş; mahkemece, alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -96,11 +108,15 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 15. HD 2007/2661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860240000)
+
 2-28.12.1995 tarihli Kâr ve Zarara Katılma Yatırım Akdî ile 21.01.1998 tarihli Kâr ve Zarara Katılma Tadil Akdî başlıklı sözleşmeler davacı ... Özel Finans Kurumu A.Ş. ile dava dışı ... Denizcilik ve Tic.A.Ş. arasında imzalanmıştır. Davalılar ... , ... ve ... bu sözleşmelerde taraf olmadığı gibi müteselsil borçlu veya kefil de değildir. Anılan davalılar, icra takibinin dayanağı olan 09.09.1998 tanzim tarihli ve her biri 900.000 $ bedelli 2 adet bonoyu kefil sıfatıyla imzaladıkları için haklarında icra takibine geçilmiştir. Davalı borçlular tarafından ... ’e yapılan satışın tarihi 11.08.1998, ...’na yapılan satışın tarihi de 29.12.1998’dir. davalı borçlular bakımından borç bonolarının tanzim edildiği 09.09.1998 tarihinde doğmuş olup, ... ’e yapılan satış bu tarihten önceye, ...’na yapılan satış da sonrasına rastlamaktadır. Borcun doğumundan önceki tasarrufların iptâli mümkün olmadığından 142 parseldeki hisse satışına ilişkin olarak davalılar ... , ... , ... , ... ve ... hakkında açılan davanın reddi gerekirken, ... ve ... hakkındaki davanın kabul edilerek bu davalıların tazminatla sorumlu tutulmaları doğru bulunmamıştır. Açıklanan nedenle kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı ... ile davacı alacaklının tüm, davalılar ..., ..., ..., ... ve ...’nın sair temyiz itirazlarının reddine, 2. bent uyarınca hükmün temyiz eden davalılar ..., ..., ..., ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/10697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893196200)
 
 Dava, kredi sözleşmesinden kaynaklanan alacağın tahsili için girişilen genel haciz yolu ile takibe yönelik itirazın iptali ve icra inkar tazminatı talebine ilişkindir.
 
@@ -115,6 +131,8 @@ Ancak kefil olan diğer davalılar yönünden BK.'nun 487 maddesi uyarınca taki
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... ile ilgili temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/9316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847726400)
 
 Davacı, Esnaf ve Kefalet Kredi Kooperatifinden kendisi adına kredi çektiğini, çekilen krediyi sözleşme gereği davalının kullanmasına rağmen geri ödemeleri yapmadığını, bu nedenle davalının yatırması gereken toplam 5.230.000.000 Tl.yi kendisinin ödediğini ileri sürerek, bu miktar alacağın ödeme tarihlerinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

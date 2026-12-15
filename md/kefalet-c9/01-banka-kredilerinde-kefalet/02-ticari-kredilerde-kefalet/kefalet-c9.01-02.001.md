@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2016/3305 E., 2021/1487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788981800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen kararda; davacının, kefil sıfatıyla ... Lastik Sanayi ve Tic. A.Ş. için kredi kullandığı ve kredi sözleşmelerinin birçoğunu da bizzat kefil sıfatıyla imzaladığı, davacının, ... Lastik Sanayi ve Ticaret A.Ş.’nin ... A.Ş.’den kredi kullanımından dolayı kefil sıfatıyla sorumlu olduğunun anlaşıldığı; kullanılan bu krediler nedeniyle davacının sorumluluğunun bulunduğu anlaşılmakla beraber davalı idarece ödemeye çağrı mektubuna konu miktarın yasal düzenleme uyarınca belirlenmesi gerekirken Yönerge'deki temerrüt faizi ve gecikme zammı hükümlerine istinaden tesis edildiği görüldüğünden dava konusu işlemde; ödemeye çağrı mektubunda yer alan ana para yönünden hukuka aykırılık; faiz, temerrüt faizi ve diğer fer'i alacaklar yönünden ise hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -28,6 +30,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Temyize konu Mahkeme kararının dava konusu işlemin iptaline ilişkin kısmının 2577 sayılı Kanun'un 49. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay HGK 2023/1011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976144800)
 
 Somut olayda, takibe dayanak yapılan ... 6. Noterliği'nin 09.08.2018 tarih ve 64623 yevmiye nolu ihtarnamesi ile kredi borçlusu Misya Gıda ... AŞ.'nin kullandığı krediler sebebiyle toplam 29.982.294,56 TL alacağın kat edildiği, Ahg Gıda ... AŞ.'nin kredi sözleşmesinin müteselsil kefili olduğu, şikayetçi borçlu ...'nun maliki olduğu taşınmazda Ahg Gıda ... AŞ.'nin asaleten ve kefaleten doğmuş ve doğacak borçlarının teminatını teşkil etmek üzere alacaklı banka lehine 1.000.000 TL bedelli limit ipoteği tesis edildiği, yine takibe dayanak teşkil eden ve Ahg Gıda ... AŞ.'nin borçları sebebiyle ...'na ipotek veren sıfatıyla gönderilen ... 6. Noterliği'nin 27.08.2018 tarih ve 67053 yevmiye nolu ihtarnamenin şikayetçi borçlunun ipotek resmi senedi ve kredi sözleşmesinde yer alan "... Yolu Caddesi ... Evleri ... Blok Daire: 10 ...
 İstanbul" adresine gönderildiğinin ancak iade edildiğinin Bölge Adliye Mahkemesinin de kabulünde olduğu, buna göre şikayetçi borçluya gönderilen ihtarnamenin İİK'nun 68/b maddesi hükmüne göre tebliğ edilmiş sayılacağı, bundan başka ipotekli taşınmazın maliki üçüncü kişiye, hesap özeti, tazmin talebi ya da ödeme ihtarının gönderilmesinin zorunlu olmadığı anlaşılmış olup, buna göre; şikayetçi borçlu hakkında ipotekli taşınmaz maliki sıfatıyla, diğer borçlular ile birlikte 22.690.000 TL alacağın tahsili için TMK'nın 851. maddesi uyarınca ipotek limiti ile sınırlı olacak şekilde ipoteğin paraya çevrilmesi yolu ile takip yapılmasında ve icra emri gönderilmesinde usul ve yasaya uymayan bir yön bulunmadığı görülmüştür.
@@ -37,6 +41,8 @@ Somut olayda, takibe dayanak yapılan ... 6. Noterliği'nin 09.08.2018 tarih ve 
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790213100)
 
 4\.
 
@@ -56,6 +62,8 @@ Davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2021/1478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729453000)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile dava dışı ... Un Tarım Ürün.
 
 …
@@ -71,6 +79,8 @@ Davacı ile dava dışı ... Un Tarım Ürün. San ve Tic. Ltd. Şti. arasında 
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720121800)
 
 4\.
 
@@ -89,6 +99,8 @@ Eldeki davada takip konusu alacak, davalı borçlunun Yapı Kredi Bankasından 0
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717220800)
 
 Davacı vekili dava dilekçesinde; müvekkili bankanın dava dışı ...’e kredili mevduat hesabı ile cari hesap kullandırdığını ve çek koçanları tahsis ettiğini, ayrıca taksitli krediler de kullandırdığını, davalının 12.03.2010 tarihli genel kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, kredi ödemelerinin yapılmaması üzerine borçlulara ihtarname gönderildiğini ve borcun ödenmemesi nedeniyle icra takibi başlatıldığını, davalının haksız olarak icra takibine itiraz ettiğini, davalının 10.000TL limitli kefaleti nedeniyle bu meblağ ile borçtan sorumlu olduğunu ileri sürerek itirazın iptali ile takibin devamına ve asıl alacağın %40’ı oranından az olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -110,6 +122,8 @@ O hâlde mahkemece, davacı bankanın kayıtları üzerinde yerinde inceleme yap
 
 ## Yargıtay HGK 2020/290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602087800)
+
 4\.
 
 …
@@ -123,6 +137,8 @@ Kefalet sözleşmesi ile alacaklının alacağı teminat altına alınmaktadır.
 Yapılan açıklamalar ışığında somut olay değerlendirildiğinde; davalı banka ile dava dışı ... arasından 06.02.2006 tarihinde 5.000,00TL limitli genel nakdi ve gayrinakdi kredi sözleşmesi imzalandığı, davacının ise aynı tarihte anılan sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığı, sözleşme ve kefalet limitinin çeşitli tarihlerde artırılarak en son 120.000,00TL’ye çıkarıldığı ve her seferinde davacının müşterek borçlu ve müteselsil kefil sıfatıyla imzasının alındığı anlaşılmaktadır. Bununla birlikte dava dışı ... tarafından anılan sözleşme gereğince çeşitli tarihlerde nakdi krediler kullanıldığı ve bu kredilerin hepsinin dava dışı asıl borçlu tarafından ödenerek kapatıldığı taraflar arasında uyuşmazlık konusu değildir. Her ne kadar davacı tarafından genel nakdi ve gayrinakdi kredi sözleşmesi müşterek borçlu ve müteselsil kefil sıfatıyla imzalanmış ise de 818 sayılı BK’nin 487. maddesi gereğince tarafların iradeleri de gözetildiğinde davacının müteselsil kefil sıfatının bulunduğunun kabulü gerekmektedir.
 
 ## Yargıtay HGK 2016/1069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289501100)
 
 Davalı cevap dilekçesi sunmamış, duruşmadaki beyanında; dava dışı ...'ün 2008 yılında davacı bankadan kullandığı krediye kefil olduğunu ancak bu borcun ödendiğini, sonraki kredilere kefil olmadığını ileri sürmüştür.
 
@@ -144,6 +160,8 @@ Tüm bu açıklamalar kapsamında somut olaya bakıldığında dava dışı ası
 SONUÇ: Davacı banka vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma ilamında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/2960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165869200)
 
 Davacı vekili dava dilekçesinde; dava dışı şirket ile dava dışı banka arasında akdedilen genel kredi sözleşmesine müvekkilinin müteselsil kefil olduğunu, bankanın müvekkiline karşı ilamsız icra takibi yaptığını ve takibin kesinleştiğini, akabinde dava dışı alacaklının takibe konu alacağı davalıya temlik ettiğini, borcun ödendiğini, aksi kanaat halinde dahi bu kadar borcun bulunmadığını ileri sürerek müvekkilinin borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -169,6 +187,8 @@ V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekilleri
 
 ## Yargıtay 11. HD 2024/8289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101199200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin genel kredi sözleşmesinden kaynaklanan alacağının tahsili için başlatılan icra takibine davalıların haksız olarak itiraz ettiğini ileri sürerek davalıların icra takibine itirazının iptaline, %20 oranında icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -186,6 +206,8 @@ rehni sözleşmesinde davalı gerçek kişilerin yer alan müteselsil kefaletler
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099353400)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... Plastik ve Makine San. ve Tic. Ltd.
 
@@ -209,6 +231,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2024/5749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063735600)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... Center...Ltd. Şti. arasında imzalanan genel kredi sözleşmelerini diğer davalıların müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, hesabın 16.01.2019 tarihinde kat edildiğini, kat ihtarına rağmen borcun ödenmemesi üzerine alacağın tahsiline yönelik olarak Ankara 28.
 
 …
@@ -226,6 +250,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/4565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115359900)
+
 İlk Derece Mahkemesince, itirazın iptali ve kayıt kabul istemli davada, davacı temlik eden banka ile davalı borçlu Kuşam Tekstil Konfeksiyon San. ve Tic. Ltd.
 
 …
@@ -236,6 +262,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 43. 
 
 ## Yargıtay 12. HD 2024/1845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019771700)
+
 Somut olayda, İstanbul 10. İcra Dairesi 2018/2263 Esas sayılı icra takip dosyası ile alacaklı banka tarafından kredi sözleşmelerinin asıl borçluları ve ipotek veren BİS Enerji Elektrik Üretim Anonim Şirketi ve SGM Enerji Sanayi Ve Ticaret Anonim Şirketi ile şikayetçi müteselsil kefiller aleyhine ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibi başlatıldığı, şikayete konu 1158 ada 2 parsel numaralı taşınmazın satışı yoluna gidildiği ve şikayetin, ipotekli taşınmaz maliki BİS Enerji Elektrik Üretim Anonim Şirketi adına kayıtlı taşınmaza ilişkin olduğu; şikayetçilerin, kredi sözleşmelerinin asıl borçlusu ve satışa konu ipotekli taşınmazın maliki olmayıp, tapu sicilindeki ilgili veya ihaleye pey süren kişi de olmadıkları, müteselsil kefil oldukları görülmektedir. Şikayetçilerin takibe konu ipoteğe esas kredi sözleşmelerinde kefil olmaları, ihalenin feshini talep hakkı vermez. Bu durumda ihalenin feshini talep etmelerinde aktif husumet ehliyetlerinin (şikayet hakkının) bulunmadığının kabulü gerekir.
 
 …
@@ -243,6 +271,8 @@ Somut olayda, İstanbul 10. İcra Dairesi 2018/2263 Esas sayılı icra takip dos
 Şikayetçilerin temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 05.05.2023 tarih ve 2023/8 E. - 2023/1193 K. sayılı kararının, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddeleri uyarınca (KALDIRILMASINA)
 
 ## Yargıtay 3. HD 2024/126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997743700)
 
 Davacı vekili; dava dışı Özçakırlar Grup Gıda Paz. İnş. Taah.
 

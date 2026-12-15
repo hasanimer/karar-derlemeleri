@@ -57,6 +57,8 @@ Davalının temyiz istemi yönünden temyize konu Mahkeme kararının hüküm f�
 
 ## Danıştay 10. D. 2021/1165 E., 2025/1988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182794700)
+
 5684 sayılı Sigortacılık Kanunun 30. maddesinin 1. fıkrasında sigorta ettiren veya sigorta sözleşmesinden menfaat sağlayan kişiler ile riski üstlenen taraf arasında sigorta sözleşmesinden doğan uluşmazlıktan çözümü amacıyla sigorta tahkim komisyonu oluşturulur. 20. fıkrasında; "Komisyonun yapısı ve görevleri ile Komisyon müdürü ve Komisyon müdür yardımcılarının nitelikleri, çalışma usûl ve esasları, raportörlerin, sigorta hakemlerinin çalışma usûl ve esasları, kararların ne şekilde düzenleneceği, Komisyona başvuru esasları, Liste tutulmasına ve bütçeye ilişkin esaslar ile katılım ücreti gibi hususlar yönetmelikle belirlenir." hükmü yer almaktadır.
 
 5694 sayılı Kanunun anılan hükmü uyarınca yayımlanan Sigortacılıkta Tahkime İlişikin Yönetmeliğin 16. maddesinin 12. Fıkrasında; hakem çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Hakemler hakkındaki yasaklılık ve ret sebepleriyle ilgili kurallar, bilirkişiler bakımından da uygulanır. Bu kapsamda, hakem ve bilirkişi ile taraf ve bilirkişi arasındaki ilişki bakımından 17 nci ve 18 inci maddeler kıyasen uygulanır. Komisyon Başkanlığı Müsteşarlığın belirleyeceği esaslar çerçevesinde her yıl hakemlerin başvuracakları bilirkişi listesini düzenler. Bakanlığın belirleyeceği esaslar doğrultusunda bilirkişiler bu listelerden seçilir. Bilirkişi ücret tarifesi Komisyon Başkanlığının görüşü alınarak Bakanlıkça belirlenir. Fiilen sigorta hakemliği ya da itiraz hakemliği yapan kişi, Komisyon tarafından oluşturulan bilirkişi listesinde yer alamaz." kuralı getirilmiştir.
@@ -66,6 +68,8 @@ Davalının temyiz istemi yönünden temyize konu Mahkeme kararının hüküm f�
 
 ## Danıştay 10. D. 2020/2709 E., 2024/4072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123978700)
+
 Davalı Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanlığı (Hazine ve Maliye Bakanlığı) tarafından, dava konusu dikkate alındığında 2575 sayılı Danıştay Kanunu'un 24. maddesi kapsamında sayılan davalardan olmadığından davanın İdare Mahkemesinde görülmesi gerektiği, davanın süresinde açılmadığı, dava konusu işlemlerin mevzuat çerçevesinde yapıldığı savunulmaktadır.
 
 …
@@ -73,6 +77,8 @@ Davalı Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkan
 DÜŞÜNCESİ : Dava, bilirkişilerin, Sigorta Tahkim Komisyonu Bilirkişi Listesinden sıra usulüne göre (random) atanmasına başlandığı, görevlendirilecek bilirkişinin branşı ve bilirkişi ücretinin hakem tarafından belirleneceği ancak bilirkişi isminin sistem tarafından seçileceği yolundaki 03/01/2020 tarihli bildirim işlemi ve bu işleme dayanak gösterilen 31/12/2019 tarihli Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 12. fıkrası hükmü uyarınca 2020 yılı başından itibaren bilirkişilerin listeden sıra usulü atanmasına yönelik olarak Komisyon tarafından gerekli altyapının hazırlanarak konu hakkında Bakanlığa bilgi verilmesi ve Sigorta Tahkim Komisyonu Bilirkişilik Yönetmeliğinin ve elektronik ortamda bilirkişi atama usulünün yürürlüğe girmesinden sonra bilirkişi bazında yapılan görevlendirmelere ilişkin verilerin gönderilmesi gerektiğine ilişkin Hazine ve Maliye Bakanlığı Sigortacılık Genel Müdürlüğü işleminin iptali istemiyle açılmıştır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1611 E., 2024/1179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070977400)
 
 DANIŞTAY TETKİK HÂKİMİ …
 
@@ -86,12 +92,16 @@ Temyiz edilen kararla ilgili dosyanın incelenmesinden; Danıştay Onuncu Daires
 
 ## Danıştay 10. D. 2018/4108 E., 2022/4862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991561500)
+
 DAVACININ_İDDİALARI :
 Öncelikle 1136 sayılı Avukatlık Kanunu'nun 109. ve 110. maddeleri uyarınca, Birliklerinin tüm baro temsilcilerinin katılımıyla teşekkül eden bir meslek kuruluşu olduğu ve meslek mensuplarının menfaatlerini korumanın ve hukukun üstünlüğünü savunmanın görevleri arasında sayıldığı, bu nedenle Birliklerinin bakılan davayı açmakta menfaatinin (subjektif ehliyetinin) bulunduğu; dava konusu edilen Tarifenin 6. maddesi ile bilirkişi ücreti için mahkeme ayrımına gidilmesinin, 6754 sayılı Bilirkişilik Kanunu'nun 6. maddesinin 2. fıkrasının (ğ) bendinde ve 03/08/2017 tarih ve 30143 sayılı Resmî Gazetede yayımlanan Bilirkişilik Yönetmeliği'nin 57. maddesinin 1. fıkrası ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 283. maddesinde yer alan, bilirkişi tarafından yapılan incelemenin nitelik ve önemi ile bilirkişinin sarf etmiş olduğu emek ve zaman göz önünde bulundurularak ücretin takdir edileceği düzenlemelerine aykırılık teşkil ettiği, Tarifenin 6. maddesinde yer alan düzenleme ile kanun koyucu tarafından ortaya konulan kıstaslar dikkate alınmaksızın, mahkeme ayrımına göre farklı ücretler belirlendiği, bilirkişinin gerçekleştireceği incelemenin niteliği ve önemi ile sarf edeceği emek ve zamanın
 değerlendirmesinin dosya içeriğini en iyi bilen ilgili mahkeme tarafından takdir yetkisi kullanılarak yapılabileceği, Tarife'de bilirkişi ücretlerinin belirlenmesinde mahkeme ayrımına gidilmesinin, hakimin takdir yetkisini serbestçe kullanmasının önünde bir engel oluşturabileceği, Tarifenin 6. maddesinde, mevzuatta belirtilen koşullar dikkate alınmadan, hangi ölçütler esas alınarak düzenlendiği belirsiz olan bilirkişi ücretlerinin mahkemelere göre belirlenmiş olmasının Kanunun amacına uygun olmadığı; 8. maddede ise, görevlendirmeyi yapan merci tarafından bilirkişi ücretlerinin indirilebilmesi halinin düzenlendiği, asgari nitelikte olan ücret tarifelerinde arttırım nedenleri sınırlı olarak, somutlaştırılmak suretiyle, tek tek sayılmışken, ücretten indirim nedenlerinin sayılmadan genel ifadeyle 'işin mahiyetinin gerektirmesi' şeklinde muğlak bir ifade kullanılarak düzenlenmesinin uygulamada farklı yorumlara neden olacak şekilde ücret takdir edilmesi durumlarına sebebiyet vereceği ve hukuki güvenlik ilkesini zedeleyeceği; 9. maddesinde ise, seri dosyalarda bilirkişilik ücretinin düzenlendiği, 8. maddedeki düzenleme ile aynı yönde 'işin mahiyetine göre' ücretten indirim
 yapılabileceğinin ifade edildiği, indirim şeklinin ve indirim kriterlerinin söz konusu maddede açıkça ifade edilmesi gerektiği, mahkemeler arasındaki farklı uygulamalara bağlı olarak alınacak ücretlerin de farklılık gösterebileceği, Kanunun amacına, hizmet gereklerine ve kamu yararına uygun olarak düzenlenmeyen anılan maddelerin iptali gerektiği ileri sürülmektedir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/1416 E., 2022/702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801179700)
 
 Tarife'nin 4. maddesindeki avans miktarının dava yolunu engelleyecek ölçüde fazla belirlendiği, bu durumun Anayasa'da düzenlenen hak arama özgürlüğüne aykırılık oluşturduğu, tanık, keşif, bilirkişi ücretlerinin dava öncesi alınmasının 6100 sayılı Kanun'un amacını aştığı, gider avansından sadece posta ücretinin anlaşılması gerektiği iddialarıyla sayılan ibarelerin iptali istenilmekte ise de, Tarife'nin dayanağı olan 6100 sayılı Kanun'un 120. maddesinin lafzı ile anılan Kanun'un TBMM'ye sunulan tasarısında ve Kanun'la ilgili TBMM Adalet Komisyonu Raporunda belirtilen Kanun'un genel gerekçesi ve madde gerekçesi incelendiğinde; madde ile, dava açılırken yargılama harçlarının mahkeme veznesine yatırılması zorunluluğunun düzenlendiği, maddede ayrıca, 1086 sayılı Kanun'da yer almayan, yeni bir düzenleme yapılarak, her türlü tebligat ücretleri, keşif giderleri, bilirkişi ve tanık ücretleri gibi giderleri karşılayacak tutarın, avans olarak davacı tarafından dava açarken yatırılması zorunluluğunun getirildiği, avans miktarının, davanın türü ve özelliklerine göre her yıl Adalet Bakanlığınca ilân edilecek tarifeye göre belirleneceği, maddede yapılan bu düzenlemeyle, gerekli masrafların
 zamanında yatırılmamasından dolayı davaların gecikmesinin önüne geçilmesinin amaçlandığının anlaşıldığı;
@@ -101,6 +111,8 @@ zamanında yatırılmamasından dolayı davaların gecikmesinin önüne geçilme
 Anılan hükümlerden, gider avansının dava şartlarından biri olduğu, gider avansının yatırılmaması halinde usulden davanın reddine karar verileceği; delil ikamesi avansına ilişkin giderin mahkemeye yatırılmaması halinde ise o delilin ikamesinden vazgeçilmiş sayılacağı …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2112 E., 2022/578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798657700)
 
 Daha sonra, 11. fıkradaki "Müsteşarlığın" ibaresinin "Bakanlığın" şeklinde; 12. fıkranın ise "Hakem, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Hakemler hakkındaki yasaklılık ve ret sebepleriyle ilgili kurallar, bilirkişiler bakımından da uygulanır. Bu kapsamda, hakem ve bilirkişi ile taraf ve bilirkişi arasındaki ilişki bakımından 17 nci ve 18 inci maddeler kıyasen uygulanır. Komisyon Başkanlığı Müsteşarlığın belirleyeceği esaslar çerçevesinde her yıl hakemlerin başvuracakları bilirkişi listesini düzenler. Bakanlığın belirleyeceği esaslar doğrultusunda bilirkişiler bu listelerden seçilir. Bilirkişi ücret tarifesi Komisyon Başkanlığının görüşü alınarak Bakanlıkça belirlenir. Fiilen sigorta hakemliği ya da itiraz hakemliği yapan kişi, Komisyon tarafından oluşturulan bilirkişi listesinde yer alamaz." şeklinde değiştirildiği, …
 
@@ -112,6 +124,8 @@ Davanın kısmen reddine, kısmen iptale, kısmen karar verilmesine yer olmadı�
 
 ## Danıştay 8. D. 2017/461 E., 2021/3715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685869000)
+
 Davacının bakılan dosyada keşif ve bilirkişi ücreti olarak 2195,40 TL yatırdığı, ancak dosyada keşif yapılmaksızın hüküm kurulduğu, davacı tarafından yatırılan keşif ve bilirkişi ücreti kullanılmadığından davacıya iade edilmesi gerekirken buna ilişkin hüküm kurulmadığı anlaşıldığından, 2577 sayılı Yasanın yukarıda içeriği yazılı 49. maddesinin 2. bendi uyarınca maddi hata niteliğinde olan bu kısmın düzeltilmesi gerekmektedir.
 
 Bu durumda, temyize konu Mahkeme kararının hüküm fıkrasına, "davacı tarafından yatırılan ve kullanılmayan 195,40 TL keşif harcı ile 2000,00 TL bilirkişi ücretinin davacıya iadesine" ifadesi eklenmek suretiyle hükmün düzeltilmesi gerekmektedir.
@@ -119,6 +133,8 @@ Bu durumda, temyize konu Mahkeme kararının hüküm fıkrasına, "davacı taraf
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen karar ve dayandığı gerekçe usul ve kanuna uygun olup bozulmasını gerektiren bir neden bulunmadığından temyiz isteminin reddi ile anılan kararın 2577 sayılı Yasanın 49. maddesi uyarınca belirtilen şekilde düzeltilerek onanmasına ve temyiz giderlerinin davacı üzerinde bırakılmasına …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/1636 E., 2021/2487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738778700)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 283. maddesinde bilirkişiye, sarf etmiş olduğu emek ve mesaiyle orantılı bir ücret ile inceleme, ulaşım, konaklama ve diğer giderlerinin ödeneceği, bu konuda, Adalet Bakanlığınca çıkarılacak ve her yıl güncellenecek olan tarifenin esas alınacağı hükmüne yer verildiği;
 
@@ -131,6 +147,8 @@ Tarife'nin iptali istenilen 5. maddesinde ise; mahkeme kriteri dikkate alınarak
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onuncu Dairesinin temyize konu 01/12/2020 tarih ve E:2016/15487, K:2020/5497 sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2015/3286 E., 2018/2552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408665700)
 
 Davacı tarafından mahkeme kararının hukuka aykırı olduğu ileri sürülerek kararın bozulması istenilmektedir.
 
@@ -146,11 +164,15 @@ Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile ... 3. 
 
 ## Danıştay 4. D. 1996/2598 E., 1997/3817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17543000)
+
 Müdür Muavini olarak çalışan davacının İstanbul Defterdarlığı Milli Emlak Müdürlüğünden aldığı bilirkişi ücreti nedeniyle gelir vergisi beyannamesi vermediğinden 193 sayılı Gelir Vergisi Kanunu'nun 61/5 nci maddesinde yeralan, bilirkişilere ödenen veya sağlanan para ayın ve menfaatlerin ücret olarak kabul edileceği kuralı uyarınca, takdir komisyonu kararına dayanılarak gelir vergisi salınmış ve kaçakçılık cezası kesilmiştir.
 
 Gelir Vergisi Kanununun 61 nci maddesinin 5 numaralı bendinde bilirkişilere ödenen veya sağlanan para, ayın ve menfaatlerin ücret olarak kabul edildiği, 94 üncü maddesinin birinci bendinde de kamu İdare ve müesseselerinin, hizmet erbabına ödenen ücretler ile 61 nci maddede yazılı olup ücret sayılan ödemeleri nakden ve hesaben yaptıkları sırada istihkak sahiplerinin gelir vergilerine maksuben tevkifat yapmaya mecbur oldukları belirtilmiştir. Bilirkişilik ücreti 95 inci maddede yer alan "tevkifata tabi olmayan ücretler" arasında da sayılmamıştır. Aynı Kanunun 86 ıncı maddesi uyarınca, tam mükellefiyetle vergiye tabi gelir sadece tevkif yoluyla vergilendirilmiş ücretlerden ibaret ise yıllık beyanname verilmeyeceğinden, davacının beyanname vermediğinden söz edilerek dönem matrahının takdiri ile vergilendirilmesinde isabet yoktur. Aksi yöndeki vergi dairesi temyiz iddiaları mahkeme kararının bozulmasını gerektirecek nitelikte değildir.
 
 ## Danıştay 7. D. 1996/1755 E., 1997/1252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18272700)
 
 İstemin Özeti : Atatürk Havalimanı Giriş Gümrük Müdürlüğünde tescilli 14.11.1991 gün ve
 
@@ -166,6 +188,8 @@ K:... sayılı kararının; her ne kadar tarife ve pozisyonu ihtilaflı olan eş
 Açıklanan nedenlerle, temyiz isteminin kabulü ile, ithal konusu eşyanın belirgin özelliğinin saptanması yönünde eşyaya ilişkin gümrük giriş beyannamesi ve faturası ile kataloğu incelenerek, gerekirse üzerinde bilirkişi incelemesi yaptırılıp, varılacak sonuca göre bir karar verilmek üzere mahkeme kararının bozulmasına …
 
 ## Yargıtay HGK 2019/1004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554383200)
 
 Davalı ..., davaya cevap vermemiştir.
 
@@ -186,6 +210,8 @@ Bu süre geçtikten veya beyanda bulunulduktan sonra dosyanın, celse arasında 
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda ve Özel Daire bozma kararında açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402458200)
 
 Davacı davasında yazılımın verimli bir şekilde çalışmadığı, istenilen verime ulaşılamadığı ve sistemde uzun süren donmalar yaşandığını, bu hususun delil tespit raporuyla belirlendiğini ileri sürerek ayıplı mal nedeniyle yapılan ödemelerin istirdadını talep etmiştir.
 

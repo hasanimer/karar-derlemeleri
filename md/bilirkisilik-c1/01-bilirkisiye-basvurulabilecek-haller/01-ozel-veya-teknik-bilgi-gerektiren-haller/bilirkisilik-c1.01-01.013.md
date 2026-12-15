@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2018/6721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460177200)
+
 Davacı vekili, müvekkilinin "..." ibareli tanınmış markaların sahibi olduğunu, davalının kötüniyetli olarak müvekkilinin tescilli markalarına iltibas ve tecavüz oluşturacak biçimde 9.sınıf ürünleri içeren "... " ibareli marka tescil başvurusunda bulunduğunu, başvurunun reddi istemiyle itirazlarının nihaî olarak da ... tarafından reddedildiğini ileri sürerek, hukuka aykırı kurum kararının iptalini ve davalı adına tescilli markanın hükümsüzlüğü ile sicilden terkinini talep ve dava etmiştir.
 
 Davalı ... vekili, davanın reddini istemiştir.
@@ -39,6 +41,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle davalılar vekillerinin temyiz itirazla
 
 ## Yargıtay 11. HD 2018/6133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/455407600)
+
 Davacı vekili, müvekkilinin 2015/582 sayılı “...” ibareli 38. sınıf hizmetleri kapsayan marka tescil başvurusunun ...
 
 …
@@ -53,6 +57,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kabul
 
 ## Yargıtay 3. HD 2018/6062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423970800)
+
 Dava; telefon ve internet hattında meydana gelen kesinti nedeniyle uğranılan zararın tazminine ilişkin olup, davalı tarafça davaya konu kesintinin, davacının iç tesisatından kaynaklandığı bu nedenle kendilerinin bir kusuru olmadığı iddia edilmekle, uyuşmazlığın çözümünün, özel ve teknik bilgiyi gerektirdiği ve konusunda uzman bilirkişinin görüşünün alınmasının gerekli olduğu açıktır.Somut olayda, mahkemece; görüşüne başvurulan bilirkişiler elektronik mühendisi, hukuk profesörü ve serbest muhasebeci mali müşavir olup, telefon/internet aboneliği ve telekomünikasyon teknolojisi ile ilgili uzmanlıklarının bulunduğu hususunda dosya içerisinde bir bilgiye de rastlanılamamıştır. Hükme esas alınan raporları düzenleyen bilirkişilerin dava konusunda rapor hazırlamaya ehil ve yeterli olmadığı anlaşıldığından, söz konusu bilirkişi raporuna dayanılarak hüküm tesisi mümkün değildir.
 
 Hal böyle olunca, mahkemece, dava dosyası önceki bilirkişiler dışında, telefon/internet aboneliği kullanımı konusunda uzman ve ehil olan mühendis ve telekomünikasyon uzmanı bilirkişilerden oluşan 3 kişilik bilirkişi heyetine verilerek, bilirkişilerden dava konusu hakkında dava tarihinde yürürlükte bulunan ilgili mevzuat hükümlerine göre tereddüte yer vermeyecek şekilde ayrıntılı, açıklayıcı, hüküm kurmaya elverişli ve Yargıtay denetimine uygun, davalı tarafın bilirkişi raporuna yaptığı itirazların da değerlendirildiği bir rapor aldırılarak, varılacak sonuç dairesinde bir hüküm kurulması gerekirken, bu husus göz ardı edilerek, yazılı şekilde hüküm tesisi doğru görülmemiştir.
@@ -60,6 +66,8 @@ Hal böyle olunca, mahkemece, dava dosyası önceki bilirkişiler dışında, te
 Kabule göre de; yukarıda açıklandığı şekilde yapılacak bilirkişi kurulu araştırması neticesinde davaya konu kesintinin, davalının kusuru neticesinde meydana geldiği tespit edildiği taktirde, iş bu kesinti ile davacının uğradığını iddia ettiği zarar arasında bir illiyet bağı olup olmadığı, varsa ne şekilde olduğu ve davacının zararının miktarının tespiti konusunda yine konusunda uzman bir bilirkişiden rapor alınması sağlandıktan sonra oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme neticesinde yukarıdaki gerekçeli hüküm kurulması da doğru görülmemiştir.SONUÇ: Yukarıda açıklanan nedenlere hükmün HUMK.nun 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/5093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450748500)
 
 Davacı vekili, davalı şirket temsilcilerinin "yüksek oranda kâr verileceği ve istendiği an iade edileceği" taahhüdünde bulunması ve dini duygularını sömürmesi üzerine müvekkilinin biriktirdiği 55.000 ... tutarındaki parasını davalılara verdiğini, ... tutanaklarında ve ... raporlarında davalıların hukuka aykırı olarak dolandırıcılık kastı ile hareket edip şirketi paravan olarak kullanmak suretiyle kanunu dolandıklarının anlatıldığını, ilgili raporlarda usulsüz kâr dağıtımı yapıldığının, hisselerin halka arzının usulsüz olduğunun, kayıt yükümünün ihlal edildiğinin, paraların istenmesi halinde geri verileceğinin anlatıldığının belirtildiğini, sözleşmenin hukuki olarak ortaklık değil borç/kredi anlaşması niteliği taşıdığını, hisse senetlerinin izinsiz halka arz edildiğini, halka arzda gerekli düzenlemelere uyulmadığını, ... denetiminden kaçıldığını, şirketi paravan olarak kullanan davalı ...'ın da sorumlu olduğunu ileri sürerek müvekkili ile davalılar arasında geçerli bir ortaklık ilişkisi kurulmadığının tespitini, şimdilik 7.500 TL'nin ö...e tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini talep ve dava etmiştir.
 
@@ -77,6 +85,8 @@ Her davanın kendi özelinde, muhasebe ve ... kayıtları her bir dava için ayr
 
 ## Yargıtay 15. HD 2018/4713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466936800)
+
 Dava, bilgisayar program ve yazılım kurulumu ile bakım ve onarım yapılmasını içeren eser sözleşmesinden kaynaklanmakta olup, bakiye iş bedelinin tahsili için yapılan ilamsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir.
 
 …
@@ -90,6 +100,8 @@ Bu durumda mahkemece, bilgisayar program ve yazılımı, kurulumu, yazılımlar�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/4173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422129500)
 
 Davacı vekili, müvekkillerinden ...’ın maliki, ...’ın sevk ve idaresindeki aracın davalının gözetim ve denetimi altında bulunan koyun sürüsüne çarparak hasarlandığını ve değer kaybına uğradığını, ayrıca trafik kazası sonucu müvekkilinin yaralandığını, fizyolojik ve psikolojik olarak yıprandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL maddi ve 10.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, son duruşmada manevi tazminatın tümünü araç sürücüsü ... için, araç hasarı ve değer kaybına ilişkin olarak maddi tazminatı da ruhsat sahibi ... için istediğini belirterek dilekçesini açıklamıştır.
 
@@ -111,11 +123,15 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davacılar ve
 
 ## Yargıtay 15. HD 2018/4116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451282600)
+
 Taraflar arasında eser sözleşmesi ilişkisi kurulmuş olup, davacı iş sahibi davalı ise yüklenicidir. Taraflar arasında yazılı sözleşme mevcut olup davacının ödeme yaptığı da dosya kapsamından anlaşılmaktadır. Mahkemece, dava bilirkişi raporu alınmadan, davacı tarafın iddiasının gerçek saç çoğaltması olgusuna dayanmasına karşın davalının bu işin protez işi olduğunu savunması ve bu nedenle davanın reddine karar verilmiş ise de davacının iddiasıyla ilgili olarak deliller toplanmadan ve çözümü hukuk dışında özel ve teknik bilgiyi gerektiren konuda bilirkişi incelemesi yapılmadan davanın sonuçlandırılması doğru değildir. Bu nedenle mahkemece HMK’nın 266. maddesi ve devamı gereğince konusunda uzman bilirkişiler seçilerek, bahse konu işin eser sözleşmesi niteliğinde olduğu, yüklenicinin edimi ile bağlı olduğu hususları gözetilerek davacı taleplerinin değerlendirilerek sonucuna göre uygun karar verilmesi gerekmektedir.
 
 SONUÇ: Yukarıda açıklanan 1. bent kapsamındaki nedenler ile ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi’nin 13.07.2017 tarih ve 2017/792 Esas 2017/812 Karar sayılı kararının yok hükmünde olması sebebi ile kaldırılmasına …
 
 ## Yargıtay 19. CD 2018/4032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420857400)
 
 2-5271 sayılı Ceza Muhakemesi Kanunu'nun 63/1. ve 67/3. maddelerinde; genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukukî bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaycağı, bilirkişinin raporunda ve sözlü açıklamaları sırasında çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar dışında açıklama yapamayacağı, hâkim tarafından yapılması gereken hukukî nitelendirme ve değerlendirmelerde bulunamayacağının belirtildiği dikkate alınmadan, ticareti terk suçunun maddi unsurlarının oluştuğu noktasında bilirkişi raporu alınmasına gerek olmadığının dosya içeriğinde mevcut bilgi ve belgelerle anlaşılması karşısında, bilirkişi raporu alınarak yargılamanın seriliği ve ucuzluğu ilkesine muhalefet edilmesi, …
 
@@ -124,6 +140,8 @@ SONUÇ: Yukarıda açıklanan 1. bent kapsamındaki nedenler ile ... Bölge Adli
 Bozmayı gerektirmiş ve sanıklar ... ve ... müdafiinin, temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKÜMLERİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/3308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444406400)
 
 Dava, eser sözleşmesinden kaynaklanmış olup, sözleşme uyarınca davalıya yapılan ödemenin iadesi istemine ilişkindir.
 
@@ -141,6 +159,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz iti
 …
 
 ## Yargıtay 15. HD 2018/2828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431242400)
 
 Davacı vekili müvekkiline ait ... plakalı Alfa Romeo markalı aracını davalı yetkili servise bakım ve onarımın sağlanması için çalışır vaziyette teslim ettiğini, araç içi kamera kayıtlarından davalının gereken dikkat ve özeni göstermeksizin araca eter dökerek çalıştırmaya çalıştığını, aracın motorunu zorladığını, çalışan aracın çalışmaz hale getirerek bu şekilde teslim etmeye çalıştığını, ... 2. Sulh Hukuk Mahkemesi’nin 2014/115 Değişik İş sayılı dosyası ile araç üzerinde tespit yapıldığını, hasarlı parçaların fiyatları ve bunların değişim işçiliklerinin 10.326,09 TL, aracın değer kaybının 2.250,00 TL, işgücü kaybının 900,00 TL olduğu ve davalının ayıplı hizmetinden dolayı müvekkilinin zarar gördüğünün tespit edildiğini, tespit raporundan sonra ...
 
@@ -162,6 +182,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabu
 
 ## Yargıtay 15. HD 2018/2210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425995700)
+
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili için yürütülen icra takibine davalı tarafından yapılan itirazın iptâli, takibin devamı ve icra inkâr tazminatının tahsili istemine ilişkin olup, mahkemece davanın reddine dair verilen karar, davacı tarafından temyiz edilmiştir.
 
 Davacı, taraflar arasında eser sözleşmesi bulunduğunu, bu sözleşme gereğince davalının yüklenicisi olduğu işte bir kısım inşaat işlerinin yapımını taşeron olarak üstlendiklerini, süresinde itiraz edilmeyen faturaya bağlanmış bakiye iş bedelinin ödenmediğini, ... 1.
@@ -177,9 +199,13 @@ SONUÇ:Yukarıda yazılı nedenlerle davacının temyiz itirazlarının kabulü 
 
 ## Yargıtay 17. HD 2018/1325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409450800)
+
 6100 sayılı HMK 266 ve devamı maddeleri gereğince çözümü özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verilir, hükmüne yer verilmiştir.Tahkim Heyetince, davalının sorumlu olup olmadığı hususunda alanında uzman inşaat mühendisi bilirkişiden rapor alınmıştır. Hakem Heyetince; bilirkişinin davalının sorumlu bulunmadığına ilişkin rapora itibar edilmeyerek konusunda uzman yeni bir bilirkişiden çelişkileri de giderici rapor almak yerine resen yazılı şekilde karar verilmesi doğru görülmemiştir. Bu durumda, mahkemece alanında uzman içinde İnşaat Mühendisi, Jeoloji Mühendisi ve Sigortacı bilirkişilerin yer aldığı yeni bir bilirkişi heyetinden; daha önce alınan bilirkişi raporları da değerlendirilmek suretiyle ve dava konusu yapının taşıyıcı kolonlarının zayıflığının davacı yönünden müterafik kusur teşkil edip etmediğinin de tespit edildiği, ayrıntılı, gerekçeli ve denetime açık rapor alınarak sonucuna göre karar verilmesi gerekirken, yazılı şekilde eksik inceleme ile hüküm kurulması doğru görülmemiştir.SONUÇ:
 
 ## Yargıtay 17. HD 2018/672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409938900)
 
 Davacılar vekili, davalıların sürücüsü, maliki ve zorunlu trafik sigortacısı olduğu aracın müvekkillerinin maliki, sürücüsü ve yolcusu olduğu araca tam kusurlu olarak çarpması sonucu müvekkillerinin ölümden döndüğünü, mahkeme kanalıyla yaptırılan tespite göre araçta zarar meydana geldiğini, tespit giderleri ve birtakım masraflar yapıldığını, müvekkillerinin elem çektiğini beyanla, fazlaya dair hakları saklı kalmak kaydıyla davacılar ... ve ... için 10.000,00 TL maddi, davacı ... için 20.000,00 TL manevi, davacı ... için 20.000,00 TL manevi, davacı çocukların her biri için ayrı ayrı 5.000,00’er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile davalılardan (davalı ... şirketi manevi tazminattan sorumlu değil) müştereken ve müteselsilen tahsilini talep etmiştir.Davalılar davanın reddini savunmuştur.Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın maddi tazminat talebi bakımından kısmen kabulü ile toplam 8.001,65 TL maddi tazminatın 16.10.2009 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine, davanın manevi tazminat talebi …
 
@@ -193,6 +219,8 @@ Bu durumda mahkemece, ...'den veya Karayolları Genel Müdürlüğü Trafik Fen 
 Davacılar ... ve ...’nin adlarının gerekçeli karar başlığında yazılmaması mahallinde düzeltilmesi mümkün maddi hata olarak değerlendirilmiştir.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, (2), (3) ve (4) numaralı bentlerde açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404379100)
 
 Davacı vekili, davalının trafik sigortacısı olduğu aracın karıştığı kazada, araç içinde yolcu olarak bulunan davacının oğlu ...'in öldüğünü, kazada davalıya sigortalı araç sürücüsünün asli kusurlu ve karşı araç sürücüsünün kusursuz bulunduğunu, davacının ölen oğlunun desteğinden yoksun kaldığını ve davalının zarardan sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 2.000,00 TL. destekten yoksun kalma tazminatının kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 21.10.2013 tarihli ıslah dilekçesiyle, taleplerini 11.270,67 TL'ye yükseltmiştir.
 
@@ -210,6 +238,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz talebinin ka
 
 ## Yargıtay 3. HD 2017/12507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367338100)
+
 Davalı borçlular; davanın süresinde açılmadığını, davacı tarafa borçlarının olmadığını, alacağın zamanaşımına uğradığını, ayrıca davacı taraf alacağın kaynağını göstermediğinden alacağın dayanağının olmadığını belirterek davanın reddini dilemişlerdir.
 
 Mahkemece; davalıların tahakkuk ettirilen faturalara itiraz etmedikleri böylece dava konusu faturaların kesinleştiği gerekçeleri ile davanın kabulüne karar verilmiş hüküm süresi içinde davalı ... tarafından temyiz edilmiştir.
@@ -221,6 +251,8 @@ Hal böyle olunca, yukarıda açıklanan hukuki ve maddi olgular dikkate alınar
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün HUMK’nun 428. maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 17. HD 2017/11469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406179700)
 
 Davalı ... vekili; maddi hasarlı trafik kazası tespit tutanağını çelişkiler nedeni ile kabul etmediklerini, meydana gelen kazada müvekkiline ait aracın sürücüsünün herhangi bir kusuru olmadığını, davacı yanca talep edilen miktarın çok ... ve fahiş olduğunu belirterek davanın reddini savunmuştur.
 
@@ -237,6 +269,8 @@ Bu durumda mahkemece, İTÜ veya KGM fen heyeti gibi kurum veya kuruluşlardan s
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... vekilinin yerinde görülmeyen sair temyiz itirazlarının REDDİNE; (2) ve (3) nolu bentte açıklanan nedenlerle davalı ... vekilinin diğer temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/10281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392675700)
 
 Mahkemece iddia, savunma, toplanan deliller ve tüm dosya kapsamı birlikte değerlendirildiğinde, davanın kabulü ile, 7.690,27 TL'nin temerrüt tarihi olan 15/01/2016 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan alınarak davacıya verilmesine, dair karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
 

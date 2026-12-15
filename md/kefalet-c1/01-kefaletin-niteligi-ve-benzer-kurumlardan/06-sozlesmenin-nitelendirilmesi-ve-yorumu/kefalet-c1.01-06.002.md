@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2013/3723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/257460700)
+
 Davalı ...Ş. vekili, davada husumetin bankaya yöneltilemeyeceğini belirterek, davanın öncelikle husumetten ve esastan reddine savunmuştur.
 
 …
@@ -42,11 +44,15 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 12. HD 2012/3427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60084500)
+
 Takip borçlusu S.. S.. ile icra kefili G.. S.. yönünden Ankara 2.İcra Müdürlüğünün 2010/182 Talimat sayılı dosyası ile 22.6.2010 tarihinde yapılan haciz sırasında şikayetçi G.. S...in "Ben kızım G.. S..'in dosya borcu olan 35.265,00 TL'ye müşterek ve müteselsil kefil olarak icra kefili oluyorum" beyanında bulunmuştur. Her ne kadar bu beyan içinde 35.265,00 TL icra kefalet miktarı olarak görülmekte ise de, şikayetçi açıkça kızı G.. S..'in icra kefalet borcu için sorumlu olduğunu belirttiğinden şikayetçinin sorumluluğunun G.. S..'in kefalet miktarı 12.308 TL ile sınırlı olduğunun kabulü gerekir. Şikayetçiye çıkarılıp 24.9.2010 tarihinde tebliğ edilen icra emrinde yazılı borç miktarı 30.265 TL olup, icra emrinin 12.308 TL üzerindeki alacak istemi yönünden kısmen iptaline karar verilmesi gerekirken yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2010/8917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779367400)
 
 Davacı, Davalı ile dava dışı Okan arasında imzalanan 11/03/2002 tarihli Bireysel Ürün ve Hizmet Paketi Sözleşmesine kefil olduğunu, bu nedenle aleyhine icra takibi yapıldığını ancak takibe konu sözleşmede kendisinin sorumlu olacağı miktarın sözleşme imzalandığında yazılı olmadığı halde sonradan davalı tarafça yazıldığını ileri sürerek, kefalet sözleşmesi geçerli olmadığından, takip konusu borçtan dolayı davalıya borçlu olmadığının tespitiyle, %40 kötü niyet tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
@@ -64,6 +70,8 @@ SONUÇ:Yukarıda 1 no’lu bentte açıklanan neden ile davalının tüm, davac�
 
 ## Yargıtay 19. HD 2009/11509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887433900)
+
 Davalı vekili, müvekkilinin baskı altında bu kredi sözleşmesinde kefil yapıldığını bildirerek davanın reddini savunmuştur.
 
 Mahkemece, benimsenen bilirkişi raporu doğrultusunda davacı yanca kanıtlanan davanın kısmen kabulüne, takibin 3.420.372.29 YTL’lik kısmına yönelik itirazın iptaliyle, takibin bu miktar üzerinden ve asıl alacak tutarı 624.399.00 YTL’ye takip tarihinden itibaren % 140 oranında temerrüt faizi ve faizin % 5’i oranında gider vergisi yürütülerek devamına, fazlaya dair istemin reddine, davacı yanca yapılan ödemelerin infazda dikkate alınmasına, İİK.’nun 67/2. maddesi uyarınca % 40 oranında icra inkar tazminatı tutarı 1.368.148.91 YTL’nin davalıdan tahsiline karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -76,6 +84,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 19. HD 2009/6464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885319300)
+
 Davalı vekili, zamanaşımı itirazında bulunduğu gibi, davacının 12.10.1999 tarihinde banka tarafından gerçekleştirilen toplu ikrazattan faydalandığını, aynı tarihli Tarımsal Krediler İkraz Sözleşmesi’ni müşterek borçlu ve müteselsil kefil sıfatıyla imzalayarak kredi kullandığını, davacı tarafından kullanılan kredi dolayısıyla borçlu olduğundan adına yatan paralara bloke konulduğunu bildirerek davanın reddi gerektiğini savunmuştur.
 
 …
@@ -87,6 +97,8 @@ Davacı ... 06.12.2006 tarihli dava dilekçesinde dava değeri olarak 3.250.00.-
 Bu durumda davacının dahi ileri sürüp, göstermediği 40.000.000.000.-TL.kefalet miktarının esas alınarak sanki bu miktar için dava açılmış gibi görevli mahkemenin belirlenmesi gerektiğine dair ... çoğunluğun görüşlerine katılmak mümkün değildir. Dava değeri olarak gösterilen harçlandırılan asıl alacak olan 3.250.000.000.-TL.esas alınarak verilen görevsizlik kararının onanması görüşünde olduğumuzdan ... çoğunluğun bozma yönündeki kararlarına katılamıyoruz. 30.06.2009 …
 
 ## Yargıtay 13. HD 2006/15917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843277500)
 
 Davacı, davalı ... Un İrmik Gıda San. A.Ş. tarafında dava dışı bankadan alınan krediye kendisinin ve diğer devalıların müteselsil kefil olduğunu, ...
 

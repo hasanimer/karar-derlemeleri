@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2018/837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404450800)
+
 Davacı vekili dilekçesinde özetle; Müvekkili davalı kooperatifin üyesi iken; ortaklığına isabet eden bağımsız bölümün kendisine teslim edilmemesi üzerine, davalı aleyhine 07.02.2008 tarihinde tapu iptal ve tescil davası açıldığını bu davanın halen Bakırköy 1.Asliye Ticaret Mahkemesi'nin 2008/475 E. Sayılı dosyasında derdest olduğunu, davalı tarafından yukarıda belirtilen dava dosyasında sunulan beyanlardan müvekkilinin üyelikten ihraç edildiğinin iddia edildiğini, usule uygun bir ihraç kararı ile yönteme uygun bir tebliğ bulunmadığını, usulsuz ve yasal dayanaktan yoksun ihraç işleminin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -53,6 +55,8 @@ Asliye Ticaret Mahkemesinin 2014/1230 Esas sayılı derdest iptal davası sonucu
 İstanbul 12.Asliye Ticaret Mahkemesinin 2014/309 Esas, 2017/539 Karar ve 19.06.2017 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403037000)
 
 Dava, kooperatif üyeliğinden ihraç kararının iptaline ilişkindir.
 

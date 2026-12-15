@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2018/1269 E., 2022/5554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894914700)
+
 Davacı tarafından cezaevinde ve adliyede görevli kişilerin görevlerinin ifası sırasında gerekli özeni göstermedikleri, olayda davalı idarenin hizmet kusurunun bulunduğu iddiasıyla uğranıldığı ileri sürülen manevi zararın tazminine karar verilmesi istemiyle bakılan dava açılmıştır.
 
 …
@@ -34,6 +36,8 @@ Bu durumda, Mahkemece davacının avukat olduğu ve tazminat istemine konu eylem
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararının BOZULMASINA …
 
 ## Yargıtay HGK 2022/1651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876720500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin kendisi ve yetkilisi olduğu şirket adına davalı avukatlara vekâletname verdiğini, bu kapsamda lehtarı bulunduğu 31.07.2006 keşide ve 25.08.2006 ödeme tarihli 40.000TL bedelli senedin kambiyo takibi yapılması amacıyla davalılara teslim edildiğini, davalıların senet borçlularına karşı kambiyo takibi başlattıklarını, gereken özenin gösterilmemesi nedeniyle icra takibinde takip alacaklısı olarak müvekkilinin değil temsil ettiği şirketin isminin yazıldığını, bunun üzerine takip borçlularının ...
 
@@ -71,6 +75,8 @@ Bu durumda mahkemece ayrı bir Tüketici Mahkemesi var ise görevsizlik kararı 
 
 ## Yargıtay 3. HD 2025/3379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158456800)
+
 Davacılar vekili; müvekkillerinden ...'ın hem kendi adına asaleten hem de yetkilisi ve ortağı olduğu şirketlere ilişkin olmak üzere 2010 yılında davalı avukat ile vekâlet ilişkisi kurduğunu, 01.07.2010 tarihinde taraflar arasında Hukuk Müşavirliği sözleşmesi akdedildiğini, müvekkilleri ile davalı arasında kurulan son vekâlet ilişkisinin 16.06.2016 tarihli güncellenmiş vekâletnameye dayandığını, müvekkilleri ile davalı arasındaki vekâlet ilişkisinin 07.04.2018 tarihinde sona erdiğini, davalı avukatın takibinde bulunan tüm dosyalara bu tarih itibariyle istifa dilekçesi sunduğunu, eldeki davaya konu dosyalar hakkında gerekli hukuki inceleme ve işlemler yapıldığında 1136 sayılı Kanun ve 6098 sayılı Türk Borçlar Kanunu'nda (6098 sayılı Kanun) yer alan sadakat ve özen yükümlülüğünün açıkça ihlal edildiğinin görüleceğini, davalı tanıkları ... ve ...'nin davalı avukat bünyesinde çalışan personeller olduğunu, bu nedenle beyanlarına itibar edilemeyeceğini, davaya konu edilen davalı avukat tarafından takip edilen dosyalarda davalı avukatın özensiz davranışları nedeniyle müvekkillerinin zarara uğradığını, uyuşmazlık hakimlik mesleğinin getirdiği hukuki bilgi ile çözümlenmesi gerekirken
 bilirkişi incelemesine başvurulmasının da hatalı olduğunu, Derece Mahkemelerinin kabul ve değerlendirmelerinin hatalı olduğunu ileri sürerek; kararın bozulmasını istemiştir.
 
@@ -84,6 +90,8 @@ isabetsizlik bulunmamasına göre, davacılar vekilinin temyiz itirazlarının r
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035998800)
 
 Davacı vekili, müvekkilinin davalı avukatı vekil tayin ettiğini, davalının, adına vekaleten Dış İşleri Bakanlığı aleyhine Ankara 6. İdare Mahkemesinin 2013/834 E. sayılı dosyası ile dava açtığını, mahkemenin 16/04/2014 tarihli kararı ile "dava konusu sözlü sınavın tamamının iptali talebinin kısmen ehliyet yönünden reddine, aynı talep hakkında davacının kendisi yönünden kısmen karar verilmesine yer olmadığına" hükmedildiğini, söz konusu karara karşı davalı tarafından temyiz yoluna başvurulduğunu, Danıştay 5.
 
@@ -105,6 +113,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 11. HD 2023/5222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954958300)
+
 Davacı dava dilekçesinde; Zurich Sigorta A, Ş. tarafından düzenlenen 21.02.2012 - 2013 vadeli “Avukat Mesleki Mesuliyet Sigorta Poliçesi” ve Gulf Sigorta A.Ş. tarafından düzenlenen 08.04.2020-2021 vadeli “Avukat Mesleki Sorumluluk Sigorta Poliçesi” ile teminat altına alınan mesleki faaliyeti esnasında müvekkili ... adına takip ettiği ihtiyati tedbir kararı alınması ve icra takibi yapılması sonucu tahsil edilen paranın müvekkiline ödenmesine rağmen ödediğine dair yazılı belge almamış olması nedeniyle yaptığı mükerrer ödemenin sigorta şirketleri tarafından poliçe kapsamında karşılanması gerektiği halde ödeme yapılmadığını belirterek 56.789,39 TL ve 5.640,00 TL'lik zararının davalı ... şirketlerinden tahsilini talep etmiştir.
 
 …
@@ -124,9 +134,13 @@ Temyiz olunan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının ONANMASI
 
 ## Yargıtay 3. HD 2023/2755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981147000)
+
 Davacı; davalı avukatın, ... Asliye Hukuk Mahkemesinde görülen tapu iptal ve tescil davasında kendisini vekil olarak temsil ettiğini, davalı gerekli özeni göstermediği için dosyanın üç kez işlemden kaldırılması sonucu davanın açılmamış sayılmasına karar verildiğini, davalının ihmali sebebiyle anılan davanın 10 yıllık sürenin geçmesi nedeniyle tekrar açılmasının mümkün olmadığını ileri sürerek; uğradığı zarara karşılık şimdilik 10.000,00 TL tazminatın davalıdan tahsiline karar verilmesini istemiş; 01.02.2011 tarihli ıslah dilekçesiyle talebini 220.718,00 TL'ye yükseltmiştir.
 
 ## Yargıtay 3. HD 2023/2327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963942200)
 
 Davacı; davalının avukatı olarak boşanma ve farklı türde bir çok davasını takip ettiğini, davalının ücret ödemesi yapmadığı gibi 05.11.2007 tarihinde kendisini haksız olarak azlettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL' nin davalıdan tahsiline karar verilmesini istemiş, 10.04.2013 tarihinde verdiği ıslah dilekçesiyle talebini 1.558.126,12 TL olarak artırmıştır.
 
@@ -143,6 +157,8 @@ Davacı; Mahkemece eksik araştırma ve incelemeye dayalı olarak karar verildi�
 Temyiz olunan Mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885259000)
 
 Davacı, davalı avukatın, Gazipaşa Asliye Hukuk Mahkemesinde görülen tapu iptal ve tescil davasında kendisini vekil olarak temsil ettiğini, davalının gerekli özeni göstermediği için dosyanın üç kez işlemden kaldırılması sonucu davanın açılmamış sayılmasına karar verildiğini, davalının ihmali sebebiyle anılan davanın 10 yıllık sürenin geçmesi nedeniyle tekrar açılmasının mümkün olmadığını ileri sürerek; uğradığı zarara karşılık şimdilik 10.000 TL tazminatın davalıdan tahsiline karar verilmesini istemiş; 01.02.2011 tarihli ıslah dilekçesiyle talebini 220.718 TL'ye yükseltmiştir.
 
@@ -164,6 +180,8 @@ Temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 9. HD 2022/11359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839408600)
+
 Davacı vekili dava dilekçesinde; davacının davalı Bakanlığa bağlı olarak çalıştığını, 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, taşeron bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel ... sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini ancak davalı tarafından eksik ödeme yapıldığını ... sürerek ödenmeyen ücret farkı, ilave tediye farkı, ikramiye farkı, fazla çalışma ücreti farkı, gece çalışması ücreti ile ulusal ... ve genel tatil ücreti farkı alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -183,6 +201,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/9265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895766300)
 
 Davacılar vekili, davalının azledildiği 21/04/2015 tarihine kadar avukatları olarak görev yaptığını, bu süreçte almış olduğu dava ve işlerde özen ve dikkat borcuna aykırı hareket ederek kendilerini zarara uğrattığını, ...
 
@@ -208,6 +228,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nin 373. maddesinin b
 
 ## Yargıtay 9. HD 2022/7135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793224500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı İdare bünyesinde alt işveren şirketler aracılığıyla çalışmakta iken 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna atandığını ve ücretinin asgari ücretin % fazlası olarak belirlendiğini ayrıca davacıya her altı aylık dönemde %4 ücret zammı yapılması gerektiğini, davacıya 01.01.2019 tarihinden itibaren sadece %4 ücret zammı yapıldığını ve bu şekilde ücretlerinin eksik ödendiğini ileri sürerek; ücret, ikramiye, ilave tediye, fazla çalışma, ulusal bayram ve genel tatil ile gece zammı fark alacaklarının davalıdan tahsilini talep etmiştir.
 
 …
@@ -227,6 +249,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 9. HD 2022/7135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793224500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı İdare bünyesinde alt işveren şirketler aracılığıyla çalışmakta iken 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna atandığını ve ücretinin asgari ücretin % fazlası olarak belirlendiğini ayrıca davacıya her altı aylık dönemde %4 ücret zammı yapılması gerektiğini, davacıya 01.01.2019 tarihinden itibaren sadece %4 ücret zammı yapıldığını ve bu şekilde ücretlerinin eksik ödendiğini ileri sürerek; ücret, ikramiye, ilave tediye, fazla çalışma, ulusal bayram ve genel tatil ile gece zammı fark alacaklarının davalıdan tahsilini talep etmiştir.
 
@@ -248,6 +272,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 9. HD 2022/7134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793223500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı İdare bünyesinde alt işveren şirketler aracılığıyla çalışmakta iken 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna atandığını ve ücretinin asgari ücretin % fazlası olarak belirlendiğini ayrıca davacıya her altı aylık dönemde %4 ücret zammı yapılması gerektiğini, davacıya 01.01.2019 tarihinden itibaren sadece %4 ücret zammı yapıldığını ve bu şekilde ücretlerinin eksik ödendiğini ileri sürerek; ücret, ikramiye, ilave tediye, fazla çalışma, ulusal bayram ve genel tatil ile gece zammı fark alacaklarının davalıdan tahsilini talep etmiştir.
 
 …
@@ -267,6 +293,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 9. HD 2022/7130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793220000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı İdare bünyesinde alt işveren şirketler aracılığıyla çalışmakta iken 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna atandığını ve ücretinin asgari ücretin % fazlası olarak belirlendiğini ayrıca davacıya her altı aylık dönemde %4 ücret zammı yapılması gerektiğini, davacıya 01.01.2019 tarihinden itibaren sadece %4 ücret zammı yapıldığını ve bu şekilde ücretlerinin eksik ödendiğini ileri sürerek; ücret, ikramiye, ilave tediye, fazla çalışma, ulusal bayram ve genel tatil ile gece zammı fark alacaklarının davalıdan tahsilini talep etmiştir.
 

@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2007/1041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73011100)
+
 İcra takibinin konusu 05.01.2005 tanzim tarihli 08.02.2005 vadeli 25.000 YTL bedelli senet, senet kefili D.B.tarafından, senedi düzenleyen borçlu Y.A..karşı takibe konulmuştur. Senet kefili tarafından, lehtara yapılan ödeme sebebiyle diğer takip borçlusuna, rücu nedenine dayanan alacağın tahsili istemi yargılamayı gerektirdiğinden kambiyo takibine konu edilemez. Bu durumda, alacaklı aleyhine tazminata hükmedilmesi isabetsiz olup, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanmasına karar vermek gerekmiştir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Ankara 15. İcra Mahkemesi'nin 05.10.2006 tarih, 2006/277-810 sayılı kararının hüküm fıkrasında yer alan (asıl alacak miktarı üzerinden %40 tazminatın davalıdan alınarak davacıya verilmesine) ibarelerinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekli ile İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 13. HD 2006/11914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841030800)
 
 Davacı, dava dışı ... ...’ın aldığı araç kredisine davalı ile birlikte müteselsil kefil olduklarını, kredi alacaklısı bankanın talebi üzerine borcun tamamını ödemek zorunda kaldığını ileri sürerek davalı hissesine düşen 28.000,00 YTL.nın ödeme tarihinden %68 faizi ile ödetilmesini istemiştir.
 
@@ -41,6 +45,8 @@ BK 488 II ve 146 maddeleri gereğince müteselsil kefillerden her biri alacaklı
 SONUÇ Yukarıda açıklanan nedenlerle davalının temyiz itirazalarının kabulü ile hükmün davalı lehine BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/9032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844703000)
 
 Davacı, davalının dava dışı ... oğlu ... ’dan borç aldığı 1.500 YTL. karşılığı verdiği senede kefil olduğunu, ve 15.8.1998 tarihinde alacaklıya senet bedelini ödeyerek senedi teslim aldığını, ancak borçlunun kendisine ödeme yapmadığını ileri sürerek, ödediği 1.500 YTL ile dava tarihine kadar işlemiş faizi 4.091,62 YTl.nın davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -123,6 +129,8 @@ Davalı vekilinin Muğla 1. Asliye Tucaret Mahkemesi'nin 2022/431 Esas ve 2023/4
 
 ## Ankara BAM 21. HD 2026/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206874900)
+
 Davacı vekili dava dilekçesinde; Müvekkili ...'nin, davalı ..., dava dışı ... ve ...'nin ... İnşaat ve Tic. Ltd.
 
 …
@@ -143,6 +151,8 @@ Asıl dava Ankara 8.Asliye Ticaret Mahkemesi'nin 2020/656 Esas sayılı dosyası
 
 ## İstanbul BAM 12. HD 2026/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204819800)
+
 Dava, asıl borçlunun kredi borcunu ödeyen davacı kefilin davalı alacaklıdan ipoteğin devri istemine ilişkindir.
 
 …
@@ -156,6 +166,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESAS
 
 ## İstanbul BAM 46. HD 2026/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198675600)
+
 Bankası A.Ş avukatı tarafından kendi imzası ile sunulan ancak ekinde banka kayıtları yer almayan ödemeye ilişkin belgeleri kabul etmediklerini, bankaya müzekkere yazılarak davacının hesap hareketlerinin kredi sözleşmesine yapılan ödemelerin bankadan istenmesi halinde paranın kime ödendiğinin açıklığa kavuşacağını, davacının müvekkili .... Şirketine ödediği paranın kredi borcuna mahsuben ödendiğinin kabul edilemeyeceğini, BK'nun 83. maddesi uyarınca borcun ifasının kural olarak alacaklıya yapılacağını, davacı ile müvekkili .... Şirketi arasında yapılan karz sözleşmesi ile diğer müvekkilerinin bir ilgisinin bulunmadığını, davacının kredi borcunu ödemesinin kabul edilmesi halinde ise BK'nun 596/4 maddesi uyarınca ipotek borçlusunun ödediği parayı kefillere rücu etmesinin mümkün olmadığını, kefil olan müvekkileri ile ipotek borçlusu davacı arasında yasanın aradığı anlamda bir anlaşmanın olmadığını, davacının tüm alacaklarının zaman aşımına uğradığını belirterek davanın reddine, % 20'den az olmamak üzere kötü niyet tazminatına karar verilmesini istemiştir.
 Dairemizin 14/.../2021 T. - 2020/1256 E.- 2021/1812 K.- sayılı;"Dava konusu olayda, bilirkişi heyeti davacının, 200.000 TL'yi dava dışı banka kredi hesabı yerine kredi borçlusu şirketin hesabına ödediği havaleler ve sahibi lehine delil olma niteliğindeki defter kayıtlarına dayanarak tespit etmiştir.
 
@@ -168,6 +180,8 @@ olarak kredinin borçlusu gibi görünse de taraflar arasında ödünç içere b
 sorumlu oldukları anlaşılmış, bilirkişi raporundaki hesaplamalara göre karar verilmiş olmasında isabetsizlik görülmemiş, davacının, banka ile yaptığı protokol uyarınca dava konusu toplam 200.000,00 TL ödemeyi dekont açıklamaları ile de davalıların borçlu ve kefili oldukları kredi borcuna mahsuben yaptığı, davalıların, kullanılan kredinin 413.000,- TL sini ipotek borçlusu davacıya "ödünç" olarak verdiğini ve bu ödemelerin ödünce istinaden yapıldığı savunmasını usulüne uygun olarak ispat edemediklerine dair İlk Derece Mahkemesinin kararında usul ve yasaya aykırılık görülmediğinden davalıların tüm istinaf başvurularının reddine karar vermek gerekmiştir. Bu itibarla; davalıların istinaf talebinin dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve 6100 sayılı HMK 355. maddedeki, kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde yapılan inceleme neticesinde; özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre istinaf talebinin HMK/353.1.b.1 maddesi gereğince esastan reddine karar vermek gerektiği kanaatine varılmakla …
 
 ## Ankara BAM 21. HD 2026/381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204577700)
 
 Davalı cevap dilekçesinde özetle; talepte bulunan ...'ın da alacaklıya karşı müşterek ve müteselsil kefil sıfatıyla sorumluluğunun bulunduğunu, kefilin kefalet borcunu ifa ettikten sonra bu durumu asıl borçluya bildirme yükümü altında olduğunu, sözleşmenin kefili olan alacaklının kredi borcu nedeniyle ödemek zorunda kaldığı miktarın ne kadarı için sözleşmenin asıl borçlusuna rücu edebileceğinin yargılamayı gerektirdiğini, şirkete karşı doğrudan icra takibi yapılamayacağını, alacağın likit olmadığını belirterek davanın ve icra inkar tazminatı talebinin reddiyle, haksız ve kötü niyetli olarak açılan dava nedeniyle davacı aleyhine %20' den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini istemiştir.
 
@@ -185,6 +199,8 @@ Hal böyle olunca; mahkemece, Dairemiz kaldırma kararı doğrultusunda inceleme
 Davalı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203518600)
 
 Davacı vekili dava dilekçesinde özetle; davalı ile dava dışı ... arasında imzalanan kredi sözleşmesine ilişkin borcun kefil sıfatı ile davacı tarafından ödendiğini, taraflar arasında alacağın temlikine ilişkin sözleşme imzalandığını, sözleşme kapsamında genel kredi sözleşmesine konu ipoteğin de davacıya devredilmesinin kararlaştırıldığını, aşamalarda ipoteğin terkin ve tescil işleminin davalı tarafından yerine getirilmediğini iddia ederek ... parsel, 1. bodrum kat, 1 nolu bağımsız bölüme kayıtlı taşınmaz üzerindeki davalı adına konulan ipoteğin terkini ile davacı adına tesciline, mümkün olmaması halinde temlik sözleşmesi nedeniyle ödenen bedelin iadesine karar verilmesini talep ve dava etmiştir.
 
@@ -209,6 +225,8 @@ Yukarıdaki açıklamalar ışığında somut olayın değerlendirilmesine gelin
 hitaplı 04/09/2020 tarihli yazı içeriğinde banka alacaklarının davacı şirkete temlik edildiğini gösteren 19/02/2014 tarihli yazının banka şubesinin yazı tarihi itibari ile bulunan yetkili temsilcileri tarafından düzenlendiğinin belirtilmesi ile yetinildiği, davacının rücu haklarını kullanması için tapu sicil müdürlüğüne ve icra müdürlüğüne gerekli yazışmaların yapılmadığı, böylelikle Türk Borçlar Kanunu'nun 592/3.maddesinde düzenlenen yükümlülüklerin yerine getirilmediği, davacının eldeki davayı açmakta haklı olduğu anlaşılmakla davalı vekilinin bu yönlere ilişkin istinaf itirazları yerinde olmamakla birlikte ilk derece mahkemesince davanın muarazanın men'i istemine ilişkin olduğu gözetilerek hüküm kurulması gerekirken hatalı hukuki nitelendirmeye dayalı olarak yazılı şekilde hüküm kurulması doğru görülmediğinden kamu düzeni gözetilerek ilk derece mahkemesi kararının kaldırılması gerekmiştir.
 
 ## İstanbul BAM 14. HD 2026/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196951100)
 
 İlk Derece Mahkemesince yapılan yargılama sonucunda; "...İstanbul Anadolu ... İcra Dairesi'nin ...
 

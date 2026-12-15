@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2012/10167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787976500)
+
 Davacı vekili, davalı tarafa ait resmi aracın müvekkiline ait ticari taksiye çarparak hasarladığını, davalı tarafın olayda kusurlu olduğunu, müvekkilinin aracında 3.000 TL tutarında hasar meydana geldiğini, aracın müvekkilince tamir ettirildiğini, kaza hafta sonunda olduğu için aracın hemen tamirine başlanamadığını ve günlük 180 TL.sından 4 gün için 720 TL kazanç kaybı oluştuğunu ayrıca 2.000 TL değer kaybı olduğunu belirterek şimdilik 2.000 TL hasar bedelinin her iki davalıdan olay tarihinden itibaren işleyecek faizi ile 360 TL kazanç kaybı ile 500 TL değer kaybı zararının davalı idareden dava tarihinden itibaren işleyecek faizi ile tahsilini talep etmiştir.
 
 Davalı ... Bakanlığı vekili, valiliğin taraf ehliyeti olmadığından davalı tarafın ...
@@ -40,6 +42,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair tem
 
 ## Yargıtay 19. HD 2012/6446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806773500)
+
 Mahkemece toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda; davacının borçlu olmadığının tespitini istediği Ankara 2.
 
 …
@@ -50,6 +54,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 23. HD 2012/3291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538618100)
+
 Bilirkişi incelemesine karar verildiği dönemde yürürlükte bulunan HUMK’nun 275 inci maddesine göre hâkimin genel ve hukuki bilgisi ile çözümü mümkün olan hallerde bilirkişi incelemesine gidilemez. Öte yandan bilirkişinin de konunun uzmanı olmadığı rapor içerisindeki yanılgılardan anlaşılmaktadır. İcra hukuku bilgisi ile çözülebilecek uyuşmazlıkta hukukçu bilirkişi görüşüne başvurulması hatalıdır.
 
 …
@@ -58,6 +64,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2012/2576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769311700)
+
 Davacı, davalılardan işverene ait işyerinde 17/05/2000- 20/07/2005 tarihleri arasında geçen çalışmalarının tespitine karar verilmesini istemiştir.
 
 …
@@ -65,6 +73,8 @@ Davacı, davalılardan işverene ait işyerinde 17/05/2000- 20/07/2005 tarihleri
 Hizmet tespiti davalarında bir başka sorun da davanın bilirkişi incelemesi ile kanıtlanıp kanıtlanamayacağıdır. Bilindiği gibi, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişi dinlenemez. (HUMK 275, HMK 266) Örneğin, çalışan kişinin sigortalı niteliğini taşıyıp taşımadığı, hak düşürücü sürenin geçip geçmediği, hak düşürücü sürenin kesilip kesilmediği, mevcut delillere göre davanın kanıtlanıp kanıtlanmadığı, sigortalının çalışmalarının ... yada Sosyal Sigortalar Kanunu kapsamında olup olmadığı konularında bilirkişi düşüncesine başvurulmaması gerektiği halde tersine bir yol izlendiği takdirde davaların uzamasına ve …
 
 ## Yargıtay 13. HD 2012/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518840500)
 
 Davacı, davalı şirketten 22.04.2009 tarihinde çanta satını aldığını ancak bir süre sonra üründe sökülmeler meydana geldiğini bu nedenle ürün bedelinin davalıdan tahsilini talep etmiştir.
 
@@ -80,6 +90,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2011/13549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63502700)
+
 Öte yandan HUMK.nun 275.maddesine göre mahkemece, çözümü ancak özel ve teknik bilgiyi gerektiren hallerde bilirkişinin görüşünün alınmasına karar verilebilir. Bu nedenle hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan hukuki bir konuda bilirkişiye başvurulması da doğru görülmemiştir.
 
 …
@@ -87,6 +99,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2011/8791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790920500)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 10.000 TL hasar bedelinin sigortalıya ödendiğini, davalı aleyhinde Tokat 2.İcra Müdürlüğünün 2007/3690 sayılı dosyasında 10.000 TL asıl alacak ve ferileri yönünden icra takibi yapıldığını, davalının yetki ve borca itirazı nedeniyle dosyanın yetkili Kangal İcra Müdürlüğünün 2010/303 sayısına kaydının yapıldığını, davalının itirazı üzerine takibin durduğunu belirterek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
@@ -103,6 +117,8 @@ Bu durumda mahkemece, taraf delilleri toplandıktan sonra İTÜ veya Karayollar�
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı ...'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 6.10.2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 14. HD 2011/8721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773482300)
 
 Davacı, köy halkının kullanımında olan kadim yolun kadastro tespiti ile davalıya ait 135 ada 3 parsel sayılı taşınmazın içinde bırakıldığını belirterek taşınmazın yol olan kısmının tapu kaydının iptal edilerek, yol olarak terkinine karar verilmesini istemiştir.
 
@@ -122,6 +138,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 23. HD 2011/2562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687334300)
+
 Davacı vekili, davalı kooperatifin 03.04.2010 tarihli genel kurul toplantısından önce iki üyeye çağrı kağıdı gönderilmediğini, toplantıya katılan üye sayısı 27 olduğu halde tutanakta 28 yazıldığını, yönetim kurulu üyelerinin kendilerini ilgilendiren konularda yapılan oylamalara katıldıklarını, geçersiz olan bu oyların çıkartılması halinde karar nisabının sağlanamadığını, ayrıca oylama sonuçlarının tutanakları yanlış yazıldığını ileri sürerek, 03.04.2010 tarihli genel kurul kararlarının iptaline karar verilmesini talep ve dava etmiştir,
 
 …
@@ -138,6 +156,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kab
 
 ## Yargıtay 1. HD 2011/957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78728800)
+
 Davacılar, miras bırakanları F.'in maliki olduğu 36 parsel sayılı taşınmazdaki 1/2 payının, hile ile hataya düşürülerek davalı A.'nin 45 parsel sayılı taşınmazı ile trampa edildiğini, işlem tarihinde miras bırakanın temyiz kudreti bulunmadığını, davalı A..'nin miras bırakanın ölümünden sonra taşınmazı diğer davalı B.'ye temlik etiğini, taşınmazların değerleri arasında fark olup, murise ait taşınmazın daha değerli olduğunu ileri sürerek, tapunun iptali ile adlarına tescilini olmadığı takdirde tazminat isteğinde bulunmuşlardır.
 
 Davalılar, davanın reddini savunmuştur.
@@ -152,6 +172,8 @@ O halde,eksik soruşturma ile yetinilerek yazılı olduğu üzere hüküm kurulm
 
 ## Yargıtay 12. HD 2010/28111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71200800)
+
 HUMK'nun 275. maddesi hükmü gereğince mahkemece çözümü özel veya teknik bir bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir. Hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişi dinlenemez.
 
 Bu nedenle somut olayda gözlendiği gibi takibin kesinleşmesinden sonra dayanak çekin zamanaşımına uğradığından bahisle icra mahkemesine yapılan başvuruda mahkemece bilirkişi incelemesine gidilerek sonuca ulaşılması doğru görülmemiştir. Zira açılan davaların niteliği ve icra dosyasından yapılan işlemlerin TTK'nun 730. maddesi göndermesi ile aynı Kanun'un 662. maddesinde belirtilen zamanaşımını kesen dava veya takip işlemi niteliğinde olup olmadığı hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenebilecek hususlardandır.
@@ -161,6 +183,8 @@ Bu nedenle somut olayda gözlendiği gibi takibin kesinleşmesinden sonra dayana
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 18. HD 2010/14814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806153200)
 
 Davacılar vekili dava dilekçesinde, davacılar ..., ..., ..., ..., ..., ... murisi ... ... ...'nın nüfus kütüğünde "..." yine davacılardan ..., ..., ... ve ...'un nüfus kütüğünde "..." olan anne adının "... " olarak düzeltilmesini istemiş, mahkemece davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
 
@@ -173,6 +197,8 @@ Hukuk Usulü Muhakemeleri Yasasının 275. maddesine göre mahkemece, hakimlik m
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 10. HD 2010/14165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542147600)
 
 Dava, hizmet tespiti istemine ilişkindir.
 
@@ -190,6 +216,8 @@ S O N U Ç: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA 
 
 ## Yargıtay 6. HD 2010/10404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062414100)
+
 Takipte ve davada dayanılan ve karara esas alınan 01.03.2004 başlangıç tarihli ve iki yıl süreli kira sözleşmesi hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Anılan kira sözleşmesi ile aylık 70,00 TL kira bedelinin net olduğu, “Hususi Şartlar” 2. maddesinde kira artışının % 25 oranında olacağı kararlaştırılmıştır. Bu şartlar geçerli olup tarafları bağlar.Davacı, bu kira sözleşmesine dayanarak ... İcra Müdürlüğü’nün 2008 / 5341 sayılı dosyası ile 15.12.2008 tarihinde davalı borçlu aleyhine başlattığı icra takibinde ödenmeyen Ocak 2008- Aralık 2008 arası aylar kira parası olan 1.650,00 TL'sının tahsilini istemiştir. Bu takibe itiraz eden davalı kira borcu bulunmadığını belirtmiştir. Mahkemece, kira parasının ihtilaflı olduğu, davalı tarafından ödeme yapıldığı, kira sözleşmesinde artış şartının kararlaştırıldığı bu durumda ödenmeyen kira bedelinin bilirkişi incelemesi ile tespit edilebileceği davalının kesin süreye rağmen bilirkişi ücretini süresinde yatırmadığı gerekçesiyle itirazın kaldırılmasına ilişkin davanın reddine, yargılama sırasında kiralanan tahliye edildiğinden konusuz kalan tahliye istemi hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
 HUMK'nun 275. maddesi gereğince, bilirkişi, çözümü özel veya teknik bilgiyi gerektiren hallerde oy ve görüşüne başvurulan kişidir. Hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümü mümkün olan konularda bilirkişi dinlenemez. Kaldı ki bilirkişi mütalaası da hakimi bağlayıcı nitelikte değildir.Aksine tutum yargı erkinin bağımsız hakimlerce kullanılmasını öngören anayasal kurala da aykırı olur. Ayrıca yargılamanın sürat ve az masrafla yapılması ilkesini de zedeler. Somut olayda davalının itirazında kira miktarına karşı çıkmamış olması, ödemeye ilişkin banka makbuzu ibraz etmesi nedeniyle basit bir hesaplamayla ödenmeyen kira bedelinin tespiti olanaklı olduğu gibi mahkemece HUMK.nun 276. maddesi gereğince bilirkişi seçimine ilişkin usullere de uyulmadan yazılı şekilde itirazın kaldırılması isteminin reddine karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
@@ -197,6 +225,8 @@ HUMK'nun 275. maddesi gereğince, bilirkişi, çözümü özel veya teknik bilgi
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 16. HD 2010/7834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790796400)
 
 CMK’nun 63/1.maddesine aykırı olarak çözümü uzmanlığı, özel veya teknik bilgiyi gerektirmeyen, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişi dinlenemeyeceği gözetilmeksizin “iddia ve savunmanın ayrıntılı tahkik ve tespiti maksadı ile rapor tanzimi için dosyanın bir mali müşavir ve icra hukuk alanında uzman bir bilirkişiye yeminleri tahtında tevdiine …
 
@@ -209,6 +239,8 @@ CMK’nun 63/1.maddesine aykırı olarak çözümü uzmanlığı, özel veya tek
 İsabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA …
 
 ## Yargıtay 14. HD 2010/5817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644187700)
 
 Davalı, davanın reddini savunmuştur.
 
@@ -227,6 +259,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/11123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888111000)
+
 Şikâyetçi yanın iddiasının kapsamı dikkate alındığında uyuşmazlığın, hâkimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözülebileceği; bu itibarla Hukuk Usulü Muhakemeleri Kanunu’nun 275 inci maddesi uyarınca bilirkişi incelemesi yapılamayacağı da gözetilerek, şikâyetçinin masrafla sorumlu tutulması da doğru değildir.
 
 SONUÇ: Yukarıda 1, 2 ve 3 sayılı bentlerde açıklanan nedenle hükmün BOZULMASINA
@@ -234,6 +268,8 @@ SONUÇ: Yukarıda 1, 2 ve 3 sayılı bentlerde açıklanan nedenle hükmün BOZU
 …
 
 ## Yargıtay 13. HD 2008/9776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837866200)
 
 Davacı, davalının tarımsal sulama abonesi olduğunu, 170 parsel nolu taşınmaza ektiği pamuk ürününün voltaj düşüklüğü ve elektrik kesintileri nedeniyle yeterince sulanamaması sonucu %90 pamukta verim kaybı olduğunu, zararının delil tespiti ile belirlendiğini ileri sürerek, zararına karşılık, fazlaya ilişkin hakkını saklı tutarak 15.000.000.000 TL'nin faizi ile tahsiline karar verilmesini istemiştir.
 
@@ -249,6 +285,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yarırı
 
 ## Yargıtay 21. HD 2008/3495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876919900)
+
 Mahkemece davacının manevi tazminat isteminin kısmen kabulüne karar verilmiştir.
 
 T.C. Anayasasının 141. maddesinin son fıkrası" davaların en az giderle ve mümkün olan süratle sonuçlandırılması" hususunun yargının belli başlı görevlerinden olduğunu emretmektedir. Hukuk Usulü Muhakemeleri Kanununun 77.maddesinde de, aynı hüküm öngörülmüştür. Bundan başka hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan konularda, Hukuk Usulü Mahkemeler Kanununun 275 maddesi gereğince bilirkişi düşüncesine başvurulmaması gerektiği de ortadadır. Aksi tutum yargı erkinin bağımsız hakimler tarafından kullanılmasını düzenleyen anayasal kurala da aykırı olur.
@@ -258,6 +296,8 @@ T.C. Anayasasının 141. maddesinin son fıkrası" davaların en az giderle ve m
 Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, vekil ile temsil edilen davalı yararına reddedilen manevi tazminat miktarı üzerinden 600,00-YTL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA …
 
 ## Yargıtay 17. HD 2008/3035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876180700)
 
 Davacı vekili,davalı şirkete kasko sigortalı aracın boş halde depoda beklemekte iken çıkan yangında tamamen hasarlandığını,davalıya ihbarda bulunduklarını ancak hasarın teminat dışında kaldığı gerekçesiyle tazminat ödenmediğini açıklayarak,aracın kasko değerinin tespiti ile şimdilik 10.000,00.YTL.sigorta tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -272,6 +312,8 @@ SONUÇ;Yukarıda açıklanan nedenlerle,davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 12. HD 2008/2128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72379500)
+
 Alacaklının kambiyo senetlerine mahsus haciz yolu ile başlattığı takipte dayanak bononun TTK.nun 688. maddesindeki koşulları taşıdığı tartışmasızdır. Ancak, borçluların yasal süresi içerisinde icra mahkemesine yaptıkları itirazlarında senedin takibe konu kredi borcu ile hiç bir ilişkisinin olmadığını açıkladıkları ve böylece dayanak bononun teminat bonosu olduğuna yönelik açıkça bir itirazlarının olmadığı görülmüştür. Yargılama aşamasında yasal süresinden sonra senedin teminat bonosu olduğuna ilişkin itirazları bu aşamada hukuki sonuç doğurmaz. Kaldı ki; Dairemiz süregelen içtihatlarından da açıklandığı gibi; bononun kredi sözleşmesi nedeniyle alınan borç karşılığında düzenlenmesi halinde sözkonusu bono borcun ödeme aracı olacağından bu bononun takibe konulmasında yasaya uymayan bir yön yoktur. Ayrıca takip konusu bononun kredi ilişkisinin teminatı olduğu konusunda taraflar arasında düzenlenmiş bir protokol de mevcut değildir. Bu haliyle bononun illetten mücerret borç ikrarını havi olması nedeniyle kambiyo senetlerine mahsus yolla takibi mümkündür.
 Her ne kadar mahkemece bononun vasfına ilişkin olarak bilirkişi raporları alınmış ve bunlara da itibar edilmemiş ise de HUMK.nun 275.md.gereğince hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan konularda hakimin bilirkişiye başvurması doğru değildir.
 
@@ -281,11 +323,15 @@ SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 31
 
 ## Yargıtay 12. HD 2008/2103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72365700)
+
 Alacaklının limit ipoteği niteliğindeki ipoteğe dayanarak İİK.nun 150/ı maddesindeki koşullarını gerçekleştirilip başlattığı takipte icra emirleri muhteriz borçlulara 10.3.2007 ve 12.3.2007 tarihlerinde tebliğ olunmuş, her iki borçluda yasal süresi içinde 15.3.2007 tarihinde icra mahkemesine itiraz ve şikayetlerini bildirmişlerdir. Öncelikle belirtelim ki hesap özetine 8 gün içinde itiraz edilmediğinden borçluların bu aşamada temel sözleşmedeki faiz oranına itirazları sonuç doğurmaz. Takipte limitinde aşılmadığıda görüldüğünden mahkemece çözümü özel ve teknik bir bilgiyi gerektirmediği halde bu aşamada HUMK.nun 275. maddesine aykırı olarak bilirkişiye gidilmesi doğru değildir. Nitekim bir şikayetin veya itirazın yasal sürede olup olmadığı hakimlik mesleğinin gerektirdiği genel hukuki bilgi ile çözümlenmesi mümkün iken mahkemece bilirkişi mütalası doğrultusunda işin esası incelenmeksizin hatalı olarak istemin süre aşımından reddi isabetsizdir.
 
 SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 21. HD 2007/21847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80164900)
 
 HUMK 275.maddesine göre çözümü özel veya teknik bir bilgiyi gerektiren durumlarda bilirkişinin oy ve görüşüne başvurmak gerekir. Diğer bir deyişle hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olmayan konularda bilirkişinin görüşü alınmalıdır. Bu durumda öncelikle davacı tarafça ibraz edilen faturalarda cins, marka, miktar ve model numaraları yazılı makinelerle mahcuzların uyumlu olup olmadıklarının giderek faturalarda yazılı makinelerin mahcuzları kapsayıp kapsamadığı konusunda bilirkişi incelemesi yapılmak gerektiği açıktır. Kaldı ki Yamato marka iki adet overlok makinesi için Vizyon konfeksiyon makineleri dış ticaret ltd. şti tarafından düzenlenen 18.10.2002 tarihli faturadaki makinelere ait seri numaraları ile haciz zaptının en alt sırasında yazılı mahcuzlardan ikisinin uyumlu olduğu da zaptın ve faturanın incelenmesinden anlaşılmaktadır.
 
@@ -296,6 +342,8 @@ Yapılacak iş; öncelikle davacı tarafından sunulan faturalarda cins, marka, 
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2007/20667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910546800)
 
 Davacı, 3296.56 sayılı Abdik Toprak Sanayi işyerinde 1.11.1975-12.4.1976 tarihleri arasında sigortalı olarak çalıştığının ve sigortalılık başlangıç tarihinin 1.11.1975 olduğunun, 657415.34 ve 24995.34 nolu işyerlerinden diğer davalı ... sicilinde gösterilen hizmetlerinin kendisine ait olduğunun tesbitini ve 1.11.1975-1.11.1976 arası Abdik (Desen) AŞ, 1977 yılında Devrim Toprak San AŞ ve 10.5.1982-31.12.1987 ile 1.1.1988-31.12.2000 tarihleri arasında da ... San Tic AŞ nezdinde hizmet akdi ile çalıştığının tesbitine karar verilmesini istemiştir.
 
@@ -313,6 +361,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2007/2549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853286000)
+
 Davalılar yayının, Basın Yasasının tanıdığı sınırlar dışına çıkılmadan, özle biçim arasındaki denge korunarak verildiğini, bu nedenle davanın reddedilmesi gerektiğini savunmuşlardır. Mahkemece, istem kısmen kabul edilmiş, karar davalılar tarafından temyiz edilmiştir.
 
 HUMK’nun 275. maddesi hakimlik mesleğinin gerektiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişi dinlenemeyeceği hükmünü içermektedir. Dava, yayın yoluyla kişilik haklarına saldırıya uğradığı savına dayanmaktadır. Diğer bir anlatımla dava, yapılan yayında yer alan açıklamaların kişilik değerlerine saldırı içerdiği ve böylece hukuka aykırı olduğu ileri sürülmüştür. Yayının hukuka aykırı olup olmadığının takdiri hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi gereken bir husustur. Bu konuda mahkemece bilirkişi görüşüne başvurulması usul ve yasaya aykırıdır.
@@ -322,6 +372,8 @@ HUMK’nun 275. maddesi hakimlik mesleğinin gerektiği genel ve hukuki bilgi il
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2007/456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78055100)
 
 Davacı iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 

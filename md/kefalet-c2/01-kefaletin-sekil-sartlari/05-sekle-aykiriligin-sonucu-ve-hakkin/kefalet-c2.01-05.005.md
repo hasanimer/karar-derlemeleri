@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/1121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103368200)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkilleri aleyhinde davalı bankanın ... Şubesinde dava dışı ...'a 28/04/2017 tarihinde kullandırılan 50.000,00 TL tutarlı krediye kefil olduklarından ve asıl borçlunun kredi taksitlerini ödemediğinden bahisle Ankara 32.
 
 …
@@ -50,6 +52,8 @@ Davacı ...'ın davasının kabulü ile Ankara 32.İcra Müdürlüğü’nün 20
 
 ## Ankara BAM 21. HD 2024/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077285200)
+
 Davalı ... A.Ş. vekili cevap dilekçesinde özetle; müvekkilinin dava dışı firmanın kredi sözleşmesinden doğan kefalet ile borcu davalı bankaya ödediğini, müvekkilinin davacılara ihtarname keşide ettiğini, borcun tahsili amacıyla davacılar aleyhine icra takibi başlattığını, takibin kesinleştiğini belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -69,6 +73,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Takip dayanağı 05/03/2009 tarihli genel kredi sözleşmesinde kredi limiti 100.000,00 TL olarak belirtilmiştir. Mülga BK'nun 484. maddesi hükmü uyarınca kefalet limiti bu sözleşmede açıkça yazılı değil ise de Yargıtay'ın 12.04.1944 tarihli ve 14/13 sayılı içtihadı birleştirme kararı gözetildiğinde genel kredi sözleşmesinin ilk sayfasında sözkonusu kredi limiti yazılı olup, bu şekilde borç miktarı belli olduğuna göre davacı kefillerin anılan sözleşmedeki kefaletinin geçersiz olduğu ileri sürülemeyecektir (Emsal Yargıtay 19. Hukuk Dairesinin 04/12/2018 tarih ve 2017/4303 Esas 2018/6291 Karar, 20/02/2014 tarih ve 2013/17460 Esas 2014/3325 Karar sayılı ilamları).
 
 ## İzmir BAM 11. HD 2024/913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025633800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, kefalet sözleşmesindeki "... ... ... çad ... mah ... Ap No ... kat ...
 
@@ -122,6 +128,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 14. HD 2024/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010717900)
+
 Ancak, mahkemece yapılan incelemede bu iki sözleşme kapsamında davalı şirkete herhangi bir kredi kullandırılmadığı, tüm kredilerin 17.07.2012 tarihli 500.000 TL bedelli genel kredi sözleşmesi kapsamında kullandırıldığı açıktır. Bu nedenle bu sözleşmenin geçerli olup olmadığının değerlendirilmesi gerekir. Mahkemece ATK Fizik İhtisas Dairesince düzenlenen 11.10.2018 tarihli raporda, bu sözleşmedeki isim yazıları ile imzanın davacının eli ürünü olduğu, ancak diğer yazıların davanın eli ürünü olmadığı belirlenmiştir.Kefalet sözleşmesinin şekil şartlarını düzenleyen TBK'nın 583. maddesinde "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır.Kendi adına kefil olma konusunda özel yetki verilmesi ve diğer tarafa veya bir üçüncü kişiye kefil olma vaadinde bulunulması da aynı şekil koşullarına bağlıdır.
 Taraflar, yazılı şekle uyarak kefilin sorumluluğunu borcun belirli bir miktarıyla sınırlandırmayı kararlaştırabilirler.Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumluluğunu artıran değişiklikler, kefalet için öngörülen şekle uyulmadıkça hüküm doğurmaz." düzenlemesi bulunmaktadır. Belirtilen bu düzenlemede kefilin sorumlu olduğu azami miktarın, kefalet tarihinin ve müteselsil kefil olunması durumunda bu sıfatla veya bu anlama gelen herhangi bir ifadenin kefilin el yazısıyla yazılmış olması, kefalet sözleşmesinin geçerlilik koşuludur. Kefelet, asıl borca bağlı ikincil nitelikte bir borçtur. TBK'da getirilen şekil şartı ile alacaklının, özellikle matbu evrak kullanan finans kuruluşlarının kötüniyetli davranışlarının önlenmesi amaçlanmıştır. Bu düzenleme ile artık kefilin el yazısı ile yazılması gereken hususların boş bırakılarak sonradan doldurulmasının önüne geçilmiştir.
 
@@ -134,6 +142,8 @@ HÜKÜM: Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere:Davalı ve
 
 ## İstanbul BAM 3. HD 2023/1769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901890000)
+
 Aleyhine icra kefaletinin geçersizliği geçersiz olduğunun tespiti ile icra takibinin müvekkili yönünden iptaline karar verilmesine talep ettiği mahkemece dosya üzerinden yapılan inceleme sonunda kefalet tutanağının TBK'nın 583 /584. Maddelerinde belirtilen şartlarda düzenlenmediğinden şekil eksikliği nedeniyle icra emrinin ve buna bağlı yapılan işlemlerin iptaline karar verildiği anlaşılmaktadır. Tüm bunlara göre yapılan hukuki değerlendirmede davacı şirket tarafından haciz sırasında ödeme yapıldığı bu ödemeden sonra bakiye borç için icra kefaletinde bulunulduğu, icra mahkemesince icra kefaletinin geçersizliği nedeniyle iptali isteminin genel mahkemelerde ileri sürebileceğinden bahisle icra kefili ...
 (...) yönünden icra emrinin ve icra kefili sıfatıyla yapılan işlemelerin iptaline karar verildiği, dava konusu olan ve davacı tarafça iadesi istenen 20.000,00 TL'nin davacı şirket hesabından icra dosyasına havale edildiği, haciz tutanağı içeriğine göre davacı şirket yetkilisinin haciz sırasındaki malların muhafaza altına alınmasını önleme amacıyla ödeme yaptığının açık olduğu davacı tarafça istihkak davası açılabileceği buna ilişkin dosya kapsamında davacı tarafça ileri sürülen husus olmadığı, haciz mahallinde borçlu adına tespit edilen belgeler de nazara alındığında yapılan ödemeden dava dışı şirketin zenginleşmiş olduğu anlaşılmaktadır. İadesi istenen bedel davalı şirket hesabından yapılmış olup işlemi yetkilinin yapmış olmasının yetkilinin şahsı adına ödeme yaptığı anlamına gelmeyeceğinden ve ödemenin davacı ...'ın (...) haciz sırasındaki icra kefaletini şahsı adına kabul ettiği ödemenin ise bu kabul beyanındaki kefalete ilişkin olmadığı nazara alındığında davacı ... (..) yönünden aktif husumet ehliyetinin olmadığı anlaşılmaktadır. Şu halde; davacı ...
 (...) yönünden davanın aktif husumet yokluğu nedeniyle usulden reddine, davacı şirket yönünden ise; esastan reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya uygun değildir. Bu itibarla davalının istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince kabulü ile ilk derece mahkeme kararının kaldırılmasıyla aşağıdaki şekilde yeniden esas hakkında karar vermek gerekmiştir.
@@ -141,6 +151,8 @@ Aleyhine icra kefaletinin geçersizliği geçersiz olduğunun tespiti ile icra t
 K A R A R: Yukarıda açıklanan nedenlerle; A-Davalının istinaf talebinin kabulüyle HMK 353/1-b-2 maddesi gereğince karar kaldırılarak yeniden esas hakkında; 1- Davacı ... (...) yönünden husumet dava şartı yokluğu nedeniyle usulden reddine, 2- Davacı Şirket yönünden davanın reddine …
 
 ## İstanbul BAM 13. HD 2023/1440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941152200)
 
 Bu nedenle Mahkemece, davacının bononun teminat amaçlı olarak verildiğini yazılı delil ile ispat edemediği gerekçesi ile davalı banka yönünden davanın ve dava konusu takip ihtiyati tedbir kararı ile durdurulmamış olduğundan davalının şartları oluşmayan tazminat talebinin reddine karar verilmesi gerekirken, bononun genel kredi sözleşmesinin teminatı olarak verildiği ve kredi sözleşmesinde yer alan kefaletin geçersiz olması sebebiyle bonoya dayalı alacak talep edilemeyeceğinden bahisle her iki davalı yönünden kabulüne karar verilmesi hatalı olmuştur. Davalı vekilinin istinaf başvurusu haklı, davacı vekilinin istinaf başvurusu ise haksızdır.Açıklanan nedenlerle, dava dosyası içerisindeki bilgi ve belgelere göre davacı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince esastan reddine, davalı vekilinin istinaf başvurusunun kabulü ile, Mahkemece deliller toplanılmış olup, yeniden yargılama yapılmasını gerektirir bir husus bulunmadığından HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına, Dairemizce esas hakkında yeniden karar verilmesi gerektiği kanaatine varılmış ve aşağıdaki şekilde hüküm kurulmuştur.
 
@@ -178,6 +190,8 @@ kullandıkları paylar yönünden ücret indirimi veya takas / mahsup yapılmas�
 Taraf vekillerinin ve fer'i müdahilin istinaf başvurularının AYRI AYRI ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909353500)
 
 Davalılar vekili cevap dilekçesinde özetle; genel kredi sözleşmelerinde müvekkili ...'in sorumlu olduğu azami miktar, kefalet tarihinin müvekkilinin kendi el yazısı ile belirtilmediğini, açıkça müteselsil kefil olunduğuna ilişkin ibareye yer verilmediğini, kefaletin şekil koşullarına aykırı olduğunu, müvekkili şirket ile davacı arasında akdedilmiş genel kredi sözleşmeleri uyarınca muaccel hale gelen bir alacak bulunmadığını bildirerek davanın reddini, %20 kötü niyet tazminatına hükmedilmesini istemiştir.
 

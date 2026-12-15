@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2014/839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109496800)
+
 Davacı vekili, davacının davalı kooperatife üye olduğunu ve kendisine bodrum içinde bulunan ön cephe küçük dairenin tahsisi hususunda anlaşmaya varıldığını, bu güne kadar toplam 24.894,75 TL ödeme yaptığını, ancak dairesini alamadığını ileri sürerek, dairenin müvekkili adına tahsis ve tesciline, mümkün olmaması halinde rayiç daire bedelinin ya da yaptığı ödemelerin ticari faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının kooperatif kayıtlarında üye olarak görünmediğini, kooperatifin genel kurullarında peşin üyeliğe dair alınmış karar bulunmadığını, ortaklık sözleşmesinde tek imza bulunduğunu,bu nedenle sözleşmenin geçerli olmadığını savunarak, davanın reddini istemiştir.
@@ -44,6 +46,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2014/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110684400)
+
 Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatiften istifa ettiğini, müvekkilinin çıkma payı alacağının tahsili için girişilen icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile icra inkar tazminatının davalıdan tahsiline karar karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkili kooperatifin 56 üyesinden 26’sının istifa ettiğini, maddi sıkıntıya giren kooperatifin 15.04.2012 tarihli genel kurulunda ödemelerin ertelenmesi kararı alındığını, istifa tarihi itibariyle davacının 4.116,00 TL gecikme cezası üzerinde kooperatifin hapis hakkı olduğundan bu miktar mahsup edilmek suretiyle davanın reddedilmesi gerektiğini savunarak, davanın reddine ve tazminatın davalıdan tahsiline karar verilmesini istemiştir.
@@ -55,6 +59,8 @@ Mahkemece, iddia, savunma, toplanan deliller, benimsenen bilirkişi raporu ve t�
 Bu durumda mahkemece, bilirkişiye kooperatif kayıt ve defterleri üzerinde inceleme yaptırılarak, TBK’nın 120/2. maddesinde belirlenen yasal faiz oranının yüzde yüz fazlasının aşılamayacağı hususu da gözetilerek, davacının istifasının kesinleştiği tarihe kadar genel kurul kararlarına göre aidatların süresinde ödenmemesinden kaynaklanan gecikme cezası miktarlarının belirlenmesi amacıyla ek rapor alınıp, davalının mahsup savunması doğrultusunda varsa gecikme cezası borçlarının davacının çıkma payı alacağından mahsup edilmesi suretiyle, sonucuna göre bir karar verilmesi gerekirken, davalının bu hususa ilişkin itirazları değerlendirilmeksizin yazılı şekilde karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 8. HD 2013/16400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/442373500)
 
 Davacı ... vekili, evlilik içinde edinilen mal varlığına gerek ev hanımı olarak yerine getirdiği görevler, gerekse çalışması karşılığı elde ettiği değerlerle ve eşine verdiği takılarıyla en az davalı kadar katkısının bulunduğunu açıklayarak tarafların evlilik birliği içinde edinilmiş mal varlığının tasfiyesine karar verilerek fazlaya ilişkin hakları saklı kalmak kaydıyla...... bağımsız bölüm ile ...... mahallesindeki işyeri, ...... plakalı araç, .........hesaplarda mevduat yada hisse senedi şeklinde bulunan yatırımlarda yarı orandaki 30.000 TL katkısının davalıdan tahsiline karar verilmesini istemiş, 20.06.2011 tarihinde harcını da yatırdığı ıslah dilekçesi ile fazlaya ilişkin haklarını saklı tutarak talebini 110.000 TL'ye yükseltmiş, ayrıca faiz isteğinde de bulunmuştur.
 
@@ -71,6 +77,8 @@ Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 8. HD 2013/15294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440111600)
+
 Davacı vekili, tarafların evlilik birliği içerisinde...
 
 …
@@ -85,6 +93,8 @@ Taşınmaz için ödenen aidatların 01.01.2002 öncesinde tamamlanıp tamamlanm
 …
 
 ## Yargıtay 23. HD 2013/7656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524848800)
 
 Davacı vekili, davalının müvekkili kooperatifin üyesi olduğunu, 2012 yılına ait aylık üyelik aidatlarını ödememesi üzerine ... 7. İcra Müdürlüğü'nün 2013/19 esas sayılı icra dosyasına davalının itiraz etmesi üzerine takibin durduğunu, itirazın haksız olduğunu iddia ederek, itirazının iptali ile takibin devamına ve icra inkar tazminatına mahkumiyetine karar verilmesini talep ve dava etmiştir.
 
@@ -103,6 +113,8 @@ Açıklanan hususlara aykırı, eksik incelemeye dayalı ve yanılgılı gerekç
 
 ## Yargıtay 23. HD 2013/7321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524150600)
+
 Davacı vekili, müvekkili kooperatifte altı pay sahibi olan davalı şirketin 2008, 2009,2010 tarihli genel kurul kararları gereğince iskân masrafı, tapu takip masrafı ve tapu harcı masrafları, belediye ve vergi dairesine her üye için ödenen bedeli ödememesi üzerine başlatılan takibin davalının haksız itirazı ile durduğunu ileri sürerek, itirazın iptali ile %40 icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkili şirketin takibe konu miktarı fazlasıyla ödediğini,davacıdan alacaklı olduğunu savunarak, davanın reddini ve %40 kötüniyet tazminatının tahsilini istemiştir.
@@ -119,6 +131,8 @@ SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2013/6208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510834700)
+
 Davacı vekili, davacının davalı kooperatif üyesi olduğunu, üyeliği dolayısıyla kooperatife olan borcunu ödediğini, buna rağmen davalı kooperatifçe ... ... Müdürlüğü'nün 2009/175 sayılı dosyasıyla müvekkili hakkında takibe geçildiğini ileri sürerek, davacının davalı kooperatife borçlu olmadığının tespitine, haksız ve kötüniyetli takipte bulunan davalı hakkında kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı hakkında kooperatif alacağından dolayı ... takibinde bulunulduğunu, ödeme emri tebliğine rağmen davacı borçlunun takibe itiraz etmemesi nedeniyle takibin kesinleştiğini, davanın süresinde açılmadığını ve yapılan haciz üzerine davacının 31.08.2008 tarihinde borcun tamamını ödeyeceğini taahhüt ettiğini savunarak, davanın reddine ve davacının %40 ... inkâr tazminatına mahkûm edilmesine karar verilmesini istemiştir.
@@ -132,6 +146,8 @@ Hükme esas alınan bilirkişi raporu gerek içerik gerekse hesaplama yöntemi b
 SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/5730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506557700)
 
 Davacılar vekili, müvekkillerinin ve murisleri ...'ın kurucusu ve eski yöneticileri oldukları davalı kooperatif adına aldıkları arsanın bedelini kişisel olarak ödediklerini, davalının arsa bedelinin bir bölümünü davacılara ödemediğini, borcun ....05.1996 tarihine kadar ödenmesine dair yönetim kurulu kararı bulunduğunu ileri sürerek, ....332,09 TL'nin aylık %... oranında faiziyle tahsilini talep ve dava etmiştir.
 
@@ -154,6 +170,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2013/4882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496332300)
+
 Davacı vekili, müvekkilinin davalı kooperatiften dava tarihi itibariyle ayrıldığını, çiçek üreticisi olan müvekkilinin, yetiştirdiği çiçekleri davalı kooperatif aracılığıyla sattığını, davalı kooperatiften bu ticari ilişki nedeniyle 119.175,78 TL alacaklı olduğunu, alacağın tahsili amacıyla yapılan ... takibinin davalının haksız itirazı ile durduğunu, dava açılmadan önce alacağın ....447,62 TL'lik kısmının ödendiğini ileri sürerek, davalının itirazının iptali ile takibinin devamına karar verilmesini talep ve dava etmiş, yargılama sırasında ....01.2009 tarihli ıslah dilekçesiyle davayı alacak davasına dönüştürerek, 107.553,00 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekilinin davacıya borcu olmadığını savunarak, davanın reddini istemiştir.
@@ -175,6 +193,8 @@ SONUÇ:Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacı vekilini
 
 ## Yargıtay 15. HD 2013/4330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258965800)
+
 Taraflar arasındaki kat karşılığı inşaat sözleşmesinin 4. maddesinde “ Toprak sahibine ait inşaatların tamamen bitip genel iskanlarının alınmasını müteakip müteahhit firma...Arsa ve Konut Yapı Kooperatifi’nin tapu alma hakkı doğacaktır. Genel iskânının alınmasını ve kooperatifin mal sahibine müracaatını müteakip mal sahibinin bağımsız bölümlerinin (2 adet bloğun) arsasının dışında kalan kısımların ferağı 7 gün içinde verilecektir.” şeklinde düzenleme yapıldıktan sonra, 4. sayfadaki diğer hukuki şartlar bölümünün Cezai Şartlar başlıklı 8/B maddesinde, arsa sahibinin, müteahhit firmanın ferağ alma hakkı doğunca, belirlenen sürede ferağı vermemesi halinde projede belirlenecek olan bağımsız bölümlerin beheri için o günün rayiç bedeline (kira bedeline) eş değerde tazminat ödeyeceği de kararlaştırılmıştır. Buna göre yüklenicinin sözleşmede kendisine verilmesi kararlaştırılan bağımsız bölümlere hak kazanabilmesi ve tapu devrini isteyebilmesi için arsa sahibine ait blokların inşaatlarını tamamlayıp genel iskânlarını alması zorunludur. Dosyaya sunulan genel iskân belgelerine göre arsa sahibine bırakılan E ve F Bloklarının genel iskân belgelerinin 10.10.2007 tarihinde alındığı görülmektedir.
 
 Yine yanlar arasında imzalanan 28.03.2000 tarihli teslim tutanağının 1/c bendinde arsa sahibine ait blokların tesliminden itibaren 7 gün sonra veya kooperatif yetkililerinin istediği zamanda kooperatife ait tapuların mülk sahibine verileceği kabul edilmiştir. Ancak aynı maddenin e bendinde devam eden ve açılacak davalar açısından tarafların hukuki hakları saklı tutulduğu gibi genel iskân alınmadan teslim ve yüklenicinin edimini ifa etmesiyle gecikme tazminatı istemesine olanak sağlayacak bu düzenleme arsa sahibinin durumunu ağırlaştırdığı ve düzenleme şeklinde noterde yapılmadığından, 818 Sayılı Borçlar Kanunu’nun 12. maddesi hükmünce arsa sahibi için bağlayıcı değildir. Bu halde yüklenicinin kendisine isabet eden bağımsız bölümleri talep hakkı 10.10.2007 genel iskân alınması tarihinde doğduğundan birleşen 2005/130 Esas sayılı dosyadaki davanın açıldığı 15.04.2005 tarihi itibariyle asıl sözleşmenin diğer hukuki şartlar bölümü 8/B maddesindeki gecikme tazminatı (kira tazminatı) isteme koşulları oluşmamıştır.
@@ -184,6 +204,8 @@ Yine yanlar arasında imzalanan 28.03.2000 tarihli teslim tutanağının 1/c ben
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı-birleşen dosya davacısı yüklenicinin tüm, davacı-birleşen dosya davalısı arsa sahibinin diğer temyiz itirazlarının reddine 2. bent uyarınca kabulü ile hükmün davacı birleşen dosya davalısı arsa sahibi yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/4144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493604700)
 
 Davacılar vekili, müvekkillerinin, davalı kooperatife üye olmayıp sadece dışardan daire satın alan konumunda bulunduklarını, ....05.2010 tarihli genel kurulda müvekkillerinin aylık 600,00 TL ödeme yükümlülüğü bulunduğu yönünde karar alındığını ve bu hususun yönetim kurulunca kendilerine bildirildiğini ileri sürerek, ....05.2010 tarihli genel kurulun iptaline, bu talep kabul edilmezse müvekkillerinin aylık 600,00 TL ödeme yapması gerektiği yönünde alınan genel kurul kararının hükümsüzlüğünün tespiti ile müvekkillerinin kooperatife borcunun bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -199,6 +221,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına gör
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacılar vekilinin diğer temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/3755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490544900)
 
 Davacı vekili, müvekkilinin bir ay için davalı kooperatife ortak olmasına rağmen kooperatifçe müvekkili aleyhine ... .... ... Müdürlüğü'nün 2008/15310- 15312- 15313- 15338 Takip sayılı dosyalarıyla ... pay için ... takibi başlatıldığını, yapılan takiplerin mükerrer olduğunu,müvekkilinin sadece 2008/15310 takip sayılı dosyada 465,00 TL borçlu olduğunu, diğer dosyalarda ise borçlu olmadığını ileri sürerek, müvekkilinin takip dosyaları nedeniyle borçlu olmadığının tespitine ve % 40 tazminatın tahsiline karar verilmesini talep ve dava etmiştir.
 

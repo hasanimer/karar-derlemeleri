@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/2161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532540900)
+
 Davacı vekili, müvekkilinin, davalı kooperatif tarafından inşa edilen konutlardan B Blok bodrum kattaki daireyi 4.750,00 TL bedelle satın alarak kooperatife peşin ödemeli ortak olduğunu, sözleşmeyle belirlenen bedelin kooperatifin banka hesaplarına yatırıldığı halde davalının daireyi teslimden çekindiğini ileri sürerek, kooperatif ortaklığının tespiti ile müvekkiline satılan dairenin tapu kaydının iptali ile müvekkili adına tesciline olmadığı takdirde dairenin rayiç değerinden şimdilik 10.000,00 TL'nin davalıdan faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif vekili, davacı ile müvekkili kooperatif arasında geçerli bir sözleşme bulunmadığını, davacının ödemelerinin kooperatif kayıt ve defterlerinde görünmediğini savunarak, davanın reddini istemiştir.
@@ -43,6 +45,8 @@ Bu nedenle davacıya başka bir konutun tahsis edilip edilmediği, davalı koope
 SONUÇ: Yukarıda (1),(2),(3) ve (4) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/2160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107177600)
 
 Davacı vekili, müvekkilinin 08.08.2005 tarihinde C Blok 2. Kat 13 numaralı daireyi bedelini peşin ödeyerek satın alarak kooperatife ortak olduğunu, dairenin sözleşmede belirlenen şartlarda kendisine teslimi gerekirken yeni yönetimin daireyi başka kişilere satmaya çalıştığını ileri sürerek, kooperatif ortaklığının tespiti ile T.. Merkez K..
 
@@ -66,6 +70,8 @@ SONUÇ: Yukarıda (1), (2), (3) numaralı bentlerde açıklanan nedenlerle daval
 
 ## Yargıtay 23. HD 2012/2159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532530500)
+
 Davacı vekili, müvekkilinin, davalı kooperatif tarafından inşa edilen konutlardan B Blok bodrum kattaki daireyi 4.750,00 TL bedelle satın alarak kooperatife peşin ödemeli ortak olduğunu, sözleşmeyle belirlenen bedelin kooperatifin banka hesaplarına yatırıldığı halde davalının daireyi teslimden çekindiğini ileri sürerek, kooperatif ortaklığının tespiti ile müvekkiline satılan dairenin tapu kaydının iptali ile müvekkili adına tesciline olmadığı takdirde dairenin rayiç değerinden şimdilik 10.000,00 TL'nin davalıdan faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif vekili, davacı ile müvekkili kooperatif arasında geçerli bir sözleşme bulunmadığını, davacının ödemelerinin kooperatif kayıt ve defterlerinde görünmediğini savunarak, davanın reddini istemiştir.
@@ -88,6 +94,8 @@ SONUÇ: Yukarıda (1),(2),(3) ve (4) numaralı bentlerde açıklanan nedenlerle 
 
 ## Yargıtay 23. HD 2012/2158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532521900)
+
 Davacı vekili, müvekkilinin, davalı kooperatif yönetim kurulunun 28.12.2004 tarihli kararıyla B blok 18 numaralı daire için kooperatife peşin ödemeli ortak olduğunu, sözleşmeyle belirlenen bedelin tamamını kooperatife ödediğini, ancak yönetim kurulunun 15.11.2005 tarihli kararıyla anılan dairenin ...'a verilerek, müvekkiline C blok 20 numaralı dairenin verildiğini, müvekkilinin büyük miktarda masraf yaparak daireyi oturulabilir hale getirdiğini ileri sürerek, müvekkilinin C blok 20 numaralı daire için kooperatif ortağı olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif vekili, davacı ile müvekkili kooperatif arasında geçerli bir sözleşme bulunmadığını, davacının ödemelerinin kooperatif kayıt ve defterlerinde görünmediğini, önceki yönetim kurulu üyelerinin yaptıkları usulsüzlükler nedeniyle yargılandıklarını savunarak, davanın reddini istemiştir.
@@ -108,6 +116,8 @@ dosyası göz önünde bulundurularak kooperatifçe inşa edilen dairelerden han
 SONUÇ: Yukarıda (1), (2), (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/1943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533897300)
 
 Davacı vekili, müvekkilinin davalı kooperatifçe inşaa edilen konutlardan C Blok 4.kat 24 nolu daire için kooperatife şartlı ortak olduğunu, sözleşmeyle kararlaştırıman bedelin müvekkilince ödendiğini, yönetim kurulunca müvekkilinin anılan daire için ortaklığa kabul edilmesine rağmen yeni yönetimin üyeliği kabel etmediğini ve daireyi sözleşmede belirlenen şartlarda müvekkiline etmediğini ileri sürerek, müvekkilinin dava konusu daire için kooperatif ortağı olduğunu tespitine, olmadığı takdirde sözleşme karşığı ödenen 38.000,00 TL'nin temerrüt faiziyle birlikte iadesine karar verilmesini talep ve dava etmiştir.
 
@@ -130,6 +140,8 @@ SONUÇ: Yukarıda (1), (2) ve (3) numaralı bentlerde açıklanan nedenlerle dav
 
 ## Yargıtay 23. HD 2012/1941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533889900)
+
 Davacı vekili, müvekkilinin davalı kooperatifçe inşa edilen konutlardan B Blok 4 nolu daire için kooperatife şartlı ortak olduğunu, sözleşmeyle kararlaştırılan bedelin tamamını ödediğini, yönetim kurulunca müvekkilinin anılan daire için ortaklığa kabul edilmesine rağmen dairenin teslim edilmediğini ileri sürerek, müvekkilinin kooperatif ortağı olduğunu tespitine, dava konusu dairenin müvekkiline teslimine ve tesciline olmadığı takdirde dairenin raiç değeri karşılığı şimdilik 25.000,00 TL' nin davalıdan tahsiline, daire üzerinde başka kişilerin hak iddia etmesi durumunda müdahalelerinin men'ine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının müvekkili kooperatifin ortağı olmadığını, kooperatife aidat ödemediğini savunarak, davanın reddini istemiştir.
@@ -151,6 +163,8 @@ SONUÇ: Yukarıda (1), (2), (3) (4) ve (5) numaralı bentlerde açıklanan neden
 
 ## Yargıtay 23. HD 2012/1940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533889800)
+
 Davacı vekili, müvekkilinin davalı kooperatifçe inşa edilen konutlardan C Blok 18 nolu daire için kooperatif ortağı olduğunu, yönetim kurulunca müvekkilinin anılan daire için ortaklığa kabul edilmesine rağmen, düzenlenen sözleşmede C Blok 17 numaralı daire için ortak olduğundan bahsedildiğini, dairenin sözleşmede belirlenen şartlarda teslim edilmediğini ileri sürerek, müvekkilinin kooperatif ortağı olduğunu tespitine, dairesine vaki müdahalelerin önlenmesine, olmadığı takdirde dairenin raiç değeri karşılığı şimdilik 10.200,00 TL' nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının, müvekkili kooperatifin ortağı olmadığını, kooperatife aidat ödemediğini savunarak, davanın reddini istemiştir.
@@ -167,6 +181,8 @@ Mahkemece bilirkişi incelemesi yaptırılarak karar verilmiş ise de bilirkişi
 SONUÇ: Yukarıda (1), (2) ve (3) numaralı bentlerde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/1939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533887700)
 
 Davacı vekili, müvekkilinin davalı kooperatifçe inşa edilen konutlardan B Blok 5 nolu daire için kooperatife şartlı ortak olduğunu ve sözleşmeyle kararlaştırılan 19.750 TL’ sını kooperatife ödediğini ancak yeni yönetimin müvekkilinin ortaklığını kabul etmediğini ileri sürerek, müvekkilinin B blok 5 numaralı daire için kooperatif ortağı olduğunu tespitine, aksi halde sözleşme uyarınca ödenen 19.750,00 TL' nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

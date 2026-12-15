@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2017/2454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358346900)
+
 Davacı vekili; davalının müvekkili şirketin ... Şubesi'nde ticari vekil olarak faaliyet gösterdiğini, yapılan denetimlerde davalının kasa açığı verdiğini, 26/02/2010 tarihinde şubede yapılan son kasa kontrolünde 28.111,65 TL nakit parayı zimmetine geçirdiği ve müşteri borcundan mahsup edilmek üzere alınan ... Kurumu A.Ş'ye ait 4065423 çek nolu 13.500 TL miktarlı karşılıksız çıkan çek tutarı ile birlikte toplam müvekkili şirketin 41.611 TL zarara uğradığını, davalıya 41.156,72 TL'nin müvekkili şirketin banka hesabına yatırılması için ihtarname gönderildiğini, bu meblağın yatırılmaması nedeniyle ilamsız takip başlattıklarını, takibe davalı tarafından haksız olarak itiraz edildiğini ileri sürerek davalının itirazının iptaline, takibin devamına, davalı aleyhine %40'tan aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
 Davalı vekili; müvekkilinin şahsi ödemeleri için nakit kullanmadığını, eski tarihli tahsilatı gecikmiş olan faturaların sistemde tahsil gösterilmesinden kaynaklanan açık miktarlarının kasa kontrollerinde tespit edildiğini, acentalığı döneminde kendisine nakit para verilmediğini, acentenin ihtiyaçları için davacı Şirket'in sözlü onayı alınarak harcama yapıldığını savunarak davanın reddini istemiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 1. HD 2017/1894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325991400)
+
 Dava, çaplı taşınmaza elatmanın önlenmesi ve yıkım isteklerine ilişkindir.
 
 Davacı, maliki olduğu 1 ada 4 parsel sayılı taşınmaza, komşu parsel maliki davalı tarafından haksız olarak müdahale edildiğini ileri sürerek, elatmanın önlenmesi ve tecavüzlü muhdesatın yıkımına karar verilmesini istemiştir.
@@ -54,6 +58,8 @@ Hâl böyle olunca, kadastro mühendisi veya kadastro fen memuru sıfat ve yeten
 Davacı vekilinin bu yöne ilişkin temyiz itirazları yerindedir. Kabulü ile hükmün yukarıda açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 14. HD 2017/1604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359845500)
 
 Davalılar vekili, davanın reddini savunmuştur.
 
@@ -71,6 +77,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar vekilin
 
 ## Yargıtay 3. HD 2017/1513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318163100)
+
 Davacılar, 16.05.2010 günü havanın yağışlı ve fırtınalı olduğunu, davacıların ahır, samanlık, kuruluk olarak kullandıkları binada elektrik tellerinden yangın çıktığını ve yangında davacıların aynı çatı altında bulunan iki ayrı bağımsız bölüm olarak kullanılan samanlığın iki katının kullanılamaz şekilde yandığını, ayrıca binada bulunan değişik eşyaların yandığını, bu eşyaların listesinin mahkemece yapılan tespit ile belirlendiğini, yangının çıkış sebebinin ana şebekedeki kabloların rüzgarın etkisiyle birbirine değmesi sonucu çıkan kıvılcımların sıçramasından kaynaklandığını, bu nedenle 33.880,00 TL tazminatın davacı ...'na, 6.127,00 TL tazminatın davacı ...'na olay tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini talep etmişlerdir.
 
 Davalı vekili cevap dilekçesinde; yangının çıkış nedeninin ...hatlarından kaynaklanmadığını, davalı kuruma atfedilebilecek kusur olmadığını, yangının davacının kendi kusurundan veya samanlığın iç tesisatından kaynaklanmış olabileceğini, davacıların kendi kusuruna dayanarak haksız menfaat elde etmesinin hukuken mümkün olmadığını, ayrıca talep edilen tazminatın fahiş olduğunu belirterek davanın reddine karar verilmesini istemiştir.
@@ -85,6 +93,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğin
 
 ## Yargıtay 11. HD 2017/1340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321830000)
+
 Davalılar vekilleri, ayrı ayrı davanın reddini istemişlerdir.
 
 …
@@ -95,6 +105,8 @@ Kaldı ki, somut uyuşmazlığın çözümü de bilirkişinin rey ve mütaalası
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, (2) numaralı bentte yazılı nedenlerle taraf vekillerinin temyiz itirazlarının kabulüyle asıl ve birleşen davalara ilişkin hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2017/1303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319881300)
 
 Dava, rücuen tazminat istemine ilişkindir.
 
@@ -107,6 +119,8 @@ Yapılan bilirkişi incelemeleri neticesinde 02/02/2009 tarihli bilirkişi rapor
 SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle davacı yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2017/778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331015300)
 
 Dava, rücuan tazminat, istemine ilişkindir.
 
@@ -121,6 +135,8 @@ Yukarıdaki maddi ve hukuki olgular dikkate alınarak, olayın gerçekleştiği 
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/14906 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238751300)
 
 Davacı, davalı ile aralarında kent içi çöp toplanmasına ilişkin hizmet alım sözleşmesi imzalandığını, sözleşme gereği davalıya 02.06.2009 ve 31.12.2009 tarihleri arasında hizmet verdiğini ancak bu hizmet nedeniyle davalının kendisine olan borcunu ödemediğini 2009 yılında davalının kendisine kalan bakiye borcunun tahsili için icra takibi yaptığını takibin itiraz üzerine durduğunu, o tarihten bu yana davalının kısım kısım yaptığı ödemelerle borcu ödemiş olsada işlemiş faiz alacağı nedeniyle mağdur olduklarını bu nedenle mahkemece davalı tarafından yapılan ödemelerin öncelikle işleyen faizden mahsup edilmesi suretiyle hesap yapılarak alacağın tespiti ile fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 10.000,00 TL'nin 25.01.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -137,6 +153,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 3. HD 2016/12215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/271400000)
+
 Davalı vekili, cevap dilekçesi ile; elektrik faturalarının düzenli olarak ödendiğini , işyerinde bulunan sayaca herhangi bir şekilde müdahalede bulunulmadığını beyanla davanın reddini talep etmiştir .
 
 Mahkemece yapılan yargılama neticesinde; davanın kısmen kabulüne , davalının ... 14.
@@ -148,6 +166,8 @@ Bu durumda, mahkemece, önceki bilirkişiler dışında oluşturulacak üç kiş
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle diğer temyiz itirazlarının reddine, ikinci ve üçüncü bentlerde belirtilen nedenlerle temyiz olunan kararın HUMK.nun 428.maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 4. HD 2016/11936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/284822900)
 
 Dava, tedavi hatası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -165,6 +185,8 @@ Kurumu 3.İhtisas Kurlu tarafından hazırlanan 25/08/2014 tarihli raporda; dava
 SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve davacı yararına takdir olunan 1.350 …
 
 ## Yargıtay 17. HD 2016/11314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/276717000)
 
 Davacı vekili, müvekkiline ait binanın davalı ... şirketi nezdinde ".... Ticari Paket Sigorta Poliçesi" kapsamında sigortalandığını, sigorta şirketi tarafından 250.000 TL banka hesabına ödendiğini, sigorta tarafından verilen 351.539,76 TL'yi ihtirazı kayıt koymak suretiyle müvekkilinin almak zorundu kaldığını, böylece toplam 601.539,76 TL aldığını, bakiye tazminatının ödenmediğini binayı yıktırıp enkazı da kaldırdığını, 106.200,00 TL enkaz kaldırma ücretinin de poliçe kapsamında olduğunu ve kendisine ödenmediğini belirterek davalı ... hakkında başlattığı icra takibine yapılan itirazın iptalini ve davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -184,6 +206,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 17. HD 2016/11031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327976600)
+
 Davacı vekili, davalıların sürücüsü ve maliki olduğu aracın yaya olan müvekkiline kusurlu olarak çarpması sonucu müvekkilinin yaralandığını, ayağında kırık oluştuğunu, müvekkilinin posta memuru olup kaza tarihinden beri çalışamadığını, yatağa bağlı kaldığını, elem çektiğini, tedavi masraflarının bir kısmı SGK tarafından karşılansa da, pekçok kısmının müvekkili tarafından karşılandığını, tedavi ve yol gideri için fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000 TL maddi tazminat talep ettiklerini, müvekkilinin devlet memuru kapsamında maaşını alabilme imkanı olsa da çalışılamayan zamanlar için kazanç kaybı bakımından fazlaya dair haklarını saklı tuttuklarını beyanla, 1.000 TL maddi, 20.000 TL manevi tazminatın olay tarihinden işleyecek faiziyle davalılardan müştereken ve müteselsilen tahsilini talep etmiş, ıslah dilekçesiyle maddi tazminat talebini 6.940,69 TL’ye yükseltmiştir.
 
 Davalılar vekili, bilirkişi raporunu kabul etmediklerini, dosyada olayı bizzat görmeyen tanık beyanı haricinde başka hiçbir delil bulunmadığını, olaydan sonra trafik kaza tutanağı tutulmadığını, savcılığa şikayette bulunulmadığını, olayın gerçek olmadığını, kazaya karışan plakanın yanlış hatırlandığını, polisin rutin kontrolünde aracın üzerinde tedbir olduğunu bildirmesi üzerine davadan haberdar olduklarını, davacının tedavi masraflarının gereğinden fazla olduğunu, davacı PTT başmüdürlüğünde memur olarak görev yaptığı halde sigortadan yararlanmayıp özel tedaviler yaptırdığını beyanla davanın reddini savunmuştur.
@@ -199,6 +223,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin sa
 
 ## Yargıtay 8. HD 2016/10600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222989100)
+
 Davacı vekili, asıl davada, müvekkili ile davalı ... TAŞ'nin 5160 ada 33 parsel sayılı taşınmazda paylı mülkiyet hükümleri uyarınca paydaş olduklarını, taraflar arasında düzenlenen protokol gereği davacı adına kaydedilmesi gereken arsa payının davalı adına kaydedilmiş olduğunu beyanla, davalı adına tescil edilen fazla arsa payının iptali ile vekil edeni adına tapuya tesciline karar verilmesini talep etmiş; birleşen davada, ... parselde bulunan hissesini davalı A.Ş.'ye sattığını, davacının taşınmazda paydaş olması nedeniyle öncelikle satın alma hakkının davacıya ait olduğunu beyanla...aleyhine açılan tapu iptali ve tescil davasının bu dava için bekletici mesele yapılmasını, davanın kabulüne karar verilmesini istemiştir.
 
 Davalılar davanın reddine karar verilmesini savunmuşlardır.
@@ -212,6 +238,8 @@ Mahkemece, asıl davanın kesin hüküm nedeniyle, birleşen davanın ise pasif 
 SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle birleşen dava hakkında, (1) nolu bentte açıklanan nedenlerle asıl dava hakkında davacı vekilinin yerinde görülen temyiz itirazlarının kabulüyle usul ve kanuna aykırı bulanan Yerel Mahkeme hükmünün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/8349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280065600)
 
 Davacı ... Yönetimi vekili ... Kadastro Mahkemesinin 1980/1 E. - 1989/41 K. sayılı dava dosyasında dilekçesinde özetle; dava konusu taşınmazın kesinleşen orman tahdidi içinde kaldığını belirterek tespitin iptalini orman vasfıyla tescilini talep etmiştir.
 
@@ -233,6 +261,8 @@ Yukarıda ikinci bentde açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/7196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228310600)
+
 Davacı-karşı davalı vekili; davacıya ait araca davalıların maliki ve sürücüsü oldukları aracın çarptığını, olayın tamamen davalı araç sürücüsünün kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 5.000,00 TL değer kaybının davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -248,6 +278,8 @@ Her ne kadar gerekçede davacı tarafın kusur belirlemesine ilişkin rapora iti
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı-karşı davalı vekili ve davalılar-karşı davacılar vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı-karşı davalı vekili ve davalılar-karşı davacılar vekilinin temyiz isteminin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2016/5929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229020700)
 
 Dava, vekalet görevinin kötüye kullanılması hukuksal nedenine dayalı tazminat istemine ilişkindir.
 

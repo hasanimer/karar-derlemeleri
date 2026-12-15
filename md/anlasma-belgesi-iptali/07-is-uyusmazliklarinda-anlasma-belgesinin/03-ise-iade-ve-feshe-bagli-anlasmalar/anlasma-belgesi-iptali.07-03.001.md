@@ -42,6 +42,8 @@ B. Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı 
 
 ## Danıştay 10. D. 2018/3449 E., 2021/1714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692477900)
+
 DAVALININ SAVUNMASI :
 HUAKY'nin 5. maddesinin 1. fıkrasında yer alan "Ancak dava şartı olarak arabuluculuğa ilişkin özel hükümler saklıdır.'' hükmünün arabuluculuğun özüyle uyuşmadığı ve arabuluculuğun iradiliği ilkesine aykırı olduğundan bahisle iptali istenilmişse de, Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi ve işveren alacağı ve tazminatı ile işe iade taleplerinde dava açmadan önce arabulucuya başvurulmuş olmasını dava şartı haline getiren 12/10/2017 tarih ve 7036 sayılı İş Mahkemeleri Kanunu’nun 25/10/2017 tarih ve 30221 sayılı Resmi Gazete’de yayımlandığı ve dava şartı olarak arabuluculuğa ilişkin hükümlerinin de 01/01/2018 tarihinde yürürlüğe girdiği, bu nedenle 7036 sayılı Kanun'da yer bulan dava şartı olarak arabuluculuğa ilişkin hükümleri saklı tutan iptale konu yönetmelik hükmünün kanuna aykırılığından söz edilemeyeceği, 7036 sayılı İş Mahkemeleri Kanunu'nun 3. maddesinin 1. fıkrasında, Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olmasının dava şartı olduğu düzenlendikten sonra, 2. fıkrasında davacının arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin
 son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorunda olduğunun hükme bağlandığı, anlaşılacağı üzere arabuluculuk sürecinin devam ettirilmesi ve sona erdirilmesinin tamamen tarafların tasarrufuna bırakılan iradi bir süreç olduğu, 7036 sayılı Kanun'un genel gerekçesinde belirtilen yararlar da dikkate alınarak, sadece arabuluculuk sürecinin başlatılması bakımından iradilikten vazgeçildiği ve taraflara arabuluculuk sürecinin avantajları hakkında bilgi sahibi olma ve bunlardan yararlanma olanağının getirildiği, 7036 sayılı Kanun'un genel gerekçesinde belirtildiği üzere, İş Mahkemelerinin görev alanına giren uyuşmazlıkların yapısının tarafların konuyu müzakere ederek anlaşmaları suretiyle sonuçlandırılmasına uygun olduğu, arabuluculuğun dava şartı haline getirilmesinin iş uyuşmazlıklarının kısa süre içinde ve daha az masrafla çözülmesine yardımcı olacağı ve böylece adil yargılanma hakkının bir unsuru olan makul sürede yargılanma ilkesine riayet edilebileceği, ayrıca bu yöntemin maddi ya da şekli başka bir uyuşmazlığın doğmasını engellemek suretiyle uyuşmazlığı temelinden sonlandırması ve sosyal barışa katkı sağlamasının beklendiği,
@@ -156,9 +158,13 @@ Adı geçen Kurum bu yöndeki uygulamasını 11.03.2025 tarihli ve 2025/8 sayıl
 
 ## Yargıtay 9. HD 2026/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204670100)
+
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı 24.04.2024 tarihli ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; Mahkemece davacının iptalini istediği 24.04.2024 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 9. HD 2026/393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206375200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 01.06.1999 tarihinde ... ... şubesinde işe başladığını, antrenör olarak görev yapmakta iken Spor Kulübü yönetiminin değişmesi sonrası 01.08.2018 tarihinde sebepsiz olarak işten çıkarıldığını, Sosyal Güvenlik Kurumu (SGK) hizmet bildirimlerinin sonradan yapıldığını, son brüt ücretinin 3.630,00 TL olduğunu, işyerinde çalıştığı süreçte fazla çalışma yaptığını, hafta tatili ile genel tatil günlerinde çalıştığını, karşılığı günlerin karşılığı ücretlerin ödenmediğini, yıllık ücretli izinlerini kullanmadığını ve buna ilişkin alacakların ödenmediğini ileri sürerek kıdem ve ihbar tazminatları, fazla çalışma, hafta tatili, yıllık ücretli izin ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -176,6 +182,8 @@ Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhan
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/9735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190258000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait işyerinde 26.10.2018 tarihinde yönetici olarak işe başladığını, sonrasında reyon görevlisi olarak çalışmaya devam ettiğini, bu çalışmasının, davalı Firmanın 01.12.2022 tarihinde yapmış olduğu ihtiyari arabuluculuk görüşmesine kadar devam ettiğini, 01.12.2022 tarihinde davalı işyeri sahibinin müvekkili ile birlikte arabuluculuk ofisi olup olmadığını bilmediği bir yere gidip, davalı Şirketin avukatı olduğunu öğrendikleri arabulucunun yanına götürerek, müvekkiline herhangi bir açıklama yapılmadan arabuluculuk tutanağı imzalatıldığını, müvekkiline bu arabuluculuk tutanağını imzalamış olmasına rağmen işine devam edeceği, bunun sadece formalite icabı olduğunun söylendiğini, sonraki gün müvekkiline işe gelmemesinin bildirildiğini belirterek ... numaralı ihtiyari arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -200,6 +208,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/9609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206667800)
+
 Davalı vekili cevap dilekçesinde; işe iade amacıyla ikame edilen Gebze 6.
 
 …
@@ -215,6 +225,8 @@ Dairemizce yapılan değerlendirmede, anlaşma belgesinin veya anlaşmaya dair s
 Anlaşma belgesinin iptaline ilişkin bu dava ile sözleşmenin geçersizliğinin tespitine karar verildiğinde davacının doğrudan alacağına kavuşması ya da işe iadesinin gerçekleşmesi mümkün olmayacaktır. Başka bir anlatımla …
 
 ## Yargıtay 9. HD 2025/7688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204097200)
 
 Davacı vekili dava dilekçesinde; davacının, 21.10.2024 tarihinde davalı tarafından iş sözleşmesinin feshedildiğini, davacıya işe başlatmama tazminatı ve kıdem tazminatı ödemesi yapıldığını, ancak davalı işverenin davacının işten çıkış kodunu "..." olarak bildirdiğini ileri sürerek davacının işten çıkış kodunun "..." olarak tespiti ile düzeltilmesine karar verilmesini talep etmiştir.
 
@@ -232,6 +244,8 @@ Arabuluculuk anlaşma tutanağına göre işe başlatmama tazminatı ve kıdem t
 
 ## Yargıtay 9. HD 2025/7095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203181800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalılara ait işyerinde 01.02.2017-24.08.2022 tarihleri arasında çalıştığını, iş sözleşmesinin müvekkili tarafından ödenmeyen işçilik alacakları nedeniyle haklı sebeple feshedildiğini ileri sürerek kıdem ve ihbar tazminatları ile yıllık ücretli izin, fazla çalışma ücreti, hafta tatili ücreti, ulusal bayram ve genel tatil ücreti, çocuk parası, yemek parası, asgari geçim indirimi alacaklarının davalıdan tahsili ile iş sözleşmesi müvekkilince haklı sebeple feshedilmesine rağmen kötüniyetli şekilde müvekkilinin işsizlik aylığı almasını engellemek amacıyla davalı tarafça Sosyal Güvenlik Kurumuna (SGK) istifa olarak gösterilen çıkış kodunun gerçeğe uygun şekilde düzeltilmesini talep etmiştir.
 
 …
@@ -247,6 +261,8 @@ Davalı ...
 Kesinleşmiş işe iade, kıdem ve/veya ihbar tazminatına ilişkin bir mahkeme kararına ya da arabuluculuk anlaşma tutanağı yahut anlaşma belgesine rağmen SGK'nın çıkış kodunu düzeltmemesi hâlinde, SGK'yı işlem yapmaya zorlayıcı bir karar için açılacak davanın ise SGK'ya yöneltilmesi gerekir. Zira böyle bir durumda; fesih sebebinin gerçeğe aykırı olduğunu ortaya koyan kesinleşmiş bir mahkeme kararının, anlaşma tutanağının veya anlaşma belgesinin gereğini yerine getirmemiş olan, adı geçen Kurum olacaktır.
 
 ## Yargıtay 9. HD 2025/6818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203343000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 13.07.2015- 27.01.2023 tarihleri arasında davalı Şirkette kaynak operatörü olarak çalıştığını, 27.01.2023 tarihinde iş sözleşmesinin feshedildiğini, fesih gerekçesi olarak müvekkilinin diğer iş arkadaşlarını genel müdür yardımcısı S.Ü'ye karşı kışkırtması, iş barışını bozması, çalışma düzenine aykırı hareket etmesi olarak gösterildiğini, söz konusu gerekçenin tümden gerçek dışı olduğunu, feshin hem biçim hem de içerik olarak geçerli bir nedene dayanmadığını, müvekkili ve davalı Şirket işçilerinin ihtiyari arabuluculuk görüşmesi adı altında işten çıkarıldığını, arabuluculuk tutanağını imzalamaması hâlinde haklarının ödenmeyeceği tehdidi ile karşı karşıya kaldıklarını, ... no.lu ihtiyari arabuluculuk görüşmelerinde de müvekkiline kıdem tazminatı, ihbar tazminatı, ücret ve prim ödeneceğinin belirtildiğini ancak akla gelebilecek tüm işçilik alacaklarının arabuluculuk son tutanağının konusu yapıldığını, iptali talep edilen arabuluculuk tutanağında işe iade ve malî sonuçlarına ilişkin usulüne uygun bir düzenlemeden bahsetmenin mümkün olmadığını belirterek müvekkilinin işe iadesini, feshin geçersizliğinin tespitini, feshe bağlı isteklerin
 ödenmesi gerektiğinin tespitini, taraflar arasındaki 30.01.2023 tarihli ve ... no.lu ihtiyari arabuluculuk tutanaklarının ve anlaşma belgesinin iptalini talep etmiştir.

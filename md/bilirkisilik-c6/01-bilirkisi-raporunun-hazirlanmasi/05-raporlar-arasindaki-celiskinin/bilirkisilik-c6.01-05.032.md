@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/1171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821359300)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... Davacı tarafın merkez işçi sayısı gözönüne alınarak vs. çalışanlara verilen hizmeti de kapsar şekilde mail mutabakatı sağlanarak kesilen faturaya süresinde itiraz etmeden kesinleştirip ödediği,faturalara süresi içerisinde itiraz etmediği -basiretli tacir-daha sonra ise merkez işçi sayısı dikkate alınarak hizmet verilmediğinden bahsedilmesinin hakkın kötüye kullanılması sayılacağı anlaşılmakla açılan davanın reddi'' ne karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 9. HD 2022/1158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777428800)
+
 Mahkemece verilen ilk kararın davacı tarafından istinaf edilmediğini, %12,02 olan maluliyet oranı yönünden lehlerine usuli kazanılmış hak olduğunu, yeniden maluliyet incelemesi yapılarak %38 maluliyet oranı üzerinden tazminat hesaplamasının hukuka aykırı olduğunu, aksi kanaatte olunması halinde maluliyet raporları arasındaki çelişkinin giderilmesi gerektiğini, müvekkili kurumun geçici iş göremezlik tazminatından sorumluluğu bulunmadığını, geçici iş göremezlik talepleri tedavi teminatı içerisinde değerlendirildiğinden teminat dışında olduğunu, bakıcı gideri ve sair tedavi masraflarından da SGK'nın sorumlu olduğunu, kusur oranları arasındaki çelişki giderilmesi gerektiğini, her iki kusur raporu arasında (%50 ve %100) fahiş fark bulunduğunu, dosyanın Adli Tıp Kurumu Tarfik İhtisas Dairesine tevdii ile kesin ve denetime elverişli kusur raporu alınarak ilk hesap tarihine göre yeniden hesaplamanı yapılması gerektiğini, hükme esas alınan bilirkişi raporunda güncel hesaplama yapılmış olmasının ve hükme esas alınan bilirkişi raporunda TRH-2010 tablosu kullanılmasının hatalı olduğunu, davaya konu kazanın tespit edilemeyen bir araç sebebi ile olduğu konusunda kesin olarak ispatlanamadığını,
 faiz türü bakımından hatalı hüküm kurulduğunu, birleşen dava yönünden, birleşen dava tarihi esas alınması gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından, mahkemece ilk verilen hükmün davalı vekili tarafından istinaf edilmesi üzerine Dairemizin 29/01/2020 tarih, 2018/37 Esas ve 2020/101 Karar sayılı kararı ile "Dosya kapsamınında kusur oranının tespiti yönünden alınan 09/11/2016 tarihli bilirkişi raporunda davacı yaya ile plakası ve kimliği tespit edilemeyen sürücünün %50 - %50 oranında eşit kusurlu olduğu belirtilmiştir.
 
@@ -53,6 +57,8 @@ Davacı vekili, müvekkilinin meydana gelen kazada yaralandığını açıklayı
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2022/1030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829139900)
 
 Davacı vekili; müvekkili ...'nin; ... Merkez 7.
 
@@ -70,6 +76,8 @@ Kişiler tarafından bu malzemelerin oradan alınıp alınamayacağı ve ekonomi
 ANKARA 10. ASLİYE TİCARET MAHKEMESİ'nin 27/11/2019 tarih ve 2011/415 Esas-2019/995 Karar sayılı kararının HMK’nun 353/1-a.4,6 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2022/707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859232600)
 
 Davacı vekili dava dilekçesinde;14/10/2015 tarihinde davalı tarafından ZMMS ile sigortalı araç ile müvekkilinin kullandığı aracın karıştığı trafik kazası sonucunda müvekkilinin ağır şekilde yaralandığını ve maluliyetinin oluştuğunu, müvekkilinin kaza tarihinde servis taşımacılığı işi ile uğraşamakta olup aylık gelirinin 9.500,00-TL civarında olduğunu, davalı sigorta şirketine 23/10/2017 tarihinde yapılan başvuruya rağmen sigortanın tazminat ödemesi yapmadığını, zararlarından davalının sorumlu olduğunu, ileri sürerek ve fazlaya ilişkin haklarını saklı tutarak 200,00-TL geçiçi ve 3.000,00-TL daimi iş göremezlik olmak üzere toplam 3.200,00-TL iş göremezlik tazminatının avans faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -106,6 +114,8 @@ ANKARA 4. ASLİYE TİCARET MAHKEMESİ'nin 06/11/2019 ve 2014/839 Esas-2019/768 K
 
 ## İstanbul BAM 13. HD 2022/170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725250000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 30/10/2019 tarih ve 2018/162 Esas - 2019/1045 Karar sayılı kararında; "....Taraflar arasındaki ihtilaf, davacı tarafından davalıya düzenlenen faturaların Euro cinsinden döviz hesabı olmasına rağmen ticari defterlerde TL cinsinden cari hesaba kaydedilmesinden kaynaklanmaktadır. Davacı tarafından yapılan kur farkı hesaplanması, ticari alacağın kaynağını oluşturduğu, ancak davacı tarafından düzenlenen faturaların Euro cinsinden olduğu görülmekle kural olarak kur farkı istenebilmesi mümkün ise de dava konusu uyuşmazlıkta davalının çekle ödemede bulunduğu konusunda bir ihtilaf bulunmamaktadır.
 
 …
@@ -120,6 +130,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KAB
 
 ## Kayseri BAM 3. HD 2022/143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720746000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesince yapılan yargılama sonucunda; açılan davanın kısmen kabulü ile; 24.709,20 TL araç hasar bedeline ilişkin maddi tazminatının temerrüt tarihi olan 09/05/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Sigorta A.Ş.'den alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine dair karar verildiği görülmüştür.
 
 …
@@ -131,6 +143,8 @@ Bilirkişi tarafından hesaplanan 24.709,20 TL. içerisine KDV. dahil olup, dava
 itibaren faiz işletilmesi” şeklinde Dairemizce kararın resen düzeltilmesi gerektiği görülmüştür.
 
 ## İstanbul BAM 9. HD 2022/126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731124100)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -211,6 +225,8 @@ Bu durumda; ceza mahkemesince alınan bilirkişi raporları ile Mahkemece alına
 Davacı vekili ve davalı vekilinin istinaf başvurularının KABULÜ ile; Ankara 13. Asliye Ticaret Mahkemesi tarafından verilen 05/04/2019 tarih.... Karar sayılı kararının, HMK’nın 353/1-a-6.maddesi gereğince KALDIRILMASINA …
 
 ## Gaziantep BAM 17. HD 2021/1861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718588000)
 
 Davalı vekili cevap dilekçesinde; davalı ...Ş vekili cevap dilekçesinde; açılan davayı kabul etmediklerini, kazaya sebebiyet veren .... plakalı aracın kaza tarihini kapsayan .... tarafınan ZMMS sigorta poliçesi ile sigortalı olduğunu ilgili yerlerden gerekli raporların alınması gerektiğini belirterek haksız ve mesnetsiz olarak açılan davanın reddini talep etmiştir.
 

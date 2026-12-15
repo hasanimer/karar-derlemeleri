@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2021/5268 E., 2022/5807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863551900)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:… , K:
 
 … sayılı kararda; İstanbul Barosu'na kayıtlı avukat olan davacının nitelikli dolandırıcılık suçunu işlediği gerekçesi ile TCK 158/1-d maddesi uyarınca sonuç olarak 1 yıl 8 ay hapis ve 80 TL adli para cezası ile cezalandırılmasına, resmi belgede sahtecilik suçundan ise TCK 204/1 maddeleri uyarınca sonuç olarak 2 yıl 6 ay hapis cezası ile cezalandırılmasına karar verildiği, bu cezanın … Bölge Adliye Mahkemesi … Ceza Dairesinin … gün ve E:… , K:… sayılı kararı ile kesinleştiği, anılan mahkumiyetin Avukatlık Kanununun 5. maddesinde sayılan avukatlığa engel hallerden birini teşkil ettiği anlaşıldığından, davacının Avukatlık Kanununun 136. maddesinin 1. fıkrası uyarınca meslekten çıkarma cezası ile cezalandırılmasına ve ayrıca aynı Kanunun 154/2 maddesinin amir hükmü gereğince tedbiren işten yasaklanmasına karar verilmesine ilişkin dava konusu işlemde hukuka aykırılık görülmediği, öte yandan, davacı tarafından hakkında verilen mahkumiyet kararına karşı 7249 sayılı Kanunla değişik 5271 sayılı Kanunun 286/2. maddesine göre Yargıtay'da temyiz incelemesi hakkı doğduğu için mahkumiyet kararının “kesin olma” özelliği ortadan kalktığı ileri sürülmüş ise de;
@@ -43,6 +45,8 @@ Bu itibarla, temyiz yoluna başvurma hakkının tanınması ile meslekten çıka
 
 ## Danıştay 8. D. 2018/3442 E., 2022/3149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811326000)
+
 1136 sayılı Avukatlık Kanununun "Avukatlığın mahiyeti" başlıklı 1. maddesinde, Avukatlık, kamu hizmeti ve serbest bir meslektir. (Değişik 2. fıkra: 02.05.2001 - 4667 S.Kanun/Madde 1) Avukat, yargının kurucu unsurlarından olan bağımsız savunmayı serbestçe temsil eder."; "Avukatlığın amacı" başlıklı 2. maddesinde, "Avukatlığın amacı; hukuki münasebetlerin düzenlenmesini, her türlü hukuki mesele ve anlaşmazlıkların adalet ve hakkaniyete uygun olarak çözümlenmesini ve hukuk kurallarının tam olarak uygulanmasını her derecede yargı organları, hakemler, resmi ve özel kişi, kurul ve kurumlar nezdinde sağlamaktır. Avukat bu amaçla hukuki bilgi ve tecrübelerini adalet hizmetine ve kişilerin yararlanmasına tahsis eder. (...)"; "Avukatın Hak ve Ödevleri" başlıklı altıncı kısımda yer alan 34. maddesinde, "Avukatlar, yüklendikleri görevleri bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve Türkiye Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlüdürler."; "İşin reddi zorunluluğu" başlıklı 38. maddesinde, "Avukat;
 (...) f) Görmesi istenilen iş, Türkiye Barolar Birliği tarafından tespit edilen mesleki dayanışma ve düzen gereklerine uygun değilse, teklifi reddetmek zorunluğundadır.
 
@@ -55,6 +59,8 @@ Bu zorunluluk, avukatların ortaklarını ve yanlarında çalıştırdıkları a
 
 ## Danıştay 8. D. 2022/564 E., 2022/714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758302100)
+
 İlk Derece Mahkemesi kararının özeti:
 
 . İdare Mahkemesince verilen …
@@ -65,9 +71,13 @@ sayılı kararda; avukatlık mesleğinin serbest meslek olması sebebiyle müdah
 
 ## Danıştay 10. D. 2016/15694 E., 2021/3681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689013300)
+
 DAVACININ_İDDİALARI : Davacı tarafından, 1136 sayılı Avukatlık Kanununun 55. maddesi uyarınca avukatların iş elde etmek amacıyla reklam sayılabilecek her türlü teşebbüs ve harekette bulunmasının yasak olduğu, anılan madde uyarınca çıkarılan TBB Reklam Yasağı Yönetmeliğinin 6. maddesinde avukatlık hizmetinin hiçbir unvan altında marka tesciline konu olamayacağının ve bu yolda başvuru yapılamayacağının düzenlendiği, avukatlık hizmetinin kamu hizmeti olduğu, avukatlık hizmetinin hukuki hizmetlerini de kapsadığı, dolayısıyla avukatlık hizmetinin markaya konu olamayacağı, Türk Patent Enstitüsü (TPE) tarafından başvuruya verilen olumsuz cevap üzerine her iki işleme birlikte dava açıldığı, davanın süresinde olduğu, dava konusu tebliğ 2016/2 sayılı tebliğ ile yürürlükten kaldırılmış ise de yeni tebliğde aynı düzenlemenin yer aldığı, TPE tarafından marka tescilleri yapılarak uygulama işlemleri tesis edildiği ileri sürülmektedir.
 
 ## Danıştay 4. D. 2016/10486 E., 2021/1895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677727900)
 
 İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; vergi incelemesinde davacının avukat olarak takip ettiği icra dosyalarının herbirinden elde ettiği vekalet ücretleri tutarı ve serbest meslek kazançlarının elde edildiği dönemler somut olarak tespit edilmeksizin eksik inceleme ve araştırma ile davacının takiplerini yaptığı icra dosyaları bilgilerine göre Avukatlık Asgari Ücret Tarifesi uyarınca yapılan hesaplama sonucunda belirlenen matrah farkına göre yapılan bir kat vergi ziyaı cezalı katma değer vergisi tarhiyatlarında hukuka uygunluk bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
 
@@ -81,6 +91,8 @@ Temyize konu ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararın�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/3442 E., 2021/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685989300)
+
 1136 sayılı Avukatlık Kanunu'nun 1. ve 2. maddelerine değinildikten sonra; 3. maddesinde; Türkiye Cumhuriyeti vatandaşı olmak, Türk hukuk fakültelerinden birinden mezun olmak veya yabancı memleket hukuk fakültesinden mezun olup da Türkiye hukuk fakülteleri programlarına göre noksan kalan derslerden başarılı sınav vermiş bulunmak, avukatlık stajını tamamlayarak staj bitim belgesi almış bulunmak, levhasına yazılmak istenen baro bölgesinde ikametgahı bulunmak, bu Kanun'a göre avukatlığa engel bir hali olmamak hususlarının, avukatlık mesleğine kabul edilebilme şartları olarak düzenlendiği;
 
 Aynı Kanun'un 110. maddesinde özetle, baro mensuplarının genel menfaatlerini ve mesleğin ahlak, düzen ve geleneklerini korumanın, avukatların meslekte gelişmelerini teşvik edecek ve sağlayacak her türlü tedbiri almanın, uyulması zorunlu meslek kurallarını tespit ve tavsiye etmenin, yasalarla verilen diğer yetkileri kullanmanın Türkiye Barolar Birliği'nin görevleri arasında bulunduğunun hüküm altına alındığı; dava konusu tarihte yürürlükte olan 182. maddesinde ise, hangi hususlarda Yönetmelik çıkarılması gerektiğinin kurala bağlanarak;
@@ -90,6 +102,8 @@ Aynı Kanun'un 110. maddesinde özetle, baro mensuplarının genel menfaatlerini
 Dosyanın incelenmesinden; davanın; 19/12/2001 tarih ve 24615 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Türkiye Barolar Birliği Avukatlık Staj Yönetmeliği'nin değiştirilmesine dair 17/06/2014 tarih ve 29033 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Türkiye Barolar Birliği Avukatlık Staj Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 1., 2., 3., 4., 5., 6., 7., 8. maddeleri ile Geçici 1. maddesinin iptali istemiyle açıldığı, bununla birlikte dava konusu Yönetmeliğin yedi madde ve bir geçici maddeden oluştuğu, Daire kararında hüküm kurulurken ise, Yönetmeliğin 8. maddesi bulunmadığı halde, dava konusu Yönetmeliğin 1., 2., 3., 4., 5., 6., 7., 8. maddeleri ile Geçici 1. maddesinin iptaline karar verildiği anlaşılmaktadır.
 
 ## Danıştay 8. D. 2016/4373 E., 2020/6357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648454200)
 
 Davacı tarafından, ceza yargılaması safhasına ilişkin ileri sürülen iddialar yönünden yapılan incelemede; bakılan davadaki uyuşmazlığın Avukatlık Kanunu'nun 5/1-a maddesi kapsamında kalan suç sebebiyle aynı Kanunun 74/1. maddesinin uygulanmasından kaynaklandığı, dolayısıyla temyiz incelemesinin de anılan maddelerin somut olaya tatbikinin hukuka uygunluğunun denetimi ile sınırlı olduğu, bu nedenle söz konusu iddiaların bakılan davada incelenmesine hukuken olanak bulunmadığı açıktır.
 
@@ -107,6 +121,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin reddiyle … İdare Mahkeme
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2017/680 E., 2018/2 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394836200)
+
 Davacı tarafından; Avukatlık Kanununa göre haklı çıkan tarafın avukatına ait olan vekalet ücretinin gelir vergisi açısından serbest meslek kazancı olmasına rağmen hem verilen bir hizmetin karşılığı olmaması hem de hizmet verilen kişiden tahsil edilmemesi sebebiyle katma değer vergisinin konusuna girmediği, mesleki faaliyetin yürütülmesi ve karşı vekalet ücretinin hesaplanması bakımından serbest avukatlar ile ücretli veya kamuda çalışan avukatlar arasında bir ayrım bulunmadığı, gerçekte ödemeyi yapmayan davayı kazanan taraf adına serbest meslek makbuzu düzenlenmesinin bir takım hukuki sorunlara yol açacağı, katma değer vergisini kimin ödeyeceğinin belli olmadığı, avukatların tahsil etmedikleri vergiyi ödemek zorunda kalacakları, müdahil tarafından; Anayasaya aykırılık iddiasını dahi tartışmayan kararın eksik inceleme ve hatalı değerlendirmeye dayandığı, dava konusu düzenlemenin, serbest meslek makbuzunun borçlu adına düzenlenmesini öngören 375 sayılı Vergi Usul Kanunu Genel Tebliği ile çeliştiği ileri sürülerek Daire kararının bozulması istenmiştir.
 
 …
@@ -119,6 +135,8 @@ serbest meslek makbuzunda gösterilir'' kısmının "davayı kazanana" ifadesi a
 
 ## Danıştay 15. D. 2013/13506 E., 2016/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212119400)
+
 Bununla birlikte, hukuki yardımda bulunulan kişi her ne kadar zarar gören personel olsa da bu hukuki yardımın asıl nedeninin, Bakanlığın kendi çalışanını koruma yükümlülüğünü hukuki yardım sağlamak suretiyle yerine getirmek ve personelin sağlık hizmeti sunumunu kolaylaştırarak süren davalar nedeniyle hizmetin aksatmasına engel olmak olduğu dikkate alındığında, söz konusu yardımın personelin şahsından değil yürüttüğü kamu hizmetinden kaynaklandığı açıktır. nedeniyle bu avukatların dolaylı olarak idareyi temsil ettikleri kuşkusuzdur.
 
 Diğer taraftan, 1136 sayılı Avukatlık Kanununun 1. maddesinde, serbest bir meslek olarak tanımlanan avukatlık mesleğinin görev ve yetkileri ile 657 sayılı Kanun kapsamında idarenin bir ajanı olarak kamu avukatlarına verilen görev ve yetkiler birbirinden farklıdır. 659 sayılı Kanun Hükmünde Kararnamenin kapsamında görev yapan avukatların, hangi kurumda çalışırlarsa çalışsınlar, serbest avukat olmadıklarından kendilerine verilen görevleri seçme özgürlükleri bulunmamaktadır. 659 sayılı Kanun Hükmünde Kararnamenin 5. maddesinin son fıkrası uyarınca, hizmet satın alınarak kendisine vekalet verilen serbest avukatlar ve avukatlık ortaklıkları ise, kendilerine vekalet verilen dava ve icra işlemlerinin takibiyle ilgili olarak, idareleri vekil sıfatıyla temsile yetkili olan kamu görevlileriyle, aynı yetki ve sorumlulukları haiz bulunmaktadır.
@@ -126,6 +144,8 @@ Diğer taraftan, 1136 sayılı Avukatlık Kanununun 1. maddesinde, serbest bir m
 657 kapsamına girmeyi kabul eden her kamu avukatı, ya da kamu ihalelerine girerek ihaleyi üzerine almak suretiyle hizmeti satın alınan her bir serbest avukatın, bu kapsamdaki görev ve yetkilerinin kanun ve diğer düzenleyici işlemlerle belirlenmektedir. Yasalarla verilen görevleri yerine getirmeyi bu mesleğe girmek suretiyle baştan kabul eden avukatların vesayet ilişkisi nedeniyle serbest avukatlara tanınan yetkilerin tanınmasının mümkün olmadığı açıktır.
 
 ## Danıştay 4. D. 2010/1971 E., 2011/5825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45388400)
 
 İstemin Özeti : Avukatlık faaliyetinde bulunan davacının 2006 yılı işlemlerinin incelenmesi sonucunda düzenlenen vergi inceleme raporunda; muhtelif icra müdürlüklerinden müvekkilleri adına yapmış olduğu icra takipleri sonucunda tahsil ettiği ve serbest meslek kazanç defterine gelir olarak kaydettiği vekalet ücretleri için serbest meslek makbuzu düzenlemediği ve katma değer vergisini iç yüzde yöntemiyle ayrıştırmadığı ileri sürülerek adına resen tarh edilen 2006/1-12 dönemi katma değer vergisi ile kesilen vergi ziyaı cezasının kaldırılması istemiyle dava açılmıştır. ...Vergi Mahkemesi …
 
@@ -141,6 +161,8 @@ Bu nedenle, temyiz isteminin reddine, ….Vergi Mahkemesi … günlü ve E:…, 
 
 ## Danıştay 4. D. 2007/2465 E., 2009/1048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18399700)
+
 Burada vekalet ücreti ödeyen için bir hizmet karşılığı değildir.Tamamen Hukuk Usulü Muhakemeleri Kanunu ve Avukatlık Kanuna göre ve mahkeme kararı uyarınca ödenmektedir. Üstelik bu ödenen tutarın, özel hukuk açısından, mahkeme kararı ile belirlenmiş bir alacak niteliğinde olmadığı davaya konu alacağın fer'isi niteliğinde yargılama gideri olduğu, Hukuk Usulü Muhakemeleri Kanununun 423 üncü maddesi ve anılan Yargıtay İçtihatları Birleştirme Kurulu Kararı ile de açıkca ortaya konulmuştur. Dolayısıyla, Avukatlık Kanunu'na göre haklı çıkan tarafın avukatına ait olan bu vekalet ücretinin, elde eden avukat için Gelir Vergisi Kanunu açısından serbest meslek kazancı niteliğinde olmasına rağmen, hem verilen hizmet karşılığı elde edilen bir bedel niteliğinde olmaması, hemde hizmet verilen kişiden tahsil edilen bir bedel olmaması sebebiyle, katma değer vergisinin konusuna girmemesi gerekir.
 
 …
@@ -148,6 +170,8 @@ Burada vekalet ücreti ödeyen için bir hizmet karşılığı değildir.Tamamen
 Açıklanan nedenlerle,15 Seri No'lu Katma Değer Vergisi Genel Tebliği'nin "J-Avukatlık Ücretleri" başlıklı bölümünde yer alan "...Ancak bu paralardan sözleşmeleri gereği ücret karşılığı çalışanlar dışında kalan avukatlara intikal eden kısım serbest meslek kazancı kapsamında vergiye tabi olacaktır. Avukatlar aldıkları bu para için davayı kazanana serbest meslek makbuzu düzenleyecekler, makbuzla alınan tutar üzerinden katma değer vergisini hesaplayıp ayrıca göstereceklerdir." kısmının uygulama olanağı kalmadığından iptaline oyçokluğuyla …
 
 ## Danıştay 11. D. 2003/1011 E., 2005/6029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17301200)
 
 Barosuna kayıtlı olup serbest avukat olarak çalışan davacının subay olan eşinden dolayı kullandığı Sandık Sağlık Karnesinin geçersiz kılınmasına ilişkin işlemin iptali istemiyle açılan davada; ... İdare Mahkemesi …
 
@@ -161,6 +185,8 @@ Açıklanan nedenlerle, temyiz isteminin kabulüyle ... İdare Mahkemesinin … 
 
 ## Danıştay 9. D. 2000/6986 E., 2004/6517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18249900)
+
 Davanın Özeti : İçişleri Bakanlığınca çıkarılan İşyeri Açma İzin Harcı konulu …
 
 …
@@ -172,6 +198,8 @@ sayılı Genelgenin ve buna dayanılarak tesis edilen işlemlerin; meslek mensup
 Açıklanan nedenlerle davanın reddine …
 
 ## Danıştay 8. D. 2002/638 E., 2003/3334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18159900)
 
 Dava, 19.12.2001 gün ve 24615 sayılı Resmi Gazetede yayımlanan ... Barolar Birliği Avukatlık Staj Yönetmeliğinin 14. maddesinin sonunda yer alan "avukatlık ortaklıklarında, bu yönetmelikteki koşulları taşıyan ortak avukat bulunması halinde staj yapılabilir." cümlesinin, 18. maddesinin son fıkrasındaki, "Stajyer, askerlik görevini yaptığı sırada izinli olarak kıtasından ayrılması halinde sivil kıyafetle stajına kaldığı yerden devam edebilir." ibaresinin, 22. maddesinin 3. fıkrasında yer alan; yeterli ve gerekli staj eğitimi yaptırma olanağı bulunmayan barolarda staj yapan stajyerler için bu eğitimin ... Barolar Birliğinin ...da oluşturacağı staj eğitim birimlerinde verileceğine ilişkin kuralın, 29. maddenin sonundaki "avukatlığı, bu mesleğin saygınlığına ve bu yönetmeliğin amaç maddesinde yer alan ilkelere uygun yapacağına yönelik kanaat uyandırmış" ibaresinin iptali istemiyle açılmıştır.
 
@@ -185,6 +213,8 @@ Açıklanan nedenlerle, dava konusu Yönetmeliğin 18. maddesinin son fıkrasın
 
 ## Danıştay 12. D. 1995/11088 E., 1998/2881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17450400)
+
 Bakanlığının Savunmasının Özeti:
 657 sayılı Yasanın 102.maddesinde, Devlet memurlarının yıllık izin sürelerinin hizmeti 1 yıldan on yıla kadar (on yıl dahil) olanlar için yirmi gün, hizmeti on yıldan fazla olanlar için 30 gün olduğunun belirtildiği, ancak maddede yıllık izin sürelerinin tesbitinde hangi hizmet sürelerinin dikkate alınacağı konusunda açık bir düzenlemeye yer verilmemesi üzerine bu konudaki tereddütleri gidermek ve uygulamada birliği sağlamak amacıyla 62 seri Nolu Genel Tebliğin çıkarıldığı, Başbakanlığın 3.3.1980 günlü, 1980/22 nolu Genelgesi ile Devlet Memurlarının yıllık izin sürelerinin hesaplanmasında hangi statüde olursa olsun yalnız kamu kurumlarında geçmiş hizmet sürelerinin dikkate alınacağının belirtilmesi üzerine, 178 sayılı KHK'nin 10/i maddesiyle tanınan yetkiye dayanılmak suretiyle 62 nolu Genel Tebliğe ek 140 nolu Genel Tebliğin çıkarıldığı, davacının serbest avukatlıkta geçen süresinin kasdedilen anlamda kamu hizmeti sayılamayacağı, 657 sayılı Yasanın 36/C maddesi uyarınca davacının serbest avukatlıkta geçen süresi memuriyette geçmiş gibi değerlendirilerek hizmetine sayılmış ise de, sözkonusu maddenin ilgililerin intibaklarında değerlendirilecek hizmet sürelerine ilişkin olduğu,
 yıllık izin sürelerinin saptanmasıyla ilgisinin bulunmadığı, Devlet memuruna verilecek hastalık izin sürelerinin hesabında serbest olarak yada özel sektörde çalışılan sürelerin dikkate alınacağı hükme bağlandığı halde bu sürelerin yıllık izin sürelerinin hesabında gözönüne alınacağı şeklinde bir düzenlemenin bulunmadığı, bu nedenle davacının serbest avukatlıkta geçen süresinin yıllık izin süresinin hesabında dikkate alınamayacağı öne sürülerek davanın reddi gerektiği savunulmaktadır.
@@ -195,6 +225,8 @@ Açıklanan nedenlerle, … Büyükşehir Belediye Başkanlığının 7.11.1995 
 
 ## Danıştay 8. D. 1993/177 E., 1994/306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17824500)
+
 1136 sayılı Avukatlık Kanununun 1.maddesinde avukatlık kamu hizmeti ve serbest bir meslek olarak tanımlanmış, 3817 sayılı Memurlar ile Diğer Kamu Görevlilerinin Disiplin Cezalarının Affı Hakkında Kanunun 1.maddesinde ise Yasanın memurlar ile diğer kamu görevlileri ile bu görevlerde bulunmuş olanlar hakkında verilmiş disiplin cezalarını kapsadığı kuralı yer almıştır.
 
 …
@@ -202,6 +234,8 @@ Açıklanan nedenlerle, … Büyükşehir Belediye Başkanlığının 7.11.1995 
 Açıklanan nedenlerle ... İdare Mahkemesi kararının bozulmasına ve dosyanın anılan mahkemeye gönderilmesine 27.1.1994 gününde oybirliği ile karar verildi.
 
 ## Yargıtay HGK 2021/1689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736988500)
 
 Davacı vekili iş mahkemesine verdiği dava dilekçesinde; avukat olan müvekkilinin Türkiye Yüksek İhtisas Eğitim ve Araştırma Hastanesi ile aralarında 01.01.2006 tarihli sözleşmeyle hukukî danışmanlık ve avukatlık ilişkisi kurulduğunu, bu kapsamda altı yıl boyunca avukatlık görevini özenle yerine getirerek hastane adına dava ve işleri takip ettiğini, istenilen konularda hukukî mütalaa verdiğini, her ay hastane toplantılarına katıldığını, serbest meslek makbuzu kesilerek aylık ücretin alındığını ancak sonrasında 6225 sayılı Kanun ile yapılan değişiklikle hastane işletmesinin avukatlığının sağlık müdürlüğü avukatlarınca yerine getirileceği düzenlemesinin yürürlüğe girdiğini ve sözleşmenin haksız şekilde feshedildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 16.391TL kıdem tazminatı ile 4.932TL ihbar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 

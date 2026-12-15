@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878391800)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...İstanbul ... İcra Müdürlüğü'nün ...
 
 …
@@ -36,6 +38,8 @@ Asliye Ticaret Mahkemesinde açılan ve derdest bulunan şirket müdürünün az
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere ;1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854831400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile davalı arasında Genel Nakdi ve Gayrinakdi Kredi Sözleşmeleri imzalandığını, anılan kredi sözleşmesine dayanılarak kredi müşterisi firmaya müvekkili banka tarafından kredi kullandırıldığını, kullandırılan kredilerin geri ödenmemesi üzerine hesapların kat edilip davalı hakkında Ankara 15.İcra Müdürlüğünün 2016/7125 E. sayılı dosyasından genel haciz yoluyla takibe geçildiğini, takibin davalının haksız itirazı üzerine durduğunu iddia ederek itirazın iptaliyle takibin devamına ve %20 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -83,6 +87,8 @@ yasaya uygunluk bulunmadığı anlaşılmıştır.
 
 ## İstanbul BAM 44. HD 2022/1620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831927900)
+
 10.12.2015 tarihinde icra dosyasında davacı tarafından davalıya 33.150-TL ödenmekle, davaya istirdat davası olarak devam edileceği davacı tarafından 14.12.2015 tarihli dilekçe ile bildirildiğinden, davaya 07.01.2016 tarihinde tamamlama harcı yatırılarak dacı tarafından ödenen 31.150-TL'nin istidadı davası olarak devam edilmiştir. Davacı dava, cevaba cevap, ATK raporuna itiraz, istinaf dilekçesi ile takibe ve dolayısı ile davaya konu faktoring sözleşmesinin tarihinin 03.08.2012 olduğunu, kefalet sözleşmesinin 11.04.2013 olduğunu iddia etmektedir. Davalı cevap, cevaba cevaba cevap, ATK raporuna beyan, istinafa cevap dilekçesi ile 28.03.2012 tarihli faktoring sözleşmesinin takibe konu olduğunu, Beyoğlu ... Noterliği'nin 10.12.2014 tarihli ... yevmiye numaralı ihtarnamesine de aynı sözleşmeden kaynaklanan davacıdan alacağının konu edildiğini, farklı başkaca sözleşmenin bulunmadığını, dava konusu sözleşme gereği alacağın 22.05.2014'te temlik edildiğini savunmaktadır.
 Mahkeme tarafından ATK'dan alınan bilirkişi raporu ile davacının imzasının incelemesi açısından davalının dosyaya sunduğu 28.03.2012 tarihli sözleşme üzerindeki imzanın sahteliği incelenmiş, rapor hükme esas alınarak davacının davası reddedilmiştir. Uyuşmazlığın çözümü noktasında; takip dosyasının dava konusunun temelini teşkil etmesi, takip/ ödeme sebebi olan sözleşmenin tarihinin taraflarca çekişmeli olması karşısında, öncelikle ilk derece Mahkemesi tarafından takip talebi, ödeme emri, takibin sebebi, alacak incelenmek üzere UYAP sisteminden takip dosyasının eklenmesi veya UYAP sistemi üzerinden takip dosyanın istenmesi ve / veya incelemesi yapılması gereken bilgilerin yeterince sistemde bulunmadığının tespiti halinde de fiziken takip dosyasının daireden celbi gerekmektedir. Ancak bu husus hiç dikkate alınmaksızın takip dosyasının hiç bir şekilde ilk derece Mahkemesi tarafından dosyaya kazandırılmadığı tespit edilmiştir. Bunun üzerine 10.11.2022 tarihinde istinaf inceleme aşamasında UYAP sistemi üzerinden icra dosyası sisteme eklenmiş olup İstanbul ...İcra Dairesi'nin ...
 
@@ -94,6 +100,8 @@ Takip gereği toplanması gereken deliller ( takibe/ ödeme emrine dayanak belge
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile;2-İstanbul 15. Asliye Ticaret Mahkemesi'nin 29/01/2019 tarih, 2015/1039 E. 2019/58 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/1514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824314400)
 
 Mahkemece; "...İİK 169/a-5 ve devamı maddeleri kapsamında yasal koşulların mevcut olmadığı..." gerekçesiyle "...ihtiyati tedbir talebinin reddine..." şeklinde hüküm kurulmuştur.
 
@@ -113,6 +121,8 @@ Davaya konu İzmir 4. İcra Dairesinin 2019/15737 Esas sayılı dosyasının inc
 
 ## İstanbul BAM 43. HD 2022/1222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839034400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...borç alacak ilişkisinin tespiti ile davalıların icra takibine konu alacak nedeni ile davacıya borcu bulunup bulunmadığı, borç var ise dava tarihi itibariyle alacak ve faiz miktarı konusunda bilirkişi incelemesi yaptırılmasına karar verilmiştir.
 
 …
@@ -125,6 +135,8 @@ Maddesinde belirtilen 1 yıllık süre içinde ileri sürülmediği gibi cevap d
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf dilekçesinin HMK'nın 341/2 ve 346/1. maddeleri uyarınca USULDEN REDDİNE,2-Davalılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/1089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779345400)
 
 …
 
@@ -153,6 +165,8 @@ Yukarıda yapılan açıklamalar karşısında somut olaya gelindiğinde, dava k
 
 ## İstanbul BAM 12. HD 2022/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779046300)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan takibe yönelik itirazın iptali istemine ilişkindir.
 
 …
@@ -165,6 +179,8 @@ Ancak 1.007.135,86-TL dava değeri üzerinden açılan davada, dava tarihi itiba
 HÜKÜM:Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurusunun kabulüne, İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 2020/531 Esas - 2021/832 Karar sayılı 17/11/2021 tarihli kararının, HMK.'nun 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" İstinaf yoluna başvuran davacı ve davalı tarafından yatırılan peşin istinaf karar harcının (Davacı 80 …
 
 ## İstanbul BAM 43. HD 2022/817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777828700)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince ihtiyati haciz talebi hakkında yapılan inceleme ve değerlendirme sonunda, "... yönünden ihtiyati haciz isteminin, borçlu ... hakkında mahkememizce verilen ihtiyati haciz talebinden önce açılan İstanbul ... İcra Müdürlüğü'nün ...
 

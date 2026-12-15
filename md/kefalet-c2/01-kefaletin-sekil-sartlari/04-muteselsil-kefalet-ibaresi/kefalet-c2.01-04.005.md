@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003072900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalıların kredi borçlusu ve kefili olduğu genel kredi sözleşmesi kapsamında borcun ödenmemesi nedeni ile müvekkilinin davalılar aleyhine açtığı İzmir 2. İcra MD'nün 2019/14754 E sy takibe davalıların itiraz etmesi nedeni ile takibe itirazın iptali ile takibin davamına ve likit olan alacağın %20 sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -49,6 +51,8 @@ Davalılar vekilinin İzmir 2. Asliye Ticaret Mahkemesi'nin 08/07/2021 tarihli 2
 
 ## İzmir BAM 17. HD 2023/2164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984740400)
+
 Davacı vekili istinaf dilekçesinde özetle; müvekkilinin genel kredi sözleşmesinde imzasının bulunmadığını, mahkemeden ısrarla genel kredi sözleşmesinin asıllarının ibrazı ile müvekkilinin imzasının olup olmadığının incelenmesini talep etmiş olmalarına rağmen bu taleplerinin kabul görmediğini, eksik inceleme ile hüküm tesis edildiğini, müvekkilinin sadece müşterek borçlu ve müşterek müteselsil kefalet şerhi başlıklı belgede imzasının bulunmakta olup bu belgede kefalet limitinin ne kadar olduğu yazılı olmayıp bu kısmın boş bırakıldığını, Yargıtay kararları gereğince de kullandırılan kredinin hangi sözleşmeye istinaden verildiğinin belirlenmesinin zorunlu olduğunu, uyuşmazlığın takibe konu kredinin hangi sözleşme gereği ödendiği, ödeme planı ve kartında imzası bulunan şahısların tespiti noktasında olduğunu, banka tarafından kayıtların eksik gönderilmesine ve 1.sayfadan 30.sayfaya geçmesine, 30.sayfadan iki adet olmasına (biri tarihli diğeri tarihsiz) ve müvekkilinin kefalet şerhini içerir metnin de kaçıncı sayfa olduğunun yazılı olmaması dolayısı ile sözleşmenin parçası olup olmadığının belirlenemediğini, sayfa numarası yazılı olsa dahi hangi sözleşmenin(10.000,00 TL'lik mi,
 150.000,00 TL'lik mi) parçasının olduğunun belirlenemediğinden bu hususlar dikkate alınmaksızın kefaletin geçerli olduğu sonucuna varıldığını beyanla ilk derece mahkemesince eksik inceleme sonucu usul ve yasaya aykırı olarak verilen ilk derece mahkemesi kararının kaldırılmasına karar verilmesi gerektiğini istinaf başvuru sebebi olarak ileri sürmüştür.
 
@@ -66,6 +70,8 @@ Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenler
 
 ## İstanbul BAM 13. HD 2023/1831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972060000)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın asıl borçlu ve müteselsil kefillerden tahsili için başlatılan icra takibine itirazın iptali talebine ilişkindir.
 
 …
@@ -81,6 +87,8 @@ Bu hüküm dikkate alındığında davalı asıl borçluya çıkarılan kat ihta
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının ayrı ayrı 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942614500)
 
 Davacı vekili dava dilekçesinde özetle; davacı banka ile davalılar arasında genel kredi sözleşmesi imzalandığını, sözleşmeye dayalı olarak ... şubesinden kredi kullanıldığını, kredi tutarının ödenmemesi üzerine banka alacağı muaccel hale gelip hesap kat edilerek davalılara Beyoğlu 24. Noterliğinden 07/05/2019 tarih 09345 ve 09346 yevmiye numaralı ihtarnameler keşide edildiğini, ihtarnamelerin 08/05/2019 tarihinde tebliğ edildiğini, verilen süreye rağmen ödeme yapılmadığını, Ankara 25. İcra Müdürlüğünün 2019/6790 sayılı dosyası üzerinden alacağın tahsili için ilamsız takibe geçildiğini, borca ve faize itiraz edilmesi üzerine takibin durdurulduğunu, itiraz üzerine duran takip adına yasa gereği arabuluculuk müessesine başvurulduğunu, 04/11/2019 tarihinde anlaşamama son tutanağının düzenlendiğini, itirazın haksız olduğunu iddia ederek Ankara 25.
 
@@ -104,6 +112,8 @@ gayri nakit alacağın deposundan sorumlu olamayacağı, ayrıca vekalet ücreti
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887794300)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin dava dışı ...’a kefil olduklarını, ...'ın İzmir 3.
 
@@ -144,6 +154,8 @@ Davalılar vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusu
 
 ## İstanbul BAM 12. HD 2023/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847359700)
+
 …
 
 : İhtiyati haciz kararı verilebilmesi için İİK'nın 257.maddesindeki şartların oluşması gerekir. İİK'nın 257/1.maddesine göre, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı... ihtiyati haciz talebinde bulunabilir. İİK'nın 258/1. maddesinin 2. cümlesine göre: "İhtiyati haciz kararı verilebilmesi için alacaklı, alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecburdur." İhtiyati haciz talep eden, İİK'nın 257/1. Maddesi kapsamında bir para borcunun alacaklısı olduğunu, borcun rehinle temin edilmediğini ve vadenin gelmiş olduğunu yaklaşık olarak mahkemeye kanaat getirecek tarzda ispat etmek durumundadır. İlk derece mahkemesince ihtiyati haciz isteyen vekili tarafından sunulan, belgeler incelenerek müteselsil kefil bakımından istemin kısmen reddine karar verilmiştir. İhtiyati haciz isteyen alacaklı vekili tarafından ;
@@ -153,6 +165,8 @@ Davalılar vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusu
 HÜKÜM :Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden alacaklı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842458200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile dava dışı ... arasında imzalanan sözleşmede davacının müteselsil kefil olarak yer aldığını, davacının eşinin kefalete muvafakat ettiğini belirterek davanın reddini istemiştir.
 
@@ -177,6 +191,8 @@ Buna göre, kefilin sorumlu olacağı azami miktar, kefalet tarihi, belirtilmedi
 
 ## Ankara BAM 21. HD 2022/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833287400)
+
 Davalılar cevap dilekçesinde özetle; müvekkillerinin öngöremediği durumlar nedeniyle bir kısım ödemelerin aksadığını, ancak icra dosyasmda talep edilen kadar borçlarının bulunmadığını, çok az bir borcunun kaldığını, ödemeye ilişkin dekontların davacı bankadan talep edilmesi durumunda bu kadar borçlarının olmadığının ortaya çıkacağını belirterek davanın reddine karar verilmesi talep edilmiştir.
 
 …
@@ -193,6 +209,8 @@ Yargılama aşamasında alınan bilirkişi raporuna göre, davalılardan ...’u
 Şti.’nin ise , icra takip tarihi itibariyle; asıl alacak 49.893,58 TLolarak belirlenmiş olduğundan, davacının bu kaleme ilişkin talebinin (talep 49.905,12) 11,54 TL’lik kısmının, İşlemiş faiz 7.301,53 TL olarak tespit edildiğinden, davacının bu kaleme talebinin (talep 15.406,08) 8.104,55 TL’lik kısmının, BSMV 365,08 TL olarak belirlenmiş olduğundan, davacının bu kaleme talebinin (talep 770,29) 405,21 TL’lik kısmının yerinde olmadığı, takip tarihi itibariyle borcun 49.893,58 TL asıl alacak,7.301,53 TL işlemiş faiz,365,08 TL BSMV ve 323,37 TL ihtarname masrafı olmak üzere toplam 57.883,56 TL olduğu belirtilmiştir.
 
 ## Ankara BAM 21. HD 2022/1005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804878400)
 
 İlk derece mahkemesince duruşma açılarak yapılan inceleme sonunda; ihtiyati hacze itirazın İİK'nın 265.
 

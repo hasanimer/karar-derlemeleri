@@ -46,6 +46,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalılar ... v
 
 ## Yargıtay 11. HD 2023/3769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933329800)
+
 Davacı vekili dava dilekçesinde; müvekkili ile dava dışı ... İnş. San.
 
 …
@@ -64,6 +66,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2022/7428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849160200)
+
 Davacı vekili; dava dışı Pasur İnşaat ile müvekkili arasında imzalanan 30.06.2014 tarihli genel kredi sözleşmesinde davalının müteselsil kefil olup, kefalet limitinin 145.000.-TL olduğunu, kredi borcunun ödenmemesi üzerine hesabın kat edilerek Büyükçekmece 3. İcra Müdürlüğünün 2017/1795 esas sayılı dosyası ile takip başlatıldığını, takipte sehven davalının kefalet limitinin belirtilmediğini, davalının takibe haksız olarak itiraz ettiğini ileri sürerek davalının itirazının iptali ile takibin 145.000.-TL asıl alacak, asıl alacağa isabet eden faiz ve BSMV üzerinden devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; müvekkilinin sorumluluğu 145.000.-TL olmasına rağmen 261.310,65 TL üzerinden takip başlatılmasının kötüniyetli olduğunu, yapılan 103.060.-TL ödemenin banka tarafından borçtan mahsup edilmediğini, davacı tarafından alacağın tahsili için aynı zamanda ipoteğin paraya çevrilmesi yoluyla başka bir takip başlatıldığını, temerrüt faizi istenemeyeceğini savunarak davanın reddi ile kötü niyet tazminatına karar verilmesini talep etmiştir.
@@ -81,6 +85,8 @@ Somut uyuşmazlıkta, davacı banka ile asıl borçlu dava dışı Pasur İnşaa
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/2017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766215100)
 
 Davacı vekili, müvekkili banka ile Alfa Petrol ve Kimyevi Ürünleri Depoculuk Tic. A.Ş. arasında imzalanan 17.08.2011 tarihli, 5.000.000 TL bedelli, 06.07.2011 tarihli, 6.000.000 TL bedelli, 02.04.2012 tarihli, 15.000.000 TL bedelli, 02.04.2012 tarihli, 6.000.000 TL bedelli, 08.01.2011 tarihli, 5.000.000 TL bedelli 5 adet genel kredi sözleşmesine, davalıların kefil olarak imza attıklarını, bu sözleşmelere istinaden adı geçen şirkete nakdi ve gayri nakdi krediler kullandırıldığını, gayri nakdi kredi kapsamında asıl borçlu şirket lehine muhtelif tarihlerde 9 adet olmak üzere toplam 4.573.977,40 TL tutarında meri ve kesin teminat mektubu verildiğini, davalı - borçluların borçlarını ödememeleri üzerine müvekkili tarafından Beyoğlu 40.
 
@@ -102,6 +108,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle İstanbul 18. Asliye Ti
 
 ## Yargıtay 11. HD 2021/4649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681149400)
+
 Davacı vekili, davacının İstikbal, Bellona, Mondi marka ürünleri üretici Boytaş A.Ş.’den alarak Ege Bölgesi’nde bayileri aracığı ile pazarlayan Ege Bölgesi bayisi olduğunu, dava dışı borçlu Fors Mobilya Dayanıklı Tüketim Malları İnşaat Taahhüt San. ve Tic. Ltd. Şti.'nin davacı şirketten aldığı Bellona marka mobilya ürünleri Karşıyaka ve Çiğli’deki mağazalarında sattığını, taraflar arasında varılan mutabakat gereği davalı ...’in üzerine kayıtlı Donanmacı Mahallesi ...ada ... parselde kayıtlı mesken niteliğindeki 5 no’lu bağımsız bölüm taşınmazı üzerine dava dışı Fors Mobilya Dayanıklı Tüketim Malları İnşaat Taahhüt San. ve Ticaret Ltd.
 
 …
@@ -114,6 +122,8 @@ Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandır�
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 19. HD 2020/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582604000)
 
 Davacılar vekili, davacıların karı-koca olduklarını, davacı ...'in dava dışı borçlu ... davalıdan kullandığı krediye kefil olduğunu, söz konusu kefaletin verilmesi sırasında davacı eşinin rızasının alınmadığını, bu durumun aileyi büyük bir borç yükü altına soktuğunu ileri sürerek davacı ...'in dava dışı ... kullandığı kredi sözleşmesinden dolayı verdiği kefaletin eşinin rızasının alınmamış olması nedeniyle geçersizliği ile davacıların borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -128,6 +138,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2019/5112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565087000)
+
 Davalı vekili, davacı tarafın ödenmeyen kredi borcu nedeniyle sorumlu olduğunu, kullanılan kredinin ticari kredi niteliğinde olup 6455 sayılı Yasa ile TBK'nın 584/1 maddesinde yapılan değişiklik uyarınca kefalet için eş rızasına gerek bulunmadığını, davacının Terme Esnaf ve Sanatkarlar Odasına 007414 oda sicil numarasıyla kayıtlı esnaf olduğunu, davacının kefaletinin kabul edilmesinin nedeninin esnaf oluşu ve yürüttüğü mesleki faaliyet olduğunu belirterek davanın reddini istemiştir.
 
 İlk derece mahkemesince yapılan yargılama neticesinde, davacı ... dava dışı asıl borçlunun kredi sözleşmesi tarihinde esnaf oldukları ve davacının sözleşme tarihinde evli olduğu, TBK'nun 583'ncü maddesine göre kefalet sözleşmesinin geçerli olabilmesi için yazılı şekilde yapılması, kefilin sorumlu olacağı azami miktarın gösterilmesi ve kefalet tarihinin belirtilmesi, ayrıca kefilin, sorumlu olacağı azami miktarı, kefalet tarihini, müteselsil kefillik durumunda bu sıfatla veya bu anlama gelecek herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesine kendi el yazısı ile yazmış olmasının gerektiği, eşin rızası başlıklı 584. maddenin 3. fıkrasının "....mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkarlar siciline kayıtlı esnaf veya sanatkarlar tarafından verilecek kefaletler .. için eşin rızası aranmaz" hükmünü içerdiği, işbu yasal düzenlemeler çerçevesinde dosyadaki kefalet beyanı incelendiğinde kefaletin usulüne uygun ve geçerli yine kefalet tarihi itibariyle asıl borçlu ve davacı kefil esnaf siciline kayıtlı esnaf olduğundan kefaletin geçerli olması için davacının eşinin rızasına gerek olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili
@@ -139,6 +151,8 @@ verilen kararın yerinde olmadığı anlaşıldığından mahkeme kararının ka
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2019/1947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504027700)
 
 Davacı vekili, müvekkili ile Alfa Petrol ve Kimyevi Ürünleri Depoculuk Ticaret A.Ş. arasında imzalanan 5 adet genel kredi sözleşmesine, davalıların kefil olarak imza attıklarını, bu sözleşmelere istinaden adı geçen şirkete nakdi ve gayri nakdi krediler kullandırıldığını, gayri nakdi kredi kapsamında asıl borçlu şirket lehine muhtelif tarihlerde 9 adet olmak üzere toplam 4.573.977,40 TL tutarında meri ve kesin teminat mektubu verildiğini, asıl borçlunun borcunu ödememesi sebebiyle müvekkili tarafından Beyoğlu 40.
 
@@ -158,6 +172,8 @@ SONUÇ:Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalıla
 
 ## Yargıtay 12. HD 2016/21462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/276962000)
+
 Her nekadar TBK'nun 584. maddesinde kefaletin geçerlilik unsurlarından biri olarak eşin rızasının alınması hususu düzenlenmiş ise de, aynı maddenin devam eden fıkralarında bu kuralın istisnalarına da yer verilmiştir. Bu cümleden olmak üzere, maddenin 3. fıkrası gereğince; ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar …
 
 …
@@ -165,6 +181,8 @@ Her nekadar TBK'nun 584. maddesinde kefaletin geçerlilik unsurlarından biri ol
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2016/8554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/276880800)
 
 Mahkemece, asıl borçlu şirket yönünden ihtiyati haciz talebinin kabulüne; borçlu ...... yönünden ise bu kişinin evli olduğu, eşinin rızasının alındığına dair herhangi bir belge sunulmadığı, ihtiyati haciz talep dilekçesinde, bu kişinin tüzel kişiliğin yetkilisi olduğuna ilişkin Ticaret Sicil Gazetesi suretinin eklendiği belirtilmesine rağmen, ekli evrakların incelenmesinde buna ilişkin bir belge bulunmadığının görüldüğü gerekçesi ile ihtiyati haciz talebinin reddine karar verilmiştir.
 
@@ -178,6 +196,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz talep eden vekilinin tem
 
 ## Yargıtay 12. HD 2015/5930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176163900)
+
 Mahkemece kefillik işleminin iptalinin genel mahkemede yargılama konusu yapılabileceği belirtilerek şikayetin reddine karar verilmiştir.
 
 Borçlunun şikayeti, icra kefaletinin BK'nun 584. madde kapsamında usule uygun düzenlenmediğine ilişkindir. Şayet icra kefaleti usulüne uygun düzenlenmemiş ise icra mahkemesince istem icra kefaletinin iptali değil, icra emrinin iptali şeklinde sonuçlandırılması gerekir.
@@ -187,6 +207,8 @@ Somut olayda, şirket yetkilisi şirket adına icra kefaletinde bulunduğundan B
 SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2013/10544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53549600)
 
 27836 Sayılı Resmi Gazetede yayımlanarak 01.07.2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanunu'nun 584. maddesinin 1. fıkrasında “Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce yada en geç kurulması anında verilmiş olması şarttır.” düzenlemesi; aynı maddenin 2. fıkrasında ise “Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumlu olacağı miktarın artmasına ve adi kefaletin müteselsil kefalete dönüşmesine yada kefil yararına olan güvencelerin önemli ölçüde azalmasına sebep olmayan değişiklikler için eşin rızası gerekmez" düzenlemesi yer almaktadır.
 

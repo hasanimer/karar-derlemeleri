@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/18 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992638900)
+
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin 26.06.2011 ve 30.06.2013 tarihinde yapılan genel kurul toplantılarında toplantı ve karar yeter sayıları sağlanmadan alınan bütün kararların yok hükmünde ve mutlak butlanla batıl olduğunu, her iki toplantıda da yönetim ve denetim kurulunun seçimi için görüşülen gündemin 8 nci maddesinde karar yeter sayısının sağlanmadığını ileri sürerek her iki genel kurulda alınan kararların mutlak butlanla batıl olması sebebiyle iptaline karar verilmesini talep etmiştir.
 
 …
@@ -44,6 +46,8 @@ Davalı vekilinin temyiz itirazının kabulü ile temyiz olunan Bölge Adliye Ma
 
 ## Yargıtay 6. HD 2021/2003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714804500)
+
 Davacı vekili, Iğdır Baharlı Mahallesi Revan Şösesi mevkiinde kain 589 ada 19 parselde kayıtlı 128,00 m2 işyeri olarak kullanılan taşınmazın tapuda davalı adına kayıtlı olduğunu, davacının dava konusu taşınmazı devir sözleşmesiyle satın aldığını, devir işleminin kooperatif tarafından kabul edilerek ortaklığa kabul edildiğini ileri sürerek, söz konusu dükkanın tapusunun iptali ile davacı adına kayıt ve tesciline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -61,6 +65,8 @@ Bu durumda mahkemece yapılması gereken iş; davanın aydınlatılması açıs�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı lehine BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/1303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596493500)
 
 Davacı vekili, müvekkilinin davalı Derby Kimya A.Ş.’nin nama yazılı şirket paylarının %25 payına sahip kurucu ortağı ve hissedarı olduğunu, davalı Derby Kimya A.Ş.’nin şirket esas sözleşmesine göre ortaklardan hiçbirinin yönetim kurulunun onayı olmaksızın paylarını devredemeyeceğini, ortaklardan birinin payını devretmek istemesi halinde diğer ortakların önalım hakkının bulunduğunu, bu hakkın kullanımına izin verilmemesi halinde pay devrinin geçersiz olacağını, davalı ...’ın herhangi bir bildirim yapmadan %25 oranındaki hissesini 03/04/2017 tarihinde şirket hissedarı olan davalı Duyar Kimya A.Ş.’ne devrettiğin beyanla davalı Derby Kimya A.Ş.’nin 03/04/2017 tarihli pay devir işleminin geçerli bir yönetim kurulu kararına dayanıp dayanmadığının bir yönetim kurulu kararı var ise TTK’nın 391. maddesine aykırı olması sebebiyle batıl olduğunun tespitine ve iptaline, bir yönetim kurulu kararı yok ise şirket esas sözleşmesine ve TTK’ya aykırı yapılan pay devir işleminin geçersizliğinin ve hükümsüzlüğünün tespiti ile pay devrinin iptaline, davalı ...’a ait hissenin tamamının güncel devir bedelinin belirlenmesi ve depo edilmesi suretiyle müvekkili adına tescili ve pay defterine kaydedilmesine
 karar verilmesini talep etmiştir.
@@ -82,6 +88,8 @@ SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin
 
 ## Yargıtay 23. HD 2019/5064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554567200)
+
 Davacı vekili, davalı ...'in diğer davalı kooperatifin ortağı olduğunu, ortaklık hisselerinin 1,20'sini (bir 170 m² dükkan ile diğer dükkanın %20 hissesini) davacıya 29.750,00 TL bedel mukabilinde devrettiğini, devrin kooperatife bildirilmesine ve akabinde davacıdan 85,00 TL aidat tahsil edilmesine rağmen ortaklık kaydının yapılmadığının anlaşılması üzerine kaydın yapılması için gönderdikleri ihtara olumsuz cevap aldıklarını ileri sürerek, öncelikle ortaklığın tespiti ile dava konusu dükkanların tapu kayıtlarının iptalini ve davacı adına tescilini, mümkün olmaz ise hisse bedelinin rayiç değerinin davalılardan müteselsilen tahsilini talep ve dava etmiştir.
 
 Davalı kooperatif yetkilileri, davacının usulüne uygun ortaklık başvurusu yapmadığını savunarak, davanın reddini istemiştir.
@@ -102,6 +110,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2019/5000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552115200)
+
 Davacı vekili, müvekkilinin kooperatiften 2 adet ortaklık hissesi satın aldığını, bu şekilde kooperatif üyesi olduğunu, kooperatifin müvekkiline gönderdiği bildirim ile müvekkilinin ortaklığının tartışmalı olduğunu dile getirdiğini, çıkarılan bu muarazanın haksız olduğunu ileri sürerek, müvekkilinin 497 ve 498 nolu ortaklığının tespiti ile kooperatif kayıtlarına tesciline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, genel kurul kararı ile ortaklık pay adedinin 266 olarak belirlenmesi nedeniyle müvekkili kooperatife yönetim kurulunca 266 pay karşılığı ortak kaydedildiğini, daha sonra bunlardan 3 adedinin kooperatif tüzel kişiliği tarafından satın alınması nedeniyle pay adedinin 263'e düştüğünü, müvekkili kooperatifin 24.06.2012 tarihli genel kurulunda seçilen yeni yöneticiler tarafından geçmişe yönelik olarak yapılan incelemelerde ortaklık devir işlemlerinde usulsüzlük yapılmak suretiyle para tahsil edildiğinin ve bunların kooperatifin kasasına intikal ettirilmediğinin saptanmadığını, eski yöneticiler tarafından 287 adet olmak üzere fazladan 24 adet hisse kaydının yapıldığının belirlendiğini, davacının tespitini istediği hisselerin de bu şekildeki fazla hisselerden olduğunu, bunun üzerine Ankara C.
@@ -121,6 +131,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2019/1950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506376900)
+
 İptaline karar verilen genel kurulun 5. maddesinde, “..381 ada 1 parsel sayılı parselde yer alan küçük çarşı grubunu teşkil eden 28 adet dükkan sahibi ortaklarımızın kooperatif ortakları aleyhine elde ettikleri rant kadar 90.000,00 TL. kooperatife ödeme yapmalarına karar verilmesine …
 
 …
@@ -131,6 +143,8 @@ O halde mahkemece, gerekirse konusunda uzman bilirkişi veya bilirkişi kurulu a
 SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle asıl ve birleşen davalarda davalı vekilinin temyiz itirazlarının kabulü ile hükmün anılan davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/5247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462411100)
 
 Davacı vekili davalı kooperatif ile dava dışı ... arasında arsa payı karşılığı inşaat sözleşmesi yapıldığını, arsa sahibi ...'e (C) Blok, 10 no.lu bağımsız bölümün verildiğini, müvekkilinin de ...'in davalı kooperatiften arsa karşılığı almış olduğu daireyi davalı kooperatifin onayı ile satın aldığını, sözleşmeye davalı kooperatifin hem şahit hem de kefil olduğunu ancak davalı kooperatifin 21.08.2009 tarihli ihtarnamesi ile müvekkilinin kooperatife 30.989,00 TL aidat, 109.037,80 TL faiz olmak üzere toplam 140.026,80 TL borcunu bir ay içerisinde ödemesinin istenildiğini, müvekkilinin halefi arsa sahibinin bütün yükümlülüklerini yerine getirdiğini ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine 10 numaralı bağımsız bölümün tapu kaydının iptal edilerek müvekkili adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -146,6 +160,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davalı vekilinin tüm
 
 ## Yargıtay 23. HD 2017/1378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353035800)
+
 Ortaklık bağı bulunduğu dönemde alacaklı olan kooperatif bu bağın kopması sonrası artık alacaklı olmaktan çıkmakta, çıkan ortak yerine ortak alınmışsa derhal, alınmamış ise takip eden genel kurul kararından bir ay sonrası için iade borçlusu halinde gelmektedir. Tasfiye borcu muacceliyet kazanmasa bile iade borçlusu haline gelecek kooperatifin, iadeyle yükümlü olacağı aidat aslının tahsilinde menfaatinin zayıfladığı, tahsildeki kazandırma sebebinin kalmadığı açıktır. Önce öde sonra alırsın demenin hukuki duruma uygun bir açıklaması yoktur.Çoğunluk görüşünün aksine 1163 sayılı Kooperatifler Kanunu'nun 16/son ve 27/son cümlesi kooperatif hukukunda geçerli olan açık kapı ilkesini bertaraf eden bir düzenleme değildir. Kanunun 16/son maddesi hakkında ihraç kararı alınan ortakların, hak ve yükümlülüklerinin ihraç kararı kesinleşinceye kadar devam edeceğini öngörmektedir. Anılan madde kanuna 25.10.1988 tarihinde 3476 sayılı kanunla eklenmiştir. Kanunun kabul ediliş sebebi kötü amaçlı ortaklıktan çıkarmaların önüne geçmek, ihraç iptali ile kooperatif ortaklığına dönenlerin hak ve menfaatlerini korumak, ortaya çıkan mağduriyetleri gidermektir.
 Doktirinde ...ı, bu hükümle çıkarma kararının etkisizleşmesi üzerine ortaklığa dönenlerin mağdur edilmelerinin önlenmek istendiğini belirtmiştir (Bkz. Kooperatifler Kanunu ve Açıklamaları, 2. Baskı İstanbul, s. 87). Ki bu belirleme çok doğrudur. Somut olayımızda ise ihraç kararı değil bir istifa bildirimi bulunmasına, kanunun sadece ihraç iptali ile sınırlı uygulanacak olmasına, istifa bildirimi için uygulama yeri olmamasına rağmen, kanunun kabul ediliş mantığına yorum ilkeleri ile bağdaşmamasına karşın, bozma kararında bu maddeye dayanılmış olması isabetten uzaktır.
 
@@ -155,6 +171,8 @@ Ortaklığın düşmesi yaptırımına bağlanan ödemeler ortaklık bağı son 
 Hal böyle olunca, noter kanalıyla gönderilen istifa ile ortaklıktan çıkma kanun hükmü sonucu kendiliğinden gerçekleştiğinden, çıkma bildirimi sonrası kooperatif tasfiye borçlusu haline gelip çıkma payının muacceliyet kazanması sonrası iade borçlusu haline geleceğinden istifa tarihinin ulaştığı tarihe kadar olan aidat borcu ve fer'ilerini talepte hukuki menfaati kalmadığı gibi kazandırma sebebide ortadan kalkmış bulunduğundan, 03.12.2013 tarihli bozma kararındaki üye ... tarafından yazılan muhalefet görüşüne iştirak ettiğimden, mahkemenin davanın reddine ilişkin kararı usul ve yasaya uygun olup kararın onanması görüşünde olduğumdan …
 
 ## Yargıtay 23. HD 2016/4301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279492500)
 
 Davalı vekili, müvekkili aleyhine başlatılan icra takibinin 2006-2007-2008 yıllarına ait site ortak gider ve aidatı alacaklarına dayandığını, oysa davalının taşınmazı 24.11.2008 tarihinde satın aldığını, alırken borçlu olduğunu bilmediğini, borcunun olduğuna ilişkin kooperatif veya site defterinde herhangi bir kayıt bulunmadığını savunarak, davanın reddine ve %40 kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -166,6 +184,8 @@ Mahkemece gerekirse yeniden bilirkişi incelemesi yaptırılarak ulaşılamadı�
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169369100)
 
 Davacı, 12.09.2007 tarihinde düzenlenen sözleşme ile davalı kooperatif üyesi ..'ten, bu üyelik hakkını ve .. plakalı aracını devraldığını, üyeliğe ilişkin aidat borcunu da davalı kooperatife ödediğini, üyeliği ve aracı devraldığı ..'in, davalı kooperatife noter kanalıyla gönderdiği 19.10.2007 tarihli ihtarname ile üyelik hakkını kendisine devrettiğini bildirdiğini, bu ihtarnamenin kooperatife 01.11.2007 tarihinde tebliğ edildiğini, davalı kooperatif yönetim kurulu başkan ve üyelerine bir çok kez sözlü başvurusuna rağmen üye olarak çalışmasına izin verilmediğini, anasözleşme ve Kooperatifler Kanunu'na göre üyelik koşullarını yerine getirdiğini, buna rağmen çalışmasına izin verilmediğini, üyeliği devraldığı hususunun davalı kooperatifçe 01.11.2007 tarihinde öğrenildiğini, çalışamadığı günler için maddi ve manevi zarara uğradığını ileri sürerek, üyeliğinin tespiti ile 6.500,00 TL maddi, 5.000,00 TL manevi tazminatın 01.11.2007 tarihinden işleyecek yasal faiziyle birlikte tahsilini talep ve dava etmiştir.
 
@@ -190,6 +210,8 @@ Devir alanın açtığı üyeliğin tespiti davası ile davalı kooperatife üye
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile, hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118877400)
 
 Davacılar vekili, müvekkillerinin davalı kooperatifin gerçek kişi ortağı olduklarını, konutların inşasından sonra çekiliş yapılarak üyelerin dairelerinin belli olduğunu, ardından tapuların üyelere devredilip, dairelerin teslim edildiğini, müvekkillerinin, kur'a sonucu blokların en üst katları isabet eden üyeler olduklarını, dairelerde oturmaya başlandıktan kısa bir süre sonra, dairelerin en üst kat olması sebebiyle damında su sızıntısı olmaya başladığını, bu durumun kooperatife bildirildiğini, bir çok kez tamir edilmesine rağmen su sızıntısının devam ettiğini, konut ve tatil amaçlı taşınmaz malların 4077 sayılı Tüketici Kanun'un 3/c maddesi kapsamına alındığını, 5582 sayılı Yasa ile yapılan değişikliklere göre, konut yapı kooperatiflerinin gerçek kişi ortaklarının da tüketici olarak kabul edildiğini, dairelerin ayıplı olduğunu, bu ayıbın müvekkilllerince bilinmesine imkân olmadığını, bu ayıbın ağır kusur ve hile ile gizlendiğini, bu ayıbın çatı yapılmak suretiyle giderilebileceğini ileri sürerek, dava konusu taşınmazlar üzerine davalı tarafça çatı yapılmak suretiyle müvekkillerinin evlerine su akıntısının önlenmesine karar verilmesini talep ve dava etmiştir.
 

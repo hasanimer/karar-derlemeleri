@@ -83,6 +83,8 @@ Davacı vekilinin temyiz itirazının kısmen kabulü ile İlk Derece Mahkemesi 
 
 ## Yargıtay 6. HD 2024/4464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112026000)
+
 İlk derece mahkemesince, temliken tescil ve tazminat mümkün olmaması halinde ödenen bedelin iadesi davasında yüklenici davalı ... ile davacı arasında dava konusu taşınmazların devrine yönelik adi yazılı sözleşme düzenlendiği ve davalının diğer davalı ...'a taşınmazı sattığı, iş bu davalının sözleşme ilişkisi dışında üçüncü bir kişi olduğu ve yüklenicinin temliki nedeniyle tapu iptali talebinin malik olan kişi tarafından ileri sürülmesi halinde sonuç doğurması için üçüncü kişinin iyiniyetli olmadığının ispatı gerekeceği ve toplanan deliller ile alınan tanık beyanları karşısında tapu maliki olan davalının iyiniyetli üçüncü kişi olarak resmi şekil şartını haiz olmayan ve sözleşmenin tarafları yönünden bağlayıcılığı bulunan sözleşme nedeniyle tapu iptal tescil isteminin reddi gerektiği, ayrıca A blok 24 no.lu dairenin dava tarihi itibariyle maliki olmadığı, davacının A Blok 24 no.lu daire için davalıya ödeme yapmadığı, B Blok 23 no.lu dairenin satış bedeli olarak kısmi ödeme miktarı 100.000,00 TL 'nin ifanın imkansız hale geldiği tarih itibariyle rayiç değerinin davacıya iadesi gereken miktarının 91.671,05 TL olduğunun tespit edildiği ancak davacı tarafça ödendiği kabul edilen miktarın
 altında tespit edilen miktar yönünden karar verilemeyeceği, davacı tarafından ödenen 100.000,00 TL'nin aynen iadesinin gerektiği, 7 no.lu ve 11 no.lu daireler için davacı tarafından ödenen toplam 198.000,00 TL olarak yapılan ödemenin dava tarihi itibariyle değerinin 270.381,56 TL olduğu, hal böyle olunca davalı tarafından talep edilebilecek olan alacak miktarının dava tarihi itibariyle 370.381,56 TL olacağı, davacı tarafça davanın 298.000,00 TL alacak talebine ilişkin olarak açıldığı, 10.11.2021 tarihinde davanın talep sonucunun ıslah edildiği, talep miktarının 357.877,04 TL'ye çıkartılarak eksik harcın tamamlandığı, davacının talep edebileceği miktar belirlendikten sonra, davacı vekili tarafından tespit edilen alacak miktarı üzerinden karar verilmesi talep edilmiş ise de, HMK' nın 176/2. maddesi uyarınca davanın ikinci kez ıslahının mümkün olmadığı gerekçesiyle tapu iptal tescil talebi yönünden davanın reddine, terditli talep olan ödenen satış bedellerinin denkleştirici adalet ilkesi göz önünde bulundurularak iadesine karar verilmiştir.
 
@@ -91,6 +93,8 @@ altında tespit edilen miktar yönünden karar verilemeyeceği, davacı tarafın
 SONUÇ: Yukarıda açıklanan nedenlerle, Samsun Bölge Adliye Mahkemesi 5. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138367400)
 
 Davacı vekili; müvekkilinin 16.08.2013 tarihli sözleşme ile Kayseri İli Kocasinan İlçesi ... Mah. 2771 ada 2 nolu parselde yapılacak binanın 5. kat kuzey batı cepheli 140m2 lik dairesini 102.500,00 TL ye satışı konusunda dava dışı müteahhit ...
 
@@ -107,6 +111,8 @@ Buna göre, davacının, dava dışı yüklenici ile kat karşılığı inşaat 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371 inci maddesinin birinci fıkrası uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094634200)
 
 Davacı vekili; arsa sahiplerinin, ... İnşaat yetkilileri ..., ... ve ...'e, ayrıca ... Tasarım yetkilisi ...'e yetki vererek kat karşılığı inşaat sözleşmesi yaptıklarını, sonrasında ...
 
@@ -125,6 +131,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/3120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002675200)
+
 Davacılar vekili; müvekkilleri ile davalının, 597 Ada 1 Parsel de kayıtlı bulunan taşınmazın üzerine inşaa edilecek gayrimenkullerin alım satımı konusunda anlaşarak 05.06.2007 tarihli harici taşınmaz satım sözleşmesini imzaladıklarını, davaya konu taşınmazların 130.000 ... olan bedelinin ödendiğini ancak davalının yapılan sözleşme hükümlerine uymadığını ileri sürerek; davacılar tarafından ödenen satış bedelinin iade edilirken denkleştirici adalet kuralı çerçevesinde alım gücünün ilk ödeme tarihindeki alım gücüne ulaştırılarak ödeme tarihinden itibaren faizi ile birlikte davalıdan tahsilini talep etmişlerdir.
 
 …
@@ -142,6 +150,8 @@ görülmediği gerekçesiyle, karar bozulmuştur.
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2020/1809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620487200)
 
 Davacı; davalının 04.06.1993 tarihli harici satış senediyle, ... ili merkez ... köyü ... mevkiindeki 500 m2'lik tapusuz arazisini satıp, satış bedeli olan 50.000.000 TL'yi (eski para) peşin olarak aldığını, taşınmazın davalı adına tapulandığını öğrenince devrini talep ettiğini, ancak tapu devrinin yapılmadığını belirterek, sözleşmeye konu taşınmazın tapu kaydının iptali ile davacı adına tesciline, bu mümkün olmadığı taktirde sebepsiz zenginleşme kurallarına göre denkleştirici adalet kuralı uyarınca, satış bedeli olarak verilen bedelin ilk ödeme tarihindeki alım gücüne ulaşacak şekilde hesaplattırılarak davalıdan tahsiline karar verilmesini talep ve dava etmiş, dava dilekçesinde dava değerini 2.000 TL olarak göstermiş, 02.06.2017 tarihinde talebini taşınmazın rayiç değeri üzerinden 136.800,00 TL'ye yükseltmiştir.
 
@@ -163,6 +173,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nun 373. maddesinin b
 
 ## Yargıtay 14. HD 2017/4758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350078700)
+
 Dava, arsa sahibi ile yüklenici arasındaki arsa payı karşılığı inşaat sözleşmesi gereğince yükleniciden bağımsız bölüm temlik alan davacının tapu iptali ve tescil isteğine ilişkindir.
 
 Davalı yüklenici, davacının temlik sözleşmesi uyarınca ödemesi gereken bir kısım borcunu ödemediğini, edimini yerine getirmediğini dava konusu taşınmazın Ağustos 2011 tarihinde davacıya teslim edildiğini savunarak davanın reddini istemiştir.
@@ -179,6 +191,8 @@ Ancak davalı yüklenici tarafından evin o tarihte teslim edilmesi nedeniyle y�
 SONUÇ: Temyiz itirazlarının yukarıda açıklanan nedenlerle kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/3983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144001500)
 
 Davacı vekili, dava dilekçesinde; davalı arsa sahipleri İffet ve H.. A.. ile davalı yüklenici .. .San. AŞ. arasında düzenlenen 14.10.2005 tarihli "Satış Vaadi Şeklinde Düzenlenen Hasılat Paylaşımlı Konut Yapım Sözleşmesi" gereğince konutların satışından elde edilecek hasılatın %77'si yapımcıya, %23'ü arsa maliklerine ait olacağı konusunda anlaşma sağlandığını, bu sözleşme gereğince yüklenici şirketin daire satışına başladığını, davacının 31.07.2006 tarihli sözleşme ile yüklenici davalı ...San.
 
@@ -201,6 +215,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 13. HD 2012/16177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752882300)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davacılar ile müteahhit arasındaki gayrimenkul satış sözleşmeleri de resmi şekilde yapılmadığından dolayı davacıların dairelerin rayiç bedellerini isteyemeyecekleri ancak denkleştirici adalet ilkesi gereği belirlenen güncel değerlerinin tahsilini isteyebilecekleri ve davalı arsa sahiplerine ve ...'e husumet yöneltilemeyeceği gerekçesi ile davacı ...'un tapu iptali ve tescil talebinin reddine, davacılar ... ve ...'un alacak talepleri yönünden davalarının kısmen kabulü ile, 30.417,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ...,... ve ... ... 'ten müştereken ve müteselsilen alınarak davacı ...'e verilmesine, 46.412,68 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ...,... ..., VE ..'ten müştereken ve müteselsilen alınarak davacı ...'a verilmesine, davacıların fazlaya ilişkin taleplerinin reddine, davacıların kira alacağı talebi yönünden davalarının reddine, davalılar ..., ..., ..., ..., ..., ... ve ... yönünden davacıların davalarının husumetten reddine karar verilmiş; hüküm, davacılar ve davalı ... mirasçıları tarafından temyiz edilmiştir.
@@ -221,6 +237,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ... mirasçılarını
 
 ## Yargıtay 13. HD 2012/11071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754447600)
+
 Davacı, davalıyla ... 1.Noterliğinde 17.04.1995 tarihinde düzenleme şeklinde taşınmaz satış vaadi sözleşmesi yaptıklarını, sözleşmeye göre arsa sahipleri ... ... ve ... ... ie davalı arasında yapılan kar karşılığı inşaat sözleşmesi gereği davalıya düşen daireyi satın aldığını,davalı ile arsa sahipleri arasındaki sözleşmenin mahkemece geriye dönük olarak feshedildiğini belirterek dairenin dava tarihindeki değerine mahsuben 10.000 TL.nın davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar,davanın reddini dilemişlerdir.
@@ -235,6 +253,8 @@ Davalı yüklenici ... ile davalılar arasında ... 2.Noterliğinde 19.12.1990 t
 SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalı ...'in tüm temyiz itirazlarının reddine,ikinci bentte açıklanan nedenle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/4531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766499800)
 
 Birleşen davada ise; davacı yüklenici arsa payı karşılığı inşaat sözleşmesinin ifasını sağlamak amacıyla bu sözleşmenin konusu olan (32) numaralı parseldeki ... payına, dava dışı alacaklı ... tarafından konulan haczin kaldırılması için davacı tarafından ödenen 320,00 TL bedelin, "denkleştirici adalet kuralı" uyarınca, 74.589,69 TL olarak davalılardan tahsili dava edilmiştir. Bu davada; davalılar vekilince, yasal cevap süresi içinde “zamanaşımı” def'inde bulunulmuştur. Az yukarıda açıklandığı üzere, arsa payı karşılığı inşaat sözleşmesinin feshine ilişkin mahkeme kararı, 04.02.2000 tarihinde kesinleşmiştir. Borçlar Kanunu'nun 128. maddesi hükmü gereğince; zamanaşımı, alacağın istenebilir olmasıyla işlemeye başlar. Bu yasal nedenle, arsa payı karşılığı inşaat sözleşmesinin geriye etkili sonuç doğurur şekilde feshine ilişkin mahkeme kararının kesinleştiği tarihinden itibaren dava edilen alacak istenebilir olur. Borçlar Kanunu'nun 126/IV. maddesi uyarınca da; kural olarak, eser sözleşmesinden doğan davalarda beş yıllık zamanaşımı uygulanır.
 O halde, sözleşmenin feshinin kesinleştiği tarihe göre, 08.08.2006 tarihinde açılan alacak davasının, zamanaşımı süresinin dolması sebebiyle reddine karar verilmesi gerekirken; yazılı şekilde davanın kabulüne karar verilmesi doğru değildir.

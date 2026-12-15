@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155820300)
+
 Bu maddenin oylamasında 14 red oyu kullanılmıştır." şeklindedir.Her ne kadar 30/01/2020 tarihli bilirkişi heyeti raporunda, davalı kooperatifin 2016 ve 2017 yılında genel kurul kararı olmadan yönetim ve denetim kurulu üyelerine huzur hakkı ödemeleri yapıldığı, ancak kanun ve ana sözleşmeye açık aykırılık teşkil eden bu (2016-2017 yılı huzur hakkı ödemeleri) uygulamanın, Bakanlıkça da istenilmesi üzerine yasaya aykırılığın giderilmesini teminen kanun ve ana sözleşmeye uygun şekilde davalı kooperatifin 2018 yılında yapılan genel kurulun 8/c nolu gündemine alınarak sonradan genel kurul kararı alınarak 2016-2017 yılında yönetim ve denetim kurulu huzur hakkı ödemelerinin onayının alınmasının sağlandığı, 31/08/2018 tarihli genel kurulun 8 nolu gündem maddesinin c bendi gereğince 2016 ve 2017 yılında yönetim kurulu başkanı için aylık net 1,250,00 TL, yönetim ve denetim kurulu üyelerine ise aylık net 1.000,00 TL ücret ödendiği, genel kurula açıklanarak huzur hakkı ücretlerinin bu şekilde onaylandığı, genel kurul onayı olmadan yönetim ve denetim kuruluna 2016 yılında 167.076,05 TL ve 2017 yılında 134.033,91 TL huzur hakkı ödemelerinin kanun ve ana sözleşmeye aykırı olarak yapıldığı, 1163
 Sayılı Kanuna aykırı olarak 2016 ve 2017 yılında huzur hakkı ödemeleri ve harcamalar yapıldığı halde denetim kurulunun kooperatif ve üst kuruluşları denetim kurulu üyelerinin genel kurul toplantısına sunacakları denetim kurulu raporunun usul ve esaslara ilişkin tebliğ hükümlerinde belirtilen denetim raporunda bulunması gereken zorunlu hususlara aykırı olarak rapor tanzim edildiği, 1163 Sayılı Kanuna aykırı olarak 2016 ve 2017 yılında huzur hakkı ödemeleri ve harcamalar yapıldığı halde yönetim kurulunun kooperatif ve üst kuruluşları yönetim kurulu üyelerinin genel kurul toplantısına sunacakları yönetim kurulu raporunun usul ve esaslara ilişkin tebliğ hükümlerinde belirtilen yönetim raporunda bulunması gereken zorunlu hususlara aykırı olarak rapor tanzim edildiği, bu nedenlerle genel kurulda alınan 8/c maddesinin iptaline karar verilmesi gerektiği belirtilmiş ise de, 2016 yılı ile ilgili 2017 yılında genel kurul yapılamadığı için kooperatif iş ve işlemlerin görülmesi için yönetim ve denetim kurulu üyelerine sarf edecekleri emek ve mesailerine karşılık ödenen miktarın tespitine yönelik alınan kararda usulsüzlük bulunmamaktadır.Tespit niteliğinde alınan yönetim ve denetim kurulu huzur
 hakkı bedelleri konusundaki kararda usul ve yasaya aykırılık bulunmadığından bu yöndeki istinaf sebebi yerinde görülmemiştir.Gündemin 10. maddesinin kooperatifin ortak taşınmazlarının (arsa ve işyerlerinin) ortaklar lehine en iyi şekilde değerlendirilmesi ve kooperatifin gelecekteki hukuki statüsünün belirlenmesi konularında bilgi verilmesi ve gerek görülmesi halinde karar alınması yönünde olduğu, genel kurulun 10 nolu kararı ile ortakların kooperatif varlıkları üzerindeki haklarını belirtir şekilde kanunun 18.
@@ -33,6 +35,8 @@ Maddesinde hüküm altına alındığı üzere ortaklık senedi düzenlenip kend
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının yukarıda belirtilen nedenlerle KISMEN KABULÜ ile, Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/416 Esas, 2021/329 Karar sayılı ve 22/04/2021 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160416600)
 
 Yöneticilik görevi yapmak ve benzeri tüm hususlarda Yönetim Kuruluna 6 red oyuna karşılık diğer ortakların 980 kabul oyu ile oyçokluğu ile görev ve yetki verilmesine dair alınan karar içerik itibariyle kooperatife ait gayrimenkuller üzerinde ipotek tesisiyle ilgili olduğu yazılı yetkilerin yönetim kuruluna verilebilmesi için KK m. 42/6 gereğince ipoteğin türü, azami kaç Türk Lirası limitle konulacağı belirlendikten sonra yetki verilmesi gerektiği, keza inşaat ve imalat yöntemi belirlenmek suretiyle imalat ve inşaatın yaptırılması hususunda yetki verilmesi gerekirken, bu hususta yönetim kuruluna geniş takdir ve tercih yetkisi verilmesi KK'nın 42/7. maddesine aykırı olduğu, dolayısıyla 11 no.lu maddenin iptaline karar verilmesi gerekirken yanılgılı gerekçeye dayalı olarak yazılı şekilde hüküm kurulması doğru olmamış, hükmün bu nedenle bozulması gerekmiştir.'' belirtilmiştir. (bkz. Yargıtay 6.Hukuk Dairesi 2024/2803 E.
 2024/4035 K. sayılı ilam) Kooperatifler Kanunu 42/7 maddesinde, İmalat ve inşaat işini yaptırma yöntemini belirlemek yetkisinin genel kurulda olduğu ve genel kurulun bu yetkisini devredemeyeceği belirtilmiştir.''...Alınan arsaya ilişkin proje ,altyapı ve inşaat işlerinin yaptırımı usulü genel kurulun görev ve yetkisindedir.Kooperatif adına yapılacak işin ihale veya emanet usullerinden hangisiyle yapılacağı, ihalenin kapalı teklif veya açık teklif usulü ya da pazarlık usullerinden hangisine göre yapılacağı , emanet usulünün tercih edilmesi halinde emanet komisyonun nasıl ve kim nereden oluşacağı , yetkilerinin ne olacağı gibi hususlar genel kurulca belirlenmelidir .Bu konularda yönetim kurulunun yetkisi bulunmamaktadır. Genel kurul söz konusu yetkileri ile karar aldıktan sonra bu kararlar doğrultusunda yönetim kurulu işlem yapacaktır .(bkz. Mahmut Coşkun, Kooperatifler Hukuku, s:619) İmalat ve inşaat iş yerini yaptırma yetkisi kooperatif genel kuruluna ait olup, yukarıda da açıklandığı üzere bu yetki genel kurulun devredemeyeceği yetkiler arasında sayılmıştır. Emsal mahiyette yer alan Yargıtay 23. Hukuk Dairesi'nin 2015/4770 E.
@@ -66,6 +70,8 @@ Bu bilgiler ışığında dosyanın incelenmesinden; davalı kooperatifin tescil
 
 ## İstanbul BAM 45. HD 2025/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124836100)
+
 Dava, kooperatif üyeliğinin tespiti istemine ilişkindir.
 
 …
@@ -78,6 +84,8 @@ Ve ...’ın hisselerini devir aldığı, bu hisselerin kalan borçları ödenme
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1.Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100778100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, genel kurulda alınan 7 ve 8 no'lu kararlara ilişkin ret oyu verildiği ve geçerli bir muhalefet şerhinin bulunduğu hususu ispat edilemediğinden bu kararlara yönelik iptal isteminin reddine, 5 ve 6 no'lu kararların iptaline yönelik talepleri bakımından, davacıların kararlara ret oyu verip, maddelere ilişkin usulüne uygun muhalefet şerhleri bulunduğundan bu maddelerin iptalini talep edebilecekleri sonucuna ulaşılmakla birlikte alınan kararların kanun, ana sözleşme ve objektif iyiniyet kurallarına bir aykırılık bulunmadığı tespit edilmekle bu maddelere yönelik iptal talebinin reddine karar verilmiştir.
 
@@ -102,6 +110,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin 
 
 ## İstanbul BAM 45. HD 2024/916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050805100)
+
 Dava, davalı kooperatifin 02/04/2017 tarihli olağan genel kurulunda alınan 9 nolu kararın mutlak butlanla iptali istemine ilişkindir.
 
 …
@@ -118,6 +128,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacılar ... ve ... v
 
 ## İstanbul BAM 17. HD 2024/867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049692200)
+
 Dava, davalı kooperatifin 07/09/2023 tarihli genel kurulunun 7, 11, 12 ve 14 nolu kararlarının yok hükmünde olduğunu tespitine yada iptaline ve kararların uygulanmasının yargılama sonuna kadar tedbiren durdurulmasına ilişkindir.
 
 …
@@ -127,6 +139,8 @@ Netice itibariyle davalı kooperatifin 09/07/2023 tarihli genel kurulunda alına
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere: 1-Davacının istinaf başvurusunun KABULÜ ile, İstanbul 16. Asliye Ticaret Mahkemesinin 2023/508 Esas sayılı derdest dava dosyasında verilen 23.05.2024 tarihli ara kararın KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051038500)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
@@ -147,6 +161,8 @@ Mutlak butlanla batıl kararlar yönünden ise, kararların butlanın tespiti da
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 1. HD 2024/376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005796700)
 
 Davalı vekili cevap dilekçesinde özetle; davalı müvekkilinin davacıdan, 31 Ocak 2019 tarih itibari ile 2.142.972,00 TL alacaklı olduğunu, iş bu alacağının 1.900.000,00 TL'lik kısmını tahsil edebilmek için kooperatif yöneticilerinin arsa ile ödeme teklifini kabul etmek zorunda kaldığının ortada olduğunu, davalı müvekkilinin son derece iyi niyetle hareket eden bir şirketi olduğunu, tapu satış tarih itibari ile arsalar için takdir edilen 1.900.000,00 TL satış bedeli piyasa rayiç bedelinin üzerinde bir rakam olduğunu, yapılacak keşif ve bilirkişi incelemesi ile arsaların tapu satış tarihindeki gerçek değerinin 1.900.000,00 TL'nin altında olduğu görüleceğini, davacı kooperatif ihtiyati tedbir talebinde bulunur iken dahi kötü niyetle hareket ettiğini, kasten dava dilekçesinde 50.000,00 TL gibi dava konusu gayrimenkullerin değeri ile orantısız bir değer gösterdiğini, taşınmazların devir tarihinden itibaren yaklaşık 3 yıl süre geçmiş olmasına rağmen, davalı şirketin taşınmazlar üzerinde satış dahil herhangi bir tasarrufta bulunmadığını ihtiyati tedbir talebinin hukuksal dayanağı bulunmadığını, beyanla tensip ile konulan ihtiyati tedbirin kaldırılmasına, haksız ve mesnetsiz olarak açılan
 davanın reddine, yargılama giderleri ile vekalet ücretinin karşı taraftan tahsiline karar verilmesini talep etmiştir.

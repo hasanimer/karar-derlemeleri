@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2010/2805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772562900)
+
 Davacı, davalıya ait tapulu taşınmazı 15.10.1992 tarihli haricen düzenlenen sözleşme ile satın alıp bedeli olan 50.000.000 TL.sını ödediğini, ancak davalının tapuyu devretmediğini ileri sürerek fazlası saklı kalmak üzere taşınmazın dava tarihindeki değerinden 7.000.000 TL.nın tahsilini istemiştir.
 
 Davalı, kendisine ait 169 parsel numaralı taşınmazın bir bölümünün tapulama esnasında davacının babası adına tescil edildiğini, o kısmı almak için davaya konu 239 parseli davacıya satmış gibi gösterdiğini, taşınmazın kendisine verilmemesi nedeniyle davaya konu 239 parselin tapusunu davacıya vermediğini, bedelde almadığını savunarak davanın reddini dilemiştir.
@@ -38,6 +40,8 @@ Hukuken geçersiz sözleşmeler, haksız iktisap kuralları uyarınca tasfiye ed
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının tüm, davacının diğer temyiz itirazlarının reddine, temyiz olunan (2) numaralı bent uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/11981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841712800)
 
 Davacı, 24.4.1998 tarihinde davalıdan satın aldığı 41 nolu bağımsız bölümün dava dışı hazine tarafından aleyhine açılan dava sonucu ... Asliye Hukuk Mahkemesinin 30.6.2005 tarihli kararı ile tapusunun iptal edilip hazine adına tescil edildiğini ileri sürerek, taşınmazın rayiç değerinden şimdilik 6.000 YTL.nin faizi ile ödetilmesini istemiş, ıslah ile talebini toplam 44.556 YTL.na artırmıştır.
 
@@ -59,6 +63,8 @@ SONUÇ: Yukarda açıklanan nedenlerle temyiz olunan kararın davalı yararına 
 
 ## Yargıtay 13. HD 2006/7135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843910600)
+
 Davacı, davalılar ... ve ... murislerinden miras ve taksim yoluyla kendilerine kalan 104 parseldeki hisselerini harici sözleşme ile 24.8.1983 tarihinde satın aldığını, zilyet olduğunu, üzerine faydalı ve zaruri masraflar yaptığını, tapunun diğer davalı ...'ye devredildiğini ileri sürerek taşınmazın adına tesciline, olmazsa ödediği 4.000.000 TL'nin satın alma gücü belirnerek yaptığı masraflarla birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -79,6 +85,8 @@ Akit öncesi sorumluluk kurallarının geçersiz sözleşmelerde de uygulanması
 SONUÇ: Yukarıdaki bentlerde açıklanan nedenlerle hükmün davalılar yararına BOZULMASINA …
 
 ## Ankara BAM 21. HD 2026/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203607200)
 
 Davalı vekili cevap dilekçesinde özetle; dava konusu iş makinelerinin satışını kendisinin değil, ... Makine İmalat Yedek Parça Maden İnşaat İthalat İhracat Sanayi ve Ticaret Ltd.
 
@@ -105,6 +113,8 @@ Geçerli bir sebebe dayanmaksızın, bir kişinin mal varlığından diğerinin 
 
 ## İstanbul BAM 17. HD 2026/274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196565300)
+
 Davalı vekili cevap dilekçesinde özetle; mahkemenin görevli olmadığını, davaya konu taşınmazın Başakşehir İlçesinde olduğundan Küçükçekmece Asliye Hukuk Mahkemesinin görevli olduğunu, davacının taleplerinin zamanaşımına uğradığını, davacının kooperatif ortaklığından doğan borcu nedeniyle ihraç edildiğini, ihraç işlemlerinin yasaya uygun olduğunu belirterek davanın reddini talep etmiştir.
 
 …
@@ -128,6 +138,8 @@ Somut olayda, davacının kooperatif üyeliğine dayalı tapu iptal ve tescil is
 Bakırköy 7. Asliye Ticaret Mahkemesinin 2024/685 Esas, 2024/1051 Karar sayılı ve 23/10/2024 tarihli kararının 6100 sayılı HMK'nun 353/1-a.6 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 4. HD 2026/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195865000)
 
 Davalı vekil cevap dilekçesinde özetle:
 
@@ -155,6 +167,8 @@ Kayseri Asliye Ticaret 1.Mahkemesinin 2021/52 Esas, 2024/769 Karar sayılı kara
 
 ## İstanbul BAM 17. HD 2024/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049706400)
+
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; ''.. Davanın zamanaşımı nedeniyle reddine,'' karar verilmiştir.Davacı vekili davalının yasal süresi içerisinde cevap dilekçesi vermediğini, zamanaşımı definin yerinde olmadığını belirterek ilk derece mahkemesi kararının kaldırılmasını talep ve istinaf etmiştir.
 
 …
@@ -165,6 +179,8 @@ görülmemiştir.Açıklanan nedenlerle, davacının istinaf başvurusunun kabul
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2- Bakırköy 7. Asliye Ticaret Mahkemesinin 2021/368 Esas, 2024/395 Karar sayılı ve 03/04/2024 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2023/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944606200)
 
 Davacı vekili dava dilekçesinde özetle; "Taraflar arasındaki 09/07/2018 tarihli eser sözleşmesi gereğince; ... İli, ... İlçesi, ...
 
@@ -188,6 +204,8 @@ Buna göre, davacı vekilinin konu ile ilgili istinaf sebebi de haklıdır.
 
 ## İstanbul BAM 53. HD 2023/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905732100)
+
 Asliye Ticaret Mahkemesi'nin 2021/991 Esas sayılı dosya yönünden Mahkemece yapılan değerlendirmede; iş bu birleşen davada davacı tarafın talebi taraflar arasındaki eser sözleşmesi kapsamında davalı alt taşeron şirketi tarafından, idareye bilgi verilmemesi nedeniyle davacı şirketin deneyim /iş bitirme belgesi alamadığı iddiasıyla kamu ihalelerine katılamadığı iddiasıyla kamu ihalelerine katılamamaktan doğan maddi tazminat ile davacının ticari itibarının kaybolduğu iddiası ile manevi tazminata ilişkin olduğunu, yukarıda ayrıntılarına yer verildiği üzere olumlu zarar; sözleşme nedeniyle cebe girmesi gereken paranın, girmemesi nedeniyle meydana gelen zarar olduğu, niteliği gereği müspet zarar daima ileriye dönük olup, bir beklenti kaybı olduğu, davacının iş bu birleşen davada kamu ihalelerine katılma isteği, bu doğrultuda indirim yapması ve itibar kazanma isteğinin sözleşmeden ileriye dönük olarak beklenebilecek hususlardan olduğunu bu nedenle bu taleplerin olumsuz zarar kapsamında talep edilmesi mümkün olmayıp ancak ve ancak olumlu zarar kapsamında talep edilebilecek ve şartların oluşması halinde bu kapsamda değerlendirilebilecek taleplerden olduğu, davacı tarafın sözleşmeyi tek
 taraflı fesheden taraf olduğundan olumlu (müspet ) zarar kapsamında talepte bulunamayacağı belirterek bu doğrultuda davacı tarafın iş bu birleşen davadaki taleplerinin reddine karar vermiştir.Davacı vekili istinafında; birleşen 2017-620 esas yönünden ; mahkeme uyarlama taleplerini munzam zarar olarak değerlendirdiğini, bu dava yönünden denkleştirici adalet ilkesi gözönüne alınarak karar verilmesi gerektiğini, mahkemenin bu taleplerini reddettiğini, kararın doğru olmadığını, davayı 01.09.2016 tarihinde açttıklarını, 2023 yılında alacaklarının dekleştirici adalet ilkesine göre günümüz şartlarına uyarlama yapılarak tespit edilmesinin gerektiğini ,birleşen 2016-873 esas yönünden; işyerinin geç tesliminden kendisine davalı tarafından verilen çekleri üçüncü kişilere bozdurmak zorunda kaldıklarını, bu sebeple zararın doğdunu, bu davanın kabulüne karar verilmesi gerektiğini, birleşen 2021/991 esasta; sözleşme ile yapılan indirim bedelinin de sebepsiz zenginleşme hükümlerine göre iadesinin gerektiğini, 117.386,00-TL olan indirim miktarının sözleşmenin feshi ile ortadan kalktığından davalının bu bedeli de iade etmesi gerektiğini iddia ederek istinaf talebinde bulunmuştur.Davalılar vekili
 istinafında; asıl dava yönünden iş artışının istenmesi sözleşmenin 6.1 maddesinde belirtilen şartların gerçekleşmesi halinde mümkün olduğunu, davacının ilave iş olarak tespit ettirdiği kimi kalemlerin sözleşme kapsamında kaldığını, buna rağmen davanın kısmen kabulüne karar verilmesinin hatalı olduğunu ,birleşen 2017/620 esas yönden hak ediş kesintileri yönünden bilirkişi heyeti tarafından sunulan 28/02/2019 tarihli raporda %5 kesintinin ödenmesi için kesin hesabın veya kesin kabulün yapılması gerektiği kesin kabulün yapılmaması sebebiyle %5 kesinti talep edilemeyeceği yönünde tespit yapılmasına rağmen mahkemenin kısmen kabul kararı vermesinin hatalı olduğunu iddia ederek istinaf talebinde bulunmuştur.Davacı şirketin, davalı ...
@@ -197,6 +215,8 @@ istinafında; asıl dava yönünden iş artışının istenmesi sözleşmenin 6.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı ve davalı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 2. Asliye Ticaret Mahkemesi'nin 02/12/2022 tarih, 2021/1000 Esas, 2022/996 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 35. HD 2022/1032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746380200)
 
 GEREĞİ GÖRÜŞÜLDÜ DÜŞÜNÜLDÜ; İstinaf isteminde usul işlemlerinin tamam olduğu anlaşıldıktan sonra ilk derece mahkemesinin dosyasındaki bütün belgeler ve dosya hakkındaki dairemiz üyesi tarafından düzenlenen rapor incelendi, istinaf kanun yolu başvuru dilekçelerinin ve davanın esası istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan ön inceleme ve asıl incelemede dosyada dairemizce karar verilmesi için eksiklik bulunmadığı anlaşıldı.
 Davacı:Davalı İl Özel İdaresinden 2886 sayılı yasa hükümlerine ve davalı idarenin ilan ettiği şartnameye göre 02/12/1997 başlangıç tarihli kira sözleşmesi ile hasılat kirası sözleşmesi yapılarak Sarıyer Büyükdere Fidanlığının kiralandığını, kiralama amacının meyve ve süs fidanı yetirtişmek olduğunu, bitki yetiştirme ruhsatı almak üzere 08/05/1998 tarihinde İstanbul Tarım İl Müdürlüğüne başvurduklarında mecurun bazı parsellerinde nematod hastalığının mevcudiyetinin nedeniyle ruhsat verilemediğini, bu hastalığın kira sözleşmesi yapıldığında mevcut olduğunun anlaşıldığını, kiraya verenin mecurun ayıbını gizlediğini ve mecuru sözleşmeye uygun kullanıma sunmadığını, sözleşmeye güvenerek yaptıkları yatırımlar, fidan bedelleri, ödedikleri kira, depozito ve teminat bedeli ile fidan bedelleri yanında mecura yapılan masrafların toplamının faiziyle birlikte davalıdan alınarak kendilerine verilmesini istemiştir.
@@ -209,6 +229,8 @@ belirtildiğinden alacağın zaman aşımına uğramadığının Bölge Adliye M
 H Ü K Ü M: Yukarıda açıklanan nedenlerle, A)Davacının istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 7. HD 2021/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644238900)
 
 Dava, gayrimenkul satış vaadi sözleşmesinden (yüklenicinin temlikinden) kaynaklanan tapu iptali ve tescil, ceza-i şart, kira alacağı olmadığı taktirde rayiç değerin tahsili istemine ilişkindir.
 

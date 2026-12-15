@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2023/710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946283900)
+
 Mahkemece karşı taraf vekilinin ihtiyati haciz kararına itirazı üzerine duruşma açılmasına karar verilmiş, taraf ve vekillerinin beyanı alınmıştır.
 
 …
@@ -38,6 +40,8 @@ Somut olayda hesabın kat edilmesi ile alacağın muaccel hale geldiği, itiraz 
 
 ## Ankara BAM 21. HD 2023/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909355900)
+
 Davacı vekili dava dilekçesinde özetle; davacı ile dava dışı .... Şti. arasında genel kredi sözleşmesi akdedildiğini, davalının bu sözleşmeye kefil sıfatı ile imza attığını, borçlu firmanın edimini yerine getirmemesi üzerine kredi sözleşmesinde hesabın kat edilerek taraflara ihtarname gönderildiğini, usulüne uygun tebligata rağmen borcun ödenmediğini, bunun üzerine Ankara 2. İcra Dairesinin 2015/2888 esas sayılı dosyasında ilamsız takibe giriştiklerini, davalının haksız olarak takibe itiraz ettiğini, bu nedenle takibin durdurulduğunu iddia ederek haksız itirazın iptali ile takibin devamına, alacağın %20'sinden az olmayacak şekilde icra inkar tazminatının davalıdan alınarak davacıya ödenmesine karar verilmesini dava ve talep etmiştir.
 
 …
@@ -52,6 +56,8 @@ ihtarnamesi asıl borçlu ve davalı kefile 22/01/2015 tarihinde tebliğ edilmi�
 Hal böyle olunca mahkemece, takip konusu olan ve davalı ...'in taşınmazı üzerinde tesis edilen ipoteğin davalının kefaletinin teminatını teşkil etmemesi nedeniyle, sorumlu olduğu taşıt kredilerine ait ödeme planlarında yer alan akdi ve temerrüt faiz oranları dikkate alınmak suretiyle borç miktarının hesaplandığı 20/12/2016 tarihli kök ve 05/09/2017 tarihli ek bilirkişi raporlarında %39 oranında temerrüt faizi uygulanmak suretiyle belirlenen miktarlar üzerinden davanın kabulüne karar verilmesi gerekirken temerrüt faiz oranının %36,36 olarak kabulü ile yapılan hesaplama sonucu bulunan miktarlar üzerinden hüküm kurulması isabetli olmadığından davacı vekilinin temerrüt faiz oranına yönelik istinaf itirazları yerinde görülmüş, yukarıdaki ayrıntılı şekilde açıklanan sebeplerle diğer istinaf itirazlarının reddi gerekmiştir.
 
 ## Sakarya BAM 7. HD 2023/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884670900)
 
 Davalılar vekili cevap dilekçesinde özetle; takip alacaklısının takip tarihi itibari ile yazılı bir belgeyle borç miktarı ve muaccel durumu belgelemesi gerektiğini, 10.10.2018 Tarih ve 162 Sayılı Cumhurbaşkanlığı Kararnamesi ile, Kredi Garanti Kurumlarına Sağlanan Hazine Desteğine ilişkin Kararda Değişiklik yapılmasına Dair Kararda "Kredi veren tarafından tazmin talebinde bulunulmadan önce, yararlanıcıya Kararın 4.üncü maddesi ile hüküm altına alınan yapılandırma kapsamında veya 15/8/2018 tarihli ve 30510 sayılı Resmi Gazetede yayımlanan Finansal Sektöre Olan Borçların Yeniden yapılandırılması Hakkında Yönetmelik kapsamında yapılandırma imkanı tanınmış olması gerekir" hükmünün yer aldığını, müvekkillerine, kredi borcunun taksitle ödenmesi için yeniden yapılandırılması hususunda hak tanınmadığını beyanla davanın reddine karar verilmesini talep etmiştir.
 
@@ -74,6 +80,8 @@ Maddesinde Kocaeli Mahkemelerinin yetkili kılındığı ve HMK 17. maddesi uyar
 bilirkişi raporuna itibar edilerek davanın kabulü ile davalıların Kocaeli 8. İcra Dairesinin 2019/116443 esas sayılı dosyasına yapmış oldukları itirazın iptali ile takibin devamına, alacak likit olduğundan 100.000,00 TL üzerinden hesap edilecek % 20 icra inkar tazminatının davalılardan tahsili ile davacıya verilmesine şeklinde karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, hukuki değerlendirme ve varılan sonucun yerleşik Yargıtay İçtihatlarına ve Daire'mizin uygulamalarına da uygun olduğu, yapılan tahkikatın yeterli ve ilk derece mahkemesi gerekçesinin davalının istinaf nedenlerini karşılar nitelikte bulunduğu, davalının yapılandırmaya ilişkin istinaf nedenlerinin somut olayda dinlenme olanağının olmadığı anlaşıldığından, davalının istinaf nedenleri yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2023/400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882469500)
 
 Davalı vekili cevap dilekçesinde özetle; davacı ile dava dışı asıl borçlu ... A.Ş. arasında genel kredi sözleşmesi imzalandığını, o dönemde şirket ortağı olan müvekkilinin sözleşmede müteselsil kefil olarak yer aldığını, müvekkilinin şirket ortaklığından ayrıldığını, bu nedenle kefaletinin sona erdiğini, ödenmeyen kredi tutarının KGF'den tahsili gerektiğini belirterek davanın reddini istemiştir.
 
@@ -99,6 +107,8 @@ Hal böyle olunca, mahkemece davalı kefile hesap kat ihtarnamesinin bila tebli�
 
 ## İstanbul BAM 13. HD 2023/299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876301200)
+
 6098 Sayılı TBK'nun 583/1 maddesinde ise kefalet sözleşmesinin geçerliliği, yazılı şekilde yapılması, kefilin sorumlu olacağı azami miktar ile kefalet tarihinin, yine müteselsil kefalet halinde, bu sıfatla veya bu anlama giren herhangi bir ifade ile yükümlülük altına girildiğinin kefilin el yazısı ile yazılması şartlarına bağlanmıştır. Dosyaya mübrez genel kredi ve şirket kredi kartı üyelik sözleşmelerinin 26/08/2010 tarihli oldukları, genel kredi sözleşmesinin 29 maddesinde şirket kredi kartı üyelik sözleşmesinin genel kredi sözleşmesinin eki ve ayrılmaz bir parçası olduğunun kararlaştırıldığı, sözleşmelerin dava dışı ... Gıda Turizm Limited Şirketi ile bağıtlandığı, genel kredi sözleşmesinin müşterek borçlu ve müteselsil kefiller başlıklı otuzuncu sayfasında davalının isim ve imzasının bulunduğu anlaşılmıştır. Davalının kefalet 26/08/2010 tarihinden sonra imzalandığına yönelik bir itiraz ve savunması mevcut değildir.
 Genel kredi sözleşmesi limitinin, kredi kartı limitini de kapsayacak şekilde 150.000,00-TL olduğu, buna göre kefil olunan azami meblağın sözleşme limiti ile sınırlı olduğu, kefalet sözleşmesinin imzalandığı tarihte yürürlükte bulunan 818 Sayılı BK'nun 484/1 fıkrası uyarınca kefalet sözleşmesinin geçerli olduğu, davalının müteseselsil kefil olduğu kredi lehdarı şirketin ortaklığından ayrılmış olmasının kefalet sözleşmesini sona erditmeyeceği anlaşılmış olup, mahkemece sözleşme tarihinde yürürlükte olmayan 6098 Sayılı TBK'nun 583 maddesi esas alınarak hüküm kurulması yerinde olmamış, davacı vekilinin bu yöndeki istinaf sebebi yerinde görülmüştür.
 
@@ -110,6 +120,8 @@ Tüm dosya kapsamı ve alınan bilirkişi raporuna göre davacının takip tarih
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-Davacının istinaf başvurusunun KISMEN KABULÜNE; İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 2019/304 Esas, 2020/330 Karar sayılı, 06/10/2020 tarihli kararının 6100 Sayılı HMK'nun, 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872913100)
 
 İlk derece mahkemesince dosya üzerinde yapılan inceleme sonunda;
 İhtiyati haciz talep edilen kişi, genel kredi sözleşmesinde kefil olup, banka tarafından gönderilen kat ihtarı kefile tebliğ edilemeyip iade edildiği, TBK'nın 590/3. maddesi hükmü uyarınca kefilin takip edilebilmesi için alacaklı veya borçlunun önceden süre içeren bildirimde bulunmasına bağlı olması halinde kefalet borcu için bu sürenin bildirimin kefile yapıldığı tarihte işlemeye başlayacağı düzenlenmiş olup; genel kredi sözleşmesinin 24/a maddesinde asıl borcun muaccel olması sözleşmede süre içeren bir bildirimde bulunulması koşuluna bağlandığı değerlendirildiğinde kefil yönünden takip koşulunun oluşmadığı ve ayrıca İİK'nın 68/b-1 maddesinde hesap kat ihtarının krediyi kullanan kişi bildirilmesi, sözleşmede gösterilen adresi değişmesi halinde yeni adresin bu şirkete bildirilmemesi halinde hesap özetinin eski adrese ulaştığı tarihin tebliğ tarihi sayılacağı düzenlemesi asıl borçlu şirket yönünden geçerli olup kefil için bu yönde bir düzenleme bulunmamakla kefil adına çıkarılan tebligatın iade edilmesi halinde bu maddenin uygulanamayacağı kabul edilerek kefil yönünden ihtiyati haciz koşullarının oluşmadığı gerekçesiyle ihtiyati haciz isteminin oy çokluğuyla reddine karar
@@ -130,6 +142,8 @@ HD'nin 02.11.2020 tarih ve 2020/3334 Esas-2020/4631 Karar) Bu itibarla ilk derec
 
 ## Ankara BAM 21. HD 2023/179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873356200)
+
 Davalılar vekili cevap dilekçesinde özetle; davacının alacağının ipotekle temin edildiğini, İİK'nun 45. maddesi gereğince öncelikle rehnin paraya çevrilmesi yolu ile takip yapılması gerektiğini, müvekkili şirket aleyhine ipoteğin paraya çevrilmesi yolu ile ipotekli icra takibi de başlatıldığını, davacının alacağını mükerrer tahsile çalıştığını, müvekkillerinin davacıya bu miktarda bir borcunun olmadığını, davacının bu miktarda borcun varlığından kanıtlar nitelikte delil sunamadığını, icra takibinde talep edilen faiz ve faiz oranının fahiş olduğunu bildirerek davanın reddini, %20 oranında kötü niyet tazminatına hükmedilmesini istemiştir.
 
 …
@@ -143,6 +157,8 @@ ihtarname masrafı olmak üzere toplam 224.126,49 TL alacaklı olduğu, KGF tara
 
 ## İstanbul BAM 14. HD 2023/145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866289700)
+
 Noterliğinin 04.07.2018 tarihli ve ... sayılı ihtarnamesi ile kat ihtarına itiraz edildiği anlaşılmıştır. Kat ihtarına rağmen kredi borcunun ödenmemesi üzerine davacı banka tarafından davalı kefil aleyhine İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile toplam 6.691.874,36 TL alacağın tahsili amacıyla icra takibi başlatıldığı, davalı-borçlu tarafından takibe yönelik itiraz üzerine süresi içinde eldeki itirazın iptali davasının açıldığı görülmektedir. Kök raporda bilirkişi; 12.04.2018 ile 10.07.2018 tarihleri arasında akdi faiz hesaplamış, bunu ana paraya eklemiş, 10.07.2018 tarihi ile takip tarihi (14.08.2018) arasında da temerrüt faizi hesaplamış, buna göre toplam alacağı 6.566.594,52 TL olarak hesaplamıştır. Davacı vekili bu rapora itirazlarının olmadığını belirtmiştir. Davalının rapora itiraz etmesi üzerine, mahkemece, TTK'nın 7/1.maddesi dikkate alınarak hesap yapılması için bilirkişiden 15.03.2021 tarihli bilirkişi ek rapor alınmıştır.
 Ek raporda bilirkişi; davalı kefil için temerrüt olgusunun takiple birlikte gerçekleştiği, davalı kefilin kat ihtarından takip tarihine kadar sadece akdi faiz sorumluluğu bulunduğu, bu kapsamda yapılan hesaplamada toplam alacağın 6.298.186,75 TL olduğu belirtilmiştir. Mahkemece de aynı gerekçeyle ek rapor uyarınca davanın kısmen kabulüne karar verilmiştir. Genel kredi sözleşmesinden kaynaklanan borcun ödenmemesi üzerine hesabın kat edilerek sözleşmede belirtilen adrese tebligat yapılmış olması borçlunun temerrütü için yeterli olup, kefilin temerrütü için kat ihtarının tebliği gerekir. Mahkemece gerekçede yer verilen TTK'nın 7/1 maddesi uyarınca da, müteselsilen sorumlu olan kefile taahhüt veya ödemenin yapılmadığı veya yerine getirilmediği ihbar edilmeden temerrüt faizi yürütülemez. Ancak dosya kapsamına göre, davacı tarafından düzenlenen kat ihtarı asıl borçlu ile davalı kefile 03.07.2018 tarihinde tebliğ edilmiş, 7 günlük ödeme süresi verilmiş, davalı kefil ve asıl borçlu tarafından Bakırköy ... Noterliğinin 04.07.2018 tarihli ve ... sayılı cevabi ihtarnamesi ile itiraz edilmiştir.
 
@@ -151,6 +167,8 @@ Bu durumda somut olayda, davalı kefile kat ihtarı 03.07.2018'de tebliğ edildi
 HÜKÜM: Yukarıda açıklanan gerekçelerle; Davacı vekilinin istinaf başvurusunun HMK'nın 353.1.b.2 maddesi uyarınca kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2023/75 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872857400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı .... Şti'nin asıl borçlu davalıların müteselsil kefil sıfatıyla imzaladığı 16/07/2012 tarihli Genel Kredi Sözleşmesine istinaden dava dışı asıl borçlulara kullandırılan kredi alacağının tahsili için borçlulara keşide edilen Ankara 19. Noterliği'nin 22/10/2018 tarihli kat ihtarına rağmen ödenmediğini, borcun ödenmemesi üzerine davalı-borçlular aleyhine girişilen ilamsız icra takibine haksız olarak itiraz edildiğinden takibin durduğunu ileri sürerek itirazın iptali ile %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

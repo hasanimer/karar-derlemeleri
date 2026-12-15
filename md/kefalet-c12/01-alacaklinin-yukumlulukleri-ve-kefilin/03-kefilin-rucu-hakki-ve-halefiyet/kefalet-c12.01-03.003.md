@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2015/9652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136074000)
+
 Dava, tarımsal kredi sözleşmesi kefaletinden kaynaklanan alacağın tahsili için yapılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -31,6 +33,8 @@ Dava, tarımsal kredi sözleşmesi kefaletinden kaynaklanan alacağın tahsili i
 Somut olayda, davalı/borçlunun Ziraat Bankasından 133.000.000.-TL tarımsal kredi kullanarak 30 büyükbaş hayvan satın aldığı, davacının da kefil olduğu, kredi sözleşmesine aykırılık nedeniyle borcun davacı tarafından ödendiği, rücu amacıyla davalıya karşı yapılan icra takibine davalı tarafından itiraz edilmesi nedeniyle itirazın iptali davası açıldığı, taraflar arasındaki ilişkinin tarımsal kredi kefaletinden kaynaklandığı, davanın konusunun kefil olan ile asıl borçlu arasında olduğu, her ne kadar görevsizlik kararı veren mahkemeler arasında asliye hukuk mahkemesi bulunmamakta ise de, HMK'nın 114. maddesine göre görev hususu dava şartı olup, her aşamada re'sen gözetileceğinden, merci incelemesinde, doğru merciye davanın yönlendirilmesinin kamu düzeninden olduğu esasıyla, asıl borçlunun borcunu ödeyen kefilin asıl borçluya rücuundan olan iş bu dava asliye hukuk mahkemesinde görülmelidir.
 
 ## Yargıtay 19. HD 2015/7001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191555400)
 
 Davalılar vekili, asıl borçlu İbrahim' in kardeşi davalı ... vasıtasıyla bankaya ödenmek üzere 10.000-TL gönderdiğini, buna dair belgelerinin ise olmadığını, her bir kefilin sorumluluğunun ayrı olmasına rağmen icra takibinde bu ayrım yapılmadan borcun tamamı üzerinden talepte bulunulduğunu belirterek davanın reddini talep etmiştir.
 
@@ -43,6 +47,8 @@ Dava konusu icra takibine esas alacak, genel kredi sözleşmesi gereğince öden
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/4450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175733700)
 
 Davacı, davalının dava dışı bankadan kullanmış olduğu krediye kefil olduğunu, davalının kredinin taksitlerini ödemeyince dava dışı bankaya kefil sıfatıyla ödemeleri kendisinin yaptığını, davalının ise bu bedelleri kendisine geri ödemediğini, bu nedenle davalı aleyhine icra takibi yaptığını ancak davalının haksız şekilde takibe itiraz ettiğini ileri sürerek, haksız itirazın iptali ile takibin devamına, davalının %20 oranında icra inkâr tazminatına mahkûm edilmesine karar verilmesini istemiştir.
 
@@ -58,6 +64,8 @@ O halde davacının, BK. 496. maddesi hükümleri uyarınca kefalet ilişkisi ka
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/3064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/167701300)
 
 Davacı vekili, müvekkilinin ve davalının ...'nin ortaklarından olduğunu, ayrıca davalının bu şirketin sorumlu müdürü olduğunu, şirketin ...'ndan kredi aldığını ve bu krediye şirket ortakları olan müvekkilleri ile ...., ...'nun şahsi olarak kefil olduklarını, çekilen kredinin geri ödenmediğini, müvekkilinin borcun 28.206,00 TL'sini ödemeye mecbur kaldığını, davalının müteselsil sorumluluğundan ve şahsi kefilliğinden dolayı payı oranında sorumlu olduğunu, davalının tahsil için başlatılan icra takibine haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ve takibin devamını, %40 icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -75,6 +83,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, kararın davalı yararına BOZULMASINA
 
 ## Yargıtay 2. HD 2014/15706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/287383200)
+
 Davacı, “aile konutu” olarak özgülenen taşınmaz üzerine açık rızası alınmadan Türk Medeni Kanununun 194/1. maddesi hükmüne aykırı olarak tesis edilen ipoteğin iptalini istemiştir.
 
 …
@@ -87,6 +97,8 @@ Kefil eda ettiği şey nispetinde alacaklının haklarında, ona halef olur (eBK
 SONUÇ: Hukuk Usulü Muhakemeleri Kanununun 440/I-4. maddeci gereğince karar düzeltme talebinin yukarıda gösterilen sebeplerle KABULÜNE, Dairemizin 6.3.2014 tarihlî ve 2014/3251 esas, 2014/4913 karar sayılı onama kararının KALDIRILMASINA …
 
 ## Yargıtay 19. HD 2014/10019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107265500)
 
 Davacılar vekili, müvekkillerinin müşterek malik bulundukarı taşınmaz üzerinde dava dışı M. Orman Ürünleri İth.İhr.San.Tic.Ltd.Şti.nin kullandığı veya kullanacağı kredilerin teminatını teşkil etmek üzere banka lehine ipotek tesis edildiğini, yapılan kredi sözleşmesinde kredinin teminatı olarak ipoteğin yanında bankaca ayrıca dava dışı E. Orman Ürünleri Ltd.Şti. ve K.
 
@@ -104,6 +116,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA �
 
 ## Yargıtay 13. HD 2014/2337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102784700)
+
 Davacı, Ziraat Bankası Tarımsal Kredi Sözleşmesine kefil olması sebebi ile davalılar hakkında icra takibi başlattığını, davalıların hiçbir ödeme belgesine dayanmadan takibe haksız yere itiraz ettiklerini ileri sürerek, itirazın iptali ile takibin devamına, % 40 icra inkar tazminatının davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, takip sebebi davacının asıl borçlu M.. Y..'a olan kefaletinden kaynaklandığını, kendilerinin de davacı gibi kefil konumunda olmaları sebebi ile borcun tamamından değil, asıl borçlunun davacıya ödediği miktar düşüldükten sonra kalan miktarın kefil sayısına bölünmesi sonucu bulunan 250'şer TL dan sorumlu olduklarını savunarak davanın reddini dilemişlerdir.
@@ -116,6 +130,8 @@ SONUÇ: Yukarıda 1 ve 2 nolu bentte açıklanan nedenlerle temyiz olunan karar�
 
 ## Yargıtay 19. HD 2014/2152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107266200)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, davacının kefalet nedeniyle yaptığın ödemelerin, kredi sözleşmesindeki 3 kefilden biri olan davalıdan, 1/3'ünü talep edebileceği, davalının itirazının haksız olduğu, takipten önce davalının temerrüde düşürülmediği gerekçesiyle davalının takibe itirazının 56.665,00 TL asıl alacak yönünden iptaline, hüküm altına alınan alacağın %40'ı oranında icra inkar tazminatının davalıdan tahsil edilerek davacıya ödenmesine, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -126,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına 
 
 ## Yargıtay 19. HD 2013/19699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482274100)
+
 Davacı vekili, asıl davada toplam 39.545,29 TL'nin davalıdan rücuen tazmini isteminde bulunmuş, mahkemece 20.06.2012 gününde 37.500 TL.nin davalıdan tahsiline karar verilmiş, hükmün davacı vekilince temyiz edilmesi üzerine Dairemizce verilen onama kararına karşı davacı vekilince karar düzeltme talebinde bulunulmuştur.
 
 …
@@ -135,6 +153,8 @@ Yukarıdaki açıklamalar ışığında, mahkemece yapılacak iş, davacı yanı
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin asıl davaya yönelik karar düzeltme isteminin reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin birleşen davaya yönelik karar düzeltme isteminin kabulüne, (3) nolu bentte açıklanan nedenlerle davalı ...'nun asıl davaya yönelik karar düzeltme isteminin kabulü ile Dairemizin 15.07.2013 gün 2013/7918 Esas, 2013/12851 Karar sayılı onama kararının kaldırılmasına ve yerel mahkeme hükmünün BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/7227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524093600)
 
 Davacı vekili, müvekkilinin müflis şirketten toplam 20.623.761,08 TL alacağı bulunduğunu, söz konusu alacak ile ilgili davalı iflas idaresine yapılan başvurunun haksız olarak reddedildiğini ileri sürerek, müflis şirket iflas idaresi tarafından reddedilen toplam 20.623.761,08 TL tutarındaki alacağının iflas masasına kayıt ve kabulünü talep ve dava etmiştir.
 
@@ -158,15 +178,21 @@ SONUÇ: Yukarıda açıklanan nedenlerle, müflis davalı şirket iflas idaresi 
 
 ## Yargıtay 11. HD 2012/18063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065284800)
+
 Mülga 818 sayılı Borçlar Kanunu'nun 146/1 maddesine göre, "Borcun mahiyetinden hilafı istidlal olunmadıkça, müteselsil borçlulardan her biri alacaklıya yapılan tediyeden birbirine müsavi birer hisseyi üzerlerine almağa mecburdur. Hissesinden fazla tediyede bulunan, fazla ile diğerlerine rücu hakkını haizdir." Dava konusu olayda da, ihtiyati haciz kararının tarafları olan kefiller bankadan alınan kredi nedeniyle müşterek borçlu ve müteselsil kefil durumunda olduklarından, ihtiyati haciz talep edenin hissesinden fazla ödediği ve karşı tarafın hissesine isabet eden borç miktarı kadar ona rücu hakkı mevcut olup, mahkemece ihtiyati haciz talep edenin hissesine isabet eden borç miktarı üzerinden ihtiyati haczin devamına karar verilmesi gerekirken, az yukarıda belirtilen yasa hükmü gözardı edilerek kefilin kefile rücu edemeyeceğinden bahisle yazılı şekilde ihtiyati haczin itiraz eden kefil yönünden tümüyle kaldırılmasına karar verilmiş olması doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz talep eden vekilinin temyiz itirazlarının kabulü ile kararın anılan taraf yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/11325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806178600)
+
 Uyuşmazlığın kefilin kefile rücu isteminden kaynaklanmasına göre kararın temyiz incelemesi Dairemizin görevi dışında olup Yüksek 13.Hukuk Dairesinin görevi dahilindedir. Dava dosyası Yüksek 13.Hukuk Dairesinin görevsizlik kararı ile Dairemize geldiğinden görev uyuşmazlığının çözümlenmesi için dosyanın Hukuk Daireleri Başkanlar Kuruluna gönderilmesi gerekmektedir.
 
 ## Yargıtay 13. HD 2012/2830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628453700)
 
 Davacı, davalı ...'ın, dava dışı ... adındaki kişiye olan borcunu ödemediğinden, ....'a verilen borç senetlerinde kefil olması nedeni ile .... tarafından başlatılan icra dosyasındaki borcu kefil sıfatı ile ödediğini belirterek, ödediği bu bedellerin tahsili amacı ile başlatılan icra takibine yapılan haksız itirazın iptaline, takibin devamına ve % 40'tan az olmamak üzere inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -182,6 +208,8 @@ SONUÇ:Yukarıda açıklanan nedenle davalının nedenle kararın davalı yarar�
 
 ## Yargıtay 19. HD 2012/1682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810169900)
+
 Dava, Genel Kredi Sözleşmesinden kaynaklanan borcun kefil tarafından ödenmesinden dolayı asıl borçludan rücuan tahsili amacıyla yapılan takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -195,6 +223,8 @@ Dava, ödenen kefalet borcunun rücuan tahsiline ilişkin olup, kefil olan davac
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte gösterilen sebeple davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/14443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760731700)
 
 Davacı, dava dışı Bankadan kredi alması için davalının kredi borcuna kefil olduğunu, borcun ödenmemesi üzerine ilgili bankaya ödeme yaptığını,ödediği paranın tahsili için davalı aleyhine takipte bulunduğunu, davalının itirazı üzerine takibin durduğunu, davalı tarafından yapılan itirazın iptaline, inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -212,6 +242,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerden dolayı davalının tüm, dav
 
 ## Yargıtay 6. HD 2011/652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055321100)
+
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine itirazın iptali ve %40 tazminat isteğine ilişkindir.
 
 …
@@ -227,6 +259,8 @@ SONUÇ: Yukarıda (2) ve (3) No’lu bentte açıklanan nedenlerle hükmün BOZU
 …
 
 ## Yargıtay 13. HD 2009/11521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834343700)
 
 Davacı, davalının dava dışı Bankadan kredi alması için kefil olduğunu, borcun ödenmemesi üzerine banka tarafından aleyhine icrai takip yapıldığını, ilgili bankaya 15.000.TL ödeme yaptığını, davalı aleyhine alacağını tahsil ve kefaletten doğan rücu hakkını kullanarak Tekirdağ 1.İcra Müdürlüğü’nün ilgili dosyası ile takip yaptığını, davalının itirazı üzerine takibin durduğunu, davalı tarafından yapılan itirazın iptaline, inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -244,11 +278,15 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacının sair temyiz 
 
 ## Yargıtay 12. HD 2009/8423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68617900)
+
 Vakıflar Bankası ile alacaklı ve şikayetçiler arasında tanzim edilen kredi sözleşmesinin teminatı için aralarında ipotek tesis edildiği anlaşılmaktadır. İİK'nun 148 ve devamı maddelerine göre, ipoteğin paraya çevrilmesi yolu ile icra takibi yapma hakkı, kredi ve ipotek alacaklısı konumunda olan bankaya aittir. Sözü edilen banka, kredi alacağından doğan tüm haklarını temlik etmediği sürece, onun dışında başka bir kimse böyle bir takip yapamaz.Rücu belgesine dayanan alacaklının, diğer müteselsil kefillere hangi miktarda rücu edebileceği genel mahkemede yargılamayı zorunlu kılmaktadır. Diğer taraftan yapılan takip şekline yönelik şikayet de herhangi bir süreye tabi değildir. O halde mahkemece, şikayetin kabulü gerekirken hiç bir gerekçe gösterilmeden yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2009/6958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839091900)
 
 Davacı, davalı bankanın kredi kartı borcu nedeni ile aleyhine icra takibi yaptığını, 4822 sayılı yasa gereğince yaptığı müracaat ile belirlenen borcunu ödediğini ancak davalının önceki icra dosyası üzerinden yeniden borç çıkararak, takibe devam ettiğini ileri sürerek, borçlu olmadığının tesbiti ile fazla ödemenin istirdadına karar verilmesini istemiştir.
 
@@ -268,11 +306,15 @@ SONUÇ: 1.bentte açıklanan nedenlerle davacının sair temyiz itirazlarının 
 
 ## Yargıtay 12. HD 2008/5417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73134100)
+
 Takip dayanağı belge İİK.nun 68/1. maddesinde yazılı mücerret borç ikrarını içeren ve alacaklıya genel haciz yolu ile takip olanağı sağlayan nitelikte değildir. Sözleşmenin kefili olan alacaklının diğer borçlu ve kefillere rücu edip edemeyeceği veya ne miktarda rücu edebileceği hususları yargılamayı gerektirir. O halde, itirazın kaldırılması isteminin reddi yerine kabulü isabetsizdir.
 
 SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2007/10448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891616600)
 
 Davalı vekili, duruşma sırasında davanın reddi gerektiğini savunmuştur …
 
@@ -283,6 +325,8 @@ BK-499/1.maddesi uyarınca eğer alacaklıya olan borcu, borçlu yerine kefil ö
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2007/6597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72804600)
 
 Takip dosyasında borçlunun borcuna icra kefili olunarak borcun ödenmesi halinde icra kefilinin, borcunu ödediği borçluya karşı rücu edebilmesi, ancak genel hükümlere göre açılan dava sonucunda alınacak bir kararla mümkündür. Somut olayda ise icra kefilinin icra dosyasındaki borcu ödeme nedeni taraflar arasındaki 04.08.2004 tarihli protokole bağlandığı ileri sürülmüştür. İncelenen prototol içeriğinin nazara alınmasında dahi anlaşmazlığın çözümü yargılamaya muhteç olmakla mahkemece alacaklı isteminin reddine karar vermek gerekirken aksine düşüncelerle yazılı şekilde karar verilmesi isabetsizdir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2014/3750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88068700)
+
 Davalı savunmasında; dava konusu taşınmazın el değiştirme aşamalarından ve yargı safhalarından davacının haberdar olduğunu, bu nedenle de iyiniyetli kabul edilemeyeceğini, ödediği satış bedelinin geri alma sürecinin uzamasına kendisinin sebebiyet verdiğini, beyan ederek davanın reddine karar verilmesini talep etmiştir.
 
 Mahkemece; ödenen satış bedelinin dava tarihi itibariyle güncellenmiş değeri esas alınarak, davanın kabulüne ve 242.000 TL.'nin davalıdan tahsiline karar verilmiştir.
@@ -37,6 +39,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2012/23345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/494274900)
+
 Davalı vekili cevabında, 9.700 TL alındığını kabul ettiklerini beyan etmiştir.
 
 Mahkemece; bilirkişi raporu doğrultusunda denkleştirici adalet ilkesi gereğince 39,983 TL'nin ve davacının kandırılmış olma duygusu ile üzüntü duyduğundan bahisle 3.000 TL manevi tazminatın davalıdan tahsiline karar verilmiş, hükmü davalı vekili temyiz etmiştir.
@@ -47,6 +51,8 @@ Taraflar arasında düzenlenen 01/01/2002 tarihli harici sözleşme ile dava kon
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2012/23284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493685800)
 
 Davalı cevap dilekçesinde; dava konusu taşınmazı davacıya 3.000,00 TL'ye sattığını, davacının kendisine yalnızca 1.000,00 TL ödeme yaptığını; bakiye satış parasının ödenmemesi üzerine 2009 yılı Aralık ayında taşınmazı dava dışı 3. kişiye sattığını, davacının alacağının zamanaşımına uğradığını savunmuştur. Karşı dava dilekçesinde ise; davacının 1998 ile 2010 yılları arasında dava konusu taşınmazda oturduğunu, yakıt giderlerini ödemediğini, site yönetiminin haciz tehdidi nedeniyle davacıya ait yakıt giderlerini kendisinin ödemek zorunda kaldığını belirterek; ödediği 7.245,00 TL'nin 10.10.2008 tarihinden itibaren işleyen yasal faizi ile birlikte davacıdan tahsilini talep etmiştir.
 
@@ -60,6 +66,8 @@ Bilirkişi raporunda yalnızca davacının davalıya ödediği 1.000,00 TL'nin 0
 O halde mahkemece yapılması gereken iş; davalının (karşı davacının) ecrimisil talebini değerlendirerek; hasıl olacak sonuç dairesinde olumlu ya da olumsuz bir karar vermek olmalıdır.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz olup bu nedenlerle yerinde olan temyiz itirazlarının kabulü ile hükmün HUMK. nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2011/17031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760514000)
 
 Davacılar asıl ve birleşen davada, davalı ... Hazinesi adına kayıtlı bulunan ... parsel numaralı taşımazın 2400/2736 hissesini 6.2.1997 tarihinde 800.000.000 TL‘na (800 TL) satın alıp bedelini hisseleri oranında hazineye ödediklerini, taşınmazın bir kısmının orman arazisi olduğu gerekçesiyle Orman Genel Müdürlüğü’nün açtığı dava sonunda 47196 m2 nin orman vakfı ile hazine adına tescil edildiğini ileri sürerek, taşınmazın tapusunun iptaline dair kararın kesinleştiği tarih itibariyle iptal edilen kısmının davacıların hissesine düşen bölümünün bedelinden şimdilik 20.000 TL’nın tahsilini, birleşen davada ise 12.000 TL’nın tahsilini istemişlerdir.
 
@@ -76,6 +84,8 @@ Taşınmazın bulunduğu bölgede orman kadastrosunun 26.9.2002 tarihinde kesinl
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının tüm davacıların diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/1100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858557400)
 
 Taşınmaz malın üçüncü kişinin zaptı sebebiyle ödenen bedelinin yani iş bedeline mahsuben ödenen bedelinin kapsamının belirlenmesinde “denkleştirici adalet kurallarının” gözetilmesi gerekmektedir. O halde, davacının 1.349.652.000 TL. (1.349,65 YTL) ödeme tarihinden iadesinin istendiği icra takip tarihi olan 30.06.2004 tarihine kadar denkleştirici adalet ilkelerine göre “enflasyon, tüketici fiyat endeksi, altın ve döviz kurları ile işçi ve memur maaşlarındaki artışların ortalamaları alınarak” ulaştığı alım gücü uzman bilirkişi kuruluna inceleme yaptırılarak, gerekçeli ve denetime elverişli bilirkişi raporuyla saptanıp, taleple de bağlı kalınarak mahkemece belirlenecek bu miktara hükmedilmesi gerekir.
 
@@ -100,6 +110,8 @@ Dava, geçersiz taşınmaz satış sözleşmesi gereği verilen bono gereği men
 Dosya kapsamındaki bilgi ve belgelerden; taraflar arasında yapılan tapulu taşınmazın satışına ilişkin harici sözleşmenin resmi şekilde yapılmadığından geçersiz olduğundan, davalı ödenen parayı denkleştirici adalet ilkesine göre iade etmekle yükümlüdür. Denkleştirici adalet kuralı gereğince iadeye karar verilirken, satış bedeli olarak verilen paranın alım gücünün, ifanın imkansız hale geldiği tarihteki alım gücüne uyarlanması zorunluluğu bulunduğundan, satım bedelinin iade tarihindeki ulaştığı bedel belirlenirken Yargıtay'ın istikrar kazanmış uygulamasına göre ödenen paranın çeşitli ekonomik etkenler nedeniyle azalan alım gücünün enflasyon, tüketici eşya fiyat endeksi, altın, işçi ücretlerindeki artış ve döviz kurlarındaki artış ortalamaları gözönünde tutularak belirlenmesi gerektiği, bilirkişi raporunda da bu yönde hesaplama yapılmış olduğu anlaşılmasına göre mahkemece yazılı şekilde karar verilmesi isabetlidir.
 
 ## İstanbul BAM 17. HD 2025/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173645000)
 
 Davalı vekili cevap dilekçesinde; müvekkili kooperatifin 1991 tarihinde üzerinde bulunduğu gayrimenkulün o dönem ki sahipleri tarafından kurulduğunu, kooperatifin 4 blok olmak üzere 160 bağımsız bölümden oluştuğunu, uzun süre arsa sahipleri tarafından kooperatif yöneticiliği yapıldığını, akabinde arsa sahipleri tarafından kooperatifin kendilerine borçlandırılarak yönetimin kooperatif üyelerine terkedildiğini, eski arsa sahipleri lehine olan ipoteklerin terkini için bir kısım yargılamanın aleyhe sonuçlandığını, bir kısmının da halen devam ettiğini, müvekkili kooperatifin uzun süre sadece kağıt üzerinde yönetildiğini, olağan genel kurullarının dahi düzenli yapılmadığını ve tasfiye sürecine girdiğini, yeni yönetimin gayrimenkul üzerindeki ipotekler ile iskan alınması için yapılması gereken iş ve işlemlere ilişkin yaptığı çalışmada 2015 tarihi itibariyle üye başına ortalama 80.000,00 TL masraf çıkacağını öngördüğünü, sitenin kentsel dönüşüm çerçevesinde yenilenmesi halinde hem mülklerin değer kazanacağı, hem imar problemlerinin çözüleceği, hem de ipotek borçlarından kurtulma ihtimalinin olduğu düşüncesi ile üyelerin de onay vermesi üzerine bu çerçevede dava dışı ... firması ile anlaşma
 sağlandığını, bu safhaya kadar herhangi bir talebi olmayan davacının, inşaat şirketi tarafından projenin onaylatılmasını müteakip daha önceden site içinde kalan ve dükkan olarak bir değer ifade etmeyen bağımsız bölümüne karşılık yeni projede caddeye tam cepheli yeni iş yerlerinden birini talep ettiğini, bunun iyiniyetli olmadığını, ayrıca bu aşamaya kadar yapılan olağan ve olağanüstü toplantılarda davacının herhangi bir itirazı olmadığı gibi alınan kararların iptali yönelik bir başvurusunun da bulunmadığını, inşaat firması ile yapılan anlaşma uyarınca üyelerin daha büyük ve daha değerli bağımsız bölümlere sahip olacağını ve üyelerin ipoteklerden kaynaklı ödenmesi gereken yaklaşık 80.000,00 TL'den kurtarıldığını, yeni yönetimin oluşup kooperatif tasfiye halinden döndürüldükten sonra toplanan aidatlarda işyeri olması sebebiyle davacıdan daha yüksek bir aidat istenmediğini belirterek davanın reddine karar verilmesini savunmuştur.
@@ -138,6 +150,8 @@ Dava; adi yazılı şekilde akdedilen ofis satım sözleşmesine dayalı, davac�
 
 ## İstanbul BAM 45. HD 2024/208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008150300)
+
 Dava, kooperatif üyeliğinden kaynaklı üyeliğe isabet eden dairenin tapu iptal tescili, olmadığı takdirde muadil dairenin tescili, o da olmazsa dairenin rayiç bedeline yönelik alacak ve kira kaybından doğan tazminat istemine ilişkindir.
 
 …
@@ -167,5 +181,7 @@ Dava, sebepsiz zenginleşmeden kaynaklanan ödenen bedelin denkleştirici adalet
 Eldeki davada geçersiz sözleşme uyarınca ödenen bedelin ödeme tarihlerinden itibaren işleyecek faizi ile birlikte tahsili talep edildiğine göre; bu talebin sebepsiz zenginleşme hükümleri gereğince ve denkleştirici adalet ilkesinin esas alınması suretiyle tahsiline ilişkin olduğu kabul edilmelidir. (Emsal Yargıtay 3. HD'nin 24/12/2019 tarih, 2019/5630 esas 2019/10470 karar sayılı ilamı) Bu bakımdan mahkemece uzman hesap bilirkişinden rapor alınarak ödenen bedelin ödeme tarihlerinden davacı tarafından gönderilen ... tarihli ihtarname tarihine kadar denkleştirici adalet ilkesine göre ulaşacağı bedel belirlenmeli ve mahkemece belirlenen bedelin ihtarname tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilemesi gerekirken yazılı şekilde karar verilmesinin hatalıdır. (Emsal Yargıtay 3. Hukuk Dairesinin 2014/13611 E. 8597 K. Sayılı ilamı)
 
 ## İstanbul BAM 7. HD 2021/847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651589400)
 
 DAVANIN KONUSU: Dükkan Satım Sözleşmesinden Kaynaklanan Tapu İptali İle Tüm Takyidatlardan Ari Tescil, İpoteklerden Dolayı Borçlu Olmadığının Tespiti, İpoteklerin Ve Diğer Hacizlerin Terkini, Olmadığı Taktirde Ödenen Bedelin Denkleştirici Adalet İlkesi Gereğince Güncellenmiş Değerinin Tahsili …

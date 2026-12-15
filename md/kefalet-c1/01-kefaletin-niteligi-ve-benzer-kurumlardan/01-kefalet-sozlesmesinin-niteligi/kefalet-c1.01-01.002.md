@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145085800)
+
 Taraflar arasında imzalanan ticari amaçlı taşıt kredi ve rehin sözleşmesinde, davacının kredi tahsis onayı ile birlikte müşterinin satıcıdan satın aldığı ürün/hizmetin teslim veya temin edilmesi ile birlikte müşterinin nam ve hesabına yetkili satıcı ve dağıtıcıya kredinin ödenmesi suretiyle kullanılacağının 2.maddede belirtildiği, devamında, sözleşmenin tamamlanması ve bağlayıcılığının davacı tarafından kredinin onaylandığına ilişkin onay bildiriminin kredi sistemi üzerinden satıcıya iletilmesi ardından sözleşmenin kredi müşterisi tarafından imzalanması ve kredi tutarının yetkili satıcıya gönderilmesi ile başlayacağı, davacının kredi tahsis onayını verip vermemede tamamen serbest olduğunun belirtildiği, sözleşmenin 4.maddesinde; kredinin geri ödenmesi, muacceliyet ve temerrüt başlığı ile düzenlemenin yer aldığı, 7.maddede müşterek borçlu müteselsil kefil düzenlemesinin olduğu, söz konusu maddede sözleşmenin sonunda imzası bulunan kefil ve/veya kefillerin kredi müşterisinin bu sözleşme ile borçlandığı bütün meblağları davacıya karşı 1.maddede yazılı kefalet miktarına kadar müşterek borçlu müteselsil kefil olarak üstlenmeyi, kefalet miktarının ana paradan ayrıca bu sözleşmede ve geri
 ödeme planında öngörülen şekil ve oranda hesaplanacağı, akdi faizlerini, fon ve gider vergilerini her türlü masrafları, vekalet ücretini, temerrüt faizini de süresiz olarak kapsadığı hususlarına yer verilmiş olduğu tespit edilmiştir. Tarafların delillerini dosyaya ibrazı ile birlikte bilirkişi raporu alınmışıtr.
 
@@ -76,6 +78,8 @@ Eskişehir Asliye Ticaret Mahkemesinin, 13/10/2020 tarih, 2019/750 Esas - 2020/5
 
 ## İstanbul BAM 45. HD 2023/558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893400000)
+
 İİK'nin 23. maddesinde ifade edildiği gibi rehin: ipotek ve taşınır rehni tabirlerine giren bütün taşınır ve taşınmaz rehinlerini, ipotek: ipoteklere, ipotekli borç senetlerinin, irat senetlerini, eski hukuk hükümlerine göre tespit edilmiş taşınmaz rehin lerinin, taşınmaz mülkiyetinin, bazı taşınmazlar üzerindeki hususi imtiyazları ve taşınmaz eklenti üzerine rehin muamelelerini ifade eder. (bkz Mahmut Coşkun , Konkordato ve İflas Hukuku, s: 135) Alacaklı banka alacağını Kredi Garanti Fonu kefaleti ile kullandırdığı belirtilmekle mahkemece banka alacağının tamamının imtiyazlı olarak değerlendirilip değerlendirilmeyeceği hususunun da tartışılması gerekmektedir. 6098 sayılı TBK m 581. maddede kefalet sözleşmesi düzenlenmiştir.
 Maddede, kefalet Sözleşmesi, kefilin alacaklıya karşı, borçlunun borcunu ifa etmemesinin sonuçlarından kişisel olarak sorumlu olmayı üstlendiği sözleşme olarak tanımlanmıştır. 585. maddede adi kefalet düzenlenmiş, adi kefalette alacaklının borçluya başvurmadıkça kefili takip edemeyeceği ancak, istinai haller arasında, borçlu aleyhine yapılan takibin sonucunda kesin aciz belgesi alınması, borçlu aleyhine Türkiye’de takibin imkansız hale gelmesi veya önemli ölçüde güçleşmesi, borçlunun iflasına karar verilmesi ve borçluya konkordato mehli verilmiş olması sayılmıştır. Aynı yasanın 586. maddesinde ise iş bu yargılamada değerlendirilmesi gereken müteselsilen kefalete yer verilmiştir.
 TBK 586/1. fıkrada “Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir.Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçlüğü içinde olması gerekir “, 2.fıkrada, alacağın teslime bağlı taşınır rehni veya alacak rehni ile güvence altına alınmışsa, rehnin paraya çevrilmesinden önce kefile başvurulamayacağı, ancak alacağın rehnin paraya çevrilmesi yoluyla karşılanamayacağının önceden hakim tarafından belirlenmesi veya borçlunun İflas etmesi ya da konkordato mehli verilmesi halinde rehnin paraya çevrilmesinden önce de kefile başvurulabileceği belirtilmiştir.
@@ -88,6 +92,8 @@ TBK 586/1. fıkrada “Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Alacaklılardan ... vekilinin istinaf başvurusunun HMK 352/1-c bendi uyarınca USULDEN REDDİNE, diğer alacaklıların istinaf başvurusunun ise KABULÜNE, 2-İstanbul 3. Asliye Ticaret Mahkemesi'nin, 2018/881 Esas, 2021/22 Karar sayılı ve 22/01/2021 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2022/1289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805727900)
 
 Dava, asıl borçlu lehine düzenlenen teminat mektubunun tazmin edilmesi suretiyle oluşan nakdi alacağın kefillerden tahsili için başlatılan takibe itirazın iptali istemine ilişkindir.
 
@@ -104,6 +110,8 @@ Ancak, kefil ve kefillere, taahhüt veya ödemenin yapılmadığı veya yerine g
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 2. Asliye Ticaret Mahkemesi'nin 26/06/2019 tarih ve 2016/136 Esas - 2019/572 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/1484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586022100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, tüm dosya kapsamına göre; Tüzel kişi davacıların konkordatoyu bu şekliyle başarıya ulaştırmalarının mümkün bulunmadığı, diğer gerçek kişi davacıların ise borçlarının kefaletten kaynaklandığı, konkordato istemlerini ancak tüzel kişi davacıların borçlarını ödemeyle kendilerinin de borçlarının eda edilmiş sayılacağının belirtildiği, komiser raporunda vurgulandığı üzere, davacıların komiser heyetinin bilgisi dışında kötü niyetli olarak bazı girişimde bulundukları belirtildiğinden davacı tüzel kişilerin de borca batık olmamaları nedeniyle davanın reddine karar verilmesi gerektiği kanaatiyle davanın reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107430600)
+
 21/2 şerhli olarak aynı adrese tebliğe çıkartıldığı ve 13/10/2023 tarihinde muhtara teslim edildiği, usulsüz tebliğ nedeniyle davalı müvekkilinin davaya cevap veremediği, delil ve itirazlarını bildiremediği, hukuki dinlenilme hakkı kapsamında savunma hakkı tanınması gerekirken usulsüz tebliğler ile müvekkilinin bu hakkının ihlal edildiği, müvekkilinin dava dosyasından 06/09/2024 tarihinde haberdar olduğu ve yasal süre içerisinde istinaf yoluna başvurduğu,Esas yönünden ise ; müvekkilinin, ... ile davacı ... arasında imzalanan "elektrik enerjisi satış sözleşmesi" kefaletname bölümünde 02/09/2020 tarihinde müteselsil kefil olarak 240.987 TL den sorumlu olacağını taahhüt etmiş olduğu, TBK 589. maddesi gereği müvekkilinin toplam borçtan azami 240.987 TL den sorumlu olduğu,müvekkilinin sözleşme ile bağlı olduğu kefalet bedelini davacıya ödediğinden huzurdaki davanın konusuz kaldığı,bu sebeplerle kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , itirazın iptali talebine ilişkindir.Davalı ... yönünden ;
 Dosyadaki bilgi ve belgelere göre ; mahkemece dava dilekçesi,tensip zaptının davalı ...'in dava dilekçesinde belirtilen adresine tebliğe çıkarıldığı, bila tebliğ dönmesi üzerine bu adresin mernis adresi kabul edilerek T.K. 21/2 şerhli tebligat yapıldığı,ancak davalının UYAP sisteminden alınan mernis kaydına göre 20/12/2020 tarihinden bu yana ikamet ettiği adresinin... Beylikdüzü/İstanbul olduğu, dava dilekçesi ve tensip zaptı, bilirkişi raporu ve gerekçeli kararın davalı adına ... Beylikdüzü/ İstanbul adresine tebliğe çıkartılmış, tebligatların T.K. 21/2 şerhi ile muhtara tebliğ edilmiş olduğu, bu adrese hiç bir şekilde tebliğe çıkarılmadığı görülmüştür.Davalı -borçlu şirket yönünden ise , kamu düzeni yönünden yapılan inceleme sonucunda ; her ne karar bu davalıya Tebligat Kanunu 35. maddesi uyarınca tebligat yapılmış ise de ,şirketin tasfiye halinde olduğu sicil kaydından anlaşılmıştır.
 
@@ -43,6 +45,8 @@ Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102649900)
+
 Talep, itirazın iptali davası içinde İİK'nın 257 vd. maddeleri uyarınca ihtiyati hacze isteminin reddine dair verilen ara kararının istinafına ilişkindir. İlk derece mahkemesince ihtiyati haciz isteminin reddine dair verilen ara karara karşı davacı alacaklı vekili tarafından, yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülen istinaf başvuru nedenleri ve kamu düzenine aykırılık yönleriyle sınırlı olarak yapılmıştır. İİK'nın 257/1. maddesi gereğince rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir. Somut olayda; davacı banka ile dava dışı... Ticaret Ltd. Şti. arasında akdedilen genel kredi sözleşmesi bulunduğu ve davalının sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığının ileri sürülmüş ve dava dilekçesinin ekinde Ankara ... Noterliğinin bazı kat ihtarlarının sunulduğu görülmüştür.
 İlk derece mahkemesinin gerekçesinde faturadan söz edilmiş ise de, dava konusu uyuşmazlıkta fatura bulunmadığından, genel kredi sözleşmesi ile borcun ödenmesine ilişkin belgelerin ve kat ihtarının incelenerek sonuca gidilmesi gerekmektedir. İlk derece mahkemesince yaklaşık ispat bulunmadığı, kat ihtarının davalı kefile tebliğ edilmediği ve temerrütün oluşmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir. İİK'nın 68/b maddesinde, borçlu cari hesabı şeklinde işleyen krediler yönünden, kredi kurumunca borçlunun sözleşmede belirtilen adresine gönderilen ihtarla temerrüdün oluşacağı belirtilmiştir. Her ne kadar davalı, genel kredi sözleşmesinin borçlusu olmaması nedeniyle bu hüküm uygulanmayacak ise de, hesabın kat edilmesinin borçlunun temerrütünün başlaması için önemli olup, kat ihtarının kefile tebliğ edilmemesinin muacceliyetle ilgili bulunmamaktadır. Kefile yapılacak tebligat kefilin temerrütünün başlaması noktasında önem arz etmektedir. Somut olayda, genel kredi sözleşmesinden doğan borcun ödenmemesi üzerine borçlu şirket ile davalı müteselsil kefil aleyhine icra takibi başlatılmıştır.
 
@@ -55,6 +59,8 @@ KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6 maddesi uyarınc
 
 ## İstanbul BAM 14. HD 2024/1773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099658100)
+
 Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır.Genel kredi sözleşmesinden doğan borcun ödenmemesi üzerine, borçlu ve kefil aleyhine aleyhine başlatılan icra takibine itiraz edilmesi üzerine eldeki dava açılmıştır. Davacı ile borçlu şirket arasında 13.09.2017 tarihinde imzalanan 500.000,00 TL limitli genel kredi sözleşmesi, davalı tarafından aynı limitle sorumlu olmak üzere müteselsil kefil sıfatıyla imzalanmıştır. Sözleşmede el yazısıyla, sorumlu olacak azami miktar ve kefalet türünün yazılması nedeniyle sözleşmenin TBK'nın 583/1 maddesine göre geçerli olduğu anlaşılmaktadır. Borcun ödenmemesi üzerine bankaca keşide edilen 10.12.2019 tarihli ihtarla kredi hesabının 27.11.2019 tarihi itibariyle kat edildiği ve 544.762,12 TL nakdi alacak ile 6.090,00 TL gayri nakdi alacak bulunduğu belirtilerek, borcun tebliğden itibaren 24 saat içinde ödenmesi istenmiştir. Kat ihtarının 13.12.2019 tarihinde davalının çalışanına tebliğ edildiği ve ihtarla verilen sürenin sonunda temerrüdün oluştuğu anlaşılmıştır.
 TBK'nın 586. maddesine göre, kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir. Alacaklı banka tarafından borçlunun temerrüdü üzerine hesap kat edilerek ihtarname gönderilmiştir. Alacağın muaccel hale gelmesi için kredi hesabının kat edilmesi yeterli olup ayrıca hesabın katına ilişkin ihtarnamenin borçlu veya kefile tebliği zorunlu değildir. Borcun ödenmemesi üzerine bankaca keşide edilen kat ihtarının borçlu şirketin sözleşmede belirtilen adresine gönderildiği anlaşılmaktadır. Bu durumda, borçlu şirketin İİK'nın 68/b maddesi gereğince hesabın kat edildiği tarih itibariyle temerrüte düştüğü kabul edilmelidir.
 
@@ -66,6 +72,8 @@ Nitekim taraflar arasında düzenlenen sözleşmenin 22. maddesinde, " Müşteri
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekillerinin istinaf başvurusunun esastan reddine …
 
 ## Adana BAM 9. HD 2024/1772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082260200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili ...'nin takip tarihi itibariyle talep edilen miktar kadar borcunun olmadığını, banka tarafından tahsil olunan ödemeler düşülmeksizin takip başlattığını, talep edilen faizin fahiş olduğunu, faiz üzerinden gider vergisinin istenemeyeceğini belirterek yasal dayanaktan yoksun davanın reddine, kötü niyetli alacaklanın %20 den aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -93,6 +101,8 @@ Dosya kapsamındaki 13.05.2014 ve 18.08.2017 tarihli Genel Kredi Sözleşmelerin
 
 ## İstanbul BAM 13. HD 2024/882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037266900)
+
 15.04.2016 tarihinde 3.000.000 TL limitli genel kredi ve gayrinakdi kredi sözleşmesi imzalandığı, davalının da 3.000.000 TL limit ile müteselsil kefil olarak 15.05.2017 tarihinde 1.000.000 TL ilave limit ile toplam kefalet limitinin 4.000.000 TL' ye yükseltilmiş olduğu, davalının kefaletinin TBK. 583. maddesinde belirtilen şekil şartlarına uygun olduğundan kefalet limiti dahilinde sorumluluğu bulunduğu anlaşılmıştır. Temerrüt tarihi açısından yapılan değerlendirmede, davacı bankanın asıl borçlu ve kefile gönderilmiş Bakırköy ... Noterliği’nin 16.02.2018 tarih ... Yev. no.lu ihtarnamesi ile, dava dışı asıl borçlunun 28.02.2018 tarihinde temerrüde düştüğü ancak müteselsil kefile yapılan tebligatın bila ikmal iade edildiği anlaşılmıştır. İhtarın gönderildiği adres davalı tarafından genel kredi sözleşmesinde belirtilen adrestir. TBK'nın 117.maddesi gereğince kural olarak muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer. İİK'nın 68/b maddesi ile genel kredi sözleşmesinin asıl borçluları yönünden düzenleme yapılmıştır. Yasa maddesinde;
 “Borçlu cari hesap veya kısa, orta, uzun vadeli kredi şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi kullanan tarafın kredi sözleşmesinde belirttiği adresine, borçlu cari hesap sözleşmesinde belirtilen dönemleri veya kısa, orta, uzun vadeli kredi sözleşmelerinde yazılı faiz tahakkuk dönemlerini takip eden onbeş gün içinde bir hesap özetini noter aracılığı ile göndermek zorundadır. Sözleşmede gösterilen adresin değiştirilmesi, yurt içinde bir adresin noter aracılığıyla krediyi kullandıran tarafa bildirilmesi halinde sonuç doğurur; yeni adresin bu şekilde bildirilmemesi halinde hesap özetinin eski adrese ulaştığı tarih tebliğ tarihi sayılır” hükmü yer almaktadır. Kefil, kefalet ettikleri sözleşmelerden dolayı asıl borçlunun borcundan kefalet limiti kapsamında tüm feriler dahil olmak üzere ( temerrüt faizi, masraflar ) sorumludur. Bunun dışında kefil temerrüde düşürülmüş ise asıl borçtan kefalet limiti ve kendi temerrüdünün hukuki sonuçları ile de sorumludur. Kefil hakkında icra takibi yapılabilmesi için ayrıca kendisine temerrüt ihtarında bulunulmasına gerek yoktur.
 
@@ -119,6 +129,8 @@ Bu davalı yönünden delillerin tam olarak toplandığı dikkate alınarak kara
 
 ## İstanbul BAM 43. HD 2024/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048756000)
+
 …
 
 : Dava; genel kredi sözleşmesi kapsamında kullandırılan kredi alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır. İlk derece mahkemesince yukarıdaki gerekçelerle davanın kısmen kabulüne karar verilmiş, davalı ... tarafından istinaf kanun yoluna başvurulmuştur. Dava dışı temlik eden ... A.Ş tarafından davalı takip borçluları hakkında İstanbul ... İcra Müdürlüğü'nün ... esas sayılı takip dosyasında 151.078,08 TL Anapara, 12.291,38 TL İşlemiş Faiz, 614,57 TL BSMV olmak üzere toplam 163.984,03TL toplam alacak ile çek sorumluluk tutarı olan 13.180 TL'nin tahsili istemiyle 11.03.2013 tarihinde ilamsız takip başlatılmış, itiraz üzerine takip durmuştur.Temlik eden davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.İstinafa gelen uyuşmazlık temelde; davalının icra takibine konu kredi sözleşmesi nedeniyle borçlu olup olmadığı, bilirkişi raporunun davalıya tebliğ edilip edilmediği, icra inkar tazminatına hükmedilmesinin yerinde olup olmadığı noktalarındadır. İncelenen banka kayıtlarına göre dava dışı banka ile davalı ... San. Tic. Ltd Şti.
@@ -132,6 +144,8 @@ Dosyada taraf deliller toplandıktan sonra uzman bilirkişiden denetime elveriş
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davalı ...'nin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021189400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı ... ...
 

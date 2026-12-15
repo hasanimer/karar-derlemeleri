@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874638900)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkili ...
 
 …
@@ -43,6 +45,8 @@ Kooperatifler Kanunun 43. maddesinde yönetim kurulu veya ana sözleşmeyle bu h
 B)1-Davacılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/95 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861205700)
 
 …
 
@@ -68,6 +72,8 @@ K . veraset ilamı uyarınca 3/36 oranında 583,33 TL olduğu, sözü edilen bu 
 
 ## İstanbul BAM 15. HD 2022/1945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842628200)
+
 Yapı Kooperatifi ile şirketleri arasında imzalandığını, ilgili trafo merkezinin deplase edilmesi talebine istinaden imzalanan protokolde belirtilen deplase öncesi trafo merkezi için şirketleri lehine 99 yıllık kira şerhinin 18/07/1996 tarih, ... yevmiye numarası ile tescilli olduğunu, şirketlerine herhangi bir mali ve hukuki külfet getirilmeden tüm masrafların talep sahibi tarafından karşılanarak deplase işleminin talep sahibi tarafından gerçekleştirileceğinin belirtildiğini, imzalanan protokol hükümlerine göre tüm masrafların talep sahibi tarafından karşılanması gerektiğini, bu nedenle müvekkili şirkete husumet yöneltilemeyeceğini savunarak davanın reddine karar verilmesini istemiştir. Mahkemece 13/12/2021 tarihli kök rapor esas alınmak suretiyle, dava dışı ... Yapı Kooperatifi ile davalı arasında imzalanan 06/10/2016 onay tarihli protokol dikkate alındığında deplase işlem tutarından dava dışı ... Yapı Kooperatifi'nin sorumlu olduğu, davacının dava konusu alacağı davalıdan talep edilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
 Davacı vekili istinaf dilekçesiyle, bilirkişi raporunun tekrarı ile hüküm kurulmasının gerekçeli karar hakkının ihlali niteliğinde olduğunu, mahkemece, ... Dağıtım Tesislerinin Deplase/İptaline İlişkin Uygulanacak Usul ve Esaslar Yönetmeliği'nin 6/c maddebi hükmüne göre değerlendirme yapan bilirkişi raporuna karşı, 6/b madde hükmünün uygulanması gerektiği yönündeki itirazlarının dikkate alınmadan ve uyuşmazlığın çözümü için neden 6/b madde hükmü yerine 6/c madde hükmünün uygulanması gerektiği hususunun yeterince açıklanmadığını ve bilirkişi raporu tekrar edilerek gerekçeli karar yazıldığını, ekli kat karşılığı inşaat sözleşmesinin 1.9. ve 6.6 maddeleri gereğince müvekkili yüklenicinin arsa sahibi ... Konutlar Kooperatifi'ne ait arazi üzerinde tüm idari izin ve masraflar kendisine ait olmak üzere kentsel dönüşüm kapsamında yeniden bina inşa etmeyi taahhüt ettiğini, sözleşme ve ekli vekaletnamede de görüleceği üzere müvekkilinin yetkilisi sıfatını haiz olan ... Tic. Ltd. Şti ve ... İnş.
 
@@ -81,6 +87,8 @@ Dağıtım Tesislerinin Deplase/İptaline İlişkin Uygulanacak Usul ve Esaslar 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davacı vekilinin istinaf talebinin KISMEN KABULÜNE,2-İstanbul 21. Asliye Ticaret Mahkemesi'nin 17/06/2022 tarih ve 2021/97 Esas, 2022/462 Karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/1894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830308300)
 
 Davacı vekilinin dava dilekçesinde özetle;
 Kocaeli İli Kartepe İlçesinde faaliyet gösteren S.S Eksi Eşme Yeni Eşme Tarımsal Kalkınma Kooperatifi'nin 1163 sayılı Kooperatifler Kanunu kapsamında 24/12/2010 tarih ve bakanlığın 37778 sayılı oluru ile kurulduğunu, yapılan inceleme sonucunda kooperatifin genel kurul toplantılarındı 20/07/2015 yılından bu yana yapmadığından kanuni organlarını teşekkül ettiremediğini, kooperatifin kapatılmasını talep eden dilekçenin kooperatif yönetim kurulu üyeleri tarafından Kocaeli İl Gıda Tarım ve Hayvancılık Müdürlüğü'ne sunulduğunu, kooperatifin artık amacına ulaşma imkanının bulunmadığının tespit edildiğini, kooperatif mal varlığının paraya çevrilmesi, alacaklarının tahsil edilip borçların ödenmesi, geriye bir miktar artarsa bu miktarın tasfiye bakiyesi dağıtımı hükümlerince dağıtılması, ortaklık kaydının sicilden terkin ettirilmesi için gereken işlemlerin yapılması, kooperatifin tüzel kişiliğinin sona erdirilebilmesi adına yapılması gerekli işlemler için tasfiye heyeti atanmasını talep etmeleri zaruretinin hasıl olduğunu, mahkeme tarafından yönetim kurulu üyelerinden tasfiye memuru atanmasını, atanamaması durumunda mahkemece resen tasfiye memuru atanmasını belirterek mahkeme tarafından
@@ -110,6 +118,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 45. HD 2022/1545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854356000)
+
 Konut Yapı Kooperatifine bu konuda dilekçe vermemesi nedeni ile halihazırda tapusu verilmeyen kooperatif hissesinin müvekkil adına tescili, tescile karar verilmediği takdirde, kooperatife ödenen tüm bedeller dikkate alınarak ödenen bu bedelin güncellenerek, güncellenen bu hali ile bu bedelin reeskont faizi ile birlikte müvekkile iadesine karar verilmesini talep ettiklerini belirterek, haricen satışı yapılan Çatalca İlçesi ... Köyü ... Pafta, ... ada, ... parsel de kayıtlı ... Konut Yapı Kooperatifi 5 nolu villaya ait ortaklık senedinin iptaline ile ortaklık senedinin müvekkile devrini, dava konusu ortaklık hissesinin 3 kişilere devrinin önlenmesi için tedbir kararı verilmesini, ortaklık senedenin devrine karar verilmediği takdirde müvekkilin ödediği 690.158.57 TL güncellenerek bu bedellerin ödeme tarihlerinden reeskont faizi ile tahsilini talep ve dava etmiştir. Mahkemenin 07/07/2022 tarihli ara kararı ile; talep eden vekilinin ihtiyati tedbir talebinin kabulü ile, Çatalca İlçesi ... Köyü ... Pafta, ... ada, ... parsel de kayıtlı ...
 Yapı Kooperatifi 5 nolu villaya ait kooperatif ortaklık senedinin 3.kişilere devredilmesinin önlenmesi yönünden dava değeri olarak bildirilen bedelin % 15 oranında 103.523,79 TL teminatın yatırılması şartıyla HMK 389 maddesi uyarınca ihtiyati tedbir konulmasına karar verilmiştir. Davalı vekilince verilen ihtiyati tedbir kararına itiraz edilmiş olup mahkemenin 20/09/2022 tarihli ara kararı ile " Davacı beyanlarına göre davalının 09/03/2010 tarihinde dava konusu kooperatifteki hisseyi satmaya karar verdiği iddiasında bulunulduğu, bu hususta taraflar arasında aynı tarihli Kooperatif Hisse Devir Sözleşmesi yapıldığı, sözleşmede davalının devir bedelini nakden ve tamamen aldığının belirtildiği, her ne kadar davalı tarafın imzası yok ise de sözleşme tarihinden sonraki kooperatife yapılan ödemelere ilişkin sunulan banka dekont suretleri sunulduğu anlaşılmakla; HMK 389. Madde kapsamında halen davalı uhdesinde bulunan Çatalca İlçesi ... Köyü ... Pafta, ... ada, ... parsel de kayıtlı ...
 
@@ -137,6 +147,8 @@ TTK nun geçici 7. Maddesinin 1. Fıkrasında anonim ve limited şirketler ile k
 
 ## İzmir BAM 20. HD 2022/1454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810618100)
+
 Davacı vekili dava dilekçesinde özetle; İzmir 2. Asliye Ticaret Mahkemesi’nin 2014/1670 Esas 2015/388 K. sayılı 14.04.2015 tarihli kararı ile dava konusu ... Kooperatifinin Kuşadası 3.
 
 …
@@ -155,6 +167,8 @@ Bu durumda; mahkemece hakkında açılmış dava varken terkin işlemi yapılmas
 
 ## Kayseri BAM 6. HD 2022/1120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762915300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "...genel kurul tarihi itibariyle kooperatif üyesi olan davalı yönünden 21/06/2015 tarihli genel kurul kararları bağlayıcıdır ve davalının uyması gerekmektedir.
 
 …
@@ -170,6 +184,8 @@ Hukuk Dairesi 2016/6738 Esas 2019/4723 Karar) Bu durumda ilk derece mahkemesince
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 22/02/2022 tarih ve 2021/237 E. - 2022/159 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813653800)
 
 Dava; kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 

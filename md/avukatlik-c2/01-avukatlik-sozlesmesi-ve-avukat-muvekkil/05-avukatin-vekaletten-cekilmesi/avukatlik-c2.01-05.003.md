@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2021/3731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686724100)
+
 Mahkemece, bozmaya uyularak yapılan yargılamada toplanan delillere göre; davanın kabulü ile, davalı borçlu ...'in diğer davalılar lehine yaptığı Savaştepe Sulh Hukuk Mahkemesinin 2014/240-314 Esas- Karar sayılı muris babası ...'in mirasının reddine ilişkin tasarrufunun İstanbul 31. İcra Müdürlüğünün 2014/21620 sayılı takip dosyasındaki alacak ve eklentileriyle sınırlı olarak iptaline,İzmir, Konak, ...
 
 …
@@ -38,17 +40,25 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar ... ve ...�
 
 ## Yargıtay 15. HD 2021/3143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671291700)
+
 Bu durumda; Av. ....n vekillikten çekilme istifa ve azil durumu olup olmadığının araştırılması, yok ise 7201 sayılı Tebligat Kanunu'nun 11. maddesi uyarınca vekil ile temsil olunan işlerde vekile tebliğin zorunlu olduğu, bu sebeple onama ilamının ve davacıların karar düzeltme dilekçesinin vekili ...'a tebliğe yapılması gerekirken asıl'a yapılması usulsüz olduğundan, onama ilamı ile davacıların karar düzeltme dilekçesinin adı geçen vekile tebliği yapılarak karar düzeltme süresinin dolmasının beklenilmesi, karar düzeltme talep edildiği takdirde gerekli işlemler yapılarak dosyanın Dairemize gönderilmesi gerekmektedir.
 
 ## Yargıtay 1. HD 2021/2124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655586400)
 
 Eldeki davada davalılardan ...’ın Avukat ... tarafından temsil edildiğine dair vekaletnamenin dosyaya sunulduğu, adı geçen avukatın azline ya da vekillikten çekilmesine ilişkin herhangi bir bilgiye rastlanılmadığı, gerekçeli kararın davalı asile tebliğ edildiği, 7201 Sayılı Tebligat Kanunu 11. maddesinde “vekil vasıtasıyla takip edilen işlerde tebligatın vekile yapılacağı” şeklinde düzenlemeye yer verilmiş olması karşısında gerekçeli kararın davalı vekiline usulüne uygun şekilde tebliği ile yasal sürenin beklenilmesi, …
 
 ## Yargıtay 8. HD 2020/1465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589066300)
+
 Gerekçeli karar, alacaklı ...’na tebliğ edilmiştir. Ne var ki, HMK'nin 73, 81, 82, 83, Avukatlık Kanunu'nun 41., Tebligat Kanunu'nun 11. maddeleri gereğince vekil ile takip edilen işlerde tebligat vekile yapılır. İstihkak davaları, icra takip dosyaları ile sıkı şekilde ilişkili davalardan olduğundan, gerekçeli kararın davalı alacaklının takip dosyasını takip eden vekile tebliğ edilmesi gerekirken, davalı asile tebliğ edilmesi hatalı olmuştur.
 
 ## Yargıtay 8. HD 2019/10825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564902200)
 
 Davacı vekili Av. ...’ın, Av. ...’i yetki belgesi ile yetkili kıldığı, yargılama sırasında Av. ...’in yetkisinden istifa ettiğine dair 7.1.2014 tarihli dilekçe sunduğu görülmekle birlikte, davacı vekili Av. ...’ın istifasına dair dosyada herhangi bir dilekçe bulunmamaktadır. Bununla birlikte, davacı asil 4.11.2013 tarihli dilekçesi ile diğer avukatlarının azledildiğini ya da istifa ettiğini bildirerek Av. ...’ın vekili olarak kaydını talep etmiş, Av. ... ise 11.12.2014 tarihli dilekçesi ile davacının işlerini takip etmediğini, vekaletnamesi olmadığını belirterek tensip tutanağını iade etmiştir. Bununla birlikte Av. ...
 
@@ -57,6 +67,8 @@ Davacı vekili Av. ...’ın, Av. ...’i yetki belgesi ile yetkili kıldığı,
 7201 Sayılı Tebligat Kanunu'nun 11, Avukatlık Kanunu'nun 41. maddesi gereğince vekil ile takip edilen işlerde tebligatın vekile yapılması zorunludur. Ancak dosyada vekaletnamesi bulunan ve istifa dilekçesi de yer almayan Av. ... adına çıkartılmış bir tebligat parçası olmadığı halde, dosyada vekaletnamesi bulunmayan Av. ... adına gerekçeli karar ve muhtıranın tebliğ edildiği, bununla birlikte davacı asile de gerekçeli karar ve temyiz başvurusunun tamamlanmasına ilişkin tebligat parçası tebliğ edildiği görülmüştür. Bunun yanında, Av. ...’ın istifası ile ilgili dilekçesinin davacı asile tebliğ edildiğine ilişkin bir tebligat parçası da bulunmamaktadır.
 
 ## Yargıtay 8. HD 2019/10649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648043200)
 
 Davacı alacaklı 01.08.2008 başlangıç tarihli yazılı kira akdine dayanarak 25.12.2015 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile aylık 4.000,00 USD’den 2015 yılı Temmuz ayından Aralık ayına kadarki 6 aylık 24.000,00 USD kira alacağının faiziyle tahsilini talep etmiş, ödeme emri davalı borçluya 29.12.2015 tarihinde tebliğ edilmiştir. Davalı borçlu şirket vekili 05.01.2016 tarihli itiraz dilekçesinde, takibi başlatan ...’nın murisi ... ile ... Turizm San ve Tic.
 
@@ -74,6 +86,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan Bölge Adliye Mahkemesi k
 
 ## Yargıtay 13. HD 2019/7155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514351600)
+
 Davacı; davalı avukata, hakkında işe iade davası açıp takip etmesi konusunda vekaletname verdiğini, davalı avukatın açtığı işe iade istemli tespit davası neticesinde lehine karar verildiğini, davalı avukatın da iş mahkemesinin tazminata konu kararını 14/05/2009 tarihinde tebliğ aldığını ve tarafların temyiz etmemesi sonucu kararın kesinleştiğini, ancak kesinleşmeden itibaren 10 günlük süre içerisinde işe başlatılması başvurusu davalıca gerçekleştirilmediğinden, işverence yapılan fesih geçerlilik kazanmış olup, işe iade, iş güvencesi tazminatı ve boşta geçen süre ücreti ile birlikte iş mahkemesince takdir edilen 8 aylık maaş karşılığının alınamadığını, tüm bu ihmallerden dolayı davalı avukatın azledildiğini, davalının kusurlu davranışları sonucu taraflarınca alınamayan 1.000,00 TL tazminatın dava tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmesini istemiştir.
 
 Davalı, davacı adına açmış olduğu işe iade davasını bitirmekle başka bir işlemin kalmadığını davacıya izah ettiğini, davacının; iş mahkemesi kararını bilgisi olmadan davalıya tebliğe çıkardığını ve 14/05/2009 tarihinde tebliğ edildiğini, bu süre zarfında davacının tarafına bilgi vermediğini, ayrıca davacının İş Mahkemesi dosyasına 25/05/2009 tarihinde tarafına bilgi vermeden Av. ... ve Av. ...yı vekil tayin ettiğini, tüm hukuki işlemleri usulüne uygun şekilde yerine getirmiş olduğu için tarafına herhangi bir şekilde avukatlık mesleği ile ilgili bir kusur atfedilemeyeceğini, davanın reddinine karar verilmesi gerektiğini savunmuştur.
@@ -88,6 +102,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2019/6426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546125000)
+
 Davacı, Kurum tarafından gönderilen ödeme emirlerinin iptaline, borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -100,9 +116,13 @@ Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuks
 
 ## Yargıtay 20. HD 2019/5148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537411900)
+
 1136 sayılı Avukatlık Kanunun 41. maddesine göre “Belli bir işi takipten veya savunmadan isteği ile çekilen avukatın o işe ait vekalet görevi, durumu müvekkiline tebliğinden itibaren onbeş gün süre ile devam eder” hükmü gereğince, davalı vekili temyiz süresinin son günü mahkemeye vekillikten çekilme dilekçesi vermiş ise de, bu tarihte vekalet görevi sona ermediğinden ve HUMK'nın 437. maddesi hükmünde öngörülen 8 günlük temyiz süresi geçmiş bulunduğundan, 01.06.1990 gün ve 1989/3 E. - 1990/4 K.
 
 ## Yargıtay 13. HD 2019/2972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513364400)
 
 Davacı avukat, davalı ile eşinin boşanma davasını takip etmek üzere vekil tayin edildiğini, davalının eşi tarafından ... 1. Aile Mahkemesi'nde açılan 2003/2102 Esas sayılı boşanma davasında davalıyı temsil ettiğini ve ...
 
@@ -122,9 +142,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 19. HD 2019/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492798200)
+
 Avukatlık Kanunu'nun 41/1 maddesi “Belli bir işi takipten veya savunmadan isteği ile çekilen avukatın o işe ait vekalet görevi, durumu müvekkiline tebliğinden itibaren onbeş gün süre ile devam eder.” şeklindedir. 6100 sayılı H.M.K.’nın 82/1 maddesi “İstifa eden vekilin vekalet görevi, istifanın müvekkiline tebliğinden itibaren iki hafta süreyle devam eder” şeklindedir. Buna göre somut olay incelendiğinde davacı ... ... A.Ş. vekili 09/05/2016 tarihinde vekillikten çekildiğini bildirmiş, ancak bu bildirim müvekkiline tebliğ edilmeden, Dairemizin bozma kararı bu vekile 15/06/2017 tarihinde tebliğ edilmiştir. Bu itibarla Dairemizin kararının tebliğ tarihinde davacı vekili görevli olduğundan karar düzeltme süresi başlamış ve 30/06/2017 tarihinde sona ermiştir. Davalının diğer vekilinin karar düzeltme süresinin bitiminden sonra 07/07/2017 tarihinde yaptığı karar düzeltme talebinin süre yönünden reddi gerekir.
 
 ## Yargıtay 13. HD 2019/885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490385600)
 
 Davacı, davalı ile 11/08/2014 tarihli genel avukatlık sözleşmesi imzaladığını, sözleşme kapsamında; ... 9. İcra Müdürlüğünün 2012/17060 esas Sayılı dosyasıyla ilamsız icra takibi başlattığını, takibe itiraz edilmesi üzerine ...
 
@@ -145,15 +169,21 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan hükmün B
 
 ## Yargıtay 12. HD 2018/14282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471933600)
+
 Tebligat Kanunu 11. maddesi gereğince vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. HMK 73. maddesinde, vekil hüküm kesinleşinceye kadar davanın takibi için gereken bütün işlemleri yapar. HMK 76. maddesinde; "Avukat açtığı veya takip ettiği dava ve işlerde noter tarafından onaylanan ya da düzenlenen vekaletname aslını veya avukat tarafından onaylanan aslına uygun örneğini dava yahut takip dosyasına konulmak üzere ibraz etmek zorundadır." Aynı Kanunun 81. maddesinde, vekilin azli veya istifasının, mahkeme ve karşı taraf bakımından hüküm ifade edebilmesi için, bu konudaki beyanın dilekçeyle bildirilmesi veya tutanağa geçirilmesi gerektiği, Avukatlık Kanununun 41. maddesinde; "belli bir işi takipten veya savunmadan isteği ile çekilen avukatın o işe ait vekalet görevi durumu müvekkiline tebliğinden itibaren 15 gün süre ile devam eder" hükümleri bulunmaktadır.
 
 ## Yargıtay 12. HD 2018/12714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464472000)
 
 7201 sayılı Tebligat Kanunu'nun 11, HMK'nin 73, 81, 82, 83, Avukatlık Kanunu'nun 41. maddeleri uyarınca, vekille takip edilen işlerde tebligatın vekile yapılması gerekir. Vekil varken asile tebligat yapılması halinde asile yapılan tebligat tarihi hak düşürücü sürenin başlangıcında esas alınamaz.Somut olayda; Alacaklı vekili, 05.11.2013 havale tarihli cevap dilekçesinde şikayetin yasal süresinde yapılmadığını savunmuştur.Takip dosyasının incelenmesinde, İİK'nin 103. maddesi kapsamında gönderilen davetiyenin ve kıymet takdir raporunun borçlu vekili Av. ...'a 02.08.2013 tarihinde tebliğ edildiği ancak borçlu vekilince icra dosyasına sunulan 15.08.2013 tarihli dilekçe ile “dayanak ilamda borçlu vekili olduğu ancak borçluyu her dosyada temsil etmek zorunluluğu bulunmadığı” açıklaması ile tebligatı iade ederek İİK'nin 103. maddeye ilişkin davetiyenin borçlu asile tebliğ edilmesini talep ettiği, bunun üzerine borçluya 17.09.2013 tarihinde tebliğ edilen İİK 103 davetiyesi tebliğinden sonra borçlu asilin 23.09.2013 tarihinde meskeniyet iddiası ile icra mahkemesine başvurduğu anlaşılmıştır.Takibe dayanak ilamda, borçlunun vekille temsil edildiği görülmektedir.
 İcra emri tebligatının borçlu vekili Av. ... adına tebliğe çıkarıldığı ve 02.08.2013 tarihinde vekile tebliğ edildiği, ... 1. İcra Hukuk Mahkemesi'nin 2011/705 E. sayılı dosyasında şikayete konu takip dosyasına ilişkin olarak yapılan faize itirazda borçlunun aynı vekille temsil edildiği anlaşılmaktadır.Taraflardan birinin vekilini azletmesi halinde bu istifa veya azil dosyaya ulaşıp karşı tarafa bildirilmedikçe karşı taraf için hüküm ifade etmez. Bu nedenle azil veya istifa karşı tarafa bildirilinceye kadar tebligat vekile yapılır ve bu tebligat ile süreler işlemeye başlar. (Prof. Dr. Baki Kuru, Hukuk Usulü Muhakemeleri Kanunu, C.5.S 5540). Borçlu vekilince icra dosyasına sunulan 15.08.2013 tarihli dilekçenin azil ya da istifa niteliği yoktur. Asile yapılan tebligat hak düşürücü sürenin başlangıcında esas alınamaz.Bu durumda, 02.08.2013 tarihinde borçlu vekiline tebliğ edilen İİK 103 davetiyesi tebliğ tarihine göre şikayetin yasal süresinde yapılmadığı anlaşılmakla, şikayetin süreden reddi gerekirken ilk derece mahkemesince şikayet başka bir gerekçeyle reddedilmiş olup, karar sonucu itibariyle doğru olmakla beraber bu kararın Yargıtay 8.
 Hukuk Dairesi'nin 21.03.2016 tarih 2014/24150 E., 2016/5166 K. sayılı ilamı ile eksik inceleme sebebiyle bozulması maddi hataya müstenit olup, kamu düzenine ilişkin olması nedeniyle belirtilen bu hususun re’sen gözetilmesi gerektiği dikkate alındığında, bozmaya uyulmuş olması taraflar lehine usuli kazanılmış hak oluşturmayacağı gibi kararın şikayet eden tarafından temyiz edilmesi halinde dahi aleyhe bozma ilkesi de nazara alınamaz (Hukuk Genel Kurulu’nun 06.10.2004 tarih ve 2004/1 - 433 sayılı kararında benimsendiği gibi).O halde mahkemece, yukarıda açıklanan doğrultuda şikayetin 7 günlük yasal süre aşımından reddi gerekirken işin esası incelenerek yazılı şekilde hüküm tesisi isabetsizdir.SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428.
 
 ## Yargıtay 3. HD 2018/11230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453041500)
 
 HMK.nın 73. (HUMK m. 72), Avukatlık Kanunu'nun 41. ve 7201 Sayılı Tebligat Kanunu'nun 11. maddesi gereğince vekil ile takip edilen işlerde tebligatın vekile yapılması zorunludur. Davalılardan ... ile ... vekili Av.... 'ın dosyaya vekaletname sunmasına rağmen gerekçeli karar evrakının davalı asillere tebliğ edildiği anlaşılmaktadır.
 
@@ -162,6 +192,8 @@ HMK.nın 73. (HUMK m. 72), Avukatlık Kanunu'nun 41. ve 7201 Sayılı Tebligat K
 Dava konusu ... 15.Noterliğinin 03.11.1976 tarih ve 39615 yevmiye no’lu vasiyetnamesinin açılma dosyasının ve dava konusu vasiyetnamenin iptaline ilişkin ... 2. Asliye Hukuk Mahkemesinin 1996/47 esas 1998/585 karar sayılı dosyasının kesinleşme şerhlerine de dosyada rastlanılamamıştır.
 
 ## Yargıtay 13. HD 2018/8173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465794800)
 
 Davacı, davalı şirket ve yöneticisine avukat olarak hizmet ettiğini, ücretlerinin ödenmemesi nedeniyle haklı olarak istifa ettiğini, sözleşmenin 1.ve 2. maddesinde ücretin hesaplanmasına ve dosya bazında kararlaştırılan vekalet ücretlerine ilişkin hüküm olduğunu, ancak davalıların sorumlu oldukları vekalet ücretlerini ve masrafları ödemediklerini, bu nedenle ... ... 11. İcra Müdürlüğü’nün 2013/18320 E. sayılı dosyasında icra takibi yaptığını, davalıların itiraz ettiklerini belirterek itirazın iptaline, takibin devamına, ve ayrıca davalıların ...
 
@@ -188,6 +220,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ve davalıların sair
 
 ## Yargıtay 13. HD 2018/7283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433818600)
+
 Davacı, davalının kiracısını tahliye edilmesi için davalı ile 2.500,00 TL ücret karşılığı uzlaştıklarını, davalının kiracısı aleyhine ...
 
 …
@@ -209,9 +243,13 @@ SONUÇ: Yukarıda açıklanan 1. bent gereği temyiz olunan kararın davacı yar
 
 ## Yargıtay 16. HD 2018/5375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467837300)
+
 Yine gerekçeli kararın davacılardan...,...ve ... (Kaçık)'a tebliğ edildiğine ilişkin tebligat belgeleri dosyada mevcut ise de, dosya arasında bulunan vekaletnameler uyarınca bu davacıların davada Av.... tarafından temsil edildikleri, adı geçen davacılar vekilinin vekillikten çekildiğine veya azledildiğine dair dosyada belge bulunmadığı anlaşılmakla, vekille temsil edilen işlerde tebligatın vekile yapılması zorunlu olduğu halde gerekçeli kararın davacı asillere tebliğ edilmesi usul ve yasaya uygun olmayıp, yapılan tebligatlar usulsüzdür. Bu neden öncelikle adı geçen vekilin vekillikten çekildiğine ya da azledildiğine ilişkin bir bilgi veya belge var ise bunun dosyasına konulması; yok ise gerekçeli kararın 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde adı geçen vekile tebliği ile temyiz süresinin beklenmesi, …
 
 ## Yargıtay 3. HD 2017/15680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/381201900)
 
 Mahkemece; davanın kısmen kabulüne, davalının ... 2.
 
@@ -225,6 +263,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. m
 
 ## Yargıtay 8. HD 2017/15057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/384299200)
+
 Mahkemece, vekil vasıtası ile takip edilen işlemlerde tebligatın mutlaka vekile yapılacağı, icra emrinin yalnız borçlunun kendisine tebliğ edilmesi ile ilamlı icra takibinin kesinleşmiş sayılmayacağı, somut olayda icra emri vekil yerine asile tebliğ edildiğinden şikayetin kabulüne, ... 34.
 
 …
@@ -234,6 +274,8 @@ HMK'nun 73, 81, 82, 83 Avukatlık Kanunu'nun 41., Tebligat Kanunu'nun 11. maddel
 SONUÇ: Yukarıda açıklanan nedenlerle, borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİKnun 366. ve 6100 sayılı HMKnun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMKnun 428. maddesi uyarınca BOZULMASINA; taraflarca İİKnun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde geri verilmesine 13.11.2017 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 8. HD 2017/11133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/368265600)
 
 Davacı ... vekili, dava dilekçesinde belirtilen taşınmaz nedeniyle mal rejiminin tasfiyesi ile alacak isteğinde bulunmuştur.
 

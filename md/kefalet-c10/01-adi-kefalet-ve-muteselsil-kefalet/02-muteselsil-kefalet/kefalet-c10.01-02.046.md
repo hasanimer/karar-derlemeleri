@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2020/269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575270000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, dosyaya fatura suretleri dışında belge sunulmadığı, fatura tek taraflı olarak her zaman düzenlenmesi mümkün olan bir belge olup tek başına alacağın varlığını ve muaccel olduğunu göstermeye yetecek belgelerden de olmadığı, dosya içine sunulan belgelerin talepte bulunanın alacaklı olduğunu yaklaşık ispata yeterli olmayıp alacağın varlığı ve muacceliyeti yargılamayı gerektirdiği ve karşı tarafın malvarlığını kaçırmaya çalıştığına ilişkin dosya içerisine herhangi bir delil de sunulmadığı gerekçesiyle koşulları oluşmayan ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Müteselsil kefil bakımından da ihtiyati haciz talep edilmişse de ,müteselsi
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin Davalı ... bakımından istinaf başvurusunun HMK 353/(1)b-1 gereği esastan reddine …
 
 ## İstanbul BAM 45. HD 2020/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614373100)
 
 Dava, bankanın Fon'a devredilmesine bağlı olarak yöneticilerin karar ve işlemlerinden dolayı bankanın uğramış olduğu zararın tazmini, olmadığı takdirde 4389 sayılı yasanın 17/2 fıkrası gereğince şahsi iflası istemine ilişkindir.
 
@@ -51,6 +55,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 17. HD 2019/2313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556855100)
+
 Ancak, mahkemenin gerekçesinde, gerçek kişilerce sunulan konkordato projesinin incelenmesinden, konkordatonun başarıya ulaşmasının, yetkilisi bulundukları şirketin konkordatonun başarıya ulaştırma ihtimaline dayandırıldığı ve bunun dayanağının ise şirket borçlarına kefil olmaları ve malvarlıkları üzerine ipotek tesis edilmesi olarak gerekçelendirildiği anlaşılmıştır. Davacılar vekili tarafından istinaf dilekçesinde farklı bir gerekçe ileri sürülmediğinden, inceleme, mahkemenin kabulü ve iddialar esas alınarak yapılmıştır.Davacı gerçek kişilerin, konkordato talebinde bulunan şirket borçları için kefil oldukları, taşınmazları üzerine yine şirket borçları için ipoteklerin tesis edildiği çekişmesizdir.28.02.2018 tarihinde kabul edilerek, 15 Mart 2018 tarihli Resmî Gazetede yayınlanarak yürürlüğe giren, “İcra Ve İflas Kanunu Ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun “un 13 vd maddelerinde, 2004 sayılı İİK ‘nun “ Konkordato İle Sermaye Şirketleri ve Kooperatiflerin Uzlaşma Yoluyla Yeniden Yapılandırılması “ üst başlığını taşıyan on ikinci babında değişiklikler yapılmış, İflasın ertelenmesi kaldırarak konkordato yeni bir içeriğe kavuşturulmuştur.
 Geçici mühlet başlığını taşıyan 287/1. Fıkrada, mahkemenin konkordato talebi üzerine 286. maddede belirtilen belgelerin eksiksiz olarak mevcut olduğunu tespit ettiğinde derhal geçici mühlet kararı vereceği ve 297’ nci maddenin ikinci fıkrasındaki haller de dahil olmak üzere borçlunun malvarlığının muhafazası için gerekli gördüğü bütün tedbirleri alacağı düzenlenmiştir. Yasanın 288/1. fıkrasında, geçici mühletin, kesin mühletin sonuçlarını doğuracağına yer verilmiş, İİK 294. maddesinde, kesin mühletin alacaklılar bakımından sonuçları, 297. maddesinde ise, kesin mühletin borçlu bakımından sonuçlarına ilişkin düzenleme yer almıştır. Kanun koyucu, 7101 sayılı Kanunda, uygulama alanını genişleterek konkordatoyu, borçlarını vadesi geldiği halde ödeyemeyen veya vadesinde ödeyememe tehlikesi altında bulunan herhangi bir borçlunun, vade verilmek veya tenzilat yapılmak suretiyle borçlarını ödeyebilmek veya muhtemel bir iflastan kurtulabilmek için başvurabileceği bir hukuki çare olarak betimlemiştir.
 
@@ -62,10 +68,14 @@ Adi borçlu ( tacir olmayan) ayrıca alacaklılarının bir listesini vermeli ve
 
 ## İstanbul BAM 13. HD 2019/1936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556811500)
+
 Şirketine 2011 yılından itibaren imzalanan Kredi Genel Sözleşmeleri gereği yabancı para (USD) rotatif kredileri kullandırıldığı, davacı banka ile dava dışı şirket arasında davalınında müşterek borçlu ve müteselsil kefil olarak imzaladığı 16/03/2011 tarihinde 1.500.000,00 USD., 16/04/2012 tarihinde 2.000.000,00 USD., 07/02/2013 tarihinde 2.000.000,00 USD.lik Genel Kredi Sözleşmeleri düzenlendiği, davalının 11/02/2013 tarihinde dava dışı borçlu şirketin ortaklığından ayrıldığı, davalının ortaklıktan ayrıldığı tarihten önceki ve sonrasında açılan kredilerin 31/12/2014 tarihi itibariyle tamamen tahsil ve tasfiye edildiği, takibe ve davaya konu banka alacağının 06/03/2014 tarihli davalının imzasının olmadığı sözleşmeden sonra kullandırılan kredilerden kaynaklı olduğunun belirtildiği,borcun kaynağının davalının imzasının olmadığı 06/03/2014 tarihli GKS.ne İstinaden kullandırılan kredilerden kaynaklı olduğu,bu kredilerden kaynaklı borçtan davalının sorumlu olmadığı,buna göre mahkemece davalı hakkında açılan davanın reddine karar verilmesi gerektiği halde yukarıdaki şekilde karar verilmesi yerinde olmayıp davalı vekilinin istinaf sebebi yerinde görülmüştür.Sonuç olarak; yukarıda açıklanan
 nedenlerle, davalı vekilinin istinaf başvurusunun kabulü ile mahkeme kararının HMK 353/1-b2 maddesi uyarınca kaldırılarak dairemizce yeniden hüküm kurulmak suretiyle davanın reddine, davacının kötü niyetli olduğu dosya kapsamına göre sabit olmadığından ve şartları oluşmadığından, davalının kötü niyet tazminat talebinin reddine karar verilmesi gerektiği kanaatine varılmış ve aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2019/1617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544663100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İstanbul Anadolu 2. Asliye Ticaret Mahkemesi' nin 05/03/2019 tarih ve 2015/14 Esas - 2019/257 Karar sayılı kararı ile; " Tüm dosya kapsamının değerlendirilmesinde özetle; davacı tarafça emekli maaşından davalı banka tarafından haksız olarak yapılan kesintilerin iadesinin talep edildiği, davalı tarafça yapılan kesintilerin hukuka uygun olduğundan bahisle davanın reddine karar verilmiştir.
 
@@ -77,6 +87,8 @@ Dava dışı asıl borçlunun ödemediği taksitli gecikmiş borçlar için dava
 HÜKÜM Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/1549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545467100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 05/04/2018 tarih 2016/281 Esas - 2018/318 Karar sayılı kararında; " ...
 
@@ -97,6 +109,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Birleşen dava yönünden; Birleşen
 
 ## İstanbul BAM 13. HD 2019/1524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541298300)
+
 Dava; limited şirket müdürü ve hakim ortağının şirkete verdiği zararlardan dolayı tazminat davasıdır.
 
 …
@@ -109,12 +123,16 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2019/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545948800)
+
 Davacı banka tarafından, asıl kredi borçlusu şirkete kullandırılan kredi alacağının, sözleşmeye kefil olan davalıdan tahsili için başlatılan ilamsız takibe, davalı kefil tarafından yöneltilen itirazın İİK'nın 67. maddesi uyarınca iptali ve inkar tazminatının tahsili istemiyle eldeki davanın açıldığı, ilk derece mahkemesince davanın kabulüne karar verildiği, kararın davalı vekilince istinaf edildiği anlaşılmaktadır.İstinaf incelemesi HMK'nın 355. maddesi uyarınca istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Müteselsil kefil olarak davalı yanca imzalanan 02.08.2013 tarihli sözleşme uyarınca asıl kredi borçlusu şirkete kullandırılan kredi borcundan doğan sorumluluk, şirket ortaklığından ayrılmakla sona ermeyeceğinden, bir başka ifade ile sorumluluk şirket ortağı olmakla bağlantılı olmadığından, davalının bu yöndeki istinaf nedeni yerinde değildir. Alacak likit olup itiraz da haksız olduğundan ilk derece mahkemesince icra inkar tazminatına karar verilmesi yerinde olup, davalı yanın bu yöndeki istinafı da yerinde değildir.
 Kefalet sözleşmesinin yazılı olduğu, sözleşmede kefil imzası ve kefalet limitinin bulunduğu, kefalete ilişkin yasal geçerlilik şartlarının bulunduğu görüldüğünden davalı yanın bu yöndeki istinafı da yerinde değildir. Davalının, 02.08.2013 tarihli imzalanan sözleşme ile asıl kredi borçlusu şirketin kullandığı kredilere müteselsil kefil olduğu, hükme dayanak alınan bilirkişi raporunda ayrıntıları gösterildiği üzere, taraflar arısında imzalanın sözleşme hükümleri ve bankacılık mevzuatı uyarınca kredi faiz düzenlemeleri kapsamında uygulanan akdi ve temerrüt faiz oranları yönünden yasaya aykırılık bulunmadığı da anlaşılmakla, davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine dair aşağıdaki şekilde karar verilmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2019/1382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536106200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka Güngören şubesi ve davalı şirket arasında bağıtlanan genel kredi sözleşmeleri uyarınca adı geçen şirkete kredi açıldığını ve kullandırıldığını, diğer davalıların bu sözleşmelerde müşterek borçlu ve müteselsil kefil sıfatıyla sorumluluk üstlendiklerini, borcun ödenmemesi üzerine hesabın kat edilerek ihtarname keşide edildiğini, buna rağmen ödeme yapılmadığından davalı borçlular hakkında yasal takibe geçildiğini, davalıların haksız ve dayanakszı itirazları ile takibi durdurduklarını ileri sürerek, itirazlarının iptali ile takibin devamını ve %20 den aşağı olmamak üzere inkar tazminatı ile sorumlu tutulmalarını karar verilmesini istemiştir.
 
@@ -135,6 +153,8 @@ olarak verildiği,bu senedin asıl davadaki kredi borcununda teminatı olup olma
 İstanbul 6. Asliye Ticaret Mahkemesi'nin 15/02/2018 tarih ve 2014/277 Esas - 2018/139 Karar sayılı kararının HMK 353/1-a6 maddesi uyarınca ORTADAN KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 12. HD 2019/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537795500)
 
 …
 

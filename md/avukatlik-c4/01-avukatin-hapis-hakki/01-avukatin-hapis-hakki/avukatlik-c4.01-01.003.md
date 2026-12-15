@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2019/6572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542717500)
+
 Davacı vekili, müvekkilinin davalı ...de 4306 nolu hesabının bulunduğunu, hesapta bulunan birçok hisse senedinin davalının 2 no’lu hesabına İstanbul Menkul Kıymetler Borsası kapalıyken herhangi bir talimat bulunmaksızın virman yapıldığını, bu hisse senetlerinin 06/03/2003 tarihinde müvekkilinin hesabından davalıdaki 2 nolu hesaba giden ancak Data Menkul Kıymetler müşterisine ait olduğu iddiası ile fon tarafından 2 nolu hesap sahibi Anadolubank'tan talep edilen hisse senetleri dışında kalan hisse senetleri olduğunu, müvekkilinin 4306 nolu hesabında 2 grup hisse senedi bulunduğunu, talepleri dışındaki hisse senetlerinin dava dışı Data aracı kurum müşterilerine ait olduğunu, davalı tarafından 4306 nolu hesapta bulunan müvekkiline ait hisse senetleri ve dava dışı Data Aracı Kurum müşterilerine ait tüm hisselerin davalı aracı kurumda bulunan 2 nolu hesaba müvekkilinin herhangi bir talimatı olmaksızın rıza dışı virmanlandığını, dava dışı Data aracı kurum müşterileri adına yatırımcıları koruma fonunun müvekkilinin 4036 nolu hesabında bulunup da 2 nolu hesaba giden hisse senetleri için İstanbul 7.
 
 …
@@ -34,6 +36,8 @@ Noterliği'nin 04/11/2003 tarih ve 18845 yevmiye nolu ihtarnamesinin davacının
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalılar vekilinin temyiz itirazlarının kabulü ile kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/5126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556296900)
 
 Davacı vekili, davacının işyerinden almış olduğu maaşının davalı bankanın Samsun ... şubesindeki hesabına yatırıldığını, davalı banka şubelerinden değişik zamanlarda tüketici kredisi kullandığı gibi, aynı bankadan 1 tane de kredi kartı aldığını, bankadan kullandığı tüketici kredisi ile kredi kartı borçlarının tahsili için davalı banka tarafından Samsun 8. İcra Müdürlüğü'nün 2012/8580, 2012/8578, 2015/915 esas sayılı ve Samsun 4. İcra Müdürlüğü’nün 2012/9517 sayılı dosyalarından da takip başlatılıp, maaşına haciz konularak maaşında başkaca hacizler de bulunduğundan kesinti için sıraya girdiğini, bu işlemin yapılmasından kısa bir süre sonra davalı banka uhdesinde bulunan maaş hesabına banka tarafından bloke konulduğunu, bloke konulan tutarı icra dairesine göndermediği gibi davacının kullanmasını da engellediğini ileri sürerek, davalı bankanın Samsun ...
 
@@ -48,6 +52,8 @@ Davalı vekili, davacının davalı bankanın maaş müşterisi olup, maaşını
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle ilk derece mahkemesince dosyanın hukukçu bilirkişiye tevdi edilmesi H.M.K.’nın 266. maddesine aykırı ise de ilk derece mahkemesince ve istinaf mahkemesince meselenin hakim tarafından değerlendirilerek sonuçlandırılması, bilirkişi raporuna dayanılmaması, bu durumun sonuca etkili olmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2019/4029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499627200)
 
 Davacı, davalı avukatın ... 20.İcra Müdürlüğü'nün 2006/9085 sayılı icra dosyasında vekilleri olduğunu, bu icra dosyası nedeniyle dava dışı ... Belediyesi'nin davalı vekile muhtelif tarihlerde banka havalesi yoluyla ödemeler yaptığını, davalının tahsil ettiği 310.338,01 TL'nin sadece 170.000,00 TL'sini kendisine ödediğini, kalan miktarın ödenmediğini ileri sürerek, tahsili için davalı aleyhine başlatılan icra takibine yapılan itirazın iptaline karar verilmesini istemiştir.
 
@@ -68,6 +74,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davalı yararına BO
 
 ## Yargıtay 13. HD 2019/2217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507204700)
+
 Davacı-birleşen davalı, işçilik alacağı davasının takip edilmesi konusunda davalı avukatla anlaştığını, vekaletname vererek avukatlık sözleşmesi imzaladığını, açılan davanın lehine sonuçlandığını, davalının icra dosyasında adına tahsil ettiği parayı zamanında ödemediğini, işe ve tahsilata ilişkin bilgi vermediğini ve ilamlı icra takibine girişirken faiz alacağını yanlış belirleyerek zarara uğramasına yol açtığını ileri sürerek; 7.781.00 TL maddi zararının tahsilini istemiştir.
 
 Davalı-birleşen davacı, imzalanan sözleşme ve alınan vekalet gereğince davacının davasının usulünce takip edilerek lehine sonuçlandırıldığını, gerçekleştirilen tahsilat için davacının bilgilendirilerek zamanında ödemede bulunduğunu ve hapis hakkının kullanıldığını savunarak davanın reddini dilemiş; birleştirilen davasında ise, azlin haksız olduğunu, avukatlık ücreti için sözleşme imzalandığını, bu sözleşmenin geçerli olduğunu, vekalet ücretinin ödenmediğini, icra takibi derdest iken haksız olarak azledildiğini ve avukatlık ücretinin ödemediğini ileri sürerek; 2.500.00 TL avukatlık ücret alacağının tahsilini istemiştir.
@@ -85,6 +93,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle asıl dava dosyası yö
 
 ## Yargıtay 8. HD 2019/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481307800)
+
 Davacı vekili, müvekkilinin 1249 parsel sayılı taşınmazın maliki olduğunu, davalılar tarafından taşınmaz üzerine iki katlı kargas bina inşa edildiğini belirterek davalıların el atmasının önlenmesine taşınmaz üzerinde bulunan binanın yıkılmasına karar verilmesini talep etmiştir …
 
 …
@@ -101,6 +111,8 @@ Hâl böyle olunca, Mahkemece taraflar arasında görülen ceza dosyaları ile 1
 SONUÇ: Davalılardan ... vekilinin temyiz itirazlarının kabulü ile temyiz olunan kararın (2) sayılı bentte açıklanan nedenle 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile HUMK’un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486684500)
 
 Davacılar, babalarından miras kalan gayrimenkuller ile ilgili olarak izaleyi şuyu davası açması, intikal, kira bedellerinin tahsili ile ihtarname keşidesi gibi işlemler için davalıya 27.05.2009 tarihli vekaletname verildiğini, davalının bu vekaletnameye istinaden ... 4.
 
@@ -121,11 +133,15 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın da
 
 ## Yargıtay 8. HD 2018/16022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454632800)
+
 Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına, her ne kadar ...
 Sulh Hukuk Mahkemesi'nin 2013/7 D.İş sayılı dosyasından yapılan keşif sırasında, tapu maliki ... ya da vekili geldiğinde taşınmazın anahtarının teslimine karar verilmiş ise de, anahtarların 09.05.2013 tarihli talebine istinaden davalı ...'ya teslim edildiği ve eldeki dava dosyasının 27.02.2015 tarihli keşfinde, davaya konu taşınmazın kapısının davalı ... tarafından, kendisinde bulunan anahtar ile açıldığı ve taşınmazın içerisinde davalıya ait eşyaların bulunduğu anlaşıldığına, ayrıca, davalı tarafından her ne kadar, faydalı ve zorunlu masraflara ilişkin olarak hapis hakkı talebinde bulunulmuş ise de, giderlerin, taşınmazın önceki maliki zamanında yapıldığı ve halihazırda davacı konumunda bulunan malikin, taşınmazı sözkonusu masraflar yapıldıktan sonra mevcut hali ile bedel ödeyerek satın aldığı anlaşıldığına göre, davalı vekilinin yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/1 maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 1.553,00 TL peşin harcın onama harcına mahsubu ile kalan 4.661,21 TL'nin temyiz eden davalıdan
 alınmasına, 20.09.2018 tarihinde oy birliğiyle karar verildi.Başkan …
 
 ## Yargıtay 13. HD 2018/12067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485915900)
 
 Davacı avukat, davalının 28.08.2008 tarihli vekaletname ile boşanma davası ve bu dava ile ilgili diğer dava ve takipleri takip etmesi hususunda yetki verdiğini, aralarında yazılı bir ücret sözleşmesinin bulunmadığını, bu kapsamda açtığı ve başlattığı icra takiplerini takip ettiğini, ... 6.
 
@@ -147,6 +163,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/6396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427332500)
 
 Davacı asıl davada, davalılar ile açılacak boşanma ve boşanmadan kaynaklı tazminat nafaka ve mal paylaşımından kaynaklı davalar ve bu davalar neticesinde alınan kararların takibe konulması amacıyla vekalet ilişkisi kurulduğunu, bu kapsamda çeşitli tarihlerde davalılara yaklaşık 27.000 mark ve 460 euro masraf ve vekalet ücreti ödemesi yaptığını, davalılar tarafından başlatılan ... 4. İcra Müdürlüğü'nün 2003/14211 Esas (yeni esas 2006/16657) ve ...
 
@@ -172,6 +190,8 @@ SONUÇ: Yukarıda 1 nolu ve 2 nolu bentlerde açıklanan nedenlerle temyiz oluna
 
 ## Yargıtay 13. HD 2018/5361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423969500)
+
 Davacı avukatlar, davalı ...'ın ... 1.Asliye Hukuk Mahkemesi’nin 2007/258 ve ... 3.Asliye Hukuk Mahkemesi’nin 2007/300 esas numaralı dosyalarında vekilliğini yaptıklarını davalı ...'ın ...
 
 …
@@ -188,6 +208,8 @@ Bu açıklamalardan sonra somut olaya bakıldığında; taraflar arasındaki ön
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/4596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420698200)
 
 Davacı, davalı avukatın kendisine vekâleten ... Asliye 1.Ticaret Mahkemesi'nin 2007/243 esas sayılı dosyası üzerinden ... İletişim Hizmetleri A.Ş aleyhine 39.789 TL'lik alacak davası açtığını, yapılan yargılama sonucunda davanın kabulüne ilişkin verilen kararın davalı tarafından ...
 

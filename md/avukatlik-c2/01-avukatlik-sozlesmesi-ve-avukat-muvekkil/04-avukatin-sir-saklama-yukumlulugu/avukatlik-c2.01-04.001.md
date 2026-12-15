@@ -44,6 +44,8 @@ bir avukatın kişisel sağlık verilerini elde edebilmesinin özel yetkiye bağ
 
 ## Danıştay 10. D. 2020/5168 E., 2024/4229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124056100)
+
 …
 
 \- Yönetmeliğin 72. maddesinin 2. fıkrasının (d) ve (e) bentleri ile aynı maddenin 3, 5, 6, 8 ve 9. fıkraları yönünden; Yönetmelik hükmüne dayanak olarak gösterilen 5275 sayılı Kanun’un 59. maddesinde avukatların savunmaya ilişkin belgelerinin fiziki olarak aranabilmesi yönünde bir düzenlemeye yer verilmediği, kanunla düzenlenmesi gerekli bir alanın yönetmelikle düzenlemesinin fonksiyon gaspı niteliğinde olduğu, Avukatlık Kanunu'nda avukatın savunmaya ilişkin haklarının korunma altına alındığı, Ceza Muhakemesi Kanunu'nda da avukatın soruşturma ve kovuşturma evrelerinin her aşamasında şüpheli veya sanıkla görüşme, ifade alma ve sorgu süresince yanında olma ve hukuki yardımda bulunma hakkının tanındığı, yargılanmakta olan kişilerin adil yargılanma ve savunma haklarının normlar hiyerarşisine aykırı bir şekilde yönetmelik hükmü ile kısıtlandığı, ayrıca düzenlemenin 1136 sayılı Avukatlık Kanunu'nun 36. maddesinde yer alan sır saklama yükümlülüğüne de aykırı olduğu, …
@@ -62,11 +64,15 @@ b) 72. maddesinin 2. fıkrasının (e) bendi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 10. D. 2019/9281 E., 2023/6566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063007900)
+
 Kişisel Verileri Koruma Kurumu tarafından, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 22. maddesinin birinci fıkrasının (h) bendi ve Mevzuat Hazırlama Usul ve Esasları Hakkında Yönetmeliğe göre dava konusu Yönetmelik taslağına ilişkin görüşlerin Sağlık Bakanlığına bildirildiği, Yönetmeliğin hazırlanma sürecinde başka bir görevi ve sürece dahlinin mümkün bulunmadığı, bu nedenle hasım mevkiinden çıkarılması gerektiği;
 6698 sayılı Kanun'un 5. maddesinin birinci fıkrasında, kişisel verilerin ilgili kişinin açık rızası olmaksızın işlenemeyeceği, ikinci fıkrada belirtilen şartların birinin varlığı halinde ilgili kişinin açık rızası aranmaksızın kişisel verilerinin işlenmesinin mümkün olduğunun hükme bağlandığı, 6. maddesinde, kişilerin sağlığıyla ilgili verilerin özel nitelikli kişisel veri olduğu, özel nitelikli kişisel verilerin, ilgilinin açık rızası olmaksızın işlenmesinin yasak olduğunun ve sağlık ve cinsel hayata ilişkin kişisel verilerin ancak kamu sağlığının korunması, koruyucu hekimlik, tıbbî teşhis, tedavi ve bakım hizmetlerinin yürütülmesi, sağlık hizmetleri ile finansmanının planlanması ve yönetimi amacıyla, sır saklama yükümlülüğü altında bulunan kişiler veya yetkili kurum ve kuruluşlar tarafından ilgilinin açık rızası aranmaksızın işlenebileceğinin hüküm altına alındığı, avukatların müvekkillerine ait sağlık verilerine erişimi ve belgelerden örnek almasının kişisel verilerin işlenmesi anlamına geldiği, bu nedenle Kanun'un 6. maddesi hükmüne uygun olarak ancak ilgili kişinin açık rızası alınmak suretiyle işlenmesi gerektiği, ilgili kişilerin kişisel verilerinin işlenmesi kapsamında
 sahip olduğu hakların kişiye sıkı sıkıya bağlı hak niteliğini haiz olduğu, 1136 sayılı Avukatlık Kanunu'nun 2. maddesinin üçüncü fıkrasında düzenlenen yardımcı olma zorunluluğunun her türlü bilgi ve belgeyi kapsamadığı, diğer kanunlarda yer alan özel hükümler ile bilgi ve belgenin avukatın görevinin yerine getirilmesi ile ilgili ve gerekli olmasının bu yetkinin kapsamını ve sınırlarını belirlediği, Anayasal bir hak olan kişisel verilerin korunması hakkına ilişkin usul ve esasları düzenleyen 6698 sayılı Kanun'un ilgili kişilerin özel nitelikli verilerinin işlenmesine ilişkin 6. maddesinin ikinci fıkrası hükmünün daha dar yorumlanması ve öncelikli olarak uygulanması gereken özel bir hüküm olduğu, dava konusu düzenlemede hukuka aykırılık bulunmadığı, davanın reddi gerektiği savunulmaktadır.
 
 ## Danıştay 10. D. 2016/14348 E., 2021/3498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687874700)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; söz konusu uygulamanın 1136 sayılı Avukatlık Kanunu'nun 58'inci maddesi hükmüne aykırı olduğu şeklindeki iddianın sabit olmadığı, adliye saraylarına girişlerde avukatlar dahil herkesin eşyaları ile birlikte x-ray cihazından geçirilmesinin adliye saraylarına girişte güvenliğin sağlanması ve suç işlenmesinin önlenmesi maksadıyla uygulamaya konulmuş olup kamu yararına uygun olduğu sonuç ve kanaatine varıldığından, dava konusu …Cumhuriyet Başsavcılığı Bakanlık Muhabere Bürosu'nun … tarih ve … sayılı işleminde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -82,6 +88,8 @@ Davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayı
 
 ## Danıştay 10. D. 2018/3244 E., 2021/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692475500)
+
 Davacı tarafından disiplin hukukuna aykırı olarak, disiplin suç ve cezalarının Yasayla düzenlenmeyerek yönetmeliğe, davalı idarenin takdirine bırakıldığı ve daha önce verilmiş bir Anayasa Mahkemesi kararından bahisle hukuka aykırı bir düzenleme olduğu ileri sürülmekte ise de; söz konusu Anayasa Mahkemesi kararında; iptale konu Kanunda, disiplin suçları, disiplin cezalarının türleri, disiplin cezası vermeye yetkili amir ve kurullar, disiplin cezasında zamanaşımı, disiplin cezalarının uygulanma şekli, itiraz, savunma hakkı gibi disiplin hukukuna ilişkin hususlara dair herhangi bir düzenleme bulunmadığı gerekçesine yer verildiği halde, dava konusu yönetmeliğe dayanak oluşturan Kanun'da disiplin suçlarının ve karşılığında uygulanacak cezaların sayılmak suretiyle belirlendiği, cezaların verilme usulü, kim ya da kimler tarafından verileceği, tabi olunacak sürelerin, Disiplin Kurulunun oluşma şeklinin düzenlendiği, yönetmelik ile disiplin cezası uygulanacak eylemlerin ayrıntılarının belirlendiği görüldüğünden, iddiasında isabet bulunmamıştır.
 
 …
@@ -95,6 +103,8 @@ Ancak, müvekkilinin açıkça izni olmaksızın kimliğini açıklamak, kurumla
 
 ## Danıştay 8. D. 2020/5571 E., 2021/556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661790400)
+
 SAVUNMASI:
 Bireysel işlem yönünden, davacının aynı büroda serbest avukat ile faaliyet gösterdiği kendi beyanıyla sabit olduğu, Disiplin Yönetmeliği'nin 6/s bendi ile birebir örtüşen eylemi sebebiyle verilen cezada hukuka aykırılık bulunmadığı, düzenleyici işlemler yönünden ise, meslek mensuplarının bürolarının bağımsız büro şeklinde olmasını öngören ve başka bir serbest meslek faaliyeti yahut ticarethane ile iç içe olmasını yasaklayan dava konusu düzenlemelerin, uygulamada bazı sorunların önüne geçmek amacıyla getirildiği, bu sakıncalardan en önemlisinin, meslek odalarınca zorunlu durumlarda mahallinde gerekli denetimlerin yapılamaması olduğu, zira oda denetim komitesi üyelerinin meslek mensubunun iş yerine denetim amacıyla girdiğinde aynı zamanda diğer serbest meslek erbabının bürosuna da girmek durumunda kaldıkları için somut olayda olduğu gibi denetim yapılmasına avukat tarafından izin verilmediği sürece meslek mensubunun bürosunda denetim yapılabilmesinin olanaksız hale geldiği, öte yandan 3568 sayılı Kanun'un 43. maddesinde meslek mensuplarına yönelik sır saklama yükümlülüğünün getirildiği, bu yükümlülüğe aykırı davranışın cezai yaptırıma bağlandığı, aynı büroda faaliyet göstermesi
 nedeniyle mükellef sırlarına vakıf olabilecek serbest meslek erbabı yahut tacirin, 3568 sayılı Kanun kapsamında bulunmadıkları için bunlar açısından cezai müeyyide uygulanmasının mümkün olamayacağı, diğer taraftan, mesleki faaliyetlerin başka serbest meslek faaliyetleriyle iç içe yürütülmesi durumunda, diğer serbest meslek erbabının müşterilerinin meslek mensubu ile de doğrudan etkileşime girdiği ve birçoğunun aynı büroda çalışan meslek mensubunun da müşterisi haline geldiği, bu durumun ise haksız rekabete neden olduğu, düzenlemelerin tamamen hizmet gerekleri doğrultusunda ve kamu yararı amaçlanarak getirildiği, bu sebeplerle davanın reddi gerektiği savunulmaktadır.
@@ -105,6 +115,8 @@ nedeniyle mükellef sırlarına vakıf olabilecek serbest meslek erbabı yahut t
 
 ## Yargıtay CGK 2019/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529909800)
+
 CMK'nın 46. maddesinde yer alan "Meslek ve sürekli uğraşıları sebebiyle tanıklıktan çekinme", 1136 sayılı Avukatlık Kanunu'nun 36. maddesinde yer alan "Sır saklama" başlıklı düzenlemeler birlikte değerlendirildiğinde, CMK'nın 46. maddesindeki tanıklıktan çekinme hakkının avukatın müvekkili ile ilgili öğrendiği sırları saklama yükümlülüğünden doğduğu, anılan yasa hükmünün avukatın mesleki uğraşısı sebebiyle müvekkili hakkında öğrendiği sırları açıklamak istemediğinde müvekkili rıza gösterse bile avukata tanıklıktan çekinme hakkını sağladığı, bu hakkın yapılan tanıklığın avukat aleyhine sonuç doğurmasını önlemek amacıyla tanınmadığı, bu sebeple sanık Avukat ...'a CMK'nın 46. maddesindeki tanıklıktan çekinmeye ilişkin hükümlerin hatırlatılmasına gerek olmayıp, CMK'nın 48. maddesinde tanımlanan kendisini ceza kovuşturmasına uğratabilecek nitelikte olan sorulara cevap vermekten çekinebileceğinin hatırlatılmasının yeterli olduğu anlaşıldığından, sanığın inceleme dışı bir başka dosyada tanık sıfatıyla verdiği ve hükme esas alınan bu beyanının usulüne uygun olarak alındığı kabul edilmelidir.
 
 Sanığın eyleminin 1136 sayılı Avukatlık Kanunu'nun 56/3. maddesi kapsamındaki suçu mu yoksa TCK’nın 257. maddesi kapsamındaki görevi kötüye kullanma suçunu mu oluşturacağı;
@@ -114,6 +126,8 @@ Sanığın eyleminin 1136 sayılı Avukatlık Kanunu'nun 56/3. maddesi kapsamın
 Kamu görevini ifa eden sanığın belgenin aslını görerek onaylaması gerekirken, aslını görmeden fotokopiden ibaret belgeyi onaylayarak mahkemeye ibraz etmekten ibaret eyleminde katılan açısından zararın doğduğu konusunda da kuşku bulunmamaktadır. Bu durumda sanığın eyleminin TCK'nın 257/1. maddesinde yazılı bulunan görevi kötüye kullanmak suçunu oluşturduğu halde Yerel Mahkemece 1136 sayılı Kanun'un 56/3. maddesindeki suçun oluştuğundan bahisle verilen mahkûmiyet hükmünün bozulması gerekirken, Yargıtay Yüksek 19. Ceza Dairesinin sayın çoğunluğunun Yerel Mahkemece verilen mahkûmiyet kararının düzeltilerek onanmasına dair kararına karşı Yargıtay Cumhuriyet Başsavcılığı tarafından yapılan itirazın reddine dair karara yukarıda arz ve izah edilen nedenlerle iştirak edilmemiştir." düşüncesiyle …
 
 ## Yargıtay HGK 2006/639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16591400)
 
 Dava, davacı avukatların, müvekkilleri davalı tarafından haksız şekilde azledildikleri ve böylece avukatlık ücretinin tamamına hak kazandıkları iddiasına dayalı, alacak istemine ilişkindir.
 
@@ -142,6 +156,8 @@ Değerlendirme ve gerekçe bölümünde açıklanan nedenlerle sanık müdafiini
 
 ## Yargıtay 3. HD 2023/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936895200)
+
 Davacı; avukat olduğunu, davalı şirket ile arasında imzalanan 03.10.2002 tarihli avukatlık ücret sözleşmesi gereğince Ayvalık Asliye Hukuk Mahkemesinin 2002/478 E. sayılı dosyasında sözleşmenin feshi davasını açtığını ve azledildiği güne kadar yürüttüğünü, 2002/478 E. sayılı dava devam ederken karşı tarafın Ayvalık Asliye Hukuk Mahkemesinin 2005/122 E. sayılı dosyası ile tapu iptali ve tescil davası açtığını, dava dilekçesi şirkete tebliğ edilir edilmez tarafına haber verildiğini ve cevap dilekçesini ilk celseden önce dosyaya sunup duruşmaya katıldığını, bu dosyanın 2002/478 E. sayılı dosya ile birleştirildiğini ve yargılamanın buradan devam ettiğini, avukat olarak 2002/478 E. ve 2005/122 E. sayılı iki adet dava dosyasını takip ettiğini, davaların sonuçlanarak Yargıtayca bozulduğunu ve 2010/59 E. numarası aldığını, ortada hiçbir sebep yokken davalı şirketin kendisini azlettiğini, vekalet ücreti alacağının ödenmesi için davalıya noterden ihtarname gönderdiğini, davalının verdiği cevapta ücreti ödemeyeceğini bildirdiğini belirterek şimdilik 2002/478 E. sayılı dosyadan kaynaklanan 238.625,56 TL vekalet ücreti, 94.450,25 TL cezai şart ve 2005/122 E. sayılı dosyadan kaynaklanan
 68.631,67 TL vekalet ücretinin 18.06.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini istemiştir.
 
@@ -155,6 +171,8 @@ davalı ve eşinin yedikleri yemekler karşılığında imzaladıkları ve ödem
 İzmir Bölge Adliye Mahkemesi 21. Hukuk Dairesince verilen 21.03.2022 tarihli ve 2022/238 E., 2022/607 K. sayılı kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/6803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858287200)
 
 Davacı vekili, davalının, davacı bünyesinde 20 yılı aşkın süre ile çalıştığını, son olarak “Ustabaşı” sıfatı ile çalışırken emeklilik süresinin dolduğu gerekçesi ile 28/06/2016 tarihinde işten ayrıldığını, davalının imzalamış olduğu 29/06/2016 tarihli taahhütname ile sır saklama, rekabet etmeme ve dürüst davranma borcu altına girdiğini, ancak davalının, işten ayrılmadan 20 gün önce 08/06/2016 tarihinde, dava dışı tek ortağı ve yöneticisi olduğu ve davacı ile bire bir aynı alanda faaliyet gösteren ...Sondaj ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2025/634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149277300)
+
 Dava, ayıplı ürün iddiasına dayanan bedel iadesi kaynaklı icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ ihtilafın doğru olarak tanımlandığı, inceleme konusu kararın usul ve esas
 Karşıyaka Asliye Ticaret Mahkemesinin 04/06/2021 tarih, 2019/558 Esas ve 2021/324 Karar sayılı kararına karşı davalının istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143846200)
 
 Kök rapordaki değerlendirmelere bakılarak,Uzman raporunda yer alan “...’in çözünme hızının aynı olması için ...’nin tamamının dağıtıcı olarak işlev gösteremeyeceği” şeklindeki ifadenin hatalı olduğu, Ruhsatlandırma açısından test ve referans ürünlerin benzer in vitro ve in vivo davranış göstermesi gerektiği, bu nedenle çözünme hızlarının benzer olmasının beklenen bir durum olduğu, çözünme hızlarının sadece ... miktarıyla ilişkilendirilemeyeceği, dağılabilir tablet formunda olan ürünler için dağılma süresinin 3 dakikadan az olmasının beklenen bir sonuç olduğu, "Bir ürünün bir patentin istemlerine girip girmediğini patent sahibinin ticari ürününe (...) bakarak belirlemek hukuken yanlıştır" şeklindeki uzman görüşüne katılmadıkları, Kök raporun, bilimsel ve teknik olarak doğru hesaplamalar ve değerlendirmeler içerdiği, davacıya ait ruhsata konu “..., ... ve ...” isimli ürünlerin, davalının ... sayılı patentinin koruma kapsamında olduğu kanaatlerinde bir değişiklik olmadığı ifade edilmiştir.Taraflar arasındaki uyuşmazlık davacıya ait dava konusu “... - ... - ...” ürününün, davalının ... sayılı patent hakkına tecavüz oluşturup oluşturmadığı noktasında toplanmaktadır.Tecavüzün gerçekleşip
 gerçekleşmediği patentin koruma kapsamının belirlenmesini gerektirir, koruma kapsamı ise istemlerin yorumlanması sonucu tespit edilir. Koruma kapsamı istemlerle belirlenir. İstemler, buluşun koruma talep edilen unsurlarının belirtildiği kısımdır. Bir isteme tecavüzden söz edebilmek için istemde yer alan tüm unsurların tamamının, suçlanan üründe da aynen veya eşdeğerinin bulunması gerekir. Bağımsız isteme tecavüz edilmemişse, o bağımsız isteme bağlı olan istemlere de tecavüz söz konusu olmaz.
@@ -55,6 +59,8 @@ Buna göre, ilk derece mahkemesince, İİK'nın 305. maddesinde öngörülen tas
 
 ## İstanbul BAM 53. HD 2025/527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156223400)
+
 Buna ilişkin BS formu ve BA-BS analiz formu yazımız ekinde gönderilmiştir." şeklinde cevap verildiğini, buna göre, kararda 2005 yılındaki kesilmiş olan faturanın bu sebeplere dayandırılarak vergi dairesi kayıtlarında bir tespit yapılamamış olduğu sonucuna varılması açıkça hatalı olduğunu, mahkeme kararının gerekçeden yoksun olduğunu, 25.02.2021 kök raporda tüm delillerin incelendiğini ve ayrıntılı olarak değerlendirildiğini, mahkemece bu kök bilirkişi raporuna neden itibar edilmediğinin ve reddedilen davacı talebinin neden dolayı reddedildiğinin gerekçelendirilmediğini, mahkeme kararında hukuki değerlendirme yapılmadığı gibi bilirkişi raporlarında ve uzman görüşündeki tespit ve değerlendirmelerin de tartışılmadığını, davalı ... Ltd.
 Şirketi'nin tüzel kişilik perdesi aralandığında şirketin %100 hissesine sahip olan ...'ın olay tarihinde tek yetkili müdür olduğu müvekkili şirket aleyhine muvazaalı işlemlere giriştiği bilirkişi raporlarıyla ve tüm dosya kapsamı değerlendirildiğinde açık olmasına rağmen bu hususların hiçbir şekilde gerekçeli kararda incelenmediğini, bilirkişilerce varılan tespit ve sonuçlara katılmama gerekçelerinin ortaya konmadığını, eğer katılıyorsa davaya konu icra takibi muvazaalı bir işlem olduğundan sırf bu yanı ile dahi geçersiz olması nedeniyle davalarının kabulü gerektiğini, yine dosyada mevcut 03.05.2020 tarihli Galatasaray Üniversitesi Hukuk Fakültesi Ticaret Hukuku Öğretim Üyesi Prof.
 
@@ -72,6 +78,8 @@ kaldırılmasına karar verilmiştir.
 
 ## İstanbul BAM 44. HD 2025/450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126655900)
+
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davanın REDDİNE,Koşulları bulunmadığından davalı tarafın tazminat isteminin reddine," karar verilmiştir.İleri Sürülen İstinaf Sebepleri:Davacı vekili tarafından süresinde istinaf yoluna başvurulmuş olup, davacı vekili istinaf dilekçesinde özetle; müvekkili ... aleyhine davalı tarafından...
 
 …
@@ -88,6 +96,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 14. HD 2025/353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132002300)
+
 Anonim ortaklık tarafından satın alma önerisinin yapılabilmesi için esas sözleşmede nama yazılı payların devrinin anonim ortaklığını onayına bağlı olduğuna ilişkin bir hüküm bulunmalıdır(Poroy/Tekinalp/Çamoğlu, Ortaklıklar Hukuku, İstanbul 2023, s. 155).Eldeki uyuşmazlıkta davalı şirketin ana sözleşmesinde bu yöne ilişkin bir düzenleme bulunmadığından TTK'nın 492 vd. maddelerine göre devrin sınırlandırılmadığı anlaşılmaktadır. Bu nedenle TTK'nın 490. maddedeki genel kurala göre davacının sözleşme ve ciro ile edindiği temlik korunmalıdır. Davalı ...'nin kendi paylarını davacıya satıp, paya bağlı ilmuhaberleri ciro ile teslim ettikten sonra, şirkette payının kalmadığı açıktır. Bu davalının davacıya yaptığı devirden sonra payı kalmamasın rağmen, bu kez sanki sadece çıplak pay varmış gibi payını diğer davalıya devir etmesi, davalıyı bu paylar yönünden ortak hâline getirmeyecektir. Zira kimse sahip olmadığı şirket payını devir edemeyeceği gibi, senede bağlanmış payların, senetlerin devir edilmeksizin, davalıya devir edilmesinin hukuki bir sonucu bulunmamaktadır. Nitekim Yargıtay 11.
 Hukuk Dairesinin 05.04.2018 tarih ve 2016/8960 Esas, 2018/2472 Karar sayılı ilamında da bu husus belirtilerek, anonim şirket tarafından satın alma önerisinin yapılabilmesi için esas sözleşmede nama yazılı payların devrinin anonim şirketin onayına bağlı olduğuna dair bir hüküm bulunmalıdır.Bununla birlikte anonim şirket satın alma önerisi yaparken paya/paylara ödeyeceği bedeli açıklamalıdır.Yoksa sadece payları alacağını bildirmesi yeterli değildir. TTK'nin 493. maddesinin 5 ve 6 fıkralarında belirtilen tüm mekanizma ancak anonim şirket bedeli önermişse işleyebilir denilmiştir.Davalıların istinafının aksine, sunulan uzman görüşündeki değerlendirilen belgeler ile dava dilekçesine eklenen belgeler arasında esasa etki edebilecek bir çelişki bulunmamaktadır.Uzman görüşünde TTK hükümlerine göre yapılan her iki pay devir sözleşmesi incelenmiş ve davacıya yapılan devrin geçerli olduğu kabul edilmiştir.Diğer yandan, pay ilmuhaberlerinin davacının elinde olduğu ve dosyaya sunulduğu belirlenmiştir.
 
@@ -100,6 +110,8 @@ H Ü K Ü M:Yukarıda açıklanan nedenlerle;Davalılar ... AŞ vekilinin istina
 
 ## İstanbul BAM 17. HD 2025/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125160400)
+
 04.04.2019 tarihli ekspertiz raporunda; yangının ... marka klimanın iç ünitesinde elektriksel donanımlarında oluşan herhangi bir arıza kaynıklı olarak yangın başlangıcına sebebiyet verdiği belirtilmiştir.Bilirkişi heyeti kök raporunda özetle: yangının klima iç ünitesinin sağ alt tarafında bulunan, klimanın da elektrik bağlantısının bulunduğu, elektrik buatı içerisindeki kabloların herhangi birinde iyi bağlantı yapılmamış olması ve ya bağlantıların yeterli şekilde izole edilmemiş olması sebebi ile bir elektrik arkı oluştuğu ve ısınan, daha sonra da tutuşan kabloların PVC kablo ve kutuları devamında da hemen yakındaki kolonya benzeri yanıcıları da tutuşturarak yangına sebep olduğu sonuç ve kanaatine varıldığı, yangının, İtfaiye raporunda da belirtildiği üzere split klima ünitesi dışında ve bu ünitenin alt kısmında yer alan elektrik kutusu içindeki kablolarda kısa devre olması sebebi ile başladığı, bunun nedeninin ise bağlantı yapan teknisyenin kablo uçlarını gereği gibi bağlayamamış olmasından kaynaklandığı, ayrıca bu kutu civarına konan kolonya benzeri yanıcılarda yangının hızla yayılmasında etkin rol oynadığı belirtilmiştir.Bilirkişi heyeti ek raporunda özetle: dosya muhtevasında
 yeni bir bilgi ve belge bulunmadığından kök raporda belirtilen yangın çıkış nedeninin ve 5.000,00 TL'lik masrafa ilişkin görüşlerinin aynen geçerli olduğu belirtilmiştir. 6102 sayılı TTK'nun 1472 maddesinde halefiyet düzenlenmiştir. Maddede, sigortacının sigorta tazminatını ödediğinde, hukuken sigortalının yerine geçeceği, sigortalının gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hakkın tazmin ettiği bedel kadar sigortacıya intikal edeceği ifade edilmiştir. Sigortalının tazminat alacağının hukuki temelinin haksız eylemden, kanundan veya sözleşmeden kaynaklanmış olması arasında hiçbir fark yoktur. TTK'nun 1472. maddesinden kaynaklanan halefiyet hakkı sigortacıya, zarar sorumlusundan, sigortalısına ödediği sigorta bedeli kadar talep hakkı ve bunun doğal sonucu olarak da zarar sorumlusuna karşı dava hakkını sağlamaktadır. Bu dava türüne doktrin ve uygulamada sigortacının rücu davası adı verilmektedir.
 
@@ -109,6 +121,8 @@ Dosya kapsamında yer alan itfaiye raporu, ekspertiz raporu ve uzman mütalaası
 Dosya kapsamında alınan bilirkişi raporu, hüküm kurmaya ve denetime elverişli ve gerekçeli olduğundan Mahkemece rapora itibar edilmesinde bir isabetsizlik görülmemiştir. Sonuç olarak;yangının davalının ürettiği klimadaki bir eksiklikten veya ayıptan ileri geldiğinin ispat edilemediği gibi davalının her hangi bir kusuru da tespit edilememiştir. Bu nedenle davalıya sorumluluk yüklenemeyeceği anlaşılmakla, ispatlanamayan davanın reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Açıklanan nedenler ile ilk derece mahkeme kararında hukuka aykırılık görülmediğinden, davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 3. HD 2025/302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112620700)
 
 İHTİYATİ HACİZ YÖNÜNDEN;Önceki kararımızda:"Somut uyuşmazlıkta; birleşen dosya davacısı elektrik dağıtım şirketi olan ... alacağını yaklaşık ispat noktasında kaçak tespit tutanaklarına, bu tutanağa dayanarak yaptığı tahakkuk ve faturalara, video görüntülerine ve uzman görüşüne dayanmaktadır.Dosya kapsamından; 1. Alacağın dayanağını oluşturan ... nolu 25.10.2023 tarihli tutanağın ... çalışanları tarafından, davalı şirketin "sayaca müdahale ve sayacın eksik kayıt yapmasına sebebiyet vermek sure- tiyle kaçak enerjisi kullandığı" gerekçesi ile düzenlendiği, tespit anında şirket temsilcisinin hazır bulunduğu, imzadan imtina ettiği, 2. Söz konusu tutanak gereğince davalı şirket adına 09.05.2024 son ödeme tarihli 2.086.703,66 TL ve 2.874.245,26 TL bedelli faturaların düzenlendiği,3. Bilahare faturaların son ödeme tarihinde ödenmemesi nedeniyle davalılar aleyhine... sayılı icra dosyası üzerinden icra takibine girişildiği, davalıları temsilen vekilleri tarafından ibraz olunan dilekçede; "müvekkillerinin alacaklı şirkete hiçbir borcu bulunmamaktadır.
 Alacaklı şirketin müvekkilden talebi olan, borca konu faturalar müvekkilin ortağı olduğu şirket aleyhine usul ve yasalara aykırı olarak düzenlenmiş, her türlü hukuki dayanaktan yoksun haksız ve mesnetsiz olarak tahakkuk ettirilmiştir. Müvekkil veya ortağı olduğu şirket tarafından kaçak elektrik enerjisi kullanılmamıştır." denilerek borca itiraz edildiği, icra müdürlüğü'nce takibin durdurulmasına karar verildiğinde ... tarafından itirazın iptali talebiyle iş bu davanın açıldığı, mahkemece eldeki davanın borçlu tarafından daha önce açılan menfi tespit talepli dava ile birleştirme yoluna gidildiği, 4.Davalılardan ... adına çıkarılan davetiyenin bila tebliğ iade edildiği, davalı şirket adına usullen davetiye tebliğ edildiği, henüz cevap dilekçesi sunulmadığı, 5. Borçlu ...şirketi tarafından davalı ... aleyhine açılan asıl davada, ... vekili,"müvekkilinin kaçak elektrik kullanmadığını, kabul anlamına gelmemek kaydıyla tutanağın ve bu tutanak gereğince düzenlenen faturaların dayanağının bulunmadığını, faturalarda zorunlu olarak yazılması gereken ortalama tüketim (kwh/gün) unsurunun yazılmadığını ,söz konusu faturalar ile ilgili olarak İstanbul 11. Asliye Tic. Mahkemesi'nin 2024/169 D.

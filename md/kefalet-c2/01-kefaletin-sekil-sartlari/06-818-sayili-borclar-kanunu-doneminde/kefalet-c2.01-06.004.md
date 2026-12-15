@@ -36,6 +36,8 @@ Eldeki davada menfi tespit istemine konu icra dosyasında, 06.10.1998 tarihinde 
 
 ## İzmir BAM 11. HD 2026/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196455300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfalarında en alt sırada atılı imzalar ile ....'ın mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu imzaların ....'ın eli ürünü olduğu, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfalarındaki "...." yazısı ile ....'ın mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu yazıların ....'ın eli ürünü olduğu, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfasında "Müşterek Borçlu ve Müteselsil Kefil/Kefiller" bölümlerindeki diğer yazılar ile ....'ın mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından, söz konusu yazıların mevcut mukayese yazılarına kıyasla ....ın eli ürünü olmadığının
 anlaşıldığı gerekçesiyle davanın reddine, davacı tarafından açılan davanın haksız ve alacağın likit olduğu kabul edildiğinden hüküm altına alınan redde esas 84.307,91 TL alacak üzerinden hesaplanacak %20 kötüniyet tazminatının davacıdan tahsili ile davalıya verilmesine karar verilmiştir.
@@ -47,6 +49,8 @@ Kural olarak kefalet sözleşmesi, kefilin alacaklıya karşı, borçlunun borcu
 Kefalet sözleşmesiyle kefil, asıl borçlunun borcunu ödememesi durumda, söz konusu borçtan şahsen sorumlu olacağını taahhüt etmektedir. 818 sayılı BK'nın 484'üncü maddesine göre kefalet sözleşmesinin yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı miktar belirtilmedikçe geçerli olmayacağı düzenlenmiştir. Dolayısı ile bahse konu yasa kapsamında sorumlu olunan miktarın gösterildiği yazılı şekildeki kefalet sözleşmesi geçerli bir sözleşme kabul edilecektir.
 
 ## İstanbul BAM 14. HD 2025/1544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177134200)
 
 Davacı vekili, dava dilekçesinde özetle; Müvekkilinin, ... A.Ş.'den davalılardan doğan hak ve alacakları temlik aldığını, ... ... San. ve Tic.
 
@@ -64,6 +68,8 @@ Asliye Ticaret Mahkemesinin 2019/750 Esas sayılı dosyasında konkordato talebi
 Davalı vekili, istinaf başvuru dilekçesinde, istinaf eden davalılar olarak sadece gerçek kişiler ... ve ...'i göstermiştir. Dilekçe içeriğinde, ilk derece mahkemesince davalı şirketler hakkında verilen kararın usul ve yasaya uygun olduğu açıkça belirtilmiştir. Davalı gerçek kişiler hakkında verilen kabul kararının istinaf edildiği belirtilerek hükmün bu yönden kaldırılıp tüm davalılar bakımından davanın usulden reddine karar verilmesi gerektiği açıklanmıştır.Bu durumda, istinaf yoluna sadece davalı gerçek kişilerin başvurduğunun, yani davalı şirketler tarafından yapılmış bir istinaf başvurusunun mevcut olmadığının kabulü gerekir. İstinaf dilekçesi içeriğinde, istinafa başvurmayan davalı şirketler bakımından davanın usulden reddine dair karar verilmesine rağmen avukatlık ücretine hükmedilmediği belirtilmiş ise de istinafa başvurmayan bu davalılar yönünden hükmün düzeltilmesi mümkün değildir. Bu nedenlerle, davalılar vekilinin istinaf başvurusunun esastan reddine karar verilmesi gerektiği kanaatiyle …
 
 ## İstanbul BAM 13. HD 2025/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174732400)
 
 Davacı vekili delil ve belgelerini ibraz etmişler, davada; İstanbul 3. İcra Müdürlüğünün ... esas sayılı takip dosyasına, ticari kayıtlar, keşif, tanık, yemin, bilirkişi incelemesi vs.deliline dayanmışlardır.Davaya dayanak İstanbul 3. İcra Müdürlüğünün ...
 
@@ -103,6 +109,8 @@ Antalya 3. İcra Müdürlüğü'nün ... Esas sayılı takip dosyası dayanağı
 
 ## İstanbul BAM 13. HD 2025/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160544200)
+
 Asıl davaya konu icra takibinindeki alacağa konu ..., ..., ..., ... ve ... no.lu kredilerin 28.12.2011 tarihli Genel Kredi Sözleşmesinden, ... ve ... no.lu kredilerin ise 23.10.2012 tarihli Kredi Çerçeve Sözleşmesinden doğmuş oldukları, 28.12.2011 tarihli genel kredi sözleşmesinin, Davalı-Karşı Davacılar ... ile ... bakımından geçersiz olduğu, 23.10.2012 tarihli kredi sözleşmesinde ise adı geçenlerin kefaletleri bulunmadığından, takip tarihi itibariyle dava konusu kredilerden dolayı hesaplanan borçtan, Davalı-Karşı Davacı kefillerin sorumlu tutulamayacağı belirtilmiştir. İlk derece mahkemesince yapılan yargılama ve benimsenen bilirkişi raporuna göre; Asıl davaya konu icra takibinindeki alacağa dayanak ..., ..., ...,... ve... no.lu kredilerin 28.12.2011 tarihli Genel Kredi Sözleşmesinden, ... ve ... no.lu kredilerin ise 23.10.2012 tarihli Kredi Çerçeve Sözleşmesinden doğmuş oldukları, 23.10.2012 tarihli genel kredi sözleşmesini Davalı-Karşı Davacılar ...ile ...'in kefil olarak imzalamadıkları ve kefaletleri olmadığından 23.10.2012 tarihli Kredi Çerçeve Sözleşmesi uyarınca çekilen ... ve ... no.lu kredi borçlarından sorumlu değillerdir.
 Asıl davaya konu icra takibine dayanak ..., ..., ..., ... ve ...no.lu kredilerin Davalı-Karşı Davacılar ... ile ...'in kefil olarak imzalamadıkları 28.12.2011 tarihli Genel Kredi Sözleşmesi uyarınca çekildiği tespit edilmiş ise de, sözleşmenin imzalandığı tarihte yürürlükte bulunan 818 sayılı BK.'nun 484.maddesi uyarınca kefaletin geçerli olabilmesi için kefalet akdinin yazılı şekilde yapılmasının yanı sıra kefilin sorumlu olacağı muayyen miktarın açıkça gösterilmesi gerektiği de öngörülmüştür. Yukarıda da ifade edildiği üzere davanın konusu oluşturan 28.12.2011 tarihli Genel Kredi Sözleşmesinde davalı kefillerin kefalet limitleri gösterilmemiştir. ....'de de herhangi bir miktarda bulunmamaktadır.
 
@@ -115,6 +123,8 @@ A.Ş. ve ... tarafından istinaf edilmediğinden davalılardan ...A.Ş. ve ... h
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı / karşı davacı / birleşen dosya davacılar vekilinin asıl ve birleşen davaya yönelik istinaf başvurularının HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158573100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın Çorlu/ Tekirdağ Şubesi ile ... Kuy.İnş.San.Tic.Ltd.Şti. arasında genel nakdi ve gayrinakdi kredi sözleşmesi akdedildiğini, borçlulardan ...'ın bahsi geçen sözleşmeyi müşterek borçlu müteselsil kefil sıfatıyla imzaladığını, anılan kredi sözleşmesine dayanılarak kredi müşterisine kullandırılan kredilerin geri ödenmemesi üzerine hesabın kat edildiğini, bankaca öncelikle asıl borçluya ihtarname gönderilmiş olup ihtarnamede verilen süreye rağmen borç ödenmediğinden müteselsil kefile ihtarname keşide edildiğini, kredi borçlusu ve kefile gönderilen ihtarnamelere rağmen borcun ödenmemesi üzerine Ankara 28.
 
@@ -133,6 +143,8 @@ Dava, genel kredi sözleşmesine dayalı olarak kullandırıldığı iddia edile
 asıl borçlu şirketin temerrüdünün 10/04/2013 itibariyle oluştuğunun saptandığı, kefilin temerrüdünün 07/04/2013 tarihi itibariyle oluştuğu, mahkemece Merkez Bankasından müzekkere yoluyla dosyaya kazandırılan 05/01/2022 tarihli yazıda davacı bankanın 2013 yılı Nisan ayı itibariyle ticari krediler için fiilen uyguladığı en yüksek faiz oranının 24 ay ve üzeri vade için %22,80, Mayıs 2013 ayı için %41.76 olarak tespit edildiği, ticari kredilere fiilen uygulanan faiz oranı esas alındığında davacı bankanın alacağa tatbik edebileceği temerrüt faiz oranı Nisan 2013 ayı için %45,60, Mayıs 2013 ayı için %41.76 olarak tespit edildiği, yapılan hesaplamada davalı asıl borçlu şirketin takip tarihi itibariyle 798.477,91 TL asıl alacak, 51.501,82 TL işlemiş faiz, 2.575,09 TL BSMV olmak üzere toplam 852.554,82 TL, davalı ...'ın takip tarihi itibariyle sorumluluğunun ise 798.477,91 TL asıl alacak, 19.163,47 TL işlemiş faiz, 958,17 TL BSMV olmak üzere toplam 818.599,55 TL olduğu bildirilmiştir.
 
 ## İzmir BAM 17. HD 2025/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148853100)
 
 Davalı ... 'in tacir olup olmadığı konusunda ...'ne ve İzmir Vergi Dairesine yazılar yazılmış, alınan yazı cevaplarında davalı ... 'in ... ... 'in temsilcisi olduğu, firmanın 19/10/2016 tarihinde terk olduğu, davalı ... 'in vergi dairesinde herhangi bir mükellefiyet kaydının bulunmadığı, ... 'in ... Şti'nin tek ortağı ve temsilcisi olduğu belirlenmiştir.
 
@@ -153,6 +165,8 @@ Dava, kambiyo senedine dayalı olarak yapılan icra takiplerinden dolayı borçl
 İzmir 1. Asliye Ticaret Mahkemesi'nin 01/07/2021 tarih ve 2018/57 Esas 2021/615 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacılar vekili ve davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2025/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146035600)
 
 Davacı dava dilekçesinde özetle; müvekkili bankanın ... Şube müşterilerinden dava dışı asıl borçlu ... Kollektif Şti. ... ve Ortaklarına Genel Kredi Sözleşmelerine istinaden taksitli ticari krediler ve ticari artı para kullandırıldığını, davalı borçluların ise Genel Kredi sözleşmeleri gereğince müşterek borçlu ve müteselsil kefil sıfatıyla bu kredilerden sorumlu olduklarını, asıl borçlu şirket tarafından kredi şartlarının ihlal edildiğini, bu nedenle kredi hesapları kat edildiğini ve asıl kredi borçlusu şirkete ve müteselsil kefillere, Gebze ...
 

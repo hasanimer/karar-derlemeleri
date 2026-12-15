@@ -32,6 +32,8 @@ Bu kapsamda 2985 sayılı Kanun'a geçici 3. madde eklenerek kurulacak kooperati
 
 ## Danıştay 8. D. 2024/1644 E., 2025/8967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197022500)
+
 Bu durumda, davacı kooperatif adına kayıtlı ve geçerli izin belgesi bulunan ... servis plakalı aracın arızalanması sonucu öğrenci mağduriyetinin oluşmaması amacıyla, okul çıkışında öğrencilerin taşınması için davacı kooperatife ait ... plakalı aracın tahsis edildiği görülmekte olup; izin belgeli diğer araçların okul çıkışına denk gelen denetim saatinde öğrenci taşıdığı hususu da gözönünde bulundurulduğunda, arızalanan izinli aracın yerine ikame edilen davaya konu ... plakalı araçla yapılan taşımacılığın, öğrencilerin mağdur olmaması adına, zorunluluk hali kapsamında, geçici ve bir defaya mahsus yapılan taşımacılık şeklinde değerlendirilmesi gerektiği sonucuna varıldığından, 2918 sayılı Kanunun Ek 2/3-a maddesi uyarınca aracın 60 gün süreyle trafikten men edilmesine ve kooperatif yetkilisi araç sürücüsüne idari para cezası verilmesine ilişkin dava konusu işlemlerde hukuka uyarlık, davanın reddi yolunda verilen temyiz istemine konu Bölge İdare Mahkemesi kararında hukuki isabet bulunmamaktadır.
 
 …
@@ -48,6 +50,8 @@ Bu durumda, davacı kooperatif adına kayıtlı ve geçerli izin belgesi bulunan
 
 ## Danıştay 8. D. 2021/7723 E., 2025/6116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170221400)
+
 24/09/1986 tarihli 19231 sayılı Resmî Gazete'de yayımlanan Orman Emvalinin İstihsaline Ait Yönetmeliğin "İstihsal İşinin İhtilafsız Alanlarda Tevzii" başlıklı 11. maddesinde, "Kesilecek ağaçlar: iş yerinin veya iş yerindeki çalışacakların hangi mülki sınır ve Orman Teşkilatı sınırları içerisinde kaldığına bakılmaksızın, öncelikle ve sırası ile iş yerinde ve civarındaki Orman Köylülerini Kalkındırma Kooperatiflerine ve iş yerindeki köylülere veya iş yeri civarındaki orman işlerinde çalışan köylülere, iş yerine olan uzaklıkları ile iş güçleri dikkate alınarak tevzii edilir. Tevziat Orman İşletme Şefi ve Görevli memurların huzurunda, ağaç numaralarına göre kura ile yapılır ve bir tutanakla belgelenir. İş yerinde hem kooperatifi hem de kooperatife üye olmayan köylüler var ise iş güçleri dikkate alınarak iş tevziiedilir Bu tevziattan kooperatife isabet eden iş için kur’a çekilmez iş bütünüyle kooperatife verilir. Köylüye isabet eden iş ise kur’a ile tevzii edilir. İş yerinde birden fazla kooperatif var ise; iş, iş güçleri dikkate alınarak kooperatiflere tevzii edilir.
 "İstihsalin İhtilaflı Yerlerde Tevzii Edilmesi" başlıklı 12 maddesinde, " Bir köyün mahalleleriyle bir köyle diğer bir köy veya köyler arasında ya da Orman İdaresi ile köylüler arasında istihsal işinin tevziatında bir anlaşmazlık olması halinde; Köy nüfusları en son nüfus sayımına göre tespit edildikten ve köylülerin istihsal alanı hudutlarına olan uzaklıkları yatay olarak haritada ölçüldükten sonra, tevzii edilecek istihsal miktarı; nüfus ile doğru , mesafe ile ters orantılı olacak şekilde, Orman Genel Müdürlüğünce belirlenecek esaslara göre tespit edilir ve bu tespite dayanılarak tevziat yapılır.
 
@@ -57,6 +61,8 @@ Bu durumda, davacı kooperatif adına kayıtlı ve geçerli izin belgesi bulunan
 
 ## Danıştay 2. D. 2022/34 E., 2025/5636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207624200)
+
 Disiplin soruşturması sonucunda, davacının, ... AŞ (... Bilgi Sist. ve Yatırım AŞ) adılı şirketinin piramit tarzı yapısına üye yapmak amacıyla, hakkında şikayetçi olan 31 kişiye güven telkin ederek para kazanılacağı ümidi ile sisteme dahil olmalarını sağlayarak zincirleme şekilde mağduriyet yaşanmasına sebep olduğu, ifadesinde ... adlı şirkete yeni üye kayıt ederek menfaat temin ettiğini tevil yoluyla ikrar ettiği, bu yol ile 1.000.000,00-TL'den fazla kazandığı, mercedes marka aracın şirket tarafından kendisine tahsis edildiği, davacının da aralarında bulunduğu çok sayıda kişi hakkında "suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma, tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı" suçlarından ... Ağır Ceza Mahkemesinde dava açıldığı anlaşıldığından, "memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunmak" fiilini işlediğinden bahisle İçişleri Bakanlığı Yüksek Disiplin Kurulunun ...günlü, K:... sayılı kararı ile 657 sayılı Devlet Memurları Kanunu'nun 125/1-E(g) maddesi uyarınca devlet memurluğundan çıkarılmasına üzerine temyizen incelenen dava açılmıştır.
 
 …
@@ -64,6 +70,8 @@ Disiplin soruşturması sonucunda, davacının, ... AŞ (... Bilgi Sist. ve Yat�
 2\. ... Bölge İdare Mahkemesi .... İdari Dava Dairesince verilen ... günlü, E:..., K:... sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 2/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 9. D. 2022/2526 E., 2024/204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050571800)
 
 Dava konusu istem:Dava dışı üçüncü şahısların vergi borçlarının tahsili amacıyla, davacı şirketin maliki olduğu İzmir İli, Menemen İlçesi, … Mevkii, … Ada, … Parselde bulunan taşınmaza uygulanan haczin kaldırılması istemine ilişkindir.
 
@@ -89,6 +97,8 @@ sayılı kararı ile söz konusu tapunun iptali ile davacı şirket adına kayı
 
 ## Danıştay 6. D. 2021/9302 E., 2023/2147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986761900)
+
 Bunun üzerine davacının delil tespiti istemiyle yaptığı başvuru üzerine …
 
 …
@@ -110,6 +120,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 13. D. 2020/2530 E., 2023/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971432100)
+
 Aydın ili, Söke ilçesi yönünden alınmış plaka tahdidi kararı bulunmadığı, davacı kooperatifin üyelerine ait "M" harf grubunu içeren plakaların 02/04/1986 tarih ve 86/10553 sayılı Bakanlar Kurulu Kararı ile kabul edilen Ticari Plakaların Verilmesinde Uyulacak Usul ve Esaslar Hakkında Karar çerçevesinde verilmediği, anılan plakaların verilmesine dayanak teşkil eden idari işlemin Söke İlçe Trafik Komisyonu'nun …
 
 …
@@ -126,11 +138,15 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'n
 
 ## Danıştay 10. D. 2017/3069 E., 2022/6565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922680900)
+
 DAVALININ SAVUNMASI :
 Uygulama Tebliği yayımlanmadan, dolayısıyla teknik kıstaslar belirlenmeden 2016/9665 sayılı Bakanlar Kurulu Kararı kapsamında hayvan alınması veya herhangi bir yatırım yapılmasının hukuken mümkün olmadığı, anılan Bakanlar Kurulu Kararının 1. maddesinin 9. fikrası uyarınca, bu Kararın 2017 yılında tahsis edilecek kredilere uygulanacağı, 08/03/2017 tarihinde yayımlanan Uygulama Tebliği ile holstein ırkı hayvan alımlarında düşük krediden yararlanabilmek için yurt içinde doğmuş olma şartı getirildiği, yatırımcıların özkaynakları ile damızlık hayvan ithal etmeleri önünde bir engel olmadığı, 2016/9665 sayılı Bakanlar Kurulu Kararının 01/01/2017 tarihinde yürürlüğe girdiği, teknik detayların ancak bu Kararın yürürlüğe girmesinden sonra mümkün olabileceği, bu bağlamda 08/03/2017 tarihinde Uygulama Tebliği'nin yayımlandığı, ayrıca, üreticilerin mağdur olmaması için, 14/09/2017 tarihinde dava konusu Tebliğ'de değişiklik yapan 2017/24 sayılı Tebliğ ile holstein ırkı hayvan alımlarında Banka veya Tarım Kredi Kooperatiflerince kredi limitleri 01/01/2017 tarihinden önce onaylanan, ancak hayvan tedariki ve serbest dolaşıma giriş işlemleri 2017 yılına kalan üreticiler için, serbest dolaşıma giriş
 işlemlerinin 31/12/2017 tarihine kadar tamamlanması kaydıyla, yurt içinde doğmuş olma şartının aranmayacağı düzenlemesinin getirildiği, bu düzenlemeyle mağduriyetlerin giderildiği, davanın mesnetsiz olduğu savunulmaktadır.
 
 ## Danıştay 10. D. 2021/932 E., 2022/4991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887211000)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen 29/05/2019 tarihli rapor ve 18/07/2019 tarihli ek rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, sulanabilirlik ölçütleri dikkate alınmadan davacıların … ve … sayılı sulanabilen arazilerine karşılık, … nolu sulanmayan kadastro parseli etrafında tahsis (… ada, …sayılı parsel) yapıldığı, sulu-kuru arazi ayrımından dolayı yeni tahsis edilen parsel ile eski parsellerin eşdeğer parseller olmadığı, yapılan arazi toplulaştırma işleminde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -164,6 +180,8 @@ Dava konusu işlemin iptaline ilişkin … İdare Mahkemesi kararına yönelik o
 
 ## Danıştay 6. D. 2020/9891 E., 2022/2101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787400900)
+
 Konut yapı kooperatifleri ve müşterek müracaatlardan arsa tahsisi yapılanlar bu belgeleri alır almaz derhal bankaya başvurarak bakiye arsa bedelini borçlanmak üzere Bankanın tanzim edeceği sözleşmeyi imzalar. Tapu daireleri, lehine arsa tahsis edilen şahıs ve Banka tarafından ibraz edilen sözleşme ve tahsis belgesine istinaden belge ve sözleşmede ada ve parsel numaraları belirtilmiş olan arsayı lehdar adına tescil ve aynı anda mezkur arsa üzerine sözleşmedeki meblağ ve şartlar dairesinde birinci derece ve sırada olmak üzere Banka lehine ipotek tescilini yaparak tapu senedini ilgili şahsa ve ipotek belgesini de Bankaya verir. Konut yapı kooperatifleri ve müşterek müracaat edenler inşa kredisi alamayacak ise, tapu senedinin tarihinden itibaren en geç bir yıl içinde konutunu yapmaya başlamaları ve önceden tespit edilen plana göre tüm bloklar için zemin kat taban döşeme seviyesini en geç 2 yıl içinde bitirmeleri şarttır. Bu şartlara uymayanlardan tahsis edilen arsalar, hiçbir hüküm alınmasına lüzum kalmaksızın arsa bedeline mahsuben tahsil olunan meblağ kendisine iade olunarak geri alınır.
 Kendilerine arsa tahsis edilen ve bedelinin 1/10 unu tediye eden şahıslar bakiye borçlarını yıllık ve aylık eşit taksitler halinde olmak üzere 9 yılda tediye eder. İlk taksit sözleşmenin imzası tarihinden itibaren bir yıl sonra başlar." aynı Yönetmeliğin "Ödeme" başlıklı 14.maddesinde, "(Değişik:02/09/1999-23804) Arsa tahsis edilen vatandaşların adı ve soyadı, arsanın adı ve parsel numaraları ve Gecekondu Kanununun 26. maddesine göre tespit edilen arsa bedeli belediyelerce bir mektup ile (Değişik ibare:RG-12/11/2008-27052) T.C. Ziraat Bankası A.Ş. ve/veya Türkiye Halk Bankası A.Ş.'ne de bildirilir.
 
@@ -172,6 +190,8 @@ Kendilerine arsa tahsis edilen ve bedelinin 1/10 unu tediye eden şahıslar baki
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarihli, E:..., K:...sayılı kararın maddi tazminat isteminin kısmen kabulüne ilişkin bölümünün ONANMASINA …
 
 ## Danıştay 3. D. 2019/7010 E., 2022/1369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757410300)
 
 Dava konusu istem: Davacının murisinin sahibi olduğu kooperatif hissesini devretmek suretiyle elde ettiği değer artış kazancını kayıt ve beyan dışı bıraktığı yönünde tespitler içeren vergi inceleme raporuna dayanılarak adına mirasçı sıfatıyla 2012 yılı için re'sen salınan gelir vergisinin kaldırılması istemine ilişkindir.
 
@@ -186,6 +206,8 @@ iktisap ettiği taşınmaz değil, ileride tapu senedi ile değiştirilmek üzer
 Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/13344 E., 2021/7844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683108000)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -204,6 +226,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 2. D. 2021/4121 E., 2021/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704020700)
+
 BULUNANIN İDDİALARI : Davalı idare tarafından; 5393 sayılı Belediye Kanunun 15/b maddesi uyarınca "Kanunların belediyeye verdiği yetki çerçevesinde yönetmelik çıkarma, belediye yasakları koyma ve uygulama, kanunlarda belirtilen cezaları verme" aynı yasanın 15/p maddesine göre "her türlü servis ve toplu taşıma araçlarının güzergahlarını ve durak yerlerini belirleme ve araç park yerlerini tespit etme" yetkilerinin olduğu, Belediye Zabıta Müdürlüğünün Dolmuş Minibüs Yönetmeliğinin 14. maddesine göre "dolmuşların kendilerine tahsis edilen duraklar dışında yolcu alma ve indirmelerinin yasak olduğu", davacı kooperatifin araç güzergahlarının …
 
 …
@@ -211,6 +235,8 @@ BULUNANIN İDDİALARI : Davalı idare tarafından; 5393 sayılı Belediye Kanunu
 sayılı Encümen kararıyla belirlenerek E-91 Karayolu- Antakya istikametinde bulunan duraklarda bekleme yapmadan yolcularını alıp, durak harici yolcu almamak kaydıyla Antakya istikametine gitme şartı bulunduğu, dolayısıyla mevcut düzenlemeye aykırı davranan koopertatif hakkında yapılan işlemin hukuka uyarlı olduğu ileri sürülerek kararın düzeltilmesi istenilmektedir.
 
 ## Danıştay 4. D. 2016/20930 E., 2021/381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676104400)
 
 İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; davacının, ...
 
@@ -223,6 +249,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı tarafından, ... Ada ... -... parselin 12/12/
 Temyize konu ... Vergi Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2015/5416 E., 2017/6575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383000800)
 
 Davacı tarafından, tıbbi malzemelerin ilgili firmalardan KDV dâhil olarak temin edildiği fatura edilen bu Katma Değer Vergisinin üniversitelerine bağlı hastane tarafından yüklenildiği ve ciddi bir zarara sebebiyet verdiği ileri sürülmektedir. 2010 yılından 2013 yılına kadar KDV dahil fiyatlar üzerinden ödeme yapıldığı halde, düzenleme tarihinden itibaren KDV hariç ödeme yapılmasının hukuka aykırı olduğu, özel sağlık kuruluşlarının uygulama dışına çıkarılmasının da eşitlik ilkesine aykırı olduğu, düzenlemenin iptali gerektiği ileri sürülmektedir.
 
@@ -238,6 +266,8 @@ Açıklanan nedenlerle, DAVANIN REDDİNE …
 
 ## Danıştay 15. D. 2013/9093 E., 2017/1756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328629600)
+
 İstemin Özeti : SS ..Motorlu Taşıyıcılar Kooperatifine tahsis edilen güzergah ve çalışma izninin iptal edilerek kooperatife tahsis edilen güzergahta kooperatifin bazı üyelerinin yolcu taşımacılığı yapması için güzergah ve çalışma izni verilmesine ilişkin Hatay İl Trafik Komisyonunun 13.10.2011 tarih ve 2011/133 sayılı işleminin iptali istemiyle açılan dava sonucunda, ....
 İdare Mahkemesi'nce; mevzuat gereği karayolu yük ve yolcu taşımacılığı yapabilmek için taşımacıların yetki belgesi almak zorunluluğu bulunduğu, söz konusu kooperatife kayıtlı her ne kadar 95 araç bulunmakta ise de kooperatife en son 18.03.2003 tarihli komisyon kararı ile 78 araç ile çalışma izni verildiğinden kooperatifin (...Asliye Hukuk Mahkemesinin E:...,K:... sayılı kararı doğrultusunda kooperatife üyelik tarihi önceliği esas alınarak güzergahta çalışmalara uygun görüldüğü belirtilen) belirtiği üyeler ve araç plakaları için İl Trafik komisyonu tarafından 18.03.2003 tarihli komisyon kararı ile belirlenerek çalışma izni verilen 78 adet araç sayısını aşmayacak şekilde çalışma ve güzergah izni verildiği, davacının kooperatif tarafından bildirilen listede bulunmadığı, salt kooperatif üyeliğinin doğrudan izinli araca sahip olma hakkı vermediği, dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddi yolunda verilen kararın, hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -246,6 +276,8 @@ Açıklanan nedenlerle, DAVANIN REDDİNE …
 Açıklanan nedenlerle; temyiz isteminin reddine, ... İdare Mahkemesi'nin ...tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 9. D. 1998/4854 E., 1999/1481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17386200)
 
 Kurumlar Vergisi Kanunu'nun 1 nci maddesi (D) bendi hükmüne göre, dernek ve vakıflara ait iktisadi işletmeler kurumlar vergisine tabidir. Kurumlar Vergisi Kanunu'nun 4 ve 5 nci maddelerine göre dernek veya vakıflara ait veya bağlı olup faaliyetleri devamlı bulunan ve sermaye şirketleri, kooperatifler dışında kalan ticari, sınai, zirai işletmeler iktisadi işletmelerdir. Aynı maddelerde bunların kazanç gayesi gütmemeleri, faaliyetlerinin kanunla tevdi edilmiş görevler arasında bulunması, tüzel kişiliklerinin olmaması, müstakil muhasebeleri ve kendilerine tahsis edilmiş sermayelerinin veya işyerlerinin bulunmamasının mükellefiyete tesir etmeyeceği açıklanmıştır.
 
@@ -256,6 +288,8 @@ Tüm bu kurallardan varılan sonuç, vakıflara ait veya bağlı bulunan, ticari
 Temyiz edilen … Vergi Mahkemesinin … tarih ve … sayılı kararında, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinin 1. fıkrasında sayılan bozma nedenlerinden hiçbirisinin bulunmadığı anlaşıldığından temyiz isteminin reddine, anılan Mahkeme kararının onanmasına 14.4.1999 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 9. D. 1996/3483 E., 1997/2632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17550600)
 
 İstemin Özeti : Konut yapımı amacıyla kurulmuş olan yükümlü kooperatiften üyeleri adına tahsisli arsa için 1994 yılı emlak vergisinin tahsili amacıyla düzenlenen ödeme emrine karşı açılan davayı; olayda, …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058311200)
+
 Davalı vekili cevap dilekçesinde; davacının kooperatifin önceki yapımcı firmasında taşeron olarak çalıştığını, davalının firmada yaptığı iş bedelinin hesaplanarak kendilerine bildirilmemiş olması ve davacının borcunu kapatamamış olması nedeniyle davacının tapusunun verilemediğini yine davacının çıkan tapu harcını ödememek için tapuyu almaktan kaçındığını, bu arada kooperatifin borçlarından dolayı kooperatif üzerine kayıtlı taşınmazlar üzerine haciz konulduğunu, kooperatife borcunu ödemeyen üyeler hakkında icra takipleri ve itirazlar sonrasında davalar açıldığını, davalar neticesinde üyelerin yapılan kesin hesapların değişik 61. maddeye göre yapılmadığına dair itirazlarının reddedildiğini, davalar neticesine göre 09.12.2018 tarihinde olağanüstü genel kurula gidilerek 61. maddeye göre endeksleme usulüne göre kesin hesapların yapılarak üyelere tebliğ edildiğini, 15.06.2019 tarihinde kesin hesapların kesinleştiğini, üyelerin büyük çoğunluğunun kesin hesaplara uyarak borçlarını ödediğini, davacı ve bir kısım üyelerin ise ödememe için zaman kazanma adına Yargıyı meşgul ettiklerini, davacının 02.03.2011 tarih 131 sayılı yönetim kurulu kararı ile 795 ada 1 parselde bulunan B blok 9 normal
 kat 35 no.lu meskene kaydı yapılarak ortaklığa kabul edildiğini, dava konusu dairenin ...'a ait olduğunu, Davacının, 09.12.2018 tarihli olağan üstü genel kurul toplantısı kararlarına dayanarak ana sözleşmelerinin değişik 61. maddesine göre endeksleme usulüyle çıkartılan kesin hesap neticesi olan ve yasal süreler içerisinde tebliğ yapılarak kesinleşen dava konusu daireye ait 79.459,74 TL borcu bulunduğunu, 79.459,74 TL lik borcun ödenmesi şartıyla tapusunun ...'a verilmesine muvafakat ettiklerini beyan etmiştir.
 
@@ -39,6 +41,8 @@ Davacı vekili istinaf talebinde: davalının ana sözleşmeye uygun davranmadı
 
 ## Yargıtay 6. HD 2023/4095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989750800)
+
 Davacılar dava dilekçesinde özetle; davalı kooperatifin ortağı olduklarını, kooperatifçe teslimi yapılan dairelerin ortak alanlarında arsa payı karşılığı inşaat sözleşmesine, mimari, tesisat ve peyzaj projelerine aykırı olarak eksik ve ayıplı imalatlar bulunduğunu, tanzim edilen tespit bilirkişi raporu da eklenerek davalıya gönderdikleri ihtarnamenin ise sonuçsuz kaldığını ileri sürerek, her bir bağımsız bölüm için şimdilik 5.000,00 TL'nin davalıdan faizi ile tahsilini talep etmiştir.
 
 …
@@ -54,6 +58,8 @@ Davalı vekili cevap dilekçesinde özetle; kooperatife husumet yöneltilmesinin
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989577800)
 
 Davacı vekili dava dilekçesinde; davacının 1993 yılından beri davalı kooperatifin üyesi olduğunu, bu üyeliğin Ankara 2. Asliye Ticaret Mahkemesinin 10.11.2011 gün, 2011/496 Esas, 2011/510 Karar sayılı ilamına dayandığını, kararın Yargıtay denetiminden geçtiğini ve kesinleştiğini, davacının bu karar üzerine davalı kooperatife başvurarak kendisine daire tahsis edilmesini ve kalan borcunun belirlenerek kendisine bildirilmesini istediğini, ancak davalı kooperatif yönetiminin talebi yerine getirmediğini ve dava dışı şahıslara daire satışı yaptığını, bu satışların hukuka aykırı olduğunu, davacının 05.05.2013 tarihli genel kurula katıldığını, diğer ortaklara daire teslim edildiği halde davacıya teslimat yapılmadığını ileri sürerek davacıya dairesinin teslim edilmesi ve Ocak 2000 tarihinden beri kendisine diğer ortakların rayiç kira bedeli kira ödemesine karar verilmesini talep etmiştir.
 
@@ -74,6 +80,8 @@ Dosya kapsamına göre, davacının dava öncesinde üyeliği konusunda uyuşmaz
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/3655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985244600)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -96,6 +104,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2023/3038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958364400)
+
 Davacı vekili dava dilekçesinde özetle; 20.11.2008 tarihli yönetim kurulu toplantısı ile 30.11.2008 tarihinde Genel Kurul toplantısı yapılması kararı alındığını, yönetim kurulu toplantısında alınan kararların Kooperatifler Kanunu'nun 16,23,26,45,46, Borçlar Kanununun 27 ve 12, Kooperatif Ana Sözleşmesinin 14 ve 28 sayılı emredici düzenlemelerine aykırılık teşkil ettiğini, 30.11.2008 tarihli Genel Kurul ve Genel Kurul toplantısının 4 numaralı kararının mutlak butlanla batıl olduğunu ileri sürerek 30.11.2008 tarihli Genel Kurul ve Genel Kurul toplantısının 4 numaralı kararının mutlak butlanla batıl olduğunun tespitine karar verilmesini talep etmiştir.
 
 …
@@ -114,6 +124,8 @@ Davalı vekili cevap dilekçesinde özetle, davalı kooperatifin Kocaeli 1. Asli
 
 ## Yargıtay 6. HD 2023/2604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925708300)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleşen davanın kabulüne karar verilmiştir.
 
 …
@@ -125,6 +137,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davacının eksik 
 Asıl ve birleşen davalarda davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929814100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -145,6 +159,8 @@ Yargıtay (Kapatılan) 23. Hukuk Dairesinin 28.11.2018 tarihli 2015/10094 E., 20
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910696000)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -170,6 +186,8 @@ Dava, kooperatife karşı yükümlülüklerine yerine getirdiğini ileri süren 
 
 ## Yargıtay 6. HD 2023/914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906192100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı kooperatifin üyesi olduğunu, kendisine tahsis edilen dava konusu taşınmazda uzun süredir ikamet ettiğini, elektrik, su, doğalgaz aboneliklerinin davacıya ait olduğunu, dairenin içindeki tüm inşaat işlerinin davacı tarafından yapıldığını, kooperatife borcu bulunmamasına rağmen tapu devri yapılmadığını ileri sürerek dava konusu taşınmazın tapu kaydının iptali ile davacı adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -192,6 +210,8 @@ Bu itibarla; mahkemece, davacının kooperatife borcu bulunup bulunmadığı yet
 
 ## Yargıtay 6. HD 2023/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908325800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı kooperatifin B13 no.lu bağımsız bölüme tekabül eden ortaklık hissesinin sahibi olduğunu, İngiltere'de yaşadığını, iki yıl boyunca Türkiye'ye gelemediğini, döndüğünde kooperatif üyeliği hakkında bilgi almak istediğinde kooperatif hissesinin Londra Başkonsolosluğu'nun 09.08.2008 gün 646 no.lu sahte vekaletnamesi ile davalı ... tarafından davalı ...'a ondan da kısa bir süre sonra davalı ...'a satıldığını öğrendiğini, Kuşadası C.
 
 …
@@ -212,6 +232,8 @@ Bu aşamada kooperatif üyesinin kooperatiften bağımsız bölüm tapu kaydın�
 
 ## Yargıtay 6. HD 2023/30 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866482300)
+
 Davacı vekili dava dilekçesinde; müvekillinin kooperatifin kurucu üyelerinden olduğunu, aidatlarını düzenli ödemesine rağmen kooperatif üyeliğinden ihraç edildiğini, ihtarnamede talep edilen aidat ve faizin gerçeği yansıtmadığını, ihraç işleminin aidat ödemelerinde aksama olan tüm üyelere yapılmadığını ileri sürerek 08.10.2016 tarihli ihraç kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -227,6 +249,8 @@ Kooperatif Ana Sözleşmesinin 14 üncü maddesinde gösterilen hallere uyanlar�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2022/4630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826791200)
 
 Davacı vekili; müvekkilinin davalı kooperatifin ortağı olduğunu, Kura Tespit Tutanağına göre kooperatife ait C/2 no.lu zemin kat bağımsız bölümün pay sahibi olduğunu, kooperatifin müvekkilinin borçlu olduğunu iddia ederek tapusunu vermediğini ileri sürerek anılan taşınmazın kooperatif adına olan tapusunun iptali ile müvekkili adına tapuya tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -246,6 +270,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 6. HD 2022/3594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791568600)
+
 Davacılar vekili, müvekkilleri hakkında verilen ihraç kararının iptali için dava açıldığını, halen kooperatif üyelikleri devam etmesine rağmen davalı kooperatifin davacıları genel kurullara davet etmediğini, müvekkillerinin üyeliklerinin yok sayılarak kooperatifin 11 üyesi varsayarak aleyhlerine kararlar alındığını, yokluklarında alınan kararların açıkça hukuka aykırı olduğunu ileri sürerek, 23.02.2014 tarihli olağan ve 23.03.2014 tarihli olağanüstü genel kurul kararlarının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacıların kooperatif üyeliklerinin sona erdiğini, ödediklerini iddia ettikleri paranın iadesi için icra takibi başlattıklarını ve alacak davası açtıklarını, iptalini istedikleri genel kurulların sonra olması nedeniyle davacıları davet etmesinin hukuken söz konusu olmadığını savunarak davanın reddini istemiştir.
@@ -263,6 +289,8 @@ Mahkemece iddia, savunma, bilirkişi raporları ve tüm dosya kapsamına göre; 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulüne, Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi’nin 10.03.2021 tarih ve 2018/245 Esas, 2021/383 Karar sayılı kararın HMK 371. maddesi gereğince davacılar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/1593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767032500)
 
 Davacı kooperatif vekili; müvekkilinin 21.04.2019 tarihli genel kurulunda alınan karar uyarınca önceden yapılan kesin maliyet hesaplarının iptaline karar verildiğini ve yeniden yapılan maliyet hesabına göre davalıdan talep edilen bedeli davalının ödemediğini iddia ederek ıslah talebiyle 208.273,92 TL’nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -282,6 +310,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğe
 
 ## Yargıtay 6. HD 2022/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772518400)
+
 Davacı kooperatif vekili; müvekkilinin 20.10.2011 tarihli genel kurulunda alınan karar uyarınca önceden yapılan kesin maliyet hesaplarının iptaline karar verildiğini ve yeniden yapılan maliyet hesabına göre davalıdan talep edilen bedeli davalının ödemediğini iddia ederek ıslah talebi doğrultusunda alacağının tahsilini talep ve dava etmiştir.
 
 …
@@ -299,6 +329,8 @@ Somut olayda, kura neticesinde tamamlanmış konut tahsis edilen ortakların tap
 Davacı taraf, davalının konutunu teslim alarak anasözleşmenin 61/e maddesi gereğince ödemelerini yapmadığını iddia etmediğine göre; ilk derece mahkeme kararının esastan bozulması gerekirken, “erken dava” gerekçesiyle bozulmasına dair Sayın çoğunluğun bozma gerekçesine muhalifim.
 
 ## Yargıtay 15. HD 2021/1355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701167200)
 
 Ancak davacı iddiasında, sabit bir bedel ödemek suretiyle ortak olduğunu belirtmektedir. 1163 sayılı Kooperatifler Kanunu'nun 23. maddesi hükmü uyarınca, ortaklar hak ve yükümlülüklerde eşit konumda olup yönetim kurulu bu ilkenin dışına çıkmak istediği takdirde, bu hususu genel kurul gündemine alarak, genel kurulun tartışmasına açıkça sunması gerekmekte veya genel kurulun yapılan uygulamayı açıkça ya da zımnen benimsemesi icap etmektedir. Bu nedenle, sabit ve peşin aidat ödemek suretiyle ortaklığa alınmadaki bu usule uyulmamışsa, böyle bir ortağın (devam eden inşaatların finansmanına katılımı için) aidat yükümlülüğü devam eder. Açıklanan usule uyulmuşsa, ortaklığa alınmadaki bu farklılık, ortaklığa alındıktan sonra üyelik aidatı istenmesini mümkün kılmaz ise de, kooperatifin amacına ulaşıncaya kadar yapılan genel yönetim ve alt yapı giderlerinden ortağın sorumluluğu devam eder. Genel kurulca açık yetki verilmedikçe ya da benimsemedikçe 1163 sayılı Yasa'nın 23. maddesine aykırı şekilde yönetim kurulunun diğer ortaklardan farklı statüde ortaklığa kabul kararı vermesine veya akçalı konularda bir ortağı farklı statüde konumlandırmasına geçerli hukuki sonuç bağlanamaz.
 

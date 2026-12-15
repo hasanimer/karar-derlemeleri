@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159607800)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davacının davalı kooperatifin üyesi olduğu, mali yükümlülüklerini yerine getirdiği, kooperatifin ferdileşmeye geçtiği ancak davacı adına tescil edilebilecek bağımsız bölüm bulunmadığı, birleşen dosya davalısı ...'ın tapu siciline güvenerek konutu iktisap ettiği, konutu kötü niyetle iktisap ettiğine dair delil bulunmadığı, bu nedenle tescil talebi yerinde olmayıp, bağımsız bölümün dava tarihindeki değerinin tahsili gerektiği, davacının davalı kooperatif aleyhine açtığı tapu iptal ve tescil, olmazsa tazminat isteğine dair asıl dava derdest iken, aynı nedenler ve taleple ile yeniden kooperatif aleyhine açılan birleşen davanın derdest olduğu gerekçesiyle (davalı kooperatif aleyhine açılan) asıl davada tapu iptal ve tescil talebinin reddine, 250.000,00 TL tazminatın 100.000.00 TL'sinin dava tarihinden, bakiyesinin ıslah tarihinden işleyecek yasal faizi ile birlikte davalı kooperatiften tahsiline, birleşen davada davalı kooperatif aleyhine açılan davanın derdestlik nedeniyle, davalı ... aleyhine açılan davanın esastan reddine karar verilmiştir.Karar yasal süresinde davacı ve davalı kooperatif vekili tarafından istinaf edilmiştir.
 
 …
@@ -37,6 +39,8 @@ Somut olayda davalı kooperatif defterlerinin usulüne uygun düzenlenmediği, k
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 2. maddede, birleşen dosyada davalı ...'ın istinaf başvurusunun 3.maddede belirtilen nedenlerle KABULÜ İLE Bakırköy 3. Asliye Ticaret Mahkemesinin 2023/511 Esas, 2024/1233 Karar ve 23/12/2024 tarihli kararının HMK'nın 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165379600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; kooperatif yönetim kurulu kararının iptaline ilişkin asıl ve birleşen davalarda davalı kooperatif yönetim kurulunda kooperatifin tür değiştirme işlemlerinin tamamlanması için 06.10.2017 tarihi ile tür değişimi kararının alınacağı olağan üstü genel kurul toplantısı arasında pay sahiplerince yapılacak yeni pay alımı tekliflerinin reddine ilişkin yönetim kurulu kararında hukuka aykırılık bulunmadığını, davalı kooperatifin Kooperatifler Kanunu'nun 23. maddesine uygun şekilde tüm ortaklarına eşit hak ve imkanlarla ihtiyari pay artırım hakkı tanıdığı, ortaklarını bu haklarından gerek internet sitesinde yapılan duyuru ile gerekse de adreslerine gönderilen iadeli taahhütlü mektup ile bilgilendirdiği, davacıların 6 Ekim 2017 tarihinden sonra ve pay alım davetindeki şarta uymaksızın pay alım talebinde bulundukları, davalı kooperatifin tür değişikliği sürecinde sermayesini ve ortaklık yapısını nihai hale getirebilmek için yeni pay alımları için tarih sınırı koymasında davalı kooperatif ana sözleşmesi ve mevzuat anlamında bir aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -54,6 +58,8 @@ H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1-Yargıtay 6. Hukuk 
 
 ## İstanbul BAM 45. HD 2025/725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160396600)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece ''...Davalı ... Kooperatifi Birliği hakkında dava açılmış ise de dava konusu bağımsız bölüm diğer davalı kooperatife devredildiğinden bu davalı yönünden davanın husumetten reddine karar vermek gerekmiştir Davalı ...
 
 …
@@ -70,6 +76,8 @@ Sırada , ... ın da 25 nolu ortak olarak 23. Sırada yer aldığı bilirkişi i
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı ... vekilinin istinaf itirazları yerinde görülmediğinden HMK m. 353/1,b.1 gereğince istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127462400)
 
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
@@ -111,6 +119,8 @@ Toplanan tüm bu deliller ile hukuki ve maddi vakıalar karşısında; ilk derec
 
 ## İstanbul BAM 12. HD 2024/1731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093696500)
+
 Bölünme TTK nın 159 vd maddelerinde düzenlenmiş olup, bölünmede, sermaye şirketleri ve kooperatiflerin mal varlıklarını tam veya kısmen ayırarak oluşturdukları bölünme ürünü tasfiyesiz olarak ve külli halefiyet yoluyla başka sermaye şirketine veya kooperatiflere intikal eder ve bunun karşılığında da bölünen şirketin ortakları devralan şirketlerde ortak, kooperatiflerde ise üyelik hak ve sıfatını tek işlem ile iktisap ederler. Bu itibarla, bölünmenin hukuki açıdan geçerli olması ile birlikte, bölünme ürününe bağlanmış olan tüm hak ve yükümlülükler kendiliğinden devralan şirkete ya da kooperatife geçer. Kısmi bölünmede şirketin tüm ve hak ve yükümlülüklerinin geçişi söz konusu olmaz ve devreden şirketin hukuki kişiliği devam eder. Fakat bölünmenin pratik uygulanabilirliği bakımdan en önemli husus, bölünmenin geçerli olması ile birlikte hukuki geçişin de kendiliğinden sonuçlanmasıdır. Böylelikle, bölünme ürününe bağlanmış bulunan tüm sözleşmeler, tek bir işlem ile, bölünmenin ticaret siciline tescili ile, yasa gereği kendiliğinden devralan şirkete veya şirketlere geçerler.
 Bölünmenin tescili ile ayni haklar da tapu siciline tescil edilmeksizin sicil harici, devralan ortaklıklara intikal etmektedir. (Hasan Pulaşlı, Şirketler Hukuku Genel Esaslar, 6. Baskı, 2020, s.107, 136). Buna göre davalılar vekilinin protokolün hisse devrini ve gayrimenkul devrini içerdiği bu şekilde kanunun öngördüğü resmi şekilde yapılmış olmasının geçerlilik koşulu bulunduğuna ilişkin itirazlarının da yasal dayanağı olmadığı sonucuna varılmaktadır. TTK'nin 166(1)maddesinde bir şirket bölünme yoluyla bölümlerini var olar şirketlere devir edecekse, bölünmeye katılan şirketlerin yönetim organları tarafından bir bölünme sözleşmesi yapılır. Yine 166(3) maddesi uyarınca hem bölünme sözleşmesinin hemde bölünme planının yazılı şekilde yapılması ve bunların genel kurul tarafından onanması gerekir. Kısmi bölünen sözleşmenin sermayesinin tamamlanması şartı öngörülmüştür. Yine taşınmazları devir alacak yeni şirket davalıların katılımı ile kurulmuş, ancak 50.000-TL sermaye ile kurulan bu şirkete de devir alınacak gayrimenkuller için genel kurulun toplantıya çağrılmadığı anlaşılmaktadır.
 
@@ -119,6 +129,8 @@ Bölünmenin tescili ile ayni haklar da tapu siciline tescil edilmeksizin sicil 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun kabulüne, Bakırköy 7. Asliye Ticaret Mahkemesinin 2016/676 Esas - 2018/1175 Karar 20/12/2018 Tarihli hükmünün HMK 353(1)b-2 gereği KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2024/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097542500)
 
 Dava, kooperatif aidat alacağının tahsili amacıyla başlatılan icra takibine karşı yapılan itirazın iptali istemine ilişkindir.
 
@@ -131,6 +143,8 @@ Bu durumda taşınmaz ile birlikte dava dışı ...'un ortaklık payının da da
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2019/37 Esas, 2021/103 Karar sayılı ve 11/02/2021 tarihli kararının HMK'nun 353/1-b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083568900)
 
 2021/1606 K., sayılı ilamları) Somut olayda, davacılar murisinin, ihraç kararının verildiği 2006 yılından, vefat ettiği 2018 yılına kadar aidat yükümlülüğü bulunan kooperatife aidat ödediğine, kooperatife uğradığına, genel kurullara katılma yönünde bir irade ortaya koyduğuna, ortaklık ilişkisini ortaya koyacak şekilde bir işlem yapmış olduğuna dair dosyaya sunulmuş bilgi ve belge bulunmaması nedeniyle murisin, ortaklık hakkından zımnen vazgeçtiği ve açılan davanın TMK 2. maddesi hükmündeki iyiniyet kurallarına aykırı olduğu sonucuna varılmakla davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
 
@@ -150,6 +164,8 @@ Yargıtay'ın yerleşik içtihatlarına göre kooperatif üyeliğinin tespitine 
 Mahkemece alınan bilirkişi raporunda davalı kooperatifin karar defteri ve üye kayıt defteri üzerinde herhangi bir inceleme yapılmadığı belirtilmiştir. Mahkemece davalı kooperatifin karar defteri ve üye kayıt defteri getirtilerek sözkonusu defterler üzerinde bilirkişi incelemesi yaptırılması gerektiğinin gözetilmemesi de doğru olmamıştır.
 
 ## İzmir BAM 20. HD 2024/1265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070772300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın müvekkili kooperatifin yapılan her genel kurulu sonrasında iptal talebi ile yapay nedenler yaratıp bunlara dayanarak dava açmayı alışkanlık haline getirdiğini, bu davanın da bu alışkanlığının son görünümü olduğunu, kooperatif genel kurulu başkanlık divanı oluşumunda katip üyelik için bir aday bulunamadığını, Bakanlık temsilcilerinin onayı, genel kurulun da oy birliği ile aldığı kararla katip üyeliğe ...'ın seçildiğini, bu seçimin kanuna aykırı bir yönünün bulunmadığını, davacı tarafın bu karardaki oylamada vekili ... aracılığı ile muhalif oy kullanmamış olup, olumlu oy kullandığını, bu nedenle bu kararın aleyhinde iptal talebinde bulunmasının mümkün olmadığını, yönetim kurulunun ibrasına ilişkin kararların yasa ve ana sözleşmenin öngördüğü şekil ve sayı ile alındığını, dava dilekçesinde ne şekilde yapıldığı anlaşılamayan hesaplamanın çelişkili olduğunu, 22 oydan bir kez daha 3 oy düşülmesinin mantıklı açıklamasının olmadığını, yönetimin ibrası ile ilgili oylamaya, kanun ve sözleşmeye uygun olarak yönetim kurulunun hiçbir şekilde katılmadığını, genel kurulca yönetimin ibra edildiğini, bununla birlikte bilançonun da oylanıp ibra
 edildiğini, davacı tarafın şekilci değerlendirmesinin yersiz olduğunu, davacının iptal kararının geçmişe yönelik uygulanacağına ilişkin hatalı değerlendirmesi kabul edilirse kooperatiflerde bir genel kurul kararının iptali halinde o genel kurul sonrası yapılan tüm işlemlerin, sözleşmelerin, uygulamaların ortadan kalkmasının, geçersiz olmasının gerektiğini, ki böyle bir değerlendirmenin yerinde olmadığını, genel kurulda usulsüz davranışlar olmadığını, aksine davacının vekili tarafından genel kurul düzeninin sürekli olarak bozulduğunu, yönetim kurulunun, denetim kurulu raporlarını genel kurula huzur ve düzen içinde tam olarak aktaramadığını, her şeye rağmen genel kurulun yasa ve ana sözleşmeye uygun şekilde yapılıp tamamlandığını, mahkemenin talebi halinde müvekkilinin genel kurul CD kaydını dosyaya arz etmeye hazır olduğunu beyanla, davanın reddine karar verilmesini talep etmiştir.

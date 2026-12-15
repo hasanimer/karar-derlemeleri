@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/8664 E., 2024/3517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087360600)
+
 2577 sayılı İdari Yargılama Usulü Kanunun "Hukuk Usulü Muhakemeleri Kanunu ile Vergi Usul Kanununun uygulanacağı hâller" başlıklı 31. maddesiyle atıfta bulunulan 6100 sayılı Hukuk Muhakemeleri Kanununun "Bilirkişi İncelemesi" başlıklı beşinci bölümünde yer alan "Bilirkişiye başvurulmasını gerektiren hâller" başlıklı 266. maddesinde, mahkemenin, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar vereceği; ancak, genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağı; "Bilirkişinin görev alanının belirlenmesi" başlıklı 273. maddesinde, mahkemenin bilirkişinin görevlendirilmesine ilişkin kararında inceleme konusunun bütün sınırlarıyla açıkça belirlenmesine ve bilirkişinin cevaplaması gereken sorulara ilişkin hususlara yer vermek zorunda olduğu; "Bilirkişinin haber verme yükümlülüğü" başlıklı 275. maddesinde, bilgisine başvurulan bilirkişinin kendisine tevdi olunan görevin uzmanlık alanına girmediğini mahkemeye bildirme yükümlülüğünün bulunduğu;
 "Bilirkişinin yetkileri" başlıklı 278. maddesinde, bilirkişinin görevini mahkemenin sevk ve idaresi altında yürüteceği, bilirkişinin görev alanı veya sınırları hakkında tereddüde düşerse, bu tereddüdünün giderilmesini her zaman mahkemeden isteyebileceği; "Bilirkişi açıklamalarının tespiti ve rapor" başlıklı 279. maddesinde, bilirkişi raporunun gerekçeli olması gerektiği, bilirkişinin hukuki değerlendirmelerde bulunamayacağı belirtilmiştir.
 
@@ -31,6 +33,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/13649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188863400)
 
 Davacı vekili dava dilekçesinde; 18.12.2021 tarihinde davacı yayaya davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın çarpması sonucu oluşan trafik kazasında davacının yaralanarak malul kaldığını, davalının tahkim yargılamasından önce davacıya kısmi ödeme yaptığını, yapılan ödeminin eksik olduğunu, bakiye tazminatı talep ettiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 50,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 237.000,00 TL’ye yükseltmiş, fazlaya ilişkin haklarını saklı tutmuştur.
 
@@ -47,6 +51,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/6259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190002000)
 
 Davacı ... İdaresi vekili Kadastro Mahkemesine verdiği dava dilekçesinde özetle; Konya ili Meram ilçesi ... Mahallesinde yapılan kadastro çalışmaları sonucunda 275 93... , 4, 6 ve 7 parsel sayılı taşınmazların davalı ... adına tespit edildiğini, yapılan 22/a çalışmasında orman sınırlarının daraltıldığını, taşınmazların davalı adına yapılan tespitinin iptali ile orman vasfı ile Hazine adına tespit ve tesciline karar verilmesini talep etmiştir.
 
@@ -68,6 +74,8 @@ Davacı ... İdaresi, davalı ... ve feri müdahil vekillerinin temyiz itirazlar
 
 ## Yargıtay 3. HD 2025/2191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162745300)
+
 Davacı vekili; davacı ile davalılar arasında 08.11.2015 tarihinde adi ortaklık olduğunu, ortaklıkta davacının gayri resmi ortak olarak kabul edildiğini, ayrıca adi ortaklığın "..." isimli firma olarak davalılar adına kayıtlı olmasının, kâr ve zararının 1/3 oranında paylaştırılacağının kararlaştırıldığını, davalılar ile dava dışı kişiler arasında kat karşılığı inşaat ve satış vaadi sözleşmesi imzalandığını, bu sözleşmeye istinaden inşaat yapıldığını, bir kısım daireler satıldığı halde kârdan payına düşenin davacıya ödenmediğini ileri sürerek; fazlaya ilişkin hakkı saklı kalmak üzere, söz konusu kârın tespiti ile şimdilik 20.000,00 TL'nin davalılardan müştereken ve müteselsilen tahsilini talep etmiş, 23.11.2018 tarihli ıslah dilekçesi ile talebini 157.134,92 TL'ye yükseltmiştir.
 
 …
@@ -83,6 +91,8 @@ Temyiz olunan İlk Derece Mahkemesi kararında belirtilen gerekçeye, dosya kaps
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun’un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2024/1058 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039039600)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -105,6 +115,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 1. HD 2021/6021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718442300)
+
 Dava; muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil olmazsa tenkis istemine ilişkindir.
 
 Mahkemece, ölünceye kadar bakma akdi ile temlik edilen taşınmaz yönünden devrin mal kaçırma amacı ile değil gerçekten bakılmak amacı ile yapıldığı, davalının bakım borcunu yerine getirdiği, ivazlı akitlerde tenkis hükümlerinin uygulanamayacağı bağış suretiyle temlik edilen taşınmaz yönünden ise devrin saklı payı zedeleme kastıyla yapılmadığı gerekçesiyle davanın reddine dair verilen karar Dairece; "...mirasbırakan Sadık'ın ölünceye kadar bakma akdi ile davalıya devrettiği 323 ada 9 parsel sayılı taşınmaz yönünden mal kaçırma kastının olmadığı, davalının da bakım borcunu yerine getirdiği saptanmak, diğer yandan ölünceye kadar bakma akitleri ivazlı olduğundan tenkise tabi olmadığı gözetilmek suretiyle davanın reddine karar verilmiş olmasında bir isabetsizlik bulunmadığı... tanık anlatımlarından davalı oğlu ile birlikte yaşayan mirasbırakanın davacı kızları ile küs olduğu, davacı kızlarının eve ziyarete geldiklerinde içeri alınmadıkları gözetildiğinde 247 ada 13 parsel sayılı taşınmazın saklı payı zedeleme kastıyla davalıya temlik edildiği sonucuna varıldığı...
@@ -118,6 +130,8 @@ Hal böyle olunca, Mahkemece tenkise konu taşınmaz mahallinde yeniden fen, in�
 Değinilen hususlar karar düzeltme isteği üzerine yapılan inceleme sonucu anlaşıldığından, davalı vekilinin karar düzeltme talebinin H.U.M.K.'un 440. maddesi uyarınca kabulüne; Dairenin 01/04/2021 tarihli 2020/3205 Esas, 2021/1980 Karar sayılı düzelterek onama ilamının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 6. HD 2021/2483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714061900)
 
 Davacı vekili, müvekkili ile davalı arasında düzenlenen 11.01.2011 tarihli sözleşme ile Isparta Devlet Hastanesi acil servisi onarım işinin kararlaştırıldığını, işin büyük bölümünün bitirilmesine rağmen davalı tarafından sözleşmenin haksız şekilde feshedilerek teminatın irat kaydedildiğini, bakiye iş bedeli ve sözleşme dışı iş bedelinin ödenmediğini ileri sürerek, iş bedeli ve irat kaydedilen teminat bedeli olmak üzere toplam 332.385,53 TL alacağın 25/04/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -137,6 +151,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin sair temyiz
 
 ## Yargıtay 9. HD 2020/5401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585613900)
+
 Davacı vekili, davacı işçinin, davalı işverene ait işyerinde, 2.11.2009-29.12.2012 tarihleri arasındaki dönemde çalıştığını, inşaat mühendisi ve şantiye şefi olarak görev yaptığını, haklı neden olmadan işten çıkartıldığını, net 4.500.00 TL aylık ücret aldığını; yılda 20.000.00TL prim ödendiğini, haftanın 7 günü sürekli olarak çalıştığını; dini bayramların ilk günü hariç, tüm resmi tatil ve genel tatil günlerinde de çalıştığını, yemek ve araç yardımı aldığını, yıllık ücretli izinlerinin 14 gününü kullandığını, bir kısım işçilik alacaklarının ödenmediğini ileri sürerek kıdem tazminatı, ihbar tazminatı, ücret, yıllık izin ücreti, fazla mesai ücreti, hafta tatili ücreti, ulusal bayram genel tatil ücreti, asgari geçim indirimi alacaklarını istemiştir.
 
 …
@@ -152,6 +168,8 @@ Ulusal bayram ve genel taitl günleri ile hafta tatil günlerinin hangi günler 
 Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2018/13499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430593000)
 
 Davacı vekili, 2009 yılı ücretini tam olarak alamadığından iş aktini davacının haklı nedenle feshettiğini, davalının Çankaya Belediyesi'nin tek güvenlik işini yapan firma olduğunu ileri sürerek kıdem tazminatı, ücret, yıllık izin ücreti, fazla mesai ücreti, genel tatil ücreti ve asgari geçim indirimi alacaklarını istemiştir.
 
@@ -173,6 +191,8 @@ Temyiz olunan kararın yukarda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/11413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488037100)
+
 Mahkemece, iddia, savunma, yapılan yargılama, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile 16.739,68 TL nin 19/07/2011 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine dair karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -186,6 +206,8 @@ Hasar yönünden hükme esas alınan makine mühendisi raporunda ise aracın per
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/3869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422115300)
 
 Davacı vekili dava dilekçesinde; davalı ... İnşaat LTD ŞTİ şirketine ait davalı ... sevk ve idaresindeki araçla davacıya ait aracın 11.11.2013 tarihinde kazaya karıştığını, ... Sulh Hukuk Mahk yapılan delil tespitinde 37.167,00 TL hasar 20.000,00 TL değer kaybı belirlendiği, davacının %60 davalının %40 kusurlu bulunduğu bu kusur oranını kabul etmediklerini, sigorta şirketi tarafından kendilerine 8.446,80 TL ödeme yapıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1000 TL hasar bedeli 1.000,00 TL değer kaybı ve tespit dosyasında yapılan 255,24 TL'nin davalıdan tahsilini istemiş, 31.05.2016 tarihli ıslah dilekçesi ile talebini 18.716,64 TL ye yükseltmiştir.
 
@@ -206,6 +228,8 @@ SONUÇ:Yukarda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin sair 
 
 ## Yargıtay 17. HD 2018/890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411132700)
+
 Davacılar vekili, 21/12/2013 tarihinde davalı ... sevk ve idaresindeki diğer davalı ... Tur. Turizm.
 
 …
@@ -216,6 +240,8 @@ Bu durumda, fayans ustası olan desteğin kaza tarihi olan 2013 yılı itibarı 
 ...
 
 ## Yargıtay 9. HD 2016/11801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217199600)
 
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
@@ -237,6 +263,8 @@ Davalı vekili, davacının işe başlaması için usulüne uygun olarak davet e
 Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/6965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227565000)
 
 Davacı vekili, 03/02/2012 tarihinde ... plakalı araç sürücüsü olan davalının, kusurlu olarak müvekkiline kasko sigortalı olan ... plakalı araca çarparak hasar verdiğini, sigortalı araçta meydana gelen hasarın yüksekliği nedeniyle pertotal işlemi uygulandığını, sigortalı aracın rayiç değeri olan 33.000,00 TL'den 21.900,00 TL sovtaj değerinin düşülmesi sonucu 11.100,00 TL hasar bedelinin 28/02/2012 tarihinde sigortalıya ödendiğini, trafik kazası tespit tutanağına göre davalının %75 kusurlu olduğunun tespit edildiğini, davalı sürücü aleyhine ... İcra Müdürlüğü'nün 2012/13797 sayılı dosyasında icra takibi başlatıldığını, davalının borca itiraz ettiğini belirterek davalının itirazının iptaline karar verilmesini talep etmiştir.
 

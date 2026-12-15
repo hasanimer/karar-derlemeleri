@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2020/19615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626523000)
+
 Davacı-karşı davalı vekili; davalının müvekkiline ait şirkette son derece gizli ve teknik projelerde sistem mühendisi olarak çalışmaya başladığını, istifa ederek ayrıldığını, ihbar süresinin sadece bir haftasına uyduğunu belirterek beş haftalık ihbar süresi için ihbar tazminatı borcu bulunduğunu, ayrıca davacının ayrılmadan önce elli civarında gizli belgeyi harici bir cihaza kopyaladığını, davacının kötü niyetli olduğunu, taraflar arasındaki iş sözleşmesinin bilgi güvenliği politikası başlıklı 5. maddesine aykırılık teşkil ettiğini, bu nedenle cezai şart alacağının tahsilini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ve bu karara karşı istinaf ba�
 
 ## Yargıtay 3. HD 2020/4655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604128700)
+
 Davacı, borçlu ... ile 01.07.2003 tanzim tarihli Avukatlık Ücret Sözleşmesi imzalandığını, bu sözleşmeye göre Kemer Kadastro Mahkemesinin 1995/140 E sayılı dosyasının takibi karşılığında borçlu tarafından 500.000 USD ve KDV’nin 10.12.2006 tarihinde nakden ve defaten avukatlık ücreti olarak ödeneceğinin kararlaştırıldığını, Kemer Kadastro Mahkemesi’nin 1995/140 E sayılı dosyasının takibini büyük bir özen ve titizlikle yerine getirdiğini, 2000 yılından 2010 yılına kadar tam on yıl süre ile bahsi geçen davayı kesintisiz olarak takip ettiğini ve kararın kesinleşip infaz edilmesini takiben de bu dava ile ilgili vekillik görevini başarı ile tamamladığını, sözleşme ile kararlaştırılan vekalet ücretinin ödenmemesi üzerine borçlu aleyhine icra takibi başlatıldığını, davalı borçlu tarafından takibe itiraz edildiğini, borçlu itirazının haksız ve kötü niyetli olduğunu ileri sürerek; borçlunun icra takibine itirazının iptaline, takibin devamına, asıl alacağın %40'ı oranında icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
 Davalı, davanın reddini istemiştir.
@@ -51,6 +55,8 @@ Somut olayın özelliği ve dosya kapsamından ücret sözleşmesine dayanak Kem
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ...’ın temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2020/4269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586653700)
 
 Davacı vekili, müvekkilinin davalı yanında şirket avukatı olarak 26/01/2006-08/08/2014 tarihleri arasında çalıştığını, davacının iş sözleşmesinin işverence haklı neden olmaksızın feshedildiğini, davacının sadece sendikaya üye olduğunu, sendikaya üye olmanın Anayasal bir hak olduğunu, hiç kimsenin sendikaya üye olmaya ve üyelikten ayrılmaya zorlanamayacağını, davacının koşulları taşıması sebebiyle sendika üyesi olduğunu, kapsam dışı personel listesinde şirket avukatının bulunmadığını belirterek kıdem ve ihbar tazminatı, sendikal tazminat ile toplu iş sözleşmesinden kaynaklanan kıdem primi, giyim ödentisi ve yakacak yardımı alacaklarının tahsilini talep etmiştir.
 
@@ -75,6 +81,8 @@ SONUÇ :Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 21. HD 2019/2185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520014800)
+
 Davacı vekili; Kuruma eksik yatırılan sigorta primlerinin aldığı maaş oranında tamamlattırılmasını istemiştir.
 
 …
@@ -90,6 +98,8 @@ Davalı Kurum vekili; dava dilekçesimde belirtildiği gibi davacının sorumlu 
 G)SONUÇ:Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebeplerden dolayı 6100 sayılı HMK'nun 373/1. maddeleri uyarınca KALDIRILMASINA …
 
 ## Yargıtay 13. HD 2018/5349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423952400)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -107,6 +117,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan hük
 
 ## Yargıtay 16. CD 2017/3341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/341558200)
+
 Avukatlık Kanununun 36. maddesinde, “Avukatların, kendilerine tevdi edilen veya gerek avukatlık görevi, gerekse Türkiye Barolar Birliği ve barolar organlarındaki görevleri dolayısıyla öğrendikleri hususları açığa vurmaları yasaktır” denilmiş, ikinci fıkrada ise avukatların öğrendikleri hakkında ancak müvekkillerinin izin vermesi durumunda tanıklık edebileceği, ancak bu halde de tanıklıktan çekinme hakkına sahip oldukları belirtilmiştir.
 
 Avukatlar hakkındaki arama ve elkoyma koruma tedbirleri de özel olarak düzenlenmiştir. Bunun sonucunda avukatın mesleği gereği elinde bulunan, savunmaya dair olan ve müvekkili ile ilgili belgelerin genel kurallara göre yapılacak aramada ve el koymada açığa çıkmasının önüne geçilmiş, avukatın sır saklama yükümlülüğüne uygun kurallar getirilmiştir.
@@ -117,6 +129,8 @@ Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde
 
 ## Yargıtay 17. CD 2016/6634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548138400)
+
 2-5271 sayılı CMK'nın 46/1-a maddesinde, avukatların, bu sıfatları dolayısıyla veya yüklendikleri yargı görevi sebebiyle öğrendikleri bilgiler hakkında tanıklık yapabilmeleri için açıkça temsil olunan kişinin muvafakatının gerektiğinin, aynı maddenin son bendinde de, muvafakat bulunsa dahi avukatın tanıklık yapmaya zorlanamayacağının öngörüldüğü; 1136 sayılı Avukatlık Yasası'nın 36. maddesinde de avukatların, kendilerine tevdi edilen veya görevleri gereği öğrendikleri hususları açığa vurmalarının yasak olduğu, bu hususlar hakkında tanıklık edebilmeleri için iş sahibinin muvafakatını almış olmaları gerektiği yönündeki, 5271 sayılı CMK'nın 46. maddesi ile aynı doğrultudaki düzenleme karşısında, sanıkların soruşturma aşamasında müdafiilik görevini üstlenen avukat ...'in, sanıklar tarafından verilmiş bir muvafakat işlemi bulunmadığı ve tanıklıktan çekinme hakkı da hatırlatılmadığı halde tanık sıfatıyla dinlenmesi ile beyanlarının hükme esas alınması, …
 
 …
@@ -124,6 +138,8 @@ Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde
 Bozmayı gerektirmiş, sanıklar ... ve ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/3644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224269700)
 
 Davacı, davalının vekili olarak, dava ve icra dosyalarını takip ettiğini, vekalet görevini özenle ve gereği gibi yerine getirmekte iken davalı tarafından 26.6.2013 tarihli azilname ile hiçbir gerekçe gösterilmeden azledildiğini, vekalet ücretlerinin ise ödenmediğini, haksız azil nedeniyle mesleki itibarının da zedelendiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, toplam 88.906,00 TL vekalet ücreti alacağının temerrüt tarihi olan 9.7.2013 tarihinden itibaren işletilecek yasal faizi ile birlikte tahsiline, ayrıca 25.000,00 TL manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -147,6 +163,8 @@ SONUÇ : 1. bentte açıklanan nedenlerle temyiz edilen hükmün davalı yararı
 
 ## Yargıtay 13. HD 2015/31650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123998000)
+
 Davacı, davalılardan A.. Ş.., N.. Y.. ve R..
 
 …
@@ -167,6 +185,8 @@ Yine Avukatlık Kanunu’nun 174. maddesi de, vekaletten azil veya istifaya, bun
 SONUÇ : 1. bentte açıklanan nedenlerle temyiz edilen hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/27109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103139800)
 
 Davacı, davalıların avukatı olarak G.. İlçesi Y.. Köyünde bulunan bir kısım parseller ile K..
 
@@ -189,6 +209,8 @@ SONUÇ : 1. bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/4436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94509700)
+
 Dava, haksız eylem nedeniyle maddi ve manevi tazminat istemlerine ilişkindir.
 
 …
@@ -201,11 +223,15 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenlerle BOZULMASINA ve 
 
 ## Yargıtay 5. CD 2013/9072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011635400)
+
 Avukat olan sanığın, olay tarihinde piyasaya sahte para sürmek suçundan hakkında soruşturma yürütülen ve Eyüp Emniyet Müdürlüğü Çocuk Büro Amirliğine getirilip kimlik tespiti yapılan müvekkili ...'in gerçek kimlik bilgilerini gizleyip kardeşi ...'in kimlik bilgilerini beyan ettiği ve bu kapsamda kimlik tespit tutanağı düzenlendiği, müdafii olan sanığın bu durumu bilmesine rağmen kimlik tespit tutanağını imzaladığı, ... isimli şahsın nezaret çıkış raporu alındığı sırada hastaneden kaçtığı ve hakkında ... kimlik bilgileri ile yakalama emri çıkarıldığı, ...'in daha sonra yakalanması sonucunda olayın ortaya çıktığı, eyleminin Avukatlık Kanununun 36. maddesindeki sır saklama mükellefiyeti kapsamında değerlendirilemeyeceği anlaşılmakla yüklenen suçun tüm unsurlarıyla oluştuğu gözetilmeden dosya kapsamı ve oluşa uygun düşmeyen gerekçelerle yazılı şekilde beraet kararı verilmesi, …
 
 Kanuna aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/6083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549004100)
 
 Davacı, dava ve ıslah dilekçesinde, davalının vekili olarak Kandıra Asliye Hukuk Mahkemesinde 2008/343 esas sayılı davayı takip ettiğini, ancak davalı tarafından azledildiğini, azlin haksız olduğunu ileri sürerek, yazdığı ihtarname ve takip etmiş olduğu dava nedeniyle gerek akdi, gerekse karşı taraf vekalet ücretleri olarak toplam 30.276,31 TL’nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -223,6 +249,8 @@ Aksinin kabulü, Anayasa’da düzenlenip güvence altına alınmış olan savun
 SONUÇ:Yukarda açıklanan nedenlerle temyiz edilen hükmün, temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/19197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065783100)
 
 Davacı vekili, müvekkilinin avukat olduğunu, dava dışı...’nın eşi ... hakkında açtığı nafaka artırım davasını vekil olarak yürüttüğünü, davanın lehlerine sonuçlanması sonrası icra takibinde bulunduklarını, bu sırada dava dışı ...’nın davacının hesabına 1.853,70 TL havale gönderdiğini, müvekkilinin havaleden 04.03.2005 tarihinde haberdar olduğunu, parayı 07.03.2005 tarihinde çekerek icra dosyasına yatırdığını, olay nedeniyle ...’nın icra takibine konu borcu vekilin hesabına yatırdığını, buna rağmen hakkında icra takibinde bulunulduğunu, bu şekilde vekilin görevini kötüye kullandığı iddiasıyla Nevşehir Barosu’na davacıyı şikayet ettiğini, bu nedenle müvekkilinin itibar ve onurunun zedelendiğini, bankanın sır saklama yükümlülüğünü ihlal ettiğini, gelen havaleyi müvekkiline bildirmeden hesabına aktaramayacağını ileri sürerek, 100.000 TL manevi tazminatın 04.03.2005 tarihinden itibaren yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 

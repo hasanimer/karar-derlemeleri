@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2026/303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199164700)
+
 Davalılar vekili, savunmasında özetle; dava dışı ... Ltd.
 
 …
@@ -42,6 +44,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalılar vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 43. HD 2026/144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195741600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Toplanan tüm deliller birlikte değerlendirildiğinde, Asıl davada davacının, dava dışı .... A.Ş. ile ...
 
 …
@@ -58,6 +62,8 @@ Asıl ve birleşen dosya davacısı vekili ve asıl ve birleşen dosya davalıs�
 
 ## İstanbul BAM 3. HD 2025/2648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178827200)
+
 Kefalet, sözleşmesi incelendiği ise; bahse konu sözleşmenin kefil tarafından el yazısı ürünü olmadığı, matbu, bilgisayar çıktısı sözleşme olduğu, davalı kefilin takibe konu borçtan sorumlu olup olamayacağı yönündeki hukuki ve nihai değerlendirmenin mahkemenin takdirinde olduğu" belirtilmiştir.İtiraz üzerine alınan 07/07/2024 tarihli ek bilirkişi heyet raporunda özetle; "... Dosyada bir fotokopisi sunulan sözleşmenin 2 numaralı sayfası ile 13 numaralı ve ekinde bulunan kaşe ve imzanın davalı firmaya ait olduğu anlaşılmakla, davalının söz konusu sözleşmenin yanıltma ile imzalandığı yönündeki beyanları teknik incelemenin kapsamı dışında olmak üzere, sözleşmenin teknik açıdan geçerli bir sözleşme olarak kabul edilmesi gerektiği anlaşılmaktadır. Davacı tarafından sunulan 20.03.2021 imza tarihli sözleşmede; sözleşmenin süresinin 12 ay olduğu ve taraflardan birinin bitim tarihinden 60 takvim günü öncesinde yazılı olarak bildirimde bulunmadığı sürece otomatik olarak uzayacağının hüküm altına alındığı görülmektedir.
 Dava konusu faturalardan 3 tanesinin sözleşmenin davalı-alıcı tarafından tedarikçi değişikliğine gidilmesi sebebiyle fesih edilmesinden kaynaklı olarak, yine sözleşmede belirlenen usulle tahakkuk ettirilmiş cezai şart faturaları olduğu anlaşılmaktadır. Dolayısıyla, sözleşmede feshin nasıl olacağı açıkça belirlenmiş olmakla, davalı tarafın sözleşmeyi bitim tarihinden önce üstelik yazılı bildirim yapmaksızın feshetmesinin sözleşmenin ilgili hükümlerine aykırılık teşkil ettiği kesin olarak anlaşılmaktadır. Bu durumda, kefalet konusundaki hukuki değerlendirmeler sayın Mahkemenin takdirinde olmak üzere, teknik açıdan doğru ve geçerli olarak kabul edilmesi gerektiği kanaatine varılan sözleşmenin nasıl feshedileceğine dair sözleşmede açıkça tanımlanan usuller dışında tedarikçi değişikliğine giderek feshetmesinin sözleşmenin ilgili maddesi gereği cezai koşul doğuran bir eylem olarak değerlendirilmesi gerektiği yönünde görüş ve kanaate varılmış olur. Taraflar arasındaki sözleşmenin 7.1 maddesinde gecikme durumunda aylık %.5 oranında faiz uygulanmasının da kararlaştırıldığı görülmektedir.
 
@@ -68,6 +74,8 @@ Taraflardan herhangi birisi sözleşme hitam tarihinden altmış gün öncesi ka
 beyanının geçerli kabul edilmesi gerektiğinden,davalının takibe itirazında haklı olmadığı anlaşılmıştır.Bilirkişi raporu denetime elverişli mahkemenin kararı hukuk ve usule uygun bulunmuştur.Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre davalıların istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 43. HD 2025/1991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187941000)
 
 Davalı asile usulüne uygun olarak dava dilekçesi ve tensip tutanağının tebliğ edildiği, ancak süresinde herhangi bir cevap dilekçesi sunmadığı anlaşılmıştır.
 
@@ -86,6 +94,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 14. HD 2025/1971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187397100)
+
 Banka ile asıl borçlu arasında düzenlenen genel kredi sözleşmesindeki miktar hanesinde 2.000.000 TL yazılı olup, genel kredi sözlemesinde bu miktarda limit tahsis edildiği, limit arttırım belgesinde de arttırılan limitin 2.00.000 TL olarak belirtildiği, sözlemede davalı ...'ın müteselsil kefil olarak yer aldığı, sözleşme ve kefalet tarihinde yürürlükte olan 818 sayılı BK'nın kefalete ilişkin hükümlerine uygun olduğu anlaşılmıştır. Zira 818 sayılı BK'nın 484. maddesi uyarınca kefalet sözleşmesinin geçerli olabilmesi için, yazılı olması ve kefilin sorumlu olacağı miktarın belirli olması zorunludur. Kefilin sorumluluğu, kefalet limitindeki miktar ile temerrüdünün hukuki sonuçları ile sınırlıdır.
 Sözleşmenin mülga 818 sayılı BK'nın yürürlülükte bulunduğu tarihte imzalandığı dikkate alındığında 818 sayılı BK'nın 484-485. maddeleri kapsamında kefaletin geçerli olduğu, yine kredi sözleşmesinde müteselsil kefil için sözleşmede ayrıca kefalet limitinin bulunmadığı hallerde, geçerli bir kefalet mevcut olup, sözleşmedeki kredi limitinin kefalet limitini de belirlediği, sözleşmenin başında da kredi limitinin 2.000.000 TL olarak belirtildiği anlaşılmaktadır.Her ne kadar mahkemece 6098 sayılı TBK'nın hükümleri kapsamında değerlendirme yapılmış ise de, sözleşmenin yapıldığı tarihte yürürlükte olan BK hükümlerine göre istinaf eden davalının müteselsil kefilliği geçerli olduğundan bu husus esasa etkili görülmemiş ve kaldırma sebebi yapılmamıştır. 818 sayılı BK'nın 487. maddesi uyarınca kefil, borçlu ile beraber müteselsil kefil ve müşterek müteselsil borçlu sıfatı ile veya bu gibi diğer bir sıfatla borcun ifasını deruhde etmiş ise alacaklı asıl borçluya müracaat ve rehinleri nakde tahvil ettirmeden evvel kefil aleyhinde takibat icra edebilir.
 Davalı ..., BK'nın 487. maddesi kapsamında müteselsil kefil olup davacı banka tarafından asıl borçlu ve davalı müteselsil kefil aleyhine kat ihtarı düzenleyerek icra takibi başlatmasında usul ve yasaya aykırılık görülmemiştir.Kefilin sorumluluğu ile ilgili BK'nın 490. maddesi hükmüne göre kefil, borcun aslı ile beraber borçlunun kusur veya temerrüdünün kanuni neticelerinden de sorumludur.
@@ -95,6 +105,8 @@ Davalı ..., BK'nın 487. maddesi kapsamında müteselsil kefil olup davacı ban
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı ... vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2025/1920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184216000)
 
 Davacı vekili istinaf dilekçesinde özetle;
 Kredi sözleşmesinin kefalet ile ilgili bölümlerinde kefaletin doğmuş ve doğacak tüm borçları kapsayacağı hükmü yer aldığını, bu sebeple gayrinakdi alacak ile ilgili davalının sorumlu tutulamayacağına ilişkin hükmün doğru olmadığını, kredi sözleşmesinin kefalet ile ilgili bölümlerinde kefaletin doğmuş ve doğacak tüm borçları kapsayacağı hükmü yer aldığını, bu sebeple kararda belirtilen gayrinakdi alacak ile ilgili davalının sorumlu tutulamayacağı hükmünün kendi içerisinde de çelişkili olduğunu, gayri nakdi alacak tazmin, ödeme gibi nedenlerle nakdi alacağa dönüştüğünde kefilin bu borçtan sorumlu olduğunu ama tazmin edilmez de depo edilmesi talep edilirse kefilin sorumluluğu bulunmadığını, bu şekilde bir kararın çelişki içerdiğini beyanla, Yerel mahkemenin 2022/864 K. sayılı kararının istinaf incelemesi neticesinde aleyhe olan hükümlerinin kaldırılmasını ve yeniden yargılama yapılarak talepleri doğrultusunda gayrinakdi alacak içinde davanın kabulüne, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep etmiştir.Davalı vekili istinaf dilekçesinde özetle; kefalet sözleşmesinin geçerli olmadığını, davalının eşinin rızasının alınmadığını, kefalet
@@ -111,6 +123,8 @@ Tarafların istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi ge
 
 ## İstanbul BAM 12. HD 2025/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177763000)
+
 Dava, davalı bankanın davacı kefile karşı başlatılan icra takibi kapsamında davalıya yaptığı ödemenin istirdatı istemine ilişkindir.
 
 …
@@ -124,9 +138,13 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Ankara BAM 21. HD 2025/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182239500)
+
 Bu durumda mahkemece ihtiyati haciz talep eden bankanın karşı taraf kefil ... ... (...) yönünden ihtiyati haciz talebine konu alacağının varlığına ilişkin yaklaşık ispat koşulunu sunulan genel kredi sözleşmesi, Business Card sözleşmesi, hesap kat ihtarnameleri, tebliğ evrakları ile gerçekleştirdiği, karşı taraf ... ... (...)'nın kefalet tarihinde bekar olup, eş rızasının aranmayacağı, anılan kefilin kefaletinin TBK'nun 583 vd. Maddelerindeki şekil koşullarına uygun olduğu, hesap kat ihtarnamesinin asıl borçluya tebliği nedeniyle kefile başvuru koşulunun gerçekleştiği gözetilerek karşı taraf ... ... (...) yönünden ihtiyati haciz talebinin kabulüne karar verilmesi gerekirken yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
 
 ## İstanbul BAM 13. HD 2025/1576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170377800)
 
 A.Ş. ile 150.000,00 TL ve 300.000,00 TL limitli Genel Kredi Sözleşmesi imzaladığı, Kefiller ... ... ve ...'in müteselsil kefil sıfatı ile, sözleşme limitleri ile sınırlı olmak üzere sözleşmeleri imzaladıkları, 6098 Sayılı BK'nın 583 ve 584'ncü maddeleri açısından yapılan değerlendirmede, kefaletlerin geçerli olduğunun anlaşıldığı,Borcun ödenmemesi üzerine; 26.04.2018 Tarihinde Banka'nın 24.04.2018 tarihinde hesabı kat ettiğini belirterek T.C. Beyoğlu 47. Noterliği vasıtası ile ...
 Yevmiye Numaralı ihtarnameyi keşide ettiği, ödeme için 1 gün süre verdiği, 28.04.2018 tarihinde ihtarnamenin kefillere tebliğ edildiği, asıl borçluya keşide edilen ihtarnamenin ise adreste tanınmıyor ibaresi ile iade edildiği, ancak asıl borçlu müşteri'nin (Orta Asya ...) adresinin sözleşmede okunamadığı, 14.07.2017 tarihli Türkiye Ticaret Sicili Gazetesi'nde belirtilen adrese keşide edildiğinin görüldüğü, bu nedenle ihtarnamenin 30.04.2018 tarihinde tebliğ edilmiş sayılması gerektiği, 30.04.2018 tarihinde kefiller açısından sürenin dolduğu (29.04.2018 tarihinin hafta sonu tatili olması nedeniyle), ancak ödeme yapılmadığı, gün sonundan itibaren kefiller açısından temerrüdün oluştuğu kanaatine varıldığı, asıl borçlu açısından ise sürenin 02.05.2018 tarihinde (01.05.2018 tarihinin resmi tatil olması nedeniyle) dolduğu, ancak ödeme yapılmadığı, 06.05.2019 tarihinde davacının İstanbul Anadolu 9.İcra Dairesi'nin ... numaralı icra dosyasında;
@@ -143,6 +161,8 @@ TBK'nın 584 üncü maddesi gereğince, eşlerden biri mahkemece verilmiş bir a
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İSTANBUL ANADOLU 6. ASLİYE TİCARET MAHKEMESİ'nin 07/10/2021 tarih ve 2020/343 Esas - 2021/1047 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/1518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179198100)
 
 Takibe girişmekte kötüniyetli bulunduğu borçlu tarafından açıkça kanıtlanmış olan ya da öyle olduğu ayrıca kanıtlanmasına gerek olmadan dosya kapsamından açıkça anlaşılabilen alacaklı aleyhine kötü niyet tazminatına hükmedilebilir. Somut olayda ise bir finansman şirketi olarak kredi sözleşmesindeki imzanın huzurunda atılmasını sağlamayan davacı, sözleşmeye imzalar atılırken imzaların atan kişiye aidiyeti noktasında gerekli dikkat ve özeni göstermek mecburiyetinde olup, kredi sözleşmesindeki imzanın davalıya ait olup olmadığını da bilebilecek durumdadır. Bu durumda sözleşmedeki kefalet imzasının davalıya ait olmadığının belirlenmesi nedeniyle, davacının kötü niyetli olduğunun kabulü gerekmekte olup, davacı aleyhine kötü niyet tazminatına hükmedilmesi gerekirken reddine karar verilmesi doğru olmamıştır.Davalı ... ... vekili, kefalet sözleşmesinin TBK'nın 20 vd maddeleri gereği genel işlem koşulları kapsamında denetlenmesi gerektiğini ileri sürmüştür. Davaya dayanak kefalet sözleşmesi ise 6098 sayılı TBK'nın yürürlük tarihinden önce imzalanmıştır.
 Bu nedenle söz konusu sözleşmenin, 818 sayılı BK'da bulunmayan ve sonradan yürürlüğe giren 6098 sayılı TBK'da düzenlenen genel işlem koşulları denetimine tabi tutulması mümkün değildir. Bu itibarla davacı vekilinin kefalet sözleşmesinin şekil şartlarına aykırı ve genel işlem koşulları bakımından geçersiz olduğu yönündeki istinaf sebebi yerinde görülmemiştir.Kefalet sözleşmeleri 6098 sayılı TBK'nın yürürlük tarihinden önce 02.11.2011 tarihinde imzalanmış olup, sözleşmenin geçerliliği bakımından o tarihte yürürlükte olan 818 sayılı BK hükümlerine tabidir.818 sayılı BK'nın 484. maddesi uyarınca ise, kefalet sözleşmesi nin geçerli olması için yazılı şekilde yapılması ve kefilin sorumlu olduğu kefalet limitinin gösterilmesi gereklidir. Somut olayda da kefalet sözleşmesi yazılı olarak düzenlenmiş olup kefalet limiti gösterildiğinden, sözleşme geçerli ve bağlayıcı niteliktedir.

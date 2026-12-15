@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 19. HD 2019/820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489010500)
+
 …
 
 : Taraflar arasında davacının bankadan alacağı temlik aldığı hususunda uyuşmazlık yoktur. Uyuşmazlık, temlik eden ile davalı arasında yapılan 28/12/1994 tarihli garanti sözleşmesinin kefalet akdi olarak değerlendirilip değerlendirilemeyeceği, garantör konumunda bulunan davalının dava dışı kredi kartı borçlusunun borçlarından dolayı sorumluluğunun bulunup bulunmadığı ve miktarı hususundadır. İlk derece mahkemesince, İİK.'nun 67. Maddesine dayalı olarak açılan itirazın iptali davasına dayanak icra dosyası celp edilmiş, 28/12/1994 tarihli garanti sözleşmesi, banka kayıtları dosya arasına alınarak tarafların iddia ve savunmaları kapsamında bilirkişi raporu alınmıştır.İlk derece mahkemesince, " ... Davalı “Garanti Sözleşmesi” başlıklı, içeriğinde kredi limiti bulunmayan bir belgeyi garantör sıfatı ile imzalamıştır. Davalının garanti sözleşmesini imzalamasında kişisel çıkar veya menfaati bulunduğu hususu davacı tarafından iddia ve ispat edilemediğinden sözleşmenin kefalet sözleşmesi niteliğinde olduğu anlaşılmıştır. Davalının kefaletinin geçerli olabilmesi için sözleşmenin yazılı şekilde yapılması, kefilin sorumlu olacağı muayyen miktarın (limitin) gösterilmesi zorunludur.
@@ -44,6 +46,8 @@ müteselsil kefil borçlu ... A.Ş. yönünden kaldırılmasına, HMK'nın 353/1
 
 ## İstanbul BAM 14. HD 2019/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491030600)
+
 Karara karşı davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi HMK'nın 355. maddesi uyarınca istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Her ne kadar mahkemece ihtiyati haciz talebinin reddine karar verilmiş ise de; İİK'nın ihtiyati haciz koşullarını düzenleyen 257. maddesinde, vadesi gelmiş ve rehinle temin edilmemiş bir para borcunun alacaklısının borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz malları ve alacakları ile diğer haklarını ihtiyaten haczettirebileceği düzenlenmiştir. Aynı Yasa'nın 258. maddesi uyarınca alacaklının, alacağın varlığı ile haciz sebepleri hakkında mahkemede olumlu şekilde kanaat uyandırması gerekli ve yeterli olup, buradaki ispat asıl davadaki gibi tam bir ispat değil yaklaşık ispattır. Diğer hukuki himaye tedbirlerinde olduğu gibi, ihtiyati hacizde de amaç, davaya ilişkin yargılamadan farklı olarak, maddi hukuka dayanan hak bakımından nihai bir karar verip, uyuşmazlığı esastan sona erdirmek değildir.
 Yani ihtiyati haciz kararı verilebilmesi için ispat gerekmez, yaklaşık ispat için delil sunulması yeterli olup, alacaklının ilişkisinin varlığını ve muaccel olduğunu tam ve kesin olarak ispat etmesi aranmamaktadır. Somut olayda, dava dilekçesine ekli belgelerden ihtiyati haciz talep eden banka ile dava dışı tacir arasında genel kredi sözleşmesi imzalandığı, davalının da kredi sözleşmesinin müşterek ve müteselsil kefili olduğu, talep eden tarafından hesabın kat edilerek karşı taraf davalıya ihtarname gönderildiği anlaşılmakla ve yaklaşık ispat kuralından hareketle, somut olayda ihtiyati haczin koşullarının mevcut olduğu, talep eden vekilinin ihtiyati haciz talebinin kabulü gerekirken yanılgılı değerlendirme ile yazılı şekilde talebin reddine karar verilmesinin isabetli olmadığı kanaatine varılmıştır. Açıklanan bu gerekçelerle, davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu ihtiyati haciz talebinin reddine dair 21.01.2019 tarihli ara kararının İİK'nın 258/son ve HMK'nın 353/1.b.2. maddeleri uyarınca kaldırılarak, ihtiyati haciz talebinin teminat karşılığı ve dava değeri üzerinden kabulüne dair aşağıdaki karar verilmiştir.
 
@@ -59,6 +63,8 @@ Somut olayda, taraflar arasındaki genel kredi sözleşmesi ve buna ilişkin hes
 
 ## İstanbul BAM 14. HD 2018/1470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457164800)
+
 İlk derece mahkemesince 21/05/2018 tarihli kararla; ihtiyati haciz isteminin kabulü ile 814.982,00 TL alacağın temini bakımından, %15 teminat karşılığında İİK'nın 257 vd. maddeleri uyarınca borçluların menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacaklarının, İcra İflas Kanunu'ndaki tahditler dairesinde ihtiyaten haczine karar verilmiştir.
 
 …
@@ -66,6 +72,8 @@ Somut olayda, taraflar arasındaki genel kredi sözleşmesi ve buna ilişkin hes
 Senetlerin üzerinde teminat senedi olduğuna yönelik hiçbir belge bunulmamıştır. Senedin tanzim tarihinin vade tarihinden sonraki bir tarihte olmasının ihtiyati haciz istemine engel teşkil etmeyeceği, senedin keşideci ve kefilin imzasını taşımadığı için kambiyo vasfında olmadığına yönelik itirazların İİK’nın 265. maddesinde sınırlı olarak sayılmış bulunan sebeplerden olmayıp, mahkemenin ihtiyati hacze itirazın reddine karar verilmesinde bir isabetsizlik bulunmadığın kanaatine varıldığından, ihtiyati hacze itiraz edenlerin istinaf başvurusunun HMK'nın 353/1.b.1.maddesi uyarınca reddine dair aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2018/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479502500)
 
 …
 

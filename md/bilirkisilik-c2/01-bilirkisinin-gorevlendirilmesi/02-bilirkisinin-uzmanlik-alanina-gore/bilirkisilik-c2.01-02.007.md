@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2018/9452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465479100)
+
 Davalılar vekili; davanın ... Köyü adına açılmasının doğru olmadığını, köyün iki kısımdan oluştuğunu, ...
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 3. HD 2018/8722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448527000)
+
 Davacı; ......hattı kullanıcısı olduğunu, internet aracılığı ile “.......” isimli arkadaşlık sitesine ........’e mesaj göndermek suretiyle üye olduğunu, bu sitenin internet sayfasında “ siteye üyelik paket ücretinin vergiler dahil 4 TL olduğu ücretsiz profil oluşturulabileceği, resim eklenebileceği sınırsız mesajlaşılabileceği, sitenin günlük 99 kuruş karşılığında 24 saat kullanılabileceği” bilgilerine yer verildiğini, 2013 yılı Ağustos ayı faturası 9.762 TL tutarında tahakkuk ettirilince müşteri hizmetlerini aradığını, araştırma yapacağının söylenmesi üzerine aleyhinde icra takibi yapılmaması için kısmi ödeme yaptığını, Eylül ayı faturasının ise, 8.563 TL geldiğini, müşteri hizmetlerince yine problemin çözüleceği belirtildiğinden bir kısım ödeme daha yaptığını, ..... iletişim merkezine gittiğinde, şifaen 5.253 TL üyelik ücreti bulunduğunu, görüşme yaptığı kişilerin ücretinin de kendisine yansıtıldığını ve ekim ayı faturasının da 6.237 TL olduğunu öğrendiğini, ancak istemesine rağmen fatura dökümünün kendisine verilmediğini ileri sürerek, davanın kabulü ile fatura bedelleri toplamı 24.356,40 TL yönünden davalılara borçlu olmadığının tespiti ile, icra tehdidi altında kendisinden
 tahsil edilen 8.069,00TL'nin ödeme tarihlerinden itibaren işleyecek faizi ile birlikte davalılardan tahsilini istemiştir.
 
@@ -62,6 +66,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğin
 
 ## Yargıtay 14. HD 2018/7765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475023000)
+
 Dava temliken tescil veya yapı bedelinin tazmini olmazsa malzemelerin sökülüp iadesi istemine ilişkindir.
 
 Davacı 14337 parselin davalı ... adına olduğunu, diğer davalı ...'ın da ...'nin eşi olduğunu, ...'ın taşınmaza bina yapması için rıza göstermesi nedeniyle iyiniyetli olarak bina inşaa ettiğini, temliken tescil hukuki nedenine dayalı ... iptali ve tescil veya yapı bedelinin tazmini olmazsa malzemelerin sökülüp tarafına iadesini talep etmiştir.
@@ -80,6 +86,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının ka
 
 ## Yargıtay 3. HD 2018/5439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426782300)
+
 Davacı; davalı ... ile düğünlerinin hemen sonrasında davalı kayınvalidesi ...’in düğünde takılan tüm para ve hediye altınlara geri verme vaadi ile el koyduğunu, daha sonra da tatile gitmeden evvel yazlıkta emniyetli kasa olmadığı bahanesiyle tüm ziynet eşyalarını istediğini, vermek istemediğini ancak diğer davalı ...'ın da baskısı ile tüm takılarını davalı ...'ye verdiğini, davalının bugüne kadar altınları iade etmediğini, tatilin ikinci günü davalı ...'ın kendisine şiddet uygulayarak kendisini evden kovduğunu, ailesinin yanına sığınmak zorunda kaldığını, çeyiz ve şahsi eşyalarının da bugüne kadar iade edilmediğini beyan ederek 11 adet 22 ayar altın burma bilezik, bir çift 22 ayar altın küpe, bir tane 22 ayar altın gerdanlık, bir tane 22 ayar altın bileklikten oluşan bir takım 22 ayar altın set, bir altın yüzük, iki adet 22 ayar altın kelepçe, bir adet çeyrek altından oluşan ziynet eşyalarının aynen iadesine, olmadığı takdirde şimdilik 8.000,00 TL'sinin dava tarihinden itibaren yasal faizi ile davalılardan tahsiline, yine dava dilekçesinde ekli şahsi ve çeyiz eşyalarının da aynen iadesine, mümkün olmadığı takdirde şimdilik 2.000,00TL'sinin dava tarihinden itibaren yasal faizi ile
 davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -94,6 +102,8 @@ HMK'nun 266. maddesi hükmüne göre; çözümü hukuk dışında, özel veya te
 Bu durumda, seçilecek bilirkişinin mesleği itibarıyla konunun uzmanı olması gerektiği kuşkusuzdur.Davada, hükme esas alınan raporu hazırlayan bilirkişinin uzmanlık alanı belirli olmadığı gibi (12.06.2014 ve 19.06.2015 tarihli bilirkişi yemin ve teslim tutanaklarında emlakçı olduğu, diğer teslim tutanağında ise altın işinden anladığı belirtilmiştir.) mahkemece bu bilirkişi tarafından düzenlenen 15.07.2014, 14.07.2015 ve 19.10.2015 tarihli üç ayrı rapordan hangisine neden itibar edildiği de açıklanmamıştır.Mahkemece, dosyanın kuyumcu bilirkişiye tevdii ile, talep edilen ziynet eşyalarının gram, ayar ve niteliklerinin gözönüne alınarak, dosyada mevcut ... ve fotoğraflar incelenmek sureti ile, davacının talep ettiği ziynet eşyalarının, incelenen resim ve ... 'lerde hangilerinin mevcut olduğu, hangileri olmadığı tek tek yazılarak, buna göre davacıya takılan ziynetlerin hiçbir tereddüte yer vermeyecek şekilde belirlenerek Mahkeme, Yargıtay ve taraf denetimine elverişli bilirkişi raporu alınarak sonucuna göre hüküm kurulması gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bozmayı gerektirmiştir.SONUÇ:
 
 ## Yargıtay 17. HD 2018/5021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431185500)
 
 Davacılar vekili, 03.11.2012 tarihinde davalıların malik-sürücü ve trafik sigortacısı bulunduğu aracın davacıların kızları/kardeşleri ...'nın da aralarında bulunduğu yayalara çarptığını, ...'nın vefat ettiğini, 03/04/2013 tarihinde ... şirketi tarafından 9.803,00 TL kısmi ödeme yapıldığını belirterek, anne ... ve baba ... için ayrı ayrı 50.000,00'er TL, kardeş olan diğer davacılar için ayrı ayrı 25.000,00.TL manevi tazminatın kaza tarihi olan 03/11/2012 tarihinden işleyecek yasal faizi ile birlikte davalı ...'den, müvekkillerinin uğradığı maddi zararların tazmini için fazlaya ilişkin hakları saklı kalmak üzere 20.000,00 TL'nin kaza tarihi olan 03/11/2012 tarihinden işleyecek avans faizi ile birlikte davalı ... şirketinin sorumluluğu poliçe limiti ile sınırlı kalmak üzere davalılardan müştereken ve müteselsilen tahsilini talep etmiş, 17.10.2014 tarihli dilekçe ile talebini anne ... için 48.591,89 TL., baba ... için 40.287,88 TL olarak ıslah etmiştir.
 
@@ -110,6 +120,8 @@ Trafik kaza tespit tutanağında, davalı şirkete sigortalı araç sürücüsü
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ... şirketi vekilinin temyiz itirazlarının kabulü ile hükmün davalı ... şirketi yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/4809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430485400)
 
 Davacı vekili; davalının sevk ve idaresindeki kamyonet ile 06/08/2005 tarihinde seyir halinde iken müvekkilinin de içinde bulunduğu ...'ın kullandığı araca çarpması sonucu müvekkili ...'un ağır şekilde yaralandığını, annesi ...'ın da öldüğünü, kaza nedeni ile müvekkilinin vücudunda ağır hasarlar oluştuğunu, diz kapaklarının parçalanmış olup kazanın üzerinden iki yıla yakın bir zaman geçmesine rağmen halen yürüyemediğini ve yatalak durumda olduğunu, başkasının bakım ve tedavisine muhtaç olduğunu, kazadan önce müvekkilinin çocuk bakımı ve ev işlerine yardım gibi işlerle geçimini sağlarken mevcut hali ile de çalışamadığını, kazanç ve iş kaybı yanında kaza nedeniyle tedavi masrafları da yapmak zorunda kaldığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydı ile; kaza tarihi olan 06/08/2005 tarihinden itibaren işleyecek yasal faizi ile birlikte 2.000,00 TL maddi, (destekten yoksun kalma, kazanç kaybı ve tedavi gideri) yine kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müvekkilinin yaralanmasından dolayı 15.000,00 TL, annesinin ölümünden dolayı 25.000,00 TL olmak üzere toplam 40.000,00 TL manevi tazminatın davalıdan tahsiline, karar verilmesini talep etmiştir.
 
@@ -129,6 +141,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair t
 
 ## Yargıtay 15. HD 2018/3308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444406400)
+
 Dava, eser sözleşmesinden kaynaklanmış olup, sözleşme uyarınca davalıya yapılan ödemenin iadesi istemine ilişkindir.
 
 …
@@ -140,6 +154,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz iti
 …
 
 ## Yargıtay 10. HD 2018/862 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408831900)
 
 Dava, kurumca resen tahakkuk ettirilen fark işçilik nedeniyle prim ve gecikme zammı borcunun iptali ile asgari işçilik oranının tespiti istemine ilişkindir.
 
@@ -155,11 +171,15 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. CD 2018/640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396558200)
+
 Sanığın suç konusu kenevirlerin bulunduğu alan ile kendi fındık bahçesi arasındaki mesafenin en az 200 mt olduğuna ve kenevirleri kendisinin ekmediğine ilişkin savunması karşısında; mahallinde keşif yapılarak ziraat mühendisi, fen bilirkişisi ve uzmanlık alanı gereği konuya hakim diğer bilirkişilerden oluşan bir heyet tarafından suç konusu kenevirlerin ekili olduğu alan ile sanığın fındık bahçesi arasındaki mesafenin tespiti, olay tutanağından kenevir ekili olduğu bölgede bulunduğu ve kenevirlerin sulamasında kullanıldığı anlaşılan hortumun sanığın arazisinden geçirilmek suretiyle kullanılıp kullanılamayacağına ilişkin her türlü tereddütü giderir şekilde ayrıntılı rapor alınması ve kenevir ekili araziyi kullanan başka kimse bulunup bulunmadığına ilişkin olarak mahalli tanıkların da dinlenilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi, …
 
 Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2017/16151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391424900)
 
 Davacı üçüncü kişi vekili, 31.03.2011 günlü hacze konu iplik ve ham havluların üçüncü kişi şirkete ait olduğunu, mahcuzların fason dokunmak üzere dava dışı ... Limited Şirketine gönderildiğini, haciz adresinin Arteks Şirketinin adresi olduğunu belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini istemiştir.
 
@@ -177,6 +197,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı alacaklı vekilinin temyiz iti
 
 ## Yargıtay 3. HD 2017/13023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390941000)
+
 Davacı, davalının faturaları ödemediğini, başlatılan icra takibine de itiraz ettiğini ileri sürerek; itirazın iptaline ve icra inkar tazminatı ödenmesine karar verilmesini talep etmiştir.Davalı, 10/07/2010 tarihinde davacının yetkili temsilcisine başvurarak hatların iptalini talep ettiklerini, davacının iptal talebinden sonraki döneme ait bedelleri istediğini savunarak; davanın reddini istemiştir.Mahkemece; davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -186,6 +208,8 @@ HMK.nun 266 ve devamı maddeleri gereğince çözümü özel veya teknik bir bil
 Bu durumda, mahkemece; konunun uzmanı bilirkişiye uyuşmazlık hakkında rapor hazırlatılması ve varılacak sonuca göre hüküm oluşturulması gerekirken uzman olmayan bilirkişinin hazırladığı raporun hükme esas alınmış olması da usul ve yasaya aykırı olup, bozmayı gerektirmiştir.SONUÇ; Yukarıda 1. ve 2. bentte açıklanan nedenlerle hükmün HUMK.nun 428.maddesi gereğince davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2017/11837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369827300)
 
 Davalı; davacı ile müvekkili davalı arasında 09.04.2012 tarihinde "Avea Müsiad Kampanya Taahhütnamesi" adı altında 36 ay süreli sözleşme imzalandığını, ancak davacı tarafın tek taraflı olarak aylık ücretlere fahiş zam yaptığını ve sözleşmeyi ihlal ettiğini, bunun üzerine davalı müvekkilinin haklı nedenle sözleşmeyi feshettiğini belirterek davanın reddini istemiştir.
 
@@ -203,6 +227,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 17. HD 2017/9612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378153000)
+
 Davacılar vekili; 26.06.2015 tarihinde seyir halinde bulunan... plakalı ve davacılara ait olan araca, ...'nın sürücüsü ve maliki olduğu aracın yandan vurması ile meydana gelen trafik kazasında, davacılara ait aracın maddi hasara uğradığını belirterek fazlaya ilişkin haklar saklı kalmak kaydı ile 1.500,00 TL değer kaybı ve 500,00 TL maddi zarar olmak üzere toplam 2.000,00 TL'nin davalı ...'dan tahsilini talep etmiş, 10.03.2016 tarihli ıslah dilekçesiyle talebini 9.000,00 TL'ye artırmıştır.
 
 …
@@ -219,6 +245,8 @@ Bu durumda mahkemece, konusunda uzman makine mühendisi bilirkişiden dava konus
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ...'nın sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle davalı ...'nın temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/8270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387680500)
 
 Davacı vekili dava dilekçesinde; davalıların aleyhine yürüttükleri ... 4. ... Müdürlüğü'nün 2013/2096 Esas sayılı dosyasında gönderilen ödeme emrine 14/03/2013 tarihli dilekçe ile borca itiraz ettiklerini, borca yapılan itirazın haksız ve yersiz olduğunu, davalıların av tüfeği ile ateş etmeleri sonucu sürücü ... idaresindeki New Holland marka zirai iş makinesinin zarar gördüğünü, kazadan sonra iş makinesinde ekspertiz incelemesi yapıldığını, KDV dahil 16.966,19 TL zarar meydana geldiğinin tespit edildiğini, hasar miktarının müvekkil ... şirketince ödendiğini, davalıların itirazının haksız ve yersiz olduğunu, bu nedenlerle itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -238,10 +266,14 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar vekilinin s
 
 ## Yargıtay 20. HD 2017/8001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376371300)
+
 Kat Mülkiyeti Kanununun 35. maddesi (d) bendinde ortak gider aidatlarının toplanması yöneticinin görevleri arasında olup aynı Kanunun 35. maddesinin (i) bendi hükmü, kat mülkiyetine ilişkin borç ve yükümlerini yerine getirmeyenlere karşı yöneticinin dava ve icra takibi yapabileceğini öngörmektedir. Kanunun 20. maddesinin ikinci fıkrasında ise gider veya avans payını ödemeyen kat maliki hakkında diğer kat maliklerinden her biri ya da yönetici tarafından dava açılabileceği, icra takibi yapılabileceği hükme bağlanmıştır.
 Bu bilgiler ışığı altında dava dosyasının incelenmesinde dosya içindeki bilirkişi raporunun hüküm kurmak açısından yetersiz olduğu bilirkişinin uzmanlık alanının "hukuk" olup hesap ve mali konularda uzman mali müşavir gibi bilirkişiden dosyadaki faturalarla birlikte işletme projesi de göz önünde bulundurularak kayıt ve belgeler incelenerek kiracının sorumluluğunun kira bedeliyle sınırlı olduğu dikkate alınarak yapılan ödemeler ve sorumluluk yönünden rapor aldırılması gerekirken, hükme elverişli olmayan bilirkişi raporuyla hüküm tesis edilmiş olması nedeniyle hükmün yazılı nedenle BOZULMASINA, temyiz harcının istek halinde iadesine 18/10/2017 günü oy birliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2017/6470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361392900)
 
 Davacı; davalıların murisi olan ...'ın su abonesi olduğunu, murisin vefat etmesi nedeniyle mirasçıları hakkında su borcundan dolayı icra takibine geçildiğini, davalı olan mirasçıların borcun kendilerine ait olmayıp babalarının borcu olduğunu beyan ederek borca itiraz ettiklerini ve icra takibinin durduğunu ileri sürerek, yapılan itirazın iptali ile takip konusu borcun yasal faizi ile birlikte ödenmesini, asıl alacağın %20'den aşağı olmamak üzere icra inkar tazminatının davalılara yükletilmesine karar verilmesini talep ve dava etmiştir.
 

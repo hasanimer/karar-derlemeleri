@@ -37,6 +37,8 @@ Anayasa Mahkemesine göre avukatın kendisine tevdi edilen işle ilgili gelişme
 
 ## Danıştay 8. D. 2023/5706 E., 2024/2485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078859400)
+
 Türkiye Barolar Birliği Meslek Kuralları'nın 39. maddesinde yer alan kuralın 1136 sayılı Avukatlık Kanunu'nun 110. maddesinde sayılan Türkiye Barolar Birliğinin temel görevlerini yerine getirme amacına hizmet edecek nitelik taşımadığı gibi bağımsız savunmayı serbestçe temsil eden avukatlığın amacı ile de bağdaşmadığı, dava konusu kuralın, Avukatlık Kanununun 34., 76., 110., 134. 172. maddelerine ve Türk Medeni Kanununun 2. maddesine aykırı olduğu, kuralın amacının, eski avukatın takip ettiği dosyalarda ücret almadığı hallerde yeni avukatın işi alması durumunda, eski avukatın alacağına kavuşmasında mesleki dayanışmanın sağlanmaya çalışılması olduğu, bu halde ise yeni avukatın ancak müvekkiline eski avukata ücretin ödenmesi konusunda telkinde bulunabileceği, dolayısıyla yeni avukatın eski avukata yazılı bildirimde bulunmasının somut olarak hiçbir geçerliliğinin bulunmadığı, yeni avukatın eski avukattan işi alma konusunda muvafakat almasının ise mesleki bağımsızlık gereği düşünülemeyeceği, bu nedenle kuralın günümüz mesleki hayata katkı sağlamadığı, hukuki faydadan uzak olduğu ve hiçbir amaca hizmet etmediği belirtilmiştir.
 
 Dava konusu uyarma cezasına ilişkin işlem yönünden ise, müvekkillerinin önceki avukatla hukuki ilişkilerinin bittiğini beyan etmeleri ve artık bu dosyaların kendisi tarafından takip edilmesini istemeleri üzerine dosyaların düşmesini önlemek amacıyla önceki avukata yazılı bildirimde bulunmaya gerek duyulmadan dosyalara vekaletname sunulduğu, Avukatlık Kanununun 172. maddesinde, yazılı muvafakat alma yükümlülüğünün iş sahibine yüklendiği, iş sahiplerinin de noter onaylı beyanlarından önceki avukatın bu muvafakati verdiğinin anlaşıldığı, davacı avukatın, müvekkillerinin beyanlarına rağmen eski avukattan yazılı muvafakat alınıp alınmadığını sorgulamasının avukat-müvekkil arasındaki güven duygusunu zedeleyebileceği, meslek kuralı ile korunmak istenen hukuki değerin ihlal edilmediği, zira önceki avukatın vekalet ücreti alacağına yönelik müvekkillerine karşı hukuki girişiminin bulunmadığı, şikayet hakkının kötüye kullanıldığı, öte yandan suç ve cezaların yasallığı ilkesi uyarınca, hangi hallerde disiplin cezasının verilebileceği ancak yasada sayılması halinde mümkün olup uyarma cezasına disiplin cezaları arasında yer verilmekle birlikte hangi hallerde verilebileceği Avukatlık Kanununda
@@ -47,6 +49,8 @@ sayılmadığından dava konusu işlemin hukuka aykırı olduğu ve iptali gerek
 KARŞI OY : (X)- Dava, İstanbul Barosu'na kayıtlı avukat olan davacının, ''uyarma cezası" ile cezalandırılmasına ilişkin İstanbul Barosu Disiplin Kurulu'nun ... tarih ve E:..., K:... sayılı kararı ile bu kararın onanmasına dair Türkiye Barolar Birliği Disiplin Kurulu'nun ... tarih ve E:...
 
 ## Danıştay 8. D. 2019/6433 E., 2022/5804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938769200)
 
 DAVALI İDARENİN SAVUNMASI :
 
@@ -59,6 +63,8 @@ Açıklanan nedenlerle, yasal dayanağı bulunmayan ve hukuki belirlilik ilkesin
 
 ## Danıştay 8. D. 2019/145 E., 2022/2771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804050700)
+
 Seri davalarda ücret" başlıklı 22. maddesi yönünden, davacının iddialarının aksine seri dava da olsa, avukatın her dava için ayrı çalışma yaparak ve her dosya için ayrı emek sarf ederek dosyanın oluşumu ve yargılamaya ilişkin görevlerini özenle yerine getirme yükümlülüğünün bulunduğu, dava dosyasının çokluğunun avukatın emeğinin karşılığı olan ücretin azaltılması için bir sebep olamayacağı ileri sürülmüştür.
 
 2019 Yılı Avukatlık Asgari Ücret Tarifesi'nin "Avukatlık Ücret Tarifesi" bölümünde yer alan, Birinci Kısım, İkinci Bölümde yer alan 2. maddesinin (b) bendi yönünden, anılan işlemlerin avukatın tekel hakkı kapsamına alınmasının hak ve adaletin yerine getirilmesi bakımından gerekli olduğu, belirtilen işlemler nedeniyle iş ilişkisi içinde bulunan avukatların, bankalar, finans kuruluşları ve benzerlerine verilen her bir hukuki yardım için alacakları ücretin, avukatlar ile vergi daireleri arasında çıkabilecek uyuşmazlıkları çözümlemede yardımcı olacağı belirtilmiştir.
@@ -68,6 +74,8 @@ Seri davalarda ücret" başlıklı 22. maddesi yönünden, davacının iddialar�
 b) Diğer maktu ücretlerdeki artış oranı yönünden ise DAVANIN REDDİNE …
 
 ## Danıştay 8. D. 2017/1198 E., 2021/781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664164500)
 
 Öte yandan, her ne kadar şikayetli avukat tarafından söz konusu menfi tespit davasının, şirketin hak ve menfaatlerini korumak adına ve şirketi temsilen …adına açıldığı, vekalet ilişkisinin kurulabilmesi için temsil belgesinin noterden tanzim edilme şartının bulunmadığı, vekaletnamenin sonradan icazet verilmek suretiyle sözlü veya yazılı olarak düzenlenebileceği, tarafına verilen talimat yazısının da bu kapsamda değerlendirilmesi gerektiği yönünde yazılı beyanda bulunduğu görülmekte ise de; açılan menfi tespit davası dosyasına avukatın savunmasında bahsi geçen belgelerin değil; şikayetli avukatın tüm vekillik görev ve yetkilerinden azledildiği vekaletnamenin aslına uygunluğunun kendi imzasıyla onaylandığı vekaletname örneğinin sunulduğu anlaşıldığından, avukatın bu savunmasına itibar edilmesine hukuken olanak bulunmamaktadır.
 
@@ -87,6 +95,8 @@ yevmiye numaralı vekaletnamesi ile şikayetli avukatın şirket adına vekil ta
 
 ## Danıştay 6. D. 2016/6244 E., 2020/11026 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782804400)
+
 İlk Derece Mahkemesi kararının özeti: Temyize konu kararda; … ada, …,…,…,…,…,…,… parsel sayılı taşınmazların tevhidine … tarih ve … sayılı işlem ile karar verildiği görüldüğünden, söz konusu taşınmazlar yönünden karar verilmesine yer olmadığı, … ada, …,…,…,…,…,…,…,…,… parsel sayılı taşınmazlarda tevhit işlemlerinin yapılması istemiyle yapılan başvuru üzerine davalı belediye encümeni'nin … tarih ve … sayılı kararı ile söz konusu taşınmazların tevhidine karar verildiği, dava konusu işlem tarihi itibariyle anılan işlemin iptal edilmediği veya geri alınmadığı ve 5393 sayılı Belediye Kanunu'nun 16. maddesinde tevhit veya ifraz işleminin belediye encümeni tarafından onaylanması üzerine 15 gün içerisinde tapuya bildirim yapılacağı hükmüne yer verildiği görüldüğünden, dava konusu işlem tarihi itibariyle de anılan taşınmazlarda tevhit işlemi yapılmasına ilişkin belediye encümeni kararı bulunması nedeniyle dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -100,6 +110,8 @@ Temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 8. D. 2016/13906 E., 2020/4458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623071200)
+
 Bu durumda, şikayet tarihi itibarıyla şikayetli avukatların yasal hapis hakkı kapsamında kalan tutar henüz belli olmadığından ve bu hususun ancak adli yargıda karşılıklı açılan davalar neticesinde açıklığa kavuşturulduğu görüldüğünden, avukatların müşteki şirketten olan vekalet ücreti alacaklarına mahsuben icra takip dosyalarından tahsil ettikleri tutarlar üzerinde yasal hapis hakkı uygulayarak söz konusu tutarları uhdelerinde tutmaları sebebiyle kovuşturma izni verilmemesi işleminde hukuka aykırılık bulunmadığı, dolayısıyla bu kısım yönünden Mahkeme kararının onanması gerektiği düşünülmektedir.
 
 Diğer taraftan, toplam 116.808,00 TL alacağın tahsili için başlatılan ... İcra Müdürlüğü'nün 2010/10217 esas sayılı icra takibinde davacı iş sahibinin onayı ve bilgisi olmaksızın 07/05/2010 tarihli protokol ile toplam alacağın 85.000,00 TL'si üzerinden tarafların sulh olmaları iddiası yönünden ise, avukatın üstlendiği işlerin durumu ve olası sonuçları hakkında müvekkilini bilgilendirme zorunluluğunun bulunduğu, bir haktan vazgeçme anlamındaki işlemlerinden dolayı müvekkilinin yazılı muvafakatinin alınmasının zorunlu olduğu, bu hususun avukatın takip ettiği işi özenle ifa etme ve hesap verme yükümlülüğü kapsamında kaldığı, bu nedenle görevin ihmali sonucunu doğurabilecek söz konusu işlem sebebiyle kovuşturma izni verilmesi gerekirken, aksi yönde tesis edilen işlemin hukuka aykırı olduğu, bu nedenle davanın reddine ilişkin İdare Mahkemesi kararının bu kısım yönünden bozulması gerektiği düşünülmektedir.
@@ -110,6 +122,8 @@ Diğer taraftan, toplam 116.808,00 TL alacağın tahsili için başlatılan ... 
 
 ## Danıştay 8. D. 2007/9224 E., 2008/1793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18355800)
+
 1136 sayılı Avukatlık Kanununun 34.maddesinde, avukatların yüklendikleri görevleri bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık ünvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve ... Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlü oldukları belirtilmiş, aynı Yasanın 43/2.maddesinde, bir avukatın birden fazla bürosu olamayacağı, birlikte çalışan avukatların ayrı büro edinemeyecekleri kurala bağlanmış, yine yukarıda belirtildiği üzere aynı Yasanın 55.maddesinde reklam yasağı getirilmiş, ... Barolar Birliği Meslek Kurallarının 8.maddesinde de avukatın, kendine iş sağlama niteliğinde her davranıştan çekineceği kuralı yer almıştır.
 
 …
@@ -117,6 +131,8 @@ Diğer taraftan, toplam 116.808,00 TL alacağın tahsili için başlatılan ... 
 Açıklanan nedenlerle; davanın reddine …
 
 ## Yargıtay HGK 2025/236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145668200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Zonguldak ili Kozlu ilçesi ... köyü 114 ada 28 parsel sayılı taşınmazın maliki olduğunu, taşınmazda davalı idare tarafından enerji nakil hattı geçirildiğini, bugüne kadar da idare tarafından herhangi bir ödeme yapılmadığını ileri sürerek enerji nakil hattı geçirilen ve pilon dikilen yerlerin irtifak hakkı bedelinin, pilon yeri bedelinin, geçmişe dönük olarak tüm ecrimisil bedelinin bilirkişi marifetiyle tespiti ile fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL'nin tahsilini talep etmiş, talebini ıslah dilekçesi ile artırmıştır.
 
@@ -133,6 +149,8 @@ Hemen belirtmelidir ki, 1136 sayılı Kanun'un 34. maddesi gereğince; avukatlar
 Davalı idare vekili ve katılma yolu ile davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152352000)
 
 5\.
 
@@ -152,6 +170,8 @@ Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde; davacı a
 
 ## Yargıtay HGK 2024/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103915500)
+
 Davacı vekili; müvekkilinin 01.06.2010-26.08.2015 tarihleri arasında davalı şirkete ait işyerinde işletme müdürü olarak çalıştığını, iş ilişkisinin sona ermesi üzerine Kuruma başvuran müvekkilinin primlerinin ödenmediğini öğrendiğini, davalı işveren aleyhine ödenmeyen ücretleri için ayrıca dava açtığını ileri sürerek 01.06.2010-26.08.2015 tarihleri arasında davalı işyerinde geçen hizmetleri ile sigorta başlangıç tarihinin 01.06.2010 olduğunun ve prime esas kazancın tespitine karar verilmesini talep etmiştir.
 
 …
@@ -163,6 +183,8 @@ Bu borcun bir gereği olarak vekil, vekil edenin daima yararına ve çıkarına 
 Davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2024/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
 
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
@@ -182,6 +204,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2023/852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963709100)
+
 Davacılar, davalı avukatın özen borcuna aykırılığı nedeniyle ret ile sonuçlanmış dava sonucunda elde etmek istedikleri tazminattan mahrum kaldıklarından o davada talep ettikleri tazminat istemlerini bu kez zarar olarak davalı avukata yönlendirmişlerdir.
 
 …
@@ -189,6 +213,8 @@ Davacılar, davalı avukatın özen borcuna aykırılığı nedeniyle ret ile so
 Oysa ki gerek dava dilekçesi gerekse aşamalardaki açıklamalarında açıkça ifade ettikleri üzere davacılar; davalı avukatın özen borcuna aykırılığı nedeniyle ret ile sonuçlanmış dava sonucunda elde etmek istedikleri tazminattan mahrum kaldıklarından o davada talep ettikleri destekten yoksun kalma tazminatı ve manevi tazminat istemlerini zarar olarak davalı avukata yönlendirmişlerdir. Böyle bir iddiada avukatın sorumluluğu ölüm nedeniyle duyulan manevi ızdırabın tazmini değildir, zira ölümün ve bundan ... zararın sorumlusu davalı avukat değildir. Yukarıda yirminci bentte de değinildiği üzere; dava dilekçesinde bahsi geçen manevi tazminat isteği BK’nın 47 nci maddesi çerçevesinde ileri sürülmüş bir talep değil, bu madde çerçevesinde hak edildiği hâlde davalının kusuru nedeniyle elde edemedikleri maddi bir zarar hâline dönüşmüş bir tazminat alacağıdır ve özen borcunu ihlâl eden avukatın sorumluluğu çerçevesinde idari yargıdaki dava ret ile sonuçlanmasaydı davacıların elde edebileceği manevi tazminat miktarı (on dokuzuncu bentte açıklanan usul dairesinde yapılacak değerlendirmeyle) takdir edilerek sonucuna göre karar verilmelidir.
 
 ## Yargıtay HGK 2021/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686533800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin babası müteveffa...'nun ... Tekstil Sanayi ve Dış Ticaret Ltd.
 
@@ -208,6 +234,8 @@ Hukuk Genel Kurulunda yapılan görüşmeler sırasında, davacı tarafından ..
 
 ## Yargıtay HGK 2017/753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331781200)
+
 Davalı hakim ... vekili 13/07/2012 tarihli dilekçesinde cevap dilekçesi verilme süresinin 1 ay uzatılmasını talep etmiştir. Daha sonra ihbar olunan sıfatıyla tebligat yapılmıştır.
 
 …
@@ -223,6 +251,8 @@ SONUÇ: Davacı ...’in temyiz itirazlarının reddi ile, Yargıtay 13. Hukuk D
 …
 
 ## Yargıtay HGK 2012/599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77341400)
 
 Davalı, satış bedelinin kısa bir süre için otomobilinin bagajına konulduğunu ve aracın çalıştığı firmanın otoparkına bırakıldığını, bu sırada aracın camının kırılarak bagajının açıldığını ve paranın çalındığını, üçüncü kişinin haksız fiili nedeniyle illiyet bağının koptuğunu savunarak davanın reddini dilemiştir.
 

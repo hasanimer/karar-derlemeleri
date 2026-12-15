@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2021/7781 E., 2024/5595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118152400)
+
 Her ne kadar Mahkeme kararında; davacıların çocukları ...'ın 07/12/2015 tarihinde yaralanması nedeniyle aynı gün adli tahkikatın başlatıldığı, yapılan ceza soruşturmasında davacıların müşteki olarak yer aldıkları ve zararın idarenin hizmet kusurundan kaynaklandığı hususuna yönelik bahse konu ceza soruşturmasında beyanları olduğunun görüldüğü, dolayısıyla olayın oluş şekli itibariyle zararın ve eylemin idariliğinin yaralanma olayının gerçekleştiği tarih itibariyle davacılar tarafından öğrenildiği gerekçesine dayalı olarak davanın süre aşımı nedeniyle reddine karar verilmiş ise de; olay tarihinden itibaren başlatılan Savcılık soruşturması, işletmeyi kiralayan kooperatif başkanın yargılandığı ceza davası (20.11.2019 tarihinde mahkumiyet kararı verilmiştir.), soruşturma ve ceza davası için düzenlenen bilirkişi raporlarının (kooperatif kusurlu bulunmuştur), davacıların yazılı beyanlarının incelenmesinden, davacıların olay nedeniyle davalı belediyenin hizmet kusuru bulunduğuna dair beyanlarının, bilgilerinin bulunmadığı, ancak 14/02/2018 tarihinde belediye ve tesisi işleten kooperatife karşı adli yargıda açılan davayla birlikte eylemin idariliğinin oluştuğunun kabulü gerektiği, devamında
 belediye yönünden verilen görevsizlik kararının 12.06.2019 tarihinde kesinleşmesi üzerine, yasal süresinde İskenderun Hukuk Mahkemelerinin Ön Bürosuna verilen dilekçe ile 05.07.2019 tarihinde idari yargıda açılan (sonrasında dilekçe ret kararları verilmiştir.) davanın süresinde olduğu sonucuna varılmıştır.
 
@@ -56,6 +58,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2022/237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767951300)
+
 Davacı vekili 29.06.2012 tarihli dava dilekçesinde; tarafların 11.06.2003 tarihinde evlendiklerini, bu evlilikten 06.05.2005 doğumlu ... isminde ortak çocuklarının dünyaya geldiğini, eşlerin ... Aile Mahkemesinin 06.03.2008 tarihli ve 2006/342 E., 2008/73 K. sayılı kararı ile boşanmalarına, velâyetin anneye verilmesine ve çocuk yararına 1000TL iştirak nafakası ödenmesine karar verildiğini, hükmün bu yönlerden Yargıtay 2.
 
 …
@@ -71,6 +75,8 @@ Basit yargılama usulüne tabî olan pek çok dava ve iş, sözlük anlamıyla �
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724732600)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin maliki olduğu dava konusu 31270 ada 5 parsel sayılı arsa vasfındaki taşınmazda bina yapılması amacıyla dava dışı yüklenici ... Emlak Maden İnş.
 
@@ -90,6 +96,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının hük
 31270 ada 5 parselde kayıtlı 33/1532 arsa paylı 1. Bodrum kat 11 nolu bağımsız bölüm…” ibaresinin yazılması suretiyle DÜZELTEREK ONANMASINA …
 
 ## Yargıtay HGK 2018/1714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470081900)
 
 Dava, kooperatif ortağı tarafından açılan menfi tespit istemine ilişkindir.
 
@@ -123,6 +131,8 @@ Temyiz olunan mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/14993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194568200)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -145,9 +155,13 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 3. HD 2025/3143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157551400)
+
 İncelenmesine gerek görülen; Küçükçekmece 4. Asliye Hukuk Mahkemesinin 14.08.2018 tarihli müzekkere cevabının ve davacı ... ile dava dışı Sınırlı Sorumlu .... Arsa ve Konut Kooperatifi arasında kooperatif üyeliğinin tespitine yönelik olarak Bakırköy 5. Asliye Ticaret Mahkemesinin 2023/735 Esas sayılı dosyasının, dosya evrakı arasında bulunmadığı görülmekle gönderilmesi gerekmektedir.
 
 ## Yargıtay 8. HD 2024/6431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111222700)
 
 Davalı ... vekili asıl ve birleşen davalarda, davanın reddini savunmuştur.
 
@@ -163,6 +177,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2024/2557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085832100)
+
 İlk derece mahkemesi kararına karşı davalı vekilince istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 17.
 
 …
@@ -173,9 +189,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 17. H
 
 ## Yargıtay 6. HD 2024/629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006450000)
+
 Başvuru ve başvuru üzerine verilen ... Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kurulu’nun kararı gereğince, bölge adliye mahkemesi hukuk dairesinin kararı ile görevli mahkeme belirlendikten sonra yargılamanın devamı sırasında Yargıtay İçtihadı birleştirme büyük genel kurulunca ... kooperatiflerinin 6102 sayılı TTK bakımından tacir/ticaret şirketi olarak kabul edilmesi karşısında, davanın taraflarının tacir ve davanın ticari dava olması nedeniyle içtihadı birleştirme kararından önce Bölge Adliye Mahkemesi dairesinin kararı ile görevli mahkeme olduğuna karar verilen Asliye Hukuk Mahkemesinin tekrar görevsizlik kararı vermesi gerekip gerekmediği konusunda Dairemiz'ce kesin bir karar verilmesi gerekmektedir.
 
 ## Yargıtay 6. HD 2024/33 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992833800)
 
 Davacı vekili dava dilekçesinde; Müvekkilinin 2005 yılında 44.000,00 TL ödeyerek davalı kooperatife dahil olduğunu, daha önce de davalının alacağı bulunduğu iddiası ile müvekkilini ihraç etmek istediğini ancak ... 7. Asliye Tic.
 
@@ -194,9 +214,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 5. HD 2023/10280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968449800)
+
 Kooperatif ile ortağı arasındaki uyuşmazlıklara bakmaya yetkili mahkeme kooperatif merkezinin bulunduğu yer mahkemesi olup, bu yetki kesin ve kamu düzenine ilişkindir. Dosya kapsamından, davalı kooperatifin merkezinin Selçuklu/Konya olduğu anlaşılmakla, uyuşmazlığın Konya 3. Asliye Ticaret Mahkemesince sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 6. HD 2023/1317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901664500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı kooperatifte bağımsız bölüm maliki olduğunu, davalı kooperatif ile arada sorunlar olması nedeniyle davacı tarafından aidatların düzenli olarak ödenmediğini bu nedenle davacı hakkında icra takipleri yapıldığını, bu takip dosyalarından birinde davacıya ait bir taşınmazın cebri icra kanalıyla satıldığını, davacının ihalenin feshi için dava açtığını, icra takiplerinde aidat borçlarının hangi aylara ilişkin olduğunun belirtilmediğini ileri sürerek davacının davalı kooperatife borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -214,6 +238,8 @@ Mahkeme kararının, re'sen BOZULMASINA …
 
 ## Yargıtay 5. HD 2022/9097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793354300)
+
 Dava, maddi tazminat istemine ilişkindir.
 
 Davacı vekili, taraflar arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, davacı yüklenicinin edimlerini yerine getirdiği halde, davalı arsa sahibinin, davacıya ait bağımsız bölümleri zamanında devretmediğini ileri sürerek, bu nedenle oluşan zararın tahsilini talep ve dava etmiştir.
@@ -222,12 +248,16 @@ Ankara 13. Asliye Ticaret Mahkemesi'nce, konut yapı kooperatifi olan taraf koop
 
 ## Yargıtay 5. HD 2021/15409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725637100) ⚠ Bedesten künyesindeki karar tarihi (20.12.2021) metindeki hüküm tarihiyle (16.12.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 2004 sayılı İcra ve İflas Kanunu'nun 179. maddesindeki düzenleme uyarınca kooperatiflerin iflasa tabi oldukları da gözden kaçırılmamalıdır. Yasal düzenlemeler birlikte değerlendirildiğinde kooperatiflerin ticaret şirketi ve tacir olduğu açıkça görülmektedir. Bu açık kanun hükümleri karşısında ticaret siciline tescili zorunlu olan, ancak bu şekilde tüzel kişilik kazanabilen, ticari defterler tutan, ortaklarının sermaye koyma borcu bulunan, şirketler ile birlikte düzenleme yapılıp birleşme, bölünme ve tür değiştirme şartları düzenlenen ve iflasa tabi olan kooperatifin ticaret şirketi ve tacir sayılmaması mümkün değildir. Ayrıca belirtmek gerekir ki, kooperatifler tek amacı kâr elde etmek olmamakla birlikte, ortaklarının ekonomik menfaatlerini geliştirmeyi amaçlayan ticari birer ortaklıktır. Kooperatiflerin kârlılık ilkesini büsbütün bir kenara bıraktıkları da söylenemez, aksi takdirde varlıklarını sürdürmeleri beklenemez. Kâr elde edilip bunun ortakları arasında paylaşılıp paylaşılmadığı, diğer bir deyişle ne şekilde tasarruf edildiği kooperatifin amacının ekonomik olduğu gerçeğini değiştirmemektedir.
 Kooperatif şirketinin ...'nın 124. maddesinde şahıs ve sermaye şirketleri arasında gösterilmemiş olması da kanunun açık lafzı karşısında kooperatifin ticaret şirketinin sayılmasına engel değildir.
 
 Öğretide de, Kooperatifler Kanunu'nun 1. maddesinde 2004 yılında yapılan değişiklik ile kooperatifin tacir olup olmadığı hususundaki tartışmanın noktalandığı ve kooperatifin şirket niteliğinde bulunduğunun vurgulandığı, 6102 sayılı ...'nın 124/1. maddesi ile de ticaret şirketi niteliğinde olduğunun bir kez daha teyit edildiği , kooperatifin tacir sayılmayacağı yönündeki yorumun kanuna aykırı bir yorum faaliyeti olduğu, 07.11.1945 gün ve 1944/8 E., 1945/14 K. sayılı Yargıtay İçtihadı Birleştirme Genel Kurulu kararında da tespit edildiği üzere kooperatifin "... ticari işletme işletip işletmediğinden bağımsız olarak (hukuki) şekli (kalıbı) dolayısıyla tacir..." olduğu ifade edilmektedir. Hâl böyle olunca, eldeki davaya bakma görevi 6102 sayılı ...'nın 4/1. maddesi uyarınca ticaret mahkemesine ait olup, davanın ... 1. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 5. HD 2021/9121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687082900)
 
 Dava, borçlu olmadığının tespitini, üyelik kaydının iptali istemine ilişkindir.
 

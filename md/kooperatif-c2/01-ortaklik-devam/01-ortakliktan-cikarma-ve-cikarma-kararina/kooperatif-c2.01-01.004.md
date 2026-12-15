@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2022/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736864100)
+
 Davacı vekili, müvekkilinin kooperatif sermayesini aldığı gerekçesiyle kooperatif üyeliğinden ihracına karar verildiğini, muhasebenin yapmış olduğu hata nedeni ile avans için çekmiş olduğu paranın sehven muhasebe kayıtlarına sermaye hesabından çekilmiş gibi gösterildiğini, fark ettiğinde muhasebe kayıtlarından düzeltildiğini, kooperatiften sermaye alma gibi bir durumun söz konusu olmadığını ileri sürerek, 27/03/2018 tarihli ortaklıktan çıkarılma kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 İlk derece mahkemesince, kooperatif anasözleşmesinin 21. maddesinde ortaklıktan çıkarılma sebeplerinin düzenlendiği, davacının ihraç sebebinin ana sözleşmede yer almadığı, davacı hakkında kooperatifi zarara uğrattığı gerekçesiyle başlatılan soruşturma dosyası sonuçlanmadan, ortada kesinleşmiş bir mahkeme kararı bulunmadan davacının kooperatif üyeliğinden ihracına karar verilmesinin yerinde olmadığı gerekçesiyle davanın kabulü ile ihraç kararının iptaline karar verilmiştir.
@@ -34,6 +36,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 15. HD 2021/2997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671555700)
+
 Mahkemece bozma ilamına uyularak alınan ek rapor ile yapılan yargılama sonucunda tüm dosya kapsamına göre, 6098 sayılı yasanın 120/2 maddesi gözetilerek yapılan hesaplama ile ihtarname tarihi itibariyle anaparanın 10.700,00 TL, gecikme cezasının 1.294,50 TL olduğu, (ihtarnamede belirtilen gecikme cezası 2.263,00 olup, 2.263,00-1.294,00=969,00 TL fark doğmuştur) bu halde dahi ihtarnamelerde belirtilen borç tutarının gecikme cezası bakımından küçük bir fark oluşturduğu ve borç tutarının gerçek borcu yansıttığı, davacı ... ile diğer davacı ... arasında yapılan devir işleminin kooperatif kayıtlarına intikal ettirilmediği ve devir sonucunda üyelik kaydının yapılmamış olduğu, 5 no’lu konut hissesine ilişkin üyelik bakımından davacı ...'ın üye görünmediği, ayrıca davacı ...'ın da kendi beyanı ile "devir işlemini kooperatif nezdinde yapmadığı" ikrarı ile dava tarihi itibariyle kooperatif üyesi olmadığı gerekçesiyle, asıl ve birleşen davanın reddine karar verilmiştir.
 
 …
@@ -44,6 +48,8 @@ O halde, mahkemece asıl ve birleşen dava yönünden verilen ihraç kararının
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı kooperatif vekilinin tüm, asıl ve birleşen davada davacı ... vekili ve birleşen davada davacı ... vekilinin birleşen dava yönünden sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle hükmün asıl ve birleşen davada davacı ... ve birleşen davada davacı ... yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2021/2547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671557800)
 
 Davacı vekili; davalı kooperatifin üyesi olduğunu, halen kendisine ait araçla taşıma işi yaptığını, davacının kooperatif üyelerinin bir kısmının kooperatiften atıldığına dair duyumlar alması üzerine kooperatife gittiğini ve kendisinin de üyeliğinin düşürüldüğünü öğrendiğini, davacının ortaklıktan çıkarılması ve üyeliğinin düşürülmesi işleminin usul ve esas bakımından kanunlara aykırı olduğunu ileri sürerek, ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -64,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2021/187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631312200)
+
 Davacılar vekili, müvekkilleri hakkında daha evvel davalı kooperatifçe verilmiş ortaklıktan çıkarma kararının mahkemece iptal edildiğini, bu karara istinaden müvekkillerinin ortaklık hakları kaldığı şekilde devam edecek iken davalı kooperatif tarafından yeni üye olarak kayıtlarının yapılarak müvekkilerinden haksız yere yeni belgeler talep edildiğini, verilen süre içerisinde eksiklikleri tamamlamadıklarından bahisle usulsüz ihtarla haklarında yeniden çıkarma kararı verildiğini ileri sürerek, haksız ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, kooperatifin ana sözleşmesinin 10. maddesi hükmüne göre, kooperatif ortaklığının üzerine kayıtlı bir ticari araca sahip olma şartına bağlı olmasına rağmen davacılar adına kayıtlı ticari araç bulunmadığını, ihraç kararında hukuka aykırılık olmadığını savunarak, davanın reddini istemiştir.
@@ -79,6 +87,8 @@ Davalı kooperatif taşıma işi yapmakta olup üyelerinin, ana sözleşmenin 10
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/4563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631801100)
 
 Davacı, davalı kooperatif üyesiyken kooperatif yönetim kurulunun 06/11/2007 tarih ve 171 sayılı kararı ile parasal yükümlülüklerini yerine getirmediği iddiasıyla üyelikten ihracına karar verildiğini, ihraç kararının 27/02/2016 tarihinde kooperatiften aldığını, ihraç kararına dayanak ihtarnamelerin tebliğlerinin de usulsuz olduğundan geçersiz olduğunu ileri sürerek, üyelikten ihraç kararının iptalini talep ve dava etmiştir.
 
@@ -97,6 +107,8 @@ Kaldı ki davacı 2008 tarihindeki genel kurul kararından 4 yıl geçmeden koop
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11.Hukuk Dairesinin usul ve yasaya aykırı görülen kararının BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/4407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620670200)
 
 Davacı vekili; müvekkilinin davalı kooperatifin üyesi olduğunu, aidat ödemediği gerekçesiyle kooperatiften ihraç edildiğini, yönetim kurulunun temsil ve ilzama yetkili olmadığını, kararın batıl olduğunu, ihtarnamelerin usulüne uygun düzenlenmediğini ileri sürerek 02.07.2015 tarihli ihraç kararının iptaline ve ortaklık kaydının yeniden yapılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -118,6 +130,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün gerekçesi değiştirilerek O
 
 ## Yargıtay 23. HD 2020/4405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620253800)
+
 Davacı vekili; davalı kooperatifin üyesi olan müvekkilinin kooperatif yönetim kurulunun 07/07/2009 tarih ve 607 sayılı kararıyla haklı bir neden olmaksızın ortaklıktan ihraç edildiğini, ihraç kararının müvekkiline tebliğ edilmediğini ileri sürerek yasaya ve anasözleşmeye aykırı olan ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; davacının fiilen kamyonculuk yapmadığını, üyelik şartlarını sağlamadığını savunarak davanın reddini istemiştir.
@@ -136,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2020/3683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620247600)
+
 Davacı vekili, müvekkilinin davalı kooperatif üyesi iken ödenmemiş borcu olduğundan bahisle, davalı kooperatif yönetiminin 05.09.2006 tarih ve 193 sayılı kararı ile ortaklıktan ihraç edildiğini ve kendisine Fethiye 1. Noterliğinin 05.09.2006 tarih ve 07844 sayılı yevmiye numaralı ihbarname ile bildirildiğini, davalı kooperatifin bu eyleminin haksız ve hukuka aykırı olduğunu ileri sürerek söz konusu davalı kooperatifin ihraç kararının iptaline ve davalı kooperatifin üyesi olduğunun tespitine karar verilmesini talep etmiştir.
 
 Davalı vekili, açılan davanın haksız olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -153,6 +169,8 @@ SONUÇ: Yukarıda (1) no'lu bentte yer alan gerekçelerle hükmün BOZULMASINA �
 
 ## Yargıtay 23. HD 2020/3639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615144200)
+
 Davalı kooperatif yetkilisi; davanın reddini istemiştir.
 
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre; kooperatif ana sözleşmesinin 14/2. maddesi uyarınca yapılması gereken iki ihtarın yapılmadığı, davacıların ihtarlarda belirtilen miktarda borcu bulunmadığından ihtarların esası itibariyle de uygun olmadığı gerekçesiyle asıl ve birleşen davanın kabulü ile ihraç kararlarının iptaline, davacıların menfi tespit talepli davasının tefrikine karar verilmiştir. Karara karşı davalı kooperatif temsilcilerince istinaf kanun yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 11.
@@ -163,6 +181,8 @@ Hukuk Dairesince; çıkarma kararlarına dayanak 2 adet ihtarnamenin tebliğ edi
 SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararına ilişkin davalı kooperatif temsilcilerinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2020/3592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634382800)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, aidat borçların ödemediğinden bahisle kooperatif tarafından aleyhlerine Antalya 11. Noterliğinin 04.04.2013 tarih 09472 yevmiye numaralı ihtarnamesi düzenlendiğini, müvekkilinin ödeme yapmak için para arayışına girdiğini, 15.03.2014 tarihli genel kurula katılmak istediğinde kooperatif yönetiminin müvekkilinin üyeliğini iptal ettiğini ve dairesinin satışa çıkarılacağını sözlü olarak müvekkiline bildirdiğini ileri sürerek, müvekkilinin kooperatif üyesi olduğunun tespiti ile üyelikten çıkartılma kararı var ise iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -184,6 +204,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2020/2659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596381200)
+
 Davacı vekili, müvekkilinin uzun yıllar davalı kooperatifin başkanlığını yaptığını, başkanlık yaptığı dönemlere ait huzur hakkının bulunduğunu, bu durumun kooperatif yönetimi tarafından bilinmesine rağmen, müvekkilinin 152.618 TL borcu bulunduğundan bahisle kooperatif üyeliğinden ihraç edildiğini, ancak müvekkiline 2009 yılında gönderilen ihtarnamelerden borcunun 105.347 TL olarak belirtildiğini ileri sürerek, yasaya ve usule aykırı olan 07.02.2012 tarih ve 21 sayılı yönetim kurulu kararının iptali ile müvekkilinin üyeliğinin devamına karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif temsilcisi, davcının 26.07.2009 tarihinde tyapılan genel kurulda ibra edilmeyerek görevine son verildiğini, üyelikten ihracının 13.05.2012 tarihli genel kurul toplantısında yapıldığını, 2001-2009 yılları arası davacının kooperatife ödemesi gereken aidat borcunu ödemediğini kooperatif yönetiminin değiştiği 2009 senesinde kooperatifin maddi kayıplarının tespiti için dava açıldığını, davacının kooperatif kapsamından çektiği usulsüz para miktarının dahi tek başıma haklı ihraç nedeni olduğunu, davacının huzur hakkı alacağının kendisine ait olup da daha sonra davadışı ...e sattığı dairelerden düşüldüğünü, davacının usulsüzlükleri nedeniyle kooperatifin zarara uğradığını savunarak, davanın reddini istemiştir.
@@ -201,6 +223,8 @@ Kooperatifler Kanunu'nun 27. maddesinde, “gerçek borç miktarını gösterir 
 SONUÇ: yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/2136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590671200)
 
 Davacı vekili, davacının davalı kooperatife 16 yıldır üye olduğunu, ancak müvekkilinin tüm ödemeleri yapmış olmasına rağmen konutunun eksik olarak kendisine teslim edildiğini ve arkasından 16.07.2005 tarihli karar ile haksız şekilde üyelikten ihraç edildiğini ileri sürerek, 16.07.2005 tarihli ortaklıktan ihraca ilişkin kararın iptalini talep ve dava etmiştir.
 
@@ -222,6 +246,8 @@ Bu durumda mahkemece, ihraç kararına dayanak yapılan ihtarnamelere ilişkin t
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekili temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/1177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588452900)
 
 Davacı vekili, kooperatif ortağı olan davalı hakkında ödemekle yükümlü bulunduğu ortak gider aidatı ve faizleri için takip başlattıklarını, davalı hakkında başlatılan takipte mevcut kalemlerin davalının üyeliği süresince işlemiş alacaklar olduğunu, takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptaline ve icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 

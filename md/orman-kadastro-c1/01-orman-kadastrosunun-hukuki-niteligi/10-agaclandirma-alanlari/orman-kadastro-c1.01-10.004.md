@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2016/389 E., 2021/5007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724127500)
+
 645 sayılı Orman ve Su İşleri Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 2'nci maddesinde, Orman ve Su İşleri Bakanlığının görevleri, ormanların korunması, geliştirilmesi, işletilmesi, ıslahı ve bakımı, çölleşme ve erozyonla mücadele, ağaçlandırma ve ormanla ilgili mera ıslahı konularında politikalar oluşturmak; tabiatın korunmasına yönelik politikalar geliştirmek, korunan alanların tespiti, milli parklar, tabiat parkları, tabiat anıtları, tabiatı koruma alanları, sulak alanlar ve biyolojik çeşitlilik ile av ve yaban hayatının korunması, yönetimi, geliştirilmesi, işletilmesi ve işlettirilmesini sağlamak; su kaynaklarının korunmasına ve sürdürülebilir bir şekilde kullanılmasına dair politikalar oluşturmak, ulusal su yönetimini koordine etmek; meteorolojik olayların izlenmesi ve bunlarla ilgili gerekli tedbirlerin alınmasına yönelik politika ve stratejiler belirlemek; bakanlığın faaliyet alanına giren konularda uluslararası çalışmaların izlenmesi ve bunlara katkıda bulunulması amacıyla ulusal düzeyde yapılan hazırlıkları ilgili kuruluşlarla işbirliği halinde yürütmek; mevzuatla Bakanlığa verilen diğer görev ve hizmetleri yapmak; olarak sayılmış;
 9'uncu maddesinde de, Su Yönetimi Genel Müdürlüğünün görevleri, su kaynaklarının korunması, iyileştirilmesi ve kullanılmasına ilişkin politikaları belirlemek; su yönetiminin ulusal ve uluslararası düzeyde koordinasyonunu sağlamak; su kaynaklarının kıyı suları dahil olmak üzere koruma-kullanma dengesi gözetilerek, sucul çevrenin ekolojik ve kimyasal kalitesinin korunması ve geliştirilmesini sağlamak amacıyla havza bazında nehir havza yönetim planları hazırlamak, hazırlatmak, bütüncül nehir havzaları yönetimi ile ilgili mevzuat çalışmalarını yürütmek; havza bazında kirliliğin önlenmesi ile ilgili tedbirleri ilgili kurum ve kuruluşlarla birlikte belirlemek, değerlendirmek, güncellemek ve uygulamaların takibini yapmak; yer üstü ve yer altı sularının kalite ve miktarının korunmasına yönelik hedef, ilke ve alıcı ortam standartlarını ilgili kurum ve kuruluşlarla birlikte belirlemek, su kalitesini izlemek veya izletmek; taşkınlarla ilgili strateji ve politikaları belirlemek, ilgili mevzuatı ve taşkın yönetim planlarını hazırlamak, nehir havza yönetim planlarına uygun olarak sektörel bazda su kaynaklarının tahsislerine ilişkin gerekli koordinasyonu yapmak; su kaynaklarının korunması ve
 yönetimi ile ilgili uluslararası sözleşmeler ve diğer mevzuattan kaynaklanan süreçleri takip etmek, sınır aşan ve sınır oluşturan sulara ilişkin işleri ilgili kurumlarla işbirliği içinde yürütmek; ulusal su veri tabanlı bilgi sistemini oluşturmak; su kirliliği açısından hassas alanları ve nitrata duyarlı hassas alanları tespit etmek ve izlemek; içme ve kullanma suyu arıtma tesislerinin tasarım esaslarını, normlarını ve kriterlerini belirlemek, projeleri onaylamaya yetkili kurum ve kuruluşları tespit etmek, tesisleri işletecek elemanların eğitimlerini temin etmek, sertifikalarını vermek; iklim değişikliğinin su kaynaklarına etkisi ile ilgili çalışmalar yapmak; bakan tarafından verilen benzeri görevleri yapmak, olarak sayılmıştır.
 
 ## Danıştay 8. D. 2021/2149 E., 2021/4415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714239700)
 
 Dairemizin 27/02/2019 tarih ve E:2014/10628, K:2019/1428 sayılı kararıyla; davacı şirket tarafından imzalanan ön izin taahhüt senedinin “özel hükümler” maddesinde, "Kesin izin aşamasında Tepe kapalılığı %0-10 arasındaki bozuk orman alanlarında 1 kat ilave ağaçlandırma bedeli, tepe kapalılığı %11-40 arasındaki 1 kapalı meşcerelerde 2 kat ilave ağaçlandırma bedeli, tepe kapalılığı %41-70 arasındaki 2 kapalı meşcerelerde 3 kat ilave ağaçlandırma bedeli, tepe kapalılığı %71'den fazla 3 kapalı meşcerelerde 5 kat ilave ağaçlandırma bedeli ödeyeceğimi kabul ve taahhüt ederim" ibaresinin yer aldığı, davacı şirket tarafından söz konusu taahhüt senedinin itiraz ileri sürülmeksizin imzalandığı, bu aşamada herhangi bir uyuşmazlık çıkarılmadığı ve söz konusu taahhüt senedinde belirtilen şartlara göre davacı şirkete 18/06/2014 tarihli olur ile kesin izin verildiği görüldüğü davacı şirkete izin verilen ormanlık alanın, ilave ağaçlandırma bedeli ödenmesi şartıyla izin verilebilecek özel nitelikte bir yer olduğu, davacı şirkete de ilave ağaçlandırma bedelini ödemeyi taahhüt etmesi nedeniyle izin verildiği, aksi takdirde izin verilmeyeceğinin açık olduğu hususları birlikte değerlendirildiğinde,
 ilave ağaçlandırma bedeli istenilmesine ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varıldığı gerekçeleriyle davanın reddine karar verilmiştir.
@@ -39,6 +43,8 @@ Davacı şirketten, 6831 sayılı Orman Kanunu uyarınca alınan ağaçlandırma
 
 ## Danıştay 8. D. 2016/73 E., 2021/3597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782622700)
+
 Bu durumda, vakıf üniversitelerinin, Anayasanın 130. maddesinin 2. fıkrasına göre kazanç amacına yönelik olmamak şartı ile eğitim ve öğretim hizmetleri kapsamında kamu yararına yönelik olarak kuruldukları dikkate alınarak, vakıf üniversitelerine yapılan tahsislerden orman köylüleri kalkındırma geliri ile ağaçlandırma ve erozyon kontrolü geliri alınmaması gerekirken, dava konusu işlem ile orman köylüleri kalkındırma geliri ile ağaçlandırma ve erozyon kontrolü gelirine ilişkin gecikme zammı ve proje maliyet bedelinin eksik hesaplandığı gerekçesiyle ek bedel hesaplanmasında hukuki isabet bulunmamaktadır.
 
 …
@@ -46,6 +52,8 @@ Bu durumda, vakıf üniversitelerinin, Anayasanın 130. maddesinin 2. fıkrasın
 Temyize konu … İdare Mahkemesi kararının … tarih ve … sayılı Şile Orman İşletme Müdürlüğü işlemi yönünden bozulmasına oybirliği ile …
 
 ## Danıştay 8. D. 2021/1386 E., 2021/1415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672105300)
 
 Davacı şirkete Orman Kanunu'nun 17/3. maddesi uyarınca Orman Genel Müdürlüğü'nce bedeli mükabilinde izin verildiği, RES Projeleri'nin işin doğası gereği ormanların zirvelerinde yapıldığı, buralara ulaşmak için genellikle geniş ve uzun yeni yolların ve türbinlerden üretilen enerjinin ulusal şebekeye bağlanması için enerji nakil hatlarının yapılması gerektiği, bir türbin için yaklaşık 1 hektar ormanlık alanın zarar gördüğü, ormanların kapalılık oranı yani meşcereyi oluşturan ağaçların toprağı siperleme oranı arttıkça ilave ağaçlandırma bedelinin artırılmasıyla RES Projeleri'nin mümkün oldukça ormanlık alan dışında yapılması, ormanlık alanlarda izin verilmesi durumunda ise mümkün olduğunca bozuk ve ağaçsız alanda izin verilmesinin amaçlandığı; davacı tarafından Bakanlık oluru alınmaksızın … gün ve … sayılı talimatın düzenlendiği ve düzenleme tamamlanmış gibi işleme konulduğu iddia edilmiş ise de, bu hususta Bakanlık Makamının … tarihli ve … sayılı oluru bulunduğu, Genel Müdürlüğün söz konusu yetkisini 3234 sayılı Kanun'un 29. maddesinden aldığından bu iddianın yerinde olmadığı; ön iznin talimatın çıktığı tarihten önce alındığı ve kazanılmış hakkı bulunduğu iddia edilmekte ise de,
 bedel ödeme yükümlülüğü kesin iznin verilmesinden sonra başladığından ve bedel ödeme yükümlülüğünün başladığı tarihte bedellere ilişkin talimat yürürlükte olduğundan davacının iddiasının yerinde olmadığı, izin işlemlerinin başlangıç aşamasında verilen ön izin, kesin izinde istenen belgelerin hazırlanması için verilen süreci ifade ettiğinden, henüz belgeler tamamlanmadan kazanılmış hakları ihlali iddiasının da yerinde olmadığı; ayrıca, davacı tarafından talimatla öngörülen bedellerin ödeneceğine dair bir taahhütte bulunulmadığı ve sonradan yapılan düzenlemelerin geçmişe yürütülemeyeceği iddia edilmekte ise de, taahhüt senedi tarihinde talimatın yürürlükte olduğu, taahhüt senedine göre, ihtilaf halinde taahhüt senedinde hüküm yoksa kanun, yönetmelik ve ilgili mevzuat hükümlerine göre hareket edileceği taahhüt edildiğinden o tarihte yürürlükte olan talimata uymayı şirket taahhüt etmiş bulunduğundan haksız ve mesnetsiz davanın reddi gerektiği savunulmuştur.
@@ -65,6 +73,8 @@ Davacı şirketten, 6831 sayılı Orman Kanunu uyarınca alınan ağaçlandırma
 
 ## Danıştay 8. D. 2017/5066 E., 2021/884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668969400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararda; dava dosyasında yer alan bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan raporun birlikte değerlendirilmesinden; özel ağaçlandırma sahası olarak davacıya tahsis edilen sahada, ilgili düzenlemelere, projesine ve davacı tarafından verilen taahhütnameye göre yalnızca 40 m2 alanlı taşınabilir nitelikte ve hangar olarak kullanılmak üzere iki yapı yapılması gerekirken, 266 m2 alanlı günübirlik ziyaretçi binası yapıldığının saptanması ve verilen süre içerisine anılan aykırılığın giderilmediğinin anlaşılması karşısında, ağaçlandırma saha izni ile projesinin iptali yönünde tesis edilen işlemde hukuka aykırılık bulunmadığı dava konusu işlem hukuka uygun bulunarak davanın reddine karar verilmiştir.
 
 …
@@ -77,6 +87,8 @@ KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, özel ağaçlandırma yap�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/229 E., 2021/730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692756700)
+
 Antalya ili, Kepez ilçesi, … Mahallesinde 524.150,00 m² lik orman arazisinin, 1946 yılında yapılan orman tahdit sınırları içinde kalması nedeniyle, tapulama tespit ve ve komisyon kararının iptaline karar verildiği, kararın kesinleşmesini müteakip … parsel numarası verilmek suretiyle 05/10/1984 tarihinde orman vasfıyla Hazine adına tescil edildiği; Antalya Orman Bölge Müdürlüğünce ise 2004 tarihinde dava konusu taşınmazın üzerinde maki florası mevcut olduğu ve orman olarak kullanılmasında yarar görüldüğünün bildirildiği, talep üzerine 29/12/2005 tarihinde orman olarak kullanılmak üzere Orman Genel Müdürlüğüne tahsis edildiği; 16/07/2009 tarihinde ise davacı tarafından, dava konusu taşınmaz üzerinde özel ağaçlandırma talebinde bulunulduğu, bu başvurunun Antalya Orman İşletme Müdürlüğünce, … nolu parselin özel ağaçlandırma amacıyla gerçek kişilere tahsis edilmesi mümkün olmadığından bahisle reddi üzerine, bu işleme karşı davacı tarafından açılan dava sonucunda, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla davanın reddine karar verildiği, Dairelerinin E:…, K:… sayılı kararıyla temyiz isteminin, E:
 
 …, K:… sayılı kararıyla ile de kararın düzeltilmesi talebinin reddedildiğinin anlaşıldığı;
@@ -87,6 +99,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/2669 E., 2021/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688951000)
+
 Hazine ve Maliye Bakanlığı tarafından ağaçlandırılmak üzere tahsisi yapılan ve tapuda orman niteliğinde olmayan yerlerin, önce geçici tahsisinin yapıldığı, geçici tahsis süresi içinde tahsis amacı dışında kullanıldığının tespiti halinde Hazine ve Maliye Bakanlığı tarafından tek taraflı olarak tahsisin kaldırılabildiği; ağaçlandırılarak orman niteliği kazandırılan yerlerin geçici tahsisi değiştirilerek kalıcı tahsise dönüştürüldüğünde orman olarak sınırlandırılması yönünde yapılan düzenlemede hukuka aykırılık bulunmadığı;
 
 …
@@ -94,6 +108,8 @@ Hazine ve Maliye Bakanlığı tarafından ağaçlandırılmak üzere tahsisi yap
 Davanın kısmen reddi, kısmen dava konusu düzenlemenin iptali, kısmen karar verilmesine yer olmadığına ilişkin Danıştay Sekizinci Dairesinin 16/01/2019 tarih ve E:2013/2802, K:2019/129 sayılı kararının temyize konu davanın reddine ve Yönetmeliğin 14. maddesinin (ğ) bendi yönünden verilen karar verilmesine yer olmadığına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 13. D. 2014/2114 E., 2020/3892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669221400)
 
 …
 
@@ -103,6 +119,8 @@ maddesi kapsamında verildiği, idarenin bir yandan orman köylüsünün kalkın
 
 ## Danıştay 13. D. 2020/2556 E., 2020/3802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637437100)
+
 Amenajman plan verilerine uygun olarak dikili ağaç da dâhil orman ürünlerinin satışları beş yıllık süreleri geçmemek üzere, yıllara sâri olarak da yapılabilir."; 37. maddesinin birinci fıkrasında, "Devlet ormanlarından çıkarılacak tomruk, tel direk, maden direk, sanayi odunu, kağıtlık odun, lif - yonga odunu, sırık, çubuk, yakacak odun, reçine, sığla yağı, çıra ve şimşir gibi yıllık üretim programına alınmış orman ürünlerinin dışındaki her nevi orman ürün ve artıklarını, tayin olunacak mıntıka ve süreler içinde toplayıp çıkarmaları için, öncelik sırasına göre 40 ıncı maddede belirlenen orman köylerini kalkındırma kooperatiflerine veya işyerindeki veya civarındaki köylülere ilanen duyurulmak suretiyle ve tarife bedelini ödemeleri şartıyla izin verilir."; 40. maddesinin birinci fıkrasında, "Devlet ormanlarında yaptırılan ağaçlandırma, bakım, imar, kesme, toplama, taşıma, imal gibi orman işleri; işyerinin ve işyerinde çalışacakların hangi mülki hudut ve orman teşkilatı hudutları içerisinde kaldığına bakılmaksızın, öncelikle işyerinde veya civarındaki orman köylerini kalkındırma kooperatiflerine ve işyerindeki köylülere veya işyeri civarındaki orman işlerinde çalışan köylülere,
 işyerine olan mesafeleri ile iş güçleri dikkate alınarak yaptırılır. Ancak; ağaçlandırma faaliyetlerine ait arazi hazırlığı işlerinin makine gücü ile yapılmasının gerektiği hallerde bu fıkra hükümleri uygulanmaz."; Ek 5. maddesinde ise, "Bu Kanunun uygulanmasına ilişkin usul ve esaslar ile orman alanlarından yararlanma karşılığı alınacak bedel miktarlarının tespiti ve tahsiline ilişkin hususlar, Orman Genel Müdürlüğü tarafından yürürlüğe konulan yönetmelikle belirlenir." kuralına yer verilmiştir.
 
@@ -111,6 +129,8 @@ işyerine olan mesafeleri ile iş güçleri dikkate alınarak yaptırılır. Anc
 DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 10. D. 2015/4540 E., 2020/3451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660789800)
 
 DAVALI ORMAN GENEL MÜDÜRLÜĞÜ'NÜN SAVUNMASI :
 
@@ -130,6 +150,8 @@ Dava konusu yönetmeliğin yetki yönünden İPTALİNE …
 
 ## Danıştay 6. D. 2013/9073 E., 2020/2277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677083500)
+
 Davalı idarenin savunmasında, Çevre Düzeni Planlarının uygulama imar planları gibi değerlendirilmemesi gerektiği, nitekim 3194 sayılı İmar Kanunu' nun 8. maddesinin (f) bendi uyarınca Kentsel asgari standartların, Bakanlıkça belirlenen esaslar doğrultusunda çevre düzeni planı ile belirlenebileceği, uygulamaya ilişkin kararların, yörenin koşulları, parselin bulunduğu bölgenin genel özellikleri, yapının niteliği ve ihtiyacı, erişilebilirlik, sürdürülebilirlik, çevreye etkisi dikkate alınarak ve ölçüleri verilerek Bakanlıkça belirlenen esaslara göre uygulama İmar planında belirleneceği bu çerçevede çevre düzeni planı kararları doğrultusunda uygulama yapılamamakta olup; mevzuat gereği 1/25.000 ölçekli Çevre Düzeni Planı ile nitelikli tarım alanlarının imara açılmasının söz konusu olmadığı, yerleşim alanlarının yasal, doğal ve yapay eşikler göz önüne alınarak, ilgili kurum ve kuruluşların görüşleri, Bakanlığın uygun görüşü doğrultusunda alt ölçekli plan çalışmalarında kesinleşeceği ileri sürülmüştür.
 
 …
@@ -141,6 +163,8 @@ Davalı idarenin savunmasında, Çevre Düzeni Planlarının uygulama imar planl
 Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/1998 E., 2020/1797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634019200)
 
 Davacı şirket tarafından söz konusu taahhüt senedinin itiraz ileri sürülmeksizin imzalandığı, bu aşamada herhangi bir uyuşmazlık çıkarılmadığı ve söz konusu taahhüt senedinde belirtilen şartlara göre davacı şirkete 18/06/2014 tarihli olur ile kesin izin verildiğinin görüldüğü, …
 
@@ -154,6 +178,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci 
 
 ## Danıştay 6. D. 2010/2807 E., 2014/3056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075345400)
+
 Dava dilekçesinde, Plan Açıklama Raporu VI.6. Bölüm sayfa 87’de: "Tarım ve ormancılık açısından kullanım dışı bırakılmış topraklar üzerinde enerji tarımı ve tarımlı ormancılık (agro-ormancılık) gibi biokütle üretimi teknikleri bu arazilerin ıslahı için gerekli teşvik ve parasal desteği sağlamaktadır. Böylece orman varlığı üzerine baskı azalmakta ve erozyon kalıcı biçimde çözümlenmektedir.
 Bu yönde çalışmaların yapılması yerel ve merkezi yönetim tarafından desteklenmelidir." denildiği, ormancılık açısından kullanım dışı bırakılmış topraklar ibaresinin açıklıktan yoksun olduğu, orman sınırları dışında olup da ormancılık açısından kullanım dışı bırakılmış topraklarda enerji tarımı ve tarımsal ormancılık amaçlı biokütle üretim yapmak sureti ile orman varlığı üzerinde baskı ve erozyon şiddetinin azaltılabileceği, ancak mevcut durumu ile zaten orman sınırları içerisinde kalan topraklar kullanım dışı kalmış ve üzerlerinde herhangi bir diri örtü olmaması durumunda olsalar dahi; mevzuatları gereği orman arazisi olma statülerini kaybetmediği, bu toprakların yine İlgili kurum ve kuruluşların gözetim ve denetiminde orman arazisi olarak kullanılması, korunması, gerekli durumlarda ağaçlandırılmasının gerektiği, bu tür bir uygulamanın, üzerinde henüz bir örtü bulunmayan orman topraklarının tarımsal amaçlı kullanım dışına çıkarılmasına, bunun da zamanla tarımsal amaçlı toprak kazanma adına özellikle orman içi ve kenarı açıklıkların enerji tarımı ve tarımlı ormancılık gibi amaçlarla baskı görmesine sebep olacağı, kamu yararı açısından ağaçlandırma çalışmaları ile bu alanların orman
 ise yine ormana kazandırılmasının gerekli olduğu, bu nedenle yukarıda alıntısı yapılan VI.6. Bölüm sayfa 87’deki hükümden "ormancılık" kelimesinin iptal edilmesinin gerektiği; ayrıca Plan Uygulama Hükümleri VI. 19.7. Bölüm sayfa 40"da "VI. 19.7. Orman Kanununun 2. maddesinin (b) bendine konu olan alanlarda yerleşim alanı niteliğindeki alanlar, hukuki durumda olabilecek değişikliklerin sonucuna göre, Orman Genel Müdürlüğü ve Milli Emlak Genel Müdürlüğü görüşleri alınarak, bu planın nüfus kabulleri, ilke ve kararları doğrultusunda incelenerek bu alanlarda mahkeme kararları sonucu doğacak haklar saklı kalmak ve gerekli çevre düzeni planı değişikliğinin yapılması kaydıyla alt ölçekli planlarda değerlendirilebilir.
@@ -164,6 +190,8 @@ Tarımsal nitelik kazanmış olan kısımlarda ise çevre düzeni planı değiş
 Açıklanan nedenlerle, dava konusu işlemin çevre düzeni planının nüfus projeksiyonları, Sarfranbolu'da önerilen sanayi alanı, Yenice'nin kuzeydoğusunda ormanlık alanda kozmetik ilaç ve orman sanayi ürünleri önerilmesi, Filyos serbest bölgesi ve limanı, plan notlarının mesire yerleri ile ilgili III.37. sayılı maddesinin İPTALİNE …
 
 ## Yargıtay HGK 2021/1607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737194900)
 
 Davacı vekili dava dilekçesinde; davalı hakkında 11.04.2010 tarihinde 6831 sayılı Kanun’a muhalefet etme suçundan dolayı suç tutanağı düzenlenerek hakkında kamu davası açıldığını, davanın derdest olduğunu, ceza mahkemesinde alınan bilirkişi raporu ile idare tarafından hesaplanan tazminat raporu arasında farklılık doğduğunu, eksik hesaplama yapıldığından ceza mahkemesi tarafından alınan bilirkişi raporunun müvekkili idare tarafından kabul edilmediğini, anılan raporun kesin delil olmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 26.826,09TL maddi zararın suç tarihi olan 11.04.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -180,6 +208,8 @@ Kırklareli 2. Asliye Hukuk Mahkemesinin 17.03.2016 tarihli ve 2016/73 E., 2016/
 Davalının temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724675200)
 
 Davacı vekili dava dilekçesinde; davalının ormanda yangın çıkararak müvekkili idareyi zarara uğrattığını, bu durumun 18.02.2009 tarihli suç tutanağı ile sabit olduğunu, Sürmene Sulh Ceza Mahkemesinin 2009/26 E. sayılı dosyası ile orman yangınına neden olma suçundan dolayı açılan ceza davasının devam ettiğini ileri sürerek 171.430TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -203,6 +233,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685824600)
+
 Davalılar vekili cevap dilekçesinde; suç tutanağının orman muhafaza memurları tarafından usulüne uygun düzenlenmediğini, davacı zararının uzman bilirkişi olan orman işletme şefi tarafından tespit edilerek bu değere göre açılan ilk davada kesin olarak karar verildiğini, davacının bu olaya ilişkin dava hakkı kalmadığını, ayrıca müvekkillerinin zarara sebebiyet verdikleri iddialarını kabul etmemelerine rağmen mahkemece hiçbir araştırma yapılmadığını, olay sonrası düzenlenen rapor dayanak yapılarak dava açıldığını, kesin hükme bağlanan aynı olay sebebiyle bir daha dava açılmasının mümkün olmadığını belirterek davanın reddini savunmuştur.
 
 …
@@ -214,6 +246,8 @@ Kanun ormana verilen zarar sonucunda hem zarar verilen orman emvali için meydan
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76841200)
 
 506 sayılı Yasa'nın (24.11.1977 tarihinde yürürlüğe giren 2100 sayılı Yasadan önce yürürlükte bulunan) 3/1 A maddesine göre kamu sektörüne ait orman ve tarım işlerinde çalışanlar sigortalı sayılmazlar. Davacı adına verilen 10.4.1976 tarihli işe giriş bildirgesi Afyon Orman İşletme Müdürlüğünce ağaçlandırma faaliyetleri ile ilgili olarak verilmiş ve ayrıca davacının gösterdiği tanıklar, yapılan işin ağaçlandırma işi olduğunu beyan etmiş olduklarından, çalışmanın 506 sayılı Yasa’nın 3/1-A maddesinde öngörülen tarım ve orman işi olduğu açıktır. Bu nedenle 2100 sayılı Yasa’nın yürürlüğe girdiği 24.11.1977 tarihinden öncesine ait bu çalışmanın sigortalı, hizmet olarak tesbitine karar verilemeyeceği göz önünde tutularak davanın reddine karar verilmesi gerekirken kabulü usul ve yasaya aykırı olup bozmayı gerektirir.
 

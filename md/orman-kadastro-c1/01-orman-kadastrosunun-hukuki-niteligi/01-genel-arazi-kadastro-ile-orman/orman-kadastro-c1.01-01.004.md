@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2024/1225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064405400)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan sebeplerle davalı Hazine vekilini
 
 ## Yargıtay 8. HD 2024/1224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059853200)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davacı ve müdahillerin davasının reddine, 2105 parselin ... mirasçıları adına tesciline yönelik istem açısından görev yönünden usulden reddi ile Mahkemenin görevsizliğine karar verilmiştir.
 
 …
@@ -56,6 +60,8 @@ Davacı ... vekili, Gaziosmanpaşa Kadastro Mahkemesinin 1974/128 Esas sayılı 
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... mirasçısı ... vekili, müdahil ... ve arkadaşları, davalı ..., davalı ...'nin temyiz itirazlarının kabulü ile, temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 sayılı Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/1240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932012800)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -74,6 +80,8 @@ kabul edildiği gibi, kesinleşen orman kadastro sınırı içinde kalan taşın
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 sayılı Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929707500)
 
 İlk Derece Mahkemesi kararının davacı ... İdaresi vekili, davalı Türkiye Elektrik İletişim Üretim A.Ş Genel Müdürlüğü (TEİAŞ) vekili ve davalı ... oğlu ... vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurularının kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına esas hakkında yeniden hüküm kurulmak suretiyle davanın kabulüne, davacı ...
 
@@ -95,6 +103,8 @@ Davacı ... İdaresi vekilinin temyiz itirazlarının yukarıda (V.C.3.2.) nolu 
 
 ## Yargıtay 8. HD 2022/5393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790904000)
+
 Mahkemece davanın reddine karar verilmiş, hükmün, davacı ... İdaresi vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiş; hüküm, bu kez davalı ...
 
 …
@@ -105,6 +115,8 @@ Köyü yönündeki sınırı tahdit tutanaklarında anlatıldığı şekilde kuz
 SONUÇ: Yukarıda belirtilen nedenlerle, davacı ... İdaresi vekilinin yazılı temyiz itirazları yerinde görüldüğünden kabulü ile ... Bölge Adliye Mahkemesi 16. Hukuk Dairesinin 13.01.2021 tarihli ve 2020/438 Esas, 2021/23 Karar sayılı istinaf başvurusunun esastan reddine dair kararının KALDIRILMASINA …
 
 ## Yargıtay 8. HD 2022/668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730962600)
 
 Mahkemece yapılan yargılama sonunda, davacı ... İdaresinin ve katılan Hazinenin davalarının ayrı ayrı reddine karar verilmiş; hüküm, davacı ... ve katılan Hazine tarafından temyiz edilmiştir.
 
@@ -118,6 +130,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... ve katılan Hazinenin temy
 
 ## Yargıtay 8. HD 2021/12955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754551000)
+
 Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, davanın kabulü ile ... İli ...
 
 …
@@ -130,6 +144,8 @@ Dava, orman kadastrosuna itiraza yönelik olduğundan taşınmazın orman kadast
 SONUÇ: Mahkemece bu hususlar gözetilmeksizin yazılı şekilde karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 20. HD 2020/1672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599022800)
 
 Davacı ... Yönetimi Bodrum Kadastro Mahkemesine verdiği dava dilekçesinde;, 3402 sayılı Kanunun 22/2-a maddesi gereği yapılan çalışmalarda 13198 m2 yüzölçümündeki ... köyü 125 ada 62 (eski 408-11800 m2) sayılı parselin davalı adına tesbit edildiğini, ancak, taşınmazın kısmen kesinleşen orman sınırları içinde kaldığı iddiasıyla, tesbitin iptalini ve orman niteliği ile Hazine adına tescili istenilmiştir.
 
@@ -145,6 +161,8 @@ Bodrum 2. Asliye Hukuk Mahkemesinde yapılan yargılama neticesinde; dava konusu
 
 ## Yargıtay 20. HD 2020/1514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601691000)
+
 Mahkemece yapılan yargılama neticesinde davanın kısmen kabulü ile dava konusu taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen bölümünün tapusunun iptali ile orman vasfı ile Hazine adına tesciline karar verilmiş, hüküm davacı ... Yönetimi ile davalılardan ... ve ... tarafından temyiz edilmiş, Yargıtay 20.
 
 …
@@ -157,6 +175,8 @@ Buradan orman sınır hattı güney yönde 1/5000 ölçekli haritasındaki gör�
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ve davalılar vekilinin karar düzeltme itirazlarının kabulü ile Dairemizin 22/01/2019 gün ve 2016/11296 E. - 2019/380 K. sayılı onama kararının KALDIRILMASINA ve yerel mahkeme kararının yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 20. HD 2020/1142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592357100)
 
 Davacı ... Yönetimi, taşınmaz içinde bulunan binanın bir kısmının orman sınırları içinde kaldığını ileri sürerek, binanın orman sınırları içinde kalan kısmının belirlenerek tutanağın beyanlar hanesinde bu hususun belirtme yapılması istemiyle dava açmıştır.
 
@@ -174,6 +194,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2020/1020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592406000)
+
 Davacı ..., taşınmazın eskiden beri ailelerinin zilyetliğinde bulunduğu iddiasıyla, taşınmazın kendi adına yazılması istemiyle dava açmıştır.
 
 Mahkemece, davanın reddine; 137 ada 7 parsel sayılı taşınmazın tesbit gibi tesciline karar verilmiş, hüküm davacı ... vekili tarafından kararın usûl ve kanuna aykırı olduğu gerekçesiyle temyiz edilmiş, Yargıtay 20. Hukuk Dairesinin 20.012014 gün ve 2013/10257 - 1274 E.K. sayılı ilamıyla bozulmuştur.
@@ -190,6 +212,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2020/633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591639100)
+
 Davacı ... Yönetimi vekili 21.12.2011 tarihli dava dilekçesi ile; ...'yü hasım göstererek kadastro mahkemesine açtığı davada, ... merkez, ... mahallesinde 3402 sayılı Kanunun 22/2-a maddesine göre yapılan kadastro yenileme çalışmalarında; 3326 ada 1 parsel sayılı taşınmazın tamamının orman olmasına rağmen, tarla olarak tesbit gördüğünü, taşınmazın bu nedenle yapılan tesbitin iptali ile taşınmazın tamamının orman vasfı ile Hazine adına tesbit ve tescilini istemiştir.
 
 …
@@ -202,6 +226,8 @@ Bozma kararı sonrasında dosya asliye hukuk mahkemesinin 2013/382 Esasına kayd
 
 ## Yargıtay 20. HD 2020/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592810200)
+
 …
 
 taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneği ayrı ayrı getirtilmeli, büro orman sınır noktaları tutanak ve haritalarda yazılı mevki, yer, kişi isimleri ile açı ve mesafelere göre, orman kadastrosu tutanak ve haritalarının düzenlenmesinde kullanılan hava fotoğrafları ve memleket haritalarından yararlanılarak, değişik açı ve uzaklıklardaki en az 6, 7 adet orman sınır noktası bulunup röperlenmeli, orman kadastrosu ile ilgili sınır noktaları aynı ölçeğe çevrilerek, çekişmeli taşınmazın orman kadastro haritasına göre konumu genel kadastro paftası üzerinde ve aynı ya da yakın orman sınır hatlarında, dava konusu edilen parseller varsa, bunların tümü birleşik harita üzerinde gösterilmeli, tutanaklardaki anlatımlar değerlendirilmeli, tutanaklarla tahdit haritası arasında çelişki bulunup bulunmadığı belirlenmeli, çelişki bulunmakta ise çekişmeli parsel yönünden tahdit tutanakları ile haritalar arasındaki çelişki tahdit tutanaklarına değer verilmek suretiyle giderilecek şekilde müşterek imzalı, tereddüte mahal bırakmayacak, açıklamalı, krokili rapor alınmalı ve bu suretle çekişmeli taşınmazın hem 3116 sayılı Kanuna göre yapılan
@@ -210,6 +236,8 @@ orman tahdidine hem de 09.04.1996 tarihinde ilan edilen çalışmalara göre kon
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2020/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573023200)
 
 Mahkemece; davanın reddi ile 30/06/2014 havale tarihli fen bilirkişisi ... tarafından hazırlanan raporda yer alan krokide (A) harfi ile gösterilen 562,36 m² ve (B) harfi ile gösterilen 809,01 m² yerin orman vasfıyla Hazine adına tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
 

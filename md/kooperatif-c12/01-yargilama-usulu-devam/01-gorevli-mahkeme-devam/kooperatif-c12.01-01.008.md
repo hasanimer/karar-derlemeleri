@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2021/1139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689330200)
+
 DAVALI ...IN SAVUNMALARININ ÖZETİ :
 
 …
@@ -44,6 +46,8 @@ Mersin 1.Asliye Ticaret Mahkemesi'ne ait... (Eski...) Esas sayılı dosyanın te
 Dava tarihinde yürürlükte olan 6102 sayılı TTK.nun 553. maddesinde ''Kurucular, yönetim kurulu üyeleri, yöneticiler ve tasfiye memurları, kanundan ve esas sözleşmeden doğan yükümlülüklerini ihlal ettikleri takdirde, kusurları bulunmadığını ispatlamadıkça hem şirkete hem pay sahiplerine hem de şirket alacaklılarına karşı verdikleri zarardan sorumludurlar'' şeklinde düzenlenme bulunmaktadır.
 
 ## Erzurum BAM 3. HD 2021/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693012400)
 
 Davalı vekili cevap dilekçesinde özetle; başlangıçta 35.000,00-TL olarak açtıkları dava miktarını dosyaya sunulan bilirkişi raporu doğrultusunda 90.000,00-TL arttırarak toplam 125.000,00-TL üzerinden karar verilmesini talep etmiş, dava artırım harcını da yatırdırkları görülmüştür.
 
@@ -72,6 +76,8 @@ Davalı vekilinin istinaf isteminin KABULÜ ile, Erzurum Asliye Ticaret Mahkemes
 
 ## İstanbul BAM 45. HD 2021/999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696786000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacılar tarafından davalı ... dışındaki davalılar aleyhine açmış olduğu davanın, iş bu davalılar ile davacılar arasında herhangi bir akdi ilişki bulunmadığı, söz konusu davalılar tarafından davacılara yönelik herhangi bir taahhüdün söz konusu olmadığı, bu nedenlerle bu davalılar yönünden açılan davanın pasif husumet nedeniyle reddine; davacılar tarafından ortağı bulundukları ... ile ortaklık ilişkilerinin halen devam ettiği, ortağı oldukları kooperatifin hak kazandığı herhangi bir taşınmaz bulunmadığı, davacılar dışındaki diğer ortaklara tahsis ve tescil edilen herhangi bir bağımsız bölüm olmadığı, bu bağlamda davacıların üyesi bulundukları ...'dan adlarına bağımsız bölüm tahsis veya tescili; olmadığı taktirde taşınmazların bedelini talep edemeyecekleri, bu kapsamda kooperatif üyeleri arasında eşit işlem kuralına aykırı bir durumun da söz konusu olmadığı dikkate alınarak davalı ... aleyhine açılan davanın da sübuta ermediğinden reddine'' dair karar verilmiştir.
 
 …
@@ -84,6 +90,8 @@ Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; dav
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 2. HD 2021/602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644967200)
 
 Dava, mülkiyet hakkına dayalı elatmanın önlenmesi ve eski hale getirme istemine ilişkindir.
 
@@ -113,6 +121,8 @@ Asliye Ticaret Mahkemesi'nde açılan davanın, adı geçen mahkemenin 27.12.201
 Ankara 10. Asliye Ticaret Mahkemesi'nce .... sayılı dava dosyasında verilen 27.11.2019 tarihli karara yönelik davacılar vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650232800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilin davalı kooperatifin üyesi ve 30 nolu dairenin sahibi olduğunu, davalı kooperatifin 2007 yılı içerisinde, 2007 yılı sonuna doğru inşaatları bitirdiğini ve dairelerin üyelerine teslim ettiklerini, müvekkilinin dairesini başka bir kooperatif üyesinden üyelik hakkını devralmak suretiyle satım ve teslim aldığını, halen dairede müvekkilinin abisiyle birlikte oturduğunu, 2013 yılında kooperatifin üyelerine tapuları teslim ve tescil ettirmeye başladığını, tescil için gönderilen listede müvekkilinin adının da bulunduğunu, müvekkilinin tüm yükümlülüklerini yerine getirdiğini, 30/05/2009 tarihli yönetim kurulu üyelerinin imzaladığı belgeleri ile tüm borcun ödendiğinin yer aldığını, daha sonra doğacak aidat borçları ile ilgili de 5.000-TL avans ödemesi yaptığını, ancak müvekkiline tapu verilmediğini, kooperatif tarafından aidat borcu bulunduğunun bildirildiğini, noter kanalıyla aidat borcu bulunmadığını ve avans ödemesi yapıldığının da bildirilmesine rağmen tapu devrinin yapılmadığını belirterek İstanbul İli Başakşehir İlçesi...Nolu Parselde bulunan oturum nolu bağımsız bölümün tapu kaydının müvekkil adına tescilinin olmadığı taktirde şimdilik
 100.000,00-TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -157,6 +167,8 @@ Her ne kadar davalı, davacı kooperatifin üyesi olmadığını iddia etmekte i
 
 ## İstanbul BAM 17. HD 2020/2171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619987400)
+
 DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME:Dava, İİK 285 vd. maddelerinde düzenlenen konkordato talebidir.HMK'nun Adli Tatil Süresi” başlıklı 102. maddesi: (1) Adli tatil, her yıl yirmi temmuzda başlar, otuz bir ağustosta sona erer. Yeni adli yıl bir eylülde başlar. “Adli Tatilde Görülecek Dava ve İşler” başlıklı 103. maddesi: (1) Adli tatilde, ancak aşağıdaki dava ve işler görülür:....e)İflas ve konkordato ile sermaye şirketleri ve kooperatiflerin uzlaşma suretiyle yeniden yapılandırılmasına ilişkin işler ve davalar.“Adli Tatilin Sürelere Etkisi” başlıklı 104. maddesi: (1) Adli tatile tabi olan dava ve işlerde, bu Kanunun tayin ettiği sürelerin bitmesi tatil zamanına rastlarsa, bu süreler ayrıca bir karara gerek olmaksızın adli tatilin bittiği günden itibaren bir hafta uzatılmış sayılır.Adli tatilde görülen davalara ilişkin temyiz süreleri adli tatilde de işler ve bu süreler hakkında HMK 104. madde hükmü uygulanmaz. Adli tatilde bakılamayacak olan davalara ilişkin temyiz süreleri de adli tatilde işlemeye başlar ve adli tatil günleri de süreye dahildir.
 Fakat temyiz süresinin bitmesi adli tatile rastlarsa, temyiz süresi (1 Eylül’den itibaren) bir hafta daha uzatılmış sayılır. Hükmünü düzenlemiştir.Gerekçeli kararın davacı vekiline 22.07.2020 tarihinde tebliğ edildiği, davacı vekilinin kararı istinaf için öngörülen yasal 10 günlük geçtikten sonra 02.09.2020 tarihinde istinaf ettiği, istinaf harçlarının 09.09.2020 tarihinde yatırıldığı, adli tatilde görülen işlerde adli tatilde sürelerin durmasına ilişkin hükümler uygulanmayacağından davacının istinaf talebinin süresinde olmadığı anlaşılmıştır. İİK'nun 293/son ve 164. Maddeleri gereğince kararı süresinde istinaf eden müdahilin istinaf kanun yoluna başvuru hakkının bulunduğu değerlendirilmiştir.2004 sayılı İİK'nun 285. maddesinde, yetkili ve görevli mahkeme düzenlenmiş, yasada, İflasa tabi olan borçlu için İİK'nun 154. maddesine atıf yapılarak ilgili maddenin birinci veya üçüncü fıkrada yazılı olan yerlerdeki Asliye Ticaret Mahkemesinin yetkili ve görevli olduğu vurgulanmıştır.
 
@@ -164,6 +176,8 @@ Somut olayda, davanın, davacı şirketin muamele merkezinin bulunduğu yerdeki 
 Bir kısım ihtiyati tedbir taleplerinin kabulü ile geçici konkordato komiseri otanmasına ve geçici komiser heyetinin davacının dava ve rapor tarihi itibarı ile rayiç değerlere göre borca batık olup olmadığı konusunda ve 3 aylık süre dolmadan nihai ve gerekçeli raporlarını mahkemeye sunmalarına, ayrıca faaliyetlerine ilişkin ara raporlarının dosyaya sunulmasına, davacı şirketin faaliyetlerine nezaret etmelerine ve İİK‘daki diğer görevleri yerine getirmelerine hükmedilmiştir. Duruşma tarihi, geçici mühlet süresinin sona ereceği tarihte gözetilerek 21.02.2020 olarak belirlenmiştir. 21.02.2020 tarihli celsede, geçici mühlet süresi 2 ay süre ile uzatılmıştır. Uzatma süresi dikkate alınarak duruşma 21.04.2020 tarihine ertelenmiştir.
 
 ## İstanbul BAM 17. HD 2020/2169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619319000)
 
 Dava, İİK 285 vd maddelerinde düzenlenen konkordato istemine ilişkindir.
 

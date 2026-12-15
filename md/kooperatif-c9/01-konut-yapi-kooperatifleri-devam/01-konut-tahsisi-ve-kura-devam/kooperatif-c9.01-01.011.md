@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2018/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395160200)
+
 Davacı vekili 09.07.2013 tarihli dava dilekçesinde, müvekkilinin davalı kooperatifin 15 numaralı üyesi olduğunu, bu üyelik karşılığında kooperatifin yapılacak inşaatlarında, 2. Blokta 1.
 
 …
@@ -45,6 +47,8 @@ Tüm dosya kapsamına göre, bu yükümlülüklerin yerine getirildiği ortaya k
 Dava tarihinde yürürlükte bulunan 6100 Sayılı HMK.nın 26.maddesinde taleple bağlılık ilkesi düzenlenmiştir. Maddede hakimin tarafların talep sonuçlarıyla bağlı olduğu ondan fazlasına veya başka bir şeye karar veremeyeceği belirtilmiştir. Somut olayda, davacı dava dilekçesinde dava değerini 93.850,00 TL olarak göstermiş dava dilekçesine ekli İstanbul 16.Noterliğinde düzenlenen ihtarnamede ise söz konusu bedelin bugüne kadar kooperatife ödenmiş olan rakam olduğu açıkça ifade edilmiştir. Mahkemece, bilirkişi raporunda ödenen bedel karşılığında davacının talep edebileceği tazminat miktarının 198.700,28TL olduğu kabul edilmiş olmasına rağmen ifade edilen yasal düzenlemede göz önünde bulundurularak taleple bağlılık ilkesi gereğince 93.850,00 TL'nin kabulüne karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2018/109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562193000)
 
 2012/2229 E- 2012/3934 K 05.06.2012 T.) şeklindeki ilam doğrultusunda gerçekleştirilmesi gerekmektedir.Sonuç olarak yukarıda yapılan açıklamalar ışığında, ilk derece mahkemesince eksik araştırma sonucu verilen kararın usul ve esas yönünden hukuka uygun olmadığı anlaşıldığından, davacıların istinaf başvurularının kabulüyle, ilk derece mahkemesi kararının HMK 353 1.a.6 maddesi gereğince kaldırılarak, öncelikle tapu iptal ve tescil talebi değerlendirildikten sonra, davalı kooperatifin elinde davacıya tahsis edilebilecek bir daire bulunup bulunmadığının araştırılması, bulunmadığının tespiti halinde, davacının daire karşılığı tazminat istemine ilişkin, Yargıtay 23.HD.nin yerleşik uygulamasında ( 20.10.2011 tarih 2011/965 E. 2011/1185 K.sayılı ilamı) benimsenen altı aşamalı formüle göre hesaplama yapılarak karar verilmesi için dosyanın mahkemesine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123637000)
+
 Davacı; kredi asıl borçlusu olan ... San. ve Tic. Ltd.
 
 …
@@ -35,6 +37,8 @@ Davalılar asıl ve birleşen davada; davacının dava konusu ettiği alacağın
 Taraflar arasında akdedilen genel nakdi kredi ve gayri nakdi kredi sözleşmesinde, çek sorumluluk bedeli ile teminat mektubundan kaynaklanan gayri nakdi alacağın depo edilmesinden kefilin sorumlu olduğuna ilişkin açık bir hükme yer verilmemiştir. Kefil 3. kişinin borcunu teminat altına alarak yükümlülük altına girdiğinden kefile yükümlülük getiren düzenlemelerin sözleşmede açıkça yer alması gerekir. Bu nedenle sözleşmedeki müşteri hakkında yer alan hükümlerin kefil hakkında da uygulanacağına ilişkin hükmün varlığı halinde dahi, kefilin teminat mektubundan kaynaklanan gayri nakdi alacaktan sorumlu olduğu sonucuna varılamayacaktır (Emsal Yargıtay Hukuk Genel Kurulu'nun 12/03/2020 tarih ve 2017/11-36 Esas 2020/290 Karar sayılı ilamı). O halde mahkemece kefilin, birleşen davada, gayri nakdi krediler yönünden sorumlu tutulmaması yerindedir. Taraflar arasında imzalanan genel nakdi ve gayri nakdi kredi sözleşmesinin, 10.03 maddesi hükmüne göre asıl borçlu şirketin bu yönden sorumlu tutulması gerektiği anlaşılmaktadır.
 
 ## İzmir BAM 11. HD 2024/2229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107648700)
 
 Davacı vekili istinafa cevap dilekçesinde davacının istinaf başvurusunun reddine karar verilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ kapsamında, davalı kefil ...'un takibe konu kredi sözleşmesinden kaynaklı b
 
 ## İzmir BAM 11. HD 2024/2160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099456800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, ihtiyati haciz talebinin kısmen kabulü ile, ihtiyati haciz isteyenin talebinin ... yönünden kanuna uygun görüldüğünü, borcun vadesinin geldiğini ve rehinle temin edilmediğinin anlaşıldığından, İ.İ.K.'nun 257.maddesi uyarınca menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacaklarının tahsilde tekerrür etmemek kaydıyla 929.570,93 TL borca yeter miktarının yasal sınırlamalar göz önünde tutularak ihtiyaten haczine, kefil ... yönünden kefilin evli olup olmadığı, tacir olup olmadığı ve eş rızası alınıp alınmadığı anlaşılmadığından kefil ... yönünden ihtiyati haciz talebinin reddine, karar verilmiştir.
 
 …
@@ -65,6 +71,8 @@ Somut olayda, dosyada bulunan Ticaret Sicil Gazetesi örneğinden kefilin asıl 
 
 ## İzmir BAM 17. HD 2024/2153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111351300)
+
 Davalı ... A.Ş., davalı ...
 
 …
@@ -74,6 +82,8 @@ Dava, davalıların borçlu ve kefil olduğu genel kredi sözleşmelerinden doğ
 Asıl borçlu ... A.Ş. ile ... A.Ş. arasında genel kredi sözleşmelerinin imza altına alındığı, ... A.Ş'nin alacağını ...'ye devrettiği, ...'ninde alacağını davacı varlık yönetimi şirketine devrettiği, genel kredi sözleşmelerinde borçlu ve müteselsil kefil olan davalı/borçlulara karşı başlatılan icra takibinde, itirazların iptali ve takibin devamı talebi ile açtığı davada davalılar davanın reddi gerektiğini savunmuştur.
 
 ## Kayseri BAM 6. HD 2024/1987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080112800)
 
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
@@ -93,6 +103,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'NİN i
 
 ## İstanbul BAM 14. HD 2024/1930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105455000)
+
 İİK'nın 72. maddesinde düzenlenen menfi tespit davası başlatılmış bir icra takibine karşı açılabileceği gibi, icra takibinin olmadığı bir aşamada da açılması mümkündür.Gerçekte bulunmayan bir borç yada bir sona erdiği iddia edilen bir hukuki ilişki nedeniyle icra takibine maruz kalma ihtimali bulunan kişinin, gerçekte borçlu olmadığını tespit edilmesini istemekte hukuki yararı bulunmaktadır. Somut olayda da bankanın savunmasına göre davacının gerek asaleten gerekse kefaleten borçlu olduğu, banka ile borçlular arasında düzenlenen protokol ve vefa sözleşmesi kapsamında devir edilen bir kısım taşınmazlar hakkında açılan tapu iptali ve tescil davaları ile ipotekli taşınmaz hakkında Büyükçekmece 6. Aile Mahkemesinin 2019/967 Esas sayılı dosyasındaki aile konutu şerhinin tespiti ve tapu iptali davasında verilen karara göre riskin devam ettiğini savunmasına göre, davacının yapılan sözleşmeler kapsamındaki ödemeleri ve diğer nedenlerle bankaya borçlu olmadığının tespitini talep etmesinde hukuki yararı bulunmaktadır. Mahkeme, bankanın 30.04.2021 tarihli yazısında, davacının açık kredi riskinin bulunmadığını kabul etmiştir.
 Ancak davalı banka yargılama sırasındaki beyanlarında bu yazıya rağmen davacının borçlu olduğunu savunmuştur. Özellikle kefalet borcu nedeniyle ipotekleri fek etmemesi ile dayanılan yazının anlamsız kaldığı görülmektedir. Kaldı ki dava dilekçesine ekli 30.04.2021 tarihli Bankanın ... Şubesinden verilen yazıda, banka aleyhine açılan derdest davadan söz edilerek bu dava sonucu oluşacak masraflar nedeniyle doğabilecek kredi, dava masrafı, vekalet ücreti gibi borçlar saklı olmak üzere açık kredi riskinin bulunmadığı belirtilmiştir. Bu nedenle belirtilen yazı nedeniyle menfi tespit davası açılmasında hukuki yarar bulunduğu kabul edilmelidir.
 
@@ -102,6 +114,8 @@ Yapılacak incelemede bankaya karşı açılan derdest davaların sonucuna göre
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2024/1922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097823500)
 
 Temerrüt faiz oranın tespitinde, TL borç için MÜŞTERİ’nin TL kredilerine uygulanan kredi faiz oranlarının en yüksek olanın %50 fazlası ve döviz borcu için, MÜŞTERİ’nin döviz kredilerine uygulanan kredi faiz oranlarının en yüksek olanın %50 fazlası dikkate alınacaktır.” Denmektedir. Bu nedenle gerek Genel Kredi Sözleşmesi hükmü, gerek ... Bankası bildirimimiz ve gerekse TTK'nın 8inci maddesi ve 3095 SK'nın 2. Maddesi hükmü gereğince bankanın tespit ettiği akdi faiz oranı ve talep edilen temerrüt faiz oranı yasaldır. Genel Kredi Sözleşmesinin 13.2 maddesi b) Fıkrası Yasal Yerleşim Yeri ve Deliller maddesi : “ Bu Sözleşmenin tüm TARAFLARI, bu Sözleşme ve uygulanması ile ilgili olarak aralarında çıkabilecek her türlü uyuşmazlıkların çözümlenmesinde; BANKA’nın defter, kayıt ve belgeleri ile MÜŞTERİ ve TEMİNAT VERENLER tarafından BANKA’ya gönderilecek yazılı veya faks talimatlarının ve MÜŞTERİ tarafından verilen sözlü talimatlar için BANKA’ca yapılan ses kayıtlarının, HMK’nin 193.
 Maddesi gereği münhasır delil olacağını, herhangi bir hususun ispatı için birbirlerine yemin teklif etmeyeceklerini, yemin teklif haklarından feragat ettiklerini kabul ve beyan ederler.” Genel Kredi Sözleşmesinin 10.9. maddesi, kredinin müteselsil kefalet karşılığı kullandırılması ve müteselsil kefillerin sorumluluğunu düzenlemiştir. Buna göre; "MÜTESELSİL KEFİLLER;
@@ -114,6 +128,8 @@ MÜTESELSİL KEFİLLER, BANKA’ca açılan kredilerden dolayı BANKA’nın ris
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun KABULÜ ile; İstanbul 3. Asliye Ticaret Mahkemesi'nin 02/02/2022 tarih ve 2020/111 Esas - 2022/42 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2024/1904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088512900)
 
 Davacı vekili 01.06.2021 havale tarihli beyan dilekçesi ile, hesap katı ihtarında 152.037,00 TL olarak bildirilen gayrinakit alacağa konu teminat mektuplarından 75.000,00 TL tutarlı mektup iade edilmiş olup, teminat mektuplarından kaynaklanan 77.037,00 TL ve çek yaprağı taahhüt riskinden kaynaklanan 28.400,00 TL olmak üzere toplam 105.437,00 TL gayrinakdi alacakları bulunduğundan bahisle gayrinakit alacağa yönelik itirazın iptali ile gayrinakit alacağın depo edilmek üzere takibin devamına karar verilmesini talep ettiği görümüştür.
 
@@ -131,6 +147,8 @@ Davaya dayanak teşkil eden Genel Kredi Sözleşmesinin, kredinin kefalet karş�
 Şti.'nin imzalarının bulunduğu görülmekle, mahkemece kabul edilen gayrinakdi alacak tutarından davalı kefillerin de sorumluluğunun bulunduğu anlaşılmakla, Mahkemece aksi yönde karar verilmesi isabetli olmamıştır, davacı vekilinin bu hususa ilişkin istinaf nedeni yerinde görülmüştür.
 
 ## İstanbul BAM 43. HD 2024/1890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112704000)
 
 Şti ve ...'na çekilen Gebze ...Noterliğinin 12.03.2019 tarih ve ... yevmiye sayılı ihtamamesi ile kredi hesabının 12.03.2019 tarihinde kat edilerek 24 saat içinde nakdi alacağın ödenmesi, gayrinakdi çek taahhüt bedelinin ve teminat mektubu bedellerinin depo edilmesi ihtar olunmuştur. İhtarnamenin davalılara 14.03.2019 tarihinde tebliğ edildiği, davalı kredi borçlusu ve kefillerin 16.03.2019 tarihi itibariyle temerrüde düştükleri anlaşılmıştır.Davacı takip alacaklısı tarafından, davalı kredi borçluları .... Şti.firm, ... Şti, ...
 Şti ve ... hakkında ...s sayılı takip dosyasında "kredi sözleşmesi ve sari belgeler" sebebine dayalı olarak asıl alacak yönünden 55.876 TL asıl alacak, 2.860 TL işlemiş gecikme cezası, 96.117 TL gayrinakdi alacağın depo edilmesi, alacağın 96.117 TLlik kısmı borçlu lehine verilen ve halen meri olan gayrinakdi kredilerden kaynaklandığından takip, alacağın bu kısmı için depo amaçlı yapılmış olup, bu alacağın depo edilmesinden önce tazmin edilmesi halinde takibi bu alacak için de tahsil amacıyla devam edileceği ve bu alacağa tazmin tarihinden itibaren aylık %2.5870 oranında gecikme cezası işletilmesi istemiyle 19.04.2019 tarihinde ilamsız icra takibi başlatılmış, davalıların itirazı üzerine takip durmuştur. Davaya ve takibe konu kefalet sözleşmesi için sözleşmenin imzalandığı tarihte yürürlükte olan 6098 sayılı Türk Borçlar Kanunu'nun kefalete ilişkin hükümleri uygulanacaktır. Kefalet sözleşmesi alacaklı ile kefil arasında kurulan ve alacaklıya kişisel güvence sağlayan bağımsız nitelikte bir borç ilişkisidir.
@@ -166,6 +184,8 @@ O halde mahkemece yapılacak iş; yeni bir bankacı bilirkişiden genel kredi s�
 
 ## İzmir BAM 11. HD 2024/1692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073688700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, talep eden vekili tarafından müteselsil kefil aleyhine genel kredi sözleşmesine dayalı olarak ihtiyati haciz talebinde bulunulmuş ise de, müteselsil kefil yönünden talepte bulunabilmek için öncelikle asıl borçluya kat ihtarının tebliği gerektiğini, talep dilekçesi ekinde sunulan tebellüğ mazbatalarının incelenmesinde asıl borçluya kat ihtarının tebliğ edilemediğinin görüldüğü, taraflar arasında akdedilen kredi sözleşmesinin sadece ilk ve son sayfasının suretinin ibraz edildiği dolayısıyla sözleşmede belirtilen adrese yapılan bildirimlerin geçerli sayılacağına dair bir düzenleme mevcut olup olmadığının tetkik edilemediği, müteselsil kefil yönünden talepte bulunabilmek için öncelikle asıl borçluya kat ihtarının tebliği gerektiğinden ... yönünden talebin reddine, ...
 
 …
@@ -200,6 +220,8 @@ Davacı vekilinin istinaf isteminin 6100 sayılı HMK 353/1-b-1 maddesi gereğin
 
 ## İstanbul BAM 13. HD 2024/1619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081032100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 13/10/2021 tarih 2020/491 Esas - 2021/583 Karar sayılı kararında; "Dava dilekçesi, cevap dilekçesi ve sair tüm evraklar hep birlikte incelenmiştir.
 
 …
@@ -212,6 +234,8 @@ Sözleşmesinden kaynaklı olması ve davalılarca borcun miktarının bilinebil
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/1512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063665200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacı tarafından İzmir 26.
 

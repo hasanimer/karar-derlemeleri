@@ -59,6 +59,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## İstanbul BAM 17. HD 2026/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198476300)
+
 Davacı vekili dava dilekçesi ile; müvekkiline işyeri paket sigortası ile sigortalı dava dışı .....Ltd. Şti'ye ait işyerinde yaşanan hırsızlık nedeniyle oluşan zararın sigortalıya ödendiğini ve sigortalının haklarına halef olduklarını, olaydan gerekli önlemi almayan davalılar sanayi sitesi kooperatifi ile güvenlik şirketinin sorumlu olduğunu, sigortalıya ödenen 57.331,88 TL'nin tahsili için davalılar aleyhine takip başlattıklarını ancak davalıların takibe haksız itiraz ettiklerini ileri sürerek davalıların takibe itirazlarının iptaline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -100,6 +102,8 @@ Kooperatiflerde ortaklık sıfatını kazanan herkesin, açık kapı ilkesi gere
 
 ## İstanbul BAM 45. HD 2025/1234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183143700)
+
 Davalı ...vekili cevap dilekçesinde; müvekkilinin maliki bulunduğu ... Yapı Kooperatifi tarafından yapılan ve bireysel tapulu olarak üyeler adına tescil edilen ...
 
 …
@@ -117,6 +121,8 @@ Davalı ...vekili ve davalı ... ... Yapı Kooperatifi vekilinin istinaf başvur
 …
 
 ## Kayseri BAM 6. HD 2025/829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137425700)
 
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
@@ -149,6 +155,8 @@ Kooperatif ortakları bakımından geçerli olan ve öğretide "açık kapı ilk
 Kooperatiflerde ortaklık sıfatını kazanan herkesin, açık kapı ilkesi gereğince kooperatiften çıkma hakkı olduğu gibi ana sözleşmede açıkça belirtilmiş olan nedenlerle ortağın çıkarılmasına (ihracına) karar verilmesi de mümkündür. Bir ortağın ortaklık sıfatı, çıkma hakkının kullanılması suretiyle ortağın kendi isteği üzerine ayrılması (1163 sayılı Kanun m. 10), ortağın ölümü (1163 sayılı Kanun m. 14/I), ortaklık payının başkasına devredilmesi (1163 sayılı Kanun m. 14/III), ortaklık sıfatının bir görev veya hizmetin yerine getirilmesine bağlı olması hâlinde bu görev veya hizmetin sona ermesi (1163 sayılı Kanun m. 15), ortağın kooperatif ana sözleşmesinde gösterilen sebeplerle ortaklıktan çıkarılması (1163 sayılı Kanun m. 16) ve ortağın parasal yükümlülüklerini yerine getirmemesi sebebiyle ihracı (1163 sayılı Kanun m. 27) hâllerinde sona ermektedir.
 
 ## İstanbul BAM 45. HD 2025/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128194700)
 
 Yapı Kooperatifine düzenlenmiş olan, 13.06.2019 tarih ve ... sayılı, 1.279.120.00 TL tutarlı fatura fotokopisine rastlanıldığını, faturanın gerçekliğinden şüpheye düşüldüğünü, Beyoğlu Vergi Dairesi Müdürlüğü'ne başvuru yapılarak söz konusu faturanın incelendiğini, Gelir İdaresi Başkanlığı tarafından, davalı şirket hakkında inceleme başlatıldığını, azledilen yönetimin belge ve evrakları teslim etmemesi nedeniyle yeni yönetimin tescilinin 22.07.2019 tarihinde gerçekleştiğini ve bu tarihten sonra banka hesaplarına ulaşmalarının mümkün olabildiğini, kooperatif hesaplarının azledilen yönetim kurulunun denetim ve tasarrufu altında bulunduğu, 1.279,120 TL bedelli bononun, ne düzenlenme tarihi olan 12.06.2019 tarihinde, ne de vade tarihi olan 10.07.2019 tarihinde kooperatifin kasasında ve bankalarda, bono borcunu karşılayacak bir para bulunmadığı tespit edildiğini, müvekkili kooperatifin müzayaka içine düşürüldüğünü, sosyal amaçla kurulmuş olan kooperatifin olağan faaliyetlerini yürütmesinin engellendiğini, kooperatifi büyük bir borç yükü altına sokan icra takibine karşı dava açılması ve takibin durdurulması için harç ve teminat tutarını karşılamasının imkansızlaştırıldığını, bu nedenle
 müvekkilimin oldukça fahiş miktar tutan yargılama giderlerini ödeme gücü bulunmadığını, talebinin açıkça dayanaktan yoksun bulunmadığını, tersine gerçekleştirilecek yargılama safahatı sonunda talebin kabulüne karar verilmesinin yüksek ihtimal olduğunu, borçlarını ve teminatı karşılamaya fazlası ile yetecek miktar ve değerde taşınmazı bulunduğunu, davalı ve azledilen yöneticiler tarafından açıkça müzayaka içine düşürüldüğünü, icra dosyasındaki hacizler nedeniyle hak arayamadığını, aramasının engellendiğini belirterek icra takibinin, ihtiyati tedbir yolu ile teminatsız olarak durdurulmasını talep etmiştir. Mahkemenin 17/02/2020 tarihli kararı; "İİK 72.Maddesinde "İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez." denildiğinden ve bahse konu takip dosyasının mahkememizde açılan menfi tespit davasından önce açıldığından ihtiyati tedbir talebinin reddine" karar verilmiştir. Davacı vekili 22/04/2022 tarihli dilekçesinde özetle;

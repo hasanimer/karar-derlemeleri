@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183694500)
+
 6101 sayılı TBK'nin Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunun 1. maddesine göre kural olarak, TBK'nin yürürlüğü girdiği tarihten itibaren önceki fiil ve işlemlere bunların hukuken bağlayıcı olup olmadıklarına ve sonuçlarına bu fiil ve işlemler hangi kanun yürürlükte iken gerçekleşmiş ise uygulanması gerektiği ancak temerrüt, sona erme ve tasfiye konularında TBK'nin uygulanacağı düzenlemesi getirilmiştir.6101 sayılı kanunun 5. maddesine göre, TBK'nin yürürlüğü girmesinden önce başlamış hak düşürücü süreler ile zamanaşımı süreleri eski kanun hükümlerine göre tabi olmaya devam eder, ancak bu sürelerin henüz dolmamış kısmı TBK'de öngürülen süreden uzun ise yürürlüğünden başlayarak TBK'de öngörülen sürenin geçmesiyle hak düşürücü süre veya zamanaşımı süresi dolmuş olur.6101 sayılı kanunun 5/2. maddesine göre, TBK ile hak düşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olupta başlangıç tarihi itibariyle bu süre dolmuşsa, hak sahipleri TBK'nin yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanırlar, ancak bu ek süre TBK'de öngörülen süreden daha uzun olamaz.6101 sayılı kanunun 6. maddesine göre, bu kanunun 5. maddesi uygun düştüğü ölçüde TBK'de
 öngörülen diğer süreler hakkında da uygulanır. 6101 sayılı kanunun 6.maddesinin gerekçesinde de; "süreye bağlı hak" ile "hak düşürücü süre"lerin farklı kavramlar olduğu, süreye bağlı haktaki sürenin, kanunda bu hakkın varlığını sürdürmesi için öngörülmüş olan bir süre olduğu, "süreye bağlı hak"taki sürenin, ne zamanaşımı süresi ne de hak düşürücü süre olduğu, bu nedenle de Türk Borçlar Kanununda süreye bağlı haklar için öngörülen süreler hakkında 5 inci maddesinin kıyas yoluyla uygulanacağı ve hak sahibinin, bir yıllık ek süreden yararlanabileceği..." vurgulanmıştır.Yukarıdaki yasal düzenlemeleri somut olay yönünden değerlendirmek için öncelikle TBK ile ilk kez getirilen 10 yıllık kefalet süre sınırlamasının hukuki niteliğinin saptanmasında zorunluluk bulunmaktadır.Konu ile ilgili öğretide ortaya konan görüşlere göz atacak olursak;"...10 yıllık süre bir zamanaşımı süresi olmadığı için kesilme ve durma söz konusu olmaz.
 
@@ -33,6 +35,8 @@ Gerçek kişilerin verdiği kefaleti sona erdiren 10 yılın hak düşürücü s
 Davacının istinaf başvurusunun KABULÜ ile; İstanbul 7. Asliye Ticaret Mahkemesi'nin 25/03/2025 tarih ve 2023/467 Esas ve 2025/289 Karar sayılı kararının HMK'nın 353/1-a4 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184181900)
 
 İlk derece mahkemesince davanın kabulüne karar verilmiş, karara karşı davalı vekili tarafında istinaf kanun yoluna başvurulmuştur.İstinafa gelen uyuşmazlık temelde; davalının icra takibine konu edilen alacak nedeniyle sorumlu olup olmadığı noktasındadır. Davacı tarafından davalı hakkında İstanbul 36.
 
@@ -49,6 +53,8 @@ Bu nedenle davalı vekilinin aksi yöndeki istinaf istemi yerinde görülmemişt
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174732400)
 
 Davacı vekili delil ve belgelerini ibraz etmişler, davada; İstanbul 3. İcra Müdürlüğünün ... esas sayılı takip dosyasına, ticari kayıtlar, keşif, tanık, yemin, bilirkişi incelemesi vs.deliline dayanmışlardır.Davaya dayanak İstanbul 3. İcra Müdürlüğünün ...
 
@@ -73,6 +79,8 @@ Talep eden vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusun
 
 ## İstanbul BAM 44. HD 2025/1265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182710100)
+
 Davacı temlik eden ... ... Kiralama Anonim Ortaklığı vekili dava dilekçesi ile; müvekkili şirket ile davalılar arasında Beşiktaş 1. Noterliğinin 27/11/2006 tarihli, ... yevmiye numaralı ve ... sözleşme numaralı ... kiralama sözleşmesi, Beyoğlu 24.
 
 …
@@ -88,6 +96,8 @@ Usûl ve yasaya uygun İstanbul 8. Asliye Ticaret Mahkemesi'nin 28/11/2024 tarih
 
 ## İstanbul BAM 14. HD 2025/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149119600)
+
 Dava, davalı tarafından davacı aleyhine başlatılan kambiyo takibine konu bono nedeniyle davacının borçlu olmadığının tespiti istemiyle İİK'nın 72. maddesi uyarınca açılmış bir menfi tespit davasıdır. İlk derece mahkemesince yapılan yargılama sonucunda davanın reddine karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davacı banka tarafından 27.08.2014 düzenleme, 03.12.2018 ödeme tarihli 170.000 TL bedelli bonoya dayalı olarak, bono borçluları ... Ticaret Ltd.Şti., ... ve ... aleyhine kambiyo senetlerine özgü yolla 163.490 TL asıl alacak ile 690,75 TL işlemiş faizin tahsili amacıyla takip başlatılmıştır. Borçlu şirket ile davalı banka arasında çeşitli tarihlerde genel kredi sözleşmeleri düzenlenmiştir. Banka borcunun ödenmemesi üzerine, kredi sözleşmesinden kaynaklı alacağın tahsili için hesabın 30.08.2020 tarihli ihtarla kat edilerek kredili mevduat hesabından 15.886 TL, TL kredilerden 126.459 TL talep edildiği anlaşılmıştır. Bono, mücerret ödeme vaadi niteliğinde bir kambiyo senedidir.
 Bonoda şekil şartları TTK'nın 688. maddesinde sayılmış olup, burada sayılan zorunlu şekil şartlarının yanında bazı seçimlik şartlar da söz konusudur. Bonoya isteğe bağlı olarak faiz, bedelin nakden yada malen alındığı veya yetkili mahkeme kayıtları da konabilir. Bono, bağımsız borç ikrarını içeren bir senet olduğundan, herhangi bir sebebe bağlı olması gerekmez ve kural olarak ispat yükü senedin bedelsiz olduğunu ileri süren tarafa aittir. Ancak senette borcun nedeni “malen” ya da “nakden” olarak belirtilmişse, alacaklının yazılı borç sebebine dayanmaya hakkı olacağından, ispat yükü bunun aksini ileri süren tarafa ait olacaktır (HMK m. 191/1, 4721 sayılı TMK m. 6). Eğer yanlardan biri senet metninde yazılı kaydın doğru olmadığını söylüyorsa, buna "senedin talili" denmektedir. Bu anlamda talil, senet metninde açıklanan düzenleme (ihdas) nedenine aykırı beyanda bulunma anlamına gelmektedir ve bu hâlde ispat yükünün, kaydın aksini iddia edene ait olacağında kuşku bulunmamaktadır.
 
@@ -99,6 +109,8 @@ Kaldı ki borç kayıtsız şartsız borç ikrarını içeren bonodan kaynakland
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2025/761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152145100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 28/06/2022 tarihli, 2021/620 Esas - 2022/495 Karar sayılı kararında;"Dava, genel kredi sözleşmeleri kapsamındaki kefaletin TBK 601. Maddesi kapsamında sonlandırılması talebidir.Uyap üzerinden gönderilen İstanbul Anadolu 2.Asliye Ticaret Mahkemesinin 2018/485 esas sayılı dosyası incelendiğinde; dava dışı asıl borçlu ...
 
@@ -138,6 +150,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uy
 Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131865000)
 
 TBK'nın 583. maddesi uyarınca, kefilin sorumlu olduğu azami miktarı, kefalet tarihini ve müteselsil kefil olması durumunda bu sıfatla veya bu anlama gelen herhangi bir ifade ile yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi kefaletin geçerlilik koşuludur.Sözleşmenin imzalandığı tarihte borçlu şirketin ortağı olan kefil davalının sonradan şirket ortaklığından ayrılmış olması tek başına kefaletinin sona ermesi sonucu doğurmayacağından, davalı vekilinin bu yöndeki istinafı yerinde görülmemiştir.
 Her ne kadar ilk derece mahkemesince davalının şirket ortaklığından ayrıldığı ve bu durumu davacı bankaya bildirdiği gözetilerek ve alınan bilirkişi raporunda şirket ortaklığından ayrılmanın bildirildiği tarih itibariyle davalı kefilin sorumlu olacağı gerekçesiyle, bu şekilde hesaplanan tutara göre hüküm kurulması yasa ve usule aykırı ise de, yukarıda davacı vekilinin istinaf başvurusu kısmında yapılan değerlendirme kapsamında davacı yönünden kararın kesin nitelikte olması nedeniyle bu husus kararın kaldırılması veya düzeltilmesi nedeni yapılamamış, ilk derece mahkemesi kararı bu yönden eleştirilmekle yetinilmiştir.TBK'nın 584/1. maddesi uyarınca ise eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir. Bu rızanın ise sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır.

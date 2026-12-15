@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2022/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730084400)
+
 Davalılar ..., ... ve Elektronik Sanayi ve Ticaret A.Ş. ve ...
 
 …
@@ -36,6 +38,8 @@ Kayseri Asliye Ticaret Mahkemesinin 2005/542 Esas 2006/15 karar 01.02.2006 tarih
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 26/10/2021 tarih ve 2021/249 E - 2021/949 K sayılı kararın KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2021/1309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681273700)
 
 Davacı vekili dava dilekçesinde özetle; davalı .... ve müteselsil kefiller arasında imzalanan genel kredi sözleşmesine göre davalıların taahhütlerini yerine getirmemeleri nedeniyle davalılar aleyhine ... 4. İcra Müdürlüğünün ....
 
@@ -57,6 +61,8 @@ Somut olayda, davalılar....'ın kefaletleri 07/07/1997 ve 14/10/1997 tarihli ol
 
 ## Adana BAM 9. HD 2021/1202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692924500)
+
 Davalı vekili, cevap dilekçesinde davalı olarak hem ... A.Ş. hem de ...
 
 …
@@ -71,6 +77,8 @@ Somut olayda; Davacılar tarafından, kredi sözleşmelerinin asıl borçlusu ol
 Bu nedenle, banka tarafından DBS sistemi ile ödenen borcun, kefaletten cayılmasından daha önceki tarihlerde doğduğu kabul edilmiştir. Her ne kadar kefaletten dönme tarihinde cari hesap ilişkisinden kaynaklanan borç bakiyesi sıfır olarak görünse de, borcun sıfırlanmasından sonra borçluya tekrar kredi kullandırımı yeni bir borç ilişkisi değildir. Davalı banka ile asıl borçlu arasındaki kredi sözleşmesi süresiz olarak düzenlendiğinden ve aralarında cari hesap şeklinde yürüyen borç ilişkisi sona ermediğinden, kefalet sözleşmesinden doğan sorumluluk da devam etmektedir. Kefiller geçerli bir kefalet sözleşmesinin kurulmasından sonra tek taraflı olarak kefaletlerini geri alamazlar. Bu şekildeki bildirim, sözleşmenin diğer tarafınca açıkça kabul edilmedikçe hukuki sonuç doğurmayacaktır.
 
 ## İstanbul BAM 17. HD 2021/1091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688254200)
 
 Konkordato geçici komiser heyetinin 24.11.2020 tarihli ön raporunda, davacı şirket ve davacı gerçek kişiler yönünden ön projelerin ayrı ayrı değerlendirildiği, davacı şirketin konkordato kaynaklarının, faaliyetin devamı ile öngörülen kar, nakit ve nakit benzerleri olmak üzere toplam kaynakların 381.591.001,89 TL, borçlar toplamının toplam 299.498.876,07 TL kalan net fazlanın 82.092.125,82 TL olduğu, 30.09.2020 tarihli hazırlanan finansal tablolara göre oluşturulan ön projedeki borçlarının, tahmin edilen şekilde çalışılması ve öngörülen projeksiyonların gerçekleşmesi halinde şirketin finansal sıkıntılardan rahatlıkla kurtulabileceğini, ön projedeki borcun geri ödeme durumunun, %100’ünü 1 yıl ödemesiz dönemden sonra 2 yıl içinde 3’er aylık taksitler halinde geri ödemelerin somutlaştırılması ve belirgin bir şekilde ifade edilmesi ve de şarta bağlı olmaması gerektiği, bu yönüyle kesin mühlete geçilmesi halinde ön projenin revize edilmesi gerektiği, borçlu ...’un 212.337.302,78 TL olan borçlarının 784.530,65 TL ‘lik kısmının kredi kartı borçlarından, 211.552.772,13 TL ‘sinin kefaletten kaynaklanan borçlardan oluştuğu, ön projede borçlarda bir indirim talep edilmediği, vade
 konkordatosunun söz konusu olduğu, borçların tasdik tarihinden itibaren 1 yıllık ödemesiz 6 ay içinde 6 eşit taksitle ödeneceği, ...'un 83.643.136,61 TL olan borçlarının 303.643,01 TL ‘lik kısmının kredi kartı borçlarından, 83.339.493,60 TL ‘nin kefaletten kaynaklanan borçlardan oluştuğu, ön projede bir indirim talep edilmediği, vade konkordatosunun söz konusu olduğu, 1 yıllık süre sonunda 6 ay içinde 6 eşit taksitle ödeneceği, ...’un 18.506.957,06TL +2.102.23 USD olan borçlarının 58.251,57 TL +2.102,23 USD ‘lik kısmının kredi kartı borçlarından, 22.036,08 TL ‘lik kısmının banka kredi borçlarından 18.426.669,41TL ‘sinin kefaletten kaynaklanan borçlardan oluştuğu, borçların tasdik tarihinden başlamak üzere 1 yıl ödemesiz, sonrasında 6 ay içinde 6 eşit taksitle ödeneceği belirtilmiştir.
@@ -88,6 +96,8 @@ Davalılar ..., ... ve ... vekilleri cevap dilekçesinde özetle; yetkili icra d
 bu sözleşme hükümlerinde ve sözleşme limitlerinden sorumlu tutulmalarının mümkün olmadığı, 18/04/2005 tarihli sözleşme nedeniyle bu sözleşmede belirlenen limit dahilinde sözleşmede imzası bulunan ..., ..., ... ve ... sorumlu tutulabilecekse de, ...'ın ... dışındaki diğer miraççıları mirası red etiklerinden bu sözleşmeler nedeniyle ... dışındaki diğer Hüseyin mirasçılarının bu sözleşme nedeniyle dahi kefil olarak sorumlu tutulamayacaklarının anlaşıldığı, bu gerekçelerle ... mirasçıları ..., (dava sırasında ölmesi nedeniyle davalı olan diğer mirasçıları)... (...) ... aleyhine açılan davaların reddine, davalı ... İnşaat her ne kadar 06/05/2004 tarihli sözleşmeyi kefil olarak imzalamış ve tüzel kişi olarak 10 yıllık süreye tabi değilse de, davaya konu çekler ve teminat mektuplarının tarihi itibariyle, ancak 18/04/2005 tarihli sözleşmeye dayanılarak verilmiş olabileceği, bu sözleşmede ... İnşaatın imzasının ve kefaletinin bulunmadığı anlaşıldığı ...
 
 ## İstanbul BAM 14. HD 2021/426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650064000)
 
 Davacı vekili davasında özetle; ...Bank ile dava dışı ...Mal.San ve Ticaret Ltd.Şti. arasında kredi sözleşmeleri imzalandığını, sözleşmeleri davalının müteselsil kefil olarak imzaladığını, kredi borçlusunun 30.000,00 TL tutarlı teminat mektubu verdiğini, mektubun paraya çevrildiğini, borcun ödenmemesi üzerine ihtarname göndererek hesabın kat edildiğini, icra takibine başlandığını, ancak davalının haksız itirazı üzerine takibin durduğunu belirterek, icra takibine yapılan itirazın iptali ile takibin devamına ve icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -111,11 +121,15 @@ HMK'nın 353/1.a.6. maddesi uyarınca, işin esası incelenmeksizin, ilk derece 
 
 ## İstanbul BAM 44. HD 2021/26 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622659400)
+
 Davalı banka ile asıl borçlu arasında imzalanan çek taahhütnamesi gereğince çek depo bedelinden hesap sahibi olan dava dışı şirketin sorumluluğunun bulunduğu, ancak, kredi sözleşmeleri ile kefalet sözleşmesini imzalayan müteselsil kefil olan davacının çek yaprakları nedeniyle bankanın Çek Kanunu uyarınca ödemesi gereken asgari miktarlarla ilgili olarak depo talebinden sorumlu olabilmesi için kredi sözleşmesinde ve kefalet sözleşmesinde bu yönde açık bir hüküm bulunmadığından, dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeriğine göre, ilk derece mahkemesi kararında davanın esasıyla ilgili tarafların gösterdiği hükme etki edecek tüm delillerin toplandığı, kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, kararın usul ve yasaya uygun olduğu anlaşıldığından davalı vekilinin yerinde bulunmayan istinaf başvurusunun, 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 11. Asliye Ticaret Mahkemesi'nin 13/07/2017 gün ve 2016/148 E., 2017/565 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2020/1550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598501700)
 
 Sayfalarda kök rapordaki görüşlerine açıkça aykırılık oluşturan ifadelere yer verdikten sonra, raporun sonuç kısmı 1 nolu maddesinde:
 "...müvekkilinin taahhütnamesinin 02/07/2002 tarihli protokol ve beraberindeki aynı tarihli bayilik anlaşması doğrultusunda verildiği ve 18/09/2010 tarihine kadar devam eden bayilik sözleşmesinden kaynaklanan maddi sorumlulukları 500.000 ABD dolarına kadar müteselsil kefil olarak sorumlu olduğu, TBK 598'deki sürenin dava tarihinde sona ermediği, 18/09/2010 tarihinden sonra akdedilen sözleşme için sorumluluğunun bulunmadığına" kanaat getirdiklerini, beyan ettiklerini, ödenen inkişaf bedeline ilişkin açıklamaların da yerinde olmadığını, davacının inkişaf bedeli olarak sadece , dayandığı 27/09/2010 tarihli ... seri numaralı 1.032.837,01 TL bedelli fatura karşılığında 579.317,01 TL ödediğini, 453.520,00 TL'nın davacının diğer davalı şirketten kalan inkişaf bedeli cari hesabına mahsup edildiğini, bilirkişilerin bu bedelin 04/05/2010 tarihli hesap protokolünden kaynaklanan cari hesap olabileceğine yönelik beyanlarının dayanağının bulunmadığını, böyle bir borç kalmış olsaydı ve davacı ile davalı arasındaki 02/07/2002 tarihli protokolden kaynaklanan 97.000 ABD Doları inkişaf bedeli kalmış olsaydı davacının bunu mahsup etmeden yeni dönem için 5 yıllık inkişaf bedeli ödemesinin mümkün
@@ -126,6 +140,8 @@ olmayacağını, davacı şirketin şayet 3. Protokolden dolayı diğer davalı 
 HÜKÜM: Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin katılma yoluyla istinaf başvurusunun KISMEN KABULÜNE KISMEN REDDİNE, 2-Davalılar vekillerinin istinaf başvurularının ayrı ayrı KISMEN KABULÜNE KISMEN REDDİNE, 3-İstanbul 3. Asliye Ticaret Mahkemesi'nin 27/10/2016 tarihli 2014/329 Esas- 2016/717 Karar sayılı kararının 6100 Sayılı HMK 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615253400)
 
 Dava, genel kredi sözleşmesinden kaynaklı alacağın tahsili için yapılan takibe müteselsil kefil borçluların itirazının iptaline ilişkindir.
 
@@ -141,6 +157,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının ve davalıların istinaf başvurularının HMK' nın 353/1-b1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2020/747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577351700)
 
 40 puan ilavesi ile %62 faize tekabül ettiğini, bu oranın altında %44 faiz talep edildiğini, takip talebi itibariyle 1.236,00 TL asıl alacak 3.275,98 TL işlemiş akdi %22 faiz, 163,80 TL BSMV olmak üzere 4.675,78 TL toplam nakit alacak hesaplandığını, gayrinakti depo talebi yönünden mer'i mektup tutarının 2.200 TL olarak belirlendiğini, 17.200 TL kefalet tutarından nakit alacak tutarı ve mektup tutarı düşüldüğünde temerrüt de takip ile başlayacağından gecikme zammından kefaletten kalan limit tutarına göre 10.324,22 TL ile sınırlı olarak sorumlu tutulacağını beyan etmiştir. Bilirkişinin 20.05.2015 tarihli ek raporunda da; aynı görüşü tekrarladığı görülmüştür. Davaya konu Genel Kredi sözleşmelerinin kefalet başlıklı 21.maddesinde; kefil veya kefiller ...bankanın müşteri lehine verdiği teminat mektubu veya diğer nakdi kredilere aşağıda imza bölümünde belirtilen miktara kadar müteselsil kefil olarak tekeffül ederler. Kefalet miktarına ana paranın faizi, ana para ve akdi faizler için hesaplanacak temmerrüt faizi, komisyon, her türlü masraflar ve vekalet ücreti ilave edilecek kefilin sorumluluğu bütün bu hususları kapsayacaktır" hükmü düzenlenmiştir. Sözleşmelerin 52.maddesinde;
 "iş bu sözleşmelerden doğan ihtilaflarda ve her türlü ilişkilerde bankanın muhasebesi defterleri, kayıtları ve belgeleri, mikrofiş, bilgisayar kaydı dahil kesin delil oluşturacaktır. Bunlara karşı müşteri her türlü itiraz hakkından peşinen feragat eder ve banka kayıtlarının kesin delil edeceğini kabul ve taahhüt eder." hükmü düzenlenmiştir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864281100)
+
 Dava, kefaletten dönme nedeniyle, genel kredi sözleşmesinden kaynaklanan alacaktan dolayı borçlu olunmadığının tespiti ile asıl borçlunun kredi borcunun teminatı olarak tesis edilen ipoteğin kaldırılması istemine ilişkindir.
 
 …
@@ -36,6 +38,8 @@ Davaların birlikte görülmesi usul ekonomisinin de gereğidir. Bu nedenle söz
 HÜKÜM: Yukarıda açıklanan nedenlerle:Davacılar ve davalılar vekillerinin istinaf başvurusunun KABULÜNE; İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 24/01/2018 Tarih 2014/602 Esas - 2018/73 Karar sayılı hükmün HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" Davacılar tarafından yatırılan 35 …
 
 ## İstanbul BAM 43. HD 2022/1060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859735300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; "Toplanan deliller, dava dilekçesi, cevap dilekçesi, banka kayıtları, bilirkişi raporu ve tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; Tüm Genel Kredi Sözleşmelerinde, davacının, müteselsil kefil olarak yer aldığı, davacının ortaklıktan ayrıldığı 03.08.2012 tarihinden itibaren imzalamış olduğu yada imzalamamış olduğu herhangi bir sözleşmenim işbu davanın konusunu oluşturmadığı, yapılan incelemede Davacı .. .'in mevcut sözleşmelerdeki müteselsil kefaletinin de, şahsi bir kefalet olup, davacının, şirket ortaklığından ayrılmasının kefaleti sonlandırmayacağı anlaşılmakla, davacının, şirket ortağı olarak değil müşterek müteselsil kefil olarak sözleşmeyi imzaladığından kefalet limiti dahilinde sorumluluğunun devam edeceği yönündeki bilirkişi raporu denetlenebilir ve hükme esas kabul edilmiş olup; davanın reddine" karar verilmiştir.
 
@@ -55,6 +59,8 @@ Budurumda mahkemece öncelikle davacı vekiline davacının mirascılarının mu
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2022/926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780426300)
 
 Dava, Genel Kredi Sözleşmesi, Kredi Kartı Sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -92,6 +98,8 @@ Davalılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğin
 
 ## İstanbul BAM 43. HD 2021/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709818600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava konusu edilen teminat mektuplarının, müşterek borçlu müteselsil kefili olan ...’ın ölümünden sonra düzenlendiği taraflar arasında çekişme konusu olmayıp, uyuşmazlık, müteselsil kefilin ölümünden sonra düzenlenen teminat mektuplarından mirasçılarının sorumlu olup olmayacakları noktasında toplanmaktadır. Kural olarak kefilin ölümü onun kefalet borcunu ortadan kaldırmaz ve bu borç mirasçılarına geçer.
 
 …
@@ -105,6 +113,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacılar vekilinin
 
 ## İstanbul BAM 44. HD 2021/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661033700)
+
 Noterliği'nin 13/03/2014 tarih ve ... yevmiye numaralı ihtarnamesi ile Genel Kredi Sözleşmesi borçlusu--- 13/03/2014 hesap kesim tarihi itibariyle ticari destek kredisi, taksitli destek kredisi ve kredi kartlarından doğan borçlarını ödemediğinden bahisle 47.871,64 TL ve iade edilmemiş çeklerden dolayı 24.340,00 TL depo bedelinin ihtarname tarihinden itibaren 24 saat içerisinde ödenmesini talep ettiği, ihtarın 14/03/2014 tarihinde tebliğ edildiği ve 17/04/2014 tarihinde davacı ... Bankası A.Ş.'nin, İstanbul Anadolu ... İcra Müdürlüğü'nün ...
 Esas sayılı takip dosyasında, 5 adet kredi ile kredi kartından ve ... nolu çekten kaynaklı 49.997,50 TL alacak ile 24.340,00 TL çek depo bedeli için kredi borçlusu ile davalı borçlu aleyhine icra takibi başlatıldığı, davalı borçlunun borcun tamamına ve ferilerine itiraz ettiği, itiraz dilekçesinin davacı tarafa tebliğ edilmediğinden, açılan davanın süresinde olduğu tespit edilmiştir.Bankacı bilirkişinin 26/09/2016 tarihli raporunda, "davacı banka ile davalı asıl borçlu ... arasında 07.05.2010 tarihinde 50.000,- TL, 22.02.2011 tarihinde 50.000,- TL olmak üzere 100.000,- TL tutarında çerçeve niteliğinde ve süresiz Genel Kredi Sözleşmesi düzenlendiği, davalı ...’nin sözleşmelerde süresiz kefaletinin bulunduğu, mevcut kefaletin cari hesap borcuna kefalet niteliğinde olduğu, cari hesap borcuna kefalette kefilin borçtan kurtulması, ancak hesabın kapanması ve cari hesabın sona erdirilmesi halinde ortaya çıkan bakiyenin kefil olunan miktarı aşması halinde mümkün olduğu, Yargıtayın da unsurları belli olmak kaydı ile cari hesap borcuna kefaleti kabul ettiği, Davacı bankanın takip tarihi itibariyle davalı müteselsil kefilden, dava dışı asıl borçluya Genel Kredi Sözleşmesi ile bağlantılı
 olarak kullandırılan, .. hesap no'lu taksitli oto kredisinden; 3.051,54 TL , ... hesap no'lu ticari destek kredisinden;1.483,97 TL ve ... hesap no'lu ticari destek kredisinden; 1.483,97 TL alacağının bulunduğu, taleple bağlı olarak taksitli oto kredisinden; 2.960,90 TL , ... hesap no'lu ticari destek kredisinden;1.483,97 TL ve ... hesap no'lu ticari destek kredisinden; 1.483,97 TL olmak üzere toplam;
@@ -117,6 +127,8 @@ ve nazım kayıtlarının dava dosyasına sunulması gerektiği, Mahkemenin dava
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 25/05/2017 tarih ve 2014/319 E., 2017/555 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661187900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, bilirkişi rapor ve ek rapor kapsamı, davalının genel kredi sözleşmesine müteselsil kefil olarak imza koymuş bulunması, talep konusu alacakların bu sözleşmeden kaynaklanması, davalının kefaletinden sonra asıl borçlu şirket ortaklığından ayrılmış olmasının tek başına kefaleti ortadan kaldırıcı niteliğinin bulunmaması, davalının ortaklıktan ayrıldığını ve kefaletini de sona erdirmek isteğini davacı bankaya bildirmemiş bulunması gerekçesiyle davacının talebi ile bağlı kalınarak davanın kabulüne karar verilmiştir.
 
@@ -134,6 +146,8 @@ Kefaletin sona erme sebeplerinin düzenlendiği Türk Borçlar Kanunu’nun 598 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE, Bakırköy 4. Asliye Ticaret Mahkemesi'nin 2017/982 Esas-2018/1097 Karar sayılı ve 21/11/2018 tarihli hükmünün, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın KISMEN KABULÜ ile …
 
 ## İstanbul BAM 12. HD 2019/869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512776500)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece 29/01/2019 tarihli karar ile; ,muterizin 05/10/2016 tarihli kredi sözleşmesinde 8.000.000-T,15/12/2016 tarihli sözleşmede ise 12.000.000-TL limitle müteselsil kefil sıfatıyla imzasının bulunduğu,kat ihtarnamesinde hangi kredi sözleşmesine dayalı olarak kredi kullandırıldığının belli olmadığı, GKS çerçeve sözleşme niteliğinde olup, alacaklı banka tarafından, ticari artı para kredisi ve bizcard kredisi dışındaki kredilerin itiraz eden tarafından imzalanan sözleşmeye dayalı olarak kullandırıldığını ileri sürdüğü,bu durumun yapılacak bir yargılamada toplanacak delillerle kesin olarak belirlenebileceği,şirket ortaklığından ayrılmak, borcu sona erdiren nedenlerden olmadığı gerekçesiyle, İİK’nun 265 maddesine uygun bulunmayan itirazın reddine karar verilmiştir.
 

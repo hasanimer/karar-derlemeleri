@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2026/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197372500)
+
 Mahkemece, davalı ... . A.
 
 …
@@ -36,9 +38,13 @@ A.Ş. vekili tarafından verilen 20.08.2020 havale tarihli dilekçe ile incelenm
 
 ## İstanbul BAM 45. HD 2026/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188748100)
+
 20.11.2019 düzenleme tarihli KDV dahil 44.787,84 TL tutarlı iade faturasından kaynaklandığı tespit edildiği, yazılı bir sözleşme bulunmadığından ve uzmanlık alanları gereği bu işlemlerin sektörde ne şekilde gerçekleştiğini bilmedikleri ve dosya içerisindeki belgelerden bunları ayrıştırmak mümkün görülmediğinden bilirkişi heyetine bir sektör bilirkişisi/teknik bilirkişi eklenmesi gerektiği" bildirilmiştir.Mahkemece sektör bilirkişisi de dahil edilerek alınan 10/05/2021 tarihli raporda özetle; "...Bir çeşit hammadde ile üretilen Polypropylene ve Polyester halılar üzerinde, %100 Polypropylene halılarda dop boyama yapıldığı için sadece tek sınıf "..." boyar maddeleri, %100 Polyester halılrda ise yine tek gurup ‘’ ... ‘’ boya maddeleri bulunduğu, iki çeşit hammadde karışımı ile üretilen Polypropylene + Polyester halılarda;
 
 ## İstanbul BAM 44. HD 2026/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192113200)
 
 Şti.'nin münferiden şirketi temsile yetkili temsilcisi olduğunu, Müvekkilinin, cirodaki imzanın şirketin yetkilisi olan kişinin eli ürünü olup olmadığını araştırma ve tespit etme yeterliliği ve yükümlülüğü bulunmadığını, hükme esas alınan bilirkişi raporunda da imzanın davacının el ürünü olup olmadığına ilişkin net bir kanaatin oluşmadığının görüldüğünü, somut olayda dosyanın ATK'ya sevki ile alanında uzman heyetten rapor alınması gerekirken, mevcut raporun hükme esas alınması ve rapora itirazlarına itibar edilmemesi nedeniyle de kararın kaldırılmasını talep etme mecburiyeti hasıl olduğunu,-dava konusu borcun dayanağı çeke ilişkin soruşturma dosyasının akıbeti sorulmadan, sahtecilik ve dolandırıcılık suçlarından dava açılıp açılmadığı tespit edilmeden, anılan dosya bekletici mesele yapılmadan karar verilmemesinin eksik ve hatalı incelemenin bir diğer büyük göstergesi olduğunu, Ankara CBS 2021/12138 Sor. dosyasının akıbeti sorulması ve ceza yargılamasının bekletici mesele yapılması gerektiğini, bu nedenlerle kararın kaldırılmasına karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen
 sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; sahtecilik iddiasına dayalı menfi tespit davasıdır.İstanbul 23. İcra Müdürlüğü'nün ... Esas Sayılı icra dosyası incelendiğinde; davalı ... ...A.Ş. tarafından borçlular ... ... Ltd. Şti., ... Ltd. Şti., ... aleyhine toplam 83.580,98 TL üzerinden kambiyo senetlerine mahsus haciz yoluyla icra takibi yapıldığı anlaşılmıştır.Davaya ve takibe konu çek incelendiğinde; ...Bankası A.Ş.'ye ait 30/10/2018 keşide tarihli keşidecisi ... ... Ltd. Şti. lehtarı ... Ltd. Şti., birinci ciranta olan ... Ltd. Şti.'den sonra imzası ve T.C.'si bulunan avalisti, hamili ... ...A.Ş. Olan 75.520,00 TL bedelli çek olduğu anlaşılmıştır. Dosya Grafoloji Uzmanı bilirkişiye tevdi olunmuş, düzenlenen 19/06/2022 tarihli raporda; davaya konu çek aslının arka yüzündeki ... Ltd.
@@ -52,6 +58,8 @@ Usûl ve yasaya uygun İstanbul 10. Asliye Ticaret Mahkemesi'nin 25/05/2023 tari
 
 ## İstanbul BAM 55. HD 2025/2909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169869200)
+
 GSM ile ilgili olarak işletmecinin yaptığı işlemde herhangi bir kötü niyete rastlanmadığı ancak bu işlemin ruhsat sahibini zarara uğrattığı, bu bakımdan işletmecinin bu husustan sorumlu olması gerektiği, ayrı şekilde işletme izni alınabilmesi için faaliyet yapılacak özel şahıslara ait arazinin sahipleri ile anlaşmanın rödovans sözleşmesinin ruhuna aykırı biçimde ruhsat sahibi yerine davalı tarafından yapılmasının doğru bir uygulama olmadığı, ancak bu hususların söz konusu madencilik faaliyetinin ekonomik büyüklüğü gözönüne alındığında işletmeci tarafından telafi yönüne gidilmesinin daha uygun olacağı ve anılan bu bakımlardan dolayı rödövans sözleşmesinin iptalini gerektirecek bir durum olmadığı, ... konusu ile ilgili olarak; rödövans sözleşmesinin 10.1 ve 10.2 maddeleri işletmecinin maden kanununa göre ruhsat başvurusunu engellememekle birlikte taraflar arasında anlaşmaya varılan bir hususu belirttiği, bu bakımdan bu konunun maden hukuku dışında bir konu olduğunu ve konunun uzmanlık alanı dışında kaldığı, ruhsat sahibi firmanın ürün satışı ile ilgili olarak düşük fiyattan kaynaklandığını iddia ettiği zararın ancak muhasip bilirkişi tarafından taraf ticari defterleri ile
 hesaplanabileceğinin belirtildiği anlaşılmıştır.
 
@@ -60,6 +68,8 @@ hesaplanabileceğinin belirtildiği anlaşılmıştır.
 Tarafların istinaf başvurularının ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184207900)
 
 Davacı vekili dava dilekçesinde özetle; davalı bankanın müvekkili lehine teminat mektubu/işyeri kredisi vermek için kredi sözleşmesi akdettiğini, müvekkilinin aldığı krediler karşılığında ödemeler yaptığını, bu ödemeler düşülmeden takip yapıldığını, gönderilen ihtarname ile kullandırılan kredilerden doğan yükümlülüklerin yerine getirilmediğinden bahisle kredi hesaplarının kat edildiğinin ileri sürülerek Anadolu 16.İcra Müdürlüğü ... esas sayılı dosyası ile icra takibi yapıldığını, müvekkilinin bu borçlara istinaden ödemeler yaptığını, müvekkilinin ipotek borcu limitiyle sınırlı olup 500.000TL olduğunu, fazlaya ilişkin diğer kredilerin de eklenmeye çalışılması ve ödemelerin düşülmemesi nedeniyle müvekkilinin sorumlu olduğu miktarın kat kat üstünde icra takibi yapıldığını, müvekkilinin ipotek verdiği gayrimenkul ile borcu fazlasıyla karşıladığını, ödemelerden sonra 130.000,00TL borç kaldığını, başka kredilere dayanarak bu borçtan dolayı takip yapılamayacağını, yapılsa dahi icra takibinin konusu bu icra takibine konu yapılamayacağını, kötü niyetle açılan takibin durdurulmasını, ödemelerin düşülmesini, takibin iptalini, borçlu olmadıklarının tespitini, bankanın %20 'den aşağı olmamak
 üzere tazminata mahkum edilmesini, yargılama giderleri ve vekalet ücretinin karşı taraf üzerinde bırakılmasını dava ve talep etmiştir.
@@ -74,6 +84,8 @@ konusunun olduğu, başka bir deyişle 08.07.2021 tarihli bilirkişi raporunda r
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181937700)
 
 Takip 24/02/2018 tarihinde başlatılmıştır.Somut olayda, maaş ödemeleri protokolünün 3. maddesine göre, davacı bankanın maaş ödenecek personel sayısının protokolün uygulandığı dönem boyunca en az 200 personel olması şartıyla davalının da muvafakatıyla 15/02/2015 tarihinde sözleşmede imzası bulunan dava dışı şirkete 41.100-TL promosyon ödemesi yaptığı,hükme esas alınan ikinci bilirkişi heyet raporunda, protokolün uygulandığı sürede 200'den düşük personele maaş ödemesi yapıldığı belirlendiğinden, protokolün 3.3. maddesine göre davacının icra takibinde davalıdan 15.241,25-TL ödemeyi iade isteyebilecektir.Davalı,iadesi hususunda da davacıya taahhütte bulunduğundan, davalıya pasif husumet yöneltilebilecektir. Hükme esas alınan bilirkişi raporu iki kişi ise de heyetin farklı uzmanlık alanlarındaki bilirkişilerden oluştuğu, HMK nın 297 maddesine aykırılık teşkil ettiğine ilişkin istinaf nedeni de yerinde değildir.
 Davalı vekili, takas-mahsup defilerinin dikkate alınmadığını ileri sürmekte ise de, eldeki davada davacıdan takas mahsuba konu edilebilecek bir alacağın varlığı ortaya konulmamıştır.Davacı davalıya gönderdiği temerrüt ihtarının tebliğ şerhi sunulmamış ise de ;davalı ihtara 06/02/2017 tarihli cevabi ihtarla, talebi kabul etmediğini bildirdiğinden davalı cevabi ihtar tarihi itibariyle temerrüde düşmüştür. Takip tarihine kadar 383 gün (1.439,36-TL) işlemiş faiz talebinde haklı olduğu halde, temerrüt gerçekleşmediğinden işlemiş faiz isteminin reddine karar verilmesi hatalı bulunmuştur.Davanın ilk olarak açıldığı İstanbul 8. AHM'nin 2018/286 esas, 2019/33 karar sayılı ve 22/01/2019 tarihli kararıyla görevsizlik kararı verilerek dava dosyasının asliye ticaret mahkemesine gönderilmesine karar verilmiştir. Görevsizlik kararından sonra davaya asliye ticaret mahkemesinde devam edildiğinden, artık sadece davanın esası bakımından yargılama gideri ve vekalet ücretine hükmedilmelidir.
@@ -114,6 +126,8 @@ Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## Ankara BAM 26. HD 2025/1454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183579700)
+
 Davacı vekili dava dilekçesinde; 25.07.2018 tarihinde, davacının işletmesini yaptığı otoyolda seyir halinde bulunan, davalı ...'a ait aracın yanması sonucunda davacıya ait otoyol unsurlarının zarara uğradığını, meydana gelen zarar nedeniyle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 71.299,55 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen tahsilini istemiştir.
 
 Davalı Sigorta şirketi vekili dilekçesinde; davanın süresinde açılmadığını, davanın zamanaşımına uğradığını, meydana gelen zararın poliçe kapsamında kalmadığını, kusur durumunun belirlenmesi gerektiğini, hasar ile meydana gelen olay arasında illiyet bağının olmadığını, talep edilen miktarın fahiş olduğunu, davalı şirketinin temerrüdünden bahsedilemeyeceğini savunarak davanın reddini istemiştir.
@@ -131,6 +145,8 @@ Mahkemece alınan 05.12.202 tarihli inşaat mühendisi bilirkişi raporunda; zar
 Bu durumda, öncelikle söz konusu alan davacı tarafından onarılmış ise buna ilişkin tüm kayıt ve belgeler getirtilerek, yol inşası konusunda uzman inşaat mühendisinden, yolda meydana gelen hasarın niteliği ve boyutunun tespit edildiği, mevcut hasarın makul ve gerekli onarım şeklinin belirlendiği, bu şekilde kaza tarihi itibariyle onarım maliyetinin tespit edildiği, dosya içerisinde raporların ve tarafların itirazlarının değerlendirildiği rapor alınarak, sonucuna göre davanın esası hakkında karar verilmesi gerekirken, alanında uzman olmayan ve taraf itirazlarını karışlamayan rapora göre davanın esası hakkında eksik inceleme ile karar verilmiş olması doğru görülmemiştir.
 
 ## İstanbul BAM 44. HD 2025/1447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184194400)
 
 Davacı vekili dava dilekçesinde ve ıslah dilekçesinde özetle; davacı yazar ile davalı yayınevi arasında davacıya ait altı eserinin yayınlanması için sözleşme imzalandığı, üç eserinin yayınlandığı, üçünün ise sözleşmeye rağmen yayınlanmadığı iddiasıyla; yayınlanan “...” adlı kitapları için telif ücretinin eksik ödendiğini, diğer üç eserin yayınlanmamış olması nedeniyle maddi ve manevi olarak zarar gördüğü iddiasıyla fazlaya ilişkin hakları saklı kalmak kaydıyla 12.000 TL maddi tazminat, 12.000 TL manevi tazminat ile yayınlanmayan üç kitaba ilişkin sözleşmede yer alan kitap başına 20.000 USD olmak üzere 60.000 Usd cezai şartın ve 2.027 TL telif alacağının, faiziyle birlikte davalıdan tahsili ile davacıya ödenmesini talep ve dava etmiştir.
 

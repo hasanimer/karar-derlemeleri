@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Diyarbakır BAM 4. HD 2022/177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726559000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili \*\*\* Köyü ahalisi tarafından kurulmuş ve üyelerinin tarım ve hayvancılık faaliyetlerini organize eden ve destekleyen bunun yanında hibe programı ile kurulmuş sera projesi ile seracılık faaliyeti yapmakta olan tüzel kişilik olduğunu, müvekkilinin sera proje tesisinin \*\*\* tarihli abonelik sözleşmesi ile davalı tarafın \*\*\* no.lu abonesi olduğunu, \*\*\* tarihinde müvekkili \*\*\* İcra Müdürlüğünün \*\*\* E sayılı dosyası ile icra takibi yapıldığını, \*\*\* TL ana para ve ferilerinin müvekkilinden talep edildiğini, müvekkilinin geçerli bir aboneliği olmasına rağmen \*\*\* tarihleri arası için \*\*\* TL' lik \*\*\* fatura olarak kodlanan abonesiz/kaçak faturası düzenlendiğini, ekli \*\*\* sera projesi takip tutanağından anlaşılacağı üzere hibe programı çerçevesinde yapılan kontrollerde sadece Ağustos - Aralık 2014 arası ürün yetiştirilmiş olup 2015 yılı içinde ürün ekimi yapılmadığını, bu nedenle Aralık 2014 ayı dışında elektrik sarfiyatı mevcut olmamasına rağmen \*\*\* tarihleri arası müvekkili abonesiz gibi gösterilerek gelip inceleme yapılmaksızın ve enerji kullanımı ve saat okunmaksızın yüksek bedelli faturalar
 düzenlendiğini, alınacak uzman bilirkişi raporu ve dava konusu yerde yapılacak keşif sonucu, düzenlenen fatura tutarının gerçekçi olmadığı hususu sübuta ereceğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, müvekkilinin şimdilik \*\*\* TL borçlu olmadığının tespiti ile \*\*\* İcra Müdürlüğünün \*\*\* E sayılı takibin iptalini, yargılama giderleri ve vekalet ücretinin davalı taraftan tahsilini talep ve dava etmişlerdir.
 
@@ -47,6 +49,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile, Diyarbakır Asliye Ticaret 
 
 ## Adana BAM 5. HD 2021/1861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690387400)
+
 İlk Derece Mahkemesince davanın reddine karar verildiği görülmüştür.
 
 DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
@@ -58,10 +62,14 @@ Konut Yapı Kooperatifinin Ticaret Sicil dosyasının incelenmesinde davalının
 
 ## İstanbul BAM 15. HD 2021/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670875300)
+
 Blok Sıhhi Tesisat ve Doğalgaz İşlerinin yapımını kapsayan KDV hariç 108.680,00 TL tutarlı birim fiyatlı sözleşme bulunduğu, işveren olarak Kooperatif kaşeli vc tek imzanın bulunduğu; mahkemece yapılan keşif sonucu alınan bilirkişi raporuna göre sözleşme konusu işlerin yapılmış olduğunun tespit edildiği; bu durumda mahkemece TMK 2.madde gereği sözleşmenin geçerli kabul edilmesinde bir yanlışlık bulunmadığı; eser sözleşmelerinde sözleşmenin feshedilip yüklenicinin işten el çektiği ya da işi terk edip gittiği yasal delillerle ispat edilmedikçe yapılan işin kural olarak yüklenici tarafından gerçekleştirildiğinin kabul edileceği, bu karinenin aksinin iş sahibi tarafından yasal delillerle ispatının zorunlu olduğu ve davalı tarafından yargılama sırasında ispata yarar delil sunulmadığına göre işin davacı tarafından yapıldığının kabul edilmesinin yerinde olduğu; taraf ticari defterlerine göre yapılan ödemeler ve İstanbul ...İcra Müdürlüğünün ...
 Esas sayılı takip dosyasında yapılan ödemeler mahsup edilmek suretiyle borç miktarının tespit edildiği, alacağın likit olduğundan inkar tazminatına hükmedilmesinin yerinde olduğu; reddedilen 20.000,00 TL için senet bedelinin dava tarihinden sonra ödenmesi nedeniyle kötüniyet tazminatına hükmedilemiyeceği, mahkemenin hükme esas aldığı bilirkişi raporunun denetime açık ve bilimsel verilere uygun olduğu, rapor esas alınarak davanın kısmen kabulü yönünde verilen mahkeme kararı usul ve yasaya, açıklanan gerekçe ve gerektirici sebeplere uygun olduğundan davalı vekilinin istinaf taleplerinin reddine karar verilmesi gerekmiştir.
 
 ## Kayseri BAM 4. HD 2021/1311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719874100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; "taraflar arasında imzalanan fesih protokolün 5.maddesine göre işlerin eksiksiz bir şekilde tamamlanarak davalıya teslim edildiğinin ispat yükümlülüğünün davacı üzerinde olduğu, davacının bu yükümlülüğü yerine getiremediği, dinlenen tanıkların da teslim edilen dairelerde eksikliklerin olduğunu, giderilmesi için davacı şirkete bildirdiklerini ancak tamamlanmadığını, davacı şirket tarafından tamamlanmayınca kooperatifin kendisinin yapmak-tamamlamak zorunda kaldığını beyan ettikleri, her ne kadar bilirkişi heyet raporunda davacının 62.844,93-TL alacaklı olduğu belirtilmiş ise de davacı tarafından yapılmayıp davalı tarafça yapılan-tamamlanan işlerin bedellerinin toplamının 66.202,00-TL olduğu, bunun kooperatif tarafından ödendiği, kooperatifin bu eyleminin fesih protokolünün 6.maddesine uygun olduğu dikkate alındığında davacının alacağının kalmadığı" gerekçesi ile davanın reddine, davacının icra takibi başlatmasında kötü niyetli olduğu davalı tarafça ispatlanamadığından davalının kötüniyet tazminatı talebinin de reddine" karar verilmiştir.Karara karşı davacı vekili istinaf kanun yoluna başvurmuştur.
 
@@ -71,6 +79,8 @@ Site eksiklikleri tamamlanarak en geç 20 gün içerisinde teslim edilecek ve ba
 Bilirkişi raporunda davacı ile davalı defterlerinden her ikisinde davacının alacaklı olduğu, alacak miktarlarında farklılık bulunduğu, farklılığın davacı tarafından yapılmış bir kısım ödemenin davalı defterine kaydedilmemiş olmasından kaynaklandığı, bunun ispat yükünün davacı üzerinde olduğu belirtilmiştir. Eser sözleşmelerinde aksine bir delili sunulmadıkça, sözleşme kapsamındaki işlerin yüklenici tarafından yapıldığı kabul edildiğinden, davacı yüklenici Şirketin bakiye alacağına hükmedilmesi, bu yönden itirazın iptali gerekmektedir. Miktar bakımından birinci bilirkişi raporunun esas alınması gerekmektedri. Zira ek raporda davalı kooperatifin bir miktar ödeme yaptığı belirtilerek birinci rapordaki miktar düşürülmüş ise de, bu ödemelerin davalı defterinde kayıtlı olduğu davacı defterinde kayıtlı olmadığı ve davalının defterinde kayıtlı bu ödemelere ilişkin belge de sunmadığı görülmektedir.
 
 ## İstanbul BAM 17. HD 2021/107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629979000)
 
 …
 
@@ -87,6 +97,8 @@ oranların yazıldığı, ana taşınmazın projesinde apart otel ( müstakil ap
 
 ## İstanbul BAM 17. HD 2021/27 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626130200)
+
 Tic.Ltd.Şti ‘ne kapı ve pencere doğramalarının yaptırıldığı ve boyatıldığı, bu işler için işin bittiği tarihten çok sonra fatura kesildiği, bu arada başka malzemelerin alındığı, işçiliklerin yaptırıldığı, faturaların tanzim edildiğinin kanaatine varıldığı, elektrik ve su abonelikleri için toplanan paraların ve mahalline masraf olarak kullanılmadığının ispatlanmasının gerektiği, defter kayıtlarında, elektrik ve su abonelikleri ile ilgili olarak alınmış bir bedelin tespit edilemediği, kooperatif yönetimi ile ...Ltd.Şti arasında adi sözleşme ile 86 dairenin doğalgaz kolon ve iç tesisat ( kombi +ocak) yapımı konusunda anlaşmaya varıldığı, sözleşmede sayacın yükleniciye ait olduğunun gösterilmediği, sadece bina sahiplerine 4 adet sayaç bırakılacağının açıklandığı, Yeşil Vergi Dairesi Müdürlüğünün 07.06.2004 tarihli yazısında, kooperatifin emlak vergi değerinin altında beyanda bulunması nedeniyle 4.436,15 TL vergi ziyai cezaları ile gecikme faizlerinden dolayı ödemede bulunmak zorunda kaldığının belirtildiği, yönetimin devir edildiği 27.01.2002 tarihinde kasada 600 TL nakit olup olmadığı hususunda defter kayıtları incelendiğinde kasa defterinin düzenli ve günlük tutulmadığı, incelenen
 defterlerden kapanış tasdikine tabi defterlerin hiçbirinin kapanış tasdikinin yapılmadığının tespit edildiği, ticari defterlere göre ve sunulan inşaat imalatları ile belgeler üzerinden yapılan incelemer sonucunda genel toplamın 27.983,18 TL olduğu belirtilmiştir.24.01.2012 tarihli ek bilirkişi raporunda, taraf vekillerinin itirazları, Bursa 5. Ağır Ceza Mahkemesinin 2004/265 Esas, 2007/104 Karar sayılı dosyada alınan rapor değerlendirilmiş, komşu kooperatif istinat duvarının yıkılmasında, Bursa 6.Asliye Hukuk Mahkemesinin 2002/393 Esas numaralı dosyasında verilen raporda davacı kooperatifin %75 kusurlu olduğunun saptandığı, bu durumda kooperatifin karşı tarafa 2.163,23 TL ödemek zorunda kaldığı, bu miktarın davacılara rücu etmenin şart olduğu, genel toplam 56.118,57 TL nin davalılardan müştereken ve müteselsilen tahsili ile kooperatife ödenmesi gerektiği belirtilmiştir.
 
@@ -96,6 +108,8 @@ kabullerine karar verilmiştir.Mahkemece, yeniden bilirkişi raporu alınmışt�
 
 ## İstanbul BAM 15. HD 2018/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428305100)
+
 Taraflar arasında ... Toplu İşyeri Yapı Kooperatifi Matbaacılar Binası Yarım Kalan İnşaat İşlerinin Tamamlama İşi Sözleşmesinin imzalanmış olduğu, sözleşmenin 3.maddesinde sözleşme konusunun sözleşme ve eklerinde tariflendiği biçimde ve sürede depo ve imalat binası ile ilgili inşaat, malzeme, işçilik vb., işlerin ikmali olarak belirtildiği, işin bedelinin 4.maddede 14.790.303,62 TL + KDV olarak kabul edildiği görülmüştür.
 
 …
@@ -103,6 +117,8 @@ Taraflar arasında ... Toplu İşyeri Yapı Kooperatifi Matbaacılar Binası Yar
 Bakırköy 5. Asliye Ticaret Mahkemesi'nin 10/05/2018 gün, 2017/1167 Esas, 2018/575 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2018/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414524100)
 
 TTK'nun 124/1.maddesi gereğince kooperatifler ticaret şirketleri arasında sayılmış ise de Yargıtay Yüksek 15. Hukuk Dairesi'nin istikrar kazanan içtihatlarında 1163 sayılı Kooperatifler Kanunu'nun 1.maddesi de değerlendirilmek ve yorumlanmak suretiyle, dar gelirli ortaklarını konut sahibi yapmayı amaçlayan, karar, zarar amacından ziyade sosyal yönü ağır basan konut yapı kooperatiflerinin tacir sayılamayacağına yönelik olup, somut olayda davacı kooperatifin, tüm ortakları ticaret siciline kayıtlı tacirlerden oluştuğu, işyeri ve sosyal tesis yapımını konu alan sözleşmenin imzalandığı, davacının esnaf sınırlarını aşan kurumlar vergisine tabi niteliği birlikte değerlendirildiğinde, tarafların tacir olarak kabulü ile sözleşmeye konu işin tarafların ticari işletmesiyle ilgili hususlardan doğduğu da sabit olmakla, davaya Ticaret Mahkemesi olarak bakılarak, davanın esası hakkında karar verilmesi gerekirken, yazılı şekilde görevsizlik kararı verilmesi doğru olmamış, mahal mahkemesi kararı HMK 353/1-a-3 maddesi gereğince kaldırılarak dosyanın davanın esası hakkında karar verilmek üzere mahal mahkemesine gönderilmesi gerekmiştir .
 

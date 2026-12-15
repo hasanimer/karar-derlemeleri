@@ -43,6 +43,8 @@ Eskişehir Asliye Ticaret Mahkemesi'nin 17/10/2019 tarih ve 2018/1163 Esas 2019/
 
 ## Ankara BAM 21. HD 2022/814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784168800)
+
 Davalılar vekili cevap dilekçesinde özetle; müteselsil kefiller ... ve ...'in borcundan ipotek bedeli olan 1.550.000,00 TL'nin mahsup edildiğini, bu durumun usul ve yasaya aykırı olduğunu, kefillerin ancak sözleşmede açık hüküm bulunması halinde depo bedelinden sorumlu olacaklarını, sözleşmede açık hüküm bulunmadığından kefillerin depo bedelinden sorumlu olmadıklarını, banka tarafından uygulanan faiz oranlarının yasaya aykırı ve fahiş olduğunu, kefalet sözleşmesinin geçerliliğinin TBK 583 maddedeki şartları taşıyıp taşımadığının mahkemece araştırılması gerektiğini bildirerek davanın reddini istemiştir.
 
 …
@@ -87,6 +89,8 @@ Ticari taşıt kredisi ve rehin sözleşmeleri incelendiğinde ise, davacı ile 
 
 ## Bursa BAM 5. HD 2022/737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805551800)
+
 Davacı vekili, müvekkili ile Mba Dan. Kimya Müh. Ltd. arasında genel kredi sözleşmesi imzalandığını, davalıların ise sözleşmede kefil sıfatıyla yer aldığını, borcun ödenmemesi üzerine hesabın kat edildiğini, takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, eş rızası olmadığından kefaletin geçersiz olduğunu, kefaletin TBK’nın 583. maddesindeki şartları taşımadığını, kefalet borcunun ipotek ile teminat altına alındığını, İİK’nın 45. maddesine göre, davalılar aleyhine takip yapılamayacağını belirterek, davanın reddini istemiştir.
@@ -108,6 +112,8 @@ Dava, genel kredi sözleşmesinden kaynaklanan itirazın iptali istemine ilişki
 Mahkemenin 28/05/2019 tarih, 2018/852 esas, 2019/672 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2022/719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738660000)
 
 K A R A R Dava, itirazın iptali talebine ilişkindir. İstanbul Anadolu 29. Asliye Hukuk Mahkemesince, "...Genel Kredi Sözleşmesinde kefil sıfatıyla imzasının bulunduğu görüleceği üzere, taraflar arasındaki temel borç ilişkisinin ticari nitelikteki ve her ki tarafı da tacir olan şirketler arasında düzenlenen Genel Kredi Sözleşmesi'ne dayalı olduğu anlaşılmakla, dava konusu alacağın tarafların ticari işletmesiyle ilgili ve temel borç ilişkisi taraflarının da tacir olmaları dikkate alındığında, görevli mahkeme Asliye Ticaret Mahkemesi olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 13. Asliye Ticaret Mahkemesince ise, "... davanın açıkça genel hükümlerden kaynaklandığı anlaşıldığından işbu davada görevli mahkemenin 6100 sayılı HMK’nın 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi olduğu.." gerekçesiyle karşı görevsizlik kararı verilmiştir. 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır.
 Buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. Dosya kapsamına göre somut olayda, davacının dava konusu alacağı, ... LTD. ŞTİ'den 25/04/2018 tarih ve ... yevmiye nolu Beyoğlu ... Noterliği'nce düzenlenen Alacağın Devri sözleşmesi ile devraldığı, devreden şirketin de bu alacağa ... Bankası İstanbul Şubesi'nden Beyoğlu ... Noterliği'nce düzenlenen ... yevmiye nolu 19/02/2018 tarihli alacak temlik sözleşmesi ile devraldığı, borcun kaynağının da ilk alacaklı ... Bankası ile ... Bankası Tekno Park şubesi ile dava dışı ... Ltd. Şti. Arasında düzenlenen 03/11/2016 tarihli genel kredi sözleşmesi olduğu, davalının bu Genel Kredi Sözleşmesinde kefil sıfatıyla imzasının bulunduğu, taraflar arasındaki temel borç ilişkisinin ticari nitelikteki ve her ki tarafı da tacir olan şirketler arasında düzenlenen Genel Kredi Sözleşmesi'ne dayalı olduğu uyuşmazlığın ticari nitelikte bulunduğu anlaşılmakla, davanın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
@@ -182,6 +188,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 14. HD 2022/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767366200)
+
 Dosyada bulunan kredi garanti fonu kefaletiyle alınan krediye ilişkin belgelerin incelenmesinde; şirketçe 04.04.2017 tarihinde kredi garanti fonu kefaletiyle 168.000 TL kredi kullandırılması talep edilmiştir. Anılan talep yazısı ve geri ödeme planında davacının imzası bulunmamaktadır. Dosya kapsamındaki belgelerden ve bilirkişi raporundan KGF kefaletiyle alınan kredinin yeni bir kredi olduğu anlaşılmaktadır. Bu durumda, davacının kefaleti bulunan genel kredi sözleşmesindeki borç sona ermiş, yeni borç için kefaleti alınmadığından davacı kefil olarak sorumlu değildir. Öte yandan, yukarıda belirtildiği üzere dava konusu bononun da davacının kefil olduğu 2011 yılında kullanılan genel kredi sözleşmesinin teminatı için verildiği ve bu kapsamında kullanılan kredinin ödenmesi nedeniyle bononun bedelsiz kaldığı anlaşılmıştır.
 Bakanlar Kurulunun 14.07.2009 tarih ve 15197 sayılı olup 15.07.2009 tarihli 27289 sayılı Resmi Gazete'de yayınlanan kararının m.4 d.4 hükmü ve 29.03.2020 tarihli 2325 sayılı Cumhurbaşkanlığı Kararının (30.03.2020 tarihli 31084 sy Resmi Gazete) m.5 deki "Teminat sonrası takip süreçleri Kurum tarafından yapılan tazmin ödemesi dahil olmak üzere kredi alacağının tümü üzerinden kredi verenlerce yürütülür. Kurum tarafından yapılan tazmin ödemeleri, kredi verenlerce alacağın tümü üzerinden yürütülen takip işlemlerinde takibe konu alacak miktarını düşürmez" hükmü uyarınca kredi borçlusu, KGF tarafından yapılan ödemenin takip borcundan düşülmesini isteyemez. Bu nedenle KGF'nin yaptığı ödemelerin dikkate alınmadan karar verilmelidir. Ancak, belirtilen bu ilkelerin uygulanabilmesi için davacının borçtan sorumlu olması gerekir.
 Az yukarıda belirtildiği üzere bononun teminatını oluşturduğu genel kredi sözleşmesi borcu ödendiğinden, 168.000 TL'lik KGF kefaletiyle kullandırılan kredinin yeni bir kredi sözleşmesi olması ve davalının 168.000 TL'lik kredinin önceki kredinin yapılandırılmasına ilişkin olduğuna dair sözleşme veya kanıt sunulmaması nedeniyle, ilk derece mahkemesi kararında bir isabetsizlik bulunmamaktadır.
@@ -208,6 +216,8 @@ Bu durumda mahkemece, davalı ... ve ...'in genel kredi sözleşmesindeki kefale
 
 ## Erzurum BAM 3. HD 2022/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741944600)
+
 Mahkemece yapılan açık yargılama sırasında 21/02/2022 tarihli ara kararı ile; "Tüm dosya birlikte değerlendirildiğinde; kredi sözleşmesinin yapılan incelemesinde ...'a imzalatılan kefalet sözleşmesinde, kefilin eş rızasının aranmayacağını dair Borçlar Kanunu 584. maddesinde yazılı "27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak" kredi olduğuna ilişkin dosyaya yeterli bir belge ibraz edilemediğinden ve eş rızası bulunmadığından davacı bankanın ihtiyati haciz talebinin reddine " şeklinde karar verilmiştir.
 
 …
@@ -219,6 +229,8 @@ Dosya içerisindeki bilgi ve belgelerden ihtiyati haciz talebinde bulunan banka 
 Erzurum Asliye Ticaret Mahkemesi'nin 13/01/2022 tarih ve 2022/57 D. İş-2022/54 K, sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan İhtiyati haciz talebinde bulunun banka vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758331500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ...
 
@@ -259,6 +271,8 @@ Kefil tarafından TTK 13. maddesine göre ihbarda bulunulması şartı ile kefal
 Önemle vurgulamak gerekir ki, bononun düzenlendiği tarihte yürürlükte olan 6098 sayılı TBK’nın 598. maddesi gereğince hangi sebeple olursa olsun, asıl borç sona erince, borcundan kurtululacağından, davacının dava konusu bono nedeniyle menfi tespit isteminin yerinde olduğu açıktır. Zira davacının kefil olarak imzasının bulunduğu sözleşmelere ve 19/10/2015 tarihli sözleşme teminatı olarak alınan aynı keşide tarihli bonoya ilişkin borç yukarıda ayrıntılı olarak açıklandığı üzere ödeme ile sona ermiş olup; takip konusu kredi sözleşmesinden kaynaklı borç nedeniyle davacının sorumlu tutulması mümkün değildir.
 
 ## İstanbul BAM 13. HD 2022/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734617500)
 
 Alacaklı ile asıl borçlu arasında düzenlenen genel kredi sözleşmesinin 60 maddesinde uyuşmazlık halinde İstanbul Mahkeme ve İcra Müdürlüklerinin yetkili olacağı düzenlendiğinden, tacir olmasa bile, tacirler arasındaki genel kredi sözleşmesinde yer alan yetki şartı, 6102 sayılı TTK'nun 7. maddesinde öngörülen ticari teselsül karinesi nedeniyle muteriz kefili de bağlar. Bu nedenle muterizlerin mahkemenin yetkisine yönelik itirazları HMK'nın 17. Maddesi uyarınca yerinde görülmemiştir. Somut olayda, taraflar arasında akdedilen kredi sözleşmesi ve dosya kapsamına göre, hesabın kat edilmesi ile borcun muaccel hale geldiği, kat ihtarında ve ihtiyati haciz talebinde borcun dayanağı olarak Genel Kredi Sözleşmesinin gösterildiği, dosyaya sunulan belgelere göre yaklaşık isbatın gerçekleştiği, kefile müracaat şartının da mevcut olduğu anlaşılmakla, ilk derece mahkemesince ihtiyati hacze itirazın reddine karar verilmesi gerekirken kabulüne karar verilmesi yerinde olmayıp talep eden banka vekilinin istinaf sebepleri yerinde görülmüştür. Sonuç itibariyle, talep eden banka vekilinin istinaf başvurusunun kabulü ile İDM. nin 06/01/2022 tarihli ek kararının HMK.
 353/1-b2 maddesi uyarınca kaldırılmasına, dairemizce yeniden hüküm kurularak muterizlerin ihtiyati haciz kararına yönelik itirazlarının ayrı ayrı reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.

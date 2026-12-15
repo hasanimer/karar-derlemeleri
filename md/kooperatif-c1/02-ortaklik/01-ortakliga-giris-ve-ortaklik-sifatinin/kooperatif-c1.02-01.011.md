@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918618700)
+
 Dava, kooperatif aidat alacağının ve gecikme faizini tahsili amacı ile başlatılan icra takibine vaki kısmı itirazın iptali istemine ilişkindir.
 
 …
@@ -36,6 +38,8 @@ binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235
 
 ## Ankara BAM 21. HD 2023/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889557200)
+
 A.Ş. hisselerini aynı aileden olan ...'e devrettikleri, davacı ...'ün ortaklık pay defterinde devreden ... ve devralan ...'ün her ikisinin vekilliğini üstlenmiş olduğu, şirketin mal varlığı ve bilançosundan haberdar olmadıklarından söz edilemeyeceği, aksi iddianın TMK'nun 2. maddesine aykırılık teşkil ettiği, TBK'nun 28. maddesinde düzenlenen aşırı yararlanmadan söz edilebilmek için iddia edenin müzayaka halinde bulunması tecrübesizliği yada düşüncesizliği gibi bir durumun varlığının kanıtlanması gerektiği, uyuşmazlıkta sunulan deliller çerçevesinde aşırı yararlanmanın koşullarının oluşmadığının tespit edildiği, hisse devir bedeline ilişkin düzenlenen ve davacı tarafça ödenen bono bedelleri yönünden davacıların istirdat taleplerini ispatlayamadığı, yargılama aşamasında sunulan protokol gereğince hisse devir bedeli olarak verilen ve menfi tespit talebine konu olan bonoların davalı ... tarafından davacıya iade edilmesi nedeniyle bu bonolar yönünden menfi tespit talebinin konusuz kaldığı, davacılar ... ve ...'ün davalı ... ve ...'dan satın aldıkları şirket hisselerine karşılık verilen bono bedellerinin teminatı olan kooperatif hisselerine ilişkin tapu kayıtlarının tetkikinde davalılar
 adına kayıtlı olmadıklarının görüldüğü, şirket hisselerinin satım bedeli olan bono bedellerinin istenebilir olduğunun anlaşıldığı, birleşen davada keşidecisi davacı şirket ve dava dışı ... olan bononun icra takibine konu edildiği, protokolün 7.
 
@@ -44,6 +48,8 @@ adına kayıtlı olmadıklarının görüldüğü, şirket hisselerinin satım b
 Ankara 13. Asliye Ticaret Mahkemesi'nin 31/12/2020 tarih ve 2016/335 Esas 2020/723 Karar sayılı kararının asıl ve birleşen dava yönünden, kamu düzenine aykırılık da gözetilerek KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869453400)
 
 İLK DERECE MAHKEMESİ KARARI İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 10/05/2018 tarihli 2015/521 E.
 
@@ -68,6 +74,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı vekilinin istin
 
 ## İzmir BAM 20. HD 2022/1643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839058000)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinin murisi ...'ın ... plakalı araç ile davalı kooperatifin üyesi iken vefat ettiğini, murisin terekesine dahil olan kooperatif ortaklık payı, payları oranında davacılara geçeceğinden müvekkillerinin davalı kooperatife üyeliğinin olduğunun sabit olduğunu, müvekkillerinin davalı kooperatif ile iletişime geçtiklerinde kendilerine şifahen aidatların ödenmediği gerekçesi ile üyeliğin iptal edildiğinin bildirildiğini, 1163 s. Kooperatifler Kanunu’nun 27. md. gereğince bir ay ara ile çekilecek iki haklı ihtar olmaksızın üyeliğin iptaline karar verilmesinin hukuka aykırı olduğunu, aidatların ödenmesi için herhangi bir bildirim yapılmadığını, keşide edilen Karşıyaka 5.
 
 …
@@ -91,6 +99,8 @@ Davacılar vekilinin Karşıyaka Asliye Ticaret Mahkemesinin 12/11/2019 tarihli 
 
 ## İstanbul BAM 17. HD 2022/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839910800)
+
 Genel kurulda bu maddeler ile ilgili toplantı ve karar nisabı sağlanarak karar alındığı, ibraya ilişkin madde bakımından yönetim ve denetim kurulu üyelerinin kendi ibralarında oy kullanmadığı anlaşılmış olup bu maddelere yönelik belirtilen istinaf sebeplerinin yerinde olmadığı değerlendirilmiştir. Genel kurulun 8 nolu gündem maddesi ile, kooperatif anasözleşmesinin gayrimenkul işletme kooperatifi anasözleşmesi ile değiştirilmesi ve kooperatif unvanının da “Sınırlı Sorumlu İstanbul Nakliyat Anbarları Gayrimenkul İşletme Kooperatifi” olması oy çokluğuyla kabul edilmiştir.
 Bu madde bakımından davacıların istinaf sebeplerinin, yönetim kurulu üyelerinin, üyelik şartlarını kaybetmesi sebebiyle yetkisiz olduğu, tür değişikliğinin, üyeliği kaybedecek üyelerin haklarının korunması için yapılması sebebiyle ana sözleşmenin 24 ve kanunun 50 maddesi uyarınca üyenin kendi ile ilgili bu hususta oy kullanma hakkının bulunmadığı, ana sözleşme maddelerinin açıkça belirtilmeden kooperatifin ana sözleşmesinin değiştirilemeyeceği, değişiklik önerisinin 10. maddesinde, Türkiye Cumhuriyeti vatandaşı olan herkesin üye olabileceği belirtildiğinden ilgisiz kişilerin üye kaydedilerek mevcut üyelerin kooperatif taşınmazı üzerindeki haklarının ihlal edileceği noktalarında toplandığı görülmektedir.
 Buna göre yukarıda ayrıntıları ile açıklandığı üzere, mevcut ortaklar, iddia edildiği üzere sonradan ortaklık koşullarını kaybetmiş olsalar bile üyelikleri kendiliğinden düşmeyecek olup kanunun 16/5 ve ana sözleşmenin 14/5 maddeleri uyarınca, haklarında ortaklık koşullarını kaybettiğinden bahisle belirtilen usule göre işlem yapılmamış yada istifa etmemiş ortakların genel kurula katılmalarında, oy kullanmalarında, yönetim kurulu üyesi seçilip bu görevi devam ettirmelerinde bir usulsüzlük bulunmamaktadır. Değişiklikten önceki ana sözleşmenin 10. maddesinde kooperatif ortağı olmak için gerçek kişiler bakımından site dahilinde işyeri maliki, oturma hakkı sahibi, genel hizmet tesislerinden birinin maliki veya kiracısı olma şartı aranırken maddenin değişiklikten sonraki halinde Türkiye Cumhuriyeti vatandaşı olan herkesin üye olarak kabul edileceği kararlaştırılmıştır.
@@ -102,6 +112,8 @@ Anasözleşmenin değiştirilmesi bahis konusu ise, yapılacak ilanda değiştir
 Söz konusu maddede, genel kurul kararının alınması sürecine ilişkin usul belirlenmiş olup bu maddeye aykırı olarak alınan genel kurul kararı bakımından şekli anlamda bir aykırılıktan söz edilebilecektir. Hem 1163 sayılı kanun hem de 6102 sayılı kanun birlikte değerlendirildiğinde, bu aykırılığın yahut eksikliğin iptale yol açabilmesi için, aynı zamanda genel kurul kararının alınmasında etkili olması gerekir. 1163 sayılı kanunun 51/2 ve ana sözleşmenin 33/3 maddesi uyarınca, ana sözleşmenin değiştirilmesine yönelik kararın alınması için aranan nitelikli çoğunluğun (2/3), eldeki davada 19 ret oyuna karşılık 87 kabul oyu ile sağlandığı, dört davacı dışında bu eksiklik sebebiyle söz konusu genel kurul kararına karşı bir davanın açılmadığı hususları da dikkate alındığında belirtilen eksikliğin genel kurul kararının alınmasında etkili olduğu yada başka bir deyişle eğer söz konusu aykırılık veya eksiklik olmasaydı genel kurulun bu kararı almayacağı söylenemez.
 
 ## İzmir BAM 11. HD 2022/1473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815024500)
 
 Davalı ... Yapı Kooperatifi davaya cevap vermemiştir.
 
@@ -122,6 +134,8 @@ Davalı ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-
 
 ## İstanbul BAM 45. HD 2022/1412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845074300)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece '' Bakırköy ... Noterliğinin 25/08/2009 tarih, ... yevmiye numaralı ortaklar pay defteri üzerinde yapılan incelemede davalının ortaklar pay defterinde davacı kooperatifin üyesi olarak kaydedildiği, bu üyeliği gereğince ...
 
 …
@@ -135,6 +149,8 @@ Bu nedenle davacı kooperatifin delil listesinde belirttiği tüm delilleri ile 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817202900)
 
 Dava, Kooperatif Genel Kurul Kararının iptali istemine ilişkindir.
 

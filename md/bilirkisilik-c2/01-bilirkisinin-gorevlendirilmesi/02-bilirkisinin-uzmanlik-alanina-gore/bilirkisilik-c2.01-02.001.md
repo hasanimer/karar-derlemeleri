@@ -90,6 +90,8 @@ Hükme esas alınan bilirkişi raporlarının, uzmanlık alanında olmayan bilir
 
 ## Danıştay 4. D. 2025/3730 E., 2025/4489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190799300)
+
 Maden Mühendisliği disiplini yönünden yapılan tespitlere ilişkin olarak, çevredeki yerleşim alanlarını, hayvancılık ile meyvecilik faaliyetlerini olumsuz etkileyebilen tozlanma sorununun mevcut olduğuna dair tespitin maden mühendisliği uzmanlık alanına dahil olmadığı, kaldı ki bilirkişi tarafından bu tespitin herhangi bir somut veriye de dayandırılmadığı, öte yandan yol güzergahı olarak mahalle ve köy yollarının kullanılmasının trafik kazalarını artıracağı tespitinin soyut bir değerlendirme niteliğinde olduğu, proje tanıtım dosyası kapsamında yer alan trafik yönetim planında projenin inşaat ve işletme aşamalarında ağır tonajlı araçlarla iş makinelerinin ve paletli araçların mahalle içi yollardan (yerleşim birimi içinden) geçmeyeceğinin ve tozuma yapabilecek araçların üzeri kapatılmadan tesis içinden sevk edilmeyeceğinin proje sahibi tarafından taahhüt edildiği anlaşılmaktadır.
 
 …
@@ -118,6 +120,8 @@ Bu durumda, eksik incelemeyle söz konusu PTD'ye dayalı olarak tesis edilen dav
 
 ## Danıştay 4. D. 2025/1478 E., 2025/3688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173258400)
+
 Bu nedenle, bu tip davalarda uyuşmazlığın çözümü özel ve teknik bilgi gerektirdiğinden keşif ve bilirkişi incelemesi yaptırılması gerekmekte olup, seçilecek bilirkişiler arasında bir çevre mühendisinin bulunması, diğer bilirkişilerin ise tarafların iddialarına, projenin niteliğine ve proje alanın çevresel koşullarına göre, PTD'yi hazırlayan kişilerin uzmanlık alanları da dikkate alınmak suretiyle seçilmelidir.
 
 Uyuşmazlıkta, davacının özellikle pasaların Asit Kaya Drenajı potansiyelinin değerlendirilmediği, açık ocak tasarımının ve taş savrulmasına dair verilerin çelişkili olduğu, kuşaklama kanalı ve temaslı/temassız suların yönetimine yönelik tasarım parametrelerinin belirtilmediği, trafik yükü hesabının yapılmadığı, kümülatif etki değerlendirmesinin yapılmadığı, üretilecek cevherin nakliyesi sırasında meydana gelecek etkilerin değerlendirilmediği, ekosistemin zarar göreceği, su kaynaklarının olumsuz etkileneceği, projenin ormanlık alan, toprak ve tarımsal faaliyet üzerindeki etkilerinin incelenmediği, alanın rehabilitasyonun mümkün olmadığı, hava kalitesi modellemesinin hatalı olduğu, meteoroloji yönünden inceleme yapılmadığı, sağlık koruma bandının bırakılmadığı yönündeki iddiaları ile projenin nitelikleri ve uygulanacağı yerin özellikleri itibarıyla muhtemel çevresel etkiler ile alınması gereken önlemlerin yeterli olup olmadığının açıklığa kavuşturulabilmesi amacıyla aralarında başta çevre mühendisi, maden mühendisi, jeoloji/ hidrojeoloji mühendisi, orman mühendisi, ziraat mühendisi, meteoroloji mühendisi, biyolog olmak üzere, gerekirse başka dallarda da uzmanlar seçilerek
@@ -130,6 +134,8 @@ Temyize konu...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararını
 …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1148 E., 2025/2938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199400900)
 
 Davacı tarafından, davalı idarece yapılan sınavın klasik sınav teamüllerine uygun olmadığı, soru kitapçığı ve cevap anahtarında puanlamaların belli olmadığı, daha az doğru cevap veren adaylara daha yüksek puan takdir edilerek eşitliğe aykırı hareket edildiğinin iddia edildiği, …
 
@@ -145,6 +151,8 @@ Temyiz edilen kararla ilgili dosyanın incelenmesinden; Danıştay İkinci Daire
 
 ## Danıştay 4. D. 2024/3997 E., 2025/1706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161850100)
+
 Anılan rapora taraflarca itiraz edildiği görülmüş olup, Mahkemenin E:... sayılı dosyasında da aynı bilirkişi heyeti tarafından görüş verildiği, Mahkemece verilen kararın ise Danıştay Ondördüncü Dairesinin 22/03/2016 tarih ve E:2015/9771, K:2016/2056 sayılı kararıyla literatür araştırmalarına ve ihtimale dayalı görüş belirtildiği ve bilirkişilerin uzmanlık alanları dikkate alındığında belirtilen hususlarda da gerekli ve yeterli uzmanlığa sahip olmadığından İdare Mahkemesince; aralarında çevre mühendisi, hidrojeoloji mühendisi, ziraat mühendisi, şehir plancısı, elektrik mühendisi, makine mühendisi ve jeofizik mühendisi olmak üzere üniversitelerde görev yapan öğretim üyelerinden oluşturulacak yeni bir bilirkişi heyetiyle mahallinde yeniden keşif ve bilirkişi incelemesi yaptırılmak suretiyle uyuşmazlığın esası hakkında yeniden bir karar verilmesi gerektiği yönünde karar verildiği görüldüğünden, bilirkişilerce teknik yönden verilen görüşler hükme esas alınmamış ise de, "keşif esnasında yapılan tespitlerde yukarıda da ifade edildiği üzere alanın daha önce zeytinlik bahçeleri olduğu yine halihazırda da tesis unsurlarının inşa edildiği alanların hemen bitişiğinde zeytinlik alanların
 bulunduğunun, başta zeytinlikler olmak üzere, uzun yıllık bitkisel materyallerin var olduğunun tespit edildiği bilirkişi raporunun eki fotoğraflardan da sabit olduğu görüldüğünden, söz konusu veriler dikate alınmıştır.
 
@@ -157,6 +165,8 @@ Temyize konu...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararını
 
 ## Danıştay 4. D. 2025/1611 E., 2025/1492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149504800)
+
 Bu durumda yukarıda verilen bilgiler ışığında, dekapaj sahasının yerinin belirlenmesi ve pasa malzemesinden kaynaklanabilecek heyelan konusunda PTD'de belirtilen tedbirlerin yeterli olup olmadığı hususunun bilimsel olarak yeterince irdelenmediği, davaya konu projenin gerek yer üstü ve yer altı su kaynaklarına, gerekse de flora/fauna üzerindeki çevresel etkilerine ilişkin tespitlerin ayrıntılı biçimde yapılmadığı, bilirkişi raporunun hükme esas alınabilecek nitelik ve yeterlilikte olmadığı sonucuna varıldığından, uyuşmazlığın tereddüte mahal vermeyecek şekilde çözümlenebilmesi amacıyla, üniversitelerin ilgili bölümlerinden seçilecek, aralarında çevre mühendisi, hidrojeolog ve flora/fauna uzmanlarının da olduğu, diğer bilirkişilerin de projenin bulunduğu çevrenin özelliklerine göre ve proje tanıtım dosyasını hazırlayan kişilerin uzmanlık alanları da dikkate alınarak, yine akademisyenler arasından Mahkemece belirlenmesi suretiyle, oluşturulacak heyet ile keşif ve bilirkişi incelemesi yapılarak hazırlanacak yeni raporun değerlendirilmesi sonucunda uyuşmazlığın esası hakkında yeniden bir karar verilmesi gerekmektedir.'' gerekçeleriyle bozulması üzerine, bozma kararına uyularak, Sivas
 ili Ulaş, ilçesi ... köyü mevkiinde 49,65 hektarlık ruhsat alanın 24 hektarlık kısmında 375.000 ton/yıl (blok+pasa) kapasitesi ile ... Enerji San. ve Tic. Ltd.
 
@@ -165,6 +175,8 @@ ili Ulaş, ilçesi ... köyü mevkiinde 49,65 hektarlık ruhsat alanın 24 hekta
 Bu itibarla, temyize konu kararın bozulması ve davanın reddine karar verilmesi gerektiği oyu ile dava konusu işlemin iptaline ilişkin temyize konu İdare Mahkemesi kararının gerekçesinin değiştirilerek onanması yolunda verilen çoğunluk kararına katılmıyoruz.
 
 ## Danıştay 4. D. 2024/3308 E., 2025/1314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159650100)
 
 Olayda; (çoğunlukla) gerek hükme esas alınan bilirkişi raporunda, gerekse İdare Mahkemesince yapılan yargılamada, uyuşmazlık, davacının maden mevzuatı kapsamına giren iddiaları çerçevesinde ele alınmış ise de, davacının yapılması planlanan projenin teknolojisi ile çevresel etkileri yönünden de itirazları olduğu gibi, dava konusu ÇED Gerekli Değildir kararının çevre mevzuatı uyarınca tesis edildiği dikkate alındığında, yargılamanın, yapılması planlanan projenin çevreye olabilecek olumlu ya da olumsuz etkilerin belirlenip belirlenmediği, olumsuz yöndeki etkilerin önlenmesi ya da çevreye zarar vermeyecek ölçüde en aza indirilmesi için alınması taahhüt edilen önlemlerin yeterli olup olmadığı, PTD'de belirtilen sebeplerle seçilen yer ile teknoloji alternatiflerine yönelik yapılan değerlendirmelerin uygun olup olmadığı çerçevesinde yapılması gerekmektedir.
 
@@ -178,6 +190,8 @@ Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararın
 
 ## Danıştay 4. D. 2024/3705 E., 2025/1128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151866600)
+
 Bununla birlikte, ÇED süreci sonunda verilecek kararların yargısal denetimi yapılırken, seçilecek bilirkişiler arasında bir çevre mühendisinin bulunması, diğer bilirkişilerin ise projenin ve bulunduğu çevrenin özelliklerine göre, proje tanıtım dosyasını veya nihai ÇED raporunu hazırlayan kişilerin uzmanlık alanları da dikkate alınmak suretiyle seçilmesi gerekmektedir. Nihai ÇED Raporunda veya proje tanıtım dosyasında onlarca uzmanın imzası bulunabildiğinden, birebir aynı sayıda ve aynı uzmanlık alanında olmasa dahi, yargılama usulü kurallarının elverdiği ölçüde, usul ekonomisi de gözetilerek bir denge kurulması, seçilecek bilirkişilerin projenin bulunduğu alana ve projeye yapılan itirazlara göre değerlendirilmesi zorunlu olan ana konu başlıkları bakımından yeterli uzmanlığa sahip olması, tarafları tatmin edici ve adil bir yargılama yapılması açısından gerekliliktir.
 
 …
@@ -185,6 +199,8 @@ Bununla birlikte, ÇED süreci sonunda verilecek kararların yargısal denetimi 
 Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2024/2153 E., 2025/456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161342100)
 
 Dava konusu uyuşmazlıkta öncelikli olarak açıklığa kavuşturulması gereken temel konunun, genel aydınlatma bedeline ilişkin denetimin; denetim uygulamasının başlangıcından bu yana tüketim miktarının ve buna dair bedelin hiçbir şüphe ve tereddüde yer bırakmayacak şekilde gerçek durumu gösterip göstermediği olduğu, bu tespiti yapabilmek için gerekli olan teknik bilgi, hakimlik mesleğinin gerektirdiği bilgi ve bilimsel donanım dışında ayrı bir uzmanlık alanından faydalanmayı gerektirdiğinden, dosya üzerinde bilirkişi incelemesi yaptırılmasına karar verildiği, bilirkişi raporunda; yapılan incelemede, OSOS'lu sayaçlara ilişkin yapılacak genel aydınlatma denetiminde, genel aydınlatma tüketiminin gerçekleştiği tarihteki OSOS verileri üzerinden gerçek tüketim miktarının bulunması gerekirken, OSOS'lu sayaçlarda denetimin yapıldığı 2017, 2018 ve/veya 2020 tarihlerindeki saha verilerindeki genel aydınlatma tüketim miktarları ile 2018 yılındaki OSOS değerleri esas alınarak, EYT-SEYT değerleri hesaplanmak suretiyle 2010-2011-2012-2013-2014-2015-2016-2017 yıllarına bu tüketim miktarlarının uygulanmasının ve fark çıkarılmasının mevzuata açıkça aykırı olduğu,
 2009-2010-2011-2012-2013-2014-2015-2016-2017 yılları gerçek tüketim miktarı ve gerçek aydınlatma bedelinin tespitinde yapılan bu hesaplamanın objektif olmadığı gibi, teknik ve bilimsel olarak da gerçek tüketim miktarını yansıtmadığı, OSOS'suz sayaçlara ilişkin gelişen teknoloji, tesisat ve tesisatlardaki armatürlerde kullanılan malzemeler nedeniyle, 2017, 2018 ve/veya 2020 yıllarında sahada yapılan genel aydınlatma tüketim miktarı tespitleri üzerinden, 2010-2011-2012-2013-2014-2015-2016-2017 yıllarına ilişkin genel aydınlatma tüketim miktarının hesaplanmasının teknik ve bilimsel olarak maddi gerçekliğe uygun düşmediği, TEDAŞ'ın en geç bir yıl içerisinde denetim yapması gerektiğine ilişkin mevzuat hükümlerinin konuluş amacının, sonradan geriye dönük olarak yapılan ve yapılacak genel aydınlatma tüketim miktarı tespitlerinin imkansızlaşması, objektiflikten uzaklaşması ve gerçek tüketim miktarlarını belirlemenin mümkün olmamasına yol açmasına karşın OSOS'suz sayaçlardan genel aydınlatma gerçek tüketim miktarının belirlenmesinde, 2017, 2018 ve/veya 2020 yıllarındaki saha verilerinin veya 2017, 2018 ve/veya 2020 yıllarındaki OSOS sayaç verilerinin esas alınmasının teknik olarak mümkün

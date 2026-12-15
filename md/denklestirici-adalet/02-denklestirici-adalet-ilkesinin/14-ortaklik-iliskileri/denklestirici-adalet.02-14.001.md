@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 18. HD 1999/11446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16280900)
+
 Davalılar ise, taşınmazların ortaklaştırılmasından itibaren dava tarihine kadar 16 yıla varan çok uzun bir zaman geçtiğini, bu süre içinde ülkenin ekonomik sisteminde oluşan erozyon ve yüksek enflasyon nedeniyle taşınmazların ortaklaştırmadan önceki değerlerinin esas alınmasını öngören Kat Mülkiyeti Yasasının 54. maddesinin dar anlamda yorumlanmayarak, dava tarihindeki değerler üzerinden hüküm kurulması gerektiğini savunmuşlardır.
 
 Mahkemece, ortaklaştırılan taşınmazların ortaklaştırmadan önceki değerleri esas alınarak davanın kabulüne karar verilmiştir.

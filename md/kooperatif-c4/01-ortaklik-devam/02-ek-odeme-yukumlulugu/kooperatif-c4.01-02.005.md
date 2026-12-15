@@ -49,6 +49,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 17. HD 2025/1362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177222900)
+
 Davalı vekili cevap dilekçesinde özetle; davacının iptalini talep ettiği konuların davalı kooperatifin önceki genel kurullarında da kabul edilen ve davacının da onayladığı kararlar olduğunu, 6 nolu gündem maddesinin 1 ret oyuna karşılık 22 kabul oyu ile kabul edildiğini, toplantıda davalının söz alarak "kat mülkiyetinin kurulmasına karşı olduğunu tapuyu almak istemediğini" beyan ettiğini, davacının koymuş olduğu muhalefet şerh gerekçesinin kanuna ve ana sözleşmeye aykırı olduğunu, 7 nolu kararın oybirliği ile alındığını, davacının 7 nolu kararın alınmasında muhalefet şerhi koymadığı gibi olumsuz oy dahi kullanmadığını, kooperatif yönetim kurulunun (7) nolu karar ile kendisine verilen yetkiye istinaden ... ...Bilgisayar Tic.
 
 …
@@ -68,6 +70,8 @@ Bu durumda dava konusu genel kurulun 7. maddesi ile alınan kararın kanun, ana 
 Davacı vekilinin istinaf başvurusunun yukarıda belirtilen nedenler ile KABULÜ ile, İstanbul 14. Asliye Ticaret Mahkemesinin 2020/118 Esas, 2021/797 Karar sayılı ve 23/09/2021 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 5. HD 2025/1108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157236100)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -92,6 +96,8 @@ Mersin Bölge Sulama Kooperatifler Birliğinin borulama sisteminin yapım işini
 
 ## İstanbul BAM 17. HD 2025/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155820300)
+
 Bu maddenin oylamasında 14 red oyu kullanılmıştır." şeklindedir.Alınan bu kararda karar nisabı yönünden bir aykırılığın bulunmadığı, zira toplantı salonunda 1255 kişinin hazır bulunduğu dikkate alındığında karar nisabının 1255/2 +1 =627 olacağı, anılan genel kurul kararı 848 kabul oyu ile alındığından 2018 yılında üyelerden tahsil edilecek ödeme miktarının kararlaştırılması yönündeki alınan kararda karar nisabının bulunduğu, yetkisiz kişilerin oy kullandığı iddiasının ispatlanamadığı da nazara alındığında bu madde yönünden karar nisabına aykırılık bulunmamaktadır.Her ne kadar 30/01/2020 tarihli bilirkişi raporunda, genel kurul kararıyla geriye dönük karar alınarak geriye dönük aidat ödemelerinin kararlaştırılamayacağı, kooperatifin bazı üyelerinden genel kurul kararı olmadan kendi inisiyatifleri ile 2017 yılında ortaklardan ödeme tahsil etmesi halinde, kendi inisiyatifi ile 2017 yılında hiç ödeme yapmayan üyeden geriye dönük olarak aidat alınacak tahsili yapılamayacak idiyse de 2018 yılında üye aidatlarının tespitinde 2017 yılında genel kurul kararı olmaması nedeniyle kendi inisiyatifi ile ödeme yapmayan üyelerin 2018 de belirlenen aidat tutarının (aynı şekilde 2017 yılı içinde
 ödenmesinin istenilmesi halinde) 2018 yılında üyelerden m2 başına aylık 0,964 TL X 2 = 1,93 TL den tahsilinin istenmesi gerekeceği, genel kurul olmasa bile 2017 yılında kendiliğinden ödeme yapanla yapmayan üyeler arasındaki eşitliği bu şekilde giderebileceği, 2017 yılında ödeme yapan üyelerden ise 2017 yılında yaptıkları ödemeler cari hesabından mahsup edilmek suretiyle sadece 2018 yılı için m2 başına aylık 0,964 TL olarak tahsilini isteyebileceği, davaya konu genel kurulda kabul edilen 2018 yılı tahmini bütçesinin 1163 sayılı Kooperatifler Kanunu esaslarına göre bu şekilde düzenlenmemesi nedeniyle üyelerden 2017 yılına ilişin geriye dönük olarak bu genel kurul kararı ile aidatların tahsilinin talep edilemeyeceği, üyeler arasında bir eşitsizlik oluşmuş ise daha sonraki yapılacak genel kurulda yukarıda belirtildiği şekilde düzeltilerek bu yönde genel kurul kararının alınması gerekeceği, aksi halde geriye dönük olarak ortaklardan aidat tahsiline ilişkin alınan “2017 yılında nisabın oluşmaması nedeniyle genel kurul yapılamadığından karar alınmayan ve aynı miktarda devam eden ödemelerin uygulandığı şekliyle kabulü” yönündeki kararın sadece bu kısmına ilişkin olmak üzere iptal edilmesi
 gerekeceği belirtilmiş ise de, kooperatiflerde işletmenin devamını sağlayabilmek ve kooperatifi yaşatabilmek için peşin olarak bazı masrafların yapılması şart olup, bunu teminen her kooperatifte genel kurullarca bir aidatın tespit edilmesi şarttır.Ortaklar tespit edilmiş olan aidatları ödemekle yükümlüdürler.Somut olayda, 2017 yılında genel kurul yapılamadığından gündemin 8/a maddesi ile 2017 yılına ait aidat miktarı kabul edilmiş olup, kooperatif iş ve işlemlerin görülmesi için belirlenen aidatın tespitinde bir hata ve usulsüzlük mevcut bulunmamaktadır.
@@ -101,6 +107,8 @@ gerekeceği belirtilmiş ise de, kooperatiflerde işletmenin devamını sağlaya
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının yukarıda belirtilen nedenlerle KISMEN KABULÜ ile, Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/416 Esas, 2021/329 Karar sayılı ve 22/04/2021 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161166500)
 
 Gündem maddesi; "Kooperatif adına resmi kurum ve idarelere taahhüt verilmesi, teminat ve ipotek alınıp verilmesi, ipoteğin kaldırılması, arsanın tevhit, terk ve ifraz işlemlerinin yapılması, kat irtifakı ve kat mülkiyetinin temini, ..., ..., ...abone işlemlerinin yapılması, iskan ve tapu işlemlerinin tamamlanması hususlarında yönetim kuruluna yetki verilmesi" olup genel kurul toplantısında "Kooperatif adına resmi kurum ve idarelere taahhüt verilmesi, teminat ve ipotek alınıp verilmesi, ipoteğin kaldırılması, arsanın tevhit, terk ve ifraz işlemlerinin yapılması, kat irtifakı ve kat mülkiyetinin temini, ...,..., ... abone işlemlerinin yapılması, iskan ve tapu işlemlerinin tamamlanması hususlarında yönetim kuruluna oy birliği ile yetki verildi." şeklinde karar alınmıştır.
 
@@ -126,6 +134,8 @@ anlaşılmaktadır.
 
 ## İstanbul BAM 45. HD 2025/355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135194000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Dava, kooperatif alacağının tahsili amacıyla yapılan icra takibine vaki itirazın iptali ile icra inkar ve kötüniyet tazminatı istemine ilişkindir. Dosyaya getirtilen İstanbul ...İcra Müdürlüğü'nün ... e. sayılı dosyasının incelenmesinde; davacı alacaklı tarafından davalı borçlular aleyhine 32.217,47-TL asıl alacak, 99.141,82-TL işlemiş faiz ve 36.125,93-TL asıl alacak olmak üzere toplam 170.484,36-TL alacağın tahsili amacıyla 10/06/2008 tarihinde 1 örnek nolu ilamsız icra takibi başlatıldığı, ödeme emrinin tebliğ edildiği, davalı borçluların borca itiraz ettiği, itirazın ve davanın süresinde olduğu görülmüştür.
 
 …
@@ -145,6 +155,8 @@ Sermaye payı ortak tarafından tamamen ödenmiş ise, iflas idaresinin ortaktan
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere, 1-Davacı vekilinin istinaf talebinin HMK'nın 355.maddesi uyarınca KABULÜ ile İstanbul 15. Asliye Ticaret Mahkemesi'nin 2014/313 E. 2019/1187 K. sayılı 17/12/2019 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİS EDİLEREK …
 
 ## Kayseri BAM 6. HD 2024/1732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064864800)
 
 Davalı vekili dosyaya sunduğu cevap dilekçesinde; Davacı kooperatifin 2003 yılı ocak ayından dava tarihine kadar ödenmesi gereken aidat talebinin haksız ve hukuka aykırı olduğunu, müvekkilinin yıllar önce davalı kooperatif ile ilişiğini kestiğini ve istifa ettiğini, kooperatif üyesi olmayan müvekkilinden aidat alacağı talebinde bulunulmasının mümkün olmadığını, davacı kooperatif tarafından müvekkiline verilen taahhütname ve ilişik kesme belgesi bulunmasına rağmen müvekkiline borç çıkarıldığını, müvekkilinin uzun yıllar önce tapusunu aldığını ve ilişiğinin kesildiğini, Yargıtay kararlarına göre inşaatlar devam ederken üyelerden aidat alınacağının belirtildiğini, davacı kooperatifin devam eden inşaatlarının seviyesinin saptanması gerektiğini, müvekkilinin temerrüte düşürülmediğini ve tebliğ edilmiş bir genel kurul kararı bulunmadığını, yıllık %18 faiz talebinin haksız ve kanuna aykırı olduğunu, davacının haksız ve hukuka aykırı davanın öncelikle usulden, esasa girilmesi halinde esastan reddine karar verilmesini talep etmiştir.
 

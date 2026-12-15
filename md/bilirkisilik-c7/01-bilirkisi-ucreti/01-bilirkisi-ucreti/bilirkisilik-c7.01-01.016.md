@@ -57,6 +57,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 1. Asliye Ticaret Mah
 
 ## İstanbul BAM 45. HD 2021/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663249500)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacı tarafından Bursa ... İcra Müdürlüğü'nün ...
 
 …
@@ -73,6 +75,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın ist
 
 ## İstanbul BAM 12. HD 2021/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642603100)
+
 …
 
 :Dava; davacıların murisi tarafından açılan müdür ...'in davalısı olduğu ortaklıktan çıkarma davasında yaptığı feragat işleminin butlanının tespitine ilişkindir. HMK’nun 324. maddesine göre; “Taraflardan her biri ikamesini talep ettiği delil için mahkemece belirlenen avansı, verilen kesin süre içinde yatırmak zorundadır.... Taraflardan birisi avans yükümlülüğünü yerine getirmezse, diğer taraf bu avansı yatırabilir. Aksi halde talep olunan delilin ikamesinden vazgeçilmiş sayılır.” HMK'nın 324. maddesi uyarınca delil avansının yatırılmaması halinde, tarafın o delilin ikamesinden vazgeçmiş sayılacağı düzenlenmiş olup, bu durumda mahkemenin davayı mevcut delil durumuna göre değerlendirerek karar vermesi gereklidir.
@@ -82,6 +86,8 @@ kaldırılmasına ve davanın yeniden görülmek üzere dosyanın kararı veren 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı mirasçılar vekilinin istinaf başvurusunun KABULÜNE, İstanbul 11. Asliye Ticaret Mahkemesi'nin 2016/554 Esas- 2018/1039 Karar sayılı 25/10/2018 tarihli kararının, HMK.'nun 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" Davacılar tarafından yatırılan 44 …
 
 ## İstanbul BAM 45. HD 2021/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640964100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, "Davacı vekili 20/06/2017 tarihli dilekçe ile ön inceleme duruşmasına katılamayacağını, mazeretinin kabulü ile duruşma gününün uyaptan öğrenilmesine karar verilmesini talep ettiğini, 21/06/2017 tarihli ön inceleme duruşmasında bilirkişi incelemesi için gerekli 400 TL gider avansının 2 haftalık kesin süre içinde davacı vekili tarafından depo edilmesi ihtarı yapıldığını, HMK 25 gereği davacı vekilinin talebi ile bağlı kalınarak yine HMK 30 gereği tebligat çıkarılmamış, aradan geçen süreye rağmen davacı vekili tarafından duruşma günü uyaptan öğrenilmesine rağmen gider avansının 07/02/2018 tarihli duruşma gününe kadar yatırılmadığı anlaşılmakla davanın HMK 114/1-g ve HMK 115/2 maddeleri gereği usulden reddine" karar verilmiştir
 
@@ -103,6 +109,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın istin
 
 ## İstanbul BAM 45. HD 2021/27 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631716500)
+
 Dava, davacının sitede bulunan iş yerinde meydana gelen hırsızlık olayı nedeniyle uğradığı zararlardan davalıların sorumlu olduğu iddiası ile haksız fiilden kaynaklanan tazminat istemine ilişkindir.
 
 …
@@ -119,6 +127,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 9. HD 2020/122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571664200)
+
 HMK'nın 435/1-e bendinde ise " 442 nci maddenin ikinci fıkrası uyarınca yargılama giderleri için avans yatırılmazsa" tahkim yargılamasının sona ereceği düzenlenmiştir. Somut uyuşmazlıkta Hakem Heyeti tarafından 27/11/2017 tarihli ara kararının 3 nolu bendi ile "bilirkişinin emek ve mesaisine karşılık 600 TL ücret takdirine ", 4. bendi ile "belirlenen 3 günlük kesin süre içinde davalı tarafından yatırılmasına, ödeme dekontunun komisyona aynı süre de mail yolu iletilmesine, kesin süre içerisinde bilirkişi ücreti yatırılmadığında bilirkişi incelemesi talebinden vazgeçmiş sayılmasına" karar verilmiştir. Bu ara karar sigorta şirketi vekiline 27/11/2017 tarihinde tebliğ edilmiş; İtiraz Hakem Heyeti tarafından 02/10/2017 tarihinde masraf yatırılmadığı gerekçesi ile başvurunun reddine karar verilmiştir.
 Ancak davalı vekilinin istinaf dilekçesi ekine sunduğu dekont içeriğine göre bilirkişi ücretini dosya açıklaması yapılarak 28/11/2017 tarihinde süresi içerisinde bilirkişi hesabına yatırdığı anlaşılmakla İtiraz Hakem Heyetince bilirkişi ücretinin yatırılmış olması ve HMK'nın 442/2. ve 435/1-e maddeleri gereğince değerlendirme yapılması gerekirken kesin süreye uyulmadığından bahisle başvurunun reddine karar verilmesi doğru olmamıştır.
 
@@ -127,6 +137,8 @@ Ancak davalı vekilinin istinaf dilekçesi ekine sunduğu dekont içeriğine gö
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2019/3509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527479700)
 
 Maddesi gereğince taraflardan her birinin ikame ettiği delil için mahkemece verilen süre içerisinde delil avansına ödemesi, aksi halde sunulu delilin ikamesinde vazgeçilmiş sayılacağı düzenlendiği, mahkemece verilen kesin süreye rağmen bilirkişi avansının yatırılmaması nedeni ile bilirkişi incelemesinin yapılamadığı, davanın çözümü için bilirkişi incelemesinin zorunlu olduğu, zararın ancak ZMSS poliçesi genel şartları eki olan hesap tablosuna göre hesaplama yapılarak belirlenebileceği, bu tür bir belirleme yapılmadan mahkemece TBK'nun 50.maddesi gereğince de zararın takdir edilemeyeceği, dolayısıyla davanın kanıtlanamadığı görüşünden hareketle; davanın reddine, miktar itibariyle kesin olmak üzere karar verilmiştir. Karara karşı, davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 İstinaf nedenleri; fazlaya ilişen haklar saklı tutularak belirsiz alacak davası niteliğinde açılmış davada, davanın kesin nitelikte olduğundan söz edilemeyeceği, bu nedenle kararın kesin olarak verilmesinin hatalı bulunduğu; ayrıca, davanın reddine dayanak gösterilen 29/01/2019 günlü duruşma oturumundaki bilirkişi ücretinin yatırılması yolundaki, 8 nolu kesin mehilli ara kararından da anlaşılacağı üzere, 4-5-6 ve 7 nolu eksikliklerin ikmalinden sonra, dosyanın bilirkişiye tevdi edileceğinin belirtildiği, oysa araç kaydının celbine ilişkin ara kararı gereklerinin yerine getirilmediği, bu durumda, bilirkişi ücreti yatırılmış olsa dahi, evrak eksikliği nedeniyle dosyanın bilirkişiye tevdi edilemeyeceğinin belirgin olduğu, dolayısıyla taraflarınca davanın uzamasına sebebiyet verilmediği, kaldı ki, kesin mehilli ara kararların sonuç doğurabilmesi için, hiçbir duraksamaya neden olacak şekilde, açık olması gerektiği, söz konusu ara kararın bu niteliğe sahip olmadığı halde, yazılı biçim ve şekilde davanın reddine karar verilmesinin usul ve yasaya aykırı olduğu hususuna ilişkindir. Dava, trafik kazasından kaynaklanan araç değer kaybı zararının tahsili isteğine ilişkindir.
@@ -141,6 +153,8 @@ Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan 
 
 ## İstanbul BAM 37. HD 2019/1627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510906600)
+
 Bilirkişi Ücretinin artırılacağı haller ise;"a) Bilirkişinin vasfı veya ilgili uzmanlık alanında bilirkişi temininde yaşanan güçlük, b)Uyuşmazlığın niteliği, dosya ve eklerinin kapsamı,c) Bilirkişinin görevlendirme yapılan yere gelmesi için gereken şiire, ç) inceleme için geçirilen süre,d} incelemenin keşif yapılmasını gerektirmesi halinde keşifte geçirilen süre." şeklinde belirtilmiştir. Olayımızda ise bilirkişi bulunduğu yerden başka bîr yere gitmeyecek, inceleme için diğer dosyalardan daha fazla emek ve mesai harcamayacaktır. Olayımızda da şikayet olunan hakim görevinin gereklerine aykırı hareket etmek sureti İle müvekkillerimin hak arama özgürlüğünü engellemiş ve bu suretle atanan bilirkişilere haksız bir menfaat sağlamıştır. Ayrıca hak arama özgürlüğüne aykırı olan bu hareket ile kamu zararı meydana gelmiştir. Mahkemece fahiş bilirkişi ücreti takdir edilmiştir ve böyle bir ücret tayini gerekçelen dirilmem istir. ... emsal olarak sunduğumuz dosyalarda da bilirkişidir ve bilirkişi huzurdaki dosyalar ile aynı görevi yapmaktadır. Takdir edilen bilirkişi ücreti anayasal hak arama özgürlüğüne uygun değildir.
 Anayasalın “Hak Arama Hürriyeti” başlıklı 36. maddesinde, ‘'Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde dm’acı ve davalı olarak iddia ve savunma iie adil yargılanma hakkına sahiptir,'Temel Hak ve Hürriyetlerin Korunması” başlıklı 40. maddesine 4709 sayılı Kanun7 un 16, maddesiyle eklenen ikinci fıkrasında, “Devlet, işlemlerinde, ilgili kişilerin hangi kanun yolları ve mercilere başvuracağım ve sürelerini belirtmek zorundadır.” kuralı yer almaktadır. 40, maddenin 2, fıkrasının gerekçesinde, bireylerin yargı ya da idari makamlar önünde sonuna kadar haklarını Bu nedenler ışığında mahkeme hakimi ... İstanbul Anadolu Cumhuriyet Başsavcılığına 21.11.2018 tarihinde TCK m. 257 kapsamında görevi kötüye kullanma ve Anayasal hak olan hak arama özgürlüğüne aykırı harekete ilişkin şikayet edilmiştir. HMK m. 36/1’de; “Hâkimin, tarafsızlığından şüpheyi gerektiren önemli bir sebebin bulunması halinde, taraflardan biri hâkimi reddedebileceği gibi hâkim de çekilebilir. J demektedir.
 
@@ -149,6 +163,8 @@ Anayasalın “Hak Arama Hürriyeti” başlıklı 36. maddesinde, ‘'Herkes, m
 HÜKÜM 1-HMK’nın 353/1-b-2 maddesi uyarınca;İSTANBUL ANADOLU 7. ASLİYE TİCARET MAHKEMESİNİN 2019/7/191 D. İş sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2019/1147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525652900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İstanbul 5. Asliye Ticaret Mahkemesi 14/03/2018 tarih 2014/216 Esas 2018/290 Karar sayılı kararında;"...Tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; İstanbul ...
 
@@ -162,6 +178,8 @@ Mahkeme, 13/05/2015 tarihli duruşmada davanın değeri olarak 150.000,00 TL ya 
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KABULÜ ile; 1-İstanbul 5. Asliye Ticaret Mahkemesi' nin 14/03/2018 tarih ve 2014/216 Esas - 2018/290 Karar sayılı kararının HMK' nun 353/1-a-4 maddesi uyarınca ORTADAN KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 17. HD 2019/1042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508498900)
 
 Dolayısı ile talep edilen giderin, gider avansı veya delil ikamesi avansı olup olmadığı denetlenememektedir. Zira gider avansı dava şartı iken, delil ikamesi avansı dava şartı olarak nitelendirilemeyecektir. Gider avansı HMK'nun 120. Maddesinde, delil ikamesi avansı ise HMK'nun 324. maddesinde düzenlenmiştir. Delil ikamesi avansının verilen kesin süre içinde yatırılmaması davanın dava şartı yokluğu ile reddine neden teşkil etmez. Taraf belirtilen sürede delil avansı giderini yatırmazsa dayandığı o delilden vazgeçmiş sayılır. Bu nedenle, mahkemece bilirkişi ücretinin yatırılması için davacıya süre verilmesine dair yukarıda belirtilen ara kararın HMK'na uygun olmadığı görülmüştür. Öncelikle, yatırılması istenen giderin nereye yatırılması gerektiği, süresi vb. ara kararda belirtilmemiştir. ikincisi, her ne kadar ara kararda bilirkişi ücretinin delil ikamesi avansı olarak istendiği anlaşılabiliyor ise de istenen avansın gider avansı mı yoksa delil ikamesi avansı mı olduğu da açıkça belirtilmelidir. Yargıtay kararları bu yöndedir.
 Bu nedenle davacı vekilinin bu husustaki istinaf talepleri de yerinde görülmemiştir.Bilirkişi raporlarına yönelik itirazlara gelince;İlk derece mahkemesince farklı bilirkişilerden oluşan 2 heyet raporu alınmıştır. Birinci raporda davacının 25,975,00.-TL alacaklı olduğu belirtilirken, 2.raporda davacının 2.597,50.-TL ücrete hak kazandığı belirtilmiş ancak heyetteki Borçlar Hukukçusu bilirkişisi Prof. Dr. ..., bu görüşe muhalif kalarak, ilk rapordaki tespitlerin doğru olduğunu, hizmet bedeli tutarının 25.975,00.-TL olarak kabulü gerektiğini belirtmiştir.Davacı vekili 19/06/2017 havale tarihli dilekçesi ile (harcın 09/11/2015 tarihinde yatırıldığını beyanla) davasını ıslah ederek, talep sonucunu 25.975,00.-TL'ye çıkarmıştır.İlk derece mahkemesi de ilk bilirkişi raporunu kabul ederek yazılı gerekçelerle davanın kısmen kabulüne karar vermiştir.TTK.nun tüzel kişiliğin kazanılması başlıklı 355/1.maddesi gereğince şirket, ticaret siciline tescil ile tüzel kişilik kazanır. Davacı şirketin ticaret sicil kayıtlarına göre 19/09/2012 tarihinde tüzel kişilik kazandığı anlaşılmaktadır.

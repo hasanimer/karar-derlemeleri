@@ -29,6 +29,8 @@ Kararın; dava konusu zarar azaltım işleminin, finans temin ve risk üstlenme 
 
 ## Danıştay 5. D. 2024/754 E., 2024/5598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127348200)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -40,6 +42,8 @@ Kefalet Sözleşmesi, 6098 sayılı Türk Borçlar Kanunu'nun 581. maddesinde, "
 Davanın süre aşımı nedeniyle reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih ve E:..., K:...sayılı kararının yukarıda belirtilen gerekçeyle BOZULMASINA …
 
 ## Danıştay 13. D. 2020/1285 E., 2024/1520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157552800)
 
 Tebliğ'in 5/c-8, 5/e-l, 10 ve 13. maddelerine aykırı olarak 14/05/2008 tarihinde 14.301.628,25-TL üzerinden başlatılan icra takibinin 25/07/2008 tarihinde gecikmeli olarak açıklanması yönünden yapılan incelemede; ... tarafından, alacaklısı Bank Asya olan ve 14/05/2008 tarihinde 14.301.628,25-TL üzerinden başlatılan icra takibinin ve Yapı Endüstrisi'nin borcu için 25/07/2008 tarihinde, Bank Asya'ya, Yapı Endüstrisi lehine 16.000.000-TL tutarında teminat (ipotek/aval/kefalet) verilmesinin gecikmeli şekilde kamuya duyurulduğu anlaşıldığından, idari para cezası uygulanmasına ilişkin dava konusu Kurul kararında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
@@ -65,6 +69,8 @@ Zira aval, sadece kambiyo senedine ilişkin bir teminat olması, avalin teminat 
 
 ## Yargıtay HGK 2025/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157087100)
+
 Davacı vekili, müvekkili şirketin kurucu ortağı ve müdürü olan dava dışı ...'ün müvekkili şirketteki hisselerinin tümünü 02.01.2018 tarihinde devretmesiyle müdürlük görevinin sona erdiğini, anılan kişinin asıl borçlu olarak kendisini, avalist olarak da müvekkili şirketi göstererek davalı lehine keşide tarihi 10.10.2017, vade tarihi 05.01.2019 olan 11.000.000,00 TL bedelli bir bono tanzim ettiğini, davalı tarafından... ve müvekkili şirket aleyhine bonoda yazılı tutarın bir kısmı üzerinden (9.500.000,00 TL asıl alacak) icra takibi başlatıldığını, dava dışı ...'e ödeme emrinin tebliği üzerine itiraz edilmemesi nedeniyle anılan kişi yönünden icra takibinin kesinleştiğini ve bu tarihe kadar menfi tespit davası da açılmadığını, bu durumun işbu bonoyu ...’ün tanzim ve imza etmiş olduğunu ortaya koyduğunu, ...’ün müvekkili şirket adına aval verme yetkisinin olmadığını ve müvekkilinin davalıya herhangi bir borcunun bulunmadığını, dava konusu senetteki aval imzasının müvekkili şirketin işletme amaç ve konusu dışında kaldığını, takip dayanağı senetteki fahiş miktarın bile senedin gerçek olmadığını gösterdiğini, takip alacaklısı davalının takibe konu meblağın alacaklısı olabilecek ticari ve
 malî düzeyde olmadığını, bu durumun davalı ile avalist imzasını atan eski şirket müdürü arasındaki muvazaayı ve iş birliğini gösterdiğini ileri sürerek müvekkilinin icra takibinden ve dayanağı bonodan dolayı borçlu olmadığının tespitine, müvekkili şirket yönünden takibin iptaline, davalının %20 oranında kötüniyet tazminatına mahkûm edilmesine karar verilmesini talep etmiştir.
 
@@ -86,6 +92,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792526100)
+
 Diğer taraftan aval, TTK’nın 700. maddesine göre poliçede yazılı bulunan borcun kısmen veya tamamen teminat altına alınmasını sağlayan bir nevi kefalettir. Bu kefaleti veren şahsa, aval veren denir. TTK’nın 700. maddesinin 2. fıkrasına göre aval, üçüncü bir kişi veya poliçede imzası bulunan başka bir kişi tarafından da verilebilir. Bu şekilde poliçe borçlularından biri lehine aval verilmek suretiyle poliçenin ödenmesi güvence altına alınacağından o poliçenin tedavülü kolaylaştırılmış olur (Bozer, Ali/ Göle, Celal: Kıymetli Evrak Hukuku, Ankara 2017, s. 161). Lehine aval verilen kimse bono da mutlaka borçlu konumunda olmalıdır. Bonodaki borçtan sorumlu olmayan kişi için verilen aval geçersizdir.
 
 …
@@ -93,6 +101,8 @@ Diğer taraftan aval, TTK’nın 700. maddesine göre poliçede yazılı bulunan
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2018/1807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456655600)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, kefaletin Türk Borçlar Yasası'nda, avalin ise Türk Ticaret Yasası'nda düzenlendiği, farklı kurumlar olduğu, kefalete ilişkin hükümlerin kıyasen avalde uygulanamayacağı, itiraza dayanak gösterilen yasa maddesinin de aval için değil kefalet için düzenlendiği gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
 
@@ -106,6 +116,8 @@ Sözleşmesi, İstanbul 2012 Özen, s.50; Prof. Dr. Mustafa Alper Gümüş, Bor�
 S O N U Ç : İtiraz eden borçlular vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda gösterilen değişik nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2018/756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403613100)
 
 Davalı vekili, icra takibine konu edilen senet üzerinde iki adet kaşe ve üzerinde 2 adet imzanın olduğunu, ayrıca en üstte açık ve net olarak davacının isminin yanında kendi elyazısıyla T.C. kimlik numarasının yazılı olduğunu, ismin altına adres olarak şirket kaşesinin basıldığını, en alttaki imzanın açığa atılı olduğunu, davacının mal alırken de bu borcun borçlusunun kendisi olduğunu ve ödeyeceğini beyan ettiğini beyanla, davanın reddine ve davacı aleyhine %20 kötüniyet tazminatına karar verilmesini talep etmiştir.
 
@@ -131,6 +143,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay HGK 2017/1012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348447600)
+
 Yerel Mahkemece ...'ın takibin dayanağı olan bonolara kefil sıfatıyla imza koyduğu, bu yapılırken eşi olan diğer borçlu ...'ın yazılı rızasını alınmadığı; yasanın öngördüğü şartın yokluğu nedeniyle şikayetçi-borçlu ...’ın geçerli bir kefaleti bulunmadığı ve borçtan da sorumlu olmadığı gerekçesiyle şikayetin kabulü ile şikayet eden-borçlu hakkındaki takibin İcra ve İflas Kanunu'nun 169/a maddesi gereğince durdurulmasına karar verilmiştir.
 
 …
@@ -145,6 +159,8 @@ SONUÇ: Şikayet olunan-alacaklı vekilinin temyiz itirazlarının kabulü ile d
 
 ## Yargıtay HGK 2016/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213050100)
+
 Mahkemece, borçlulardan ... ve ...’nin istemleri süre yönünden reddedilmiş, diğer borçlular yönünden ise, öne sürülen hususların dar yetki ile donatılan icra mahkemesinde tartışma imkan ve kabiliyeti bulunmadığından bahisle istemlerinin reddine karar verildiği anlaşılmıştır.
 
 …
@@ -157,6 +173,8 @@ Yerel Mahkemece, bozma ilamına uyularak yeniden yapılan yargılama neticesinde
 
 ## Yargıtay HGK 2011/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77021200)
+
 Mahkemece yapılan yargılama, toplanan deliller, benimsenen Adli Tıp Kurumu raporuna göre dava konusu senetteki kefil sıfatı ile atılan imzaların davacının eli ürünü olduğu anlaşıldığından davanın reddine, tedbir kararı infaz edilmediğinden davalı tarafın tazminat isteminin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
 Hükme esas alınan ve bir üyenin muhalif kaldığı Adli Tıp raporunda dava konusu bonodaki aval veren sıfatı ile atılan imzanın davacının eli ürünü olduğu yolunda görüş bildirilmiş ise de, aynı konuda ve iftira suçlaması ile açılan ceza davası sırasında alınan bilirkişi raporunda ise imzanın davacıya ait olmadığı yolunda görüş bildirildiği ve anılan rapor doğrultusunda ceza davasının beraat ile sonuçlandığı ve kararın temyiz edilmiş olduğunun bildirildiği dosya içeriğinden anlaşılmaktadır. Ceza mahkemesinin beraat kararları hukuk hakimini bağlamaz ise de maddi vakıayı saptayan ceza mahkemesi kararlarının B.K.nun 53.maddesi uyarınca hukuk hakimini bağlayacağı gözetilerek mahkemece imzanın davacıya ait olmadığı yolundaki maddi vakıayı saptayan anılan ceza mahkemesi kararının kesinleşmesi beklenerek sonucuna göre bir karar verilmesi gerekirken, bu yönler gözden kaçırılarak eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir...")
@@ -166,6 +184,8 @@ Hükme esas alınan ve bir üyenin muhalif kaldığı Adli Tıp raporunda dava k
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince değişik gerekçe ile BOZULMASINA …
 
 ## Yargıtay HGK 2008/462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76801200)
 
 Mahkemece evrak üzerinde yapılan inceleme sonunda; davanın kabulüne karar verilmiş; karşı taraf/alacaklının temyizi üzerine Özel Dairece (itiraz eden borçlunun senet üzerinde imzasının bulunduğunu, isminin yanında yazılı bulunan “kefil” ibaresini silerek “şahit” yazılmış ise de her hangi bir paraf veya imzanın bulunmadığı, TTK’nın 613. maddesinde avalın “aval içindir” tabiriyle veya bununla aynı anlamda herhangi bir ibareyi de ifade ve avalı veren kimse tarafından imza edileceğini düzenlendiği gibi, avalı belirtmek için belli bir kavram bulunmadığı, avalı gösteren herhangi bir kayıt konulmadan senedin ön yüzüne atılan imzada tereddütsüz aval verildiğinin anlamına geleceği, bu durumda davacının senet metnindeki imzasının aval niteliği taşıdığından mahkeme hükmünün yasaya aykırı olduğu) gerekçesiyle karar bozulmuştur.
 
@@ -247,6 +267,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan 
 …
 
 ## Yargıtay 11. HD 2025/5969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191039600)
 
 2\.
 

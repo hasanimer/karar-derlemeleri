@@ -1625,6 +1625,8 @@ Dosya yüklenen ürünlerde (NotebookLM, ChatGPT, Claude Projects) üç adım:
 Kabuk erişimi olan yardımcılar için: `python3 araclar/ara.py "icra inkar tazminati"` Türkçe harfe duyarsız arar ve tekrar eden alıntıları birleştirir.
 
 Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 2021/164 K.`); künyenin altındaki paragraflar o karardan alıntıdır.
+
+**Tam metne erişim** için künyenin altındaki “UYAP – Kararın tam metni” bağlantısını açın. ⚠ işareti, Bedesten künyesindeki tarih ile metindeki hüküm tarihinin uyuşmadığını gösterir. Bu durumda metin başka bir karara ait olabilir. [Ciltlere göre bağlantı sayıları](veri/bedesten/PROGRESS.md) ve [eşleştirme kuralları](veri/bedesten/README.md) ayrı dosyalarda yer alır.
 """]
     alanlar = []
     for d in D:

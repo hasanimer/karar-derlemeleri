@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2015/6698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/197478300)
+
 Mahkemece; .... Kanununun 11. maddesinde yer alan hak düşürücü süreye ilişkin hükmün Anayasa Mahkemesince iptal edildiği, ancak Anayasa Mahkemesi kararlarının geçmişe yürümeyeceği, yörede 3402 sayılı Kanunun 4. maddesi hükmü uyarınca yapılan orman kadastrosunun bir aylık askıya çıkarılmak suretiyle 06.10.2006 tarihinde kesinleştiği, 6831 sayılı Kanunun 11. maddesi uyarınca ancak tapuya dayalı olarak 10 yıl içinde dava açılabileceği, davacının kazandırıcı zamanaşımı zilyetliğine tutunarak 2012 yılında orman kadastrosuna itiraz davası açmasının olanaklı bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
 
 …
@@ -34,6 +36,8 @@ Kanununun 11. maddesinin ve Anayasa Mahkemesinin 22.05.2013 tarih ve 2012/108 E.
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı ...'nin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2015/6367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196817300)
 
 Davacı ..., 22.01.2007 günlü dava dilekçesinde sınırlarını bildirdiği .... Kasabası .... Mevkiinde bulunan taşınmazın, tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiş, ....; 19.11.2007 günlü dilekçesiyle taşınmazın babaları ....'tan kaldığı, tapu ile 1/2 payının kendisine ait olduğu, adına tescili iddiasıyla davaya katılmıştır.
 
@@ -51,9 +55,13 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2015/6356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196442500)
+
 İncelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede ilk kez 1939- 1940'lı yıllarda yapıldığı anlaşılan orman tahdidi ile daha sonra yapıldığı anlaşılan 2. madde ve 2/B uygulamalarına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin, 3402 sayılı Kanuna 5831 sayılı Kanunla eklenen ek madde 4 uyarınca yapılan çalışma sırasında düzenlendiği belirtilen mutabakat raporu ve krokisinin ayrı ayrı ve eksiksiz bir biçimde dosyaya getirtilmesi, …
 
 ## Yargıtay 20. HD 2015/2190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198209000)
 
 Davacı ..........., dava konusu taşınmazın evveliyatının orman iken, 23.11.1991 tarihinde kesinleşen orman kadastrosu ile orman tahdidi dışında bırakıldığı, çekişmeli taşınmazın orman tahtidi dışına çıkarıldığı tarih ile kadastro tesbit tarihi arasında 20 yıllık kazandırıcı zamanaşımı süresi dolmadığından davalıların sözkonusu taşınmazları kazanamayacakları iddiasıyla dava açmıştır.
 
@@ -69,6 +77,8 @@ Somut olayda; hükme esas alınan orman bilirkişi raporu ile, çekişmeli taş�
 
 ## Yargıtay 20. HD 2015/1663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196422800)
+
 Davacı ... Yönetimi, tapuda tarla davalı adına kayıtlı ....... Köyü 278 parsel sayılı 1425,00 m² yüzölçümündeki taşınmazın kesinleşen orman kadastrosu sınırları içinde kaldığı iddiasıyla tapu kaydının iptaliyle orman niteliğiyle ............ adına tesciline karar verilmesi istemiyle dava açmıştır.
 
 Davalı vekili, çekişmeli taşınmazın kadimden beri tarım arazisi olarak kullanıldığını, müvekkili tarafından taşınmazın tapuya güvenerek satın alındığını ileri sürerek davanın reddini istemiştir.
@@ -82,9 +92,13 @@ Arazi kadastrosu sırasında hata yapılmış olması halinde dava yoluyla hatal
 
 ## Yargıtay 20. HD 2015/1530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195530900)
+
 Dairemiz kararı bu konulara cevap teşkil edecek nitelikte olduğu gibi, usûl ve kanuna da uygundur. Ayrıca, orman kadastrosu ve genel arazi kadastrosu işlemleri, tâbi oldukları kanun ve hukuki konuları ve doğurdukları sonuç itibariyle birbirinden farklı olduğundan, genel kadastrodan sonra yapılan orman kadastrosunun 3402 sayılı Kanunun 22/1. maddesi anlamında 2. kadastro olarak kabul edilemeyeceği hususu da dikkate alındığında, Dairemiz bozma ilamında düzeltilmesi gereken bir yön bulunmadığından karar düzeltme istemlerinin reddi gerekmiştir.
 
 ## Yargıtay 20. HD 2014/10318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380618000)
 
 Davacı, dava dilekçesinde sınırlarını bildirdiği ... Kasabası, ... Mahallesi, ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir.
 
@@ -100,9 +114,13 @@ Kanunun 3/J maddesi ile Taşınmaz Malların Sınırlandırma Tespit ve Kontrol 
 
 ## Yargıtay 20. HD 2014/8528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379680900)
+
 Daha sonra dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; kesinleşmiş orman kadastrosu, aplikasyon, 2. madde ve 2/B madde haritaları, mutabakat haritası ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle ek rapor alınması, alınacak bu ek raporda çalışma tutanakları da dikkate alınarak yörede ilk kez 1939- 1940'lı yıllarda yapıldığı anlaşılan orman tahdidi ile daha sonra yapıldığı anlaşılan 2. madde, 2/B uygulamaları ve 3402 sayılı Kanuna 5831 sayılı Kanunla eklenen Ek madde 4 uyarınca yapılan çalışma sırasında düzenlendiği belirtilen mutabakat raporu ve krokisindeki sınır farklılığının nereden kaynaklandığının bilirkişilere açıklattırılması, …
 
 ## Yargıtay 20. HD 2014/7053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378743000)
 
 Davacı ... Yönetimi, taşınmazın kesinleşen orman tahdit sınırları içinde orman sayılan yerlerden olduğu iddiası ile dava açmıştır.
 
@@ -118,6 +136,8 @@ Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına kar
 
 ## Yargıtay 20. HD 2014/3565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107706000)
+
 Davacı vekili, Beydağ İlçesi, ..06 ada 1 parselin, 2008 yılında yapılan kadastro sırasında 260 H. 3185 m² yüzölçümünde orman niteliğiyle Hazine adına tesbit ve tescil edilmiş ise de, bir bölümünde davacının zilyet olduğu iddiasıyla dava açmıştır.
 
 …
@@ -130,6 +150,8 @@ eklenen 5. fıkrada ise "Çalışma alanındaki ormanların bu ekipçe sınırla
 SONUÇ: Yukarıda açıklanan nedenle; davacıların temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/3249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380387100)
 
 Mahkemece gerçek kişilerin davasının kabulüne, Hazinenin davasının reddine ve dava konusu parsellerin davacı gerçek kişiler adlarına tapuya tesciline, 3303 sayılı Kanunun 3. maddesi gereğince parsellerle ilgili olarak şerh verilmesine karar verilmiş, davacı ... ve katılan ... Yönetiminin temyizi üzerine hüküm Yargıtay 20.
 
@@ -145,11 +167,15 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2013/8246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538639600)
+
 4\) 1, 2 ve 3 numaralı bentlerde yazılı belgeler eksiksiz bir şekilde getirtildikten sonra, dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek;
 3116 sayılı Kanuna göre 1945 yılında kesinleşmiş orman kadastrosu ile 3402 sayılı Kanuna 5831 sayılı Kanunun 8. maddesi ile eklenen Ek-4. madde gereği yapılan kadastro paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 5 ya da 6 orman tahdit sınır (OTS) noktası görülecek biçimde orijinal-renkli (renkli fotokopi) 3116 sayılı Kanuna göre yapılan orman kadastro haritası ölçeğinin kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de orman kadastro haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli 2792 parsel sayılı taşınmazın konumunu çevre parsellerle birlikte 3116 sayılı Kanuna göre yapılan orijinal renkli orman kadastro haritası üzerinde göstermeleri ve çekişmeli 2792 parsel sayılı taşınmazın 3116 sayılı Kanuna göre yapılan orman tahdidindeki durumunu açıklayacak ve yapılan bu tesbit sonrası 3116 sayılı Kanuna göre yapılan orman kadastrosu ile yörede yapılan aplikasyon ve özellikle 3402 sayılı Kanuna 5831 sayılı Kanunun 8. maddesi ile eklenen
 Ek-4. madde uyarınca yapılan aplikasyon ve düzeltme işlemi arasında uyumsuzluk var ise, 1945 yılında yapıldığı anlaşılan orman tahdidinde tesis edilen orman sınır noktalarının, cetvelinde gösterilen açı ve mesafelerine göre (bu açı mesafelerin nasıl hesaplandığı krokisinde çizilerek gösterilmek suretiyle bu açıya göre orman sınır noktasının olması gereken yönü ve aplikasyonda ölçülme biçimi ve olan yönü ilgili her orman sınır noktası için ayrı ayrı çizilerek gösterilmek suretiyle) orman sınır noktalarının tesisinde kullanılan hava fotoğrafları ve memleket haritaları da kadastro paftası ile çakıştırılıp ve bunlardan da yararlanılarak aplikasyonda yerine tesis edilip edilmediği, çelişki var ise, tutanaktaki tariflere göre bu çelişkilerin nedenlerini detaylı olarak açıklayacak müşterek imzalı, açıklamalı ve krokili ek rapor alınıp dosyaya konulması, …
 
 ## Yargıtay 20. HD 2013/7203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532911300)
 
 Davacı ... dava dilekçesinde, .... Köyünde sınırlarını bildirdiği taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, çekişmeli taşınmazın öncesinin orman olduğu, 28.02.1993 tarihinde kesinleşen orman kadastrosu ile orman sınırları dışına çıkarıldığı, davanın 13.7.2011 tarihinde açıldığı, orman kadastrosunun kesinleştiği tarihten itibaren dava tarihine kadar 20 yıllık zilyetlik koşulunun oluşmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı gerçek kişi tarafından temyiz edilmiştir.
 

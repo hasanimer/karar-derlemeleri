@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2025/1360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129532600)
+
 Davalı Hazine vekili cevap dilekçesinde; 6292 sayılı Kanun uyarınca hak düşürücü sürenin geçtiğini davacının idari işleme karşı tam yargı davası açması gerektiğini, dava konusu taşınmaz öncesinin Tintaş Tarım A.Ş'ye ait iken orman sınırları içine alınıp devletleştirildiğini ve bu konuda Üsküdar Mahkemesince karar da verildiğini, dava konusu taşınmazın iadeye tabi olmadığını, 4721 sayılı Kanun’un 1007 nci maddesi gereğince tazminat isteminin de koşullarının oluşmadığını belirterek davanın reddine karar verilmesi gerektiğini belirtmişir.
 
 …
@@ -38,6 +40,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle u
 
 ## Yargıtay 8. HD 2025/962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124488300)
+
 Davacı ... vekili dava dilekçesinde özetle; Antalya ili Kepez ilçesi ... Mahallesi 28266 ada 162 (eski 891) ve 28266 ada 164 (eski 591) taşınmazların, Hazine adına kayıtlı olan tapu kayıtlarının iptali ile 6320/31600 hissesi oranında müvekkili olan davacı adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
 …
@@ -50,6 +54,8 @@ yerine rayiç bedellerinin ödenmesi ya da rayiç bedele uygun taşınmaz verili
 Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141236500)
 
 Davalılar cevaplarında; davanın reddini savunmuşlardır.
 
@@ -69,6 +75,8 @@ Davacı vekilinin temyiz itirazları yerinde görülmediğinden reddi ile, Bölg
 
 ## Yargıtay 8. HD 2025/798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127444500)
+
 İlk Derece Mahkemesince durma kararı verilmesinden sonra davacı Hazine vekili tarafından 16.05.2022 tarihinde verilen dilekçe ile, 6292 sayılı Kanun'un 9 uncu maddesinde belirtilen davaların, hak sahibi olduğu kesinleşen kişilere karşı açılan tapu iptali ve tescil davalarına ilişkin olduğu, dava konusu taşınmazın 2/B çalışmaları sonucunda 13.07.2010 tarihinde Hazine adına tescilinin yapılarak davalının kullanımında olduğu şerhinin yazıldığı ve taşınmazın satışının yapılabilmesi için, yapılan tespitte taşınmazda kullanım olmadığına ve boş olduğuna dair tesipitin yapıldığı, bu nedenle Hazine tarfından kullanıcı şerhinin iptalinin talep edildiği açıklanarak, davaya devam edilmesi istenmiş; bu talep üzerine, İlk Derece Mahkemesince 14.06.2022 tarihinde verilen ara kararla, hak sahiplerinin idareye başvuru sürelerinin 31.12.2022 tarihine kadar uzatıldığı, bu nedenle 2/B alanları hakkında Hazine tarafından açılmış davaların durması gerektiği, belirtilen tarihe kadar yükümlülüklerin yerine getirilmemesi halinde davaya devam edilebileceği gerekçesiyle, talebin reddine karar verilmiştir.
 
 …
@@ -82,6 +90,8 @@ Davacı Hazine vekili Mahkemenin 2020/2 Esas, 2020/45 Karar sayılı dosyasına 
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2024/6756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111125800)
 
 İlk Derece Mahkemesi kararının davacı vekilince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince davacı vekilinin başvurusunun esastan reddine karar verilmiştir.
 
@@ -101,6 +111,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/4678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074502400)
+
 Davacı vekili dava dilekçesinde, Antalya ili Kepez ilçesi ... köyü 1656 parsel olup, yenileme kadastrosu ile ... mahallesi 28151 ada 69 parsel sayılı taşınmazın evveliyatı orman iken 6831 sayılı Orman Kanunu'nun 2/B maddesi ile ormandan Hazine adına çıkarıldığı gerekçesi ile açılan tapu iptali ve tescil davası sonucunda Antalya 4.
 
 …
@@ -119,6 +131,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge
 
 ## Yargıtay 8. HD 2024/4203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075037100)
+
 Davacı ... ve arkadaşları vekili, Asliye Hukuk Mahkemesine sunduğu 06.03.2014 tarihli dava dilekçesinde; müvekkilleri olan davacılara ait Ümraniye ilçesi 1. Bölge ... Köyü Küçükdere mevkii 406 parsel sayılı taşınmazın orman sınırı dışında bulunduğunun tespiti ile orman sınır ve haritalarının düzeltilmesini; Kadastro Mahkemesine sunduğu 20.02.2017 tarihli asıl dava dilekçesinde ise, 6292 sayılı Kanun uyarınca yapılan ve 27.01.2017 - 27.02.2017 tarihlerinde ilan edilen orman sınır düzeltme çalışması ile oluşturulan orman sınırlarının ve haritalarının düzeltilmesini talep etmiş ve Asliye Hukuk Mahkemesine açılan davada mahkemece, görevsizlik kararı verilerek dava dosyası Kadastro Mahkemesine gönderilmiştir. tir.
 
 Davalılar vekili cevaplarında; davanın reddini savunmuşlardır.
@@ -130,6 +144,8 @@ Davalılar vekili cevaplarında; davanın reddini savunmuşlardır.
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/3985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061843100)
 
 İlk Derece Mahkemesi kararının, davalı Hazine vekili, müdahil ..., davalı ..., davalı ..., davalı ... vekili, davalılar ... ve arkadaşları vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince istinaf başvurularının kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, asıl ve birleşen davaların reddine karar verilmiştir.
 
@@ -145,6 +161,8 @@ Samsun Bölge Adliye Mahkemesinin 2. Hukuk Dairesinin 03.10.2022 tarihli ve 2022
 
 ## Yargıtay 8. HD 2024/3839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074983300)
+
 Davacı ... vekili dava dilekçesinde; Antalya ili Konyaaltı ilçesi ... mahallesi ... mevkiinde kain 20595 ada 60 parsel sayılı taşınmaz müvekkili olan davacının zilyetliğinde bulunmasına rağmen davalıya satıldığını ileri sürerek, tapu kaydının iptali ile taşınmazın davacı adına tapuya kayıt ve tesciline karar verilmesinitalep etmiştir.
 
 Davalı vekili cevabında; davanın reddini savunmuştur.
@@ -158,6 +176,8 @@ gereği satış işlemi ile davalı ... kızı ... adına tapuda tescil edildiğ
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2024/3756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059889800)
 
 Davacılar vekili dava dilekçesinde özetle, İstanbul ili ... ilçesi ... Mahallesi, 1377 parsel sayılı taşınmazın 766 sayılı Tapulama Kanununa (766 sayılı Kanun) göre kadastrosunun yapıldığını ancak orman olduğu gerekçesi ile tapu kaydının iptal edildiğini, mevcut haliyle tapusuz olan çekişmeli taşınmazın tamamının orman sınırları dışında olmasına rağmen 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun (6292 sayılı Kanun) uyarınca yapılan ve dava tarihi itibarıyla askı ilan süresi devam eden kadastro çalışmalarında kısmen orman içerisinde bırakıldığını iddia ederek; anılan kadastro çalışmasının iptalini ve taşınmaza yeni ada ve parsel numarası verilerek eşit hisselerle davacılar adına kayıt ve tescilini istemiştir.
 
@@ -174,6 +194,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci
 
 ## Yargıtay 8. HD 2024/3751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059885800)
+
 Davacılar vekili dava dilekçesinde özetle; Antalya ili Aksu ilçesi ...
 
 …
@@ -187,6 +209,8 @@ tarihinden önce Hazine mülkiyetinden çıktıkları, ayrıca fen bilirkişi ra
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/3660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058178900)
 
 İlk Derece Mahkemesince; "6292 S. K.
 
@@ -202,6 +226,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/2679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046605900)
+
 Mahkemece yapılan yargılama sonunda; "Dava konusu taşınmaz ilk kez 1938 yılında orman tahditi içine alındığı, mezarlık devlat ormanı sınırları içinde bırakıldığı, ardından 1972 yılında yapılan ilk tapulama çalışmalarında da dava konusu taşınmazın tamamının orman sayılan alan içinde kaldığı, ardından 1744 sayılı Kanunca yapılan 2/B madde uygulamasında eski şile yonunun kuzeyinin yine orman olarak tespit edildiği dava konusu taşınmazında eski şile yolunun kuzeyinde kaldığı ve 2/B uygulamasına konu edilmediği, itiraza konu 25.01.2016 tarihinde yapılan 6292 sayılı Kanunun 11 inci maddesi kapsamındaki Orman Haritalarının Teknik hatalar Tespit ve Düzeltme çalışmasında da orman tahditi içinde bıraklarak durumda bir değişiklik yapılmadığı, yapılan kadastro çalışmasının mevcut usul ve Kanun'lara uygun olduğu, taşınmazın orman sınırı dışına çıkartıp 2/B vasfıyla tesciline ilişkin mahkemece emir ve talimat verilemeyeceği gerekçesiyle davanın reddine" karar verilmiş, karar davacılar vekilince istinaf edilmiştir.
 
 …
@@ -213,6 +239,8 @@ Bölge Adliye Mahkemesince; "6292 sayılı Kanun çalışmalarının yeni bir or
 SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/2649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046533800)
 
 Davacı Hazine vekili dava dilekçesinde özetle; Edirne İli,... İlçesi, ... Köyü 160 ada 1 parsel sayılı taşınmazın Hazine adına kayıtlı iken 1238200/9740231 payının 6292 sayılı Kanun'un 12 nci maddesine göre davalı ...'a doğrudan satışının yapıldığı, davalının kanunda belirtilen şartları taşımadığı gerekçesiyle satış işleminin ve tapusunun iptaliyle taşınmazın Hazine adına tesciline karar verilmesini talep etmiştir.
 

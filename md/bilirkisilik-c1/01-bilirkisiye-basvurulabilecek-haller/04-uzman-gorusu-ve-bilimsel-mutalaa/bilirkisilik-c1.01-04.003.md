@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/7802 E., 2022/5061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824795700)
+
 DAVALI YANINDA MÜDAHİLİN BEYANININ ÖZETİ : Davanın süresinde açılmadığı, dava konusu imar planı değişikliğinin plan bütünlüğünü veya yeşil aksı bozucu bir etkisinin olmadığı, imar planı kararlarının birbiriyle uyumlu olduğu, taşınmazın ticaret alanı olarak belirlenmesinde kamu zararı bulunmadığı, ticaret alanı fonksiyon değişikliğine ilişkin olarak uzman görüşünün alınması ve mahallinde keşif ve bilirkişi incelemesi yaptırılması gerektiği, planlama alanının ve çevresinin fiiliyatta tamamen yapılaştığı, taşınmaz üzerinde alışveriş merkezi inşaatının imar planlarına ve yapı ruhsatlarına uygun bir şekilde tamamlandığı, ticari faaliyetlerin devam ettiği, kazanılmış hak teşkil ettiği ve korunması gerektiği, ticaret alanı kullanımı getirilerek alanın çevresine yönelik farklı kullanım kararları ile canlılık getirdiği, bölgede yaşayan ve çalışan insanlara iş imkanı sağlandığı ve istihdama katkısı olduğu, davanın reddine karar verilmesi gerektiği savunulmuştur.
 
 …
@@ -29,6 +31,8 @@ DAVALI YANINDA MÜDAHİLİN BEYANININ ÖZETİ : Davanın süresinde açılmadı�
 Dosyanın ve Danıştay Altıncı Dairesinin E:2013/8289 ve E:2017/1901 sayısına kayıtlı dosyalar ile birlikte incelenmesinden, uyuşmazlığa konu taşınmazın Ankara Büyükşehir Belediye Meclisi kararıyla kabul edilen 16/02/2007 tarihli 1/25000 ölçekli 2023 Başkent Ankara Nazım İmar Planında "vadi tabanları ve dere yatakları alanı", yine aynı belediye meclis kararıyla kabul edilen 15/06/2007 tarihli 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarında ise "E:1,00 Hmax:serbest, resmi kurum alanı" kullanımında kaldığı, taşınmazın Özelleştirme Yüksek Kurulunun … tarih ve …sayılı kararıyla özelleştirme programına alındığı, daha sonra Özelleştirme Yüksek Kurulunun … tarih ve … sayılı kararıyla kabul edilen 1/25000 ölçekli nazım, 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliği ile taşınmazın "kentsel servis alanı, E:2,00, Hmax:10 kat ve kısmen yol" olarak belirlendiği, bu imar planı değişikliğinin yargı kararıyla iptaline karar verilmesi üzerine Özelleştirme Yüksek Kurulunun … tarih ve … sayılı kararıyla kabul edilen 1/25000 ölçekli nazım …
 
 ## Danıştay 10. D. 2021/3499 E., 2022/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808257500)
 
 Miting alanında bulunan çay tezgahı altında patlayan ikinci bombanın, arama yapılmadan önce miting alanına bitişik bulunan … İmam Hatip Lisesinin ön bahçesine poşet içerisinde saklandığı, söz konusu okulun ön bahçesinin aranmadığı, arama bittikten sonra bombanın miting alanına getirilen çay tezgahının altına konulduğu, 04/06/2015 tarihli Diyarbakır Emniyet Müdürlüğü Açık Hava Toplantısı Emniyet Tedbir Planına göre, Kışla Caddesi Üzeri İmam Hatip Lisesi Arka Giriş kapısı ve bahçesinin Emniyet'in sorumluluk alanında olduğunun belirtildiği, ilgili amirin söz konusu tedbir planından, lisenin arka bahçesinde tedbir alınması gerektiğini anladığı, bu sebeple ön bahçede tedbir aldırmadığı, Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulunun … tarih ve K:… sayılı soruşturma raporunda, görüntülerde miting alanın sağlıklı bir şekilde boşaltılmadığı, miting alanı ile binaların iç içe olmasına rağmen izole etmek için bariyer çekilmediği, miting alanına bitişik olan lise bahçesinde tedbir alınmasıyla ilgili öncesinde talimatlandırma yapılmadığı belirtilerek yetkili emniyet müdürünün kusurlu bulunduğunun tespit edildiği anlaşılmaktadır.
 
@@ -48,6 +52,8 @@ sayılı kararı ile dört polis memuru hakkında görevlerinde ihmal gösterdik
 
 ## Danıştay 6. D. 2020/5615 E., 2020/13389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645862200)
+
 DAVALI YANINDA MÜDAHİLİN SAVUNMASI :
 Davanın konusunun kapasite artışına ilişkin olduğu, proje kapsamında saha genişlemesi olmadığı, kapalı alan ilave edilmediği, ilave santral inşaatının olmadığı ve kuyu açılmadığı, bu nedenle kapasite artışının alternatif bir alanda yapılmasının mümkün olmadığı, proje kapsamında alıcı ortama deşarjın olmadığı ve reenjeksiyon yapıldığı, dolayısıyla kapalı döngü ile sıcak su sağlayan rezervuarın sürdürülebilirliğinin sağlandığı ve çevresel etkilerinin önüne geçildiği, ziraat mühendisinin tespitlerinin doğru olmadığı zira bilirkişi raporunda tesisten çıkan gazların minimize edildiğinin belirtildiği ve TÜBİTAK tarafından ölçülen bazı değerlerin verildiği, oysaki mevcut tesiste yapılan ölçümlere göre H2S konsantrasyonlarının, 0,055 pm civarında olduğu, tesis çevresinde yapılan ölçümlerde ise H2S konsantrasyonunun tespit edilemediği, yoğuşamayan gazların oranı ÇED raporunda öngörü olarak verildiği ve zamanla bu değerin de düşeceği, JES'lerde toz ve duman salınımının söz konusu olmadığı, reenjeksiyon nedeniyle jeoetrmal akışkanın da çevreye verilmediği, yoğuşamayan gazların ise sınır değerlerin altında olduğu, bu nedenle kimyevi atık bırakan bir tesis olarak da değerlendirilemeyeceği, bu
 hususun uzman görüşü ile de ortaya konulduğu, dava konusu işlemin hukuka uygun olduğu belirtilerek istemin reddi gerektiği savunulmuştur.
@@ -58,6 +64,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2019/16853 E., 2020/10382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632894900)
+
 DAVACININ İDDİALARI : EKAY ek tesislerinin, imtiyaz sözleşmesinin yürürlüğe girmesinden itibaren 30 ay içinde yapılması gerektiği halde davacıdan kaynaklanmayan mevzuat değişiklikleri ve davalının kusuru sebebiyle gecikme meydana geldiği, ....
 Asliye Hukuk Mahkemesinin E.... sayılı dosyasında feshin önlenmesine dair ihtiyati tedbir kararı mevcut iken sözleşmenin feshi amaçlı ihtarlar gönderildiği, EKAY ek tesislerinin projelendirilmesinde atık karakterizasyonunun en temel esas olduğu, atık kompozisyonunun ihale ilanı ile ihale tarihi arasındaki 25 günlük sürede analiz edilme imkanının olmadığı, davalı tarafından hazırlanan atık karakterizasyonunun gerçek ile uyumlu olmadığı, davalının davacıyı yanılttığı, atık karakterizasyonunun Çevre ve Şehircilik Bakanlığının 2011 yılı verilerine istinaden tespit edildiği, ancak bu planın güncelleştirilmesi için TÜBİTAK'ta çalışma başlatıldığı, yani ihale dökümanlarının hazırlanmasında davalının kusurunun bulunduğu, sözleşmede 100.000 ton/yıl kapasiteli biyogaz tesisi ve elde edilen biyogaz ile işletilecek en az 5 mw enerji üretecek kojeneratif elektrik santrali kurma yükümlülüğünün bulunduğu, ancak davalı tarafından gerekli olduğu takdirde kapasitenin arttırılabilmesi kaydıyla tesisin kapasitesinin 40.000 ton/yıl kapasiteye ve kojeneratif elektrik santralinin de 2 mw'ye düşürülmesine karar verildiği ve imtiyaz sözleşmesi değişiklik taslağı hazırlandığı, teknik gereklilikler sonucu
 sözleşme değişikliği sürecinin beklendiği, sözleşmede biyogaz tesisinin sisteminin hatalı belirlendiği, davacının talebi üzerine sistem tipi takdirinin davacıya bırakıldığı, teknik gereklilikler sonucu değişiklik süreci devam ederken tesis inşaatına başlanılamamasının davacının kusuru olmadığı, Çevre ve Şehircilik Bakanlığınca sözleşmede tanımlanan tesislerin kurulumuna dair fizibilite onayı verilmediğinden ifanın hukuken imkansız olduğu ve teknik imkansızlığın sözkonusu olduğu, tesisler entegre halde olduğundan tek tek yapımlarının mümkün olmadığı, ...
@@ -65,6 +73,8 @@ Teknik Üniversitesi öğretim üyelerinden alınan uzman görüşünün tesisin
 alınarak TEFE ve ÜFE ortalaması oranında güncellenmesi gerekirken bu şekilde güncellenmediği, dolayısıyla davalının edimini usulünce ifa etmediği, ödemezlik definde bulunma haklarının bulunduğu, davacının kiracısı ile aralarındaki ilişkinin tesislerin yapımına dair olmadığı halde feshe esas tutulduğu, il özel idaresinin çöplerinin toplandığı, bu yöndeki ihtarın gerçeği yansıtmadığı, ihtar sözleşmenin 6.3.3 maddesine göre ilk ihtar olduğundan sözleşmenin feshedilemeyeceği, kiraya verme işleminin tesis yapımı dışında bir ticari ilişki olduğundan davalı idareye verilme mükellefiyeti bulunmadığı, ömrünü tamamlamış lastikler için geçici depolama alanı ile atık pil ve akümülatör için geçici depolama alanının tamamlandığı, sözleşmeye ilişkin kararların birlik meclisince alınması gerektiğinden birlik tüzüğüne uygun idari işlem tesis edilmediği, ... Teknik Üniversitesi öğretim üyelerinden alınan uzman görüşünün tesisin yapımında hukuki ve teknik imkansızlık olduğunu ortaya koyduğu ileri sürülmüştür.
 
 ## Yargıtay HGK 2025/540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178771300)
 
 Davacı vekili, 34... sayılı ticari taksi plakasının alındığı tarihte müvekkilinin yaşı küçük olduğundan ağabeyi olan davalı adına tescil edildiğini, davalının imzalamış olduğu 18.01.1996 tarihli belge ile ticari plakada ... olmadığını, istenildiği an müvekkiline devretmeyi taahhüt ettiğini ancak devre yanaşmadığını ileri sürerek davalı adına olan kaydın iptaline ve müvekkili adına tesciline karar verilmesi talep etmiştir.
 
@@ -80,6 +90,8 @@ Davalı vekili, tarafların anne ve babasının rahatsızlanmasıyla, evin en k�
 Asıl davada davacı, birleşen davada asli müdahil vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile HMK’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870258700)
 
 Davacı vekili dava dilekçesinde; dava dışı ...Dekor İnşaat Taahhüt Tic. Ltd.
 
@@ -101,9 +113,13 @@ Mukayeseli Hukukta uzman görüşüne delil değeri izafe eden görüşler olmak
 
 ## Yargıtay CGK 2022/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864865700)
+
 Oluşa ve dosya içeriğindeki delillerin kapsamına göre; soruşturma aşamasında 6 yaşındaki mağdure ile uzman psikoloğun mülakatı sonucu, bilirkişi olarak alınan beyanında 'bu yaştaki bir çocuğun yaşı ve bilinçsel gelişimi dikkate alındığında anlattıklarının kuvvetle muhtemel doğru olduğunu' belirtmesi ile hiçbir bilimsel mütalaada yüzde yüz kanaat bildirilmesinin mümkün olmadığı değerlendirildiğinde; Özel Dairece bu tür suçlarda 'intikal zamanının' vicdani kanıyı destekler nitelik taşıdığının yerleşik içtihatlarla süregeldiği gözetildiğinde, olay akabinde bağırıp ağlayarak koşup eve gelen ve annesine olayı anlatarak ebeveyninin derhal müracaatı ile soruşturmanın başlamasını sağlayan mağdurenin aşamalarda değişiklik göstermeyen anlatımları ile kollukta üç ayrı kez yapılan teşhis işleminde ısrarla sanığı işaret ederek belirtmesi ve bununla birlikte sanığın da sadece çocuğu dizine oturtup sevdiğine dair tevil yollu ikrar içeren savunması karşısında, olay yerini gösteren kamera kaydı ve olayı gören tanığın bulunmamasının suçun doğasına ve hayatın olağan akışına uygun olduğu değerlendirilerek;
 
 ## Yargıtay CGK 2022/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817467300)
 
 Nöbetçi Ağır Ceza Mahkemesi’ne talimat yazılmasına, TİB’mn yazı cevabına göre . adresleri ile kullanıldığı tarih ve saat bilgilerinin sanıklar müdafilerince bildirilmesi halinde işlem yapılmasına, sanık .’un üzerine atılı suçun vasıf ve mahiyeti, tutuklulukta geçen süre nazara alınarak tahliye talebinin kabulü ile bihakkın tahliyesine, tutuklu sanıklar ., ... ., ., .ve ...’nın üzerlerine atılı suçun vasıf ve mahiyeti, elde edilen doküman, dijital veri ve diğer delillerin içeriği, iletişim tespiti tutanaklan, fiziki takip tutanakları ve dosyada mevcut tüm deliller birlikte değerlendirildiğinde kuvvetli suç şüphesini gösteren olguların bulunması, delillerin toplanamamış olması, sanık savunmalarının alınmamış olması, atıh suçlann CMK 100/3-a maddesinde yer alan suçlardan olması, diğer koruma tedbirlerinin uygulanmasının bu aşamada yeterli olmayacağı, sanıklar müdafillerince dosyaya sunulan görüş yazılarının hukuk tekniği açısından bilirkişi raporu olarak kabul edilemeyeceği, mahkemece de henüz dijital verilerle ilgili bilirkişi raporu aldırılmamış olması nedenleri ile tahliye taleplerinin ayn ayn reddi ile tutukluluk hallerinin devamına dair karar verildiği,Sanık ... müdafi Avukat
 .’nın 25.06.2012 tarihli dilekçe ile ... 16. Ağır Ceza Mahkemesinin 18.06.2012 tarihli celsede verdiği ...’nın tutukluluk durumumun kaldırılmasına ilişkin talebin reddine ilişkin karara itiraz ettiği, dilekçede özetle; dava konusu atılı suçun işlenmediğinin dosyadaki belge ve verilerle sabit olduğu, suç işlendiğini gösterir hiçbir delilin dosyada mevcut olmadığı hususlarına yer verildiği,.sicil numaralı Cumhuriyet Savcısı’nm (...) 10.07.2012 tarihli derkenar yazı ile atılı suçların niteliği, delil niteliğindeki dijital materyal ve dokümanlar, delillerin henüz tamamen toplanmamış olması, atılı suçlar için yasada öngörülen cezaların miktar ve niteliği dikkate alınarak ., ., ., ..., ...müdafîlerinin tahliye taleplerinin reddine karar verilmesi yönünde mütalaada bulunduğu,... 16.
@@ -117,13 +133,19 @@ Bu itibarla, sanık ... hakkında silahlı terör örgütüne üye olma suçunda
 
 ## Yargıtay CGK 2022/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806946400)
+
 Abi aşağıdaki konuda uzman görüşünüzü alabilir miyiz(Aytekin) Dairesi tarafından incelenmiş ve ceza itibarı ile üst sınırdan verilen mahkumiyetler onanmış. Üç yıl önce verilen Onama kararının altında ...bey ile bizim arkadaşların imzaları var. Bu sanıklardan sadece biri için itiraz var. ...Mahkeme ... hakkında fuhuştan olan dinleme kararı sonucu yapılan tesbitlar de var diyor ve bu delillere göre mahkumiyet kararı veriliyor. Sanık müdafii dayanılan dinleme kayıtlarının bu eyleme ilişkin delil niteliğinde olmadığı hukuki olmadığı mahkumiyete esas alınamayacağı yönünde itirazları var.” (Ek : 3/49-52)
 
 ## Yargıtay CGK 2022/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805108300)
+
 Olayın intikal şekli ve zamanı, mağdur ... ile müşteki Kudret'in aşamalardaki çelişkili beyanları, mağdurda sürekli kabızlık rahatsızlığı olduğu yönündeki rapor ve bu rapora aykırılık oluşturmayan anal muayene raporundaki uzman görüşü, sanığın aşamalardaki istikrarlı, suçu inkara yönelik ve mağdurda bulduğu porno içerikli CD nedeniyle ona ... attığı yönündeki savunmaları, tanık beyanları ve tüm dosya kapsamından sanığın mağdura yönelik üzerine atılı çocuğun nitelikli cinsel istismarı eylemini gerçekleştirdiklerine dair her türlü şüpheden uzak, yeterli, kesin ve inandırıcı delil elde edilemediği gözetilmeden, hakkında atılı suçtan beraat kararı verilmesi yerine yazılı şekilde mahkûmiyet hükmü kurulması,” isabetsizliğinden bozulmasına karar verilmiştir.
 
 ## Yargıtay HGK 2021/625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685452500)
 
 Davacılar vekili 28.12.2011 tarihli dava dilekçesinde; ......un tarafların ortak mirasbırakanı olup 10.08.2011 tarihinde vefat ettiğini, sağlığında ... Noterliğinde tanzim edilen 30.05.2006 tarihli ve 1136 yevmiye numaralı vasiyetname ile davalı oğlu ...'a İğdir Köyü 113 ada 6 parsel sayılı taşınmazdaki apartmanın en değerli dairesini, İğdir Köyü 116 ada 3 parseldeki yarı paylı dükkanı ile 12 parseldeki 1/3 payını, yine ...
 
@@ -140,6 +162,8 @@ Keşif sırasında davalı vekili tarafından temlik dışı terekenin tespit ed
 
 ## Yargıtay CGK 2021/319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685765100)
+
 Mağdurun mukavemetinin aşılabilir olduğu nasıl tespit edilecektir? Bu hususun dosya üzerinden tespiti mümkün müdür? Birinci sorunun objektif, her olaya uyan bir cevabı yoktur. Mağdurun ve sanığın olay anındaki güç dengesi tespit edilmemiş, mağdur ve sanığın ayrıca fiziksel kapasiteleri, kişisel birtakım kabiliyetleri belirlenmemiştir. Taraflar arasında açık bir güç dengesizliği mevcut olduğu takdirde belki kabul edilebilir olmakla birlikte mukavemetin aşılabilir olup olmadığı hususu çoğu zaman subjektif bir değerlendirmeye konu olacaktır. İkinci olarak bu hususun dosya üzerinden yapılan temyiz incelemesinin konusu olamayacağı, zira elde yeterince veri veya uzman görüşü olmadan bu konunun dosya üzerinden değerlendirilmesinin de mümkün olmadığı düşünülmüştür.
 Somut olay bakımından ise, 1.29 promil alkollü olduğu saptanan sanığın adli raporuna yansıyan bulgular, olay üzerine mahalline gidip olaya el koyan kolluk görevlilerinin sanığın yaralanması ile ilgili tespitleri, katılanın sanığa bıçak doğrultmasını müteakip geri çekilmesi üzerine sanıktan kurtulmuş olması gözetildiğinde, katılanın sanığın atılı suçu tamamlamasını önleyecek derecede mukavemet ettiğinin sabit olduğu, sanığın böylece pantolonunu ve iç çamaşırını cinsel organını ortaya çıkaracak şekilde indirmek ve mağdurun kıyafetini çıkarmaya çalışmak suretiyle sergilediği nitelikli cinsel saldırı suçunu işleme kastıyla ve elverişli hareketlerle atılı suçun icrasına başladığı, ancak mağdurun mukavemeti ile eylemini tamamlayamadığının sabit olduğu." görüşüyle itiraz kanun yoluna müracaat etmiştir.
 
@@ -149,6 +173,8 @@ Yargıtay 14. Ceza Dairesinin 07.11.2019 tarihli ve 3927-12279 sayılı bozma ka
 
 ## Yargıtay CGK 2020/401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615662500)
+
 Yerel Mahkemece bozmaya uyularak yapılan yargılama sonucunda; 02.06.2015 tarih ve 212-121 sayı ile; maktulün yaş tashihi yapılarak sanıkların önceki hükümler gibi TCK’nın 37/1, 81/1, 62, 53 ve 63. maddeleri uyarınca 25 yıl hapis cezası ile cezalandırılmalarına, hak yoksunluklarına ve mahsuba karar verilmiştir.
 
 …
@@ -156,6 +182,8 @@ Yerel Mahkemece bozmaya uyularak yapılan yargılama sonucunda; 02.06.2015 tarih
 Sanık müdafisince dosyaya sunulan ve İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi Adli Tıp Ana Bilim Dalı görevlilerinden Prof. Dr. ... tarafından hazırlanan 04.01.2011 tarihli ve “Bilimsel Mütalaa” başlıklı yazının sonuç kısmında; maktulün ölümüne yol açan yaranın sanıklardan ...’ün anlatımlarındaki gibi sırta vurulan silahın bir kez ateş alması ile meydana gelmesinin mümkün olduğu, tek bir mermi çekirdeğinin katlanmış bir giyside 5 adet delik oluşturabileceği, inceleme dışı mağdur ...’in vücudunda tarif edilen yaraların, mağdur tarafından meydana getirilmiş psikopatik kesiler niteliğinde olduğu kanaatine varıldığının ifade edildiği, …
 
 ## Yargıtay CGK 2020/225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579462800)
 
 Katılan ...’nun İstanbul Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalına başvurarak kızı mağdur katılan ...’nin meydana gelen yaralanma sonucu iş ve güç kaybına uğrayıp uğramadığı, olaya bağlı olarak geçici ve kalıcı iş göremezlik durumunun söz konusu olup olmadığı hususunda 5271 sayılı Kanun’un 67/6. maddesi uyarınca bilimsel mütalaa talebinde bulunması üzerine, İstanbul Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Dalında görev yapan üç adli tıp uzmanınca hazırlanan 19.08.2014 tarihli bilimsel mütalaada; olay nedeniyle sol alt ekstremitede 2 cm kısalığa ve minimal skolyoza yol açan yaralanmanın olay tarihindeki ve rapor tarihindeki yaşı itibarıyla % 20,7 oranında kalıcı iş göremezlik (maluliyet) durumuna yol açtığının belirtildiği, …
 
@@ -165,9 +193,13 @@ Bakırköy 3. Çocuk Mahkemesinin 18.04.2017 tarihli ve 21-142 sayılı mahkûmi
 
 ## Yargıtay CGK 2019/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519923300)
+
 Sanık hakkında verilen mahkûmiyet kararı Özel Dairece onanmak suretiyle kesinleştikten sonra, sanık müdafi tarafından Yerel Mahkemeye ibraz edilen yargılanmanın yenilenmesi talepli dilekçesi ekinde bulunan Kocaeli Üniversitesi Adli Tıp Anabilim Dalı Heyetince düzenlenen 21.02.2018 tarihli uzman görüşünde; maktuldeki yaranın uygun şekilde tarif edilmemesi ve elbise incelemesi yapılmamasının eksiklik olduğu, maktulün elinden alınan svaplarda atış artıkları bulunmasının kesin bir adli-tıbbi delil olmadığı, atış artığının başka bir şekilde de bulaşmış olabileceği; yine aynı dilekçenin ekinde bulunan Marmara Ünivetsitesi Hukuk Fakültesinden Doçent Dr. ... tarafından düzenlenen 24.04.2018 tarihli bilimsel mütalaada; sanığın maktule ateş ettiği hususunda kesinlik bulunmadığından şüpheden sanığın yararlanması gerektiği, varsayıma dayalı hüküm kurulduğu, kamera kayıtlarının bilirkişi tarafından eksik değerlendirildiği, mahkûmiyet hükmündeki olay kurgusunun dosya kapsamıyla tam olarak uyumlu olmadığı belirtilmiştir.
 
 ## Yargıtay CGK 2019/302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529905900)
 
 Yargılama aşamasında yeminli mali müşavir ve bağımsız denetçi, SGK başmüfettişi ve aktüerya uzmanı ile İstanbul Üniversitesi Hukuk Fakültesi öğretim üyesi tarafından düzenlenen 02.11.2016 tarihli üç kişilik bilirkişi heyeti raporu ile; "Dosyada mevcut bilirkişi raporları, bilimsel mütalaa, dava dosyası ve muhteviyatına göre sanığın; dosyada mevcut banka hesaplarına yansıyan bilgiler ve bunlara özgü olarak yapılacak bir inceleme çerçevesinde sanığın mal varlığında kesin olarak fazlalık teşkil ettiği söylenebilecek meblağın 69,531,57 TL olduğu, zira özellikle hesaplar arasında gerçekleşmesi muhtemel para hareketlerinin varlığının da dikkate alınması gerektiği, bunun üzerindeki bir fazlalığın varlığını ispat bakımından mevcut delillerin yeterli olmadığı, bu meblağ bakımından 3628 sayılı Kanun kapsamında haksız mal edinme veya fazlalığın incelenmesi sonucunda ortaya çıkan fazlalığın 'mal bildirimi' ile beyan edilmemiş olduğu," sonuç ve kanaatine varıldığı, …
 
@@ -179,6 +211,8 @@ raporlarında, sanığın ve kanuni yakınlarının bankalar nezdinde bulunan he
 Usul ve kanuna uygun olan Yargıtay 15. Ceza Dairesinin 18.09.2017 tarihli ve 3-1 sayılı haksız mal edinme suçundan verilen beraat hükmünün ONANMASINA …
 
 ## Yargıtay CGK 2013/453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77517800)
 
 5271 sayılı CMK'nun "Bilirkişi raporu, uzman mütalaası" başlıklı 67. maddesinin birinci fıkrası; "İncelemeleri sona erdiğinde bilirkişi yaptığı işlemleri ve vardığı sonuçları açıklayan bir raporu, kendisinden istenen incelemeleri yaptığını ayrıca belirterek, imzalayıp ilgili mercie verir veya gönderir. Mühür altındaki şeyler de ilgili mercie verilir veya gönderilir ve bu husus bir tutanağa bağlanır..." şeklinde düzenlenmiştir.
 

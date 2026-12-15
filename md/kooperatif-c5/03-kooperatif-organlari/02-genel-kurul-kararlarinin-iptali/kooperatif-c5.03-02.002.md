@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2016/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209965500)
+
 Mahkeme tarafından yapılan nitelendirmeden de anlaşıldığı üzere SS Tarımsal Kalkınma Kooperatifi ile kooperatif üyesi davacı arasındaki uyuşmazlık, davacı üyenin kullandığı kredi sözleşmesindeki hükümler ve davacı üyenin açtığı genel kurul kararının iptali davası dikkate alınarak borçlandırma ve taahhüt sözleşmesinin 6. maddesinin yürürlüğünün dava sonuçlanıncaya kadar tedbiren durdurulması, kredi borcunun muaccel hale gelmediğinin tespiti, ıslah ile erken ödenen bedelin tahsili isteğine ilişkin bulunduğuna göre, Yargıtay Kanunu 14. maddesi uyarınca Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (23.) Hukuk Dairesi'nin görevine girmektedir.
 11 Nisan 2015 tarihi itibariyle Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Kanun'un 2. maddesi ile değişik 2797 sayılı Kanun'un 60. maddesinin 1. ve 3. fıkraları uyarınca dosyanın görevli daireyi belirlemek üzere HUKUK İŞBÖLÜMÜ İNCELEME KURULU'NA GÖNDERİLMESİNE, 07.01.2016 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2015/8172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203093500)
 
 Davacılar vekili, müvekkillerinin davalı kooperatifin üyesi olduklarını, 09.06.2013 tarihli genel kurul toplantısına katılarak, toplantının 3, 4, 5 ve 6. maddelerine ret oyu verdiklerini, 5. maddeye ilişkin muhalefet şerhlerinin o maddede tutanağa geçirilmesine rağmen, diğer maddelere ilişkin muhalefet şerhlerinin 12. maddede tutanağa geçirildiğini, denetim ve yönetim kurulu faaliyet raporları ile bilanço gelir gider hesaplarının gerçeği yansıtmadığını, alınan kararların Kooperatifler Kanunu'nun 53. maddesine, anasözleşmeye ve iyiniyet kurallarına aykırı olduğunu, ayrıca kooperatifin diğer ortaklardan yaklaşık 550.000,00 TL alacaklı olmasına rağmen sadece eski yönetim ve denetim kurulu üyelerine icra takibi yapıldığını, diğer üyelere icra takibi yapılmadığını, bunun eşitlik ilkesine aykırı olduğunu ileri sürerek, 09.06.2013 tarihli genel kurul kararının 3, 4, 5 ve 6. maddelerinin iptalini talep ve dava etmiştir.
 
@@ -40,6 +44,8 @@ Bu durumda mahkemece, davacı ...'ün istifası sebebiyle, 1163 sayılı Koopera
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, kararın gerekçesi değiştirilerek ve hüküm fıkrasının 1. bendi çıkartılarak, yerine "1-Davacı ...'ün davasının HMK'nın 114/1-h ve 115/2. maddeleri uyarınca hukuki yarar yokluğundan usulden reddine" bendinin yazılması suretiyle hükmün (re'sen) DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2015/7380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202169900)
 
 Davacı vekili, müvekkilinin, davalı kooperatifin üyesi olduğunu, davalı kooperatifin 15.03.2009 tarihli genel kurul toplantısında yönetim ve denetim kurullarının ibra edildiğini, ancak yönetim ve denetim kurulu raporlarının toplantıdan önce üyelerin incelemesine sunulmadığını, bu raporların kanun, yönetmelik ve tebliğ hükümlerine aykırı olarak düzenlendiğini, ibra edilen raporların, kooperatifin defter ve kayıtları ile karşılaştırıldığında birbirine uygun olmadığını, kooperatifin bazı defterlerinin usulüne uygun tutulmadığını, kooperatifin zarara uğratıldığını, bu nedenlerle yönetim ve denetim kurulunun ibrasının yasaya aykırı olduğunu ileri sürerek, 15.03.2009 tarihli genel kurul kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -60,6 +66,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/7031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161025200)
+
 Davalı vekili, davanın reddini istemiştir.
 
 …
@@ -72,6 +80,8 @@ uyarınca hüküm fıkrasının 1. bendinin tamamı ile 2 ve 4. bendindeki "dava
 "Davacıların genel kurulun 8. maddesine yönelik iptal isteminin HMK'nın 114/2 ve 115/2. maddeleri uyarınca dava şartı noksanlığı nedeniyle usulden, diğer maddelere ilişkin davasının esastan reddine" ibarelerinin; 2 ve 4. bentlere …
 
 ## Yargıtay 23. HD 2015/6798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118801600)
 
 Davacı, davalı kooperatifin 25.06.2014 tarihli genel kurulunda 2013 yılı yönetim ve denetim kurulu üyelerinin kendi ibralarında ve bilanço, gelir gider cetvellerinin oylanmasında oy kullanmalarının yasa ve anasözleşmeye aykırı olduğunu, Bakanlıktan gönderilen talimata aykırı hususların gündeme alındığını, Bakanlık talimatı ile gündeme alınarak genel kurulun onayına sunulması gereken hususların gündeme alınmadığını, Ankara 2.
 
@@ -93,6 +103,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacının diğe
 
 ## Yargıtay 23. HD 2015/6310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119779500)
+
 Davalı vekili, toplantı ve karar nisabının sağlandığını savunarak, davanın reddini istemiştir.
 
 …
@@ -112,6 +124,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2015/6201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117943000)
+
 Davalı vekili, mahkeme kararlar ile müvekkili kooperatifin mahkûm edildiği tazminatlar ile takip dosyalarında alacaklı şirketin sahibinin davalı olduğunu, davalının hakkını kötüye kullanarak bu davaları açtığını, genel kurul kararlarının yasaya ve anasözleşmeye uygun olduğunu savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, bilirkişi raporu, deliller ve tüm dosya kapsamına göre; davacı A... A....
@@ -127,6 +141,8 @@ Dava kooperatif genel kurul kararlarının iptali istemine ilişkindir.
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119111000)
 
 Davacılar vekili,davalı kooperatifin 22.06.2014 tarihli genel kurul toplantısının usulüne uygun yapılmadığını iddia ederek, bu genel kurulda alınan kararların iptalini talep ve dava etmiştir.
 
@@ -149,6 +165,8 @@ Bunun yanında, kooperatif ortaklarının birlikte genel kurul kararının veya 
 SONUÇ :Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/5901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119187400)
 
 Davacı, Tosya İlçesi Bürnük Köyü sakini olduğunu, 11.06.2012 tarihinde kooperatife üye olmak için başvurduğunu, ancak davalı kooperatifçe üyeliğinin 28.08.2012 tarihli cevabi yazıda, 100,00 TL sermaye payı ve 2011 yılı olağan genel kurulu kararı gereği 15.000,00 TL bağışın yatırılması halinde kabul edilebileceğinin bildirildiğini, 2011 yılı genel kurulunda böyle bir karar alınmadığını, ayrıca aynı ay içinde kendisi ile birlikte başvuran köy sakinlerinden S.. D.., A.. U.. ve C..
 
@@ -174,6 +192,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı kooperatif
 
 ## Yargıtay 23. HD 2015/5855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119075100)
+
 Davalı vekili, arsa sahibi müvekkili kooperatif ile S.S. E.A.
 
 …
@@ -188,6 +208,8 @@ Kabule göre; 1163 sayılı Kooperatifler Kanunu’nun 53. maddesi uyarınca, ü
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle, davacılar vekilinin diğer temyiz itirazlarının reddine, (2) ve (3) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/4753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202732800)
 
 Davacı vekili, kooperatif üyesi olan davalının 2000 ila 2003 yılları arasında sulama hizmetinden yararlandığı halde gecikme faizi dahil 9.281,50 TL sulama bedelini ödemediğini ileri sürerek, alacağın aylık %4 gecikme faizi oranıyla birlikte tahsili ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

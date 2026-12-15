@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2007/7884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838779400)
+
 Davacı, davalı kurumda sözleşmeli olarak görev yaptığını, davalının 12.5.2003 tarihli yazıyla sözleşmeyi feshettiğini, 1136 sayılı yasanın 164/son, 172 ve 174. maddeleri ile Avukatlık Asgari Ücret Tarifesinin 6. maddesi uyarınca vekalet ücretine hak kazandığını ileri sürerek 18.185.00 YTL vekalet ücreti alacağının faiziyle birlikte tahsilini istemiştir.
 
 Davalı kurum, dava dilekçesinde bildirilen icra dosyalarının halen derdest olduğunu ve henüz bir tahsilat yapılmadığını, sözleşme hükümlerinin uygulanması gerektiğini, davacı avukatın özensiz davrandığını, savunarak davanın reddini dilemiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının diğe
 
 ## Yargıtay 13. HD 2007/7518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842841900)
+
 Davacı, avukat olduğunu, davalıların dava dışı şirketler ile aralarındaki uyuşmazlıkları çözümlemek amacıyla aralarında 18.11.2003 tarihinde bir sözleşme düzenlediklerini, sözleşmede dava dışı Avukat ...’ında imzasının bulunduğunu, davalıların 22.9.2004 gününde her iki avukatı da azlettiklerini, bu azilden sonra kendisine yeniden 6.10.2004 tarihinde vekaletname verdiklerini, görevini başarıyla yerine getirmiş olmasına rağmen 5.5.2005 tarihli azilnameyle ikinci kez azlettiklerini, azlin haksız oludunu ileri sürerek sözleşmeden doğan alacağından şimdilik 250.000 USD nin tahsiline karar verilmesini istemiştir.
 
 Davalılar, davacının başarısız olduğunu, azil tarihinden önce kendisinin tüm dosyaları tutanak karşılığında teslim ederek vekillikten çekildiğini, çekilen avukatın ücret isteyemeyeceğini, kaldı ki, azlin haklı olduğunu savunarak davanın reddini dilemişlerdir.
@@ -52,6 +56,8 @@ Her ne kadar 1136 sayılı Avukatlık Yasasının 174/1 maddesinde “üzerine a
 SONUÇ: Yukarıda birinci bette açıklanan nedenle diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/7446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842503800)
 
 Davacı, 24.1.2003 tarihli sözleşme ile davalının vekilliğini üstlendiğini, ... 3.Asliye Hukuk Mahkemesinin 2003/98 E. sayılı dosyası ile davalının eşi ... aleyhine boşanma davası açtığını, ancak davayı takip ettiği sırada 2.6.2003 tarihinde davalı tarafından haksız olarak azledildiğini ileri sürerek, sözleşme gereğince kararlaştırılan 75.000.000.000 TL vekalet ücreti alacağının azil tarihinden itibaren faizi ile birlikte ödetilmesine karar verilmesini istemiştir.
 
@@ -71,6 +77,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davac
 
 ## Yargıtay 13. HD 2007/5737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839952400)
+
 Davacı, davalının avukatı olarak İstanbul 6.İcra Müdürlüğünün 2004/16044 sayılı takip dosyasından TMSF’nin davalı aleyhine yaptığı icra takibine itiraz ettiğini ve ayrıca bu borçla ilgili olarak İstanbul 1.Ticaret Mahkemesinden verilen 2004/872 D.İş sayılı dosyasındaki ihtiyati hacze itiraz ... bunla ilgili duruşmaya katıldığını, ve TMSF ile bu konu ile ilgili görüşme yaptığını, bunun sonucunda davalının borçlu olmadığı anlaşıldığından, TMSF’nin takipten feragat ettiğini, kendisinin icra takibi ile davalıdan istenen paranın %10’u kadar vekalet ücretine hak kazandığını, davalının ücretini ödemeyip, kendisini azlettiğini, savunarak fazlaya ilişkin hakkını saklı tutup, 6000 YTL vekalet ücretine hükmedilmesini istemiştir.
 
 Davalı; daha önceden ödenmiş bir borç için TMSF’nin aleyhine takip yapıp ihtiyati haciz kararı alınca durumu davacı avukatınca anlattığını, davacının takip dosyasıyla, ihtiyati hacze itiraz ettiğini, bunun üzerine TMSF’nin takipten vazgeçtiğini, kendisinin davacı avukatına ücretini fazlasıyla ödediğini davacının talebinin fahiş olduğunu savunarak davanın reddini istemiştir.
@@ -84,6 +92,8 @@ Tarafların beyanları ve tüm dosya kapsamından; davacının, davalının avuk
 SONUÇ: 1.bent gereğince davacının tüm temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle temyiz olunun kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/1334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839835100)
 
 Davacı, avukat olarak davalının vekilliğini üstlendiğini, davalıya ait icra takipleri ile ceza davalarını takip ettiğini , haksız yere azledildiğini ileri sürerek 9.351,00 YTL vekalet ücretinin tahsilini istemiştir.
 
@@ -101,6 +111,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davacının tüm,
 
 ## Yargıtay 13. HD 2006/14693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842075800)
+
 Davacı,davalı ile düzenledikleri 12.10.2001 tarihli avukatlık ücret sözleşmesi gereğince davalının vekili olarak 150 adet icra takip dosyasını takip ettiğini, davalının sebep göstermeden ve haksız olarak 27.6.2002 tarihinde kendisini azlettiğini, ücretinin ödenmediğini, sözleşme gereği icra dosyalarından tahsil edilen paralardan yaptığı icra masraflarını mahsup ettiğini, fazlası saklı bakiye 7.576.00 YTL alacağının tahsiline karar verilmesini istemiştir.
 
 Davalı, davacının hiçbir zaman faaliyet raporu vermediğini, dosyaları yeterince takip etmediğini, azlin haklı olduğunu savunarak davanın reddini dilemiştir.
@@ -117,6 +129,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davacının sair temyiz it
 
 ## Yargıtay 13. HD 2006/11309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841161500)
+
 Davacı, dava dışı ...2.Organize sanayi bölgesinin kamulaştırma davasında, davalıyı vekil olarak temsil ettiğini, bilirkişi raporuna itirazı neticesi taşınmaz değerinin 213.150.000.000Tl olarak belirlendiğini bu aşamada dava dışı ...2. Organize sanayi bölgesinin kamulaştırmadan vazgeçtiğini, daha sonra taşınmazı bilirkişinin belirlediği bedelin %75 ine almaya karar verdiğini , davalının vekalet ücreti vermemek için kendisini haksız olarak azlettiğini, taşınmazı 159.862.500.000.Tl’ye sattığını ileri sürerek 15.986,00YTL’nin tahsilini istemiştir.
 
 Davalı,davanın reddini dilemiştir.
@@ -131,6 +145,8 @@ SONUÇ:Yukarıda açıklanan nedenlerden dolayı temyiz edilen hükmün davalı 
 
 ## Yargıtay 19. HD 2006/6798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890619800)
+
 Davacı vekili, İstanbul 2.İcra Müdürlüğünün 2001/19103 sayılı dosyasından düzenlenen sıra cetvelinin hatalı olduğunu, müvekkilinin alacağının vekalet ücretinden kaynaklandığını, Avukatlık Kanununun 166/2.maddesi uyarınca alacağın önceliği bulunduğunu ileri sürerek sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -140,6 +156,8 @@ Avukatlık Kanununu 166/2.maddesine göre avukat, sözleşme ile kararlaştırı
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2006/4986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841555800)
 
 Davacı, avukat olduğunu, dava dışı ortağı bulunduğu Şirketi ile ihtilafa düşen davalının kendisinden hukuki yardım talep ettiğini, sözleşme imzaladıklarını, hazırlık dosyasında vekilliğini üstlendiğini, bu arada kendisinin şirketin diğer ortağıyla anlaşıp hakkındaki şikayeti geri aldırdığını, avukatlık ücreti ödememek için kendisi haksız olarak azlettiğini, sözleşmeden doğan alacağının tahsili amacıyla davalıya karşı takip başlattığını, davalının takibe itiraz ettiğini ileri sürerek itirazın iptaline %40 tazminatın tahsiline karar verilmesini istemiştir.
 
@@ -156,6 +174,8 @@ Her ne kadar taraflar arasında düzenlenen 6.8.2003 tarihli sözleşmenin ikinc
 SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle tarafların diğer temyiz itirazlarının reddine, temyiz olunan kararın ikinci bentte belirtilen nedenle davacı yararına, üçüncü ve dördüncü bentte açıklanan nedenlerle de davalı yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2005/7292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16435000)
 
 Davacı, davalı Kurum tarafından tahakkuk ettirilen prim ve gecikme zammının iptaline, borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -202,6 +222,8 @@ Davalı / karşı davacı tarafın ceza koşulu talebi yönünden, taraflar aras
 başvurması ve dolayısıyla ... işçilere yasal hakları olarak yukarıda belirtilen ücretlerini ödemek için mahkeme kararıyla yükümlü olduğunda ...'in yasal faiz oranı üzerinden (ya da belirlenen başka bir faiz oranından) ... için mahkeme masrafları ve avukatlık ücretleri de dahil olmak üzere tüm masrafları tazmin edeceği, yukarıda belirtilen ...'nin rücu haklarını ...'in koşulsuz ve gayrikabili rücu olarak kabul edeceği düzenlenmiştir.Taraflar arasında imzalanan 01/01/2011 ve 01/01/2015 tarihli Hizmet Sözleşmesi'nin 7.6. maddesi ile ... tarafından çalışanlarına maaş ve ücretlerin ve/veya SGK primleri ve yetkili makamlara yapılması gereken tüm ilgili ücretlerin ödenmesi ile ilgili yükümlülüklerinin yerine getirilmemesi halinde Madde 7.3 ve 7.5'e atfen, ... kanuni ve gerçekleşen fiili ödeme tarihi süresi arasında geçen her gün için söz konusu ödemeler için öngörülen şekilde ...'e 100,00 TL para cezası uygulama hakkına sahip olacaktır.Türk Borçlar Kanununun 139. maddesine göre iki kişi, karşılıklı olarak bir miktar para veya özdeş diğer edimleri birbirine borçlu oldukları takdirde, her iki borç muaccel ise her biri alacağını borcuyla takas edebilir.
 
 ## İstanbul BAM 17. HD 2026/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202624500)
 
 Davalı vekili cevap dilekçesinde özetle; dava değeri düşük gösterildiğinden öncelikle eksik harç bedelinin ikmal ettirilmesi gerektiğini, davanın zamanaşımına uğradığını, itirazın iptalinin süresinde istenmediğini, davacı tarafça başlatılan icra takibinin İİK ve Yargıtay içtihatlarına aykırı olarak başlatıldığını, ödeme emrinde bulundurulması zorunlu unsurların eksik/yanlış olarak gösterildiğini, yargı yerinin caiz olup olmadığı, aynı konuda kesin hüküm bulunup bulunmadığı, davacının dava açmakta hukuki yararının bulunup bulunmadığı, kesin yetki kuralının bulunup bulunmadığı gibi hususlar, dava şartlarından olduğundan bu hususların da Mahkeme’ce resen araştırılması gerektiğini, arabuluculuk süreci tamamlamadan davanın açıldığını, davacı tarafın Büyükçekmece İcra Müdürlüğü...
 

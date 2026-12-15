@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150462800)
+
 Davacı vekili dava dilekçesinde; davalıların müvekkili kooperatifin eski yönetim ve denetim kurulu üyeleri olduklarını, davalıların ibra edilmemesi nedeniyle genel kurulda hesap tetkik komisyonu kurulması ve komisyonun usulsüzlük tespit etmesi halinde denetim kuruluna sorumluluk davası açması hususunda yetki verilmesine yönelik karar verildiğini, hesap tetkik komisyonunun davalıların kooperatifi zarara uğratan eylem ve işlemlerini ayrıntılı olarak tespit ettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 160.000,00 TL alacağın müştereken ve müteselsilen davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -34,6 +36,8 @@ Dosya kapsamından kooperatif genel kurullarında alınan ibranın hangi konuda 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141668700)
 
 Davalı vekili cevap dilekçesinde; davalı şirketin türü ve ticari unvanının değiştiğini, 27.11.2017 tarihli genel kurulu kararıyla ticari unvanının "Koru Sigorta A.Ş" olarak tescil edilerek 04.12.2017 tarihli ticaret sicil gazetesinde ilan edildiğini, 1163 sayılı Kanunda yönetim kurulu kararlarının iptaline dair bir hüküm yer almadığını, tek istisnasının ortaklıktan çıkarma kararları olduğunu, bu nedenle işbu davanın açılamayacağını, kooperatifin Anonim Şirkete dönüşüm süreci içerisinde tür değişikliğinin takvime uygun şekilde tamamlanmasını sağlamak amacıyla Hazine Müsteşarlığının görüşleri çerçevesinde kooperatif ara bilançosunun olumlu çıkmasına katkıda bulunulması için Koru Sigorta ortaklarına ihtiyari şekilde pay alım davetinde bulunulduğunu, bu davetin hem Koru Sigorta'nın internet sitesinde yayımlandığını ve buna ilişkin noter tespiti yaptırıldığını hem de her bir ortağa ayrı ayrı iadeli taahhütlü mektup gönderilmek suretiyle tek tek bilgilendirme sağlandığını, sürenin bu şekilde sınırlandırılmasının tür değişimine yönelik hazırlık ve süreçlerin sıhhati bakımından zorunlu olduğunu, bu nedenle 06.10.2017 tarihinden sonra yapılan başvuruların reddedildiğini, 06.10.2017
 tarihinin ise tüm ortaklar yönünden uygulandığını yani davacılara özel bir uygulama olmadığını beyanla asıl ve birleşen davaların reddini talep etmiştir.
@@ -57,6 +61,8 @@ Davacı ...’ın 30.10.2017 tarihinde, birleşen dava davacıları ... ve ...�
 
 ## Yargıtay 6. HD 2024/3597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109031700)
+
 Mahkemece, TKK 336. maddesi uyarınca kooperatif ortaklarının yönetim kurulu üyeleri ve taşınmazları satın alan kişilere karşı açtığı tazminat davasında verilen ilk kararda, davalı yöneticilerin taşınmazların satışını rayicin altında da olsa genel kurulca belirlenen birim fiyatın üzerinde ilanlar yaparak açıklık ve rekabet şartlarım sağlayarak gerçekleştirdikleri, Ankara 4.
 
 …
@@ -67,6 +73,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekili, davalılar ... veki
 
 ## Yargıtay 6. HD 2024/2577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085838900)
+
 İlk derece mahkemesince, kooperatif genel kurul kararının iptali davasında genel kurulun toplantı ve karar nisabında, gündem maddelerinin görüşülmesinde, kanuna ve ana sözleşmeye aykırılık bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -76,6 +84,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Gaziantep Bölge Adliye Mahkemesi 11.Hukuk Dairesi kararına ilişkin davacılar vekilinin tüm temyiz istemlerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095354400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin peşin paralı devirle D Blok 23 ve 30 no.lu dairelerin kooperatif üyeliğini devraldığını, davalı kooperatifin iflas ettiğini, müvekkilinin kooperatife karşı tüm yükümlülüklerini yerine getirdiğini ileri sürerek, dava konusu iki taşınmazın iflas masasından çıkartılarak müvekkili adına tesciline karar verilmesini talep etmiştir.
 
@@ -94,6 +104,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının, davalı müflis koopera
 Bölge Adliye Mahkemesince yapılan değerlendirmeye yönelik sonucu itibarıyla doğru olan kararın gerekçesinin re'sen DEĞİŞTİRİLEREK VE DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085229500)
 
 Davacı vekili; müvekkilinin davalı kooperatiften konut satın almak için davalılar ile anlaştığını ve gerekli ödemeleri yaptığını, buna ilişkin ödeme makbuzlarının elinde olduğunu, ancak kendisine verileceği kararlaştırılan dairenin verilmediğini, müvekkilinin mağdur olduğunu ileri sürerek öncelikle 120 m² alanlı konutun müvekkili adına tesciline, bu mümkün olmadığı taktirde dairenin rayiç değerinde bedelin tahsiline ve verileceği belirtilen daireye yapmış olduğu masrafların tahsiline karar verilmesini talep etmiş, davacı vekili 07/11/2019 tarihli talep artırım dilekçesi ile, terditli taleplerinden belirsiz alacak niteliğindeki tazminat talebini 168.000,00-TL'ye yükseltmiştir.
 
@@ -114,6 +126,8 @@ Yukarıdaki açıklamalar doğrultusunda, Bölge Adliye Mahkemesince davalı ...
 Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/2476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914622500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleştirilen davaların kısmen kabul, kısmen reddine karar verilmiştir.
 
@@ -140,6 +154,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 6. HD 2023/2145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936844400) ⚠ Bedesten künyesindeki karar tarihi (31.05.2023) metindeki hüküm tarihiyle (01.06.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın yönetim kurulu kararının iptali istemi yönünden açılmamış sayılmasına, tapu iptal ve tescil talebinin reddine, birleşen davanın bir kısım davalılar yönüden reddine, bir kısmı yönünden kabulüne karar verilmiştir.
 
 …
@@ -161,6 +177,8 @@ Temyiz olunan Mahkeme kararının asıl ve birleşen davalarda davacı yararına
 
 ## Yargıtay 6. HD 2022/1786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767907300)
+
 İlk Derece Mahkemesince; davacının üyeliği, iflasın açıldığı tarihte devam ettiğinden; iflasın açıldığı tarih itibari ile kooperatif üyesi olan davacı alacağının muaccel olmadığı gerekçesiyle davanın reddine karar verilmiştir. Karara karşı davacı vekilince istinaf kanun yoluna başvurulması üzerine, Kayseri Bölge Adliye Mahkemesi 6.
 
 …
@@ -168,6 +186,8 @@ Temyiz olunan Mahkeme kararının asıl ve birleşen davalarda davacı yararına
 Kooperatif üyesinin alacağı 1163 sayılı yasanın 98. maddesi yollamasıyla 6102 sayılı TTK'un 379 ve 480/3 maddeleri kapsamında bir alacak olup, iflas masasına kaydı mümkün alacaklardan değildir. Zira ortakların payları için ödediği aidatlar ortaklığın sermayesini oluşturur. Sermaye payı ise ortaklığa verilmiş bir borç olmadığından ortaklığın iflası halinde ortaklar kural olarak iflas alacaklısı olamazlar. Davacının davasının bu nedenle reddi gerekirken yazılı gerekçe ile reddine karar verilmesi doğru görülmemiş, ancak sonucu itibariyle doğru olan kararın gerekçesi değiştirilmek suretiyle onanmasına karar verilmiştir.
 
 ## Yargıtay 15. HD 2021/2671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671290100)
 
 Davacılar vekili, müvekkillerinin davalı kooperatife üye olduklarını, davalı kooperatif adına kayıtlı olan 21 ve 22 numaralı taşınmazların üzerinde SGK’nın haczinin olduğunu ileri sürerek, haczin kaldırılarak tapu iptali ve tescilini olmaz ise taşınmazların rayiç bedellerinin belirlenerek avans faizi ile ödenmesini talep ve dava etmiştir.
 
@@ -183,6 +203,8 @@ SGK borcu aynı zamanda kooperatif üyelerinin de borcu olduğu için üyeler ta
 SONUÇ: Yukarıda açıklanan nedenlerle davacı ... ve davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/4304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624667400)
 
 Davacı vekili, davalı kooperatife üye olan müvekkilinin toplam 30.372,00 TL ödeme yaptığını, üye olurken kendisine verilmesi taahhüt edilen 2 no.lu dairenin teslim edilmediğini, inşaatların tamamlanma ihtimali bulunmadığını, üyelerden toplanan paraların nereye harcandığının belirsiz olduğunu, bu nedenle ödenen paralardan, kooperatif yöneticisi olan diğer davalıların da sorumlu olduklarını ileri sürerek, 30.372,00 TL’nin davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -204,6 +226,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar ... ve ... vekili ile daval
 
 ## Yargıtay 23. HD 2020/3593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614557000)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyelerinden olduğunu, 14/06/2015 tarihinde yapılan genel kurul toplantısında tutanağın 7. sırasında karara bağlanan ibra edilmeyen yönetim kurulu üyeleri için tazminat davası açılmasının gündemde yer almamasına rağmen genel kurulda oylanarak oy çokluğuyla tazminat davası açılmasına karar verildiğini, yine bilançonun oylanmasının gündemde olmamasına rağmen oy çokluğu ile oylanarak reddedildiğini, genel kurul tutanağının 9,11,12 ve 17.maddelerinde de alınan kararların gündemde olmadığı halde, görüşülerek oy çokluğu ile kabul edildiğini, alınan kararların yasaya ana sözleşmeye ve iyi niyet kurallarına aykırı olduğunu ileri sürerek, genel kurulda alınan bu kararların iptalini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -216,6 +240,8 @@ Hukuk Dairesi tarafından gündeminin 7.maddesinde kooperatif yönetim ve deneti
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2020/2529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589027000)
 
 Davacı vekili, müvekkili kooperatifin önceki dönemdeki yönetim ve denetim kurulu üyesi olan davalıların kooperatif kasasında yeterli para bulunmasına rağmen vergi ve prim borçlarını ödemeyerek kooperatifin faiz ödemesine neden olduklarını, yükleniciye ödeme yapılmaması gerekirken ödeme yaptıklarını ileri sürerek, vergi ve prim borç faizleri nedeniyle 35.000,00 TL zararın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -232,6 +258,8 @@ Kooperatifler kanunu 62.maddesine göre; Yönetim Kurulu, kooperatif işlerinin 
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/2234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590762700)
 
 Davacılar vekili davalı kooperatifin üyesi olduklarını, kooperatif genel kurulunda alınan karar gereği üyelere 2. sıra hakkının tanınmasına karar verildiğini, müvekkillerine sıra geldiğinde yeni bir karar alınıp bu hakkın kullanılmasına engel olunduğunu, haksız genel kurulu kararının iptali için başvurulan mahkemede davanın kabulüne karar verildiğini, müvekkillerinin 2. sıra hakkının kullandırılmaması nedeniyle kazanç kaybı oluştuğunu bu durumdan yönetim kurulu üyelerininde sorumlu olduğunu ileri sürerek, her bir müvekkil için 7.000,00 TL’nin 4.000,00 TL’sinin Temmuz 2008’den, 3.000,00 TL’nin ise 1998 yılından bu yana ve ait olduğu dönemlere ilişkin faiziyle birlikte olmak üzere toplam 70.000,00 TL’nin davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 

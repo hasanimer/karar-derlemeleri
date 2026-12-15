@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2013/9119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549602500)
+
 Dava, itirazın kaldırılması ve tahliye istemine ilişkindir.
 
 …
@@ -31,6 +33,8 @@ Taraflar arasında 01.07.2009 başlangıç tarihli ve bir yıl süreli kira söz
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalılardan kiracı ... hakkındaki kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2013/8953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549591900)
 
 Dava, ödenmeyen kira bedellerinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ve istemine ilişkindir.
 
@@ -43,6 +47,8 @@ Davacı ile davalı kiracı şirket arasında 1.7.2006 başlangıç tarihli ve 2
 SONUÇ;Yukarıda 2 nolu bentde yazılı nedenlerle hükmün kefil yönünden BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/8928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550658100)
 
 Dava kira bedeli, aidat borcu, elektrik ve doğalgaz fatura bedellerinden kaynaklanan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -66,6 +72,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2013/5915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404507400)
+
 Dava, itirazın kaldırılması ve tahliye istemine ilişkindir.
 
 …
@@ -81,6 +89,8 @@ Ne var ki, davacının dayandığı 1.1.2009 tarihli ek kira sözleşmesinin 4.m
 SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/45 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/241389600)
 
 Dava, kira alacağının tahsiline yönelik icra takibine yapılan itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
@@ -102,9 +112,13 @@ SONUÇ: Yukarıda 1 ve 2 No’lu bentte yazılı nedenlerle davalıların temyiz
 
 ## Yargıtay 6. HD 2012/17611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/268873300)
+
 Davalı kiralayan ile davadışı kiracı...arasında düzenlenen 15.8.2008 başlangıç tarihli ve bir yıl süreli kira sözleşmesini davacı müteselsil kefil sıfatıyla imzalamıştır. 15.8.2009 tarihli ve bir yıl süreli sözleşme ile kira yenilenmiş. Bu ikinci sözleşmede ise davacının kefil sıfatı bulunmamaktadır. Ancak, ilk sözleşmede kira akdi uzadığı müddetçe kefil sıfatının uzayacağı hükmüne yer verilmiştir. 818 Sayılı Borçlar Kanununun 484. maddesi uyarınca, 15.8.2008 başlangıç tarihli sözleşme bir yıllık olup, kefilin sorumluluğu bir yıl ile sınırlıdır. Sözleşmede uzayan dönemde kefilin sorumlu olacağı hükmü gayri muayyen olduğundan sonraki dönemde kefilin sorumluluğundan sözedilemez. Ne varki 15.8.2009 tarihli sözleşme öncekinin devamı niteliğinde olup, geçersiz olsa da ilk sözleşme hükmüne göre sonraki dönemlerde kefilin sorumlu olacağı hükmünün varlığı karşısında; davalı alacaklının, kefilin sorumlu olmadığı döneme ilişkin alacağı takibe konu etmesinde haksız olsa da kötüniyetli olduğundan söz edilemez. Bu takibin yanılgı sonucu yapıldığının kabulü gerekir.
 
 ## Yargıtay 6. HD 2012/17372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049685100)
 
 Dava, ödenmeyen kira bedellerinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ve tahliye istemine ilişkindir.
 
@@ -118,6 +132,8 @@ Bu nedenle davalı kefilin 1.1.2010-1.1.2011 kira dönemi dışında kalan kira 
 SONUÇ;Yukarıda 2 ve 3 nolu bentlerde yazılı nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/14713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054527000)
 
 Dava, kira alacağının tahsili istemine ilişkindir.
 
@@ -133,6 +149,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2012/12986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055017000)
+
 Dava, kira alacağının tahsili için yapılan icra takibine vaki itirazın kaldırılması, icra tazminatı ve tahliye istemine ilişkindir.
 
 …
@@ -144,6 +162,8 @@ Anılan yasa hükmünde, sözleşme ile kararlaştırılacak yıllık temerrüt 
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... yönünden kararın tahliyeye ilişkin kısmının ONANMASINA …
 
 ## Yargıtay 6. HD 2012/11161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056025400)
 
 Dava, kira bedelinin tahsili için başlatılan icra takibine yapılan itirazın iptali ve kiralananın tahliyesine ilişkindir.
 
@@ -157,6 +177,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2012/11038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056031800)
+
 Davacı dava dilekçesinde davalının kendisine ait taşınmazda kiracı iken icra takibi yapıldıktan sonra taşınmazı tahliye ettiklerini,ödenmeyen kira bedellerinin tahsili için icra takibi yaptığını davalılar takibe haksız olarak itiraz ettiğini,ödemeye ilişkin bir belge sunmadıklarını belirterek itirazın kaldırılması ve icra inkar tazminatı verilmesini istemiştir.Davalılar vekili ise, alacağın likit olmadığını,müvekkillerin borcu olduğunu kabul etmemekle birlikte talep edilen alacağın hangi aylara ilişkin olduğunun dilekçesinde anlaşılmadığını,belirterek davanın reddi ile %40 icra inkar tazminatı verilmesini istemiştir.
 
 Takibe dayanak yapılan ve hükme esas alınan 15.7.2009 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda bur uyuşmazlık bulunmamaktadır. Sözleşmeyi kiracı olarak... müşterek müteselsil kefil olarak da... ve ... imzalamıştır. Davacı bu sözleşmeye dayanarak kiracı ve kefiller hakkında 3.8.2011 tarihli icra takibi ile 7.421.89 TL kira bedeli ve faiz istemiştir.Ödeme emrinin tebliği üzerine kiracı ve kefil ... yasal süresinde borcun tamamına itiraz etmişlerdir. Taşınmazın takibe başladıktan sonra tahliye edildiği davacının kabulündedir. Takibe konu alacağın hangi aylar kira bedeli olduğu dosya kapsamından anlaşılamamaktadır. Bu konuda gerek takip talebinde gerekse dava dilekçesinde davacı beyanı bulunmamaktadır.O nedenle davacıya takibe konu aylar kirasının hangi aylar olduğunun açıklattırılması ve BK.484 maddesi uyarınca kefilin sözleşme süresince doğan ve uzayan dönemde de sözleşmede belirtilen limitle sınırlı kira borcundan sorumlu olacağı nazara alınarak sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
@@ -164,6 +186,8 @@ Takibe dayanak yapılan ve hükme esas alınan 15.7.2009 başlangıç tarihli ve
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/10447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054552500)
 
 Dava, kira alacağının tahsili amacıyla, kefil aleyhine yapılan takibe, davalı kefilin itiraz etmesi üzerine itirazın iptaline ilişkindir.
 
@@ -180,6 +204,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2012/2304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054193100)
+
 Davacı vekili,dava dilekçesinde, davalının 25.9.2004 tarihli kira sözleşmesinde müteselsil kefil ve müşterek borçlu olduğunu, aylık kira parasının 2800 USD olup özel şartlar 12. maddesine göre muaccel hale gelen 5.3.2006 ila 5.9.2006 arası aylar kira parasının ödenmediğini ve yapılan takibe haksız itiraz edildiğini ileri sürerek itirazın iptalini istemiştir. Davalı, kefaletin bir yıl ile sınırlı olduğunu uzayan dönemden sorumlu olmadığını daha önceki aylara ait takip nedeniyle açmış olduğu menfi tespit davasında verilen kesin hüküm ile de uzayan dönemden sorumlu olmayacağının tespit edildiğini belirterek davanın reddini savunmuştur.
 
 …
@@ -192,6 +218,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 6. HD 2012/1454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576348500)
+
 3-)Davalılardan kefil ...'nun temyiz itirazlarına gelince; Yukarıda belirtildiği gibi karara esas alınan 15.06.2005 başlangıç 31.12.2008 bitiş tarihli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Taraflar arasında düzenlenen sözleşmeyi davalı ... adi kefil sıfatıyla imzalamıştır. Adi kefil için uyuşmazlığın Borçlar Kanununun kefalet hükümlerini düzenleyen 486.maddesine göre çözümlenmesi gerekir. Bu madde hükmüne göre adi kefilin borçtan sorumlu tutulabilmesi " kefalet akdinden sonra borçlunun iflas etmesi veya hakkında takibat icra olunup da alacaklının hatası olmaksızın semeresiz kalması yahut borçlu aleyhinde Türkiye'de takibat icrasının imkansız hale gelmesi" koşuluna bağlanmıştır. Olayımızda bu koşullardan hiçbiri gerçekleşmediğine göre asıl borçluya gidilmeden adi kefil hakkında takip yapılamaz.
 
 Mahkemece bu yasa hükmü gözardı edilerek kefil hakkında itirazın kaldırılmasına ve takibin devamına karar verilmesi doğru olmadığı gibi, kabule göre de, 15.06.2005 başlangıç 31.12.2008 bitiş tarihli kira sözleşmesi 01.01.2009 tarihinden itibaren 6570 Sayılı Kanunun 11.maddesi uyarınca yenilenmiştir. Uzayan dönem için kefilin sorumluluğunun devam edebilmesi için sözleşmede açıkça kararlaştırılmış olması ve kefilin sorumlu olacağı süre ve miktarın da belirlenmesi gerekir. Borçlar Kanununun 484.maddesi uyarınca sözleşmede böyle bir düzenleme olmadığından adi kefil olan davalı ...'nun kira bedelinden sorumlu tutulması doğru değildir. Kefille ilgili istemin reddi gerekirken kabul kararı verilmesi doğru değildir.
@@ -201,6 +229,8 @@ Mahkemece bu yasa hükmü gözardı edilerek kefil hakkında itirazın kaldırı
 SONUÇ:Yukarıda 1.nolu bentte yazılı nedenle hükmün tahliyeye ilişkin kısmının ONANMASINA …
 
 ## Yargıtay 6. HD 2012/1327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570956200)
 
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ve %40 icra tazminatı istemine ilişkindir.
 
@@ -213,6 +243,8 @@ Olayımızda da, kefaletin uzayan dönem için devam edeceği belirtilmiş ise d
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/11654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070408600)
 
 Dava, kiracı ve müteselsil kefil hakkında yapılan icra takibine vaki itiraz üzerine, itirazın kaldırılması, tahliye ve %40 tazminat istemine ilişkindir.
 
@@ -228,6 +260,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/10151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060769500)
+
 Davalı kiracının tahliyeye yönelik temyiz itirazlarına gelince; davacı alacaklı tarafından kiracı borçlu hakkında ödenmeyen 2010 yılı Ağustos, Eylül, Ekim ve Kasım ayı kira bedelleri toplamı 16.000.-TL'nin tahsili için 8.11.2010 tarihinde icra takibi yapmış, ihtarlı ödeme emri davalı kiracıya 23.11.2010 tarihinde tebliğ edilmiştir. İhtarlı ödeme emrinde borcun ödenmesi için otuz günlük ödeme süresi verilmiştir. İİK.nun 269/1.maddesinin göndermesiyle uygulanması gereken Borçlar Kanununun 260.maddesindeki otuz günlük süre beklenmeden 8.12.2010 tarihinde tahliye isteminde bulunmuştur. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken, yazılı şekilde tahliye kararı verilmesi doğru değildir.
 
 Davalı kefilin alacağa yönelik temyiz itirazlarına gelince; takibe dayanak yapılan ve karara esas alınan 1.4.2007 başlangıç tarihli ve 25 ay süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmeyi davalı ... müteselsil kefil sıfatıyla imzalamıştır. Davacı alacaklı icra takibinde ödenmeyen 2010 yılı Ağustos, Eylül, Ekim ve Kasım ayları kira paralarından müteselsil kefil olması nedeniyle davalı kefilin de sorumlu olduğunu belirterek yaptığı takibe davalı kefilin de itirazının kaldırılmasını talep etmiştir. Yargıtay Hukuk Genel Kurulu'nun 22.3.2006 gün ve 2006/6-78 Esas, 2006/88 Karar sayılı kararında kabul edildiği üzere Borçlar Kanununun 484.maddesi uyarınca yazılı şekilde düzenlenmiş, süresi ve ödenecek kira paralarının miktarı açıkca gösterilmiş bir kira sözleşmesini kiracının kefili sıfatıyla imzalayan kişi sözleşmede gösterilen kira süresi boyunca kiracının ödemekle yükümlü bulunduğu kira paralarından kefil sıfatıyla kiralayana karşı sorumludur. Zira böyle bir durumda kefilin sorumluluğu süre ve miktar itibariyle sınırlıdır.
@@ -239,6 +273,8 @@ SONUÇ:Yukarıda 1 nolu bentte yazılı nedenlerle kararın alacağa ilişkin k�
 
 ## Yargıtay 6. HD 2011/10137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060752200)
+
 Dava, kira parasının tahsiline yönelik icra takibine yapılan itirazın kaldırılması, kiralananın tahliyesi ve icra inkar tazminatının tahsiline ilişkindir.
 
 …
@@ -249,6 +285,8 @@ Ne kadar uzayacağı belirsiz bir kira süresinde ilişkin olan ve kefili sını
 SONUÇ: Yukarda ( 1 ) No’lu bentte yazılı nedenlerle kararın borçlu kiracı ... hakkındaki kısmının ONANMASINA …
 
 ## Yargıtay 6. HD 2011/7064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057914900)
 
 Dava itirazın kaldırılması, tahliye ve icra tazminatı istemine ilişkindir.
 

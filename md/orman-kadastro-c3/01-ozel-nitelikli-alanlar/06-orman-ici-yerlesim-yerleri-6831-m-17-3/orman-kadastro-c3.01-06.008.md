@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2010/13544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832099600)
+
 Davacı gerçek kişi,...Köyü 327 sayılı parselin kendi mülkiyetinde olduğu halde, Orman Yönetimince Telsim A.Ş.'ne kiraya verileceğinden bahisle 26 adet ağacın işaretlendiğini bildirerek elatmanın önlenmesini istemiş, davalı-karşı davacı ... Yönetimi ise, taşınmazın bir bölümünün orman sayılan yerlerden olması nedeniyle tapu kaydının iptalini ve elatmanın önlenmesini istemiştir. Mahkemece, taşınmazın 11/01/2010 tarihli krokide (A4) ile işaretli 2087.79 m2 bölümün orman olduğu belirlenerek bu bölümün tapusunun iptaline, orman niteliğiyle Hazine adına tapuya tesciline, taşınmazın tapulu olması nedeniyle Orman Yönetiminin elatmanın önlenmesi istemli davasının reddine, kişinin elatmanın önlenmesi davasının kabulüne karar verilmiş, hüküm ... ve Orman Yönetimi tarafından temyiz edilmiştir.
 
 …
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; ... ve Orman Yönetiminin hükme yöne
 
 ## Yargıtay 20. HD 2010/11718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823396700)
+
 Belediyesi görevlileri ile Büyükşehir Belediyesi görevlileri hakkında soruşturma yapmak üzere görevlendirildiğini, ...hakkına soruşturma sonunda düzenlenen fezlekenin, 08.11.1993 gün ve 17/36 sayı ile merciye sunulduğu, Yerleşim Planları ve Avan projelerinin 12.04.1988 ve 20.03.1988 tarihlerinde Büyükşehir belediyesince onandığı, ... Çevre Düzeni ...
 
 …
@@ -44,6 +48,8 @@ Belediyesi görevlileri ile Büyükşehir Belediyesi görevlileri hakkında soru
 Yukarıda açıklanan nedenlerle; Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2010/8543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769249100)
 
 Davacı, 14.06.1993 tarihli Orman Bakanlığı oluru ile kendilerine tahsis edilen sahada yaptıkları turistik tesis için arazi tahsis bedeli ve gayri safi gelirin %2'si oranında kira payı ödediklerini, ancak idarenin kendilerinden taahhütname hükümlerine aykırı olarak eksik ödeme yapıldığı iddiasıyla 100.606,085 TL arazi tahsis bedeli istediğini ileri sürerek idareye borçlarının olmadığının tespiti ile ayrıca yasal dayanağı olmadığı halde otelin 3.kişilere kiraya verilmesi nedeniyle kiracıdan alınan bedel üzerinden de %2 pay aldıklarını ileri sürerek, fazla tahsil edilen bedellerin de istirdadını talep etmiştir.
 
@@ -61,6 +67,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2010/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819203600)
+
 Davacı ... Yönetimi, 19.02.2008 tarihli dilekçesiyle ... Köyü 522 (114 ada 13) sayılı parselin öncesinin kısmen orman sayılan yerlerden olduğunu ve kısmen kesinleşmiş orman kadastrosu sınırları içindeki devlet ormanı olduğunu, devlet ormanlarının kazandırıcı zamanaşımı zilyetliği yoluyla edinilemeyeceğini, davalılar adına olan tapu kayıtlarının iptalini ve taşınmazın orman niteliğiyle Hazine adına tapuya tescilini, davalıların elatmalarının önlenmesini ve ... yararına tesis edilen irtifak hakkının silinmesini istemiştir.
 
 …
@@ -70,9 +78,13 @@ Bu sebeple; hüküm fıkrasının birinci bendin üçüncü paragrafında yer al
 
 ## Yargıtay 20. HD 2009/19426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899084300)
+
 Sadece 6831 Sayılı Yasanın 17/3. maddesinde Orman Yönetimi tarafından yapılacak idari işlem ile irtifak ... kurulabileceği hükme bağlanmıştır. Mahkemece orman olduğu kabul edilen çekişmeli taşınmaz üzerinde davalı ... lehine şerh verilmesi doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür.
 
 ## Yargıtay 20. HD 2009/14172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894722100)
 
 6831 Sayılı Yasanın (Değişik : 05.11.2003 - 4999/2. md.) 1. maddesinin (H) bendinde, (Orman sınırları içinde veya bitişiğinde tapulu, orman sınırları dışında ise her türlü tasarruf belgeleri ile özel mülkiyette bulunan ve muhitin hususiyetlerine göre yetişmiş veya yetiştirilecek olan (İptal sözcük: An. Mah. nin 17/3/2004 tarih ve 2003/100 E., 2004/33 K. sayılı Kararı ile) (...) fıstık çamlıkları ve palamut meşelikleri dahil olmak üzere her nevi meyveli ağaç ve ağaççıklar;) ORMAN SAYILMAZ denmekte; yine, 4785 Sayılı Yasanın 2. maddesinin (B) bendinde sahipli fıstık çamı, palamut meşesi ve aşısız kestane ormanları devletleştirme kapsamı dışında bırakılmış ise de; somut olayda, davalı gerçek kişilere ait 4785 Sayılı Yasanın yürürlüğünden önce oluşmuş bir tapu kaydı bulunmamaktadır.
 Ayrıca, dava konusu parsele komşu ve üzerindeki bitki örtüsü bakımından çekişmeli taşınmaz ile aynı özellik gösteren 149 parsel hakkında Orman Yönetimi ve gerçek kişiler arasında görülen Bergama Asliye Hukuk Mahkemesinin 1962/915 Esas sayılı davası sırasında uygulanan mart 1291 tarih 139 sayılı tapu kaydının hem 149 hem de 150 parseli içine aldığı, 149 parselin 206 000 m2 olan tespit yüzölçümünün 50 dekarının devlet ormanı olmadığı, geri kalanın da devlet ormanı olduğuna karar verildiği, 149 parselin devlet ormanı olduğuna karar verilen bölümün de daha sonra yörede yapılan orman kadastrosunda yellitepe devlet ormanı içine alındığı, gözönüne alındığında, 1950 parselin de eylemli olarak devlet ormanı ağaç türleri ile kaplı bölümünün, o davanın görüldüğü tarihte dahi özel mülke konu olamayan devlet ormanı niteliğindeki yerlerden olduğunu göstermektedir.
@@ -82,6 +94,8 @@ Ayrıca, dava konusu parsele komşu ve üzerindeki bitki örtüsü bakımından 
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2009/4768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837640300)
 
 Davalılar davanın reddini dilemişlerdir.
 
@@ -97,9 +111,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan hük
 
 ## Yargıtay 20. HD 2009/4455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895874000)
+
 SONUÇ: Değinilen eksiklik giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 17/3/2009 günü oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2008/5837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900736200)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 22.06.2006 gün ve 7020-9078 sayılı bozma kararında özetle: "Çekişmeli taşınmaz üzerinde davalı ... İnşaat Şirketi tarafından ... Barajı Şantiye tesisleri kurulmuş olup, ilgili şirkete Konya Orman Bölge Müdürlüğünce 28.08.2007 tarih 77 nolu yazısı ile 12000 m2'lik alanda bedeli karşılığında 6831 Sayılı Yasanın 17/3. maddesi gereğince şantiye kurulması izninin verildiği anlaşılmaktadır. Yargılama sırasında davalı şirketin yetki itirazında bulunması üzerine ... İlçesi, ... Köyü ile ... İlçesi ... Köyüne ilişkin sınır tutanakları ... Kaymakamlığının 10.12.2003 tarihli yazısı ile dosyaya getirtildiği halde, taşınmazın ... ya da ... Köyü idari sınırları içinde kalıp kalmadığı araştırılmamıştır. H.Y.U.Y.nın 13. maddesine göre taşınmazın aynına ilişkin davalarda yetkili mahkeme taşınmazın bulunduğu yer mahkemesi olup yetki kamu düzenine ilişkindir. Hakim yetki hususunu resen gözönüne almalı, daha sonra işin esasının incelenmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu Mersin İli, ... İlçesi ...
 Köyü, ... mevkiinde bulunan taşınmazın fen bilirkişiler tarafından düzenlenen 19.01.2006 tarihli rapor ve krokide (A) harfi ile gösterilen kırmızı taralı 45534,33 m2 yüzölçümündeki bölümünün tarla vasfıyla 40 pay kabul edilerek dosyadaki veraset ilamı doğrultusunda hisseleri oranında davacılar adlarına tapuya kayıt ve tesciline, bu bölüme davalıların elatmasının önlenmesine, (B) bölümü yönünden tescil ve elatmanın önlenmesi talebinin reddine, fenci bilirkişilerin rapor ve krokisinin ilamın eki sayılmasına karar verilmiş, hüküm davalılar Orman Yönetimi ve Hazine vekili tarafından temyiz edilmiştir.
@@ -110,6 +128,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalılar Orman Yönetimi ve Hazineni
 
 ## Yargıtay 20. HD 2008/4747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894610400)
+
 Mahallesi 290 ada 18 parselin ifrazından oluşan 3264 ada 2 parsel 20/37 payla ..., 17/37 payla ... adına kayıtlı olup, Hazine tarafından ... aleyhine Gebze 1. Asliye Hukuk Mahkemesinde açılan dava sonunda 03.03.1999 tarih 902-182 sayılı kararla davanın kabulüne karar verildiği, kararın davalı tarafça temyizi üzerine Yargıtay 1.
 
 …
@@ -117,6 +137,8 @@ Mahallesi 290 ada 18 parselin ifrazından oluşan 3264 ada 2 parsel 20/37 payla 
 iken 1997 yılında ifrazı ve satışlarla gerçek kişiler adına tapu kaydı oluştuğu, çekişmeli taşınmazın 1944 yılında kesinleşen orman kadastro sınırları içinde kaldığı, öncesi orman olan yerde tapu oluşturulmasının (parsel hakkında hukuken geçerli bir makiye ayırma işlemi bulunmadığından) Hukuk Genel Kurulunun 19.02.2003 gün ve 2003/20-102-90 sayılı kararında belirtildiği gibi yolsuz tescil niteliğinde olduğu, malikine mülkiyet ... kazandırmayacağı ve Hazine tarafından bir süreye bağlı olmaksızın her zaman tapunun iptalinin istenebileceği, Orman İdaresince geçersiz olan makiye ayırma işlemine değer verilmeyerek taşınmazın 1994 yılında 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına orman rejimi dışına çıkartıldığı, kaldı ki yukarıda açıklandığı gibi somut olayda 22.03.1996 gün 1993/5-1 sayılı içtihadı Birleştirme Kararında sözü edilen anlamda özel yasalara göre oluşturulan bir tapu kaydının da bulunmadığı, tapunun belediye satışıyla gerçek kişilere geçtiği, bu nedenlerle davacıların davasının kabulü ile 2/B sahası olarak tesciline karar verilmesinde isabetsizlik bulunmadığı anlaşıldığına göre davalıların temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2006/17504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908366600)
 
 Mah. nin 17/3/2004 tarih ve 2003/100 E., 2004/33 K. sayılı Kararı ile) (...) fıstık çamlıkları ve ... meşelikleri dahil olmak üzere her nevi meyveli ağaç ve ağaççıklar;” orman sayılmayan yer olarak belirlendiği, çekişmeli taşınmazın gerek 1953 yılında çekilen ... fotoğraflarından yararlanılarak üretilen memleket haritasındaki görünümü, gerekse keşifte çekilen fotoğraflarına ve üzerinde bulunan ... ağaçlarına göre, tam kapalılık oluşturmasa da, dağınık veya yer yer küme ve sıra halinde ... ağaçları ile kaplı olduğu, davacı gerçek kişilerin tapu kaydı yada tasarruf belgeleri(vergi kaydı gibi) bulunmadığına göre, orman sayılan yerlerden olduğunun kabulünün zorunlu olduğu, taşınmazın ... amaçlı kullanılması, yada iskan amaçlı kullanılmasının bu niteliğini değiştirmeyeceği, bu nedenlerle davaların reddine ve çekişmeli parselin orman niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmesi) gereğine değinilmiştir.
 Mahkemece, bozma kararına uyulduktan sonra, gerçek kişilerin davaların REDDİNE, katılan Hazinenin davasının kabulüne çekişmeli parselin tesbitteki gibi orman niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm Hazine ve davacılar ... ... ile ... ... tarafından temyiz edilmiştir.
@@ -126,6 +148,8 @@ Mahkemece, bozma kararına uyulduktan sonra, gerçek kişilerin davaların REDD�
 birlikte davalı sıfatı bulunduğu, her ne kadar Hazine katılan sıfatıyla gösterilip davasının kabulüne denmişe de bu yanlışlığın sonuca etkili olmadığı, ... ile Hazine ayrı ayrı kendilerini vekille temsil ettirdikleri, gerçek kişilerin davaları red edildiği halde, davalı yönetimler yararına ayrı ayrı vekalet ücretine hükmedilmesi gerekirken tek bir vekalet ücretine karar verilmesi doğru değilse de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasının 6 numaralı bendinin üçüncü satırındaki “tayin edilen” tümcelerinden sonra gelen “taktir ve tayin edilen 350,00. YTL vekalet ücretinin davacılar ve müdahil davacı ... ...den tahsili ile davacı Maliye Hazinesi ile Orman İdaresine verilmesine,” tümcelerinin kaldırılarak, bunun yerine; “... ve Hazine için ayrı ayrı taktir edilen 400.00.- YTL şer Avukatlık ücretlerinin davacılar ve müdahil davacı ... Sertelliden tahsili ile kendilerini Avukatla temsil ettiren Maliye Hazinesi ile Orman İdaresine verilmesine,” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA …
 
 ## Yargıtay 20. HD 2006/15546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927040700)
 
 Davacı Hazine, 27.06.2005 tarihli dava dilekçesiyle ... Köyü (Mahallesi) 8354 ada 7 parsel sayılı taşınmazın, 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisindeyken, 1988 yılında 3302 sayılı yasanın 2/B madde uygulaması ile Hazine adına orman sınırları dışına çıkartıldığı iddiasıyla, tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne, çekişmeli taşınmazın tapu kaydının iptali ile Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı gerçek kişi ve ...
 
@@ -139,6 +163,8 @@ Yukarıda açıklanan gerekçelerle ve H.G.K.’nın 21.02.1990 ... ve 1989/1-70
 
 ## İzmir BAM 14. HD 2026/273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195487400)
+
 A.Ş’ce alınan iznin iptal edilerek Orman kanununun 17/3 maddesi kapsamında 14.08.2013 tarih, 18723 sayılı talimat yazımızda belirtilen prosedür izlenmek suretiyle güncel alan için izin müracaatında bulunulması ve Orman Kanunu’nun 17/3 ve 18. Maddelerinin Uygulama Yönetmeliği çerçevesinde değerlendirilerek belirlenecek ilk yıl izin irtifak bedellerinin ...
 
 …
@@ -146,6 +172,8 @@ A.Ş’ce alınan iznin iptal edilerek Orman kanununun 17/3 maddesi kapsamında 
 İzmir 7. Asliye Ticaret Mahkemesi'nin 12.01.2023 tarih ve 2021/246 Esas, 2023/21 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davalı vekilinin istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184825100)
 
 Maddesi:
 " İşbu sözleşme, yüklenicinin sözleşmenin imzasından itibaren en geç 45 günlük ön taahhüt süresi içerisinde; kooperatifin İmar Barışı kapsamında sözleşme tarihinden önce ödemiş olduğu ve halen ...Bankası’nca bloke/mahsup edilmiş olan 2.794.462,22-TL’sını kooperatife geri ödemesi, ödenmesi lazım gelen bakiye İmar Barışı başvuru ücreti ve gecikme faizlerinin tamamını ilgili yerlere ödemesi, yapı kayıt belgelerini alarak kooperatife teslim etmesi, kooperatifin ...Bankası’na olan borcunun ödeme tarihinde hesaplanacak güncel tutarının tamamını alacaklı bankaya ödemesi şeklindeki taahhütlerine ilişkin hüküm ve sonuçları, bu taahhütlerini belirlenen 45 günlük sürede yerine getirmesi karşılığında; boş ve halen Orman Genel Müdürlüğü ve kooperatif arasında derdest ve istinaf incelemesinde olan İstanbul 19.Asliye Hukuk Mahkemesi’nin 2010/121 esas ve 2017/357 karar sayılı davasında ifraza konu edilen bölümünde kalan C4-D1-E3-D2-D7 blokların yüklenicinin kooperatife üye olarak kaydının yapılması suretiyle yükleniciye devrinin sağlanmasınailişkin kooperatif taahhüdünün hüküm ve sonuçları ve yüklenici tarafından kooperatif tapusu üzerinde mevcut “özel orman şerhinin”, sözleşmenin imzasından
@@ -156,6 +184,8 @@ itibaren en geç 6 aylık ön taahhüt süresi içinde kaldırılmasının sağl
 Asıl dosyada bir kısım davacılar vekili ile asıl ve birleşen dosya davalı kooperatif vekilinin istinaf başvurusunun KABULÜ ile, İSTANBUL 20. ASLİYE TİCARET MAHKEMESİ'nin 24/04/2025 tarihli ve 2025/200 Esas 2025/240 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.b.2 maddesi uyarınca kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 13. HD 2025/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148946600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 21/04/2022 Tarih ve 2017/945 Esas - 2022/386 Karar sayılı kararında; "....Davacı tarafça çek istirdatı talebinde bulunulmuştur. Çek istirdatı talebinde bulunabilmek için de davalının çeki kötü niyetle iktisap ettiğinin veya iktisabında ağır kusuru olduğunun ispat edilmesi gerekmektedir.
 
@@ -169,6 +199,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## Ankara BAM 20. HD 2025/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139716600)
+
 Fikri ve Sınai Haklar Hukuk Mahkemesinin 13/07/2017 tarih ve Esas 2015/481- 2017/333 K. sayılı kararı ile 06. sınıf dahil daha önceden tescil isteği reddedilen sınıfların tescili önünde bir engel bulunmadığı gerekçesi ile YİDK kararlarının iptaline karar verildiği, anılan kararın Dairemiz ve Yargıtay denetiminden geçerek 30/9/2019 tarihinde kesinleştiği, yine davacı şirket tarafından üçüncü kişilerin marka başvurusuna yönelik itirazın reddi sonrasında açılan iptal davalarında, davalı markalar kapsamında bulunan 6. sınıftaki malların markadan çıkarılmasına karar verildiği anlaşılmıştır. Her ne kadar kural olarak YİDK kararının iptali istemi ile açılan davalarda, YİDK kararının verildiği tarihteki hukuki duruma göre uyuşmazlığın çözülmesi gerekir ise de Yargıtay 11.
 
 ## Ankara BAM 20. HD 2024/1662 K.
@@ -176,6 +208,8 @@ Fikri ve Sınai Haklar Hukuk Mahkemesinin 13/07/2017 tarih ve Esas 2015/481- 201
 NUMARASI : 2017/385 E. - 2018/379 K.
 
 ## İstanbul BAM 45. HD 2024/785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040527600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece asıl ve birleşen dava dosyaları yönünden uyuşmazlığa konu alacak kalemi gerekçeli kararda ayrı ayrı açıklanmış ve yapılan yargılama sonucunda ''.. Mahkememizce dosya üzerinden bilirkişi incelemesi yapılmasına karar verilmiş olup, 04/12/2020 havale tarihli bilirkişi raporunda; ...
 
@@ -190,6 +224,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacıların istinaf
 
 ## İzmir BAM 22. HD 2022/1290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783252900)
+
 ESAS NO : 2017/346 …
 
 …
@@ -197,6 +233,8 @@ ESAS NO : 2017/346 …
 İzmir 2. Asliye Ticaret Mahkemesinin 04.12.2019 tarih ve 2017/346 Esas, 2019/1369 sayılı kararının HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/1128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787338800)
 
 NUMARASI: 2017/349 E. - 2019/312 K.
 
@@ -218,6 +256,8 @@ Sahalarının İşletme Hakkının Verilmesine İlişkin Satış ve İşletme Ha
 
 ## Ankara BAM 21. HD 2022/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759083800)
+
 Davacı vekili istinaf başvuru dilekçesine karşı vermiş olduğu cevap dilekçesinde özetle; ilk derece mahkemesi kararının usul ve yasaya uygun olduğunu, davalı tarafın istinaf başvurusunun esastan reddine karar verilmesini istemiştir.
 
 …
@@ -231,6 +271,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 44. HD 2022/191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728679200)
+
 NUMARASI: 2017/3 E. - 2018/79 K.
 
 …
@@ -238,6 +280,8 @@ NUMARASI: 2017/3 E. - 2018/79 K.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 13/03/2018 tarih ve 2017/3 E., 2018/79 K. sayılı kararına karşı davalılar tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/66 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722678300)
 
 Hukuk Dairesi ESAS NO: 2017/381 KARAR NO: 2018/5990 sayılı emsal içtihadının da bu yönde olduğu, ikinci uyuşmazlığın ise davalının içerik sağlayıcı olup olmadığı noktasında olduğu,.5651 sayılı Kanun’da yer sağlayıcı “Hizmet ve içerikleri barındıran sistemleri sağlayan veya işleten gerçek veya tüzel kişiler” olarak; içerik sağlayıcı ise “İnternet ortamı üzerinden kullanıcılara sunulan her türlü bilgi veya veriyi üreten, değiştiren ve sağlayan gerçek veya tüzel kişiler” olarak tanımlandığı, toplanan deliller yapılan teknik incelemelere göre davalı şirkete bağlı editörler aracılığıyla içerik üretmesi ya da içerikleri değiştirmesi sebebiyle içerik ve aynı zamanda yer sağlayıcı olduğunun sabit olup davalının bu yöndeki itirazlarının yerinde görülmediği, sonuç olarak ...com” alan adlı internet sitesinin hem yer sağlayıcı hem de içerik sağlayıcı niteliğinde olduğu ve davalının yapmış olduğu yayınların FSEK kapsamında hak ihlali teşkil ettiği, bu kapsamda hukuki sorumluluğunun bulunduğu, sorumluluğun sebebi bakımından FSEK m.
 36/I’de açıkça yer aldığı üzere basın tarafından umuma yayılmış bulunan haberlerin serbestçe iktibas olunabileceği, bunun tek koşulunun ise aynı maddenin son fıkrasında yer aldığı üzere alınan kaynağın belirtilmesi olduğu, davaya konu somut olayda ise bilirkişilerin de tespit ettiği üzere 3 adet haber içeriğinde ise; 3 adet haber içeriğinin “...com” yayınlanmaları, yayıncıya ait haber linkinin olmaması ve haber kaynağına dair yeterli bilgi içermemeleri sebebiyle FSEK m.
@@ -256,6 +300,8 @@ Anlaşmasına göre hattın geçireleceği ormanlık alandan 840.040,32 m2 böl�
 
 ## İstanbul BAM 16. HD 2020/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596014600)
+
 NUMARASI : 2015/180 E. - 2017/33 K.
 
 …
@@ -264,6 +310,8 @@ H Ü K Ü M /Yukarıda açıklanan nedenlerle ;1-Davacı vekilinin istinaf başv
 
 ## İstanbul BAM 40. HD 2019/731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561158800)
+
 NUMARASI : 2017/3781 D.İş …
 
 …
@@ -271,6 +319,8 @@ NUMARASI : 2017/3781 D.İş …
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile;A)1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2 maddesi hükmü uyarınca davalı vekilinin istinaf kanun yoluna başvuru talebinin değişik gerekçeyle KABULÜNE, esasa ilişkin istinaf itirazlarının REDDİNE,2-Yukarıda tarih ve numarası yazılı İtiraz Hakem Heyeti KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2018/664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413534500)
 
 Davacı 05/10/2017 tarihli dilekçesi ile; ...'nun münferit temsil yetkisinin sınırlandırılması ve kendisine sınırlı da olsa temsil yetkisi verilmesi ve icra takiplerinin bekletici mesele yapılması için tedbir kararı verilmesini talep etmiştir.
 

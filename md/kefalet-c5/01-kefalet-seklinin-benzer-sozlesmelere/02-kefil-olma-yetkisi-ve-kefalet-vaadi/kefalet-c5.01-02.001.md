@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2015/2347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328986000)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece yapılan yargılama sonunda; davalı kooperatifin bireysel kredi sözleşmesinde kefaleti için Genel Kurul tarafından borçlanma iradesinin bulunmaması sebebiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -36,6 +38,8 @@ Toplantı Tutanağı incelendiğinde ise: altı numaralı karar ile uygulanmakta
 S O N U Ç : Yukarıda belirtilen nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında belirtilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/8202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108632000)
 
 Davacı vekili dava dilekçesinde; ... Bank ile dava dışı müflis ... Sabun ve Kimya Sanayi Ticaret A.Ş. arasında kredi sözleşmesi imzalandığını, davalıların bu sözleşmeyi müteselsil kefil olarak imzaladıklarını, Bankacılık Düzenleme ve Denetleme Kurumu'nun 26.12.2001 tarihli kararı ile ...
 
@@ -54,6 +58,8 @@ veren temsil olunanın kullanacağı krediler için sözleşme ve taahhütnamele
 VI.SONUÇ:Yukarda (1) numaralı bentte açıklanan nedenlerle karşı davalı ... vekilinin davaya ilişkin verdiği temyiz dilekçesinin miktardan REDDİNE, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2021/6254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708354800)
 
 Davacı vekili, müvekkili ...'ın Noterlik 16/03/2010 tarih ve 01558 yevmiye numaralı düzenleme şeklinde vekaletname ile ... ... isimli kişiye Çankırı İli, Merkez İlçesi Ahr Mahallesi, Abüzulal Mevkisindeki 405 ada 13 parsel sayılı taşınmazda bulunan 1/4 hissesini dilediği bedel ve şartlarda dilediği kimseye ipotek vermek konusunda yetki verdiğini, bu vekaletnameye dayanarak taşınmaz üzerinde davacı Ziraat Bankası lehine ipotek tesis edildiğini, ipoteğe konu bu borcun ödenmemesi üzerine İcra Müdürlüğü’nün 2011/2083 Esas sayılı dosyası üzerinden ipoteğin paraya çevrilmesi yoluyla takip yapıldığını ve taşınmazın satıldığını, kendisine gelen ödeme emrini tebliğ aldıktan sonra takibe konu 24/03/2010 tarih ve 102 sayılı sözleşmede ... ... isimli kişiye kefil yapıldığını ve müvekkilinin banka kayıtlarında herhangi bir kredisine rastlanmadığını, İcra Müdürlüğü’nün 2011/2083 Esas sayılı takip dosyasına konu kredi sözleşmesine müvekkilinin ne asaleten ne de vekaleten atmış olduğu bir imzası olduğunu ve müvekkilinin isminin altında yer alan imzanın da müvekkiline ait olmadığını ileri sürerek, takip konusu 277.811,31 TL borçtan müvekkilinin vermiş olduğu ipotek bedeli düşeceğinden fazlaya
 ilişkin hakları saklı kalmak üzere şimdilik 10.000,00 TL üzerinden dava açtığını beyanla, İcra Müdürlüğü’nün 2011/2083 Esas sayılı takip dosyasının durdurulmasına, İcra Müdürlüğü’nün 2011/2083 Esas sayılı dosyasındaki takibe konu borçtan müvekkilinin vermiş olduğu ipotek bedeli düştükten sonra kalan alacaktan borçlu olmadığının tespitine karar verilmesini talep etmiştir.
@@ -78,6 +84,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 19. HD 2019/5419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562209500)
+
 Davacı vekili, davacının iş bulma vaadi nedeniyle dava dışı ...'a vekalet verdiğini, bu vekilin davacının hiçbir iradesi olmadığı halde davacı adına taşınmaz satın alarak davalı bankadan çekilen kredi için ipotek ettiğini ve hiç bir irade ve direktifi olmadığı halde bu kredi sözleşmesinin yetkisiz vekil tarafından davacı adına kefil sıfatı ile imzalandığını ve davacının borçlandırıldığını bu nedenle davalı tarafça icra takibi başlatıldığını ileri sürerek davacının davalıya borçlu olmadığının tespiti ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının dava dışı ...'a verdiği vekaletnamede kendisinin başkaları tarafından kefil olarak gösterilmesine dair yetki verildiğini, vekil ...'ın bu vekaletnameye istinaden kredi sözleşmesini vekil sıfatıyla imzaladığını yetkisiz vekillik durumunun söz konusu olmadığını belirterek davanın reddini istemiştir.
@@ -90,6 +98,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2018/6163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462130800)
+
 Davalı vekili davacı tarafın iddiasının tapu memurunca onaylanmış olan 16/11/2011 tarih ve 35029 yevmiye nolu ... Tapu Müdürlüğünün İpotek Resmi Senedi hükümlerine ve bu ipoteğin kaynağını teşkil eden 04/07/2011 tarihli genel kredi sözleşmesine aykırı olduğunu, taraflar arasında imzalanan ipotek resmi senedinin 9.maddesi gereğince ipotekli taşınmazın satışının ...
 
 …
@@ -101,9 +111,13 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2015/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/189750900)
+
 Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle dosyaya bir örneği sunulan 25.06.2003 tarihli vekaletnamede vekile vekalet verenlerin "birbirlerine müteselsil kefil olma" yetkisinin verilmiş olmasına, davalı ... Tekstil San. ve Tic. A.Ş yönünden verilmiş bir kefalet yetkisinin bulunmamasına göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 5.20 TL harç ve takdiren 248.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 19.01.2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 12. HD 2014/10136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86270400)
 
 Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlu kooperatifin ,takibe dayanak bonoyu keşideci lehine aval veren olarak imzalayan kooperatifin eski yöneticilerinin, kooperatif adına aval verme (kefil olma) yetkilerinin bulunmadığını ileri sürerek ödeme emrinin iptali istemiyle icra mahkemesine başvurduğu anlaşılmaktadır.
 
@@ -112,6 +126,8 @@ Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan icr
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2014/6098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106866900)
 
 Davacı vekili, müvekkili banka ile dava dışı Y... Paz. San. ve Tic.
 
@@ -127,6 +143,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2013/7314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810776700)
+
 Davacı vekili, müvekkili ile dava dışı ... arasında imzalanan Genel Kredi Sözleşmesini davalı ... adına müşterek borçlu ve müteselsil kefil sıfatyla dava dışı ...'ün davalının vermiş olduğu vekaletnamedeki yetkiye istinaden imzaladığını, davalı-borçlunun başlatılan takibe itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -136,6 +154,8 @@ Mahkemece yapılan yargılama sonunda toplanan delillere göre; dava konusu ... 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2012/2719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810681500)
 
 Davalılar vekili, kredi borçlusunun bankanın müdür yardımcısının eşi olduğu, usulsüz kredi kullandırılma olayı teftiş sırasında ortaya çıkınca müdür yardımcısının nüfuzunu kullanarak sözleşmeye müvekkili...'i kefil olarak asaleten, ... adına ise vekaleten imza attırdığını, ...'in ...'e verdiği vekaletnamede kefil olarak kredi sözleşmesi imzalama yetkisi olmadığını belirterek davanın reddini istemiştir.
 
@@ -151,6 +171,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün davalı ... yararına BOZULMASINA
 
 ## Yargıtay 19. HD 2011/2411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809951200)
+
 Davalı vekili, davacının haksız ve kötüniyetli olduğunu belirterek davanın reddini istemiştir.
 
 Mahkemece iddia, savunma, toplanan deliller ve 23.07.1998 tarih 10549 yevmiye nolu vekaletname içeriğine göre davacının dava dışı vekil ...’ye kefil olma yetkisi vermediğinden davacının kefil olarak borçtan sorumlu tutulamayacağından davanın kabulüne, davacının borçlu olmadığının tespitine, davacının tazminat isteminin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -159,12 +181,16 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2010/11361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813072900)
+
 Mahkemece yapılan yargılama sonunda noterlikçe düzenleme şeklinde tanzim edilen 11.01.2007 tarihli vekaletnamede davalının maliki bulunduğu taşınmazı kendisi yada üçüncü kişilere verilmiş ve verilecek kredilerin, teminat mektuplarının her ne sebepten olursa olsun doğmuş ve doğacak borçların teminatını teşkil etmek üzere Yapı ve Kredi Bankası A.Ş lehine ipotek etmesi, müşterek müteselsil borçlu ve kefil olması konusunda...’ı vekil tayin ettiği, 18.01.2007 tarihli resmi senetle de vekil tarafından aynı taşınmazın dava dışı şirketin bankaya olan tüm borçlarının 200.000.00 TL ‘ye kadar kısmının teminatını teşkil etmek üzere vekaletnamede belirtilen taşınmaz üzerine ipotek tesis edildiği, aynı ipotek tesis senedinde de ipotek limiti miktarınca borçtan müşterek ve müteselsil borçlu ve müteselsil kefil olarak sorumluluğunun bulunduğunun da kabul edildiği bu kapsamdan ipoteğin dava dışı şirketin borcunu temin ettiği, davalının kefaleti nedeniyle doğan borcu karşılamadığının belirlendiği, bu suretle vekil eden davalının kefaleti içinde yetki verdiği, resmi şekilde düzenlenen vekaletname karşısında davalının kefalet için yetki verme iradesinin olmadığı, bankaca verilen örneğe göre tanzim
 edilen vekefaletnamenin kendisini bağlamayacağı yönündeki savunmalarının yerinde olmadığı, kefaletin belli bir limiti içerdiği ve geçerli olduğundan ve davalının bilirkişi raporunda hesaplandığı gibi kefalet limit dahilinde asıl borçtan ve kendi temerrüdünün sonuçlarından sorumlu olduğu gerekçeleriyle davanın kısmen kabulüne, tahsilde tekerrür olmamak üzere davalının itirazının 219.110.00 TL yönünden ve 200.000.00 TL asıl alacağa takip tarihinden itibaren %126 oranında temerrüt faizi ve faizin %5’i oranında BSMV uygulanacak şekilde iptaline, takibin devamına, alacak likit ve belirlenebilir olmakla İİK.nun 67.maddesine göre asıl alacağın %40’ı oranında inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2010/8312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026314600)
 
 Davacı vekili, davalıların dava dışı ...’ın müvekkili bankadan kullandığı tarımsal kredinin kefili olduklarını, hesabın kat edildiğini ve talep edilmesine rağmen kredi borcunun ödenmediği ileri sürerek, 20.121,83 YTL’nın temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -186,6 +212,8 @@ Açıkladığım nedenlerle yerel mahkeme kararının davanın reddine ilişkin 
 
 ## Yargıtay 11. HD 2010/5641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020113500)
+
 Davacı, davalı tarafından kendisi aleyhine kefil olduğundan bahisle asıl borçlu ile birlikte icra takibine geçildiğini, takibe konu kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatı ile veya herhangi bir nedenle imzalamamış olduğunu, bu nedenle hakkında icra takibi yapılmasının yasaya aykırı bulunduğunu ileri sürerek, icra takibi ve davaya konu genel kredi sözleşmesinden dolayı herhangi bir sorumluluğunun olmadığına ve borçlu bulunmadığına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı tarafından verilen vekaletname ile ...’un kefil olma yetkisini de içerecek şekilde yetkili kılındığını, takibe konu genel kredi sözleşmesindeki ...’un isminin yazılı olduğu kısımdaki imzanın ...’a ait olup, bu imzanın ...’a vekaleten atılmış bulunduğunu, vekilin imzasının vekalet vereni bağlayacağını savunarak, davanın reddini istemiştir.
@@ -200,6 +228,8 @@ tarafından dava dışı ...’a kefil olma yetkisini veren vekaletnamenin geçe
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/8515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886129000)
 
 Davalı vekili, davacı şirketin dava dışı ...’a verdiği vekaletnamede her türlü krediler kullanmaya, kredi sözleşmelerini imzalamaya yetkili kılındığını, kaldı ki bu kişinin davacı şirketin ortaklarından olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
 
@@ -221,6 +251,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına B
 
 ## Yargıtay 19. HD 2007/7051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888884900)
+
 Davacı vekili, müvekkili banka ile dava dışı ... Ltd.Şti. arasında akdedilen 10.2.2004 tarihli ticari kredi sözleşmesine istinaden kredi açılıp, kullandırıldığını, davalının da ...
 
 …
@@ -232,6 +264,8 @@ Mahkemece toplanan delillere ve bilirkişi kurulu raporuna göre davalının, es
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2006/7028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891113000)
 
 Mahkemece, kredi sözleşmelerini davacı adına müşterek borçlu müteselsil kefil olarak kardeşi ... davacı tarafından verilen vekaletnameye istinaden imzaladığını, imzanın kefil olarak davacıyı bağlayacağı ve borçtan sorumlu olduğu, uygulanan %250 oranındaki faizin fahiş olmadığı, takibin faiz ve oranı yönünden de itiraz edilmeden kesinleştiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
@@ -258,6 +292,8 @@ Somut olayda davacı tarafından icra takibine konu bonodaki imzanın kendisine 
 Usûl ve yasaya uygun Bakırköy .... Asliye Ticaret Mahkemesi'nin ..../01/2024 tarih ve 2023/.... E., 2024/.. K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206873200)
 
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

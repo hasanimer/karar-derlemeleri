@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024460500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/03/2021 tarih 2019/1086 Esas - 2021/236 Karar sayılı kararında; "Mahkememizce yapılan yargılama, toplanan deliller ve tüm dosya kapsamına göre; dava, davacı banka tarafından davalı borçlu aleyhine açılan genel kredi sözleşmesinden kaynaklanan alacağa ilişkin başlatılan icra takibine davalı tarafından yapılan itirazın iptali istemine ilişkindir.Davacı tarafça dava dışı şirkete kullandırılan kredi borcunun ödenmemesi nedeniyle hesabın kat edilerek takibe geçildiğini, davalı tarafından icra takibine yapılan haksız itirazın iptaline ve davalı aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.Davalı taraf ise davacı tarafça başlatılan icra takibinin usulsüz olduğunu, takibe itirazın haklı olduğunu, davanın reddine karar verilerek davacı aleyhine kötü niyet tazminatına karar verilmesini talep etmişlerdir.
 
 …
@@ -40,6 +42,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 14. HD 2024/698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029352700)
+
 Dava, genel kredi sözleşmesi uyarınca davalı asıl kredi borçlusu şirketin kullandığı kredi borcunun (kredi kartı) davalı şirket ve müteselsil kefilden tahsili ve sözleşme gereği verilen 121 adet çek yaprakları sorumluluk tutarının davalı şirket tarafından depo edilmesi için başlatılan ilamsız takibe vaki itirazın İİK'nın 67. maddesi uyarınca iptali istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş; bu karara karşı davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.
 
 İlk derece mahkemesince, takibe dayanak alacağın kaynağının bir kısmının ödenmekle nakit alacağa dönen çek sorumluluk bedellerinden, kalan kısmın ise henüz riski gerçekleşmemiş çek sorumluluk tutarlarının depo edilmesine ilişkin olduğu, davalı şirketin asıl kredi borçlusu, diğer davalı gerçek kişinin ise müşterek müteselsil kefil sıfatı ile sözleşmeye imza attığı, takipten sonra davadan önce 44 adet çekin ibrazı suretiyle karşılıksız kalarak asgari sorumluluk bedelinin davacı banka tarafından hamile ödendiğinin anlaşıldığı, kefilin gayri nakdi alacak yönünden sorumluluğuna gidilmesi için sözleşmede açık hüküm bulunması gerektiği, somut olayda davalı müteselsil kefilin imzaladığı sözleşmede açıkça gayrı nakit alacağın depo edilmesi yönünde sorumluluğunun bulunmadığı, buna göre gayri nakdi çek taahhüt bedeli yönünden kefillerin sorumlu olacağına dair sözleşme hükmü bulunmadığından kefil yönünden (henüz nakde dönüşmemiş) gayri nakdi depo bedel talebinin reddi gerektiğine, kısa kararda her ne kadar nakde dönüşen ve banka tarafından fiilen tazmin edilen 44 adet çek yaprağı yönünden davalı kefilin de sorumlu tutulması gerekirken sehven sadece asıl borçlu şirket yönünden davanın kabulüne
@@ -50,6 +54,8 @@ karar verildiğinin anlaşıldığını, durumun gerekçeli karar yazım aşamas
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Kayseri BAM 6. HD 2024/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006911300)
 
 Davalılar vekili tarafından mahkemeye sunulan 13/07/2020 havale tarihli cevap dilekçesinde özetle; müvekkillerinin davacı bankaya bu tutarda borcunun bulunmadığını, kefiller açısından Borçlar …
 
@@ -75,6 +81,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 12/06/2023 tari
 
 ## İstanbul BAM 44. HD 2024/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013991000)
+
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava İİK.'nın 67. maddesine dayalı ilamsız icra takibine vaki itirazın iptali istemine ilişkindir. İstanbul ... İcra Müdürlüğünün ... takip sayılı dosyasında davacı tarafından davalılar aleyhine 13/04/2018 tarihinde 24.376.00 TL Asıl Alacak, 17.70.00 TL Sözleşmesel faiz olmak üzere toplam 41.546,00 TL tahsili amacıyla ilamsız takip başlatıldığı , finansal kiralama sözleşmelerine konu araçların vergi, araç muayene ücreti, trafik para cezası gibi masraflarının ve bu masraflara işletilen faizlerin tahsilinin talep edildiği, borçluların süresindeki itirazı üzerine takibin durdurulduğu davanın 1 yıllık hak düşürücü süre içerisinde açıldığı anlaşılmıştır. İstanbul Beyoğlu ... Noterliğinin 18/07/2008 tarih ... yevmiyeli, ve İstanbul ... Noterliğinin 07/12/2007 tarih ... yevmiyeli Düzenleme şeklinde iki ayrı Finansal Kiralama Sözleşmesinde, kiralayanın davacı, kiracının ....Ltd.Şti. olduğu, davalılar ... , ... ile dava dışı ... Ltd.Şti.'nin müşterek borçlu müteselsil kefil oldukları görülmektedir.
 İstanbul Beyoğlu ... Noterliğinin 16/02/2018 tarih ve ... yevmiye sayılı ihtarnamesinde ; davacı tarafından kiracı ve kefiller aleyhine keşide edilerek, 07.12.2007 tarih 701102 Numaralı sözleşmesinden kaynaklanan ödenmeyen kira, temerrüt faizi masraf bedellerinin ödenmesinin ihtar edildiği , tebliğ edilemediği, Beyoğlu ....NoterIiğinin 16.02.2018 tarih ... yevmiye numarasıyla kiracı ve kefiller aleyhine keşide edilen ihtarnamede ise; 18.07.2008 tarih ... nolu Finansal Kiralama Sözleşmesinden kaynaklana 1.367.00 TL masraf, 1.508.22 TL temerrüt faizinin ödenmesinin ihtar edildiği, muhataplara tebliğ edilemediği görülmektedir.
 
@@ -93,6 +101,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istin
 Somut olayda, kat ihtarnamesinde bakiye kredi borcu davalılardan TL cinsinden talep edilmişse de, banka ile asıl borçlu şirket arasında ......... tarihinde ......... USD . akdedildiği, dava dışı . . ve daval kefil . .. aynı tarihte müşterek borçlu ve müteselsil kefil sıfatıyla ...... USD kefalet limiti ile ..... imza attıkları, ......... tarihinde ..... USD limit artırımı yapılarak ........ toplam limiti ....... USD'ye çıkarıldığı, davalı kefil . ........ ve . . ........ USD kefalet fimiti ile dava dışı .uf ... müşterek borçlu ve müteselsil kefil sıfatıyla ...... dahil oldukları görülmüştür. Yine Banka ile asıl şirket arasında........... limit ile . . ..... USD limit ile ....... tarihinde . .........akdedilmiştir. Diğer yandan kat ihtarnamesine konu .-.. taksitli ticari kredi kalemi ile ...-.. .. kredisinin dövize endeksli kredilerden olduğu, .-.. taksitli ticari kredinin taksitlerinin de dövize endeksli olduğu sabit olup, kurulan yabancı para ipoteğinin geçersizliğinden söz etmek mümkün değildir.
 
 ## İstanbul BAM 16. HD 2024/580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010022900)
 
 DELİLLER: İstanbul ....İcra Müdürlüğü'nün ... esas sayılı takip dosyası incelendiğinde; davacı tarafından 27/07/2018 tarihinde dava dışı ... A.Ş., ... Tic. A.Ş., ...A.Ş., ...Anonim Şirketi ile davalılar ... aleyhlerine 4.809.136,31 TL asıl alacak, 18.973,03 TL işlemiş temerrüt faizi ve 3.972,94 TL ihtarname masrafı olmak üzere 4.832.082,28 TL toplam alacağın asıl alacağa takip tarihinden itibaren işleyecek % 72 temerrüt faizi ile birlikte tahsili istemli ilamsız icra takibi başlatıldığı, takip sebebi olarak Faktoring Sözleşmesi alacağı ve Beyoğlu .... Noterliğinin 25/07/2018 tarihli, ... Yevmiye numaralı ihtarnamesinin gösterildiği, fakat davalıların İİK'nun 66. maddesi uyarınca itiraz ederek takibi durdurduğu, itirazın iptali davasının İİK'nun 67. maddesinde belirtilen ve hak düşürücü nitelikte olan 1 yıllık süresi içinde açıldığı tespit olunmuştur. İcra dosyasına sunulan 26/07/2013 tarihli Faktoring Sözleşmesi incelendiğinde; davacı şirket ile ... Anonim Şirketi arasında imzalandığı, dava dışı ...Tic. A.Ş., ... A.Ş., ... Tic. A.Ş., ... A.Ş.
 İle davalılar ... adlarının müteselsil kefiller olarak sözleşmeye yazıldıkları tespit edilmiştir.Dosyaya sunulan 01/08/2017 tarihli "Ek Sözleşme" başlıklı sözleşme örneği incelendiğinde; 26/07/2013 tarihli Faktoring Sözleşmesinin tarafları arasında imzalandığı, 26/07/2013 tarihli sözleşmenin ayrılmaz bir parçası olduğunun belirtildiği, işbu sözleşme ile faktoring hacmini 5.000.000,00 TL artırıldığı ve azami faktoring hacminin 10.000.000,00 TL olduğunun kararlaştırıldığı, yine tarafların ve aynı kefillerin adlarının ve imzalarının mevcut olduğu tespit edilmiştir.Mahkemece Adli Belge İnceleme uzmanı ... alınan 30/09/2019 tarihli tarihli bilirkişi raporunda: "İnceleme konusu26.07.2013 tarihli, ... A.Ş. ile ... Tic. A.Ş. arasında imzalanmış Faktoring Sözleşmesi aslının 10.
@@ -116,6 +126,8 @@ Açıklanan gerekçelerle..... maddesi kapsamında takipten evvel müteselsil ke
 
 ## İstanbul BAM 13. HD 2024/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011590900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 08/01/2024 tarih ve 2023/439 Esas sayılı Ara Karar ile; " Dava; İ.İ.K.'nın 67. maddesi hükmüne dayalı olarak açılmış olup, yapılan ilamsız icra takibine karşı davalının vaki itirazının iptali ve icra inkar tazminatı ile sorumlu tutulması istemine ilişkindir. Somut olayda; Davalı/borçlunun mal kaçırma ihtimali göz önüne alınarak borçlu adına kayıtlı menkul ve gayrimenkul mallar ile 3.
 
 …
@@ -127,6 +139,8 @@ Noterliği ... yevmiye numaralı 21.06.2004 tarihli ihtarı da sonuçsuz kaldık
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati haciz talep eden davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2024/517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010291900)
 
 Davalı ... vekili cevap dilekçesinde özetle; dava dışı borçlu ... Eğit.
 
@@ -148,6 +162,8 @@ Davacı vekilinin istinaf kanun yolu başvurularının KABULÜ ile, mahkemece ve
 
 ## İstanbul BAM 12. HD 2024/459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021983100)
+
 …
 
 : Dava, genel kredi sözleşmesinden kaynaklı alacağın davalı müteselsil kefillerden tahsili talebine ilişkindir. Davacı banka ile dava dışı asıl borçlu arasında düzenlenen 30.3.2012 tarihli genel kredi sözleşmesine davalıların müteselsil kefil olduğu, sözleşmede davalı müteselsil kefiller ... ve ...'nün kefalet imzalarının yanında kefalet limitlerinin yazılı olmadığı anlaşılmaktadır. Davaya konu genel kredi sözleşmesi 818 sayılı BK döneminde imzalandığından BK hükümlerine tabi olduğu, genel kredi sözleşmesinin kapak sayfasında kredi limiti 1.100.000-TL olarak açıkça yazılı bulunmaktadır. BK döneminde geçerli olan yerleşik yargı uygulamasına göre genel kredi sözleşmesinde kefalet limiti ayrıca gösterilmemiş olsa bile, sözleşmedeki kredi limitinin aynı zamanda kefalet limitini de içerdiği kabul edilmiştir. Müteselsil kefillerin tamamı aynı tarihte mütemerrit olmuşlardır.
@@ -160,6 +176,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## Ankara BAM 21. HD 2024/422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007587300) ⚠ Bedesten künyesindeki karar tarihi (20.03.2024) metindeki hüküm tarihiyle (19.03.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Mahkemece; tüm dosya kapsamına göre; ihtiyati hacizde öncelikli amacın talep edenin alacağının tahsilinin garanti altına alınması olduğu, bu düzenlemede asıl borçlu ve müteselsil kefil ayrımı yapılmadığı, her ne kadar borçlular adına 27/11/2023 tarihli ihtarname düzenlenmiş ise de; ihtarnamede alacağın 742.318,06-TL olarak bildirildiği, genel kredi sözleşmesinden kaynaklı para borcuna karşılık ... adına 3.000.000,00-TL bedelli ipotek bulunduğu, bu şekilde ihtarnamede bildirilen alacağın rehinle teminat altına alındığı, talep eden tarafından aksini gösterir bir belge de sunulmadığı anlaşılmakla, koşulları oluşmayan ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -167,6 +185,8 @@ Mahkemece; tüm dosya kapsamına göre; ihtiyati hacizde öncelikli amacın tale
 İhtiyati haciz talep eden banka ile dava dışı ... A.Ş. arasında genel kredi sözleşmesi imzalandığı, ... ve ...'un aynı limitle söz konusu sözleşmeyi müteselsil kefil sıfatıyla imzaladığı, 08/11/2022 tarihli 55805 yevmiye numaralı ipotek senediyle dava dışı ... A.Ş.'nin ... Bankası A.Ş.'nin merkez ve şubelerinden kullanacağı 3.000.000,00 TL'yi kredini teminatı olarak taşınmazın ipotek gösterildiği, kullanılan kredinin ödenmemesi üzerine Ankara 3.Noterliğinden hesabın kât edilerek 27/11/2023 tarihinde ihtarname gönderildiği, dava dışı asıl borçlu ... A.Ş.'ne ve kefillere kât ihtarının tebliğ edildiği, banka vekilince 12/01/2024 tarihinde müteselsil kefiller yönünden ihtiyati haciz talep edildiği, mahkemece kullanılan kredinin teminatı olarak banka lehine ipotek verildiği, alacağın rehinle teminat altına alındığından İİK'nın 257.maddesi gereğince talebin reddine karar verilmiş ise de; ipotek senedinin incelenmesinde, ipoteğin açıkça dava dışı ... A.Ş.'nin borçlarına yönelik olarak verildiği anlaşılmıştır.
 
 ## İstanbul BAM 12. HD 2024/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010191800)
 
 …
 
@@ -179,6 +199,8 @@ Eldeki dosyada müteselsil kefil sıfatıyla ihtiyati haciz kararı talep edilen
 HÜKÜM: Yukarıda açıklanan nedenlerle: Alacaklı vekilinin istinaf başvurusunun kabulüne; Tekirdağ Asliye Ticaret Mahkemesi'nin 2023/99 D.İş - 2023/100 Karar sayılı 26/09/2023 tarihli ihtiyati hacze itirazın kısmen kabulüne ilişkin ek kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; " Borçlular vekilinin İhtiyati hacze itirazlarının reddine" İlk derece aşamasına ilişkin olarak ; 5.900-TL vekalet ücreti ile 119 …
 
 ## Adana BAM 9. HD 2024/414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007329800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile davalı ... Tekstil ve Örgü San.
 

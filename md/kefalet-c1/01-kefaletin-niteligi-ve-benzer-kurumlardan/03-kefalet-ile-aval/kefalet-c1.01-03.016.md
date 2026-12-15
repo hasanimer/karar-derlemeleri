@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2021/1601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696362300)
+
 İİK’nın 283/II maddesine göre de iptal davası, üçüncü şahsın elinden çıkarmış olduğu mallar yerine geçen değere taalluk ediyorsa, bu değerler nispetinde üçüncü şahıs nakden tazmine (davacının alacağından fazla olmamak üzere) mahkûm edilmesi gerekir. Bu ihtimalde 3. kişinin sorumlu olduğu miktar, elden çıkarılan malın o tarihteki gerçek değeridir. Bir başka anlatımla dava ve tasarrufa konu malı elinde bulunduran şahsın kötü niyetli olduğunun kanıtlanamaması halinde dava tümden reddedilmeyip borçlu ile tasarrufta bulunan şahıs tasarrufa konu malı elinden çıkardıkları tarihteki gerçek değeri oranında ve alacak miktarı ile sınırlı olarak tazminata mahkum edilmeleri gerekir. Bu tür davaların dinlenebilmesi için, davacının borçludaki alacağının gerçek olması, borçlu hakkındaki icra takibinin kesinleşmiş olması, iptali istenen tasarrufun takip konusu borçtan sonra yapılmış olması ve borçlu hakkında alınmış kesin veya geçici aciz belgesinin (İİK.nın 277 md) bulunması gerekir. Bu ön koşulların bulunması halinde ise İİK.nın 278, 279 ve 280. maddelerinde yazılı iptal şartlarının bulunup bulunmadığı araştırılmalıdır.
 Özellikle İİK.nın 278.maddesinde akdin yapıldığı sırada kendi verdiği şeyin değerine göre borçlunun ivaz olarak pek aşağı bir fiyat kabul ettiği ve yasanın bağışlama hükmünde olarak iptale tâbi tuttuğu tasarrufların iptali gerektiğinden mahkemece ivazlar arasında fark bulunup bulunmadığı incelenmelidir. Aynı maddede sayılan akrabalık derecesi vs. araştırılmalıdır. Keza İİK.nın 280.maddesinde malvarlığı borçlarına yetmeyen bir borçlunun alacaklılarına zarar vermek kastıyla yaptığı tüm işlemler, borçlunun içinde bulunduğu mali durumu ve zarar verme kastının işlemin diğer tarafınca bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hallerde tasarrufun iptal edileceği hususu düzenlendiğinden yapılan işlemde mal kaçırma kastı irdelenmelidir. Öte yandan İİK.nın 279.maddesinde de iptal nedenleri sayılmış olup bu maddede yazılan iptal nedenlerinin gerçekleşip gerçekleşmediği de takdir olunmalıdır. (Yargıtay 17. HD.nin 13/10/2020 tarih ve 2018/4046 E.
 
@@ -39,6 +41,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Yukarıdaki başlıkta yazılı bulunan ilk derec
 …
 
 ## Sakarya BAM 7. HD 2021/1529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711760500)
 
 Bu hale göre; komiser heyetince borçlunun kefalet, aval ve şahsi borçlarının tamamı üzerinden alacaklılar toplantısı yapılıp, İİK'nın 302/3 maddesinde yer alan nisapların sağlanıp sağlanmadığının değerlendirilmesi gerekirken, aksine dair uygulamanın doğru olmadığı, ancak nihayetinde borçlu yönünden tasdik için gerekli olan nisapların sağlanmadığı, öte yandan, borçlu hakkındaki konkordato sürecinin İİK'nın 289/5 maddesi de uygulanarak yürütülmüş olması, mühlet süresi içerisinde konkordato sürecinin alacaklılar toplantısı da yapılarak sonuçlandırılması karşısında mahkemece, iflasa tabi olmayan borçlu dinlenilmeden talebin esası hakkında yazılı şekilde karar verilmesi ve tedbirlerin karar ile konkordatonun başarıya ulaşmaması nedeniyle kaldırılması kararında isabetsizlik görülmemiştir.
 
@@ -59,6 +63,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İzmir BAM 20. HD 2021/1296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708145400)
+
 Mahkemece; yapılan yargılama sonucunda yukarıda yazılı gerekçelerle asıl ve birleşen davanın reddine karar verildiği, karara karşı asıl/birleşen dava davacı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmaktadır.
 
 …
@@ -72,6 +78,8 @@ Bununla birlikte; davacı kooperatifin üyelerine konut edindirmek amacıyla kon
 Bununla birlikte bu protokolün yanısıra davalı bankanın savunmasına dayanak yaptığı kooperatif eski yönetimince imzalanmış olan "hesap rehin sözleşmeleri"nde de kooperatif hesapları üzerinde 3.kişi konumundaki yüklenici firmanın doğmuş-doğacak borç, kredi, kefalet vs. Tüm borçları bakımından bankaya rehin hakkı tanındığı görülmekle birlikte, kefalete ve aval vermeye ilişkin tüm açıklanan nedenler bu rehin sözleşmesi bakımından geçerli olup, bu sözleşmenin de yönetim kurulunun yetkilerini aştığı ve kooperatif amaç ve çıkarına olmadığı açıktır.
 
 ## İstanbul BAM 12. HD 2021/994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666092900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalı bankanın İstanbul ...
 
@@ -89,11 +97,15 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı/temlik alan vekilinin istinaf
 
 ## İstanbul BAM 14. HD 2021/957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670261500)
+
 İhtiyati haciz talebine konu 10.10.2013 düzenleme tarihli, 05.02.2020 vadeli, 15.000.000 TL tutarlı senedin keşidecisi ... Ltd. Şti, lehtarı ... Bankası dır. İhtiyati haciz kararına itiraz edenlerce avalist sıfatıyla senede imza atıldığı görülmektedir. İhtiyati haciz kararı verilebilmesi için İİK'nın 257.maddesindeki şartların oluşması gerekir. İİK'nın 257/1.maddesine göre, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı ihtiyati haciz talebinde bulunabilir. İİK'nın 258/1.maddesinin 2.cümlesine göre: "İhtiyati haciz kararı verilebilmesi için alacaklı, alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecburdur. "Bu madde uyarınca ihtiyati haciz talep eden, İİK'nın 257/1.maddesi kapsamında bir para borcunun alacaklısı olduğunu, borcun rehinle temin edilmediğini ve borcun vadesinin gelmiş olduğunu yaklaşık olarak mahkemeye kanaat getirecek tarzda ispat etmek durumundadır.
 Alacaklının ihtiyati haciz istemi emre muharrer senede (bonoya) dayalı olup, İİK'nın 167. maddesi gereğince alacağı emre muharrer senede müstenit olan alacaklının, alacak rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus icra takibinde bulunabileceği belirtilmiş olup bu husus İİK'nın 45. maddesinin istisnasını teşkil etmektedir. Bu nedenle, rehin verilmiş olsa bile aynı alacak için kambiyo senedi düzenlenmiş olması halinde, rehin paraya çevrilmeden, kambiyo senedine dayalı olarak takip yapılmasında ve ihtiyati haciz kararı verilmesinde yasaya bir aykırılık bulunmamaktadır. Asıl borçlu hakkında konkordato kararı verilmiş olsa bile bu durum, aval verene müracaat hakkını engellemez. Buna dair istinaf nedeni yerinde görülmemiştir. İtiraz edenler bononun teminat bonosu olduğunu ileri sürmüştür. İncelenen bonoda, bononun teminat amacıyla verildiğine ilişkin her hangi bir ibare bulunmadığı anlaşılmaktadır.
 Yargıtay HGK'nun 14.03.2001 tarih ve 12-233/257 sayılı ve yine 20.06.2001 tarih ve 12-496/534 sayılı kararlarında da benimsendiği üzere; dayanak belgenin teminat senedi olduğu iddiası, hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da yazılı belge ile kanıtlanmalıdır. Yazılı belge sunulduğu takdirde, İİK'nun 169/a maddesi uyarınca belgede takip dayanağı senede açıkça atıf yapılması zorunludur. İtiraz edenler tarafından bononun teminat bonosu olduğuna dair kanıt da sunulmadığı gözetildiğinde bu yöndeki istinaf nedeni de yerinde görülmemiştir. Dava konusu bononun, keşideci imzasının düzenleme ve vade tarihinini kayıtsız şartsız borç ikrarına, bono kelimesini ve düzenleme yerini içermesi nedeniyle şekli unsurları tam olan ve kayıtsız şartsız borç ikrarını içeren senet niteliğinde olduğu, mahkemece yazılı borç ikrarı olan bonoya dayalı olarak ihtiyati haciz kararı verildiği ve gerekçede bu hususun belirtildiği, bononun vadesinin geçmesi nedeniyle ihtiyati haciz kararı verilmesi için borçluların mal kaçırma hazırlıkları içinde olduğunun kanıtlanmasına gerek bulunmadığı anlaşılmakla itiraz eden borçlu vekillerinin tüm istinaf nedenleri yerinde görülmemiştir.
 
 ## İstanbul BAM 12. HD 2021/895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672169900)
 
 …
 
@@ -104,6 +116,8 @@ her iki tarafın kabulünde olduğundan , davacının borcunun kredi borcu mikta
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671035600)
 
 A.Ş alacaklarının ödendiği/tecdit edildiği/temdit edildiği anlamına gelmemek kayıt ve şatrı ile) aşağıda dökümü yapılan kambiyo senetlerini vermeyi kabul ederler" ifadesi ile takip konusu bonoların kiracı tarafından ifa uğruna düzenlendiğini açıkça ortaya konulduğundan, takibe konu bononun teminat senedi niteliğinde olmadığını, "Beyan ve Taahhütname" isimli belgede; davacı tarafın finansal kiralama sözleşmesinden doğan borçlarının ifası uğruna düzenleyerek müvekkiline teslim ettiği bonoların vade tarihi ve tutarları ile belirtilerek, "Davacı/borçlular söz konusu senetlerin herhangi birisinin vadesinde ödenmemesi halinde vadesi gelmemiş diğer senetlerin de muaccel hale geleceğini kabul, beyan ve taahhüt" ettiklerinden, aksi yönde iddialarda bulunularak dava açılmasının haksız ve kötü niyetli olduğunu, Finansal kiralama sözleşmesi imzalanmadan önce kiracıların tamamına ön bilgilendirme formu verildiğini, formda açık ve net bir şekilde sözleşme taslağının okuması, aleyhine bir hüküm olduğunu düşündüğü hususları değerlendirmesi ve sözleşme hususunda görüşlerini bildirmesi gerektiğinin davalıya bildirildiğini, mevcut maddelerin tamamının 6361 sayılı kanun dikkate alınarak
 hazırlandığını, Finansal kiralamanın kanun gereği ticari iş niteliğinde olup, mesleki ve ticari faaliyetleri itibariyle yalnız yatırım mallarına ihtiyaç duyan gerçek veya tüzel kişi işletme sahipleri, kiracı sıfatıyla yer alabileceğini, davaya konu finansal kiralama sözleşmesinin konusunun iş makinesi olup davacının vergi açılışı bulunduğundan, davacının tacir olmadığı ve basiretli davranma yükümlülüğü bulunmadığı iddialarının kanuna aykırı olduğunu, davacının haksız ve kanuna aykırı davasının reddine, karar verilmesini talep etmiştir. Mahkemece;
@@ -117,6 +131,8 @@ Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde on
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 20. Asliye Ticaret Mahkemesi'nin 31.05.2021 tarih ve 2021/307 E. Sayılı kararına karşı talep eden davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640757400)
 
 DELİLLER: Davaya konu İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı takip dosyasının incelenmesinde; davacı tarafından davalılar aleyhine 05/05/2015 tarihli hazır beton sözleşmesi ve 22/03/2016 tarihli cari hesap ekstresi dayanak yapılarak 21.812,39 TL alacağın tahsili için genel haciz yolu ile icra takibi başlatıldığı, davalıların yasal süresi içerisinde borca itirazları nedeni ile takibin durduğu anlaşılmıştır.Taraflar arasında 05/05/2015 tarihli "... Hazır Beton Satış Sözleşmesi Sipariş Formu" başlığı altında sözleşme yapıldığı, sözleşmeyi davalı şirket adına müşteri temsilcisi olarak yetkilisi ...'nin imzaladığı, müşteri/kefil kısmında da yine ...'nin imzası bulunduğu görülmüştür. Sözleşmenin 8. Maddesinin "Alıcının muayene ve ihbar yükümlülüğü ile seçimlik hakları" başlığı altında düzenlendiği ; "a) Alıcı (davalı) teslim edilen betonun durumunu işlerin olağan akışına göre imkan bulunur bulunmaz (en geç her parti beton dökümü bitiminde) gözden geçirmek, ürünlerin miktarında ve /veya niteliğinde gözle görülebilir herhangi bir noksan veya bozukluğu en geç 3 (üç) takvim günü içerisinde DG'ye (davacıya) yazılı olarak bildirmekle yükümlüdür.
 Aksi takdirde alıcı gözden geçirmeyi ve yazılı bildirimde bulunmayı ihmal ederse satılanı kabul etmiş sayılır. b) Alıcı her beton dökümünde anlaşmalı olduğu yapı denetim firmasına numune aldırır. Eğer ürünlerin kalitesinde en erken 7 günlük basınç dayanım sonuçlarında herhangi bir düşüklük ortaya çıkarsa, durumu DG'ye yazılı olarak bildirir. Bu bildirim üzerine yapı denetim firmasının 28 (yirmisekiz) günlük beton dayanım sonuçlarını izler... c)Yapı denetim firması laboratuvarının ürünlerin 28 (yirmisekiz) günlük basınç dayanım raporları olumsuz çıkması halinde alıcı bu durumu derhal DG'ye yazılı olarak bildirir ve bu bildiriminde DG'den Çevre Ve Şehircilik Bakanlığı'na bağlı aynı yapı denetim firması'na ve fakat farklı bir laboratuvarına kendi inşaatından DG ile birlikte müştereken karot aldırarak söz konusu ürünün basınç dayanım testi yaptırmak üzere DG'yi yazılı olarak davet eder. Yaptırılacak bu testlerin tüm giderleri nakden ve defaten satıcı tarafından ödenir.

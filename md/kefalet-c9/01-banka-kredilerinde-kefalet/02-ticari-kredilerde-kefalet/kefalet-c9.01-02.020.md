@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/1006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052265100)
+
 Elde edileceği belirtilen kâr oranı ile sonuç olarak meydana gelen durum dikkate alınarak projenin uygulanabilir olup olmadığının belirlenmesi gerektiğinden bu konuda gerekirse bilirkişi raporu alınarak bir değerlendirme yapılması gerekmektedir.Projede yer alan ortağa ve şirkete ait taşınmazların satışı suretiyle elde edilecek gelir kalemlerinden taşınmazların üzerindeki ipotek yükü dikkate alınarak bu yük ile birlikte satışının mümkün olup olmadığı ve elde edilecek satış gelirinin ne olacağı ve taşınmazlara ilişkin muhtemele satış miktarları ile satış sürelerine ilişkin bir değerlendirmenin bulunmadığı bu nedenle de projenin uygulanabilirliğine ilişkin değerlendirmenin eksik incelemeye dayalı olduğu, keza bu taşınmazların satışı için bir süre öngörülüp öngörülmediği ve öngörülen bir süre var ise bu sürede satışının yapılıp yapılamayacağı, yapılmamış ise sebepleri ve karar sonrası aradan geçen sürede satışları için kayyum raporlarında ne tür bir süreç olduğuna dair de bir bilgi ve değerlendirme bulunmadığından ve bunun projenin uygulanabilirliğine etkisinin tartışılmadığı buna göre de projenin uygulanabilir olup olmadığına ilişkin değerledirmenin bu yönden de eksik incelemeye
 dayalı olduğu görülmektedir.Mahkemece şartlı hüküm kurulması; mahkemece, ''borçlular tarafından konkordatoya tabi borçların , konkordatonun tasdiki tarihinden sonra ,anaparanın %5 faizi ile birlikte(%100+%5 faiz) eşit taksitler halinde,Eylül 2023 tarihinden başlayarak üçer aylık dönemler halinde 30/09/2023, 31/12/2023, 31/03/2024, 30/06/2024, 30/09/2024, 31/12/2024, 31/03/2025, 30/06/2025, 30/09/2025, 31/12/2025, 31/03/2026, 30/06/2026, 30/09/2026 ve 31/12/2026 vadelerinde olmak üzere toplamda 14 taksitte (yapılan ödeme oranında keşide edilen karşılıksız çeklerin iadesi kaydıyla) borçlu tarafından sunulan ödeme takvimi uyarınca ödenmesine'' şeklinde şartlı hüküm kurulması da usul ve yasaya aykırı bulunmuştur.Davacıların müteselsil kefalet ile sorumlu olduğu tutarların, Kredi alacaklarının dışında bankalara 3.
 
@@ -55,6 +57,8 @@ Davacı vekilinin ve davalı vekilinin İlk Derece Mahkemesi kararına ilişkin 
 
 ## İstanbul BAM 12. HD 2024/995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045271000)
+
 5941 Sayılı Çek Kanununun 3/9. maddesinde; "Çekin, üzerinde yazılı baskı tarihinden itibaren beş yıl içinde ibraz edilmemesi hâlinde, muhatap bankanın üçüncü fıkraya göre ödemekle yükümlü olduğu tutara ilişkin sorumluluğu sona erer." düzenlemesi yer almaktadır. Dosyada mevcut çek suretlerine göre asıl borçluya teslim edilen çeklerin en son kısmının basım tarihi 09.08.2018 olarak görülmektedir. Dolayısıyla çek basım tarihlerine göre 5 yıllık sürenin istinaf aşamasında 09.08.2023 tarihinde dolduğu anlaşılmakta olup, gayri nakit alacak talebi yargılama sırasında konusuz hale gelmiştir.Davanın konusuz kalması halinde ise HMK'nın 331/1 maddesi uyarınca dava tarihi itibariyle haklılık durumuna göre yargı giderinin takdiri gerekir. Gayri nakit alacak depo talebi yönünden, bu yükümlülüğün kefilden talep edilebilmesi için, bankanın yükümlülüğünün sözleşmede karşı taraf kefil tarafından üstlenildiğine ilişkin açık hüküm bulunması gerekir. Ancak,taraflarca akdedilen genel kredi sözleşmelerinde davalı kefilin çek sorumluluk bedelinden kaynaklanan gayrı nakit alacaktan sorumlu tutulacağına dair açık bir hüküm yer almamaktadır.
 Bu nedenle bankaya iade edilmeyen çek yapraklarından kaynaklanan gayri nakit alacak depo talebi yönünden davacı banka haksız olup, yargılama giderlerinin takdirinde davalı kefil lehine değerlendirme yapılması gerekmektedir.
 
@@ -63,6 +67,8 @@ Bu nedenle bankaya iade edilmeyen çek yapraklarından kaynaklanan gayri nakit a
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun kabulüne; Bakırköy 5. Asliye Ticaret Mahkemesi'nin 30/12/2020 Tarih 2019/349 Esas 2020/751 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA;"1-Davalı ... aleyhine açılan davanın reddine …
 
 ## İstanbul BAM 13. HD 2024/989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042129300)
 
 Dava, genel kredi sözleşmesinden kaynaklı nakdi ve gayrinakdi alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptali istemine ilişkindir.
 
@@ -77,6 +83,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 12. HD 2024/983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042291400)
+
 Dava, genel kredi sözleşmesinden kaynaklanan borca müteselsil kefilin sorumluluğu nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -90,6 +98,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurula
 
 ## Ankara BAM 21. HD 2024/969 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076760600)
+
 Dava; taraflar arasında yapılan genel kredi ve kefalet sözleşmeleri gereğince gayrinakit krediler kapsamındaki çek yaprakları ile teminat mektuplarının karşılıklarının depo edilmesi istemine ilişkindir.
 
 …
@@ -102,6 +112,8 @@ Somut olaya gelince, davacı banka ile davalı ... ..Şirketi arasında 27/01/20
 Maddesinde açıkça gayri nakit krediler yönünden kefillere yönelik depo sorumluluğuna ilişkin düzenleme yapıldığı, davaya konu çeklerin düzenleme tarihi dikkate alındığından 14/11/2016 tarihli sözleşme kapsamında verildiğinin açık olduğu, davacı bankanın 33 adet çek yaprağından kaynaklı depo sorumluluğunun devam ettiği ve yaprak başına 1.600,00 TL talep ettiği gözetildiğinde 33 x 1.600,00 TL = 52.800,00 TL depo talebi isteminin yerinde olmakla ilk derece mahkemesince açılan davanın kısmen kabulü ile 17/05/2013 tarih TM2538 nolu ve 13/11/2013 tarihli TM2678 nolu teminat mektupları bedeli olan 231.132,68 TL'nin ve 52.800,00 TL çek sorumluluk bedeli olmak üzere toplam 283.932,68 TL'nin davacı banka nezdinde açılacak faiz getirmeyecek bir hesapta deposunu teminen davalılardan tahsiline ve davadan sonra nakde dönüşen mektup tutarı olan 822.000,00 TL'nin 17/12/2018 tarihinden itibaren avans faizi ile birlikte davalılardan tahsiline, fazlaya ilişkin istemin reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olduğundan davacı vekilinin bu kısma yönelik istinaf başvurusunun kabulü ile kararın bu yönüyle kaldırılması gerekmiştir.
 
 ## Ankara BAM 21. HD 2024/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076330000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile ... arasında Genel Kredi Sözleşmesi akdedildiğini, Genel Kredi Sözleşmesine istinaden borçluya Ticari Kredi kullandırıldığını ve KMH hesabı açıldığını, Genel Kredi Sözleşmesinin ... tarafından müteselsil kefil sıfatıyla imzalandığını, sözleşme uyarınca kullandırılan krediye ait taksitlerin sözleşmeye uygun olarak vadesinde ödenmemesi üzerine hesabın kat edilmesine rağmen borcun ödenmemesi üzerine alacağın tahsiline yönelik olarak başlatılan icra takibinin davanın haksız itirazı üzerine durduğunu iddia ederek davalının Ankara 17. İcra Müdürlüğünün 2019/5861 Esas dosyasına yapmış olduğu itirazın iptali ile takibin devamına karar verilmesi talep ve dava etmiştir.
 
@@ -121,6 +133,8 @@ Müvekkili banka ile dava dışı borçlu ... arasında akdedilen 12.03.2013 tan
 
 ## İstanbul BAM 12. HD 2024/902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058401200)
+
 …
 
 : Dava, genel kredi sözleşmesinden kaynaklı nakdi ve gayrınakdi 19 adet çek kanuni karşılık tutarının depo edilmesi için yapılan icra takibine vaki itirazın iptaline ilişkindir. İcra takibinde; asıl borçlu ve müteselsil kefil bakımından toplamda, ipotek limiti düşülmeden 1.074.489,61-TL (müteselsil kefil bakımından 1.072.216,41-TL) alacak talep edilmiş, toplam borç tutarından ipotek limiti düşülerek asıl borçlu bakımından ipotek limiti dışında kalan 84.489,61-TL alacağa %62 oranda temerrüt faizi, %5 gider vergisi işletilmesi istenilmiştir. Dava dilekçesinde ise; bu alacağın 891.120,94-TL ticari kredi, kalanın kredi kartı ve KMH'den kaynaklandığı bildirerek kredi kartı ve KMH hesabına %28,08 oranda temerrüt faizi işletilmesi talep edilmiştir.Dava dilekçesinde talep olunan ,nakit alacağın toplamı takipte talep olunan miktarı 1.600-TL aşmakta olup, takipten sonra davadan evvel nakde dönüşen 1600-TL gayrinakit alacağın nakit alacağa ilave edildiği, buna göre takipte talep olunan alacak tutarları 889.520,94-TL ticari kredi + 184.968,67-TL = 1.074.489,61-TL olarak ayrıştırıldığı belirlenmektedir.
@@ -138,6 +152,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2024/898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047717700)
+
 Bu nedenle, mahkemece, asıl davada davalı lehine İİK'nın 67/2. maddesi hükmü uyarınca kötüniyet tazminatına hükmedilmesi gerekirken, bu taleple ilgili olumlu olumsuz bir karar verilmemesi usul ve yasaya aykırı olduğundan karşı davacı vekilinin bu yöndeki istinaf sebebinin kabulü ile hükmün bu yönden düzeltilmesi gerekmiştir. Dava açıldıktan sonra ortaya çıkan bir olgu nedeniyle artık dava konusu edilen talep hakkında olumlu ya da olumsuz bir karar verilmesine gerek ya da neden kalmıyorsa dava konusuz kalır. HMK’nın ''Esastan sonuçlanmayan davada yargılama gideri'' başlıklı 331/1 maddesiyle “Davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hâllerde, hâkim, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder.'' hükmü düzenleme altına alınmış olup, mahkemece davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilirken yargılama giderlerinin tayininde tarafların, davanın açıldığı tarihteki haklılık durumu belirlenerek yargılama giderleri hüküm altına alınması gerekir.
 Bir diğer deyişle, davanın konusuz kalması hâlinde mahkemece yargılamaya devam edilerek, davanın açıldığı tarih itibariyle hangi tarafın haklı olduğunun tespit edilip, yargılama giderleri ve vekalet ücretinin buna göre haksız olduğu tespit edilen tarafa yüklenmesine karar verilmelidir.Somut olayda, dava konusu borç, dava açıldıktan sonra ödenmiş olduğundan dava konusuz kalmış ise de asıl davada genel kredi sözleşmesinde asıl davalıya müteselsil kefil olarak atfen bulunan imzanın asıl davada davalının eli ürünü olmadığına dair ATK raporu bulunmaktadır. Bu şekilde asıl davada davalının esasında dava açıldığı tarihte haklı olduğu, eldeki dava açıldığı tarihte davalının davanın açılmasına sebebiyet vermediği anlaşılmaktadır.
 
@@ -146,6 +162,8 @@ Bir diğer deyişle, davanın konusuz kalması hâlinde mahkemece yargılamaya d
 HÜKÜM: Yukarıda açıklanan gerekçelerle; Davacı- karşı davalı vekilinin karşı davaya yönelik istinaf başvurusunun esastan reddine; davalı- karşı davacı vekilinin asıl davaya yönelik istinaf başvurusunun HMK'nın 352/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2024/884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041750200)
 
 İnşaat Şirketi bakımından ise dava konusu teminat mektubunun yargılama sırasında nakde çevrilen kısmının tazmin tarihlerinden itibaren faiz işletilmek suretiyle davalı ... İnşaat Şirketi'nden tahsiline, nakde çevrilmeyen kısmının davacı banka nezdinde faiz getirmeyen bir hesapta depo edilmesine karar verilmiştir.Davacı vekili tarafından ileri sürülen istinaf sebebi; davalı kefillerin genel kredi sözleşmesin uyarınca gayrınakdi alacakların depo edilmesinden de sorumlu oldukları yönündedir. Dosyaya mübrez davacı ile davalı ...
 Şirketi arasındaki genel kredi sözleşmesinin gayrınakdi kredilere ilişkin 8.04 maddesinin g bendinde, bankanın sebep göstermek zorunda olmaksızın; üç günlük süre içinde mevcut kefillerin değiştirilmesini veya yeni kefil ve teminat gösterilmesini, ve/veya ödemeye davet edilmemiş ve komisyon Müşteri tarafından düzenli olarak ödenmiş olsa dahi, göreceği lüzum üzerine, teminat mektubu ve kontrgaranti muhteviyatının o tarihteki ana para, faiz, komisyon gider vergisi ve diğer masrafları ile birlikte nakden ve defaten, faiz getirmeyen bir hesapta bloke edilmek üzere 3 gün içinde bankaya depo edilmesini talep etmeye; bu talebin yerine getirilmemesi halinde ihtiyati haciz ve diğer kanun yollarına başvurmaya yetkili olduğu kararlaştırılmıştır. Davacı banka vekilinin iddiasının aksine genel kredi sözleşmesinin bu hükmü kefillerin gayrınakdi alacakların depo edilmesinden sorumlu olduklarına ilişkin bir hüküm içermemektedir. Genel kredi sözleşmesinde kefillerin sorumluluğunun kapsamını düzenleyen başkaca bir hüküm de bulunmamaktadır. Davalı kefillerden ...
@@ -156,6 +174,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; Davacı- karşı davalı vekilinin
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030716900)
 
 Maddesinde "Refinansman ve Sendikasyon Sözleşmesi" nin mevcut Genel Kredi Sözleşmesine konu borcu sona erdiren ve/veya bu borcu ortadan kaldıran bir sözleşme olmadığı gibi söz konusu sözleşme yalnızca bankalar tarafından borçlulara kullandırılan kredilerin tahsilinde ortak bir karar alınması ve garame oranlarının belirlenmesine ilişkin olduğu savunulmaktadır.Davaya ve talebe konu Refinansman ve Sendikasyon Sözleşmesi kapsamında alacağın teminatı olarak bir çok taşınmaz ipoteği, hisse rehni ve Ticari işletme rehni alındığı, ipotek senetlerinin 2. veya 3.
 Derece müşterek ve garame ipoteği şeklinde tanzim edildiği ,ipotekli taşınmazların bir kısmının paraya çevrildiği anlaşılmıştır.Anılan durum karşısında ve tüm dosya ve deliller birlikte değerlendirildiğinde ; ihtiyati hacze itiraz edenler tarafından talep eden banka ve diğer alacaklı bankalar ile değişik tarihlerde tadil edilen "Refinansman ve Sendikasyon Kredisi Sözleşmesi" ile yenilendiği, borçluların aynı zamanda birbirlerinin müşterek borçlu ve müteselsil kefilleri oldukları ve mal varlıklarının talep eden bankanın da aralarında bulunduğu bankalara garameten rehin olarak verildiği, Refinansman ve Sendikasyon Kredi Sözleşmelerinde temerrüt ve kredilerin geri çağrılması ile ilgili düzenlemelerin yer aldığı, Sözleşmenin 16.1.2 maddesi uyarınca kredinin geri çağrılması için gerekli kredi verenlerin en az %75 inin onayın gerektiği yönünde düzenleme bulunduğu bu kapsamda mevcut delil durumu itibari ile ihtiyati haciz talep eden banka tarafından taraflar arasında düzenlenen sözleşmelere istinaden düzenlenen rehinlere ve sözleşmelerin tadil metinlerine ilişkin belgelerin ve sözleşmenin ilgili maddelerinin incelenmesinde talep eden tarafından sunulan deliller ile yaklaşık ispat için

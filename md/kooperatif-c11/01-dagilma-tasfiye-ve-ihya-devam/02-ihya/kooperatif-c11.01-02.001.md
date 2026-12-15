@@ -38,9 +38,13 @@ Danıştay Dokuzuncu Dairesince kısmen bozulması üzerine, bozma kararına uyu
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2024/340 E., 2024/758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076955500)
+
 6102 sayılı Türk Ticaret Kanunu'na 26/06/2012 tarih ve 6335 sayılı Kanun'un 38. maddesiyle eklenen geçici 7. maddede de, (10/09/2014 tarih ve 6552 sayılı Kanun'un 133. maddesiyle yapılan değişiklik uyarınca) 01/07/2015 tarihine kadar bu maddede sayılan hâlleri tespit edilen ya da bildirilen anonim ve limited şirketler ile kooperatiflerin tasfiyeleri ve ticaret sicilinden kayıtlarının silinmesinin, ilgili kanunlardaki tasfiye usulüne uyulmaksızın bu madde uyarınca yapılacağı ve bu madde gereğince tasfiye edilmeksizin ünvanı silinen şirket veya kooperatiflerin alacaklıları ile hukuki menfaatleri bulunanların haklı sebeplere dayanarak mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebileceği düzenlenmiştir.
 
 ## Danıştay 10. D. 2016/14436 E., 2021/1943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680245300)
 
 Davacı tarafından, dava konusu araziyi 49 yıllığına Orman Genel Müdürlüğünden kiralamak suretiyle kullandıkları, bitişiğindeki tarım arazileri ile aynı yapıda olduğu, üzerinde keçiboynuzu ve yabani zeytin ağaçları bulunduğu, organik tarımsal üretim yaptıkları bu alanın tamamen atılmış gibi destekleme kapsamına alınmamasının haklı ve yasal bir dayanağı bulunmadığı, fındık üretimi yapan çiftçiler için Hazineden kiralanan arazilerde bile destekleme verildiği ileri sürülmektedir.
 
@@ -53,6 +57,8 @@ Davalı … Bakanlığı tarafından, dava konusu Tebliğ’in dayanağı Tarım
 Ek 12. Maddesinde ise "Bozuk veya verimsiz orman alanları; ağaçlandırma, erozyon kontrolü ve rehabilitasyon çalışmalarına konu edilir. Bu alanlarda; mevcut türlerden gerekenler korunur, aşılanır ve/veya rehabilite edilir. Ayrıca orman içi boşluk alanlar, bölgede doğal olarak yetişen türlerle ekim, dikim ve aşılama suretiyle imar-ihya ve/veya rehabilite edilerek doldurulur. Ağaçlandırılan, erozyon kontrolü yapılan, imar-ihya ve rehabilite edilen sahalardan elde edilen odun dışı orman ürünleri; öncelikle bu sahaların bakımını gerçekleştiren köy tüzel kişiliklerine, tarımsal kalkınma kooperatiflerine, 5200 sayılı Kanunla kurulmuş üretici birlikleri ve birliklere ve/veya yöre halkına tarife bedeli ile verilebilir." hükmü yer almıştır.
 
 ## Yargıtay HGK 2024/3 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998076600)
 
 Davacı vekili; ihyası talep edilen ... İnş. Oto. Emlak Day.
 
@@ -75,6 +81,8 @@ Hatta davacı 6102 sayılı Kanun'un Geçici 7 nci maddesi gereğince yapılan i
 Davalının temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2017/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330530400)
 
 Mahkemece, daha önce kesinleşen mahkeme ilamıyla 01.05.1995-01.05.2004 tarihleri arasında 2926 Sayılı Yasa'ya göre Tarım Bağ-Kur sigortalısı olduğuna karar verilen davacının, prim kesintisi bulunmayan 01.05.2004-01.05.2008 tarihleri arasındaki dönem için de tespite karar verilmiş ise de, hüküm dosya kapsamındaki belgelere uygun bulunmamaktadır.
 
@@ -100,6 +108,8 @@ Bu durumda, kooperatifin ihyası istemi çekişmesiz yargı işi niteliği taş�
 
 ## Yargıtay 4. HD 2025/13446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188502200)
+
 Davacı vekili dava dilekçesinde; davacı şirketin dava dışı ... Bankası A.Ş. ile kredi sözleşmesi imzaladığını, anılan sözleşmeye göre şirket yetkilisi ...’nun herhangi bir sağlık sorunu sebebiyle vefat etmesi halinde davalı şirket tarafından davacıya “vefat tazminatı” ödeneceğinin kararlaştırılmış olduğunu, müvekkili şirket yetkilisi ...’nun geçirdiği kalp krizi sebebiyle ...
 
 …
@@ -115,6 +125,8 @@ Bu durumda, davacı şirketin sicilden terkin edilmekle, tüzel kişiliği sona 
 Yukarıda (1) numaralı bentte açıklanan nedenle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/4798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177098900)
 
 Davacı vekili dava dilekçesinde; işçilik alacağı ödemesinden doğan alacağın tahsili için Ankara 2. Asliye Hukuk Mahkemesinin 2021/313 E. sayılı dosyasında ihyası istenilen şirket hakkında dava açıldığını, 12.09.2024 tarihli yetki belgesi ile adı geçen şirket hakkında ihya davası açılması için kendilerine kesin süre verildiğini ileri sürerek şirketinin ihyasına karar verilmesini talep etmiştir.
 
@@ -133,6 +145,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 10. HD 2024/10322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099990600)
+
 Davalı Kurum vekili cevap dilekçesinde özetle; davacının davasının hukuksal dayanaktan yoksun, usul ve hukuka aykırı olması nedenleriyle reddi gerektiğini, yasal koşulların gerçekleşmemiş olması nedeniyle davanın reddine, yargılama giderleri ile vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -150,11 +164,15 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/4321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112381400)
+
 Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyle sınırlı ve usulüne uygun olarak istinaf inceleme ve denetiminin yapıldığı; dosya içeriği, kararın dayandığı gerektirici sebepler ve delillerin takdirinde bir isabetsizlik bulunmadığı, yine terkin işleminin Ticaret Sicil Gazetesince 25.06.2015 tarihinde yayınlanarak kooperatifin tüzel kişiliğine son verildiği, kooperatifin tüzel kişiliğine son verilmesine rağmen, kooperatif üyesi davacı tarafından alacak davası açıldığı, ticaret sicilden terkin ile tüzel kişiliği sonlandırılan kooperatifin ihya edilerek yeniden ticaret siciline tescil ve ilan edilmesi gerektiği, ihyanın TTK'nın 547. maddesi gereğince ek tasfiye niteliğinde olduğu, her ne kadar davalı 5 yıllık hak düşürücü sürenin geçtiğini iddia etmiş ise de ek tasfiyede hak düşürücü sürenin söz konusu olamayacağı, delillerin toplandığı ve mahkemesince sınırlı olarak kooperatifin ihyasına ilişkin verilen kararda usul ve yasaya aykırılık bulunmadığı anlaşıldığından, davalı ...'ün temyiz istemleri yerinde görülmemiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi kararına ilişkin davalı ...'ün tüm temyiz istemlerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094180600)
 
 İlk derece mahkemesince, kooperatifin ihyası davasında; davacı ile terkin edilen kooperatif arasında görülmekte olan dava bulunduğundan, 6102 sayılı Türk Ticaret Kanunu ve 6335 sayılı Kanun çerçevesinde davacının ihya talep etmekte hukuki menfeati bulunduğu ve bu aşamada Ticaret Sicil Müdürlüğü'nce tasfiye/terkin yapılmasının yerinde olmadığı gerekçesiyle, kooperatifin ihyasına karar verilmiştir.
 
@@ -168,6 +186,8 @@ Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi kararına ilişkin davacı veki
 
 ## Yargıtay 6. HD 2024/2059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095350400)
+
 İlk Derece Mahkemesince; kooperatifin ihyası davasında, asıl davadaki davalı ... aleyhine açılan davanın husumet yokluğundan reddine, diğer davalılar yönünden kooperatifin 18.06.2009 tarihinde tasfiye kapanışı yapılarak sicilden terkin edildiği, terkin edilen kooperatif hakkında Dikili Asliye Hukuk Mahkemesinin 2018/260 E. sayılı dosyasında açılan kooperatif üyeliğinden kaynaklanan davalı kooperatif adına kayıtlı taşınmazın tapusunun iptali ile davacı adına tescili talebine ilişkin davanın derdest olduğu anlaşıldığından davanın kabulüne karar verilmiştir.
 
 …
@@ -177,6 +197,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, istinaf nedenleriyle
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararına ilişkin asıl davada davalı ...'in tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 4. HD 2024/1539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114037800)
 
 Davalı ..., ... ve ... vekili savunmasında özetle; davanın reddini savunmuştur.
 
@@ -193,6 +215,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989590800)
 
 Davacı vekili dava dilekçesinde, Logart Yazılım Danışmanlık Ltd. Şti.nin tasfiye işlemleri aşamasında firma adına kayıtlı aracın yedieminde bulunduğunu, şirket hakkında resen terk işlemi uygulandığından araçla ilgili herhangi bir işlem yapılamadığını, halen şirket adına kayıtlı aracın yedieminden çıkarılması ve tasarrufta bulunulabilmesi için sicilden resen terkin edilen şirketin ek tasfiye işlemlerinin yapılması gerektiğini belirterek Logart Yazılım Danışmanlık Ltd. Şti.'nin ek tasfiyesine, müvekkilinin veya mahkemece uygun görülecek başkaca bir kimsenin tasfiye işlemleri için yetkilendirilmesine, kararın tescil ve ilanına karar verilmesini talep etmiştir.
 
@@ -212,6 +236,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2023/4609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958318200)
+
 Davacı vekili dava dilekçesinde; davacı şirket tarafından dava dışı ... İnşaat ve Turizm Ticaret Limited Şirketi hakkında İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 2020/524 E. sayılı dosyası ile açılan iflas davasının yargılaması sırasında söz konusu şirketin terkin edilmiş olduğunun anlaşılması üzerine taraflarına ihya davası açmak üzere süre verildiğini ileri sürerek şirketin ihyasına karar verilmesini talep etmiştir.
 
 …
@@ -229,6 +255,8 @@ tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak a
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/3496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942605400)
 
 Müvekkilinin 01.09.1994 ile 10.09.2014 tarihleri arasında çiftçilik yaptığı ve ...
 Tarım Bağ-Kur ve ... tarım sigorta numarası sigortalı olarak primlerinin tamamını ödediği, emeklilik için gerekli olan prim gün sayısının 7.209 ve yaş şartı olan 50 yaşını doldurduğunda 04.01.2021 tarihinde emeklilik talebinde bulunduğu, davalı kurumun 17.02.2021 tarih ve 20492409 sayılı yazısı ile yaş ve gün koşulunu yerine getirmediği için emeklilik talebi yerine getirmediğini bildirdiği, davalı kuruma 04.03.2021 tarih ve 21380400 sayı sırasına kayıtlı itiraz yapıldığı ancak yasal süre içinde cevap verilmediği için yasa gereği itirazının reddedildiği, davacının 01.09.1994 ile 30.04.2008 tarihleri arasındaki 2926-ek-17 ihya talebinin davalı kurum tarafından kabul edildiği ve prim borcunun ödendiği, 01.05.2008 ile 10.09.2014 tarihleri arasındaki 2926-zorunlu sigortalılık gereği davacının her ay primlerini düzenli olarak ödediği, davacının 2926-ek-17 ihya talebinin davalı kurum tarafından itiraza uğramadan kabul edilerek ve primlerinin tahsil edildiği, 2926 sayılı kanun kapsamında zorunlu sigortalılığı sırasında prim ödenirken davacının sigortalılığına itirazda bulunulmadığı, emeklilik aylığı bağlama talebinde bulunulduğunda, gün ve yaş şartları tamamlanmadığından bahisle emeklilik

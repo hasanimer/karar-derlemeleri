@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/38 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246343100)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, 20.06.2010 ve 03.10.2010 tarihli genel kurul toplantılarında kanuna, anasözleşmeye ve iyiniyet kurallarına aykırı kararların alındığını ileri sürerek, sosyal tesislerin kiraya verilmesi, işletme kooperatifi kurulması, sosyal tesislerin intifa hakkının 49 yıllığına kurulacak işletme kooperatifine verilmesi, yükleniciden bağımsız bölüm alan 74 kişinin bu kooperatife ortak olması, adiat alınması ve yüklenici ile bazı üyelerin borçlarının silinmesine ilişkin kararların iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -38,10 +40,14 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 3. HD 2012/21351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524586600)
+
 Tapulu taşınmazın satışına ilişkin sözleşme resmi biçimde yapılmadığından hukuken geçersizdir (TMK.md.706, BK.md.213, Tapu Kanunu md.26 ve Noterlik Kanunu md.60). O nedenle geçerli sözleşmelerde olduğu gibi taraflarına hak ve borç doğurmaz. Bu durumda taraflar verdiklerini haksız iktisap kuralları gereğince geri isteyebilirler. Ancak, taraflar arasında harici de olsa bir sözleşme olduğundan dava BK.nun 125 maddesine göre 10 yıllık zamanaşımına tabidir. Ayrıca zamanaşımı borcun muaccel olması ya da ifanın imkansız hale geldiği tarihinde başlar.Somut olayda, davacıya arsa sahibi olarak kendisine düşecek bağımsız bölümler karşılığı kooperatif hissesi devri sözleşme tarihi 17.09.2001 ise de, davacı kooperatif üyesi olarak üye defterine kaydedilmiş, genel kurul toplantılarına çağrılmış, bu nedenle inşaat tamamlanarak tapu kaydının devrini beklemiştir. ... Asliye Ticaret Mahkemesine 29.04.2009 tarihinde, 2009/264 Esas sayılı dosyada görülen tapu iptali ve tescil davası açmış, dava reddedilmiş ise de henüz kesinleşmemiştir.
 Yani ifa henüz imkansız hale gelmemiş, zamanaşımı da bu nedenle başlamamıştır.Bu durumda mahkemece işin esasına girilerek öncelikle tapu iptal ve tescil davasının kesinleşmesi beklenmek suretiyle sonucuna göre davanın esası hakkında bir karar verilmesi gerekirken, yanılgılı gerekçe ile red kararı verilmesi usul ve yasaya uygun görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 23. HD 2012/7526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558738800)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı ve eski yönetim kurulu üyesi olduğunu, kooperatifin 18.07.2010 tarihinde yapılan genel kurulunda gündemin 5. maddesinde yönetim kurulunun ibrasının görüşüldüğünü, oylamada 25 red oyuna karşı 36 kabul oyu ile yönetim kurulunun ibra edilmediği yönünde karar oluşturulduğunu, 36 kabul oyu alan yönetim kurulunun ibra edilmesi gerekirken ibra edilmeme şeklinde karar oluşturulmasının hukuka aykırı olduğunu, yönetim kurulunun ibra edilmemesi nedeniyle müvekkilinin yeniden aday olma ve seçilme hakkının da elinden alındığını ileri sürerek, yönetim kurulu üyelerinin ibra edilmemesine ilişkin 5 numaralı kararı ile yönetim ve denetim kurulunun seçimine dair 7 numaralı kararın yönetim kurulunun seçilmesine ilişkin bölümünün iptalini talep ve dava etmiştir.
 
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2012/7478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556296200)
+
 Davalı vekili asıl ve birleşen davalarda, toplantıya 40 ortağın asaleten, 25 ortağın vekaleten katıldığını, toplantı başladıktan sonra, toplantı açılırken sonradan imzası alınarak salona girenlerin oy hakkının bulunduğunu, divan başkanı ve iki Bakanlık temsilcisinin oyları tek tek sayarak tutanağa geçirdiğini, genel kurulun yapılmasında ve oylamada oyların sayım ve dökümünde usul ve yasaya aykırı bir husus olmadığını, aidatın çoğunluk kararıyla alındığını savunarak davanın reddini istemiştir .
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davalı kooperatifin 27.06.2010 tarihli genel kurulunda yapılan işlemlerin ve alınan kararların usul ve yasaya, kooperatif ana sözleşmesine ve iyi niyet kurallarına aykırı olmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -80,6 +88,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, birleşen dosyası
 
 ## Yargıtay 23. HD 2012/7094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555693100)
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin ortağı olduklarını, 01.03.2009 tarihli genel kurulun iptaline karar verildiğini, bu genel kurulda seçilen yönetim kurulunun aldığı karar ve hazırladığı gündemle toplanan 08.11.2009 tarihli genel kurulda alınan kararların da mutlak butlanla batıl olduğunu, alınan kararların iptali için açılan davanın devam ettiğini, 01.03.2009 tarihli genel kurulda alınan kararların iptaline karar verildiğinden 12.12.2010 tarihli genel kurulun da yetkisi olmayan kişilerin çağrısı ile toplandığını, alınan kararların baştan itibaren geçersiz ve iyiniyet kurallarına, kanuna ve anasözleşmeye aykırı olduğunu, bununla ilgili olarak genel kurula önerge verdiklerini, alınan kararlara muhalif olduklarının tutanaklara şerh verildiğini, alınan tüm kararların iptalinin gerektiğini ileri sürerek, 12.12.2010 tarihli genel kurulun ve alınan tüm kararların mutlak butlan ile geçersiz olduğunun tespitine ve iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacıların eski yönetim kurulu üyesi olduklarını, 08.11.2009 tarihli genel kurulda alınan kararlar uyarınca haklarında sorumluluk davası açıldığını, bu davanın olası sonuçlarından kurtulabilmek amacıyla kooperatif genel kurullarının iptalini talep ettiklerini, iptali istenilen 12.12.2010 tarihli genel kurullara ilgili kooperatif gündemini hazırlayan ve çağrı yapan yönetim kurulunun 08.11.2009 tarihli genel kurulda seçildiklerini, iptal kararının geçmişe etkili olmadığını, genel kurulda alınan kararların iptaline kadar hüküm ve sonuç doğurmaya devam edeceğini, iptal kararına rağmen kooperatif organlarının yok sayılamayacağını savunarak, davanın reddini istemiştir.
@@ -95,6 +105,8 @@ Genel kurulun toplantıya çağrılmasındaki usulsüzlük tek başına, o topla
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/5972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553939400)
 
 Davacılar vekili, davalı kooperatifin 22.02.2009 tarihli genel kurulunda yönetim ve denetim kurulu üyelerinin ibra edilmemelerine ve haklarında hukuki ve cezai girişimde bulunmak üzere denetim kuruluna yetki verilmesine karar verildiğini, ancak 30.05.2010 tarihli genel kurulda verilen bir önerge üzerine, ibra edilmeyen bu yönetim ve denetim kurulu üyelerinin durumu yeniden oylanarak, karar nisabı sağlanmadan, ibralarına ve haklarında devam eden sorumluluk davasının geri çekilmesine hukuka aykırı olarak karar verildiğini, bu konuda ancak mahkemece karar verilebileceğini ileri sürerek, 30.05.2009 tarihli genel kurulun 9. maddesinde alınan kararların iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı ve müdahil vekillerinin temyi
 
 ## Yargıtay 23. HD 2012/4631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549736800)
+
 Davacı vekili, davacının, davalı kooperatifin 10.06.2007 tarihinden önceki denetim kurulu üyelerinden olduğunu, yönetim kurulunun toplantı nisabı olmadan olağanüstü genel kurul kararı aldığını, genel kurulda alınan kararların anasözleşmeye ve yasaya aykırı olduğunu ileri sürerek,10.06.2007 tarihli olağanüstü genel kurulda alınan kararlarının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -132,6 +146,8 @@ SONUÇ:Yukarıda (1) no'lu bentte açıklanan nedenlerle, davacı vekilinin temy
 
 ## Yargıtay 23. HD 2012/4332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45509200)
+
 Davacı, davalı kooperatifin 13.04.2008 tarihli genel kuruluna eski başkan sıfatıyla katıldığını, alınan kararlara şerh koyduğunu, toplantıya toplam 51 kişinin katıldığını, vekaletname olmadan katılmayan üyelerin yerine oy kullanıldığını, ayrıca oy kullananlardan bir kısmının daha önce ihraç edildiklerini, kararların yeter sayıya ulaşılmadan alındığını ileri sürerek, 13.04.2008 tarihli genel kurul kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -145,6 +161,8 @@ Somut olayda ise, 13.04.2008 tarihli genel kurul toplantısı 86 kayıtlı orta�
 S o n u ç: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacı yararına (BOZULMASINA)
 
 ## Yargıtay 23. HD 2012/3914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540226500)
 
 Davacılar vekili, 23.05.2009 tarihli olağan genel kurul toplantısında yönetim kurulunun ibra edildiğini ve fakat yönetimle ilgili açılmış olan ceza ve hukuk davaları hakkında genel kurula ayrıntılı bilgi verilmediğini, ibranın yasal olmadığını, denetim kurulu ibrasında da davacıların muhalefetlerinin dikkate alınmadığını, 2008 yılı bilançosunda, kooperatif zarar etmediği halde zarar etmiş gibi gösterildiğini, otel, fuar ve sağlık ocağı arsalarının satışı konusunda yönetime yetki verilmesinin Kooperatifler Kanununun 42. maddesine aykırı olduğunu, gündem maddeleri arasında gayrimenkul satışı ile ilgili bir maddesi olmamasına rağmen görüşme yapıldığını, verilen yetkinin genel kurulun devredilemez yetkileri arasında olması nedeniyle yerinde olmadığını, ayrıca bazı gündem maddeleri görüşülürken nisabın düştüğünü ileri sürerek, 23.05.2009 tarihli olağan genel kurul toplantısında 3,4,5,6,7,8,9,10,11 numaralı kararların iptaline karar verilmesini talep ve dava etmişlerdir.
 
@@ -169,6 +187,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2012/3725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45514900)
+
 Davacılar vekili, müvekkillerinin kooperatif üyesi olduğunu, davalı kooperatifin 26.07.2009 tarihli genel kurul toplantısında alınan kararların gerek Kooperatifler Kanunu’nun 53. maddesine, gerekse kanunun emredici hükümlerine aykırı olduğunu ileri sürerek, iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, kooperatif genel kurulunda alınan kararların kanuna, anasözleşmeye ve iyiniyet kurallarına uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -183,6 +203,8 @@ Somut olayda ise, 26.07.2009 tarihli genel kurul toplantısı 1086 kayıtlı ort
 Buna göre, karar yeter sayısı, görüşmeler sırasında hazır bulunan üye sayısı üzerinden hesaplanması gerektiğinden, anasözleşmenin 33. maddesinin 2. fıkrasındaki “yarıdan fazlası” ibaresi karşısında, 339’un yarısından fazlası olan 170’dir. Bu durumda, 6. madde ile ilgili toplantı ve karar nisabı oluşmuş ise de, 8. maddede ise 75 red oyuna karşılık, 185 kabul oyu ve oyçokluğu ile karar alınmış olup, toplam 260 ortak katılmıştır. Her alınan karar için bulunması gereken toplantı nisabına (272) 8. maddede ulaşılamadığından, alınan kararın Yasa’nın 45/2. ve anasözleşmenin 33/1. maddesi uyarınca mutlak butlan ile batıl olduğunun tespitine karar verilmesi gerekirken, yanılgılı gerekçe ile davanın reddine karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 23. HD 2012/3690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539296800)
 
 Davacı vekili, müvekkili kooperatifin ortağı olan davalıların kooperatif ortaklığından ihraç edildiğini, üyelikleri sırasında çekilen kura sonucu adlarına isabet eden konutların tapularının davalılar adına oluşturulduğunu, ihraç edilen davalılar adına olan tapunun iptali gerektiğini ileri sürerek, davalılar adına olan tapu kayıtlarının iptali ile davacı adına tesciline karar verilmesini talep ve dava etmiştir.
 

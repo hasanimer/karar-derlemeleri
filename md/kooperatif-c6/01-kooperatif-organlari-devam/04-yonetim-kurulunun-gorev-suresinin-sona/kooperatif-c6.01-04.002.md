@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248232500)
+
 Davacı vekili, davalı kooperatifin feshi ve tasfiye kurulu atanması için açtıkları dava sırasında davalı kooperatifi temsil edecek organ olmaması sebebiyle kooperatife kayyım atanması için taraflarına süre verildiğini ileri sürerek, davalı kooperatife kayyım atanmasını talep ve dava etmiştir.
 
 Davalı kooperatif temsilcisi, davaya cevap vermemiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 23. HD 2013/304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248233200)
+
 Davacı vekili, davalı kooperatifin feshi ve tasfiye kurulu atanması için açtıkları dava sırasında davalı kooperatifi temsil edecek organ olmaması sebebiyle kooperatife kayyım atanması için taraflarına süre verildiğini ileri sürerek, davalı kooperatife kayyım atanmasını talep ve dava etmiştir.
 
 Davalı kooperatif temsilcisi, davaya cevap vermemiştir.
@@ -55,6 +59,8 @@ Davalı kooperatifin tüzel kişiliği tasfiye sona erip sicilden terkin edilinc
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2011/10598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031241400)
 
 Davacılar vekili, müvekkillerinin Uzman Tic. A.Ş’nin (B) ve (C) gurubu pay sahibi ve bu şirketin yönetim kurulu üyeleri olduklarını, anılan şirketin sahibi bulunduğu taşınmaz üzerinde alış-veriş merkezi inşa ettiğini, işletmek üzere davalı şirketin kurulduğunu, anılan şirketin kurucu ortak sıfatının bulunduğunu, aralarında hasılat kirası sözleşmesi de imzalandığını, işletmek üzere 2004 yılında kurulan davalı şirketin 2004-2005-2006-2007 ve 2008 yıllarına ilişkin genel kurul toplantısını yapmadığını, anasözleşmeye göre yönetim kurulun 3, denetim kurulunun ise 1 yıl süre ile seçildiğini, denetim kurulunun süresinin 2005, yönetim kurulunun ise 2007 yılında dolduğunu, şirketin organsız kaldığını ileri sürerek, anılan şirkete yönetim kayyımı atanmasına karar verilmesini talep ve dava etmiştir.
 
@@ -90,6 +96,8 @@ Kooperatifler Kanununun 98. maddesi atfıyla 6102 Sayılı TTK'nın 530/1. madde
 
 ## Kayseri BAM 6. HD 2025/1938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175180700)
+
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Yönetim kurulu oluşturulamayan yönetim organı bulunmayan davalı ... Anonim Şirketin, yurt dışı şubesinden şirket banka hesaplarına gönderilen paranın yetkisiz temsilci ... tarafından usulsüz olarak zimmetine geçirilmesi ve şirket faaliyet merkezinin genel kurul kararı olmadan taşınmış olması, işçilik alacakları ödenmeyen işçilerin şirkete karşı alacak davaları açmaları şirketin işleriin diğer ortak tarafından kurulan ... A.Ş'ye aktarılması nedenleri ile telafisi güç zararların gerçekleşmemesi için ...
 
 …
@@ -104,6 +112,8 @@ sözleşmesine ilişkin TBK'nun 506. maddesi uyarınca da varılabileceği (Bkz:
 Kayseri 1. Asliye Ticaret Mahkemesi 'nin 2023/1166 Esas sayılı, 09/09/2025 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle davacı vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188213100)
 
 Davacı vekili yasal süresi içinde sunmuş olduğu istinaf dilekçesinde özetle; dava dilekçesindeki açıklamalarını tekrar ederek ara kararın kaldırılmasını, davalı şirkete yönetim kayyımı atanmasını talep etmiştir.
 
@@ -121,6 +131,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## İstanbul BAM 13. HD 2025/1219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157212100)
+
 İle ...'nun müştereken atacakları imzalar ile şirketi temsil ve ilzama yetkili oldukları, bu hali ile davalı şirketin iş bu dava dosyalarında temsilinin mümkün olamadığı da anlaşılmıştır.Öte yandan anonim şirketlerde görev süresi biten yönetim kurulu üyelerinin bu sıfatlarının kendiliğinden düşeceğine dair bir hüküm bulunmaması nedeniyle görev süresi sona eren üyelerin, üyeliğinin askıda ve devam ettiği, yeni yönetim kurulu seçilene ve göreve başlayana kadar eski yönetimin görevine devam edeceğinin öncelikle kabulü gerekir. Zira, görev süresi sona eren yönetim kurulunun bu sıfatlarının, sürenin salt sona erme ile kendiliğinden düşeceğine ilişkin 6102 sayılı TTK'nda hüküm bulunmamaktadır. Bu itibarla, eski yönetim kurulunun görev süresinin bitmesi ile ortaklığın kendiliğinden organsız kaldığı söylenemeyecektir. Eski yönetim, bu tarz bir yorum sayesinde şirket için acil ve önemli bulunan iş ve işlemleri yapma olanağına da kavuşmuş ve böylece şirketin devamlılığı sağlanmış olacaktır.(Çamoğlu/Poroy/Tekinalp, Ortaklıklar ve Kooperatifler Hukuku, 2009, İstanbul, sh, 324; 11.
 Hukuk Dairesinin 08.02.2013 tarih ve 2012/6935 E, 2013/672 K sayılı ilamı v.b ilamları ) TTK'nın 530. maddesi anonim şirketlerin sona erme ve tasfiyesine ilişkin özel bir hüküm olup, kanunda aranan şartların mevcudiyeti halinde şirkete son ve uygun bir süre verilerek genel kurulun toplanıp yönetim kurulunu seçmesi için yahut mahkemece sadece genel kurul toplantısına çağrı ve genel kurulun toplanması için yasal diğer işlemleri yapmaya münhasır olarak bir yönetici kayyumu atanması mümkündür. Burada amaç, şirketin organ boşluğunun giderilmesi yönünde karar alınması için kayyum tarafından genel kurul toplantısının yapılmasının sağlanmasıdır. Verilen süre içerisinde genel kurul toplanmaz veya yönetim kurulu seçimi yapılamazsa artık şirketin feshine karar verilmesi gerektiği kanunun açık hükmüdür. TTK'nın 530/2. maddesinde, dava açıldığında mahkemenin gerekli önlemleri alabileceği de düzenlenmiş olup, bu düzenleme özel bir geçici hukuki koruma düzenlemesidir.
 
@@ -132,6 +144,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Birleşen davada davacının istina
 
 ## İstanbul BAM 45. HD 2025/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160416600)
+
 Yukarıda belirtilen gündem maddeleri yönelik herhangi bir itiraz bulamadığı ancak gündemin '' dilek ve temenniler'' başlıklı 13. Maddesinin görüşülmesi sırasında davacının gündemin 3.,4., ve 5. Maddelerinde alınan kararlara muhalefet ettiği, yine gündemin 7. Maddesinde yönetim kurulu ve denetim kurulu ibra etmediği alınan karara muhalefet ettiği , 8. Maddede yönetim ve denetimi kurulu üyeleri seçiminin kanuna ve tüzüğe aykırı bir şekilde yapıldığı , kendisinin de bağımsız aday olma dilekçesi verdiği ancak sandıklarda isminin bulunmadığı bu nedenle muhalefet ettiği, 11. Maddede tapusu kooperatif üzerine kayıtlı olan yerlerin kat malikleri kurulunda yönetimin temsil etmesinde kabul etmediği ve bu oylamada toplantı ve karar nisabının yeterli sayıda olmadığını ileri sürmüştür.Bilirkişi heyeti tarafından düzenlenen kök raporda özetle;''...Gündemin 8. maddesinde yönetim kurulu ile denetim kurulunun seçimi yapılmıştır. Genel kurulda blok liste veya çarşaf liste ile yönetim kurulu seçimi genel kurulun oyuna sunulmuş ve 26 red oyuna karşı 761 oyla blok liste ile yönetim kurulu seçiminin yapılmasına karar verilmiştir. Yapılan seçimde A blok liste 473 oyla yönetim kuruluna seçilmiştir.
 Bu tür liste ile yapılan seçimin Kanuna veya esas sözleşmeye aykırılığı yoktur. Ayrıca, davacıların iptal davası açmaları için 8. maddenin oylamasında muhalif oy vermeleri ve muhalefetlerim zapta geçirtmeleri gerekir.Bu yönde bir kayda rastlanmamıştır.Bu sebeble davacıların iptal davası açma hakları bulunmamaktadır.Gündemin 13. maddesinde dilek, ve temenniler bölümünde davacılardan ... ile ... gündemin 3, 4, 5 ve 7, maddelerine muhalif olduklarını, ... ise tüm maddelere muhalif olduğunu bildirmiştir. Dilek ve temenniler maddesinde muhalefet bildirmek geçerli değildir. Bu madde genellikle konulmakta ve gündemi belirlememektedir. Bu maddede sadece görüşler açıklanabilir, olumlu veya olumsuz fikirler ileri sürülebilir. Burada herhangi bir karar ve oylama yapılmaz. Dilek ve temenniler maddesinde yapılan bu muhalefet hukuken geçerli değildir.b)Gündemin 11. maddesinde yönetim kuruluna bazı yetkiler verilmiştir.
 
@@ -140,6 +154,8 @@ Bu tür liste ile yapılan seçimin Kanuna veya esas sözleşmeye aykırılığ�
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin davaya konu olan davalı kooperatif genel kurul kararının 8 no'lu kararı yönünden istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125195800)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davacıların, davalı kooperatifin ortaklarından oldukları, kooperatifin 10 üyeli olduğu, davalı kooperatifin 20/09/2009 tarih ve 2009/33 sayılı kararı ile davacıların kooperatif üyeliğinden çıkarılmalarına karar verildiği, verilen bu karara karşı davacılar tarafından İstanbul 15. Asliye Ticaret Mahkemesi'nin 2009/945 E.
 
@@ -151,6 +167,8 @@ Maddesindeki yönetim kurulu yedek üyeliğinin seçiminde, bakanlık temsilcisi
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davalı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul 8. Asliye Ticaret Mahkemesinin 2014/420 Esas, 2021/283 Karar sayılı ve 08/04/2021 tarihli kararının HMK'nun 353/1.b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110762100)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davacının vermiş bulunduğu avukatlık hizmetinden dolayı kooperatife üye kaydedildiği, kendisinden kooperatif üyelerince ödenen aidatların alınmamasına, kooperatif tasfiye edilirken daire kazanan kooperatif üyelerinin ödediği aidatlar ile verdiği ve faturaladığı avukatlık hizmet ücretlerinin takas mahsubu sonunda hesaplama yapılacağı hususunun üye kayıt kararında yer aldığı, bir müddet üyeliğinin devam ettiği, kooperatifin 19/07/2009 tarihli genel kurulunun 9/b maddesinde davacının ihracıyla ilgili bir düzenlemenin bulunmadığı, diğer ortakların ödediği aidat kadar serbest meslek faturası (verdiği avukatlık hizmeti karşılığı) kesmesine karar verildiği, davacı kesmeyince 18/08/2009 ve 18/09/2009 tarihlerinde 2 adet ihtarla bu makbuzları kesmesi, kooperatife göndermesinin bildirildiği, söz konusu makbuzların vekalet ücretinden düşülmek üzere istendiği, 03/11/2009 tarihli 3.
 
@@ -167,6 +185,8 @@ Yevmiye Numaralı ihtarnamesi ile tebliğ edildiği, davacının 11/01/2010 tari
 H Ü K Ü M:Gerekçesi yukarıda açıklandığı üzere,1-Davalı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 2018/1001 Esas, 2021/107 Karar sayılı ve 11/02/2021 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089952900)
 
 Şirket organlarının genel kurul tarafından seçilememeleri ya da toplantı/karar yeter sayılarının sağlanamaması nedeniyle karar alamayacak hale gelmeleri öncelikle TTK'nın 530/1.maddesinde düzenlenen “organsızlık nedeniyle fesih” davası kapsamına girmektedir. Aynı durumun TTK'nın 531.maddesi yönünden geniş anlamda bir haklı nedenle fesih sebebi olarak kabul edilebilmesi de mümkündür. Ancak TTK'nın 530.maddesinin organsızlık hali için özel hüküm teşkil etmesi, öncelikle bu hükmün uygulanmasını gerektirir. Dolayısıyla, şirketin durumunun kanuna uygun hale getirilmesi için süre verilmesi ve şirketin temsil ve ilzamı için davanın sonuna kadar gereken tedbirlerin alınması gibi organsızlık nedeniyle fesih davasına özgü aşamaların, davacı TTK'nın 531.maddesine dayanarak dava açmış olsa dahi uygulanması gerekir. TTK'nın 531.maddesi çerçevesinde feshin “ultima ratio” karakteri (son çare olma ilkesi) de bu yorumu destekler. Zira TTK'nın 530.maddesi organsızlık durumu giderilemez ise feshe karar verme dışında alternatif bir yetki tanımamaktadır.
 Ancak davacı, davasını TTK'nın 531.maddesine dayandıracak olursa, ağır işleyen ve uzun süreye yayılan fesih prosedürü yerine örneğin paylarının gerçek değerinin ödenmesi yoluyla şirketten çıkartılmasını talep etme hakkına sahip olacaktır. Başka bir ifadeyle, böyle bir durumda fesih kararı öncesindeki aşamalar için TTK'nın 530.maddesi, fesih kararı (fesih yerine duruma uygun düşen ve kabul edilebilir başka çözümlere hükmetme yetkisi) için ise TTK'nın 531.maddesi uygulanmalıdır. (Ayoğlu, Tolga: “Anonim Ortaklıkların Haklı Nedenle Feshi”, Galatasaray Üniversitesi Hukuk Fakültesi Dergisi, S. 2013/2 (Prof. Dr. Oğuz İmregün’e Saygı Sempozyumu), s.

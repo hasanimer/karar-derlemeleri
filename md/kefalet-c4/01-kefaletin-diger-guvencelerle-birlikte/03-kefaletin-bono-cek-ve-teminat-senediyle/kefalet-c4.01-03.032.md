@@ -44,6 +44,8 @@ Eskişehir Asliye Ticaret Mahkemesi'nin 17/10/2019 tarih ve 2018/948 Esas 2019/7
 
 ## İstanbul BAM 13. HD 2022/174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725045500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 17/01/2019 tarih ve 2015/1014 Esas - 2019/31 Karar sayılı kararında; "....Buna göre davalı şirketin kendi isteği ile teminat mektubunun süresinin uzatılmasını talep ettiği, davacı bankaca süre uzatım yazısının düzenlenmesinden ve davalı şirkete ve muhatap şirkete bildirilmesinden sonra ve muhatap ...
 
 …
@@ -54,6 +56,8 @@ Bu durumda, dava dışı muhatabın teminat mektubu aslını bankaya ibraz edere
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725254500)
 
 Dava, genel kredi sözleşmesinden kaynaklı nakdi alacağın tahsili ve gayrinakdi alacağın depo edilmesi talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptali istemine ilişkindir.
 
@@ -70,6 +74,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KIS
 
 ## İstanbul BAM 44. HD 2022/2 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722693800)
+
 Banka ile müşterisi arasında yapılan teminat mektubu veya çek hesabı açma sözleşmelerinde banka lehine risk gerçekleşmeden teminat mektubu bedeli veya karşılıksız çek bedelinden bankanın ödemek zorunda kalacağı meblağın depo edilmesini isteme yetkisi, söz konusu alacağın mevcut olduğunu göstermediği gibi, istenebilir olduğunu da göstermez (Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulunun, 27.12.2017 tarih, 2016/1 E., 2017/6 K. sayılı kararı).Tüm bu açıklamalardan ve yasal düzenlemelerden ortaya çıkan sonuç, kefaletin verildiği anda borcun belirli ya da belirlenebilir olması gerektiği, kefalet sözleşmelerindeki belirlilik ilkesi uyarınca kefil olunan açısından belirli yani ferdileştirilmiş bir borcun varlığının arandığı, kefilin yalnızca kefalet limiti ve kendi temerrüdünün hukuki sonuçları ile bağlı olduğu, Çek Kanununun ödeme yükümlülüğü maddesi uyarınca, hesap sahibi ile banka arasında çek defterinin teslimi sırasında yapılmış olan dönülemeyecek bir gayrinakdî kredi sözleşmesi hükmünde bulunduğu, henüz risk gerçekleşmeden alacağın mevcudiyetinden de söz edilemeyeceği, belirsiz alacak için kefalet sözleşmesi kurulamayacağı, bu sebeple çek depo bedelinden hesap sahibinin
 sorumluluğunun bulunduğu ancak kredi sözleşmesini imzalayan müteselsil kefilin risk altındaki çek yaprakları sebebiyle bankanın Çek Kanunu uyarınca ödemesi gereken asgari miktarlarla ilgili olarak depo talebinden sorumlu olabilmesi için kredi sözleşmesinde bu yönde açık bir hüküm bulunması gerektiğidir. Eldeki kredi sözleşmesinde ise depo talebinin müteselsil kefilleri de kapsayıp kapsamayacağı hususunda açık bir hüküm bulunmamaktadır....", denilmiştir.
 
@@ -81,6 +87,8 @@ Açıklanan sebeplerle, kefaletin verildiği anda borcun belirli ya da belirlene
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin REDDİNE, 2- Davacı vekilinin istinaf isteminin KABULÜ ile; 3- 6100 Sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 11. Asliye Ticaret Mahkemesi'nin 22/03/2018 tarih, 2014/40 E., 2018/214 K. Sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/1969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701454900)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 12.
 
@@ -115,6 +123,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 13. HD 2021/1821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709376500)
+
 A.Ş.ne açılan ticari mevduat hesabından adı geçen şirkete çek karneleri verildiği ve bunlardan ... nolu çekin iade edilmemiş olması nedeniyle bankaca bu çekin garanti bedeli olan 1.120.-TL. nın 04.02.2014 tarihinde ödenmiş olduğu, bu çerçevede davacı yanca ibraz edilen sözleşme hükümleri ayrıntılı olarak incelendiğinde sözleşmede banka sorumluluk bedeli olan çek yaprakları için asıl borçlu ve kefilden nakit bloke istenebileceğine dair bir hükme rastlanmadığından, davacının birleşen dava yönünden davalı kefil ...'den talepte bulunamayacağı, (Davalı kefilin: imzaladığı sözleşmenin geçersiz olduğu, kendisine daha sonra imzalatıldığı halde eski tarih atıldığı, bu sebeple kredilerin aksamaya başlamasından sonra kendisinden kefalet alındığı mahiyetindeki itirazlarının dosyada herhangi bir bu yönde delilin olmaması sebebiyle bu itirazlarına itibar edilmemiştir.) tespit ve rapor edildiği, denetlemeye ve hükme dayanak etmeye elverişli bilirkişi raporuna göre asıl dava yönünden davanın kısmen kabulüne, birleşen dava dosyası yönünden davanın reddine karar verilmiş ve aşağıdaki gibi hüküm kurulmuştur..."gerekçesi ile, Asıl dava yönünden, davacının davasının kısmen kabulü ile, Davalının
 İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyasına yaptığı itirazın 100.703,86 TL asıl alacak olmak üzere toplam 101.557,78 TL üzerinden iptaline, takibin asıl alacak 100.703,86 TL asıl alacak tutarı tamamen ödeninceye kadar yıllık %28,50 temmerrüt faizi ve %5 gider vergisi uygulanmak suretiyle devamına, fazlaya ilişkin talebin reddine, Alacağın %20' si oranında, 20.311,55 -TL icra inkar tazminatının davalıdan alınarak, davacıya verilmesine, Birleşen dava dosyası yönünden (İstanbul 4. Asliye Ticaret Mahkemesinin 2016/948 Esas) davacının davasının reddine, davalının kötü niyet tazminatı şartları oluşmadığından reddine, karar verilmiş ve karara karşı asıl ve birleşen davada davalı vekili asıl dava yönünden ve asıl ve birleşen davada davacı vekili birleşen dava yönünden katılma yoluyla istinaf başvurusunda bulunulmuştur.
 
@@ -126,6 +136,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl ve birleşen dosyada davalın
 
 ## İstanbul BAM 44. HD 2021/1705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721338500)
+
 Esas sayılı dosyasıyla icra takibine başlandığı, 2-İcra takibi sürecinde dosya borcunun, ihtiyati haciz talep eden ... tarafından ödenerek çekin, icra müdürlüğünün kasasından teslim alındığı, akabinde davacının, uyuşmazlık konusu aynı çeki icra takibine konu ederek müvekkiline ödenen parayı geri almaya çalıştığı, ancak taraflar arasındaki alt ilişki nedeniyle, karşı tarafın aynı çeki tekrar icra takibine konu etmesinde hukuka uyarlık bulunmadığı, 3-İhtiyati hacze itiraz dilekçesi ile menfi tespit dava dilekçesi ekinde Ek-2 olarak sunulu 14.12.2018 tarihli satış vaadi sözleşmesi uyarınca, dava dışı ... adlı şahıs ... Anonim Şirketi üzerinden müvekkiline daireyi satmayı vaat ettiği, iş ve aynı tarihte müvekkilinin 240.000,00-TLsini peşin olarak aldığını, anılan şirketin tek ortağı ve yetkilisinin ... adlı şahıs olduğu, Sözleşmede belirlenen 15.10.2019 tarihinde dairenin henüz inşaatına bile başlanılmamış olması üzerine müvekkilin, parasının iadesini istediği, ...'nın da müvekkiline 17.06.2020 tarihli çek teslim protokolü ile keşidecisi ...
 Anonim Şirketi olan huzurdaki davaya konu 155.000,00-TL bedelli çeki verdiği, müvekkilinin çeki kabul etmemesi, şirketten tahsil olanağının bulunmadığını ifade etmesi üzerine ...'in dava konusu çeke kefil olduğu, Ek-3 olarak sunulu çek teslim protokolünden de görüleceği üzere kefil sıfatıyla imzaladığı, 4- Çekin, müvekkilin namına yazılmış olduğu için, kambiyo hukukunun kuralları bakımında zorunlu olarak müvekkilinin ilk ciroyu yaptığı, daha sonra ...'in kefaletinin ciro şeklinde çeke alındığı ve çekin tekrar müvekkiline teslim edildiği, 5- ...in, ...'nin birçok projedeki finansörü olduğu, şahısların, birlikte birçok proje vaadiyle onlarca, belki de yüzlerce kişiden paralar alıp bu şekilde ödememe cihetine gittikleri, ödemek istemedikleri çekler için de çek iptali ve imzaya itiraz yoluna başvurdukları, nitekim uyuşmazlık konusu çek hakkında, keşideci tarafından İstanbul 18.
 
@@ -136,6 +148,8 @@ Anonim Şirketi olan huzurdaki davaya konu 155.000,00-TL bedelli çeki verdiği,
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 8. Asliye Ticaret Mahkemesi'nin 08/09/2021 tarih ve 2021/571 E., Sayılı kararına karşı taraf vekillerince yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722608400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Mahkememizce itibar edilen raporda açıklandığı üzere TMSF'ye devrolunan ... Bankası T.A.Ş.
 

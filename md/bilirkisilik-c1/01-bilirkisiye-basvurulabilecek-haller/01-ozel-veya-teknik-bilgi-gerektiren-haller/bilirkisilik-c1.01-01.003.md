@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/17040 E., 2022/9940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867095200)
+
 Bu durumda davalı idare savunmasında yer verilen " Plan Yapımına Ait Esaslara Dair Yönetmeliğin 27. maddesi uyarınca, kaldırılan yeşil alanın hizmet gördüğü bölge içinde eşdeğer yeşil alan ayrılması ve oluşan konut alanı ile bölgeye getirilecek ilave nüfusun ihtiyacı olan teknik ve sosyal altyapı alanlarının yeterli olup olmadığı" hususlarının çözümü özel ve teknik bilgiyi gerektirdiğinden, yerinde keşif ve bilirkişi incelemesi yaptırılarak dava konusu taşınmaza verilen kullanım kararı, kaldırılan yeşil alan yerine eş değer alan ayrılmasının gerekli olup olmadığı, oluşan konut alanı ile bölgeye getirilecek ilave nüfusun ihtiyacı olan teknik ve sosyal altyapı alanlarının yeterli olup olmadığı incelenmek suretiyle
 
 …
@@ -40,6 +42,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 4. D. 2019/9809 E., 2022/7126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929163000)
+
 2577 sayılı İdari Yargılama Usulü Kanununda re'sen araştırma ilkesi benimsenmiş, aynı Kanunun 31. maddesinin yollamada bulunduğu Hukuk Muhakemeleri Kanununun 266. maddesinde, hakimin özel ve teknik bilgi isteyen bir konuda bilirkişi incelemesi yaptırmaya yetkili olduğu belirtilmiştir.
 
 …
@@ -47,6 +51,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 Temyize konu ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2020/4575 E., 2022/6438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874294600)
 
 3568 sayılı Kanun’un 10. maddesinin 5. fıkrasında yer alan “Serbest muhasebeci mali müşavirlik ve yeminli mali müşavirlik sınav sonuçlarının yargı mercilerine intikal etmesi ve mahkemece bilirkişi incelemesine gerek görülmesi halinde, sınav komisyonunda görev almamış olmaları kaydıyla, biri Maliye Bakanlığı merkezi vergi denetim elemanı, biri alanında uzman meslek mensubu, biri ise dava edilen sınav konusunda ihtisas sahibi öğretim üyesinden oluşan üç kişilik bir bilirkişi heyeti tayin edilir.” kuralının açıkça Anayasa’ya aykırılık teşkil ettiği, bu düzenleme ile mahkemenin bağımsızlığının elinden alındığı, bağımsız mahkeme yerine geçmek suretiyle bilirkişi heyeti belirlendiği, 3 kişiden müteşekkil bilirkişi heyetinin ikisinin (Maliye Bakanlığı merkezi vergi denetim elemanı ve alanında uzman meslek mensubu) davalı idare ile bağlantılı kişilerden seçilmesinin tarafsızlığı zedelediği, bilirkişi olarak görev yapan bir vergi müfettişinin Vergi Denetim Kurulu Başkan Yardımcısı tarafından takdir edilen puanlamaya ilişkin objektif ve nesnel bir değerlendirme yapmasının mümkün olmadığı, bu yönüyle bilirkişi olarak seçilen vergi müfettişinin daha önce sınav kurulunda görev yapmamış
 olmasının bir öneminin kalmadığı, ayrıca merkezi denetim elemanı olan vergi müfettişinin 10 farklı dersten oluşan sınav konuları bakımından vergi hukuku ile ilgili olanlar hariç özel teknik bilgiye sahip olmadığı, bilirkişi incelemesinin mutlaka özel ve teknik bilgiye sahip olan öğretim üyeleri tarafından gerçekleştirilmesi gerektiği, bu yönüyle dava konusu uyuşmazlığın çözümünde esasa girilmeden önce Anayasa’ya aykırılık iddiamızın ciddi görülerek somut norm denetimi için Anayasa Mahkemesi’ne başvurulmasını talep ettikleri ve Anayasa Mahkemesi’nce verilecek karara istinaden oluşturulacak bilirkişi heyetince bilirkişi incelemesi yaptırılmasının talep edildiği vurgulanmıştır.
@@ -56,6 +62,8 @@ olmasının bir öneminin kalmadığı, ayrıca merkezi denetim elemanı olan ve
 Yeminli Mali Müşavirlik ve Serbest Muhasebeci Mali Müşavirlik Sınav Yönetmeliği'nin 16. maddesinin a fıkrasında yer alan ''en az 50 alınması şartıyla, alınan notların aritmetik ortalamasının en az 65 olması'', 21. maddesinde yer alan ''ilk sınav tarihinden itibaren 2 yıl içerisinde yılda 3 kez açılacak tüm sınavlara'', ''süresinde kullanmayanlar veya başarılı olmayanlar, altı ay süreyle meslek sınavlarına alınmazlar'' ve ''yeniden tüm konular kapsamak üzere'' ibarelerinin iptali istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 7. D. 2022/3600 E., 2022/5588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885570000)
 
 İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacının üretim aşamalarına yer verilen ve davaya konu dönemlerde üretilen stabilizatör isimli ürünlerin 3910.00.00.00.12 pozisyonunda olmadığı, eşyanın içeriğinin % 90'lık kısmının baz yağından oluştuğu, katılan diğer katkı maddeleri göz önüne alındığında söz konusu ürünün 27.10.
 
@@ -69,6 +77,8 @@ Yargılama Hukukunda, bilirkişi, davanın çözümünün gerektirdiği özel ve
 
 ## Danıştay 6. D. 2022/396 E., 2022/5189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837456200)
+
 DANIŞTAY TETKİK HAKİMİ ...'NUN DÜŞÜNCESİ : Dava konusu projenin yapılacağı alan, özel güvenlik bölgesi olarak kabul edilmiş ise de, bu kararın sınırlı süre için verildiği görüldüğünden, ÇED sürecinin sonlandırılmasına neden olan diğer sebeplerin varlığının araştırılması gerekmekte olup, ÇED raporunda alınacak önlemlerin söz konusu muhtemel çevresel etkileri önlemek için yeterli olup olmayacağı hususlarının değerlendirilebilmesi özel ve teknik bilgiyi gerektirdiği sonucuna varıldığından, İdare Mahkemesince keşif ve bilirkişi incelemesi yaptırılarak uyuşmazlığın esası hakkında yeniden karar verilmek üzere, Mahkeme kararının bozulması gerektiği düşünülmektedir.
 
 …
@@ -76,6 +86,8 @@ DANIŞTAY TETKİK HAKİMİ ...'NUN DÜŞÜNCESİ : Dava konusu projenin yapılac
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA …
 
 ## Danıştay 10. D. 2022/5451 E., 2022/3933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863004000)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -90,6 +102,8 @@ Dava konusu işlemlerin iptaline ilişkin temyize konu ... İdare Mahkemesinin �
 …
 
 ## Danıştay 13. D. 2022/2912 E., 2022/3587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819553800)
 
 İlk Derece Mahkemesi kararının özeti:
 
@@ -120,6 +134,8 @@ Yukarıda özetlenen gerekçeyle tazminat isteminin kısmen kabulü, davanın k�
 
 ## Danıştay 10. D. 2019/5447 E., 2022/1622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810690600)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesinin ... tarihli ve E:...,K:... sayılı kararıyla; idarenin hizmet kusurunun bulunup bulunmadığının tespiti için alınan ve ...
 
 …
@@ -135,6 +151,8 @@ Davanın reddine ilişkin .... İdare Mahkemesi kararına yönelik olarak davac�
 
 ## Danıştay 10. D. 2020/5234 E., 2022/1564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815443600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacıya ait tarlanın verimliliğinin düştüğünden bahisle uğranıldığı ileri sürülen zararın davalı idarelerin Gediz Nehri'nin önünü duvar ve taşlarla kapatmasından kaynaklandığı iddiasının olasılıklara dayandığı, uğranılan zarar ile var olduğu ileri sürülen hizmet kusuru arasında nedensellik bağının somut bir şekilde ortaya konulamadığı, davalı idarelerin var olduğu ileri sürülen hizmet kusurundan kaynaklandığı tam olarak ortaya konulamayan maddi zarardan sorumlu tutulmasının mümkün olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -147,6 +165,8 @@ Kanun'un 31. maddesiyle "bilirkişi" konusunda atıfta bulunulan 6100 sayılı H
 Davanın reddine ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/17951 E., 2022/1038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762301600)
 
 DAVALI ...İLE ...BAŞKANLIĞI'NIN SAVUNMASI : Öncelikle, usule ilişkin olarak, davanın süresinde açılmadığı, esasa ilişkin olarak ise; kaya düşmesi riski nedeniyle alınan afete maruz bölge kararının kamu düzeninin sağlanması, can ve mal kaybının önlenmesine yönelik olduğu, 7269 sayılı Kanuna ve ilgili mevzuata uygun şekilde tesis edilen işlemde hukuka aykırılık bulunmadığı savunulmaktadır.
 
@@ -162,6 +182,8 @@ Dava konusu 03/07/2017 tarihli, 2017/10493 sayılı Bakanlar Kurulu Kararının 
 
 ## Danıştay 6. D. 2019/2561 E., 2021/13232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736286800)
+
 DAVALI İDARELERİN SAVUNMALARI : Davalı idareler tarafından; usule ilişkin olarak davanın süresinde açılmadığı, esasa ilişkin olarak ise dava konusu Bakanlar Kurulu kararının 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanunun 2. maddesine uygun olduğu, hukuka aykırılık bulunmadığı savunulmaktadır.
 
 …
@@ -176,6 +198,8 @@ Bu durumda, davacı tarafından açılan davada, dava konusu işlemin tamamını
 
 ## Danıştay 6. D. 2021/4982 E., 2021/12643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725344600)
+
 Uyuşmazlığın 7269 sayılı Kanun uyarınca heyelan afeti nedeniyle afete maruz bölge alan ilan edilmesine ilişkin olması ve çözümünün özel ve teknik bilgiyi gerektirmesi nedeniyle, kapatılan Danıştay Ondördüncü Dairesinin 01/11/2017 tarihli, E:2017/1730 sayılı ara kararıyla keşif-bilirkişi incelemesi yaptırılmasına karar verilmesi üzerine, Naip ... tarafından re'sen seçilen bilirkişiler; Prof. Dr. ..., Prof. Dr. ... ve Prof. Dr. ...'dan oluşan bilirkişi kurulu ile birlikte mahallinde gerçekleştirilen keşif ve bilirkişi incelemesi sonucunda düzenlenen raporda özetle; 25/03/1963 tarihli, 6/1547 sayılı ve 25/01/2016 tarihli, 2016/8466 sayılı Bakanlar Kurulu Kararları ile belirlenen sınırların birbirleriyle uyumlu olduğu, dava konusu işlemle yeni bir jeolojik çalışma yapılmadan koordinatsız olan Afete Maruz Bölgenin koordinatlı hale getirildiği, 18/04/1996 tarih ve 96/8109 sayılı Bakanlar Kurulu Kararı ile yürürlüğe girmiş olan Türkiye deprem bölgeleri haritalarında İstanbul ilinin 1.
 Derece deprem bölgesinde yer aldığı, aynı zamanda Avrupa yakasında bulunan Bakırköy- Büyükçekmece hattının miyosen ve kuvaterner birimleri, su tablası yüzeye çok yakın olan alüvyon alanlar ve heyelanlı alanların üzerinde yer aldığı; inceleme alanında Neojen yaşlı marn özellikli bir jeolojik birim yüzeylendiği, dava konusu alandaki yapıların bu birimin üst kotlarındaki killi seviye üzerinde yer aldığı, aktif heyelanların günümüzde hareket eden heyelanlar olduğu, durağan (paleo) heyelanlar ise, geçmişte hareket etmiş ve zaman içerisinde oluşabilecek küçük tetiklemeler (yağış, drenaj sorunu, deprem, topuk kazılması/erozyonu vb.) ile tekrar hareket edebilen nitelikte heyelanlar olduğu; dava konusu alanda, jeolojik dönemde oluşmuş ancak aktivitesini önemli ölçüde kaybetmiş bir paleo-heyelanın mevcut olduğu, alandaki marn türü kayacın üst kısmının ayrışmanın etkisi ile toprak özelliği kazandığı, bu zayıf malzemenin zaman içerisinde çok küçük hareketler gösterdiği, ancak; alanın eski bir heyelan alanı olması nedeniyle, jeolojik malzemenin makaslama dayanımı parametreleri rezidüel (artık) değerlerine düştüğü, bu tür bir malzemenin dış etkilere oldukça hassas olabileceği, heyelanın
 günümüzde zaman zaman durup, zaman zaman çok küçük hareketle krip şeklinde davrandığının saha gözlemleri ve dosya bilgilerinden anlaşıldığı, dış koşullara bağlı olarak toprak yüzeyinde çatlama yaratmadan da küçük hareketler gösterebileceği, mevcut bilgiler ışığında; bu bölgede halen çok düşük hıza sahip heyelan riskinin mevcut olduğu, ancak etkilerinin ne olacağı hususunda yeterli veri olmadığından, etkilerinin tam olarak bilinemediği, bunun tespit edilebilmesi için uzun dönemde inklinometreler yardımıyla dava konusu alan ve yakın çevresinin izlenmesi ve krip hareketinin hızı ile derinliğinin belirlenmesinin gerektiği, ancak dosyaya sunulan çalışmalarda heyelanın bu özelliklerine ait bilgiler bulunmadığı, mevsim şartlarına göre krip şeklinde gelişen çok yavaş zemin hareketlerin belirtilerine ilişkin alanda yapılan incelemede; özellikle büyük çam ağaçlarının gövdelerinde görülen eğilmelerin, krip türü heyelan hareketinin mevcudiyetini gösterdiği, yapıların doğu ve güneydoğusunda görülen dik basamak şeklindeki yüzey morfolojisinın eski heyelanın taç kısmının kalıntısı özelliğinde olduğu, site ile marmaray istinat duvarı arasındaki alanda ani kot değişimleri ve dalgalı/tümsekli yüzey
@@ -186,6 +210,8 @@ morfolojisinin mevcut olduğu, bu alanda yer alan eski evin duvarında ise çatl
 1\. 25/01/2016 tarih ve 8466 sayılı Bakanlar Kurulu kararının davacıların taşınmazının bulunduğu İstanbul İli, Bakırköy İlçesi, ... Mahallesi, ... ada, ... sayılı parsel yönünden İPTALİNE …
 
 ## Danıştay 6. D. 2019/2537 E., 2021/6009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680144500)
 
 DAVALI … İLE … BAŞKANLIĞI'NIN SAVUNMASI : Öncelikle, usule ilişkin olarak, davanın süresinde açılmadığı, esasa ilişkin olarak ise; kaya düşmesi riski nedeniyle alınan afete maruz bölge kararının kamu düzeninin sağlanması, can ve mal kaybının önlenmesine yönelik olduğu, 7269 sayılı Kanuna ve ilgili mevzuata uygun şekilde tesis edilen işlemde hukuka aykırılık bulunmadığı savunulmaktadır.
 
@@ -212,6 +238,8 @@ ekonomikliği dikkate alınarak önlem alınması uygun görülmeyen sahaların 
 
 ## Danıştay 10. D. 2019/6891 E., 2021/5642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760538200)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; teknik bilgiyi gerektiren uyuşmazlığın çözümünün, uygulanan tıbbi girişimlerde eksiklik olup olmadığına dair Adli Tıp Kurumu'nca düzenlenecek bilirkişi raporuna bağlı olması nedeniyle Mahkemelerince, bilirkişi yaptırılmasına yönelik ara kararı verilerek davacıdan meşruhatlı olarak iki kez bilirkişi incelemesi için avans yatırılmasının istenilmesine rağmen söz konusu avansın yatırılmadığı gibi adli yardım talebinde de bulunulmadığı, dolayısıyla davacı iddialarının kanıtlanamadığı anlaşılmakla, dosya kapsamında bulunan bilgi ve belgelerin değerlendirilmesi neticesinde idareye kusur izafesi mümkün görülmediğinden davacının maddi ve manevi tazminat talebinin yasal dayanaktan yoksun bulunduğu gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -234,6 +262,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2016/2259 E., 2021/4991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727226400)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -246,6 +276,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 6. D. 2017/856 E., 2021/4755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676451800)
+
 DANIŞTAY TETKİK HAKİMİ …
 
 'İN DÜŞÜNCESİ:Otopark alanının park alanına çevrilmesi suretiyle gerçekleştirilen revizyon imar planında imar mevzuatına uygunluğunun ve kamu yararının belirlenmesi hususunun teknik bir konu olduğu ve uzmanlık gerektirdiği için , 2577 sayılı İdari Yargılama Usulü Kanununun 31. maddesi ile göndermede bulunulan Hukuk Usulü Muhakemeleri Kanunu yerine kabul edilen Hukuk Muhakemeleri Kanununun "Bilirkişiye başvurulmasını gerektiren haller" başlıklı 266. maddesinde; "Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar vereceği ancak genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukukî bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağı" hükme bağlandığından uyuşmazlığın çözümü için mahallinde keşif ve bilirkişi incelemesi yaptırılarak karar verilmesi gerekirken idare mahkemesince mahallinde keşif ve bilirkişi incelemesi yaptırılmaksızın karar verildiği görüldüğünden, Temyiz isteminin kabulü ile mahkeme kararının bozulması gerektiği düşünülmektedir.
@@ -256,6 +288,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 13. D. 2020/1759 E., 2021/3964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735469900)
+
 DAVALI ...'NIN SAVUNMASI :
 
 …
@@ -263,6 +297,8 @@ DAVALI ...'NIN SAVUNMASI :
 Buna göre, davacı tarafça sunulan ekonomik veriler ile, davalılar tarafından sunulan veriler, farklılık gösterdiğinden ve tarifelerin belirlenmesinin mevzuata uygun şekilde gerçekleştirilip gerçekleştirilmediğinin tespiti de, özel ve teknik bilgiyi gerektirdiğinden, uyuşmazlık hakkında bilirkişi incelemesi yapıldıktan sonra karar verilmesi gerektiği düşünülmekle birlikte, 2575 sayılı "Danıştay Kanunu"nun "Savcıların görevleri" başlıklı 61. maddesinin 2. fıkrasında; savcıların, ilgili yerlerden Danıştay Başkanlığı aracılığı ile her türlü bilgileri isteyebilecekleri gibi işlem dosyalarını da getirtebilecekleri belirtilmekle birlikte keşif veya bilirkişi incelemesi yaptırabilme imkanı tanınmamış olduğundan; bilirkişi incelemesi yaptırılması yönündeki takdir Dairesine ait olmak üzere 2575 sayılı Yasa'nın anılan hükmü ile tanınan yetki çerçevesinde dosya içeriğinde yer alan bilgi ve belgeler doğrultusunda savcılık düşüncesinin oluşturulması gerekmiştir.
 
 ## Danıştay 8. D. 2017/2746 E., 2021/2490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676680100)
 
 İdare Mahkemesince, uyuşmazlığın çözümü için davacının sınav kağıtları üzerinde bilirkişi incelemesi yaptırılmasına karar verildiği, alınan karar uyarınca da … Üniversitesi … Fakültesinde İşletme Bölümü öğretim üyesi, … Bölümü öğretim üyesi ve vergi müfettişi olarak görev yapmakta olan üç kişiden müteşekkil bilirkişi heyetinin oluşturulduğu, Mahkemece re'sen seçilen bilirkişilerin taraflara bildirilmesi üzerine TÜRMOB tarafından bilirkişilerin 3568 sayılı Kanunun 10. madde düzenlemesi uyarınca seçilmesi gerektiğinin belirtilmesine rağmen, bilirkişilerde bir değişiklik yapılmadığı ve 6 dersten bilirkişi incelemesi yaptırıldığı, İleri Düzeyde Finansal Muhasebe dersi ile ilgili raporunu … Üniversitesi … Bölümü öğretim üyesinin, diğer derslerle ilgili raporun Maliye Bölümü öğretim üyesi ve vergi müfettişi tarafından hazırlandığı, Mahkemece hazırlanan raporun temyize konu karara esas alındığı görülmektedir.
 

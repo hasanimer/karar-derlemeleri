@@ -42,6 +42,8 @@ Kanununa göre kurulmuş, kuruluşuna Bakanlıkça izin verilen hayvancılık fa
 
 ## Danıştay 3. D. 2023/11248 E., 2024/1635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065938700)
+
 1163 sayılı Kooperatifler Kanunu'nun 7. maddesinde kooperatifin ticaret siciline tescil ile tüzel kişilik kazanacağı hükmüne yer verilmiş, 98. maddesinde ise bu Kanun'da aksine açıklama olmayan hususlarda 6102 sayılı Türk Ticaret Kanunu'ndaki anonim şirketlere ait hükümlerin uygulanacağı kurala bağlanmıştır.
 
 …
@@ -58,6 +60,8 @@ Anılan düzenlemeler yanında 1163 sayılı Kanun ile “ortaklık/şirket” o
 Hemen belirtilmelidir ki; kooperatifler bakımından diğer kanunlara nazaran özel kanun niteliğini haiz olan 1163 sayılı Kooperatifler Kanunu’nun, kendisinden sonra yürürlüğe giren genel kanun niteliğindeki 6102 sayılı TTK ile çelişkili hükümler içermemesinden hareketle kooperatiflerin tacir olup olmadıklarına dair yapılacak olan belirlemede 6102 sayılı TTK hükümleri uygulama alanı bulacaktır. Dolayısıyla kooperatiflerin tacir olup olmadıklarına ilişkin herhangi bir düzenleme içermeyen 1163 sayılı Kanun’un yanında, sonradan yürürlüğe giren 6102 sayılı TTK’nin kooperatifleri ticaret şirketi sayan 124/1. maddesi ile ticaret şirketlerini tacir sayan 16/1. maddesi hükümlerinin uygulanmasında da herhangi bir engel bulunmamaktadır.
 
 ## Yargıtay HGK 2018/1176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421424200)
 
 Dava itirazın iptali istemine ilişkindir.
 
@@ -97,6 +101,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına yönelik temyiz itirazının k
 
 ## Yargıtay 6. HD 2024/3161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109307600)
+
 İlk derece mahkemesi kararına karşı davacı vekilince istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi'nce başvurunun esastan reddine karar verilmiştir.
 
 …
@@ -110,6 +116,8 @@ Somut olayda; davacı tarafça 19.06.2017 tarihli kooperatif hisse devri sözle�
 SONUÇ: Yukarıda açıklanan nedenlerle, İlk Derece Mahkemesi kararı ile bu karara karşı yapılan istinaf başvurularının esastan reddine ilişkin kararın usul ve yasaya aykırı olması nedeniyle HMK'nın 373/1. maddesi gereğince …
 
 ## Yargıtay 6. HD 2023/3674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985355300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili idare ile S.S. Sultaniçe Sulama Kooperatifi arasında düzenlenen 08.01.2009 tarihli devir sözleşmesi ile 171.384,00 TL bedel karşılığında üç adet su sondaj kuyusu, bu kuyulara ait motopomplar ve enerji nakil hattının kooperatif yönetimine devredildiğini ancak herhangi bir ödeme yapılmadığını, kooperatifin müvekkili idareye 171.384,00 TL borcu olduğunu ileri sürerek S.S Sultaniçe Sulama Kooperatifinin ihyasına karar verilmesini talep etmiştir.
 
@@ -135,6 +143,8 @@ Davacı tarafça kooperatif ile aralarında imzalanan devir sözleşmesi ile son
 
 ## Yargıtay 6. HD 2023/1946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924688300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin S.S. ... Konut Yapı Kooperatifinden alacaklı olduğunu, ihtiyati haciz kararı aldığını ve İstanbul 5. İcra Müdürlüğünün 2019/43179 Esas sayılı dosyasında icra takibi başlatıldığını, takip sırasında Kooperatifin ticaret sicilinden terkin edildiğinin ortaya çıktığını icra takibinde taraf teşkilinin sağlayabilmek için kooperatifin İstanbul 5.
 
 …
@@ -155,6 +165,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2021/1847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713279600)
+
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre; Ticaret Sicil Müdürlüğü tarafından resen sicilden terkin edilen Akşehir Konut Yapı Kooperatifine karşı açılmış bir alacak davası olduğu, davanın halen derdest olduğu, davacının davayı açmakta hukuki yararı olduğu gerekçesiyle Akşehir Konut Yapı Kooperatifinin ihyasına karar verilmiştir.
 
 …
@@ -164,6 +176,8 @@ Somut olayda; Bölge Adliye Mahkemesince .... Konut Yapı Kooperatifinin Nevşeh
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle dahili davalı ...‘ın tüm temyiz itirazlarının reddiyle ek kararın ONANMASINA …
 
 ## Yargıtay 14. HD 2021/1572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681972300)
 
 Dava, ortaklığın giderilmesi istemine ilişkindir.
 
@@ -184,6 +198,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle bir kısım davalılar vekillerinin tem
 
 ## Yargıtay 6. HD 2021/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708977800)
+
 Davacı vekili, müvekkili yüklenicinin taraflar arasında düzenlenen arsa payı karşılığı inşaat sözleşmesinden kaynaklanan edimlerini yerine getirdiğini, binanın iskan ruhsatının alındığını, davalı arsa sahiplerinin müvekkiline isabet eden 5 adet dairenin tapusunu devretmediğini ileri sürerek, A blok 1, 3, 4, 5 ve 7 no.lu bağımsız bölümlerin tapu kayıtlarının iptali ile müvekkili adına tescilini talep dava etmiştir.
 
 Davalı arsa sahipleri, yüklenici şirketin edimlerini yerine getirmediğini savunarak, davanın reddini istemişlerdir.
@@ -200,6 +216,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 15. HD 2016/1307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194687000)
+
 6102 sayılı TTK hükümlerine göre: Ticaret şirketleri tacirdir (16. md.). Bir tacirin borçlarının ticari olması asıldır (19. md.). Her tacir, ticari işletmenin açıldığı günden itibaren onbeş gün içinde, ticari işletmesini ve seçtiği ticaret unvanını, işletme merkezinin bulunduğu yer ticaret siciline tescil ve ilan ettirir (40. md.). Anonim, limited ve kooperatif şirketler, işletme konusu gösterilmek ve 46 ncı madde hükmü saklı kalmak şartıyla, ticaret unvanlarını serbestçe seçebilirler. Ticaret ünvanlarında, “anonim şirket”, “limited şirket” ve “kooperatif” kelimelerinin bulunması şarttır (43. md.). Ticaret şirketleri; kollektif, komandit, anonim, limited ve kooperatif şirketlerden ibarettir (124. md.). Bu kanuna göre Kooperatif ortaklık kooperatif şirkete eş anlamlı terimdir (1531. md.). 128. maddeye göre taşınmaz mülkiyeti dahi sermaye olarak konulabilir. Ticaret şirketlerinin birleşmelerine, bölünmelerine ve tür değiştirmelerine ilişkin olarak TTK 134 ilâ 194 üncü maddeler uygulanır. Bu maddelerin kapsamına ve özellikle 135. maddede açıklanan kavramlara göre kooperatifler açıkça ticaret şirketi olarak kabul edilip düzenlemeler yapılmıştır.
 
 1163 sayılı Kooperatifler Kanunu hükümlerine göre: Tüzel kişiliği haiz olmak üzere ortaklarının belirli ekonomik menfaatlerini ve özellikle meslek veya geçimlerine ait ihtiyaçlarını işgücü ve parasal katkılarıyla karşılıklı yardım, dayanışma ve kefalet suretiyle sağlayıp korumak amacıyla gerçek ve tüzel kişiler tarafından kurulan değişir ortaklı ve değişir sermayeli ortaklıklara kooperatif denir (1. md.). Kooperatif ve şubeleri ticaret siciline tescil olunur (3. md.). Kooperatif ticaret siciline tescil ile tüzel kişilik kazanır (7. md.). Bu Kanunda aksine açıklama olmayan hususlarda Türk Ticaret Kanunu’ndaki Anonim Şirketlere ait hükümler uygulanır.
@@ -207,6 +225,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 Bu kanun hükümlerinin birlikte değerlendirilmesinden kooperatiflerin ticaret şirketi ve tacir olduğu açıkça görülmektedir. Bu açık kanun hükümleri karşısında ticaret siciline tescili zorunlu olan, ancak bu şekilde tüzel kişilik kazanabilen ticari defterler tutan, ortaklarının sermaye koyma borcu olan, şirketler ile birlikte düzenleme yapılıp birleşme bölünme ve tür değiştirme şartları düzenlenen kooperatifin ticaret şirketi ve tacir sayılmaması mümkün değildir.
 
 ## Yargıtay 23. HD 2015/5775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118946300)
 
 Davacı vekili, davacı S.S. M. Gölkent Konut Yapı Kooperatifi'nin ortağı olduğunu, konut dağıtımı sırasında müvekkiline verilmesi gereken 21 no'lu konutun ortaklardan S.
 
@@ -228,6 +248,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı kooperati
 
 ## Yargıtay 23. HD 2015/2331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201531000)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı iken, 19.05.2013 tarihli genel kurul kararı ile yasaya ve anasözleşmeye aykırı bir şekilde ihraç edildiğini ileri sürerek, ihraç kararının iptaline karar verilmesini istemiştir.
 
 Davalı kooperatif vekili, ihracın yasaya ve anasözleşmeye uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -243,6 +265,8 @@ Somut olayda, davacının, anasözleşmenin 9/c maddesinde “aynı bölgede ba�
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/1950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200907500)
 
 Davacı vekili, kooperatif üyesi olan müvekkilinin bankadan çektiği krediyi kooperatif borçlarından ötürü kooperatif başkanına verdiğini, çektiği kredinin bir miktarının kooperatif tarafından ödendiğini ancak kalan kısmın ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 26.750,00 TL'nin yasal faizi ile birlikte tahsilini talep ve dava etmiştir.
 

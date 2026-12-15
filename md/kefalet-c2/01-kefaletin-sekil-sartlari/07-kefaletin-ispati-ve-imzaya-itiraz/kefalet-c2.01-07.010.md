@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/1418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985793200)
+
 …
 
 : Dava; genel kredi sözleşmesinden kaynaklı başlatılan ilamsız icra takibine borçluların itirazının iptali davasıdır.İlk derece mahkemesince yukarıdaki gerekçelerle davanın reddine karar verilmiş, davacı vekili tarafından yasal süresi içinde yukarıdaki nedenler ile istinaf kanun yoluna başvurulmuştur.İstinafa gelen uyuşmazlık temelde; davalının inkar ettiği imzanın usulünce incelenip incelenmediği, bilirkişi raporunun yeterli olup olmadığı noktalarında toplanmaktadır. Alacağı temlik eden ... A.Ş. Tarafından İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyası ile davalı kefil ve dava dışı diğer borçlular hakkında Genel Kredi Sözleşmesinden kaynaklı 33.096,12 TL alacağın tahsili için takibe geçildiği, davalı tarafça süresi içinde sözleşme üzerine kefil olarak adına atfen atılan imzaya ve borca itiraz edildiği, takibin durduğu, bu aşamada alacağın ... A.Ş.'ye temlik edildiği ve eldeki itirazın iptali davasının açıldığı görülmektedir. Davalının imza inkarı üzerine mahkemece davalının imza örnekleri toplanmış, huzurda imza örnekleri alınmış ve dosya ATK fizik ihtisas dairesine gönderilmiş, düzenlenen 17/07/2019 tarihli raporda;
@@ -32,6 +34,8 @@ Bilirkişi raporu üzerinde imzası bulunan Daire Başkan vekili ... rapor üzer
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953739500)
 
 Davalı vekili cevap dilekçesinde özetle; tapuya tescil edilmiş ipotek belgesinde ve taraflarına tebliğ edilen ödeme emri belgesi ekindeki resmi senette müvekkilinin taşınmazı üzerinde 3. şahıs .... Şti. lehine verilmiş bir ipotek görülmediğini, dava dilekçesine ekli tapu sicil müdürlüklerince düzenlenen resmi senet kapsamında değil, takip dosyasında yer alan belgeler kapsamında müvekkilinin itirazlarının incelenmesi gerektiğini, icra dosyası ve ödeme emrinden müvekkilinin ipotekli taşınmazının ... ...
 
@@ -44,6 +48,8 @@ da müvekkiline bilgi verilmediğini, müvekkilinin iradesinin sakatlandığın�
 teminatını teşkil etmediği, ilk çekilen hesap kat ihtarnamesine göre de bankanın kefillerinin de kimler olduğunun belirlenebileceği hususunda ısrar edilmiş ve bu durumu da ispatlayacak yegane belgelerin şube kredi komite kararları ve/veya kredi tasdik şart tutanakları olduğu belirtilmiş olmasına rağmen bu belgelerin celp edilmediğini, dosyaya delil olarak bildirilen belgeler toplanmadan verilen bu karar ile işbu davadaki iddiaları ispatlama haklarının elinden alındığını, kredi sözleşmesinin kefillerinin imzasının yer aldığı 31. sayfada yer alan düzenleme kapsamında kefillerin kefaleti adi kefalet olduğu gibi, söz konusu krediye davacı bankanın ... Ltd. Şti.'ni değil, bu şirketin yetkilisi ...'ı kefil olarak aldığının da ortada olduğunu, deliller içerisinde yer alan ihtarnamede davacı bankanın aldığı kefillerin kimler olduğunu ve kefiller içerisinde ... Ltd.
 
 ## İstanbul BAM 14. HD 2023/1196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919352500)
 
 AŞ arasında 09.08.2011 ve 20.06.2013 tarihlerinde iki ayrı genel kredi sözleşmesi düzenlenmiş, davacıların murisi ... bu sözleşmeleri müşterek borçlu ve müteselsil kefil sıfatıyla imzalamıştır. Muris ise 27.10.2013 tarihinde vefat etmiştir. Sözleşmeye göre kefalet limiti 4.000.000 TL'dir. 09.08.2011 tarihli genel kredi sözleşmesi ile aynı tarihte düzenlenen ve 29.01.2016 ödeme tarihli, 4.000.000 TL bedelli bono, davalı borçlu şirket tarafından bankaya verilmiş, bonoda davacıların murisinin aval veren sıfatıyla imzasının bulunduğu anlaşılmaktadır. Dava konusu bono metninde ve sözleşmede bononun teminat bonosu olduğuna ilişkin bir açıklama bulunmamaktadır. Yargıtay Hukuk Genel Kurulunun 14.03.2001 tarih ve 12-233/257 sayılı ve yine 20.06.2001 tarih ve 12-496/534 sayılı kararlarında da benimsendiği üzere; dayanak belgenin teminat senedi olduğu iddiası, hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da ayrıca hazırlanmış bir yazılı belge ile kanıtlanmalıdır. Yazılı belge sunulduğu takdirde, belgede takip dayanağı senede açıkça atıf yapılması zorunludur.
 Davacılar tarafından bononun teminat bonosu olduğu kanıtlanmadığından bononun genel kredi sözleşmesiyle aynı tarihte düzenlenmiş olması nedeniyle kredi borcu için verildiği anlaşılmaktadır. Bu nedenle davacıların bononun teminat bonosu olduğu yönündeki istinaf sebepleri yerinde değildir. Davacılar vekili, bonodaki yazıların, rakamların sonradan doldurulmuş olabileceğini ileri sürmüş ise de, bonolara da uygulanması gereken TTK'nın 680. maddesi uyarınca, kambiyo senetlerinin açık şekilde düzenlemesi mümkündür. Açık senedin anlaşmaya aykırı doldurulduğu iddiasının da yazılı delillerle kanıtlanması gerekir. Ancak davacılar tarafından bu yönde bir yazılı belge sunulamamış ve bu iddiaları ispatlanamamıştır. Davacılar, murisleri ...'nin kefil olduğu genel kredi sözleşmeleri kapsamında kredilerden sorumlu olmadığını belirtmişlerdir.
@@ -60,6 +66,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; Davacılar vekilinin istinaf başvu
 
 ## İstanbul BAM 13. HD 2023/1157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918522700)
+
 856), tapu kütüğünde kayıt bulundukça devam eder ve kaydın terkini ile sona erer (TMK m. 858). İpoteğin doğması için, tapu kütüğüne geçerli bir tescilin yapılması gerekir. Geçerli bir tescil için, kural olarak, taşınmaz malikinin tescil istemi ve geçerli bir iktisap sebebinin varlığı şarttır. İktisap sebebi bir rehin sözleşmesi, ölüme bağlı tasarruf, kanun hükmü veya bir mahkeme kararı olabilir. Taşınmaz rehni sözleşmesi resmî şekilde yapılır (TMK m. 856/2). Taşınmaz rehni sözleşmesinin yer aldığı resmî senedin tapu memuru tarafından düzenlenmesi zorunludur (Tapu Kanunu m. 26). Resmî şekil bir geçerlilik şartı olduğundan, bu şarta uyulmadan yapılan sözleşmeler geçersiz sayılır. Taşınmaz rehni sözleşmesinin asli ve zorunlu içeriğini, rehin veren, rehin konusu taşınmaz/taşınmazlar, rehinli alacaklı ve rehinli alacak ile rehin türü olarak saymak mümkündür (Oğuzman, M.K/ Seliçi, Ö./Oktay-Özdemir, S.: Eşya Hukuku, İstanbul 2020, s. 1039-1041). İpotek tesisinin nedenini de ipotek akit tablosunda yazılanlar belirler. Somut olayda, taraflar arasında iki ayrı kefalet ilişkisi söz konusudur. Davacı taraf, davalı bankaya Genel Kredi Sözleşmesi ile şahsi teminat vermiştir.
 Bu teminattan dolayı kefalet limiti dahilinde tüm mal varlığı ile sorumluluk altına girmektedir. Davacı taraf, ayrıca, davalı banka lehine ayrıca taşınmazını ipotek ederek ayni teminat vermiştir. Burada vermiş olduğu kefalet limiti dahilinde bu taşınmazla sınırlı olarak sorumluluk üstlenmiştir. Burada birbirinden bağımsız iki ayrı hukuki ilişki, iki ayrı kefalet sözleşmesi vardır. Birinin şeklen geçersiz olması diğerinin geçerliliğini etkilemeyecektir.
 
@@ -71,6 +79,8 @@ Davacıya ait taşınmazın, davalı banka lehine ipotek verilmesine dair Resmi 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun KABULÜ ile; İstanbul 8. Asliye Ticaret Mahkemesi'nin 22/06/2021 tarih ve 2019/698 Esas - 2021/481 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/1113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981142900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava, İİK'nın 72.maddesi uyarınca imza inkarına dayalı olarak açılan menfi tespit davasıdır.Mahkememizce İstanbul ...İcra Müdürlüğüne müzekkere yazılarak ... Esas sayılı takip dosyası celp edilmiş, dosyanın tetkiki sonucunda; davalı tarafın alacağı temlik ede ...
 
@@ -84,6 +94,8 @@ Dosyada davaya konu edilen genel kredi sözleşmesindeki TC kimlik numarası ile
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910844800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacılar ... ve ... ile davalı banka arasında 20.11.2013 tarihli 750.000,00-TL kefalet limitli bir sözleşmenin imzalandığı, davacıların bu sözleşmede müşterek borçlu ve müteselsil kefilliklerinin bulunduğu, takibe konu edilen kredi sözleşmelerinde kefillik imzalarının bulunmadığı, davacıların imzasının bulunmadığı 2015 tarihli sözleşmenin 31. maddesinde belirtilen daha önce akdedilmiş olan 2013 tarihli sözleşmenin eki ve ayrılmaz parçasıdır ibaresinin davacıları kefil olarak sorumlu olmasına yeterli olmadığı, belirtilerek; davanın kabulüne karar verilmiştir.
 
@@ -125,6 +137,8 @@ MUHALEFET ŞERHİ: Davacının dava dilekçesinde bononun iptali talebinde bulun
 
 ## Ankara BAM 21. HD 2023/290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875684800)
+
 Davacı vekili dava dilekçesinde özetle; davacı banka ile dava dışı ....Şti. arasında 18/09/2012 tarihli Genel Kredi Sözleşmesi imzalanarak bu kapsamda adı geçen firmaya krediler kullandırıldığını, davalı ....Şti.nin sözleşmeleri müteselsil kefil sıfatıyla imzaladığını, bu nedenle ödenmeyen kredi borcu nedeni ile borçtan kefil olarak sorumlu olduğunu, kredi borçlarının ödenmemesi üzerine Ankara 47.Noterliği aracılığı ile 20.09..2018 tarihli ... yevmiye nolu ihtarname gönderilerek ödemekle yükümlü olunan miktarın ihtar edildiğini, davalı ve diğer borçlular hakkında Ankara l0.İcra Müdürlüğünün 2018/11903 nolu dosyası ile yapılan takibe davalının borcun tamamına, yetkiye ve faize itiraz edilmesi üzerine takibin durmasına karar verildiğini, davacı itirazının haksız olduğunu, davalının imzaladığı sözleşme ile borca kefil olduğunu, faiz oranlarını kabul ettiğini, davalı hakkında yapılan takibin taraflar arasındaki sözleşme ve taahhütlere uygun olduğunu, talebin sözleşme hükümlerine uygun olarak hesaplandığını, itirazın sadece borcun ödenmesini geciktirmek için yapıldığını ileri sürerek, itirazın iptali ile takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini
 istemiştir.
 
@@ -141,6 +155,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 TMK'nın 2.maddesi gereğince dürüstlük kuralına aykırı olduğunu öne sürmüştür. Şekil noksanlığını sonradan ileri sürmek davacı yönünden hakkın kötüye kullanılması olarak nitelendirilemez. Meğer ki davalı banka dürüstlük kaidelerine aykırılığı açıkça ortaya koyan bir halin varlığını ileri sürüp ispatlamasın. DavaCı banka ilk derece yargılaması sırasında sunmuş olduğu delillerle davacı kefilin şekil şartı yokluğunu bilerek davalının kredi kullandırma iradesini sakatlamak kastı ile şekil noksanlığını yarattığını ispatlayamamıştır. Tarafların kredi ilişkisindeki duruma göre (kredi kullandırıp kullandırmama tamamen bankanın inisiyatifindedir) güçlü konumda olan ve basiretli davranma yükümlülüğünde olan davacı banka, davalının kefaletinin kanundaki düzenleme çerçevesinde şekil şartlarına uygun olarak alınması gerektiğini ve buna aykırı düzenlenen kefaletin geçerli olmayacağını bilecek durumdadır.
 
 ## Adana BAM 9. HD 2023/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895030000)
 
 Davacı vekili, müvekkilinin ... Nakliyat Demir Çelik End. Ür.
 
@@ -163,6 +179,8 @@ Nakliyat...Ltd.Şti arasında, davacının müteselsil kefil olarak imzasının 
 somut olayda, davalı bankanın takip başlatmakta haksız olduğu gibi, takibin dayanağı kredi sözleşmelerinde davacının imzasının bulunmadığını bilebilecek durumda olması nedeniyle, takipte kötüniyetli olduğunun kabul edilerek, davacının kötüniyet tazminatı talebinin kabulüne karar verilmiş olmasının da usul ve yasaya uygun olduğu, davalı vekilinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## İzmir BAM 17. HD 2023/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857270200)
 
 Davacılar vekili dava dilekçesinde özetle, davalı tarafından müvekkilleri hakkında İzmir 13. İcra Müdürlüğü'nün 2016/413 esas sayılı dosyası ile kambiyo senetlerine mahsus haciz yolu ile takibe başlandığı ve takibin kesinleştiğini, müvekkillerinin davalı bankaya borçlarının bulunmadığını, ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 53. HD 2023/555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911028500)
+
 30 vd. maddelerince satım anlaşmasından dönülüp dönülemeyeceği, sözleşmeden dönülmesinin haklı olup olmadığı, sonuç olarak satım bedelinin, iade edilip edilmeyeceği noktasında toplandığı, toplanan tüm deliller birlikte değerlendirildiğinde; takip dosyası, taraflar arasında mevcut sözleşme, e-yazışmalar, dekont, fatura, irsaliye, ticari defterler, ihtarname, cari hesap tüm dosya kapsamına göre alınan bilirkişi raporu hüküm kurmaya yeterli ve denetime elverişli olduğundan, davalının, davacıya taraflar arasındaki sözleşmede belirtilen nitelik dışında, “Kapasitif Ekran Teknolojisine Sahip” kapı geçiş sistemi yerine “Resistif Ekran Teknolojisine Sahip” kapı geçiş sitemini teslim ettiği, bunun sözleşmeye aykırı bir teslim (aliud ifa) olduğu (Yargıtay 19.HD.,04/02/2019 tarih, 2017/2334 E.- 2019/569 K.), davacının bu ürünleri “ifa yerini tutan edim” olarak kabul ettiği, ancak bu kabulüne neden olan hatalı değerlendirmesinin, temel hata niteğindeki saik hatası olduğu, temel hatanın esaslı hata teşkil etmesi nedeniyle, davacının TBK.
 30, 32 ve 38/1 maddeleri uyarınca söz konusu kabulden dönerek, anlaşmada öngörüldüğü şekilde “Kapasitif Ekran Teknolojisine Sahip” ekranların teslimini talep ettiği, davalı tarafından bu talebin yerine getirilmediği, talebin yerine getirilmemesinin sözleşmeye aykırılık teşkil ettiği, bu nedenle, davacının haklı sebeple sözleşmeden dönmüş olduğunun kabul edileceği, davacının davalıdan söz konusu anlaşma uyarınca 14/11/2017 tarih ve 084977 nolu (51.360-EUR.) 176.182,97-TL. bedelli iade faturası ile ödediği bedelin iadesini talep edebileceği, işlemiş faizin başlangıç tarihinin, fatura son ödeme tarihi olan 21/11/2017 olarak kabul edilebileceği, bu durumda davacının davalıdan alacaklı olduğu, alacağın likit ve belirlenebilir olması nedeniyle, İİK 67/2. maddesi kapsamında %20 icra inkar tazminatına hükmedilmesi gerektiği gerekçesi ile; Davacının davasının KISMEN KABULÜ ile, davalının İstanbul ... İcra Müdürlüğü'nün ...
 
@@ -38,6 +40,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davalı vekilinin ist
 
 ## İstanbul BAM 16. HD 2023/508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878231600)
+
 …
 
 : Dava; eser sahipliğinin tespiti ve tecavüzün durdurulması istemlerine yöneliktir. İlk derece mahkemesi tarafından, "...davaya konu program formatının genel olarak televizyonculuk sektöründe notere tespit ettirildiği tarihten de çok önce benzer içerikte yapılan programlardan olduğu, hususiyet içermediği gibi FSEK kapsamındaki eser türleri kapsamında kalmadığı, haksız rekabet yönünden talep olmamakla bir an için değerlendirilmesi gerektiği kabul olunsa dahi haksız rekabetin kabulünü gerektirir bir husus bulunmadığı anlaşılmakla davacının eser sahipliği iddiasına dayalı sübut bulmayan davasının reddine" karar verilmiştir. Hüküm davacı vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davacı vekili tarafından mahkemece aldırılan bilirkişi raporuna süresinde itiraz edildiği ve davacı tarafça dosyaya sunulan Prof.
@@ -47,6 +51,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 16. HD 2023/394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875416300)
+
 …
 
 : Dava, markaya tecavüzün ve haksız rekabetin tespiti, önlenmesi ve ref'i taleplerine ilişkindir. Dairemiz önüne gelen uyuşmazlık ise ihtiyati tedbir kararına yöneliktir. Mahkemece konu ile ilgili olarak bilirkişi incelemesi yaptırılarak raporlar alındığı görülmüştür. Davalı taraf dosyaya uzman görüşü sunarak ürün ambalajlarında farklılıklar bulunduğunu ileri sürmüştür. Dosya içeriğinden davacının ambalaj markalarının da bulunduğu görülmüştür.Bu durumda mahkemece ürün ambalajları konusunda uzmanlığı bulunan bir bilirkişinin de aralarında bulunduğu konusunda uzman kişilerden oluşturulacak heyetten bir rapor alınarak tüm dosya kapsamı birlikte değerlendirildikten sonra ihtiyati tedbir konusunda bir karar verilmesi gerekirken bu yönden eksik inceleme yapılarak yazılı şekilde karar verilmesi usul ve yasaya aykırıdır. Hal böyle olunca davalı vekilinin istinaf talebinin kabulüne karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
@@ -55,12 +61,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin 
 
 ## İstanbul BAM 44. HD 2023/357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883218000)
+
 Somut davada, rapora karşı beyan ve itiraz birlikte değerlendirildiğinde açıklanan hususlar gözetildiğinde iddia- savunma- toplanan bilgi, belge, deliller ile itirazın raporda ve gerekçeli kararda tam olarak karşılanmadığı saptanmıştır 6100 sayılı HMK'nın ispat ve deliller kısmında, m.293 uzman görüşü düzenlenmiş olup; taraflar dava konusu olayla ilgili olarak uzmanından bilimsel mütalaa alabilirler. Mahkemece yapılan bilirkişi incelemesi neticesinde ortaya çıkan bilirkişi raporu ile taraflardan biri tarafından dosyaya sunulan uzman görüşü arasında çelişkiler bulunması halinde, çelişkilerin giderilmesi amacıyla dosyanın “yeni bir bilirkişi heyetine” tevdii edilmesi gerekir. Nedeni ise, uzman görüşü sunan tarafın adil yargılanma hakkının ihlalinin oluşabilme ihtimalidir. Saptanan ve hukuksal durum bu olunca; davalının rapora itirazları ve rapor ile çelişik sunulu hukuki mütalaa sebebiyle yeni bilirkişi heyetinden rapor alınmasına karar verilmesi, çelişkilerin giderilmesi, itirazların eksiksiz ve belirsiz olarak karşılanması, davacı iddiası- davalı savunması ve tarafların toplanan delillerinin teknik raporda karşılanması gerekmektedir.
 Yeni bir bilirkişi heyet raporu alınması için davalı vekilinin istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince kaldırılmasına, uyuşmazlığın çözümünde önemli delillerin toplanmadığı ve değerlendirilmediği dikkate alınarak ilk derece Mahkemesi tarafından yeni bir bilirkişi heyet raporu alınması için davanın yeniden görülmesi amacıyla dosyanın kararı veren Mahkemeye gönderilmesine, verilen kararın niteliği değerlendirildiğinde işbu aşamada diğer istinaf sebeplerinin incelenmesine yer olmadığına kesin olma üzere karar verilmesi gerektiği kanaat ve sonucuna varılmıştır.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf isteminin KABULÜ ile;2-İstanbul 7. Asliye Ticaret Mahkemesi'nin 23/01/2020 tarih, 2018/826 E. 2020/60 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2023/315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869814600)
 
 Öğretim Üyesi ... ve Dr. Öğretim Üyesi ...’nun uzman görüşünde bütünsel değerlendirme yapılması gerektiği, müşterilerin markaları birebir karıştırmasa da aynı nitelikte ürün olacağını düşüneceğini beyan ettiklerini, uzman görüşünün bilirkişilerce değerlendirilmesi gerekirken aksi yönde kanaat beyan edilmesinin isabetli olmadığını. -Bilirkişi raporunda, Tekstil Kimyasalları emtiası bakımından ortalama tüketicinin daha özenli yüksek seviyede bilgili kişiler oldukları tespitine katılmadıkları gibi bu görüşün, raporda alıntı yapılan TÜRKPATENT Marka İnceleme Kılavuzu’nun 54.
 
@@ -69,6 +79,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istina
 H Ü K Ü M: Yukarıda açıklanan nedenlerle:1-Davacı vekilinin sair istinaf sebepleri incelenmeksizin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, BAKIRKÖY 1. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ'nin 29/01/2021 tarihli 2018/444 E. - 2021/39 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864454100)
 
 Dava; davalı şirkete verilen reklam hizmetlerinin ücretlendirilmediği ve hizmet bedellerinin ödenmediği iddiasıyla, bedellerin tahsili istemine ilişkindir.
 
@@ -82,6 +94,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin is
 
 ## İstanbul BAM 45. HD 2023/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862129800)
+
 Alacağı" açıklaması ile borç alacak hesabında 236.215,70 TL olarak düşülen tutar olduğu, yine buradan hareketle nihai olarak borç alacak davalının bildirdiği bir kısım davacıya ilişkin düşülmesi gereken ve daha önce iki raporda da tartışılan heyetçe de kabul edilen ve iş bu raporda önceki tespitlerin değiştirilmesine mahal görülmeyen düşüm ve ilave taleplerine ilişkin 329.841,93 TL sarf malzemesinin %35 komisyon olarak 115.444,68 TL fatura edilmemesi gerektiği değerlendirilen kısmın USD talepten kaynaklı USD tutar olarak bu defa düşümü yapıldığında ve keza hasta hesabında davacının davalıya borcu olan 82.994,29 EURO tutarın da çapraz kurdan USD olarak hesaplanan 110.091,93 USD düşülmek suretiyle davacının dayanak yaptığı davalı kayıtlarında komisyon hesabındaki tutarın taraflar arasındaki borç alacak ilişkisi neticesinde 465.234,66 USD'ye baliğ olacağı belirtilmiştir. Tahsil edilen tutarlar üzerinden komisyon hesaplaması yapıldığında ise davacının alacaklı olduğu tutarın 259.408,74 USD olarak hesaplandığı, diğer itirazlar yönünden ise kök ve ek rapordaki tespitlerin korunduğu ifade edilmiştir. Uzman Görüşü Davalı vekili tarafından istinaf dilekçesi ekinde sunulan Prof. Dr. ...
 (hukukçu öğretim üyesi) ve avukat ... tarafından düzenlenen 11/08/2019 tarihli mütalaa ve uzman heyet görüşünde; davalı vekilinin istinaf dilekçesinde ifade ettiği hususlara ek olarak taraflar arasındaki Sözleşmenin 4.4. maddesinde "... Firma, Hastaneye sunacağı pazarlama, reklam, tanıtım ve halkla ilişkiler ve hastalar ile hasta sevk eden ve ücretleri ödeyecek olan kurumlarla diyalog ve aracılık hizmetlerinin karşılığı olarak her tedavi ücretinin (özellikli malzemeler hariç) %20’sini, danışmanlık hizmeti karşılığı olarak da %15 ini alacaktır. ...
 
@@ -93,6 +107,8 @@ Firma, Sözleşme kapsamında düzenlenen ve hasta veya sevk yapan Bölge kurumu
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 11. Asliye Ticaret Mahkemesi'nin 2014/996 E. 2019/516 K. sayılı 11/07/2019 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/80 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861146500)
 
 Dava, davalı şirketin 30/09/2015 tarihinde yapılan 2014 yılı olağan genel kurulunda alınan 4,5 ve 6 nolu kararların TTK 445, 446 ve 436 maddeleri uyarınca iptali istemine ilişkin olup, mahkemece davanın kısmen kabulüne, 30/09/2015 tarihli genel kurulun 6.
 
@@ -106,6 +122,8 @@ HD 2015/5127 Esas - 2016/4635 Karar ve 10/11/2016 tarihli ilamı ile Yargıtay 1
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2023/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863692700)
 
 Hukuk Dairesi 2002/14617 Esas 2013/3619 Karar; bozma kararından önceki yargılamada, Almanya'da bilirkişi incelemesi yapılması talebinin reddedilmesi de göz önünde bulundurulduğunda, malların saklanmaya devam etmesinin müvekkili için anlamsızlaştığını; binlerce adet malın muhafaza edilmesi durumunda müvekkilinin dava sonucunda elde edeceği faydadan daha fazla mâli kayba uğrayacağını; müvekkilinin, malların da teslim alınmaması üzerine, ihtiyaç sahiplerine bağışlama yolunu seçtiğini; dava konusu malların incelemek için hazır bulundurulması müvekkilinin sorumluluğunda olmadığını; müvekkili tarafından yaptırılan inceleme raporunda, gönderilen malların açıkça ayıplı olduğunun ortaya konduğunu; kararın bu rapor göz önünde bulundurularak ve gerekirse raporu düzenleyen uzman ... dinlenerek verilmesi gerektiğini; raporun standartlara uygun olup, bir bilirkişi incelemesinde olması gereken tüm unsurları taşıdığını; mahkeme tarafından uzman görüşü raporu sunan ...'in dinlenmesi talebinin reddedildiğini; davaya konu ürünlerin incelenme olasılığının bulunmaması da göz önünde bulundurulduğunda, davayı ispata yönelik doğrudan bilgi sağlayacak uzmanın dinlenmesi gerektiğini; dinlenmemesinin adil
 yargılanma hakkının ve hukuki dinlenilme hakkının ihlali anlamına geldiğini; mahkemenin sunmuş olduğu uzman raporunu esaslı bir suretle incelemesi, tanıklarının dinlenmesi gerektiğini belirterek, yerel mahkeme kararının kaldırılmasına ve davanın kabulüne karar verilmesini talep etmiştir. Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı iş sahibi, davalı ise yüklenicidir. Tarafların, tekstil ürünü numunelerin davalı firma tarafından çoğaltılarak davacıya satışı hususunda anlaştığı, davacı tarafça yapılan işin ayıplı olduğu savunularak, sözleşmeden dönülüp, iş bedelinin iadesinin talep edildiği anlaşılmaktadır. Eser sözleşmesi, iş sahibinin ödemeyi taahhüt ettiği ücret karşılığında yüklenicinin bir eser meydana getirmeyi ve teslim etmeyi üstlendiği iki taraf için hak doğuran ve borç yükleyen bir sözleşmedir.
@@ -122,6 +140,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istina
 
 ## İstanbul BAM 3. HD 2022/3052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837501600)
+
 Dosyadaki bilgi ve belgelere göre ; davacının kullanımında olan ... numaralı tüketim noktasında 30.11.2020 tarihinde davalı şirket elemanlarınca yapılan kontrolde sistemde 100/5 (X20) oranlı akım trafoları kayıtlı olmasına rağmen mahallinde 200/5 (X40) oranlı akım trafolarının bulunduğu ve bu şekilde eksik ölçüme sebebiyet verilerek kaçak elektrik kullanıldığı tespitine istinaden 30.11.2020 tarihli ... seri numaralı tutanak tanzim edilmiş olup; 30.11.2020-01.09.2020 tarih aralığındaki sayaçta kayıtlı olan endeks farkına eksik çarpan oranı (X20) uygulanarak (60199-58757)X20=28840 kWh tüketim için 42.433,52-TL tutarında kaçak tahakkuku ve 01.09.2020-06.12.2019 tarih aralığındaki sayaçta kayıtlı olan endeks farkına eksik çarpan oranı (X20) uygulanarak (58757-54812)X20=78900 kWh tüketim için 74.520,41-TL tutarında kaçak ek tahakkuku yapıldığı, söz konusu tahakkukların sayaç endeks değerine ve eksik çarpan oranı üzerinden yapılmış olduğu ve faturalandırıldığı anlaşılmaktadır. Davacı iş bu tahakkuklara dayalı faturalar ve borçtan dolayı borçlu olmadığı iddiası ile menfi tesbit davası açmıştır.
 Mahkemece yargılamada alınan bilirkişi raporunda özetle;Davalı kurum yetkililerince düzenlenen kaçak elektrik tespit tutanak içeriğinde panoda mühür bulunmadığı anlaşılmaktadır. Bu durum sayacın kayıt yapmasını sağlayan akım trafolarına müdahale edilebilir bir durum yaratmaktadır. Davalı kurumca ceza enerji bedeli yansıtılmış olan 28840 kwh lik tüketime tekabül eden 42.433,52 TL. tutarındaki fatura için 01.09.2020 – 30.11.2020 tarihler arasındaki süre alınmıştır. Oysa ki EPTHY'nin 42. Maddesine göre ; kaçak tahakkuk kullanım süresi için “son endeks okuma ile tutanak düzenlenmiş olması kaydıyla kontrol, mühürleme, kesme-bağlama, sayaç değiştirme işlemleri gibi, sayaç mahallinde dağıtım şirketince gerçekleştirilmiş olan en son işlem tarihi ile kaçak tespitinin yapıldığı tarihe kadar olan süredir ve bu süre 90 günü geçemez.” hükmünün yer aldığı, yani kaçak tahakkukuna esas kullanım süresi 27.11.2020 (tutanak öncesi en son okuma tarihi) - 30.11.2020 (tutanak tarihi) arasındaki 3 günlük süre dikkate alınmalıdır.
 
@@ -129,6 +149,8 @@ Buna göre; davacı şirketin 42.433,52 TL faturanın 1.118,22 TL'sinden sorumlu
 Sözkonusu bilirkişi raporundaki,kaçak kullanım ve süresi ile ek tahakkuk ve süre ve miktarları yönünden mevzuata uygun olduğu, bilirkişi raporunun tekniğine uygun ve denetime elverişli olması sebebiyle Mahkememece hükme esas alınmasında hukuka aykırılık bulunmadığı, bu sebeplerle tarafların bu yönlere ilişkin istinaf sebeplerinin yerinde olmadığı anlaşılmıştır. Diğer yandan; davacı tarafça dosyaya HMK 293. Md. hükümlerine uygun olarak uzman görüşü sunulmuş ve bu görüşün de usul kanunua göre dikkate alınması, bu görüş ile yargılamada alınan bilirkişi raporu arasında çelişki bulunduğu ve giderilmesi gerektiği istinaf sebebi olarak ileri sürülmüştür.Ancak HMK 293. maddeye göre tarafların uzman görüşü sunma imkanı mevcut ise de ,uyuşmazlığın niteliğine göre elektrik mühendisi bilirkişi görüşü dikkate alınabileceğinden,davacı tarafça sunulan mütalaayı hazırlayanın uzmanlık alanının açıklanmadığı ve belgelendirilmediği ,bu sebeple sözkonusu görüşün dikkate alınmaması ve bu sebeple alınan rapor ile çelişki bulunduğu kabul edilemeyeceğinden yeniden bilirkişi incelemesi yaptırılmamasında hukuka aykırılık bulunmamaktadır.
 
 ## Kayseri BAM 3. HD 2022/1961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838143000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama sonucunda davanın reddine dair karar verildiği görülmüştür.
 

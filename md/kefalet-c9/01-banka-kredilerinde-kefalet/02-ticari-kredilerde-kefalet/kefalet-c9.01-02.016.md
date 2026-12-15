@@ -40,6 +40,8 @@ Dava, genel kredi sözleşmesinden kaynaklanan takibe vaki itirazın iptali iste
 
 ## İstanbul BAM 14. HD 2025/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138427000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...taraflar arasında akdedilen genel kredi sözleşmesi, davalı bankanın tahsilatlar sonrası bakiye alacak durumu, davalı tarafından davacı aleyhine yapılan icra takipleri sonucunda tahsil edilen tutarlar sonrası bakiye alacak miktarı yönünden davacının davalı banka tarafından ibra edildiği gözetildiğinde 28/05/2020 tarihli bilirkişi raporunun dosya kapsamında toplanan delillerle uyumlu ve denetime elverişli olduğu, davalı bankanın davacıyı ibra etmiş olması sebebiyle davacının davalı bankaya borçlu bulunmadığı, davalı bankanın ibrası sebebiyle davacının borçlu olmadığı tespit edildiğinden yani esasen davacının ibra olmasa idi davalı bankaya halihazırda borçlu olduğu anlaşıldığından icra yoluyla yapılan satışların iptali talebinin reddine, davacının istirdat talebi yönünden ise davaya konu iki ayrı icra takip talep miktarları gözetildiğinde harcı yatırılmak suretiyle usulüne uygun açılmış bir dava bulunmadığından bu talep yönünden karar verilmesine yer olmadığı gözetilerek..." gerekçesiyle davanın kısmen kabulü ile davacının menfi tespit talebinin kabulüne, davacının İstanbul ...
 
 …
@@ -52,6 +54,8 @@ Davalı banka vekili rapora karşı beyan dilekçesinde; bilirkişi raporu uyar�
 H Ü K Ü M/Yukarıda açıklanan nedenlerle; HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu kararının ve 08.02.2021 tarihli tavzih kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2025/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152232000)
 
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkili ile asıl borçlu şirket arasında akdedilen genel kredi sözleşmelerinde kefil olduğunu, kredi alacağının tahsili için icra takibi başlatıldığını, davacının kefaletten ibra edilmesi veya asıl borçlu şirketin müvekkiline olan borcunun sona ermesi gibi bir durum bulunmadığını, müşteriye yeni kredi kullandırımının yeni bir kredilendirme işlemi neticesinde değil önceki genel kredi sözleşmesi kapsamında gerçekleştirildiğini, kefilin sorumluluğu açısından bu durumun bir değişikliğe neden olmadığını bildirerek davanın reddini istemiştir.
 
@@ -75,6 +79,8 @@ Somut olayda davacının kefaletinin bulunduğu 04/07/2007 tarihi ile dava konus
 
 ## Adana BAM 9. HD 2025/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134243300)
+
 Davalı vekili, davacı banka tarafından dava dilekçesindeki açıklamalar kısmında alacak kalemlerinin toplam kısmının 146.951,399.TL sinden sorumlu olduğunu, ancak dava dilekçesinde belirtilen alacak kalemlerinin toplamının 63.452,37.TL olduğunu, taleplerinin birbirinden farklı ve çelişkili olduğunu belirterek, davanın HMK ilgili maddeleri gereğince reddine karar verilmesini talep ve beyan etmiştir.
 
 …
@@ -96,6 +102,8 @@ taşınmaz satışından bu kredi için mahsup yaparak, ilk kredinin açık bır
 
 ## İstanbul BAM 43. HD 2025/520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143984700)
+
 Şti.’nin sorumlu olduğu ticari krediler, spot krediler, iskonto kredileri, doğrudan borçlanma hesabı, nakde dönen çek garanti bedelleri, masraf ve ihtarname masrafından kaynaklanan nakit alacaklar yönünden 2.758.586,86 TL asıl alacak, 41.517,50 TL muacceliyet tarihinden temerrüt tarihine kadar işleyen akdi faiz, 3.162,18 TL ihtarname masrafı olmak üzere 2.803.266,54 TL alacağın; esnek ticari hesap ve business kartlardan kaynaklanan nakit alacaklar yönünden 282.638,01 TL asıl alacak, 3.902,72 TL muacceliyet tarihinden temerrüt tarihine kadar işleyen yıllık %24 akdi faiz olmak üzere toplam 286.540,73 TL alacağın, (3.089.807,27 TL olan toplam alacağın 1.880.000,00 TL'lik kısmı limit ipoteği ile temin ve takip edilmiş olduğundan) müteselsil kefiller ... ve ...’nin sorumlu olduğu ticari krediler, spot krediler, iskonto kredileri, doğrudan borçlanma hesabı, nakde dönen çek garanti bedelleri, masraf ve ihtarname masrafından kaynaklanan nakit alacaklar yönünden 2.758.586,86 TL asıl alacak, 41.517,50 TL muacceliyet tarihinden temerrüt tarihine kadar işleyen akdi faiz, 3.162,18 TL ihtarname masrafı olmak üzere 2.803.266,54 TL alacağın; esnek ticari hesap ve business kartlardan kaynaklanan
 nakit alacaklar yönünden 282.638,01 TL asıl alacak, 3.902,72 TL muacceliyet tarihinden temerrüt tarihine kadar işleyen yıllık %24 akdi faiz olmak üzere toplam 286.540,73 TL alacağın tahsili amacıyla, tüm borçlular yönünden çek yaprağından kaynaklanan gayri nakit alacaklar için 34 adet çek yaprağı bedeli yönünden 69.020,00 TL üzerinden depo kararı verilmesi, iade edilmeyen 34 adet çekin garanti tutarları toplamı olan 69.020,00 TL’nın takip sırasında tazmin edilerek nakde dönüştüğü takdirde nakde dönüştüğü tarihten tahsiline kadar %46,80 temerrüt faizi uygulanması istemiyle 28.08.2019 tarihinde ilamsız takip başlatılmış olup, itiraz üzerine takip durmuştur. Davacı tarafça 2004 sayılı İcra ve İflas Kanunu (İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. Dosya kapsamından aynı alacakla ilgili olarak İstanbul ... İcra Müdürlüğünün ...
 
@@ -107,6 +115,8 @@ Taraflar arasında imzalanan genel kredi sözleşmesinin temerrüt faizi ile ilg
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA 1-Davacının davasının KABULÜ ile davalıların Gaziosmanpaşa ... İcra Müdürlüğünün ... Esas sayılı takip dosyasına yönelik itirazlarının talep ile bağlı kalınarak 3.090.971 …
 
 ## Ankara BAM 21. HD 2025/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152906700)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı ile dava dışı asıl borçlu arasında imzalanan 15.000,00 TL bedelli genel kredi sözleşmesinde kefil olduğunu, asıl borçlunun taşınmazı üzerinde bu krediye ilişkin ipotek tesis edildiğini, müvekkilinin kredi borcunun ödenip ödenmediğini bankaya sorduğunda davacı banka yetkililerinin borcun tamamının ödendiğini, dosyanın kapatıldığını söylediğini, bu tarihten sonra davacının asıl borçluya birden fazla kredi kullandırdığını, takip dosyasına sunulmayan genel kredi sözleşmelerini inceleyemediklerinden altındaki imzalara ilişkin itiraz haklarını saklı tuttuğunu, 15.000,00 TL tutarındaki sözleşmedeki imza dışındaki diğer imzaların müvekkiline ait olmadığını bildirerek davanın reddini istemiştir.
 
@@ -131,6 +141,8 @@ Anılan müzekkereye davalı banka genel müdürlüğünce verilen 17/03/2022 ta
 
 ## Adana BAM 9. HD 2025/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123942200)
+
 Davacı vekili, müvekkilinin kullanmak istediği tarımsal krediye istinaden davalı bankanın ... Şube Müdürlüğü ile Genel Kredi Sözleşmesi imzalanarak kredi sözleşmesinde belirtilen krediyi teminen 1/2 hisse ile maliki olduğu ... ili, ... ilçesi, ... Mah., ... pafta, ... parsel ve ... ili, ... ilçesi, ... köyü, ... mevkii, ... pafta, 276 parselde kayıtlı taşınmazların üzerinde 01/04/2014 tarihinde davalı banka lehine birinci derecede 400.000,00.TL ipotek tesis edildiğini, müvekkilinin iş yerini ...'ya taşıması nedeni ile davalı bankanın Adana Şubesi'nde bulunan mevduat/kredi hesaplarının da ... ili ...
 
 …
@@ -149,6 +161,8 @@ Gıda Şirketiyle imzalanan ve davacının müteselsil kefili olduğu 22/03/2017
 
 ## İstanbul BAM 43. HD 2025/392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137044900)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Tüm dosya ve deliller birlikte değerlendirildiğinde açılan dava itirazın iptali davası olup davacı banka ile dava dışı ... Şti.
 
 …
@@ -164,6 +178,8 @@ Bu durumda davacının hesap kat tarihinden sonra faiz işletilmediğine yöneli
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129305600)
 
 Mahkemece 14/06/2023 tarihli Tashih Şerhi ile "Her ne kadar mahkememizin 13/06/2023 tarihli kararının hüküm kısmındaki (1) nolu bendinde "Davalı itirazında 85.119,37 TL yönünden haksız çıktığından bu bedelin %20 si oranında icra inkar tazminatının davalı ... Uygundan alınarak davacıya ödenmesine, " şeklinde karar verilmiş ise de davalı ''...
 

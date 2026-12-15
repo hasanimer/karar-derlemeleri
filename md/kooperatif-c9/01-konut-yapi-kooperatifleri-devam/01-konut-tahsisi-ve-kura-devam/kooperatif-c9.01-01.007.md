@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748769800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, "...Davacı ...'in, davalı kooperatifin 30.01.1995 gün 95/64 sayılı yönetim kurulu kararıyla davalı kooperatife üye olduğu ve kendisine ... Blok ... nolu daire tahsis edildiği, davacı ...'in, hisse devir sözleşmesiyle daire üyeliğini, 12.04.2005 tarihli hisse devir sözleşmesiyle ...' devrettiği, ...'in de, devraldığı ...
 
 …
@@ -34,6 +36,8 @@ Dosyaya ibraz edilen ibranameye göre davalı, ...'ın zararını karşılanmı�
 binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde " (değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir. Yargıtay 11.Hukuk Dairesinin 27.12.2021 tarih ve 2021/9035 E 2021/7367 K sayılı ilamında da ''.... Bölge Adliye Mahkemesince verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nın 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nın 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına ''dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## Gaziantep BAM 11. HD 2022/253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731747200)
 
 Davacılar Vekili; davacıların davalı kooperatifin 2009 yılı Olağan Genel kuruluna usulüne uygun çağrılmadıkları gerekçesi ile mahkemenin 2010/185 Esas sayılı dosyası ile Genel Kurul Kararının iptali davası açtıklarını, mahkemece genel kurul kararının iptaline karar verildiğini, sözkonusu iptal kararı ile davalı kooperatif tarafından dava dışı müvekkilleri aleyhine Gaziantep 2. Asliye Hukuk Mahkemesinin 2016/250 Esas ve Gaziantep 5.
 
@@ -52,6 +56,8 @@ edildiği, davalı kooperatifin ana sözleşmesinin 64. Maddesi gereğince koope
 
 ## İstanbul BAM 17. HD 2022/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736688300)
+
 İLK DERECE MAHKEMESİ KARARI İstanbul 6. Tüketici Mahkemesince 29/03/2012 tarih, 2012/266- 2012/ 113 karar sayılı kararı ile görevli mahkemenin ticaret mahkemesi olduğu gerekçesi ile görevsizlik kararı verilmiş, karar davalı ... tarafından temyiz edilmiş, karar Yargıtay 23.
 
 …
@@ -68,6 +74,8 @@ nisabı oluşmadığından 27.07.2009/2009-50 sayılı YK kararının yok hükm�
 
 ## İstanbul BAM 45. HD 2022/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731004700)
+
 Dava, davalı kooperatifin 23/02/2020 tarihli Olağan Genel Kurulu'nda alınan kararların iptali istemine ilişkin olup talep kooperatifin 23/02/2020 tarihli genel kurulun 15.
 
 …
@@ -79,6 +87,8 @@ Sırasında görüşülerek oy çokluğuyla kabul edilen, kooperatife ait 4 dair
 Maddesinin doğrudan bu konularla ilgili olduğu, diğer kararların bir kısmının zaten davacının da iştirakiyle oybirliğiyle alınan kararlar olduğu, bir kısmının ise davacının iddia ve talepleriyle doğrudan ilgili olmadığı gözetilerek, butlanı veya iptali istenen diğer kararlar yönünden, davacının KoopK.m.53/1 ve TTK.m.446/1.a-b hükümleri yönünden aktif husumet ehliyetinin bulunmadığı ve ayrıca diğer kararların butlanını veya iptalini gerektirecek bir sakatlığın tespit edilmediği kanaatine varıldığı" bildirilmiştir. Somut olay incelendiğinde; davacının, davalı kooperatif üyesi olduğu, davacının da aralarında bulunduğu 3 kişi dışında davalı kooperatif ortaklarına konutların tahsis edilmiş olmasına rağmen davacıya herhangi bir konut tahsisi yapılmadığından davacı tarafça açılmış tapu iptal tescil davası bulunduğu, Yargıtay 23. HD 2016/5633 Esas 2019/3154 K 02/07/2019 tarihli bozma gerekçesi de dikkate alındığında kooperatifin 23/02/2020 tarihli Olağan Genel Kurulu'nun 15.
 
 ## Kayseri BAM 6. HD 2022/84 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720168000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...
 
@@ -100,6 +110,8 @@ Yukarıdaki bilgiler ışığında davacının davalı kooperatife üye olup edi
 Dava dilekçesinde davacının davalı kooperatife üye olduğunu, düzenli olarak taksitleri ödediği, kura çekilişi yapıldığı, bir kısım üyelere tapu tescil işlemlerinin gerçekleştiği, bağımsız bölümün kendisine teslim edildiği, 2008 yılından beri bu bağımsız bölümde oturduğu ve su ve elektrik aboneliğinin bulunduğu iddia edilmesine rağmen, bu iddialarına ilişkin hiç bir bilgi ve belgeyi dava dilekçesine eklemediği, dava dilekçesine ekli herhangi bir belge olmadığı, bu şartlar altında davacının iddialarını yaklaşık olarak dahi ispatlayamadığı, buna rağmen yaklaşık ispat sağlanmışcasına, kısmen de olsa, ihtiyati tedbir kararı verilmesinin usul ve yasaya uygun olmadığı, ihtiyati tedbir talebinin reddi kararının doğru olduğu, bu nedenle istinaf talebinin HMK 353/1-b.1 maddesi gereğince esastan reddine karar verilmesi gerektiğinden sayın çoğunluğun görüşüne katılmadığıma dair muhalefet şerhimden ibarettir.
 
 ## Sakarya BAM 7. HD 2021/2220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722837100)
 
 Davalı vekili cevap dilekçesinde özetle; davacının talebine zamanaşımı yönünden itiraz ettiklerini, davacının haklarının eksiksiz olarak ödendiğini, başka hak ve alacağının kalmadığını, hesap dökümü ve davacının kabulünde olan ve imzasını taşıyan ibraname ve feragatnameyi dilekçe ekinde sunduklarını, davalının kooperatif tarafından kayıtların incelenmesinde davacının yatırmış olduğu bedeller ile TOKİ'den kullanılan bedel toplamı 28.024,46-TL olarak tespit edildiğini, bu tutarın 7.350-TL bina kullanım bedeli, 7.793-TL TOKİ kesintisi düşüldükten sonra kalan alacağı olan 12.881,35-TL'nin tamamının davacıya ödendiğini, ana sözleşmede özel bir hüküm bulunmadığı takdirde ana sözleşmede bu yönde bir hüküm bulunmadığını, üyelikten ayrılan üyelere Kooperatifler Kanununa göre gecikme faizi talebinde bulunamayacaklarını, açıklanan nedenlerle davanın reddine karar verilmesini talep etmiştir.
 
@@ -149,6 +161,8 @@ Hukuk Dairesinin 2016/7101- 2019/4865 E. K. sayılı ilamı).
 
 ## İstanbul BAM 17. HD 2021/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716983400)
+
 Dava, kooperatif genel kurulunda alınan kararların iptali istemine ilişkindir.
 
 …
@@ -166,6 +180,8 @@ maddede, 29.05.2011 tarihinde yapılan genel kurul toplantısı 10. maddesinde g
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacılar vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2-İstanbul 7. Asliye Ticaret Mahkemesinin 2015/769 Esas, 2018/853 Karar ve 19.07.2018 tarihli kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2021/1501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710815000)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı tarafın her ne kadar terditli dava açmış ise de alacak talepli dava ticari bir dava olmadığından farklı görevli mahkemelerde açılması gereken davalar terditli olarak açılamayacağını; dava dilekçesinde hangi iddianın hangi delil ile ispat edileceğinin belirtilmesi zorunlu olmasına rağmen dava dilekçesinde bu hususların yer almadığını; davacının talebinin ticari bir nitelik arz etmeyen kooperatifler kanunundan da doğmayan bir talep olduğunu, bu nedenle alacak davası bakımından davanın görev yönünden reddine karar verilmesini gerektiğini; borcun kaynağı ile ilgili nitelendirme ne olursa olsun iddia edilen alacağın zamanaşımanı uğramış olduğundan zamanaşımı itirazında bulunduklarını; esasında yetkisiz oldukları bir konuda ruhsatsız daireden davacının 25.000,00 TL kira alması yönünde geçersiz bir sözleşme yaptıklarını; davacı tarafın imza koyduğu 14/09/2015 tarihli sözleşmede 25.000,00 TL olarak kabul ve ikrar ettiği masrafın iddiasını dava dilekçesinde 29.341,43 TL olarak iddia ettiğini; ancak bu tutarsızlığın ve iddiasının mesnetsiz olduğunun farkında olacak bu miktarın sadece 10.000,00 TL'sini talep ettiğini; davacının
 haksızlığını ve ayrıca kötü niyetini ortaya koymak bakımından önemli olduğunu belirterek; davanın alacak davası yönünden görevsiz mahkemede açılması nedeniyle terditli dava dilekçesinin reddine, dava dilekçesinin reddedilmemesi halinde davanın alacak talebi bakımında görev yönünden reddine, alacağı kabul anlamına gelmemekle birlikte mahkemenin aksi kanaatte olduğu takdirde takas definin dikkate alınmasına, karar verilmesini talep etmiştir.

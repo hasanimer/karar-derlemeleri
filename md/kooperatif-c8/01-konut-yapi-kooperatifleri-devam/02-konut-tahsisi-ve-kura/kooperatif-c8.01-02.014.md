@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197563900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...Davacıların, davalı kooperatifin üyeleri oldukları, inşaatın tamamlanması nedeniyle ferdileştirme işlemlerinin yapılması gündemiyle olağanüstü genel kurul toplantısı yapmak üzere işbu dava ile izin istedikleri, ancak davalı kooperatifin aynı gündemle toplantı yapmak üzere dava tarihinden önce (12/06/2025 tarihinde) karar olarak genel kurul toplantısının 28/06/2025 ve 12/07/2025 tarihlerinde yapılmasına karar verdiği, davacılara usulüne uygun olarak toplantı davetinin yapılmasına rağmen davacıların yapılan genel kurul toplantısına katılmadıkları, yapılan toplantıda davacıların işbu davaya konu ettiği hususların görüşüldüğü, tüm bu hususlar dikkate alındığında davacıların bu davayı açmakta hukuki yararlarının bulunmadığı anlaşılmakla davalı kooperatife yönelik davanın esastan reddine; kooperatif yöneticileri olan davalılar ... ve ...'a yönelik davanın ise pasif husumet yokluğu nedeniyle reddine" karar verilmiştir.
 
 …
@@ -56,6 +58,8 @@ Davalılar vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusun
 
 ## İstanbul BAM 45. HD 2026/266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200000800)
+
 Anılan devir sözleşmesi ekinde ise, davalı kooperatifin devre muvafakat ettiği belirtilmiştir.Birleşen dava dosyasında, mahkemede davacı ve davalı tanıkları dinlenilmiş ve mahallinde yapılan kesif sonucunda düzenlenen bilirkişi raporunda, uyuşmazlık konusu taşınmaz üzerinde bodrum kat+zemin kat ve çatı katından oluşan betonarme karkasa inşaat tarzında bitişik nizamda çatı üstü kiremit ile örtülü takriben 37-38 senelik binanın bulunduğu, binanın tek saatli elektrik ve suyu bulunduğu, ... tarafından kullanıldığı yönünde tespit yapılmıştır.
 Asıl dava dosyasında düzenlenen bilirkişi heyet raporunda özetle, davadışı ...'un 17.01.1977 itibariyle davalı kooperatifin 117 nolu ortağı bulunduğu, 17.01.1977 tarihinde çekilen kurada dava konusu ... nolu parselde kayıtlı arsanın davalı kooperatif tarafından ...'a tahsis edildiği, ... davalı kooperatifteki hissesi ve hissesine bağlı dava konusu taşınmazı Eyüp ...Noterliğince 16.05.1978/... yevmiye nolu devir sözleşmesi ile ... ve ...'a devrettiği, devir sözleşmesinin ekinde aynı noterlikçe 16.05.1978/... yev nosu ile tasdikli davalı kooperatifçe düzenlenmiş 09.05.1978 tarihli muvafakatname bulunduğu, muvafakatnamede '' ...'un kooperatifteki payını ...-...'a devretmesinde bir mahsur yoktur” denildiği, bu ibareden ...'un devir tarihi itibariyle davalı kooperatife borcu bulunmadığının kabulü gerektiğinin anlaşıldığı,Asıl davada, davacıların tamamının müteveffa ...'un mirasçısı oldukları, miras bırakanın 27.06.2014 tarihinde vefat ettiği, müteveffanın Eyüp ...
 Noterliğince 16.05.1978/... yev nosu ile düzenlenen devir sözleşmesi ile ...'dan, davalı kooperatifin tam maliki bulunduğu uyuşmazlık konusu taşınmazın 1/2 payını (44.030:2-) 22.015-TL bedelle devraldığı, devraldığı 4 kooperatif hissesine karşılığı 4 taşınmaz payını davalı kooperatifçe ferdileşme yapılmasına rağmen tapuda ne miras bırakanın ne de davacı mirasçıların bugüne kadar mülkiyetine geçmediği, asıl davanın davacılarının 1163 sayılı KK.m.14 uyarınca miras yoluyla intikal sebebiyle dava konusu taşınmaza mirastaki payları oranında paydaş oldukları,Birleşen davada, davacı ...'un, Eyüp ...
@@ -70,6 +74,8 @@ Davacının kooperatif üyeliğine dayalı olarak tapu iptal ve tescil talebinde
 
 ## İstanbul BAM 12. HD 2026/52 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188447900)
+
 Dava; davacı müteselsil kefil sıfatıyla imzaladığı genel kredi sözleşmesi nedeniyle davalıya borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -81,6 +87,8 @@ Bilirkişi kök raporunda; Davalı banka ile dava dışı ... arasında 01.06.20
 Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173874600)
 
 Davalı vekili cevap dilekçesinde özetle;
 Davacı tarafından davalı aleyhine ikame edilen huzurdaki davanın, hukuki dayanaktan yoksun olup işbu davalı aleyhine ikame edilen haksız davanın reddi gerekmekte olduğunu, davacının davalı kooperatifin ... no'lu üyesi olduğunu, davacı hakkında genel anlamda üyelik vasıflarını gereği gibi yerine getirmemesinden kaynaklı olarak yönetim kurulu kararı ile ihraç edilmesine karar verilmiş olduğunu, Yönetim kurulu tarafından verilen bu karar davacının 58.098,00 TL ana para ve genel kurulda alınan karar gereği işlemiş olan 9.348,00 TL gecikme faiziyle birlikte toplamda 67.446,00 TL borcunun bulunması ve işbu borcun ödenmesi ihtaratını içeren iki ayrı ihtarnamenin kendisine tebliğine rağmen ödeme yapmamış olmasından kaynaklanmakta olduğunu, zira davacıya hitaben 27.06.2023 ve 13.07.2023 tarihlerinde iki ayrı ihtarname keşide edilmiş olup bahsi geçen ihtarnamelerin davacıya tebliğ edilmiş olmasına rağmen davacı tarafından hiçbir ödeme yapılmamış olduğunu, söz konusu durumdan dolayı davalı kooperatif merkezinde yönetim kurulu toplanarak davacının üyelik vasıflarını yerine getirmediğinden bahisle 1163 sayılı Kooperatifler Kanunu'nun 16 ve 27. maddeleri ile ana sözleşmenin 14.
@@ -97,6 +105,8 @@ olmasından kaynaklı olarak üzerine düşen belli bazı yükümlülükleri bul
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 21/05/2025 tarih ve 2024/2 E - 2025/478 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/1737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187513300)
 
 Davacılar vekili 15/05/2018 tarihli ıslah dilekçesinde; dava değerinin ıslahı ile, 297.000,00 TL alacağın ilk dava tarihi olan 22/04/2014 tarihi itibariyle avans faizi yürütülerek davalıdan tahsiline karar verilmesini talep etmiş olup ıslah harcını yatırmıştır.
 
@@ -118,6 +128,8 @@ Buna göre 16/09/2019 tarihli ek bilirkişi raporu ile taşınmazın dava tarihi
 
 ## İstanbul BAM 17. HD 2025/1611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185323400)
+
 Davacı vekili dava dilekçesi ile; davalının 2015, 2016, 2017 ve 2018 tarihli olağan genel kurul toplantısında alınan kararlar gereğince ödenmeyen üye aidatlarından kaynaklı borcu bulunduğunu, şifai taleplerine rağmen borcun ödenmemesi üzerine İstanbul Anadolu 25. İcra Dairesi'nin ...
 
 …
@@ -136,6 +148,8 @@ Dava; kooperatif üyelik aidat bedelinin tahsili amacıyla başlatılan icra tak
 H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 2020/183 Esas, 2021/1253 Karar sayılı ve 18/11/2021 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185706100)
 
 Davacı vekili ihtiyati tedbir talepli dilekçesi ile ; Davalı kooperatifin 07.05.2025 tarihli Genel Kurul toplantısında alınan 10, 11 ve 13 numaralı gündem maddelerindeki kararların öncelikle usul ve yasaya aykırı olması nedeniyle mutlak butlanla yok hükmünde sayılmasına ve butlanının tespiti veya iptali istemli dava açtıklarını, 07.05.2025 tarihli Genel Kurul Toplantısı'nda alınan tüm kararların yürütülmelerinin durdurulması şeklinde tedbir kararı verilmesini talep etmiştir.Mahkemenin 09/10/2025 tarihli ara kararı ile;
 "...07.05.2025 tarihli Genel Kurul Toplantısı'nda alınan tüm kararların yürütülmelerinin durdurulması için tedbir kararı verilmesini talep etmiş ise de; ihtiyati tedbir kararı verebilmek için hâkimin somut sebep göstermesi ve ihtiyati tedbir kararının haklılığını ortaya koyacak delil değerlendirmesi yapması ve yaklaşık ispat ölçüsüne yaklaşması gerekli olup haklılık konusunda yaklaşık ispat ölçüsü kriterine uyulmadığı, davanın niteliği gereği konunun yargılamayı gerektirdiği, dosyada henüz bilirkişi raporu alınmadığı, taraflarca açılan davalarla da bu dava bakımından bilirkişi kurulu tarafından etkisi irdelenmediği, davanın esasını çözer mahiyette tedbir kararı verilemeyeceği" gerekçesiyle ihtiyati tedbin talebinin reddine karar verilmiştir.Verilen karara karşı davacı vekilince istinaf edilmiş olup istinaf nedeni olarak;
@@ -156,6 +170,8 @@ Gündem maddesiyle ilgili "Konutların ortaklara teslim zamanı ve teslim şartl
 Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178452900)
 
 Dava, davacılar aleyhinde alınan kooperatif üyeliğinden ihraca yönelik genel kurul kararının iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 

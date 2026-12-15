@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2021/869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672497200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Eldeki dava yönünden, söz konusu şirket hakkında bir dava olduğu halde tasfiyenin şeklen ve eksik olarak ticaret sicil kayıtlarına yansıdığı; yargılaması devam eden söz konusu İstanbul Anadolu 9. İş Mahkemesinin 2011/780 Esas ve İstanbul Anadolu 26.
 
 …
@@ -38,6 +40,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.2. maddesi uyarınc
 
 ## İstanbul BAM 14. HD 2021/765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670750400)
+
 İNCELEME VE GEREKÇE Dava, TTK'nın 547. maddesi uyarınca, tasfiye sonucu sicilden terkin edilen şirketin, ek tasfiye için ticaret siciline yeniden tescili (ihyası) talebine ilişkindir.İlk derece mahkemesince davanın kabulüne karar verilmiş, bu karara karşı davalı tasfiye memuru tarafından, yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. İstanbul Ticaret Sicil Müdürlüğü tarafından gönderilen sicil kayıtları incelendiğinde ihyası istenen şirketlerin terkin olmadan önce merkez adresinin İstanbul ili Şişli ilçesi olduğu, buna göre mahkemenin TTK'nın 547/1.maddesi anlamında kesin yetkili olduğu anlaşılmıştır. Davalı, terkin işlemlerinde usulsüzlük olmadığını davanın reddi gerektiği gerekçesiyle istinaf talebinde bulunmuştur. Somut olayda, davacı tarafından tasfiye halindeki şirket aleyhine İstanbul 15.
 İş Mahkemesinin 2016/398 Esas sayılı dava dosyasında davacının taleplerin bu davada değerlendirilecek olması karşısında, derdest olan bu davada taraf teşkilinin sağlanarak yargılama yapılmasının sağlanması bakımından, tasfiye halindeki şirketin ihyasını talep etmekte hukuki yarar bulunmaktadır. TTK'nun 547. maddesi uyarınca, tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olması halinde, ilgililerin şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden bu ek işlemlerin sonuçlandırılıncaya kadar şirketin yeniden tescilini isteyebilecekleri, mahkemenin talebi yerinde görmesi halinde tasfiye memurları veya yeni bir veya birkaç tasfiye memuru atayarak tescil ve ilanettirecektir. Mahkemece, yasal şartların oluşması nedeniyle şirketin ihyasına ve davalının tasfiye memuru olarak atanmasına karar verilmesinde bir isabetsizlik bulunmadığından davalı tasfiye memurunun bu yönlere ilişkin istinaf başvuru nedenleri yerinde görülmemiştir.
 İhya davasının TTK'nın 547. maddesi uyarınca talep edilmesi halinde şirketin tasfiye işlemlerini yapmış olan tasfiye memur ya da memurları ile birlikte bağlı bulunulan ticaret sicil müdürlüğünün davalı olarak gösterilmesi gerekmektedir. Başka bir ifadeyle TTK'nın 547. maddesine dayalı ihya davalarında davalı taraf, şirket veya kooperatifin en son tasfiye memuru veya tasfiye kurulu ile yasal hasım konumunda bulunan ticaret sicili müdürlükleridir. HMK'nın 355.maddesi uyarınca, istinaf incelemesi kural olarak, taraflarca ileri sürülen istinaf sebepleriyle sınırlı olarak yapılır. Ancak, kamu düzenine ilişkin hususlar istinaf mahkemesince resen incelenir. Her ne kadar davacı dilekçesinde, şirketin tasfiye memurunu göstermiş ise de mahkemece maddi hataya dayalı olarak tasfiye edilmiş şirketin unvanına karar başlığında davalı olarak yer vermesi doğru görülmediğinden maddi hataya ilişkin bu husus HMK'nın 33 ve 355.maddeleri uyarınca ilk derece mahkemesi kararının bu yönden resen düzeltilmesi gerekmiştir. Yine, ilk derece mahkemesince, davanın kabulü ile ... A.Ş.'nin taraf olduğu İstanbul 15.
@@ -47,6 +51,8 @@ Açıklanan bu gerekçelerle, davacı vekilinin istinaf başvurusunun kısmen ka
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;Davacı vekilinin istinaf başvurusunun kısmen kabulü ile HMK'nın 33, 355 ve 353/1.b.2. maddeleri uyarınca dosya üzerinden yapılan inceleme sonucunda, ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2021/611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652157100)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece, davacı tarafça davalı Ticaret Sicil Müdürlüğü aleyhine açılan davanın, TTK'nın Geçici 7. maddesinin 15 numaralı bendi uyarınca 5 yıllık hak düşürücü süre içerisinde açılmadığından HMK'nın 114/2 ve 115/2. maddeleri gereğince usulden reddine, davacı tarafça ihyası istenilen şirket ortağı ...'a yönelik açılan davanın, pasif husumet yokluğu nedeniyle nedeniyle HMK'nın 114/1-d ve 115/2 maddesi gereğince dava şartı yokluğundan usulden reddine karar verilmiştir.
 
@@ -60,6 +66,8 @@ Sicilden terkin işleminin usulüne uygun yapılıp yapılmadığının tespiti 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 20. Asliye Ticaret Mahkemesi'nin 2020/88 Esas-2020/271 Karar sayılı ve 09/07/2020 tarihli hükmünün, HMK.'nun 353(1)a-6 maddesi gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" İstinaf yoluna başvuran davacı tarafından yatırılan 59 …
 
 ## İzmir BAM 20. HD 2021/423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663260900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili adına Torbalı Ticaret Sicil Müdürlüğünün 3172 sayılı numarasında kayıtlı ... aleyhine İzmir 12. İş mahkemesinin 2012/912 Esas 2017/261 Karar sayılı dosyasıyla açılan davanın sonuçlandığını ve Kuşadası 3. İcra Müdürlüğünün 2017/7795 Esas sayılı dosyasıyla icra takibine konu edildiğini, borçlu şirketin adresine tebligat yapılamadığını, sicilden resen silindiğini öğrendiklerini, İcra Müdürlüğünün verdiği yetkiye istinaden 11.04.2018 tarihli kararla ihya davası açmak gerektiğini belirterek şirketin ihyasına karar verilmesini talep etmiştir.
 
@@ -78,9 +86,13 @@ Müdürlüğü yasal hasım olduğundan ve açılan bir davanın bulunduğundan 
 
 ## İstanbul BAM 13. HD 2020/1530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618559000)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; davalı kooperatifin ihyası talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nce 1 Eylül 2020 tarihi itibari ile uygulanmasına karar verilen Bölge Adliye Mahkemeleri iş bölümü kararlarından İstanbul Bölge Adliye Mahkemesi için düzenlenen iş bölümünün 17. ve 45. Hukuk Daireleri iş bölümü 1. bendine göre; 1163 sayılı Kooperatifler Kanunu’ndan kaynaklanan davalar sonucu verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 17. ve 45. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 17. ve 45. Hukuk Daireleri' ne gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2020/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583951200)
 
 Dava, kooperatifin ek tasfiye ile ihyası istemine ilişkindir.
 
@@ -105,6 +117,8 @@ Maddeye göre davaya dahil edilmesinin de mümkün olmadığı, Yargıtay 11. Hu
 
 ## İstanbul BAM 13. HD 2020/1134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600516600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 19/12/2019 tarih ve 2019/469 Esas - 2019/880 Karar sayılı kararında;"Tüm dosya ve deliller birlikte değerlendirildiğinde, açılan dava terkin edilen tüzel kişiliğin yeniden ihyası istemine ilişkin olup tüzel kişiliğin sona ermesi için tasfiye işlemlerinin eksiksiz tamamlanması gerektiği, işlemlerin tamamlanmaması halinde tüzel kişilik ticaret sicilinden terkin edilse bile tüzel kişiliğin sona erdiğinin kabulünün mümkün olmadığı, Davacı tarafça İstanbul 32.İş Mahkemesi'nin 2019/256 E.sayılı dosyasından şirketin ihyası için yetki alındığı, davacının ihya davası açmakta hukuki yararının olduğu anlaşılmakla açılan davanın kabulüne ve İstanbul Ticaret Sicil Memurluğunun 229081/0 sicil nosuna kayıtlı ...Ltd.Şti 'nin İstanbul 32.İş Mahkemesi'nin 2019/256 esas sayılı dosyasıyla sınırlı olmak üzere resen terkin kaydının iptali ile ihyasına karar vermek gerekmiş..."gerekçesi ile, Davanın KABULÜNE,İstanbul Ticaret Sicil Müdürlüğü'nün 229081/0 Sicil Numarasında kayıtlı ...
 
 …
@@ -118,6 +132,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalı tasfiye memurunun
 
 ## İstanbul BAM 13. HD 2020/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585379900)
+
 TTK 547. maddesine göre " (1) Tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğu anlaşılırsa, son tasfiye memurları, yönetim kurulu üyeleri, pay sahipleri veya alacaklılar, şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden, bu ek işlemler sonuçlandırılıncaya kadar, şirketin yeniden tescilini isteyebilirler. (2) Mahkeme istemin yerinde olduğuna kanaat getirirse, şirketin ek tasfiye için yeniden tesciline karar verir ve bu işlemleri yapmaları için son tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak atayarak tescil ve ilan ettirir". Bir şirket veya kooperatifin ihyası davasında davacı taraf, şirket ortaklarından herhangi biri, şirket veya kooperatifin en son yetkilileri, o şirkette veya kooperatifte daha önce çalışmış bulunan herhangi bir işçi, şirket veya kooperatiften alacağı bulunan herhangi bir gerçek veya tüzel kişi alacaklı, özetle hukuki menfaati bulunan herhangi bir kişi olabilir. İhya davalarında davalı taraf ise şirket veya kooperatifin en son tasfiye memuru veya tasfiye kurulu ile yasal hasım konumunda bulunan ticaret sicili müdürlükleridir.
 Tasfiyenin kapatılabilmesi için, tüm tasfiye işlemlerinin tamamlanmış olması, tüm borçların ödenmiş olması, şirket aleyhindeki tüm dava ve takiplerin sonuçlanmış olması gereklidir. Bu zorunluluğa uyulmadan tasfiyenin kapatılması halinde ihya talebi haklıdır. İhya kararı ile birlikte, ihyası istenen şirket tüzel kişilik kazanacaktır. Belirtilen yasa maddesinde açıkça düzenlendiği üzere; tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğu anlaşılırsa davaya dayanak olan işlemlerin sonuçlandırılmasına münhasır olarak şirketin yeniden tescili talebi ile işbu davanın açılıp görülmesi mümkündür. Somut olayda davacı ile ihyası talep edilen şirketin taraf olduğu ve devam eden İstanbul 8 Asliye Ticaret Mahkemesinin 2015/536 Esas sayılı dosyanın görülüp sonuçlandırılması için terkin edilmiş şirketin yeniden tescili zorunludur. Davacının açtığı dava sonucunda davanın kabulüne karar verildiği taktirde tasfiye işlemlerinin eksiksiz olarak tamamlandığından bahsedilemeyecektir. (Yargıtay 11.
 
@@ -127,6 +143,8 @@ Hukuk Dairesi 2015/1277 E.)TTK'nın 547. Maddesinde ihya davasını açabilecek 
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalı tasfiye memurunun istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2020/454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618734200)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; Davalı Ticaret Sicil Müdürlüğünün tebliğ hükümlerine uygun işlem yaptığı, ihyası istenen şirketin sicilden terkin edildiği tarihten önce, davacı şirketin ihya istemine konu dava dosyasının davalı Ticaret Sicil Müdürlüğü'ne bildirilmemiş olduğu, davalı Ticaret Sicil Müdürlüğünün de bu davadan haberdar olmasının mümkün olmadığı, davacının terkin işleminden sonra haklı bir neden ileri sürerek işbu şirketin ihyasını talep ettiği, İstanbul Ticaret Sicil Müdürlüğü'nün ... sicil numarasında kayıtlı iken TTK'nın geçici 7. Maddesi uyarınca sicilden terkin edilen ...
 
@@ -140,6 +158,8 @@ Bu durumda belirtilen yasa hükmünde öngörülen ihtar koşulunun yerine getir
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile; istinafa konu ilk derece mahkemesi kararının HMK 353(1)b-2 uyarınca KALDIRILMASINA; 2-Davanın KABULÜ ile …
 
 ## İstanbul BAM 13. HD 2020/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577394700)
 
 Gelen ticaret sicil kayıtlarından ilgili şirketin 18/02/2015 tarihinde TTK gecici 7. maddesine göre ticaret sicilden terkin edildiği, ilgili şirket hakkında derdest icra takipleri ve davaların bulunduğu anlaşılmıştır. 6102 sayılı TTK' nın geçici 7. maddesinde belirtilen şartların gerçekleşmesi halinde ticaret sicil memurluğu tarafından şirketin sicil kaydı terkin edilir. TTK'nın geçici 7/2. maddesine göre, davacı veya davalı sıfatıyla devam eden davaları bulunan şirket veya kooperatiflere bu madde hükümleri uygulanmaz.Davacı, ihyası istenen şirketin ortağı veya yöneticisi olmayıp, alacaklısıdır. Bu nedenle şirketin faaliyetine devam etmesinde, davalar sonuçlandıktan sonra ticaret sicilde kayıtlı bulunmasında yararı bulunmamaktadır. İlerde muhtemel alacaklarının ortaya çıkması ihtimali ilgili şirketin TTK geçici 7. maddesine göre resen ticaret sicilden terkin edilmesine engel teşkil etmemektedir. Geçici 7. maddenin 2. fıkrasına göre ancak açılmış bulunan davalar veya takiplerin bulunması ilgili şirketin resen terkinine engel teşkil etmektedir. Bu nedenle davacının ilgili şirketin sınırlı ihya kararının kaldırılarak tam ihya kararı verilmesine yönelik istinaf sebebi yerinde değildir.
 TTK' nun 547. maddesine göre tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğunun anlaşılması halinde tasfiye memurunun atanması gerekecektir. İhyası istenen şirket 6102 sayılı yasanın TTK' nun geçici 7/15. maddesine dayanılarak resen terkin edilmiştir.

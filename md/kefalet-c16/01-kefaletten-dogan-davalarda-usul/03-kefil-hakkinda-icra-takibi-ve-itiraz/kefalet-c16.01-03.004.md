@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2008/4996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888418100)
+
 Davacılar vekili, müvekkillerinin davalı bankadan 265.818.512.500 TL kredi aldığını, teminat olarak 14 adet ipotek tesis edildiğini, krediye karşılık 60.000.000.000 TL ödeme yapıldığını, davalı bankanın 2003/9 ve 2003/10 sayılı dosyalardan takibe geçildiğini, takiplerin mükerrer olduğunu, ihtarla 1 günlük ödeme süresi verilmesinin objektif iyiniyet kurallarına aykırı olduğunu, faiz ve fer’ilerine ilişkin talebin haksız bulunduğunu ileri sürerek 2003/10 sayılı takibin iptali ile borçlu olmadığının tespitine, 2003/9 sayılı takip dosyasından ödemelerin mahsup edilerek borcun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevabında, ipotek limitini aşan alacak yönünden ilamsız takip yapılmasında İİK’ nun 45.maddesine aykırılık bulunmadığını, 2003/9 sayılı dosyadan 770.000.000.000 TL ipotek limiti ile sınırlı takibe geçildiğini, kefillerin kefalet limitinden sorumlu olduğunu, faiz ve fer’ilerine ilişkin talebin sözleşme ve mevzuata uygun bulunduğunu belirterek davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2008/3734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836305200)
+
 Davacı, dava dışı ... 'in davalıdan aldığı tüketici kredisine kefil olduğunu, T.K.H.K'nun 10/3 maddesi gereğince asıl borçluya gidilmeden kefile gidilemiyeceğini, buna rağmen hakkında icra takibi yapıldığını öne sürerek, icra dosyasına borçlu olmadığının tespitine karar verilmesini talep etmiştir. .
 
 Davalı, davanın reddini savunmuştur.
@@ -52,6 +56,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına
 
 ## Yargıtay 12. HD 2006/19398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75683700)
+
 İİK.nun 45. maddesi asıl borçlular için düzenlenmiş olup bu maddenin amacı alacağı rehinle temin edilen bir kimsenin rehin veren hakkında doğrudan doğruya genel haciz yolu ile takibe geçilmesinin önlenmesidir. Borçlar Kanunun 487. maddesinde ise "kefil, borçlu ile beraber müteselsil kefil ve müşterek müteselsil borçlu sıfatı ile veya bu gibi diğer bir sıfatla borcun ifasını deruhte etmiş ise; alacaklı, asıl borçluya müracaat ve rehinleri nakte tahvil ettirmeden evvel, kefil aleyhine takip yapılabilir." denilmektedir.
 
 …
@@ -59,6 +65,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına
 SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kısmen kabulü ile Dairemizin 11.5.2006 tarih veğ 2006/6538 E. 2006/10538 K. sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 19. HD 2006/9010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891456600)
 
 Dava icra takibine yönelik itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
@@ -72,11 +80,15 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2006/7372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889867100)
+
 İİK’nun 257/1 maddesine göre ihtiyati haciz kararı verilebilmesi için alacağın rehinle temin edilmemiş bulunması ve muaccel olması gerekir. Alacak rehinle temin edilmiş olsa bile BK:’nun 487. maddesine göre müteselsil kefil hakkında takip yapılabileceğinden ihtiyati haciz de istenebilir. Müteselsil kefil kendi kefaletinin teminatını teşkil etmek üzere ipotek vermişse müteselsil kefil yönünden ihtiyati haciz istenemez. Müteselsil kefilin ipotek vermesi halinde ipotekli taşınmazın sorumluluğu ve müteselsil kefilin sorumluluğu ayrı ayrı devam etmektedir. İpoteğin paraya çevrilmesi yoluyla takip sonucunda taşınmazın satılması ve bedelinin alacaklıya ödenmesi alacaklının satış bedelinden karşılanmayan alacağı yönünden kefile başvurmasına engel bulunmamaktadır. Mahkemece bu yönler gözetilmeden yazılı gerekçeyle ihtiyati haczin kaldırılmasına karar verilmesinde isabet görülmemiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2004/6283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16447300)
 
 Diğer davalılar davacı banka ile imzalanan kredi sözleşmesinin müteselsil kefilidir. BK.nun 487. maddesine göre alacaklı asıl borçluya müracaat rehinleri nakde tahvil ettirmeden emval kefil aleyhine takip yapabilir. Haklarında takip yapılabilecek kişiler aleyhine ihtiyati haciz kararı verilmesinde bir isabetsizlik bulunmadığından bu yöne ilişkin temyiz itirazlarının reddi gerekmiştir.
 
@@ -179,6 +191,8 @@ Eskişehir Asliye Ticaret Mahkemesi 'nin 12/09/2023 tarih 2022/404 Esas 2023/710
 
 ## Diyarbakır BAM 6. HD 2026/673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207225600)
+
 Davacı vekili; asıl borçlu .... ve kefillerinin müvekkili Bankanın .... Şubesi ile genel nakdi ve gayri nakdi kredi sözleşmesi ve .... card üyelik sözleşmesi imzaladıklarını, bu sözleşmelere istinaden taksitli ticari kredi, borçlu cari hesap ve ticari kredi kartı kredisi tahsis edildiğini, davalı ....'ın anılan sözleşmelerde müteselsil kefil olarak imzasının bulunduğu ve borçtan sorumlu olduğunu, borçlular tarafından kredi borcunun ödenmemesi üzerine kredi hesabının kat edildiğini, kredi borçlusu şirket ile yapılan görüşmeler ve gönderilen kat ihtarnamelerine rağmen borçların ödenmemesi üzerine .... İcra Müdürlüğünün ....
 
 …
@@ -225,6 +239,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## Ankara BAM 21. HD 2026/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206874900)
+
 Davacı vekili dava dilekçesinde; Müvekkili ...'nin, davalı ..., dava dışı ... ve ...'nin ... İnşaat ve Tic. Ltd.
 
 …
@@ -246,6 +262,8 @@ Yargılama aşamasında alınan bilirkişi raporunda da .../... grubu olarak yap
 Asıl dava Ankara 8.Asliye Ticaret Mahkemesi'nin 2020/656 Esas sayılı dosyası, Birleşen Ankara 14. Asliye Ticaret Mahkemesi'nin 2020/610 Esas sayılı dosyası, Ankara 5. Asliye Ticaret Mahkemesi'nin 2020/629 Esas sayılı dosyası, Ankara 4. Asliye Ticaret Mahkemesi'nin 2020/657 Esas sayılı dosyası, Ankara 8. Asliye Ticaret Mahkemesi'nin 2021/37 Esas sayılı dosyası, Ankara 4. Asliye Ticaret Mahkemesi'nin 2021/154 Esas sayılı dosyası,Ankara 7. Asliye Ticaret Mahkemesi'nin 2021/158 Esas sayılı dosyası,Ankara 10. Asliye Ticaret Mahkemesi'nin 2021/165 Esas sayılı dosyası,Ankara 12. Asliye Ticaret Mahkemesi'nin 2021/186 Esas sayılı dosyası,Ankara 1. Asliye Ticaret Mahkemesi'nin 2021/694 Esas sayılı dosyası davacı taraf vekillerinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207957900)
 
 Davalılar usulüne uygun dava dilekçesi tebliğine karşın davaya cevap vermemişler, vekilleri tarafından sunulan 16/07/2020 tarihli dilekçede davanın reddi gerektiği savunulmuştur.
 

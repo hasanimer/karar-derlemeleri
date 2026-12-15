@@ -42,6 +42,8 @@ Dava konusu somut olayda davalı kooperatif tarafından davacıya gönderilen Ko
 
 ## İstanbul BAM 45. HD 2025/187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127244500)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile kooperatif yönetim kurulunun 31.03.2016 tarihli ve 801 sayılı kooperatif üyeliğinden çıkarma kararının iptalini talebine ilişkin davada, Kooperatifler Kanunun 27. Maddesi ile Kooperatif Ana Sözleşmesinin 14.
 
 …
@@ -59,6 +61,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2025/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110060000)
+
 Bu durumda davacının ayrıldığı yıl bilançosuna göre masraf hissesi hesaplanarak, kalan miktar yönünden değerlendirme yapılması gerekmektedir. ...Dava dilekçesinin harca esas değer bölümünde 129.480,00 TL alacak gösterilerek bu miktar üzerinden nispi harç yatırılmış ancak konu ve sonuç kısımlarında "itirazın iptali ile takibin devamı" talep edilerek, işlemiş faizi de kapsayacak biçimde istemde bulunulmuştur. Mahkeme "Davanın Kabulüne, Davalının ... Sayılı 172.596,84 TL icra takibi dosyasında yapmış olduğu itirazının iptaline, 129.480,00 TL olan asıl alacağa takip tarihinden itibaren yasal faiz işletilmesine" karar verilmiştir. Davacının talebi ve mahkeme kararı işlemiş faizi de kapsamasına rağmen, işlemiş faiz talebi yönünden eksik harç ikmal edilmeden hüküm tesis edilmesi hatalıdır. Bu durumda 492 sayılı Harçlar Kanunu uyarınca eksik harcın tamamlatılması gerekmektedir... " gerekçesiyle karar kaldırılmıştır.Mahkemenin 28/11/2023 tarihli kararı;
 "...Mahkememizce işlemiş faiz talebi yönünden eksik harç ikmal edilmiş, dosya bilirkişiye tevdi edilerek İstinaf ilamı doğrultusunda davacının kooperatif üyeliğinden ayrıldığı yıl bilançosuna göre masraf hissesinin hesaplanması ve davacının alacak miktarının belirlenmesi için ek rapor aldırılmıştır. ...Dava önceki yargılamada alınan kök bilirkişi raporu ve kaldırma sonrası alınana 31/08/2023 tarihli ek bilirkişi raporunda tespit edildiği üzere;
 
@@ -71,6 +75,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istina
 
 ## Adana BAM 9. HD 2024/2213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106267100)
+
 DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 
 …
@@ -78,6 +84,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 Somut olayda, davacı tarafça dava konusu genel kurul kararlarının uygulamasının tedbiren durdurulması talep edilmiş ise de, taraflar arasındaki uyuşmazlığın yargılamayı gerektirdiği, mevcut delil durumu itibarı ile ihtiyati tedbir için gerekli yaklaşık ispat koşulu sağlanılmadığından ilk derece mahkemesinin ihtiyati tedbir talebinin reddine ilişkin ara kararının usul ve yasaya uygun olduğu ayrıca 1163 sayılı Kooperatifler Kanunu'nun 16/son maddesi gereği "Haklarında çıkarma kararı kesinleşmeyen ortakların yerine yeni ortak alınamaz.Bu kişilerin ortaklık hak ve yükümlülükleri çıkarılma kararı kesinleşinceye kadar devam eder" hükmü bulunduğu, aynı düzenlemenin Tarımsal Kalkınma Kooperatifi Ana Sözleşmesi'nin 22/6 maddesinde de bulunduğu anlaşıldığından davacı tarafın hakkında verilen çıkarma kararının henüz kesinleşmemesi sebebiyle davacının ortaklık hak ve yükümlülüklerinin devam etmekte olduğu anlaşılmaktadır.
 
 ## Kayseri BAM 6. HD 2024/1880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072347700)
 
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
@@ -121,6 +129,8 @@ Antalya 5.Noterliği'nin 17/11/2019 tarih ,...yevmiye nolu 2.ihtarnamesi ile " .
 
 ## Sakarya BAM 7. HD 2024/1867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112013200)
+
 Davalı vekili cevap dilekçesinde özetle; davacının kooperatifin amacına uygun bir aracının bulunmaması sebebiyle öncelikle Sakarya 4.
 
 …
@@ -159,6 +169,8 @@ Dava; kooperatif üyeliğinden ihraç kararının iptali istemine ilişkindir.
 
 ## Kayseri BAM 6. HD 2024/1617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064576400)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 Davacı tarafça müvekkili kooperatifin...Kooperatifinin tüm üyelerinin elektrik ihtiyacının karşılanması için kurulduğunu ve kendisinin haksız yere kooperatif üyeliğinden çıkartıldığına dair iddiasının asılsız olduğunu, müvekkili kooperatifin kuruluş amacının davacının iddia ettiği gibi ... Koopratifinin tüm üyelerinin elektrik ihtiyacının karşılanması için değil, müvekkil kooperatifin ana sözleşmesinin 6.
@@ -173,6 +185,8 @@ Davacı tarafça müvekkili kooperatifin...Kooperatifinin tüm üyelerinin elekt
 Kayseri 2. Asliye Ticaret Mahkemesi'nin istinafa konu edilen 21/05/2024 tarih ve 2023/27 E. - 2024/495 E. sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/1584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085715800)
 
 Davacı vekili dava dilekçesinde özetle; davacının S.S.
 

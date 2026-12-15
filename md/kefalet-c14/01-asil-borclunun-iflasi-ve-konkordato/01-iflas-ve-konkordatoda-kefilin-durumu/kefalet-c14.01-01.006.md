@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183324200)
+
 Davacılar vekili yasal süresi içinde sunmuş olduğu istinaf dilekçesinde özetle; 19.07.2024 tarihli ara kararda belirtilen incelemeler yapılmış ise de, malvarlığı rayiç değerlerinin tespiti yönünden bilirkişiler tarafından düzenlenen raporların henüz yeni sunulmuş olduğundan duruşma sabahı sisteme yüklendiği, duruşmadan kısa bir süre önce (1-2 saat önce) bu raporların incelenebildiği ve iş bu nedenle beyan sunma /itiraz hakkının kullandırılmadığı, yine konkordato komiser raporlarının tebliğ edilmediği, revize projenin hazırlayıp sunma imkanının verilmesi gerektiği, tüm dünyada yaşanan ekonomik koşulların zincirleme etkisi ile yaşanan nakit sıkıntısından davacıların da olumsuz olarak etkilendiği, davacı Selçuk yönünden açılan davanın kefalet hükümlerine atıf yapılarak reddedilmesinin yerinde olmadığı, duruşmadan önce verilen dilekçede de iş bu davacı yönünden bağımsız ödeme planını içerir ödeme teklifi yapılacağına dair beyan dilekçesi sunulduğu , davacılar yönünden farklı karar verilmesi yoluna gidilecekse davaların tefriki yoluna gidilmesi gerektiği belirtilmiştir.
 
 …
@@ -37,6 +39,8 @@ Mahkemenin 26/09/2024 tarihli 1 no lu duruşmasında verilen kısa kararda her n
 Alacaklı ... ... İhracat İthalat Ticaret Limited Şirketi vekili tarafından sunulan istinaf dilekçesinde belirtilen itirazların bu aşamada incelenmesine yer olmadığına,Davacılar vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 1. Asliye Ticaret Mahkemesinin 2024/836 E. 2024/861 K. Sayılı 27/09/2024 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178807000)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili aleyhine İstanbul 2. İcra Dairesinin ...
 
@@ -77,6 +81,8 @@ yazılı şekilde davanın kısmen kabulüne karar verilmesi doğru olmamıştı
 
 ## İstanbul BAM 13. HD 2025/762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154116300)
+
 Nolu kredi asıl alacak tutarı 2.766.312,33 TL için % 31,20, Oranlarında temerrüt faizi ve faiz üzerinden % 5 gider vergisi talep edebileceği,... nolu artı para kredisinin 500.000,00 TL olan asıl alacak tutarının takip tarihinden borç tamamen ödeninceye kadar T.C.
 Merkez Bankasınca 3 er aylık dönemler halinde yayınlanmakta olan gecikme faiz oranlarını aşmamak kaydıyla temerrüt faizi ve faizin gider vergisini isteyebileceği, tarafların diğer taleplerinin Sayın Mahkemeniz takdirleri içinde kaldığı " görüşü bildirilmiştir.Davalı vekilinin itirazları dikkate alınarak bilirkişiden ek rapor alınmış, alınan 06.05.2022 tarihli raporda "kök raporumuz ile yapılan tespit ve değerlendirmelerimizin doğru ve yerinde olduğu sonuç ve kanaatine varılmıştır" görüşü bildirilmiştir.Tüm dosya ve deliller birlikte değerlendirildiğinde ,açılan dava, itirazın iptali davası olup davacı banka ile dava dışı asıl borçlu ... arasında genel kredi sözleşmesi imzalandığı, davalının sözleşmeyi müşterek borçlu/müteselsil kefil olarak imzalamış olduğu, davacı bankanın asıl borçluya gitmeden dahi müteselsil kefile başvuruda bulunma hakkı olup ....sayılı dosyasında rehnin paraya çevrilmesi yolu ile asıl borçluya karşı takip yapıldığı, iş bu davaya konu icra takibinin ise tahsilde tekerrür olmamak kaydıyla başlatılmış olduğu, davacı bankanın ayrıca müteselsil kefile başvuruda bulunma hakkı bulunduğu, ayrıca dava dışı asıl borçlunun konkordato süreci devam etmekte ise de bu
 hususun infaz aşamasında değerlendirmeye tabi tutulması gerektiği, kredi borçlarının ödenmemiş olması nedeniyle davacı banka tarafından hesabın kat edilerek ihtarname keşide edildiği, ihtarnamede belirlenen sürenin sonunda yani 27.01.2020 tarihinde davalının temerrüde düştüğü, temerrüt tarihi itibariyle artı para kredisi için Merkez Bankasınca belirlenen 3'er aylık gecikme faiz oranları, diğer krediler için % 31,20 oranında temerrüt faizi uygulanması gerektiği, dava açılırken ... no'lu kredi tutarının, gayrinakdi alacak kaleminin ve 19,90 TL tahsilatın toplam tutardan mahsup edilerek davalının sorumlu olmadığı belirtilerek açılmış olduğu, bu hususta gözetilerek bilirkişi incelemesi sonucunda belirlenen alacak kalemlerine göre açılan davanın kısmen kabulüne karar vermek gerekmiş ve ayrıca dava konusu likit yani belirlenebilir olup davacı tarafça talep edilip davalı da haksız olduğundan kabul edilen asıl alacak miktarları üzerinden % 20 oranında icra inkar tazminatına hükmetmek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur."gerekçesi ile, ''Davanın KISMEN KABULÜNE,... sayılı takip dosyasında davalının yaptığı itirazın kısmen iptali ile takibin artı para kredisi yönünden 500.000,00
@@ -88,6 +94,8 @@ hükmedilmesine, davalıdan tahsiline,'' karar verilmiş ve karara karşı davac
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152145100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 28/06/2022 tarihli, 2021/620 Esas - 2022/495 Karar sayılı kararında;"Dava, genel kredi sözleşmeleri kapsamındaki kefaletin TBK 601. Maddesi kapsamında sonlandırılması talebidir.Uyap üzerinden gönderilen İstanbul Anadolu 2.Asliye Ticaret Mahkemesinin 2018/485 esas sayılı dosyası incelendiğinde; dava dışı asıl borçlu ...
 
@@ -104,6 +112,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Tarafların istinaf başvurusunun 610
 
 ## İstanbul BAM 17. HD 2025/751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150042400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; konkordato talep eden ...'ün ortağı olduğu şirketten bağımsız bir konkordato projelerinin bulunmadığı, projelerinin kendine özgü, gerçekçi konkordato tedbiri ve hedefi içermediği, ortağı olduğu borçlu şirketin projesi üzerine temellendirildiği ve ilişkilendirildiğinden yasanın aradığı şartları sağlamadığı, öte yandan salt alacaklıların icra takibine maruz kalmamak için konkordato talep edilmesinin de konkordato müessesesinin amacına uygun düşmeyeceği anlaşılmakla İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesinin 2019/3868 E-2020/361 K. sayılı ve İstanbul Bölge Adliye Mahkemesi 45.
 
 …
@@ -116,6 +126,8 @@ Somut olayda, Mahkemece de belirtilip kabul edildiği üzere davacı gerçek ki�
 
 ## İzmir BAM 17. HD 2025/690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133883000)
+
 MAHKEMECE: "...,somut olayda; münhasıran kefil yönünden talepte bulunulmuş ise de alacağın kaynağı hakkında esas borçlunun hakkında konkordato olan taraf olması ve bu anlamda borç kaynağının konkordato kararı muhteviyatı itibari ile tebdirli malvarlığı unsuru teşkil etmesi ciheti ile verilecek kararın hakkında tedbir olan taraf malvarlığına da tesir edecek oluşu sebebi ile ihtiyati haciz talebinin reddine ilişkin aşağıdaki karar verilmiştir, gerekçesi ile, "ihtiyati haciz talebinin REDDİNE," şeklinde karar verilmiştir.
 
 …
@@ -123,6 +135,8 @@ MAHKEMECE: "...,somut olayda; münhasıran kefil yönünden talepte bulunulmuş 
 Talep konusu somut olayda ihtiyati haciz talep eden dava dışı şirketçe keşide edilen bonoları ...'nın müteselsil kefil sıfatıyla imzaladığını, söz konusu bonolar vadesi gelmesine rağmen borçlular tarafından ödenmediğini beyan ettiği, aleyhine ihtiyati haciz istenen yönünden konkordato tedbiri bulunmadığı, talep edenin bono örnekleri içerikleri değerlendirildiğinde ...'nın bonolardaki "avalimdir" yazısının altında imzasının bulunduğu bu aşamada yaklaşık ispat koşulunun gerçekleştiği anlaşılmakla ilk derece mahkemesince vadesinde ödenmediği iddia olunan bonoların bedeli olan 1.582.303,00.- TL üzerinden ihtiyati haciz talebinin kabulüne karar verilmesi gerekirken reddine karar verilmesi doğru olmamıştır.
 
 ## Ankara BAM 21. HD 2025/678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161476000)
 
 Davacı; ... Makine İnş. San. ve Tic.
 

@@ -72,6 +72,8 @@ limitlerden karşılandığının belirtildiği, ikinci görüşe göre kararın
 
 ## Adana BAM 9. HD 2026/955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207593900)
+
 Davalı vekili cevap dilekçesinde özetle, müvekkilinin "Alacağın Devri Sözleşmesi" ile .... İcra Müdürlüğü'nün ...
 
 …
@@ -137,6 +139,8 @@ Davacı tarafın ... yönünden istinaf itirazlarının incelenmesinde ise; yine
 
 ## İstanbul BAM 43. HD 2025/1539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175257900)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ek kararı veren ilk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "..İhtiyati haciz kararına itiraz eden Mahkemenin yetkisine itiraz etmiştir.
 
 …
@@ -149,6 +153,8 @@ Somut olayda ihtiyati haciz talep eden banka tarafından Gaziosmanpaşa şubesi 
 İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184734000)
 
 Davalılar vekili cevap dilekçesinde özetle; kefillerin gayri nakdi risklerin deposundan sorumlu tutulabilmesi için taraflar arasında düzenlenen sözleşmede buna dair açık hüküm olması gerektiğini, taraflar arasında akdedilen sözleşmede ise davacının gayri nakdi bedel yönünden kefillerden depo talebinde bulunabileceğine dair açık bir hükmün mevcut olmadığını, talep edilen alacak miktarı kadar davacıya borçları bulunmadığını, kefile başvuru koşullarının oluşmadığını bildirerek davanın reddini istemiştir.
 
@@ -164,6 +170,8 @@ Nakit alacak yönünden temlik eden - gayri nakit alacak yönünden davacı veki
 
 ## İstanbul BAM 16. HD 2025/997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158222600)
+
 DELİLLER: İstanbul 7. Asliye Ticaret Mahkemesinin 2024/1329 D.İş sayılı dosyası incelendiğinde; ihtiyati tedbir isteyenin ... Anonim Şirketi, karşı tarafın ... Sanayi Ticaret Limited Şirketi olduğu, 27/04/2023 tarih ve ... numaralı finansal kiralama tadil sözleşmesine konu davalıya teslim edilen emtianın kira bedelleri ödenmediğinden tedbiren tesliminin talep edildiği, Mahkemece ihtiyati tedbir talebinin kabulüne karar verildiği tespit edilmiştir.Dosyaya sunulan sözleşme örneği incelendiğinde; taraflar arasında 01/03/2023 tarihli, ... numaralı Finansal Kiralama Sözleşmesi imzalandığı, şirket yetkilisi ...'un da kefil olarak sözleşmeyi imzaladığı, 2023 model bir adet Ekstrüzyon Pres Hattı isimli makinenin kiracıya 01/03/2023 tarihinde teslim edildiği, davalı şirketin sözleşmede yazılan adresinin "... mah. ... sk. No:..., İç Kapı no:... Pendik/İstanbul" olduğu, Sözleşmenin 96. maddesinde;
 "Kiracı ve kefiller, Kiralayan tarafından herhangi bir husus için, sözleşmenin özel şartlar bölümünde yer alan adreslerine yapılan bildirimlerin kanuni ikametgahlarına veya kendilerine yapılmış tebligat olduğunu, bu şekilde yapılan tebligatların fiilen kendilerine ulaşmaması durumunda dahi tebligatın yapılmış sayılacağını, Tebligat Kanunu’nun 35.maddesinin, 7201 sayılı yasanın 7/a ve İcra ve İflas Kanunu’nun 21. maddesindeki usulün uygulanmasını, Tebligat Kanunu’nun elektronik tebligata ilişkin maddesi uyarınca tebligata elverişli bir kayıtlı elektronik posta adresinin olması durumunda tebligatların bu adrese yapılmasının da geçerli tebligat hükmünde olacağını kabul, beyan ve taahhüt ederler." şeklinde hüküm bulunduğu tespit edilmiştir. Beşiktaş ... Noterliğinin 16 Mayıs 2024 tarihli, ... Yevmiye numaralı ihtarnamesi incelendiğinde; davacı şirket tarafından davalı şirkete ve kefil ...a 1.912.243,02 TL kira borcunun ödenmediği ve tebliğ tarihinden itibaren 60 gün içinde ödeme yapılmadığı takdirde sözleşmenin fesh olacağı, kiralananın geri alınacağının ihtar edildiği, davalı şirketin "... mah. ... sk. No:..., İç Kapı no:...
 Pendik/İstanbul" adresine gönderilen tebligatın adreste daimi çalışanı-yekili kişisi olduğu yazılarak adı okunamayan bir kişinin imzasına 18/05/2024 tarihinde tebliğ edildiği, ... adına çıkartılan tebligatın ise "... mah. ... cad. No:... ... apt. Beşiktaş/İstanbul" adresinde adreste geçici olarak bulunamaması nedeniyle Tebligat Kanunun 21. maddesi uyarınca 18/05/2024 tarihinde tebliğ edildiği tespit edilmiştir.
@@ -173,6 +181,8 @@ Pendik/İstanbul" adresine gönderilen tebligatın adreste daimi çalışanı-ye
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159313200)
 
 Davalı banka vekili cevap dilekçesinde özetle; davalı banka ile dava dışı ... İnş.
 
@@ -187,6 +197,8 @@ Birleşen dosya davacısı ...'in 27/06/2013 tarihli 215.000,00 TL'lik teminat m
 Taraf vekillerinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137522800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; dava dışı ... taraflar arasında imzalanan tarımsal kredi sözleşmesinin her sayfasında davacının imzasının bulunduğu, okuma yazma bilmeyen kişilerin herhangi bir eğitim öğretim kurumuna kaydı ya da diploması bulunmasa da okuma yazma bilmelerine rağmen bilmediklerini iddiaları hakkın kötüye kullanımı teşkil ettiği, hak ve özellikle fiil ehliyeti olan ve ayrıca irade fesadı bulunmayan durumlarda kişi okuma yazma bilmediğine dair mühür sahibi olup ta bunu iradi ve bilinçli olarak kendisi kullanmamış ve ileri sürmemiş, imza atmış ise bu işlem geçerli olup kendisini ve üçüncü kişileri bağlayıcı olduğu, münhasıran okuma yazma bilmemeye istinadın hata, bankanın bunu araştırma,bilme yükülülüğü olmaması ve bu halin tek başına hata hile teşkil etmeyeceği, davacının davasını ispat edemediği, davalı bankaya borçlu olduğu, belirtilerek; davacının davasının reddine karar verilmiştir.
 
@@ -210,6 +222,8 @@ Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; ilk derece mahkemes
 İzmir 6.Asliye Ticaret Mahkemesinin 30.05.2022 tarih 2021/413 E. - 2022/469 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146459300)
 
 KEFİLLERİN SORUMLULUĞUNUN İRDELENMESİ:Tespitlerimiz bölümünde açıklandığı üzere davacı banka tarafından davalı şirkete kullandırılan krediler nedeniyle düzenlenen 400.000 USD ve toplam 2.550.000,00 TL tutarlı Genel Kredi Sözleşmelerinde diğer davalılar ... ve ...'in, aynı Sözleşmenin 15.
 Maddesinde yer alan hükümler çerçevesinde bu limitler dahilinde müteselsil kefil sıfatıyla imzaları bulunduğu, akdedilen sözleşmenin 15. maddesinde, davalı kefillerin müteselsil kefil sıfatıyla sorumluluğu ayrıntılı bir şekilde tanımlanmış olup davalı kefillerin sözleşmede yer alan bu hükümler çerçevesinde, davacı bankaya karşı davalı şirket ile birlikte takip ve dava konusu borçların ödenmesinden, kendi temerrüt tarihinde ve kefalet limitleri dahilinde sorumlu olduğu,sonuç ve kanaatine varıldığı, bilindiği üzere ticari kredilerde, hesap kat tarihi itibariyle, hesap bakiyesine tahakkuk eden faiz ve fer 'iler de eklenmek suretiyle oluşan tutar asıl alacak niteliğini haiz olup bu tutara temerrüt tarihine kadar akdi, temerrüt tarihinden sonra ise temerrüt faizi uygulanmak suretiyle icra takip tarihi itibariyle alacak bakiyesinin hesaplanması gerekmekte olduğu, kat tarihi itibariyle davacı bankanın davalı şirketten alacağı 133.419,47 TL olarak hesaplanmış olup bu tutarın tamamı asıl alacak niteliğini haiz olduğu, icra takip tarihi 03.01.2019 itibariyle alacağın tespiti: davalılardan ... Ltd. Şti. ve ... açısından;

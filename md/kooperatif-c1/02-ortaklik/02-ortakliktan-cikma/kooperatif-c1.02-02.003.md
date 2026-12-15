@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127462400)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 …
@@ -56,6 +58,8 @@ Kooperatifler Kanunu’nun 12. maddesine göre, çıkma ancak bir hesap senesi s
 
 ## İstanbul BAM 43. HD 2024/1747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097755400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; "Dava; Davacının ihyası istenen şirkete karşı açtığı hisse devrinin tespiti davası görülmekte iken terkin olduğu anlaşılan şirkete karşı ihya davasıdır. İstanbul Ticaret Sicil Müdürlüğü'nün yazısına göre; şirketin 6103 sayılı kanunun 20.maddesine göre sermayesini artırmadığından şirketin sicil kaydının 6102 sayılı TTK.nun geçici 7.maddesine göre 07/07/2014 tarihinde resen terkin edildiği ve bu terkin işleminin tescil edildiği anlaşılmıştır.
 
 …
@@ -69,6 +73,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunu
 
 ## Kayseri BAM 6. HD 2024/962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021570000)
+
 Davalı vekili cevap dilekçesinde özetle; HMK m. 114/1-h dava ikamesinde hukuki yararın varlığını aramakta olduğunu, davacının öncelikle huzurdaki davayı geçici 11.
 
 …
@@ -80,6 +86,8 @@ Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Mahkememizce yap
 KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 04/10/2023 tarih ve 2022/1173 E - 2023/837 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2024/464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007550000)
 
 Davalı taraf cevap dilekçesi sunmamıştır.
 
@@ -101,6 +109,8 @@ Davalı vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/1-b-1 maddesi uy
 
 ## Kayseri BAM 6. HD 2024/176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985486800)
+
 Davalı vekilinin cevap dilekçesinden özetle; Müvekkilinin kooperatif üyesi olmadığını, davalının kooperatif üyesi olmadığından aidat borcundan sorumlu tutulamayacağını, kooperatif ortaklık devrinin usul ve esasları 1168 kooperatif Kanununda ve Kooperatif Ana Sözleşmesinde açıkça düzenlendiğini, Ortaklığın devrinin yazılı olarak yönetim kuruluna bildirilmek suretiyle 10.
 
 …
@@ -117,6 +127,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## Kayseri BAM 6. HD 2023/2349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976063000)
+
 Davalı vekilinin cevap dilekçesinden özetle; Yalnızca Kayseri İline özgü düzenlenmiş kanun hükmünun hukuka aykırı olup mahkemece somut norm denetimi itiraz yolunun uygulanması gerektiğini, dava konusu kanun maddesinin yalnızca Kayseri İlinde bulunan kooperatifleri kapsayacak şekilde çıkarıldığını, aynı durum ve şartlarda bulunan başka şehirdeki kooperatif üyesi maliyetlerden sorumlu iken yalnız Kayseri ilinde bulunan kooperatif üyesi yönetim gideri dışındaki başkaca maliyetten sorumlu tutulamayacağını, işbu kanunun Anayasanın 10.
 
 …
@@ -130,6 +142,8 @@ Dolayısıyla mahkeme kararı henüz kesinleşmemiş bir aşamada, davacı üyen
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 23/03/2023 tarih ve 2022/1096 E - 2023/233 K sayılı kararın KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2023/2348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977947000)
 
 Davalı vekilinin cevap dilekçesinden özetle; Yalnızca Kayseri İline özgü düzenlenmiş kanun hükmünun hukuka aykırı olup mahkemece somut norm denetimi itiraz yolunun uygulanması gerektiğini, dava konusu kanun maddesinin yalnızca Kayseri İlinde bulunan kooperatifleri kapsayacak şekilde çıkarıldığını, aynı durum ve şartlarda bulunan başka şehirdeki kooperatif üyesi maliyetlerden sorumlu iken yalnız Kayseri ilinde bulunan kooperatif üyesi yönetim gideri dışındaki başkaca maliyetten sorumlu tutulamayacağını, işbu kanunun Anayasanın 10.
 
@@ -148,6 +162,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin is
 
 ## Kayseri BAM 6. HD 2023/1694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946999600)
+
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDĞU CEVAP DİLEKÇESİNDEN ÖZETLE: Arabuluculuk görüşmesi yapılmaksızın açılan iş bu dava yasaya aykırı olduğunu, müvekkili kooperatifin unvanından anlaşılacağı üzere müvekkili kooperatif toplu konut kooperatifi olup konut imalatlarını etap etap yapmadığını, dolayısıyla davacı tarafından her ne kadar 1103 sayılı Kooperatifler Kanunun Geçici 11.
 
 …
@@ -160,6 +176,8 @@ Dava, menfi tespit istemine ilişkindir.
 Maddesine dayanılarak açılmış olması ve yargılama sırasında sözkonusu yasal düzenlemenin iptal edilmiş olması sebebiyle dayanak yasanın ortadan kalkması nedeniyle dava konusuz kaldığından dolayı esası hakkında bir karar verilmesine yer olmadığına karar verilmiş olduğundan ,gelinen aşama itibariyle işbu davada tarafların haklılık durumu belirlenemediğinden HMK 331/1 maddesi de nazara alınarak davacı ve davalı lehine/aleyhine vekalet ücretine ve yargılama giderine hükmedilmemesi gerekirken yerinde olmayan gerekçe ile davalı aleyhine yargılama gideri ve vekalet ücretine hükmedilmesi yerinde görülmemiş, belirtilen gerekçeyle davalı istinafı yerinde görülmekle, yargılamada kendisini vekille temsil ettiren davacı lehine maktu vekalet ücretine hükmedilmiş olması usul ve yasaya aykırı olmuştur.
 
 ## Kayseri BAM 6. HD 2022/1770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810267900)
 
 Davalı vekili cevap dilekçesinde özetle; davacı kooperatif tarafından talep edilen alacaktan müvekkilinin sorumluluğunun bulunmadığını, müvekkilinin üye olduğu tarihten itibaren kooperatife karşı tüm yükümlülüklerini yerine getirdiğini, anılan genel kurulun geçersiz olduğunu, kooperatif tip sözleşmesinin 61-63 maddelerinde ortaklara kesin maliyet yapıldıktan sonra inşaat maliyeti istenemeyeceğini, kooperatifin 18/11/2018 tarihli genel kurulun 6. maddesinde önceki kesin maliyeti iptal ettiğini ve yeni kesin maliyet yapmaya karar verdiğini, hal böyle olunca inşaat maliyeti adı altında istenen bedelin sonraki yapılacak kesin maliyet içerisinde olması gerektiği için ayrı şekilde talebinin mümkün olmadığını, davacı tarafın açtığı davasının reddine ve icra takibi başlatmasında kötü niyetli olması nedeniyle asıl alacağın %20'si oranındaki kötü niyet tazminatının davacıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -182,6 +200,8 @@ kooperatiflerin bu paraları iade edilmesi konusuna yol açacak şekilde yapıla
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen06/04/2022 tarih ve 2021/232 E - 2022/261 K sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724524500)
 
 Dava, davalı kooperatif üyeliğinden kaynaklı alacak için davacı hakkında başlatılmış icra takibinden dolayı menfi tespit talebine ilişkindir.
 

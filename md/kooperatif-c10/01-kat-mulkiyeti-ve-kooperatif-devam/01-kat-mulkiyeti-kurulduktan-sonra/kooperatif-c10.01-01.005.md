@@ -32,6 +32,8 @@ Sayılı ilamı) Bu tespitlerle ile birlikte davacının tapuda devir yaptığı
 
 ## İstanbul BAM 17. HD 2026/325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202224500)
+
 Davacılar vekili dava dilekçesi ile; davacı ... ile davacı kooperatif yönetim kurulu üyelerinin aynı kişiler olduğunu, aidatların her iki davacı için aynı şekilde karar altına alındığını, sitede kat mülkiyeti veya kat irtifakına geçilemediğini, davalının 2015 - 2017 yıllarında yönetim kurulu başkanlığını yaptığını, aynı zamanda müteahhit olan davalının davacıların ihtiyacı olmadığı halde bloklarda inşaat, onarım ve izolasyon işleri yaptığını, davalıya müteahhit olarak yaptığı işler sebebiyle 64.200,00 TL ödeme yapıldığını, 10.05.2017 tarihli genel kurulda davalının bu işler nedeniyle alacağı olduğunu iddia ettiği KDV hariç 85.900,00 TL ile ilgili inceleme yapılmasına karar verildiğini, hesap komisyonunun yaptığı incelemede iş bedelini KDV hariç 45.563,89 TL olarak tespit ettiğini, davalının en fazla 45.000,00 TL olacak harcamaları 85.900,00 TL göstererek davacıları zarara uğrattığını, tespit edilen 45.563,89 TL'yi de kabul etmediklerini, zira davalının yaptığı işi piyasada 18.800,00 TL'ye yapanların bulunduğunu, 10.05.2017 tarihli genel kurulda davalının fazla aldığı iş bedelini geri ödemeyi beyan etmesi nedeniyle 45.563,89 TL iş bedelinin geçerli olduğunu, ancak fazla alınan bedel
 iade edilmediğinden bu tutarın geçerli kabul etmediklerini, Kooperatifler Yasasına göre yönetim kurulu üyesinin kooperatif için iş yapmasının zaten yasak olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla davalının müvekkilinden tahsil ettiği 40.000,00 TL zararın Kat Mülkiyeti Yasası'nın 20. maddesi gereğince aylık % 5 gecikme faizi ile birlikte davalıdan tahsiline, kendisine para tahsil ederek vergileri süresinde ödememeden kaynaklı zarar nedeniyle fazlaya ilişkin hakları saklı kalmak kaydıyla 9.360,99 TL zararın Kat Mülkiyeti Yasası'nın 20. maddesi gereğince aylık % 5 gecikme faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -52,6 +54,8 @@ Davalı karşı davacı, davacı karşı davalı site yönetiminin karar başlı
 Açıklanan sebeplerle, ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davacı karşı davalı kooperatif vekilinin asıl ve karşı davada, davalı karşı davacının ise karşı davada istinaf başvurusunun HMK'nın 353/1.b.1 maddesi gereğince ayrı ayrı esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 23. HD 2026/275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195509000)
 
 Davalı vekili özetle: Davacının ödeme emrinin kendisine 17 Aralık 2019 tarihinde usulüne uygun olarak bizzat tebliğ edildiğini ve takibin kesinleştiğini, davacıya tebliğ edilen icra emrinin 4. maddesinde borcun sebebi, miktarı ve tarihlerinin açıkça yazıldığını, davacının kooperatif üyesi olduğunu, buna ilişkin T.C. Başbakanlık Toplu Konut İdaresi Başkanlığı'na yapmış olduğu üyelik başvurusunun kooperatif yönetim kurulu tarafından verilen üyelik için müracaat eden kişilerin kabulüne ilişkin noter onaylı karar defteri, yine T.C.
 
@@ -89,6 +93,8 @@ kılan bir yükümlülüğü varsa bunun üzerinde durularak dava tarihine kadar
 …
 
 ## İstanbul BAM 45. HD 2026/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194520900)
 
 Davalı kooperatif vekili cevap dilekçesi ile;
 Davalı kooperatifin 2006 yılında ferdileşmeyi gerçekleştirmesi nedeniyle ana yapıda uygulanması gereken kanunun kat mülkiyeti kanunu olduğundan davanın görevli sulh hukuk mahkemesinde görülmesi gerektiğini, iddiaları kabul anlamına gelmemek kaydıyla kanunda öngörülen süre yönünden ve davadaki tüm talepler yönünden zamanaşımı itirazında bulunduklarını, kooperatif bünyesinde ferdileşme sonucu bağımsız bölüm tapularını alan üyelerin mülkiyet haklarının kısıtlanmasının mümkün olmadığını, tapusunu alan üyelere veya kiracılarına işyeri açma ve çalışma ruhsatlarının Belediye tarafından verildiğini ve davalı kooperatifin ruhsat verme yönünden söz sahibi olmadığını bu nedenle dava konusu uyuşmazlığın muhatabının kooperatif olmadığından aktif husumet yokluğu nedeniyle reddinin gerektiğini, ana yapıda uygulanması gereken kanunun kat mülkiyeti kanunu olduğunun tartışmasız olduğundan dava konusunun tamamen mülkiyet ile ilgili olduğunu, davacı yanca kooperatif yönetim planına aykırı davranan kat maliklerine karşı dava açma haklarının bulunduğunu bu nedenle huzurdaki davanın kooperatife karşı açılmasının MK 2 maddesine aykırılık teşkil ettiğini, Tekstilkent yerleşkesinde 4000 nin üzerinde iş yeri
@@ -159,6 +165,8 @@ Somut davada, davacının tedbir talebiyle yürütülmesinin geri bırakılması
 1-... Asliye Ticaret Mahkemesi'nin ...Esas sayılı dosyasında verilen 10/09/2025 tarihli ara karara karşı davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/1609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188180900)
 
 Davacı vekili, davalı tarafından müvekkili aleyhine 200.000,00 TL bedelli bonoya dayalı olarak Ankara 15. İcra Müdürlüğü'nün 2022/1272 Esas sayılı dosyası ile icra takibine geçildiğini, müvekkilinin takip alacaklısına böyle bir borcu bulunmadığını, müvekkilinin ... adresindeki S.S.... Kooperatifine ait daireyi kooperatif yetkilisi ve yönetim kurulu başkanı ve üyeleri olan ... ve ... adlı şahıslardan inşaat halinde 105.000,00 TL ödeyerek satın aldığını, alım satıma ilişkin kooperatifle aralarında sözleşme yapıldığını, fakat müvekkiline tapu devri yapılmadığını, daireyi satın alırken de inşaat arsasının tapusunun kooperatif adına olup olmadığını sormadığını, daha sonra SS ...
 

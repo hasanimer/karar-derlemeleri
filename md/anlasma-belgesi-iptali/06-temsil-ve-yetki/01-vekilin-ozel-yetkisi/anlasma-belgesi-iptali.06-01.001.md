@@ -33,6 +33,8 @@ HMK'nın 353/1-a.6 md. Gereğince, Kayseri 1. Asliye Ticaret Mahkemesi 'nin 2026
 
 ## İstanbul BAM 13. HD 2026/29 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190280000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:Mahkemece, davaya konu uyuşmazlığın, ticari dava niteliğinde olduğundan arabuluculuk dava şartına tabi olduğu, davalı şirketin tasfiyesinin sona erdiği 23.05.2022 tarihinde tescil edildiğinden sicil kaydının bu tarihte terkin edildiği, bu durumda davalı şirketin terkin ile birlikte 23.05.2022 tarihinde tüzel kişiliği sona ereceğinden dava ehliyetinin de ortadan kalkmış olacağı, dava dilekçesi ekinde sunulan "Hukuki Uyuşmazlıklarda Dava Şartı Arabuluculuk Son Tutanağı" örneği incelendiğinde, ikinci toplantının 25.05.2022 tarihinde yapıldığı, toplanın Tasfiye Halinde ....
 
 …
@@ -51,6 +53,8 @@ Davacının istinaf başvurusunun KABULÜ ile; İstanbul 17. Asliye Ticaret Mahk
 
 ## İstanbul BAM 17. HD 2025/661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144358900)
+
 Hukuk Dairesi'nin uygulaması doğrultusunda giderilmesi gerekmiştir." şeklinde uyuşmazlığın giderilmesine karar vermiştir.Dava dışı işçi ... tarafından işbu davanın tarafları muhatap gösterilerek kıdem tazminatı alacağı için arabulucuya başvurulmuş olup 26/04/2019 tarihinde anlaşma sağlanması sebebiyle arabuluculuk süreci sona erdirilmiştir.
 Arabuluculuk ilk ve son oturumunda davacı vekilleri bizzat hazır bulunmuş ise de, davalı şirket yetkilisi telekonferans yolu ile katılım sağlamıştır.Düzenlenen aynı tarihli arabuluculuk anlaşma belgesine göre, işçinin 2007-2010 yıllarında davalı şirket dönemindeki çalışmasına ait kıdem tazminatı alacağı konusunda 15.000,00 TL karşılığında anlaşıldığı, başka herhangi bir işçilik alacağı talebinin bulunmadığı, davacı şirketin rücu etme hakkını saklı tutarak ödeme yapacağının belirtildiği, anlaşma belgesinin dava dışı işçi ..., davacı şirket vekilleri ve arabulucu tarafından imzalandığı, davalı şirket yetkilisinin ise imzadan imtina ettiği anlaşılmıştır.Söz konusu miktar davacı şirket tarafından 03/05/2019 tarihinde dava dışı işçi ...'ın banka hesabına gönderilmiştir.Dava dışı işçi ... ile davalı şirket arasında iş sözleşmesinin ikale (bozma) yolu ile sona ermesi ve sonuçlarına ilişkin düzenlenen 17/12/2010 tarihli protokol incelendiğinde, 18/12/2009 tarihli iş sözleşmesine istinaden çalışmakta olan işçinin iş sözleşmesinin 17/12/2010 tarihinde ikale (bozma) yoluyla sona erdirilmesine ilişkin hak ve yükümlülükleri konu alan protokol ile, adı geçen işçi, iş sözleşmesinin karşılıklı
 anlaşma (ikale) ile sona erdiğini ve bu nedenle ihbar ve kıdem tazminatına hak kazanamadığını, ayrıca işe iade davası açma hakkının da doğmadığını kabul etmiştir.
@@ -63,6 +67,8 @@ Ayrıca davalının 2 yıllık sürenin geçmesi sebebiyle sorumluluğunun bulun
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul 11. Asliye Ticaret Mahkemesinin 2019/647 Esas, 2021/645 Karar sayılı ve 13/09/2021 tarihli kararının HMK'nun 353/1-b.2 bendi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/1568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088469200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... davanın sözleşmenin iptaline ilişkin hükümlere tabi olacağı; ara buluculuk müessesesinin niteliği ve sözleşme hükümlerinin hukuki vasfı nedeniyle; ara buluculuk tutanağının ancak ara buluculuğa giden taraflarca iptalinin talebi mümkün görülmüştür. Yasal mevzuat ve 15/07/2016'dan sonra çıkan KHK'ler nedeniyle terör örgütü mensupluğuyla suçlanan ve bu nedenle hakkında İstanbul 23.
 
@@ -95,9 +101,13 @@ Antalya 4. Asliye Ticaret Mahkemesinin ....Esas - ,...Karar sayılı, 22/11/2023
 
 ## Ankara BAM 27. HD 2023/1215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973436200)
+
 Vekil ile takip edilen davalarda vekaletnamenin ibrazını düzenleyen 6100 sayılı Kanun’un 76, vekaletnamesiz dava açılması ve işlem yapılması halini düzenleyen 77. ve dava şartlarını düzenleyen 114/f maddeleri uyarınca usulüne uygun düzenlenmiş vekaletnamenin dosya içerisinde bulunması ve yine Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu (HUAK)18/A madde uyarınca arabuluculuğa başvurmanın dava şartı olarak kabul edilmesi halinde, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın dava dilekçesine eklenmesi zorunludur.
 
 ## İstanbul BAM 16. HD 2019/2829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555099900)
 
 İLK DERECE MAHKEMESİNİN KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, arabulucuya başvurulmadan dava açılmış olması dava şartı noksanlığı kabul edilerek HMK'nın 114/2, 115/2 maddeleri gereğince davanın usulden reddine karar verilmiştir.
 

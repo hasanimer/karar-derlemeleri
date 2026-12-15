@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/2556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086877800)
+
 Davacı vekili asıl ve birleşen dava dilekçesinde özetle; müvekkili kurumun alacağının tahsili amacıyla Foça Asliye Hukuk Mahkemesinin 2022/352 E. sayılı dosyasında tazminat davası açtıklarını, o davada tasfiyesini istedikleri S.S Martıkent Konut Yapı Kooperatifinin ihyası için dava açılmak üzere taraflarına süre verildiğini ileri sürerek kooperatifin ihyasına karar verilmesini, birleşen dosyada aynı sebebe dayanılarak ihyasını istedikleri kooperatifin tasfiye memurları hasım gösterilerek ihya kararı verilmesini talep etmiştir.
 
 Davalı Ticaret Sicil Memurluğu cevap dilekçesinde özetle; ihyası istenen kooperatifin 31.01.1999 tarihli genel kurul kararı ile tasfiyeye girip 12.03.1999 tarihinde tasfiyenin tescil edildiğini, tasfiye memuru olarak ..., ... ve ...'ın seçildiğini, 24.05.2000 tarihinde sicilden kaydın silindiğini, tasfiyenin kanuna uygun olarak gerçekleştirilmesinde ve sona erdirilmesinde tasfiye memurunun sorumlu bulunduğunu, müdürlüklerinin bu konuda mükellefiyeti bulunmadığını ve bu nedenle dava açılmasına sebebiyet vermediklerinden yargılama gideri ile vekalet ücretine hükmedilmemesini talep etmiştir.
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesi kararı ile bu kar
 
 ## Yargıtay 2. HD 2024/1080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022327900)
+
 Davalı ... cevap dilekçesi sunmamıştır.
 
 …
@@ -55,6 +59,8 @@ rejiminin geçerli olduğu dönemde açıldığı ve tasfiye tarihi itibariyle m
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018092200)
 
 Davacı vekili dava dilekçesinde; müvekkili ile ihyası istenilen Perspektif Temizlik Plastik Kimya San. ve Tic. Ltd. Şti. arasında İstanbul Anadolu 24.
 
@@ -72,6 +78,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2023/6800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993608800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı ... Demir San. ve Tic. Ltd Şti.'nin hissedarı olduğunu, anılan şirketin 24.02.2016 tarihinde ticaret sicilinden re'sen terkin edildiğini, re'sen terkin işleminin ilanı ile şirket tüzel kişiliği sona erdiğinden tasfiye işlemlerinin yapılamadığını, şirketin vergi borçları, ticari borçları ve adına kayıtlı malvarlığı bulunduğunu ileri sürerek anılan şirketin 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 547 nci maddesi uyarınca ek tasfiyeye tabi tutulmasını, tasfiye memuru olarak davacının atanmasına karar verilmesini talep etmiştir.
 
 …
@@ -87,6 +95,8 @@ Davalı cevap dilekçesi sunmamıştır.
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 2. HD 2023/5954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985042700)
 
 2\.
 
@@ -105,6 +115,8 @@ Davacı kadın vekilinin faizin başlangıç tarihi yönünden Bölge Adliye Mah
 
 ## Yargıtay 2. HD 2023/5800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985487400)
+
 Davalı erkek vekili cevap dilekçesinde özetle; dava konusu dükkanların evlilik birliği içinde borç ile alındığını, davacının evlilik birliğindeki savurganlığı nedeniyle müvekkilinin borçları kapatmak için evlilik birliğinde iki dükkanı ve bir otomobili satmak zorunda kaldığını, bu taşınmazların dava konusu edilemeyeceklerini, kooperatifteki taşınmazın boşanmadan sonra alındığını bu nedenle bu davaya konu edilemeyeceğini, boşanma davasında davacının küçük çocuğunu da yanına alarak yabancı erkekler ile gezmeye gittiği, görüştüğü, evlilik birliğinin kendisine yüklediği sadakat yükümlülüğüne aykırı davrandığının tespit edildiğini, müvekkiline kusur yüklenmediğini, davacının katılma alacağı hakkının bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -119,6 +131,8 @@ Kat 3 nolu bağımsız bölümde kayıtlı meskenin 22.03.2017 tarihinde 6427 ye
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2022/15212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868422200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı Kuruma bağlı 2193 nolu Bağlıca Sarıgöl Tarım Kredi Kooperatifinde personel olarak çalışmakta iken 31.05.2019 tarihinde emekli olduğunu, davacının hak ettiği kıdem tazminatı, ihbar tazminatı ve yıllık izin ücreti alacaklarının %10'luk kısımlarının davalı tarafça ödendiğini, bakiye 211.113,90 TL'nin ödenmesi için davalı Kuruma başvuruda bulunulduğunu ancak davalı Kurum tarafından ödeme yapılmadığını, alacak miktarları konusunda taraflar arasında uyuşmazlık bulunmadığını ileri sürerek bakiye kıdem tazminatı, ihbar tazminatı ve yıllık izin ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -136,6 +150,8 @@ Hükme esas alınan bilirkişi raporunda Tarım Kredi Kooperatifleri Kredi Yöne
 
 ## Yargıtay 11. HD 2022/2394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755952300)
+
 Mahkemece, dava konusu taşınmazın 12/03/2009 satış tarihi itibari ile raiç değerinin 1.680.000,00 TL olduğu davalı ...'in şirketin üstlenmiş olduğu inşaat nedeni ile kendi adına 452.456,05 TL ödeme yaptığının anlaşıldığı, bu ödemenin satış tarihi olan 12/03/2009 tarihi itibari ile karşılığının 571.989,51 TL olup raiç değeri ile karşılaştırıldığında yaklaşık 1/3 oranında düşük olması sebebi ile yapılan satış işlemi şirketi zarara uğrattığından muvazalı olduğunun kabulü gerektiği, davacıların şirket ortağı olarak iş bu davayı açmakta menfaatleri bulunduğu gerekçesiyle davanın kabulü ile dava konusu Konyaaltı Hurma Mh.8797 ada 11 parselin davalı ... adına olan tapusunun iptali ile davalı ...
 
 …
@@ -145,6 +161,8 @@ Taşınmazın devri 08.08.2007 tarihli ortaklar kurulu kararına dayanmakta olup
 SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/2151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769318800)
 
 Davacı vekili, Sür-Pet Petrol İnşaat San. ve Tic. Ltd.
 
@@ -164,12 +182,16 @@ Terkin edilen şirkete ait araçların tasfiyesinin gerçekleştirilmesi için d
 
 ## Yargıtay 2. HD 2021/6547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693633100)
+
 Tüm dosya kapsamı birlikte incelendiğinde, mahkemece, ...Konut Yapı Kooperatifi’nde bulunan mesken ve dükkan yönünden taşınmaz ‘tapusuz taşınmaz’ niteliğinde kabul edilerek katılma alacağı hükmedilmiş ise de, dosya kapsamındaki bilgi ve belgelere göre karar hatalı olmuştur. Şöyle ki, ilgili kooperatiften gelen yazı cevaplarında ‘...’ün 06.02.1997 tarihinde üyelikten doğan tüm hak ve hisse alacağını alarak çıktığı, kooperatiften hiç bir hak ve hisse alacağının bulunmadığının’ bildirildiği, 06.07.2011 tarihinde kooperatifin ...’e meskeni boşaltması için ihtarname gönderdiği, dosya kapsamında davalı erkeğin kooperatifte hak sahibi olduğuna yönelik herhangi bir bilgi ve belge olmadığı, davalı erkeğin taşınmazları kullanıyor olmasının tek başına onun hak sahibi olduğu anlamına gelmeyeceğine, mal rejiminin sona erdiği sırada mevcut olan edinilmiş mallar tasfiye edilebileceğine göre (TMK mad.235/1), tasfiyeye konu malın mal rejiminin sona erdiği boşanma dava tarihinde (25.06.2010) mevcut olduğunun mevcut delil itibariyle ispatlanamadığı anlaşılmaktadır.
 O halde, mahkemece tasfiyeye konu ...Konut Yapı Kooperatifi’nde bulunan mesken ve dükkan yönünden davanın reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
 
 SONUÇ: Temyiz edilen hükmün yukarıda 2. bentte gösterilen sebeple BOZULMASINA …
 
 ## Yargıtay 23. HD 2021/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631137100)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, parasal yükümlülüklerini 2004 yılından evvel peşin olarak yerine getirdiğinden dolayı başkaca aidat talep edilmeyeceğine dair yönetim kurulunca 05.04.2000 tarihli taahhütname verildiğini, sonradan toplu ödeme yaparak ortak olan üyelere konutları teslim edildiği halde müvekkiline ait taşınmazın ancak kaba inşaatının bitirilerek bu seviyede bırakıldığını, müvekkilinden kooperatife yeni üye olanlar gibi 11.100 Euro talep edilmesinin haksız olduğunu ileri sürerek, davalıya bu miktar borçlu olmadığının tespiti ile şimdilik eksik işler tutarı için 10.000,00 TL ve dairenin süresinde teslim edilmemesinden dolayı kullanamamasından kaynaklı 3.600,00 TL zararın tazminini talep ve dava etmiş, ıslah ile eksik işler tutarını 33.379,00 TL'ye artırmıştır.
 
@@ -184,6 +206,8 @@ Gerekçeli karar başlığında davalı kooperatifin unvanına "Tasfiye Halinde"
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2021/21 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636972000)
 
 Davacı ... vekili, evlilik birliği içerisinde davalı adına edinilen araç ve kooperatif hissesi ile ilgili olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000,00 TL alacağın faiziyle davalıdan tahsilini talep etmiştir.
 
@@ -209,6 +233,8 @@ SONUÇ: Yukarıda (2). bentte gösterilen nedenlerle davalı vekilinin yazılı 
 
 ## Yargıtay 3. HD 2020/4254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598467000)
+
 Davacı vekili, müvekkil ... Kooperatifi ile davalı bağımsız bölüm maliklerine ait tasfiyesi tamamlanan ... Konut Yapı Kooperatif'inin ...
 
 …
@@ -224,6 +250,8 @@ Somut olayda, davacı kooperatif ... Konut Yapı Kooperatifi adına yaptığın�
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 8. HD 2020/1331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593006600)
 
 Davalı ... vekili, davanın reddini savunmuştur.
 
@@ -241,6 +269,8 @@ Diğer yandan, tasfiyeye tabi tutulan ..., ... ve ... plakalı araçlar yönünd
 SONUÇ: Davalı vekilinin temyiz itirazları yukarıda gösterilen sebeplerle yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 21. HD 2019/7335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559727800)
 
 Davacı vekili dava dilekçesinde özetle, müvekkilinin geçirdiği iş kazası nedeniyle fazlaya ilişkin talep hakkını saklı tutarak 1.000,00 TL maddi tazminatın kaza tarihinden faizi ile davalıdan tahsilini talep etmiştir.Davacı vekili ıslah dilekçesiyle maddi tazminat istemini 70.000,00 TL’ye artırmış ve başvurma harcını yatırmak suretiyle 30.000,00 TL manevi tazminat talebinde bulunmuş, tazminat alacaklarına kaza tarihinden faiz işletilmesini talep etmiştir.
 
@@ -262,6 +292,8 @@ SONUÇ: Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı se
 
 ## Yargıtay 23. HD 2019/4175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545214800)
+
 Davacı vekili, müvekkili ile davalı kooperatif arasında fenni mesul sözleşmesi düzenlendiğini, sözleşme gereği müvekkiline ödenmesi gereken ücretin ödenmediğini, ... 29.İcra Müdürlüğünde icra takibi başlattıklarını, iflas ödeme emrinin tebliğine rağmen borcun ödenmediğini ileri sürerek davalının iflasına karar verilmesini talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -277,6 +309,8 @@ Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre icra taki
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, Dairemizin temyiz talebinin süresinde olmadığından reddine ilişkin 04.11.2013 tarihli ve 2013/5652 E. 6768 K. sayılı kararı ile bu kararın temyizine ilişkin karar düzeltme talebinin reddine dair 16.05.2014 tarihli ve 2014/898 E. 2014/3852 K. sayılı Dairemiz kararlarının kaldırılarak hükmün davalı vekili yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/1358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499335100)
 
 Davacı vekili, davacının davalının ortağı olduğu kooperatifden aciz belgesine dayalı alacağı bulunduğunu, alacağını tahsil amacıyla davalı aleyhine ortaklık hissesi oranında ... takibi başlattığını, ancak takibin davalı itirazı neticesinde durduğunu ileri sürerek itirazın iptali ile %... ... inkâr tazminatının tahsilini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2022/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733738400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Somut olayda 21/06/2015 tarihli genel kurulunun 7. nolu maddesi uyarınca icra takibi yapılmış ve yapılan itiraz neticesinde 9.500,00 TL asıl alacak ve 8.512,52TL işlemiş faiz yönünden itirazın iptali için iş bu dava açılmıştır. Genel kurul tarihi itibariyle kooperatif üyesi olan davalı yönünden 21/06/2015 tarihli genel kurul kararları bağlayıcıdır ve davacının uyması gerekmektedir.
 
 …
@@ -38,6 +40,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 03/12/2021 tari
 
 ## Erzurum BAM 1. HD 2022/192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728493500)
+
 Davacı dava dilekçesinde özetle; Erzurum ....... Asliye Hukuk Mahkemesinin 2012/... Esas ve 2013/.... karar ile görülen davada kooperatif adına olan tapunun iptali ile adına tesciline karar verildiğini, kararın kesinleştiğini, tapuda adına tescilin yapıldığını, davalıların kiracısını taşınmazdan çıkararak ve kilidi değiştirerek haksız olarak davalı ...'a kiraya verdiklerini, kendisini darp ettiklerini belirterek, ...'a ödediği 7.500,00TL'nin sebepsiz zenginleşme hükümlerine göre ......ve ...den, 300,00 TL tapu parasının kooperatif başkanından, valizlerin bedeli ile gözlük camlarına ilişkin bedelin davalılardan tahsilini talep etmiştir.
 
 …
@@ -49,6 +53,8 @@ Dava; tazminat talebine ilişkindir.
 Dava; davalı kooperatife açılan ve kesinleşen tapu iptal tescil davası sonrasında davacı adına tescil edilen taşınmaza ve davacıya yapılan haksız eylemelere ilişkin olmakla Kooperatifler Kanunun 99. maddesinden kaynaklı olmadığı anlaşıldığından davanın genel hükümler çerçevesinde Asliye Hukuk Mahkemesi nezdinde görülmesi gerekmektedir. (Yargıtay 23.Hukuk dairesi 2013/9071 esas 2014/2603 karar)
 
 ## Kayseri BAM 6. HD 2022/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723457600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "....Mahkememizce yapılan yargılama sonucunda; davacı kooperatif tarafından davalı hakkında 21/06/2015 tarihli genel kurul toplantısının 7. maddesi gereği belirlenen bedelin ödenmesi için takip yapılmış olduğu ve davalının itirazı üzerine mahkememizde dava açıldığı anlaşılmakla, her ne kadar toplanan delliller sonucu alınan bilirkişi raporunda, davacı kooperatifin dava konusu alacağı talep etme hakkının 18/11/2018 tarihli genel kurulun 6. gündem maddesi dikkate alınarak hukuki dayanağı olmadığı belirtilmiş ise de, Ankara Bölge Adliye Mahkemesi 23.
 
@@ -65,6 +71,8 @@ Maddesi gereğince istinaf başvurusu sebepleriyle sınırlı olarak yapılan in
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ' nin istinafa konu edilen 21/10/2021 tarih ve 2020/345 Esas - 2021/864 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalının istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727296800)
 
 Dava; kooperatif üyeliğinin tespiti ile tahsis ve tapu işlemlerinin yürütülmesi istemine ilişkindir.
 
@@ -84,6 +92,8 @@ Somut davada, davacıların kooperatifin taraf olmadığı sözleşmeye dayanara
 
 ## İstanbul BAM 17. HD 2021/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701097600)
+
 Dava; kooperatif üyesi ve borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -97,6 +107,8 @@ Girildiği, bakiye 11.900,00 TL'nin muhasebe kaydına girilmesinin sehven unutul
 Blok ... nolu daire için 12.720,00 TL olmak üzere iki konut için toplam 25.440,00 TL olduğu, ancak bu tutardan yukarıda açıklandığı üzere tahsil edildiği halde kayıtlara yansıtılmayan 23.400.00 TL'nin tenzil edilmesi sonucu kalan aidat borcunun 2.040,00 TL olduğu, davacının istifa ile kooperatif ortağı olmadığı belirtilmiştir. Aynı heyet 26.03.2018 tarihli ek raporlarında kök raporu aynen tekrar etmişlerdir. Bir kooperatif ortağı, istifasının noter ihtarı ile kooperatife ulaştığı ya da ihracın kesinleştiği tarihe kadar aidat borçlarından 1163 sayılı Kooperatifler Kanunu'nun 16/son maddesi uyarınca sorumlu olup, üyelerin ödemeleri arasındaki eşitliğin istifanın ulaştığı ya da ihracın kesinleştiği tarih itibariyle bu şekilde sağlanması gerekir. Kural olarak, ortak, üyesi olduğu davacı kooperatifin belirlediği inşaat finansmanı ve genel giderlere ilişkin aidat borçlarının, sonradan istifa etmiş ya da ihraç edilmiş olsa dahi istifanın ulaştığı ya da ihracın kesinleştiği tarihe kadar doğan kısmından sorumludur.
 
 ## İzmir BAM 22. HD 2021/1251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686452800)
 
 Davacı vekili, müvekkilinin 76 yaşında olup uzun zamandır alzheimer hastası olduğunu, ayırtım gücüne sahip olmayan bir çocuktan farksız olduğunu, 11.04.2013 tarihinde ... isimli şahsın (davacının oğlu ...'ün arkadaşı) davalı kooperatiften 160.000,00 TL tutarında kredi aldığını, 17.04.2013 tarihinde ... ve annesinin ...'nin bu borcu için kefil olduğunu, aynı zamanda müvekkiline ait olan... ili ... ilçesi ... Mahallesi ... ada ... parselde kayıtlı taşınmaz üzerine borçlu ...'ın kullandığı ve kullanacağı tüm krediler için 80.000,00 TL ipotek hakkı tesis edildiğini, ...'ın kredi borcunu ödememesi üzerine 05.12.2013 tarihinde İzmir 27.
 
@@ -133,6 +145,8 @@ Bu itibarla ayrıca davacı taraf iki davalı yönünden farklı taleplerde bulu
 
 ## İstanbul BAM 17. HD 2021/530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649702600)
+
 …
 
 : Dava; kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
@@ -148,6 +162,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: 1-İstanbul Anadolu 7. As
 
 ## İstanbul BAM 45. HD 2021/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665325000)
+
 Bilirkişi raporu: 1- Mali müşavir ve kooperatif bilirkişi tarafından düzenlenen heyet raporunda özetle; ''Davalı (esas dava) Tasfiye Halinde S.S. Öz Cürtepe Konut Yapı Kooperatifine ait Kayıtların İncelenmesi: Tarafımıza verilen yetki ile davalı ...ne ait Kayıtların incelenmesinde eski Yönetim tarafından eki dönemlere ait Yevmiye Kebir Defterlerinin teslim edilmediği belirtilerek incelenmek üzere sadece Genel Kurul defteri sunulduğundan ticari defterler üzerinde inceleme yapılamamıştır. Sunulan Genel Kurul defterinin incelenmesinde : 26.08.2001tarihli olağan genel kurul hazirun cetvelinde ; sıra no ...-..., ...-... 07.04.2002tarihli olağan genel kurul hazinin cetvelinde ; sıra no ...-..., ...-... 07.09.2003 tarihli olağan genel kurul hazirun cetvelinde ; sıra ...-..., ...-... 24.06.2007 tarihli olağan genel kurul hazirun cetvelinde ; sıra no ...-..., ...-... 28.06.2008tarihli olağan genel kurul hazirun cetvelinde ; sıra no ...-..., ...-... kayıtlı olduğu görülmüştür. 07.04.2002, 07.09.2003 tarihli Olağan Genel Kurul Toplantı Tutanağında denetleme kurulu asil üyeliğine seçildiği, Dosya içinde mevcut 16/08/2006 tarihli ... Y. no.lu ve ...
 Y. no.lu devir sözleşmelerinde devir edenlerin kooperatif ortağı olduklarına dair hiçbir belge bulunmamakta olup; Somut olayda dava dışı ... (...) önceki genel kurul toplantılarına iştirak etmiş ve hazirun listelerinde ismi yazılmış olduğundan kooperatif ortağı olarak kabul edilecektir. Bu halde ... no'lu daire üyeliği İçin yapılan devir sözleşmesi geçerli olup, davacı ... no'lu ortak sayılacaktır. Ancak ... no.lu daireyi devir eden ...'ın kooperatif ortaklığı ispat edilememektedir. Ancak ... no.lu daire ile ilgili emlak vergisinin davacı tarafından Ödenmiş olması ve ... no.lu daire ile ilgili tapu masraflarının üstbirliğe davacı tarafından ödenmiş olması ve ödemelerin 2006 tarihinden sonra alınması, bu tarihten sonra apartman gelir makbuzlarının davacı adına düzenlenmiş olması hususları dikkate alındığında davacının ... no'lu daire içinde zımnen ortak olduğunun kabulü gerekecektir, sonucuna ulaşılmaktadır.
 
@@ -159,6 +175,8 @@ Dosyaya sunulan taşınmaz belgelerinden devredenlerin daha evvel devredilen ta�
 HÜKÜM:Yukarıda açıklandığı üzere; A) İstinaf eden davalı S.S. Öz Gürtepe Konut Yapı Kooperatifi'nin istinaf başvurusunun REDDİNE, B) Davacı istinaf başvurusunun vekalet ücreti ve yargılama gideri yönünden HMK 353.1.b.2 maddesi gereğince KABULÜNE, Bakırköy 5. Asliye Ticaret Mahkemesi'nin, 2014/539 Esas, 2018/292 karar ve 21/03/2018 tarihli kararının HMK'nun 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635312100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde,. 30/04/2019 tarihli celsenin 4 nolu ara kararı gereğince davacı vekilinin tedbir talebi hakkında karar verildiği, kararın istinaf yapılması üzerine İzmir Bölge Adliye Mahkemesi 11.
 

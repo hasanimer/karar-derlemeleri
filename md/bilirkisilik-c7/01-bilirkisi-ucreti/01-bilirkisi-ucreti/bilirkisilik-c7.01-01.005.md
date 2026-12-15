@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2016/12005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278928400)
+
 Davacılar vekili, 17/10/2006 tarihinde davalı ..., davalı ...’ye ait araçla davacı motosiklet sürücüsüne çarptığını, kaza sonucunda davacının ağır yaralandığını belirletek 100,00 TL'si ulaşım, 100,00 TL'si ilaç, 1.000,00 TL'si geçici işgörmezlik, 4.500,00 TL'si sürekli işgörmezlik, 300,00 TL'si sağlık gideri olmak üzere toplam 6.000 maddi tazminat ile 20.000 TL manevi tazminatın tahsilini talep etmiştir.
 
 Davalı ... ve İstek vekili, tedavi masraflarının karşıladıkları ve manevi tazminatın fahiş olduğunu belirterek davanın reddini savunmuştur.
@@ -35,6 +37,8 @@ Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davacı vekilinin açmı
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/9131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/275831300)
 
 Davalı ... şirketi vekili, davanın reddini savunmuştur.
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2016/7265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220566000)
+
 Söz konusu ara kararı ile istenen avansın, keşif ve bilirkişi ücretine ilişkin olması nedeniyle, anılan avans, delil ikamesi avansı niteliğinde olup, HMK'nun 324. maddesine göre, bu avansın süresinde yatırılmamasının hukuki sonucu, o delile dayanan tarafın delilden vazgeçmiş sayılmasıdır.
 
 …
@@ -61,6 +67,8 @@ Söz konusu ara kararı ile istenen avansın, keşif ve bilirkişi ücretine ili
 SONUÇ: Davacıların temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 19. HD 2016/6589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215321100)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -77,6 +85,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2015/37796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180907800)
+
 Davacı, vekili olan davalı avukatın talimatı olmadan takip ettiği dosyadaki alacaktan feragat ettiğini, bu nedenle ceza mahkemesinde mahkum olduğunu, .... İcra Müdürlüğünün ...esas sayılı dosyasında 3.7.2006 tarihinde koydurduğu haciz şerhi dışında başka bir işlem yapmayarak dosyayı zamanaşımına uğrattığını, araç üzerinde haczin kalkmasına sebebiyet verdiğini, ... İcra Müdürlüğünün ...esas sayılı dosyasında 15.6.2007 tarihinde borçlunun taahhütte bulunmasına rağmen herhangi bir işlem yapmadığını, kendisinden habersiz harici tahsilat yaptığı ödemeleri tarafına vermediğini, mağdur olduğunu, ...
 
 …
@@ -91,16 +101,22 @@ Tüm bu nedenlerle hükmün bozulması yerine, temyiz layihasında yerel mahkeme
 
 ## Yargıtay 12. HD 2015/28872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405524100)
+
 Bu durumda krediyi kullanan borçlu noter aracılığı ile 8 gün içinde itiraz ettiğini ispat ettiği takdirde krediyi kullandıran alacaklı ihtara konu alacağının varlığını anılan maddedeki koşullarda ispatlamak zorunluluğundadır.Somut olayda, alacaklı banka lehine verilen inşa halinde gemi ipoteğine dayalı olarak ipotekli takip başlatılmıştır. İcra mahkemesince, 28.04.2015 tarihli ara kararı ile şikayetçi vekiline iki haftalık kesin süre içerisinde bilirkişi ücreti olan 400 TL'yi mahkeme veznesine yatırılmasının talep edildiği belirtilen sürede bilirkişi ücretinin yatırılmadığı gerekçesiyle şikayetin kesin süreden reddine karar verildiği görülmektedir.Yukarıda belirtilen İİK 150/ı maddesi uyarınca limit ipoteğine dayalı takipte hesap kat ihtarında yazılı borca süresi içerisinde borçlunun kendisine icra emrinin tebliği üzerine icra mahkemesine yaptığı şikayette, alacaklının alacağını İİK.nun 68/b maddesinde belirtilen belgelerle ispat etmesi gerekir.
 İspat yükü alacaklıda olduğundan, mahkemece bilirkişi masrafını alacaklıdan talep etmesi sonucuna göre bir karar vermesi gerekirken borçlu vekiline süre verilmesi, süresinde masrafın yatırılmaması nedeniyle şikayetin reddi yönünde hüküm tesisi isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/25102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137966800)
 
 O halde mahkemece, ispat yükünün alacaklıda olduğu göz önünde bulundurularak, öncelikle imzanın borçluya ait olduğuna ilişkin alacaklının elindeki deliller sorulup, HMK'nun 324. maddesi kapsamında delil avansının yatırılması yönünde işlem yapıldıktan ve borçlunun da göstereceği deliller varsa aynı yöntemle toplandıktan sonra İİK'nun 170. maddesi uyarınca imza incelemesi yapılarak sonucuna göre karar verilmesi gerekir. Alacaklı süresi içinde bilirkişi ücretini yatırmamış ise borçlunun yatırdığı gider avansı borçlunun muvafakati dışında bilirkişi masrafı olarak kullanılamaz. Mahkeme tarafından yukarıda belirtilen ilkelere uygun şekilde inceleme sonucunda verdiği takibin durdurulması kararı usul ve yasaya uygun olup onanması gerekirken Dairemizin 28.04.2015 tarihli Bozma kararı ile borçlunun yatırdığı gider avansının kullanılarak bilirkişi incelemesi yaptırılması ve sonucuna göre karar verilmesi gerekçesi ile bozulduğu anlaşılmakla borçlunun karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 28.04.2015 tarih ve 2015/1844 E., 2015/11585 K. sayılı bozma ilâmının kaldırılmasına …
 
 ## Yargıtay 3. HD 2015/18647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143120000)
 
 Mahkemece, davanın kısmen kabulü ile icra takibinin 3055,86 TL üzerinden devamına karar verilmiş, verilen bu karanın her iki tarafça temyiz edilmesi üzerine Dairemizin 2014/1333 E. , 2014/9040 K. sayılı kararı ve "....Hal böyle olunca, mahkemece öncelikle dosyanın önceki bilirkişi dışında mühendis bir bilirkişiye verilerek, davacının davalı taraftan isteyebileceği bedelin Elektrik Tarifeleri Müşteri Hizmetleri Yönetmeliği ve 122 sayılı EPDK kararı hükümlerine göre hesaplanması konusunda denetime elverişli rapor alınması, davacının tahsilini istemekte haklı olduğu alacak miktarının bu şekilde belirlenerek sonucuna göre karar verilmesi gerekirken, yetersiz bilirkişi raporu benimsenerek yazılı şekilde karar verilmesi yasaya aykırı olup, bozmayı gerektirmiştir...." gerekçesi ile bozularak, mahalline iade edilmiştir.
 
@@ -112,17 +128,23 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 12. HD 2015/9721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397327400)
+
 Sair temyiz itirazları yerinde değil ise de;Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlunun takip dayanağı bononun teminat senedi olduğunu ve bonoda tahrifat yapıldığını ileri sürerek, takibin iptalini istediği, mahkemece istemin reddine karar verildiği, borçlunun temyizi üzerine, Dairemizin 24/02/2014 tarih ve 2014/2382 E., 2014/5033 K. sayılı ilamı ile borçlunun, kambiyo senedinde tahrifat yapıldığına ilişkin iddiasının, borca itiraz niteliğinde olup, tahrifat iddiasını ispatlama külfetin de borçluya ait olması nedeniyle, mahkemece ispat yükünü ters çevirecek bir uygulamaya gidilmiş olmasının isabetsiz olduğu gibi tensip tutanağının 31.05.2013 tarihinde tebliğ edilmesi üzerine alacaklının verilen sürede 14.06.2013 günü bilirkişi ücretini yatırmış olması karşısında kesin süreye uyulmadığı yönündeki kabulünde doğru olmadığı belirtilerek, mahkemece, açıklanan ilkeler ışığında itiraz nedenleri incelenerek oluşacak sonuca göre bir karar verilmesi gerektiği işaret edilerek kararın bozulduğu, mahkemece bozmaya uyulduğu anlaşılmıştır.
 
 Tahrifat iddiasının incelenmesi HMK.nun 266. maddesi gereğince çözümü özel ve teknik bir bilgiyi gerektirdiğinden, hakim tarafından bilirkişi incelemesi yaptırılmak suretiyle sonuçlandırılması gerekir.Bu durumda mahkemece hükmüne uyulan Dairemizin bozma ilamı doğrultusunda, HMK. nun 266.maddesi uyarınca borçlunun tahrifat iddiası yönünden bilirkişi incelemesi yaptırılarak sonucuna göre bir karar verilmesi gerekirken, borçluya, senedin tahrifattan önceki halini bildirmesi için kesin süre verilerek yazılı şekilde sonuca gidilmesi isabetsizdir.SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/9414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396996200)
+
 Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek 10 ödeme emrinin tebliği üzerine borçlunun İcra Mahkemesi'ne başvurarak imza itirazında bulunduğu, Mahkemece, verilen kesin süre içerisinde bilirkişi ücretinin yatırılmadığı gerekçesi ile başkaca inceleme yapılmaksızın imza itirazının kabulüne ve takibin durdurulmasına karar verildiği anlaşılmaktadır.6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 324. maddesi 1. fıkrasında; "Taraflardan her biri ikamesini talep ettiği delil için mahkemece belirlenen avansı, verilen kesin süre içinde yatırmak zorundadır. Taraflar birlikte aynı delilin ikamesini talep etmişlerse, gereken gideri yarı yarıya avans olarak öderler." hükmü ile 2. fıkrasında; "Taraflardan birisi avans yükümlülüğünü yerine getirmezse, diğer taraf bu avansı yatırabilir.
 Aksi hâlde talep olunan delilin ikamesinden vazgeçilmiş sayılır." hükmü yer almaktadır.Somut olayda; tensip tutanağının 4 numaralı ara kararı ile alacaklının, H.M.K.'nun 114 ve 120. maddeleri uyarınca 250TL bilirkişi ücretini iki haftalık kesin süre içerisinde yatırmasına karar verildiği, bilirkişi ücretinin verilen kesin süre içerisinde yatırılmadığı takdirde imza itirazının kabul edilmiş sayılacağı ihtarını da içeren tutanağın alacaklıya 07.07.2014 tarihinde tebliğ edildiği, verilen kesin süre içerisinde bilirkişi ücretinin ispat külfeti kendisinde olan alacaklı tarafından yatırılmadığı anlaşılmakta ise de; borçlu vekili Av. ... tarafından 04.06.2014 tarihinde 500 TL gider avansının mahkeme veznesine yatırıldığı ve borçlu vekili tarafından yatırılan gider avansının sarf edilmemiş olduğu anlaşılmaktadır.O halde mahkemece, Hukuk Muhakemeleri Kanunu'nun 324/2. maddesinde yer alan yasal düzenleme doğrultusunda alacaklı avans yükümlülüğünü yerine getirmemiş olsa da, borçlu tarafından yatırılan gider avansından karşılanmak üzere, itirazı konu imza üzerinde bilirkişi incelemesi yaptırılarak oluşacak sonuca göre bir karar verilmesi gerekirken eksik incelemeye dayalı olarak yazılı şekilde
 itirazın kabulü yönünde hüküm tesisi isabetsizdir.SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428.
 
 ## Yargıtay 23. HD 2015/6798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118801600)
 
 Davacı, davalı kooperatifin 25.06.2014 tarihli genel kurulunda 2013 yılı yönetim ve denetim kurulu üyelerinin kendi ibralarında ve bilanço, gelir gider cetvellerinin oylanmasında oy kullanmalarının yasa ve anasözleşmeye aykırı olduğunu, Bakanlıktan gönderilen talimata aykırı hususların gündeme alındığını, Bakanlık talimatı ile gündeme alınarak genel kurulun onayına sunulması gereken hususların gündeme alınmadığını, Ankara 2.
 
@@ -141,6 +163,8 @@ HMK'nın 266/1. maddesi “ Mahkeme, çözümü hukuk dışında, özel veya tek
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacının diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119617500)
 
 Davacı vekili, davalı kooperatif üyesi olan müvekkilinin, parasal yükümlülüklerini yerine getirmediği gerekçesiyle ihraç edildiğini, müvekkiline gönderilen ihtarnamelerin usul ve yasaya aykırı olduğunu ileri sürerek, davalı kooperatif yönetim kurulunun 06.03.2014 tarih ve 2014/3 sayılı ihraç kararının iptalini talep ve dava etmiştir.
 
@@ -162,6 +186,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, hükmün re'sen BOZUL
 
 ## Yargıtay 12. HD 2015/5523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174275300)
+
 Borçlu kıymet takdirine itiraz dilekçesini ibraz ederken 6100 Sayılı HMK'nun 120. maddesinin gerekçesinde belirtildiği üzere keşif ve bilirkişi ücretini de karşılamak üzere avans yatırmıştır. Mahkemece HMK'nun 115/2.maddesi gereğince noksan ücret ve masrafların miktarı da belirtilerek mahkeme veznesine yatırılması için kesin mehil verilmeden itirazın reddine karar verilmesi doğru olmamıştır. Bu nedenle kıymet takdir raporunun usulüne uygun olarak kesinleştiği kabul edilemez.
 
 O halde mahkemece, fesih nedeni olarak ileri sürülen kıymet takdirine ilişkin itirazların konusunda uzman bilirkişi marifeti ile keşif yapılmak suretiyle incelenerek, taşınmazların tespit edilecek değerinin, ihalede esas alınan muhammen bedellerin üzerinde olması halinde ihalenin feshine karar verilmesi , muhammen bedellerin altında olması halinde ise zarar unsuru oluşmayacağından ihalenin feshi isteminin reddine karar verilmesi gerekirken, eksik incelemeye dayalı yazılı gerekçe ile ihalenin feshi talebinin reddi yönünde hüküm tesisi isabetsizdir.
@@ -169,6 +195,8 @@ O halde mahkemece, fesih nedeni olarak ileri sürülen kıymet takdirine ilişki
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 16. HD 2015/3609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184563600)
 
 Kadastro sırasında ... çalışma alanında bulunan 116 ada 53 parsel sayılı 5.186,38 m2 yüzölçümündeki taşınmaz, tapu kaydı nedeniyle ... adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın adına tescili istemiyle dava açmıştır.
 Mahkemenin 4.8.2011 tarihli kararı ile, davanın HUMK'nın 414 ve 3402 sayılı Yasa'nın 36/1. maddesi uyarınca reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hükmün davacı tarafından temyiz edilmesi üzerine yerel mahkemenin kararı, Dairemizin 5.3.2012 tarih, 2011/7401-2012/2076 sayılı kararı ile "davalı ...nin dayanağı olan 18.11.1969 tarihli tapu kaydının, 1387 tevzi parseline ilişkin (155 nolu tevzi parseli) belirtmelik tutanağı ile varsa dağıtım cetvelinin ve komşu taşınmazlara ait kadastro tutanakları ile varsa dayanakları olan kayıtların getirtilmemesi, davacının dava dilekçesinde tanık beyanlarına dayanmış olması nedeniyle tanıkların isim ve adreslerini bildirir liste istenmemesi, satış senedinin temin edilerek dosyaya konulmaması, mahkemenin keşfe ilişkin ara kararında tanıklardan ve tanıklık ücretlerinden bahsedilmemesi, yerel bilirkişi ücretlerinin tam olarak hesaplanmaması, tanık ve yerel bilirkişilerin keşif günü hazır edilmeleri için gerekli olan tebligat masrafları da belirtilmemesi ile masrafların karşılanması için herhangi bir kesin süre de öngörülmemesi" gereğine değinilerek bozulmuştur.
@@ -178,6 +206,8 @@ Mahkemenin 4.8.2011 tarihli kararı ile, davanın HUMK'nın 414 ve 3402 sayılı
 Bu durumda mahkemenin ara kararı ile belirlenen 420,80 TL keşif bedelinin süresi içinde ve usule uygun olarak yatırıldığı; ancak mahkemece, bu bedelin keşif avansı ve gider avansı adı altında iki ayrı ücretin toplamından oluştuğu göz ardı edilerek duruşma sırasında UYAP üzerinden yalnızca gider avansının kontrol edildiği, böylece bedelin eksik yatırıldığı kanaatine varılarak maddi hataya dayalı hüküm kurulduğu anlaşılmıştır. Hal böyle olunca, mahkemece işin esasına girilerek taşınmaz başında keşif yapılmak suretiyle tüm delillerin toplanması ve sonucuna göre bir hüküm kurulması gerekirken davanın reddine karar verilmesi isabetsiz olup …
 
 ## Yargıtay 15. HD 2015/1116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180398800)
 
 Dava, eser sözleşmesinden kaynaklandığı iddia edilen alacak ile ilgili yapılan icra takibine itirazın iptali talebine ilişkin olup mahkemece davanın HMK 114/1 ve 115/2 maddesine göre dava şartı noksanlığı nedeniyle usulden reddine dair verilen karar davalı tarafından temyiz edilmiştir.
 
@@ -192,6 +222,8 @@ Somut olayda davacıya çıkarılan açıklamalı davetiyede “2 haftalık kesi
 SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166609300)
 
 Davacı vekili, davalılardan.... ve ...'ın, müvekkili şirketin hissedarı olduklarını, ... şirket müdürü iken, 27/01/2011 tarihli ortaklar kurulu kararı ile .....'in vasisi-davalı ...'in kısıtlının hakim ortak olması durumunu kullanarak, şirket Müdürü seçildiğini ancak, ortaklar kurulu kararının iptali için açılan.....
 
@@ -211,6 +243,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın re'sen ve davacı yararına BO
 
 ## Yargıtay 10. HD 2015/505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/165796900)
+
 Mahkemece, davacı tarafa 25.02.2014 tarihli celsede kesin süre verildiği, önceki iki celse masraf yetersiz olduğundan dosyanın bilirkişiye gönderilmediği, usule uygun olarak verilen kesin süreye rağmen usuli işlemin yerine getirilmemesi sebebiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -224,6 +258,8 @@ yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedend
 SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/39545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103209800)
 
 Davacı, davalı bankadan konut kredisi kullandığını, kredi kullanımı sırasında kendisinden dosya masrafı ve diğer adlar altında kesintiler yapıldığını, tahsil edilen bedellerin haksız tahsil edildiğini ileri sürerek sigorta ve ekspertiz ücretleri hariç olmak üzere ve fazlaya ilişkin hakları saklı kalmak kaydıyla 1.500,00 TL'nin yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 

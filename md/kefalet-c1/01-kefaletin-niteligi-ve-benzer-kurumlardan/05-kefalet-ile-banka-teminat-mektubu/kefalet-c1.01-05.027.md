@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2020/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574062600)
+
 …
 
 :Davacı banka davalı kefil hakkında ; 9 aralık 2009 tarihinde başlattığı icra takibinde ; 4.12.2009 tarihi itibariyle 72.831,90-TL anapara olmak üzere ve anaparaya %55 akdi ve % 93,5 oranında temerrüt faizi hesaplanmak suretiyle 244.744,13-TL alacağın 4.12.2009 tarihinden itibaren temerrüt faizi ve gider vergisi işletilerek tahsili ve 1.929-TL tutarında 14 adet teminat mektup bedelinin deposu talep edilmiştir. Yargılama sırasında (2013-2014)yıllarında teminat mektupları davacı bankaya teslim edilerek risk çıkışları yapılmış ,depo istemine ilişkin takip ve davanın konusu kalmamıştır. Davacı vekili hükmü ; dava açıldıktan sonra risk çıkışı yapılan teminat mektupları nedeniyle davalı yararına vekalet ücretine hükmedilmesi bakımından da istinaf etmiş olup ,teminat mektuplarının dava açıldıktan sonra iadesinin yapıldığı bilirkişi raporuyla sabittir.Bu nedenle ilk derece mahkemesinin takip tarihinden önce risk çıkışlarının yapıldığına dair gerekçe hatalıdır. Davacının müteselsil kefil davalıdan ; taahhütnamenin 7 ve kefalete ilişkin 15.maddesinde müteselsil kefillerden de depo talebinde bulunmaya yetkisi bulunmaktadır.
@@ -36,6 +38,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2020/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575794900)
+
 Davalı Gümrük ve Ticaret Bakanlığı İstanbul Gümrük ve Ticaret Bölge Müdürlüğü vekili cevap dilekçesinde ;dava konusu ihtilafla alakalı olarak TMSF veya...
 
 …
@@ -48,6 +52,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davalı TMSF vekilinin istinaf baş
 
 ## İstanbul BAM 16. HD 2019/2207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533612000)
+
 …
 
 :Dava banka genel kredi sözleşmesinden kaynaklanan ve kefile yöneltilmiş bir itirazın iptali davasıdır.Takibe sısı sıkıya bağlı bu davada icra dosyası kapsamında iki ayrı kalem alacak talep edildiği görülmektedir.Bunlardan birisi meri teminat mektubunun bedelinin deposu, diğeri de teminat mektubunun dönem faizi ve komisyonlarından oluşan nakti alacaktır. ... Bankası A.Ş. (... A.Ş.) Mecidiyeköy Şubesi ile ...San. ve Tîc. Ltd. Şti. arasında 3.000.000 USD tutarında Genel Kredi Sözleşmesi imzalanmıştır. Yürürlük tarihi 21.01.1997 olan sözleşmeye dava dışı ... San. A.Ş., ...l San. ve Tic. Ltd. Şti.,...San. ve Tic. Ltd.
@@ -59,6 +65,8 @@ Riziko sona erene kadar teminat mektubunun teminat vasfının devam ettiği kabu
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı vekilinin istinaf başvurusunun KABULÜ ile ilk derece mahkemesinin kararının HMK 353/b-2 maddesi gereğince KALDIRILMASINA HMK 353/ b-2 maddeye göre ilk derece mahkemesine açılan davada DAVANIN KISMEN KABULÜNE a-) Deposu talep edilen 2.260 …
 
 ## İstanbul BAM 14. HD 2019/1373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543342700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi 20/06/2018 tarihli, 2016/597 Esas - 2018/654 Karar sayılı kararında;
 "...Mahkememizce dosyanın yapılan incelemesinde davaya konu edilen teminat mektubunun süreli olduğu ve 30/12/2016 tarihi itibari ile işlem görmeksizin süresinin dolduğu gelinen aşamada davaya konu edilen teminat mektubunun davacı açısından risk oluşturması söz konusu olmadığından depo talebine ilişkin davanın bu aşamada konusuz kaldığı bununla birlikte dava açılış tarihi itibariyle alınan bilirkişi raporu ile davacının depo talebinin yerinde olduğu anlaşıldığı her ne kadar bilirkişi raporunda asıl borçlu dışında kefillerin sorumluluğunun bulunmayacağı değerlendirilmiş ise de davalı kefiller ile dava açılış tarihi itibariyle davacıya karşı davaya konu teminat senedi nedeni ile sorumlu olduklarının değerlendirildiği zira davaya konu teminat mektubunu davalı kefillerin, kefil oldukları genel kredi sözleşmesine istinaden düzenlenerek dava dışı firmaya verildiği değerlendirilmekle konusuz kalan dava hakkında karar verilmesine yer olmadığına hükmedilmiş dava açılış tarihi itibariyle davacının haklılık durumu gözetilerek lehine yargılama gideri ve vekalet ücreti tayin edilmesi gerektiği..." gerekçesiyle, davaya konu teminat mektubunu 30/12/2016 tarih itibariyle süresinin dolması nedeniyle
@@ -74,6 +82,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 13. HD 2019/1210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527637700)
+
 Davacı vekili dava dilekçesi ile, müvekkili banka tarafından dava dışı .... Ltd. Şti arasında genel kredi sözleşmeleri imzalanarak kredi kullandırıldığını, davalı şahısların bu sözleşmelerde kefil sıfatı ile imzalarının bulunduğunu ve bu şahısların da davalı şirketin ortakları olduklarını, kredi borçlarının ödenmemesi üzerine banka tarafından borçluların kredi hesaplarının ihtarname ile kat edilerek borcun ödenmesi hususunun ihtar edildiğini, borcun ödenmediğini, bu nedenle İstanbul ...
 
 …
@@ -87,6 +97,8 @@ Davacı ve davalıların istinaf başvurularının 6100 sayılı HMK' nun 353/1-
 
 ## İstanbul BAM 16. HD 2019/971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497098100)
+
 …
 
 : Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit davasıdır. Davalı taraf davacı aleyhine bonoya dayalı olarak icra takibi başlatmıştır. Davacı taraf, davalı tarafından düzenlenen teminat mektubuna konu riskin gerçekleşmediğini, teminat mektubunun hükümsüz kaldığını ve davalı tarafın kötüniyetli olarak teminat mektubunu nakde çevirmek istediğini iddia etmiştir. Davalı taraf ise dava dışı kurum tarafından teminat mektubunun tazmininin talep edildiğini savunmuştur. Teminat mektubu içeriği incelendiğinde mektubun talep halinde derhal ve gecikmeksizin tazmin edileceğinin davalı banka tarafından kabul edildiği, yine cevap dilekçesi ekinde bulunan .... 12/12/2016 tarihli TMSF'ye yazdığı talep yazısı içeriğinden tazmin talebinde bulunulduğu görülmüş olup davacılar vekilinin istinaf sebepleri yerinde değildir. Hal böyle olunca usul ve yasaya uygun olan ilk derece mahkemesi kararına yönelen davacılar vekilinin istinaf talebinin reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
@@ -94,6 +106,8 @@ Davacı ve davalıların istinaf başvurularının 6100 sayılı HMK' nun 353/1-
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 7. HD 2019/960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507968700)
 
 Dava, ipoteğin kaldırılması istemine ilişkindir.
 
@@ -108,6 +122,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istin
 
 ## İstanbul BAM 12. HD 2019/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504130900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, alacağın, % 15 oranında teminat ile borçluların menkul, gayrimenkul malları ve üçüncü şahıslarda olan hak ve alacaklarının, 1.947.613,88 -TL borç tutarı ile sınırlı olarak İcra ve İflas Kanununda muayyen tahditler dairesinde ihtiyaten haczine, 492.640,00 TL.lik kısım gayrinakit kredi alacağından doğan ihtiyati haciz istemi olup Yargıtay İBK. 2016/1 E.-2017/6 K.
 
 …
@@ -120,12 +136,16 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Alacaklı vekilinin istinaf başvurus
 
 ## İstanbul BAM 13. HD 2019/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493003900)
+
 İlgili bankadan söz konusu teminat mektubunun nakde çevrilip çevrilmediği, davacının teminat mektubu bedelini nakden davalıya ödeyip ödemediği araştırılmamıştır.Mahkemece davaya konu teminat mektupları ile dayanağı kefalet sözleşmeleri getirtilerek ve ilgili bankalardan söz konusu teminat mektuplarının davalı tarafça nakde çevrilip çevrilmediği araştırılarak, nakde çevrilen teminat mektuplarının dava dilekçesinde bahsedilen teminat mektupları olup olmadığı tespit edilerek, davacının iddiaları ve davalı savunmaları değerlendirilerek oluşacak sonuca göre karar verilmesi gerekirken, davaya konu teminat mektupları ve kefalet sözleşmeleri getirtilmeden ve dosyada bulunan 100.000 TL bedelli teminat mektubunun geçerlilik süresinin dolmuş olduğu gözetilmeden eksik inceleme ile karar verilmesi hatalı olmuştur.6100 sayılı HMK’nin 353/1-a-6. maddesinde, tarafların davanın esasıyla ilgili olarak gösterdikleri delillerin hiçbiri toplanmadan veya gösterilen deliller hiç değerlendirilmeden karar verilmiş olması hususu davanın esası incelenmeden kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine duruşma yapmadan kesin olarak karar verilen
 hallerden sayılmıştır.Bu bakımdan; ilk derece mahkemesince davanın esasına yönelik uyuşmazlığın giderilmesi için gerekli olan işlemlerin yapılmamış olması bakımından davacı vekilinin istinaf başvurusunun HMK'nin 353/1-a-6. maddesi uyarınca kabulüne, mahkeme kararının kaldırılmasına, yukarıda belirtildiği şekilde işlem yapılarak oluşacak sonuca göre karar verilmek üzere dosyanın mahkemesine gönderilmesine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle;Davacı vekilinin istinaf başvurusunun KABULÜ ile; 1-Kocaeli 1. Asliye Ticaret Mahkemesi'nin 06/06/2017 tarih ve 2015/485 Esas 2017/434 Karar sayılı kararının HMK 353/1-a6 maddesi uyarınca KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 14. HD 2018/386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400239900)
 
 İlk derece mahkemesince, ihtiyati haciz talebine konu genel kredi sözleşmesinin asıl borçlusunun... A.Ş. olduğu, diğer borçluların sözleşmede kefil olarak imzasının bulunduğu, ihtiyati haciz şartlarının gerçekleştiği gerekçisiyle %15 teminat mukabilinde borçlu şirketin tüm borçtan, diğer borçlu kefillerin ise 248.608,62 TL üzerinden ihtiyati haczine karar verilmiştir.
 
@@ -134,6 +154,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;Davacı vekilinin istinaf başvurusunu
 Ne var ki, talep tarihi itibariyle uyuşmazlığa konu 186.668,00 TL bedelli teminat mektubunun 12.12.2017 tarihinde nakde çevrilmiş olduğu ve bedelinin alacaklı banka tarafından lehtar Eximbanka ödendiği dosya kapsamından sabit olmasına göre, nakde dönüşen bu tutarın da belirtilen nakit alacağına eklenerek belirlenecek alacak miktarı üzerinden borçlu kefiller hakkında ihtiyati haciz kararı verilmesi gerekirken, bu husus gözden kaçırılarak yazılı şekilde karar tesisi isabetsiz bulunmuştur. Bu nedenle, 435.276,62 TL nakti kredi yönünden talep edenin ihtiyati haciz talebinin kabulüne karar verilmesi gerekmektedir.
 
 ## İstanbul BAM 12. HD 2018/199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479489900)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, savunma alınan bilirkişi raporu ve dosya kapsamına göre davaya itirazın iptali davası olmadığı taktirde alacak davası olarak terditli açıldığını,bunun hukuka aykırılık teşkil etmediğini, ve alacak davası olarak devam edildiğini, asıl borçlu ....şirketi ile davaya kefil olan .... ve.... şirketi ile .... şirketi hakkında iflas davası açılarak iflas ettikleri dosyanın sürüncemede kalmaması için bu davalılara ilişkin davanın tefrikine karar verildiğini, ... vekilinin 26.3.2015 tarihli dilekçesi ile davayı kabul ettiğini, davalıların ...
 

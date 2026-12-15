@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/1273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816632500)
+
 Karıştırılma ihtimali marka hakkına tecavüzün bir türü olup, yerleşmiş Yargıtay uygulamaları uyarınca, markaya tecavüzün varlığını tespit etmek hakimin mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan hususlardan olduğundan, mahkeme hakimi tarafından değerlendirilmesi gerekir. HMK 282. maddesi uyarınca hakim, bilirkişi raporunu diğer delillerle birlikte serbestçe değerlendirir. Mahkemece bilirkişi raporu, 02/10/2018 tarihli oturumdaki 2 numaralı ara kararındaki "Sunulan rapor denetime uygun bulunduğundan, itirazlar marka hukukuna ilişkin olup mahkememizce değerlendirileceğinden ek rapor isteminin reddine" sözleri ile davalı vekilinin rapora itirazları yönünden karar verildiği ve gerekçeli kararın 2. sayfasındaki " ... Düzenlenen raporun denetim ve hüküm kurmaya elverişli bulunması sebebiyle rapor mahkememizce kabul edilmiş ve hükme dayanak yapılmıştır" sözleri ile değerlendirildiği gibi, gerekçenin diğer bölümlerinde dosya kapsamında tarafların sunmuş olduğu delillerin, yasal düzenlemeler nazara alınarak değerlendirilmek suretiyle karar verildiği tespit edildiğinden, davalı vekilinin bu yöne ilişkin istinaf sebebinin reddine karar verilmesi gerekmiştir.
 2-İyi niyet Türk Medeni Kanunu'nda düzenlemiş olup, TMK'daki iyi niyete ilişkin hükümler; TMK 2.maddesinde; "Herkes haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır. Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz." TMK 3. maddesinde; "Kanunun iyi niyete hukuki bir sonuç bağladığı durumlarda asıl olan iyi niyettir. Ancak, durumun gereklerine göre kendisinden beklenen özeni göstermeyen kimse iyi niyet iddiasında bulunamaz." TMK 5. maddesinde;" Bu kanun ve Borçlar Kanunun genel nitelikli hükümleri, uygun düştüğü ölçüde tüm hukuk ilişkilerinde uygulanır" şeklinde düzenlenmiştir. TMK 2. maddesindeki iyiniyet iddiası hukuki düzenlemelerin yetersiz kaldığı durumlarda mahkeme hakimine adaleti gerçekleştirebilmesi için hareket serbestisi sağlayan takdir hakkıdır. HMK 266/(1) maddesinin 2. cümlesinde;
 
@@ -30,9 +32,13 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 15. HD 2022/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785635900)
+
 Dava borcun üstlenilmesine dair protokol hükümlerine dayalı olarak açıldığından ve protokolün maddelerinin yorumu hukuki bilgi ile yapılabileceğinden anılan konuda bilirkişi incelemesi yaptırılmasına yasal olarak olanak bulunmamaktadır. Bu nedenle mahkemece bilirkişi incelemesi yaptırılmaması usul ve yasaya uygundur. Davalı süresinde davaya cevap hakkını ve delillerini bildirmiş olup mahkemece usulüne uygun bildirilen ve değerlendirilmesi gereken deliller ve davalı savunmaları gerekçede tartışılmış kabul edilmeme nedenleri açıklanmıştır. Salt bilirkişi raporu alınmaması hukuki dinlenilme hakkının ihlali anlamına gelmeyecektir. Bu nedenle davalının bu yöne ilişkin istinaf sebebi de yerinde değildir. Davalı borçlu takibe itirazında haksız olup alacakta likit (belirli) olduğundan şartları mevcut olmakla icra inkar tazminatına hükmedilmesinde usul ve yasaya aykırılık bulunmamaktadır.
 
 ## İstanbul BAM 13. HD 2022/645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748665300)
 
 Duruma göre, talep sonucundan daha azına karar verebilir. Hakimin, tarafların talebiyle bağlı olmadığına ilişkin kanun hükümleri saklıdır." şeklinde olduğunu, Kanun maddesi açık ve emredici nitelikte olmakla birlikte Yargıtay'ın bu hususta çokça içtihadı bulunduğunu, (Yargıtay 8. Hukuk Dairesi 15/05/2018 T. 2016/17182 E. 2018/12699 K., Yargıtay HGK 18/01/2011 T. 2014/1718 E. 2017/67 K.) 6100 sayılı HMK 'nın 266.maddesinin; "Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir.
 
@@ -46,6 +52,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 16. HD 2022/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736371100)
+
 Her iki bilirkişi heyet raporu ile patentin 16,17,18 ve 19 numaralı istemlerin yeni olduğu ve buluş basamağını aştığı tespit edildiğinden, patentin bu istemlerinin hükümsüzlüğüne ilişkin birleşen davanın kısmen reddine karar verilmesi gerekirken, mahkeme hakimince, uyuşmazlığın hakimin hukuki bilgisi ile çözümünün mümkün olmadığı, özel ve teknik bilgiyi gerektirdiği gözetilmeksizin, kendi görüşüne göre bilirkişi raporlarına aykırı karar vermesi yerinde görülmemiştir. 20 numaralı istemin " Nazal kan toplanması, tekrarlayan sinüs enfeksiyonları, bakterilere bağlı enfeksiyon veya enflamasyon veya üst solunum yolu enflamasyonu kaynaklı astım rahatsızlığı olan bir insanda söz konusu rahatsızlıkların tedavisi veya önlenmesi için bir yöntem olup yöntem, söz konusu insana 1 sayılı istemdeki kompozisyonun uygulanmasını kapsar" şeklinde olup bilirkişi raporunda bu istemin tedavi usulü olup hükümsüz sayılması gerektiğini beyan ettiği anlaşılmakla tedavi usulu tarif etmesi nedeniyle patentlenebilir olmadığı kanaatine varılmıştır.
 Bilirkişi raporunda 21 ila 30 numaralı istemlerin de İsviçre tipi istem olarak, kaleme alındığı ve tıbbi usullerin patentlenebilirliği konusundaki yasaktan sakınılmış olunduğu, ancak söz konusu istemlerde üretiminde ksilitol kullanılacak olan ilacın "nazal bir yıkama maddesi" olduğunun ifade edildiği ve "nazal bir yıkama maddesi" ifadesinin ... uluslararası patent başvurusu yayınında yer almadığının, yine aynı şekilde patentin 31. istemdeki "bir nazal aplikatörde bir salin çözeltisi" isteminin ... uluslararası patent başvurusu yayınında yer almadığının tespit edildiğinin beyan edildiği. EPO'nun 22/04/2004 tarihli inceleme raporunda da bu hususun tespit edildiği. 551 Sayılı KHK 129/1-c bendi uyarınca patent konusu başvuru dışına çıkıldığından hükümsüzlük koşulunun oluştuğu beyan edilmiştir. Patentin ulusal başvurusunun hükümsüzlüğü talep edildiğinden ve rüçhan hakkının dayanağı patent başvurusu kapsamı aşıldığından, hükümsüzlük koşullarının değerlendirilmesinde, 551 Sayılı KHK hükümleri uygulanacaktır. 551 Sayılı KHK 129 (c) maddesinde" patent konusunun yapılmış başvurunun dışına çıkması hali", hükümsüzlük nedeni olarak düzenlendiğinden.
 
@@ -54,6 +62,8 @@ Bilirkişi raporunda 21 ila 30 numaralı istemlerin de İsviçre tipi istem olar
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1- Davacı-birleşen davada davalı vekilinin istinaf başvurusunun KISMEN KABULÜNE, KISMEN REDDİNE, 2- İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi 28.11.2011 tarihli 2014/120 E. - 2018/458 K.sayılı kararının 6100 Sayılı HMK 353/1 -b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746513100)
 
 Şti arasındaki faktoring sözleşmesi ve eklerinin yasal düzenlemelere uygunluğu ve geçerli bir faktoring sözleşmesi ile çekin davalı şirkete devir edilip edilmediğinin tespiti hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi gereken hususlardan olup, HMK 266/1. maddesinin son cümlesi uyarınca bilirkişiye başvurulmayacağından, işlemlerin hukuka uygunluğu konusunda rapor alınmadan hüküm kurulduğuna ilişkin istinaf sebebi yerinde olmadığından reddine karar verilmiştir. 4- TTK 790. maddesinde; " Cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı taktirde yetkili hamil sayılır." TTK 792. maddesinde ‘"çek herhangi bir surette hamilin elinden çıkmış bulunursa, ister hamile yazılı ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790’ıncı maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır kusuru bulunduğu takdirde o çeki geri vermekle yükümlüdür" TTK 801.maddesinde;
 " Cirosu kabil bir çeki ödeyecek olan muhatap, cirolar arasında düzenli bir teselsülün var olup olmadığını incelemekle yükümlü ise de, cirantaların imzalarının geçerliliğini araştırmak zorunda değildir." TKK 683.maddesinde; " Cironun poliçe veya poliçeye bağlı olan ve alonj denilen bir kağıt üzerine yazılması ve ciranta tarafından imzalanması gerekir." TTK 687.maddesinde;" Poliçeden dolayı kendisine başvurulan kişi, düzenleyen veya önceki hamillerden biriyle kendi adasında doğrudan doğruya var olan ilişkilere dayanan def'ileri başvuran hamile karşı ileri süremez, meğerki hamil, poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun. Alacağın temliki yoluyla yapılan devirlere ilişkin hükümler saklıdır." düzenlemeleri, 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu'nun 9/2.
@@ -65,6 +75,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 …
 
 ## İstanbul BAM 8. HD 2022/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729503800)
 
 Dava; trafik kazasından kaynaklanan maddi ve manevi tazminat isteğine ilişkindir.
 
@@ -80,6 +92,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Davacı ... vekili, asıl davanın davalıları .
 
 ## İstanbul BAM 44. HD 2022/143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723766100)
+
 Her dosyanın rapor ve delillerinin kendi içinde değerlendirilmesi gerekip, benzer de olsa başka dosyalar için verilmiş raporlar görülmekte olan dava yönünden verilecek karara esas alınamaz ise de; davanın niteliği itibariyle HMK 266/1. maddesinin 2. cümlesinde belirtilen, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözülemeyecek teknik bilirkişiden rapor alınmasını gerektirir nitelikte olması ve davacı tarafın dayanaklarını ibraz ederek gerekçeli itirazda bulunması, benzer nitelikte olup, daha önce Yargıtay denetiminden geçerek kesinleşen kararlardaki raporların olması, dosyada mevcut bilirkişi heyeti raporunda sektör bilirkişi görüşünün diğer bilikişiler Grafik ve Ürün Tasarımcısı ile Fikri Mülkiyet Hukuku Öğretim Görevlisi görüşünden farklı olması, sektör bilirkişinin; "Görsel açıdan ilk göze çarpan husus renk ve tasarım benzerliğidir.
 Bunun yanında, telaffuz edilme şekli ve marka kompozisyonu, logo ve dört rakamlı "..." ve "..." sayıları ile dört rakamlı "..." sayılarının yazılış biçimi ve benzerliği, renk kullanımları adeta ... ve ... marka ürünün yeni ve devam eden bir versiyonu şeklinde bir algı yaratmaktadır" görüşünün dikkate alınmama gerekçesinin diğer bilirkişiler tarafından belirtilmemesi ve teknik inceleme gereken konularda gerekçeli itiraz halinde ek rapor alınması yönündeki yerleşmiş Yargıtay uygulamaları uyarınca, itirazlar yönünden mevcut heyetten ek rapor, yeterli bulunmadığı taktirde başka bir heyetten yeni rapor alınması gerektiği halde davacı tarafın gerekçeli itirazları konusunda olumlu yada olumsuz bir karar verilmeden hüküm kurulması usule aykırı ve davacı tarafın istinaf sebebinin yerinde olduğu anlaşılmakla ilk derece mahkemesi kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince kaldırılmasına karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
@@ -87,12 +101,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin isti
 
 ## İstanbul BAM 44. HD 2021/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723368700)
+
 2014 tarihli sözleşme içeriğinin tüm hükümleri incelendiğinde telife yönelik tüm hakların 2 yıl süre ile davacıya devr edilmiş olması hususu bilirkişi raporu ile birlikte değerlendirildiğinde; mali hakları davacıda olan ..." isimli müzik eserinin davalı tarafından izinsiz olarak "..." isimli sinema filminde kullanıldığı," gerekçeleri ile sözleşme kapsamında eserin mali haklarının davacı tarafa devredildiği kanaatine varıldığı belirtildiğinden, sözleşmedeki 3.9 maddenin FSEK'nun 48/3.maddesi kapsamında olup olmadığının değerlendirilmesi hukuki bilgi ile çözülmesi gereken hususlardan olması ve HMK maddesi uyarınca mahkeme hakiminin hukuk bilgisiyle çözebileceği konularda bilirkişiden rapor yada ek rapor almasının mümkün olmaması sebebiyle davalı tarafın, ek rapor alınmadığı ve gerekçede değerlendirilmediğine, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla,
 davalı vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 14/09/2017 tarih ve 2016/47 E., 2017/182 K. Sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670521200)
 
 Tashih kararı verildiği taktirde düzeltilen hususlarla ilgili karar, mahkemede bulunan nüshalar ile verilmiş olan suretlerin altına veya bunlara eklenecek ayrı bir kağıda yazılır, imzalanır ve mühürlenir,"Hükümlerin tavzihi HMK 305. maddede; "Hüküm yeterince açık değilse veya icrasında tereddüt uyandırıyor yahut birbirine aykırı fıkralar içeriyorsa, icrası tamamlanıncaya kadar taraflardan her biri hükmün açıklanmasını veya aykırılığın giderilmesini isteyebilir."Hüküm fıkrasında taraflara tanınan haklar veya yüklenen borçlar, tavzih yolu ile sınırlandırılamaz, genişletilmez ve değiştirilemez.Hükümlerin tavzih usulü HMK 305. Maddede;
 "Tavzih, dilekçeye tarafların sayısı kadar nüsha eklenmek suretiyle hükmü veren mahkemeden istenebilir" şeklinde düzenlenmiştir.Maddelerin düzenlemesinden açıkça anlaşıldığı üzere; ilk derece mahkemesinin kararı Bölge Adliye Mahkemesi veya Yargıtay tarafından istinaf yada temyiz talebi sonucu bozularak ortadan kaldırılmadığı sürece, gerekçeli kararlardaki tashih ve tavzih taleplerinin kararın verildiği mahkemeden istenmesi gerekip, İstanbul(Kapatılan) 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin kapatılması sebebiyle, HSK kararı uyarınca ilgili mahkemenin dosyalarının devredildiği mahkemeden istenmesi gerektiğinden, maddi hata düzeltilmesi taleplerinin istinaf aşamasında nazara alınarak gerekçeden çıkarılmasına ilişkin istinaf sebebi de yerinde olmadığından reddine karar verilmiştir.1-Davalı tarafın ilk istinaf sebebi, Mahkeme kararının hüküm kısmının l. bendinde "Davacının davasının kısmen kabul, kısmen reddiyle; " ..." isimli TRT'de yayımlanmış olan dizinin, davacının ...
@@ -106,6 +124,8 @@ Ancak, mahkemece alınan bilirkişi raporlarında yukarıda açıklanan hususiye
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin tüm istinaf sebeplerinin, davalı vekilinin ise 2 ve 3 numaralı istinaf sebeplerinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince REDDİNE,2- Davalı vekilinin 1 ve 4 numaralı istinaf sebeplerinin KABULÜ ile; İstanbul (Kapatılan) 4. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 09/05/2017 tarih ve 2014/226 E. 2017/67 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/2156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/455959200)
 
 Davalı ...n.Tic.Ltd.Şti vekili istinaf nedenleri olarak, iddiayı, savunmalarını, yargılama safhasını özetledikten sonra, raporlar arasındaki çelişkinin giderilmesi için yeni bir bilirkişi heyetinden rapor alınmasının talep edildiğini, birleştirilen dava dilekçesi müvekkiline tebliğ edilmeden cevap ve dilekçe teatisi uygulanmadan yargılamaya devam edilmesinin usule aykırı olduğunu, davacının tek dava açmak yerine iki dava açıp birleştirmek sureti ile iki kez harç ve yargılama giderleri yarattığını, dava dışı ...
 
@@ -122,6 +142,8 @@ Hükme esas alınan bilirkişi raporunun dosya kapsamına uygun, yeterli ve gere
 karşı borcun kendine düşen payı kadar değil borcun tamamından sorumludur. Ancak TBK 62. maddede düzenlendiği üzere, iç ilişkide kendi payından fazlasını ödeyen kişi bu fazla ödemesi için diğer müteselsil sorumlulara karşı rücu hakkına sahiptir. Bu düzenlemeler ve her iki davalının müteselsil sorumlu olmaları nedeniyle tazminata ilişkin hükümde her bir davalı için kusura göre tazminata karar verilemeyeceğinden buna dair istinaf nedenleri de yerinde değildir. Birleşen dava yönünden dava dilekçesinin usulüne uygun tebliğ edilmemesi, dilekçe teatilerine ilişkin usulü eksiklikler istinaf nedenleri arasında sayılmışsa da, birleşen dosya davalısının davaya karşı cevap dilekçesini dosyaya ibraz etmesi, tarafların tamamının dosya hakkında bilgi sahibi olup savunmalarını yapmış bulunmaları, iddia edilen usulü eksiklikler konusunda herhangi bir hak kaybının bulunmaması ve özellikle 6100 sayılı Hukuk Muhakemeleri Kanunun 30. maddede düzenlenen usul ekonomisi kuralı gereğince dosyanın geçirmiş olduğu safahat da dikkate alındığında geriye dönük olarak eksik hususların tekrar edilmesinin sonuca etkili olmayacağı kanaatine varıldığından sırf bu konularda hükmün kaldırılmasına gerek duyulmamıştır.
 
 ## İstanbul BAM 37. HD 2018/1427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429818400)
 
 Davacı vekili hakimin reddi dilekçesinde özetle; mahkeme heyetinin bilirkişi incelemesi konusunda verdiği, 26.04.2018 ve 23.05.2018 tarihli iki kararı HMK nın 266 maddesi ile 6754 sayılı bilirkişilik kanununun maddeleri hükümlerine aykırı olduğunu, özelikle de 19.06.2017 tarihli ara kararı gereği hesap bilirkişisi olarak atamak sureti ile görev sınırı belirlenmiş bulunan ...'nin raporunda verilen görev dışına çıkılarak HMK nın 266.maddesi ile bilirkişilik kanununun 3/2 ve 3/4 sayılı emredici maddeleri hükümlerine aykırı şekilde hukuki görüş ve değerlendirmelere yer vermiş olmasına rağmen, yasal gerçeklikten yoksun ... imzalı raporunda değerlendirilmesi sureti ile nedeni de yazılmaksızın davalı taraf istemi gibi davalı şirket defterleri üzerinde bilirkişi incelemesi yapılmasına ilişkin 26.04.2018 tarihli ara kararı davanın gereksiz yere uzatılması sonucunu doğurmakla, mahkeme heyetinin bu davada tarafsız davranmadığı yolundaki kaygılarını kuvvetlendirdiği gerekçesi ile İstanbul 12.
 

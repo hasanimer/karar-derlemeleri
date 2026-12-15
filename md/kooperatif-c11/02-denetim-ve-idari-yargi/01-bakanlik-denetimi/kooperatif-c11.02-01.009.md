@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2023/373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881549600)
+
 Bu durumda, kooperatif ortaklığına alındıktan sonra davalı birleşen davacıdan üyelik aidatı istenmesi mümkün değil ise de kooperatifin amacına ulaşıncaya kadar yapılan genel yönetim ve altyapı giderlerinden davalı birleşen davacı ortağın sorumluluğu devam edeceğinden kooperatif tarafından icra takibine konu edilen alacak kalemlerinin bu nitelikte olup olmadığı üzerinde durularak sonucuna göre davalı birleşen davacının sorumluluğunun da bu çerçevede belirlenmesi gerekir. Aksi halde ise yani davalı birleşen davacının, kooperatife normal statülü ortak olduğunun tespiti durumunda üyelik aidat yükümlülüğü devam eder. Bu durumda, mahkemece, kooperatif konusunda uzman yeni bir bilirkişi ya da kurulu aracılığıyla kooperatif defter, kayıt ve belgeleri, genel kurul tutanakları, gerekirse Sanayi ve Ticaret Bakanlığı ya da Çevre Şehircilik İl Müdürlüğünden celbedilecek kooperatife ait tüm kayıtlar üzerinde inceleme yaptırılıp ayrıntılı, gerekçeli ve denetime elverişli bilirkişi raporu alınmak suretiyle belirtilen hususların açıklığa kavuşturulmasından sonra sonucuna göre karar verilmesi gerekirken eksik inceleme ile karar verilmesi doğru olmamıştır.
 Açıklanan sebeplerle, ilk derece mahkemesince verilen karar doğru olmadığından davalı birleşen davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin asıl ve birleşen davaya yönelik kararının kaldırılmasına dair aşağıdaki hüküm kurulmuştur.
 
@@ -30,6 +32,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı birleşen dava
 …
 
 ## İstanbul BAM 17. HD 2022/1494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839910800)
 
 Ayrı ayrı yapılan oylama sonucunda yönetim kurulu 19 ret oyuna karşılık 92 kabul oyu ve oy çokluğu ile ibra edildi. Denetim kurulu 18 ret oyuna karşılık 82 kabul oyu ve oy çokluğu ile ibra edildi. Yönetim ve denetim kurulu üyeleri kendi ibralarında oy kullanmadılar.
 Madde 8 - Site işletme kooperatifi ana sözleşmemizin gayrimenkul işletme kooperatifi ana sözleşmesi ile değiştirilmesi ve kooperatif unvanının da Sınırlı Sorumlu İstanbul Nakliyat Anbarları Gayrimenkul İşletme Kooperatifi olmasına yönelik bilgi verilmesi ve karar alınması maddesinde kooperatif başkanı mevcut site işletme kooperatifinin daha evvel ortaklara işyeri yapmak amacı ile kurulan toplu işyeri yapı kooperatifinin tür değiştirmesi sonucu oluştuğunu, amacının sitenin hizmetlerinin görülmesi olduğunu, ana sözleşmenin 10. maddesinde kooperatifin ortağı olmak için site içinde işyeri sahibi olma şartının bulunduğunu, bu nedenle işyerini satan ortakların ortaklık şartlarını kaybetmiş olacaklarından mağduriyetlerinin söz konusu olduğunu, ayrıca mevcut site isletme kooperatifi ana sözleşmesinde her ortağın en az iki pay alması gerektiği hükmünün yer aldığını, bu şartın mümkün olmadığını, bu nedenlerle site işletme kooperatifinin yapılan kat karşılığı işlerine uygun düşmediğini, bu konunun Bakanlık nezdinde araştırıldığını ve en uygun kooperatif türünün gayrimenkul işletme kooperatifi olduğunun tespit edildiğini, kooperatifin elindeki mevcut arsaların ortaklar yararına ancak bu statü
@@ -45,6 +49,8 @@ A.Ş'den almış olduğu 500.000,00 USD'nin Türk Lirasına çevrilmeyen 413.966
 
 ## İstanbul BAM 17. HD 2022/1460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840775100)
+
 Ayrıca Mahkemenin gerekçeli kararında bu husus tartışılıp değerlendirilmemiştir. Oysa ki bu husus açıklığa kavuşturulmadan ve buna yönelik itirazlar giderilmeden karar verilmesi mümkün değildir. Şöyle ki, ibra, kooperatifin gerçek durumunu yansıtması gerekir. Bilanço ve gelir gider tablosu tüm ayrıntıları ile açıklanıp irdelenmişse, genel kurulca verilen ibra kararı, gerçek anlamda borçtan kurtarma ve aklama niteliğini taşır. Belirtildiği üzere ibra, yönetim kurulu üyelerinin şirkete veya kooperatife karşı sorumluluğunu ortadan kaldıran menfi bir borç ikrarıdır.
 
 O halde davalı yönetim kurulu üyelerinin, hukuken geçerli bir şekilde ibra edilip edilmediği ve ibra sebebiyle yönetim kurulu üyelerinin sorumluluktan kurtulup kurtulmadıklarının araştırılması, bu hususta bilanço, gelir-gider cetvelleri, mizanlar, karar defteri de dahil tüm kooperatif kayıt, defter ve belgeleri ile genel kurul ve yönetim kurulu kararları (dosya kapsamında bulunmayan belgelerin gerekirse tarafların beyanına başvurularak getirtilmesi), Sanayi ve Ticaret Bakanlığı ya da Çevre Şehircilik İl Müdürlüğünde belirlenen döneme ilişkin bulunan kooperatife ait tüm kayıtlar ile tarafların gösterdiği diğer deliller de celbedilmek suretiyle incelenerek ayrıntılı, gerekçeli ve denetime elverişli bilirkişi raporu alınmak suretiyle sonucuna göre karar verilmesi gerekirken davalıların ibra edildikleri savunması üzerinde yeterince durulmadan ve bu husus tereddüte yer bırakmayacak şekilde açıklığa kavuşturulmadan karar verilmesi doğru olmamıştır.Somut olayda, Maltepe Sosyal Güvenlik Merkezi tarafından, denetim raporuna istinaden 2012/12 dönemine kayıt ve belgelerin ibraz edilmemesi nedeniyle 11.286,00 TL, 2010/01-2012/12 dönemleri arası sigortalı ... ve ...'nın aylık prim hizmet
@@ -57,6 +63,8 @@ Bunun için de kooperatifin tüm defter kayıt ve belgeleri ile varsa hesabı bu
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalılar vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 2015/73 Esas, 2019/132 Karar 20/02/2019 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/1191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785959400)
 
 Davalı ... vekilinin cevap dilekçesinde özetle; davanın hukuki dayanaktan yoksun olduğunu, Çevre ve Şehircilik Bakanlığının müfettişlerince yapılan incelemeyle 28.05.2012 tarihinde düzenlenen rapor da yer alan konu 10.07.2017 tarihinde yapılan olağanüstü genel kurulda gündemin 2. maddesinde görüşüldüğü ve oylama ile kabul edildiği, 01.01.2011- 31.12.2011 tarihleri arasında 2011 yılı yönetim kurulu çalışma raporlarının oy çokluğu ile ibra edildiğini, 30.06.2013 tarihinde 2012 yılı olağan genel kurul toplantısının yapıldığını, Çevre ve Şehircilik Bakanlığı müfettişlerinin raporlarının okunduğunu, bu rapor okunduktan sonra konunun 100 kabul oyu ile kabul edildiğini, konunun genel kurulda sonuçlandırılmasına rağmen müvekkilinin yönetim kurulu başkanlığını bırakması sonrasında 3 yıl geçtikten sonra bu yanlışların giderilmesi için Çevre ve Şehircilik Bakanlığı Teftiş kuruluna başvuru yapıldığını, Teftiş Kurulu Başkanlığının incelemesiyle herhangi bir usulsüzlük tespit edilmediğinin bildirildiği, bu yazının yok sayılarak davanın açıldığını, davacı kooperatifin temsilcilerinin art niyetli olduklarını, dava dışı ...
 
@@ -96,6 +104,8 @@ Davacıların istinaf taleplerinin KABULÜ ile Konya Asliye .. Ticaret Mahkemesi
 
 ## İstanbul BAM 17. HD 2021/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716983400)
+
 Dava, kooperatif genel kurulunda alınan kararların iptali istemine ilişkindir.
 
 …
@@ -110,6 +120,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacılar vekilinin i
 
 ## İzmir BAM 11. HD 2021/1504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707269300)
+
 Asıl ve birleşen dosyada, davalı şirketin ortakları olan davacılar tarafından mutlak butlan veya iptali talep edilen kararlardan 3 numaralı gündem maddesinde, alınan yönetim kurulu faaliyet raporunun kabulü, 4 numaralı gündem maddesinde alınan denetçi raporunun okunması ve müzakeresi hakkındaki gündem maddesinin görüşülmesine yer olmadığı ve 5 numaralı gündem maddesinde alınan bilanço ve gelir tablosunun kabulüne dair kararlar bakımından, davalı şirkete denetçi atanması ve denetçi raporunun okunması gerektiği ve bu konudaki eksiklik nedeniyle genel kurulda alınan söz konusu kararların mutlak butlanla sakat olduğu ileri sürülmektedir.6455 sayılı Gümrük Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun, 11 Nisan 2013 tarihli ve 28615 sayılı Resmi Gazete ‘de yayımlanarak yürürlüğe girmiş olup, 80.maddesinde "6102 sayılı Kanunun 397 nci maddesine ekleneneklenen TIK m. 397/5 hükmünde; “Dördüncü fikra kapsamı dışında kalan anonim şirketler ile 4572 sayılı Kanun kupsamındaki kooperatifler ve bunların bağımsız denetime tabi olmayan üst kuruluşları bu fikra hükümlerine göre denetlenir.
 Denetime ilişkin usul ve esaslar ile hu fikra uyarınca denetim yapacak denetçilerin niteliklerine, uyacakları etik ilkelere, görev ve yetkilerine, seçilmelerine, görevden alınmalarına veya ayrılmalarına; denetimin ve denetim raporlarının içeriğine ve raporun genel kurula sunulmasına ilişkin hususlar Gümrük ve Ticaret Bakanlığınca hazırlanan ve Bakanlar Kurulunca çıkarılacak yönetmelikle düzenlenir. " ve yine 6455 sayılı Kanun ile eklenen aynı maddenin 6.fıkrasında " TTK m. 397/5 hükmüne göre denetim yaptırmayan şirketlerin finansal tabloları ile yönelim kurulu faaliyet raporlarının düzenlenmemiş hükmünde olduğu " düzenlemesine yer verilmiştir.
 6455 sayılı kanun ile yapılan düzenlemelere göre, TTK'nın 398. maddesi uyarınca bağmsız denetim esaslarma göre denetime tabi olacak şirketlerin Bakanlar Kurulu Kararı ile belirlenmesi sistemi getirilmiş olup, davaya konu olağan genel kurulun ait olduğu 2013 yılı için geçerli olmak Üzere Bakanlar Kurulu tarafından alınmış olan Bağımsız Denetime Tabi Olacak Şirketlerin Belirlenmesine Dair Kararda " a) Aktif toplamı yüz elli milyon ve üstü Türk Lirası. b) Yıllık net satış hâsılatı iki yüz milyon ve üstü Türk Lirası. c) Çalışan sayısı beş yüz ve üstü. " şeklinde açıklanan kriterlerinden en az ikisini sağlayan şirketler TTK . 398.maddesi uyarınca bağımsız denetime tabidir. " düzenlenmiştir. Bilirkişi heyetince, bu kriterlerin yerine getirildiğine ilişkin dosyada veri ve tespitin mevcut olmadığı belirtilmiştir. Bu durumda, Bakanlar Kurulu Kararında belirtilen kriterlere göre bağımsız denetim kapsamında olmayan anonim şirketlerin, TTK m.
@@ -121,6 +133,8 @@ Denetime ilişkin usul ve esaslar ile hu fikra uyarınca denetim yapacak denetç
 Birleşen dosya davacısı .... ile esas ve birleşen dosyada davalı .... vekili istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696771900)
 
 Dava; davalı kooperatifin 11/06/2017 tarihli olağan genel kurul toplantısında alınan (6) nolu kararın mutlak butlanla batıl olduğunun tespiti veya iptali istemine ilişkindir.
 
@@ -141,6 +155,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf b
 
 ## İstanbul BAM 45. HD 2021/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671733200)
+
 Çevre ve Şehircilik Bakanlığı Rehberlik ve Teftiş Başkanlığı tarafından 07/ 11/ 2016 tarihli Bakırköy Cumhuriyet Başsavcılığı Memur Suçları Soruşturma Bürosuna gönderilen yazı cevabında davalı kooperatifin 03.04.2016 tarihli olağan genel kurul toplantısında divan üyeleri ve bakanlık temsilcilerinin görevlerini kötüye kullandıkları iddiasının incelenmesi neticesinde bakanlık başmüfettişi tarafından düzenlenen 23.08.2016 tarihli ve 16 /16-3 sayılı inceleme raporu ve ekleri ile söz konusu rapora dayalı olarak bakanlık makamından alınan olurun örneği Cumhuriyet Başsavcılığı'na gönderildiği belirtilmektedir. Bakırköy 3.
 Asliye Ticaret Mahkemesi'nin 2016/424 Esas sayılı dava dosyasında, davalı kooperatifin 03.04.2016 tarihli genel kurulunda toplantı ve karar nisabı sağlanmadığı ileri sürülerek genel kurulun mutlak butlanla Batılı olduğunun tespiti ile iptali, bir seçimli olağanüstü genel kurulun toplanabilmesi için çağrı heyeti oluşturulmasının talep ve dava edildiği, anılan iş bu dava dosyasının bekletici mesele yapıldığı, mahkemece 2017/42 karar sayılı ilamı ile genel kurul toplantısında 3,4,5,6 ve 7 nolu gündem maddeleri ile alınan kararların Batıl olmadığından iptal talebinin reddine, 8 nolu gündem maddesinin batı olduğunun tespiti, davacıların TTK 'nun 410/ 2 maddesi uyarınca davalı kooperatifi genel kurula çağrı için izin verilmesi talebinin şartları oluşmadığından reddine, davalı kooperatifin 03.04.2016 tarihli genel kurulunda yönetim kurulu asil ve 7 yedek üye seçimi ile denetim kurulu asil üyenin seçime ilişkin 8 nolu gündem maddesi ile ilgili alınan kararlarının yürütülmesinin 1163 sayılı Kooperatif Kanununun 98. maddesi yollaması ile 6102 sayılı TTK'nun 449 maddesi uyarınca geri bırakılmasına karar verilmiş, İstanbul Bölge Adliye Mahkemesi 17.
 
@@ -152,6 +168,8 @@ Hukuk Dairesi'nce yapılan istinaf incelemesi sonucunda davalı kooperatifin 03.
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE, 2-Bakırköy 2. Asliye Ticaret Mahkemesi'nin, 2016/442 Esas, 2018/416 KArar ve 25/04/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641007700)
 
 Mutlak butlanla batıl kararlar yönünden ise, kararların yokluğunun tespiti davası, bir aylık süreye tabi olmaksızın ve toplantıya katılıp muhalif kalınarak muhalefet şerhinin tutanağa geçirtilmesi şartı aranmaksızın, ortaklar tarafından açılabilir. Davalı kooperatifin 28/05/2017 tarihli 2016 yılı hesap dönemine ilişkin olağan genel kurul toplantısının Çevre ve Şehircilik Bakanlığı temsilcileri ... gözetiminde başlatıldığı, toplantı tutanağına ve ekinde yer alan hazirun cetveline göre ortak sayısının 2752 olduğu, genel kurul toplantısının ortaklara taahhütlü mektupla tebliğ edildiği, hazirun cetveline göre toplantıya 447 ortağın asaleten katıldığı, 330 ortağın vekaleten temsil edildiği, toplantıya katılan ortak sayısının 777 olduğu, toplantı için gerekli çoğunluğun sağlandığı anlaşılmıştır. Dava konusu iptali talep edilen 12. gündem maddesinde; "... tarafından verilen önergeyle genel kurulda nisap için yeterli çoğunluğun olmadığı belirtildi. Divan başkanı tarafından sayım yaptırıldı. Nisabın yeterli olduğu görüldü.
 (ek4)""İbra edilmeyen eski yöntemi kurulu ve denetim kurulu hakkında hesap tetkik komisyonu kurulmasının görüşülmesi ve karar alınması" maddesine göre 30/10/2016 tarihli olağan genel kurul toplantısında ibra edilmeyen yönetim kurulunun, ibra edilmedikleri dönemi ve 2016 yılında ibra edilmeyen yönetimin görevde bulunduğu Ocak 2016-Ekim 2016 dönemi ve gerekli görüldüğü takdirde yasaların izin verdiği, geriye dönük dönemlerinde faaliyetlerinin incelenmesi için 3 asil, 3 yedek olmak üzere 6 kişilik hesap tetkik komisyonu oluşturulmasını, hesap tetkik komisyonu üyelerinin ...

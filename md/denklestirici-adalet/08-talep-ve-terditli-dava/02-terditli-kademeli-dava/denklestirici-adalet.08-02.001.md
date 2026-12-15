@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520395500)
+
 Davalı arsa sahibi savunmada bulunmamıştır.
 
 …
@@ -47,6 +49,8 @@ O hâlde mahkemece, denkleştirici adalet ilkesi gereğince davacı tarafça öd
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3’üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520363200)
 
 Davacı, 24.06.1985 tarihli tapu tahsis belgesi ile kendisine tapuda Hazine adına kayıtlı 221 pafta, 1212 ada, 5 parsel sayılı taşınmazdan 390 m2 yer tahsis edildiğini, daha sonra gecekondusunun bulunduğu alanda imar ıslah planı yapıldığını ancak tahsis bedelini ödemesine rağmen taşınmazın adına tescilinin yapılmadığını belirterek davalı Hazine adına olan tapu kaydının iptali adına tesciline, uygun görülmediği takdirde “davalı hesabına yatırılan bedelin günümüz rayiç bedeline uyarlanarak tespitine, tespit edilen miktarın ödeme tarihinden itibaren yasal faizi ile birlikte tahsiline” karar verilmesini istemiştir.
 
@@ -92,6 +96,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/3845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989455200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin “Toskana Vadisi 3. Faz” projesi kapsamında, davalı Arıkan Yapı Sanayi ve Gayrimenkul Geliştirme A.Ş. ile yaptığı 19.06.2015 tarihli taşınmaz satış vaadi sözleşmesiyle bir adet villa satın aldığını ve sözleşmeden kaynaklanan tüm yükümlülüklerini yerine getirdiğini, villa fiilen teslim edilmesine rağmen tapusunun henüz devredilmediğini, söz konusu projenin davalı şirketlerin iş birliği ile yapıldığını, davalılar arasında adi ortaklık ilişkisi bulunduğunu, villanın tapuda davalı ... Libadiye Gayrimenkul Geliştirme A.Ş. adına kayıtlı olduğunu ileri sürerek, bağımsız bölümün tapu kaydının iptali ile müvekkili adına tescline, bu talebin kabul görmemesi halinde, denkleştirici adelet ilkesi gereğince güncellenmiş değeri tespit edilerek davalılardan müştereken ve müteselsiline tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -107,6 +113,8 @@ Davalı Arıkan Yapı Sanayi ve Gayrimenkul Geliştirme A.Ş. vekili cevap dilek
 İlk Derece Mahkemesi kararının re’sen BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/1864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898715800)
 
 Davacı vekili dava dilekçesinde; müvekillerinden ...'in, dava konusu 965 ada, 4 parsel sayılı taşınmazın 11/2560 hissesini üçüncü şahıstan 03.01.1973 tarihinde satın aldığını, 1982 yılında parselasyon haritasına göre kendisine isabet eden yerde 1 bodrum +zemin kattan ibaret betonarme karkas bir ev inşa ettirdiğini, ardından yurt dışına çıkması gereken davacının, nakit para ve malzemeleri bırakarak bakiye kalan işlerini takip etmesini davalıdan istediğini; davalının, davacı yurt dışında iken muvafakatini almadan binasına taşınarak ailesiyle birlikte oturduğunu, davacının, yurda döndüğünde durumu öğrendiğini, davalının işgal ettiği yapının zemini 170 m2 olmak üzere 2853 ada 2 parsel sayılı taşınmaz olarak davacı adına ifrazlı olarak tahsis edildiğini, bunun üzerine davacının diğer davacı ... ile Kat Karşılığı İnşaat Sözleşmesi imzalayarak anılan taşınmazın 1/2 payını davacı müteahhit ...'e tapudan devir ettiğini, ancak işgalci durumundaki davalının taşınmazı tahliye etmediğinden yeniden inşa çalışması yapılamadığını beyanla dava konusu 2853 ada, 2 parsel sayılı taşınmaza elatmanın önlenmesi, taşınmazın boş olarak davacılara teslimine, fazlaya dair kısmını ayrıca talep ve dava
 haklarını saklı kalmak üzere 5 yıllık zamanaşımı süresiyle bağlı kalarak şimdilik 5.000,00 TL ecrimisilin faiziyle birlikte davalıdan tahsili ile davacılara verilmesini talep etmiştir.
@@ -125,6 +133,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 7. HD 2023/273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896475400)
+
 Davalılar ..., ..., ... ve ... vekili cevap dilekçesinde; davacının dayandığı 07.05.1984 tarihli "anlaşma" başlıklı belgenin taşınmazın devrini sağlayan bir belge olmadığını, murisin hissesini icara verdiğini, belgenin muris tarafından düzenlenmediğini, bedelin de ödenmediğini belirterek davanın reddini savunmuştur.
 
 …
@@ -136,6 +146,8 @@ Terditli olarak talep edilen adi yazılı sözleşme gereği yapılan ödeme ned
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2021/5193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684271800)
 
 Davalı vekili; dairenin satışı konusunda anlaşma yapılıp bedelin ödendiğini, bu sebeple davanın reddi gerektiğini bildirerek, davanın reddini savunmuştur.
 
@@ -151,6 +163,8 @@ SONUÇ: Yukarıda (2) ve (3) nolu bentte açıklanan sebeplerle davacı vekilini
 
 ## Yargıtay 7. HD 2021/3532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724638800)
+
 6.1. Asıl dava; harici satışa dayalı tapu iptali ve tescil, birleştirilen dava; harici satışa dayalı tapu iptali ve tescil, olmadığı takdirde Borçlar Kanunu 49. ve devamı maddeleri gereğince zararın tahsili, bu talebin de kabul edilmemesi halinde sebepsiz zenginleşme hükümleri çerçevesinde sözleşme ile ödenen bedelin denkleştirici adalet ilkesine göre davalıdan tahsili, olmadığı takdirde menfi zararın tazmini talebine ilişkindir.
 
 …
@@ -158,6 +172,8 @@ SONUÇ: Yukarıda (2) ve (3) nolu bentte açıklanan sebeplerle davacı vekilini
 SONUÇ: Yukarıda 6.3 ve devamı bentlerde açıklanan nedenlerle davacılar vekilinin temyiz isteminin kabulü ile 6100 sayılı HMK'nın 373/2. maddesi uyarınca bölge adliye mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 14. HD 2019/4376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519628000)
 
 Dava, tapu iptali ve tescil, ikinci kademe tazminat istemine ilişkindir.
 
@@ -177,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 8. HD 2018/8473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414348400)
+
 Davacı vekili, dava konusu ...Parsel sayılı 2500 m2 lik taşınmazın 600 m2’lik kısmının zilyetliğinin ve tasarruf hakkının davalı ... tarafından 19.01.1998 tarihinde 1.500,00 TL bedelle davacıya devredildiğini, davacının bu devirden sonra Belediyeye müracaat ederek söz konusu hissenin kendi adına zilyetlik kaydını yaptırdığını, ... Belediyesi'nde 6291 nolu dosya oluşturularak 17.12.1999 tarihinde 366 m2 arsanın mal bedeli olarak toplam 1.098,00 TL’yi taksitler halinde ödemesinin kararlaştırıldığını, bu taksitlerin ... Şubesi'ndeki ...
 
 …
@@ -195,6 +213,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulüyle hükmün 6100 sayıl
 
 ## Yargıtay 14. HD 2015/10799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179128400)
+
 Davacı 10 ada, 5 parsel sayılı taşınmazın 660 metrekaresini daha önce paydaş .....'den haricen satın alan ...'den bedeli karşılığında haricen satın aldığını, taşınmazın imar uygulamasıyla 207 ada, 6 parsel olarak davalı adına tescil edildiğini ileri sürerek tapunun iptaliyle adına tesciline, mümkün olmadığı takdirde taşınmaz üzerindeki yapı ve ağaçların bedelini, yine satış bedeli olarak ödenen 50.000,00 TL'nin, denkleştirici adalet kuralına göre güncellenerek, dava tarihinden itibaren işleyecek yasal faiziyle davalı ...'den tahsiline karar verilmesini istemiştir.
 
 Davalılar ..., ...davanın reddini savunmuşlar, diğer davalılar davaya cevap vermemişlerdir.
@@ -210,6 +230,8 @@ Ancak davacı ikinci kademede tapu iptali ve tescil, mümkün olmadığı takdir
 SONUÇ: Yukarıda yazılı nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2011/3783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530189800)
 
 Davacı vekili, dava konusu 147 ada 3 parselin 5.5.1997 tarihli haricen düzenlenen senetle vekil edeni tarafından ...'tan satın alınarak üzerindeki binanın inşa edildiğini, davalılardan Enver tarafından vekil edenine devredilmesi gerekirken kötüniyetli olarak tapuda diğer davalı ...'a satıldığını açıklayarak 147 ada 3 parsele ait tapu kaydının iptali ile vekil edeni adına tesciline, tescili mümkün olmazsa fazlaya ilişkin hakları saklı kalmak üzere satış bedelinin güncelleştirilerek şimdilik 25.000 TL.nin davalılardan yasal faizi ile tahsiline karar verilmesini istemiş, bedele ilişkin isteğini 29.4.2010 tarihinde harcını da yatırarak 33.080 TL'ye yükseltmiştir.
 
@@ -243,6 +265,8 @@ Buna göre, Mahkemece hükme esas alınan bilirkişi heyet raporu terditli hesap
 Ankara 11. Asliye Ticaret Mahkemesi'nin 28/12/2022 tarih ve 2018/465 Esas 2022/1035 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2024/851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049706400)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; ''.. Davanın zamanaşımı nedeniyle reddine,'' karar verilmiştir.Davacı vekili davalının yasal süresi içerisinde cevap dilekçesi vermediğini, zamanaşımı definin yerinde olmadığını belirterek ilk derece mahkemesi kararının kaldırılmasını talep ve istinaf etmiştir.
 

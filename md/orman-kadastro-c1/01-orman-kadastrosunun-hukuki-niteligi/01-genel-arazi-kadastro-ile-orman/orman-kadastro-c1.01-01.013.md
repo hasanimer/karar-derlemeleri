@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2008/5268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16745100)
+
 Kural olarak orman kadastrosunun kesinleştiği hallerde, bir yerin orman sayılıp sayılmadığı, kesinleşmiş orman kadastrosuna ilişkin tutanak ve haritalarının uygulanması suretiyle belirlenir. Ancak, 3116 Sayılı Yasa hükümlerine göre yapılan orman kadastrosu ile sadece devlet ormanları sınırlandırıldığından, dava konusu taşınmazın bulunduğu yerde 1942 yılında yapılan bu çalışmaya ilişkin tutanak ve haritalar, çekişmeli taşınmazın 4785 sayılı yasa hükümlerine göre devletleştirilen yerlerden olup olmadığını belirlemede yetersiz kalır. Her ne kadar yetersiz uygulama sonucu çekişmeli taşınmazın kesinleşen orman kadastrosunda orman sınırları dışında bırakıldığı bildirilmişse de, çekişmeli taşınmazın genel arazi kadastrosu sırasında paftasına Devlet Çam Ormanı nitelemesiyle tesbit harici bırakıldığı anlaşılmakla, çekişmeli taşınmazın devletleştirilen ormanı alanı sayılan bir yer olduğunun kabulü gerekir.
 Devlet ormanı olduğu halde 1993 yılında orman sınırları dışında bırakılan bir taşınmazın, herhangi bir nedenle sınırlama dışı kalmış orman olması nedeniyle 18.11.2003 tarihinde yürürlüğe giren 4999 sayılı yasa ile değişik 6831 Sayılı Yasanın 7 ve devamı maddeleri gereğince yapılacak yeni bir çalışmayla orman olarak sınırlandırılması olanağı bulunduğu gibi, aslında orman sayılan yerlerden olmasına rağmen orman sınırları dışında bırakılan bir yer kazandırıcı zamanaşımı yoluyla da kazanılamaz.
 
@@ -30,6 +32,8 @@ Devlet ormanı olduğu halde 1993 yılında orman sınırları dışında bırak
 SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetimi ve Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/5030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902204200)
 
 Davacı ... Yönetimi, 10.11.1976 havale tarihli dava dilekçesinde davalılar adına, ... Köyü, Ziyaret yanı mevkiinde bulunan, tapunun Mart 1325 tarih 120 numarasında kayıtlı taşınmazın orman sayılan yerlerden olduğunu, tapunun gerçek yüzölçümünün 919 m2 ve yol, ..., ... sınırlarıyla değişik nitelikte olduğunu, Küre Asliye Hukuk Mahkemesinin 1971/216-1974/45 sayılı yüzölçümünün artırılması davasında, yüzölçümü düzeltilerek 26560 m2'ye çıkartıldığını, Mart 1325 tarihli ve 120 numaralı eski tapu kaydının, 1945 yılında yürürlüğe giren 4785 Sayılı Yasaya göre devletleştirildiğinden hukuki değerini yitirdiğini, 5658 Sayılı Yasaya göre de iadeye tabi yerlerden olmadığını ileri sürerek tapu kaydının iptali ile orman niteliği ile Hazine adına tescilini istemiştir.
 
@@ -41,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itiraz
 
 ## Yargıtay 20. HD 2008/4450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16743600)
+
 3402 Sayılı Kadastro Yasası hükümlerine göre yapılan orman kadastrosu;
 3402 Sayılı Yasanın 4/3. maddesi 5304 Sayılı Yasa ile değiştirilmeden önce bu madde hükümlerine göre yapılan orman kadastrosunda, kadastro çalışma alanı sınırlarında orman bulunduğu takdirde; durum çalışmaya başlamadan iki ay önce Orman Genel Müdürlüğüne bildirilmekte ve Orman Genel Müdürlüğü tarafından bu yerde bulunan ormanların sınırlaması ve orman sınırı dışına çıkarma işlemleri 6831 Sayılı Orman Yasası hükümlerine göre orman kadastro komisyonlarınca tesbit ve haritasına işaretlenerek tutanaklarıyla birlikte kadastro ekiplerine teslim edilmekte ve bu yerlerin ölçü ve harita işlemleri orman kadastro komisyonunun düzenlediği harita ve tutanaklar esas alınarak kadastro ekiplerince ikmal edilmekte, eğer iki ay içinde orman kadastro komisyonları orman sınırını belirlemezse, kadastro alanı sınırları arazi kadastro ekipleri tarafından belirlenerek, çalışmalar yürütülmekte ve arazi kadastro ekiplerince bu şekilde tesbit ve ilan edilen yerlerde orman kadastro işlemleri de ikmal edilmiş sayılmakta ve yasanın 9. maddesine göre yapılan itirazlar aynı yasanın 10. maddesi hükmüne göre komisyonlar tarafından incelendikten sonra ister orman kadastro komisyonları tarafından, isterse arazi
 kadastro ekipleri tarafından belirlenen orman parsellerine ait tesbit tutanakları ile aynı çalışma alanında bulunan diğer taşınmazların kadastro tutanaklarına göre yapılan tesbitlere dayanılarak, düzenlenen askı cetvelleri ile pafta örnekleri 30 gün süre ile ilan edilmekte ve askı ilan süresi içinde itiraz edilmeyen tesbit tutanakları kesinleştirilerek aynı Yasanın 12. maddesi gereğince tapuya tescil edilmekte, askı ilan süresi içinde kadastro mahkemelerinde dava açılan parsellerle ilgili uyuşmazlıklar 3402 Sayılı Yasanın 25, 26, 27, 28, 29 ve 30. madde hükümlerine göre karara bağlanmakta, daha önce orman kadastrosu kesinleşmiş yerlerde bu sınırlara aynen uyularak bu ormanlar hakkında aynı Yasanın 22/4. maddesi hükmü uyarınca işlem yapılmakta idi. Ancak, 22.02.2005 gün ve 5304 Sayılı Yasa ile 3402 Sayılı Yasanın 4/3. maddesi değiştirilmiş ve "çalışma alanında orman bulunması ve 6831 Sayılı Orman Kanununa göre orman kadastrosuna başlanılmamış olması halinde, orman kadastrosu ve bu ormanların içinde ve bitişiğinde her çeşit taşınmaz malların ormanlarla müşterek sınırlarının tayini ve tesbiti kadastro ekibi tarafından yapılır.
@@ -51,6 +57,8 @@ Ancak, bu çalışmalarda kadastro ekibine, Orman Genel Müdürlüğü taşra te
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetimi ve davalı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/15869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902549500)
 
 Davacı ... 23.08.2002 tarihli dilekçesiyle, ... Köyü ...
 
@@ -65,6 +73,8 @@ Yine yukarıda açıklanan nedenler Hazinenin temyiz itirazlarının kabulü ile
 
 ## Yargıtay 20. HD 2007/12513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904452800)
+
 Davacı ..., 05.04.2004 tarihli dava dilekçesinde sınırlarını bildirdiği, ...Mahallesinde bulunan 8000 m2 yüzölçümündeki taşınmazın, 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. maddesi hükmüne göre Hazine adına orman sınırları dışına çıkarıldığını, tapuda kayıtlı olmadığından kazandırıcı zamanaşımı zilyetliği nedeniyle adına tapuya tescilini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı gerçek kişi vekili tarafından temyiz edilmiştir.
 
 …
@@ -76,6 +86,8 @@ Davacı ..., 05.04.2004 tarihli dava dilekçesinde sınırlarını bildirdiği, 
 Açıklanan hususlar gözetilerek davanın reddine karar verilmesinde isabetsizlik bulunmadığından davacı gerçek kişinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2007/11477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914332700)
 
 Davacı gerçek kişiler 19.12.2003 tarihli dilekçeleriyle, ... Köyünde bulunan dava dışı 321 sayılı parselin Güneyindeki 10656.49 m2 yüzölçümündeki taşınmazın 1956 yılı arazi kadastrosunda orman kadastrosu sınırları dışında bırakıldığını, murisleri ... tarafından imar ihya edildiğini, ... ağaçlarını diktiği, tahıl ekerek zilyet ettiklerini, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adlarına tescilini, davalı Hazine ise davanın reddi ile taşınmazın Hazine adına tescilini istemiştir. Mahkemece davanın kabulü ile ... köyünde yer alan 30.01.2006 tarihli ... bilirkişi krokisinde (A) ile gösterilen 9450 m2 yüzölçümündeki taşınmazın ... ... alanı niteliğiyle, ...
 
@@ -94,6 +106,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Hazinenin temyiz itirazlarının kabul�
 
 ## Yargıtay 20. HD 2007/9645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899102100)
+
 Davacı Hazine, 11.10.2004 tarihli dava dilekçesiyle ... Köyü (Mahallesi) 9285 ada 7 sayılı parselin 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisindeyken, 1988 yılında yapılan ve kesinleşen 3302 Sayılı Yasanın 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartıldığını, taşınmazın kesinleşen orman sınırları içinde olduğu göz önünde bulundurulmadan, 1970 yılında yapılan genel kadastro tapulama dışı bırakılmış alanların 2981 Sayılı Yasa hükümlerine göre ifrazıyla gerçek kişi adına tapu kaydı oluşturulduğunu, satış ile davalı gerçek kişiye geçtiği, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki davalı adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir.
 
 …
@@ -107,6 +121,8 @@ kamu hizmetinin yerine getirilmesi için 2924 Sayılı Yasa gereği Orman Bakanl
 
 ## Yargıtay 20. HD 2007/9186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909161300)
+
 O halde; mahkemece öncelikle, yörede yapılan orman kadastro çalışmasına ilişkin orijinalinden çıkartılmış orman tahdit noktalarının okunaklı olduğu renkli orman tahdit haritası ile çekişmeli taşınmazın bulunduğu yere ilişkin en eski tarihli ve 1980'li yıllara ilişkin memleket haritaları ile bunların düzenlenmesine esas alınan hava fotoğrafları dosyaya getirtilerek önceki bilirkişiler dışında serbest orman mühendisleri arasından seçilecek bir uzman orman mühendisi ve bir harita mühendisinden oluşturulacak bilirkişi kurulu aracılığıyla yeniden yapılacak keşifte;
 6831 Sayılı Yasaya göre orman kadastrosu ve 2/B madde uygulama yönetmeliğinin 54. maddesi uyarınca hazırlanan Orman Kadastro Teknik İzahnamesinin 49. maddesinde yazılı “orman sınır noktası ve hatların arza uygulanmasında tutanaklardan, orman kadastro haritalarından, hava fotoğraflarından, varsa ölçü karnelerinden nirengi, poligon, röper noktalarından yararlanılır” hükmü gereğince kesinleşen orman tahdit haritası, tutanakları ve kadastro paftası açı ve mesafeler gözönüne alınarak sağlıklı biçimde zemine uygulanıp, zeminde bulunacak orman sınır noktasından hareketle tutanaklarda yazılı açı ve mesafeler okunarak ve ölçülerek en az ada bazında çekişmeli taşınmazın bulunduğu yerdeki orman sınır noktaları birer birer zeminde bulunmalı ve yeri işaretlenmeli; orman sınır noktalarının bazılarının zeminde bulunamaması halinde nedenleri üzerinde durulmalı, yerlerinden sökülerek yok edilip edilmedikleri ve yer değiştirip değiştirmedikleri saptanmalı, zeminde bulunamayan noktaların yerleri, tereddütsüz olarak zeminde yeri saptanabilen en yakın sabit orman sınır noktalarından hareketle, yine orman tahdit tutanaklarındaki açı ve mesafeler okunup, 1999 yılı orman kadastrosunda uygulanan yöntem ve
 araçlar ile ölçülerek orman sınır noktaları birer birer bulunup zeminde işaretlenmeli, çekişmeli taşınmazların bu orman sınır hatlarına göre konumu duraksamaya yer vermeyecek biçimde saptanmalı, çelişki halinde orman sınır noktalarının zemindeki ve arazi kadastro paftasındaki yerlerine değil tutanaklarda yön ve mesafe olarak tarif edilen hava fotoğrafları ile desteklenen yerlerine itibar edileceği bilinmeli, bilirkişi kuruluna, uygulanan orman tahdit haritasının ve kadastro paftasının ve en eski tarihli ve 1980'li yıllara ait memleket haritalarının ölçekleri eşitlettirilerek, çekişmeli taşınmazların 1999 yılında yapılmış orman kadastrosunda oluşturulan orman sınır noktalarından oluşan orman sınır hattına göre çekişmeli taşınmazın konumunu ada bazında gösteren, orman sınır hatları ile irtibatlı kroki düzenlettirilmeli, yine aynı adada bulunan tüm parsellerin en eski tarihli memleket haritaları ve 1980'li yıllarda düzenlenen memleket haritalarındaki konumları saptanarak her iki harita üzerinde gösterilmelerinin sağlanması ve bütün bu konuları açıklayan bilimsel verileri bulunan rapor alınmalı ve oluşacak sonuca göre bir karar verilmelidir.
@@ -115,6 +131,8 @@ Açıklanan hususlar gözetilmeksizin yetersiz araştırma ve incelemeye dayanı
 SONUÇ: Yukarıda açıklanan nedenler ile davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/7178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898565900)
 
 Davacı ... 10.10.2005 tarihli dava dilekçesinde sınırlarını bildirdiği, ... Köyü ...mevkiinde bulunan, tahminen 10 dönüm yüzölçümündeki taşınmazı imar ihya ederek yaklaşık 30 yıldır ... alanı olarak zilyet ettiğini, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek adına tescilini istemiştir.
 
@@ -129,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı Hazinenin temyiz itirazlarını
 
 ## Yargıtay 20. HD 2007/6089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899977100)
+
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 01.06.2005 gün ve 2005/2317-7282 sayılı bozma kararında özetle;
 "bir örneği dosyada bulunan 1948 orman kadastrosunda düzenlenen harita ve 3402 Sayılı Yasanın 4. madde hükümlerine göre düzenlenen aplikasyon ve 2/B madde uygulamasına ilişkin haritadaki aynı orman sınır noktalarını birleştiren orman sınır hattının, açı ve yön itibariyle birbirine benzemediği, bilirkişilerin, orman sınır hatları arasındaki bu farklılığı, 1948 yılında yapılan orman tahdidinde harita tekniğine uyulmadığı, haritanın basit kroki şeklinde olduğu, orman kadastro haritalarının hiç birinin zemine uymadığı, arazi kadastro ekibince paftasında işaretlenen yerlerinin zemine uyduğu şeklinde açıklamış ise de, bu açıklama ne yasaya ne yönetmeliğe nede teknik izah nameye uymadığı, bu nedenlerle, mahkemece önceki bilirkişiler dışında serbest orman mühendisleri arasından seçilecek üç orman yüksek mühendisi ve bir harita mühendisinden oluşturulacak bilirkişi kurulu aracılığıyla yeniden yapılacak keşifte 1948 yılında 3116 Sayılı Yasaya göre yapılıp kesinleşen ilk orman tahdit haritası, tutanakları ve arazi kadastro paftasının sağlıklı biçimde aplikasyon kurallarına göre uygulanması, da sonra 1979 ve 2000 yılında yapılan aplikasyon ve 2/B madde çalışmasından sonra oluşturulmuş olan
 haritaların yerine uygulanması, haritalar arasındaki farklılığın nereden kaynaklandığının 1948, 1979 ve 2000 yılındaki işlemlerde kullanılan ... fotoğraflarından da yararlanılmak suretiyle Kadastro Yönetmeliğinin 54. maddesi gereğince düzenlenen teknik izah name hükümlerine göre belirlenmesi, çekişmeli taşınmazın 1948 yılındaki 3116 Sayılı Yasaya göre yapılmış orman tahdit haritası, 1979 aplikasyon haritası ve 2000 yılında ilan edilen aplikasyon ve 2/B madde uygulamasına ilişkin haritalara göre konumunu gösteren her üç harita ile irtibatlı ve ayrı renklerde işaretli, haritalar ile genel arazi kadastro paftasının ölçekleri özel aletlerle denkleştirilmek suretiyle en az 12-15 adet orman sınır noktasını içerecek ölçekli krokisinin düzenlettirilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen KABULÜNE, çekişmeli ...
@@ -139,6 +159,8 @@ Köyü 156 ada 147 sayılı parselin 10.09.2007 tarihli müşterek bilirkişi kr
 SONUÇ: Yukarda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/5734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898226400)
 
 Hükmüne uyulan Yargıtay 20.Hukuk Dairesinin 11.6.2002 gün 2002/4290-5745 sayılı bozma ilamında “Hükme dayanak alınan orman bilirkişi raporunun yetersiz olduğu, ...
 Köyünde 1964 yılında yapılıp kesinleştiği, bu sebeple önceki bilirkişiler dışında bir uzman orman yüksek mühendisi, bulunamaz ise orman mühendisi bilirkişi ve bir harita mühendisi, bulunamaz ise bir ... elemanı bilirkişi aracılığıyla yeniden yapılacak keşifte 1964, 1983 ve 1987 tarihli çalışmalara ilişkin orman tahdit ve 2/B madde uygulama tutanakları ve haritaları, kadastro paftaları ayrı ayrı yerel bilirkişiler yardımıyla 6831 Sayılı Yasaya göre orman kadastrosu ve aynı yasanın 2/B maddesi uygulama yönetmeliği ve yönetmeliğin 54. maddesi gereği çıkarılan teknik izahname hükümleri dikkate alınarak yerine uygulanması, aplikasyonda orman sınır hatlarının değiştirilip değiştirilmediğinin belirlenmesi, değiştirildiyse bunun nedenleri üzerinde durulması, kesinleşen orman sınırları içindeyken 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığı saptanacak alanlar için 31.12.1981 tarihinden önce bilim ve ... bakımından orman niteliğini tam olarak yitirip yitirmediğinin belirlenmesi, bilirkişilere geniş çevreyi en az ada bazında gösteren tapulama paftasıyla orman kadastrosu ve aplikasyonlara ilişkin harita ölçekleri eşitlettirilerek çekişmeli taşınmazı değişik açı ve
@@ -151,6 +173,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetimi, Hazine ve gerçek ki�
 
 ## Yargıtay 20. HD 2007/5666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16595000)
+
 Davacı Orman Yönetimi, Kayadibi Köyü 1219 parsel sayılı taşınmazın kesinleşmiş orman kadastro sınırları içinde bulunduğu iddiasıyla tapu kaydının iptali ve Hazine adına tapuya tescilini tescilini, davalıların elatmasının önlenmesini istemiş, Hazine 09.11.1995 tarihinde davaya katılmıştır. Mahkemece taşınmazın kısmen Hazine adına orman sınırları dışına çıkarılan alanda kaldığı belirlenmişse Hazinenin bu bölüm içen ayrıca dava açması gerektiği, katılma yoluyla davasının dinlenmeyeceği gerekçesiyle davasının reddine, Orman Yönetiminin davasının ise taşınmazın kısmen kesinleşmiş orman kadastro sınırları dışında, kısmen de 6831 Sayılı Yasanın 2/B maddesi ile Hazine adına orman sınırları dışına çıkarılan bölümde kaldığı belirlenerek davasının REDDİNE karar verilmiş, hüküm Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
 
 …
@@ -160,6 +184,8 @@ Bilirkişi kuruluna çekişmeli taşınmazın 1943 yılındaki 3116 Sayılı Yas
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetimi ve Hazine'nin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/5653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899716800)
 
 Davacı ..., 01.03.2005 tarihli dilekçesiyle, ..., ... Köyü ... mevkii 2096 parsel sayılı taşınmazın, yörede 1948 yılında yapılıp kesinleşen orman kadastrosu sınırları içinde bulunduğu kesinleşen orman kadastro sınırları içinde kalan bölümünün tapu kaydının iptali ve orman niteliğiyle Hazine adına tapuya tescilini istemiştir. Mahkemece davanın KABULÜNE, dava konusu parselin, 03.01.2006 tarihli müşterek bilirkişi krokisinde (A) ile gösterilen 4052 m2 bölümün tapu kaydının iptaline ve orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, davalının bu bölüme ilişkin davalının el atmasının önlenmesine, kalan bölümün kayıt maliki üzerinde bırakılmasına karar verilmiş, hüküm davacı ... ve davalı gerçek kişi tarafından temyiz edilmiştir.
 
@@ -176,6 +202,8 @@ Başka bir deyişle, Orman Kadastrosu ve Genel Kadastro işlemleri yapan organ, 
 Açıklanan hususlar gözetilerek Orman Yönetiminin davasının kısmen kabulüne ve çekişmeli taşınmazın bilirkişi krokisinde (A) ile gösterilen bölümünün tapu kaydının iptali ve orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, (B) ile gösterilen bölümünü ise kayıt maliki üzerinde bırakılmasına karar verilmesinde isabetsizlik bulunmadığından, davacı ... ile davalı gerçek kişinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2007/5282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901167200)
 
 Davacı ... 03.03.2000 tarihli dava dilekçesinde sınırlarını bildirdiği Çığlık Köyünde bulunan yaklaşık 45 dönüm yüzölçümündeki taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Müdahil Davacılar ... ... ve arkadaşları tescil davasına konu taşınmazın ortak muris ... ...’dan kaldığı, tüm mirasçılar adına tescili iddiasıyla davaya katılmıştır.
 

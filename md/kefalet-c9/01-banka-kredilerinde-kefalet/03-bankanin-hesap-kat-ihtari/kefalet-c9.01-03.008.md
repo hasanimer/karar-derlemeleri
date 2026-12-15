@@ -125,6 +125,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 12. HD 2026/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203648200)
+
 Öte yandan; talep edilen alacak hiç icra takibine konu edilmemiş ise hak düşürücü sürenin müteselsil kefil bakımından değerlendirilmesi gerekir. 6098 sayılı TBK’nın 598/3 fıkrasında öngörülen süre; hak düşürücü süredir. Kefilin bu süre içinde takibi gerekir. Hak düşürücü süre zamanaşımı olarak değerlendirilerek itiraz eden borçlunun taraf olmadığı bir icra takip dosyasında yapılan işlemlerin zamanaşımını kestiğine ilişkin kabul de doğru değildir. Ancak; UYAP'ta 08.06.2011 tarihli genel kredi sözleşmesine 02.10.2012 tarihli kat ihtarına dayalı itiraz eden borçlu hakkında.... İcra Dairesinin ... Esas sayılı takip dosyası derdest bulunmaktadır.
 
 …
@@ -190,6 +192,8 @@ Yine Ankara 7. İcra Müdürlüğü'nün 2019/6038 Esas sayılı takibinde; dava
 Bankası Kırıkkale Şubesi ile diğer tüm şubelerinde, Banka'ya karşı doğmuş ve doğacak tüm borçlarını karşılamak üzere 25.000,00 TL'na kadar fekki bankaca bildirilinceye kadar 1.dereceden 04.07.2011 tarih ve 1359 yevmiye numaralı ipotek tesis edildiği) somut dosya kapsamından anlaşılmakta olup söz konusu ipoteğin asıl borçlunun alacaklı bankaya olan borcunun teminatını teşkil ettiği, davalı kefil ...'nin kefaletine ilişkin olmadığı, bir başka ifadeyle davalı kefilin kefaletinin teminatını kapsamadığı açıkça anlaşıldığından, davalı kefilin, mükerrer takip bulunduğu, İİK 45. Maddesi koşullarının oluşmadığı yönündeki istinaf itirazları yerinde bulunmamış, davalı kefilin kefaletinin, BK'nun 487 (TBK'nun 586) hükümleri kapsamında geçerli olduğu görülerek kefalet limiti olan 221.500,00 TL alacak ile sorumluluğuna ilişkin mahkeme kabulünde istinaf sebeplerine nazaran bir isabetsizlik bulunmadığı değerlendirilmiş, davalı kefilin istinaf itirazlarının reddi gerekmiştir.
 
 ## Diyarbakır BAM 6. HD 2026/673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207225600)
 
 Davacı vekili; asıl borçlu .... ve kefillerinin müvekkili Bankanın .... Şubesi ile genel nakdi ve gayri nakdi kredi sözleşmesi ve .... card üyelik sözleşmesi imzaladıklarını, bu sözleşmelere istinaden taksitli ticari kredi, borçlu cari hesap ve ticari kredi kartı kredisi tahsis edildiğini, davalı ....'ın anılan sözleşmelerde müteselsil kefil olarak imzasının bulunduğu ve borçtan sorumlu olduğunu, borçlular tarafından kredi borcunun ödenmemesi üzerine kredi hesabının kat edildiğini, kredi borçlusu şirket ile yapılan görüşmeler ve gönderilen kat ihtarnamelerine rağmen borçların ödenmemesi üzerine .... İcra Müdürlüğünün ....
 

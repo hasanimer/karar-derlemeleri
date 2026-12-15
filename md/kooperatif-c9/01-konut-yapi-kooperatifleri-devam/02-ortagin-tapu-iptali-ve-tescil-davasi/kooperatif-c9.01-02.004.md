@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/13254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011129500)
+
 Davacı vekili dava dilekçesi ile müvekkilinin 1983 yılından itibaren SGK'da dönem dönem çalışmalarının olduğunu, 31.08.1992-31.08.1996 tarihleri ile 01.01.1999-31.12.2001 tarihleri arasında Orköy kapsamında süt kuzuculuğu yetiştiriciliği yaptığını, müvekkilinin 2926 sayılı Kanun gereğince söz konusu bu dönemde zorunlu tarım sigortası kapsamında olduğundan ilgili Kurumlar tarafından bu sigortalılık durumunun resen SGK'na bildirilmesi gerekirken bu bildirimi yapılmadığından bu dönemlerdeki sigortalılık durumunun kayıtlarda gözükmediğini, emekli olmak için yaptığı başvuru neticesinde davalı Kurumca dava konusu bu döneme ilişkin sigortalılık durumunun ilgili Kurumca bildirilmediğini öğrendiğini, böylece emekli olamadığını beyanla, müvekkilinin davalı Kurumca sigortalı sayılmadığı 31.08.1992-31.08.1996 tarihleri arasındaki dönem ile 01.01.1999-31.12.2001 tarihleri arasındaki döneme ilişkin olarak tarım sigortalısı olduğunun ve yaşlılık aylığına hak kazandığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 5. HD 2023/9094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987369800)
+
 Davacı vekili dava dilekçesinde özetle; Gaziantep ili, ... ilçesi, ... Mahallesi 2109 ada 16 parsel sayılı taşınmazın tapu maliki olan kooperatiften icra dosyasında alacaklı olduğunu, icra müdürlüğünün 2004 sayılı İcra İflas Kanunu'nun 120 nci maddesinin ikinci fıkrası gereği kendisine verdiği yetkiye binaen eldeki davayı açtığını ileri sürerek belirlenecek bedelin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -55,6 +59,8 @@ Taşınmaz tapuda her ne kadar halen malik kooperatif adına tescilli olsa da 29
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/6485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915853200)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -80,6 +86,8 @@ Açıklanan sebeplerle davacı vekilinin yerinde görülmeyen tüm temyiz itiraz
 
 ## Yargıtay 11. HD 2023/5825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012440900)
+
 Davacı vekili dava dilekçesinde; davalı ...Ş'nin, 01.09.2014 tarihinde yönetim kurulu başkanının davacı ..., başkan yardımcısının davacı ... olmasına karar verildiğini, 23.11.2015 tarihinde ise Erexpo A.Ş. şirketi yönetim kurulu kararı ile ... ve ... şirket hisselerinin tamamını ortaklardan ...'ya satarak ortaklıktan çıktıklarını, aynı tarihte alınan yönetim kurulu kararı ile şirketin yeni yönetim kurulu başkanı ve şirket müdürünün ... olduğunu, bu nedenle davacıların bu tarihten itibaren şirket ile fiili olarak hiçbir bağlantısının kalmadığını, ... yönetim kurulu başkanlığını tescil ettirmemiş olduğunu ve şu anda faal olmayan şirketi sicilden terkin ettirmediğinden davacıların yasal sorumluluklarının sürmekte olduğunu, davacıların istifalarını defalarca şirket adresine ve davalı ...
 
 …
@@ -98,6 +106,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/5820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970352700)
+
 Kullanım kadastrosu sırasında, ... ili ... Köyü çalışma alanında bulunan 25532 ada 1 parsel ... 3.354,00 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine 6831 ... Orman Kanunu'nun (6831 ... Kanun) 2/B maddesi uyarınca orman sınırları dışına çıkarılmış ve krokisinde (A) ile gösterilen 1.184,00 metrekarelik yerin 1/2 hissesinin ... , 1/2 hissesinin ...'nin 1995 yılından beri, krokisinde (B) ile gösterilen 2.170,00 metrekarelik yerin S.S ... Konut Yapı Kooperatifinin 1995 beri kullanımında bulunduğu şerhi yazılarak arsa vasfıyla Hazine adına tespit ve tescil edilmiş, tapu kaydının beyanlar hanesine imar planında kamu alanına ayrılan yerlerden iken 3402 ... Kadastro Kanunu'nun (3402 ... Kanun) Ek 4 üncü maddesi kapsamında mükerrer fiili kullanım kadastrosuna tabi tutulduğuna dair şerh konulmuştur.
 
 …
@@ -106,6 +116,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 8. HD 2023/2369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918565200)
+
 İstanbul ili, ... ilçesi, ... Mahallesi, 1038 ada, 102 parselde kayıtlı 455.207,252 metrekarelik taşınmazın evveliyatının; ... Çiftliği olarak bilinen özel orman kapsamında 06.09.1940 tarihli tahdit zabıtnamesi ile orman sınırları içine alındığı, 13.07.1945 tarihli ve 4785 sayılı Orman Kanununa Bazı Hükümler Eklenmesine ve Bu Kanunun Birinci Maddesinde Değişiklik Yapılmasına Dair Kanun (4785 sayılı Kanun) ile özel orman olduğu gerekçesi ile devletleştirildiği, son olarak 22.02.2016 tarihli hükmen tevhit kararı ile Hazine adına, dava açıldıktan sonra ise 11.09.2018 tarih ve 16579 yevmiye numaralı "Tashih" işlemi ile S.S. Ata 2 Konut Yapı Kooperatifi adına tescil edilmiştir.
 
 …
@@ -113,6 +125,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2023/1043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884622200)
 
 Davacı vekili ıslah dilekçesi ile talep ettikleri miktarı 158.976,00 TL’ye yükseltmiş, gerekli harcı yatırmıştır.
 
@@ -129,6 +143,8 @@ Gerekçesinde; ''....Toplanan delillere gayrimenkul satış vaadi sözleşmesini
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2022/4637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837859100)
 
 Davacı vekili, müvekkilinin kooperatif üyesi olduğunu, kura çekiliş tutanağına göre isabet eden dairenin tapusunun davalılar tarafından verilmediğini, üyelik yükümlülüklerinin yerine getirdiğini ileri sürerek tapu iptal ve tescile ve kira kaybından dolayı tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -151,6 +167,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Kayseri Bölge Adliye Mahkemesi 6. Huku
 
 ## Yargıtay 6. HD 2022/3054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791357100)
+
 Davacı vekili, dava dilekçesinde özetle, davalı arsa sahibi kooperatif ile davalı yüklenici şirket arasında akdedilen 02.05.2007 tarihli arsa payı karşılığı inşaat sözleşmesi gereğince yükleniciye isabet eden B blok 23 numaralı bağımsız bölümün satış bedeli yükleniciye ödenerek satın alındığını, inşaat bitmesine rağmen bağımsız bölümün tapuda davacıya devredilmediğini, taşınmazın öncelikle kooperatif ortağı ...’a teminat amaçlı olarak devredildiğini, sonrasında diğer davalı ...’a tapuda satış yoluyla devredildiğini, yapılan devirlerin muvazaalı olduğunu ileri sürerek, davalı ... adına oluşan tapu kaydının iptali ile müvekkili adına tesciline, talebi kabul edilmediği takdirde, taşınmazın dava tarihindeki piyasa değerinin dava tarihinden itibaren işleyecek yasal faizi ile davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili, cevap dilekçesinde özetle müvekkilinin daireyi ...'dan 140.000,00 TL bedelle satın aldığını, satış bedelini 30/01/2015 tarihinde banka yoluyla havale ettiğini, tapuda 11.000,00-TL gösterilme sebebinin kat irtifakı kurulması olduğunu, muvazaalı işlem bulunmadığını, müvekkilinin taraflar arasındaki ilişkiyi bilebilecek durumda olmadığını, iyiniyetle mal iktisap eden malik olduğunu belirterek, davanın reddini savunmuştur.
@@ -167,9 +185,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 5. HD 2022/2361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739384800)
+
 Bu durumda dosya içeriğine, temyizin kapsamına, uyuşmazlığın kooperatif üyeliğinden kaynaklı tapu iptal ve tescil isteminde bulunmasına göre, temyiz inceleme görevi Yargıtay Kanunu'nun 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 6. Hukuk Dairesi'ne aittir.
 
 ## Yargıtay 2. HD 2022/1708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750207400)
 
 Davacı; 01.02.2009'da satın aldıkları ve aile konutu olarak kullandıkları taşınmazın kooperatif üyelik hakkını eşi olan davalı ...'ın, ...'e devrettiğini, ...'un davalı ...'e ; ...'in, davalı ...'e, ...’in de tekrar ...'e devrettiğini, aile konutunun kooperatif üyelik hakkının açık rızası dışında devredilmesi sebebiyle Türk Medeni Kanununun 194. maddesi gereğince yeniden eşi adına devrini talep etmiştir.
 
@@ -179,6 +201,8 @@ O halde ...’ün davaya dahil edilmesi, göstermesi halinde onun delillerinin d
 SONUÇ: Temyiz edilen hükmün yukarıda gösterilen sebeple BOZULMASINA …
 
 ## Yargıtay 10. HD 2022/1228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741710400)
 
 Mahkemece, ilamında belirtildiği şekilde, asıl ve birleşen davanın kısmen kabulüne karar verilmiştir.
 
@@ -191,6 +215,8 @@ Yukarıdaki maddi ve hukuki olgular dikkate alınarak öncelikle taraflar arası
 SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 5. HD 2021/11641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696788700)
 
 İlk derece Mahkemesince davanın reddine ilişkin olarak verilen karara karşı davacı vekilince yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce esastan reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
 
@@ -205,6 +231,8 @@ Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan ne
 
 ## Yargıtay 17. HD 2021/2284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648712800)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın husumetten reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
@@ -218,6 +246,8 @@ Somut olayda, dava konusu edilen taşınmazın ... Yapı Kooperatifi adına kay�
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2020/5960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/609692700)
 
 Davacılar vekili, Marmaris tapusunun cilt 43 , sayfa 47 ve 1 sıra numarasında 02.02.1987 tarihli kayıtlı taşınmaz ile yine aynı Köyde aynı sıra ve mevkide 2 sıra numasındaki taşınmazların yarı yarıya malik olmak üzere ...adlarına davacıların murisi ...'in ½ hissesi ketmedilmek suretiyle tescil edildiğini, nihai olarak taşınmazın 28.01.1988 tarihinde ...
 
@@ -236,6 +266,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 10. HD 2020/3891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591258800)
+
 Dava, ödeme emrinin iptali istemine ilişkindir.
 
 Mahkemece, davanın kabulüne kabulüne karar verilmiştir.
@@ -250,6 +282,8 @@ SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2020/1865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/584559200)
+
 Davacı, davalı Kurum tarafından Tarım Bağ-Kur sigortalılığının iptal edildiğini belirterek 01/01/1988 tarihinde başlayan sigortalılığının 25/05/2001 tarihine kadar çakışan diğer hizmet süreleri haricinde Tarım Bağ-Kur sigortalısı olduğunun tespiti ile 5375 gün hizmeti üzerinden 12/05/2015 tarihini takip eden aybaşından itibaren emekli olduğunun ve emekli maaşı bağlanması gerektiğinin tespiti ile aksine kurum işleminin iptalini talep etmiştir.
 
 …
@@ -263,6 +297,8 @@ Fabrikaları Anonim Şirketi kayıtlarının esas alınacağı” düzenlenmişt
 G) SONUÇ:Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebeplerden dolayı 6100 sayılı HMK'nun 373/1. maddeleri uyarınca (KALDIRILMASINA)
 
 ## Yargıtay 8. HD 2019/3888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512474200)
 
 Davacı üçüncü kişi vekili, borçlu aleyhine yapılan takip nedeniyle davacıya ait olan keçilerin haczedildiğini, davacının Zara Tarım Kredi Kooperatifinin resmi kayıtlı üyesi olduğunu, eşinin borcu ile alakası bulunmadığını belirterek,istihkak iddiasının kabulüne karar verilmesini talep ve dava etmiştir.
 

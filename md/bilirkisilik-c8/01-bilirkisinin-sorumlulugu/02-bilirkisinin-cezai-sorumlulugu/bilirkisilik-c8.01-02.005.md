@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/1386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819941100)
+
 Soru Hazinem isimli kitapta intihal olmadığı belirtilmesine rağmen, son raporda intihal tespit edildiği, Birebir Matematik 5. sınıf kitabının karşılaştırılan bölümlerinin 1/15'inde, 3. sınıf kitabının karşılaştırılan bölümlerinin 2/11'inde intihal olduğu belirtilmesine rağmen 09/01/2018 tarihli raporda intihal olmadığı, Türkçe Dilbilgisi kitaplarının intihal oranları farklı olarak belirtildiğinden aralarında çelişki olduğu, alınan 29/05/2014, 06/05/2016, 25/05/2018 ve 19/04/2019 tarihli raporlarda intihal olduğu iddia edilen kitaplarda davacının hususiyetinin yansımasına ilişkin inceleme yapılmadığı "09/01/2018 havale tarihli raporda ise; dava konusu kitaplarda niteliği itibariyle sahibinin hususiyetinin aktarılmasının ve ayırediciliğin sağlanmasının zor olduğu ilim ve edebiyat eseri olarak nitelendirilebilecek metinler olduğu, bu sebeple benzerlik kriterine göre inceleme yapılacağı", belirtildiğinden, aralarında çelişki bulunmadığı, hususiyetin yansıtıldığına ilişkin incelemenin mevcut olduğu yönündeki iddianın ve çelişki giderilmeden karar verilemeyeceği gerekçesinin yerinde olmadığına ilişkin istinaf sebebinin reddine karar verilmesi gerekmiştir.
 Davacı ...'nin 22/01/2022 tarihli istinaf talebi yönünden; 1-Dosya kapsamında mahkeme hakiminin taraflı davrandığına ilişkin iddialar, HMK 38 ve devamı maddelerinde düzenlenen ret sebebi olarak ileri sürülmesi gerektiği gibi, mahkemece davacı tarafın bilirkişi raporuna karşı itirazları değerlendirilerek, ek rapor veya başka heyetten rapor alınmasına karar verildiği tespit edildiğinden, davada hakkında soruşturma olan vekilin dedikodularına itibar edildiğine ilişkin istinaf sebebinin reddi gerekmiştir. (28/10/2014 davacı tarafın itirazı ve 13/03/2018 tarihli davacı ve davalı vekilinin itirazlarına ilişkin ek rapor alınmasına ilişkin oturum zabıtları) Davacı, 07/10/2018 tarihli dilekçesinde bilirkişi ... tarafından incelenmesi gereken kitaplar dosya kapsamında mevcut olduğu halde incelenmeden rapor düzenlendiğini iddia ederek Bakırköy 2. FSHHM'nin 2013/272 esas ve 2014/197 esas sayılı dosyaları ile İstanbul 3.
 
@@ -34,6 +36,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Temlik alan davacı ..
 …
 
 ## İstanbul BAM 17. HD 2018/1128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410330400)
 
 Dosyanın ve dosya kapsamındaki kayyım ve bilirkişi raporlarının incelenmesinde; Kayyımlar ile ilgili olarak “Görevi Kötüye Kullanma” suçundan ve ...A.Ş. Yönetim Kurulu Üyeleri olan şüpheliler... ve ... hakkında “Kayyımları Görevi Kötüye Kullanmaya Azmettirme” suçlarından Bakırköy Cumhuriyet Başsavcılığının 2017/131618 Soruşturma Nolu dosyasının 08/02/2018 tarih ve 2018/7909 sayılı kararla Kovuşturmaya Yer Olmadığı Kararı ile sonuçlandığı anlaşılmaktadır. Dairemizin 2017/614 E. 2017/613 K.sayılı kararında da işaret edildiği ve müdahil vekilinin huzurdaki istinaf dilekçesinde tekrar iddia ettiği üzere, davacının borçların sürekli azalmasının nedeninin alacaklıların alacaklarından vazgeçmeye mecbur bırakılması olarak kabul edilmesinin gerçekçi olmadığı, zira alacaklıların kendilerini zarara uğratacak şekilde alacaklarının bir kısmından vazgeçmelerinin kendi ticari politikaları ile ilgili olup basiretli bir tacir gibi hareket ettiklerinin kabulünün zorunlu olduğu, bu itirazın tedbirlerin kaldırılmasına gerekçe olamaz.
 

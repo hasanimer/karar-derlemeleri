@@ -33,6 +33,8 @@ DAVANIN KONUSU : 18/01/2024 tarih ve 32433 sayılı Resmî Gazete'de yayımlanan
 
 ## Danıştay 9. D. 2023/5918 E., 2024/6496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112366700)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -50,6 +52,8 @@ Davacı kooperatif tarafından, üyelerinden satın alınan zirai ürünleri üz
 
 ## Danıştay 9. D. 2024/891 E., 2024/4403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112321600)
+
 Bu nedenle, anılan kooperatif tarafından dairelerin ve iş yerinin arsa sahibine teslimlerinin arsa karşılığı inşaat sözleşmesi uyarınca 3065 sayılı Katma Değer Vergisi Kanununun 1. maddesi kapsamında bir teslim sayılması mümkün değildir. Aksi düşüncenin varsayımla mükellefiyet yaratılması sonucunu doğuracağı, bununda "verginin kanuniliği" ilkesi ile bağdaşmayacağı kuşkusuzdur.
 
 Bu durumda, anılan kooperatif tarafından arsa karşılığı inşa edilen daire ve iş yeri teslimlerinin katma değer vergisine tabi olmadığından ve dava konusu cezalı tarhiyata dayanak inceleme raporunda bir kat vergi ziyaı cezasının kesilmesi gerektiği belirtilmesine karşın Vergi Dairesi Müdürlüğünce düzenlenen ihbarnamede vergi ziyaı cezasının tekerrür hükümleri uygulanmak suretiyle artırıldığından, vergi ziyaı cezasının tekerrür hükümleri nedeniyle artırılan bu kısmı yönünden temyize konu kararda gerekçe oluşturulmadığı ve hüküm kurulmadığı görüldüğünden, davanın reddine ilişkin Bölge İdare Mahkemesi kararının bu kısımlar yönünden bozulması gerekmektedir.
@@ -62,6 +66,8 @@ Nitekim, dava konusu olay tarihinden sonra 6 Nisan 2018 tarih ve 30383 sayılı 
 
 ## Danıştay 3. D. 2023/6553 E., 2024/2483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127313200)
+
 Dava konusu istem: Davacı kooperatif adına, 5520 sayılı Kurumlar Vergisi Kanunu'nun 4. maddesinin birinci fıkrasının (k) bendi uyarınca muafiyet şartlarının ihlal edildiğinden bahisle takdir komisyonu kararı uyarınca 2006 yılı için re'sen salınan kurumlar vergisi ile tekerrür hükümleri gereğince artırılarak kesilen bir kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
 
 …
@@ -69,6 +75,8 @@ Dava konusu istem: Davacı kooperatif adına, 5520 sayılı Kurumlar Vergisi Kan
 2\. ... Vergi Mahkemesinin... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 9. D. 2022/3691 E., 2023/5097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036832800)
 
 Dava konusu istem: Tasfiye Halinde … Konut Yapı Kooperatifi'nin vergi borçlarının tahsili amacıyla kanuni temsilci sıfatıyla davacı adına düzenlenen … tarih ve … sayılı ödeme emirlerinin iptali istemine ilişkindir.
 
@@ -114,6 +122,8 @@ sayılı ödeme emrinin 2017/Şubat dönemine ait kısmının iptaline karar ver
 
 ## Danıştay 4. D. 2021/1064 E., 2023/4768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019743200)
+
 Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; kooperatifin 25/09/2011 tarihli olağanüstü genel kurul toplantısında tasfiye kararı alındığı, …
 
 …
@@ -152,6 +162,8 @@ Sözü edilen yasa kurallarında, idari yargıda istinaf başvurusunu inceleyen 
 
 ## Danıştay 8. D. 2019/2957 E., 2023/1835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931247200)
+
 Olayda; davacı kooperatife ait ... plaka sayılı aracın ... tarihleri arasında "araç kiralama sözleşmesi" ile ... Tur. Nak. Pet. Ürn. Otm. Gıda Giyim ve İth. İhr. Ltd. Şti'ye kiralandığı, denetim tarihinde aracın kiralanan şirketin uhdesinde bulunduğu, sözleşmenin 3. maddesinde, "Kira bedeli olarak, sefer başı (gidiş-dönüş 60 km ve bu mesafe de bir sefer sayılacaktır) 260 TL+KDV olarak taraflar arasında kararlaştırılmış olup kira tutarı her ayın sonunda kiracı tarafından aracın yapmış olduğu aylık sefer sayısına göre tespit edilip, ay sonunda ise faturası kesilecektir. Araç kira bedeli ise (sefer sayısına göre) taşıt sahibine, faturanın kesiminden bir sonraki ay ödenecektir."; 6. maddesinde ise, "Araç sahibi, aracı kendi şoförü ile kiracıya tahsis edecek olup şoförün maaş ve sigorta masrafları araç sahibi tarafından ödenecektir." şeklinde kararlaştırıldığı görülmektedir.
 
 …
@@ -160,6 +172,8 @@ Olayda; davacı kooperatife ait ... plaka sayılı aracın ... tarihleri arasın
 
 ## Danıştay 9. D. 2022/1165 E., 2023/1283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924558400)
+
 DAVACININ İDDİALARI:Kooperatif tarafından konut satışı yapıldığı belirlenen kişilerin, kooperatif üyesi veya kooperatife mal ve hizmet teslimi karşılığında konut teslim edilen kişiler olduğu, bu kişiler haricinde varsa 3.kişiler tespit edilip bu kişiler yönünden tarhiyat önerilmesi gerektiğinden vergi inceleme raporunun eksik incelemeye dayandığı, kooperatif ile üyeleri arasında husumet bulunduğu, incelemede üyelerin menfaatlerine göre beyanda bulundukları, kooperatifin vergi muafiyetinin geçmişe etkili olarak kaldırılmasının hukuk devleti ve hukuki güvenlik ilkelerine aykırı olduğu, cezayı müeyyideye maruz kalmamak adına hukuksal yolun tanınmadığı, ilgili yıl defter ve belgelerinin vergi müfettişince incelendiği, defter ve belgeleri ibraza hazır olduğu, gizleme fiilinin yasal unsurlarının oluşmadığı, vergi usul kanununa muhalefet suçundan Asliye Ceza Mahkemesince beraat kararı verildiği, iddialarıyla kararın aleyhe olan kısmının bozulması istenilmektedir.
 
 …
@@ -167,6 +181,8 @@ DAVACININ İDDİALARI:Kooperatif tarafından konut satışı yapıldığı belir
 … Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:… , K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 3. D. 2022/1704 E., 2023/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905772800)
 
 Dava konusu istem: Davacının kooperatif hissesinin devri nedeniyle elde ettiği değer artışı kazancını beyan etmediği yolunda saptamalar içeren vergi tekniği raporunun done alındığı takdir komisyonu kararı uyarınca 2010 yılı için re'sen salınan bir kat vergi ziyaı cezalı gelir vergisin kaldırılması istemine ilişkindir.
 
@@ -179,6 +195,8 @@ Bölge İdare Mahkemesi kararının özeti: Davacı hakkında düzenlenen vergi 
 Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2019/6941 E., 2022/5537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877496800)
 
 Mahallesinde yer alan …
 
@@ -198,6 +216,8 @@ Temyize konu … Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve 
 
 ## Danıştay 3. D. 2022/1700 E., 2022/4178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919821600)
+
 İlk Derece Mahkemesi kararının özeti: Vergi incelemesinde aleyhe olan durumların yanısıra lehe olan durumların da araştırılarak matrah takdirinde dikkate alınması ve gerçek gelirin vergilendirilmesi gerektiği hususları birlikte değerlendirildiğinde, 10.000,00-TL'ye satın alınan bir taşınmazın yaklaşık üç yıl sonra on kattan fazla bir bedelle 105.000,00-TL'ye satılmasının iktisadi ve ticari icaplara uygun düşmediği, taşınmazın davacının da üyesi olduğu Sınırlı Sorumlu ...
 Konut Yapı Kooperatifi tarafından 1996 yılında satın alındığı ve 16/09/2014 tarihli yoklama fişinde davacının taşınmazı adı geçen kooperatiften taksitler halinde edindiğine yönelik ifadesinin bulunduğu gözetilerek takdir komisyonunca davacının gerçek alım bedelinin tespiti için davacı tarafından sözü edilen Kooperatife yapılan tüm ödemelere ve emsal maliyet ile satış bedellerine ilişkin değer araştırması yapılması gerekirken, Ev-do sistemi üzerinden tapu kayıtlarının incelenmesi neticesinde tespit edilen tapudaki harç matrahı esas alınmak suretiyle alım tutarının belirlendiği anlaşıldığından eksik incelemeye dayalı takdir edilen matrah üzerinden yapılan tarhiyatta hukuka uygunluk bulunmadığı gerekçesiyle dava konusu cezalı vergi kaldırılmıştır.
 
@@ -206,6 +226,8 @@ Konut Yapı Kooperatifi tarafından 1996 yılında satın alındığı ve 16/09/
 Temyize konu Vergi Mahkemesi kararının ONANMASINA …
 
 ## Danıştay 13. D. 2022/3617 E., 2022/3433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932799800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nce verilen kararda; Kozlu ilçesi sınırları içerisinde faaliyet gösterilen 8 adet otobüs hattının toplu taşıma işine ait ihalesi üzerinde kalan dava dışı … Turizm isimli şirket ile yapılan 21/12/2021 tarihli sözleşmeye ve şartnameye uygun olarak taahhütlerin yerine getirilmemesi nedeniyle … Turizm ile Kozlu Belediyesi arasındaki anılan sözleşmenin feshedilerek 8 adet otobüs hattının yeniden ihale edilmesinin kararlaştırıldığı; bu kapsamda, Kozlu Belediye Meclisi'nin … tarih ve … sayılı kararı ile yetkilendirilen Kozlu Belediye Encümeni'nin … tarih ve … sayılı kararı ile, "Belediyenin tasarrufu altındaki anılan 8 adet toplu taşıma güzergâhının, 2886 sayılı Kanun'un 35/1-a maddesi uyarınca kapalı teklif usulü uygulanarak 32 araç ile 5 yıl süreli kiraya verme işine ait ihalenin 21/03/2022 tarihinde yapılmasına karar verildiği; akabinde, ihale ilanının yayımlanması üzerine Kozlu Belediyesi yetkisi dâhilinde bulunan toplu taşıma hatlarında bir dönem taşımacılık faaliyeti yürüten davacı şirket tarafından, ihale ilanının ve ihalenin iptali istemiyle bakılan davanın açıldığı, …
 
@@ -226,6 +248,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki … İdar
 
 ## Danıştay 4. D. 2018/953 E., 2022/2990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840223700)
+
 İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; davacının üyesi olduğu … Konut Yapı Kooperatifinin, üyelerine uygun koşullarda konut temini amacını gerçekleştirmek için sahip olduğu arsasını … A.Ş. ile trampa ettiği, bu eylemin ticari amaçla yapılmadığı, elde edilen karşılığın kâr payı olarak değerlendirilemeyeceği gerekçesi ile tarh edilen vergi ziyaı cezalı gelir vergisinde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
@@ -240,6 +264,8 @@ Dosyanın incelenmesinden, davacı kooperatif tarafından, aktifinde bulunan İs
 
 ## Danıştay 4. D. 2018/5199 E., 2022/1726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804815600)
+
 3065 sayılı Katma Değer Vergisi Kanunu'nun 28.maddesinde "Katma değer vergisi oranı, vergiye tabi herhangi bir işlem için %10'dur. Bakanlar Kurulu bu oranı dört katına kadar arttırmaya, %1'e kadar indirmeye, bu oranlar dahilinde muhtelif mal ve hizmetler ile bazı malların perakende safhası için farklı vergi oranları tespit etmeye yetkilidir.", 29/2.maddesinde ise "Bir vergilendirme döneminde indirilecek katma değer vergisi toplamı, mükellefin vergiye tabi işlemleri dolayısıyla hesaplanan katma değer vergisi toplamından fazla olduğu takdirde, aradaki fark sonraki dönemlere devrolunur ve iade edilmez...Yılı içinde mahsuben iade edilemeyen vergi nakden iade edilir. Maliye Bakanlığı bu fıkranın uygulanmasına ilişkin usul ve esasları tespit etmeye yetkilidir." hükümleri yer almıştır.
 
 Diğer taraftan, 3065 sayılı Kanunun 28. maddesinin verdiği yetkiye dayanılarak çıkarılan 2002/4480 sayılı Bakanlar Kurulu Kararı ile I sayılı listenin 12. sırasında yer alan konut yapı kooperatiflerine yapılan inşaat taahhüt işlerinde katma değer vergisi oranının %1 olarak belirlendiği ve 3065 sayılı Kanunun 29/2. maddesinden doğan duraksamaları gidermek üzere duyurulan KDVK-5/2003-5 sayılı Katma Değer Vergisi Sirkülerinin "Giriş" başlıklı bölümünde yapılan "3065 sayılı katma değer vergisi istisnasından veya 2002/4480 sayılı Bakanlar Kurulu Kararı eki I sayılı listenin 12. sırasında yer alan indirimli oranda katma değer vergisi uygulamasından yararlanabilmek için inşaat ruhsatının münhasıran konut yapı kooperatifi adına düzenlenmiş olması gerekmektedir...İnşaat yapı ruhsatı münhasıran konut yapı kooperatifi adına düzenlenmemiş ise yapılan inşaat taahhüt işlerinin istisnadan veya indirimli oranda katma değer vergisinden yararlanması mümkün değildir" düzenlemesinin Danıştay Dördüncü Dairesi tarafından iptaline ilişkin kararı, Danıştay Vergi Dava Daireleri Kurulunun 23/10/2009 gün ve E:2008/574, K:2009/449 sayılı kararıyla kaldırılmış olup, sirküler halâ yürürlükte bulunmaktadır.
@@ -249,6 +275,8 @@ Diğer taraftan, 3065 sayılı Kanunun 28. maddesinin verdiği yetkiye dayanıla
 Temyize konu … Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 7. D. 2018/965 E., 2022/218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786198500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -266,6 +294,8 @@ Kararın, dava konusu işlemin tahakkuk ettirilen katma değer vergisine isabet 
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2020/1160 E., 2022/90 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741679800)
+
 3065 sayılı Katma Değer Vergisi Kanunu'nun 29. maddesinin (2) numaralı fıkrası ile anılan Kanun'a 4369 sayılı Kanun'la eklenen geçici 15. maddesinde yer verilen düzenlemeler uyarınca, konut yapı kooperatiflerine yapılan teslimlerde indirimli oranda katma değer vergisi uygulanabilmesi için kooperatifin konut yapı kooperatifi olması, işin konut yapı kooperatifine yapılması ile yapılan işin inşaat işi olması ve taahhüde dayanması şartlarının gerçekleşmesi gerekmektedir.
 
 …
@@ -273,5 +303,7 @@ Kararın, dava konusu işlemin tahakkuk ettirilen katma değer vergisine isabet 
 Temyize konu kararın, dava konusu işlemin, Sınırlı Sorumlu Uzaykent Konut Yapı Kooperatifine yapılan inşaat taahhüt işleri yönünden davanın reddi yolundaki hüküm fıkrasına karşı yapılan istinaf başvurusunun reddine ilişkin hüküm fıkrasının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/37 E., 2022/43 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099169200)
 
 5174 sayılı Kanun'un 25. maddesinde, tüzel kişi tacirlerin ödeyecekleri kurumlar vergisine ilişkin beyannamelerinde gösterilen ticarî bilanço kârı üzerinden binde beş oranında munzam aidatın tahsil olunacağı belirtilmiş ise de, özel kanun niteliğinde olan 1581 sayılı Kanun'un 19. maddesinde, bu Kanun'a göre kurulmuş sayılan kooperatiflerin, bölge ve merkez birliklerinin kurumlar vergisinden muaf oldukları, bu kuruluşların ortak dışı işlemlerden elde edecekleri gelir-gider farklarının ayrı bir hesapta takip ve tespit edilerek vergilendirileceği kuralının getirildiği, …

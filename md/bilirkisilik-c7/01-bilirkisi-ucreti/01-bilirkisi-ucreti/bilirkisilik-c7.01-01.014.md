@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/1740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842258500)
+
 Somut olayda, haksız fiilin ne zaman sona erdiği tespit edilemediği gibi zararın öğrenildiği tarihin de tam olarak tespit edilemediği, dolayısıyla ıslah ile arttırılan miktar bakımından alacağın zamanaşımına uğramadığı, bu sebeple zamanaşımı iddiasının da yerinde olmadığı anlaşılmıştır. Yine davalı birleşen davacı vekili istinaf başvurusunda, davanın 30.05.2017 tarihli duruşmasında, davacı birleşen davalı vekiline bilirkişi ücretlerini yatırmak üzere 2 hafta kesin süre verildiğini ve bu süre içerisinde bu ücretin yatırılmaması durumunda bilirkişi incelemesinden vazgeçilmiş sayılacağı hususunda ihtarat yapıldığını, ancak davacı birleşen davalı tarafın bu ücreti verilen kesin süreden çok daha sonraki bir tarihte yatırdığını, Mahkemece bilirkişi incelemesinden vazgeçilmiş sayılmasına karar verilmesi gerekirken dosyanın bilirkişi heyetine tevdi edilmesinin usule aykırı olduğunu iddia etmiştir.
 Somut olayda, 30.05.2017 tarihli duruşmada, delil avansı niteliğinde olan bilirkişi ücreti için kesin süre tayin edilmiş ve avansın kesin süre geçtikten sonra yatırıldığı görülmüş ise de; son celseden önce bilirkişi ücreti yatırıldığına göre, davanın da uzamasına sebebiyet verilmediği dikkate alınarak, ''bilirkişi deliline dayanmaktan vazgeçilmiş sayılacağına'' karar verilmemesinde bir isabetsizlik bulunmadığı, aksi yöndeki istinaf sebeplerinin yerinde olmadığı görülmüştür. (Yargıtay 6. Hukuk Dairesi'nin 2014/5852 Esas, 2015/2020 karar sayılı ilamı) Diğer yandan, davalı birleşen davacı vekili maddi tazminata ilişkin hesaplamanın hatalı olduğunu, bilirkişi raporunun eksik ve hatalı olduğunu, heyet içerisinde marka uzmanı bilirkişinin yer almadığını, markanın satışa etkisinin tespit edilmediğini ileri sürmüştür.
 
@@ -31,6 +33,8 @@ Ancak 6098 sayılı TBK'nun 50. maddesi kapsamında hakkaniyete uygun, makul bir
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı birleşen davacı vekilinin birleşen dava kapsamında istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Bursa BAM 5. HD 2022/1730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860464300)
 
 Dava, faturaya dayalı alacak istemine ilişkindir.
 
@@ -44,6 +48,8 @@ Zira, bu ihtarda yatırılması gereken avansların neleri kapsadığı, önceki
 
 ## İstanbul BAM 3. HD 2022/1608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766061600)
+
 Dava, İİK 72 md ne dayalı menfi tespit ve istirdat talebine ilişkin olup elektrik aboneliği sözleşmesinden kaynaklanmaktadır.
 
 …
@@ -55,6 +61,8 @@ Hukuk Dairesi'nin 19/01/ 2004 günlü ve 2003/321 E.- 2003/72 K. sayılı ilamla
 Hüküm davacı vekili tarafından istinaf edilmiştir. Davacı vekili istinaf dilekçesinde; Huzurdaki davanın esasen dava şartı noksanlığından usulden reddolunduğunu, yerel mahkemece bu yönde verilen kararın hukuka uygun olduğunu, ancak taraflarca yatırılması gereken delil avansı niteliğindeki bilirkişi ücretinin mahkemece verilen kesin süre içerisinde yatırılmadığından bahisle davanın reddinin " usulden red" niteliğinde olduğunu, bu nedenle davalı lehine maktu vekalet ücretine hükmedilmesi gerekirken hukuka aykırı şekilde 9.964,15 TL(nispi)vekalet ücretine hükme- dilmesinin hukuka aykırı olduğunu beyanla mahkeme kararının davalı lehine vekalet ücreti takdirine ilişkin kısmının kaldırılmasını talep etmiştir. 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;
 
 ## İstanbul BAM 14. HD 2022/1521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843234300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Yargıtay İçtihadı Birleştirme Genel Kurulunun 27/06/2003 tarih ve 2001/1 E. 2003/1 K. sayılı ilamında da açıklandığı üzere; bir faturayı alan kişi aldığı tarihten itibaren 8 gün içinde faturanın içerdiği bilgilere itiraz etme hakkına sahiptir.
 
@@ -71,6 +79,8 @@ Diğer taraftan davalı tarafça her ne kadar icra takibine karşı itiraz dilek
 KARAR : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.a.6. maddesi uyarınca, işin esasına dair istinaf nedenleri incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 15. HD 2022/1506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816815600)
 
 Dava; eser sözleşmesinden kaynaklanan tazminat talebine ilişkin olup, mahkemece davanın reddine dair verilen karara karşı davacı yanca istinaf talebinde bulunulmuştur.
 
@@ -89,6 +99,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 44. HD 2022/1386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819941100)
+
 K.2021/1156 kararının Yargıtay'da olup, henüz onaylanmadığından emsal olamayacağını, 11.6100 sayılı HMK'nin 267. maddesine göre; "... heyetlerde tek sayıda bilirkişi görevlendirilir" düzenlemesine aykırı olarak, 1. heyetin 4 kişiden oluşup, 2 Türkçe bilirkişisi olduğunu, çift sayı olduğundan, görevlendirmenin yasa maddesine aykırı olduğunu, Mahkeme'den MEB'e karşı açtığı davada, Ankara BAM 20.HD. nin aldığı EK: 1 gibi bir karar alınmasını talep edip, yüzlerce sayfa belge ve doküman sunduğu halde, AYM Genel Kurulu'nun üç kararının çiğneyerek, bu talebinin yok sayıldığını Ankara BAM 20. HD.'nin kararının emsal alınmasını ve kesinleşen 6 mahkeme kararıyla ilgili dosyaların UYAP üzerinden celp edilmesini; AYM Genel Kurulu kararları uyarınca, ''kesinleşen mahkeme kararlarındaki maddi olgularla/delillerle huzurdaki davanın maddi olgularının / delillerinin aynı olup olmadığının, bir devlet üniversitesi tüzel kişiliğinden alınacak raporla tespit edilmesini, yargılamanın duruşmalı yapılmasını, BAM 16. HD.' nin bazı hakimleri hakkında yapacağı reddi hakim talebinin sonucunun beklenmesini, mahkeme kararının kaldırılmasını/bozulmasını, davasının kabul edilmesini talep etmiştir.
 İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Kısmen temlik eden davacının talebi; sorularının davaya konu kitaplarda izni dışında intihal suretiyle basılarak, 5846 sayılı Fikir ve Sanat Eserleri Kanunu'ndan kaynaklanan mali ve manevi hakları ihlal edildiğinden, fazlaya ilişkin hakları saklı kalmak üzere FSEK md. 68 kapsamında maddi, FSEK md. 70/1 kapsamında manevi tazminat ile FSEK md. 70 kapsamında haksız kazancın iadesi talebine ilişkindir. Mahkemece;
 
@@ -103,6 +115,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Temlik alan davacı ..
 
 ## İstanbul BAM 8. HD 2022/1298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816186700)
+
 Dava, trafik kazası nedeniyle doğan hasar ve değer kaybı zararının ZMM sigortacısından tahsili talebine ilişkindir.
 
 …
@@ -114,6 +128,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-İstanbul Anadolu 3. As
 
 ## İstanbul BAM 3. HD 2022/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753081000)
+
 Dava, GSM abonelik sözleşmesinden kaynaklanan menfi tespit talebine ilişkin olup kesin süreye rağmen bilirkişi ücretinin yatırılmadığından bahisle davanın ispatlanamadığından bahisle red kararı verilmiştir.
 
 …
@@ -123,6 +139,8 @@ Davacı taraflar arasında imzalanan sözleşmenin bir örneğini 31/10/2017 tar
 Buna göre; mahkemece davacı tarafa,"bilirkişi ücreti olarak takdir olunan (...TL)delil avansını mahkeme veznesine yatırmak üzere (tebliğden itibaren) 2 haftalık kesin süre verilmesi, HMK 324/2 md gereğince bu süre içinde belirtilen delil avansının yatırılmaması halinde bilirkişi deline dayanmaktan vazgeçmiş sayılacakları" hususunda usulen ihtarat yapılması, bilirkişi ücretinin yatırıl- ması halinde dosyanın Telekomünikasyon alanında uzman bilirkişiye tevdi ile dava konusuna ilişkin rapor aldırılması, ücretin yatırılmaması halinde dosya kapsamı ve mevcut delil durumu gözetilerek hasıl olacak sonuca göre karar tesisi gerekirken eksik inceleme ile yazılı şekilde karar tesisi usul ve yasaya aykırı bulunmuştur.
 
 ## İstanbul BAM 17. HD 2022/1267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825742800)
 
 Mahkemece davacının tebliğ masrafı yatırmadığı değerlendirilerek ilan tarihinden itibaren dava açma süresinin başladığından bahisle davanın 15 günlük hak düşürücü süre içerisinde açıldığı kabul edilmiş olup bu değerlendirmeye göre ilan tarihinden itibaren arabuluculuğa başvuru tarihine kadar dava açma süresi olan yasal 15 günlük süre tükenmiş olacağından dava da süresinde açılmış olmayacaktır.
 Ancak Mahkeme sonuç olarak doğru bir şekilde davanın süresinde açıldığına karar vermiş ise de bu sonuca uygun olmayan değerlendirme ve kabulü eleştirilmekle yetinilmiştir.Davanın süresinde açıldığının tespitinden sonra bilirkişi incelemesi yapılmasına dair 24/11/2021 tarihli celse ara kararı gereklerinin yerine getirilmediğinden bahisle davacının bilirkişi deliline dayanmaktan vazgeçmiş sayılmasına ve dosya kapsamına göre alacaklı olduğunun ispatlanamadığına yönelik Mahkemenin kabulünün yerinde olup olmadığının değerlendirilmesi gerekmektedir.Mahkemenin 24/11/2021 tarihli celse ara kararında davacının iddiası, davalının savunması ve tüm dosya kapsamına göre uyuşmazlık konusunun çözümü bakımından tarafların ticari defter ve belgeleri ile dosya üzerinde 15/12/2021 günü, saat 14:30'da bilirkişi incelemesi yaptırılmasına, bilirkişinin harcayacağı emek ve mesaileri, dosya kapsamı ve gerektiğinde ticari defterleri yerinde inceleme durumu dikkate alınarak 900,00 TL ücret takdirine, takdir edilen bilirkişi ücretinin 2 haftalık kesin süre içerisinde davacı tarafça mahkeme veznesine depo edilmesine, verilen kesin süre içerisinde depo edilmemesi durumunda 6100 sayılı HMK’nun 324. maddesi

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631589400)
+
 Dava, kooperatif genel kurulunda alınan kararın iptali istemine ilişkindir.
 
 …
@@ -31,6 +33,8 @@ Genel kurulca alınan kararlardan bazıları nispi butlan, bazıları ise mutlak
 Diğer tarafından alınan genel kurul kararı toplantı yeter sayısı olmaksızın alınmış ise temsile yetkili olmayanlar genel kurulda oy kullanmış ise veya ortakların paylarının arttırılmasına ilişkin 52.maddeye aykırı karar alınmış ise bu kararlar mutlak butlanla sakat kararlar olup, iptali için açılacak davaların bir aylık hak düşürücü süre içerisinde açılmaları zorunluluğu yoktur. Genel kurul kararının iptali için bir aylık süre alınan ve iptali olanaklı bulunan kararın iptali için söz konusudur. Somut davada ise iptali talep edilen genel kurulda alınan karar butlanla batıl nitelikte bulunabilecek kararlardan değildir. Çünkü söz konusu karar yasanın emredici hükümlerine, kamu düzenine, ahlaka ve adaba aykırı karar olarak değerlendirilemeyecek nitelikte karardır. Bu sebeple mahkemece mutlak butlanla batıl olmayan genel kurul kararının yasanın belirlemiş olduğu bir aylık hak düşürücü süre içerisinde açılmamış olması nedeniyle reddine karar verilmesinde isabetsizlik görülmemiştir. Davacılar vekilinin iddia etmiş olduğu gibi alınan kararın sahip olunmayan bir yetkinin kullanılması mahiyetinde mutlak butlan ile batıl yok hükmünde bir karar olduğunun kabulü mümkün görülmemiştir.
 
 ## İstanbul BAM 45. HD 2021/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643863800)
 
 Dava, davalı kooperatifin 24/05/2015 tarihinde yapılan 2014 hesap yılı olağan genel kurul toplantısında alınan kararların iptali istemine ilişkindir.
 

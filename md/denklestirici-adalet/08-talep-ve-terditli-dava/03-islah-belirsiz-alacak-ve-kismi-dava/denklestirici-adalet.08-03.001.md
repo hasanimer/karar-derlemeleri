@@ -36,6 +36,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 3. HD 2025/2426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147761400)
+
 Davacı vekili; müvekkilinin davalı şirketin inşaat projesinden 2+1 80 m2 deniz manzaralı, Haziran 2020 teslim tarihli daireyi satın aldığını ve dairenin bedelini ödediğini, ancak davalı şirket sözleşmeye konu daireyi 1+1 m² boyutunda yaptığını, davalı şirkete ayıplı ifa nedeniyle sözleşmeden dönme talebinin 27 Ağustos 2021 tarihli ihtarnamesi ile ihbar edildiğini belirterek dava konusu dairenin ayıplı olması nedeni ile sözleşmeden dönme ile fazlaya ilişkin hakları saklı kalmak kaydı ile ödenen 360.000,00 TL'nin sözleşmede taraflarca kararlaştırılan aylık %1,9 faiz oranıyla (yıllık %22,8) ödeme tarihlerinden itibaren işleyecek faizi ile iadesini, HMK md.
 
 …
@@ -52,6 +54,8 @@ alırken yasal faizle birlikte alabileceğinin açıkça düzenlendiği, davacı
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117588100)
 
 Davacı vekili; müvekkilinin Merkez ... Köyü 1711 parsel sayılı taşınmazı tapu tahsis belgesi ile 02.12.1985 tarihinde davalıdan satın alarak bedelini ödediğini, ancak tapu tahsis belgesi ile Belediye Başkanlığına başvurduğunda tapu verilemeyeceğinin söylendiğini, taşınmaz üzerine kendisi tarafından bina yapılarak ayrıca harcama yapıldığını ileri sürerek; ödenmiş olan tapu bedelinin günümüze uyarlanmış değerinden fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 10.000,00 TL'nin yasal faizi ile birlikte davalıdan tahsilini talep etmiş, 30.03.2021 tarihli ıslah dilekçesi ile dava konusu edilen taşınmazın tespit edilecek olan rayiç bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -76,6 +80,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 7. HD 2023/4870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980330000)
+
 Davacı vekili dava dilekçesinde; davalıların murisi ... ile davacılar arasında imzalanan 16.05.2011 tarihli sözleşme neticesinde taşınmazın 6000 m²'lik kısmının 33.000,00 TL bedel karşılığında davacılara satıldığını, ancak taşınmazın tapusunun devredilmediğini, davacı ... tarafından taşınmaz üzerinde ev yaptırıldığını belirterek taşınmazın 6000 m²'lik tapu kaydının iptali ile davacılar adına 1/2'şer oranda tesciline, mümkün olmaması halinde verilen paranın güncel karşılığı ile taşınmaz üzerindeki değerli yapının karşılığı olarak şimdilik 1.000,00 TL'nin ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -91,6 +97,8 @@ Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965238300)
 
 Davacı; 17.04.2012 tarihli gayrimenkul satış ve inşaat yapım sözleşmesi ile Esenyurt'ta bulunan 2945 ada 36 parsel A9 blok 15. kat 152 no.lu bağımsız bölümün 119.000,00 TL bedelle satışının gerçekleştirildiğini, sözleşme tarihinden itibaren 30 ay olan teslim süresinin 17.10.2014 tarihinde dolduğunu, tüm ödemelerini yerine getirmesine rağmen 5 yıldır daire teslimi için beklediğini, bu nedenlerle mağduriyetinin doğduğunu ileri sürerek; ödenen 119.000,00 TL'nin denkleştirici adalet prensibi çerçevesinde güncellenerek hesaplanacak bedelin dava tarihinden itibaren avans faizi ile tahsilini istemiş, 19.04.2019 tarihli bedel artırım dilekçesi ile talebini 267.819,88 TL'ye yükseltmiştir.
 
@@ -110,6 +118,8 @@ Bu kapsamda, somut olayda ilk derece mahkemesince alınan bilirkişi raporunda d
 
 ## Yargıtay 3. HD 2023/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884905100)
+
 Davacılar; davalı ile imzaladıkları 03.06.1986 tarihli harici taşınmaz satış sözleşmesi uyarınca, toplam 105.000.000 TL ödeyerek davaya konu 15 nolu daireyi satın aldıklarını, ancak halen zilyetliklerinde bulunan işbu dairenin tapusunun davalı tarafından verilmediğini ileri sürerek; öncelikle dava konusu taşınmazın tapu kaydının iptali ile adlarına kayıt ve tescilini, olmadığı takdirde fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik, ödedikleri 105.000 TL'nin denkleştirici adalet ilkesine göre ulaşacağı miktarın davalıdan tahsilini talep etmişler; 19.04.2021 tarihli dilekçe ile taleplerini 1.497.131,06 TL olarak belirlemişlerdir.
 
 …
@@ -126,6 +136,8 @@ Somut uyuşmazlıkta; taraflar arasında harici olarak düzenlenen taşınmaz sa
 
 ## Yargıtay 3. HD 2017/13921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391079900)
+
 Davacı; davalı ile aralarında akdedilen 23.01.2001 tarihli harici satış sözleşmesi ile davalının dava konusu taşınmazı 15.000 TL bedel karşılığında satmayı taahhüt ettiğini, sözleşme tarihinde 8.000 TL'nin peşin olarak, 2001 yılı Aralık ayında ise 5.000 ...
 
 …
@@ -139,6 +151,8 @@ SONUÇ : Yukarıda (1) no'lu bentte açıklanan nedenle davalının, asıl davay
 
 ## Yargıtay 3. HD 2012/19453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528939300)
+
 Mahkemece; davacıların ... İcra Müdürlüğü'nün 2006/3595 esas sayılı icra dosyasıyla davalı tarafa borçlu olmadığının tespitine karar verilmiştir.
 
 …
@@ -150,11 +164,15 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2012/14574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537242700)
+
 Davada dayanılan 27.05.1992 tarihli sözleşme tapulu taşınmaza ilişkin olmasına rağmen resmi biçimde yapılmadığından geçersizdir (TMK.md.706, MK. md.634, BK.213, T.Kanunu md.26) O nedenle geçerli sözleşmelerde olduğu gibi taraflarına hak ve borç doğurmaz. Bu durumda davacı, bu geçersiz sözleşme nedeniyle davalıya verdiği bedeli, ancak sebepsiz zenginleşme kuralları nedeniyle geri isteyebilir.Taraflar arasındaki hukuksal ilişki sebepsiz zenginleşme kuralları uyarınca tasfiye edilirken denkleştirici adalet kuralı hiç bir zaman göz ardı edilmemelidir. Bu husus hem hakkaniyetin, hem gerçek adaletin bir gereğidir.
 Bu bakımdan iadeye karar verilirken satış bedeli olarak verilen paranın alım gücünün ilk ödeme tarihindeki alım gücüne ulaştırılması gerekir.O halde denkleştirici adalet kuralı gereğince davacının ödediği paranın çeşitli ekonomik etkenler nedeniyle azalan alım gücünün, işçi ücreti, enflasyon, tüketici eşya fiyat endeksi, altın ve döviz kurlarındaki artışlar, memur maaş ve işçi ücretlerindeki artışlar vs. ortalamaları alınarak ödediği tarihten dava tarihine kadar ulaşacağı alım gücünün değerinin ne olabileceği konusunda uzman bilirkişiden nedenlerini açıklayıcı denetime elverişli rapor alınarak, arsa bedeli olarak bu miktarın tahsiline karar verilmesi gerekirken, yanılgılı değerlendirme ile rayiç bedele hükmedilmesi usul ve yasaya uygun görülmemiştir.Kaldı ki; taşınmaz geçersiz sözleşme ile davacıya satılmış ise de, dava tarihi itibariyle davacı tarafından henüz boşaltılarak teslim edilmediği için bu davanın açılmasında hukuki yararı da bulunmamaktadır.Bu nedenle, davacının davalılara verdiği bedeli ve tarafların serbest iradesi ile düzenlediği sözleşme uyarınca zararını taşınmazın tesliminden sonra isteyebileceği gözetilmeden, yazılı şekilde davanın kısmen kabulü doğru
 görülmemiştir.Bunların dışında, ıslah edilen kısım için ıslah tarihinden itibaren faiz yürütülmesi gerekirken, kısmi dava tarihinden başlatılması da usul ve yasaya uygun görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 07.06.2012 tarihinde oybirliğiyle karar verildi.
 
 ## İstanbul BAM 3. HD 2025/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118339400)
 
 Dava ,kaçak tahakkuk bedeli nedeniyle istirdat ve munzam zarar talebine ilişkindir.
 
@@ -168,6 +186,8 @@ Yargılama sırasında 2 ayrı elektrik mühendisi bilirkişiden alınan bilirki
 
 ## İstanbul BAM 45. HD 2024/1665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099419400)
+
 Bu durumda mahkemece ilgili Belediyeye yeniden müzekkere yazılıp, dava konusu taşınmazın ruhsat dosyasının, davacı tarafça sözleşme konusu taşınmaza ilişkin yapılan tüm işlem evraklarının, yenileme dahil tüm ruhsatların, işlem talep dilekçelerinin eksiksiz olarak gönderilmesinin istenmesi, söz konusu eksiklik tamamlandıktan sonra, davacı tarafça yapılan iş ve işlemler var ise bunların 09/04/2017 tarihli İmar Yapı Ruhsatı Danışmanlığı Hizmet Sözleşmesinde belirlenen yükümlülükler kapsamında olup olmadığı hususunda ve davacı itirazlarını karşılar şekilde bilirkişi heyetinden ek rapor alınması gerekirken eksik incelemeye dayalı olarak karar verildiğinden, davacı vekilinin asıl dava yönünden istinaf başvurusunun kabulüne karar vermek gerekmiştir. Birleşen dava ise; davalı tarafça sözleşme konusu edimlerin yerine getirilmediği ve davalı tarafa sözleşme gereği verilen çeklerin bedelsiz kaldığı ancak çek bedellerinin ödenmiş olması sebebiyle davalı tarafın sebepsiz zenginleştiği iddiası ile kısmi çek bedellerinin denkleştirici adalet ilkesi uyarınca tahsili istemine ilişkin olup dava kısmi dava şeklinde 50.000,00 TL bedel üzerinden açılmıştır.
 Davacı birleşen davalı, çeklerin birleşen dosya davalısı ...'ye verildiğini, ...'nin sözleşmenin tarafı olmayıp çeklerin sözleşme gereği verildiğine dair herhangi bir protokol ve sözleşmede yapılan bir atıf da bulunmadığı için çeklerin sözleşme gereği verildiği hususunda ispat yükünün birleşen davacı üzerinde olduğunu ileri sürmüştür. Taraflar arasında imzalanan İmar Yapı Ruhsatı Danışmanlığı Hizmet Sözleşmesi'nin davacı birleşen davalı şirket adına birleşen dosya davalısı ... tarafından imzalandığı, 09/11/2017 tarihli İnançlı Temlik ve Teminat Sözleşmesinin 09/04/2017 tarihli sözleşmeye yapılan atıflarla ... ile dava dışı ... San. ve Tic. Ltd.
 
@@ -177,9 +197,13 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1- Asıl dosya davacıs
 
 ## Ankara BAM 24. HD 2023/1835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980311900)
+
 Bilirkişi heyetinin 07/02/2023 tarihli raporunda, davacıların denkleştirici adalet ilkesi gereğince talep edebileceği tazminat miktarının 2.026.441,29 TL, faturadan kaynaklı masraf ve giderlerin 166.729,66 TL olduğu, davacıların inşaatın yapılmaması nedeniyle 2.357.731,18 TL zararı bulunduğu açıklanmış, davacılar vekilinin 05/04/2023 tarihli ıslah dilekçesi ile ödenen bedel yönünden denkleştirici adalet ilkesi gereğince talebini 2.026.441,20 TL olarak diğer talepler ile birlikte toplam 4.184.172,47 TL olarak artırdıklarını belirtmiş, rapora karşı davalı vekili tarafından itiraz edilmiştir.
 
 ## İstanbul BAM 35. HD 2022/1032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746380200)
 
 Ayrıca alınan tüm raporlar arasında çelişki bulunup son raporun çelişkileri giderecek mahiyette olması gerektiğinden ilk raporlarla farklı olan düşüncelerin neden kaynaklandığının raporda açık bir şekilde ifade edilmesi gerektiği ve en önemlisi davacı tarafın kar mahrumiyetine ilişkin talebi yönünde raporda değerlendirme yapılması gerektiği, dava dilekçesinde davacının 818 sayılı TBK 105. maddeye taalluk eden ve fazlaya ilişkin hertürlü hakkı saklı tutularak 951.983,00.TL zararın tahsilini talep ettiği, munzam zararın kazanç kaybınıda içerdiği ve ayrıca 6098 sayılı TBK 112. madde ve 818 Sayılı BK'nun 96. maddesine göre alacaklının borçludan borcun hiç veya gereği gibi ifa edilmemesi nedeniyle tazminat isteyebilmesi için bu yüzden bir zarara uğramış olması şartını araması ve sözleşmeden kaynaklanan zararın müsbet zarar olabileceği gibi menfi zarar da olabileceği, borçlunun edayı gereği gibi ve vaktinde yerine getirseydi alacaklının mameleki ne durumda olacak idi ise aradaki farkın müsbet zararı göstereceği ve bu zararın kar mahrumiyetini de kapsadığı hususları dikkate alınarak, kar mahrumiyetine ilişkin delillerin toplanıp değerlendirilmesi" gerektiği kanaatiyle verilen kararın
 temyizi kabil olarak kaldırıldığı, Dosyanın gönderildiği ilk derece mahkemesince yeniden inceleme yapılmaksızın Dairemizce karar verilmesinin mümkün olduğu belirtilerek dosyanın iade edilmesi üzerine verilen kararın Dairemizin 2018/628-779 Esas ve Karar sayılı ilamıyla yeniden ve kesin olarak kaldırıldığı, Mahkemece devam eden yargılamada mali müşavir, hukukçu ve uzman entomologtan oluşan bilirkişi heyetinden iki ayrı ek rapor alındığı, bilirkişilerin; taraflar arasındaki ilişkiye konu mecurun davacıya gizli ayıplı olarak teslim edildiğinin dosyadaki mevcut raporlar ile sabit olduğu, davacının bu nedenle kâr mahrumiyet talebinde bulunabileceği, önceki bilirkişi heyetlerince, dosyaya mübrez emsal nitelikteki Çobançeşme Fidanlığına ait fizibilite raporunun ve Yalova Bahçe Kültürleri Araştırma Enstitüsünün 09/07/1996 ve 15/06/1990 tarihli Ankara Ziraî Mücadele Araştırma Enstitüsünün 05/07/2000 tarihli raporları incelendiğinde taraflar arasındaki ilişkiye konu mecurun ayıplı olarak teslim edildiği ve davacının kâr mahrumiyetinin dayanağı hususlarında çelişki kalmadığı, davacının 01/01/2001 tarihinden itibaren 4.955.000,00 TL kâr mahrumiyeti ve 951.963,00 TL yatırım harcama tutarları
@@ -191,6 +215,8 @@ H Ü K Ü M: Yukarıda açıklanan nedenlerle, A)Davacının istinaf başvurusun
 
 ## İstanbul BAM 43. HD 2022/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743854800)
+
 Somut olayda, Rekabet Kurulu'nun kararlarına göre, taraflar arasındaki intifa sözleşmesinin 18.09.2010 tarihine kadar Rekabet Kurumu'nun 2002/2 sayılı tebliğinde yer alan muafiyetten yararlanabildiği, bu durumda dava konusu intifa sözleşmesinin 23.08.2005 tarihinden 18.09.2010 tarihine kadar uygulama süresi olduğu, 05.12.2012 tarihi itibariyle intifanın terkin edilmiş olduğu sabit olup, 05.12.2012 ile 23.08.2015 tarihleri arası dönem için kullanamadığı intifa süresine isabet eden kısmı davalıdan sebepsiz zenginleşme hükümlerine göre talep edebileceği, ilk derece mahkemesince hükme esas alınan bilirkişi raporunda, bu dönem için denkleştirici adalet ilkesine göre güncellenmiş değerin dava tarihi itibari ile 935.590,67 TL olarak hesaplandığı, davacının intifa terkininde karşılıksız kalan kısma tekabül eden tutara karşılık 947.984,00 TL’yi göstermiş ise de, denetime elverişli raporda hesaplanan 935.590,67 TL esas alınması gerekirken davacı alacağının 1.073.527,00 TL olarak kabulü doğru olmamıştır.
 Diğer taraftan, davalı tarafça, 08.04.2013 tarihinde dava konusu edilen alacağa ilişkin olarak ihtirazi kayıt altında 470.214,77 TL ödeme yaptığı ihtilafsız olup, davalının bu ödemesinin davacının 935.590,67 TL alacağından mahsubu sonucunda, bakiye 465.375,90 TL’ye hükmedilmesi gerekirken yanılgılı gerekçe ile yazılı şekilde karar verilmesi de doğru değildir. Bununla birlikte, dava tarihinde yürürlükte bulunan 6098 sayılı TBK'nun 117/2 maddesi uyarınca, sebepsiz zenginleşmede sebepsiz zenginleşenin iyiniyetli olduğu hallerde temerrüt için bildirim şarttır. Somut olayda sebepsiz zenginleşen davalının kötüniyetli olduğunu gösteren bilgi ve belgeye rastlanılmadığı gibi, intifa terkin edilmeden önce açılan ve bu nedenle erken açılan davanın reddine karar verilen İstanbul 14. Asliye Ticaret Mahkemesinin 2012/58 E. (bozma sonrası yeni esası 2015/323) sayılı dosyasındaki dava tarihi itibariyle davalının temerrüde düştüğünden söz edilemez. Bu nedenle hükmedilen alacağa dava tarihinden itibaren faiz yürütülmesi gerekmiştir.
 
@@ -199,6 +225,8 @@ Diğer taraftan, davalı tarafça, 08.04.2013 tarihinde dava konusu edilen alaca
 HÜKÜM:Yukarıda açıklanan nedenlerle: Taraflar vekillerinin istinaf başvurusunun KISMEN KABULÜ İLE, İstinaf incelemesine konu ilk derece mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca, KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2020/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601842900)
 
 Benzer uygulama dava açıldığı tarihte yürürlükte bulunan 5411 sayılı Bankacılık Kanunu'nun 62. maddesinde de yer almaktadır ( Yargıtay 11 HD, 07/10/2019 tarih, 2018/4989 -2019/6258 E.K sayılı ilamı). Buna göre, anılan bedele yönelik zamanaşımı sürecini başlatan hesap sahibi işlemlerine ve bankaca hesap sahiplerine tebligat yapıldığına dair belge ibraz edilemediğinden davalının zamanaşımına yönelik istinaf sebebi yerinde değildir.Uyuşmazlık, davalı bankanın davacılar adına bloke edilen tutardan mı yoksa bu tutarın denkleştirici adalet kuralı gereğince, dava tarihi itibariyle belirlenecek güncel değerinden mi sorumlu tutulup tutulmadığı noktasında toplanmaktadır.Dosya kapsamında yer alan İstanbul Bayrampaşa Tapu Sicil Muhafızlığı tarafından Beden Terbiyesi Genel Müdürlüğü İstanbul Bölge Başkanlığına ve ...Bankası Bayrampaşa Şube Müdürlüğüne gönderilen ... yevmiye nolu 05.12.1978 tarihli yazılarda, sözkonusu taşınmazların Eyüp 1.
 Asliye Hukuk Hakimliğinin 04.04.1973 tarih ve 1973/35 esas sayılı kararı uyarınca, idare adına istimlakına karar verilen taşınmazların tescil edildiğini, ancak taşınmaz malikleri itiraz olduğundan davalı olan taşınmazlar hakkında Eyüp Tapulama Hakimliğinin 1976/27 Esas sayılı davanın devam ettiği, bloke edilen istimlak bedelinin ilerde mahkemece tayin ve tespit edilecek maliklerine ödenmek üzere bankada bloke durdurulması bildirilmiştir.Eyüp 1.Asliye Hukuk Mahkemesi'nin 14/07/1995 tarih, 1985/68 Esas ve 1995/450 karar sayılı ilamı ile kamulaştırılan taşınmazların maliklerinin davacıların olduğunun tespit edildiği, kararın temyiz ve karar düzeltme safhalarından geçmek suretiyle 29.01.1999 tarihinde kesinleştiği görülmüştür.O halde, davalı banka nezdinde bloke edilen kamulaştırma bedelinin ileride hak sahiplerine ödenmesi, devam eden Tapulama Hakimliğinin 1976/27 Esas sayılı dava sonucuna göre belirleneceği hususu davalı bankanın bilgisi dahilinde olduğuna göre, davalı banka yönünden; dava konusu bloke konulan kamulaştırma bedeli yukarıda anılan dava sonuçlanınca hak sahibine ödenecek bir emanet ve aynı zamanda ileride belirlenecek hak sahiplerine ödemekle yükümlü olduğu bir borç

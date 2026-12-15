@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2015/2333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198992700)
+
 Davacı Hazine vekili 21/11/2006 havale tarihli dilekçe ile, dava dilekçesinde sınırlarını bildirdiği ....... beldesi .......... Mahalle mevkiinde bulunan toplam 2850,84 m² yüzölçümlü taşınmazın tapuda kayıtlı olmadığı, devletin hüküm ve tasarrufu altında bulunduğu, davalının havuz ve yapı yapmak, muhtelif cins ve yaşta meyve ve narenciye ağaçları dikmek suretiyle haksız kullanımında bulunduğu iddiasıyla davalının el atmasının önlenmesine, taşınmaz üzerindeki muhdesatların kal'ine ve taşınmazın Hazine adına tesciline karar verilmesini istemiştir.
 
 Mahkemece, davanın kabulü ile bilirkişiler .........., ......, ...........ve ..........lı tarafından tanzim olunan 13.07.2007 tarihli rapor ve eki krokide (B) harfiyle gösterilen 2243,32 m² bölüm ile 229,02 m²'lik toplam 2472,34 m² taşınmazın son parsel sayısı verilmek üzere Hazine adına tesciline, bu bölüme ilişkin davalının elatmasının önlenmesine, taşınmaz üzerindeki yaşı ve sayısı belirlenen inşai ve zirai muhdesatların masrafı davalıdan alınmak suretiyle kal'ine karar verilmiş, hüküm davalı gerçek kişi vekili tarafından duruşma istemli olarak temyiz edilmiştir.
@@ -36,10 +38,14 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı gerçek kişi vekilinin temyiz
 
 ## Yargıtay 20. HD 2015/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193026900)
+
 Çekişmeli taşınmazın bulunduğu bölgeyi kapsayan 1960 ve 1984 tarihlerinde düzenlenen memleket haritalarının dayanağın olan hava fotoğrafları çekim tarihleri de belirlenerek bulunduğu yerden getirtildikten sonra, dava dosyası raporu hükme dayanak alınan orman bilirkişisine verilerek, memleket haritasının ve hava fotoğrafların (1/25000 ve 1/5000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte harita ve hava fotoğrafları üzerinde gösterir ve hava fotoğrafları özellikle stereoskopik alet ile üç boyutlu olarak incelemeye tâbi tutularak çekişmeli taşınmazların niteliği, çekim tarihinde taşınmaz üzerindeki bitki örtüsü, ağaçların cinsi, yaşı, dağılımı ve kapalılık durumu ile kullanım durumunu ve memleket haritasındaki yeşil rengin neden kaynaklandığını belirtir şekilde müşterek imzalı, açıklamalı ve krokili ek rapor alınıp, dosyaya konulması,
 …
 
 ## Yargıtay 20. HD 2015/125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192106300)
 
 Davacı vekili, 05.12.2011 tarihli dava dilekçesinde sınırları yazılı, ... Köyünde bulunan taşınmazın tapuda kayıtlı olmadığını, 3402 sayılı Kanunun 14 ve 17. maddelerinde yazılı şartların davacı yararına gerçekleştiğini bildirerek, Medenî Kanunun 713. maddesine göre davacı adına tescilini istemiştir.
 
@@ -54,9 +60,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı Hazinenin temyiz itirazların�
 
 ## Yargıtay 20. HD 2014/10353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380762600)
+
 Hükme dayanak orman bilirkişi tarafından 1957 tarihli memleket haritasının uygulandığı belirtilmiş ise de elde edildiği hava fotoğrafı uygulanmamış, çekişmeli taşınmazlar hava fotoğrafı üzerinde gösterilmemiştir. Bu nedenle, 1957 tarihli memleket haritasının elde edildiği hava fotoğrafları bulunduğu yerden getirtildikten sonra; dava dosyası raporu hükme dayanak alınan orman bilirkişisine verilerek, getirtilen hava fotoğrafı ile kadastro paftası ölçekleri bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) denkleştirildikten sonra, hava fotoğrafı ve kadastro paftası komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte hava fotoğrafı üzerinde gösterir ve hava fotoğrafı üzerinde stereoskobik inceleme yapılarak, çekim tarihinde taşınmazlar üzerindeki bitki örtüsü ve kullanım durumu ile niteliğini açıklar ek rapor alınıp, …
 
 ## Yargıtay 20. HD 2014/9243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107366400)
 
 Davacı Hazine, G. Köyü .. ada .. parsel sayılı, 25234,89 m² yüzölçümündeki taşınmazın tapuda davalılar adına kayıtlı olduğunu, yörede 1988 yılında yapılan 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartılıp işlemin kesinleştiğini ileri sürerek, davalılar adına olan tapu kaydının iptali ile Hazine adına tescili ile müdahalenin men’i istemiyle dava açmış, 02.04.2012 tarihli dilekçesi ile de, taşınmazın 2/B sahasında kalmadığı, ancak eylemli orman olması nedeniyle tapu kaydının iptaliyle orman niteliği ile Hazine adına tescili yönünde davayı ıslah etmiş, Orman Yönetimi de aynı iddia ile davaya katılmıştır.
 
@@ -72,6 +82,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalılar vekili ve müdahil Orman Y�
 
 ## Yargıtay 20. HD 2014/9148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812853900)
+
 Davacılar, tapu kaydına dayanarak yörede 2005 yılında ilk kez yapılan ve 12.07.2005 tarihinde ilân edilen orman kadastrosu ve 2/B uygulaması sırasında Çorlu ilçesi, Yenice köyünde bulunan 111 ada 15 sayılı parselin orman sınırı içine alınması işleminin yanlış olduğunu ileri sürerek, bu yere ait sınırlamanın iptali istemiyle dava açmıştır.
 
 Mahkemece, davacıların davasının kısmen kabulü ile Tekirdağ ili, Çorlu ilçesi, Yenice beldesi 111 ada 15 parsel sayılı taşınmazın bilirkişi heyetinin 24/11/2013 tarihli raporunda (a2) ile gösterilen 1.709,58 m2'lik ve (a3) ile gösterilen 40,20 m2'lik kısımlarının orman tahdit sınırı dışına çıkarılmasına, (a1) ile gösterilen 2138,14 m2'lik kısım yönünden açılmış olan davanın reddine, Çevre ve Orman Bakanlığı (Orman ve Su İşleri Bakanlığı) yönünden açılmış olan davanın, davalının taraf sıfatı bulunmadığı anlaşıldığından dava şartı yokluğundan usûlden reddine karar verilmiş, hüküm davalılar Orman Yönetimi, Orman ve Su İşleri Bakanlığı ile davacı gerçek kişiler tarafından temyiz edilmiştir.
@@ -86,6 +98,8 @@ Mahkemece, davacıların davasının kısmen kabulü ile Tekirdağ ili, Çorlu i
 
 ## Yargıtay 20. HD 2014/8247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107365300)
+
 Mahkemece, davanın reddine karar verilmiş, davacı Orman Yönetimi tarafından hükmün temyiz edilmesi üzerine, Yargıtay 20. Hukuk Dairesinin 28/06/2012 gün ve 2012/1975-9706 sayılı kararıyla bozulmuştur.
 
 Hükmüne uyulan bozma kararında özetle: \[tüm dosya kapsamından, yörede henüz 4785 sayılı Kanun hükümlerine göre orman kadastrosunun yapılmadığı, Orman Yönetiminin kesinleşen orman kadastrosuna göre dava açtığı ve mahkemece yapılan keşifte, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına dayalı olarak, 02 Eylül 1986 tarihli Resmî Gazetede yayımlanan 6831 sayılı Orman Kanununa Göre Orman Kadastrosu ve Aynı Kanunun 2/B maddesinin Uygulanması Hakkındaki Yönetmeliğin 54. maddesi uyarınca hazırlanan Orman Kadastrosu Teknik İzahnamesinin 49. maddesinde yazılı “orman sınır noktası ve hatların uygulanmasında tutanaklardan, orman kadastro haritasından, hava fotoğraflarından, varsa ölçü karnelerinden, nirengi, poligon, röper noktalarından yararlanılacağı, sınırlama tutanakları ile orman kadastro haritaları arasında çekişme olduğunda ölçü değerleri ve tutanaktaki ifadeler arazinin durumuna göre inceleneceği, hangisi daha çok uyum gösteriyorsa ve gerçek duruma uygun ise o esas alınacağı” hükmü ile 15.07.2004 tarihli Resmî Gazetede yayımlanan Orman Kadastrosunun Uygulanması Hakkında Yönetmeliğin “Teknik İşler” başlıklı Dokuzuncu Bölümde yazılı esaslar gözönünde
@@ -97,19 +111,27 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetiminin temyiz itir
 
 ## Yargıtay 20. HD 2014/8019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386644400)
+
 Dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; orman kadastro haritası ile kadastro paftası birbiri üzerine aplike edilmek suretiyle, dava dilekçesi ve ekindeki krokide davalı alan olarak gösterilen bölümün, orman sınırları içinde kalan bölümüyle 2/B madde uygulamasına konu edilen bölümünün kroki üzerinde gösterilmesi, yine, Orman Yönetiminin dava dilekçesi ve ekindeki krokiye göre 2/B madde uygulamasının iptalini istediği bölümün kadastro paftası, 1981 tarihli memleket haritası ile dayanağı hava fotoğrafları ve 2/B madde haritası ölçekleri eşitlenerek çakıştırılmak suretiyle düzenlenecek haritalar üzerinde gösterilmesi, yine, 1982 tarihli memleket haritasının dayanağı hava fotoğraflarının, stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmazlar üzerindeki bitki örtüsünün niteliği ile bitki örtüsünü oluşturan ağaçların cinsi, yaşı, kapalılık oranı, hakim ağaç türü, kullanım şekli ile memleket haritası ve hava fotoğraflarındaki belirlemeye göre 2/B'lik alanın 31.12.1982 tarihinden önce nitelik yitirip yitirmediği hususunu da açıklayıcı krokili ek rapor alınarak, …
 
 ## Yargıtay 20. HD 2014/8004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386943600)
 
 2\) 1983 yılına ait memleket haritası ve dayanağı hava fotoğrafları getirtilerek, dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunun çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının stereoskop vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmazlar üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hakim ağaç türü ve kullanım şeklinin detaylı olarak incelenmesi ve dava konusu taşınmazların 31/12/1981 tarihinden önce nitelik yitirip yitirmedikleri, kendi haline bırakıldığında tekrar orman haline gelip gelmeyeceği konusunda orman bilirkişilerden açıklamalı müşterek imzalı ek rapor
 kendilerinden alınarak,bu dosya içine konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
 
 ## Yargıtay 20. HD 2014/6499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379255900)
+
 Oysa; davacı vekilinin hem temyiz dilekçesi, hem de karar düzeltme dilekçeleri ekinde sunduğu ve bir örneği dosyada bulunan dava konusu 824 parsel sayılı taşınmaza batı yönde komşu olan 823 sayılı parselin güneyinde bulunan ve 823 sayılı parselin devamı niteliğindeki taşınmaza ilişkin ... Sulh Hukuk Mahkemesinin 2008/86 Esasında açılan aynı nitelikteki tescil davasında bu mahkemece hükme esas alınan fen bilirkişisi ... ve ziraat bilirkişi ... ve Orman Yüksek Mühendisi ... tarafından düzenlenen 07/06/2010 tarihli müşterek raporlarında;
 823 sayılı parselin güneyinde bulunan tescile konu taşınmazın hem 1964 yılına ait hava fotoğrafına 1959 yılına ait memleket haritasına ve kesinleşen tahdide göre (A) harfi ile gösterilen 2184,39 m2'lik kısmının kesinleşen tahdit sınırları dışında orman sayılmayan, (B) harfi ile gösterilen 505,46 m2'lik bölümünün de kesinleşen tahdit sınırları içinde orman sayılan yerlerden olduğu, sözü edilen bu raporda dahi, karar düzeltme konusu edilen ve 824 sayılı parselin güneyinde kalan ve bu parselin devamı niteliğindeki çekişmeli taşınmazın tamamının kesinleşen orman tahdit sınırları dışında ve orman sayılmayan yerlerden olarak haritasında gösterildiği anlaşılmaktadır.
 
 ## Yargıtay 20. HD 2014/6113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379350700)
 
 Mahkemece bozma ilâmına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiş, kararın Hazine tarafından temyizi üzerine, Yargıtay 20. Hukuk Dairesince bozulmuştur.
 
@@ -122,6 +144,8 @@ Mahkemce bozma ilâmına uyularak yapılan yargılama sonucunda dayanak kaydın 
 
 ## Yargıtay 20. HD 2014/5943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378681300)
+
 Kadastro sırasında ... Köyü 106 ada 198 parsel sayılı 22715,18 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı adına tesbit edilmiştir. Davacı Hazine, dava konusu parselin Devletin hüküm ve tasarrufu altında bulunan yerler ile kaçak ve yitik kişilerden kalma yerlerden olduğu iddiasıyla dava açmış, katılan davacı ... Yönetimi 11/05/2010 tarihli harçlı dilekçesiyle taşınmazın orman vasfında olduğu iddiasıyla davaya katılmıştır. Mahkemece, Hazinenin açtığı davanın reddine, Orman Yönetiminin açtığı davanın kabulüne ve dava konusu ... İli, ... İlçesi, ... Köyü, 106 ada 198 parsel sayılı taşınmazın tesbitinin iptali ile orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hükmün davacı Hazine ve davalı ... tarafından temyizi üzerine Dairenin 21/02/2012 gün ve 2012/1511 E. 2012/2411 K. sayısı ile; \[''Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraza ilişkindir. Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce yapılan ve 16/04/2007 ilâ 16/10/2007 tarihleri arasında ilân edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması vardır.
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve taşınmazın orman sayılan yerlerden olduğu belirlendiğine göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün onanmasına''] karar verilmiştir.Davalı gerçek kişi, karar düzeltme dilekçesinde; Yargıtayın ''Dava konusu taşınmazın 2007 yılında yapılıp kesinleşen orman kadastrosu snırları dışında ve orman sayılmayan yerlerden olduğu, 150 yılı aşkın tarım arazisi olduğu halde tahdit dışındaki yerin orman içi açıklığı kabul edilemeyeceği, orman bilirkişi raporunun kendi içinde ve ziraat raporu ile çelişkili olduğu, yerel mahkeme kararının yasaların açık hükmüne aykırı olduğu gerekçeleri ile onama kararının kaldırılarak yerel mahkeme kararının bozulmasını istemiştir.Davalı gerçek kişinin karar düzeltme dilekçesinin incelenmesinde; çekişmeli taşınmazın bulunduğu yerde, tesbit tarihinden önce yapılan ve 16/04/2007 ilâ 16/10/2007 tarihleri arasında ilân edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması vardır. Bu uygulamada dava konusu taşınmaz orman sınırları dışında bırakılmıştır.
 Orman bilirkişi raporunda çekişmeli taşınmazın kesinleşen tahdit dışında orman sayılmayan yerlerden olduğu, ancak; hava fotoğrafı ve memleket haritasına dayalı olarak yapılan incelemede taşınmazın orman içi açıklığı konumunda, orman bütünlüğünü bozan % 10-35 eğimde orman sayılan yerlerden olduğu belirtilmiş, taşınmazın konumu memleket haritasında işaretlenmişir. Ziraat bilirkişi raporunda taşınmazın yer yer % 6 - 7 oranında taşlık, %5-10 eğimde tarıma elverişli tarım arazısı olduğu, ancak meyil ve hava fotoğrafı ile haritalar dikkate alındığında orman sayılan yerlerden olduğu belirtilmiştir.Somut olayda; yörede 2007 yılında 3402 sayılı Kadastro Kanununun 5304 sayılı Kanun ile değişik 4. Maddesi gereğince yapılan kadastro çalışmalarında taşınmaz, daha önce kesinleşen orman kadastrosu dışında kaldığından halihazır durumu dikkate alınarak tarla olarak …
@@ -132,9 +156,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı gerçek kişinin karar düzelt
 
 ## Yargıtay 20. HD 2014/5927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378627200)
+
 Keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritası, kesinleşen orman kadastrosu, varsa aplikasyon ve 2/B madde uygulama haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine aplike edilerek düzenlenecek bu haritalarda komşu ve yakın komşu parsellerin birlikte gösterilmesi; hava fotoğrafları stereoskopik alet ile üç boyutlu olarak incelemeye tâbi tutularak çekişmeli taşınmazın niteliği ve üzerinde neler gözüktüğünü belirtir ayrıca memleket haritasındaki yeşil rengin neden kaynaklandığını açıklar, …
 
 ## Yargıtay 20. HD 2014/1826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/374732300)
 
 Davacı Bakanlığa izafeten Hazine, 29.09.2003 günlü asliye hukuk mahkemesine verdiği dava dilekçesinde; Alanya Tepe Mahallesi, 125 ada 5 sayılı parselin (imar uygulaması sonucu 1745, 1746, 1747, 1731, 1732, 1733, 1739 ve 1740 adaların), eylemli orman olduğu iddiası ile tapu kaydının iptalini ve orman niteliğiyle Hazine adına tescilini istemiş; asliye hukuk mahkemesince, dava konusu yerde 4999 sayılı Kanun hükümlerine göre orman kadastrosu yapıldığı ve davanın orman tahdidine itiraza dönüştüğü gerekçesiyle görevsizlik kararı verilip, dosya kadastro mahkemesine gönderilmiştir.
 
@@ -154,6 +182,8 @@ Mahkemece, 1963 tarihli memleket haritasının üretildiği hava fotoğrafları 
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak taşınmazın eski tarihli belgelerde orman sayılmayan yer olduğu, aynı zamanda çekişmeli taşınmazın 1970 yılında yapılan genel arazi kadastrosu sırasında tarla niteliğiyle gerçek kişiler adına tesbitinin yapılarak kesinleştiği, 1990 yılında yapılan orman kadastrosu sırasında orman sınırları dışında bırakıldığı, 2005 yılında yılında yapılan 4999 sayılı Kanun uygulamalarında da orman sınırları dışında bırakıldığı gibi üzerinde yaşları yirmi ilâ yüzon arasında değişen çok sayıda zeytin, badem, ceviz gibi meyve ağaçları bulunduğu belirlenerek ve mahkemece bozma öncesi tapu iptali ve tescil talebi yönünden verilen görevsizlik kararının bozmaya konu edilmeyerek kesinleştiği, eldeki davanın orman kadastrosuna itiraz niteliğinde bulunduğu gözönünde bulundurularak davanın reddine karar verilmesinde bir isabetsizlik bulunmadığına göre …
 
 ## Yargıtay 20. HD 2014/1491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107281300)
 
 Davacı gerçek kişiler, murisleri adına tesbit ve tescil edilen 118 ada 3 sayılı parselin dayanağı tapu kaydının bu yeri de kapsamına aldığı iddiasıyla dava açmıştır.
 

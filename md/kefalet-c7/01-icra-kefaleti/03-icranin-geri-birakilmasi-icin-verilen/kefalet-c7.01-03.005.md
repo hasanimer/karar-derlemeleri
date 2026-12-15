@@ -132,6 +132,8 @@ Bankası Kırıkkale Şubesi ile diğer tüm şubelerinde, Banka'ya karşı doğ
 
 ## Diyarbakır BAM 6. HD 2026/673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207225600)
+
 Davacı vekili; asıl borçlu .... ve kefillerinin müvekkili Bankanın .... Şubesi ile genel nakdi ve gayri nakdi kredi sözleşmesi ve .... card üyelik sözleşmesi imzaladıklarını, bu sözleşmelere istinaden taksitli ticari kredi, borçlu cari hesap ve ticari kredi kartı kredisi tahsis edildiğini, davalı ....'ın anılan sözleşmelerde müteselsil kefil olarak imzasının bulunduğu ve borçtan sorumlu olduğunu, borçlular tarafından kredi borcunun ödenmemesi üzerine kredi hesabının kat edildiğini, kredi borçlusu şirket ile yapılan görüşmeler ve gönderilen kat ihtarnamelerine rağmen borçların ödenmemesi üzerine .... İcra Müdürlüğünün ....
 
 …
@@ -165,6 +167,8 @@ Davacı vekili istinaf dilekçesinde özetle; davalılar ... ve ... hakkındaki 
 Çekten ve teminat mektubundan kaynaklanan gayri nakdi alacağın depo edilmesi kefiller yönünden nakit alacağın dışında bir sorumluluk doğurduğundan bu hususta genel kredi sözleşmesinde açık hüküm bulunması gerekmektedir. Genel kredi sözleşmesinde müşterinin çekten ve/veya teminat mektubundan kaynaklanan gayri nakdi alacağın depo edilmesinden sorumlu olduğuna ilişkin hüküm, müşteri hakkında yer alan hükümlerin kefiller hakkında da uygulanacağına yönelik bir atıf hükmü ile kefillerin de gayri nakdi alacağın depo edilmesinden sorumlu olması sonucunu doğurmayacaktır. Taraflar arasında akdedilen genel kredi sözleşmesinde kefillere yönelik ve kefillerin çek ile teminat mektubunun depo edilmesinden sorumlu olduğuna ilişkin açık sözleşme hükmü niteliğinde değildir.
 
 ## Tekirdağ BAM 4. HD 2026/547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207337200)
 
 Somut olayda, dosyada mevcut, hesabın kat edilerek ilgilisine tebliğe çıkarıldığına, banka alacağının muaccel hâle geldiğine dair bilgi ve belgelerin yaklaşık ispata yeterli olduğunu değerlendiren Dairemiz İİK'nin 257. maddesinde öngörülen şartların somut olayda gerçekleşmiş olduğu, asıl borçlu yönünden talebin rehnine, müteselsil kefil yönünden araç rehni müteselsil kefilin borçlarının teminatı olmadığından talebin kabulünün gerektiği sonucuna varmıştır. Dosya içinde bulunan ipotek belgelerinden, asıl borçluya kullandırılan kredi borcunun teminatını teşkil etmek üzere ipotek tesis edildiği, ipoteğin asıl borçlunun borcunun teminatını teşkil etmek üzere verildiği, müteselsil kefillerin borcuna karşılık verilmiş ipotek bulunmadığı, asıl borçlunun borcu ipotekle teminat altında olsa bile alacaklının ipoteğin paraya çevrilmesini talep etmeden müteselsil kefili takip edebileceği anlaşılmaktadır.
 
@@ -202,6 +206,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## İstanbul BAM 13. HD 2026/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196806200)
+
 İİK'nun 45 maddesindeki düzenleme emredici nitelikte olup, mahkemece re'sen nazara alınması gerektiği, öte yandan davalıların aşamalardaki tüm beyanlarında bu savunmayı ileri sürdükleri, buna göre mahkemece dava konusu genel kredi sözleşmesi kapsamında doğmuş ve doğacak borçları teminat altına alan ipotek sözleşmesi incelenerek, ipoteğin kredi lehdarı şirket yanında kefillerin kefalet sözleşmesinden doğan borçlarını da teminat altına alıp almadığı belirlenerek, İİK'nun 45 maddesi kapsamında ileri sürülen itirazın yerinde olup olmadığı, yerinde ise önce rehne müracaat kuralının hangi davalı veya davalılar bakımından uygulanabileceği, buna göre o davalı veya davalılar aleyhine usulüne uygun başlatılmış bir genel haciz yolu ile takip bulunup bulunmadığı hususunda bir karar verilmesi gerekirken, davalıların bu yöndeki savunmaları karşılanmaksızın hüküm tesisi isabetsiz olmuş, davalıların bu yöndeki istinaf sebebi haklı bulunmuştur.Dava konusu genel kredi sözleşmesinin.... maddesinde;
 "Müşteri’nin kredi borcunu (Taksitlendirilmiş kredilerde taksitlerden herhangi birini), masraf, komisyon ya da her türlü ad altındaki ücreti ödeme tarihinde/vadesinde ödenmemesi veya borcun Sözleşme Kapsamında muaccel hale gelmesi halinde; Müşteri, borcun hangi krediden doğduğuna ve bu kredi vadesine bakılmaksızın alacağın muaccel hale geldiği tarihten itibaren Banka’ca ...şeklinde çalıştırılan kredilere uygulanan en yüksek cari faiz oranının 2 Katı oranında gecikme faizi ödeyeceğini kabul ve taahhüt eder." hükmü mevcut olup, mahkemece bilirkişiye yerinde inceleme yetkisi verilmesine rağmen, ilgili banka şubesi nezdinde inceleme yapılmayarak bankadan talepte bulunulduğu, bankanın da temerrüt tarihi itibariyle en yüksek temerrüt faiz oranının yıllık %48 olduğunu bildirdiği, bilirkişinin bu oranı esas alarak faiz hesabı yaptığı anlaşılmıştır. Davalılar tarafından kök rapordaki faiz oranına sözleşme hükmüne uygun olmadığı gerekçesiyle itiraz edildiği, ne mahkeme gerekçesinde ne bilirkişi ek raporunda bu itirazın karşılanmadığı anlaşılmıştır.
 
@@ -210,6 +216,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 Tekirdağ Asliye Ticaret Mahkemesi'nin 22/02/2023 tarih ve 2022/470 Esas ve 2023/80 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192823100)
 
 Mahkemece; alacaklı talep eden vekilinin Ankara 62.
 

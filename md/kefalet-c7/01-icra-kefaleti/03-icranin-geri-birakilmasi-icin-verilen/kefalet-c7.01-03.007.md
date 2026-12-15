@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144289400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamının değerlendirilmesi neticesinde; dava icra takibine konu edilen davalı bankanın yetkili hamili olduğu, 01/03/2010 tanzim, 19/12/2017 vade tarihli, lehtarı ... Şti., keşidecisi ...
 
 …
@@ -34,6 +36,8 @@ itirazlarını gidermek üzere ek bilirkişi raporu alınmıştır.Davacılar ta
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2025/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159359400)
 
 Davalı ... dışındaki davalılar vekili cevap dilekçesinde özetle; müvekkillerinin temerrüte düşmediğini, ihtarnamede ödeme için verilen sürenin talep edilen miktar değerlendirildiğinde makul olmadığını, takibe konu kalemlerden müvekkilleri gerçek kişilerin hukuki sorumluluklarının bulunmadığını, faiz oranının fahiş olduğunu bildirerek davanın reddini istemiştir.
 
@@ -48,6 +52,8 @@ geçerli olduğunun göstergesi olduğunu, döviz limitli olarak 06/06/2016 tari
 TL'nin, davalı asıl borçlu şirket tarafından bankadaki bir hesapta depo edilmesi gerektiği, davanın 2.000.000,00 TL bedel üzerinden açıldığı yönünde kanaat bildirilmiştir.
 
 ## Sakarya BAM 7. HD 2025/659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133643900)
 
 Davalı vekili cevap dilekçesinde özetle; davanın haksız ve mesnetsiz olduğunu, gerçek duruma uygun düşmediğini, asıl borçlu şirkete dava açılmadığını, ...' ün ve Şengün Elektrik Endüstri Sanayi ve Ticaret A.Ş. nin borçlu gibi gösterilmiş olmasının da yerinde olmadığını, şahsının ve adı geçen davalı şirketin davacı T.
 
@@ -72,11 +78,15 @@ Davalıların savunması; Çoruh Elektrik Dağıtım A.Ş.'ye verilecek teminat 
 
 ## İstanbul BAM 13. HD 2025/531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160770100)
+
 Davacı yan öncelikle tarihsiz bu kefalet sözleşmesinin, alacağın dayandırıldığı üye işyeri sözleşmelerinden doğacak borçların teminatı olduğunu ispatla yükümlü olup, dosyaya bu yönde bir delil sunulmadığından, bu sözleşmelerden doğan borçtan davalının kefil sıfatıyla sorumlu tutulmasına da olanak yoktur. Dolayısıyla davacı banka nezdinde dava dışı şirketin üye iş yeri sözleşmesi hesabının açıldığı tarihin araştırılmasının sonuca etkisi bulunmamaktadır. Aksi yöndeki istinaf sebebi yerinde görülmemiştir. Sonuç itibariyle, ilk derece mahkemesinin davanın reddine yönelik kararında usul ve yasaya aykırı bir yön bulunmadığı gibi, kamu düzenine aykırılık da tespit edilmediğinden davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152162300)
 
 Davalı vekili cevap dilekçesinde özetle; davacılar tarafından keşide edilerek müvekkiline sunulan vekaletnameye göre kredinin yetkili kişi tarafından kullanıldığını, kullanılan kredinin bch kredisi olduğunu, 24/12/2017 tarihinden bu yana farklı tarihlerde kullanılan kredilerin şirketin bilgisi dışında kullanıldığı iddiasının hayatın olağan akışına aykırı olduğunu, davacının iradesi dışında kullanıldığını ileri sürdüğü krediyi bir yıl boyunca harcadığını, kredinin varlığından habersiz olmadığını, dava konusu hesap üzerinde yapılan işlemler karşısında herhangi bir ihtirazi kayıt ileri sürmediğini, çek sorumluluk bedellerinin sözleşme gereğince müvekkili tarafından talep edilebileceğini, takip tarihinden sonra davacı tarafından bazı çeklerin iade edildiğini, cevap dilekçesi tarihi itibarıyla 7 adet çek yaprağının iade edilmemiş durumda bulunduğunu, 7.840,00 TL bedelin depo edilmesi gerektiğini belirterek davanın reddini istemiştir.
 
@@ -97,6 +107,8 @@ Hal böyle olunca, mahkemece işbu dava tarihi olan 17/01/2017 tarihinden sonra 
 Gayri nakit alacak yönünden konusuz kalan davada dava tarihi itibarıyla haklılık durumu incelendiğinde, taraflar arasında akdedilen genel kredi sözleşmesinin VI/5. maddesinde müşteri olan davacı şirket yönünden gayri nakit alacağın depo edilmesinden müşterinin sorumlu bulunduğuna ilişkin açık hüküm bulunmakta ise de, kefile ilişkin açık bir depo hükmü bulunmamaktadır. Kefil 3. kişinin borcunu teminat altına alarak yükümlülük altına girdiğinden kefile yükümlülük getiren düzenlemelerin sözleşmede açıkça yer alması gerekir. Bu nedenle sözleşmedeki müşteri hakkında yer alan hükümlerin kefil hakkında da uygulanacağına ilişkin hükmün varlığı halinde dahi, kefilin çekten kaynaklanan gayri nakdi alacaktan sorumlu olduğu sonucuna varılamayacaktır (Emsal Yargıtay Hukuk Genel Kurulu'nun 12/03/2020 tarih ve 2017/11-36 Esas 2020/290 Karar sayılı ilamı).
 
 ## Ankara BAM 21. HD 2025/442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152146400)
 
 Davalı ... İnşaat...AŞ vekili cevap dilekçesinde özetle; davacının takibe konu edilmeye elverişli bir alacağı bulunmadığını, alacaklı bankalar, TMSF ile müvekkili ve ...
 
@@ -142,6 +154,8 @@ Hal böyle olunca, mahkemece dava konusu icra takip dayanağı teminat mektuplar
 
 ## İstanbul BAM 43. HD 2025/272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132104700)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ... İcra ve İflas Kanunu’nun 67.maddesinin 2.
 
 …
@@ -167,6 +181,8 @@ Noterliği tarafından düzenlenen vekaletnamede ... isimli şahsa murisin, kend
 Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112671200)
 
 Dosyaya sunulan iki ayrı kat ihtarı ile toplam 1.860.162-TL alacak bakımından alacağın muaccel kılındığı ,kullandırılan kredi ticari kredi olup itiraz edenler tarafından imzalanan kredi sözleşmesi genel kredi sözleşmesi olduğundan tacir sıfatı olmadığına ilişkin itiraz nedeni yerinde değildir. TBK'nın 586/1. maddesinde; ''Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifade ile yükümlülük altına girmeyi kabul etmiş ise alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir'' şeklinde düzenlenmiştir. Somut olayda ise asıl borçlu ...'e ait taşınmaz üzerine alacaklı lehine borcu aşan miktarda ipotek tesis edildiği, ipotek akit tablolarının incelenmesinde,ipoteğin asıl borçlunun borcunu teminat altına aldığı,müteselsil kefilin kefalet borcunu teminat altına almadığı anlaşılmaktadır.
 Asıl borçlu hakkında borcu aşan miktarda ipotek bulunması nedeniyle İİK nın 45.maddesi gereğince ilamsız takip yapılmayacak bu kapsamda ihtiyati haciz kararı da verilemeyecektir.Ancak gelinen aşamada ipotekli taşınmazın tahsilde tekerrüt etmemek üzere kaydı ile başlatılan Çorlu İcra Dairesinin ... esas sayılı dosyada alacağa mahsuben 2.042.000-TL bedelle satıldığı,ihalenin kesinleştiği ,tapunun alacaklı banka adına geçtiği ve ihtiyati haciz kararının infaz edildiği çorlu İcra Dairesinin ... esas sayılı dosyasına bilgi verildiği anlaşılmaktadır.

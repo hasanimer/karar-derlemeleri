@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2023/1922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908713500)
+
 Dava, davalı tarafından davacı adına tahakkuk edilen ve davacı tarafça ihtirazı kayıt ile ödenen Endüstriyel Atıksu Arıtma bedelinin iadesi talebine ilişkindir.
 
 …
@@ -30,6 +32,8 @@ Yönetmeliğin 11 .maddesinin 2 . fıkrasında düzenlenen -aşağıda yazılan-
 Bu ölçümler Ocak ayının içerisinde olması sebebiyle mevzuat hükmü gereği ön arıtması olan atık su arıtma tesislerinde ardışık alınan kompozit numunelerin ölçümlerinin ortalama- sının limit (kanala deşarja müsaade edilen maksimum konsantrasyon yükü) değerinin aşılması duru- mundaki 24/01/2018 sehven yazılmış olsa da, 26/01/2018 ve 31/01/2018 tarihli ölçümlerdeki değer- lerin her biri de 10 mg/lt üzerinde kaydedilmiş olup ortalaması limit değerin üzerinde kalmaktadır. Şubat ayının içerisinde ise 0,25; 0,17; 1.04 mg/Lt değerlerinin ölçülmüş olduğu görülmektedir. Ocak ayındaki siyanür parametresi ölçüm sonuçlarının limitin üzerinde olması nedeniyle limit aşımının bulunduğu aya ait ( yani Ocak 2018); 30 (otuz) günlük AAB ( atık su arıtım bedeli ) tahakkuku ya- pıldığı anlaşılmaktadır. Davacının “tesisimizin 31.01.2018 tarihi ve sonrasındaki ölçümlerde alınan numune- lerde analiz sonuçlarının limit altında kaldığından dolayı da işletmeye AAB tahakkuku yapılma- malıdır” iddiası teknik ve hukuki açıdan yerinde görülmemiştir. 03.04.2018 tarihli ... yazısında durum açıklanmıştır.
 
 ## İzmir BAM 14. HD 2023/1628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977780100)
 
 Davacı vekili tarafından verilen dava dilekçesi ile özetle; Yüklenici olan müvekkili ile iş sahibi davalı arasında, 22.02.2011 tarihinde inşaat yapım sözleşmesi imzalandığını, yapılan imalatlar nedeniyle bir çok hakediş yapıldığını, faturaların tanzim edildiğini ve dava konusu olan hakedişe kadar tüm hakedişlerin davalı tarafından ödendiğini, müvekkilinin alacağından dolayı 34 nolu hakediş raporu ve buna bağlı olarak düzenlediği 14.04.2017 tarihli faturayı Karşıyaka 7.
 
@@ -57,6 +61,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 03.05.2023 tarih ve 2022/425 Esas, 2023
 
 ## İstanbul BAM 45. HD 2023/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938178600)
+
 03/06/2006 tarihli genel kurul;Davalı kooperatifin 03/06/2006 tarihinde yapılan 2005 hesap yılı genel kurulunun 4 no.lu gündem maddesinde 2005 yılına ait yönetim, denetim, bilanço gelir gider hesaplarının görüşüldüğü, okunan tüm raporlara ilişkin eldeki dosya davacısı ...'ün söz alarak yapılan işlerle ilgili teşekkür ettiği ve bilançoda görülen site giderinin ne olduğunu sorduğu, üyelerden ... bilançoda neden borçlu göründüğü yönündeki sorusu üzerine bilançodaki site giderlerinin kooperatifin cari giderleri olduğu bilançodaki borcun ise genel giderlerin kira gelirlerinden karşılanacağı düşünülerek 2 yıldan beri ortaklardan hiçbir isim altında aidat alınmadığı, kira gelirlerinin giderleri karşılamaması neticesinde borç gözüktüğü gelecek kira gelirlerinden bu borçların ödeneceği hususlarının genel kurulda anlatıldığı, yapılan görüşmeler neticesinde 2005 yılı yönetim, denetim ve bilanço gelir gider tablolarının oy birliği ile kabulüne karar verildiği, 5 no.lu gündem maddesinde yönetim ve denetim kurulu üyelerinin ayrı ayrı ibrasına oy birliği ile kabul edildiği,Genel kurulun 2006 yılı çalışma raporu tahmini bütçenin görüşüldüğü 6 no.lu gündem maddesinde kooperatif yönetim kurulu
 başkanının A1 no.lu işyeri blokunun kiraya verilmesi konusunda yaşanan sıkıntıları ve iyileştirme yapılması gerektiğini açıklayarak, plan notlarının 2.maddesinde yer alan hususun kira gelirlerinden yönetim gideri karşılandıktan sonra artan kısmın kira gelirlerinin artırılması için ... Blok çarşı dönüşüm yatırımı kapsamı içerisinde öncelikle yürüyen merdivenler, panoramik asansörler, merkezi ısıtma soğutma ve havalandırma, yer ve tavan kaplaması gibi görsel cazibeyi artıracak dekorasyonların inşa ikmal edilmesi montajlarının yapılması ve 1. Kısım yapıların iskan yatırımı harcanması gerektiğini ifade ettiği, buna yönelik düzenlenen çalışma programı ve tahmini bütçenin oy birliği ile kabulüne karar verildiği anlaşılmıştır. Kooperatif yönetim kurulunun 20/06/2006 tarih ve 221 sayılı kararı; ... A.Ş.'den gelen 06/06/2006 tarihli teklif mektubu ile ...
 
@@ -69,6 +75,8 @@ A.Ş'ne yaptırılmasına ve iş bedeli sözleşme tarihi itibarı ile Merkez Ba
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2023/979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947507900)
 
 Davacı vekili; müvekkili şirket ile davalı şirket arasında 08/04/2006 tarihli sözleşme ile A ve B olmak üzere iki blokun kalorifer, müşterek tesisat, doğalgaz, yangın tesisatlarının malzeme ve işçilik dahil olmak üzere yapımını üstlendiklerini, sözleşmede yazılı işler eksiksiz olarak tamamlandığı halde davalı şirketin alacaklarını ödemediği gibi Ankara 25. Noterliğinin 04/12/2008 tarihli ihtarı ile, bazı imalatların projesine ve teknik şartnamesine uygun yapılmadığı ve işin de süresinde tamamlanmadığı gerekçesiyle cezai şart uygulanacağını ihtar ettiğini, bunun hakkın kötüye kullanılması olduğunu Ankara 31.
 
@@ -94,6 +102,8 @@ Davalı- karşı davacı vekilince istinaf başvurusunun 6100 sayılı HMK'nın 
 
 ## İstanbul BAM 43. HD 2023/957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955763100)
+
 Dava, bayilik sözleşmesinden kaynaklanan cezai şart ve mahrum kalınan kar alacağı taleplerinin tahsili istemine ilişkindir.
 
 …
@@ -109,6 +119,8 @@ EPDK'nın davalıya ait bayilik lisansından da ... şirketi tarafından akaryak
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 22. HD 2022/1796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820889700)
 
 Davacı vekili, müvekkilinin alacağının tahsili amacıyla Kemalpaşa İcra Müdürlüğü’nün 2016/336 sayılı icra dosyası ile borçlu hakkında ilamsız icra takibi yapıldığını, borçlunun süresi içinde borca itiraz ederek takibi durdurduğunu, borçlunun itirazının haksız ve dayanaksız olduğunu, müvekkili ile davalı kooperatif arasında yıllardan beri süre gelen ticari ilişkinin mevcut olduğunu, müvekkilinin davalı kooperatife ait birçok işin yapımını üstlendiğini ve üstlendiği işleri eksiksiz teslim etmesine rağmen alacağının tamamını alamadığını ileri sürerek, haksız ve dayanaksız itirazın iptaline, takibin devamına, borçlunun %20’den aşağı olmamak üzere icra inkar tazminatı ödemesine, yargılama giderleriyle vekalet ücretinin davalıya yüklenmesine karar verilmesi isteğinde bulunmuştur.
 
@@ -136,6 +148,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 45. HD 2022/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847959700)
+
 4 maddede, bilanço, gelir gider tablosu ve yönetim kurulu yıllık çalışma raporu ve denetim kurulu faaliyet raporları okunduğu, okunan raporlar ayrı ayrı müzakereye açıldığı, üyelerden ... ve ... söz alarak denetim kurulu raporundaki değinilen bazı hususlarda inceleme komisyonu kurulması talep edildiği, bilanço, yönetim kurulu yıllık çalışma raporu ve Denetim Kurulu Raporu ayrı ayrı oylandığı, bilançonun 38 kabul 8 red, yönetim kurulu faaliyet raporu 41 kabul 5 red oy çokluğu ile kabul edildiği, denetim kurulu faaliyet raporu 21 kabul 34 red ile oy çokluğu ile reddedildiği, yönetim kurulu üyeleri 40 kabul 8 red oy çokluğu ile ibra edildiği, denetim kurulu üyeleri 14 kabul 37 red ile oy çokluğu ile ibra edilmediği görülmüştür."1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla uygulanması gereken, dava tarihinde yürürlükte bulunan 6762 sayılı Türk Ticaret Kanunu'nun 380. maddesi “ Bilançonun tasdikine dair olan umumi heyet kararı, aksine sarahat olmadığı takdirde, idare meclisi azalariyle müdürler ve murakıpların ibrasını tazammun eder.
 Bununla beraber bilançoda bazı hususlar belirtilmemekte veyahut bilanço şirketin gerçek durumunun görülmesine mani yanlış bir takım hususları ihtiva etmekte ise, idare meclisi azalariyle müdürler ve murakıplar, bilançonun tasdikiyle ibra edilmiş olmazlar.” hükmünü içermektedir. Buna göre ibra, kooperatifin gerçek durumunu yansıtmalıdır. Bilanço ve gelir gider tablosu tüm ayrıntıları ile açıklanıp irdelenmişse, genel kurulca verilen ibra kararı, gerçek anlamda borçtan kurtarma ve aklama niteliğini taşır. İbra, sadece genel kurulun bilgisine sunulan işlemleri içerir. Açıklanmamış, belgeye dayandırılmamış ve vasat yetenekli bir ortağın anlayamayacağı konularda ibra yok sayılır. İbraya ilişkin genel kurul kararının yasaya, anasözleşmeye veya iyiniyet kurallarına aykırı olması halinde davacıların bu kararın iptali hususunda dava açmakta hukuki yararı mevcut olup, bu iddiaların açılacak şahsi sorumluluk davasında ileri sürülebileceği, bu nedenle hukuki yarar bulunmadığı sonucuna varılamaz. Kaldı ki, ibra kararının neticeleri sadece sorumluluk davası ile ilgili de değildir.
 
@@ -152,6 +166,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacıların istinaf
 
 ## İstanbul BAM 45. HD 2022/996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812568000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Somut olayda; davacı vekili 26.02.2022 tarihinde, usul ve yasaya aykırı biçimde gerçekleşen S.S. Sefaköy Sanayi Site İşletme Kooperatifi Genel Kurul Toplantısında alınan ve müvekkil tarafından şerh konulan 12.
 
 …
@@ -163,6 +179,8 @@ Genel Kurulun 15.gündem maddesinin; ''Kooperatif adına alınacak olan ... ada 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786950600)
 
 07/10/2011 tarihli ve 36 no.lu sözdeşme uyarınca hat kiralama bedeli tutarının %30'u olan 186.856,20 TL'nin 07/10/2011 tarihinde ödeneceği yüklenici tarafından taahhüt edildiği ve bu tutarın ödenmemesi halinde sözleşmenin fesholunacağı belirtilmiştir. -Yine Davalı kooperatif ile davalı ...AŞ arasında 07/10/2011 tarih 250-40 no.lu İstanbul Dar Bölge Hasılat Paylaşımına Dayalı Otobüs Hatları Kiralama İşi Sözleşmesi imzalandığı, sözleşmenin İstanbul dar bölgesinde rotasyonlu 28 hatta 109 adet otobüs kapsamında toplu taşıma yapmak üzere, rotasyonlu 28 hatta bir adet adet otobüs için teklif verilerek hasılat paylaşımına dayalı hat kiralama işi olarak tanımlandığı, hat kira bedelinin KDV dahil 486.201,00 TL, hasılat payının aylık taşıma hasılatının KDV dahil %3'lük kısmı olarak belirlendiği, sözleşme süresinin işe başlama tarihinden itibaren 15 yıl olduğu, idarenin aylık taşıma hasılatının KDV dahil %3'ünü tahsil ederek geri kalan % 97'lik kısmı yükleniciye ödeyeceği düzenlenmiştir. İstanbul Dar Bölge Hat Kiralama İşi Sözleşmesine ilişkin ek protokolde ise;
 07/10/2011 tarihli ve 40 no.lu sözdeşme uyarınca hat kiralama bedeli tutarının %30'u olan 145.860,30 TL'nin 07/10/2011 tarihinde ödeneceği yüklenici tarafından taahhüt edildiği ve bu tutarın ödenmemesi halinde sözleşmenin fesholunacağı belirtilmiştir. Ayrıca sözleşme konusu 51 otobüs olduğundan her biri için ayrı ayrı olacak şekilde sözleşme imzalandığı dilekçelerde ifade edilmiştir.-Davalı ... Kooperatifi ile davalı ... A.Ş. arasında imzalanan sözleşmelere istinaden, davalı kooperatif tarafından ... Gayrettepe Şubesinden krediler çekilmiş olup, kredilerin teminatı ve geri ödenmesi amacıyla hat kiralama sözleşmesinden kaynaklanan hak ve alacaklar, her bir sözleşme için ayrı ayrı düzenlenen temlik sözleşmeleri ile bankaya temlik edilmiştir. Davacı şirketin 26/05/2012 tarihli ortaklık talebi; Davacı ...AŞ adına yönetim kurulu başkanı ..., kooperatif başkanlığına yazdığı 26/05/2012 tarihli dilekçe ile kooperatif bünyesinde boş bulunan 23 adet pay ve hat, 12 adet C bölgesi, 11 adet A bölgesi olmak üzere kooperatife ortak olmak istediklerini beyan etmiştir.

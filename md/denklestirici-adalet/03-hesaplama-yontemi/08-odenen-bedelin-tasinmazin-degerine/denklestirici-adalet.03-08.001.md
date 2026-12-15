@@ -40,6 +40,8 @@ O hâlde; İlk Derece Mahkemesince, denkleştirici adalet ilkesi uyarınca iade 
 
 ## Yargıtay 8. HD 2020/2193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586511200)
+
 Davalı ... vekili, davanın reddini savunmuştur.
 
 …
@@ -57,6 +59,8 @@ Geçerli bir sebebe dayanmaksızın bir kişinin mal varlığından diğerinin m
 SONUÇ: Asıl ve birleşen davalarda davacılar vekilinin temyiz itirazları yukarıda (2). bentte gösterilen sebeplerle yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/1112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645790600)
 
 Davacı; 01/01/1995 tarihli satış sözleşmesi ile bedel ödeyerek davalının 1798 parsel sayılı taşınmazını satın aldığını, yaklaşık 13 yıldan beri ihtilafsız bir şekilde zilyet olarak kullandığını, tarımsal faaliyette bulunarak sera kurduğunu, meyva bahçesi haline getirdiğini belirterek, taşınmazın üstünde bulunan tüm muhtesatlarla beraber gerçek değerlerinin tespit edilerek (keşif sonucunda ortaya çıkacak olan rayiç bedelin) fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 7.000 TL’nin yasal faizi ile birlikte tahsiline karar verilmesini talep etmiş, 19.12.2011 tarihli ıslah dilekçesi ile 84.711,00 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
 

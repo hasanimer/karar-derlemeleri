@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016740700)
+
 Davacı vekili dava dilekçesinde; müvekkili ile dava dışı asıl borçlu şirket ... Mersin Petrol Gıda İnşaat Ltd. Şti. arasında ticari kredi sözleşmesinde, davalılar ... ve ...’nin müşterek borçlu müteselsil kefil olduklarını, 11.08.2004 tarihli 35.000,00 TL bedelli kredi limitinin, 05.06.2006 tarihinde 80.000,00 TL’ye, 15.04.2010 tarihinde 100.000,00 TL'ye 24.12.2010 tarihinde 150.000,00 TL'ye ve en son 28.03.2012 tarihinde 250.000,00 TL'ye çıkarıldığını, kredi sözleşmesini davalıların kefalet limitlerinin her biri için 104.000,00 TL olduğunu, sözkonusu kredi borcunun geri ödenmemesi nedeniyle takip başlatıldığını, takibin davalılar ... ... ve ...’nin yetkiye, borca, zamanaşımına itirazları ile durduğunu belirterek, davalıların itirazlarının iptaline ve icra takibinin devamına ve icra inakâr tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -42,6 +44,8 @@ Yapılan açıklamalar doğrultusunda dava konusu olaya dönersek, takibe konu e
 
 ## Yargıtay 12. HD 2023/8314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997876000)
+
 Diğer taraftan, TMK'nın 884/1 maddesinde düzenlenen ipotekten kurtarma hakkının kullanılması sadece taşınmaz üzerindeki ipoteği sona erdirir; borcu sona erdirmez. Nitekim TMK'nın 884/2 maddesinde, ipotekten kurtarma hakkının kullanılması sonucunda, alacağın borcu ifa eden malike geçeceği açıkça hükme bağlanmıştır. Dolayısıyla, üçüncü kişi ipoteğinde taşınmaz malikinin, TMK'nın 884/1 maddesi uyarınca, borçluyla aynı koşullarda borcu ifa ederek alacaklıyı tatmin etmesi, alacağın sona ermesine değil; alacağın kanun gereği borcu ifa eden taşınmaz malikine geçmesine neden olur. Bu durum, borcu ifa eden taşınmaz maliki ile alacaklı arasında bir halefiyet ilişkisinin doğması sonucunu ortaya çıkarır. Tüm bunlar, TBK'nın 127. maddesinin taşınmaz rehni bakımından da uygulama alanı bulmasına yol açar ve alacaklıya ifada bulunan üçüncü kişinin alacaklının haklarına halef olması sonucunu doğurur. Önemle belirtmek gerekir ki, TMK'nın 884/1 ve TBK'nın 127. maddesindeki bu sonuçların doğabilmesi için, taşınmaz üzerinde ayni hakka sahip olan rehinli taşınmaz malikinin taşınmazla güvence altına alınan borcun kişisel borçlusu olmaması gerekir.
 Bu kapsamda, taşınmazını başkasının borcu için ipoteğe konu edene malik, aynı zamanda aynı borç için kefil olarak borç ilişkisine dahil olursa, ikincil borçlu statüsüne gireceğinden, rehne konu alacağın ipotekli taşınmazın maliki olan kefil tarafından ödenmesi halinde, kefil ve alacaklı arasındaki halefiyet ilişkisi sadece kefilin rücu hakkını düzenleyen yasal düzenlemelere tabi olur.
 
@@ -53,6 +57,8 @@ Somut olayda alacaklı T.C. ... tarafından 31.03.2008 tarihinde borçlu ...'ya 
 SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesinin 21.12.2022 tarih ve 2022/2420 E. 2022/2233 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddeleri uyarınca KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2023/7667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054683800)
 
 Mahkemece 17.06.2015 tarih, 2011/534 E. ve 2015/407 K. sayılı kararı ile asıl davanın kısmen kabul, kısmen reddine, birleşen Ankara 7. Asliye Ticaret Mahkemesinin 2012/216 E. sayılı dosyasına konu davanın kısmen kabul, kısmen reddine, birleşen Ankara 9.
 
@@ -66,6 +72,8 @@ Ticaret Mahkemesi dosyasında, Ankara 31. İcra Müdürlüğünün 2011/8020 say
 Asıl ve birleşen dosyalar davacısı (birleşen Ankara 6. Asliye Ticaret Mahkemesi 2011/608 esas sayılı dosyada davalı) vekili ve asıl davada davalılar ...Mühendislik Ltd. Şti.ve ...Elektrik …Ltd. Şti., birleşen Ankara 7. Asliye Ticaret Mahkemesi'nin 2012/216 E. sayılı dosyasında davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003355100)
 
 Davacı vekili dava dilekçesinde; davalıların dava dışı Kafkas Metal ... San. ve Tic. A.Ş.'nin yine dava dışı temlik veren Türkiye Finans Katılım Bankası A.Ş. nezdinde 31.03.2008 tarihinde imzaladığı genel kredi sözleşmesinin müşterek borçlu ve müteselsil kefili olduklarını ve bu sıfatla sözleşmede imzalarının bulunduğunu, anılan sözleşmeden ... alacağın ödenmemesi üzerine dava dışı banka tarafından alacağın müvekkili şirketle birleşen RCT Varlık Yönetim A.Ş.'ye temlik edildiğini ve birleşme sonrasında müvekkilinin alacaklı hale geldiğini, müvekkili tarafından 18.06.2020 tarihli ihtarname ile davalılar ve dava dışı borçlu şirketin temerrüde düşürüldüğünü, akabinde borcun ödenmemesi üzerine borçlular hakkında İstanbul 22.
 
@@ -85,6 +93,8 @@ Davacı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının
 
 ## Yargıtay 11. HD 2023/5168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978678400)
+
 Davacılar vekili dava dilekçesinde; müvekkilinin vasisi olduğu ...'in Menderes Sulh Hukuk Mahkemesi'nin 2013/543 E., 2014/223 K. sayılı kararıyla kısıtlandığını, ...'e Celal Bayar Üniversitesi Hastanesi' nin 10.10.2012 tarihli raporuyla bunama/depresif bozukluk, Şifa Üniversitesi Hastanesi'nin 29.04.2013 tarihli raporuyla Alzheimer hastalığı teşhisi konulduğunu, hukuki ve fiili işlem bulunmadığını, davalı Şeker Bank AŞ'nin İzmir 14.İcra Müdürlüğü'nün 2013/12271 E. sayılı dosyasıyla ipoteğin paraya çevrilmesi yoluyla takibe geçtiğini, takibin dayanağının genel kredi sözleşmesi olduğunu, davalı tarafın kredi sözleşmesine dayanarak ...'e ait taşınmazı ipotek ettirdiğini, sözleşmenin yapıldığı 02.10.2012 tarihinde ...'in fiil ehliyetinin bulunmadığını, ehliyetsiz olduğunu bu nedenle sözleşmenin geçersiz olduğunu ileri sürerek taşınmazın satışının durdurulması, takipten dolayı borçlu olmadığının tespiti ve ipoteğin fekki ile %20 kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -100,6 +110,8 @@ Adli Tıp İhtisas Kurulu'nun 29.08.2016 tarih ve 2016/4289 K. sayılı ve 31.10
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996159400)
 
 Davacı vekili; dava dışı asıl borçluya ait kredi hesaplarının kat edilerek, kat tarihi itibariyle tespit edilen borç bakiyelerinin ödenmesi için kredi borçlusu ile birlikte davalı müteselsil kefile de noter marifetiyle ihtar gönderildiğini, davalı borçlunun, kredi hesabının kat edildiği tarihteki kefalet limiti olan anapara tutarı ve diğer fer'ilerden sorumlu olduğunu, kredi sözleşmelerinin tamamında kefalet limitleri yazılı olduğu için davalının kefaletin geçersizliğine ilişkin itirazlarının hukuki bir değerinin olmadığını, sözleşmenin kefalet şerhi başlıklı hükümlerinde davalının kefaletine ilişkin düzenlemelerin yapıldığını, kefilin kefalet limiti ve kendi temerrüdünün hukuki sonuçlarından sorumlu olduğunu belirterek kararın bozulmasını talep etmiştir.
 
@@ -117,6 +129,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2023/745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875993300)
+
 6102 sayılı TTK’nın 12/1. maddesinde gerçek kişi tacir; bir ticari işletmeyi, kısmen de olsa, kendi adına işleten kişi olarak tanımlanmış olup, yapılan bu açıklamalar ışığında somut olaya bakıldığında; alacaklının genel kredi sözleşmesine dayanarak ilamsız takibe başladığı, sözleşmenin 19. maddesinde ... (icra dairelerinin) mahkemelerinin yetkili kılındığı, kredi sözleşmesinde kredi alan olarak ...
 
 AŞ’nin, kefil olarak da borçlular ... ve ...'in imzalarının bulunduğu, Kütahya Ticaret Odasının müzekkere cevabı ve ekinde yer alan 30/06/2017 tarihli Ticaret sicil Gazetesinde muteriz borçluların anılan şirketin münferiden yetkili temsilcileri olduklarının bildirildiği, bu durumda, sözleşmede düzenlenen yetki anlaşmasının, borçlu ...
@@ -128,6 +142,8 @@ AŞ’nin ticaret şirketi olması, borçlular ... ve ...'in de TTK’nun 12/1. 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892527200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin SGK'dan emekli olduğunu ve emekli maaşının ...Ziraat Bankası Şubesi'ndeki ...5003 nolu hesaba yattığını, müvekkilinin aynı zamanda yurt dışında Almanya'da işçi olarak çalıştığından malulen emeklilik hakkı kazandığını ve bu emeklilik maaşının da ...Ziraat Bankası Şubesi'ndeki ...5002 nolu hesabına yattığını, kendi adını taşıyan torunu ...'nin şirketi olan Günseli Nakliyat firmasının Ziraat Bankası Seyranbağları Şubesi'nden kullandığı krediye müvekkilinin kefil olduğunu, ödenmeyen kredi borcundan müvekkilinin kefil olarak sorumlu olduğu gerekçesiyle emekli maaşlarının olduğu hesaba bloke konulduğunu ileri sürerek haksız blokenin kaldırılmasına, haksız bloke ile el konulan paranın şimdilik 5.000,00 TL'sinin elkoyma tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 27.04.2015 tarihli ıslah dilekçesi ile talebini 83.000,00 TL'ye yükseltmiştir.
 
@@ -152,6 +168,8 @@ Açıklanan nedenlerle mahkemece sözleşme hükümleri de değerlendirilmek sur
 
 ## Yargıtay 12. HD 2022/3882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767509400)
+
 Alacaklı tarafından borçlular aleyhine başlatılan genel haciz yolu ile ilamsız icra takibinde, örnek 7 numaralı ödeme emrinin tebliği üzerine borçluların yasal sürede icra dairesine verdiği itiraz dilekçelerinde, yetkili icra dairesinin Batman İcra Dairesi olduğunu ileri sürerek Malatya İcra Dairesi’nin yetkisine itiraz ettikleri, bunun üzerine alacaklının borçluların itirazları ile duran takibin devamını sağlamak amacıyla itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, İlk Derece Mahkemesi’nce; kredi sözleşmesinin müteselsil kefili olan borçlular ... ve ...’ın tacir sıfatı bulunmadığından, HMK'nun 17. maddesi uyarınca yapılan yetki sözleşmesinin adı geçenleri bağlamadığından bahisle yetki itirazının kaldırılması isteminin reddine karar verildiği, alacaklının kararı istinaf ettiği, Bölge Adliye Mahkemesi’nce istinaf isteminin esastan reddine hükmedildiği, kararın alacaklı tarafından temyiz edildiği anlaşılmıştır.
 
 İİK'nun 50. maddesinin birinci fıkrasına göre; HMK'nun yetkiye ilişkin hükümleri, para ve teminat alacaklarına dayalı takiplerde kıyas yolu ile uygulanır. Konusu para ve teminat alacaklarına ilişkin davalarda yetki, genel yetki kuralına göre çözümlenir. HMK’nun 6. maddesine göre genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir.
@@ -162,11 +180,15 @@ SONUÇ :Alacaklının temyiz itirazlarının kabulü ile, Gaziantep Bölge Adliy
 
 ## Yargıtay 12. HD 2022/828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739341300)
+
 Buna göre, asıl kredi borçlusu şirket yönünden takibe konu alacağın, rehin tutarı ile karşılanamayacağının belirgin bir şekilde anlaşıldığı ve ipotek limiti ile karşılanamayacağı açık olan kısım için alacaklının İİK.'nun 45. maddesine başvurma zorunluluğu olmadan tahsilde tekerrür olmamak kaydı ile genel haciz yoluyla takip yapabileceği anlaşılmakla, asıl borçlu şirket yönünden de ipotek limitleri toplamı olan 700.000,00 TL alacak miktarı yönünden takibin iptaline karar verilmesi gerekli iken, Dairemizin 24.06.2021 tarih 2021/1478-6918 E.K. sayılı bozma ilamında asıl borçlu şirketin temyiz itirazları maddi hataya müsteniden değerlendirilmeksizin yalnızca kredi sözleşmesinin kefili olan borçlular yönünden karar verilmiş olduğundan Bölge Adliye Mahkemesi kararının bu nedenle yeniden bozulması gerekmiştir.
 
 SONUÇ : Borçlulardan... ... Ltd. Şti'nin temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye Mahkemesi .... Hukuk Dairesi'nin 22/09/2021 tarih, 2021/2002 E. - 2021/2053 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2022/113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729324900)
 
 Bölge Adliye Mahkemesince yapılan yargılama sonunda, davacı banka tarafından dava dışı asıl borçlu şirket ile işbu dosya davalılarına gönderilen 11/12/2014 tarihli hesap kât ihtarnamelerinde, 4.480,00 TL gayri nakit alacağın depo edilmesi ile 739.534,67 TL nakit alacağın ilgili sözleşme hükümleri gereğince tamamen ödenerek tasfiye edileceği tarihe kadar yıllık %14,40 akdi kredi faiz oranı ve yıllık %100 temerrüt faizi oranı üzerinden işleyecek faiz ve BSMV'si ile tahsili talep edildiği, davalıların müteselsil kefil olarak yer aldıkları genel kredi sözleşmesinin 22. maddesinde temerrüt faizinin sözleşmede farklı bir oran belirtilmediği sürece kredi borcunun muaccel olduğu tarihte cari olan bankanın TCMB'na uygulayacağını bildirdiği en yüksek kredi faiz oranına bu oranın %100'ünün ilavesiyle bulunacak oran üzerinden hesaplanacak oran olduğunun hükme bağlandığı, Yargıtay 19.
 Hukuk Dairesi'nin 13/01/2015 tarih 2014/14648 esas 2015/137 karar sayılı emsal içtihadı ve diğer emsal içtihatları gereğince davacı bankanın alacağına uygulanacak temerrüt faiz oranının davacı bankaca fiilen uygulanan faiz dikkate alınmak suretiyle hesaplanması gerektiği, dosya kapsamından davacı bankanın dava konusu kredi alacağı için fiilen uyguladığı akdi faiz oranının yıllık %14,40 olduğu, ispat yükü kendisinde olan davacı bankaya gönderilen muhtıraya rağmen davacı banka tarafından davalıların temerrüt tarihinde aynı tür krediler için fiilen daha yüksek oranda akdi faiz uygulandığına ilişkin dosyaya herhangi bir bilgi ve belge sunulmadığı, bu durumda davacının davalıların temerrüt tarihinde uyguladığı en yüksek kredi akdi faiz oranının %14,40 olduğu, bu oranın %100 ilavesi suretiyle uygulanması gereken temerrüt faiz oranının ise %28,80 olduğu, mahkemece yargılama aşamasında alınan denetime ve hüküm kurmaya elverişli bilirkişi raporunda yer alan terditli hesaplamalardan Yargıtay uygulamasına uygun nitelik taşıyan %28,80 temerrüt faiz oranı esas alınmak suretiyle davacının takip tarihi itibarıyla davalılardan alacaklı olduğu tespit edilen miktar üzerinden hüküm kurulmasında usul
@@ -178,6 +200,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı ...Ş. vekilinin temyiz istemini
 
 ## Yargıtay 12. HD 2021/8168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699484300)
+
 Alacaklı banka tarafından başlatılan ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibinde, asıl dava dosyasındaki şikayetçi borçluların icra mahkemesine başvurusunda, sair nedenlerle icra emrinin ve takibin iptalinin talep edildiği, ilk derece mahkemesince, şikayetin reddine karar verildiği, borçlular tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, borçlu ... İnş. San. ve Tic. A.Ş. ve ... İnş. San. ve Tic. A.Ş. kredi sözleşmesinin müşterek borçlusu ve müteselsil kefili olduğundan, dolayısıyla haklarında ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibi yapılamayacağı gerekçesi ile borçlu Atlı İnşaat San. ve Tic. A.Ş.'nin istinaf başvurusunun HMK'nun 353/1-b(1) maddesi gereğince esastan reddine, borçlular ... İnş. San. ve Tic. A.Ş. ve ... İnş. San. ve Tic. A.Ş.' nin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, borçlu Atlı İnşaat San. ve Tic. A.Ş.'nin şikayetinin reddine, borçlular ... İnş. San. ve Tic. A.Ş. ve ... İnş. San. ve Tic. A.Ş. hakkında başlatılan takibin iptaline karar verildiği görülmüştür.
 
 …
@@ -185,6 +209,8 @@ Alacaklı banka tarafından başlatılan ipoteğin paraya çevrilmesi yoluyla il
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi’nin 03.02.2021 tarih ve 2020/1287 E. - 2021/325 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2021/5942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691513300)
 
 Davacı; davalı ...’e 22.05.1998 tarihli kredi sözleşmesi ile tüketici kredisi kullandırıldığını, diğer davalıların anılan kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatı ile imzaladıklarını, kredi taksitlerinin ödenmemesi üzerine davalılara ihtarname gönderilerek kredi borcunun faiz ve ferileriyle ödenmesinin talep edildiğini, buna rağmen borcun ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 13.050,56 TL’nin 05.10.2009 tarihinden itibaren %120.90 oranında işleyecek faizi ve BSMV ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -199,6 +225,8 @@ Mahkemece, davanın kabulü ile 13.050,56 TL’nin davalı ... mirasçıları d�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın HUMK’nun 428. maddesi gereğince temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/4464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670235100)
 
 Davacı vekili, müvekkili ile dava dışı ...arasında genel kredi sözleşmesi düzenlendiğini, davalının bu sözleşmenin kefili olduğunu, borcun ödenmemesi üzerine hesabın kat edildiğini, davalı hakkında başlatılan icra takibinin itiraz üzerine durduğunu, davalının borçlu olmadığına ilişkin herhangi bir belge ve bilgi sunmadığını ileri sürerek, 78.000,00 TL asıl alacağın 13.04.2012 tarihinden itibaren yıllık %22,10 ve değişen oranlarda işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -220,6 +248,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/1596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659431700)
+
 Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, takibin 12/12/2011 tarihli kredi sözleşmesinden kaynaklandığı, davacı ... ile birleşen dosyada davalılardan ...’ın 12/12/2011 tarihli kredi sözleşmesinde imzalarının bulunmaması nedeniyle bu kredi sözleşmesine dayalı borçtan sorumlu tutulamayağı gerekçesiyle asıl davanın kabulüne, davacının Van 2.
 
 …
@@ -229,6 +259,8 @@ Mahkemece bankacılık konusunda uzman bilirkişi aracılığıyla banka kayıtl
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı-birleşen davada davacı vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2021/1294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641914500)
 
 O halde, kredi sözleşmesinin müteselsil kefili olan borçlu ... hakkında genel haciz yolu ile ilamsız takip yapılmasına İİK'nun 45. maddesi uyarınca engel bir durum bulunmadığından borçlunun istinaf talebinin reddine karar vermek gerekirken Dairemiz içtihatları farklı yorumlanarak istinaf talebinin kabulüne ilişkin hüküm tesisi doğru olmayıp bozmayı gerektirmiştir.
 

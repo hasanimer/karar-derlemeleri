@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/12040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102059300)
+
 Davacı vekili, H..’ın yapımını üstlendiği elektrik üretim santrallerinin internet üzerinden Bakım Yönetim Sistemi yazılım programının kurulması projesini davalı şirketin alt yüklenici olarak üstlendiğini, müvekkilinin de bu yazılım programının hazırlanması için 19.11.2007 tarihinde davalı şirketin yöneticisi davalı Oktay ile sonrasında ise 23.11.2008 tarihinde davalı şirket ile sözleşme yaptığını, projenin test aşamasına kadar hazırlandığını, davalı şirketin 07.12.2009 tarihinde müvekkili ile olan iş akdinin feshedildiğini, davalı şirketin iş akdini feshetmesinin haksız ve kötüniyetli olduğunu, müvekkilinin fikir sahibi olduğu ve bitirme aşamasına getirdiği yazılım programının davalılar tarafından değiştirilerek kendi adlarına piyasaya sunulduğunu, bu durumun müvekkilinin eser sahipliğinden doğan haklarının ihlali olduğunu ileri sürerek, davalıların müvekkiline ait esere tecavüzlerinin durdurulmasını, FSEK’in 68. maddesi hükmü gereğince 174.000,00 TL maddi ve 20.000,00 TL yoksun kalınan kazanç kaybı ile 50.000,00 TL manevi tazminat ve 1.000,00 USD cezai şartın davalılardan tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, davacının müvekkili şirketin çalışanı olduğunu, E.. Üretim A.Ş. tarafından H..’dan alımı yapılacak 3 tane elektrik santralinde kullanılacak Bakım Yönetim Sistemi Projesi işinin tasarım, yazılım ve alt yapı kurulum işinin müvekkili tarafından alt yüklenici olarak üstlenildiğini, davacının bu iş için proje müdürü olarak görevlendirildiğini, ancak görev sorumluluklarını yerine getirmediğini, müvekkil şirketin güvenini sarsıcı tutum ve davranışlar sergilediğini, bu nedenle iş akdinin feshedildiğini, davacı ile müvekkili ... arasında yapılan 19.11.2007 tarihli sözleşmenin müvekkili şirketi bağlamadığını, müvekkili şirketin o sözleşmenin tarafı olmadığını, müvekkili O..
@@ -35,6 +37,8 @@ Bu itibarla, dava konusu hususun özel ve teknik bilgiyi gerektirmesi nedeniyle 
 SONUÇ: Yukarıda 1 no'lu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının REDDİNE, 2 no'lu bentte açıklanan nedenleler temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/11905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102229200)
 
 Davacı vekili; müvekkilinin acenteliğini yaptığı geminin 12.11.2011 günü güney-kuzey yönlü İstanbul Boğaz geçisi yaptığını, bu sırada gemide bulunan davalının çalışanı kılavuz kaptanın Türkiye Boğazları Deniz Trafik Tüzüğü ve buna bağlı uygulama talimatı hükümlerine aykırı olarak gemiye eskort römorkör tahsis edilmesi talebinde bulunduğunu, bu nedenle davalı tarafından gemiye römorkör hizmeti verilerek 10.800.00 USD römorkör ücreti tahakkuk ettirildiğini, müvekkilinin bu bedeli geminin hareketine izin verilmemesi nedeniyle ödemek zorunda kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak koşuluyla 19.117.08 TL'nin ödeme tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -51,6 +55,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin t
 
 ## Yargıtay 3. HD 2014/10474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88561700)
+
 Mahkemece; davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -64,6 +70,8 @@ Bu cihetle; dosyanın yukarıda izah kılınan olgular çerçevesinde HMK 266 vd
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2014/10317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101785100)
 
 Davacı vekili, müvekkilinin eski ortak ve temsilcilerinden olan davalı C.. E..'ın 2009 yılı Temmuz ayı itibariyle şirketle fiili bağının kesildiğini, 14.05.2010 tarihinde davalı O.. O..'ın şirkete bir ihtarname göndererek "şirketçe üretilen solusyon ruhsatlarını devraldığını ve bu solüsyonların artık üretilemeyeceğini" bildirdiğini, davalı Celalettin'in hukuken şirket yetkilerinin kendisinden alınmasından 4 gün önce dava konusu ruhsatları devrettiğinin anlaşıldığını, 13.10.2009 tarihinde de davalının tüm hisselerini yönetim kurulu üyesi ...'ya devrederek şirketle tüm ilişkisinin kesildiğini, davalının şirketten ayrılacağının anlaşılmasından sonra kasten ve şirketi zarara sokmak maksadıyla şirkete ait 3 adet solüsyonu değerinin çok altında muvazaa yoluyla C..
 
@@ -85,11 +93,15 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 11. CD 2014/9368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/300951600)
+
 CMK.nun 63. maddesi uyarınca; sadece çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına karar verilebileceği, hâkimlik mesleğinin gerektirdiği genel ve hukukî bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemeyeceği, yüklenen suç nedeniyle bilirkişiden sorulan hususların hâkim tarafından takdir ve değerlendirilmesi gerektiği gözetilmeden hem soruşturma, hem de kovuşturma aşamasında ayrı ayrı bilirkişi incelemesi yaptırılarak yargılama konusu meselenin hâlli için gerekli olmayan bilirkişi incelemeleri nedeniyle yapılan 890 TL yargılama giderinin hazine uhdesinde bırakılması yerine sanıktan tahsiline karar verilmesi, …
 
 Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; yargılama giderleriyle ilgili hüküm fıkrasından "Soruşturma evresindeki bilirkişi gideri 200 TL, bilirkişi ücreti 690 TL," ve "905" ibarelerinin çıkartılıp, "bilirkişi ücreti toplam 890 TL.nin hazine üzerinde bırakılmasına", "905" ibaresi yerine, "15" ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 17. HD 2014/8682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106707800)
 
 Davacı vekili; davalı tarafın yol çalışması yapması neticesinde yolda bırakılan beton yığınına dair uyarıcı levha konulmaması nedeniyle gerçekleşen kazada müvekkilinin yaralandığını ve aracının hasarlandığını açıklayıp fazlaya dair haklarını saklı tutarak 8.000,00 TL maddi, 2.000,00 TL manevi tazminatın tahsilini talep etmiş, talebini ıslah ederek 18.271,00 TL'ye yükseltmiştir.
 
@@ -104,6 +116,8 @@ HMK.nun 266. maddesi gereğince çözümü özel bilgiyi gerektiren konularda ih
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2014/7296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100826500)
 
 Dava, süresinde ödenmeyen yaşlılık aylıkları nedeniyle faiz alacağı istemine ilişkindir.
 
@@ -121,6 +135,8 @@ SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 1. HD 2014/7238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84171400)
+
 Dava, ecrimisil isteğine ilişkindir.
 
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.
@@ -134,6 +150,8 @@ Mahkemece, davanın kısmen kabulüne karar verilmiştir.
 Davacının, bu yöne ilişkin temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nedenden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/7160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101767400)
 
 Davacı vekili, müvekkili ile davalı arasında imzalanan yangın sigorta poliçesinde riziko adresinin Ş.Karayolu üzeri . Km. Cad.
 
@@ -154,6 +172,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 11. HD 2014/7100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101766600)
+
 Davacılar vekili, müvekkillerinin spor malzemeleri ve özellikle spor ayakkabıları alanında dünyaca tanınmış iki, üç ve dört şerit markalarının sahibi olduğunu, davalılardan P. Ayakkabıcılık A.Ş. tarafından üretilen 2007-2008 “A. W.” ile www.mp.com.tr ve www.disc.com.tr adlı internet sitelerinde piyasaya “MP” ve “D.” markalarıyla satışa sunulan, diğer davalı tarafından da “D.” markasıyla pazarlanan spor ayakkabıları üzerinde, müvekkillerine ait markaların kullanıldığını ileri sürerek, davalıların müvekkillerine ait marka hakkına tecavüz ve haksız rekabet oluşturan fiillerinin tespitini, durdurulmasını, 60.000 TL maddi 170.000 TL manevi tazminatın olay tarihinden itibaren reeskont faizi ile birlikte davalılardan müteselsilen tahsilini ve hükmün ilanını talep ve dava etmiştir.
 
 Davalılar vekilleri, davanın reddini savunmuştur.
@@ -169,6 +189,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 17. HD 2014/7090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/365752500)
+
 Davacı 3.kişiler vekili,... 5.İcra Müdürlüğünün 2010/37188 sayılı takip dosyasından, 16.02.2011 tarihinde davacıya ait işyerindeki dokuma makinesinin haczedildiğini, borçlu ile ilgisi olmadığını belirterek, İİK'nun 96 ve devamı maddelerine dayalı olarak istihkak davasının kabulü ile anılan hacizlerin kaldırılmasını istemiştir.
 
 Davalı alacaklı vekili, alacağın işçilik haklarına ilişkin olduğu, alacaklının haciz adresinde yaklaşık 10 yıl bekçilik yaptığı, davacı ve borçlunn aynı adreste aynı işi yaptıklarını, aralarında organik bağ olduğunu ve haksız açılan davanın reddine savunmuştur.
@@ -180,6 +202,8 @@ Mahkemece, alınan bilirkiş raporuna göre, borçlu ... tarafından yapılan de
 HMK'nun 266.maddesi (HUMK'nun 275.maddesi) gereğince mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi veya kendiliğinden bilirkişinin oy ve görüşünün alınmasına karar vermesi gerekirken, hakimin kendi hukuk bilgi ve birikimi ile çözümleyeceği konuda bilirkişi raporu alması ve alınan raporun karara esas alınması hatalı ise de, dosya içerisindeki delil ve belgelerden davalı alacaklının işçilik alacağının 1999-2008 dönemine ilişkin olduğu, bu dönem içerisinde davacı şirketin de bulunduğu adreste çalıştığının anlaşılmış bulunmasına göre davacı 3.kişiler vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sonuç itibari ile usul ve kanunun uygun bulunan hükmün ONANMASINA, aşağıda yazılı 4,05 TL kalan onama harcının temyiz eden davacı 3.kişilerden alınmasına 06.05.2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2014/7036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106392400)
 
 Davacı vekili, müvekkillerin murisi ve desteği M..G.. davalıların işleteni ve sürücüsü olduğu aracın karıştığı trafik kazası sonucu hayatını kaybettiğini belirterek davacı eş ve üç çocuk için 1.500,00'er TL destek, 4.000,00 TL araç hasarı ve 15.000,00'er TL manevi tazminat talep etmiş, 27.11.2011 tarihli ıslah dilekçesi ile maddi tazminat taleplerini 71.419,00 TL artırdıklarını belirtmişlerdir.
 
@@ -196,6 +220,8 @@ HUMK.nun 275 (HMK.md.266) ve devamı maddelerine göre çözümü özel ve tekni
 SONUÇ:Yukarıda (1)nolu bentte açıklanan nedenlerle davalılar ....İnşaat Ltd.Şti vekilinin diğer temyiz itirazlarının reddine, (2,3,4) nolu bentlerde açıklanan nedenlerle adı geçen davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA peşin alınan harcın istek halinde temyiz eden davalı ... İnş. A.Ş'ye geri verilmesine 05.05.2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2014/6945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119971000)
 
 Davacı vekili, davalı H.. B..'un yönetim kurulu başkanı, diğer davalının ise yönetim kurulu üyesi olarak 02.05.2004 tarihine kadar davacı kooperatifte görev yaptıklarını, bu kişilerin aynı zamanda dava dışı Bemer adlı şirketin de yöneticisi olduklarını, şirketin kooperatife yaptığı iş karşılığı 2003 yılında 63.562,50 TL’lik fatura kestiğini, ancak aynı yıl içinde kooperatif hesabından davalı H.. B.. tarafından 150.000,00 TL’nin çekilip kooperatifin 86.437,50 TL zarara sokulduğunu, ayrıca kooperatifin hiçbir alacağı olmamasına ve görevleri sona ermiş olmasına rağmen her iki davalının müşterek imza ile kooperatif adına keşide ettikleri 07.05.2004 tarihli çek ile de davalı H..
 
@@ -217,6 +243,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 15. HD 2014/6846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105955900)
+
 Taraflar arasındaki uyuşmazlık sıkıştırılmış doğalgaz satış tüp tahsis/kira sözleşmesinden kaynaklanmıştır. Davacı yüklenici, davalı iş sahibidir. Sözleşmede davalıya tahsis edilecek tüplerin 900 sm3 kapasitede olacağı, 3.2. maddesinde de bir aylık sürede beher tüp için iki katı gaz satın alınacağının taahhüt edildiği, 12. maddesinde ise Botaş ya da diğer ithalatçı kuruluşların fiyatlarında uyguladığı değişime göre sözleşme fiyatının değiştirileceği kararlaştırılmıştır. Davada sözleşmeye uygun edimin ifasına karşın davalının süre sona ermeden haksız fesihte bulunduğu iddia edilmiş, davalı ise yeterince gaz verilmediği gibi fahiş fiyat farkı uygulandığını, bu nedenle fesihte haklı olduğunu savunmuştur. Bu durumda aylık gaz miktarı ve fiyat farkının sözleşmeye uygun hesaplanıp hesaplanmadığının incelenmesi ve buna göre de davalının fesihte haklı olup olmadığının incelenmesi gerekir. Nitekim mahkemece bu husus özel ve teknik bilgiyi gerektirdiğinden HMK'nın 266. maddesi uyarınca bilirkişi incelemesi yaptırılmış ise de, alınan raporlar arasında büyük oranda çelişki bulunmaktadır. Çelişki giderilmeden ek rapor alınarak hükme varılmıştır.
 Bu haliyle yeterince inceleme yapıldığından sözedilemez. O halde mahkemece …
 
@@ -225,6 +253,8 @@ Bu haliyle yeterince inceleme yapıldığından sözedilemez. O halde mahkemece 
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/5856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101580300) ⚠ Bedesten künyesindeki karar tarihi (26.03.2014) metindeki hüküm tarihiyle (05.03.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, davacının müvekkilinin endüstriyel tasarımlarına tecavüz etmek suretiyle tasarımların aynını üretip piyasaya satmaya başlamasının ardından müvekkilinin savcılığa suç duyurusunda bulunmasının ve savcılığın tecavüze konu ürünleri davacının deposunda yakalamasının ardından iş bu soruşturma sürecini uzatmak ve etkilemek amacıyla dayanaksız ve mesnetsiz iş bu davayı ikame ettiğini, bu durumun dava açma hakkını kötüye kullanılması olduğunu, müvekkilinin davaya konu endüstriyel tasarımı 01/05/2008 tarihinde endüstriyel tasarımlar bülteninde ilan etmesine karşın 6 aylık yasal sürede davacı tescile itiraz etmeyerek işbu tasarımın yasadaki koşulları taşıdığına zımnen muvafakat ettiğini, davacı tarafça birden fazla kez tescilli ambalajların müvekkilinden satın alındığını, müvekkili adına tescil edilmiş tasarımın kullanım alanı, tasarım şekli, üç ürünün kombinasyonu şeklinde düşünülmesi ve diğer yönleriyle 554 sayılı KHK'nın ilgili maddelerinde belirtilen yenilik ve ayırtedici özellik kriterlerini fazlasıyla barındırdığını savunarak davanın reddini istemiştir.
 
@@ -242,6 +272,8 @@ Yukarıda da açıklandığı üzere 554 sayılı KHK'nın 6. maddesi ile kabul 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/5819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94631000)
 
 Dava rücuen alacak istemine ilişkindir.
 

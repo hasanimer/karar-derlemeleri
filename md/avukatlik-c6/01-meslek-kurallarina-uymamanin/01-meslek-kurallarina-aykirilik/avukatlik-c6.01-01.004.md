@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/2016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957867600)
+
 Davacı; avukatlık yaptığını, davalının vermiş olduğu vekaletnameye istinaden talimatı ile ... 2. Asliye Hukuk Mahkemesinin 2011/467 Esas sayılı davanın 13.06.2013 tarihli oturumuna davacı vekili olarak katıldığını ve aynı gün davanın kabulüne karar verilerek davanın sonuçlandığını, daha sonra ...
 
 …
@@ -34,6 +36,8 @@ Davalı, davacı ile sözleşme imzalayan ...'ın usulsüz yönetici seçildiği
 Temyiz olunan Bölge Adliye Mahkemesi kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2013 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957783300)
 
 Davacı karşı davalı vekili dava dilekçesinde özetle; davacının avukat olduğunu, davalının işlerini yapmak konusunda anlaşmaya vardıklarını, verilen vekaletname ile davalı adına davaları ve dosyaları takip ettiğini ancak 20.07.2017 tarihinde davacının muvafakati olmadan ... 10. Tüketici Mahkemesi dosyasına başka avukatlara verilmiş vekaletnamenin harçlandırılarak sunulduğunu, Avukatlık Kanunu'nun 172 nci maddesi uyarınca başka bir avukatın daha görevlendirilmesi hususunun haklı istifa nedeni olduğunu, davacının haklı olarak istifa ettiğini, davalıya ...
 
@@ -52,6 +56,8 @@ Davacı karşı davalı vekili dava dilekçesinde özetle; davacının avukat ol
 Davacı-karşı davalı vekilinin temyiz itirazının kabulü ile İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964536900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonunda, davanın reddine karar verilmiştir.
 
@@ -75,6 +81,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2023/624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980283800)
+
 Davacı avukat olduğunu, davalı ile arasındaki vekalet ilişkisine dayanarak davalının alacaklı olduğu, ... 2. İcra Müdürlüğünün 2010/7058E., 2010/7059E., ...
 
 …
@@ -95,6 +103,8 @@ Buna karşılık haksız azil halinde ise avukat, hangi aşamada olursa olsun ü
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980282300)
 
 Davacı şirket vekili, dava dışı eski şirket çalışanları hakkında 2.982.205,34 USD, 103.559 İsviçre Frangı ve 8.250.521.372 TL’nin tahsili istemiyle İstanbul 2. Asliye Ticaret Mahkemesinin 1999/931E. sayılı dosyası üzerinden tazminat davası açtıklarını, davanın, şirketin avukatları olan davalılar tarafından takip edildiğini, ne var ki üç kez müracaata bırakılan davanın açılmamış sayılmasına karar verildiğini, bu kararın kesinleştiğini, iddia ettikleri zararı doğuran işlemlerin yapıldığı tarihler göz önünde bulundurulduğunda açılacak yeni bir davanın zamanaşımı dolayısıyla reddedilmesinin muhtemel olduğunu, bu şekilde davalıların kusuru nedeniyle zarara uğradıklarını ileri sürerek, açılmamış sayılmasına karar verilen davada uğramış oldukları zarar tutarları olan 1.796.877,82 USD anapara ile 27.8.1999 ilk dava tarihine kadar işlemiş 1.095.327,52 USD faiz olmak üzere toplam 2.892.205,34 USD, …
 
@@ -118,6 +128,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarı
 
 ## Yargıtay 3. HD 2023/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885255600)
+
 Davacı-karşı davalı asıl davada özetle, davalıların kendisinin vekili olup farklı tarihlerde davalılara yaklaşık 27.000 mark ve 460 euro masraf ve vekalet ücreti ödemesi yaptığını, davalıların takip etmiş olduğu dosyalarda tahsil edilmiş olan toplam 87.060,10 TL'nin kendisine ödenmediğini, davalılar ile arasında yazılı bir sözleşme bulunmadığını, 29.1.1996 tarihinde davalılar ile arasında imzalanmış olan taahhütnamenin davalılarca takip edilmiş olan, edinilen mallara katılım nedeniyle açılacak davaya ilişkin olduğunu, davalılar tarafından tahsil edilen paraların ise boşanma davası sonucunda tazminat ve nafaka alacaklarına ilişkin başlatılan takipler nedeniyle ödenen paralar olduğunu, kendisinin davalılardan olan alacağı nedeniyle davalılar aleyhine Şişli 7.
 
 …
@@ -138,6 +150,8 @@ Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde b
 
 ## Yargıtay 3. HD 2021/13823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733306200)
+
 Davacı; 08/02/2011 tarihli vekâletname ile davalı avukatı vekil olarak tayin ettiğini, lehtarı olduğu 30.000 TL bedelli senedin icra takibine konulması hususunda davalıyla görüştüğünü, davalı avukatın senedin tahsili için icra takibi başlattığını, ancak bir süre sonra icra takibi ile ilgilenmemesi nedeniyle takibe konu senedin tahsilinin imkânsız hâle geldiğini, bu nedenle alacağına kavuşamadığını ve zarara uğradığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000 TL'nin davalıdan tahsilini talep etmiş, yargılama sırasında davasını ıslah ederek 30.000 TL'nin davalıdan tahsilini istemiştir.
 
 Davalı; davacının vekilliğinden istifa ettiğini, istifasının haklı nedene dayandığını, davacı alacaklının icra dosyası için gerekli olan masrafları karşılamadığını, masraf olmaması nedeniyle icra dosyasında yapılması gereken işlemleri yapamadığını savunarak davanın reddini istemiş; karşı davasında da; davacı-karşı davalının vekilliğini üstlendiği icra takibi dosyasına masraf yatırmış olduğunu ileri sürerek, bu masrafların ve icra dosyasına dayanak vekalet ücretinin tahsili amacıyla şimdilik 2.500 TL'nin davalıdan tahsilini talep etmiştir.
@@ -156,6 +170,8 @@ S O N U Ç: Yukarıda birinci bentte açıklanan nedenlerle davalı-karşı dava
 
 ## Yargıtay 3. HD 2020/8231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648258900)
+
 Davalılar asıl ve birleşen davada davanın reddinin gerektiğini savunmuşlardır.
 
 Mahkemece, asıl davanın kısmen kabulüne, birleşen davanın yerinde görülmediğinden reddine, karar verilmiş; hüküm, asıl dava davalısı ve birleşen dava davacısı ... ile asıl dava ve birleşen dava davalıları olan ... Kağıt San.
@@ -170,6 +186,8 @@ Avukatın, vekil olarak borçları dava tarihinde yürürlükte bulunan 6098 say
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/5292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618521500)
 
 Davacı, avukat olan davalı ile ... 1.
 
@@ -190,6 +208,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün davacı y
 
 ## Yargıtay 13. HD 2020/3193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582542600)
+
 Davalı, davacının takibini yaptığı icra dosyasından uzun yıllar tahsilat yapmadığını, borçlunun maaş haczinin en başta koyulması mümkünken bunu da yapmadığını, dosyaya para girdiğine dair bilgi vermediğini, hapis hakkını kullanırken bildirmediğini ve kendi alacağına oranlayarak kullanmadığını, hangi alacaklarına istinaden kullanıldığına dair de bilgi verilmediğini bu nedenle azlin haklı olduğunu savunarak, aralarında bir sözleşme olmadığını da belirterek davanın reddini dilemiştir.
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -202,6 +222,8 @@ Taraflar arasındaki vekalet ilişkisi, davalı konumundaki müvekkilin davacı 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560642500)
 
 Davacı, davalının kendisine ... 3. Noterliğince düzenlenen 03/02/2010 tarih ve 000572 yevmiye nolu vekaletname verdiğini, davalının icra ve dava dosyalarında vekillik görevini özenle yerine getirdiğini, dosyalarla ilgili bilgileri e-posta ve iadeli taahhütlü posta yoluyla davalıya bildirdiğini, davalının azil tarihine kadar takip edilen işlerle ilgili olarak çok cüzi miktarda ödeme yaptığını, bu durum üzerine 19/09/2012 tarihli taahhütlü mektupla dosyalarla ilgili bilgileri özetleyerek ödenmesi gereken vekalet ücretlerinin ödenmesini talep ettiğini, ...
 
@@ -234,11 +256,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle hükmün davalı yararına BOZUL
 
 ## Yargıtay 3. HD 2019/9736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560617500)
+
 1136 sayılı Avukatlık Kanunu’nun 34. maddesine göre avukatlar, yüklendikleri görevleri bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve Türkiye Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlüdürler.
 
 Yine aynı Kanunun avukatın vekaletten çekilmesini düzenleyen 41.maddesi gereğince, belli bir işi takipten veya savunmadan isteği ile çekilen avukatın o işe ait vekalet görevi, durumu müvekkiline tebliğinden itibaren onbeş gün süre ile devam eder.
 
 ## Yargıtay 13. HD 2019/307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486684500)
 
 Davacılar, babalarından miras kalan gayrimenkuller ile ilgili olarak izaleyi şuyu davası açması, intikal, kira bedellerinin tahsili ile ihtarname keşidesi gibi işlemler için davalıya 27.05.2009 tarihli vekaletname verildiğini, davalının bu vekaletnameye istinaden ... 4.
 
@@ -259,6 +285,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın da
 
 ## Yargıtay 1. HD 2018/12662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444831900)
+
 Dava, vekalet görevinin kötüye kullanılması hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
 
 …
@@ -272,6 +300,8 @@ Yine aynı Kanunun avukatın vekaletten çekilmesini düzenleyen 41.maddesi gere
 Mahkemece, vekalet görevinin kötüye kullanıldığı iddiasının ispat edildiği gerekçesiyle, davanın kabulüne ilişkin verilen kararın, davalılar vekilince temyizi üzerine, hükmün onanmasına ilişkin karara karşı …
 
 ## Yargıtay 13. HD 2018/12067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485915900)
 
 Davacı avukat, davalının 28.08.2008 tarihli vekaletname ile boşanma davası ve bu dava ile ilgili diğer dava ve takipleri takip etmesi hususunda yetki verdiğini, aralarında yazılı bir ücret sözleşmesinin bulunmadığını, bu kapsamda açtığı ve başlattığı icra takiplerini takip ettiğini, ... 6.
 
@@ -293,6 +323,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/11036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476591800)
 
 Davacı, davalılar ile 23/05/2012 tarihinde avukatlık hizmeti için sözleşme imzaladığını, bu sözleşmeyle davalının ... A.Ş. aleyhine açtığı ... 3.
 

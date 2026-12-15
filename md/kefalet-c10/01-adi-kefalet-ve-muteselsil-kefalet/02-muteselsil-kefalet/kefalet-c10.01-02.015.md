@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2026/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196761100)
+
 Davacı/müteselsil kefil takibin kesinleştiğini borcunun fazla hesaplandığını ileri sürmüştür. 6098 sayılı TBK’nın 598/3. maddesinde ''Bir gerçek kişi tarafından verilmiş olan her türlü kefalet, buna ilişkin sözleşmenin kurulmasından başlayarak 10 yılın geçmesiyle kendiliğinden ortadan kalkar.'', 598/4. maddesinde ise ''Kefalet 10 yıldan fazla bir süre için verilmiş olsa bile uzatılmış veya yeni bir kefalet verilmiş olmadıkça kefil, ancak 10 yıllık süre doluncaya kadar takip edilebilir.'' şeklinde düzenleme yapılmıştır. TBK'nın Uygulama Şekli Hakkındaki 6101 sayılı kanunun 1. maddesinin son cümlesinde ''.......TBK nın yürürlüğe girmesinden sonra bu fiili ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye TBK hükümlerine tabidir.'' denilmiştir.
 
 …
@@ -55,6 +57,8 @@ takip konusu kredi borcundan sorumlu tutulamayacaklarından, ilk derece mahkemes
 
 ## İstanbul BAM 17. HD 2026/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198421900)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -73,6 +77,8 @@ Açıklanan nedenlerle; asıl ve birleşen davalarda davalı vekillerinin istina
 
 ## İstanbul BAM 13. HD 2026/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196551200)
+
 Davalılardan ... A.Ş., müşterek borçlu müteselsil kefil sıfatıyla takip edilmiş olup, buna karşın yukarıda belirtildiği üzere her iki Genel Kredi Sözleşmesi taraflar arasında (ve uyuşmazlık dışı da olduğu üzere) 18/12/2012 tarihinde imzalanmış bulunmaktadır. Buna karşın İstanbul Ticaret Sicili'nin ... sırasında kayıtlı ... A.Ş.'nin 10/01/2014 tarihinde kurulduğu ve İstanbul .... Noterliği'nin 06/01/2014 tarih ve... yevmiye sayılı esas mukavele ile 10/01/2014 tarihinde tescil edilip 16/01/2014 tarih ve ... sayılı ... Gazetesi'nde ilan edildiği görülmektedir. Yukarıda belirtildiği üzere Genel Kredi Sözleşmesinin imzalandığı tarihte adı geçen şirket mevcut olmayıp, bu tarihten bir yılı aşkın bir süre sonra kurulmuştur. Keza Genel Kredi Sözleşmesi'nde şirket adına kaşe ve imzaya yer verilmiş olmakla birlikte bu işlemin Sözleşme tarihinde yapılması mümkün olmadığı gibi, müteselsil kefaletin daha sonraki bir tarihte gerçekleştirildiği yönünde Genel Kredi Sözleşmesi'nde bir beyan ve açıklamaya da yer verilmemiştir. Keza bu hususların davalı tarafça ve hesap kat ihtarına karşı keşide ettikleri Beyoğlu ...
 Noterliği'nin 04/03/2015 tarihli ve ...-...-...ve ... yevmiye sayılı cevabi ihtarnamelerinde de dile getirildiği anlaşılmaktadır. TBK'nın kefalete ilişkin düzenlemeleri dikkate alındığında, Kefalet Sözleşmesinin kurulması ve geçerliliği bakımından öngörülen şartların bir geçerlilik/sıhhat şartı olduğu ve bu hükümlere aykırılık halinde Kefalet Sözleşmesinin de geçersiz olacağı, bu itibarla Sözleşme tarihinde mevcut olmayan bir şirketin kefil olarak kabulü de mümkün değildir. Diğer müteselsil kefil ... bakımından anılan Yasa hükümlerine göre kefaletin geçerli olduğu anlaşılmaktadır. Davacı bankanın ayrıca 31 adet çek yaprağı için 37.200,00 TL bloke edilmesine dair gayri nakdi alacak talebi bakımından yapılan değerlendirmede; çek yaprakları sorumluluk ödemesi bankalara Yasa ile ve ceza mahiyetinde verilmiş bir sorumluluk niteliğinde olup bunların talep edilebilmesi, aynen ...'de olduğu gibi Sözleşmede bu hususun taraflarca açıkça kararlaştırılıp hüküm altına alınmasına bağlı bulunmaktadır.
 
@@ -81,6 +87,8 @@ Noterliği'nin 04/03/2015 tarihli ve ...-...-...ve ... yevmiye sayılı cevabi i
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201584700)
 
 Davalılar vekili cevap dilekçesinde özetle; alacağın tahsili için öncelikle rehne başvurulması gerektiğini, ilamsız takip yapılamayacağını, müvekkillerinin davacıya borcunun bulunamadığını, ihtarname içerir tebligatların usulsüz olduğunu belirterek davanın reddini, %20 oranında kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -95,6 +103,8 @@ istinaden davalı müteselsil kefil ...'ün davacı T. ...
 B)1-Davalı şirket vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199757800)
 
 Davalı vekili cevap dilekçesinde özetle; alacaklı banka tarafından keşide olunan ihtarnameye süresinde müvekkil tarafından cevabi ihtarname adı altında detaylı olarak itiraz dilekçesi sunulduğu, davalı müvekkili ...'un davacı banka ile dava dışı ... San.
 
@@ -118,6 +128,8 @@ Davacı yan genel kredi sözleşmesinden kaynaklı alacağı bulunduğunu, daval
 
 ## İstanbul BAM 44. HD 2026/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195953900)
+
 Şti. arasındaki temel ilişkiden doğan defilerin davalı ... şirketine karşı ileri sürülemeyeceğini açıklanmışsa da;13/12/2012 tarihinde yürürlüğe giren 6361 Sayılı Yasadan önce imzalanan faktoring sözleşmesinden kaynaklanan uyuşmazlığın 2006 tarihli Finansal Kiralama Faktoring ve Finansman Şirketlerinin Kuruluşu ve Faaliyet Esasları Hakkında yönetmelik hükümleri uygulanarak çözümlenmesi gerektiği, faktoring ilişkisinin üçlü tarafından biri olan davacıların temel ilişkiden doğan defileri faktoring şirketine karşı sürebileceği kanaatine varılmıştır.
 
 Dosya kapsamında bulunan İstanbul 16. Noterliğinin 03 Mart 2009 tarihli ... yevmiye numaralı ihtarnamesi ile, takip alacaklısı ... ... A.Ş.'nin davacılar ... ve ... ile dava dışı ... A.Ş. Aleyhine hesap kat ihtarı keşide ettiği, ihtara göre... Çağlayan Şubesi'nin 26/12/2008 tarihli ve 25.418,00 TL meblağlı çekin ödenmediğini hesabın kat edildiğini, 24 saat içerisinde işlemiş gecikme faizi, % 5 BSMV ve icra takip masrafları ile birlikte 33.500 TL'nın ödenmesinin ihtar olunduğu anlaşılmıştır.Davalı ... şirketi ile dava dışı ... A.Ş. arasında 03.07.2008 tarihli Faktoring sözleşmesi akdedildiği, davacıların faktoring sözleşmesinde, dava dışı ... A.Ş.'nin 150.000.-TL'lık borcuna müşterek müteselsil borçlu/müteselsil kefiller olarak imza attıkları, dava dışı ....A.Ş.nin keşidecisi davalı ....Ltd.Şti. olan 25.418.-TL tutarlı 26.12.2008 vadeli çeki ciro ederek davalı ... ...
@@ -125,6 +137,8 @@ A.Ş.'ye alacağını temlik ettiği, 26.12.2008 vadeli ve 25.418.-TL. tutarlı 
 tarafça nakit olarak 2009 yılında 9.000,00 TL ve 4.000,00 TL elden nakit olarak gönderildiği beyan edilmiş ise de, dava dosyasına bu ödemelere ait belge sunulmadığı, buna göre 2.903,41 TL yönünden davanın reddi, kalan kısım yönünden davanın kabulü gerekirken, davanın reddine karar verilmesi yerinde görülmemiştir.Davanın İstanbul 11. İcra Müdürlüğü'nün ... Esas sayılı icra dosyasından dolayı borçlu bulunmadığının tespiti ve ödenen bedellerin istirdadı talepli açıldığı, davalı ....Ltd.Şti.'nin takipte alacaklı olmadığı, mahkemece taraf sıfatı dava şartı olmakla resen gözetilerek, bu davalı yönünden açılan davanın pasif husumet yokluğundan reddi gerekirken yazılı şekilde karar verilmesinin yerinde olmadığı anlaşılmıştır.Yukarıda yapılan açıklamalar doğrultusunda, davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK 353/1-b/2 maddesi gereğince KISMEN kabulüne, mahkeme kararının kaldırılmasına, yeniden hüküm kurulmasına karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 14. HD 2026/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196998400)
 
 Davacılar vekili, istinaf başvuru dilekçesinde özetle;
 TMK'nın 736. maddesine göre iştira (geri alım) hakkına dayalı tapu iptali ve tescil davasında görevin asliye hukuk mahkemesine ait olduğunu, mahkemenin kabulünün aksine 28.09.2018 tarihli Uzlaşma Ve Borç Tasfiye Protokolünün geçersizliğinin iddia edilmediğini, Protokolün dava ve cevaba cevap dilekçesi kapsamında yorumlandığını, dilekçede sözleşmenin 2. maddesine atıf yapılarak buradaki hüküm gereğince devir sözleşmesinde belirtilen taşınmazların teminat olarak davalı bankaya tapuda 02.10.2018 tarihinde devredildiğine ilişkin beyanda bulunulduğunu, Protokolün 3. maddesinin ikinci paragrafına atıf yapılarak "...Anılan taşınmazlara ilişkin iştira hakkının kullanılacağı en son tarih olan 24.09.2020 tarihine kadar İİK.m.135 gereğince banka tarafından tahliye ettirilmeyerek borçluların kullanımında kalması hususunda mutabakata varmışlardır..." hükmü ile teminat olarak devredilen taşınmazların müvekkillerinin kullanımında olacağının sözleşmede düzenleneceğinin ileri sürüldüğünü, ayrıca Protokolün 6. maddesine atıf yaparak iştira hakkının kullanılması halinde ...'ın göstereceği kişiye taşınmazların devir edileceğinin yazıldığını, sürekli şekilde Protokolün inanç sözleşmesi niteliğinde
@@ -151,6 +165,8 @@ Asliye Hukuk Mahkemesinin 2019/214 Esas sayılı dosyasında, davacı vekilinin 
 HMK'nın 353/1.b.1 maddesi uyarınca, davacılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 45. HD 2026/189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192375200)
 
 Mahkemece; "...ön projede belirtilen hususlar ve nihai komiser raporu doğrultusunda davacı şirketin bir kısım alacakları yanında ağırlıklı olarak iş bu davada birlikte konkordato talep eden ve bu dosyadan tefrik edilerek iflasına karar verilen ... şirketi adına kayıtlı ipotekli gayrimenkulleri kaynak gösterdiği ancak anılan şirketin iflasına karar verilmesinin davacı şirketin mali sorumluluğunun arttığı, sadece 8 kişinin çalıştığı şirkette çalışanlarının maaşlarını dahi ödemediği sonuç olarak borçlarını ödeme konusunda yeterli kaynak gösteremediği gibi projesindeki hedeflere ulaşma gayreti noktasında komiser heyeti tarafından yetersiz bulunduğu, kesin mühletin verilmesi istemine ilişkin şartların bulunmadığı ancak borca batık da olmadığı, konkordato talep eden gerçek kişiler ... ... ve ...'in konkordato projelerinin başarıya ulaşmasının da davacı İnternational ... şirketinin konkordato projesinin başarıya ulaşmasıyla doğrudan bağlantılı olduğu ancak davacı şirketinin konkordato projesinin başarıya ulaşmasının mümkün olmamasına yönelik komiser raporu dikkate alındığında tüm davacılar yönünden kesin mühlet verilmesi isteminin reddi gerektiği kanaatine varılmış..." gerekçesiyle;
 "1-Davacılar ... ...

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2024/668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018328200)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkil ile davalının tasfiye olan ... Limited Şirketinin ortaklarından olduğunu, söz konusu şirketin borçları için dava dışı şirket 245.000,00-TL bedelli ...Bankasından kredi kullandığını, bu kredinin müşterek borçlusu, müteselsil kefilleri ise müvekkil ve davalı olduğunu, müvekkil söz konusu kredinin 190.000,00-TL'lik kısmını kendi bireysel çabalarıyla ödediğini, davalının sorumluluğunda olan kısım için kendisine ihtar çekildiğini, ancak ödemediğini, müteselsil kefil ve müşterek borçlu sıfatları dolayısıyla 190.000,00-TL'lik alacağın 95.000,00-TL olan kısmı için davalıya rücu etme zarureti doğduğunu, daha önce mahkememize 2016/...
 
 …
@@ -41,6 +43,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## İstanbul BAM 44. HD 2024/389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010867300)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince;
 "Yapılan yargılama, toplanan deliller, alınan bilirkişi raporu ile davacının temlik sözleşmeleri uyarınca devraldığı alacakların dayanağını teşkil eden faktoring sözleşmeleri ve banka genel kredi sözleşmesinde davalının müşterek borçlu müteselsil kefil sıfatıyla imzasının yer aldığı davacının temlik aldığı alacakların tahsili için kefil durumundaki davalı aleyhine dava açtığı, bilirkişi raporuyla davacının davalıdan talep edebileceği miktarların dava dışı temlik eden şirketlerin kayıtları incelenerek belirlendiği, raporun gerekçeli ve denetlenebilir nitelikte olması nedeniyle hükme esas alınabileceği, buna göre davacının davasında haklı olduğu, davacı tarafça temlik sözleşmesi tarihlerinden itibaren sözleşmelerde mevcut akdi faiz oranının uygulanması talep edilmiş ise de sözleşmelerde böyle bir faiz oranı bulunmadığının bilirkişi tarafından tespit edildiği bu durumda davacının temlik aldığı alacak kalemlerine dava tarihinden itibaren (açıkça avans faizi talep edilmemiş olduğundan)yasal faiz yürütülmesinin uygun olduğu kabul" gerekçeleriyle-DAVANIN KABULÜNE, 431.810,41 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı taraftan tahsili ile davacı tarafa
 ödenmesine, karar verilmiştir.
@@ -57,6 +61,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 12. HD 2024/63 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982596600)
+
 …
 
 :
@@ -68,6 +74,8 @@ düşürülmedikleri bu sebeble icra takip tarihi itibariyle temerrüde düştü
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968054400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı .... Tic. A.Ş. arasında genel nakdi ve gayrinakdi kredi sözleşmeleri imzalandığını, dava dışı şirkete kredi kullandırıldığını, davalıların sözleşmenin müşterek borçlu müteselsil kefili olduklarını, borcun ödenmemesi üzerine hesabın kat edildiğini, kat ihtarına rağmen borcun ödenmemesi üzerine davalı kefiller hakkında Ankara 28.
 
@@ -81,6 +89,8 @@ Taraflar arasında imzalanan 12/07/2013 tarihli protokolün incelenmesinde; dava
 
 ## İzmir BAM 20. HD 2023/575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881050200)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin, asılları icra dosyası içerisinde bulunan ipotek temlik ve temliğe dayalı ödeme ihtarından da anlaşılacağı üzere ipoteği temlik alan sıfatıyla icra takibine giriştiğini, borcu asıl alacaklıdan temlik alan temlik alacaklısı sıfatında olduğunu, bankanın sahip olduğu tüm hakları tapudan usulüne uygun olarak devraldığını, davacının kefil ... 'nin oğlu olduğunu, davacının gerçekte krediyi kullanan asıl kişi olduğunu, kredi sözleşmesi ve girişilen icra dosyası celp edildiğinde kefillerin borcun tamamına müşterek ve müteselsil olarak birlikte kefil olduklarının görüleceğini, davacının iddiası gibi her kefilin sorumlu olduğu miktar ayrılabilir ve belirli miktar olsa idi, müvekkilinin davalıdan borcun tamamının tahsili için takibe girişmeyecek olduğunu, ipotek, temlik sözleşmesi gibi ödeme emrinin de tebliğ edilmesine göre davacının dava açma hakkının zamanaşımına uğradığını beyanla, davanın reddini talep etmiştir.
 
 …
@@ -92,6 +102,8 @@ Mahkemece yapılan yargılama sonucunda; yukarıda yazılı gerekçelerle davan�
 Genel kredi sözleşmesindeki davadışı asıl borçlu ... tarafından çeşitli tarihlerde işletme kredisi kullanıldığı, kullanılan kredilere davacı ve davalının yanısıra davada yer almayan kişilerin de müteselsil kefil oldukları, hal böyle olunca, taraflar arasında birlikte kefalet hükümlerinin uygulanması gerektiği, genel kredi sözleşmelerinin ve ipoteğin tarihleri uyarınca uygulanacak 818 sayılı BK'nın 488. (6098 sayılı TBK. m. 587) maddesi hükümleri doğrultusunda müteselsil kefalet durumunda borcu ödeyen kefilin, diğer kefillere payları oranında rücu hakkına sahip olacağı, mahkemece de bu hususlar gözetilerek, hükme esas alınabilir nitelikteki bilirkişi raporu uyarınca kefil sayısına göre hesaplanan tutara göre hüküm tesis edildiği anlaşılmakla, davalı vekilinin istinaf itirazlarının esastan reddi gerekmiştir (Yargıtay (kapatılan) 19. HD 2014/565 E.- 2014/4190 K., 2014/8058 E.- 2014/15390 K.).
 
 ## İstanbul BAM 43. HD 2023/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878391800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...İstanbul ... İcra Müdürlüğü'nün ...
 
@@ -111,6 +123,8 @@ H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere ;1-Davalı vekilinin i
 
 ## İstanbul BAM 44. HD 2021/1359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702568900)
+
 Dava, davacının, genel kredi sözleşmesine dayalı olarak alacağının tahsili için davalı aleyhine giriştiği icra takibine vâki itirazın iptaline ilişkindir.
 
 …
@@ -124,10 +138,14 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 14. HD 2021/1044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679465100)
+
 Borçlular tarafından keşide edilen cevabi ihtarla, ihtar edilen borç miktarının şirket kayıtlarıyla uyuşmadığı, verilen sürenin makul olmadığı, hesap özetinde işletilen faiz oranları, teminat mektubunun paraya çevrilmesi şeklinin anlaşılmadığı belirtilerek bilgi verilmesi istenmiş ve kat ihtarına itiraz edilmiştir. Taraflar arasında düzenlenen 27.12.2018 tarihli düzenleme şeklinde geri alım sözleşmesinin incelenmesinde, alacaklı ile borçlu şirket ve kefiller arasında sözleşmenin düzenlendiği, sözleşmenin 3. maddesinde, sözleşmenin konusunun kredi borçlarına mahsuben taşınmazın borçlu tarafından sözleşme uyarınca bankaya devir edilmesi ve koşulların oluşması halinde borçlu tarafından bankadan geri alınmasına ilişkin olduğu, sözleşmenin 4. maddesinde, bu sözleşmenin herhangi bir sebeple sona ermesi veya geçersiz kabul edilmesi veya feshi halinde, kredi borcunun halen bankaya ödenmemesi halinde genel kredi sözleşmesinin her koşulda geçerliliğini koruyacağı, 26.12.
 2018 tarihi itibariyle geriye alım hakkına konu olan kredi tutarının 128.702,846 TL olduğu, bu tutarın taşınmazın bankaya fiilen devir edildiği gün değişiklik gösterebileceğinden fiili transfer gününde yeniden hesaplanacağı kararlaştırılmıştır. Sözleşmenin 5. maddesinde, borçlunun sözleşmenin imzalanmasına müteakip en geç 5 iş günü içerisinde taşınmazı bankaya ipotek veya herhangi bir takyidattan ari olarak devredeceği, 6. maddesinde bankanın sözleşmenin imza tarihinden itibaren başlamak üzere 2 yıl süre ile geri alım hakkının bulunduğu kabul edilmiştir. 27.12.2018 tarihli geri alım sözleşmesine ek protokol başlıklı sözleşmenin incelenmesinde, 55 nolu bağımsız bölümün devri halinde borcun 300.000 TL'nin mahsup edileceği kabul edilmiştir. Dosya kapsamındaki delillerden, alacaklı ile borçlu şirket arasında düzenlenen genel kredi sözleşmeleri uyarınca kredi kullandırıldığı sabittir. Kredi borcunun zamanında ödenmemesi üzerine İİK'nın 68/b maddesi gereğince hesabın kat edilerek kat ihtarının borçlu ve kefillere tebliğ edildiği ve borçluların temerrüde düştüğü anlaşılmıştır.
 
 ## İstanbul BAM 12. HD 2020/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577953700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; borcun rehinle temin edilmediği, vadesinin geçtiği ve ödenmediği gerekçesiyle, talebin kabulü ile İİK nun 257 vd maddeleri gereğince talebe konu alacağın %15 oranınında teminat ile borçlunun/borçluların taşınır ve taşınmaz malları ile hak ve alacaklarının ihtiyaten haczine, kararın infazı için İst. ... İcra Dairesinin ... esas sayılı dosyasına tevdiine karar verilmiştir.
 
@@ -140,6 +158,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati haciz isteyen alacaklı vek
 
 ## İstanbul BAM 13. HD 2019/942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512409400)
+
 167\. maddesinde düzenlenen müteselsil borçlular arasındaki rücu ilişkisinin özel bir düzenlemesi olan TBK. 587. maddesinin uygulanmasının gerektiği; davacının asıl borcun tamamından dava dışı alacaklı bankaya karşı sorumlu bulunduğundan payından fazla yaptığı ödemeyi diğer müteselsil kefillere hisseleri için onlara rücu hakkına haiz bulunduğu; somut olayda; davacının yapmış olduğu bu ödemeler sebebiyle kefillerden, davalı ...'e iç ilişkide \[HMK.26.maddesi uyarınca taleple bağlılık ilkesi dikkate alınarak, başka türlü kararlaştırılmadığından müteselsil kefillerin, iç ilişkide eşit paylı sorumlulukları bulunduğu kabul edilerek] 1/4 oranında halefiyet prensiplerine dayalı rücu hakkının bulunduğu; davacının, asıl borçlu şirketin Vakıfbank'a olan kredi borçları sebebiyle toplamda 1.171.117,97 USD ödeme yaptığı; ödenen bu bedelin 1/4'ünün 292.779,47 USD' ye tekabül ettiği; davacının, alacağını tahsil için davalı/borçlu aleyhine icra takibi yapmaya ve takibi itiraz üzerine işbu davayı açmakta haklı ve hukuki yararının bulunduğu görülmekle; davacı tarafından davalı aleyhine açılan davanın sübut bulduğundan kısmen kabulü ile İstanbul Anadolu 20.
 İcra Müdürlüğü'nün 2016/1606 sayılı takip dosyasında, davalının, 292.779,47 USD (Amerikan Doları)'nin, fiili ödeme günündeki T.C.
 
@@ -148,6 +168,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati haciz isteyen alacaklı vek
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479508900)
 
 …
 

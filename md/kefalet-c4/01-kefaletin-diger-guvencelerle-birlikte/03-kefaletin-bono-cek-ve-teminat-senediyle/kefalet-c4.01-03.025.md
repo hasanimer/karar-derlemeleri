@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/1662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977042000)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı .... Tic. Ltd.
 
 …
@@ -35,6 +37,8 @@ Davalı ... vekili cevap dilekçesinde özetle; müvekkili tarafından dava dı�
 
 ## Ankara BAM 21. HD 2023/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974096600)
+
 Davacı vekili istinaf dilekçesinde özetle; müteselsil kefilin gayrinakit alacaklardan sorumlu tutulmamasının sözleşmeye ve hukuka aykırı olduğunu, davalı kefil ... şirketin de çek garanti bedelinden sorumlu olduğunun sözleşmede açıkça düzenlendiğini, hesap kat ihtarı borçlular yönünden kesinleşmiş olmakla, ihtarnamede yer alan alacaklar yönünden davanın kısmen reddine karar verilmesinin hatalı olduğunu, işbu davaya dayanak olan takibe konu edilen ihtarnameye, davalı borçlular tarafından herhangi bir itirazda bulunulmadığını, bu nedenle hesap özetlerinin borçlular yönünden kesinleştiğini, bu durumda yargılama esnasında alınan bilirkişi raporunda ihtarnamedeki nakit asıl alacak kalemleri için tek tek bakiye tespiti ile yeniden hesaplama yapılması ve mahkemece de bu rapor doğrultusunda hüküm kurulmasının hatalı olduğunu belirterek ilk derece mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmesini istemiştir.
 
 …
@@ -46,6 +50,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Yukarıda açıklandığı üzere genel kredi sözleşmesinde müteselsil kefilin çekten kaynaklanan gayri nakit alacağın depo edilmesinden sorumlu olduğu açıkça hükme bağlandığından davalı şirket de çekten kaynaklanan gayri nakit alacağın depo edilmesinden sorumludur. Bir başka anlatımla, davacı dava tarihi itibarıyla konusuz kalan gayri nakdi alacağa itirazın iptali davası yönünden davalılar aleyhine dava açmakta haklıdır. İlk derece mahkemesinin genel kredi sözleşmesinde müteselsil kefilin çekten kaynaklanan gayri nakit alacağın depo edilmesinden sorumlu bulunduğuna ilişkin hüküm bulunmadığı, kefilin çekten kaynaklanan gayri nakit alacaktan sorumlu olmadığına ilişkin gerekçesi taraflar arasında akdedilen genel kredi sözleşmesine aykırı olup, bu nedenle hatalıdır.
 
 ## İstanbul BAM 13. HD 2023/1621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952846700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/02/2021 tarih 2018/507 Esas 20241/160 Karar sayılı kararında; "...Mahkememizce sonuç olarak; sözleşme tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 484. maddesine uygun olarak davalı hakkında kefaletin tesis edildiği, davacı ... Turizm AŞ.’nin dava dışı ...
 
@@ -67,6 +73,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 14. HD 2023/1570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954244400)
+
 Dava, İİK'nun 67/1 maddesinde düzenlenen itirazın iptali davasıdır.
 
 …
@@ -81,6 +89,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; A) Davacı vekilinin istinaf başv
 
 ## İstanbul BAM 13. HD 2023/1567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946962600)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın ödenmemesi sebebiyle alacağın tahsili için asıl borçlu ve müteselsil kefiller aleyhine başlatılan icra takibine yapılan itirazın iptaline karar verilmesi ve davacı lehine icra inkar tazminatına hükmedilmesi talebine ilişkindir.
 
 …
@@ -94,6 +104,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 …
 
 ## Ankara BAM 21. HD 2023/1533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965147000)
 
 Davalı vekili cevap dilekçesinde özetle; Ankara 6.Tüketici mahkemesinde derdest dava bulunduğunu beyanla davanın reddine karar verilmesini istemiştir.
 
@@ -110,6 +122,8 @@ Müdürlüğü 2019/1738 E. sayılı dosyasında icra takibi başlattığı,İİ
 Davalının istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/1520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984890400)
 
 Davacı vekili dava dilekçesi ile; müvekkili bankanın ... Şubesi ile davalı ... Endüstri ve Pazarlama A.Ş. arasında Genel Kredi ve Teminat Sözleşmesi imzalandığını, diğer davalılar ... ... ve ... ...'ın iş bu kredi sözleşmesini müteselsil kefil sıfatıyla imzaladıklarını, kredi borcunun ödenmemesi üzerine toplam 1.273.335,07.TL alacağın tahsili amacıyla ...
 
@@ -150,6 +164,8 @@ Davacı vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/1358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982927400)
+
 Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır.Asıl borçlu tarafından kullanılan ve işbu davaya konu takibe esas borca kaynak olarak gösterilen KGF kredi sözleşmesinde davalı ...'nun imzası bulunmadığı ve buna bağlı olarak kefaletten sorumlu olmadığı ileri sürülmüş ise de, takip genel kredi sözleşmesine dayalı olup, bu genel kredi sözleşmesi davalı ... tarafından müteselsil kefil olarak imzalanmıştır. Bu kefaletteki imza ve yazılar da inkar edilmemiştir. Davaya konu kredinin daha sonra KGF kapsamına alınması, borcun yenilenmesi anlamında olmayıp, genel kredi sözleşmesinden kaynaklanan kredi borcu bakımından davalı ...'nun kefaletine bir etkisi bulunmamaktadır. Davalı tarafın dayandığı, Kredi Garanti Kurumlarına Sağlanan Hazine Desteğine İlişkin Kararda 10/10/2018 tarihinde 162 nolu karar ile yapılan değişikliğin 25/08/2017 tarihinde kat edilen dava konusu krediye uygulanma olanağı bulunmamaktadır.
 Bunun yanı sıra, davacı bankanın KGF'den ödeme aldığı dosyadan anlaşılamamakla birlikte, ödeme almış olsa dahi bu süreçte kredi verenler KGF adına takip işlemlerini yürütmekle yükümlü olup KGF tarafından yapılan tazmin ödemeleri, kredi verenlerce alacağın tümü üzerinden yürütülen takip işlemlerinde takibe konu alacak miktarını düşürmez.Davalı tarafça, hesap kat’ı borcunun ödenmesi için keşide edilen ihtarnamenin davalı ...'ya tebliğ edilemediği, borçlu şirkete ise ihtiyati haciz kararından ve haciz işlemlerinden sonra 05.09.2017 tarihinde tebliğ edildiği, ihtarnamenin borçlu şirkete tebliğ edilmeden yani borç muaccel olmadan 28.08.2017 tarihinde alacaklı banka tarafından ihtiyati haciz telebinde bulunulup alınan kararla takibe geçildiği ileri sürülmüştür. Ancak kredi borçlusu yönünden alacağın muaccel olabilmesi için hesap kat ihtarının tebliğine gerek bulunmayıp, hesabın kat edilmesi yeterlidir.
 
@@ -161,6 +177,8 @@ Bu haliyle davalı kefil lehine kötüniyet tazminatına hükmedilmesinin koşul
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davalılar vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2023/1356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962894400)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davacının Davasının KABULÜ İle 64.685,00TL nin 32.000,00TL sine dava tarihinden itibaren işleyecek mevduata uygulanan en yüksek faiz oranı ile 2.000,00TL sine 02/06/2017, 2.000,00TL sine 03/07/2017, 2.000,00TL sine 02/08/2017, 2.000,00TL sine 05/09/2017, 2.000,00TL sine 02/10/2017, 2.000,00TL sine 01/11/2017, 2.000,00TL sine 08/12/2017, 2.000,00TL sine 24/12/2017, 2.000,00TL sine 26/02/2018, 2.000,00TL sine 26/02/2018, 2.000,00TL sine 03/04/2018, 2.000,00TL sine 02/05/2018, 2.000,00TL sine 28/05/2018, 2.000,0TL sine 06/072018, 2.000,00TL sine 06/08/2018, 2.685,00TL sine 05/09/2018 tarihinden itibaren işleyecek mevduata uygulanan en yüksek faiz oranı ile birlikte davalıdan alınarak davacıya verilmesine," karar verilmiştir.
 
@@ -192,6 +210,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan borcun ödenmediğinden bahisle b
 Gayri nakdi alacağın deposu yönünden sözleşmede davalı kefiller yönünden herhangi bir düzenleme bulunmadığından gayri nakdi alacaktan asıl borçlunun sorumluluğu bulunmakta olup, davacı banka ile davalı müşteri arasında 31/07/2013 tarihinde çek sözleşmesi imzalanmış olduğuna göre dava ve takip konusu çek yapraklarının bu tarihten sonra basılmış olduğunun kabulü gerekir. Davacı banka tarafından dosyaya sunulan 17/04/2017 tarihli bilgisayar dökümüne göre 9 adet çek yaprağının müşteri nezdinde olduğu ve davacı bankanın 10.800,00 TL depo talep hakkı bulunmakta ise de, yargılama sırasında 5941 sayılı Çek Kanunu'nun 3. maddesinin 9. Fıkrası gereğince, çekin, üzerinde yazılı baskı tarihinden itibaren beş yıl içinde ibraz edilmemesi hâlinde, muhatap bankanın üçüncü fıkraya göre ödemekle yükümlü olduğu tutara ilişkin sorumluluğu sona erdiğinden takip ve karar tarihi gözetildiğinde 5 yıllık süre de dolduğu gözetildiğinde bankanın dava konusu çeklerden ötürü ödemekle yükümlü olduğu herhangi bir sorumluluğu kalmadığından bu talep yönünden açılan davanın konusu kalmadığından karar verilmesine yer olmadığına karar vermek gerekmiştir.
 
 ## İzmir BAM 11. HD 2023/1314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936325400)
 
 Dava, genel kredi kapsamında alacağın tahsili istemi ile yapılan takibe vaki itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle asıl borçlu yönünden davanın kısmen kabulüne, fazlaya ilişkin talebin reddine, kefil yönünden ise davanın kabulüne, karar verilmiştir.
 

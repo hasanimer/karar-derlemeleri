@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2021/6189 E., 2021/4578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709270200)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, davacı hakkında disiplin kovuşturmasına konu eylemi nedeniyle Adalet Bakanlığınca soruşturma ve kovuşturma izinlerinin verilmesi üzerine hizmet nedeniyle güveni kötüye kullanma suçundan açılan ceza davası sonucunda, ...
 
 …
@@ -31,6 +33,8 @@ Uyuşmazlıkta, "10 ay süre ile işten çıkarma" cezasının iptali istemiyle 
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2021/6216 E., 2021/4576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709269800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, hakkında soruşturma yapılan avukata, 1136 sayılı Kanunda öngörülen usule uygun olarak savunması alınmadan disiplin cezası verildiği anlaşıldığından, Türkiye Barolar Birliği Disiplin Kurulunca, Aydın Barosu Disiplin Kurulunun "tedbiren işten yasaklama" kararının kaldırılmasına ilişkin kararının tekrar görüşülmesine dair Bakanlık Oluru'na uyulmayarak ilk kararda ısrar edilmesine ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -44,6 +48,8 @@ Olayda, ilgili avukat hakkında tedbiren işten yasaklama kararına yapılan iti
 
 ## Danıştay 8. D. 2021/4041 E., 2021/3507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692580800)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -54,6 +60,8 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2021/4037 E., 2021/3506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692571300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -63,6 +71,8 @@ Uyuşmazlıkta, "12 ay süre ile işten çıkarma" cezasının iptali istemiyle 
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/956 E., 2021/3499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733871800)
 
 Bakılan uyuşmazlıkta, dava konusu işlemlerin tesis edildiği tarihte, davacı hakkında, güveni kötüye kullanma suçundan kesinleşmiş bir ceza mahkumiyeti bulunmaktadır. Bu nedenle, Avukatlık Kanunu'nun 136. maddesinde yer alan, 5 inci maddenin (a) bendinde yazılı bir suçtan kesin olarak hüküm giyme halinde meslekten çıkarma cezası uygulanacağı yolundaki emredici hüküm uyarınca dava konusu işlemler tesis edilmiştir.
 
@@ -76,6 +86,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 8. D. 2021/3929 E., 2021/3499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691015700)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararında; … Ağır Ceza Mahkemesinin E:… sayılı yargılama sonucunda davacının terör örgütüne üye olma eylemi sabit görülmüş olup, söz konusu eylemi 1136 sayılı Kanunun 5/1-a maddesi kapsamında olmakla birlikte, davalı idarece davacının eylemi 1136 sayılı Kanun'un disiplin cezasına ilişkin hükümleri kapsamında değerlendirilerek, … Ağır Ceza Mahkemesinin … tarih ve K:… sayılı hükmün açıklanmasının geri bırakılması yolundaki kararı da dikkate alınmak suretiyle bir alt ceza ile cezalandırılmasına karar verildiği anlaşıldığından, davacının 1 yıl 6 ay süreyle işten çıkarma cezası ile cezalandırılmasına dair dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -87,6 +99,8 @@ Uyuşmazlıkta, "1 yıl 6 ay süre ile işten çıkarma" cezasının iptali iste
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2021/3204 E., 2021/3136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688657200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -109,6 +123,8 @@ olanağının bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 8. D. 2021/3825 E., 2021/3025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687495100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E: ..., K: ... sayılı kararda; 1136 sayılı Kanunun amir hükmüne aykırı hareket ettiği sabit olan davacının yine aynı Kanunda öngörülen disiplin cezası ile cezalandırılmasına ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -119,6 +135,8 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2019/9231 E., 2021/3024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687978300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -128,6 +146,8 @@ Dava konusu olayda, davacının tedbir mahiyetinde işten yasaklanmasına ilişk
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunu'nun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2021/2736 E., 2021/2522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687056700)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; adı geçen avukatın ceza mahkemesinde yapılan yargılama sonucu … gün ve … sayılı karar ile 8 yıl hapis cezası ile cezalandırılmasına karar verildiği görüldüğünden 1136 sayılı Avukatlık Kanunu'nun 5/1-a maddesinde sayılan bir suçtan hüküm giyilmiş olması nedeniyle ilgilinin tedbiren işten yasaklanmamasına ilişkin işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle dava konusu işlem hukuka aykırı bulunarak iptaline karar verilmiştir.
 
@@ -148,6 +168,8 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2021/2734 E., 2021/2514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687056100)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K: … sayılı kararda; şikayetli avukat hakkında avukatlık mesleğinden çıkarmayı gerektiren suçlardan kovuşturma yürütüldüğü açık olmakla birlikte, … Ağır Ceza Mahkemesinin … sayılı dosyasında "zimmet" ve "görevi kötüye kullanma" suçlarından beraat ettiğinin görülmesi karşısında avukat hakkında yapılan suçlamaya ilişkin maddi gerçeklerin henüz ortaya çıkmadığı gerekçesiyle ilgilinin tedbiren işten yasaklanmamasına ilişkin işlemde ve bu kararda ısrar edilmesine ilişkin Türkiye Barolar Birliği kararında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -163,9 +185,13 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2021/2427 E., 2021/2068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881132600)
+
 Bu durumda, Türkiye Barolar Birliği Disiplin Kurulunun süre ret kararı ile kesinleşen davacının uyarma cezası ile cezalandırılmasına ilişkin işlemin iptali istemiyle açılan davanın görüm ve çözümünde; 2577 sayılı Kanunun 32. maddesi uyarınca dava konusu işlemi kesinleştiren Türkiye Barolar Birliği Başkanlığı'nın bulunduğu yer idare mahkemesi olan Ankara İdare Mahkemesinin yetkili mahkeme olduğu sonucuna ulaşılmıştır.
 
 ## Danıştay 10. D. 2018/3244 E., 2021/1713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692475500)
 
 Meslek kurallarına uymayan tutum ve davranışta bulunan vekiller hakkında uyarma cezası uygulanır'' hükmü olduğu değerlendirilmiştir'' gerekçesine yer verildiği, bahsedilen disiplin kurulu kararının ve dayanağı 18/05/2017 tarih ve 30070 sayılı Resmi Gazete'de yayımlanan Türk Patent ve Marka Kurumu Patent Vekilleri ve Marka Vekilleri Meslek Kuralları ve Disiplin Yönetmeliği'nin ''Vekillik meslek kuralları'' başlıklı 5. maddesi, 1. fıkrası, (l) bendinin hukuka aykırı olduğu; zira, anılan cezanın ve dayanağının Yönetmelikle belirlenmiş olmasının Anayasada yer alan suç ve cezaların kanun ile belirlenmesi (kanunilik) ilkesine aykırı olduğu, bu hususta Anayasa Mahkemesi kararlarına değinilerek, disiplin hukukunda da kanunilik ilkesinin Anayasanın 128. maddesinin 3. fıkrasına dayandığı, bu hüküm çerçevesinde disiplin rejiminin de kanunla belirlenmesi gerektiği, aksi halde Anayasa ile teminat altına alınan kişi hürriyetinin yürütme tarafından keyfi olarak sınırlandırılabileceği; ayrıca bahse konu disiplin cezası ve dayanağı Yönetmelik maddesinin sözleşme özgürlüğü ve serbest piyasa ekonomisi ile rekabet hukuku ilkelerine aykırı olduğu, örneğin Türk Patent ve Marka Kurumu nezdinde tescilli
 bir marka hakkının yenileme süresinin, markanın başvuru tarihinden itibaren 10 yıl olduğu, bu sürenin sona ermesinden 6 ay önce veya 6 ay sonra marka yenileme işlemleri gerçekleştirilmek suretiyle markanın 10'ar yıllık periyotlar halinde süresiz olarak korunabildiği, bu 10'ar yıllık sürelerin takibi görev ve sorumluluğunun ilgili markanın vekilliğini üstlenen kişide olduğu, 10 yıllık süre uzun bir süre olduğundan bu sürede vekillik hizmeti veren kişi ve firmaların faaliyetine son vermesi nedeniyle bazı marka sahiplerinin vekillik hizmetinden mahrum kaldığı ve markanın yenileme süresinin geçirilmesi nedeniyle mağdur oldukları, uygulamadaki bu durumun danışmanlık hizmeti veren gerçek kişi ve şirketlere bir rekabet imkanı sağlamakta olduğu ve vekillerin hak sahiplerine (broşür, katalog, mail, e-mail göndererek ya da doğrudan telefon araması veye sms bilgilendirmesi yaparak) teklifler göndermek suretiyle markaya ilişkin vekillik hizmeti sunulabileceğini belirttikleri, ticaret hayatında var olan bu durumun reklam yasağının bulunmadığı vekillik ve danışmanlık hizmetlerinde yıllardır uygulandığı, ancak dava konusu düzenlemenin hem sınai mülkiyet hukuku danışmanlığı sektörüne, genel
@@ -176,6 +202,8 @@ ticaret ve rekabet hayatının kurallarına aykırı hem de aynı Yönetmeliğin
 18/05/2017 tarih ve 30070 sayılı Resmi Gazete'de yayımlanan Türk Patent ve Marka Kurumu Patent Vekilleri ve Marka Vekilleri Meslek Kuralları ve Disiplin Yönetmeliği'nin ''Vekillik meslek kuralları'' başlıklı 5. maddesinin 1. fıkrasının (l) bendindeki; '' Vekil hali hazırda başka bir vekil tarafından ele alındığını bildiği veya bilmesi gerektiği belli bir dosya hakkında, dosya sahibinin bağımsız bir görüş alma veya vekilini değiştirme isteğini açıkça beyan etmiş olması dışında, dosya sahibiyle görüş alışverişinde bulunamaz'' kuralının '' bir vekil tarafından ele alındığını bildiği veya bilmesi gerektiği'' ibaresi bakımından belirli ve açık bir düzenleme olmadığı, mesleki faaliyete ilişkin disiplin alanı düzenlenirken ilgililerinin muhatap oldukları kuralın açık, anlaşılır olması bu kuralların bir müeyyideye bağlanmış olmasının bir gereği olduğu, bu bakımdan hukuka uygun bulunmayan düzenleyici işlemin iptaline; aynı doğrultuda …
 
 ## Danıştay 8. D. 2020/7653 E., 2021/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668036800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen …
 
@@ -189,6 +217,8 @@ sayılı karar ile; uyuşmazlıkta; şikayet olunan Av. ...'in, davacının oğl
 
 ## Danıştay 8. D. 2021/1097 E., 2021/1079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668046900)
+
 İlk Derece Mahkemesi kararının özeti: ....
 
 …
@@ -196,6 +226,8 @@ sayılı karar ile; uyuşmazlıkta; şikayet olunan Av. ...'in, davacının oğl
 Buna göre, "3 ay süre ile işten çıkarma" cezasının kaldırılması isteminden kaynaklanan davanın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyiz kanun yoluna başvurulabilecek davaların tahdidi olarak sayıldığı 46. maddesinin 1. fıkrasının (c) bendinde yer alan "belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davası" olarak nitelendirilemeyeceği, nitekim 1136 sayılı Avukatlık Kanunu'nun "Disiplin cezaları" başlıklı 135. maddesinin 1. fıkrasının (4) numaralı bendinde, işten çıkarma, "avukatın veya avukatlık ortaklığının üç aydan az ve üç yıldan fazla olmamak üzere mesleki faaliyetlerin yasaklanması" olarak tanımlanmış olup, meslekten çıkarılma sonucunu doğuran disiplin cezası niteliğine sahip bulunmayan dava konusu işlem hakkında açılan davanın, 2577 sayılı Kanun'un m.46/1-(c) kapsamında yer almadığı anlaşıldığından, temyiz yolu açık bulunmayan dava konusu uyuşmazlık hakkında yapılan temyiz başvurusunun esasını inceleme olanağının bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 8. D. 2017/4975 E., 2021/1048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669152000)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla, … Ağır Ceza Mahkemesi'nin … tarih ve E:… K:… sayılı kararı ile davacının sahtecilik ve dolandırıcılık suçunu işlediğinin sübuta erdiği, her ne kadar ceza yargılamasında hükmün açıklanmasının geri bırakılmasına karar verilmiş ise de; bu kararın davacının eyleminin sabit olduğuna ilişkin sonucu değiştirmeyeceği ve disiplin hukuku bakımından hakkında işlem tesis edilmesine engel teşkil etmeyeceği, sadece sanık hakkında ceza hukuku açısından denetim süresince hukuki sonuç doğurmayacağı, keza davacının denetim süresini Ceza Muhakemesi Kanunu'nda öngörülen şekilde tamamlamaması ve hükmün açıklanması halinde Avukatlık Kanunu'nun 135/5. ve 136/1. maddeleri uyarınca hakkında meslekten çıkarma cezası uygulanacağının açık olduğu, bu itibarla davacı hakkında daha önceden uygulanan 3 yıl süreyle işten çıkarma cezasına ilişkin işleme karşı açılan davada …Bölge İdare Mahkemesi … Kurul'un … tarih ve E:… K:… sayılı kararı ile dava konusu işlemde takdir hakkının ceza süresi bakımından hakkaniyete uygun kullanılmadığı gerekçesiyle … İdare Mahkemesi'nin … tarih ve E:…
 K:… sayılı davanın reddi yolundaki kararının bozularak işlemin iptaline karar verilmesi üzerine cezaya ilişkin yargı mercii tarafından verilen karar çerçevesinde yeniden değerlendirme yapılarak Konya Barosu Disiplin Kurulu kararının düzeltilerek onanmasına ve davacı hakkında 15 ay süre ile işten çıkarma cezası uygulanmasına ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -208,9 +240,13 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2020/5282 E., 2021/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640955300)
+
 Avukatlık bir kamu hizmeti olup, müvekkil ile yapılan sözlü veya yazılı anlaşma ile farklı biçimde kararlaştırılmadıkça işi sonuna kadar takip etmeyi gerektirir. 1136 sayılı Kanunun 171. maddesinde yer verilen avukatın işi sonuna kadar takip sorumluluğunun kapsamının belirlenmesi gerekmekte olup; işi sonuna kadar takipten kastın, hukuki yardımın son bulduğu yani kararın kesinleşmesi sonucunu doğuran tüm aşamaların tamamlanmasını ifade edeceği kuşkusuzdur. Karar düzeltme kanun yolu da temyiz incelemesi üzerine verilen kararın kanunda öngörülen sebeplerle sınırlı olarak incelemesinin yapıldığı ve verilen kararın düzeltilerek değişmesi sonucunu doğurabilecek bir kanun yolu olduğundan, şikayetli Avukatın müvekkilinin açık talimatı hilafına bu yola başvurmayarak işi sonuna kadar takip etme yükümlülüğüne aykırı davrandığı açıktır. Sonuç olarak, Avukatlık Kanunu 141 ve devamı maddeleri uyarınca hakkında disiplin kovuşturması açılmasına yer olmadığına ilişkin karara yapılan itirazı reddeden dava konusu işlemde hukuka uyarlık bulunmamıştır.
 
 ## Danıştay 8. D. 2017/5569 E., 2020/6361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654281100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -231,6 +267,8 @@ sayılı kararı ile daha önce tesis edildiği, uyuşmazlığın ise, mesleki s
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2016/14336 E., 2020/6353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651645100)
 
 Dairemizce verilen bozma kararında, her ne kadar dava konusu işlem, Avukatlık Kanunu'nun 136/1. ve 153. maddeleri uyarınca müdahilin "meslekten çıkarılması ve işten yasaklanması" olarak kabul edilerek söz konusu değerlendirmelerde bulunulmuş ise de; dava konusu işlemin Avukatlık Kanunu'nun 5/1-a bendi kapsamında kalan "resmi belgede sahtecilik" suçu sebebiyle aynı Kanunun 74. maddesi uyarınca bir daha yazılmamak üzere baro levhasından kaydı silinen müdahilin, hakkında oluşan yeni hukuki duruma binaen yeniden baro levhasına kayıt talebinde bulunması üzerine baro levhasına kaydının yapılmasına ilişkin Baro Yönetim Kurulu kararının uygun bulunmasına dair Türkiye Barolar Birliği Yönetim Kurulu'nun önceki kararında ısrar edilmesine ilişkin işlemi olduğu açıktır.
 

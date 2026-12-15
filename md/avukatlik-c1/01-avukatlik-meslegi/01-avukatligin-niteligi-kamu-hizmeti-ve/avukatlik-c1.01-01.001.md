@@ -154,6 +154,8 @@ iktisadi teşebbüsleri, özel ve kamuya ait bankalar, noterler, sigorta şirket
 
 ## Danıştay 8. D. 2024/4713 E., 2025/3172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164318900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ... hakkında FETÖ/PDY silahlı terör örgütüne üye olmak suçundan yürütülen kovuşturma devam ettiğinden, avukatlık mesleğinin önemi ve özelliği ile kovuşturmaya esas suçun niteliği dikkate alındığında ceza kovuşturmasının sonucunun beklenmesinin yerinde olacağı sonucuna varılmış olup adı geçenin bu aşamada baro levhasına yazılmasına ilişkin dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -165,6 +167,8 @@ iktisadi teşebbüsleri, özel ve kamuya ait bankalar, noterler, sigorta şirket
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/2226 E., 2025/2676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170134100)
 
 Davacı tarafından, Kooperatiflerde yapılacak denetimin kamu hizmeti olması nedeniyle bu denetimleri yapacak olanlar da kamu görevlisi sayılacağı, bu kişilerin görev, yetki ve sorumluluklarının da kanunla düzenlenmesi gerektiği, yönetmelik ile yapılan düzenleme ile kooperatif dış denetçiliği adında bir kitleye yeni bir meslek doğduğu, 6102 sayılı Türk Ticaret Kanununun 400. maddesine göre, denetçi olabilmek için 3568 sayılı Kanuna göre ruhsat alınmasının zorunlu olduğu, 1163 sayılı kanunun 69. maddesi ile denetim yetkisi verilen birlik ve merkez birliğinin denetimle görevlendirilen personelinin niteliklerinin belirlenmesinin yönetmeliğe bırakıldığı, ayrıca meslek mensupları görevleri ile ilgili suçlardan dolayı hem idari hemde Ceza Kanunu uyarınca yaptırıma tabi tutulurken, denetim yetkisi verilen birlik ve merkez birliğinin denetimle görevlendirilen personelinin sadece Ceza Kanunu uyarınca yaptırıma tabi tutulmasının eşitlik ilkesine aykırı olduğu ileri sürülerek 1163 sayılı kanunun 69. maddesinin anayasanın 10. ve 128. maddelerine aykırı olduğu iddiasıyla iptali için anayasa mahkemesine başvurulması, buna bağlı olarak yönetmelikle İlgli Bakanlıkça denetim yetkisi verilen birlik ve
 merkez birliğinin denetimle görevlendirilen personeline dış denetim yetkisi verilmesinin hukuka aykırı olduğu ileri sürülerek yönetmeliğin dış denetim yetkisi verilmesine dair yukarıda belirtilen hükümlerinin iptaline karar verilmesi talep edilmiştir.
@@ -178,6 +182,8 @@ merkez birliğinin denetimle görevlendirilen personeline dış denetim yetkisi 
 3\. 01/02/2022 tarih ve 3177 sayılı Resmi Gazete’de yayımlanan Kooperatif ve Üst Kuruluşlarının Denetimine Dair Yönetmeliğin diğer maddeleri yönünden DAVANIN REDDİNE oybirliğiyle …
 
 ## Danıştay 2. D. 2021/15432 E., 2025/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165294400)
 
 DAVALI İDARELERİN SAVUNMASI :
 
@@ -200,6 +206,8 @@ Davacı Bakanlık tarafından ileri sürülen ve ilgilinin KHK kapsamında HSK G
 Bu itibarla, işlem tarihi itibarıyla ilgili hakkında her ne kadar beraat kararı bulunmakta ise de; ... Ağır Ceza Mahkemesinin ... esas sayılı dosyasında yer alan tanık anlatımları, whatsapp yazışmaları, soruşturma aşamasında sanıktan ele geçirilen bilgi ve belgeler ile dosya kapsamı bir bütün olarak değerlendirildiğinde; avukatlık mesleğinin yargının kurucu unsurlarından olan savunma mekanizmasının işlerliğinin sağlanmasında sahip olduğu önem ve kamu hizmeti niteliği dikkate alındığında anılan ceza kovuşturmasının neticesinin beklenilmesi ve bunun sonucuna göre işlem tesis edilmesi gerekirken aksi yönde tesis edilen dava konusu TBB Yönetim Kurulu kararında hukuka ve kamu yararına uygunluk bulunmadığı gerekçesiyle, ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının bozulmasına karar verilmiştir.
 
 ## Danıştay 8. D. 2023/2460 E., 2024/8011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147799400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen...tarih ve E:..., K:...sayılı kararda; dava konusu idari işlemin tesis edildiği tarihte Karaman Cumhuriyet Başsavcılığı nezdinde yürütülmekte olan ceza soruşturması mevcut ise de; dava tarihi itibarıyla ... hakkında silahlı terör örgütüne üye olma suçundan açılan kamu davasının ...
 

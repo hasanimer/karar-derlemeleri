@@ -39,6 +39,8 @@ Yukarıda açıklandığı üzere 1163 sayılı Kooperatifler Kanunu'nun 16. mad
 
 ## Kayseri BAM 6. HD 2026/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194697900)
+
 Davalı vekili cevap dilekçesinde özetle; Davacı ... kooperatifin halen üyesi olup, üyelikten kaynaklanan borç ve sorumluluklarının halen devam etmekte olduğunu, ... tarafından kooperatiflerine ulaştırılmış herhangi bir istifa dilekçesi bulunmamakta olduğunu, davacı tarafından da kabul edilen kooperatif ana sözleşmesinin "ortaklıktan çıkma " başlıklı 13. Maddesinde " her ortak hesap senesi sonundan en az 1 ay önce yönetim kuruluna yazı ile başvurmak suretiyle ortaklıktan çıkabilir.
 
 …
@@ -55,6 +57,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 05/11/2025 tari
 
 ## İstanbul BAM 45. HD 2026/373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200443500)
+
 Muhataba haber verilmek üzere isim ve imzadan imtina eden üst komşusu beyfendiye bilgi verildi." şeklinde kayıt bulunmakta olup mahalle muhtarına imza karşılığı teslim edildiği görülmüştür.Gerçek şahıslara yapılacak tebligatta muhatabın geçici olarak adreste bulunmaması durumunda Tebligat Kanunu'nun 21/1. maddesine göre tebligat yapılabilmesi için tebliğ memurunun, Tebligat Yönetmeliğinin 30. ve 31. maddelerinde belirtilen araştırmaları yapması gerekir.Zira, muhatabın adreste bulunmaması halinde, bunun nedeninin araştırılması ve tevziat saatinden sonra adrese dönüp dönmeyeceğinin tespit edilmesi, gerçek kişiler yönünden zorunludur. Tebligat Yönetmeliği'nin 35. maddesi gereğince muhatabın adreste bulunmama sebebi açıkça belirtmediği, tespitine yönelik ilgili kimseler nezdinde araştırma yapmadığı anlaşılmakla dava dilekçesinin usulüne uygun olarak tebliğ edildiğinden bahsedilemez.
 Bu durumda davalı vekilinin sunduğu cevap dilekçesinin süresinde olduğu anlaşılmakla aksi yöndeki davacı istinaf sebebine itibar edilmemiştir.İlk Derece Mahkemesince mali müşavir bilirkişiden aldırılan 09.06.2020 tarihli kök raporda:"...Kooperatifler kanunu ve davacı kooperatif ana sözleşmesine göre davalı ...'ın taşınmazını devretmesine rağmen ortaklık payını da devir sözleşmesi ile 3. kişilere devretmediğinden davacı ... Kooperatifi'ne ortaklığının devam ettiği, taşınmazı devralan 3.kişilerin kooperatif ortaklığını talep edici yazılı bir başvurusunun yönetim kurulu'na yapıldığının tespit edilemediği ve yönetim kurulu karar defterinde devir, üyeliğe kabul veya red yönünde herhangi bir kayıt bulunmadığı, Davacı ... Kooperatifine Ortaklığı devam eden davalı ...'ın aidat borcunun 45.203,54 TL işletilmiş faiz toplamı 32.118,99 TL ile birlikte toplamda 77.322,53 TL olduğu..." şeklinde kanaat bildirilmiş, aynı bilirkişiden aldırılan 14.08.2020 tarihli ek raporda:"... Kooperatifler Kanunu (10,11,12,13.mad.) ve Kooperatif Ana Sözleşmesine göre Davalı ...'ın, T.C. Beykoz .... Noterliğinin 02.06.2014/...
 
@@ -70,6 +74,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 1. Asliye 
 
 ## İstanbul BAM 45. HD 2026/343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200037700)
+
 19.06.2014 dava tarihi itibariyle 116.367,23 TL olarak hesaplanmasının taşınmaz esas alınarak emsaller ile mukayese edilmek suretiyle satış değerinin ve kira değerlerinin tespit edilmiş olması sebebiyle , tespit olunan değerlerde bir değişikliğe gidilmediği, Davacının üyeliği gereği ödemelerin tamamını davalı kooperatife yapması nedeniyle ve diğer kooperatif üyelerine taşınmazların 10.03.2008 teslim edildiği dikkate alındığında davacının da eşitlik prensibi gereğince davalı kooperatiften adına tahsis edilen bağımsız bölümün 10.03.2008 tarihinde teslimini talep etmede haklı bulunduğu, 10.03.2008 teslim tarihi ile dava tarihi olan 19.06.2014 tarihi arasında mahrum kaldığı kira bedeli tutarı 40.395.00-TL nin tahsilini davalı kooperatiften talep edebileceği"21/02/2023 tarihli 2.
 Ek raporda özetle "Rapor içeriğinde detaylı şekilde hesaplamaları yapılan davacının davalı kooperatife ödediği 2008-2010 yıllarında toplamda 40.000,00 TL için altın, döviz, tefe, tüfe ve asgari ücret esas alınarak 19.06.2014 dava tarihi itibari 64.528,49 TL olarak hesaplandığı, davalı kooperatifin dava tarihinden sonra 25.02.2019 tarihinde davacıya ödediği toplam 40.000,00 TL'nin 19.06.2014 dava tarihi itibari ile geçmişe dönük ulaşabileceği tutarın 18.882,01 TL olarak hesaplandığı" yönünde tespit ve görüş bildirilmiştir.1163 sayılı Kooperatifler Kanunun ikinci bölümünde, ortaklık sıfatının kazanılması ve kaybedilmesi üst başlığı ile, “8.” maddede ortaklığa girme şartları düzenlenmiştir.
 
@@ -81,6 +87,8 @@ Ancak davacının ortaklıktan ayrıldığına dair dosyaya sunulmuş yazılı b
 Hukuk Dairesi'nin 25.03.2013 tarih 2013/1495 E. 2013/1831 K.
 
 ## Kayseri BAM 4. HD 2026/6 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186667400)
 
 Davalı ... vekili cevap dilekçesinden özetle; davacıya arabuluculuk anlaşmama tutanağının aslını sunması için 1 haftalık kesin süre verilmesini, sunmadığı takdirde davanın usulden reddedilmesi gerektiğini, müvekkili yönünden davanın tefrik edilerek husumet yönünden reddedilmesi gerektiğini, taşınmazın kooperatifin talimatı uyarınca ...'a devredildiğini, yüklenici kooperatifin KKİS ile üstlendiği edimleri yerine getirmediğinin Kayseri 7. Asliye Hukuk Mahkemesinin 2020/11 D.iş Esas sayılı dosyası üzerinden tespit edildiğini, kooperatife bu konuda Kayseri 7.
 
@@ -102,6 +110,8 @@ Yapılacak inceleme sonucunda davacının peşin ödemeli ortak olduğu anlaşı
 Somut olayda; davalı arsa sahibi ... ile davalı yüklenici kooperatif arasında Kayseri 8. Noterliği'nin ... tarihli düzenleme şeklinde taşınmaz satış vaadi ve kat karşılığı inşaat sözleşmesi imzalanmıştır. Yine davalı arsa sahibi ile davalı yüklenici arasında 16.07.2020 tarihli ek protokol imzalanmış, bu protokolde inşaatın mevcut seviyesinin Kayseri 7. Asliye Hukuk Mahkemesi'nin 2020/11 D.iş sayılı dosyasında %90,4 olarak belirlendiğini, işin yarım kalması nedeniyle geçici maliyetin çıkarıldığı, bu maliyet hesabının karşılanması için arsa sahibinin uhdesinde bulunan dairelerin satılıp paraya çevrileceği, diğer kat maliklerinden de eşit oranda yarım imalat bedeli talep edilerek yarım kalan işlerinin tamamlanacağı, yüklenicinin başka yüklenicilerle sözleşme yapılmasına muvafakat ettiği, dairelerin satılma aşamasında müteahhide bilgi verileceği husus düzenlenmiştir.
 
 ## İstanbul BAM 17. HD 2025/1541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183698800)
 
 Davalı vekili cevap dilekçesinde; davacının kooperatif ortağı olmadığı için aktif husumet ehliyetinin bulunmadığını, müvekkili ile dava dışı ... Yapı İnş.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/1542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531419900)
+
 Davacı vekili, müvekkilinin ... 5. Asliye Ticaret Mahkemesi'nin 25.10.2007 gün 2005/335 Esas 2007/391 Karar sayılı ilamı ile dava dışı S.S. ...
 
 …
@@ -36,6 +38,8 @@ Hal böyle olunca, mahkemece, kooperatif kayıt ve defterleri ile ceza dosyalar�
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527349900)
 
 Davalı vekili, davacıların, kooperatife olan taahhütlerini yerine getirmemesi sebebiyle yasaya uygun olarak ihraç edildiklerini, davaların yasal süre içresinde açılmadığını ,davacı ...’ın bakiye borcunu kooperatifin isteği doğrultusunda dairesinde iş yaparak ödediği iddiasının doğru olmadığını savunarak, asıl ve birleşen davanın reddine karar verilmesini istemiştir.
 
@@ -52,6 +56,8 @@ Somut olayda davacının, dava konusu daire için 25.000,00 TL’yi kooperatife 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacı ... vekilinin temyiz itirazlarının kabulü ile hükmün bu davacı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2011/5254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567762600)
 
 Davacı ... vekili dava dilekçesinde; vekil edeni ile davalı ...’in 17.7.1992 tarihinde evlendiklerini, evlilik birliği içerisinde eşler ortak kazançlarıyla oturdukları gayrimenkul ile yatırım amacıyla ... ve ...’da iki tane yazlık aldıklarını, kooperatif üyeliklerinden edindiklerini, kooperatiflere üye olan kişinin davalı olduğunu, evlilik öncesinde tarafların mal varlıklarının bulunmadığını, aylık kazançlarının birbirlerine yakın olduğunu, eşlerin ... 1. Asliye Hukuk Mahkemesinin 10.4.2003 tarih ve 2003/281 Esas, 2003/483 Karar sayılı kararıyla boşandıklarını, davacının ...
 
@@ -75,6 +81,8 @@ Davacı vekilinin karar düzeltme isteği ...’daki taşınmazın bütünü, ..
 
 ## Yargıtay 11. HD 2010/7899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026368200)
+
 Davacı vekili, müvekkilinin Tarım Kredi Kooperatifleri Tekirdağ Bölge Birliğinin 15.12.2006 tarihli genel kurul toplantısında Tekirdağ Bölge Birliği yönetim kurulu yedek üyeliği ve Tarım Kredi Kooperatifleri üst birlik temsilciliğine seçildiğini, müvekkilinin Hayrabolu Asliye Ceza Mahkemesi kararıyla taksirle ölüme sebebiyet verme suçundan almış olduğu ceza gerekçe yapılarak davalı Kooperatif kurullarının 08.03.2007 tarihli karar ve talimatlarıyla bölge birliği yönetim kurulu yedek üyeliği ve üst birlik temsilciliği görevlerinin düşürüldüğünü, anılan suçun Tarım Kredi Kooperatifleri Bölge Birliği Anasözleşmesinin 27/d kapsamında sayılan suçlardan olmadığını ileri sürerek, davalıca müvekkilinin Bölge Birlik Yönetim Kurulu yedek üyeliği ile üstbirlik temsilciliğinden çıkarılmasına ilişkin 08.03.2007 ve itiraz üzerine verilen 06.04.2007 tarihli itirazın reddine ilişkin kararn iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davalının yönetim kurulu yedek üyeliği ile üstbirlik temsilciliği görevinin Tarım Kredi Kooperatifleri Merkez Birliği Yönetim Kurulu'nun 07.03.2007 tarihli talimatıyla sonlandırıldığını, Bölge Birliğinin anılan talimat gereğince davacının üyeliğini düşürdüğünü, bu nedenle husumetin yanlış kişiye yöneltildiğini, işlemin Merkez Birliği tarafından yapılması nedeniyle mahkemenin yetkisiz olduığunu savunarak, davanın yetki, husumet ve esastan reddini istemiştir.
@@ -88,6 +96,8 @@ Dosyada bulunan bilgi ve belgelerin incelenmesinden, davacının Tekirdağ Bölg
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle kararın davacı yararına kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/2752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015036200)
 
 Davacı vekili, müvekklinin davalının ortağı olduğunu, villaların yapılarak ortaklara teslim edildiğini, müvekkiline tahsis edilen villayı kiraya vermek istediğini, villayı görmek isteyenlerin davalı kooperatif yönetimince engellendiğini, davacının kira gelirinden mahrum kaldığını ileri sürerek, şimdilik 7.000,00 TL'nın temerrüt feiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -106,6 +116,8 @@ Davalı kooperatif adına hareket eden yöneticilerin eylemlerine dayalı olarak
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/11143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889309400)
 
 Davacı vekili, davalının müvekkili aleyhinde yaptığı icra takibinde dayandığı bonodaki keşideci imzalarının müvekkili kooperatifi temsile yetkili kişilere ait olmadığını ileri sürerek bonodan dolayı borçlu olunmadığının tespitine, % 40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -176,6 +188,8 @@ Dava, Kooperatif Genel Kurul Kararının İptali istemine, talep, genel kurul ka
 Bu açıklamalar ışığında somut olay incelendiğinde; mahkemenin ....................... tarihli tensip zaptı ile, TTK'nin 449. maddesi uyarınca yönetim kurulu üyelerinin görüşü alındıktan sonra ihtiyati tedbir talebinin değerlendirilmesine, yönetim kuruluna görüşlerini bildirmeleri için 2 haftalık kesin süre verilmesine ve bu hususa ilişkin meşruhatlı davetiye tebliğine karar verildiği, anılan meşruhatlı davetiyelerin kooperatif temsilcisi sıfatı ile ............. ............. ile .......... .................'a ayrı ayrı ................. tarihinde tebliğ edildiği, anılan şahıslarca imzalı "....................... tarihli genel kurula karşı talep edilen yürütmeyi durdurma talebine yönelik Yönetim Kurulu görüşüdür." konulu dilekçenin ise .................... tarihinde UYAP üzerinden dosyaya sunulduğu, ne var ki Mahkemece, yönetim kurulu görüşünün alınması yönündeki meşruhatlı davetiye henüz tebliğ edilmemişken, davacının ihtiyati tedbir talebinin esası değerlendirilerek inceleme konusu ........................ tarihli kararın verildiği anlaşılmıştır.
 
 ## Sakarya BAM 7. HD 2026/654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204092700)
 
 Davacı vekili dava dilekçesinde özetle; davacı kooperatif aleyhine davalı şirket tarafından kambiyo senetlerine mahsus haciz yoluyla icra takibi başlatıldığını, takip talebine eklenen senet incelendiğinde; düzenleme tarihi olan 01/08/2013 yılında kooperatifin, senet düzenleme tarihinde yönetim kurulu üyelerinden biri olduğunu, kooperatifin bir tüzel kişi olup senedin o dönem yöneticileri tarafından imzalandığını, senedin kooperatif kaşesi ile birlikte bir kaç imza ile imzalandığını, bu imzaların birbirine çok benzer olmasının senedin aynı kişi tarafından taklit edilmek suretiyle atıldığını gösterdiğini, imzaların incelenmesini talep ettiğini, Kooperatifin düzenleyen sıfatına sahip olduğu dava konusu bonoda ortaklıkla işlem yapma yasağının kaldırılmamış olan yönetim kurulu üyesi ...'nin lehtar olarak yer alması nedeniyle kooperatif adına düzenleyen yetkisiz temsilci konumunda olacağını, çünkü kooperatif adına bonoyu düzenleyenin bu işlemi yapması onun temsil yetkisi kapsamı dışında kaldığını, somut olayda senette lehtar olarak görünen ...'nin aynı zamanda o dönem kooperatif yöneticisi olması, yönetim kurulunun yöneticiye borçlanabileceğine dair herhangi bir karar alınmaması ve
 özellikle de TTK 395 gereği nedeniyle senedin hükümsüz olduğunu, Kooperatifin kayıtlarında bu senedin verilme sebebinin olmadığını, verilen senetle alakalı herhangi bir bilgi ya da belgeye ticari kayıtlarda rastlanılmadığını, kooperatifin bu senedin varlığından haberdar olmadığı için gelen ödeme emrinden önce menfi tespit davası açmak imkanı olmadığını, icra takibine konu senet incelendiğinde keşide tarihinin 01/08/2013, vade tarihinin ise 17/10/2019 olduğu görülmekte olup, bir senedin 6 yıl sonraki bir vadeye rastlayan şekilde düzenlenmesi ticari teamüllere aykırı olduğunu, bu husus açıkça senedin kötü niyetli olarak tedavüle sokulduğunun, vade tarihinin sonradan yazıldığının göstergesi olduğunu, bu nedenlerle bahsi geçen senet üzerinden açılan icra takibinden dolayı davacı kooperatifin borçlu olmadığının tespitine, takibin iptaline, tedbir talebi kapsamında işbu dava sonuçlanıncaya değin ilgili hükümler gereği icra takibinin davacı müvekkili yönünden öncelikle teminatsız aksi takdirde uygun bir teminat mukabilinde tedbiren durdurulmasına, ayrıca haksız ve kötü niyetli davalı aleyhine müvekkil lehine %20 oranında kötü niyet tazminatına hükmedilmesine, karar verilmesini talep ve

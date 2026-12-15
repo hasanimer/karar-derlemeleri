@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2010/7569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811487900)
+
 Davalılar vekili, sözleşmenin tarafının müvekkili şirket olduğunu, bu nedenle şirket ortaklarına husumet yöneltilemeyeceğini, davacıların sözleşmeyle taahhüt ettikleri 300.000.-USD'yi ödemediklerini belirterek davanın reddini savunmuş, ayrıca davacılara güvenerek yapılan araç alımı, tadilatlar, inşaat çalışmaları, kalite belgesi alınması amacıyla yapılan giderler olmak üzere toplam 349.597.-TL.harcama yapıldığını, fazlaya ilişkin haklar saklı kalmak kaydıyla 51.000.-TL.nin tahsilini talep etmiştir.
 
 Mahkemece, dosyadaki belgelere ve bilirkişi raporlarına göre tarafların sözleşmenin ifası konusunda arzulu olmadıkları, sözleşmedeki belirsizliklerin taraflarca aşılamadığı, içeriği konusunda anlaşmazlıklara düşüldüğü, fesih iradesinin ortaya açıkça konulmamasına rağmen sözleşmenin feshedilmiş sayıldığının tarafların kabulünde olduğu, bu nedenle tarafların verdikleri şeylerin iadesini talep edebilecekleri belirtilerek asıl davanın kabulüne, karşı davanın reddine karar verilmiş, hüküm davalı-karşı davacılar vekilince temyiz edilmiştir.
@@ -34,6 +36,8 @@ Avukatlık Kanunun 26’ncı maddesine göre, “Stajyerler, avukat yanında sta
 SONUÇ : Yukarıda açıklanan nedenlerle davalı-karşı davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## İstanbul BAM 13. HD 2024/629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018805600)
 
 DAVACILAR VEKİLİ MÜVEKKİLİ ...'I TEMSİLEN İSTİNAF BAŞVURU DİLEKÇESİNDE ÖZETLE; Davaya ilişkin yasa hükümleri ile hukuki ilkelere ilişkin olarak; Borçlunun, kambiyo senedi nedeniyle alacaklıya karşı, genel olarak, ya kambiyo taahhüdünün hükümsüz olduğunu ya da temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulamayacağını ileri sürerek menfi tespit talebinde bulunabileceğini, Borçlunun, temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulamayacağını ileri sürerek açtığı menfi tespit davasının, öğreti ve uygulamada bedelsizliğe dayalı menfi tespit davası olarak adlandırılmakta olduğunu, bedelsizliğin ise, bir kambiyo senedinin ihdasına neden olan temel alacağın herhangi bir nedenle mevcut olmaması olduğunu, (İnan, Nurkut:
 Türk Hukukunda Hatır Senetleri ve Özellikle Hatır Bonoları, Ankara, 1969, s.16). bir kambiyo taahhüdünün temel alacağı geçersizse ya da sona ermişse, o kambiyo taahhüdünün bedelsiz demek olduğunu, bu anlamda senedin bedelsiz sayılmasında esas alınan hususun, temel borç ilişkisinin kendisi değil, bu temel borç ilişkisinden doğan temel alacak olduğunu, bu itibarla bedelsizliğe dayalı menfi tespit davası ile maddi hukuk bakımından borcun mevcut olup olmadığının tespitinin amaçlanmakta olduğunu, borçlu olmadığını iddia eden borçluya, genel hükümlere göre bu durumu tespit imkânı verilmekte olduğunu, dava neticesinde borçlu olunmadığının tespiti hâlinde ise davacı (borçlu) hakkında bir icra takibi başlatılmasının engellenmiş olacağını veya başlatılan ve devam eden icra takibinin iptal edilerek, davacının mevcut olmayan bir borcu ödemesinin engellenmiş olacağını, Bedelsizliğe dayalı menfi tespit davasının yasal dayanağının 6098 sayılı Türk Borçlar Kanunu’nun (6098 sayılı TBK) 77 vd. maddelerinde düzenlenen sebepsiz zenginleşme olduğunu, zira kambiyo senetlerinde geçerli olan mücerretlik (soyutluk) ilkesi gereğince, temel alacağın mevcut olmaması veya geçersiz olmasının, kambiyo senedinin

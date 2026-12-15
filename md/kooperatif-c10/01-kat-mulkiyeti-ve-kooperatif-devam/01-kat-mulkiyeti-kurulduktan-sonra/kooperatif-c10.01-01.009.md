@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864176300)
+
 Dava, “ İşyeri Sigorta Poliçesi “ kapsamında sigortalı işyerinde meydana gelen hırsızlık sonucu ödenen hasar bedelinin rücuen tahsili amacı ile başlatılan icra takibine karşı itirazın iptali davasıdır.
 
 …
@@ -35,6 +37,8 @@ kontrol görevinin gereği gibi yerine getirilmediği gibi kurulu kamera sistemi
 492 sayılı Harçlar Kanunu'nun 2. maddesinde ifade edilen (1) sayılı tarifenin 1/e bendinde belirtilen işin esasının hüküm altına aldığı kararlardan anlaşılması gerekenin …
 
 ## İstanbul BAM 17. HD 2022/1634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849825500)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; davalının ...
 
@@ -57,6 +61,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurus
 
 ## İstanbul BAM 17. HD 2022/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839910800)
+
 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun ve gerekse 3194 sayılı İmar Kanunu ve İmar Yönetmelikleri kapsamında yapılacak imar uygulaması gereği tevhit, terkin terk, ifraz, 18 vs gibi uygulamalarının yapılması, kooperatife ait parsellerin gerek görülmesi halinde diğer parsellerle birleştirilmesi (tevhidi) ve bu kapsamda gerek görülen diğer iş ve işlemlerin yapılması, kat irtifakı ve kat mülkiyetinin kurulması, toplu yapı site yönetim planının tapuya tescil edilmesi ve buna bağlı tüm konularında yönetim kuruluna yetki verilmesi konularında görüşülmesi ve onaylanması maddesinde gerekli açıklamalarda bulunuldu. Yapılan oylamada ...Anonim Şirketi ile yapılan kat karşılığı inşaat sözleşmesine konu olan arsaların; (Gayrimenkul) ilişkin olarak;
 Alanların Dönüştürülmesi Hakkında kanun ve 3194 sayılı İmar Kanunu ve İmar Yönetmelikleri kapsamında yapılacak 18. madde uygulaması kapsamında, ilgili Çevre ve Şehircilik Bakanlığı, Tapu ve Kadastro Müdürlüğü, Belediyeler ve Lihkab'tan tüm işlemler için röperli kroki, çap, tapu kayıtları, imar durumu, istikamet rölevesi ve ilgili her türlü fenni evrak, bilgi ve dokümanların alınmasına ve gerekli işlemlerin yapılmasına, elektrik idareleri, ..., ..., ..., ..., mimar ve mühendis odaları velhasıl alakalı tüm resmi kurum ve dairelerde gerekli işlemlerin yapılmasına, her ölçekte imar planları yapmaya, yaptırmaya, Plan Tadilatı talebinde bulunmaya ve ilgili kurumlarda iş takiplerini yapmaya, parselasyon, ifraz ve tevhid, yola ve diğer kamu yararına terki gereken kısımları bedelli veya bedelsiz terk etmeye, trampa yapmaya, Çevre ve Şehircilik Bakanlığı ile ilgili birimleri, Belediye, Kadastro ve Tapu Daireleri ve diğer Kamu Kurum ve Kuruluşları nezdinde olabilecek her türlü işlemleri takip ve neticelendirmeye, kat irtifakı ve kat mülkiyetinin kurulması, toplu yapı site yönetim planının tapuya tescil edilmesi konularında yönetim kuruluna 18 ret oyuna karşılık 105 kabul oyu ve oy çokluğuyla
 yetki verildi. Madde 12 - 2015 yılı çalışma programı ve tahmini bütçe Mali Müşavir ... tarafından okundu. a-Yönetim ve denetim kurulu huzur hakkının belirlenmesi maddesi görüşmeye açıldı.
@@ -72,6 +78,8 @@ A.Ş'den almış olduğu 500.000,00 USD'nin Türk Lirasına çevrilmeyen 413.966
 
 ## Ankara BAM 13. HD 2022/1037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780295000)
+
 Dava, alacağın tahsili istemine ilişkindir.
 
 …
@@ -79,6 +87,8 @@ Dava, alacağın tahsili istemine ilişkindir.
 Dosya kapsamından, 12/11/2021 tarihli ve 2020/2 Esas sayılı Yargıtay İçtihadı Birleştirme Kararı ile yapı kooperatiflerin tacir olduğu kabul edilmesi nedeniyle davacı kooperatif tacir ise de, davalının site yöneticisi olup, tacir olmadığı anlaşılmaktadır. Böylece davada TTK m. 4/1 uyarınca; “her iki tarafın tacir olması” koşulu gerçekleşmediğinden ve uyuşmazlık mutlak ticarî davalardan olmadığından davanın asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 45. HD 2022/327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739636300)
 
 Dava, davacıya ait dükkanda meydana gelen hırsızlık olayı nedeniyle oluşan zararın, davalılardan tazmini istemine ilişkindir.
 
@@ -92,6 +102,8 @@ Taşınmazda kat mülkiyeti kurulu olması yada kat irtifakı kurulu ise 634 say
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalıların istinaf başvurularının sair hususlar incelenmeksizin KABULÜ ile,2-Bakırköy 1 Asliye Ticaret Mahkemesi'nin, 2016/417 Esas, 2018/361 Karar ve 16/05/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2021/2309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715914300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkeme kararında "...Somut olayda, genel kurulda alınan kararlarda butlan sonucunu doğuracak bir hukuki sakatlık bulunmadığından davacıların ilk talebi olan 30/06/2017 tarihli genel kurul kararının iptali talebinin reddine karar vermek gerekmiş, ayrıca genel kurulun 7. maddesinde anılan konutunu teslim alanlardan 2017 Temmuz ayından itibaren 500,00-TL bira bedeli alınması kararı, kanuna ve ana sözleşmeye aykırı olmadığı gibi, konutunu teslim alanların teslim almayanlara göre avantajlı olması ve bu avantajın, eşitlik ilkesini bozması nedeniyle dengeleme amaçlı kira kararının dürüstlük ilkesine aykırı olmadığı anlaşılmakla davalı kooperatifin 30/06/2017 tarihli genel kurulda alınan kararlardan 7 nolu maddenin iptali talebinin de reddine karar vermek gerekmiş, asıl dava dosyası yönünden davacıların davasının reddine, birleşen mahkememizin 2017/1011 esas sayılı dava dosyası yönünden davacıların davasının kısmen kabulü ile,..." şeklinde karar verilmiştir.
 
@@ -110,6 +122,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 45. HD 2021/1074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701037800)
+
 Dava, davalı kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -126,6 +140,8 @@ ve yargılama gideri yönünden taraflar lehine kazanılmış hak oluşturmamakt
 
 ## İstanbul BAM 45. HD 2021/608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660947400)
+
 Mali müşavir bilirkişi tarafından düzenlenen raporda özetle; davacının öne sürdüğü görevin kooperatif mi yoksa site yönetimi olduğu konusunda açıklama yapmadığı ancak yönetim kurulu başkanına 1.250 TL yönetim kurulu başkan yardımcılığını 800 TL huzur hakkı ücreti verilmesinin kararlaştırıldığını dava dilekçesinde öne sürülmesi nedeni ile davacının ve yöneticiliği görevinden bahsettiğinin anlaşıldığı ve kooperatif genel kurullarında yönetim kurulu üyelerine aylık 1.500 ile 1.750 TL arasında huzur hakkı verilmesi kararlaştırıldığı ancak davacının beyan ettiği huzur hakkı ücretinin, bu ücretin çok altında bulunduğu ve incelenen genel kurul tutanaklarında davacının asil yönetim kurulu üyeliğine seçimine dair bir kararın bulunmadığı davacının yedek üyelikten asil üyeliği getirmiş olması halinde ise; buna ilişkin kayıtların ibraz edilmesi gerektiği, kayıtlar ibraz edilmediğinden huzur hakkı konusunda değerlendirme yapılmasını mümkün bulunmadığı belirtilmiştir.
 
 …
@@ -134,12 +150,16 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın isti
 
 ## İstanbul BAM 17. HD 2021/560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654915100)
+
 Taraflar arasında mevcut hukuki ilişkiler ve davalılar arasındaki güvenlik hizmet sözleşmesi ile dosya kapsamı bir bütün olarak değerlendirildiğinde, özellikle kooperatif site yönetimi tarafından davacı iş yeri sahibine yapılan ihtarlar ve diğer yazışmalarla birlikte davalı site yönetiminin diğer davalı güvenlik şirketi ile yapmış olduğu sözleşme kapsamında, davacı site sakinine karşı kusursuz sorumluluk ilkesi gereğince sorumlu olacağı, davalı güvenlik şirketinin ise özellikle hırsızlık olayının meydana geldiği günün tatil günü olması da dikkate alınarak araçların giriş ve çıkışlarında daha dikkatli davranması gerekeceği ve bilirkişi raporunda belirtildiği üzere site alanında gerek yaya gerekse araç ile devriye şeklinde de güvenlik hizmetlerinin gerçekleştirilmesi gerekeceğinden bilirkişi raporunda ayrıntılı şekilde ifade edildiği üzere tarafların eşit kusurlu olduğu kabulü doğrultusunda verilen kararda bir isabetsizlik görülmemiştir.
 Diğer yandan; uzman bilirkişi raporunda ayrıntılı şekilde yer verildiği üzere, çalınan ham madde ürünlerinin döviz cinsinden alışının gerçekleştirildiği ve hırsızlık konusu mala dair fatura ve sevk irsaliye örneklerine göre yapılan hesaplamanın uygun olduğu, mahkemece buna ilişkin olarak yapılan tespitinde isabetli olduğu kanaatine ulaşılmıştır.Açıklanan nedenlerle ve taraflar arasındaki hukuki ilişkiler kapsamında mahkeme kararının usul ve yasaya uygun olduğu kanaatine varılarak davalı vekillerinin istinaf başvurularının ayrı ayrı reddine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:1-Bakırköy 5. Asliye Ticaret Mahkemesinin 2015/1196 Esas, 2018/120 Karar ve 16/02/2018 tarihli kararı usul ve esas yönünden hukuka uygun bulunduğundan davalılar ... ve ... Ltd Şti vekillerinin istinaf başvurularının 6100 sayılı Hukuk Muhakemeleri Kanunun 353/1b-1 bendi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662133900)
 
 52.500,00 TL de davalı ...'in banka hesabına ödenmiş olup, bu ödemeden de kooperatif sorumlu tutulamayacağı, dava konusu dairenin dava tarihi itibarıyla değerinin 119.232,00 TL. olarak tespit edildiği,davacının ilk ortaklığının sona erdiği ancak 15.03.2007 tarihinde ...firmasından B 1 Blok -2 nolu daireyle ilgili ortaklık hak ve hissesini devir alarak kooperatife yeniden ortak olduğu, ancak bu dairenin başkasına verildiği; davacıya tahsis edilecek bir konutun bulunmadığı,davacı ödediği bedelin iadesini istemişse de, ihraç veya istifa yoluyla ortaklıktan ayrılmayan (ortaklığı devam eden) kişilerin aidatın iadesini isteyemeyeceği, konut verilmemesi nedeniyle tazminat isteyebileceği, tazminat hesabının yapılabilmesi için de, yukarıda ilgili bölümde belirtilen eksikliklerin giderilmesi, bilgi ve belgelerin, özellikle de düzenli ödeme yaparak daire sahibi olan 3-4 ortağın yaptıkları ödemelerin tarih ve miktarlarını gösteren kişisel dosyalar ve kayıtlarla, davacıya ortaklık hak ve hissesini devreden ... firmasının devir tarihi itibarıyla kooperatife yapmış olduğu (veya yapmış olduğu inşai faaliyet nedeniyle alacağına mahsup etmek suretiyle kooperatife yapmış sayıldığı) ödemelerin tarih
 ve miktarlarını gösteren kayıt ve belgelerin sunulması gerektiği,Kira bedeli istemiyle ilgili tazminat hesabının yapılabilmesi için, konutların ortaklara ne zaman teslim edildiği (ortakların ne zamandan beri dairelerini kullanmakta oldukları) hususunun tespitinin gerektiği, Bu tespitin yapılabilmesi için de, Belediye, Mernis - Muhtarlık kayıtlarıyla, elektrik, su, doğalgaz aboneliklerinin belgelerinin tesis tarihlerinin ilgili kurumlardan sorulmasının ve celbinin gerektiği yönünde görüş ve tespitte bulunulmuştur.21.03.2017 tarihli 1. Bilirkişi ek raporunda özetle, davalı kooperatifin ticari defterlerinin incelenmesi amacıyla merkezine gidildiği, ancak kooperatif ile ilgili kimsenin bulunmadığı, kooperatif site yönetimine ticari defterlerin bulundukları adresin 1 hafta içerisinde bildirilmesi konusunda bildirimde bulunmasına rağmen ticari defterlerin bulunduğu yerin bildirilmediği ve iş bu nedenle incelenmemenin yapılmadığı belirtilerek;2005- ...

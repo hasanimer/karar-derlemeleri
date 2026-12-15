@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2026/242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199213000)
+
 Davalı...vekili cevap dilekçesinde özetle; davacının müvekkili banka nezdinde aktif olarak kullandığı hesapları üzerindeki blokelerin kaldırıldığını, bankadan aktif olarak kredi kartı ve ek hesap kullanmaya devam ettiğini, davacının dayandığı dosyada davacının müvekkiline borcu bulunmadığına ilişkin herhangi bir ilan bulunmadığını, davacının talebi üzerine taraflar arasında varılan mutabakat sonucu alacağın bir kısmı tahsil edilerek davacıyla anlaşmaya varıldığından itirazın iptali davasının taraflarca takip edilmediğini, davacının ... şubesinde bulunan hesabını 2011 yılından bu yana kullanmadığını, hesap aktif olarak kullanılmadığından ve bu güne kadar bu hesaba ilişkin herhangi bir talebi olmadığından bloke kaldırım hususunun müvekkilince işleme alınamadığını, blokenin tesis edildiği tarhiten bu güne kadar geçen sürede hesaba herhangi bir alacak kaydı yapılmadığını, herhangi bir para yatırılmadığını, blokenin kredi notuna hiçbir etkisi olmadığını, bloke tesisinden sonra diğer bankalar tarafından davacıya yeni krediler tahsis edildiğini, dava konusu hesap üzerindeki blokenin kaldırıldığını, davanın konusuz kaldığını bildirerek davanın reddini istemiştir.
 
 …
@@ -44,6 +46,8 @@ Kişi tarafından ödenmesi üzerine icra dosyasında davacının mal varlığı
 bir zararının oluşmadığı, hesap üzerine 25/06/2013 tarihinde konmuş olan blokenin kredi borçlarının tamamen ödendiği 2018 yılında kaldırılması gerekirken bunun sehven unutulduğu, bu gecikme nedeniyle davacının maddi bir zarara uğramadığı, söz konusu gecikmenin müşterinin kredi notunun veya kredibilitesinin düşmesine sebep olmayacağı, bankalardan kredi kullanmasını da engellemeyeceği, davacı...tarafından söz konusu bloke nedeniyle bir zararın oluştuğuna veya bloke işleminin diğer bankalardan kredi kullanmasına engel olduğuna dair herhangi bir somut delil de ibraz olunmadığı yönünde kanaat bildirilmiştir.
 
 ## Ankara BAM 21. HD 2026/178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196457600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka tarafından davalı ... Grup Tütün Mamülleri Pazarlama Gıda Nakliyat Turizm İnşaat Sanayi ve Ticaret Limited Şirketi'ne kredi kartı, kredi tesis ve ek hesap tahsis edilerek kullandırıldığını, tesis edilen kredi/kredi kartı ve ek hesap sonucu 30/09/2013 tarihinde davalı şirket ile müvekkili banka arasında Kredi Genel Sözleşmeleri düzenlendiğini ve davalı şirkete iletildiğini, düzenlenen Genel Kredi Sözleşmesi'nin "Kredi Türleri ve Kredi Limitinin Kapsamı" başlıklı 3.
 
@@ -71,6 +75,8 @@ Ankara 8. Asliye Ticaret Mahkemesi'nin 07/02/2023 tarih ve 2022/201 Esas 2023/63
 
 ## Ankara BAM 22. HD 2026/158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197364700)
+
 Davalılar vekili cevap dilekçesinde özetle; sözleşmelere konulan azami alım taahhütlerinin, merkezi ve işlek olmayan, nüfus yoğunluğunun az olduğu bir bölgede bulunan dava konusu akaryakıt istasyonları için çok yüksek nitelikte olduğunu, müvekkil şirketin, imzalanan sözleşmede yer alan miktarda beyaz ürün satmasının fiilen imkansızlık içerdiğini, 6098 sayılı TBK'nın 27. maddesine göre konusu imkansız olan sözleşmelerin kuruldukları andan itibaren kesin olarak hükümsüz olduğunu, kaldı ki bu hususun adap ve ahlâka aykırı bulunduğunu savunarak, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -84,6 +90,8 @@ O halde, yukarıda yapılan açıklamalar doğrultusunda somut olayda, davacın�
 
 ## İstanbul BAM 15. HD 2026/151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194714600)
+
 72/2 uyarınca icra takibi öncesinde menfi tespit davası açabilmek adına (Arabulucu sürecinde müvekkilin hacizle karşılaşmaması adına sayın mahkemeden tedbir talebinde bulunduklarını Tedbir sonrasında menfi tespit davası için dava şartı zorunlu arabulucuya başvurulacak ve dava ikame edilecek ve mahkemeye bildirimde bulunulacağını Taraflar arasındaki 23.05.2025 tarihli ... Hastanesi ....Montaj İşleri Birim Fiyat Sözleşmesi kapsamında davalıya verilmiş olan; 10.000.000-TL bedelli 23.05.2025 tanzim tarihli tanzim yeri İstanbul olan borçlusu .......... Şti., ... ve ...'ın ise müştereken ve müteselsil kefil olduğu vade tarihi boş olarak verilmiş bono ve 4.000.348-TL bedelli 23.05.2025 tanzim tarihli tanzim yeri İstanbul olan vade tarihi boş bırakılmış borçlusu ...... Şti., ... ve ...'ın ise müştereken kefil olduğu vade tarihi boş olarak verilmiş bono hakkında Duruşma yapılmaksızın İcra takibi başlatılmasının yasaklanması yönünde İHTİYATİ TEDBİR verilmesini talep ve dava etmiştir.Mahkemece 30/06/2025 tarihli 2025/...
 Değişik İş karar ile, Dosyaya sunulan çek sureti ve ekli belgeler incelendiğinde dosyanın mevcut durumu itibariyle tedbir için gerekli olan yaklaşık ispat şartının gerçekleştiği, mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağı ya da tamamen imkânsız hâle geleceği, bu nedenle İİK'nın 72/2. Maddesi gereğince tedbir şartlarının oluştuğu, ancak davanın tarafı olmayan dava dışı üçüncü kişileri bağlayacak nitelikte ihtiyati tedbir verilmesinin mümkün olmayacağı (HMK m. 27), buna karşın çek hesabının bulunduğu banka şubesinin keşideci adına ödeme yaptığı ve zorunlu karşılık bedeli ile ilgili olarak da keşideciye rücu hakkının bulunduğu nazara alındığında banka tarafından keşidecinin çek hesabından ödeme yapılmaması yönünde tedbir verilmesi koşullarının oluştuğu, İİK'nun 72.maddesinde; ''...
 
@@ -96,6 +104,8 @@ herhangi bir borcunun bulunmadığının tespitine, teminat amacıyla düzenlene
 
 ## İstanbul BAM 13. HD 2026/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194662800)
+
 Alacaklı olduğunun hesaplandığı, mahkemece taleple bağlılık kuralı gereği dava değeri dikkate alınarak davanın 26.382,58-TL. üzerinden kabulüne karar verilmesi usul ve yasaya uygun olup davalılar vekilinin maddi hatalara dayalı yetersiz bilirkişi raporuna dayanılarak karar verildiğine ilişkin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.Dairemizin kaldırma kararına konu ilk derece mahkemesinin 01/11/2021 tarihli gerekçeli kararı davalılar tarafından istinaf edilmediği, bu kararda da davacı tarafından istinaf edilen hususlar dışındaki hüküm altına alınan temerrüt faiz oranı, icra inkar tazminatı, davalı kefillerin sorumluluğuna dair tespitler kesinleştiğinden davalılar vekilinin bu yöndeki istinaf sebepleri dairemizce değerlendirilmemiştir.Davalılar vekili tarafından ileri sürülen istinaf sebepleri yargılama aşamasında verilen itiraz ve beyan dilekçeleri ile de ileri sürülmüş, ilk derece mahkemesince alınan bilirkişi kök ve ek raporlarında bu iddialar ve itirazlar değerlendirilmiştir.Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ilk derece
 mahkemesince gerekçesi yazılmak suretiyle hüküm kurulduğu da gözetildiğinde; mahkemenin kabul ve gerekçesine göre davalılar vekilinin mahkemenin kabulüne yönelik tüm istinaf sebepleri yerinde görülmemiştir.Sonuç itibariyle, davalılar vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi gereğince esastan reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
@@ -104,6 +114,8 @@ mahkemesince gerekçesi yazılmak suretiyle hüküm kurulduğu da gözetildiğin
 Davalıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187084200)
 
 Davalı vekilinin cevap dilekçesinde özetle; Hesap kat ihtarnamesinin usulüne uygun olarak tebliğ edilmediğini, davacı tarafın dava dışı ... Tarım Ürün.
 
@@ -136,6 +148,8 @@ Dosyanın incelenmesinde davaya konu edilen kambiyo senedindeki kefil kısmında
 
 ## İstanbul BAM 44. HD 2025/1733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186003500)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkili aleyhine davalı ... tarafından İstanbul 25 İcra Müdürlüğünün ...
 
 …
@@ -157,6 +171,8 @@ Noterliği'nin 14/11/2017 tarihli ... yevmiye numaralı şirket kuruluşuna ili�
 
 ## İstanbul BAM 43. HD 2025/1717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184937300)
+
 …
 
 : Dava, genel kredi sözleşmesinden kaynaklanan kredi alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, genel kredi sözleşmesi kapsamında kullandırılan kredi nedeniyle kefillerin asıl borçlunun temerrütünün sonuçlarından sorumlu olup olmadıkları noktasındadır.Davacı banka ile davalı... Elektronik Sanayi Ve Ticaret Anonim Şirketi arasında 17/03/2014 tarihinde 340.000,00 TL limitli genel kredi sözleşmesi imzalanmış ve davalılar ... ... ve ... ... bu sözleşmeye 17/03/2014 tarihinde 425.000,00 TL limitle müteselsil kefil olmuştur.Davacı banka tarafından, kredi borçlusu ve kefillere çekilen Beyoğlu 41. Noterliğinin 08/01/2019 Tarih ve ... YN'lu ihtarnamesi ile hesabın kat edildiği; muaccel hale gelen kredi alacağının ödenmesi gerektiği ihtar edilmiştir.Davacı takip alacaklısı tarafından, davalı takip borçluları hakkında, İstanbul 9. İcra Müdürlüğünün ...
@@ -168,6 +184,8 @@ HD'nin 12/06/2019 Tarih ve 2018/3501 E. - 2019/3769 K. sayılı kararı ile Yarg
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191637100)
 
 Davalı cevap dilekçesinde özetle; Genel Kredi Sözleşmesinde imzası bulunmayıp o dönemde boş bir form imzalatılarak bu formun, davaya konu edilen GKS ile birleştirildiğinin anlaşıldığını, eşine "muvafakat" adı altında imzalatılan formun geçerli olmadığını, 02/08/2013 tarihinde borçlu şirketten ayrıldığını, bilahare 2016, 2017, 2018 ve 2019 yıllarında borçlu şirkete yeni ortaklar dahil olup davacı bankanın bu yeni ortaklarla yeniden GKS yaptığını, yeni ortakların kefil olduğunu, bu nedenle kefaletten istifa etmeye gerek duymadığını, davacı yanca talep edilen alacak kalemlerinin sorumluluğu dışında olduğunu, kendisinden yasal faiz talep edilebileceğini, davacının, HMK'da yer alan dürüst davranma ilkesine aykırı davranarak kötü niyetli olduğunu, haksız davanın reddine, davacının %20'den aşağı olmamak üzere kötüniyet tazminatı ödemesine karar verilmesini istemiştir.
 
@@ -185,6 +203,8 @@ Hal böyle olunca davalı kefilin, anılan 01/08/2012 tarihli Genel Kredi Sözle
 anlaşıldığı halde mahkemece, davanın reddine yönelik karar verilmesi gerekirken davanın kabulü ile takibin devamına karar verilerek davalı aleyhine inkar tazminatı takdir edilmesi isabetsiz olmuştur.
 
 ## İstanbul BAM 12. HD 2025/1577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179819300)
 
 Sözleşmenin 11.3 maddesinde cezai şart miktarı 200.000-USD, sözleşmenin 13.3 maddesinde cezai şart miktarı 30.000 USD olup, davacı tarafından sözleşmenin 11.3 maddesi gereğince 17.631-TL, sözleşmenin 13.3 maddesi gereğince 17.631-TL talep edilmiştir. Kısmi davada talep olunan miktarlar iktisaden mahva sebebiyet verecek tutarlar değildir.Davalı sözleşme hükümlerine aykırı hareket ederek sözleşmenin feshine neden olmuştur. Davalı bayiinin bayilik sözleşmesini ihlali nedeniyle davalı ...'ın 100.000-USD ye kadar müteselsil kefil sıfatıyla kefalet verdiğinden davalı ...''ın da cezai şart ve kar mahrumiyeti borcundan sorumlu tutulması yerindedir.Davalı vekilinin husumete ilişkin istinaf nedeni yerinde değildir.Kısmi davada talep olunmayan cezai şart miktarları bakımından fahişlik bakımından bir değerlendirme yapılmaması gerekmemektedir.Açıklanan nedenlerle ;davacının sözleşmeyi haklı feshine bağlı olarak kar mahrumiyeti ve cezai şart taleplerinin kabulüne ilişkin kararda hukuka aykırılık bulunmamış olup Davalı ... vekili tarafından ileri sürülen istinaf nedenleri yerinde olmadığından başvurusunun esastan reddine karar verilmiştir.
 

@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 18. HD 2006/5845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884671400)
+
 Yukarıda özetlenen dava dilekçesi içeriğinden ve tüm dosya kapsamından; davacı ... ...'in arsa sahibi ve davalı kooperatifin yüklenici sıfatıyla aralarında yaptıkları 30.12.1992 gün 20050 yevmiye sayılı "Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Daire Karşılığı İnşaat Sözleşmesi"nin tarafı oldukları, davacı ... ...'in de davalı kooperatifin üyesi bulunduğu ve belli bir dönem kooperatifte 2. başkan ve başkan olarak görev yaptığı, davada, davalı kooperatifin onaylı mimari projeye göre yapımını yüklendiği blok yapıları inşa ederken, dava dilekçesinde belirtilen projeye aykırı değişiklikleri yaptığı savıyla, bunların projeye uygun hale getirilmesinin istenildiği anlaşılmaktadır. Buna göre davacılar ile davalı arasındaki davanın konusunu oluşturan uyuşmazlık, Kat Mülkiyeti Yasası hükümlerinden değil, yüklenici yapı kooperatifi ile üyesi ve arsa sahibi arasındaki hukuki ilişkiden kaynaklanmaktadır.
 Saptanan bu olgu ve durum karşısında -bilirkişi tarafından belirlenen dava değeri de gözönünde tutularak- taraflar arasındaki uyuşmazlığa genel hükümler çerçevesinde Asliye Hukuk Mahkemesinde bakılmak üzere görevsizlik kararı verilmesi gerekirken, Sulh Hukuk Mahkemesince davanın görülüp işin esası hakkında hüküm kurulmuş olması doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/4267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860380900)
 
 Davacı-k.davalılar 1-... 2-...3-...4-...5...6-... 7-...
 
@@ -41,6 +45,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davalı-karşı davacı koopera
 
 ## Yargıtay 15. HD 2006/2844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859258500)
+
 Dava ve birleşen dava düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat yapım sözleşmesi uyarınca tapu iptali ve tescil istemine ilişkindir.
 
 …
@@ -50,6 +56,8 @@ Bu durumda davacı arsa sahipleri sözleşme gereği kendilerine bırakılan ba�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacılar lehine BOZULMASINA …
 
 ## Yargıtay 14. HD 2006/1318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851374600)
 
 Davacı, davalı arsa sahibi... ile ... İnşaat ve Ticaret Limited şirketi arasında 15.2.1991 günlü arsa payı devri karşılığı inşaat yapım sözleşmesi bulunduğunu, yüklenilen işin sonradan diğer davalı S.S.Sahil Konut Yapı Kooperatifine devredildiğini, kendisinin kooperatif hissesi devralmak suretiyle üye olduğunu,çekilen kurada 15 numaralı bağımsız bölümün isabet ettiğini ve 5 yıldır oturduğunu, ancak ... Limited şirketi temsilcisi ...’nun arsa sahibinden aldığı vekaletname ile 15 nolu bağımsız bölümü davalı ...’ya sattığını yapılan satış işleminin danışıklı olduğunu ileri sürerek 15 nolu bağımsız bölümün adına tescilini, olmazsa dairenin dava tarihindeki rayiç değerinin yasal faizi ile tahsilini istemiştir.
 
@@ -152,6 +160,8 @@ Mahkemece tapu iptali ve tescil istemi yönünden asıl ve birleşen davaların 
 Davacının asıl ve birleşen davalar yönünden İlk Derece Mahkemesi kararına ilişkin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203520300)
 
 Dava hukuki niteliği itibarıyla kooperatif üyeliğinden kaynaklı tapu iptali ve tescil talebine ilişkindir.
 

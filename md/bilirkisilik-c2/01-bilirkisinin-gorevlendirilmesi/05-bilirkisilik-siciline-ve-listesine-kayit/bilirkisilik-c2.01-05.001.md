@@ -76,6 +76,8 @@ Davacılar tarafından; hükmedilen maddi tazminatın tamamına olay tarihinden 
 
 ## Danıştay 10. D. 2024/6708 E., 2025/4273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190684100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile davalı idarece işleme dayanak olarak alınan davacı hakkındaki nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından...
 
 …
@@ -88,9 +90,13 @@ Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik o
 
 ## Danıştay 10. D. 2020/67 E., 2024/4070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122374900)
+
 Davacı tarafından, 6754 sayılı Bilirkişilik Kanununun 8. maddesinin birinci fıkrasının (b) ve (c) bentleri uyarınca 09/03/2018 tarihinde yayımlanan Bilirkişilik Başvurularına İlişkin Duyuru ekinde belirlenen temel ve alt uzmanlık alanlarından Aktüerya (İş Göremezlik/Destekten Yoksun Kalma) Nitelikli Hesaplamalar alanında görev alacak bilirkişiler için ayrıca aktüerler siciline/listesine kayıtlı olma veya üniversitelerin ilgili bölümlerinde görev yapan öğretim elemanı olma şartının aranmadığı, bu çerçevede aktüerya hesaplamaları alanında adli bilirkişi olduğu iddia edilmekte ise de, yukarıda da ifade edildiği üzere sigortacılıkta tahkim yargılamasının farklı bir alan olduğu ve uzmanlık gerektirdiği göz önüne alındığında, davacının iddiasında hukuki isabet bulunmamaktadır.
 
 ## Danıştay 10. D. 2023/6472 E., 2024/2269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176548100)
 
 DAVANIN_KONUSU : Konya Bilirkişilik Bölge Kurulunda "Madencilik" ve "A Sınıfı İş Sağlığı ve Güvenliği" temel uzmanlık alanlarında 2018 yılından beri kayıtlı bilirkişilik yapan davacının, 2022 yılında yapmış olduğu yenileme başvurusunun reddine ilişkin işleme yapmış olduğu itirazın "tüm uzmanlık alanlarında ... Ağır Ceza Mahkemesinin ... tarih ve E ... K:... sayılı kararı uyarınca bilirkişiliğe engel suçlardan sayılan 'silahlı terör örgütüne üye olma' suçunun niteliği, verilen ceza miktarı, bilirkişilik görevinin mahiyet ve önemi ve 6754 sayılı Kanun'un 11/3. maddesi hükmü uyarınca" reddine ilişkin Konya Bilirkişilik Bölge Kurulunun ... tarih ve ... sayılı kararının davacıya yönelik kısmının iptali istenilmiştir.
 
@@ -99,6 +105,8 @@ DAVANIN_KONUSU : Konya Bilirkişilik Bölge Kurulunda "Madencilik" ve "A Sınıf
 Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan İdare Mahkemesi kararı kaldırılarak davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 10. D. 2023/6558 E., 2024/2261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081292600)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesinin ... tarih ve E:.., K:... sayılı kararı ile davacı hakkında....
 
@@ -116,6 +124,8 @@ Davanın reddine ilişkin .... İdare Mahkemesi kararına yönelik olarak yapıl
 
 ## Danıştay 10. D. 2020/90 E., 2024/1466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082169600)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -128,6 +138,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/209 E., 2024/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048282700)
+
 6754 sayılı Bilirkişilik Kanunu'nun dava konusu düzenlemenin yayımlandığı tarihte yürürlükte olan haliyle "Amaç ve kapsam" başlıklı 1. maddesi, "Tanımlar" başlıklı 2. maddesi, "Bilirkişilik Daire Başkanlığı ve görevleri" başlıklı 6. maddesi, "Bilirkişiliğe kabul şartları" başlıklı 10. maddesi, "Yönetmelik" başlıklı 18. maddesi; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun "Bilirkişiye başvurulmasını gerektiren hâller" başlıklı 266. maddesi; 03/08/2017 tarih ve 30143 sayılı Resmî Gazete'de yayımlanan Bilirkişilik Yönetmeliği'nin "Tanımlar" başlıklı 4. maddesinin (f) bendi ile "Bilirkişiliğe başvuru ve kabul şartları" başlıklı 38. maddesine yer verilerek, …
 
 …
@@ -136,6 +148,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onuncu Dai
 
 ## Danıştay 10. D. 2019/12727 E., 2023/3991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034840200)
+
 Anılan maddeye dayanılarak hazırlanıp 03/08/2017 tarih ve 30143 sayılı Resmi Gazete'de yayımlanan Bilirkişilik Yönetmeliği'nin "Bilirkişiliğe başvuru ve kabul şartları" başlıklı 38. maddesinde, "(1) Bilirkişilik başvurusunda bulunacak gerçek kişilerde aşağıdaki nitelikler aranır: ...
 
 …
@@ -143,6 +157,8 @@ Anılan maddeye dayanılarak hazırlanıp 03/08/2017 tarih ve 30143 sayılı Res
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/2364 E., 2022/12385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919288600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan rapor ile dosyadaki diğer bilgi ve belgelerin birlikte değerlendirilmesinden, bilirkişi raporu ile taşınmazın bedele dönüştürülen kısmının davanın açıldığı 25/03/2014 tarihi itibariyle değerinin 192.581,10 TL olarak tespit edildiği, davacıların bu miktar üzerinden davayı ıslah ettikleri, anılan miktar üzerinden hisseleri oranında davacılara tazminat ödenmesi gerektiği sonucuna varıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -166,6 +182,8 @@ Açıklanan nedenlerle, davalı idarenin temyiz başvurusunun kabulü ile davan�
 
 ## Danıştay 10. D. 2018/5087 E., 2022/4362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865692700)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -178,12 +196,16 @@ Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2018/174 E., 2022/4110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877536000)
+
 DAVALININ_SAVUNMASI :
 Davalı idare tarafından, 6754 sayılı Bilirkişilik Kanunu'nun "Bilirkişilik Daire Başkanlığı ve görevleri" başlıklı 6. maddesinin 2. fıkrasındaki düzenleme gereğince bilirkişilik hizmetlerine ilişkin temel ve alt uzmanlık alanlarını tespit etmenin, temel ve alt uzmanlık alanlarına göre bilirkişilerin sahip olması gereken nitelikleri belirlemenin Bilirkişilik Daire Başkanlığının görevleri arasında sayıldığı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 266. ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 63. maddelerinde 6754 sayılı Bilirkişilik Kanunu öncesinde yapılan değişiklik ile genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağının açıkça düzenlendiği, ayrıca Kanunun bilirkişiliğe kabul şartlarını düzenleyen 10. maddesinin dördüncü fıkrasında hukuk öğrenimi görmüş kişilerin, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu ve birinci fıkradaki şartları taşıdığını belgelendirmediği takdirde bilirkişilik siciline ve listesine kaydedilemeyeceğinin hükme bağlandığı, yine, Bilirkişilik Yönetmeliğinin "Bilirkişiliğe başvuru ve kabul şartları" başlıklı 38. maddesinin 4. fıkrasında, "Hukuk
 öğrenimi görmüş kişiler, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu ve birinci fıkradaki şartları taşıdığını belgelendirmediği takdirde, sicile ve listeye kaydedilemez." düzenlemesinin yer aldığı, hukuk fakültesi mezunları dahil, herhangi bir bölüm mezunlarının bilirkişilik yapmalarına engel bir durum bulunmadığı, iptal davasına konu edilen listede yer alan "Menkul Değerler ve Değerleme İşlemleri, Muhasebe, Finans (Bankacılık ve Finans), Kurumsal Yönetim, Vergiler ve Mali Yükümlülükler ile Fikri ve Sınai Haklar" uzmanlık alanlarında yeniden bir düzenleme yapıldığı, buna göre, 09/03/2018 tarihli 2018 Yılı 2.
 Dönem Bilirkişilik Başvurularına İlişkin Duyurunun ilan edildiği, bu duyuru ekinde yer alan bilirkişilik temel ve alt uzmanlık alanları (Ek-1) ile bu alanlara göre aranan nitelikleri (Ek-2) taşımaları halinde hukuk fakültesi mezunlarının bilirkişilik yapmalarının önünde herhangi bir engel bulunmadığı, duyuruya "Nitelikli Hesaplamalar" başlığı altında yeni alt uzmanlık alanlarının eklendiği, bu alanlara ilişkin hukuk mezunları da dahil istenilen alanla ilgili uzmanlıkları olanların bilirkişi olarak çalışabilecekleri, bu nedenle iptal davasına konu 29/11/2017 tarihli duyuru ve bu duyurunun güncellenmiş hali olan 09/03/2018 tarihli duyuru ve eklerinde herhangi bir hukuka aykırılık bulunmadığı ileri sürülerek, davanın reddi gerektiği savunulmaktadır.
 
 ## Danıştay 10. D. 2017/4198 E., 2022/3441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940642500)
 
 DAVANIN_KONUSU : Davacının bilirkişilik temel eğitimine katılma isteminin reddine ilişkin davalı … Odası Başkanlığı'nın ... tarih ve ... sayılı işleminin ve bu işlemin dayanağı olarak gösterilen 6754 sayılı Bilirkişilik Kanunu'nun 10. maddesi, 1. fıkrası, (ç) bendi ile 03/08/2017 tarih ve 30143 sayılı Resmî Gazete'de yayımlanan Bilirkişilik Yönetmeliği'nin 38. maddesi, 1. fıkrası, (ç) bendinin iptali istenilmektedir.
 
@@ -197,6 +219,8 @@ TMMOB İnşaat Mühendisleri Odası Başkanlığı'nın ... tarih ve ... sayıl�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1046 E., 2022/2750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937096700)
+
 Anılan düzenlemenin "Bilirkişiliğe Kabul Şartları" başlıklı 4. maddesinin 3. fıkrasında, "Hukuk öğrenimi görmüş kişiler, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu ve birinci fıkradaki şartları taşıdığını belgelendirmediği takdirde, bilirkişilik listesine kaydedilmez."; "Uzmanlık Alanları" başlıklı 5. maddesinin 1. fıkrasında ise, "Aşağıdaki konularda bilirkişi atanacak kişilerin; a) Sürekli sakatlık/destekten yoksun kalma tazminatları: Aktüer veya yardımcı aktüer ile üniversitelerin ilgili bölümlerinde aktüerya konusunda görev yapan öğretim elemanı, b) Değer kaybı: Kara araçları branşında ruhsat sahibi sigorta eksperi, c) Yangın ve doğal afetler ile mühendislik sigortaları: İlgili branşta ruhsat sahibi sigorta eksperi, meslek odasına kayıtlı mühendis veya üniversitelerin ilgili bölümlerinde görev yapan öğretim üyeleri, d) Sağlık/hastalık: Devlete ait kurumlarda veya üniversite hastanelerinde görev yapan doktor, e) Devlet destekli tarım sigortaları: İlgili alanda ruhsat sahibi Tarım Sigortaları Havuzu eksperi olması gerekir." hükümlerine yer verildiği, …
 
 …
@@ -204,6 +228,8 @@ Anılan düzenlemenin "Bilirkişiliğe Kabul Şartları" başlıklı 4. maddesin
 Dava konusu düzenlemelerin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Onuncu Dairesinin temyize konu 13/10/2021 tarih ve E:2016/13780 …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1631 E., 2022/2747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937062000)
 
 Anılan düzenlemenin "Tanımlar" başlıklı 2. fıkrasında, "Liste: Komisyon nezdinde tutulan bilirkişi listesini"; "Bilirkişiliğe Kabul Şartları" başlıklı 4. maddesinin 1. fıkrasının (f) bendinde, "Bu Usul ve Esasların 5 inci maddesine göre bilirkişilik uzmanlık alanlarına göre belirlenen yeterlilik koşullarını taşımak."; "Uzmanlık Alanları" başlıklı 5. maddesinin 1. fıkrasının (b) bendinde, "Değer kaybı: Kara araçları branşında ruhsat sahibi sigorta eksperi"; "Bilirkişiliğe Başvuru Usulü ve Listeye kayıt" başlıklı 6. maddesinde, "(1) Bilirkişiliğe başvuru, komisyona ilgili belgeler eklenmek suretiyle yazılı olarak yapılır. (2) Başvuru dilekçesinde eklenmesi gereken zorunlu belgelerin eksik olması halinde, başvuru sahibine belgeleri tamamlaması için onbeş günü aşmamak üzere süre verilir. Eksik belgelerin tamamlanması halinde Komisyon Müdürü başvuru hakkında karar verir. (3) Komisyon müdürü listeye kayıt bakımından öncelikle başvuranın 4üncü ve 5inci maddelerdeki koşulları taşıyıp taşımadığını değerlendirir. Komisyon, bu koşulları taşıyanları listeye kaydeder." hükümlerine yer verildiği, …
 
@@ -213,6 +239,8 @@ Yukarıda özetlenen gerekçeyle kısmen dava konusu işlemlerin iptali, kısmen
 
 ## Danıştay 10. D. 2021/1488 E., 2021/2322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675826800)
+
 Bu durumda; iş mevzuatından kaynaklı nitelikli hesaplamalar alanında yapılan bilirkişilik başvurusunun reddine ilişkin işleme yapılan itirazın reddine dair 08/03/2019 tarih ve 2019/73 sayılı İzmir Bilirkişilik Bölge Kurulu Başkanlığı işleminin iptali istemiyle açılan dava, 2577 sayılı Kanun'un 46. maddesinde sayılan davalar arasında yer almadığından, …
 
 …
@@ -220,6 +248,8 @@ Bu durumda; iş mevzuatından kaynaklı nitelikli hesaplamalar alanında yapıla
 Bölge İdare Mahkemesince istinaf başvurusunun reddi yolunda verilen karar her ne kadar temyiz yolu açık olmak üzere verilmişse de kesin olup, temyizen incelenmesine hukuki olanak bulunmamaktadır.
 
 ## Danıştay 10. D. 2017/2621 E., 2020/5474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660680800)
 
 6754 sayılı Bilirkişilik Kanunu'nun 2. maddesinin 1. fıkrasının d) bendinde; "Danışma Kurulu: Bilirkişilik Danışma Kurulunu, e)bendinde; Temel eğitim: Kanunlarda yer alan esaslar ve Bakanlık tarafından belirlenen ilkeler kapsamında bilirkişilik faaliyeti öncesinde verilen zorunlu eğitimi," ifade edeceği hükme bağlanmıştır. 4. maddesinde bilirkişilik danışma kurumunun kimlerden oluşacağı belirlenmiş, 5. maddesinde, bilirkişilik danışma kurulunun görevleri, 6. maddesinde de; Bilirkişilik Daire Başkanlığı ve görevleri düzenlenmiştir.
 
@@ -233,6 +263,8 @@ maddenin birinci fıkrasının (f) bendinde aranan asgari çalışma süresini, 
 Dava konusu Bilirkişilik Yönetmeliği'nin 33. maddesinin İPTALİNE …
 
 ## Yargıtay CGK 2024/141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039019800)
 
 Bu senet icra marifetiyle takibe konulunca katılan ... imzanın kendisine ait olmadığı itirazında bulunarak sanıklar hakkında soruşturma yapılması için şikâyette bulunmuştur. Senetle ilgili açılan özel hukuk davalarında da, imza inkârını sürdürünce senetteki yazı ve imzaların aidiyeti hakkında kriminal laboratuvarlardan raporlar alınmıştır. Söz konusu polis kriminal laboratuvarı raporuna göre, senetteki keşideci imzasının ve diğer imzaların ilgili şahıslara ait olduğu, ancak 'sözleşmenin boş bir belgeye atılmış veya metin bölümü ile imza bölümü arasında fazlaca boşluk bırakılmış bir belgenin imzalanmasından sonra, kenarları kesilip, metin kısmının doldurulması sonucu oluşturulmuş bir belge olabileceği kanaatini vermekte ise de, daha ileri bir kanaat belirtmek mümkün olmadığı' şeklinde görüş bildirilmiştir.
 

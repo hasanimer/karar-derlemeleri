@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994675000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 10/10/2023 tarih 2023/700 Esas 2023/867 Karar sayılı kararında;"....Davacı ile davalı arasında bankacılık hizmetleri verilmesine ilişkin bir sözleşme mevcut olmakla, davalı söz konusu sözleşmenin ilgili maddesine dayanarak haklı sebeplerinin bulunduğu iddiası ile sözleşmeyi feshetmiş ve davacıya bankacılık hizmeti vermeye son vermiştir.
 
 …
@@ -34,6 +36,8 @@ Aksi yöndeki sınırlamalar, karşı taraf bakımından geçersizdir,'' hükmü
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994835300)
 
 Davalı vekili cevap dilekçesinde özetle; davayı kabul etmediğini, öncelikle davanın süresinde açılmadığını, davacı tarafından açılan Karşıyaka 1. İcra Müdürlüğünün 2016/3676 E.
 
@@ -60,6 +64,8 @@ Davacı vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 16/04/2021 tarihli 20
 
 ## İstanbul BAM 14. HD 2023/1894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977187700)
+
 Dava, hukuki niteliği itibariyle, işçinin rekabet yasağını ihlal etmiş olması nedeniyle, sözleşmede yer alan ceza koşulu alacağı ve tazminat taleplerine ilişkindir.İlk derece mahkemesince yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş; bu karara karşı, davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.
 Davacı, davalının büro memuru olarak çalışmaktayken istif ederek kendi isteği ile işten ayrıldığını, ancak kısa süre sonra kendisi ile faaliyet alanında kurduğu bir şirket aracılığı ile faaliyete başladığını, davalının iş sözleşmesindeki rekabet etmeme yasağını ihlal ettiğini ileri sürerek, sözleşmede kararlaştırılan 30.000,00 TL cezai şart alacağı ile bu miktarı aşan zararlarının davalıdan tahsiline karar verilmesini talep etmiş; davalı ise, davacı şirketteki konumunun büro memuru olduğunu ve yönetici konumunda olmadığını, davacı şirketten istifa ettikten sonra kurduğu şirketin küçük çaplı ve tamamen alım satım komisyonculuğu şeklinde olduğunu, pamuk alım satımının söz konusu olmadığını, rekabet yasağının geçerli olmadığını savunmuştur. Mahkemece, davalının rekabet yasağına aykırı davrandığı gerekçesiyle davacının cezai şart alacağı talebinin kabulüne, fazlaya ilişkin zararına yönelik tazminat talebinin ise reddine karar verilmiştir. Karar, sadece davacı vekilince istinaf edilmiş, davalı vekili sunduğu istinafa cevap dilekçesinde davacının istinaf isteminin reddine karar verilmesini istemiştir.
 Taraflar arasında, 11.09.2007 tarihli belirsiz süreli iş sözleşmesi imzalandığı, davalının görevinin büro memuru olarak belirtildiği, davalının 14.12.2015 tarihli istifa dilekçesi verdiği, 05.02.2016 tarihine kadar davacı şirkette çalıştıktan sonra şirketten kendi isteği ile ayrıldığı hususları dosya kapsamı ile sabittir. Taraflar arasındaki sözleşmenin ''Sır saklama yükümlülüğü ve rekabet yasağı'' başlıklı 14.maddesi ''... Çalışan;
@@ -73,6 +79,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyar
 
 ## İstanbul BAM 14. HD 2023/1831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974132200)
+
 07.09.2015 tarihli bilirkişi raporunda; davalılardan ... ile ...'ın, davacıdan elde ettikleri müşteri listelerini tek başına ticari sır sayılamayacağı, işten ayrılırken başkaca hangi bilgi ve belgeleri kopyaladığının tam olarak tespit edilemediği, dolayısıyla o bilgi ve belgelerin ticari sır teşkil edip etmedikleri konusunda takdirin mahkemeye ait olduğu, bu bilgilerin ticari sır sayılsa bile dava dosyasından anlaşıldığı kadarıyla, davalıların bu bilgileri ifşa ettiklerine veya değerlendirdiklerine dair somut bir bilginin bulunmadığı, davacı şirketin eski müşterilerinden birinin sonradan davalı şirket ile çalışmaya başlamış olmasının tek başına ticari sırrın değerlendirilmesi veya müşteri ayartılması olarak görülemeyeceği, bu sebeple gerçek kişi davalıların, iş sözleşmelerindeki sir saklama yükümlülüklerini ihlal ettikleri iddiasının da ispatlanamadığı, bununla birlikte davah şirketin davacının hak sahibi olduğu iş ürünü olan ... adlı programı kullanması veya bu programı kullanmayı taahhüt ederek ticari faaliyette bulunmasının TTK m.
 55/1-c bendinde belirtilen haksız rekabet fiilini teşkil ettiği, yine, davacı şirketle kısmen de olsa aynı konularda faaliyette bulunan bir şirket kurması ve ortak olması sebebiyle davalılardan ...'in davacı şirketle arasındaki iş sözleşmesinin 1l. maddesinde belirtilen rekabet yasağını ihlal ettiği belirtilmiştir. Davacı şirket tarafından bilirkişi raporuna karşı yazılı beyan ve itirazda bulunularak davalı eylemlerinin TTK 54 madde hükmünce de değerlendirilmesi gerektiğini, rakipler arasındaki ilişkiyi etkilediğini, haksız rekabet olarak nitelendirilmesi gerektiğini belirterek, yeni bir bilirkişi heyetinden rapor alınmasını ve taleplerinin kabulüne karar verilmesini istemiştir. Davalılar vekili bilirkişi raporuna karşı yazılı beyan ve itirazlarında ,aleyhe olan hususları kabul etmediklerini belirterek yeniden inceleme yapılmasını ve ek rapor hazırlanmak üzere dosyanın bilirkişiye tevdiini istemişlerdir.
 
@@ -84,6 +92,8 @@ defter ve belgeler sunulduğu takdirde, tazminat talebine ilişkin bir değerlen
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 13. HD 2023/1339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937140400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 29/06/2022 tarih ve 2019/1189 Esas - 2020/343 Karar sayılı Ek Kararı ile; " Mahkememizde görülmekte bulunan Tazminat (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılamasının sonunda verilen 12/10/2020 tarih 2019/1189 esas 2020/343 sayılı karar ile göreve ilişkin dava şartı noksanlığı bulunduğundan HMKnın 114/1-c ve 115/2. maddesi uyarınca davanın usulden reddine, karar kesinleştiğinde ve talep halinde dosyanın İstanbul Anadolu Nöbetçi İş Mahkemesine gönderilmesine karar verilmiş, hükmün 11/11/2021 tarihinde kesinleşmiş, ancak kesinleşmeden itibaren iki haftalık süre içerisinde taraflarca dosyanın yetkili Mahkemeye gönderilmesine ilişkin dilekçe verilmemiş olup, dosya Mahkememizce HMK 20.
 
@@ -105,6 +115,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 13. HD 2023/1125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916717200)
+
 Kartal / İstanbul" adresinde açtığı hukuk bürosunda diğer davalıları da organize ederek bu bilgi ve belgeler ile müvekkili şirkete ait müşterileri diğer davalılar ile birlikte telefonla arayarak, müvekkili şirketin dolandırıcı olduğunu, müşterilerin işlerini takip edip sonuçlandıramayacağını, şirket personellerinin işi bıraktığını, işlerinin takipsiz kalacağını, bu sebeple hasar işlemlerinin sonuçlandırılması için müvekkili şirkete ait vekâletnameleri azledip Av. ... ’e vekâletname vermelerini, aksi takdirde hasar tazminatlarını almalarının mümkün olamayacağını söyleyerek haksız rekabet uygulamakta ve müvekkili şirket müşterileri nezdinde şirketin ticari güven ve itibarını sarsmakta, şirket hakkında üçüncü şahıslara karşı haksız ve gerçek dışı ithamlarda bulunmakta, bu yöntemle daha önceden şirket işlerinin takibi için vekâletname vermiş birçok şirket müşterisine şirket vekilliğini azlettirip, kendi adına vekâlet çıkarttırmakta ve müvekkili şirketin ticari kazanç ve hak kaybına, şirket ortaklarını ise kâr payı kaybına uğratmakta ve ayrıca güven ve itibar kaybına sebebiyet vermekte olduğunu, davalı ...'in müvekkili şirketten almış olduğu bilgiler ve zimmetine geçirdiği paralar ile
 müvekkili ile aynı faaliyet kolunda iş yapmaya başlamasına yönelik bu eylemlerinin TCK 258 ve 239/1 de düzenlenmiş olan Göreve İlişkin Sırrın Açıklanması ve Ticari Sırların Açıklanması, 6102 Sayılı TTK madde 55 ve 62 de düzenlenmiş olan Haksız Rekabet Suçlarını oluşturduğunu ve ayrıca Avukatlık Kanunun ilgili hükümlerini de açıkça ihlal etmiş olduğundan bu suçlardan dolayı da hakkında suç duyurusunda bulunulduğunu ve soruşturmanın halen devam ettiğini, davalının gönderilen ihtarı dikkate almadığını ve haksız rekabet eylemlerine devam ettiğini, müvekkili şirket vekili olarak tahsil ettiği paraları şirket hesaplarına aktarmadığı gibi halen gelen tahsilatları da kabul ederek zimmetine geçirdiğini, dava ve takip dosyalarından da yasaya ve şirket ile aralarındaki sözleşmeye aykırı şekilde işlem yapmaya devam ettiğini, davalı ...'in müvekkili şirkette %1 oranında pay sahibi olup aynı zamanda bu şirkette yetkili müdür vasfında çalışmakta iken 22.01.2020 tarihinde Kartal ...
 
@@ -113,6 +125,8 @@ müvekkili ile aynı faaliyet kolunda iş yapmaya başlamasına yönelik bu eyle
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882278900)
 
 Dava, haksız rekabetin tespiti, men'i ile haksız rekabet nedeniyle maddi tazminat istemine ilişkindir.
 
@@ -129,6 +143,8 @@ Ayrıca taraflar arasındaki sözleşmede TBK m.444'de kapsamında düzenlenen r
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar ... Tic. A.Ş., ... Tic. Ltd. Şti. Ve ... vekilinin istinaf başvurusunun kabulüne; İstanbul 7. Asliye Ticaret Mahkemesi'nin 19/10/2020 Tarih 2018/207 Esas - 2020/683 Karar sayılı kararının HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davalı ... yönünden …
 
 ## İstanbul BAM 13. HD 2023/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865921200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 07/12/2022 tarih 2022/863 Esas sayılı ara kararında; " davacıların tedbir isteminin konusu yargılamayı gerektirdiğinden ve mevcut dosya durumu itibariyle yaklaşık ispat şartları oluşmadığından, reddine karar vermek gerekmekle aşağıdaki şekilde hüküm kurulmuştur..."gerekçesi ile, Davacıların tedbir isteminin REDDİNE, karar verilmiş ve karara karşı davacılar vekili tarafından istinaf başvurusunda bulunulmuştur.
 

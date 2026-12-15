@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2021/1504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707269300)
+
 Asıl ve birleşen dosyada, davalı şirketin ortakları olan davacılar tarafından mutlak butlan veya iptali talep edilen kararlardan 3 numaralı gündem maddesinde, alınan yönetim kurulu faaliyet raporunun kabulü, 4 numaralı gündem maddesinde alınan denetçi raporunun okunması ve müzakeresi hakkındaki gündem maddesinin görüşülmesine yer olmadığı ve 5 numaralı gündem maddesinde alınan bilanço ve gelir tablosunun kabulüne dair kararlar bakımından, davalı şirkete denetçi atanması ve denetçi raporunun okunması gerektiği ve bu konudaki eksiklik nedeniyle genel kurulda alınan söz konusu kararların mutlak butlanla sakat olduğu ileri sürülmektedir.6455 sayılı Gümrük Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun, 11 Nisan 2013 tarihli ve 28615 sayılı Resmi Gazete ‘de yayımlanarak yürürlüğe girmiş olup, 80.maddesinde "6102 sayılı Kanunun 397 nci maddesine ekleneneklenen TIK m. 397/5 hükmünde; “Dördüncü fikra kapsamı dışında kalan anonim şirketler ile 4572 sayılı Kanun kupsamındaki kooperatifler ve bunların bağımsız denetime tabi olmayan üst kuruluşları bu fikra hükümlerine göre denetlenir.
 Denetime ilişkin usul ve esaslar ile hu fikra uyarınca denetim yapacak denetçilerin niteliklerine, uyacakları etik ilkelere, görev ve yetkilerine, seçilmelerine, görevden alınmalarına veya ayrılmalarına; denetimin ve denetim raporlarının içeriğine ve raporun genel kurula sunulmasına ilişkin hususlar Gümrük ve Ticaret Bakanlığınca hazırlanan ve Bakanlar Kurulunca çıkarılacak yönetmelikle düzenlenir. " ve yine 6455 sayılı Kanun ile eklenen aynı maddenin 6.fıkrasında " TTK m. 397/5 hükmüne göre denetim yaptırmayan şirketlerin finansal tabloları ile yönelim kurulu faaliyet raporlarının düzenlenmemiş hükmünde olduğu " düzenlemesine yer verilmiştir.
 6455 sayılı kanun ile yapılan düzenlemelere göre, TTK'nın 398. maddesi uyarınca bağmsız denetim esaslarma göre denetime tabi olacak şirketlerin Bakanlar Kurulu Kararı ile belirlenmesi sistemi getirilmiş olup, davaya konu olağan genel kurulun ait olduğu 2013 yılı için geçerli olmak Üzere Bakanlar Kurulu tarafından alınmış olan Bağımsız Denetime Tabi Olacak Şirketlerin Belirlenmesine Dair Kararda " a) Aktif toplamı yüz elli milyon ve üstü Türk Lirası. b) Yıllık net satış hâsılatı iki yüz milyon ve üstü Türk Lirası. c) Çalışan sayısı beş yüz ve üstü. " şeklinde açıklanan kriterlerinden en az ikisini sağlayan şirketler TTK . 398.maddesi uyarınca bağımsız denetime tabidir. " düzenlenmiştir. Bilirkişi heyetince, bu kriterlerin yerine getirildiğine ilişkin dosyada veri ve tespitin mevcut olmadığı belirtilmiştir. Bu durumda, Bakanlar Kurulu Kararında belirtilen kriterlere göre bağımsız denetim kapsamında olmayan anonim şirketlerin, TTK m.
@@ -33,6 +35,8 @@ Denetime ilişkin usul ve esaslar ile hu fikra uyarınca denetim yapacak denetç
 Birleşen dosya davacısı .... ile esas ve birleşen dosyada davalı .... vekili istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/1431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713808200)
 
 Mahkemece, bilirkişi raporu ve genel kurul kararı gereğince davanın kabulüne karar verilmiştir.
 
@@ -46,6 +50,8 @@ Ne varki davalı tarafça, mutlak butlanla yok hükmünde olduğu iddia edilen v
 
 ## İstanbul BAM 17. HD 2021/1249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698321000)
+
 Dava, Kooperatif Olağan Genel Kurulunda alınan kararların iptali istemidir.
 
 …
@@ -56,6 +62,8 @@ Somut olayda, ihtiyati tedbire konu olan kooperatif genel kurulu gündem maddele
 TTK 449. madde uyarınca, genel kurul aleyhine iptal ( veya butlan ) davası açıldığı takdirde mahkeme yönetim kurulu üyelerinin görüşünü aldıktan sonra dava konusu kararın yürütmesinin geri bırakılmasına karar verebilir. Bundan amaç hakimin yönetim kurulu üyelerine, kararın uygulanmasının somut olarak ne gibi zararlar getireceğini sormasıdır. Kararın uygulanmasının geri bırakılması, kararın, bu görüşlerin ve bu bağlamda kanıtların ışığı altında değerlendirilecektir. (Poroy/Tekinalp / Çamoğlu - Ortaklıklar Hukuku ,13. Bası, 2014 ,sayfa 542). Mahkemece, yukarıda yer verilen 1163 sayılı Kooperatifler Kanunun 98. madde düzenlemesi kapsamında Türk Ticaret Kanunundaki Anonim Şirketlere ait hükümler gözetilerek ve TTK 449. maddede belirtilen şekilde, kooperatif yönetim kurulu üyelerinin görüşlerinin alındığı, yönetim kurulu üyeleri tarafından dosyaya 01/02/2020 tarihli yazılı dilekçenin ibraz edildiği anlaşılmıştır.
 
 ## İstanbul BAM 45. HD 2021/1024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696207000)
 
 1163 sayılı Kooperatifler Kanunu'nun 53. maddesinde, toplantıda hazır bulunup da kararlara muhalif kalarak, bu hususu tutanağa geçirten ortağın, alınan kararların kanuna, anasözleşme hükümlerine ve iyiniyet esaslarına aykırı olduğu iddiası ile genel kurul kararları aleyhine, toplantıyı takip eden günden başlamak üzere bir ay içinde, kooperatif merkezinin bulunduğu yerdeki mahkemede iptal davası açılabileceği düzenlenmiştir. Yani kooperatif genel kurul kararlarına karşı iptal davası açılabilmesi için toplantıya katılan ortağın ret oyu kullanması ve muhalefetini de toplantı tutanağına kaydettirmiş olması gerekmektedir. Yargıtay Hukuk Genel Kurulunun 2013/23-121 E. 2013/1674 K. sayılı ve 20/12/2013 tarihli ilamı gereğince "Kooperatif genel kurul kararlarına karşı dava açabilecek pay sahipleri ve diğer kişilerin, muhalefet ettikleri kararlara karşı muhalefet ettiklerini tutanağa geçirtmeleri yeterli olup, ayrıca bir de muhalefet gerekçelerini yazdırmaları veya ayrı bir muhalefet şerhi içeren dilekçe vermeleri gibi bir zorunluk aranmamaktadır.". Aynı düzenleme, davalı kooperatif anasözleşmesinin 38. maddesinde de tekrarlanmıştır. Yargıtay 23. Hukuk Dairesinin 2014/2404 E.
 2014/5673 K. sayılı 16/09/2014 tarihli ilamında; "...1163 sayılı Kooperatifler Kanunu'nun 53/1. maddesi uyarınca, genel kurul toplantısında hazır bulunan ortakların alınan kararlara karşı iptal davası açabilmeleri için, ret oyu kullanmış ve muhalefetlerini de toplantı tutanağına kaydettirmiş olmaları gerekmektedir. Emredici nitelikte olan bu yasal düzenlemenin, davalı kooperatif anasözleşmesinin 38. maddesinde de aynen tekrarlandığı görülmektedir. Dava açma koşulu olarak aranan muhalefetin, oylama öncesinde gündem ve görüşmelere yönelik düşünce açıklamak ve eleştiri getirmek suretiyle değil, oylama sonrasında ve oylama sonucuna yönelik olarak yapılması gerekmektedir.
@@ -69,6 +77,8 @@ Davacının toplantıda muhalefet şerhini tutanağa geçirmediği gibi muhalefe
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun 6100 sayılı HMK'nun 355.maddesi uyarınca KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesinin 2018/392 E. 2018/616 K. sayılı 20/06/2018 tarihli kararının HMK'nın 353/1.b.2 bendi uyarınca KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İzmir BAM 11. HD 2021/928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675164000)
 
 Dava, dava konusu genel kurul kararlarının butlanla malul olduğunun tespiti ve olmadığı taktirde iptali istemine ilişkin olup ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
@@ -84,6 +94,8 @@ Davacı ...'un dava dilekçesinde gösterilen adresi ile genel kurul toplantıs�
 Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696771900)
 
 Dava; davalı kooperatifin 11/06/2017 tarihli olağan genel kurul toplantısında alınan (6) nolu kararın mutlak butlanla batıl olduğunun tespiti veya iptali istemine ilişkindir.
 
@@ -107,6 +119,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf b
 
 ## İstanbul BAM 45. HD 2021/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671733200)
+
 Çevre ve Şehircilik Bakanlığı Rehberlik ve Teftiş Başkanlığı tarafından 07/ 11/ 2016 tarihli Bakırköy Cumhuriyet Başsavcılığı Memur Suçları Soruşturma Bürosuna gönderilen yazı cevabında davalı kooperatifin 03.04.2016 tarihli olağan genel kurul toplantısında divan üyeleri ve bakanlık temsilcilerinin görevlerini kötüye kullandıkları iddiasının incelenmesi neticesinde bakanlık başmüfettişi tarafından düzenlenen 23.08.2016 tarihli ve 16 /16-3 sayılı inceleme raporu ve ekleri ile söz konusu rapora dayalı olarak bakanlık makamından alınan olurun örneği Cumhuriyet Başsavcılığı'na gönderildiği belirtilmektedir. Bakırköy 3.
 Asliye Ticaret Mahkemesi'nin 2016/424 Esas sayılı dava dosyasında, davalı kooperatifin 03.04.2016 tarihli genel kurulunda toplantı ve karar nisabı sağlanmadığı ileri sürülerek genel kurulun mutlak butlanla Batılı olduğunun tespiti ile iptali, bir seçimli olağanüstü genel kurulun toplanabilmesi için çağrı heyeti oluşturulmasının talep ve dava edildiği, anılan iş bu dava dosyasının bekletici mesele yapıldığı, mahkemece 2017/42 karar sayılı ilamı ile genel kurul toplantısında 3,4,5,6 ve 7 nolu gündem maddeleri ile alınan kararların Batıl olmadığından iptal talebinin reddine, 8 nolu gündem maddesinin batı olduğunun tespiti, davacıların TTK 'nun 410/ 2 maddesi uyarınca davalı kooperatifi genel kurula çağrı için izin verilmesi talebinin şartları oluşmadığından reddine, davalı kooperatifin 03.04.2016 tarihli genel kurulunda yönetim kurulu asil ve 7 yedek üye seçimi ile denetim kurulu asil üyenin seçime ilişkin 8 nolu gündem maddesi ile ilgili alınan kararlarının yürütülmesinin 1163 sayılı Kooperatif Kanununun 98. maddesi yollaması ile 6102 sayılı TTK'nun 449 maddesi uyarınca geri bırakılmasına karar verilmiş, İstanbul Bölge Adliye Mahkemesi 17.
 
@@ -122,6 +136,8 @@ Mahkemece yapılan yargılama sonucunda ''... davalı şirketin 31/03/2018 tarih
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE, 2-Bakırköy 2. Asliye Ticaret Mahkemesi'nin, 2016/442 Esas, 2018/416 KArar ve 25/04/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2021/205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639734000)
 
 Davalı vekili cevap dilekçesi ile; müvekkilinin ortaklık vecibelerini yerine getirdiğini, önceki kooperatif genel kurullarında yönetim tarafından ilave bir ödeme talebinin gündeme dahi gelmemiş olmasına rağmen en son genel kurulda böyle bir para talep edilmesinin iyi niyetle bağdaşmadığını, 13.10.2018 tarihli genel kurulun Koop. K.'nun 45.maddesine aykırı olarak toplandığı için geçersiz olduğunu, zira kooperatif olağan genel kurulunun her hesap devresi sonundan itibaren 6 ay içinde yapılmasının zorunlu olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
 

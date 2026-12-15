@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2020/1399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591216800)
+
 DELİLLER: Bilirkişiler MM ..., Borçlar Hukuku Öğr Üyesi ..., Akaryakıt LPG sektör uzmanı ... 04.11.2016 Tarihli raporlarında; sözleşmenin başından itibaren taahhüt edilen alımın yapılmadığı toplam cezai şartın 141.146,40USD olduğu ancak davalı yanca önceki yıllarda çekince koyulmadan ifaya devam edildiği, 09.05.2012 ve 22.10.2012 Tarihli yazıların TTK18/3 maddesine göre usulüne uygun olmadığı gibi tebliğ evrakına rastlanmadığı, davalının ancak son bir yıla ilişkin cezai şart talep edebileceği 01.01.2013-30.12.2013 arası 19.519,80USD olduğu, sözleşmenin 30.12.2013 tarihli fesih protokolü ile sona erdirildiği, davalı satıcının incelenen usulüne uygun defter kayıtlarına göre 156.300TL'lik geri dönüşüm kredi borcu yönünden davalı satıcının halen alacaklı olduğu , 3.737,19TL'nin davalı satıcının grup şirketinin davacıdan olan alacağına istinaden yapıldığı, bu tutarın davacıya iadesi gerektiği, 300.000TL nakde dönüşen teminat mektubundan 156.300TL geri dönüşüm kredi borcu ile 19.519,80USD karşılığı 52.008,55TL'nin mahsubu ile bakiye 91.691,45TL'nin davacıya iadesi gerekeceği belirtilmiştir.
 Mahkemenin 03/05/2016 tarihli ara kararında her iki taraf defterlerinin incelenmesine karar verildiği, bilirkişi raporunda davalı-birleşen davanın davacısının defterlerinin incelendiği tutanaktan davacı defterlerinin ibraz edilip edilmediği anlaşılamamıştır.Davacı vekili rapora itirazında; 250.000TL geri dönüşüm kredisinin bir kısmının ödendiği ve 156300TL borcun kaldığına ilişkin tespitin neye dayandığının açıklanmadığını, davalının geri dönüşüm kredisini ispatla yükümlü olduğunu belirtmiştir.06.12.2010 Tarihli bayilik protokolü ve sözleşmesi davalı ... AŞ ile davacı ...
 Ltd Şti arasında imzalanmış, birleşen dosyada davalı ... sözleşmede garantör olarak yer almıştır.06.12.2010 Tarihli kefaletname ile birleşen dosya davalıları ... ve ... ...Şti'nin cezai şartlar dahil her türlü borçlarına 150.000TL'ye kadar müşterek borçlu müteselsil kefil olmuşlardır.06.12.2010 tarihli satış taahhüdüne göre; davacı bayi yıllık 1100M3 beyaz ürün satışı taahhüdü vermiş, aksi halde cezai şart ödenmesi kararlaştırılmıştır.Protokolün 3.1.2 maddesinde 5 yıl süreli 50.000TL bedelli, 3 yıl süreli 250.000TL bedelli teminat mektubu verilmesi kararlaştırılmış olup 300.000Tl tutarlı teminat mektubunun nakde çevrildiği ihtilafsızdır.Sözleşmenin 3.1.4 maddesinde; ... tarafından kredi olarak 250.000 TL beyaz ürün karşılığında 12 ay ödemesiz, 24 ay 24 taksitle geri ödeme yapılması kararlaştırılmıştır.Taraflar arasındaki 30.12.2013 Tarihli protokol ile sözleşme karşılıklı olarak sona erdirilmiştir.
@@ -32,6 +34,8 @@ Protokolün 3.2.3 maddesine göre; ..., bayiye kredi olarak verilecek 250.000 TL
 H Ü K Ü M: Yukarıda açıklanan nedenlerle:1-Katılma yoluyla istinaf talep eden davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK 353/1-a-6 maddesi gereğince KABULÜNE,2-Davalı-birleşen davada davacı vekilinin asıl davaya ve birleşen yönelik istinaf başvurusunun 6100 Sayılı HMK 353/1-a-6 maddesi gereğince KABULÜNE,- İstanbul 16. Asliye Ticaret Mahkemesi'nin 28/02/2017 tarihli 2015/954 Esas-2017/132 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/1386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613540100)
 
 Dava, Genel Kredi Sözleşmesi kapsamında asıl borçlu lehine düzenlenen teminat mektuplarının komisyonlarının tahsili ve mektup bedellerinin deposunu teminen başlatılan takibe itirazın iptali istemine ilişkindir.
 
@@ -44,6 +48,8 @@ Dava, Genel Kredi Sözleşmesi kapsamında asıl borçlu lehine düzenlenen temi
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının ve davalıların istinaf başvurularının HMK' nın 353/1-b1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/1290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606440400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/07/2020 tarih 2020/417 Esas sayılı ara kararında;" İhtiyati haciz talep eden davacı vekilinin dava dilekçesinin incelenmesinde; ihtiyati haciz talebinin yukarıda açıklanan iki hukukî sebepten, muaccel bir alacak için ihtiyati haciz talebinde bulunulduğu anlaşılmaktadır.İhtiyati haciz talep eden davacı vekilinin dava dilekçesi ve ekinde sunduğu belgeler incelendiğinde, davacı vekili, davalının kefili olduğu genel kredi sözleşmesi uğrattıklarından davalıların menkul ve gayri menkul mallarına ihtiyati haciz konulmasını talep etmiş ise de; bilirkişi raporunun takdiri delil olup bu rapora karşı bir kısım davalıların beyanlarının alınamadığı, davacı vekili tarafından dosyaya sunulan bilgi ve belgelerin alacağın ve ihtiyati haciz sebeplerinin varlığı hakkında mahkemede kanaat uyandırmaya yeterli olmadığı, söz konusu ihtiyati haciz talebinin İİK’nın 257/I hükmündeki hukukî sebep açısından reddedilmesi gerektiği ..."gerekçesi ile, -İhtiyati haciz isteyen vekilinin talebinin reddine, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -60,6 +66,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KI
 
 ## İstanbul BAM 14. HD 2020/1175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614836600)
+
 A.Ş'ye senet karşılığı 500 TL, alacak temlik karşılığı, 15.000 TL, kefalet mukabili teminat mektubu 750 TL, ipotek karşılığı 15.000 TL olmak üzere 31.250 TL limit dahilinde kredi kullandırılmasına karar verildiği, bu karardan sonra genel müdürlük krediler müdürlüğünce Ankara Yenişehir Şubesine 08.06.1994 tarihli yazı ile tebliğ edildiği ve şube tarafından bu miktarda kredinin kullandırıldığı, aynı zamanda yönetim kurulu kararında belirtilen teminatların alındığı ve kredinin teminatı olarak 855 TL müşteri senetleri, 33.300 TL limitli şahsi kefalet, 60.000 TL değerinde gayrimenkul ipoteği, 27.500 TL alacak temliki olmak üzere 121.655 TL miktarında teminatların alındığı buna göre şubenin kullandırdığı 31.250 TL kredinin %400 fazlası üzerinden teminat alındığı anlaşılmakla ipoteklerin satışı sonrası ihale bedelinin 08.07.1999 tarihinde gönderildiği davaci bankanin 12.067.1999 tarihli yazısının düzenlendiği, yapılan tahsilatlar dikkate alındığında yasal faiz oranı üzerinden 67.161,67 TL faiz borcunun olduğu ancak 818 sayılı BK 84 maddesi uyarınca bankanın alacaklı sıfatıyla tahsil ettiği miktarı öncelikle faiz ve masraflara mahsup etme yönünde seçimlik hakkı olmasına rağmen bu hakkını
 kullanmayarak tahsil ettiği alacağına öncelikle ana para riskinden mahsup ettiği, böylece kredi verilen firmanın ana para borcunun tamamen silindiği, bu durumda banka riskinin ortadan kalktığı, usulsüz olarak verildiği iddia edilen kredinin tamamen tahsil edildiği, zarar unsurunun ortadan kalktığı dolayısıyla sorumluluk açısından TTK 336 yollamasıyla BK 41 tanımlanan haksız fiile ilişkin gerçekleşmesi gereken unsurlardan zararın iş bu davada gerçekleşmediği kanaatine varılmıştır. Dolayısıyla artık bir zarardan söz edilmesi mümkün olmadığından zararın olmadığı yerde haksız fiilden söz edilemeyeceği davanın kredinin dönmemesi nedeniyle açıldığı belirtildiğinden düzenlenen raporlarda ve bankanın yazısında anapara borcunun kalmadığı anlaşıldığından, artık zarardan söz edilemeyeceği, dolayısıyla zarar olmaması nedeniyle davalıların sorumluluğuna gidilemeyeceği kanaatine varılmıştır.
 
@@ -68,6 +76,8 @@ kullanmayarak tahsil ettiği alacağına öncelikle ana para riskinden mahsup et
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, davacının asıl ve birleşen davalara yönelik istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2020/1152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613479000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; ''... Toplam 37 adet teminat mektubu bedeli olan 1.457.033,50 TL ve 150.000 USD nin ( yabancı para gayri nakit alacağın fiili ödeme günündeki TCMB efektif satış kuru Türk Lirası karşılığının) davacı banka nezdinde açılacak faizsiz bir hesaba davalı şirket tarafından depo edilmesine daha sonra tazmin edilerek nakde dönüşmesi halinde tazmin tarihinden tahsil tarihine kadar işleyecek yıllık %76,50 temerrüt faizi ve faizin %5 BSMV si ile tahsili şeklinde takibin devamına karar vermek gerekmiştir.
 
@@ -83,12 +93,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madd
 
 ## İstanbul BAM 14. HD 2020/1073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603591500)
+
 Hükme esas alınan 28/02/2018 tarihli ek bilirkişi raporun da açıklandığı üzere asıl davaya konu icra takibinde asıl alacak 133.444,20-TL olarak gösterilmiş ise de bu tutarın içinde teminat mektubu gecikme faizi, gecikme faizinin BSMV'si, ana para gecikme faizi ve bunun BSMV'sinin de bulunduğu, dolayısıyla takip tarihi itibariyle asıl alacak tutarının 20.282,26-TL olduğu, ihtar ile takip arasında gerçekleşen teminat mektubu komisyonları bakımından temerrütün ihtarla oluştuğu düşüncesiyle ihtarla takip arasında komisyonlar için de faiz işletilmesi gerektiği iddia etmiş ise de , ihtar kapsamında 28.154,81-TL teminat komisyonu bulunmadığından ihtar ile takip arasında bu tutar üzerinden faiz yürütülemeyecek olup, mahkemece buna göre bilirkişi raporundaki 28.154,81-TL'ye faizin yürütülmediği hesaplama seçeneği nazara alınarak karar verilmesi isabetli olup, davacı vekilinin takipte istenilen alacak tutarına göre eksik hesaplamaya değer verilerek hüküm kurulduğu yönündeki istinaf nedeni yerinde görülmemiştir.
 Mahkemece asıl davada davanın kısmen kabulü yönünde kurulan hükümde, kabul edilen tutar yönünden davacı lehine nispi vekalet ücreti tayinine karar verildiği, yine deposuna karar verilen gayri nakdi alacak yönünden davacı yararına ayrıca maktu vekalet ücreti tayinine karar verilmiş olması yasaya uygundur. Davanın reddedilen kısmı yönünden ise kendisini vekille temsil ettiren davalı yararına karar tarihinde yürüklülükte olan AAÜT ne göre nispi vekalet ücreti tayininde yasaya aykırılık bulunmamaktadır. Yine yapılan yargılama giderleri yönünden davanın kabul ve reddedilen kısmı dikkate alınarak hüküm kurulması da isabetli olup, aksi yöndeki davacı vekili istinaf nedeni yerinde görülmemiştir. İlk derece mahkemesince bilirkişi raporundaki hesaplama ve tespitler ışığında kurulan hüküm ve gerekçesinde yasa ve usule aykırılık bulunmadığı gibi, kamu düzenine aykırılık da görülmediğinden, davacı vekilinin asıl dava yönünden istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine, HMK 341-352 maddesi uyarınca birleşen davalar yönünden ise istinaf dilekçesinin reddine dair aşağıdaki şekilde karar verilmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Birleşen davalar yönünden, davacı vekilinin istinaf başvuru dilekçesinin HMK'nın 346 ve 352/1.b maddeleri uyarınca reddine, 2-Asıl dava yönünden davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 12. HD 2020/595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580459900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; sözleşmenin 40. maddesinde İstanbul Merkez (Çağlayan) mahkemeleri ve icra dairelerinin yetkili olarak kararlaştırıldığı,teminat mektubunun süresi, taraflar arasındaki ticari işlemin gerçekleşmesi, devir sözleşmesinden davalı şirketinin haberinin ve imzasının bulunması nedeniyle HMK 389 gereğince davacının korunacak acil yararının bulunduğu gerekçesiyle; ... Bankası (...) Bornova Şubesinden verilen ... numara ve 20.08.2015 tarihli 15.12.2019 Vadeli 700.000- TL bedelli teminat mektubunun %20 teminat mukabili nakit ya da kesin ve süresiz teminat mektubu sunulması halinde nakde çevrilmesinin önlenmesine karar verilmiştir.
 
@@ -102,6 +116,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden davalı
 
 ## İstanbul BAM 13. HD 2020/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577811700)
+
 Ancak cezai şart miktarı 50.000,00.-USD den az olamaz" Yine sözleşmenin 9.5 maddesinde "Bayiinin kusurundan dolayı Bayilik sözleşmesinin süresinden önce sona ermesi halinde, ... Bunun yanında, sözleşmenin sona ermesine kadar mahrum kalınan kar mahrumiyetini talep edebilir." hükümleri yer almaktadır. Davalının cezai şart ödemesi bayilik sözleşmesinin süresinden önce feshetmesine dayandığı, davalıdan önceki bayi tarafından verilmiş ve devir protokolünde önceki bayinin kefil olduğu 20.000.00.-TL olarak davacıya verilmiş olan teminatın 5 katı tutarında cezai şart ödemesi gerektiği, Sözleşmenin 9.5 maddesinde cezai şart tutarının 50.000.00.- USD den az olamayacağının kararlaştırıldığı, 11.02.2015 dava tarihi itibariyle 50.000.00.-USD'nin TL karşılığının ( 50.000 USD x 2,4841 10.02.2015 tarihli MB döviz alış kuru) 124.205.-TL olduğu, Davacının 20.000.-TL teminat mektubunun nakde çevirdiğinden bakiye cezai şart alacağının 104.205.00.-TL olduğu, Taraflar arasındaki sözleşmenin 9.3 maddesinde "...
 Ayrıca sözleşmede kararlaştırılan ceza-i şartların yanında, mahrum kaldığı kar kaybını da Bayiden talep edebilir." ve Yine sözleşmenin 9.5 maddesinde "Bayiinin kusurundan dolayı Bayilik sözleşmesinin süresinden önce sona ermesi halinde, ... Bunun yanında, sözleşmenin sona ermesine kadar mahrum kalınan kar mahrumiyetini talep edebilir." hükümleri yer aldığı, Yargıtay’ ın yerleşik kararlarında kar mahrumiyeti talebinin değerlendirilmesinde. mahrum kalınan karın, davacı şirketin aynı bölgede yeniden bayilik kurulabilmesi için geçecek makul, süre için talep edilebileceği, (Y.HGK’nun 12.06.1996 tarih ve 1996/11-372 E, 1996/485 K.S.lı kararında: ..akdin feshinden sonra davacının aynı mıntıkada bayilik kurup kurmadığı...akaryakıt istasyonun işletmeye açılması için işletme ruhsatının ne kadar sürede alınabileceği hususları dikkate alınarak davacının bu şartları yerine getirmesi halinde ne kadar sürede yeni bir bayilik kurabileceğinin tespiti icap eder...
 
@@ -111,6 +127,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KAB
 
 ## İstanbul BAM 16. HD 2020/283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577137200)
+
 Davacı vekili, müvekkili ile davalılardan ... İnşaat Ltd.
 
 …
@@ -119,6 +137,8 @@ Dairemizce verilen kararda hüküm altına alınan tutar ise 1.135.590,89 TL'dir
 İlk derece mahkemesince alınan bilirkişi raporu, gerek nakit alacakların hesabı, gerek temerrüt faiz oranları ve temerrüdün başlangıç tarihi, gerekse 1.725.000,00 TL'lik teminat mektubunun depo edilmesi gerektiğine ilişkin hususlar yönünden ayrıntılı incelemeyi içerdiği gibi istinaf denetimine de elverişlidir. Bu nedenle dairemizce yeniden kurulan hükümde genel olarak esas alınmakla birlikte davacı vekilinin dava dilekçesinin netice-i talep kısmında, icra dosyasındaki takip talebinde istediği miktarlardan kısmen daha düşük talepte bulunduğu, bu bağlamda talepte bağlılık ilkesi ile bağdaştığı ölçüde bilirkişi raporunun nakit alacaklarla ilgili hesaplaması dikkate alınmıştır. Ayrıca taraflar arasındaki sözleşmenin 9.21/f ve 10.9 maddeleri uyarınca davacının, davalı kefillerden çek garanti bedellerini ve teminat mektubu bedelinin deposunu isteyebileceği, yine nakde dönüşenler yönünden kefil olan davalılardan da bu bedellerin tahsilini talep edebileceği dairemizce verilen hükümde gözetilmiştir.
 
 ## İstanbul BAM 14. HD 2020/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577363800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda; davacı ... Bankası A.Ş.'nin garanti veren, davalı ...
 

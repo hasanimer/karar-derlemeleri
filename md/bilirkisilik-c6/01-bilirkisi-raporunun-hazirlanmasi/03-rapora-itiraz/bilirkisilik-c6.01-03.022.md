@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906358200)
+
 LPG pazarında herhangi bir teşebbüsün tek başına hakim durumda olmadığı, davacı tarafından diğer istasyonlarda farklı kar paylaşım oranlarının uygulanmasının, davalıya ait istasyona yatırım yapılmış olması nedeniyle hakkaniyete aykırılık teşkil etmediği ve kötüye kullanma olarak nitelenemeyeceği, davalının Ürün Alın Taahhütnamesi'nin g ve d bentleri gereği anlaşma süresi sonunda toplam olarak talep edilmesine ve aynı bölgede başka bir bayilik tesis edilip edilmeyeceğine bakılmaksızın ödemeye muvafakat ettiklerini bildirdikleri, toplam kar mahrumiyetinin, fatura edilen tonaj değerleri üzerinden hesaplanması halinde 617.337,86 USD olduğu, hususlarının tespit edilerek raporlar arasındaki çelişkilerin giderildiğini, İki ayrı bilirkişi kurulu tarafından hazırlanan bilirkişi raporları ile müvekkilin sözleşmeyi ihlale yönelik herhangi bir fiil ve kusurunun bulunmadığı, davalı-karşı davacının müvekkili ile aralarındaki sözleşmeyi haksız şekilde sonlandırdığı ve davalı-karşı davacının aynı bölgede tesis edildiğini, iddia ettiği bayiliklerin -davalı-karşı davacı ile aynı lokasyonda ve aynı hat üzerinde olmamakla birlikte- davalı-karşı davacının satışlarını menfi anlamda etkilemesinin mümkün
 olmadığının tespit edilerek asıl davadaki taleplerinin haklılığının ispatlandığını, Açıklanan tüm bu hususlar karşısında davadaki haklılıklarının ortada olmasına rağmen yerel mahkeme tarafından yargılamanın bütün süreci göz ardı edilerek eksik ve hatalı şekilde düzenlenen 28.04.2016 tarihli bilirkişi raporuna göre asıl davanın reddine karar verilmesinin kabul edilemeyeceğini, Mahkemece, aynı konuda birden çok kez bilirkişi incelemesi yaptırıldığını ve açıklanan görüşler arasında çelişki var ise çelişkili görüşlerin hükme esas alınmaması gerektiğini, başka bir bilirkişi görevlendirilerek çelişkiyi giderecek yeni bilirkişi incelemesi yaptırılması gerektiğini ( TANRIVERDİ S.197 ), yeniden bilirkişi incelemesi yaptırılması halinde eksi bilirkişi görüşünün değerlendirilip değerlendirilemeyeceğinin başka bir anlatımla eski bilirkişi görüşü doğrultusunda karar verilip verilemeyeceğinin tartışma konusu olduğunu; bir görüşe göre, yeni bilirkişi incelemesi yaptırıldığı takdirde eski bilirkişi görüşünün artık hükümsüz olduğunu ve bu görüşün hükme esas alınamayacağını, ( DERYAL S.
 
@@ -36,6 +38,8 @@ Bu hükmün amacı işletmelerin aralarında anlaşarak ticari ilişkide bulundu
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-Davacı/Karşı davalı vekilinin asıl davaya yönelik istinaf başvurusunun KISMEN KABULÜNE, İstanbul 11. Asliye Ticaret Mahkemesi'nin 2015/93 Esas - 2020/825 Karar sayılı, 03/12/2020 tarihli kararının 6100 Sayılı HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904899100)
 
 Davacı vekili dava dilekçesinde özetle; 01/12/2013 tarihinde sürücü ... ' in sevk ve idaresindeki ... plaka sayılı aracı ile ... Caddesini kullanarak ... yönüne doğru seyir halinde iken ... Sokak kavşağına geldiğinde yaya olarak seyir eden müvekkiline çarpması sonucu müvekkilinin ağır derecede yaralandığını, müvekkilinin ... Eğitim Araştırma Hastanesi ile Buca Seyfi Demirsoy Devlet Hastanesinde hastanesinde tedavi gördüğünü, kaza ile ilgili İzmir CBS'nin 2013/121705 sayılı soruşturma evrakının bulunduğunu, ...
 
@@ -62,6 +66,8 @@ Davacı vekilinin istinaf itirazlarının KABULÜ ile, İzmir 1. Asliye Ticaret 
 
 ## İstanbul BAM 9. HD 2023/755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893148300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -75,6 +81,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin isti
 
 ## İstanbul BAM 14. HD 2023/474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883155800)
+
 TL asıl alacak 35.595,21 tl işlem. faizi 460 1.779,76 'tl faizinin 5 gider vergisi. 836,03 TL masraf 1.462.019,57 tl toplam alacak hesaplandığı, ayrıca, davalı asıl borçlunun teslim aldığı çek yapraklarını davacı bankaya iade etmediğinden dolayı bankanın yükümlülüğünde bulunan limit ( çek başına 1.600,00 TL ) toplam 24.000.00 TL nin bankada açılacak hesaba depo edilmesi gerektiği, kefil ...'nun davacı alacağının tamamından sorumlu olduğu, buna mukabil davacı bankanın ise takip talebinde, davalılardan; 1.433.264,24 TL asıl alacak (taksitli ticari krediler) 39.877.41 TL işlemiş temerrüt faizi %60, 1.993.87 'TL Gider vergisi %5, 860,03 TL ihtar gideri olmak üzere davalılardan toplam 1.475.971,55 TL nakdi alacak ve 24.000.00 TL depo (gayri nakdi alacak) talebinde bulunduğu belirtilmiştir.Davalı vekili tarafından bilirkişi raporuna karşı itiraz edilmiştir. Mahkemece, 24.10.2019 tarihli ön inceleme duruşmasında bilirkişi incelemesine karar verilmiş ve duruşma 24.10.2019 tarihine ertelenmiştir. 08.01.2020 tarihli bilirkişi raporu, davacı ve davalılar vekiline elektronik tebligat yolu ile 14.01.2020 tarihinde tebliğ edilmiştir.
 Davacı vekili tarafından 21.01.2020 tarihinde bilirkişi raporuna karşı itiraz edilerek yeniden bilirkişi raporu alınması talep edilmiştir. 23.01.2020 tarihli duruşmaya davalılar vekili tarafından 22.01.2020 tarihli mazeret dilekçesi ibraz edilerek, mesleki mazeretlerinin kabulü ile duruşma gün ve saatinin uyaptan öğrenilmesi talep edilmiştir. Mahkemece 23.01.2020 tarihli celsede davalı vekilinin uyap üzerinden mazeret dilekçesi gönderdiği mazeretin belgeye dayalı olmadığı belirtildiKten sonra davacı vekilinin rapora itirazlarını uyaptan bildirdiklerine dair ifadenin zapta geçirilmesi ile birlikte davalı vekilinin mesleki mazereti konusunda olumlu olumsuz bir karar verilmeksizin HMK'nın 184 ve 186. maddeleri gereğince tahkikatın tamamlandığı açıklanarak taraf vekillerinden son sözlerinin sorulduğu belirtilmek suretiyle hüküm tesis edilmiştir.
 
@@ -86,6 +94,8 @@ Diğer taraftan, hüküm tarihinde yürürlükte bulunan ve 7251 sayılı Kanun 
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.4. maddesi uyarınca, işin esası incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2023/412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883069000)
 
 Dava, iflas yoluyla takip sonucu, kesinleşen takip nedeniyle açılan iflas davasıdır.
 
@@ -100,12 +110,16 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 13. HD 2023/409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877394700)
+
 İcra Müdürlüğü'nün ..., ... esas sayılı dosyaları celbedilerek, öncelikle kefalet sözleşmesinin geçerliliği, adi kefalet mi müteselsil kefalet mi olduğu, davacının açtığı menfi tespit ve istirdat davasında istirdadı istenen ödemenin, eldeki itirazın iptali davası ile iadesi istenen ödemeyi kapsayıp kapsamadığı hususlarının tespiti; akabinde dosyanın, davacı itirazları da karşılanmak üzere önceki bilirkişiye, yahut yeni bir bankacı bir bilirkişiye tevdii ile banka kayıtları ile dosya üzerinde, bankaca kredi borcu için yapılan tüm tahsilatlar ve ipotekli takipten elde edilen tahsilat da irdelenerek, davalının, dava konusu nakdi ödemenin yapıldığı tarih itibariyle davacıdan kefil sıfatıyla talep edebileceği alacak bulunup bulunmadığı, bulunuyor ise tutarı, buna göre davacının İstanbul ... İcra Müdürlüğü'nün ... takip tarihi itibariyle davalıdan sebepsiz zenginleşmeye dayalı iadesini talep edebileceği bir tutar bulunup bulunmadığı hususlarında mahkeme ve istinaf denetimine rapor tanzim ettirilmesi gerekirken, eksik incelemeye ve yetersiz bilirkişi raporuna dayalı sonuca gidilmesi yerinde olmamış, davacı vekilinin bu yöndeki istinaf sebepleri yerinde bulunmuştur.
 Yukarıda izah edilen gerekçelerle; davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının 6100 Sayılı HMK'nun 353/1-a6 maddesi uyarınca kaldırılmasına, dosyanın kaldırma kararı doğrultusunda ilk derece mahkemesine iadesine dair aşağıdaki şekilde karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 6. Asliye Ticaret Mahkemesi'nin 15/10/2020 tarih ve 2018/1171 Esas - 2020/595 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 3. HD 2023/389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970241700)
 
 Davalı vekili cevap dilekçesinde özetle; yetkili mahkemenin ...... Mahkemeleri olduğunu, müvekkilinin geçici iş göremezlik tazminatından sorumlu olmadığını, davacının kaza tarihi itibariyle ....... yaşında olduğunu, çalışması söz konusu olamayacağından mahrum kalınan bir kazançtan bahsedilemeyeceğini, ........ ödemelerinin hesaptan tenzil edilmesi gerektiğini, kusurun ve maluliyetin tespiti için dosyanın ATK'ya gönderilmesi gerektiğini, müterafik kusur indiriminin yapılması gerektiğini, önce alınan rapora göre geçici iş göremezlik yönünden çelişki bulunduğunu, yeniden rapor aldırılması gerektiğini, tüm bu nedenlerle davanın reddini talep etmiştir.
 
@@ -128,6 +142,8 @@ Somut olayda; bilirkişi raporu davalı ... şirketine ....... tarihinde tebliğ
 Davalı vekilinin istinaf başvurusunun kabulü ile Gaziantep 2. Asliye Ticaret Mahkemesi’nin 02/06/2021 tarih ve 2021/261 E., 2021/387 K. sayılı kararının HMK'nın 355 ve 353/1-a,6. maddesi gereğince KALDIRILMASINA.
 
 ## İstanbul BAM 13. HD 2023/384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872094500)
 
 Dava, genel kredi sözleşmesi ve ticari kredi kartı sözleşmesinden kaynaklı alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptaline ilişkindir.
 
@@ -155,6 +171,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Ankara BAM 27. HD 2023/139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867899000)
+
 Davacı vekili; müvekkili şirketin davalı şirket ile 13/04/2016 tarihinde KDV dahil 540.000,00 TL götürü bedel üzerinden "Zemin Kat Toplantı ve Balo Salonu Sabit Mobilya ve Duvar Kaplaması Lambri Ahşap Dekorasyon" işlerinin malzeme ve işçilik dahil yapılması için anahtar teslimi sözleşme imzaladığını, sözleşmede yapılacak olan imalatlar ve sözleşme bedelinin belirlendiğini, davalı iş sahibinin, sübjektif estetik yaklaşımı doğrultusunda, sözleşme konusu projenin tasarım ve uygulama nitelikleriyle ilgili olarak bir takım yapısal değişiklikler talep ettiğini, yüklenici müvekkilinin, sözleşme ve proje dışı işbu istekleri yerine getirerek eksiksiz ve ayıpsız olarak teslim ettiğini, sözleşmenin 12. maddesinde davalının sözleşmede yer almayıp, sonradan talep ettiği işler için nasıl bir yol izleneceğinin düzenlendiğini, sözleşmedeki işbu değişikliklerin maddi karşılığının müvekkiline ödenmemesinin, davalı şirketin haksız şekilde zenginleşmesine neden olacağını, müvekkili şirketin işi karşı tarafın taleplerine uygun olarak yerine getirerek teslim etmesine rağmen davalı tarafın sözleşme farkını ödemediğini, davalı tarafça müvekkili şirkete ödeme yapılmaması ve söz konusu ek imalatların
 sözleşme kapsamında olduğu beyanı nedeniyle müvekkili şirket tarafından yapılan imalatların ve sözleşmedeki değişikliklerin tespiti için Ankara 9.
 
@@ -164,6 +182,8 @@ Mahkemece taraf iddia, beyan ve delilleri ve alının bilirkişi raporuna karş�
 bulunulamayacağı kabulü ile hüküm kurulması doğru olmamıştır.
 
 ## Ankara BAM 26. HD 2023/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882230500)
 
 Davacı, dava dilekçesinde 11.04.2012 tarihinde yolcu olarak bulunduğu davalılardan ... Sigorta Aracılık İşlemlerine Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı, ...’a ait ...’ın sevk ve idaresindeki ... plakalı araca ...’e ait ...’in sevk ve idaresindeki ... Şti 'ne kasko sigorta poliçesi, ...’a zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın çarpması sonucu sağ kolunda pekçok kırık oluştuğunu, halen 11 adet vida bulunduğunu, kaza tarihinde özel bir şirkette hizmet sözleşmesi ile çalışırken 18.09.2020 tarihinde işten ayrıldığını, davalı ... hakkındaki Ankara 4.
 
@@ -183,6 +203,8 @@ Maddesine göre yaptığı taraf değişikliği talebinin kabul edilerek adı ge
 Hükme esas alınan genel cerrahi ve adli tıp uzmanı bilirkişiden alınan 23.11.2018 tarihli kök ve 02.05.2019 tarihli ek bilirkişi raporunda davacının Ankara Özel Turgut Özal Üniversitesi Araştırma Uygulama Hastanesinde sekiz gün, Özel Sıla Fizik Tedavi Merkezinde otuzyedi gün tedavi olduğu, bu sürelere ilişkin refakatçi giderinin 1.053,00-TL, ulaşım giderinin 7.668,00-TL, ameliyat sonrası pansuman, ilaç farkı, katkı payı ve diğer malzemeler nedeniyle SGK’ca karşılanmayan tedavi giderinin 4.840,00-TL olduğu belirlenmiş ise de davacı vekili anılan raporlara itiraz ederek Genelkurmay Başkanlığı Türk Silahlı Kuvvetleri Rehabilitasyon Merkezinde gördüğü 28 günlük fizik tedavi süresince yapılan giderlerinin hesaplanmadığını bu konuda ek rapor alınmasını talep etmiş olmasına rağmen davacının bu yöndeki itirazlarının değerlendirilmediği anlaşılmaktadır. Bu durumda mahkemece davacının Genelkurmay Başkanlığı Türk Silahlı Kuvvetleri Rehabilitasyon Merkezinde gördüğü 28 günlük fizik tedavi süresince yaptığı giderler yönünden ek rapor alınarak sonucuna göre karar verilmesi gerekirken, eksik incelemeye dayalı yazılı olduğu gibi hüküm tesisi doğru görülmemiştir.
 
 ## Gaziantep BAM 3. HD 2023/134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949365600)
 
 Davacı vekili dava dilekçesinde özetle; .... günü davalı tarafından ZMSS İle sigortalanmış .... plaka sayılı aracın çarpması sonucu yaya olan davacının ağır yaralandığını, sigorta şirketine ..... tarihinde başvuru yapıldığını ancak cevap alınamadığını, bu nedenle sürekli iş gücü kaybı tazminatının şimdilik ..... TL'lik maddi zararın temerrüte düşüldüğü tarihten itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline, yargılama giderleri ve vekalet ücreti ve yargılama giderinin karşı tarafa yükletilmesine karar verilmesini talep etmiş, yargılama aşamasında talebini .....
 
@@ -207,6 +229,8 @@ Davaya konu kazanın oluşumunda, mahkemece yapılan keşiften sonra ibraz edile
 İncelenen kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından taraf vekillerinin istinaf başvurusunun HMK'nın 353/1-b,1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2023/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864304200)
 
 Davacı taraf ticari kayıt ve defterleri ile dosyaya sunulan tüm belgelerle birlikte bilirkişi heyeti tarafından inceleme yapılmış, bilirkişi raporunda; teknik değerlendirme yönünden dosyaya sunulan 08/08/2016 tarihli taşeron sözleşmesi kapsamında davacı taşeron tarafından yapılan imalatlara ilişkin dosya kapsamında ara hakediş ve 13 nolu kesin hakediş raporları sunulduğu, incelenmesi sonucunda taşeron tarafından yapılan işe ilişkin bilgilerin tablolar halinde düzenlendiği, taşeron tarafından toplam KDV hariç 818.040,00-TL tutarında imalat yapıldığı, KDV ilavesi, resmi kesintiler diğer kesintiler, %5 teminat kesintileri sonrası yükleniciye ödenecek tutarın 848.910,67-TL olduğu, sözleşmenin 6.
 

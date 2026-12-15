@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2017/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294662300)
+
 Davacı 15.01.2013 tarihli dava dilekçesinde 1964 tarihinden beri avukatlık yaptığını Belde-Pet:3 adı ile Samsun'da 25 yıl süreyle akaryakıt istasyonu kurup çalıştırmış olan müvekkillerinin her türlü idari, hukuki, adli ve icrai işlerini bu süre boyunca devamlı takip ettiğini, yirmiye yakın davalarını ilmi müktesebatıyla takip edip kazandığı halde tamamen kötü niyetle müvekkillerinin vekaletten haksız azlettiklerini, açmış olduğu avukatlık ücret alacağının tazmini davasında; mahalli mahkemenin haksız azli gerekçe göstermeden haklı saymak suretiyle haketmiş olduğu gerçek avukatlık ücretini bilirkişi raporuna rağmen kabul etmemesi, sebebiyle uğradığı maddi ve manevi zararını talep ettiğini; bu bağlamda Samsun 1.Asliye Hukuk Mahkemesinin (bundan sonra “mahkeme” olarak anılacaktır.) 2007/209 esasına kayıtlı dava ile haksız azil nedeniyle avukatlık ücretini tahsil edebilmek için dava ettiğini, her birisi resmi kayıtlara geçmiş olan belgelerini yaptığı hukuki hizmetlerle ilgili delillerini sunduğunu, mahkemenin aslı inkar ve tevil edilemeyecek şekilde muhkem olan azlin haksız olması halinde tarafına ödenmesi gereken avukatlık ücretini ve mahkeme masraflarını avukat bilirkişiye
 incelettirdiğini, bu bilirkişinin 10/4/2008 tarihli Avukatlık Asgari Ücret Tarifesine göre hesap yaparak mahkemeye rapor vereceği yerde, Anayasanın 9. maddesini ihlal ederek mahkemeye hukuki görüşler serdettiğini mahkemenin ise bu anayasal ihlale rıza gösterdiğini bir hakimin tümü ile hukuk alanına inhisar eden bir konuda avukattan görüş almasının hakimlik yetki ve sorumluluğunu tartışılır hale getirdiğini Yargıtay'ın birçok dairesinin bu tür sapmalar halinde verdiği sayısız içtihatlarında da hakimin hukuk alanına giren hususlarda bilirkişi raporu alarak hüküm kurması yolundaki kararlarını temelden bozduğunu, bunun için yetkisini kötüye kullanan bilirkişi hakkında savcılığa suç duyurusunda bulunduğunu, mahkemeye de avukat bilirkişiden rapor alınamayacağını beyan ettiğini, buna rağmen mahkeme borçlu çıkararak 17/3/2009 tarih 2007/209 esas ve 2009/106 sayılı kararı verdiğini, içtihatlara temelden aykırı olan bu kararı temyiz ettiğini Yargıtay 13.
 
@@ -49,6 +51,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile Yargıtay 13. Hukuk D
 
 ## Yargıtay HGK 2015/1047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112898600)
+
 Mahkemece, şirketin davası ile kooperatifin birleştirilen 2003/1294 esas sayılı davalarının reddine; Kooperatifin birleşen 2003/1470 esas sayılı davasın da ise davalı S.. G..'e yönelik davanın husumet yönünden reddine, davalı şirket hakkında kabulüne ve 29.000,00 TL'nin şirketten tahsiline karar verilmiş ve verilen karar, taraf vekillerince temyiz edilmiştir.
 
 …
@@ -64,6 +68,8 @@ Durum bu olunca; hâkim hükme yeterli görmediği rapor ya da raporlar karşıs
 SONUÇ:Davacı-karşı davalı yüklenici şirket vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2023/4247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904456400)
 
 Davalılar vekili cevap dilekçesinde özetle; kamulaştırmaya konu parselin ticari alan olarak tanımlı olduğunu, taşınmazın değer kaybına maruz kaldığını, usul ve kanuna aykırı davanın reddi ile davacı tarafından yatırılacak kamulaştırma bedeline faiz işletilmesini talep etmiştir.
 
@@ -81,6 +87,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usu
 
 ## Yargıtay 9. HD 2022/15212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868422200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı Kuruma bağlı 2193 nolu Bağlıca Sarıgöl Tarım Kredi Kooperatifinde personel olarak çalışmakta iken 31.05.2019 tarihinde emekli olduğunu, davacının hak ettiği kıdem tazminatı, ihbar tazminatı ve yıllık izin ücreti alacaklarının %10'luk kısımlarının davalı tarafça ödendiğini, bakiye 211.113,90 TL'nin ödenmesi için davalı Kuruma başvuruda bulunulduğunu ancak davalı Kurum tarafından ödeme yapılmadığını, alacak miktarları konusunda taraflar arasında uyuşmazlık bulunmadığını ileri sürerek bakiye kıdem tazminatı, ihbar tazminatı ve yıllık izin ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -97,6 +105,8 @@ tarım kredileri konusunda uzman bilirkişiye tevdi edilmesi gerektiği ve düze
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 22. HD 2019/11244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514440700)
 
 Davacı, iş sözleşmesinin haklı bir sebep olmadan davalı işveren tarafından feshedildiğini, beyan ederek kıdem ve ihbar tazminatı ile birlikte bir kısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir …
 
@@ -116,6 +126,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 18. CD 2019/5310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509154300)
+
 CMK'nın 64/6. madde ve fıkrası hükmüne göre bilirkişiler "Görevimi adalete bağlı kalarak, bilim ve fenne uygun olarak, tarafsızlıkla yerine getireceğime namusum ve vicdanım üzerine yemin ederim." şeklinde yemin ederler. Bu madde ve bilirkişilik ile ilgili CMK'da yer alan düzenlemelere göre bilirkişinin tarafsız olması ilkesi benimsenmiştir.
 
 Yukarıdaki açıklamalara göre, inceleme konusu dosyada yapı ruhsatında fenni mesul olarak imzası olan ...'ın bilirkişi olarak atandığı, bu şahsın fenni mesul olması nedeniyle 3194 sayılı İmar Kanunu'nun 28/2. maddesi uyarınca sorumluluğunun bulunduğu, bu nedenle tarafsızlık ilkesine aykırı olarak bu şahsın bilirkişi sıfatıyla düzenlediği rapor hükme esas alınıp karar verilmesi hukuka aykırıdır.
@@ -125,6 +137,8 @@ Yukarıdaki açıklamalara göre, inceleme konusu dosyada yapı ruhsatında fenn
 İmar kirliliğine neden olma suçundan sanıklar hakkında, Edremit 3. Asliye Ceza Mahkemesinin 02/06/2016 tarihli ve 2014/72 esas, 2016/767 sayılı kararının, CMK'nın 309/4-b maddesi uyarınca, aleyhe sonuç doğurmamak ve yeniden yargılama yapılmamak üzere BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/11041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454999300)
 
 Davacı, davacı ... adına kayıtlı ... İli, ...İlçesi, ... Cami Mahallesi, ... mevkinde bulunan 509 Ada,13 parsel sayılı taşınmazın tapu kaydında vakıf şerhinin bulunduğunu, vakıf şerhinin kaldırılması için davalı idareye ihtirazı kayıtla taviz bedeli olarak 26.936,00 TL ödendiğini, yolsuz olarak tescil edilen vakıf şerhi nedeniyle davalı idareye ödenen taviz bedelinin haksız ve yersiz olduğunu ileri sürerek , 26.936,00 TL nin ödeme tarihi olan 14.01.2008 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini istemiştir.
 
@@ -148,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 14. HD 2018/5119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432817200)
+
 Davacı vekili Kadastro Müdürlüğü tarafından davalı ... Köyünde kadastro çalışması yapıldığını, bu çalışmalar sırasında yüzölçümü 329 Ha. 4655 m2 ve 06 dm2 olan 110 ada 7 parsel sayılı taşınmazın tamamının ...
 
 …
@@ -170,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz itirazlarının kab
 
 ## Yargıtay 22. HD 2017/9635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329667200)
+
 Davacı vekili, müvekkili işçinin fazla çalışma ile ulusal bayram ve genel tatil ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -185,6 +203,8 @@ Somut uyuşmazlıkta, mahkemece hükme esas alınan bilirkişi raporu, ... taraf
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 9. HD 2017/1980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/317854600)
 
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
@@ -207,6 +227,8 @@ Temyiz olunan kararın yukarda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 9. HD 2016/19516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274083100)
+
 Davacı, iş sözleşmesinin haksız olarak feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile fazla çalışma ücreti, genel tatil ücreti, hafta tatili ücreti, yıllık ücretli izin ve asgari geçim indirimi alacaklarının tahsilini talep etmiştir.
 
 …
@@ -224,6 +246,8 @@ Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2016/13475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223221500)
+
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -238,6 +262,8 @@ Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2016/13474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223222500)
+
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -251,6 +277,8 @@ Bilirkişi raporunda hesaplanan fazla mesai ücreti, bayram ve genel tatil ücre
 Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 7. HD 2016/10211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232495300)
 
 Davacı, davalı kurum nezdinde alt işveren işçisi olarak çalıştığını, aradaki hizmet alım ilişkisinin muvazaalı olduğunu, iş akdinin haklı neden olmadan feshedildiğinden bahisle kıdem ve ihbar tazminatı ile bazı işçilik alacaklarının tahsilini talep etmiştir.
 
@@ -268,6 +296,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 18. CD 2016/9789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220854900)
+
 Dosyada bulunan bilirkişi raporu incelendiğinde; dosyaya atanan bilirkişilerin tarafsızlığının sağlanması açısından, davaya katılma hakkı olan ya da çevresel kirliliği denetleme yetkisi bulunan kurumlarda çalışıp çalışmadığına dikkat edilmesi gerekirken; bilirkişi davaya katılma hakkı olan ya da çevresel kirliliği denetleme yetkisi bulunan kurumdan seçilen tek kişidir.
 
 …
@@ -275,6 +305,8 @@ Dosyada bulunan bilirkişi raporu incelendiğinde; dosyaya atanan bilirkişileri
 O Yer Cumhuriyet Savcısı'nın temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki düşünceye aykırı HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 9. HD 2016/9171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/188751600)
 
 Davalı savunması, savunmaya ilişkin detaylar açıklanmadan “ davalı davanın yerinde olmadığını belirterek reddini istemiştir” şeklinde belirtilmiştir.
 
@@ -288,11 +320,15 @@ Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 8. CD 2016/4135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175779800)
+
 Keşifte dinlenen tanıklar ... ve ... ile yine tanık olarak dinlenen ... ve mahalli bilirkişi ...' nin beyanları arasında çelişki olduğu, mahalli bilirkişinin tarafsız olmadığı yönündeki iddiada da dikkate alındığında, yeniden keşif yapılıp, sanıkların katılanların arazisine tecavüzlerinin bulunup bulunmadığı, tarafsız yerel bilirkişilerden de sorulup kesin biçimde saptandıktan sonra sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik araştırma ile yazılı şekilde karar verilmesi, …
 
 Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay 9. HD 2015/12892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155430400)
 
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 

@@ -42,6 +42,8 @@ Kooperatif ile yüklenici firma arasında 30.01.2016 tarihli sözleşme ile proj
 
 ## İstanbul BAM 45. HD 2025/725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160396600)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece ''...Davalı ... Kooperatifi Birliği hakkında dava açılmış ise de dava konusu bağımsız bölüm diğer davalı kooperatife devredildiğinden bu davalı yönünden davanın husumetten reddine karar vermek gerekmiştir Davalı ...
 
 …
@@ -58,6 +60,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı ... vekilinin i
 
 ## Ankara BAM 27. HD 2025/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150502900)
+
 İlk derece mahkemesince:
 Asıl ve birleşen dosyadaki davaların, eser sözleşmesinden kaynaklanan alacağın tahsili talebine ilişkin olduğu, taraflar arasında 25/02/1990 tarihli sözleşme imzalandığı, sözleşmenin konusunun kooperatife ait ... parseller üzerinde yaptırılacak 152 villa ve 22 daire çok katlı inşaatın 1.350.000,00 TL birinci keşif bedeli ile konut inşaatları yine parsellerin alt yapı ve çevre tanzimi inşaatlarının bu sözleşme ve eklerindeki şartlara uygun olarak yüklenici tarafından yapılması olduğu, taraflar arasında ayrıca tarihsiz "alt yapı sözleşmesi" ve ayrıca "yeni fiyat tespit tutanağı"nın imzalandığı, asıl davada davacı yüklenicinin 21/07/2014 tarihli hakkediş ve aynı tarihli 1.417.030,78 TL'lik faturadan kaynaklanan 309.116,46 TL hakediş alacağının ve sözleşmenin 17. maddesi gereğince gecikme cezasının ve faizinin tahsili için dava açtığı, birleşen davada ise iş sahibi kooperatif tarafından yüklenici aleyhine gizli, ayıplı ve kusurlu işlerin bedeli için alacak davası açtığı, mahkemece dosyanın mali müşavir ve inşaat bilirkişisinden oluşan bilirkişi kuruluna tevdi edilerek bilirkişilerden 19/09/2018 tarihli rapor ve itiraz üzerine 08/03/2019 tarihli ek raporun alındığı, birleşen dava
 yönünden ön inceleme yapıldıktan sonra birleşen dava yönünden rapor düzenlenmesi için dosyanın bilirkişi kuruluna tevdi edilerek 15/07/2019 tarihli 2. ek raporun alındığı, Etimesgut Belediyesi'nden iskan ruhsatlarının celp edildiği ve bilirkişi heyetine nitelikli hesap uzmanı bilirkişi eklenmek sureti ile bilirkişi kurulundan 02/04/2020 tarihli raporun alındığı, yapılan yargılama sonucunda asıl davanın eser sözleşmesinden kaynaklanan ve yüklenici tarafından açılan hakediş alacağının tahsili talebine ilişkin olduğu, taraflar arasında imzalanan sözleşmelerin, 21/07/2014 tarihli geçici kabul tutanağı, hakediş, davacı tarafça düzenlenen fatura, tarafların ticari defterleri ve bilirkişi raporuna göre davacı yüklenicinin, 309.116,46 TL hakediş alacağının bulunduğu, bu alacağın ödenmesinde eser sözleşmeleri gereğince davalı iş sahibinin sorumlu olduğu kanaatine varılmakla, asıl davada davacının davasının kabulüne, 24/10/2017 tarih, 32441 yevmiye numaralı ihtarnamenin tebliğ tarihi ile verilen süre dikkate alınarak 03/11/2017 temerrüt tarihinden itibaren asıl alacağın avans faizi ile tahsiline karar verildiği, taraflar arasında imzalanan 25/02/1999 tarihli sözleşmenin 17. maddesinde,
@@ -69,6 +73,8 @@ gönderilerek ortaklardan 30/06/2015 tarihinde kadar bildirilen hatalı, eksik i
 Ankara 2. Asliye Ticaret Mahkemesinin 07.12.2022 gün ve 2022/601 Esas 2022/834 Karar sayılı kararının HMK'nın 353/1-a.4-6 maddeleri gereğince kaldırılmasına …
 
 ## Kayseri BAM 4. HD 2025/517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140551300)
 
 Davalı ...Vakfı vekili, cevap dilekçesinde, özetle; diğer davalı... Şirketi ile müvekkili vakfa ait arazilere ilgili kat karşılığı inşaat sözleşmesi yapıldığını,...
 
@@ -96,6 +102,8 @@ Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcıl�
 
 ## İstanbul BAM 53. HD 2025/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154277200)
+
 Kaldırma kararına istinaden ilk derece mahkemesince yapılan yargılama sonucunda; iddia, savunma, bilirkişi raporu ve tüm dosya kapsamı birlikte değerlendirilerek davanın kabulüne, itirazın iptaline ve %40 oranında icra inkâr tazminatına hükmedilmiştir.Davalılar vekili istinaf dilekçesinde, hükme esas alınan 16.07.2023 tarihli kök bilirkişi raporunun somut olgularla bağdaşmayan varsayımlara dayalı, gerekçesiz ve eksik olduğu; davacının yalnızca 8 katta iş yaptığı sabitken, 48 dairelik iş yapmış gibi değerlendirilmesinin hatalı olduğu, dava dışı müteahhitlerce tamamlanan işlerin dikkate alınmadığı, teslimin gerçekleşmediği ve ayıba karşı tekeffül hükümlerine göre ispat yükünün davacıya ait olduğu halde bu ilkenin uygulanmadığı, 16.11.2023 tarihli ek raporun mahkemece bilirkişilere verilen görev kapsamına uygun şekilde düzenlenmeyip taraf itirazlarına yanıt içermediği, daha önceki raporun tekrarından ibaret olduğu ve böylelikle mahkeme kararının teknik değerlendirme yönünden dayanaksız kaldığı, yüklenicinin işi terk etmesi sonrası başka müteahhitlerin devreye girmesi nedeniyle mahallinde yapılacak keşif ile işin kapsamı ve fiziki ilerleme oranının sağlıklı biçimde belirlenemeyeceği,
 müvekkil kooperatifin 750.000 TL ödeme yaptığı ve bu ödemenin resmi kayıtlara geçtiği, takibe dayanak faturanın sonradan sunulduğu ve müvekkilin hakediş onayı olmaksızın düzenlendiği, fatura içeriği işler ile sözleşme hükümlerinin örtüşmediği, davacının iddiasının yalnızca kendi ticari kayıtlarına dayandığı ve bu kayıtların fatura alacağını ispata yeterli sayılamayacağı, Yargıtay içtihatlarında da kabul edildiği üzere itiraza uğrayan faturalar için işin yapılıp yapılmadığının araştırılması gerektiği ileri sürülerek, eksik ve hatalı bilirkişi raporlarına dayanılarak verilen ilk derece mahkemesi kararının kaldırılması ve davanın reddine karar verilmesi talep edilmiştir.Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
 
@@ -104,6 +112,8 @@ müvekkil kooperatifin 750.000 TL ödeme yaptığı ve bu ödemenin resmi kayıt
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İSTANBUL 21. ASLİYE TİCARET MAHKEMESİ'nin 29/01/2024 tarih, 2023/119 Esas, 2024/54 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 6. HD 2025/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131404300)
 
 DAVALI ... VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Bağımsız bölümün muvazaalı olarak alınmadığını, bedeli karşılığında satın alındığını, müvekkilinin babasına ait bağımsız bölümün ihtilaflı olduğunu bilmediğini, devir işleminin resmi şekilde yapıldığını, tapu siciline güvenerek işlemin gerçekleştirildiğini, müvekkili iyi niyetli olduğunu, davacının taahhüdünü yerine getirmediğini beyan ederek davanın reddini savunmuştur.
 
@@ -120,6 +130,8 @@ Noterliği'nin 17/05/1994 tarihli, ... yevmiye nolu düzenleme şeklinde kat kar
 27.975,00-TL'nin dava tarihindeki güncel değerinin 68.407,08-TL olduğu, ödenen bedelin 31/03/2010 tarihindeki güncel değerinin 45.991,60-TL olacağı, bir üyenin eksik ödeme yapıp yapmadığının ödemelerini düzenli yapan bir üyenin tespiti ile kıyası sonucu belirleneceği, bu evrakların ibrazının gerektiği, tapu kaydının ... adına kayıtlı bulunduğu ancak kooperatif üyesinin ... olduğu, birikmiş 35.000,00-TL borcun ödenmesi için ...'ye 04/07/2013 tarihli ihtarnamenin gönderildiği, kooperatif üyeliğinden ihracın yasalara uygun olduğu, davacı tarafın belge ve kayıtlarını ibraz etmesi halinde ...'nin, dolayısıyla ... ...'nın borcu olup olmadığının anlaşılabileceğinin bildirildiği, …
 
 ## Ankara BAM 21. HD 2025/238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132841800)
 
 Davacı; kooperatifin, ... ... Bankası A.Ş'nin Ankara'da bulunan...
 
@@ -141,6 +153,8 @@ Mahkemece, bilirkişi rapor ve ek raporu doğrultusunda, tarafların % 50 oranı
 Yine aynı şubeden 15/09/2009 tarihli - 6.000-TL tutarlı - ...'a, kooperatif hesaplarından gönderilen EFT işlemi yönünden ise, bu işlemin kooperatif amaç ve yararına yapıldığı hususunun ispat edilememiş olması dikkate alındığında; mahkemece benimsenen ve dosya kapsamında kesinleştiği az yukarıda değerlendirilen davalı bankanın % 50 kusur oranı nispetinde hesaplanan (6.000-TL/2) 3.000-TL'nin, davalı bankadan tahsili gerektiğinin kabulü gerekir. Bu hususa ilişkin davalı banka istinafı bu nedenle yerinde olmayıp reddi gerekir.
 
 ## Ankara BAM 21. HD 2025/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126494600)
 
 Davalı; açılan davayı kabul etmediklerini, 22/02/2016 tarihinde, şirketin ortağı ve aynı zamanda müdürü olup dava dışı ... ile birlikte hisselerini, şirketin şu andaki hissedarları ... ve ...'a devrederek şirketten ayrıldıklarını, şirket müdürlüğü yaptığı dönem içerisinde ticari ilişkilere istinaden tüm fatura belge ve bilgilerin ticari defter ve kayıtlarına işlendiğini, bilgisi dışında şirketin ticari defterlerine işlenmemiş bir fatura, makbuz v.s. alacak borç görünmekte ise, tüm fatura, makbuz, belge ve kayıtların örneğinin kendisinde bulunup davacı şirkete şirket kayıtlarına işlenmek üzere sunulduğunu, buna rağmen şirket kayıtlarına işlenmemiş ise kusurun şirkete ait olduğunu, ödeme belgelerinin birer örneğinin mahkemeye ayrıca sunulacağını belirterek davanın reddini istemiştir.
 
@@ -190,6 +204,8 @@ Sözleşmeden kaynaklanan bir talep ancak sözleşmenin taraflarınca karşılı
 Hukuk Dairesinin 10/04/2023 tarihli, 2023/1298 Esas 2023/1013 Karar sayılı Bölge Adliye Mahkemeleri Kararları Arasındaki uyuşmazlığın Giderilmesi İstemine Dair ilamı) Bu durumda somut dava dosyasında, arsa sahibinin ve yüklenicinin her ikisinin de kooperatif olduğu nazara alındığında, davada görevli mahkeme Asliye Ticaret Mahkemeleridir. Mahkemece işin esasına girilerek taraf delilleri toplanıp değerlendirildikten sonra oluşacak sonuca göre karar verilmesi gerekirken yanlış değerlendirme ile yazılı şekilde davanın görevsizlik nedeni ile usulden reddine karar verilmiş olması usul ve yasaya aykırıdır.
 
 ## İstanbul BAM 7. HD 2024/1647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070928900)
 
 Dava, iş yeri satış sözleşmesinden (yüklenicinin temlikinden) kaynaklanan tapu iptali ve tescil istemine ilişkindir.
 

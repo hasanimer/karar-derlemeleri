@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/14105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103451700)
+
 Mahkemece, asıl davanın kısmen kabulü ile 17.231.69.TL' nın 22.08.2007 tarihinden itibaren işleyecek aylık %10 faizi ile birlikte davalıdan tahsiline, birleşen davaların ayrı ayrı reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
 
 …
@@ -34,6 +36,8 @@ Davacının birleşen davalar yönündeki temyiz itirazlarının incelenmesine g
 SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının temyiz itirazlarının reddine, 2. ve 3. bent gereğince hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/2850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112787600)
 
 Davacı vekili, müvekkilinin davalı kooperatifin uzun süredir ortağı olduğunu, 28 no'lu bağımsız bölümü teslim aldığını, hakkında sorumluluk davası açıldığını, dava sonunda bir kısım bedelin tazminine karar verildiğini, davalı kooperatifin ortaklarına konutların tescilini yaptığını, ancak müvekkilinin konutunun bu tescilin dışında tutulduğunu, davalı kooperatif genel kurulunda davacının konutunun müvekkiline verilmemesine ilişkin karar verildiğini, bu durumun eşitlik ilkesine aykırı olduğunu, davacının kooperatife aidat veya başka ad altında herhangi bir borcu bulunmadığını, müvekkilinin halen kooperatif üyesi olduğunu ileri sürerek, Kooperatifler Yasası'nın 23. maddesi gereği kendisine kur'a ile isabet eden 28 no'lu bağımsız bölümün davacıya aidiyetinin tespiti ile adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -50,6 +54,8 @@ Davacı hakkında yönetici sıfatı nedeniyle kooperatifi zarara uğrattığı 
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/2271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452293300)
 
 Davacı vekili, davalı kooperatif üyesi olan müvekkilinin ... numaralı taşınmazını 1999 yılında sattığını ancak ortaklık hisse devrini gerçekleştirmediğini, aidatlarını ödediğini, kooperatifin, yapı kooperatifi olma sıfatını koruduğunu ileri sürerek, müvekkili hakkında verilen ihraç kararının iptaline ve kooperatif ortaklığının devamına karar verilmesini talep ve dava etmiştir.
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 13. HD 2011/5428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762125700)
+
 Davacı, davalı ... ile yarı yarıya ortak olmak üzere diğer davalıya ait... Konut Yapı Kooperatifindeki hissesini satın aldıklarını ancak hisseli devir kabul edilmediğinden davalı ... adına devir yapıldığını, bilahare davalı ...’den hisseyi devraldığını ancak kooperatifin hissesine karşılık gösterilen taşınmazı vermediği, hakkının olmadığının söylendiğini ileri sürerek, yaptığı ödemelerin tahsilini talep etmiştir.
 
 Davalılar davanın reddini dilemişlerdir.
@@ -87,6 +95,8 @@ SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/5149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021132500)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, 17.10.2003 tarihinde kooperatif tarafından kendisine tahsis edilen konutu ... isimli kişiye devrettiğini, kooperatif ile fiilen bağının kalmadığını, buna rağmen aidatların kendisinden talep edildiğini, 2006 yılı sonuna kadar aidatları ödemek zorunda kaldığını, 27.07.2005 tarihli ihtarla istifa talebini kooperatife bildirdiğini, buna rağmen tekrar aidat talep edildiğini ileri sürerek, kooperatif ortaklığının 27.07.2005 tarihli ihtarnamenin tebliğ tarihinden itibaren sona erdiğinin, 2006 yılı sonrası aidat borcu ve gecikme cezasının olmadığının tespitini, ödenen 3.810 YTL'nın istirdadını talep ve dava etmiştir.
 
 Davalı vekili, davacının kooperatif tarafından kendisine tahsis edilen konutu 3.kişiye devrettiğini, ortaklık hakkını devretmediğini, halen ortak olduğunu, aidat yükümlülüğü bulunduğunu savunarak, davanın reddini istemiştir.
@@ -99,6 +109,8 @@ karşılığı olarak istenilen giderlerin konut malikinden istenebileceği, kon
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerden dolayı davalı vekilinin diğer karar düzeltme istemlerinin HUMK’nun 442. maddesi gereğince REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin karar düzeltme itirazının kabulü ile Dairemizin 27.10.2010 günlü, 2009/2708 E.-2010/10924 Karar sayılı ilamı ile verilen bozma kararının kaldırılarak mahkemece verilen kararın açıklanan değişik gerekçeyle BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/9284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029551000)
 
 Davacı vekili, davalı kooperatif ile davacı arasında 04.04.2001 tarihli protokol imzalandığını, bu protokol ile A blok sağ köşede sağlık ocağı ve büyük yola cepheli zemin kat dükkan için kuraya tabi olmaksızın davacının tercihli olarak üye yapıldığını, bu amaçla davacı tarafından 33.000 Alman markı peşin ödeme yapıldığını, ancak davalı kooperatifin müvekkiline vermeyi taahhüt ettiği taşınmaza ilişkin üçüncü kişilere satış kararı aldığını ileri sürerek, anılan kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -113,6 +125,8 @@ Davacının yapmış olduğu açıklamalardan davanın yönetim kurulunun 21.03.
 SONUÇ: Yukarıda açıklanan nedenlerle davacının tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2010/5547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021143200)
 
 Davacı vekili, diğer ortaklara verildiği halde kura sonucu teslim edilen dairenin tapusunun davalı tarafından müvekkiline verilmediğini ileri sürerek, müvekkiline tahsis edilen dairenin davalı adına olan tapu kaydının iptali ile müvekkili adına tescilini talep ve dava etmiştir.
 
@@ -132,6 +146,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2010/2825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013873300)
+
 Davacı vekili, müvekkili kooperatif ortağı olan davalının, kendisine tahsis edilen arsa üzerine yaptıracağı binanın projesini hazırlatıp belediyeye başvurarak inşaat iznini aldığını, daha sonra belediyece yapılan kontrollerde inşaatın projesine uygun olmadığı gerekçesiyle 08.10.2001 tarihli encümen kararı ile inşaatın durdurulup kooperatifin (5.000) YTL para cezası ödemesine karar verildiğini, müvekkilinin de 24.04.2003 tarihli genel kurul toplantısında davalının inşaatının yıkılmasına ve anılan para cezasının davalı tarafından ödenmesine karar verdiğini ileri sürerek, davalının yaptığı binanın ve istinat duvarının yıkılmasına, (5.000) YTL.'nın ödeme tarihinden itibaren yasal faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, dava konusu cezanın sadece müvekkilinden istenmesinin eşitlik ilkesineaykırı olduğunu, yıkım kararının ise ancak belediye encümenince verilebileceğini savunarak, davanın reddini istemiştir.
@@ -149,6 +165,8 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle davacı vekilinin te
 
 ## Yargıtay 15. HD 2009/5160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856414600)
+
 Bu davadan önce kooperatif tarafından açılan tapu iptâl ve tescil davasına karşı davalı ... İnşaat Tur. San. ve Tic. Ltd. Şti. tarafından açılan karşı davada yapılan inşaat bedelinden dolayı alacak talep edilmiş ve bu dava reddedilmiş, kooperatifçe açılan davada 4 adet dairenin tapusunun iptâline karar verilmekle beraber kalan 12 adet daire davadan önce üçüncü kişilere satıldığı için kooperatif tarafından ayrıca dava edilebileceğine karar verilmiştir. Eldeki davanın davalısı ... İnşaat Tur. San. ve Tic. Ltd. Şti. savunmasında sözkonusu ... 23. Asliye Hukuk Mahkemesi’nin 2000/825 E. sayısındaki davada inşaata yaptıkları imalât alacaklarının kooperatif alacaklarından mahsup edilerek davalarının reddedildiğini, bu defa 12 adet dairenin tüm bedeline hükmedilmesinin mükerrer ödemeye sebep olacağını belirtmiştir. Bu nedenle mahkemece 2000/825 E. Dosyası incelenerek şirket alacağının aynı davada mahsup nedeniyle reddedilmiş olup olmadığı gerekirse bilirkişi incelemesi yaptırılarak saptanmalı, mahsup işleminin yapıldığının anlaşılması halinde mahsup dışında oluşan kooperatif alacağına tekabül eden daire bedelinin davalı şirketten tahsiline karar verilmelidir.
 Bu husus değerlendirilmeden 12 adet dairenin tüm bedeline hükmedilmesi doğru olmamış, kararın davalı şirket yararına bozulması gerekmiştir.
 
@@ -159,6 +177,8 @@ SONUÇ: Yukarıda 1. bendde yazılı nedenlerle davalılar ... İnşaat Tur. San
 …
 
 ## Yargıtay 2. HD 2009/3640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79876100)
 
 Hakkın devredildiği tarihte Türk Medeni Kanununun 194. maddesinde yer alan aile konutu üzerindeki hakkın, diğer eşin açık rızası bulunmadıkça devredilemeyeceğine ilişkin düzenleme yürürlükte değildir. Taraflar arasında 743 sayılı Türk Kanunu Medenisi hükümlerine göre yasal mal ayrılığı rejimi hükümlerinin uygulanması gerekir. Davalı kocanın üzerine kayıtlı kooperatif üyelik hakkını üçüncü kişiye devretmesine engel yasal bir düzenleme bulunmadığı gibi üçüncü kişi adına kayıtlı taşınmaza aile konutu şerhi konulmayacağı da gözetilmeden davanın reddine karar vermek gerekirken delillerin takdirinde hataya düşülerek yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
 
@@ -192,6 +212,8 @@ Davacının asıl ve birleşen davalar yönünden İlk Derece Mahkemesi kararın
 
 ## Ankara BAM 23. HD 2026/751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204445400)
+
 Davacı vekili özetle: Davalının müvekkili kooperatifin üyesi olduğunu, kooperatif genel kurulunda alınan kararlar doğrultusunda 2017 ekim ayı dahil aidat borcu ile 2017 eylül ayı dahil faiz borcunu ikaz ve ihtarlara rağmen ödemediğini, davalı aleyhine Ankara 25.İcra Müdürlüğü'nün 2018/9275 sayılı dosyası ile icra takibine başlandığını, davalının borca ve ferilerine haksız olarak itiraz ettiğini, dava aşamasından önce arabuluculuk şartının yerine getirildiğini ancak anlaşma sağlanamadığını, her ortağın genel kurulda belirlenmiş olan ve kooperatifin amacının gerçekleşmesini sağlayacak aidatları ve gecikme bedellerini ödemekle yükümlü olduğunu, yapılan itirazın haksız ve kötü niyetli olduğunu ileri sürerek itirazın iptaline, mezkur icra takibinin işlemiş ve işleyecek olan faiz ve ferileri ile birlikte kaldığı yerden devamına, %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
 İlk derece mahkemesince "...Mahkememizce yapılan yargılama sonunda; davacı tarafından aidat alacağı ve bu alacağa ilişkin faiz talepli başlatılan Ankara 25.
@@ -218,6 +240,8 @@ Konut Yapı Kooperetifi arasında hukuki ilişki mevcut olmadığından bu daval
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 45. HD 2026/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199677600)
 
 Asliye Ticaret Mahkemesinin 2021/1120 E., sayılı dosyasının 19/01/2026 tarihli ara kararında açıkça 19372 sayılı Parselde yer alan ''... nolu bağımsız bölüm'' üzerine tedbir konulmasına karar verilmiş olup, Avcılar Tapu Müdürlüğü tarafından böyle bir bağımsız bölüm olmadığı gerekçesiyle takdiren 19372 sayılı parsel üzerinde yer alan tüm paylara şerh konulmuş olması hukuka aykırı ve hatalı olduğunu belirterek verilen ihtiyati tedbir kararının istinaf incelemesi neticesinde kaldırılmasını, 19372 parselde yer alan paylarının tümüne konulan tedbirinin kaldırılmaması halinde yalnızca davacı yanın arsa payının üzerine tedbir konulmasını ve bu hususların gereğinin yerine getirilmesi için Avcılar Tapu Müdürlüğüne müzekkere yazılmasını talep etmiştir.Dava; kooperatif üyeliğinden kaynaklanan tapu iptal tescil istemine ilişkin olup uyuşmazlık; davaya konu taşınmazın üçüncü kişilere devir ve temlikinin önlemesine yönelik verilen ihtiyati tedbir şartlarının oluşup oluşmadığı noktasındadır.6100 Sayılı HMK'nın "İstinaf yoluna başvurulabilen kararlar" başlıklı 341'inci maddesine göre, "İlk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu
 taleplerin kabulü halinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabilir.” Söz konusu maddenin gerekçesinde de değinildiği üzere, ihtiyati tedbir ve ihtiyati hacze ilişkin geçici hukukî koruma taleplerinin kabulü hâlinde itiraz imkânı bulunduğundan, önce bu yola (itiraz) başvurulması gerekli olup, ancak itiraz üzerine verilecek kararlara karşı istinaf kanun yoluna başvurulması mümkündür. Nitekim HMK'nın 389 ve devamı maddelerinde de ihtiyati tedbir konusu düzenlenmiş olup, aynı Kanun'un 394/1. maddesinde "karşı taraf dinlenmeden verilmiş olan ihtiyati tedbir kararlarına itiraz edilebilir" denilmek suretiyle, bu durumda öncelikle kararı veren mahkemeye itiraz yolu öngörülmüştür.HMK'nın 394/4.maddesinde, ihtiyati tedbir kararına karşı itiraz başlığı altında "İtiraz dilekçeyle yapılır. İtiraz eden, itiraz sebeplerini açıkça göstermek ve itirazının dayanağı olan tüm delilleri dilekçesine eklemek zorundadır.

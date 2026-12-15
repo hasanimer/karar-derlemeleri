@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2020/779 E., 2022/6477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904583600)
+
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
 avukatlık ücretine hükmedileceği şeklindeki düzenleme, hukuka ve hak arama özgürlüğüne aykırı olduğundan bu maddeye ilişkin yürütmenin durdurulması isteminin kabulüne" karar verilmiştir.
@@ -35,6 +37,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında başarılı olmasının ardından katıldığı sözlü aşamasında aldığı puan sonucuna göre, yeterlik sınavında başarısız sayılmasına ilişkin işlemin İPTALİNE;
 
 ## Danıştay 2. D. 2020/745 E., 2022/6474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896726600)
 
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
@@ -50,6 +54,8 @@ Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında b
 
 ## Danıştay 2. D. 2020/744 E., 2022/6473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905948500)
+
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
 avukatlık ücretine hükmedileceği şeklindeki düzenleme, hukuka ve hak arama özgürlüğüne aykırı olduğundan bu maddeye ilişkin yürütmenin durdurulması isteminin kabulüne" karar verilmiştir.
@@ -63,6 +69,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında başarılı olmasının ardından katıldığı sözlü aşamasında aldığı puan sonucuna göre, yeterlik sınavında başarısız sayılmasına ilişkin işlemin İPTALİNE;
 
 ## Danıştay 2. D. 2020/735 E., 2022/6466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907461900)
 
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
@@ -78,6 +86,8 @@ Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında b
 
 ## Danıştay 2. D. 2020/732 E., 2022/6463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896664600)
+
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
 avukatlık ücretine hükmedileceği şeklindeki düzenleme, hukuka ve hak arama özgürlüğüne aykırı olduğundan bu maddeye ilişkin yürütmenin durdurulması isteminin kabulüne" karar verilmiştir.
@@ -91,6 +101,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında başarılı olmasının ardından katıldığı sözlü aşamasında aldığı puan sonucuna göre, yeterlik sınavında başarısız sayılmasına ilişkin işlemin İPTALİNE;
 
 ## Danıştay 2. D. 2020/1010 E., 2022/6447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904596900)
 
 Davacı tarafından,375 sayılı KHK'inin Ek-32. maddesinde yeterlik sınavında sözlü sınav usulünün öngörülmediği, yeterlik sınavının esaslarının Başkanlıkça belirlenmesinin KHK hükmüne aykırı olduğu, yazılı ve sözlü sınavın aritmetik ortalamasının alınmasının keyfi uygulamalara sebebiyet verdiği ileri sürülmüştür.
 
@@ -110,6 +122,8 @@ Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında b
 
 ## Danıştay 2. D. 2021/14625 E., 2022/6105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890066000)
+
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
 avukatlık ücretine hükmedileceği şeklindeki düzenleme, hukuka ve hak arama özgürlüğüne aykırı olduğundan bu maddeye ilişkin yürütmenin durdurulması isteminin kabulüne" karar verilmiştir.
@@ -123,6 +137,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında başarılı olmasının ardından katıldığı sözlü aşamasında aldığı puan sonucuna göre, yeterlik sınavında başarısız sayılmasına ilişkin işlemin İPTALİNE;
 
 ## Danıştay 2. D. 2020/1845 E., 2022/6104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885334600)
 
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
@@ -138,6 +154,8 @@ Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında b
 
 ## Danıştay 2. D. 2020/1829 E., 2022/6103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889995500)
+
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
 avukatlık ücretine hükmedileceği şeklindeki düzenleme, hukuka ve hak arama özgürlüğüne aykırı olduğundan bu maddeye ilişkin yürütmenin durdurulması isteminin kabulüne" karar verilmiştir.
@@ -151,6 +169,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında başarılı olmasının ardından katıldığı sözlü aşamasında aldığı puan sonucuna göre, yeterlik sınavında başarısız sayılmasına ilişkin işlemin İPTALİNE;
 
 ## Danıştay 2. D. 2020/1828 E., 2022/6102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890060600)
 
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında

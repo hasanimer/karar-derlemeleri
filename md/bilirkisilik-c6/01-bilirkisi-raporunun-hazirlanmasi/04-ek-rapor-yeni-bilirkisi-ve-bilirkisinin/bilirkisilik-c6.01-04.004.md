@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476597000)
+
 Davacı vekili, müvekkili ile yüklenici şirket arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, sözleşmeye göre ... aylık sürede komşu parsel işlemlerinin tamamlanacağı, ... ay içerisinde inşaatın bitirileceği ve iskanın da ... ayda alınacağının öngörüldüğünü, inşaat tamamlanıncaya kadar arsa sahibine uygun bir konut sağlanacağını, ancak yüklenicinin, müvekkiline ikamet edeceği yer temin etmediği gibi inşaat yapım süresinde inşaatla ilgili hiçbir ... yapmadığını, inşaata başlanılmadığı için sözleşmenin feshedildiğinin ........2009 tarihli ihtarname ile yükleniciye bildirildiğini, ... .... Sulh Hukuk Mahkemesi'nin 2010/... D.... sayılı tespit dosyasında inşaata başlanmadığının tespit edildiğini ileri sürerek, sözleşmenin feshine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının edimini yerine getirmediğini, arsa sahibi davacıya gönderilen ........2009 tarihli ihtara rağmen arsanın teslim edilmediğini, dava konusu taşınmazla ilgili imar planının uygulanmasının bir süre durdurulduğunu, yeni imar planının yürürlüğe girmesinin ve kamulaştırma davasının sonuçlanmasının beklendiğini, arsa üzerindeki binanın boşaltılmadığını, inşaata başlanılmamasında müvekkilinin sorumluluğunun bulunmadığını savunarak, davanın reddine karar verilmesini istemiştir.
@@ -37,6 +39,8 @@ Bu ilkeler çerçevesinde somut olay değerlendirildiğinde, bilirkişi raporu v
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/7270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557865400)
 
 Davalılar ...'nun vekilleri ile diğer davalılar.......davanın reddini istemişlerdir.
 
@@ -56,11 +60,15 @@ SONUÇ: Yukarıda (I) No'lu bentte açıklanan nedenlerle hükmün yasa gereği 
 
 ## Yargıtay 15. HD 2012/2790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515949400)
+
 Bu durumda mahkemece bozmada belirtilen hususlar yararına olan taraf için usuli kazanılmış hak teşkil edeceğinden hükme esas raporu veren kuruldan hukukçu bilirkişi çıkartılıp yerine re'sen seçilecek teknik bilirkişi katılmak suretiyle oluşturulacak bilirkişi kurulundan Dairemizin 02.07.2009 tarihli karar düzeltme ilâmında belirtilen hususlarda ek rapor alınıp değerlendirmek suretiyle asıl davanın sonuçlandırılması ve birleşen dava ile ilgili olarak da HUMK'nın 74 ve 6100 Sayılı HMK'nın 26. maddesi hükmüne göre asıl alacak yönünden taleple bağlı kalınarak kısmen kabul kararı verilmesi gerekirken eksik inceleme ile ve talep aşılmak suretiyle yazılı şekilde hüküm tesisi doğru olmamış, kararın bozulması uygun bulunmuştur.
 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı-birleşen dosya davacısı yüklenicinin tüm, davacı-birleşen dosya davalısı arsa sahibinin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün arsa sahibi yararına BOZULMASINA …
 
 ## Yargıtay 18. HD 2012/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799511700)
 
 Davacı vekili dava dilekçesinde, müvekkilinin 7786 ada 2 parselde 9 nolu bağımsız bölümün maliki, davalılardan ...'nun da 1 ve 2 nolu bağımsız bölümlerin maliki olduğunu, davalıların bitişik 1 parseldeki bodrum, zemin ve 1. katı aradaki duvarları yıkarak kendi bağımsız bölümleri ile birleştirip işyeri olarak kullandıklarını belirterek projeye aykırı değişikliklerin eski hale getirilmesi ve meskenlerin işyeri olarak kullanılmasının önlenmesini istemiş, mahkemece bir kısım talepler yönünden dava konusuz kaldığından karar verilmesine yer olmadığına, projeye aykırı pencerelerin eski hale getirilmesine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 

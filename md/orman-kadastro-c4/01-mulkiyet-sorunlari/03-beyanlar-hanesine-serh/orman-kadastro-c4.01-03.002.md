@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981342800)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğu ve müvekkilinin 30.12.2011 tarihinden önceki zamandan beri taşınmazda zilyet/kullanıcı olduğunun şerh verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ B bendinde belirtilen gerekçelerle davalı Hazine vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2023/927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978161100)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun tespiti ile bu hususun tapuya şerh verilmesini talep etmiştir.
 
 …
@@ -57,6 +61,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2023/924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978091300)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun tespiti ile bu hususun tapuya şerh verilmesini talep etmiştir.
 
 …
@@ -73,6 +79,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2021/1252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720112200)
+
 Davacı ... dava dilekçesinde; Üçköy Köyü'nde Botaş Genel Müdürlüğü tarafından yapılan kamulaştırma işlemleri sırasında dava konusu 956,96 m2 yüzölçümündeki taşınmazın zilyedinin müvekkili ... olduğunun tespiti üzerine müvekkiline husumet yöneltilerek Kdz. Ereğli 3.
 
 …
@@ -85,6 +93,8 @@ Kdz. Ereğli Kadastro Mahkemesinin 02.04.2015 tarihli ve 2014/190 E., 2015/26 K.
 
 ## Yargıtay HGK 2021/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720108000)
+
 Davalı Hazine vekili asıl ve birleşen davalara sunduğu cevap dilekçelerinde; dava konusu taşınmazın 2/B bloğu kapsamı dışında olan bölümü için kadastro tutanağı tanzim edilmediğini, öncelikle 3402 sayılı Kanun'un 26. maddesine göre davanın görev nedeniyle reddi gerektiğini, bir yerin orman sınırları dışına çıkarılması için idare zorlanamayacağından davacının dava açmakta hukukî yararı bulunmadığını belirterek davanın reddini savunmuştur.
 
 …
@@ -96,6 +106,8 @@ Tapu ve Kadastro Genel Müdürlüğü Kadastro Dairesi Başkanlığının "Hisse
 Davalı Hazine vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2020/91 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602218600)
 
 Davacı ... İdaresi vekili 04.07.2013 tarihli dava dilekçesinde; çekişme konusu Amasya ili Merkez ilçesi Bulduklu köyü Çağbağları mevkiinde kain 105 Ada 112 parsel (eski 579 parsel), 105 Ada 113 parsel (eski 580 parsel), 105 Ada 115 parsel (eski 581 parsel) 105 Ada 116 parsel (eski 582 parsel) 105 Ada 117 parsel (eski 583 parsel).
 
@@ -112,6 +124,8 @@ Yukarıda da ifade edildiği üzere, Anayasa'nın 169. maddesinin koruyucu hükm
 Davacı ... İdaresi vekili ve davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421417500)
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
 
@@ -131,6 +145,8 @@ SONUÇ: Davacı ... Ltd. Şti vekilinin temyiz itirazlarının kabulü ile diren
 
 ## Yargıtay HGK 2015/1543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115264800)
+
 Mahkemece, davacı Hazinenin açmış olduğu davada, çekişmeli taşınmazın davalıların kullanımında olmadığı kabul edilmek sureti ile davanın kabulüne karar verilmiş ise de; hüküm tarihinden önce, 26.04.2012 tarihli 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9/2. maddesi ile Hazine tarafından kişiler aleyhine açılan davaların durdurulacağı düzenlemesi getirilmiştir. Hal böyle olunca anılan yasa maddesi uyarınca durma kararı verilmesi zorunlu olduğu...)
 
 …
@@ -146,6 +162,8 @@ Bu yasal düzenlemeler ışığında somut olaya gelince; dava konusu taşınmaz
 SONUÇ: Davalı A.. G.. vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2010/668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77167600)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -177,6 +195,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararın ONANMASINA …
 
 ## Yargıtay 8. HD 2025/5412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183129900)
+
 Davacı ... İdaresi vekili dava dilekçesinde; tapuda kestane korusu vasfıyla davalılar adına kayıtlı bulunan ... ili ... ilçesi ... köyü 356 parsel sayılı 39.650 m² yüzölçümündeki taşınmazın, yörede 1975 yılında ilan edilen orman kadastrosu sonucunda kesinleşmiş orman sınırları içerisinde kaldığını ve eylemli orman olduğunu ileri sürerek, tapu kaydının iptali ile taşınmazın orman vasfıyla Hazine adına tesciline ve davalıların elatmasının önlenmesine karar verilmesini istemiştir.
 
 …
@@ -197,6 +217,8 @@ Temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASI
 
 ## Yargıtay 8. HD 2025/3725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170502800)
+
 İlk Derece Mahkemesince asıl ve birleşen davaların reddine, 260 ada 3, 4, 5, 6 ve 259 ada 5, 6 parsel sayılı taşınmazların tespit gibi Hazine adına tesciline, dava konusu parsellerin 6831 sayılı Kanun'un 2. maddesi gereğince orman rejimi dışına çıkartılan yer olduğunun kütüğün beyanlar hanesine yazılmasına, kadastro tutanaklarının beyanlar hanesindeki kullanıcı şerhlerinin beyanlar hanesinden çıkartılmasına dair verilen kararın davacılar ..., ... ve müdahil Orman İdaresi vekili tarafından temyiz edilmesi üzerine, Yargıtay (Kapatılan) 20. Hukuk Dairesinin 4.2.2013 tarihli ve 2012/15181 Esas, 2013/715 Karar sayılı ilamı ile müdahil davacı ...
 
 …
@@ -211,6 +233,8 @@ Davalı Hazine vekili, davacı ... İdaresi vekili, davacı/mirasçı ... vekili
 
 ## Yargıtay 8. HD 2025/3700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171327400)
+
 Kullanım kadastrosunun yapılmasının amacı, fiili kullanıma göre kadastro parseli oluşturulması ve taşınmazın fiili kullanıcısının tespit edilmesidir. Kullanım kadastrosu sırasında beyanlar hanesinde kullanıcı olarak gösterilebilecek kişiler, kadastro tespiti sırasında çekişmeli taşınmazı ekonomik amacına uygun olarak fiilen kullanan kişilerdir. Kadastro komisyonlarının, 6831 sayılı Kanun' un 2B maddesi uyarınca orman dışına çıkartılan alanlarda kadastro parselleri oluştururken fiili kullanım durumlarını dikkate alarak parsel oluşturması gerekir.
 
 …
@@ -218,6 +242,8 @@ Kullanım kadastrosunun yapılmasının amacı, fiili kullanıma göre kadastro 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/2710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167432800)
 
 İlk Derece Mahkemesince yapılan yargılama sonucunda; dava konusu taşınmaza ilişkin tüm hava fotoğraflarının dosya kapsamına celbi sonrasında yapılan keşif sonucunda dava konusu taşınmazın orman sayılan yerlerden olduğunun tespit edildiği, dava konusu taşınmazın orman sayılan yerlerden olması nedeniyle 6831 sayılı Kanun'un 2/B maddesinde belirtilen vasfa sahip olmadığı anlaşıldığı gerekçesiyle asıl dava ve birleşen davanın aynı ayrı reddine karar verilmiş; karar asıl dosyada davacı, birleşen dosyada davacı Hazine tarafından ayrı ayrı temyiz edilmiş, Dairenin 23.05.2024 tarihli ve 2022/4907 Esas, .2024/3599 Karar sayılı ilamı ile İlk Derece Mahkemesi kararının onanmasına karar verilmiş, davacı, birleşen dosya davacısı ve davalılar vekili tarafından karar düzeltme talebinde bulunmuşlardır.
 
@@ -230,6 +256,8 @@ Somut olaya gelince, davacı, dava konusu taşınmazın 2/B parseli kapsamında 
 İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un Geçici 3. maddesi yollamasıyla 1086 sayılı Kanun'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/1413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136352900)
 
 Davacı ... İdaresi vekili 30.07.2013 tarihli dava dilekçesinde özetle; tapuda davalı Hazine adına arsa vasfıyla kayıtlı bulunan Zonguldak ili, Merkez ilçesi, Bağlık Mahallesinde kain 531 ada 3 parsel sayılı taşınmazın dava dilekçesine ekli krokide gösterilen 446,781 metrekarelik kısmının kesinleşen orman sınırları içinde kaldığını ileri sürerek, bu kısmın vasfının orman olarak değiştirilmesine, tapu kaydının beyanlar hanesindeki şerhlerin terkinine karar verilmesini talep ve dava etmiştir.
 

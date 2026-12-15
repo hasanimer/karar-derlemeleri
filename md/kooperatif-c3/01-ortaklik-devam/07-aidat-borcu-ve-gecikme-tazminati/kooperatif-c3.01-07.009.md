@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/4733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550247600)
+
 Davacı vekili, davalı aleyhine 30.11.2000-30.04.2004 tarihleri arasında ödenmeyen üyelik aidatları için 22.817,18 TL asıl alacak üzerinden takip yapıldığını, takibe davalı tarafından itiraz edildiğini, itirazın haksız olduğunu ileri sürerek, itirazın iptaline, dava tarihinden itibaren işleyecek reeskont faizi ile birlikte alacağın tahsiline ve icra inkâr tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, kooperatife gerçekte var olmayan kişilerin üye olarak kaydedildiğini, üye sayısı ile konut sayısının örtüşmediğini, bu kişilerin katılımının genel kurulda alınacak kararları etkilediğini, gerçek üyelerin temsil hakkını ortadan kaldırdığını, kooperatifin hukuk dışı işleri nedeniyle suç duyurusunda bulunulduğunu, 9 adet bağımsız bölümün yüklenicinin akrabalarına satış gösterilerek devredildiğini, muvazaalı olarak yapılan bu satışlar için tapu iptali ve tescil davası açıldığını, kooperatifin aidatları imalata yansıtmadığını, bu nedenle arsa sahibi ile yüklenici arasındaki akdin mahkeme kararıyla feshedildiğini, kooperatifin kötüniyetli olduğunu, inşaatların yapımının 1999 yılında bırakıldığını, ortada fiilen bir kooperatif bulunmadığını, kooperatife borcu olmadığını savunarak, davanın reddini istemiştir.
@@ -36,6 +38,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, taraflar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/3726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539091600)
 
 Davacı, davalı kooperatifin üyesi olduğunu, yönetim kurulu kararı ile üyelikten ihraç edildiğini, ihtarnamelerde gecikme cezasının ait olduğu dönemlere ilişkin olarak gecikme cezası alınmasına ilişkin genel kurul kararı bulunmadığını, ihtarnamelerde istenen faizin dayanağı, tutarı ve oranının gösterilmediğini, taraflar arasında itirazın iptali ve ihraç kararının iptaline yönelik başka davalar bulunduğunu, üyelere parasal yükümlükler konusunda aynı muamele yapılmadığını ileri sürerek, ortaklıktan çıkarmaya ilişkin yönetim kurulu kararının iptali ile kooperatif ortağı olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -53,6 +57,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2012/3603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539797200)
+
 Davacı vekili, davalının üyesi olduğu kooperatif genel kurulunca belirlenen ve toplam 4.725,00 TL tutarındaki aidat borcu ile 2.877,75 TL tutarındaki gecikme zammı niteliğindeki borcunu ödememesi nedeniyle hakkında yapılan icra takibi sırasında, davalının gecikme zammına haksız şekilde itiraz ettiğini ileri sürerek, itirazın iptaline, %40 icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 Davalı vekili, davalının aidat ve faiz borcunun bulunmadığını, bu hususun kooperatif kayıtlarıyla sabit olduğunu, aidatları geç ödeyen ortaklardan aylık %3 oranında gecikme faizi alınmasına ilişkin 2007 yılı genel kurul kararının hiç bir üyeye uygulanmadığını, 2008, 2009 yıllarındaki genel kurullarda ise gecikme zammıyla ilgili aynı doğrultuda kararın alınmadığını savunarak, davanın reddini talep etmiştir.
@@ -69,6 +75,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2012/3186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537531500)
+
 Davacı vekili, davalının kooperatif aidat borçlarını süresinde ödememesi nedeniyle genel kurullarca belirlenen oranlar üzerinden hesaplanan 1.876,72 TL tutarındaki gecikme faizi ve 93,84 TL ek kooperatif alacağının tahsili amacıyla başlatılan icra takibine haksız yere itiraz ettiğini ileri sürerek, itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı, davacı kooperatife herhangi bir borcu bulunmadığını savunarak, davanın reddini istemiştir.
@@ -82,6 +90,8 @@ Kooperatif genel kurul kararıyla belirlenen gecikme zammı Yargıtay uygulamala
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle, davalının diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle, temyiz itirazlarının kabulü ile kararın “HÜKÜM” bölümünün 2. satırında yer alan “ faiz uygulanarak ” ibaresinin çıkarılmasına ve hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 23. HD 2012/2479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532367500)
 
 Davacı vekili, davalı hakkında aidat borcundan dolayı yapmış oldukları icra takibine davalının haksız itirazı nedeniyle takibin durduğunu ileri sürerek, itirazın iptali ile %40 icra inkar tazminatına karar verilmesine talep ve dava etmiştir.
 

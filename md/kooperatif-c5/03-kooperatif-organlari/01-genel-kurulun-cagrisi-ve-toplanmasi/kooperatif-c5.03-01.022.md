@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2021/1344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714343200)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin yıllardır davalı kooperatifin arsa sahibi üyelerinden olduğunu ve halen kooperatif üyeliğinin devam ettiğini, müvekkilinin üyeliğini arsa sahibi üyelerden .......'dan devir ve satın aldığını ve bina yaptırmayan üyelerden olduğunu, genel kurul kararlarında ve yönetim kurulu kararlarında arsa sahibi üyelerin haklarının ihlal edildiğini, usulsüz genel kurul kararının iptalinin gerektiğini, usulsüz olarak üyelerden talep edilen 5.000,00.-TL ödenmesi kararının da iptalini talep ettiklerini; Bu nedenlerle 24/08/2014 tarihli ....... Genel kurul tüm kararlarının iptaline, yargılama giderleriyle vekil ücretinin davalıya tahmiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -48,6 +50,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1maddesi 
 
 ## İzmir BAM 20. HD 2021/1296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708145400)
+
 Mahkemece; yapılan yargılama sonucunda yukarıda yazılı gerekçelerle asıl ve birleşen davanın reddine karar verildiği, karara karşı asıl/birleşen dava davacı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmaktadır.
 
 …
@@ -62,6 +66,8 @@ Gerek kanun maddeleri ve gerekse anasözleşme hükümleri bir arada değerlendi
 Davacı kooperatifin genel kurulu tarafından yönetim kuruluna belirtilen işlemleri yapması için yetki verilmediği gibi, sonraki genel kurullarda da zımnen dahi bu kefalete onay verildiğine dair bir karar da bulunmamaktadır. Ayrıca kooperatif eski yönetimi aleyhine açılan İzmir 4. Ağır Ceza Mahkemesi'nin 2014/225 E. sayılı dosyasındaki ceza davasının da derdest olduğu dosya ve Uyap kayıtlarından anlaşılmıştır. Sözkonusu genel kredi sözleşmesi ve bono, kooperatifin konut inşası konusunda anlaştığı davadışı ... 'nin asıl borçlu olduğu işlemler olup, yüklenicinin, konut yapım işi için finansman temini kooperatifin sorumluluğunda değildir.
 
 ## İstanbul BAM 45. HD 2021/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698465100)
 
 Ancak ifade ettiği hususlar genel kurul kararının iptali davası ile ilgili bulunmayıp, ihtilafın açılacak tapu iptal tescil yada alacak davası ile çözümleneceği açıktır. Davalı kooperatifin dava konusu 13/06/2015 tarihli 2014 hesap yılı genel kurul toplantısında alınan kararlar; kanun, ana sözleşme ve objektif iyi niyet ilkelerine, emredici hükümlere aykırı kararlar olmadığından niteliği itibariyle iptale tabi kararlardır. 1163 sayılı Kooperatifler Kanunu'nun 53. maddesinde, toplantıda hazır bulunup da kararlara muhalif kalarak, bu hususu tutanağa geçirten ortağın, alınan kararların kanuna, anasözleşme hükümlerine ve iyiniyet esaslarına aykırı olduğu iddiası ile genel kurul kararları aleyhine, toplantıyı takip eden günden başlamak üzere bir ay içinde, kooperatif merkezinin bulunduğu yerdeki mahkemede iptal davası açılabileceği düzenlenmiştir. Yani kooperatif genel kurul kararlarına karşı iptal davası açılabilmesi için toplantıya katılan ortağın ret oyu kullanması, muhalefetini toplantı tutanağına kaydettirmiş olması ve davayı bir aylık hak düşürücü süre içerisinde açması gerekmektedir. Bir aylık süre hak düşürücü süre olup mahkemece re'sen nazara alınmalıdır.
 Davacı tarafından 13/06/2015 tarihli olağan genel kurulda alınan kararların iptali için 03/09/2015 tarihinde bir aylık hak düşürücü süre geçtikten sonra dava açılmıştır. Ayrıca kararlar oy birliği ile alınmış ve davacı kabul oyu kullanmıştır. Yargıtay 23. Hukuk Dairesinin 17/03/2016 tarihli 2015/4093 E.
@@ -78,6 +84,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 45. HD 2021/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671733200)
+
 Çevre ve Şehircilik Bakanlığı Rehberlik ve Teftiş Başkanlığı tarafından 07/ 11/ 2016 tarihli Bakırköy Cumhuriyet Başsavcılığı Memur Suçları Soruşturma Bürosuna gönderilen yazı cevabında davalı kooperatifin 03.04.2016 tarihli olağan genel kurul toplantısında divan üyeleri ve bakanlık temsilcilerinin görevlerini kötüye kullandıkları iddiasının incelenmesi neticesinde bakanlık başmüfettişi tarafından düzenlenen 23.08.2016 tarihli ve 16 /16-3 sayılı inceleme raporu ve ekleri ile söz konusu rapora dayalı olarak bakanlık makamından alınan olurun örneği Cumhuriyet Başsavcılığı'na gönderildiği belirtilmektedir. Bakırköy 3.
 Asliye Ticaret Mahkemesi'nin 2016/424 Esas sayılı dava dosyasında, davalı kooperatifin 03.04.2016 tarihli genel kurulunda toplantı ve karar nisabı sağlanmadığı ileri sürülerek genel kurulun mutlak butlanla Batılı olduğunun tespiti ile iptali, bir seçimli olağanüstü genel kurulun toplanabilmesi için çağrı heyeti oluşturulmasının talep ve dava edildiği, anılan iş bu dava dosyasının bekletici mesele yapıldığı, mahkemece 2017/42 karar sayılı ilamı ile genel kurul toplantısında 3,4,5,6 ve 7 nolu gündem maddeleri ile alınan kararların Batıl olmadığından iptal talebinin reddine, 8 nolu gündem maddesinin batı olduğunun tespiti, davacıların TTK 'nun 410/ 2 maddesi uyarınca davalı kooperatifi genel kurula çağrı için izin verilmesi talebinin şartları oluşmadığından reddine, davalı kooperatifin 03.04.2016 tarihli genel kurulunda yönetim kurulu asil ve 7 yedek üye seçimi ile denetim kurulu asil üyenin seçime ilişkin 8 nolu gündem maddesi ile ilgili alınan kararlarının yürütülmesinin 1163 sayılı Kooperatif Kanununun 98. maddesi yollaması ile 6102 sayılı TTK'nun 449 maddesi uyarınca geri bırakılmasına karar verilmiş, İstanbul Bölge Adliye Mahkemesi 17.
 
@@ -93,6 +101,8 @@ Mahkemece yapılan yargılama sonucunda ''... davalı şirketin 31/03/2018 tarih
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE, 2-Bakırköy 2. Asliye Ticaret Mahkemesi'nin, 2016/442 Esas, 2018/416 KArar ve 25/04/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661041100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, 15.05.2016 tarihli genel kurul kararının 5, 6, 9 ve 10 nolu kararlarının iptali için dava var ise de davaya konu aidat ödemelerine ilişkin kararların iptaline ilişkin bir dava bulunmadığı, dava açıldığı tarihte yürürlükte bulunan aidat ödemesine ilişkin genel kurul kararı bulunduğundan ve iptali için açılmış bir dava mevcut olmadığından uyuşmazlığın genel kurul kararına göre çözümlenmesi gerektiği, davalının 18.200,00 TL +350,00 TL= 18.850,00 TL asıl alacak ve takip tarihi itibariyle talep edebileceği 920,61 TL faiz borcu bulunduğu gerekçesiyle davanın kısmen kabulü ile İzmir 25.
 
@@ -125,6 +135,8 @@ Ankara 11. Asliye Ticaret Mahkemesi'nin.... sayılı dava dosyasında verdiği 2
 
 ## İstanbul BAM 45. HD 2021/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664014900)
+
 Dolayısıyla ibra edilmeme kararı 01.01.2013-31.12.2013 hesap Dönemimdeki işlemleri kapsamaktadır. Ancak genel kurul yönetim kurulu (ve denetim kurulu) üyelerinin ibra etmemekle birlikte ibra edilmeyen yönetim kurulu üyeleri hakkında tazminat davası açılmasına karar vermediği Davanın açılmasından sonra, 10.05.2015 tarihinde yapılan 2014 yılı olağan genel kurul toplantısında ..., ..., ... adlı davalılardan oluşan yönetim kurutu ibra edilmemiş ve kooperatifi zarara uğratanlar hakkında sorumluluk davası açılması, açılmış olan bu kabil davalara da şamil olmak üzere..." oy çokluğu ile karara bağlandığı yönünde tespit yer almaktadır. 1163 sayılı Kooperatifler Kanunu’nun 59/3. maddesinde;
 "Yönetime veya temsile yetkili şahısların kooperatife ait görevlerini yürütmeleri esnasında meydana getirdikleri haksız fiillerden doğan zararlardan kooperatif sorumludur" hükmüne yer verilmiş, 62/1. maddesinde ise yönetim kurulu üyelerinin görevleri belirtilmiş, yönetim kurulunun, kooperatif amaçlarının gerçekleşmesi ve ortakların çıkarlarının korunması ile ilgili olarak yasalara, anasözleşme hükümlerine ve genel kurul kararlarına göre işleri titizlikle yürütecekleri ve kooperatifin başarısı ve gelişmesi yolunda gereken çabayı göstermekle görevli oldukları açıklanmıştır. 62/3. maddesinde ise; "yönetim kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar" hükmüne yer verilmiştir. TTK'nun 359. maddesinde, ''denetçiler, kanun veya esas mukavele ile kendilerine yüklenen vazifelerini hiç veya gereği gibi yapmamalarından doğan zararlardan dolayı kusursuz olduklarını ispat etmedikçe müteselsilen mesuldürler. Bu sorumluluk hakkında aynı Yasa'nın 309. ve 341. maddeler hükümleri tatbik olunur.'' hükmüne yer verilmiştir.
 TTK'nun 340. maddesinde, 309. maddeye yapılan göndermenin sadece sorumluluk halleri ile sınırlı olduğunun ve 309. maddedeki ''hükmonulacak tazminat şirkete verilir'' hükmünün 336. maddedeki doğrudan doğruya zarar hallerine uygulanmayacağının kabulü gerekmektedir. Sorumluluğun söz konusu olabilmesi için de öncelikle bir zararın doğması şarttır. Zarar meydana gelmiş ise yöneticiler veya denetçilerin kusursuzluğunu ispat etmesi gerekir.
@@ -141,6 +153,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın isti
 …
 
 ## İstanbul BAM 45. HD 2021/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657860200)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 

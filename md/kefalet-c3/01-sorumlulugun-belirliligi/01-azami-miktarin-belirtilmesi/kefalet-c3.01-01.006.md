@@ -95,6 +95,8 @@ Davalılar vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarı
 
 ## İzmir BAM 11. HD 2026/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206599700)
+
 Dava, kefalet sözleşmesinin geçersiz olduğunun tespiti ve davalı banka nezdinde kullandırılan genel kredi sözleşmesi kapsamında verildiği iddia olunan çeke dayalı olarak başlatılan icra takibi nedeniyle borçlu olunmadığının tespiti istemlerine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -108,6 +110,8 @@ Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 12. HD 2026/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205032400)
+
 TBK'nın 583/1 maddesine göre; "kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır". Somut olayda kefalet sözleşmesinde kefilin sorumlu olacağı azamî miktar ile kefalet tarihinin gösterildiği, kefilin sorumlu olduğu azamî miktarın, kefalet tarihinin kendi el yazısıyla belirtildiği, davalı kefillerin asıl borçlu şirketin yönetici ve ortakları olduğu anlaşıldığından kefaletin geçerliliği için eş rızasına gerek bulunmadığı anlaşılmakla TBK'nın 583 ve 584 maddesinde kefaletin geçerliliği için öngörülen koşullar gerçekleşmiştir. Buna karşılık davalı kefillerin sözleşmede müteselsil kefil sıfatıyla yükümlülük altına girdiğine dair el yazıları bulunmamaktadır. Askine sözleşmeyi adi kefil sıfatıyla imzalanmışlardır.
 TTK'nın 7/1 maddesinde iki veya daha fazla kişinin, içlerinden yalnız biri veya hepsi için ticari niteliği haiz bir iş dolayısıyla, diğer bir kimseye karşı birlikte borç altına girmesi halinde, kanunda veya sözleşmede aksi öngörülmemişse müteselsilen sorumlu olacakları düzenlenmiştir. Dava konusu kredi sözleşmesinin incelenmesinde ise davalı kefillerin açıkça adi kefil oldukları yazılıdır. Bu durumda davalı kefillerin sorumluluğunun adi kefalet hükümlerine göre değerlendirilmesi gerekmektedir. 6098 sayılı Borçlar Kanunu'nun 585. maddesi adi kefalete ilişkin hükümleri düzenlemiş olup, bu madde hükmüne göre "adi kefalette alacaklı, borçluya başvurmadıkça, kefili takip edemez" denilmiştir. Doğrudan kefile başvurulacak haller olarak ise borçlu aleyhine yapılan takibin sonucunda kesin aciz belgesi alınması, borçlu aleyhine Türkiye'de takibatın imkansız hale gelmesi veya önemli ölçüde güçleşmesi, borçlunun iflasına karar verilmesi ve borçluya konkortado mehli verilmiş olmasıdır. Hükmün gerekçesinde anılan düzenlemenin emredici niteliğine vurgu yapılmıştır.
 Her ne kadar davacı tarafından asıl borçlu davalı şirketle birlikte davalı kefiller hakkında icra takibi başlatılmışsa da, icra dosyası kapsamından davalı asıl borçlunun Borçlar Kanunu'nun az yukarıda bahsedilen hükmünde belirtilen durumlardan biri içerisinde bulunduğuna dair dosyada bilgi veya belge bulunmamaktadır.Bu halde davalı kefillere takip tarihi itibariyle henüz doğrudan başvuru koşulları gerçekleşmediğinden TBK'nın emredici nitelikteki 585/1. düzenlemesine aykırı olarak karar verilmesi doğru olmamıştır.
@@ -117,6 +121,8 @@ Her ne kadar davacı tarafından asıl borçlu davalı şirketle birlikte daval�
 Davalılar vekilinin istinaf başvurusunun kabulüne, İstanbul 9. Asliye Ticaret Mahkemesi'nin 2017/1043 Esas- 2022/938 Karar sayılı 23/11/2022 tarihli kararının, HMK'nın 353(1)b-2 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 14. HD 2026/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208938400)
 
 Davalı vekili, istinaf başvuru dilekçesinde özetle; davanın bir yıllık hak düşürücü süre içinde açılmadığını, davacının istinaf sebeplerinin yerinde olmadığını, istinaf talebinin her hâlükârda reddine karar verilmesi gerektiğini, ancak ikinci cevap dilekçesinde davacının gerçeğe aykırı beyanları ve kötü niyetli eylemleri gözetilerek icra inkar tazminatına mahkum edilmesi talepleri konusunda mahkemece karar verilmediğini, kararı bu yönden istinaf ettiklerini, davacı borçlunun takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesi gerektiğini, bu nedenlerle ilk derece mahkemesinin istinafa konu kararının usul ve yasaya aykırı olduğunu belirterek, davacının istinaf başvurusunun reddine, kararın icra inkâr tazminatı bakımından düzeltilmesine karar verilmesini istemiştir.
 
@@ -133,6 +139,8 @@ Bilirkişilerce bu kapsamda yapılan hesaplamada davacının borçlu olduğu anl
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı ve davalı vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 14. HD 2026/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193099500)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili banka ile kredi ilişkisine giren dava dışı asıl borçlu müflis .... A.Ş. ile imzalanan, davalı ...'nın da müteselsil kefil sıfatı ile imzaladığı genel kredi sözleşmeleri uyarınca asıl borçlu firmaya krediler kullandırıldığı, kullandırılan kredilerden kaynaklanan banka alacağının zamanında ödenmemesi üzerine davalılara ihtarnameler gönderildiği, ihtarnamelerin davalılara tebliğ edilmesine rağmen, verilen süre içerisinde herhangi bir ödeme yapılmamış olduğu, ihtarnameye rağmen yükümlülüklerini yerine getirmeyen davalı/borçlu aleyhine İstanbul Anadolu .... İcra Dairesi'nin ...
 
@@ -153,6 +161,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## Kayseri BAM 6. HD 2025/2137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179810100)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 Davayı kabul anlamına gelmemek şartı ile asıl borcun muaccel olması, alacaklı veya borçlunun önceden süre içeren bildirimde bulunmasına bağlıysa kefalet borcu için bu süre, bildirimin kefile yapıldığı tarihte işlemeye başlayacağı, müvekkiline yapılmış herhangi bir kat ihtarı tebligatı ya da hesapların kat edildiğine dair bir bildiri evrakı bulunmadığını, her ne kadar dosyaya sunulan ihtarnamelerde müvekkili adı yazsa da müvekkiline gönderilmiş ya da tebliğ edilmiş herhangi bir evrak bulunmadığını, alacaklının borçlu hakkında Kayseri Gayrimenkul İcra Müdürlüğünün ... esas sayılı dosyasından "ipoteğin paraya çevrilmesi" yolu ile takip başlattığı, borçlu adına kayıtlı bulunan taşınmazları satışa çıkardığı, ayrıca borçlunun adına kayıtlı bulunan bir çok taşınmaz bulunduğu, dolayısı ile alacaklının alacağını fazlası ile tahsil etme imkanı bulunduğunu, asıl borçlu hakkında kesin aciz vesikası alınmadığı, borçlunun konkardato da talep etmediği, asıl borcun tahsilinin de imkansız hale gelmediği dikkate alındığında müvekkili hakkında icra takibi başlatılması ve eldeki davanın açılmasının usul ve yasaya aykırı olduğunu, kefalet sözleşmesinin şekil şartları TBK’nın 583. maddesinde;
@@ -163,6 +173,8 @@ Davayı kabul anlamına gelmemek şartı ile asıl borcun muaccel olması, alaca
 Kayseri 2.Asliye Ticaret Mahkemesi'nin 18/03/2025 tarih ve 2023/504 Esas 2025/271Karar sayılı ilamına karşı davacı vekili ile davalı vekilinin yapmış olduğu istinaf başvurularının HMK'nın 353/1-b,1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181863100)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan takibe itirazın iptali istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 16. HD 2009/4859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860623700)
+
 Davacı vekili, davalı kooperatif üyesi olan, müvekkiline tapu verilmemesine rağmen kooperatifin tasfiye edilmiş olması nedeniyle, açılacak davada taraf teşkilinin sağlanabilmesi bakımından kooperatifin ihyasına karar verilmesini talep ve dava etmiştir. Davalı kooperatif tasfiye kurulu vekili, kendilerinin son yönetim kurulu üyeleri olmadıklarını, tasfiye kuruluna da seçilmediklerini savunarak davanın reddini istemiştir. Diğer davalı, davaya cevap vermemiştir.
 
 …
@@ -32,6 +34,8 @@ Mahkeme kararının bu kişilere ayrı ayrı ve kendi adlarına tebliği gerekir
 Bu husus taraf teşkilinin sağlanması için re'sen nazara alınması gerekli hususlardan olduğundan, mahkemece bu savunmanın araştırılması, gelen belgeler arasındaki çelişkinin giderilmesi, bu bağlamda Ticaret Sicili’nden davalıların tasfiye kuruluna seçildiklerine ilişkin genel kurul kararı örneğinin getirtilmesi ve sonucuna göre karar verilmesi gerekirken, eksik incelemeye dayalı olarak yazılı şekilde hüküm kurulması isabetsiz, temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz eden tarafa iadesine, 30.06.2009 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 16. HD 2008/4611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863845100)
 
 Davacı vekili, davalı kooperatifin 15.07.2006 tarihli genel kurulunda, vekaleten oy kullananların imzalarının doğruluğunun araştırılmadığını, buna göre toplantı nisabı olmadan toplandığını, kooperatifte tapuların verildiği ve 5 yıl önce tasfiye haline girildiği halde, tasfiye halinin geri alınması ve kooperatifin işletme kooperatifine dönüştürülmesine karar verildiğini, ancak bu kararların yasaya aykırı olduğunu ileri sürerek, alınan genel kurul kararlarının iptalini istemiştir. Davalı vekili, ferdi mülkiyete geçişin tamamlanmadığını, esasen gerekli anasözleşme değişiklikleri yapılmadığı için işletme kooperatifine dönüşme kararının yok hükmünde olduğu için iptalinin de istenemeyeceğini, bir sonraki genel kurulda bu eksikliğin giderileceğini ve tasfiye halinin kaldırılmasının kooperatif yararına olduğunu savunmuştur.
 
@@ -45,11 +49,15 @@ karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru olmadı�
 
 ## Yargıtay 15. HD 2007/7848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861165300)
+
 Yukarıda da açıklandığı gibi inşaat henüz tamamlanmamış olup B blokta %98 A blokta ise %2 oranında noksan imalât bulunmaktadır. Bu eksikliğe rağmen arsa sahiplerinin bağımsız bölümlerine bir takım fazla imalât yapıldığı ileri sürülerek talepte bulunulmuştur. Mahkemece de A bloktaki eksik imalât bedeli fazla imalât bedelinden mahsup edilerek dava sonuçlandırılmıştır. Bu hale göre arsa sahipleri A bloktaki noksan imalâtı tamamlamak ve kooperatifte noksan imalât bedeline isabet edecek tapu paylarını devir alamaz duruma geleceklerdir. İnşaat tamamlanmadığı, akit ayakta olduğu sürece bu aşamada fazla imalât bedelinin talep edilmesi ve eksik imalâtın da mahsup edilmesi söz konusu edilemez. Bu talepler akdin sona erip işin tasfiyesi aşamasında değerlendirilmelidir. Bu nedenle mahkemece fazla imalât bedeline ilişkin istemin şimdilik reddedilmesi gerekirken eksik iş bedeli mahsup edilerek kalanına hükmedilmesi doğru olmadığından karar bozulmalıdır.
 
 SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle tarafların temyiz itirazlarının reddine, 2.bent uyarınca hükmün temyiz eden taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/7365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860384300)
 
 Yargıtayca verilen bozma kararına uyularak hüküm verilmiş olmasına ve Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu'nun 28.1.1994 günlü ve Esas: 1993/4, Karar:1994/1 Sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin, uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde, buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmesine taraflar arasındaki hakem şartında, uyuşmazlığın maddi hukuk kurallarına göre çözümleneceğine dair herhangi bir hüküm bulunmamasına bu nedenle temyiz konusu kararın HUMK’nın 533. maddesinde sayılan nedenlerle bozulabileceğinden dayanılan temyiz itirazları yasada öngörülen temyiz nedenlerinden hiç birisine uymadığından, davacı ... ve Betül’ün tüm, davalı ve karşı davacılar ....San.Ltd.Şti. ile Tasfiye Halinde ... Konut Yapı Kooperatifi'nin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekmiştir.
 
@@ -58,6 +66,8 @@ Yargıtayca verilen bozma kararına uyularak hüküm verilmiş olmasına ve Yarg
 SONUÇ:Yukarıda (1.)bentte yazılı nedenlerle davacı ve karşı davalı ... ve ...’ün tüm, davalı ve karşı davacılar şirket ile kooperatifin sair temyiz itirazlarının (1.)bent gereğince reddine, (2.)bent gereğince hakem kararının temyiz eden davalı ve karşı davacılar ....San.Ltd.Şti. ve ... Konut Yapı Kooperatifi yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/6705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840965100)
 
 Davacı, 20.4.1994 tarihli düzenleme şeklinde satış vaadi sözleşmesi ile davalı Kooperatiften 11 numaralı daireyi satın aldığını, ancak projede kömürlük olarak görülmesi nedeniyle dairenin adına tescil edilemediğini, dairenin değerinin 20.000.000.000 TL olmasına rağmen açtığı davada 10.066.500.000 TL'na hükmedildiğini, manevi olarak da zarar gördüğünü ileri sürerek fazlası saklı kalmak üzere 1.000.000.000 TL maddi tazminat ile 5.000.000.000 TL manevi tazminatın tahsilini istemiştir.
 
@@ -113,6 +123,8 @@ Ankara 9. Asliye Ticaret Mahkemesinin 29/05/2024 gün ve 2024/117 Esas-2024/419 
 
 ## Ankara BAM 23. HD 2026/994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209725400)
+
 Davalı vekili özetle: Talep yönünden zamanaşımı süresinin dolduğunu, davacının kooperatife 2005 yılında üye olduğunu, kendisine bağımsız bölümün tahsis edildiğini, 15/05/2014 tarihinde ise davacı kooperatife gönderilen ihtarname ile istifa ettiğini, takibe konu aidatların belirlendiği dönemlerde kooperatif üyesi olmadığını, davanın haksız ve yersiz olduğunu savunarak; davanın reddine, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -130,6 +142,8 @@ Bu durumda mahkemece, kooperatif konusunda uzman bilirkişi heyeti seçilerek, d
 Ankara 14. Asliye Ticaret Mahkemesi'nin 2020/588E., 2021/775K. sayılı 23/11/2021 tarihli kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## Kayseri BAM 6. HD 2026/922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205505700)
 
 Davalı vekili cevap dilekçesinde özetle;
 " Davacı tarafından ifade edilen düzenli olarak ödemelerin yapıldığı beyanlarının gerçeklikten uzak olduğunu, davacı tarafın ödemeleri üye aidat tablosunda uygun olarak yapılmadığını, bu kapsamda davacı tarafından üyeliğe yönelik aidat ödemesi yapılmadığını, bu durum kooperatif tarafından tespit edildikten sonra gerekli işlemlerin başlatıldığını ve bu hususun genel kurul gündemine taşındığını, davalı tarafından yapılan ödemeler gerek kooperatif ile ... arasından yapılan arsa satış sözleşmesi gereğince yapılan artışlar gerekse de yasal mevzuat, genel kurul kararları ve ana sözleşme hükümleri çerçevesinde belirlenen aidatlar, işletilecek faiz ve diğer hususlar çerçevesinde ilgilinin tüm fer’ileri ile birlikte mali yükümlülükleri tam ve olması gerektiği gibi yerine getirmediğini, davacının yaptığı ödemeler neticesinde "üç adet 300 m2' lik " üyeliğinin olduğu iddiasının da kabulünün mümkün olmadığını, müvekkili kooperatifin, ... tarafından yapılan ihale neticesinde kooperatif faaliyet konusu taşınmazı ihale neticesinde satın aldığını, ... ile yapılan sözleşme gereğince yapılacak ödemelere her 6 ayda bir TEFE-TÜFE oranında artış yapıldığını, bu artış da üyelerin aidatlarına
@@ -184,6 +198,8 @@ Yargıtay 23 HD'nin 2016/8614 E- 2020/326 K. sayılı ilamı ile Dairemizin 2024
 
 ## İzmir BAM 11. HD 2026/106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189641300)
+
 Dava, davacı adına kayıtlı olan tapunun iptali ile davacı adına tescili olmadığı takdirde kuruluş amacı ve devamında ödenmesi gereken eksik bedellerin sebepsiz zenginleşme hükümleri kapsamında davalıdan tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -196,6 +212,8 @@ yerel mahkemenin tespit ve değerlendirmelerinin dosya kapsamına uygun olmasın
 Taraf vekillerinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186176800)
 
 Davalı sicil vekili cevap dilekçesinde özetle; müvekkilinin gönderdiği ihtarların usulüne uygun olarak yapıldığını, terkin işleminin yasal prosedüre uygun olarak tamamlanarak şirketin sicil kaydının kapatıldığını, müvekkilinin hukuka uygun olarak yaptığı işlemler nedeniyle aleyhlerine yargılama gideri ve vekalet ücretine hükmedilemeyeceğini bildirerek davanın reddini istemiştir.
 
@@ -212,6 +230,8 @@ Dava; şirketin ihyası istemine ilişkindir.
 Davalı sicil vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171523900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı tarafça davalılar aleyhine dava dışı ....Kooperatifi arasında sonuçlanan İzmir 2. ATM'nin 2012/93 Esas 2019/604 Karar sayılı dosyasında görülen alacak davası sonunda davacının dava dışı kooperatiften alacaklı olduğuna karar verildiğini, kararının İzmir 8.
 
@@ -232,6 +252,8 @@ dava dışı tasfiye halindeki kooperatiften alma olanağının kalmadığı, bi
 İzmir 6. Asliye Ticaret Mahkemesinin 08/12/2022 tarih 2022/243 Esas 2022/863 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/1371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182472900)
 
 Davalılar tarafından cevap dilekçesi sunulmamıştır.
 

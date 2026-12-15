@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/2137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188601000)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılmış icra takibine kefillerin itirazının iptali istemine ilişkindir.
 
 …
@@ -37,6 +39,8 @@ Davalılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca 
 
 ## İstanbul BAM 13. HD 2025/2000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184380600)
+
 Davacı vekili dava dilekçesinde özetle; ... Bankası A.Ş tarafından Borçlu ... Endüstri Ür.
 
 …
@@ -51,6 +55,8 @@ Lojistik ve Oto Kiralama Hizmetleri A.Ş'nin borca batıklıktan çıkmaları ne
 …
 
 ## İzmir BAM 11. HD 2025/1782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182323500)
 
 Dava, genel kredi sözleşmesi kapsamında alacağın tahsili istemi ile yapılan takibe vaki itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne fazlaya ilişkin talebin reddine, karar verilmiştir.
 
@@ -76,6 +82,8 @@ bulunmadığından davacı vekilinin istinaf kanun yolu başvurusunun reddine ka
 
 ## İstanbul BAM 45. HD 2025/1589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188773200)
+
 Mahkemece, hükme esas alınan bilirkişi raporu doğrultusunda davacıların borca batık olmadıkları, konkordatonun tasdiki için konkordato projesinin 302. maddede öngörülen çoğunlukla kabul edilmiş olması şartlarının gerçekleşmediği gerekçesiyle koşulları oluşmayan konkordatonun tasdiki talebinin reddine karar verilmiştir.
 
 …
@@ -100,6 +108,8 @@ Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 madd
 
 ## İstanbul BAM 17. HD 2025/1462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183696600)
+
 Mahkemece; davacılar hakkında komiser heyeti tarafından yapılan tespitlere ilaveten yapılan genel değerlendirmede; revize projede öngörülen net satış hedeflerini davacı ... şirketinin %31,72, davacı ...
 
 …
@@ -114,6 +124,8 @@ duruşma günü verilerek ilan edilmiştir. Davacı şirketlerin yetkilisine dur
 
 ## İstanbul BAM 17. HD 2025/1446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183696000)
+
 İlk derece mahkemesince; konkordato talep eden gerçek kişinin konkordato projesinin şirket konkordatosuna bağlı bir proje olduğu, bir başka ifadeyle şirket projesinden bağımsız ve kendi kaynaklarını ortaya koyup buna göre ödeme teklifi öngören bir proje olmadığı, kefalet nedeniyle asıl borç yanında bağımsız bir borç doğduğundan kefilin kendi kaynakları ile orantılı bir teklif yapması gerektiği, keza projede yer alan kefaletten doğan borçlar için herhangi bir teklif yapılmadığının anlaşıldığı gerekçelerine istinaden mühletin devamı kararı verilmesinin uygun olmayacağından bahisle geçici mühletin kaldırılarak konkordato talebinin reddine dair karar verilmiştir.
 
 …
@@ -123,6 +135,8 @@ bağımsız ve kendi kaynaklarını ortaya koyup buna göre ödeme teklifi öng�
 
 ## İstanbul BAM 17. HD 2025/1431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182414100)
+
 Mahkemece; Borçlu şirketlerin mevcut konkordato kaynakları ve toplam borç miktarı dikkate alındığında; alacaklıların alacaklarının konkordato mühleti sonunda ödenme ihtimalinin bulunmadığı, davacı şirketlerinin konkordato teklifinin başarılı olabilmesi için daha somut ve yeterli konkordato kaynağı öngörülerek şirketin konkordato projesinin revize edilmesinin gerekli olmasına rağmen yeterli kaynak ve faaliyetinin olmadığı gibi sunulan revize projede gerekli adımların atılmadığının görüldüğü, borçlu Şirketler bakımından konkordato komiser heyeti raporunda ayrıntılı olarak açıklandığı üzere konkordato nihai projesinin başarıya ulaşmasının mümkün olmadığı dikkate alınarak konkordato talebinin ayrı ayrı reddine ...
 
 …
@@ -131,6 +145,8 @@ Konkordato komiser heyetinin 29.04.2025 tarihli raporunda, borçlu gerçek kişi
 kaldırılmasını talep etmiştir.İİK 292 maddesinde; "İflasa tabi borçlu bakımından, kesin mühletin verilmesinden sonra aşağıdaki durumların gerçeklemesi halinde komiserin yazılı raporu üzerine Mahkeme kesin mühleti kaldırarak konkordato talebinin reddine ve borçlunun resen iflasına karar vereceği düzenlenmiş olup (c ) fıkrasında da borçlunun alacaklıları zarara uğratma amacıyla hareket ettiğinin anlaşılması hali belirtilmiştir.İstinafa gelen alacaklıların dilekçelerinde ileri sürülen bu iddialarının ileri sürülüş biçimine göre, İİK 292/c fıkrası kapsamında değerlendirilmesi gerekecek olup, bu madde kapsamında, borçlunun alacaklıları zarara uğratma amacıyla hareket ettiğinin anlaşılması halinde de, resen iflas kararı verileceği düzenlendiğinden, alacaklılar vekilinin konkordato talep eden şirketin mallarını gizlediği ve bu nedenle borca batık olmadığından bahisle iflas kararının kaldırılması yönündeki istinaf nedeninin sonuca etkili olmayacağı değerlendirilmiştir.
 
 ## İstanbul BAM 45. HD 2025/1409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185704000)
 
 Mahkemece; "...Davacının konkordato talep ve projelerinin, şirketin konkordato talep ve projesinden bağımsız olması ve konkordato tasdik koşullarının bağımsız bir şekilde değerlendirilmesi gerekmekte iken, davacının borçlu şirketten bağımsız bir konkordato projesinin bulunmadığı, projenin kendine özgü hiçbir konkordato tedbiri ve hedefi içermediği, tamamen borçlu şirketin ön projesi üzerine temellendirildiği, (Ankara Bölge Adliye Mahkemesi, 23.HD, 27/10/2022 tarih, 2022/1375 Esas.
 
@@ -144,6 +160,8 @@ Baskı, Ankara 2019 s. 187) Kefil, mahkemeye sunacağı konkordato ön projesind
 Konkordato talep eden vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171654300)
 
 Taraflar arasında, dava dışı kredi borçlusu şirket ile davacı banka şubesi arasında genel kredi sözleşmelerinin imzalandığı ve davalı gerçek kişinin şirket yetkilisi olduğu ayrıca genel kredi sözleşmesinde müşterek ve müteselsil kefil olarak yer aldığı hususlarında herhangi bir uyuşmazlık mevcut değildir. Davalı tarafın yetki ve konkordato uygulamalarına yönelik olarak usulü itirazları yukarıda değerlendirilmiş olduğundan genel kredi sözleşmesindeki davalı kefil yönünden gayri nakdi krediden dolayı depo yönünden sorumlu olup olmayacağının değerlendirilmesi gerekecektir. Genel kredi Sözleşmenin 23. maddesinde; nakit ve/veya gayri nakit kredinin depo edilmesi üst başlığı ile maddenin son cümlesinde bankanın herhangi bir gerekçe göstermeye mecbur olmaksızın nakit ve/veya gayri nakit kredi alacaklarının bedellerini nakdi teminat olarak bankaya depo etmesini (yatırmasını) müşteriden müşterek borçlu ile müteselsil kefillerden talep edebileceğine yer verilmiştir. Bu düzenleme kapsamında depoya dair verilen hükümde bir isabetsizlik görülmemiştir. TBK'nın 586. maddesinde müteselsil kefalet düzenlenmiştir.
 Maddenin 2. fıkrasında; alacaklının teslime bağlı taşınır rehni veya alacak rehni ile güvenceye alınmışsa rehnin paraya çevrilmesinden önce kefile başvurulamayacağı, ancak alacağın rehnin paraya çevrilmesi yolu ile tamamen karşılanamayacağının önceden hâkim tarafından belirlenmesi veya borçlunun iflas etmesi ya da konkordato mehli verilmesi hallerinde rehnin paraya çevrilmesinden önce de kefile başvurulabileceği belirtilmiştir. Müteselsil kefil olarak davalı TBK'nın 586/1 hükmüne göre alacaklı tarafça borçlu takip edilmeden veya taşınmaz rehni paraya çevrilmeden kefili takip edebilecektir. Ancak bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçlüğü içinde olması gerekecektir. Somut olayda, dava dışı borçlu şirket ifada gecikmiş olduğu gibi herhangi bir ödemede bulunmamıştır. Bu nedenle davalı kefil yönünden genel kredi sözleşmeleri gereğince başlatılan icra takibinde ve verilen hükümde bir isabetsizlik görülmemiştir.

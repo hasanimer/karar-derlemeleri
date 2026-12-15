@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/55 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851514500)
+
 İLK DERECE MAHKEMESİ KARARI (ç Esas): İstanbul 14.Asliye Ticaret Mahkemesi'nin 2015/649 Esas - 2017/18 Karar sayılı kararıyla; "Sonuç olarak, davacının 2008 yılında imzalanan sözleşmedeki kefillik imzasının sahte olduğu iddia ve ispat edilmemesi karşısında davacının borçtan sorumlu olacağı anlaşılmakla davanın reddine." karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Bu durumda harç ikmali yapıldıktan sonra yargılamaya kaldığı yerden devam
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 14.Asliye Ticaret Mahkemesi'nin 28/10/2020 tarih, 2020/89 E. - 2020/671 K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864529000)
 
 Davalılar vekili cevap dilekçesinde özetle; davacı banka tarafından davalılar hakkında yapılmış olan icra takibinin sadece Ankara 5.
 
@@ -64,6 +68,8 @@ Somut olayda, davalı hakkındaki icra takibinin dayanağı olan ''Kefaletname''
 
 ## İzmir BAM 20. HD 2022/2009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842821500)
+
 İlk derece mahkemesince; "...asıl borçluya kat ihtarın tebliğ edildiği ve kat ihtarnamesiyle verilen sürenin dolduğu, ihtiyati haciz için gerekli olan yaklaşık ispat ölçüsünün bulunduğu ve Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi borcu bakımından ihtiyati haciz şartlarının gerçekleştiği kabul edilerek..." gerekçesiyle "İhtiyati haciz isteminin KABULÜ İLE, İhtiyati haciz isteyen vekilinin dilekçesinde belirttiği 227.801,10 TL bedelli Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi sözleşmesinden kaynaklanan borcun ödenmediği anlaşılmakla; İ.İ.K.’nun 257 ve devamı maddeleri gereğince karşı taraf borçluların 227.801,10 TL borcuna yetecek kadar MENKUL, GAYRİMENKULLERİ İLE ÜÇÜNCÜ ŞAHISLARDAKİ HAK VE ALACAKLARI üzerine İHTİYATİ HACİZ KONULMASINA, İhtiyati haciz isteyen tarafından alacağın % 15'i olan (34.170,16) TL nin nakit olarak mahkeme veznesine yatırılması halinde veya bir bankaya ait aynı miktarlı kati ve süresiz banka teminat mektubunun mahkememize ibraz edilmesi halinde ihtiyati haciz kararının ihtiyati haciz isteyene verilmesine..." şeklinde karar verilmiştir.
 
 …
@@ -76,6 +82,8 @@ Somut olayda, incelenen dosya kapsamına göre; ihtiyati haciz isteyenin talebin
 
 ## İstanbul BAM 16. HD 2022/1945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833512700)
+
 …
 
 : Dava, İİK'nun 72.maddesi uyarınca icra takibinden önce açılan menfi tespit (yargılama sırasında yapılan ödeme ile istirdat) davasıdır. İlk derece mahkemesi tarafından, "... davacı dava konusu protokolü ve bonoyu haciz baskısı altında verildiğini iddia etmişse de alınan senet ve protokol haciz zaptından ayrı olarak düzenlenmiş olup, icra kefaleti olarak değerlendirilemeyeceği, davacı yanca haciz baskısından bahsedilmişse de haciz zaptından bu yönde bir sonuca ulaşılamaması, tanık anlatımlarının ise yazılı belgenin aksini ispat noktasında tek başına yeterli olmaması, borcun imzası inkar edilmeyen protokol ve kambiyo senedi ile davacı yanca kabul edilmiş olması karşısında davacı yanın menfi tespit ve yargılama sırasında ödeme yapıldığından bahisle istirdat talebinin yerinde olmadığı anlaşıldığından davanın reddine" karar verilmiştir. Hüküm davacı vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
@@ -86,6 +94,8 @@ Tüm bu hususlar gözetildiğinde ilk derece mahkemesi tarafından davanın redd
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819501000)
 
 Davalı ... vekili cevap dilekçesinde özetle; müvekkilinin bahse konu ortaklığı bulunan ... A.Ş. ile ortaklığını 31.12.2015'te sonlandırmış olup, bununla ilgili olarak ...
 
@@ -106,6 +116,8 @@ Davacı banka ile dava dışı .... A.Ş. arasında akdedilen 19/09/2013 tarihli
 Davacı vekilinin istinaf itirazlarının KABULÜ ile; İzmir 6. Asliye Ticaret Mahkemesi'nin 07/07/2022 tarihli ve 2022/505 Esas sayılı ara kararının HMK’nın 353/1-b-2. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/1242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830235800)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin genel kredi sözleşmesinde müteselsil kefil sıfatıyla sadece imzalarının bulunduğunu, kefaletin şekil koşullarına uygun olmadığını, sözleşmede yer alan kefilin sorumlu olduğu azami miktar, kefalet türü ve kefalet tarihi yazılarının müvekkillerinin eli ürünü olmadığını belirterek davanın reddini istemiştir.
 
@@ -133,6 +145,8 @@ Davacı vekilinin istinaf başvurusunun istinaf başvurusunun HMK'nın 353/(1)-b
 
 ## İstanbul BAM 13. HD 2022/1187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798836200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesinin 01/06/2022 tarih ve 2021/138 D.İş.
 
 …
@@ -149,6 +163,8 @@ Alacaklının bu müddetleri geçirmesi veya davasından yahut takip talebinden 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/1112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815970600)
 
 …
 
@@ -179,6 +195,8 @@ Davacı yan genel kredi sözleşmesinden kaynaklanan alacağı bulunduğunu, ala
 TBK'nun 584.madde hükmü gereğince eş rızası kefalet sözleşmesinin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır. Somut olayda ise, davalı ...'ın eş rızasının kefalet sözleşmesinin kurulmasından önce ya da en geç kurulması anında verilmiş olduğunu davacı banka ispatlamakla yükümlüdür. Davacı banka anılan ispat yükü çerçevesinde dosyaya yazılı bir bilgi veya belge ibraz etmemiştir. Bu durumda mahkemece davacının davalı ...'ın eş rızasının kefalet sözleşmesinin kurulmasından önce ya da en geç kurulması anında verilmiş olduğunu davacı bankanın usulüne uygun delillerle ispatlayamadığı, TBK'nuin 584.madde hükmü gereğince davalı ...'ın kefaletinin eş rızasına ilişkin şekil koşuluna uygun olmadığı, kefaletin geçersiz olduğu, davalı ...'ın davacı bankanın takip tarihi itibariyle oluşan alacağından sorumlu bulunmadığı gözetilerek anılan davalı hakkında açılan davanın reddine karar verilmesi gerekirken davalı ...'ın kefaletinin geçerli olduğu kabul edilerek yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 
 ## İstanbul BAM 13. HD 2022/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725249800)
 
 10.06.2013 takip talep tarihi itibariyle 6.000TL asıl alacak tutarı üzerinden yapılması ve 10.06.2013 takip talep tarihinden itibaren de 6.000TL asıl alacak matrahı üzerinden yıllık %44 temerrüt faizi ve faizin %5'i oranında BSMV tutarının davacı banka tarafından talep edilebileceği, ile Yüksek Mahkemece kanaat getirildiği takdirde taraflarınca kat tarihi ile temerrüt tarihi arasında hesaplanan ve toplam talep dahilinde kalan 45.990,08TL akdi faiz ve bunun fer'i 2.299,50TL BSMV tutarının da davacı banka alacağı olarak itirazın iptaline dahil edilebileceği,” değerlendirmesi yapıldığını, Sonuç olarak “davalı kefillerin takip tarihinden önce temerrüde düşürüldükleri, ihtarname tebliğ şerhi ile ispat edilemediğinden takip tarihinin temerrüt tarihi olarak Kabul edilmesi gerektiği, kefalet limitleri dikkate alınarak...takip tarihi itibariyle 6.000TL talep edebileceği dikkate alınarak...” gerekçesi ile 17.07.2017 tarihli ek rapor doğrultusunda davanın kısmen kabulüne karar verildiğini, Verilen kararın haksız olmakla birlikte, Genel Kredi Sözleşme şartlarına ve dolayısıyla hukuka aykırı olduğunu, Genel Kredi Sözleşmesi 62. Maddesinin;
 “Taahhütlerimizin tamamen yerine getirilmesi için aşağıdaki adresimizi ikametgah edindiğimizi ve sözü geçen yere yapılacak tebliğlerin şahsımıza yapılmış sayılmasın, o yerde bulunmasak bile, tebligatın iade edilmeyip, TK. 21. Maddesinin uygulanmasını kabul ederiz. İşbu ikametgahımızı değiştirdiğimiz takdride, aynı şekilde derhal yeni ikametgahı göstermeyi taahhüt ederiz.

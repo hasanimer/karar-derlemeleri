@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2026/347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199361600)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda," ...Somut olayda davacı her ne kadar yerine getirdiği işlere ilişkin toplamı 123.706,47 TL tutarındaki faturaları tanzim ederek davalıya göndermiş ve bu fatura bedellerinin ödenmesini talep etmişse de Sözleşme'nin 4. maddesinin yukarıda alıntılanan kısımları uyarınca davacının çalışanlarına ait sosyal güvenlik prim bordrolarının ve bunların ödeme makbuzlarının birer kopyasını davalıya verme yükümlülüğü de bulunduğu, davacının bu yükümlülüklerini yerine getirmemesi durumunda davalının ödemeleri durdurma yetkisi bulunduğu, davaya konu olayda davacının çalışanlarına ait sosyal güvenlik prim bordrolarını ve bunların ödeme makbuzlarını davalıya vermediği, nitekim ...'ndan gelen yazılardan davacının sosyal güvenlik prim borçlarının bulunduğunun anlaşıldığı, açıklanan nedenlerle davalının ödemeden kaçınması haklı gerekçeye dayandığından davacının davasının reddine" karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ HMK'nın 282 maddesinde yer alan "Hakim bilirkişinin oy ve görüşünü diğer
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196352200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 24/05/2023 tarih ve 2022/609 Esas - 2023/477 Karar sayılı kararında;"...Davacı taraf pay sahibi olup toplantılarda hazır bulunduğu ve muhalefetini de tutanağa geçirttiğinden söz konusu kararların iptalini talep etme hakkına sahiptir.Toplantının 3 ncü maddesinin dava konusu edilen kısmında, kâr payı dağıtılmamasına karar verildiği görülmüştür. TTK, kâr payının dağıtımına ilişkin esasları, “yedek akçe” ile ilişkili olarak düzenlemekte olup, bu kapsamda yedek akçe kavramına da değinilmesinde yarar vardır.
 
@@ -48,6 +52,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğ
 
 ## İstanbul BAM 13. HD 2026/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196551200)
+
 Lik nakit alacak içerisinde talep edildiği anlaşılmıştır.Mahkemece alınan bilirkişi raporunda ayrıntılı olarak açıklandığı üzere nakit alacak içerisinde talep edilen 31 adet çekten, detayları raporda verilen toplam 28 adet çek için hamillerinin davacı bankaya müracaat ederek banka sorumluluk tutarlarının ödenmesini talep etmeleri üzerine; karşılarında gösterilen tutarlarda ödeme yapılmış olmakla gayrı nakit alacağın toplam ....600.- TL. lık kısmının takip tarihinden sonra ve dava tarihinden önce nakte dönüştüğü ve bu sebeple de; nakde dönüşmeyen 3 adet çek tutarının 3.600,- TL. Olduğu anlaşılmıştır.İtirazın iptali davası takip hukukuna sıkı sıkıya bağlı olduğu, takip tarihi itibariyle nakdi alacağa dönüşmeyen çek depo talebinin nakit alacak olarak talep edilemeyecektir. Ayrıca davacı bankanın yasa gereği ödemekle yükümlü olduğu her çek yaprağı için miktarın depo edilmesini isteyebilmesi için asıl borçlu ve kefiller yönünden sözleşmede hüküm bulunması gerekir.
 Mahkeme gerekçesinde de belirtildiği üzere sözleşme hükümleri tartışılıp, bu konuda açık bir hüküm bulunmadığı gerekçesiyle depo talebinin reddine karar verilmesi yerinde olup bu yöndeki istinaf sebepleri yerinde görülmemiştir.HMK 282 maddesindeki "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir," yasal düzenlemeleri de gözetildiğinde; Davacı vekili tarafından ileri sürülen istinaf sebepleri yargılama aşamasında da ileri sürüldüğü, ilk derece mahkemesince bankacı bilirkişiden alınan kök ve ek rapor ile mahkemece verilen hüküm gerekçesinde bu iddiaların değerlendirildiği tesbit edilmekle, İlk Derece Mahkemesine sunulan deliller, bilirkişi rapor içeriğindeki tespitler de gözetilerek ilk derece mahkemesince verilen kararda yasa ve usule aykırılık bulunmadığı gibi kamu düzenine aykırılık da görülmediğinden, davacı vekilinin mahkemenin kabulüne ilişkin aksi yöndeki istinaf sebepleri yerinde görülmemiştir. Sonuç itibariyle, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b1 maddesi gereğince esastan reddine karar verilerek, aşağıdaki şekilde hüküm kurulmuştur.
 
@@ -56,6 +62,8 @@ Mahkeme gerekçesinde de belirtildiği üzere sözleşme hükümleri tartışıl
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196958000)
 
 Davacı vekili, dava dilekçesinde özetle; davacının giyim, sanayi ve inşaat sektöründe faaliyet gösterdiğini, davalıya örme kumaş satıp teslim ettiğini, ancak davalının mallarının karşılığı olan bedeli ödemediği gibi malları da iade etmediğini, davalının kumaşların bedelini ödemeksizin malları işleyerek yurt dışına ihraç ettiğini, ihraç edilen ürünler sayesinde davalı şirketin çok ciddi kazançlar sağlarken davacıya borcunu ödemediğini, davacının alacağının tahsili için ... İcra Müdürlüğünün ... Esas sayılı dosyası ile ilamsız icra takibi başlatıldığını, davalının takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptaline ve %20 oranında icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -74,6 +82,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 13. HD 2026/107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193369100)
+
 Mahkemece taraf delilleri toplanmış, tarafların ticari defter ve kayıtları da inceletilmek suretiyle mali müşavir ve taşıma uzmanı bilirkişilerden oluşan heyetten alınan raporda; Davaya konu taşımacılığın bir parsiyel taşımacılık olduğu, Türkiye - Almanya arasında gerçekleşen bir karayolu parsiyel taşımacılığının piyasada kabul gören süresinin 10/12 gün olduğu, taraflar arasında kararlaştırılmış bir teslim günü olmadığı durumda teslim süresinde bir gecikme olmadığı kanısına varıldığı, davalı gönderici şirketinin kendine ait yükü yolda teslim alabileceği ancak sonrasında yaptığı taşıma ile ilgili giderleri taraflar arasında bir mutabakat olmadığı sürece davacı taşıma şirketine rücu etmesinin taşıma piyasasına uygun olmadığı kanaatine varıldığının belirtildiği, bilirkişi raporunun dosya kapsamına ve karar vermeye yeterli olduğu, bu tespitlere göre davacı taşıyıcıdan kaynaklı bir gecikmenin olmadığı, dolayısıyla gecikme nedeniyle bir zarar oluşmadığı anlaşılmıştır.
 Bu durumda davalının gecikmeden kaynaklı icra takibine konu ettiği alacak talebinin yerinde olmadığı anlaşılmıştır.HMK 282 maddesindeki "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir," yasal düzenlemesi gözetildiğinde; davalı vekili tarafından ileri sürülen tüm istinaf sebepleri yargılama aşamasında verilen beyan dilekçelerinde de ileri sürüldüğü, ilk derece mahkemesince alınan bilirkişi raporunda bu iddiaların değerlendirildiği tesbit edilmiştir.İlk derece mahkemesine sunulan deliller, mahkemece hükme esas alınan bilirkişi rapor içeriğindeki tespitlere göre, davaya konu icra takibinden kaynaklı davacının davalıya borçlu olmadığı, buna göre mahkemece ispat yükü doğru olarak tespit edilip davacının menfi tespit davasının kabulüne yönelik verilen hüküm ve gerekçesinde yasa ve usule aykırılık bulunmadığı gibi kamu düzenine aykırılık da görülmediğinden, mahkemenin kabul ve gerekçesine göre davalı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.Açıklanan nedenlerle; davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b1 maddesi gereğince esastan reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
@@ -82,6 +92,8 @@ Bu durumda davalının gecikmeden kaynaklı icra takibine konu ettiği alacak ta
 Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193079100)
 
 Davalı vekili, savunmasında özetle; Taraflar arasında yapılan 13.10.2014 tarihinde Bayilik Sözleşmesi'nin 28.2.
 
@@ -101,6 +113,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 44. HD 2026/33 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194013100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin 1991 yılında kurulduğunu ve ülkemizin önde gelen tıbbi flaster, ilkyardım bandı, yara bandı, göz bandı, enjeksiyon serisi, biyosidal ürünler (dezenfektan) ve romatizma yakısı ile tek kullanımlık cerrahi ürünler (maske vd.) üreticilerinden biri olduğunu, müvekkilin "..." ibaresini içeren tescilli bir çok markası bulunduğunu, müvekkilin sağlık ve medikal sektöründe 1999 yılından beri "..." markalarını kullandığını, müvekkilin sağlık ve medikal sektöründeki faaliyetleri kapsamında tek kullanımlık maske üretimi yaptığını, müvekkilinin üretimini yaptığı maskeyi... no.lu "... ..." markası ile arz ettiğini, davalının, müvekkili şirkete ihtarname göndererek, ... no.lu "..." markasını gerekçe göstererek maske emtiasının da dahil olduğu 10. ve 35. sınıftaki mal ve hizmetler için müvekkilin "... ..." markasını kullanmamasını talep etmesi üzerinde davalı markasından haberdar olduklarını, davalıya gönderilen cevabi ihtarnamede, davalıya ait markanın kullanımına son verilmesi, aksi halde hukuki yollara başvurulacağı ihtarında bulunulduğunu, davalının markasının müvekkilin "... ..." markasının tescil edildiği 10. sınıftaki mal ve hizmet
 sınıflarında tescil edilmiş olduğunu, müvekkilinin yıllardır "..." markalı ürünlerini üretmekte ve piyasaya arz etmekte olduğunu, dava konusu "..." markası ile müvekkilinin tescilli "... ..." markasının hem tescil edildikleri sınıflar hem de tescil öncesi gerçek hak sahipliğine dayalı kullanımlar açısından çelişmekte olduğunu, dava konusu... no.lu "..." markasının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
 
@@ -113,6 +127,8 @@ Davacı tarafça ... ibaresi üzerinde tescilden kaynaklı olarak öncelikli hak
 Sınıfında yer alan “Müşterilerin malları elverişli bir şekilde görmesi ve satın alması için Cinsel amaçlı aletler ve malzemeler. Prezervatifler (kondom/kaput). Biberonlar, biberon emzikleri, emzikler, bebekler için diş kaşıyıcılar. mallarının bir araya getirilmesi hizmetleri; (belirtilen hizmetler perakende, toptan satış mağazaları, elektronik ortamlar, katalog ve benzeri diğer yöntemler ile sağlanabilir.)” hizmetlerinde ve tıbbi cihaz emtialarında, kısmen hükümsüzlüğün şartları oluştuğu sektör bilirkişisinin de içinde bulunduğu bilirkişi heyeti tarafından tespit edildiği anlaşılmakla dava konusu markanın kısmen hükümsüzlüğüne karar verilmesi gerekir iken anılan gerekçe ile davanın reddine karar verilmesi yerinde değildir.Tüm bu nedenlerle davacı vekilinin istinaf başvurusunun 6100 sayılı HMK 353/1-b/2 maddesi gereğince kabulüne, mahkeme kararının kaldırılmasına, dava konusu markanın kısmen hükümsüzlüğüne karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2025/1983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184216500)
 
 Davacı vekili istinaf dilekçesinde özetle; huzurdaki davanın haksız rekabet hükümleri gereğince açılmış bir tazminat davası olduğunu, marka hakkının ihlali gibi bir iddianın söz konusu olmadığını, nitekim yargılamayı yapan mahkemenin fikri sınai haklar mahkemesi değil ticaret mahkemesi olduğunu, dolayısıyla unvanın müşterileri aldatmak amacıyla kullanılmış olduğu iddiasının dinlenebilmesi için TPE'de marka tesciline gerek olmadığını, Huzurdaki davada davalının haksız rekabete işaret eden fiillerinden birinin davalının "..." unvanını müvekkil şirketten ayrıldıktan sonra kendi kurduğu işletmesinde kullanması olduğunu, ancak yerel mahkemece, TPE'de unvan ile ilgili müvekkil şirketin marka tescilinin olmaması gerekçe gösterilerek, unvanın kullanılmasının haksız rekabet oluşturmayacağının ifade edildiğini, mahkemenin bu gerekçesinin hukukilikten oldukça uzak olduğunu, zira huzurdaki davanın bir "Marka Hakkının İhlali" nedeniyle ikame edilmiş bir dava değil TTK'nın 54 ve devamı maddeleri gereğince "Haksız Rekabet" nedeniyle ikame edilmiş bir tazminat davası olduğunu, aynı doğrultuda davaya bakan mahkemenin de Fikri Sınai Haklar Mahkemesi değil Ticaret Mahkemesi olduğunu, dolayısıyla
 unvanın TPE'de tescilli olmasının aranmasının hukukilikten oldukça uzak olduğunu, müvekkil şirketin unvanının Ticaret Sicil Müdürlüğü nezdinde tescil edilmiş ve kullanılmaya devam eden bir unvan olmasının haksız rekabet hükümlerinin uygulanabilmesi için yeterli olduğunu ve ayrıca TPE'de tescilinin aranmasının gerekmeyeceğini, Mahkemenin iltibas konusunda şüpheye düşmesi halinde benzerliğin özel bir inceleme gerektirmesi nedeniyle bilirkişiye başvurması gerektiğini, zira iltibasın tespiti özel bir bilgi ve birikim gerektirdiğinden, mahkemenin iltibasın mevcudiyeti hakkında re’sen karar veremeyeceğini, iltibasın mevcudiyeti hakkında bilirkişiye müracaat etmek zorunluluğu bulunduğunu, Huzurdaki dosyadan alınan bilirkişi raporlarında "Haksız Rekabet" bulunduğu tespitlerine rağmen mahkemece bu görüşlere itibar edilmemesinin de hukuka aykırı olduğunu, nitekim benzerliğin açık olduğu durumda bilirkişi incelemesine gerek duyulmayacaksa da bu inceleme için dosyanın bilirkişiye tevdii halinde, bilirkişilerin uzman görüşüne itibar edilmesi gerekeceğini, esasında dosyadaki unvan benzerliği ile ilgili "birebir" aynı unvanın kullanılmış olması nedeniyle ayrıca bir uzman görüşüne ihtiyaç yok ise
@@ -131,6 +147,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğ
 
 ## İstanbul BAM 13. HD 2025/1615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181971000)
+
 Davacı vekili dava dilekçesinde özetle; davacının 12.07.2018 tarihinde davalı ...
 
 …
@@ -143,6 +161,8 @@ Davalı vekili tarafından davanın esasına yönelik ileri sürülen istinaf se
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171522500)
 
 TBK'nun 223 maddesi; " Alıcı, devraldığı satılanın durumunu işlerin olağan akışına göre imkân bulunur bulunmaz gözden geçirmek ve satılanda satıcının sorumluluğunu gerektiren bir ayıp görürse, bunu uygun bir süre içinde ona bildirmek zorundadır.Alıcı gözden geçirmeyi ve bildirimde bulunmayı ihmal ederse, satılanı kabul etmiş sayılır. Ancak, satılanda olağan bir gözden geçirmeyle ortaya çıkarılamayacak bir ayıp bulunması hâlinde, bu hüküm uygulanmaz. Bu tür bir ayıbın bulunduğu sonradan anlaşılırsa, hemen satıcıya bildirilmelidir; bildirilmezse satılan bu ayıpla birlikte kabul edilmiş sayılır." hükmünü; havidir.Satıcının ayıba karşı tekeffül sorumluluğuna dayalı olarak TBK'nun 227/1 maddesinde düzenlenen seçimlik haklarını kullanımı, aşikar ve açık ayıplar için muayene ve ihbar, gizli ayıplar için ise ihbar külfetlerinin yerine getirilmiş olması koşuluna bağlıdır. Somut olayda mahkemece alınan bilirkişi heyet raporunda sektör uzmanı bilirkişinin tespitlerinde;
 Davalının delil olarak sunduğu fotoğraflara bakılarak ayakkabılarda hatalı, arızalı, lekeli ve düşük kalitede ayıplı mallar olduğu aşikar olduğunu, fotoğraflardan reklamasyona konu ürünlerin kaçında olduğu ve bunun reklamasyon fatura tutarında, bir ayıbın varlığı ve hususu konusunda fotoğraflara dayanarak tespitinin yapılmasının mümkün olamayacağı belirtilmiş olup bu tespitlere göre ayıplı olarak teslim edildiği ileri sürülen ayakkabılardaki ayıbın açık ayıp olduğu, davalının davacıya yansıttığı reklamasyon faturalarının, TBK'nun 227/1-2 bendi uyarınca satış bedelinden indirim isteme seçimlik hakkının kullanılması mahiyetinde olduğu, ancak muayene ve ihbar külfetini yerine getirmeyen davalının TBK'nun 227 maddesi uyarınca ayıptan doğan seçimlik haklarını kullanamayacağı ve ayıp mevcut ise dahi satılanı bu haliyle kabul etmiş sayılacağı sonucuna ulaşılmış, davalı vekilinin ihbar külfetinin süresinde yerine getirildiği, bu nedenle davacının alacaklı olmadığı yönündeki istinaf sebepleri yerinde bulunmamıştır. Mahkeme gerekçesinde de belirtildiği üzere davalı taraf ;

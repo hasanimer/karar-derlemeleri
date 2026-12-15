@@ -40,6 +40,8 @@ Açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temy
 
 ## Yargıtay 9. HD 2025/347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125660300)
+
 Davacı vekili dava dilekçesinde; iş sözleşmesinin işveren tarafından müvekkilinin iradesi sakatlanarak sonlandırıldığını, davacı ile davalı Şirket arasında imzalanan ihtiyari arabuluculuk anlaşma son tutanağında belirtilen tutarın müvekkilinin hak ettiği miktardan çok daha düşük olduğunu, arabuluculuk sürecinin usulüne uygun yürütülmediğini ileri sürerek ihtiyari arabuluculuk son tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -60,6 +62,8 @@ Somut uyuşmazlıkta; taraflar arasında 22.01.2021 tarihinde ihtiyari arabulucu
 
 ## Yargıtay 9. HD 2024/7419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043825600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 18.06.2007 tarihinden itibaren davalıya ait işyerinde çalıştığını, işverence 2014 yılında hak ve alacaklarını ortadan kaldırma amacıyla işyerinden çıkış ve giriş işlemi yapıldığını, 27.12.2021 tarihinde de davacıya işverenin baskısı ve zorlaması ile ihtiyari arabuluculuk anlaşması imzalatıldığını, ancak arabuluculuk herhangi bir görüşmesi ve süreci yürütülmediği gibi müvekkilinin arabulucuya başvurusunun da olmadığını, tutanakların mesai saatleri içerisinde zorla imzalatıldığını ileri sürerek ihtiyari arabuluculuk görüşmesi neticesinde tutulan anlaşma belgesinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -75,6 +79,8 @@ Davalılar vekili cevap dilekçesinde; müvekkilleri tarafından bazen işçiler
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062585600)
 
 Davacı asıl dava dilekçesinde; dava dışı ... Tes. San.
 
@@ -92,6 +98,8 @@ kabulüne, 10.000,00 TL'nin dava tarihinden itibaren işleyecek ticari faiziyle 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2019/13043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546116600)
 
 Yerel mahkemece, davanın reddine karar verilmiştir.
 
@@ -112,6 +120,8 @@ Dosya içindeki bilgi ve belgeler ile aynı mahiyette olan ve aynı gün temyiz 
 Bölge Adliye Mahkemesi ile İlk Derece Mahkemesinin kararlarının, yukarıda yazılı nedenden dolayı BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/7957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997900800)
 
 Dosya arasında mevcut bilgi ve belgelerden,davalı sürücünün asli kusuru ile meydana gelen trafik kazasında davacıların murisi ... ... ...’nın vefat ettiği,kazadan kısa bir süre sonra davacıların,maddi ve manevi zararlarının karşılandığı gerekçesi ile davalıları ibra ettikleri,taraflar arasında 27.10.2008 tarihinde imzalanan İbraname ve anlaşma tutanağında 6.400 TL maddi ve manevi tazminat ödendiği,maddi ve manevi zararların karşılandığı, birbirlerini ibra ettikleri konusunda anlaştıklarının sabit olduğu,mahkemece,trafik kazasından doğan tazminat taleplerine ilişkin sorumluluğu ortadan kaldıran anlaşmalar geçerli olmadığından bahisle yapılan 6.400,00 TL tutarındaki ödemenin kısmi ödeme kabul edilerek her bir davacının maddi ve manevi taleplerinden eşit oranda mahsup edildiği anlaşılmaktadır.
 
@@ -137,6 +147,8 @@ Denizli 1. Asliye Ticaret Mahkemesi'nin ... Esas - ... Karar sayılı, 06/07/202
 
 ## İzmir BAM 20. HD 2026/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201496800)
+
 Davalı vekili cevap dilekçesinde özetle; başvuru konusu araca ilişkin hasar bedeli olarak farklı kalemlerde toplam 13.000,00 TL hasar bedeli ödendiğini ve başvuran tarafından haricen ödeme yapıldığına dair herhangi bir belge sunulmadığından başvuranın haksız taleplerinin reddinin gerektiğini, her halükarda müvekkili sigorta şirketinin sorumluluğunun Genel Şartlara göre belirlenen hasar miktarından iskonto uygulanmak suretiyle sınırlı olduğunu, ekspertiz ücretine ilişkin taleplerinin reddinin gerektiğini savunarak, kötüniyetli başvurunun reddine, her halükarda muaccel bir alacağın oluşmadığı dikkate alınarak yargılama giderleri ve vekalet ücretinden sorumlu tutulmamalarına, fazlaya dair taleplerin reddine karar verilmesini talep etmiştir.
 
 …
@@ -154,6 +166,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 Davalı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 2022/220 Esas - 2023/232 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2024/1311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041515700)
 
 Davacı vekili dava dilekçesinde; davalı ...'in sevk ve idaresindeki ... plakalı aracı ile davacı ...'ın sevk ve idaresindeki ... plakalı motorsikletin ön kısımlarına çarparak davacının motosikletiyle devrilmesine sebep olduğunu ve yaralamalı ve maddi hasarlı trafik kazasının meydana geldiğini, meydana gelen trafik kazasında davacının yaralandığını ve tedavi edilmek üzere Fatih Devlet Hastanesi'ne kaldırıldığını, davacının bu kaza sebebiyle 31.01.2023 tarihli 2023/190 sayılı kurul raporunda tespit edilebilen engellilik oranı %51.2 olarak belirlenmiş olduğunu, davacının maluliyetini etkilemeyecek derecede işler seçmek zorunda kaldığını ve hayatını idame ettirirken zorluklar yaşadığını, davacının özel hayatının da ciddi derecede etkilendiğini, davacının iyileşme süresince bakıma muhtaç olacağından, Uzman Hekim marifetiyle davacının iyileşme süresinde bir başkasının yardımına ne kadar süre ile muhtaç olacaklarının belirlenmesi ve bu belirlenen bakıma muhtaçlık süreleri nazara alınarak, asgari ücretin brütü üzerinden bakıcı gideri hesaplanması gerektiğini, davacının kaza sonrası yapmak istediği mesleği yapamadığını ve bu durum ciddi bir kazanç kaybı ve psikolojik çöküntü yaşamasına
 sebep olduğunu, bu nedenlerle; fazlaya ilişkin her türlü dava ve talep hakları saklı kalmak kaydı ile ve HMK 107 maddesinde düzenlenmiş belirsiz alacak davası niteliğinde olmak üzere; 1.000,00 TL maddi tazminatın, kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine karar verilmesini talep ve dava etmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/4198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989772700)
+
 Davacı vekili dava dilekçesinde özetle; kooperatif yönetim kurulunun 18.04.2016 gün ve 64/04-1/1 sayılı kararıyla davacı belediyenin tüzel kişiliğinin "amaçları bakımından ilgilendikleri" kooperatiflerden olmadığı gerekçesiyle kooperatif kayıtlarından çıkartılarak kooperatif üyeliğinden ihracına karar verdiğini, 1163 sayılı Kooperatifler Kanununun 9. maddesi gereği tüzel kişilerin kamu ve özel hukuk tüzel kişilerinin amaçları bakımından ilgilendikleri kooperatiflerin kuruluşlarına yardımcı olabileceği, önderlik edebileceği ve ortak olabileceklerinin düzenlendiği, belediye halkının büyük kısmının çiftçilik ile uğraştığını, davacı belediyenin davalı S.S.
 
 …
@@ -43,6 +45,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/1889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942699500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 21.04.2019 tarihli genel kurulunda alınan karar uyarınca önceden yapılan kesin maliyet hesaplarının iptaline karar verildiğini ve yeniden yapılan maliyet hesabına göre davalıdan talep edilen bedeli davalının ödemediğini bu nedenle öncelikle tapu kaydının iptalini mümkün olmazsa ıslah talebiyle 179.077,00 TL’nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -61,11 +65,15 @@ Davalı vekili cevap dilekçesinde; davanın reddini istemiştir.
 
 ## Yargıtay 15. HD 2021/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651629400)
+
 Dava, Esnaf ve Sanatkarlar Kredi ve Kefalet Kooperatifi yönetim kurulu üye ücretinin belirlemesinin Merkez Birliğinin talimat ve onayına tabi olup olmadığı ile ilgilidir.1581 sayılı Kanunun 4/6. maddesinde, kooperatif ve bölge birliklerinde yönetim kurulu üyelerine ve denetçilerine verilecek ücret veya huzur hakkının miktarının Merkez Birliği Yönetim Kurulu tarafından tespit edildiği hükme bağlandığı ve 2010 yılından önceki Esnaf ve Sanatkarlar Kredi ve Kefalet Kooperatifi Ana Sözleşmesinin 49. maddesinde, yönetim kurulu üyelerine Merkez Birliği yönetim kurulunca tespit edilecek esaslar dahilinde ücret veya huzur hakkı ile harcırah ödeneceği belirtilmiştir. Öte yandan 1581 sayılı Kanunun 8. maddesinde; Esnaf ve Sanatkarlar Kredi ve Kefalet Kooperatifleriyle, bölge birlikleri genel kurullarının verecekleri kararlar Merkez Birliğinin onayı ile kesinleşeceği hükme bağlandığı gibi, aynı kanunun 10. maddesinde ise, kooperatiflerin bağlı bulundukları üst kuruluşların vereceği talimatlara uygun hareket etmeye mecbur oldukları, aksine davranışların sorumluluğu gerektireceği hükme bağlanmıştır.
 
 Anılan yasal düzenleme ve ana sözleşme hükümlerine istinaden esnaf ve sanatkarlar kredi ve kefalet kooperatifleri genel kurullarında belirlenecek yönetim kurulu üyelerinin ücretleriyle ilgili Merkez Birliği 2019 yılında yayınladığı ve 2010 yılında da geçerli olacak genelgede, ‘Kredi kefaleti veremeyen kooperatiflerin yönetim kurulu üyelerine ücret ve huzur hakkı verilmeyeceği, kredi kefaleti veren kooperatiflerin ise, plasman tutarına göre kademeli olarak ücret verilebileceği’ belirlenmiştir.Bu durumda Merkez Birliği genelgesi yukarıda anılan Kanun ve ana sözleşmelerine uygun olduğundan taraflar ancak bu genelge veya genelgeler çerçevesinde ücret belirleyebilir ve talep edebilirler. Bu durumda asıl ve birleşen davada Merkez Birliğin yayınladığı ücret genelgelerine göre ücret tespiti yapılarak karar verilmesi gerekirken yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
 
 ## Yargıtay 23. HD 2020/3593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614557000)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyelerinden olduğunu, 14/06/2015 tarihinde yapılan genel kurul toplantısında tutanağın 7. sırasında karara bağlanan ibra edilmeyen yönetim kurulu üyeleri için tazminat davası açılmasının gündemde yer almamasına rağmen genel kurulda oylanarak oy çokluğuyla tazminat davası açılmasına karar verildiğini, yine bilançonun oylanmasının gündemde olmamasına rağmen oy çokluğu ile oylanarak reddedildiğini, genel kurul tutanağının 9,11,12 ve 17.maddelerinde de alınan kararların gündemde olmadığı halde, görüşülerek oy çokluğu ile kabul edildiğini, alınan kararların yasaya ana sözleşmeye ve iyi niyet kurallarına aykırı olduğunu ileri sürerek, genel kurulda alınan bu kararların iptalini talep ve dava etmiştir.
 
@@ -80,6 +88,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11. Huk
 
 ## Yargıtay 23. HD 2020/2341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590733100)
+
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre; hakkındaki "görevi suistimal" nedeniyle mahkumiyet kararının kesinleştiği 26.02.2004 tarihinden sonra yönetim kurulu üyesi seçilme yeterliliğini yitiren ... tarafından genel kurulun toplantıya çağrılması ve toplantıda bu şahıs ile ...n yönetim kurulu üyesi olarak seçilmelerinin 22.04.2007 tarihli Genel Kurul'da alınan kararları mutlak butlanla batıl hale getirdiği ve alınan kararların ileriye dönük etkiye sahip olmadığının anlaşıldığı, zira her iki şahsın genel kurul toplantısı öncesi kesinleşen mahkumiyet kararı ile yönetim kuruluna seçilme yeterliliklerini kayıp ettikleri ve iptali istenen Genel Kurulu toplantıya çağırma yetkilerinin de ortadan kalkmış olduğu, bu yönde Kooperatif Kanunu 56.
 
 …
@@ -93,6 +103,8 @@ Eldeki davada, yönetim kurulu üyeleri hakkında mahkumiyet kararı verilmesi s
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl-birleşen davalarda davalı kooperatif vekilinin diğer temyiz itirazlarının reddine, (2) ve (3) numaralı bentlerde açıklanan nedenlerle, asıl ve birleşen davalarda davalı vekilinin temyiz itirazlarının kabulü ile asıl ve birleşen dava yönünden hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/3691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541214500)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu ... arası minibüs hattını 4.250 YTL. karşılığında satın aldığını yönetim kurulunun 22.09.2006 tarihli ve 2006/17 no.lu kararı ile hakkında ihraç kararı verildiğini ihraç kararının iptal edilmesine rağmen tekrar ortaklığa alınmadığını ayrıca 23.06.2007 tarihli olağan genel kurulda müvekkilinin tekrar ortaklığa alınmamasına çalışma yapan 7 araçtan 1000 YTL. alınmasına karar verildiğini, mahkeme kararının tanınmadığını maddi ve manevi zarara uğradığını ileri sürerek genel kurul kararının iptalini, 5.000 YTL. maddi ve 3.000 YTL. manevi tazminatın reeskont faiziyle davalılardan müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -112,6 +124,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2015/7101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132719400)
+
 Davalı vekili, davaların reddini istemiştir.
 
 …
@@ -124,6 +138,8 @@ Kayıtlı ortak sayısı üzerinden değil, her kararın görüşmesine ve oylam
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davacı H.. A.. vekilinin karar düzeltme isteminin reddine, (2-a) numaralı bentte açıklanan nedenlerle, asıl davada davacı M.. T.. vekili ile birleşen davada davacı K.. K..r vekilinin diğer karar düzeltme itirazlarının reddine, (2-b) numaralı bentte açıklanan nedenlerle, karar düzeltme itirazlarının kabulü ile Dairemizin 22.09.2014 tarih ve 5358 E., 5833 K. sayılı onama ilamı anılan kararlar yönünden kaldırılarak, yerel mahkeme kararının asıl davada davacı M.. T.. ve birleşen davada davacı K.. K.. yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7034 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117645100)
 
 Davacılar vekili, müvekkillerinin, davalı kooperatifin 05.03.2011 tarihinden önceki yönetim kurulu üyeleri olduğunu, 05.03.2011 tarihinde yapılan genel kurul toplantısında, UEDAŞ’a ait elektrik faturası gideri, Belediye Başkanlığı'na ödenen su faturaları gibi ortak gider faturalarının yeterince açıklığa kavuşturulmadığı, yaz sezonunda 700.000,00- 800.000,00 TL tutarında su faturaları ödendiği, bu miktarların mevsime göre çok olduğu, bu tutarların gerçek durumu yansıtmadığı, gerçek tüketimden fazla ödeme gösterildiği iddia edilerek, genel kurul kararının 6. maddesi ile, müvekkillerinin oyçokluğuyla ibra edilmemelerine karar verildiğini, bu kararın somut verilere dayanmadığını, söylentilere dayanılarak bu şekilde karar verildiğini, kararın yeterli çoğunlukla alınmadığını, bu nedenlerle hukuki dayanağının bulunmadığını ileri sürerek, 05.03.2011 tarihli genel kurul kararının 6. maddesinin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -143,6 +159,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2015/6412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118829600)
+
 Davacı vekili, davalının davacı kooperatifin site yerleşim planında oto kaporta-boya iş koluna tahsisli dükkanı kiralayıp oto yedek parçası satışı yapmak suretiyle site yerleşim planı ve kooperatif anasözleşmesini ihlal ettiğini, iş yerlerinin kooperatif anasözleşmesinin 10. maddesinde sayılan meslek grupları dışında kullanılmasının yasak olduğunu ileri sürerek, davalının bu faaliyetinin yasaklanması suretiyle hukuka aykırılığın giderilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, iş yerlerinin müvekkilinin haricinde başkaları tarafından da aynı şekilde yerleşim planında gösterilen şekle aykırı kullanıldığını, ancak sadece müvekkiline karşı dava açıldığını savunarak, davanın reddini istemiştir.
@@ -158,6 +176,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/2889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/204825800)
+
 Davacı vekili, müvekkilinin 26.11.2010 tarihinde davalı kooperatiften istifa ettiğini, istifa talebinin 30.11.2010 tarihli yönetim kurulu toplantısında kabul edildiğini, ancak sermaya katılım payının iade edilmediğini ileri sürerek, müvekkillerinin davalı kooperatife üye olduğu süre boyunca ödediği 3.500,00 TL'nin 30.11.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmişlerdir.
 
 Davalı vekili, davacının davalı müvekkilinin eski üyesi olduğunu, davacının kendi talebi üzerine üyelikten çıkarıldığını, kooperatife 3.183,06 TL borunun bulunduğunu, davanın hukukî dayanaktan yoksun bıraktığını savunarak, davanın reddine karar verilmesini istemiştir.
@@ -171,6 +191,8 @@ Buna göre, mahkemece, tüm kooperatif malvarlığı, aktif ve pasifi göz önü
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/1887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201329400)
 
 Davacı vekili, müvekklinin davalı kooperatifin üyesi iken yönetim kurulunun 12.11.2012 tarihli kararı ile çalışma yönetmeliğine ve kooperatifin menfaatlerine aykırı hareket ettiği gerekçesi ile ihraç edildiğini, ihraç kararının yasaya ve anasözleşmeye aykırı olduğunu ileri sürerek, iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -193,6 +215,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/1663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200860200)
+
 Davacı vekili, ... Ticaret Mahkemesi'ne sunduğu dava dilekçesinde, müvekkilinin davalı kooperatifin ortağı iken 26.04.2012 tarihli yönetim kurulu kararı ile birikmiş 1.000,00 TL borcun ödenmemesi nedeniyle ihraç edildiğinin noter ihtarnamesi ile tebliğ edildiğini, çıkarma kararına dayanak genel kurul toplantısının yapıldığına ilişkin bildirimin usulüne uygun yapılmadığını, ihraca genel kurulca karar verilebileceğini, çıkarma kararının ortaklar defterine yazılmadığını, kooperatif adı altında yapılan işlemlerin site yönetimini kapsadığını, kooperatifin tasfiye edilmesi gerektiğini, öncelikle icra takibi yapılabilecekken ihraç kararı verilmesinin kötüniyetli olduğunu, kooperatifin tüm ihtarnamelerinde tescilli adresi dışında bir adres bildirdiğini ileri sürerek, ihraç kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili, kooperatif merkezinin ... olduğunu, bu sebeple yetkili mahkemenin Kızılcahamam Mahkemesi olduğunu, davacının aidatlarını üyeliğinden bu yana ödemediğini, bu nedenle 2. kez ortaklıktan çıkarıldığını, çıkarmaya ilişkin tüm işlemlerin anasözleşmeye ve yasaya uygun olarak yapıldığını, kooperatifin yapılacak birçok inşaat ve ek işinin bulunduğunu, bu sebeple site yönetimi gibi bir hususun söz konusu olmadığını savunarak, davanın reddini istemiştir.
@@ -206,6 +230,8 @@ Davalı vekili, kooperatif merkezinin ... olduğunu, bu sebeple yetkili mahkemen
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün re'sen BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199712200)
 
 Davacı vekili,... 1084 ada, 5 parsel nolu gayrimenkuldeki 15 nolu dairenin maliki olan davalının kooperatif üyeliğinin yok hükmünde olduğunu, davalının üyeliğe kabul edildiği tarihte boş üyeliğin olmadığını ve asıl üyelik hakkının ... adına olduğunu ileri sürerek, taşınmazın tapu kaydının iptali ile davacı kooperatif adına tesciline karar verilmesini talep ve dava etmiştir.
 

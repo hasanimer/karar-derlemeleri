@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2013/4257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437862400)
+
 Davacı vekili dava dilekçesinde, mevkii ve sınırlarını açıkladığı taşınmazların 20 yılı aşkın bir süreden beri vekil edeninin zilyet ve tasarrufunda bulunduğunu, 60-70 dönüm miktarında olduğunu açıklayarak dava konusu yerin vekil edeni adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
 Davalı ... vekili 22.02.2010 havale tarihli cevap dilekçesinde, dava konusu taşınmazın taşlık ve kayalık niteliğinde bulunduğunu, imar ve ihyaya kazanılacak yerlerden olmadığını açıklayarak davacının davasının esastan reddine, dava konusu yerin ... adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
@@ -38,6 +40,8 @@ Fakültesinin toprak bölümünde uzman akademisyenler aracılığıyla taşınm
 Davalı ... vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabulüyle hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428.
 
 ## Yargıtay 8. HD 2013/3153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433926700)
 
 Davacı ... vekilleri dava dilekçelerinde; ...Kadastro Mahkemesi'nin 1986/81 Esas ve 2006/6 Karar sayılı kararıyla 829 sayılı parselin davalı ... adına tapuya kayıt ve tesciline karar verildiğini, bu parselin 1930 yılından beri vekil edeni ve miras bırakanları tarafından tasarruf edildiğini, vekil edeninin babası ...'nın 1951 yılında ölümünden sonra, 1962 yılında tüm mirasçıların olurlarıyla terekenin taksim edilmesi sonucu dava konusu yerin vekil edenine düştüğünü, halen onun tarafından tasarruf edildiğini, ... Kadastro Mahkemesi'nden verilen davadan ve karardan vekil edeninin haberdar olmadığını, hükmün yokluğunda kurulduğunu, dava konusu parseli ... ve annesi ile bir ilgisinin bulunmadığını açıklamışlar ve 829 sayılı parselin davalı adına bulunan tapu kaydının iptali ile vekil edeni adına tapuya tesciline karar verilmesini istemişlerdir.
 
@@ -57,9 +61,13 @@ Davacı vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabulüyl
 
 ## Yargıtay 8. CD 2013/2075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118987600)
+
 Davaya konu silahın atışa elverişli olup olmadığı ve 6136 sayılı Yasa kapsamında olup olmadığı hususun Adli Tıp Kurumu, Emniyet Kriminal veya Jandarma Kriminal Laboratuvarından alınacak rapor ile kesin olarak saptandıktan sonra sanığın hukuki durumunun değerlendirilmesi gerekirken, Adalet Komisyonu bilirkişi listesinde ismi bulunmayan polis memuru tarafından düzenlenen 08.02.2011 tarihli ön inceleme raporuna dayanılarak eksik araştırmayla yazılı biçimde hüküm kurulması, …
 
 ## Yargıtay 8. HD 2013/911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/244055400)
 
 Davacı vekili,... Köyü'ndeki,....... Köyü yolunun üst tarafında, güneyinde boşluk,...., kuzeyinde yol, batısında boşluk, doğusunda.... ile çevrili 8-9 dönüm miktarındaki, sabit sınırlı tarlayı 30-35 yılı aşkın bir süredir nizasız fasılasız ekip biçerek müvekkilinin kullandığını, Hazine, orman veya başkası ile ilgisinin bulunmadığını ileri sürerek, taşınmazın müvekkili adına tapuya tesciline karar verilmesini istemiştir.
 
@@ -76,17 +84,23 @@ Açıklanan nedenle davalı Hazine temsilcisinin temyiz itirazlarının kabulü 
 
 ## Yargıtay 8. CD 2012/31976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138207700)
+
 Suça konu muşta üzerinde yeminli bilirkişi marifetiyle veya polis kriminal laboratuvarında inceleme yaptırılarak 6136 sayılı Yasa kapsamında olup olmadığı kesin biçimde saptanıp sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, Adalet Komisyonu Bilirkişi listesinde adı bulunup bulunmadığı da anlaşılamayan, soruşturmada bilgisine başvurulan yemini yaptırılmayan bilirkişinin harici gözleme dayanan görüş ve raporuna dayanarak eksik araştırmayla yazılı biçimde hüküm kurulması, …
 
 Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay 12. CD 2012/24538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959661400)
+
 “5271 Sayılı Ceza Muhakemesi Kanununa Göre İl Adli Yargı Komisyonlarınca Bilirkişi Listelerinin Düzenlenmesi Hakkında Yönetmelik Gereğince Tespit Edilen Sivas İli 2007 Yılı Bilirkişi Listesi”nde kaydı bulunmayan ve raporu hükme dayanak yapılan bilirkişi ...'nın kimlik bilgilerinin tespit edilmemesi ve bilirkişiye yemin verilmemesi suretiyle 5271 sayılı CMK'nın 64/6. maddesine aykırı davranılması, …
 
 Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 12. CD 2012/22900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959737300)
 
 Olayın oluş şekli, sanığın asli kusurlu oluşu ve mağdurda meydana gelen zararın ağırlığı dikkate alınarak temel ceza tayininde asgari hadden ayrılınması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, raporu hükme esas alınan bilirkişinin İstanbul Adli Yargı Adalet Komisyonu Başkanlığı bilirkişi listesinden seçilmiş olması ve bilirkişi yemin tutanağının sahteliğinin iddia edilmemiş olması karşısında tebliğnamede bozma öneren 1 numaralı görüşe iştirak edilmemiştir.
 
@@ -96,6 +110,8 @@ Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gere�
 
 ## Yargıtay 12. CD 2012/18440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958557800)
+
 11.2007 ve 29/11/2007 tarihli Cumhuriyet Başsavcılığında alınan müşteki ve şüpheli ifadelerine dair tutanakların zabıt katibi tarafından imzalanmadığı görülmüş ise de, tutanakların ifadeleri alan Cumhuriyet savcısı tarafından imzalandığı ve tutanaklarla ilgili sahtelik iddiası bulunmadığından ; mahkemece olaydaki kusur durumunun belirlenmesi için görevlendirilen trafik polisi bilirkişinin İzmir Adli Yargı İlk Derece Mahkemesi Adalet Komisyonu Başkanlığının 2008 yılı bilirkişi listesinde yer aldığı ve CMK'nın 64/5. maddesi uyarınca komisyonca başlangıçta yeminleri yaptırılmış olup görevlendirildikleri işlerde yeniden yemin verilmesi gerekmediğinden ve sanığa ait sürücü belgesi sureti UYAP ortamından alınıp dosya arasına konulmakla, tebliğnamedeki bozma isteyen görüşlere iştirak edilmemiştir.
 
 …
@@ -104,11 +120,15 @@ Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere ve gerekçe
 
 ## Yargıtay 12. CD 2012/15238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957816200)
+
 Adli Yargı İlk Derece mahkemesi adalet komisyonu bilirkişi listesinde yer alan bilirkişinin düzenlediği ve dosya içeriği ile uyumlu raporun varlığı karşısında ve takdiri indirim nedeni ile mahkemece teşdit uygulanırken dayanılan gerekçelerde bir çelişki olmaması nedenleri ile tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin maktülünde olayda kusuru bulunduğuna ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2012/12868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988820800)
 
 Davacılar vekili dava dilekçesinde, mevkii ve sınırlarını açıkladıkları taşınmazı vekil edenlerinin zilyet ve tasarrufunda bulunduğunu, önceleri miras bırakanları ...tarafından kullanıldığını, ...’ın 1980 yılında ölmesi üzerine davacıların müştereken tasarruf ettiklerini, kadastro çalışmaları sırasında taşlık niteliğiyle tespit harici bırakıldığını açıklayarak toplam 49810 m2 yüzölçümlü taşınmazın TMK.nun 713. maddesi gereğince ½ oranında davacılar adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -132,6 +152,8 @@ Davalı Hazine vekili ile Köy Tüzel Kişiliği temsilcisinin temyiz itirazlar�
 
 ## Yargıtay 8. HD 2012/12546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988458800)
+
 Davacı vekili dava dilekçesinde, 190 ada 32, 125 ada 128, 125 ada 130, 260 ada 3 ... parsellerin vekil edeninin eşi ...’ın babası...’a ait iken ölümü ile vekil edeninin eşi Şerife’ye kaldığını, onun tarafından da vekil edenine devir ve teslim edildiğini, zilyetliğin vekil edeninde olduğunu açıklayarak kadastro çalışmaları sırasında hatalı olarak Hazine adına yapılan tespit ve tescile dayalı tapu kayıtlarının iptali ile vekil edeni adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
 Davalı Hazine vekili davanın reddine karar verilmesini savunmuştur.
@@ -148,6 +170,8 @@ değerlendirilerek bir karar verilmesi gerekirken, eksik araştırma ve inceleme
 Davacı ve davalı Hazine vekillerinin temyiz itirazları bu nedenlerle yerinde olduğundan kabulüyle hükmün 6100 ... HMK.nun Geçici 3. maddesinin yollamasıyla 1086 ... HUMK. nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2012/12545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988457900)
 
 Davacı vekili dava dilekçesinde, vekil edeninin 21.09.1987 tarihinde ... 7. Noterliği tarafından düzenlenen zilyetliğin devir sözleşmesiyle miras bırakan babası ...’e ait mevki ve sınırlarını açıkladığı 2 parça taşınmazı babasından 1.200,00 TL ile satın aldığını, kadastro çalışmaları sırasında istedikleri taşınmazların 114 ada 172 ve 109 ada 40 parsel numaralarını aldığını, anılan taşınmazlarda 2/8 payın babasına düştüğünü, kadastro çalışmaları sırasında bu payın verasete iştirak biçiminde tüm mirasçılar adına tespit ve tescil edildiklerini açıklayarak vekil edeninin babasından satın aldığı 2/8 pay bakımından tapu kaydının iptali ile vekil edeni adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -169,6 +193,8 @@ Davacı vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabulüyl
 
 ## Yargıtay 11. HD 2012/11335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061307500)
+
 Davacı vekili, müvekkiline ait ve davalı şirkete sigortalı bulunan işyerinin 11.04.2006 tarihinde meydana gelen yangın sonucunda uğradığı hasar bedelinin, usulüne uygun müracaata rağmen ödenmediğini ileri sürerek, şimdilik (90.000) TL'nın temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, yetki ve esas yönünden davanın reddini savunmuştur.
@@ -186,11 +212,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 2. CD 2012/9783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927487600)
+
 Raporu hükme esas alınan bilirkişi yemin tutanağında hakim imzası eksik ise de, dosya üzerinde inceleme yapan bilirkişinin, İl Adli Yargı Adalet Komisyonu tarafından düzenlenen listede yer alan ve önceden yemini yaptırılan bilirkişiler arasından atandığı anlaşıldığından ve toplanan deliller, gerekçe, hakimin kanaat ve takdirine göre verilen beraat kararında bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
 
 Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA …
 
 ## Yargıtay 12. CD 2012/9779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949885000)
 
 Hazırlık aşamasında sunduğu 02/09/2009 tarihli raporu hükme dayanak olarak alınan ve bilirkişi listesinden seçilip seçilmediği anlaşılamayan ...'in, açık kimliğinin tespit edilmemesi ve yemini yaptırılmaması sureti ile CMK'nın 62. maddesi yollaması ile 58/1. ve 64/6. maddelerine muhalefet edilmesi, …
 
@@ -198,11 +228,15 @@ Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş o
 
 ## Yargıtay 2. CD 2012/7381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/92137600)
+
 Dosyada bulunan tutanak öncesi tüketim belgelerinden 15.10.2006 ile 28.09.2007 tarihleri arasında sayacın tüketim kaydetmediğinin ve endeksin “17383” rakamını gösterdiğinin anlaşılması, duruşma sırasında bilirkişi olarak dinlenilmesine karar verilen ve görüşü hükme esas alınan bilirkişi ...’ın, uzmanlık alanı ile İl Adli Yargı Adalet Komisyonu tarafından düzenlenen listede yer alan bilirkişiler arasından atanıp atanmadığının belirtilmemesi karşısında, Sayaç Ayar Servisince düzenlendiği belirtilen rapor getirtilerek, usulüne uygun olarak atanacak uzman bilirkişiden anılan dönemde sayacın tüketim kaydetmemesi ile ilgili görüş alındıktan ve bu durumun nedeni kesin olarak belirlendikten sonra, sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken, tüketimler arasında somut bir karşılaştırma içermeyen ve sayacın 15.10.2006-28.09.2007 tarihleri arasında tüketim kaydetmemesine dair bir değerlendirmede bulunmayan, uzmanlık alanı belirsiz bilirkişinin yetersiz görüşlerine dayanılarak yazılı şekilde beraat kararı verilmesi, …
 
 Bozmayı gerektirmiş katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı istem gibi BOZULMASINA …
 
 ## Yargıtay 8. HD 2012/6991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617623200)
 
 Davacı dava dilekçesinde; 157 ada 26 sayılı parselin babasından intikal ettiğini, kadastro çalışmaları sırasında ½’şer pay oranında kendisi ile davalı adına tapuya kayıt edildiğini, ancak yapılan kadastro tespitinin hatalı olduğunu, 1.3.2008 tarihinde davalı kardeşi ile yaptıkları sözleşme uyarınca, bu yerin kendisine verildiğini, o tarihten beri taşınmazın tamamının kendisi tarafından tasarruf edildiğini, muris ...’in mirasçıları arasında da taksimin yapıldığını açıklayarak 157 ada 26 sayılı parselde davalı adına tapuda kayıtlı bulunan ½ pay bakımından tapu kaydının iptali ile adına tapuya tesciline karar verilmesini istemiştir.
 

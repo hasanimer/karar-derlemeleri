@@ -86,6 +86,8 @@ Bu durumda İlk Derece Mahkemesince; davacının iptali istenen genel kurul madd
 
 ## Erzurum BAM 3. HD 2026/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207712500)
+
 Dava, kooperatif yöneticilerinin sorumluluğundan kaynaklı tazminat talebine ilişkindir.
 
 …
@@ -100,6 +102,8 @@ Maddesi kapsamında müteveffa davalılar tarafından usul ve yasaya aykırı ye
 ...-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/...-b-... maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185320800)
 
 Mahkemece; mevcut dava ve bir kısım birleşen dava heyetli olarak görülmüş ise de; birleşmeden sonra 09/02/2011 tarih ve 6110 sayılı Kanunun 13. maddesi ile asliye ticaret mahkemelerinin tek hakimli olacağı düzenlemesinin getirildiği ve dosyanın tek hakimli olarak devam ettiği anlaşıldığından davacı vekillerinin dosyanın heyetli görülmesi gerektiği yönündeki itirazlarının yerinde görülmediği, mevcut dosya davacısı ve birleşen dosya davacılarının 05/06/2005 tarihli olağan genel kurulun 5 nolu gündem maddesinde alınan küçük çarşı grubunu temsil eden 28 adet dükkan sahibi ortaklardan kooperatif aleyhine elde ettikleri rant kadar 90.000,00 TL ödeme kararının kesinleşen Bakırköy 2.
 
@@ -119,6 +123,8 @@ Bakırköy 6. Asliye Ticaret Mahkemesinin 2014/326 Esas, 2024/909 Karar sayılı
 
 ## İzmir BAM 11. HD 2025/1597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180809600)
+
 Davacı yanca ileri sürülen istinaf istemi ile davalı kooperatifin iptale konu genel kurul toplantısının Ana Sözleşmenin 62. maddesi kapsamında toplantı yeter sayısı sağlanmadan yapılmasının emredici düzenlemeye aykırı olduğu ve bu nedenle de yoklukla malul olduğu yönündeki iddiası kapsamında mahkemece söz konusu sözleşmenin 60/3 maddesi kapsamında toplantı yeter sayısının mevcut olduğu belirtilmekle bu yönden değerlendirmenin ana Sözleşmedeki olağan genel kurul toplantısına yönelik toplantı yeter sayısının nasıl belirlendiğinin tespiti sonucu gidilmesi gerektiği kabul edilerek bu kapsamda yapılan inceleme neticesinde kooperatif Ana Sözleşmesinin 60. ve 62. maddelerinde toplantı yeter sayısı bakımından düzenleme olmakla birlikte söz konusu maddelerin birbirlerinden bağımsız olarak düşünülmesi mümkün olmadığı gibi esasen birbirlerine aykırı da olmadıkları, buna göre her iki sözleşme maddesine göre olağan genel kurul toplantısı yönünden toplantı yeter sayısının katılma hakkı olan üyelerin çoğunluğuna karşılık geldiği buradan hareketle 76 üye barındıran davalı kooperatifin 39 üye ile toplantıya başlayabileceği ancak iptali istenen 2021 yılı genel kurul toplantısının önceden 15/06/2022
 tarihinde yapılması planlanmış ise de toplantı için yeterli sayıya ulaşılamaması nedeniyle ertelenmekle 30/06/2022 tarihinde yapılmasının kararlaştırıldığı, iptali istenen 30/06/2022 tarihli genel kurulun ikinci toplantı olduğu göz önüne alındığında artık toplantı yeter sayısının Ana Sözleşmenin 60/3 maddesi kapsamında belirlendiği üzere 6 kişi (sözleşmenin 60/1 maddesine göre 1 başkan, 1 başkan vekili, 2 katip ve 2 oy ayırıcısı sayısı göz önüne alındığında) olduğunun kabulü ile söz konusu 30/06/2022 tarihli toplantının ise davacının da katıldığı şekilde toplam 17 üye ile yapıldığı görülmekle iddianın aksine toplantı yeter sayısının mevcut olduğu kabul edilerek bu phususa dair mahkeme görüşü yerinde ve isabetli olup bu yönden davacı yanın istinaf isteminin yerinde olmadığı anlaşılmıştır.
 
@@ -129,6 +135,8 @@ tarihinde yapılması planlanmış ise de toplantı için yeterli sayıya ulaş�
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183700500)
 
 Davacılar vekili dava dilekçesi ile; müvekkillerinin davalı kooperatifin ortakları olduğunu, davalı kooperatifin usulsüz olarak 21 yeni üye kaydı yaptığını, bu üyelerin katılımı ve oyları ile 05/09/2012 tarihli genel kurul toplantısında kooperatife ait Eyüp İlçesi, Kemerburgaz mevkii, .../2 parsel sayılı taşınmazın düşük bedelle davalı ...'e satılmasına karar verildiğini, Bakırköy 1. Asliye Ticaret Mahkemesinin 2012/486 Esas sayılı dosyasında anılan genel kurul kararının iptali için dava açıldığını, taşınmazın davalı adına tescilinin usulsüz genel kurul kararına dayandığını ileri sürerek davanın kabulü ile anılan taşınmazın tapu kaydının iptali ile kooperatif adına tescilini talep ve dava etmiştir.
 
@@ -151,6 +159,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 1. Asliye Ticaret 
 
 ## İstanbul BAM 17. HD 2025/1527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183698300)
+
 Davalı vekili cevap dilekçesinde özetle; genel kurulda alınan 8 nolu kararın, kanuna, ana sözleşmeye, afaki iyi niyet ilkelerine, ortaklar arasındaki eşitlik ilkesine aykırı olmadığını, tam aksine Kooperatif ortaklarının 2005 yılındaki hatasından vazgeçmesi niteliğinde olduğunu ve alınan kararın ortaklar arasındaki eşitliği tahkim ettiğini belirterek davanın reddine karar verilmesini savunmuştur.
 
 …
@@ -166,6 +176,8 @@ ATM'nin 2019/541 Esas 2021/379 Karar sayılı kesinleşen dosyasında, 05.06.200
 Davalı ve fer'i müdahillerin istinaf başvurusunun KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesinin 2022/611 Esas, 2023/566 Karar ve 08/06/2023 tarihli kararının HMK'nun 353/1.b.2 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/1337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158929700)
 
 İlk derece mahkemesince 03/03/2025 tarihli ara karar ile; " ... Davacılar verilinin davalı kooperatife kayyım atanması talebinin REDDİNE ...
 

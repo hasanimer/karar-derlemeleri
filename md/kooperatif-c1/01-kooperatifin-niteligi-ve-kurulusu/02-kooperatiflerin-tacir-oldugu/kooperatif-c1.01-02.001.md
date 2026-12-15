@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2022/566 E., 2024/563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059261400)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -32,6 +34,8 @@ Nitelikli dolandırıcılık (tacir veya şirket yöneticisi olan ya da şirket 
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının yukarıda belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 15. D. 2016/4711 E., 2017/6538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407259800)
 
 Davacı tarafından anılan mahkeme kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -52,6 +56,8 @@ Bu nedenle kooperatiflerin nitelikleri hukukî bakımdan tartışma konusu olmak
 
 ## Yargıtay HGK 2023/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895627000)
+
 Davalı vekili; talebin zamanaşımına uğradığını, davacının öncelikle kuruma başvuruda bulunması gerektiğini, 11.03.2004 tarihli talebin müşteri devrine ilişkin olduğunu, taşıma bedeli talebine ilişkin olarak müvekkiline yapılan başvurunun 26.02.2009 tarihinde yapıldığını, bu başvurunun reddi ile idari yargıda dava açılması gerektiğini, bu sebeple mahkemenin görevsiz olduğunu, nakil hatlarının devrine dair bir iptal kararı bulunmadığından hukuka uygun devirler nedeniyle tazminat talebinde bulunulamayacağını, davacının dağıtım bölgesindeki tüm hatların Yüksek Planlama Kurulunun (YPK) 10.07.2010 tarihli kararıyla devredildiğinden davacının geçmişe yönelik talep hakkının bulunmadığını, devir sürecindeki aksaklıklarda müvekkilinin kusurunun bulunmadığını, davacının fiilen hizmet vermediği döneme ilişkin hak talep edemeyeceğini, zararın ispatlanamadığını belirterek davanın reddini savunmuştur.
 
 …
@@ -63,6 +69,8 @@ Bu teşebbüslerin 6102 sayılı Türk Ticaret Kanunu (TTK) kapsamında incelenm
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2009/433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76948900)
 
 Davalı, dava konusu taşınmazın encümen kararı ile davacıya kiralandığını,satış yapılmadığını, davanın reddini savunmuştur.
 
@@ -82,6 +90,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay 6. HD 2025/3770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192344600)
+
 Somut olayda asıl davada davacı arsa maliklerince, villaların gecikmesine dayalı gecikme tazminatı ve cezai şartın sözleşmenin 22. maddesinde oranı taraflarca belirlenmiş akdi faiziyle birlikte davalıdan tahsili talep edilmiş, mahkemece 14.06.2016 tarihli karar ile hükmedilen gecikme ve cezai şartın yıllık %18 faiziyle tahsiline dair verilen kararın asıl davada davacı arsa sahiplerince temyizi üzerine faize ilişkin temyiz itirazları Dairemizin 25.10.2018 tarihli kararı ile reddedilmiştir. Ne var ki, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun 12.11.2021 tarih ve 2020 / 2 Esas 2021/ 3 K. sayılı ilâmı ile kooperatiflerin tacir olduğu kabul edilmiştir. Yukarıda açıklandığı üzere, Yargıtay bozma ilamından sonra yeni bir içtihadı birleştirme kararının çıkarılmış olması usulî kazanılmış hakkın istisnası olup mahkemece taraflar arasındaki akdi ilişki değerlendirilerek faize hükmedilmesi gerekirken, bu hususun gözden kaçırılarak hüküm kurulması doğru olmamıştır.
 
 …
@@ -89,6 +99,8 @@ Somut olayda asıl davada davacı arsa maliklerince, villaların gecikmesine day
 (3.a ) no.lu ve (4) no.lu bentte açıklanan nedenlere, asıl davada davacı birleşen davada davalı ... mirasçılar vekilinin, (3.b) no.lu bentte açıklanan nedenlerle de asıl davada davalı-birleşen davada davacı vekilinin karar düzeltme talebinin KABULÜ ile Dairemizin 22.05.2025 tarihli 2024/2824 Esas, 2025/2173 Karar sayılı onama ilamı KALDIRILARAK yerel mahkeme kararının anılan taraflar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/3170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178918000)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... Belediye Başkanlığı ile aralarında 09.04.2008 tarihli arsa payı karşılığı inşaat sözleşmesi imzaladıklarını, ancak belediyenin haksız olarak sözleşmeyi feshettiğini, yaptıkları inşaatların bedelinin de ödenmediğini belirterek, ıslah ederek talep ettikleri 2.360.146,68 TL inşaat bedelinin davalı belediyeden ticari avans faiziyle tahsilini talep etmiştir.
 
@@ -106,6 +118,8 @@ Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulü ile,
 
 ## Yargıtay 1. HD 2024/5633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104015800)
+
 1\.
 
 …
@@ -121,6 +135,8 @@ Hal böyle olunca, birleştirilen davanın davalılar ..Bankası A.Ş. ile ... E
 
 ## Yargıtay 11. HD 2024/3504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043198400)
+
 Davalı vekili cevap dilekçesinde; davalının, 1980 yılından beri Kocaeli'de beyaz eşya ve mobilya sektöründe hizmet verdiğini, kuruluşundan itibaren en iyiyi ve en kaliteliyi sunmayı kendisine prensip edinen davalıya ait olan firmanın, sektörünün en iyileri ve en tercih edilenlerini müşterilerine sunmak için, beyaz eşya ve elektronik eşyada Arçelik, mobilya ve ev tekstilinde İstikbal - Bellona – Mondi - Zett markalarının bayiliğini, Ankara ve İnegöl tarzı mobilyanın her çeşidini bünyesine almış ve bunları bölgenin en büyük mağazalarında müşterilerine sunarak Kocaeli ile beraber Marmara bölgesi ve batı Karadeniz başta olmak üzere tüm Türkiye’yi kapsayacak şekilde müşterilerine en iyi hizmeti vermeye çalışmakta olduğunu, 01.05.2006 tarihinde ağırlıklı olarak Kocaeli ili girişimcilerinin bir araya gelerek kurduğu S.S Dayanıklı Tüketim Malları ve Mobilyacılar Toplu İşyeri Yapı Kooperatifi'nin (MOBESKO) 28.06.2006 tarihinde yatırımını gerçekleştirdiği 91.578 m² yüzölçümüne sahip arsasını satın aldığını, 26.05.2007 tarihinde ise MOBESKO’nun temeli atılarak, projenin inşaatına başlamış ve Mayıs 2010 tarihinde ticari hayata başlamış olduğunu, bu denli önemli ve büyük bir mağazalar
 birleşiminin Yönetim Kurulu Başkanlığı'nı yapan davalının, Körfez Halı ve Mobilya Mağazası ile de insanlara mobilya alanında hizmet etmeyi düstur edindiğini, davalının, faaliyet alanı gereği mobilya alanında hizmette bulunduğunu, lakin davacı tarafın, yalnızca uyku ürünleri sektöründe hizmet vermekte olup davalı ile faaliyet alanlarının birbirinden farklı olduğunu, davacı tarafın, dava dilekçelerinde de belirttiği gibi baza, yatak, karyola vb. uyku ürünleri alanında faaliyet gösterdiğini, kaldı ki ticaret unvanın da da "...
 
@@ -133,6 +149,8 @@ Mobilya markasının tamamen hükümsüz olduğu iddia edilmiş ise de iltibas i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989749300)
 
 İlk Derece Mahkemesi kararı davacı vekilince duruşmasız, davalı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 05.12.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -154,6 +172,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile Ürgüp Asliye Hukuk Mahkem
 
 ## Yargıtay 5. HD 2022/9097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793354300)
+
 Dava, maddi tazminat istemine ilişkindir.
 
 Davacı vekili, taraflar arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, davacı yüklenicinin edimlerini yerine getirdiği halde, davalı arsa sahibinin, davacıya ait bağımsız bölümleri zamanında devretmediğini ileri sürerek, bu nedenle oluşan zararın tahsilini talep ve dava etmiştir.
@@ -163,6 +183,8 @@ Davacı vekili, taraflar arasında arsa payı karşılığı inşaat sözleşmes
 Öğretide de, Kooperatifler Kanunu'nun 1. maddesinde 2004 yılında yapılan değişiklik ile kooperatifin tacir olup olmadığı hususundaki tartışmanın noktalandığı ve kooperatifin şirket niteliğinde bulunduğunun vurgulandığı, 6102 sayılı TTK'nın 124/1. maddesi ile de ticaret şirketi niteliğinde olduğunun bir kez daha teyit edildiği, kooperatifin tacir sayılmayacağı yönündeki yorumun kanuna aykırı bir yorum faaliyeti olduğu, 07.11.1945 gün ve 1944/8 E., 1945/14 K. sayılı Yargıtay İçtihadı Birleştirme Genel Kurulu kararında da tespit edildiği üzere kooperatifin "... ticari işletme işletip işletmediğinden bağımsız olarak (hukuki) şekli (kalıbı) dolayısıyla tacir..." olduğu ifade edilmektedir. Hâl böyle olunca, eldeki davaya bakma görevi 6102 sayılı TTK'nın 4/1. maddesi uyarınca ticaret mahkemesine ait olup, davanın Ankara 13. Asliye Ticaret Mahkemesi'nde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 11. HD 2022/7691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858409100)
 
 Davacı vekili, davacı kooperatifin eski başkan ve başkan yardımcıları olan ...ve ... tarafından imzalanarak düzenlenen 21.05.2007 tanzim, 30.07.2007 vade tarihli, borçlusu davacı kooperatif, alacaklısı davalılardan ...'e ait olan Evren Müzik ... Ltd. Şti. olan 125.000,00 TL bedelli bir adet karşılıksız senedin davalı ...'e verildiğini, davalı ...'in senedi önce şirket yetkilisi olarak kendi adına, sonra da ... isimli şahsa ciroladığını, ...'nın da senedi ...'a ciro ettiğini ve bu şahıs tarafından icra takibi başlatıldığını, icra takibi aşamasında iken de senetle ilgili menfi tespit davası devam etmekte iken, bu sefer 04.05.2012 tarihinde ... isimli şahsa temlik yapıldığını, Eskişehir 3.
 
@@ -183,6 +205,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar ..., ... ve ... vekilinin te
 
 ## Yargıtay 6. HD 2022/5347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850550400)
+
 Davacı vekili, davalı arsa sahipleri ile dava dışı ... arasında 13.07.1995 tarihinde düzenlenen arsa payı karşılığı inşaat sözleşmesinin yüklenici tarafından 21.07.1995 tarihinde müvekkiline devredildiğini, sözleşme uyarınca müvekkilinin arsa sahiplerine düşecek olan B bloğu tamamen bitirdiğini, üyeleriyle yaşadığı sorunlar nedeniyle kendisine ait binayı tamamlayamayan müvekkilinin binayı tamamlamak istediğinde müvekkiline ait birçok bağımsız bölümün davalı şirket adına devredildiğini tespit ettiğini ileri sürerek, A blokta bulunan tüm tapuların iptali ile müvekkili adına tesciline, mümkün olmaması halinde şimdilik 1.000.000,00 TL'nin davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, müvekkillerine husumet yöneltilemeyeceğini, sözleşmeye uygun olarak inşaatın tamamlanıp teslim edilmediğini, müvekkillerinin 12.09.2008 tarihli ihtarname ile sözleşmeyi feshettiklerini, inşaatta eksiklik ve imara aykırılık olduğunu, davacı taleplerinin zamanaşımına uğradığını savunarak, davanın reddini istemiştir.
@@ -201,6 +225,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı-birleşen 
 
 ## Yargıtay 5. HD 2021/15409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725637100) ⚠ Bedesten künyesindeki karar tarihi (20.12.2021) metindeki hüküm tarihiyle (16.12.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Türk Ticaret Kanunu bakımından ticaret şirketleri arasında sayılan kooperatiflerle ilgili ana düzenleme şüphesiz ki 1163 sayılı Kooperatifler Kanunu’dur. Bu Kanunun 3. maddesinde kooperatif ve şubelerinin ticaret siciline tescil olunacağı, 7. maddesinde kooperatifin ticaret siciline tescil ile tüzel kişilik kazanacağı, 98. maddesinde de bu Kanunda aksine açıklama olmayan hususlarda ...’daki anonim şirketlere ait hükümlerin uygulanacağı düzenlenmiştir. Bu düzenleme nedeniyle ...'nın özellikle anonim şirketlere ilişkin hükümleri ile 1163 sayılı Kanuna aykırı olmayan birleşme, bölünme ve tür değiştirmeye ilişkin hükümlerinin kooperatiflere uygulanacağı ve kooperatiflerin de defter tutmak zorunda olduğu açıktır. Ayrıca 99. maddesinde tarafı olduğu hukuk davalarının ticari dava sayılacağı düzenlendiği gibi ../...
 
 2004 sayılı İcra ve İflas Kanunu'nun 179. maddesindeki düzenleme uyarınca kooperatiflerin iflasa tabi oldukları da gözden kaçırılmamalıdır. Yasal düzenlemeler birlikte değerlendirildiğinde kooperatiflerin ticaret şirketi ve tacir olduğu açıkça görülmektedir. Bu açık kanun hükümleri karşısında ticaret siciline tescili zorunlu olan, ancak bu şekilde tüzel kişilik kazanabilen, ticari defterler tutan, ortaklarının sermaye koyma borcu bulunan, şirketler ile birlikte düzenleme yapılıp birleşme, bölünme ve tür değiştirme şartları düzenlenen ve iflasa tabi olan kooperatifin ticaret şirketi ve tacir sayılmaması mümkün değildir. Ayrıca belirtmek gerekir ki, kooperatifler tek amacı kâr elde etmek olmamakla birlikte, ortaklarının ekonomik menfaatlerini geliştirmeyi amaçlayan ticari birer ortaklıktır. Kooperatiflerin kârlılık ilkesini büsbütün bir kenara bıraktıkları da söylenemez, aksi takdirde varlıklarını sürdürmeleri beklenemez. Kâr elde edilip bunun ortakları arasında paylaşılıp paylaşılmadığı, diğer bir deyişle ne şekilde tasarruf edildiği kooperatifin amacının ekonomik olduğu gerçeğini değiştirmemektedir.
@@ -209,6 +235,8 @@ Kooperatif şirketinin ...'nın 124. maddesinde şahıs ve sermaye şirketleri a
 Öğretide de, Kooperatifler Kanunu'nun 1. maddesinde 2004 yılında yapılan değişiklik ile kooperatifin tacir olup olmadığı hususundaki tartışmanın noktalandığı ve kooperatifin şirket niteliğinde bulunduğunun vurgulandığı, 6102 sayılı ...'nın 124/1. maddesi ile de ticaret şirketi niteliğinde olduğunun bir kez daha teyit edildiği , kooperatifin tacir sayılmayacağı yönündeki yorumun kanuna aykırı bir yorum faaliyeti olduğu, 07.11.1945 gün ve 1944/8 E., 1945/14 K. sayılı Yargıtay İçtihadı Birleştirme Genel Kurulu kararında da tespit edildiği üzere kooperatifin "... ticari işletme işletip işletmediğinden bağımsız olarak (hukuki) şekli (kalıbı) dolayısıyla tacir..." olduğu ifade edilmektedir. Hâl böyle olunca, eldeki davaya bakma görevi 6102 sayılı ...'nın 4/1. maddesi uyarınca ticaret mahkemesine ait olup, davanın ... 1. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 23. HD 2019/860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495518200)
 
 Davacılar vekili, müvekkilleri ile davalı yüklenici arasındaki 16.05.2000 tarihli arsa payı karşılığı inşaat sözleşmesi gereğince davalının inşaat faaliyetlerine başlayarak inşaat ruhsat alım tarihinden itibaren 40 ay içerisinde bağımsız bölümleri teslim edeceeğini taahhüt etmesine rağmen teslim tarihi üzerinden 9 yıldan fazla süre geçmesine karşın dairelerin teslim edilmediğini ileri sürerek müvekkillerine verilmesi gereken 11 adet bağımsız bölümün tapu kaydının iptali ile müvekelleri adına tescili ile şimdilik toplam 40.000,00 TL birikmiş kira kaybı alacaklarının fazlaya ilişkin hakları saklı kalmak üzere ayrı ayrı 2011 yılı Ocak ayından itibaren işlemiş reeskont faizleri ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında talebini miktar itibariyle ıslah etmiştir.
 

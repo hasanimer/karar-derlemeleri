@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/1133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920312400)
+
 Dava, genel kredi sözleşmelerinden kaynaklanan gayrı nakti alacağın deposu ve işlemiş komisyonlardan oluşan nakti alacağın tahsili amacıyla yapılan icra takibine yapılan itirazın iptali davasıdır.
 
 …
@@ -37,6 +39,8 @@ Hükme esas alınan bilirkişi raporunda bankacılık ilkeleri ve uygulamasına 
 HÜKÜM;Yukarıda açıklanan gerekçelerle; Davacı vekilinin istinaf başvurusunun HMK'nın 353.1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2023/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898461100)
 
 Bilgilendirme ve davete ilişkin işlemlerini belgeye bağlar." şeklinde yer alan düzenleme uyarınca arabulucunun karşı tarafın toplantıya davet edilmesini elindeki her türlü iletişim vasıtasını kullanarak sağlaması gerektiğini, müvekkillerine davet mektubu tebliğ edilmediğinden bahisle arabulucu görüşmelerine katılamadıklarını, davaya konu icra takibine itirazın müvekkillerinin vekili olarak Av. ... tarafından yapıldığını, müvekkillerine ulaşılamaması halinde dahi vekil Av. ... aracılığıyla ulaşılması mümkün halde iken kanunun verdiği tüm imkanlara rağmen taraflara ulaşılamadığı gerekçesiyle anlaşamama tutanağının oluşturulmasının yasaya aykırı olduğunu, bu sebeple dava şartının arabuluculuk sürecinin yasaya uygun yürütülmediği ve müvekkillerine davet mektubunun gönderilmemesi sebebiyle davanın müvekkili ... yönünden dava şartı yokluğu nedeniyle usulden reddi gerektiğini, Yerel mahkemenin yeterli incelemeyi yapmadığını, hiçbir itirazın değerlendirilmeden karar verildiğini, ön inceleme tensip tutanağı ve delil dilekçesinde dava dışı diğer kefil ...'nın vefatından dolayı İstanbul 13.
 Sulh Hukuk Mahkemesinin 2018/74 Tereke dosyasının celp edilerek incelenmesi gerekmekte iken bu dosyanın celp edilmediğini, aynı zamanda 03.12.2019 tarihli ön inceleme duruşmasının 7 nolu ara kararı ile tereke dosyasının celbinin istendiğini, celse arasında yanlış dosyanın gönderilmesine rağmen yeniden müzekkere yazılmadığını, dosyada toplanması gerekli deliller olmadan mevcut haliyle bilirkişiye gönderildiğini, bilirkişi raporunda eksik inceleme yapıldığını, asıl borçlu ... San. Ltd. Şti.'nin iflası nedeniyle İstanbul ... İflas Dairesi'nin ... İflas dosyasıyla yürütülen tasfiye sürecine ilişkin davacı bankanın ilgili dosyaya alacak kaydı yaptırıp yaptırmadığının incelenmesi gerektiğini, alacak kaydının yaptırılmamasının hukuki sonuçlarının düzenlendiği TBK md.594/2-3 de; "Asıl borçlunun iflasına karar verilmiş veya borçlu konkordato istemişse alacaklı, alacağını kaydettirmek ve haklarının korunması için gerekeni yapmak zorundadır. Alacaklının, borçlunun iflas ettiğini veya borçluya konkordato mehli verildiğini öğrendiği anda, durumu kefile bildirmesi gerekir.
@@ -54,6 +58,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların
 
 ## Bursa BAM 5. HD 2023/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933943000)
+
 Davacı, davalı bayii ... Teknik Dizayn Ltd Şti ve onun alt bayii olan davalı ... Makina..Ltd Şti arasında bayilik sözleşmesi imzalandığını, davalı ...’in sözleşmeye garantör olduğunu, sözleşmenin haklı nedenle feshedildiğini, davacının davalı bayii ...
 
 …
@@ -68,6 +74,8 @@ Bu durumda, davaya konu kişisel teminat içeren belgede garanti edilen azami mi
 
 ## İstanbul BAM 13. HD 2023/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887478000)
+
 Yasal dayanakları ortaya konularak yapılan bu açıklamalardan sonra somut olaya gelindiğinde, taraflar arasında genel kredi sözleşmesi imzalandığı, sözleşmelerin tarihlerinin 04/03/2013 ve 07/05/2015 olduğu, işbu sözleşme ile davalıların müteselsil kefil olduğu, müteselsil kefillerin yukarıda ayrıntılı anlatılan kefalet sözleşmesi şekil şartlarını sağladıkları, davacıların menfi tespit iddiasını kefillerin eş rızasının alınmadığına dayandığı, dava konusu kredi sözleşmeleri asıllarının mahkememize sunulduğu, sözleşmelerin incelendiği, bu halde davacı ...'ın şirket ortaklığından ayrılış tarihinin 2016 yılı olduğu, davacının şirket ortağı iken sözleşmeleri kefil sıfatıyla imzaladığı eş rızası aranmayacağı, diğer davacı ...'in ise 30/04/2012 tarihli ticaret sicil gazetesi ile şirket ortağı olduğunun ve ortaklığının devam ettiğinin görüldüğü, sözleşmelerin imzalandığı tarih itibari ile her iki davacının da şirket ortağı olduğu ve takibe konu borcun dayanağının işbu sözleşmeler olduğu, bu halde davacıların kefil sıfatıyla sorumlu olduğu, davacı vekili tarafından dava konusu kredinin Kredi Garanti Fonu kapsamında ödeme yapılıp yapılmadığının araştırılması ve hesaplanması gerektiğini iddia
 etmiş ise de ... A.Ş. tarafından yapılan kefalet ödemesi bulunması halinde de banka icra takibine devam ederek tahsil ettiği bedelden tazmin edilen kefalet miktarını ...A.Ş.'ye aktaracağından bu yöndeki iddiasının yargılamaya faydası olmayacağı, davacılar borçlu olmadığının tespitini istemekle mahkememizce dosya bilirkişiye tevdii edildiği, banka kayıtlarının incelendiği, bilirkişi raporunun hüküm kurmaya ve denetime elverişli olduğu, davalı bankanın bilirkişinin tespiti üzerinde kalan miktar oranında davacıların borçlu olmadığı kanaatiyle davanın kısmen kabulüne karar verilerek; Kötü niyet tazminatı talebi yönünden; Davanın reddedilen bölümü yönünden, davalının takibe girişmekte kötü niyetli olduğu sabit görülmediğinden, davalının kötü niyet tazminatı talebi reddedilerek aşağıdaki şekilde hüküm kurulmuştur."gerekçesi ile, "- Davanın Kısmen Kabulü ile, İstanbul ... İcra Müdürlüğünün ...
 
@@ -77,12 +85,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvuruları
 
 ## İstanbul BAM 13. HD 2023/409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877394700)
+
 İcra Müdürlüğü'nün ..., ... esas sayılı dosyaları celbedilerek, öncelikle kefalet sözleşmesinin geçerliliği, adi kefalet mi müteselsil kefalet mi olduğu, davacının açtığı menfi tespit ve istirdat davasında istirdadı istenen ödemenin, eldeki itirazın iptali davası ile iadesi istenen ödemeyi kapsayıp kapsamadığı hususlarının tespiti; akabinde dosyanın, davacı itirazları da karşılanmak üzere önceki bilirkişiye, yahut yeni bir bankacı bir bilirkişiye tevdii ile banka kayıtları ile dosya üzerinde, bankaca kredi borcu için yapılan tüm tahsilatlar ve ipotekli takipten elde edilen tahsilat da irdelenerek, davalının, dava konusu nakdi ödemenin yapıldığı tarih itibariyle davacıdan kefil sıfatıyla talep edebileceği alacak bulunup bulunmadığı, bulunuyor ise tutarı, buna göre davacının İstanbul ... İcra Müdürlüğü'nün ... takip tarihi itibariyle davalıdan sebepsiz zenginleşmeye dayalı iadesini talep edebileceği bir tutar bulunup bulunmadığı hususlarında mahkeme ve istinaf denetimine rapor tanzim ettirilmesi gerekirken, eksik incelemeye ve yetersiz bilirkişi raporuna dayalı sonuca gidilmesi yerinde olmamış, davacı vekilinin bu yöndeki istinaf sebepleri yerinde bulunmuştur.
 Yukarıda izah edilen gerekçelerle; davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının 6100 Sayılı HMK'nun 353/1-a6 maddesi uyarınca kaldırılmasına, dosyanın kaldırma kararı doğrultusunda ilk derece mahkemesine iadesine dair aşağıdaki şekilde karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 6. Asliye Ticaret Mahkemesi'nin 15/10/2020 tarih ve 2018/1171 Esas - 2020/595 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/51 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852082800)
 
 Kat ihtarnamesi davalı asıl borçlu şirketin sözleşmede yer alan adresine tebliğe çıkarılmış ve tebligat iade edilmiş ise de, taraflar arasındaki genel kredi sözleşmesinin 6.3. maddesi ile İİK'nın 68/b maddesi uyarınca davalı şirketin adres değişikliğine dair bir bildirimi de bulunmadığından, hükme esas alınan bilirkişi raporunda sözleşmedeki adrese çıkarılan tebligatın iade edildiği tarihte tebliğ edilmiş sayılması ve davalı şirket yönünden temerrüdün 03.01.2018 tarihinde gerçekleştiğinin kabul edilmesinde bir isabetsizlik görülmemiştir. Davalı kefillere usulüne uygun şekilde kat ihtarnamesinin tebliğ edilmemesinin sonuç olarak kendi temerrütlerine etkili bir husus olması, kefalet miktarlarının asıl borçlunun tüm borçlarını karşılaması ve davacı banka tarafından icra takip tarihine kadar asıl alacak miktarlarına temerrüt faizi uygulanmaması nedeniyle, davalı kefillerin sözleşmede yer alan adreslerine tebligat çıkarılmamasının sonuca bir etkisi bulunmamaktadır.
 Taraflar arasındaki genel kredi sözleşmesinin 2.7.1. maddesinde, davacı bankanın, temerrüdün doğduğu tarihten itibaren borcun tamamen tasfiye edildiği tarihe kadar, müşteriye kullandırdığı nakdi kredi türlerine uygulanan en yüksek kredi faiz oranının 2 katı tutarında temerrüt faizi uygulayacağı kabul edilmiştir.
@@ -94,6 +106,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## Bursa BAM 5. HD 2022/2003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877083900)
+
 Mahkemece 01.09.2022 tarihli ara kararla ihtiyati haciz talebinin kabulü ile alacaklının borçlulardan alacağı olan davalı ... yönünden 238.500,00-TL, davalı gerçek kişi ... - (TCKN: ...) yönünden 119.250,00-TL alacağın tahsilinin ifasının temini bakımından, talebin İİK. 257.maddesinin 1.fıkrasına uygun olduğu gerekçesi ve alacak rehinle temin edilmemiş ve diğer tarafla üçüncü şahısların muhtemel zarar ve ziyanlarına kafi teminatta alınmış bulunduğu gerekçesi ile adı geçen borçluların yukarıda gösterilen malları ile alacaklarının ihtiyaten haczine karar verilmiş olup;
 
 …
@@ -103,6 +117,8 @@ Mahkemece 01.09.2022 tarihli ara kararla ihtiyati haciz talebinin kabulü ile al
 Somut talep bakımından, davacı şirket ile davalı şirket arasınd 29.06.2016 tarihli protokol imzalandığı, davalı ...' in ise sözleşmede kefil sıfatının bulunduğu, sözleşmede TBK’nın 583. maddesine göre davalı ...'in kefalet miktarının el yazısı ile düzenlenmediği, bu nedenle anılan davalı yönünden kefalet sözleşmesinin geçerli olmadığı, bu nedenle ihtiyati hacze itirazının yerinde olduğu, mahkemece ihtiyati hacze itirazın kabulü ile kararın kaldırılması gerekirken, itirazın reddine karar verilmesi isabetsiz olup, adı geçen davalı yönünden istinaf başvurusunun kabulüne, mahkemenin kararının kaldırılmasına, 6100 sayılı HMK. 353/1-b/2. maddesine göre yeniden esas hakkında hüküm kurulmasına dair aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2022/1292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818212800)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince davanın itirazın iptali davası olmadığı taktirde alacak davası olarak terditli açıldığını,bunun hukuka aykırılık teşkil etmediğini, ve davaya alacak davası olarak devam edildiğini, asıl borçlu ... şirketi ile davaya kefil olan şirketlerin iflas ettiklerini dosyanın sürüncemede kalmaması için müflis davalılara ilişkin davanın tefrikine karar verildiğini, ... vekilinin 26.3.2015 tarihli dilekçesi ile davayı kabul ettiğini, davalı ...
 
@@ -117,6 +133,8 @@ istinaf bulunmadığı , sözleşmede temerrüt halinde 50 puan ilave ile temerr
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar ..., ..., ..., ... vekilinin istinaf başvurusunun kabulüne İstanbul 18 Asliye Ticaret Mahkemesinin 2014/120 esas 2017/460 karar sayılı16.5.2017 tarihli kararının HMK 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778028100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece;
 "...Mahkememizce yapılan yargılama sırasında toplanan deliller ve hükmü esas alınan ve bankacı bilirkişiler ... ve ... tarafından düzenlenen kök ve ek raporlar ile tüm dosya kapsamının birlikte değerlendirilmesi neticesinde davacı banka tarafından her ne kadar dava dilekçesinde davalı müflis şirket iflas idaresi tarafından davalı müflisin kefaletten kaynaklı alacağının masaya kaydedildiği, ancak davalının asıl borçlu olarak imzalamış olduuğu genel kredi sözleşmelerinden kaynaklanan kredi borcunun da bulunduğu, bu nedenle müflis iflas masası tarafından reddedilen bakiye kısmınında iflas masasına kayıt ve kabulüne karar verilmesi talep edilmiş ise de, davacı banka tarafından müflis şirket iflas masasına müracaat edilen dilekçenin incelenmesinden sadece müflis davalı şirketin kefaletinden kaynaklanan alacağın iflas masasına kayıt ve kabulü için talep de bulunulduğu, davalının asaleten imzalamış olduğu genel kredi sözleşmelerinden dolayı herhangi bir talebin bulunmadğı, bu nedenle iflas masası tarafından da sadece dilekçe ekinde davalının kefil olarak imzalamış olduğu genel kredi sözleşmeleri esas alınarak, bu sözleşmelerde ki kefalet limiti ile bağlı kalınarak talebin kabulüne karar

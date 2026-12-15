@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2017/1748 E., 2022/3207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834796200)
+
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesince, dava dışı … Sağlık Tesisleri San.
 
 …
@@ -31,6 +33,8 @@ Bununla birlikte, dava konusu uyuşmazlıkta davalı idarece tazmin edilmesi ger
 Davanın kabulüne ilişkin …İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/3219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953894400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; maddi tazminat yönünden karar verilmesine yer olmadığına, manevi tazminat isteminin kısmen kabulüne, ...Elektrometalurji A.Ş. dışındaki diğer davalılar yönünden pasif husumet yokluğu nedeniyle davanın reddine karar verilmiştir.
 
@@ -51,6 +55,8 @@ Mahkemenin uyulan bozma kararı doğrultusunda manevi tazminat takdir ederek kar
 
 ## Yargıtay 8. HD 2010/2925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518190600)
+
 Davacı vekili dava dilekçesinde; davalı adına tapuda kayıtlı bulunan 719 ada 28 parsel sayılı taşınmazın 200 m2 lik kısmına isabet eden ve ekli planda 27 numarayla belirlenen üzerinde vekil edenine ait binanın bulunduğu taşınmaz bölümünün tapu kaydının iptaliyle vekil edeni adına tapuya kayıt ve tesciline, aksi takdirde fazlaya ilişkin haklar saklı kalmak üzere arsa ve bina bedeli karşılığı olarak şimdilik 20.000 YTL maddi tazminat ve 10.000 YTL manevi tazminatın yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, iddianın kanuni dayanaktan yoksun olduğunu, satış vaadi mukavelesinin olmadığını, 12.12.1983 tarihli sözleşmenin sıradan bir yazışma olduğunu, parasal yükümlülüğün yerine getirilmediğini, kiracı olduğunu, bedavadan kiracı olarak kalmayı tercih ettiğini, birikmiş kira alacakları bulunduğunu, açıklayarak haksız ve hukuki dayanaktan yoksun açılan davaların reddine karar verilmesini savunmuştur.
@@ -69,6 +75,8 @@ Davalı vekilinin alacağa ilişkin temyiz itirazları yerinde bulunmadığında
 
 ## Yargıtay 3. HD 2010/1678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632816600)
+
 Davacı banka vekili dava dilekçesinde, davalı ... ile davacı banka arasında düzenlenen 6.1.2005 tarihli kredi sözleşmesi gereğince davalının kredi borcunu ödemediğini belirterek mahcur ... adına vasisi ...’ndan 5.617,85 TL nin tahsili amacıyla başlatılan icra takibine vaki itirazın iptalini talep etmiştir.
 
 Mahkemece; borçlu (mahcur) ...’in fiil ehliyetinin bulunmaması nedeniyle geçersiz kredi sözleşmesine dayanılarak alacağın tahsilinin istenemeyeceği, sözleşmenin vasi tarafından imzalanmadığı için ona karşı da dava açılamayacağı belirtilerek davanın reddine karar verilmiştir.
@@ -82,6 +90,8 @@ Sebepsiz zenginleşme kurumunun sözleşmeden ve haksız fiilden doğan borçlar
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA …
 
 ## İstanbul BAM 17. HD 2024/851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049706400)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; ''.. Davanın zamanaşımı nedeniyle reddine,'' karar verilmiştir.Davacı vekili davalının yasal süresi içerisinde cevap dilekçesi vermediğini, zamanaşımı definin yerinde olmadığını belirterek ilk derece mahkemesi kararının kaldırılmasını talep ve istinaf etmiştir.
 

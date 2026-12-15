@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2016/13915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278984900)
+
 Davacı vekili, müvekkili ile dava dışı ... Kurumsal Hiz. Bilgisayar Tem.
 
 …
@@ -40,6 +42,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 12. HD 2016/5547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237423000)
+
 6101 Sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunu'nun 1. maddesinde yer alan geçmişe etkili olmama kuralı uyarınca, 16.09.2010 tarihinde yapılan icra kefaletine ilişkin olarak 01.07.2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanunu'nun uygunlaması doğru değildir.
 
 16.09.2010 tarihli icra zaptında verilen icra kefaletinde, icra kefilinin sorumlu olacağı miktar açıkça gösterilmediğinden, kefalet tarihi itibariyle yürürlükte bulunan 818 Sayılı Borçlar Kanunu'nun 484. maddesi uyarınca icra emrinin iptaline karar verilmesi ile yetinilmesi gerekirken, icra kefalet tarihi itibariyle uygulama imkanı bulunmayan 6098 Sayılı Türk Borçlar Kanunu'nun 583. maddesi uyarınca icra kefilliği işleminin iptaline karar verilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından ve sonuçta istemin 818 Sayılı Borçlar Kanunu'nun 484. maddesinde yer alan düzenleme uyarınca da kabulü gerektiğinden sonucu yönünden doğru olan mahkeme kararının düzeltilerek onanması yoluna gidilmiştir.
@@ -47,6 +51,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazların�
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile.... İcra Hukuk Mahkemesi'nin 01.09.2015 tarih ve 2015/790 E.-2015/633 K. sayılı kararının hüküm bölümünün 1 numaralı bendinde geçen “...icra kefilliği işleminin iptaline” sözcüklerinin silinerek karar metninden çıkartılmasına …
 
 ## Yargıtay 12. HD 2016/3274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218666900)
 
 Nitekim, 6098 sayılı Türk Borçlar Kanunu'nun 584/1. maddesinde; ''Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır.'' hükmüne yer verilmiştir. Aynı maddenin son fıkrasında ise; ''Ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmaz.'' düzenlemesi yer almaktadır. Şikayetçi anılan maddenin son fıkrasında yazılı kişilerden değildir.
 
@@ -56,6 +62,8 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının y
 
 ## Yargıtay 12. HD 2015/32064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175393600)
+
 Somut olayda; takip yapan alacaklı ...'nin asıl borçlu... yönünden takibin kesinleşmesinden ve icra kefaleti verilmesinden sonra; ancak henüz icra kefili olan şikayetçiye icra emri düzenlenmemiş ve icra emri tebliğ edilmemiş olduğu için icra kefili yönünden takibin kesinleşmediği dönemde vefat ettiği; ölüm tarihi dosyadaki belgelerden tespit edilmiş ise de ayrıntılı nüfus aile kayıt tablosu ve veraset belgesinin bulunmadığı anlaşılmıştır. Bu durumda, takip başlatan alacaklının ölümü nedeni ile hak ve fiil ehliyeti sona erdiğinden...'nin takip ve dava ehliyeti ve buna bağlı olarak da vekilin vekalet görevi son bulmuştur. Vekilin icra dosyası kapsamında alacaklı mirasçılarının vekaletnamesini ibrazla takibin mirasçılar adına devam etmek istediğine dair bir beyanına da rastlanmamıştır. Aynı vekilin takibe alacaklı mirasçıları adına devam edebilmesi ve icra işlemi yapabilmesi için mirasçıların vekaletnamesini sunması gerekir.
 
 Hal böyle olunca, takip ehliyetine ilişkin açıklanan bu hususların kamu düzenine ilişkin ve re'sen nazara alınması gerektiğinden, mahkemece işin mahiyeti gereği duruşma açılarak alacaklının ölümü nedeni ile mirasçılarını gösteren veraset belgesi sunulması istenerek takibe mirasçılar adına devam için mirasçıların vekaletnamelerini sunmak ve icra dosyasında gereken işlemleri yapmak üzere süre verilmeli; kefalet tarihi itibarı ile ...'nun 584. maddesinin henüz yürürlükte olmadığından 2006 yılı itibarı ile geçerli bir kefalet bulunduğu da değerlendirilerek, yukarıda açıklanan yasa hükümleri ve maddi olgular dikkate alınarak oluşacak sonuca göre bir karar verilmelidir. Eksik inceleme ve hatalı değerlendirme ile yazılı şekilde sonuca gidilmesi isabetsizdir.
@@ -64,10 +72,14 @@ SONUÇ : Alacaklı ... mirasçılarının temyiz itirazlarının kabulü ile mah
 
 ## Yargıtay 12. HD 2015/29322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404335800)
+
 Sair temyiz itirazları yerinde değil ise de;Şikayetçi icra kefili, 22.01.2015 tarihli icra kefalet işleminin ve aynı tarihli borç ödeme taahhüdünün geçersiz olduğunu ileri sürerek, anılan işlemlerin ve icra emrinin iptali istemi ile icra mahkemesine başvurmuş, mahkemece şikayetin reddine karar verilmiştir.İcra kefaletinin geçersizliği nedeniyle iptali istemi, yargılamayı gerektirmesi nedeniyle genel mahkemede ileri sürülebilecek bir husus olup, şikayet yoluyla icra mahkemesine başvurularak iptali talep edilemez.Ancak, İİK.nun 38.maddesi uyarınca icra dairesindeki kefaletler, müteselsil kefalet niteliğinde olup, ilamların icrası hakkındaki hükümlere tâbidir. Buna göre ilamlı icra takibine konu edilebilmesi, bir diğer ifade ile icra kefiline icra emri tebliğ edilebilmesi için icra kefaletinin yasada öngörülen şekil şartlarına uygun olarak yapılmış olması gerekir.
 Bu nedenle de icra emri tebliği üzerine İİK.nun 16. maddesine göre şikayet yoluyla icra mahkemesine başvurulması halinde, mahkemece, TBK.'nun 581 ve devamı maddeleri kapsamında icra kefalet işleminin İİK.nun 38.maddesi uyarınca ilamlı icra takibine konu edilip edilmeyeceği değerlendirilerek, ilamlı takibe konu edilemeyeceğinin belirlenmesi halinde, kefaletin geçersizliğine değil, bu kefalete dayalı olarak gönderilen icra emrinin ve varsa icra kefili sıfatı ile yapılan işlemlerin iptaline karar vermek gerekir.Somut olayda, 22.01.2015 tarihli icra kefalet tutanağında; sorumlu olunan azami miktar ile kefalet tarihinin ve icra kefili sıfatıyla yükümlülük altına girildiğinin kefilin kendi el yazısı ile yazılmadığı görülmekte olup, bu haliyle, kefalet tutanağının, kefaletin şeklini düzenleyen Türk Borçlar Kanunu'nun 583. maddesinde belirtilen şartlarda düzenlenmediği anlaşılmaktadır.O halde, mahkemece, şikayetçiye gönderilen icra emrinin iptaline karar verilmesi gerekirken, şikayetin reddi yönünde hüküm tesisi isabetsizdir.SONUÇ: Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 8. HD 2014/10055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/324484400)
 
 Mahkemece, ilamlı takipte İİK'nun 33. maddesi gereğince imza inkarının incelenemeyeceği, sözleşme hükümleri gereğince, borç senetlerinden birinin ödenmemesi halinde takip eden senetlerin muaccel hale geleceği ve borçlunun temmerrüde düşeceğinin kararlaştırıldığı, yine kanuni takibe düşene kadar işleyecek faizin ana paraya eklenerek (kapitalize edilerek) faiz işletileceği kabul edildiğinden ve de sözleşmenin 9.maddesinin 5. bendinde borcun asıl borçlu yönünden muaccel hale gelmesi halinde hiç bir ihtara gerek kalmaksızın kefil ve müteselsil borçlular yönünden de muaccel hale geleceği hususları kabul edildiğinden, borçlunun davasının reddine karar verilmiş, hüküm, borçlu vekili tarafından temyiz edilmiştir.
 
@@ -80,6 +92,8 @@ Mahkemece, ilamlı takipte İİK'nun 33. maddesi gereğince imza inkarının inc
 SONUÇ: Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 21.05.2013 tarih ve 2013/4441 Esas, 2013/7594 Karar sayılı bozma kararının kaldırılmasına …
 
 ## Yargıtay 19. HD 2014/1721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107303100)
 
 Davalı, banka personelinin nüfuzunu kullanarak kendisini kandırarak kredi sözleşmesini kefil olarak imzalattıklarını, kredi borcunun asıl borçlu A. T. hesabına O.
 
@@ -95,6 +109,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı banka yararına BOZULM
 
 ## Yargıtay 6. HD 2014/1643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97260200)
+
 Davacı tarafından 21.03.2013 tarihinde başlatılan icra takibinde 01.01.2010 başlangıç tarihli, iki yıl süreli kira sözleşmesine dayanılarak 21.500 Euro 2012 yılı kira alacağı ile 2010 ve 2011 yılı kira alacaklarına ilişkin düzenlenen üç adet bononun tahsili istenmiştir. Sözleşmenin özel şartlar bölümünün 5. maddesinde kefilin; borçlardan kiracı ile birlikte müşterek ve müteselsilen sorumlu olacağı hükmü yer almaktadır. 01/07/2012 tarihinde yürürlüğe giren TBK.nun kefalette şekil şartını düzenleyen 583.maddesi hükmüne göre kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe kefalet geçerli olmaz.
 
 Olayımıza gelince; kefilin borçlardan kiracı ile birlikte müşterek ve müteselsilen kefil olduğu belirtilmiş ise de; kefilin gerek sorumlu olacağı süre gerekse azami miktar gösterilmemiş olduğu için müşterek müteselsil kefilin sorumluluğu sözleşmenin düzenlendiği tarih olan 01.01.2010 tarihinden itibaren iki yıl süreyle sınırlıdır. Davacı başlatmış olduğu icra takibi ile kefilin sorumlu olduğu bu dönemden sonra gelen 2012 yılı kira alacağını da istediğine göre uzayan bu dönem kefilin sorumluluk süresi dışında bulunduğundan kefil hakkında uzayan bu dönem kira alacağı bakımından itirazın kaldırılmasına karar verilmesi doğru değildir.
@@ -104,6 +120,8 @@ Olayımıza gelince; kefilin borçlardan kiracı ile birlikte müşterek ve müt
 SONUÇ:Yukarıda (1) ve (2) numaralı bentlerde yazılı nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın kefil yönünden uzayan dönem olan 2012 yılı kira alacağı için ayrıca davalıların takas ve mahsup isteği yönünden BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine …
 
 ## Yargıtay 6. HD 2013/3398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655284800)
 
 Dava, kira alacağının tahsili ile temerrüt nedeniyle tahliye istemine ilişkindir.
 
@@ -119,6 +137,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı kiracı Selçuk'un te
 
 ## Yargıtay 12. HD 2012/12523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60310700)
+
 25.05.2007 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 5661 Sayılı Türkiye Cumhuriyeti Ziraat Bankası Anonim Şirketi ve Tarım Kredi Kooperatifleri Tarafından Kullandırılan Toplu Köy İkrazatı/Grup Kredilerinden Doğan Kefaletin Sona Erdirilmesi Hakkında Kanunun 1.maddesinin 1.fıkrasına göre, bu kanun, “Türkiye Cumhuriyeti Ziraat Bankası Anonim Şirketinden 20/8/2002, Tarım Kredi Kooperatiflerinden 30/1/2004 tarihinden önce birden çok üreticinin/kooperatif ortağının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu olarak toplu köy ikrazatı/grup kredisi şeklinde kullandıkları tarımsal krediler...” hakkında uygulanır. Aynı maddenin 6.fıkrasında ise; “Bu Kanun, toplu köy ikrazatı/grup kredisi şeklinde kullandırılan tarımsal krediler dışındaki kredileri kapsamaz” düzenlemesine yer verilmiştir.
 
 5661 Sayılı Kanun'un 3.maddesinde; "Bu Kanun kapsamındaki sözleşmeleri, kredi kullanmadıkları halde müşterek borçlu müteselsil kefil olarak imzalamış olanların kefalet sorumluluğunun bu Kanunun yürürlüğe girdiği tarihte son bulacağı" belirtilmiştir. Aynı Kanun'un 1.maddesinde de, toplu köy ikrazatı grup kredilerinde kooperatif ortaklarının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatıyla sorumlu olarak kullandıkları tarımsal kredilerin tarifi yapılmıştır. Sözkonusu yasal düzenleme kamu düzenine ilişkin olup mahkemece re’sen gözetilmelidir.
@@ -128,6 +148,8 @@ O halde mahkemece; itiraz ve şikayette bulunan kefil ve borçlunun birbirlerine
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2012/10674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806402100)
 
 Davacı vekili, davalı banka ile dava dışı ... Et ve Süt Paz. San.
 
@@ -140,6 +162,8 @@ Dava konusu, genel kredi ve teminat sözleşmesinin 1'nci sayfasında kredi limi
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı banka yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838846800)
 
 Davacı şirket, davalının imzalamış olduğu ‘müşterek borçluluk müşterek müteselsil kefalet taahhütnamesi’ gereğince dava dışı asıl borçlu ...’nun şirkete her ne sebep ve sıfatla olursa olsun senetli veya senetsiz olarak borçlandığı ve borçlanacağı meblağın 500.000.000.000TL’na kadar olan kısmına müşterek borçlu ve müşterek müteselsil kefil olduğunu, asıl borçlunun aldığı mallar karşılığında vermiş olduğu senet bedellerinin ödenmemesi üzerine asıl borçlu ve kefiller aleyhinde icra takibi başlattıklarını, davalının takibe itiraz ettiğini ileri sürerek, itirazın iptaline, %40 icra inkar tazminatının ödetilmesine karara verilmesini istemiştir.
 
@@ -154,6 +178,8 @@ Alacaklı tarafından açılan itirazın iptali davasında İİK.nun 72.maddesi 
 SONUÇ:Yukarıda 1.bentte açıklanan nedenle davacının tüm temyiz itirazlarının reddine,2.bentte açıklanan nedenle kararın hüküm fıkrasında davalı lehine koşulları oluşmadığından reddine ilişkin cümlenin hüküm fıkrasından çıkarılarak yerine,’reddedilen takibe konu asıl alacağın % 40’ı oranında kötüniyet tazminatının davacıdan tahsili ile davalı tarafa verilmesine’ cümlesi yazılarak kararın düzeltilmesine ve bu şekliyle düzeltilerek ONANMASINA …
 
 ## Yargıtay 18. HD 2007/1858 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877026900)
 
 Yukarıda bahsedilen yüklenme ve kefalet senedinde yükümlü ve kefilin ödeyeceği tazminatın faizinin başlangıç tarihi "sarf tarihi" olarak belirtilmiştir. Sarf tarihinden maksat, ilgili kurum tarafından yükümlüye yapılan herbir kalem masrafın yapıldığı tarihtir. Şayet, sarf tarihlerinin tespiti mümkün değilse faizin başlangıç tarihi olarak eğitim ve öğretim dönemi sonunun faiz başlangıcına esas alınması gerekir. Davacı tarafından dosyaya sunulan masraf çizelgelerinden yükümlüye yapılan herbir kalem masrafın sarf tarihi belirtilmediğine göre davalı için yapılan masrafların faiz başlangıcı 2001-2002 eğitim döneminin sonundan itibaren hesaplanması gerekirken, bilirkişi raporunda 1.9.2001 tarihinden (dönem başından) itibaren faiz hesaplanarak hüküm kurulması ve ayrıca aynı bilirkişi kurulu raporunda 30.8.2005 tarihine kadar faiz hesaplandığına göre asıl alacak için 30.8.2005 okuldan ayrılma tarihinden itibaren faize hükmedilmesi gerekirken dava tarihinden itibaren faize hükmedilmesi, …
 
@@ -208,6 +234,8 @@ Davacı banka ile dava dışı asıl borçlu ... ...AŞ arasında 11/07/2012 tar
 Somut olayda; kefalet sözleşmelerinde kefilin sorumlu olacağı azamî miktar ile kefalet tarihin gösterildiği, kefilin, sorumlu olduğu azamî miktarın, kefalet tarihinin kendi el yazısıyla belirtdiği, 11/07/2012 tarihli sözleşmede davalı kefiller ... ve ...'nin eşinin muvafakatinin alındığı, 21/04/2016 ve 08/02/2018 tarihli sözleşmelerde kefalet tarihi itibariyle kefil sıfatıyla imzası bulundan davalı ...'ın şirket ortağı ve yönetici olması nedeniyle eş muvafakatinin aranmayacağı anlaşılmakla davalı kefiller ... ve ... yönünden TBK'nın 583 ve 584 maddesinde kefaletin geçerliliği için öngörülen koşullar gerçekleşmiştir.
 
 ## Sakarya BAM 7. HD 2026/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205765200)
 
 Davalı vekili cevap dilekçesinde özetle; borçlu şirket lehine geçerli bir kefaletinin bulunmadığını, şirketteki ortaklık sıfatının 2021 yılında sona erdiğini, davacı bankaya borçlu olmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
 

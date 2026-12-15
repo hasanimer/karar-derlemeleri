@@ -54,6 +54,8 @@ Amacına ulaşma imkanının bulunmadığının ilgili Bakanlıkça tespiti hali
 
 ## Yargıtay 6. HD 2026/245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207526200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı kooperatifin üyesi olduğunu, 10.06.2018 tarihinde olağan genel kurul toplantısı yapıldığını, toplantıya katılan ortakların bir bölümünün genel kuruldan ayrılmasının toplantı nisabını olumsuz etkilediğini, toplantı nisabının her madde için oluşup oluşmadığının denetlenemediğini, genel kurulca asgari bir değer belirlemeden yönetim kurulunun gözetiminde taşınmazların satışına karar verilmesinin yasanın açık hükmüne aykırı olduğunu, hesap komisyonu kurulmasının kooperatif ana sözleşmesine aykırı olduğunu, genel kurulda alınan tüm kararların batıl olduğunu ileri sürerek, genel kurul toplantısının 5,6,7,8,9,10,11,12,13,14,15,16, 17... numaralı kararlarının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -72,6 +74,8 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle temyiz olunan B�
 
 ## Yargıtay 12. HD 2026/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202450400)
+
 2004 sayılı Kanun'un 337/a maddesinde yaptırıma bağlanan eylemin, yalnızca ticareti terk keyfiyetinin on beş günlük süre içinde kayıtlı olduğu ticaret sicili memurluğuna bildirilmemesi değil, bununla birlikte anılan Kanun'un 44. maddesine uygun olarak bütün aktif ve pasifi ile alacaklılarının isim ve adreslerinin bulunduğu bir mal beyanında bulunulmamasının müeyyidesi olduğu, bu durumda, 6102 sayılı Türk Ticaret Kanunu'nun 136. maddesinde sayılan kolektif, komandit, anonim, limited ve kooperatif ticaret şirketlerinde ticaretin terki söz konusu olmayıp, ortaklık ilişkisinin sona erdirildiği, 2004 sayılı Kanun'un 44. maddesi ile getirilen mal beyanında bulunma yükümlülüğünün, gerçek kişi tacirler için geçerli olduğu, yukarıda sayılan ticaret şirketlerini kapsamadığı, ticaret şirketlerinin müdür veya yetkililerinin 2004 sayılı Kanun’un 337/a maddesinde yaptırıma bağlanan ticareti terk suçunu işlemelerinin yasal olarak mümkün olmadığı ve bu durumda atılı suçun da oluşmayacağı gözetilmeden, limited şirket yetkilisi olan sanık hakkında mahkumiyet kararı verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına
 bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
 
@@ -80,6 +84,8 @@ Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayana
 …
 
 ## Yargıtay 6. HD 2025/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144870700)
 
 Davalı-karşı davacı vekili, cevap ve karşı dava dilekçesinde; sözleşmenin 6.1 maddesine göre altı ay içinde inşaat ile ilgili avan, mimari ve diğer tüm projeleri karşı tarafın hazırlaması ve arsa sahibi olarak müvekkillerinin olurunu alması gerektiğini, yine sözleşmenin 6.2 maddesinde de, altı ay içinde yapı-denetim firmasının denetim onayının alınarak inşaat ruhsatının alınmasının kararlaştırıldığını, bu on iki aylık süreye imar planı değişikliklerinden doğacak sürenin de dahil olduğunu, on iki ay içinde inşaat ruhsatı alınmaması halinde sözleşmenin fesholunacağını ve yüklenicinin hiçbir hak talebinde bulunamayacağını, ruhsat alındıktan sonra 60 ay içinde tüm işlerin yapılacağının kararlaştırıldığını, taraflar arasındaki kat karşılığı inşaat sözleşmesinden yaklaşık 7 ay önce de 22.08.2015 tarihli ön protokolün yapıldığını ve bu ön protokol ile de davacı yükleniciye ilgili tüm yerlerde gerekli araştırma ve işlemleri yapmak için yetki ve izin verildiğini, buna göre de sözleşme ve teknik şartnamenin hazırlandığını, yine mimari avan projenin çizildiğini, bu aşamada karşı tarafın yol kodu ya da imar durumunu tespit edip müvekkili kooperatife bildirmemesinde yüklenicinin kusurlu
 olduğunu, müvekkilinin üzerine düşen yükümlülüğü yerine getirdiğini, talebine bağlı olarak davacıya süre uzatımı da verildiğini, ancak verilen sürede de davacının yükümlülüğünü yerine getirmediğini, bu nedenlerle 29.05.2017 tarihinde noter ihtarı ile sözleşmenin fesih edildiğini belirterek, fesih sözleşmeye ve yasaya uygun olduğundan asıl davanın reddine karar verilmesini talep etmiş, karşı davada ise, davacının sözleşme gereği yerine getirmesi gereken yükümlülüklerini zamanında yerine getirmediğini, mimari projenin olmazsa olmaz eklerini dahi onaylatmadığını, sözleşmenin 6. maddesinde sözleşme tarihinden itibaren ruhsat alımı için verilen 12 aylık süreye ve ek olarak verilen 2 aylık süreye rağmen inşaat ruhsatlarını alamadığını, müvekkili kooperatif tarafından 29.05.2017 tarihli ihtarname ile sözleşmeden dönme hakkının kullanıldığını, başka bir anlatımla sözleşmenin feshedildiğini, ancak, arsa payı karşılığı inşaat sözleşmeleri iki yanlı sözleşmeler olduğundan sözleşmenin müvekkili tarafından haklı nedenlerle feshedildiğinin mahkeme tarafından tespitinin gerektiğini, sözleşmedeki yükümlülüklerin yerine getirilmemesi nedeniyle doğan tüm zarar ve ziyanın tazmini yönündeki talep ve
@@ -99,6 +105,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının taraflar yararına BOZULMASINA
 
 ## Yargıtay 6. HD 2024/2398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085516900)
+
 İlk derece mahkemesince, kooperatif üyeliğinden kaynaklanan daire tahsisi ve davacı adına tescili, olmadığı takdirde tazminat istemli alacak davasında 30.07.2010 tarihli duruşmada, davanın davacı tarafça takip edilmemesi nedeniyle HMUK 'nın 409. maddesi gereğince işlemden kaldırıldığı ve 3 yasal aylık süre geçmesine rağmen taraflarca yenileme talebinde bulunulmadığı gerekçesiyle, davanın HMUK 'nun 409/5. maddesi gereği açılmamış sayılmasına karar verilmiştir.
 
 …
@@ -108,6 +116,8 @@ Kamu düzenine aykırılık halleri ile uyulan bozma ilamının içeriği ve usu
 SONUÇ: Yukarıda açıklanan nedenlerle İlk Derece Mahkemesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095289800)
 
 İlk derece mahkemesince, yüklenicinin temlikine dayalı tapu iptal ve tescil davasında, davacı arsa sahibi ile dava dışı yüklenici şirket arasındaki arsa payı karşılığı inşaat sözleşmesinin, daha önce verilen bir mahkeme kararıyla feshedildiği, feshin kesinleştiği, bu durumda, yüklenici şirkete avans olarak verilen tapuların iadesi gerektiği, yükleniciden temlik yoluyla tapuyu devralan davalının kazanımının korunmayacağı, iyiniyet iddiasının dinlenme olanağı bulunmadığı gerekçesiyle, davanın kabulüne karar verilmiştir.
 
@@ -129,6 +139,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, İlk Derece Mahkemesi kararına ilişk
 
 ## Yargıtay 6. HD 2024/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094639400)
+
 İlk derece mahkemesince kooperatifin feshi ve tasfiye kurulu atanması talepli davada davalı kooperatifin fesih ve tasfiyesini isteme yetkisinin, taraf sıfatının davacıda olmadığı gerekçesiyle, davanın usulden reddine karar verilmiştir.
 
 …
@@ -138,6 +150,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024913800)
 
 Davacı vekili; müvekkilinin davalı birliğin hem üyesi, hem de denetim kurulu üyesi olduğunu, 2015 yılının Mayıs ayında üyelik görevinin bittiği belirtilerek denetime alınmadığını ve sözlü olarak üyeliğinin düştüğünün söylendiğini, buna ilişkin olarak kendisine herhangi bir tebligat yapılmadığını, üyelikten düşme sebeplerinden herhangi birine aykırı bir eyleminin bulunmadığını belirterek, üyeliğinin düşürülmesine ilişkin kararın iptalini istemiştir.
 
@@ -159,6 +173,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2023/1946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924688300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin S.S. ... Konut Yapı Kooperatifinden alacaklı olduğunu, ihtiyati haciz kararı aldığını ve İstanbul 5. İcra Müdürlüğünün 2019/43179 Esas sayılı dosyasında icra takibi başlatıldığını, takip sırasında Kooperatifin ticaret sicilinden terkin edildiğinin ortaya çıktığını icra takibinde taraf teşkilinin sağlayabilmek için kooperatifin İstanbul 5.
 
 …
@@ -179,6 +195,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885447400)
+
 Davacı yüklenici vekili dava dilekçesinde özetle; müvekkili ile davalı arasında düzenlenen 14.04.2016 tarihli sözleşme ile yarım kalan inşaat işinin tamamlanmasının üstlenildiğini, 20.07.2016 tarihinde yer teslimine ilişkin tutanak düzenlendiğini, ancak iş yerinin fiilen teslim edilmediğini ve 19.08.2016 tarihinde sözleşmenin haksız şekilde feshedildiğini ileri sürerek, cezai şart ve kâr mahrumiyeti bedelinin davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini arttırmıştır.
 
 …
@@ -194,6 +212,8 @@ Taraflar arasında düzenlenen 14.04.2016 tarihli eser sözleşmesi ile davalı 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/68 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894424600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı kooperatifin üyesi iken kooperatif üyeliği nedeniyle tahsis edilen bağımsız bölümü üçüncü kişiye sattığını fakat üyelik haklarını ve mükellefiyetlerini devredemediğini, müteahhit defalarca kooperatif yönetimine üyelikten çıkartılmasına ilişkin talebini iletmesine rağmen kooperatif yönetimi tarafından talebinin dikkate alınmadığını ileri sürerek; davacı müvekkilinin kooperatif tarafından tahsis edilen bağımsız bölümü üçüncü kişiye satmış olduğu tarihten itibaren 5.400,00 TL borçlu olmadığının tespitine, olmadığı takdirde istifanın davalı tarafa noterlik aracılığı ile yapılan tebliğ tarihinden itibaren kooperatife borçlu olmadığının tespitine, davacı müvekkilinin noterce keşide edilmiş istifasının davalı kooperatife ulaştığı anda ortaklıktan çıkmanın gerçekleştiğinin tespitine karar verilmesini talep etmiştir.
 
@@ -213,6 +233,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2022/17030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864144800)
+
 Dava, sahte bildirim olmadığının tespiti, sahte bildirim ve eksik işçilik bildirim bulunduğuna dayalı olarak tahakkuk ettirilen ve yersiz ödenen primlerin ve gecikme zammının yasal faizi ile tahsili istemine ilişkindir.
 
 Mahkemece, bozmaya uyularak yapılan yargılama neticesinde ilamında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
@@ -226,6 +248,8 @@ Mahkemece, bozmaya uyularak yapılan yargılama neticesinde ilamında belirtilen
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/2277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769378300)
 
 Davacı vekili dava dilekçesinde özetle, davacı kooperatifin 1979 yılında kurulduğunu, 823 pay sahibi ortaklarının olduğunu, 822 adedine tapularının verildiğini, son ortağın tapusunun verilmesi aşamasında kooperatifin 28/03/2015 tarihinde yapılan genel kurul toplantısında kooperatifin amaç değişikliği yapılarak işletme kooperatifine dönüştürülmesi ve bakanlıkta gerekli iş ve işlemlerin yapılması konusunda yönetim kuruluna yetki verilmesine karar verildiğini, işletme kooperatifi Gümrük ve Ticaret Bakanlığına bağlı olduğundan anılan Bakanlığa başvuruda bulunulduğunu, 05/06/2016 tarihli olağan genel kurul yapılmasına karar verildiğini, Bakanlıktan verilecek izin üzerine kooperatif anasözleşme değişikliği, amacının değiştirilmesi, Gayrimenkul İşletme Kooperatifine dönüşmenin sağlanmasının hedeflendiği halde davalı Bakanlığın talebin reddine ilişkin işlem tesis ettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile davacı kooperatifin Kooperatifler Kanunu'nun 81. maddesinde yer alan “tescil tarihinden itibaren 6 ay içinde usulüne uygun şekilde anasözleşme değişikliği yapılarak kooperatifin amacının değiştirilmesi halinde dağılmaya ilişkin hüküm uygulanmaz” şeklinde ifade
 bulunan yasal koşulları sağladığının ve davacı kooperatifin anasözleşme tür değişikliğine izin verilmesi talebinin reddine dair işlemin hukuka aykırı olduğunun tespitine karar verilmesini talep etmiştir.
@@ -246,6 +270,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 6. HD 2022/1933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766351300)
+
 Davacı vekili, davacının 1986 yılı Mart ayında davalı kooperatifin 104 numaralı sırasına üye olarak kaydedildiğini, 07/05/1986 ile 17/02/1987 tarihleri arasında kooperatif aidatlarını ödediğini, kooperatifin adres değişikliği yapması nedeniyle müvekkilinin kooperatife ulaşamadığını, müvekkilinin kooperatiften ayrılma yönünde bir iradesi olmadığını, kooperatif genel kurulu tarafından da kooperatif ile ilişkini kesilmesi yönünde bir karar çıkmadığını belirterek müvekkilinin davalı kooperatifin üyesi olduğunun tespitine karar verilmesini talep etmiştir.
 
 Davalı vekili; davacının 21/04/1988 tarihinde kooperatif üyeliğinden istifa ettiğini, 23/04/1988 tarihli yönetim kurulu kararı ile istifasının kabul edildiğini, 11/07/2013 tarihli üyeliği kabul dilekçesini müvekkili kooperatif tarafından verilmediğini, davacının istifasından sonra kendisine herhangi bir tebligat olmadığını, davacının da kooperatife bu tarihten sonra ödediği aidat vs. olmadığını, davalı kooperatife ait arsanın zaman içinde kıymetlenmesi nedeniyle bu tarz haksız taleplerin sık sık gündeme geldiğini, davacının en son 2008 yılında bir dilekçe ile kooperatifle alakalı bazı belgeleri talep ettiğini, kendisinin üye olmadığı hatırlatılarak herhangi bir bilgi verilmediğini, davanın haksız açıldığını savunmuş, davanın reddine karar verilmesini talep etmiştir.
@@ -261,6 +287,8 @@ Bu durumda mahkemece davacının istifası ile ilgili herne kadar yasal işlemle
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/1011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741380100)
 
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olup, kooperatifin kuruluşundan bu yana kuruluş amacını gerçekleştiremediğini, anasözleşmede kooperatifin süresinin 30 yıl olarak belirtilip bu sürenin dolmasıyla kooperatifin dağılacağının belirlendiğini ileri sürerek, kooperatifin feshi ile kooperatif adına kayıtlı bulunan malvarlığının üyeler arasında payları oranından devrine karar verilmesini talep ve dava etmiştir.
 

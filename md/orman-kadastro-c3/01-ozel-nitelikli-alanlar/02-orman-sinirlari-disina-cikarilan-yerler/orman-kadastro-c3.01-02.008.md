@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2006/753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77134800)
+
 Bu nedenlerle; öncelikle, mahkemece imar uygulamasının hatalı yapıldığı için iptal edildiği gözetilerek,..ada .,.,..,.,.,.,. ve ... parseller hakkında Hazine tarafından aynı iddia ile açılmış bulunan davalar davacı Hazineden sorulup tespit edildikten sonra küçük numaralı asliye hukuk mahkemesindeki dosyada birleştirilmesine karar verilmeli, ..ve ..parsel sayılı taşınmazların davada taraf olmayan diğer malikleri de davaya dahil edilerek taraf oluşturulmalı, çekişmeli taşınmazın bulunduğu yörede ilk kez yapılan ve 10.9.1938 tarihinde ilan edilerek kesinleşen ilk orman kadastrosuna, daha sonra 14.9.1982 tarihinde ilan edilen aplikasyon ve 2.madde ve 1988 yılında yapılan aplikasyon ve 2/B madde çalışmasına ilişkin aslına göre renklendirilmiş ve orman sınır noktalarının açıkca okunabildiği onaylı orman kadastro haritaları ile tutanakları, dava konusu taşınmazın bulunduğu yere ait ilk arazi kadastro paftasının orijinalinden fotokopisi bulundukları yerden getirtilerek dosya içine konulmalıdır.daha sonra, mahkemece önceki bilirkişiler dışında serbest orman mühendisleri arasından seçilecek üç uzman orman mühendisi ile yeteri kadar harita mühendisi yada fen ehlinden oluşturulacak bilirkişi
 kurulu ile yapılacak keşifte, kesinleşen ilk orman kadastro haritası ve tutanakları yerel bilirkişilerin yardımı ve uzman bilirkişilerin eliyle ilk orman kadastrosundaki ölçü teknikleri ile ve eski tarihli memleket haritasında bulunan sabit noktaların bulundukları yerler zeminde tespit edilip,orman kadastro tutanağındaki 79 nolu orman tahdit sınır noktası baş nokta olarak kabul edilip, bu noktadan hareketle orman kadastro tutanağında yazılı açı ve mesafeler okunup ölçülerek çekişmeli taşınmazın bulunduğu yere ait 78, 77, 76, 75, 74, 73, 72, 71, 70, 69, 68, 67, 66, 65, 64, 63, 62, 61, 60 ve 59 nolu orman sınır noktaları birer birer arazide bulunarak orman sınır noktalarının izledikleri tahdit hattı taşınmazın evveliyat kaydı olan ..parsel sayılı taşınmazın kadastro tespiti sırasında belirlenmiş olan ilk çapı ve anılan parselden ifraz edilerek oluşturulan ..parselin tapu sicilindeki ifraz krokisi esas alınarak, çevre parselleri de gösterecek biçimde uygulanması suretiyle belirlenmelidir.Orman sınır noktalarının bazılarının zeminde bulunmaması halinde ise, nedeni üzerinde durularak yerlerinden sökülerek yok edilip edilmedikleri saptanmalı, zeminde bulunamayan noktaların yerleri,
 zeminde halen var olan ve en yakın sabit orman sınır noktaları esas alınarak ve bu noktalardan hareketle yine orman kadastro tutanaklarındaki açı ve mesafeler okunup ölçülerek orman sınır noktalarının izledikleri tahdit hattına göre birer birer arazide bulunup röperlenmeli, aynı yöntemle aplikasyon ve 2/B madde uygulamasına ilişkin çalışma tutanak ve haritası uygulanmalı kadastro paftası üzerinde gösterilmelidir.
@@ -31,6 +33,8 @@ zeminde halen var olan ve en yakın sabit orman sınır noktaları esas alınara
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda 2.bentte ve Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76956100)
 
 3402 Sayılı Yasanın 4/3. maddesi “kadastro çalışma alanı sınırında orman bulunduğu taktirde; durum çalışmaya başlamadan iki ay önce Orman Genel Müdürlüğüne bildirilir. Bu yerlerin orman sınırlaması ve orman sınırları dışına çıkarma işlemleri 6831 Sayılı Orman Yasasının hükümlerine göre orman kadastro komisyonlarınca tesbit ve haritasına işaretlenerek tutanaklar ile birlikte kadastro ekiplerine teslim edilir. Bu yerlerin ölçü ve harita işlemleri yukarıdaki sınırlar esas alınarak kadastro ekiplerince ikmal edilir. ...” aynı yasanın 11/1 maddesi ise “Kadastro müdürü, kadastro tutanaklarına göre yapılan tesbitlere dayanarak, askı cetvellerini düzenler; bu cetvelleri ve pafta örneklerini, müdüriyette ve ayrıca muhtarın çalışma yerinde 30 gün süre ile ilan ettirir, itirazı olanların ilan süresi içinde kadastro mahkemesinde dava açabileceklerini belirtir....” hükmünü taşımaktadır.
 Buna göre, 3402 Sayılı Yasanın 4. maddesi hükümlerine göre yapılan orman kadastrosuna ilişkin tutanaklar ve harita ilan edilmeyip, bu tutanak ve haritalara göre kadastro ekiplerince ölçü ve harita işlemleri yapıldıktan sonra, düzenlenen kadastro tesbit tutanaklarına göre yapılan tesbitlere dayanarak askı cetvelleri hazırlayıp, pafta örnekleri ile birlikte ilan ettirir, somut olayda çekişmeli parsel orman olarak tesbit edilip, bu şekilde askı ilanı yapıldığına göre, 30 günlük askı süresinde itiraz edilmediği için orman niteliği kesinleşmiştir. Çalışma alanındaki orman sınırları ister orman kadastro ekiplerince iki ay içinde yapılsın, isterse daha sonra arazi kadastro ekiplerince belirlensin orman kadastro işlemlerinin tamamlanmış olduğu kabul edilecektir. Bu tesbite karşı itiraz davasının askı ilan süresi içinde açılması gerekir. Açılmadığı taktirde, orman kadastrosu kesinleşeceğinden, bu tür tesbitlere karşı 6831 Sayılı Yasanın 11. maddesi hükmüne göre tapuya dayanarak 10 yıllık süre içinde iptal ve tescil davası açılabilir.
@@ -42,9 +46,13 @@ SONUÇ:Davalı Hazine vekili ve Orman idaresi vekilinin temyiz itirazlarının k
 
 ## Yargıtay HGK 2006/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76821700)
+
 3402 sayılı Kanunun 4.maddesi 3.fıkrasına göre bu şekilde yapılan orman sınırlaması ve orman dışına çıkarma işlemlerinin haritasına işaretlenerek tutanakları ile birlikte kadastro ekiplerine teslim edilmesi, ölçü ve harita işlemlerinde bu sınırların esas alınarak kadastro çalışmalarının ikmal edilmesi ve sonuçlarının ilan edilmesi gerekir. Yapılan orman sınırlaması dışına çıkarma işlemi ve kadastro işlemlerine itiraz süresi bu ilan tarihinden itibaren başlayacaktır.
 
 ## Yargıtay HGK 2006/284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16049700)
 
 …
 
@@ -58,6 +66,8 @@ Sonuç: Davalılar Orman Genel Müdürlüğü, Çevre ve Orman Bakanlığı ve M
 
 ## Yargıtay HGK 2006/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76674800)
+
 Yukarıda açıklanan yöntemle yapılacak uygulama ve araştırma sonucunda çekişmeli taşınmaz bölümünün (A) kısmen veya tamamen 1942 tahdit haritasına göre orman sınırları içinde kaldığı, 3302 Sayılı Yasa uygulaması sırasında orman sınırları içine alındığı veya 2/B maddesinde konu edildiği saptandığı takdirde davanın reddine karar verilmesi gerektiği düşünülerek oluşacak sonuç çerçevesinde bir hüküm kurulmalıdır...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
 
 …
@@ -65,6 +75,8 @@ Yukarıda açıklanan yöntemle yapılacak uygulama ve araştırma sonucunda çe
 Taraf vekillerinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK.nun 429.maddesine gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/68 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16155700)
 
 Davalı, Hazine ve Orman Yönetimi vekilleri; uyuşmazlık konusu taşınmazın orman sayılan yerlerden olduğunu, ormanla çevrili bulunduğunu, Devlete ait ormanlık yerlerin zilyetlikle kazanılmasının mümkün olmadığını bildirmişler ve davanın reddine karar verilmesini savunmuşlardır.
 
@@ -82,9 +94,13 @@ SONUÇ : Davalı Hazine ve orman idaresi vekillerinin temyiz itirazlarının kab
 
 ## Yargıtay HGK 2006/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76593500)
+
 Bu durumda davacılar tarafından taşınmazın orman dışına çıkarıldığı tarihte oluşturulmuş olan muhtesatın, sahibi, cinsi, ihdas tarihi ve iktisap sebebinin, tapu kütüğünün beyanlar hanesinden gösterilmesi gerektiği sonucuna varılmıştır.
 
 ## Yargıtay HGK 2006/29 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76553100)
 
 Davalı Hazine vekili, davanın reddine karar verilmesini savunmuştur.
 
@@ -99,6 +115,8 @@ S O N U Ç : Davalılar vekillerinin temyiz itirazlarının kabulü ile, direnme
 
 ## Yargıtay HGK 2005/529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76914900)
+
 Davalı Hazine ve Orman İdaresi vekilleri, davanın reddine karar verilmesini savunmuşlardır.
 
 …
@@ -111,6 +129,8 @@ S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme ka
 
 ## Yargıtay HGK 2005/424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76824200)
+
 Çekişmeli parsel 6831 sayılı Kanunun 2/B maddesi uyarınca orman dışına çıkarılmıştır. 2924 sayılı Orman Köylüklerinin Kalkındırılmasının Desteklenmesi Hakkındaki Kanunun değişik 11. maddesi uyarınca Hazine adına tescili zorunludur.Özel Kanun uyarınca Hazine adına tescili gereken taşınmazın 775 sayılı Kanun uyarınca Belediye adına tescili mümkün değildir.Mahkemece Kanunların yanlış yorumlanarak hüküm kurulması doğru bulunmamaktadır.Davanın reddine ve taşınmazın tespit gibi Hazine adına tesciline karar verilmesi gerekir...)
 
 …
@@ -118,6 +138,8 @@ S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme ka
 S O N U Ç : Davalı vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2000/1755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16119700)
 
 Taşınmazın bulunduğu yerde arazi kadastrosu yapılmış ve taşınmaz 1957 yılında taşlık ve çalılık niteliği ile tespit dışı bırakılmıştır. 1988 yılında bu yerde her ne kadar 6831 sayılı Yasa'nın 2.maddesi uyarınca 2/B uygulaması yapılarak taşınmaz tahdit dışına çıkartılmış ise de HGK.nun 26.11.1997 T.1997/1-715-982 sayılı kararında da, açıklandığı gibi ilgili Maki Tefrik Komisyonlarınca makilik olarak belirlenen ve orman sayılmayan taşınmazlar için sonraki tarihlerde yapılan orman dışına çıkarma işlemleri geçersiz olup bunlara değer verilemez ve hiçbir hukuki sonuç doğurmaz. Bu durumda normal koşullarda yani kesinleşmiş orman tahdidi kapsamında iken 2/B uygulamasına tabi tutularak orman dışına çıkartılan durumlarda zilyetliğin 2/B uygulamasının kesinleştiği tarihte başlayacağı şeklindeki kuralın da somut olayda uygulanma olanağı bulunmamaktadır. Zira yukarıda açıklandığı gibi ilgili Maki Tefrik Komisyonlarınca makilik olarak belirlenen ve Orman sayılmayan taşınmaz için sonraki tarihte yapılan orman dışına çıkarma işlemi geçersiz olduğundan 2/B uygulaması yok hükmündedir.
 Bu durumda davacının zilyetliğinin dosyada açıklanan ve ispatlanan tarih itibariyle kabulü ve bu tarih itibariyle dava tarihine kadar kazandırıcı zamanaşımı zilyetlik süre ve iktisap koşullarının tamamlanmış ve 3402 sayılı Yasa'nın 14 ve 17.maddelerindeki koşullarında yerine gelmiş olması halinde iddianın kabulü ile dava konusu taşınmazın davacı adına tesciline karar vermek gerekir. Açıklanan Yasal koşullara ve taşınmazın yukarıda belirlenen niteliğine göre, Devletin hüküm ve tasarrufu altındaki yerlerden bulunan ve makilik özelliğine sahip olan bu tür yerlerin kazandırıcı zamanaşımı zilyetliği ile iktisabı için 3402 sayılı Yasanın 17.maddesindeki koşullarla birlikte aynı yasanın 14. ve MK.nun 639/1.maddesindeki koşulların yerine gelmiş olması gerekir. Ancak bu koşullardan 3402 sayılı Kanunun 17/2.maddesinde açıklanan taşınmazın bulunduğu ilçe imar planı kapsamında kalıp kalmadığı hususu ile 3402 sayılı Yasanın 14.maddesi yönünden davacının belgesizden zilyetlik yoluyla kazandığı taşınmazlar bulunup bulunmadığı yönü ile ilgili miktar araştırması ve aynı madde uyarınca taşınmazın Devletçe sulanan yerlerden olup olmadığı araştırılmamıştır.
@@ -128,6 +150,8 @@ Açıklanan hususlar araştırılmadan eksik inceleme ve yanlış gerekçe ile d
 SONUÇ : Davacı vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 1998/741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16439300)
 
 04.07.1973 günü yürürlüğe giren 1744 sayılı Yasanın 2. maddesinde "... orman sınırları dışına çıkarılacak yer sınırlaması itirazsız kesinleşmiş tapulu arazi ise mülkiyeti tekrar tapu sahiplerine intikal eder..." hükmüne yer verilmiş ise de, çekişme konusu taşınmazların tapu kapsamında kaldığını söyleme olanağı yoktur. Öte yandan taşlık, tepelik, fundalık, üzerinde bitkisel toprak oluşumu bulunmayan fiziki yapısı itibariyle de Devletin hüküm ve tasarrufu altındaki ve zilyetlikle kazanılamayacak yerlerden olduğu da uzman bilirkişi raporları ile sabittir. Bir an için zilyetlikle edinilebilecek yerlerden olduğu kabul edilse bile, 1744 sayılı Yasa uygulamasının yapıldığı tarih itibariyle zilyetlik için gerekli sürenin geçtiği de söylenemez.
 

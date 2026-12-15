@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/6814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522199700)
+
 Davacı vekili, davalı kooperatifin üyesi olan müvekkilinin yönetim kurulu kararıyla kooperatif ortaklığından çıkarıldığını, davalı kooperatif ile taşeron ... İnşaat ve müvekkili kooperatif üyesi arasında imzalanmış protokol gereği, müvekkilinin yükümlüğünü davalı kooperatife nakden ödediğini ve buna dair makbuz düzenlendiğini, kooperatifin 09.05.2009 tarihli genel kurulunda müvekkilinin ek ödeme yapmasına karar verildiğini, bu kararın iptali için açılan davanın derdest olduğunu, protokol gereği müvekkilinden ödeme yapmasının istenmeyeceğini, ayrıca çekilen ihtarda istenen borcun hangi aylara ait olduğunun belirtilmediğini, müvekkilinin birden fazla üyeliğinin olduğunu ve her bir üyelik için ayrı ayrı ihtar çekilmesi gerektiğini ileri sürerek, davalı kooperatifin 07.07.2011 tarih ve 74 sayılı üyelikten ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının 09.05.2009 tarihli olağan Genel Kurul Toplantısına katıldığını, bu genel kurulda her üyenin aylık 1.500,00 TL aidat ödemesine karar verildiğini, aidatları ödemesi hususunda davacıya iki kez ihtarname gönderildiğini, ihraç kararının davacıya bildirildiğini, yapılan her işlemin anasözleşmeye ve hukuka uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -39,6 +41,8 @@ Her pay için ayrı ihraç prosedürü uygulanması zorunlu olup , aksi halde ih
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/6722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517947000)
 
 Davacı vekili, davalı kooperatifin ortağı olan müvekkilinin 27.05.2011 tarihli yönetim kurulu kararıyla ortaklıktan çıkarıldığının öğrenildiğini, yurt dışında olan davacıya çıkarma kararı tebliğ edilmediği gibi, çıkarma öncesi ihtarda da bulunulmadığını ileri sürerek, yönetim kurulunun anılan çıkarma kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2013/6562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509298100)
+
 Davacı vekili, müvekkili kooperatife aidat ve faiz borçlarını ödemeyen davalının kooperatif ortaklığından ihraç edildiğini ve ihraç kararının ....04.2005 tarihi itibariyle kesinleştiğini, ortak olduğu dönemde kooperatif tarafından davalıya tapuda devredilen konutun iade edilmemesi üzerine davalı ve konutu devralan üçüncü kişi aleyhine tapu iptali-tescil davası açıldığını, üçüncü kişinin iyi niyetli olması nedeniyle bu davanın reddine karar verilerek ve kesinleştiğini, bu durum karşısında davalının haksız zenginleştiğini ileri sürerek, 191.033,42 TL’nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının talebinin zamanaşımına uğradığını savunarak, davanın reddine karar verilmesini istemiştir.
@@ -73,6 +79,8 @@ Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre; 818
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/6520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510843300)
 
 Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatiften usul ve yasaya aykırı şekilde ........2002 tarihli yönetim kurulu kararı ile ihraç edildiğini ileri sürerek, ihraç kararının iptali ile üyeliğin tespitine, bu talebin kabul edilmemesi halinde, fazlaya dair haklar saklı kalmak kaydıyla müvekkilince davalı kooperatife ödenen ....700,00 TL aidat bedelinin temerrüt faiziyle birlikte denkleştirici adalet ilkesi uygulanarak, davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -94,6 +102,8 @@ SONUÇ :Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı vekilin
 
 ## Yargıtay 23. HD 2013/6456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510652700)
+
 Genel kurul kararının iptali davasını, 1163 sayılı Kooperatifler Kanunu'nun 53. maddesi uyarınca, ancak kooperatifin ortağı açabilir. Dava koşulu olan üyelik sıfatının, kararın kesinleşmesine kadar devam etmesi gerekir. Aksi halde, davacının dava açmakta hukuki yararı kalmayacağından, davanın bu sebeple reddi gerekir. Mahkemece, davacı ...'ın işbu davadaki hukuki yararının belirlenmesi için, adı geçen davacı tarafından ihraç kararının iptali amacıyla açılan ve bu davayla birleştirilen dava tefrik edilerek, sonucunda verilecek kararın genel kurul kararının iptali için açılan asıl dava yönünden bekletici mesele yapılıp, kesinleşmesi beklendikten sonra asıl davada yargılamaya devam olunması gerekirken, doğrudan uyuşmazlığın esasına geçilmesi doğru olmamakla birlikte, somut olayda, ihraç kararının iptali amacıyla açılan birleşen davanın kabulüne dair verilen karar, taraflarca temyiz edilmeksizin kesinleştiğinden, bu davacının üyelik sıfatının devam ettiği ve genel kurul kararının iptali için dava açma hakkına sahip olduğu anlaşıldığından, bu husus bozma nedeni yapılmamıştır.
 
 Öte yandan, 1163 sayılı Kooperatifler Kanunu'nun 53. maddesi uyarınca, genel kurulda alınan kararların, yasaya, anasözleşmeye ve iyi niyet kurallarına aykırı olduğu iddiasıyla, toplantıda bulunan ortaklar red oyu kullanıp, alınan kararlara muhalif kalarak, keyfiyeti tutanağa geçirdikten sonra kararın iptali için toplantıyı kovalıyan günden başlamak üzere bir ay içinde dava açabilir. Ancak, anılan hüküm uyarınca, genel kurul toplantısına katılmaya yetkili olmıyan kimselerin karara katılmış bulunmaları halinde alınan kararların yasaya, anasözleşmeye ve iyiniyet kurallarına aykırı oldukları ileri sürülerek iptalleri için açılacak davada genel kurulda muhalefette bulunmuş olma şartı aranmaz ise de bir aylık hak düşürücü süre içinde davanın açılması zorunludur. Aynı Yasa'nın 98. maddesi yollamasıyla TTK'nın 361/son maddesi hükmüne göre, oylama sonucuna etkisi olabilecek kişiler, somut olayda iddia edildiği gibi, katılmaması gerekip te katılan ve olumlu oy kullanan kimseler olup, davalı kooperatif bu iştirakin karara müessir olmadığını ispatlarsa, bu katılım sonuca etkili olmayacağından, bu halde iptal isteminin aynı madde uyarınca reddi gerekir.
@@ -104,6 +114,8 @@ Muhalefet şerhi koşulu anılan 53. ve TTK'nın 361. maddesinin .... fıkrası 
 SONUÇ:Yukarıda açıklanan nedenlerle, asıl davada davacılar... ve ... vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan kararın değişik gerekçe ile ONANMASINA …
 
 ## Yargıtay 23. HD 2013/6427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510518700)
 
 Davacılar vekili, davalı kooperatif üyesi olan müvekkillerinin ....09.2011 tarihli yönetim kurulu kararıyla üyelikten çıkarıldıklarını, çıkarma kararına karşı genel kurul nezdinde itirazda bulunduklarını, ihraç kararı kesinleşene kadar kooperatif üyelikleri devam ettiği halde davalının müvekkillerini üyelik haklarından yararlandırmadığını ileri sürerek, müvekkillerinin davalı kooperatif üyesi olduklarının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -123,10 +135,14 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2013/6009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508442700)
+
 Geri çevirme kararında belirtildiği gibi, 1163 sayılı Kooperatifler Kanunu'nun 98. ve 450. maddeleri yollamasıyla TTK'nın 219/.... maddesi uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurlarının temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan davalı kooperatifin son sicil kaydı getirtilerek, karar tebliğ tarihinde ve en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, hükmü temyiz eden şahıslar olduğunun tespiti halinde başka bir işlem yapılmaksızın; farklı şahıslar olduğunun tespiti halinde gerekçeli kararın işbu geri çevirme kararının ve temyiz dilekçesinin davalı kooperatif tüzel kişiliğine tebliğe çıkarılması, Tebligat Kanunu'nun ... ve .... maddeleri ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in ... ve .... madde hükümleri uyarınca tasfiye memurlarından ya da koşulları oluştuğunda memur veya müstahdemlerinden birine kooperatif adına tebliği ile işlemeye başlayan temyiz süresinin beklenmesi, temyize muvafakat edip etmedikleri hususunda imzalı yazılı dilekçeleri alınıp, usulüne uygun kimlik tespiti de yapılarak bir tutanakla belirlenmesi, hükmü temyiz etmeleri halinde temyiz dilekçesinin, kararı temyiz
 edenlerin temyizini benimsediklerini yazılı olarak bildirmeleri halinde bu dilekçenin davacı vekiline tebliğ edilmesi, temyize cevap süresinin beklenilmesi, bundan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi, için dosyanın ikinci kez yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2013/5920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504529300)
 
 Davacılar vekili, ....07.2007 tarihinde yapılan olağan genel kurul toplantısının .... maddesinde müvekkillerinin kooperatifi maddi ve manevi zararlara uğratıp, yönetim kurulunun çalışmasına engel oldukları belirtilerek üyelikten çıkartılmaları için gerekli işlemleri başlatmak üzere yönetim kuruluna yetki verildiğini, gündemde olmadığı halde yönetim kurulunun görevinin sürdürülmesine karar verildiğini, kat malikleri kurulu olarak hareket eden site yönetim kurulunun Kat Mülkiyeti Kanunu'na göre yürütülmesi gereken işler hakkında kararlar aldığını, haklarında kesinleşmemiş yargı kararı bulunan bir kısım yöneticilerin gündeme usulüne uygun bir madde konularak tekrar göreve devam kararı almaları gerekirken bu işlem yapılmadan seçilmeleri nedeniyle anılanan kararın batıl olduğunu ileri sürerek, ....07.2007 tarihinde yapılan genel kurulun iptalini talep ve dava etmiştir.
 
@@ -142,6 +158,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itira
 
 ## Yargıtay 23. HD 2013/5684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507089000)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, davalı kooperatif yönetim kurulunun 01.....2008 tarih ve 127 sayılı kararı ile ortaklıktan çıkartıldığını, çıkarma kararının yasaya aykırı ve yok hükmünde olduğunu, kararın davacıya tebliğ edilmediğini, ihtarnamelerde istenilen borç miktarlarının ve dönemlerinin birbirinden farklı olduğunu, borç miktarının net olarak belli olmadığını, gecikme cezasının işletildiği tarih aralığının belirtilmediğini, ayrıca ödenmesi için istenilen borçların da açık açık ve ayrı ayrı belirtilmediğini, istenen aidat, şerefiye borçları ve işletilen gecikme cezası miktarlarının fazla olduğunu, ortaklıktan çıkarma kararında toplantı ve karar yeter sayısının mevcut olmadığını, bu sebeple yok hükmünde olduğunu ileri sürerek, davacının davalı kooperatifin ortaklığından çıkarılmasına ilişkin kararın iptalini ve ortaklıktan kaynaklanan borcunun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ihtarnamenin davacıya usulüne uygun olarak tebliğ edildiğini, her iki ihtar arasında zaman geçtiğinden iki ihtar arasındaki sürede o dönemlerin aidat ödemelerinin birikmiş olabileceğini, kısmi ödeme nedeniyle borç miktarının değişebildiğini, bu durumda ihtarnamelerin geçersiz olmayacağını, ikinci ihtarnamede ilk ihtarnamede talep edilen tutarın niçin arttırıldığının izah edildiğini, ortaklıktan ihraç kararının yeterli çoğunlukta ve usulüne uygun olarak alındığını savunarak, davanın reddini istemiştir.
@@ -155,6 +173,8 @@ Somut olayda yönetim kurulunun ihraç kararının, 1163 sayılı Kooperatifler 
 SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2013/5408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507325400)
 
 Davacı vekili, müvekkilinin, davalı kooperatifin ortağı iken ....08.2012 tarih ve 2012/... sayılı davalı kooperatif yönetim kurulunun kararı ile üyelikten haksız olarak çıkarıldığını ileri sürerek, çıkarma kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -175,6 +195,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2013/5059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504621500)
+
 Davacı vekili, ........1998 tarihli yönetim kurulu kararı ile kooperatif müdürü olarak atanan müvekkilinin 31.04.2004 tarihine kadar bu görevi sürdürdüğünü, bu görevi nedeniyle yararlanılmasına karar verilen huzur hakkının müvekkilinin aidat borcundan mahsup edildiğini, müvekkilinin davalı kooperatife hiç bir borcu olmamasına rağmen, ........2004 tarihli yönetim kurulu kararıyla mali yükümlülükleri yerine getirmediği gerekçesiyle kooperatiften ihraç edildiğini ileri sürerek, ........2004 tarihli ihraç kararınin iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının 2001 tarihi itibariyle bir yıl yöneticilik yaptığını, huzur hakkının fazlasıyla ödendiğini, ihraç kararlarının hukuka uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -188,6 +210,8 @@ Davalı kooperatifin anasözleşmesinin .../.... maddesinde, parasal yükümlül
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan kararın değişik gerekçe ile ONANMASINA …
 
 ## Yargıtay 23. HD 2013/4628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496099100)
 
 Davacı vekili, müvekkili ile davalı şirket arasında ...-... köyü 1196 ada 1197 parselde yapılacak konutlar arasında bulunan C12 blok 502 no'lu bağımsız bölümün satışı hususunda sözleşme imzalandığını ve müvekkilinin tüm edimlerini yerine getirdiğini, ancak davalı şirketin inşaatı tamamlayamaması üzerine müvekkiline ...-... ay boyunca kira yardımı adı altında ödemeler yaptığını, bu ödemelerin diğer davalı kooperatifin bünyesinde olan inşaatın yapımında kullanıldığını, bu hususun Bakanlık denetimi raporlarında tespit edildiğini, şirkete ödeme yapanların tamamının davalı kooperatife üye yapılmasının bildirildiğini ve davalılar arasında davalı şirketle sözleşme imzalayan kişilerin sözleşmedeki konut tercihi esas alınarak kooperatif ortaklığının tesis edilmesi yönünde sözleşme imzalandığını, ancak bu sözleşme örneğinin müvekkilinin elinde olmadığını, müvekkilinin yaptığı çeşitli başvurulara rağmen ortaklığa kabul edilmediğini, müvekkili ile aynı durumda olan bazı kişilerin ortaklığa kabul edildiğini ileri sürerek, müvekkilinin davalı kooperatife ortaklığının tespitine, müvekkiline tahsis edilen konutun satılması halinde aynı nitelikte bir konutun tahsisi ile ortaklığa kabul edilmesine
 karar verilmesini talep ve dava etmiştir.
@@ -207,6 +231,8 @@ Bu durumda, mahkemece kooperatifler konusunda uzman bir bilirkişi heyeti seçil
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı kooperatif vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/4057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493255500)
 
 Davacı vekili, müvekkilinin ....06.2007 tarihli yönetim kurulu kararı ile davalı kooperatiften ihraç edildiği halde davalı kooperatife yaptığı ödemelerin iade edilmediğini, ....025,00 TL asıl alacağın tahsili için başlatılan takibe davalının haksız ve kötüniyetli olarak itiraz ettiğini ileri sürerek, itirazın iptali ile %40 inkar tazminatının davalıdan tahsiline karar verilmesi talep ve dava etmiştir.
 

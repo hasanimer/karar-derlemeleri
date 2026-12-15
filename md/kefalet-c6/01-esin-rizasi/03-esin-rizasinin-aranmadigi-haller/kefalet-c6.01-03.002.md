@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/1034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207241200)
+
 Davalı ... vekili cevap dilekçesinde özetle; Davanın 1 yıllık hak düşürücü süre içerisinde açılmadığını ve usulden reddi gerektiğini, takibe konu olan alacak için başlattığı takibe borçlunun itiraz etmesi üzerine, bu itirazın kendisine bildirilmesinden itibaren 1 yıl içerisinde alacaklının mahkemeye başvurarak itirazın iptali davasını açması gerektiğini, dava konusu takipte yer alan borca ve fer'ilerine ise 29.07.2019 tarihinde itiraz ettiklerini, itiraz üzerine 30.07.2019 tarihinde icra müdürlüğünce takibin durdurulmasına karar verildiğini, ..., İcra Müdürlüğü'nün 2019/8401 Esas sayılı dosyası kapsamında bakıldığında, 30.07.2019 tarihinde durdurmasının yanı sıra, davacı banka tarafından 02.08.2019 tarihinde icra dosyasında talepte bulunduğunu, davacı bankanın 02.08.2019 tarihinde itirazdan ve takibin durdurulmasından haberdar olduğunu, borcun temelini oluşturan müvekkilinin kefaletinin Genel Kredi Sözleşmesinin ayrılmaz bir parçası olduğunu, sözleşme incelendiğinde genel işlem koşullarının, kefalete dair hükümlerinin ayrı ayrı açıklandığına ve kendilerince de kabul edildiğine dair bir beyanlarının bulunmadığını, ...
 
 …
@@ -39,6 +41,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 İcra Müdürlüğü'nün 2019/8401 Esas sayılı takip dosyasında davalılar tarafından yapılan itiraz dilekçelerinin davacıya tebliğ edilmediği, bu durumda davanın süresinde açıldığının kabulü gerektiği, mahkemece bilirkişi raporu ile davalıların sorumlu olduğu miktarın belirlendiği, mahkemece hükme esas alınan bilirkişi raporunun açık, denetime elverişli, dosya kapsamına ve kredi genel sözleşmesi hükümlerine uygun olduğu, davalılar tarafından takip konusu kredi borcunun ödendiğine ilişkin yazılı bir belge sunulmadığı, 6100 sayılı HMK'nin 357 maddesi gereğince göre bölge adliye mahkemesince ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmaların dinlenemeyeceği, dolayısıyla davalının ilk derece mahkemesinde ileri sürmediği imzaya ilişkin iddiasının incelenme imkanı bulunmadığı, sonuç olarak ilk derece mahkemesince bilirkişi raporu esas alınıp davanın kısmen kabulüne karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, davalılar vekilinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## Diyarbakır BAM 6. HD 2026/673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207225600)
 
 Davacı vekili; asıl borçlu .... ve kefillerinin müvekkili Bankanın .... Şubesi ile genel nakdi ve gayri nakdi kredi sözleşmesi ve .... card üyelik sözleşmesi imzaladıklarını, bu sözleşmelere istinaden taksitli ticari kredi, borçlu cari hesap ve ticari kredi kartı kredisi tahsis edildiğini, davalı ....'ın anılan sözleşmelerde müteselsil kefil olarak imzasının bulunduğu ve borçtan sorumlu olduğunu, borçlular tarafından kredi borcunun ödenmemesi üzerine kredi hesabının kat edildiğini, kredi borçlusu şirket ile yapılan görüşmeler ve gönderilen kat ihtarnamelerine rağmen borçların ödenmemesi üzerine .... İcra Müdürlüğünün ....
 
@@ -64,6 +68,8 @@ Eş rızasına ilişkin bu düzenleme emredici nitelikte olup, eşlerin feragat 
 
 ## İstanbul BAM 12. HD 2026/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194027300)
+
 Davacı banka vekili; esnaf siciline kayıtlı kişilerin kredilerinin eş muvafakatine tabi olmadığını, 6455 sayılı Kanunla TBK’ya eklenen hükümle, ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, kamu bankalarınca ilgili kanuna göre kullandırılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızasının aranmaması öngörüldüğünü, TBK’nın 584. Maddesinde "(Ek fıkra: 28/3/2013-6455/77 md.) ...
 
 …
@@ -77,6 +83,8 @@ Davacı banka vekili; esnaf siciline kayıtlı kişilerin kredilerinin eş muvaf
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı ... vekillerinin istinaf başvurusunun kabulüne, İstanbul 9. Asliye Ticaret Mahkemesi'nin 2024/424 Esas - 2025/686 Karar sayılı 04/11/2025 tarihli kararının, HMK'nın 353(1)a-6 maddesi gereği KALDIRILMASINA;"Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine"Davacı tarafından yatırılan 615 …
 
 ## İstanbul BAM 12. HD 2026/52 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188447900)
 
 Dava; davacı müteselsil kefil sıfatıyla imzaladığı genel kredi sözleşmesi nedeniyle davalıya borçlu olmadığının tespiti istemine ilişkindir.
 
@@ -95,6 +103,8 @@ Dosyaya sunulan kredinin kullandırılmasına ilişkin asıl borçluya gönderil
 
 ## İzmir BAM 11. HD 2025/1744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181933400)
+
 Kefalet sözleşmesiyle kefil, asıl borçlunun borcunu ödememesi durumda, söz konusu borçtan şahsen sorumlu olacağını taahhüt etmektedir. 6098 sayılı Kanun'un 583 üncü maddesinde, kefalet sözleşmesinin yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmayacağı, kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesinin şart olduğu, 584. maddesinde eşlerin diğerinin yazılı rızasıyla kefil olabileceği ve bu rızanın da sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması gerektiği düzenlenmiştir. Aksi halde kefalet sözleşmesi geçersiz olacaktır. Anılan düzenlemeden anlaşıldığı üzere şekle uymamanın yaptırımı kesin hükümsüzlüktür. Bu geçersizlik hakim tarafından resen dikkate alınır. Hakim, Türk Hukukunu re’sen uygular. Mahkeme emredici düzenlemelerinin gereğini yerine getirmek zorundadır. (Yargıtay HGK. 13/03/2013 tarih ve 2013/802 esas ve 2013/347 karar sayılı ilamı)
 
 Bununla birlikte her ne kadar 6098 sayılı Türk Borçlar Kanunu'nun 584 üncü maddesi gereğince evli eşlerin kefaletinin geçerli olması için eş rızasının aranması gerekmekte ise de, maddenin üçüncü fıkrasında "27.12.2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar tarafından yürütülen faiz Destekli Kredi Kullandırılmasına dair Kanun (5570 sayılı Kanun) kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkarlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmaz" hükmü bulunmaktadır.
@@ -108,6 +118,8 @@ taahhütname başlıklı 28/12/2016 tarihli belge içeriğine göre kredi sözle
 Davalılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184941500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Yargılama sırasında davalı ... ...'ın 15/01/2017 tarihinde vefat etmesi üzerine dava dışı Mirasçılar ... ... ile ...'ın İstanbul Anadolu 7. Sulh Hukuk Mahkemesi'nin 2017/108 Esas, 2017/87 Karar sayılı ilamı ile mirasın gerçek reddi hakkında karar verildiği anlaşılmakla; bu defa muris ... ...'ın terekesine İstanbul Anadolu 17.
 
@@ -125,9 +137,13 @@ Temlik alan davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi u
 
 ## Ankara BAM 21. HD 2025/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182239500)
+
 6098 sayılı TBK'nun "eş rızası" başlıklı 584/1. maddesi; "Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça ancak diğerinin yazılı rızasına kefil olan olabilir, bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır." hükmünü içermektedir. Eş rızasının istisnası ise 584/3. maddesinde düzenlenmiştir.
 
 ## İstanbul BAM 13. HD 2025/1576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170377800)
 
 Asıl Borçlu Davalı ...adlı şirket yönünden, 100.937.01 TL asıl alacak, 40.719,67 TL işlemiş faiz, 2.035,99 TL BSMV olmak üzere, 143.692,67 kefiller yönünden ise 100.937.01 TL asıl alacak, 40.845,85 TL işlemiş faiz, 2.042,29 TL BSMV olmak üzere 143.825,15 TL hesaplama yapıldığı görülmüştür.Rapor denetime elverişli ve usul ve yasaya da uygun olmasından ötürü hükme esas alınmıştır.Davacı alacaklı tarafından, davalı borçlulara yönelik 06.05.2019 tarihinde 121.756,74 TL asıl alacak, 19.538,02 TL takip tarihine kadar işlemiş faiz, 976,90 TL BSMV, 175,76 TL masraf, olmak üzere toplam 142.447,42 TL alacağın tahsili için takip yapıldığı, taleple bağlı kalarak, takip tarihi itibarı ile faizler ve ferileri dâhil olmak üzere banka alacağının hem asıl borçlu açısından 100.937.01 TL asıl alacak, 19.538,02 TL işlemiş faiz, 976.90 TL BSMV olmak üzere, 121.451,93 TL kefiller açısında ise, 100.937.01 TL asıl alacak, 19.538,02 TL işlemiş faiz, 976.90 TL BSMV olmak üzere, 121.451,93 TL olduğu anlaşılmakla, talebin bu miktarlar üzerinden kısmen kabulüne karar verilmiştir.Masrafın neye ilişkin olduğu bildirilmediğinden, bu husustaki talep yerinde görülmemiştir.Kefaletlerin Geçerliliği Yönünden Yapılan
 Değerlendirmede;Sözleşme tarihi itibariyle uygulanması gereken TBK'nın 583. maddesine göre kefalet sözleşmesinin geçerli olması için; yazılı şekilde yapılması, kefilin sorumlu olduğu azami miktar ile kefalet tarihinin belirtilmesi, müteselsil kefalet halinde bu ibarenin kefilin el yazısı ile yazılması, ayrıca aynı yasanın 584. maddesi gereğince kefilin evli olması halinde yazılı eş rızasının da alınması zorunludur. Dava konusu kefaletnamede tarih, kefil olunan miktar ve kefaletin türü de el yazısı ile yazılmış olup, davalıların, takibin dayanağı olan genel kredi sözleşmesindeki kefil sıfatıyla atılan imzalarına bir itirazları olmadığı gibi, yargılama sırasında sözleşmedeki yazıların kendilerine ait olmadığı da iddia edilmemiştir. Kefaletnamelerde tarih, kefil olunan miktar ve kefaletin türü de el yazısı ile yazılmış olup, bu haliyle davalıların kefaleti TBK'nın 583 ve 584.maddelerindeki şartları haiz olup geçerlidir. 6098 SY.
@@ -140,6 +156,8 @@ TBK'nın 584 üncü maddesi gereğince, eşlerden biri mahkemece verilmiş bir a
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İSTANBUL ANADOLU 6. ASLİYE TİCARET MAHKEMESİ'nin 07/10/2021 tarih ve 2020/343 Esas - 2021/1047 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174507200)
 
 …
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157252000)
+
 Davacı vekili dava dilekçesinde; tarafların anne-kız olduklarını, müvekkilinin babası davalının ise eşi olan muris ...’ın 12.01.2014 tarihinde vefat ettiğini, geride mirasçı olarak davacı kızı ile davalı eşinin kaldığını, muris ...’ın 1989 yılında kendi emek ve çabasıyla bedeli kendi tarafından ödenmek suretiyle İstanbul ili, Bağcılar ilçesi, ... köyü, 2608 ada 2 parsel üzerindeki taşınmaza iki katlı ev yaptırdığını, müvekkilinin ise 2001 yılında bedelini kendi ödeyerek bu taşınmazın üçüncü katını inşa ettirdiğini, ne var ki taşınmazın tapu kaydının davalı üzerinde bulunduğunu, oysaki annesinin evlilik süresince hiçbir işte çalışmadığını, buna karşılık babasının sürekli çalışarak gelir elde ettiğini ileri sürerek mal rejimin ölüme bağlı tasfiyesinden kaynaklanan alacaklarının hesap edilerek müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -32,6 +34,8 @@ Davalı vekili tarafından süresinde sunulmadığı anlaşılan cevap dilekçes
 Ne var ki; benzer hâllerde olduğu gibi somut olayda da katkının varlığı sübuta ermekle birlikte, murisin geliri tam olarak belirlenememiştir. Eşler, işbirliği ve dayanışma ile evliliğin getirdiği yükümlülüğü birlikte karşılarlar. Birlik içinde meydana gelen olumsuzluklara nasıl ki birlikte karşı koymaları gerekiyorsa, olumlu sonuçlardan da birlikte yararlanmaları gerekir. Bu düşünceyle hâkim; her somut olayı kendi içinde değerlendirerek "fedakârlığın denkleştirilmesi ve hakkaniyet" gereği katkıda bulunan eşin katkısının karşılığını vermelidir. Eşin çalışma ve katkısının varlığı sabit iken "elde ettiği gelirin belirlenememesi" nedeniyle katkı oranının tespitinde duraksama ve güçlük yaşandığı takdirde hâkim; TMK’nın 4. ve TBK’nın 50. maddelerinde yer alan düzenlemeleri gözeterek, denkleştirici adalet ilkesi gereği, somut olayın koşullarını kendi içinde değerlendirmek suretiyle hukuk ve hakkaniyete uygun bir katkı oranı takdir etmesi gerekirken, yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
 
 ## Yargıtay HGK 2001/32 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16136700)
 
 Davalılar davanın zamanaşımına uğradığını esas yönden de davanın reddi gerektiğini, davacının ödediği bedelin 57.565.000 TL. olup birikmiş faizi ile birlikte 189.964.500 TL.talep edebileceğini zamanaşımı nedeniyle ve esas yönden davanın reddini dilemişlerdir.
 
@@ -55,6 +59,8 @@ SONUÇ : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararın�
 
 ## Yargıtay 11. HD 2024/2625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038150500)
+
 Davalı vekili cevap dilekçesinde; müvekkili şirket ile davacı şirket arasında imzalanan satış sözleşmesinin davacı tarafça belirtildiği üzere adi yazılı şekilde yapıldığını, ancak davacının basiretli bir tacir olarak bu hususu bilmekle birlikte anılan sözleşmenin 9.1 inci maddesinde "Konut Sahibi imza tarihinden itibaren şayet talep ederse en geç bir ay içinde işbu sözleşmelin aynı şartları dahilinde noterde resmen düzenleme şeklinde yapılabileceğini ancak noter harç ve masraflarının da kendisine ait olduğunu kabul ve taahhüt eder." hükmünün düzenlendiğini, davacı şirket tarafından talep edilmesi halinde sözleşmenin şekil şartı eksikliğinin giderilmesi imkanı varken davacı tarafça bu yönde bir talepte bulunulmadığını, sözleşme konusu inşaatın müvekkili şirket tarafından tamamlandığını, davacı taraf yetkilisine tapu devrine hazır olduğunun bildirildiğini, ancak davacı şirket tarafından tescil için gerekli harç bedeli ve bakiye borç bedelinin ödenmediğini, tapu tescil alınmadığını ve müvekkili şirkete ihtarname gönderilerek işbu davada iptali talep edilen icra takibinin açıldığını, davacı tarafın iddialarının gerçeği yansıtmadığını beyan ederek dava açılmadan önce müvekkili şirket
 tarafından davacının devre davet edilmesi, davacının bu hususa muvafakat etmesi ve dava konusu taşınmaza ilişkin inşaatın tamamlanarak teslime hazır hale getirilmiş olmasından bahisle bu aşamada sözleşmenin gereçsizliğinin ileri sürülmesinin hakkın kötüye kullanılması niteliğinde olmasından bahisle davacı tarafça haksız ve hukuka aykırı davanın reddine karar verilmesini talep etmiştir.
 
@@ -74,6 +80,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun kab
 
 ## Yargıtay 3. HD 2024/1585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086478000)
+
 Davacı vekili; müvekkili ile davalı arasında 24.07.2008 tarihli adi yazılı konut satım sözleşmesi imzalandığını, sözleşmede devir tarihinin 15.08.2008 olarak belirlendiğini, 8.000,00 TL ödendiği halde devir borcunun yerine getirilmediğini, ayrıca davalı tarafça kullanılan konut kredisi taksitlerinin de müvekkili tarafından ödeneceğinin kararlaştırılması sebebiyle 22.07.2008-10.06.2014 tarihleri arasındaki taksitlerin ödendiğini, dekont asıllarının müvekkilinde bulunduğunu, güven ilişkisine dayalı adi şekilde yapılan sözleşmenin geçersiz olduğunu, ödenen 109.000,00 TL 'nin sebepsiz zenginleşme uyarınca iadesinin gerektiğini ileri sürerek; taraflar arasındaki sözleşmenin geçersizliğin tespiti ile ödenen 108.800,00 TL'nin sözleşme tarihinden itibaren işleyecek en yüksek yasal faizi ile birlikte tahsilini talep etmiştir.
 
 …
@@ -86,6 +94,8 @@ Tüm bu açıklamalar çerçevesinde somut olay değerlendirildiğinde; hükme e
 İlk Derece Mahkemesi kararının aynı Kanun'un 371 inci maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/5494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986628100)
 
 Davacı vekili; müvekkilinin Giresun ili, ... ilçesi, ... Köyü, 291 ada 85 parselde bulunan (6363,15 m²) taşınmazın 2807 m²'sini 03/05/2015 tarihli adi yazılı sözleşme ile davalıların murisi ... ...'...
 
@@ -104,6 +114,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ...
 
 ## Yargıtay 3. HD 2023/2788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979254200)
+
 Davacı; davalı ... adına vekaleten oğlu ... tarafından 15.06.1983 tarihli senetle 200 ada 15 parsel 2.792 m² yerin 150 m² sini 1.500.000 ...’ye satıldığını ve parasının peşin alındığını, ayrıca bu tarihten sonra da ... Bankası aracılığı ile 600.000 ... daha ödeme yaptığını, taşınmazın şimdiki değerinin 75.000.000 ... olduğunu, artık taşınmazın devrinin yapılmayacağını ileri sürerek; ödediği bedele taşınmaz değerini de ekleyerek toplam 77.100.000 ... faizi ile davalıdan tahsilini talep etmiş, 17.05.2021 tarihli ıslah dilekçesi ile dava değerini 98.969,00 TL’ye yükseltmiştir.
 
 …
@@ -120,6 +132,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2023/1848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966917000)
+
 Davacı; ev almak için emlakçılık yapan davalı ...'e başvurduğunu, diğer davalı ...'a ait arsa vasıflı taşınmaz üzerindeki dairenin satışını vadettiğini, bunun üzerine davalı ... ile adi yazılı taşınmaz satış sözleşmesi imzaladıklarını, sözleşme kapsamında 30.000 TL peşinat ve 90.000 TL bedelli senet verdiğini, taksitler halinde 2.400 TL daha ödediğini, taşınmazın teslim edildiğini ancak dava dışı kişi tarafından tahliye edildiğini, taahhüt ettikleri arsa payının daire değeri ile orantılı olmadığını, kaçak ve ruhsatsız yapıldığını öğrendiğini, ödenen bedelin ve senedin iadesinin yapılmadığını, sebepsiz zenginleşme hükümlerine göre iade etmekle yükümlü olduklarını ileri sürerek; fazlaya ilişkin hakların saklı kalması kaydıyla, haksız edinim tarihinden işleyecek yasal faizi ile birlikte 32.400 TL'nin davalılardan müştereken ve müteselsilen tahsiline ve 90.000 TL bedelli senedin iptaline karar verilmesini talep etmiş, 29.01.2020 tarihli dilekçesiyle talebini alacak yönünden 75.503,29 TL'ye artırmıştır.
 
 …
@@ -135,6 +149,8 @@ Bu nedenle, taraflar verdiklerini sebepsiz zenginleşme hükümlerine göre geri
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2023/1623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898649600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -156,6 +172,8 @@ Mahkemece öncelikle, uzman bilirkişi eliyle inceleme yaptırılarak, 09.01.199
 
 ## Yargıtay 3. HD 2021/12472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719398500)
+
 Davacı, davalıların murisi ...'ya vefatından evvel farklı zamanlarda toplam 12.500 TL borç verdiğini, bu borç karşılığında kendisine daire verileceğinin vaat edildiğini ancak davalıların murisinin vefatı nedeniyle bunu gerçekleştiremediğini, vefatından önce çocuklarına bu konuda vasiyette bulunduğunu ancak davalılar tarafından murise ödünç olarak verilen 12.500 TL'nin ödenmediğini ileri sürerek; bu meblağın 1981 yılından itibaren hesaplanacak yasal faizi ile birlikte davalılardan tahsilini istemiştir.
 
 …
@@ -172,6 +190,8 @@ Buna göre mahkemece; davacının muhtelif tarihlerde ödünç olarak davalılar
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2021/3975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681455700)
 
 Davacı vekili, davalı belediyenin 11.02.1998 tarih ve 98/81 sayılı encümen kararı ile yol olarak terkin edilen ve tescil beyannamesinde (a) harfi ile gösterilen 64 m²’lik taşınmazı 320.000,00TL bedelle davacıya sattığını, bedelin 28.07.1998 tarihinde yatırıldığını, ancak tapusunun verilmediğini belirterek; dava konusu yol vasfında (a) harfi ile gösterilen 64 m²’lik alanın tapusunun iptali davacı adına tesciline, bu mümkün olmadığı takdirde rayiç bedelin davalıdan tahsiline, fazlaya ilişkin hakları saklı kalmak üzere şimdilik 80.000,00TL'nin tahsili ile davacıya verilmesine karar verilmesini istemiştir.
 
@@ -204,6 +224,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazının k
 
 ## Yargıtay 14. HD 2021/3486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681580900)
+
 Davalı davanın reddini talep etmiştir, …
 
 Mahkemece davanın reddine karar verilmiştir.
@@ -224,6 +246,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 1. HD 2020/5082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648860800)
+
 Davacılar; tarafların, muris ...'ın mirasçıları olduğunu, ilk veraset belgesinin sahih olmaması nedeniyle açtıkları iptal davası sonucunda tarafların eşit paylarla mirasçı konumuna geldiklerini, ilk veraset belgesinin iptaliyle birlikte yapılmış olan miras taksiminin de bozulduğunu ve yeni veraset ilamı gereğince tüm taşınmazlarda iştirak hali doğduğunu, muristen intikal eden bazı taşınmazların ilk veraset ilamına göre 3. kişilere satıldığını ve hisselerin de buna göre dağıtıldığını ileri sürerek; fazlaya ilişkin haklar saklı kalmak üzere 200.000-TL'nin her iki davalıdan yasal faiziyle birlikte tahsiline karar verilmesini; ayrıca, davacıların taşınmazlardan yıllardır faydalanamadıklarından ötürü fazlaya ilişkin haklar saklı kalmak üzere 10.000 TL ecrimisil bedelinin de faiziyle birlikte davalılardan tahsiline karar verilmesini istemişlerdir.
 
 Davalılar, zamanaşımı def'inde bulunmuşlar, esas bakımından da davanın reddini savumuşlardır.
@@ -239,6 +263,8 @@ Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak kar
 
 ## Yargıtay 8. HD 2018/18343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465436100)
+
 Davacı vekili, tarafların anne bir baba ayrı kardeş olduklarını, dava konusu edilen çok sayıda taşınmaz ile ilgili olarak, davalılara anneleri ... intikal edecek hisseleri, vekil edeninin davalılardan satın aldığını ve bedelini peşin olarak ödediğini, sözleşme gereğinin yerine getirilmemesi durumunda 10.000 USD cezai şart ödeneceğinin kararlaştırıldığını, davalıların edimlerini yerine getirmediğini açıklayarak, davalıların, dava konusu parsellerdeki hisselerinin iptali ile vekil edeni adına tesciline, olmaz ise hisselerin dava tarihi itibariyle değerlerinin tespiti ile davalılardan alınmasına ve her bir davalı için 10.000 USD cezai şarta hükmedilmesine karar verilmesini istemiştir.
 
 Davalılar, davacıya sadece okul yeri mevkiinde bulunan 20 dönüm miktarındaki tarlayı sattıklarını, başkaca bir yer satmadıklarını, ... ve ...'ın ayrı ayrı 7.000 TL aldığını, ...'ın ise okuma yazma bilmediğini ve kendisine 6.300 TL ödendiğini, sözleşmedeki imzanın ...'a ait olmadığını, sözleşmenin “Not” şeklinde başlayan kısmının sonradan eklendiğini beyanla davanın reddini savunmuşlardır.
@@ -253,6 +279,8 @@ kaçırılmamalıdır.
 SONUÇ: Davacı vekilinin temyiz itirazları yukarıda açıklanan nedenle yerinde olduğundan kabulüyle, usul ve yasaya uygun bulunmayan hükmün 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/11984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280857800)
 
 Davacılar vekili 11/10/2011 harç tarihli dilekçesiyle, ... 1.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2014/9802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813206800)
+
 Davacı gerçek kişiler 19.12.2003 tarihli dilekçeleriyle, ... Köyünde bulunan dava dışı 321 sayılı parselin bitişiğinde ekli krokide sarı renk ile gösterdikleri taşınmazın, 1956 yılı arazi kadastrosunda tapulama dışında bırakıldığı, murisleri ...tarafından imar ve ihya edildiği, zeytin ağaçları dikildiği, tahıl ekerek zilyet edildiği, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğu iddiasıyla Medenî Kanunun 713. maddesi hükmüne göre adlarına tescilini istemişlerdir.
 
 …
@@ -35,6 +37,8 @@ yöntemleri gözönünde bulundurulduğunda davaya konu taşınmazın yer aldı�
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman kadastro sınırları dışında bırakıldığı ve evveliyatının düşük eğimli makilik olduğundan orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişiler yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının, imar planına alındığı 07.02.2001 tarihinden önce oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2014/9635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812948800)
 
 Davacı Hazine, çekişmeli taşınmazın öncesi orman iken, 23.11.1991 tarihinde kesinleşen orman kadastrosunda orman sınırları dışında bırakıldığını, ancak, taşınmazın tahdit dışında bırakılma tarihi ile kadastro tesbit tarihi arasında 20 yıllık kazandırıcı zamanaşımı süresi dolmadığını ileri sürerek dava açmıştır.
 
@@ -52,6 +56,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2014/9594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382869700)
+
 Mahkemece; çekişmeli taşınmazın bulunduğu yörede orman kadastrosunun 3402 sayılı Kanunun 4. maddesi hükümleri uyarınca yapılıp 26.03.2007 tarihinde kesinleştiği, dava edilen yerlerin kesinleşen orman kadastro haritası içinde kaldığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
 
 …
@@ -65,6 +71,8 @@ da kuru tarım arazisi olup olmadığı konusunda (5403 sayılı Kanunun 3/j mad
 SONUÇ: Yukarıda açıklanan nedenlerle davacılar ... ve ...'nın temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/4567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380788300)
 
 Davacılar vekili ayrı ayrı verdiği dava dilekçeleri ile; ... İlçesi,... Merkez Mahallesinde bulunan ve Hazine adına tapuda kayıtlı olan 3156 parsel sayılı taşınmazın, dava dilekçelerinde ayrı ayrı miktarları belirtilen bölümlerinin müvekkilleri davacıların zilyet ve tasarrufu altında bulunduğu, eklemeli zilyetlik ile birlikte nizasız ve fasılasız kullanımın 100 yıla yaklaştığı, 3156 sayılı parselin tamamının 1943 yılında yapılıp kesinleşen ve 1088 parsel sayı ile tapu siciline tescil edilen orman kadastrosunun dışında olduğu, daha sonra yapılan orman kadastrosu ve aplikasyonlarda da orman kadastrosu dışında kaldığı halde Orman Kanunun 2/B maddesi uyarınca orman rejimi dışına çıkarıldığı gibi Hazine adına tescil edildiği, 3156 sayılı parselin orman kadastrosu dışında olduğuna ilişkin ...
 
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 20. HD 2014/2083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107384100)
+
 Davacı vekili dava dilekçesinde sınırlarını bildirdiği .. Köyü, .. Mevkiinde bulunan yaklaşık 12000 m2'lik taşınmazın tapuda kayıtlı olmadığını, babasının sağlığında yaptığı rızai taksimde dava konusu taşınmazı kendisine verdiğini, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının müvekkili yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre davacı adına tescilini istemiştir.
 
 Mahkemece davanın kabulü ile 28/05/2010 havale tarihli fen bilirkişi rapor ve krokisinde 4 numara ile bildirilen ve sarı renkle boyalı toplam 7.362,18 m²'lik kısmın davacı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı Hazine vekili ve davalı A.. K..
@@ -99,6 +109,8 @@ Mahkemece davanın kabulü ile 28/05/2010 havale tarihli fen bilirkişi rapor ve
 SONUÇ; Yukarıda açıklanan nedenlerle; davalılar Hazine ve A.. K.. S.. vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107267800)
 
 Davacı vekili, dava dilekçesinde mevkii ve sınırları yazılı F.. K.. yaklaşık 15000 m2 yüzölçümündeki taşınmazın 30 yılı aşkın bir süreden beri davacının zilyet ve tasarrufunda bulunduğunu iddia ederek, davacı adına tapuya kayıt ve tesciline karar verilmesi istemiyle dava açmıştır.
 
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2013/9053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540170700)
+
 Davacı, çekişmeli yerin murislerinden kalan tarım alanı olduğunu ileri sürerek tapusunun iptali ve adına tescili istemi ile dava açmıştır.
 
 Mahkemece davanın kabulüne, çekişmeli parselin Hazine adına olan tapusunun iptali ile payları oranında muris ... mirasçıları adlarına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmekle Dairece bozulmuştur.
@@ -131,6 +145,8 @@ oluşacak sonuca göre bir karar verilmelidir.
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ...’in temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/7330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534351100)
 
 Davacı, dava dilekçesinde sınırlarını bildirdiği .... Beldesi, ... Mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir.
 
@@ -148,6 +164,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalılar Hazine ve ... vekillerinin 
 
 ## Yargıtay 20. HD 2013/7117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527582300)
+
 Davacı Hazine, 20.10.2010 tarihli dilekçeyle davalı ... adına tapuda kayıtlı olan... Köyü, 103 ada 437 sayılı parselin Devletin hüküm ve tasarrufu altındaki, kazandırıcı zamanaşımı zilyetliği yoluyla edinilecek yerlerden olmadığı, davalı yararına zilyetlikle edinme koşullarının oluşmadığı ancak, genel kadastroda davalı gerçek kişi adına tesbitinin itirazsız kesinleştiği iddiasıyla, davalı adına oluşan tapu kaydının iptali ve Hazine adına tescili istemiyle dava açmıştır.
 
 Mahkemece, davanın kabulüne; çekişmeli parselin tapu kaydının iptaline ve orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş; hükmün davalı gerçek kişi ile davacı Hazine tarafından temyizi üzerine, Dairenin;
@@ -164,6 +182,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme iste
 
 ## Yargıtay 20. HD 2013/6768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528234800)
+
 Davacılar, dava dilekçesinde sınırlarını bildirdikleri ... Mevkiinde bulunan taşınmazın, tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu, Alanya Kadastro Mahkemesinin 1998/127 - 1998/108 sayılı kararı ile bu yerin kadim ziraat arazisi olduğunun belirlendiğini iddia ederek Medenî Kanunun 713. maddesi hükmüne göre adlarına tescilini istemişlerdir.
 
 …
@@ -179,6 +199,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 20. HD 2013/5803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815208000)
+
 Davacı ... vekili, 18.03.2005 tarihli dilekçesiyle sınırlarını bildirdiği Çığlık Beldesinde bulunan 1500 m2 yüzölçümündeki taşınmazın genel kadastroda tapulama dışı bırakıldığını, müvekkilinin emek ve para sarf ederek temizleyip, imar ve ihya ettiğini, o günden sonra tarım alanı olarak malik sıfatıyla zilyet ettiğini, müvekkili yararına kazandırıcı zamanaşımı zilyetliği koşullarının oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi gereğince müvekkili adına tapuya tescilini istemiştir. Hazine dava konusu taşınmazın Hazine adına tescilini istemiştir.
 
 …
@@ -191,6 +213,8 @@ Yörede 1956 yılında yapılan genel arazi kadastoru sonucunda düzenlenen ve b
 İkinci bentde açıklanan gerekçelerle, davacı vekilinin (A) ile gösterilen 1735 m² bölüme ilişkin temyiz itirazlarının kabulü ile bu bölüm yönünden hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/4939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527584200)
 
 Mahkemece davanın kabulü ile dava konusu 398 ada 1 ve 397 ada 2 parsel sayılı taşınmazların Hazine yapılan kadastro tesbitlerinin iptali ile ham toprak vasfı ile davacı ... adına tapu siciline tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
 

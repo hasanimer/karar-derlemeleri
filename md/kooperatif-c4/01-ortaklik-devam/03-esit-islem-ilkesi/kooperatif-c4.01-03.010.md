@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527529100)
+
 Davacı vekili, müvekkilinin kooperatifin şartlı ortağı olduğunu, üyeliğe girerken peşin ödeme yaptığını, bir daha hiçbir surette ödeme yapmayacağının taahhüt edildiğini, 29.06.2008 tarihli genel kurulda 12. madde ile şartlı üyeler için Temmuz, Ağustos, Eylül 2008 aylarında, aylık 375,00 TL olmak üzere aidat ödemesi yönünde karar alındığını ileri sürerek, 29.06.2008 tarihli genel kurulda alınan 12 numaralı kararın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif temsilcisi, ilk duruşmada genel kurulda alınan karara göre davacıya aylık borçlarını ödemesi için ihtarname gönderildiğini beyan etmiştir.
@@ -42,6 +44,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davalı temsilcisinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2012/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527065000)
+
 Davacılar vekili asıl ve birleşen davada, müvekkillerinin davalı kooperatifin ortağı olduklarını, kooperatifçe altı parsel üzerinde kat karşılığı inşaat sözleşmesiyle konut inşa edildiğini, 24.12.1988 tarihinde çekilen kur'a ile ortaklara isabet eden konutların belirlendiğini, kur'a çekimi sonrasında ...
 
 …
@@ -59,6 +63,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 23. HD 2011/2991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692815300)
+
 Davacı vekili, davalıların müştereken müvekkili kooperatifin ortağı olduklarını, kooperatife olan aidat ve diğer borçlarını ödemediklerini, alacakların tahsili için başlatılan takibin de davalıların haksız itirazı üzerine durduğunu ileri sürerek, itirazın iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, takibe konu borcun dayanağının 16.03.2003 tarihli genel kurul olduğunu, takip talebinde borcun sebebi olarak ödenmeyen aidatların gösterildiğini, anılan genel kurulda faize ilişkin bir karar alınmadığını, takipte borç dökümünün gösterilmediğini, takibin kötüniyetli olduğunu savunarak, davanın reddi ile %40 kötüniyet tazminatına karar verilmesini istemiştir.
@@ -75,6 +81,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 23. HD 2011/2681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687341600)
+
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre her iki davanın reddine dair verilen ilk kararın, Yargıtay 11.Hukuk Dairesince bozulması üzerine, bozmaya uyularak yapılan yargılama sonunda bu kez, asıl davanın reddine, karşı davanın ise kabulüne ve müstakil bina verilmesinin mümkün olmadığının anlaşılması ve bozmadan sonra yapılan ıslah ile talebin tazminata dönüştürülmesi doğrultusunda, arsa bedeli hariç müstakil bina bedeli olarak talep edilen 120. 000.
 
 …
@@ -85,6 +93,8 @@ Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl davacı-karşı davalı kooperatif vekilinin temyiz itirazlarının kabulü ile; hükmün temyiz eden asıl davacı-karşı davalı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/2271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016436400)
 
 Davacı vekili, müvekkilinin kooperatif ortaklığından. 21.02.2006 tarihinde istifa ettiğini, Yönetim Kurulunun 15.03.2006 tarihli kararı ile istifanın kabul edildiğini, bu tarihe kadar kooperatife ödemiş olduğu 13.027,75 TL’nin geri ödenmesi için başlatılan takibe davalının itiraz ettiğini ileri sürerek, itirazın iptalini ve %40’tan aşağı olmamak üzere icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -102,6 +112,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 11. HD 2011/2046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016338000)
+
 Davacı vekili, davalıların Şirintepe Konut Yapı Kooperatifi yönetim kurulu üyeleri olduğunu, müvekkili ile davalılar arasında 29.05.1997 tarihinde kat karşılığı inşaat sözleşmesi imzalandığını, sözleşmede Gümüşler Belediyesinden alınacak ruhsat tarihini takip eden 36 ay içinde dairelerin tesliminin karalaştırıldığını, 9 yıl geçmesine rağmen dairelerin teslim edilmediğini ileri sürerek, bu tarihe göre hesaplama yapılarak fazlaya ilişkin hakları saklı kalmak kaydıyla 6.000 TL.'nin ticari faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, 36 ayda teslim edilmesi gereken dairelerin arsa sahibine verilecek daireler olduğunu, bu süre dikkate alındığında inşaatların bitim süresinin 144 ay olması gerektiğini, aidatların düşük olması nedeniyle inşaatların yavaş ilerlediğini, müvekkillerinin sorumluluklarının bulunmadığını ve genel kurullarda ibra edildiklerini savunarak davanın reddini istemiştir.
@@ -117,6 +129,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davacının talebi dah
 SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle, davalılar vekilinin temyiz itirazlarının kabulü ile hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/1680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558539300)
 
 Davacı vekili, kooperatif üyesi olan davalının aidat borcunun tahsili için başlatılan icra takibinin itiraz üzerine durduğunu ileri sürerek, haksız itirazın iptali ile %40 oranında tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -134,6 +148,8 @@ SONUÇ:Yukarıda (1)numaralı bentte açıklanan nedenlerle hükmün davalı yar
 
 ## Yargıtay 11. HD 2010/3003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009812800)
+
 Davacı vekili, davalı kooperatif tarafından düzenlenen 15.06.2005 tarihli daire dağıtım cetveline göre Çankaya ilçesi, İmrahor Mahallesi 7212 ada 38 parsel üzerinde bulunan 6 numaralı bağımsız bölümün 8 m2 sinin müvekkiline ait olduğunu, ancak davalı ...'in başka bir dağıtım cetveli düzenleterek taşınmazı davalı ... adına tapuya kayıt ve tescil ettirdiğini ileri sürerek, anılan taşınmazın 8 m2 lik kısımının tapusunun iptali ile müvekkili adına tesciline, bunun mümkün olmaması halinde rayiç bedelinin tespiti ile tahsiline karar verilmesini istemiş, ıslahla dava değerini 57.157,89 TL’ye çıkarmıştır.
 
 Davalılar ... ve ..., kooperatif yönetim kurulunca 05.05.2004 tarihli daire dağıtım cetveli düzenlendiğini, kararda davalının da imzasının bulunduğunu, 16.06.2005 tarihli dağıtım cetvelinin yetkisiz kişiler tarafından düzenlendiğini savunarak davanın reddini istemiş, diğer davalı kooperatif ise, davaya cevap vermemiştir.
@@ -150,6 +166,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2009/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899351600)
+
 Çekişmeli ... Mahallesi 1195 sayılı parsel belgesizden 4490 m2 yüzölçümü ile tarla, 1194 sayılı parsel belgesizden 2440 m2 yüzölçümü ile tarla, 1197 sayılı parsel belgesizden 23133 m2 yüzölçümü ile kagir ev ve tarla, 1198 sayılı parsel belgesizden 2440 m2 yüzölçümü ile tarla, 1196 sayılı parsel belgesizden 5435 m2 yüzölçümü ile iki kagir ev ve limon bahçesi, ... Mahallesi 1163 sayılı parsel belgesizden 16223 m2 yüzölçümü ile tarla niteliğinde, Mart 1945 tarih 15 numaralı, Ekim 1963 tarih 9 numaralı, Temmuz 1976 tarih 14 numaralı, Mayıs 1963 tarih 29 numaralı, Nisan 1985 tarih 4 numaralı, Eylül 1984 tarih 23 numaralı, Temmuz 1976 tarih 8 numaralı, Eylül 1986 tarih 1 ve 3 numaralı tapu kayıtları ve 1937 tarih 141 numaralı vergi kaydı kapsamında kaldıkları, ancak kayıtların miktarları ile geçerli olup …
 
 …
@@ -157,6 +175,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 SONUÇ: Yukarıda açıklanan nedenlerle; ....,...,..., ... ... ve Hazine temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2008/3143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16825500)
 
 Davacı vekili, davalının müvekkili kooperatif ortağı olup, adına kat irtifak tapusu verilmiş bağımsız bölümün tasarrufunda bulunduğunu, davalının kooperatife gönderdiği istifaname İle üyelikten istifa ettiğini bildirdiğini, 1163 sayılı Kooperatifler Kanunu'nun 10. maddesi ve Yargıtay içtihatlarına göre, istifanın ortaklıktan çıkma anlamına geleceği, ortaklıktan çıkma iradesi İle birlikte ortaklık payı dahil ortaklıktan kaynaklanan tüm hakların kooperatife iadesinin gerekeceğini ileri sürerek, davalı adına kayıtlı bağımsız bölümün tapu kaydının iptali ile müvekkili kooperatif adına tesciline, dava konusu taşınmaza davalının vaki müdahalesinin önlenmesine ve taşınmazın boşaltılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -177,6 +197,8 @@ Bu bakımdan, davalı durumundaki istifa yolu ile ortaklığı sona erenlerin, b
 Sonuç : Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına (BOZULMASINA)
 
 ## Ankara BAM 23. HD 2026/1112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209025300)
 
 Davacı vekili özetle: 311 ortaklı olan davalının konut tahsislerini, konut tahsis edilecek arsalara göre 1. etap, 2. etap olarak ikiye ayırdığını, 2. etabın ise kendi içinde 1, 2 ve 3. kısım olarak bölümlendirdiğini, kooperatif ortaklarına konut tahsisi için ... mahallesinde kooperatif tarafından konut yapımına başlandığını, müvekkilinin 2. etap 1. kısım ortaklarından olduğunu, kura sonucunda kendisine B Blok 1.
 

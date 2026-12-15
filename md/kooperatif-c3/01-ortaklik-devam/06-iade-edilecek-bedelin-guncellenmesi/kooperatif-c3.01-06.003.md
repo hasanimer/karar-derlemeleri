@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2021/2066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704694200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında; "...Yargılama sonunda tüm dosya kapsamına göre davacının üyesi olan davalıdan kooperatif üyeliğinden kaynaklı kesin maliyet bedeli alacağını talep edebileceği, benimsenen bilirkişi ek raporuna göre davacının talep edebileceği kesin maliyet bedelinin 199.498,41 TL olduğu, kesin maliyet bedelinin tebliğ tarihinden itibaren 1 ay sonra muaccel olacağını, davalıya ilanen yapılan tebligatın 27/07/2019 tarihli olduğu gözönüne alındığında davalı borcuna 28/08/2018 tarihinden itibaren genel kurulda kararlaştırılan yıllık %18 (aylık %1,5) oranı üzerinden gecikme faizi uygulanacağı sonuç ve kanaatine varılmış ve davanın kabulü ile toplam 199.498,41 TL kesin maliyet alacağının, 5.000,00 TL'sine dava tarihi olan 29/10/2019 tarihinden ve 194.498,41 TL'sine ıslah tarihi olan 30/06/2021 tarihinden itibaren işleyecek yıllık % 18 (aylık % 1,5) oranında gecikme faizi ile beraber davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ davalının kooperatif üyeliğinin henüz devam ettiğini, Yerleşik Yargıtay 
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ' nin istinafa konu edilen 12/10/2021 tarih ve 2019/729 E- 2021/859 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2021/1657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723571200)
 
 Davalı vekili süresinde cevap dilekçesi sunmamıştır.
 
@@ -55,6 +59,8 @@ Mahkemece alınan bilirkişi raporu ve davalı kooperatif kayıtlarına göre da
 
 ## Erzurum BAM 3. HD 2021/1251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701003600)
+
 Davacı vekili 21/12/2017 tarihli ıslah dilekçesi ile, dosyaya sunulan bilirkişi raporu doğrultusunda talepleri 168.750,00-TL arttırarak toplam 238.750,00-TL üzerinden karar verilmesini talep etmiştir.
 
 …
@@ -72,6 +78,8 @@ Dava, davalı kooperatife peşin ödemeli ortak olan davacının satın aldığ�
 Dairemizce HMK'nın 355. maddesi kapsamında istinaf dilekçelerinde belirtilen sebeplerle ve kamu düzenine ilişkin hükümlerle sınırlı olmak üzere inceleme yapılmıştır.
 
 ## İstanbul BAM 17. HD 2021/1093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688161300)
 
 Dava; kooperatif üyeleri tarafından açılmış olan tapu iptal tescil - tazminat istemine ilişkindir.
 
@@ -97,6 +105,8 @@ Dava; kooperatif aidat alacağından kaynaklanan itirazın iptaline ilişkindir.
 Ancak yine yukarıda açıklanan eşitlik ilkesinin bir gereği olarak, davalının yaptığı sabit ödeme ile normal ödemelerini yayan diğer ortakların ödemelerinin denkleştirilmesi de gerekmektedir O halde mahkemece, davacı kooperatife normal ve eksiksiz ödeme yapan bir ortağın ödemeleri ödeme yaptıkları tarihler itibariyle TEFE ortalama rakamları esas alınarak, davalının peşin ödeme yöntemiyle ortak alındığı tarihe kadar taşınmalı ve bu tarih itibariyle güncel değeri bulunmalı bu değer ile davalının ödediği miktar arasında eşitliğin bulunup bulunmadığı ve davacı kooperatifçe girişilen icra takip tarihine kadar bu eşitliğin bozulup bozulmadığı saptanmalıdır." belirlenmesi gerekeceği, bu doğrultuda hesaplama yapan bilirkişi raporuna göre davacının davalıdan alacaklı olduğu anlaşıldığından; davacının istinaf talebinin kabulüne, ilk derece mahkemesi kararının kaldırılmasına, HMK'nın 353/1.b.2 maddesi gereğince yeniden hüküm kurulmasına ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2019/1055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509575100)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, dosyaya sunulan belge ve kayıtlarla birlikte bilirkişi heyetinin düzenlemiş olduğu 23/01/2012 tarihli bilirkişi raporlarında, davacıların davalı ...Yapı Kooperatifi ortağı oldukları, davacıların diğer davalılar ile herhangi bir akdi ilişkilerinin bulunmadığı, davalı...yönünden tescil ve alacak taleplerinin davanın erken açılması nedeniyle henüz doğurmadığına ilişkin beyanın yeterli görülerek hükme esas alındığı, her ne kadar yargılama aşamasında İstanbul Anadolu 9.
 

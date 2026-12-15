@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839668700)
+
 Dava, genel kredi sözleşmesine dayalı alacağın tahsili için başlatılan icra takibine vaki itirazın iptaline ilişkindir.
 
 …
@@ -38,6 +40,8 @@ Noterliğinin , 22.3.2017 tarihli ... yevmiye numaralı ihtarın bu dosyada kefi
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun kabulüne, İstanbul 3. Asliye Ticaret Mahkemesi'nin 2017/598 Esas - 2018/1245 Karar sayılı 13/12/2018 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; Davanın kısmen kabulüne; İstanbul ... İcra Dairesinin ... Esas sayılı dosyasına yapılan itirazın kısmen iptaline …
 
 ## Adana BAM 9. HD 2022/1369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841645100)
 
 Davalı tarafın cevap beyanında bulunmadığı görüldü.
 
@@ -60,6 +64,8 @@ Kimya şirketine her hangi bir kefilliğinin bulunmadığı, davacı banka taraf
 
 ## İstanbul BAM 12. HD 2022/1255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809798400)
+
 Dava, genel kredi sözleşmesine dayalı alacağın tahsiline yönelik icra takiplerine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -73,6 +79,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 44. HD 2022/1247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812956300)
+
 Arasında imzalanan 31.7.2008 tarihli Faktoring sözleşmesini davacı müşterek borçlu/müteselsil kefil sıfatıyla imzalamış olduğu, Faktoring şirketi tarafından takibe konu edilen 3 adet çekte de davacının ciranta olduğu, 3 adet toplam 37.850,00 TL tutarlı çekin faktoring sözleşmesi gereği faktoring işlemine tabi tutularak, faktoring bedeli ve yasal kesintiler dışında kalan bedelin tamamının 31/07/2008 tarihinde ...'nun talebi ile ...'nun yetkilisi olduğu ... Nakliyat Firmasına ödendiği' Davacı hakkında icra takipleri yapılması Faktoring Sözleşmesinin 13. ve 14. Maddelerine dayanmakta olduğu, Dava dışı ... LTD ŞTİ.'nin yahut davacının Faktoring şirketine karşı borçlu olduğunun bilirkişi raporları ile tespit edildiğini, tüm sebeplerle istinaf taleplerinin kabulü ile usul ve yasaya aykırı olan ilk derece mahkemesi kararının kaldırılarak davanın reddine karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
 Muhtıranın usulüne uygun olması için aşağıdaki hususlara dikkat edilmelidir:Yargıtay Hukuk Genel Kurulu'nun 2010/19-286 Esas - 2010/330 Karar sayılı kararında bir muhtıranın geçerli olması için gereken özellikler belirtilmiştir. Ayrıca 6100 Sayılı HMK'nın 344. maddede; İstinaf harç ve giderlerinin eksik ödendiğinin anlaşılması halinde muhtıra gönderilerek kararı veren mahkeme tarafından bir haftalık kesin süre içinde harç ve giderin tamamlanması, aksi halde istinaf başvurusundan vazgeçmiş sayılacağı hususu istinaf edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkemece istinaf başvurusunun yapılmamış sayılmasına karar verilir. Bu kararın da istinaf edilmesi halinde 346. maddenin ikinci fıkrası hükmü kıyasen uygulanır.
 
@@ -81,6 +89,8 @@ Muhtıranın usulüne uygun olması için aşağıdaki hususlara dikkat edilmeli
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KABULÜ ile,2- İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 20/01/2022 tarih, 2018/684 E., 2022/34 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2022/1238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786944300)
 
 Davacı ... duruşmada, kendisine şans verilir ise tüm alacaklıların borçlarını kesin mühlet içinde çalışarak, gayrimenkullerini en yüksek fiyata satarak, en kısa sürede ödemek istediğini, ayrıca ticari faaliyetindeki üretimi % 3'e indireceğini, daha çok ticari alım satım yaparak borçlarını ödeyeceğini, rehinli alacaklı ile şu anki borç tutarından daha az bir tutarda anlaşacağını ifade etmiştir.
 
@@ -95,6 +105,8 @@ mümkün olması karşısında İİK 305 maddesine göre tasdik şartlarının o
 Yargılama süresince konulan tüm tedbirlerin kaldırılmasına ve kayyımların görevine son verilmesine …
 
 ## İstanbul BAM 45. HD 2022/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831094400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... Somut olayda konkordato talep eden davacıların esasında konkordato teklifinin yukarıda adı geçen ortağı oldukları şirketlerin borçlarına kefil olmalarından kaynaklandığı, yukarıda belirtildiği üzere kefâletleri dışındaki şahsî borçlarının mevcut mal varlıklarının altında olduğu görülmektedir.
 
@@ -112,6 +124,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin 
 
 ## Ankara BAM 21. HD 2022/1160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832023500)
+
 Davalılar vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, alacağın zaman aşımına uğradığını, takip miktarı kadar borç bulunmadığını; kefaletin yasaya aykırı olduğunu ve hesap kât ihtarı tebligatının usulsüz tebliğ edildiğini, bu nedenle davanın reddi ile %20’den az olmamak üzere kötü niyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -128,6 +142,8 @@ Bu nedenle ilk derece mahkemesince bu yönde verilen karar usul ve yasaya uygund
 Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/1135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812632100)
 
 Yerel mahkemece verilen karar ile; " davacı bankanın nakit alacakları yönünden taleple bağlılık ilkesi gereği İskenderun İcra Dairesi'nin 2018/... esas sayılı dosyasına yapılan itirazın tahsilde tekerrür olmamak kaydıyla 572.573,84.TL asıl alacak ve 1.075,37.TL noter masrafı üzerinden iptali ile takibin yukarıda belirtilen miktarlar üzerinden devamına, yine davacı tarafından takip talebi ile depo talebinde bulunulan henüz bankaya sunulmamış çekler yönünden imzalanan genel kredi sözleşmelerinin kredinin çek çekme sureti ile kullandırılması başlıklı 4. maddesi gereği -bankanın üçüncü kişilere karşı ödemek zorunda kalabileceği tutarların tamamından müşterinin bankaya karşı borçlu olacağının kabulüne dair düzenleme gereği 1.600,00.TL bloke talebinin yerinde olduğu anlaşılmakla davanın kısmen kabulüne, gayrinakdi kredinin deposu yönünden maktu harç ve maktu vekalet ücreti hükmedilmesi, asıl alacak yargılamayı gerektirdiğinden icra inkar tazminat talebinin reddine" şeklinde karar verilmiştir.
 
@@ -149,6 +165,8 @@ talebi yönünden davanın reddi ve reddedilen gayri nakdi alacak davası yönü
 
 ## Ankara BAM 21. HD 2022/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823957000)
+
 Davalı vekili cevap dilekçesinde özetle; icra dosyasına ilişkin istirdat davası açması gereken davacının itirazın iptali davası açmasında hukuki yarar bulunmadığını, takibe dayanak ödemeye ilişkin dekontta ödemeyi yapan kişinin... olarak yazılı olduğunu, davacı ...’ın taraf sıfatı bulunmadığını, uyuşmazlık konusu 20.03.1998 tarihli kredinin 5661 sayılı Kanunun 1’inci maddesinin 6215 sayılı Kanunun 23’üncü maddesi ile değişik 6'ncı fıkrası kapsamına girmediğini, somut olayda söz konusu hükmün uygulanamayacağını, tarafların haklılık durumunun takip tarihine göre değerlendirilmesi gerektiğini, davacının sözünü ettiği kanun değişikliğinin takip tarihinden sonra gerçekleştiğini, haricen ödendiği iddia olunan meblağın gerçekten kredi borcuna istinaden mi yatırıldığının araştırılması gerektiğini, tarafların haklılık durumunun takip tarihine göre değerlendirilmesi gerektiğini, buna bağlı olarak müvekkili banka aleyhinde icra inkar tazminatına hükmedilemeyeceğini, ödenen paranın iade edilebileceği yönünde bir düzenleme getirilmediğini savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -164,6 +182,8 @@ Davacı vekili, davalı vekilinin istinaf sebeplerinin esastan reddine karar ver
 İstinafa başvuran davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815821400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin kredi alacağının tahsili için davacı aleyhine ipoteğin paraya çevrilmesi yoluyla tahsilde tekerrür olmamak üzere icra takibi başlattığını, asıl borçlu şirket yetkilisi tarafından ödeme taahhüdü kapsamında bir kısım ödemenin yapıldığını, taahhütte öngörülen tarihte nakit borç kapanmadığı gibi, gayri nakdi riskler yönünden de iade ve depo işlemlerinin yapılmadığını, taahhüdün ihlal edildiğini, faiz indiriminin ortadan kalktığını, icra dosyasına taahhüt alınmış olmasına rağmen taksit ödemelerine icra dosyası yerine müvekkil bankanın şubesine yapan kişinin davacının oğlu olup, borçlu şirket yetkilisi ve müteselsil kefil olduğunu, ödemelerin ayrıca ipotek takip dosyasına bildirilmesinin söz konusu olmayacağını, ilamsız icra takibi ile aralarında tahsilde tekerrür olmamak kaydı bulunduğunu, tüm taksit ödemelerinin yapılıp borcun kapanması halinde ipotekli takip dosyasının işlemden kaldırılabileceğini, mevcut alacak kapsamında ipotekli taşınmazın satışı sağlansa dahi borcun kapanma ihtimali bulunmadığını, müvekkili banka şubesine haricen yapılan ödemelerin kredi borcuna mahsup edildiğini, kredi borcu tamamen sona erene kadar davacı
 ipotek malikinin limit dahilinde sorumluluğunun devam ettiğini bildirerek davanın reddini istemiştir.
@@ -185,6 +205,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 İcra takip dayanağı ipotek resmi senedi incelendiğinde; 23/09/2008 tarihinde davacının taşınmazı üzerinde dava dışı ... ... Ltd. Şti.'nin borçlarının teminatı olmak üzere davalı banka lehine 250.000,00 TL limit ile üst sınır ipoteği tesis edildiği, ipotek resmi senedinin ikinci maddesinde ipotek maliki davacının ipotek limiti miktarınca borçtan müşterek müteselsil borçlu ve müteselsil kefil olarak sorumlu olduğunun düzenlendiği görülmüştür. Anılan maddeden açıkça anlaşılacağı üzere davacı ipotek maliki 250.000,00 TL limit ile müteselsil kefil olup, ipotek resmi senet tarihinde yürürlükte bulunan mülga BK'nun 484 vd. maddeleri uyarınca anılan kefaletin yasanın aradığı resmi koşullara uygun olduğu anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2022/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820148400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; "....Türk Borçlar Kanununun yürürlüğe girdiği 01.07.2012 tarihinden önce kefalet için öngörülen 10 yıllık sürenin dolduğu anlaşılmaktadır. 6101 Sayılı Kanunun 5/2. maddesinde Türk Borçlar Kanunu ile hakdüşürücü sürenin ilk defa öngörülmesi ve bu sürenin kanunun yürürlüğünden önce dolmuş olması halinde hak sahiplerine yürürlüğe girdiği tarihten itibaren başlayarak bir yıllık ek süreden yararlanabilme imkanının getirildiği anlaşılmaktadır.
 

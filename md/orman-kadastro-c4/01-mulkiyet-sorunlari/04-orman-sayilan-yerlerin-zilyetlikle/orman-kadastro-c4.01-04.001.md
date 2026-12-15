@@ -37,6 +37,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2023/965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978193800)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Kanun'un 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek, dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğu ve müvekkilinin 30.12.2011 tarihinden önceki zamandan beri taşınmazda zilyet/kullanıcı olduğunun şerh verilmesini talep etmiştir.
 
 …
@@ -53,6 +55,8 @@ nedenlerle direnme kararının onanması gerektiği görüşü ileri sürülmü�
 Yukarıda (B) bendinde belirtilen gerekçelerle davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 6217 sayılı Kanun'un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2023/359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920352000)
 
 Davacı vekili dava dilekçesinde; Artvin ili Borçka ilçesi Düzköy Köyü 108 ada 1, 145 ada 11,146 ada 1, 151 ada 1, 176 ada 1, 186 ada 6, 191 ada 2, 217 ada 20 ve 284 ada 8 parsel sayılı taşınmazların kadastro çalışmaları sonucu ... adına tespit edildiğini, söz konusu tespitin yerinde olmadığını, 3402 sayılı Kanun’un 16 ve 18. maddeleri uyarınca Hazine adına tescil edilmesi gerektiğini ileri sürerek söz konusu taşınmazların Düzköy Köyü tüzel kişiliğine ait olduğunu gösterir 10.01.2012 tarihinde askıya çıkan kadastro tespitlerinin iptali ile taşınmazların ve üzerindeki müştemilatın Hazine adına tesciline karar verilmesini talep etmiştir.
 
@@ -74,6 +78,8 @@ Davacı Hazine temsilcisinin temyiz itirazlarının kabulü ile direnme kararın
 
 ## Yargıtay HGK 2022/1884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870289200)
+
 Davacılar ... ve ... vekili ... Asliye Hukuk Mahkemesine sunduğu 20.07.1987 havale tarihli dava dilekçesinde; ... ilçesi ... köyü Akbük/Çubucak mevkiinde bulunan ve OTS sınırları ile çevrili dava konusu yaklaşık 12 dönüm yüzölçümündeki taşınmazı müvekkillerinin ½’şer oranda önceki zilyet ...’den satın aldıklarını, önceki zilyedin bu taşınmaza malik sıfatıyla ceddinden intikalen ve taksimen 40 yılı aşkın zamandan beri malik olduğunu ileri sürerek taşınmazın müvekkilleri adına ½’şer oranda tesciline karar verilmesini istemiş, davacı ...’un yargılamanın devamı sırasında 12.03.2005 tarihinde ölümü üzerine tüm mirasçıları tarafından dava takip edilmiştir.
 
 …
@@ -90,6 +96,8 @@ Dosya kapsamına, kararın dayandığı gerekçeye, keşif ve bilirkişi raporla
 B bendinde (§21-33) gösterilen gerekçeyle birleştirilen davada davacılar ... ve arkadaşları vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2022/1778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869716600)
 
 Davacılar ... ve arkadaşları vekili Marmaris Kadastro Mahkemesine sunduğu 01.08.1991 havale tarihli dava dilekçesinde; Marmaris ilçesi Karaca köyü kadastro çalışmaları neticesinde davalı adına tespit gören dava konusu 260 ve 263 parsel sayılı taşınmazların müvekkilleri ile murislerine ait 07.02.1962 tarihli ve 1, 2 ve 3 numarada kayıtlı kadim ve sahih tapu kayıtları içerisinde kaldığını, bilirkişilerin yalan beyanı ile davalı adına tespit gördüğünü, dayandıkları tapu kayıtları geldisinin ... Valide Sultan Vakfından tesis edildiğini, icareteynli bir vakıf olduğunu, mutasarrıfının da Hacı ...
 
@@ -109,9 +117,13 @@ Davacılar ... ve arkadaşları vekilinin temyiz itirazlarının kabulü ile dir
 
 ## Yargıtay HGK 2019/985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545001900)
+
 Ormanlar zilyetlikle kazanılamayacağı gibi, bu yere ilişkin tapu kaydı oluşturulmuş olması taşınmaz zilyedine mülkiyet hakkı vermez. Tapu kaydı bulunması bu yerin orman sayılmamasını gerektirmez. Orman olduğu hâlde orman sınırları dışında bırakılan bir yerin daha sonra orman sınırları içine alınması da mümkündür.
 
 ## Yargıtay HGK 2013/1611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77621400)
 
 Davacı, Güneydamları köyünde yapılan tapulama tespit çalışmaları sırasında ... ada ..parsel nolu taşınmazın, Devletin hüküm ve tasarrufu altındaki yerlerden olduğunu, davalı lehine zilyetlik koşullarının oluşmadığını ileri sürerek, tespitin iptali ile Hazine adına tesciline karar verilmesini istemiştir.
 
@@ -125,6 +137,8 @@ Orman içi açıklıklarının zilyetlikle kazanılamayacağı bizim de kabulüm
 
 ## Yargıtay HGK 2006/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76831300)
+
 Davaya konu 332 parsel sayılı taşınmazın tespit dayanağı 1937 tarih 438 nolu 4600 m2 yüzölçümlü, hudutları: doğusu Şevki, batısı yol, kuzeyi dere ve güneyi dağ olan vergi kaydının, dava dışı 1289 m2 yüzölçümündeki 331 parsel sayılı taşınmaza da revizyon gösterilerek, O..D.. adını tespit edildiği ve tespitinin itirazsız kesinleştiği, mahkemece keşifte, çevre parsel dayanakları ile denetlenmek suretiyle yapılan uygulama sonucunda, dayanılan vergi kaydının 331 ve 332 parsel sayılı taşınmazlara uyduğunun saptandığı; ne var ki, 331 ve 332 parsel sayılı taşınmazların yüzölçümlerinin toplamının (1289 m2 + 8097 m2 = 9386 m2) olduğu, 1289 m2 yüzölçümündeki 331 parsel sayılı taşınmazın tespit tutanağı gerçek kişi adına kesinleştiğine göre, çekişmeli taşınmazın 4786 m2 yüzölçümündeki bölümün vergi kayıt miktar fazlası olduğu, vergi kaydının güney hududunda yazılı dağın, zeminde çekişmeli taşınmazın güneyindeki ormana tekabül ettiği, bu durumda kaydın miktarı ile geçerli belgelerden olduğu ve miktar fazlası 4786 m2 yüzölçümündeki taşınmazın, güney yönde bulunan değişebilen ve genişletilmeye elverişli, zilyetlikle kazanılamayan ormana el atılmak suretiyle kazanılmaya çalışıldığı
 anlaşılmaktadır.
 
@@ -133,6 +147,8 @@ anlaşılmaktadır.
 SONUÇ: Davacı ve Dahili Davalı vekillerinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76853200)
 
 (...Kadastro sırasında S.., A... Çiftliği mevkii 7.... parsel sayılı, tarla nitelikli taşınmaz Temmuz 1939 tarih, ... sıra numaralı tapu kaydı ve .... tahrir numaralı vergi kaydıyla D.. B.. , F... S... , E... K.. , S... P.. , F... A.. , K.. S... ve H.. D..., aynı yer 7810 parsel sayılı tarla nitelikli taşınmaz, ... parsele uygulanan tapu ve vergi kaydı miktar fazlası olarak, aynı yer 7811 parsel sayılı tarla nitelikli taşınmaz ise, 1938 kadastrosu dışında olduğu, 7809 parsel tespit malikleri tarafından ormandan açıldığı, kazandırıcı zamanaşımı zilyetliği yoluyla edinilemeyeceğinden söz edilerek Hazine adına tespit edilmişlerdir. Kadastro komisyonunca bu taşınmazların belirlenen orman sınırı içinde kaldığından tespitlerin iptaline ve orman sınırları içinde ipkasına karar verilmiş (01.11.1976), yukarıda adları geçen gerçek kişilerin itirazları reddedilmiş, K... , F... , M... S.. , E... K.. , F... A.. , S... P... , A... Ö... , D... B... , E... S... ve H... D... taşınmazların Temmuz 1939 tarih ve ... sıra numaralı tapu kaydı kapsamında bulunduğu, adlarına tapuya tescili iddiasıyla dava açmışlar;
 Hazine, taşınmazların zilyetlikle kazanılamayacağı, tutunulan tapu kaydı kapsamı dışında bulunduğu iddiasıyla davaya katılmıştır. Mahkemece, davacı gerçek kişilerin davasının kabulüne, Hazinenin davasının reddine, çekişmeli parsellerin müştereken davacı gerçek kişiler adına tapuya tesciline karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
@@ -160,6 +176,8 @@ Yukarıda açıklanan nedenlerle, temyiz olunan İlk Derece Mahkemesi kararını
 
 ## Yargıtay 8. HD 2025/5224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193564700)
+
 İlk Derece Mahkemesi kararının davalı ... İdaresi vekili, davalı ...
 
 …
@@ -181,6 +199,8 @@ aplikasyonla da kesinleşmiş orman sınırlarının değiştirilemeyeceği, her
 
 ## Yargıtay 8. HD 2025/897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141258300)
+
 İlk Derece Mahkemesince bozmaya uyularak yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -198,6 +218,8 @@ Davacı vekili, davalı ... Başkanlığı vekili, dahili davalı ... vekili, da
 
 ## Yargıtay 8. HD 2024/6219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110359200)
+
 Bölge Adliye Mahkemesince, dava konusu 875,67 m2 yüzölçümündeki taşınmazın bulunduğu yerin 766 sayılı Tapulama Kanunu kapsamında yapılan çalışmalarda tespit harici olarak bırakılan yerlerden olduğu, taşınmazın 3116 Sayılı Orman Kanunu (3116 Sayılı Kanun) kapsamında yapılmış orman tahdidinde orman sayılan alanlar içerisinde tahdit edildiği, 04.02.1980 tarihinde askı suretiyle ilan edilen ve 04.02.1981 tarihinde kesinleşen 1744 sayılı Kanun ile değişik 6831 sayılı Orman Kanunu (6831 sayılı Kanun) kapsamında yapılmış çalışmalarda 15.10.1961 tarihinden önce orman özelliklerini tam olarak kaybettiği belirtilerek 6831 sayılı Kanun'un 2 nci maddesi kapsamında orman sınırları dışına çıkarılan P.IV parsel sayılı blok 2 nci madde parseli içerisinde kaldığı, 3302 Sayılı 31.08.1956 Tarihli ve 6831 Sayılı Orman Kanununda Değişiklik Yapılmasına Dair Kanun (3302 Sayılı Kanun) ile değişik 6831 sayılı Kanun kapsamında yapılmış orman kadastro çalışmalarında durumunda değişiklik olmadığı, 2 inci madde ile orman sınırları dışına çıkarılmış P.IV parsel sayılı 2 nci madde parseli içinde kaldığı, 4999 sayılı Kanun'un 9 uncu maddesi kapsamında yapılmış fenni hataların düzeltilmesi çalışması sonunda dava
 konusu taşınmazın tamamının P.IV nolu 2 nci madde parseli içinde kaldığı, Kemer Sulh Hukuk Mahkemesi'nin 2007/216 esas, 2008/84 karar sayılı kararıyla 4999 sayılı Kanun ile değişik 6831 sayılı Kanun kapsamındaki 137 ada 307 parsel ile ilgili işlemleri iptal etmiş olması nedeniyle dava konusu taşınmazın ormana bitişik hale gelmiş olduğu, mahkeme kararının orman idaresi tarafından uygulanmış olduğu, Kemer Kadastro Mahkemesi'nin 1994/1085 esas, 2002/16 karar sayılı kararı ile 3302 sayılı Kanun ile değişik 6831 sayılı Kanun kapsamında yapılmış 2/B madde uygulamalarının iptal edildiği, P.IV sayılı blok 2/B parseli içinde kalan dava konusu taşınmazın ve 1744 sayılı Kanun ile değişik 6831 sayılı Kanun kapsamında yapılan çalışmalarla orman sınırları dışına çıkarılan P.IV nolu parselin ise 2 nci madde parseli olması nedeniyle Kemer Kadastro Mahkemesi'nin 1994/1085 esas, 2002/16 karar sayılı kararı kapsamı dışında olduğunun anlaşıldığı, 6831 sayılı Kanun'un 2 nci maddesi kapsamındaki taşınmazların zilyetlikle kazanılamayacağı gibi, 3402 sayılı Kadastro Kanunu'nun Ek 4 üncü maddesi kapsamında kullanım kadastrosuna ve güncelleme çalışmasına konu olmadığından 2/B hak sahipliği sağlayacak
 şekilde şerh konulmasının da mümkün bulunmadığı gerekçeleriyle davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -207,6 +229,8 @@ konusu taşınmazın tamamının P.IV nolu 2 nci madde parseli içinde kaldığ�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017686100)
 
 Davacı ... dava dilekçesinde; ... Mahallesinde Kırklar Deresi Mevkii, doğusu dere, batısı ... ... mülkü, 2/b arazisi, güneyi yol, kuzeyi ormanla çevrili bulunan içerisinde 25 - 30 yaşlarında 50 adet boynuz (harnup) ağacı bulunan, 30 yıl önce yapılan ağıl ve evinin bulunduğunu, 18.375,06 m² miktarında ki kuru ekim yaptığı tarla vasıflı taşınmazı 25 yıldır nizasız ve fasılasız olarak kullandığını, dava konusu yeri imar ve ihya ettiğini, söz konusu taşınmazın sınırları aynı özellikleri taşıyan tarım alanı olarak kullanılan özel mülkiyete tabi taşınmazlarla çevrili olduğunu, tüm bu nedenlerle davalarının kabulü ile dava konusu taşınmazın adına tesciline, aksi takdirde 2/B olarak adına tapuya tesciline karar verilmesini istemiştir.
 

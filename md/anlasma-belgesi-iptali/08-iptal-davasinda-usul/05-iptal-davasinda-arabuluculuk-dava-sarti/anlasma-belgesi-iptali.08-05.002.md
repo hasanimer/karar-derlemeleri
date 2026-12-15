@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2026/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189376500)
+
 Davacı vekili dava dilekçesinde özetle; davalıya ait ... plaka sayılı aracın firari sürücüsünün kusuru ile meydana gelen 11/06/2018 günlü trafik kazasında, vekil edeni şirketin maliki bulunduğu ... plakalı aracın hasarlandığını, müvekkili aracında meydana gelen hasar bedelinin davalıya ait aracın ZMM sigortacısı tarafından karşılanmaması üzerine araç onarımının müvekkili tarafından gerçekleştirildiğini ve bunun için 6.531,30-TL ödeme yapıldığını, ayrıca vekil edeninin kaza neticesinde 400,00-TL kazanç kaybı ve 4.100,00-TL değer kaybı zararına uğradığının da yaptırmış oldukları ekspertiz incelemesiyle belirlendiğini, müvekkilinin uğradığı zararın davalı tarafından giderilmesi gerektiğini, bu nedenle davalı aleyhine İstanbul 31.
 
 …
@@ -40,6 +42,8 @@ ve 01/01/2019 tarihinde yürürlüğe giren Türk Ticaret Kanunu'nun 5/A maddesi
 
 ## İstanbul BAM 40. HD 2025/1646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176838600)
+
 Davacı vekili dava dilekçesinde özetle; 12/02/2024 tarihinde, müvekkiline ait ... plakalı araç ile... plakalı aracın karıştığı maddi hasarlı trafik kazası sonucu davacının aracının hasarlandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 100 TL hasar tazminatı, 10.000 TL değer kaybı tazminatı ve 100 TL araç mahrumiyet tazminatının haksız fiilin meydana geldiği tarihten itibaren işleyecek avans faiziyle birlikte davalılardan tahsiline, ayrıca ekspertiz ücretinin yargılama giderinden sayılarak davalılardan tahsiline karar verilmesini talep etmiştir. İlk derece mahkemesince; "Davanın 6100 sayılı HMK'nin 114/2 ve 115/2. maddeleriyle 6102 sayılı Ticaret Kanununun 5/A-1 maddesi gereğince arabuluculuk dava şartı yokluğu nedeniyle usulden reddine" karar verilmiştir.
 
 …
@@ -53,6 +57,8 @@ Yine mahkemece gönderilen ihtarın gereği yerine getirilmez ise dava dilekçes
 Davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 44. HD 2025/1638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184198300)
 
 Mahkemece; "Arabuluculuk dava şartı yokluğundan davanın usulden REDDİNE " karar verilmiştir.
 
@@ -69,6 +75,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile;2- İstanbul 2. Fikri ve Sınai 
 
 ## İstanbul BAM 16. HD 2025/930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160418200)
+
 DELİLLER: İstanbul Anadolu .. İcra Müdürlüğü ... Esas sayılı dosyası incelendiğinde; alacaklının ..., borçluların ... ve ..., takip konusu alacak tutarının 1.250.000,00 TL asıl alacak, 3.750,00 TL komisyon ve 354.623,29 TL işlemiş faiz olmak üzere toplam 1.608.373,29 TL alacak için 16/10/2015 tarihinde kambiyo senetlerine mahsus icra takibi başlatıldğı, takip dayanağının 25/06/2012 tanzim, 25/04/2013 vade tarihli, 579.400,00 TL bedelli ve 25/06/2012 tanzim, 25/05/2013 vade tarihli, 1.000.000,00 TL bedelli bonolar olduğu, alacaklı ... 'nın bu dosyadaki alacağının 1.250.000,00 TL'sini 28/03/2017 tarihinde, 600.000,00 TL'sini 01/06/2017 tarihinde olmak üzere tüm alacağını işbu davanın davalısı ... 'a temlik ettiği görülmüştür. İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı dosyası incelendiğinde; alacaklının ..., borçlunun ... olduğu, 2.000.000,00 TL asıl alacak olmak üzere 2.035.986,30 TL toplam alacak için kambiyo senetlerine mahsus icra takibi başlatıldığı, alacaklı vekilinin talebi üzerine 07/02/2017 tarihinde ... Esas sayılı dosya alacağına haciz koyulduğu, alacaklı ...’ın dosya alacağını 24/12/2015 tarihinde ...’a temlik ettiği tespit edilmiştir.
 Dava dilekçesi ekinde dosyaya sunulan 18/04/2019 tarihli Hukuk Uyuşmazlıklarında Dava Şartı Arabuluculuk Anlaşma Belgesi incelendiğinde; ...’nın başvurması üzerine ... ve ... ile ...’ın ...’nın İstanbul Anadolu ... İcra Dairesinin ... Esas sayılı takip dosyasına konu 1.000.000,00 TL ve 579.400,00 TL bedelli senet borçlarını 25/06/2013 tarihinde ...’a ödediği, ... ve ...’ın ...’dan hiçbir alacaklarının bulunmadığına dair anlaştıkları tespit edilmiştir. İstanbul Anadolu 19.
 
@@ -77,6 +85,8 @@ Dava dilekçesi ekinde dosyaya sunulan 18/04/2019 tarihli Hukuk Uyuşmazlıklar�
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142769400)
 
 Dava; taraflar arasında akdedilen satış sözleşmesi kapsamında cari hesap alacağının tahsili için başlatılan icra takibine itirazın iptaline ve davacı lehine icra inkar tazminatına hükmedilmesine karar verilmesi talebine ilişkindir.
 
@@ -94,6 +104,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## Ankara BAM 27. HD 2025/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107701400)
+
 Davacı vekili özetle; müvekkili şirket ile davalı (işveren) arasında 24.07.2014 tarihinde 220 KV Farap Watan Enerji Nakil Hattı Tel Çekme İşi Kapsamında Yapım Sözleşmesi, 10.09.2013 tarihinde 500 KV Yüksek Gerilim Enerji Nakil Hattı Üst Montaj Yapımı İşçilik Sözleşmesi ve 17.05.2014 tarihinde 500 KV Yüksek Gerilim Enerji Nakil Hattı Tel Çekimi İşçilik Sözleşmesi akdedildiğini, müvekkilinin edimlerini yerine getirdiğini, ihtarlara rağmen davalının sözleşmelerden kaynaklanan edim ve yükümlülüklerini ihlal ettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak koşulu 20.000,00 TL’nin temerrüt tarihi olan 18.11.2015 tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini talep etmiş, 28.11.2023 tarihli dilekçesi ile de talebini ıslah ederek 4.219.778,00 TL'nin temerrüt tarihi olan 18.11.2015 gününden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı cevap dilekçesi vermemiştir.
@@ -109,10 +121,14 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince es
 
 ## İstanbul BAM 53. HD 2025/22 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108849900)
+
 Bu açıklamalar doğrultusunda, 06/12/2018 tarihinde 7155 sayılı Yasa ile değişik 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinde arabuluculuğa başvurulmadan dava açılması halinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verileceği düzenlenmiş olup, davacı vekili tarafından dosya arasına ibraz edilen arabuluculuk son anlaşma tutanağı 21/11/2023 tarihinde düzenlenilmiş olmakla söz konusu dava şartı dava açıldığı anda mevcut bulunmadığından, sonradan yerine getirilmesi mümkün olmadığından, görevsizlik kararı üzerine davaya görevli mahkemede bakılan dava yeni bir dava olmayıp önceki davanın devamı niteliğinde olduğundan ve aksi yönde istisnai nitelikte bir hüküm bulunmadığından, mahkemece davadan önce arabuluculuğa başvurulmadığından bahisle davanın dava şartı yokluğu nedeniyle usulden reddine dair verilen karar usul, yasa ve dosya kapsamına uygun bulunmakla, davacı vekilinin istinaf talebi yerinde görülmemiştir.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya
 kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 40. HD 2024/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002595800)
 
 TTK'ya 06/12/2018 tarihli, 7155 sayılı Kanun'un 20. maddesiyle eklenen 5/A maddesi uyarınca, "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesi uyarınca, "(1) İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.(2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir.
 Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmü yer almaktadır. TTK'nin 5/A maddesine göre, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.Davanın konusu, dava dilekçesindeki talep sonucu, yani neticei talep esas alınarak belirlenir. Neticei talebin bir para alacağının tahsili veya tazminata ilişkin olduğu durumlarda, arabulucuya başvuru yapılmış olması dava şartıdır. Davacı, bir para alacağının tahsilini amaçladığından, rücuen tazminat için başlatılan icra takibine itirazın iptali davası açılmadan önce, yukarıdaki yasal düzenlemeye göre arabulucuya başvurulmuş ve arabulucu tarafından onaylanmış anlaşmaya varılamadığına ilişkin tutanağın dava dilekçesine eklenmiş olması dava şartı olarak zorunludur. Bu halde somut uyuşmazlıkta; davacı vekili dava dilekçesinde arabuluculuk sürecinin tamamlandığını belirtmiş ancak dava dilekçesinin ekine bu hususa ilişkin belge ekmemiştir.
@@ -122,6 +138,8 @@ Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhan
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2023/1823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972001700)
 
 Tutanak; taraflar, kanuni temsilcileri veya avukatlarınca imzalanmazsa, sebebi belirtilmek sureti ile sadece arabulucu tarafından imzalanır.” Dosyaya sunulan arabuluculuk tutanaklarına göre; tarafların uzman arabulucu Av.... nezaretinde telekonferans yöntemi ile bir araya geldikleri, ancak yapılan müzakereler sonucunda bir anlaşmaya varamadıkları, sonrasında ise arabulucu Av. ... tarafından tarafların anlaşmaya varamadıkları da belirtilerek 29/03/2019 tarihinde arabuluculuk anlaşmama son tutanağının tanzim edilerek imzalandığı, daha sonra davalı şirket vekili Av. ... tarafından 01/04/2019 tarihinde son tutanağın imzalandığı, davacı vekili tarafından ise 05/04/2019 tarihi itibariyle son tutanağını imzalanmadığı, bu durumun arabulucu Av. ... tarafından tutanak altına şerh düşülmek suretiyle imza altına alınarak tespit edildiği görülmüştür.
 Sonuç olarak; huzurda görülen ticari nitelikteki itirazın iptali davasının açılması öncesinde zorunlu arabuluculuğa başvurunun dava şartı olması, taraf vekillerinin telekonferans yöntemi ile dahi olsa arabuluculuk görüşmelerine katılmış olması, anlaşamama tutanağının görüşmeleri yürüten arabulucu tarafından yukarıda belirtilen yönetmelikteki usule uygun olarak düzünlenmiş bulunması, tarafların anlaşamaması ile sonuçlanan arabuluculuk görüşmelerinden sonra düzenlenen mevcut son tutanakta salt davacı vekilinin imzasının yer almamasının arabuluculuk dava şartının dava öncesinde yerine getirilmediği anlamına gelmemesi karşısında davalı şirket vekilinin bu yöndeki itirazları mahkememizce yerinde görülmemiş ve davanın esasına girilmiştir.Mahkememizce taraflarca celbi istenen deliller toplanmış, İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası celp edilip dosya içerisine alınmıştır. Mahkememizce İstanbul ... İcra Müdürlüğü'nün ...
@@ -134,6 +152,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1- Davalının istinaf başvurusunun
 
 ## İstanbul BAM 13. HD 2023/1294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929921000)
+
 Ancak sözleşme tarihinde yürürlükte bulunan mülga HUMK 22 maddesine göre Mahkemenin yetkisine ilişkin yetki sözleşmesi yapılabileceğinin ve bu halde yetkili kılınan mahal Mahkemesinin davaya bakmaktan imtina edemeyeceğinin hüküm altına alındığı, HMK'nın 17. maddesine göre de tacirler veya kamu tüzel kişileri, aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında, bir veya birden fazla mahkemeyi sözleşme ile yetkili kılabilir ve taraflarca aksi kararlaştırılmadıkça dava sadece sözleşmeyle belirlenen bu mahkemelerde açılır. Davaya ve talebe konu genel kredi sözleşmesinin 23.1 maddesinde işbu Sözleşmenin uygulanmasından doğabilecek her türlü ihtilaflarda, İstanbul Adliyesi Mahkemeleri ile İcra Müdürlükleri yetkili kılınarak yetki sözleşmesi yapıldığı anlaşılmakla ihtiyati haciz kararının yetkili Mahkemece verildiği anlaşılmakla davalı vekilinin bu yöndeki istinaf sebepleri yerinde görülmemiştir. Davalı vekili tarafından arabuluculuk dava şartının yerine getirilmemesi sebebiyle davanın dava şartı eksiliği sebebiyle usulden reddine karar verilmesi gerektiğinden ihtiyati haciz kararı verilmesinin mümkün olmadığı ileri sürülmüştür.
 2004 sayılı İİK'nın 265. maddesi uyarınca ihtiyati hacze itiraz sebepleri mahkemenin yetkisi, teminat, ihtiyati haczin dayandığı nedenlere ilişkin olup, ileri sürülen arabuluculuk bu sebepler arasında değildir. Kaldı ki dava dilekçesi ekinde dosyaya sunulan arabuculuk son tutanağında "Taraflar “İstanbul ... İcra Müdürlüğü'nün ... sayılı dosyaya yapılan itirazın iptali ve ferileri ile icra inkar tazminatı, alacak davası istemli “ uyuşmazlık konusunda müzakere yapıldığı ve anlaşmaya varılamadığının belirtildiği, "alacak davasının" da arabuluculuk son tutanağında yer aldığı ve arabuluculuk dava şartının yerine getirildiği anlaşılmakla davalı vekilinin bu yöndeki istinaf sebepleri yerinde görülmemiştir. Davalı vekili tarafından pasif husumet ehliyetlerinin bulunmadığı, davanın ve ihtiyati haciz talebinin pasif husumet ehliyeti eksikliği sebebiyle reddine karar verilmesi gerektiği ileri sürülmüştür.
 
@@ -142,6 +162,8 @@ Ancak sözleşme tarihinde yürürlükte bulunan mülga HUMK 22 maddesine göre 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2023/667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887903700)
 
 Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir." düzenlemesi getirilmiştir. Bu yasal düzenlemeler gereğince 01/01/2019 tarihinden sonra konusu bir miktar paranın ödenmesi talebi ile açılan ticarî davalarda dava açılmadan önce uyuşmazlıkla ilgili arabulucuya başvurup anlaşılamaması halinde son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin dava dilekçesine eklenmesi zorunlu olup, bu zorunluluğa uyulmaması hâlinde mahkemece davacıya son tutanağın sunulması için bir haftalık kesin süre verilmesi zorunludur. Ticari nitelikteki itirazın iptali davalarında da dava açılmadan önce arabuluculuğa başvurulması zorunlu olup ve arabulucuya başvurulmuş olması 6100 sayılı HMK m. 114(2) ve 6102 sayılı TTK m. 5/A hükümleri gereği dava şartı olduğuna karar verdiğinden, eldeki itirazın iptali davasının dava şartı (zorunlu) arabuluculuk kapsamında olduğunda duraksama bulunmamaktadır.
 Somut olayda, davacı tarafça istinaf dilekçesi ekinde sunulan tutanağa göre; Büyükçekmece Arabuluculuk Bürosunun 2021/1119 büro, 2021/126352 arabuluculuk sayılı dosyasında 10.12.20212 tarihinde arabuluculuk son tutanağının düzenlendiği, UYAP sistemi üzerinden yapılan incelemede de son tutanağın elektronik imza ile imzalandığının anlaşıldığı, eldeki davanın da bu tarihten sonra 18.10.2022 tarihinde açıldığı anlaşılmaktadır. Kaldı ki, davacı vekili dava dilekçesinde, ekte sunulmamakla birlikte arabuluculuğa başvurulmasına rağmen sonuç alınamadığı da belirtilmiştir. Buna rağmen mahkemece tensip tutanağı ile davanın, dava şartı yokluğu nedeni ile usulden reddine karar verilmiştir. Mahkemece, davacı tarafa 6325 sayılı HUAK m. 18/A(2) hükmü uyarınca arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini sunmak için kesin süre verilmeden karar verilmesi doğru olmamıştır.

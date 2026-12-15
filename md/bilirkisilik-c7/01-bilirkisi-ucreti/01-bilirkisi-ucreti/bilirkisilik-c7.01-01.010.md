@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180014400)
+
 İcra Hukuk Mahkemesi 2020/131 Esas sayılı dosyası ile görülen davada çeklerin zamanaşımına uğradığına karar verildiği anlaşılmıştır.Mahkemenin kaldırma sonrası tensip tutanağı, 2 nolu ara kararı gereğince, davacı vekili 11/06/2024 tarihli beyan dilekçesi ile iş bu davanın eda davası olduğunu ve iş bu dava ile faktoring sözleşmesine konu alacaklarının hüküm altına alınmasını ve davalılardan tahsil edilmesine karar verilmesini talep etmiştir.Mahkemenin 24/05/2024 tarihli ara kararı ile faktoring sözleşmesine konu alacakların varlığı, kapsamı ve miktarının tespiti amacıyla bir SMM ile bir konu uzmanından oluşan iki kişilik bilirkişi kurulu oluşturulmasının kararlaştırıldığı, bilirkişi ücreti olarak her bir bilirkişiye 15.000,00 TL olmak üzere toplam 30.000,00 TL ücret takdir edildiği, HMK'nın 324. maddesi gereğince davacı tarafa bilirkişi ücreti ile rapor tebliğ giderleri ve diğer giderlerin davacı delil avansından karşılanması için iki haftalık kesin süre verildiği, , eksiklik bulunması halinde tamamlanması için aynı madde uyarınca iki haftalık ek kesin süre tanınmış, aksi durumda bu delile dayanmaktan vazgeçmiş sayılacağı ve mevcut delil durumuna göre karar verileceği açıkça ihtarı
 yapılmıştır.
 
@@ -33,6 +35,8 @@ bulunmamasına, kararının usul ve esas yönünden hukuka uygun olmasına göre
 Usûl ve yasaya uygun İstanbul 14. Asliye Ticaret Mahkemesi'nin 10/04/2025 tarih ve 2024/342 E. 2025/295 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156479800)
 
 Davalı vekilinin cevap dilekçesinde özetle; Davacı tarafından müvekkili şirket aleyhine Kayseri Genel İcra Müdürlüğünün ...
 
@@ -47,6 +51,8 @@ işbu faturalara yönelik herhangi bir itiraz bulunmdığını, zaten davalı ta
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 17/04/2025 tarih ve 2024/705 E - 2025/366 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178771200)
 
 İLK DERECE MAHKEMESİ KARARI :İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ,..Her ne kadar davacı tarafından yukarıda Mahkememizce hükme esas alınan bilirkişi raporuna itiraz edilmiş ve 24/11/2020 tarihli celsede davalının çalıştığı şirketin defter ve kayıtlarının incelenmesi ve yeni bir bilirkişiye dosyanın verilmesi talebinde bulunmuş ise de, bahse konu celsede dosyanın bilirkişi heyetine tevdiine karar verildiği ancak verilen kesin süreye rağmen davacı tarafından avansın yatırılmadığı anlaşılmıştır.
 
@@ -64,10 +70,14 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 3. HD 2025/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131444700)
+
 Kesin süre tarafların yanında hâkimi de bağlayacağından uyulmaması halinde, gereğinin hâkim tarafından hemen yerine getirilmesi gerekir.Somut olaya gelince; ilk derece mahkemesince 29.03.2023 tarihli ön inceleme duruşmasında dosyanın bilirkişi Elektrik Mühendisi bilirkişi ...'ya tevdiine, bilirkişiye emek ve mesaisine karşılık 2.000,00-TL ücret takdirine, Bilirkişi ücretinin davacı tarafça karşılanmasına, dosyada yeterli delil avansı bulunmadığından 2.000,00-TL bilirkişi ücretinin yatırılması için davacı vekiline iki hafta süre verilmesine karar verildiği verilen sürede bilirkişi giderinin karşılanmadığı, 27.09.2023 tarihli oturumda davacı tarafça menfi tespit davasında alacaklı olduğunu ispat külfetinin davalı tarafta olduğundan bilirkişi ücretinin davalı tarafçakarşılanmasını, aksi halde ücret yatırma süre verilmesini talep ettiği, mahkemesince de oturum ara kararı ile davacı vekiline bilirkişi ücretini yatırması için 2 haftalık kesin süre verilmesine, verilen kesin süre içerisinde bilirkişi ücretinin yatırılmaması halinde bilirkişi deliline dayanmaktan vazgeçmiş sayılacağının ihtarına karar verilmiş olduğu, davacı tarafça bilirkişi giderinin süresinde yatırılmadığı
 anlaşılmaktadır.Hal böyle olunca, söz konusu bilirkişi ücretinin delil avansı niteliğinde bulunduğu, menfi tespit davasında davalı alacaklının sunmuş olduğu delillerle alacağın ispatlaması gerektiği, davalı tarafça sunulan delillere göre kaçak tahakkukunun yönetmelik hükümlerine uygun olup olmadığının değerlendirilmesi için bilirkişi incelemesinin gerekli olduğu ve verilen her iki sürede de giderin davacı tarafça karşılanmamış olduğu anlaşılmakla mahkemece yazılı şekilde karar verilmesi isabetidir. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirilmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 44. HD 2025/695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152352700)
 
 Öncelikle 3 nolu bilirkişi incelemesi yapılmasına ilişkin ara kararın 2 nolu ara karar gereği davalı tarafından kayıtların incelenmesine muvafakat edilmesi koşuluna bağlandığı, nitekim incelemenin sunulacak Google Ads istatistik ekranı ve ticari kayıtlar üzerinde yapılmasına karar verildiği, davalı vekilinin ise 12/04/2022 tarihli dilekçesi ile bu kayıtların incelenmesine muvafakat etmediklerini beyan ettiği , bu durumda belge ve kayıtlar ibraz edilmediğinden 3 nolu ara karar gereği bilirkişi incelemesi yapılamayacağından davacı vekiline bilirkişi ücreti yatırması yönünde verilen kesin sürenin bir geçerliliğinin kalmadığı anlaşılmıştır. 6100 sayılı HMK 219/1 maddesi gereği , taraflar, kendilerinin veya karşı tarafın delil olarak dayandıkları ve ellerinde bulunan tüm belgeleri mahkemeye ibraz etmek zorundadırlar. Elektronik belgeler ise belgenin çıktısı alınarak ve talep edildiğinde incelemeye elverişli şekilde elektronik ortama kaydedilerek mahkemeye ibraz edilir.
 Tarafın belgeyi ibraz etmemesi durumunda, HMK Madde 220- (1) İbrazı istenen belgenin, ileri sürülen hususun ispatı için zorunlu ve bu isteğin kanuna uygun olduğuna mahkemece kanaat getirildiği ve karşı taraf da bu belgenin elinde olduğunu ikrar ettiği veya ileri sürülen talep üzerine sükut ettiği yahut belgenin var olduğu resmî bir kayıtla anlaşıldığı veya başka bir belgede ikrar olunduğu takdirde, mahkeme bu belgenin ibrazı için kesin bir süre verir. (2) Mahkemece, ibrazı istenen belgenin elinde bulunduğunu inkâr eden tarafa, böyle bir belgenin elinde bulunmadığına, özenle aradığı hâlde bulamadığına ve nerede olduğunu da bilmediğine ilişkin yemin teklif edilir. (3) Belgeyi ibraz etmesine karar verilen taraf, kendisine verilen sürede belgeyi ibraz etmez ve aynı sürede, delilleriyle birlikte ibraz etmemesi hakkında kabul edilebilir bir mazeret göstermez ya da belgenin elinde bulunduğunu inkâr eder ve teklif edilen yemini kabul veya icra etmezse, mahkeme, duruma göre belgenin içeriği konusunda diğer tarafın beyanını kabul edebilir. Şeklinde yasal düzenleme getirilmiştir.
@@ -81,10 +91,14 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 15. HD 2025/573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148052300)
+
 Esas sayılı icra dosyasına yönelik borçlu davalı tarafından yapılan itirazın iptaline, alacağın likit olması nedeniyle davalı aleyhine hükmolunan asıl alacağın %20'si (11.267,00-TL) oranında icra inkar tazminatının davalıdan tahsiline karar verilmiştir.Davalı vekili istinaf dilekçesi ile; gerekçeli kararda atıf yapılan 02.02.2021 tarihli bilirkişi raporunda yer alan hususların hükme mesnet teşkil edemeyeceğini, davacının bir önce talimat ile alınan bilirkişi raporu ile davalı kayıtlarının incelenmesi sonucu alınan bilirkişi raporuna itiraz etmediğini, yeni rapor alınması için de kendisine verilen kesin sürede de bilirkişi ücretini yatırmadığını, bilirkişi ücretinin 2 haftalık kesin sürede yatırması gerektiği aksi halde, bilirkişi deliline dayanmaktan vazgeçmiş sayılacağının davacı vekiline bildirildiği, davacının tamamlamadığı işlerin için anlaştıkları 3. kişinin davalı şirkete yapılması gereken işler ile ilgili olarak hazırladığı raporu davacı şirke e mail kanalıyla ile gönderdiklerini, davacı şirketin ise gönderilen bu rapora “yorumumuz bulunmamaktadır.” şeklinde dönüş yaptığını, davalı şirket kayıtları bilirkişi tarafından incelenmiş olup, takip tarihi olan 09.07.2019 tarihi
 itibari ile davalı şirketin, davacıya herhangi bir borcunun bulunmadığının tespit edildiğini, davacının, kendisine gönderilen iade faturasını, taraflar arasındaki yazışmalara rağmen kayıtlarına işlemediğini, davacının ticaret sicil adresinde fiilen olmadığının açık olduğunu, bu hususun hem gönderilen iade faturasının iade edilmesi, ihtarnamenin tebliğ edilememesi, hem de bilirkişi tarafından habersiz olarak adrese gidildiğinde ilgili adreste bulunmadıklarını tespit etmesi ile ispatlandığını, belirterek; yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur. Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davalı yan yüklenici, davalı ise iş sahibidir.Taraflar arasında eser sözleşmesi ilişkisi bulunmaktadır.
 
 ## İstanbul BAM 14. HD 2025/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141601100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava, davacının, faturaya dayalı alacağının tahsili için davalı aleyhine giriştiği icra takibine vâki itirazın İİK'nun 67.maddesi gereğince iptali ile takibin devamına ve icra inkâr tazminatı istemine ilişkindir.Her ne kadar davacı tarafından davalı adına faturaya dayalı yapmış olduğu icra takibine davalı tarafça yapılan itirazın iptaline karar verilmesi istemiyle iş bu dava açılmış ise de, mahkememizce yapılan yargılama sırasında, davacının dava dilekçesinde bildirmiş olduğu deliller doğrultusunda tarafların ticari defterlerinin incelenmesi ve bu doğrultuda bilirkişi incelemesi yapılmasına yönelik 12/03/2021tarihli ön inceleme tutanağının 6.
 
@@ -99,6 +113,8 @@ KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınc
 
 ## İstanbul BAM 40. HD 2025/33 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129806200)
+
 Taraflar birlikte aynı delilin ikamesini talep etmişlerse, gereken gideri yarı yarıya avans olarak öderler” hükmü düzenlendikten sonra, ikinci fıkrasında tarafların bu yükümlülüğü yerine getirmemeleri halinde talep ettikleri delilin ikamesinden vazgeçmiş sayılacakları öngörülmüştür.İlk derece mahkemesince davacı vekilinin de talebi üzerine 24/05/2022 tarihli duruşmada 3 nolu ara karar ile "... davacının iddialarının tespiti, dosyada kusur, hesap ve sigorta bakımından değerlendirilmeler yapılması için dosyanın bilirkişi listesinde yer alan resen seçilecek makine mühendisi (kusur), aktüerya uzmanı ve sigorta bilirkişilerine tevdine, bilirkişilere 1.200 TL ücret takdirine, toplam 3.600 TL masrafın davacı tarafından karşılanmasına, 2 haftalık kesin süre içerisinde bilirkişi ücretinin yatırılmasına, yatırılmadığı takdirde HMK'nin 324. maddesi gereği bilirkişi deliline dayanmaktan vazgeçmiş sayılacağı hususunun davacı vekiline ihtarına (ihtarat yapıldı)" şeklinde karar verildiği, ara karar gereklerinin davacı tarafça yerine getirilmediği, 17/10/2022 tarihli duruşmada da davacı vekili tarafından, avansın karşılanması hususunda yeniden süre talep edildiği, mahkemece davacı vekilinin
 talebinin reddi ile istinaf incelemesine konu kararın verildiği anlaşılmıştır.Davacı vekili tarafından dava konusu rücu talebine dayanak İstanbul Anadolu 6. Asliye Ticaret Mahkemesi 2016/1295 (E) sayılı dosyası ile Bakırköy 7. Asliye Ticaret Mahkemesinin 2013/430 (E) sayılı dosyalarında verilen kararlar ve kararlara istinaden başlatılan icra takipleri gösterilmiştir.Mahkemece; davacı tarafın delil avansının karşılanmaması durumunda bilirkişi deliline dayanmaktan vazgeçmiş sayılacağı ve dosyadaki bilgi ve belgelere göre karar verileceği ihtar edildiğine göre, yukarıda belirtilen deliller ve davacı tarafın diğer delilleri ile delil olarak dayanılan bilgi ve belgeler dosya içerisine alınarak, İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 2016/1295 (E) sayılı dosyası ile Bakırköy 7.
 
@@ -107,6 +123,8 @@ Asliye Ticaret Mahkemesi'nin 2013/430 (E) sayılı dosyalarının kesinleşip ke
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## Adana BAM 9. HD 2024/2303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106266400)
 
 Davalı vekili cevap dilekçesinde özetle; davacının iddialarının haksız ve hukuki dayanaktan yoksun olup kötü niyetli olduğunu, davacıdan imza örneklerin bulunduğu yerlerden temin edilerek, ıslak imza örneklerinin ivedi olarak bilirkişiden rapor aldırılması gerektiğini, davacının imza itirazı ile takibin durdurulması istemi hukuksuz olmakla birlikte imza ya itiraz yalnızca İİK'nın ilgili kanunları gereğince satışı durdurduğunu, bahsi geçen kambiyo senetlerinde imza incelenmesi yapılması ve yanı zamanda icra işlemlerinin yürütülmesi gerektiğinin kanunlarınca tarafınca verilmiş bir hak olduğunu, müvekkilinin davacıyı tanımadığını, diğer borçlusu ...'na yapmış olduğu ödemeler nedeniyle kendisine itiraza konu bono verildiğini, müvekkilinin borçlulardan ... ile defalarca görüşmesine rağmen ödeme alamaması üzerine, icra takibi ile yasal takip işlemelerine başlatıldığını, davacı alacağı sürümcemede bırakmak amacıyla söz konusu itiraz yapıldığını, bonodaki ... cirosu ile atılan imza müvekkilinin huzurunda atılmış olup, davacının imzasının da davacıya ait olduğunu, davacının itirazının inkar mahiyetinde olup, dosyadan yapılacak imza incelemesi ile takibe konu bonodaki imzanını davacıya ait
 olacağının ortaya çıkacağını, davacı imzaların kendisine ait olmadığını belirtilmesine rağmen ...
@@ -129,6 +147,8 @@ Ayrıca somut olayda ilk derece mahkemesince bilirkişi ücreti ve tebligatlarda
 
 ## İstanbul BAM 13. HD 2024/2058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105841100)
+
 Bu ilkenin doğal sonucu, yargısal kesin süreyle sadece tarafların değil, hakimin de bağlı olduğu, dolayısıyla hakimin bu tür bir ara kararından dönmesinin hukuken geçersiz bulunduğudur..." Kısaca; ister kanun, ister hakim tarafından tayin edilmiş olsun, kesin süre içerisinde yerine getirilmeyen bir işlemin, bu süre geçtikten sonra yerine getirilmesi olanaklı değildir. İşbu sebeple davacı vekili tarafından süresi içerisinde yatırılmayan bilirkişi ücreti dolayısıyla davacı tarafın bilirkişi deliline dayanmaktan vazgeçmiş sayılacağına karar verilmesi gerekirken davacı vekiline bilirkişi ücretini yatırması için ikinci bir kesin süre verilmesi hakkaniyete ve hukuka aykırı olmuştur Yukarıda arz ve izah olunan sebeplerle davada bilirkişi raporu geldiğinden dolayı davacı vekilinin bilirkişi deliline dayanmaktan vazgeçmesine karar verilmesi ve davacı vekilinin bilirkişi raporuna karşı beyanlarının hükme esas alınmaması gerekirken Yerel Mahkeme'nin bu hususu gözetmemesi yasaya ve usule aykırılık teşkil etmektedir.2-) Çeklerin davacı yan tarafından müvekkile teslim edilmesi müvekkilin alacaklı olduğunun ispatıdır. Aksini ispat edemeyen davacı borçlu yanın davasının reddi gerekmektedir.
 Kıymetli evrakta mücerretlik ilkesi gereği, senette yer alan hak ile bu hakkın oluşumuna neden olan temel borç ilişkisi arasındaki bağ ortadan kalkmaktadır. Senet temel borç ilişkisinden soyutlanmış, bağımsız bir varlık kazanmıştır.Dosyaya sunulan kambiyo senetlerinden de bu senetlerin düzenlenmesine yol açan asıl borç ilişkisinin ne olduğunun bilinmesine imkân yoktur.Bu sebeple, herhangi bir ihtilaf halinde, müvekkilin temelde yatan asıl borç ilişkisinin varlığını ve mahiyetini ispat zorunda olmayacağı açıktır. Geçerli bir temel münasebetin bulunmadığını ispat yükü ve bundan doğacak defilerin dermeyanı borçlu davacıya bırakılmıştır.Dosyada mübrez kayıtlar incelendiğinde dosyada faturalar yönünden bir ihtilaf bulunmadığı ortadadır.Tek ihtilaf davacı borçlunun müvekkile vermiş olduğu kambiyo senetlerinin sebebine ilişkin olup kambiyo senetlerinin de sebepten soyut olduğu izahtan varestedir.
 
@@ -137,6 +157,8 @@ Kıymetli evrakta mücerretlik ilkesi gereği, senette yer alan hak ile bu hakk�
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 Sayılı HMK' nın 353/1-b-1 maddesi gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/1935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090261200)
 
 Dava; trafik kazasından kaynaklanan zararların, aracın kasko sigorta poliçesini düzenleyen davalıdan tahsili istemine ilişkindir.
 

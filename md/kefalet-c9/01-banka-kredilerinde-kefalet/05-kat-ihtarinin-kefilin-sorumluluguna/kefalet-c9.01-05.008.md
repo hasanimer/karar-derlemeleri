@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/1351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081763000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, "... hükme esas alınan ve mahkememizce benimsenen bilirkişi raporunda yapılan tespite göre davacı bankanın müflisin iflas tarihi olan 04/01/2019 tarihi itibari ile müflis şirketten toplam 5.529.512,45-₺ nakti alacak talebinde haklı olduğu, diğer yandan GKS'de müflis kefilin gayrinakti kredilerin deposundan sorumlu tutulabilmesi için açık ve net bir şekilde sorumluluk içeren düzenlemeye rastlanmadığından davacı bankanın somut olayda müflisten çek depo talebinde haklı olmadığı " gerekçesiyle davanın kısmen kabulü ile davacı banka alacağı olan; 5.529.512,45- 'nin davalı müflis ... San.₺
 
 …
@@ -36,6 +38,8 @@ aksi kararlaştırılmadıkça; Müşterinin temerrüde düşmesi halinde temerr
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/1153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095183900)
 
 Davalı vekili cevap dilekçesinde özetle; sözleşmelerin geçerli olduğunu, müvekkilinin takip konusu alacağını teşkil eden kalemlerin dayanağının 07/05/2010 tarihli genel kredi sözleşmesi olduğunu, davacının müteselsil kefil olduğu her iki genel kredi sözleşmesi için ayrı ayrı icra takibi başlatıldığını bildirerek davanın reddini istemiştir.
 
@@ -52,6 +56,8 @@ Davacı yan davalı tarafından başlatılan icra takiplerine dayanak genel kred
 Bu durumda mahkemece, davalı banka tarafından keşide edilen hesap kat ihtarnameleri dava dışı asıl borçlulara tebliğ edilmiş ise de, davacı kefile tebliğ edilmediği, davacının takip tarihi itibarıyla temerrüte düştüğünün gözetilmesinde bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 13. HD 2024/944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041401500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 20/04/2021 tarih ve 2019/454 Esas - 2021/331 Karar sayılı kararı ile; " Dava; İ.İ.K.nun 67. maddesi hükmüne dayalı olarak açılmış olup, yapılan ilamsız icra takibine karşı davalının vaki itirazının iptali ve icra inkar tazminatı ile sorumlu tutulması istemine ilişkindir. İcra dosyası celbedilerek incelenmiş, takibe itirazın ve davanın süresinde olduğu, davalıların itiraz dilekçelerinde icra dairesinin yetkisine itiraz ettikleri tespit edilmiş, taraflar arasındaki sözleşmenin 31 maddesi ile İstanbul mahkeme ve icra daireleri yetkili kılındığından, davalıların yetki itirazlarının reddine karar verilmiştir.
 
@@ -80,6 +86,8 @@ Tarafların istinaf başvuru taleplerinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030816000)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibi nedeniyle borçlu olmadığının tespiti talebine ilişkindir.
 
 …
@@ -91,6 +99,8 @@ tarafından tahsil edilen bedellerin takip dosyasına bildirilmemesinin haksız 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının ayrı ayrı 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046971900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın .. Ticari Şubesi nezdinde, ... İnş.
 
@@ -122,6 +132,8 @@ Madde hükmüne göre, itirazın iptali davasında takibinde haksız ve kötüni
 
 ## Ankara BAM 21. HD 2024/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010949800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı ... San. Dan.
 
 …
@@ -143,6 +155,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 13. HD 2024/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998398300)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın davalı asıl borçlu şirket ve davalı kefillerden tahsili için başlatılan icra takibine itirazın iptali ve davacı lehine icra inkar tazminatına hükmedilmesi talebine ilişkindir.
 
 …
@@ -158,6 +172,8 @@ Söz konusu kısmi ödeme dışında tüm dosya borcunun kapandığına ilişkin
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'in istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009144300)
 
 Davalı vekili cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, genel yetkili mahkemenin davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olup davalıların yerleşim yeri olan Konya mahkemelerinde davanın açılması gerektiğini, dava dilekçesinde bahsedilen genel kredi sözleşmesindeki hükme göre bankanın defter ve kayıtlarının kesin ve münhasır delil olma durumunun genel işlem şartı olup genel kredi sözleşmelerinin içinde matbu olarak yer alan bir ifade olduğunu, asıl alacak olduğu beyan edilen tutara işletilen faizin fahiş olduğunu bildirerek davanın reddini istemiştir.
 
@@ -180,6 +196,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 43. HD 2024/286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016982300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Davacı, dosyaya konu GKS sebebiyle borçlu olmadığının tespitini İstanbul Anadolu Adliyesi 6. Asliye Ticaret Mahkemesinin 2016/799 Esas sayılı dosyası ile talepte bulunduğu anlaşılmaktadır.
 
 …
@@ -195,6 +213,8 @@ Bu sayede, iç hukukumuzun bir parçası olan Avrupa İnsan Hakları Sözleşmes
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999488200)
 
 Yerel mahkemece verilen karar ile; " asıl borçlu yönünden yapılan düzenleme ile birlikte hükme esas alınmasına karar verilmiştir. Takip tarihi itibari ile davacı bankanın nakit alacakları yönünden, ...
 

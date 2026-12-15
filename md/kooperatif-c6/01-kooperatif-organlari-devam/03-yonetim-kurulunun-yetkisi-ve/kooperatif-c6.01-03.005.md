@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114379200)
+
 Şirketinin ortaklarının ... ve ..., münferiden yetkilisinin ise ... olduğu, ...'nin davalı kooperatifin yönetim kurulu başkanı iken 03/12/2015 tarihli olağan genel kurul kararı ile yönetim kurulu yedek üyeliğine seçildiği, davacı tarafın geçersizliğini iddia ettiği 08/01/2016 tarihli protokolü ile 11/02/2016 tarihli sözleşmenin davalı şirket ortağı ve yetkilisi olan ...'nin kooperatif yönetim kurulu yedek üyesi olduğu tarihte imzalandığı anlaşılmıştır.1136 sayılı Kooperatifler yasasının Yönetim kurulunun üye sayısı ve temsil yetkisi başlıklı 55. Maddesinde:" Yönetim Kurulu kanun ve anasözleşme hükümleri içinde kooperatifin faaliyetini yöneten ve onu temsil eden icra organıdır. Yönetim Kurulu en az üç üyeden kurulur. Bunların ve yedeklerinin kooperatif ortağı olmaları şarttır..." düzenlemesi yer almaktadır.1136 sayılı Kooperatifler yasasının 56/3 maddesinde Kanun veya anasözleşmede gösterilecek diğer bir sebeple yönetim kurulu toplantı nisabının kaybedilmesi halinde, boşalan yönetim kurulu üyeliklerine denetim kurulu üyeleri tarafından gecikilmeksizin yeteri kadar yedek üye çağrılacağının düzenlenmiştir.1136 sayılı Kooperatifler yasasının 59/6.
 Maddesinde:" Yönetim Kurulu üyeleri ve kooperatif personeli ortaklık işlemleri dışında kendisi veya başkası namına, bizzat veya dolaylı olarak kooperatifle kooperatif konusuna giren bir ticari muamele yapamaz" hükmü düzenlenmiştir.03/12/2015 tarihli olağan genel kurul toplantısının 9. Maddesinde; " 2 yıl için 3 asıl, 3 yedek Yönetim Kurulu üyesinin seçimine geçildi. Verilen teklifler arasında Yönetim Kurulu asıl üyeliklerine: ...,..., ..., Yönetim kurulu Yedek üyeliklerine: ..., ..., ... oybirliği ile seçildiler." karar altına alınmıştır.Öncelikle sözleşmelerin yapıldığı tarihte kooperatifin yedek yönetim kurulu üyesi olduğu anlaşılan davalı şirket yetkilisi ...'nin Kooperatifler Kanununun 59. Maddesi kapsamında ifade edilen yönetim kurulu üyesi kapsamında olup olmadığının değerlendirilmesi gerekir. 1163 sayılı Kooperatifler Kanununun 59 maddesinde yönetim kurulu üyelerinin kooperatifle işlem yapma yasağı düzenlenmiştir.
 
@@ -33,6 +35,8 @@ Bu maddeye göre, "Yönetim kurulu üyesi, genel kuruldan izin almadan, şirketl
 ispat edemediği gibi, TBK 529 maddesi hükmü kapsamında vekaletsiz iş görme hükümlerine göre bir alacağı bulunduğunu da iddia ve ispat edememiştir. Bu durumda davacının ticari defter kayıtları ile alacağını ispatlandığından Mahkemece davanın kabulüne karar verilmesi isabetli olmuştur. Ayrıca davalının, yazılı ve sözlü olarak ticaret hukuku kürsüsünden bir akademisyenden rapor alınması taleplerine Mahkemece itibar edilmediğine yönelik itirazlarına gelince, 6100 sayılı HMK'nun 266. maddesinde, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin görüşüne başvurulabileceği düzenlenmiş olup davalı tarafından raporda değerlendirilmediği ileri sürülen hususların hukuki bir nitelik arzetmesi ve hukuki bilgiyle çözümlenmesi mümkün olduğundan bu gibi hallerde Mahkemenin değerlendirme yapmasının asıl olduğu, Mahkemece bu hususların gerekçeli kararda tartışılıp değerlendirildiği anlaşılmakla davalının bu yöne ilişkin istinaf sebepleri de yerinde değildir.Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b-1 bendi gereğince esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2025/140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118822500)
 
 Dosya kapsamında bulunan; - 03.06.2013 tarihli 128 nolu makbuzda, ...’dan kooperatif giriş peşinatına karşılık 150.000 TL alındığının ve parayı alanın ... olduğunun yazılı olduğu, kooperatif kaşesi üzerine atılı tek imzanın bulunduğu, - 09.07.2013 tarihli makbuzda, ...’dan 2013 ödemelere mahsuben 50.000 TL alındığının yazılı olduğu, "parayı alan" kısmında bir ismin yazmadığı, kooperatif kaşesi üzerine atılı tek imzanın bulunduğu, - 06.08.2013 tarihli 69 nolu makbuzda, ...’dan 05.08.2013 vadeli senedine karşılık nakden 50.000,00 TL alındığının ve parayı alanın ... olduğunun yazılı olduğu, kooperatif kaşesi üzerine atılı tek imzanın bulunduğu, - 09.09.2013 tarihli 162 nolu makbuzda, ...’dan 05.09.2013 vadeli senedine karşılık nakden 50.000,00 TL alındığının ve parayı alanın ... olduğunun yazılı olduğu, kooperatif kaşesi üzerine atılı tek imzanın bulunduğu, - 12.10.2013 tarihli makbuzda, 05.10.2013 ödemesine mahsuben 50.000,00 TL alındığı belirtilmiş olup "parayı alan" kısmında ...'ın isminin yazılı olduğu, kooperatif kaşesi üzerine atılı tek imzanın bulunduğu, - 04.02.2014 tarihli ... nolu makbuzda, ...’dan ..., ..., ... ve ... alt yapı bedellerine istinaden 7.500,00 TL alındığının
 ve parayı alanın ... olduğunun yazılı olduğu, kooperatif kaşesi üzerine atılı tek imzanın bulunduğu, - Ayrıca 03.06.2013 tarihli "senet alındı bordrosu" başlıklı belge içeriğinde, her birinin borçlusunun ... olarak belirtildiği 05/06/2013 vadeli 150.000,00 TL bedelli senet ile 05/07/2013, 05/08/2013, 05/09/2013 ve 05/10/2013 vadeli her biri 50.000,00 TL bedelli senetlerin yazılı olduğu, bordronun ... tarafından teslim edildiğinin yazılı olduğu ve altında adı geçenin imzasının olduğu, buna karşılık bordroyu teslim alanın isminin yazılmadığı, sadece kooperatif kaşesi üzerine atılı tek imzanın bulunduğu anlaşılmıştır.1163 sayılı Kooperatifler Kanununun 59/1 maddesine göre, temsile yetkili şahısların kooperatif namına onun amacının gerektirdiği bütün hukuki işlemleri yapabileceği;
@@ -47,6 +51,8 @@ imza şartının geçerli olduğu noktasında bir tereddütün bulunmadığı de
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun yukarıda belirtilen nedenlerle KABULÜ ile, İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2023/108 Esas, 2024/781 Karar sayılı ve 23/10/2024 tarihli kararının 6100 sayılı HMK'nun 353/1-b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2025/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111149400)
 
 Davalı vekili cevap dilekçesinde özetle; davacıların iddialarının tamamının yargılamayı gerektirdiğini, tedbir talebinin yersiz olduğunu; davacılardan ... hakkında işbu davadan önceki bir tarihte kooperatif temsilcisi seçilmesine ilişkin kooperatif genel kurul kararının iptali yönünde Ayvacık Asliye Hukuk Mahkemesinin 2019/286 E.sayılı dosyası ile dava açıldığını, aynı zamanda Ticaret Bakanlığı tarafından da inceleme başlatıldığını, anılan dava dosyasının bekletici mesele yapılması gerektiğini, davacıların iptali istenen karar için muhalefet şerhi vermediklerini, muhalefet şerhi aranmayan hallere ilişkin şartların da bulunmadığını, davacıların Koop.
 
@@ -70,6 +76,8 @@ Davalı ... Anasözleşmesinin 22/1. Maddesinde birliğin Genel Kurulunun, koope
 Davacı ... vekilinin istinaf itirazlarının KABULÜ ile; Karşıyaka Asliye Ticaret Mahkemesi'nin 09/02/2022 tarihli, 2020/54 Esas ve 2022/49 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2024/1259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082561100)
 
 Dava, taşınmaza ilişkin ödenen emlak vergisi bedelinin tahsili amacıyla başlatılan icra takibine karşı yapılan itirazın iptali istemine ilişkindir.
 
@@ -106,6 +114,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Sakarya BAM 1. HD 2024/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005796700)
+
 Davalı vekili cevap dilekçesinde özetle; davalı müvekkilinin davacıdan, 31 Ocak 2019 tarih itibari ile 2.142.972,00 TL alacaklı olduğunu, iş bu alacağının 1.900.000,00 TL'lik kısmını tahsil edebilmek için kooperatif yöneticilerinin arsa ile ödeme teklifini kabul etmek zorunda kaldığının ortada olduğunu, davalı müvekkilinin son derece iyi niyetle hareket eden bir şirketi olduğunu, tapu satış tarih itibari ile arsalar için takdir edilen 1.900.000,00 TL satış bedeli piyasa rayiç bedelinin üzerinde bir rakam olduğunu, yapılacak keşif ve bilirkişi incelemesi ile arsaların tapu satış tarihindeki gerçek değerinin 1.900.000,00 TL'nin altında olduğu görüleceğini, davacı kooperatif ihtiyati tedbir talebinde bulunur iken dahi kötü niyetle hareket ettiğini, kasten dava dilekçesinde 50.000,00 TL gibi dava konusu gayrimenkullerin değeri ile orantısız bir değer gösterdiğini, taşınmazların devir tarihinden itibaren yaklaşık 3 yıl süre geçmiş olmasına rağmen, davalı şirketin taşınmazlar üzerinde satış dahil herhangi bir tasarrufta bulunmadığını ihtiyati tedbir talebinin hukuksal dayanağı bulunmadığını, beyanla tensip ile konulan ihtiyati tedbirin kaldırılmasına, haksız ve mesnetsiz olarak açılan
 davanın reddine, yargılama giderleri ile vekalet ücretinin karşı taraftan tahsiline karar verilmesini talep etmiştir.
 
@@ -114,6 +124,8 @@ davanın reddine, yargılama giderleri ile vekalet ücretinin karşı taraftan t
 1163 Sayılı Kooperatifler Kanunu genel kurulun yetkilerini düzenleyen 42.maddesinde genel kurulun bütün ortakları temsil eden en yetkili organ olduğu ve genel kurulun yetkilerini devir ve terk edemeyeceği hususları madde madde sayılmış ve bunlardan biri de 6.madde de yer alan "gayrimenkul alımında ve satımında takip edilecek usul ile alınacak gayrimenkulün niteliğini yerine ve azami fiyatını satılacak gayrimenkulün asgari fiyatını belirlemek" hükmü ile 59.maddenin 8.fıkrasında "yönetim kurulu üyeleri ve temsile yetkili şahıslar genel kurulun devredemeyeceği yetkilerini kullanamaz" hükmü yer almaktadır.
 
 ## İzmir BAM 11. HD 2023/1771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966740700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalı birlik tarafından yapılan işlemlerde ve alınan kararlarda usul ve yasaya aykırılık bulunmadığı, buna bağlı olarak davacı tarafın üyeliğinin kendiliğinden sona erdiği tarihten sonraki yönetim kurulu toplantılarına katılmadığı gibi katılmadığı ve mesai harcamadığı toplantılar için huzur hakkı talep etmesinin de mümkün olmadığı, belirtilerek; davanın reddine karar verilmiştir.
 
@@ -131,6 +143,8 @@ bulunmamakla, istinaf itirazları yerinde değildir.
 Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/1417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937122000)
 
 İlk derece mahkemesince; "...Davacılar arasında ihtiyari dava arkadaşlığı, söz konusu olduğundan davacılar ... yönünden davanın tefriki ile ayır bir esasa kaydedilmesine, Davacı ... yönünden davanın reddine, ..." şeklinde hüküm kurulmuştur.
 
@@ -153,6 +167,8 @@ Eldeki olayda, 29.06.2019 tarihli genel kuruldan önce, en az 30 gün önceden o
 29.06.2021 tarihli genel kurulda üye sayısının 269 olduğu, bunlardan 254 kişinin asaleten ve vekaleten genel kurula katıldığı, dolayısıyla ana sözleşmenin 33. maddesindeki ve 1163 sayılı yasanın 45. maddesindeki toplantı nisabının sağlandığı, alınan kararların oy çokluğu ile alındığı, dolayısıyla karar nisabının da sağlandığı, oylamanın açık yapılmasının ana sözleşmenin 35. maddesine uygun olduğu, genel kurul tutanağının 6. maddesinde ibra oylamasında yönetim kurulu üyelerinin oy kullanmadığının yazıldığı, aksinin davacı tarafça ispat edilemediği, yine imza sahteliği hususunun da davacı tarafından ispat edilememesi karşısında, davanın reddine karar veren ilk derece mahkemesinin kararı yerindedir.
 
 ## Sakarya BAM 7. HD 2023/1359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936678100)
 
 Davacı vekilinin dava dilekçesinde özetle; davacının, S.S.72 no.lu Kooperatifin eski ortağı olduğunu, yöneticiler hakkında yolsuzluktan dolayı Sanayi ve Ticaret Bakanlığı’na şikâyette bulunduğunu, iş bu şikayet üzerine, kooperatif yöneticilerinin, davacıya kin beslediklerini, önce uydurma (45) gün cezalarla onun çalışmasına geçici olarak engel olduklarını ve 2007 yılı Eylül ayından itibaren de şoförlerini tehdit ederek iş almasına engel olduklarını, davacının bu tarihten itibaren yeni almış olduğu 2005 model Mercedes marka aracını hiç çalıştıramadığını, davacının aracını 15.09.2011 tarihinde sattığını, davacının davalılar sebebi ile 47,5 ay çalışmadığını, çalışamamaktan dolayı maddi zararı olduğunu, bu zararının diğer çalışan araçların kaç para kazandığının tespiti yapılmak suretiyle bilirkişi marifeti ile tespit edilebileceğini, davalıların da kooperatifte araç çalıştıran kişiler olduğunu, 47,5 ay boyunca davalıların ne miktarda fatura kestiğinin vergi dairesinden sorularak davacının kazanç kaybının ortaya çıkarılması gerektiğini, davacının hissesini devir ederken aidat borcu olarak çıkarılan 34.551,32-TL’nin ödenerek hisse devri yapıldığını, bunun üzerine Kocaeli Asliye Ticaret
 Mahkemesi'nin 2009/481 Esas numarasında dava açıldığını ve bu dava sonucu verilen kararla 16.167.47-TL borcun ortadan kalktığını, bakiye kalan kısmın ise çalışan araçlardan alınan aidatlar ve faizler olduğunu, bunların da kooperatifçe iade edilmesini talep ettiklerini beyan ederek müvekkili tarafından 75.000.00-TL manevi tazminatın dava tarihinden itibaren faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, maddi tazminat yönünden davacının zararının belirlenerek (belirsiz alacak davası) dava tarihinden itibaren faizi birlikte davalılardan müştereken ve müteselsilen tahsiline çalışılmayan süre içerisinde ödemek zorunda kalınan 34.551,32-TL’nin davalı kooperatiften dava tarihinden itibaren faizi ile birlikte tahsiline, karar verilmesini talep ve dava etmiştir.

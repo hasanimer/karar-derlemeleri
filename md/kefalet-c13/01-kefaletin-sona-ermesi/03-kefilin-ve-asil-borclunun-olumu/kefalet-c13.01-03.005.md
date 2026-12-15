@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042259200)
+
 Başsavcılığı'nın 2020/43481 soruşturma sayılı dosyasından alınan grafolog bilirkişi raporunda; “Kefil” hanesindeki "... ” ad-soyad yazısının, alt orta bölümünde (1) adet kefil ve sağ alt bölümünde basılı “...TİC.LTD.ŞTİ. ” içerikli kaşe basım izi üzerinde (2) adet de borçlu olmak üzere, toplam (3) adet İmzanın, mevcut mükayesaye Esas, yazı ve imza örneklerine kıyasla, ... isimli şahsın eli mahsulü olduğu, '' belirtilmiş ve Küçükçekmece C.
 Başsavcılığı'nın 2020/43481 soruşturma sayılı dosyasından yapılan soruşturma sonucu 16/06/2021 tarihinde verilen karar ile;''Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 24.3.1989 tarih ve 1988/1-2 sayılı içtihadında açıklandığı üzere, katılan tarafından imzalanıp verilen suça konu açığa imzalı senedin aralarındaki anlaşmaya aykırı olarak doldurulduğu iddiasının yazılı belge ile kanıtlanması gerektiği, oysa ki müşteki taraf tarafından böylesi bir belgenin sunulmadığı, senedin anlaşmaya aykırı olarak doldurulduğuna ilişkin kamu davası açılması için yeterli ve inandırıcı delil elde edilemediği, '' gerekçesi ile Şüpheli ..., hakkında kamu adına kovuşturmaya yer olmadığına, yönelik karar verildiği, kararın 20/09/2021 tarihinde kesinleştiği anlaşılmıştır. Davaya konu bonodaki keşideci ...
 Tic.Ltd.Şti'nin dosya arasında bulunan sicil kaydı incelendiğinde, davacı ...'in şirket ortağı ve münferit yetkili yetkilisi olduğu, şirketin 18/02/2015 tarininde sicilden resen terkin edildiği, sicil kaydının kapalı olduğu anlaşılmıştır.TTK'nun 776. maddesi uyarınca bonolar kayıtsız ve şartsız belli bir bedeli ödeme vaadini içermekte olup kural olarak ispat yükü senedin bedelsiz olduğunu ileri süren tarafa aittir. Kambiyo senetlerinde bedelsizlik iddiası ancak kesin deliller ile ispat edilebilir. Menfi tespit davalarında ispat yükü kural olarak davalı alacaklı üzerindedir. Ancak kambiyo senedine dayalı olarak alacak talebinde bulunulması halinde ispat yükü borçlu olmadığını iddia eden davacı üzerindedir.
@@ -34,6 +36,8 @@ TTK'nın 776. maddesinde bononun taşıması gereken zorunlu unsurlar belirtilmi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013477000)
 
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince; " Tüm dosya ve deliller birlikte değerlendirildiğinde açılan dava, itirazın iptali davası olup taraflar arasında 11.02.2014 tarihli faktoring sözleşmesinin imzalanmış olduğu, her ne kadar davalılardan ... , imza inkarında bulunmuş ise de alınan ATK raporuyla sözleşmedeki imzanın kendi el ürünü olduğunun tespit edildiği, davalı asillerin müşterek borçlu-müteselsil kefil sıfatıyla sözleşmeyi imzaladıkları takip tarihi itibariyle davacının faktoring sözleşmesi kapsamında davalılardan 214.000,00 TL alacağının bulunduğu, çeklerin vade tarihlerinden takip tarihine kadar 768,32 TL faiz talep edilebileceği," gerekçeleriyle açılan davanın kısmen kabulüne İstanbul ...
 
@@ -69,6 +73,8 @@ Davacı ve davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf ba
 
 ## İstanbul BAM 13. HD 2023/1497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942419100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/02/2021 tarih 2020/460 Esas - 2021/153 Karar sayılı kararında; "Dava, tapu iptali ve tescil istemine ilişkindir. Büyükçekmece 3.
 
 …
@@ -84,6 +90,8 @@ Temsilde üçüncü şahıs sözleşmenin tarafıdır. Sözleşme temsilci ile b
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Davalının istinaf başvurusunun KABULÜ ile; Bakırköy 2. Asliye Ticaret Mahkemesi'nin 11/02/2021 tarih ve 2020/460 Esas - 2021/153 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2023/1115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945675100)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın 1.nolu ... ve 2.Nolu davalı ... yönünden kısmen Kabulüne, Kısmen Reddine,Bu davalıların, Bakırköy ... İcra Müdürlüğünün ... esas sayılı takip dosyasındaki talebe itirazının 79.410,89 TL asıl alacak üzerinden iptaline ve takibin talepnamedeki sair koşullarla devamına, fazlaya dair asıl alacak talebinin reddine, Yazılı sözleşmeye istinaden bu davalıların dosyaya konu borçtan müteselsilen sorumlu olduklarını,Dava dilekçesindeki 3 nolu davalı ...
 
@@ -101,6 +109,8 @@ Tüm bu açıklamalara göre ilk derece mahkemesince davanın kısmen kabul kıs
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2-Bakırköy 3. Asliye Ticaret Mahkemesinin 10/05/2017 tarih, 2014/890 E. 2017/387 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905327000)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacakların tahsili istemine ilişkindir.
 
@@ -120,6 +130,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## Adana BAM 9. HD 2023/731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942046300)
+
 TBK nun 586/1. maddesinde; '' Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifade ile yükümlülük altına girmeyi kabul etmiş ise alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkca ödeme güçsüzlüğü içinde olması gerekir '' şeklinde düzenlenmiştir.
 
 Somut olayda; dosya kapsamında bulunan ipotek evraklarının incelenmesinde; ...'ın , Antakya ... Mah. ... ada 3 parselde 3 numaralı bağımsız bölümü, ... ile ... Turizm Taşımacılık İnş. Gıda San ve Tic. Ltd. Şti. adına açılmış ya da açılacak bilcümle kredilerden, tüm kefaletlerinden, bankaya karşı imzaladığı ve/veya imzalayacağı adi ve müteselsil kefaletlerden ve diğer tüm sözleşmelerden dolayı 750.000,00.TL limitle ipotek verdiği, borçlu ... Turizm Taşımacılık İnş. Gıda San ve Tic. Ltd. Şti. maliki olduğu Antakya ili ... Mah. ... ada 9 parselde 31 numaralı bağımsız bölümü gerek kendisi gerekse ... namına açılmış açılacak bilcümle kredilerden, adi ve müteselsil kefaletlerden 1.500.000,00.TL limitle ipotek verdiği. ... Turizm Taşımacılık İnş. Gıda San ve Tic. Ltd. Şti. Antakya ili ...
@@ -127,6 +139,8 @@ Mah. ... ada 1 parselde 14 numaralı bağımsız bölümü açılmış açılaca
 haciz ve/veya yokluklarında yapılan haciz tutanağının kendilerine tebliği söz konusu olmadığından ihtiyati haciz kararına itiraz edenlerin itirazın süresinde yapıldığı, ihtiyati haciz talep eden vekilinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2023/692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887355000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/03/2021 tarih 2019/693 Esas - 2021/233 Karar sayılı kararında; "Mahkememizce yapılan yargılama, toplanan deliller ve tüm dosya kapsamına göre; dava, davacı banka tarafından davalı borçlular aleyhine açılan genel kredi sözleşmesinden kaynaklanan alacağa ilişkin başlatılan icra takibine davalılar tarafından yapılan itirazın iptali istemine ilişkindir. Davacı tarafça davalı şirkete kullandırılan kredi borcunun ödenmemesi nedeniyle hesabın kat edilerek takibe geçildiğini, davalılar tarafından icra takibine yapılan haksız itirazın iptaline ve davalılar aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -142,6 +156,8 @@ Esas sayılı icra dosyasında; a) Nakdi kredi alacağı yönünden borçlu dava
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Dahili davalının istinaf başvurusunun KABULÜ ile; İstanbul 20. Asliye Ticaret Mahkemesi'nin 11/03/2021 tarih ve 2019/693 Esas - 2021/233 Karar Karar sayılı kararının HMK'nın 353/1-a4 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2023/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877214200)
 
 Dosyaya sunulu deliler kapsamında, davalı temlik eden alacaklı banka Üsküdar Şubesi ile davacı arasında 16/08/2007 tarihli 106.000,00 TL bedelli genel nakdi ve gayri nakdi kredi sözleşmesi imza edildiği, söz konusu kredi kapsamında davacı borçluya ticari kredi kullandırıldığı ve kredili mevduat hesabı açıldığı, söz konusu kredi sözleşmesinin müşterek borçlu ve müteselsil kefil sıfatı ile dava dışı ... tarafından aynı tutarlı yazılı kefalet limiti üzerinden imza edildiği, ödenmeyen kredi borcu sebebiyle davacı ve kefil tarafından davalı banka ile 04/04/2008 tarihli 300.000,00 TL tutarlı protokol imza edildiği, borcun bu miktar ile sabitlendiği, protokolün 4. maddesinde belirtilen taksitlerin ödenmemesi veya gecikmeli yapılması halinde yine protokolün 6-d maddesi kapsamında icra takiplerine devam edileceğinin kararlaştırıldığı ihtilafsızdır.İlk derce mahkemesince alınan bilirkişi kök ve ek rapor içeriğindeki hesaplamalara göre , dava tarihi itibari ile davacının kullanmış olduğu taksitli ticari krediler kapsamındaki borç tutarının, 233.271,27 TL, kredili mevduat hesabı kapsamında 50.684,39 TL ve borçlu cari hesap kredileri kapsamında ise 130.148,80 TL borcu bulunduğu, Beykoz İcra
 Müdürlüğü'nün ... E sayılı dosyasından verilen talimat sonucu yapılan gayrımenkul satışlarından elde edilen 92.169,00 TL'nin hesaplanan değerden düşülmesi halinde dahi davacının dava konusu ettiği değerden daha fazla miktarda davalıya borcu bulunduğu anlaşılmaktadır. Davacı yanca banka ile 04.04.2008 tarihli protokolün banka görevlisinin yanlış ve kötü niyetli yönlendirmesiyle imzalandığı iddia edilmişse de, davacının bu iddiasının kanıtlanmadığı anlaşılmaktadır. Kaldı ki takip talep tarihi itibari ile hesaplanan borç miktarının protokol ile davacı borçlu lehine sabitlenen 300.000,00 TL borçtan daha fazla tutarlı olduğu, dolayısıyla protokolde belirlenen borç miktarının davacı lehine olduğu anlaşılmaktadır. Buna göre davacı vekilinin müvekkilinin protokol ile afaki olarak borcunun 300.000,00 TL olarak belirlenerek, banka tarafından haksız kazanç sağlamaya yönelik işlem yapıldığı yönündeki istinaf nedeni yerinde görülmemiştir.

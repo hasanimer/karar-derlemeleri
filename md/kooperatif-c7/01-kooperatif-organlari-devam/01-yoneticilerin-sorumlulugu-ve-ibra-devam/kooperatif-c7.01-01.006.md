@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707334400)
+
 Dava, kooperatif yönetiminde görev alan davalıların kooperatife verdikleri zararların tazminine ilişkindir.
 
 …
@@ -37,6 +39,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ve 
 
 ## Ankara BAM 23. HD 2021/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642858900)
+
 Gündemde olmayan hususların görüşülmesi ancak kooperatife kayıtlı ortakların en az 1/10’unun gündem maddelerinin görüşülmesine geçilmeden önce yazılı teklifte bulunmaları halinde söz konusu olabileceğinden sadece davacının gündeme madde ilavesine ilişkin talebi 46/3 maddesine uygun bulunmadığından talep ettiği hususların gündeme alınmamasında hukuka aykırı bir yön bulunmamaktadır.
 
 Diğer iptali istenen maddeler yönünden ise bilançonun, yönetim ve denetim kurulunun ibrası ve tahmini bütçenin kabulüne ilişkin kararların iptal edilebilmesi için bilançonun, yönetim kurulu faaliyet raporunun ve tahmini bütçenin gerçek dışı rakamlar içermesi, bir kooperatif zararı söz konusu ise bunun gizlenmesi vs. nedenlerin varlığı gerekmektedir.
@@ -46,6 +50,8 @@ Diğer iptali istenen maddeler yönünden ise bilançonun, yönetim ve denetim k
 Ankara 6. Asliye Ticaret Mahkemesi'ninE., K. sayılı dava dosyasında verdiği 15.11.2017 tarihli kararına yönelik davacı vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## İstanbul BAM 45. HD 2021/481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652939100)
 
 İLK DERECE MAHKEMESİ KARARI İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2015/414 E.
 
@@ -84,6 +90,8 @@ Ankara 14. Asliye Ticaret Mahkemesi'nin 02/07/2020 tarih ve ... Karar sayılı K
 
 ## İstanbul BAM 17. HD 2021/191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632113900)
+
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; bilirkişi raporu ve tüm dosya kapsamına nazaran, şerefiye bedelinin tespitine ilişkin teknik raporun davacıya tebliğ edildiğinin ispatlanamadığı gerekçesi ile davanın KABULÜ İLE, 28.436,65 TL şerefiye bedelinin dava tarihinden itibaren değişen oranlarda avans faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
 
 …
@@ -104,6 +112,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Kocaeli 1. Asliye Tica
 
 ## İstanbul BAM 17. HD 2020/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608691900)
+
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili olmadığı takdirde uğranılan zararın tahsili istemine ilişkindir.
 
 …
@@ -115,6 +125,8 @@ Diğer yandan, davalılar vekili tarafından, hakkında açılan dava pasif husu
 Açıklanan tüm nedenlerle ve özellikle imza incelemesine esas Adli Tıp Kurumu Bilirkişi raporu ve diğer tüm raporlar, 1163 sayılı Kooperatifler Kanunun ve TMK ‘nın ilgili hükümleri, davacı kooperatif ortağının iddiasının aksine bir belgenin davalılar tarafından ibraz edilememiş olması karşısında, davalı kooperatif yönetim kurulu başkanının eşi adına, davacı kooperatif üyesi adına tahsisli bağımsız bölümün tescilinin yolsuz olduğu gerekçesiyle tapu iptal ve tescile dair talebin kabulünde bir isabetsizlik görülmemiş olması nedeniyle, istinaf eden davalılar vekilinin istinaf başvurusunun reddine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2020/1968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606255000)
 
 Anayasası'nın 141/3. maddesinde de açıkça belirtilmiştir.Bu hükümler yargıda açıklık ve netlik prensibinin gereği ve kamu düzeni ile ilgili olup, yasanın aradığı anlamda oluşturulacak kısa ve gerekçeli kararların hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar, kararın gerekçesinin de, sonucu ile tam bir uyum içerisinde, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıkta olması zorunluluğundan kaynaklanmaktadır. Zira, tarafların o dava yönünden, hukuk düzenince hangi nedenle haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri, davaya konu maddi olguların Mahkemece nasıl nitelendirildiğini bilmeleri gerekir.Somut davada, davacılar vekili dava dilekçesinde, zarar kalemlerini 8 madde halinde belirtmiş, her birinden farklı miktarda tazminat talep etmiştir. Tesis edilen hükümde belirtilen zarar kalemlerinin, dava dilekçesinde 8 madde halinde sayılan kalemlerden hangisini kapsadığı belirtilmemiştir. Hükmün HMK md. 297'de belirtilen şartları taşıdığından bahsetmek mümkün değildir.
 Kooperatif yönetim kurulu, kooperatif işlerinin yönetimi için gereken titizliği gösterir ve kooperatifin başarısı ve gelişmesi yolunda bütün gayretini sarf eder (Koop. K. m.62). Yönetim kurulunun bu özen yükümlülüğüne aykırı davranması durumunda sorumluğunun doğacağı şüphesizdir. Kooperatif yönetim kurulu üyelerinin özen yükümlülüğüne aykırılık sebebiyle doğan hukukî sorumluluğu, müteselsil bir sorumluluktur. Sorumluluğun müteselsil olarak kabul edilmesinin sebebi, Kooperatifler Kanunu’nun TTK'ya yapmış olduğu atıftır. Gerçekten de Kooperatifler Kanun’nda aksine açıklama olmayan hususlarda Türk Ticaret Kanunu’ndaki anonim şirketlere ait hükümler uygulanır (Koop. K. m.98). Dava konusu olayın gerçekleştiği dönemde yürürlükte bulunan 6762 sayılı TTK m. 336’ya göre, yönetim kurulu üyeleri kasten veya ihmal neticesinde kendilerine kanunun ve esas sözleşmenin yüklediği sair vazifeleri ihlâl ettikleri takdirde meydana gelen zarardan şirkete, ortaklara ve alacaklılara karşı kusurlarının derecesine bakılmaksızın zararın tamamından sorumlu olurlar. Böylece TTK’de kabul edilen müteselsil sorumluluk ilkesi, Koop. K. M.
@@ -128,6 +140,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın isti
 
 ## İstanbul BAM 17. HD 2019/1608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529874000)
+
 …
 
 : Dava, davacı kooperatifin eski yönetim kurulu başkan ve üyelerine karşı açılmış olan sorumluluk davasıdır.1163 sayılı Kooperatifler Kanunun 98. maddesinde, bu kanunda aksine açıklama olmayan hususlarda Türk Ticaret Kanunundaki Anonim Şirketlere ait hükümlerin uygulanacağı düzenlenmiştir. Bu kapsamda, yönetim kurulu üyelerinin sorumluluğu ile ilgili davalarda, dava tarihinde yürürlükte bulunan 6762 sayılı TTK nun 336. vd maddelerinde ki düzenlemelerin esas alınması gerekecektir. TTK nun 336/1. bendinde, idare meclis azalarının şirket namına yapmış oldukları mukavele ve muameleden dolayı şahsen mesul olamayacakları, ancak, kanunen tutulması gereken defterlerin mevcut olmaması veya bunların intizamsız bir surette tutulması gibi yasada belirlenen durum ve şartlarda sorumlu olacaklarına yer verilmiştir.
@@ -138,6 +152,8 @@ Bu durumda, dava tarihi itibarıyla kooperatif denetçilerinden en az birinin da
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf başvurusunun esasa dair hususlar incelenmeksizin KABULÜNE,2- Bursa 1. Asliye Ticaret Mahkemesinin 2004/9 Esas, 2017/502 Karar ve 03.05.2017 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2019/1546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555016400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama doğrultusunda, icra dosyası üzerinden davalı taraf adına gönderilen 1. haciz ihbarnamesine davalı tarafça itiraz edilmediği gibi ne miktarda paranın çekildiği hususu davalı tarafça icra dosyasına bildirildiği, davalı tarafça haciz ihbarlarına 89/1 ve 89/2. haciz ihbarlarına itiraz edilmediğinden ve de menfi tespit davası da açılmadığından, üçüncü kişi olan davalıdan paranın tahsili icra dairesi aracılığıyla ve haciz yolu ile mümkünken, alacak davası açılmasında alacaklının hukuki menfati bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.Bu karara karşı davacı vekili tarafından bu karara karşı istinaf başvurusunda bulunulmuştur.
 
@@ -150,6 +166,8 @@ Heyet hâlinde bakılacak davalarla ilgili olmak üzere, dava açılmadan önce 
 KARAR:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.a.4. maddesi uyarınca, işin esasına dair istinaf sebepleri incelenmeksizin, İlk Derece Mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/1965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453845200)
 
 Dava, kooperatif eski yönetim kurulu başkan, başkan yardımcısı ve üyesinin sorumluluğundan kaynaklanan tazminat istemine ilişkindir.
 

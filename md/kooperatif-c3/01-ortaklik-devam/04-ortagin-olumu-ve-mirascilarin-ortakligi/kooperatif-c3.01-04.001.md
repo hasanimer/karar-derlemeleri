@@ -34,6 +34,8 @@ Mahkemenin ve Dairenin sözü edilen değerlendirmelerinin bariz takdir hatası 
 
 ## Yargıtay HGK 2021/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660799800)
+
 Davacı vekili 28.12.2012 harç tarihli dava dilekçesinde; müvekkilinin davalı kooperatifin ortağı iken 25.09.2010 tarihli yönetim kurulu kararı ile ihraç edildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla, 18.000TL çıkma payı alacağının temerrüt faizi ile davalıdan tahsiline ve bakiye alacağın tespitine karar verilmesini talep etmiştir.
 
 …
@@ -48,6 +50,8 @@ Ortaklığın sona ermesine kadar yatırılmayan bir kısım aidat asıllarını
 Kooperatiften çıkan veya çıkarılan ortaklarla hesaplaşma yani çıkma payının nasıl belirleneceği ise Kooperatifler Kanunu’nun 17 ve yapı kooperatifi ana sözleşmesinin 15. maddelerinde düzenlenmiştir. Buna göre; kooperatiften ihraç edilen ortak, ödemiş olduğu aidatın tamamını değil ihracın kesinleştiği yılın bilançosuna göre hesaplanacak olan masraf hissesi düşüldükten sonra bakiyesinin iadesini talep hakkına sahiptir. Bilançonun genel kurulca kabulü suretiyle kesinleşmesinden itibaren bir ay geçtikten sonra bu hak talep edilebilir.
 
 ## Yargıtay HGK 2018/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402701900)
 
 Davalı vekili, müvekkilinin kooperatif üyeliğinden istifa ettiğini noter ihtarnamesi ile davacıya tebliğ ettirdiğini, zaten müvekkilinin aidat borçlarına karşılık birçok ödemelerde de bulunduğunu, borcunun kalmadığını savunarak, davanın reddi ile davacının %20 oranında haksız takip tazminatına karar verilmesini talep etmiştir.
 
@@ -74,6 +78,8 @@ Hal böyle olunca, noter kanalıyla gönderilen istifa ile ortaklıktan çıkma 
 
 ## Yargıtay HGK 2017/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402881300)
+
 Davalı vekili, ....'in üç aylık hak düşürücü süre içerisinde dava açmadığını, davacının davada taraf ehliyeti bulunmadığını, ortaklığa kabul edildiğine ilişkin yönetim kurulu kararı da olmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, dosya kapsamına göre; davacının dava dışı ....'in ortaklıktan çıkarılmasına ilişkin yönetim kurul karının iptaline ilişkin dava hakkı olmadığı, ayrıca ortaklığa kabul edildiğine ilişkin usulüne uygun olarak alınmış bir kararın da bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -95,6 +101,8 @@ Türk hukukunda kooperatif ortaklığının devredilmesi mümkün olmakla birlik
 Bu durumda, iptali istenen 08.10.2011 tarihli Yönetim Kurulu Kararı ile dava dışı ....'in kooperatiften ihracına karar verilmiş olduğundan bu kararın iptalini ancak dava dışı .... talep edebilir. .... hakkında verilen ihraç kararının iptalini istemekte davacının hiçbir hukuki yararı bulunmamaktadır. Davacı, ....'in ihracına ilişkin kararın iptalini sağlasa dahi Kooperatifler Kanunu'nun 14/2 maddesi gözönüne alındığında bu iptal kararı davacının ortak olduğunun tespiti için yeterli olmayacaktır. Davacı, kooperatif ortağı olduğu iddiasında ise açması gereken dava ortak olduğunu tespitine ilişkin bir dava olmalıdır. Ancak böyle bir davada ortaklık hakkını usulen devralıp almadığı incelenip araştırılacak ve olumlu sonuçlandığı takdirde kooperatife karşı ortaklık iddiasında bulunabilecektir. Hukuki yarar, dava şartıdır. Dava şartı gerek davanın açıldığı tarihte gerekse davanın devamı esnasında gerçekleşmemiştir. Bu nedenle davanın reddine ilişkin mahkeme kararı doğru olmakla onanması gerektiği görüşünde olduğumuzdan Sayın Çoğunluğun değişik bozma gerekçesine katılmıyoruz.
 
 ## Yargıtay HGK 2015/2597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328480500)
 
 Davalı vekili, davacının müvekkili kooperatifin üyesi olmadığını, 212 nolu ortaklığın davacının murisi ...'a ait olduğunu, ancak üye kayıt defterinde murisin isminin üzerinin çizilerek davacının isminin yazıldığını davacının istifasından sonra fark ettiklerini, davacıya yapılan her hangi bir devir olmadığı gibi, temsilci atandığına ilişkin belgenin de bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -153,6 +161,8 @@ Davalı kooperatif vekili cevap dilekçesinde; davanın zamanaşımına uğradı
 
 ## Yargıtay 6. HD 2024/3646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109289100)
+
 Davacı vekili dava dilekçesinde özetle; davalının üyesi olduğu kooperatifin aidatlarını ödememek için istifa ettiğini, istifa ettiği takdirde aldığı konutu geri vermesi gerektiğini, ancak davalının aldığı konutu geri vermediğini ve ödediğini de geri almak istediğini, istifa tarihinden bugüne kadar şimdilik 1.000,00 TL ecrimisilin faizi ile birlikte davalıdan tahsili ile davacı kooperatife verilmesini, davalının ödemiş olduğu aidatların tespitini, bu miktardan genel giderler düşüldükten sonra kalan kısmın davalı adına depo edilmesini, 13 no.lu bağımsız bölümün tapusunun iptali ile müvekkili kooperatif adına tapuya tescilini, davalının taşınmaza vaki müdahalesinin önlenmesini, taşınmazın boş olarak davacıya teslimini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı kooperatife üye olduğu süre boyunca konutun üyelik aidatlarını ve kooperatifin genel giderlerini eksiksiz ve zamanında ödediğini, müvekkilinin istifasından sonra ana sözleşmenin 20. maddesi gereğince istifa tarihi olan 12.10.2015'ten itibaren bu iki yıllık sorumluluk bedeli ödemesini de peşinen yaptığını, müvekkilinin sırf aidat ödememek için istifa ettiği iddiasının mantıklı bir iddia olmamakla birlikte bu gerekçeyle daha sonradan kendisine dava açılmasının haksız ve hukuka aykırı olduğunu, söz konusu bağımsız bölüm için dosyadaki tapu kaydından da anlaşılacağı üzere müvekkilinin davacıdan tapu almadığını, tescil isteminin yersiz olduğunu, bu yüzden dava dilekçesindeki istemin imkansızlık durumda olduğunu savunarak, davanın reddini istemiştir.
@@ -171,6 +181,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Huku
 
 ## Yargıtay 6. HD 2024/964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084812300)
+
 İlk Derece Mahkemesince; kooperatif yönetim kurulu üyelerinin sorumluluğu hukuki nedenine dayalı kooperatif eski ortağı tarafından açılan tazminat isteminde, dava tarihi itibariyle kooperatif ortağı olmayan davacı sorumluluk davası açamayacağından bu yöndeki taleplerinin aktif husumet yokluğu nedeniyle reddine, davacının 2021 yılında istifası nedeniyle sona eren kooperatif ortaklığından kaynaklanan çıkma payı alacağının 2021 yılına ait genel kurulun yapılacağı 2022 yılında değerlendirilmesi mümkün olduğundan erken açılmış bir dava niteliğinde olduğu gerekçesiyle davalı kooperatif yönünden davanın usulden reddine karar verilmiştir.
 
 …
@@ -180,6 +192,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002204800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı kooperatifin üyesi iken 11.12.2017 tarihinde kooperatif üyeliğinden istifa ettiğini, müvekkilinin yaptığı ödemelerin kendisine ödenmediğini ileri sürerek fazlaya ilişkin haklarını saklı tutarak 190.432,33 TL'nin 05.06.2018 tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -203,6 +217,8 @@ Somut olayda, davacının 11.12.2017 tarihinde kooperatif ortaklığından istif
 
 ## Yargıtay 6. HD 2022/5579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846286800)
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin ortağı iken ...'nın yönetim kurulu başkanlığına, ...'nin ise denetim kurulu üyeliğine seçildiğini, dokuz ay boyunca bu görevlerde kaldıklarını, dokuz ayın sonunda anılan görevlerden ve kooperatif ortaklığından istifa ettiklerini, davalının yönetim kurulu başkanlığı ve denetim kurulu üyeliği nedeniyle davacılara ödeme yapmadığı gibi, ortaklıktan istifa nedenine dayalı olarak da ödeme yapmadığını ileri sürerek, davacılara ödenmesi gereken huzur hakkı bedelleri ile çıkma payı alacaklarının temerrüt faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı Kooperatif vekili, davanın reddini istemiştir.
@@ -218,6 +234,8 @@ Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/3167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616704200)
 
 Davacı vekili, müvekkilinin 2001 yılında davalı kooperatife üye olduğunu, daha sonra müvekkilinin kooperatif üyelik şartlarını taşımadığından bahisle ihraç edildiğini ve o tarihe kadar ödemiş olduğu paraların kendisine iade edilmediğini ileri sürerek, 10.573,00 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

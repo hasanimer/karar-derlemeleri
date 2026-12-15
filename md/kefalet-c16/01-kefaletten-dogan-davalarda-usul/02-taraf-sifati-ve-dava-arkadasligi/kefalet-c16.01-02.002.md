@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2007/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887993600)
+
 Davacı vekili, taraf şirketler arasında diğer davalıların müteselsil ve müşterek kefaletiyle Yetkili Satıcılık Sözleşmesi akdedildiğini, 4 adet vade farkı faturasının ödenmediğini, girişilen icra takibine itiraz edildiğini belirterek, itirazın iptaline, takibin devamına, tazminata karar verilmesini talep ve dava etmiş, 03.05.2005 tarihli ıslah dilekçesi ile davayı alacak davacı olarak ıslah ettiklerini, vade farkı faturaları toplam bedeli olan 1.413.24.- YTL.nin her fatura tarihinden işleyecek aylık % 10 temerrüt faizi ile tahsiline karar verilmesini talep etmiştir.
 
 Davalılar vekili, 01.06.2001 tarihli irsaliyeli fatura ile fatura bedellerinin çeşitli malzemeler iade edilerek ödendiğini bildirerek davanın reddi gerektiğini savunmuştur.
@@ -55,6 +57,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Adana BAM 9. HD 2025/1163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153244300)
+
 Davalı tarafa usulüne uygun tebliğ yapılmış olup davalı tarafın belirlenen süre içerisinde herhangi bir cevap vermediği anlaşılmıştır.
 
 …
@@ -76,6 +80,8 @@ davalı müteselsil kefil yönünden ise dava açılmasında hukuki yarar yoklu�
 
 ## Adana BAM 9. HD 2024/2247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107362800)
+
 Davacı vekili dava dilekçesi ile; ... Bankası ... Şubesi ile ..., ... ve ...
 
 …
@@ -87,6 +93,8 @@ Dava, Genel Kredi Sözleşmesi'ne dayalı alacak istemine ilişkindir.
 Kredi sözleşmesinde asıl borçlu olan ...'ın vefat ettiği, mirasçıları olan ...'ın, ...'ın ve ...'ın davaya dahil edildikleri, mirasçılar ...'ın ve ...'ın ....Sulh Hukuk Mahkemesi'nin ... Esas ve ... Karar sayılı ilamı ile mirası ret ettikleri bu sebeple mahkemece bu dahili davalılar yönünden davanın husumetten reddine karar verildiği, aynı kredi sözleşmesine kefil olan davalı ... Ticaret Ltd.Şti yönünden ve kredi kartı sözleşmesine kefil olan davalı ... yönünden davacı tarafından davanın atiye terk edildiği ve mahkemece bu davalılar yönünden dosyanın tefrik edilerek ayrı bir esasa kaydedildiği anlaşılmaktadır.
 
 ## Ankara BAM 21. HD 2024/1470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115789300)
 
 Davalı vekili cevap dilekçesinde özetle; şirket yetkilisi ...'ın ıslak imzalı talimatı üzerine ... Mobilya hesabına kullandırılan kredilerin, yine ...
 
@@ -108,6 +116,8 @@ Ankara 2. Asliye Ticaret Mahkemesi'nin 20/06/2022 tarih ve 2020/258 Esas 2022/45
 
 ## İstanbul BAM 13. HD 2024/1407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072316600)
+
 Şti.'nin asalet borçlarından tahsil edildiği, diğer davalı şirketlerin borçlarından mahsup edilmediği anlaşılmakla istirdat talebinin reddine, davalı ...'nun ise genel kredi sözleşmelerinde kefil olarak yer aldığı ve dava dilekçesi ile talep edilen hususlarda hukuki menfaati etkilenmediğinden kendisine husumet yönetilemeyeceği anlaşıldığından bu davalı yönünden davanın husumet nedeniyle reddine karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir."gerekçesi ile, ''1-Davanın davalı ... yönünden reddine, 2-Davacının menfi tespit talebinin kabulü ile, İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında davalı borçlular ... Limited Şirketi ile ... Limited Şirketi yönünden toplam 3.881.867,22 TL alacaktan tahsili talep edilen ipotek bedeli olan 3.667.500 TL yönünden, davalılar lehine ipotek verilmemiş olduğundan, davalı ... A.Ş.'ye borçlu olmadığının tespitine, 3-Davacının ipoteğin kaldırılması talebinin kabulü ile davalı ... Sanayi ve Ticaret Limited Şirketi'nin kefalet borçları yönünden, İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı ipoteğin paraya çevrilmesi yolu ile takip dosyasına konu edilen; İstanbul ili, Küçükçekmece ilçesi, ...
 Mahallesi, ... ada, ...parsel, ... blok nolu, 27 nolu bağımsız bölüm vasıflı taşınmaza konan 1.017.750 TL bedelli, İstanbul ili, Küçükçekmece ilçesi, ... Mahallesi, ... ada nolu, ... parsel, ... blok, ... nolu bağımsız bölüm vasıflı taşınmaza konan 500.250 TL bedelli, Muğla ili, Bodrum ilçesi, ... Köyü, ... mevkii, ... parsel, ... Blok, ... kat ... nolu bağımsız bölüm vasıflı taşınmaza konan 562.500 TL bedelli, İstanbul ili, Beyoğlu ilçesi, ... mahallesi, ... mevkii, ... ada, ... parsel, 18, 19, 20, 21, 22 ve 31 bağımsız bölüm vasıflı taşınmazlara konan 1.587.000 TL bedelli olmak üzere toplam 3.667.500 TL bedelli ipoteklerin fekkine, 4-Davacının istirdat talebinin reddine,'' karar verilmiş ve karara karşı davacı vekili ve davalılardan ... T.A.Ş. vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -116,6 +126,8 @@ Mahallesi, ... ada, ...parsel, ... blok nolu, 27 nolu bağımsız bölüm vasıf
 HÜKÜM: Yukarıda açıklanan nedenlerle; A-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075250100)
 
 Davalı ... vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, davacıların müvekkiline rücu haklarının bulunmadığını, borcun rehin veren malik tarafından ödendiğini, müvekkili ile rehin veren malik arasında herhangi bir anlaşma bulunmadığını, borcu ödeyen malikin borca kefil olan müvekkiline rücu hakkı bulunmadığını belirterek davanın reddini istemiştir.
 
@@ -139,6 +151,8 @@ Ankara 13. Asliye Ticaret Mahkemesi'nin 17/06/2022 tarih 2021/529 Esas 2022/513 
 
 ## İstanbul BAM 13. HD 2024/141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989641700)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 24/11/2023 tarih ve 2023/1322 D.İş - 2023/1315 Karar sayılı kararı ile: "Mahkememizin 16/11/2023 tarih ve 2023/1322 D. İş Esas, 2023/1315 D.
 
 …
@@ -155,6 +169,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenlerin is
 
 ## Ankara BAM 21. HD 2023/1548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972056600)
+
 Davacı vekili dava dilekçesinde özetle; temlik eden banka ile dava dışı asıl borçlu şirket ile imzalanan genel kredi sözleşmesinde davalıların müşterek ve müteselsil kefil olarak yer aldığı, davalı ...'ın kefalet limitinin 160.000 TL, diğer davalının 110.000 TL olduğunu, dava dışı asıl borçluya kullandırılan kredilerin hesap kat ihtarına rağmen ödenmemesi üzerine alacaklarının tahsili amacıyla davalıların da yer aldığı borçlular aleyhine Ankara 7. İcra Müdürlüğü'nün 2012/15163 (eski esas 2007/6301) sayılı dosyasında başlatılan icra takibine davalıların haksız olarak itiraz ettiklerini ileri sürerek itirazlarının iptali ile % 40'tan az olmamak üzere icra inkar tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -169,6 +185,8 @@ Bilindiği üzere itirazın iptali istemiyle açılan dava dava konusu ilamsız 
 Eş deyişle, eldeki itirazın iptali davasında dava konusu icra takip dosyasındaki 11.04.2008 tarihli temlik sözleşmesinde gayri nakdi kredi alacağını kendi uhdesinde tutan ... alacaklı, davacı sıfatıyla gayri nakdi kredi alacağına vaki itirazın iptalini talep etme hakkına sahiptir. Bu durumda takip konusu mer'i gayri nakdi kredi alacağına davalı müteselsil kefiller tarafından yapılan itirazın iptaline de karar verilmesini isteyen temlik alan Dünya ... AŞ'nin dava tarihinde bu alacak yönünden alacaklı eş deyişle davacı sıfatı bulunmadığından aktif husumet yokluğu sebebiyle davalı kefiller hakkındaki davasının reddine karar verilmesi gerektiği gözetilmeksizin ilk derece mahkemesince işin esasına girilerek yazılı şekilde karar verilmesi doğru görülmemiştir. Bu durumda dava ve takip konusu gayri nakdi kredi alacağı yönünden davacı vekilinin davalı ... hakkındaki istinaf başvurusu ile davalı ... vekilinin istinaf başvurusunun kamu düzenine aykırılık yönünden yapılan incelemede HMK'nın 355. Maddesi gereği kabulü ile ilk derece mahkemesince verilen kararın kaldırılmasına karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2021/1926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714299600)
 
 A.Ş. arasında imzalanan Genel Kredi Sözleşmesi'nde ise müvekkil ...'nin ne borçlu olarak ne de kefil olarak imzası bulunmadığını, müvekkilinin davacıya bir borcu bulunmadığını, davacı tarafın bunu iyi bildiğini, davacının kendi tahsis kararları ve risk teminat ekranları dahi müvekkilinin sorumlu olmadığını teyit etmekte iken, davacı taraf bilgi- belge karmaşası yaratarak, ilgisiz, geçerliliği kalmayan kredi ve kefalet sözleşmelerini dosyaya sunarak Mahkemelerin iş yükünden kaynaklı olarak binlerce sayfadan müteşekkil kredi sözleşmeleri ve eklerinin incelememesinden istifade ederek, mahkemeyi yanılttığı ve Mahkemeden ihtiyati haciz kararı aldığını, müvekkilinin yüzlerce milyonluk malvarlığı üzerine bu dava kapsamında ihtiyati haciz şerhi işlendiğini, mahkemelerin orantılığı da gözetmeden karar verdiklerini, davacı tarafın müvekkili üzerinde kurmak istediği, haksız tahsilat yapmak yönündeki baskıya, ihtiyati haciz kararı vererek böylelikle izin verdiklerini, Borcun dayanağı olan genel kredi sözleşmesinde ve ekinde yer alan aynı tarihli kefalet sözleşmesinde müvekkilinin imzası olmadığı halde, müvekkiline hesap kat ihtarı gönderilmesi, imzaladığı iddia edilen kefalet sözleşmelerinin
 Beyoğlu ... Noterliğinden keşide ettiğimiz 10.07.2020 tarihli, ... yev.
@@ -185,10 +203,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalılardan ...'nin istinaf başv
 
 ## İstanbul BAM 3. HD 2020/579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/584026700)
+
 Böylece ,mahkemenin davalı şirket yönünden , sözleşme gereğince eft'ler, çek ödemeleri ve "nakden " yapılan ödemeler kapsamının 1.120.000,00 TL'nin teminat senedi içinde kalan ödemeler olduğu anlaşılmakla ,bu miktar üzerinden davanın kabulüne karar verilmesinde ,maddi vakıa ve hukuki denetim yönünden usul ve hukuka aykırılık bulunmadığı anlaşılmakla,davalılardan ...'nin stinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.Davalı ... yönünden ise ,bu davalı verilen teminat senedini kefil sıfatı imzalamış olup,iş bu dava doğrudan bu senede dayalı bir alacak talebi ile açılmış bulunmamaktadır.Senedin teminat senedi olduğu açıktır.O halde kambiyo senetlerine özgü sorumluluk sonuçlarının kefile yöneltilmesi mümkün görülmemiştir.Senet yazılı delil başlangıcı niteliğindedir.kambiyo senetlerine özgü tükibe de konu edilmemiştir.Davacı , davalı şirkete verdiği paranın iadesini istemektedir.Bu itibarla ,dava doğrudan bonoya dayalı olarak açılmadığından, kefil olan bu davalıya davada husumet düşmediği anlaşılmakla, davalı ...'in istinaf başvurusunun kabulü ile, ilk derece mahkeme kararı HMK 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında "Davalı
 ... hakkındaki davanın husumetten reddine" dair aşağıda yazılı olduğu şekilde karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 7. HD 2018/1283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479288900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk Derece Mahkemesince ''...Taraflar arasındaki ihtilaf konusu: Muhlis .... ile ....Bankası Yeşilyurt şubesi arasındaki konut finansman kredisi sözleşmesi gereğince konulan ipoteğin, .... ın bankaya olan bütün borçlarını kapsayıp kapsamadığına ilişkin olup, ....konut finansman kredisi kullandıktan sonra taşınmazın davacı 3. Şahsa satmıştır.
 

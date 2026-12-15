@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 9. D. 1992/2494 E., 1993/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17795600)
+
 Yükümlü kooperatif adına, 1986 yılı mart dönemine ilişkin olarak inceleme raporuna istinaden tarh edilen kaçakçılık cezalı katma değer vergisine karşı açılan davayı;
 3065 sayılı Katma Değer Vergisi Kanununun 28/2 maddesinde temel gıda maddeleri ve tarım ürünlerinin tesliminde vergi nisbetinin sıfıra kadar indirilmesinde Bakanlar Kuruluna yetki verildiği, 1986/11217 sayılı Bakanlar Kurulu kararıyla zeytinin vergi nisbetinin, temel gıda maddesi sayılarak sıfıra indirildiği, anılan yasanın 29.maddesinde, mükelleflerin, yaptıkları vergiye tabi işlemleri üzerinden hesaplanan katma değer vergisinden bu kanunda aksine hüküm bulunmadıkça faaliyetlerine ilişkin hangi vergilerin indirilebileceğinin sayıldığı, aynı maddenin 2.bendinde, bir vergilendirme döneminde indirilecek katma değer vergisi toplamının, mükellefin vergiye tabi işlemleri dolayısıyla hesaplanan ödenecek katma değer vergisi toplamından fazla olması halinde aradaki farkın sonraki dönemlere devredilip, iade edilmeyeceği, şu kadar ki 28.madde hükmü uyarınca Bakanlar Kurulu tarafından vergi nisbeti indirilen sadece temel gıda maddeleri ile ilgili olup indirilemeyen verginin iade edileceğinin hükme bağlandığı, olayda yükümlü kooperatifin anılan yasa hükümlerine uygun olarak, zirai ilaç satışları nedeniyle tahsil ettiği vergiden, zeytin için ödenen katma değer vergisini indirdiği hususunun
 tartışmasız olduğu, bu durumda vergi oranı indirilen temel gıda maddelerine ait verginin, indirim konusu yapılacağı, indirimden sonra artan verginin yükümlüler tarafından talep edilmesi halinde iade edileceği, yükümlü kooperatifin 1985/Şubat-1986/Şubat olmak üzere 14 aylık dönem için …
@@ -66,6 +68,8 @@ Açıklanan nedenlerle sonucu itibariyle yerinde görülen ... Vergi Mahkemesini
 
 ## Danıştay 9. D. 1988/2378 E., 1989/2853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18065600)
+
 Bu durumda, 1986 genel beyan döneminde Emlak Vergisi beyannamesi verilmediği ihtilafsız olan taşınmazın vergi değeri, yukarıda bahsedilen kanun hükümleri gereğince kesinleşen asgari metrekare birim değerine göre hesaplanan değer olacağından ve taşınmazı satın alan kooperatifin 30.11.1987 tarihinde verdiği beyannamede sözkonusu taşınmazın asgari değerinin …
 
 …
@@ -80,6 +84,8 @@ Açıklanan nedenlerle temyiz isteminin kısmen kabulü ile Vergi Mahkemesi kara
 
 ## Danıştay 3. D. 1986/698 E., 1986/2319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18118600)
+
 ORTAKLARINA KONUT YAPMAK AMACIYLA KURULAN KOOPERATİFİN 1956 YILINDA SATIN ALDIĞI ARSANIN, İMAR PLANI UYGULAMALARI SONUCU AMACIN GERÇEKLEŞMESİNE OLANAK VERMEYECEK BİR DURUMA GELMESİ NEDENİYLE 1983 YILINDA SATIŞININ ZORUNLU BİR İŞLEM OLDUĞU VE BU SATIŞIN MÜNHASIRAN ÜÇÜNCÜ ŞAHISLARA YAPILMIŞ BULUNMASI BU İŞLEMİN ORTAK DIŞI İŞLEM OLARAK NİTELENDİRİLMESİ İÇİN YETERLİ BULUNMADIĞI CİHETLE KOOPERATİFİN ARSA SATIŞINDAN ELDE ETTİĞİ KAZANCININ KURUMLAR VERGİSİNDEN MUAF OLACAĞI HK.
 
 Ortaklarına konut yapmak amacıyla kurulan kooperatifin bu amaç için 1956 yılında satın aldığı arsayı, 1983 yılında satması sebebiyle elde ettiği ticari kazancı ihtirazi kayıtla verdiği beyanname ile beyan etmesi üzerine salınan kurumlar vergisinin kaldırılması istemiyle açılan davanın; olayda 5422 sayılı Kurumlar Vergisi Kanununun 7.maddesinin 16.bendinde öngörülen koşullardan birisi olan münhasıran ortaklarla iş görülmesi koşulunun ihlal edildiği gerekçesiylereddine ilişkin Vergi Mahkemesi kararı temyiz istemine konu edilmiş bulunmaktadır.
@@ -90,6 +96,8 @@ Yukarıda sözü edilen 5422 sayılı Kurumlar Vergisi Kanununun 7.maddesin de h
 Açıklanan sebeple, 5422 sayılı Kurumlar Vergisi Kanununun 7.maddesinin 14.bendinde sözü edilen "münhasıran ortaklarla iş görülme" şartını ihlal etmeyen kooperatif adına 1983 yılındaki arsa satışı sebebiyle elde ettiği ticari kazanç tutarı üzerinden ihtirazı kayıtla verdiği beyannameye istinaden kurumlar vergisi salınmasında isabet görülmediği cihetle temyiz isteminin kabulü ile aksine verilen Vergi Mahkemesi kararının bozulmasına karar verildi.
 
 ## Yargıtay 3. HD 2024/3756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117350900)
 
 Davacı vekili; davacının 21.11.2008 tarihinde davalının kooperatif hissesini devraldığını ve satış bedelini ödediğini, 31.11.2008 tarihli ibraname tutanağıyla 2009 yılı Haziran ayına kadar yapılacak genel kurul toplantısına kadar ödenmesi gereken ödenti ve aidatlar ile varsa önceki döneme ait aidat ve diğer borçların davalı tarafından karşılanacağının kararlaştırıldığını, kooperatif genel kurulu tarafından 09.3.2009 tarihli ve 2009/33 sayılı yazı ile 20.000,00 TL'lik aidat borcunun ödenmesinin talep edildiğini, söz konusu aidat borcunu ödeme yükümlülüğünün yerine getirilmemesi nedeniyle davacı tarafından bankadan 20.000,00 TL çekilerek bu borcun kooperatife ödediğini, bankaya 29.125,50 TL ödeme borcu altına girdiğini ileri sürerek; öncelikle 29.125,50 TL' nin davalıdan istirdatına, olmazsa ödediği 20.000,00 TL'nin temerrüt tarihi olan 16.04.2009 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -112,6 +120,8 @@ Hal böyle olunca Mahkemece kooperatif kayıtları üzerinde bilirkişi marifeti
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 439 uncu maddesi gereğince ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061014000)
 
 Davacı; davalı kooperatif ile aralarında imzaladıkları 25.11.2016 tarihli vekalet sözleşmesi kapsamında, davalının vekili olarak 06.12.2016 tarihinde dava dışı idare aleyhine Küçükçekmece 5. Asliye Hukuk Mahkemesinin 2016/647 E. sayılı dosyasıyla kamulaştırmasız el atmadan kaynaklanan tazminat davası açtığını, yargılama devam ederken 28.02.2018 tarihinde davalı kooperatiften, 02.03.2018 tarihli duruşmaya katılmaması ve mazeret de sunmaması yönünde yazılı talimat aldığını ve bu talimatın gereğini yerine getirdiğini, daha sonra davalı tarafından Bakırköy 51.
 
@@ -139,6 +149,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2023/3275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005781000)
+
 Davacı vekili; davalının 20.08.2020 tarihinde davacı tarafından düzenlenen ... ...
 
 …
@@ -154,6 +166,8 @@ Davalı tarafından imzalanan 20.08.2020 tarihli ''... Küçük Sanayi Sitesi Ko
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2022/3980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774912600)
 
 Davacı; davalı şirket ve dava dışı ... ile 08/01/2007 tarihli adi ortaklık sözleşmesi yaptıklarını, diğer davalının davalı şirketin kefili olduğunu, davalı ... şirketin icra dosyalarındaki alacaklarını ortaklığa sermaye olarak sunduğunu, kendisinin satın alınacak taşınmazın ihale bedeli ile davalı ... şirketin alacağı arasındaki farkın ödenmesini taahhüt ettiğini, satış ilan masrafını, damga vergisini, tellallık ücretini ödediğini, davalı ...'e 80.000 TL, davalı şirket vekiline 120.000 TL ödediğini, bu şekilde 200.000 TL’nin temlik alındığını, adi ortaklık sözleşmesinin bozulduğunu, kendisine ödeme yapılmadığını ileri sürerek; şimdilik 232.368,50 TL‘nin 04/04/2007 tarihinden itibaren avans faizi ile davalılardan müteselsilen tahsilini talep etmiştir.
 
@@ -171,6 +185,8 @@ Mal Müdürlüğünün yaklaşık 40.000 TL borcu, taşınmazın satın alınmas
 SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının tüm, davalılar ... ve davalı ... ... Ticaret ... Şirketinin diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince davalılar ... ve ... ... Ticaret ... Şirketi yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2021/1676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656105100)
 
 Davacı- karşı davalının diğer temyiz itirazlarına gelince ; Mahkemece her ne kadar KDV oranının bozma kapsamı dışında kalarak kesinleştiği gerekçesi ile bozmadan önce belirlenen %18 KDV oranı üzerinden hesaplama yapılmış ise de; Dairemiz bozma ilamında götürü ve birim fiyatlı sözleşmeler bakımından hesaplama yapılması gerektiği belirtilerek karar bozulmuş olup, hesaplamanın içinde KDV de bulunacağından KDV oranının kesinleştiği düşünülemez. Bu bakımdan mahkeme gerekçesi hatalı olmuştur. Bu durumda davacı-k.davalı kooperatif, Gelir İdaresi Başkanlığı ... Vergi Dairesi Başkanlığı’na dilekçe ile başvurarak, KDV'den muafiyet durumunu sormuştur. Bu dilekçe üzerine, TC. Gelir İdaresi Başkanlığı ... Vergi Dairesi Başkanlığı Mükelllef Hizmetleri KDV ve Diğer Vergiler Grup Müdürlüğü 17.04.2009 tarihli yazısı ile:
 
@@ -198,6 +214,8 @@ Davalı-karşı davacının diğer temyiz itirazlarına gelince ;Mahkemece 30/05
 
 ## Yargıtay 15. HD 2021/1198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658693600)
+
 Dava, eser sözleşmesinden kaynaklanan alacak ve kar kaybının tahsili istemine ilişkindir.
 
 …
@@ -213,6 +231,8 @@ Yukarıda açıklanan nedenlerle davalı kooperatif hakkında açılan davanın 
 
 ## Yargıtay 15. HD 2019/602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479402300)
+
 Dava, davacı kooperatif tarafından yaptırılan 874 adet bağımsız bölümün cins değişikliğinin yapılmasına yönelik eser sözleşmesinden kaynaklanamakta olup fazladan yapılan ödemenin istirdadı istemine ilişkindir.
 
 …
@@ -222,6 +242,8 @@ Bu durumda mahkemece konusunda uzman teknik bilirkişiden dosyadaki mevcut delil
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüyle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/1558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229455600)
 
 Davacılar vekili asıl ve birleştirilen davada, müvekkillerinden ...'ye ait aracın müvekkillerinin desteği ....'nün kullanmakta iken davalıların tamamen kusurlu davranışları sonucu gerçekleşen kazada desteğin öldüğünü ve aracın pert olduğunu ve bu olay nedeniyle müvekkili ...'nün aracı kullanamamasından dolayı kazanç kaybına uğradığını ve araç üzerinde yük bulunduğu için yükün de zarara uğradığını, annesi ...'nün de destekten yoksun kaldığını açıklayıp müvekkili ... için 4.000,00 TL gelir kaybı, 5.000,00 TL emtea zararı ile 15.000,00 TL manevi tazminat, müvekkili ... için 8.780,00 TL maddi, 20.000,00 TL manevi tazminat, desteğin kardeşleri için 15.000,00'er TL manevi tazminatın tahsiline karar verilmesini talep etmiştir.
 
@@ -242,6 +264,8 @@ Sonuç: Yukarıda 1 nolu bentte açıklanan nedenlerle davalılar ....ve ... vek
 
 ## Yargıtay 15. HD 2012/4543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766384900)
+
 20.03.1995 günlü ilk sözleşmede; iş sahibi kooperatife ait inşaatın yıllara sari olarak ve bayındırlık birim fiyatlarına %15 zam eklenmek suretiyle yapılacağı (2 md.), işin 1. keşif bedelinin 82.050,00 TL olup ayrıca KDV ödenmeyeceği (5 md.), işin süresinin yer tesliminden itibaren 50 ay olduğu (6.md.), imalât ve ihzarat tespiti, kesinti işlemleri ve hesap esaslarının Bayındırlık ve İskan Bakanlığı Genel ve Teknik Şartnameleri'ndeki usul ve kurallara göre yapılacağı (12.md.), ödemelerin düzenlenecek hakedişlerle yapılacağı, ödemelerin geçici ve avans niteliğinde olup müktesep hak teşkil etmeyeceği (md.16), geçici kabulün yapılmasından sonra kesin hakediş raporunun tanzim edileceği, kooperatif yönetimince onaylandıktan sonra kesinleşeceği (md.19), %40 oranına kadar iş artışı ya da eksilişi yapılabileceği (md.22), yeni fiyat yapımında Bayındırlık ve İskan Bakanlığı Genel ve Teknik Şartnameleri'ndeki usul ve esasların uygulanacağı (md.24), inşaatın geçici ve kesin kabuller yapılmak suretiyle teslim alınacağı (md.29), …
 
 …
@@ -249,6 +273,8 @@ Sonuç: Yukarıda 1 nolu bentte açıklanan nedenlerle davalılar ....ve ... vek
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, 2. bentte yazılı nedenlerle kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475442100)
 
 Dava, eser sözleşmesinden kaynaklanmış olup, ödenmeyen hakediş bedeli alacakları, haksız fesih nedeniyle kâr kaybı, cezai şart ve iade edilmeyen ihzarat bedeli alacaklarının tahsili istemine ilişkindir.
 
@@ -262,6 +288,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının diğer temyiz iti
 
 ## Yargıtay 13. HD 2011/1368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751671700)
+
 Belediye Başkanlığı'na ait...ilçesi, ...Mahallesi, 26L-III pafta, 28411 ada, 1 parsel numaralı, 15.027 m2 miktarındaki arsa nitelikli taşınmazın 2886 sayılı İhale Kanunu ve şartnamesi dahilinde kapalı teklif ve arttırma usulüyle 13.03.2007 tarihinde 3.510.000,00.TL bedel ile davacı S.S.A.Şehir Yapı Kooperatifi adına satış ihalesi yapılmış, bu işleme ait sözleşme de 10.04.2007 tarihinde imzalanmıştır. 3065 sayılı Katma Değer Vergisi Kanunu'nun 17.maddesinin (r) bendi gereğince 5615 sayılı Gelir Vergisi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 13.maddesi değiştirilmiş olup, bu madde gereğince kurumların aktifinde veya belediyeler ile il özel idarelerinin mülkiyetinde en az iki tam yıl süreyle bulunan iştirak hisseleri ile gayrimenkullerin satışı suretiyle gerçekleşen devir ve teslimlerle bankalara borçlu olanların ve kefillerinin borçlarına karşılık gayrimenkul ve iştirak hisselerinin bankalara devir ve teslimleri KDV'den istisna tutulmuştur. Bu değişiklik yayımlandığı tarih olan 04.04.2007 tarihinde yürürlüğe girmiş olup, taraflar arasındaki ihale sözleşmesi 10.04.2007 tarihinde imzalanmıştır.
 Türk Medeni Kanunu' nun hükümleri gereğince mülkiyetin tapu sicilinde tescil ile alıcıya geçmesi genel kural olup, KDV Kanununda yapılan 04.04.2007 tarihinde yürürlüğe giren değişiklik ihale sözleşmesinin yapıldığı tarih olan 10.04.2007 tarihinden önce olduğu için bu durumda son yapılan kanun değişikliği doğrultusunda davacı kooperatifin KDV'den sorumlu olmaması gerektiği" gerekçesi ile davanın kabulüne ve 631.800.00.TL' nın 10.03.2008 ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş, hüküm, davalı ile ihbar olunan ... tarafından temyiz edilmiştir.
 
@@ -270,6 +298,8 @@ Türk Medeni Kanunu' nun hükümleri gereğince mülkiyetin tapu sicilinde tesci
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle ihbar olunan Vergi Dairesi Başkanlığının temyiz dilekçesinin reddine, 2. bentte açıklanan nedenlerle davalının yerinde olmayan bütün temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2011/1334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763170000)
 
 Davacı yüklenici dava dilekçesinde davalı kooperatife ait sitenin dış cephesinin taş kaplama işini yaptığını, sözleşmede iş bedelinin 46.200,00 TL+KDV olarak kararlaştırıldığını, davalının KDV alacağını ödemediğini, bu alacağa yönelik yapılan takibe de itiraz edildiğini ileri sürerek itirazın iptâline karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/6545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714433700)
+
 Davacılar vekili, dava dışı ... Gıda Nakliyat Tarım Kuy San Tic Ltd Şti ile davalı banka arasında akdedilen 05/05/2004 tarihli kredi sözleşmesine 80.000.-TL lik araç kredisi nedeniyle davacıların kefil olduklarını, krediye konu olan aracın davalı banka tarafından cebri icra yoluyla satılarak borcun bir kısmının bu şekilde tahsil edildiğini, kalan kısmının da asıl borçlu tarafından ödenerek kapatıldığını, asıl borçlunun kullanmış olduğu diğer krediler sebebiyle davacılar hakkında icra takibi yapıldığını ileri sürerek, icra dosyasına konu olan 119.300,88 TL yönünden davacıların borçlu olmadıklarının tespitine ve en az % 40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davalı banka ile dava dışı ... Şirketi arasında imzalanan 05/05/2004 tarihli genel kredi sözleşmesine davacıların müşterek borçlu ve müteselsil kefil olduklarını, hesabın 12/09/2007 tarihinde kesildiğini, 87.728,28 TL borç bakiyesinin tespit edildiğini, davacıların yapılan icra takibine haksız şekilde itiraz ettiklerini, icra mahkemesi tarafından itirazın kaldırılmasına karar verildiğini ve kararın Yargıtay tarafından onandığını, davacıların asıl borçlunun kredi genel sözleşmesi kapsamındaki tüm borçlarından sorumlu olduklarını savunarak, davanın reddine karar verilmesini talep etmiştir.
@@ -35,6 +37,8 @@ Ancak toplanan kanıtlar çerçevesinde, davacıların kefalet borcu bulunan 05.
 SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin kabulü ile hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/5625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696029800)
 
 Davacı vekili, müvekkili aleyhine takibe konulmuş olan 71.500,00 TL bedelli bononun teminat senedi olduğunu, davalının aralarında çıkan tartışma neticesinde kollukta alınan beyanında senedin teminat senedi olduğunu ikrar ettiğini, bedelsiz olan bono nedeni ile davalıya borçlu olmadığını ileri sürerek, müvekkilinin bono nedeni ile davalıya borçlu olmadığının tespitini ve davalının % 20'den aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesini talep etmiştir.
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile
 
 ## Yargıtay 11. HD 2021/2544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659763600)
+
 Davacı vekili, keşidecisi davalı şirket olan 30.04.2013 ödeme tarihli ve 71.430.00 TL bedelli bononun bonoda avalist olan davacı tarafından ödendiğini, ödenen bedelin davalı şirketten talep edilmesine rağmen bir sonuç alınamadığı için başlattığı icra takibinin davalının itirazı üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamın ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının sunduğu banka dekontunda ödemenin davacı tarafından yapıldığı yönündeki yazı ve imzanın davalıya değil davacının kendisine ait olduğunu, dava konusu senedin davacı değil davalı tarafından ödendiğini ve senet aslının davalıda bulunduğunu, senedin borçluya verilmesinin borcun sona erdiğini gösterdiğini, senet aslının davalı olmasının da senedin davalı tarafından ödendiğini gösterdiğini, davacının iddiasını yazılı delille kanıtlaması gerektiğini savunarak davanın reddi ile davalı lehine kötü niyet tazminatına karar verilmesini istemiştir.
@@ -77,6 +83,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 12. HD 2020/6509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593345100)
+
 Buna göre 678 sayılı KHK'nin, 679 sayılı KHK'nin 6. fıkrası ve 694 sayılı KHK'nin 195. maddesi ile değişik 37. maddesi gereğince öncelikle şirket lehine kefil olan ve şahsi mal varlığı değerlerine kayyım atanmamış ortak, yönetici veya üçüncü gerçek veya tüzel kişilerin mal varlığına müracaat edilmesi gerekir.
 
 Kaldı ki 678 sayılı KHK'nın 37. maddesi uyarınca şirket ortakları, yöneticiler ya da bunlarla bağlantılı üçüncü gerçek veya tüzel kişilerin şirket borçlarından sorumlu tutulmaları için bu sıfatlar tek başına yeterli olmayıp, şirket lehine kefil olmaları şarttır ve dosya kapsamına göre de TTK. Hükümleri uyarınca kefalet şartı gerçekleşmiştir. Dolayısıyla 678 sayılı KHK'nın 37.maddesi kapsamında şikayetin kabulü ile borçlu şirketin malvarlığına uygulanan hacizlerin kaldırılması gerekir.
@@ -86,6 +94,8 @@ Kaldı ki 678 sayılı KHK'nın 37. maddesi uyarınca şirket ortakları, yönet
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi'nin 22.10.2019 tarih ve 2019/724 - 2042 K. sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 11. HD 2020/5309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632430000)
 
 Davalı vekili, davalının kredi sözleşmesindeki kefalet limiti ile sınırlı olmak üzere kredi borcundan sorumlu olduğunu, bu borcun da ödendiğini, davacının iddia ettiği alacağın davalının imzaladığı kredi sözleşmesinden sonra tesis edildiğini, banka tarafından davalıya gönderilen kat ihtarına karşı cevabi ihtarname gönderildiğini, bankanın bildirdiği borç miktarının kesinleşmediğini ileri sürerek davanın reddini istemiştir.
 
@@ -99,6 +109,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/4220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625386900)
+
 Davalı vekili, davacının, eniştesinin kurduğu şirkete yapacakları yatırım ile FOREX piyasasında para kazanacaklarını söylediği bunun üzerine davalının çeşitli bankalardan kredi çekerek ilk etapta 250.000,00 TL’yi vererek karşılığında dava konusu senedi aldığını, ancak daha sonra dolandırıldığını anladığını, senede dayalı olarak başlattığı takipten sonra imzalanan protokolün tarafların gerçek iradelerini yansıtmadığını, gabin halinin mevcut olduğunu ve protokol hükümleri yerine getirilmediğinden protokolün geçersiz olduğunu savunarak davanın reddini istemiştir.
 
 İlk derece mahkemesince yapılan yargılama sonunda, taraflar arasında şekli şartları itibariyle geçerli yazılı bir ibra protokolü olduğu, davalı tarafın ibra protokolünün geçersiz olduğuna ilişkin yazılı bir delil sunamadığı, protokolde kararlaştırılan borcun tamamının ödenmemesi nedeniyle protokolün geçersiz olacağı iddiasının gerek protokolde borcun protokol tarihi itibariyle ödendiği kaydına yer verildiği gerekse HMK'nın 201. maddesi düzenlemesi karşısında kabul görmediği, davalının şirket sahibi olduğu, taraflar arasında imzalanan ibra protokolünde davalının öğretmen olan davacıya nazaran daha basiretli davranması gerektiği, zira davalının davacıya göre para ilişkisinden kaynaklanan konularda daha bilgili ve deneyimli olmasının hayatın olağan akışına uygun düşeceği kanaati ile davalının gabin iddiası dikkate alınmadığı, kötüniyet tazminatının şartlarının oluşmadığı gerekçesiyle davanın reddine karar verilmiş, hükme karşı taraf vekillerince istinafa başvurulmuştur.
@@ -108,6 +120,8 @@ Bölge adliye mahkemesince, davacının kefili olduğu senet yönünden yapılan
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2020/4041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624378000)
 
 Davacı vekili, müvekkilinin dava dışı ...'ya davalı Esnaf Sanatkarlar Kredi ve Kefalet Kooperatifinden kullanmış olduğu krediye kefil olduğunu, ancak mezkur kişinin kredi borcunu ödememesi üzerine kooperatif tarafından müvekkil aleyhine icra takiplerine geçildiğini, davacının kefaletinin yasal unsurları bulunmadığından geçersiz olduğunu ileri sürerek davacı yönünden icra takiplerinde borçlu bulunmadığının hükmen tespitine, takiplerin davacı yönünden iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -125,6 +139,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin (1) numaralı bentte
 
 ## Yargıtay 13. HD 2020/3063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582339300)
+
 Davalılar, cevap dilekçesi sunmamıştır. Davalı ... vekili duruşmalara katılmıştır.
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -137,6 +153,8 @@ Bu durumda mahkemece, adı geçen davalının sözleşmelerdeki ve dosyaya eklen
 SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, yukarıda (2) no’lu bentte açıklanan nedenlerle temyiz olunan kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588688700)
 
 Davacı vekili, davalı banka ile davacı ve dava dışı ... Halı Kilim Ltd.
 
@@ -153,6 +171,8 @@ SONUÇ: Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeple
 
 ## Yargıtay 19. HD 2020/720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587910700)
+
 Davacı vekili, davacı banka ile davalı şirket arasında genel nakdi ve gayrinakdi kredi sözleşmesi, business card üyelik sözleşmesi imzalandığını, davalı ...’ün sözleşmeleri müteselsil kefil olarak imzaladığını, genel nakdi ve gayrinakdi kredi sözleşmesinin 10/5 maddesi ile business card üyelik sözleşmesinin 14. maddesinde faiz oranlarının belirlendiğini, davalıların sözleşme gereklerini yerine getirmemesi nedeniyle noterlik kanalı ile borcun ödenmesinin ihtar edildiğini, buna rağmen borcun ödenmediğini, davalıların takibe itiraz ettiğini iddia ederek, itirazın iptaline, takibin devamına ve icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı ... San. ve Tic.
@@ -168,6 +188,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2020/72 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581308400)
+
 Davalı ... vekili, takibe ve davaya dayanak kredi sözleşmesi altındaki imzanın davalının eli ürünü olmadığını ve davalının kredi sözleşmesinde kefaletinde 6098 sayılı Türk Borçlar Kanunu'nun 584. maddesi gereğince eşi olan ...'ın rızası bulunmadığından kefaletin geçersiz olduğunu beyanla davanın reddini savunmuştur.
 
 …
@@ -181,6 +203,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/9822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583375700)
+
 Dava konusu tasarrufların 30.09.2010 tarihinde yapıldığı, davalı borçlu ... Unlu Mamulleri Süt Ür. Zeytincilik Fa. Tar. Ür. İlaçları Gübre Yem Akaryakıt İth. İhr.Tic. Ltd. Şti’nin kredi genel sözleşmesinde tasarruf tarihinden sonra 27.05.2011 de kefil olarak imzasının bulunduğunun anlaşılmasına göre Mahkemece davalı ... Unlu Mamulleri Süt Ür. Zeytincilik Fa. Tar. Ür. İlaçları Gübre Yem Akaryakıt İth. İhr.Tic. Ltd. Şti yönünden dava şartı yokluğundan davanın reddine karar verilmesi gerekirken yazılı olduğu şekilde reddine karar verilmesi de doğru görülmemiştir.
 
 …
@@ -188,6 +212,8 @@ Dava konusu tasarrufların 30.09.2010 tarihinde yapıldığı, davalı borçlu .
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/5518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571981000)
 
 Davacı vekili, davalılardan ... Enerji İnşaat İletişim Tic. A.Ş. ile imzalanan 02/07/2012 ve 27/12/2011 tarihli genel kredi sözleşmelerine diğer davalıların kefil olduğunu, kullandırılan kredi borcunun ödenmesi ve teminat mektupları bedeli ile çek garanti bedellerinin bankaya depo edilmesine yönelik ihtarnamelere rağmen davalılarca herhangi bir ödeme yapılmaması üzerine başlattığı icra takibinin davalıların itirazı üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamına ve %20'den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

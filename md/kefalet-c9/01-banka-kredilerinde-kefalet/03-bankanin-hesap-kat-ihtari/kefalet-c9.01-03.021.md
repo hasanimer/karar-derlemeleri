@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2024/1712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062910600)
+
 Davacı vekili dava dilekçesinde özetle; davalı borçlu ile müvekkili banka arasında imzalanan kredi genel sözleşmesinin 13. Maddesinde " banka her türlü alacağı için ihtiyati haciz veya ihtiyati tedbir kararı alıp uygulayabilir." hükmü mevcut olup, ihtiyati haciz kararı alınması hususunu borçluların kabul ettiğini, davalı şirketin konkordato talebinde bulunduğunu, talebinin reddedildiğini, aktif olarak faaliyetlerine devam etmese de adına kayıtlı mal varlığı bulunmakta ve alacaklıları tarafından icra kanalı ile satışların gerçekleştiğini, müvekkili bankanın alacağının korunması ve an azından hacizde sıraya girebilmesi adına İİK 257. Maddesi gereğince borçlunun her türlü taşınır, taşınmaz malları ile üçüncü şahıslardaki hak ve alacaklarının ihtiyaten haczine karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 19/07/2024 tari
 Dairemizin kaldırma ilamı uyarınca düzenlenen....... havale tarihli ek raporda salt . .. yönünden davacı tarafından ibraz olunan belgeler kapsamında yapılan inceleme sonucunda, ..sayfalık kredi kartı harcamaları ekstresine göre davalı asıl borçlu şirkete ait .. nolu numaralı kredi kart kredi hesabına göre en son kanuni takip hesabına aktarılan meblağın .... TL olduğu, davacının ise kat ihtarıyla ..TL talep ettiği dolayısıyla da ...... TL fazladan talep ettiği anlaşılmakla, mahkemece alacak kalemleri toplamı olarak totalde ..... TL bedel yönünden itirazın iptaline karar vermek gerekirken, sehven .. TL'ye hükmedildiği anlaşılmakla hükmü bu yönden de kaldırılması gerekmiş; ancak bahsi geçen hukuki yanlışlıklar yeniden yargılamayı gerektirmediğinden, davacı vekilinin bu yöndeki istinaf başvurusunun kabulü ile HMK'nın 353/1-b.(2) bendi kapsamında hükmün düzeltilerek esas hakkında yeniden hüküm verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2024/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087654500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 22/12/2021 tarih ve 2021/127 Esas - 2021/930 Karar sayılı kararında;"Dava, itirazın iptali istemine ilişkindir.Davacı yanca, davalı şirket ile akdolunan genel kredi sözleşmesi, kullandırılan krediye ilişkin ödeme planları, hesap dökümü ve keşide edilen ihtarname ibraz olunmuş; dava konusu ... ve ... sayılı takip dosyaları getirtilmiştir.
 
@@ -76,6 +80,8 @@ Somut olayda, taraflar arasındaki genel kredi sözleşmesi ve buna ilişkin hes
 
 ## İstanbul BAM 13. HD 2024/1626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081739000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 04/07/2024 tarih ve 2023/711 Esas sayılı kararında;"Tüm dosya ve deliller birlikte değerlendirildiğinde talep, ihtiyati haciz kararına karşı itiraz istemine ilişkindir.
 
 …
@@ -108,6 +114,8 @@ Bu itibarla davaya konu kredi borçlarına yönelik düzenlenen kat ihtarnamesi 
 
 ## Kayseri BAM 6. HD 2024/1526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045614200)
+
 Davacı davalıların itirazının haksız olduğunu ileri sürerek 2.034.862,92 TL üzerinden eldeki davayı açmıştır.Davalılar cevap dilekçelerinde; Beyoğlu 48. Noterliği'nin ... tarih ve ... yevmiye nolu hesap kat ihtarı usulüne uygun bir şekilde tebliğ edilmediğini temerrüte düşmelerinin söz konusu olmadığını, davacı bankanın kredi sözleşmesinden kaynaklanan alacağı için asıl borçlu ... 'a başvurmadan, herhangi bir ihtar göndermeden, hukuki yolla takip etmeden, doğrudan doğruya kefil durumunda bulunan ... ve ... hakkında takip başlatmasının yasaya aykırılık teşkil ettiğini belirterek davanın reddini talep etmiştir.Mahkemece yapılan yargılama sonucu Davanın KISMEN KABULÜ ile, Kayseri Banka Alacakları İcra Dairesi'nin ...
 
 …
@@ -119,6 +127,8 @@ Yargıtay içtihatları doğrultusunda hesap kat tarihinden temerrüt tarihi ola
 Kredi faiz oranlarından en yine borç miktarı hesaplanırken, cari kredi faiz oranının (akdi faiz) tacir olan taraflar arasında imzalanan sözleşme uyarınca yıllık % 14.40 oranı olarak, temerrüt faizininde akdi faiz oranının temerrüt faiz oranın %30 ilavesi ile bulunulacak oranda temerrüt %100 fazlasının geçilemeyeceği hükmü dikkate alınarak % 18,72 oranı üzerinden hesaplama yapılması gerekmektedir.Bilirkişi tarafından cari kredi faiz oranının (akdi faiz) tacir olan taraflar arasında imzalanan sözleşme uyarınca yıllık % 14.40 oranı olarak, temerrüt faizininde akdi faiz oranının temerrüt faiz oranın %30 ilavesi ile bulunulacak oranda temerrüt %100 fazlasının geçilemeyeceği hükmü dikkate alınarak % 18,72 oranı üzerinden hesaplama yapıldığı görülmüştür.Mahkemece hükme esas alınan raporda davalıların 27.12.2020 tarihinde temerrüde düştükleri kabul edilmiş olup asıl alacak miktarı ve temerrüd faizi bu tarih esas alınarak hesaplanmıştır. Bu hususta davalıların herhangi bir istinaf talebi olmadığından hüküm bu yönden düzeltilmemiştir.
 
 ## Ankara BAM 21. HD 2024/1520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116851400)
 
 Davacı vekili dava dilekçesinde özetle; davacı banka tarafından dava dışı asıl borçlu ... Mak. Beton Sant.
 
@@ -144,6 +154,8 @@ Noterliği’nin 21/09/2018 tarih ve 29170 yevmiye nolu hesap kat ihtarnamesinin
 Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075795500)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan takibe davalı asıl borçlu ve müteselsil kefil tarafından yapılan itirazın iptali istemine ilişkindir.
 

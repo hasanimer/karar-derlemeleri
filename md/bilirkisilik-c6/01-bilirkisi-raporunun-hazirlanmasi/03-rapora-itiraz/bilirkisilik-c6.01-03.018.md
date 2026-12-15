@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/1945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088739100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davalı şirket yetkilisi ...'nın davacı şirket bünyesinde 23/06/2014-24/09/2019 tarihleri arasında belirsiz süreli iş sözleşmesiyle teknik servis şefi olarak çalıştığı, işten ayrılış bildirgesine göre davalı şirket yetkilisi ...'nın iş akdinin davacı iş veren tarafından haklı sebep bildirilmeden feshedildiği, hali hazırda davalı şirket ile arasında herhangi bir ilişki bulunmayan davalı şirketin eski çalışanı olan tanığın, davalı şirket yetkilisinin çalışanlarına davacı şirket müşterilerinin kabul edilmeyeceğini söylediğini, davalı şirketin araç üretimi yapmadığını, bilirkişi raporuna göre servis ve tamir hizmetinin mesleki bilgi, beceri ve tecrübe kapsamında verilebilecek hizmetler olduğu ve bu itibarla ticari sır kapsamında değerlendirilemeyeceği, ayrıca tarafların ticari defterleri ve müşteri portföyleri üzerinde yapılan inceleme neticesinde, davalı şirketin hacmi ve müşteri/tedarikçi sayısı dikkate alındığında haksız rekabet oluşturan fiilin varlığı hakkında kesin bir kanaate varmanın mümkün olmadığının belirlendiği gerekçesiyle davacının iddialarını ispatlayamadığı,
 kaldı ki davacı şirket ile davalı şirket yetkilisi arasındaki iş sözleşmesinin herhangi bir haklı sebep olmaksızın, davalı şirket yetkilisinin tüm yasal hakları ödenmek suretiyle davacı şirket tarafından feshedilmesi sebebiyle haksız rekabete ilişkin yasal koşulların oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -38,6 +40,8 @@ Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; İDM tarafından; d
 
 ## İstanbul BAM 8. HD 2024/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090473000)
+
 İlk derece mahkemesince; dosya kapsamına alınan bilirkişi heyet raporu ile, kazanın meydana gelmesinde, davalı sürücü ...'in tamamen kusurlu olduğu, davacı tarafça müteveffa ...'nun destek olduğu hak sahibine yaptığı ödemenin yerinde olduğu, kazada kömürlüğü hasar gören ...'e yapılan ödemenin de kadr-i maruf olduğunun belirlendiği, davacının, davalılara rücu hakkı bulunduğu, alacağın likit olmaması sebebiyle icra inkar tazminatı talebinin reddi gerektiği kanaati ile; "1-Davanın KABULÜ İLE; 2-Davalı borçlunun.... Sayılı icra takip dosyasına yaptığı itirazın iptali ile takibin 84.725,00-TL asıl alacak bakımından kaldığı yerden devamına,3-İcra inkar tazminatına ilişkin talebin alacak likit bulunmadığından reddine" karar verilmiş, karara karşı davalı ... vekilince istinaf kanun yoluna başvurulmuştur.
 Davalı ... vekilinin istinaf nedenleri; kazanın meydana gelmesinde araç sürücüsü olan diğer davalı ...'in herhangi bir kusuru bulunmadığı, her ne kadar kaza anında diğer davalının ehliyetnamesinin olmadığı ileri sürülmüş ise de davalının sürücü belgesinin bulunduğu, ehliyetnamesinin bulunmadığı halde dahi kazanın sürücü belgesi bulunmamasından kaynaklı olarak meydana gelip gelmediği araştırılmadan ve bu hususa yönelik kusur incelemesi yapılmadan karar verilmesinin hatalı olduğu, davaya konu kazada vefat eden ...'nun yaşlı ve bakıma muhtaç olduğu, eşi ...'ya destek olamayacağı göz ardı edilerek davacı tarafça tazminat ödemesi yapılmasının hatalı olduğu, bilirkişi raporuna itirazlarının dikkate alınmadığı hususlarına ilişkin olup, davalı vekili istinaf aşamasında sunduğu beyan dilekçesi ile; kazaya karışan sigortalı aracı uzun süreli kira sözleşmesi ile dava dışı kişiye kiraladığını, aracın işleteni olmadığını bildirmiştir.Dava, .. poliçesi kapsamında zarar gören 3. kişilere ödenen tazminatın, sigortalıdan rücuen tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -47,6 +51,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Başlıkta bilgileri yazılı bulun
 
 ## İstanbul BAM 13. HD 2024/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091014500)
+
 Mahkemece hükme esas alınan bilirkişi raporuna gerek teknik gerekçelerle, gerekse bilirkişilerin uzmanlık alanı nedeniyle itiraz edildiği, Mahkemece itirazlarının değerlendirilmediği, gerekçeli kararda taraflar arasındaki sözleşmenin 6 ve 21. maddelerinin neden değerlendirmeye alınmadığı konusunun açıklanmadığı, bu maddeler uyarınca davalının iletilen emirleri kendisine kusur atfedilemeyecek bir sebeple gerçekleştirmemesi halinde zarardan sorumlu tutulamayacağının kabul edildiği, davacının 3 adet kar-al emrinin işlem platformuna iletildiği ancak emirlerin tetiklenmemesinde davalının herhangi bir müdahalesinin olmadığı, davacının emrinde geçen fiyat anlık olarak gözükse bile müşteri emrinin bu fiyattan tetiklenip tetiklenmeyeceği konusunda davalının herhangi bir takdir hakkının bulunmadığı, bu nedenle davacının kar kaybından davalının sorumlu tutulması gerektiğine ilişkindir.
 Dosya kapsamından taraflar arasında 24/11/2016 tarihli Kaldıraçlı Alım Satım İşlemleri Çerçeve Sözleşmesi'nin imzalandığı ve davacının bu sözleşme kapsamında davalı nezdinde forex işlemleri yaptığı, uyuşmazlığın davacının sistem üzerinden davalıya ilettiği üç adet kar-al emrinin gerçekleştirilmemesinden kaynaklandığı, davanın İstanbul 7.Tüketici Mahkemesinde açıldığı, Mahkemece verilen görevsizlik kararı ile dosyanın incelemeye konu kararı veren Mahkemeye geldiği anlaşılmıştır.
 
@@ -55,6 +61,8 @@ Dosya kapsamından taraflar arasında 24/11/2016 tarihli Kaldıraçlı Alım Sat
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082678300)
 
 Mahkemece, davacı tarafın ticari defter ve kayıtları inceltilmek suretiyle mali müşavir bilirkişiden alınan raporda, taraf defterlerindeki cari hesapların bakiyesinin tutmamasının sebebinin karşılıklı işlenmeyen yada fazla işlenen faturalardan kaynaklandığı belirtilmiştir.
 Davalı vekili istinaf dilekçesinde istinaf sebebi olarak ileri sürdüğü iddiaları cevap dilekçesinde de ileri sürüp gerek mahkemece alınan bilirkişi raporlarında gerekse mahkemece verilen hüküm gerekçesinde, davalı vekili tarafından dosyaya ibraz edilen mail yazışmaları, davalı tarafından davacı adına düzenlenen faturalar, ihtarnameler ve sözleşme hükümlerinin birlikte değerlendirilmek suretiyle davalı tarafın sözleşmeden kaynaklı gazete alımları sırasında uygulanması gereken %65 iskontonun %60 olarak uygulanması nedeniyle doğan “%5 iskonto fark alacakları” ve “satış komisyonu primi(abone yenileme primi)” alacakları ile ayrıca yapılan görüşmeler neticesinde davacı tarafça ödenmesi kararlaştırılan “nakliye desteği bedeli” alacağı olup olmadığının değerlendirilip sonucuna göre davalı tarafın takas-mahsup talebinin değerlendirilmesi gerekirken davalı delilleri tartışılıp değerlendirilmeden bilirkişi ek raporundaki takas mahsup define konu herhangi bir alacağın bulunmadığına yönelik gerekçesiz tespiti doğrultusunda karar verilmesi yerinde görülmemiştir.Tek başına fatura düzenlenmesi alacağı kanıtlamadığı gibi faturanın tebliğ edilmiş olması da fatura içeriği alacağın varlığı sonucunu
@@ -69,6 +77,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun KA
 
 ## İstanbul BAM 13. HD 2024/1568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073679200)
+
 Dosyaya ibraz edilen uzman görüşünde bilirkişi raporu ile tespit edilen görüşlerinin aksine tespit ve görüşler ileri sürülmüş olup, bilirkişi raporu ile uzman görüşü ciddi şekilde çelişkiler içermektedir. Alınan bilirkişi raporu ile uzman görüşü arasındaki çelişkinin giderilmesi amacıyla dosyanın yeni bir bilirkişi heyetine tevdii edilmesi yerine yetersiz ve esaslı itiraza uğrayan rapora dayanılarak uzman görüşü karada gerekçeli olarak değerlendirilip tartışılmadan karar verilmiş olması doğru olmamış, bozmayı gerektirmiştir.."Bunlar gibi çok sayıda karara imza atan Yargıtay'ın bu kararlarında yer alan ve davaları ile birebir ilgili olan hükmünün, yukarıda madde 45' de belirttikleri gibi ilk raporda görev alan 2 bilirkişinin yeniden yapılacak ikinci raporda da, bunlar yanına yetkilendirilmiş gümrük müşaviri ilave edilmiş olsaydı bile, görev almalarının usul ve yasaya aykırı olması olduğunu; Yargıtay'ın bu şekilde alınan raporun çelişkinin giderilmesi bir yana aynı raporun tekrarı niteliğinde olduğunu belirtmekte olduğunu;
 3 kişilik bir heyette yeni eklenen 1 kişi bile olsa diğer 2' si kararlarında ısrar ederse, 2-1 şeklinde önceki rapordaki kararın aynısının çıkmasının çok olası bir durum olduğunu; yeni bir bilirkişi heyeti itirazlarının gerekçelerinin tam olarak bu Yargıtay kararlarındaki gerekçeler olduğunu, Ayrıca madde 42' de belirttikleri 2 adet tahkim kararı ve 1 adet bilirkişi raporunun müvekkilin ilgili uzmanlara müracaatıyla alınmadığını, tamamı İstanbul Ticaret Odası Tahkim bürosu tarafından bağımsız ve tarafsız olarak seçildiğini; bu açıdan da bakıldığında dosyaları içerisindeki bu delillerinin HMK md.
 
@@ -80,6 +90,8 @@ Asliye Ticaret Mahkemesinin 2020/504 E. ve 2022/117 K. Sayılı kararının isti
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 20. Asliye Ticaret Mahkemesi'nin 17/02/2022 tarih ve 2020/504 Esas - 2022/117 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091017700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; ''Dava, HMK'nun 374 ve devamı maddelerine dayalı olarak ileri sürülen yargılamanın iadesi istemine ilişkindir. Mahkememizin 2009/263E sayılı dosyasının incelenmesi neticesinde 19/11/2013 tarih 2013/288K sayılı karar ile davacının İstihkak alacağına ilişkin istem yönünden davanın kabulüne, fazlaya ilişkin talep hakları saklı kalmak koşuluyla 20.000,00.-TL istihkak alacağının dava tarihinden itibaren yürütülecek reeskont faizi ile birlikte davacı yararına davalıdan tahsiline, kâr mahrumiyetine ilişkin istem yönünden davanın reddine karar verildiği kararın, Yargıtay 23.
 
@@ -100,6 +112,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Yargılamanın iadesi
 
 ## İstanbul BAM 40. HD 2024/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103991800)
+
 Bu nedenle uygun yönetmelik hükümlerine göre belirlenen maluliyet bilirkişi raporunun hükme esas alınması yerindedir. Mahkemece alınan 11/11/2021 tarihli kusur heyet bilirkişi raporuna göre davalı sürücü % 65, davacı yaya ise % 35 oranında kusurlu olduğunun, aynı olay nedeniyle ceza yargılamasının yapıldığı, İstanbul Anadolu 20. Sulh Ceza Mahkemesinin 2013/60 E. dosyasına sunulan 03/03/2014 tarihli kusur heyet raporuna göre davalı sürücü asli derecede % 65 oranında, davacı yaya tali derecede % 35 oranında kusurlu olduğunun tespit edildiği görülmektedir. Ardından, Mahkemesince alınan 29/05/2022 tarihinde İTÜ öğretim görevlileri heyeti raporunda davacı yayanın kusursuz, davalı sürücünün tam kusurlu olduğu tespit edilmiş ve hükme bu son rapor esas alındığı anlaşılmıştır. HMK'nin 281. maddesinde tarafların, bilirkişi raporunun, kendilerine tebliği tarihinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını, belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri düzenlenmiştir.
 Bu düzenleme gereğince usulüne uygun biçimde raporun tebliği üzerine, rapora itiraz hakkı bulunan tarafların bu haklarını kullanmamış olması halinde karşı taraf lehine usuli kazanılmış hak oluşacaktır. Dosya kapsamından alınan 11/11/2021 tarihli kusur raporunun taraflara HMK 281. maddesi gereğince ihtarat içeren tebligat ile tebliğ edildiği, davacılar vekilinin rapora itiraz etmediği gibi sunduğu 21/12/2021 tarihli beyan dilekçesiyle içeriğini kabul ettiği anlaşılmaktadır. Bu durumda HMK'nın 281. maddesi çerçevesinde kusur oranları bakımından 11/11/2021 tarihli bilirkişi heyet kusur raporunun davalılar lehine usuli kazanılmış hak oluşturmuştur.Bu durumda; hükmü istinaf eden davalılar lehine oluşan usuli kazanılmış hak da dikkate alınmak suretiyle ceza yargılamasındaki kusur raporlarıyla uyumlu davacı yayaya, %35, davalı sürücüye %65 oranında kusur atfeden 11/11/2021 tarihli rapora göre karar verilmesi gerekirken yeniden kusur heyet raporu alınarak yazılı biçimde karar verilmesi doğru olmamıştır. (Yargıtay 4.
 
@@ -111,6 +125,8 @@ TBK'nın "manevi tazminat" başlıklı 56/1. maddesine göre, "Hâkim, bir kimse
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalılar ... ve ... Ticaret Limited Şirketi vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 53. HD 2024/1317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099517700)
 
 Dava, İcra İflas Kanunu 72/1 maddesinde düzenlenen icra takibinden önce açılan menfi tespit talebine ilişkindir.
 
@@ -125,6 +141,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istin
 
 ## İstanbul BAM 13. HD 2024/1179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049148500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/11/2021 tarih 2020/153 Esas- 2021/902 Karar sayılı kararında;"Dava, davacı tarafından davalı hakkında başlatılan icra takibine yapılan itirazın İİK67 ve devamı maddeleri uyarınca iptaline karar verilmesi ilişkindir.Tüm dosya kapsamı birlikte değerlendirildiğinde; davacı ile davalı arasında ticari ilişki bulunduğu hususunda bir ihtilaf bulunmamaktadır. Taraflar arasındaki uyuşmazlık davacının icra takibinde istenen kadar davalıdan alacaklı olup olmadığı ve takibe yapılan itirazın haklı olup olmadığı hususlarındadır.
 
 …
@@ -138,6 +156,8 @@ malları teslim almadığını aksi yöndeki kesin delillerle ispat etmesi gerek
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı ... ve davalı ...'ın istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054745200)
 
 Davacı vekili; davacıya ait Vorix adlı ürününün, davalıların TPE nezdinde TR 1999 03199 sayı ile tescilli ''Vfend 200 IV mg. İnfüzyon Çözeltisi için toz içeren flako'' adlı ürün patentine tecavüz ettiği iddiasında bulunarak müvekkili aleyhine İstanbul 4. Fikri ve Sınai Haklar Hukuk Mahkemesinin 2014/179 Esas sayılı dosyası ile patent hakkına tecavüzün ve haksız rekabetin tespiti, önlenmesi ve durdurulması davası açtığını, ayrıca davacının Vorix adlı ilacını üretecek olan ... adlı firmaya da ihtarname göndererek üretim yapmamasını istediğini, davalıların bu eyleminin haksız fiil ve haksız rekabet doğurduğunu, hakkın kötüye kullanılması teşkil ettiğini ileri sürerek, haksız rekabetin tespiti, önlenmesi ile maddi ve manevi tazminat talebinde bulunmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/6182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107240100)
+
 Davacı vekili dava dilekçesinde; davalı ... şirketince Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigorta Poliçesi kapsamında sorumluluğu temin edilen aracın 10.10.2019 tarihinde yapmış olduğu trafik kazası sonucunda yaya konumunda bulunan ...'nin yaralanarak malul kaldığını bu nedenle, fazlaya ilişkin hakları saklı kalmak kaydı ile 33.000,00 TL sürekli iş göremezlik, 5.000,00 TL geçici iş göremezlik ve 1.000,00 TL bakıcı gideri tazminatı, toplam 39.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiş, ıslahla talebini toplam 390.000,00 TL olarak belirlemiştir.
 
 …
@@ -42,6 +44,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2024/4611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060535000)
+
 Davacı vekili dava dilekçesinde; 02.09.2017 tarihinde davacının yaya olduğu yolda zikzak yaparak yaklaşan bir otomobilin davacıya çarpması ve olay yerinden durmayarak ayrılması şeklinde gelişen trafik kazasında davacının yaralandığını ve malul kaldığını, davalı kuruma başvuru yapıldığını ancak yapılan ödemenin zararı karşılamadığını iddia ederek, oluşan zararlarının tazmini için açtığı belirsiz alacak davası ile fazlaya ilişkin haklarını saklı kalmak kaydıyla 50,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiş, 13.10.2020 tarihinde sürekli iş göremezlik tazminatı talebini 88.248,35 TL'ye ıslah etmiştir.
 
 …
@@ -59,6 +63,8 @@ Gerekli belgeler ibraz edilmeksizin başvuruda bulunulmuş ya da hiç müracaat 
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 7. HD 2024/4394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103826200)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -82,6 +88,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/3779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059636100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -97,6 +105,8 @@ Ceza dosyasında alınan trafik bilirkişi raporuna göre davalıya sigortalı a
 Asıl ve birleşen davada davacı vekili ve asıl ve birleşen davada davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095291400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -118,6 +128,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 7. CD 2024/3559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066295600)
+
 Mahallinde yapılan keşif sonucu alınan orman bilirkişisi raporunda, suça konu yerin orman tahdidi sınırları haricinde bulunduğu belirtilmesine ve fen bilirkişisi raporunda, suça konu yerin ... ada ... parsel numarasında orman vasfıyla Hazine adına kayıtlı olduğunun tespiti karşısında suça konu yerin suç tarihindeki vasfının şüpheye yer bırakmayacak biçimde belirlenmesi ve raporlar arasındaki çelişkinin giderilmesi için bilirkişilerden ek rapor alındıktan sonra sanığın hukuki durumunun belirlenmesi gerekirken eksik kovuşturma ile yazılı şekilde karar verilmesi hukuka aykırı bulunmuştur.
 
 …
@@ -125,6 +137,8 @@ Mahallinde yapılan keşif sonucu alınan orman bilirkişisi raporunda, suça ko
 Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/2857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107526400) ⚠ Bedesten künyesindeki karar tarihi (18.03.2024) metindeki hüküm tarihiyle (11.03.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -146,6 +160,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 5. HD 2024/2751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021886200)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -166,6 +182,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 11. HD 2024/2436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124761900)
+
 Davalı Kurum vekili cevap dilekçesinde; müvekkili Kurum kararının isabetli olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -181,6 +199,8 @@ Bu itibarla, İlk Derece ve Bölge Adliye Mahkemelerince, bilirkişi raporları 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/2260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117867100)
 
 Davacı vekili dava dilekçesinde; davalı ... şirketi nezdinde işyeri sigorta poliçesi ile sigortalı davacıya ait işyerinde 17.04.2016 tarihinde meydana gelen yangın sonucu hasar oluştuğunu, davalı tarafından 299.492,45 TL tazminat ödenmişse de bu bedelin gerçek zararı karşılamadığını, davalının hasar hesabında eksik sigorta oranlarını yüksek esas aldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000,00 TL hasar bedelinin 01.06.2016 tarihinden işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; 20.10.2016 tarihli ıslah dilekçesiyle talebini 146.003,69 TL'ye yükseltmiştir.
 
@@ -200,6 +220,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 11. HD 2024/1783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059840900)
+
 Davalı vekili cevap dilekçesinde; davaya konu ticari unvanın ilk olarak 1989 yılında ... tarafından kullanıldığını, ... tarafından 1989 yılında ATAK İNŞAAT FİRMASI'nın kurulduğunu, bu firmanın 1995 yılında limited şirkete dönüştüğünü, ... ile aynı mahallede ikamet eden ... tarafından "ATAK TURİZM LTD.
 
 …
@@ -216,6 +238,8 @@ Bu durumda, mahkemece yapılması gereken iş davalının markasal kullanımın�
 
 ## Yargıtay 4. HD 2024/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117840700)
+
 Davacı vekili dava dilekçesinde; 14.07.2017 tarihinde davalının trafik sigortacısı olduğu motosikletin yaya konumunda olan müvekkiline çarpması sonucunda yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL tedavi gideri,100,00 TL geçici iş göremezlik, 100,00 TL bakıcı gideri ile 40.700,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -231,6 +255,8 @@ Bu yönüyle trafik kazası tespit tutanağı ile hükme esas alınan rapor aras
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/1103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033924600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -255,6 +281,8 @@ Ayrıca 20.09.2011 tarihli Ameliyat Ücretlendirme Formunda 1 ampul metilerin ya
 
 ## Yargıtay 3. HD 2024/757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010877000)
+
 Davacılar vekili; müvekkillerine ait taşınmazın kenarında bulunan trafoda yeralan ve kabloların birbirine değmesinden çıkan kıvılcımdan kaynaklı meydana gelen 21.08.2010 tarihli yangın neticesinde, taşınmazda bulunan 51 adet 35-40 yaşlarında verimli zeytin ağacının yandığını, ağaçların yeniden mahsul vermesi için kesilerek yerine yenilerinin dikildiğini, dikilen zeytin ağaçlarının yeniden mahsul vermesi için 10 yıl gibi bir zamana ihtiyaç duyulduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, 12.750,00 TL'nin olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah ile dava değerini 33.700,00 TL'ye yükseltmiştir.
 
 …
@@ -270,6 +298,8 @@ Bu durumda, Mahkemece; önceki bilirkişiler dışında oluşturulacak üç kiş
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2024/132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999754700)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleştirilen davanın kısmen kabul, kısmen reddine karar verilmiştir.
 
@@ -295,6 +325,8 @@ Açıklanan sebeplerle davacı vekilinin yerinde görülmeyen tüm temyiz itiraz
 
 ## Yargıtay 5. HD 2023/11161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009304500)
+
 Davacı idare vekili dava dilekçesinde; Sinop ili, ... ilçesi, Bostancılı köyü 186 ada 19 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescilini ve yol olarak terkinini talep etmiştir.
 
 …
@@ -310,6 +342,8 @@ Buna karşın; dava konusu taşınmaz ile ilgili Bölge Adliye Mahkemesinin kald
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/10440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114051000)
 
 Davacı vekili dava dilekçesinde; 11.02.2020 tarihinde davacının aracı ile davalı nezdinde İhtiyari Mali Sorumluluk Sigortası (İMSS) poliçesi olan aracın karıştığı çift taraflı trafik kazasında davacının aracının hasar gördüğünü, davalıya sigortalı aracın ZMSS sigortacısının da yine davalı ... şirketi olduğunu, davalının ZMSS kapsamında eldeki davadan önce 13.04.2020 tarihinde davacıya 41.000,00 TL tazminat ödediğini, davacının aracındaki hasarın daha fazla olduğunu, davalının İMSS poliçesi kapsamında bakiye zarardan sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL araç hasar tazminatının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesi ile talebini 49.000,00 TL'ye yükseltmiştir.
 

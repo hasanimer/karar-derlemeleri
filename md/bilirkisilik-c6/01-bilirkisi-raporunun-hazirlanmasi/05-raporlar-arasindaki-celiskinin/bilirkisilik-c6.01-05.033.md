@@ -44,6 +44,8 @@ Davacı vekilinin istinaf talebinin HMK.nın 353/1-a-6 maddesi gereğince kabul�
 
 ## İstanbul BAM 13. HD 2021/1738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705090300)
+
 22/03/2017 tarihli bilirkişi raporunda kasa açığının ispatlanamadığı ayrıca diğer iddiaların da ispat edilemediği, söz konusu ihtarnamenin ve bildirimlerin tek başına fesih için haklı bir neden oluşturmadığı, kasa açığının varlığında dahi taraflar arasındaki ticari ilişki bağlamında çok yüksek miktarda olmayan kasa açığının tek başına haklı bir neden teşkil etmeyeceği belirtilmesine rağmen, ek raporda benzer iddiaların yanında davalı şirketin tek taraflı ve kendi çalışanlarına tutturulan tutanaklar esas alınarak farklı görüş bildirilmiş olmasının çelişkili olduğunu, raporlar arasındaki çelişki giderilmeden hüküm kurulmasının hatalı olup, çelişkinin giderilmesi gerektiğini, mahkemece buna dair çelişki giderilmeden ek rapora itibar edilerek hüküm kurulmasının usule aykırı olduğunu, Nevşehir 2.
 Asliye Ceza Mahkemesi'nin 2010/386 E - 2012/295 K sayılı ilamında müvekkili şirket yetkililerinin tahsil edilen paraları ödememek veya geç ödemek şeklindeki eylemin bilirkişi raporları ile tespit edilemediği, söz konusu iddianın ispat edilemediği gerekçesi ile beraat kararı verildiğini, beraat kararına esas teşkil eden olgunun, bilirkişi raporları ile sabit olup kasa açığı ve geç ödeme eylemi oluşmadığının tespit edildiğini, bu durumda ceza mahkemesinde kesinleşen olgunun hukuk hakimini bağlayacağını, mahkemece ceza mahkemesinin beraat kararına itibar edilmemesinin hukuka aykırı olduğunu belirterek, İlk Derece Mahkemesi kararının kaldırılmasına, HMK 119-129-141-189 kapsamında yeni delil bildirimi ile davalının ticari defter ve kayıtları ve müvekkili şirket ile aralarındaki banka hesap hareketleri ayrıntılı olarak incelenmeksizin ve bilirkişi raporları arasındaki çelişki giderilmeksizin eksik araştırma ile hüküm kurulması hatalı olduğundan dosyanın mahkemesine iadesine, aksi takdirde davanın kabulüne karar verilmesini talep etmiştir.
 
@@ -52,6 +54,8 @@ Asliye Ceza Mahkemesi'nin 2010/386 E - 2012/295 K sayılı ilamında müvekkili 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2021/1707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717005700)
 
 Trafik kazasını içerir kaza ile ilgili olarak, ceza dosyasında alınan kusur bilirkişisi raporu, eldeki davada alınan kusur bilirkişisi raporu ile aynı kazaya bağlı olarak açılmış olan diğer tazminat davalarında alınmış olan kusur bilirkişisi raporlarının tutarlı olup, birbiriyle çelişkili olmaması gerekir. Raporlar arasında çelişki olduğu takdirde mahkemece başka bir heyetten alınacak raporla çelişkinin giderilmesi gerekir.Somut olayda, ceza dosyasında alınan kusur raporunda kazanın meydana gelmesinde ... plaka sayılı araç sürücüsü davalı ...’ın asli kusurlu, dava dışı... ve ... ile davacıların desteği...’nun tali kusurlu olduğunun rapor edilmiş olduğu, eldeki davada kusur bilirkişisi ...’dan aldırılmış olan 02/04/2019 tarihli kusur raporunda ve kusur bilirkişisi heyetinden aldırılmış olan 18/11/2019 tarihli kusur raporunda kazanın meydana gelmesinde davalı kamyon sürücüsü ...’ın %60 oranında kusurlu, ... Fabrikası AŞ’nin %15 oranında kusurlu, ...
 Nakliye Taah.ve İnş.San.Tic.Ltd.Şti’nin %15 oranında kusurlu ve davacıların desteği...’nun %10 oranında kusurlu olduğunun rapor edilmiş olduğu, raporlar arasında herhangi bir çelişkinin olmadığı, bilirkişi raporlarının olayın oluş şekli ve tarzını doğruladığı anlaşılmakla, davalı... Fabrikası AŞ vekilinin, kazanın desteğin kusuruyla meydana gelmiş olduğu yönündeki istinafının yerinde olmadığı görülmüştür. Davacı ...’nun murislerinden kaynaklı olarak ölüm maaşı aldığı tespit edilmiş olmakla birlikte, SGK'nın 08/01/2016 tarih ve ... sayılı yazısı ile davacının almış olduğu ölüm aylığının rücuya tabi olmadığı belirtilmiş olduğundan, bilirkişi tarafından davacı ... lehine tespit edilen destekten yoksun kalma tazminatından ölüm aylıklarının mahsup edilmemesi ve bilirkişi raporu denetlenmek suretiyle bilirkişi raporu doğrultusunda ilk derece mahkemesince karar verilmiş olması isabetli olmuş olup, davacının aldığı ölüm aylığının tazminattan düşülmesi gerektiği yönündeki davalı istinafının yerinde olmadığı görülmüştür. AYİM tablosuna göre desteğin eşinin, desteğin ölüm tarihindeki yaşı ve 18 yaşından küçük çocukları dikkate alınarak yeniden evlenme olasılığı belirlenir.
@@ -66,6 +70,8 @@ Tazminata konu borcun kaynağı haksız fiil olup, haksız fiile dayalı alacak 
 …
 
 ## İstanbul BAM 9. HD 2021/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694043800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi( sürekli ve geçici maluliyet) tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -82,6 +88,8 @@ Mağdurun kusurunun zararın meydana gelmesinde başlıca etken olması halinde 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2021/1568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706470600)
 
 Dava, trafik kazasından kaynaklı, hasara uğrayan otobüsün çalışamadığı günler karşılığında uğranılan kazanç kaybının tahsili istemine ilişkindir.
 
@@ -116,9 +124,13 @@ Davalılar vekillerinin istinaf başvurusunun KABULÜ ile; Eskişehir Asliye Tic
 
 ## Kayseri BAM 3. HD 2021/1387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695836900)
+
 Raporlar arasında çelişki olduğu takdirde çelişkinin mahkemece Karayolları Genel Müdürlüğü Trafik kürsüsünden seçilecek heyetten ya da İTÜ trafik kürsüsünden seçilecek heyetten rapor aldırılmak suretiyle çelişkinin giderilmesi gerekir.Davaya konu kaza tarihi itibariyle yürürlükte bulunan 6098 sayılı Türk Borçlar Kanunu'nun 74. maddesi gereğince; hukuk hakimi, ceza mahkemesince belirlenmiş ve kesinleşmiş olan maddi olgu ile bağlı ise de; kusurun bulunup bulunmadığı ve oranına ilişkin ceza mahkemesi kararı ile bağlı olmadığı gibi, kusura ilişkin saptamaya dayanan beraat kararı ile de bağlı değildir.Somut olaya bakıldığında; düzenlenen trafik kaza tespit tutanağına göre kaza, ... ili, ...ilçesinde, ... Bulvarı ile ...
 
 ## Kayseri BAM 3. HD 2021/1133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680280100)
 
 Ahmet Kılıçoğlu, Borçlar Hukuku, Genişletilmiş 10. Baskı, s. 264 vd).Kanun koyucu, 2918 sayılı KTK’nın 91. maddesiyle de; işletenin aynı Kanunun 85. maddesinin birinci fıkrasına göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası (Karayolları Zorunlu Mali Sorumluluk Sigortası) yaptırma zorunluluğunu getirmiştir. Hemen belirtilmelidir ki, işletenin sorumluluğu hukuki nitelikçe tehlike sorumluluğuna ilişkin bulunmakla, işletenin hukuki sorumluluğunu üstlenen zorunlu sigortacının 91. maddede düzenlenen sorumluluğu da bu kapsamda değerlendirilmelidir.2918 sayılı 106. maddesinde “Genel ve katma bütçeli kuruluşlara, il özel idareleri ve belediyelere ve kamu iktisadi teşebbüslerine ve kamu kuruluşlarına ait motorlu araçların sebep oldukları zararlardan dolayı bu kanunun işletenin hukuki sorumluluğuna ilişkin hükümleri uygulanır denilmektedir.
 2918 sayılı Karayolları Trafik Kanunu’nun sekizinci kısmının “İşletenin Hukuki Sorumluluğu” başlıklı birinci bölümünde yer alan 85-90. maddelerinde, motorlu araçların trafik kurallarına ve gereklerine aykırı davranışları sonunda meydana gelen zararlar nedeniyle gerçek ve özel kişilerle, kamu tüzel kişilerinin ayrım yapılmadan aynı sorumluluk kurallarına bağlı olmaları ön görülmüştür. Bu durumda, dosya kapsamındaki araç tescil kayıtlarına göre, davalı ... AŞ’nin işleteni olduğu aracın karıştığı kazada meydana gelen zararlardan, davalı ...
@@ -134,6 +146,8 @@ edilmiş olduğu, hükme esas alının kusur raporunun olayın oluş şeklini do
 
 ## İstanbul BAM 44. HD 2021/973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682358000)
+
 Ayrıca dava konusu senette dahil olmak üzere çok sayıda senetten dolayı İstanbul Cumhuriyet Başsavcılığının 2014/18293 sayılı soruşturma başlatıldığı, 22/05/2014 tarihli EGM İstanbul Kriminal Polis Laboratuvarı Müdürlüğü Uzmanlık Raporunun bu dosya kapsamında alındığı, fakat mahkemece, bu açıdan soruşturma dosyasının dava dosyasıyla bağlantılı olabileceği, soruşturma sonucunda ceza davası açılıp açılmadığı, açılmışsa sonucunun beklenmesinin gerekip gerekmediği hususunun araştırılmadığı, dava açılmışsa, ceza dosyasının getirtilerek aradaki bağlantı olasılığının değerlendirilmediği görülmüştür. Ceza davası açılması halinde, gerek öğretide ve gerekse Yargıtay’ın yerleşmiş içtihatlarında, ceza hakiminin tespit ettiği maddi olaylarla ve özellikle “fiilin hukuka aykırılığı” konusu ile hukuk hakiminin tamamen bağlı olacağı kabul edilmektedir. Diğer bir anlatımla, maddi olayları ve yasak eylemlerin varlığını saptayan ceza mahkemesi kararı, taraflar yönünden kesin delil niteliğini taşır (Yargıtay Hukuk Genel Kurulu'nun 10.1.975 gün ve E:1971/T-406, K:1975/1; HGK'nun 23.1.1985 gün ve E:1983/10-372, K:1985/21; HGK'nun 27.04.2011 gün ve E:2011/17-50, K:2011/231 sayılı ilamları).
 Öte yandan 6100 Sayılı HMK'nın 293/1 maddesine göre, taraflar dava konusu olayla ilgili olarak uzmanından bilimsel mütalaa alabilirler. Bu uzman görüşü, bilirkişi raporu gibi takdiri bir delil niteliğindedir. Nitekim HMK Madde 266/1 de; " Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir." denilmektedir.
 
@@ -143,6 +157,8 @@ bilirkişi heyetinden raporu alınması için dosyanın mahkemesine gönderilmes
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul 11. Asliye Ticaret Mahkemesi'nin 31/05/2018 gün ve 2014/1033 Esas, 2018/580 Karar sayılı kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660376500)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

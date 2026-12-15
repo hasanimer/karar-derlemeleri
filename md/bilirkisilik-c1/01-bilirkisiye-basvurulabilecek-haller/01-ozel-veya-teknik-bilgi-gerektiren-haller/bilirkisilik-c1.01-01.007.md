@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2009/452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76971000)
+
 Davalı hastane, davacıların murisinin tedavisine başlanarak tek kişilik odaya alındığını, 26.5.2004 tarihinde öğlen yemeği sonrası boş tabakların hasta bakıcı tarafından mutfağa götürülmesini fırsat sayan müteveffanın boş olan bir odaya girerek odada bulunan ve kullanılmayan televizyon anten kablosu vasıtasıyla intihar ettiğini, olayda kusurlarının bulunmadığını savunmuş, diğer davalı doktorda olaydaki tek fonksiyonunun davacıların murisinin yatarak tedavi görmesini davacılara önermek olduğunu, muayenenin başka doktorlar tarafından yapıldığını, olayda sorumluluğunun ve kusurunun bulunmadığını savunarak davanın reddini dilemiştir.
 
 Mahkemece, alınan bilirkişi kurulu raporu benimsenmek suretiyle ve olayda davalıların kasıt, kusur ve ihmalinin bulunmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -42,6 +44,8 @@ SONUÇ: Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kararı
 
 ## Yargıtay HGK 2008/365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76743300)
+
 Davalı savunmasında, davacı ile aralarında akdi bir bağ olmadığından kendisine husumet yöneltilemeyeceği, davacının zararını sözleşme yaptığı kişiden talep etmesi gerektiğini ifade etmiştir.
 
 Mahkemece davanın reddine karar verilmiştir. İş bu karar, Dairemiz tarafından “Somut olayda, davacının dava dışı müteahhidin halefi olması, sebepsiz zenginleşme hükümlerine dayanarak talepte bulunmasına engel teşkil etmez.
@@ -53,6 +57,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtl
 SONUÇ: Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle ONANMASINA …
 
 ## Yargıtay CGK 2007/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16658100)
 
 1412 sayılı CYUY'nın 66 ve benzer düzenlemeyi içeren 5271 sayılı CYY'nın 63. maddeleri uyarınca, hâkimin genel ve hukuki bilgisiyle çözemeyeceği, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişi görüşüne başvurulması zorunludur.
 
@@ -198,6 +204,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/12497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187670100)
+
 Davacı idare vekili dava dilekçesinde özetle; Ankara ili, ... ilçesi, ... Mahallesi 1805 54... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın yol olarak tapudan terkinini istemiştir.
 
 …
@@ -214,6 +222,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usu
 
 ## Yargıtay 4. HD 2025/9289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177598700)
+
 Davacı vekili dava dilekçesinde; davalının trafik sigortacısı olduğu aracın, yaya konumunda olan davacıya çarpması neticesinde meydana gelen 18.12.2021 tarihli trafik kazasında davacının bedensel zarara uğradığını açıklamış, ıslah dilekçesiyle birlikte 430.000,00 TL sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -229,6 +239,8 @@ HMK'nın 266.maddesi hükmüne göre ise; hakim çözümü özel ve teknik bilgi
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/8578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177494500)
 
 Davacı vekili dava dilekçesinde; 15.02.2022 tarihinde davacının aracı ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı karşı aracın karıştığı çift taraflı trafik kazasında davacının aracının hasar gördüğünü belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 15.000,00 TL araç hasar tazminatının davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle talebini 79.763,18 TL'ye yükseltmiştir.
 
@@ -247,6 +259,8 @@ O halde, İtiraz Hakem Heyetince, dosyanın Adli Tıp Kurumu, ... veya ... Genel
 Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/8091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204014400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin sendika üyesi olduğunu, toplu iş sözleşmesinden yararlandığını, 2015 yılından iş sözleşmesinin haksız bir şekilde feshedildiği 12.05.2020 tarihine kadar önce muavin daha sonra şoför olarak çalıştığını, açtıkları işe iade davasında davanın kabulüne karar verildiğini ve kararın kesinleştiğini, müvekkilinin 06.40-20.30/21.00 saatleri arasında çalıştığını, nöbetçi yazıldığı haftalarda saat 00.30'a kadar çalıştığını, davalının müvekkiline çalışmasının 08.30'da başlayıp 17.30'da sona erdiğini gösteren, her işçi için aylık hazırlanan imza föylerini imzalattığını, müvekkilinin bunların ne kadarında imzası olduğunu bilmediğini, imzalamaması hâlinde işten çıkartılacağı yönünde tehditle karşılaştığı için bu belgeleri imzaladığını, davacının iş sözleşmesi feshedilmeden tehdit edildiğini sendika temsilcisine bildirdiğini, şoför olarak çalıştırıldığı dönemde toplu iş sözleşmesinden kaynaklanan sorumluluk tazminatının ödenmediğini, müvekkilinin sadece 42 gün yıllık ücretli izin kullandğını, haftada 6 gün çalıştığını, ayda bir kez pazar günleri çalıştığını, dinî bayramların ilk günü hariç ulusal bayram ve genel tatil günlerinde çalıştığını, iş
 güvencesi tazminatı alacağı bulunduğunu ileri sürerek kıdem tazminatı, ihbar tazminatı, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil, yıllık ücretli izin ile toplu iş sözleşmesinden kaynaklanan ödenmeyen ek kazançların ve iş güvencesi tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -269,6 +283,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/5266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164427800)
+
 Davacı vekili dava dilekçesinde; 21.01.2022 tarihinde davacının yolcu olduğu ve davalı ... tarafından zorunlu mali sorumluluk sigortası yapılan aracın karıştığı trafik kazası sonucu davacının yaralandığını ve malul kaldığını, davalı ... şirketine yapılan başvuruya olumlu yanıt verilmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 8.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -288,6 +304,8 @@ Açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temy
 
 ## Yargıtay 11. HD 2025/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125006500)
+
 Davacı asıl dava dilekçesinde; tamamen kendisinin tasarlayıp hazırladığı "... Güncel" adlı yarışma program formatını 18.08.2010 tarihinde davalıya teklif ederek başvuru yaptığını, davalının yıllarca sessiz kaldıktan sonra kendisinin programına küçük ilaveler yaparak ... Yapım'a yaptırıldığı gerekçesiyle "...
 
 …
@@ -305,6 +323,8 @@ Bir TV program formatının sinema, ilim ve edebiyat eseri olarak nitelendirileb
 Bu bağlamda, bir TV program formatının eser olup olmadığının belirlenmesi için, TV formatında yer alan ve program yayını ve akışına ilişkin olduğu ifade edilen detaylı açıklamaların esasen bir yöntem, iş yapma metodu veya benzeri bir usule ilişkin açıklama mahiyetinde olup olmadığı ya da bu açıklamalar da dahil olmak üzere anılan TV program formatı metninin bir bütün halinde FSEK 1/B-(a) ve 2/2 maddeleri anlamında sahibinin hususiyetini taşıyan bir ilim ve edebiyat eseri ya da sinema eseri olup olmadığı hususlarında, içlerinde TV program yapımcılığı alanında uzman bir bilirkişinin de bulunduğu en az üç kişiden oluşan bilirkişi kurulundan rapor alınması gerekir. Dairemizin görüşü de bu yöndedir (bkz. Yargıtay 11. HD, T. 28.06.2023, S. 2011/12577-13823).
 
 ## Yargıtay 10. HD 2024/13820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116672100)
 
 Davalı Kurum tarafından davaya cevap verilmemiştir.
 

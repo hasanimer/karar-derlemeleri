@@ -1,51 +1,55 @@
 # Bedesten eşleştirme ilerlemesi
 
-Makine okunur hâli: `ilerleme.json`. **Bağlantılı (mrfg_id)**: künyenin mahkemesi, dairesi ve karar yılı/numarası yerel aday dizininde tek bir kararla birebir tuttu, künyede yazıyorsa esas/tarih de tuttu, alıntı tam metinde geçti; bağlantının kimliği veri setinin `document_id` değeridir ve tek tek Bedesten'de kontrol edilmemiştir. **Bedesten'de kontrol edilen**: her partiden rastgele 20 bağlantının Bedesten `getDocumentContent` ile canlı kontrolü (`verified_at` yalnız bunlarda doludur).
+Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** sayısı, geri alınanlar çıkarıldıktan sonra metinde bağlantısı olan kayıtları gösterir. Bir karar birden fazla kayıtta geçebilir. Yerel eşleştirmede mahkeme, daire, karar numarası, varsa esas ve tarih ile alıntı karşılaştırılır. Her yeni partiden rastgele 20 örnek Bedesten üzerinden ayrıca kontrol edilir.
 
 | | sayı |
 |---|---:|
-| Toplam künye | 250,776 |
-| İşlenen | 250,776 (%100.0) |
-| Bağlantılı (mrfg_id) | 222,862 |
-| Bedesten'de kontrol edilen (örnek) | 6,893 (tutar 6893) |
-| Olası (bağlantı yok) | 8,733 |
-| Eşleşmeyen | 17,394 |
-| Birden çok aday | 182 |
-| Hatalı/eksik künye | 60 |
-| Kapsam dışı (AYM, yabancı, Uyuşmazlık, ilk derece) | 1,545 |
+| Toplam künye | 283,130 |
+| İşlenen | 283,130 (%100.0) |
+| Kesin eşleşen (geri alınanlar dahil) | 249,581 |
+| Geri alınan | 33 |
+| **Bağlantılı** | **249,548** |
+| Bedesten'de kontrol edilen | 6,973 (tutar 6973) |
+| Olası (bağlantı yok) | 9,826 |
+| Eşleşmeyen | 18,928 |
+| Birden çok aday | 200 |
+| Hatalı/eksik künye | 66 |
+| Kapsam dışı (AYM, kurullar, yabancı, Uyuşmazlık, ilk derece) | 4,529 |
 
 ## Nedenler
 
 | neden | sayı |
 |---|---:|
-| 2_aday | 182 |
+| 2_aday | 200 |
 | alinti_kismen_uyuyor | 7 |
 | alinti_yok | 1,171 |
-| esas_veya_tarih_uyusmuyor | 1,450 |
-| hatali_kunye | 60 |
-| kapsam_disi | 1,545 |
-| kisa_alinti | 17 |
-| metin_numarasi_farkli | 383 |
-| metinde_karar_no_yok | 7,155 |
-| veri_setinde_anahtar_yok | 15,944 |
+| esas_veya_tarih_uyusmuyor | 1,662 |
+| hatali_kunye | 66 |
+| kapsam_disi | 4,529 |
+| kisa_alinti | 42 |
+| metin_numarasi_farkli | 442 |
+| metinde_karar_no_yok | 8,164 |
+| veri_setinde_anahtar_yok | 17,266 |
 
 ## Mahkeme türüne göre (bağlantılı / işlenen)
 
 | tür | bağlantılı |
 |---|---:|
-| aym | 0 / 1,205 (%0.0) |
-| bam | 43,292 / 60,541 (%71.5) |
-| danistay | 11,113 / 12,339 (%90.1) |
+| aym | 0 / 1,852 (%0.0) |
+| bam | 50,180 / 69,331 (%72.4) |
+| danistay | 12,905 / 14,320 (%90.1) |
 | ilk-derece | 0 / 4 (%0.0) |
+| kurul | 0 / 2,337 (%0.0) |
 | uyusmazlik | 0 / 83 (%0.0) |
 | yabanci | 0 / 253 (%0.0) |
-| yargitay | 168,457 / 176,351 (%95.5) |
+| yargitay | 186,463 / 194,950 (%95.6) |
 
 ## Derlemeye göre (bağlantılı / işlenen)
 
 | derleme | bağlantılı |
 |---|---:|
-| adi-ortaklik | 2,265 / 2,421 (%93.6) |
+| adi-ortaklik | 2,263 / 2,421 (%93.5) |
+| anlasma-belgesi-iptali | 463 / 598 (%77.4) |
 | arabuluculuk-c1 | 91 / 120 (%75.8) |
 | arabuluculuk-c2 | 1,086 / 2,382 (%45.6) |
 | arabuluculuk-c3 | 439 / 978 (%44.9) |
@@ -56,15 +60,34 @@ Makine okunur hâli: `ilerleme.json`. **Bağlantılı (mrfg_id)**: künyenin mah
 | arabuluculuk-c8 | 5 / 7 (%71.4) |
 | arsa-payi | 7,284 / 7,955 (%91.6) |
 | arsa-payi-ilk | 39 / 72 (%54.2) |
+| avukatlik-c1 | 414 / 628 (%65.9) |
+| avukatlik-c2 | 494 / 964 (%51.2) |
+| avukatlik-c3 | 1,090 / 1,430 (%76.2) |
+| avukatlik-c4 | 189 / 202 (%93.6) |
+| avukatlik-c5 | 214 / 228 (%93.9) |
+| avukatlik-c6 | 358 / 1,695 (%21.1) |
+| avukatlik-c7 | 105 / 128 (%82.0) |
+| avukatlik-c8 | 0 / 14 (%0.0) |
+| bilirkisilik-c1 | 1,155 / 1,306 (%88.4) |
+| bilirkisilik-c10 | 0 / 213 (%0.0) |
+| bilirkisilik-c2 | 578 / 654 (%88.4) |
+| bilirkisilik-c3 | 154 / 205 (%75.1) |
+| bilirkisilik-c4 | 108 / 129 (%83.7) |
+| bilirkisilik-c5 | 81 / 86 (%94.2) |
+| bilirkisilik-c6 | 1,219 / 1,397 (%87.3) |
+| bilirkisilik-c7 | 204 / 229 (%89.1) |
+| bilirkisilik-c8 | 103 / 120 (%85.8) |
+| bilirkisilik-c9 | 36 / 208 (%17.3) |
 | borclar-genel | 3,453 / 3,752 (%92.0) |
 | bosanma | 26,574 / 27,137 (%97.9) |
 | cisg | 20 / 22 (%90.9) |
+| denklestirici-adalet | 707 / 759 (%93.1) |
 | ecrimisil | 3,302 / 3,396 (%97.2) |
 | el-atma | 6,038 / 6,290 (%96.0) |
 | eser | 4,295 / 4,947 (%86.8) |
-| faiz-c1 | 2,698 / 3,072 (%87.8) |
+| faiz-c1 | 2,697 / 3,072 (%87.8) |
 | faiz-c10 | 377 / 413 (%91.3) |
-| faiz-c11 | 1,175 / 1,537 (%76.4) |
+| faiz-c11 | 1,174 / 1,537 (%76.4) |
 | faiz-c12 | 1,455 / 1,617 (%90.0) |
 | faiz-c13 | 1,108 / 1,235 (%89.7) |
 | faiz-c14 | 256 / 374 (%68.4) |
@@ -96,20 +119,54 @@ Makine okunur hâli: `ilerleme.json`. **Bağlantılı (mrfg_id)**: künyenin mah
 | istihkak | 3,054 / 3,194 (%95.6) |
 | itiraz | 9,109 / 11,158 (%81.6) |
 | kadastro | 316 / 389 (%81.2) |
-| kambiyo | 5,420 / 6,667 (%81.3) |
+| kambiyo | 5,419 / 6,667 (%81.3) |
 | kamulastirma | 194 / 254 (%76.4) |
-| kat-mulkiyeti | 5,617 / 5,711 (%98.4) |
-| kira | 13,971 / 14,949 (%93.5) |
+| kat-mulkiyeti | 5,615 / 5,711 (%98.3) |
+| kefalet-c1 | 582 / 706 (%82.4) |
+| kefalet-c10 | 599 / 673 (%89.0) |
+| kefalet-c11 | 273 / 313 (%87.2) |
+| kefalet-c12 | 120 / 141 (%85.1) |
+| kefalet-c13 | 227 / 257 (%88.3) |
+| kefalet-c14 | 100 / 129 (%77.5) |
+| kefalet-c15 | 49 / 54 (%90.7) |
+| kefalet-c16 | 186 / 205 (%90.7) |
+| kefalet-c17 | 0 / 4 (%0.0) |
+| kefalet-c2 | 594 / 706 (%84.1) |
+| kefalet-c3 | 319 / 367 (%86.9) |
+| kefalet-c4 | 490 / 591 (%82.9) |
+| kefalet-c5 | 39 / 45 (%86.7) |
+| kefalet-c6 | 195 / 248 (%78.6) |
+| kefalet-c7 | 240 / 280 (%85.7) |
+| kefalet-c8 | 171 / 172 (%99.4) |
+| kefalet-c9 | 1,292 / 1,574 (%82.1) |
+| kira | 13,970 / 14,949 (%93.5) |
 | kira-tespit-vekalet | 392 / 456 (%86.0) |
+| kooperatif-c1 | 426 / 485 (%87.8) |
+| kooperatif-c10 | 482 / 543 (%88.8) |
+| kooperatif-c11 | 523 / 579 (%90.3) |
+| kooperatif-c12 | 259 / 292 (%88.7) |
+| kooperatif-c2 | 455 / 513 (%88.7) |
+| kooperatif-c3 | 444 / 495 (%89.7) |
+| kooperatif-c4 | 415 / 469 (%88.5) |
+| kooperatif-c5 | 423 / 475 (%89.1) |
+| kooperatif-c6 | 449 / 497 (%90.3) |
+| kooperatif-c7 | 456 / 515 (%88.5) |
+| kooperatif-c8 | 545 / 582 (%93.6) |
+| kooperatif-c9 | 486 / 544 (%89.3) |
 | mal-rejimi | 2,487 / 2,570 (%96.8) |
-| malpraktis | 6,395 / 6,750 (%94.7) |
+| malpraktis | 6,373 / 6,750 (%94.4) |
 | menfi-tespit | 10,429 / 13,526 (%77.1) |
 | miras | 7,289 / 7,713 (%94.5) |
 | muris-muvazaasi | 45 / 89 (%50.6) |
 | muspet-menfi-zarar | 1,008 / 1,175 (%85.8) |
 | nafaka | 3,850 / 4,008 (%96.1) |
+| orman-kadastro-c1 | 1,574 / 1,636 (%96.2) |
+| orman-kadastro-c2 | 1,591 / 1,629 (%97.7) |
+| orman-kadastro-c3 | 2,307 / 2,530 (%91.2) |
+| orman-kadastro-c4 | 1,936 / 2,012 (%96.2) |
+| orman-kadastro-c5 | 798 / 900 (%88.7) |
 | ortakligin-giderilmesi | 3,135 / 3,166 (%99.0) |
-| sikayet | 9,214 / 9,903 (%93.0) |
+| sikayet | 9,213 / 9,903 (%93.0) |
 | sinirli-ayni-haklar | 5,231 / 5,661 (%92.4) |
 | tahkim | 5,490 / 6,536 (%84.0) |
 | tanima-tenfiz | 2,476 / 2,734 (%90.6) |
@@ -153,6 +210,8 @@ Makine okunur hâli: `ilerleme.json`. **Bağlantılı (mrfg_id)**: künyenin mah
 | yemin-delili | 3,235 / 3,746 (%86.4) |
 | yukleniciden-satin-alan | 137 / 191 (%71.7) |
 
-Son checkpoint: parti 27 (243109-250776) 2026-12-14T14:08:07  
-Son commit: 53b38bad Trafik kazalarına ilişkin 32 ciltlik karar derlemesini ekle  
-Son push: 53b38bad
+Son işlem: parti 31 (280777-283130) 2026-12-16T00:23:47
+
+Son commit: 94c3e703
+
+Son push: -

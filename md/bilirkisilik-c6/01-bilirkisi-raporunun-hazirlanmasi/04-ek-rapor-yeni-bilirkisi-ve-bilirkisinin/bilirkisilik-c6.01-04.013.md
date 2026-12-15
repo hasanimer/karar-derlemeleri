@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/1474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617498300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/12/2018 tarih 2017/275 Esas 2018/813 Karar sayılı kararında;"...Davacı ... ile davalı arasında bulunan ticari ilişki kapsamında davacı tarafından davalıya bir kısım mal satışı yapıldığı, bunlara ilişkin faturalar düzenlenerek davalıya teslim edildiği, sunulan irsaliyeli faturalarda teslim alan imzasının bulunduğu, davalının buna ilişkin bir itirazının bulunmadığı, bu nedenle fatura konusu malların davalıya teslim edildiği hususunun kanıtlanmış olduğu, mahkememizce yaptırılan bilirkişi incelemesi sonucunda davacının davalıdan 20.899,65 TL alacaklı bulunduğunun tespit edildiği, davalı tarafından ödeme yönünde bir iddia veya delil ileri sürülmediği, davacılar arasındaki sigorta ilişkisi kapsamında diğer davacı ... tarafından alacak sigortası kapsamında davacı ... davalı tarafından ödenmeyen fatura bedelleri kapsamında 5.095,65 TL ödeme yapıldığı, bu nedenle sigortacı olan davacının tespit edilen alacağın bu kadar kısmı yönünden diğer davacıya halef olduğu anlaşılmış, davanın kısmen kabulüne karar verilerek aşağıdaki hüküm kurulmuştur. .."gerekçesi ile, DAVANIN KISMEN KABULÜNE, Davalı borçlunun Bakırköy ....
 
 …
@@ -39,6 +41,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KA
 
 ## İstanbul BAM 15. HD 2020/1146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606131000)
+
 3\. maddede yer alan prizlere, 4. maddesinde yer alan sıhhi tesisat izlerine, 5. maddede yer alan elektrik işlerine, 8. maddede yer alan dış cephende çelik kolonların kaplanması işine, 9. maddede yer alan Bursa beji platform işine, 11. maddede yer alan elektrik işlerine ilişkin itirazların ek raporda usulüne uygun denetime elverişli bir şekilde açıklanmamış oldukları, sözleşmede ELK.3, ELK.6, ELK.11, ELK.25 maddelerinde yer alan priz ve priz kasalarının haricinde nerede sözleşme dışı priz kullanıldığının açıklanmadığı, ek raporda "kök raporda sıhhi tesisat işleri ek işler kapsamında gösterilmemiştir" denmesine rağmen kök raporun 26. sayfasında sıhhi tesisat için kapak yapımı işinin sözleşme dışı işler içinde sayılmasına açıklık getirilmediği, 5. ve 11. maddelerde belirtilen elektrik işlerinin sözleşme dışı mahallerde yapılan işler olduğu belirtilmekle birlikte, bunun ayrıntısına denetime elverişli şeklide yer verilmediği, sözleşme dışı mahallerin raporda net bir şekilde belirtilmesi gerektiği, kök raporun 24. sayfasında yer alan dış cephe çelik kolanların kaplanması işinin sözleşmenin İnş.39 pozunda yer alan dış cephe mantolama işi kapsamında sayılıp sayılamayacağı
 değerlendirilmeksizin ek iş olarak kabul edilip bedel belirlendiği, Bursa beji platform işini birim fiyatı belirtilmeksizin hesaplandığı anlaşılmaktadır.
 
@@ -47,6 +51,8 @@ Ayrıca rapor ve ek raporda, sözleşmenin 9. maddesi ve 3. maddesinin son kısm
 HÜKÜM: Gerekçesi açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 2. Asliye Ticaret Mahkemesi'nin 22/02/2018 tarih, 2016/183 esas, 2018/149 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2020/1102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604058200)
 
 Mahkemece; taraflar arasında düzenlenen 18/11/2013 tarihli sözleşme ile davalı sözleşmede belirtilen yerlerdeki harfiyat işini üstlendiği ve yaptığı hak ediş faturası tutarı 6.156.247,10 TL olarak davacının ticari defterlerine kayıt edildiği, davacının kanıtlanan ödeme tutarının 3.811.106,63 TL olduğuna göre davacının davalıdan bir alacağı olamayacağı, davacının davalı faturalarına itiraz etmeyip yasal ve kesin delil gücüne sahip defterlerine kaydettiğinden davacının aleyhine delil olan kendi defterleriyle davalının fatura tutarı kadar iş yapıldığını kabul etmiş olduğundan ve böylece davalının davacı defterleriyle fatura tutarı kadar işi yaptığını kanıtladığı, davacının iddia ettiği gibi fazla ödemeden kaynaklanan alacağı olmadığı gerekçesi ile davanın reddine karar verilmiştir.
 Davacı vekili istinaf başvuru dilekçesi ile; bilirkişi heyetinin de davalı tarafın dava konusu işleri yapmadığı halde fatura tanzim ettiği kanaatinde olduğunu, davalının davacıya fazladan haksız olarak 681.963,36 TL bedelli fatura kestiğini belirttiğini, bilirkişinin 1.ek raporundaki mali bilirkişi mütalaası ve HMK 222.madde gereği davacının ticari defterlerinin usulüne uygun tutulmuş olduğundan davacının bu ödemeleri yaptığını, davacı ticari defterleri ile ispat edildiğini belirttiğini, hukukçu ve teknik bilirkişinin davalının davacıya haksız olarak 681.963,36 TL bedelli fatura kestiği kanaati nazara alınarak ve süresinde sunacağı ödeme belgeleri de nazara alınarak gerekirse bilirkişi heyetinden rapor alınmasına mahkeme kararının kaldırılmasına ve rapor alınması halinde ilamın düzeltilmesine karar verilmesini talep etmiştir. Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
@@ -57,6 +63,8 @@ Mahallesi ... pafta, ...-... parselde kayıtlı taşınmazlara ait inşaat alan�
 
 ## İstanbul BAM 40. HD 2020/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581544300)
+
 Yukarıda isimleri belirtilen davacılar yönünden, İtiraz Hakem Heyetince kabul edilen uyuşmazlık konusu miktarlar her bir davacı için ayrı ayrı dikkate alındığında, verilen karar, 5684 sayılı Sigortacılık Kanunu'nun 30/12. maddesi gereğince kesin nitelikte olduğundan, her iki tarafın bu davacılar yönünden istinaf kanun yoluna başvurma hakları bulunmamaktadır. B-)Davacı ... yönünden yapılan istinaf başvurularının değerlendirilmesi: İtiraz Hakem Heyetince karara dayanak yapılan 25/05/2018 tarihli ek raporun yapılan incelemesinde, raporun HMK'nın 279.maddesinde aranılan koşullara uygun olarak düzenlendiği ve davacı vekilinin itirazlarının değerlendirildiği, raporun, denetime elverişli olduğu ve raporda herhangi bir hata bulunmadığı kanısına varıldığından, davacı vekilinin bilirkişi raporuna yönelik istinaf iddia ve itirazı yerinde değildir. Somut uyuşmazlıkta, ZMSS poliçesinin tanzim tarihi 29/07/2009, trafik kazasının gerçekleştiği tarih ise 22/09/2009'dur.
 Poliçe ve kaza tarihi dikkate alındığında 01/06/2015 yürürlük tarihli ZMSS Genel Şartları 6704 Sayılı Kanun ile 26/04/2016 tarihinde yürürlüğe girdiğinden, desteğin kusuruna denk gelen destekten yoksun kalma tazminat taleplerini teminat dışı bırakan yeni ZMSS Genel Şartları'nın işbu davada uygulanma olanağı bulunmamaktadır. Başka bir deyişle, eski ZMSS Genel Şartları gereğince davacının destekten yoksun kalma tazminatı, ZMSS teminatı içerisinde bulunduğundan, davalı vekilinin bu yöndeki istinaf iddia ve itirazı yerinde değildir. KTK'nın 109/2 maddesinde, eylemin bir suç teşkil etmesi halinde tazminat talebinin ceza dava zamanaşımına tâbi olacağı öngörülmüştür. Somut uyuşmazlıkta, davaya konu haksız fiil, TCK'nın 85/1. maddesi kapsamına giren bir suç oluşturduğundan, TCK'nın 66/1-d maddesi gereğince 15 yıllık zamanaşımına tâbidir. Olay 22/09/2009 tarihinde gerçekleşmiş, işbu başvuru ise 22/03/2017 tarihinde yapılmıştır. Buna göre KTK'nın 109/2.maddesinde öngörülen ceza dava zamanaşımı süresi dolmadığından, davalı vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde değildir.
 
@@ -65,6 +73,8 @@ Poliçe ve kaza tarihi dikkate alındığında 01/06/2015 yürürlük tarihli ZM
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1- Taraf vekillerinin davacılar ..., ... ve ... hakkındaki yapılan istinaf başvurularının HMK'nın 352/1-b maddesi gereğince ayrı ayrı reddine; 2- Davacı ... hakkındaki istinaf başvurularının HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576474200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 27/06/2018 tarih ve 2016/667 Esas - 2018/709 Karar sayılı kararında; " ...
 
@@ -80,6 +90,8 @@ belirttiği halde, mahkemece 27/06/2018 tarihli duruşmada usule aykırı olarak
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KABULÜ ile; 1-İstanbul 3. Asliye Ticaret Mahkemesi' nin 27/06/2018 tarih ve 2016/667 Esas - 2018/709 Karar sayılı kararının HMK' nın 353/1-a6 maddesi uyarınca KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 13. HD 2019/1548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541234000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk derece Mahkemesi 13/06/2018 tarih ve 2016/981 Esas - 2018/702 Karar sayılı kararında; "...Borçlu her ne kadar yetkiye itiraz etmiş ise de yetkili icra dairesine itiraz dilekçesinde bildirmemiştir. Yetki itirazında tarafın doğru icra dairesini bildirmesi gerekir.
 
@@ -98,6 +110,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 
 
 ## İstanbul BAM 37. HD 2019/1345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498542900)
+
 Ek raporun ( 101.135,24 TL) dışındaki bilirkişi raporlarındaki borçların tamamını ret ettikleri, 1.010.096,05 TL'yi davalı karşı davacı ...' dan faizi ile birlikte talep ettikleri, ...' a iş yapan kendileri gibi bir çok firma bulunduğunu, bu firmalardan hiç birinin kat karşılığı seçimlik hakkını kullanmadığını, bunun bir seçimlik hak değil bir dayatma olduğunu ve yüklenici olarak kat karşılığı yada hasılta paylaşımı seçimi yapmamış olmalarının işin taahüt sözleşmesi niteliğini değiştirmediğini, .... iş yapıldıkça hak ediş karşılığı ödeme yaptığını, hiçbir noktada firmalarına müdahale hakkı tanımadığını firmaları ile ... arasındaki sözleşme; işin anahtar teslimi tabir edilen şekilde yükleniciye belli bir meblağ karşılığında yaptırılması işi olduğunu ve hasılat paylaşımı işinde arsa sahibi Pasif , Müteahhit Aktif olan taraf olduğunu ancak burada arsa sahibi Aktif, müteahhit Pasif konumunda olduğu beyanıyla birlikte mahkemenin tarafsızlığı hususunda tereddütleri oluştuğundan bahisle reddi hakim talebinde bulunmuştur.Reddedilen hakim tarafından, istemin reddinin gerektiği yönünde görüş belirtilmesi üzerine, dosyayı inceleyen merci tarafından reddi hâkim talebinin reddine, disiplin para
 cezasına hükmedilmesine yer olmadığına ilişkin verilen karar, davalı-karşı davacı vekili tarafından istinaf edilmiştir.Hakimin reddi HMK'nın 36.ve devamı maddelerinde düzenlenmiş olup, HMK 36.maddesi hakimin tarafsızlığından şüpheyi gerektiren önemli bir sebebim bulunması halinde taraflardan birinin hakimi reddedebileceğini, hakimin de bizzat çekilebileceğini hükme bağlamıştır. Yine aynı maddede, davada iki taraftan birine öğüt vermiş ya da yol göstermiş olması, davada iki taraftan birine veya üçüncü kişiye kanunen gerekmediği halde görüşünü açıklamış olması, davada tanık veya bilirkişi olarak dinlenmiş veya hakim ya da hakem sıfatıyla hareket etmiş olması davanın dördüncü derece de dahil yan soy hısımlarına ait olması dava esnasında iki taraftan biri ile davası veya aralarında bir düşmanlık bulunması hallerinde hakimin reddi sebebinin varlığının kabul edileceği düzenlenmiştir.
 
@@ -105,6 +119,8 @@ Yukarıda belirtilen red sebepleri sıınrlı olmayıp HMK 36.maddesinde belirti
 Dosya kapsamına göre, somut olayda davalı-birleşen dosya davacısı vekilinin davanın başından beri mimar, mühendis ve hukukçudan oluşan bilirkişi heyetine dosyayı gönderemedikleri, bu sebeple Mahkemenin tarafsızlığında tereddüt oluştuğundan bahisle hakimin reddi talebinde bulunulduğu, yeniden keşif yapılması veya ek rapor alınması talebinin reddedilmiş olması HMK'nın 36.maddesinde öngörülen hakimin reddi sebeplerinden olmadığı, red sebebi olarak ileri sürülen hususların hakimin tarafsızlığından şüphe edilmesini gerektiren neden olarak değerlendirilmeyeceği, dilekçede belirtilen sair hususlar işin esası yönünden istinaf ve temyiz sebebi olduğu, mercice verilen kararın usul ve yasaya uygun olduğu anlaşılmakla istinaf talebinin reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 3. HD 2019/1078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514435200)
 
 İcra Müdürlüğünün ... esas sayılı takip dosyası sebebiyle borçlu olmadığının tespiti talebine ilişkindir.Dosyadaki bilgi ve belgelere göre, taraflar arasında düzenlenen 2 adet taahhütname bulunduğu, ilk taahhütnamenin 21/04/2014 tarihli olup, 24 ay süreli taahhüt karşılığı modem cihazı teslimini de içeren "... İş Ortağım Cepte WiFi taahhütnamesi, diğerinin ise 23/05/2014 tarihli "Alışveriş Puan Taahhütnamesi" olup, 24 ay süre ile fatura tutarının en az 750,00 TL olacağı taahhüdü karşılığında davacının 3.300,00 TL hediye çeki tercihini kullandığı anlaşılmaktadır. Dava konusu edilen fatura içeriğinin incelenmesinde, fatura bileşenlerinden 73,17 TL'lik kısmının görüşme ücreti, 2.796,61 TL'lik kısmının taahhüt iptali, bakiyesinin ise feri ücretler olduğu şeklinde düzenlendiği görülmüştür. Mahkemece yargılama sırasında bilirkişi kurulu raporu alınmış ise de, bilirkişi kurulu raporu mevcut hali ile hüküm kurmaya yeterli görülmediğinden, ilk derece mahkemesinde rapor tanzim eden bilirkişi heyetinden ek rapor alınması gerekliliği sebebiyle, HMK 356. maddesi uyarınca tahkikat duruşması açılması gerekmiştir.
 Dairemizce yapılan istinaf incelemesi sırasında alınan ek bilirkişi raporunda, davacı yanın fatura hesabı adı altında bulunan tüm hatlarını 30/06/2014 tarihinde başka bir operatöre taşıdığı için davalı tarafından davacıya cayma bedeli tahakkuk ettirildiği, davalının verdiğini iddia ettiği 3.300,00 TL'lik çekten ne tür bir harcama yapıldığı hususunun dosyadaki belgelere göre izaha ve ispata muhtaç olduğu görüşü beyan edilmiştir. Davalı taraf istinaf dilekçesinde, faturaya "taahhüt iptali " adı altında yansıtılan bedelin ikinci taahütnamenin ihlali sebebiyle hediye çeki bedeli ile ilgili olduğunu, modem teslimi ve ilk taahhütname ile ilgili olmadığını ileri sürmektedir. HMK 355. maddesinde, istinaf incelemesinin, dilekçede ileri sürülen istinaf sebepleriyle sınırlı olarak yapılacağı düzenlenmiştir.
@@ -114,6 +130,8 @@ O halde davacı tarafça her ne kadar, dava konusu edilen 3.418,29 TL faturanın
 
 ## İstanbul BAM 40. HD 2019/765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570050200)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: 01/07/2016 tarihinde meydana gelen trafik kazasında, davacılar murisinin vefatı ile destekten yoksun kalma tazminatı talepli dava açılmış olup murisin gelirinin asgari ücret üzerinden hesaplanmadığı gerekçesiyle istinaf talebinde bulunulmuş ise de, yargılama sırasında aktüer bilirkişi raporuna karşı davacılar vekili tarafından ileri sürülen itirazlar kapsamında gelirin asgari ücret üzerinden hesaplanmasına ilişkin itiraz bulunulmamış, sonrasında aktüer hesabı ile ortaya çıkan miktar üzerinden davacı vekili talebini ıslah etmiştir. Bu halde, aktüer hesabında mevcut asgari ücret üzerinden yapılan hesaplama üzerine bulunan tazminat miktarı bakımından karşı taraf lehine usuli kazanılmış hak oluşmuştur. Dolayısıyla, davacının gelirin asgari ücretten daha fazla bir miktar üzerinden hesaplanması gerektiğine yönelik istinaf itirazları yerinde değildir.Davacı vekilinin anne-babaya düşen destek payları ve desteğin evlenme yaşının yanlış hesaplandığı yönündeki istinaf talepleri değerlendirildiğinde;
 
 Yargıtay uygulamalarına göre bekar olarak ölen çocuğun ileride evleneceği ve en az iki çocuk sahibi olacağı kabul edilerek, desteğin evleninceye kadar gelirinin yarısını kendi ihtiyaçları, yarısını da anne ve babası için ayıracağı varsayılarak bu dönemde desteğe iki, anne ve babaya birer pay vermek suretiyle desteğin tüm gelirine oranlandığında evlenmeden önceki dönem içinde anne ve babanın her birine %25 pay verilmesi gerektiği, desteğin ileride evlenmesi ile birlikte desteğe iki, eşe iki, anne ve babaya birer pay verilerek, yine desteğin tüm gelirinin oranlanarak anne ve babaya ayrı ayrı %16 pay ayrılması, desteğin bir çocuğunun olması durumunda iki pay desteğe, iki pay eşe, bir pay çocuğa ve birer pay anne ve babaya ayrılmak suretiyle desteğin tüm gelirine oranlandığında anne ve baba için ayrı ayrı %14 pay verilmesi, daha sonra ikinci çocuğun doğacağı varsayılarak bu kez desteğe iki, eşe iki, çocukların her birine birer ve anne ve babaya birer pay verilerek desteğin tüm gelirine oranlanarak anne ve babaya ayrı ayrı 12,5 pay verilmesinin uygun olacağı, daha sonra anne ve babadan yaşam tablosuna göre hangisi destekten çıkacaksa kalan kişiye diğerinin payının ilave edilerek destek
@@ -122,6 +140,8 @@ tazminatlarının varsayımsal hesabının yapılması gerekirken, davacı anne 
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2019/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577541000)
 
 Dava, trafik kazasından kaynaklanan rucüen tazminat istemine ilişkindir.
 
@@ -133,6 +153,8 @@ Yargıtay 17.Hukuk Dairesinin 25/12/2018 tarih, 2018/2991 Esas- 2018/12734 Karar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekili ile davalı ...Ş. vekilinin istinaf başvurularının kabulüne, HMK'nın 353/1-b/2. maddesi gereğince, İlk Derece Mahkemesi kararının (faiz başlangıç tarihi, harç ve yargılama giderlerini tarafların sorumluluk oranlarına göre hükmedilmesi yönlerinden) düzeltilmesi amacıyla KALDIRILMASINA ve esas hakkında yeniden hüküm kurulmasına …
 
 ## İstanbul BAM 13. HD 2019/236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477983600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı firma ile Almanya'ya yapılacak nakliye hizmeti konusunda anlaşmaya vardığını, yükün taşınması esnasında Bulgaristan Gümrüğünde, malın ihracata uygun olmaması gerekçesi ile aracın yola devam etmesine izin verilmediğini, davacının bu nedenle zarara uğradığını, bekleme ve navlun fatura bedeli olan 12.718,73 TL'yi davalının ödemekten imtina ettiğini, hakkında İstanbul Anadolu .... İcra Müdürlüğü' nde .... Esas dosya ile icra takibi yaptığını, davalının bu icra takibine itiraz ederek takibin durmasına neden olduğunu öne sürerek davacının itirazının iptali ile icra takibinin kaldığı yerden devamına hükmedilmesine karar verilmesi talep ve dava etmiştir.
 
@@ -152,6 +174,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davalı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 4. HD 2018/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410832300)
+
 İLK DERECE MAHKEMESİ KARARI : İlk derece mahkemesince, davalı menfi tespit davasına konu alacağa konu senetle ilgili yaptığı takipte davacının ... plakalı aracını muhafaza altına alıp yediemine teslim ettiği, aracın yediemine tesliminde hasarsızlığı konusunda tespit bulunmakla araçta sonradan oluşan hasarın davalının sorumluluğunda bulunmayacağı, davacının araç çekme , otopark bedeli ve harç bedeli olmak üzere toplam 21.852,00 TL maddi tazminat miktarını davalıdan talep edebileceği gerekçesiyle maddi tazminatın dava tarihinden itibaren faiziyle, davalının menfi tespit dosyasında ortaya çıktığı üzere sahteliği tespit edilen bono ile icra takibine girişip haciz işlemi gerçekleştirmesi sonrasında davacının elem ve ızdırabın karşılığı olarak kısmen de olsa teskin duygusu yaratmaya yönelik manevi tazminat talebinin kabulü ile 5.000,00 TL manevi tazminatın dava tarihinden itibaren faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 
 …
@@ -167,6 +191,8 @@ Somut olayda, duran icra takibinin alacaklının takibe devam etmesine engel old
 Tarafların istinaf başvurusunun KABULÜNE, HMK’nın 353/1-a-6 maddesi gereğince, İstanbul Anadolu 5.Asliye Ticaret Mahkemesinin 2015/160 Esas, 2017/431 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/624 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403175100)
 
 Dava, tek taraflı trafik kazasında yaralanan başvuru sahibinin, yolcu olarak içinde bulunduğu aracın zorunlu mali sorumluluk sigorta şirketinden sürekli sakatlık tazminatı istemine ilişkindir.
 

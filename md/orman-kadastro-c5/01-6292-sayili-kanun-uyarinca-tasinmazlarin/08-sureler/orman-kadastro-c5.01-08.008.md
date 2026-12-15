@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2014/2463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107526700)
+
 Davacı Hazine, Sinop Merkez İlçesi, ... Köyü 245 parsel sayılı taşınmazın tapuda davalı H.. Y.. adına kayıtlı olduğunu, yörede yapılan 2/B madde uygulaması ile taşınmazın Hazine adına orman sınırları dışına çıkarıldığını, taşınmazın kısmen 2/B alanında olduğunu iddia ederek taşınmazın tapu kaydının iptali ile 2/B niteliğiyle Hazine adına tesciline karar verilmesini talep etmiştir.
 
 Mahkemece; davanın kabulüne, 23/11/2009 tarihli bilirkişi rapor ve eki krokisinde (A1) ile gösterilen alanın tapu kaydının iptali ile 2/B niteliğiyle, (A2) ile gösterilen alanın ise orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm dahili davalı S.. G.. tarafından temyiz edilmiştir.
@@ -32,6 +34,8 @@ O halde, yukarıda yapılan açıklamalar ışığında, mahkemece karar tarihin
 SONUÇ: Yukarıda açıklanan nedenlerle; dahili davalı S.. G..'nun temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/1919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378218000)
 
 Mahkemece davanın kabulüne, dava konusu taşınmazın tapu kaydının iptali ile 6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına tapuya tesciline karar verilmiş, hükmün davacılar ve davalılar vekili tarafından temyiz edilmesi üzerine; Dairenin 09.05.2012 gün ve 2011/15674 - 2012/6911 sayılı kararıyla, "karar tarihinden sonra yürürlüğe giren 6292 sayılı kanunun uygulanması gerektiği"ne değinilerek bozulmuştur.
 
@@ -45,6 +49,8 @@ olduğu gibi 2/B'lik alanda kalan tapu kaydının iptali ve tescil olarak kabul 
 
 ## Yargıtay 20. HD 2014/1556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107287800)
+
 Davacı Hazine, tapuda davalı adına kayıtlı .. Köyü 497 parsel sayılı 5000 m² yüzölçümlü taşınmazın kesinleşen orman tahdidinde 2/B madde niteliğiyle orman sınırları dışına çıkarılan yerlerden olduğu iddiasıyla, 2/B niteliğinde olan bölümünün tapu kaydının iptaliyle Hazine adına tesciline karar verilmesi istemiyle dava açmıştır.
 
 Mahkemece davanın kabulüne, çekişmeli taşınmaz içinde kalan ve 04/04/2011 tarihli bilirkişi raporunda (B) harfi ile işaretli işaretli 1072,42 m²’lik bölümün tapu kaydının iptaliyle, davacı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
@@ -56,6 +62,8 @@ Ayrıca, 6292 sayılı Kanun gereğince sonuçlandırılan bu tür davalarda yar
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı M.. U..’ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/1492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378295400)
 
 Davacı Hazine, Doğanşehir Asliye Hukuk Mahkemesine verdiği 15.10.2010 tarihli dava dilekçesi ile; dava konusu Küçüklü Köyü 46 ada 1 nolu 2125 m2 yüzölçümlü parselin, davalıların murisi ....adına tapuda kayıtlı olduğunu, 3402 sayılı Kanun gereğince yapılan orman kadastrosu ve 2/B madde uygulaması ile önce orman sınırı içine alınıp, sonra nitelik yitirmesi nedeniyle orman sınırları dışına çıkarıldığını ve bu işlemin 02.09.1988 tarihinde kesinleştiğini iddia ederek, tapu kaydının iptali ile Hazine adına tesciline karar verilmesini istemiştir.
 
@@ -71,6 +79,8 @@ Mahkemece, davalıların 6292 sayılı Kanun gereğince İdareye başvurup başv
 
 ## Yargıtay 20. HD 2013/6888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530245500)
+
 Davacı ..., 23.03.2009 tarihli dilekçesiyle, .... Köyü 76 sayılı parselin tapuda kendi adına olduğu, satın aldıkları tarihte tapu kaydında her hangi bir kısıtlama olmadığı halde, Orman Yönetimin açtığı tapu iptal tescil ve elatmanın önlenmesi davasının kabulüne, parselin tapu kaydının iptaline ve bilirkişi raporunda (A) harfi ile gösterilen 4464 m2 bölümünün orman niteliğiyle Hazine adına tapuya tesciline ilişkin....
 
 …
@@ -85,9 +95,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... vekilinin vekâlet ücreti
 
 ## Yargıtay 20. HD 2013/116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246370300)
+
 Dairemiz kararı bu konulara cevap teşkil edecek nitelikte olduğu gibi, 6831 sayılı Kanun 11/4 maddesi gereğince, sınırlaması kesinlemiş devlet ormanlarının bu niteliğiyle tapuya kayıt edileceği öngörüldüğü gözetilerek, çekişmeli parselin orman sınırları içinde kaldığı belirlenen 1462,00 m2 bölümünün orman niteliğiyle Hazine adına tapuya tesciline karar verilmesi gerekirken, bu bu bölümün kadastro dışı bırakılmasına karar verilmesi doğru değilse de, karar düzeltme isteminde bulunan aleyhine bozma yapılamacağına, tapusu iptal edilen bu bölümün, 6831 sayılı Kanunun 11/4 maddesi gereğince orman niteliğiyle Hazine adına tapuya tescili sağlanabileceğine, 6292 sayılı Kanunun kesinleşen orman kadastrosu sınırları içindeki yerlerle değil, 6831 sayılı Kanunun 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarılan yerlerle ilgili olduğuna göre, davalı gerçek kişinin karar düzeltme istemi yerinde değildir.
 
 ## Yargıtay 20. HD 2012/12344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819323200)
 
 Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyünde 382 sayılı parselin güneyinde bulunan taşınmazın, tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medenî Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, ...aleyhine açılan davanın husumet yokluğundan reddine, Hazine ve Koruluk Köyü aleyhine açılan davanın kabulü ile 31/08/2010 tarihli ... bilirkişi raporunda (A) ile işaretli 1038,99 m2, (B) ile işaretli 2777,47 m2 ve (C) ile işaretli 82,91 m2 yüzölçümlü bölümlerin, davacı adına tapuya tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
 
@@ -99,6 +113,8 @@ Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyünde 382 sayıl
 SONUÇ; Yukarıda açıklanan nedenlerle, Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 08/11/2012 günü oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2012/10768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45507300)
 
 "İçtihat Metni"ÖZET: 6831 SAYILI ORMAN YASASI’NIN 2/B MADDESİ GEREĞİNCE HAZİNE ADINA ORMAN SINIRLARI DIŞINA ÇIKARILAN ALANLARA İLİŞKİN TAPU KAYDINA KONULAN ŞERHLERİN SİLİNMESİ, BU ALANLAR İÇİN HAZİNE TARAFINDAN DAVA AÇILMASI, AÇILAN DAVALARDAN VAZGEÇİLMESİ YA DA DAVALARIN DURDURULMASI, TAPUSUNUN İPTALİNE KARAR VERİLEN TAŞINMAZLARIN TEKRAR TAPU SAHİBİNE İADESİ GİBİ KONULAR 6292 SAYILI YASA İLE DÜZENLENMİŞ OLUP, BU DÜZENLEMELERİN DAVA KONUSU TAŞINMAZIN NİTELİĞİNE VE DURUMUNA GÖRE, GÖRÜLMEKTE OLAN DAVAYA ETKİSİ OLUP OLMADIĞI YEREL MAHKEMECE DEĞERLENDİRİLMELİDİR.
 

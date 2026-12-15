@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2020/694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586482300)
+
 Davacı vekili, müvekkilinin 15/09/1986 tarihli karar ile davalı kooperatif ortaklığına kabul edildiğini, üyeliğinin devamında tüm kooperatif toplantılarına katıldığını, ancak kooperatifin inşaat işlerinin başlamasından sonra bilgi verilmediğini, müteahhit ile kooperatif arasında sorun yaşandığını, müvekkilinin üyelikten çıkartıldığını haricen öğrendiğini, tüm yükümlülüklerini yerine getirdiğini ileri sürerek üyeliğinin tespiti ile tahsis olunan dairenin teslim edilmesi, mümkün değilse daire bedelinin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -35,6 +37,8 @@ Mahkeme kararının gerekçesinde davacının üye olmadığı kabul edilmiş ve
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2019/12600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520400100)
 
 Davacı vekili, davacının davalı işyerinde 09.04.2001 tarihinden 02.12.2013 tarihine kadar çalıştığını, iş akdinin işverence haksız olarak feshedildiğini, davacının şirket müdürü olduğunu, aylık 6.104,00-TL ücret aldığını ileri sürerek, kıdem tazminatı, prim, fazla mesai ücreti, genel tatil ücreti, hafta tatili ücreti ve yıllık izin ücreti alacaklarının davalıdan tahsilini istemiştir.
 
@@ -57,6 +61,8 @@ Temyiz edilen kararın açıklanan nedenden dolayı BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/4103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546929300)
+
 Davacı vekili, davalı kooperatif tarafından 19.07.2013 tarihinde yapılan genel kurul toplantısı ile gerek 1163 Sayılı Kooperatifler Kanunu’na gerekse kooperatif ana sözleşmesine aykırı kararlar alınmış olduğunu, davacıyı ihraç etme amacıyla ve tamamen kötü niyetli olarak kararlar alınmış olduğunu, alınan kararlar şirket ana sözleşmesine aykırı olduğu gibi toplantı usulüne uygun tebligat ve bildirimler yapılmadan gerçekleştirilmiş olduğunu,dava dışı ... toplantıya katılmadığı gibi atılan imzanın da kendi eli ürünü olmadığını, toplantıya katılmayan üyeler sanki katılmış gibi gösterilip toplantı yeter sayıları sağlanmaya çalışılarak ve başkası adına imza atılmak suretiyle alınan kararların hukuki geçerliliğinin olmadığını, buna rağmen söz konusu toplantı tutanakları ve raporlar genel kurul kararı ile onaylanmış ve üyeler ibra edilmiş olduğunu, 1163 Sayılı Kooperatifler Kanunu' nun 23. maddesine aykırı kararlar alındığını, davalı kooperatifin 19.07.2013 tarihli genel kurul toplantısında keyfi olarak yönetim kuruluna verilen ihraç ve sair yetkilerle yaratılan haksızlığın ve mağduriyetin giderilmesi gerektiğini ileri sürerek genel kurul kararlarından 6,7, 8 ve 9 no.lu maddelerinin
 iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -73,6 +79,8 @@ Kooperatifler Kanunu'nun 53. maddesi ‘... yazılı kimseler kanuna, ana sözle
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün gerekçesi değiştirilerek ONANMASINA …
 
 ## Yargıtay 23. HD 2019/637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481310800)
 
 Davacı vekili, müvekkilinin üyesi bulunduğu davalı kooperatiften satın aldığı 4 adet dairenin, taahhüt edilen sürede teslim edilmediğini, bu nedenle dairelerin kiraya verilemediğini ve gelir kaybı oluştuğunu ileri sürerek toplam 156.000,00 TL tutarındaki zararının, ihtarnamenin tebliğ tarihi olan 30.11.2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -92,6 +100,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 23. HD 2018/5904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468303600)
+
 Davacı vekili; davalının ortağı olduğu kooperatife olan borcu nedeniyle ....395,05 TL asıl alacak, ....643,69 TL işlemiş faiz nedeniyle ... takibi başlatıldığını, davalının asıl alacağın ....955,68TL'lik kısmı ile faiz alacağının tümüne itirazda bulunduğunu, davalının itirazının haksız olduğunu, alacağın kabul edilen ve kesinleşen ....439,37 TL.lik kısmının fer'ileriyle davalı tarafından takip dosyasına ödendiğini, davalının 06.04.2014 tarihindeki genel kurul itibariyle mevcut borçları için ödemeleri de dikkate alınarak takip tarihine kadar faiz işletildiğini, faizin Nisan 2014 ayında muaccel bakiye ....939,37 TL asıl alacaktan aidat ödemesinin gecikmesi ile işletilmeye başlandığını, davalının Mayıs 2014 ayında çek ile ....000,00 TL ve Haziran 2014 ayında çek ile ....500,00 TL ödeme yaptığını, yapılan ödemelerin öncelikle işlemiş faizin mahsup edildiğini, ödemeden kalan ana paradan mahsup edildiğini, takip tarihine kadar diğer aylarda bakiye alacak üzerinden aylık % ... faiz işleterek takip talebindeki faizin elde edildiğini, aylık %... olarak genel kurul toplantısında kararlaştırıldığını, takibe konu alacağın ....439,37'lik kesinleşen ve taraflarına ödenen kısmı ile de öncelikle
 faiz borcunun mahsup edildiğini, itiraz tarihi itibariyle ....395,05 TL asıl, 204,00 TL faiz olmak üzere toplam ....599,05 TL alacaklarının mevcut olduğunu belirterek itirazının iptaline, takibin devamını talep ve dava etmiştir.
 
@@ -104,6 +114,8 @@ Kooperatif genel kurul kararları iptal edilmediği sürece geçerlidir. Koopera
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddiyle, sonucu itibariyle doğru olan kararın, gerekçesi değiştirilmek suretiyle ONANMASINA …
 
 ## Yargıtay 23. HD 2018/5820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467933300)
 
 Mahkemece iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, asıl ve birleşen davalarda genel kurul gündeminin .../b maddesinde alınan eskalasyon yapılmamasına yönelik kararın ....maddesinde alınan ortak ödemelerinin 31.07.2013 tarihine kadar 300.000,00 TL.ye tamamlanması, gündemin .... ve .... maddesindeki yönetim ve denetim kurulu raporlarının aklanmasına dair kararların kanun, ana sözleşme ve iyi niyet kurallarına aykırı olmadığı, dava tarihi itibari ile asıl davada davacı ...'ın 37.500,00 TL. ana para, ....037,... TL. gecikme cezası, birleşik davacı ...'ın 49.465,61 TL. ana para, ....192,...
 
@@ -119,6 +131,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle asıl ve birleş
 
 ## Yargıtay 15. HD 2018/3056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432589900)
+
 Yüklenici kooperatifin 16.06.2007 tarihinde yapılan 2016 yılı olağın genel kurul toplantı tutanağının gündem başlıklı bölümünün 5. maddesi 2. paragrafında öneri üzerine arsa sahiplerine verilecek 5885 ada 13 parseldeki B blok zemin kat kuzey dairenin verilmesine yönetim kurulu yetkili kılınmış ise de, genel kurulca verilen bu yetkiden sonra 5885 ada 13 parseldeki B blok zemin kat kuzey dairenin arsa sahiplerine bağış, satış gibi nedenlerle devri ile ilgili tapuda herhangi bir resmi işlem yapılmamış, satış vaadi sözleşmesi düzenlenmemiştir. Bunların dışında tüm arsa sahipleri ile yüklenici arasında arsa payı karşılığı inşaat sözleşmesi'nin B blok 2 nolu bağımsız bölüm yönünden değiştirilmesine yönelik noterde tadil sözleşmesi de düzenlenip imzalanmamıştır.
 
 Söz konusu genel kurul kararında bahsedilen bağımsız bölüm tapuda kayıtlı olup genel kurul kararının alındığı tarihte yürürlükte 818 sayılı Borçlar Kanunu'nun 213, Türk Medeni Kanunu'nun 706, Tapu Kanunu'nun 26 ve Noterlik Kanunu'nun 60. maddeleri uyarınca tapulu taşınmazların devri ya da devrinin taahhüdünün resmi şekilde yapılması zorunlu olup, resmi şekilde yapılmadığından geçersiz olduğu gibi alınan bu kararın kat karşılığı inşaat yapım sözleşmesindeki paylaşımın değiştirilmesi işlemi olduğu kabul edilse dahi, yüklenici kooperatif bu işlemle kendisi ve üyelerinin durumunu ağırlaştıracak bir işlem yapmış olacağından, tadil sözleşmesinin de 818 sayılı Borçlar Kanunu'nun 12. maddesi gereğince resmi şekilde yapılması zorunlu olduğu ve resmi şekilde yapılmadığından geçersizdir.
@@ -128,6 +142,8 @@ Söz konusu genel kurul kararında bahsedilen bağımsız bölüm tapuda kayıtl
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle arsa sahipleri ..., ..., ..., ..., ... ve ...'nın tüm, yüklenici kooperatifin diğer temyiz itirazları reddine, 2. bent uyarınca kabulü ile hükmün birleşen 2009/470 Esas sayılı dosya davalısı asıl ve diğer birleşen dosyalar davacısı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/2685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421663600)
 
 Davacı vekili, davalının üyeliği devir yoluyla aldığını ve 2. Blok Zemin 2 no’lu dairede oturmaya başladığını, ancak aidat borçlarını ödemediğini, bu nedenle 15.11.2013 tarihinde üyelikten ihraç edildiğini, kararın kesinleştiğini, ancak dairede oturmaya devam ettiğini ve tahliye etmediğini ileri sürerek, 6.000,00 TL kira bedelinin tahsili ile davalının müdahalesinin men'ine karar verilmesini talep ve dava etmiş, 09.04.2015 havale tarihli dilekçesiyle, talebini 20.880,00 TL arttırarak, 26.880,00 TL’nin tahsilini istemiştir.
 
@@ -142,6 +158,8 @@ Bu durumda mahkemece, davalıdan ihraç tarihinden sonra aidat alınıp alınmad
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246391200)
 
 Davacılar vekili, davalı ....Yapı Kooperatifi'nin yönetim kurulunun 03.05.2013 tarih ve 666 sayılı "Gündem" başlığı altındaki 10,11,12 ve 13 numaralı gündem maddelerinin tedbiren iptal edilmesini talep ettiklerini, bu maddelerin davalı kooperatifin eski yöneticilerin ceza ve sorumluluk davalarında verilecek kararı etkilemek amacına yönelik olduğunu, kanunen suç olan eylemi genel kurulun suç saymama ya da affetme gibi tasarrufu olamayacağını, iyiniyet kurallarına aykırı ve mahkeme kararına karşı direnme olarak nitelenecek şekilde hazırlandığını ileri sürerek, 03.05.2013 tarih ve 666 sayılı yönetim kurulu kararının 10,11,12 ve 13. gündem maddelerinin iptalini talep ve dava etmiştir.
 
@@ -158,6 +176,8 @@ Davacı kooperatif üyeleri, davalı kooperatifin genel kurulu yapıldığında 
 SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2015/7991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162277700)
 
 Davacı vekili, müvekkilinin hisse sahibi olduğu arsa üzerinde bir inşaat yapılması için kooperatif kurulması amacıyla müvekkilinin bedel ödemeksizin daire sahibi olmak üzere davalılardan .. .. vekalet verildiğini, davacının arsa payına dört bağımsız bölümün karşılık gelmesi gerektiğini, .. .. organizasyonu ile ... kurulduğunu, hazirun cetvellerinde müvekkilinin üye olarak yer aldığını, davalı kooperatifin bu kooperatifi devraldığını, müvekkiline dairelerin verilmediğini ileri sürerek, davacının dört daire için üyeliğinin tespitini, bunun mümkün olmaması halinde davalı .. .. vekalet yetkisini gereği gibi ifa etmemesi nedeniyle dairelerin rayiç bedelinin tahsilini talep ve dava etmiştir.
 
@@ -178,6 +198,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/7101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132719400)
+
 Davalı vekili, davaların reddini istemiştir.
 
 …
@@ -194,6 +216,8 @@ Sanayi ve Ticaret Bakanlığı'nın 27.02.2008 tarihli yazısının 5. maddesind
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davacı H.. A.. vekilinin karar düzeltme isteminin reddine, (2-a) numaralı bentte açıklanan nedenlerle, asıl davada davacı M.. T.. vekili ile birleşen davada davacı K.. K..r vekilinin diğer karar düzeltme itirazlarının reddine, (2-b) numaralı bentte açıklanan nedenlerle, karar düzeltme itirazlarının kabulü ile Dairemizin 22.09.2014 tarih ve 5358 E., 5833 K. sayılı onama ilamı anılan kararlar yönünden kaldırılarak, yerel mahkeme kararının asıl davada davacı M.. T.. ve birleşen davada davacı K.. K.. yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201922600)
 
 Dosya kapsamından, davacı tarafça aynı taleple kooperatife başvurulduğu, yönetim kurulunun 09.12.2013 tarihli yazısında doğu cephesinin imarlı arsa oluşu, güney cephesinin karakol inşaatı nedeniyle yolun yapılamaması ve kapalı oluşu, doğu cephesinin şu an için yürüyüşe elverişli olmaması nedenleriyle yapılamadığı, ...
 Belediyesi ile yapılan görüşmelerde söz konusu yolların 2013 programına alındığı, yolların elverişsizliği nedeniyle şu an talebinin karşılanamadığı, gerekli çevre düzenlenmesi yapıldıktan sonra başvurunun değerlendirilebileceği hususlarına yer verildiği, davacının bu hususu genel kurul gündemine taşıyabilmek için 1163 sayılı Kooperatifler Kanunu'nun 46. ve anasözleşmenin 31. maddesindeki yeterli imza sayısını toplayamadığı, mahkemece yapılan keşif sonrasında düzenlenen bilirkişi raporunda, ''11069 adadaki ana giriş kapısının işlevsel hale getirilmesinde ve bu adaya güney cepheden 1,00 mt genişliğinde yaya giriş kapısı açılmasında onaylı vaziyet planına göre engelleyici bir durumun olmadığı, kapının açılıp açılmaması konusunda Kooperatifler Yasası'nda bağlayıcı herhangi bir maddenin mevcut olmadığı, sitenin kullanılmaya başlamış olması sebebiyle 634 sayılı Kat Mülkiyeti Yasası hükümleri çerçevesinde değerlendirilmesi gerekmekte olup, 42. madde ek fıkra doğrultusunda, davacının görme ve işitme engelli olması ve yapılacak olan işlerin ana binaların statik açıdan dayanım güvenliğine zarar verecek nitelikte olmaması sebebiyle yaya giriş kapısının açılmasının mümkün olduğu '' görüşünün

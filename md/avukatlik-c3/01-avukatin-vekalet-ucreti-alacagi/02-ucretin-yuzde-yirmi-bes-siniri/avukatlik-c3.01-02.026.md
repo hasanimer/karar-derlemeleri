@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2022/7486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772732900)
+
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -38,6 +40,8 @@ toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı t
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu fıkrasında yer alan “5.100,00” rakamlarının silinerek yerine “2.550,00” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2022/7485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767396800)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
@@ -56,6 +60,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehin
 
 ## Yargıtay 10. HD 2022/7484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772622300)
+
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -72,6 +78,8 @@ toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı t
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu fıkrasında yer alan “5.100,00” rakamlarının silinerek yerine “2.550,00” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2022/1667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748290200)
 
 Davalı ... Uzmanlar Denizcilik Tic. ve San.
 
@@ -90,6 +98,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan Bölge Adl
 …
 
 ## Yargıtay 9. HD 2021/8488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692409000)
 
 Davacı vekili, müvekkilinin 11.08.2007-31.03.2016 tarihleri arasında davalı nezdinde çalıştığını, iş sözleşmesinin davalı tarafından haksız yere feshedildiğini, davacıya aylık ücretin dışında hiçbir koşul ileri sürülmeden 3 ayda bir vekalet ücreti ödeneceğinin belirtildiğini, vekalet ücretinin temel ücrete dahil edildiğini, bu konuyla ilgili olarak düzenlenmiş banka yönetmelikleri bulunduğunu, vekalet ücretlerinin banka nezdinde açılmış vekalet ücretleri havuzunda toplandığını, toplanan tutarların 3 ayda bir hukuk baş müşaviri tarafından hazırlanan listeye göre ödendiğini, davalı bankanın iç mevzuatında sözleşmeli avukat tarafından tahsil edilen tutarların %50’sinin avukatlara dağıtılması gerektiğini ancak davalı banka tarafından karşı taraf vekalet ücretlerinin %25’inin vekalet ücreti havuzuna aktarıldığını, kalan %25’inin ise gelir kaydettiğinin öğrenildiğini, daha sonra hazırlanan listenin ilgili birime gönderildikten sonra ikinci bir kesintiye uğradığını, davalı bankanın bu kesintileri gizlediğini, davalı bankanın ...
 
@@ -110,6 +120,8 @@ Sonuç: Temyiz olunan İlk Derece Mahkemesi kararının ve bu karara karşı ist
 
 ## Yargıtay 9. HD 2021/7172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659472100)
+
 Davacı vekili, müvekkilinin davalı işyerinde 2007 tarihinde “Avukat” görev seviyesinde işe başladığı, 2009 yılında terfi ederek “Raportör Avukat” ve 2012 yılında yine terfi ederek “Müşavir Avukat” olduğunu, davalı işyerinin 2012–2016 Ocak tarihleri arasında iş sözleşmesi gereği davacıya her yıl Ocak-Nisan-Temmuz ve Ekim aylarında yapmış olduğu ve İş Kanunu kapsamında ücret mahiyetinde olan vekalet ücreti ödemelerini iş sözleşmesine, iş sözleşmesinin eki mahiyetindeki kendi iç mevzuatına ve müstekar hale gelmiş işyeri uygulamalarına aykırı olarak %30 kesinti ile ödendiğini öğrendiklerini,bu nedenle davalı aleyhine ...
 
 …
@@ -126,6 +138,8 @@ SONUÇ: Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı se
 
 ## Yargıtay 3. HD 2021/4460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689950100)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, açılan işbu davanın ve birleşen davanın kısmen kabulü ile, davalı ...'nın Bakırköy 17. İcra Müdürlüğü'nün 2012/5932 Esas sayılı takip dosyasına yapmış olduğu itirazın ana alacağın 6.195,00 TL üzerinden takibin devamına ve ana alacağa takip tarihinden itibaren yasal faiz uygulanmasına, bunun dışındaki davacı taleplerinin ayrı ayrı reddine karar verilmiş; hüküm, davalılarca temyiz edilmiştir.
@@ -141,6 +155,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle davacının sair temyiz itirazla
 
 ## Yargıtay 3. HD 2021/3948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680590400)
+
 Davacı, 01.08.2010 tarihli avukatlık ücret sözleşmesi ile davalı şirketin hukuki danışmanlık ve vekillik görevini üstlendiğini diğer davalıların da sözleşmeye müteselsil kefil sıfatıyla imza attığını, sözleşmede müşavirlik işi için aylık ücret ödeneceği bunun yanında kesinleşmiş ilam ve icra takibi dosya alacağının da %25inin vekalet ücreti olarak ayrıca ödeneceğinin kabul edildiğini, kendi üstüne düşen edimleri gereği gibi ifa etmiş olmasına rağmen aylık ücret ve masraflarının ödenmediğini, ihtar çekerek ödenmeyen ücretinin 2 ay içinde ödenmemesi halinde sözleşmenin 13. maddesi gereği bir yıllık müşavirlik ücretinin, kesinleşmiş ilam ve icra takibi dosya alacaklarının %25 oranında akdi vekalet ücreti ile icra ve dava vekalet ücretlerinin muaccel hale geleceğini bildirdiğini, davalının yine de ödeme yapmadığını, hakkındaki icra takibine de haksız olarak itiraz ettiğini ileri sürerek davalıların İstanbul 36.İcra Dairesinin 2012/3822 sayılı dosyasındaki icra takibine yapmış olduğu itirazın iptaline, alacağın %40ından az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 …
@@ -148,6 +164,8 @@ Davacı, 01.08.2010 tarihli avukatlık ücret sözleşmesi ile davalı şirketin
 SONUÇ:1. bentte açıklanan nedenlerle tarafların karar düzeltme taleplerinin reddine, 2.bentte açıklanan nedenlerle düzeltilmesi talep edilen Yargıtay (kapatılan) 13. Hukuk Dairesinin 2016/22583 E. 2018/5399 K. sayılı bozma ilamının 1. bendi ile 2. bendindeki gerekçede yer alan " ... ve ...'ün" ifadelerinin "... ve ... ile ...'nın" olarak değiştirilmesi ve sonuç kısmının 4. satırındaki " davalılar ... ve ..." ifadesinden sonra gelecek şekilde ... isminin yazılması suretiyle DÜZELTİLMESİNE …
 
 ## Yargıtay 3. HD 2021/3943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667325200)
 
 Davacı, davalının görev sırasında mayın patlaması sonucunda malul kalması nedeniyle açılacak maddi manevi tazminat davasında kendisini temsil etmesi için vekalet verdiğini, sigorta şirketine ve ... Bakanlığı'na başvurduğunu ardından ... 1.İdare Mahkemesi 2008/2682 esas sayılı dosyası ile 200.000 TL maddi 100.000 TL manevi tazminat davası açtığını bu davanın yetkisizlik ile ...
 
@@ -170,11 +188,15 @@ SONUÇ: 1. bentte açıklanan nedenlerle davalının sair temyiz sebeplerinin re
 
 ## Yargıtay 23. HD 2020/2701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599942600)
+
 Av.K.nun 166/2. fıkrasında “sözleşme ile kararlaştırılan ve hakim tarafından takdir olunan ücretin” cümlesinde “veya” bağlacı kullanılmayarak “ve” bağlacının kullanılması dahi tarafların, mahkemenin takdir ettiği ücretin üstünde bir ücret kararlaştırmaları halinde, bu ücretin afaki olacağı, üçüncü kişilerin hakkını etkileyeceği dolayısıyla taraflar arasında kararlaştırılan ücretin sıra cetvelinde öncelikli olabilmesi için, ilamda asıl edimin eklentisi olarak ya da konusu vekalet ücreti olan bir davada ilama bağlanmış olması gerektiği düşünülerek bilinçli olarak tercih edilen bir bağlaçtır.
 
 Kanun hükmü böyle yorumlanıp uygulanmadığı takdirde, hukuki güvenlik zafiyete uğrayacak ve çözümsüz olaylar ortaya çıkacaktır. Örneğin, avukatlık sözleşmesinin dava açılmadan önce yapılması mümkündür. Av.K. nın 164. maddesinde “Avukatlık ücretinin, dava veya hükmolunacak şeyin değeri yahut paranın yüzde yirmi beşini aşmayacak şekilde kararlaştırılabileceği” belirtildiğine göre; taraflar 100.000 TL lik bir dava için % 25 (yani 25.000 TL) vekâlet ücreti kararlaştırmış olmalarına rağmen dava sonunda 10.000 TL ye hükmedilmesi ve bu meblağla ilgili sıra cetveli yapılması halinde, sıra cetveline konu paranın tamamı, rüçhaniyeti olan vekâlet ücretini karşılamayacaktır. Keza, her sıra cetveli yapılma aşamasında diğer alacaklıları zarara uğratmak için üst sınır olan % 25 oranında bir sözleşme yapılıp icra dairesine sunulacak veya taraflar arasında gerçek sözleşme sunulmayarak üst sınırdan muvazaalı olarak düzenlenen vekâlet sözleşmesi icra dairesine sunularak hacze iştirak eden diğer alacaklıların önünde cetvelde yer alınacaktır. Kanun koyucunun izah edilen veya benzeri örnekleri arzuladığını kabul etmek mümkün değildir.
 
 ## Yargıtay 13. HD 2019/12633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646035100)
 
 Davacı, avukat olduğunu, davalı ile ... ... 2.
 
@@ -195,6 +217,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın d
 
 ## Yargıtay 23. HD 2019/5024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685117700)
+
 Davacı vekili, davalının Antalya 8. İcra Müdürlüğünün 2012/10245 E sayılı takip dosyasında 20/01/2015 tarihli derece kararı ve sıra cetveline konu birinci sıradaki alacağın muvazaalı olduğunu, ayrıca Antalya 3. İcra Müdürlüğünün 2014/1244 E sayılı dosyasındaki alacağının avukatlık ücretinden kaynaklı olması sebebiyle rüçhanlı alacaklardan olduğunu, bu sebeple birinci sırada değerlendirilmesi gerektiğini ayrıca müvekkili ...'nın davalıya karşı menfi tespit davası açtığını, öncelikle bu davanın sonucunun beklenmesi gerektiğini ileri sürerek, öncelikle Antalya 8.
 
 …
@@ -210,6 +234,8 @@ Av.K.nun 166/2. fıkrasında “sözleşme ile kararlaştırılan ve hakim taraf
 Kanun hükmü böyle yorumlanıp uygulanmadığı takdirde, hukuki güvenlik zafiyete uğrayacak ve çözümsüz olaylar ortaya çıkacaktır. Örneğin, avukatlık sözleşmesinin dava açılmadan önce yapılması mümkündür. Av.K. nın 164. maddesinde “Avukatlık ücretinin, dava veya hükmolunacak şeyin değeri yahut paranın yüzde yirmi beşini aşmayacak şekilde kararlaştırılabileceği” belirtildiğine göre; taraflar 100.000 TL lik bir dava için % 25 (yani 25.000 TL) vekâlet ücreti kararlaştırmış olmalarına rağmen dava sonunda 10.000 TL ye hükmedilmesi ve bu meblağla ilgili sıra cetveli yapılması halinde, sıra cetveline konu paranın tamamı, rüçhaniyeti olan vekâlet ücretini karşılamayacaktır. Keza, her sıra cetveli yapılma aşamasında diğer alacaklıları zarara uğratmak için üst sınır olan % 25 oranında bir sözleşme yapılıp icra dairesine sunulacak veya taraflar arasında gerçek sözleşme sunulmayarak üst sınırdan muvazaalı olarak düzenlenen vekâlet sözleşmesi icra dairesine sunularak hacze iştirak eden diğer alacaklıların önünde cetvelde yer alınacaktır. Kanun koyucunun izah edilen veya benzeri örnekleri arzuladığını kabul etmek mümkün değildir.
 
 ## Yargıtay 13. HD 2018/6554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427984800)
 
 Davacı,davalının şirketin avukatı olarak ... 7. Asliye Hukuk Mahkemesinin 24.02.2010 gün ve 2009/192 - 2010/62 sayılı ilamını ...
 

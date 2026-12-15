@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2025/3059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178749600)
+
 Malkara Asliye Hukuk Mahkemesince, "...davanın taraflarının tacir olduğu ve ticari iş kapsamında hareket ettikleri, uyuşmazlığın çözümünde Ticaret Kanunu hükümlerinin uygulanması gerektiği, dolayısıyla davanın Asliye Ticaret Mahkemesinin görev alanına girdiği ..." gerekçesiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "..Taraflar arasındaki uyuşmazlık TBK 386. Madde kapsamında düzenlenmiş alan "Ödünç verenin, bir miktar parayı ya da tüketilebilen bir şeyi ödünç alana devretmeyi, ödünç alanın da aynı nitelik ve miktarda şeyi geri vermeyi üstlendiği" mahiyette sözleşme ilişkisi bulunduğu iddiasının incelenmesi gerekmekte olup bu dava mutlak ticari davalar arasında sayılmamakta, TTK 555. Maddede düzenlenen havale ilişkisi işbu dosyanın taraflar arasında bulunmamaktadır.." gerekçesiyle görevsizlik yönünde karar vermiştir.6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir.
 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır.
 Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.Dava, karz akdine dayalı alacak iddiasına ilişkindir.Davalının tacir/esnaf kaydının bulunmadığı, gerek dava dilekçesi ile taşra cevap dilekçesi olarak kayıtlı dilekçe ve gerekse celp edilen evraka göre, davalının tacir olarak bir ticari işletme faaliyeti kapsamında ticaretle iştigal ettiğine dair bir iddia ve bilgi bulunmadığı, tam aksine davalının tarım kooperatif üyesi olup tacir düzeyinde olmayacak şekilde hayvancılık ve tarımla uğraştığı, davacının da havale yoluyla gönderdiği paraları, ortağı olduğu şirkete ait ticari işletme nam ve hesabına değil, ağıl kirasına ilişkin sözleşmesel ilişki sonrası oluşan ahbaplık münasebetine istinaden kendi nam ve hesabına gönderdiği iddiasında bulunduğu, aksi yöndeki savunmanın esası ilgilendirdiği, görev etki eden bir yanının bulunmadığı, dolayısıyla iddia olunan maddi vakıaya göre ticari işletmeyi ilgilendiren havaleden kaynaklı bir mutlak ticari davanın söz konusu olmadığı, davalının tacir
 olmaması nedeniyle nisbi ticari davanın da mevzu bahis olmadğı anlaşılmakla davaya bakmak görevi asliye hukuk mahkemesine ait bulunmaktadır.
 
 ## Adana BAM 9. HD 2025/2087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175255700)
 
 Davalılar ..., ... ve ... vekili cevap layihasında özetle, davalı ... ...'nin yabancı olduğunu, bu nedenle yabancılık teminatı yatırması gerektiğini, davacıların aynı konuda daha önce dava açtıklarını, davanın 2010/95 Esas sayılı dosyasında sürmekte olduğunu, bu dava sürmekte olduğundan işbu davanın açılmamış sayılmasına karar verilmesini, işbu dava dosyası ile yine 2010/95 Esas sayılı dosyası arasında fiili ve hukuki bağlantı bulunduğundan davaların birleştirilmesine karar verilmesini, davanın zaman aşımına uğradığını, davanın husumet yokluğu nedeniyle reddine karar verilmesini talep etmiştir.
 
@@ -43,6 +47,8 @@ A.Ş'nin ... dışında da başkaca şirketlerle iş yapıldığının anlaşıl
 Sigara Dağıtım A.Ş.'nin 2007, 2008, 2009 ve 2010 yıllarında yaptığı satışlar sonucunda yaptığı karın, satış tutarı üzerinden %2 ve %4 sektör ortalamasına göre hesaplanan kar aralığında olduğunun ve elde edilen karın sektör uygulamasına uygun olduğunun tespit edildiği, dava konusu şirketin işlerinin paravan şirketlere aktarılarak ve paravan şirketler lehine fiillerde bulunularak şirketin zarara uğratıldığının ispat edilemediği, şirketin salt zarar etmiş olmasının sorumluluk için yeterli olmadığı, davalıların kusurları ile şirketin zarar etmiş olduğunun kanıtlanması gerektiği, kanaatine varılmakla davalıların TTK 553 maddesi kapsamında sorumluluklarını gerektirir kanundan veya esas sözleşmeden kaynaklanan yükümlülüklerini ihlal ettiklerinin dosyada mevcut delillerle ispatlanmadığı, ilk derece mahkemesi kararının usul ve yasaya uygun olduğu anlaşıldığından davacılar vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun esastan reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2025/1855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184187500)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkil şirket ile davacı şirket arasında ticari ilişki olduğunu,müvekkil şirketin bazı modellerde tadil,revize ve model çalışması yapılması amacıyla davacı şirkete başvurduğunu,davacı şirketin fahiş fiyat vermesi üzerine anlaşma sağlanamadığını, işi alamayan davacı şirketin yapmadığı işlere ilişkin 2 adet fatura düzenleyerek müvekkile gönderdiğini, müvekkil şirket yetkililerinin süresi içinde Bakırköy Noterliği'nin ihtarnamesi ile faturaları iade ettiğini,müvekkilin davacı tarafa borcunun bulunmadığını savunmuş, davanın reddi ile davacı aleyhine %40 oranında kötü niyeT tazminatına hükmedilmesini talep etmiştir.
 
@@ -64,6 +70,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/1737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187513300)
 
 Davacılar vekili 15/05/2018 tarihli ıslah dilekçesinde; dava değerinin ıslahı ile, 297.000,00 TL alacağın ilk dava tarihi olan 22/04/2014 tarihi itibariyle avans faizi yürütülerek davalıdan tahsiline karar verilmesini talep etmiş olup ıslah harcını yatırmıştır.
 
@@ -115,6 +123,8 @@ Somut olayda; davacının 03/02/2022 tarihinden itibaren birinci sınıf tacir s
 
 ## Ankara BAM 27. HD 2025/929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171115100)
+
 Davacı vekili; dava dışı ... Elektronik Müh. İnş.
 
 …
@@ -132,6 +142,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 27.05.2024 gün ve 2022/226 E-2024/442 K 
 
 ## İstanbul BAM 13. HD 2025/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143964500)
+
 6102 sayılı TTK’nin 54/(2) maddesinde ise haksız rekabete ilişkin genel ilke “Rakipler arasında veya tedarik edenlerle müşteriler arasındaki ilişkileri etkileyen aldatıcı veya dürüstlük kuralına diğer şekillerdeki aykırı davranışlar ile ticari uygulamalar haksız ve hukuka aykırıdır.” şeklinde belirtilmiştir. 6102 sayılı TTK’nin 54. maddesinde haksız rekabetin amacı ve genel ilkesi belirtildikten sonra, aynı Kanun’un 55. maddesinde uygulamada sık karşılaşılan ve dürüstlük kurallarına aykırı olan bazı davranış ve fiil örnekleri sayılmıştır. (Arkan, s. 350.). Bu çerçevede bir davranış veya uygulamanın haksız rekabet teşkil edip etmediği belirlenirken öncelikle özel hüküm niteliğindeki 6102 sayılı TTK’nin 55. maddesinde sayılan hallerden birinin var olup olmadığına bakılması gerekmektedir.Bu maddede sayılan hallerden birisi söz konusu ise haksız rekabetin varlığı kabul edilecek, somut davranış veya uygulama bu maddede sayılan haksız rekabet hallerine tam olarak uymuyorsa veya bu hallerin kapsamına örnekseme yoluyla dolaylı olarak da dahil edilemiyorsa, ancak bu takdirde genel hüküm niteliğindeki 6102 sayılı TTK’nin 54/2 maddesinin uygulanması mümkün olacaktır.
 (Yargıtay Hukuk Genel Kurulu 11/03/2021 tarih, 2017/11-2475 esas ve 2021/246 karar sayılı ilamı) Davacı vekili tarafından iş akdinin sonlanmasından sonra davalının davacı ile aynı iş kolunda ...Şti.nin temsilcisi sıfatıyla davacının müşteri portföyündeki ... isimli müşteri ile iş ilişkisine girdiği iddia edilmiş, davalı vekili tarafından bu iddia inkar edilmiştir. Ancak dava dışı ... tarafından davalı aleyhine yapılan şikayet üzerinden özel belgede sahtecilik, tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı suçundan yapılan İstanbul Cumhuriyet Başsavcılığı'nın 2018/73837 soruşturma sayılı dosyasında davalı; "Ben Azerbeycan Ülkesi vatandaşıyım. Ama Türkçe'yi çok iyi konuşup anlayabiliyorum. Avukatım da hazırım. Tercüman olmadan da ifade vereceğim. Şöyle ki ... isimli şirket merkezi İskenderun bulunan sahalar için suni çim üretime yapan bir şirkettir. Ben 2015 ve 2017 yılları arasında bu şirketin yetkilisi yani İstanbul ofislerinin ortağı idim.
 
@@ -141,6 +153,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 610
 
 ## İzmir BAM 6. HD 2024/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050495900)
+
 Dava, zamanaşımına uğramış bonoya dayanarak başlatılan ilamsız icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -148,6 +162,8 @@ Dava, zamanaşımına uğramış bonoya dayanarak başlatılan ilamsız icra tak
 TTK'nun 5.maddesine göre davanın mutlak ticari davalardan olması veya her iki tarafın tacir ve açılan davanın tarafların ticari işletmeleri ile ilgili bulunması halinde açılan davaların Asliye Ticaret Mahkemelerinin görevi içinde olacağı, açılan asıl ve birleşen davanın kooperatif üyesi olmayan davalıların kooperatif hizmetinden yararlandığı, bu sebeple ödemesi gereken bedeli ödemediği iddiasına dayalı itirazın iptali davası olduğu gerekçesiyle İzmir Nöbetçi Asliye Hukuk Mahkemelerinin görevli olduğu belirtilerek 22.3.2018 tarihinde görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 37. HD 2024/1724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039102300)
 
 K A R A R Dava, kooperatif hissesine yönelik üyelik devir sözleşmesinin gabin sebebiyle iptali talebine ilişkindir. İstanbul Anadolu 2. Asliye Hukuk Mahkemesince, "... davacı ile davalı arasında imzalanan 5/1/2023 tarihli kooperatif hissesine yönelik devir sözleşmesinin gabin sebebi ile iptali istemine ilişkin olup, 1163 sayılı Kooperatif Kanunundan kaynaklanan uyuşmazlığı çözme görevinin müstakar Yargıtay içtihatalarına göre Asliye Ticaret Mahkemesine ait olduğu..." gerekçesiyle yetkisizlik kararı verilmiştir. İstanbul Anadolu 9. Asliye Ticaret Mahkemesince, "...davacı tarafından davalı aleyhine 30.12.2021 tarihli devir sözleşmesinden kaynaklı dava ikame edildiği, davanın her iki tarafın ticari işletmesi ile ilgili olmadığı, davalı tacir olmasına rağmen davacının tacir olmadığı, taraflar arasında sözleşmesel ilişki olduğu, bu sözleşmenin kooperatifler hukuku ile ilgili olmadığı davacının TBK 28 maddesine dayalı sözleşmenin iptalini talep ettiği bu yönüyle bu uyuşmazlıkla ilgili genel mahkemeler olan Asliye Hukuk Mahkemelerinin görevli olduğu..." gerekçesiyle yetkisizlik kararı verilmiştir.
 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır. Buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. 1163 Sayılı Kooperatifler Kanununun 99. maddesi uyarınca, Kooperatifler Kanunundan kaynaklanan hukuk davalarının tarafların sıfatlarına bakılmaksızın ticari dava sayılacağı düzenlenmiş, Yargıtay Hukuk Genel Kurulu'nun 29/11/2017 tarih ve 2017/19-1658 Esas, 2017/1464 Karar sayılı ilamında da, yapı kooperatifleri dahil tüm kooperatiflerin ticari şirket, tacir olduğu belirtilmiştir.
@@ -164,6 +180,8 @@ Davacı kooperatif, birleşen Konya ..Asliye Ticaret Mahkemesi'nin ... Esas say�
 Bu sebeple birleşen Konya ..Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyası yönünden davalı ...'in sözleşme tarihinde davacı kooperatifin üyesi olup olmadığı yönünde kooperatif kayıtları üzerinde bilirkişi incelemesi yaptırılarak daha önce rapor veren bilirkişiden ek rapor alınması, davalı ... sözleşme tarihinde davacı kooperatifin üyesi değil ise bu kez davalı ...'in dava tarihi itibariyle tacir olup olmadığı araştırıldıktan sonra birleşen Konya 3.Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyasında görev yönünden değerlendirme yapılması gerekirken eksik inceleme ile karar verilmesi yerinde olmamıştır.
 
 ## İzmir BAM 4. HD 2024/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022111900)
 
 Davacı vekili dava dilekçesinde özetle; şirketin ticari faaliyetlerini gerçekleştirmek amacıyla 2010 yılında davalı Organize Sanayi Bölgesinde yer alan ... Ada ... ve ... nolu parsellerin tek bir parsel olarak satın alındığını, daha önce kendilerine birleştirilen ...
 
@@ -184,6 +202,8 @@ Yargıtay İBK Büyük Genel Kurulunun 2020/2 E - 2021/3 K sayılı 12/11/2020 t
 İzmir 2.Asliye Ticaret Mahkemesi'nin 2021/881 Esas - 2023/837 Karar sayılı, 18/10/2023 tarihli kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-3 ve a-6) bendi gereğince ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## Ankara BAM 13. HD 2024/984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042332700)
 
 Dava, alacak istemine ilişkindir.
 

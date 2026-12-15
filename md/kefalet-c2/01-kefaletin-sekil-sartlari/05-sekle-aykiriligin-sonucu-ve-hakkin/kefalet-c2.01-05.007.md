@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832832600)
+
 Dava, bayilik sözleşmesinin bayinin kusurlu eylemleri feshi nedeniyle cezai şart alacağının tahsili, ariyetlerin iadesi ve iadeye kadar geçecek süre için kullanım bedelinin tahsili davasıdır.
 
 …
@@ -46,6 +48,8 @@ Davacılar vekilinin istinaf talebinin KABULÜ ile, Konya ... Asliye Ticaret Mah
 
 ## İstanbul BAM 43. HD 2022/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808018500)
+
 Dava, kefalet sözleşmesinin geçerli olmadığından bahisle borçlu olunmadığının tespiti(menfi tespit), davasıdır.
 
 …
@@ -59,6 +63,8 @@ Bu nedenle davalının, davacının eşinin sözleşmede imzası bulunmaması ne
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2022/779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846828600)
 
 Davacı vekili dava dilekçesinde özetle; davalı aleyhine, dava dışı ....... Tic. Ltd.
 
@@ -77,6 +83,8 @@ Dava konusu kredi ilişkisinde kredi kullandıran davacı banka, kredi müşteri
 Açıklanan bu durum karşısında dava ve takibe konu kefalet sözleşmesinin geçerlilik şartı niteliğindeki şekil şartına uygun şekilde yapılmadığı, geçersiz sözleşmeye istinaden davalıdan alacak talebinde bulunulamayacağı, davacı bankanın basiretli tacir gibi davranıp sözleşmenin geçersizliğini takip ve dava öncesinde bilebilecek konumda olması nedeniyle davanın açılmasında ve icra takibi yapılması sırasında haksız ve kötü niyetli olduğu, dava sırasında takibe konu borcun dava dışı borçlular tarafından haricen ödenip icra dosyasının kapatılmış olmasıyla konusuz kalan davada, belirlenen bu haklılık durumu uyarınca yargılama gideri ve vekalet ücreti yönünden karar verilmesi ve davalı vekilinin kötü niyet tazminatı talebinin de buna göre değerlendirilmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesi doğru görülmemiştir." şeklindeki gerekçelerle davalı vekilinin istinaf kanun yolu başvurusunun kabulü ile HMK'nun 353/(1)-b-2. maddesi uyarınca mahkemece verilen kararın kaldırılarak yerine esasa ilişkin hüküm tesisi yoluna gidilmiştir.
 
 ## İstanbul BAM 12. HD 2022/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760075000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tarafça açılan menfi tespit davasında, satışın durdurulması talebine konu taşınmazların dava konusu olmadığı, İİK.nın 72/3 gereği takipten sonra açılan menfi tespit davasında takibin durdurulmasına karar verilemeyeceği ve satışın durdurulması talebinin takibin durdurulması talebi mahiyetinde olduğu gerekçesiyle ihtiyati tedbir talebinin reddine karar verilmiştir.
 
@@ -107,6 +115,8 @@ Dilekçede 55.615,08 TL'nin gelecek celseye kadar ödeneceği belirtilmiştir. I
 
 ## İstanbul BAM 43. HD 2022/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762579300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Asıl dava, dava dışı ...'ın asıl borçlu olduğu ... Kredisi Sözleşmesi'ne davalının kefil olduğundan bahisle kredi alacağının tahsili için başlatılan icra takibine davalı yanın itirazının iptali isteminden ibaret olup, birleşen dava ise söz konusu takip dosyası nedeniyle asıl dava davalısının menfi tespit isteminden ibarettir.
 
 …
@@ -119,6 +129,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı/temlik alan birleşen dosya davalısı ... vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Adana BAM 5. HD 2022/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722065400)
 
 Davacı şirketin abonesi olan davalılardan ... ... İthalat İhracat Madencilik Ticaret ve San. A.Ş.'nin ... numaralı elektrik aboneliği ile elektrik tüketiminden kaynaklanan borcu bulunduğunu, diğer davalı ...'in de iş bu borcun 1.402.329,96.-TL'lik kısmına 17/04/2014 tarihinde imzaladığı taksitlendirme protokolü ile kefil olduğunu, borcun ödenmemesi üzerine davalılar aleyhine Adana 7.
 
@@ -176,6 +188,8 @@ Geçerli bir kefalet sözleşmesinin varlığı için, kefalet sözleşmesinin e
 Ankara 10. Asliye Ticaret Mahkemesi'nin 2015/516 Esas 2018/603 Karar sayılı 04/07/2018 tarihli kararının HMK'nin 353/I-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2021/1775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701640900)
 
 Davalı vekili cevap dilekçesinde özetle; mahkemenin görevine itiraz ettiklerini, davanın ticari dava sayılması için tarafların her ikisinin de tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğması veya ticari nitelikte çekişmesiz yargı işi olması veyahut da açılan davanın maddede altı bent halinde sayılan davalardan olmasının gerektiğini, müvekkili ... arasındaki ilişkinin TIK 4.
 

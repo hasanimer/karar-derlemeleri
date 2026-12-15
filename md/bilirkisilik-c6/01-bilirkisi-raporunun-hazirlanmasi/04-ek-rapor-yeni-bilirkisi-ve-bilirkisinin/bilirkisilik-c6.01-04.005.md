@@ -89,6 +89,8 @@ Sınıfta tescilli eski tarihli kendi markasına dayalı ve markanın ayırt edi
 
 ## Kayseri BAM 6. HD 2026/946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205535700)
+
 Davalı vekilinin cevap dilekçesinden özetle; yasal süresinde açılmayan davanın …
 
 …
@@ -153,6 +155,8 @@ HMK'nun 353/1.a-6 maddesi uyarınca Denizli 2. Asliye Ticaret Mahkemesi 24/06/20
 
 ## Sakarya BAM 5. HD 2026/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198428400)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 …
@@ -168,6 +172,8 @@ Mahkemece, davanın kabulüne karar verilmiş, hükme karşı davalı vekilince 
 Bu durumda mahkemece; öncelikle dava konusu hizmet işine ilişkin yazışmalar, hakediş raporları ve varsa geçici kesin kabul tutanaklarını da içerir şekilde ihale dosyasının bir suretinin eksiksiz olarak davalı kurumdan celbi sağlanarak, sonrasında davacı tarafın talep ettiği alacağın hak edişlere girip girmediği, hak edişlere girmiş ise yüklenicinin hak edişlere usulüne uygun itiraz olup olmadığı, hakedişlerin kesinleşip kesinleşmediği belirlenmesi, fiyat farkının kesinleşen hak edişler yönünden fiyat farkı talebinde bulunmayacağı gözetilerek yasa ve yönetmeliğe usulüne uygun itiraza uğrayan ve kesinleşmeyen hak edişler yönünden seçenekli hesaplama yaptırılması hususlarında daha önce rapor sunan bilirkişiden alınacak ek raporla veya 6100 sayılı HMK’nın 281/3. maddesi uyarınca ihale ve kesin hesap konusunda uzman olan daha önceki bilirkişiler dışında 3 lü bilirkişi heyeti oluşturulup oluşturulacak bilirkişi heyetinden gerekçeli, İstinaf ve Yargıtay denetimine elverişli olacak biçimde rapor alınarak hasıl olacak karar verilmesi gerekmektedir.
 
 ## İstanbul BAM 8. HD 2026/359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198697800)
 
 Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.
 
@@ -187,6 +193,8 @@ Sonuç olarak; az yukarıda açıklanan kaza tespit tutanağı, ceza soruşturma
 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu ..... Asliye Ticaret Mahkemesi'nin ..../11/2021 tarih, 2018/..... Esas, 2021/.... Karar sayılı kararının HMK'nın 353/1-a/6.maddesi hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2026/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202601200)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Tarafların tacir olup olmamalarının önemi olmayıp, 6100 s.
 
@@ -213,6 +221,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 16.02.2023 tarih ve 2021/343 Esas, 2023
 …
 
 ## İstanbul BAM 8. HD 2026/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192254200)
 
 Böyle bir sözleşme mevcut değil ise kalıcı iş göremezlik zararına ilişkin tazminat hesaplamasının karar tarihine en yakın tarihteki verilere ve özellikle asgari ücretteki yasal artışlar gözetilerek yapılması ve belirlenen tazminat miktarından, önce kusur indirimi (- varsa) yapılması ve sonrasında sigortacı tarafından yapılan kalıcı iş göremezlik ödemesinin güncellenmiş halinin düşürülmesi daha sonra yine varsa hatır taşıması ve/veya müterafik kusur indirimi yapılarak zararın belirlenmesi gerekir.Hal böyle olunca mahkemece davacı vekilinin 05/09/2019 günlü aktüer bilirkişi raporuna vaki haklı itirazları dikkate alınarak, söz konusu raporu düzenleyen bilirkişiden (-diğer veriler aynı kalmak kaydıyla) davacının kalıcı iş göremezlik zararının önceki rapor tarihi olan 05/08/2019 tarihi itibariyle ve düzenlenecek rapor tarihi itibariyle ne olacağı konusunda seçenekli ek rapor alınması , ondan sonra oluşacak duruma göre taraflar arasındaki uyuşmazlığın sonuçlandırılması gerekirken, bunun yapılmamış olması HMK.m.353/1-a/6 kapsamındaki hali oluşturacağı..." belirtilerek, davacı vekili tarafından yapılan istinaf başvurusunun kabulü ile ilk derece mahkemesince verilen kararın kaldırıldığı ve
 kaldırma kararının sebep ve şekline göre de davacının sair istinaf itirazlarının incelenmesine yer olmadığına karar verildiği görülmüştür.Dairece verilen kaldırma kararından sonra 2023/765 Esasına kayıtlanan davanın sürdürülen yargılaması neticesinde mahkemece; iddia, savunma, kaldırma kararı, kaldırma kararından önce ve sonra toplanan deliller, olayla ilgili olarak İstanbul 9.

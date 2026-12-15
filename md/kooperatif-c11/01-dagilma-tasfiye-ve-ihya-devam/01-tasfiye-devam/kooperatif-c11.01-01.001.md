@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683054700)
+
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili olmadığı takdirde taşınmaz bedelinin tahsili istemine ilişkindir.
 
 …
@@ -40,6 +42,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacı vekilinin isti
 
 ## İzmir BAM 20. HD 2021/933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688766800)
+
 Davacı vekili; müvekkili Kooperatif’in 20.06.2009 tarihli Genel Kurulda üyelerden 6.000,00 TL aidat toplanacağı, 28.06.2014 tarihli Genel Kurulda ise 3500,00.-TL üyelik aidatı toplanacağı yönünde karar alındığını, davalının üzerine düşen bu yükümlülüğünü yerine getirmediğini, bunun üzerine İzmir 21.İcra Müdürlüğü'nün 2015/5445 sayılı takip dosyası ile takip yapıldığını, ancak davalının icra takibine itiraz ettiğini ve takibin durduğunu, bu nedenlerle davalının itirazının iptaline ve %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -54,6 +58,8 @@ Somut olayda, davalının dairesini 06.11.2008 tarihinde ...'a, bu kişinin de 0
 
 ## İstanbul BAM 45. HD 2021/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665325000)
+
 Tahsilat Makbuzları: Dava dilekçesine ekli olarak sunulan tahsilat makbuzlarının fotokopilerinde ... Tahsilat makbuzu Elektrik SS.K. Katkı Payı başlığı ile 25.08.2006 tarihinde 4 adet düzenlendiği 2 tanesinin 500.00 YTL ve diğerleri ise 1.700YTL, 1.800 YTL olarak belirtilmiştir. 73-74 no lu apartman gelir makbuzlarında 18.000 YTL'nin 26.08.2006 tarihinde dava dışı ... tarafından ödendiği ve Ağustos 2006 sonu itibariyle borcu kalmadığına dair bilgi yer aldığı görülmektedir. Dava dilekçesine ekli tarihsiz diğer bir fotokopi belgenin incelenmesinde ise; 73 ve 74 nolu dairelerin 25 Ağustos 2006 tarihi itibariyle aidat borçlarına karşılık dava dışı ... adına ... Bankası düzenlenen 20.00 YTL çek ve 2.000 YTL alınarak hukuken hiçbir alacak kaydı kalmadığı belirtilmiş ve iş bu belgenin altında ... Blok Yöneticisi ... adının yazdığı ve imzanın bulunduğu anlaşılmaktadır. 19.04.2012 tarihli Ticaret Sicil Gazetesinde yayımlanan genel kurul kararında;
 Kooperatifin ferdileşmeye gidilerek tasfiyeye girdiği, ferdileşme tapu masraflarının belirlendiği, belirlenen bedellerin Üst birlik olan S.S.Pınarkule Konut Yapı Kooperatifleri Birliği hesabına ödenmesi gerektiği, davalı kooperatif tarafından üst birlik olan S.S.Pınarkule Konut Yapı Koop. Birliğine yeniden temsilci seçimi yapıldığı, seçilen asil üyelerden biriııin, müvekkilin üyelik tarihi olan 2006 yılında müvekkile üyelik senedi tanzim edip veren davalı koop. başkanı olan ... olduğunu, -24.12.2008 tarihli T.Sic. Gazetesinde yayımlanan genel kurul kararında YK başkanının ... olduğunu, -19.09.2008 tarihli T.Sic. Gazetesinde yayımlanan genel kurul kararında ...'in YK.. Üyeliğine seçildiğini. -27.09.2007 tarihli T.Sic. Gazetesinde yayımlanan genel kurul kararında ...'in YK. başkanlığına seçildiğini, -13.03.2006 tarihli T.Sic. Gazetesinde yayımlanan genel kurul kararında ...'in YK başkanı seçildiğini, ayrıca müvekkilin üyeliğini devraldığı ...'ın da denetçiliğe seçildiği belirtilmiştir.
 
@@ -62,6 +68,8 @@ Kooperatifin ferdileşmeye gidilerek tasfiyeye girdiği, ferdileşme tapu masraf
 HÜKÜM:Yukarıda açıklandığı üzere; A) İstinaf eden davalı S.S. Öz Gürtepe Konut Yapı Kooperatifi'nin istinaf başvurusunun REDDİNE, B) Davacı istinaf başvurusunun vekalet ücreti ve yargılama gideri yönünden HMK 353.1.b.2 maddesi gereğince KABULÜNE, Bakırköy 5. Asliye Ticaret Mahkemesi'nin, 2014/539 Esas, 2018/292 karar ve 21/03/2018 tarihli kararının HMK'nun 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655142200) ⚠ Bedesten künyesindeki karar tarihi (22.04.2021) metindeki hüküm tarihiyle (15.04.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasında 44 metre uzunluğunda ... isimli teknenin yapımı konusunda sözleşme yapıldığı, teknenin nihai bedeli 7.500.000,00 Euro kararlaştırıldığı, ödeme planı doğrulusunda ödemelerin düzenli yapılması halinde tekneni 1 kasım 2017 tarihinde teslim edileceği kararlaştırıldığı, şuana kadar ki teknenin tamamlanmış kısmının maliyetinin 3.373.578,16 EURO olarak hesaplandığı (sözleşme bedeline göre %44,98'i tamamlandığı) ... isimli 44 metrelik ... yatı için gelinen seviye itibariyle malzeme, işçilik ve diğer hizmetler için alıcı davacı tarafından 5.522.032,00 EURO ve 10.000,00 USD ödeme yapıldığı anlaşılmış olup davalı şirketin şirketin aciz halinde olduğu, şirket yetkilisi tarafından şirketin nakdi ve ayni mal varlığı yurt dışına çıkarıldığı, şirketin aktifleri şirket alacaklıların zararına kasıtlı şekilde azaltıldığı gerekçesiyle İİK'nun 177/1 ve 179 maddesi gereği davacı tarafından davalı şirketin doğrudan doğruya iflasına karar verilmesi talebi ile işbu davanın açıldığı anlaşılmıştır.
 2004 sayılı İcra ve İflas Kanunun “Sermaye şirketleri ile kooperatiflerin iflası ve iflasın ertelenmesi “ üst başlığı ile, 179.maddede, sermaye şirketleri ile kooperatiflerin, aktiflerin muhtemel satış fiyatları üzerinden ara bilançoya göre borca batık olduğu idare ve temsil ile vazifelendirilmiş kimseler veya şirket yada kooperatifin tasfiye halinde olması halinde tasfiye memurları veya bir alacaklı tarafından beyan veya mahkemece tespit edilirse, önceden takibe gerek kalmaksızın bunların iflasına karar verileceği düzenlenmiştir. Sermaye şirketleri ve kooperatiflerin İİK 179. maddesi uyarınca iflasına karar verilebilmesinin ön şartı borca batık durumda olmalarıdır. Borca batıklık sermaye şirketi ve kooperatifin mal varlığındaki aktif değerler toplamının, pasif değerler toplamını karşılayamamasıdır. Sermaye şirketi ve Kooperatif borca batık durumda ise bunların iflasını idare ve temsil ile vazifelendirilmiş kişiler, şirket veya kooperatif tasfiye halinde ise tasfiye memuru veya bir alacaklı isteyebilir.
@@ -73,6 +81,8 @@ Sermaye şirketi veya kooperatifin İİK ‘nın 179. maddesine dayanarak iflas�
 H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere,1-Davalı tarafın istinaf başvurusunun gerekçenin düzeltilmesi suretiyle HMK' nın 353/1.b.2 maddesi gereğince ile KABULÜ ile, İstanbul Anadolu 2. Asliye Ticaret Mahkemesinin 2018/602 Esas, 2020/324 Karar sayılı ve 01/07/2020 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 45. HD 2021/232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643672900)
 
 Zira dava konusu daire ile ilgili olarak davacı ve dava dışı ... ile ...ın üyeliklerinin tespit edilemediği bilir kişi heyet raporunda belirtilmiş, ancak bu kişilerin üyeliklerinin bulunduğuna dair düzenlenen sened örnekleri dosyaya ibraz edilmiş ve mahkemece ...ün 07.04.2002 tarihli Hazirun cetvelinde ismi bulunduğundan bahisle davacının iş bu üyeliği muntazam silsileli devir yolu le edindiği kabul edilmiştir. Öncelikle bu devirlerin muntazam silsile yoluyla devredildiği husunda tekrar tüm kayıtlar (üye kayıt defterleri, yönetim kurulu kararları, olağan genel kurul karaları ve hazirun cetvelleri gibi) incelenmek suretiyle belirsizlikten uzak, somut verilerle kanıtlanması gerekmektedir.Davacı tarafça sunulan dava dilekçesinde, davaya konu konutu malik sıfatıyla kullandığı iddiasında da bulunulmuş ve bu hususun elektrik, su, doğal gaz faturaları, davacının yapmış olduğu kira kontratları ve ödediği kira beyannameleri ile de sabit olduğu belirtilmiştir.
 Gerek Büyükçekmece Belediyesinden ve gerekse ilgili kurumlardan ödenen vergiler ve faturalarla ilgili herhangi bir bilgi ve belge istenilmemesi de bir eksiklik olarak görülmekle bu eksikliğin tamamlanması ve ayrıca davacının birden fazla üyeliğinin bulunduğu iddiası dikkate alınarak davaya konu taşınmaz üyeliğinden kaynaklı ve genel kurul kararları doğrultusunda yaptığı ödemelerin olup olmadığının da incelenmesi gerekmektedir.Bilirkişi heyet raporu yönünden yapılan inceleme ayrıca yukarıda belirtilen eksikliler dışında Davalılardan Öz Gürtepe...Koop. Hangi tarihte ferdileşmeye geçtiği, ortaklara daire tahsisine ilişkin alınan yönetim kurulu ve genel kurul kararlarının da irdelenmesi gerektiği, ortaklar arasındaki eşitlik ilkesi uyarınca davacının tüm borçlarını kooperatife karşı yerine getirip getirmediğinin de denetlenip raporda belirtilmesi gerekmektedir.Tapu siciline güven ilkesi:
@@ -87,6 +97,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı ve davacı tar
 
 ## İstanbul BAM 17. HD 2020/2182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620376100)
+
 14/07/2016 tarihli ek bilirkişi raporunda, davalıların 8.158,94 TL'den sorumluluklarının kabulü halinde her bir davalının görev yaptıkları süreler bakımından sorumlu olabileceği zarar tutarları belirlenmiştir.13/02/2017 tarihli bilirkişi heyet raporunda, sonuç olarak, davacı kooperatifin ticari defterlerinin TTK hükümlerine göre açılış onayının bulunduğu, ancak kapanış onayının bulunmadığı, kooperatif defterlerinin HMK 222.maddeye göre delil niteliğinde olup olmadığı hususunun mahkemenin taktirinde bulunduğunu, 03/06/2016 tarihli bilirkişi raporunda SGK prim borçlarının zamanında ödenmemesi nedeniyle davalı tarafların zarardan sorumlu olduğu yönünde kanaate varıldığı, heyetlerince beyan edilen SGK primlerinin zamanında ödenmemesinden dolayı bu primlerin sadece gecikme zamlarından davalıların sorumlu olduğu, ancak SGK'nın resen tarh edilen SGK primlerinden davalı tarafın mesuliyetin izaha ve ispata muhtaç görüldüğü belirtilmiştir.Mahkemece, bilirkişi raporlarına göre, davalıların sorumluluk dönemleri de dikkate alınarak davanın kısmen kabulüne karar verilmiştir.ilirkişi raporları, dosya kapsamına uygun, yeterli ve gerekçelidir.1163 sayılı Kooperatifler Kanunun 59/3. maddesinde;
 “ Yönetime veya temsile yetkili şahısların kooperatife ait görevlerini yürütmeleri esnasında meydana getirdikleri haksız fiillerden doğan zararlardan kooperatif sorumludur “ hükmüne yer verilmiş, 62/1. maddesinde ise yönetim kurulu üyelerinin görevleri belirtilmiş, yönetim kurulunun, kooperatif amaçlarının gerçekleşmesi ve ortakların çıkarlarının korunması ile ilgili olarak yasalara, anasözleşme hükümlerine ve genel kurul kararlarına göre işleri titizlikle yürütecekleri ve kooperatifin başarısı ve gelişmesi yolunda gereken çabayı göstermekle görevli oldukları açıklanmıştır. 62/3. fıkrada ise, “ Yönetim kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar “ hükmüne yer verilmiştir.
 
@@ -95,10 +107,14 @@ davacı vekilinin istinaf başvurusunun reddine dair karar verilmesi gerekmekle 
 
 ## İstanbul BAM 45. HD 2020/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621340500)
+
 GEREĞİ DÜŞÜNÜLDÜ: İstanbul Anadolu 9. Asliye Ticaret Mahkemesinin 2017/49 Esas, 2017/1023 Karar ve 22/11/2017 tarihli karara karşı taraf tasfiye memurları tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir. Dava, davalı kooperatifin 17/10/2016 tarihinde yapılan olağan genel kurul toplantısında alınan faaliyet raporunun kabulü, bilançonun kabulü ve yönetim kurulu üyelerinin ibrası ile yeni yönetim kurulu üyelerinin seçimine ilişkin 3-4-5 ve 6 maddelerinde alınan kararların iptali istemine ilişkindir.
 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun İle değişik 35. maddesi uyarınca, ceza ve hukuk dairelerinin numaraları ile aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin sayılı kararı gereğince, 6102 sayılı Türk Ticaret Kanununun 1521. maddesinden kaynaklanan (Ticaret şirketlerinde, ortakların veya pay sahiplerinin şirketle veya birbirleriyle şirket ortaklığından veya pay sahipliğinden kaynaklanan davalarda veya şirketin yönetim kurulu üyeleri, yöneticileri, müdürleri, tasfiye memurları ya da denetçilerine karşı açılacak davalar) davalar ile taşıma (kara, hava, deniz ve uluslararası sözleşmeler dâhil) davaları sonucu verilen hüküm ve kararlara yönelik istinaf kanun yolu başvurularını İnceleme görevi İstanbul Bölge Adliye Mahkemesi 12,13 , 14 veya 43 Hukuk Dairesine verilmiştir. 6102 sayılı TTK'nın ticari şirketler üst başlıklı, ticari şirketlerin türlerini belirten 124/1. Fıkrasında, ticari şirketler, kollektif, komandit, anonim, limited ve kooperatif şirketlerden ibarettir düzenlemesine yer verilmiştir.
 
 ## İstanbul BAM 17. HD 2019/1721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529878100)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince, "...Dosyanın 1, 2 veya 3. Asliye Ticaret Mahkemelerine tevzii edilmek üzere İstanbul Anadolu tevzi bürosuna gönderilmesine, dosyamız kaydının bu şekilde kapatılmasına," yönelik karar verilmiştir …
 

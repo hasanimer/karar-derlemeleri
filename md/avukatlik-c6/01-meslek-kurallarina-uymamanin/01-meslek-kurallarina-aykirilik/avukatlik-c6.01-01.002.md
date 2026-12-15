@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2018/3244 E., 2021/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692475500)
+
 Meslek kurallarına uymayan tutum ve davranışta bulunan vekiller hakkında uyarma cezası uygulanır'' hükmü olduğu değerlendirilmiştir'' gerekçesine yer verildiği, bahsedilen disiplin kurulu kararının ve dayanağı 18/05/2017 tarih ve 30070 sayılı Resmi Gazete'de yayımlanan Türk Patent ve Marka Kurumu Patent Vekilleri ve Marka Vekilleri Meslek Kuralları ve Disiplin Yönetmeliği'nin ''Vekillik meslek kuralları'' başlıklı 5. maddesi, 1. fıkrası, (l) bendinin hukuka aykırı olduğu; zira, anılan cezanın ve dayanağının Yönetmelikle belirlenmiş olmasının Anayasada yer alan suç ve cezaların kanun ile belirlenmesi (kanunilik) ilkesine aykırı olduğu, bu hususta Anayasa Mahkemesi kararlarına değinilerek, disiplin hukukunda da kanunilik ilkesinin Anayasanın 128. maddesinin 3. fıkrasına dayandığı, bu hüküm çerçevesinde disiplin rejiminin de kanunla belirlenmesi gerektiği, aksi halde Anayasa ile teminat altına alınan kişi hürriyetinin yürütme tarafından keyfi olarak sınırlandırılabileceği; ayrıca bahse konu disiplin cezası ve dayanağı Yönetmelik maddesinin sözleşme özgürlüğü ve serbest piyasa ekonomisi ile rekabet hukuku ilkelerine aykırı olduğu, örneğin Türk Patent ve Marka Kurumu nezdinde tescilli
 bir marka hakkının yenileme süresinin, markanın başvuru tarihinden itibaren 10 yıl olduğu, bu sürenin sona ermesinden 6 ay önce veya 6 ay sonra marka yenileme işlemleri gerçekleştirilmek suretiyle markanın 10'ar yıllık periyotlar halinde süresiz olarak korunabildiği, bu 10'ar yıllık sürelerin takibi görev ve sorumluluğunun ilgili markanın vekilliğini üstlenen kişide olduğu, 10 yıllık süre uzun bir süre olduğundan bu sürede vekillik hizmeti veren kişi ve firmaların faaliyetine son vermesi nedeniyle bazı marka sahiplerinin vekillik hizmetinden mahrum kaldığı ve markanın yenileme süresinin geçirilmesi nedeniyle mağdur oldukları, uygulamadaki bu durumun danışmanlık hizmeti veren gerçek kişi ve şirketlere bir rekabet imkanı sağlamakta olduğu ve vekillerin hak sahiplerine (broşür, katalog, mail, e-mail göndererek ya da doğrudan telefon araması veye sms bilgilendirmesi yaparak) teklifler göndermek suretiyle markaya ilişkin vekillik hizmeti sunulabileceğini belirttikleri, ticaret hayatında var olan bu durumun reklam yasağının bulunmadığı vekillik ve danışmanlık hizmetlerinde yıllardır uygulandığı, ancak dava konusu düzenlemenin hem sınai mülkiyet hukuku danışmanlığı sektörüne, genel
 ticaret ve rekabet hayatının kurallarına aykırı hem de aynı Yönetmeliğin 5. maddesi, 1. fıkrası, ''e'' bendindeki vekilin reklam yapma hakkının bulunduğunu düzenleyen hükümle çelişmekte olduğu; dava konusu Yönetmelik hükmünün, barındırdığı ''görüş alışverişi'' kavramı nedeniyle muğlak olduğu, ''görüş alışverişi'' kavramının müvekkil adayına teklif göndermeyi kapsayıp kapsamadığının ya da tam olarak neleri kapsadığının anlaşılamadığı, bu anlamda müvekkili firmanın gönderdiği teklifle rakip firmaları kötülemediği, sözleşme özgürlüğü ve serbest piyasa ekonomisi koşulları içerisinde teklif ve reklam hakkını kullandığı, bu nedenle aleyhe verilen disiplin kurulu kararı ve bu karara dayanak teşkil eden dava konusu Yönetmelik maddesinin hukuka aykırı olduğu ve anılan düzenlemenin sektördeki büyük firmaların tekel haline gelmesine, küçük ölçekli firmaların ise sektör dışına itilmesine neden olacağı ileri sürülmektedir.
@@ -32,6 +34,8 @@ ticaret ve rekabet hayatının kurallarına aykırı hem de aynı Yönetmeliğin
 
 ## Danıştay 8. D. 2021/1632 E., 2021/1607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668371200)
+
 Bu durumda, 39. maddesi dava konusu edilen Türkiye Barolar Birliği Meslek Kuralları'nın 26.01.1971 tarihinde yürürlüğe girdiği görülmekte olup; davacı hakkında anılan maddeye dayanılarak tesis edilmiş kesin ve icrai bir idari işlem bulunup bulunmadığı, var ise bu işlemin de dava konusu edilip edilmediği hususları açık ve net bir biçimde anlaşılamadığından, bu haliyle dava dilekçesinde, 2577 sayılı Kanunun 3. maddesine uyarlılık bulunmadığı sonucuna ulaşılmaktadır.
 
 …
@@ -39,6 +43,8 @@ Bu durumda, 39. maddesi dava konusu edilen Türkiye Barolar Birliği Meslek Kura
 Yeniden açılacak dava için ayrıca harç alınmayacağının ve aynı yanlışlıkların yapılması halinde davanın reddine karar verileceğinin davacıya bildirilerek …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/3442 E., 2021/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685989300)
 
 1136 sayılı Avukatlık Kanunu'nun 1. ve 2. maddelerine değinildikten sonra; 3. maddesinde; Türkiye Cumhuriyeti vatandaşı olmak, Türk hukuk fakültelerinden birinden mezun olmak veya yabancı memleket hukuk fakültesinden mezun olup da Türkiye hukuk fakülteleri programlarına göre noksan kalan derslerden başarılı sınav vermiş bulunmak, avukatlık stajını tamamlayarak staj bitim belgesi almış bulunmak, levhasına yazılmak istenen baro bölgesinde ikametgahı bulunmak, bu Kanun'a göre avukatlığa engel bir hali olmamak hususlarının, avukatlık mesleğine kabul edilebilme şartları olarak düzenlendiği;
 
@@ -49,6 +55,8 @@ Aynı Kanun'un 110. maddesinde özetle, baro mensuplarının genel menfaatlerini
 Dosyanın incelenmesinden; davanın; 19/12/2001 tarih ve 24615 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Türkiye Barolar Birliği Avukatlık Staj Yönetmeliği'nin değiştirilmesine dair 17/06/2014 tarih ve 29033 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Türkiye Barolar Birliği Avukatlık Staj Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 1., 2., 3., 4., 5., 6., 7., 8. maddeleri ile Geçici 1. maddesinin iptali istemiyle açıldığı, bununla birlikte dava konusu Yönetmeliğin yedi madde ve bir geçici maddeden oluştuğu, Daire kararında hüküm kurulurken ise, Yönetmeliğin 8. maddesi bulunmadığı halde, dava konusu Yönetmeliğin 1., 2., 3., 4., 5., 6., 7., 8. maddeleri ile Geçici 1. maddesinin iptaline karar verildiği anlaşılmaktadır.
 
 ## Danıştay 13. D. 2019/666 E., 2019/1236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588240000)
 
 Bu itibarla, aynı ihaleye katılan isteklilerin ihaleye ilişkin olarak açacakları davalarda aynı vekil ile temsil edilmelerinin mümkün olup olmadığının tespiti için somut uyuşmazlık bakımından taraflar arasında menfaat çatışması olup olmadığının ortaya konulması gerekmektedir.
 
@@ -72,6 +80,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdar
 
 ## Danıştay 13. D. 2019/577 E., 2019/1235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588241300)
+
 Bu itibarla, aynı ihaleye katılan isteklilerin ihaleye ilişkin olarak açacakları davalarda aynı vekil ile temsil edilmelerinin mümkün olup olmadığının tespiti için somut uyuşmazlık bakımından taraflar arasında menfaat çatışması olup olmadığının ortaya konulması gerekmektedir.
 
 Davalı idare tarafından, aynı ihalede istekli olan beş ayrı şirkete ilişkin aynı avukat tarafından, işbu dava da dâhil olmak üzere beş ayrı dava açıldığı, ihaleye teklif veren ve aralarında menfaat çatışması olan isteklilerin aynı avukatla temsil edilmesinin Avukatlık Kanunu ve meslek kuralları çerçevesinde değerlendirilmesi gerektiği ileri sürülmüş ise de; ...
@@ -84,6 +94,8 @@ Davalı idare tarafından, aynı ihalede istekli olan beş ayrı şirkete ilişk
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 13. D. 2019/463 E., 2019/1234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588240800)
 
 Bu itibarla, aynı ihaleye katılan isteklilerin ihaleye ilişkin olarak açacakları davalarda aynı vekil ile temsil edilmelerinin mümkün olup olmadığının tespiti için somut uyuşmazlık bakımından taraflar arasında menfaat çatışması olup olmadığının ortaya konulması gerekmektedir.
 
@@ -105,6 +117,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdar
 
 ## Danıştay 13. D. 2019/426 E., 2019/1233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588180900)
+
 Bu itibarla, aynı ihaleye katılan isteklilerin ihaleye ilişkin olarak açacakları davalarda aynı vekil ile temsil edilmelerinin mümkün olup olmadığının tespiti için somut uyuşmazlık bakımından taraflar arasında menfaat çatışması olup olmadığının ortaya konulması gerekmektedir.
 
 Davalı idare tarafından, aynı ihalede istekli olan beş ayrı şirkete ilişkin aynı avukat tarafından, işbu dava da dâhil olmak üzere beş ayrı dava açıldığı, ihaleye teklif veren ve aralarında menfaat çatışması olan isteklilerin aynı avukatla temsil edilmesinin Avukatlık Kanunu ve meslek kuralları çerçevesinde değerlendirilmesi gerektiği ileri sürülmüş ise de;
@@ -125,6 +139,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdar
 
 ## Danıştay 8. D. 2007/8493 E., 2010/606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18436100)
+
 1136 sayılı Avukatlık Yasasının, 2. maddesinin 1. fıkrasında, "Avukatlığın amacı; hukuki münasebetlerin düzenlenmesini, her türlü hukuki mesele ve anlaşmazlıkların adalet ve hakkaniyete uygun olarak çözümlenmesini ve hukuk kurallarının tam olarak uygulanmasını her derecede yargı organları, hakemler, resmi ve özel kişi, kurul ve kurumlar nezdinde sağlamaktır" olarak düzenlenmiştir.
 
 Yine aynı Yasanın 134. maddesinde, "Avukatlık onuruna, düzen ve gelenekleri ile meslek kurallarına uymayan eylem ve davranışlarda bulunanlarla, mesleki çalışmalarda görevlerini yapmayan veya görevinin gerektirdiği dürüstlüğe uygun şekilde davranmayanlar hakkında bu kanunda yazılı disiplin cezaları uygulanır" denildikten sonra 135. maddesinde "uyarma avukatın mesleğinin icrasında daha dikkatli davranması gerektiğinin kendisine bildirilmesidir" hükmüne yer verilmiştir.
@@ -137,6 +153,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 2007/9224 E., 2008/1793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18355800)
+
 1136 sayılı Avukatlık Kanununun 34.maddesinde, avukatların yüklendikleri görevleri bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık ünvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve ... Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlü oldukları belirtilmiş, aynı Yasanın 43/2.maddesinde, bir avukatın birden fazla bürosu olamayacağı, birlikte çalışan avukatların ayrı büro edinemeyecekleri kurala bağlanmış, yine yukarıda belirtildiği üzere aynı Yasanın 55.maddesinde reklam yasağı getirilmiş, ... Barolar Birliği Meslek Kurallarının 8.maddesinde de avukatın, kendine iş sağlama niteliğinde her davranıştan çekineceği kuralı yer almıştır.
 
 …
@@ -145,6 +163,8 @@ Açıklanan nedenlerle; davanın reddine …
 
 ## Danıştay 8. D. 2004/2155 E., 2005/1841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17957900)
+
 1136 sayılı Avukatlık Kanununun "Reklam Yasağı" başlığını taşıyan 55. maddesinde; "Avukatların iş elde etmek için, reklam sayılabilecek her türlü teşebbüs ve harekette bulunmaları ve özellikle tabelalarda ve basılı kağıtlarında avukat unvanı ile akademik unvanlarından başka sıfat kullanmaları yasaktır" hükmüne yer verilmiştir. Avukatlık Meslek Kurallarının 7. maddesinde ise "Avukat salt ün kazanmaya yönelen her türlü gereksiz davranıştan titizlikle kaçınmalıdır." kuralı bulunmaktadır.
 
 …
@@ -152,6 +172,8 @@ Açıklanan nedenlerle; davanın reddine …
 Açıklanan nedenlerle, davanın reddi gerekirken aksi yönde verilen ….İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 2003/5800 E., 2004/2229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17924800)
 
 1136 sayılı Avukatlık Yasasının 34. maddesinde; avukatların; yüklendikleri görevleri, bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve ... Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlü oldukları kuralına yer verilmiş, 134. maddesinde ise, avukatlık onuruna, düzen ve gelenekleri ile kurallarına uymayan veya görevlerinin gerektirdiği dürüstlüğe uygun şekilde davranmayanlar hakkında bu Yasada yazılı disiplin cezalarının uygulanacağı kurala bağlanmıştır.
 
@@ -162,6 +184,8 @@ Açıklanan nedenlerle, davanın reddi gerekirken aksi yönde verilen ….İdare
 Açıklanan nedenlerle, ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 1995/1883 E., 1997/579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18273100)
 
 İstemin Özeti : Avukat olan davacının kart vizitinde "yalnız Danıştay ve Yargıtay (Temyiz Mahkemesindeki) davaların duruşmalarına girilir" ibaresinin yazılı olduğu davacının bu kartviziti kullandığı ve dağıttığı nedeniyle Avukatlık Yasasının 55 ve Meslek kurallarının 7 ve 8. maddelerinde düzenlenen reklam yasağı ile iş edinmeye ilişkin her türlü davranıştan kaçınılmayı vurgulayan hükümlere aykırı hareket ettiği ve daha öncede aynı eylemlerle ceza aldığı ve bu tutumunda ısrar ettiği nedeniyle Avukatlık Yasasının 135/3. maddesi uyarınca
 
@@ -185,6 +209,8 @@ Açıklanan nedenlerle ... İdare Mahkemesi kararının bozulmasına …
 
 ## Yargıtay HGK 2025/236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145668200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Zonguldak ili Kozlu ilçesi ... köyü 114 ada 28 parsel sayılı taşınmazın maliki olduğunu, taşınmazda davalı idare tarafından enerji nakil hattı geçirildiğini, bugüne kadar da idare tarafından herhangi bir ödeme yapılmadığını ileri sürerek enerji nakil hattı geçirilen ve pilon dikilen yerlerin irtifak hakkı bedelinin, pilon yeri bedelinin, geçmişe dönük olarak tüm ecrimisil bedelinin bilirkişi marifetiyle tespiti ile fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL'nin tahsilini talep etmiş, talebini ıslah dilekçesi ile artırmıştır.
 
 …
@@ -200,6 +226,8 @@ Hemen belirtmelidir ki, 1136 sayılı Kanun'un 34. maddesi gereğince; avukatlar
 Davalı idare vekili ve katılma yolu ile davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984142400)
 
 İlk Derece Mahkemesince verilen kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -217,11 +245,15 @@ Avukatlık Kanunu'nun 34 üncü maddesinde "Avukatlar, yüklendikleri görevleri
 
 ## Yargıtay HGK 2023/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920486900)
+
 Avukatlık sözleşmesinde ise avukatın özen borcu, genel bir vekâlet sözleşmesi için BK’nın 390 ıncı maddesinden öngörülen özen borcuna göre çok daha ağır ve kapsamlıdır.
 
 Gerçekten de Avukatlık Kanunu’nun 34 üncü maddesinde yer alan “Avukatlar, yüklendikleri görevleri bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve Türkiye Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlüdürler” şeklindeki düzenleme, avukatlık mesleğinin bir kamu hizmeti olması nedeniyle avukatın özen borcuna ilişkin öngörülmüş özel bir hükümdür.
 
 ## Yargıtay HGK 2022/1651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876720500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin kendisi ve yetkilisi olduğu şirket adına davalı avukatlara vekâletname verdiğini, bu kapsamda lehtarı bulunduğu 31.07.2006 keşide ve 25.08.2006 ödeme tarihli 40.000TL bedelli senedin kambiyo takibi yapılması amacıyla davalılara teslim edildiğini, davalıların senet borçlularına karşı kambiyo takibi başlattıklarını, gereken özenin gösterilmemesi nedeniyle icra takibinde takip alacaklısı olarak müvekkilinin değil temsil ettiği şirketin isminin yazıldığını, bunun üzerine takip borçlularının ...
 
@@ -241,6 +273,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734282500)
+
 4\.
 
 …
@@ -258,6 +292,8 @@ Gerçekten de Avukatlık Kanunu’nun 34. maddesinde yer alan “Avukatlar, yük
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729438900)
 
 Davacılar vekili dava dilekçesinde; davalı kooperatif ile kat karşılığı inşaat sözleşmeleri imzalandığını, ancak davalının sözleşmelerde belirtilen süre içerisinde inşaatı tamamlamadığını ve edimlerini yerine getirmediğini ileri sürerek asıl ve ek sözleşmelerin geriye etkili olarak feshine, davalının taşınmaza müdahalesinin önlenmesi ile taşınmaz üzerindeki inşaatın davacılara aidiyetine, sözleşme uyarınca ödenmesi gereken kira bedeli ve cezai şart alacağı ile maddi tazminatın davalıdan tahsiline, talep edilen miktardan sözleşme gereğince yüklenicinin gerçekleştirdiği inşaatın seviyesine göre değerinin cezai şart alacağından mahsubu ile davalıdan tahsiline karar verilmesini talep etmiş; 19.06.2015 harç ve havale tarihli ıslah dilekçesi ile, kira bedeli ve cezai şart alacağı talebini 485.100USD’ye yükseltmiştir.
 
@@ -277,6 +313,8 @@ Bilindiği üzere; 1136 sayılı Avukatlık Kanunu’nun 34. maddesine göre avu
 
 ## Yargıtay HGK 2021/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686648400)
+
 4\.
 
 …
@@ -294,6 +332,8 @@ Gerçekten de 1136 sayılı Avukatlık Kanunu’nun 34. maddesinde yer alan “A
 hareket edeceği, yazılı alınmayan talimatların geçersiz olduğu düzenlenmiştir. Vekilin özen ve hesap verme yükümlülüğüne ilişkin açıklanan yasal düzenlemeler ve davalının delil olarak sunulan, usul hukukunda iddiayı ispata elverişli delil olarak da kabul edilemeyecek, belgelere itirazları dikkate alındığında; sözleşmede her türlü iş ve talimatın yazılı alınması gerektiğinin de düzenlenmesi, bu halde vekilin hesap verme sorumluluğu bilinci ile hareket ederek işlemlerini akdi ve yasal zemine uygun usulle yerine getirmekte özen göstermesi gerektiği gerçeği karşısında, sözleşme ile ilgili iş ve işlemlerin olması gereken zaman zarfında ve gerektiği gibi ifa edildiği davacı tarafça ispatlanmış kabul edilemez. Bu itibarla üzerine aldığı işi davalı müvekkilinin talimatları doğrultusunda ve sözleşmeye uygun şekilde yerine getirdiğini ispat edemeyen davacı avukatın müvekkkili (müvekkili) olan davalı tarafından azlinin haklı olduğunun kabulü zorunludur. Bu halde mahkemece azlin haklı olduğu göz önünde bulundurularak davanın reddine karar verilmesi gerekirken yazılı şekilde kabulüne hükmedilmesi usul ve yasaya aykırı olup kararın bozulmasını gerektirir…” şeklindeki gerekçe ile hüküm bozulmuş …
 
 ## Yargıtay HGK 2019/1052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570945800)
 
 Davalı, davanın öncelikle zamanaşımı, kabul edilmediği takdirde ise esastan reddini dilemiştir.
 

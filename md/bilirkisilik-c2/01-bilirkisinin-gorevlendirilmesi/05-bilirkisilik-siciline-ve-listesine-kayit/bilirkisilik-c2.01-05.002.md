@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791624100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Ümraniye 3.
 
 …
@@ -38,6 +40,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 …
 
 ## Yargıtay 10. HD 2026/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
 
 Davalı ... Araç Kiralama ...
 
@@ -57,6 +61,8 @@ Davacılar vekili ile davalı ... Ltd. Şti. vekilinin davacılar yararına hük
 
 ## Yargıtay 20. HD 2019/7208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561139100)
+
 Mahkemece husumet yokluğu nedeniyle sübuta ermeyen davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir …
 
 …
@@ -66,6 +72,8 @@ Bu nedenlerle, dava konusu taşınmazın yukarıda açıklanan Bakanlar Kurulu k
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2019/2585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501689500)
 
 Davacılar vekili, müvekkilleri adına tapuda kayıtlı ... ili, Merkez ilçesi, ... 157 ada 8 parsel sayılı taşınmazın 1.269,87 m2’lik kısmının ... 1.
 
@@ -79,6 +87,8 @@ açıklanmak kaydıyla bedelin tespitinde etkili olacak diğer objektif ölçül
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/4698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430112200)
 
 Davacı vekili 04/10/2013 havale tarihli dava dilekçesinde özetle; müvekkilinin ... ili ... köyü 937, 459 ve 915 parsel nolu taşınmazda hisse sahibi olduğunu, sözkonusu parsellerden 937-459 parsellerle ilgili açılan dava sonucu dava konusu taşınmazların tapusu ... vasfı ile iptal edilerek ... adına tapuya tescil edildiği, 915 nolu parsel ile ilgili ...
 
@@ -96,6 +106,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 20. HD 2018/1311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412973600)
+
 Davacı vekili 26.7.2012 tarihli dava dilekçesi ile Adana ili ... ilçesi ... mah. 224 ada 51 parsel sayılı taşınmazı 11.12.2001 tarihinde müvekkilin Hazineden satın aldığını, satın alındıktan sonra taşınmaz üzerine müvekkili tarafından 2 adet ahşap, bir adet kargir ev ile taş duvar ile meyve ağaçlarının ekildiğini, taşınmaz hakkında 16.05.2002 tarihinde Pos Orman İşletme Müdürlüğü tarafından taşınmazın orman vasfında olduğu iddiasıyla tapu iptali ve tescil davası açıldığını, ...
 
 …
@@ -111,6 +123,8 @@ Nevar ki; mahkemece taşınmazın arsa yada arazi olup olmadığı yönünde bir
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2017/6854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367636800)
 
 Davacı vekili, 12.02.2014 tarihli dava dilekçesi ile davacı ...'ün, dava dışı 3288 ada 37 parselin 8/692 hissesi, 3288 ada, 45 parselin 133/591 hissesi, 3288 ada 62 parselin 89/4080 hissesi, 3288 ada, 66 parselin 498/4564 hissesi, 3288 ada, 67 parselin 416/12982 hissesini satın aldığını, sahte kimlik ve sahte vekaletname kullanarak işlem yapan . sayılı kararı ile resmi belgede sahtecilik ve çıkar amaçlı suç örgütüne üye olmak suçu sabit görülerek mahkumiyet kararı verildiğini, kararın kesinleştiğini, işlemin yapıldığı sırada gerçeği bilmeyen tarafından daldikten sonra,sahte belgeye dayalı olarak gerçekleştirilen yolsuz tescil niteliğinde bulunduğu anlaşılmakla, davacıya intikal eden hisselerin tapu kaydı iptal edilerek adına tapuya tesciline karar verildiğini, davacının iyi niyetli olduğunu, tapu memuru huzurunda sahte vekaletname ve kimlik kullanılmak suretiyle gerçekleştirilen satış işlemi sebebiyle zarar doğmuş olduğunu belirterek, fazlaya dair hakları saklı kalmak kaydıyla dava tarihinden itibaren işleyecek yasal faizi ile birlikte 1.000,00 TL maddi tazminatın davalıdan tahsili talebi ile dava açmış, daha sonra 15.01.2016 tarihli harçlandırdığı dilekçesi ile 966.967,79 TL
 olarak davasını ıslah ederek, tapu iptal kararının kesinleştiği tarihten itibaren faize hükmedilmesini istemiş, mahkemece, davanın kısmen kabulüne, 940.886,79 TL'nin tapu iptal kararının kesinleştiği 19.06.2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmekle bozulmuştur.
@@ -129,6 +143,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarını
 
 ## Sakarya BAM 7. HD 2022/2258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843502300)
+
 İlk derece mahkemesince davanın usulden reddine karar verilmiş karara karşı davacı vekili tarafından istinaf yoluna başvurulmuştur.
 
 …
@@ -138,6 +154,8 @@ Davacı şirketin işletmesi olan manavıyla ilgili faaliyetlerine yönelik tüm
 bir yön bulunmadığı, davacı vekilinin istinaf sebeplerinin yerinde olmadığı değerlendirilmiştir.
 
 ## Gaziantep BAM 11. HD 2022/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737581000)
 
 Davacı vekili; müvekkilinin .... keşide tarihli ....Numaralı ....USD bedelli ve ....tarihli... numaralı ... TL bedelli çekleri hatır çeki olarak aralarında ticari ilişki bulunan davalılar ...San. Tic.
 

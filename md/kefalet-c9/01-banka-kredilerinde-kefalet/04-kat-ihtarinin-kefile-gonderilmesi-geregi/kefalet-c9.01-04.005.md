@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160962100)
+
 …
 
 :Dava, genel kredi sözleşmesinden kaynaklı başlatılan ilamsız icra takibine borçluların itirazının iptali davasıdır.İlk derece mahkemesince yukarıdaki gerekçelerle davanın kısmen kabulüne karar verilmiş, davacı vekilince istinaf kanun yoluna başvurulmuştur.İstinafa gelen uyuşmazlık temelde; kefil borçlu yönünden temerrüt tarihinin ve temerrüt faiz oranının belirlenmesinde hata edilip edilmediği, bilirkişi raporunun hükme esas alınmasının yerinde olup olmadığı noktasındadır.Davalılar hakkında ...sayılı dosyası ile ferileri ile birlikte 161.731,50TL nakdi kredi alacağının tahsili talebiyle "kredi taahhütnamesi, sözleşme, ihtarname, hesap özeti" borcun sebebi gösterilerek ilamsız icra takibi başlatıldığı, borçluların borca itirazı üzerine eldeki itirazın iptaline ilişkin davanın açıldığı görülmektedir. 2004 sayılı İİK’nun 68/b maddesi ise;
@@ -36,6 +38,8 @@ Maddesinde Bankalarca, Türkiye Cumhuriyet Merkez Bankası kaynaklı reeskont ve
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159383400)
 
 Mahkemece; davacı banka ile davalılardan ... İnş ve İnş Malz.
 
@@ -63,6 +67,8 @@ Davacının istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTA
 
 ## İstanbul BAM 13. HD 2025/765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154585800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 30/11/2021 tarih ve 2020/510 Esas - 2021/789 sayılı kararında;"Dava; menfi tespit istemine ilişkindir.Taraflar arasındaki uyuşmazlık konularının; davacıların, davalı bankanın Gebze ...
 
 …
@@ -78,6 +84,8 @@ Biz.Card kredi kartından doğan 39.972,55-TL ana para, 3.127,38-TL işlemiş fa
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138680900)
 
 Davacı vekilinin dava dilekçesinde özetle; müvekkili bankanın davalılar ... lehine, ..., ... ve ...'ın müteselsil kefaletiyle, kredi kullandırıldığını borcun süresinde ödenmediği için hesabın ....Noterliği'nin 02.10.2018 tarih ve ... yevmiye numarasıyla kat edildiğini, borcun yinede ödenmemesi sebebiyle adana 10. İcra Müdürlüğü'nün 2018/11917 Esas sayılı dosyası ile takip açıldığını, davalıların borca ve ferilerine haksız yere itiraz ettiklerini, bu nedenle itirazın iptali ile takibin devamına karar verilmesini, davalıların %20 icra inkar tazminarına hükmedilmesini talep etmiştir.
 
@@ -100,6 +108,8 @@ yapılan yargılama dolayısıyla davanın kısmen kabul kısmen reddine dair ma
 
 ## İstanbul BAM 13. HD 2025/682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153161100)
+
 Ticari Kredilerden dolayı 1.342.752,24 TL Asıl Alacak tutarı, 69.153,32 TL İşlemiş Faiz, 3.457,67 TL BSMV olmak üzere toplam 1.415.363,23 TL, Banka Sorumluluk Tutarı Ödenen çeklerden dolayı 18.145,00 TL, Kredili Mevduat Hesabı niteliğinde olan TEK Hesaptan dolayı 7.201,43 TL Asıl Alacak tutarı, 427,80 TL İşlemiş Faiz, 21,39 TL BSMV olmak üzere toplam 8.078,41-TL alacak tutarının bulunduğu, davacı tarafından, takip tarihinden sonra ancak dava tarihinden önce teminat çeki ve ipotekli taşınmaz satışından toplam 644.442,24-TL tahsilat yapılarak dava konusu kredi borçlarına mahsup edildiği, söz konusu mahsup tutarları da dikkate alınarak, her bir kredi yönünden dava tarihi itibariyle yapılan hesaplama sonucunda, aşağıdaki İcmal tablosunda da yer verildiği üzere, davacı bankanın dava dışı asıl borçludan toplam 1.258.544,12 TL alacak tutarının bulunduğu, davacı banka ile dava dışı asıl borçlu arasında imzalanan Genel Kredi Sözleşmesinde, davalı kefil ...'in 2.500.000,00 TL'lık geçerli kefaleti bulunduğu, davalı kefil ...'in, dava dışı asıl borçlu ile birlikte 07.08.2019 tarihinde temerrüde düştüğü, dava dışı asıl borçlu için dava tarihi itibariyle hesaplanan ve davalı kefilin kefalet
 limiti içinde kalan toplam 1.258.544,12 TL borçtan, adı geçen kefilin sorumlu tutulabileceği görüş ve kanaati bildirilmiştir.Toplanan deliller ve tüm dosya kapsamına göre; davacı ile dava dışı kredi lehdarı ...
 
@@ -114,6 +124,8 @@ Cümlesi uyarınca kefil ve kefillere, asıl borçlu tarafından taahhüt veya �
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147637900)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... şubesi ile dava dışı ... Gıda Ürünleri İmalat Pazarlama Tic. Ltd.
 
@@ -136,6 +148,8 @@ Davacı bankanın kredi hesabını kat ettikten sonra dava dışı asıl borçlu
 Taraf vekillerinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150441500)
 
 Davacı; dava dışı borçlu ... Grup İnşaat Taahhüt İzolasyon İmalat Sanayi İç ve Dış Ticaret Limited Şirketi ile arasında 10/03/2015 tarihli, 600.000-TL limitli Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi akdedildiğini, sözleşme limitinin 06/04/2017 tarihinde 675.000-TL'ye, 24/10/2017 tarihinde 1.600.000-TL'ye, 08/03/2018 tarihinde 1.650.000-TL'ye yükseltildiğini, diğer davalı borçlular ...'in sözleşme ilk limiti ile artırılan limitlerin tamamına müteselsil kefaletlerinin bulunduğunu, kefalet tarihleri itibariyle borçlu şirketin ortağı oldukları için eş muvafakatinin alınmadığını, asıl borçlu şirketin kullandığı kredileri ödememesi üzerine Sincan 1. Noterliği'nin 17/12/2018 tarih 30722 yevmiye nolu ihtarnamesi gönderildiği halde borcun ödenmediğini, asıl borçlu şirket ve kefiller hakkında “ tahsilde tekerrür olmamak” kaydıyla alacağın tahsili amacıyla Ankara 15.
 
@@ -163,6 +177,8 @@ yerine geçeceğine dair sözleşme hükmünün kefile uygulanamayacağı gözet
 Davacının istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136386100)
 
 Somut olayda, rehin konusu araç olup, araç rehni teslime bağlı olmadığından, trafik kaydı üzerine "rehin" kaydının işlenmesi ile tesis edilebilecektir. Dolayısıyla teslime bağlı taşınır rehni için öngörülen TBK 586/2 maddesinin olayda uygulanma imkanı bulunmadığı gibi "tahsilde tekerrür olmamak üzere" rehnin paraya çevrilmesi yoluyla takip ile birlikte müteselsil kefile karşı ilamsız takip yapılması da TBK 586. maddesine aykırılık teşkil etmez. İİK.'nın 45. maddesine göre, rehinle temin edilmiş bir alacağın borçlusu iflâsa tabi şahıslardan olsa bile alacaklı yalnız rehnin paraya çevrilmesi yolu ile takip yapabilir. Ancak rehinin tutarı borcu ödemeye yetmezse alacaklı kalan alacağını iflâs veya haciz yolu ile takip edebilir. Anılan hüküm, asıl borçlu ile ilgili olarak düzenlenmiş olup, alacağı rehinle temin edilen bir kimsenin “rehni veren” hakkında doğrudan doğruya genel haciz yolu ile takibe geçmesini önlemekte ve rehinle temin edilmiş bir alacağın borçlusu iflasa tâbi şahıslardan olsa bile, alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceğini düzenlemektedir.
 Buna göre, İİK'nun 45. maddesi asıl borçlu için getirilmiş bir kural olup, müteselsil kefiller hakkında uygulanmaz. Ancak rehin, müteselsil kefilin, kendi kefaletinin teminatı olarak verilmişse, müteselsil kefil asıl borçlu konumuna geleceğinden İİK. 45. maddesi artık müteselsil kefil hakkında da uygulama alanı bulacaktır.Somut olayda; asıl borçlu tarafından alacaklı lehine sözleşme ile kurulan rehnin kefilin kefaletini kapsadığına dair bir düzenleme bulunmamaktadır. Bu durumda davalının mükerrer takip bulunduğuna, rehin paraya çevrilmeden kefil hakkında takip yapılamayacağına ilişkin istinaf sebepleri yerinde görülmemiştir. Davalı şirket Tüzel kişiliğe sahip tacir sıfatına haiz ticaret şirketi olup 6102 Sayılı Türk Ticaret Kanunu (TTK)'nun 18. maddesinin 2. fıkrası gereğince ticaretine ait bütün faaliyetlerinde basiretli iş adamı gibi hareket etmesi lazımdır. TTK 8. Maddesi gereği Ticari işlerde faiz oranı serbestçe belirlenir.

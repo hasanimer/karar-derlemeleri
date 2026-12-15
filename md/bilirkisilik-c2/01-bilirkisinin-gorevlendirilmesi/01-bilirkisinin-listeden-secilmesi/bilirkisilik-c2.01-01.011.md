@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049973700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacı ile davalı arasında imzalanan 01/02/2017 tarihli sözleşmenin 17/c maddesinde, cihazların kullanılacağı süre boyunca TL, YTL, GBP, Euro ve Usd bankonatların yeni çıkacak adaptasyonlarının ücretsiz olarak yapılacağının net olarak kararlaştırıldığı, sadece sözleşmenin 17/d maddesinde banka tarafından talep edilmesi halinde TL, YTL; GBP Euro ve Usd dışında kalan yabancı para cinslerine adaptasyonun ücreti karşılığında yapılacağının kararlaştırıldığı, davacının davalı bankaya göndermiş olduğu 15/05/2009 tarihli e.mailinde de adaptasyonun ücretsiz yapıldığının bildirildiği, davacının sözleşmenin 17 maddesi kapsamında adaptasyon ücreti talep edemeyeceği, garanti süresi dolmuş makinelerin tamirinden dolayı TTK'nun 22.maddesi uyarınca talep edebileceği tamir ücretinin 235.332,34 TL olduğu gerekçesi ile davanın kısmen kabulü ile itirazın kısmen iptaline, takibin 235.332,34-TL üzerinden devamına, davalının tazminat talebinin reddine kabul edilen toplam alacak miktarı üzerinden hesap edilen 94.132,93 TL % 40 tazminatın davalıdan tahsiline karar verilmiştir.Karar davacı ve davalı vekilleri tarafından istinaf edilmiştir.
 
 …
@@ -57,6 +59,8 @@ Dava, şirketin ihyası istemine ilişkindir.
 
 ## İstanbul BAM 13. HD 2024/235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990407700)
+
 Kimlik numaralı ...'in atanmasına, bu kişilerden herhangi ikisinin şirket unvanı altına atacakları imzalar ile şirketi en geniş şekilde temsil ve ilzama yetkili kılınmasına, Dava konusu olan şirketi davada temsil etmesi ve ayrıca kayyım olarak şirketi yönetmesi ve işlerini yürütmesi için atanmasına, şirketin yönetiminin ve işlerinin yürütülmesinin yönetim kayyımı tarafından yapılmasına, Yönetim kayyımları olarak atanan kişilerin şirket ortakları olduğundan ücret takdirine yer olmadığına, Kayyımın göreve başlamasından sonra atama kararının ve şirketin temsile dair yetkili olan kişilerinin yetkilerinin kaldırılmasının Ticaret Sicil Gazetesi'nde ilan edilmesine, Kayyımın Türk Medeni Kanunu'nun yönetim kayyımı hususunda düzenlenen düzenlemeler kapsamında bağlı olduğunun kayyıma ihtarına, İhtaratın kayyımlara ara kararın tebliği suretiyle yapılmasına, Kayyımlarının görevinin işbu ara kararın Ticaret Sicil Gazetesinde ilanından itibaren başlamasına, 3-) Çorlu Ticaret Sicil Müdürlüğünün ... sicil numarasında kayıtlı davalı ... Anonim Şirketi'ne denetim kayyımı olarak bilirkişi listesinden resen seçilen, ... T.C. Kimlik numaralı ... (Mali Müşavir), ... T.C. Kimlik numaralı ...
 (Mali Müşavir/Bağımsız Denetçi), ... T.C. Kimlik numaralı ...'ın ( Sosyal Güvenlik Hukuku Alanında Uzman ) atanmasına, Davalı şirkete atanan yönetim kayyımlarının şirketle ilgili her türlü karar ve tasarruf işlemlerinin denetim kayyımının denetime tabi tutulmasına, Kayyımların denetim görevini yaparken, ortakların ve şirketin haklarını, menfaatlerini gözetmesine, Kayyımların yetkisinin Mahkememizin kararı ile başladığının belirtilmesine, Denetim kayyımlarına emek ve mesaisine karşılık olmak üzere ayrı ayrı aylık olmak üzere 20.000,00'er TL ücret takdirine, Kayyımların Türk Medeni Kanunu'nun denetim kayyımı hususunda düzenlenen düzenlemeler kapsamında bağlı olduğunun kayyıma ihtarına, İhtaratın kayyımlara ara kararın tebliği suretiyle yapılmasına, Kayyım atama kararının ticaret sicilinde tescil ve ilanına, tescil ve ilan masraflarının davacı tarafından karşılanmasına" şeklinde düzeltilmesine, karar verilmiş ve verilen karara karşı davalı ... vekili tarafından itiraz kanun yoluna başvurulmuştur.
 
@@ -66,6 +70,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'un istinaf başvurusunu
 
 ## Kayseri BAM 3. HD 2023/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
+
 AŞ'nin hatır indirimi yapılmadığı hususundaki istinafının davacının ... plaka sayılı araç içerisindeki yolcu olması ve davalı sigortanın ... plaka sayılı aracın değil, ... plaka sayılı aracın ZMMS'i olması nedeniyle hatır indirimi defi hakkının olmadığı gerekçesiyle hatır indirimi yapılması yönündeki istinafının yerinde olmadığı görülmüştür.6098 sayılı TBK'nın 54. maddesinde çalışma gücünün azalmasından veya yitirilmesinden doğan kayıplar ile kazanç kaybı, bedensel zararlar kapsamında sayılmış olup, geçici iş görmezlik zararlarının da bu kapsamda olmasına, sürücü ve işletenin, zarar görenin geçici iş görmezlik zararlarından sorumlu olması nedeniyle, aracın sigortalı olması halinde 2918 Sayılı Yasanın 90. maddesi gereğince, sigortanın sorumluluğu da TBK hükümlerine göre belirleneceğinden ve geçici iş göremezlik zararları da 2918 Sayılı Kanunun 92. maddesinde sigorta teminatı dışında tutulmadığından, davacının geçici iş göremezlik tazminatını, davalı sigorta şirketinden talep edebilmesine, her ne kadar davalı tarafından ZMSS yeni genel şartları ve 6111 Sayılı Yasa ile değişiklik yapılan 2918 Sayılı Yasanın 98. maddesi gereğince geçici iş görmezlik zararlarının ve SGK tarafından
 karşılanmayan dolayılı tedavi giderlerinin tedavi giderleri kapsamında olduğundan bahisle, SGK'nın sorumluluğunda olduğu iddia edilmiş ise de, genel şartlara atıf yapan kanuni düzenleme Anayasa Mahkemesi'nce iptal edildiği gibi, geçici iş göremezlik zararı ve SGK.tarafından karşılanmayan tedavi giderlerinin(fatura edilemeyen), SGK. tarafından karşılanması gereken tedavi gideri olmayıp, 2918 Sayılı Yasanın 98. maddesinde geçici iş göremezlik zararlarının ve SGK. Tarafından karşılanmayan tedavi giderlerinin SGK'nın sorumluluğunda olduğuna ilişkin düzenlemenin de yer almamasına göre mahkeme kararının usul ve yasaya uygun bulunduğu anlaşılmış olup, davalı sigorta vekillerinin bu yöndeki istinaflarının yerinde olmadığı görülmüştür.Somut olayda, mahkemece, aktüerya bilirkişi raporunu düzenleyen bilirkişi ... Kayseri Bölge Adliye Mahkemesi bilirkişi listesinde aktüerya bilirkişisi olanlar arasından seçilmiş olduğundan, davalı ...
 
@@ -74,6 +80,8 @@ karşılanmayan dolayılı tedavi giderlerinin tedavi giderleri kapsamında oldu
 1-) Davalılar ... AŞ, ... AŞ ve ... AŞ'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979473200)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
@@ -88,6 +96,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... AŞ vekilinin
 
 ## Ankara BAM 21. HD 2023/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893117200)
+
 Mahkemece; defterlerin zayi olup olmadığına ilişkin değerlendirme yapılmak üzere bilirkişi incelemesi yapılmasına karar verilmiş ancak talep eden yanca hard diskler incelemeye sunulamadığı, buna göre, iddialar yönünden tespit ve değerlendirme yapma imkanı bulunmadığından ispat edilemeyen talebin reddine karar verilmiştir.
 
 …
@@ -99,6 +109,8 @@ Somut olaya gelince; talep eden şirketin elektronik ortamda tutulan şirkete ai
 Talep edenin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893545900)
 
 Davacı vekili dava dilekçesinde; 07/02/2017 günü müvekkilinin yolcu olarak bulunduğu ... Sigorta A.Ş. tarafından ZMMS ile sigortalı araç ile davalı... Sigorta Şirketi tarafından ZMMS ile sigortalı aracın karıştığı kazada müvekkilinin yaralandığını ve maluliyetinin meydana geldiğini, kazanın meydana gelmesinde iki araç sürücüsünün de kusurlu olduğunu, kaza ile ilgili Çorum Cumhuriyet Başsavcılığı'nın 2017/1916 sayılı soruşturmasının devam ettiğini, zararlarından davalıların sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla geçici ve sürekli iş göremezlik nedeniyle toplam 3.200,00 TL maluliyet zararının temerrüt tarihlerinden itibaren işletilecek avans faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -116,12 +128,16 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 13. Asliye Ticaret Ma
 
 ## İstanbul BAM 18. HD 2023/174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864419600)
+
 İflas İdaresi ve İcra müdürlüğünün kendisinin ele geçirmediği gemiyi İİK hükümlerine göre satması kanunen mümkün değildir. Kaldı ki, Kamerun ilkesinin Douala limanında zaten hiçbir şekilde satış yetkisi de mevcut olmadığından, kendi yetki çevresi dışında yapılan bu satışın YOK HÜKMÜNDE olduğuna karar verilmesi gereklidir. “Rehinli malın icra dairesine tevdii gerekir. İcra dairesinde kanunen yüklenmiş bulunan mükellefiyetlerin ifa edilmesi buna bağlıdır. Rehinli mal tevdii edilmezse paraya çevirme talebi Hükümsüzdür.
 
 \[İcra Hukuku Esasları,Prof.Dr.Saim Üstündağ,sayfa 388 ] İK md. 360' a göre, haczedilen malların başka bir yerde bulunması durumunda satış, istinabe suretiyle yapılacaktır. İİK md. 79/f. 2' ye benzer şekilde, kanunun lafzı dikkate alındığında, başka yerde bulunan malların satışı işleminin, yetki çevresini aşan icra dairesi tarafından yapılamayacağı kabul edilmelidir. satışa konu olacak malların başka bir icra dairesinin yetki alanında kalması durumunda, o yer icra dairesine talimat yazılarak satış işleminin yapılması gerektiği belirtilmiştir. Dolayısıyla, icra dairesinin, yetki çevresi dışında kalan malların satış işlemini istinabe etmeksizin yapması durumunda, kanuna ve kamu düzenine aykırılıktan dolayı ilgililer, süresiz (her zaman) şikayet yoluna müracaat edebilecektir. TTK 1350.maddesinde de yurt dışındaki gemilerin cebri icra satışının bulunduğu ülkenin hukukuna göre orada yapılması gerektiği açıkça belirtilmiştir. Dosyaya sunulan kıymet takdiri raporu Hollanda da bulunan bir ekspertiz firmasına yaptırılmıştır. Yabancı bir ekspertiz firmasınca yaptırılan kıymet takdiri raporu zaten İcra ve İflas hükümlerine göre kabul edilemez.
 İcra Müdürlüğünün bilirkişi listesinde adı bulunan bir uzmana kıymet takdiri yaptırılması kanunen gereklidir. Ayrıca İcra Müdürlüğü kıymet takdiri yapabilmesi için de öncelikle gemiyi ele geçirmesi gereklidir. Satış işlemlerine devam edilebilmesi için rehinli takiplerde malı icra müdürlüğünün ele geçirmesi ve muhafaza altına alması gerekir.
 
 ## Bursa BAM 5. HD 2022/441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771610600)
 
 Davalı vekili cevap dilekçesinde özetle; icra takibine konu edilen senedin müvekkili bankanın kredi müşterisi ...
 Ltd.Şti. tarafından lehine açılan ve kullandırılan kredilerin teminatı olarak ciro yolu ile müvekkiline tevdi edildiği, müvekkili bankanın da söz konusu çeki TTK.559. maddesi uyarınca ciro yolu ile almış olup iyiniyetli 3. kişi konumunda olduğunu, kullandırılan kredi borcunu ödemeyen kredi borçlusunun hesapları kat edilmekele alacağını tahsil etmek bakımından müvekkili tarafından icra takibine geçilmesinin hakkı veyükümlülüğü bulunduğunu, senetlerin ise kredi borcunun teminatı olarak müştersis tarafından verilmiş olup senetteki imzanın aidiyeti konusunda müvekkili bankanın bilgi sahibi olamayacağı gibi, senetteki imza davacıya ait değil ise bu durumda kredi müşterisi hakkında yasal yollara müracaat etme konusunda haklarını saklı tuttuklarını, anılan nedenelerle imza incelemesi yaptırılmasına, açılan haksız davanın reddine, müvekkili bankanın iyiniyetli 3. kişi olması nedeniyle yerinde olmayan haksız takip tazminatı taleplerinin reddine, imza davacıya iat ise davacı aleyhine alacağın % 20 den aşağı olmayacak şekilde icra inkar tazminatına hükmedilmesine karar verilmesini talep ve beyan etmiştir.
@@ -144,6 +160,8 @@ Davalı vekilinin istinaf isteminin 6100 sayılı HMK. 353/1-b-1 maddesi gereği
 
 ## İstanbul BAM 14. HD 2022/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749042800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...İncelemeye sunulan defter ve belgeler ile tüm dosya kapsamına göre, davacının takip ve dava tarihi itibariyle davalıdan 22.571,99 TL cari hesap alacağının bulunduğu anlaşıldığından davalının itirazının iptaline, davalının aleyhine girişilen icra takibinin tamamına haksız ve kötüniyetli olarak itiraz ettiği, dava İİK.nun 67. maddesi uyarınca açılan itirazın iptali davası olup, icra takibi cari hesaptan kaynaklanan alacağın tahsiline yönelik olduğu,bu durumda açılan itirazın iptali davasında hüküm altına alınan alacak bilinebilir, bir başka deyişle likit olduğundan hükmedilen miktarın % 20'si oranında İİK.nun 67. maddesi uyarınca davacı yararına tazminata hükmedilmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle, davanın kabulü ile davalının Büyükçekmece ...
 
 …
@@ -160,6 +178,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.a.6. madde
 
 ## İstanbul BAM 9. HD 2022/260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737716000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -175,6 +195,8 @@ HMK'nın 357/1. maddesinde de Bölge Adliye Mahkemesince re'sen göz önünde tu
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ve davalı ... Ltd. Şti. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/4 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723393500)
 
 Davacı vekili dava dilekçesinde özetle; davalı sürücü ... idaresindeki aracın müvekkiline ait araca çarparak hasarlandırdığını, kaza sonrası düzenlenen trafik kazası tespit tutanağının sehven hatalı ve yazım yanlışları nedeniyle ve sigorta şirketinde sorun olmaması için olaydan kısa bir süre sonra tarafların olaya ilişkin tespitleri sağlıklı bir şekilde kaza tutanağına geçirildiğini, davalı ... ve müvekkili arasında 06.07.2015 tarihli pert- total hasar mutabakatnamesi düzenlendiğini, müvekkiline ait aracın piyasa değerinin 29.000,00 TL, sovtaj değerinin ise 16.050,00 TL olarak tespit edildiğini, 12.950,00 TL hasar bedelinin müvekkiline ödenmediğini, ödeme yapılması konusunda defalarca sigorta şirketi ile görüşüldüğünü, ancak herhangi bir ödeme yapılmadığını, davalı sürücünün kazanın oluşunda asli kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 12.950,00 TL alacağın davalı sürücü ve davalı araç sahibinden haksız fiil tarihinden itibaren davalı ... şirketinden ise temerrüt tarihinden itibaren işleyecek yasal faizi, mahkeme masrafları ve vekalet ücretiyle birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 

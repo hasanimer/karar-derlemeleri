@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638481900)
+
 Davacı 12.06.2012 harç tarihli dava dilekçesinde; davalının 25 pafta 4436 parsel olarak tapuda kayıtlı gayrimenkulünü kat karşılığı inşaat sözleşmesi karşılığında S.S. Hasdeniz Yapı Kooperatifine inşaat yapması için verdiğini, müvekkilinin ise 23.12.1996 tarihinde 23 numaralı üye sıfatıyla kooperatif ortağı olduğunu, davalı arsa sahibi ile müvekkilinin 02.11.1999 tarihinde kendisine noter huzurunda çekilen kura neticesinde isabet eden 8. blok 1 nolu daire ile 2. blok 5 numaralı daireleri karşılıklı takas sözleşmesi imzalayarak takas ettiklerini, bu takas sonucu müvekkilinin ek ödemeler yaptığını, müvekkilinin 1999 tarihinde kaba inşaatı bitmiş vaziyette teslim aldığı dairesine 2002 yılında taşınarak o yıldan beri emlak vergisi, elektrik, su, telefon aboneliği bulunmakta olup borçlarını düzenli olarak ödediğini, davalı ile dava dışı S.S.
 
 …
@@ -44,6 +46,8 @@ Sonuç itibariyle yerel mahkemenin Fethiye 1. Asliye Hukuk Mahkemesinin 2004/686
 
 ## Yargıtay HGK 2016/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185714600)
+
 Mahkemece, sözleşmenin feshine, tapu iptâli ve tescil istemiyle birleşen davanın reddine karar verilmiş, karar davacı birleşen davanın davacısı Aslı, davalılar İsmail, Selim ve Ekşioğlu Kooperatifi tarafından temyiz edilmiştir.
 
 …
@@ -57,6 +61,8 @@ Tüm bu nedenlerle davalı üçüncü şahıslar adına olan tapu kayıtlarını
 SONUÇ: Asıl davada davacı birleşen davada davalı ....vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115803100)
 
 Davalı kooperatif vekili, davanın reddini istemiştir.
 
@@ -82,6 +88,8 @@ Yukarıda (2) sayılı bentte açıklanan nedenle davalı H.. E.. vekilinin temy
 
 ## Yargıtay HGK 2006/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76666500)
+
 Dava, iflas şerhinin şikayet yoluyla kaldırılması isteğine ilişkindir.
 
 …
@@ -95,6 +103,8 @@ Dava, iflas şerhinin şikayet yoluyla kaldırılması isteğine ilişkindir.
 S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarda gösterilen nedenlerden dolayı HUMK.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/73 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76588700)
 
 Davacılar, arsa maliki ile yüklenici ... arasında düzenlenen eser sözleşmesi uyarınca yükleniciye bırakılan 14(11) numaralı bağımsız bölümü 25.07.1998 tarihli satış protokolü ile aldıklarını, bedelini ödediklerini taşınmazın kat karşılığı inşaat sözleşmesinin düzenlenmesinden sonra yüklenici ve arsa maliklerinin oluşturduğu kooperatife devredildiğini binanın tamamlanmasından sonra ise tasfiye halindeki kooperatif yetkililerince 14 numaralı bağımsız bölümün F.E.e 250 milyon TL’ye satıldığını, arsa maliki ve eser sözleşmesinin tarafı olan F. E.'in bu bağımsız bölümün kendilerine ait olduğunu bildiğini ileri sürerek tapu kaydının iptali ile paylı olarak adlarına tescilini, tescil isteği kabul edilmediği takdirde ödemiş oldukları 57.237. DM.nin dövize uygulanacak yasal faizi ile birlikte davalılardan alınması isteğinde bulunmuşlardır.
 
@@ -157,6 +167,8 @@ Bent uyarınca temyiz itirazlarının kabulü ile mahkemece kararın hüküm fı
 
 ## Yargıtay 6. HD 2025/3863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193509800)
+
 Davacı vekili asıl ve birleşen davalarda dava dilekçesinde; davacının İzmir ili, ... ilçesi, ... Mahallesi, ... ada, 1 parselde kayıtlı taşınmazın maliki olduğunu, asıl ve birleşen davalarda davalı olan ..., ..., ...'un ise müvekkili ile dava dışı yüklenici arasında akdedilen arsa payı karşılığı inşaat sözleşmesine dayanarak, davacının rızası olmadan, yükleniciyle yaptıkları temlik işlemi akabinde inşaat vasfındaki daireleri yükleniciden teslim aldıklarını, gerek bizzat gerekse de üçüncü kişilere kiraya vererek halihazırda kullandıklarını, anılan arsa payı karşılığı inşaat sözleşmesinin İzmir 2.
 
 …
@@ -168,6 +180,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 (2) numaralı bendinin hükümden çıkarılarak yerine “2- Alınması gereken 72.717,01 TL TL ilam harcından başlangıçta alınan 3.305,23 TL peşin harç ile 21.636,46 TL tamamlama harcı olmak üzere toplam 24.941,69TL harcın mahsubu ile bakiye 47.775,32 TL ilam harcının davalıdan tahsili ile hazineye irat kaydına,"cümlesinin yazılması, yine birleşen İzmir 10. Asliye Hukuk Mahkemesi’nin 2022/141 Esas sayılı dosyasına ilişkin olarak hüküm fıkrasının (2) numaralı fıkrasının hükümden çıkarılarak yerine “2- Alınması gereken 72.717,01 TL ilam harcından başlangıçta alınan 3.305,23 TL peşin harç ile 21.636,46 TL tamamlama harcı olmak üzere toplam 24.941,69 TL harcın mahsubu ile bakiye 47.775,32 TL karar ve ilam harcının davalı ...'dan tahsili ile Hazineye irat kaydına,” cümlesinin yazılması, hüküm fıkrasının "A) Asıl Dava Yönünden" başlıklı kısmının 5. bendinde yer alan “164.840,00 TL” ibaresinin çıkartılarak yerine “133.161,20 TL” ibaresinin, yine birleşen İzmir 10. Asliye Hukuk Mahkemesi’nin 2022/141 Esas sayılı dosyasına ilişkin olarak hüküm fıkrasının 5.bendinde yer alan “164.840,00 TL” ibaresinin çıkartılarak yerine “133.161,20 TL” ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194037800)
 
 Mahkemece bozmaya uyularak verilen karar davacı-birleşen dosyada davalı ... vekili tarafından duruşmasız, davalı-birleşen dosyada davacı ... vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 18.02.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -182,6 +196,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Yukarıda (3) numaralı bentte açıklanan sebeplerle, asıl ve birleşen 2000/305 Esas sayılı davada davalı iş sahibi kooperatif vekilinin temyiz itirazlarının kabulü ile mahkeme kararının hüküm fıkrasının 1-a bendinin hüküm fıkrasından çıkarılmasına ve yerine "... İcra Dairesinin 2000/1216 Esas sayılı dosyasında davalı boçlunun icra takibinin 47.325,46 TL'lik kısmına vaki itirazının iptali ile takibin bu miktar üzerinden devamına" ibaresinin eklenmesine, yine mahkeme kararının hüküm fıkrasının 1-c bendinin ikinci satırında yeralan"...10.000,00 TL maddi.." ibaresinin çıkarılarak yerine "...10.000,00 TL paraya çevrilen teminat mektubu bedelinin..." ibaresinin eklenmesine, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184045900)
 
 Davalı ... vekili müvekkilinin kooperatifin kurucu üyelerinden olduğunu, 1996 yılında kooperatifin kuruluşu aşamasında kooperatife girdiğini ve yaklaşık 7 ay sonra da kooperatiften tamamen ayrıldığını, müvekkilinin hiçbir zaman denetçi olmadığını, kooperatifle ilgili hiçbir karar ve tutanakta imzasının bulunmadığını savunarak davanın reddini istemiştir.
 
@@ -199,6 +215,8 @@ Mahkemece, yukarıda açıklandığı şekilde, birleşen 2005/205 E. sayılı d
 
 ## Yargıtay 6. HD 2025/3167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184237500)
+
 Mahkemece bozmaya uyularak verilen karar, asıl davada asli müdahil ... vekili, asıl ve birleşen 2010/172 Esas sayılı davalarda davacı Müflis ... Konut Yapı Kooperatifi iflas idaresi vekili, birleşen 2009/117 Esas sayılı davada davacı ...
 
 …
@@ -213,6 +231,8 @@ Ne var ki, bahsi geçen nama ifaya izin davası, eldeki asıl dava açıldıktan
 
 ## Yargıtay 6. HD 2025/3138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188492100)
+
 Taraflar arasında düzenlenen 07.08.2017 tarihli "S.S. Dinlen Yapı Kooperatifi Tamamlama İşine Ait Sözleşme" başlıklı sözleşme niteliği itibariyle 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesi olup, davacı yüklenici, davalı iş sahibidir. Bu sözleşme ile davacı yüklenici, davalı iş sahibi kooperatife ait 13 adet villanın yükleniciye verilmiş olan "Yapılacak İşler Listesi" ve Muğla Belediyesi'nce onaylanmış projesine uygun olarak anahtar teslimi tamamlama işini üstlenmiştir. İşin bedeli ise, sözleşmenin 6. maddesinde; her üyeden alınacak olan 125.000,00 TL katkı payı ve 2830 sayılı parselin davacı yükleniciye bedelsiz teslimi olarak kabul edilmiştir. Maddede iş bedeli olarak davacıya verilmesi kararlaştırılan taşınmaza herhangi bir bedel takdir edilmemiştir. Taraflar arasında düzenlenen sözleşme davalı iş sahibi tarafından 12.11.2020 tarihinde feshedilmiş, 13.11.2020 tarihli noter ihtarı ile de fesih iradesi davacı yükleniciye iletilmiş olup, akdi ilişkinin fesih tarihine göre tasfiyesinin yapılması gerekir.
 Mahkemece, sözleşme kapsamında yapılacak işler bedelinin, taşınmazın fesih tarihindeki değeri ile 13 kooperatif üyesinden toplanacak olan 125.000,00'er (toplam 1.625.000,00 TL) TL'nin toplamı olarak kabulü gerekirken, taşınmazın sözleşme tarihindeki değeri esas alınarak iş bedeli belirlenmesi doğru olmamıştır.
 
@@ -221,6 +241,8 @@ Mahkemece, sözleşme kapsamında yapılacak işler bedelinin, taşınmazın fes
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/2121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157874500)
 
 Davacılar vekili dava dilekçesinde; taraflar arasında düzenlenen 30.04.2002 tarihli asıl ve 29.09.2005 tarihli ek arsa payı karşılığı inşaat sözleşmesi uyarınca müvekkiline ait 8 bağımsız bölümün en son 28.02.2008 tarihinde teslimi gerekirken teslim edilmediğini ileri sürerek, BK'nın 97. maddesine göre nama ifaya izin ve satış yetkisi verilmesini talep etmiştir. Davacı ... vekili ve davacı asil ... 20.02.2023 tarihli tam ıslah dilekçesi ile sözleşmenin geriye etkili feshini talep ve dava etmiştir.
 

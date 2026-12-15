@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2015/4176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186307100)
+
 Davacı vekili, davalı ...'in sürücüsü olduğu traktörle köy yolundan kontrolsüzce ana yola çıkması sebebiyle ana yolda seyreden müvekkiline ait araca çarparak hasarlanmasına sebebiyet verdiğini, zararı karşılamadığını, müvekkilinin kendi imkanıyla aracını tamir ettirdiğini, 3.151,00 TL tutarında zarar olduğunu, davalının olayda kusurlu bulunduğunu, davalı aleyhinde ... İcra Müdürlüğünün 2013/19 sayılı dosyasında 3.151,00 TL asıl alacağın tahsili için icra takibi yapıldığını, davalının itirazı üzerine takibin durduğunu belirterek itirazın iptaline, takibin devamına ve inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle birleştirilen dosya dava
 
 ## Yargıtay 15. HD 2015/3958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134657900)
+
 Taraflar arasındaki uyuşmazlık 10.05.1995 tarihli hastane yapım inşaatı işine ilişkin sözleşmeden kaynaklanmıştır. Davacı yüklenici, davalı iş sahibidir. Sözleşme konusu inşaatın 20.09.1999 tarihinde geçici kabulü, 30.11.2000 tarihinde kesin kabulü yapılmış, kesin hesaplarda taraflar anlaşamadığından uyuşmazlık çıkmış, mahkemece kesin hesabın çıkarılması istenilmiştir. Yine bu aşamada binanın çatısında ve duvarlarında oluşan hasar nedeniyle taraflarca hasarların nedeni araştırılmış, ancak hasar konusunda anlaşma sağlanamadığından dava konusu olmuştur. Hükme dayanak bilirkişi raporunda kesin hesaptan yüklenicinin borçlu olduğu sonucuna varılmış, ancak gerek çatıda gerekse hastane bloklarında oluşan ayıplar konusunda teknik bir inceleme yapılmadan inşaatın deprem bölgesinde bulunduğu, mevzuata uygun yapılması gerektiği, iş sahibi idarenin inşaatı teslim alıp hizmete açmakta ağır kusuru bulunduğu, özel rapora dayanarak ve herhangi bir tespit yaptırmadan istemde bulunmasının da kötüniyetli olduğunu gösterdiği görüşüne yer verilmiştir.
 
 6100 sayılı Yasa'nın 266. maddesince mahkeme, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir. Eldeki davada kesin hesabın çıkarılması, ayıplı imalâtın saptanması, teknik ve uzman bilirkişi incelemesini gerektirdiğinden mahkemece bilirkişi görüşünün alınması isabetlidir. Ne var ki, alınan raporda teknik konularda inceleme yapılmadan ve afaki yorumla sonuca varılmıştır. Bu haliyle rapor yeterli incelemeyi içermediğinden hükme dayanak alınamaz. Öte yandan uyuşmazlık sözleşmenin düzenlendiği tarihte yürürlükte bulunan 818 sayılı mülga Borçlar Kanunu'nun 355. ve devamı maddelerinde düzenlenen eser sözleşmelerindendir. Anılan Yasa'nın 357. maddesince yüklenici eseri fen ve sanat kurallarına, sözleşme hükümlerine ve amacına uygun tamamlayarak teslim etmekle yükümlüdür. Bu husus yüklenicinin özen borcunun gereği olup özen borcuna aykırılık halinde yüklenici sorumluluktan kurtulamaz.
@@ -51,6 +55,8 @@ Her ne kadar hastanenin kesin kabulü yapılmış ise de kesin hesap aşamasınd
 SONUÇ:Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2015/3650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/150965000)
 
 Davalı işveren vekili, davalı şirketin 2012 ve 2013 yılında zarar ettiğini, Yönetim Kurulu'nun ekonomik zararın önüne geçmek ve ticari devamlılığı sağlamak için 30.04.2014 tarih ve 808 sayılı işletmesel karar aldığını, bu kararda bazı bölge müdürlüklerinin kapatılmasına karar verildiğini, şubelerin satış odaklı çalışmaları için organizasyon değişikliğine gidildiğini, Müşteri Destek Hizmetleri ile Şube Operasyon Kadrolarının birleştirlerek Şube Operasyon kadrosu altında toplanmasına karar verildiğini ve iki kadronun birleşmesi nedeniyle kadro fazlası oluştuğunu ve performansı düşük davacının iş akdinin zorunlu nedenle en son çare olarak feshedildiğini savunarak davanın reddini istemiştir.
 
@@ -67,9 +73,13 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 19. CD 2015/3415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136015900)
+
 Bilirkişi ataması, 5271 sayılı Kanunun 63. maddesinde “Madde 63-(1) Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına re'sen Cumhuriyet Savcısının, katılanın, vekilinin, şüphelinin veya sanığın, müdafiinin veya kanuni temsilcisinin istemi üzerine karar verilebilir. Ancak hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemez. (2) Bilirkişi atanması ve gerekçe gösterilerek sayının birden çok olarak saptanması, hakim veya mahkemeye aittir. Birden çok bilirkişi atamasına ilişkin istemler reddedildiğinde de aynı biçimde karar verilir. (3) Soruşturma evresinde Cumhuriyet Savcısı da bu maddede gösterilen yetkileri kullanabilir.” şeklinde düzenlenmiştir.
 
 ## Yargıtay 15. HD 2015/3027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136149400)
 
 HMK'nın 266. maddesi uyarınca çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde taraflardan birinin talebi üzerine yahut kendiliğinden bilirkişinin oy ve görüşünün alınmasına karar verilmesi gerekir. Davacı delil listesinde keşif ve bilirkişi deliline dayanmış, açıkça bilirkişi incelemesi yaptırılmasını talep etmiştir. Davacının iddia ettiği zararların oluşmasında davalının kusur ve sorumluluğunun bulunup bulunmadığı, varsa kusur oranlarının belirlenmesi yalnızca hukuk bilgisi ile çözülecek hususlardan olmayıp, teknik inceleme ve değerlendirme yapılmasını zorunlu kılmaktadır. Bu nedenle mahkemenin bilirkişi oy ve görüşünü almadan tanık beyanlarını ve dava dışı idarelerin cevabi yazılarını değerlendirerek davalının sözleşmeye dayalı bir kusur ve sorumluluğunun bulunmadığı sonucuna ulaşması yerinde olmamıştır.
 
@@ -78,6 +88,8 @@ HMK'nın 266. maddesi uyarınca çözümü hukuk dışında özel veya teknik bi
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/2981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141962200)
 
 Davacı vekili dilekçesi ile; davalının abonesiz kaçak elektrik kullandığı iddia edilerek, tahakkuk eden bedelin tahsili amacıyla başlatılan takibe vaki itirazın iptali ile icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -97,6 +109,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 15. HD 2015/2908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184561000)
+
 Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan itirazın iptâli ve takibin devamı istemine ilişkindir.
 
 …
@@ -110,6 +124,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedelerle tarafların diğer temyiz itira
 
 ## Yargıtay 15. HD 2015/2873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184493200)
+
 Dava, iş bedelinin tahsili, irad kaydedilen teminat mektubu bedelinin iadesi istemine ilişkin olup, mahkemenin davanın kısmen kabulüne dair kararı taraf vekilleri tarafından temyiz edilmiştir.
 
 …
@@ -122,6 +138,8 @@ Oysa sözleşme konusu işin yapılan kısmının sözleşme ve eki şartnameler
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, 2. bent uyarınca diğer temyiz itirazlarının kabulü ile kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/2786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166324400)
 
 Davacı vekili, davalının izin almaksızın müvekkili adına tescilli bulunan şişe tasarımının birebir aynısının üretimini ve satışını gerçekleştirdiğini ileri sürerek, davalının tecavüz eyleminin tespiti ile men' ini, davalının tecavüz neticesi olan maddi durumun ortadan kaldırılmasını, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi ve 10.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini, hükmün ilanını talep ve dava etmiştir.
 
@@ -139,6 +157,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin t
 
 ## Yargıtay 12. CD 2015/1632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174288300)
+
 İncelenen dosyada, ... Cumhuriyet Başsavcılığınca düzenlenen iddianame ile şüpheli ...'nin 28.05.2013 tarihinde işlediği taksirle öldürme suçundan 5237 sayılı Türk Ceza Kanunu'nun 85/2, 53. maddeleri gereğince cezalandırılması istemiyle kamu davası açıldığı, delil olarak şikayetçilerin beyanları, haklarında kamu davası açılan suça sürüklenen çocuklar ..... ve ...'nin anlatımları, otopsi tutanağı, Adli Tıp Kurumu Birinci İhtisas Kurulunun 25.09.2013 tarihli raporu, olay yeri tutanakları, ... 1.
 Çocuk Mahkemesinin 2014/5 esas sayılı dosyası ve soruşturma dosyasında bulunan bilgi ve belgelerin tek tek gösterildiği, iddianamede, olayın, “Olay tarihinde; yukarıda açık kimlikleri yazılı ... ve ...'in yanlarında arkadaşları.... ve ... ile birlikte yüzmek amacıyla, şüphelinin kullandığı tarla içerisinde bulunan ve şüpheli tarafından sulama amacıyla açılan gölete yüzmek amacıyla gittikleri, önce...'in gölete atladığı, ancak yüzme bilmediği için çırpınmaya başladığı, bunun üzerine ...'in kardeşini kurtarmak için gölete girdiği, ancak her ikisinin birlikte suda boğularak öldükleri, söz konusu arazinin ...maçlı olarak gölet oluşturulduğu, göletin etrafına herhangi bir şekilde içine girilmesini önlemek amacıyla bir engel yapılmadığı, bu suretle şüphelinin kusurlu olduğu yukarıdaki delillerden anlaşılmakla, şüphelinin kovuşturmasının yapılarak eylemine uyan yukarıda belirtilen sevk maddeleri gereğince cezalandırılmasına karar verilmesi kamu adına talep ve iddia olunur.” biçiminde anlatıldığı ve şüphelinin eyleminin 5237 sayılı Türk Ceza Kanunu'nun 85/2. maddesinde tanımlanan taksirle öldürme suçunu oluşturduğunun belirtildiği, bu şekilde 5271 sayılı Ceza Muhakemesi Kanunu'nun 170/4.
 maddesine uygun olarak şüpheliye isnat edilen suçu oluşturan olaylar mevcut delillerle ilişkilendirilmek suretiyle açıklandığı, dosyada mevcut delillere göre, şüphelinin atılı suçu işlediğine dair yeterli şüphenin bulunması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 170/2. maddesinde yer alan “Soruşturma evresi sonunda toplanan deliller, suçun işlendiği hususunda yeterli şüphe oluşturuyorsa;
@@ -149,6 +169,8 @@ Cumhuriyet savcısı, bir iddianame düzenler.” hükmü uyarınca Cumhuriyet s
 Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, ... 3. Ağır Ceza Mahkemesinin 18.07.2014 tarihli ve 2014/181 iddianame değerlendirme sayılı kararının 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166504100)
 
 Davacı vekili, müvekkilinin 3, 29, 30, 32 sınıftaki ürünler için tescilli... esas unsurlu markaların sahibi olduğunu, davalının 29. sınıftaki ürünler için .....nolu.... ibareli marka başvurusuna benzerlik, tanınmışlık ve iltibas tehlikesine dayanarak yaptıkları itirazın nihai olarak.... tarafından reddedildiğini ileri sürerek, ... kararının iptaline ve davalı markasının tescili halinde hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
 
@@ -164,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2015/404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181311300)
+
 Dava, yüklenici kooperatif ve yönetim kurulu yönünden eser sözleşmesinden kaynaklanmış olup sözleşmeye aykırılık sebebiyle tazminat, taşeron açısından da haksız fiile dayalı tazminat istemine ilişkindir.
 
 …
@@ -175,6 +199,8 @@ Bu durumda mahkemece konusunda uzman teknik bilirkişiden alınacak raporla, dav
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin tüm, davalı kooperatif ile ...'ın diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davalı kooperatif ile ... yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/29 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182969500)
 
 Davacı vekili, davacıya ait ambülans davalı ... yönetiminde iken meydana gelen trafik kazası sonucu aracın hasarlandığını, aracın diğer davalı şirkete kasko sigortalı olduğunu, davalı şirket ile hasar ödemesi konusunda anlaşma sağlanmasına karşın eksik ödeme yapıldığını ileri sürerek, 7.000,00 TL'nın faizi ile davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -191,6 +217,8 @@ HUMK.nun 275 (HMK.md.266) ve devamı maddelerine göre çözümü özel ve tekni
 SONUÇ; Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 22. HD 2014/35026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109179100)
 
 Davacı vekili, davacının, davalılara ait işyerinde çalıştığını, iş sözleşmesinin işveren tarafından haklı sebep olmaksızın feshedildiğini belirterek, müvekkilinin ihbar ve kıdem tazminatı, yıllık izin ücreti, fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil ücreti, gece zammı ücreti ve ödenmeyen ücret alacaklarının tahsiline karar verilmesini istemiştir.
 
@@ -213,6 +241,8 @@ Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/19173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106750500)
+
 Davacı vekili müvekkiline ait, davalıya kasko sigorta sözleşmesi ile sigortalı aracın tek taraflı trafik kaza sonucu tamir edilemeyecek şekilde hasarlandığı halde davalı şirketçe aracın onarımı yolu ile hasarın tamirinin mümkün olduğu görüşünün bildirilmesi ve hiçbir ödeme yapılmaması üzerine aracın kasko bedeli olan 108.418,00 TL’nin tahsili için başvurulan icra takibi üzerine davalı tarafından yapılan kısmi ödeme üzerindeki miktarla ilgili itirazın iptali ile takibin devamına karar verilmesini ve icra inkar tazminatına hükmedilmesini istemiştir.
 
 Davalı vekili aracın hasar tarihindeki en yüksek piyasa değeri olan 70.000,00 TL’den hurda değeri olan 31.290.00 TL düşüldükten sonra bakiye tazminat borcu 38.710,00 TL ‘nin ferileri ile birlikte icra dosyasına ödenerek yasal ve sözleşmesel sorumluluklarını yerine getirdiklerini bildirip davanın reddini savunmuştur.
@@ -229,6 +259,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 21. HD 2014/14805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109084800)
+
 Davacı, prim borcu ve gecikme zammı tahakkuk ettirilen kurum işleminin iptaline karar verilmesini istemiştir.
 
 …
@@ -244,6 +276,8 @@ Kurumun ek prim tahakkukunun iptaline ilişkin davalarda; uyuşmazlığın çöz
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/14653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/304484500)
 
 Dava, kişilik haklarına saldırı nedeni ile manevi tazminat ödetilmesi istemine ilişkindir.
 

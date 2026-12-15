@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/10347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030642500)
+
 Davacı vekili, müvekkilinin davalının ortaklığından ayrıldığını, ödediği aidatların iade edilmediğini, tahsili için yapılan icra takibinin itirazla durduğunu, faize itirazı kabul ettiklerini, alacağının olduğunu ileri sürerek, müvekkilinin ihraç edildiği yıl sonu bilançosunun kesinleşmesinden itibaren yasal faize hükmedilmesine, itirazın iptaline, takibin devamına ve %40 inkar tazminatı hükmedilmesine karar verilmesini talep ve dava etmiş, ıslah isteminde bulunarak dava konusunu 10.995.00 YTL’ye çıkarmıştır.
 
 Davalı vekili, 3 yıl erteleme kararı verildiğini, davacı alacağının muaccel olmadığını savunarak, davanın reddini istemiştir.
@@ -42,6 +44,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2010/7772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025706200)
+
 Davalı vekili, asıl ve birleşen davanın reddini istemiştir.
 
 Mahkemece, asıl davanın reddine dair verilen karar davacı vekilinin temyiz istemi üzerine Dairemizce eksik inceleme yapıldığından bahisle bozulmuş, mahkemece bozma kararına uyularak yapılan yargılama sonunda, davacının 7.500,00 TL aidat, 100,00 TL zemin etüt gideri ödemeleri yaptığı, bu nedenlerle de 7.600,00 TL alacağının olduğu, davacının keşide ederek davalıya verdiği 4 ayrı bono nedeniyle 2.000,00 TL borçlu olmadığı gerekçesiyle asıl davanın kabulüne, faiz istemine ilişkin birleşen davanın ise reddine karar verilmiştir.
@@ -55,6 +59,8 @@ Mahkemece, asıl davanın reddine dair verilen karar davacı vekilinin temyiz is
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddine, 2 nolu bentte açıklanan nedenle, davacı vekilinin diğer temyiz itirazlarının reddine, 3 nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/4041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015414200)
 
 Davacı vekili, davalı kooperatifin ortağı olan müvekkiline sözlü biçimde çıkma payı olarak 3.000 YTL ödeneceğinin söylendiğini ileri sürerek, son yılsonu bilançosu ve cari hesaba göre davacı hesabına düşecek miktarın ve davacının kooperatife olan borcunun tespitini talep ve dava etmiş, 09.05.2006 tarihli dilekçesi ile davanın alacak davası niteliğinde olduğunu belirterek, 3.200 YTL'nın tahsilini istemiştir.
 
@@ -70,12 +76,16 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlar�
 
 ## Yargıtay 16. HD 2008/5088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16700500)
+
 Davacı vekili, asıl ve birleşen davada, konut imalatı işlerinde vereceği hizmet karşılığında müvekkilinin davalı kooperatife üye olduğunu, bu suretle kurada kendisine çıkan daireye bir kısım masraflar yaptığını, ancak daha sonra müvekkiline daire verilmediğini ileri sürerek, hizmet bedeli ile masraflarının karşılığının temerrüt faiziyle tahsilini talep ve dava etmiştir. Davalı kooperatif vekili, davacının yüklenici şirketin çalışanı olduğunu, şahsen talepte bulunulamayacağını savunmuştur. Mahkemece, fenni mesuliyet bedeli yüklenici firmaya ait olduğu, ancak statik projelerin bizzat davacı tarafından yapıldığı gerekçeleriyle, faydalı masraf ile proje bedeli istemlerinin 289,80 YTL ve 4.300,00 YTL üzerinden ve dava tarihinden itibaren temerrüt faiziyle davalıdan tahsiline, diğer istemlerin reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
 
 Dosya içeriğine, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin diğer temyiz itirazlarının reddi gerekmiştir. Ancak, mahkemece, davacının talep ettiği alacağın, yapılan hizmet karşılığı olduğu kabul edilmiş ve hizmetin miktarı yapıldıkları tarihe göre belirlenmiş ise de; dava dilekçesinde davacının hizmetleri karşılığı kooperatif üyesi olduğu iddia edilmiş, davalı kooperatifçe de davacının üyelikten ihraç edildiği savunulmuştur. Bu durumda, davacının ihraç edilen kooperatifin üyesi olduğu tarafların kabulünde olup, davanın bir eser veya hizmet sözleşmesi kapsamında değerlendirilmesi doğru değildir. İhraç edilen üye ile hesaplaşmanın nasıl yapılacağı 1163 sayılı Kooperatifler Kanunu'nun 17. maddesi ve tip ana sözleşmesinin 15. maddesinde belirtilmiştir. Buna göre kooperatiften ayrılan ortak, ödemiş olduğu aidatın tamamını değil, ayrıldığı yıl bilançosuna göre hesaplanacak olan masraf hissesinden düşüldükten sonra bakiyesinin iadesini talep hakkına sahiptir. Bu meblağ da bilançonun genel kurulca kabulü suretiyle kesinleşmesinden itibaren bir ay geçtikten sonra talep edilebilir.
 Bu açıklamalar karşısında, davacının üyeliğe ne şekilde kabul edildiği, varsa yaptığı hizmetlerin değeri saptanarak ya da bir tam üyenin yaptığı aidat ödemesi esas alınarak, davacının hizmetinin karşılığı olarak belirlenen meblağın davacının üyelik aidatı olarak kabul edilmesini müteakip, 1163 sayılı Kooperatifler Kanunu'nun 17. maddesi kapsamında yapılacak hesaplama ile davacının alacağının tespit edilmesi gerektiğinin gözetilmemesi, diğer yandan davacının kooperatifin üyesi olduğu düşüncesiyle kur'a da kendisine isabet eden daireye yaptığı masrafları sebepsiz zenginleşme hükümlerine göre talep etmesinde bir yanlışlık bulunmamakta ise de; sebepsiz zenginleşme halinde ayrıca ihtara gerek olmaksızın sebepsiz zenginleşme anından itibaren temerrüt faiziyle birlikte yapılan masraf bedellerinin tahsili mümkün olduğundan, bu kalemdeki istemin de bu çerçevede değerlendirilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsizdir.
 
 ## Yargıtay 14. HD 2007/4788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848880500)
 
 Dava, mülkiyet hakkına dayalı elatmanın önlenmesi ve ecrimisil tahsili, birleştirilen dava ise kişisel hakka dayalı tapu iptali ve tescil istemlerine ilişkindir.
 
@@ -154,6 +164,8 @@ Davacı vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 2023/13 Esas - 2023/4
 
 ## Ankara BAM 23. HD 2026/887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207982300)
+
 Davacı vekili özetle: Kooperatif ortağı müvekkilinin 02.02.2018 günü ortaklıktan istifa ettiğini, müvekkilinin ortaklıktan ayrıldığı yıl bilançosunun 10.02.2019 tarihli genel kurulda görüşüldüğünü, toplam ödemesinin 85.000 TL olduğunu, KK 17/1. madde ve anasözleşmenin 15. maddesine göre çıkma payı alacağının 11.03.2019 tarihinde muaccel hale geldiğini, kooperatifin ödeme yapmayı reddetmesi üzerine Ankara Batı İcra Müdürlüğü'nün 2019/26960 sayılı dosyası üzerinden takip başlatıldığını, takibe itiraz edilmesi üzerine iş bu davanın açıldığını ileri sürerek, davalı yanca yapılan itirazın iptali ile takibin kaldığı yerden devamına ve borçlu hakkında takip miktarının %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 Davalı vekili özetle:
@@ -182,6 +194,8 @@ Dairemizin kaldırma kararından sonra alınan bilirkişi raporunda, genel gider
 İtirazın iptali davalarında İİK'nun 67/2 maddesi çerçevesinde alacaklı yararına icra inkar tazminatına hükmedilebilmesi için, usulüne uygun şekilde yapılmış bir icra takibinin bulunması, borçlunun süresi içerisinde itiraz etmesi ve alacaklının icra hakimliğine başvurmadan, alacağını mahkemede dava ederek haklı çıkması gerekir. Burada, borçlu itirazının kötüniyetle yapılmış olması ve alacağın bir belgeye bağlanmış bulunması koşulları aranmaz. Bu yasal koşullar yanında, takibe konu alacağın likit olması da zorunludur. Buna göre, likit bir alacaktan söz edilebilmesi için, ya alacağın gerçek miktarının belli ve sabit olması yada borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi veya bilinmesinin gerekmekte olması gerekir. Yapılan açıklamalar gözetildiğinde, davacı tarafından kooperatife yapılan ödemeler kooperatif kayıtları ile sabit olduğu gibi dava ve takip konusu çıkma payı alacağının 2013 yılı bilançosu esas alınarak belirlenebilecek olmasına göre davalının borç tutarını tahkik ve tayin etmesi mümkün olduğundan icra inkar tazminatına hükmedilmesinde bir isabetsizlik görülmemiştir.
 
 ## Ankara BAM 23. HD 2026/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199699900)
 
 Davacı vekili özetle: Davacının, 21.06.2005 tarihli sözleşme ile davalı kooperatife 2400,00 TL giriş aidatı ödeyerek üye olduğunu ve bu tarihten itibaren 2012 yılının Temmuz ayı da dahil olmak üzere aidatlarını her ay muntazam bir şekilde ödediğini, daha sonra kooperatif yönetimine yazılı bir dilekçe vererek üyelikten ayrıldığını ve kendisine ödediği aidatların iade edileceği söylenmiş olmasına rağmen herhangi bir ödeme yapılmadığını, 28.06.2013 ve 29.06.2014 tarihli genel kurul tutanakları incelendiğinde üyelikten ayrılan üyelerin aidatlarının ödenmesinin üç yıl ertelendiğinin görüldüğünü, genel kurul kararı bağlayıcı olduğundan bu alacağın bu karar tarihinden itibaren 3 yıl sonra istenebilir hale geleceğini ileri sürerek, fazlaya dair talep ve dava hakları saklı kalmak kaydıyla, üye aidatının şimdilik 31.920,00 TL'sinin ve 1.500,00 TL tapu masrafının her bir aidatın ödeme tarihinden ve tapu masrafının ödendiği tarihten itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 

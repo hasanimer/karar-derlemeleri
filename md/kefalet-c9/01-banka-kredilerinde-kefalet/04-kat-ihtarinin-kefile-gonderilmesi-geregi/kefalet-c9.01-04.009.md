@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799032100)
+
 Davacı banka ile davalı şirket arasında 20/02/2018 ve 19/09/2019 tarihli genel kredi sözleşmeleri ile 30/01/2019 tarihli şirket kredi kartı üyelik sözleşmesi imzalanmış ,davalı şirkete kredi kullandırılmıştır. Dayanak sözleşmelerde,davalı ...'ın müteselsil kefil sıfatıyla imzaları bulunmaktadır.Davalı şirkete BCH ve taksitli kredi ile gayrı nakdi çek taahhüt bedeli kredisi kullandırıldığı, borcun ödenmediği, hesabın 12/02/2021 tarihinde kat edildiği ve borcun ödenmesi için davalılara 13/02/2021 tarihli hesap kat ihtarnamesinin gönderildiği ve ödeme için 3 gün süre verildiği, hesap kat ihtarının asıl borçlu şirkete 16/02/2021 tarihinde, davalı ...'a 13/03/2021 tarihinde tebliğ edildiği belirlenmektedir. Sözleşmelerin temerrüt faizine ilişkin 4.c maddesinde temerrüt halinde akdi faiz oranına azami %100 oranında ilave yapılarak temerrüt faizi uygulanacağı kararlaştırılmıştır.
 Davacı alacaklı bankanın talep ettiği %23,40 orandaki temerrüt faizine hükmedilmiştir.Takip talebi ile bilirkişi raporu arasındaki farklılık ,davacı alacaklının kat ihtarında talep ettiği bilirkişi tarafından hesaplamaya esas alınan hesap kesim tarihi olan 12/02/2021 tarihindeki alacak tutarı olan 640.309,13-TL yerine 664.307,53-TL talebi nedeniyle oluştuğu anlaşılmaktadır.Hesap kesim tarihindeki alacak yerine daha fazla talebin sebebi davacı tarafça açıklanmamıştır. Davacı vekili temerrüt tarihine kadar olan akdi faizin kapitalize edilerek asıl alacak olarak talep edilebileceğini ileri sürmekte ise de ,bilirkişi hesaplaması bu şekilde yapılmış olup ,hesap kesim tarihi olan 12/02/2021 tarihi ile şirketin temerrüt tarihi olan 26/02/2021 tarihi arasında ki 14 gün için akdi faiz %18,48 orandan hesaplanan akdi faiz asıl alacağa ilave edilerek ,bir başka deyişle akdi faiz kapitalize edilerek ,asıl alacak olarak hükme bağlanmıştır. Buna göre daha fazla asıl alacak bakımından talebin bir dayanağı bulunmadığından davacı vekilinin red edilen fazla alacak bakımından ileri sürdüğü istinaf nedeni yerinde görülmemiştir.
 Davalı müteselsil kefil hakkında temerrüt faizi işletilebilmesi için adı geçen davalıya kat ihtarının usulüne uygun şekilde tebliğ edilmesi gerekir. Davalı müteselsil kefil kat ihtarının tebliğinin usulsüz yapıldığını savunmuş,mahkemece yapılan araştırmalar ile davalı ... adına tebligat gönderilen adresin ev adresi olduğu,tebliğ yapılan şahsın davalı ile aynı konutta ikamet eden bir yakını ,çalışanı olduğu belirtilmediği anlaşılmakla müteselsil kefile yapılan tebliğin usulsüz olduğu belirlenmekle,adı geçen borçlu yönünden temerrüdün takip ile başladığının kabulü gerekir. Asıl borçludan ayrı olarak ,müteselsil kefil bakımından red edilen miktar bakımından yapılan incelemede müteselsil kefil bakımından temerrüdün takip ile başladığı ,takipden evvel temerrüt faizi yerine akdi faiz işletilmesi nedeniyle temerrüt faizi bakımından red edilen ilave kısımda da hesaplama hatası bulunmamaktadır.
@@ -31,6 +33,8 @@ Davalı müteselsil kefil hakkında temerrüt faizi işletilebilmesi için adı 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800354200)
 
 Genel kredi sözlemesi, banka ile müşteri arasında düzenlenen bir çerçeve sözleşme olup, bu sözleşme kapsamında banka limit dahilinde müşterisine çeşitli nakdi veya gayri nakdi krediler kullandırabilir. Banka 200.000 TL limitli bu genel kredi sözlemesi kapsamında asıl borçlu şirkete 12.05.2008 tarihinde 29.600 TL, 36 ay vadeli ve yıllık %17,87 faiz oranı ile taşıt kredisi kullandırılmıştır. Kullandırılan kredinin, genel kredi sözleşmesi kapsamında kullandırıldığı açık olup, genel kredi sözleşmesine kefil olan borçlunun limit dahilinden kullandırılan her bir nakdi veya gayri nakdi kredi için ayrıca imzasının alınması gerekmemektedir. Hesabın kat edilmesi, kredi sözleşmesinden kaynaklanan alacağın muacceliyeti için yeterli olup ayrıca kefillere ihtarın tebliği şartı aranmaz. Asıl borçluya gönderilen ihtar, borçlunun temerrüdünün yanı sıra, TBK’nın 586. maddesinde öngörülen müteselsil kefilin takibi koşullarının gerçekleşmesi bakımından da gerekli bir unsurdur.
 Bu itibarla, ilk derece mahkemesince yukarıda açıklandığı üzere, kat ihtarının alacağı muaccel hale getirdiği ve ayrıca ihtarın kefile tebliğinin gerekmediği, TBK'nın 586. maddesine göre de asıl kredi borçlusuna gönderilen kat ihtarnamesinin İİK'nın 68/b maddesi uyarınca tebliğ edilmiş sayılıp sonuçsuz kalması halinde, müteselsil kefiller hakkında takip yapılabilir. Kefilin, borcuna kefil olduğu şirketin ortaklığından ayrılmış olması, kefalet sözleşmesinin sona erdirecek nitelikte değildir. Yargıtay 19. Hukuk Dairesinin 09.07.2012 tarih ve 2012/841Esas, 2012/11400 Karar sayılı ilamında da belirtildiği üzere, davalı kefil, genel kredi sözleşmesinin kefili olup bu sözleşme uyarınca müşteriye kullandırılan tüm kredilerden dolayı kefalet limiti dahilinde sorumludur. Sözleşme uyarınca, kullandırılan kredilerden birinin kapatılması, kefilin sorumluluğunu sona erdirmez. İstinaf başvurusunda sözü edilen Hukuk Genel Kurulu kararı, hesabın kat edilmesinden sonra banka ile borçlular arasında düzenlenen yapılandırma sözleşmesinin hukuki niteliğine ilişkin olup, somut olayda uygulama yeri bulunmamaktadır.
@@ -55,6 +59,8 @@ Alacaklının müteselsil kefile başvurma koşullarının düzenlendiği 6098 s
 
 ## Erzurum BAM 3. HD 2022/915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765287700)
+
 Mahkemece, "...alacaklı, kefil ...'ndan alacağı olduğunu iddia etmiş ise de, kefalet belgelerinde eş rızası olduğuna ilişkin beyan mevcut olmayıp, kullandırılan kredinin eş rızasının bulunmayacağına ilişkin kredilerden olduğu yazılı olmadığından, işbu borçlu yönündeki ihtiyati haciz talebinin REDDİNE, yine diğer asıl borçlu ...
 
 …
@@ -71,6 +77,8 @@ Dosyada bulunan 15/08/2018 tarihli ......sayılı Ticaret Sicil Gazetesinin 713.
 Talep eden vekilinin istinaf itirazlarının 6100 sayılı HMK'nın 353/1-b.2 maddesi uyarınca ESASTAN KABULÜNE, Erzurum Asliye Ticaret Mahkemesinin 06/04/2022 tarihli ve E.2022/104 D.iş -K.2022/105 sayılı kararının kefil ... hakkındaki ihtiyati haciz talebinin reddine ilişkin kısmının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768412500)
 
 Davalı vekili cevap dilekçesi ile; davacı ...'ın müvekkili bankanın Kanalköprü/Adana Şubesi müşterilerinden ... ...'ın borçlarına 01.04.2013 tarihinde 20.000,00.TL limitle müteselsil kefil olduğunu, söz konusu kefaletinden kaynaklı borcunu ödemek istediğinin 10.07.2015 tarihli dilekçesi ile bankaya ileterek kendi özgür iradesi ile gerekli ödemeyi yaptığını, öncelikle zamanaşımı itirazları bulunduğunu, davalı kendi iradesi ile söz konusu krediye müteselsil kefil olduğunu ancak evli olduğunu müvekkili bankaya kredi tahsis aşamasında iletmemiş olduğunu, ödeme tarihinden uzun bir süre sonra işbu davanın açılması davalının tamamen kötü niyetli olarak işbu davayı açtığının açık göstergesi olduğunu, bu nedenlerle bankanın aleyhine açılan usul ve yasaya aykırı davanın reddine karar verilmesini talep etmiştir.
 
@@ -91,6 +99,8 @@ Dava hukuki niteliği itibarıyla "Bankacılık İşlemlerinden Kaynaklanan Alac
 Somut olayda, kredi asıl borçlusunun temerrüde düşmesi üzerine davalı banka tarafından davacı kefil ve dava dışı borçluya hesap kat ihtarı tebliğ edilmiş, kat ihtarı üzerine, davacı kefil tarafından genel kredi sözleşmesi kapsamında ödeme yapıldığı, tüm bu aşamalardan sonra, imzalanan kefalet sözleşmelerinin geçersiz olduğu iddiasına dayanılmasının TMK'nın 2.maddesindeki iyiniyet kuralı ile bağdaşmadığı, hakkında başlatılmış bir icra takibi ya da açılmış bir dava yokken hesap kat ihtarı sonucu ihtiyati tedbir kararı ile aleyhine icra takibi yapılmasını durdurma, takip yapılsa bile takibe itiraz etme, menfi tespit davası açma gibi haklarını kullanmadan ve ihtirazi kayıt koymadan ödeme yapan davacının ancak asıl borçluya rücu hakkının bulunduğu, ilk derece mahkemesince davanın reddine karar verilmesi usul ve yasaya uygun olduğu, davacı vekilinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır. ( Yargıtay 11. Hukuk Dairesinin 2017/4463 Esas, 2019/1325 Karar Sayılı benzer nitelikte ilamı)
 
 ## İstanbul BAM 12. HD 2022/598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750132900)
 
 Dava, genel kredi sözleşmesine dayalı alacağa ilişkin icra takibine yönelik itirazın iptali istemine ilişkindir.
 
@@ -132,6 +142,8 @@ Davacı ve davalı vekilinin istinaf başvurularının HMK'nın 353/(1)-b.1 madd
 
 ## İstanbul BAM 13. HD 2022/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732936600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 23/05/2019 tarih ve 2018/742 Esas - 2019/584 Karar sayılı kararında; "...Davalı ... vekili her ne kadar eş rızası olmadığından bahisle davanın reddini talep etmiş ise de dosyada mübrez 31.08.2012 tarihli 3 adet ..., ..., ...' ait muvafakatnameler incelendiğinde kefalet için sözleşme tarihi itibari ile aranan eş rızası şartının tamam olduğu tespit edildiğinden bu savunma hükme esas alınmamıştır.Bilirkişi raporu bilimsel denetlenebilir olduğundan hükme esas alınmış davanın kısmen kabul kısmen reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur. ..."gerekçesi ile, Davanın kısmen kabul kısmen reddi ile; davalıların İstanbul Anadolu ...
 
 …
@@ -151,6 +163,8 @@ Davacı vekilinin lehlerine icra inkar tazminatı hükmedilmediğine yönelik is
 HÜKÜM: Yukarıda açıklanan nedenlerle; A) Davalılardan ... SANAYİ VE TİCARET LİMİTED ŞİRKETİ ve ...'ün istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745263300)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı ... Sağlık Hiz. Eği.
 

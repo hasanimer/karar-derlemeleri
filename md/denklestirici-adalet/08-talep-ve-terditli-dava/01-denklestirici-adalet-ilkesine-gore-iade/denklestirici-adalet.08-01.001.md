@@ -40,6 +40,8 @@ Temyiz olunan Bölge Adliye Mahkemesi 16.10.2025 tarihli ek kararının KALDIRIL
 
 ## Yargıtay 3. HD 2025/3334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158875600)
+
 Davacı asıl; davalılardan ... ile 2020 yılında sosyal medyada tanıştıklarını, diğer davalının ise ... babası olduğunu, davalı ...'in teklifi ile birlikte iş yapmaya karar verdiklerini ve davalıya vekalet verdiğini, ayrıca üç ayrı bankada hesap açtığını, iş için kullanacakları telefon numaralarını da banka hesaplarına eklettiklerini, bu sırada babasının emekli ikramiyesi ve evde bulunan ziynet eşyaları ile ev almak istediklerini de davalıya söylediğini, bunun üzerine davalı ...'in Sapanca'da bulunan evini satmayı teklif ettiğini, söz konusu evi almak için babasının hesabında bulunan parayı kendi hesabına attığını, söz konusu hesabı mobil olarak kullanan ... hesaptaki bu parayı ''elden aldığım borcun ödemesi'' açıklaması ile kendi babasının hesabına aktardığını sonradan öğrendiğini, daha sonra tapu masrafları için 6 çeyrek ve 1 büyük altın ile 45 gram kolyeyi de davalı ...'e verdiğini, ancak evi alamadığı gibi para ve ziynet eşyalarının da iade edilmediğini, kendisine ait kredi kartını kullandığı halde bunun borcunu da ödemediğini, baba oğul olan davalılar tarafından dolandırıldığını ileri sürerek, Sapanca İlçesi ... mahallesi 42 parsel 47 bağımsız bölüm nolu taşınmazın değeri ile
 kredi kartı borcunun yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -57,6 +59,8 @@ Aynı Kanun'un 371. maddesi uyarınca İlk Derece Mahkemesi kararının davacı 
 
 ## Yargıtay 7. HD 2024/3803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096234900)
+
 Gerekçeli kararın hukuki temelden uzak olduğu, yerel mahkemenin geçerli bir gerekçe sunmaksızın sadece 41.888,00 TL yönünden kabul kararı vermesinin denkleştirici adalet ilkesine aykırı olduğunu belirterek ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.
 
 …
@@ -64,6 +68,8 @@ Gerekçeli kararın hukuki temelden uzak olduğu, yerel mahkemenin geçerli bir 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2015/16577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136713700)
 
 Davacı, dava konusu 141 ada 22 parsel sayılı taşınmazı 27.04.1998 tarihinde davalı H.. U.. mirasçılarından haricen satın aldığını açıklayarak, taşınmazın tapu kaydının iptali ile adına tesciline, mümkün olmadığı halde taşınmaz için ödenen bedelin ve taşınmazın dava tarihindeki imar ve ihya edilmiş değerinin yasal faizi ile davalılardan tahsiline karar verilmesini istemiştir. Mahkemece davanın reddine karar verilmekle hüküm, davacı vekili tarafından temyiz edilmiş ve Daire'nin 14.04.2014 tarih 2013/12657 Esas, 2014/6940 Karar sayılı ilamı ile hükmün onanmasına karar verilmesi üzerine, davacı vekili tarafından karar düzeltme isteğinde bulunulmuştur.
 
@@ -78,6 +84,8 @@ Davaya konu senette satış bedelinin satıcı N.. U..'ya ödendiği belirtilmi�
 SONUÇ: Davacı vekilinin diğer karar düzeltme itirazları (1) numaralı bentte yazılı sebeplerle yerinde görülmediğinden REDDİNE, ancak Yerel mahkeme hükmünün (2) numaralı bentte yazılı nedenle bozulması gerekirken tümden onandığı anlaşılmakla, davacı vekilinin karar düzeltme isteği kısmen yerinde olduğundan kabulü ile Dairenin maddi hataya dayalı 14.04.2014 tarih ve 2013/ 12657 Esas, 2014/ 6940 Karar sayılı onama kararının satış bedelinin iadesine ilişkin bölümü bakımından ortadan kaldırılmasına …
 
 ## Yargıtay 13. HD 2013/17273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745654900)
 
 Davacı, davalıyla yapılan 17.08.2006 tarihli harici satış sözleşmesi ile dava konusu taşınmazı satın aldığını, sözleşmeye göre taşınmazın 30.09.2007 tarihinde tamamlanarak teslim edilmesi gerekirken halen teslim edilmediğini belirterek; taşınmazın teslim edilmesi gereken tarihten dava tarihine kadar fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla 8.000 TL. kira alacağının ticari faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -95,6 +103,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/14803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844062800)
+
 Davacı, davalıya ait arsa üzerine davalı tarafından inşa edilen binadan bir adet daireyi kaba inşaat halinde satın alıp bedelini ödediğini, ancak davalının tapuyu devretmediğini, dairenin içini kendisinin tamamladığını ileri sürerek, davalı adına olan tapu kaydının iptali ile kendi adına tescilini, olmadığı takdirde fazlası saklı kalmak üzere 600.000.000 TL'nın tahsilini istemiş, 6.10.2005 tarihli ıslah dilekçesi ilede 21.296.110.576 TL'nın ödetilmesini talep etmiştir.
 
 Davalı, davacının sunduğu sözlemenin geçersiz olduğunu, davacının bu sözlemede taraf dahi bulunmadığını, davacıya sattığı daireyi karşılıklı anlaşma sonucu geri alıp davacıya 11.500.000.000 TL ödediğini savunarak davanın reddini dilemiştir.
@@ -111,6 +121,8 @@ SONUÇ: Yukarıda açıkalanan nedenlerle; temyiz olunan hükmün davalı yarar�
 
 ## İstanbul BAM 3. HD 2026/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197039700)
+
 Davacı vekili dava dilekçesinde; davalı ... çalışanlarının müvekkiline ait otelde 28.12.2023 günü inceleme yaptığını, herhangi bir bildirim yapmadan otelden ayrıldıklarını, 04.01.
 
 …
@@ -118,6 +130,8 @@ Davacı vekili dava dilekçesinde; davalı ... çalışanlarının müvekkiline 
 Fazlaya ilişkin hak ve talepleri saklı kalmak kaydıyla, davalı tarafından davacı şirketten haksız olarak tahsil edilen bedelin denkleştirici adalet ilkesi gereğince hesaplanmasını, Hukuk Muhakemeleri Kanunu'nun 107.maddesi kapsamında belirsiz alacak davası olarak şimdilik 20.000,00 TL 'nin davalıdan tahsilini, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
 
 ## Ankara BAM 24. HD 2025/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123774000)
 
 Dava, davalı kooperatif tarafından davacıya yapılan taşınmaz devrinin gerçekleşmemesi nedeniyle taşınmaz bedeli ve yapılan masrafların tahsili istemine ilişkindir.
 
@@ -127,6 +141,8 @@ Somut olayda; davalı kooperatif yönetim kurulunun 07/01/2018 tarihli kararıyl
 
 ## İstanbul BAM 45. HD 2024/1665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099419400)
+
 Davacı birleşen davalının ticari defterlerinde davalı birleşen davacı şirkete ait bir kayda rastlanmadığı,Davalı birleşen davacının defterlerine göre davacı birleşen davalıdan 270.000,00 TL alacaklı olduğu, Birleşen dosya davalısı ...'ye 20/04/2018 tarihinde toplam 13 adet 4.234.000,00 TL bedelli çeklerin verildiği, işbu çeklerin 10 adet 3.580.000,00 TL'lik kısmının iade alınarak ... alacağına, aynı tarihlerde ortaklar cari hesabından çeklerin ödeme kayıtlarının da ... borcuna işlendiği, yine 1 adet 30/09/2018 vadeli 400.000,00 TL'lik çekin karşılıksız çekler hesabına işlendiği ve 05/10/2018 tarihinde ortaklar cari hesabından çekin ödeme kaydının yapıldığı, bu işlemler neticesinde birleşen dosya davacısı ... İnşaat'ın birleşen davalı ...'den 4.234.000,00 TL alacaklı olduğu, birleşen dosya davacısının 4.234.000,00 TL'lik çekerlerden 11 adet 3.980.000,00 TL'lik çekleri iade alarak ödendiği için (3.580.000,00 TL'si ... cari hesabında, 400.000,00 TL'si karşılıksız çekler hesabında ödenmiş gözüktüğü) 3.980.000,00 TL'nin denkleştirici adalet ilkesi ile iadesini talep ettiği, kalan 2 adet 254.000,00 TL'lik çeklerin dava konusu edilmediği, Neticede; birleşen dava davacısı ...
 İnşaat'ın, ... Proje'ye verilen ve ödendiği iddia edilen 270.000,00 TL'lik, ...'ye verilen ve ödendiği iddia edilen 3.980.000,00 TL'lik çeklerin iadesi olmak üzere toplam 4.250.000,00 TL'nin denkleştirici adalet ilkesi ile tahsilini talep ettiği, Birleşen dava konusu çeklerin davalılara verilip verilmediği ve ödenip ödenmediğinin incelenmesinde; Birleşen davacı ... İnşaat'ın 12 adet 4.250.000,00 TL'lik çeklerin bedelini ödediğine ilişkin yazılı bir belge sunmadığı, ... İnşaat ticari defterlerinde bu çeklerin bedelleri ortaklar cari hesabından ödenmiş gözüktüğü, davacı tarafça çeklerin elinde bulundurmasının çeklerin ödendiğine karine teşkil ettiğinin iddia edildiği, yerleşik Yargıtay içtihatlarına göre bir çekin bedelinin tahsil edilmeden iade edilmesi hayatın olağan akışına aykırı olduğunun değerlendirilmekte olduğu, Asıl dava davacısı ... Proje'nin davalı ... İnşaat'a sözleşme kapsamında hizmet verdiğinin ispata muhtaç olduğu, Birleşen davacı ...
 
@@ -135,6 +151,8 @@ Davacı birleşen davalının ticari defterlerinde davalı birleşen davacı şi
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1- Asıl dosya davacısı ... San. Ve Tic. Ltd. Şti., birleşen dosya davalıları ... San. Ve Tic. Ltd. Şti., ... ve ... vekilinin, asıl ve birleşen dava yönünden istinaf başvurusunun ayrı ayrı KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2020/332 E. 2022/370 K. sayılı 06/04/2022 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2024/464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007550000)
 
 Davalı taraf cevap dilekçesi sunmamıştır.
 
@@ -157,6 +175,8 @@ Bu kapsamda ilk derece mahkemesince Dairemizin kaldırma kararı doğrultusunda 
 Davalı vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876933700)
 
 Burada da, davalının, ayni edim tesliminin değil de, bunun, denkleştirici adalet ilkesine göre, belirlenecek güncel rayiç fiyatı üzerinden bedel olarak ödenmesi taleplerine yönelik olarak da, ancak sözleşmedeki birim fiyat üzerinden bir bedele hükmedilebileceği yönünde itirazda bulunma hakkının da olmadığını; Uhdelerinde mahfuz tuttukları sözleşmesel bir hak olarak, edimin, ayni olarak ifa edilmesini talep etmeleri durumunda, davalılar, 4.000 ton kömürü, piyasadan, şu aşamada, 180,00 TL/ton birim fiyat üzerinden temin edemeyeceklerine ve ancak, rayiç fiyatlar neyden ibaret ise, o fiyatlar üzerinden temin ve müvekkillere de o suretle teslim edebileceklerine göre; görülen davada da, ayni edim yükümlülüğünün parasal değerinin, Sözleşmede gösterilen ve o tarihte geçerli rayice uygun temsili birim fiyat üzerinden belirlenebileceği itirazında da bulunamayacaklarını;
 İhtiyati haciz kararı verilebilmesi bakımından, Kanunda, teminat koşulunun da kabul edildiğini ve fakat, bazı istisnai hâllere de yer verilerek, bu gibi durumlarda, ihtiyati hacizde teminat aranmayabileceğini; takdirin, mahkemede olduğunun açıklandığını; gerçekten de, 2004 sayılı İİK'nın 259/1 maddesi uyarınca, "İhtiyati haciz isteyen alacaklı hacizde haksız çıktığı taktirde borçlunun ve üçüncü şahsın bu yüzden uğrayacakları bütün zararlardan mesul ve Hukuk Usulü Muhakemeleri Kanunu'nun 96 ncı maddesinde yazılı teminatı vermeye mecburdur." şeklinde ifade edildiğini; görüldüğü üzere, teminatın, ancak, borçlu veya üçüncü kişilerin uğrayabilecekleri muhtemel zararlar için öngörüldüğünü; bununla birlikte, hükmün müteakip fıkralarına göre ise, alacak ilama müstenit ise, teminat aranmayacak olmak ile birlikte, ilam niteliğinde bir vesikaya dayanmakta ise, bu durumda da, teminat alınıp alınmayacağı konusundaki takdir yetkisinin mahkemede olduğunun açıklandığını;

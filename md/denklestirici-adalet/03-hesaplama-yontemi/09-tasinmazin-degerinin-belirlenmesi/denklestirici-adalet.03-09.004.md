@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2010/5025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773187000)
+
 Davacı, ... Mahallesi 9218 ada 9 parselde ye alan taşınmazın 1989 yılında Orman Dışına çıkartılması nedeniyle 1991 yılında davalıdan 6.000 YTL bedelle satın alıp bedelini ödediğini, ancak hazine tarafından açılan dava sonucu tapunun iptal edilerek hazineye verildiğini ve kararın kesinleştiğini, bu nedenle gerçek zararı olan 300.000 YTL ile mahrum kaldığı yatırım karı için toplam 10.000 YTL’nin davalıdan tahsilini talep etmiş, birleşen dosya ile talebini Davalı ... Belediyesine karşı da yöneltmiştir.
 
 …
@@ -34,6 +36,8 @@ Dava, satılan taşınmazın üstün hakka dayalı olarak dava dışı orman ida
 Yukarıdaki açıklamalar ışığında, davalı satıcı zapta karşı tekeffül hükümlerine göre rayiç değerden sorumlu olup, mahkemece davalının taşınmazın rayiç değerinden sorumlu tutulması gerekirken denkleştirici adalet prensibinin uygulanarak davanın kısmen kabulü usu ve yasaya aykırı olup, kararın bu nedenle bozulması düşüncesinde olduğumuzdan yüce çoğunluğun aksi yöndeki onama kararına katılamıyoruz.
 
 ## Yargıtay 8. HD 2010/2925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518190600)
 
 Davacı vekili dava dilekçesinde; davalı adına tapuda kayıtlı bulunan 719 ada 28 parsel sayılı taşınmazın 200 m2 lik kısmına isabet eden ve ekli planda 27 numarayla belirlenen üzerinde vekil edenine ait binanın bulunduğu taşınmaz bölümünün tapu kaydının iptaliyle vekil edeni adına tapuya kayıt ve tesciline, aksi takdirde fazlaya ilişkin haklar saklı kalmak üzere arsa ve bina bedeli karşılığı olarak şimdilik 20.000 YTL maddi tazminat ve 10.000 YTL manevi tazminatın yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -53,6 +57,8 @@ Davalı vekilinin alacağa ilişkin temyiz itirazları yerinde bulunmadığında
 
 ## Yargıtay 13. HD 2010/1339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776386000)
+
 Davacı, davalı Belediyeden satın aldığı taşınmaza ait tapunun bilahere davalı Hazine tarafından açılan dava sonunda iptal edilerek Hazine adına tescil edildiğini, ileri sürerek, taşınmazın rayiç değerinin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -69,6 +75,8 @@ Yukarıdaki açıklamalar ışığında, davalı gerek zapta karşı tekeffül h
 
 ## Yargıtay 13. HD 2009/13158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834822300)
+
 Davacı, 15.02.2007 tarihli harici sözleşme ile davalı müteahhitten iki adet bağımsız bölüm satın aldığını, sözleşmeye göre her bir bağımsız bölüm için 70.000 YTL olmak üzere toplam 140.000YTL bedelle anlaştıklarını, 80.000 YTL’sini sözleşme tarihinde ödediğini, davalının bağımsız bölümlerden birini tapuda devrettiğini, ancak diğerini halen vermediğini, yaptırdığı tespite göre bağımsız bölümün değerinin 130.000YTL olarak belirlendiğini, müspet ve menfi zararlarının bulunduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 30.000 YTL’nin faiziyle birlikte davalıdan tahsilini istemiştir. Davalı, davanın reddini dilemiştir.
 
 Mahkemece,davacının ancak fazladan ödediği 10.000 YTL’nin dava tarihindeki alım gücünü isteyebileceği gerekçesiyle bu hususta düzenlenen bilirkişi raporu esas alınmak suretiyle davanın kısmen kabulü ile; 12.000,20 YTL’nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline, fazla istemin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -80,6 +88,8 @@ Taraflar arasındaki gayrimenkul satış sözleşmesi haricen yapılmış olsa d
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının ikinci bendin kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## İstanbul BAM 45. HD 2026/264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198539700)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince''... yukarıda tarih ve sayısı belirtilen kararı ile "Dava dosyası, İstanbul 1. Tüketici Mahkemesi'nin 2010/372 Esas 2018/41 Karar sayılı kararına karşı yağılan istinaf başvurusu sonucunda İstanbul Bölge Adliye Mahkemesi 18.
 
@@ -96,6 +106,8 @@ Blok ... numaralı dairenin tapu kaydına rastlanılmadığı, davacı adına te
 satıldığının anlaşıldığı, davacının ödediği konut bedelinin davalı kooperatife aktarılmadığı ve iş bu nedenle kooperatifin davacıya karşı bir yükümlülüğünün bulunmadığı, davacının davalı şirkette ödediği konut bedeli karşılığında sadece davalı şirket davacıya teslim ve temlik etmekle sorumlu olduğu bunun mümkün olmaması halinde davalı şirketin tazminat ödeme yükümlülüğü bulunduğu belirtilerek; davacının 16.09.1997-20.01.2000 tarihleri arasında yaptığı toplam ödemenin 4.640,00 TL olduğu görüşünde bulunulmuştur.
 
 ## İzmir BAM 14. HD 2023/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944606200)
 
 Davacı vekili dava dilekçesinde özetle; "Taraflar arasındaki 09/07/2018 tarihli eser sözleşmesi gereğince; ... İli, ... İlçesi, ...
 
@@ -114,6 +126,8 @@ Buna göre, davacı vekilinin konu ile ilgili istinaf sebebi de haklıdır.
 
 ## İstanbul BAM 7. HD 2021/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644238900)
+
 Dava, gayrimenkul satış vaadi sözleşmesinden (yüklenicinin temlikinden) kaynaklanan tapu iptali ve tescil, ceza-i şart, kira alacağı olmadığı taktirde rayiç değerin tahsili istemine ilişkindir.
 
 …
@@ -126,6 +140,8 @@ Ancak taraflar arasındaki sözleşmede davalı yan edimini yerine getirmemekle 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-a/6. maddesi gereğince KISMEN KABUL, KISMEN REDDİNE, 2-Bakırköy 2.Asliye Ticaret Mahkemesi'nin 04/07/2018 tarih, 2015/26 Esas 2018/6710 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2020/1257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613707200)
 
 Mahkemece yapılan yargılamada toplanan deliller ve karar vermeye yeterli bilirkişi raporuna göre, sözleşmenin bilirkişinin tespit ettiği şekilde sözleşmede belirtilen mücbir sebebe ilişkin süreler ve 15/12/2014 tarihli toplantı tutanağında belirlenen süreler beklenmeksizin davalı tarafından 26.12.2014 tarihinde yapılan fesih haksız olup, mahkemece de bu husus doğru olarak tespit edilmiştir. Tüm dosya kapsamına, toplanan delillere, bilirkişi raporuna, istinaf edenin sıfatına ve istinaf sebeplerine göre imalat bedeli ile malzeme bedeline ilişkin olarak mahkemece verilen tahsil kararı usul ve yasaya uygun bulunmuştur. Ancak, taraflar arasındaki adi yazılı sözleşmede, inşaatta yapılan 27 nolu ofisin 125.000,00 TL bedel karşılığında davacı yükleniciye satışı kararlaştırılmış olup; tapuda pay devri gerektiren sözleşmelerin resmi şekilde yapılması gerekirken, taraflarca şekil şartına uyulmadığından satışa ilişkin sözleşme hükmü geçersizdir.
 Geçersiz sözleşmelerde taşınmazın rayiç bedel farkı istenemeyeceğinden, geçersiz sözleşmelerin tasfiyesinde uygulanan “denkleştirici adalet ilkesi" uyarınca hesaplama yapılarak bedelin dava tarihine getirilmesi ve davacının talep edebileceği bir bedel varsa tespiti için bilirkişiden ek rapor alınması gerekirken, mahkemece taşınmazın rayiç değer farkına göre hüküm kurulması yerinde olmamıştır. Ayrıca taraflar arasında düzenlenen sözleşme kapsamında iskelenin davalı iş sahibi tarafından kurulacağına ilişkin hüküm bulunmadığından, davacı yüklenici tarafından kurulması esastır. Ancak davacı tarafından kurulan iskelenin Sosyal Güvenlik müfettişlerince 15.10.2014 tarihli tutanak uyarınca 17.10.2014 tarihinde işin durdurulmasına karar verilerek söktürüldüğü ve sonrasında davalı tarafça yeni iskele kurulduğu, iskelenin bir başka yüklenici ile birlikte kullanıldığı anlaşılmaktadır.

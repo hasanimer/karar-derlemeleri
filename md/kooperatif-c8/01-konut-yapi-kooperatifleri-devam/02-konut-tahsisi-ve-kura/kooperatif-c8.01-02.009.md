@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2014/2038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112900700)
+
 Davacı vekili, dava dışı arsa sahipleri ile gerçek kişi davalılar arasında arsa payı karşılığı inşaat sözleşmesinin imzalandığını, bu davalıların diğer davalı kooperatifin kurucusu ve yöneticisi olduklarını, yüklenici davalıların inşaatın yapımını davalı kooperatife devrettiklerini, davalı kooperatifin müvekkilini üyelikten ihraç ettiğini, ancak müvekkili tarafından açılan davada ihraç kararının iptaline karar verilmesine rağmen müvekkiline bağımsız bölüm tahsis edilmediğini ileri sürerek, müvekkiline bağımsız bölüm tahsisine, mümkün olmadığı takdirde müvekkiline isabet edecek bağımsız bölümün belirlenecek değerinin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiş, 15.10.2010 tarihli ıslah dilekçesi ile bu değeri 20.886,96 TL'ye arttırmıştır.
 
 Davalı S.. A.. vekili, arsa sahipleri ile kooperatif arasındaki arsa payı karşılığı inşaat sözleşmesinin feshedildiğini, taşınmaz ile kooperatif arasında bir ilişki kalmadığını savunarak, davanın reddini istemiştir.
@@ -31,6 +33,8 @@ Davalı S.. A.. vekili, arsa sahipleri ile kooperatif arasındaki arsa payı kar
 Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle yargılama aşamasında iflas eden davalı kooperatif ile ilgili terditli tazminat talebinin kayıt kabul davasına dönüşeceğine, bu hususun mahkemenin görevini etkilemeyeceğine, mahkemece, kooperatifin diğer üyelere konut tahsisi yapıp davacıya tahsis edilecek bağımsız bölüm bulunmadığının ve davacının ödenmemiş bir miktar aidat borcu olduğunun tespiti halinde, bozma ilamında formüle edilen hesaplama şekline göre taleple bağlılık ilkesi de gözetilerek belirlenecek tazminatın ve iflas tarihine kadar işleyen faizler ve takip masrafları da asıl alacağa eklenerek masaya kayıt ve kabulüne karar verileceğinin tabiî bulunmasına, davacının hiç bir aidat borcu ödemesi bulunmadığının tespiti halinde tazminat isteminin de reddedilmesi, şayet dava tarihi öncesinde tüm aidat borçlarını ödemiş ise formülün ilk basamağı uyarınca belirlenmesi gereken rayiç değerin iflas tarihine kadar işleyen faiz ve takip masrafları asıl alacağa eklenerek masaya kayıt ve kabulüne karar verilmesi gerekmesine göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
 
 ## Yargıtay 23. HD 2014/1782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111463000)
 
 Davacı vekili, davalı kooperatifin ortağı olan müvekkilinin ihracına ilişkin yönetim kurulu kararının iptaline karar verilerek kesinleştiği halde müvekkiline daire teslim edilmediğini ileri sürerek, tahsis edilen dairenin teslimi, aksi halde dairenin rayiç değeri karşılığı şimdilik 8.000,00 TL ile diğer ortaklara daire teslim edildiği tarihten itibaren şimdilik 2.000,00 TL kira tazminatının tahsiline karar verilmesini talep ve dava etmiş, 15.01.2013 tarihli ıslahla 9.616,44 TL kullanım kaybı bedeli ile 48.897,36 TL ödemelerin güncel değeri olmak üzere 58.513,80 TL nin tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 8. HD 2013/14709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433423900)
+
 Davacı vekili dava dilekçesinde 1997 yılında evlenen davacı ve davalı arasında boşanma davasının halen sürmekte olduğunu, tapuda davalı adına 26.06.2003 tarihinde tescil edilen 2094 ada 10 parsel 13 numaralı bağımsız bölümün edinilmesinde davacıya düğünde takılan bilezikler ve diğer ziynet eşyalarının kullanıldığını açıklayarak taşınmaz 01.01.2002 tarihinden sonra edinildiğinden taşınmazın tapusunun iptali ile 1/2 payın davacı adına tesciline mümkün olmadığı takdirde taşınmazın değerinin yarısı olan 20.000 TL nin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -58,12 +64,16 @@ Dinlenen tanıklardan kooperatifin tasfiyesine kadar başkanlığını yapan ...
 
 ## Yargıtay 8. HD 2013/14197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435396600)
+
 Taraflar 06.10.1982 tarihinde evlenmiş, 15.3.2006 tarihinde açılan boşanma davasının kabulüne ilişkin hükmün 09.03.2007 tarihinde kesinleşmesiyle evlilik birliği son bulmuştur. Dava konusu 972 ada 3 parselde B Blok 40 numaralı mesken 08.06.2005 tarihinde ... Konut Yapı Kooperatifi'nden tahsis yoluyla davalı adına tescil edilmiştir. Uyuşmazlığa konu 2188 ada 32 parsel numaralı arsanın ½ hissesi ise 1986 yılında düzenlenen tapu tahsis belgesine istinaden önce ... Belediyesi'nden devren tahsisle 19.7.2004 tarihinde davacı adına tescil edilmiş, bilahare davacı tarafından 24.09.2004 tarihinde satış suretiyle davalıya aktarılmıştır.TMK.nun 179.maddesine göre mal rejiminin tasfiyesinde eşlerin bağlı olduğu rejime ilişkin hükümler uygulanır. Taraflar aralarında başka bir mal rejimi seçildiğini ileri sürmediklerine göre, evlenme tarihinden 4721 sayılı TMK.nun yürürlüğe girdiği 01.01.2002 tarihine kadar mal ayrılığı, bu tarihten mal rejiminin sona erdiği boşanma davasının açıldığı tarihe kadar TMK.nun 202. maddesine göre yasal edinilmiş mallara katılma rejimine tabidirler.
 Eşler arasındaki mal rejimi TMK.nun 225/2. maddesine göre boşanma davasının açıldığı tarih itibariyle sona ermiştir.Davacı taraf, nizalı meskenin alım bedelinin tarafınca karşılandığını, arsanın ise babası tarafından alınarak adına tescili sağlanmış iken, korku ve dayatma nedeniyle davalıya devredildiğini belirtmiştir. Dosya arasında mevcut tapu kaydına göre nizalı mesken tahsis yoluyla davalı adına kayıtlı bulunmakta olup, kooperatif üyeliğine giriş veya devralım tarihi belirlenmemiştir. Nizalı taşınmazların evlilik birliği içinde edinildikleri sabit ise de, tespit edilecek edinim tarihlerine göre (dava konusu mesken kooperatif üyeliği ile edinilmişse üyelik tarihi ve ödeme süreci, dava konusu arsanın tahsisen devre ilişkin ödeme ve kayıtları getirtilerek belirlenmesi) davanın katkı payı alacağı veya katılma alacağı olarak nitelenmesi mümkün bulunmaktadır. Davanın katkı payı alacağı (nizalı taşınmazların bedelinin tamamen veya kısmen 01.01.2002 tarihinden önce ödenmesi halinde, bu döneme ilişkin talebin) olduğunun anlaşılması halinde; TMK.nun 5.maddesine göre, Borçlar Kanunu'nun genel nitelikli hükümleri uygun düştüğü ölçüde tüm özel hukuk ilişkilerine uygulanır.
 6098 sayılı Türk Borçlar Kanununun 646. maddesi (818 sayılı Borçlar Kanunu'nun 544.maddesi) de Borçlar Kanununu MK.nun mütemmimi kabul etmiştir. Bu halde uygulanması gereken süreye ilişkin hüküm TMK.nun 5. maddesi (743 sayılı MK.nun 5.maddesi) gereğince atıf yapılan Türk Borçlar Kanununun 146 (818 sayılı Borçlar Kanunu'nun 125.) maddesidir. Nizalı taşınmazların edinim tarihlerine göre; davanın katılma alacağı davası olarak nitelenmesi halinde ise; edinilmiş mallara katılma rejimine tabi davalar bakımından zamanaşımı süresinin Hukuk Genel Kurulu'nun 17.04.2013 tarih ve 2013/8-375 Esas, 2013/520 Karar sayılı kararıyla da belirtildiği gibi yine TMK.nun 5.maddesi yollamasıyla Türk Borçlar Kanunu'nun 146 (Borçlar Kanunu 125). maddesine tabi olduğu belirlendiğine göre, bu halde de uygulanması gereken zamanaşımı süresi 10 yıldır.
 Mahkemece yapılacak iş, tapuya tescil tarihleri tahsis yoluyla olan nizalı taşınmazların edinim ve ödeme süreçleri hususunda taraflardan açıklama istenilmesi, varsa bunlara ilişkin kayıt ve belgelerin getirtilmesi, iddia ve savunma çerçevesinde taraf delillerinin eksiksiz şekilde toplanarak değerlendirilmesi ve sonucuna göre esasa ilişkin hüküm kurulmasıdır.Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle usul ve yasa hükümlerine uygun bulunmayan hükmün 6100 sayılı HMK.nun geçici 3.maddesi yollamasıyla 1086 sayılı HUMK.nun 428.maddesi gereğince BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına yine 6100 sayılı HMK.nun geçici 3.maddesi yollamasıyla HUMK.nun 388/4 (HMK.m 297/ç) ve HUMK.nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 18,40 TL peşin harcın istek halinde davacıya iadesine 03.10.2013 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 8. HD 2013/13874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433274200)
 
 Davacı-birleşen dosyada davalı ... vekili, evlilik birliği içinden eşinin hiçbir maddi katkısı olmaksızın dava konusu ...taki 2 numaralı dubleks mesken ile ...’de 12 numaralı meskenin edinildiğini, davalının evlilik birliği içinde hiç çalışmadığını ve gelir elde etmediğini ancak taşınmazların davalı adına kaydedildiğini açıklayarak fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000 TL. katkı payı alacağının davalıdan tahsilini istemiş, harcını da yatırdığı 17.04.2008 tarihli ıslah dilekçesi ile talebini 161.500 TL'ye yükseltmiş, ayrıca faiz talebinde de bulunmuştur.
 
@@ -80,6 +90,8 @@ Bu durumda iki adet meskenin edinilmesinde davacı ...’in çalışarak elde et
 maddesi de gözönünde bulundurularak Mehmet’in katkı payı oranı ve alacağının tesbiti gerekmekte ise de taraf gelirlerinin tam olarak belirlenememesinden dolayı tazminatın hakiki miktarının tayininin mümkün olmadığı ve TMK'nun 5. maddesi nazara alınarak 6098 sayılı Türk Borçlar Kanunu 50 ve 51. (818 sayılı Borçlar Kanunu m. 42, 43) maddeleri ile hakkaniyet ve fedakarlığın denkleştirilmesi ilkeleri uyarınca halin mutat cereyanına ve tarafların mali durumlarına göre davacı ...’e ödenecek tazminat miktarının adalete tevfikan tayin edilmesi gerekir. Mahkemece bu şekilde katkı payı alacağı ile ilgili bir değerlendirme yapılması, işin esasına ilişkin açıklanan usul ve yöntem doğrultusunda tarafların kazanılmış hakları da gözetilerek Mehmet lehine katkı payı alacağı tayin edilmesi gerekirken yanılgılı değerlendirme sonucu bağıştan hareketle yazılı gerekçe ile davanın reddine karar verilmiş olması doğru olmamıştır.Davacı-birleşen dosyada davalı ... vekilinin asıl dosyada dava konusu iki adet meskenle ilgili temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle hükmün 6100 sayılı HMK’nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/5200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87151700)
 
 Davalı vekili, müvekkilinin kooperatiften edindiği daireyi bütün hak ve borçları ile devrettiğini, bundan sonraki aidat ödemelerinden devralan kişinin sorumlu olduğunu, müvekkilinin kooperatif üyeliğinden çıkma isteğini Karşıyaka 5. Noterliği'nin 10.05.2011 tarih ve 14285 sayılı ihtarnamesi ile bildirdiğini, savunarak, davanın reddini ve %40 kötüniyet tazminatının tahsilini istemiştir.
 
@@ -99,6 +111,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 14. HD 2013/2781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643594000)
+
 Davacı, davalının malik olduğu 2972 parsel sayılı taşınmaza 1992-1993 yıllarında yaptırdığı villalardan 23 numaralı olanının 1318 parsel sayılı taşınmazına taşkın olduğunu ileri sürerek, elatmanın önlenmesini ve binanın taşkın bölümünün kal’ini istemiştir.
 
 Davalı, davanın reddini savunarak, 03.05.2012 tarihinde harcı yatırılan dilekçesiyle taşkınlığın tespiti halinde bedeli karşılığı taşınmazın adına tescilini istemiştir.
@@ -116,6 +130,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı ... vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2013/2309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482785000)
+
 Davacı vekili, müvekkilinin kooperatif üyesi olduğunu ve A blok .... kat ... numaralı dairenin kendisine tahsisli bulunduğunu, davacının bilgisi dışında müvekkilinin kooperatif üyelik hakkının devir sözleşmesi ile...a devredildiğini, davacının, 2010 yılı Ocak ayına kadar aidatlarını ödediğini, kendisine daire verilmeyeceğini anladığında bu tarihten sonra aidat ödemeyi bıraktığını, kooperatif tarafından kötüniyetli olarak ihtarnameler gönderildiğini, ihraç kararı verildiğini ileri sürerek, davacıya daire teslimini, mümkün olmadığı taktirde ....500,00 TL rayiç kira kaybının faizi ile birlikte davalıdan tahsilini; birleşen davada ise, ihraç kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davacının gecikme faizi hariç ....615,00 TL üye aidat borcu bulunduğunu, üzerine düşen yükümlülükleri yerine getirmediğini, ihraç kararının usulüne uygun olduğunu savunarak, her iki davanın da reddine karar verilmesini talep etmiştir.
@@ -129,6 +145,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile asıl dosyaya ilişkin hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248219700)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, müvekkili hakkında verilen ihraç kararının mahkeme kararıyla iptal edildiğini, halen ortak olan davacıya konut verilmediğini ileri sürerek, müvekkiline tahsis edilen daire ile aynı özelliklere sahip bir dairenin verilmesini, mümkün olmadığı takdirde dairenin bedeli olan 50.000,00 TL'nın yasal faiziyle davalıdan alınarak davacıya ödenmesini talep ve dava etmiştir.
 
@@ -145,6 +163,8 @@ Yapı kooperatiflerinde kooperatifin ortağına karşı asıl yükümlülüğü,
 SONUÇ : Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246413100)
 
 Davacı vekili, müvekkilinin davalı kooperatif yönetim kurulunun 12.08.2008 tarih ve 117 sayılı kararı ile aidat borcunu ödemediği gerekçesiyle üyelikten ihracına karar verildiğini, müvekkilinin kooperatife borcu bulunmadığını, aidat borçlarının bir bölümünü bankaya bir bölümünü ise yevmiye defterine kayıt ettirmek suretiyle hem nakten hem de kendisi tarafından tanzim edilen senetlerle yaptığını, müvekkilinin yaptığı ödemelerin kooperatif tarafından hiçe sayılarak hakkaniyete aykırı olarak ihraç kararı verildiğini ileri sürerek, ihraç kararının iptalini istemiş, 24.02.2009 tarihli ıslah dilekesiyle, ihraç kararının iptali yanında kooperatife 74.500,00 TL borçlu olmadığının tespiti ile kendisine ait dairenin teslimini talep ve dava etmiştir.
 
@@ -166,6 +186,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2012/7332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559253500)
+
 Davacı vekili, dava dışı... ile davalı kooperatif arasında 06.12.2000 tarihli arsa payı karşılığı inşaat sözleşmesi yapıldığını, sözleşmeye göre, arsa sahibinin 626 ada 17 no'lu parseldeki hissesini devretmesi karşılığı, yapılacak binada 130 m² dairenin arsa sahibine verilmesinin kararlaştırıldığını, sözleşmenin 8.maddesine göre daire teslim süresinin 36 ay olduğunu, aynı parselin imar uygulanmasına tabi tutulmasının neticesinde arsa malikinin 4144 ada 2 parselde pay sahibi olduğu, arsa sahibinin vefatı üzerine mirasçılarının daire alacaklarını davacıya devrettiklerini, sözleşmenin üzerinden 10 yıl geçmesine rağmen dairenin teslim edilmediğini, binada başka kişilere teslim yapıldığını ileri sürerek, dairenin teslimini ya da bedelinin tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının bu davada husumetinin bulunmadığını, kendisi ile sözleşme yapılmadığını, sözleşmenin tarafı olan...'ın mirasçıları adına...'ın 06.12.2000 tarihli sözleşme gereği alacaklı oldukları dairenin, 4136 ada 1 no'lu parsel 13. kat 41 no'lu mesken olarak teslimi kabul ettiğini, muris ile yapılan sözleşmede dairenin hangi daire olacağının net olarak belirlenmediğini savunarak, davanın reddini istemiştir.
@@ -179,6 +201,8 @@ Kooperatif ile arsa sahipleri arasında düzenlenen sözleşmeye göre, arsa mal
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/6661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554617800)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi iken toplam 4.075,00 TL tutarında aidat ödemesi yaptığını, ödeme sıkıntısı içine girmesi nedeniyle davalı kooperatiften birikmiş parasının iadesini talep ettiğini ancak, kooperatif tarafından bir ödeme yapılmadığını, bunun üzerine aidatların tahsili için dava açtığını, müvekkilinin kooperatif üyeliğinin devam ettiği sonucuna varılarak davanın reddedildiğini ve kesinleştiğini, müvekkilinin davalı kooperatife yaptığı başvuruda adına isabet eden dairenin teslimini talep ettiğini, talebinin kooperatif üyesi olmadığı gerekçesiyle reddedildiğini, kooperatif üyesi olan müvekkiline daire teslim imkanının olmadığını ileri sürerek, 15.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş; 07.09.2012 havale tarihli dilekçesinde dava değerini 24.119,00 TL artırılmak suretiyle 39.119,19 TL olarak ıslah etmiştir.
 

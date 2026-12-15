@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2021/512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638042500)
+
 Davacı ... vekili, müvekkilinin evlilik birliği içerisinde davalının işletmekte olduğu kafede çalıştığını, çalışarak elde edilen gelir ile davalı adına 3 adet taşınmaz ve bir adet araç satın alındığını açıklayarak, HMK'nin 107. maddesi gereğince değeri belli olduğunda arttırılmak kaydıyla 100.000,00 TL alacağın (bozmadan sonra talep 70.000,00 TL'si katkı payı alacağı, 30.000,00 TL'si katılma alacağı olarak açıklanmıştır) faiziyle birlikte tahsilini talep etmiştir. Bozma sonrası açılıp iş bu temyize konu dava dosyası ile birleşen dosyada bakiye kalan 67.170,00 TL katılma ve 30.000,00 TL katkı payı alacağının davalıdan faiziyle tahsili talep edilmiştir.
 
 Davalı ... vekili, malvarlığının edinilmesinde davacının hiçbir katkısının bulunmadığını, davacının adına bankada para ve kayıtlı taşınmazlar bulunduğunu ileri sürerek davanın reddini savunmuştur.
@@ -36,6 +38,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle 
 
 ## Yargıtay 8. HD 2018/10592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419166100)
+
 Davacı ... vekili, dava dilekçesinde belirtilen taşınmazlar ve araç nedeniyle mal rejiminin tasfiyesi ile alacak isteğinde bulunmuştur.
 
 Davalı ... vekili, davanın reddini savunmuştur.
@@ -49,6 +53,8 @@ SONUÇ: Davacı vekili ile davalı vekilinin temyiz itirazlarının bu nedenle k
 
 ## İstanbul BAM 12. HD 2025/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158197000)
+
 Alınan bilirkişi raporunda ;Davalı tarafından 23/08/2016 tarihli "İşletme Katkı Payı" açıklamalı KDV dahil 16.000-TL tutarlı faturaya istinaden 16.000-TL katkı payının nakit olarak değil ancak ürün teslim edilerek ödendiği; davalının davacıdan sözleşme kapsamında toplam 4.611,60 litre 42.313,02-TL bedelli bira satın aldığı, sözleşmenin 3. maddesinde taahhüt edilen alım miktarının 25.000 litre olduğu, 0,1844 oranda alım yapıldığı anlaşılmakla 16.000-TLx0,1844=2.951,42-TLalınan ürüne isabet eden miktarın katkı bedelinden indirilerek 13.048,58-TL katkı bedelinin davacıya iade edilebileceği hesaplanmıştır.Davacı taraf;katkı payının sözleşme gereği kıstelyevm uygulanmadan aynen iadesi gerektiğini ve ödeme tarihinden itibaren faiz işletilmesi gerektiğini ileri sürmüştür.Sözleşmede ki iade hükmünün uygulanmasında farklı yönde yargı kararları mevcuttur.Davacı bakımından sözleşmenin kısmen uygulandığı ,davalının satın aldığı miktar kadar ödediği katkı payının karşılığını aldığı gözetildiğinde sözleşmenin bu hükmü TBK nın 27/1 maddesi uyarınca hükümsüzdür.Aksinin kabulü; somut olayın aksine ;sözleşmenin tamamlanmasına çok az bir miktar veya süre kaldığında büyük oranda tamamlanan taahhüt
 bulunması halinde tamamının iadesinin talep edilebileceğinin kabulünü gerektirebilecektir.Dairemizin yerleşik uygulaması kıstelyevm hesabı yapılması yönündedir.Davacı tarafından davalıya ödenen katkı payının sözleşmenin karşılıksız kalan süresi üzerinden kıstelyevm usulüne göre denkleştirici adalet prensibi uyarınca hesaplanarak iadeye karar verilmesi yerinde bulunmuştur.(Yargıtay 11. HD'nin 2024/2245 E., 2025/1864 K. sayılı ve 17/02/2025 tarihli ilamı aynı yöndedir)Katkı payı nakit olarak verilebileceği gibi ayni olarak da verilebileceğinden davalı vekilinin nakit verilmediğini ileri sürmesi yerinde bulunmamıştır.
 
@@ -57,6 +63,8 @@ bulunması halinde tamamının iadesinin talep edilebileceğinin kabulünü gere
 HÜKÜM:Yukarıda açıklanan nedenlerle:Taraf vekillerinin istinaf başvurularının ayrı ayrı HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/33 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856117100)
 
 Davalı ... vekili cevap dilekçesinde özetle; davacı ile diğer davalı arasında akdedilen sözleşmenin TBK 26 ve Rekabetin Korunması Hakkındaki Kanun hükümlerine aykırı olduğundan geçersiz olup, geçersiz sözleşmeye dayalı olarak davalıdan alınan kefalet kaydının da hükümsüz olduğunun belirtildiğini, davacının sözleşmeye göre var olduğunu iddia ettiği alacağı zamanaşımına uğramış olduğunu, müvekkilinin ner ne kadar sözleşmede müşterek borçlu ve mütesilsil kefil sıfatı ile alınmış ve bu şekilde müvekkile imzası arttırılmış ise de müvekkilden alınan kafaletin geçersiz olduğunu, yerleşmiş Yargıtay içtihatları uyarınca kefilin kefalet limitinin açıkça belirli olması ve kefilin sorumlu olduğu miktarı açıkça yazması kefalet sözleşmesinin geçerli olabilmesi için aranan koşullar olduğunu açıklanan nedenlerle öncelikle davanın usulden reddine, sonrasında esastan reddi ile kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 

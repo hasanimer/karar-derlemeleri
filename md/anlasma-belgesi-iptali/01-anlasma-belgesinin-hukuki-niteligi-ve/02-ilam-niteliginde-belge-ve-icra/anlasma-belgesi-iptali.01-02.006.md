@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004626100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin oğlu olan ...'ın 03/03/2006 tarihinde sevk ve idaresindeki ... plakalı aracı ile seyir halindeyken direksiyon hakimiyetini kaybetmesi ile gerçekleşen tek taraflı trafik kazasında yaralandığını, sonrasında ise hayatını kaybettiğini kazaya karışan ... plaka sayılı araç, kaza tarihi itibariyle Zorunlu Mali Sorumluluk (Trafik) Sigortası Poliçesi uyarınca ...
 
 …
@@ -41,6 +43,8 @@ Somut uyuşmazlıkta, taraflar arasında imzalanan Arabuluculuk Son Tutanağın�
 Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995541700)
 
 Davalı-karşı davacı vekili cevap ve karşı dava dilekçesinde özetle; Müvekkili Firmanın ... İli
 
@@ -64,6 +68,8 @@ anlaşamama son tutanağının dava tarihinden sonra düzenlendiği, dava şart�
 
 ## İstanbul BAM 15. HD 2024/115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987458200)
+
 Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmü gereğince arabuluculuğa tabi davalarda dava açılırken, arabulucuya başvurulması ve arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin dava dilekçesine eklenmesi gerektiği, davacı tarafa tensip zaptının 7 numaralı bendinde arabulucu son tutanağını sunması için 1 hafta süre verildiği, sunmadığı takdirde davanın dava şartı yokluğundan usulden red edileceğinin bildirildiği, tensip zaptının 23.04.2023 tarihinde davacıya tebliğ edildiği, verilen kesin süre içinde davacının arabuluculuk son tutanağını sunmadığı gerekçesiyle, davanın dava şartı yokluğundan usulden reddine karar verilmiştir. Davacı vekili istinaf dilekçesinde, mahkemece verilen kararın hatalı olduğunu, 6325 S.K.
 18/A-2 maddesine göre "İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir." şeklinde düzenlemeye aykırı hareket edilerek taraflara tebligat çıkarıldığını ve duruşma açıldığını, neticede davalı vekili lehine vekalet ücretine hükmedildiğini, fakat yasal düzenlemede sarih şekilde ifade edildiği gibi taraflara tebligat çıkarılmadan usulden davanın reddine karar verilmesi gerektiğini, mahkemenin bu usule uymadığını belirterek, yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir. TTK'nın 5/A maddesinde "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." hükmü; 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-2 maddesinde ise "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır.
 
@@ -71,6 +77,8 @@ Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir ha
 Dosya kapsamına göre, mahkemece 18/04/2023 tarihli tensip zaptının 7 nolu ara kararı ile, "Davacı vekiline 7155 Sayılı Kanunun 20'nci maddesi ile 6102 sayılı Türk Ticaret Kanunu'na eklenen 5/A maddesi ve 7155 Sayılı Kanunun 23'üncü maddesi ile 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na eklenen 18/A-2 maddesi uyarınca dava açılmadan önce arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucuk tarafından onaylanmış bir örneğini sunmak üzere bir haftalık kesin süre verilmesine, verilen kesin süre içinde istenilen husus yerine getirilmediği takdirde davanın Türk Ticaret Kanunu'nun 5/A, 6325 sayılı Kanunun 18/A-2, Hukuk Mahkemeleri Kanunu'nun 114/2 ve 115/2 maddeleri uyarınca dava şartı yokluğu nedeni ile usulden reddine karar verileceğinin ihtarına," karar verilmiş ve tensip zaptının 23/04/2023 tarihinde davacı vekiline tebliğ edilmiş olmasına rağmen, davacı vekilince arabuluculuk son tutanağının dosyaya sunulmadığı anlaşılmaktadır. Bu durumda mahkemece davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmesi yerinde olmuştur. Davacı vekili istinaf dilekçesinde, mahkemece verilen kararın hatalı olduğunu, 6325 S.K.
 
 ## İstanbul BAM 8. HD 2023/2113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980586200)
 
 Dava, trafik kazasında bağlı cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
 
@@ -81,6 +89,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## Ankara BAM 21. HD 2023/1740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981637600)
 
 Davacı dava dilekçesinde özetle; Ankara 7. Asliye Ticaret Mahkemesi'nde açmış olduğu dava dilekçesinde özetle; Ankara 13. Asliye Ticaret Mahkemesi'nin 2022/506 E.
 
@@ -101,6 +111,8 @@ Dava, munzam zararın tazmini istemine ilişkin olup ilk derece mahkemesince dav
 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesine göre, dava açılmadan önce arabulucuya hiç başvurulmamış olması dava şartı yokluğu sebebiyle davanın reddini gerektiren bir husus olup, arabulucuya başvurulmuş olmakla birlikte anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin mahkemece verilen kesin süre içerisinde sunulmamış olması ise davanın usulden reddi yaptırımına bağlanmıştır.
 
 ## Bursa BAM 13. HD 2023/1714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943431400)
 
 Davalı Quick Sigorta A.Ş vekili cevap dilekçesinde; taraflardan ...'ın Sigorta A.Ş.'den(adı geçen sigorta şirketi,sigortalısı ve araç sürücüsü dahil) kanuna ve sözleşmeye dayanan hiçbir isim ve nam altında alacağının kalmadığı, (MANEVİ TAZMİNAT HARİÇ OLMAK ÜZERE)17.06.2019 tarihinde meydana gelen trafik kazasına ilişkin 02.02.2019-02.02.2020 vadeli ... ayılı Karayolları Zorunlu Mali Mesuliyet Sigorta Poliçesinden anlaşılan tutarın ödenmesi ile iş bu kaza ile ilgili sürekli kısmi iş göremezlik, sürekli tam iş göremezlik, geçici iş göremezlik, sürekli bakıcı gideri, geçici bakıcı gideri, tedavi gideri, ilaç gideri, yol gideri(maddi tazminat)alacağı talebinde bulunmayacağı hususunda tarafların anlaştıklarını, yapılan bu ödeme ile müvekkil şirketin sorumluluğunun sona erdiğini, yapılan ödeme ile davanın reddine karar verilmesini talep etmiştir.
 
@@ -128,6 +140,8 @@ Anlaşma belgesinde yer alan anlaşılan hususlarda dava açılmasının mümkü
 Davacı vekilinin istinaf talebinin KABULÜ ile Balıkerisir Asliye Ticaret Mahkemesi'nin 02/03/2022 tarih, 2022/210 -2022/287 sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/1317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937011400)
 
 Dava, ZMMS poliçesi kapsamında trafik kazası nedeni ile maddi tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne, karar verilmiştir.
 
@@ -171,6 +185,8 @@ Somut uyuşmazlıkta taraflar arasında imzalanan Arabuluculuk Son Tutanağını
 
 ## İstanbul BAM 15. HD 2022/1658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823030800)
+
 Bu bağlamda aynı kanun ile 6102 sayılı TTK’nın 5/A maddesi ile getirilen düzenlemede, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulması bir dava şartı olarak kabul edilmiştir. 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesine göre, ilgili kanunlarda arabulucuya başvurulmuş olmasının dava şartı olarak kabul edilmiş olması durumunda, davacının arabuluculuk faaliyeti sonunda anlaşmaya varılmadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorunda olduğu, bu zorunluluğa uyulmaması halinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiyenin gönderilmesi gerektiği düzenlenmiştir.
 Yine mahkemece gönderilen ihtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın mahkemece davanın usulden reddine karar verilmesi ayrıca arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerektiği hüküm altına alınmıştır. Dava açılmadan önce arabulucuya hiç başvurulmamış olması dava şartı yokluğu sebebiyle davanın reddini gerektiren bir husus olup, arabulucuya başvurulmuş olmakla birlikte anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin mahkemece verilen kesin süre içerisinde sunulmamış olması ise davanın usulden reddi yaptırımına bağlanmıştır. Somut olayda davacı vekili tarafından 28.05.2019 tarihinde asliye hukuk mahkemesinde dava açılmış, yargılama devam ederken 12.07.2019 tarihinde arabulucuya başvurulmuş ve tarafların uzlaşmadığına dair 06.08.2019 tarihinde tutanak düzenlenmiştir. İstanbul Anadolu 14.Asliye Hukuk Mahkemesi 2017/539 Esas sayılı dosyasında ticaret mahkemesinin görevli olduğunu belirterek görevsizlik kararı vermiştir.
 İstanbul 12.Asliye Ticaret Mahkemesi 2020/358 Esas sayılı dosyasında 13.02.2020 tarihinde tensip düzenlemiştir.
@@ -183,6 +199,8 @@ Hukuk Dairesinin yukarıda anılan kararında da belirtildiği üzere, görevsiz
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜNE,2-Bakırköy 5. Asliye Ticaret Mahkemesi'nin 01/06/2022 tarih, 2022/500 Esas, 2022/558 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/1544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820985100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, 7155 Sayılı Kanun ile 6102 Sayılı TTKa eklenen 5/A maddesi uyarınca,ticari davalarda dava açılmadan önce arabuluculucuya başvurulmasının dava şartı olarak kabul edildiği,davacının arabulucuğa başvurduğuna dair herhangi bir belge sunmadığını duruşmada '' arabuluculuğa ilişkin herhangi bir başvurumuz da bulunmamaktadır'' şeklindeki beyanı üzerine, davanın dava şartı noksanlığı nedeniyle davanın usülden reddine karar verilmiştir.
 
@@ -221,6 +239,8 @@ Dava; limited şirket ortağının şirketle ilgili yaptığı harcamalardan di�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765674200)
 
 …
 

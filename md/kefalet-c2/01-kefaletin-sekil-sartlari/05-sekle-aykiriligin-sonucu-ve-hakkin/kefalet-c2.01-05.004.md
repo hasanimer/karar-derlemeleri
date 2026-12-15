@@ -52,6 +52,8 @@ Davacı yanca İstinaf başvuru dilekçesinde; takip öncesi süreç özetlenmi�
 
 ## İstanbul BAM 43. HD 2025/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132053100)
+
 Alacak ... ye devredilmiş olmakla fon alacağı niteliğini kazandığından 20 yıllık zamanaşımına tabi olduğunda duraksama bulunmamaktadır.Dava konusu alacak ...'den temlik alınan fon alacağı olması nedeniyle 5411 sayılı yasanın geçici 11.maddesi yollamasıyla 4389 sayılı yasaya 5020 sayılı yasaya eklenen ek 3.madde ve 5411 sayılı yasanın 141.maddesi uyarınca, zamanaşımı süresinin 20 yıl olarak uygulanması gerekmekte olup bu süre alacağın muaccel olduğu tarihten başlayacaktır. Muacceliyetin hesabın kat edilmesi ile gerçekleştiği ve mülga 4389 sayılı kanuna eklenen ve 26/12/2003 tarihinde yürürlüğe giren ek 3 maddeyle söz konusu maddenin yürürlüğe girdiği, 26/12/2003 tarihinde henüz 10 yılını doldurmamış tüm fon alacaklarına ilişkin zamanaşımı süresi 20 yıla uzadığından alacağın muaccel hale geldiği 24/03/1998 tarihinden takip tarihi olan 08/07/2004 tarihine kadar 20 yıllık zamanaşımı süresi geçmemiştir.Bu durumda davalı vekilinin bu yöne ilişkin istinaf talebi yerinde değildir. (Yargıtay 19. Hukuk dairesinin 2017/5273 Esas, 2019/2644 Karar, Yargıtay 22.
 Hukuk dairesinin 2017/11921 Esas, 2018/17436 Karar) Davalı vekilinin kefaletin geçersizliğine ilişkin istinaf istemi yönünden yapılan değerlendirmede;Davalı kefillerin takibe dayanak sözleşmede ve limit artımına ilişkin sözleşmede müteselsil kefil sıfatıyla isim, adres ve imzalarının bulunduğu, sözleşmede kredi limitinin 200.000 USD limit artırımına ilişkin taahhütte ise 120.000 USD olarak yazılmış olduğu görülmektedir.Sözleşme 818 sayılı B.K döneminde imzalanmıştır.
 
@@ -64,6 +66,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davacı ve davalılar vekilinin istin
 
 ## İstanbul BAM 14. HD 2025/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123113300)
+
 Bu bilgilere göre somut olay incelendiğinde; dava konusu genel kredi sözleşmesi kapsamında davalının 03.07.2012 tarihli talimat ile sözleşmeye müteselsil kefil olarak imzaladığı, ancak sözleşme tarihinde yürürlükte bulunan TBK'nın 584/1 maddesi uyarınca aranan eş rızasının bulunmadığı anlaşılmaktadır Davalı müteselsil kefilin kredi sözleşmesinin düzenlendiği tarih itibariyle evli olduğu, sözleşmenin kurulmasından önce veya en geç sözleşmenin kurulduğu anda eşinin yazılı rızasının bulunduğuna dair herhangi bir belgenin dosyada bulunmadığı bu nedenle davalı müteselsil kefilin eşinin rızasının gerekli olduğu, ancak bu rızanın sözleşmede yer almadığı, 6098 sayılı TBK'nın 584/1. maddesindeki bu şartın şekil şartı olduğu, eşin yazılı rızasının kanun koyucu tarafından geçerlilik koşulu olarak öngörüldüğü, bu nedenle kefalet sözleşmesinin geçerli olmadığı anlaşılmaktadır.Davacı tarafça, kredi müşterisi şirket ortaklarından birinin davalının eşi olduğunu eşin rızasının olmadığı savunmasının hakkın kötüye kullanımı olduğunu iddia etmişse de yasanın emredici düzenlemesi kapsamında iddianın yerinde olmadığı sonucuna varılmıştır.Diğer taraftan, şekil noksanlığını sonradan ileri sürmek davalı
 yönünden hakkın kötüye kullanılması olarak nitelendirilemez. Meğer ki davacı banka dürüstlük kaidelerine aykırılığı açıkça ortaya koyan bir halin varlığını ileri sürüp ispatlasın. Davacı banka ilk derece yargılaması sırasında sunmuş olduğu delillerle davalı kefilin şekil şartı yokluğunu bilerek davalının kredi kullandırma iradesini sakatlamak kastı ile şekil noksanlığını yarattığını ispatlayamamıştır. Tarafların kredi ilişkisindeki duruma göre (kredi kullandırıp kullandırmama tamamen bankanın inisiyatifindedir) güçlü konumda olan ve basiretli davranma yükümlülüğünde olan davacı banka, davalının kefaletinin geçerliliğinin kanundaki düzenleme çerçevesinde davalının eşinin yazılı muvafakatının alınması gerektiğini bilecek durumdadır. TBK'nın 584. maddesindeki geçerlilik şartına rağmen davalı eşinin yazılı muvafakatına gerek görmeden kredi kullandıran davacı banka daha sonra şekil şartı eksikliğinin ileri sürülmesinin hakkın kötüye kullanılması olduğunu açıkça ortaya koymalıdır.
 
@@ -74,6 +78,8 @@ Aksi takdirde kanunun aradığı şekil şartının hiç bir önemi kalmayacakt�
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin davalı ... vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 13. HD 2025/34 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115404700)
 
 Dava, genel kredi sözleşmesi kapsamında kullandırılan ve ödenmeyen kredi borcunun tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali ve icra inkar tazminatı taleplerine ilişkindir.
 
@@ -108,6 +114,8 @@ Bunların dışında 6098 sayılı TBK’nın 596. maddesi gereğince kefil kefa
 Nihayet 6098 sayılı TBK’nın 598/1. maddesi gereğince kefalet sözleşmesinde kefilin sorumluluğu asıl borcun geçerli oluşuna ve devamına bağlı iken, garanti sözleşmesinde ise sorumluluk asıl borçtan tamamen bağımsız olup, üçüncü şahsın borcunun herhangi bir nedenle geçersiz olması garanti verenin sorumluluğunu etkilemeyecektir.
 
 ## Adana BAM 9. HD 2024/1660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075763200)
 
 Yerel mahkemece verilen karar ile; " ... nolu ticari kredili mevzuat hesabı yönünden; 14.917,34.TL asıl alacak, 1.055,19.TL işlemiş faiz, 22,10.TL %5 BSMV olmak üzere toplam 15.994,63.TL, ... nolu ticari krediler yönünden toplam alacağın 0,01.TL olduğu, ... nolu çek bedeli kredisi alacağının 0,32.TL alacağının olduğu, ... taksitli ticari kredisi yönünden 13.821,10.TL asıl alacak, 475,00.TL işlemiş faiz, 10,03.TL %5 BSMV olmak üzere toplaml 14.306,13.TL, ... nolu taksitli ticari kredi yönünden 15.147,33.TL asıl alacak, 475,29.TL işlemiş faiz, 11,66.TL %5 BSMV olmak üzere toplam 15.634,28.TL alacağının olduğunu bildirmiş olup; Davanın kısmen kabulüne; ....
 

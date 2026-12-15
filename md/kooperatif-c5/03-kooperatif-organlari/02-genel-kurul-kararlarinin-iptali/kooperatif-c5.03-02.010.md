@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2022/1990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847512400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, davacının bu yöndeki iddiaları ispata muhtaç olup ancak yargılama sonucu toplanacak deliller ve yapılacak bilirkişi incelemesi ile belirlenebileceği, bu aşamada ibraz edilen belgelerin niteliği ve dosya kapsamına göre HMK 389 ve 390. maddeleri uyarınca yaklaşık ispat koşulu gerçekleşmediği gerekçesiyle ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Somut olayda, kooperatif genel kurul kararının iptali istemiyle açılan davad
 İhtiyati tedbir isteyen davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848722700) ⚠ Bedesten künyesindeki karar tarihi (16.12.2022) metindeki hüküm tarihiyle (15.12.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesinde özetle; anasözleşmenin 11. maddesinde "ortaklığa kabul yönetim kurulunun kararı ile gerçekleşir" hükmünün bulunduğunu, davacı ... 'un fotokopi olarak ibraz ettiği kooperatif hisse devir senedine dayanarak ortaklık başvurusunun bulunduğunu, ıslak imzalı devir sözleşmesine dayanmadan yapılacak ortaklık devri yönetim kurulunun sorumluluk altına sokabileceğinden 06/04/2018 tarihinde toplanan yönetim kurulunun davacının ortaklık talebinin kabul edilmediğini, noter onaylı bir devir sözleşmesi ibraz edilmediği gibi imzaların da devir eden ve devir alana ait olup olmadığının anlaşılamadığını, genel kurul öncesinde hissesini devrettiği iddia edilen kişinin, yazılı bir başvurusunun kooperatife ulaşmadığını, esasen davacının ibraz ettiği hisse devir senedinin son bölümünde "bu devir sözleşmesini kooperatif yönetim kuruluna ibraz ve müracaat ile kooperatife üye kabul edilmemden sonra geçerli olacağını bilerek ve kabul ederek devir aldığımı beyan ederim" ibaresinin bulunduğunu, kooperatif üyesi olmayan davacının genel kurul kararlarının iptaline yönelik dava açamayacağını, kararların iptalinde davacının hiçbir hukuki yararının bulunmadığını, bakanlık
 temsilcisinin gözetiminde gerçekleştirilen genel kurul toplantısındaki tüm kararların büyük bir çoğunlukla alındığını, davacının oyunun sonucu değiştirmeyeceğini, dava konusu genel kurulun bir önceki genel kurulda oy birliği ile alınan kararların uygulanmasına ilişkin olarak yapıldığını, bu kararların iptal edilmesini gerektirecek hiçbir neden bulunmadığını belirterek, davanın reddine karar verilmesini talep etmiştir.
@@ -59,6 +63,8 @@ Davacının İzmir 2. Asliye Ticaret Mahkemesi'nin 09/10/2019 tarihli 2018/493 E
 
 ## İzmir BAM 11. HD 2022/1828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836952800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı kooperatifin davacı ortağına ihraç kararına dayanak yaptığı 19/02/2019 tarihli Aliağa 3.Noterliğince hazırlanan ihtarnamede aidat borcunun 30.000,00 TL olarak ödenmesinin talep edildiği, bu konuda 7 günlük süre verildiği, 05/03/2019 tarihli yine aynı noterliğin ikinci ihtarnamesinde 1.741,00 TL ve 30.000,00 TL olmak üzere toplam 31.741,00 TL nin ödenmesinin talep edildiği, bu konuda 30 günlük süre verildiği anlaşıldığından, ihraç kararına dayanak yapılan noter ihtarnamelerinde birbirinden farklı borç miktarının ödenmesinin istenildiği, borçların hangi dönemlere (aylara) ilişkin olduğunun belirtilmediği, ayrıca Kooperatifler K.nun 27.maddesinde belirtilen ikinci ihtarnamede verilmesi gereken sürenin 1 ay olması gerekirken 30 gün olarak verilmesi hukuka uygun bulunmadığı anlaşıldığından davanın kabulüne, davalı ...
 
 …
@@ -76,6 +82,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 17. HD 2022/1554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843406000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davalının davacı kooperatifin üyesi olduğu, davacı kooperatifin genel kurul kararlarına dayalı olarak üyeler hakkında aidat bedelleri tahakkuk ettirdiği, bu kapsamda davalının ödemesi gereken aidat bedellerini davacı kooperatife ödemediği, davalının yasal süresinde zamanaşımı defini ileri sürdüğü, olaya uygulanması gerekli TBK'nın 147.maddesi uyarınca talep edilen aidat bedelleri 5 yıllık zamanaşımı süresine tabi olup, davacının ancak takip tarihinden geriye doğru 5 yıllık döneme ilişkin aidat bedellerini talep edebileceği, buna göre davacı kooperatifin talep edebileceği aidat tutarının 5.468,68 TL, işlemiş faizinin 2.520,66 TL olduğu gerekçesiyle davanın kısmen kabulü ile takibe itirazın kısmen iptaline ve takibin 5.468,68 TL alacak ve 2.520,66 TL işlemiş faiz yönünden devamına, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -84,6 +92,8 @@ Diğer taraftan genel kurul kararı iptal edilmedikçe taraflar yönünden bağl
 Ancak, somut olayda olduğu üzere, üyenin parasal yükümlülükleri ile ilgili davalar, 6098 sayılı TBK'nın 147/4. maddesi uyarınca beş yıllık zamanaşımı süresine tabi olup, mahkemece alacağın bir kısmının takip tarihine kadar 5 yıllık zamanaşımı süresi dolduktan sonra istendiği gerekçesiyle davanın kısmen kabulüne karar verilmesinde isabetsizlik görülmemiştir.Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden, davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine, davacı vekilinin istinaf başvurusunun miktar itibarıyla usulden reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2022/1494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839910800)
 
 Yapılan görüşmeler neticesinde; Yönetim Kurulu Başkanına 4.000,00 (Dört bin Türk Lirası) TL aylık net huzur hakkı, Yönetim Kurulu Başkan Yardımcısına, 3.000,00 (Üç bin Türk Lirası) TL aylık net huzur hakkı, Yönetim Kurulu diğer asil üyelerinin her birine 1.000,00 (Bin Türk Lirası) TL huzur hakkı, Denetim kurulu üyelerine 800,00 (Sekiz yüz Türk Lirası) TL aylık net huzur hakkı, olarak 01.06.2015 tarihinden itibaren ödenmesi ve tahmini bütçenin okunduğu şekliyle kabul edilmesine 20 ret oyuna karşılık 51 kabul oyu ve oy çokluğuyla karar verildi. b-Bütçede fasıllar arası aktarma yapma konusunda yönetim kuruluna 19 ret oyuna karşılık 57 kabul oyu ve oy çokluğuyla yetki verildi." Öncelikle davacılar tarafından açılan davaların dinlenebilmesi için, 1163 sayılı Kooperatifler Kanununun 53. maddesinde belirtilen usul ve esaslar çerçevesinde açılıp açılmadığının tespiti gerekir.
 1163 sayılı Kooperatifler Kanunu'nun 53. maddesi uyarınca, genel kurulda alınan kararların, yasaya, anasözleşmeye ve iyiniyet kurallarına aykırı olduğu iddiasıyla, toplantıda bulunan ortaklar ret oyu kullanıp, alınan kararlara muhalif kalarak, keyfiyeti tutanağa geçirdikten sonra kararın iptali için toplantıyı kovalayan günden başlamak üzere bir ay içinde dava açabilir. "...Bu madde (1163 sayılı Kanununun 53. maddesi) metninden de açıkça anlaşılacağı üzere, kooperatif genel kurul kararlarına karşı dava açabilecek pay sahipleri ve diğer kişilerin muhalefet ettikleri kararlara karşı muhalefet ettiklerini tutanağa geçirtmeleri yeterli olup, ayrıca birde muhalefet gerekçelerini yazdırmaları veya ayrı bir muhalefet şerhi içeren dilekçe vermeleri gibi bir zorunluluk aranmamaktadır. Kaldı ki, böyle bir şartın aranması hak arama özgürlüğünü zorlaştıracağında kuşku bulunmamaktadır..." (Yargıtay Hukuk Genel Kurulunun 2013/23-121 Esas 2013/1674 Karar sayılı ilamı). Buna göre muhalefet şerhinin mutlaka gerekçeli olması şart olmayıp, muhalefet iradesinin tutanaktan anlaşılması yeterlidir.
@@ -99,6 +109,8 @@ A.Ş'den almış olduğu 500.000,00 USD'nin Türk Lirasına çevrilmeyen 413.966
 
 ## İstanbul BAM 45. HD 2022/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847959700)
+
 Genel kurul kararlarının iptali için dava açabilecek kişiler ve dava açma süresi 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiş olup, genel kurul toplantısında hazır bulunup da, karara aykırı kalarak keyfiyeti tutanağa geçiren ortağın toplantıyı kovalayan günden başlamak üzere bir ay içinde dava açabileceği belirtilmiştir. Davacılar, dava konusu genel kurul kararının iptali davalarını, bir aylık hak düşürücü süre içerisinde açmışlardır. ( Birleşen davalar her ne kadar 30/03/2015 tarihinde açılmış ise de 28/03/2015 günü Cumartesi gününe denk geldiğinden bir aylık hak düşürücü sürenin son günü, 30/03/2015 pazartesi gününe uzatılmış olmakla birleşen davaların da süresinde açıldığı anlaşılmıştır) Genel kurul kararının iptali için aranan koşullar, 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiştir. İptali talep edilen gündem maddelerinden 4. maddeye yönelik her bir davacı tarafça muhalefet edildiği ve muhalefet şerhinin tutanağa geçilmiş olduğu, red oyunun kullanıldığı, dava açma koşulunun yerine getirildiği, ancak yönetim ve denetim kurulunun seçimine ilişkin 10.
 Maddeye sadece asıl davacı ... tarafından muhalefet edildiği ve muhalefet şerhin tutanağa geçirildiği anlaşılmıştır. Bu nedenle birleşen davalarda, iptali istenen yönetim ve denetim kurulunun seçimine ilişkin 10. Maddesine, davacıların muhalefet şerhi ve imzasının olmadığı, bu itibarla1163 sayılı Kooperatifler Kanunun 53. maddesi gereğince, dava konusu genel kuruldaki kararın iptali davası açamayacağı anlaşıldığından, 10. Maddeye yönelik talebin HMK.'nın 114/2 ve 115/2 maddeleri uyarınca dava şartı yokluğundan usulden reddine karar verilmesi gerekirken işin esasına geçilmesi hatalı olmuştur. Gündem maddeleri incelendiğinde;
 
@@ -110,6 +122,8 @@ Bununla beraber bilançoda bazı hususlar belirtilmemekte veyahut bilanço şirk
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacıların istinaf başvurularının KABULÜNE,2-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin, 2015/451 Esas, 2019/209 Karar sayılı ve 27/02/2019 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/1120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762915300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "...genel kurul tarihi itibariyle kooperatif üyesi olan davalı yönünden 21/06/2015 tarihli genel kurul kararları bağlayıcıdır ve davalının uyması gerekmektedir.
 
@@ -126,6 +140,8 @@ Hukuk Dairesi 2016/6738 Esas 2019/4723 Karar) Bu durumda ilk derece mahkemesince
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 22/02/2022 tarih ve 2021/237 E. - 2022/159 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753925700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Dava, yargılamanın iadesi taleplidir. Davacı ..., Ümraniye 3.
 
@@ -144,6 +160,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı asilin istina
 
 ## İstanbul BAM 17. HD 2022/403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746352400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; ihtarnamelerde borcun kaynağının açıklanmadığı, davacıyı borçlandırıcı ve ihracına dayanak olarak gösterilen genel kurul kararının usul ve yasaya uygun alınmadığı gerekçesiyle davanın kabulü ile ihraç kararının iptaline karar verilmiştir.
 
 …
@@ -157,6 +175,8 @@ Somut uyuşmazlıkta, ödenmesi istenen borcun neye ilişkin olduğunun açık v
 H Ü K Ü M: Yukarıda açıklanan gerekçelerle; 1-Davalı tarafın istinaf başvurusunun KABULU İLE, HMK'nun 353/1b-2 maddesi uyarınca İstanbul Anadolu 1. Asliye Ticaret Mahkemesi 16/10/2018 tarih, 2017/300 Esas, 2018/1015 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2021/2212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715293500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında "...Mahkememizce alınan bilirkişi raporuna göre davacının davalıdan takip tarihi itibari ile 87.613,26 TL asıl alacağının olduğu hesaplanmış, davacının da icra takibinde ise 87.613,26 TL tutar üzerinden asıl alacak talep ettiği, arada 0,01 TL kuruşluk fark olduğu görülmüştür. Davacı kooperatif genel kurul kararının iptali kesinleşinceye kadar geçerli olup, ileri doğru hüküm doğuracaktır.
 

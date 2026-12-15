@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/2794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086122500)
+
 Yerel mahkemece kooperatif aidat alacağının tahsili amacıyla başlatılan icra takibine dayalı menfi tespit davasında, ortada kesinleşmiş bir icra takibi bulunmadığı ve davacının genel kurul kararları uyarınca davalı kooperatife borçlu olduğu gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Genel kurulca, ödeme günü belirlenerek, (belirlenmemişse ayın sonu ödeme g
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, yerel mahkemece verilen karar usul ve yasaya aykırı olduğundan davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008561800)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -56,6 +60,8 @@ Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/3474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985073600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı kooperatif arasında arsa payı karşılığı inşaat sözleşmesi imzaladığını, ancak davalı kooperatifin sözleşmenin imzalanmasından yaklaşık bir yıl sonra sözleşmenin hükümsüz olduğunu bildirdiğini, bu bildirim ile sözleşmenin ifasının imkansız hale geldiğini ileri sürerek, sözleşme gereği şimdiye kadar yaptığı harcamalar ile mahrum kalınan kâr nedeniyle 1.250.000,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -71,6 +77,8 @@ Davalı vekili cevap dilekçesinde özetle; açılan davanın haksız ve yersiz 
 Mahkeme kararının gerekçesinin değiştirilerek ve DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925320600)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasındaki 01/07/2022 tarihli sözleşmeye göre müvekkilinin 2 hisse karşılığı ödeme yapılması şartı ile C Blok zemin katta bitişik 3 adet bağımsız bölümün kendisine devredileceğinin kararlaştırıldığını, ancak bu sözleşme hükümleri davalı tarafından yerine getirilmeyince tarafların bir araya gelerek 03/02/2007 tarihi sözleşmeyi yaptığını, bu sözleşmeye göre B Blok bodrum kattaki iş yeri ve C Blok 10 ve 11 numaralı bağımsız bölümlerin müvekkiline teslim edildiğini, ancak daha sonra davalının teklifi üzerine 10 no.lu bağımsız bölüm yerine 12 no.lu bağımsız bölümün müvekkiline teslim edildiğini, müvekkilinin tadilat projesi ile 11 no.lu bağımsız bölümü iki iş yerine ayırdığını, ancak kendisine teslim edilen 11-12 ve 13 no.lu işyerlerinin sözleşme eki projeye aykırı şekilde daha küçük teslim edildiğini ve bu şekilde tapu çıkarılmaya çalışıldığını, dava konusu işyerlerinin sözleşme ekindeki taslaklar gözetilerek projesine uygun hale getirilmesine, mümkün olmaması halinde fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -89,6 +97,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 3. HD 2020/6814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631483300)
+
 Mahkemece, asıl davanın reddine, birleşen davanın kısmen kabulü ile 11.340,50 TL'nin davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
 Dosyanın incelenmesinde, birleşen dava davacılarının murisi ... kooperatife üye olmadığı, tarihi belirtilmemiş, Kooperatif adına ... ile ... imzalı tutanakla bodrum katta bulunan dairelerden birinin 4.000.000.000 TL bedel karşılığında ... satışına karar verildiğinin belirtildiği, ... imzalı "1.5000.000TL teslim aldım" ve "...'dan 500.000.000TL beşyüz milyon teslim aldım" ibareli ve ... imzalı "... borcunda 500.000.000 TL çek aldım. 500.000.000 eylül ayı ödenen" ibareli belgelerin bulunduğu, mahkemece bu belgelerden yola çıkılarak yapılan ödemelerin birleşen dosya davacılar murisi ... ile ... tarafından yapıldığı, asıl dosya davacısının ödeme yaptığını ispatlayamadığı, 2001 yılında toplam 2.500 TL'nin kooperatif 1. ve 2. başkanı olan kişilerce tahsil edildiği, bilirkişi raporuna göre bu paranın dava tarihi itibariyle denkleştirici adalet ilkesine göre ulaştığı değerin 11.340,50 TL olduğu gerekçesiyle bu miktar üzerinden karar verildiği görülmüştür.
@@ -98,6 +108,8 @@ Bilindiği üzere 1163 sayılı Kooperatifler Kanunu’nun 42/6. maddesi gereği
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588779100)
 
 Davacı vekili, davalı borçlunun davacıya herhangi bir borcu olmadığına dair itirazlarının yersiz olduğunu, davalının müvekkili kooperatifin üyesi iken kooperatif ana sözleşmesine ve kooperatif genel kurulunda alınan kararlara uymadığını, üyeliği gereği yüklenmiş olduğu parasal edimlerini yerine getirmediğini, bu durum üzerine icra takibi yapıldığını, icra takibinin davalı borçlunun itirazı ile durduğunu, davalının icra dosyasına yaptığını ödemelerin asıl alacağa işleyen gecikme zammı ve diğer ferilerinden düşüldüğünü, davalı borçlunun icra takibini geciktirmek ve davacının alacağını karşılıksız bırakmak amacıyla icra takibine itiraz ettiğini ileri sürerek itirazın iptali ile takibin kaldığı yerden devamına karar verilmesini talep ve dava etmiştir.
 
@@ -116,6 +128,8 @@ Ayrıca değerlendirme yapılırken 1163 sayılı Kooperatifler Kanunu'nun 23. m
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/4865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561674400)
 
 Davacı vekili; müvekkilinin davalı kooperatif tarafından inşaa edilen binalardan 2 adet dükkan ve bir daireyi bedeli mukabilinde satın aldığını, satış bedelinin kooperatife ödendiğini, kooperatif tarafından inşaatın tamamlanmasına rağmen tapuda devirlerinin verilmediğini, müvekkiline bırakılan bağımsız bölümlerin başka şahıslara satılacağının ögrenildiğini, müvekkilinin zararının oluşmasında kooperatif başkanı olan davalı ...'in neden olduğunu ileri sürerek dava konusu bağımsız bölümlerin müvekkili adına tapuya tesciline, eksik yapılan işler, mahrum kalınan kira alacakları nedeniyle 10.000,00 TL tazminatın dava tarihinden itibaren davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -142,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 23. HD 2019/2063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514273400)
+
 Davacı, davalı kooperatif ana sözleşmesinin 40. maddesinin (i) fıkrasında yer alan “Yönetim kurulu üyesi olabilmek için geçimini ağırlıklı olarak tarımsal faaliyetlerden sağlamak” ve aynı maddenin (k) fıkrasında yer alan “Aday olacak kişilerin birlik ve kooperatif de istihdam edilen personel olmamak veya görevden ayrıldığı tarihten itibaren 4 yıllık bir seçim süresinin geçmiş olması” hükmünün TC Anayasasının 10, 67 ve 135. maddesine ve 1163 sayılı Kooperatifler Kanunu'nun 4, 5, 23 ve 56. maddesine aykırılık teşkil ettiğini ileri sürerek ana sözleşmenin (40/i) ve (k) maddelerinde yer alan bu şartların nispi butlan sebebi ile geçerli olmadığından iptaline Anayasa ve 1163 sayılı Kanun'a aykırı olduğunu tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, duruşmadaki beyanında davayı kabul ettiklerini beyan etmiştir.
@@ -160,6 +176,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, ... Bölge Adliye Mahkemesi 3. Hukuk D
 
 ## Yargıtay 23. HD 2018/2763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421534100)
+
 Davacı vekili, müvekkilinin 07.12.1995 ila 08.07.2001 tarihleri arasında müdürlüğünü yapan davalının, aynı zamanda dava dışı ...... de temsilcisi olduğunu, davacı ile dava dışı arsa sahipleri arasında arsa payı karşılığı inşaat sözleşmesi bulunduğunu, bu sözleşme gereği yapılacak inşaatın dava dışı olan ve davalının temsilcisi olduğu ...... tarafından yapılması konusunda eser sözleşmesi yapıldığını, davalının anılan şirkete aylık hak edişe göre ödeme yapması gerekirken, hakediş olmaksızın ödeme yaptığını, arsa sahiplerine teslim edilecek kısmın zamanında imal edilmemesi nedeniyle arsa sahiplerine ödeme yapmak zorunda kaldıklarını, zamanında temsilcisi olduğu şirketi ikaz etmeyen davalının bu zarardan sorumlu olduğunu, davacı kooperatif ile dava dışı anılan şirket arasındaki sözleşme gereğince ödenmesi gereken vergi ve sigorta prim borçlarının ödenmemesi nedeniyle gecikme cezası ödenmesi zorunda kalındığını, davalının imalat yapılmamasına rağmen......ödeme yaptığını ileri sürerek, şimdilik 200.000,00 TL’nin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -176,6 +194,8 @@ Davalı ..., dava dışı ...... Şirketi'nin ortağı ve temsilcisidir. Koopera
 Mahkemenin hükmüne esas aldığı bilirkişi raporunda bu konuya ilişkin tartışma bulunmadığı gibi mahkemece anılan konu tartışılmadan sonuç karara varılmıştır. İbra kararının daha sonraki genel kurulda kaldırılıp kaldırılmayacağı, davalı ... hakkında kaldırılmasına rağmen …
 
 ## Yargıtay 23. HD 2018/346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409633900)
 
 Davacı vekili, müvekkilinin dava dışı ...Konut Yapı Kooperatifi üyesi olduğunu, kooperatifin kurulduktan sonra konut yapmak üzere...Mahallesi, 2334 ada 7 parsel sayılı taşınmazı satın aldığını, ancak kooperatifin uzun süre konut yapamadığını, müvekkilinin yaptığı araştırmada, 10.04.2009 tarihli genel kurul toplantısında söz konusu taşınmazın en az 15.000,00 TL bedelle satılmasına, satıştan sonra kooperatfin tasfiyesine, davalıların da yönetim kurulu üyeliğine seçilmesine karar verildiğini, 28.11.2010 tarihli genel kurul toplantısında ise taşınmazın satılması nedeniyle tasfiyeye karar verildiğini öğrendiğini, müvekkilin bu toplantılardan hiç haberdar edilmediğini, kendisine tasfiye payı ödenmediğini, ayrıca taşınmazın değeri 200.000,00 TL iken bunun çok altında bir bedelle, 30.000,00 TL'ye satıldığını, taşınmazın gerçek değerinin altında çok düşük bir bedelle satılmasının yönetim kurulu üyesi olan davalıların kusurundan kaynaklandığını, müvekkilinin bu durum nedeniyle zarara uğradığını ileri sürerek, şimdilik 10.000,00 TL'nin faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, 09.04.2014 havale tarihli ıslah dilekçesiyle, talebini 19.046,00 TL arttırarak,
 29.046,00 TL'nin tahsilini istemiştir.
@@ -196,6 +216,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 15. HD 2017/2885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351777100)
+
 Gerçekten 1163 sayılı Kooperatifler Kanunu'nun 42. maddesi hükmü gereğince kooperatif genel kurulu bütün ortakları temsil eden en yetkili organdır. Genel kurul 1163 sayılı yasanın 42. maddesinde sayılı yetkilerini devir ve terk edemez. Aynı maddenin 7. Bendinde imalat ve inşaat işlerinin yaptırılma yöntemini belirlemek kooperatif genel kurulunun devir ve terk edemeyeceği yetkileri arasında sayılmıştır. Kooperatif yönetim kurulu ise 1163 sayılı yasanın 55. Maddesi uyarınca kanun ve ana sözleşme hükümleri içinde kooperatifin faaliyetlerini yöneten ve onu temsil eden icra organıdır. Devir ve terk edilemeyecek genel kurul yetkilerine dahil olan ya da ana sözleşme ile çözümü genel kurula bırakılan bir konuda yönetim kurulunca alınan karar geçersizdir. Genel kurulca kararlaştırılan yapım şekline uyulmaması sözleşmeyi geçersiz kılmaktadır.
 Somut olayda mahkemece kooperatifin 14.02.2004 tarihinde yapılan genel kurulunda inşaatın kooperatif yöneticileri tarafından yapılacağı başka bir inşaat firmasına iş verilmeyeceği kararlaştırılmasına rağmen yönetim kurulunca yüklenici şirket ile yapılan 13.09.2004 tarihli sözleşmenin geçersiz olduğu, daha sonra yapılan gene! kurullarda da söz konusu sözleşmeye açıkça icazet verilmediği belirtilerek sözleşmenin geçersiz olduğu sonucuna varılmıştır. Ne var ki, yüklenici şirket tarafından 2004 yılında yapımına başlanan ve mahallinde gerçekleştirilen keşif sonucu alınan 03.05.2012 tarihli rapor ile dosya üzerinden alman 08.08.2014 tarihli rapor içeriğine göre yapımı büyük oranda tamamlanan inşaat işine ilişkin sözleşmenin uzun zaman geçtikten sonra geçersizliğinin ileri sürülmesi Türk Medeni Kanunu'nun 2. maddesinde belirlenen iyiniyet kurallarıyla bağdaşmaz. Bu safhada sözleşmenin geçersizliğine dayanılması hakkın kötüye kullanılması niteliğinde olup hukuk düzeninin bu davranışı korumayacağı ortadadır (15. HD, 14.04.2009 gün 2008/1881 Esas 2009/2175 Karar sayılı ilâmı).
 
@@ -204,6 +226,8 @@ Somut olayda mahkemece kooperatifin 14.02.2004 tarihinde yapılan genel kurulund
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü iie hükmün asıl ve birleşen 2009/30 Esas ve 2010/145 Esas sayılı davaların davacısı yüklenici şirket yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/3427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232506200)
 
 Davacı vekili, 17.12.1999 tarihinde iş kazası sonucu yaralanan dava dışı işçi ... ile ilgili olarak SGK tarafından davacı kooperatif ve kooperatif başkanı hakkında rücuen tazminat davası açıldığını ve ... İş Mahkemesi'nin ...esas ... karar sayılı ilamı ile 26.512,50 TL kurum zararının faizi ile birlikte tahsiline karar verildiğini ve kesinleştiğini, davacı kooperatifin borç yapılandırılması yaparak 6 eşit taksitte ödenmesine karar verildiğini, yapılandırma nedeniyle toplam borcun 44.137,33 TL olarak belirlendiğini, borcun tamamının davacı tarafından SGK'ya ödendiğini, yargılama gideri olarak toplam 3.768,05 TL'nin henüz SGK'ya ödenmediğini, davalıların Aralık 2001 tarihli protokol gereğince "...S.S.K., Maliye, Adliye gibi kurumlara ödenecek harç, ceza, vs.
 

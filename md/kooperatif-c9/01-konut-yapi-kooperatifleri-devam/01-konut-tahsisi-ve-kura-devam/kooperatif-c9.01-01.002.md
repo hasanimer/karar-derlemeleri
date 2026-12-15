@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/1071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074132100)
+
 Mahkemece alınan bilirkişi raporlarına göre davalı kooperatif adına kayıtlı bulunan .. ada ... parselin ... yılında yapılan imar uygulaması gereği DOP kesintisinin yapıldığı, ... ada ... parselin imar uygulaması görmesinden sonra ... ada ... parsele dönüştüğü, tapu tahsis belgesinde belirtilen ... ada .. parsel(... ada ... parsel) sayılı 324.12 m2 alan ile davacılar adına tescil edilen ... ada ... parsel sayılı 293.93 m2 alan arasındaki farkın DOP kesintisinden kaynaklandığının tespit edildiği anlaşılmıştır.
 Davalı kooperatif vekili istinaf dilekçesinde, taşınmazın davacıların üye olduğu tarih olarak kabul edilen 2008 yılından beri kooperatif adına müstakil tapusunun bulunduğunu, açık tapu kayıtlarına göre davacıların bu hususu bilmeleri gerektiğini, davacıların taşınmazı o dönemki maliki dava dışı 3.kişiden satın aldıklarını ve tamamlayıcı işlem olarak müvekkili kooperatifin hisse devrini gerçekleştirdiğini ve müvekkili kooperatif tarafından da hisse senedi tanzim edildiğini, bu hisse senedi tanzim edilirken de önceki hisse senedi baz alınarak oradaki bilgilere göre yeni senet düzenlendiğini, burada herhangi bir kötüniyetinin bulunmadığını müvekkili kooperatifin bu işlemde hiç bir maddi menfaatinin bulunmadığını bu nedenle dosyadaki deliller dikkate alınmadan hatalı karar verildiğini ileri sürmüştür. Yargıtay 14.Hukuk Dairesi 2012/10190 E-2012/12210 K sayılı 30.10.2012 tarihli kararında; "...Yargıtay Hukuk Genel Kurulunun 04.12.1996 tarihli ve 1996/14-763-864 sayılı kararında da belirtildiği gibi, tapu tahsis belgesi bir mülkiyet belgesi olmayıp yalnızca fiili kullanmayı belirleyen ve ilgilisine kişisel hak sağlayan bir zilyetlik belgesidir.
 Tapu tahsis belgesinin varlığı tahsis edilen yerin adına tahsis yapılan kişi veya mirasçıları adına tescili için yeterli değildir.
@@ -34,6 +36,8 @@ Yukarıda belirtilen koşullar doğrultusunda yapılacak inceleme sonucunda, tes
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Davalı vekilinin istinaf başvurusunun KABULÜNE, Bakırköy 4. Asliye Ticaret Mahkemesinin 2017/853 Esas, 2020/689 Karar sayılı ve 16/11/2020 tarihli kararının HMK'nın 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055266100)
 
 Bilirkişi raporları;1-Mahkemece kaldırma kararından önce Öğretim Görevlisi Prof. Dr ..., Yeminli Mali Müşavir ... , Kooperatif Uzmanı ... oluşan bilirkişi heyetinden alınan 05/06/2017 tarihli raporda; "Bir hukuki işlem olarak yönetim kurulu kararlarının öz yönünden sıhhati genel hükümlere tabidir. Türk Borçlar Kanunu m. 20 anlamında kamu düzenine, ahlaka veya kanunların emredici hükümlerine aykırı yönetim kurulu kararlan batıldır. Gerekli toplantı veya karar yeter sayısı sağlanmaksızın alınan kararlar ise, hukuken doğmamıştır. Yokluk veya butlanla sakat yönetim kararları aleyhine her ilgili tespit davası açarak butlanın veya yokluğun hüküm altına alınmasını isteyebilir. Yargıtay, butlana dayalı tespit davası açma hakkının pay sahiplerine ait olduğu görüşünde olduğu görüşündedir. (11. HD. 21.11.1998E., 2484 K.7015- Poroy/Tekinalp/Çamoğlu, Ortaklıklar ve Kooperatif Hukuku, İstanbul 2010, s.271).Sakatlığı sadece iptal edilebilirlik derecesinde olan kararlar aleyhine iptal davası açılıp açılamayacağı konusunda Kanunumuzda bir açıklık yoktur.
 Tekinalp’e göre; zorunlu olarak yürürlükteki hukukumuzda yönetim kurulu kararları aleyhine iptal davası açılamayacağı; ancak bu kanuda bir yasal boşluk bulunduğu ve ilk imkanda doldurulması gerekmektedir (Poroy/Tekinalp/Çamoğlu, Ortaklıklar ve Kooperatif Hukuku, İstanbul 2010, s. 271). Tıpkı anonim ortaklık yönetim kurulu kararlarının sakatlığı hususunda Kanununumuzda bir açıklık olmadığı gibi; Kooperatif yönetim kurulu kararlarının iptali konusunda gerek 6102 sayılı Türk Ticaret Kanutıu’nda, gerek Kooperatifler Kanunu’nda açık bir hüküm bulunmamaktadır. Bununla birlikte, doktrinde genel olarak kabul edilen görüş; yönetim kurulu kararlarına karşı iptal davası açılamayacağıdır... Davacı tarafından; kura çekim kararının ve 12.07.2011 tarihli Protokol ile paylaşım listelerinin iptali istenmiştir. Yerleşik Yargıtay içtihatlarında da kabul edildiği üzere; kanunda öngörülen dışında, kooperatif yönetim kurulu kararlarının iptali hususunda dolayısıyla doğrudan doğruya mahkemeye gitme olanağı bulunmamaktadır. Kooperatifler Kanununda yönetim kurulu kararlarının iptaline cevaz veren tek hükümün m.16’da öngörülmüştür.
@@ -51,6 +55,8 @@ Yani ortaklar arasında eşit işlem ilkesini zedeleyen, ortağın kişisel hakl
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029905100)
 
 Dava, genel kurul kararının iptali istemine ilişkindir.
 
@@ -89,6 +95,8 @@ Davacılar vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006907100)
+
 Davacı vekili tarafından ilk derece mahkemesine sunulan istinaf başvuru dilekçesinde özetle;Yerel mahkemede açtığımız davada yargılama aşamasında Vergi dairesi başkanlığı ... vergi dairesi müdürülüğü sayı: ... konu: gayrimenkul satışı şeklinde sınırlı sorumlu kasrı cennet evleri ne ait vergi borcundan dolayı satışa çıkarılacağı belirtilen ... tapu müdürlüğü'nde kayıtlı olan ... pafta, ... ada, ...parsel ... blok .... kat, ... nolu bağımsız bölümde kayıtlı bulunan müvekkiline ait olan taşınmaz mahkemede devam ettiğini , Söz konusu taşınmazın tüm borcu kapatılmasına rağmen tescilini müvekkiline geçirilmesi aşamasında konulan hacizlerden dolayı ticaret mahmesinde açılan tapu iptali ve tescil davası devam ettiğini, İşbu davada ihtiyati tedbir kararı verilmiş olup halihazırda tedbir ve davanın derdest olduğunu, Söz konusu taşınmazın satışı halinde geri dönülmesi imkansız zararlar doğacağından mülkiyet sahibi değişikliği olma ihtimalinden dolayı satış işleminin dava kesinleşinceye kadar durdurulmasını ve bu konuda vergi dairesine müzekkere yazılmasını talep ettiklerin yerel mahkemece ihtiyati tedbirin dava konusu taşınmazın üçüncü kişilere rızaen devir ve temlikinin önlenmesine yönelik
 olduğu, cebri icra yoluyla satışı engelleyecek ve icra dosyasındaki takibi durduracak nitelikte olmadığı, icra dosyasındaki alacaklının eldeki davada taraf sıfatının da bulunmadığı, eldeki davada davacı vekilince 02/02/2023 tarihinde verdiği açıklama dilekçesinde taşınmazın üzerindeki haciz ve ipotekler kaldırılmak sureti ile müvekkili adına tesciline, olmadığı taktirde ödenen bedelin tahsiline karar verilmesini talep ettiklerini , dava konusu taşınmaz üzerinde ipotek ve hacizlerin bulunduğu, Kayseri Bölge Adliye Mahkemesi 6.
 
@@ -104,6 +112,8 @@ Ada, ... Parsel ... Blok .... Kat, ...bağımsız bölümün ipotek ve hacizler 
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 01/02/2024 tarih ve 2024/30 E -K sayılı ARA KARARININ hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041159300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... taraflara usulüne uygun tahsis yapılmadığı ,ferdileştirme işleminin de yapılmadığı, bu hali ile üstün hak sahibinin kim olduğu noktasında değerlendirme yapılması gerektiği, Dava konusu yerin davacının kullanımda olduğu aynı zamanda da davalı adına Mahkeme ilamı ile tescilin yapıldığı anlaşılmaktadır, Mahkememizce her ne kadar davacı adına yönetim kurulu kararı ile tahsis yapılıp anılan daire davacının kullanımına verilmiş ise de bu tahsisin Ana sözleşmeye uygun yapılmadığı ,kaldı ki davalının 1997 tarihinde kooperatife üye olduğu ve tahsise ilişkin herhangi bir kararın da dosya arasında yer almadığı, davacının 2001 yılında kooperatife üye olduğu , her ikisinin de kooperatife güven duyarak hareket etttikleri ,eşitlik ilkesi uyarınca da öncelikli tahsis hakkının bu hal ile davalı tarafta olması gerektiği aksi muhalifinden somut olay açısından hakkaniyet ilkesine aykırı olacağı ,dava konusu yerin salt davacının fiili kullanımda olmasının ve de gelir/giderlere yönelik bir kısım ödemeler yapmasının kooperatif ile iç ilişkisi kapsamında ayrıca değerlendirilmesi gereken ve de davacıya üstün hak sağlamayan durum olarak nitelendirildiği, bu hali
 ile davacının ...
@@ -121,6 +131,8 @@ bulunacağı yönünde bilirkişi görüşünün değişmediği belirtilmiştir.
 HÜKÜM:Yukarıda açıklandığı üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009875600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, her ne kadar ortağın 31/10/2014 tarih ve 108 sayılı yönetim kurulu kararı ile istifasının kabul edildiği şerefiye dışında herhangi bir borcunun olmadığı beyan edilerek ortaklıktan çıkarılmasına oybirliği ile karar verilmiş ise de kooperatifin 27/02/2013 tarihinde ferdileşmeye geçtiği, davalının ise A Blok 35 Nolu dairesini 2014 yılı ekim ayı başında üçüncü şahıs olan ...'e sattığı, kooperatifin yapım işlerinin bitirilmesi beklenmeden davalının konutunu satıp üyeliğinden istifa etmesi sonucunda diğer ortakların sonra oluşan maliyetlere katılım sağlayıp davalının ise yapım giderlerine katılmaması bu daire bakımından oluşan ek maliyetler göz önüne alındığında ortaklar arasındaki eşitlik ilkesini bozacağı, ayrıca ortaklık payının devri yapılmadığı halde eski ortağın kooperatif ortaklığı devam edeceği dikkate alınarak 14/01/2018 tarihli olağan genel kurulda alınan 18.300,00 TL ek ödemeden sorumlu olduğu belirtilerek davanın kabulüne karar verilmiştir.
 

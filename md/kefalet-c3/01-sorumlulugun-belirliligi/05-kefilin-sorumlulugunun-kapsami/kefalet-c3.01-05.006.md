@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883519600)
+
 16.07.2018 bilirkişi raporunda, banka kayıtları üzerinde ve dosya üzerinde yapılan inceleme ve değerlendirmeler neticesinde, dava dışı asıl borçlu ile kefilin temerrüt tarihlerinin aynı olması nedeniyle davacı bankanın dava dışı asıl borçlu şirket ile davalı kefilden taksitli ticari krediden dolayı tahsilde tekerrür olmamak kaydıyla takip tarihi itibariyle toplam 3.642.523,55 TL alacaklı olduğu, takip tarihinden başlamak üzere alacak tamamen ödeninceye kadar yıllık %33.12 oranında temerrüt faizi ve bu faiz üzerinden %5 gider vergisinin davalıdan istenebileceği, davacı bankanın dava dışı borçlu ile davalı kefilden şirket kredi kartından dolayı tahsilde tekerrür olmamak kaydıyla takip tarihi itibariyle 61.33 TL alacaklı olduğu, TBK 589 madde gereğince kefillerin kefalet limiti olan 6.000,000,00 TL kadar sorumlu olduğu, yasa gereği ana para faiz ve ferilerinin toplam limitinin hiçbir şekilde aşamayacağı, kefilin gider vergisinden yani hesap kesim tarihi itibariyle temerrüt tarihi arasında işleyen akdi faizin BSMV' den sorumlu olmadığı, davacı bankaca uygulanan en yüksek faiz oranı sunulmadığından TCMB' tarafından deklere edilen ve fiilen uygulanması zorunlu olan %22.08 akdi faiz
 oranının %50 fazlası olan %33.12 temerrüt faiz oranının talep edilebileceği belirtilmiştir. Taraf vekillerinin itirazı üzerine alınan 28,11.2018 tarihli ek bilirkişi raporunda, sonuç olarak, takip tarihi itibariyle takip tarihinden başlamak üzere 3.390.797,15 TL asıl alacak tamamen ödeninceye kadar yıllık %39 oranında temerrüt faizi ve bu faiz üzerinden %5 gider vergisinin davalıdan istenebileceği, dava dışı asıl borçlu ile davalının temerrüt tarihlerinin aynı olması nedeniyle şirket kredi kartından dolayı tahsilde tekerrür olmamak kaydıyla takip tarihi itibariyle 61.33 TL alacaklı olduğunun hesaplandığı belirtilmiştir. Davacı vekili tarafından bilirkişi raporuna itiraz edilerek, yeniden rapor alınması talep edilmiştir.
 
@@ -35,6 +37,8 @@ KARAR: Yukarıda açıklanangerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınc
 
 ## İstanbul BAM 43. HD 2023/399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900768700) ⚠ Bedesten künyesindeki karar tarihi (13.04.2023) metindeki hüküm tarihiyle (07.05.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Davalının genel kredi sözleşmesi kapsamında davacı bankanın Suadiye Şubesi nezdinde dava dışı şirketin kullanmış olduğu kredi borcuna 6.500,00-TL limitli olmak üzere kefil olduğu, borcun ödenmemesi üzerine davalı müteselsil kefil hakkında icra takibi başlatıldığı, takip tarihinin 26/10/1999 olduğu ve bu tarihte temerrüte düştüğü davalının kendi temerrütünün sonuçlarından sorumlu olduğu, sözleşme ile kararlaştırılan temerrüt faizi oranının cari genel faiz oranının 30 puan fazlası olan %140 olduğu, ancak davacının %187 faiz üzerinden takip başlattığı dikkate alındığında faiz isteminin yerinde bulunmadığı kefalet limitininde 6.500,00-TL olduğu göz önüne alındığında davacının ana para takip tutarı ile takipte işleyecek temerrüt faizi oranının yerinde olmadığı kanaatine varılarak dosya kapsamına uygun bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar vermek gerekmiş, likit nitelikte banka alacağına haksız itiraz nedeni ile yasal koşulları bulunan icra inkar tazminatı talebinin de kabulüne" karar verilmiştir.
 
 …
@@ -45,6 +49,8 @@ Kefilin sözleşme ile sorumluluk limiti 17/10/1998 tarihli sözleşmeye göre 6
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Temlik alan davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913230000)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın Adana ... Şubesi ile dava dışı ... arasında 26.05.2010 tarihli 1.000.000,00.TL limitli ve 08.12.2009 tarihli 500.000,00.TL limitli iki adet Genel Kredi Sözleşmesi düzenlenmiş davalı da sözleşmeye müteselsil kefil olarak teminat verdiğini, sözleşmelerden kaynaklanan borcun ödenmemesi üzerine Adana .... İcra Müdürlüğü'nün 2014/... sayılı dosyası ile icra takibi başlatıldığını, davalıların borca itirazı ile takip durdurulduğunu, itirazın haksız olduğu ileri sürülerek itirazın iptaline, takibin devamına ve %20 icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -74,6 +80,8 @@ Maddesi gereğince kefiller kefalet sözleşmesinde belirtilen azami miktarla s�
 
 ## Bursa BAM 5. HD 2022/1376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826665400)
+
 Dava, genel kredi sözleşmesine dayalı olarak alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 İlk derece mahkemesince, yukarıda açıklanan gerekçe doğrultusunda, davanın kısmen kabulüne karar verilmiş, bu karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -83,6 +91,8 @@ Dava, genel kredi sözleşmesine dayalı olarak alacağın tahsili için başlat
 Dava konusu icra takibinde asıl alacak yanında işlemiş akdi faiz alacağının istendiği, davalı kefilin takip öncesinde temerrüdünün bulunmaması nedeniyle kat tarihinden takip tarihine kadar işleyecek akdi faizden sorumlu tutulmasında isabetsizlik olmadığı gibi, asıl alacağın kredili mevduat ve kredi kartından kaynaklı kısmına %28,08; kalan taksitli ticari kredi alacağına %39 oranında temerrüt faizi işletilmek suretiyle takibin devamına karar verilmesinde usul ve yasaya aykırılık görülmemiştir.
 
 ## Sakarya BAM 7. HD 2022/1018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764262900)
 
 Davalılar vekili cevap dilekçesinde özetle; davacı bankanın, davalılardan Standart Beton'a 06/12/2013 ve 27/04/2018 tarihli Genel Kredi Sözleşmeleri sebebiyle tarafların borçlu olduğu iddiasıyla huzurdaki davayı ikame ettiğini, davaya dayanak kredi sözleşmesinden doğan borçların ödenmiş olup, taraflarınca kabulünün mümkün olmadığını, davalıların davacıya borcunun bulunmadığını, ayrıca hesap kat ihtarının davalılara tebliğ edilmediği gibi tebliğine ilişkin tebliğ şerhinin de dosyaya sunulmadığını, hesap kat ihtarı tebliğ edilmediği müddetçe, borçlu, banka tarafından temerrüte düşürülmüş olmayacağından faiz de talep edemeyeceğini beyanla haksız ve hukuka aykırı davanın reddine, ayrıca davacı aleyhine %20'den aşağı olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -96,6 +106,8 @@ Eldeki davada, davalı gerçek kişiler takibe konu genel kredi sözleşmelerind
 
 ## İstanbul BAM 14. HD 2022/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769681200) ⚠ Bedesten künyesindeki karar tarihi (31.03.2022) metindeki hüküm tarihiyle (01.04.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...davacı şirket ile davalı şirket arasında 15/10/2005 tarihinde Bayrampaşa ilçesinde bulunan davalı şirkete ait yerdeki demirbaş listesi, ticaret unvanı, marka ve logoların satımına ilişkin protokol yapıldığı, bu protokolün 7/1. maddesine göre protokol tarihinden önce vuku bulan hukuki, cezai, vergi ve sair kamu borçları ile bu kapsam dışında kalan sair borçların davalı şirkete ait olaaağının belirtildiği, 7/3. maddesinde davalı şirketin mevcut personelinin bütün kıdem ve ihbar tazminatları sair yasal hak ve alacaklarının tamamı ile davalı şirkete ait olduğunun belirlendiği, bu hak ve alacaklardan davacı şirketin hiç bir şekilde sorumlu olmayacağının düzenlendiği, 8.2. madddesinde protokole riayetsizlik halinde protokolün 4.1. maddesinde belirlenen değer üzerinden %10 cezai şart ödeneceğinin kararlaştırıldığı, bu protokol çerçevesinde davacı şirketin uğradığı zararın hem davalı şirketten hem de protokolde imzası bulunan davalı şirket ortaklarının talep hakkının bulunduğu, davalı şirketin tasfiye nedeniyle ticaret sicil kaydının sonlandırıldığı, İstanbul 5.
 
 …
@@ -108,6 +120,8 @@ Bu sebeple, asıl davda davcı vekilinin aksi yöndeki istinaf nedeninin de redd
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1.maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 13. HD 2021/1855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712229100)
 
 Dava, genel nakdi ve gayrinakdi kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine müşterek borçlu müteselsil kefiller tarafından yapılan itirazın iptali istemine ilişkindir.
 
@@ -125,6 +139,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## İstanbul BAM 13. HD 2021/1827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711958700)
+
 Dava, genel kredi sözleşmesi kapsamında kullandırılan krediler, şirket kredi kartı ve kredili mevduat hesabından kaynaklanan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -135,6 +151,8 @@ HD'nin 2015/12974 E- 2016/4207 K sayılı kararı) Dolayısıyla davalı ... tak
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/1825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708460700)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağa dayalı takibe yönelik itirazın iptali istemine ilişkindir.
 
@@ -150,6 +168,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekillinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2021/1663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722071500)
+
 Holding A.Ş.'den 28.04.2015 tarihi itibariyle, 1.638.038,91 TL asıl alacak, 305.640,85 TL teminat mektupları komisyonu, 624,50 TL ihtar masrafı, 21.157,27 TL kâr payı olmak üzere toplam 1.965.461,53 TL nakit alacak ve ayrıca üç adet teminat mektubu karşılığı nakit bloke bedeli 2.218.974,62 TL olmak üzere toplamda 4.184.436,15 TL, kefil ...den, 28.04.2015 takip tarihi itibariyle 1.638.038,91 TL asıl alacak, 305.640,85 TL teminat mektupları komisyonları, 624,50 TL ihtar masrafı, 21.105,42 TL kâr payı olmak üzere toplam 1.965.409,68 TL, ayrıca üç adet teminat mektubu karşılığı nakit bloke bedeli 2.218.974,62 TL olmak üzere davalılardan toplam 4.184.384,30 TL alacaklı olduğu yönünde kök rapordan farklı şekilde sonuca ulaşılmıştır. Davacı vekilince, nakdi alacak talebi yönünden kurulan hükme yönelik istinaf başvurusunda bulunulduğu anlaşılmaktadır. Öncelikle, davalılar dava dışı kredi borçlusunun kefili konumundadır. Kefilin sorumluluğu kendi temerrütü ile sınırlıdır. Kefil temerrüte düşürülmediği sürece temerrüt faizlerinden sorumlu tutulamaz (Yargıtay 19.HD'nin 2015/6616 E- 2015/16781 K sayılı, 14.12.2015 tarihli emsal nitelikte kararı).
 Temerrüt için hesap kat ihtarının kefile tebliği şarttır. Asıl borçlu yönünden sözleşmede belirlenen adrese tebligat çıkartılması ve tebliğ edilememesi halinde asıl borçlunun temerrütün gerçekleşeceğine ilişkin İİK'nın 68/b maddesinin kefil yönünden uygulanması mümkün değildir. Kök rapordaki tespitler neticesi Ankara... Noterliğin 02.04.2015 tarihli kat ihtarının asıl borçlu ... ve kefillerden ... Holding A.Ş.'ye 09.04.2015 tarihinde tebliğ edildiği, diğer kefil ...'e tebliğ edilmeden iade edildiği, dolayısıyla asıl borçlu ... ve kefillerden ... Holding A.Ş.'nin 11.04.2015 tarihinde, kefil ...in 28.04.2015 tarihinde temerrüde düştükleri ek raporda tekrar belirtilmiş, takipten sonra blokesi istenilen teminat mektuplarına ilişkin olarak da kök rapordaki değerlendirmelerle benzer nitelikte mektup risk bedelinin hesaplandığı anlaşılmıştır.
 
@@ -158,6 +178,8 @@ Temerrüt için hesap kat ihtarının kefile tebliği şarttır. Asıl borçlu y
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-Davacı vekilinin istinaf başvurusunun, HMK'nın 353/1.b.1.maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 44. HD 2021/924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683374300)
 
 Kefalet miktarına anaparanın faizi, ana para ve akdi faizler için hesaplanacak temerrüt faizi, komisyon, her türlü masraflar ve vekalet ücreti ilave edilecek, kefilin sorumluluğu bütün bu hususları kapsayacaktır.” 2.fıkrası; “Kefil, Banka alacağı için işlemiş ve işleyecek faizlerin tamamından sorumluluğu kabul eder.” 3.fıkrası; “Kefil, Borçlar Kanunu’nun 493 ve 494.maddelerinde kendisine tanınmış olan kefaletten kurtulma imkanı veren haklardan feragat eder ve bu maddelere dayanarak Banka’ya karşı hiçbir istemde bulunmamayı kabul eder.” 8.fıkrası; “Kefil, borcun müşteri için her ne nedenle olursa olsun muccel olması halinde kendisine herhangi bir ihbarda bulunmaksızın kefalet borcunun da muaccel olacağını kabul eder.” 13.fıkrası; “Kefil, Banka ile Müşteri arasındaki işbu Genel Kredi Sözleşmesi’nin, 13.maddesinin ve kefaletin niteliğine aykırı olmayan diğer maddelerinin tamamının kendi hakkında da aynen uygulanmasını bu maddelerde yer alan hususları aynen taahhüt ettiğini kabul eder” “Teminat Mektupları ve Kontrgarantiler” başlıklı 39.maddesinin; 3.fıkrası;
 “Banka’ca verilecek teminat mektubu ve kontrgarantiler nedeniyle aşağıda açıklanan şekilde Müşteri’nin sorumluluğunun sonra ermesine kadar, yetkili mercilerce tespit ve/veya taraflarca kararlaştırılan oranda komisyon ve bunun gider vergisini ve diğer resim, harç ve masraflarını, muhabir tarafından tahakkuk ettirilecek her nev’i masraf ve komisyonları ve onun gider vergilerini Banka’nın borçlanacağı valör ile üçer aylık dönemler için ve peşin olarak ödemeyi, Müşteri kabul ve taahhüt eder.” 4.fıkrası; “Müşteri, Banka’nın gerekli gördüğü hallerde veya komisyon tarifesinin değişmesi halinde bu komisyon oranlarını mevzuatın müsaadesi nispetinde değiştirebileceğini, yeni komisyon oranlarını henüz iade edilmemiş mektuplara da teşmil ve tatbike Banka’nın yetkili olacağını kabul eder” “Müşteri”nin Borçları Tamamen Ödeninceye Kadar Yükümlülükleri ve Temerrüt Faizi” başlıklı 44.maddesinin;

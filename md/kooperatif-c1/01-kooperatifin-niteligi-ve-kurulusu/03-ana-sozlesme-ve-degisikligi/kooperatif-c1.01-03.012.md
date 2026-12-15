@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683054700)
+
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili olmadığı takdirde taşınmaz bedelinin tahsili istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacı vekilinin isti
 
 ## İstanbul BAM 45. HD 2021/944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692048800)
+
 Dava, davalı kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -43,6 +47,8 @@ Maddesi" Kanun veya ana sözleşmede aykırı hüküm bulunmadıkça genel kurul
 Davacı üyenin her ne kadar muhalefet şerhinde oylamaya ilişkin itirazı bulunmasa da yönetim ve denetim kurulunun ibralarına ilişkin alınan kararın kooperatif Ana Sözleşmesinin ve Kooperatifler Kanunun emredici normlarına aykırıdır. Emredici normdaki aykırılık, sonuçları itibariyle, diğer aykırılıktan ağır olacaktır. İşlemin ana unsurlarında ve emredici norma aykırılıkta mutlak butlan söz konusudur. Mutlak butlanda ( kesin hükümsüzlük), işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır. Bu nedenle hukuki varlık kazanmamış mutlak butlanla geçersiz kooperatif işlemi hukuki sonuç doğurmayacağından davacının bu hususta muhalefet şerhinin bulunması da zorunlu değildir. Gündemin 9. Maddesi, ... ada ... nolu parsel üzerinde bulunan ... sarayının kiralanmasına, gündemin 10.
 
 ## İstanbul BAM 45. HD 2021/734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671733200)
 
 Yargıtay 23.Hukuk Dairesi'nin 13.12.2018 tarih ve 2016 /6131 esas 2016/5820 karar ilamında, genel kurulun toplantı ve karar yeter sayısına ilişkin hükümleri emredici nitelikte olup bu hükümlere aykırılık teşkil eden genel kurul kararlarının yok hükmünde olduğu, bu kararının baştan bir hüküm ifade etmeyeceği ve bunun yok hükmünde olduğunun tespiti için açılacak davalarda genel kurulda muhalefette bulunmuş olma şartı aranmayacağı gibi bir aylık hak düşürücü süre içinde açılmış olmaları da dinlenmeleri yönünden zorunlu bir unsur olmadığı belirtilmiştir.
 Davaya konu uyuşmazlıkta, ana sözleşmeyi uygun yapılmadığı belirtilen 03.04.2016 tarihli genel kurul toplantısının iptaline, mahkemece genel kurul toplantısının iptaline karar verilmediği takdirde ise; genel kurul toplantısında yapılan başkanlık divanı seçiminin sonra sözleşmenin 39. maddesi gereği kaç oyla seçildiğinin belirtilmemesi nedeniyle iptali, yönetim kurulu asil ve yedek üyeliği ve denetim kurulu asil ve yedek üyeliği seçimlerinin, seçildiği bildirilen adayların bu sözleşme 33. maddesinde belirtilen seçilmeyi için gerekli olan 781 oyu alamadığından iptali, kooperatifin yetkisi olmadığı iddia olunan yönetim kurulunun kooperatifi bağlayıcı ve borç altına sokan karar ve işlemleri ile kooperatifin zarara uğratılmaması için kooperatifi ve üyelerini bağlayıcı ve borç altında sokan kararlar almaması ve işlemler yapmaması yönünde tedbir kararı verilmesinin talep edilmektedir.
@@ -57,10 +63,14 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 45. HD 2021/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652940700)
+
 Taraf vekillerinin rapora karşı itirazlarının değerlendirilmesi için alınan 27/09/2017 tarihli ek bilirkişi raporunda; kök rapordaki tespitlerin geçerli olduğu, davalının kooperatif üyesi olmadığının tespit edilecek olması halinde ancak kooperatif hizmetlerinden yararlanıp yararlanmadığı veya ne miktarda yararlandığı hususunda bilirkişi kurulunca bir araştırmanın yapılabileceği belirtilmiştir.Somut olayda takip konusu alacak, davacı kooperatifin 16/09/2014 tarihinde yapılan 2013 hesap yılı genel kurulunda alınan ve üyelerden tahsiline karar verilen yönetim giderlerine iştirak ve aidat bedellerine ilişkindir. Davalının kooperatife ortak olduğu, genel kurul toplantısına katıldığı, alınan kararların iptal edildiğine dair bir kayıt bulunmadığı sabittir. Genel kurulda alınan kararlar tüm ortaklar yönünden bağlayıcı olduğundan, alınan karar gereğince aidat ve giderlerin davalıdan tahsili gerekmektedir. 2008 yılında kabul edilen site yönetim planına göre ilk bağımsız malikler toplantısına kadar bağımsız bölüm malikleri kurulu için öngörülmüş olan tüm hak ve ödevler ile yetkilerin ... genel kurulu tarafından, site yönetim kurulu için öngörülmüş tüm hak ve ödevler ile yetkilerin ...
 Kooperatifi yönetim kurulu tarafından kullanılacağı, ... Kooperatifi tasfiye olunca veya anasözleşmede nevi değişikliği yapılınca, bu madde hükmünün kendiliğinden ortadan kalkacağı düzenlenmiş olup, davacı kooperatifin tapu kütüğünde tescil edilen site yönetim planı çerçevesinde halen yetkili olduğu belirlendiğinden, davalının iş yerinin bulunduğu blokta ayrı bir yönetimin olduğu savunması yerinde değildir. 16/09/2014 tarihinde yapılan 2013 hesap yılı genel kurulunda alınan karar gereğince davalının 4.923,00 TL asıl alacak 189,61 TL işlemiş faiz borcunun bulunduğu yönündeki bilirkişi raporu hükme elverişli olduğundan, davanın kısmen kabulü ve kabul edilen miktar yönünden alacak likit olduğu için icra inkar tazminatına hükmedilmesi ile reddedilen miktar yönünden ise kötüniyet tazminat şartları oluşmadığından kötüniyet tazminatı talebinin reddine ilişkin ilk derece mahkemesi kararı yerindedir.
 
 ## İstanbul BAM 45. HD 2021/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631714700)
 
 Dava, davalı kooperatif genel kurulunda alınan kararların iptali istemine ilişkindir.
 
@@ -75,6 +85,8 @@ aykırı bir yön bulunmamaktadır. Somut olayda; iptali talep edilen gündem ma
 
 ## İstanbul BAM 17. HD 2020/1751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595201400)
+
 Dava, kooperatif üyesi olunduğunun tespiti ile kooperatife ödenen bedellerin tahsili istemine ilişkindir.
 
 …
@@ -83,6 +95,8 @@ Dava, kooperatif üyesi olunduğunun tespiti ile kooperatife ödenen bedellerin 
 10.07.2006 tarihinde 125 nolu karar gereğince kooperatif üyeliğinden ana sözleşmeye aykırı şekilde çıkarıldığının görüldüğü, yapılan işlemin kurucu unsurlarından olan ihtarnamenin belirlenen süreden önce çekilmesinin işlemin geçersizliğine neden olacağı, ancak dosyadan kooperatife ait evlerin üyelere dağıtım yapıldığının anlaşıldığı, bu sebeple davacıların taleplerine uygun olarak ödedikleri bedelin eskalasyon değerinin belirlenmesi gerektiği, davacıların makbuz asıllarını mahkemeye ibraz etmesi durumunda davacıların ödedikleri bedelin eskalasyon değeri üzerinden talep doğrultusunda ödenmesi gerektiği kanaatine varıldığı belirtilmiştir.
 
 ## İstanbul BAM 45. HD 2020/44 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601436600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, birleşen 2 Asliye Ticaret Mahkemesinin 2010/513 esas sayılı dosyanın davacılarından ... ve ... davadan feragat ettiğinden bu davacılar yönünden feragat nedeniyle davanın reddine, asıl ve birleşen davalardaki diğer davacılar yönünden davanın kısmen kabulü ile davalı kooperatifin 27/06/2010 tarihli genel kurulunda alınan 4, 9 ve 11. maddesi kapsamındaki kararların kanuna, ana sözleşmeye ve iyi niyet kurallarına aykırı olduğu kanaatine varılarak iptaline diğer kararların iptali gereken bir hususun bulunmadığından talebin reddine karar verilmiştir.
 
@@ -104,6 +118,8 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Dosya kapsamı ve delil 
 
 ## İstanbul BAM 45. HD 2020/9 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599616700)
+
 Mahkemece; Genel kurulda alınan kararlardan 4.maddede faaliyet raporunun okunup kabul edildiği, 5.maddede denetim kurulunun raporunun okunduğu, 7.maddede yönetim kurulu üyelerinin ibrasına karar verildiği, 6.maddede bilanço ve gelir gider hesabının okunup kabul edildiği, 8.maddede denetim kurulu üyelerinin ibra edildiği, kooperatif uzmanı bilirkişinin genel değerlendirmeleri ve özellikle mali yönden rapor sunan mali müşavir bilirkişinin raporunda belirttiği gibi davalı kooperatifin 30/01/2011 tarihinde yapılan genel kurulunda yönetim kurulunca sunulan 2010 takvim yılına ait bilançosunda aktif ve pasif durumunun gösterildiği, incelenen resmi defterlerin davalı lehine delil niteliğinde bulunduğu, ...
 
 …
@@ -114,6 +130,8 @@ Genel kurul, kooperatifin en yetkili organı, en üst karar mercii olup aldığ�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE,2-6100 sayılı HMK'nın 353/1.b.2 maddesi gereğince İstanbul 2. Asliye Ticaret Mahkemesinin 2015/167 Esas, 2017/528 Karar sayılı 20/04/2017 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2019/223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473567800)
 
 Davalı ... vekili, davacı kooperatifin, müteahhit ... tarafından kurulduğunu, tüm üyelerin bu kişi tarafından ikna edilerek üye yapıldığını, 2008 yılına kadar hiçbir genel kurulda söz almayan, hiçbir faaliyetten şikayetçi olmayan , tüm genel kurullarda, yönetim ve denetim kurulunu ibra eden üyelerin, müteahhit ortadan kaybolduktan sonra ortaya çıkarak kooperatif yönetimini değiştirmeleri ve olan biten hiçbir şeyden haberleri yokmuş havasında zararlarını, kendilerinden hiçbir farkı olmayan müvekkilinden talep etmelerinin dürüstlük kuralı ile bağdaşmadığının ortada olduğunu, müvekkilinin mağdur olan diğer üyeler gibi aidatlarını ödediğini, müteahhite avans biçiminde yapılan ödemelerin baştan itibaren tüm üyeler tarafından benimsendiğini, genel kurulda alınan ibra kararının kooperatifi bağlayıcı nitelikte olduğunu savunarak davanın reddine karar verilmesini istemiştir.Davalılar ...,...) vekilleri, müvekkili ...n 30.06.2007 tarihli genel kurulda denetçi seçildiğini, 10 ay bu görevde kaldığını, 1 aylık süre içinde dava açılmadığını, KK 98. maddesi anlamında kusursuz olduğunu, müvekkili ..
 
@@ -131,6 +149,8 @@ Kooperatif organlarından denetçiler, 1163 sayılı Kooperatifler Kanunun 65 vd
 Çünkü, davalılar, davacı kooperatife karşı 1163 sayılı Kooperatifler Kanununa göre sorumlu olmasına yani sorumlulukları kanundan kaynaklanmasına rağmen, dava dışı müteahhit ile olan ilişkilerinde sözleşme hükümleri söz konusudur. Sözleşmeye riayet etmeyerek bundan dolayı kooperatifin bir zararına neden olmaları halinde ise ,bu kez davalı yöneticilerin buna dair iddialarla da karşılaşabilmeleri söz konusu olacaktır. Her ne kadar ilk derece mahkeme gerekçesinde ayrıca ve ilaveten, davalıların ibra edildikleri, davacının dava dışı müteahhite karşı dava açıp tahsil etmesi vb gerekçelere de yer verilmiş ve bu gerekçeler somut olayda uygulama yeri bulmasa da sonuca etkili görülmemiştir. Çünkü, yukarıda ifade edildiği üzere, davalıların sorumluluğu kanundan, dava dışı müteahhit firmanın davacı kooperatife karşı sorumluluğu ise sözleşmeden kaynaklanmaktadır.
 
 ## İstanbul BAM 17. HD 2018/1520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438360800)
 
 Davacı vekili dava dilekçesinde özetle; davalı Kooperatifin Eyüp ... Noterliği'nin ... yevmiye ve 25/08/2015 tarihli ihtarnamesiyle, kooperatif yönetim kurulunun 02/07/2015 tarih ve 739 sayılı kararı gereğince kooperatife borcunun bulunduğu gerekçesiyle kooperatif ortaklığından çıkarıldığının ihtar edildiğini, kooperatifin 14/06/2015 tarihli genel kurul toplantısının toplanma ve karar nisabının gerçeği yansıtmadığını, genel kurul çağrısının usulsüz olduğunu, genel kurul toplantısının ve alınan kararların yok hükmün de olduğunu, kooperatifin çıkarma kararının usul hükümlerine aykırı olduğunu, kooperatife üye kaydının yapılmadığını, buna rağmen çıkarma kararı verildiğini, 14/06/2015 tarihli genel kurulda alınan kararların iptali için İstanbul 14.
 
@@ -151,6 +171,8 @@ Kooperatif üyeleri hakkında ihraç kararı verilebilmesi için, Kooperatifler 
 İstanbul 16. Asliye Ticaret Mahkemesinin 2015/900 Esas, 2017/170 Karar sayılı 14/03/2017 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395209600)
 
 Davacı ... vekili 05/09/2007 tarihli dava dilekçesinde; müvekkilinin davalılardan .. Şti ile yaptığı anlaşma sonucunda...
 

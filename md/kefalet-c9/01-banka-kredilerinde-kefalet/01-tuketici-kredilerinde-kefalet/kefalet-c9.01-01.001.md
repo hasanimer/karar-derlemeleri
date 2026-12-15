@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/8983 E., 2023/8084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054128700)
+
 1 adet kredide sözleşmeye istinaden muacceliyet uyarısında bulunulurken verilen sürenin 1 aydan az olduğu, 7 adet kredide sözleşmeye istinaden kredi borcunun ödenmemesi sebebiyle hem borçlu tüketici hem de kefili hakkında aynı gün icra takibinin başlatıldığı, örnekleme yoluyla seçilen 750 adet tüketici kredisi sözleşmesi ve eklerinin incelenmesi neticesinde, 01/04/2011-31/03/2014 tarihleri arasında tüketicilerle akdedilen toplam 4.132.542 adet tüketici kredisi sözleşmesinde yer verilen yıllık maliyet oranlarının söz konusu kredilerin gerçek yıllık maliyetlerini yansıtmadığı, 01/04/2011-31/03/2014 tarihleri arasında gerçekleşen erken ödeme işlemlerinin incelenmesi neticesinde, 275.794 adet erken ödeme işleminde eksik faiz indirimi yapıldığı ayrıca tespit edilen bu hususların Bankanın tüketicilerle akdedilen tüketici sözleşmelerinde yer alan 'geri ödeme' ve 'erken ödeme' başlıklı sözleşme hükümlerinin aleyhine değiştirilmesi anlamına geldiği, 01/04/2011-31/03/2014 tarihleri arasında 2.473.431 adet tüketici kredisine ilişkin olarak gerçekleşen erken kapama işlemlerinin incelenmesi neticesinde, 2.169.126 adet kredinin erken kapama işleminde valör ve gerçek taksit tarihi uygulaması
 nedeni ile tüketiciden fazla faiz tahsil edildiği, 01/04/2011-31/03/2014 tarihleri arasında gerçekleşen geç ödeme işlemleri incelendiğinde, 405.969 adet temerrüt işlemine ilişkin, temerrüt başlangıç tarihi olarak ödeme planında yer alan taksit vade tarihinin baz alınmadığı, ödeme planında yer verilmeyen ancak sistemde tutulan ve gerçek taksit tarihi olarak adlandırılan tarihin baz alındığı, bu nedenle geç ödenen gün sayısının olması gerekenden fazla hesaplandığı, ancak gün farkı yanlış hesaplanan 405.969 adet geç ödeme işleminin 121.764 adedinde, geç ödenen gün sayısı hesaplamasında banka tarafından gerçek taksit tarihi olarak isimlendirilen tarih baz alınsa dahi tüketicilerden tahsil edilebilecek gecikme faiz tutarının değişmediği, dolayısı ile tüketici aleyhine bir durumun oluşmadığı, kalan 284.205 adet geç ödeme işlemine ilişkin olarak tüketicilerden olması gerekenden fazla temerrüt faizi tahsil edildiği, 16/04/2011-16/04/2014 tarihleri arasında şahsi teminat alınarak akdedilen ve icra takibi başlatılan 5.062 adet bireysel finansman kredisine ilişkin olarak yapılan inceleme neticesinde;
 
@@ -29,6 +31,8 @@ nedeni ile tüketiciden fazla faiz tahsil edildiği, 01/04/2011-31/03/2014 tarih
 Davanın reddine ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Yargıtay HGK 2019/658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520447400)
 
 Davalı vekili, davacının müvekkiline yapmış olduğu bir ödemenin olmadığını, ayrıca davacının müvekkili tarafından çekilen bir krediye kefil olmasının da söz konusu olmadığını savunarak davanın reddini ve davacı aleyhine kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -49,6 +53,8 @@ Kötü niyet kavramının, somut olayın özelliklerine göre belirlenmesi gerek
 
 ## Yargıtay HGK 2015/2347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328986000)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece yapılan yargılama sonunda; davalı kooperatifin bireysel kredi sözleşmesinde kefaleti için Genel Kurul tarafından borçlanma iradesinin bulunmaması sebebiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -62,6 +68,8 @@ Anılan mevzuat çerçevesinde somut olay ele alındığında; davacı banka tar
 S O N U Ç : Yukarıda belirtilen nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında belirtilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2011/438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77085000)
 
 Davalı, galerici olduğunu bankanın talebi üzerine taksitle kendisinden araç satın alanları davacı bankadan kredi almaya yönlendirdiğini, sattığı her araca kefil olmasının hayatın olağan akışına uymadığını, davacı bankanın kendisini hile ile kefil yaptığını, ipotekler koyduğunu savunarak davanın reddini dilemiştir.
 
@@ -85,6 +93,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2008/147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16821000)
+
 Mahkemece, davalılar Nurettin ve Yeşim'in icra takibine süresinde itiraz etmediklerinden bu davalılar hakkındaki davanın reddine, diğer davalı kefil yönünden kısmen kabulüne karar verilmiş; hüküm, davalılar Yeşim ve Çetin tarafından temyiz edilmiştir.
 
 …
@@ -102,6 +112,8 @@ Yukarıda değinildiği üzere, takibe konu borcun dayanağını teşkil eden kr
 
 ## Yargıtay 3. HD 2025/2615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157207900)
+
 Davacı vekili; müvekkilinin, çocuğu ...'ın davalı bankadan kullandığı konut ve tüketici kredilerine kefil olduğunu, borçlunun her iki krediyi ödemekte temerrüde düştüğünü, davalının kredilerin asıl borçlusu aleyhine Söke 2. İcra Müdürlüğünün 2011/2962 Esas sayılı dosyası ile 21.09.2011 tarihinde ipoteğin paraya çevrilmesi yoluyla takip başlattığını ve aynı tarihte aynı takip miktarı ile kefil olan müvekkili hakkında da Söke 2.
 
 …
@@ -117,6 +129,8 @@ Sözleşme ve takip tarihinde yürürlükte bulunan 4077 sayılı Tüketicinin K
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042686100)
 
 Davalı vekili asıl davaya cevap dilekçesinde, müvekkili ile davacı arasında tüketici hukukuna ilişkin bir ilişki olmadığını, davacının borçlu olduğu bononun, dava dışı... tarafından müvekkili bankaya ciro edilerek verildiğini, ...'in müvekkili bankaya işbu yazı tarihi itibarı ile kredi kartından dolayı muaccel 26.643,74 TL asaleten, davacının kefaleti ile ... ve ...'e kullandırılan kredilerden dolayı kefaleten işbu yazı tarihi itibarı ile 87.973,97 TL borcunun olduğunu, takip konusu senedin...'in banka nezdindeki borçlarına mahsup edilmek üzere alındığını, herhangi bir kredi sözleşmesinin teminatı olarak alınmadığını savunarak davanın reddine ve lehlerine kötü niyet tazminatına karar verilmesini istemiştir.
 
@@ -136,6 +150,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884902200)
+
 Davacı vekili dava dilekçesinde; davalılar ile 27.03.2007 tarihinde 100.000,00TL bedelli konut kredisi sözleşmesinin yılık %17.40 cari faiz oranına göre imzalandığını, kredinin kullandırıldığını, davalıların taksitleri ödememesi üzerine 28.04.2010 ve 06.05.2010 tarihli kat ihtarının gönderildiğini, kredi taksitlerinin ödenmemesi üzerine alacağın teminatını oluşturan bağımsız bölümün satış işlemleri amacıyla Kartal 5. İcra Müdürlüğünün 2010/5048 E sayılı dosyası ile ipoteğin paraya çevrilmesi yoluyla takip başlatıldığını, ayrıca tahsilde tekerrür olamamak üzere Kartal 6. İcra Müdürlüğü’nün 2010/5021 E. sayılı dosyası ilamsız icra takibi başlatıldığını, borçlular tarafından haksız olarak itiraz edildiğini ileri sürerek; 2010/5021 E. sayılı dosyasına yapılan itirazın iptaline ve takibin devamına, %40 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -154,6 +170,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2022/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740877700)
+
 Davacı; İş Bankası Alaşehir Şubesinden dava dışı üçüncü kişi tarafından çekilen 15/12/2018 tarihli taşıt kredisi ve rehin sözleşmesine kefil olduğunu, kefalet limitinin 46.000 TL olduğunu, 20/11/2009 tarihinde tebliğ edilen hesap kat ihtarı ile anapara ve ferileri toplamı 42.740 TL’yi ödemesi gerektiğinin bildirildiğini, daha sonra ise aleyhine başlatılan icra takibiyle %1389,92 oranında faizi ile 750.000 TL alacak talep edildiğini, söz konusu alacak rehinle temin edildiğinden önce rehnin paraya çevrilmesi yoluna gidilmesi gerektiğini, ayrıca asıl borçluya başvurulmaksızın doğrudan aleyhine takip başlatılmasının dürüstlük kuralına aykırı olduğunu, bankanın hesaplamayı da hatalı yaptığını ve faize faiz işletilmesinin hukuka aykırı olduğunu iddia ederek; aleyhine başlatılan takip dolayısıyla borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı banka; dava dışı ... ... ile imzalanan kredi sözleşmeleri gereğince müşteriye kredinin tahsis edildiğini ancak kredi müşterisinin tahsis edilen krediyi geri ödemediğini, davacı borçlunun da gönderilen ihtarnameye rağmen ödeme yapmadığını, dava konusu alacağın temlik edildiğini savunarak, davanın reddini istemiştir.
@@ -168,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz itirazlarının red
 
 ## Yargıtay 3. HD 2021/13317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729260700)
+
 Davacı; dava dışı ...'ın davalı bankadan kullandığı konut kredi sözleşmesine kefil olduğunu, davalı bankanın ipoteğin paraya çevrilmesi yolu ile asıl borçlu hakkında da icra takibi yaptığını, konutun satışından para tahsil ettiğini, geriye kalan tutar için rehin açığı belgesi aldığını, aynı zamanda da kendisinin maaşından kesintiler yaptığını, böylelikle borcun kapanmasına rağmen bankanın tahsil ettiği tutarları mahsup etmeyip takibe devam ettiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, takip çıkış miktarı üzerinden şimdilik 20.000 TL borçlu olmadığının tespiti ile davalının %40'dan aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesini talep etmiş, 22.04.2013 tarihinde ıslahla dava değerini 74.877,33 TL'ye çıkarmıştır.
 
 …
@@ -177,6 +197,8 @@ Buna göre mahkemece; uyulan bozma kararı gereğince menfi tespit istemli işbu
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/7538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563246700)
 
 Davacı vekili, müvekkili bankanın ...
 
@@ -196,6 +218,8 @@ SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenle, davacının sair temyiz 
 
 ## Yargıtay 8. HD 2019/5043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646785900)
+
 Davalı/karşı davacı ... vekili, davanın reddini savunmuş, karşı dava dilekçesiyle, taraflar adına 1/2 şer hisseli olarak kayıtlı taşınmazın edinilmesine davalı-karşı davacı tarafından yapılan masraflar ve davalı adına edinilen araç nedeniyle 9.000,00 TL alacağın davacı-karşı davalıdan tahsilini talep ve dava etmiştir.
 
 Mahkemece, asıl ve karşı davanın kısmen kabulü kısmen reddine karar verilmiştir. Hüküm, davacı-karşı davalı vekili ve davalı-karşı davacı vekili tarafından temyiz edilmiştir.
@@ -209,6 +233,8 @@ Tüm dosya kapsamı birlikte incelendiğinde; davacının kefil olduğu davalın
 SONUÇ: Asıl davanın yukarıda 2. bentte gösterilen sebeplerle 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA; karşı davanın yukarıda 1. bentte gösterilen sebeplerle ONANMASINA …
 
 ## Yargıtay 13. HD 2019/4479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511363400)
 
 Davacı, davalının kullandığı tüketici kredisine kefil olduğunu, davalı asıl borçlunun krediyi ödememesi nedeni ile bankadan gelen ihtar üzerine 3942,00 TL ödemek zorunda kaldığını, kefaleten ödediği bu miktarın davacıdan rücuen tahsili için yaptığı takibe ise davalı yanca haksız itiraz edildiğini ileri sürerek takibe vaki itirazın iptaline karar verilmesini istemiştir.
 
@@ -226,6 +252,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kara
 
 ## Yargıtay 13. HD 2019/1610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499908200)
+
 Davacı banka, davalının dava dışı asıl kredi borçlusunun kullanmış olduğu tüketici kredisine müşterek borçlu ve müteselsil kefil olduğunu, asıl borçlunun kredi borcunu ödememesi nedeniyle hakkında icra takibi başlatıldığını, borca itiraz üzerine icra takibinin durduğunu, bu nedenle itirazın iptaline, takibin devamına ve davalının % 20 icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -242,6 +270,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA �
 
 ## Yargıtay 13. HD 2018/11720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480245100)
+
 Davacı, dava dışı kişinin kullandığı konut kredisine kefil olduğunu, bankaca aynı ... için asıl borçluya ait taşınmazın da ipotek edildiğini, borca şahsen kefil olmasının nedeninin bu ipotek olduğunu çünkü ödenememe halinde taşınmazın bedelinden borcun karşılanabilecek olduğunu ancak bankaca doğru taşınmaza kıymet takdiri yapılmasına rağmen ipoteğin başka taşınmaz üzerinden tesis edildiğini, ipotek tesis edilen taşınmazın değerinin ipotek edilmesi planlanan taşınmaza göre çok düşük olup satış kabiliyetinin bulunmadığını, bu nedenle bankanın borcun ödenmemesi üzerine aleyhine icra yolu ile takip başlattığını, yapılan hata nedeniyle iradesinin fesada uğradığını ileri sürerek kefilliğinin geçersiz sayılmasına, aleyhine yürütülen takip nedeniyle 45.625,00 TL borçlu olmadığının tespiti ile tedbiren icranın durdurulmasına karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -257,6 +287,8 @@ Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/8176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/442494500)
 
 Davacı, kefil olduğu ... ile birlikte Denizbank’tan ihtiyaç kredisi aldığını ve kredi sözleşmesi imzalandığını, dosyada borçlu olmayıp borçluya kefil durumunda olduğunu, 07.04.2008 tarihinde kullanılan 15.000,00 TL kredi için borçlunun 17.11.2008 tarihine kadar kısmi ödemelerde bulunduğunu ve 9.947,18 TL borcunun kaldığını, yine ... 1. İcra Müdürlüğünün 2009/11387 esas sayılı dosyasına hacizli vasıta teslim edildiğini ve vasıtanın satılarak 8.500,00 TL olarak paraya çevrildiğini, bu durumda bakiye kefalet borcun 1.447,00 TL olduğunu, ancak davalı bankanın ...
 

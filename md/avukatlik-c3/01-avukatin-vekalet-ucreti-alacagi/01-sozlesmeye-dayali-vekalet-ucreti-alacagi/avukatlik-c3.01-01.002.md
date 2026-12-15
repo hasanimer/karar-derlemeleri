@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2017/680 E., 2018/2 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394836200)
+
 Davacı tarafından; Avukatlık Kanununa göre haklı çıkan tarafın avukatına ait olan vekalet ücretinin gelir vergisi açısından serbest meslek kazancı olmasına rağmen hem verilen bir hizmetin karşılığı olmaması hem de hizmet verilen kişiden tahsil edilmemesi sebebiyle katma değer vergisinin konusuna girmediği, mesleki faaliyetin yürütülmesi ve karşı vekalet ücretinin hesaplanması bakımından serbest avukatlar ile ücretli veya kamuda çalışan avukatlar arasında bir ayrım bulunmadığı, gerçekte ödemeyi yapmayan davayı kazanan taraf adına serbest meslek makbuzu düzenlenmesinin bir takım hukuki sorunlara yol açacağı, katma değer vergisini kimin ödeyeceğinin belli olmadığı, avukatların tahsil etmedikleri vergiyi ödemek zorunda kalacakları, müdahil tarafından; Anayasaya aykırılık iddiasını dahi tartışmayan kararın eksik inceleme ve hatalı değerlendirmeye dayandığı, dava konusu düzenlemenin, serbest meslek makbuzunun borçlu adına düzenlenmesini öngören 375 sayılı Vergi Usul Kanunu Genel Tebliği ile çeliştiği ileri sürülerek Daire kararının bozulması istenmiştir.
 
 …
@@ -54,6 +56,8 @@ Davalı vekilinin temyiz itirazlarının kabulüyle direnme kararının birinci 
 
 ## Yargıtay HGK 2022/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792529800)
+
 Davacı dava dilekçesinde; ...Kozmetik ve Dış Ticaret Ltd.
 
 …
@@ -70,6 +74,8 @@ Davalı vekilinin katılma yoluyla temyiz itirazının 28 ilâ 38. paragraflarda
 
 ## Yargıtay HGK 2022/3 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747772300)
+
 Davacı vekili; avukat olan müvekkilinin davalının vekili olarak bir kısım dava ve işleri takip ettiğini, görevini gereği gibi ifa etmesine rağmen 25.10.2010 tarihinde haksız şekilde azledildiğini, haksız azil nedeniyle 1136 sayılı Avukatlık Kanunu’nun 163 ve 164. maddeleri çerçevesinde hak edilen (takip edilen işlerin değeri üzerinden %20 oranıyla hesaplanan) vekâlet ücretinin ödenmesi için davalıya gönderilen ihtardan sonuç alamadıklarını, kendilerini oyalayan davalı hakkında zamanaşımının dolmasına birkaç ay kala muaccel 7.949.333,34TL ücret alacağı ve fer’îlerinden (fazlaya ilişkin hakları saklı tutarak) 4.000.000TL'lik kısım için Gaziantep 13.
 
 …
@@ -81,6 +87,8 @@ Mahkemece bozmaya uyularak yapılan yargılama sonunda 09.02.2017 tarihli, 2016/
 Tüm bu açıklamalar ışığında somut olay irdelendiğinde; yukarıda da belirtildiği üzere belirsiz alacak davasının varlığından söz edebilmek için aranan ilk şart alacağın belirsizliği ya da Kanun’un lafzından hareketle oluşturulacak bir anlatımla, alacak miktarının belirlenebilmesinin davanın açıldığı tarihte alacaklıdan (davacıdan) beklenememesi veya imkânsız olması şartı objektif ölçütlere göre belirlenmesidir. Tıpkı maddî veya manevî tazminat davalarında zararı ve kusuru takdir ederken hâkimin adalet ve hakkaniyet duygularıyla hareket edeceği hâllerde davanın açılması anında bir belirsizlikten söz edileceği gibi, eldeki davada da davacı avukatın hak ettiği vekâlet ücreti ancak mahkemenin takdir ve belirlemesiyle ortaya çıkacaktır. Zira Avukatlık Kanunu’nun 164. maddesinin 4. fıkrası “Avukatlık ücretinin kararlaştırılmamış olduğu veya taraflar arasında yazılı ücret sözleşmesinin bulunmadığı yahut ücret sözleşmesinin belirgin olmadığı veya tartışmalı olduğu veya ücret sözleşmesinin ücrete ilişkin hükmünün geçersiz sayıldığı hallerde” şeklinde açıklanan koşul ile alacağın belirsiz olması durumuna işaret etmektedir.
 
 ## Yargıtay HGK 2021/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685787600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı aleyhine Beykoz 1. Asliye Hukuk Mahkemesinde açılan tapu iptali ve tescil davasını davalının vekili olarak mesleki bilgi ve birikimi ile gerekli özeni göstererek takip ettiğini, 24.07.2008 tarihinde 2003/377 E., 2008/259 K. numarası ile davalı lehine sonuçlanan davada kararın 14.07.2010 tarihinde kesinleştiğini, karar kesinleştiği hâlde davalının bu davaya ilişkin vekâlet ücretini ödemediğini, müvekkilinin davalıya duyduğu güven nedeniyle yazılı vekâlet sözleşmesi imzalamadığını belirterek fazlaya dair hakları saklı kalmak kaydıyla akdi vekâlet ücreti alacağından şimdilik 50.000TL'nin 14.07.2011 tarihinden işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -95,6 +103,8 @@ Tarafların avukatlık ücretini serbestçe belirleyebilmesinde "tavan sınır�
 Açıklanan yasal düzenleme ve tespitler doğrultusunda somut olay değerlendirildiğinde; Avukatlık Kanunu’nun 164/4. maddesindeki yüzde on ile yüzde yirmi oranlarının belirleneceği ‘‘müddeabihin’’ davada harcı yatırılan değer, başka bir ifade ile harçlandırılmış olan dava değeri olarak kabulü gerekir. Her ne kadar sözü edilen hükümde ‘‘ilamın kesinleştiği tarihteki müddeabihin değeri’’nden bahsedilmekte ise de; bu ifadenin ‘‘müddeabihin değeri’’ olarak yorumlanması ve kabul edilmesi gerektiği Yargıtay’ın yerleşik uygulama ve içtihatlarıyla benimsenmiştir. Nasıl ki yargılama giderlerinden olan ve davada haksız çıkan taraf aleyhine hükmedilen ‘‘karşı taraf vekâlet ücreti,’’ Avukatlık Asgari Ücret Tarifesine göre harcın yatırıldığı değer üzerinden belirlenmekte ise, Avukatlık Kanunu’nun 164/4. maddesinde düzenlenen yüzde on ile yüzde yirmi arasında takdir edilecek akdi vekâlet ücretinin de, davanın müddeabihi, başka bir anlatımla davada harcın yatırıldığı değer üzerinden saptanması gereklidir.
 
 ## Yargıtay HGK 2017/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294662300)
 
 Davacı 15.01.2013 tarihli dava dilekçesinde 1964 tarihinden beri avukatlık yaptığını Belde-Pet:3 adı ile Samsun'da 25 yıl süreyle akaryakıt istasyonu kurup çalıştırmış olan müvekkillerinin her türlü idari, hukuki, adli ve icrai işlerini bu süre boyunca devamlı takip ettiğini, yirmiye yakın davalarını ilmi müktesebatıyla takip edip kazandığı halde tamamen kötü niyetle müvekkillerinin vekaletten haksız azlettiklerini, açmış olduğu avukatlık ücret alacağının tazmini davasında; mahalli mahkemenin haksız azli gerekçe göstermeden haklı saymak suretiyle haketmiş olduğu gerçek avukatlık ücretini bilirkişi raporuna rağmen kabul etmemesi, sebebiyle uğradığı maddi ve manevi zararını talep ettiğini; bu bağlamda Samsun 1.Asliye Hukuk Mahkemesinin (bundan sonra “mahkeme” olarak anılacaktır.) 2007/209 esasına kayıtlı dava ile haksız azil nedeniyle avukatlık ücretini tahsil edebilmek için dava ettiğini, her birisi resmi kayıtlara geçmiş olan belgelerini yaptığı hukuki hizmetlerle ilgili delillerini sunduğunu, mahkemenin aslı inkar ve tevil edilemeyecek şekilde muhkem olan azlin haksız olması halinde tarafına ödenmesi gereken avukatlık ücretini ve mahkeme masraflarını avukat bilirkişiye
 incelettirdiğini, bu bilirkişinin 10/4/2008 tarihli Avukatlık Asgari Ücret Tarifesine göre hesap yaparak mahkemeye rapor vereceği yerde, Anayasanın 9. maddesini ihlal ederek mahkemeye hukuki görüşler serdettiğini mahkemenin ise bu anayasal ihlale rıza gösterdiğini bir hakimin tümü ile hukuk alanına inhisar eden bir konuda avukattan görüş almasının hakimlik yetki ve sorumluluğunu tartışılır hale getirdiğini Yargıtay'ın birçok dairesinin bu tür sapmalar halinde verdiği sayısız içtihatlarında da hakimin hukuk alanına giren hususlarda bilirkişi raporu alarak hüküm kurması yolundaki kararlarını temelden bozduğunu, bunun için yetkisini kötüye kullanan bilirkişi hakkında savcılığa suç duyurusunda bulunduğunu, mahkemeye de avukat bilirkişiden rapor alınamayacağını beyan ettiğini, buna rağmen mahkeme borçlu çıkararak 17/3/2009 tarih 2007/209 esas ve 2009/106 sayılı kararı verdiğini, içtihatlara temelden aykırı olan bu kararı temyiz ettiğini Yargıtay 13.
@@ -126,11 +136,15 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile Yargıtay 13. Hukuk D
 
 ## Yargıtay HGK 2007/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16003100)
+
 Diğer yandan, 4667 sayılı Yasa m.77 hükmü ile değişik 1136 sayılı Avukatlık Yasası'nın 164/son maddesindeki düzenlemede; dava sonunda, karar ile tarifeye dayalı olarak karşı tarafa yüklenecek vekalet ücretinin avukata ait olacağı belirtildiği gibi; bu hükme koşut bir düzenleme de Avukatlık Asgari Ücret Tarifesi'nde "yargı yerlerince avukata ait olmak üzere karşı tarafa yükletilecek vekalet ücreti" biçiminde yer almıştır.
 
 Yukarıda açıklandığı üzere gerek Avukatlık Yasası ve gerekse de yasaya dayalı olarak hazırlanan Avukatlık Asgari Ücret Tarifesi'nde yer alan düzenlemeler; Hukuk Usulü Muhakemeleri Kanunu'nun, davanın taraflarına ve hükmün kimlere yönelik olarak kurulacağına ilişkin hükümlerini kaldırıcı veya değiştirici nitelikte değildir. Aksine, hükmün ve ayrıntısı niteliğindeki yargılama giderlerinin -ve bu bağlamda vekalet ücretinin- davanın tarafları hakkında kurulması gerekir. Avukatlık Yasası'ndaki, "vekalet ücreti avukata aittir" biçimindeki düzenleme hükmü kuran mahkemeye değil, vekil ile vekil edene yönelik bir kuraldır. Bu yorum ve varılan sonuç aynı maddedeki "bu ücret, iş sahibinin borcu nedeniyle takas ve mahsup edilemez, haczedilemez" biçimindeki düzenleme ile de doğrulanmaktadır.
 
 ## Yargıtay 3. HD 2025/5093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185137400)
 
 Davacı vekili; taraflar arasında 07.09.2020 tarihinde avukatlık ücret sözleşmesi imzalandığını, ücret sözleşmesinin 1. maddesinde, avukatlık ücretinin hangi koşullarda, ne zaman muaccel olacağı ve bedellerinin açıkça yer aldığını, aynı tarihte müvekkiline yüklenen avukatlık görevlerini içerir talimatnamenin davalılar tarafından imzalandığını, talimatname doğrultusunda; müvekkilinin suç duyurusunda bulunduğunu, İzmir 11.
 
@@ -145,6 +159,8 @@ Davacı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz itirazların
 …
 
 ## Yargıtay 3. HD 2025/3243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158141200)
 
 Davacı vekili; müvekkilinin davalı ...’ın vekili olarak Kadastro Mahkemesinde görülen dava dosyasını takip ettiğini, taraflar arasındaki 01.07.2003 tarihli avukatlık ücret sözleşmesine göre bu dosya için 500.000 USD vekâlet ücretinin 10.12.2006 tarihinde ödeneceğinin kararlaştırıldığını, müvekkilinin on yıl boyunca davayı kesintisiz olarak takip ederek lehe sonuçlandırdığını ve kararın kesinleşerek infaz edildiğini, buna rağmen vekâlet ücretinin ödenmediğini, ücret alacağının tahsili için başlatılan icra takibinde davalının hem imzaya hem de borca haksız şekilde itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
@@ -170,6 +186,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2025/595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118737500)
+
 Davacı vekili; davalının müvekkilli ile anlaşarak avukat olan müvekkilini devre dışı bıraktığını, Avukatlık Kanunu'nun 165. maddesi uyarınca avukata karşı yan vekalet ücreti ödenmesinin gerektiğini, müvekkili tarafından haciz yolu ile icra takibinin başlatıldığını, davalının itirazlarında haksız ve kötü niyetli olduğunu belirterek davalı/borçlunun aleyhine açılmış Aliağa İcra Müdürlüğünün 2022/2446 E. sayılı dosyasında şimdilik 12.107,91 TL asıl alacak (karşı yan vekalet ücreti) ve 53,74 TL faiz olmak üzere toplam 12.161,65 TL yönünden itirazın iptali ile takibin devamına, davalı/borçlunun takip konusu alacağın %20' sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -189,6 +207,8 @@ Yargıtay İçtihatları Birleştirme Büyük Genel Kurulunun 05.10.2018 tarihli
 Adalet Bakanlığının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 363/1 hükmüne dayalı kanun yararına temyiz isteminin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 2. HD 2024/8531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116328800)
 
 Davacı kadın vekili dava dilekçesinde;
 1988 yılına kadar davalının sadece Bayraklı'daki daireyi satın alabildiğini, daha sonra müvekkilinin büroda eşinin yanında çalışmaya başladığını, müvekkilinin boş kalan zamanlarda dikiş dikerek büronun günlük giderlerini karşıladığını, zaman içerisinde davalının hem kendi kazancı hem de müvekkilinin katkılarıyla taşınmaz mallar edinmeye başladığını, Turgutreis'te davalıya babasından kalan arsanın üzerine 4 adet daire yaptığını ve bunların kirasını aldığını, Foça'daki dubleks meskenin kooperatif hissesi olarak alındığını, taksitlerinin birlikte ödendiğini, Didim'de arsa alındığını ve üzerine ev yapıldığını, İtokent kooperatif hissesinin müvekkili tarafından satıldığını, davalının bugün elinde bulunduğu taşınmazların tarafların birlikte kazandıkları paralarla edinildiğini, Bayraklı'daki daire, Şirinyer'deki bir daire ile Karabağlar'daki taşınmazları davalının sattığını, müvekkilinin halen oturmakta olduğu İzmir'in Hatay semtindeki dairenin davalının borcundan dolayı icrada müvekkilinin kız kardeşi tarafından satın alındığını, davalının tarafların ayrı yaşadıkları süre içerisinde bazı malları satarken müvekkilinin haberi olmadığını, sattıklarından payını istediğinde '...ben sana

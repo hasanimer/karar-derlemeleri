@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2018/1464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457313400)
+
 Davalı, cevap dilekçesinde, kamulaştırmasız el atma davası için davacı ve davacının babası olan ....ile anlaştığını kazanılan kısım ve faizi üzerinden vekillerine %5 vekalet ücreti ödemeyi kabul ettiğini, dava sonuçlandığında paralarını almaları için kendilerine ihtarname çektiğini, ancak cevap gelmemesi üzerine tevdi mahalli tayini yoluna başvurduğunu, bu ihtara rağmen davacının icra yoluna başvurması üzerine, süresinde davacının hissesine düşen 158,326 TL’yı icra dosyasına yatırmakla birlikte kalan kısım yönünden itirazda bulunduğunu, bunların dışında davacının babası tarafından aynı dava ile ilgili olarak Mersin 5. İcra Müdürlüğünde başlattığı 2010/4777 E.
 
 …
@@ -44,6 +46,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2017/564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332105000)
+
 Davalılar, davacının haklı olarak azledildiğini, sulh sözleşmesi bulunmadığı gibi, davanın ve icra dosyasının da takipsiz bırakılmadığını savunarak, davanın reddini dilemişlerdir.
 
 Mahkemece, 11.4.2011 tarihli bilirkişi raporu hükme esas alınarak, davacının azlinin haklı bir nedene dayanmadığı, Avukatlık Kanununun 174/2. maddesi gereğince avukatlık ücretini hak ettiği, ancak sözleşmenin ücrete ilişkin bölümünün geçersiz bulunduğu, davalıların Avukatlık Kanunu 165. maddesi gereğince davacı alacağından müştereken ve müteselsilen sorumlu oldukları, davacının takdiren % 15 oranında 214.100,80 TL üzerinden ücret talep edebileceği” gerekçesiyle davanın kısmen kabulüne, 214.100,80 TL'nin, 18.11.2009 tarihinden itibaren değişken oranlardaki yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınıp davacıya verilmesine, fazla talebin reddine karar verilmiş, hüküm, taraflarca ayrı ayrı temyiz edilmiştir.
@@ -63,6 +67,8 @@ Davacı vekili davalıların kendisini saf dışı bırakarak sulh olmalarının
 S O N U Ç: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen ilave nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2017/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294662300)
 
 Davacı 15.01.2013 tarihli dava dilekçesinde 1964 tarihinden beri avukatlık yaptığını Belde-Pet:3 adı ile Samsun'da 25 yıl süreyle akaryakıt istasyonu kurup çalıştırmış olan müvekkillerinin her türlü idari, hukuki, adli ve icrai işlerini bu süre boyunca devamlı takip ettiğini, yirmiye yakın davalarını ilmi müktesebatıyla takip edip kazandığı halde tamamen kötü niyetle müvekkillerinin vekaletten haksız azlettiklerini, açmış olduğu avukatlık ücret alacağının tazmini davasında; mahalli mahkemenin haksız azli gerekçe göstermeden haklı saymak suretiyle haketmiş olduğu gerçek avukatlık ücretini bilirkişi raporuna rağmen kabul etmemesi, sebebiyle uğradığı maddi ve manevi zararını talep ettiğini; bu bağlamda Samsun 1.Asliye Hukuk Mahkemesinin (bundan sonra “mahkeme” olarak anılacaktır.) 2007/209 esasına kayıtlı dava ile haksız azil nedeniyle avukatlık ücretini tahsil edebilmek için dava ettiğini, her birisi resmi kayıtlara geçmiş olan belgelerini yaptığı hukuki hizmetlerle ilgili delillerini sunduğunu, mahkemenin aslı inkar ve tevil edilemeyecek şekilde muhkem olan azlin haksız olması halinde tarafına ödenmesi gereken avukatlık ücretini ve mahkeme masraflarını avukat bilirkişiye
 incelettirdiğini, bu bilirkişinin 10/4/2008 tarihli Avukatlık Asgari Ücret Tarifesine göre hesap yaparak mahkemeye rapor vereceği yerde, Anayasanın 9. maddesini ihlal ederek mahkemeye hukuki görüşler serdettiğini mahkemenin ise bu anayasal ihlale rıza gösterdiğini bir hakimin tümü ile hukuk alanına inhisar eden bir konuda avukattan görüş almasının hakimlik yetki ve sorumluluğunu tartışılır hale getirdiğini Yargıtay'ın birçok dairesinin bu tür sapmalar halinde verdiği sayısız içtihatlarında da hakimin hukuk alanına giren hususlarda bilirkişi raporu alarak hüküm kurması yolundaki kararlarını temelden bozduğunu, bunun için yetkisini kötüye kullanan bilirkişi hakkında savcılığa suç duyurusunda bulunduğunu, mahkemeye de avukat bilirkişiden rapor alınamayacağını beyan ettiğini, buna rağmen mahkeme borçlu çıkararak 17/3/2009 tarih 2007/209 esas ve 2009/106 sayılı kararı verdiğini, içtihatlara temelden aykırı olan bu kararı temyiz ettiğini Yargıtay 13.
@@ -91,6 +97,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile Yargıtay 13. Hukuk D
 
 ## Yargıtay HGK 2015/2688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329640300)
+
 Davalı, azlin haklı olduğunu savunarak, davanın reddini dilemiştir.
 
 Mahkemece, 12.8.2011 tarihli bilirkişi raporu hükme esas alınmak suretiyle, davacının avukat olarak takip etmiş olduğu “idari işlemin iptaline” ilişkin idare mahkemesinde açılan davanın, parayla ölçülemeyen bir dava olması nedeniyle Avukatlık Asgari Ücret Tarifesinin 2. bölümüne göre maktu ücretin ödenmesi gerektiği belirtilerek, davanın kısmen kabulüne, 450,00 TL vekalet ücretinin dava tarihi olan 4.8.2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
@@ -107,6 +115,8 @@ Böylece davacı tarafından temyize konu edilen ve direnme yoluyla Hukuk Genel 
 
 ## Yargıtay HGK 2015/1291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/104922500)
+
 Hukuk sistemimizde iki tür vekalet ücreti söz konusudur. Birincisi, müvekkil ile vekil arasında yapılacak bir sözleşme ile (yazılı sözleşme yoksa Avukatlık Kanunu'nun 164/4 maddesine göre) belirlenen vekalet ücreti (AK.m.164/1,2,3,4); ikincisi ise HUMK'un 423/6, (CMUK:322/I-9, 413/son, (CMK:303/I-h, 324); İYUK:31/1) ve Avukatlık Kanunu'nun 164/son maddelerine göre, vekille takip edilen davalarda mahkemece yargılama gideri olarak Avukatlık Asgari Ücret Tarifesi'ne göre re'sen takdir edilen vekalet ücretidir.
 
 …
@@ -114,6 +124,8 @@ Hukuk sistemimizde iki tür vekalet ücreti söz konusudur. Birincisi, müvekkil
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2013/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76488900)
 
 Davalı, karşı taraf ile ilişkilerinin bozulmaması için hüküm altına alınan paranın icra takibine girişmeden tahsil etmeyi düşündüklerini, vekillikten azil etmediklerini, avukatlıktan çekilmesinin haksız olduğunu savunarak davanın reddini dilemiştir.
 
@@ -136,6 +148,8 @@ Davacı, vekilliğini üstlendiği davalı tarafından dava açma ve icra takibi
 Mahkemece, davanın reddine dair verilen hüküm dairemizce onanmış …
 
 ## Yargıtay HGK 2004/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16351400)
 
 Davacı-borçlu vekili; davalının, ilamların icrası yoluyla müvekkili aleyhine icra takibine giriştiğini, takip dayanağı ilamda alacaklı yararına takdir olunan avukatlık ücretine ayrıca Katma Değer Vergisi ilave edilmesine dair bir hüküm bulunmadığı halde; borçluya tebliğ edilen icra emrinin, avukatlık ücretine eklenen 130.786.588 TL. Katma Değer Vergisinin ödenmesi ihtarını da içerdiğini ileri sürerek, icra emrinin iptaline karar verilmesini istemiştir.
 
@@ -193,6 +207,8 @@ Buna göre, kesinleşen Mahkeme ilamıyla azlin haklı olduğu anlaşılmakla, v
 
 ## Yargıtay 10. HD 2025/16768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194982800)
+
 Davalı Kurum vekili cevap dilekçesinde özetle davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -204,6 +220,8 @@ Davalı Kurum vekili cevap dilekçesinde özetle davanın reddine karar verilmes
 Hükmün (3) no.lu bendinden sonra gelmek üzere, "4-Karar tarihinde yürürlükte bulunan AAÜT gereğince 17.900,00 TL vekalet ücretinin davacıdan alınarak davalı Kuruma verilmesine" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205376900)
 
 Davalı ... ve diğer davalılar vekilleri ayrı ayrı sundukları ancak içerik itibariyle aynı nitelikteki dilekçeleriyle; müvekkillerinin müşterek mülkiyetinde yer alan taşınmaza ....
 
@@ -223,6 +241,8 @@ Tüm bu açıklamalar ışığında somut olayın incelenmesinde; haksız azil n
 
 ## Yargıtay 3. HD 2025/4207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175649500)
+
 Davacı vekili; davacı Üniversitenin imzaladığı sağlık hizmeti satın alma sözleşmesi uyarınca davalı Kurum sigortalılarına sağlık hizmet sunduğunu, davalı Kurumun müvekkili tarafından sunulan 2011 yılı fatura bedellerinden sözleşme ve mevzuata aykırı olarak kesinti yapıldığını, net bir rakamın olmaması nedeniyle kesintinin görevlendirilecek uzman bilirkişiler tarafından yapılacak inceleme neticesinde tespit edilebileceğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 30.000,00 TL’nin kesinti tarihlerinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş, 13.09.2019 tarihli ıslah dilekçesi ile talebini 1.935.408,26 TL'ye yükseltmiştir.
 
 …
@@ -241,6 +261,8 @@ Davalı vekilinin vekalet ücretine yönelik temyiz itirazının kabulü ile Bö
 
 ## Yargıtay 4. HD 2025/2474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132862000)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) "yargılama giderlerinin kapsamı" başlıklı 323/1-ğ maddesi uyarınca vekille takip edilen davalarda kanun gereğince takdir olunacak vekâlet ücreti yargılama giderlerindendir. Yine HMK'nın 326/1-2 maddesinde kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verileceği, davada iki taraftan her biri kısmen haklı çıkarsa, mahkemenin, yargılama giderlerini tarafların haklılık oranına göre paylaştıracağı, 330. maddesinde vekil ile takip edilen davalarda mahkemece, kanuna göre takdir olunacak vekâlet ücretinin, taraf lehine hükmedileceği, 332/1. maddesinde ise yargılama giderlerine, mahkemece resen hükmedileceği düzenlenmiştir. 1136 sayılı Avukatlık Kanunu'nun 169. maddesine göre yargı mercilerince karşı tarafa yükletilecek avukatlık ücreti, avukatlık ücret tarifesinde yazılı miktardan az ve üç katından fazla olamaz, aynı Kanunun 168/son maddesine göre avukatlık ücretinin takdirinde, hukukî yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarife esas alınır.
 
 Usul kurallarımız vekil ile temsil olunan davalarda kural olarak aleyhine karar verilen tarafın karşı tarafa diğer yargılama giderlerinin yanı sıra, formal olarak belirlenmiş tarifeye göre belirli bir vekalet ücreti ödemesine hükmedilmesini gerektirmektedir. Karşı tarafa vekalet ücreti masrafı yükletilmesine ilişkin genel kural olan HMK'nın 326. maddesinde “Kaybeden öder.” yaklaşımı benimsenmiştir. HMK'da genel kuraldan ayrılan düzenlemeler içeren bazı kurallar da vardır.
@@ -248,6 +270,8 @@ Usul kurallarımız vekil ile temsil olunan davalarda kural olarak aleyhine kara
 (Çelikoğlu, Cengiz Topel, “Karşı Tarafa Tahmil Olunan Avukatlık Ücretinin Hukuki Niteliği”, Dokuz Eylül Üniversitesi Hukuk Fakültesi Dergisi 16, Temmuz (Temmuz 2014): 1093-1139, s.1104, 1105, 1106, 1112)
 
 ## Yargıtay 3. HD 2025/1692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170232300)
 
 Davacılar vekili; davalı şirketin akit taraf, diğer davalı Türkiye ... Kooperatifleri Merkez Birliğinin ise hakim şirket niteliğinde olduğunu, davalı şirket ile danışmanlık ve avukatlık hukuki yardımı konusunda 01.06.2014 tarihli sözleşme ile 10.06.2014 tarihli vekaletname tanzim edildiğini, sözleşmede belirtilen şekilde dava ve icra takiplerinin yürütüldüğünü, buna rağmen 29.08.2016 tarihli azilname ile akdin haksız olarak feshedildiğini, haksız fesihten doğan akdi ve karşı yan vekalet ücret alacaklarından 1.000,00 TL'nin 05.10.2016 tarihinden itibaren avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş, ıslah dilekçesi ile talebini 4.280,155,24 TL'ye yükseltmiştir.
 
@@ -264,6 +288,8 @@ Bu durumda sözleşmenin 6. maddesine uygun olarak 29.08.2016 tarihli yazı ile 
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca yukarıda yer verilen 2.bent gereği davacı ..., 3. ve 4.bentler gereği davalı şirket yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145507500)
 
 Davacı avukat ile davalılar arasında imzalanan 24.09.2001 tarihli Ücret Sözleşmesinin işin konusuna ilişkin 1. maddesine göre "Avukat, iş sahibinin iş ve işlemlerinden dolayı karşılaşabileceği hukuki, cezai, icrai probemlerde davalılar uyarınca danışmanlık ve avukatlık hizmeti verecektir..", işin ücretine ilişkin 2. maddesine göre "İşsahibi avukata aylık peşin KDV hariç net olarak 350.000.000 TL ücret ödeyecek, stopajını, () fonunu ilgili vergi dairesine avukat adına ayrıca ödeyecektir...Ücret peşin olup, ihtara gerek olmadan faiz işletilecektir.", yürürlük ve süreye ilişkin 10. maddesinde ise "İşbu sözleşme imza tarihinden itibaren 23.09.2004 tarihine kadar geçerli olmak üzere yapılmış ve imza tarihinden itibaren ücret muaccel olmuş olup, iş sahibinin avukata henüz vekaletname verip vermemesi sözleşmenin geçerliliğini etkilemez. Taraflar sözleşme süresi bitiminden onbeş gün önce açıkça diğer tarafı ihbar ederek sözleşmeyi yenilemeyeceğini bildirmez, yazılı bir görüşme yapılmaz ise, sözleşme ücretin %70 oranında artırılacak bir yıl daha uzamış sayılır.
 Bu süre uzatımı, gelecek yıllar için de aynı şekilde geçerli olacak ve ücret her yeni devam edecek yılda sonraki ücretin %70 artırılması ile ödenecektir. İşbu sözleşme iptal edilmediği sürece devam eder ve ücrete artış uygulanır." hususunda anlaştıkları ihtilafsızdır.

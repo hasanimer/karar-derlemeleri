@@ -55,6 +55,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay 11. HD 2024/8305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103335800)
+
 Davacı vekili dava dilekçesinde; davacı ile davadışı şirket arasında genel kredi sözleşmesinin imzalandığını ve sözleşme kapsamında davadışı şirkete kredi kullandırıldığını, kredi sözleşmesini davalıların müteselsil kefil sıfatıyla imzaladığını, asıl borçlu şirketin edimlerini yerine getirmemesi üzerine asıl borçlu ve davalı kefillere hesap kat ihtarının gönderildiğini, ancak sonuç alınamadığını, bu nedenle alacağın tahsili amacıyla davalılara yönelik genel haciz yoluyla takibe girişildiğini, davalıların haksız olarak takibe itiraz ettiğini ileri sürerek icra takibinde davalı ...'in 5.992.692,38 TL'ye, davalı ...'in 320.879,58 TL'ye yönelik itirazlarının iptaline, %20 oranında icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -75,6 +77,8 @@ VI.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... ...
 …
 
 ## İstanbul BAM 14. HD 2026/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199079800)
 
 Davacı vekili dava dilekçesinde özetle; davalı borçlu .... Ltd. Şti ile müvekkili banka arasında akdedilen Genel Kredi Sözleşmesini, davalı borçlular ..., ... ve ...'nın müşterek borçlu müteselsil kefil sıfatı ile imzaladıklarını, müvekkili banka tarafından kullandırılan kredinin geri ödenmemesi üzerine, Üsküdar 6.
 
@@ -100,6 +104,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## Ankara BAM 21. HD 2025/769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158544000)
+
 Davalılar ... ..., ... ... ... ve ... ... vekili vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, kredi sözleşmelerinde temerrüt halinin bulunmadığını, kredi borçlusu hakkında konkordato talebiyle ilgili geçici mühletin verilmesiyle kredi sözleşmesinin sonlandırıldığını ve kefillere karşı takibe geçildiğini, borçlunun temerrüte düşmediğini, bu sebeple davanın reddine karar verilmesini istemiştir.
 
 …
@@ -107,6 +113,8 @@ Davalılar ... ..., ... ... ... ve ... ... vekili vekili cevap dilekçesinde öz
 Yerel Mahkeme kararında, gayri nakdi krediler yönünden sözleşmede açık hüküm bulunmaması sebebiyle buna ilişkin istemlerin reddedildiği belirtilmiş ise de, Genel Kredi Sözleşmelerinin 3.5.2.1. maddesinde; "Türk Borçlar Kanunu'nun 582'nci maddesi gereği, müteselsil kefaletin Sözleşme sebebiyle doğmuş borçları kapsadığı gibi, ileride doğması muhtemel borçları da kapsayacağı", 3.5.2.3. maddesinde; "Borçlunun borcunu vadesinde ödememesi gibi açıkça ödeme güçsüzlüğü içinde olduğunun ortaya çıkması halinde, TBK'nın 586'ncı maddesi kapsamında borçlu takip edilmeden veya taşınmaz rehni paraya çevrilmeden, kefillere başvurulabileceği", 3.5.2.6. maddesinde; "Banka tarafından Müşteri'ye açılan kredilerden dolayı kredinin açılma şekli ve nevine göre, keza Sözleşme'de yer alan tüm hususlardan da kefillerin Banka'ya karşı sorumlu ve yükümlü oldukları", düzenlemesinin yer aldığı bu sebeple gayri nakdi krediler yönünden davanın reddinin usul ve yasaya aykırı olduğunu, …
 
 ## Ankara BAM 21. HD 2025/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147633500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, eşi ... ve ... Gıda Mad. İnş.
 
@@ -153,6 +161,8 @@ bir hüküm kurulması gerekirken, 17/12/2013 tarihli KÇS'de davalı imzasını
 
 ## İstanbul BAM 13. HD 2025/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115404700)
+
 Dava, genel kredi sözleşmesi kapsamında kullandırılan ve ödenmeyen kredi borcunun tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali ve icra inkar tazminatı taleplerine ilişkindir.
 
 …
@@ -168,6 +178,8 @@ A.Ş.'nin kefaleti ile kullandırıldığını ve ... ile davacı arasındaki an
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/1894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091421000)
 
 Davacı vekilinin dava dilekçesinde özetle; Dava dışı asıl borçlu ... ... ile müvekkili ... T.A.Ş. arasında; Ticari Nitelikte Genel Kredi Sözleşmesi akdedildiğini, işbu kredi sözleşmesine bağlı olarak 500.000,00.TL limitli kredi tahsisinin yapıldığını, tahsis edilen limite bağlı olarak ticari artı para kredisi kullanıldığını ve ... kredisi kullandığını, ancak borcun ödenmediğini, dava dışı borçlu ... ...’nin kullanmış olduğu krediye davalı ... Tekstil…Ltd.
 

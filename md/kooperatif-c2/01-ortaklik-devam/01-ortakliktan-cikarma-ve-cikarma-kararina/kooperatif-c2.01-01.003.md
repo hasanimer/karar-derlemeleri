@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/4067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989705000)
+
 Davacı vekili; müvekkilinin davalı kooperatifin üyesi olduğunu, davalı kooperatifin müvekkili hakkında ihraç kararı aldığını, bu kararın müvekkilinin güncel adresine tebliğ edilmediğini, davalı kooperatifin, müvekkilinin ikamet ettiği adresi bilmesine rağmen kötü niyetli olarak müvekkilin eski adresine tebliğ yaptığını, ihraç kararına itiraz ettiklerini kooperatife bildirdiklerini fakat kooperatifin hiç işlem yapmadığını ileri sürerek ihraç kararının iptaline karar verilmesine talep ve dava etmiştir.
 
 …
@@ -44,6 +46,8 @@ Her ne kadar yönetim kurulunun ihraç kararına karşı genel kurul nezdinde it
 
 ## Yargıtay 6. HD 2023/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908502100)
+
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin ihtarnameler keşide ederek yasaya ve hukuka aykırı olarak müvekkilini kooperatif üyeliğinden ihraç edildiğini, kooperatif ihtarlarında sadece toplam borcun bildirildiğini, borçların hangi yılın hangi ayına ait olduğunu açıklanmadığını, kooperatifin üyelerden eşit aidat almadığını ileri sürerek ihraç kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -65,6 +69,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/1442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908456600)
+
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin üyesi olan davacının kooperatife karşı tüm maddi yükümlülüklerini yerine getirmesine rağmen genel kurul toplantısında üyelikten ihracına ve hissedarı olduğu dairenin satışına karar verildiğini, Kooperatifler Kanununun 27 nci maddesi hükümleri çerçevesinde yapılmış usulüne uygun ihtarın bulunmadığını, yapılan uygulamanın haksız ve hukuka aykırı olduğunu ileri sürerek 02.04.2017 tarihli genel kurulunda alınan 14 ve 15 inci maddelerin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -80,6 +86,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının aidat yükümlülüğün
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887844800)
 
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin 28.02.2011 tarih 1877 sayılı yönetim kurulu kararı ile müvekkilini üçüncü defa ortaklıktan ihraç ettiğini, ihraç şartlarının oluşturulması için hukuka aykırı yöntemlerle faiz hesaplamaları yapılarak müvekkilinin ödeyemeyeceği miktarlarda borç çıkarıldığını, davalının gönderdiği ödeme ihtarlarının usul ve yasaya aykırı olduğunu ileri sürerek ihraç kararının iptaline karar verilmesini talep etmiştir.
 
@@ -97,6 +105,8 @@ Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gere
 Davalı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesinin esastan red kararının kaldırılarak ilk Derece Mahkemesinin kararının gerekçesinin değiştirilmek suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886140600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı kooperatifin üyesi iken mali mükellefiyetlerini yerine getirmediği iddiası ile üyelikten çıkartıldığını, müvekkilinin kooperatife borcu olmadığını aksi düşünülse bile uyarı yazılarının davacıya ulaşmadığını ileri sürerek ihraç kararının iptaline karar verilmesini talep etmiştir.
 
@@ -120,6 +130,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2023/1008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886932000)
+
 Davacı asil dava dilekçesinde özetle; davalı kooperatifin kurulduğu yıldan bu yana kooperatifin üyesi olduğunu, kendisine bir takım borçlar yüklenerek ihraç edildiğini, bilirkişi incelemesi sonucunda borcunun olmadığının ortaya çıkacağını ileri sürerek ihraç kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -135,6 +147,8 @@ Davacı tarafça ihraç kararının iptaline ilişkin açılan eldeki dava 1163 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876788900)
 
 Davacı dava dilekçesinde özetle; davalı kooperatif yönetim kurulu kararıyla Kooperatifler Kanunu gereği tüzel kişilerin kooperatiflere üye olamayacağından bahisle müvekkili şirketin kooperatif üyeliğinin sona erdirildiğini, kanunda açıkça gerçek ve tüzel kişilerin kooperatiflere üye olabileceğinin öngörüldüğünü ileri sürerek müvekkil şirketin üyelikten ihracına ilişkin kooperatif yönetim kurulu kararının butlan nedeniyle geçersizliğinin ve kooperatif üyeliğinin tespitine karar verilmesini talep etmiştir.
 
@@ -154,6 +168,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2023/74 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871436500)
+
 Davacı vekili dava dilekçesinde; davalı kooperatif yönetim kurulunun, yönetim kurulu üyesi ...'ın 02/11/2015 tarih ve 215586 no.lu vadeli satış faturasıyla banka kredisiyle satılan bir adet ... hasat makinasının bedeline karşılık ilgili banka tarafından kredilendirilen miktardan bakiye kalan bedel için alınan 11.346,50 TL bedelli emre muharrer senede karşılık yapılan 9.230,69 TL tahsilatın senedin vade gününden 188 gün geçtikten sonra, bakiye 2.115,81 TL'nin de 190 gün geçtikten sonra tahsil edilmiş olması sebebiyle senetten dolayı temerrüde düştüğü, söz konusu borcun vade gününden 6 ay sonra ödenmiş olduğundan yönetim kurulu üyeliğine son verildiğini, yönetim kurulu kararının mevzuatın lafzına ve ruhuna aykırı olduğunu, davacıya borcu hakkında ihtar yapılmadığı, temerrüde düşürülmediği ve herhangi bir takip yapılmadığını, kararın niyet kurallarına aykırı olduğunu belirterek 24/07/2017 tarih ve 65/18 no.lu kararın iptaline karar verilmesini talep etmiştir.
 
 …
@@ -170,6 +186,8 @@ Bölge adliye mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2022/5199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851170300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili kooperatifin üyesi olan davalı aleyhine ödenmeyen aidat borçları nedeniyle icra takibi başlatıldığını, davalının borca itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına, inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -189,6 +207,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı tarafın temyiz itirazlarının
 
 ## Yargıtay 6. HD 2022/5191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840344300)
+
 Davacı vekili müvekkili kooperatifin 20.10.2011 tarihli Genel Kurulunda alınan karar uyarınca önceden yapılan kesin maliyet hesaplarının iptaline karar verildiğini, ve yeniden yapılan maliyet hesabının sonucu ortaya çıkan bedelin ödenmediğini ileri sürerek bu bedelin ödenmesi amacıyla ve yargılama aşamasında davasını ıslah ederek alacak talebinde bulunmuştur.
 
 Davalı vekili ise, müvekkilinin 2011 yılında yapılan genel kurulun 6. maddesi gereğince kurulan kesin hesap komisyonunun raporunun kendisine tebliği edildiğini talep edilen meblağı ödeyerek ilişik kesme belgesi aldığı ve A/7 nolu bağımsız bölüm tapusunun kendisine verildiğini, kooperatifle ilişiğinin kesildiğini bu tarihten sonra da 2018 yılına kadar da genel kurula çağrılmadığını, dolayısıyla Ana sözleşmenin 61/e maddesine istinaden kesin maliyet ve % 10 fazlası ödeme yaparak üyelikten ayrılmış olmakla davanın reddini talep etmiştir.
@@ -202,6 +222,8 @@ Kooperatifler Kanunu’nun 4. maddesinde üyeliğin kazanılması ve kaybedilmes
 Kooperatifçilikte eşitlik ilkesi, eşit statüde olan ortakların aynı hakka sahip olması ve aynı borçlardan sorumlu tutulmalarını gerektirir. Eşitlik ilkesini düzenleyen 1163 sayılı Kooperatifler Kanunu’nun 23. maddesindeki, “kooperatif ortakları, bu yasanın kabul ettiği ilkeler ışığında hak ve yükümlülüklerde eşittirler.” Hükmüne göre, örneğin yapı kooperatiflerinde; peşin bedelli üyeler kendi aralarında, normal statüde üyeler ise normal statüde olan üyeler arasında karşılaştırma yapılarak; her üyenin kendi statüsü içerisindeki emsal üyelere göre eşitligi gözetilir. Kooperatifler hukukunda çoğu zaman mutlak değil, nispi eşitlik ilkesi geçerlidir.
 
 ## Yargıtay 6. HD 2022/4941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838313700)
 
 Davacı vekili, davalı kooperatif yönetim kurulunca müvekkili hakkında ihraç kararı alındığını, ihraca dayanak teşkil eden ihtarnamelerin usulüne uygun olarak tebliğ edilmediğini, müvekkilinin kooperatife olan borcunu ödediğini, alınan kararın hukuka aykırı olduğunu ileri sürerek, ihraç kararının iptalini talep ve dava etmiştir.
 
@@ -221,6 +243,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11. Huk
 
 ## Yargıtay 6. HD 2022/4651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820292000)
+
 Davacı vekili, müvekkilinin yaptığı ödeme konusunda bilgilendirilmeden ödeme talep edilmesinin ve aylık %2 faiz istenmesinin genel kurul kararına aykırı olduğunu, kooperatif başkanı da dahil birçok kooperatif ortağının kooperatife borçlu bulunduğunu, sırf muhalif olması sebebiyle ihraç kararı alınmasının eşitlik ilkesine aykırı olup batıl olduğunu, ana sözleşme gereğince çıkarma kararının 10 gün içinde notere tevdi edilmemesi nedeniyle geçerli olmadığını, ihtarnamelerde belirtilen 63.775,00 TL borç miktarının gerçeği yansıtmadığını, ne kadarının asıl ne kadarının faiz borcu olduğunun izah edilmediğini ileri sürerek, davalı kooperatifin yönetim kurulunun çıkarma kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ihtarnamelerin usulüne uygun olduğunu, borçlu bulunan üyelerin tamamına sırasıyla ihtar gönderildiğini, bildirilen borcun faizsiz asıl borç olduğunu savunarak davanın reddini istemiştir.
@@ -238,6 +262,8 @@ Yapı kooperatifleri tip anasözleşmesinin 14/2 maddesinde, parasal yükümlül
 SONUÇ : Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 20. Hukuk Dairesinin 24.11.2021 tarih ve 2020/723 Esas, 2021/1213 Karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/3438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790978300)
 
 Davacı vekili, davalıların müvekkili kooperatifte 1997-2003 yılları arasında yöneticilik görevi yaptıklarını, görevde oldukları süre içerisinde genel kurul kararı olmadan 15 adet daireyi şartlı üye adı altında sattıklarını, satış bedellerinin bir kısmının kayıtlarda görülmediğini, satışını yaptıkları 2 adet dairenin fiyatının belli olmadığını, senetde düzenleyerek müvekkili kooperatifi borçlandırdıklarını, borç senetlerinin kayıtlara intikal ettirilmediğini, bu suretle müvekkili kooperatifin 62.476,40 TL zarara uğratıldığını ileri sürerek, şimdilik 10.000,00 TL'nin işleyecek faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -261,6 +287,8 @@ SONUÇ: Yukarıda 1 no'lu bentte açıklanan nedenlerle, Ankara Batı 2. Asliye 
 
 ## Yargıtay 6. HD 2022/3037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791159700)
+
 Davacı vekili, davalı kooperatif yönetim kurulunun 02.07.2015 tarih ve 739 sayılı kararı gereğince kooperatife borcunun bulunduğu gerekçesiyle kooperatif ortaklığından çıkarıldığının ihtar edildiğini, 14.06.2015 tarihli genel kurulda alınan kararların iptali için İstanbul 14. Asliye Ticaret Mahkemesinin 2015/744 esas sayılı dosyasıyla dava açıldığını, bu davanın sonucunun bekletici mesele yapılması gerektiğini, kooperatif yönetiminin şahsına karşı husumetleri olduğundan aleyhinde çıkarma kararı verdiklerini, ihtarnamelerinin kanuna aykırı keşide edildiğini, ihtarnamede belirtilen borcun gerçeği yansıtmadığını ileri sürerek kooperatif üyeliğinden çıkarılma kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, 14.06.2015 tarihli genel kurulun usulüne uygun yapıldığını, davacının birikmiş borçlarını ödemediğinden sözleşmenin feshi ve ortaklıktan çıkarılması kararı alındığını, davacının ileri sürdüğü iddiaların gerçek olmadığını savunarak davanın reddini istemiştir.
@@ -278,6 +306,8 @@ Kooperatif ortağının, parasal yükümlülüklere uymadığı gerekçesi ile i
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi kararı usul ve yasaya aykırı görüldüğünden davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/2929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791334600)
 
 Dava, kooperatif eski yöneticilerinin kişisel sorumluluğuna dayalı tazminat istemine ilişkindir.
 

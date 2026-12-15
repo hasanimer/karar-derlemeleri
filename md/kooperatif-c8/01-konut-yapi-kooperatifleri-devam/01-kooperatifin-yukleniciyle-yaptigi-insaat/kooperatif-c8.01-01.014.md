@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2008/1513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847374600)
+
 Dava, arsa payı devri karşılığı inşaat yapım sözleşmesi uyarınca yükleniciye bırakılması kararlaştırılan bağımsız bölümün temlik alınması nedeniyle kişisel hakka dayalı tapu iptali ve tescil istemine ilişkindir.
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Davalının temyiz itirazlarının yukarıda 1.bentte sayılan nedenlerl
 
 ## Yargıtay 15. HD 2008/1387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16756900)
+
 Davacı arsa sahibi 06.12.1996 tarihli Kat Karşılığı İnşaat Sözleşmesine dayanarak noksan ve kusurlu işler bedeli ile gecikme cezasının tahsilini istemiş, mahkemece ıslah talebi de gözetilerek davanın kısmen kabulüne dair verilen karar davalı kooperatif tarafından temyiz edilmiştir.
 
 …
@@ -51,6 +55,8 @@ SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davalının diğer temyiz itirazla
 
 ## Yargıtay 15. HD 2008/1070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858528000)
+
 Yüklenici kooperatif ile arsa sahipleri arasında 28.12.1998 tarihli “Protokol ve İbraname” başlıklı belge düzenlenmiştir. Bu belgenin içeriğine ve altındaki imzalara tarafların herhangi bir itirazları bulunmamaktadır. Arsa sahipleri 28.12.1998 tarihli belgedeki işlerin tamamının yüklenici kooperatif tarafından yerine getirilmediğini, bu nedenle ibranamenin geçersiz hale geldiğini iddia etmektedir. Dosyada bulunan 18.02.2005 tarihli bilirkişi raporundan da anlaşıldığı gibi, protokol ve ibraname başlıklı belgede kararlaştırılan işlerin çok büyük oranda yüklenici kooperatif tarafından süresinde tamamlandığı, % 0.1 oranında işin bitirilmediği anlaşılmaktadır. Bitirilmeyen işin dava tarihi itibariyle bedeli 750.000.000 TL (750,00 YTL) olarak belirlenmiştir. Tamamlanmayan işin yüklenici kooperatif tarafından bahçe sulamasında küçük ebatlı boru kullanılması ve vanalı sistem kurulmaması olduğu anlaşılmaktadır. Eksik bırakılan iş arsa sahiplerine ait bağımsız bölümlerin kiraya verilmelerini engelleyici nitelikte değildir. 28.12.1998 tarihli protokol ve ibraname başlıklı belgede belirlenen işlerin çok önemsiz bir kısmının tamamlanmamış olması bu belgenin geçersizliğini gerektirmez.
 Aksi durum Türk Medeni Kanununun 2. maddesindeki iyiniyet kuralları ile bağdaşmaz. Mahkemece bu durumlar gözden kaçırılarak, protokol ve ibraname başlıklı belgenin geçersiz hale geldiği kabul edilmek suretiyle, gecikme tazminatının karar altına alınması doğru olmamıştır.
 
@@ -59,6 +65,8 @@ Aksi durum Türk Medeni Kanununun 2. maddesindeki iyiniyet kuralları ile bağda
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle arsa sahiplerinin tüm, yüklenici kooperatifin sair temyiz itirazlarının reddine, 2. bent uyarınca kararın yüklenici kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857471000)
 
 Dava eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili için yapılan takibe itirazın iptâli istemine ilişkindir.
 
@@ -73,6 +81,8 @@ SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davacının diğer temyiz itira
 
 ## Yargıtay 15. HD 2008/358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856850700)
+
 Dava, eser sözleşmesine dayalı eksik iş bedelinin tahsili istemiyle yapılan takibe vaki itirazın iptâline ilişkindir.
 
 …
@@ -85,6 +95,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle tarafların sair temyiz itirazl
 
 ## Yargıtay 15. HD 2007/8375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859145700)
+
 Mahkemece, davanın kabulüne karar verilmiş ve verilen karar davalılarca temyiz edilmiştir.
 
 Yanlar arasında yapılan ve Borçlar Kanunu’nun 355.maddesi hükmünde tanımlandığı üzere niteliğince eser sözleşmesi olan 21.05.1999 tarihli asıl ve 08.11.1999 tarihli ek sözleşmeler gereğince; davacı iş sahibi kooperatife ait inşaatın enerji ihtiyacı için mevcut yüksek gerilim hattından arsaya 2 adet direk üstü trafo sistemi kurulması işini davalılar yüklenmiştir. Ayrıca yanlar arasında 06.02.2000 tarihli “tutanak” başlıklı belgede düzenlenmiştir. Az yukarıda belirtilen sözleşmeler ile tutanağın kapsamının doğruluğu tarafların kabulündedir. Ancak, davalı yükleniciler sözleşmeler ile yüklendikleri edimlerini ve tutanak ile yüklenilen kusurları süresinde ifa etmedikleri ve teslimde temerrüde düşmüş oldukları ileri sürülerek davacı iş sahibi kooperatif tarafından, Bakırköy 1.Noterliği aracılığı ile gönderilen 13.12.2000 tarih ve 40084 yevmiye numaralı ihtarname ile 07.12.2000 tarihi itibarı ile sözleşmenin fesih olunduğu davalılara bildirilmiş ve bu ihtarname 25.12.2000 tarihinde davalılara tebliğ olunmuştur.
@@ -94,6 +106,8 @@ Yanlar arasında yapılan ve Borçlar Kanunu’nun 355.maddesi hükmünde tanım
 SONUÇ:Yukarıda (1.)bentte belirtilen nedenle davalıların sair temyiz itirazlarının reddine, (2.)bentte açıklanan sebeplerle kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/8367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859166000)
 
 Davacı SS ... Konut Yapı Kooperatifi davalılar 1-... 2-... İnş.San.Tic.Ltd.Şti. ile Birleşen 2004/1108 Esas sayılı davada Davacı ...
 
@@ -110,11 +124,15 @@ SONUÇ:Yukarıda 2.bentte yazılı nedenlerle davacı-k.davalının karar düzel
 
 ## Yargıtay 15. HD 2007/7856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861175100)
+
 Feshine karar verilen 21.04.1998 tarihli kat karşılığı inşaat sözleşmesi uyarınca davalı yüklenici kooperatifin davacıya ait taşınmaz üzerine yaptığı imalâtların inşaat ruhsatına dayalı olarak yapıldığı, imara, projesine aykırı imalât olmadığı anlaşılmaktadır. Bilirkişi raporlarından da, davacı yüklenici kooperatif tarafından yapılan imalâtın ekonomik değerinin olduğu sonucuna varılmaktadır. Bu durumda mahkemece arsa sahibinin inşaatların kâl’ine ilişkin isteminin reddine karar verilmesi gerekirken, gerekçe gösterilmeksizin kâl isteminin de kabulüne karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca temyiz olunan kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/7545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861097100)
 
 Davalılar cevap dilekçelerinde ve aşamalarda verdikleri dilekçelerde; resmi tatil günleri ile hava muhalefeti nedeniyle çalışılamayan 1 ocak-1 mart arası günler, 17.08.1999 tarihinde vuku bulan Marmara depremi ve tapu devrindeki gecikmeler nedeniyle de süre uzatımı verilmesini ve bu sürelerin iş bitim tarihine eklenmesini, ayrıca satılan daireler için kira hesabı yapılmamasını istemiş, mahkemece bu istekler yerinde görülmeyerek reddedilmiştir.
 
@@ -131,6 +149,8 @@ SONUÇ; Yukarıda 1. bentte açıklanan nedenlerle taraf vekillerinin sair karar
 
 ## Yargıtay 15. HD 2007/7359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860375400)
+
 Davacılar tarafından eldeki temyize konu dava açılmadan önce 02.04.2002 tarihinde davalılara gönderilen ihtarnamede, Kat Karşılığı İnşaat Sözleşmesinin tek taraflı olarak feshedildiği bildirilmiştir. Az yukarıda açıklandığı gibi, Kat Karşılığı İnşaat Sözleşmesi arsa payının devrini içermesi nedeniyle karşı tarafın kabulü yoksa, tek taraflı feshedilemez, feshe hakim karar verir. Mahkemece fesihle ilgili taraf iradelerinin birleşip birleşmediği araştırılmamış, fesih konusunda tarafların beyanları alınmamıştır.
 
 …
@@ -143,6 +163,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davacıların temyiz itirazlar�
 
 ## Yargıtay 15. HD 2007/7183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859923100)
+
 Bu durumda gerek davalı ... tarafından dosyaya ibraz edilen belgeler ve gerekse yüklenici şirket tarafından kooperatife gönderilen 02.08.2002 tarihli ihtarname ile yüklenici şirket tarafından Cumhuriyet Savcılığı’na verilen dilekçe değerlendirildiğinde, yüklenici şirketin defterlerinde kayıtlı olan ödeme miktarına araştırmasız itibar edilmesinin mümkün olmadığı görülmektedir. Bu nedenle davacı iş sahibi kooperatif tarafından yapılan ödemelerle ilgili davalı ... tarafından dosyaya sunulan belgeler incelenmeli, çek ve senetlerin bedellerinin yükleniciye ödenip ödenmediği araştırılmalı, bu şekilde davacı kooperatifin gerçek ödeme miktarı belirlenip dava buna göre sonuçlandırılmalıdır.
 
 …
@@ -150,6 +172,8 @@ Bu durumda gerek davalı ... tarafından dosyaya ibraz edilen belgeler ve gereks
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı ...’nun sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün temyiz eden davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/6703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861149300)
 
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca tapu iptâli ve tescil istemine ilişkindir.
 
@@ -163,6 +187,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükm
 
 ## Yargıtay 15. HD 2007/6460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860431200)
+
 Davacı Kooperatif üyesi, kendisine ait olduğunu iddia ettiği 6 numaralı dairedeki eksik işler bedelini talep etmiştir.
 
 …
@@ -173,11 +199,15 @@ SONUÇ:Temyiz olunan hükmün temyiz eden davalı şirket yararına BOZULMASINA 
 
 ## Yargıtay 15. HD 2007/5375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859290300)
+
 2-19.09.2003 tarihli sözleşmenin 20.maddesinde davacı yüklenicinin inşaat bünyesinde kullanacağı malzemeler için %17 oranında hesaplanacak KDV’nin kooperatiften alınacağı kabul edilmiştir. Mahkemece alınan bilirkişi raporunda da KDV’nin hesaplandığı anlaşılmaktadır. Bu durumda mahkemece davacının talep ettiği miktar gözetilerek KDV alacağının da davalıdan tahsiline karar verilmesi gerekirken hesaplamada gözetilmemiş olması doğru görülmemiş kararın bozulması uygun bulunmuştur.
 
 SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davalının tüm, davacının sair temyiz itirazlarının reddine, 2.bent uyarınca hükmün temyiz eden davacı .... lehine BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/3137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858942300)
 
 Davacı ve karşı davalı yüklenici, 01.04.1996 tarihli sözleşme ile davalı ve karşı davacı kooperatife ait, tevhit sonucu 18 parsele dönüşen, Antalya Kütükçü Köyü 7443 ada 3,4,5 ve 6 parsel sayılı taşınmazlar üzerine Bayındırlık Bakanlığı Birim Fiyatlarına göre inşaat yapımını üstlenmiştir. Davacı-k.davalı yüklenici bu davada, sözleşme uyarınca yaptığı imalât nedeniyle kendisine ödenmeyen bakiye 11.033.657.069 liranın tahsilini, birleşen Antalya 2.Asliye Hukuk Mahkemesi'nin 1999/1140 Esas sayılı dosyasında görülen davada ise, davalı kooperatife teminat olarak verdiği 500.000.000 lira bedelli çekin iptâline karar verilmesini talep etmiş, iş sahibi kooperatif karşı davasında, yükleniciye yapılan 780.409.939 lira fazla ödeme ile 7.200.000.000 lira kira tazminatı alacağının yükleniciden tahsiline karar verilmesini istemiştir.
 
@@ -193,6 +223,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davalı-k.davacı kooperatifin 
 
 ## Yargıtay 15. HD 2007/2589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859633300)
+
 Davacı yükleniciler ile davalı kooperatif arasında imzalanan 18.10.1999 tarihli inşaat sözleşmesinin 3.maddesinde sözleşmenin kooperatif tarafından feshi halinde yüklenicinin imar durumu, projeler vb. hizmetleri ile işin esasını tamamladığı kabul edilerek işin hangi aşamasında olursa olsun yükleniciye keşif bedelinin %15’i kadar tazminat ödeyeceği öngörülmüştür. Davacılardan ... İnşaat Turizm Sanayi ve Ticaret Limited Şirketi daha önce davalı kooperatif ile akdettiği sözleşme ile kooperatif tarafından geçici işgal edilecek yerin altyapı, kum serme ve sıkıştırma işlerinin yapımını üstelenmiş, bu iş nedeniyle düzenlenen hakedişlerde dolgu malzemesi miktarı ve nakliye bedellerinin fahiş olarak gösterildiği görülüp sonuçlanan İzmir 3.Asliye Ticaret Mahkemesi’nin 2003/135 Esas sayılı dava dosyası içeriğinden anlaşılmıştır. Yine davacı yüklenici ... Ltd.Şti.’nin 20.04.2001 tarihli ilk sözleşme nedeniyle düzenlediği 3 nolu hakedişte yapılan iş tutarı 70.000.549.462 TL.olarak gösterilmiş, yargılama sırasında alınan ve hükme dayanak yapılan 13.09.2005 tarihli bilirkişi kurulu raporu ile 3 nolu hakediş kapsamında yapılan iş tutarının 22.991.114.895 TL olduğu anlaşılmıştır.
 
 …
@@ -201,6 +233,8 @@ SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davacı ve karşı davalıları
 
 ## Yargıtay 15. HD 2007/1398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858405200)
+
 28.08.1991 tarihli sözleşmenin 4.maddesi; “inşaat ruhsatı alındıktan sonra mal sahipleriyle ilgili gayrimenkulün tapusunu mal sahiplerine ait yerlerin tamamının teslimine kadar ipotek koydurarak vereceklerdir” hükmünü içermektedir. Sözleşmenin belirtilen bu hükmüne göre, yüklenici davacı kooperatifin, davalı arsa sahibinin sözleşme konusu taşınmazlardaki pay kayıtlarının iptâl ve tescilini isteyebilmesi için, ana sözleşme hükümleri gereğince verilmesi gereken bağımsız bölümleri sözleşme hükümlerine uygun olarak imâl edip tesliminden önce arsa sahibi yararına “teminat ipoteği” tesis edilmesi zorunludur. Diğer yandan, aynı sözleşmenin 5.maddesi uyarınca; arsa sahiplerine verilmesi gereken dairelerin tapu ve iskân ruhsatı masraflarının ödenmesini davacı kooperatif yüklenmiştir.
 
 …
@@ -208,6 +242,8 @@ SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davacı ve karşı davalıları
 SONUÇ:Yukarıda açıklanan sebeplerle davalı ...’in temyiz itirazlarının kabulüne ve kararın bu davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/1079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859267500)
 
 Davacı ... İnşaat Sanayi ve Ticaret Limited Şirketi, davasında; ... sahibi SS ... Konut ...
 
@@ -228,6 +264,8 @@ SONUÇ:Yukarıda (1.) bentte belirtilen nedenle davalı-karşı davacı kooperat
 
 ## Yargıtay 15. HD 2007/940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885265300)
+
 Davacı karşı davalı yüklenici; taraflar arasında düzenlenen inşaat sözleşmeleri uyarınca kendisine ödenmesi gereken ... bedeli alacağı ile ödemelerdeki gecikme nedeniyle sözleşmelerde kararlaştırılan gecikme faizini icra takibine konu yapmış ve itiraz üzerine itirazın iptâli davası açmış, davalı-karşı davacı ... sahibi kooperatif ise; birleştirilen davasında, yüklenici tarafından aleyhine yapılan icra takibinden dolayı borçlu olmadığının tesbitine, eksik işler bedeli, cezai şart alacağı ve fazla ödeme tutarının yükleniciden tahsilini talep etmiş, mahkemece kısmen kabule dair verilen karar taraf vekillerince temyiz edilmiştir.
 
 …
@@ -240,6 +278,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle tarafların sair temyiz itirazl
 
 ## Yargıtay 15. HD 2007/38 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858049100)
+
 İçlerinde müflis ...’in de yer aldığı 12 adet arsa maliki ile yüklenici kooperatif arasında imzalanan 18.08.1992 tarihli sözleşmenin 10.maddesinde son 18 adet tapunun devri 43 konutluk site inşaatının sözleşme koşullarında tamamlanıp teslim edilmesi ve iskân izinlerinin alınması şartına bağlanmıştır. Dava konusu parseller de son aşamada devredilecek bölüm içinde kalmaktadır. Bozma üzerine alınan bilirkişi kurulu raporunda, arsa sahiplerine ait konutlardaki ve ortak alanlardaki tüm imalâtların sözleşme koşullarında tamamlandığı, eksik ve kusurlu imalât bulunmadığı, iskân izinlerinin alınması durumunda davacının tescile hak kazanacağı açıklanmıştır. Davacı kooperatifin başvurusu üzerine sözleşmeye konu 43 adet konuttan 40 adedi için yapı kullanma izin belgesinin alındığı 4325 ada 3 parsel ile 4326 ada 2 ve 11 nolu parsellerdeki üç adet konut için ise yapı kullanma izin belgelerinin alınmadığı dosya kapsamından anlaşılmaktadır. Sözleşmenin 10.maddesindeki düzenlemeye göre bu üç adet konuta ait yapı kullanma izin belgesi eksikliği giderilmedikçe davalı arsa sahibinin tapu devir borcu muaccel hale gelmez ve davacının ferağ hakkı doğmaz.
 
 …
@@ -248,6 +288,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı iflas idaresi yararına
 
 ## Yargıtay 15. HD 2007/5 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858024800)
+
 23.03.1994 tarihli sözleşmede, davalılardan kooperatif yüklenici olarak yer almıştır. Davalılardan ... yükleniciyi temsilen sözleşmeyi imzalamıştır. ... ise kefil olarak sözleşmede yer almıştır. ... ’la ilgili olarak BK.484. maddesindeki koşullar oluşmadığından, kefilliği geçersizdir.
 
 …
@@ -255,6 +297,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı iflas idaresi yararına
 SONUÇ:Temyiz olunan hükmün 2. bentte açıklanan nedenle davalılar ... ve ..., 3. bentte belirtilen nedenle de davalı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/11075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841192800)
 
 Davacı yüklenici olan davalıdan harici satış sözleşmesi ile satın aldığı daire bedelinin tamamını ödedediğini, ancak davalının 13.4.2001 tarihli yazısı ile 10.000 DM çevre düzenlemesi ile ilgili bedeli ödemediği gerekçesiyle sözleşmeye feshettiğini, feshin haksız olduğunu ileri sürerek davalı adına tapu kaydının iptali ile taşınmazın kendisi adına tapuya tesciline ve taşınmazın teslimine karar verilmesini talep etmiştir.
 
@@ -272,6 +316,8 @@ SONUÇ: Davalı tarafça temyiz olunan kararın (1) nolu bentte gösterilen nede
 
 ## Yargıtay 14. HD 2006/9683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852377900)
+
 Mahkemece davalıların 6593 parsele bina inşa ederek elatmalarının kal suretiyle önlenmesine yapı sahiplerinin temliken tescil istemlerinin reddine karar verilmiş, hükmü karşı davacı ve davalılar temyiz etmiştir.
 
 Davacı kooperatif ifrazlar sonucu 6593 parsel sayısını alan taşınmaz üzerine dava dışı arsa sahipleriyle arsa payı devri karşılığı inşaat yapmak üzere 16.03.1993 günlü sözleşmenin yapıldığını, ancak arsa üzerinde davalılara ait yapılar bulunduğunu ileri sürerek elatmalarının önlenmesini ve davalılara ait yapıların yıkımını istemiştir.
@@ -285,6 +331,8 @@ Türk Medeni Kanunun mülkiyet hakkının içeriğini belirleyen 683. maddesi h�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/7000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860476600)
 
 Taraflar arasındaki 09.12.1998 tarihli düzenleme şeklinde gayrimenkul satış vaadi yoluyla inşaat sözleşmesinin 2.maddesinde 6 blok halinde 45 daire ve 7 dükkanın yapılacağı, sözleşmenin 14.maddesinde 6 bloktan oluşacak inşaat ile üzerinde inşaatın yapıldığı arsanın taraflar arasında %43 arsa sahiplerine, %57 müteahhide ait olmak üzere paylaşılacağı belirtilmiş, aynı maddede davacı arsa sahibi ... ile dava dışı diğer arsa sahiplerine ait olacak 20 adet bağımsız bölümün blok ve daire numaraları belirtilmek suretiyle kararlaştırılmıştır. Sözleşmede yapılacak bağımsız bölümlerin belli bir metrekareden küçük yapılamayacağına dair bir düzenleme yer almamıştır. Dosyadaki bilirkişi raporlarından da 6 blok halinde yapılan dairelerde, her bloktaki daireler dikkate alındığında yüzölçümü farklılığı bulunmadığı anlaşılmaktadır.
 Sözleşmede bağımsız bölümlerin belli bir metrekareden küçük yapılamayacağına ilişkin bir düzenleme bulunmadığı ve arsa sahiplerinin alacakları daire ve dükkanlar sözleşmenin 14.maddesi ile belirlendiğine ve 14 maddede belirtilen bağımsız bölümlerin arsa sahiplerine ait olduğunda herhangi bir uyuşmazlık bulunmadığına, davalı yüklenicinin kooperatifin kendisine ait olan daireleri arsa sahiplerine ait dairelerden daha büyük yüzölçümlü yapmadığının anlaşılmasına göre, davacı arsa sahiplerine eksik alanlı bağımsız bölümler teslim edildiğinden sözedilmesi mümkün değildir. Bu durumda arsa sahiplerine eksik alanlı bağımız bölüm verilmesinden dolayı 53.799,00 YTL.lik istemin reddi gerekirken kabulüne karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.

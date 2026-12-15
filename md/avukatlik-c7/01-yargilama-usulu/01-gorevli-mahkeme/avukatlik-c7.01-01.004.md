@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038800100)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu 13/04/2022 tarihli ek kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Mahkememiz dosyasının incelenmesinde; İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesinin 2021/574 E.
 
 …
@@ -35,6 +37,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 12. HD 2024/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007195600)
+
 …
 
 : Dava, taraflar arasında mevcut hizmet sözleşmesinin sona ermesi nedeniyle, iş sözleşmesinde yer alan rekabet yasağına ilişkin hükümlerin ihlal edildiğinden bahisle cezai şart ve maddi tazminat alacağının davalıdan tahsiline ilişkindir. Mahkemece, görevsizlik kararı 7036 sayılı İş Mahkemeleri Kanunu'nun 5. Maddesindeki iş mahkemelerinin görev alanına ilişkin düzenlemeye dayandırılmıştır.7036 sayılı kanunun . maddesinde, "(1) İş Mahkemeleri;.... 6098 sayılı TBKnun ikinci kısmının altıncı bölümünde düzenlenen hizmet sözleşmelerine tabi işçiler ile işveren veya işveren vekilleri arasında, iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlıklarına,.. ilişkin dava ve işlere bakar." denilmiştir.Anılan düzenleme ile mülga 5521 sayılı kanun'un 1. maddesinden farklı olarak, iş kanunu kapsamında kalmayan ve sadece TBK'nın hizmet sözleşmesi hükümlerine tabi çalışanlara ait uyuşmazlıklar da iş mahkemelerinin görev alanına alınmıştır. Gerek 5521, gerekse 7036 sayılı kanunun iş mahkemelerinin görev alanını düzenleyen hükümlerde sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlıklarına bakma görevini iş mahkemelerine vermiştir.
@@ -45,6 +49,8 @@ Aralarındaki fark, İş Kanunu kapsamında kalmayıp sadece TBK'nın hizmet sö
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 19/09/2023 Tarih 2023/164 Esas - 2023/641 Karar sayılı kararın HMK.'nın 353(1)a-3 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı tarafça yatırılan 427 …
 
 ## İstanbul BAM 43. HD 2024/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036273800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Talep dilekçesi ile kurumlardan gelen cevabi yazıların incelenmesinden, Türk bayraklı ... isimli kuruyük gemisinin 20/11/2023 tarihinde Yalova Gürdesan Tersanesinde bulunduğu sırada tehlikeye maruz kaldığı, Kıyı Emniyeti Genel Müdürlüğü tarafından geminin tersaneye güvenli şekilde yanaştırılması konusunda kurtarma hizmeti verildiği, daha sonda davalı kurumun söz konusu kurtarma ve yardım hizmetinden doğan alacağının teminat altına alınması için TTK'nun 1315/3 maddesi hükmüne göre geminin seferine müsaade edilmemesi konusunda Gemi Trafik ve Kılavuz Hizmetleri Daire Başkanlığına, Yalova Bölge Liman Başkanlığına ve İzmit Gemi Trafik Hizmetleri Operasyon Amirliğine yazılar yazdığı, Yalova Liman Başkanlığı'nın Kıyı Emniyeti Genel Müdürlüğü'nün 20/11/2023 tarihli yazısına istinaden geminin kaydına seferden men şerhi koydu görülmüştür.
 
@@ -84,10 +90,14 @@ Sonuç olarak; davacının, iş akdi sona ermesinden sonraki davalının eylemle
 
 ## İstanbul BAM 37. HD 2023/3346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976104700)
+
 İSTANBUL ANADOLU 13. ASLİYE TİCARET MAHKEMESİ ise, "... ticari aracılık işinin geçici nitelik taşıdığı durumlarda ticari işler tellallığından söz ermek olanaksızdır. Eldeki davada, davacının ticari simsarlık işini sürekli olarak yapmadığı, davalıya şirkete geçici olarak yukarıda bahsedildiği şekilde hizmet verdiği anlaşılmaktadır. Öte yandan davalı tacir de değildir. Bu durumda uyuşmazlık ticari nitelik taşımadığından, davanın Asliye Hukuk Mahkemesi olduğu..." gerekçesiyle görevsizlik yönünde karar verilmiştir. TBK'nın 502. maddesinde, vekalet sözleşmesi, "Vekâlet sözleşmesi, vekilin vekâlet verenin bir işini görmeyi veya işlemini yapmayı üstlendiği sözleşmedir. Vekâlete ilişkin hükümler, niteliklerine uygun düştükleri ölçüde, bu Kanunda düzenlenmemiş olan işgörme sözleşmelerine de uygulanır." şeklinde tanımlanmıştır. Taraflar arasındaki Danışmanlık ve Hizmet Sözleşmesinin konusu "Sakarya İli Karasu İlçesi ...
 Mevkii'nde bulunan davalının murisine ait yaklaşık 80.000 dönüm miktarındaki taşınmazın davalı adına intikalen tescil edilmesi içi gerekli olan idari ve yasal işlemleri tamamlamak ve davalı adına tescilini sağlamak yine Türkiye Cumhuriyeti sınırları içerisindeki menkul ve gayrimenkullerin tespitinin, hukuki ve idari yollardan araştırılarak tespit, tescil ve tahsilinin yapılması" şeklindedir. Davacı taraf bu sözleşmenin haksız feshi nedeniyle uğramış olduğunu iddia ettiği zararını talep etmektedir. Taraflar arasında yapılan sözleşmenin konusu ve dava dilekçesindeki iş görme edimine ilişkin yapılan açıklamalara göre taraflar arasındaki sözleşmesel ilişkinin vekalet sözleşmesi olduğu, davanın mutlak veyahut nisbi ticari dava olması gerektirir bir yanının bulunmadığı, dolayısıyla HMK'nın 2 maddesi uyarınca davaya bakmak görevinin Asliye Hukuk Mahkemesine ait olduğu anlaşılmaktadır.
 
 ## İstanbul BAM 44. HD 2023/1115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945675100)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın 1.nolu ... ve 2.Nolu davalı ... yönünden kısmen Kabulüne, Kısmen Reddine,Bu davalıların, Bakırköy ... İcra Müdürlüğünün ... esas sayılı takip dosyasındaki talebe itirazının 79.410,89 TL asıl alacak üzerinden iptaline ve takibin talepnamedeki sair koşullarla devamına, fazlaya dair asıl alacak talebinin reddine, Yazılı sözleşmeye istinaden bu davalıların dosyaya konu borçtan müteselsilen sorumlu olduklarını,Dava dilekçesindeki 3 nolu davalı ...
 
@@ -120,6 +130,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 15. HD 2023/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872205200)
+
 Grup beyanlarında da açıkça belirtildiği tespit edildiğini, hem ticari defterlerinde tespit edildiğini hem de davacı tarafından davalının işi tam yaptığı beyan edilmiş olmasına rağmen işbu davanın açılmasının hukuka aykırı olduğunu belirterek, davanın derdestlik sebebiyle usulden reddine, davayı yasal süresinde ayıp ihbarında bulunmadığı için ileri sürelemez olan dava sebeplerinin reddine, davacının zamanaşımına uğrayan alacaklarının tamamının reddine, davanın esasına girilecek olması halinde, haksız davanın esastan reddine karar verilmesini talep etmiştir.Mahkemece, mahkemenin faaliyete başladığı 01.09.2021 tarihinden önce açılmış olan davalar yönünden görevli mahkemenin, davanın açıldığı tarihte görevli olan Asliye Hukuk Mahkemeleri olduğu, mahkemelerin görevinin kamu düzenine ilişkin olduğu, kamu düzeninin ve göreve ilişkin dava şartının yargılamanın her aşamasında nazara alındığı, buna göre dava tarihi itibariyle görevli olmayan mahkemenin yargılamaya devam edilmesinin hukuki dayanağının olmadığı gerekçesiyle, devir kararı veren mahkeme tarafından usulüne uygun görevsizlik kararı verilmemesi nedeniyle görev yönünden olumsuz görev uyuşmazlığı bulunmadığından görevsizliğine,
 görev dava şartı yokluğundan davanın usulden reddine karar verilmiştir.Mahkemece 21/10/2022 tarihli ek karar ile, HMK 20. maddesinin 1. fıkrası gereği görevsizlik veya yetkisizlik kararı verilmesi halinde, taraflardan birinin, bu karar verildiği anda kesin ise bu tarihten, süresinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde kararı veren mahkemeye başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesinin gerektiği gerekçesiyle, taraflarca görevsizlik kararının kesinleştiği tarihten itibaren iki haftalık kesin süre içerisinde dosyanın yetkili, görevli mahkemeye gönderilmesi için süresinde mahkememize başvuru olmadığından, 6100 sayılı HMK'nın 20. maddesinin 1. fıkrası gereğince davanın açılmamış sayılmasına karar verilmiştir.Davacı vekili ek karara yönelik istinafında, davacının azledilen vekili Av. ...'in görevi 05.10.2021 tarihi itibari ile son bulduğunu, 03/12/2021 tarihinde dosyaya vekaletinin sunulduğunu, mahkemece 24/12/2021 tarihli duruşmada vekil olarak dava ve duruşmalara kabulüne karar verildiğini, akabinde
 dava tarafınca takip edildiğini, gerekçeli kararın tebliğinin istendiğini, davacıyı temsil edilebilmesi ve gerekli usulü işlemlerin gerçekleştirilebilmesi adına tebligatların kendilerine yapılması gerekmesine rağmen azledilen vekil Av. ...'e yapıldığını, bu sebeple ilgili süreler içerisinde tarafınca işlem yapılamadığından dosyanın hiç açılmamış sayılmasına karar verildiğini, işbu kararın dahi azledilen vekil Av. ...'e tebliğ edildiğini, akabinde ısrarla talep edilmesi sebebiyle mahkemece tarafına da tebliğ edildiğini ve istinafa başvurabilme safhasına henüz geçebildiğini, davacının vekili olması hususu şüphesiz olduğunu, 7201 Sayılı Tebligat Kanunu’nun 11, Avukatlık Kanunu’nun 41 ve HMK. nun 73, 81, 82, 83. maddeleri gereğince vekil ile takip edilen işlerde tebligatın vekile yapılmasının zorunlu olduğunu, dosyanın görevli mahkemeye gönderilmesi için tarafına tebliğ tarihinden itibaren 2 haftalık süre verilmiş olan gerekçeli kararın tebliğ edilmemesi sebebiyle ilgili sürelerin işlemediğinin ve kararın kesinleşmediğinin kabulünün gerektiğini, aksinin davacı açısından haksızlık ve mağduriyet yaratacağını belirterek, mahkemenin ek kararının kaldırılmasına karar verilmesini talep
@@ -127,10 +139,14 @@ etmiştir.Taraflar arasındaki uyuşmazlık TBK 470 ve devamı maddelerinde yer 
 
 ## İstanbul BAM 3. HD 2022/3223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839590400)
+
 Davacının bağlı bulunduğu ticaret sicil kayıtlarının, esnaf oda kayıtlarının, vergi kayıtları ve vergi matrahlarının getirilmesi, han- gi usule göre defter tuttuğunun, Bakanlar Kurulu kararnamesindeki gelir sınırına göre işletmelerinin esnaf işletmesi veya tacir kapsamında kalıp kalmadığının araştırılması, buna dair delillerin topla- narak karar yerinde tartışılması, neticede; davacının tacir vasfı taşıması halinde Ticaret Mahkemesi sıfatıyla yargılamaya devam olunması, tacir olmaması halinde ise görevsizlik kararı verilerek dos- yanın Asliye Hukuk Mahkemesi 'ne gönderilmesi gerekmektedir." denilerek davalının istinaf başvuru- sunun kabulüne , HMK'nın 353/1-a-6 maddesi uyarınca kararın kaldırılmasına karar verilmiştir. İlk Derece Mahkemesi'nce yeniden yapılan yargılama sonunda ; davacının tacir olduğu tespit edilmekle esasa ilişkin olarak "DAVANIN KABULÜ ile davacının İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyasına borçlu olmadığının tespitine, takibin iptaline" karar verilmiştir. İstinaf Başvurusu:
 Hüküm davalı vekili tarafından istinaf edilmiştir.Davalı vekili istinaf dilekçesinde; -Ticari uyuşmazlıkta arabuluculuk yoluna başvurulmadığını, -Dava konusu ... nolu tesisata ait mahalde 07/05/2018 tarihinde yapılan kontrol- de; kaçak elektrik kullanımı tespit edilerek davalı adına ... seri numaralı kaçak tespit tutana- ğının düzenlendiğini, aynı ... tesisat numaralı mahalde ... adına 05/05/2009 tarihinde abonelik kaydı bulunduğunu,ancak 20/05/2016 tarihinde aboneliğin feshedildiğini, 20/05/ 2016- 22/03/2017 tarihleri arasında mahalde herhangi bir abonelik kaydı bulunmadığını, - Müvekkil şirket tarafından yapılan hesaplama ve tahakkuklandırılan fatura borcunun tamamen kaçak kullanım tarihindeki mevzuat hükümlerine uygun olarak yapıldığını, herhangi bir hata bulunmadığını, - Bilirkişi raporuna vaki itirazlarının dikkate alınmadığını, raporun denetime elverişli olmadığını beyanla kararın kaldırılmasını istemiştir. 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; 1-Arabuluculuğa ilişkin dava şartı yönünden; Menfi tespit davası 6100 sayılı HMK’nın 106.
 
 ## İstanbul BAM 13. HD 2022/1811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835728500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/01/2022 tarih 2021/179 Esas - 2022/20 Karar sayılı kararında;" Dava, dava dilekçesindeki beyana göre, taraflar arasında davalının davacı şirkette çalıştığı dönemde sözlü mal alım-satım sözleşmesi bulunduğu, bedelin peşin ödenmesine rağmen malın teslim edilmediği iddiasıyla bedelin iadesi istemine ilişkin alacak davasıdır.
 
@@ -144,6 +160,8 @@ gerekçesi ile görevsizlik nedeniyle davanın usulden reddine karar verilmişti
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun usulen KABULÜ ile; İstanbul 2. Asliye Ticaret Mahkemesi'nin 14/01/2022 tarih ve 2021/179 Esas - 2022/20 Karar sayılı kararının HMK' nın 353/1-a3 maddesi gereğince KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2022/1785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831832100)
 
 Davacı vekili,....günü ....sevk ve idaresinde bulunan .... plakalı aracın seyir halinde iken kaza yapması sonucu araçta yolcu olarak bulunan müvekkilinin ağır yaralandığını, tedavi gördüğünü, kazada müvekkilinin kusurunun bulunmadığını, kazaya sebebiyet veren aracın kaza tarihinde davalı nezdinde Zorunlu Ferdi Koltuk Sigortası ile sigortalı olduğunu belirterek şimdilik ... TL maddi tazminatın davalı sigorta şirketinden alınarak müvekkiline ödenmesini talep etmiştir.
 
@@ -174,6 +192,8 @@ Bu açıklamalardan sonra somut olaya bakıldığında; davacı avukatın ortakl
 HMK'nun 353/1.a-3 maddesi uyarınca Denizli Asliye Ticaret Mahkemesi'nin ... Esas, ... Karar sayılı ve 07/07/2020 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/1140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779585600)
 
 G E R E K Ç E: İtirazın iptali talepli davanın dayanağı alacağın, ... kodlu, 28/08/2018 başlangıç ve 26/12/2018 itfa/vade tarihli Finansman Bonosu'ndan kaynaklandığı, mahkemece davalının itfa tarihinde ödeme yapmadığından bahisle davanın kabulüne karar verdiği anlaşılmıştır. Davalı vekili davanın esasına yönelik istinaf sebebi ileri sürmemiş, yargılamanın Tüketici Mahkemelerinde yapılması gerekirken görevsiz olan Asliye Ticaret Mahkemesinde yapıldığını, mahkeme kararının görevsizlik nedeniyle kaldırılması gerektiğini ileri sürmüştür. İstinaf incelemesi 6100 Sayılı HMK 355. Madde gereğince ileri sürülen istinaf sebepleri ve kamu düzeniyle ilgili sebeplerle sınırlı olarak yapılmıştır. "Finansman Bonolarının Hukuki Niteliği-... { Uludağ Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi Mart-Kasım 1990}" makalesinde, Finansman bonolarının, "mevduat toplayan bankalar dışında anonim ortaklıkların borçlu sıfatıyla düzenleyip, Kurul'dan alacakları izin çerçevesinde iskonto esası üzerine sattıkları, nama, emre ve hamiline yazılabilen, menkul kıymet ve kıymetli evrak niteliğindeki borç senetleri" olarak tarif edildiği, Kurul Tebliği'nin 1.
 Maddesinde finansman bonolarının kıymetli evrak niteliğinde bulunduğunun açıkça belirtildiğini, TK 557. Madde de kıymetli evrakın özelliklerinin "Kıymetli evrak bir senettir, kıymetli evrakta hak senette mündemiçtir, kıymetli evrakta hak ile senet arasında sıkı bir bağ vardır" olarak belirtildiğini, finansman bonolarının kıymetli evrak dışında, bir diğer özelliğinin Menkul Kıymet niteliğinde bulunduğu.... 29/12/1988 tarihli tebliğ ile finansman bonolarının emre veya hamiline düzenlenebileceği, hüküm bulunmayan hallerde TK'nun kıymetli evraka ilişkin hükümlerinin uygulanacağının düzenlendiği" açıklanmıştır. Davacı vekilinin istinaf dilekçesine cevabında, müvekkilinin ticari kar amacıyla hareket ettiğini tüketici olmadığını beyan ettiği anlaşılmıştır.

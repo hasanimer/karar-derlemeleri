@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876926400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 17/04/2019 tarih 2018/1021Esas - 2019/468 Karar sayılı kararında;"Dava, 06/10/2016 tarihli sözleşmeden kaynaklı maddi tazminat ve yargılama giderleri ve ücreti vekaletin karşı tarafa yükletilmesine karar verilmesi talebinden ibarettir.Taraflar arasında düzenlenen 06/10/2016 tarihli sözleşme ihtafsız olup, ihtilafın davacı elinde iken arızalandığı iddia edilen makinenin teslim tarihinden, yeni makinenin kendilerine teslim edilen tarihe kadar geçen sürede makinedeki arızanın sözleşme kapsamında ve garanti kapsamında ise günlük cezai şart talep edilebilecek ise miktarı noktasından toplandığı anlaşıldı.
 
 …
@@ -35,6 +37,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 13. HD 2022/2013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849702800)
+
 Taraflar arasında yazılı bir sözleşme bulunmamakla birlikte, davalı tarafından düzenlenen satış faturası incelendiğinde, 1 adet 06 IIP 6S Komple klima montaj açıklamasının bulunduğu, ancak montaj bedelinin faturada ayrıştırılmadığı, KDV dahil fatura tutarının 2.250,00-TL olduğu, diğer ifade ile ayrı bir montaj ve işçilik bedeli kararlaştırılmadığı anlaşılmaktadır. Şu halde satış sözleşmesinde davalının asli edim yükümü satılan klima ünitesini teslim etmek olup, montaj yan edim yükümü niteliğindedir. Yan edim yükümlerinin, asli edim yükümünden ayrı olarak ifası talep edilebileceği gibi, yan edim yükümünün gereği gibi ifa edilmemesi halinde TBK'nun 112/1 fıkrası gereğince sözleşmenin müspet ihlaline ilişkin genel hükme başvurmak gerekecektir.
 Mahkemece tüm deliller toplandıktan sonra aldırılan bilirkişi heyet raporunda; araç üzerine sonradan monte edilen klima sistemine ait elektrik tesisatına takılan rölenin aşırı ısınması nedeniyle, diğer yanıcı kabloları tutuşturmasıyla yangının çıktığının, araca monte edilen klima sistemi elektrik tesisatına takılan rölenin sigorta tablasının altına koyulması nedeniyle rölede meydana gelen aşırı ısınmadan dolayı sigorta tablasının altında bulunan tesisatın kavrulduğunun buna müteakip tesisatta kısa devre oluşarak tesisat ve sigorta tablasında alevli yangının ortaya çıktığının, akabinde yangının aracın ön kısım karoser aksamına da sirayet ettiğinin, özetle yangının davalı tarafça davalıya satılan ve montajı yapılan klima siteminin elektrik tesisatına montaj için takılan rölenin aşırı ısınması nedeniyle oluştuğunun tespit edildiği görülmüştür. Şu halde esasında yangının ve hasarın ortaya çıkışına montaj işlemindeki hatanın sebep olduğu tespit edilmiş olup, satış sözleşmesine konu klima ünitesinin kendisinde bir ayıp olduğu teknik yönden tespit edilememiştir.
 
@@ -47,6 +51,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-Davalının istinaf başvurusunu
 
 ## Ankara BAM 26. HD 2022/1903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814331400)
+
 Davalı ... Sigorta AŞ vekili cevap dilekçesinde; Dava açılmadan önce gerekli belgelerle başvuru yapılmadığını, başvurunun usulüne uygun olmaması sebebiyle öncelikle davanın usulden reddi gerektiğini, davalının sorumluğunun poliçe limiti dahilinde olabileceğini, kusur tespiti için Trafik İhtisas Dairesinden rapor alınması gerektiğini, geçici göremezlik ve bakıcı gideri tazminat talebinin reddi gerektiğini, avans faizi isteminin yasaya uygun olmadığını; dava tarihinden yasal faiz istenebileceğini, hatır taşımasından ötürü indirim gerektiğini savunarak davanın reddini istemiştir.
 
 …
@@ -56,6 +62,8 @@ Maddesinde sigorta teminatı dışında tutulmadığından, davacının bakıcı
 Hukuk Dairesinin 2012/5743-2013/4496 sayılı, 01.04.2013 tarihli ilamı vb) göre davacının bakıcı gideri tazminatının da davalı tarafa izafe edilen %75 kusur oranına göre kabulüne karar verilmesi gerekirken, hangi zararın teminat kapsamında olup olmadığı ve hukuki değerlendirme hakime ait olup bu hususta bilirkişi görüşü dahi alınmaması gerekmekte iken, bilirkişinin görev ve yetki sınırını aşarak raporunda belirttiği “genel şartlardaki düzenlemeye göre bakıcı ücreti talep edilemeyeceği” görüşünün mahkemece esas alınarak bakıcı gideri tazminatının reddine karar verilmesi doğru görülmediğinden, davacı vekilinin bu konuya ilişkin istinaf talebinin kabulü ile yerel mahkeme kararının kaldırılması ve yeniden hüküm kurulması gerekmiştir.
 
 ## İstanbul BAM 16. HD 2022/1732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816489700)
 
 DELİLLER: \* 15.06.2016 tarihli bilirkişi raporunda;
 "..." sıfatının davanın taraflarına ait ürünlerden (davacıya ait) " ..." ile bütünleşmiş olduğu, davalı tarafın "..." şeklinde yapmış olduğu reklamların, TTK'nun 54. maddesi vd. hükümleri çerçevesinde davacının ürünlerinin bilinirliğinden, emeğinden faydalanılmaya yönelik olduğu, bu yönü ile parazit rekabet teşkil eder nitelikte olduğu, ayrıca davacıya ait ürünler ile karıştırılmaya sebebiyet verebilecek şekilde kullanılmış olduğu, belirtilen sebeplerle davalı fiilinin TTK'nun 55/I,a-4 maddesi anlamında haksız rekabet teşkil edeceği, dava konusu markalı ürünlerin, davacı tarafça hangi zaman aralıkları itibarıyla satışının gerçekleştirildiği ve davalı tarafın haksız rekabet oluşturan eylemleri nedeniyle uğrandığı belirtilen zararın hesabına elverişli net satış, maliyet ve kârlılıklarına ilişkin verilere dava dosyasında rastlanmadığı gibi, bu faaliyet verilerinin seyrinde değişim bulunup bulunmadığı ile ilgili finansal yönden tespit ve analiz yapmaya elverişli verilere de rastlanmadığı, ancak somut olayda olduğu gibi zararının varlığı mevcut olup, miktarının belirlenemediği hallerde TBK md.50 ve 51 (BK'nun 42. ve 43) maddeleri gereğince zararın boyutu hakim tarafından belirlenerek,
@@ -71,6 +79,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 
 ## İstanbul BAM 44. HD 2022/1345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815475300)
+
 Karar aleyhine davalı tarafça istinaf yasa yoluna başvurulmuştur.1-Mahkemenin gerekçeli kararında; "Davanın İstanbul 2 FSHM'nin 2017/243 sayılı tecavüzün tespiti meni davası ile birleştirilme istenmiş isede; mevcut davanın hükümsüzlüğe ilişkin olup birleştirilmesi zorunlu olmadığından, talep yerinde görülmediğinden, davanın esasına girildiği," belirtilmiştir. İstanbul 2. FSHHM’nin 2017/243 Esas sayılı dava dosyası getirtilmeden birleştirme talebinin reddine karar verilmiştir. İstanbul 2. FSHHM’nin 2017/243 Esas sayılı dava dosyasından yazılan 20/04/2017, 24/12/2017, 01/06/2018, 24/02/2019 tarihli dosya inceleme talepli müzekkere içeriklerinden davanın konusunun; marka hakkına tecavüzün tespiti, önlenmesi ve giderilmesine ilişkin olduğu tespit edilmiş ise de; davalı tarafça davada "hükümsüzlük" talebinin bulunduğu da iddia edildiğinden, gelen yazı cevabından taraflardan ... ... Tic. Ltd.
 Şti. ve ... her iki davada ortak taraf olup, marka hukukundan doğması sebebiyle, sebep benzerliği mevcut olduğundan, bu hali ile HMK 166. maddesindeki "biri hakkında verilecek kararın diğerini etkileyecek olması" koşulunun varlığının ve mahkemece re'sen dikkate alınması gereken HMK 114/1-ı bendindeki "aynı davanın daha önceden açılmış ve halen görülmekte olmaması" dava şartı eksikliğinin tespiti için dosyanın fiziken yada Uyap üzerinden getirtilerek incelenmesinin zorunlu olduğunun dikkate alınmaması usule aykırı olduğundan, istinaf sebebinin kabulüne karar verilmesi gerekmiştir. 2-Davalı taraf cevap dilekçesinde 3 numaralı delil olarak; İstanbul 4. Fikri ve Sınai Haklar Hukuk Mahkemesi 2015/148 Esas sayılı dosyası kapsamında tanzim edilen bilirkişi heyeti raporu ve tüm dosya kapsamına dayanmış "Dosyanın tamamının onaylı bir suretinin celbini talep ederiz." sözleri ile getirtilmesini talep etmiş, İstanbul 4. FSHHM'nin 2015/148 esas sayılı olup mahkemenin kapatılarak devir edildiği İstanbul 2. FSHHM'nin 2017/243 esasını alan dosyanın mahkemece UYAP üzerinden veya fiziken getirtilmediği tespit edilmiştir.
 HMK 195. maddesinde; tarafların ellerinde bulunmayan ve incelenmesine karar verilen delillerin getirtilmesi için mahkemece ilgili resmi makamlara bu husus bildirilir.
@@ -83,6 +93,8 @@ HMK 197/1. maddesinde; kanunda belirtilen haller dışında, deliller davaya bak
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf isteminin KISMEN KABULÜ ile;2- Bakırköy 1. Fikri Ve Sınaî Haklar Hukuk Mahkemesi'nin 05/07/2018 tarih, 2017/428 E. 2018/254 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2022/750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760592200)
 
 Şti., davalının İçişleri Bakanlığı, davanın konusunun "2010 yılı İSKİ Bakırköy-Bahçelievler Şube müdürlükleri mesuliyet sahası içerisinde bozuk, çökük, hasarlı ve hizmet dışı kalmış mevcut atıksu ve içme suyu hatlarında kısmi yenileme ve rehabilitasyon işi" ihalesi üzerinde kalan ve sözleşme imzalayan davacının anılan ihale kapsamında taahhüdünü yerine getirmediğinden bahisle 1 yıl süre ile ihalelere katılmaktan yasaklanmasına ilişkin idare işleminin iptali istemine ilişkin olup, mahkemece idarenin ihtarnamesinde verilen iş emirlerine ait bazı iş kalemlerinin iş programına uygun yapılmadığının belirtilmesine rağmen, idarenin ihtiyaç durumuna göre işin başlangıcında peyder pey iş emirleri verildiği, bu itibarla uyuşmazlıkta onaylı bir iş programından bahsedilemeyeceği, gibi iş programına uygun olarak yapılmadığı belirtilen A.110, A.120, A.131, B.428 poz numaralı iş kalemlerinde işin yapılabilmesi için trafik ve kazı izinlerinin idarece alınması gerektiği idarenin ise izinleri almadığını cevabi dilekçesinde açıkça belirttiği, işin gecikmesinde idarenin kusuru bulunduğu, bu tür hallerde sözleşme gereğince süre uzatım kararı verilmesi gerektiği, ihtarname ile yükleniciye eksik işleri
 tamamlaması için verilen 10 günlük sürenin makul olmadığı gerekçesi ile işlemin iptaline karar verilmiştir. Alınan bilirkişi raporlarına ve hak ediş raporlarına göre fesih tarihi itibarıyla işin tamamlanma oranı %88.90 oranındadır. Bilirkişilerce verilen ilk raporda feshin haklı olduğu belirtilmiş ise de birleşen dava kapsamında ve itirazlar üzerine alınan ek raporla dosyaya sunulan idare mahkemesi kararı da gözetilerek yapılan değerlendirme sonucunda feshin haksız olduğu eksik bırakılan işlerin tamamlanması için iş sahibi idarece yükleniciye tanınan sürenin makul olmadığı belirtilmiş olup.
@@ -116,6 +128,8 @@ Dosya arasına aldırılan ve ilk rapordan farklı heyetçe hazırlanan17/08/202
 Ancak bilirkişiler davacının hakedişinin sözleşme kapsamında mı yoksa işin sonunda ortaya çıkacak nihai tonaj üzerinden mi yapılacağı hususlarının hukuki değerlendirmeyi gerektirdiğini düşünerek terditli hesaplama yapmışlardır. Buna göre; hukuki anlamda davacıya yapılacak ödemenin sözleşmede belirtilen tonaj üzerinden hesaplanması gerektiği yönünde bir değerlendirme yapması durumunda davacının sözleşmenin yapıldığı 29/01/2014 tarihi itibari ile; Bakü Towers işi için 10.660 ton x 20 TL/ Ton = 213.200,00 TL, Bakü Property işi için 2.247 ton x 20 TL/ ton = 44.940,00 TL olmak üzere toplamda 258.140,00 TL olduğu, hukuki anlamda davacıya yapılacak ödemenin nihai tonaj üzerinden hesaplanması gerektiği yönünde bir değerlendirme yapması durumunda davacının sözleşmenin yapıldığı 29/01/2014 tarihi itibari ile; Bakü Towers işi için 12.800 ton x 20 TL/ ton = 45.600,00 TL, Bakü Property için 2.280 ton x 20 TL/ ton = 45.600,00 TL olmak üzere toplamda 301.600,00 TL alacaklı olduğu şeklinde görüş bildirildiği görülmüştür.
 
 ## Kayseri BAM 6. HD 2022/436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731222300)
 
 Davalı vekili cevap dilekçesinde; dava konusuyla ilgili olarak İstanbul Anadolu 1.
 

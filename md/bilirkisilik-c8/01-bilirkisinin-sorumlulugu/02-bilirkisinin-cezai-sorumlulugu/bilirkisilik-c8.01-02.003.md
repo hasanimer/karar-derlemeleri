@@ -35,6 +35,8 @@ Katılan ...Ş. vekilinin temyiz dilekçelerinde yer alan "...Katılan ...'ın m
 
 ## Yargıtay 8. CD 2018/13600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471634600)
+
 İçtihat Metni" Gerçeğe aykırı bilirkişilik yapmak suçundan şüpheliler ... ve ... haklarında yapılan soruşturma evresi sonucunda, Didim (Yenihisar) Cumhuriyet Başsavcılığınca verilen 06.03.2017 tarihli ve 2016/2706 soruşturma, 2017/579 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin Söke Sulh Ceza Hakimliğinin 29.05.2017 tarihli ve 2017/1556 değişik iş sayılı kararını kapsayan dosya incelendi.
 
 …
@@ -42,6 +44,8 @@ Katılan ...Ş. vekilinin temyiz dilekçelerinde yer alan "...Katılan ...'ın m
 Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nın ihbarname içeriği bu itibarla yerinde görüldüğünden, Söke Sulh Ceza Hakimliği'nin 29.05.2017 gün, 2017/1556 değişik iş sayılı itirazın reddine ilişkin kararının CMK.nun 309. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. CD 2018/8155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/439593600)
 
 Müştekinin sanığa atılı gerçeğe aykırı bilirkişilik suçundan dolayı doğrudan zarar görme ihtimali bulunduğundan katılma talebinin reddine ilişkin kararın kaldırılarak CMK'nun 237/2. maddesi uyarınca katılma talebinin kabulü ile katılan vekilinin temyizine hasren yapılan incelemede;
 
@@ -51,6 +55,8 @@ Yasaya aykırı, katılan vekilinin temyiz itirazı bu itibarla yerinde görülm
 
 ## Yargıtay 8. CD 2018/7796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437919500)
+
 Gerçeğe aykırı bilirkişilik yapma suçundan şüpheliler ..., ... ve ... haklarında yapılan soruşturma evresi sonunda Bursa Cumhuriyet Başsavcılığınca verilen 21/07/2016 tarihli ve 2016/13906 soruşturma, 2016/30960 sayılı kovuşturmaya yer olmadığına dair karara yönelik müşteki tarafından yapılan itirazın reddine ilişkin mercii Bursa 1. Sulh Ceza Hakimliğinin 31/08/2016 tarihli ve 2016/3162 değişik iş sayılı kararını kapsayan dosya incelendi.
 
 …
@@ -58,6 +64,8 @@ Gerçeğe aykırı bilirkişilik yapma suçundan şüpheliler ..., ... ve ... ha
 Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nın ihbarname içeriği bu itibarla yerinde görüldüğünden, Bursa 1. Sulh Ceza Hakimliği'nin 31.08.2016 gün, 2016/3162 değişik iş sayılı itirazın reddine ilişkin kararının CMK.nun 309. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. CD 2018/1977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406698200)
 
 İçtihat Metni"Rüşvet almak ve vermek, gerçeğe aykırı bilirkişilik veya tercümanlık yapmak suçlarından sanıklar ..., ..., ... ve ... haklarında açılan davada, eylemin 5237 sayılı Türk Ceza Kanununun 204/2. maddesinde düzenlenen resmî belgede sahtecilik suçunu oluşturduğundan bahisle mahkemenin görevsizliğine, dosyanın Tunceli Ağır Ceza Mahkemesine gönderilmesine dair Tunceli Asliye Ceza Mahkemesinin 03/05/2017 tarihli ve 2017/100 esas, 2017/145 sayılı kararına karşı yapılan itirazın reddine ilişkin Tunceli 1. Ağır Ceza Mahkemesinin 30/06/2017 tarihli ve 2017/290 değişik iş sayılı kararının;
 
@@ -67,12 +75,16 @@ Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görüld�
 
 ## Yargıtay 8. CD 2017/12134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373965400)
+
 Katılan .... Şirketinin davacısı olduğu Gaziantep Asliye Ticaret Mahkemesi'nin 2011/106 Esas sayılı dosyasında bilirkişi olarak görevlendirilen sanığın davacı şirketin 2010 yılı yevmiye defterinin kapanış tasdiki olmasına rağmen kapanış tasdiki yapılmadığı şeklinde rapor düzenlemesi nedeniyle gerçeğe aykırı bilirkişilik yaptığının iddia edildiği olayda; katılan şirketin davacısı olduğu Gaziantep Asliye Ticaret Mahkemesi'nin 2011/591 Esas sayılı dosyasına sunulan bilirkişi mali müşavir ... ... tarafından düzenlenen raporda şirketin 2010 dönemi yevmiye defterinin Gaziantep .... Noterliği'nin 31.01.2011 ve .... tasdik no ile kapanış tasdikinin yapıldığının ve Gaziantep ...
 Noterliği'nin cevabi yazılarına ve ekli belgelerine göre de katılan şirketin yevmiye defterinin kapanış tasdikinin yapıldığının belirtilmesi karşısında, maddi gerçeğin hiçbir kuşkuya neden olmayacak şekilde ortaya çıkması bakımından katılan şirkete ait 2010 dönemi yevmiye defterinin temini ile bizzat mahkemece gözlem yapılması ve gerekirse bilirkişiden yeniden rapor alınmak suretiyle ... yılı yevmiye defterinin kapanış tasdiğinin bulunup bulunmadığının kesin olarak saptanıp sanığın hukuki durumunun buna göre tayin ve takdiri gerekirken eksik araştırmayla yazılı şekilde hüküm kurulması, …
 
 Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 20. HD 2017/4832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360738600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin .... Merkez Tekkeköy 1096 parsel sayılı taşınmazı Milli Emlak Müdürlüğü'nün düzenlediği ihaleden satın aldığını ve adına tescil ettirdiğini, daha sonra Mahkemenin 1996/974 Esas - 1997/901 Karar sayılı dosyasında bu taşınmaz hakkında açılan tapu iptali ve tescil davasının kabul edilerek orman vasfıyla Hazine adına tesciline karar verildiğini ve kararın kesinleşerek tapuda tescil işleminin de tamamlandığını, müvekkili iyi niyetli üçüncü kişi konumunda olduğundan yaptığı masrafların tahsili için açtığı davada alınan bilirkişi raporunda taşınmazın orman niteliğinde olmadığının belirlendiğini, bunun da mahkemenin 1996/974 Esas - 1997/901 Karar sayılı dosyasındaki yargılamanın yenilenmesini gerektirdiğini ileri sürerek yargılamanın yenilenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -86,6 +98,8 @@ Davacı tarafça gerçeğe aykırı bilirkişi raporuna dayanılarak taşınmaz�
 
 ## Yargıtay 5. CD 2017/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294793800)
+
 İhaleye fesat karıştırma,7201 sayılı Tebligat Kanununa muhalefet, görevi kötüye kullanma, gerçeğe aykırı bilirkişi veya tercümanlık yapma ve güveni kötüye kullanma suçlarından şüpheliler ... ve arkadaşları haklarında yapılan soruşturma evresi sonucunda Antalya Cumhuriyet Başsavcılığınca verilen 29/01/2014 tarihli ve 2012/57733 sayılı ek kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin mercii Manavgat 1. Ağır Ceza Mahkemesinin 03/04/2014 tarihli ve 2014/700 Değişik İş sayılı kararının;
 
 …
@@ -93,6 +107,8 @@ Davacı tarafça gerçeğe aykırı bilirkişi raporuna dayanılarak taşınmaz�
 Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görüldüğünden talebin kabulü ile Manavgat 1. Ağır Ceza Mahkemesince verilen 03/04/2014 tarihli ve 2014/700 Değişik İş sayılı Kararın CMK'nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. CD 2016/15148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279716700)
 
 İçtihat Metni"Gerçeğe aykırı bilirkişilik yapma suçundan şüpheliler ... ve ... haklarında yapılan soruşturma evresi sonucunda, Bursa Cumhuriyet Başsavcılığınca düzenlenen 09/08/2011 tarihli ve 2011/46340 sorutturma, 2011/21910 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin Yalova Ağır Ceza Mahkemesinin 02/11/2011 tarihli ve 2011/1980 müteferrik sayılı kararına karşı Bakanlığımızca kanun yararına bozmaya başvurulması üzerine Yargıtay 4.
 Ceza Dairesinin 27/06/2012 tarihli ve 2012/5980 esas, 2012/15655 karar sayılı ilâmı ile bozulmasına müteakip, itirazın kabulüne, kovuşturmaya yer olmadığına dair kararın kaldırılmasına dair aynı Mahkemenin 07/09/2012 tarihli ve 2012/2079 değişik iş sayılı kararı üzerine, adı geçen sanıklar hakkında Bursa Cumhuriyet Başsavcılığınca düzenlenen 18/12/2012 tarihli ve 2012/57093 sorutturma, 2012/39213 sayılı kovuşturmaya yer olmadığına dair karara karsı yapılan itirazın reddine ilişkin anılan Mahkemenin 27/02/2013 tarihli ve 2013/293 değişik iş sayılı kararınının, Adalet Bakanlığınca yasa yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 08/07/2013 gün ve 238688 sayılı istem yazısıyla dava dosyası Dairemize gönderilmekle incelendi:
@@ -102,6 +118,8 @@ Ceza Dairesinin 27/06/2012 tarihli ve 2012/5980 esas, 2012/15655 karar sayılı 
 Yalova Ağır Ceza Mahkemesinin 27.02.2013 tarihli ve 2013/293 değişik iş sayılı kararının, 5271 sayılı CMK’nın 309.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. HD 2016/11783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/271533500)
 
 Dava, haksız şikayet nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir.
 
@@ -121,6 +139,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 5. CD 2016/8056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/239722300)
+
 İçtihat Metni"Görevi kötüye kullanma ve gerçeğe aykırı bilirkişilik yapma suçlarından şüpheliler ..., haklarında yapılan soruşturma evresi sonunda İstanbul Cumhuriyet Başsavcılığınca verilen 03/11/2015 tarihli ve 2014/126154 soruşturma, 2015/78614 sayılı kovuşturmaya yer olmadığına dair karara yönelik müşteki tarafından yapılan itirazın reddine ilişkin mercii ... Sulh Ceza Hakimliğinin 07/12/2015 tarihli ve 2015/5400 Değişik İş sayılı Kararının;
 
 …
@@ -129,6 +149,8 @@ Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görüld�
 
 ## Yargıtay 5. CD 2016/5404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215412700)
+
 Dosya kapsamına göre, müşteki tarafından Bursa 10.
 Asliye Ceza Mahkemesinde görülmekte olan bir dava nedeniyle kendisine gönderilen tebligatın Çalı Jandarma Komutanlığında görevli olan şüpheliler ... ve ... tarafından, ... ve ...'e usulsüz biçimde tebliğ edildiği, aynı davada bilirkişi olarak görev yapan ...'in gerçeğe aykırı bilirkişi raporu düzenlendiği iddiası ile şikayetçi olunmasına rağmen, müştekinin ifadesinin alınması ile yetinilerek adı geçen dosya getirtilip incelenmeden ve şüphelilerin ifadeleri alınmadan, hiçbir inceleme ve araştırma yapılmadan kovuşturmaya yer olmadığına dair karar verilmiş ise de, 5271 sayılı Kanun’un 160. maddesi uyarınca, Cumhuriyet savcısının, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hâli öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlaması gerektiği, aynı Kanun’un 170/2. maddesi gereğince yapacağı değerlendirme sonucunda, toplanan delillerin suçun işlendiği hususunda yeterli şüphe oluşturduğu kanısına ulaştığında iddianame düzenleyerek kamu davası açacağı, aksi halde ise anılan Kanun’un 172. maddesi gereği kovuşturma yapılmasına yer olmadığına dair karar vereceği, buna karşın Cumhuriyet savcısının 5271
 sayılı Kanun’un kendisine yüklediği soruşturma görevini yerine getirmediği, ortada yasaya uygun bir soruşturmanın bulunmadığı durumda, anılan Kanun’un 173/3. maddesindeki koşullar oluşmadığından, itirazı inceleyen merciin Cumhuriyet savcısının soruşturma yapmasını sağlamak maksadıyla itirazın kabulüne karar verebileceği yönündeki açıklamalar karşısında, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli, 05/11/2015 gün ve 94660652-105-77-10078-2015-22579/71472 sayılı Kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığı'ndan tebliğname ile Daireye ihbar ve dava evrakı ile birlikte tevdii kılınmakla gereği düşünüldü:
@@ -136,6 +158,8 @@ sayılı Kanun’un kendisine yüklediği soruşturma görevini yerine getirmedi
 Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görüldüğünden talebin kabulü ile Yalova Ağır Ceza Mahkemesince verilen 24/04/2015 tarihli ve 2015/458 Değişik İş sayılı Kararın CMK'nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/4746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207100700)
 
 Davalı vekili cevap dilekçesinde; davanın reddini talep etmiştir.
 
@@ -153,6 +177,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 16. CD 2016/3288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229718400)
+
 Gerçeğe aykırı bilirkişilik yapmak suçundan şüpheliler ... ve ... haklarında yapılan soruşturma evresi sonucunda ... Cumhuriyet Başsavcılığınca verilen 20.02.2014 tarihli ve 2014/543 soruşturma, 2014/413 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin mercii ... Ağır Ceza Mahkemesinin 22.04.2014 tarihli ve 2014/274 değişik iş sayılı kararını kapsayan dosya incelendi.
 
 …
@@ -161,11 +187,15 @@ Yargıtay Cumhuriyet Başsavcılığının istemi yerinde görüldüğünden, ..
 
 ## Yargıtay 21. CD 2016/2101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166325500)
+
 Kadastro tespit çalışmaları sırasında mahalli bilirkişi olarak görev yapan sanıkların, kadastro tutanakları düzenlendiği sırada gerçeğe aykırı bilirkişilik yapmak suretiyle köye ait meraları kendileri ve akrabalarının üzerine geçirilmesini sağladıklarının iddia olunması karşısında; eylemin 5237 sayılı TCK.nun 276. maddesinde öngörülen “gerçeğe aykırı bilirkişilik” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli asliye ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde karar verilmesi, …
 
 Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA …
 
 ## Yargıtay 11. CD 2016/1225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/160486800)
 
 Resmi belgede sahtecilik, resmi belgenin düzenlenmesinde yalan beyan ve gerçeğe aykırı bilirkişilik ve tercümanlık suçlarından şüpheliler ... ve .... haklarında yapılan soruşturma evresi sonucunda, .... Cumhuriyet Başsavcılığınca verilen .... tarihli ve .... soruşturma, .... sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin .... .. Sulh Ceza Hakimliğinin ...... tarihli ve .... değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
 
@@ -180,15 +210,21 @@ Yargıtay Ceza Daireleri Başkanlar Kurulunca açıklığa kavuşturulması gere
 
 ## Yargıtay 5. CD 2015/17031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/133990400)
+
 Gerçeğe aykırı bilirkişilik yapmak ve sahtecilik suçlarından sanık A.. K.. ve suç ortaklarının yapılan yargılanmaları sırasında; Antalya 5. Ağır Ceza Mahkemesiyle Korkuteli Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
 
 İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Korkuteli Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 5. Ağır Ceza Mahkemesinin 14/08/2015 gün ve 2015/281 E. 2015/266 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA …
 
 ## Yargıtay 5. CD 2015/16790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140304900)
+
 Sanıkların üzerine atılı ihmali davranışla görevi kötüye kullanma ve gerçeğe aykırı bilirkişilik yapma suçlarının 5237 sayılı TCK'nın 257/1 ve 276/1. maddelerinde öngörülen cezalarının üst sınırı itibariyle aynı Kanunun 66/1-e maddesinde belirtilen 8 yıllık asli dava zamanaşımına tabi olduğu, zamanaşımını kesen son işlem olan 24/10/2007 tarihli sorgu işlemi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK'nın 321.
 
 ## Yargıtay 20. HD 2015/12231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148915500)
 
 Mahkemece davanın kısmen kabulü ile Çayıralan köyü 108 ada 1 parsele ilişkin fen bilirkişinin raporunda (A) harfi ile gösterilen 7763,07 m2'lik kısmının tapu kaydının iptali ile son parsel numarası verilmek suretiyle davacı adına tesciline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
 
@@ -204,6 +240,8 @@ verilmelidir.
 SONUÇ: Yukarıda açıklanan nedenlerle; Hazine ve Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2015/11980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398883800)
 
 Davacı ... 03.11.2009 tarihli dava dilekçesi ile, zilyetliğinde bulunan bağlarının 112 ada 1 nolu ... parseli içinde bırakıldığını ileri sürerek, bu kısımların tapu kaydının iptali ile adına tescili istemi ile dava açmıştır.
 
@@ -224,6 +262,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle;... ... Yönetiminin temyiz itirazları
 
 ## Yargıtay 4. HD 2015/5470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/156504900)
+
 Devlet aleyhine açılacak tazminat davası, gerçeğe aykırı bilirkişi raporunun ilk derece mahkemesince hükme esas alındığı hallerde, bu mahkemenin yargı çevresi içinde yer aldığı Bölge Adliye Mahkemesi Hukuk Dairesi'nde; Bölge Adliye Mahkemesince hükme esas alındığı hallerde ise Yargıtay ilgili Hukuk Dairesi'nde görülür." (HMK m.285/1).
 
 ## Yargıtay HDBK 2015/296 K.
@@ -238,6 +278,8 @@ Yargıtay 9. Ceza Dairesinin 12.11.2014 gün ve 4242–11453 sayılı görevsizl
 
 ## Yargıtay 9. CD 2014/12647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99636500)
+
 Gerçeğe aykırı bilirkişilik yapma suçu ile ilgili müşteki ...'nın şikayeti üzerine şüpheli H.. S.. hakkında yapılan soruşturma evresi sonucunda, Manisa Cumhuriyet Başsavcılığınca verilen 03.02.2014 tarihli ve 2014/875 soruşturma, 2014/1000 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin, mercii İzmir 7. Ağır Ceza Mahkemesi Başkanlığının 10.03.2014 tarihli ve 2014/180 değişik iş sayılı kararı ile yine bahse konu kovuşturmaya yer olmadığına dair karara dayanılarak verilen gerçeğe aykırı bilirkişilik ve tercümanlık yapma suçu ile ilgili müşteki ...'ın şikayeti üzerine aynı şüpheli hakkında yapılan soruşturma evresi sonucunda, Manisa Cumhuriyet Başsavcılığının 24.02.2014 tarihli ve 2014/2183 soruşturma, 2014/1635 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine dair, İzmir 5. Ağır Ceza Mahkemesinin 04.04.2014 tarihli ve 2014/281 değişik iş sayılı kararı ile ilgili olarak;
 
 …
@@ -246,13 +288,19 @@ Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma is
 
 ## Yargıtay 9. CD 2014/11328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/271660900)
+
 Sanığın üzerine atılı gerçeğe aykırı bilirkişilik yapma suçu için suç tarihinde yürürlükte olan ve zamanaşımı yönünden sanığın lehine hüküm içeren 765 sayılı TCK'nın 290. maddesinde öngörülen cezanın süresi itibariyle, anılan Kanunun 102/4. ve 104/2.
 
 ## Yargıtay 9. CD 2014/9140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/267894500)
+
 Sanıklara atılı gerçeğe aykırı bilirkişilik yapma suçu için 765 sayılı TCK'nın 286/1. maddesinde öngörülen cezanın süresi itibariyle, anılan Kanunun 102/4 ve 104/2. maddelerinde belirlenen zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşıldığından hükmün BOZULMASINA, CMUK'nın 322. maddesi gereğince sanıklar hakkındaki davanın zamanaşımı nedeniyle DÜŞMESİNE, 16.09.2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 5. CD 2014/7794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/253330700)
 
 İçtihat Metni"Gerçeğe aykırı bilirkişilik veya tercümanlık suçundan sanık ...'in yapılan yargılanması sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
 
@@ -261,6 +309,8 @@ Sanıklara atılı gerçeğe aykırı bilirkişilik yapma suçu için 765 sayıl
 İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 09/01/2014 gün ve 2013/218 E. 2014/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2014/7228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94697900)
 
 Dava, basın yoluyla kişilik haklarına saldırıdan kaynaklanan tazminat istemine ilişkindir.
 

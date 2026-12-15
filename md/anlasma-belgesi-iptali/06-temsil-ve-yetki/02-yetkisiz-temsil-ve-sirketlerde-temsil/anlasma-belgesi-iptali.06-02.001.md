@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123530800)
+
 Davalı vekili cevap dilekçesinde;
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) 18. maddesi gereği taraflar ve avukatları ile arabulucunun birlikte imzaladıkları anlaşma belgesinin icra edilebilirlik şerhi aranmaksızın ilâm niteliğinde belge sayıldığını, arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamayacağını ve huzurdaki davanın arabuluculuk tutanağının ilâm hükmünde olması sebebi ile dava şartı yokluğundan reddi gerektiğini, dava dilekçesi incelendiğinde davacının arabuluculuk sürecinde mutabık kalınan ve ödenerek tutanak altına alınan bedelin ödenmemiş olmasından hareketle davayı ikame ettiğinin anlaşıldığını; oysaki ekli ödeme belgesinden açıkça görüleceği üzere davacının, isteği üzerine nakit olarak 22.750,00 TL'yi aldığını ve bu sebeple de arabuluculuk son tutanağını imzaladığını, iş sözleşmesini istifa ile sonlandıran davacı tarafa hiçbir baskı uygulanmadığı gibi bu yönde herhangi bir iddia da yer almadığını, davacı tarafın gerek istifa etmediği gerekse parayı almadan tutanağı imzaladığı ve hiçbir yazılı belge bulunmadığı şeklindeki beyanlarının ekli belgelerden de açıkça anlaşılacağı üzere gerçeğe
 aykırı olduğunu savunarak davanın reddini istemiştir.
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## İstanbul BAM 15. HD 2026/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201225200)
+
 Mahkemece 05.06.2024 tarihli karar ile; davacının her ne kadar; taraflar arasında 20/12/2022 tarihinde ... numaralı İhtiyari Arabuluculuk anlaşma tutunağının, davacı şirket yetkilileri tarafından özgür iradeleriyle imzalamadığı, hile ile ve korkutularak arabuluculuk sürecine ve imzalara zorlandıkları iddia edilmişse de; İhtiyari Arabuluculuk anlaşma tutunağında, taraflara arabuluculuk görüşmeleri ile ilgili taraflara bilgilendirme ve aydınlatma yapıldığı, söz konusu tutanağın taraflarca ve arabulucu tarafından ihtirazi kayıtsız imzalandığının görüldüğünü, İhtiyari Arabuluculuk Son Oturum Tutanağı başlıklı belgede; ihtiyari arabuluculuk görüşmelerinin 6325 sayılı Kanun 17.maddesi çerçevesinde 20/12/2022 tarihinde anlaşma ile sona erdiğinin yazılı olduğu, davacı vekilinin davacının iradesinin fesada uğratıldığı iddiasını ispata yarar delil dosyaya sunmadığı, tanık beyanlarınında tek başına iddiaların ispatına elverişli olmadığı, HMK' nun 190.maddesine göre ispat yükü kendi üzerinde olan davacı tarafın davasını ispatlayamadığı, gerekçesi ile davanın reddine karar verilmiştir.Davacı vekili istinaf dilekçesi ile; davacı şirketin, ...
 Şti. ile akdettiği anlaşma uyarınca inşaat işlerini fiilen ifa etmekte olup, davalı tarafın inşaata ilişkin herhangi bir katkısı veya faaliyeti bulunmadığını, buna rağmen taraflar arasında 20.12.2022 tarihinde düzenlenen ... sayılı ihtiyari arabuluculuk tutanağının, davacının tüm hak ve yetkilerini davalıya devretmeyi öngören, muvazaalı ve kanunun emredici hükümlerine açıkça aykırı bir belge niteliğinde olduğunu, tutanağın imzalanmasından önce taraflar arasında herhangi bir ticari veya hukuki ilişkinin mevcut olmadığını, davacı şirket yetkililerinin hile ve korkutma altında imzaya zorlandıklarını, bu suretle irade fesadına maruz kaldıklarını ve ayrıca tutanağın aşırı yararlanma (gabin) ile de sakatlandığını, bu durumun tanık beyanları ile ispatlandığını, belirterek; yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur.Uyuşmazlık; 6098 sayılı Türk Borçlar Kanunun 470. ve devamı maddelerinde düzenlenen eser özleşmesinden kaynaklanmaktadır. Somut uyuşmazlıkta davacı vekili; davacı ile dava dışı ....
 
@@ -48,6 +52,8 @@ Mahkemece 05.06.2024 tarihli karar ile; davacının her ne kadar; taraflar aras�
 BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 05/06/2024 tarih, 2023/569 Esas, 2024/607 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182854100)
 
 İş bu anlaşmanın imzasından itibaren 7 gün içinde eşzamanlı olarak ... İstanbul Anadolu Cumhuriyet Savcılığı 2015/63652 soruşturma nolu dosyadaki, İstanbul Anadolu 52.Asliye Ceza Mahkemesi 2015/445 sayılı dosyasındaki ve İstanbul C. Başsavcılığı 2015/74928 sayılı dosyasındaki şikayetlerinden vazgeçecektir. ... ... AG şirketi ... hakkında İstanbul Anadolu C. Başsavcılığı 2015/97113 sayılı dosyasındaki şikayetinden Vazgeçecektir." şeklinde düzenlenmiştir. Taraflar arasında düzenlenen anlaşma metninin mahkeme dışı sulh niteliğinde olduğu, bu nedenle içeriği itibariyle maddi hukuk işlemi ve taraflar arasında düzenlenen bir sözleşme niteliğinde olduğu görülmekle sözleşme hükümlerinin tarafları bağlayacağı açıktır. Sözleşmenin içeriği ile ilgili maddi hukuk kurallarına göre hareket edilmesi ve bu yolla uyuşmazlığın çözümlenmesi gereklidir.Dosya kapsamına göre, davacı ve dava dışı ...'ın birlikteliklerinden müşterek çocukları olduğu, ...'ın yurt dışında ticari faaliyet yürüttüğü, davacıya temsilcisi olduğu şirketlerle ilgili işleri takip bakımından vekaletnameler verdiği, daha sonra birlikteliklerini sonlandırma sürecinde aralarında anlaşmazlıklar baş gösterdiği anlaşılmıştır.
 Dava dışı ... ile davalı şirket arasındaki ilişki hususunda, Üsküdar 5. Noterliğinin 08.03.2011 tarihli ... y.nolu tercüme tasdik belgesi ile sunulan yetki belgesi , imza sirküleri ve vekaletname içeriklerinden davalı ... ... AG şirketini ...'ın temsile yetkili olduğu, dolayısıyla düzenlenen protokolü kendi adına şahsen , davalı şirketi ise temsile yetkili sıfatı ile imzaladığı bu nedenle bu protokolün davalı şirketi bağlayacağı sonucuna ulaşılmıştır. Nitekim ... yukarıya aktarılan protokol 7. maddesinde ... Türkiye de temsilcisi olduğu ... ... AG'n şirketinin açmış olduğu İstanbul 7.İcra Müdürlüğü ... E. Sayılı dosyasından mütevellit ...'ın malvarlığına konulan tüm haciz ve takibatlar kaldırılacaktır. İcraya konulmuş senet tahsil harcı istenmeden takibin kaldırılmasına müteabiken senet ...'a iade edilecektir. düzenlemesine yer verildiği, dava dışı ...'ın davalı yetkilisi olduğu ve bu sıfatla hareket ettiği konusunda şüphe bulunmamaktadır.
@@ -61,6 +67,8 @@ Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İSTANBUL 18. ASLİYE 
 
 ## İstanbul BAM 45. HD 2021/1078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696740400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, ibraz edilen komiser heyeti raporu ile konkordatonun başarıya ulaşmasının mümkün olmadığı, borçluların alacaklıları zarara uğratma amacıyla hareket ettiği gerekçesiyle davacıların konkordato taleplerinin reddine karar verilmiştir.
 
 …
@@ -70,6 +78,8 @@ Mahkemece atanan geçici konkordato komiser heyetinden alınan 27/10/2020 tarihl
 her iki dönemde de 1.526.022,25 TL net satış hasılatı elde ettiği, satış maliyetinin sabit kalması nedeniyle 1.241.244,88 TL brüt satış karı elde ettiği, faliyet giderlerindeki artışlar ve diğer olağan gelir ve karlar sonucu dönem net karının 757.930,12 TL olarak gerçekleştiği ancak bu karlığının özellikle Temmuz ayında yapılan bir hizmet satış faturasından kaynaklandığı, yapılan satışın hizmet satışı olması, satışa ait tahsilatın önemli kısmının halen daha yapılmamış olması, yapılan satışa ait doğrudan bir maliyetinin olmaması vb nedenleriyle karlılık durumunun gerçekliğiyle ilgili tereddütlerin oluştuğu, şirketin ön projesinde bildirdiği 7.500.230,28 TL borç tutarının içinde toplam 2.486.488,52 TL'nin (1.278.470,80 TL'si ...'ye ve 1.208.017,72 TL'si ...
 
 ## İstanbul BAM 12. HD 2021/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628576300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı vekiline, yok hükmünde olduğunun tespitini istediği arabuluculuk tutanağının aslının veya bir örneğinin dosyaya sunması,tutanak esas alınarak dava değerinin belirlenmesi, davalı şirket ve davacı için kayyım atanmasına ilişkin mahkeme kararını bildirmesi için ve HMK 119/1-d maddesi gereği dava konusunun değerini, 119/1-e maddesi gereği davacı tarafın iddiasına dayanağı olan bütün vakıaların sıra numarası altında açık özetleri 119/1-f maddesi gereği her bir vakıanın hangi delillerle ispat edileceği hususlarındaki eksikliği tamamlaması için 1 haftalık kesin süre verildiği ve tebliğ edildiği , kesin süre içerisinde eksikliğin giderilmediği gerekçesiyle; H.M.K.'nın 119/1 ve 119/2 maddesi gereği davanın açılmamış sayılmasına karar verilmiştir.
 
@@ -81,6 +91,8 @@ Somut olayda,ilk derece mahkemesince dava değeri ve arabuluculuk tutanağının
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 2020/474 Esas-2020/779 Karar sayılı ve 21/10/2020 tarihli hükmünün, HMK.'nun 353(1)b-2 maddesi gereğince kaldırılmasına ; "Hukuki yarar yokluğundan davanın reddine" İlk derece mahkemesine ilişkin olarak; "Alınması gerekli 59 …
 
 ## İstanbul BAM 13. HD 2020/729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585595900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece Mahkemesi 03/10/2019 tarih ve 2018/294 Esas -2019/896 Karar sayılı kararında;"...Davalı vekilince süresi içinde sunulan cevap dilekçesinde Uluslararası Tahkim İlk itirazında bulunulmuş olup bu hususta mahkememizce yapılan incelemede davalı tarafça davacı şirkete gönderilen fiyat anlaşması belgesinde bu belgenin Kağıt ve Mukavvaya İlişkin Genel Ticari Hükümler'e dayandığı ve oradaki kuralların uygulanacağı belirtilmiştir. Daha sonrasında genel ticari hükümler tarafımızca incelenmiş ve 15 ve 16.
 

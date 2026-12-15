@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016764700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; " ..Davalı sözleşmenin feshini 5.3. maddesine dayandırmış ise de davacı hakkında icra takibi yapılması, 2011 Temmuz ve Ağustos aylarının maaş ve SGK primlerini maddi sıkıntısı nedeniyle ödenemeyeceğinin bildirilmesi sözleşmenin 5.3 maddesinde düzenlenen davacının iflas etmesi veya konkordato ilan etmesi veya benzeri duruma düşmesi olarak nitelendirilmez, davacı aleyhine Kocaeli ...
 
 …
@@ -39,6 +41,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere,1-Davalı vekilinin isti
 
 ## İstanbul BAM 13. HD 2024/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995373900)
+
 Ben ibra konusunda yapılmış olan yolsuzluktan dolayı muhalefet şerhi koyuyorum,'' şeklinde muhalefetini tutanağa geçirdiği görülmüştür. Mahkemece, davalı şirketin ticari defterleri inceletilmek suretiyle bilirkişi heyetinden rapor alındığı, bilirkişi raporuna davacı vekili itirazlarını içerir beyan dilekçesi verip Bakırköy 40.
 Asliye Ceza Mahkemesinin 2019/312 Esas sayılı 2021/146 Karar sayılı dosyası içeriğinin güncel halinin ve yukarıda sunmuş olduğu davalı şirkete ait 2014/2015/2016/2017 yıllarına ait banka hesap dökümleri celp edildikten sonra yeni bir bilirkişi heyetinden yeni rapor aldırılmasını talep ettiği, mahkemece, davacı vekilinin rapora itirazlarının hukuki değerlendirmesinin heyete ait olduğu gerekçesiyle davacı vekilinin talebinin reddine karar verildiği halde mahkemece verilen hüküm gerekçesinde bu itirazların tartışılıp değerlendirilmediği ve davacı vekilinin bilirkişi raporuna yönelik itirazlarını istinaf sebebi olarak ileri sürdüğü, anlaşılmıştır.Davacı vekilinin, genel kurulda alınan dört nolu kararın iptali isteminin reddine yönelik istinaf sebebi değerlendirildiğinde;Finansal tabloların TTK'nun 514, 515, maddelerine ve Türkiye Muhasebe Standartlarına uygun, tam, anlaşılabilir, ihtiyaçlara ve işletmenin niteliğine uygun, şeffaf ve güvenilir olarak; gerçeği, dürüst, aynen ve aslına sadık surette yansıtmalarının gerektiği, davacının bilanço ve kar zarar hesaplarının onaylanmasına yönelik dört nolu kararın iptali istemi yönünden ileri sürdüğü sebeplerle ilgili davalı şirketin ibra
 edilen yönetim kurulu başkanı ... hakkında aynı iddialarla hizmet nedeniyle güveni kötüye kullanma suçundan cezalandırılması talebiyle Bakırköy 40 Asliye Ceza Mahkemesinin 2019/312 Esas sayılı dosyası ile kamu davası açıldığı, mahkemece yapılan yargılama sonucunda 09/02/2021 tarih ve 2019/312 Esas - 2021/146 Karar sayılı kararı ile;
@@ -50,6 +54,8 @@ Sanık ...'ın sübuta eren hizmet nedeniyle güveni kötüye kullanma suçundan
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 17/06/2021 tarih ve 2019/46 Esas - 2021/633 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/25 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988680500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davalı ...'nin somut olayd yağmur sularının ve rögarlardan taşan suyun dava dışı sigortalının iş yerine girmesi ve bu suretle sigortalı iş yerinde meydana gelen hasarlardan hükme esas alınan 08/09/2022 tarihili bilirkişi kurulu raporu doğrultusunda %20 oranında kusurlu olduğu kabul edilerek, bilirkişi kurulu tarafından bina, demirbaş, emtia ve temizilik zararı kapsamında dava dışı sigortalıya ödenen maddi tazminatın davalının kusuru oranında olmak üzere toplam 48.784,03 TL'sinden sorumlu olduğu anlaşılmakla, davacının davasının kısmen kabul kısmen reddine ," dair karar verilmiştir.
 
@@ -65,6 +71,8 @@ Aynı zamanda bilindiği üzere, tazminatın kapsamını belirleme biçimi ve ta
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ve davalı ...'nin istinaf başvurusunun KABULÜNE,2-İstanbul 2. Asliye Ticaret Mahkemesi'nin, 2020/749 Esas, 2023/393 Karar sayılı ve 03/05/2023 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/2112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984889300)
 
 Bilirkişilerin tespit ettikleri bu somut vakıalar üzerinde hukuki değerlendirme ve yorum yapamayacaklarını, Nitekim yerel mahkemece de 02.05.2020 tarihli duruşmada bilirkişilere
 
@@ -85,6 +93,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## Ankara BAM 21. HD 2023/1850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983967500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı şirket adına MT1, MT2, MT3, MT4, MT7 numaralı hesapların açıldığını, MT 1 ve MT 7 hesaplarında herhangi bir bloke kaydının olmadığını, teknik olarak bu hesapların davacı firma kullanımına açık olduğunu, MT 2, MT 3, MT4 nolu tahsilat hesaplarının özellikleri gereğince yapılan tüm tahsilatların mahiyetine göre MT 2, MT 3, MT 4 nolu tahsilat hesaplarına alacak olarak geçtiğini, bu hesaplarda protokollerde belirtilen süre kadar bekletildikten sonra firmanın MT1 nolu hesabına aktarıldığını, bu işleyişe göre davacının tahsilat hesaplarını kullanımıyla ilgili bir problemi olmadığını, bu hesapların davacının belirlemiş olduğu çalışanları tarafından internet bankacılığı yoluyla görüntülenebilmekte olduğunu, davacının talebi ile davacının üç çalışanının bu hesapların internet bankacılığı üzerinden görüntülenebilmesi için kullanıcı adı ve şifresinin tanımlanmış olduğunu, davacı firma tarafından MT7 uzantılı hesabın varlığının internet bankacılığı kullanımının tanımlandığı 2007 yılından beri bilinmekte olduğunu, ihtilaf konusu MT 7 nolu hesabına, ağırlıklı olarak kamu kurumlan adına saymanlık ile site yönetimleri, hastaneler gibi abonelerin ön
 ödemeli kartlı gaz satışı veya doğalgaz fatura ödemeleri için EFT/havale yoluyla paralar gönderildiğini, abonelerin gönderilen parayla ön ödemeli kartlar doğalgaz satış/yüklemesi isteniyorsa bankaya gelerek ön ödemeli sayaç abonelik kartını ve varsa damga vergisi ödeme makbuzunu ibraz etmesi, doğalgaz abonelik faturasının ödenmesini istiyorsa faturayı ibraz etmesi veya fatura bilgilerini beyan etmesi gerektiğini, diğer yandan Kamu Kurumlarıyla ilgili tutarların, ödenen damga vergisi mahsubu yapılmış olarak geldiğini ancak ön ödemeli kartlara yükleme, gelen tutara ödeme makbuzu ibraz edilen damga vergisi ilave edilerek bulunan tutarlara göre yapılmakta olduğunu, söz konusu işlemlerle ilgili hesaplar arasında yapılması gereken çeşitli aktarımların davacı ile mutabık kalınarak gerçekleştirildiğini, birçok kamu kurum ve kuruluşunun ödeneklerinin zamanında çıkmaması nedeniyle kamu kurumlarının ödenekleri çıktığı zaman peşinen doğalgaz alımı için tutarları müvekkili bankaya göndermekte olduklarını, ancak doğalgaz alım işlemi için davalı bankaya müracaatın daha sonra gerçekleştiğini, hangi işlem için gönderildiği henüz tam olarak bilinmeyen tutarların abone müracaatı ile gaz
 satışı/yüklemesi veya doğalgaz fatura ödemesi gerçekleştirilinceye kadar MT 7 hesabında bekletilmekte olduğunu, abone talebine istinaden satışı/yüklemesi gerçekleşen tutarların Protokol'de belirtildiği şekilde ilgili hesaplara aktarıldığını, müvekkili banka tarafından her şeye rağmen davacı yanın söz konusu hesabının kapatılması talebinin kabul edilerek 22.08.2011 tarihinde bu hesabın kapatıldığını, davacı yanın herhangi bir faiz kaybından bahsetmesinin hayatın olağan işleyişine aykırı olduğunu, zira tüzel kişilerin iradesinin yöneticilerinin iradesinden bağımsız olduğunu, yeni yönetimin bu yöndeki iradesinin önceki yönetimin iradesini ortadan kaldırıcı nitelikte olmadığını savunarak davanın reddine karar verilmesini istemiştir.
@@ -101,6 +111,8 @@ teamülde bulunmadığı, 03.05.2019 tarihli bilirkişi heyeti ek raporunda; dav
 
 ## İstanbul BAM 13. HD 2023/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905622700)
+
 Bilirkişi raporundaki tespitlerin aksine davacının kusurlu davranışı ile müvekkilini zarara uğrattığını, dava konusu taşımalarla ilgili olarak davalının, müvekkilinin izni olmadan araca ek malzeme yüklediğini ve bu sebeple aracın kırmızı muayeneye düştüğünü, resmi makamlar nezdinde müvekkili için çok önemli bir prestij kaybının olduğunu ve emtianın tesliminde vinç masrafları ve çekici masraflarının müvekkili tarafından ödendiğini, davacının söz konusu eylemlerinden dolayı müvekkili şirketin zarar gördüğünü, bu durumda esasen müvekkilinin davacıdan alacaklı konumunda olduğunu, bilirkişinin bu hususları gözetmeden rapor hazırladığını, Yerel mahkemenin davacının işbu kusurlu davranışını değerlendirmeye almadığını, bilirkişi incelemelerinde söz konusu durumun dikkate alınmadığını, davacının bu kusurlu davranışının dikkate alınması gerektiğini;Gebze Asliye Ticaret Mahkemesi'nin 2018/793 E. sayılı dava dosyasının sonucunun işbu davanın sonucunu etkileyeceğinden bahisle bekletici mesele yapılmasının talep edildiğini fakat mahkemenin bu talebi dikkate almadığını, davacı taraf ile müvekkili şirketin aralarındaki taşımadan kaynaklı ilişki sonucu kusurlu davranışı nedeniyle müvekkilini zarara
 uğrattığını ve bundan dolayı davacı şirkete 21.09 2018 tarihinde zarara ilişkin talepleri konusunda bilgilendirme yapıldığını, davacının kusuru nedeniyle müvekkilinin müşteri kaybetmesine neden olduğunu, müvekkilinin müşterilerinden ... A.Ş. ile müvekkili arasında davacının iddia ettiği ihtilaf hususunda derdest olan Gebze Asliye Ticaret Mahkemesi 2018/793 E. Sayılı dava dosyasının mevcut olduğunu, Yerel mahkemeden dosyaların bağlantılı olması sebebiyle bekletici mesele yapılması gerektiği taraflarınca talep edilmişse de mahkemece bu talebin reddedildiğini, Gebze Asliye Ticaret Mahkemesi'nin 2018/793 E. sayılı dava dosyasında bilirkişilerce müvekkilinin davasında haklı olduğunun ve sistem teknik firmasından alacaklı olduğunun tespit edildiğini;
 
@@ -116,6 +128,8 @@ davanın reddini talep etmiştir.
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913794500)
 
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 4.Asliye Ticaret Mahkemesi'nin 29.04.2021 tarih ve 2019/84 Esas - 2021/480 Karar sayılı kararıyla; "Asıl davada; 12.09.2017 tarihinde yapılan Faktoring işlemleri ile; keşidecisi (davacı) ..., Lehtarı (davalı) ... ve Temlik edileni (davalı) ... Şti olan; 14 adette toplam 12.700.000,-TLlık çeklerden dolayı, 15.12.2017 tarihinde yapılan faktoring işlemeleri ile ilgili olmak üzere; keşidecisi (davacı) ..., Lehtarı (davalı) ... ve Temlik edileni (davalı) ...
 
@@ -138,6 +152,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... vekili ile Davalı ... 
 
 ## İstanbul BAM 13. HD 2023/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881896100)
+
 BOZMAYI gerektirmiştir..." şeklinde olup, itirazları doğrultusunda rapor alınması gerektiğini, zira huzurdaki dosya incelendiğinde hukukçu bilirkişi olarak bir avukat bulunmakta olup, salt şirketler hukukunu ilgilendiren huzurdaki uyuşmazlık hakkında rapor yazması ve söz konusu raporun hükme esas alınmasının mümkün olmadığını, Yine benzer bir şekilde Yargıtay 11. HD.'nin 2017/969 E.
 
 2018/6441 K. sayılı ilamında da " ... iptali istenen kararların yasaya, anasözleşmeye ve iyiniyet kurallarına aykırı olup olmadığının bilirkişi raporu ile tespitine işaret edildiği halde mahkemece hükme esaş alınan bilirkişi raporunda bu hususlar incelenmediği gibi mahkeme kararlarında da bu hususta bir değerlendirme yapılmayarak bozma ilamının gerekleri yerine getirilmediği bu sebeple hükmün BOZULMASINA...” karar verildiğini, üstelik her iki Yargıtay kararının da sermaye artırımına ilişkin olduğunu, Üstelik dosyada mübrez bilirkişi ek raporunda hukuki değerlendirme yapılmış olduğunu, bilirkişi raporlarında hukuki bir değerlendirme yapılamayacağı gibi dosyalara alanında uzman bilirkişiler atanması gerektiğini, ek raporda hukukçu bilirkişi olarak ...'nin atanmış olduğunu, bilirkişinin genel kurul kararlarının iptali konusunda uzman bir kişi olmayıp, icra iflas hukukçusu olduğunu, Sırf bu nedenle dahi alanında uzman olmayan bilirkişiden rapor alınması ve rapora dayanarak hüküm kurulmasının da kabulünün mümkün olmadığını, bu nedenle yerel mahkemece hatalı olarak verilen kararın kaldırılmasını talep ettiklerini, Sermaye artırımlarından yönetim kurulu tarafından sermaye artırımının
@@ -148,6 +164,8 @@ türüne göre bir beyan imzalanması gerektiğini, Şirketin sermaye artırım�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877375600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 27/11/2019 tarih 2018/509 Esas - 2019/1158 Karar sayılı kararında;"Dava, davalı şirketin 15.03.2018 tarihli 2018/02 sayılı hisse devrinin onaylanmasına ilişkin genel kurul kararı ile 21.03.2018 tarihli 2018/02 karar sayılı sermaye artırımına ilişkin genel kurul kararının iptali, mümkün olmadığı taktirde davacıya geçmişe etkili olarak toplantı tarihindeki şartlarla rüçhan hakkının kullandırılması ve bu hakkın kullandırılmamış olmasından kaynaklı yoksun kalınan kar ve doğan zararın tazmini istemine ilişkin olup TTK 445 vd maddeleri ile TTK 461.maddesine dayanmaktadır.Tarafların tüm delilleri celbolunarak dava dosyası ve davalı şirkete ait ticari defterler ve dayanak belgeler üzerinde uzman bilirkişi aracılığıyla inceleme yaptırılarak rapor alınmıştır.
 

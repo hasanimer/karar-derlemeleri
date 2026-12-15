@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709918800)
+
 Davacı ... İdaresi vekili dava dilekçesinde; dava konusu 936 parsel sayılı taşınmazın 2006 yılında 123 nolu Orman Komisyonu tarafından 6831 sayılı Kanun gereğince yapılan orman kadastrosu ve 2/B uygulama çalışmaları sonucunda orman tahdit sınırları içinde kaldığını, tutanakların itiraz edilmeksizin kesinleştiğini, dava konusu yerin hava fotoğrafları, amenajman planı ve 1/25000 ölçekli memleket haritasında orman sayılan yerlerden olduğunu, orman kadastrosundan önce alınan tapuların hukukî geçerliliğinin bulunmadığını ve bu yerlerin zilyetlikle kazanılamayacağını ileri sürerek taşınmazın orman tahdit sınırları içerisinde kalan tapusunun iptali ile müdahalenin önlenmesine, orman vasfı ile Hazine adına kayıt ve tesciline karar verilmesini istemiştir.
 
 …
@@ -41,6 +43,8 @@ Davacı ... İdaresi vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2015/2729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329906100)
+
 Davacı, 113 ada 1 parsel sayılı taşınmazda bağ ve tarla olarak kullandığı bölümlerin atalarından intikalen uzun yıllardır zilyetliğinde bulunduğunu, arazi kadastrosu sırasında orman vasfı ile Hazine adına tescil edildiğini ileri sürerek, tapu iptali ve tescil isteğinde bulunmuştur.
 
 Davalılar, davanın reddini savunmuştur.
@@ -52,6 +56,8 @@ Mahkemece; 113 ada 1 parsel sayılı taşınmaz içerisindeki (A) ve (B) harfler
 Hukuk Genel Kurulu önüne gelen uyuşmazlık, 5304 sayılı Kanun ile değişik 3402 sayılı Kadastro Kanununun 4. maddesi uyarınca arazi kadastro ekiplerince orman niteliğiyle tespiti yapılıp kesinleşerek, bu niteliği ile Hazine adına tapuya tescil edilen taşınmaz hakkında kazandırıcı zamanaşımı zilyetliğine dayalı olarak açılan tapu iptali ve tescil davasında; uyuşmazlığın çözümünde süre yönünden, 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde düzenlendiği gibi zilyetliğe ya da tapuya dayalı olarak 10 yıllık hak düşürücü süre içinde dava açılabileceği hükmünün mü, yoksa 6831 sayılı Orman Kanunu'nun 11/1. maddesi uyarınca ancak tapuya dayalı olarak dava açılabileceği hükmünün mü uygulanacağı, varılacak sonuca göre de zilyetliğe dayalı olarak açılan eldeki davanın reddinin gerekip gerekmediği noktasında toplanmaktadır.
 
 ## Yargıtay HGK 2014/123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84050700)
 
 Mahkemece; bilirkişi raporuna ekli krokide (A) işaretli 8994,43 m2 yüzölçümlü kısmın kültür arazisi olduğu ve davacı yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gerekçesiyle davanın kabulüne karar verilmişse de, incelenen dosya kapsamına, yapılan keşif ve alınan bilirkişi raporuna göre mahkemenin değerlendirmesi yerinde değildir.
 
@@ -68,6 +74,8 @@ Bu nedenle, sınırlayıcı hüküm bulunmadan kişinin Anayasal mülkiyet hakk�
 
 ## Yargıtay HGK 2013/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52030700)
+
 Mahkemece davanın kesin hüküm ve hak düşürücü süre yönünden reddine karar verilmiş ise de, verilen karar usul ve yasaya aykırıdır. Şöyle ki; orman mühendisi Mutlu ve harita kadastro mühendisi Uğur tarafından ortak düzenlenen 14.01.2009 tarihli raporda; çekişmeli 222 ada 1 sayılı parselin (A) ve (B) işaretlenen sırasıyla 2,66 m2 ve 337,22 m2 yüzölçümlü bölümlerinin 4999 Sayılı Yasa hükümlerine göre yapılıp kesinleşen düzeltme haritası içinde kaldığı açıklanmıştır.
 
 …
@@ -79,6 +87,8 @@ Bunlardan ayrı mahkemece; 04.03.2009 tarihli Resmi Gazete yayınlanarak yürür
 SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2006/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76956100)
 
 Davacı D.. B.., dava konusu 271 parsel sayılı taşınmazın önce babasına ait olduğunu, onun ölümünden sonra kardeşleriyle aralarında yaptıkları rızai taksim sonucu kendisine kaldığını, yaklaşık olarak 4500 m2 miktarındaki taşınmazın tarım ve kültür arazisi olup orman idaresi ve Maliye ile ilgisi bulunmadığını ileri sürerek orman vasfı ile Hazine adına kayıtlı olan 271 parsel sayılı taşınmazın tapusunun iptali ile adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -92,6 +102,8 @@ SONUÇ:Davalı Hazine vekili ve Orman idaresi vekilinin temyiz itirazlarının k
 
 ## Yargıtay HGK 2006/284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16049700)
+
 6- 6831 sayılı Yasa'nın 11/1. maddesinde orman kadastrosu kesinleşen yerlerde, tapulu taşınmazlarda, tapu sahiplerine 10 yıllık hak düşürücü süre içinde tapuya dayalı olarak orman kadastrosuna itiraz dava açma hakkı ver-mişse de, bu davada dayanılacak tapu kaydının 4785 sayılı Yasa'nın yürürlük tarihinden daha eski tarihli olması ve 4785 sayılı Yasa karşısında geçerliliğini korumasının yanında, dayanılan tapu kaydının yüzölçümüyle dava konusu taşınmazı kapsaması ve ayrıca bu ormanın 5658 sayılı Yasa'nın 1. maddesinde öngörülen iade koşullarını taşıması gerektiği, somut olayda dayanılan tapu kaydı eski tarihli ise de, çekişmeli taşınmazı yüzölçümüyle kapsamadığı ve tapu kaydının uygulandığı 306 ada 12 ve 15 sayılı parseller ile 13 sayılı parselin (C) bölümü ki; toplam 1.453.374 m2 yüzölçümlü alan tapu kaydı miktarından çok fazla olup, baştan beri orman sınırları dışında kaldığı, 1944 yılında düzenlenen orman tahdit haritasının 3402 sayılı Yasa'nın 20/A maddesi anlamında tapunun dayanağı bir harita olarak kabul edilemeyeceği, tapu kaydının ormana bitişik olduğu ve gerek memleket haritalarında, gerekse fotogometri yöntemiyle düzenlenen 1/5000 ve 1/10.000 ölçekli orman kadastro
 paftalarında görüldüğü gibi ormandan kesin sınırlarla ayrılmaması nedeniyle tapu kaydı kapsamının 3402 sayılı Yasa'nın 20/c maddesi gereğince yüzölçümüne değer verilerek belirlenmesi gerektiği, 1940 ve 1968 tarihli hava fotoğrafları ve 1957 tarihli memleket haritasından oluşan resmi belgelerde ve 1944 orman tahdit tutanaklarında bitişikteki Devlet Ormanları ile aynı nitelikte orman olduğu belirlenen dava konusu taşınmazın tapu kaydının yüzölçümüyle kapsamında kaldığının kabul edilemeyeceği, bu maddi ve hukuki olgular ile bilirkişi raporlarındaki gerekçeler karşısında, raporun sonuç bölümündeki nitelemeye değer verilemeyeceği, tapu kaydı kapsamı dışında kalan taşınmaz hakkında orman kadastrosu kesinleşmiş ve 6831 sayılı Yasa'nın 11/1. maddesinde öngörülen hak düşürücü süre geçmiş olduğundan başka hiçbir araştırmaya gerek kalmadan davanın reddi gerekeceği, bir an için aksi düşünülse bile 4785 sayılı Yasa kapsamında devletleştirilen ormanın 5658 sayılı Yasa hükümlerine göre iadeye tabi ormanlardan olmaması nedeniyle, tapu kaydının çekişmeli taşınmazı kapsamasının da sonuca etkili olmadığı ve davacı yararına bir hak sağlamayacağı, çekişmeli taşınmazın, 1944 yılında 4785 ve 6831 sayılı
 Yasa'nın 1 ve 7 ve 1989 tarihli Orman Kadastro Yönetmeliği'nin 23 ve 28. maddeleri gereğince orman sınırı içine alınması ve daha sonra 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkartılıp tapu kaydı üzerine bu konuda şerh konulmasının tamamen yasal işlem olduğu anlaşılmakla, Özel Daire Kararında işaret edildiği gibi davanın reddine karar verilmesi gerekirken, yazılı şekilde direnme kararı verilmesi usul ve yasaya aykırı olduğundan direnme kararı bozulmalıdır.
@@ -99,6 +111,8 @@ Yasa'nın 1 ve 7 ve 1989 tarihli Orman Kadastro Yönetmeliği'nin 23 ve 28. madd
 Sonuç: Davalılar Orman Genel Müdürlüğü, Çevre ve Orman Bakanlığı ve Maliye Hazinesi vekillerinin temyiz itirazlarının kabulüyle direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK'nın 429. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay 5. HD 2026/4614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209160300)
 
 Davalı vekili cevap dilekçesinde özetle, İstanbul ili, ..., ... köyü, ... ve ...
 
@@ -146,6 +160,8 @@ Davalı Hazine vekilinin yukarıda açıklanan nedenlerle, temyiz itirazlarını
 
 ## Yargıtay 8. HD 2025/1159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128141200)
+
 Davacı ... İdaresi vekili dava dilekçesinde özetle; Adana ili ... ilçesi ... Mahallesi 1759 parselde kayıtlı taşınmazın davalı adına tapuya kayıtlı olduğunu, dava konusu taşınmazın bir kısmının kesinleşmiş orman sınırı kapsamında kaldığını ve orman sayılan yerlerden olduğunu, dava konusu taşınmazın orman olan kısmının tapu kaydının geçerli bir sebebe dayanmadığını beyanla, dava konusu Adana ili ... ilçesi ...
 
 …
@@ -168,6 +184,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/5708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097151700)
+
 Davacılar vekili (Beykoz Kadastro Mahkemesine sunduğu) dava dilekçesinde, İstanbul ili ... ilçesi ... mahallesi 1612 ada 6 parsel sayılı taşınmazın kendilerine ait olduğunu kadastro çalışmaları sırasında 2000 metrekare olan taşınmazlarının 1300 metrekare yazıldığını belirterek taşınmazlarının adına eksik yazılmadığını belirterek eksik kalan taşınmazın adına yazılmasını istemiş, davalılar davanın reddini savunmuşlardır.
 
 …
@@ -184,6 +202,8 @@ Davalılar Hazine, Tapu ve Kadastro Genel Müdürlüğü, Orman İdaresi ve ... 
 
 ## Yargıtay 8. HD 2024/5417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089997200)
+
 Antalya Bölge Adliye Mahkemesince; dava konusu yerin 1968 yılında yapılan tesis kadastrosu sonucunda davalıların murisi adına tescilinin oluştuğu, ancak tespit sonrasına ilişkin eski tarihli hava fotoğrafları ve memleket haritalarıyla, uydu görüntülerine göre de zeytinlik niteliği taşımadığı, tahsis kararı sonrasında tahsis amacına uygun kullanılmadığı; sonrasında yörede 6831 sayılı Orman Kanunu'na (6831 sayılı Kanun) göre yapılarak 1984 yılındaki askı ilanı sonucunda kesinleşen orman kadastrosu sonucunda Devlet Ormanı içerisine alındığı ve bu çalışmanın kesinleştiği tarihten dava tarihine kadar da 10 yıllık dava açma hak düşürücü süresinin geçtiği; bu nedenle 1984 yılında orman tahdit sınırı içine alınan tapu kaydının hukuki değerini yitirdiği gerekçesiyle bir kısım davalılar vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 353/(1)-b.1 maddesi gereğince esastan reddine karar verilmiştir. Bir kısım davalılar vekili istinaf gerekçesiyle kararı temyiz etmiştir.
 
 …
@@ -191,6 +211,8 @@ Antalya Bölge Adliye Mahkemesince; dava konusu yerin 1968 yılında yapılan te
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2024/5179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057081600)
 
 Davalı Hazine vekili cevap dilekçesinde özetle; ormanların tasarruf ve kullanım hakkının Orman Genel Müdürlüğüne ait olduğunu, davanın Orman Genel Müdürlüğü aleyhine açılması gerektiğini, öncelikle davanın husumet yokluğundan reddine, mahkeme masrafları ve vekâlet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -209,6 +231,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 8. HD 2024/4505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049800000)
+
 Davacı ... İdaresi vekili dava dilekçesinde; Antalya ili Manavgat ilçesi ...
 
 …
@@ -221,6 +245,8 @@ dava tarihine kadar da 10 yıllık dava açma hak düşürücü süresinin geçt
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/1193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027218600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -241,6 +267,8 @@ bulunmadığı, ancak çekişmeli 791 ada 1 sayılı parselin (A) harfiyle işar
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının temyiz itirazlarının reddi ile dava konusu 792 ada 1 parsele yönelik hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2024/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017196300)
 
 Sulh Hukuk Mahkemesince, davanın 3402 ... Kadastro Kanunu'nun (3402 ... Kanun) 12/3 üncü maddesi gereğince 10 yıllık hak düşürücü süreden sonra açılması nedeniyle davanın reddine karar verilmiş, hükmün davacı ... İdaresi vekili tarafından temyiz edilmesi üzerine Yargıtay (Kapatılan) 20. Hukuk dairesinin 06.12.2016 tarihli ve 2015/10102 Esas, 2016/11807 Karar ... kararıyla "Bilindiği üzere, orman kadastrosunun kesinleşmesiyle tahdit içinde kalan taşınmazlar kamu malı niteliğini kazanır ve her zaman açılacak dava ile tapu kaydı iptal ettirilebilir. Orman Genel Müdürlüğünün, kesinleşen orman tahdit haritası içinde kalan taşınmazların tapu kayıtlarının iptali ve orman niteliği ile Hazine adına tescili istemiyle her zaman dava açabileceği kuşkusuz olup mahkemece işin esası hakkında hüküm kurulması gerekirken, dosya kapsamına uygun düşmeyen gerekçe ile yazılı şekilde karar verilmesinın doğru olmadığı" gereğine değinilerek hükmün bozulmasına karar verilmiştir.
 

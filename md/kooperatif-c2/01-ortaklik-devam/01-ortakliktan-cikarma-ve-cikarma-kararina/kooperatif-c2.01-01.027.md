@@ -53,6 +53,8 @@ Davacı ve davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf ba�
 
 ## İstanbul BAM 45. HD 2025/573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151239500)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, " ... bilirkişi raporuna göre, yüklenici olan müflis şirketin yaptığı toplam işin bedelinin 110.494.280,00 olduğu, değişik iş dosyasında tespit edilen eksik ve ayıplı işler nedeniyle oluşan nesafet bedelinin 5.549.371,28 olduğu,yapılan toplam iş bedelinden bu miktar düşüldüğünde yüklenici olan müflis şirketin yaptığı işin bedelinin 104.944.908,72 olduğu, davacının iş bedeli olarak ödediği miktarın 103.741.459,28 olduğu gözönüne alındığında fazla ödenen iş bedelinin bulunmadığı " gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -68,6 +70,8 @@ Firmasına yapılan tüm iş karşılığı ödenen toplam paranın 103.741.459,
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacının istinaf başvurusunun KABULÜ ile, BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ'nin 15/10/2020 tarihli ve 2015/842 Esas 2020/655 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2025/525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127462400)
 
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
@@ -100,6 +104,8 @@ Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## İstanbul BAM 17. HD 2025/404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129163900)
+
 Emredici kurallara aykırı kararlar bakımından kararın şekil ve kurucu unsurları bakımından emredici kurallara aykırılık halinde (örneğin, toplantı ve karar yeter sayılarının bulunmaması) yokluk yaptırımı ile karşı karşıya kalacağı, maddi-öze ilişkin kanunun emredici kurallarına aykırılık halinde ise (örneğin, kararın ahlaka ve adaba aykırı olması, konusunun imkansız olması, kesin hükme ve kanunun emredici madde hukuk kurallarına aykırı olması) alınan kararların mutlak butlanla malul olacağı, kişisel hakları ilgilendiren kanunun emredici olmayan hükümleri ile ana sözleşme ve iyiniyet kurallarına aykırı kararların ise iptal edilebilir kararlar olduğu öğreti ve yargı kararlarında kabul edilmektedir..." (Yargıtay 6. Hukuk Dairesinin 2022/4092 Esas 2023/4002 Karar sayılı ilamı).
 1163 sayılı Kanunun 16/son maddesi uyarınca, çıkarma kararı kesinleşinceye kadar ortaklık hak ve yükümlülükleri devam edeceğinden davacı tarafından ihracına yönelik açılan davanın kesinleşmediği aşamada yapılan dava konusu 26/06/2011 ve 01/06/2013 tarihli genel kurul toplantılarına çağrılmayan ve katılmadığı da anlaşılan davacının alınan kararlara muhalif kalıp keyfiyeti tutanağa geçirtme koşulu aranmaksızın iptal davası açma hakkı bulunsa da, davanın toplantıyı kovalayan bir aylık hak düşürücü süre içerisinde açılması gerekir. Somut dava ise yasal bir aylık süreden sonra 14/11/2013 tarihinde açılmış ise de, davacının dava konusu genel kurul kararlarına yönelik ileri sürdüğü iddiaların kabulü kararların yokluk yada butlan sonucunu doğuracağından davanın bir aylık hak düşürücü süre içerisinde açılma zorunluluğu yoktur. Ayrıca genel kurul toplantısına çağrılması gereken ortakların çağrılmaması alınan kararların salt bu nedenle iptali sonucunu doğurmasa da, davacı ortağın katılmamasının toplantı ve karar nisabını etkileyip etkilemediğinin de üzerinde durulması gerekir.
 Buna göre davanın yasal süresinde açılıp açılmadığına yönelik değerlendirme, ancak kararın yokluk yada butlanını gerektirir bir durumun bulunmadığının tespiti halinde gündeme gelebilecektir.
@@ -109,6 +115,8 @@ Buna göre davanın yasal süresinde açılıp açılmadığına yönelik değer
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Asıl ve birleşen davada davacı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-Bakırköy 7. Asliye Ticaret Mahkemesinin 2024/625 Esas, 2024/1031 Karar sayılı ve 17/10/2024 tarihli kararının 6100 sayılı HMK'nun 353/1-a.4 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135194000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Dava, kooperatif alacağının tahsili amacıyla yapılan icra takibine vaki itirazın iptali ile icra inkar ve kötüniyet tazminatı istemine ilişkindir. Dosyaya getirtilen İstanbul ...İcra Müdürlüğü'nün ... e. sayılı dosyasının incelenmesinde; davacı alacaklı tarafından davalı borçlular aleyhine 32.217,47-TL asıl alacak, 99.141,82-TL işlemiş faiz ve 36.125,93-TL asıl alacak olmak üzere toplam 170.484,36-TL alacağın tahsili amacıyla 10/06/2008 tarihinde 1 örnek nolu ilamsız icra takibi başlatıldığı, ödeme emrinin tebliğ edildiği, davalı borçluların borca itiraz ettiği, itirazın ve davanın süresinde olduğu görülmüştür.
 
@@ -139,6 +147,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 
 ## İstanbul BAM 17. HD 2025/331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122759900)
+
 İLK DERECE MAHKEMESİ KARARIMahkemece; Davacı vekilinin yargılamanın iadesi talebinin mahkemece yapılan ön incelemesinde; Mahkemenin 25/04/2023 tarih, 2021/1079 Esas ve 2023/389 karar sayılı ilamının tarafların kararı İstinaf etmemesi üzerine 04/07/2023 tarihinde kesinleştiği, ileri sürülen iade sebebinin Bakırköy 5.Asliye Ticaret Mahkemesinin 2022/600 Esas sayılı Genel Kurulun İptali davası ve bu davada verilen hüküm gereği 28.5.2022 yılında yapılan ve 2021 yılı olağan genel kurul toplantısının iptal edilmesi ve üye olayan kişilerin aldığı karar ile üyelikten ihraç edildiği, ihraç kararının yok hükmünde olduğu iddiasına dayandığı, Bakırköy 5.Asliye Ticaret Mahkemesinin 2022/600 E.
 
 …
@@ -151,6 +161,8 @@ Bu durumda mahkemece, kooperatif genel kurullarında alınan genel kurul kararla
 Kaldırma ilamından sonra yapılan yargılama sonucunda Bakırköy 4 ATM'nin 2021/1079 E - 2023/389 K sayılı 25/04/2023 tarihli kararı ile davaya konu bir üyelik için alınan ihraç kararının usule ve hukuka uygun olduğu, davacının davalıya mali yükümlülüklerini yerine getirmediği ve Kooperatif'in genel kurul ve yönetim kurulu üyelerinin ihraç kararı verilen dönemde yetkili oldukları gerekçesi ile davanın reddine karar verilmiştir. Karar, taraflarca istinaf edilmemesi üzerine 04/07/2023 tarihinde kesinleşmiştir. Davacı, genel kurul kararının iptali icin açılan Bakırköy 5. Asliye Ticaret Mahkemesi'nin 2022/600 Esas sayılı dosyasında verilen kararı gerekçe göstererek yargılamanın iadesini talep etmiştir. Tarafları, konusu ve sebebi ayrı olan genel kurul kararının iptali için açılan davanın, kesinleşen ihraç kararının iptali için açılan davada yargılamının iadesi sebebi teşkil etmesi mümkün değildir. Diğer taraftan davacının yargılamanın iadesi sebebi olarak gösterdiği hususlar HMK'nun 375. maddesinde sayılmış sebeplerden de değildir. Bu nedenle Mahkemece, HMK'nın 379 maddesi uyarınca yargılamanın iadesi davasının esasa girilmeden reddine karar verilmesinde bir isabetsizlik görülmemiştir.
 
 ## Sakarya BAM 7. HD 2025/298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127525300)
 
 Davacı vekili dava dilekçesinde özetle; davalı taraf aleyhinde Gebze 4.
 

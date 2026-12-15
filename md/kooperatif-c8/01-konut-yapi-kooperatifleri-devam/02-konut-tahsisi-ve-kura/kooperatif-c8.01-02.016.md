@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2025/499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133161900)
+
 Davalı tarafından cevap dilekçesi sunulmadığı anlaşılmıştır.
 
 …
@@ -35,6 +37,8 @@ Dairemizin kaldırma kararında davacının daire tahsisi talebi için değerlen
 
 ## İstanbul BAM 17. HD 2025/469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130130900)
+
 İLK DERECE MAHKEMESİ KARARI İstanbul Anadolu 9 Asliye Hukuk Mahkemesinin 13/04/2023 tarihli ara karar ile; Davacı vekilinin ihtiyati tedbir talebinin kabulüne, dava konusu İstanbul ili, Tuzla ilçesi, ... mah, ... ada, ... parsel sayılı taşınmazın davalılar adına kayıtlı olması halinde 3. Kişilere rızai ve cebri satışını engeller mahiyette taşınmazın tapu kayıtları üzerine 10.000,00TL nakdi teminat yada banka teminat mektubunun dosyaya sunulması halinde ihtiyati tedbir konulmasına karar verilmiştir.
 
 …
@@ -48,6 +52,8 @@ Davacıların talebinin tapu iptali ve tescile yönelik olduğu dikkate alındı
 
 ## İstanbul BAM 45. HD 2025/458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136977600)
+
 Otomotiv firması ile 120.000.000.000 TL karşılığında anlaştığı, ön ödeme olarak şirket ortağı ...'ten 60.000.000.000 TL alındığı, bakiyesinin 60.000.000.000 TL çek olarak alınacağı düzenlendiği, davacı ile davalının, tahsis edilen dava konusu ... caddesi ...-... nolu işyerinde birlikte kiracı olarak oturmaları ve kooperatif aidat ödemelerinin şirket adıyla yapılmış olması ayrıca davacının devir üyelik bedelini kök üye ...ya ödemiş olması, kooperatif üyeliğinin davacıya ait olduğu hakkını doğurmayacağı, devir parasının kök üye ...'ya ödenmiş olmasının ... ile davacı arasında meydana gelen bir ilişki olduğu, üyeliğin davacı adına yapılmasına olumlu bir katkısı olmayacağı gibi üye parasının, şirket adı kullanarak ödenmiş olmasının da üyelik sıfatının seyrini değiştirmeyeceği, üyeliği devralan davalı ...'in bu üyeliğini devrettiğini, kooperatif yönetim kuruluna yazılı olarak bildirmediği sürece, ödenen aidat parasının kimin tarafından yatırıldığının önemi olmayacağı, davalı ...'in 131 kodlu ortaklar hesabından da aidat ödemeye devam ettiği, açıklanan bu durumda davacının, hisse iptali ile davacı adına tescili yolundaki talebinin yerinde olmadığı yönünde görüş bildirilmiştir.2-Mahkemece
 mali müşavir ve kooperatif uzmanı yeni bir bilirkişi heyetinden alınan 22/02/2018 tarihli 2.heyet raporunda özetle, Davalı kooperatifin yasal muhasebe defter kayıtlarına göre devir yoluyla kazanılan üyelik ve bu üyeliğe tahsis edilen 23 ve 24 nolu bağımsız bölümler adına yapılan aidat ödemelerinin 13/10/2003, 12/01/2004, 10/02/2004, 05/08/2004, 10/02/2005, 01/06/2005, 11/11/2005, 17/03/2006, 08/01/2007 tarihlerinde davacı ve davalının ortağı olduğu ... Tic. Kol. Şti tarafından yapıldığı, dava dışı ... Otomotiv şirketinin özel hukuk tüzel kişisi olması ve 2003 yılında 1163 sayılı kanunun özel hukuk tüzel kişisi olan şirketin kooperatif üyesi olmasına cevaz vermemesi nedeniyle kooperatif ortağı olamayacağı, bu nedenle 2003 tarihinde dava dışı şirket adına davalı kooperatif üyelik müracaatının yasal zorunluluk gereği yapılamadığı, davalı kooperatifin ... Tic. Kol.
 
@@ -56,6 +62,8 @@ mali müşavir ve kooperatif uzmanı yeni bir bilirkişi heyetinden alınan 22/0
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı vekilinin istinaf başvurusunun KABULÜ ile HMK'nın 353/1.b.2 bendi uyarınca İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 24/09/2024 tarihli 2023/784 E. 2024/777 K. sayılı kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİS EDİLEREK;a-Davalı ... Toplu İşyeri Yapı Kooperatifi yönünden davanın REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112627500)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; kooperatif üyeliğinden kaynaklı tapu iptal ve tescili davasında, davacı taraf dava konusu taşınmazın kooperatif temsilcileri tarafından ileride kendisine ait olacağı belirtilerek yerleştirildiğini, taşınmazın kendisine ait olduğunu ve davalı adına tapu kayıtlı olmasının usul ve yasaya aykırı olduğundan bahisle tapu kaydının iptal ile adına tescili talebinde bulunduğu, dava konusu taşınmazın ferdileşme işlemine istinaden resmi şekle uygun olarak davalı adına tescil edildiğinin anlaşılması, davacının kooperatife üye olma aşamasında kendisinin imzalı beyanı ile tahsisini talep ettiği taşınmasın dava konusu taşınmazdan farklı taşınmaz olması, tanık beyanlarından ve davacının cevabı ihtarnamelerinden dava konusu taşınmazın davacıya ait olan evin teslim edinceye kadar davacıya geçici olarak tahsis edildiğinin anlaşılması, dava konusu taşınmazın davacıya tesciline dayanak olacak taşınmaz vaadi veya kooperatifle düzenlenmiş yazılı belge sunulmaması karşısında davacının dava konusu taşınmazın kendisi adına tesciline ve tapu kaydının iptaline dayanak ispata elverişli belge sunulmadığı
 gerekçesiyle davanın reddine karar verilmiştir.
@@ -73,6 +81,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 17. HD 2025/23 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105263900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; aldırılan her iki Adli Tıp raporu dikkate alındığında, davaya konu edilen tapu resmi senedindeki imzanın davacıya ait olduğunun kabul edildiğini, davacının davasını münhasıran resmi senetteki imzanın kendisine ait olmadığı iddiasına dayandırılmış olduğundan, davacının aşamalardaki sair beyanları incelenmeksizin, sahte olduğunu iddia ettiği resmi senedin geçerli olduğunun tespiti ile davacının yolsuz tescile dayalı olarak ileri sürdüğü taleplerinin reddine karar verilmiştir.
 
 …
@@ -88,6 +98,8 @@ Davacının hile ve gabin hukuksal nedenine dayanarak tapudaki hissesinin daval�
 olarak değerlendirilemeyeceği sonuç ve kanaatine varılmıştır. Davacının bu satış işleminden sonra kooperatif üyesi olduğu ve kendisine ferdileşme sonucu ... numaralı dairenin de tahsis edildiği, bu durumda edimler arasında orantısızlığın da bulunmadığı, bu kapsamıda davacının hile ve gabin iddialarını HMK.nın 190. ve TMK.nın 6. maddeleri uyarınca kanıtlayamadığı anlaşılmakla Mahkeme kararında herhangi bir isabetsizlik olmadığı anlaşılmıştır. Açıklanan sebeplerle, ilk derece mahkemesince tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davacı vekilinin istinaf başvurusunun HMK 353/1.b.1 maddesi gereğince reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## Kayseri BAM 6. HD 2024/2216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083742600)
 
 Davacı vekili dava dilekçesinde özetle; Davacının davalı kooperatife 06/09/2004 tarihinde ... üye kayıt numarası ile üye olduğunu, davacının üye olduğu tarihten itibaren tüm borçları eksiksiz olarak ödediğini, 31/03/2013’te 33.000 TL’yi toplu olarak ödemesi halinde 01/05/2013’te dairesinin teslim edileceğinin bildirildiğini, bunun üzerine davacının ödemeyi yaptığını, bunun üzerine kendisine tapu masrafları hariç borcu kalmadığına ve toplam 75.500 TL ödeme yaptığına dair davalı tarafından yazı verildiğini, aynı yazının ekindeki cari hesap ekstresinde kesin maliyet bedelinde hesaplanması ile tüm bedelin 75.500 TL olduğunun belirtildiğini, davacının hesaplanan kesin maliyet bedelini de ödediğini, ancak davacının yaklaşık 7 yıldır oyalandığını, davacı ile aynı durumda olup daire tahsisi yapılan üyelerin varlığı nedeni ile eşitlik ilkesine zarar verildiğini, davalıya Kayseri 13.
 

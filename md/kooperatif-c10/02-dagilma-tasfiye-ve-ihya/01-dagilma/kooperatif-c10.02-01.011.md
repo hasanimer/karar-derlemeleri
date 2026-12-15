@@ -36,6 +36,8 @@ Ortaklık devredilebilir, ancak ortaklık sıfatı payın devralınması ile oto
 
 ## İstanbul BAM 13. HD 2024/1989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105903600)
+
 Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ”in 16’ncı maddesinin 2’nci fıkrasında yer alan “Bu Tebliğ hükümlerine göre, ticaret sicilinden kaydı silinen şirket veya kooperatiflerin alacaklıları ile hukuki menfaatleri bulunanlar haklı sebeplere dayanarak silinme tarihinden itibaren beş yıl içinde mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilir.” hükmü gereğince, bu işlemin madde hükmünde de belirtildiği üzere ancak bu hususta mahkemeye başvurulmak suretiyle gerçekleştirilebileceği ancak mahkemedeki işbu davanın beş yıllık süre dolduktan sonra açılmış olduğunun belirtilmesi gerektiğini,Müvekkili Ticaret Sicili Müdürlüğüne ... ticaret sicil numarası ile kayıtlı bulunan ...Şirketi'nin dosyasında yapılan incelemede, şirketin 6103 sayılı Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 20/1 maddesi ve Anonim ve Limited Şirketlerin Sermayelerini Yeni Asgari Tutarlara Yükseltmelerine ve kuruluşu ve Esas Sözleşme Değişikliği İzne Tabi Anonim Şirketlerin Belirlenmesine İlişkin Tebliğ’in 7. maddesi kapsamında;
 “(Anonim ve) Limited şirketlerin sermayelerini asgari tutara yükseltmeleri için son tarih olan 14.02.2014 tarihine kadar sermayesini artırmayarak infisah etmiş olduğu” nun tespit edilmesinin ardından, 6102 sayılı Türk Ticaret Kanunu’nun Geçici 7’nci maddesi ile “...
 
@@ -47,6 +49,8 @@ getirildiğinin ispatlayıcı belgelerle birlikte bildirilmemesi ya da tasfiye m
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun KISMEN KABULÜ İLE; İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nin 05/07/2023 tarih ve 2023/290 Esas - 2023/485 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072672100)
 
 Şirketler ile Kooperatiflerin tasfiyelerine ve ticaret sicili kayıtlarının silinmesine ilişkin tebliğ’in 5’inci maddesi”, “6103 sayılı Türk Ticaret Kanununun yürürlüğü ve uygulama şekli hakkında kanun’un 20/1 maddesi” ve “... Şirketlerin sermayelerini yeni asgari tutarlara yükseltmelerine ve kuruluşu ve esas sözleşme değişikliği izne tabi ... Şirketlerin belirlenmesine ilişkin Tebliğ’in 7. maddesi” kapsamında olduğunu, tesis edilen işlemde hukuka aykırılık bulunmadığını, müvekkilinin Ticaret Sicili Müdürlüğüne ... ticaret sicil numarası ile kayıtlı bulunan ...'nin dosyasında yapılan incelemede, şirketin 6102 sayılı Türk Ticaret Kanunu’nun Geçici 7’nci maddesi ile 30.12.2012 tarihli ve 28513 sayılı Resmi Gazete’de yayımlanarak yürürlüğe girmiş olan “münfesih olmasına veya sayılmasına rağmen tasfiye edilmemiş ...
 
@@ -65,6 +69,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; A- Tasfiye Memurunun istinaf başvuru
 
 ## Ankara BAM 23. HD 2024/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078128300)
+
 İlk Derece Mahkemesince "...derdest iflas davası olan Ankara 3.ATM'nin 2022/47E. Sayılı dava dosyası yönünden gerekli ek tasfiye işlemlerini yapmak üzere dava konusu S.S. ...
 
 …
@@ -75,11 +81,15 @@ Bir şirketin (dolayısıyla kooperatifin) sona erme sebepleri Türk Ticaret Kan
 
 ## İstanbul BAM 17. HD 2024/792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049731100)
+
 Taşınmazın satılması halinde 1163 sayılı Kanunun 83/2 maddesi uyarınca, anasözleşmede başka bir hal tarzı kabul edilmiş olmadıkça paylaştırmanın, dağılma anında kayıtlı ortaklar veya hukuki halefleri arasında eşit olarak yapılacağı düzenlenmiş olup bu anlamda telafisi imkansız zararların doğması söz konusu değildir. Kaldı ki taşınmazın satılmasının iddia edildiği üzere mülkiyet hakkını nasıl ve ne şekilde sınırlandıracağı da açıklanmış değildir. Bu nedenle taşınmazın satılmasının önlenmesine yönelik Mahkemece tesis edilen ihtiyati tedbir kararı isabetli olmadığından davalı istinaf başvurusunda haklıdır. Açıklanan sebeplerle, ilk derece mahkemesince ihtiyati tedbirin kabulüne yönelik tesis edilen karar isabetli olmadığından davalı vekilinin istinaf başvurusunun kabulü ile mahkemenin 01/04/2024 tarihli ara kararın kaldırılmasına, davacının ihtiyati tedbir kararına yönelik itirazının kabulü ile ihtiyati tedbirin kabulüne yönelik ilk derece mahkemesinin 12/01/2024 tarihli ara kararının kaldırılmasına dair aşağıdaki hüküm kurulmuştur.
 
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul 12. Asliye Ticaret Mahkemesinin 2023/813 Esas sayılı derdest dava dosyasında verilen 01/04/2024 tarihli red ara kararın KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019086300)
 
 AŞ şirketinin 08.12.2003 tarihinde tescil edildiği, şirketin 6102 sayılı TTK'nın geçici 7.maddesi ile 30.12.2012 tarihli Resmi Gazetede yayınlanan münfesih olmasına veya sayılmasına rağmen tasfiye edilmemiş AŞ ve LTD şirketleriyle kooperatiflerin tasfiyelerine ve ticaret sicil kayıtlarının silinmesine ilişkin tebliğin 5.maddesinin 1-b bendi uyarınca 09.10.2015 tarihinde resen terkin edildiği, davacının iş bu davayı 24.03.2023 tarihinde açmış olduğu, şirket sicil evraklarından, İstanbul Ticaret Sicil Müdürlüğü tarafından 30.06.2015 tarihli dilekçe ile dilekçede belirtilen şirketlerin sicil kayıtları üzerinde yapılan inceleme neticesinde münfesih durumda olduğunun anlaşıldığı, geçici 7.madde uyarınca şirketlerin infisah sebebinin iş bu ihtarın ilanından itibaren münfesih olma sebeplerinin ortadan kaldırılarak buna ilişkin belgelerin (sermaye artışının kabul edildiği genel kurul kararının) tescil ve ilan edilmek üzere müdürlüğe harcı ödenerek başvurulması ya da şirketin faaliyetinin devamının mümkün olmaması halinde aynı süre içerisinde tasfiye memurunun bildirilmesi ayrıca şirketin davacı ve davalı olarak devam eden davasının bulunup bulunmadığına ilişkin yazılı beyanın müdürlüğe
 bildirilmesi belirtilen süre içerisinde münfesih olma sebebine ortadan kaldıran işlemlerin yerine getirildiğinin ispatlayıcı belgelerle birlikte bildirilmemesi ya da tasfiye memurunun bildirilmemesi halinde şirketin unvanının ticaret sicilinden silinecek olduğu, şirkete ait mal varlığının kaydın silindiği tarihten itibaren 10 yıl sonra hazineye intikal edeceği ve bunun kesin olduğunun ihtaren ilan edildiğinin belirtildiği, ihtarın 01.07.2015 tarihli İstanbul Ticaret Sicil Müdürlüğü sayfasında gerçekleştirildiği, infisah sebepleri olarak adresin tespit edilememesinin ifade edildiği, not kısmında ise şirketin son adreslerine sicil kayıtlarına göre temsil ve ilzama yetkilendirilmiş kişilere ulaşılamaması durumunda Türkiye Sicil Gazetesinde yayınlandığı tarihten itibaren 30. günün sonunda ihtarın yapılmış sayılacağı, tasfiye memurunun 3.şahıslar arasından seçilmesi durumunda bunların görevi kabul ettiklerine dair beyanlarınında müdürlüğe başvurusu sırasında ibrazı gerektiğinin belirtildiği, şirket adına çıkarılan tebligatın ve şirket temsilcisi ... adına çıkarılan tebligatın adreste tanınmadığı gerekçeleriyle iade edildiği, şirkete çıkarılan tebligatında aynı gerekçeyle iade edilmiş
@@ -131,6 +141,8 @@ Mahallesi, .. ada, ...parsel sayılı taşınmazın davalı adına tapusunun dev
 
 ## İzmir BAM 20. HD 2023/1801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974028300)
+
 Davalı vekili cevap dilekçesinde özetle; kooperatifte bulunan ... Blok ... nolu konutun üçüncü kişi ...'a tapudan satıldığını, kooperatiften çıkış için dilekçe vermesine rağmen gerekli işlemlerin yapılmadığını, konutun satış tarihi 2015 yılından itibaren kooperatif ile herhangi bir ilişkisinin bulunmadığını, kaldı ki kooperatifin yaptığı iş ve işlemlerden ...'ın faydalandığını, icra takibi yapıldıktan sonra bu kez kooperatif ortaklığından çıkış talebini Menderes 2.
 
 …
@@ -151,6 +163,8 @@ Davacı vekilinin istinaf itirazlarının ESASTAN KABULÜNE; Karşıyaka Asliye 
 
 ## İstanbul BAM 17. HD 2023/1125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954361600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; 2004, 2005, 2006, 2007, 2008 ve 2009 hesap yılına ait dönemlerde davalıların ibra edildiği, ibra kararlarını ihtiva eden genel kurul kararlarının iptal edilmedikçe geçerliliğini koruduğu, 2010 hesap yılına ait genel kurulda, idarenin 20/09/2010 tarihli talimatında belirtilen vergi ve gecikme cezaları ile ilgili sorumluluk davası açılmamasına karar verildiği, 2011 yılı hesap yılı genel kurul toplantısında usulüne uygun sorumluluk davası açılması kararı alınmadığı, bu kararın alınması yetkisinin hesap tetkik komisyonuna devredilemeyeceği, davanın esası yönünden de davalıların kusurunun ispat edilemediği, davacı tarafın davalıların her birinin görev yaptığı dönem ve bu dönem içerisinde gerçekleşen zararlar konusunda açıklayıcı delil sunmadığı; birleşen dava yönünden ise kooperatifin mükerrer ödeme yaptığı ileri sürülen personelinin iş akdinin feshi tarihi itibarıyla 26/06/2011 tarihinde seçilen yönetim kurulu üyelerinin sorumluluğu bulunduğu gerekçesiyle asıl davanın reddine, birleşen davanın ise pasif husumet yokluğu nedeniyle reddine karar verilmiştir.
 
 …
@@ -162,10 +176,14 @@ Birleşen dava yönünden ise, kooperatifin mükerrer ödeme yaptığı ileri s�
 
 ## İstanbul BAM 17. HD 2023/1028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950455600)
+
 Genel kurul kararlarının iptali 1163 sayılı Kooperatifler Kanunun 53.maddesinde düzenlenmiştir. Genel kurul kararı iptal edilmedikçe taraflar yönünden bağlayıcı olacaktır. Bu kapsamda davalıların murisi ...'ın kooperatif ortağı olduğu sürece kooperatif tüzel kişiliği sona erene kadar kooperatifin yönetim giderleri dahil imalat veya imalatlardan kaynaklanan borç, faiz ve ferilerden sorumlu olduğu anlaşılmıştır. Bununla birlikte Mahkemece hükme esas alınan bilirkişi raporunda, takibe konu alacaklardan 634 sayılı Kanun gereği kat maliklerinin yapması gereken genel giderler kapsamında yapılan/ yapılacak harcamalara ilişkin miktarlar düşülmesi ve düşülmemesi halinde alternatif değerlendirme yapılarak iki farklı hesaplama yapıldığı ve Mahkemece 634 sayılı Kanun gereği kat maliklerinin yapması gereken genel giderler kapsamında yapılan/ yapılacak harcamalara ilişkin miktarlar düşülerek yapılan hesaplamaya itibar edilerek 8.000,00-TL asıl alacak, 1.725,10-TL gecikme faizi olmak üzere toplam 9.725,10-TL üzerinden takibin devamına karar verildiği, bu haliyle mükerrer tahsilat durumunun söz konusu olamayacağı anlaşılmıştır.
 HMK 200 vd gereğince dava değeri ve çıkma isteğinin yazılı olarak yapılmasının çıkmanın ispat vasıtası olduğu anlaşılmakla, bu hususlarda tanık dinlenmesi de mümkün değildir.
 
 ## Kayseri BAM 6. HD 2023/1001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899606100)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili birliğin kuruluşuna dayanak Birlik Ana Sözleşmesi mevcut olup, ilgili ana sözleşme uyarınca hüküm bulunmayan hallerde Kooperatifler Kanunu hükümlerinin uygulanacağını, hem kanun hem yönetmelik hem de Birlik ana sözleşmesinde birliğe asıl üye olmanın şartlarının tereddüte yer vermeyecek şekilde net olarak düzenlediğini, mevcut bu düzenlemeler uyarınca İl Tarım Orman Müdürlüğü tarafından kurulan ıslah komisyonuna yazılı olarak müracaat eden ve müracaatı komisyon tarafından kabul edilen, müvekkili birliğin TAGEM ve HAGEM Genel Müdürlüğü tarafından yürütülen ulusal halk elinde koyun keçi ıslah programına ve/veya SOYBİS sistemine dahil olan ıslaha esas verim kayıtları düzenli alınan üyelerin asıl üye olarak kabul edilmesine diğer üyelerin ise üyelik statülerinin aday üyeliğe düşürülmesine yönelik düzenleme içeren Bakanlığın yayınladığı tip ana sözleşme Birliğe üye olan tüm üyelerin ve davacıların da oylamaya katıldığı 22/04/2017 tarihli genel kurulda oy birliği ile kabul edildiğini, söz konusu genel kuru tutanağına davacılardan hiçbirisinin muhalefet şerhi koymadığının dosya içerisinde yer alan bilgi ve belgeler ile de sabit olduğunu,
 davacıların dava açmaya yetkisi bulunmadığını, ayrıca müvekkili birlik tarafından gerçekleştirilmiş bulunan 05/02/2022 tarihli genel kurulun usul ve yasaya uygun olduğunu, üyelik statülerinin değiştirilmesi usulünde hukuksuzluğun söz konusu olmadığını bildirerek haksız ve hukuksuz davanın reddine karar verilmesini istemiştir.

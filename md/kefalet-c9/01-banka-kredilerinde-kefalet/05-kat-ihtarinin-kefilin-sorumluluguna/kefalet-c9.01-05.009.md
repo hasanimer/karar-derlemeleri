@@ -38,6 +38,8 @@ hangi tarihte kat edildiği, hesap kat ihtarının davacıya tebliğ edilip edil
 
 ## İstanbul BAM 13. HD 2023/1970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984625600)
+
 Dava, genel kredi ve kefalet sözleşmelerine dayalı alacağın tahsili amacıyla başlatılan ilamsız takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -52,6 +54,8 @@ Kabule göre de; davacının takip ve dava tarihi arasında yaptığı tahsilatl
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun KABULÜ ile; İstanbul 14. Asliye Ticaret Mahkemesi'nin 08/04/2021 tarih ve 2019/277 Esas - 2021/322 Karar Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2023/1776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963497200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "... taraflar arasında genel kredi sözleşmesi imzalandığı, işbu sözleşme de davalı şirketin asıl borçlu, diğer davalıların müteselsil kefil olduğu, müteselsil kefillerin yukarıda ayrıntılı anlatılan kefalet sözleşmesi şekil şartlarını sağladıkları, kefiller şirket ortağı olduğu bu hali ile de eş rızası aranmayacağından kefaletin geçerli olduğu, davacı tarafından hesabın kat edildiği, kat ihtarnamesinin davalıların sözleşmedeki adreslerine tebliğ edildiği kefillere başvurulabileceği, temerrüdün oluştuğu, mahkememizce tüm deliller toplandıktan sonra dosyanın bilirkişiye tevdii edildiği, bilirkişi raporunun hüküm kurmaya ve denetime elverişli olmakla beraber davacının icra takibinde talep etmiş olduğu masrafı delillendirmediği, bu nedenle bu yönden reddine karar verildiği, ayrıca bilirkişi tarafından her ne kadar borçlu ...'nin temerrüdünün icra takibi ile başlayacağı kanaatiyle hesaplama yapılmış ise de yukarıda açıklandığı ve Yargıtay 11.Hukuk Dairesi 2013/15217Esas 2013/19775 Karar sayılı emsal ilamında da belirttiği üzere taraflar arasında düzenlenen genel kredi ve teminat sözleşmesinin 'Yasal İkametgahlar ve Deliller' başlıklı 13.2.
@@ -71,6 +75,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; Davalılar ...Tic.Ltd.Şti vekilin
 
 ## İstanbul BAM 13. HD 2023/1739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961284200)
+
 TBK'nun 601/1 maddesinde düzenlenen belirsiz süreli kefaletlerde kefile belli koşullarla tanında kefaleti sonlandırma imkanı ise, somut olayda dava konu 03/07/2012 tarihli kefalet sözleşmesi belirli süreli olduğundan uygulama alanı bulamayacaktır. Görüldüğü üzere, kefalet sözleşmesinin sona erme sebepleri arasında kefilin lehine kefil olduğu şirketin ortaklığından ayrılması yer almadığı gibi, belirli süreli kefalet sözleşmelerinde sözleşmeden dönme ancak TBK'nun 600/1 fıkrasında düzenlenen koşulların varlığı halinde mümkündür. Şüphesiz anılan sebepler arasında sayılmasa bile kefalet sözleşmesinin taraflarını oluşturan alacaklı ile kefilin anlaşmaları halinde de kefalet sözleşmesi sona erebilecektir. Müteselsil kefiller ... ve ..., kefili oldukları asıl borçlu şirketin ortaklığından ayrılmaları kefalet sözleşmesini sona erdirmez. ...'in TBK'nun 600/1 fıkrasındaki sebeplere dayandırmadığı tek taraflı ihtarnamesi de kefaleti sona erdirmeyecektir.
 Banka tarafından müteselsil kefillerin sorumlu tutulduğu teminat mektubunun 03/07/2012 tarihli genel kredi sözleşmesine istinaden kullanıldırılmış bir gayrınakdi kredi olduğu, kefillerin kefaleti sona ermediğinden, mektubun vadesi uzatılmış olsa dahi, gayrınakdi riskin devam ettiği sürece kefalet teminatı altında olduğu, genel kredi ve kefalet sözleşmesi devam ettiği sürece, aynı sözleşmeye dayalı olarak yeni krediler kullandırılabileceği gibi, teminat mektubunun vadesinin de uzatılabileceği, nitekim genel kredi sözleşmesinin kefillerin sorumluluğunu düzenleyen 10.9 maddesinde, müteselsil kefillerin sözleşme kapsamında kredi lehdarına kullandırılan her türlü kredi nedeniyle doğmuş ve doğacak tüm borçlarını şahsi teminat altına aldıklarının kararlaştırılmış olduğu, vade uzatımı için kefillerin onayının alınmasına gerek olmadığı açıktır. Mahkemenin, kefillerin asıl borçlu şirket ortaklığından ayrıldıkları tarihlerden sonra vade uzatımı için onaylarının alınmadığına yönelik gerekçesi isabetsizdir. Asıl davada davalı, birleşen davada davacı vekilince bu gerekçeye yönelik ileri sürülen istinaf sebebi yerindedir.
 
@@ -82,6 +88,8 @@ Mahkemece yapılacak iş, davacı bankanın ticari defter ve kayıtları üzerin
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1- Asıl davada davalı, birleşen davada davacı vekilinin, asıl ve birleşen davalara yönelik istinaf başvurularının KABULÜ ile; İstanbul 3. Asliye Ticaret Mahkemesi'nin 15/04/2021 tarih ve 2017/823 Esas - 2021/243 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972150800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın müşterilerinden ....Ltd.Ştiye 13.11.2015 tarihli 500.000 TL bedelli krediler kullandırıldığını, sözleşmelerden doğan borcun ödenmemesi üzerine müvekkili banka tarafından akit firma ve kefillere ihtarname keşide edilerek, ilgili hesapların kat edildiğinin bildirildiğini, borcun ihtarnameye rağmen ödenmemesi üzerine firma ve kefiller aleyhine Eskişehir 5.İcra Müdürlüğünün 2019/12856 E sayılı dosyası ile ilamsız icra takibine başlandığını, ancak davalı tarafından takibe ve takip talebinde belirtilen borçların tamamına itiraz edildiğini, davalı-borçlunun takibe konu borca yönelik itirazı haksız ve mesnetsiz olduğunu belirterek, davalı-borçlu vekili tarafından Eskişehir 5.İcra Müdürlüğünün 2019/12856 E sayılı dosyasına yönelik haksız ve mesnetsiz itirazın iptali ile takibin, takip talebindeki şekliyle devamına, davalı-borçlu aleyhine itiraz edilen alacağın %20sinden aşağı olmamak kaydı ile icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalılara yükletilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -97,6 +105,8 @@ Somut olaya gelince,davacı ... AŞ. ile dava dışı asıl borçlu ...Tic. LTD.
 ŞTİ. ve davalı müteselsil kefil ...'a Gebze 3.Noterliği 60809 nolu ihtarname keşide ederek 11.09.2019 tarihi itibariyle kredi hesaplarının kat edildiğini ihtaren bildirildiği, ihtarnamede borcun ödenmesi için 7 gün süre verildiği,davacı banka tarafından Genel Kredi Sözleşmesinde belirtilen adrese gönderilen ihtarnamenin 16.09.2019 tarihinde " Tanınmıyor " açıklaması ile iade edildiği davalı asıl borçlu şirkete kat ihtarı tebliğ edilmeden davalı kefilden dava ve takip konusu kredi alacağının tahsili talep edilemeyeceği ve özellikle TTK'nın 7. Maddesi gereği davalı kefile kat ihtarı usulüne uygun tebliğ edilmediğinden davalı kefilin takip tarihi itibarıyla temerrüde düştüğü,bu noktada hemen belirtmek gerekir ki, İİK'nın 68/b maddesindeki takip konusu kredi alacağının genel kredi sözleşmesinde bildirilen adrese kat ihtarının tebliğ edilmiş sayılacağına yönelik kural ise sadece asıl borçlu yönünden geçerli olup, davalı kefiller yönünden sonuç doğurmayacağı,bu nedenle ilk derece mahkemesince davalı kefilin takip tarihinde temerrüte düştüğü kabulünde herhangi bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 13. HD 2023/1644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958774800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 12/01/2021 tarih 2018/509 Esas - 2021/16 Karar sayılı kararında;"Dava, hukuki niteliği itibari ile; İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı icra takibine davalının yapmış olduğu itirazın İİK 67 maddesi gereğince iptali ile icra inkar tazminatı isteminden ibarettir.
 

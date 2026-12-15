@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2026/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202297900)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı Finansbank A.Ş. şirketi tarafından müvekkili aleyhine Kocaeli İcra Müdürlüğünün 2022/52830 (eski no:
 2020/66614 - 2014/8512) esas sayılı dosyası ile ilamsız icra takibi gerçekleştirildiğini, davalı taraf alacağın temliki sözleşmesi ile dava dışı bankadan söz konusu icra takibe konu alacağı temlik almış ve icra takibinde alacaklı sıfatına haiz olduğunu, takip talebi incelendiğinde davalının 25 adet farklı kredi için müvekkilli aleyhine takibe geçmiş olduğu, iş bu talep edilen kredi alacağının 20 tanesinin çek taahhüt bedeli olduğu, kalan 5 tanesinin ise nakit kredi olduğu görüldüğünü, müvekkilinin şahsi olarak sorumluluk altına girmiş olduğu herhangi bir çek bulunmadığını, söz konusu çekler Özgürmak Makine şirketi tarafından keşide edilmiş olup, çek taahhüt bedellerinden de tüzel kişiliğin kendisi sorumlu olduğunu, müvekkil ...'un çek taahüt bedellerinden sorumlu tutulmasının mümkün olmadığını, dava dışı bankanın çek taahhüt bedellerini hamillere ödeyip ödemediği de belirgin olmadığını, ödenmemiş taahhüt bedellerinin icra dosyası ile talep edilemeyeceğini, alacaklı tarafın iş bu çek bedellerinin ödenmiş olduğunu, ödeme dekontları ile ispat etmesi gerektiğini, ödendiği iddia edilen çeklerin kambiyo vasfına sahip olup olmadığı, ibraz tarihlerinin geçip geçmediği, ciro silsilesinin
 kopuk olup olmadığı, dava dışı bankanın çek bedellerini gerçekten ödemesi gerekip gerekmediğinin tespit edilmesi gerektiğini, müvekkilinin nakit krediler sebebiyle de herhangi bir sorumluluğu bulunmadığını, kredi sözleşmesi dava dışı banka ile dava dışı Özgürmak şirketi arasında imzalandığını, bu sebeple tüzel kişililiğin borcunun müvekkilden talep edilmesi mümkün olmadığını, haricen öğrendiklerine göre müvekkilinin kefil sıfatıyla söz konusu borçlardan sorumlu tutulduğu ileri sürüldüğünü, fazlaya dair hakları saklı kalmak kaydıyla Kocaeli İcra Müdürlüğünün 2022/52830 (Eski no: 2020/66614) esas numaralı dosyasındaki takibin teminatsız olarak tedbiren dudurulmasını, hakimin teminatsız olarak tedbiren durdurulmasına ilişkin talebimiz sayın mahkemenizce kabul görmez ise; yine takdiren teminatsız olarak yada sayın mahkemenin belirleyeceği makul bir teminat karşılığında takip dosyasına yatıran paranın tedbiren alacaklıya ödenmemesine, ilişkin tedbir kararı verilmesini, müvekkil şirketin davalıya karşı Kocaeli İcra Müdürlüğünün 2022/52830 (Eski no:
@@ -44,6 +46,8 @@ Somut olayda; davacının ortağı ve yetkilisi olduğu dava dışı Özgürmak 
 
 ## Diyarbakır BAM 6. HD 2026/517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202689300)
+
 Davacı vekili; müvekkili Banka ile dava dışı asıl borçlu ... arasında imzalanan Temel Bankacılık Hizmet Sözleşmesi (TBHS) ve Genel Kredi Sözleşmesine (GKS) istinaden, müvekkili bankaca kredi açılarak kullandırıldığını, davalı ...'nun ise kredi sözleşmesine istinaden müşterek borçlu müteselsil kefil sıfatıyla kefalet sözleşmesi imzaladığını, borçlular tarafından kredi borcunun ödenmemesi sebebi ile 08/04/2022 tarihinde Diyarbakır İcra Müdürlüğü'nün ...E. sayılı dosyasında esas takibe geçildiğini, ilgili takip dosyasından gönderilen ödeme emrine konu alacağa, faize, faiz oranına ve diğer tüm fer'ilerine davalı tarafından haksız olarak itiraz edildiğini, işbu itiraz taraflarına 11/06/2023 tarihinde tebliğ edilmiş olup, Diyarbakır Arabuluculuk Bürosunun ... arabuluculuk dosya numarası üzerinden yapılan görüşmelerin 17/07/2023 tarihinde anlaşamama ile sonuçlandığını, davalı borçlunun takipteki borca, faize, faiz oranına ve diğer tüm fer'ilerine yönelik itirazlarını hukuki dayanaktan yoksun olduğunu, borçlu davalının kefalet limiti 50.000,00 TL olup icra takip dosyasında, takip talebinde ve ödeme emrinde ...'nun kefaletinin 50.000,00 TL olduğu ve ...'nun açılan takipten 50.000,00 TL ile
 sorumlu olduğunun açıkça belirtildiğini, Diyarbakır İcra Müdürlüğü'nün ...E. sayılı takip dosyasının dava dışı iki borçlusu daha olup birinin asıl borçlu ... diğerinin ise ... olduğunu, ...'ın borca itirazı olmayıp icra takibinin ... yönünden derdest olduğunu, diğer kefil dava dışı borçlu ...'ın ise Diyarbakır İcra Müdürlüğü'nün ...E. sayılı dosya ile tahsilde tekerrür olmamak kaydı ile 25/05/2022 tarihinde başlatmış oldukları Diyarbakır İcra Müdürlüğünün 2022/57531 E. sayılı icra takip dosyasına ödeme yaptığını, dolayısı ile ...'ın borçtan sorumluluğunun sona erdiğini, ancak işbu davaya konu davalı ...'nun kefaleti gereği müvekkili bankaya herhangi bir ödeme yapmadığını, davalının ödeme yapmadığı gibi açılmış olan takibe de itiraz etttiğini, Kefalet Sözleşmesinin 3.7. maddesi gereğince her kefilin borçtan ayrı ayrı sorumlu olduğunu, bu sebeple ...'nun takibe itirazı haksız olup 50.000,00 TL yönünden itirazın iptaline karar verilmesi gerektiğini beyan ederek; itirazın iptali ile, takip tarihi itibariyle 50.000,00 TL alacak üzerinden takibin devamına, davalının %20’den aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep etmiştir.
 
@@ -64,6 +68,8 @@ Kanun gereğince sona ermenin düzenlendiği 6098 sayılı TBK'nun 598. maddesin
 1-) Davacı vekilinin istinaf isteminin KABULÜNE, İlk Derece Mahkemesinin yukarıda anılan kararının davacı tarafın istinafına atfen ve Dairemizce kamu düzeni ilkesi gözetilerek re’sen 6100 sayılı HMK'nın 353(1)-a-4 ve 355. maddeleri uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2026/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196455300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfalarında en alt sırada atılı imzalar ile ....'ın mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu imzaların ....'ın eli ürünü olduğu, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfalarındaki "...." yazısı ile ....'ın mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu yazıların ....'ın eli ürünü olduğu, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfasında "Müşterek Borçlu ve Müteselsil Kefil/Kefiller" bölümlerindeki diğer yazılar ile ....'ın mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından, söz konusu yazıların mevcut mukayese yazılarına kıyasla ....ın eli ürünü olmadığının
@@ -100,6 +106,8 @@ geçerli bir icra takibinden bahsedilemeyeceği, aynı maddenin sonn fıkrası g
 
 ## İstanbul BAM 13. HD 2025/1345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170353700)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili banka ile davalılar arasında akdedilen genel nakdi ve gayri nakdi kredi sözleşmesine istinaden davalı tarafa kredi kullandırıldığını, davalı borçluların ödemekle yükümlü olduğu tutarları ödemeyerek sözleşme hükümlerine aykırı davrandığını,bu nedenle davalıların kredi hesaplarının kat edilerek Eyüp 8 Noterliğinin 21.04.2014 tarih ve ... yevmiyeli ihtarnamesinin davalılara tebliğ edildiğini, tebliğe rağmen borcun ödenmediğini, borçlular aleyhine İstanbul 8 İcra Müdürlüğünün ...
 
 …
@@ -121,6 +129,8 @@ Bu düzenleme karşısında davalılar, ibrazları anında karşılıksız çık
 Davalıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171649700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, tevdi üzerine alınan 10.06.2022 tarihli rapor göz önüne alınarak davacı banka ile davalılardan ....A.Ş.arasında 23.06.2015 tarihli ve 4.000.000,00 TL bedelli, 09.12.2019 tarihli 7.500.000,00 TL bedelli genel kredi sözleşmelerinin imzalandığı, söz konusu sözleşmelere diğer davalıların müteselsil kefil sıfatı ile imza attıkları, verilen kefaletin geçerli olduğu, davacı tarafından yapılan kat ihtarının yerinde olduğu gibi davacı yanca talep konusu edilen faiz oranının da talep edilebilir olduğu anlaşılmakla yapılan değerlendirme neticesinde asıl borçlu şirketin kat ihtaratında belirtilen sürede ödeme yapmaması sebebiyle 05.07.2021 tarihi itibariyle diğer davalılar-müteselsil kefiller yönünden isse kat ihtaratının tebliğ edilemediği ve bu nedenle temerrütlerinin takip tarihi itibariyle oluşacağı kanaatiyle kazandırılan rapor hükme esas alınarak davalı kredi asıl borçlusu yönünden tam, diğer davalılar yönünden ise kısmen kabul yönünde karar verilmiştir.
 
@@ -151,6 +161,8 @@ başvurusunun esastan reddine karar vermek gerekmiş ve aşağıdaki şekilde h�
 İhtiyati hacze itiraz eden ... vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152145100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 28/06/2022 tarihli, 2021/620 Esas - 2022/495 Karar sayılı kararında;"Dava, genel kredi sözleşmeleri kapsamındaki kefaletin TBK 601. Maddesi kapsamında sonlandırılması talebidir.Uyap üzerinden gönderilen İstanbul Anadolu 2.Asliye Ticaret Mahkemesinin 2018/485 esas sayılı dosyası incelendiğinde; dava dışı asıl borçlu ...
 

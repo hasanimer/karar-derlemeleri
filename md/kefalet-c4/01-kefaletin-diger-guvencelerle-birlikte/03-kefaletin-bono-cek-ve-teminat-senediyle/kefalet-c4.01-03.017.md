@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140016100)
+
 Davalı ...; davaya konu takibin yetkili icra dairesinde açılmadığını, usulden reddi gerektiğini, davacı bankanın dayandığı tüm sözleşme hükümlerinin genel işlem koşulu olduğunu, davaya dayanak kredi sözleşmesi ve kefalet sözleşmesinin usule ve yasalara aykırı olduğunu, azami sorumluluk miktarı, kefalet tarihi, el yazısı, eş rızası gibi kanunda kefalet için aranan şartların bulunmadığını, böyle bir borcu bulunmadığını, icra takibine konu edilen faiz alacağının da fahiş olduğunu belirterek davanın reddini istemiştir.
 
 …
@@ -50,6 +52,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 13. HD 2025/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126018700)
+
 Dava, genel kredi sözleşmesinden kaynaklı alacağın tahsili talebiyle başlatılan ilamsız icra takibine itiraz üzerine açılan itirazın iptali davasıdır.
 
 …
@@ -62,6 +66,8 @@ Davacı tarafça davaya konu icra takibi ile 4 adet kredi borcundan kaynaklı to
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129421400)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Tüm dosya kapsamından; davacının imzası bulunmayan ticari kredi sözleşmesinden doğan borçtan sorumlu tutulamayacağı, genel kredi sözleşmesinde imzasının olmasının davacıyı sorumlu kılamayacağı, iki farklı sözleşmenin söz konusu olduğu anlaşılmakla; davanın kabulü ile sözleşmede imzası olmadığı halde davacı aleyhine takip başlatan davalı banka iyiniyetli görülmediğinden % 20 kötüniyet tazminatının davalıdan alınarak davacıya verilmesine," karar verilmiştir.
 
@@ -76,6 +82,8 @@ Mahkemece eldeki davanın kabulüne karar verilmesi isabetli görülmemiş ve bu
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124366400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı bankaya borcu olmadığını, ayrıca talep edilen faiz oranınını Çok yüksek olduğunu, müvekkillerinden ... ve ... açısından müteselsil kefalet hükümleri gerçekleşmediğinden hiçbir sorumluluklarının bulunmadığını, verilen kefaletlerin 6098 sayılı TBK'nun 583.maddesinde yer alan "Şekil Şartlarına” uygun olmadığını, bu nedenle müteselsil kefilliğin şekil şartlarının oluşmamış olduğunu ifade ederek, davanın reddine davacının %20'den az olmamak üzere kötü niyet tazminatına mahkum edilmesine Kocaeli İcra Müdürlüğü'nün 2022/95065 Esas sayılı takibinin iptalini talep etmiştir.
 
@@ -96,6 +104,8 @@ Somut olayda; Davacı ile asıl borçlu Altanlar Plastik Ticaret ve Sanayi Limit
 Dosyaya alınan 15.03.2023 tarihli rapordaki tespitlere göre; taraflar arasında imzalanan kredi kartı üyelik sözleşmesi nedeniyle 21.230,42 TL asıl borcun ödenmediği, hesabın davacı banka tarafından kat edildiği ve Sakarya 2. Noterliğinin 21.05.2019 tarih ve 12064 yevmiye sayılı ihtarı ile davalılara temerrüt ihtarının gönderildiği, ihtarnamenin tüm davalılara 22.05.2019 tarihinde tebliğ edildiği, davalılara verilen 7 günlük atıfet mehili ile beraber davalıların 30.05.2019 tarihinde temerrüte düştükleri, kredili mevduat hesabına takip tarihine kadar uygulanan temerrüt faiz oranının sözleşme ve TCMB’ye bildirilen faiz oranların uygun olduğu, takipten sonrası için talep edilen temerrüt faizi oranının da sözleşme ve TCMB’ye bildirilen faiz oranların uygun olduğu anlaşılmış, bu nedenlerle davalıların bu yöndeki istinaf istemleri de yerinde görülmemiştir.
 
 ## İstanbul BAM 14. HD 2025/268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125051300)
 
 AŞ tarafından davacıya bilgi verildiği, davacı ve davalı şirket ile davalı gerçek kişiler arasında 15.10.2018 tarihinde "Özel Sektör Borçlanma Aracı İtfa Sözleşmesi" imzalandığı, sözleşmesinin 1.maddesinde, tarafların belirtildiği, davalı şirketin ihracatçı, davalı gerçek kişilerin kefil, davacının ise yatırımcı olarak yer aldığı ve sözleşmenin konusunun 2.maddede belirtildiği, söz konusu maddede, yatırımcının sahibi olduğu toplam 2.000.000,00 TL nominal değere sahip olan ihracatçı tarafından ihraç edilen Özel Sektör Borçlanma Aracının ana para ve birikmiş faiz tutarının sözleşmede belirlenecek ödeme planına uygun olarak ödenmesine yönelik tarafların hak ve yükümlülüklerini düzenlemeyi konu ettiği hususuna yer verildiği, devamında borçlanma aracının ödemesinin zamanında yapılmaması nedeni ile borcun yenilenmeyeceği sadece devam eden borca ilişkin yeni bir ödeme planı sunulacağı, 3.maddede tarafların yükümlülükleri başlığı ile 3.1.maddede, ihracatçının 28.09.2018 tarihinde ... aracılığı ile kamuya yapmış olduğu özel durum açıklamasında ifade ettiği üzere ihraç ettiği ve detayları verilen borçlanma aracından kaynaklanan toplam borcunun 2.000.000,00 TL'lik kısmının yatırımcıya
 ödenemediği, ihracatçı ve kefillerin yatırımcıya olan borcun sözleşme tarihi itibari ile toplam 2.000.000,00 TL tutarında olduğu, kayıtsız ve şartsız kabul, ikrar ve beyan ettikleri, 3.2.maddede, borçlanma aracının ana para itfa tarihinden fiili ödeme tarihine kadar geçecek 245 günlük süre için uygulanacak yıllık basit faiz oranının %38 oranında olacağı, alacağın vadesinde ödenmemesi ya da yatırımcı, ihracatçı veya kefiller aleyhine derhal icra takibi başlatılmakta dahil olmak üzere her türlü kanuni yola müracaat hakkını kazanacağı, yatırımcının herhangi bir ihbar/ihtara gerek kalmaksızın alacağın tahsili amacı ile ihracatçı ve kefillere karşı takiplere başvurulabileceğinin 3.4.maddede belirtildiği, 4. maddede teminat başlığı ile; ihraç edilen borçlanma aracının ana para ve birikmiş faiz tutarının vadesinde ödemesi için 2.510.137,00 TL tutarına kadar 15.10.2018 tarihinden itibaren 10 yıl süre ile tesis edilecek diğer kefaletlerden bağımsız ve münhasır olarak müştereken ve müteselsil kefil olduğu, ... ve ortağı olduğu ihracatçının müştereken ve müteselsil kefil olduğu, aynı maddenin ayrı ayrı her bir paragrafında diğer davalı gerçek kişiler yönünden de şirket ortağı olarak
@@ -122,6 +132,8 @@ Mahkeme gerekçesinde de buna dair pek ayrıntı yoktur. Ancak belirtmek gerekir
 
 ## Ankara BAM 21. HD 2025/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130412700)
+
 Davacı vekili dava dilekçesinde özetle; davacı banka ile borçlu ... Mobilya Pazarlama San. ve Tic. A.Ş. arasında 02/02/2015 tarihli 1.500.000,00 TL ve 22/05/2018 tarihli 4.000.000,00 TL tutarlı genel kredi sözleşmeleri imzalanıp kredi kullandırıldığını, diğer davalıların müteselsil kefil olarak sözleşmeleri imzaladıklarını, kredinin zamanında ödenmemesi nedeniyle davalılar hakkında, Ankara 9.
 
 …
@@ -146,6 +158,8 @@ bilirkişi raporunda ki tüm davalıların takip tarihinde temerrüde düştüğ
 sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132848600)
 
 Davacı istinaf dilekçesinde özetle; Bilirkişi raporundaki hesaplamalara göre toplam alacak 780.606,65-TL olarak belirlenmesine rağmen takip talebinde toplam 753.434,62-TL talep edildiği gerekçesi ile bu tutarın istenemeyecek olmasına yönelik kabulün hatalı olduğunu, asıl borçlu şirkete ihtar tebliğ tarihinin diğer kefiller yönünden de aynı tarih olarak uygulanması gerektiğine yönelik bilirkişi raporu ile mahkeme kabulünün hatalı olduğunu, her bir kefilin kendisine yapılan tebliğ tarihlerine göre temerrüte düşeceğini, tüm krediler için bilirkişi raporunda 43.955,59-TL temerrüt faizi hesaplanmasına rağmen bunun takip talebindeki faiz oranlarına göre yüksek kaldığından talep edilemeyecek olmasına yönelik belirlemenin hatalı olduğunu, kredi borçlusu ... Danışmanlık Araştırma ve Proje Yönetimi Ltd.
 

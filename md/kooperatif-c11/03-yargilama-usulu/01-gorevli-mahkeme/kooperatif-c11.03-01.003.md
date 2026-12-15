@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2018/2582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421611700)
+
 Davacı vekili, müvekkilinin uzun süre yöneticisiz kaldığını, yıllarca süren yargılama sonrası kooperatife tasfiye memuru atandığını, atanan tasfiye memurlarının 25.05.2011 tarihinde 2010 yılı olağan genel kurul toplantısını yapmak üzere ortakları davet ettiğini ve genel kurula sunulmak üzere tasfiye bütçesi hazırlandığını, yapılan genel kurul toplantısında, kooperatifin kapanışının yapılabilmesi için var olan borçları ödeyebilmek amacı ile daire tiplerine göre aidat ödenmesi gerektiğine karar verildiği, aidat alacağı nedeni ile davalı aleyhine icra takibi başlatıldığını, davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek, itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
 Mahkemece tüm dosya kapsamına göre, davanın kooperatif aidat borcundan kaynaklı itirazın iptali davası olduğu, Ticaret Mahkemesi'nin görev alanının 6102 sayılı TTK'nın 4 ve 5. maddelerinde düzenlendiği, söz konusu davanın burada düzenlenen ticari davalardan olmadığı, 6100 sayılı HMK'nın 4. maddesine ve 634 sayılı kanunun EK-1 maddesine göre ......nin görevine girdiği gerekçesi ile mahkemenin görevsizliğine ve davanın usulden reddine karar verilmiştir.
@@ -36,6 +38,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 15. HD 2018/1597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421568800)
+
 6102 sayılı TTK'nın 4/1. maddesinde ticari davalar tanımlanmış ve sayılmıştır. Bu maddeye göre “her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları”, “ticari nitelikteki çekişmesiz yargı işleri” ve “tarafların tacir olup olmadıklarına bakılmaksızın aynı maddenin (a),(b),(c),(d),(e) ve (f) bentlerinde sayılan davalar ticari dava sayılır. Bu maddeye göre bir davanın ticari dava sayılabilmesi için ya tarafların her ikisinin tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğması, ya ticari nitelikte çekişmesiz yargı işi olması, ya da açılan davanın maddede 6. bent halinde sayılan davalardan olması gerekir. Taraflardan biri tacir değilse veya tacir olmasına rağmen uyuşmazlığın ticari işletmeyle ilgisi yoksa ticari davanın varlığından söz edilemez.
 1163 sayılı Kooperatifler Kanunun'un 1. maddesinde kooperatifler “Tüzel kişiliği haiz olmak üzere ortaklarının belirli ekonomik menfaatlerini ve özellikle meslek veya geçimlerine ait ihtiyaçlarını iş gücü ve parasal katkılarıyla karşılıklı yardım, dayanışma ve kefalet suretiyle sağlayıp korumak amacıyla gerçek ve tüzel kişiler tarafından kurulan değişir ortaklı ve değişir sermayeli ortaklıklar” olarak tarif edilmiştir. Maddede kooperatifin ortaklık (şirket) olduğu belirtilmiş ise de, bu ortaklığın “ticari nitelikte bir ortaklık” olduğu yönünde bir açıklama ve belirleme yapılmamıştır.Maddedeki tariften anlaşılacağı üzere kooperatiflerde amaç, diğer ticaret şirketlerinden farklı olarak kazanç elde etmek ve bunu ortakları arasında paylaşmak olmayıp, ortakların ekonomik menfaatlerini, özellikle meslek veya geçimlerine ait ihtiyaçlarını iş gücü ve parasal katkılarıyla karşılıklı yardım, dayanışma ve kefalet suretiyle sağlayıp korumak ve gidermektir. Kooperatifler, kâr zarar amacından ziyade sosyal yönü ağır basan ortaklıklardır.
 Bu tanıma göre kooperatiflerin tacir kabul edilip tacir sıfatının sonuçlarıyla sorumlu tutmak mümkün değildir.6102 sayılı TTK'nın 124/1. maddesinde “kooperatifler” ticaret şirketleri arasında sayılmış ise de, aynı maddenin 2. bendinde kooperatifler “şahıs şirketleri” ve “sermaye şirketleri” arasında gösterilmemiştir. TTK'nın 124. maddesinin 1 ve 2. bentleri ile 1163 sayılı Kooperatifler Kanunu'nun 1. maddesi birlikte değerlendirildiğinde kooperatiflerin “ticaret şirketi” olmadığı, sosyal niteliği ağır basan kendine özgü bir ortaklık olduğu anlaşılmaktadır. Benzer hükümler, 6762 sayılı eski TTK'da da bulunmasına rağmen (md 18, 136), Yargıtay'ın kararlılık kazanan uygulamasında kooperatifler tacir olarak kabul edilmemiştir.Yukarıda açıklandığı üzere, davacı kooperatif olup tacir niteliği taşımadığından, dava konusu da kanunda özel olarak düzenlenen hallere girmediğinden 6102 sayılı TTK'nın 4/1. maddesi hükmünce davayı ticari dava saymak ve asliye ticaret mahkemesini görevli kabul etmek mümkün değildir.
@@ -44,6 +48,8 @@ Görevli mahkeme asliye hukuk mahkemesi olduğundan mahkemece işin esasının i
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405005300)
 
 Dava, taraflar arasında düzenlenen kat karşılığı inşaat sözleşmesine dayanan tapu iptali ve tescil istemine ilişkindir.
 
@@ -54,6 +60,8 @@ Bu nedenle merci tayini koşulları oluşmadığından dosyanın mahalline iades
 
 ## Yargıtay 20. HD 2017/9844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378545700)
+
 Mahkemece; vaziyet planının iptali davasının idari yargının görev alanına girdiğinden yargı yolu yönünden reddine, ... hakkında açılan davanın esastan reddine, ...’ın mimari projeye aykırı yaptığı duvarın yıkılıp eski hale getirilmesine, davalılar ... ve Kooporatif Başkanlığı yararına takdir edilen 600,00 TL vekalet ücretinin davalı ...’dan alınarak davalılar ... ve SS....Sahil Arsa Turizm ve Konut Yapı Kooperatif Başkanlığına verilmesine, davacı ve davalı ... tarafından yapılan yargılama giderlerinin davalı ...’dan alınarak davacıya verilmesine karar verilmiş, hüküm davalılar... ve ... tarafından temyiz edilmesi üzerine Kapatılan 18.
 
 …
@@ -61,6 +69,8 @@ Mahkemece; vaziyet planının iptali davasının idari yargının görev alanın
 Dahili davalı kooperatif başkanlığı yönünden görevsizlik kararı verildiğinden 6100 sayılı HMK’nın 331/2 maddesi uyarınca bu aşamada vekalet ücreti takdirine yer olmadığına, “ cümlelerinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunu geçici 3. maddesinin atfıyla HUMK’nın 438/7.
 
 ## Yargıtay 20. HD 2017/6222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358870600)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -70,6 +80,8 @@ Dava, itirazın iptali istemine ilişkindir.
 
 ## Yargıtay 20. HD 2017/4697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361609400)
+
 Dava, tapu iptali ve tescil istemine ilişkindir.
 
 …
@@ -78,11 +90,15 @@ Dava, tapu iptali ve tescil istemine ilişkindir.
 
 ## Yargıtay 20. HD 2017/3584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330201500)
+
 Bilindiği gibi bono kambiyo senedi olup 6102 sayılı TTK'nın 776 vd maddelerinde düzenlenmiştir. Aynı Kanunun 4/1-a maddesine göre Türk Ticaret Kanununda düzenlenen hususlardan doğan hukuk davaları ticari dava sayılır. Eldeki davada kambiyo senedi niteliğinde olan bonolardan kaynaklanan takipler nedeniyle davalılar arasındaki tasarrufun iptali ile davalı ...'ın diğer davalı kooperatife borçlu omadığının tespiti istemine ilişkindir. Aynı Kanunun 5/1 maddesine göre aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalara bakmakla görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 TTK'nın 4/1-a maddesinde, “TTK'da öngörülen” hususlardan kaynaklanan hukuk davaları, mutlak ticari davalar arasında sayılmıştır. Kambiyo senetleri, 6102 sayılı TTK'nın 670 ve devamı maddelerinde düzenlenmiştir. Bu nedenle, TTK'da düzenlenmiş olan kambiyo senedinden kaynaklanan hukuk davaları, mutlak ticari dava olup, aynı Kanunun 5/1. maddesi gereğince uyuşmazlığın asliye ticaret mahkemesinde çözümlenmesi gerekmektedir.
 
 ## Yargıtay 23. HD 2017/1884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351957900)
 
 Davacı vekili müvekkilinin davalı kooperatif üyeliğini ... isimli kişiden devraldığını, müvekkilinin davalı kooperatif üyeliğinden ayrılma talebini davalı kooperatife ilettiğini, üyelik süresince kooperatife yapılan ödemelerin tahsili maksadıyla başlatılan icra takibine yapılan itirazın iptali maksadıyla açılan itirazın iptali davasının yapılan yargılaması sonucunda müvekkilinin kooperatif ortaklığından çıkmadığı, dolayısıyla müvekkilinden talep edebileceği muaccel hale gelmiş bir çıkma alacağının bulunmadığı gerekçesiyle, davanın reddine karar verildiğini, yaptıkları araştırma sonucunda davalı kooperatifin inşa ettiği konutları 20.12.2009 tarihli kur'a ile ortaklarına tahsis ettiğini öğrendiklerini, bunun üzerine davalı kooperatife gönderilen ihbarname ile mahkemenin kararı doğrultusunda davacıya konut tahsis talebinde bulunulduğunu ancak davalının cevap dahi vermediğini ileri sürerek, davalı kooperatif tarafından gerçekleştirilen kur'a çekiminin iptal edilerek, davacıya da diğer kooperatif üyeleri gibi konut tahsis edilmesi, davacıya konut tahsisine ilişkin bir hukuki/fiili imkansızlığın mevcut olması halinde ise, emsal dairenin rayiç değerinin kendisine ödenmesi gerektiğinin
 tespiti ile fazlaya ilişkin hakları saklı kalmak üzere uğradığı zarar için şimdilik 10.000,00 TL'nin yasal faizi ile birlikte hüküm altına alınmasını talep ve dava etmiştir.
@@ -101,6 +117,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 23. HD 2017/1840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351467200)
+
 Davacı vekili, müvekkili kooperatifin dava dışı ... Otobüs işletmeleri Tic. A.Ş. ile ... genelinde toplu taşıma yapmak üzere hasılat paylaşımına dayalı olarak iki ayrı hat kiralama işi sözleşmesi yaptığını, müvekkilinin kooperatif üyesi olan davalı şirketin yönetim kurulu başkanı diğer davalı şahsın hat ihaleleri ve sözleşmeye ilişkin sürece yönelik kooperatife taahhütte bulunarak 23 adet hat bedelini ödeyerek kendi üzerlerine alacaklarına ilişkin yüklenimde bulunmalarına karşın bu gereği yerine getirmedikleri gibi davacı kooperatifi yüklü miktarda zarara uğrattıklarını ileri sürerek, dava dışı petrol bayilerine ödenen toplam 550.000,00 TL’nin ödeme tarihinden temerrüt faiziyle davalılardan tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, davanın yetkili mahkemede açılmadığını, müvekkillerinin davacı kooperatifin üyesi olmadıklarını, yetki konusunun kooperatifler yasasına göre değil HMK hükümlerine göre çözümlenmesi gerektiğini, bununla birlikte yetkili mahkemenin ... Asliye Hukuk Mahkemesi olduğunu ilk itiraz olarak sunmuş olup esas yönden ise talep edilen alacağın ödeme tarihleri gözetildiğinde zamanaşımına uğradığını, fazla hak saklı tutularak kısmi davanın açılamayacağını, davacının ödediğini bildirdiği miktarların da ödenmeden talep edildiği ileri sürülerek, davanın reddini istemiştir.
@@ -113,6 +131,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2017/1775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352940200)
+
 Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacılardan.... ve ....'in davalarından feragat ettikleri, davalı vakfın 312 davacı kooperatif üyesinden 310 üyesinin iradesine uygun olarak tüzel kişilik kazandığı, davalı vakfın tüzel kişiliğinin devam etmesinde kamu düzenine aykırı bir durum olmadığı, davalı vakfın kuruluşuna onay vermeyen davacı kooperatif üyelerinin Borçlar Kanunu'nun genel hükümlerine göre kooperatif malvarlığı ile kurulmuş olan vakıftan uğramış oldukları zararları ayrı bir dava ile talep edecekleri gerekçesiyle, davacılar .... ve ...'nun açtıkları davaların feragat nedeniyle reddine, diğer davacıların açtığı asıl ve birleşen davaların reddine karar verilmiştir.
 
 …
@@ -122,6 +142,8 @@ Dosya incelendiğinde,....1. Asliye Ticaret Mahkemesi'nin 1999/905 E., 2000/332 
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davalarda davacılar vekillerinin temyiz itirazlarının reddi ile hükmün değişik gerekçeyle ONANMASINA …
 
 ## Yargıtay 23. HD 2017/1659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351166500)
 
 Davacı vekili, müvekkili kooperatif tarafından üyesi ...'a kredi kullandırıldığını, davalı üyelerin müşterek ve müteselsil borçlu sıfatıyla kefil olduğunu, senedin vadesinde ödenmemesi nedeniyle borçlular aleyhine takip başlatıldığını, davalıların müracaatı üzerine takibin kendileri açısından iptal edildiğini ancak kefaletin devam ettiğini ileri sürerek 8.322,18 TL alacağın davalılardan tahsilini talep ve dava etmiştir.
 
@@ -136,6 +158,8 @@ Mahkemece iddia, savunma ve dosya kapsamına göre; davanın kısmen kabulüne k
 SONUÇ: Yukarıda açıklanan nedenlerle, hükmün re'sen BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352565500)
 
 Davacı vekili, davalı kooperatifin 3963 no'lu ortağı ve kurucu üyesi olduğunu, kendisinin aidat ödemediğini, çalıştıracak aracın ruhsatını kooperatife ulaştırmadığından ötürü üyeliğinin düşürüldüğünü öğrendiğini, müvekkilinin kooperatiften çıkarılmasının haklı bir nedeninin olmadığını, parasal yükümlülük ile ilgili bir tebligatın yapılmadığını, kendilerine uygun bir sürenin verilmediğini ileri sürerek, davalı kooperatifin ortaklıktan çıkarma kararının iptalini talep ve dava etmiştir.
 
@@ -157,6 +181,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün, davalı yararına BOZULMASIN
 
 ## Yargıtay 20. HD 2017/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/297203600)
+
 Dava, maddi tazminat istemine ilişkindir.
 
 …
@@ -166,6 +192,8 @@ Dava, maddi tazminat istemine ilişkindir.
 Türk Ticaret Kanununun 4. maddesinde, bu Kanundan doğan hukuk davalarının ticari dava sayıldığı, aynı Kanunun 5. maddesinin ikinci fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu Kanunun 4. maddesi hükmünce ticari sayılan davalara ticaret mahkemesinde bakılacağı hususları düzenlenmiştir.
 
 ## Yargıtay 13. HD 2016/13480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223402000)
 
 Davacı, davalı kooperatifin müracaatı üzerine dava dışı şahıslara ait sahanın .. tarafından 1985 yılında kamulaştırıldığını, davaya konu 2888 parselin .. adına tapuda tescil edildikten sonra 1993 tarihinde davalı .. satılıp devredildiğini, davalıların taşınmazların önceki malikleri tarafından tezyidi bedel davası açılması ve kamulaştırma bedelinin arttırılmasına karar verilmesi halinde arttırılan bedeli ödemeyi taahhüt ettiklerini, önceki malikler tarafından açılan tezyidi bedel davası sonunda ödenmek zorunda kalınan bedelin fazlaya ilişkin hakları saklı kalmak üzere şimdilik 15000 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -180,6 +208,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 8. HD 2016/11097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220011800)
+
 Mahkemece; meskeniyet şikayetinin esası incelenerek aldırılan bilirkişi raporları doğrultusunda karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
 Takip dayanağı ... 1. Asliye Ticaret Mahkemesinin ... sayılı ilamı incelendiğinde alacağın kooperatif uyeliğinden kaynaklandığı haczedilmezlik şikayetine konu meskenlerin kooperatiften edindikleri evler olduğu görülmektedir. Bu durumda İİK 82/2, 3, 4, 5, 7 ve 12 nolu bendinde yazılı istisnalar uygulanmaz ve meskeniyet iddiası dinlenilemez. Bu sebeple haczedilmezlik şikayetinin reddine karar verilmesi gerekirken yazılı gerekçe ile işin esası incelenerek sonuca gidilmesi isabetsizdir.
@@ -187,6 +217,8 @@ Takip dayanağı ... 1. Asliye Ticaret Mahkemesinin ... sayılı ilamı incelend
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366/3. maddesi ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2016/10857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227549000)
 
 Davalı ... vekili, davanın reddini savunmuştur.
 
@@ -204,6 +236,8 @@ SONUÇ: Temyiz edilen hükmün yukarda 2. bentte gösterilen sebeplerle 6100 say
 
 ## Yargıtay 20. HD 2016/10580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281220100)
+
 Dava, tasfiye halindeki tarımsal kalkınma kooperatifinin kapatılması istemine ilişkindir.
 
 …
@@ -214,6 +248,8 @@ Dava, tasfiye halindeki tarımsal kalkınma kooperatifinin kapatılması istemin
 
 ## Yargıtay 20. HD 2016/10481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280437500)
+
 Dava, tapu iptali ve tescil, olmadığı takdirde taşınmazların değerlerinin hisseleri oranında davalılara ödenmesine ilişkindir.
 
 …
@@ -222,11 +258,15 @@ Dosya kapsamından, davaya dayanak yapılan ... 1. Noterliğinin 28/09/1975 tari
 
 ## Yargıtay 20. HD 2016/8641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280722400)
+
 1163 sayılı Kooperatifler Kanununun 98. maddesi uyarınca, bu Kanunda aksine hüküm bulunmayan hallerde ...'nın Anonim Şirketlere ilişkin hükümlerinin uygulanacağı öngörülmüştür. Diğer taraftan ...'nın 4 ve 5. maddeleri uyarınca bu davalar mutlak ticari dava sayılır. Anonim Şirketlere kayyım tayini kararları müstakil ticaret mahkemesi olan yerlerde bu asliye ticaret mahkemelerince olmayan yerlerde ise asliye hukuk mahkemelerinde asliye ticaret mahkemesi sıfatıyla görülüp sonuçlandırılması gerekir …
 
 1163 sayılı Kanunun 98 ve 99. maddeleri ile 6102 sayılı ...'nın 5. maddesindeki yasal düzenlemeler karşısında görevli mahkeme asliye hukuk (ticaret mahkemesi sıfatıyla) mahkemesidir.
 
 ## Yargıtay 20. HD 2016/8057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/239370400)
 
 Dava, taraflar arasındaki eser sözleşmesi nedeniyle davalı alacaklı tarafından davacı borçlu hakkında imalat bedeline ilişkin düzenlenen faturalar nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -238,11 +278,15 @@ Dava, taraflar arasındaki eser sözleşmesi nedeniyle davalı alacaklı tarafı
 
 ## Yargıtay 20. HD 2016/7929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229275600)
+
 Davacı 07.06.2013 tarihli dilekçe ile; ... Büyükşehir Belediyesinin aldığı karar uyarınca kullandığı minibüsün 18+1 kapasiteli otobüse çevrilmesi sonucu bu nitelikte bir araç edindiğini, bu durumun Özel Halk Otobüslerini zarara uğrattığı iddiasıyla Minübüsçüler Odası ile Özel Halk Otobüsleri Kooperatifi arasında düzenlenen protokol uyarınca imzalanan bono karşılığında davalı gerçek kişilere 38.100.-TL ödediğini, protokolün karşı tarafının edimlerini yerine getirmediğini, sözleşmeden dönme hakkını kullandığını, karşı tarafın aldığını iade etmek zorunda olduğunu belirterek ödediği 38.100.-TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesi istemiyle asliye hukuk mahkemesinde dava açmıştır.
 
 Antalya 3. Asliye Hukuk Mahkemesi; "...Davada ... ... ...nin taraf olduğu, kooperatifin taraf olduğu davaların Kooperatifler Kanununun 99. maddesi uyarınca ticari dava niteliğinde bulunduğu, bonodan kaynaklı alacak davası açıldığı, bononun da Türk Ticaret Kanununda düzenlendiğinden davaya bakma görevinin asliye ticaret mahkemesine ait olduğu..." gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
 
 ## Yargıtay 20. HD 2016/7254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210256800)
 
 Dava, davalının kullandırdığı tüketici kredisi nedeniyle istirdat istemine ilişkindir.
 

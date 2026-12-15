@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2024/2937 E., 2024/4521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182457300)
+
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince, Dairemizin 04/12/2023 tarih ve E:2018/2757, K:2023/5177 sayılı bozma kararına uyularak verilen kararda; davacının kanuni temsilcisi olduğu ... Turizm Sanayi ve Ticaret A.Ş.'nin, ... Sanayi ve Ticaret A.Ş.'nin ...'tan kullandığı krediye kefil olduğu, kullanılan kredinin ödenmemesi sonucu kredi hesabının kat edildiği, ...'ın 30/11/2001 tarihinde Fon'a devri sonrasında kredi alacağının 08/04/2002 tarihinde Fon tarafından temlik alındığı, Fon Kurulu kararı ile alacağın 6183 sayılı Kanun hükümleri uyarınca takibine karar verildiği, davacının ... Turizm Sanayi ve Ticaret A.Ş.'nin kanuni temsilcisi olarak kredi borcundan 6183 sayılı Kanun'un Mükerrer 35. maddesi uyarınca sorumlu tutulduğu ve alacağın tahsili amacıyla ... tarih ve ... sayılı ödemeye çağrı mektubunun düzenlendiği, ödemeye çağrı mektubunda verilen sürede ödemenin yapılmaması nedeniyle ... tarih ve ... sayılı ödeme emrinin gönderildiği, ödeme emrinin iptali istemiyle de bakılan davanın açıldığı; Dairelerinin 24/04/2024 tarihli ara kararı ile davalı idareden, "... Sanayi ve Ticaret A.Ş. ile ...
 Turizm Sanayi ve Ticaret A.Ş.'nin ... firmalarından olduğu belirtilmekle birlikte ... firmalarının kredinin kullanıldığı ...'ın hakim ortağı ile bağlantısı olup olmadığına ilişkin bir bilgiye yer verilmediği görüldüğünden, ... firmaları ile ...'ın hakim ortağı arasında bir bağlantı bulunup bulunmadığı hususunun açıklanması ve dava konusu ödeme emrine konu Fon alacağına konu sorumluluk tutarının ne şekilde hesaplandığının, hesaplamanın hangi faiz/gecikme zammı oranları dikkate alınarak yapıldığının, bu faiz/gecikme zammının hesabında hangi tarihlerin esas alındığının ve bu uygulamanın hangi mevzuat hükmüne dayandığının sorularak, belirtilen hususların ayrıntılı bir şekilde açıklanmasının ve konuya ilişkin tüm bilgi ve belgelerin (temlik sözleşmeleri ve hesaplama tablosu dâhil) gönderilmesi"nin istenildiği, davalı idarece ara karara verilen cevapta, anılan şirketin ... hakim ortak grubu ile bağlantılı grup şirketi olmadığı, takiplerin sebebinin ...'tan kullanılan krediler olduğunun belirtildiği;
 4389 sayılı Kanun'un 15. maddesiyle Fon'a verilmiş yetkiler arasında, yönetimi ve denetimi Fon'a devredilen Bankalardan kullanılan ticari kredilerden kaynaklanan alacakların Fon tarafından temlik alınarak, daha sonra 6183 sayılı Kanun kapsamında takip ve tahsilatına ilişkin herhangi bir yetki bulunmadığı, davacı hakkında 6183 sayılı Kanun uyarınca yapılan takibatın konusu 4389 sayılı Kanun'un 15/7-b ve 15/3. maddesinde belirtilen alacaklar kapsamında olmadığından, şirket ile Banka arasındaki ticari kredi ilişkisinden kaynaklanan ve özel hukuk hükümleri uyarınca değerlendirilmesi gereken sözleşmeden doğan ihtilâflı alacağın 6183 sayılı Kanun hükümleri uyarınca takip ve tahsilinin hukuken mümkün olmadığı, bu itibarla, dava konusu işlemde hukuka uygunluk, davanın reddi yönündeki İdare Mahkemesi kararında ise hukuki isabet bulunmadığı sonucuna varılmıştır.
@@ -30,6 +32,8 @@ Turizm Sanayi ve Ticaret A.Ş.'nin ... firmalarından olduğu belirtilmekle birl
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun kabulü ile dava konusu işlemin iptali yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 13. D. 2017/1961 E., 2023/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896216200)
 
 Davacının kanuni temsilcisi olduğu …
 
@@ -49,6 +53,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Yargıtay HGK 2023/105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919416300)
+
 2\. 2004 sayılı Kanun’un 19 uncu maddesinde gün, ay ve yıl olarak belirtilen sürelerin nasıl hesaplanacağı düzenlenmiştir. Gün olarak belirtilen sürelerde ilk gün hesaba katılmaz. Resmî tatil günleri de süreye dâhildir. Yani, sürenin içinde kalan resmî tatil günleri (örneğin Pazar günleri) de hesaba dâhil edilir ve bundan dolayı süre uzatılmaz. Sürelerin hesaplanmasında, sürenin başlamasına rastlayan tatil günleri de hesaba katılır. Örneğin, kambiyo senetlerine özgü takipte ödeme emri borçluya cumartesi günü tebliğ edilmiş ise pazar günü işlemeye başlayacak olan beş günlük itiraz süresinin hesabına bu pazar günü de dâhildir ve bu hâlde beş günlük itiraz süresi perşembe günü tatil saatinde biter. Cumartesi resmî tatil günü ise de resmî tatil günlerinde de tebligat yapılabileceğinden (7201 sayılı Tebligat Kanunu md. 33), cumartesi günü yapılan tebligat üzerine de süre (pazar gününden itibaren) işlemeye başlar (Ramazan Arslan, Ejder Yılmaz, Sema Taşpınar Ayvaz, İcra ve İflas Hukuku, Ankara 2016, s. 98-99; Kuru, s. 144).
 
 …
@@ -56,6 +62,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay HGK 2022/240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768213600)
 
 İcra ve İflas Kanunu’nun 302/6. maddesinde, çekişmeli veya geciktirici koşula bağlı yahut belirli olmayan bir vadeye tabi alacakların hesaba katılıp katılmamasına ve ne oranda katılacağına mahkemenin karar vereceği, bu iddialar hakkında ileride mahkemece verilecek hükümlerin saklı olduğu, İİK’nın “Çekişmeli alacaklar hakkında dava” başlıklı 308/b maddesinde ise, alacakları itiraza uğramış olan alacaklıların, tasdik kararının ilânı tarihinden itibaren bir ay içinde dava açabileceği düzenlenmiştir.
 
@@ -66,6 +74,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukar
 C bendinde (§49-58) belirtilen nedenlerle alacaklı ... İnş. Tarım Tur. Pet. Oto. San. ve Tic. A.Ş. vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA oy çokluğu ile …
 
 ## Yargıtay HGK 2021/1146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724699800)
 
 İcra ve İflas Kanunu’nun 68/b maddesinde “krediyi kullanan taraf” ibaresine yer verilmesi nedeniyle İİK’nın 68/b maddesi hükmünün sadece krediyi kullanan borçlu için düzenlendiği, kredi sözleşmesinin müteselsil kefilini kapsamadığı sonucuna varılmaması gerekir.
 
@@ -99,6 +109,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/9268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112256500)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... Kağıt ... Ltd.
 
 …
@@ -120,6 +132,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, tarafların temyiz itirazlarının 
 
 ## Yargıtay 12. HD 2024/8971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090447800)
+
 Takibin dayanağı olan ipotek resmi senetlerinin incelenmesinde; ipoteğin kredi borçluları ... ... İnşaat ... A.Ş. ile Çankaya Toplu Konut Hafriyat ... Ltd.Şti.'nin (ve dava dışı diğer şirketlerin) borçlarının teminatı olarak tesis edildiği, bilahare ipotek tesisinden sonra taşınmaz maliklerinden ... ...'ya ait 26695 Ada 3 Parsel 76 nolu bağımsız bölümün takip tarihinden önce 8.08.2022 tarihinde şikayetçi borçlu ...'e satılarak devredildiği, TMK'nın 887. maddesine göre muacceliyet ihtarı yerine geçecek olan hesap kat ihtarnamelerinin taşınmazı ipotek yükü ile devralan şikayetçi borçluya 3.12.2022 tarinde ayrı ayrı tebliğ edildiği anlaşılmaktadır. Buna göre, ipotek asıl kredi borçlusu şirketlerin borçlarının teminatı olarak tesis edilmiş olup, ayrıca taşınmazı ipotek yükü ile devralan ...'ün kefaletten kaynaklanan borçlarının teminatını oluşturmadığı açıktır.
 
 …
@@ -127,6 +141,8 @@ Takibin dayanağı olan ipotek resmi senetlerinin incelenmesinde; ipoteğin kred
 Alacaklının temyiz itirazlarının kabulü ile Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesinin 24.04.2024 tarih ve 2023/1102 Esas, 2024/674 Karar sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddesi uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2024/8109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103171100)
 
 Davalı vekili cevap dilekçesinde; davalının söz konusu genel kredi sözleşmesini ... Şirketi'nin ortağı olduğu dönemde imzaladığını, ortaklıktan 01.11.2013 tarihinde ayrıldığını ve bankaya bu durumun bildirildiğini, müteselsil kefaletin sona erdirilmesi ve bu krediden kaynaklanan risklere karşı teminat olarak verilen ipoteğin kaldırılması amacıyla şirket ile banka arasındaki ilişkilerin yeniden düzenlenmesinin istendiğini, bu doğrultuda ...
 
@@ -149,6 +165,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz itirazları
 
 ## Yargıtay 11. HD 2024/6710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084427600)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile asıl borçlu Erkim Yapı Malz. San. ve Tic. Ltd.
 
 …
@@ -170,6 +188,8 @@ reddine karar verilmesi ve davalı ... yararına maktu vekalet ücretine hükmed
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekili ve davalı ... vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070370700)
 
 Davacı vekili dava dilekçesinde; davalının da kefaletiyle dava dışı şirkete müvekkili tarafından kredi ve rehin sözleşmesi kapsamında tüketici kredisi verildiğini, süresinde ödenmediğini, ihtarnameye rağmen ödeme olmaması üzerine İstanbul 14. İcra Müdürlüğünün 2006/13775 sayılı dosyasıyla takip yapıldığını ve takibe itiraz edildiğini belirterek itirazın iptali ile, %40 icra inkâr tazminatına mahkum edilmesini, yargılama gideri ve vekâlet ücretinin davalıya yükletilmesine karar verilmesini talep etmiştir.
 
@@ -197,12 +217,16 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2024/1291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044853000)
+
 Kural olarak, kredi sözleşmesinin kefilleri hakkında ipoteğin paraya çevrilmesi yoluyla takip yapılamaz ise de; kefalet borcunun teminatını oluşturmak üzere kefilin bizzat kendi taşınmazını kredi borçlusu lehine ipotek verdiği durumlarda kefil hakkında da ipoteğin paraya çevrilmesi yoluyla takip yapılması mümkündür. Bundan başka, kefilin kefalet borcunun teminatı olarak üçüncü kişi tarafından ipotek tesis edildiği hallerde de, lehine ipotek verilen kefilin tıpkı krediyi kullanan asıl borçlu gibi ipoteğin paraya çevrilmesi yolu ile takipte borçlu gösterilmesi zorunludur. Bu zorunluluk, yukarıda açıklanan yasal düzenlemeden kaynaklanan ve zorunlu takip arkadaşlığının gereği olan bir mecburiyettir.
 
 Somut olayda, ipotekli taşınmazın maliki olan ..., kredi kullanan ... ... Ltd. Şti. ile banka arasındaki kredi sözleşmesine müteselsil kefil olmuş ve kefalet borcunun teminatı olarak banka lehine ipotek vermiştir. Bu durumda sadece ipotek veren üçüncü kişi konumunda olmayıp, aynı zamanda kefalet borçlusu olarak ipotek vermiştir. İİK'nın 150/ı maddesinin başlığı "Borçlu cari hesap veya kısa, orta, uzun vadeli kredi şeklinde işleyen nakdi kredileri ve gayrinakdi kredileri teminen alınan ipotekler" şeklinde olup, bu madde kapsamına kredi kullanan şirket lehine verilen ipotekler ile bu krediye kefil olanların kefaleti nedeniyle verdikleri ipoteklerin de gireceği şüphesizdir. Bu durumda kefil, kefalet borcu için değil kefalet borcunu teminen verdiği ipotek nedeniyle asıl borçlulardan biri olarak takibin borçlu tarafında yer almaktadır. Takip öncesinde kendisine gönderilen hesap kat ihtarına karşı süresi içinde itiraz hakkı da bulunmaktadır. İpoteğin bölünmezliği ilkesi gereğince, krediyi kullandıran alacaklının kredi borçlusu için ayrı, ayrıca kefaleti nedeniyle ipotek veren kişi için aynı ipoteğe dayanarak ayrı bir takip yapması mümkün değildir.
 Ayrıca kefil, asıl borç yanında kendi kefalet borcu için de ipotek vermiş ise İİK'nın 45. maddesindeki önce rehne başvurma kuralı da uygulama alanı bulur.
 
 ## Yargıtay 11. HD 2024/578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030626200)
 
 Davacı vekili dava dilekçesinde; davacı banka ile davalı şirketlerin asıl borçlu olduğu, davalı şahısların ise müşterek borçlu müteselsil kefil olduğu 06.11.2015 tarihli genel kredi sözleşmesinden kaynaklanan alacağın ödenmemesi nedeniyle başlatılan icra takibine davalıların haksız itiraz ettiğini belirterek itirazın iptali ile % 20 icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 

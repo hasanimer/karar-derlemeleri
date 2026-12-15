@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093060600)
+
 Davalı vekili cevap dilekçesinde özetle; banka tarafından dava dışı ... San.
 
 …
@@ -38,6 +40,8 @@ Dosya kapsamına, kararın dayandığı delillerle, yasaya uygun gerektirici ned
 Davacı vekilinin İzmir 2. Asliye Ticaret Mahkemesi'nin 17/09/2019 tarihli, 2017/80 Esas ve 2019/970 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/1463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116863400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile davalı şirket yetkilisinin ... Tarım A.Ş.'de %50'şer ortak olduklarını, müvekkilinin haberi olmaksızın ...
 
@@ -59,6 +63,8 @@ Bu durumda mahkemece davalı tarafından davacı aleyhine imzası bulunmayan sö
 
 ## İstanbul BAM 43. HD 2024/1433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081485200)
+
 …
 
 : Dava, genel kredi sözleşmesi kapsamında kullandırılan krediden kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, davalı kefilin borçtan sorumlu olup olmadığı noktasındadır. Davacı banka ile dava dışı ... arasında 13/05/2008 tarihinde 150.000,00 TL limitli genel kredi sözleşmesi imzalanmış ve davalı bu sözleşmeye aynı tarihte 150.000,00 TL limit ile müteselsil kefil olmuştur.Davacı banka tarafından kredi borçlusu ve davalı muhatabına çekilen Kahramanmaraş ... Noterliğinin 26/08/2015 tarih ve ... YN'lu ihtarnamesi ile kredi hesabının kat edildiği ve kredi borcunun ödenmesi ihtar olunmuştur. Davacı takip alacaklısı tarafından, kredi borçlusu ve davalı takip borçlusu hakkında, İstanbul ... İcra Müdürlüğü'nün ...
@@ -73,6 +79,8 @@ Buna göre, likit bir alacaktan söz edilebilmesi için ya alacağın gerçek mi
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı ve davalı vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072316600)
 
 Şti. lehine açılmış ve açılacak her türlü krediden dolayı doğmuş ve doğacak borçlar ile, bu borçtan müştereken ve müteselsilen sorumlu olmak kayıt ve şartı ile, ayrıca adı geçen şirketin imzaladığı, imzalayacağı kredi sözleşme ve taahhütmamelerinden doğan borçların temini yetkisini içermektedir. Vekaletnamenin yorumundan anlaşılan budur. Davacı tarafından Beşiktaş ... Noterliğinden verilen ... yevmiye numaralı vekaletname ile, davacının maliki bulunduğu taşınmazlar üzerinde davalı banka lehine ipotekler tesis edilmiştir. Davacı tarafından verilen ipoteklerin akit tablolarının tümünün 1. maddesinde;''... T.A.Ş. Merkez ve Şubeleri ile özellikle Bağlarbaşı Şubesi’ne ... San.Ve Tic.Ltd.Şti.’nin tevdi ettiği ve ileride tevdi edeceği her türlü kredi taahhütnamelerine ve sözleşmelerine istinaden, ...
 T.A.Ş. şubelerince açılmış ve açılacak nakdi ve/veya gayrinakdi, Türk Lirası ve/veya döviz veya yabancı para ölçüsü ile verilen ya da vergi, resim, harç ile fon istisnası uygulanan kredilerden doğmuş ve doğacak her türlü asalet ve kefalet kredi borçları (Anapara, faiz, komisyon, Banka ve Sigorta Muameleleri Vergisi, Kaynak Kullanımını Destekleme Fonu ve Sair vergi, Harç kesintisi ve masraflar dahil) ile sair Bankacılık ve borç işlemlerinden dolayı doğmuş ve doğacak asalet ve kefalet borçlarının ayrıca herhangi bir şekilde Bankaya karşı doğmuş ve doğacak kendime / kendimize ait asalet ve kefalet borçlarımın/borçlarımızın teminatı olarak, nitelikleri yukarıda yazılı gayrimenkulüm / gayrimenkullerim üzerine Birinci derecede, fekki Bankaca bildirilinceye kadar, süresiz, (Y/...........................) için ... T.A.Ş.’na ipotek vermeyi kabul ederim/ederiz…” düzenlemesini içermektedir. Davacı yanca alacaklı banka lehine ipotek tesisi için verilen Beşiktaş ...
@@ -106,6 +114,8 @@ Eldeki davada; kredi sözleşmesinin çek karnesi verilmesine bağlı gayrinakdi
 
 ## İstanbul BAM 12. HD 2024/1379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076985800)
+
 A.Ş.'ye 08/07/2003 tarihinde tapu senedine göre 89.857.860.000-(e)TL bedelle üzerindeki kira şerhleri ve hacizlerin bütün hukuki sonuçlarıyla birlikte satıldığı; bu satış kapsamında üst hakkı tesisinin ve tapuya tescilinin Maliye Bakanlığı Milli Emlak Genel Müdürlüğü'nün 04/07/2003 tarihli yazısıyla uygun bulunduğu ve dava dışı ... ... A.Ş. adına 08/07/2003 tarihinden başlamak ve 08/07/2052 tarihinde bitmek üzere 49 yıllığına üst hakkı tesis edildiği görülmüştür.Ayrıca 14/07/2003 tarihinde tarafların borçlu oldukları İstanbul ... İcra Dairesi'nin ... esas sayılı dosyasındaki haciz ve dava dışı ... Bankası adına kurulan ipotek de 08/07/2003 tarihinde terkin edilmiştir.Davacı, davalının takipteki borcunun dava dışı alacaklı banka tarafından dava dışı ... ... A.Ş.'ye temlik edildiğini ve davalının da Manavgat'taki taşınmazdaki hacizli olan üst hakkının yine ... A.Ş.'ye sattığını, bankayla yaptıkları 05/05/2010 tarihli protokolle öğrendiklerini belirtmiştir.
 Söz konusu protokol, davacı ile dava dışı banka arasında akdedilmiştir.Davaya konu kredi borçlarından dolayı 30/11/2009 tarihi itibariyle davacının müşterek borçlu müteselsil kefil sıfatıyla sorumlu olduğu borç tutarının faiziyle birlikte 21.000.000-USD olduğu, imzadan itibaren 15 gün içinde davacının icra takiplerindeki itirazlarını geri almayı kabul ettiği, borcun belirlenen şartlarda ödeneceği ve eldeki davaya konu teşkil eden temlik ve devrin 17. maddesinde "(1. paragraf) Alacaklı Banka tarafından İşbu Protokol'de imzası bulunmayan kredi borçlusu firmalar ile diğer kefiller hakkında yasal takip işlemlerine devam edilerek yapılacak tahsilat masraf ve vekalet ücretleri düşüldükten sonra işbu Protokol borcundan düşülecektir. Banka asıl borçlu ve diğer kefillerden borcun tahsili için makul çabayı gösterecektir. (2. paragraf) Diğer taraftan; Borçlu'nun, İstanbul ... İcra ..., İstanbul ... İcra ... ve İstanbul ... İcra ... sayılı dosyalarından ...... A.Ş.'nin kefaletinden ötürü doğan alacakların hacizli ve haczedilecek malların 2.535.000 USD kısmının Banka tarafından ... .. A.Ş.'ne temliki nedeniyle temlik alacaklısı .....
 A.Ş. tarafından yapılmış olan haciz fek işlemleri ve her türlü işlemine ilişkin olarak ...
@@ -122,6 +132,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İzmir BAM 20. HD 2024/1248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060792400)
+
 Mahkemece, ''...Kredi kartlarına dair alacak kalemleri açısından kredi kartı borcu kaynaklı olarak Yargıtay kararlarına göre ihtiyat haciz verilmesi, Çek depo bedelleri açısından gayrinakit alacak kalemlerinin ihtiyati hacze konu olmayacağı, YP ihracat spot kredisine dair döviz cinsinden kredi alacağı bakımından ilgili kalemlerin kendine özgü sorumluluk şartlarının bulunması ve alacağın yargılamayı gerektirmesi...'' gerekçesiyle; ''...İhtiyati Haciz talebinin reddine...'' şeklinde karar verilmiştir.
 
 …
@@ -129,6 +141,8 @@ Mahkemece, ''...Kredi kartlarına dair alacak kalemleri açısından kredi kart�
 Bu durumda dosya kapsamına göre, YP ihracat spot kredisinden ve kredi kartından kaynaklanan alacak yönünden yaklaşık ispat koşulunu sağlayacak delillerin dosyada mevcut olması karşısında, talep edenin ihtiyati haciz talebinin belirtilen alacaklar yönünden kabulü gerekirken dosya kapsamına, usul ve yasaya uygun olmayan gerekçe ile reddi isabetsiz olmakla, ihtiyati haciz talep eden vekilinin istinaf başvurusunun esastan kabulü ile kararın kaldırılarak; ihtiyati haciz talebinin, karşı taraf ... Limited Şirketi ve müteselsil kefil ...'in ... (A) nolu kredi kartından kaynaklanan alacak olan 66.839,29 TL üzerinden; Kredi borçlusu ... Şirketi ve müteselsil kefil ..., ... ve ... Şirketi 'nin sorumlu olduğu 1037- 9200183 nolu YP ihracat spot kredisinden kaynaklanan alacak olan 61.268,77 USD üzerinden teminat karşılığında kabulüne; çek ürünlerinden kaynaklanan 234.480,00 TL gayrinakit alacak yönünden ise yazılı gerekçeyle talebin reddine karar verilmiştir.
 
 ## Ankara BAM 21. HD 2024/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090567800)
 
 Davacı vekili dava dilekçesinde özetle; davacı ile davalı asıl borçlu ... Hazır Beton Mad. San. ve Tic.
 
@@ -156,6 +170,8 @@ Ankara 13. Asliye Ticaret Mahkemesi'nin 21/09/2022 tarih, 2022/114 Esas 2022/644
 
 ## İstanbul BAM 44. HD 2024/1194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055266800)
+
 Maddesi ve taraflar arasındaki fînansal kiralama sözleşmesinin 42. maddesi gereğince, fînansal kiralama konusu malların davalı tarafından davacı şirkete aynen iade ve teslimi koşullarının oluştuğu sonuç ve kanaatine varıldığını beyan etmiştir.Davacı tarafça birleştirme kararı verilmesinin usul ve yasaya aykırılık taşıdığı iddia edilmiş ise de, dava konuları ve tarafları farklı olmakla birlikte, birleşen dosya davalısının Davacı ...Ş. ile davalı ... arasındaki Kadirli ...Noterliğinden onaylı 04.01.2011 tarih, ... yevmiye numaralı ... no'lu finansal kiralama sözleşmesinin kefili olduğu, mal iadesi ve alacak isteminin aynı finansal kiralama sözleşmesinden kaynaklanması nedeniyle dava dosyalarının birlikte görülmesinde aykırılık bulunmadığı anlaşılmıştır.Davacı ve davalı ... arasındaki sözleşme ve ihtar incelendiğinde, İhtarname tarihi olan 31.05.2018 tarihi itibariyle davalının 9.973,77 Euro Sigorta Borcu, 1.041,77 TL Diğer Masraf Borcu olduğunun ihtar edildiği, ihtar tarihi itibariyle davalının ödenmemiş kira borcunun bulunmadığı, taraflar arasındaki 04/01/2011 tarihli Finansal Kiralama Sözleşmesinin son taksitinin 18/12/2015 tarihinde olduğu ve davalı kiracının bu taksidi 19/08/2016
 tarihinde ödediği davacının ticari defter kayıtlarına da kaydedildiği, kiracının 25/08/2016 tarihi itibariyle kira borcunun olmadığının bilirkişi raporları ile sabit olduğu, davalının borcunun sigorta bedeli ve masraflara ilişkin olduğu, buna yönelik ihtar çekildiği hususunda uyuşmazlık bulunmadığı, uyuşmazlığın sigorta borcunun ve masrafların ödenmemesinin haklı fesih oluşturup oluşturmayacağına ilişkin olduğu, FFFK.m. 24/4.
 
@@ -167,6 +183,8 @@ Maddede kefillerin sözleşme ekinde yer alan ödeme planında belirtilmiş olan
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekili tarafından asıl davaya yönelik yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049152800)
 
 Keza Dosya kapsamından asıl kredi kullanan ... Tic. A.Ş ile müvekkili banka arasında imzalandığı ihtilafsız olan Genel Kredi sözlemesinin geri ödeme başlıklı 2.10. maddesinin 2. paragrafında; "Cari hesap şekliden işleyen krediler ise; bankanın geri ödeme talebinin Müşteriye ulaşmasını izleyen bir (1) gün içinde nakden ve tamamen ödenecektir.
 Bu çerçevede kullandırılan gayri nakdi krediler karşılığı nakit tutarlarında asgari yine aynı süre içinde Bankaya teminat olarak teslimi şarttır." şeklinde düzenleme yapıldığını, dolayısıyla Genel Kredi Sözlemesinde bankanın talebini izleyen 1(bir) gün içinde gayri nakti krediler tutarını teminat olarak bankaya yatırılmasının tahahhüt edildiğini, madde hükmünden de anlaşılacağı üzere müvekkili bankanın gayri nakit alacak için depo talep hakının bulunduğunun tartışmasız olduğunu, buna rağmen çek yaprakları yönünden sözlemede açıkça bir hüküm bulunmadığı gerekçesi ile bu talep yönünden davanın reddine karar verilmesinin usul ve yasaya aykırı olduğunu;Kefilin sorumluluğu ise Kefaletnamelerde düzenlenmiş olup söz konusu kefaletnamelerde açıkça kefilin kredi kullananın nakdi ve gayrinakdi kredilerinin tamamınından doğmuş ve doğacak tüm borçlarından sorumlu olduğunun düzenlendiğini, nitekim bu durum müşterek borçlu müteselsil kefil tarafından taahhüt ve kabul edilmiş olup imza altına alındığını, dolayısıyla kefillerin de müşterek ve müteselsil borçlu sıfatı ile davaya konu nakdi/gayrinakdi alacağın tamamından sorumlu olduklarını;Sözleşmenin Konusu" başlıklı Kefalet Sözleşmesinin 2.

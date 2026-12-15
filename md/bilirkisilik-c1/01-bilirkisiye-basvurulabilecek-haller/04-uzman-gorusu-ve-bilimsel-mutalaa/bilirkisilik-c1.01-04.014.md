@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191865000)
+
 Davacılar vekili dava dilekçesi ile; müvekkillerinin ödeme güçlüğüne düştüğünden bahisle, İİK 285 ve TTK 286 maddeleri hükümleri gereği müvekkili hakkında alacaklarıyla konkordato akdetmesini sağlamak amacı ile konkordato mühleti verilmesini ve konkordatonun tasdikini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ başarısını kefili olduğu diğer borçlu şirketin konkordato taleplerinin k
 Asıl ve birleşen dosya davacılarının istinaf başvurusunun KABULÜ ile, BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 09/10/2024 tarihli ve 2024/616 Esas 2024/1005 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2026/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191934000)
 
 Davacı vekili dava dilekçesi ile; davalı aleyhine alacak davası açıldığını, taraflar arasında 02.06.2020 tarihli ‘Yatırım Danışmanlığı’ sözleşmesi (TBK 532 vd. komisyonculuk) düzenlendiğini,. sözleşmede davacı, yatırım danışmanı olarak nitelendirildiğini, davacı, sözleşme ile ... Makine alımı için piyasa araştırması, uzman incelemesi, fiyatlandırma, makinelerin getirtilip davalının fabrikasına kurulumunun yapılması ve aktif olarak çalışır halde tutulması edimlerini üstlendiğini, davacı, sözleşmede belirtilen makinelerle ilgili piyasa araştırması ve fiyatlandırmaya ilişkin verileri sözleşmede belirtilen ...@... adresine gönderildiğini, davalı taraf ise ticari ahlaka uymayacak bir şekilde davacıyı aradan çıkararak davacının paylaştığı firma ile doğrudan bağlantı kurarak ...
 
@@ -82,6 +86,8 @@ Dava, davacı tur operatörü ile davalı seyahat acentesi arasında imzalandı�
 
 ## İstanbul BAM 45. HD 2026/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195227900)
+
 Prof. Dr. ... tarafından düzenlenen Uzman Görüşün'nde, davacı şirket ile ... .......Ltd Şti iş ortaklığının Kocaeli Büyükşehir Belediyesinden olan hakediş alacağının müstakbel bir alacak olduğu, bu alacağın ... A.Ş ile ... A.Ş. 'ye devrinin ise müstakbel alacağın konkordato mühletinden doğan alacağın temlik edilmesi anlamına geldiği ve İİK m. 294/VI uyarınca hükümsüz olduğu , alacağın konkordato borçlusunda olması gerektiği görüşünde bulunulmuştur. Anılan uzman görüşünde, farklı tarihlerdeki faturalardan doğan 8.863.546 TL, 7.102.312,55 TL ve 7.987.281,43 TL' lik alacaklar yönünden tespit yapılmıştır. Mahkeme tarafından yapılan yargılama sonucunda davacılar tarafından açılan davanın reddi ile mahkemece konulan tüm konkordato tedbirlerinin kaldırılmasına ve komiser heyetinin görevine son verilmesine dair karar verildiği tespit edilmiştir.
 
 …
@@ -89,6 +95,8 @@ Prof. Dr. ... tarafından düzenlenen Uzman Görüşün'nde, davacı şirket ile
 Davacılar vekilinin istinaf başvurusunun KABULÜ ile, Bakırköy 1. Asliye Ticaret Mahkemesi'nin 09/12/2021 tarihli ve 2024/595 Esas 2025/162 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2026/62 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190085000)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... tarafından, davacı aleyhine İstanbul Anadolu 2. İcra Dairesi ...
 
@@ -107,6 +115,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 05/07/202
 
 ## İstanbul BAM 43. HD 2026/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192399600)
+
 Davacı tarafın icra inkar tazminatı adı altında talep ettiği icra tazminatı yönünden yukarıya aynen alınan İcra ve İflas Kanunu’nun 67.maddesinin 2. Fıkrası hükmü, davanın niteliği, davalının asıl borç ve hesabı yönünden bir itirazının olmayıp, itirazın ve savunmanın sadece gabine dayalı olması, gabin şartlarının gerçekleşip gerçekleşmemesinin yapılacak yargılamaya ve Mahkemenin değerlendirmesine bağlı olması hususları birlikte değerlendirildiğinde davalı aleyhine icra tazminat şartlarının somut olayda gerçekleşmediği sonuç ve kanaatine varıldığından her iki dava yönünden de davalı aleyhine icra tazminatına hükmolunmamıştır. Her iki davada sadece asıl alacak yönünde itirazın iptaline yönelik olması nedeni ile asıl davanın kabulü ile İstanbul Anadolu 7.
 
 …
@@ -119,6 +129,8 @@ Somut olayda davacı tarafından tanzim edilen faturaların davalı defterlerine
 Her uyuşmazlığın kendine özgü somut özelliklerine göre değişmekle birlikte, bir uyuşmazlıkta alacağın likid olup olmadığı belirlenirken, alacak ve onun borçlusu birlikte değerlendirilmelidir.
 
 ## Ankara BAM 27. HD 2026/29 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189503500)
 
 Davalı vekili; davacı ile yapılan sözleşmeler uyarınca verilen sürenin 31/12/2015 tarihinde dolduğunu, işin tamamlanmadığını, tanınan ek sürede de işin tamamlanmadığını, davacının ödeme talep etmesi üzerine; dış denetim yaptırıldığını alınan rapor doğrultusunda ödeme planı düzenlendiğini, ancak daha sonra bu dış denetimi yapan denetmenin de beyanından anlaşılacağı üzere hesaplamada hatalar yapıldığının anlaşıldığını bu nedenle yeni bir dış denetim yaptırıldığını ve durumun 13/10/2016 tarihli ihtarname ile davacıya bildirildiğini, gelinen bu aşamada, davalı kooperatif yönetiminin, davacı firmanın sözleşme ve mahal listesi temelinde yaptığını beyan ettiği imalatların hiçbirini tam ve eksiksiz olarak yerine getirmediğini tespit ettiğinden ve süreleri de dolduğundan dolayı sözleşmeleri yenilemeyeceğini bildirildiğini, yapılan değerlendirmeler sonucunda davacının değil; müvekkili kooperatifin 823.947,66,00 TL alacaklı olduğunun ortaya çıktığını belirterek davanın reddini talep etmiştir.
 
@@ -134,6 +146,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince es
 
 ## İstanbul BAM 43. HD 2026/14 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191894600)
+
 Limited tarafından karşı tarafça iptal edildiği tespit edilmiştir.Türkiye Sermaye Piyasaları Birliği 4 nolu Müşteri Uyuşmazlıkları Hakem Heyetinin 18/01/2019 tarih ve 2018/5 - 2019/9 sayılı karar gerekçesinde aracı kurumun likidite sağlayıcısı olan ... tarafından aracı kuruma gönderilen 11/01/2016 tarihli yazıda 10 ocak pazartesi gecesi piyasa açılışında aracı kurum ve müşterilerinin gerçekleşen işlemlerinin fiyatlarının resmi piyasa fiyatlarından farklı fiyatlarda gerçekleştiği bu nedenle de gerçek piyasa fiyatlarını yansıtmak için fiyatı değiştirdiklerini ifade ettikleri belirtilmiştir.Bilirkişi raporundaki tespitler ve TSPB Hakem Heyeti gerekçesinde yer alan tespitlere göre davaya konu işlemlerin piyasa fiyatları ile gerçekleşmediği, piyasa fiyatından önemli ölçüde farklı ve piyasa fiyatının çok altında gerçekleştiği ve bu nedenle aracı kurumun ... Limited nezdindeki pozisyonlarında fiyat değişikliğine gittiği anlaşılmaktadır. Yukarıda anıldığı üzere Yatırım Hizmetleri Ve Faaliyetleri İle Yan Hizmetlere İlişkin Esaslar Hakkında Tebliğ(III-37.1)'in 29/1-c maddesinde düzenlenen koşulların gerçekleşmesi halinde gerçekleşen emirlerin iptal edilmesi mümkündür.
 Eldeki davada, davalı aracı kurumun korunma amaçlı olarak almış olduğu pozisyonun karşı tarafça(...) fiyatının değiştirilmesi nedeniyle davalı aracı kurumun kendi müşterisi olan davacı bakımından gerçekleşen emirleri iptal koşulları oluşmuş bulunmaktadır. Davacı tarafça, Tebliğ metninde geçen “gerçekleşmiş müşteri emri” ibaresi müşteri emrinin piyasada gerçekleşerek (executed) “işlem” (transaction) aşamasına geldiğini ifade edildiği, Tebliğ metninin (c) bendindeki “müşteri emrinin alınması sonrasında” ibaresi emrin alındığı, ancak henüz emrin piyasada gerçekleştirilmediği ve “işlem” haline gelmediği aşamayı ifade ettiği iddia edilmiş ise de, bekleyen emirlerle ilgili Tebliğin 29/3. Maddesinde ayrıca bir düzenleme bulunmaktadır.
 
@@ -146,6 +160,8 @@ Tebliğ'in 29/1. maddesinin konusunun gerçekleşen emirler olduğu nazara alın
 Davacı ve davalı vekillerinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 4. HD 2025/4549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182881400)
 
 Davacı vekili dava dilekçesinde; Müvekkilinin davadışı İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü'nün "2020 YILI Avrupa 1.
 
@@ -166,6 +182,8 @@ Usûl ve yasaya uygun İstanbul 20. Asliye Ticaret Mahkemesi'nin 2022/616 Esas 2
 …
 
 ## İstanbul BAM 4. HD 2025/4425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180718900)
 
 Özel olarak adam tutulup çalıştırıldığı kanıtlanmadıkça haksız fiil meydana gelmeseydi dahi yapılacak bu nitelikteki giderler zarar kapsamına dahil edilemez. Somut olayda davacı taraf kendi işçileri dışında adam tutulup çalıştırıldığını da iddia etmemiştir.Emsal davaya ilişkin Yargıtay 4.Hukuk Dairesi'nce verilen 2018/1089 Esas -2018/5527 Karar sayılı ilamda "Haksız fiil sebebiyle dışarıdan işçi tutulup zararın giderildiği kanıtlanmadığı takdirde maddi hasar montaj bedeli,araç eleman bedeli,etüt koordinasyon bedeline dair bu giderlerin istenemeyeceği", aynı dairenin 2015/10383 Esas- 2015/12692 karar nolu başka bir ilamında ise "tüketilmeyen elektrik santrallerde otamatik olarak üretilmeyip ancak kullanıldığı anda üretilerek eneji nakil hatları üzerinden dağıtılan bir enerji türüdür.
 Kullanılan enerji miktarı günün değişik saatlerinde farklı olduğundan kesinti (inkıta) süresi belirlenemez ve bu sebeple de satılamayan enerji bedeline hükmedilemeyeceği gibi arızanın ilgili yönetmelik kapsamında belirlenen süre içinde giderilmesi ve eşik süresinin aşılmaması sebebiyle eşik kesinti süresi bedelinin de talep edilemeyeceği," belirtilmiş olup davacı vekilinin bu yöne değinen istinafı yerinde değildir. Bu açıklamalar ışığında, İlk Derece Mahkemesince yaptırılan inceleme sonucunda düzenlenen bilirkişi raporunun dosya kapsamındaki diğer delillerle örtüştüğü ve denetime elverişli olduğu, uzman bilirkişi raporunda belirtilen maddi tazminata ilişkin tespitlerin hükme esas alınmasında bir usulsüzlük bulunmadığı,davacı tarafça dosyaya dava konusu hasar ile ilgili olarak kullanılan malzeme ve yapılan işçilik bedelini gösterir davacı ... a kesilmiş herhangi bir fatura veya iş emri vb. belge ibraz edilmediği, hesaplamanın yerleşik Yargıtay uygulamasında esas alınan gerçek zarar ilkesine uygun olduğu anlaşıldığından davacı vekilinin bu hususa ilişkin istinaf sebebi yerinde görülmemiştir. İtirazın iptali davalarında, İİK m.

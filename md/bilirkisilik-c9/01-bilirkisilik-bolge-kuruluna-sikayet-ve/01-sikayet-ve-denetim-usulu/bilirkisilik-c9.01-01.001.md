@@ -34,6 +34,8 @@ Diğer taraftan, her ne kadar davacı tarafından 8 ve 9 takip numaralı ödeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2668 E., 2025/45 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209663000)
+
 Davacı tarafından, sigorta hakeminin isminin hangi hallerde listeden silineceği hususunun 5684 sayılı Kanun'un 30. maddesinin 11. fıkrasında düzenlendiği, Kanun'da bunun dışında hakemlerin sınırlandırılması veya listeden çıkarılmasına ilişkin davalı idareye verilen bir yetkinin bulunmadığı, bu nedenle hakemliğe devam edilebilmesinin, her beş yılda bir Müsteşarlıkça yapılacak değerlendirmeye bağlı olduğuna ilişkin Yönetmelik hükmünün Kanun'a aykırı olduğu, Kanun'da hakemlerin bilirkişi incelemesi yaptırabileceğine ve hakemlere eğitim verileceğine ilişkin herhangi bir düzenleme bulunmadığından, söz konusu düzenlemelerin hukuka aykırı olduğu ileri sürülmektedir.
 
 …
@@ -54,6 +56,8 @@ Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik o
 
 ## Danıştay 10. D. 2024/5070 E., 2024/3394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180982000)
+
 DAVANIN_KONUSU : İzmir Bölge Bilirkişi Listesi'nde "58.02 Ateşli ve Ateşsiz Silahların 6136 Sayılı Yasa Kapsamında Değerlendirilmesi" alt uzmanlık alanında kayıtlı olarak bilirkişilik yapan davacı tarafından, hakkında 6754 sayılı Bilirkişilik Kanunu'nun 13/1-c ve 13/2. maddeleri uyarınca "Uyarma" idari yaptırımı uygulanmasına ilişkin, İzmir Bilirkişilik Bölge Kurulunun, ... tarih ve ... (Ek) sayılı itirazın reddi kararıyla idari yönden kesinleşen, ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -61,6 +65,8 @@ DAVANIN_KONUSU : İzmir Bölge Bilirkişi Listesi'nde "58.02 Ateşli ve Ateşsiz
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:..., Temyiz No:... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2024/4232 E., 2024/2730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178902200)
 
 Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlendikten sonra, gereği görüşüldü:
 
@@ -70,17 +76,23 @@ Dava dosyasının incelenmesinden;... İdare Mahkemesince dava konusu işlemin i
 
 ## Danıştay 10. D. 2024/4414 E., 2024/2729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178903400)
+
 Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlendikten sonra, gereği görüşüldü:
 
 Dava; bilirkişi olarak görev yapmakta olan davacı tarafından, "raporun süresinde verilmemesi" sebebiyle 6754 sayılı Bilirkişilik Kanunu’nun 13/2. maddesi uyarınca 2 ay süre geçici olarak listeden çıkarılmasına ilişkin... tarih ve ... sayılı karara yapılan itirazın reddine dair ... tarih ve ... İtiraz Karar Nolu İstanbul Bilirkişilik Bölge Kurulu Başkanlığı kararının iptali istemiyle açılmıştır.
 
 ## Danıştay 10. D. 2024/2943 E., 2024/2336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176598000)
+
 Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlendikten sonra, gereği görüşüldü:
 
 Dava; Samsun Bilirkişilik Bölge Kuruluna bağlı olarak bilirkişilik görevi ifa eden davacı tarafından, 6754 sayılı Bilirkişilik Kanunu'nun 13. maddesinin 1. fıkrasının (c) ve (ç) bentleri uyarınca altı ay süreyle geçici olarak bilirkişi listelerinden çıkarılmasına ilişkin Samsun Bilirkişilik Bölge Kurulunun ... tarih ve ... sayılı kararına karşı yapılan itirazın reddine dair ... tarih ve ... sayılı kararın iptaline karar verilmesi istemiyle açılmıştır.
 
 ## Danıştay 10. D. 2021/446 E., 2024/2087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084215900)
 
 Makine mühendisi olarak bilirkişilik siciline ve listesine kayıtlı olan davacı hakkında dosyalarında bilirkişi olarak görevli olduğu ... Asliye Hukuk Mahkemesi ile ... Asliye Hukuk Mahkemesince İzmir Bilirkişilik Bölge Kuruluna gönderilen yazılar uyarınca 6754 sayılı Bilirkişilik Kanunu'nun 14. maddesi gereğince denetim ve inceleme başlatılmıştır.
 
@@ -89,6 +101,8 @@ Makine mühendisi olarak bilirkişilik siciline ve listesine kayıtlı olan dava
 Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/905 E., 2024/1944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158445800)
 
 Öte yandan, dava açma süresini yeniden başlatacak nitelikte, Yönetmelik maddesinin uygulanmasına yönelik bir işlem olup olmadığı değerlendirildiğinde; davacı tarafından davaya konu edilen Bilirkişilik Yönetmeliği'nin 21. maddesinin 1. fıkrasının (d) bendinde, bilirkişi raporlarının içeriğinde yer alan hata ve usulsüzlüklerin denetiminin yapılmasına imkan verecek şekilde bir kurala yer verilmemesinin, hukuka aykırı olduğu ileri sürülerek anılan eksik düzenlemenin iptali istemiyle bakılan davanın açıldığı, söz konusu Yönetmelik maddesine yönelik olarak uygulama işlemi sayılabilecek işlemin, davacının şikayet başvurusunun reddi yolundaki Antalya Bilirkişilik Bölge Kurulunun ... tarih ve ... sayılı kararı ile ... tarih ve ... sayılı kararı olduğu, 13/10/2021 tarihli ilk kararın, davacıya 12/11/2021 tarihinde tebliğ edildiği, 24/11/2021 tarihli ikinci kararın, tebliğ tarihi dava dosyasından anlaşılamamakla birlikte, söz konusu kararın iptali istemini de içeren dava dilekçesinin İdare Mahkemesi kayıtlarına 26/02/2022 tarihinde girdiği görüldüğünden, 24/11/2021 tarihli ikinci kararın en geç bu tarih (26/02/2022) itibarıyla öğrenildiği kabul edilse dahi, anılan kararların tebliğ ve öğrenme
 tarihlerinden itibaren 60 günlük yasal dava açma süresinde açılması gereken işbu davanın, belirtilen süreler geçtikten sonra 22/03/2023 tarihinde açıldığının anlaşıldığı, …
@@ -99,6 +113,8 @@ Yukarıda özetlenen gerekçeyle davanın süre yönünden reddine ilişkin Dan�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/458 E., 2024/1182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089909300)
+
 Bilirkişilik Kanunu'nun 18. maddesine dayanılarak hazırlanan 03/08/2017 tarih ve 30143 sayılı Resmî Gazete'de yayımlanan Bilirkişilik Yönetmeliği'nin "Amaç" başlıklı 1. maddesinde, "Bu Yönetmeliğin amacı; bilirkişiliğe başvuru ve kabul şartları, bilirkişilerin nitelikleri, eğitimi, sicil ve listeye kaydı, görevlendirilmesi, uymaları gereken temel ve etik ilkeler, çalışma esasları, denetimi, sicil ve listeden çıkarılması ile Bilirkişilik Danışma Kurulu, Bilirkişilik Daire Başkanlığı ve bilirkişilik bölge kurullarının çalışma usul ve esaslarını düzenlemektir." hükmü;
 
 "Temel eğitim" başlıklı 30. maddesinde, "(1) Bilirkişilik temel eğitimi, beş yıllık meslekî kıdem kazanmış kişiler tarafından alınan ve bilirkişilik faaliyetinin yürütülmesi ile ilgili temel, teorik ve pratik bilgileri içeren eğitimi ifade eder.
@@ -108,6 +124,8 @@ Bilirkişilik Kanunu'nun 18. maddesine dayanılarak hazırlanan 03/08/2017 tarih
 Dava konusu işlemin iptaline ilişkin Danıştay Onuncu Dairesinin temyize konu 22/06/2022 tarih ve E:2017/2865 …
 
 ## Danıştay 10. D. 2024/436 E., 2024/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059805600)
 
 Bu durumda; İzmir Bilirkişilik Bölge Kurulu bilirkişi listesinde …
 
@@ -125,6 +143,8 @@ Bölge İdare Mahkemesi ... İdare Dava Dairesince verilen karar her ne kadar te
 
 ## Danıştay 10. D. 2021/7247 E., 2023/6750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047082900)
+
 İlk Derece Mahkemesi kararının özeti: ….
 
 …
@@ -136,6 +156,8 @@ Bilirkişilik Kanunu'nun 14. maddesinin 6. fıkrası, bilirkişilik sicili ve li
 Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 10. D. 2023/4351 E., 2023/4416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036948100)
 
 Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlendikten sonra, gereği görüşüldü:
 
@@ -150,6 +172,8 @@ karar numaralı kararının ve bu karara vaki itirazın reddine dair …
 karar numaralı kararının iptaline karar verilmesi istemiyle açılmıştır.
 
 ## Danıştay 10. D. 2023/2222 E., 2023/3884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037515600)
 
 DAVANIN_KONUSU : 6754 sayılı Bilirkişilik Kanunu'nun 13. maddesinin 1. fıkrasının (c) ve (ç) bentleri ile 2. fıkrası uyarınca davacının bilirkişilik bölge listesinden ve bilirkişilik sicilinden çıkarılmasına ilişkin Trabzon Bilirkişilik Bölge Kurulunun …
 
@@ -167,6 +191,8 @@ Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2019/8772 E., 2023/945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987805000)
+
 03/04/2012 tarih ve 28253 sayılı Resmî Gazete'de yayımlanan Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 64. maddesinin 1. fıkrası ile getirilen düzenleme ile bilirkişilerin UYAP Bilirkişi Bilgi Sistemi üzerinden de işlem yapabilmelerine imkan tanınmış olup uyuşmazlık konusu Yönetmelik'in 13. maddesinin 2. fıkrası ile bilirkişilerin hazırladıkları raporların, mahkemeye sunulduğu an itibarıyla UYAP sistemine kaydedilmelerinin sağlanması, bu sayede de hâkimlerin UYAP üzerinden bilirkişi ataması yapacağı esnada dosyasını sunmamış olan bilirkişileri atamasının engellenmesi amaçlanmıştır.
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 274. maddesinin 2. fıkrasında, belirlenen süre içinde raporunu vermeyen bilirkişinin görevden alınıp, yerine bir başka kimsenin, bilirkişi olarak görevlendirilebileceği ve o kişinin bilirkişilik görevi yapmaktan belirli bir süre yasaklanmasının yahut listeden çıkartılmasının istenmesine, görevlendirmeyi yapan mahkemece karar verileceği yolundaki düzenlemenin söz konusu Yönetmelik düzenlemesini gerekli kıldığı göz önüne alındığında; henüz dosyasını teslim etmemiş bilirkişinin, yeni bir dava için bilirkişi olarak atanmasının engellenmesi amacıyla yapılan düzenlemede 6100 sayılı Kanun hükümlerine aykırılık bulunmamaktadır.
@@ -181,6 +207,8 @@ Dava konusu Yönetmelik'in 13. maddesinin 2. ve 3. fıkrası yönünden DAVANIN 
 
 ## Danıştay 10. D. 2022/4978 E., 2022/4544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941183800)
+
 DAVANIN_KONUSU : Davacı tarafından, Bilirkişilik Kanunu'nun 13. maddesinin 1. fıkrasının (c) bendi uyarınca bilirkişilik sicilinden ve listesinden çıkarılmasına ilişkin olarak tesis edilen İstanbul Bilirkişilik Bölge Kurulu Başkanlığı'nın …
 
 …
@@ -192,6 +220,8 @@ sayılı kararının iptali istenilmiştir.
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:...sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2022/1343 E., 2022/2405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835350900)
 
 Karar veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlendikten sonra, gereği görüşüldü:
 
@@ -207,6 +237,8 @@ sayılı Ankara Bilirkişilik Bölge Kurulu Başkanlığı işleminin kendisiyle
 
 ## Danıştay 10. D. 2016/12528 E., 2021/5774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732034500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; davacıya isnat olunan suçların mahiyeti dikkate alındığında ve bu iddiaların ciddi görülerek hakkında soruşturma yürütüldüğü hususları da göz önünde bulundurulduğunda, dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -221,6 +253,8 @@ Nitekim; 6754 sayılı Bilirkişilik Kanunu'nun 13. maddesinin 2. fıkrası ve 0
 
 ## Danıştay 10. D. 2016/1891 E., 2021/2990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675840400)
+
 Ayrıca; yönetmeliğe dayanak alınan 5271 Sayılı Ceza Muhakemesi Kanununda ve diğer ilgili mevzuatta, bilirkişilik bir meslek olarak kabul edilmemiştir. Kanunun 63'üncü maddesinde bilirkişi; çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren dava ve işlerde, yargı yerlerince oy ve görüşüne başvurulan, bir başka ifadeyle özel ve teknik bilgisi ile yargı mercilerine yardımcı olan gerçek veya tüzel kişiler olarak tanımlanmıştır. Bu tanımdan da anlaşılacağı üzere, bilirkişiliğin belirli niteliklere ve koşullara sahip kişi ve kuruluşlarca yapılabilecek bir uzmanlık işi olması karşısında, "Bilirkişi" olarak faaliyette bulunacak kişilerin, İl Adli Yargı Adalet Komisyonunca hazırlanacak listeye kabul edilebilmeleri için, Yönetmeliğin 6'ncı maddesinde öngörülen şartlara sahip olması gerektiğinden, 12'nci maddenin e bendinde belirtilen bilirkişilikle bağdaşmayan tutum ve davranışlarda bulunulması nedeniyle isimlerinin listeden çıkarılmasına ve bir daha bilirkişi listesine alınmamasına yönelik düzenlemelerde ve buna dayanılarak davacı adına tesis edilen işlemde, gerek Anayasada yer alan ilkelere, gerekse, yetki veren 5271 sayılı Kanunun 64'üncü maddesine aykırılık görülmemiştir.
 
 …
@@ -228,6 +262,8 @@ Ayrıca; yönetmeliğe dayanak alınan 5271 Sayılı Ceza Muhakemesi Kanununda v
 … Adli Yargı İlk derece Mahkemesi Adalet Komisyonu'nun … tarih ve … sayılı kararının iptali istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 8. D. 2017/5981 E., 2021/1259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667598200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -240,6 +276,8 @@ Ayrıca; yönetmeliğe dayanak alınan 5271 Sayılı Ceza Muhakemesi Kanununda v
 … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 10. D. 2020/1718 E., 2021/600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672127700)
 
 Hüküm veren Danıştay Onuncu Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi uyarınca Tetkik Hakiminin raporu ve sözlü açıklamaları dinlendikten sonra, gereği görüşüldü:
 
@@ -255,6 +293,8 @@ sayılı kararının iptali istemiyle açılmıştır.
 
 ## Danıştay 8. D. 2016/5371 E., 2021/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655811500)
+
 Dava konusu işlemin, 6225 sayılı Kanun'la 1219 sayılı Kanun'a eklenen geçici 8/e maddesi ve Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliği uyarınca yeni ihdas edilen dallarda uzman olacakların başvuru ölçütlerini belirleme ve bu konudaki başvuruları karara bağlama konusunda yetkili olan Tıpta Uzmanlık Kurulunca, geçici 8. madde kapsamında yapılacak başvurular için belirlenen "İhdas Edilmiş Yeni Dallara Başvuruları Değerlendirme Kriterleri"ne ve mevzuata uygun olup olmadığı incelenmek üzere, bilirkişi incelemesi yaptırılarak bir karar verilmesi gerektiği açıktır.
 
 Bu durumda; dava konusu uyuşmazlığın teknik bir konu olması ve hâkimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesinin mümkün olmaması nedeniyle, davacının Tıpta Uzmanlık Kurulunca belirlenen kriterleri sağlayıp sağlamadığının tespiti amacıyla bilirkişilerin, bilirkişilik bölge kurulları tarafından hazırlanan listelerden seçilmesi, listelerde kayıtlı alanında uzman bilirkişilerin bulunmaması durumunda Bilirkişilik Kanunu ve Bilirkişilik Yönetmeliği uyarınca re'sen görevlendirme ile bilirkişi temini yoluna gidilmek suretiyle bilirkişi incelemesi yaptırılarak bir karar verilmesi gerektiğinden, bu yönde bir inceleme yapılmadan verilen İdare Mahkemesi kararında hukuka uyarlık bulunmamaktadır.
@@ -263,9 +303,13 @@ Açıklanan nedenlerle; … İdare Mahkemesinin temyize konu kararının bozulma
 
 ## Yargıtay 7. CD 2021/15859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707936000)
+
 Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ele geçmeyen kaçak sigaralar hakkında bilirkişi raporu düzenleyen bilirkişi hakkında da yasal gereğinin yapılması için Cumhuriyet Başsavcılığına ve Bilirkişilik Bölge Kuruluna da yasal ihbarda bulunulmasına, 29.11.2021 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2020/2642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647869300)
 
 Dava, eser sözleşmesinden kaynaklanmakta olup, davalı idarece haksız olarak kesildiği iddia olunan gecikme cezasının ve sözleşme dışı yapılan imalatların bedelinin tahsili istemine ilişkindir.
 
@@ -302,6 +346,8 @@ sahte ya da taraflı düzenlendiğinin sabit olduğuna ilişkin mahkeme kararın
 
 ## İstanbul BAM 13. HD 2025/111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118229000)
+
 İstanbul Anadolu Cumhuriyet Başsavcılığı Memur Suçları Soruşturma Bürosu'nun ... CBS Sorusturma dosyasıyla şirket yetkilileri ..., ... ve... hakkında özel belgede sahtecilik suçu kapsamında başlatılan soruşturmada verilen kovuşturma yapılmasına yer olmadığına dair 2022/ 67810 sayılı kararın, İstanbul Anadolu 9. Sulh Ceza Hakimliği tarafından kaldırılmasına kesin olarak karar verildiğini, mahkeme tarafından ilgili karar Savcılık'tan istenmişse de dosya hakkında İstanbul Anadolu 9.
 Sulh Ceza Hakimliği tarafından 'Kovuşturmaya yer olmadığı kararının kaldırılması'' kararının işbu hukuk dosyası içine alınmadığını, özellikle sulh ceza hakimliği, dosya Adli Tıp kurumuna gönderilmeden ve yeni rapor alınmadan kyok kararı verildiği, bu sebeple ilgili soruşturma dosyasında kyok kararının kaldırılmasına ve dosyanın yeniden imza incelemesi yapılmak üzere adli tıp kurumuna gönderilmesine karar vermişse de, sayın mahkemenin işbu soruşturma dosyası bakımından yalnızca önceki kyok kararını dikkate alarak hüküm kurduğunu; fakat soruşturma dosyası sonucu beklenseydi soruşturma dosyasında adli tıp kurumundan yeniden bir rapor alınması gerektiğinin açık olduğunun hali hazırda görüleceğini; tüm bu nedenlerle Mahkeme'nin dosya içerisine delil olarak istediği İstanbul Anadolu Cumhuriyet Başsavcılığı Memur Suçları Soruşturma Bürosu'nun 2021/ 56213 CBS Sorusturma Dosyasının eksik incelendiğini ve müvekkilininin son derece zarara uğratan haksız bir karar verildiğini, (Ek 1: T.C. İSTANBUL ANADOLU 9. SULH CEZA HAKİMLİĞİ'NİN 2022/ 4982 D.İş numaralı KESİN KARARI- Bu karar Savcılığa gönderilmeden önce taraflarına tebliğ edilmediğinden, T.C.
 İstanbul Anadolu Cumhuriyet Başsavcılığı Memur Suçları Soruşturma Bürosu 2021/56213 Soruşturma Numaralı dosyasından istenmesi gerektiğini, )T.C. İstanbul Anadolu 9.
@@ -319,6 +365,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun KAB
 …
 
 ## Ankara BAM 21. HD 2024/928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066008800)
 
 Davacı dava dilekçesinde özetle; Eskişehir 4 İcra Müdürlüğü'nün 2018/2858 esas sayılı dosyası ile kredi kartı borcundan dolayı adına 3.000,00 TL'lik takip başlatıldığını, eskiden ... şubesinden verilen mazot kartı olduğu ancak iş bu karta ait borcunu ödeyerek kartını kapattığını, kendisinin talebi olmadan ... şubesinde yeniden kart geldiği ve bu kartı iade ettiğini, iki ay sonra bankadan öğrendiği kadarıyla kendi adına olan karttan ... adından birinin 3.000,00 TL çektiğini, ilgili yerlere başvurarak şikayette bulunduğunu, Eskişehir 4.İcra Müdürlüğü'nün 2018/2818 E sayılı dosyası ile açılan takip dosyasında 11/09/2020 tarihi itibariyle 13.600,00 TL borcu olduğunu öğrendiğini bildirerek, Eskişehir 4.İcra Müdürlüğü'nün 2018/2858 E sayılı dosyası nedeni ile davalıya borçlu olmadığının tespitine, dava ve yargılama giderlerinin davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
@@ -340,6 +388,8 @@ Bu ödeme ile 13 ek nolu kredi hesabında kredi borcu kalmamıştır....'' şekl
 Davacının istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/1345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815475300)
 
 İstanbul Bilirkişilik Bölge Kurulu listesinden ...ile ... (marka patent uzmanı) ve ...'nin sektör bilirkişi olarak atandığı tespit edilmiştir. Bilirkişilik Yönetmeliği'nin 40/1-c ve 43. maddesi uyarınca uzmanlığa ilişkin belgeler Bilirkişilik Bölge Kurulu'na sunulup, yapılan inceleme sonunda "Bilirkişilik Yetki Belgesi" verilerek listeye kayıt edildiklerinden, mahkemece bilirkişilerden uzmanlıklarına ilişkin belge ibrazının istenmesi gerekmediğinden, davalı vekilinin bu yöne ilişkin istinaf sebebinin reddi gerekmiştir.11-Davacı, 6769 Sayılı Yasa'nın 25. maddesinden doğan tescilli marka sahibine tanınan hükümsüzlük davası açma hakkını kullanarak davalı aleyhine dava açmış olduğundan, yasadan doğan bir hakkın kullanılması kötüniyet olarak kabul edilemez. Yargılama süresince davalı tarafça hükümsüzlüğü talep edilen markaların devredilmediği tespit edilmiştir. Dava konusu markaların yargılama sırasında 3. şahsa devredilmesi halinde, davalının pasif husumet ehliyeti kalmaz ise de, davacı tarafça husumet devralan yeni malike yöneltilerek, davaya devam edileceğinden, davanın konusuz kalması söz konusu değildir.
 Asıl olan; aksi kanıtlanıncaya kadar tarafların talep ve savunmalarında iyi niyetli olduğuna ilişkin olup, davacı tarafın dava açmakta kötü niyetli olduğunu kanıtlamak davalı taraf aittir. Yargılamanın devamı sırasında lisans verilmesi veya şirketlere iştirak yolu ile markanın kullandırılması, markaların tamamının devir edilmesinde bir engel bulunmadığı halde davalı tarafça bu yollara başvurulmaması davacı tarafın dava açmakta kötüniyetli olduğunu göstermeyeceğinden, davalı vekilinin bu yöne ilişkin istinaf sebebinin reddine karar verilmiştir. 12-Davalı vekili tarafından ... Eğitim Vakfı ... İktisadi İşletmesi'nin dava tarihinden önce 6.5.2016 tarihinde kurulduğuna ilişkin 31/01/2007 tarihli 6735 sayılı ticaret sicil gazetesinin 393. sayfa sureti bilirkişi raporuna itiraz dilekçesi ekinde sunulmuş ise de; ... Vakfı ... İktisadi İşletmesi'nin hükümsüzlüğü istenen dava konusu markaları kullanabilmesi için, marka tescilinden doğan hakların usule uygun lisans sözleşmesi ile vakfa devredilmesi gerekir. Vakfın kurulması tek başına yeterli değildir.

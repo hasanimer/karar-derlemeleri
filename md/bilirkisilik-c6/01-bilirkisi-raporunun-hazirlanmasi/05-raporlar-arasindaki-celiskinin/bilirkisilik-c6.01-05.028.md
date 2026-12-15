@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050891300)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "....Mahkememizce taraf delilleri toplanmış dosya alanında uzman bilirkişiye tevdii edilmiştir. Bilirkişi 24/12/2019 tarihli bilirkişi raporda özetle; ...yangının sebebin verilen servis hizmetine dayalı olarak değerlendirilmesi gerektiği şeklinde görüş bildirmiştir.
 
 …
@@ -38,6 +40,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin is
 
 ## İstanbul BAM 53. HD 2024/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074179500)
+
 Mahkemece, iddia,savunma ve tüm dosya kapsamına göre, davacı ile davalı arasındaki sözleşme kapsamında işin tam ve eksiksiz olarak davalıya teslim edildiği, devreye alma işleminin hastanenin faaliyete geçtikten sonra gerçekleştirileceğinin kararlaştırılacağı, fakat davalı şirket tarafından hastanenin faaliyete geçtiği ve henüz sistemin devreye alınmadığına dair dava dışı şirkete iş yaptırılmadan önce davacı şirkete herhangi bir bildirimde bulunulmadığı, ayıplı veya eksik ifanın süresi içerisinde bildirilmesi gerektiğini, dava dışı şirket tarafından yapılan işlem esnasında davacı şirketin hali hazırda yüklü bir programının bulunup bulunmadığı hususunun tespit edilemediği, davalı tarafça davacıya çağrı yapılmaksızın akde aykırılık iddiası ile iş bedelinin ödenmemesinin haksız olduğu, davacının davasını ispatladığı gerekçesiyle 39.464,29 Euro alacağın temerrüt tarihi olan 20/01/2014 tarihinden itibaren 3095 sayılı kanunun 4/a maddesi uyarınca işleyecek faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.Davalı vekili istinafında, davacının işleri eksiksiz teslim etmediğini, hastanede kullanılan bilgisayarlar üzerinde sistemi devreye alarak hiç
 çalıştırmadığını, tespit raporunun mahkeme heyeti ile keşif yapılarak detaylı inceleme sonucu alındığını ancak mahkemece bu raporun dikkate alınmadığını, 20.12.2013 tarihli tutanağın gerçekleri yansıtmadığını, yetkili kişiler tarafından imzalanmadığını, garanti süresi kapsamında gerekli işlemlerin yapılıp çalışır vaziyette teslimin yapılmadığını, takas mahsuba yönelik mahkemece hüküm kurulmadığını, davacıya 8.07.2014'te ihtar çektiklerini ve haklarını saklı tuttuklarını, davacının sisteme şifre kurarak sistemin işveren tarafından çalıştırılmasını engellediğini, geçici kabul hususunun mahkemece incelenmediğini, bilirkişi raporunun eksik ve hatalı olduğunu, raporlar arasında çelişkinin giderilmediğini belirterek kararın kaldırılması ile davanın reddine karar verilmesini talep etmiştir.Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
 
@@ -50,11 +54,15 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## Kayseri BAM 3. HD 2024/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037283000)
+
 Raporlar arasında çelişki olduğu takdirde çelişkinin mahkemece Karayolları Genel Müdürlüğü Trafik kürsüsünden seçilecek heyetten ya da İTÜ trafik kürsüsünden seçilecek heyetten rapor aldırılmak suretiyle çelişkinin giderilmesi gerekir.Somut olayda, Kayseri 9.Asliye Ceza Mahkemesi'nin 2020/1322 E.sayılı dosyasında, hazırlık aşamasında kusur bilirkişisi ... 'dan alınmış olan 24/06/2020 tarihli kusur raporunda trafik kazasının meydana gelmesinde ... plaka sayılı otomobil sürücüsü davacının kusur ve ihlalinin olmadığı, ... plaka sayılı çekici sürücüsü davalı ... 'in tali kusurlu olduğu ve ... plaka sayılı çekici sürücüsü ... 'in asli kusurlu olduğunun rapor edilmiş olduğu; yine ceza dosyasında trafik kusur bilirkişisi ... 'dan alınmış olan 25/01/2021 tarihli kusur raporunda trafik kazasının meydana gelmesinde davacının kusursuz olduğu, davalı ... 'in asli kusurlu olduğu, davalı ... 'in davalı ... ile aynı düzeyde asli kusurlu olduğunun rapor edilmiş olduğu; yine ceza dosyasında İstanbul ATK'dan alınmış olan 23/06/2021 tarihli kusur raporunda trafik kazasının meydana gelmesinde davacının kusursuz olduğu, davalı ... 'in asli kusurlu, davalı ... 'in ise tali kusurlu olduğunun rapor
 edilmiş olduğu; eldeki dosyada kusur bilirkişisi ... 'dan alınmış olan 22/10/2021 tarihli raporda trafik kazasının meydana gelmesinde davacının herhangi bir kusurunun olmadığı, davalı ... 'in tali kusurlu, davalı ... 'in ise asli kusurlu olduğunun rapor edilmiş olduğu; ilk derece mahkemesince dosya içerisindeki kusur raporları arasındaki çelişkiyi gidermek üzere İTÜ trafik kürsüsünden seçilecek üç kişilik heyetten rapor alındığı, İTÜ trafik kürsüsünden seçilen üç kişilik heyetten alınmış olan ve hükme esas yapılan 05/04/2022 tarihli raporda trafik kazasının meydana gelmesinde davacının herhangi bir kusurunun olmadığı, davalı ... 'in %50 oranında kusurlu olduğu, davalı ... 'in %50 oranında kusurlu olduğunun rapor edilmiş ve çelişkinin giderilmiş olduğu, hükme esas alınan raporun dosya içerisindeki bilgi ve belgelerden, olayın oluş şekline uygun düştüğü tespit edilmiş olup, davalı vekilinin aksi yöndeki istinafının yerinde olmadığı görülmüştür.Trafik kazası neticesinde zarar meydana gelmesi halinde, zarar görene karşı, aracın sürücüsü kusur sorumluluğu gereğince, aracın işleteni kusursuz sorumluluk gereğince, ZMMS ve İhtiyari Mali Mesuliyet (İMMS) sigorta şirketi ise poliçeden
 kaynaklı sözleşme sorumluluğu gereğince müteselsilen sorumlu olacaktır.
 
 ## İstanbul BAM 9. HD 2024/695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027187500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -67,6 +75,8 @@ O halde mahkemece yapılması gereken ATK Trafik Kürsüsünden kusur raporları
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037469500)
 
 Davacılar vekili dava dilekçesinde;
 23.06.2017 tarihinde davalılardan sürücü ...'nın sevk ve idaresindeki araç ile seyir halinde olduğu sırada yaya kaldırımından karşıya geçmekte olan davacı ...'ya çarparak yaralanmasına sebebiyet verdiğini, davacı ...’nun ağır şekilde yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik; maluliyet için 2.000,00 TL, hastane masrafı için 1.000,00 TL, bakıcı gideri için 1.000,00 TL ve anne ...'nın işten çıkmak zorunda kalması sebebi mahrum kaldığı kazanç kaybı için 1.000,00 TL olmak üzere toplam 5.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek ticari faiz ile birlikte poliçe limiti ile sınırlı olmak üzere davalı sigorta şirketinden, poliçe limitlerini aşan kısım için davalı şahıstan yasal faizi ile müştereken ve müteselsilen tahsiline, davacı ... lehine 200.000,00 TL, davacı anne ... lehine 100.000,00 TL, davacı baba Hasan lehine 100.000,00 TL, davacı kız kardeş ... lehine 50.000,00 TL olmak üzere toplam 450.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini sürekli ve geçici iş göremezlik tazminatına ilişkin olarak
@@ -91,6 +101,8 @@ Dosya kapsamında yer alan kaza tespit tutanağında kazanın meydana gelmesinde
 Davacılar vekili ve davalı ... vekilinin istinaf başvurusunun ayrı ayrı KABULÜ ile; Ankara 14. Asliye Ticaret Mahkemesi tarafından verilen 27.10.2022 tarihli, 2019/514 Esas - 2022/684 Karar sayılı kararının, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2024/606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032644700)
 
 Davacı vekili; 02.08.2019 tarihinde davalı ...’a ait, davalı ...’ın idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı olan ... plakalı araç ile davacıya ait ... plakalı aracın çarpışması sonucunda meydana gelen trafik kazasında davacıya ait aracın hasar gördüğünü, kazanın meydana gelmesinde davalı araç sürücüsünün asli kusurlu olduğunu, davacıya ait araç hasarının KDV hariç 42.534,21 TL olarak tespit edildiğini, 295,00 TL kusur raporu ücreti ödendiğini, davalı sigorta şirketine başvuruya rağmen ödeme yapılmadığını, arabuluculuk aşamasında anlaşma sağlanamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL hasar tazminatı ve 295,00 TL ekspertiz ücreti olmak üzere toplam 1.295,00 TL’nin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemiş, yargılama sırasında talebini 16.403,25 TL’ye artırmıştır.
 
@@ -125,6 +137,8 @@ Dava konusu aracın önceki hasar kayıtları temin edildikten sonra yukarıdaki
 Antalya 3. Asliye Ticaret Mahkemesi'nin 19/04/2021 tarih,... Esas - ... Karar sayılı kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-6) bendi gereğince ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025930800)
 
 Dava ve birleşen davalar yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -165,6 +179,8 @@ Antalya 2. Asliye Ticaret Mahkemesi'nin ... Esas -.... Karar sayılı, 07/06/202
 
 ## Ankara BAM 26. HD 2024/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010972200)
+
 Davalı ... vekili, davacı tarafça eksik evrak ile başvuru yapıldığından davanın usulden reddine karar verilmesi gerektiğini, davalı ... şirketinin sorumluluğunun poliçe teminat limiti ve sigortalı araç sürücülerinin kusuru ile sınırlı olduğunu, uyuşmazlık konusu kazanın oluşumunda sigortalı araç sürücüsünün kusursuz olması nedeniyle davanın reddine karar verilmesini, aksi halde Adli Tıp Kurumu Trafik İhtisas Dairesi tarafından kusur tespitinin yapılmasını, trafik kazasının haksız fiil niteliğinde olup avans faizi isteminin reddini, soruşturma ve kovuşturma dosyasının celp edilerek uzlaşma sağlanıp sağlanmadığının tespiti gerektiğini belirterek davanın reddini savunmuştur.
 
 …
@@ -183,6 +199,8 @@ da şartlar nedeniyle yeterli olmadığı, kural ihlali tespit edilemediğinden 
 Bu durumda öncelikle kaza tespit tutanağı, Ankara Batı Cumhuriyet Başsavcılığının 2018.33500 sayılı soruşturma dosyası, ifade tutanakları, daha önce düzenlenmiş bilirkişi raporları incelenmek ve 11.10.2018 tarihinde 03.12.2002 doğumlu ...'ın ölümü ile sonuçlanan trafik kazasına ilişkin olarak kazanın meydana geliş şekli, kaza yerinin meskun mahal oluşu, yayanın yolda katettiği mesafe ve çarpma noktası, yayaya çarpan araçta meydana gelen hasarın yeri ve niteliği, çarpma noktası ile müteveffa yayanın düştüğü yer arasındaki mesafe gibi hususlar da değerlendirilerek yargılama sırasında alınan bilirkişi raporları arasındaki çelişkinin giderilmesi için Adli Tıp Kurumu Trafik İhtisas Dairesinden gerekçeli ve denetime elverişli rapor alınması, bu şekilde tahkikatın eksiksiz olarak tamamlanması ve varılacak sonuç çerçevesinde karar verilmesi için hükmün kaldırılmasına karar vermek gerekmiştir.
 
 ## Ankara BAM 26. HD 2024/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006572200)
 
 Davacı vekili, 06.08.2017 tarihinde dava dışı sürücünün idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın, davacının içinde yolcu olarak bulunduğu ... plakalı araca çarpması sonucunda meydana gelen kazada davacı ...'ın kalıcı şekilde iş göremez hale geldiğini, kazanın meydana gelmesinde sigortalı araç sürücüsünün tam ve asli kusurlu olduğunun kaza tespit tutanağında belirtildiğini, davalı sigorta şirketine tüm belgelerle yapılan başvurunun 22.08.2017 tarihinde tebliğ edildiğini, davalı tarafça heyet raporu almadan oran belirlemesi yapıldığını beyan ettiğini, başvurunun sonuçsuz kaldığının kabulü gerektiğini, taleplerinde tüm denkleştirme nedenlerinin dikkate alındığını ve davalının sigortalısının tam kusuruna dayanıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 3.500,00 TL iş göremezlik tazminatının 20.10.2017 tarihinden itibaren avans faizi ile birlikte davalıdan müştereken ve müteselsilen tahsiline karar verilmesini istemiş, yargılama sırasında 09.03.2021 tarihli dilekçesi ile talebini 163.736,08 TL'ye, 15.07.2021 tarihli dilekçe ile 191.039,67 TL'ye artırmıştır.
 

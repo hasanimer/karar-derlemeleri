@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/1516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183697400)
+
 Davalı ...
 
 …
@@ -41,6 +43,8 @@ Buna göre, mahkemenin davacı tarafa asıl borçlu hakkında varsa rehin açı�
 
 ## İstanbul BAM 14. HD 2025/1500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170423700)
+
 Davacı vekili, istinaf başvuru dilekçesinde özetle; mahkeme tarafından davalı borçlunun itirazının kaldırılması yönünde verilen kararın yerinde olduğunu, ancak mahkemenin temerrüt tarihi ve temerrüt faizi yönünden verdiği kararın yanılgılı bilirkişi raporuna dayandığını, temerrüt faizinin davalının temlik eden banka ile imzalamış olduğu sözleşme kapsamında belirlenen faiz oranlarına göre hesaplanması gerektiğini, bu kapsamda takibin kesinleştiğini, takipte kesinleşen faiz oranı üzerinden hesaplama yapılması gerekirken bilirkişinin aksi yöndeki görüşünün hükme esas alınmasının hukuken kabul edilebilir bir yanı bulunmadığını, TTK madde 8 doğrultusunda ticari işlerde faizin serbestçe belirlendiğini, buna rağmen raporda genel kredi sözleşmesinden kaynaklanan borcun faizinin Borçlar Kanunu 88 ve 120'nci maddelerine göre hesaplandığını, bu hesaplamanın hukuken kabul edilemeyeceğini, kredi sözleşmelerinde faiz oranlarının taraflarca akdi olarak belirlendiğini, sözleşmede akdi faiz oranının %150 olduğunu, bilirkişi raporunda hesap kat ihtarnamesinin davalı borçluya tebliğ edilemediğinden temerrütün oluşmadığının belirtilmesinin de hatalı olduğunu kat ihtarnamesi keşide edilmesi ve borcun
 süresinde ödenmemesi sebebiyle takip konusu alacakla ilgili temerrütün gerçekleştiğini, bu nedenlerle ilk derece mahkemesinin istinafa konu kararının usul ve yasaya aykırı olduğunu belirterek, kararın kaldırılmasına ve davanın kabulüne karar verilmesini istemiştir.
 
@@ -58,6 +62,8 @@ Davacı alacaklı takip talebinde TBK'nın 88 ve120.maddelerinde öngörülen fa
 HMK'nın 353/1.b.1. maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 45. HD 2025/1494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188224600)
 
 Davacı vekili dava dilekçesinde; davalı şirketten iflasın açıldığı tarih olan 18.04.2018 itibariyle alacaklı olduğu tutarın 36.706.347,86 TL olduğunu, alacağını fazlaya ilişkin her türlü hak ve alacakları ile talep ve kayıt hakkı saklı kalmak ve tahsilde tekerrür etmemek kaydıyla iflas masasına kaydedilmesi talebinde bulunduğu, bu taleplerinin İstanbul Anadolu 3. İflas Müdürlüğünce 13 sayı ile teslim alındığını, iflas İdaresinin 13.08.2018 tarihli yazısı İle müvekkil bankaya talep edilen alacağın 2018/11 numaralı iflas dosyasına 112 no ile kaydedilen alacak ile birlikte kefalet sözleşmesine dayandığı ve yargılama gerektirdiği gerekçesiyle reddine karar verildiğini,İstanbul Anadolu 2.
 
@@ -77,6 +83,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 2. Asliye 
 
 ## İstanbul BAM 16. HD 2025/1461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184765800)
+
 Davacı tarafça davalılar hakkında açılan davanın KABULÜ ile, davalı borçluların İstanbul 29. İcra Müdürlüğü'nün ... Esas sayılı takip dosyasına yaptıkları itirazın İPTALİNE, takibin takip talebindeki şartlarla kaldığı yerden DEVAMINA, 1/1-Davalı borçlular tarafından dava tarihinden sonra, 03/09/2024 tarihinde yapılan 3.000.000,00-TL, 11/10/2024 tarihinde yapılan 3.000.000,00-TL ve 30/10/2024 tarihinde yapılan 3.000.000,00-TL'lik ödemelerin, hükmün infazı aşamasında İcra Müdürlüğünce dikkate alınmasına, 2-2004 Sayılı İİK'nun 67/2. maddesi gereğince kabul edilen alacak miktarı üzerinden % 20 oranında belirlenen 4.449.760,08-TL icra inkâr tazminatının (davalı ...'nun 4.071.604,40-TL'den sorumlu olmak üzere) davalılardan müştereken ve müteselsilen alınarak davacı tarafa verilmesine..." karar verildiği görülmüştür.
 
 …
@@ -90,12 +98,16 @@ Davalı ... Mobilya-Dekor Sanayi ve Ticaret Limitet Şirketi vekilinin istinaf i
 
 ## İstanbul BAM 3. HD 2025/1382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147020800)
+
 Ceza Bedeli (Cayma Bedeli) : 46.653,29 \* 42.164,73 - 88.818,02 TL olmasına rağmen davacı şirket tarafından 88.000 TL asıl alacak üzerinden talepte bulunduğundan, tüm işlemler talebe bağlılık ilkesi gereği 88.000 TL asıl alacak üzerinden yapılacaktır.Davacı alacağının, talebe bağlılık ilkesi gereği 88.000,00 TL Asıl alacak, 1.012,60 TL işlemiş faiz olmak üzere, Toplam 89.012,60 TL olacağı" yönünde görüş bildirmiş, ek raporunda da aynı görüşlerini tekrarlamıştır.Yargıtay Hukuk Genel Kurulu'nun ve Özel dairenin kararlılık kazanmış içtihatlarına göre; abonelik sözleşmesinden kaynaklı ödemelerde gecikme olması halinde, 6183 sayılı Yasada belirtilen gecikme zammının istenebilmesi için, sözleşmede gecikme zammı uygulanacağına dair açık ve anlaşılır bir ifadeye yer verilmesi gerekir.
 Abonelik (elektrik, su, atık su ve doğalgaz) sözleşmesinde, 6183 sayılı Kanunda belirtilen gecikme zammı oranının uygulanacağına yönelik bir hüküm yoksa, normal tüketim bedeline 6183 sayılı Kanunda belirtilen gecikme zammı değil, abonenin sıfatına göre (mesken ise yasal faiz, ticarî ise ticarî faiz, diğer aboneler için yasal faiz) faiz uygulanacaktır.Buna göre, davalı şirket tarafından fatura bedellerinin ödenmediğinin sabit olduğu, davalı tarafça fatura bedelleri ödenerek hesaplamanın hatalı olduğu savıyla istirdatının talep edilmediği ve davalının bu şekilde sözleşme gereği düzenlenen faturaları ödemeyerek sözleşmesi nedeniyle davacı şirketin sözleşmeyi feshetmesinin sözleşme hükümlerine uygun olduğu, davalı taarfça açılan dava sonucunun bu haliyle sonuca etkili olmadığı,alacağın sözleşmeye dayalı olduğu, sözleşmeye dayalı talep edilen cezai şart bedelinin davalı tarafından belirli ve bilinebilir olduğu, icra inkar tazminatı koşullarının oluştuğu (Y. 3.
 
 HD 2023/3198 E-2024/1438 K ), davalının sözleşme gereği sorumluluğunun müteselsil sorumluluk olması nedeniyle asıl borçluyla birlikte kefile de doğrudan takip yapılabileceği (TBK 586/2) anlaşılmakla mahkemece yazılı şekilde karar verilmesi isabetlidir.Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirilmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacının ve davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## Ankara BAM 21. HD 2025/1381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191750100)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili ...'in 24.07.2016 tarihinden bu yana Sincan Ceza İnfaz Kurumunda tutuklu olduğunu, 7201 Sayılı Tebligat Kanunu'nun 19. Maddesi uyarınca müvekkile tebligat yapılması gerekirken; Yargıtay 12.
 
@@ -133,6 +145,8 @@ Gerçekten de kredi garanti fonu krediye müteselsil kefil sıfatıyla ifada bul
 
 ## İstanbul BAM 13. HD 2025/1345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170353700)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili banka ile davalılar arasında akdedilen genel nakdi ve gayri nakdi kredi sözleşmesine istinaden davalı tarafa kredi kullandırıldığını, davalı borçluların ödemekle yükümlü olduğu tutarları ödemeyerek sözleşme hükümlerine aykırı davrandığını,bu nedenle davalıların kredi hesaplarının kat edilerek Eyüp 8 Noterliğinin 21.04.2014 tarih ve ... yevmiyeli ihtarnamesinin davalılara tebliğ edildiğini, tebliğe rağmen borcun ödenmediğini, borçlular aleyhine İstanbul 8 İcra Müdürlüğünün ...
 
 …
@@ -151,6 +165,8 @@ Davalıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi ge
 
 ## İstanbul BAM 16. HD 2025/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182365600)
+
 Mevzuat ve ilgili sözleşme maddeleri gereği, kiralanan taşınmaz hakkında kiralama süresi içinde doğmuş bulunan ve malik sıfatı nedeniyle şirket adına tahakkuk ettirilen ve ödenmek zorunda kalınan 151.109,30 TL tutarındaki muhtelif vergi ve katkı payının 3 gün içerisinde ödenmesinin ihtar edilmiş olduğu, Söz konusu ihtarnamenin tebliğ şerhinden; kiracı şirkete 03.12.2021 tarihinde ve müteselsil kefillere 04.12.2021 tarihinde tebliğ edilmiş olduğu, Esenyurt Belediyesi Mali Hizmetler Müdürlüğü’ nün 22.09.2021 tarihli Ödeme Emri ile davacı şirket adına kayıtlı taşınmazlara ait borç dökümünde belirtilen vergi tutarlarına istinaden, Davacı şirket tarafından ... ada 22 parsel de bulunan taşınmazlar için Esenyurt Belediye Başkanlığı hesabına 15.10.2021 tarihinde 151.109,30 TL ödeme yapılmış olduğu, Taşınmazlara ait sözleşme dönemini kapsayan vergi borçlarına istinaden davalı şirket tarafından toplam 47.205,66 TL tutarında, davacı şirket tarafından toplam 151.109,30 TL tutarında Esenyurt Belediye Başkanlığı’ na ödeme yapılmış Olduğu, Esenyurt Belediye Başkanlığı’ nın 06.02.2023 tarihli yazısı ekinde gönderilen 02.02.2023 tarihli Tahsilat Bilgileri dökümü incelenmiş olup, Davacı şirket
 tarafından 15.10.2021 tarihinde Esenyurt Belediye Başkanlığı’ nın banka hesabına yapılan ve raporun 7.maddesinde detayları gösterilen ödemelerin; tahsilat tarihi, makbuz numarası, vergi tutarı, gecikme zammı olmak üzere her birinin kayıtlı olduğu tespit edilmiştir. Atatürk Mahallesi Sanayi İdari/Atölye ... Blok...adresindeki taşınmaz için 2014-2020 yılları Emlak Vergisinin, Atatürk Mahallesi Sanayi A Blok ... adresindeki taşınmaz için 2019/1-2 ve 2020/1 dönemi Çevre Temizlik Vergisinin, Atatürk Mahallesi Sanayi Atölye...Normal adresindeki taşınmaz için 2020/1-2 dönemi Emlak Vergisinin, Atatürk Mahallesi Sanayi ... Atölye adresindeki taşınmaz için 2019/1-2 ve 2020/1 dönemi Çevre Temizlik Vergisinin davacı şirket tarafından ödenmiş olduğu anlaşılmaktadır. Davalı şirket tarafından yapılan ve raporun 6.maddesinde detayları gösterilen ödemelerin; tahsilat tarihi, makbuz numarası, vergi tutarı, gecikme zammı olmak üzere her birinin kayıtlı olduğu tespit edilmiştir.
 
@@ -165,6 +181,8 @@ tarihli Tahsilat Bilgileri dökümü incelenmiş olup, davacı şirket tarafınd
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalılar vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156647000)
 
 Davacı vekili dava dilekçesinde özetle; davacı banka ile dava dışı ... Ayakkabıcılık San. Tic.
 
@@ -187,6 +205,8 @@ Somut olayda; davacı bankanın ... Şubesi ile dava dışı ... Ayakkabıcılı
 elverişli, dosya kapsamına ve kredi genel sözleşmesi hükümlerine uygun olduğu, bilirkişi tarafından yapılan hesaplamada ve esas alınan temerrüt tarihlerinde ve faiz oranında her hangi bir hukuka aykırılık bulunmadığı, davalı ... ...'ın sadece kefaleti bulunan 11/05/2016 tarihli sözleşmeye dayalı kullandırılan KGF destekli krediden sorumlu olduğu, ayrıca 18/02/2019 tarihli taahhütnamenin tecdit(yenileme) niteliğinde olmadığı, aksine her bir kredinin yeniden vadelendirilmesinden ibaret olduğu, nitekim borçlu tarafından işbu vadelendirmeye de uyulmadığı, ilk derece mahkemesince bilirkişi raporu esas alınıp davanın kısmen kabulüne karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, ayrıca alacağın likit olduğu ve icra inkar tazminatına hükmedilmesinde de bir isabetsizlik bulunmadığı, taraf vekillerinin aksi yöndeki istinaf taleplerinin yerinde olmadığı anlaşılmakla taraf vekillerinin istinaf taleplerinin ayrı ayrı esastan reddine dair aşağıdaki şekilde karar verilmiştir.
 
 ## Tekirdağ BAM 4. HD 2025/1314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187039900)
 
 Mahkemece, "İhtiyati haciz talebinin reddine" karar verilmiştir.
 

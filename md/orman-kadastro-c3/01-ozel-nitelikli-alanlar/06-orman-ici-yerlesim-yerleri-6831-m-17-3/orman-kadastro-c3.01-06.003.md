@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/2939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117328200)
+
 Davacı vekili; üzerinden enerji nakil hattı geçirilen ormanlık alanlar için 6831 sayılı Orman Kanunu'nun(6831 sayılı Kanun) 17 nci maddesi gereğince 49 yıl müddetle izin ve irtifak hakkı alındığını, bedellerinin de 18.04.2014 tarihli ve 28976 sayılı Resmi Gazete'de yayımlanan Orman Kanunu'nun 17 ve 18 inci maddelerinin uygulama Yönetmeliği kapsamında ormanlık alanlara isabet eden tesisin proje maliyet bedeli üzerinden hesaplanan arazi izin bedeli, orman ağaçlandırma ve erzyon kontrolü geliri, orman köylülerini kalkındırma geliri ve ağaçlandırma bedelinin davalının ilgili hesaplarına ödenerek müvekkili lehine ormandan enerji nakil hattı geçirilmesi ve tesisine ilişkin gerekli izin irtifak haklarının temin edildiğini, davaya konu 154 kv (Malkara-Gelibolu)Brş.N-şadıllı RES TM Enerji Nakil Hattının orman sayılan alana isabet eden 33.650,94 m² lik kısmı için davalı ile aralarındaki bahse konu Yönetmelik kapsamında oluşturulan kesin izin taahhüt senedinde ve Yönetmelikte ödenecek bedellerin yukarıda yazılı bedeller olduğunu bunların sadece arazi izin bedelinin izin süresince her yıl ödendiğini, diğer ödemelerin ise bir defaya mahsus olmak üzere iznin başında alındığını, buna rağmen
 davalı tarafından Kanunda, Yönetmelikte ve senette yer almayan ilave ağaçlandırma bedeli adı altında fahiş bir alacak kalemi oluşturularak talep ettiğini, ilave ağaçlandırma bedelinin; rüzgar enerji santrali, biokütle enerji santrali, termik enerji santrali yapımı için üretim tesisine ilişkin izinlere konu edildiğini, oysa müvekkilinin üretim değil iletim faaliyeti ve tesisi yaptığını, iletim tesisinin üretim tesisinin mütemim cüzü olmadığını, davalı idareye itiraz edildiyse de kabul edilmediğini, lisansının iptal edilme riski nedeniyle itirazi kayıt ile talep edilen bedelin ödendiğini ileri sürerek; ana para ve KDV olmak üzere toplam 769.471,92 TL ilave ağaçlandırma bedelinin 15.10.2014 tarihinden itibaren işleyecek 6183 sayılı kanun kapsamında kamu alacaklarına uygulanan en yüksek faiz ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -36,6 +38,8 @@ Temyiz olunan kararın, hüküm fıkrasının (2) (3) ,(4) ve (5) numaralı bent
 
 ## Yargıtay 8. HD 2024/2413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045819700)
+
 SAYISI : 2017/308 E., 2021/410 K.
 
 …
@@ -44,6 +48,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/2401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065378700)
+
 SAYISI : 2016/20 E., 2017/36 K.
 
 …
@@ -51,6 +57,8 @@ SAYISI : 2016/20 E., 2017/36 K.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/2298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045571900)
 
 Davalı Hazine vekili cevap dilekçesinde; davacının dava konusu taşınmazda malik olmadığını, dolayısıyla malik olmayan davacının taşınmazın tapu kaydına 6831 sayılı Kanun'un 2/B maddesi uyarınca şerh konulmasını talep etme hak ve yetkisinin olmadığını, davanın aktif husumet yokluğundan reddedilmesi gerektiğini, Maliye Bakanlığı, Antalya Büyükşehir Başkanlığı ve ...
 
@@ -66,6 +74,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/2291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045554200)
+
 SAYISI : 2017/311 E., 2018/204 K.
 
 …
@@ -74,6 +84,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/1942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053397800)
+
 SAYISI : 2017/32 E., 2021/120 K.
 
 …
@@ -81,6 +93,8 @@ SAYISI : 2017/32 E., 2021/120 K.
 SONUÇ: Yukarıda açıklanan sebeplerle; temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/1649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018313600)
 
 İlk Derece Mahkemesi kararının, davalı ... vekili, davalı ... vekili ve davalı Hazine vekili tarafından temyiz edilmesi üzerine Dairemizin 27.10.2022 tarihli ve 2021/8902 Esas, 2022/8550 Karar ... ilamıyla, İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
 
@@ -96,6 +110,8 @@ Davacı ... vekilinin karar düzeltme talebinin, 6100 ... HMK'nin Geçici 3 ünc
 
 ## Yargıtay 8. HD 2024/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018070600)
+
 İlk Derece Mahkemesince; "Kadastro Kanunu hükümlerine göre belirlenen dereler yollar ve çayların tabii sahibinin Hazine olup, bu yerlerin orman olduğu açıkça iddia ve ispat edilmedikçe Orman İdaresi adına tescilinin mümkün olmadığını, dere yol ve çayların ölçülmeyerek sadece kadastro paftasında gösterilmesinin mümkün olduğu, davacının talebinin hukuken ve fiilen uygun olmadığı gerekçesiyle davanın reddine" dair karar verilmiş; hüküm, davacı Hazine vekili tarafından eksik inceleme neticesinde verilen kararın bozulması talebiyle temyiz edilmiştir.
 
 …
@@ -105,6 +121,8 @@ Orman Kanunu'nun 17/3 üncü maddesinde; "Savunma, ulaşım, enerji, haberleşme
 SONUÇ: Yukarıda açıklanan sebeplerle; temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/1214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018332800)
 
 İlk Derece Mahkemesince, bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -122,6 +140,8 @@ Davalı Hazine vekili ve davalı ... vekilinin temyiz itirazlarının kabulü il
 
 ## Yargıtay 8. HD 2024/652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018139800)
+
 Davacı vekili dava dilekçesinde özetle; davacı ...'ın ... ili Konyaaltı ilçesi Demircilik Mahallesinde bulunan zilyet ve kullanımındaki taşınmazın, 2010 yılında 5831 ... Tapu Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun (5831 ... Kanun) ile 3402 ...
 
 …
@@ -138,6 +158,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle; davacı vekilinin temyiz itirazları y
 
 ## Yargıtay 5. HD 2023/10441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999461000)
+
 SAYISI : 2021/227 Esas, 2022/958 Karar (Birleştirilen 2017/360 Esas …
 
 …
@@ -146,9 +168,13 @@ Davacılar vekillerinin temyiz itirazlarının kısmen kabulü ile temyiz olunan
 
 ## Yargıtay 4. HD 2023/8893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939722500)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 ... maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, 6831 sayılı Orman Kanunu, Orman Kanunu'nun 17/3 ve 18 ... maddelerinin Uygulama Yönetmeliği kapsamında alınan ağaçlandırma bedelinden ayrı olarak davalı İdare tarafından 16.07.2013 tarih ve 880 sayılı genelgeye istinaden alınan ilave ağaçlandırma bedelinin istirdadı istemine ilişkin olup davacı şirket tarafından açılan ve aynı nitelikte olan dava dosyasının da iş bölümü nedeniyle Yargıtay 3. Hukuk Dairesi'ne gönderildiği ve dairenin 2023/1698 esasında kayıtlı olduğu anlaşılmıştır.
 
 ## Yargıtay 5. HD 2023/8787 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975306800)
 
 SAYISI : 2016/424 Esas, 2017/338 Karar …
 
@@ -158,6 +184,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 5. HD 2023/7040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937551500)
+
 SAYISI : 2017/321 Esas, 2020/296 Karar …
 
 …
@@ -165,6 +193,8 @@ SAYISI : 2017/321 Esas, 2020/296 Karar …
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/6732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989850300)
 
 SAYISI : 2011/38 E., 2017/324 K.
 
@@ -174,6 +204,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 1. HD 2023/6624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006846800)
+
 SAYISI : 2017/397 E., 2018/402 K.
 
 …
@@ -181,6 +213,8 @@ SAYISI : 2017/397 E., 2018/402 K.
 Açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2023/6511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012328500)
 
 Asliye Hukuk Mahkemesi'nin 03.11.2017 tarihli ve 2014/522 Esas, 2017/347 Karar ... kararıyla davanın reddine karar vermiş olup, İlk Derece Mahkemesi hükmüne karşı istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 13.
 
@@ -190,6 +224,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, Bölge Adliye Mahkemesi kararının B
 
 ## Yargıtay 8. HD 2023/6510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012326200)
+
 Asliye Hukuk Mahkemesi 03.11.2017 tarihli ve 2014/490 Esas, 2017/354 Karar ... kararıyla davanın reddine karar verilmiş olup, İlk Derece Mahkemesi hükmüne karşı istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 13.
 
 …
@@ -198,6 +234,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, Bölge Adliye Mahkemesi kararının B
 
 ## Yargıtay 8. HD 2023/6509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012321700)
+
 Asliye Hukuk Mahkemesinin 03.11.2017 tarihli ve 2014/482 Esas, 2017/343 Karar ... kararıyla davanın reddine karar verilmiş olup, Mahkeme hükmüne karşı istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 13.
 
 …
@@ -205,6 +243,8 @@ Asliye Hukuk Mahkemesinin 03.11.2017 tarihli ve 2014/482 Esas, 2017/343 Karar ..
 SONUÇ : Yukarıda açıklanan nedenlerle, temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/6210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006606300)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -218,6 +258,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 
 ## Yargıtay 8. HD 2023/6180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992285900)
+
 SAYISI : 2017/30 E., 2018/1 K.
 
 …
@@ -226,6 +268,8 @@ SONUÇ: Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecat
 
 ## Yargıtay 7. HD 2023/6043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987771600)
+
 SAYISI : 2017/30 E., 2022/35 K.
 
 …
@@ -233,6 +277,8 @@ SAYISI : 2017/30 E., 2022/35 K.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 1. HD 2023/6016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984612900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -250,6 +296,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün, 6100 sayı
 
 ## Yargıtay 8. HD 2023/5756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970279500)
+
 SAYISI : 2017/307 E., 2019/98 K.
 
 …
@@ -257,6 +305,8 @@ SAYISI : 2017/307 E., 2019/98 K.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000207200)
 
 SAYISI : 2017/333 E., 2018/444 K.
 
@@ -266,6 +316,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996944600)
+
 SAYISI : 2017/337 E., 2018/493 K.
 
 …
@@ -273,6 +325,8 @@ SAYISI : 2017/337 E., 2018/493 K.
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 ... Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/5709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929390200)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 369 uncu maddesinin birinci fıkrası ile 371 inci maddeleri, , kaza tarihinde yürürlükte bulunan mevzuat hükümleri gözetilerek; tazminatın belirlenmesi noktasında 6098 sayılı Türk Borçlar Kanunun 417/3, 49,50,51,52,53, 55 ve 56 ncı maddeleri, olayın iş kazası olarak kabulü ile bağlanacak gelir noktasında 5510 sayılı Kanunun 13, 16, 17, 20 ve 21 inci maddeleri, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, anne ve babanın destek tazminatının belirlenmesi noktasında 22.06.2018 tarih 2016/5 E - 2018/6 sayılı Yargıtay İçtihadı Birleştirme Kararı ve faiz noktasında 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun 1 inci maddesi.
 
@@ -282,6 +336,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 
 ## Yargıtay 8. HD 2023/5656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011390200)
+
 SAYISI : 2017/328 E., 2019/85 K.
 
 …
@@ -289,6 +345,8 @@ SAYISI : 2017/328 E., 2019/85 K.
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 ... Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/4632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993539300)
 
 SAYISI : 2017/303 E., 2017/412 K.
 
@@ -298,6 +356,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 8. HD 2023/4495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992302300)
+
 SAYISI : 2016/446 E., 2017/32 K.
 
 …
@@ -305,6 +365,8 @@ SAYISI : 2016/446 E., 2017/32 K.
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2023/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951943700)
 
 SAYISI : 2017/392 E., 2019/91 K.
 
@@ -314,6 +376,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/4148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938461000)
+
 SAYISI : 2017/341 E., 2018/129 K.
 
 …
@@ -322,6 +386,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/4128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937101400)
+
 SAYISI : 2017/3 E., 2018/68 K.
 
 …
@@ -329,6 +395,8 @@ SAYISI : 2017/3 E., 2018/68 K.
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 5. HD 2023/4088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897908300)
 
 Davacı vekili dava dilekçesinde; dava konusu ... ili, ... ilçesi, ... köyü, 102 ada 86/A, 87/Ave 30/A parsel sayılı taşınmazların tapusunun Orman Genel Müdürlüğü tarafından açılan dava sonucunda iptal edilerek orman vasfı ile Hazine adına tesciline karar verildiğini, mahkeme kararının 28.11.2017 tarihinde kesinleştiğini, uğramış olduğu zararın mahkeme kararının kesinleştiği tarihten itibaren işleyecek yasal faizi ile birlikte davalı Hazineden tahsiline karar verilmesini talep etmiştir.
 
@@ -342,6 +410,8 @@ Asliye Hukuk Mahkemesinin 2015/153 Esas, 2017/329 Karar sayılı kararıyla 102 
 
 ## Yargıtay 8. HD 2023/4079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938350400)
+
 Davacı ... İdaresi vekili dava dilekçesinde; ... ili, ... ilçesi, ... Köyü, Göçbeyli Özel Ormanı içinde bulunan dava konusu taşınmazların 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 17 ve 52 inci maddelerine aykırı olarak ifraz edilerek Türkiye Elektrik Kurumu'na pilon yeri olarak satışının yapıldığını, aynı zamanda taşınmazlar üzerinde izin alınmaksızın irtifak hakkı tesis edildiğini, Göçbeyli Özel Ormanı'nı oluşturan parsellerin ayrı ayrı özel orman olarak parçalanmasının hukuka aykırı olduğunu ileri sürerek, ... ili, ... ilçesi, ...
 
 …
@@ -354,6 +424,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/3919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982245600)
+
 SAYISI : 2017/39 E., 2018/119 K.
 
 …
@@ -361,6 +433,8 @@ SAYISI : 2017/39 E., 2018/119 K.
 İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 ... Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/3717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982269400)
 
 Davacı vekili dava dilekçesinde; tapu, vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak Dümrekhüseyinpaşa Köyünde bulunan dava dilekçesinde sınırlarını belirttiği taşınmazların orman sayılmayan yerlerden olduğu halde orman kadastro komisyonunca önce PX ve PVIII poligon numaralarıyla Hazine adına orman sınırları dışına çıkarıldığını, daha sonra Orman İdaresinin itirazı üzerine PX nolu poligonun tamamen, PVIII nolu poligonun ise kısmen iptal edilerek orman sınırları içine alındıklarını belirterek taşınmazların orman sınırları dışına çıkarılıp müvekkili adına tapuya tescili, bu isteğin kabul edilmemesi halinde ise çekişmeli taşınmazların bilim ve fen bakımından orman niteliğini kaybettiğinden Hazine adına tescil edilip beyanlar hanesine müvekkilinin zilyetliğinde bulunduğuna yönelik şerh yazılmasını istemiştir.
 
@@ -374,6 +448,8 @@ Hukuk Dairesinin 26.04.2017 tarihli ve 2015/15949 Esas, 2017/3654 Karar ... kara
 
 ## Yargıtay 3. HD 2023/3478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984563200)
+
 SAYISI : 2015/196 E., 2017/381 K.
 
 …
@@ -381,6 +457,8 @@ SAYISI : 2015/196 E., 2017/381 K.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/3429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981374000)
 
 SAYISI : 2017/37 E., 2018/525 K.
 
@@ -390,6 +468,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 8. HD 2023/3371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928379800)
+
 SAYISI : 2014/41 E., 2017/33 K.
 
 …
@@ -397,6 +477,8 @@ SAYISI : 2014/41 E., 2017/33 K.
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2023/3367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981098800)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davacının davasının kabulü ile dava konusu ... ili Merkez ilçe Keltepe Devlet Ormanında 4 nolu Orman Kadastro Komisyonunca, Türkiye Taş Kömürü Genel Müdürlüğü adına izni devam eden 15.855 m2 alanda yapılan 2/B uygulamasının, 99 no.lu Orman Kadastro Komisyonunca 61.749 m2 alanda ... ili Kilimli beldesi Karadon Devlet Ormanında yapılan 2/B uygulamasının kanun ve yönetmeliğe aykırı olup mükerrer olduğu anlaşıldığından izni devam etmekle birlikte Siteler ve Keltepe XI Ormanlarında yapılan 2/B çalışmalarının yok hükmünde sayılmasına karar verilmiştir.
 
@@ -410,6 +492,8 @@ Yukarıda (V.C.3.3) no.lu bentte açıklanan nedenlerle davalılar vekilinin tem
 
 ## Yargıtay 8. HD 2023/3365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981202700)
+
 SAYISI : 2017/314 E., 2018/212 K.
 
 …
@@ -417,6 +501,8 @@ SAYISI : 2017/314 E., 2018/212 K.
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/3361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928373700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davadan vazgeçilmiş sayılmasına karar verilmiştir.
 
@@ -434,6 +520,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2023/3137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981749200)
+
 SAYISI : 2011/153 E., 2017/327 K.
 
 …
@@ -442,6 +530,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 
 ## Yargıtay 8. HD 2023/3019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980954300)
+
 İlk Derece Mahkemesi'nin 30.05.2017 tarihli ve 2014/331 Esas, 2017/369 Karar ... kararı ile davanın kısmen kabul kısmen reddine karar verilmiştir.
 
 …
@@ -449,6 +539,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2023/2868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897722100)
 
 Davacı vekili dava dilekçesinde özetle; Kırklareli ili, ... ilçesi, ... köyü 102 ada 14 parsel sayılı taşınmazın bir kısmının kadastro tespiti sırasında orman arazisi olarak Hazine adına tescil edildiğini, bu durumun mülkiyet hakkını ihlal ettiğini belirterek müvekkilinin uğradığı zararın tazminini talep etmiştir.
 
@@ -466,6 +558,8 @@ Taraf vekillerinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliy
 
 ## Yargıtay 1. HD 2023/2576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929479400)
+
 İlk Derece Mahkemesince yeniden yapılan yargılama sonunda, davanın kabulüne karar verilmiştir.
 
 …
@@ -482,6 +576,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/2561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980133700)
+
 SAYISI : 2017/319 E., 2018/280 K.
 
 …
@@ -490,6 +586,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 8. HD 2023/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980017100)
+
 SAYISI : 2017/37 E., 2018/326 K.
 
 …
@@ -497,6 +595,8 @@ SAYISI : 2017/37 E., 2018/326 K.
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1976 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901094800)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın usulden reddine karar verilmiştir.
 
@@ -514,6 +614,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929826500)
+
 SAYISI : 2017/302 E., 2018/183 K.
 
 …
@@ -521,6 +623,8 @@ SAYISI : 2017/302 E., 2018/183 K.
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/1753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929821900)
 
 SAYISI : 2017/301 E., 2018/192 K.
 
@@ -530,6 +634,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/1752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929818600)
+
 SAYISI : 2017/303 E., 2018/218 K.
 
 …
@@ -538,6 +644,8 @@ SAYISI : 2017/303 E., 2018/218 K.
 
 ## Yargıtay 8. HD 2023/1751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929815600)
+
 SAYISI : 2017/300 E., 2018/182 K.
 
 …
@@ -545,6 +653,8 @@ SAYISI : 2017/300 E., 2018/182 K.
 İlk Derece Mahkemesi kararının dava konusu 107 ada 5 parsel sayılı taşınmazın bilirkişi raporuna ekli krokide C harfi ile gösterilen bölümü yönünden BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/1736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936912600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -562,6 +672,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930628200)
+
 SAYISI : 2017/32 E., 2018/25 K.
 
 …
@@ -569,6 +681,8 @@ SAYISI : 2017/32 E., 2018/25 K.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930443500)
 
 Davacı vekili asıl dava dilekçesinde; ... ili, .... ilçesi, ... Mahallesi 231 ada 1 parsel sayılı, 227 ada 1 parsel sayılı taşınmazların kesinleşmiş orman sınırları içinde kaldığından mülkiyet hakkının sınırlandığı gerekçesi ile taşınmazların tapu kaydının iptalini ve fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...
 
@@ -581,6 +695,8 @@ Birleştirilen 2017/36 Esas sayılı dosyada, davacı ... Genel Müdürlüğü v
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930416500)
 
 SAYISI : 2017/369 E., 2019/437 K.
 

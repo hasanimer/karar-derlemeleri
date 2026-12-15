@@ -25,6 +25,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2023/6176 E., 2025/7878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191913400)
+
 DAVALI ...
 
 …
@@ -36,6 +38,8 @@ Genel görevli mahkeme olan sulh ceza hakimliklerinde görülen itiraz başvurul
 Bu itibarla, idari para cezalarına itiraz başvurusunun yargı mercilerince reddi halinde kendisini vekil ile temsil ettiren kurum lehine vekalet ücretine hükmedilmemesi yönünden eksik düzenleme bulunduğundan 21/09/2023 tarih ve 32316 sayılı Resmi Gazete'de yayımlanan Avukatlık Asgari Ücret Tarifesi'nin 14. maddesinin 5. fıkrasının iptaline karar verilmesi gerektiği görüşüyle çoğunluk kararına katılmıyoruz.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2862 E., 2025/2247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190451800)
 
 Davalı idare tarafından, Danıştay Onuncu Dairesince verilen kararın davanın görev yönünden reddine ilişkin kısmının usul ve hukuka uygun bulunduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bu kısmının bozulmasını gerektirecek nitelikte olmadığı belirtilerek davacının temyiz isteminin reddi gerektiği savunulmaktadır.
 
@@ -49,6 +53,8 @@ Dosyanın incelenmesinden, Sosyal Güvenlik Kurumu Başkanlığı Kayseri Sosyal
 
 ## Danıştay 2. D. 2022/1609 E., 2022/3384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845679900)
+
 İlk Derece Mahkemesi Kararının Özeti : … İdare Mahkemesinin temyize konu kararıyla; Danıştay İkinci Dairesinin 22/12/2021 günlü, E:2021/4923, K:2021/5171 sayılı bozma kararına uyularak;
 "uyuşmazlığın; dava konusu işyerinin, Odunpazarı Belediye Zabıta Yönetmeliğinin 3/15. maddesine aykırı fiillerinin saptandığından bahisle 1608 sayılı Kanun'un 1. maddesi uyarınca davacı şirkete 143,00-TL idari para cezası verilmesine ve işyerinin 3 gün ticaret ve sanattan men edilmesine ilişkin Belediye Encümeni kararından kaynaklanmakta olduğu, bu haliyle encümen kararının, 5326 sayılı Kanun'un 16. maddesinde belirtilen idari yaptırım niteliğinde bir işlem olduğu, 1608 sayılı Kanun'da ise, idari yaptırımlara karşı itiraz konusunda görevli Mahkemenin gösterilmediği, Kabahatler Kanunu'nun 5560 sayılı Kanunla değişik 3. maddesinde belirtildiği üzere idari yaptırım kararlarına karşı kanun yoluna ilişkin hükümlerin, diğer kanunlarda aksine bir hüküm bulunmaması halinde uygulanacağının açıkça belirtilmiş olması karşısında, uyuşmazlığın 5326 sayılı Kabahatler Kanunu'nun 3. ve 27/1. maddeleri gereği adli yargı bünyesinde bulunan Sulh Ceza Hâkimliğince çözümlenmesi gerektiği" gerekçesiyle, davanın görev yönünden reddine karar verilmiştir.
 
@@ -61,6 +67,8 @@ DÜŞÜNCESİ : Temyiz isteminin "davalı idare lehine yargılama giderleri ile 
 DAVACININ TEMYİZ İSTEMİNİN KISMEN KABULÜ ile anılan Mahkeme kararının vekalet ücretine yönelik hüküm fıkrasının yukarıda belirtildiği şekilde DÜZELTİLEREK ONANMASINA oyçokluğuyla …
 
 ## Danıştay 13. D. 2016/4639 E., 2022/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800294100)
 
 Davalı idarelerden EÜAŞ (mülga TETAŞ) tarafından, ilk açılan davada süresi içinde savunma verdikleri, vekâlet ücretine hükmedilebilmesi için sadece savunma dilekçesi verilmesinin gerekmediği, davanın takibi sırasında yapmış olduğu iş ve işlemlerin bir bütün hâlinde değerlendirilerek vekâlet ücretine hükmedilmesini gerektirdiği ileri sürülmektedir.
 
@@ -79,6 +87,8 @@ Davacı şirket tarafından tek dilekçeyle; Hasanlar HES, ... HES ve Tohma-Medi
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki .... İdare Mahkemesi'nin ...tarih ve E:..., K:...sayılı temyize konu kararının hüküm fıkrasına "Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen ...-TL vekâlet ücretinin davacıdan alınarak davalı idarelerden Enerji ve Tabii Kaynaklar Bakanlığı'na verilmesine" ibaresi eklenmek suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 15. D. 2015/5122 E., 2015/7566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146452500)
 
 Davacı tarafından, anılan İdare Mahkemesi kararının esasının ve vekalet ücretine ilişkin kısmının hukuka aykırı olduğu ileri sürülerek, temyizen incelenerek bozulması istenilmektedir.
 
@@ -114,6 +124,8 @@ Bu durumda Mahkemece, davaya Tüketici Mahkemesince değil Asliye Hukuk Mahkemes
 
 ## Yargıtay 4. HD 2025/2474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132862000)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) "yargılama giderlerinin kapsamı" başlıklı 323/1-ğ maddesi uyarınca vekille takip edilen davalarda kanun gereğince takdir olunacak vekâlet ücreti yargılama giderlerindendir. Yine HMK'nın 326/1-2 maddesinde kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verileceği, davada iki taraftan her biri kısmen haklı çıkarsa, mahkemenin, yargılama giderlerini tarafların haklılık oranına göre paylaştıracağı, 330. maddesinde vekil ile takip edilen davalarda mahkemece, kanuna göre takdir olunacak vekâlet ücretinin, taraf lehine hükmedileceği, 332/1. maddesinde ise yargılama giderlerine, mahkemece resen hükmedileceği düzenlenmiştir. 1136 sayılı Avukatlık Kanunu'nun 169. maddesine göre yargı mercilerince karşı tarafa yükletilecek avukatlık ücreti, avukatlık ücret tarifesinde yazılı miktardan az ve üç katından fazla olamaz, aynı Kanunun 168/son maddesine göre avukatlık ücretinin takdirinde, hukukî yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarife esas alınır.
 
 Usul kurallarımız vekil ile temsil olunan davalarda kural olarak aleyhine karar verilen tarafın karşı tarafa diğer yargılama giderlerinin yanı sıra, formal olarak belirlenmiş tarifeye göre belirli bir vekalet ücreti ödemesine hükmedilmesini gerektirmektedir. Karşı tarafa vekalet ücreti masrafı yükletilmesine ilişkin genel kural olan HMK'nın 326. maddesinde “Kaybeden öder.” yaklaşımı benimsenmiştir. HMK'da genel kuraldan ayrılan düzenlemeler içeren bazı kurallar da vardır.
@@ -123,6 +135,8 @@ Usul kurallarımız vekil ile temsil olunan davalarda kural olarak aleyhine kara
 Uyuşmazlığın giderilmesi istenen bölge adliye mahkemesi kararlarının verildiği tarihte yürürlükte bulunan 2024 Avukatlık Asgari Ücret Tarifesinde manevi tazminata ilişkin vekalet ücreti 10. maddede şu şekilde düzenlenmiştir: "10- (1) Manevi tazminat davalarında avukatlık ücreti, hüküm altına alınan miktar üzerinden bu Tarifenin üçüncü kısmına göre belirlenir.
 
 ## Yargıtay 11. HD 2023/6507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981177200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin .... ilinde "..." ticari unvanı ile otomobil ve benzeri araçların servis bakım ve tamir işlerini yaptığını, davalı firmanın ise " ... Organization" isimli markayı franhise olarak pazarladığını, müvekkili ile davalı şirketin temsilcileri arasında ön anlaşma sonrasında14.01.2014 tarihli franchise sözleşmesinin imzalandığını, söz konusu sözleşmelere göre müvekkilinin 5 yıl boyunca Denizli ili sınırları içinde ....
 
@@ -140,6 +154,8 @@ Dairemizin 01.06.2016 tarihli ve 2016/6038 E., 2016/6035 K. sayılı ilamı ile 
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 2. HD 2023/1897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923941500)
 
 Davacı kadın dava dilekçesinde; davalı eşinin durmak bilmeyen şikayetleri nedeniyle sürekli adliyelerde, savcılıklarda, kolluklarda ömrünü geçirdiğini, sağlığının bozulduğunu, kendine saygısını ve güvenini kaybettiğini, davalı eşinin kendisine "B. E. gibi ameliyatlısın, deliksizsin, bu yüzden hiç beraber olamadık, kurusun, kısırsın, erkeklerle menfaat karşılığı olan birisin, akrep Nalan'a benziyorsun, kart kokana kirli köpek, kokana eşeği, Psikiyatrist M.
 
@@ -163,6 +179,8 @@ Yukarıda (1) numaralı paragrafta belirtildiği üzere davacı vekilinin tüm, 
 
 ## Yargıtay 3. HD 2022/8021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843174000)
+
 Davacı, avukat olduğunu, davalılar ile avukatlık sözleşmesi imzalayarak davalılara vekaleten dava açıp yürüttüğünü, davanın lehlerine sonuçlanması üzerine vekalet ücreti ödememek için haksız olarak kendisini azlettiklerini, vekalet ücretinin ödenmediğini ileri sürerek, fazlası saklı kalmak üzere 30.000,00-TL vekalet ücreti alacağının faiziyle birlikte davalılardan tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -176,6 +194,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair karar d
 
 ## Yargıtay 11. HD 2022/5010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792807100)
+
 Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinin 3. fıkrasının 3 numaralı bendi uyarınca görevsizlik, yetkisizlik, hakimin reddi, dava veya karşılık davanın açılmamış sayılması, davaların birleştirilmesi ve merci belirtilmesi kararlarının onanması veya bozulması kararlarına karşı karar düzeltme isteminde bulunulamayacağından davacı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
 
 …
@@ -183,6 +203,8 @@ Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinin 3. fı
 Davacı vekilinin, karar düzeltme dilekçesinin bu durumda maddi hatanın düzeltilmesi talebi olarak kabulü ile onama kararının kaldırılarak yerel mahkeme kararının bozulmasına karar verilmesi gerekirken …
 
 ## Yargıtay 11. HD 2022/3407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790287800)
 
 Mahkemece, talep hapis hakkına ilişkin olmakla birlikte, yediemin ücret alacağı, taraflar arasındaki ticari bir işten kaynaklanmadığından, bu husustaki merciinin ceza soruşturması aşamasında Cumhuriyet Savcılığı veya dava açılmışsa ceza mahkemesi olduğunu gerekçesiyle talebin reddine karar verilmiş, karar talep eden vekili tarafından istinaf edilmiştir.
 
@@ -194,6 +216,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle Bölge Adliye Mahkeme
 
 ## Yargıtay 8. HD 2022/646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738334100)
+
 …
 
 ... Yönetmeliği'nin Avukatlık Ücreti (Hukuki Destek) Yardımı alt başlıklı 28. maddesinin c bendinde "...ceza davalarında, Türkiye Barolar Birliği tarafından yayınlanan Avukatlık Asgari Ücret Tarifesindeki, görevli mahkeme için öngörülen tutarın ... Mütevelli Heyeti tarafından her yıl belirlenen kat sayı ile çarpımı sonucu tespit edilen üst sınır dahilinde, avukatlık hizmet sözleşmesinde belirlenen tutar kadar ödenir. Ceza soruşturması aşamasında yapılacak ödemelerde, asgari ücret tarifesinde soruşturma için belirlenen miktar esas alınır. Ceza kovuşturmasına geçilmesi halinde soruşturma aşamasında yapılan yardım toplam yardım miktarından mahsup edilir..." hükmü düzenlenmiştir.
@@ -204,6 +228,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 5. HD 2020/9625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659183800)
+
 Dava, vekalet ücreti alacağının tahsili istemine ilişkindir.
 
 …
@@ -211,6 +237,8 @@ Dava, vekalet ücreti alacağının tahsili istemine ilişkindir.
 Dosya kapsamında ... 6. Asliye Hukuk Mahkemesi 01/03/2016 tarih ve 2016/131 E - 2016/99 K sayılı karar ile görevsizlik kararı verilmiş ve kanun yoluna başvurmaksızın kesinleşen bu karara karşı, ... 1. Tüketici Mahkemesi 29/12/2016 gün ve 2016/700 E - 2016/2317 K sayılı kararıylada görevsizlik kararı verilmesi üzerine oluşan olumsuz görev uyuşmazlığı, ... Bölge Adliye Mahkemesi 3. Hukuk Dairesince 28/02/2017 gün ve 2017/224 E - 2017/202 K sayılı kararı ile yargı yerinin belirlenmesine karar verilmiştir. HMK'nun "Kanun Yolları" başlıklı sekizinci kısmının birinci bölümünde "istinaf” kanun yolu düzenlenmiştir. Ancak yargı yerinin belirlenmesine ilişkin inceleme 341. maddesinin (1) numaralı fıkrasında yer almamaktadır. Bu nedenle ... 6.Asliye Hukuk Mahkemesinin 2017/120 Esas-2018/363 karar sayılı kararı aleyhine davalılar vekili tarafından istinaf başvurusunda bulunulduğu anlaşılmaktadır. Bu durumda uyuşmazlığın ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 13. HD 2020/3243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582623400)
 
 Davacı, serbest avukatlık yaptığını, davalı tarafından Bingöl 2. Noterliği’nin 23/02/2004 tarih ve 304 yevmiye nolu vekaletnamesi ile yetkilendirildiğini, vekaletnameye istinaden 02/10/2007 tarihinde Bingöl Asliye Hukuk Mahkemesi 2007/814 Esas sayılı dosya ile kat karşılığı inşaat sözleşmesinden kaynaklanan tapu iptali ve tescili davası açıldığını, davanın kabul edildiğini ancak Yargıtay incelemesi sonucunda eksikliklerin tespit edilmesiyle bozulduğunu, Bingöl Asliye Hukuk Mahkemesi’nde yeniden esasa kaydedildiğini, davanın yeniden kabul edildiğini ancak Yargıtay incelemesiyle eksikliklerin tamamen giderilmemesi ile yeniden bozulduğunu, davalının bu aşamada Bingöl 1.
 
@@ -232,6 +260,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan hükmün BOZULM
 
 ## Yargıtay 13. HD 2020/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570974600)
+
 Davacı, avukat olan davalının bir dönem tarafı olduğu dosyalarda vekaleten işlemler yaptığını, davalıyı haklı olarak azlettiğini, haklı azil nedeniyle davalının vekalet ücreti alacağı hakkı olmadığını, avukatlık ücretinin fazlasıyla ödendiğini ileri sürerek, davalıya borçlu olmadığının tespitine ve davalı tarafından hile ve desise ile alınan 2.051.300,00 TL'nin tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -241,6 +271,8 @@ Davalı, davanın reddini dilemiştir.
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-a-3 maddesi uyarınca ilk derece mahkemelerince verilen görevsizlik kararları hakkında istinaf incelemesi sonucunda verilen Bölge Adliye Mahkemesi kararları kesin olduğundan davalı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 14. HD 2019/7145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565399700)
 
 Mahkemece, asıl davada tapu iptal ve tescil talebinin reddine, alacak talebinin kabulü ile 28.570,00 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan alınarak davacılara verilmesine; birleştirilen davada, dava konusu 1085 ada 9 parsel sayılı taşınmaza müdahalenin önlenmesine, 28.750,00 TL ödeninceye kadar hapis hakkı tanınmasına karar verilmiştir.
 
@@ -253,6 +285,8 @@ Mirasçılar tarafından açılan davalarda tüm ortakların birlikte dava açma
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2019/2433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503813100)
 
 Dava, vekâlet ilişkisinin kötüye kullanılması iddiasına dayalı tazminat istemine ilişkindir.
 

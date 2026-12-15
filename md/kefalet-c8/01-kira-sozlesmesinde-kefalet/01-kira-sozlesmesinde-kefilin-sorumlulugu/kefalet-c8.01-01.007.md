@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2024/1738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042154400)
+
 HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , menfi tesbit talebine ilişkindir. Dosyadaki bilgi ve belgelere göre ; dava konusu işyeri aboneliğinin davacı adına kayıtlı bulunduğu ,ekli kira sözleşmesinde davacının kefil olarak isim ve imzanın yer aldığı görülmektedir. Davacı sözkonusu belgelerdeki imzaların kendisine ait olmadığını ve borçlu olmadığını ileri sürerek bu davayı açmıştır. 6100 sayılı HMK'nun 211. maddesinde “(1) Bir belgenin sahteliğinin iddia edilmesi durumunda, bu hususta karşı tarafın açıklamaları da dikkate alınarak, aşağıdaki sıra ile inceleme yapılarak öncelikle karar verilir: a) Hâkim, yazı veya imzayı inkâr eden tarafı isticvap ettikten sonra bir kanaat edinememişse, huzurda bu kişiye yazı yazdırıp imza attırmak suretiyle elde ettiği belge ve diğer delilleri değerlendirir. Hâkim, sahtelik konusunda başka bir incelemeye gerek duymadan karar verebilecek durumda ise gerekçesini açıkça belirtmek suretiyle, senedin sahteliği hakkında bir karar verir.
 İsticvap için mahkemeye davet edilen taraf, belirtilen günde hazır bulunmadığı takdirde, inkâr etmiş olduğu belgedeki yazı veya imzayı ikrar etmiş sayılır; bu husus kendisine çıkartılacak davetiyede ayrıca ihtar edilir. b) (a) bendi hükmüne göre yaptığı incelemeye rağmen, hâkimde sahtelik konusunda kesin bir kanaat oluşmamışsa, bilirkişi incelemesine karar verir. Bilirkişi incelemesinden önce, mevcutsa, o tarafa ait olan karşılaştırma yapmaya elverişli imzalar, ilgili yerlerden getirtilir. Bilirkişi, bu yazı ve imzalarla, o mahkemede elde edilen yazı ve imzaları esas alarak inceleme yapar. Bilirkişi, inceleme için gerekli görürse, kendi huzurunda tarafın yeniden yazı yazması veya imza atmasını mahkemeden talep edebilir.” hükmüne yer verilmiştir. İmza incelemesine esas alınacak karşılaştırma belgelerinin, abonelik sözleşmesi tarihinden önce atmış olduğu imzaları içermesi gereklidir. Görevsiz mahkeme tarafından 06/11/1993 tarihli abone sözleşmesindeki imzanın davacıya ait olup olmadığına yönelik olarak Marmara Üniversitesi Grafik bölümünden alınan bilirkişi raporunda sonuç olarak"...
 
@@ -30,6 +32,8 @@ HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı
 görevsiz mahkemece aldırılan imza incelemesi raporu esas alınarak karar verilmiştir. Her ne kadar imza incelemesine esas alınacak karşılaştırma belgelerinin, abonelik sözleşmesi tarihinden önce atmış olduğu imzaları içermesi gerekli ise de , mahkemece davacının evlenmesi sırasında evlenme müracaat belgelerinde ,evlenme kütüğünde atılmış imza asıllarının olup olmadığı ilgili nüfus müdürlüğündan sorulup araştırılarak, temin edildiği takdirde sözkonusu belgeler dosyaya eklenmek suretiyle ve belge temin edilemediği takdirde mevcut dosya kapsamına göre 1993 yılından önce atılmış imzaları içeren belge teminindeki fiili imkansızlık olduğu anlaşılmakla ,bu durumda itiraz sebebyile bu durum bildirilmek suretiyle mevcut belgelere göre Adli Tıp Kurumu ilgili İhtisas Kurulu/Dairesinden rapor alınması, imzanın davacıya ait olup olmadığının belirlenmesi gereklidir. Diğer yandan ; dava menfi tesbite ilişkin olmakla,bu durumda imzanın davacıya ait olduğu tesbit edildiği takdirde ise ,uzman bilirkişi vasıtası ile borç miktarının hesaplanması gereklidir. Bu sebeplerle , Davacının istinaf başvurusunun kabulü ile, kararın, HMK 353/1-a-6 maddesi uyarınca kaldırılmasına karar verilmesi geremmiştir.
 
 ## İstanbul BAM 44. HD 2024/1628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074865500)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın REDDİNE," karar verilmiştir.
 
@@ -47,6 +51,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 13. HD 2024/1579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072659200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 24/07/2024 (Ara Karar Tarihi) ve 2024/418 Esas (Derdest Dava Dosyası) sayılı kararında;"...Tüm dosya kapsamında yapılan değerlendirmede somut olayda, henüz dilekçeler teatisinin tamamlanmadığı, uyuşmazlığın yargılamayı gerektirdiği, uyuşmazlığın esasının çözecek mahiyette ihtiyati haciz kararı verilemeyeceği, bu aşamada yaklaşık ispat koşulları da oluşmadığından davacı vekilinin dava dilekçesindeki ihtiyati haciz talebinin reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur."gerekçesi ile, '' Davacının ihtiyati haciz talebinin REDDİNE,' karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -63,6 +69,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 61
 
 ## İstanbul BAM 44. HD 2024/979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040041800)
+
 Pafta: ..., Parsel: ... de kayıtlı taşınmazın ... arsa paylı 6 numaralı bağımsız bölümü üzerine 24/03/2006 tarihinde, ... yevmiye numarası ile ... ve .../ ... arasında imzalanmış ve/veya imzalanacak olan finansal kiralama sözleşmesi ekleri ve iş bu sözleşme ile ilgili daha sonra düzenlenecek bilcümle ek ve tadil sözleşmelerinin hükümleri, .../...'in doğmuş ve/veya doğacak bütün borç ve taahhütlerinden 105.000,00 Euro tutarındaki kısmını ... lehine 1. dereceden akdi faizli, fekki ... tarafından bildirilinceye kadar süresiz olarak ipotek tesis edildiği, 4.maddede ... alacağı tamamen tahsil edilinceye kadar taşınmazın ... lehine rehinli kalmaya devam edeceği, borç kısmen ödendiğinde ... muvafakati alınmaksızın mevcut ipoteğin çözülmeyeceği, İPOTEK RESMİ SENET 10. MADDESİNDE; "iş bu resmi senet ile borcu için ... A.Ş. ile imzalamış yada imzalayacak olduğu finansal kiralama sözleşmesinden doğacak borçları için işbu resmi senetteki ipotek bedeli kadar ayrıca müşterek müteselsil kefil olduğunu ve işbu borçtan şahsen sorumlu olduğunu kabul ettiği " tespit edilmiştir. Buna göre davacı ...'ın şahsen de sorumlu olduğunun kabul edilmesi gerekmektedir.
 Finansal kiralama şirketinin toplam 398.733,22-TL alacağının bulunduğu, ... İpotek Resmi Senet 10. Maddesine göre şahsin sorumluluğu da bulunması nedeniyle asıl borçlu davalı ... Nak. Tic Ltd Şti - ... ile müştereken ve müteselsilen sorumluluğunun bulunduğu, davacının İst. ... İcra Müd. ... Esas sayılı dosyasından dolayı davalıya borçlu bulunmadığının tespitine yönelik verilen kararda, şahsi sorumluluğun bulunması nedeniyle, Birleşen İstanbul 16. ATM 2014/1341 E. Sayılı dosyası açısından davanın kısmen kabulüne, tahsilde tekerrür olmamak kaydıyla, müteselsilen ve müştereken 233.604,00 TL'nin davalı ... Nak. Tic.-... ve ...'dan tahsili ile davacıya ödenmesine karar verilmesi gerektiği, Mahkemece alınan raporda her ne kadar ipotekli taşınmazın satışından elde edilen bedelin borçtan düşülerek, ... yönünden ayrı hesaplama yapılmış ise de, ipotekli taşınmazın satış bedelinin alacaklıya ödenmediği, alacaklının bu bedelin kendisine ödenmesi talebinin İcra Mahkemesi tarafından reddedildiği, ayrıca ...'ın İpotek Resmi Senet 10.
 
@@ -71,6 +79,8 @@ Finansal kiralama şirketinin toplam 398.733,22-TL alacağının bulunduğu, ...
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı-birleşen davada davacı ... A.Ş. vekili istinaf talebinin KISMEN KABULÜ ile,2- İstanbul 5. Asliye Ticaret Mahkemesi'nin 26/04/2022 tarih, 2021/428 E., 2022/309 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince birleşen dosya yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023333100)
 
 Mahkemece; "Davacı tarafça açılan davanın REDDİNE, " şeklinde karar verilmiştir.
 
@@ -90,6 +100,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı ... A.ş. vekili
 
 ## İstanbul BAM 44. HD 2024/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013991000)
+
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava İİK.'nın 67. maddesine dayalı ilamsız icra takibine vaki itirazın iptali istemine ilişkindir. İstanbul ... İcra Müdürlüğünün ... takip sayılı dosyasında davacı tarafından davalılar aleyhine 13/04/2018 tarihinde 24.376.00 TL Asıl Alacak, 17.70.00 TL Sözleşmesel faiz olmak üzere toplam 41.546,00 TL tahsili amacıyla ilamsız takip başlatıldığı , finansal kiralama sözleşmelerine konu araçların vergi, araç muayene ücreti, trafik para cezası gibi masraflarının ve bu masraflara işletilen faizlerin tahsilinin talep edildiği, borçluların süresindeki itirazı üzerine takibin durdurulduğu davanın 1 yıllık hak düşürücü süre içerisinde açıldığı anlaşılmıştır. İstanbul Beyoğlu ... Noterliğinin 18/07/2008 tarih ... yevmiyeli, ve İstanbul ... Noterliğinin 07/12/2007 tarih ... yevmiyeli Düzenleme şeklinde iki ayrı Finansal Kiralama Sözleşmesinde, kiralayanın davacı, kiracının ....Ltd.Şti. olduğu, davalılar ... , ... ile dava dışı ... Ltd.Şti.'nin müşterek borçlu müteselsil kefil oldukları görülmektedir.
 İstanbul Beyoğlu ... Noterliğinin 16/02/2018 tarih ve ... yevmiye sayılı ihtarnamesinde ; davacı tarafından kiracı ve kefiller aleyhine keşide edilerek, 07.12.2007 tarih 701102 Numaralı sözleşmesinden kaynaklanan ödenmeyen kira, temerrüt faizi masraf bedellerinin ödenmesinin ihtar edildiği , tebliğ edilemediği, Beyoğlu ....NoterIiğinin 16.02.2018 tarih ... yevmiye numarasıyla kiracı ve kefiller aleyhine keşide edilen ihtarnamede ise; 18.07.2008 tarih ... nolu Finansal Kiralama Sözleşmesinden kaynaklana 1.367.00 TL masraf, 1.508.22 TL temerrüt faizinin ödenmesinin ihtar edildiği, muhataplara tebliğ edilemediği görülmektedir.
 
@@ -104,6 +116,8 @@ Sözleşmenin 88/b maddesi sözleşme tarihinde yürürlükte bulunan 1086 sayı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf isteminin ayrı ayrı KABULÜ ile;2-İstanbul 10. Asliye Ticaret Mahkemesi'nin 08/03/2021 tarih, 2018/1022 E. 2021/174 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2023/2118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983956900)
 
 Mahkemece verilen ilk karar ile Yerel mahkemece, iddia, savunma, davacılar ile ... A.Ş arasında yapılan sözleşmeler, factoring sözleşmesi ve benimsenen bilirkişi kurulu raporu değerlendirilerek, davalılardan ...
 
@@ -122,6 +136,8 @@ A.Ş'ye kendisini bağlayıcı nitelikte şehir içi yolcu taşımasına ilişki
 
 ## İstanbul BAM 44. HD 2023/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981967000)
+
 Noterliği'nin 05/07/2007 tarih ... yevmiye numaralı finansal kiralama sözleşmesinin alacak davalı ve dava dışı ... arasında akdedilmiş olduğu, davacının sözleşmeyi müteselsil kefil sıfatı ile imzaladığı, kiralama sözleşmesinin 7.1 maddesinde; borçlu ve kefillerin sözleşmenin düzenlenmesi sırasında belirttikleri adreslerin geçerli tebligat adresi olarak kabul edileceği ve bu adreslere yapılan tebligatın geçerli olacağının düzenlendiği, ayrıca anılan kiralama sözleşmesinin kefillerin sorumluluğuna ilişkin 46. Maddesinde; kefilin kiracının borcunun muacceliyet tarihinin kendisinin de muacceliyet tarihi olduğunu, kiracının temerrüde düştüğü tarihin kendisi için de temerrüt tarihi olduğunu ve temerrüt için kendisine ayrı bir ihtar veya ihbarname gönderilmesine gerek bulunmadığını kabul ve taahhüt ettiği, 54. maddesinde ise; kiralama şirketinin alacağının temin ve tahsili için kefillere ayrıca ihtarname gönderilmesine gerek olmadığının düzenlendiği görülmektedir.
 12/11/2018 tarihli ve 30/09/2019 tarihli bilirkişi kök ve ek raporunda özetle " dava tarihi olan 30.06.2016 itibariyle; davalının, müteselsil kefil sıfatıyla davacı dahil olmak üzere borçlulardan 144.380,00TL anapara ve 68.705,54TL işlemiş faiz olmak üzere toplam 213.085,54TL alacaklı olduğu, Davalı tarafa yapılan ödemelerin tutan, kim tarafından yapıldığı ve hangi tarihte hangi açıklama ile yapıldığının tespit edilebilmesi kapsamında yapılan yerinde incelemede davalı firma uhdesinde gerekli bilgilerin mevcut olmadığı, davalı taraf ile dava dışı ... arasında düzenlenen 21/10/2014 tarihli protokolün rapor yazım tarihi itibariyle dosya kapsamında yer almadığı..." bildirilmiştir. Dosya kapsamına göre, davalı ve dava dışı ... arasında finansal kiralama sözleşmesi akdedildiği, davacı ...'in anılan sözleşmeyi müteselsil kefil sıfatı ile imzaladığı,818 sayılı BK.
 
@@ -133,6 +149,8 @@ Noterliği'nin 05/07/2007 tarih ... yevmiye numaralı finansal kiralama sözleş
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 3. Asliye Ticaret Mahkemesi'nin 05/12/2019 tarih ve 2016/711 E., 2019/1115 K. sayılı kararına karşı taraf vekilleri tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/1469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970489700)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; "davalı kefilin fiil ehliyetinin tam olduğu, asıl borçtan 818 sayılı BK'nun 490.maddesi uyarıanca sorumlu olduğu gerekçesiyle, davanın kısmen kabulüne, İstanbul .... İcra Müdürlüğünün ..
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2024/155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001774500)
+
 Mahkemece; davacı tarafından inkar edilmeyen 30/06/2017 ve 11/09/2017 tarihlerinde yapılan fesih protokollerinde taraflar arasında akdedilen sözleşmenin karşılıklı olarak feshedildiğinin hüküm altına alındığı, TBK 147/6 maddesinde yüklenicinin yükümlülüklerini ağır kusuruyla hiç ya da gereği gibi ifa etmemesi dışında, eser sözleşmesinden doğan alacakların 5 yıllık zaman aşımının uygulanacağı düzenlemesine yer verildiği, 08/02/2023 dava tarihi itibariyle 5 yıllık zaman aşımı süresinin dolduğu ve zaman aşımının davalı tarafından (cevap verme süresinin uzatılması dilekçesinde de belirttiği gibi) cevap dilekçesi ile ileri sürüldüğü gerekçesiyle, davanın zaman aşımı nedeniyle usulden reddine karar verilmiştir.
 
 Davacı vekili istinaf başvurusunda; mahkemece dava dosyasında gerekli inceleme ve araştırma yapılmaksızın ön inceleme duruşmasında davanın zaman aşımından reddedildiğini, kararın usul ve yasaya aykırı olduğunu, gerek dava dilekçesinde gerekse cevaplarında belirtilen hususlar ve sunulan delillerin dikkatlice incelenmediğini ve değerlendirilmediğini, toplanması talep edilen delillerin toplanmaksızın ve eksiklikler giderilmeksizin karar verildiğini, hiç incelenmeyen eksik hususların kısaca; davalı tarafından yapılan ödemelere dair müvekkil firmanın hesabının bulunduğu...Şubesi'ne müzekkere yazılması gerekirken yazılmadığını ve davalının ticari defterlerinin incelenmediğini, yine dosyadaki hakediş evraklarının, faturaların ve ödemelerin üzerinden bir bilirkişi incelemesi yapılmadığını, davalı tarafından sunulan fesih protokolünün aslının dosyaya kazandırılmadığını, davanın zaman aşımı nedeniyle reddine ilişkin kararın gerekçesinin fesih protokolü olduğunu ancak davaya bakmakla görevli mahkemece belge aslılarının dosyaya kazandırılmaksızın daha ön inceleme aşamasında delilleri toplamadan karar tesis edilmesinin açıkça hukuka aykırı olduğunu, davalı tarafından zaman aşımı def'i ileri
@@ -36,6 +38,8 @@ açılacak olan davalarda zaman aşımının sözleşmenin sona ermesinden itiba
 Aynı Kanunun "zamanaşımının kesilmesi" başlıklı 154.maddesinde borçlu borcu ikrar etmişse, özellikle faiz ödemiş veya kısmen ifada bulunmuşsa ya da rehin vermiş veya kefil göstermişse, alacaklı, dava veya def’i yoluyla mahkemeye veya hakeme başvurmuşsa, icra takibinde bulunmuşsa ya da iflas masasına başvurmuşsa zaman aşımını süresinin kesileceği düzenlenmiş olup, davacı cevaba cevap dilekçesinde taraflar arasındaki 11.09.2017 tarihli fesih protokolünde "Fesih Tarihi itibariyle Yüklenicinin kesin hakediş hesabı çıkarılacak, kesin hakediş çerçevesinde doğacak alacakları Aralık 2017 yılı içerisinde ödenecektir" hükmünün düzenlendiğini ancak davalının fesih protokolü gereğince kesin hakedişi düzenlemediğini ve belirtilen tarihte ödeme yapmadığını, müvekkili tarafından fesih tarihinden sonra da davalıya faturaların gönderildiğini ve davalının ticari defterlerine işleyerek 2020 yılının 8.ayına kadar davacı müvekkiline kısmi ödemeler yaptığını belirterek , zamanaşımını kesen sebeplerin bulunduğunu ileri sürmüş, mahkemece bu husus üzerinde durulmadan ve gerekçeli kararda bu konuda bir değerlendirme yapılmadan karar verildiği anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2024/68 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991884300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından icra takibine konu edilen alacağın müvekkilinin yetkilisi olduğu şirketin imzaladığı genel kredi sözleşmesinden kaynaklandığını, borçlu şirketin konkordatosunun tasdiki kararı üzerine borcun ödendiğini bildirerek davanın reddini istemiştir.
 
@@ -64,9 +68,13 @@ Mahkemece bankacı bilirkişiden alınan 18.11.2021 tarihli raporun genel kredi 
 
 ## Sakarya BAM 7. HD 2023/1524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943168600)
+
 Bu belirlemelere göre; davacının konkordato talep etmesinin gerekçesi, ortağı olduğu şirketin borçlarına kefil olması olup, asıl borcun şirkete ait olduğu, şirketin komiser tarafından belirlenen borçları karşısında davacının taşınmazları ile ortaklık gelirinin bu borçları ödemesinin mümkün olmadığı, davacının konkordato projesinin uygulanabilmesinin tek koşulunun kefili olduğu şirketin beklenen kârlılığı yakalaması ve borç ödemede temerrüte düşmemesi olduğu, bu koşulun dışında davacının sunduğu konkordato projesi kaynaklarının borçları karşılamadığı anlaşılmakla, konkordato projesinin uygulanma olanağı olmadığı sonucuna varılmakla, davacı vekilinin istinaf isteminin reddi gerekmiştir.
 
 ## İstanbul BAM 45. HD 2023/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896724600)
 
 İLK DERECE MAHKEMESİ KARARI Dava, 2004 sayılı İİK'nun 285 vd. maddesine dayalı konkordato talebine ilişkindir.
 
@@ -109,6 +117,8 @@ Tüm dosya kapsamına göre, somut olayda kredinin asıl borçlusu dava dışı 
 
 ## İstanbul BAM 45. HD 2023/558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893400000)
+
 İİK'nin 23. maddesinde ifade edildiği gibi rehin: ipotek ve taşınır rehni tabirlerine giren bütün taşınır ve taşınmaz rehinlerini, ipotek: ipoteklere, ipotekli borç senetlerinin, irat senetlerini, eski hukuk hükümlerine göre tespit edilmiş taşınmaz rehin lerinin, taşınmaz mülkiyetinin, bazı taşınmazlar üzerindeki hususi imtiyazları ve taşınmaz eklenti üzerine rehin muamelelerini ifade eder. (bkz Mahmut Coşkun , Konkordato ve İflas Hukuku, s: 135) Alacaklı banka alacağını Kredi Garanti Fonu kefaleti ile kullandırdığı belirtilmekle mahkemece banka alacağının tamamının imtiyazlı olarak değerlendirilip değerlendirilmeyeceği hususunun da tartışılması gerekmektedir. 6098 sayılı TBK m 581. maddede kefalet sözleşmesi düzenlenmiştir.
 Maddede, kefalet Sözleşmesi, kefilin alacaklıya karşı, borçlunun borcunu ifa etmemesinin sonuçlarından kişisel olarak sorumlu olmayı üstlendiği sözleşme olarak tanımlanmıştır. 585. maddede adi kefalet düzenlenmiş, adi kefalette alacaklının borçluya başvurmadıkça kefili takip edemeyeceği ancak, istinai haller arasında, borçlu aleyhine yapılan takibin sonucunda kesin aciz belgesi alınması, borçlu aleyhine Türkiye’de takibin imkansız hale gelmesi veya önemli ölçüde güçleşmesi, borçlunun iflasına karar verilmesi ve borçluya konkordato mehli verilmiş olması sayılmıştır. Aynı yasanın 586. maddesinde ise iş bu yargılamada değerlendirilmesi gereken müteselsilen kefalete yer verilmiştir.
 TBK 586/1. fıkrada “Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir.Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçlüğü içinde olması gerekir “, 2.fıkrada, alacağın teslime bağlı taşınır rehni veya alacak rehni ile güvence altına alınmışsa, rehnin paraya çevrilmesinden önce kefile başvurulamayacağı, ancak alacağın rehnin paraya çevrilmesi yoluyla karşılanamayacağının önceden hakim tarafından belirlenmesi veya borçlunun İflas etmesi ya da konkordato mehli verilmesi halinde rehnin paraya çevrilmesinden önce de kefile başvurulabileceği belirtilmiştir.
@@ -125,6 +135,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Alacaklılardan ... v
 
 ## Kayseri BAM 6. HD 2023/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880213000)
+
 Davalı vekili cevap dilekçesinde özetle;müvekkili bankanın ... Şubesi nezdinde, ... lehine genel kredi sözleşmelerine ticari hesap ve business ticari kart hesabı, borçlu cari hesabı, doğrudan borçlandırma hesabı açıldığını ve krediler kullandırıldığını, davacı ...
 
 …
@@ -138,6 +150,8 @@ Geçici mühlet tarihinden itibaren kefil olan davacı bakımından mühlet sür
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 07/11/2022 tarih ve 2019/895 E - 2022/870 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacının istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913339800)
 
 Davalı tarafından süresinde cevap verilmediği anlaşılmıştır.
 

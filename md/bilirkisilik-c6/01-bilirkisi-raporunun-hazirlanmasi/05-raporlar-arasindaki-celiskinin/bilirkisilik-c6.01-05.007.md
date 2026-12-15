@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/10124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704382100)
+
 Davacı; davalıların üretici/ithalatçı ve satıcısı oldukları 2012 model ... marka traktörü davalı ... Ambalaj Optik Otomotiv Tarım Makineleri Ltd. Şti.’den satın aldığını, traktörde teslim aldıktan kısa süre sonra arızalar oluşmaya başladığını, traktörün garanti süresi içerisinde 30-35 kere servise götürüldüğünü ve çok sayıda parçayla birlikte 4 defa şarj dinamosu ve 3 defa aküsü değiştirilmesine karşın arızaların tekrarladığını, bir yıl içerisinde aynı arızanın iki defadan fazla meydana gelmesinin yanı sıra farklı arızaların da altı defadan fazla meydana geldiğini, traktörden gerektiği şekilde yararlanamadığını ileri sürerek, dava konusu traktörün ayıplı olması nedeniyle iade edilerek, satış bedeli olarak ödenen 49.000 TL’nin teslim tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalılar; davanın reddini dilemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair karar düzel
 
 ## Yargıtay 4. HD 2021/10059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760810500)
+
 Davacı vekili, 14/03/2018 tarihinde davalının trafik sigortacısı olduğu araç ile müvekkilinin sevk ve idaresindeki bisikletin karıştığı trafik kazası neticesinde yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.100,00 TL ... göremezlik tazminatının temerrüt tarihinden itibaren faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, talebini 40.736,69 TL’ye yükseltmiştir.
 
 Davalı vekili, başvurunun reddini savunmuştur.
@@ -56,6 +60,8 @@ SONUÇ: Yukarıdaki (1) ve (2) nolu bentlerde açıklanan nedenlerle davalı vek
 
 ## Yargıtay 4. HD 2021/8377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799175500)
+
 Davacı vekili; 20/12/2017 tarihinde davalıya trafik sigortalı aracın müvekkili olan yayaya çarpması sonucu meydana gelen trafik kazası sonucu %19 oranında maluliyeti oluştuğunu, iyileşme süresinin 6 aya kadar uzadığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla 15.500,00 TL tazminat ve 354,00 TL rapor ücretinin davalıdan tahsilini talep etmiş, 01/03/2019 tarihli dilekçesiyle talebini toplam 103.450,50 TL'ye yükseltmiştir.
 
 Davalı vekili; davacının sunduğu maluliyet raporunda ilgili yönetmeliğe göre hesaplama hatası bulunduğunu, kusur raporu alınmasını talep ettiklerini, geçici iş göremezlik talebinin teminat kapsamında olmadığını belirterek, başvurunun reddi gerektiğini savunmuştur.
@@ -69,6 +75,8 @@ Taraf vekillerinin hakem kararına itirazı üzerine İtiraz Hakem Heyetince; da
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte gösterilen nedenlerle davacı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/6831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897231500)
 
 Davacı vekili, davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp 91.469,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
 
@@ -88,6 +96,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 3. HD 2021/6505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694504000)
+
 Davacı; 16/07/2013 tarihinde ... Köyünde 59/60 numaralı orman bölmesinde elektrik direğinden kıvılcım çıkması nedeni ile yangın başladığını, yangının bir uçak, iki helikopter, on bir arazöz, iki dozer ve yer ekibi ile söndürüldüğünü, davalının sorumlu olduğunu ileri sürerek; şimdilik, 120.730.07-TL'nin olay tarihinden yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı; meydana gelen yangında sorumluluğunun olmadığını, davacı kurumun yangının çıkmasında ve gerekse yayılmasında ve söndürülmesinde kusur ve ihmalinin bulunduğunu belirterek davanın reddini dilemiştir.
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 12. CD 2021/5119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670536500)
+
 Somut olayda, trafik bilirkişisi...tarafından tanzim edilen 21/10/2019 tarihli rapora göre, kazanın oluşumunda ...in asli, ...'ın ise tali kusurlu olduklarının belirtilmesini müteakip, aynı bilirkişi tarafından 01/11/2019 tarihinde düzenlenen ek bilirkişi raporunda, kaza anından itibaren olay üzerinden 32 gün geçtiği, kaza anının oluşunu gösterir mobese veya kamera görüntüsünün olmadığı, fotoğraf veya kaza tespit tutanaklarının mevcut bulunmadığı gerekçesi ile taraflara ait kusur dağılımına gidilemediğinin belirtildiği, dolayısıyla aynı bilirkişi tarafından düzenlenen her iki rapor arasında çelişki bulunduğu anlaşılmakla; yerleşik Yargıtay içtihatları dikkate alınarak kusur durumuna ilişkin raporlar arasındaki çelişkinin giderilmesi amacıyla ilgili bilirkişi/kurul tarafından gerekli bilirkişi raporu alındıktan sonra yeniden değerlendirme yapılması gerektiği düşünüldüğünden, eksik soruşturmaya dayalı kovuşturmaya yer olmadığına dair karar verildiği gözetilmeden, soruşturmanın genişletilmesi yerine, yazılı şekilde itirazın reddine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek
 Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 18/11/2020 gün ve 94660652-105-31-10970-2020-Kyb sayılı yazılı istemlerine müsteniden, Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 15/12/2020 gün ve 2020/10503 sayılı ihbarnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
 
@@ -112,6 +124,8 @@ Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 18/11/2020 gün v
 Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Hatay 1. Sulh Ceza Hâkimliğinin 24/12/2019 tarihli ve 2019/4916 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/4609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798641600)
 
 Davacı vekili 10/10/2018 tarihinde davalı şirkette sigortalı aracın müvekkilinin sevk ve idaresindeki motosiklete çarpması neticesinde müvekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL sürekli işgöremezlik tazminatının, davalıdan temerrüt tarihinden itibaren yasal faizi ile tahsilini talep etmiş, ıslah ile talebini 70.451,00 TL'ye yükseltmiştir.
 
@@ -128,6 +142,8 @@ Bu durumda İtiraz Hakem Heyetince, Adli Tıp Kurumu, İTÜ Karayolları Kürsü
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2021/4355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671449800)
 
 Davalı ... Belediyesi vekili, müvekkilinin kusurunun bulunmadığını müdahalenin diğer davalı tarafından yapıldığını savunmuştur.
 
@@ -149,6 +165,8 @@ SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle taraf vekillerinin temy
 
 ## Yargıtay 3. HD 2021/4251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665467300)
+
 Davacı; 1127 ada 1, 2 ve 3 ile 1139 ada 3, 4 ve 5 parsel sayılı taşınmazlarda müşterek malik olduğunu, taşınmazlar üzerinde bulunan ... Vakfı şerhi sebebiyle hisseleri üzerine tesis edilen ipoteğin terkini için 28/11/2013 ve 29/11/2013 tarihlerinde toplam 1.629.115 TL tahsil edildiğini, ancak taşınmazların taviz bedeline tabi icareteynli veya mukaatalı vakıf niteliğinde olmadığını, söz konusu taşınmazların gayri sahih nitelikle vakfedilebilen miri arazi olduğunu, Vakıflar Kanunu madde 18’e göre taviz bedeli talep edilemeyeceğini, ödenen bedelin sebepsiz zenginleşme hükümlerine göre iadesi gerektiğini ileri sürerek, 1.629.115 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tâhsilini talep etmiştir.
 
 Davalı, dava konusu taşınmazların ... Vakfı'ndan olup istirdadı talep edilen taviz bedelinin 5737 sayılı Vakıflar Kanunu uyarınca tâhsil edildiğini, bu taşınmazların miri arazı olduğuna ve sadece aşar ve rüsumunun vakfedildiğine dair davacı tarafça herhangi bir belge ibraz edilmediğini, taşınmazların kayıtlarının ayrı ayrı incelenmesi gerektiğini, daha önce temerrüde düşürülme söz konusu olmadığından faizin davanın idareye tebliğ tarihinden itibaren işlemesi gerektiğini savunarak, davanın reddini dilemiştir.
@@ -168,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK’nın 428. maddesi gere�
 
 ## Yargıtay 4. HD 2021/4044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713928500)
+
 Davacı vekili; 27.06.2019 tarihinde meydana gelen çift taraflı kazada davacı şirkete ait araçta meydana gelen hasar bedeli için davalı sigorta şirketine müracaat edildiğini, davalı sigorta şirketinin kazanın araç sürücüsünün alkollü olmasından kaynaklandığının tespit edildiğini bu nedenle zararın teminat dışında olduğu gerekçesi ile ödeme yapılmadığını, kazada karşı araç sürücüsünün de kusurlu olduğunu beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile 39.900,00TL hasar bedeli ile 200,00TL manevi tazminatın temerrüt tarihinden itibaren avans faizi ile tahsilini talep etmiştir.
 
 …
@@ -179,6 +199,8 @@ Bu durumda İtiraz Hakem Heyeti’nce, kazalı aracın modeli, markası, özelli
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentlerde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 1. HD 2021/3472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684130100)
 
 Dava, tapu iptali ve tescil olmazsa bedel isteğine ilişkindir.
 
@@ -194,6 +216,8 @@ Davalının bu yön itibariyle yerinde bulunan temyiz itirazının kabulü ile, 
 
 ## Yargıtay 12. CD 2021/3139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650666800)
+
 Olay günü saat 19:20 sıralarında gece vakti, aydınlatmanın olmadığı, meskun mahal dışı, 2 şeritli 7.30 metre genişliğinde, tek yönlü, bölünmüş yolda katılan ...’in sevk ve idaresindeki kamyonet ile Altunhisar istikametinden Bor istikametine doğru seyir halinde iken Altınova mevkiine geldiğinde, önünde kendisiyle aynı istikamete doğru seyir halinde olan sanık ...’nın sevk ve idaresindeki traktörü solundan geçtiği sırada direksiyon hakimiyetini kaybederek sağa yönelip traktöre bağlı 2 adet römorktan ortadakine çarpması sonucunda basit tıbbi müdahale ile giderilebilir şekilde yaralandığı olayda; sanığın gece vakti aydınlatmanın olmadığı, meskun mahal dışı yolda seyri sırasında trafikteki diğer sürücüler tarafından görünür olmasını sağlayıcı traktörün arka ve tepe lambalarının bulunmadığı, reflektörünün takılı olmadığının tespit edildiği; olaydan hemen sonra tutulan trafik kazası tespit tutanağını hazırlayan ve tanık olarak dinlenen tutanak mümzileri ve katılanın birbiri ile uyumlu beyanlarından da anlaşılacağı üzere; traktörün seyir halinde iken arkasında uyarıcı işaret ve ışık donanımının bulunmadığı, böylelikle sanığın üzerine düşen dikkat ve özen yükümlülüğüne aykırı hareketi ile
 kusurlu olduğu tüm dosya kapsamından anlaşılmakla, dosyada var olan bilirkişi raporları arasındaki çelişkiyi gidermek için yeniden bilirkişi raporu alınması gerektiğine ilişkin tebliğname görüşüne iştirak edilmeyerek, sanığın mahkumiyeti yerine beraatine karar verilmesi;
 
@@ -203,6 +227,8 @@ Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde 
 
 ## Yargıtay 17. HD 2021/3038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660380700)
+
 O halde İtiraz Hakem Heyetince; davacının kaza tarihi ve sonrasındaki tüm tedavi evrakları da eklenerek, davacıya ait dosya içerisinde bulunan raporlar da irdelenmek suretiyle, kaza tarihinde yürürlükte olan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine uygun şekilde, raporlar arasındaki çelişkinin giderilmesi ve davacının varsa maluliyetinin kesin olarak tespiti için, ATK Genel Kurulu'ndan rapor alınıp, sonucuna göre karar verilmesi gerektiğinin gözetilmemesi doğru olmayıp bozmayı gerektirmiştir.
 
 …
@@ -210,6 +236,8 @@ O halde İtiraz Hakem Heyetince; davacının kaza tarihi ve sonrasındaki tüm t
 SONUÇ: Yukarıda (1) ve (2a,b,c) numaralı bentlerde açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile 18/09/2018 tarihli İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 17. HD 2021/713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683536600)
 
 Davacı vekili, Van İlinde 23.10.2011 ve 09.11.2011 tarihlerinde meydana gelen depremler nedeni ile 12/03/2011-12/03/2012 tarihlerini kapsayan iş yeri sigorta poliçesi ile davalı sigortalı şirketine sigortalı toplam 258 iş yerinin hasar gördüğünü, hasar ödemesi için davalı ... şirketine yaptıkları başvurunun sonuçsuz kaldığını, dava konusu iş yerlerinin mevcut hasarlarının tespitinin yapılması için Van 3. Asliye Hukuk Mahkemesine başvurarak hasar tespitini yaptırdıklarını, hasarın ortalama 2.500.000,00 TL olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 8.500,00 TL'nin depremin gerçekleştiği tarih olan 23/10/2011 tarihinden itibaren işleyen yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 10.08.2015 havale, 20.08.2015 harç tarihli dilekçesi ile dava değerini 4.794.667,10 TL’ye yükseltmiştir.
 
@@ -224,6 +252,8 @@ Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; davacı tarafa öde
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı ... vekilinin, (3) numaralı bentte açıklanan nedenlerle davalı ... vekili ile davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2021/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636974200)
 
 Davacı vekili, Hazine adına kayıtlı 2011 parsel sayılı taşınmazın, davalı tarafından zeytinlik haline getirilmek suretiyle haksız olarak kullandığını ileri sürerek elatmanın önlenmesine ve zeytinliğin yıkımına karar verilmesi isteğiyle eldeki davayı açmıştır.
 
@@ -243,6 +273,8 @@ SONUÇ: Davacı vekilinin temyiz itirazları yukarıda açıklanan nedenlerle ye
 
 ## Yargıtay 19. CD 2020/10552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624653300)
+
 6831 Sayılı Kanuna muhalefet suçundan açılan kamu davasının yargılaması sonunda; sanığın delil yetersizliğinden beraatine karar verilmiş ise de; dosyada mevcut fen bilirkişi raporunda, dava konusu yerin mera vasfıyla tapuda kayıtlı yer sınırları içerisinde kaldığının belirtilmesine rağmen, uzmanlığı ve ünvanı bildirilmeyen orman bilirkişisi tarafından düzenlenen raporda ise; suça konu yerin orman sayılan yerlerden olduğunun belirtilmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkartılması bakımından; öncelikle suça konu yere ilişkin orman ve arazi kadastro yapılıp yapılmadığının tespit edilmesi, buna ilişkin tüm dayanak belgelerin dosyaya celb edilmesi; dava konusu yerde orman mühendisi, ziraat mühendisi ve fen alanından oluşan üç kişilik bilirkişi marifeti ile keşif yapılarak denetime elverişli, uyuşmazlığı çözmeye ve hüküm kurmaya yeterli rapor alınması, bu suretle bilirkişi raporları arasındaki çelişkinin giderilmesi böylelikle tüm delillerle birlikte değerlendirilip sonucuna göre hüküm kurulması gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi, …
 
 …
@@ -250,6 +282,8 @@ SONUÇ: Davacı vekilinin temyiz itirazları yukarıda açıklanan nedenlerle ye
 Kanuna aykırı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/8383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632661900)
 
 İtiraz Hakem Heyeti tarafından kusur yönünden hükme esas alınan, Öğretim Görevlisi Makine Mühendisi Prof.Dr.... tarafından düzenlenen 08/12/2018 tarihli bilirkişi raporunda ise davalının trafik sigortacısı olduğu araç sürücüsünün kazada, KTK 84. Maddesinde yer alan manevraları düzenleyen genel şartları ihlal ettiğinden asli ve %60 oranında kusurlu olduğu, davacı yaya Baran’ın Karayolları Trafik Yönetmeliğinin 138. Maddesinde yer alan yayaların uyacakları kuralları belirten kuralı ihlal ettiğinden tali ve %40 oranında kusurlu olduğu belirtilmiştir.
 

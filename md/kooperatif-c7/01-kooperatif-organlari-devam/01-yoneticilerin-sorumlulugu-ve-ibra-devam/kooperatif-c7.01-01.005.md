@@ -46,6 +46,8 @@ Davaya konu olayda, davacının mal varlığında doğrudan bir azalmanın oluş
 
 ## İzmir BAM 11. HD 2022/1789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834152800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece HMK'nun terditli dava başlıklı 111. maddesi gereğince, davacının aynı davalıya karşı birden fazla talebini, aralarında aslilik fer'ilik ilişkisi kurmak suretiyle aynı dava dilekçesinde ileri sürebilmesinin mümkün olduğu, mahkemece davacının asli talebinin esastan reddine karar verilmedikçe, fer'i talebin incelenemeyeceği ve hükme bağlanamayacağı, davacının asıl talebinin, gayrimenkul satış sözleşmesine konu taşınmazın tapu kayıtlarının iptali ve tescile ilişkin olduğu, ikinci kademe talebinin ise taşınmazın değerinin davalılardan müştereken ve müteselsilen tazmini istemine yönelik olduğu, asıl talep yönünden karar verilmeden terditli talep hakkında karar verilemeyeceği, asıl davanın kabulü halinde terditli talep hakkında karar verilmeyeceği, iş bu sebeplerle davaya bakmaya görevli mahkemenin asıl talebe göre belirlenmesi gerektiği, davacının asıl talebinin tapu iptali ve tescile ilişkin olduğu, davacının tacir olmadığı, tapu iptali ve tesciline ilişkin davalara bakma görevinin de genel mahkeme olan asliye hukuk mahkemelerine ait olduğu gerekçesiyle HMK'nın 114/1-c maddesinde düzenlenen göreve ilişkin dava şartı noksanlığı bulunduğundan HMK'nın 115/2 maddesi uyarınca
 usulden reddine karar verilmiştir.
@@ -66,6 +68,8 @@ Aydın Asliye Ticaret Mahkemesi'nin 25.05.2022 tarih 2022/474 Esas 2022/387 Kara
 
 ## İstanbul BAM 45. HD 2022/1251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825087000)
+
 Kanunda bu husus genel olarak düzenlenmiş, hâkime oldukça geniş bir takdir alanı bırakılmıştır.(m. 389/1). Kanun, burada "mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından" söz etmektedir. Bu hüküm dikkate alındığında, mevcut durumun değişmesi hâlinde,hakkın elde edilmesinin önemli ölçüde zorlaşması,hakkın elde edilmesinin tamamen imkânsız hâle gelmesi,gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğması tehlikesi varsa, ihtiyati tedbir sebebi var kabul edilecektir. Hâkim kararında somut sebep gösteremiyor, bunu en azından açıklayacak veya asgari ölçüde ikna edecek delil değerlendirmesi yapamıyor, yaklaşık ispat ölçüsünü yakalayamıyorsa tedbire karar vermemelidir. Ancak bu da hiçbir zaman tam bir ispat seviyesinde ispat şartına dönüşmemelidir.(Pekcanıtez,Hakan/Atalay,Oğuz/Özekes Muhammet; Hukuk Muhakemeleri Kanunu Hükümlerine Göre Medeni Usul Hukuku, 11.
 Bası, Ankara 2011-Sh.715-717) (Yüksek Yargıtay 11.Hukuk Dairesi'nin 24/04/2012 gün ve 2011/15388 esas,2012/6651 karar sayılı ilamında belirtildiği gibi) Somut olayda, mahkemece, 6102 sayılı TTK'nın 449. maddesi uyarınca iptal talebine konu 24/10/2021 tarihli olağanüstü genel kurul toplantısının gündem maddelerinin yürütülmesinin geri bırakılmasına ilişkin davacıların talebi hakkında, yazılı görüşlerini bildirmeleri için kooperatif temsilcilerine tebligat çıkartılmış olup davalı kooperatif yönetim kurulu üyeleri verilen sürede bu dosyalara ilişkin görüşlerine ibraz etmemişlerdir. Mutlak butlan (kesin hükümsüzlük) hali işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır. Genel kurul kararlarının yokluğu, bunda hukuki yararı bulunan herkes tarafından ve bir süreye bağlı olmaksızın ileri sürülebilir. Yok hükmünde olan genel kurul kararları şeklen meydana gelmemiş olması nedeniyle başlangıçtan itibaren hiçbir hüküm doğurmayacağından, bununla ilgili olarak açılan davalar bir tespit davası niteliğinde olacaktır.
 
@@ -79,6 +83,8 @@ Buna göre davaya konu olağan genel kurul toplantısında alınan 8 nolu karar�
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere; 1-Davacıların istinaf başvurusunun KISMEN KABULÜ ile İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 2021/692 Esas sayılı dosyasında verilen birleşen İstanbul 5. Asliye Ticaret Mahkemesinin 2021/774 ve 2021/804 E. Sayılı dosyalarından talep edilen 02/06/2022 tarihli ihtiyati tedbir talebinin reddine yönelik ara kararının HMK'nın 353/1-b-2. maddesi uyarınca KALDIRILMASINA ve YENİDEN KARAR VERİLMESİNE …
 
 ## İzmir BAM 11. HD 2022/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797596900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının davada aktif dava ehliyetinin bulunmaması kooperatifin somut olayda davalı sıfatına sahip olması ve kayyum atanması şartlarının gerçekleşmemesi nedeniyle davanın reddine karar verilmiştir.
 
@@ -98,6 +104,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İzmir BAM 11. HD 2022/1081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785913500)
+
 Davalı ... ve ... vekili, zamanaşımı def'inde bulunmuş, davanın esasına ilişkin olarak da kötü niyetli dava açıldığını, daha önce kooperatifin açtığı davanın genel kurul kararı bulunmadığı için reddedildiğini, müvekkillerin kooperatifin ihtiyaçlarını gözeterek o günün rayiç bedellerine göre satış yaptığını, satış bedelinin banka hesabına yatırıldığını savunarak davanın reddini istemiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalıların 2008 yılında almış oldukları yönetim kurulu kararına dayalı olarak açıldığı, zamanaşımı süresinin 12 yıl olarak kabul edilmesi gerektiği, dava açılış itibariyle zamanaşımının dolmadığı, mahkemenin 2015/710E, 2016/456K sayılı dosyası ile derdestlik bulunmadığı, toplamda 32 dairenin satışından 155.000,00 TL tahsil edilmesi gerekirken 100.000,00 TL'lik tahsilat yapıldığı, 55.000,00 TL'nin kooperatif kayıtlarına girmediği gerekçesiyle davanın kısmen kabulü ile 55.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile dava dışı ...
@@ -113,6 +121,8 @@ Davalılar ... ve ... vekili ile davalı ...'un istinaf başvurusunun Hukuk Muha
 
 ## İstanbul BAM 13. HD 2022/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769040700)
+
 6762 sayılı TTK da yönetim kurulu üyelerinin kural olarak şirket adına yaptıkları işlemlerden şahsen sorumlu olmayacakları düzenlenmiş olsa da TTK 336/1 maddesinde 5 bend şeklinde hangi durumlarda şahsen sorumlu olacakları düzenlenmiştir....TTK 336 maddesindeki davranışlardan birini gerçekleştiren yönetim kurulü üyesinin kusurlu olduğu yönünde yasal bir karine vardır. .... Bu hususlar birlikte değerlendirildiğinde davalının savunmasına göre çocuğunun hastalığı nedeni ile ticaret ile uğraşamadığı, günlerinin tamamını hastanede çocuğu ile birlikte geçirdiğini dosya kapsamında toplanan pek çok belgede tekrarladığı ancak şirket tüzel kişiliği yasada öngörülen şekilde sona erdirilmediği sürece şirketin hak ve borçları devam ettiği gibi fiilen organ görevini yerine getirmeyen organların da sorumluluğunun devam ettiği açıktır. Buna göre dava dışı ... Ltd Şti'nin 15.11.2013 te 6102 sayılı TTK nun geçici 7 maddesi uyarınca ticaret sicil müdürlüğü tarafından resen sicilden terkin edildiği, davalı ...'in 24.02.2008 tarihinde 2008/1 sayılı kararı ile dava dışı ...
 Şti'nin tek yetkili müdürü olarak atandığı, davalının dava dışı şirket ile davacının yaptığı mal alım satım sözleşmesinden kaynaklı borç ödenmediği için davacının başlattığı ilamsız takibe haksız yere ve kötü niyetli olarak itiraz ettiği Antalya 1 Sulh Hukuk Mahkemesinin 2010/63 Esas 2011/1645 karar sayılı kararı ile sabit olduğu açıktır. Dava dışı şirketin tasfiyesinin gerçekleşmeden 6102 sayılı TTK nun geçici 7. Maddesi uyarınca resen sicilden terkini şirketin borçlarını ödemeden terkin işlemine ilişkindir. 6102 sayılı TTK nun geçici 7 maddesindeki resen terkin şartları ve 30.12.2012 tarih 28513 sayılı resmi gazetede yayınlanan "Münfesih Olmasına Veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicil Kayıtlarının Silinmesine İlişkin Tebliğ" incelendiğinde resen terkinin gerçekleşmesi için şirketin sicil müdürlüğünce yapılan ihtara rağmen şirket yetkilileri ve ya ortaklar tarafından bir tasfiye memuru bildirilmemiş olması gerekir.
 
@@ -122,6 +132,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurus
 
 ## İzmir BAM 11. HD 2022/695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761722700)
+
 Dava, davacının dava dışı kooperatifteki ortaklığını taşınmazı ile birlikte davalıya devrettiği iddiasına dayalı, davacının kooperatife ödemiş olduğu bedelin davalıdan rücuen tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -130,6 +142,8 @@ Kooperatifler Kanunun 14. maddesinde ise devir yoluyla ortaklık edinilmesi husu
 2021/872 K. sayılı bozma ilamı da dikkate alındığında, davacı tarafından edinilen bağımsız bölümün ferdi ilişkiye geçildikten sonra tapuda davalıya devredildiği, kooperatif hissesinin de devredildiğine dair yazılı bir sözleşme yapıldığı ve bu sözleşmenin kooperatife ibraz edildiği, kooperatif yönetim kurulunca davalının üye olarak kaydedildiği, aksinin davalı tarafından ispat edilmediği, davalının kooperatif üyesi olduğu, davacının davalıdan bilirkişi raporunda belirlenen aidat tutarı olan 5.071,32 TL alacaklı olduğu kanaatine varılarak davanın kabulüne dair aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2022/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785388200)
 
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin 05.09.2012 tarihli genel kurul toplantısının usulsüz olarak yapıldığını, usulsüz olarak kayıt edilen 21 üyenin katılımıyla toplanıldığını, bu kişilerin, toplantıda karar sayısının sağlanmaya çalışılması amacı ile üye yapıldığını, toplantının başında bu 21 kişinin katılımına itiraz edildiğini, bilançonun gerçekleri yansıtmadığını, huzur haklarının 4 yıllık belirlenmesinin doğru olmadığını, üyelerden birinin alacağının bilançoda yer almadığını söylemesine rağmen bu hususta karar alındığını, 7. madde ile yeni üye alınmasının kararlaştırılmasının amaca aykırı olduğunu, çünkü herkesin tapularını aldığını, 8.maddede kooperatif arsalarının satılmasına karar verildiğini, bir taşınmazın da satıldığını, tasfiyeden dönülmesi kararının mevcut duruma uygun olmadığını ileri sürerek tüm kararların iptali ile kararların tedbiren durdurulmasını talep ve dava etmiştir.
 
@@ -180,6 +194,8 @@ Davacı vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 16/11/2018 tarihli 20
 
 ## İstanbul BAM 45. HD 2022/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739467600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Genel kurul toplantılarına ilişkin ne suretle olacağının ana sözleşmenin 28. Maddesinde düzenlendiği, yönetim kurulu üyelerinin haberleşmelerine ilişkin...
 
 …
@@ -188,6 +204,8 @@ Somut olayda yönetim kurulu üyelerinin haberleşme amacıyla whatsapp grubunu 
 Oysa ki yönetim kurulu üyesinin özürsüz olarak üst üste üç toplantıda hazır bulunmaması halinde üyenin çekilmiş sayılacağı hususu, mahkeme gerekçesinde belirtildiği gibi fiili bir durumun tespiti olup bu konuda genel kurulda karar alınmasına gerek olmadığı, bu durumun tespiti yönetim kurulunca alınacak karar ile mümkündür. Aksi halde özürsüz üst üste 3 toplantıya katılmayan üyenin, ana sözleşmenin 45. Maddesi uyarınca üyeliği düşmesine rağmen genel kurul kurul toplantısına kadar görevi devam edeceği anlamına gelir ki buda kanunun amacına ile bağdaşmamaktadır. Davacı vekili diğer bir istinaf nedeni olarak, davacının kronik rahatsızlığı olup, pandemi sürecinde fiilen toplantılara katılması yasak olduğuna ilişkindir. Davacı vekili bu hususta sunduğu, İstanbul Ümraniye ... nolu AHB Tek Hekimli 09/09/2020 tarihli Sağlık Raporu'nda " hastanın uzun süredir kullandığı diyabet ve kollestrol ile ilgili raporları mevcuttur. Hasta Covid 19 Pozitif sebebi ile riskli hasta grubunda olduğu için karantinada" belirtilmiştir.
 
 ## İstanbul BAM 12. HD 2021/1974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754872400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece toplanan deliller doğrultusunda davacı şirkete iade edilmeyen demirbaşların davacıya iade edilmiş olması nedeni ile davanın konusu kalmadığından karar verilmesine yer olmadığına,maddi zarara ilişkin talebin kısmen kabulü ile 47.899,52 TL den ... Ltd.Şti 34.154,15 TL sinden, davalı ...Ltd.Şti yönünden 17.699,11 TL sinden sınırlı olmak üzere ve dava tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müteselsilen tahsili ile davacıya verilmesine,fazla istemin reddine karar verilmiştir.
 

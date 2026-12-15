@@ -32,6 +32,8 @@ Davacıların istinaf başvuru taleplerinin KABULÜ ile; Konya .... Asliye Ticar
 
 ## İstanbul BAM 17. HD 2026/450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204378600)
+
 Davalı kooperatif vekili cevap dilekçesinde; davacılar tarafından açılan mahkemenin 2016/55 Esas sırasında kayıtlı, 22/12/2015 tarihli olağan genel kurul toplantısında alınan 3, 4, 5 ve 6 nolu kararların iptaline yönelik davanın, sonucu eldeki davayı etkileyeceğinden bekletici mesele yapılması gerektiğini, davacıların iddiasının, dava dışı ...
 
 …
@@ -51,6 +53,8 @@ Mahkemenin 2016/55 Esas sayılı genel kurul kararının iptali davasına da kon
 
 ## Adana BAM 9. HD 2026/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197549400)
+
 Davalı vekili cevap dilekçesinde özetle; davacıların işbu davada olduğu gibi kasıtlı olarak yönetim kurulunun ve genel kurulun faaliyetlerine engel olmaya çalışmak amacıyla açmış oldukları ve devam eden diğer davalar sebebiyle kooperatif yasal defterlerinin mahkemelerde olmasından dolayı söz konusu genel kurul kararlarının ticaret odasında tescili yapılamadığı gibi ticaret sicil gazetesinde ilan dahi edilememesi nedeniyle geçerlilik kazanmadığını, bu sebeple bu davanın hukuki dayanaktan yoksun olduğunu, davacıların hiçbir aidat ödemedikleri gerekçesiyle genel kurul ve yönetim kurulu kararlarına istinaden 2 kez ortaklıktan çıkartıldıklarını, ancak kararlara karşı itiraz davası açtıklarını, işbu dava gibi haksız olarak açtıkları diğer davalar nedeniyle kooperatif yasal defter ve belgelerinin bir türlü davaların görüldüğü mahkemeye intikal edemediğini, bu nedenle de dava sonuçlanamadığından çıkartım kararının kesinlik kazanamadığını, davacıların tüm davalarında mahkemeyi aldatmaya yönelik her türlü yalan beyanda bulunmaktan çekinmedikleri gibi davalar nedeniyle devam eden kooperatif inşaatının aksamasına ve aidatını ödeyen diğer kooperatif ortaklarını maddi zarara uğratmaktan da
 kaçınmadıklarını, yeterince mağdur olan ortakları işbu dava gibi devam eden davalarla yıldırmaya çalışarak arsa hariç hiçbir maliyet bedeli ödemeden kendisine ait olduğunu düşündükleri taşınmazları kendi adlarına tescil talebiyle dava açtıklarını, davacılar hakkında kooperatif alacağı nedeniyle ayrıca icra takipleri başlatıldığını, takiplerin devam ettiğini, işbu dava hukuki dayanağından yoksun olmasından dolayı red edilmesi gerektiğini, davacıların iddialarının doğru olmadığını, genel kurul kararlarının usule ve hukuka uygun olduğunu belirterek davanın ve tedbir talebinin reddine karar verilmesini talep etmiştir.
 
@@ -65,6 +69,8 @@ Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 Somut olayda, Mahkemece, 1163 Sayılı Kooperatifler Kanunu'nun 98. Maddesi yollaması ile TTK.nin 449. Maddesi hükmü gereğince yönetim kurulunun görüşüne başvurulduğu, yürütmesinin durdurulması talep edilen maddeler yönünden, daha önce verilmiş iptal kararlarının bulunmasına rağmen yeniden aynı hususların genel kurul gündemine alınmış olması, taşeronluk sözleşmesi kararının daha önce iptal edilmiş olmasına rağmen yeniden taşeronluk sözleşmesinin düzenlenmesi yönünde karar alınması ve ortaklık başlama tarihlerine ilişkin değişiklik yapılmış olmasına rağmen buna ilişkin ilgili dönem içerisinde genel kurul kararı alınmamış olması sebepleriyle ve HMK 392. Maddesinde, talep, resmi belgeye, başkaca kesin bir delile dayanıyor yahut durum ve koşullar gerektiriyorsa, teminat alınmamasına da karar verilebileceği düzenlemiş olmakla somut olayın özelliği, dosyadaki bilgi ve belgeler ile tedbirin niteliği göz önüne alındığında teminata hükmedilmemesinde ilk derece mahkemesince verilen kararda bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 17. HD 2026/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198468700)
 
 Davalı vekili cevap dilekçesinde özetle;
 20 Mart 2019 tarihinde gerçekleşen olağan genel kurulda toplam 11 madde ile belirlenen gündemin yasaya uygun olarak toplantı öncesinde taahhütlü posta yolu ile tüm üyelere gönderildiğini, yapılan Olağan Genel Kurula 588 adet üyeden 151 adet üyenin asaleten, 107 adet üyenin de vekaleten katıldığını, toplam genel kurula katılan üye sayısı 258 olmakla yasanın aradığı toplantı yeter sayısına ulaşılarak genel kurulun gerçekleştirildiğini, 1163 Sayılı Kooperatifler Kanunun 53. maddesine göre genel kurul kararının iptali istemi ile dava açılmasının ilk şartının toplantıda alınan karara muhalefetin tutanağa geçirilmesi olduğunu, gündemde yer alan 8. maddeye muhalif olduğunu Divan Başkanlığına hitaben yazılı dilekçesi ile bildiren davacı ...'ın toplantı sonunda genel kurulu izlemekle görevli hükümet komiserleri nezdinde yüksek sesle çağrılıp telefonla aranmasına rağmen toplantı mahallinde olmadığı tespit edildiğinden toplantı tutanağında muhalefet şerhinin bulunmadığını, bu durumda davacı ... yönünden davanın reddi gerektiğini, 20.03.2019 tarihli genel kurulda kabul edilen 8. maddenin tamamen aynı sözleşmenin, aynı konunun müzakere edilmesi olduğunu, aynı hususu bizzat kendilerinin
@@ -103,6 +109,8 @@ Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187274600)
+
 Dava, Kooperatif Genel Kurulu’nun Olağanüstü Toplantıya Çağrılması talebine ilişkindir.
 
 …
@@ -112,6 +120,8 @@ Mahkeme toplantıya gerek görürse, gündemi düzenlemek ve Kanun hükümleri u
 
 ## İzmir BAM 11. HD 2025/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184974600)
+
 Somut olayda, davalı kooperatifin 23.05.2023 tarihinde yapılan olağan genel kurul toplantısına çağrının ana sözleşmesinin 28. maddesine uygun çağrı yapılmadığı, davalı kooperatifte yetkisiz kişilerce genel kurul toplantısına çağrı davetiyesi gönderildiği, genel kurulun 6. ve 7. maddesinde alınan kararların hukuka aykırı olduğu iddia edilerek, olağan genel kurul toplantısının yokluğunun tespiti, aksi halde alınan kararların iptali, ayrıca yönetimde bulunan kişilerin bu sıfatlarını kullanarak işlem yapmalarının engellenmesine yönelik ihtiyati tedbir tedbir isteminde bulunulmuş olup, dava dosyasının bulunduğu aşama ve mevcut delil durumu itibariyle talep edenin haklılığına ilişkin kanun ile aranan yaklaşık ispat koşulunun bu aşmada oluşmamasına, davacıların ileri sürüdüğü hususların varlığının yargılamayı gerektirmesine, uyuşmazlığın esasını çözecek mahiyette neden olacak şekilde ihtiyati tedbir kararı verilemeyeceğinin tabii bulunmasına göre ihtiyati tedbir talebinin reddine dair verilen kararda bir isabetsizlik görülmemiştir.
 
 …
@@ -119,6 +129,8 @@ Somut olayda, davalı kooperatifin 23.05.2023 tarihinde yapılan olağan genel k
 İhtiyati tedbir isteyen davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180819800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı kooperatifin 30/06/2002 tarihli genel kurul toplantısında “kooperatife ait dükkanlara şartlı üye kaydedilmesine, m²’si 300,00 TL’den aşağı olmamak kaydıyla üye kaydedilmesi konusunda yönetim kuruluna yetki verilmesine” ilişkin (6) numaralı kararın alındığını, 2002 yılında ise dükkanlar için "şartlı üye kaydedilmesine";
 04/07/2002 tarihinde yönetim kurulu tarafından da "kooperatife ait dükkanlar için m²’si 350,00 TL’den az olmamak üzere üye kaydedilmesine" karar verildiğini, 05/08/2002 tarihli yönetim kurulu toplantısında da 04/07/2002 tarihli ve 126 sayılı karar gereğince "7 adet dükkan için üye kaydedilmesi" kararlaştırıldığı, 13/D numaralı 20,80 m² alanlı (zemin kat 44 numaralı) dava konusu dükkanın üyelik yoluyla davacıya tahsis edildiğini, bu karara göre davacının ödeyeceği tutar olan 7.280,00 TL tahsis bedelinin ödendiği, başkaca ödeme yapılmadığı, daha sonra 13/D numaralı dükkanın davacıya tesliminin gerçekleştirildiği, davalı kooperatif tarafından davacıdan herhangi bir aidat ödemesi istenmediği, davacıya dükkan tahsisi sabit/peşin ödemeli (şartlı) üyelik olarak yapıldığı, sabit/peşin ödemeli üyelerden inşaat imalatları için bir fark istenmesi mümkün olmasa da inşaat imalatlarının dışındaki giderlere (genel yönetim giderleri, alt yapı giderleri, çevre düzenlemesi vs.) sabit/peşin ödemeli üyelerin de katılması gerektiğini, davacının, davalı kooperatife olan üyelik edimini peşin olarak yerine getirdiğini, dolayısıyla diğer üyelerle aynı haklara sahip olup, bilirkişi kök ve ek raporuna göre
@@ -141,6 +153,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 17. HD 2025/1626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185320800)
+
 Mahkemece; mevcut dava ve bir kısım birleşen dava heyetli olarak görülmüş ise de; birleşmeden sonra 09/02/2011 tarih ve 6110 sayılı Kanunun 13. maddesi ile asliye ticaret mahkemelerinin tek hakimli olacağı düzenlemesinin getirildiği ve dosyanın tek hakimli olarak devam ettiği anlaşıldığından davacı vekillerinin dosyanın heyetli görülmesi gerektiği yönündeki itirazlarının yerinde görülmediği, mevcut dosya davacısı ve birleşen dosya davacılarının 05/06/2005 tarihli olağan genel kurulun 5 nolu gündem maddesinde alınan küçük çarşı grubunu temsil eden 28 adet dükkan sahibi ortaklardan kooperatif aleyhine elde ettikleri rant kadar 90.000,00 TL ödeme kararının kesinleşen Bakırköy 2.
 
 …
@@ -155,6 +169,8 @@ Bakırköy 6. Asliye Ticaret Mahkemesinin 2014/326 Esas, 2024/909 Karar sayılı
 …
 
 ## İstanbul BAM 17. HD 2025/1527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183698300)
 
 Davalı vekili cevap dilekçesinde özetle; genel kurulda alınan 8 nolu kararın, kanuna, ana sözleşmeye, afaki iyi niyet ilkelerine, ortaklar arasındaki eşitlik ilkesine aykırı olmadığını, tam aksine Kooperatif ortaklarının 2005 yılındaki hatasından vazgeçmesi niteliğinde olduğunu ve alınan kararın ortaklar arasındaki eşitliği tahkim ettiğini belirterek davanın reddine karar verilmesini savunmuştur.
 

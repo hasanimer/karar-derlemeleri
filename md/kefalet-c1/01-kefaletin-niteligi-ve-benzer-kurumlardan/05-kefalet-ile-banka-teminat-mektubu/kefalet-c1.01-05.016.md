@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/1704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958719800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 28/12/2020 tarih ve 2016/895 Esas - 2020/889 Karar sayılı kararı ile; " Asıl Dava; menfi tespit, Birleşen dava, itirazın iptali davasıdır. İstanbul ...
 
 …
@@ -37,6 +39,8 @@ Davacı tarafından 11/05/2015 tarihli genel kredi sözleşmesini kefil olarak i
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl davada davacı- birleşen davada davalı ...' ın asıl ve birleşen davalarda verilen kararlara yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978686700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile davalı şirket arasında 14/06/2017 tarihli genel kredi sözleşmesi imzalandığını, diğer davalının kefil sıfatıyla imza koyduğunu, sözleşme kapsamında krediler kullandırıldığını, teminat mektupları düzenlendiğini, borcun ödenmemesi nedeniyle hesabın kat edildiğini ve Ankara 12. İcra Müdürlüğünün 2019/14086 E. sayılı takip dosyasından takibe geçildiğini, takibin davalıların haksız itirazları nedeniyle durduğunu iddia ederek itirazların iptali ile takibin devamına ve %20’den az olmamak üzere tazminatının davalılardan tahsili ile davalıların 5.000 TL disiplin cezasına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -57,6 +61,8 @@ Ankara 12. İcra Müdürlüğünün 2019/14086 E. sayılı takip dosyasının in
 Ltd. Şti.'nin sorumlu olduğu şerhinin düşüldüğü, davalılar/borçlular vekilinin 24/10/2019 tarihinde borca süresinde itirazı üzerine takibin durduğu, eldeki itirazın iptali davasının İİK.nun 67.maddesinde öngörülen 1 yıllık hak düşürücü süre içerisinde açıldığı görülmüştür.
 
 ## Ankara BAM 21. HD 2023/1621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967865700)
 
 Davalılar vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, İcra Müdürlüğünce müvekkillerine gönderilen ilamsız takipteki ödeme emrini ve içeriğindeki hiç bir iddia ve talebi kabul etmedikleri, gerek icra dosyası üzerinden gönderilen ödeme emrinde gerekse dava dilekçesi ekinde; iddia edilen alacağa dayanak hiç bir belge gönderilmediğini, öncelikle davacı tarafından iddia edilen sözleşmenin; usul ve yasaya uygun olmadığı, müvekkillerine borç yükleyecek şekli şartlan içinde barındırmadığından, müvekkillerinin kefil ve borçlu sıfatı bulunmadığını, borcu kabul anlamına gelmemek kaydıyla; ödeme emriyle talep edilen alacakların zamanaşımına uğradığı, alacaklıya karşı zamanaşımı definde bulundukları, ayrıca borcu kabul anlamına gelmemek kaydıyla; huzurdaki davanın hak düşürücü sürede açılmadığı, müvekkillerinin takip konusu edilen borçlarının bulunmadığı, iddia edilen alacakların likit olmadığı ve iddia edilen asıl alacak ile tüm ferilerinin de haksız, mesnetsiz ve fahiş olduğu, borcu kabul anlamına gelmemek kaydıyla; ödeme emri ile iddia ve talep edilen alacakların muaccel hale gelmediği, muacelliyet kesbetmeyen alacakların takibe konu edilmesinin hatalı olduğu ve
 takibin iptalinin gerektiği, davacı tarafça yapıldığı iddia edilen hesap kat işleminin de haksız ve mesnetsiz olduğu, Müvekkillerinin temerrüde düşmediği, bu nedenle talep edilen temerrüt faizleri ve akdi faizlerin hukuka aykırı olduğu, ayrıca faiz oranlan fahiş olduğu gibi faiz başlangıç tarihlerinin de mevzuata ve sözleşmelere aylan olduğu, davacı Bankanın müvekkillerinin yapmış ödemeleri dikkate almadığı, hatalı hesaplamalar yapıldığını, bu nedenlerle davanın reddini istemiştir.
@@ -80,6 +86,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2023/1616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973674700)
+
 Davalı ... vekili cevap dilekçesinde özetle; kredi kullanan asıl borçlunun borçlandığı tarihin, 1 yıllık kefalet süresi geçtikten sonraki borçlanma olduğunu, müvekkilinin hiçbir sorumluluğu bulunmadığını bildirerek davanın davanın reddini istemiştir.
 
 …
@@ -96,6 +104,8 @@ Davacı vekilinin davalı ... hakkındaki istinaf başvurusunun HMK'nın 353/(1)
 
 ## İzmir BAM 11. HD 2023/1578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967178200)
+
 Davalılar... ve ...cevap dilekçelerinde; kredi kat sonrası kat ihtarnamesi hesap özeti, ihtiyati haciz kararı, icra takip dosyasındaki ödeme emri tebligatlarının usule uygun yapılmadığını, yasal sürede icra takibine de yetki ve esas yönünden itiraz edildiğini, İcra Müdürlüğünce yetki itirazı sebebiyle takibin durdurulduğunu, itirazın iptali davasının mahkemede açılarak yetki itirazının davacı tarafça zımnen kabul edildiğini, İzmir icra dairesinde bir takip yapılmaksızın mahkemede dava açılmasına yetki açısından itiraz edildiğini, dava konusu alacaklı banka takibinin meri teminat mektup bedelinin depo edilmesi yönünde bir talep olup alacağın yargılamayı gerektirir bir alacak olması sebebiyle bu hususta icra takibi yapılmasının mümkün olmadığını, bankanın öncelikle bir depo talep davası açıp bu dava lehine sonuçlanır ise bunu ilamlı takip konusu yapması gerektiğini, dolayısıyla yapılan icra takibi alınan ihtiyati haciz kararı ve tüm takip sürecinin iptali gerektiğini, davacı bankanın ticari defter ve kayıtlarının tek delil olduğunu, bunların aksine delil ibrazı yapılamayacağını, BK'nun 20-25 maddeleri uyarınca genel işlem koşulu mahiyetindeki davacı bankanın tek taraflı koşulları
 matbu sözleşme koşulu olarak imza altına aldırdıkları sözleşme koşullarının genel işlem şartları niteliğinde olduğunu, davanın öncelikle yetki yönünden, aksi halde esastan reddine, kötüniyet tazminatının hüküm altına alınmasına karar verilmesini talep etmişlerdir.
 
@@ -111,6 +121,8 @@ yapılmadığı, diğer taraftan gerekçeli kararın hüküm fıkrası incelendi
 İzmir 1.Asliye Ticaret Mahkemesinin 02.07.2020 tarih 2018/992 Esas 2020/270 Karar sayılı kararının KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2023/1388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939780700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili tarafından davalı borçluya ait işyeri kirası için teminat mektubu verildiğini ve kira ödenmediğinden teminat mektubu iade alınarak kira ödemesinin müvekkil tarafından yapıldığından bu bedelin ve ihtarname masrafının ödenmesi için ilamsız takip başlatıldığını, davalı borçlunun Erzurum .... İcra Müdürlüğü 2016/... esas sayılı dosyasında ödeme emrini tebliğ aldığını ve yasal süresi içerisinde haksız olarak icra takibine itiraz ettiğinden iş bu davayı açtığını, müvekkili ve ortağı olan ...'nun davalı borçluya ait Erzurum ...
 
@@ -152,6 +164,8 @@ Kuşkusuz Yargıtay'ın yerleşik içtihatlarına göre kefil bu sıfatla imzas�
 
 ## İstanbul BAM 12. HD 2023/1256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926696700)
+
 …
 
 : Dava, genel kredi sözleşmesinden kaynaklanan gayrinakit alacağın deposu talebiyle açılmış iken teminat mektuplarının iflas kararından sonra tazmin edilmesi nedeniyle alacak davasına dönüşen teminat mektubu bedeli ile çek kanuni karşılık tutarlarının deposuna ilişkindir. Tefrik edilen asıl davadaki asıl borçlunun dava tarihinden hemen bir gün sonra iflas ettiği ve iflas kararının kesinleştiği dosyaya getirtilen evraklardan anlaşılmaktadır. Eldeki dava açıldıktan sonra teminat mektuplarına ilişkin gayrinakit alacak ,teminat mektupları tazmin edilmekle nakde dönüşmüş ,bu alacağın tahsiline ilişkin hüküm davalılar tarafından usulen istinaf edilmediğinden ,istinaf incelemesi çek yaprakları nedeniyle bankaca depo edilmesi talep edilip mahkemece red edilen gayrinakit alacak ile sınırlı olarak yapılmıştır. 5941 sayılı Çek Kanunu'nun 3. maddesi uyarınca; muhatap banka, süresinde ibraz edilen çekin karşılığının bulunmaması hâlinde yasal sorumluluk miktarına kadar ödeme yapmak; çekin karşılığının kısmen bulunması durumunda ise, kalan meblağı tamamlamakla yükümlüdür.
@@ -162,6 +176,8 @@ Davacı banka tarafından kanuni karşılık tutarlarının ödenmesi ihtimaline
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947081400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı şirket arasında imzalanan kredi sözleşmesine dayalı olarak müvekkili banka tarafından kredi kullandırıldığını, diğer davalı ...'ın sözleşmeleri müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, sözleşmeden doğan yükümlülüklerin yerine getirilmemesi üzerine borçlulara 14.01.2020 tarihli ihtarname gönderilerek usulüne uygun mehil verildiğini, ihtarname ile verilen süre içerisinde de borçlarını ödememeleri üzerine davalılar hakkında Ankara 20.
 
@@ -180,6 +196,8 @@ Ankara 20. İcra Müdürlüğünün 2020/3238 Esas sayılı dosyasının incelen
 10/05/2021 tarihli bilirkişi raporunun incelenmesinde; kredi borçlusu tarafından kredi taksitinin ödenmemesi üzerine hesabın katedildiği, kat ihtarnamesinin davalılardan asıl borçlu şirkete ve davalı ...'a 15/01/2020'de tebliğ edildiği, verilen 1 günlük atıfet süresi sonunda temerrüt tarihinin 17/01/2020 tarihi olduğu, taraflar arasındaki genel kredi sözleşmesinin temerrüt faizine yönelik (4.2.) maddesindeki düzenlemede, "bankanın akdi faiz oranının TCMB'na bildirdiği en yüksek cari faiz oranın akdi faiz olarak uygulanacağı, temerrüt faizinin ise cari akdi faiz oranının %50 oranına ilavesi sureti ile bulunacağının" düzenlendiği, temerrüt tarihi itibari ile bankanın TCMB'na bildirdiği orana göre cari faiz oranının %22 olduğu, buna göre %50 ilavesi ile hesaplanacak %33 oranında temerrüt faizi isteyebileceği, buna göre bankanın takipte talep ettiği %33 temerrüt faizi oranının sözleşmeye uygun olduğu, davacı bankanın takip tarihi itibari ile 1.241.871,12 TL asıl alacak, 38.724,87 TL işlemiş faiz, 1.936,24 TL BSMV ve 3.001,24 TL noter masrafı olmak üzere toplam 1.285.533,47 TL alacağı ile 13.350 TL nakde dönüşen gayri nakdi alacağı olduğu bildirilmiştir.
 
 ## İstanbul BAM 43. HD 2023/1148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979643600)
 
 Ortak ve çalışanları ..., hakkında "Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık, Resmi Belgede Sahtecilik," suçlarından yargılıma yürütüldüğünü, sanıkların delil yetersizliğinden beraatlerine karar verildiği, kararın temyizi üzerine Yargıtay 15. Ceza Dairesinin 2017/32310 E. 2021/3358 K sayılı ilamı ile eksik delillerin toplanarak hüküm kurulması gerekçesi ile kararın bozulduğu anlaşılmaktadır. Davalı taraf teminat mektubu aslının bankaya iade edilmiş olması nedeniyle sorumluluklarının bulunmadığını savunurken davacı taraf, bankanın teminat mektubu hakkında teyit yazısı düzenlediğini, mektup sahte olsa bile bu yazı nedeniyle sorumlu olduklarını, mektubun iadesi aşamasına muhatap ile bağlantı kurmaları gerektiğini, bankanın bu hususta ihmali bulunduğunu belirterek mektup bedelinin ödenmesi gerektiğini ileri sürmektedir. Hukukumuzda banka teminat mektupları konusunda açık bir düzenleme bulunmamakta, 6098 sayılı TBK’nun 128. maddesinde düzenlenen Üçüncü Kişinin Fiilini Üstlenme kapsamında bir tür Garanti Sözleşmesi olarak değerlendirilmektedir. Garanti veren banka, muhatabın ödeme talebi halinde ancak kendisine ait olan def’ileri ileri sürebilir.
 Teminat mektubunun zaman aşımına uğraması, sahte olması gibi veya teminatın ödenmemesi hususunda mahkemece verilen bir tedbir kararının bulunması halinde ödemekten kaçınabilir. Bu durumların söz konusu olmaması halinde ise, banka ancak ödeme talebinin hakkın kötüye kullanılması mahiyetinde olduğuna dair elinde likit delil bulunması halinde ödeme talebini reddedebilir. Likit delil ile kastedilen ise, bankanın yorumunu eklemeden ödeme talebinin dürüstlük kuralına aykırılığını ortaya koyan delildir. Banka ödeme talebini aldığında durumu derhal lehtara bildirmelidir ki, lehtar talebin haksızlığına ilişkin kendi elindeki likit delilleri bankaya ibraz edebilsin. “İlk talepte ödeme” kaydını havi teminat mektuplarında ise risk banka üzerinde değil lehtar üzerinde olduğundan ödeme talebi halinde esasa ilişkin inceleme yapılmaksızın ödeme yapılması gerekir. Teminat mektubunun, garanti sözleşmesi niteliğinde bulunduğu ve kıymetli evrak niteliğinde olmadığı açıktır.

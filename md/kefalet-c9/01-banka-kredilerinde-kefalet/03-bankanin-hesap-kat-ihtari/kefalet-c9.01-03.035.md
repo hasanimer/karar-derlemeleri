@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875760700)
+
 Davalılar ... ve ... ... Ltd.
 
 …
@@ -42,6 +44,8 @@ Davalı ...'ya yönelik istinaf itirazları incelendiğinde, anılan davalıya h
 
 ## Ankara BAM 21. HD 2023/70 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875702300)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket ile müvekkili bankanın ... Şubesi arasında akdedilen Genel Kredi Sözleşmesine istinaden kredi kullandırıldığını, borçlu-davalı ...'nın işbu kredi sözleşmesini müteselsil kefil sıfatıyla imzaladığını, borçlunun kredi sözleşmesine istinaden kullandırılan kredi hesabı borcunun ödenmemesi üzerine 26/10/2018 tarihinde kredi ilişkisinin kat edildiğini, davalılara gönderilen Üsküdar 16.
 
 …
@@ -58,6 +62,8 @@ Yargıtay'ın yerleşik içtihatlarıyla da kabul edildiği üzere, davacı bank
 Kat ihtarnamesinin davalılara tebliğ edildiği 01.11.2018 tarihinden itibaren ihtarnamede verilen 1 günlük atıfet süresinin dolduğu 03.11.2018 tarihinden takip tarihi olan 13.11.2018 tarihine kadar olan dönem için ancak davacı banka kredi alacağına temerrüt faizi isteyebilir. Şu halde dava ve takip konusu kredi alacağının ve feri'lerinin takip tarihi itibarıyla hesaplanmasında ilk derece mahkemesince usul ve yöntemine uygun olarak alınan Dairemizce objektif, denetime ve hüküm kurmaya elverişli bulunan bilirkişi ek raporun hükme esas alınmasında herhangi bir isabetsizlik görülmemiştir. Bununla birlikte ilk derece mahkemesince hükme esas alınan söz konusu ek raporda takip tarihi 13.11.2018 itibarıyla belirlenen 94.112,88 TL asıl alacak, 2.352,82 TL işlemiş faiz, 9.556,76 TL KMH ve kredi kartı, 80,59 TL işlemiş faiz, 245,12 TL masraf, 121,67 TL BSMV olmak üzere toplam 106.469,84 TL alacağa hükmedilmek gerekirken mahkemece kısa kararda ve gerekçeli kararda üstelik HMK'nın 297/2. Maddesine aykırı bir biçimde gerekçe ile de hüküm arasında çelişki yaratılmak suretiyle neden 14.490,84 TL nakdi kredi alacağının hüküm altına alındığı anlaşılamamıştır.
 
 ## İstanbul BAM 12. HD 2023/64 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853301000)
 
 Dava, genel kredi sözleşmesinden kaynaklanan teminat mektubu komisyonlarından doğan alacağın tahsili ve 450-TL teminat mektubu bedelinin depo edilmesi amacıyla başlatılan takibe yönelik itirazın iptali istemine ilişkindir.
 
@@ -86,6 +92,8 @@ Davacı ve davalı vekillerinin İlk Derece Mahkemesi kararına ilişkin istinaf
 Bu durumda, kredi hesabın tarihinde kat edildiği, kefaletin teminatla güvence altına alınan kısmı için ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibine girişildiği, ipotekle teminat altına alınan tutarın dışında kalan alacağın tahsili için ilamsız icra takibi başlatıldığı, gerek ilamsız icra takibinde gerekse ipotekli takipte bir kısım tahsilatların yapılmış olduğu ileri sürülmüş olmasına göre, artık alacağın varlığı ve miktarı yargılamayı gerektirir nitelikte olduğu, alacaklı banka tarafından düzenlenmiş ve talep dilekçesinin ekinde sunulan yasal takibe düşen kredi borç bilgilerini içeren belgenin İİK nun 258(1) maddesinde yazıldığı üzere, miktarı muayyen alacağın varlığına kafii kanaat verici delil olarak kabulü mümkün görülmemiştir. İİK 45.maddesi dikkate alınmadan ve güncel olmayan hesap kat ihtarı ve az yukarıda anılan belge dikkate alınarak ihtiyati haciz kararı verilmesi ve dolayısıyla ihtiyati hacze itirazın da reddine karar verilmesi doğru olmamıştır.
 
 ## Sakarya BAM 7. HD 2022/2072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841393400)
 
 Davalı Müflis Şirket İflas İdaresi vekili cevap dilekçesinde özetle; davanın 15 günlük hak düşürücü süre içerisinde açılmadığını, davanın usulden reddi gerektiğini, kayıt kabul talebinin tevsik edici belge sunulmadığı için haklı olarak reddedildiğini, davacının alacağı temlik aldığını, istenen faiz oranının fahiş olduğunu beyanla, davanın reddine karar verilmesini talep etmiştir.
 
@@ -133,6 +141,8 @@ Dosyadaki belgelere, kararın dayandığı delillere, duruşma sürecini yansıt
 
 ## İstanbul BAM 13. HD 2022/1809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836504100)
+
 Dava; genel kredi ve kefalet sözleşmesinden doğan alacağın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -145,6 +155,8 @@ Mahkemece hükme esas alınan bilirkişi raporunda, takip tarihinden iitbaren i�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848073500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı ve hüküm kurmaya elverişli bilirkişi raporu dikkate alınarak, bilirkişi raporundaki hususlar ve hesaplamalar dikkate alınarak, tahsilatta tekerrüre neden olmamak için, Bakırköy ... İcra müdürlüğü'nün ... esas sayılı dosyasında toplam 48.612,28 TL alacak talebinin mahsubunun gerektiği kanaatine varılarak, ortaya çıkan alacak miktarı üzerinden açılan davanın kısmen kabulüne karar vermek gerekmiş ve buna göre, Bakırköy ...
 
@@ -166,6 +178,8 @@ KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6. maddesi uyarın
 
 ## İstanbul BAM 13. HD 2022/1684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831947400)
+
 Davacı banka tarafından genel kredi sözleşmesine istinaden davalı şirkete taksitli ticari kredi, iskonto kredisi ve kredili mevcudat hesabı kredisi kullandırıldığı, taksitli ticari kredi taksitlerinin vadesinde ödenmemesi nedeniyle hesabın 09/07/2018 tarihinde kat edildiği, toplam 1.201.983,86-TL nakdi borcun 24 saat içerisinde ödenmesi uyarısını içerir ihtarın her iki davalıya 13/07/2018 tarihinde tebliğ edildiği, davalıların 15/07/2018 tarihinde temerrüde düştükleri anlaşılmıştır. Mahkeme tarafından yaptırılan bilirkişi incelemesi neticesinde alınan kök ve ek raporlarda da; hesap kat tarihi itibariyle her üç kredi kalemi yönünden alacak hesabı yapılmış, temerüt tarihi doğru olarak tespit edilmiş, kat tarihi ile 15/07/2018 temerrüt tarihi arasında her bir kredi kalemi için cari akdi faiz oranları esas alınarak akdi faiz işletilmiş, temerrüt ve takip tarihleri arasında her bir kredi kalemi bakımından sözleşmeye ve kredili mevduat hesabı kredisi bakımından TCMB'nin belirlediği azami temerrüt faiz oranına uygun temerrüt faizi hesabı yapılmıştır.
 İstinaf önüne gelen uyuşmazlık; davacının hesap kat tarihi ile temerrüt tarihi arasında da kredi kalemlerine temerrüt faizi uygulanmasına yönelik talebinin yerinde olup olmadığına yöneliktir. Taraflar arasındaki sözleşmenin 43.5 maddesinde belirtildiği üzere taksitli ticari kredi taksitlerinden birinin vadesinde ödenmemesinin tüm kredi taksitlerini muaccael hale getireceği kararlaştırılmış olmakla birlikte, muacceliyet ve temerrüt farklı kurumlar olup, temerrüt davalıya gönderilen temerrüt ihtarında verilen mehlin dolmasına rağmen borcun ödenmemesi ile gerçekleşir. Para borçlarında temerrüdün sonuçlarından olan temerrüt faizi ise temerrüt tarihinden itibaren işlenmeye başlar. Öte yandan kat ihtarına yalnızca taksitli ticari kredi değil, iskonto ve kredili mevcuat hesabı kredileri de konu edilmiştir. Bu kredi kalemleri bakımından muacceliyet hesabın kat edilmesi ile oluşmuştur. Şu halde mahkemece hükme esas alınan bilirkişi raporunda kat tarihi ile temerrüt tarihi arasında her bir kredi kalemi yönünden akdi faiz işletilmesi yerinde olup davacı vekilinin bu yöndeki istinaf sebebi yerinde görülmemiştir.
 
@@ -174,6 +188,8 @@ Davacı banka tarafından genel kredi sözleşmesine istinaden davalı şirkete 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841977000) ⚠ Bedesten künyesindeki karar tarihi (24.11.2022) metindeki hüküm tarihiyle (25.11.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; alacağın rehinle temin edilmemiş olması ve mevcut kanıtlara göre istem kanuna uygun görülmüş olmakla, 25.497.208,23-TL alacağın %15'ine tekabül eden 3.824.581,23-TL teminat karşılığında İİK.'nin 257/1 maddesi gereğince borçluların menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacaklarından borca yetecek miktarın İcra İflas Kanunun koyduğu sınırlar içinde (Tahsilde tekerrür olmamak üzere) ihtiyaten haczine karar verilmiştir.
 

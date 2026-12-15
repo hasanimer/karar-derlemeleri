@@ -30,6 +30,8 @@ Yüklenici ve satıcı davacıların peşinat olarak verilen 160.000,00 TL bedel
 
 ## Ankara BAM 21. HD 2025/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130439100)
+
 Davalı vekili cevap dilekçesinde özetle; asıl borca itirazları bulunmadığını, ancak istenen faizin fahiş olduğunu bildirip davanın reddini savunmuş, diğer davalılara usulüne uygun tebligat yapılmasına rağmen davaya cevap vermemişlerdir.
 
 …
@@ -52,6 +54,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İzmir BAM 20. HD 2025/66 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111327000)
+
 Davalı tarafa usulüne uygun olarak tebligat yapılmış olup, ancak savunma ve delil sunmadığından, davayı inkar etmiş sayıldığı görülmüştür.
 
 …
@@ -70,6 +74,8 @@ Davalı vekilinin İzmir 2. Asliye Ticaret Mahkemesi'nin 07/10/2021 tarihli, 202
 
 ## İzmir BAM 11. HD 2024/2160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099456800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, ihtiyati haciz talebinin kısmen kabulü ile, ihtiyati haciz isteyenin talebinin ... yönünden kanuna uygun görüldüğünü, borcun vadesinin geldiğini ve rehinle temin edilmediğinin anlaşıldığından, İ.İ.K.'nun 257.maddesi uyarınca menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacaklarının tahsilde tekerrür etmemek kaydıyla 929.570,93 TL borca yeter miktarının yasal sınırlamalar göz önünde tutularak ihtiyaten haczine, kefil ... yönünden kefilin evli olup olmadığı, tacir olup olmadığı ve eş rızası alınıp alınmadığı anlaşılmadığından kefil ... yönünden ihtiyati haciz talebinin reddine, karar verilmiştir.
 
 …
@@ -83,6 +89,8 @@ Somut olayda, dosyada bulunan Ticaret Sicil Gazetesi örneğinden kefilin asıl 
 İhtiyati haciz isteyen(alacaklı) vekilinin istinaf başvurusunun KABULÜ ile İzmir 6. Asliye Ticaret Mahkemesinin 15.10.2024 tarih 2024/1493 D.İş sayılı kararının kefil ... yönünden KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2024/2150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099645000)
 
 Davalı vekilinin cevap dilekçesinde özetle; açılan davanın haksız ve yersiz olduğunu, öncelikle davanın yetkisiz yer mahkemesinde açıldığını, Mersin Mahkemeler'inin yetkisinin bulunmadığını, yetkili mahkemenin Malatya Mahkemeleri olduğunu, icra takibinde İcra Dairesi'nin yetkisine itiraz edilmemiş olması, o yerdeki Mahkemeyi de yetkili hale getirmediğini, borçlunun yetkiye itiraz etmemesi icra takibinde sadece İcra Dairesi'nin ve Tetkik Mercii'nin yetkisini kesinleştireceğini, genel mahkemede açılan itirazın iptali davasındaysa borçlu her zaman yetki itirazında bulunabileceğini, davanın derdestlik nedeni ile reddedileceğini, davacı banka davalılar aleyhine aynı konu ile ilgili olarak ....
 
@@ -102,6 +110,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 
 ## İzmir BAM 11. HD 2024/1958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088739800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı bankanın dava dışı üçüncü kişinin kredi borçlarına davalının müteselsil kefil olduğu iddiası ile davalı hakkında icra takibi başlattığı, davalının hakkında yapılan icra takibine kefaletin geçersiz olduğu gerekçesiyle itiraz ettiği, davacının itirazın iptalini istediği, 6098 Sayılı Yasanın 584/1 maddesinde kefalette eşin rızasının düzenlendiği, davacı banka tarafından sunulan belgelerde, anılan yasa hükmünün belirlediği şartları taşıyan davalı eşinin rıza beyanının olmadığı, bu haliyle şekle aykırılıktan bahisle verilen kefaletin hükümsüz olduğu gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -115,6 +125,8 @@ Somut olayda, ...bank Karabağlar Şubesi ile dava dışı borçlu ... arasında
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084665400)
 
 Dava, kefalet sözleşmesinin aldatma (hile) nedeniyle geçersizliğinin tespiti,alacaklı bankaya kredi borcunun tahsili için verilen bono nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -147,6 +159,8 @@ Dosya kapsamında yer alan Ankara 54. Noterliği'nin 26/12/2018 tarih 65442 yevm
 
 ## Ankara BAM 21. HD 2024/1601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116891600)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -158,6 +172,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/1520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116851400)
 
 Davacı vekili dava dilekçesinde özetle; davacı banka tarafından dava dışı asıl borçlu ... Mak. Beton Sant.
 
@@ -184,6 +200,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğ
 
 ## İstanbul BAM 13. HD 2024/1473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072530600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 06/10/2021 tarih ve 2020/451 Esas- 2021/560 Karar sayılı kararında; "Dava, alacak davasıdır. Dava dilekçesi, cevap dilekçesi, taraflar arasında yapılan GKS örneği, eş rızasına ilişkin muvafakatname örneği, Beşiktaş ...
 
 …
@@ -196,6 +214,8 @@ vekili tarafından istinaf başvurusunda bulunulmuştur.
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071516800)
 
 …
 
@@ -216,6 +236,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden alacaklı 
 …
 
 ## İstanbul BAM 43. HD 2024/1341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071393900)
 
 …
 
@@ -243,6 +265,8 @@ Eskişehir Asliye Ticaret Mahkemesinin, 13/10/2020 tarih, 2019/750 Esas - 2020/5
 
 ## Ankara BAM 21. HD 2024/1235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104405200)
+
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin davacıya borçlarının bulunmadığını, faiz hesabının hatalı yapıldığını bildirerek davanın reddini istemiştir.
 
 …
@@ -267,6 +291,8 @@ Davacı banka ile davalı şirket arasında 17/04/2014 tarihli 3.000.000,00 TL l
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/1135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103365300)
 
 Davacı vekili dava dilekçesinde özetle; ... Bankası A.Ş.'nin şubesi tarafından; davalıların müşterek borçlu ve müteselsil kefil sıfatıyla imzalamış olduğu sözleşmelerine istinaden asıl borçlu ... Müh.
 

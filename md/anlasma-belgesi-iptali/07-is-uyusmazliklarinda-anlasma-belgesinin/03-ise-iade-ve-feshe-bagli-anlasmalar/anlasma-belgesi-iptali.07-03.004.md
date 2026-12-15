@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2022/10631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848222000)
+
 Davalı Bakanlık vekili cevap dilekçesinde; 17.08.2021 tarihli yetki tespiti yazısının 19.08.2021 tarihinde davacıya tebliğ edildiğini, itirazın süresinde olup olmadığının değerlendirilmesi gerektiğini, 6356 sayılı Sendikalar ve Toplu ...
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2021/14240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704488500)
+
 Davacı vekili dosyaya sunduğu dilekçe ile dava dışı ... Belediyesi ile davalı arasında alt üst işveren ilişkisi olduğundan bahisle ... Belediye Başkanlığının davaya davalı sıfatı ile dahil edilmesi için dilekçe vermiştir.
 
 …
@@ -49,6 +53,8 @@ Bu halde, davacının 4857 sayılı Kanunun 7036 sayılı Kanunun 11. maddesi il
 Arabuluculuk dava şartı olup, Kanunun açık hükmü gereği asıl işveren ile alt işverenin arabuluculuk görüşmelerine birlikte katılmaları zorunlu olduğuna göre, bu eksikliğin sonradan sadece taraflardan biri aleyhine arabulucuya başvurularak tamamlanması imkanı da bulunmamaktadır. Bu nedenle, davacı işçi asıl işveren ile alt işveren aleyhine birlikte arabulucuya başvurmadığı sürece, şekli anlamda zorunlu dava arkadaşlarından birinin yargılama sırasında davaya dahil edilmesi suretiyle yargılamanın sürdürülmesi söz konusu olamaz.
 
 ## Diyarbakır BAM 6. HD 2025/970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174348600)
 
 Dava, dava dışı işçiye davacı asıl işveren tarafından ödenen işçilik alacaklarından davalı alt işverenden rücuen tahsili istemine ilişkindir.
 
@@ -62,6 +68,8 @@ Ayrıca davacı .......... tarafından rücu davasına konu edilen boşta geçen
 1-) Davalı vekilinin istinaf isteminin KISMEN KABULÜNE, İlk Derece Mahkemesinin yukarıda anılan kararının 6100 sayılı HMK m. 353(1)-a-6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052413700)
 
 Dava, taraflar arasındaki hizmet alım sözleşmesi ve davacının dava dışı işçiye ödediği kıdem taminatının rücuen tahsili istemine ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636403100)
+
 …
 
 : TTK 1288 maddesi " Çatma gemilerden birinin donatanının veya gemi adamlarının kusurundan ileri gelmişse, zararı o geminin donatanı tazmin etmek zorundadır" 1289– madde ise (1) Çatma, çarpışan gemilerin donatanlarının veya gemi adamlarının kusurlarından ileri gelmişse, bu gemilerin donatanları, çatma yüzünden gemilerin veya gemide bulunan eşyanın uğradıkları zarardan kusurlarının ağırlığı oranında sorumludur. Bununla beraber, duruma göre, bu oranın saptanması mümkün olmaz veya tarafların aynı derecede kusurlu olduğu ortaya çıkarsa, taraflar eşit oranda sorumlu tutulurlar. Bu tazminat istemleri bakımından, donatanların üçüncü kişilere karşı olan sorumluluğu müteselsil değildir." hükmünü haizdir. Mahkemece alınan 08.06.2017 tarihli raporda davalı ... teknesi kaptanının kusurunun bulunmadığının belirtildiği, 28.02.2018 tarihli ek raporda kök rapordaki görüşün değişmediği, davacının itirazı doğrultusunda alınan 28.08.2018 tarihli heyet raporunda "Neden ileri geldiği anlaşılamayan çatmada kusur durumlarının belirlenmesi mümkün olmadığından çatmanın kusursuz çatma niteliği kazandığı konusunda rapor verildiği anlaşılmıştır.
@@ -31,6 +33,8 @@ Bilirkişi kurulu raporunda önceki rapor,temin edilemeyen kamera kayıtları ve
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2020/1999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608716400)
 
 24.05.2016 tarihli duruşmadaki yeminli beyanında, kendisinin müflis şirkette 5 yıl süreyle sigortalı işçi olarak çalıştığını, davacının ise 2005 yılında fabrikada işçi olarak işe başladığını, davacının üretimde çalıştığını, daha sonra teknik bölüme geçtiğini, aynı fabrikada birlikte çalıştıklarını, cumartesi günü çalıştıklarını, pazar günü istirahat edip dini bayramlarda çalışmadıklarını, kendisi ve davacının sabah 08:00 ile akşam 18;30 saatleri arasında çalıştığını, öğle saatinin günde bir saat olduğunu, haftanın 6 günü düzenli olarak çalıştıklarını aynı konuda dava açtığını beyan etmiştir.
 17.07.2015 tarihli bilirkişi raporunda, SGK cetveline göre davacının, 01.08.2005-27.02.2014 tarihleri arasında davalı işyerinde çalıştığı, davacı vekilinin ücretinin 1.896,74 TL olduğunu belirttiği ve 2014 yılı ücretinin bu miktar olduğu anlaşıldığından davacının son ücretinin bu miktar olarak kabulünün gerektiği, davacı tanıklarının aynı konuda dava açtıklarını belirttikleri, tanıkların işveren hakkında aynı konuda dava açtıkları anlaşıldığından beyanlarının nazara alınmasının Yargıtay ilke kararları gereği mümkün olmadığının düşünüldüğü, ancak tanıkların çalışma saatini 08;00 - 18;30 olarak belirtmeleri ve söz konusu çalışma saatlerinin normal çalışma saati olması nedeni ile takdir ve değerlendirme mahkemeye ait olmak üzere bu çalışma süresine göre davacının 4857 sayılı yasanın 41. maddesine göre fazla çalışma süresinin 45 saati aşan çalışmalar olduğundan haftalık çalışma süresinin bu süre mahsup edilmek suretiyle haftalık fazla çalışmanın belirleneceği, davalı vekili zamanaşımı itirazında bulunduğundan ve ücret alacaklarında zamanaşımı süresi 5 yıl olduğundan dava tarihi itibariyle 05.01.2015-5 =05.01.2010 tarihinden önceki alacakların zamanaşımına uğradığından hesaplamanın bu
@@ -45,6 +49,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istin
 
 ## İstanbul BAM 13. HD 2020/1446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616184100)
+
 Miktarlı senetlerin davacı tarafa 29/02/2016 tarihinde verilerek borcun kapatıldığı, davalı ticari defterlerinde kayıtlı olan bu senetlerin davacı ticari defterlerinde kayıtlı olmadığı belirtilmiştir.HMK 266 maddesindeki "Mahkeme, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden bilirkişinin oy ve görüşünün alınmasına karar verir..." ve yine HMK 282 maddesindeki "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir, yasal düzenlemeleri de gözetildiğinde davacı vekilinin bilirkişi raporunun hüküm kurmaya elverişli olmadığına yönelik istinaf sebebi dosya kapsamı itibariyle yerinde görülmemiştir.Davacı vekili, davalı vekili tarafından ibraz edilen belgelerin sonradan düzenlendiği ve gerçeği yansıtmadığını, belgeleri imzalayan davacı şirket yetkilisi ... şirket ortaklarının almış olduğu 17.05.2016 tarihli kararla hisselerini şirketin şuandaki yetkilisi olan ...’e devrettiği, bu hisse devrinin 15.07.2016 tarih ve 9116 sayılı Ticaret Sicil Gazetesi’ nin 30. sayfasında yayınlandığını beyan etmiş ise de ibraz edilen belgelerin düzenlenme tarihlerinin 01/03/2016 tarihi olup hisse
 devrinden önceki döneme ait olduğu, belgelerin noterce onaylanma tarihlerinin hisse devri tarihinden sonraki tarih olmasının belgelerin sonradan düzenlendiğine karine teşkil etmeyeceği, davalı ticari defterlerinde senetle ödeme tarihinin 29/02/2016 tarihi olarak da kayıtlı olduğu, davalı ticari defterlerininde bilirkişi raporuna göre TTK. Hükümlerine uygun tutulmuş olup sahibi lehine delil olma özelliği olduğu, bu belgelerin aksi ispat edilinceye kadar geçerli olduğu, davacı vekili tarafından aksi yönde delil ibraz edilmediği, davacı delilleri arasında yemin delilininde olmadığı, HMK 282. maddesine göre bilirkişi raporuna itiraz mahkemece diğer delillerle birlikte değerlendirmiştir. HMK'nın 146.maddesine göre hakim delillerden davanın yeterince aydınlandığı kanaatine varırsa tahkikatı bitirebilir. Bu hükümle birlikte değerlendirildiğinde yeni bir bilirkişi raporu alınması gerekmemektedir.
 
@@ -54,6 +60,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; A- Davacının ek karara yönelik is
 
 ## İstanbul BAM 12. HD 2020/1118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613534900)
+
 Davadan sonra gerçekleşen olguları gerekçe göstererek haksız rekabetin gerçekleştiği yolunda ki sonuç kanaat , rapor içeriğinde ki tesbitleriyle de örtüşmemektedir.Bu sebeble raporlar arasında bir çelişki bulunmamaktadır.Her davanın; dava tarihinde ki durum ve koşullara göre değerlendirilmelidir.Davalı şirketin davacı şirketten kazandığı müşterilerin sektöre ilk defa giren, ihracat yapan şirketler olmadığı, daha evvel de taşımalarını davacıya yaptırdıkları, davacının fiyatını bildikleri, sektöre yeni giren bir firma alternatif olduğunda yapacakları pazarlıkta davacının fiyatını da kullanacaklarının tabiidir.Müşteri teminin de sadece fiyat bilgisine de ihtiyaç olmadığı, zikredildiği üzere sektörde her ay başında en az 4 ayrı firmadan teklif aldığını beyan eden şirkette olduğu gibi müşterilerin daima alternatif bilgileri araştıracakları izahtan uzakdır.Taşıyıcının sorumlulukları gözetildiğinde müşterinin malını en güvenli şekilde göndermek ve en ucuza işi yaptırmak istemesinin de ticari hayata uygun bir davranıştır.Davalı gerçek kişilerin,davacı ile iş sözleşmelerinde geçerli bir rekabet yasağı hükmü bulunmadığının her iki bilirkişi kurulu tarafından tesbit edildiği, davacı şirketin
 personel sayısı ve iş hacmi gözetildiğinde davacı açısından vazgeçilemez personel nitelikte ve sayıda olmadıkları, esasen bu konuda bilirkişi raporları arasında bir çelişki mevcut olmadığı, bilirkişi raporunun takdiri delil olduğu,davalıların haksız rekabet teşkil eden eylemlerinin kanıtlanamadığı, gözetildiğinde davanın reddine ilişkin hükümde isabetsizlik bulunmadığından davacı vekilinin istinaf sebebleri yerinde görülmemiştir.
 
@@ -62,6 +70,8 @@ personel sayısı ve iş hacmi gözetildiğinde davacı açısından vazgeçilem
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusunun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577218600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi 10/04/2018 tarih ve 2016/470 Esas, 2018/285 Karar sayılı kararında; "...Dava konusu olayda ayrıca yükün taşıyıcısı da sigortalının kendisidir. ICC (A) 1.1.82 Enstitü yük klozları yük sahibine verilen teminatları düzenlemekte olup, taşıyıcı ve yükün saklanmak ya da korunmak üzere bırakıldığı diğer kişiler yararına kullanılamaz.
 
@@ -75,6 +85,8 @@ HMK 282 maddesindeki "Hakim bilirkişinin oy ve görüşünü diğer delillerle 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577135400)
 
 Davalılar ..., ..., ... ve ... vekili cevap dilekçesinde özetle; davalıların 04/01/2013 tarihli sözleşme gereği ödemeleri yapmaya başladıklarını ancak bir süre sonra davacı tarafından prokolde belirtilen şartların yerine getirilmemesi üzerine, şifahen araştırma yapıldığını ve 04/01/2013 tarihli sözleşmenin sözleşme tarihi itibarı ile hukuken faaliyette bulunmayan ve 27/07/2008 tarihinden itibaren organsız kalmış olan ve şirketi temsil kabiliyeti ve yetkisi olmayan davacı tarafından imzalandığının öğrenildiğini, bu nedenle davacıya Beyoğlu ...Noterliğinin 29/07/2013 tarih ve ... yevmiye nolu ihtarnamesinin gönderildiğini, davacı tarafa ihtarnamede belirtilen eksikliklerin tamamlanması için 10 günlük süre verildiğini, ancak davacı tarafından bir kısım eksiklikler giderilmiş ise de işbu tarihe kadar ...
 
@@ -92,6 +104,8 @@ Davalılar ..., ..., ... ve ...'nın istinaf başvurusunun 6100 Sayılı HMK'nı
 
 ## İstanbul BAM 12. HD 2019/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548729500)
+
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece; davacının muayene ve ihbar yükümlülüğünü yerine getirdiği, bilirkişi raporundaki tespitler ile ayıbın davalı tarafça bilinmesi gereken ayıplardan olduğu, süresi içerisinde ayıbın bildirilmediğinden sorumluluğunun bulunmadığının iddia edilemeyeceği, bilirkişi raporu ile makinenin tasarım, dizayn, kullanılan sistemler, malzemeler ve imalat açısından ayıplı olduğu, makinenin üzerinde değişim yapılmasının aslından daha pahalı hale gelmesine sebebiyet vereceği, kullanılmasının İşçi Sağlığı ve Güvenliği bakımından uygun olmadığı, makineden beklenen faydanın sağlanamayacağı davacı alıcının kendisine tanınmış seçimlik haklarından sözleşmeden dönmeyi talebe hak kazandığı gerekçesiyle davanın kısmen kabulü ile, taraflar arasında satıma konu makinenin ayıplı olduğunun tespiti ile mal bedeli olarak verilen çekler nedeniyle davacının borçlu olmadığının tespitine, bu çeklerin davalıya ödendiği anlaşılmakla toplam 32.000-TL nin satıma konu makinenin iadesi tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, taraflar arasında satıma konu makinenin söküm ve taşıma işlemleri davalıya ait olmak üzere davalıya iadesine, davacının tarafın
 tazminat talebinin sübut bulmadığından reddine karar verilmiştir.
@@ -107,6 +121,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2019/1317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533657000)
+
 Dava, acentelik sözleşmesi olarak nitelenen sözleşmenin haksız feshedildiği iddiasıyla; muaccel komisyon alacağı kaybı, kar kaybı, portföy tazminatının belirlenerek tahsiline yönelik belirsiz alacak davasıdır.
 
 …
@@ -117,12 +133,16 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı ve davalının istinaf ba�
 
 ## İstanbul BAM 8. HD 2019/864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498557400)
+
 İtiraz Hakem Heyetince itirazın reddine ve hükmedilen miktarın 5684 sayılı kanunun30/12 hükmü uyarınca 40.000,00-TL'nin altında olması itibariyle kesin olarak karar verildiği,anlaşılmıştır. Taraflar arasında tahkim komisyonunda görülen önceki dava kısmi dava olup. kısmi davada verilen hüküm, sadece kısmi dava konusu yapılan alacak için kesin hüküm ifade eder. Alacağın, kalan kısmı için açılan ve görülmekte olan ek davanın konusunu oluşturan alacak için ise kesin hüküm oluşturmaz. Ancak şartları varsa kesin delil olarak değerlendirilebilir. Kısmi davada alacağın bir kısmı dava konusu yapıldığı için hakem heyetince, bilirkişi raporu hüküm altına alınan miktarı haklı gösteriyor ise, tarafların bu konudaki bilirkişi itirazları üzerinde durulmadan kısmi davayı karara bağlamış olabilir. (Yargıtay 17.HD'nin 2013/5693 esas-2014/7588 karar sayılı emsal içtihadı) Somut olayda, taraflar arasında görülen kısmi davada, davalı taraf bu dosya kapsamında bulunan kusur bilirkişi raporuna itiraz etmiş olup, hükme esas alınan kusur bilirkişi raporu ile belirlenen diğer hususların, kararın kesin olarak verilmesi nedeniyle tüm yargısal denetim yollarından da geçmediği anlaşılmıştır.
 Bu durumda, kısmi davada temin edilen ve sigorta eksperi tek bilirkişi tarafından düzenlendiği anlaşılan kusur bilirkişi raporu, takdiri delil niteliğinde olup ek davada karar verecek makamı bağlamaz. Görülmekte olan ek davada ... Fak.Öğretim Üyeleri arasında seçilen, konusunda uzman olan bilirkişiler tarafından düzenlenen olaya uygun, denetime imkan veren gerekçeler içeren 12/06/2017 günlü heyet raporunda, sigortalı araç sürücüsünün kazanın meydana gelmesinde kusursuz olduğu belirtildiğine göre, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen davanın reddine ilişkin kararında ve gerekçesinde herhangi bir isabetsizlik tespit edilemediğinden, davacı vekilinin istinaf başvurusunun esastan reddi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
 
 HÜKÜM: Gerekçe uyarınca;1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 30/06/2017gün ve 2017/İ.1598-2017/İHK.2315 sayılı kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK.353/1-b/1 madde gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2019/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488250300)
 
 Davalı savunmasında özetle; taşımanın yurtiçinde yapıldığı için CMR hükümlerinin uygulanamayacağını, müvekkili şirkete sorumluluk yüklenemeyeceğini, kusurun karşı tarafta olduğunu, yetersiz ambalajlama ve yetersiz etiketleme durumlarında taşıyıcıya sorumluluk yüklenemeyeceğini, zararın tamamından da sorumlu tutulamayacaklarını, kendileri tarafından sigorta şirketine ihbarda bulunulduğunu, sigorta şirketi tarafından ödenecek miktarın belirlendiğini, bu miktarı ödemeye hazır olduklarını bildirdiklerinden bu miktar bakımından davalının mütemerrit olduğunu belirterek, davanın reddine ve davanın sigorta şirketine ihbarına karar verilmesini talep etmiştir.
 
@@ -137,11 +157,15 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 14. HD 2019/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485803700)
+
 Bölgesi sınırları dahilindeki çalışması için rekabet etmeme taahhüdünde bulunduğu ve işten ayrıldıktan sonra davacı ile aynı iş kolunda faaliyet gösteren yeni işvereni nezdinde aynı pozisyonda çalışmaya başladığı, davacı şirketin satış sorumlusu konumunda olan davalının davacı şirketin müşteri çevresi hakkında bilgi edindiği ve bu bilgilerin kullanımının davacı şirket aleyhine zarar doğurabilecek nitelikte olduğu gözetildiğinde ilk derece mahkemesi ve kararı yerinde olduğu gibi, HMK'nın 282. Maddesi uyarınca, bilirkişi raporu takdiri delil olup, mahkemece gerekçesi yazılmak suretiyle bilirkişi raporundaki tespitlere de yer verilerek hüküm tesisinde isabetsizlik görülmediğinden davacının yerinde olmayan bütün istinaf sebeplerinin reddi gerekmiştir.Açıklanan bu gerekçelerle, HMK 353/1.b.1. maddesi uyarınca dosya üzerinde yapılan inceleme sonucunda, davalının istinaf başvurusunun esastan reddine dair aşağıdaki karar verilmiştir.
 
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK 353/1.b.1.maddesi uyarınca, davalının istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2019/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477984800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İstanbul 7. Asliye Ticaret Mahkemesi' nin 22/02/2018 tarih ve 2016/1260 Esas - 2018/125 Karar sayılı gerekçeli kararı ile; " ...
 
@@ -157,6 +181,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvuru
 
 ## İstanbul BAM 14. HD 2019/144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477983300)
+
 Davacı tarafından yanlış yakıt konulması nedeniyle araçta meydana gelen ve araç sahibine ödenen zarar tutarının davalılardan tahsili istemli açılan davada, mahkemece davanın kısmen kabulüne karar verildiği, karara karşı davalı ... Petrol Ofisi A.Ş. vekilince istinaf başvurusunda bulunulduğu anlaşılmaktadır.İstinaf incelemesi HMK'nın 355. maddesi uyarınca istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır.Mahkemece davalıların motorin ile çalışan araca benzin koymakla asli kusurlu oldukları, araç depolarına akaryakıt doldurma işini günlük meslekleri gereği ifa eden davalılar bakımından zararlandırıcı sonucun meydana gelmesinde ağır kusurlu bulundukları, davacının da akaryakıt alımı sırasında doğru akaryakıt dolumunun sağlanması için gereken asgari dikkat ve özeni göstermediğinden müterafık kusurlu olduğu gerekçesiyle, davanın davalı müterafık kusuruna göre kısmen kabulüne karar verildiği anlaşılmaktadır. Davacı ile davalı ...
 Petrol Ofisi A.Ş. arasında 27.09.2013 tarihli Auto Matic satış sözleşmesi imzalandığı, davalının bayisi olan diğer davalı .... tarafından işletilen istasyondan dava konusu araca 22.06.2014 tarihinde benzin yerine hatalı akaryakıt (benzin) dolumu yapıldığı ihtilafsızdır. HMK'nın 282. maddesinde, hakimin, bilirkişinin oy ve görüşünü diğer deliller ile birlikte serbestçe değerlendireceği düzenlenmiştir. Bilirkişi raporu takdiri delil olup, mahkemece konusunda uzmanlarından oluşan bilirkişi kurulundan alının kök rapor ve itirazlar kapsamında alınan ek raporundaki tespitler de dikkate alınıp, gerekçesi yazılmak suretiyle hüküm kurulduğu anlaşılmaktadır. Buna göre davalı vekilinin mahkemenin kendi içinde çelişkilerde içerdiğini ileri sürdüğü bilirkişi raporuna göre karar verdiği yönündeki istinaf nedeni yerinde değildir.
 Davalı vekilinin rapora itiraz dilekçesinde de belirttiği üzere, 27.09.2013 sözleşme tarihinde araca sisteme kayıtlı yakıtın doğru şekilde motorin olarak tanımlı olduğu, daha sonra 05.11.2013 tarihinde davacı tarafça tanımlı yakıt cinsinin değiştirildiği ve sistemi tüm yakıt türlerine açık hale getirdiği ileri sürülüp bu yönüyle zarardan sorumlu görülemeyecekleri ileri sürülüp karar istinaf edilmiştir. Davalı vekilinin bu iddiasının doğru olması halinde dahi, davalı tacir olup, bilirkişi rapor içeriklerinde de belirtildiği üzere; bu şekilde işleyen bir sistemde araca ilişkin önemli bilgilerin sistem yöneticisi konumunda olan davalı tarafça girilmesi, son kullanıcıya araç yakıt türünü değiştirme veya tanımlama yaptırmaması gerekir. Davalı ... Petrol Ofisi A.Ş.'nin bayisine yönelik gözetim ve denetim yükümlülüğünü gereği gibi yerine getirmemesi sebebiyle bayisinin kusurundan kaynaklı hasardan da müteselsilen sorumlu olacaktır ( Yargıtay 19 HD 2007/1104 E 2007/6879 28.06.2007 T.). Davalı vekilinin bu yöndeki istinaf nedenleri yerinde görülmemiştir.
@@ -166,6 +192,8 @@ Davalı vekilinin rapora itiraz dilekçesinde de belirttiği üzere, 27.09.2013 
 HMK'nın 353/1.b.1. maddesi uyarınca, davalı ... Petrol Ofisi A.Ş. vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2018/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406418300)
 
 Davacı vekili dava dilekçesi ile, müvekkili ile davalı arasında akdedilen "Taşıma Hizmetleri sözleşmesi" gereğince müvekkilinin davalı şirkete vermiş olduğu akaryakıt nakliye hizmeti karşılında düzenlemiş olduğu faturaların bedelleri davalı tarafından ödenmemesi üzerine Bakırköy .. İcra Müdürlüğü'nün... Esas sayalı dosyasından icra takibi yapıldığını, icra takibine itiraz edilerek durdurulduğunu ileri sürerek, itirazın iptaline, takibin devamına, müvekkilinin alacağının likit ve muaccel olduğundan haksız itiraz nedeniyle davalı şirketin %40'tan aşağı olmamak üzere icra inkar tazminatıyla cezalandırılmasına, yargılama giderleri ve vekalet ücretinin de davalı şirkete yüklenmesine karar verilmesini talep etmiştir.
 
@@ -180,6 +208,8 @@ HMK 282 maddesindeki "Hakim bilirkişinin oy ve görüşünü diğer delillerle 
 Davacı/karşı davalı vekili ve davalı/karşı davacı vekilinin istinaf başvurularının 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2018/262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398007500)
 
 Davacı vekili, müvekkilinin davalı banka nezdindeki... numaralı hesabından 05.10.2012 tarihinde 29.700 TL, 18.01.2013 tarihinde 51.000 TL, 24.01.2013 tarihinde 40.000 TL, 31.01.2013 tarihinde 172.000 TL, 27.02.2013 tarihinde 7.580 TL, 28.02.2013 tarihinde 10.500 TL, 21.03.2013 tarihinde 60.000 TL ve 22.03.2013 tarihinde 23.000 TL olmak üzere toplam 8 adet sahte talimatla 393.780,00 TL'nin çekildiğini, bu talimatlardaki imzaların müvekkiline ait olmadığını, çıplak gözle dahi imzanın sahteliğinin fark edilebildiğini, bu talimatlara istinaden ödeme yapılırken müvekkilinden teyit alınmadığını, sahteciliğin öğrenilmesi üzerine müvekkilinin zararın tazmini için davalı bankaya ihtarname keşide ettiğini, ancak bir sonuç alınamadığını, davalı bankanın talimatlara ilişkin hiç bir inceleme ve araştırma yapmadığını, özen yükümlülüğüne uymadığını, kendisinden beklenilen dikkat ve özeni göstermediğini ileri sürerek 393.780,00-TL’nin zarar tarihlerinden itibaren ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -196,6 +226,8 @@ Dosyada alınan her iki bilirkişi raporunun, somut olaya ilişkin maddi vakıa 
 HMK 353/1.b.1.maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının esastan reddine …
 
 ## İstanbul BAM 13. HD 2018/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396075500)
 
 Davacı vekili dava dilekçesi ile; davacının davalı şirkette 1.TL nominal değerde 10.297,920 adet A grubu hisse sahibi olduğunu, davalı şirkette her biri l TL / nominal değerden oluşan 68.652.800 adet hisseye karşılık 68.652,800.TL olup 4 grup hisse bulunduğunu, A grubu hisselerin davacıya ait olduğunu, B grubu hisselerin A.F ..ı ve E.E, ..’ya , C Grubu hisselerin ...Gayrimenkul A.Ş. ve L.... D grubu hisselerin .. A.
 

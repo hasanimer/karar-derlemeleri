@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2021/2078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704659100)
+
 …
 
 : Dava, İİK'nın 67.maddesine dayalı olarak açılan itirazın iptali davasıdır. Davacı yediemin ücret sözleşmesi kapsamında oluşan alacağa dayalı olarak başlattığı icra takibine itiraz üzerine itirazın iptali davası açmış; davalı, davanın haksız olduğundan bahisle reddini talep etmiştir. İlk derece mahkemesi tarafından; "... taraflar arasında saklama sözleşmesi bulunduğu, tarafların sözleşme özgürlüğü gereğince ücreti serbestçe kararlaştırabilecekleri, tarafların ücreti sözleşme ile kararlaştırmış olmaları nedeniyle Adalet Bakanlığı Yönetmelik hükümlerinin uygulanamayacağı, haczedilen malların değeri ile ortaya çıkan yedieminlik ücreti arasında açık bir nispetsizlik bulunması nedeni ile TBK 52 uyarınca hakkaniyet gereği bilirkişi tarafından tespit edilen bedel üzerinden %25 oranında hakkaniyet indirimi yapılarak alacağın 40.163,00 TL hesaplandığı buna göre bu kısım üzerinden davalı tarafın itirazının iptaline, alacağın yargılamayı gerektirmesi nedeni ile icra inkar tazminatı talebinin reddine" karar verilmiştir. Karara karşı her iki tarafça istinaf kanun yoluna başvurulmuştur.

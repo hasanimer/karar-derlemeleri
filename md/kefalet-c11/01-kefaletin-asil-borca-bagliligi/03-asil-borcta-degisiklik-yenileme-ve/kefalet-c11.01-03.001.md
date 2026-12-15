@@ -41,6 +41,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2015/1361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115709400)
+
 Davacı vekili, dava dilekçesinde, müvekkilinin dava dışı ... ile davalılar arasında akdedilmiş 15.1.2002 tarihli ve aylık 3.500 TL olan kira sözleşmesinin müşterek ve müteselsil kefili olduğunu,davalıların kira ilişkisinden kaynaklanan afaki hesaplamalarla bulduğu rakamlar üzerine bir de kabul edilemez oranda faiz hesaplamaları yaparak kiracı ile birlikte müvekkili aleyhine İstanbul 6.
 
 …
@@ -57,6 +59,8 @@ süresi ve kefilin sorumlu olduğu dönem içinde kaldığından davanın reddin
 S O N U Ç : Davalılar vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma ilamında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142842200)
 
 Davalı idare vekili asıl davada ve birleşen 2021/146 Esas sayılı davada cevap dilekçesinde özetle, İdare ile Sabuncubeli Yatırım ve İşletme A.Ş. arasında akdedilen sözleşmenin, finansmanı Görevli Şirket tarafından temin edilecek yatırımın, Görevli Şirket tarafından gerçekleştirilmesi, yine sözleşme ile belirlenen süre işletilmesi, işletme süresi sonunda da her türlü borçtan ari bakımlı ve çalışır durumda idareye devrini öngören kendine özgü yapısı olan bir sözleşme olduğunu,Yap-İşlet-Devret modeli ve sözleşmesi gereği; sözleşmenin imzalanmasını müteakip Görevli Şirketin yatırımın gerçekleşmesi için gerekli finansmanı temin ettiğinde kreditör ile imzaladığı kredi sözleşmesini idareye sunacağını, Görevli Şirketin yatırım süresince yaptığı işler karşılığını kreditörden alacağını, kullanılan kredinin geri ödemesinin de yatırımın işletmeye açılması ile elde edilen gelirlerden Görevli Şirket tarafından yapılacağını, ancak sözleşmenin herhangi bir nedenle sona ermesi halinde, kullanılan kredinin İdare veya Hazine Müsteşarlığı tarafından üstlenileceğini, bu projede de üstlenim ve fesih şartlarını düzenleyen, davalı idare, ana kredi kuruluşu sıfatıyla Ziraat Bankası...Şubesi (Banka) ve
 Görevli Şirket arasında “Uygulama Sözleşmesine İlişkin Doğrudan Hükümler ve Borç Üstlenim Sözleşmesi (Borç Üstlenim Sözleşmesi)” imzalandığını, bu sözleşmenin 6.5. maddesinin “İdare ve Görevli Şirket, Uygulama Sözleşmesini akdederken, Proje'nin finansmanının önemine binaen Görevli Şirket'in Kredi Sözleşmesi tahtındaki yükümlülüklerinin de Görevli Şirket'in Uygulama Sözleşmesi altında ve Proje'ye ilişkin asli yükümlülükleri arasında yer alması gerektiği anlayışıyla söz konusu yükümlülükleri de Uygulama Sözleşmesi tahtında kapsamak niyetinde olduklarını beyan ederler.
@@ -80,6 +84,8 @@ Ayrıca sözleşmenin 17. maddesi uyarınca müşavir şirket ücretlerinin dava
 
 ## Yargıtay 6. HD 2024/2113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095318800)
+
 İlk derece mahkemesince, alacağın tereke masasına kayıt ve kabulü davasında davacı TMSF’ ye devredilen dava dışı bankanın, dava dışı şirketlere kullandırmış olduğu kredilere sonradan düzenlenen ek protokolle ...'nun kefil olduğu, ...'nun vefatından sonra terekesinin tasfiyeye tabi tutulduğu, davacının kefalet nedeniyle ...'nun tasfiye masasına kaydı gereken toplam 40.309.916,44-TL'yi alacağı bulunduğu anlaşılmakla, davanın kısmen kabulü ile 40.309.916,44-TL'nin davacı alacağı olarak tereke tasfiye masasına kayıt ve kabulüne, karar verilmiştir.
 
 …
@@ -89,6 +95,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi kararına ilişkin taraflar vekillerinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2019/5771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514757600)
 
 Davacı; 07.10.2007 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi ile davalı şirkete kiralanan taşınmazda, 24.12.2014 tarihli ek protokol ile davalı ...'nın kiracının yükümlülüklerine kefil olduğunu, davalı şirketin taşınmazı tahliye ederek, taşınmazın anahtarını 23.11.2015 tarihinde davalı vekili tarafından teslim edildiğini, Kasım ayına ilişkin 23 günlük kira alacaklarına istinaden Elazığ 1. İcra Müdürlüğünün 2015/5364 esas sayılı dosyası ile takip başlatıldığını, davalıların itirazı üzerine takibin durduğunu belirterek itirazın iptalini davalıların %20’den aşağı olmamak üzere tazminata mahkum edilmesini istemiştir.
 
@@ -108,6 +116,8 @@ SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle davalıların sair temyiz
 
 ## Yargıtay 19. HD 2015/3641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195897000)
+
 Davalı vekili, müvekkilinin kefil olmadığını, asıl kredi borçlusu ile protokol imzalandığını bildirerek davanın reddini istemiştir.
 
 Mahkemece, benimsenen bilirkişi raporu doğrultusunda; davalının Genel Kredi Sözleşmesinde müştereken ve müteselsilen kefil olduğu, davalının ödemekle yükümlü olduğu miktarın ise 74.835.00 TL.olarak hesaplandığı gerekçesiyle, davanın kısmen kabulü ve kısmen reddi ile davalının itirazının kısmen iptaline, takibin 67.522.00 TL.asıl alacak ile 7.313.00 TL.işleyen faiziyle takibin devamına, % 40 tazminata karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -117,6 +127,8 @@ Kefaletin fer’iliği ilkesi gereği asıl borçluya tanınan atıfetten kefili
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/9816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97196600)
 
 Dava; erken tahliye tazminatının tahsiline yönelik icra takibine vaki itirazın iptal i istemine ilişkindir.
 
@@ -136,6 +148,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 19. HD 2013/19731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482076200)
+
 Davacı vekili, davalı ile dava dışı ... arasında yapılan 09.09.2003 tarihli 35.000 TL limitli kredi sözleşmesini müvekkilinin müşterek borçlu ve müteselsil kefil olarak imzaladığını, ancak limitin sonradan 140.000 TL'ye çıkartıldığını, ancak bu sözleşmeden sonra yapılan 31.03.2004, 30.11.2005 ve 21.03.2008 tarihli sözleşmelerde müvekkilinin kefil olarak imzasının bulunmadığını, müvekkilinin kefil olduğu sözleşmeden kaynaklanan borçların ödendiğini, davalının müvekkilinin imzası bulunmayan sözleşmeler gereğince kullandırılan kredinin tahsili için ... 2. İcra Müdürlüğü'nün 2008/4490 sayılı dosyasında icra takibi yaptığını ileri sürerek 09.09.2003 tarihli kredi sözleşmesinin müvekkili yönünden feshine, icra takibinden dolayı davalı bankaya borçlu olunmadığının tespitine, %40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -149,6 +163,8 @@ Dava konusu, 09.09.2003 tarihli genel kredi sözleşmesinin son sahifesinde dava
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/16423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029496400)
 
 Davacı vekili, davalılar tarafından davacı bankanın...Şubesi'nden dava dışı ...Tekstil A.Ş. firmasına usulsüz krediler tahsis edilmek ve kullandırılmak suretiyle banka zararına sebebiyet verildiğini, bu kredilerden kaynaklanan ve teminatsız olması nedeniyle tahsil kabiliyetinin bulunmadığı tespit edilen 4.093.683,00 TL alacağın 08.11.2001 tarihinden itibaren tasfiye olunacak alacaklar hesabına alındığını ileri sürerek, anılan meblağın 08.11.2001 tarihinden tahsil edileceği tarihe kadar bankaca bu tür kredilere uygulanan değişen oranlarda temerrüt faiziyle birlikte, dava tarihinden önce yapılan yaklaşık 1.730.000 Euro tahsilatın, tahsil tarihi gözetilerek hesaplanacak faiz alacağı ve masraflar da eklenerek fazlaya ilişkin hakları saklı kalmak ve tahsilde tekerrür olmamak kaydı ile, kararlara iştirakleri oranında davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -164,6 +180,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar ..., ..., ... ve ... vekille
 
 ## Yargıtay 12. HD 2012/12152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59991300)
+
 Somut olayda icra takibinin borçlularının S.G. S.. G.ve E. G.olduğu, borçlular S. G. ve S. G.hakındaki takibin kesinleştiği anlaşılmıştır. Şikayetçi K.Ş.’in 20.07.2005 tarihinde icra müdürlüğüne gelerek dosya borcuna icra kefili olduğu, ancak kefaletini herhangi bir borçluya hasretmediği görülmüştür. Bu nedenle icra kefaletinin bütün borçlular yönünden olduğunun kabulü gerekir. Bu durumda asıl borçlulardan S. G.ve S.. G.yönünden takip kesinleştikten sonra icra kefili K. Ş.e icra emri tebliğ edilmesinde herhangi bir usulsüzlük mevcut değildir. (Hukuk Genel Kurulu’nun 10.02.2010 tarih ve 2010/12-22 esas, 2010/60 karar sayılı kararı)
 
 Öte yandan icra kefili borçlu yönünden yenileme yapılarak takibin sürdürülmesinde de İİK.nun 78.maddesine aykırı bir yön yoktur. Çünkü borçluların her birinin sorumluluğu birbirinden bağımsız olup aralarında zorunlu takip arkadaşlığı söz konusu değildir. Bu nedenle de alacaklının yalnızca müşteki borçlu yönünden takibi yenileyerek devam etmesinde de yasaya aykırılık yoktur.
@@ -174,6 +192,8 @@ SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yuk
 
 ## Yargıtay 12. HD 2011/8050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56987000)
+
 İcra kefaleti kambiyo senedinden ayrı bir taahhüdü içerdiğinden Borçlar Kanunu’nun 125. maddesine göre, 10 yıllık zamanaşımı süresine tabi olup, icra kefilleri yönünden yapılan son işlem tarihinden, yenileme tarihine kadar bu zamanaşımı süresi gerçekleşmemiştir.
 
 O halde mahkemece, yukarıda açıklanan nedenlerle, borçlular (icra kefilleri) A.....M..... ve M... A....‘ün zamanaşımı itirazlarının reddi gerekirken yazılı gerekçeyle şikayetin kabulüyle icranın geri bırakılmasına karar verilmesi isabetsizdir.
@@ -181,6 +201,8 @@ O halde mahkemece, yukarıda açıklanan nedenlerle, borçlular (icra kefilleri)
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2009/8553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886112400)
 
 Bu durumda mahkemece 27.4.2005 tarihli “taslak ek protokolü" ile 26.11.2002 tarihli protokolün hükümsüz kılındığı, 27.4.2005 tarihli “taslak ek protokolü" hükümlerine de uyulmaması nedeniyle anılan protokolün 4/d maddesi uyarınca bu protokol hükümlerinden de borçlu ve müteselsil kefillerin yararlanma olanağının ortadan kalktığı ve uyuşmazlığın dava konusu genel kredi sözleşmeleri çerçevesinde çözümlenmesi gerektiği gözetilerek, takip tarihi itibariyle davacı banka alacağı saptanarak yapılan ayni ve nakdi her türlü ödemelerin de gözönünde bulundurulması suretiyle konusunda uzman kişilerden oluşturulacak üç kişilik bilirkişi kurulundan ayrıntılı ve Yargıtay denetimine elverişli rapor alınıp varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması isabetsiz olup, hükmün bu gerekçelerle bozulması gerekirken, ilamda yazılı gerekçelerle bozulmuş olduğu anlaşılmakla, taraf vekillerinin karar düzeltme istemlerinin kabulü gerekmiştir.
 

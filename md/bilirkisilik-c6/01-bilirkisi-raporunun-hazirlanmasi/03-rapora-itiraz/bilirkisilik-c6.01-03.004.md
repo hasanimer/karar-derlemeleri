@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2023/5290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010855200)
+
 İlk Derece Mahkemesince, bozma ilamına uyularak yeniden yapılan yargılama sonucunda, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -40,6 +42,8 @@ Davacı ... İdaresi vekili, davalı Hazine vekili ve davalı ... vekilinin temy
 
 ## Yargıtay 9. HD 2023/4520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899741800)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -55,6 +59,8 @@ Dairemizin 22.02.2022 tarihli kararı ile gerek kök raporda gerekse ek raporda 
 Davalı tarafın, temyiz olunan İlk Derece Mahkemesi kararına yönelik temyiz itirazının kabulü ile İlk Derece Mahkemesi kararının, hüküm fıkrasının (1) numaralı bendinde yer alan "bilirkişi raporunda belirlenen ödeme tarihlerinden itibaren" ibaresinin hükümden çıkartılarak yerine "1.000,00 TL'sine dava tarihinden bakiyesine ıslah tarihinden” ibaresinin eklenmesi suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 7. HD 2023/4495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969001700)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın terditli tenkis talebi yönünden kabulüne karar verilmiştir.
 
@@ -72,6 +78,8 @@ Bir tarafın bilirkişi raporuna itiraz etmemesi ile diğer taraf lehine usulî 
 
 ## Yargıtay 6. HD 2023/3409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990865300)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkilleri ile davalı arasında 27.10.2010 tarihinde düzenlenen sözleşme ile, müvekkillerine ait arsa üzerine inşaat yapımının kararlaştırıldığını, inşaatın süresinde tamamlanmadığını, bu nedenle müvekkillerinin hem ödenen kiralar hem de elde edemedikleri kira bedelleri nedeniyle kazanç kaybına uğradıklarını ileri sürerek, inşaatın keşif yapılmak suretiyle eksikliklerinin tespiti ile nama ifaya izin verilmesini, müvekkillerinin doğmuş ve doğacak tüm zarar ve kayıpları için şimdilik 10.000,00 TL’nin tahsilini talep etmiştir.
 
 …
@@ -83,6 +91,8 @@ O halde mahkemece, 6100 sayılı Hukuk Muhakemeleri Kanununun 281/3. maddesi uya
 Yukarıda 2. bentte açıklanan nedenlerle davalı-karşı davada davacı vekilinin karar düzeltme isteminin kabulü ile hükmün Yargıtay 6. Hukuk Dairesinin 24.03.2023 tarih, 2022/777 Esas ve 2023/1213 Karar sayılı bozma gerekçesine ilave edilerek BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/2877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941654900)
 
 Mahkemece verilen karara karşı, davacılar ve davalılardan Gürsesli İnş. San. ve Tic.
 
@@ -100,6 +110,8 @@ Davacılar vekili istinaf dilekçesinde özetle; Enerjisa Enerji Üretim A.Ş. �
 
 ## Yargıtay 3. HD 2023/2459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976408900)
+
 Davacı; davalının abonesiz elektrik kullandığını, tahakkuk ettirilen kaçak elektrik bedelini ödememesinden dolayı başlatılan icra takibine haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini ve davalının asıl alacak üzerinden icra inkar tazminatına mahkum edilmesini talep etmiştir.
 
 …
@@ -115,6 +127,8 @@ Dairemizin 13.03.2019 tarihli ve 2017/14935 E., 2019/1976 K. sayılı ilamıyla;
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901532700)
 
 Davacı vekili dava dilekçesinde özetle; atlama kuleleri ihalesinin davalıya verildiğini, davalıya çeşitli tarihlerde hakedişleri ödendiğini, hakedişlerde sehven 500.000,00 TL fazla ödeme yapıldığının tespit edildiğini ileri sürerek bedelin ödeme tarihinden itibaren bankalarca uygulanan en yüksek faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
@@ -136,6 +150,8 @@ Bu durumda mahkemece yapılacak iş; HMK 281/3. maddesi gereğince gerçeğin or
 
 ## Yargıtay 10. HD 2023/1145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927556700)
+
 Davacılar vekili müteveffa sigortalının davalı işyerinde çalışırken 04.08.2015 tarihinde geçirmiş olduğu iş kazası sonrası yanmaya dayalı olarak organlarının iflas etmesi sebebi ile hayatını kaybettiğini, murisin kazanın oluşumunda kusurunun bulunmadığını ileri sürerek asıl dava dosyasının dava dilekçesinde eş ... için 500,00 TL maddi, 60.000,00 TL manevi, çocuk ... için 500,00 TL maddi, 40.000,00 TL manevi, anne ... ve baba ... için 35.000,00’er TL manevi, kardeşler ...,...,... için 25.000,00’er TL manevi tazminat'ın davalı ...
 
 …
@@ -151,6 +167,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 İlk Derece Mahkemesi gerekçeli kararının karar başlığında, gerekçe ve hüküm kısmında yer alan tüm "...polyester", "... Polyester San. A.Ş" ve "... Polyester Sanayi A.Ş" sözcüklerinin silinerek yerlerine geçmek üzere " ... Elyaf ve İplik San. A.Ş. (Son Ünvanı ...Recycle Sürdürülebilir Teknolojiler A.Ş.)" sözcüklerinin yazılması suretiyle İlk Derece Mahkemesi kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2023/713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894444800)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -172,6 +190,8 @@ Yukarıda 2,3,4,5 ve 6. paragraflarda açıklanan nedenlerle davalı vekilinin t
 
 ## Yargıtay 12. HD 2022/9385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815471400)
+
 Mahkeme kararında ve hükme esas alınan 25.03.2019 tarihli raporda bilirkişiler tarafından hangi tarih itibari ile değerleme yapılmış olduğu açıkça belirtilmemiş olup, borçlular tarafından icra müdürlüğünce alınan 13.12.2017 tarihli rapora itiraz edildiğinden iki yıllık süre, icra müdürlüğünce aldırılan rapordaki değerleme tarihi olan 13.12.2017 tarihinden başlayacağından, satış tarihi olan 05.03.2020 günü itibariyle İİK'nun 128/a-2. maddesinde öngörülen iki yıllık süre geçmiştir.
 
 …
@@ -179,6 +199,8 @@ Mahkeme kararında ve hükme esas alınan 25.03.2019 tarihli raporda bilirkişil
 SONUÇ: Borçlu şirketin temyiz isteminin kısmen kabulü ile, yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, istinaf talebinin esastan reddine ilişkin ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi’nin 07.04.2022 tarih 2022/632 E. - 2022/1050 K. sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 12. HD 2022/5978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783041100)
 
 Temlik eden alacaklı tarafından, genel nakdi ve gayri nakdi kredi sözleşmesine dayalı olarak genel haciz yolu ile başlatılan ilamsız icra takibinin kesinleşmesinden sonraki dönemde borçlunun icra mahkemesine şikayet yolu ile başvurarak; değişen oranlarda avans faizi uygulanarak dosya hesabının yapılması talebinin reddine ilişkin memurluk işleminin kaldırılarak, değişen oranlarda avans faizinin uygulanarak dosya hesabının yapılmasını talep ettiği, mahkemece, “Şikayetin kabulü ile, kapatılan ... 3.
 İcra Müdürlüğü'nün 2011/13842 E. sayılı dosyasında dava tarihi olan 07/10/2015 tarihi itibari ile davacı yönünden 38.754,68 TL asıl alacak, 13.590,78 TL %80 işlemiş faiz, 679,53 TL BSMV olmak üzere toplam 53.024,99 TL üzerinden takibin devamına, bu miktar haricinde kalan kısım yönünden İİK'nun 71/1. maddesi gereğince icranın geri bırakılmasına” karar verildiği, kararın alacaklı ve borçlu vekilleri tarafından temyiz edilmesi üzerine, Dairemizce, hükme esas alınan 29.01.2016 tarihli bilirkişi raporunda belirtilen 60.000 TL bedelli ipotekli taşınmaza ilişkin varsa takip dosyasının getirtilerek, tarafların bilirkişi raporuna vaki üm itirazlarının karşılanacak şekilde bilirkişiden ek rapor alınması gerektiğinden bahisle bozulduğu, bozma üzerine devam edilen yargılamada mahkemece aynı bilirkişiden alınan 15/06/2020 tarihli rapora dayanılarak, şikayetin kabulü ile; ... İcra Dairesinin 2019/35052 Esas (Kapatılan ...
@@ -189,6 +211,8 @@ Temlik eden alacaklı tarafından, genel nakdi ve gayri nakdi kredi sözleşmesi
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2022/4429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837220000)
 
 İlk derece mahkemesince, yüklenicinin sözleşmede belirlenen sürede edimini ifa etmediği, projeye aykırı havuz inşa etmesi nedeniyle davacının kâr kaybına dayalı müsbet zararı oluştuğu, diğer zararların isbatlanamadığı gerekçesiyle asıl davanın kısmen kabulü ile 92.516,00 TL geç teslimden kaynaklı, 70.000,00 TL projeye aykırı havuz inşaatı ve iki katlı yerine üç katlı bina yapılması nedeniyle 93.000,00 TL olmak üzere toplam 255.816,00 TL’nin tahsiline, karşı ve birleşen dava yönünden ise sözleşmeden farklı lamine parke ve peyzaj yapılması nedeniyle arsa malikinin sebepsiz zenginleştiği, ancak dubleks fark bedeli olarak tarafların harici anlaştıklarına dair yazılı delil olmadığından bu kalemin talep edilemeyeceği gerekçesiyle karşı davanın kabulü, birleşen davanın kısmen kabulüne karar verilmiştir.
 
@@ -201,6 +225,8 @@ O halde istinaf mahkemesince yapılacak iş; 6100 sayılı Hukuk Muhakemeleri Ka
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle asıl davada davacı-karşı ve birleşen davada davalı vekilinin tüm,asıl davada davalı-karşı ve birleşen davada davacı vekilinin diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle asıl davada davalı vekilinin temyiz itirazlarının kabulü ile Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesi’nin 28.05.2021 tarih, 2021/446 Esas ve 2021/509 Karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/1746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772606500)
 
 Davacı vekili dava dilekçesi ile; müvekkili ile davalı arasında düzenlenen 10.10.2010 tarihli sözleşme ile davalıya ait evin tadilat işinin kararlaştırıldığını, sözleşme kapsamındaki işler ile ilave işlerin de tamamlandığı halde bakiye iş bedelinin ödenmediğini ileri sürerek, takibe vaki itirazın iptaline, takibin devamına karar verilmesini talep ve dava etmiştir.
 
@@ -220,6 +246,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 6. HD 2022/690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744523700)
+
 Dava, eser sözleşmesinden kaynaklanmakta olup ayıpların giderilme bedelinin tahsili istemine ilişkindir.
 
 …
@@ -238,6 +266,8 @@ Bu durumda mahkemece yapılacak iş; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun
 SONUÇ: Yukarıda açıklanan nedenlerle Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesi’nin 12.03.2021 tarih ve 2021/140 Esas, 2021/236 Karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/13520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719519900)
 
 Davacı; davalı ile imzaladığı taahhütlü abonelik sözleşmesi kapsamında 24 ay taahhütlü olacak şekilde hatları tahsis ettiğini, 22/04/2011 ve 11/07/2011 tarihleri arasındaki fatura tutarlarının ödenmemesi üzerine davalı aleyhine takip başlattığını, davalının takibe, borca, fer'ilerine ve faiz oran ve miktarlarına haksız ve kötü niyetli olarak itiraz ederek takibin durmasına sebebiyet verdiğini ileri sürülen takibe vaki itirazın iptalini ve lehine ve icra inkar tazminatına karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2022/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719766300)
+
 Davacılar ... ve ... mirasçıları vekili, müvekkillerinden ... ve ... için açılmış bir dava bulunduğunu, başvuru harcının 3 üye için yatırıldığını, bu üyelerin ..., ... ve ... olduğunu, ... ve ... tarafından açılan kooperatif üyeliğinin ihracı davasının, eldeki davanın açıldığı tarihte derdest olması nedeniyle adı davacı olarak yazıldığını, fakat başvuru ve maktu karar harcı yatırılmadığını, davanın esası hakkında karar verilmesi ve yargılama giderlerinden sorumlu tutulmalarının usul ve yasaya aykırı olduğunu, aksi düşünülse bile, davacılardan ... ve ...'ın SİT olan arsalarını, 2863 sayılı Kanunun zorlaması neticesinde davalı kooperatife devrederek Hazineden SİT olmayan arsa takasını yapmasını talep ettiklerini, davalı Kooperatifin ise ...'ı ortaklar defterine yazmadığını, ...'i ise kooperatif genel kurullarında alınmayan yüklü aidat borçları ile korkutarak istifaya zorladığını, Karşıyaka 6.
 
 …
@@ -33,6 +35,8 @@ Yapılan yasal ve içtihatsal açıklamalardan sonra somut olaya dönüldüğün
 Mahkemece alınan bilirkişi asıl ve ek raporlarının ve dosya kapsamında bulunan bilgi ve belgelerin incelenmesinde, davalı kooperatifin 1999, 2000, 2001, 2011 yılı genel kurul toplantılarında toplantı ve karar yeter sayılarının sağlanmış olduğu, kararların yok hükmünde veya batıl sayılması gereken gerektiren bir neden bulunmadığı, alınan kararların emredici hukuk kurallarına, ahlaka, kişilik haklarına ve kamu düzenine aykırı olmadığı anlaşılmakla, ilk derece mahkemesince bu genel kurul toplantıları hakkında açılan davanın reddine karar verilmesi isabetli bulunmuştur. Davacılar davacılar vekillerinin bu yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## Kayseri BAM 6. HD 2021/2034 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703432900)
 
 Çıkarır ise de bu işlem yetkisiz kurulun çıkarmış olduğu bir işlemdir ve Medeni Kanunun 2. maddesi kapsamında iyi niyet ve dürüstlük kurallarına aykırılık teşkil eder.
 " şeklinde değerlendirme yapıldığını, ancak yeniden yapılacak genel kurul ile yeniden kesin maliyet çıkartmanın sebepleri açıkça anlatılarak yeniden kesin maliyet hesabı yapılacağı şeklindeki değerlendirmeyi kabul etmediklerini, müvekkili kooperatif yönetim kurulu tarafından kendisine 'kesin maliyet hesabı ' adı altında kendisine tebliğ edilen maliyet hesabı uyarınca iyiniyetli olarak borcunu peşin olarak ödediğini ve kooperatif üyeliğinden doğan borcunun kalmadığına dair ibraname kendisine verildiğini, bu halde müvekkilinin iyi niyetli olarak hareket etmiş olmasına rağmen davacı kooperatif tarafından aradan on yıllık geçen zaman diliminden sonra yeniden kesin maliyet hesabı yapıldığı gerekçesi ile müvekkiline ek ödeme ve kesin maliyetten doğan borcu ödemesinin talep edilmesi açıkça hakkın kötüye kullanılması ve dürüstlük kuralına aykırılık niteliğinde olup, Medeni Kanunun 2.maddesi gereğince hukuk düzenince korunmayacağını, davacı kooperatif tarafından ikame edilen iş bu davanın öncelikle Medeni Kanun 2.maddesi uyarınca reddi gerekmekte iken ilk derece mahkemesince zorlama bir yorum ve değerlendirme ile davanın kabulüne karar verilmesinin hatalı olduğunu,İlk derece mahkemesi
@@ -46,6 +50,8 @@ olduğunu, ancak ilk derece mahkemesince bu hususta herhangi bir değerlendirme 
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 13/07/2021 tarih ve 2019/558 E - 2021/688 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2021/1882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695434500)
 
 Çünkü daha çok somut olarak düşük gelirli kimselerin ekonomik yararını gözeten kooperatiflerde bu özelliğin doğal uzantısı olarak başta ortaya konan yüksek miktarlı ortaklık payları yerine aylık ödemeler şeklinde ortaya çıkan yükümlülüklerle karşılıklı yardım ve dayanışma sağlanmaktadır.Kooperatifler Kanunu, ortaklık payı borcunun ödenmesi yanında ek ödeme yüklemi adı altında borç yaratmış bulunmaktadır. Buna göre, “ana sözleşme ortakları ek ödemelerle yükümlendirebilir. Ancak ek ödemelerin yalnız bilanço açıklarını kapatmada kullanılması şarttır. Ek ödeme yükleme sınırsız olabileceği gibi belirli miktarlarda veya iş hacmi ile veya paylarla orantılı olarak sınırlandırılabilir” hükmü getirilmiş bulunmaktadır (Kooperatifler Kanunu'nun m. 31). Ana sözleşmede böyle bir hüküm bulunması halinde ek ödeme yüklemi getirilebilmesi Kooperatifler Kanunu'nun m. 52/I. fıkra hükmünce Kooperatifler Kanunu'nun m. 5l'de belirtilen çoğunluktan farklı bir çoğunluğa bağlanmış olup; “ek ödeme yükümleri ihdası hakkında alınacak kararlar için bütün ortakların 3/4'ünün rızası gereklidir”.
 Görüldüğü gibi ancak ana sözleşme ile düzenlenmek ve yalnızca bilanço açıklarını kapatmada kullanılmak üzere ek ödeme yükümleri adı altında ödentiler getirilebilir. Bilanço açığının saptanması muhasebe konusudur. Kanunen tutulması gerekli defterlere bakılarak, Kooperatifler Kanunu'nun m. 38/V fıkra hükmünce, “bir yıllık faaliyet neticeleri menfi olduğu takdirde, ancak yedek akçelerden ve bunların kafi gelmemesi halinde ek ödemelerle veya ortak sermaye paylarıyla karşılanır” hükmünce hareket edilmelidir. Özetle sonuç belirlemek gerekirse, bir yıllık faaliyet sonucunda aktifte oluşan menfi kayıplar, zarar adı altında bilanço açığına yol açarak ek ödeme yüklemlerine ihtiyaç gösterebilir. Bunun dışında, ek ödeme yüklemlerine ihtiyaç yoktur. Tüm bu açıklamalardan sonra; Mahkememizce uyuşmazlığın çözümünde ilk olarak dava konusu genel kurulun 8. maddesinde alınan kararın, Kooperatifler Kanunu’nun 32. ve 54. maddeleri uyarınca ek ödeme yükümlülüğü anlamına gelip gelmediği üzerinde durmak gerekmiştir.
@@ -61,6 +67,8 @@ Somut olayda da inşaat maliyetinin ve ek maliyetinin 24 eşit taksit halinde ö
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 13/07/2021 tarih ve 2019/559 E - 2021/689 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2021/1801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711519500)
 
 Davacı vekili dava dilekçesinde özetle;
 Tebligat Kanuna göre genel kurul tebliği yapmadan bu kanunu hiçe sayarak belli kişileri toplayarak 09/07/2017 de genel kurul yapan kooperatif yönetimi suç teşkil eden kararla alarak toplantıdan haberi dahi olmayan diğer üyeleri ve şahsımı ağır borç yükü altına soktuğunu, şu ana kadar hiçbir genel kurul tutanağını üyelerin tebliğ etmeyen kooperatif yönetimi suç işlediğini, bu genel kurulda da genel kurul tebliği yapılmadığını, tesadüfen facebookta Umutevler villaları isimli grup sayfamızda 07/08/2017 tarihinde gece saat 23.00 sıralarında yayınlanan genel kurul evrağı ile üyeler ve şahsının 175000.00 TL borç altına sokulduğunu öğrendiğini, 09 Temmuz 2017 tarihinde bilgimiz haricinde olağan genel kurulu yaptığını iddia eden Kooperatif yönetimi toplantı yeter sayısını sağlayarak aşağıdaki sebeplerden dolayı yasal olmadığını iddia ettiği bir karar alındığını, ekte toplantı anında bir üyemizin fotoğrafını çekerek haberdar olduğunu, çağrı pusulasında görüleceği üzere yönetim kurulu üyeleri üyelerimizi yanıltıcı şekilde 18 yılını dolduran ve hale bir çok sorunu olan mahkemeleri devam eden bu kooperatifi tasfiye edeceğiz izlenimi yaratarak tasfiye sürecini başlatacaklarını ancak 211 000 00
@@ -84,6 +92,8 @@ E:2015/7168 - K:2017/1130 sayılı ilamı), 23.09.2019 tarihli celse de yönetim
 
 ## İzmir BAM 11. HD 2021/877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669711800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, iptali istenen asıl davadaki 12.05.2016 tarihli genel kurulun 4. maddesinin ve birleşen 2016/1149 Esas sayılı dosyadaki 06.09.2016 tarihli Olağanüstü Genel Kurul'un 2. gündem maddesinin iptali istemli davada toplantı ve karar yeter sayısının sağlandığı, kat karşılığı inşaat sözleşmesi gereği yüklenicinin edimini yerine getirmesi durumunda sözleşme gereği kendisine devri gereken bağımsız bölümleri almasının doğal olduğu, buna ilişkin bir genel kurul kararına bile gerek bulunmadığı, ancak yine de davalı kooperatifin bu hususta davaya konu genel kurul kararlarını aldığı, her iki genel kurul kararının kooperatif üyelerinin mali yükümlülüğünü arttırmadığı gibi sözleşmenin önceki yüklenicisi .....'nin edimini süresinde yerine getirememesi nedeniyle sürüncemede kalan inşaat işinin bir an önce neticelendirilmesi bakımından kooperatif üyelerinin lehine olduğu, kaldı ki davalı kooperatifin önceki yüklenicisi .....'nin bu hususta herhangi bir itirazının da bulunmadığı, dolayısıyla davacının kooperatif üyesi olarak kendisinin yüklenici kooperetiften alacağını tahsili amacına yönelik olarak bu davayı açtığı,
 davalı kooperatifin yüklenicisi olan .....'nin taşeronu olarak yapmış olduğu bir takım imalatlarla ilgili alacak talebinin muhatabının davalı değil önceki yüklenici ..... olduğu gerekçesiyle davanın reddine karar verilmiştir.
@@ -98,6 +108,8 @@ Alınan kararlar ortakların şahsi sorumluluklarının ağırlaştırılması v
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643863800)
 
 Dava, davalı kooperatifin 24/05/2015 tarihinde yapılan 2014 hesap yılı olağan genel kurul toplantısında alınan kararların iptali istemine ilişkindir.
 
@@ -114,6 +126,8 @@ Ek ödeme yüklemi sınırsız olabileceği gibi, belirli miktarlarda veya iş h
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.2 bendi gereğince KISMEN KABULÜ ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2015/624 E. 2017/1190 K. sayılı 20/12/2017 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 17. HD 2020/1997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607789500)
 
 …
 

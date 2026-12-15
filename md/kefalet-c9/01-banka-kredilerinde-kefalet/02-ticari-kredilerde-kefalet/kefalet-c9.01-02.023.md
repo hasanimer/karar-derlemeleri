@@ -48,6 +48,8 @@ Mahkemece kredi kartlarının hangi sözleşme kapsamında verildiği ve esnek h
 
 ## İstanbul BAM 14. HD 2023/1895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974109000)
+
 Şti.lehine keşide edildiği, çekin lehdar şirket yetkilisi ... tarafından davalı bankanın Merter Şubesine 07.11.2018 tarihinde ibraz edildiği, çek üzerinde yetkilinin isim ve imzası ile davalı bankanın Merter Şubesinin kaşesi ve imzası bulunduğu, davalı banka tarafından çek bedelinin dava dışı şirketin yetkili ... hesabına alacak kaydedildiği, dava dışı lehtar şirketin aynı zamanda davalı banka ile aralarında bulunan genel kredi sözleşmesi uyarınca davalı bankanın, vadesi gelmiş kredi alacağını aynı zamanda sözleşmenin kefili olan ...'ın hesabına geçen çek bedelinden mahsup ettiği görülmektedir. Somut olayda, her ne kadar çekin davalı bankaya ibraz edilmediği ileri sürülmüş ise de, söz konusu çekin incelenmesinde yasal şartları taşıyan çekin ibraz süresi içinde davalı muhatap bankaya ibraz edildiği görülmektedir. Yasal unsurları tamam olan ve ibraz süresinde sunulan, ciro silsilesinde kopukluk olmayan çekin davalı banka tarafından ödenmesi zorunludur. Bu kapsamda, davacı vekilinin çekin ibraz için sunulmadığı, davalı bankanın çeke el koyduğu iddiaları, çekte lehtarın imzası ile davalı bankanın kaşe ve imzasının bulunduğu nazara alındığında yerinde görülmemiştir.
 Çek hamilinin muhatap banka dışında başka bir bankaya çekini tahsil için ibraz ettiği durumlarda, hamilin tahsil cirosu ile çekini bankaya devretmesi gerekir. Ancak uygulamada çek hamilleri çeklerinin tahsili için yaptıkları ciro işlemlerine çoğu zaman tahsili belirten herhangi bir kayıt koymamaktadırlar. Bu husus, özellikle çeklerinin tahsili işini muhatap banka dışında başka bir bankaya bıraktıklarında görülmektedir. Çekin hamili muhatap banka dışında başka bir bankaya çekini tahsil için ibraz ettiği durumlarda o banka, söz konusu çekin şeklen yetkili hamili hâline gelmek, dolayısıyla o çeki muhatap bankadan tahsil edebilmek için hamilden çekinin arkasını imzalamasını istemektedir. Hamil tarafından atılan bu tek imzanın ise beyaz ciro niteliğinde olduğu ve görünüş itibarıyla da temlik cirosu sayılacağı kuşkusuzdur(Bozer, Ali/ Göle, Celal, Kıymetli Evrak Hukuku, Ankara Ekim 2017, s. 330). Ancak somut olayda çekin zaten muhatap bankaya ibraz edildiği görülmektedir.
 
@@ -56,6 +58,8 @@ Mahkemece kredi kartlarının hangi sözleşme kapsamında verildiği ve esnek h
 HÜKÜM:Yukarıda açıklanan gerekçelerle;Davacı vekilinin istinaf başvurusunun esastan reddine; HMK'nın 33 …
 
 ## Ankara BAM 21. HD 2023/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977098300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ortağı ve yönetim kurulu başkanı olduğu ... A.Ş. ile davalı banka arasında imzalanan Ticari Kredi Sözleşmesine kefil olan dava dışı ... tarafından ödenmeyen kredi borcu olan 38.000-TL'nin 04.12.2008 tarihinde müvekkili tarafından ödendiğini, müvekkilinin davalı banka lehine teminat olarak verilen ...
 
@@ -86,6 +90,8 @@ Hukuk Dairesi'nin 17/12/2018 tarih 2017/1029 Esas 2018/6660 Karar ve 05/02/2018 
 
 ## İzmir BAM 17. HD 2023/1814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954803400)
+
 Davalı vekili, cevap dilekçesinde; davalı müvekkilinin kefillik şartlarının oluşmadığını, kefillik sözleşmesinin geçerli olabilmesi için yazılı şekilde yapılması, kefilin sorumlu olduğunun azamî miktarının kefalet tarihininin ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesinin şart olduğunu, ayrıca evli eşlerin kefalet sözleşmesi akdetmesi durumunda aranan “rıza” koşulu gerektiğini, Türk Borçlar Kanunu’nun 584. maddesinde yer alan istisnalar hariç olmak üzere, sözleşmenin kurulmasından önce ya da en geç kurulması anında diğer eşin rızasının alınmış olmasının şart olduğunu, davalı müvekkilinin, davacı banka tarafından gönderilen sözleşme ve eklerinin incelenmesi sonucunda, bir takım imza ve yazıların kendisine ait olmadığını, bilgisi ve rızası dışında sonradan doldurulduğunu fark ettiğini, gerçekten de davalı müvekkilinin ne sözleşme imzalanmasından önce ne sözleşme imzalanması esnasında ne de kendisine karşı ikame imzalanmasından önce ne sözleşme imzalanması esnasında ne de kendisine karşı ikame edilen icra takibi ile gönderilen ödeme emri ile sözleşme örneği
 ve eklerinin verilmediğini, bu nedenlerle haksız ve kötü niyetli davanın reddine karar verilmesini talep etmiştir.
 
@@ -107,6 +113,8 @@ başvurularının esastan reddine karar vermek gerekmiştir.
 İzmir 2. Asliye Ticaret Mahkemesinin 05/11/2019 tarih ve 2017/407 Esas 2019/1215 Karar sayılı kararına karşı davacının ve davalının istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978791000)
 
 Mahkemece, bilirkişi raporları ile davacının takip tarihi itibarıyla davalılardan alacaklı olduğu miktarın tespit edildiği, bilirkişi raporlarındaki %30,24 temerrüt faiz oranını geçen oranların %30,24 ile sınırlandırılarak kabul edildiği, raporların açık ve ayrıntılı olması nedeniyle hükme esas alındığı, kefil davalı ... ... Ltd.
 
@@ -131,6 +139,8 @@ Ankara 6. Asliye Ticaret Mahkemesi'nin 25/02/2021 tarih 2015/37 Esas 2021/200 Ka
 
 ## İstanbul BAM 13. HD 2023/1644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958774800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 12/01/2021 tarih 2018/509 Esas - 2021/16 Karar sayılı kararında;"Dava, hukuki niteliği itibari ile; İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı icra takibine davalının yapmış olduğu itirazın İİK 67 maddesi gereğince iptali ile icra inkar tazminatı isteminden ibarettir.
 
 …
@@ -145,6 +155,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 …
 
 ## İzmir BAM 17. HD 2023/1576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946436700)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için yapılan icra takibine borçlu ve kefillerin yaptığı vaki itirazın iptali istemine ilişkindir.
 
@@ -163,6 +175,8 @@ Yukarıdaki açıklamalar ışığında, tüm dosya münderecatına göre dosyad
 
 ## İzmir BAM 11. HD 2023/1571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967280000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, takibe konu kredilerin dayanağının 19.02.2014 düzenleme tarihli 50.000-TL limitli Genel Kredi Sözleşmesi olup, davalının iş bu sözleşmede müşterek borçlu ve müteselsil kefil sıfatıyla imzasının bulunmaması nedeniyle davalının söz konusu kredilerden kefil sıfatıyla sorumlu olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -175,6 +189,8 @@ gerekmiştir.
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2023/1570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954244400)
 
 Dava, İİK'nun 67/1 maddesinde düzenlenen itirazın iptali davasıdır.
 
@@ -190,6 +206,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; A) Davacı vekilinin istinaf başv
 
 ## İzmir BAM 11. HD 2023/1557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966646600)
+
 Davaya konu kefalet sözleşmesi için sözleşmenin imzalandığı tarihte yürürlükte olan 6098 sayılı TBK' nın kefalete ilişkin hükümleri uygulanacaktır. Kefalet sözleşmesi alacaklı ile kefil arasında kurulan ve alacaklıya kişisel güvence sağlayan bağımsız nitelikte bir borç ilişkisidir. Kefil, asıl borçlunun borcunu alacaklıya karşı ifa edememesi tehlikesini kişisel olarak üstlenmektedir.Kural olarak kefilin gayrinakdi alacak yönünden depo sorumluluğuna gidilebilmesi için genel kredi sözleşmesinde bu yönde açık hüküm bulunması gerekmektedir.
 
 Bankaların verdikleri çek karneleri nedeniyle her bir çek yaprağı için zorunlu karşılık ödeme riski bulunması nedeniyle çek karnesi verilmesi gayri nakdi kredi verilmesi niteliğindedir. Ancak çekin karşılıksız işlemi sonucu zorunlu karşılığının bankaca ödenmesi sonucu gayrinakdi kredi nakit krediye dönüşecek ve kredi borçlusu nakit kredi kullanmış olacaktır. Kefilin imzaları bulunan sözleşme içeriğinde çek yaprağı ve teminat mektubu nedeniyle depo talebinde bulunulabilmesi için sözleşmede tereddüte mahal vermeyecek şekilde bu konuda açık hükmün yer alması zorunludur. Aksi halde kefil, gayri nakdi alacağın deposundan sorumlu tutulamaz. (Yargıtay HGK'nun 06.11.2018 tarih ve 2018/19-689 E. - 2018/1624 K. 19.HD'nin 19.03.2018 tarih ve 2016/16369 E. 2018/1334 K. )
@@ -199,6 +217,8 @@ Bankaların verdikleri çek karneleri nedeniyle her bir çek yaprağı için zor
 Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/1522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966348500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...davacı banka ve dava dışı ... A.Ş. arasında 12/05/2017 tarihinde 5.000.000,00-TL limitli genel kredi sözleşmesi akdedildiği, anılan sözleşmeyi müflis ...
 

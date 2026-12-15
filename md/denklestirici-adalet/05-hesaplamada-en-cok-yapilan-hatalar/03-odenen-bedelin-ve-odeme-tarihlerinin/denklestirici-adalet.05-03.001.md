@@ -61,6 +61,8 @@ Kabule göre de, davacı tarafından ödenen bedelin denkleştirici adalet ilkes
 
 ## Yargıtay 7. HD 2025/2496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168631900)
+
 Davacılar vekili dava dilekçesinde; 05.12.2010'da ölen muris ...'nın davalı ... lehine ... Noterliğinde düzenlediği 29.11.2010 tarihli vasiyetnamesinin ehliyetsizlik, korkutma ve zorlama nedenleriyle geçersiz olduğunu ileri sürerek vasiyetnamenin iptali terditli tenkisini, ayrıca murisin bakımıyla geçinen ve kendi geliri olmayan davalı ... adına satın alınan ... ilçesi, ...
 
 …
@@ -76,6 +78,8 @@ Davalı ... ... vekili cevap dilekçesinde özetle; muris ...'nın sağlığınd
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/4345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117588100)
 
 Davacı vekili; müvekkilinin Merkez ... Köyü 1711 parsel sayılı taşınmazı tapu tahsis belgesi ile 02.12.1985 tarihinde davalıdan satın alarak bedelini ödediğini, ancak tapu tahsis belgesi ile Belediye Başkanlığına başvurduğunda tapu verilemeyeceğinin söylendiğini, taşınmaz üzerine kendisi tarafından bina yapılarak ayrıca harcama yapıldığını ileri sürerek; ödenmiş olan tapu bedelinin günümüze uyarlanmış değerinden fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 10.000,00 TL'nin yasal faizi ile birlikte davalıdan tahsilini talep etmiş, 30.03.2021 tarihli ıslah dilekçesi ile dava konusu edilen taşınmazın tespit edilecek olan rayiç bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -100,9 +104,13 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 6. HD 2024/3050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079233300)
+
 2797 sayılı Yargıtay Kanunu’nun 40 ncı ve Yargıtay İç Yönetmeliği’nin 18 nci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, taşınmaz satış sözleşmesinden kaynaklı tapu iptali ve tescili olmazsa ödenen bedelin denkleştirici adalet ilkesi uyarınca iadesi istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 3. HD 2024/61 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002737100)
 
 Davalı ...
 
@@ -120,6 +128,8 @@ Mahkeme kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/3406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930288600)
+
 Davalılar ayrı ayrı verdikleri cevap dilekçesinde; davanın zamanaşımına uğradığını ve sözleşmenin geçersiz olduğundan bahisle davanın reddini istemişlerdir.
 
 …
@@ -135,6 +145,8 @@ Dava konusu harici sözleşmenin tapulu taşınmaz hakkında yapılması nedeniy
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982172000)
 
 Davacı vekili; davalıların sahibi olduğu ... İli Merkez İlçesi ... Mahallesi 955 ada 2 nolu parseldeki 5.797 m² lik alanın 138 m² sinin müvekkilinin murisi ... tarafından haricen 08.01.1996 tarihinde 110.000.000 TL'ye satın alındığını ancak tapuda devrinin yapılmadığını, müvekkillerinin 1996 yılından 2007 yılına kadar taşınmazı kullandıklarını, 2007 yılında yapılan 3194 sayılı Kanun'un 18 inci maddesi uygulaması ile taşınmazın ayrı bir parsel haline geldiğini, devredilme ümidinin olmadığını ileri sürerek; 08.01.1996 tarihinde ödenen 110.000.000 TL'nin dava tarihinde ulaşacağı alım gücünün sebepsiz iktisap kurallarına göre iadesini talep etmiştir.
 
@@ -152,6 +164,8 @@ O halde, İlk Derece Mahkemesince; harici taşınmaz sözleşmesi ile 955 ada 2 
 
 ## Yargıtay 3. HD 2023/1848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966917000)
+
 Davacı; ev almak için emlakçılık yapan davalı ...'e başvurduğunu, diğer davalı ...'a ait arsa vasıflı taşınmaz üzerindeki dairenin satışını vadettiğini, bunun üzerine davalı ... ile adi yazılı taşınmaz satış sözleşmesi imzaladıklarını, sözleşme kapsamında 30.000 TL peşinat ve 90.000 TL bedelli senet verdiğini, taksitler halinde 2.400 TL daha ödediğini, taşınmazın teslim edildiğini ancak dava dışı kişi tarafından tahliye edildiğini, taahhüt ettikleri arsa payının daire değeri ile orantılı olmadığını, kaçak ve ruhsatsız yapıldığını öğrendiğini, ödenen bedelin ve senedin iadesinin yapılmadığını, sebepsiz zenginleşme hükümlerine göre iade etmekle yükümlü olduklarını ileri sürerek; fazlaya ilişkin hakların saklı kalması kaydıyla, haksız edinim tarihinden işleyecek yasal faizi ile birlikte 32.400 TL'nin davalılardan müştereken ve müteselsilen tahsiline ve 90.000 TL bedelli senedin iptaline karar verilmesini talep etmiş, 29.01.2020 tarihli dilekçesiyle talebini alacak yönünden 75.503,29 TL'ye artırmıştır.
 
 …
@@ -167,6 +181,8 @@ Dairemizin yerleşik içtihatlarına göre haricen satış sözleşmesi kapsamı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2022/9163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866331100)
 
 Davacı; tapu malikleri olan davalılardan ..., ... ve ...ye adına kayıtlı iki adet taşınmaz üzerinde yer alan kaba inşaat halindeki daireyi 13.100 € bedelle satın aldığını, satışı tapu malikleri vekili ve yüklenici olarak davalılar ... ve ...’in yaptığını, 13.100 €'nun, 10.200 €'sunu ... ve ...’e elden ödediğini, 05/06/2006 tarihli banka dekontuyla ... tarafından 12/12/2003 tarihinde Almanya'daki hesaba havale edildiğini, bakiye 2.900 €'nun ise 25/01/2004 tarihinde senet mukabili ödenmesinin kararlaştırıldığını, senet bedelini de yine ... ve ...’e ödediğini, aldığı daireyi 2004 yılında yaklaşık 70.000 TL harcayarak tamamladığını ve oturmaya başladığını, yaklaşık 3 yıl sonra davalı tapu maliklerinin daireyi satmadıkları iddiası ile müdahalenin meni ve ecrimisil talepli dava açtıklarını, kendisinin de bu davaya karşılık tapu iptali ve tescil davası açtığını, tapulu taşınmazın haricen satışı mümkün olamayacağından aleyhine açılan el atmanın önlenmesi ve ecrimisil davasının kabulüne, açtığı tapu iptali ve tescil davasının ise reddine karar verildiğini iddia ederek; taşınmazın devrinin yapılmaması nedeniyle ödediği bedel ve yaptığı masraflar nedeniyle şimdilik 150.000 TL'nin satış
 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini talep etmiştir.
@@ -188,6 +204,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalılar ..., ... ve .
 
 ## Yargıtay 7. HD 2022/7703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865199100)
+
 Davacılar vekili, 07.05.2011 tarihinde ölen mirasbırakan ...’ın mal kaçırmak amacıyla ve saklı payı ihlal kastıyla Aydınlıkevler Mahallesinde bulunan 4363 ada 1 parsel, 4456 ada 1 parsel, 2740 ada 10 parsel ve 2740 ada 11 parsel sayılı taşınmazları parasını ödeyerek davalılar ..., ... ve diğer davalıların babası olan ölü ... adına satın aldığını, ..., ... ve ...’ın mirasbırakanın erkek çocukları olduğunu, satış tarihinde davalıların bu taşınmazları alacak ekonomik güçte ve yaşta olmadıklarını belirterek saklı payları oranında tapu iptal tescil uygun görülmezse ikinci kademede tenkisini istemiştir.
 
 …
@@ -203,6 +221,8 @@ Davalılar vekili, müvekkillerinin taşınmazları kendi paraları ile aldıkla
 SONUÇ: Yukarıda açıklanan nedenlerle ve HMK 371. maddesi uyarınca temyiz olunan Bölge Adliye Mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/13769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720233500)
 
 Davacı; 02/03/2006 tarihli satış sözleşmesi ile 43.680 TL bedel ödeyerek davalının 1279 ada 1 parsel sayılı taşınmazdaki hissesini satın aldığını, davalının tapuda gerçekleştirilecek satış işlemini yapmak üzere alım satım işlemine aracılık eden emlakçı ...'ı vekil tayin ettiğini, ancak taşınmazın pafta numarasının yanlış yazılması nedeniyle satış işleminin gerçekleştirilemediğini, sonrasında davalının ...'ı vekillikten azletmesi ve yeniden vekil tayin etmeye yanaşmaması nedeniyle ödenen satış bedelinin işlemiş faizi ile birlikte tahsili için takip başlattığını, davalının ödenen satış bedelinin 6.250 TL olduğundan bahisle yapmış olduğu haksız itiraz nedeniyle takibin durdurulduğunu ileri sürerek; takibe vaki kısmi itirazın iptali ile icra inkar tazminatının davalıdan tahsilini talep etmiştir.
 
@@ -222,6 +242,8 @@ SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 8. HD 2021/3043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666103500)
+
 Davacılar vekili, 589 parsel, 230 parsel ve 231 parsel sayılı Hazineye ait taşınmazların vekil edenlerinin murisi ... tarafından ölene kadar kullanılageldiğini, onun ölümünden sonra ise tüm mirasçıların beraber kullandıklarını, her yıl Hazineye yatması gereken paraları davalının vekil edenlerinden topladığını, kendisinin götürüp yatırdığını, makbuzları daha sonra davalının kendi lehine kullanıp Hazineden taşınmazları satın aldığını açıklayarak, davalı adına olan tapu kayıtlarının miras payları oranında iptali ile vekil edenleri adına tescilini talep etmiştir.
 
 Davalı vekili, 3 adet taşınmazın evveliyatında bütün iken vekil edeninin 1972 yılında askerden gelince bunları kullanmaya başlayıp ecrimisil bedellerini ödediğini, 4070 sayılı Yasa'ya dayalı olarak taşınmazları Hazineden satın aldığını, davacıların taşınmazlarda hiçbir haklarının olmadığını, vekil edeninin zilyet olduğunu ileri sürerek davanın reddini savunmuştur.
@@ -239,6 +261,8 @@ Tüm dosya kapsamında, 30.06.2020 tarihli bozma ilamında davalı tarafından �
 SONUÇ: Yukarıda (2) nolu bentte yazılı nedenlerle davalı vekilinin karar düzeltme itirazları kısmen yerinde görüldüğünden, 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla uygulanacak olan 1086 sayılı HUMK'un 442. maddesi gereğince kısmen kabulü ile Daire'nin 30.06.2020 tarihli ve 2017/10694 Esas, 2020/4190 Karar sayılı bozma ilamında yer alan ''..bedelden..'' yönünden kaldırılmasına …
 
 ## Yargıtay 14. HD 2020/6429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626260700)
 
 Dava, taşınmazın harici satışı nedeniyle tapu iptali ve tescil, olmadığı takdirde tazminat istemine ilişkindir.
 

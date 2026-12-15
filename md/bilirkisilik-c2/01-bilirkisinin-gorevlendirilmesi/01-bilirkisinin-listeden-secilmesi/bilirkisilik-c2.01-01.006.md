@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2014/1067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98561100)
+
 Davacı dava dilekçesinde, 179 ada 41 sayılı parselin Hazine adına tespit ve tescil edildiğini, 8000 m2 lik yerin kendisine ait olduğunu, 163 adada parsel numarası tespit edilemeyen yine aynı davalıya ait taşınmazdan 9000 m2'nin kendisine ait olduğunu, bu miktarlarla birlikte Hazine adına her iki parselin tespit ve tescil edildiğini açıklayarak anılan miktarlar bakımından Hazine'nin tapu kayıtlarının iptali ile adına tapuya tesciline karar verilmesini istemiş, 22.11.2010 tarihli yargılama oturumunda ise, 179 ada 41 sayılı parsel içinde 8 ile 9 dönüm arasında tarlasının bulunduğunu, 163 ada 15 sayılı parsel içerisinde ise, yaklaşık 9 dönümlük yerinin Hazine adına tespit ve tescil edildiğini, isteğinin bu parsellerin tamamı ile ilgisinin olmadığını, kısmen tapularının iptaline yönelik olduğunu bildirmiştir.
 
 Davalı Hazine vekili, 03.06.2008 tarihli cevap dilekçesinde, dava konusu yerin Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu, ham toprak niteliğiyle Hazine adına tespit ve tescil edildiklerini, zilyetlik yoluyla kazanılacak yerlerden olmadığını açıklayarak davanın reddine karar verilmesini savunmuştur.
@@ -43,6 +45,8 @@ Davalı Hazine vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan ka
 
 ## Yargıtay 12. CD 2013/28604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980284500)
+
 Olay günü Jandarma Karakoluna telefonla Doğankent Kasabasında bulunan ...isimli akaryakıt istasyonun lokanta kısmında bulunan bir kişide Roma dönemine ait yaklaşık 20 Adet sikkenin bulunduğu yönünde ihbar gelmesi üzerine, Jandarma ekiplerinin harekete geçtiği, söz konusu yere gidildiği ve sanık ... üzerinde yapılan aramada 21 tanesi Roma dönemine, 2 Tanesi Bizans dönemine ait toplam 23 Adet bakır sikkenin ele geçirildiği, soruşturma aşamasında Yozgat Müzesi Müdürü ve 2 arkeolog tarafından düzenlenen 02.04.2010 tarihli raporda ele geçirilen bakır sikkelerin 2863 Sayılı Kanun'un 23. maddesi kapsamında bulunduğunun belirtildiği, Cumhuriyet Üniversitesi Sanat Bölümü öğretim üyesi sanat tarihçisi Yrd. Doç. Dr. ...'in düzenlediği 02.09.2010 tarihli raporda da, sikkelerin 2863 sayılı Kanun kapsamında olan etütlük eserler tespit edildiği olayda, …
 
 Dava konusu eser üzerinde üniversitelerin arkeoloji ve sanat tarihi kürsüsü öğretim üyelerinden oluşan bilirkişi kuruluna inceleme yaptırılarak, ele geçirilen sikkelerin 2863 sayılı Kanun kapsamında korunması gerekli taşınır kültür varlıkları olup olmadıkları, tasnif ve tescile tabi olup olmadıkları, bildirim zorunluluğunun bulunup bulunmadığının tespit edilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, dosyanın tarafı konumundaki Kültür ve Turizm Bakanlığının yerel temsilcisi niteliğinde ki müze müdürü ve çalışanı olarak görev yapan arkeologların raporu ile mahkeme tarafından bilirkişi olarak atanmayıp, yemini yaptırılmamış bulunan ve adalet komisyonu bilirkişi listesinde kayıtlı olup olmadığı belirlenmeyen Cumhuriyet Üniversitesi Sanat Bölümünde Sanat Tarihçi Yrd.Doç. Dr. ...'in yeterli olmayan raporuna dayanarak eksik incelemeyle hüküm kurulması, …
@@ -53,12 +57,16 @@ Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülm
 
 ## Yargıtay 7. CD 2013/25073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258002000)
+
 Suç tarihinde katılan meslek birliklerinin şikayeti üzerine sanığın işletmeciliğini yaptığı Gölmar Beach adlı otelin plaj kısmında CD çalar aracılığıyla umumi mahalde müzik yayını yapıldığının bilirkişi aracılığıyla tespit edilip tutanak altına alındığı ve yapılan yayına ait CD ve bilirkişi raporunun Marmaris Cumhuriyet Başsavcılığına sunulduğu, bilirkişi raporunu tanzim eden ...'nın kimlik bilgilerinin tespit edilerek yemininin yaptırılmadığı gibi 2010 yılı Muğla ili bilirkişi listesinde de adının yer almadığının anlaşıldığı, bilirkişi tarafından rapora ekli olarak sunulan ve üzerinde "Gölmar Otel" ibaresi yazılı CD'nin incelenmesinde CD'nin "Private Otel" isimli yere ait olup içeriğinde anılan otelin havuz başında çalınan yabancı müzik parçasının tespit edildiğinin anlaşıldığı, yine katılanların hak sahibi olduğu sanatçılara ait eserlerin yer aldığı herhangi bir CD'ye elkonulmadığı ve sanığın savunmalarında söz konusu müzik yayınını radyo ve televizyon aracılığıyla yaptığını belirttiği cihetle, bilirkişi ...'nın usulüne uygun yemininin yaptırılarak suç tarihinde tespiti yapılan davaya konu Gölmar Otel ile ilgili CD'yi ibraz etmesinin istenmesi ile bilirkişinin ve tutanak
 mümzilerinin beyanları da alınarak otelin plaj kısmında yapılan müzik yayınının CD'den mi yoksa radyodan mı yapıldığı hususunun tespiti ile sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması, …
 
 Yasaya aykırı olup, sanık müdafıinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA 25.12.2013 günü oybirliğiyle karar verildi.
 
 ## Yargıtay 8. HD 2013/18751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437537800)
 
 Davacı vekili dava dilekçesinde, mevkii ve sınırlarını açıkladığı 1 parça taşınmazın kadastro çalışmaları sırasında tespit dışı bırakıldığını, 20 yılı aşkın bir süreden beri vekil edeni tarafından tasarruf edildiğini, aralıksız çekişmesiz malik sıfatı ile zilyet olduğunu açıklayarak yaklaşık 78-80 dönümlük yerin TMK'nun 713. maddesi gereğince vekil edeni adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -74,6 +82,8 @@ Mahkemece ilk keşif dava konusu taşınmazların yerlerinin belirlenmesi açıs
 Davalı ... vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabulüyle hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2013/18344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435330500)
 
 Davacı dava dilekçesinde; dava konusu yerin babasından kendisine intikal ettiğini, kendisi ile kardeşlerine ait evin taşınmaz üzerinde bulunduğunu, davalının da babasından kalan evin duvarlarını kırmak suretiyle yerlerine müdahalede bulunduğunu, bu işlemi yaparken kendisi ile kardeşlerinden rıza almadığını, evin duvarlarını yıktığını ve evinin önünü tamamen kapattığını kullanılamayacak duruma getirildiğini, henüz kadastro çalışmalarının yapılmadığını, davalının dava konusu yaptığı yere müdahalenin önlenmesine ve eski hale getirilmesine karar verilmesini istemiştir.
 
@@ -91,6 +101,8 @@ Davalının temyiz itirazları bu nedenlerle yerinde olduğundan kabulüyle hük
 
 ## Yargıtay 8. HD 2013/17199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/439050200)
+
 Davacı dava dilekçesinde; kadastro çalışmaları sırasında kendisine ait 15700 m2 lik yerin 154 ada 105 parsel sayılı taşınmazla birlikte davalı adına tespit ve tescil edildiğini, kadastro mahkemesinde görülen davadan haberi olmadığını, kadastro tutanağının hükmen kesinleşmesiyle davalı adına tapu kaydının oluştuğunu açıklayarak davalı adına bulunan tapu kaydının 15702 m2 bakımından iptali ile adına tapuya kayıt ve tesciline, 5000 m2 nin ise davalı üzene bırakılmasına karar verilmesini istemiştir.
 
 …
@@ -107,6 +119,8 @@ sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK. nun 428. m
 
 ## Yargıtay 15. CD 2013/17176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736370600)
+
 Katılanın sahibi ve kurucusu olduğu ...'nde, 11.08.2006 ile 20.07.2007 tarihleri arasında şirket ortağı olarak çalışan sanığın, şirket müşterilerden yaptığı tahsilatlara ilişkin paraları, şirketin banka ve kasa hesaplarına aktarmayarak kendi uhdesinde tuttuğunun iddia edildiği olayda; şirket adına yapılan ve şirket hesaplarına yansıtılmadığı öne sürülen alındı makbuzları, şirket yevmiye defteri ile yargılama dosyasının tamamının İzmir Adalet Komisyonu bilirkişi listesinde görev yapan ve serbest muhasebeci mali muşavir olan ...'a tevdi edilmesi neticesinde düzenlenen 28.04.2008 tarihli bilirkişi raporunda; dosya içerisinde bulunan 231 adet şirket alacaklarına ilişkin düzenlenen tahsilat makbuzlarının tamamanın şikayetçi şirketin resmi defter ve hesaplarında yer almadığı, 11.08.2006-20.07.2007 tarihleri arasında tahsil edildiği gözüken 231 adet tahsilat makbuzu toplamı olan 90.951.00 TL paranın, şikayetçi şirketin hesap kayıtlarında yer almadığının tespit edildiği, bilirkişi ... tarafından, düzenlenen 16.03.2009 tarihli ikinci bilirkişi raporunda;
 231 adet tahsilat makbuzu ile toplamda 96.021.00 TL paranın şirket adına tahsil edildiği, sanığın dosyaya sunduğu ve tahsil ettiği paraları şirketin banka hesabına yatırdığını iddia ettiği 24 adet banka kasa tahsilat dekontlarında; paraları banka hesabına yatıran kişinin isminin yazılı olmadığı gibi tahsilat dökümlerinde gözüken 11.08.2006 -07.12.2006 tarihleri arasında 26.625.00 TL paraya ilişkin şirket adına yapılan tahsilatların, banka hesabına yatırıldığına ilişkin makbuzlarının görülmediği; ayrıca banka hesabına yatan paralarla ilgili şirket yevmiye defteri kayıtları incelendiğinde; söz konusu paraları banka hesaplarına sanığın yatırdığını gösteren herhangi bir kayda rastlanmadığı, sanığın dosyaya sunduğu ve şirket adına pos makinasından şirketin banka hesabına tahsil ederek yattığını öne sürdüğü paralar ile ilgili olarak da;
 63 adet pos kredi kartı işlem fişi incelenmesinde; bu pos makinası fişlerinde ödeme yapan kişilerin isimleri ile tahsilat makbuzları dikkate alındığında, yapılan dökümdeki kişi isimlerinin bir birini tutmadığının tespit edildiği böylelikle; sanığın, tahsilat makbuzu ile yaptığı tahsilatları banka pos makinasından yani kredi kartı ile ödendiğinden kendisine nakit ödeme olmadığını, bu şekilde kredi kartı ile yapılan ödemelerin doğrudan şirkete ait banka hesabına geçtiğine dair savunmasının da geçerli olmadığının belirtildiği, bu belirlemeler ve tespitler neticesinde sanığın, 90.951.00 TL tutarında olan ve şirkete ait parayı tahsil ederek şirket hesabına ve şirket kasasına yatırmadığı kanaatinin oluştuğu, sanığın şirket ortaklığından ayrıldıktan sonra da şirket borçlularından para tahsil etmeye devam ettiği, bu şekilde 28.06.2007 tarihinde 10000 TL 26.03.2007 tarihinde 4000 TL olmak üzere alıcaklısı ... Doğalgaz ve borçlusu ...
@@ -118,6 +132,8 @@ Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin
 
 ## Yargıtay 15. CD 2013/11409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733850000)
+
 Katılana ait şirkette sigortalı olarak çalışan sanığın, "www.internetspor.com" adlı internet sitesine yazılım programı hazırlamak için katılanla anlaşmaya varmasına rağmen, programı hazırladığı halde teslim etmediği ve bu şekilde güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; sanık savunması ve bilirkişi raporuna göre sanığın eylemleri nedeniyle katılanın bir zarara uğramadığı gibi, katılan tarafından sanığa zilyetliği devredilen ve sanık tarafından da bu zilyetliğin devir amacı dışında tasarrufta bulunulan bir maldan söz edilemeyecek olması karşısında, sanık ile katılan arasındaki eser sözleşmesinden kaynaklanan hukuki ihtilaf mahiyetindeki eylem nedeniyle unsurları itibariyle oluşmayan güveni kötüye kullanma suçundan verilen beraat kararında bir isabetsizlik görülmemiş, bilirkişi listesinde bulunup bulunmadığı belirli olmayan bilirkişinin kimlik tespiti ve yemini yapılmadan rapor aldırılmış ise de, çözümü uzmanlığı, özel veya teknik bilgiyi gerektirmeyen bu hususta bilirkişi raporu aldırılmasının sonuca tesiri olmayacağından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA
@@ -125,6 +141,8 @@ Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin
 …
 
 ## Yargıtay 8. HD 2013/10215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440424400)
 
 Davacı vekili, dava konusu 275 ada 2 parsel sayılı taşınmazın davacının babasından miras yoluyla intikal ettiği ve davalı annesinin taşınmazda hakkı bulunmadığı halde, kadastro sırasında nizalı taşınmazda ½ payın davalı adına tespit ve tescil edildiğini açıklayarak, dava konusu taşınmazdaki nizalı ½ payın iptali ile vekil edeni adına tapuya tesciline karar verilmesini istemiştir.
 
@@ -140,17 +158,23 @@ Açıklanan nedenle davalı ...'ın temyiz itirazlarının kabulü ile hükmün 
 
 ## Yargıtay 15. CD 2013/8580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732819300)
+
 2008 yılı Adli Yargı Adalet Komisyonu tarafından düzenlenen bilirkişi listesinden atanan serbest muhasebeci-mali müşavirinin ibraz ettiği 26/06/2008 tarihli raporu ve tüm dosya içeriği nazara alındığında yüklenen suçtan sanığın beraatine karar verilmesi gerektiğini takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin suçun oluştuğuna, eksik soruşturma ve inceleme yapıldığına, delil takdirinde hata bulunduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA …
 
 ## Yargıtay 7. CD 2013/7646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061782200)
+
 Rapor tarihi itibariyle 2006 yılı İstanbul Adli Yargı Komisyonu Bilirkişi Listesinin 140. sırasında adı ve uzmanlık alanının bulunduğu anlaşılan bilirkişiye 5271 sayılı CMK'nın 64/5 maddesi uyarınca söz konusu yargılamada yapılan görevlendirme nedeniyle yemin verilmesi zorunluluğu mevcut olmadığından tebliğnamede bu yönde bozma öneren görüşe iştirak edilmemiştir …
 
 Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2013/6873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434242200)
 
 Davacı ..., dava dilekçesinde 114 ada 47 sayılı parselin yerini 2007 yılında babası ...’ndan satın aldığını, kadastro çalışmaları sırasında bu parselle birlikte kullandığı yaklaşık 2500 m2'lik kısmın ... adına tespit ve tescil edilen 114 ada 48 sayılı parsel içerisinde kaldığını açıklayarak bu miktar bakımından ...’nin tapu kaydının iptaliyle tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -172,6 +196,8 @@ Davalı ... vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabul
 
 ## Yargıtay 12. CD 2013/6819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963622400)
+
 …
 
 ..'un Adana adli yargı adalet komisyonu tarafından düzenlenen bilirkişi listesinde adının yer aldığı ve adının yer aldığı ilgili listenin onaylı sureti dosyaya eklendiğinden ve yeniden yemin yaptırılması da gerekmediğinden tebliğnamedeki bozma isteyen görüşe iştirak edilmemiş manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, hükmedilen manevi tazminatın belirtilen ölçütlere uymayıp fazla olduğunun gözetilmemesi temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
@@ -179,6 +205,8 @@ Davalı ... vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabul
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA …
 
 ## Yargıtay 23. HD 2013/6266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511056500)
 
 Davacı vekili, müvekkili ile davalı arsa sahipleri arasında ....02.2007 tarihli arsa payı karşılığı inşaat sözleşmesi bulunduğunu, bu sözleşme gereğince davalılara verilecek dairelerin ince işleri tamamlanmadan tesliminin kararlaştırıldığını, müvekkilinin ince işleri de tamamlayarak inşaatı teslim ettiğini ileri sürerek, şimdilik ....000,00 TL’nin temerrüt faiziyle tahsiline karar verilmesini istemiş, ıslah dilekçesi ile istemini 476.349,00 TL’ye çıkartmıştır.
 
@@ -195,6 +223,8 @@ Bu durumda, mahkemece, işin özel ve teknik bilgiyi gerektirdiği nazara alınm
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalılar vekilinin diğer temyiz itirazlarının reddine, (...,...,...) numaralı bentlerde açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davalılar yararına BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/4272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499422400)
 
 Davacı....çocukları....mirasçıları ve mirasçılarından.... Mirasçıları ...,...ve arkadaşları; ....Köyünde bulunan bir çok taşınmazın, .... çiftliği ismiyle, tapuda murisleri ya da kendileri adına kayıtlı olduğu, tapuların dış sınır olarak .... İskelesi,.... dışındaki ....
 

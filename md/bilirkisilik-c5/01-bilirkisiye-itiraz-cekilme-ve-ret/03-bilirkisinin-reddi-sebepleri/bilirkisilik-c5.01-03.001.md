@@ -25,6 +25,8 @@ Dosya incelendiğinde; davacıların, yargıçlık görevini yaparken bilirkişi
 
 ## Danıştay 8. D. 2019/3422 E., 2021/2493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673806400)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -36,6 +38,8 @@ Ret sebeplerinden birinin bilirkişinin şahsında gerçekleşmesi hâlinde tara
 Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 3. D. 2005/2969 E., 2006/3233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18286100)
 
 2577 sayılı İdari Yargılama Usulü Kanununun 31'inci maddesinde, kanunda hüküm bulunmayan hususlardan olan bilirkişi konusunda da Hukuk Usulü Muhakemeleri Kanunu hükümlerinin uygulanması öngörülmüştür. Hukuk Usulü Muhakemeleri Kanununun 277'nci maddesinde ise bilirkişinin, hakimler için belirli sebebe dayanılarak reddolunabileceği, ret talebinin hakim tarafından hadise şeklinde tetkiki öngörülerek, ret sebebinden dolayı yemin teklif olunamayacağı, ret talebinin bilirkişi seçimininögrenilmesinden itibaren üç gün içinde yapılması gerektiği hükme bağlanarak, bilirkişilerin hakimin reddi sebebine dayanılarak reddolunabileceği kabul edilmiştir. Aynı Kanunun 29'uncu maddesinin (1-5) işaretli bentlerinde hakimin reddini gerektirici diğer sebepler sayıldıktan sonra 6'ncı bentte, hakimin tarafsızlığından şüphe edilmesini gerektiren önemli sebeplerin bulunması hakimin reddi sebeplerinden biri olarak düzenlenmiştir. Genel bir ret sebebini içeren bu sebebin varlığı konusundaki yargı; iddianın ve olayın özelliğine göre talebi inceleyen hakimin takdirine bırakılmıştır.
 Bu düzenlemeler nedeniyle bilirkişinin tarafsızlığından kuşku duyulmasını gerektiren önemli sebeplerin varlığı halinde bilirkişinin de reddi yasadan doğmaktadır.
@@ -58,6 +62,8 @@ Açıklanan nedenlerle temyiz isteminin kabulüne, ... Vergi Mahkemesinin … g�
 
 ## Yargıtay CGK 2021/352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712872000)
+
 Necipoğlu'nun tanık olarak beyanının alındığı, iddianamenin CMK'nın 174. maddesinde belirtilen şartları taşımaması nedeniyle iade edilmesi gerekirken hukuka aykırı şekilde kabul edildiği, bu nedenle ispat yükünün kendisine yüklendiği, zira iddianamede somut bilgi ve görgüsü bulunmayan, zan ve kanaatlerini yansıtan, haklarında aynı suçtan soruşturmalar ve şikayetler bulunan kişilere tanık sıfatının verildiği, Deniz Harp Okulu öğrencisine ilişkin davada kimin hangi oyu kullandığı belirlenmeden ve dava dosyası getirtilmeden kullandığı oyun örgütsel amaçlı kabul edildiği, emekli askeri hâkim bilirkişiler İ. ... ve ...'ın üç ayrı askeri hâkimin dosyalarında ve darbe dosyasında avukatlık yapması nedenine dayanan bilirkişilerin reddi talebinin kanuna aykırı olarak reddedildiği, oysaki bu bilirkişilerin görevlendirme listesinde Hava Kuvvetleri Komutanı olarak yer alan Korgeneral H. ...'ın müdafiliğini yaptıkları dava dosyasında "söz konusu listeyi kimin hazırladığı belli değil, hazırlanmasında katkısı yok" diyerek beraatini istemelerine rağmen eldeki dosyada kendisi için "önemli göreve atanmıştır" şeklinde belirterek çifte standartlı davrandıkları, gerekçeli kararda tanık beyanları
 belirtilirken ifadelerde olmayan hususlara yer verildiği, tanık ...
 
@@ -66,6 +72,8 @@ belirtilirken ifadelerde olmayan hususlara yer verildiği, tanık ...
 Yargıtay 9. Ceza Dairesinin 10.02.2020 tarihli ve 43-11 sayılı; sanık ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmünün, gerekçeli karar başlığında suç adının "silahlı terör örgütüne üye olma" yerine "silahlı terör örgütü yöneticiliği" olarak belirtilmesi, 1632 sayılı Askeri Ceza Kanunu'nun "Türk Silahlı Kuvvetlerinden çıkarma cezasının niteliği ve sonuçları" başlıklı 31. maddesinin 1. fıkrasında Türk Silahlı Kuvvetlerinden çıkarma cezasının ayrıca bir hükme gerek kalmaksızın aynı Kanun'un 31/1-A-B maddelerindeki sonuçları doğuracağı belirtilmesine rağmen hükmün 9. fıkrasında bu hususta hüküm kurulması ve ayrıca bilirkişi incelemesi neticesinde içeriğinde suç unsuru bulunmadığı tespit edilen ... Cumhuriyet Başsavcılığı Adli Emanetinin 2017/182934 sırasında kayıtlı 144 adet CD'nin ve Apple marka (IMEI no: ...) cep telefonunun sanığa iadesi yerine dosyada delil olarak saklanmasına karar verilmesi isabetsizliklerinden BOZULMASINA …
 
 ## Yargıtay CGK 2014/298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84016300)
 
 2863 sayılı Kanunun 65/a ve 67. maddeleri uyarınca "korunması gerekli taşınmaz kültür varlığına zarar verme" ve "kanuna aykırı kültür varlığı ticaretini yapma" suçlarının oluşabilmesi için öncelikle suça konu eserin 2863 sayılı Kanun kapsamında ve korunması gerekli kültür varlığı vasfında olması gerekmekte olup, çözümü uzmanlığı ve teknik bilgiyi gerektiren bu hususta bilirkişi görüşüne başvurulması zorunludur. CMK'nun 69/1. maddesi uyarınca hâkimin reddini gerektiren sebepler, bilirkişi hakkında da geçerli olduğundan atanacak bilirkişinin tarafsız ve bağımsız olması gerekir. Bunun sonucu olarak müze müdürlüğünün davanın tarafı olan Kültür Bakanlığına bağlı olması nedeniyle, müze müdürlüğü görevlilerince düzenlenen rapora dayanarak hüküm kurulamayacaktır.
 
@@ -76,6 +84,8 @@ Nitekim 06.05.1968 gün ve 15-9 sayılı İçtihadı Birleştirme Kararı ve Cez
 İzmir 8. Asliye Ceza Mahkemesinin 09.07.2012 gün ve 424-1179 sayılı direnme hükmünün, eksik araştırmayla hüküm kurulması isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay 7. HD 2025/5586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195864200)
 
 Mahkemece bozmaya uyularak verilen karar davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 08.04.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -98,6 +108,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/6730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075916500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı TÜRKPATENT nezdinde 2018/120293 sayılı "SunExpress bonus + Şekil" ibareli marka başvurusunda bulunduğunu, başvurunun, diğer davalının "BONUS" ibareli markalarını gerekçe göstererek yaptığı itiraz üzerine davalı kurum Yeniden İnceleme ve Değerlendirme Kurulunun (YİDK) kararıyla nihai olarak reddedildiğini, oysa davalı barkanın “BONUS” kelimesinin mucidi olmadığını, bugün pek çok ülkede bu kelimenin aynı şekilde ve aynı anlamda kullanıldığını, başvurudaki tek marka unsurunun “SunExpress” ibaresi olduğunu, bonus ibaresinin bağımsız ve markasal algı oluşturacak şekilde değil, marka görselinin geri planında ve oldukça küçük puntolarla “SunExpress” markasıyla bir bütün olarak tescil edilmek istendiğini, davalı banka adına marka sicilinde kayıtlı “BONUS” ibaresinin ayırt ediciliği düşük bir ibare olduğunu, aynı zamanda zaman içerisinde yaygın kullanım sonucu jenerik hale geldiğini, bu ibarenin ortalama tüketicinin aklına doğrudan davalı barkayı getirmediğini ve söz konusu ibarenin davalı firmaya özgülenemeyeceğini, müvekkilinin, havacılık sektöründe faaliyet göstermeyen ve netice itibariyle bir banka olan Garanti Bankası ile
 karıştırılması veya bağdaştırılmasının mümkün olmadığını ileri sürerek davaya konu YİDK kararının iptaline karar verilmesini talep etmiştir.
 
@@ -116,6 +128,8 @@ davacı vekilince temyiz edilmiştir.
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2022/2949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754363800)
 
 Davacı vekili, müvekkili köyün Ardahan ili, Damal ilçesine; davalı köyün ise Ardahan ili, Hanak ilçesine bağlı olduğunu, müvekkili köyün kadim köylerden olduğunu, kadastro tespiti sırasında dava konusu 131 ada 129 parsel sayılı taşınmazın müvekkili köyün idari sınırlarında kaldığının belirlendiğini, ancak zuhulen davalı köy tarafından kullanıldığının tespit edildiğini, yapılan bu tespitin yanlış olduğunu, dava konusu taşınmazın kadimden bu yana müvekkili köyün merası olduğunu, davalı köyün bu yanlışlığı fırsat bilerek müvekkili köyün bu taşınmazı kullanmasına engel olduğunu belirterek, davalı köyün dava konusu taşınmaza müdahalesinin önlenmesine, taşınmazın özel siciline intifa hakkının davacı köye ait olduğunun şerh edilmesine karar verilmesini talep etmiştir.
 
@@ -138,6 +152,8 @@ SONUÇ:Yukarıda yazılı nedenlerle davalı vekilinin temyiz itirazlarının ka
 
 ## Yargıtay 9. HD 2022/895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733773400)
+
 Davacı vekili aynı davalılara karşı 12/05/2014 tarihinde açmış olduğu ve asıl dava dosyası ile birleştirilen ... 14. İş Mahkemesinin davası ile de aynı gerekçelerle 4.549.193,60 TL’nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -150,12 +166,16 @@ Temyiz olunan İlk Derece Mahkemesi kararının yukarıda yazılı sebeplerden d
 
 ## Yargıtay 9. CD 2021/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667079900)
+
 Sütçüler Adliyesi yazı işleri müdürü olan sanığın 27/07/2012 tarihinde görevine başladığı, Adalet Müfettişlerince 19/11/2013-22/11/2013 tarihleri arasında yapılan teftiş sonucunda icra müdürlüğüne ilişkin olarak tanzim edilen ihbar tutanağına göre, sonuç olarak 1.304,27 TL harç ve 505,25 TL CEYH olmak üzere toplam 1.809,52 TL kasa açığının oluştuğu, söz konusu açığın 2013 yılında oluştuğunun belirtildiği, 01/04/2013-01/07/2013 tarihleri arasında mahkemeler veznesindeki bilirkişi reddiyatları çıkışlarından elde edilen 630.27 TL gelir ve damga vergisi ve 01/07/2013-06/09/2013 tarihleri arasında ise 92,92 TL gelir ve damga vergisi olmak üzere kasada 723, 19 TL fazla olması gerektiği ancak kasada 113,75 TL fazla olduğu, bu nedenle 609,44 TL (723,19-113,75 TL)'nin eksik olduğu, 02/01/2014 tarihinde Sütçüler Adliyesi Yazı İşleri Müdürlüğü Mahkemeler Veznesi Emanet Hesabı denetiminde, kasada 125,00 TL fazla para olduğu, ancak yapılan incelemede bilirkişilerden kesilen toplam 141,84 TL gelir ve damga vergisinin Mal Müdürlüğüne yatırılmadığı, yine araç sürücülerine ödenen taksi ücreti ödemelerine 8,36 TL damga vergisinin Mal Müdürlüğüne yatırılmadığının tespit edildiği, bu nedenle toplamda
 150.2 TL (141,84+8,36 TL)'nin kasada fazla olması gerektiği ancak kasada 125,00 TL fazla olduğu bu nedenle 25,2 TL (150,2-125,00 TL)'nin eksik olduğu ve nafaka alacaklarının, keşif ve otopsi sonrası personel ödemelerinin, zorunlu müdafiiliğe ilişkin ücretlerin, adli tıp kurumu raporlarına ilişkin faturaların geç ödendiği şeklindeki iddia konusu eylemlerin zimmet suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması, …
 
 Yasaya aykırı, sanığın ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 22. HD 2018/12935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431124100)
 
 Davacılar, Tez Koop İş sendikası ... nolu şubeye bağlı işyerleri ve üyeleri ile, ... nolu şube işyerlerinde delege seçimlerinin başlatılması ve bu seçilecek delegelerle ... nolu şube olağan genel kurulunun yapılması işleminin ve buna yönelik olarak alınmış kararların uygulamasının, yaşanan gecikmelerle ortaya çıkacak hukuki zararlar ve telafisi imkansız hukuki durumlar da göz önüne alınarak dosya üzerinden öncelikli ve ivedilikli olarak ihtiyati tedbir yoluyla durdurulmasına, yargılama neticesinde ise iptaline, yargı kararlarına göre, 10.09.2013 tarihinde ... nolu şubeye bağlı olduğu iddiası ile delege seçimleri başlatılan işyerlerinin ... nolu şubeye ait olduğunun tespitine ve yargı kararları neticesinde, söz konusu işyerlerinde delege seçimlerini ve şube olağan genel kurulunu yapmak üzere görevlerine iade edilen ... nolu şube yönetim kurulunun muhtariyetine karar verilmesini talep etmişlerdir.
 
@@ -172,6 +192,8 @@ Dava, davalı sendikaya bağlı şubede delege seçimleri ve genel kurul işleml
 Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına ve özellikle Dairemizin 2016/4618 esas, 2016/6572 karar sayılı ilâmında da vurgulandığı üzere iptaline dair herhangi bir karar verilmediğinden halen geçerli olan sendika genel yönetim kurulunun 10.06.2009 tarih ve 77 sayılı ve 24.06.2009 tarih ve 90 sayılı kararları ile ... nolu şubeye bağlı işyeri kalmadığının anlaşılmasına göre …
 
 ## Yargıtay 13. HD 2018/11452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485913700)
 
 Davacı, ... İlçesi, ... Mahallesi 31244 ada 10 sayılı parseldeki gecekonduyu dava dışı ...
 
@@ -190,6 +212,8 @@ Hükme esas alınan bilirkişi raporunda; denkleştirici adalet ilkesine göre t
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının tüm, davacının sair temyiz itirazlarının reddine, ikinci ve üçüncü bentte açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2018/4065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421630300)
 
 Davacı, iş sözleşmesinin haklı bir sebep olmadan davalı işveren tarafından feshedildiğini beyan ederek; kıdem tazminatı, ihbar tazminatı ile yıllık izin alacaklarının hüküm altına alınmasını talep etmiştir …
 
@@ -211,6 +235,8 @@ Temyiz olunan kararın sair yönler incelenmeksizin yukarıda yazılı sebeplerd
 
 ## Yargıtay 20. HD 2017/10686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388619300)
+
 Sulh Hukuk Mahkemesinin 2010/425 Esas sayılı dosyası içeriğinden 2009 yılı hesaplarının görüşüldüğü olağan genel kurul toplantısının 10/01/2010 tarihinde yapıldığı, bu toplantıda geçmiş tüm hesapların ibra edildiği, keza 2010 yılı hesap yılının da 16/01/2011 tarihinde yapılan olağan genel kurul toplantısında görüşülüp ibra olduğu, diğer taraftan kat malikleri kurulu kararlarının iptal kararı veya başka bir kat malikleri kurulu kararı ile kaldırılmadıkça geçerli ve bağlayıcı olacağı, genel kurul kararları da iptal edilmediğine göre davacının yaklaşık 4 yıl sonra geriye dönük olarak yönetime fazla ödeme yapılmış olduğu iddiasının yasal dayanağının bulunmadığı, Kat Mülkiyeti Kanununun 35. maddesinde yöneticinin görevlerinin sayıldığı, yine 38.maddesinde de yöneticinin kat maliklerine karşı aynen bir vekil gibi sorumlu olacağının benimsendiği, bu durumda kat malikleri kurulu kararı ile yönetimi temsil yetkisi verilmiş yöneticinin idari dava açmasında yasaya aykırı bir durum bulunmadığı, buradan doğmuş/doğacak borca tüm kat maliklerinin katlanması gerektiği, 15/01/2012 tarihli genel kurul kararlarıyla ilgili olarak iptali istenen maddelerde alınan kararların ise usul ve kanuna uygun
 olarak alınmış olduğu ve iptalini gerektirecek bir husus bulunmadığı, kat maliki kurulu toplantılarında yönetici seçiminin de yapıldığı, bu durumda yönetici atanamama gibi bir durumun da söz konusu olmadığı, bu nedenle Kat Mülkiyeti Kanununun 34. maddesi kapsamında davacının yöneticinin hakim tarafından tespit edilmesi talebinin de yerinde olmadığı, diğer taraftan her ne kadar davacı hukukçu bilirkişinin reddini talep etmiş ise de; HMK'nın 272. maddesinde ve 34. maddesinde sayılan bilirkişi reddi sebeplerinin de gerçekleşmediği, bu nedenle davacının bilirkişi reddi talebinin de yersiz olduğu gerekçesiyle davanın kısmen kabulüne, …
 
@@ -219,6 +245,8 @@ olarak alınmış olduğu ve iptalini gerektirecek bir husus bulunmadığı, kat
 SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme isteğinin kabulüyle Kapatılan 18. Hukuk Dairesinin 12.10.2015 gün 2015/9818 E-2015/14192 K sayılı kararının sair temyiz itirazlarının reddine ilişkin kesiminin kısmen ortadan kaldırılmasına …
 
 ## Yargıtay 22. HD 2017/10356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361402000)
 
 Davacı, davalı şirkette 03.05.2011 tarihine kadar tıbbi sekreter olarak çalıştığını, iş akdinin haklı neden olmadan feshedildiğinden bahisle kıdem ve ihbar tazminatı ile bazı işçilik alacaklarının tahsilini istemiştir.
 
@@ -236,6 +264,8 @@ Temyiz olunan kararın yukarıda yazılı sebepten sair yönleri incelenmeksizin
 
 ## Yargıtay 14. HD 2017/7391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386571500)
+
 Dava; önalım hakkına dayalı tapu iptali, tescil isteğine ilişkindir.
 
 …
@@ -252,15 +282,21 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının tüm t
 
 ## Yargıtay 20. HD 2017/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/302706000)
+
 Reddedilen hakim tarafından, talebin reddinin gerektiği yönünde görüş belirtilmesi üzerine dosyayı inceleyen merci tarafından reddi hakim talebinin reddine, bilirkişilerin reddine ilişkin isteğin reddi hakim talebi sonuca bağlandıktan sonra değerlendirilmesine, red talebinde bulunanların ayrı ayrı 1.500,00.-TL disiplin para cezası ile cezalandırılmalarına ilişkin verilen karar davacılar vekili tarafından temyiz edilmiştir.
 
 İncelenen dosya kapsamına göre, hakimin reddi için ileri sürülen hususlar HMK’nın 36. maddesinde tanımı yapılan sebeplerden değildir. Açıklanan nedenlerle yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA …
 
 ## Yargıtay 2. HD 2015/17871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401453700)
+
 04.2015 tarihli ara kararı, mahkemece görevlendirilen bilirkişinin reddi talebinin reddine ilişkindir. Bilirkişinin reddi talebinin reddine ilişkin kararlara karşı ancak esas hakkındaki hükümle birlikte kanun yoluna başvurulabilir (HMK.m.272/4). Bu itibarla temyiz talebinin bu aşamada incelenmesi mümkün olmadığından talebin incelenmeksizin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 9. HD 2015/12892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155430400)
 
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
@@ -282,6 +318,8 @@ Temyiz olunan kararın sair yönler incelenmeksizin yukarıda yazılı nedenlerd
 
 ## Yargıtay 7. HD 2015/1037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395258200)
+
 Davacı, davalı Köy Hizmetleri Genel Müdürlüğünde kadroya geçmeden önceki dönem mevsimlik işçi olarak çalıştığı hizmetlerinin kıdemine sayılmadığını, 2011-2013 yıllarını kapsayacak 3. Dönem TİS’in geçici 4. maddesi gereği önceki işyerlerinde geçen çalışmaların da davalı işyerinde geçmiş gibi kabul edileceğine dair düzenleme gereği derece ve kademesinin tespiti ile yeni derece ve kademesi dikkate alınarak ilk kadroya geçişlerinden itibaren TİS’den kaynaklanan ücret farkı, yıpranma primi, ilave tediye farkı ve ikramiye farkı alacağının ödetilmesini istemiştir.
 
 Davalı, sözkonusu hakların davacıya 2011-2013 yıllarını kapsayan TİS ile tanındığını, bu nedenle geçmişe yönelik olarak talebinin yerinde olmadığını, derece ve kademe tespitinde hata olmadığını, gerekli ödemelerin TİS’lere göre zaten yapıldığını savunarak, davanın reddini talep etmiştir.
@@ -295,6 +333,8 @@ Mahkemece, davacının bilirkişi tarafından hesaplanan mevsimlik işçi olarak
 SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 22. HD 2014/30818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109763700)
 
 Davacı vekili, iş sözleşmesinin işveren tarafından haklı neden bulunmadan feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -312,6 +352,8 @@ Avukatlık Kanunun 38. maddesi c bendinde evvelce hâkim, hakem, Cumhuriyet savc
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten sair temyiz sebepleri incelenmeksizin BOZULMASINA …
 
 ## Yargıtay 7. CD 2014/4547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97713700)
 
 3- 5271 sayılı Ceza Muhakemesi Kanunu'nun 69/1. maddesi delaleti ile aynı Kanun'un 23/2 maddesi gereğince soruşturma evresinde görev yapmış bilirkişinin mahkeme safhasında ayrıca görev alamayacağının gözetilmediği gibi başvuran vekilinin 26/03/2012 havale tarihli dilekçesi ile bilirkişinin reddini istediği halde bu hususta bir karar verilmediği, …
 

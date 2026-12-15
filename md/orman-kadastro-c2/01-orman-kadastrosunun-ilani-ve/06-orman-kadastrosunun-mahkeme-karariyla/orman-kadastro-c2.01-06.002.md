@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2009/11404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894091600)
+
 Davacı HAZİNE,davalı adına tapuda kayıtlı bulunan ... Köyü 277 parsel sayılı taşınmazın kesinleşen orman sınırı içinde iken 6831 Sayılı Yasanın 3302 Sayılı Yasası ile değişik 2/B maddesi gereğince hazine adına orman sınırları dışına çıkarıldığını ileri sürerek tapu kaydının iptali ile hazine adına tapuya tescili istemiştir.
 
 Mahkemece, davanın KABULÜNE, ... Köyü 277 parsel sayılı taşınmazın tapu kaydının iptali ile hazine adına tesciline karar verilmiş, hüküm davalı ... ... tarafından temyiz edilmiştir.
@@ -36,11 +38,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... ...’ın temyiz itirazlar
 
 ## Yargıtay 20. HD 2008/18520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902906200)
+
 Diğer taraftan; kesinleşmiş mahkeme kararı, orman kadastro tutanak ve haritaları ile eski tarihli harita ve fotoğrafların uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi kurulu raporuyla çekişmeli parselin öncesi itibariyle orman sayılan yerlerden olmadığı, üzerinde birkaç adet meyve ağacı bulunduğu, orman kadastrosu sınırları dışında bırakıldığı orman sayılmayan yerlerden olduğu belirlenmişse de, orman açmak suçundan ...’un mahkumiyetine ilişkin Sulh Ceza Mahkemesinin 08.02.2006 gün ve 2005/235-40 sayılı kararının Borçlar Yasasının 53. maddesi gereğince davacı ...’u bağlayacağı, sözü edilen kesinleşmiş Ceza Mahkemesi kararının çekişmeli parsele ilişkin olduğu gözetilerek davanın reddine, çekişmeli parselin tesbit gibi orman niteliğiyle Hazine adına tapuya tesciline karar verilmesi gerekirken davanın kabul edilmesi usul ve yasaya aykırıdır.
 
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazinenin ve Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/14180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898574600)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 12.04.2007 gün ve 2007/2699-4935 sayılı bozma kararında özetle: “Mahkemece, çekişmeli taşınmazın orman sayılmayan yerlerden olduğuna ilişkin kesinleşmiş mahkeme kararı bulunduğu, uzman bilirkişi raporuyla orman sınrıları dışında olduğunun belirlendiği gerekçesiyle reddine karar verilmişse de, bilirkişiler tarafından, çekişmeli taşınmazın 1942 yılında yapılıp kesinleşen orman kadastrosunda orman sınırları içinde bırakılıp bırakılmadığının belirlenmediği, ekli krokilerinden de anlaşılmadığı, Ormanların mülkiyeti Hazineye intifası, işletilmesi ve korunması görev ve yetkisi ise kendine ait bir yasa ile kurulan Orman Genel Müdürlüğüne ait olduğu, Hazine ve orman Bakanlığı(... ve Orman Bakanlığı)genel bütçeye tabi kuruluşlar olup, Orman Bakanlığının, Hazineden ayrı bir tüzel kişiliğinin olduğundan söz edilemeyeceği, ancak, Orman Genel Müdürlüğünün Orman Bakanlığından ayrı yasal olarak taraf sıfatı bulunan bir teşkilat olduğu, Hazinenin taraf olduğu bir mahkeme kararının, Orman Genel müdürlüğü için kesin hüküm oluşturmayacağı, yine, Yargıtay 2.
 Hukuk Dairesi Başkanının hakem sıfatıyla verdiği 19.12.1947 tarih, 208 sayılı kararla, 1942 yılında yapılan orman kadastrosunun, sadece ... İdaresinin dayandığı ...
@@ -53,6 +59,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2008/11287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896562300)
+
 Davacı ... Yönetimi, 14.12.2004 tarihli dilekçesiyle, ... Köyü 1111 parsel sayılı taşınmazın yörede yapılıp kesinleşen orman kadastro sınırları içinde kaldığını, davalı adına olan tapu kaydının iptali ve orman niteliği ile Hazine adına tescilini istemiştir.
 
 …
@@ -64,6 +72,8 @@ Orman Yönetiminin çekişmeli parselin aynı bilirkişi rapor ve krokisinde (A)
 Yukarıda ikinci bende açıklanan nedenlerle, davacı ... Yönetiminin temyiz itirazlarının kabulü ile çekişmeli parselin, Orman Bilirkişi ve Harita mühendisi Bilirkişi tarafından düzenlenen rapor ve krokilerde (A) ile gösterilen 72 m2 yüzölçümündeki bölüme ilişkin hükmün BOZULMASINA 18.09.2008 günü oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2008/8382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893169500)
 
 Davacı Hazine, 17.08.2006 tarihli dava dilekçesiyle ... Köyü 109 ada 1 parsel sayılı taşınmazın 2657.02 m2 yüzölçümündeki bölümünün, 1941 yılında yapılıp kesinleşen orman kadastro sınırları içerisindeyken, 1989 yılında yapılıp kesinleşen 3302 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkartıldığını, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki davalı adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece davanın KABULÜNE, çekişmeli ... körü Köyü 109 ada 1 sayılı parselin 21.03.2007 tarihli teknik bilirkişi rapor ve krokisinde (C) ile gösterilen 2220.98 m2 yüzölçümündeki bölümünün tapu kaydının iptaline ve Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
 

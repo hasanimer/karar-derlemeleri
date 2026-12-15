@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/2772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655268300)
+
 Davacı emlak komisyoncusu ile taşınmaz satıcısı dava dışı kişi ve davalı kooperatif adına başkan ... arasında imzalanan gayrimenkul alım satım ve komisyon sözleşmesi gereğince tarafların sözleşmeye konu taşınmazın kat karşılığı alım satımı konusunda anlaştıklarını, davalı alıcının gayrimenkulün rayiç bedeli üzerinden %3 komisyon ücreti ödemeyi kabul ve taahhüt ettiğini ancak bu bedeli ödemediğini, alacağın tahsili amacıyla başlatılan icra takibine haksız itiraz ettiğini ileri sürerek vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
 
 Davalı, sözleşmede imzası bulunan kooperatif başkanının tek başına kooperatifi borçlandırma yetkisi olmadığını savunarak davanın reddini dilemiştir.
@@ -38,6 +40,8 @@ Görev hususu kamu düzenine ilişkin olup, mahkemece her aşamada nazara alınm
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle ilk derece mahkemesince verilen karara yönelik istinaf başvurusunun reddine dair ... Bölge Adliye Mahkemesi 17. Hukuk Dairesinin 26/06/2019 gün 2018/1471 Esas 2019/1324 Karar sayılı kararının kaldırılarak ... 7. Tüketici Mahkemesinin 2016/629 Esas 2017/635 Karar sayılı hükmünün BOZULMASINA …
 
 ## Yargıtay 23. HD 2021/158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631232900)
 
 Davacı vekili, kooperatif üyesi müvekkilinin davalı ile yapmış olduğu 05.09.2011 tarihli satış vaadi sözleşmesi ile ... ili ... ilçesi 1 Bölge ...
 
@@ -57,11 +61,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMAS
 
 ## Yargıtay 23. HD 2020/4051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617822100)
+
 İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri’nin kesin nitelikteki kararlarında uyuşmazlık çıktığı İstanbul Bölge Adliye Mahkemesi Başkanlar Kurulu’nun 5235 sayılı kanunun 35/3. maddesi uyarınca uyuşmazlığın içtihatların birleştirilmesi yoluyla giderilmesi için dosyayı Dairemize gönderdiği, uyuşmazlıkta ticari dava niteliğinin 1163 sayılı Kooperatifler Kanunu’nun 99. maddesinden kaynaklandığının iddia edildiği, 1163 sayılı Kooperatifler Kanunu’ndan kaynaklanan davaların Dairemiz görev alanına dâhil oması nedeniyle Dairemiz’in 2797 sayılı Yargıtay Kanunu’nun 14. maddesi ile 23.01.2020 tarih ve 2020/1 sayılı Yargıtay Büyük Genel Kurulu Kararı doğrultusunda iş bölümü açısından görevli olduğu anlaşıldığından 5235 sayılı Kanun’un 35/2. maddesi uyarınca inceleme yapılarak gereği düşünüldü;
 
 Bir uyuşmazlığın ticari davaya konu olup olmadığı, genel olarak, 6102 sayılı Türk Ticaret Kanunu’nun 4. maddesinde düzenlenmiş, yine 1163 sayılı Kooperatifler Kanunu’nun 99. maddesinde de “bu kanunda düzenlenen hususlardan doğan hukuk davaları, tarafların tacir olup olmadığına bakılmaksızın ticari dava sayılır” hükmü ile özel bir konuda davanın ticari dava olduğu düzenleme altına alınmıştır. Somut olayda, kooperatiflerin genel kurul kararları uyarınca siteye ait ortak alanların işgal edilmesi durumunda, kooperatif yönetimine ceza makbuzu düzenleme yetkisi verildiği, düzenlenen ceza makbuzlarına dayanarak yapılan icra takiplerine itiraz olması nedeniyle itirazın iptali davaları açıldığı, bu davaların davalılarının kooperatif üyesi olmayıp, toplu işyerinde kiracı durumunda oldukları dosyadaki belgelerden anlaşılmaktadır.
 
 ## Yargıtay 23. HD 2020/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579374700)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, ödemelerini geç yapmış olsa da üyelik aidatlarını ödediğini ve noter huzurunda yapılan çekiliş sonrası kendisine teslim edilen dairede oturduğunu, kooperatif yönetiminde bir dönem görev yapan müvekkilinin davalı yönetim ile aralarında husumet olduğunu ve müvekkili aleyhine alınan ihraç kararının iptali davasının devam ettiğini, müvekkilinin üyeliği fiilen sona ermemişken dairesinin davalı yönetim tarafından davalı ...’na satıldığını, bu satışın muvazaalı olduğunu ileri sürerek dairenin devrine ait işlemlerin iptaliyle müvekkile adına kayıt ve tescilini talep ve dava etmiştir.
 
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerle hükmün resen BOZULMA
 
 ## Yargıtay 20. HD 2020/1131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590861700)
+
 Davalı vekili cevap dilekçesinde ve aşamalarda davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -98,6 +108,8 @@ Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici neden
 
 ## Yargıtay 23. HD 2020/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574296500)
+
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; kooperatif üyesi olan davalının genel kurullarca belirlenen aidat miktarlarını ödemekle sorumlu olduğu, alacağın likit olduğu gerekçesiyle, asıl davanın kabulüne, birleşen davaların kısmen kabulüne karar verilmiştir.
 
 …
@@ -109,6 +121,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, birleşen 2010/14
 …
 
 ## Yargıtay 17. HD 2019/10013 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555150300) ⚠ Bedesten künyesindeki karar tarihi (24.10.2019) metindeki hüküm tarihiyle (30.10.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili davanın reddini talep etmiştir.
 
@@ -122,6 +136,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 20. HD 2019/7364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552677500)
+
 Dava, davalı kooperatif genel kurulunda alınan kararın iptali istemine ilişkindir.
 
 .... Müdürlüğünün 18.03.2016 tarihli yazısından, davalı kooperatifin adresinin "...." iken kooperatifin 01.03.2016 tarihinde merkezini Mersin iline nakletmek üzere belge aldığını bildirdiği, davalı kooperatif başkanı 08.04.2016 tarihli dilekçesiyle, kooperatif merkezinin "..." olduğunu bildirmiştir. HMK'nın 14. maddesi uyarınca kooperatif ile üyesi arasındaki davanın kooperatifin, muamele merkezinin bulunduğu yer mahkemesinde görülmesi gerekir. Bu yetki kuralı kamu düzenine ilişkin kesin yetki kuralı olup, davanın her aşamasında ileri sürülebileceği gibi mahkemece re'sen dikkate alınması gerekir. Bu sebeple; mahkememizin yetkisizliğine ve yetkili ve görevli mahkemenin .... Asliye Hukuk (Ticaret) mahkemesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
@@ -129,6 +145,8 @@ Dava, davalı kooperatif genel kurulunda alınan kararın iptali istemine ilişk
 .... 3. Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi sıfatıyla) tarafından ise, her ne kadar sonradan kooperatif merkezi .... nakledilmiş ise de yetki hususu davanın açıldığı gün itibariyle değerlendirilmesi gerektiğinden davanın açıldığı gün itibariyle davalı kooperatif merkezinin Ankara olduğu dikkate alınarak mahkememizin yetkisiz olduğu, yetkili ve görevli mahkemenin ... Asliye Ticaret Mahkemesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 23. HD 2019/5038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553361900)
 
 Davacılar vekili, müvekkillerinin murisi olan ...'in davalı kooperatifteki hissesinin 07.04.2010 tarihinde kooperatife ana sözleşme uyarınca geri verildiğini, hisse karşılığında 102.000 TL bedelin elden ödendiğini, murisin sağlık durumu nedeni ile paranın murise mi yoksa başka bir kişiye mi ödendiğinin bilinmediğini, satış bedelinin nerede ve nasıl kullanıldığının bilinmediğini, dava konusu satış işlemine ilişkin belge ile banka ödemesine ilişkin dekontta bulunan imzaların murisin el ürünü olmadığını ileri sürerek, tasarrufun iptalini talep ve dava etmiştir.
 
@@ -146,6 +164,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün, resen d
 
 ## Yargıtay 8. HD 2019/4217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512649700)
+
 Davalı ... vekili, kooperatif üyeliğinin satışından elde edilen parayı almadığını, şirket hissesinin müşterek çocuklarına devredildiğini, yapılan işlemin bağış olduğunu belirterek, açılan davanın reddini savunmuştur.
 
 Mahkemece, bozmaya uyularak şirkete yönelik açılan talep yönünden görevsizlik, katkı payına yönelik davanın kesinleştiğinden karar verilmesine yer olmadığına karar verilmiştir. Hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -159,6 +179,8 @@ Tüm dosya kapsamı birlikte incelendiğinde; Mahkemece, 24.12.2013 tarihli kara
 SONUÇ: Temyiz edilen hükmün yukarıda 2. bentte gösterilen sebeplerle 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 Sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA; davalı vekilinin diğer temyiz itirazlarının yukarda 1. bentte gösterilen sebeplerle reddine …
 
 ## Yargıtay 23. HD 2019/3779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543242800)
 
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olduğunu, davalı kooperatifçe teslimi yapılan dairenin davalı kooperatif ile dava dışı yüklenici arasında yapılan arsa payı karşılığı inşaat sözleşmesindeki taahhütlere uygun olmadığını, dairesinde eksik ve ayıplı imalatlar bulunduğunu, davalı kooperatif ve davalı yönetim kurulu üyelerinin sözleşmenin yerine getirilmesi konusunda sorumluluklarını yerine getirmediklerini ileri sürerek teslimi yapılan dairedeki eksik ve ayıplı imalatlar ile değer kaybı nedeniyle 20.000 TL tazminatın fazlaya ilişkin haklar saklı kalmak kaydıyla teslim tarihinden itibaren reeskont faizi ile ödenmesini talep ve dava etmiştir. 16.12.2014 tarihli ıslah dilekçesi ile talebini 30.500 TL ye artırmıştır.
 
@@ -180,6 +202,8 @@ SONUÇ:Yukarıda (1) no.lu bentte açıklanan nedenlerle davacı vekilinin tüm 
 
 ## Yargıtay 15. HD 2019/1081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492713800)
+
 Davacı, davalılara karşı ... Asliye Ticaret Mahkemesi'nin 2004/175 Esas 2004/607 Karar sayılı dosyası ile alacak davası açtıklarını, yine aynı mahkemeye açılan 2004/6 Esas 2009/428 Karar sayılı dosyası ile birleştirildiğini, yapılan yargılama sonunda davalı-karşı davacı Kooperatifin davacı-karşı davalıdan toplamda 57.457,52 TL alacağı olduğuna hükmedildiğini, her ne kadar ... Asliye Ticaret Mahkemesi'nin 2004/6 Esas 2009/428 Karar sayılı ilamına göre davacı müvekkilin alacağının 57.457,52 TL'lik kısmı hükmü altına alınmış olsa da, bilirkişi raporları ile tespit edilen alacağın bakiye miktarı olan 123.203,73 TL fazla yapılan ödemenin ve davalılar adına SGK'ya yapılan 186.030,67 TL ödemenin tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -197,6 +221,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalılar yararı
 
 ## Yargıtay 4. HD 2019/724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484562100)
+
 Dava vergi mükellefiyetinin terkini istemine ilişkindir.
 
 …
@@ -213,6 +239,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma
 
 ## Yargıtay 23. HD 2018/4770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447154700)
+
 Mahkemece, davanın kat mülkiyetine konu site aidat alacağından kaynaklandığından bahisle Sulh Hukuk Mahkemesinin görevine girdiği gerekçesiyle görevsizlik nedeniyle reddine karar verilmiştir.
 
 …
@@ -222,6 +250,8 @@ Mahkemece, davanın kat mülkiyetine konu site aidat alacağından kaynaklandı�
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/4584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444869300)
 
 Davalı vekili; dava dilekçesinde belirtilen ibranamenin kooperatif tarafından düzenlenmediğini, belge üzerindeki imzanın sahte olduğunu belirterek davanın reddini savunmuştur.
 
@@ -235,6 +265,8 @@ SONUÇ: Yukarıda (...) ve (...) numaralı bentlerde açıklanan nedenlerle, dav
 
 ## Yargıtay 23. HD 2018/4474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445578300)
+
 Davalı vekili, davacıların kooperatif üyesi olduklarını, ...’ya ödenmesi gereken prim borçları nedeniyle uygulanan haciz sebebiyle tapu veremediklerini, ... borcunu yapılandıracaklarını, davacıların haczin kaldırılması isteminin ...’nın davanın tarafı olmaması sebebiyle incelenemeyeceğini savunarak davanın reddini istemiştir.
 
 Mahkemece; iddia, savunma, ve dosya kapsamı ve tapu kaydına göre dava tarihi öncesinde tek parsel üzerinde kat mülkiyetine geçildiği, davanın niteliği gereği kat mülkiyeti kanunun uygulanmasını, bu bakımdan davaya bakma görevinin Sulh Hukuk Mahkemesi’ne ait olduğu gerekçesiyle davanın görev yönünden usulden reddine, karar kesinleştiğinde iki hafta içerisinde talep halinde dosyanın görevli mahkemeye gönderilmesine karar verilmiştir.
@@ -246,6 +278,8 @@ Mahkemece; iddia, savunma, ve dosya kapsamı ve tapu kaydına göre dava tarihi 
 SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün, davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/3876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421091200)
 
 Davacı, kuyu tahsis ve devir sözleşmesi gereğince bakiye borcu ödemeyen davalı kooperatif aleyhine ... 2. İcra Müdürlüğü'nün 2015/2032 esas sayılı dosyası ile icra takibi başlatıldığını, davalının borcun 30.000,00 TL ve ferilerini kabul ederek kalan bedele ferileri ile birlikte itiraz ettiğini, yapılan itirazın haksız olduğunu ileri sürerek itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -259,6 +293,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/3808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430982800)
+
 Mahkemece davacı ...'un başından beri kooperatif üyesi olduğu ve dava konusu bağımsız bölümün kendisine tahsis edildiğinden bahisle davanın kabulüne karar verilmiştir.
 
 Kooperatif üyesinin kooperatiften taşınmaz tapusunu talep edebilmesi için kooperatife karşı edimlerini yerine getirmesi gerekir. Somut olayda davalı kooperatif tarafından davacı ... aleyhine ... .... Asliye Ticaret Mahkemesinin 2015/437 Esas sayılı dosyasından bir alacak davası açıldığı ve henüz derdest olduğu anlaşılmaktadır. Davacının edimini tam olarak yerine getirip getirmediği bu dava sonucunda belirleneceğinden, eldeki davayı etkileyecek mahiyettedir. Bu nedenle alacak davasının sonucu beklenerek, işbu tapu iptali ve tescil davasının bu davanın sonucuna göre değerlendirilmesi gerekirken, bu husus göz ardı edilerek yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
@@ -266,6 +302,8 @@ Kooperatif üyesinin kooperatiften taşınmaz tapusunu talep edebilmesi için ko
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, asıl ve birleşen davalarda davalı kooperatif vekilinin, birleşen .... Asliye Hukuk Mahkemesinin 2011/284 Esas sayılı davası hariç, temyiz itirazlarının reddi ile bu hükümlerin ONANMASINA …
 
 ## Yargıtay 15. HD 2018/2924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432715800)
 
 Tüm bilirkişi raporlarında, beş adet bağımsız bölümün yüklenici tarafından satıldığı ya da satış bedelinin yüklenici tarafından alındığı kabul edilerek bu daire bedelleri iş sahibi kooperatif ödemelerine dahil edilmiştir. Davacı yüklenici, bu dairelerin kendisi tarafından satılmadığı ve bedelinin alınmadığı, bedellerinin iş sahibi kooperatif yetkilileri tarafından alınarak zimmetlerine geçirildiğini ve bununla ilgili kooperatif yöneticileri hakkında ... 3. Ağır Ceza Mahkemesi'nin 2008/202 Esas sayılı dosyası ile ceza davası açıldığını ve derdest olduğunu ileri sürmektedir.
 Dava tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 53. ve 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 74. maddesi hükümleri gereği; hukuk mahkemesi, ceza mahkemesi tarafından verilen beraat kararı, zararı verenin kusurunun olup olmadığı ve ayırt etme gücünün bulunup bulunmadığı kararı ile bağlı değil ise de maddi vakıanın sübutuna ilişkin kararı hukuk hakimini de bağlayacağından ceza davasının sonucunun beklenip sabit kabul edilecek vakıalara göre iş sahibinin ödemesine dahil edilen dairelerin yüklenici tarafından satılıp bedelinin de yüklenici tarafından alınıp alınmadığı değerlendirilmelidir.

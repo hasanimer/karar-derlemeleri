@@ -89,6 +89,8 @@ Davacı ... davalı ... vekillerinin yerinde görülmeyen tüm temyiz itirazlar�
 
 ## Yargıtay 5. HD 2025/14949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194053300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin maliki olduğu Sakarya ili, ..., ... Mahallesi 9 03... parsel sayılı taşınmazın bulunduğu alanda yapılan orman kadastrosu sonucunda dava konusu taşınmazın kısmen orman sınırları içine alındığını ve tapu kaydına şerh konulduğunu, bu durumun müvekkilinin mülkiyet hakkını ihlâl ettiğini belirterek müvekkilinin uğradığı zararın 4721 sayılı Kanun'un 1007 nci maddesi uyarınca tazminini talep etmiştir.
 
 …
@@ -107,6 +109,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usu
 
 ## Yargıtay 5. HD 2025/13661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193673200)
+
 Davacı vekili dava dilekçesinde özetle; davacının maliki olduğu Kocaeli ili, ..., Mahallesi ... (yeni 51 70... ) parsel sayılı taşınmazın arazi kadastrosu sırasında kesinleşmiş orman sınırları içerisinde kaldığı iddiası ile müvekkil adına taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmesi için Kocaeli 2. Asliye Hukuk Mahkemesinin 2017/362 Esas sayılı dosyası ile dava açıldığını, davanın halen derdest olduğunu, taşınmazın müvekkili adına tescil edildiğinde tapu kaydı üzerinde orman olduğuna dair şerh veya takdiyat olmadığını, tapuya güvenip, salt tapuya itimat ilkesi çerçevesinde hareket ettiği için müvekkilinin mağdur olduğunu belirterek müvekkilinin uğradığı zararın tazminini talep etmiştir.
 
 …
@@ -122,6 +126,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Davalı Hazine vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/13245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192086200)
 
 Davalı taraf süresinde cevap dilekçesi sunmamıştır.
 
@@ -140,6 +146,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan 
 
 ## Yargıtay 5. HD 2025/11511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176915400)
+
 Davacı vekili dava dilekçesinde özetle; ... ili, ... ilçesi, ... Mahallesi ... parsel sayılı taşınmazın tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın 4721 sayılı Kanun'un 1007 nci maddesi uyarınca tazminini talep etmiştir.
 
 …
@@ -156,6 +164,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usu
 
 ## Yargıtay 8. HD 2025/2435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145203300)
+
 Davacı vekili istinaf başvuru dilekçesinde özetle; ziraat bilirkişisinin raporu ile orman teknik bilirkişisinin raporunun birbiriyle çeliştiğini, ziraat bilirkisisi raporunda dava konusu arazinin toprak yapısının granüle yapıda olup ziraat ve dolayısıyla toprak işlemeye uygun olduğu tespit edildiğini, orman teknik bilirkisisi raporunda, dava konusu alanın batısında kızılağaç ağaçları, doğusunda ve güneydoğusunda kızılağaç meşceresi bulunduğunu tespit ettiğini, dolayısıyla hakim bitki örtüsünün kızılağaç olduğu tespitinde bulunduğunu, bulunduğu alan orman alanı olmasa bile 4-5 yıl bakımsız olan bir alanı orman görüntüsüne kavuşturup yanılmalara neden olabildiğini, yerel Mahkeme tarafından, dosyaya sunalan eski tapu kaydı dikkate alınmadan karar verildiğini, 19 Mart 1958 tarihli ve Cilt:19 Sayfa:
 67 no.lu tapu kaydının sınırları keşif esnasında mahalli bilirkişiler tarafından tespit edilmiş olup, dosyada sunulu bulunan 25.07.2022 tarihli fen bilirkişisi raporunda eski tapu kaydının dava konusu araziye sınırları itibariyle kısmen uyduğu tespitinde bulunulduğunu, yerel mahkeme tarafından, eski tapu kaydının ve keşifte kısmen uygulanmış olmasının da dikkate alınmamasının hukuka aykırılık oluşturduğunu, bu nedenlerle kararın istinaf incelemesi sonucu kaldırılmasına karar verilmesini talep etmiştir.
 
@@ -167,6 +177,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 5. HD 2025/1744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133877200)
+
 Arazi niteliğindeki dava konusu taşınmaza gelir metodu esas alınarak tazminata hükmolunmasında yöntem itibarıyla bir isabetsizlik görülmemiştir; ancak değerlendirme tarihi olan dava tarihi itibarıyla, münavebeye alınacak ürünlerin hasat zamanındaki kg satış fiyatı ile dekara verim ve masrafa ilişkin resmî veriler de İlçe Tarım ve Orman Müdürlüğünden getirtilerek ve işbu resmî veriler dikkate alınarak taşınmazın değerinin belirlenmesi gerekirken, hükme esas alınan bilirkişi kurulu raporunda 2021 yılına göre belirlenen metrekare birim bedelinin ÜFE ile artırılarak bulunan metrekare birim bedeli üzerinden bedel belirlenmiş olması bozmayı gerektirmiştir.
 
 …
@@ -174,6 +186,8 @@ Arazi niteliğindeki dava konusu taşınmaza gelir metodu esas alınarak tazmina
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/1483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134050300)
 
 Davacılar vekili dava dilekçesinde özetle; Kocaeli ili, ..., ............ Mahallesi 90 ada 20 parsel sayılı 50.517m² alanlı taşınmazın orman tahdit sınırları dahilinde kalan kısmının dava tarihindeki bedeli ile arta kalan kısımdaki değer azalışı toplamı olan tazminatın davacıların taşınmazdaki hissesi oranında dava tarihinden itibaren işleyecek faiziyle davalı Hazineden tahsiline, orman tahdit sınırları dahilinde kalan kısmın tapusunun davacılar hissesi oranında iptal edilerek orman vasfıyla Hazine adına tesciline karar verilmesini talep etmiştir.
 
@@ -192,6 +206,8 @@ b) Ayrı bir bent olarak "Kocaeli ili, ..., Mahallesi 90 ada 20 parsel sayılı 
 
 ## Yargıtay 5. HD 2025/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134474300)
+
 Davacı vekili dava dilekçesinde; ...ili, Menteşe ilçesi, Gülağzı Mahallesi 169 ada 52 parsel sayılı taşınmazın kesinleşmiş orman tahdit sınırı içinde kaldığından bahisle uğradığı zararın dava tarihine göre belirlenecek değerinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte tüm davalılardan müştereken ve müteselsilen tahsili ile tapudaki payının iptali ile orman vasfı ile Hazine adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -209,6 +225,8 @@ Davacı ile davalılardan Hazine vekillerinin yerinde görülmeyen tüm temyiz i
 
 ## Yargıtay 5. HD 2025/122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131737000)
+
 Davalı ... vekili cevap dilekçesinde özetle davaların öncelikle husumetten reddine, yapılan itirazlar doğrultusunda davaya dayanak yapılan kararın kesinleşmemiş olması nedeniyle de davanın reddine karar verilmesi gerektiğini, mahkeme aksi kanaatte ise işlemlere başlamadan davanın dayanağını oluşturan Ankara 9.
 
 …
@@ -223,6 +241,8 @@ Asliye Hukuk Mahkemesinin 21.11.2017 tarihli ve 2012/54 Esas, 2017/432 Karar say
 Davalı ... vekilinin davacı ... yönünden yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2024/10105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122590900)
 
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın Dalaman çayı, ... Tepesi, Kertel Tepesi ve Oyuklu ... arasında kalan 23 bin dönüm arazinin ölü Ümmet oğlu Süleyman varislerine ait olduğu ve Köyceğiz Asliye Hukuk Mahkemesinin 1942/11 Esas, 1942/150 Karar sayılı kararı ile hüküm altına alınıp kesinleştiğini, müvekkilinin ölü Ümmet oğlu Süleyman varislerinden olan ve o davada davacı olan dokuz kişiden biri olan Ümmet oğlu Süleyman oğlu Mehmet oğlu ...’in olduğunu ... olduğunu, davaya konu gayrimenkulün daha sonra orman olduğu gerekçesi ile Hazine adına tesciline karar verildiğini, tescil edilen kısım için bedelin davalı Hazineden tahsiline karar verilmesini talep etmiştir.
 

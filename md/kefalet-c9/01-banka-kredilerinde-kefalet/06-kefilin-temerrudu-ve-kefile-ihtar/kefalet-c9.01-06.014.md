@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731792200)
+
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece, davacı banka tarafından genel kredi sözleşmesinin asıl borçlusu aleyhine ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinde asıl borçlu şirket tarafından açılan dava sonucunda İstanbul 19. İcra Hukuk Mahkemesi kararının Yargıtay 12.
 
 …
@@ -33,6 +35,8 @@ Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; taki
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalılar vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729302000)
 
 Maddenin devamında, komiserin kesin mühlet içinde uygun göreceği zamanda bütün rehinli alacaklıları borçlunun anapara indirimi, faiz indirimi, vadelendirme veya diğer ödeme tekliflerini müzakere etmek üzere tebligat çıkartarak davet edeceği, müzakerede ve müzakereyi takip eden yedi günlük iltihak süresi içinde rehinli alacaklıların, alacak miktarı itibarıyla üçte ikiyi aşan çoğunluğu ile bir anlaşma hasıl olursa, komiserin imzalanan anlaşmaları tutanağa bağlayacağı ve rehinli alacaklılarla anlaşma yapıldığını 302. madde uyarınca mahkemeye tevdi edeceği gerekçeli raporunu ayrı ve bağımsız bir başlık aktında işleyeceği, borçlunun tekliflerinin alacak miktarı itibarıyla üçte ikiyi aşan çoğunlukla kabul edilmesi halinde, borçlu ile anlaşamayan rehinli alacaklının, konkordato talep tarihinden itibaren taraflar arasındaki sözleşmede kararlaştırılan temerrüt öncesi faiz oranı uygulanmak suretiyle diğer rehinli alacaklılarla yapılan anlaşmalardan en uzun vadelisine tabi olacağı, bu hususun ve anlaşmaya varılamayan rehinli alacaklılara borçlu tarafından yapılacak ödemelere ilişkin planın komiser tarafından tutanağa geçirileceği ve komiserin 302’ci madde uyarınca mahkemeye tevdi edeceği
 gerekçeli raporada işleneceği, mahkemenin kontrol ettikten sonra anlaşmaları ve ödeme planını 305’ci ve 306’cı maddeler uyarınca vereceğe karara dahil edeceği belirtilmiştir.İİK 303. maddede ise borçlunun birlikte sorumlu olanlara karşı hakları düzenlenmiştir.303/1 fıkrada, konkordatoya muvafakat etmeyen alacaklının borçtan birlikte sorumlu olanlara karşı bütün haklarını muhafaza edeceği, 303/3. fıkrada, alacaklının, müracaat hakkına helal gelmeksizin borçtan birlikte sorumlu olan kişilere karşı konkordato müzakerelerine katılma yetkisini verebileceği, onların kararını kabul taahhüdünde bulunabileceği belirtilmiştir. Somut yargılamada, istinaf kanun yoluna başvuran alacaklılardan ...bank T.A.Ş ‘nin alacağı rehinli alacaklardandır. Dosya kapsamından, borçlulardan ... A.Ş şirketi ile alacaklı banka arasında 2.500.000,00 TL bedelli 17.06.2013 tarihli genel kredi Sözleşmesi imzalandığı, kredi sözleşmesinde, borçlular ...
@@ -72,6 +76,8 @@ Dosyada yer alan hesap kat ihtarının davalı kefile 17/03/2016 tarihinde tebli
 
 ## Gaziantep BAM 11. HD 2021/1897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707947800)
+
 Davalı vekili, cevap dilekçesinde özetle; bahsi geçen ödemelerin müvekkiline yapılmış olsa bile ödeme takip başladıktan 2 yıl sonra yapıldığından bu tarihler arasında işlemiş olan faiz ödemesi, dosya vekalet ücreti ve daha da önemlisi tahsil harcının yatırılıp dosyanın kapanması gerektiğini, davacının ilk olarak kefalet sözleşmesinde kefalet tuatarı olan 60.000,00 TL 'nin yazıyla ALTMIŞ olarak yazıldığı bu sebeple hukuka aykırı yapıldığından bahisle geçersizliğini iddia ettiğini ancak yazım hatası ve harf eksikliği olduğunu, sözleşme imzalandığı sırada eş rızaları imza altına alınmış olup hukuka uygun davranıldığını belirterek davanın reddini talep etmiştir.
 
 …
@@ -79,6 +85,8 @@ Davalı vekili, cevap dilekçesinde özetle; bahsi geçen ödemelerin müvekkili
 Bu durumda mahkemece, konusunda uzman bankacı hesap bilirkişisinden, kefil olunan kredi sözleşmesinden kaynaklanan asıl alacak miktarı, faiz oranları ile ihtarnamenin davacıya tebliğ tarihine kadar işlemiş akdi faiz, ihtarname tebliğinden takip tarihine kadar işlemiş temerrüt faizi ile yasa ve sözleşme hükümlerine göre talep edilebilecek tüm alacak kalemlerini gösterir denetime elverişli rapor alınarak, takipte belirtilen alacak miktarı ile bilirkişi raporu ile takip tarihi itibariyle hesaplanacak borç miktarı arasındaki farktan davacının borçlu olmadığının tespitine karar verilmesi gerekir.
 
 ## Kayseri BAM 6. HD 2021/1872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695375600)
 
 Davalı müteselsil kefil olup Şirketi temsilcisi... tarafından 29. 12 2016, 17.01.2017 , 01.30. 2017 tarihli dilekçelerle davacı bankanın Nevşehir ... Şubesine başvurulduğü, başvuruda şirket hesabında bulunan 38.462,92 TL tutar üzerindeki blokenin kaldırılarak 29.12.2016 tarihli kredinin hesaptan alınması, ödenmeyen taksidin bu hesaptan alınması ve kalan tutarın da şirkete verilmesini talep ettiği davacı şirketin bu talebi kabul etmediği sonrasında borçlu ve kefillere borcun ödenmediginden bahisle temerrüt ihtarı gönderdigi görülmüştür.Dava dışı asıl borçlu şirketin davacı bankaya vermiş olduğu dilekçelerde ki beyanları 6098 sayılı Borçlar Kanunu139 maddesinde düzenlenen takas defi niteliğinde olup, 6098 sayılı TBK 139.maddesi incelendiğinde ; İki kişinin karşılıklı olarak bir miktar para veya özdeş diğer edimleri birbirine borçlu oldukları takdirde, her iki borç muaccel ise her birinin alacağını borcuyla takas edebileceği, Alacaklardan biri çekişmeli olsa bile takas ileri sürülebileceği, Zamanaşımına uğramış bir alacağın takasının, ancak takas edilebileceği anda henüz zamanaşımına uğramamış olması koşuluyla ileri sürülebileceği, TBK 140. Maddesinde ise;
 
@@ -90,6 +98,8 @@ temerrüt oluşmadan kredi taksitlerinin hesaptaki paradan alınmasının hakkı
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 15/06/2021 tarih ve 2020/338 E - 2021/582 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/1549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716231900)
 
 Noterliği'nin 3/01/2017 tarih ... yevmiye nolu ihtarnamesi ile kat edilerek, 1.498.748,11 TL'nın ödenmesinin talep edildiği, ihtarın davalıya 07/11/2016 tarihinde tebliği edildiği, tespit edilmiştir. Mahkemece 24/02/2017 tarihli ara kararının 2 numaralı bendi ile; "Davacı vekiline (dava dilekçesinde yazılı 18/10/2010, 05/04/2011, 16/07/2012 tarihli genel kredi sözleşmelerinde ..., 27/01/2015, 12/06/2015 tarihli genel kredi sözleşmelerinde ise ... 'in kefil olması nedeniyle) kat ihtarına konu alacağın hangi sözleşmelerden kaynaklandığının ve kalem kalem miktarlarının dilekçe ile bildirilmesine" karar verildiği, davacı vekili tarafından 06/03/2017 tarihinde UYAP sistemine kaydedilen dilekçesi ile;
 Kat ihtarına konu alacak dava dilekçesinde ve yukarıda belirtilen Kredi Çerçeve Sözleşmelerinden ve Genel Krcdi Sözleşmelerinin tümünden kaynaklanmakta olduğunu bildirdiği, dosyaya sunulan sözleşmelerin incelenmesinden davalının imzası ve kefaleti olan 05/04/2011 ve 18/10/2010 tarihli sözleşmelerin genel kredi sözleşmesi, 16/07/2012 tarihli sözleşmenin çerçeve sözleşme niteliğinde olduğu, kefalet sözleşmesinin 1 ve 2. maddesi uyarınca, Kefiller, kefâletin, müşterinin bankaya mevcut ve doğacak anapara ve akdi faizini, bilcümle işlemiş işleyecek temerrüt faizlerini, fonları, komisyonları, her türlü masrafları, vergi ve resimleri, dış işlemlerde kur artışı nedeniyle ortaya çıkacak ilave miktarları, kanuni takip giderlerini avukatlık ücretlerini de kapsadığını, bu tutarları, müşterinin tabi olduğu usul ve esaslar dahilinde ödemeyi kabul ve taahhüt ederler.
@@ -117,6 +127,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 13. HD 2021/914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665237900)
+
 Maddelerinde kendisine tanınmış olan kefaletten kurtulma imkanı veren haklardan feragat eder ve bu maddelere dayanarak Banka'ya karşı hiçbir istekte bulunamaz. ..." şeklinde olduğunu, Madde metninden açıkça anlaşılacağı üzere davacılar; dava dışı asıl borçlu ... San. Tic. Ltd. Şti'nin bankamız nezdinde kullanmış ve kullandırılacak olan tüm kredilerinden sözleşmede belirtilen miktar ile sınırlı olmak üzere sorumlu olduklarını, yürürlükte bulunan Borçlar Kanunu çerçevesinde davacı/kefiller kendilerine Borçlar Kanunu'nun 493 ve 494. Maddelerinde tanınmış olan ve kefaletten kurtulma imkanı veren haklardan peşinen feragat etmişlerdir. Mahkeme dosyasından tanzim edilen bilirkişi raporunda yukarıda bahsi geçen madde incelenmeksizin rapor tanzim edildiğini, Ayrıca davacılar tarafından müvekkil bankaya, kefilliğin sonlandırılmasına ilişkin herhangi bir bildirim yapılmamış olup bu haliyle kefilliğin davacılar tarafından ve tek taraflı bir işlemle sonlandırılması mümkün olmadığını, aksi yöndeki hususunun kabulü sözleşme serbestisi ilkelerine aykırı olduğunu, (İstanbul Anadolu 12. Asliye Hukuk Mahkemesinin 2014/146 E.
 2014/476 K.) Yukarıda emsal teşkil eden yerel mahkeme kararından da görüleceği üzere; kefilliğin sonlandırılabilmesi için bu hususta müvekkil bankaya bir ihtarname tebliği zorunlu olduğunu, (Yargıtay 19. Hukuk Dairesinin 2012/9018 E. 2012/14916 K. sayılı ilamı) İşbu Yargıtay kararı ile de sözleşme serbestisi ilkelerine dayanılarak davacıların, 25.09.2009 tarih ve 1.500.000-TL Genel Kredi Sözleşmesi'nin 'Kefalet ve Kefillerin Sorumlulğu ' başlıklı 12. Maddesi gereği dava dışı asıl borçluya yeni kredi kullandırılması halinde sorumluluklarının devam edeceği yönünde hüküm tesis edildiğini, Davacı vekili dava dilekçesinde ; davacıların asıl borçlu şirket nezdindeki hisslerini devrederek ortaklıktan ayrıldıklarını, aktif-pasif tüm ilişkilerinin sonlandırıldığını ve yeni kullandırılan kredi ile ilgilerinin bulunmadığından bahisle kefilliğin sonlandığını beyan ettiğini, davacı vekilini bu beyanları da kefillin sonlanması sonucunu doğurmayacağından yerinde olmadığını, (Yargıtay 19. Hukuk Dairesi 18.11.2015 tarih, 2015/5676 E.
 
@@ -125,6 +137,8 @@ Maddelerinde kendisine tanınmış olan kefaletten kurtulma imkanı veren haklar
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671035600)
 
 60 günlük yasal süre içinde kira borcunun ödenmesi, aksi takdirde sözleşmenin feshedileceği ve fesih süresi sonundan itibaren 3 gün içerisinde sözleşme konusu malların teslimi ihtarının davacılara usulüne uygun olarak tebliğ edilmesine rağmen, borçların ödenmediğini ve kendilerine yüklenen edimleri yasal süresi içinde yerine getirmediklerinden Finansal Kiralama Sözleşmelerinin münfesih olduğunu, Kiracı ve kefillerin temerrüde düşmesi neticesinde İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı dosyası ile kambiyo senetlerine özgü haciz yolu ile icra takibine başlandığını, ödeme emrinin ...'a 13.05.2019'da, ...'a 13.05.2019'da tebliğ edilerek kesinleştiğini, Türk Parasını Kıymetini Koruma Hakkındaki 32 Sayılı Karara İlişkin 06.10.2018 tarihli Resmi Gazete'de yayınlanan Tebliği'n 8. maddesinin 10.fıkrasındaki;"10) Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Kararın 17 ve 17/A maddeleri kapsamında yapılacak finansal kiralama (leasing) sözleşmelerine ilişkin bedellerin döviz cinsinden kararlaştırılması mümkündür." hükmü uyarınca, finansal kiralama sözleşmelerinin döviz cinsinden kararlaştırılmasının mümkün olduğunu, Yargıtay'ın yerleşmiş içtihatlarında görüleceği üzere; uyarlama talep edilebilmesi için öncelikli şartın temerrüde düşülmemesi olup, davaya konu olayda, davacı temerrüde düştüğünden kiracı ve kefillere ihtarname gönderildiğini, Aşırı ifa güçlüğünün iddia edilebilmesi için "kendisinden ifasının istenmesini dürüstlük kurallarına aykırı düşecek derecede borçlu aleyhine değiştiren bir sözleşme" mevcut olması gerekip, böyle bir durumun kesinlikle söz konusu olmadığından, davacının aşırı ifa güçlüğünü gerekçe göstererek sözleşmeyi ifadan kaçınmasının
@@ -154,6 +168,8 @@ bulunduğu sözleşmelerden dolayı kullandırılmış bir kredi bulunmadığı,
 Kefil geçerli bir kefalet sözleşmesini kurulmasından sonra tek taraflı olarak kefaletini geri alamaz. Kefaletten vazgeçme beyanında bulunulduğu tarihte cari hesap ilişkisinde borç bakiyesinin sıfır olması da sonuca etkili değildir. (Bkz. YHGK'nun 23.10.2002 tarih ve.......... K. sy. Kararları).
 
 ## İstanbul BAM 12. HD 2021/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663478000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, bilirkişi kök ve ek raporu dikkate alınarak davanın kısmen kabulüne, davalı tarafından İstanbul ... İcra Müdürlüğü'nün ...
 

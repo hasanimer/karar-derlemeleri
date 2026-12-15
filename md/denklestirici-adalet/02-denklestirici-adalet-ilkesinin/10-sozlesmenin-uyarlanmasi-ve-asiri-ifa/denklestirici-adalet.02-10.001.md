@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2020/8782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631765700)
+
 Davacı- karşı davalı vekili 14.11.2012 tarihli dilekçesi ile; 224 ada 2 parsel 291 m2 arsa cinsli taşınmazın maliki olduğunu, davalıların bu taşınmaza hiçbir haklı sebepleri olmaksızın müdahalede bulunduğunu ve halen de araziye müdahalelerinin devam ettiğini, herhangi bir muvafakatinin alınmadığını ileri sürerek ecrimisil hakları saklı kalmak kaydıyla, davalıların taşınmaza müdahalesinin önlenmesini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Harici satış sözleşmesinin hukuken geçersiz olması nedeniyle, 10.07.1940 t
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacılar karşı davalılar vekilinin diğer temyiz itirazlarının reddine, 2. bent uyarınca temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2020/2865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646740100)
 
 Davacı vekili, müvekkilinin 2004 yılında 1170 parsel sayılı taşınmazı satış sözleşmesi ile davalıdan satın aldığını, satın aldıktan sonra 2 adet dükkan yaptığını ve malik sıfatıyla kullandığını, davacının satışı inkar etmediğini ancak tapuda devri gerçekleştirmediğini belirterek, imar sonrası 308 ada 8 parsel numarasını almış olan dava konusu taşınmazda davalı adına olan payın iptali ile müvekkili adına tescilini, aksi halde müvekkiline ait olan 2 adet dükkanın güncel değerinin yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -52,6 +56,8 @@ SONUÇ: Açıklanan nedenlerle, davalı vekilinin yukarıda belirtilen temyiz it
 
 ## Yargıtay 19. HD 2016/1131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221017200)
+
 Davalılar vekili, taraflar arasındaki sözleşmenin 06.08.2010 tarihinde keşide edilen ihtarname ile feshedildiğini, davanın ise zamanaşımı süresi geçtikten sonra açıldığını, sözleşmenin feshinden sonra 01.10.2010 tarihinde davacının istasyondaki tüm ekipmanı iade aldığını, davalı elinde kalanın bedelinin de ödendiğini, davacının istasyon yapımı için hiçbir bedel ödemediğini yatırım yapmadığını, davalı şirket dışındaki davalıların sorumluluklarının dava konusu alacağın kapsamında bulunmadığını bildirerek, davanın reddini istemiştir.
 
 …
@@ -63,6 +69,8 @@ Denkleştirici adalet ilkesi, haklı bir sebep olmaksızın başkasının mal va
 Bu açıklamalar ışığında somut olaya bakıldığında davalıya 30.04.2004 tarihinde ödenen yatırım bedelinin (taleple bağlı kalınarak), bu bedelin intifanın terkini tarihi itibarıyla geçersiz kalan süreye isabet eden miktarının yukarıda yazılı denkleştirici adalet ilkesi ve hakkaniyet uyarınca belirlenmesi için bu konuda konusunda uzman bilirkişi veya bilirkişi kurulundan ayrıntılı ve Yargıtay denetimine elverişli rapor alınarak tüm deliller birlikte değerlendirilerek bir karar verilmesi gerekmektedir. Hal böyle olduğu halde, ödenen tutarın geçersiz kalan süreye oranlanması ile yetinilerek asıl alacağın belirlenip temerrüt oluşmadan asıl alacağa faiz yürütülerek güncellenmiş değerin belirlenmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 ## Yargıtay 8. HD 2014/9449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98655800)
 
 Dava, tapulu taşınmazın haricen satın alınması nedeniyle tapu iptali ve tescil, olmadığı taktirde geçersiz sözleşmeye dayalı bedelin tahsili isteğine ilişkindir.
 
@@ -77,6 +85,8 @@ Saptanan ve oldukça karmaşık olan bedelle ilgili bu somut olgular karşısın
 Davalı vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabulüyle hükmün 6100 sayılı HMK’nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK’nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2012/13003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988843400)
 
 Davacı vekili; vekil edeninin eşi...'in dava konusu 1794 ada 194 parsel ... taşınmazda, davalı ... adına kayıtlı bulunan 200/2202 payının yüz metrekarelik kısmını 18.08.1992 tarihli muhtarlık senedi ile o tarihte maliki olan davalı ...'dan satın aldığını, ölümü ile de mirasçıları olan müvekkillerine kaldığını, daha sonra taşınmazın yüz metrekarelik kısmını davalı ...'un diğer davalı ...'a sattığını açıklayarak, davalı ... adına kayıtlı olan 200/2202 hisseli taşınmazın yüz metrekarelik kısmının davacılar adına tesciline, olmadığı taktirde arsa bedeli ve arsa üzerindeki binanın bedelinin, davalılardan ...'dan tazminine karar verilmesini istemiştir.
 
@@ -94,11 +104,15 @@ Yukarıda açıklanan gerekçeler nedeniyle, davalı ... vekilinin yerinde gör�
 
 ## Yargıtay 2. HD 2009/3651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79883900)
+
 Bu durum karşısında kazandırma arsa ve üzerindeki binalar olmayıp, arsanın alımında ve inşaatın yapımında; mirasbırakan tarafından davalılara verilen paradır. O halde mahkemece yapılacak işlem, arsanın alımında ve inşaatın yapımında mirasbırakan tarafından ödenen paraların tespiti ile bu paranın denkleştirici adalet ilkeleri nazara alınmak suretiyle uyarlaması yapılarak ölüm tarihinde ulaşmış olduğu miktarın davalılara yapılan kazandırma olarak, tenkis hesaplamasında aktif bölümüne alınarak sonucuna göre işlem yapmaktan ibarettir. Yukarıda açıklanan ilkeler doğrultusunda, araştırma ve soruşturma yapılmaksızın hüküm kurulması doğru değildir.
 
 SONUÇ:Temyiz edilen hükmün açıklanan nedenle BOZULMASINA …
 
 ## İstanbul BAM 53. HD 2023/525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905732100)
 
 Asliye Ticaret Mahkemesi'nin 2021/991 Esas sayılı dosya yönünden Mahkemece yapılan değerlendirmede; iş bu birleşen davada davacı tarafın talebi taraflar arasındaki eser sözleşmesi kapsamında davalı alt taşeron şirketi tarafından, idareye bilgi verilmemesi nedeniyle davacı şirketin deneyim /iş bitirme belgesi alamadığı iddiasıyla kamu ihalelerine katılamadığı iddiasıyla kamu ihalelerine katılamamaktan doğan maddi tazminat ile davacının ticari itibarının kaybolduğu iddiası ile manevi tazminata ilişkin olduğunu, yukarıda ayrıntılarına yer verildiği üzere olumlu zarar; sözleşme nedeniyle cebe girmesi gereken paranın, girmemesi nedeniyle meydana gelen zarar olduğu, niteliği gereği müspet zarar daima ileriye dönük olup, bir beklenti kaybı olduğu, davacının iş bu birleşen davada kamu ihalelerine katılma isteği, bu doğrultuda indirim yapması ve itibar kazanma isteğinin sözleşmeden ileriye dönük olarak beklenebilecek hususlardan olduğunu bu nedenle bu taleplerin olumsuz zarar kapsamında talep edilmesi mümkün olmayıp ancak ve ancak olumlu zarar kapsamında talep edilebilecek ve şartların oluşması halinde bu kapsamda değerlendirilebilecek taleplerden olduğu, davacı tarafın sözleşmeyi tek
 taraflı fesheden taraf olduğundan olumlu (müspet ) zarar kapsamında talepte bulunamayacağı belirterek bu doğrultuda davacı tarafın iş bu birleşen davadaki taleplerinin reddine karar vermiştir.Davacı vekili istinafında; birleşen 2017-620 esas yönünden ; mahkeme uyarlama taleplerini munzam zarar olarak değerlendirdiğini, bu dava yönünden denkleştirici adalet ilkesi gözönüne alınarak karar verilmesi gerektiğini, mahkemenin bu taleplerini reddettiğini, kararın doğru olmadığını, davayı 01.09.2016 tarihinde açttıklarını, 2023 yılında alacaklarının dekleştirici adalet ilkesine göre günümüz şartlarına uyarlama yapılarak tespit edilmesinin gerektiğini ,birleşen 2016-873 esas yönünden; işyerinin geç tesliminden kendisine davalı tarafından verilen çekleri üçüncü kişilere bozdurmak zorunda kaldıklarını, bu sebeple zararın doğdunu, bu davanın kabulüne karar verilmesi gerektiğini, birleşen 2021/991 esasta; sözleşme ile yapılan indirim bedelinin de sebepsiz zenginleşme hükümlerine göre iadesinin gerektiğini, 117.386,00-TL olan indirim miktarının sözleşmenin feshi ile ortadan kalktığından davalının bu bedeli de iade etmesi gerektiğini iddia ederek istinaf talebinde bulunmuştur.Davalılar vekili
@@ -109,6 +123,8 @@ istinafında; asıl dava yönünden iş artışının istenmesi sözleşmenin 6.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı ve davalı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 2. Asliye Ticaret Mahkemesi'nin 02/12/2022 tarih, 2021/1000 Esas, 2022/996 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/7 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722010600)
 
 Hukukta bu zıtlık (Clausula Rebüs Sic Stantibus -beklenmeyen hal şartı- sözleşmenin değişen şartlara uydurulması) ilkesi ile giderilmeye çalışılmaktadır. Akitlerin ifasını şartların değişmemesine bağlayan fikir (clasula rebus sic stantibus) gerçeğe tam olarak uygun değilse de, ahde vefa prensibine kesin ve sıkı sıkıya bağlılığında her zaman adil olmadığı görülmektedir. Bugün İsviçre-Türk hukukunda çoğunlukla dayanılan esas, uyuşmazlıklara dürüstlük kuralı uyarınca çözüm bulunmasıdır (Oğuzman, K.: Borçlar Hukuku Dersleri,Cilt 1, 4.Bası, İstanbul 1987, s.123; Serozan, R.: Borçlar Hukuku, Genel Bölüm, İfa, İfa Engelleri, Haksız Zenginleşme 3.Cilt, İstanbul 1994, s.164; Kaplan, İ.: Hakimin Sözleşmeye Müdahalesi, Ankara 1987, s.112; Burcuoğlu, H.: Hukukta Beklenmeyen Hal ve Uyarlama, İstanbul 1995, s.4; İsviçre Hukuku için Bkz. Eugen Bucher, Schweizer Isch’es Obligationenrecbt Allgemeiner Teil, 2.Bası, Zürich 1988, s.385 vd. Henri Deschenaux, Le Titre Preliminaire Du Code Civil,Fribourg 1969, s.183). Anlaşılacağı üzere hukukumuzda ahde vefa ilkesinin geçerli olduğu ancak bir kısım özel şartların bir araya gelmesi halinde sözleşmeyle bağlılık ilkesinin ihmal edilebileceği açıktır.
 TMK'nun 2/2. maddesinde düzenlenen hakkın kötüye kullanılması yasağı kuralı, hakime özel ve istisnai hallerde adalete uygun hüküm verme olanağı sağlamaktadır. Yargı organları, çıkarlar dengesini ve adalet duygularını gözeterek toplumun gereksinimlerini karşılamakla yükümlüdür (YHGK 07.02.2001 tarih, 13/1729-32 sayılı). Haksız iktisabın temeli hakkaniyet esasına dayanmaktadır, sebepsiz zenginleşmenin asıl unsurunu da denkleştirici adalet kuralı oluşturur.

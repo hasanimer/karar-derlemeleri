@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/1210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828819800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...
 
 …
@@ -45,6 +47,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istin
 
 ## İzmir BAM 11. HD 2022/1099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784169100)
+
 Dava, koperatif bina güçlendirme alacağının tahsili amacıyla başlatılan icra takibine davalıların itirazının iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -57,6 +61,8 @@ Davalılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## İstanbul BAM 17. HD 2022/1075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813647400)
+
 Ortağın istifa bildirimi, yenilik doğurucu nitelikte olup kooperatife ulaştığı anda sonuç doğurur. 1163 Sayılı Kooperatifler Kanununun 13. maddesinin yazılış biçimi ortağın istifasının kooperatifçe kabulünü gerekli kıldığı izlenimi yaratmakla beraber noter aracılığı ile yapılan bildirime özel önem verilmek suretiyle noter aracılığı ile yapılan bildirimin kabulünün gerekli bulunmadığı vurgulanmıştır. Bu durumda ortağın yenilik doğurucu nitelikteki istifa iradesini ilk olarak noter vasıtasıyla kooperatife duyurması ortaklıktan çıkmanın gerçekleşmesi için yeterlidir. (Yargıtay HGK 2013/23-422 Esas 2023/1699 Karar). "...Somut olayda davalı kooperatif ortaklığından istifa ettiğine dair 24.07.2005 günlü istifa dilekçesi vermiş, bilahare istifa iradesini 14.09.2005 günlü noterden gönderdiği ihtarname ile tekrarlamıştır.
 Tip Kooperatif Ana Sözleşmesi'nin 13.maddesi uyarınca ortaklıktan çıkma anılan ihtarname ile gerçekleştiği halde, davacının 14.05.2006 tarihli kooperatif genel kurul toplantısına çağrıldığı görüldüğü gibi, davacı tarafından istifadan sonra dahi kooperatife ödemeler yapıldığı ileri sürülüğüne göre bu savunmanında araştırılması suretiyle davacının kooperatif ortaklığına yeniden kabulünün zımnen de olsa gerçekleşip, gerçekleşmediğinin değerlendirilmesi gerekirken bu husus üzerinde durulmaksızın yazılı şekilde ve eksik inceleme ile hüküm tesisi hatalı olmuş ve kararın açıklanan nedenle davalı yararına bozulmasına karar vermek gerekmiştir..." (Yargıtay 11. Hukuk Dairesinin 2007/14610 Esas 2009/9794 Karar, 2007/14680 Esas 2009/9758 Karar sayılı ilamları).
 Somut olayda Mahkemece asıl davada davacının, noterden ihtarname çekmek suretiyle istifa iradesini ortaya koymuş olduğundan bahisle ihtarnamenin davalı kooperatife ulaştığı 27/10/2005 tarihinden itibaren ortak olmadığının tespitine, karşı davada ise davalının kooperatif üyesi olmadığı ve ortaklıktan çıktıktan sonra yürürlüğe giren yasa uyarınca kendisinden tasfiye masrafı istenemeyeceğinden bahisle davanın reddine karar verildiği anlaşılmıştır.
@@ -66,6 +72,8 @@ Somut olayda Mahkemece asıl davada davacının, noterden ihtarname çekmek sure
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı karşı davacı vekilinin istinaf başvurularının esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2- İstanbul Anadolu 9. Asliye Ticaret Mahkemesinin 2017/713 Esas, 2018/1099 Karar ve 07/11/2018 tarihli kararının HMK 353/1a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813653800)
 
 Dava; kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
@@ -81,6 +89,8 @@ Açıklanan sebeplerle davalı vekilinin istinaf başvurusunun kabulü ile yenid
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere, 1- Davalı vekilinin istinaf başvurusunun KABULÜNE, 2- İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 2015/407 Esas, 2018/828 Karar ve 06/11/2018 tarihli kararının HMK 353/1b-2.maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/1070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785946000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin İzmir ... İlçesi ...
 
@@ -104,6 +114,8 @@ Davacı vekilinin istinaf itirazlarının ESASTAN KABULÜNE; Karşıyaka Asliye 
 
 ## İstanbul BAM 45. HD 2022/996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812568000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Somut olayda; davacı vekili 26.02.2022 tarihinde, usul ve yasaya aykırı biçimde gerçekleşen S.S. Sefaköy Sanayi Site İşletme Kooperatifi Genel Kurul Toplantısında alınan ve müvekkil tarafından şerh konulan 12.
 
 …
@@ -116,6 +128,8 @@ Somut olayda, mahkemece, 6102 sayılı TTK'nın 449. maddesi uyarınca iptal tal
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785396600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının 24/06/2016 tarihinde ortaklıktan çıkarılmasına rağmen davayı ortaklıktan çıkarıldıktan sonra 31/07/2017 tarihinde açtığını, davanın 3 aylık süre içinde açılmadığını, davacı şirketin 18/06/2012 tarihinde Grup Ferdi Kaza Sigorta Poliçesi yaptırarak ortak olduğunu, yaklaşık 6 ay sonra 01/12/2012 tarihinde ise poliçesini iptal ettirerek ortaklıktan ayrıldığını, aradan 3 yıl geçtikten sonra müvekkil kooperatif ortağı aynı zamanda davacı şirket yetkilisi olan ...'ın 1.450 adet payını, ...'ın ise 1.400 adet payını davacı şirkete devrettiklerini bildirdiklerini, pay devrine ilişkin durumun Yönetim Kurulunun 18/09/2015 tarihli 14 sayılı kararı ile tespit edildiğini, bunun üzerine davacıya devredilen toplam 2.850 adet payın pay defterine işlendiğini ve 18/09/2015 tarihi itibariyle davacı şirketin yeniden müvekkili kooperatif ortağı olduğunu, müvekkili kooperatifin tür değiştirme sürecinde (kooperatiften anonim şirkete) Hazine Müsteşarlığınca kooperatif ortak sayısının azaltılması yönünde talimatlar verdiğini, Hazine Müsteşarlığı'nın bu talimatı üzerine 27/04/2016 tarihli yönetim kurulu kararının 8/A fıkrası uyarınca mevcut ortakların bu
 kapsamda davacı şirketin sermaye payının geçmiş yıl zararlarına mahsup edilerek sıfırlanmasına karar verildiğini, 29/04/2016 tarihinde davacı şirkete yazılı bildirimde bulunularak kooperatifin mali bünyesinin güçlendirilmesi için Hazine Müsteşarlığı'nın talimatı doğrultusunda davacı şirkette dahil yüksek paya sahip ortakların sermaye paylarının kooperatifin geçmiş yıl zararlarına mahsup edilmek üzere sıfıra indirildiği ve davacı şirketin mevcut sermayesinin sıfır (0) olduğunun belirtildiğini, ayrıca yeniden pay alması için davette bulunulduğunu, Hazine Müsteşarlığı'nın ilgili yazısı ile müvekkili kooperatifin kapalı kooperatiften açık kooperatife dönüştürüldüğünü, yani kooperatif üyeleri dışındaki 3'üncü kişilere de sigorta poliçesi yapılması imkanı getirildiğini, bu nedenle artık her sigorta poliçesi düzenlettirenin kooperatife ortak alınmaması gerektiğinin belirtildiğini, müvekkili kooperatifin açık kooperatife dönüştükten sonra 01/07/2016 tarihinden sonra yeni ortak kaydı yapılmadığını, Hazine Müsteşarlığının görüş ve talimatlarının müvekkili kooperatif açısından bağlayıcı olduğunu, sermaye payı ve aktif poliçesi bulunmayan diğer ortaklar gibi davacı şirketinde ortaklığının son
@@ -131,6 +145,8 @@ Dava, davacının davalı kooperatife üyeliğinin tespiti istemine ilişkindir.
 Şirketinden alınması için genel müdürlüğe yetki verilmesini karar verildiğinin bildirildiği, 29.04.2016 tarihli yazıda yeniden pay alınması hususunda çağrı yapıldığı, davalı kooperatifin, 2015 faaliyet dönemine ilişkin 24.06.2016 tarihli olağan genel kurul toplantısında; 9 nolu gündem maddesinde, "2015 yılı içinde ortaklık şartlarını kaybedenlerin durumları ve sermaye paylarının görüşülmesi konusuna geçildi.
 
 ## İstanbul BAM 45. HD 2022/838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786149100)
 
 Davalı vekili cevap dilekçesinde özetle; davacının kooperatif üyesi olmadığını, kooperatifçe tanınmadığını ve fiilen de hiç görülmediğini, üye olsaydı dahi iddia edilen tarihlere göre kooperatif ile üye arasındaki alacak ilişkilerinin TTK gereği 5 yıllık zaman aşımına tabi bulunduğundan zaman aşımına uğrayacağını, bu nedenle zamanaşımı itirazında bulunduklarını, davacının dava konusu ettiği A-6 nolu daire hakkında şimdilik 3 kişiye daha ... tarafından sahte belgelerle verilmiş gibi evrak düzenlendiğini, kooperatif dairelerinin tapusunun bulunmadığını, kooperatifin gerçek üyelerinin listesinin 2004 yılında Kadıköy 1.
 
@@ -152,6 +168,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'
 
 ## İstanbul BAM 17. HD 2022/838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782465300)
+
 Dava, tapu iptal ve tescil istemine ilişkindir.
 
 …
@@ -164,6 +182,8 @@ Blok ... kat 14 nolu dairenin ... adına yazılı olduğu, İstanbul İli, Avcı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin, mahkemenin 2021/1074 Esas sayılı derdest dosyadaki 17.03.2022 tarihli ara karara karşı yapmış olduğu istinaf başvurusunun REDDİNE, 2- Davalı vekilinin mahkemenin 2021/1074 Esas sayılı derdest dosyadaki 17.03.2022 tarihli ara karara dair istinaf başvurusunun KABULÜNE; a) Davalı vekilinin 24.12.2021 tarihli ara karara karşı 6100 sayılı Hukuk Muhakemeleri Kanunun 394/4. fıkrası gereğince yapmış olduğu itirazının KABULÜNE, b) Mahkemenin 24.12.2021 tarihli ara kararının ve 17.03.2022 tarihli ara kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787356000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece " ... denetçiler kooperatif genel kurulunca seçilir. Tüm denetçilerin istifası nedeniyle denetim organından yoksun kalan kooperatif için, yönetim kurulunun genel kurulu toplantıya çağırarak denetçi seçilmesini sağlaması gerekir.
 

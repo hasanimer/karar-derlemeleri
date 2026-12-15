@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003144900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece duruşma açılarak yapılan inceleme neticesinde, 2004 sayılı İİK'nun 257. vd. maddeleri gereğince talep eden yönünden yaklaşık ispat şartının gerçekleştiği dikkate alınarak 2004 sayılı İİK.nun 258/2 maddesi gereğince takdiren borçlular dinlenmeden 6100 sayılı HMK.nun 316/1-c maddesi delaletiyle 320/1 maddesi gereğince yapılan inceleme sonucunda, 2004 sayılı İİK.nun 257 vd. maddeleri gereğince davalı borçlu ... - ...'nin 10.000.000,00-TL borç miktarı ve 2004 sayılı İİK.nun 257 vd. maddeleri gereğince davalı borçlular ... ... T.C., ... - ...
 
 …
@@ -52,6 +54,8 @@ Buna göre, 31/12/2015 tarihinde kullandırılan 690.000 TL bedelli krediye ili�
 
 ## Ankara BAM 21. HD 2023/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979376400)
+
 Davalılar vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini dava dışı asıl borçlu ... İnş.
 
 …
@@ -68,6 +72,8 @@ Ankara 17.İcra Müdürlüğü'nün 2019/14440 sayılı takip dosyasının incel
 
 ## İstanbul BAM 13. HD 2023/1739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961284200)
+
 Bankası Topkapı Şubesi arasında 2.600.000,00-TL limitle bağıtlandığı, dava dışı ... sözleşmeye müteselsil kefil olduğu, Ek madde ile; ... nolu teminat mektubunun da aralarında olduğu, önceki genel kredi sözleşmesi kapsamında kullandırılmış 18 kalem nakdi ve gayrınakdi kredi risklerinin işbu kredi sözleşmesi tahtında takip edilmesinin, bu sözleşmede imzası bulunan teminat verenlerin teminatlarının bu kredi riskleri açısından da teminat teşkil ettiğini kabul ettiklerinin kararlaştırıldığı, ek madde altında kredi lehdarı ... A.Ş. İle müteselsil kefil ... imzasının bulunduğu görülmüştür. 05/10/2016 tarihli genel kredi sözleşmesinde ve bu sözleşmeye ek maddede, 03/07/2012 tarihli genel kredi sözleşmesinin ve bu sözleşmeye verilen şahsi teminatların sona erdiğine ilişkin bir düzenleme mevcut değildir. Bu ek madde ile sözleşmeye şahsi teminat veren ... bu sözleşmeden önce doğmuş kredi risklerine, yeni genel kredi sözleşmesindeki kefalet limiti kapsamında kefil olmaya devam etmesinin amaçlandığı anlaşılmaktadır.
 Kefalet sözleşmesinin kanun gereği sona erme sebepleri 6098 Sayılı TBK'nun 598 maddesinde düzenlenmiş olup buna göre; hangi sebeple olursa olsun kefil olunan asıl borcun sona ermesi, alacaklı için kefaletten doğan özel yararlar saklı kalmak kaydıyla, borçlu ve kefil sıfatı aynı kişide birleşmesi, gerçek kişi tarafından verilmiş olan her türlü kefaletin kurulmasından itibaren on yıllık hak düşürücü sürenin geçmesi hallerinde kefalet sözleşmesi sona erer. TBK'nun 600/1 maddesinde, kefalet sözleşmesinin kendisinden bir sebep olarak süreli kefalette sürenin sona ermesi ile kefaletin de son bulacağı düzenlenmiştir. Kefilin kefalet sözleşmesinden dönmesi koşulları ise TBK'nun 599/1 maddesinde öngörülmüş olup, gelecekte doğacak bir borca kefalette, borçlunun borcun doğumundan önceki mali durumu, kefalet sözleşmesinin yapılmasından sonra önemli ölçüde bozulmuşsa veya mali durumunun, kefalet sırasında kefilin iyiniyetle varsaydığından çok daha kötü olduğu ortaya çıkmışsa, kefil alacaklıya yazılı bir bildirimde bulunarak, borç doğmadığı sürece her zaman kefalet sözleşmesinden dönebilir.
 
@@ -82,6 +88,8 @@ Mahkemece yapılacak iş, davacı bankanın ticari defter ve kayıtları üzerin
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1- Asıl davada davalı, birleşen davada davacı vekilinin, asıl ve birleşen davalara yönelik istinaf başvurularının KABULÜ ile; İstanbul 3. Asliye Ticaret Mahkemesi'nin 15/04/2021 tarih ve 2017/823 Esas - 2021/243 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/1322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985203800)
 
 …
 
@@ -108,6 +116,8 @@ Davacı ilk taksidin ödeme günü gelmeden 19/12/2019 tarihinde Beyoğlu ... No
 
 ## İstanbul BAM 13. HD 2023/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886938600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 10/10/2019 tarih 2019/35 Esas - 2019/922 Karar sayılı kararında; "Dava, İİK.nun 67.maddesi gereği açılan ipoteğin paraya çevirilmesi yoluyla yapılan takipte itirazın iptali istemine ilişkindir. Tarafların bildirdiği deliler toplanmıştır.
 
 …
@@ -121,6 +131,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'in istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2023/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880842000)
+
 Sürekli edimli sözleşmelerde borçlu, kural olarak dönme hakkının yerine fesih hakkını kullanır. Bu madde hükmü yabancı para borçlarında da uygulanır.'' hükmünü içerir. Görüldüğü üzere, TBK'nın 138. maddesi uyarınca hakimin sözleşmeye müdahalesinin istenebilmesi için sözleşmenin yapıldığı sırada taraflarca öngörülmeyen veya öngörülmesi de beklenmeyen olağanüstü bir durumun, borçludan kaynaklanmayan bir sebeple ortaya çıkmış olması ve bu olağanüstü durumun, edimler arasındaki dengeyi katlanılamayacak ölçüde bozmuş olması gerekir. Öte yandan, ilke olarak her dava açıldığı tarihteki fiilî ve hukuki sebeplere göre hükme bağlanır. Ne var ki dava açıldıktan sonra meydana gelen bir olay nedeniyle dava konusunun ortadan kalkması, eş söyleyişle davanın esası hakkında karar verilmesinde hukuki yararın kalmaması hâlinde bu olayın hükümde göz önüne alınması ve böyle bir durumda mahkemenin, davanın konusuz kalması sebebiyle esas hakkında karar verilmesine yer olmadığına dair karar vermesi gerektiği her türlü duraksamadan uzaktır.
 Dava açıldıktan sonra ortaya çıkan bir olgu nedeniyle artık dava konusu edilen talep hakkında olumlu ya da olumsuz bir karar verilmesine gerek ya da neden kalmıyorsa, burada davanın konusuz kalmasından söz edilebilir. Böyle bir durum söz konusu olduğunda mahkemenin yargılamaya devam etmesine gerek yoktur. Bu durumda mahkemenin bir tespit hükmü niteliğinde olmak üzere esas hakkında karar verilmesine yer olmadığına karar vermesi gerekir. Dava konusu hakkın davacıya ödenmesi, verilmesi ya da müdahalenin kaldırılması, davacı ve davalı sıfatının birleşmesi, yeni çıkan bir kanun veya Anayasa Mahkemesi kararı ile ya da kişiye sıkı sıkıya bağlı ve mirasçılara geçmeyen bir hakka ilişkin davalarda taraflardan birinin ölümü gibi nedenlerle dava konusuz kalabilir (Yargıtay HGK 25.11.2021 tarihli ve 2018/3-1070 Esas, 2021/1500 Karar, 02/12/2020 tarih, 2018/10-102 Esas, 2020/997 Karar, 25/12/2013 tarih, 2013/10-1874 Esas, 2013/1747 Karar sayılı kararları).
 
@@ -132,6 +144,8 @@ Zira davacı tarafça, faiz oranının düşürülerek ve taksit ödemelerinin v
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1.maddesi uyarınca, davacı ve davalı vekillerinin istinaf başvurusunun ayrı ayrı esastan reddine …
 
 ## Ankara BAM 21. HD 2022/1511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843788700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili Bankanın ... Subesi ile dava dışı borçlu .... A.Ş. arasında Genel Nakdi ve Gayrinakdi Kredi Sözlesmesi imzalanarak krediler kullandırıldığını, ....ve ...'in ise Genel Nakdi ve Gayrinakdi Kredi Sözleşmesini müşterek borçlu ve müteselsil kefil sıfatı ile imzaladıklarını, kredi alacağının davalılara keşide edilen kat ihtarnamesine rağmen tahsil edilememesi üzerine başlatılan ilamsız icra takibine haksız itiraz edildiğini ileri sürere itirazın iptali ile takibin devamına ve davalılar aleyhine %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -155,6 +169,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 14/07/2021 tarihli ve 2019/548 Esas-2021/
 
 ## Sakarya BAM 7. HD 2022/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782804000)
+
 İlk derece mahkemesince 03/03/2022 tarihli ek karar ile; "... Borçlular vekilinin ihtiyati haciz kararına yönelik itirazlarının kısmen kabulüne, Mahkememizin 26/11/2021 tarihli ihtiyati haciz kararındaki borç miktarlarının ve buna bağlı olarak teminat miktarının düzeltilmesi gerekmekle; Mahkememizin 26/11/2021 tarihli 2021/67 d.iş 2021/65 karar sayılı ihtiyati haciz kararının borçlular Öner Modüler Mobilya San. ve Tic.
 
 …
@@ -162,6 +178,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 14/07/2021 tarihli ve 2019/548 Esas-2021/
 Somut olayda; ihtiyati haciz talep eden bankadan bir kısım kredi/gayrinakdi kredi kullanan ve kullandığı kredilerin ödemelerini zamanında yapmayan asıl borçlu şirket Öner Modüler Mob. San. Tic. A.Ş. ve ipotek borçlusu/ kefil borçlu ... ile diğer kefil borçlulara Noter marifetiyle hesap kat ihtarı gönderildiğinin, daha sonra borçlular ile 20/11/2020 tarihli borç yapılandırma protokolünün 2. maddesinde; borçluların 20/11/2020 tarihi itibariyle müvekkil bankaya 5.640.383,10-TL ana para, 13.287.246,35-TL akdi+temerrüt faizi+BSMV+4.174,73-TL ihtarname vs. masrafı olmak üzere toplam 18.931.804,18-TL nakdi kredi borcu ile 42 adet tutarı 30.950,00-TL gayri nakdi kredi borçları olduğunu kabul beyan ve taahhüt ettiklerinin, …
 
 ## Ankara BAM 21. HD 2022/1113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815094200)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, …
 

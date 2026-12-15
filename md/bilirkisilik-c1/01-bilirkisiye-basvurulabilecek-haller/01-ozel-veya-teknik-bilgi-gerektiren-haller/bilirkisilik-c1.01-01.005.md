@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867750400)
+
 Davacı vekili; müvekkilinin davalı ile ... Birliği arasındaki protokole katılarak eczacılık hizmeti verdiğini, davalı Kurumun 10.03.2014 tarihli yazıyla müvekkili hakkında protokolün sahte ilaç kupürü/rapor fatura edilmesine ilişkin hükümlerinin (2009 protokolü 6.3.19, 2012 protokolü 5.3.10. maddesinin) ihlâl edildiği gerekçesiyle 96.855,89TL cezai işlem uyguladığını ve tahakkuk eden bu bedelin Adana 14.
 
 …
@@ -35,6 +37,8 @@ Sahteciliğe konu olan belgenin iğfal kabiliyetinin tartışılması ve belirle
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828854700)
 
 Davacı vekili, 16.03.2012 tarihinde davalıdan satın alınan aracın bagaj kapağının, tavanının, sol arka kapısının ve ön kaputunun boya işlemi görmüş ya da değiştirilmiş olduğunun sonradan öğrenildiğini, aracın ayıplı olduğunu ve davalı nezdinde yapılan girişimlerin neticesiz kaldığını ileri sürerek ayıpsız misli ile değiştirilmesine, bunun mümkün olmaması hâlinde ise bedelinin iadesi ile birlikte 3.500TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -52,6 +56,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784796800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin idaresindeki motosiklet ile davalı tarafından sigortalı bulunan aracın karıştığı kaza sonucu müvekkilinin yaralandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 40TL geçici iş göremezlik, 40TL sürekli iş göremezlik, 10TL kaçınılmaz tedavi ve 10TL bakıcı gideri zararı olmak üzere toplam 100TL maddi tazminatın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 06.06.2016 tarihli artırım dilekçesi ile talebini toplam 10.699,32TL'ye yükseltmiştir.
 
 …
@@ -68,6 +74,8 @@ Bu nedenle mahkemece 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 266 vd. m
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726587900)
 
 Davacı vekili dava dilekçesinde; davalı şirketin 13.09.2006 tarihli sözleşme kapsamında 7011 kodlu hizmet bedelini dayanak göstererek Beyoğlu 1. İcra Müdürlüğünün 2008/15886 sayılı dosyasında müvekkili aleyhine icra takibi başlattığını, müvekkilinin genel müdürlükten aldığı onay ile toplam 14.516,98TL’yi menfi tespit ve istirdat davası açılması şartıyla davalıya ödenmek üzere icra dosyasına yatırdığını, oysa davalı ile imzalanan sözleşme ve sözleşmenin eki teknik şartname hükümleri gereğince davalıya ödeme yapılmasını gerektiren bir durum olmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 7.500TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -87,6 +95,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715923000)
+
 Davacı vekili; müvekkilinin ''BERK'' ibareli seri markalarının bulunduğunu, davalı şirket tarafından müvekkilinin markaları ile karıştırılacak şekilde 2010/21408 sayılı ''BERKAY'' ibareli marka başvurusunda bulunduğunu, bu başvuruya karşı müvekkili tarafından yapılan itirazın ise nihai olarak YİDK tarafından reddedildiğini, oysa davalı şirketin marka başvurusunun müvekkili markaları ile ayırt edilemeyecek derecede benzer olduğunu ve dava konusu markanın müvekkiline ait seri marka olarak algılanabileceğini ileri sürerek YİDK kararının iptaline, tescili hâlinde davalı markasının hükümsüzlüğüne karar verilmesini talep etmiştir.
 
 …
@@ -104,6 +114,8 @@ O hâlde mahkeme ihtisas mahkemesi olsa dahi, somut uyuşmazlığın hâkimin hu
 Dava, Türk Patent ve Marka Kurumu Yeniden İnceleme ve Değerlendirme Kurulu (YİDK) kararının iptali ve marka hükümsüzlüğü istemine ilişkin olup mahkemece, davalının “BERKAY” ibareli başvurusu ile davacının “BERK” ibareli markaları aynı veya ayırt edilemeyecek derecede benzer sayılmazlar ise de genel intiba, görünüm, okunuş ve anlam olarak benzer oldukları, davacıya ait “BERK” ibareli markaların “çay” emtiası yönünden belirli bir kullanım ve tanıtım sonucu ayırt ediciliğinin arttığı, dolayısıyla davalı başvurusu ile davacı markalarının “çay” emtiası yönünden karıştırılma ihtimalinin bulunduğu, diğer emtialarda karıştırılma ihtimalini bulunmadığı gerekçesiyle davanın kısmen kabulü ile YİDK kararının başvuru kapsamındaki 30. sınıfta yer alan “bitki yapraklarından elde edilen çaylar; buzlu çaylar; ada çayı; ıhlamur; kekik çayı” emtiaları yönünden kısmen iptaline ve davalı markasının aynı emtialar yönünden kısmen hükümsüzlüğüne karar verilmiştir.
 
 ## Yargıtay HGK 2021/1124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709861900)
 
 Davacı vekili dava dilekçesinde; davalının müvekkiline inşaat malzemesi sattığını, bu ticari alım satımdan dolayı 30.08.2012 ve 05.12.2012 tarihli toplam 63.674TL bedelli iki adet faturadan dolayı Bursa 18. İcra Müdürlüğünün 2013/1741 E. sayılı dosyasında icra takibi yapıldığını, oysa ki müvekkilinin davalıya talep olunan kadar borcu bulunmadığını, elden ve çek ile ödemeler yaptığını, bakiye olarak 5.549,92TL borcu kaldığını, buna rağmen davalı tarafından toplam 63.674TL üzerinden icra takibi başlatıldığını ileri sürerek müvekkilinin davalıya 58.124,08TL borçlu olmadığının tespiti ile davalı aleyhine alacağın %20’si oranında kötü niyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -125,6 +137,8 @@ Davalı vekilinin temyiz itirazlarının kabulüyle, direnme kararının yukarı
 
 ## Yargıtay HGK 2021/923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685220100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait gemide kaptan olarak çalıştığını, 01.09.2008 başlangıç tarihli 4 ay süreli ... sözleşmesinin davalı işverence haksız olarak feshedildiğini, 9.200 USD ücret alacağı kaldığını, bu tutarın tahsili amacı ile ... 3.
 
 …
@@ -136,6 +150,8 @@ Davalı vekili cevap dilekçesinde; yetki ve derdestlik itirazında bulunduklar�
 Öte yandan, Özel Daire bozma kararında mahkemece yetersiz bilirkişi raporuna göre hüküm kurulduğu ve dosyanın yeni bir bilirkişiye tevdi edilerek sonuca gidilmesi gerektiği belirtilmiş ise de, somut olayda bozma sebebi yönünden 6100 sayılı Hukuk Muhakemeleri Kanunu’nun “Bilirkişiye başvurulmasını gerektiren hâller” başlıklı 266. maddesinin 1. fıkrasında ön görüldüğü üzere “çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren” bir durum bulunmadığından ve yine aynı madde uyarınca genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukukî bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağından bu yöndeki tespit ve eksik inceleme gerekçesi de yerinde görülmemiştir.
 
 ## Yargıtay HGK 2021/295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660781800)
 
 Davacı vekili; müvekkili adına tescilli 178331 sayılı “PRİMA NOVA” ibareli markanın bulunduğunu, davalı tarafından müvekkili markası ile iltibas yaratacak şekilde “PRİMA GOLD” markasının müvekkilinin markasının tescilli olduğu sınıfta kullanıldığını, ayrıca davalının müvekkilinin ürünlerinde kullandığı ambalajını da taklit ederek kullandığını, bu durumun müvekkilinin marka hakkına tecavüz ve haksız rekabet teşkil ettiğini ileri sürerek markaya tecavüz ve haksız rekabetin tespitine, önlenmesine, ref'ine, taklit ürünlerin ve “PRİMA GOLD” ibareli taklit ürün ambalajlarının bulundukları yerden toplatılarak imhasına, ayrıca 50.000,00TL maddi ve 5.000,00TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -159,6 +175,8 @@ II. Davacı vekilinin haksız rekabete yönelik temyiz itirazlarının kabulü i
 
 ## Yargıtay CGK 2020/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636858300)
+
 Bu doğrultuda, 5271 sayılı CMK'da delillere ilişkin düzenlemelerde mahkemenin de her bir delile resen ulaşıp o delili tartışmaya açmasına imkân tanınmıştır. Çözümü özel ve teknik bilgiyi gerektiren hâllerde resen bilirkişiye başvurulabilmesi, naip veya istinabe olunan hâkim tarafından keşif yapılabilmesi gibi düzenlemeler de bu yöndeki kabulü doğrular niteliktedir. Aynı şekilde, CMK'nın 332. maddesi uyarınca, mahkemenin çeşitli kurumlardan yazılı olarak bilgi isteyebilmesi de talep koşuluna bağlanmamıştır. Dolayısıyla, medeni muhakemeden farklı olarak ceza muhakemesinde benimsenen en önemli prensibin, hâkimin de delil araştırabilmesi olduğu anlaşılmaktadır.
 
 …
@@ -166,6 +184,8 @@ Bu doğrultuda, 5271 sayılı CMK'da delillere ilişkin düzenlemelerde mahkemen
 Yargıtay 9. Ceza Dairesinin 18.06.2019 tarihli ve 41-102 sayılı; sanık ... hakkında silahlı terör örgütüne üye olma suçundan kurulan mahkûmiyet hükmünün "TCK'nın 62. maddesi uygulanırken hesap hatası yapılarak sonuç cezanın 8 yıl 1 ay 15 gün hapis cezası yerine 7 yıl 13 ay 15 gün hapis cezası olarak eksik belirlenmesi isabetsizliği, aleyhe temyiz bulunmaması nedeniyle bozma nedeni yapılmamıştır" eleştirisiyle ONANMASINA …
 
 ## Yargıtay HGK 2019/1219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579508100)
 
 Bu açıklamalar ışığında somut olay değerlendirildiğinde; alacaklı banka tarafından çeke dayalı olarak başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibine karşı borçlunun yasal süresinde imza itirazında bulunularak, takip dayanağı çekteki imzanın eli ürünü olmadığını ileri sürdüğü, çekte borçlu şirkete atfen atılan tek imza bulunduğu, borçlu şirketin temsilcilerinin münferiden ... ve müştereken ... ile ... olduğu, icra mahkemesince grafoloji uzmanı bilirkişiden alınan 26.05.2014 tarihli raporda çekteki ciro imzasının ...'nın eli ürünü olmadığı, söz konusu imzaların diğer şirket temsilcileri ... ve ...'ün eli ürünü olup olmadıkları hakkında ise bir saptama veya ayırım yapılamadığının bildirildiği, alacaklı vekilin yeniden bilirkişi raporu alınmasını talep üzerine mahkemece alacaklı vekiline bilirkişi ücretini yatırması için kesin süre verildiği ancak alacaklı vekilinin kesin süre içerisinde bilirkişi ücretini yatırmadığı, icra mahkemesince imzaya itirazın kabulüne, borçlunun tazminat isteminin reddine dair verilen kararın borçlu vekili tarafından tazminat talebinin reddine ilişkin kısım yönünden temyiz edildiği, Özel Dairece alacaklının tazminat ve para cezası ile
 sorumlu tutulması gerektiği gerekçesi mahkeme kararının bozulduğu, alacaklı vekilinin Özel dairenin bozma kararına karşı verdiği 05.06.2015 tarihli karar düzeltme dilekçesinde; "... Müvekkil banka çeki teslim alırken imza kontrolü yapmıştır, imza sahibi ve yetkilisi ... tarafından söz konusu çek kredi borcunun tahsil edilebilmesi için müvekkil bankaya teslim edilmiştir. Kredi ödemeleri yapılmadığından vadesinde çek ibraz edilmiş ve karşılığı ve herhangi bir tedbir ya da mahkeme kararı da olmadığından takibe konulmuştur. Davacının sahibi olduğu diğer grup şirket Koza-Pack ... A.Ş. cirosunun da yer aldığı çek imzalanmış olarak müvekkil Bankaya ciro edilmiş/teslim edilmiştir. Yasal olarak ve banka prosedürü bakımından imzanın huzurda alınması gibi bir zorunluluk olmadığı gibi ticari hayatın sürekliliği ve yoğunluğu kapsamında yıllardır çalıştığı kredi müşterisi davalı borçlu şirket yetkililerine duyduğu güven ve çalışma anlayışı kapsamında mevcut imza sirküleri karşılaştırmasıyla gerekli incelemeler yapmış ve gerekli özenin gösterilmiş olduğu aşikardır ..." şeklinde beyanda bulunduğu anlaşılmaktadır.
@@ -177,6 +197,8 @@ Takip konusu çek itiraz eden borçlu şirketin temlik cirosu ile alacaklı bank
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2019/755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520427600)
 
 Davalılar vekilleri, davanın reddini savunmuştur.
 
@@ -202,6 +224,8 @@ SONUÇ: Davalılar vekilinin temyiz itirazlarının kabulü ile direnme kararın
 
 ## Yargıtay HGK 2019/583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520431400)
+
 Mahkemece bozmaya uyularak davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -224,6 +248,8 @@ SONUÇ: Davacı ... vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2019/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510764600)
+
 Yukarıda yapılan açıklamalar ve yasal düzenlemeler ışığında somut olay değerlendirildiğinde; icra takibine konu belgenin yabancı dilde düzenlendiği ve muhatap banka yabancı olduğundan yabancılık unsuru içerdiği görülmektedir. Bu durumda mahkemece, özel ve teknik bilgiyi gerektirdiğinden bu konuda bilirkişiden rapor alınmasında yukarıda belirtilen yasal mevzuata bir aykırılık bulunmadığı dikkate alınarak icra takibine dayanak belgenin 6102 sayılı TTK'nın 820. maddesi gereğince imza edildiği ülke ile ödeme yerinin bulunduğu ülkenin hukuk mevzuatını ve dilini bilen Üniversitelerin Ticaret Hukuku kürsüsünden özellikle kambiyo hukuku alanında yetkin bilirkişiden, takibe dayanak belgedeki kayıtların kambiyo hukukundaki karşılıkları ile açıklanması amacıyla bilirkişi raporu alınması gerekmektedir. Ancak bilirkişi raporu alınmasından sonra hâkimin yukarıda belirtilen yasal mevzuat çerçevesinde, Türk kanunlar itilafı kurallarına göre yetkili olan yabancı hukuku resen araştırıp bulup yabancı unsurlu olay ve ilişkiye uygulamakla ödevlidir.
 Önemle vurgulamak gerekir ki alınacak bilirkişi raporunun, MÖHUK'nın 2. maddesinin 1. fıkrasına aykırı bulunmaması, Türk mevzuatına ilişkin ve hukuki nitelendirme içermeyen nitelikte olması gerekir.
 
@@ -232,6 +258,8 @@ Yukarıda yapılan açıklamalar ve yasal düzenlemeler ışığında somut olay
 SONUÇ: Borçlular vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan bu değişik gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2019/330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510863300)
 
 Davacı vekili, davacının davalı işyerinde 15.07.1999-07.04.2011 tarihleri arasında çalıştığını, iş sözleşmesinin işverence haksız feshedildiğini ileri sürerek; kıdem tazminatı, ihbar tazminatı alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 

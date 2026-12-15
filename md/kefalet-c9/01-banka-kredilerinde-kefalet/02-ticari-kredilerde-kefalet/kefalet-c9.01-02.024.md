@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/1492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941874000)
+
 Asıl ve birleşen davaya konu somut uyuşmazlıkta davacının davaya konu ipoteğin konulduğu, taşınmazın dava dışı ... satın aldığı, ... bu taşınmazı dava dışı ... tarafından davalı bankadan kullandırılan krediye karşılık ipotek verdiği, aynı zamanda ... kredi sözleşmesinde müşterek borçlu ve müteselsil kefil olduğu, davacı ipoteğe konu edilen kredi borcunun ödendiğinden bahisle ipoteğin kaldırılmasını talep etmiştir. Davalı banka ise, dava dışı ... tarafından dava dışı asıl borçlu olan ... şirketi lehine keşide edilen iki adet 60.000,00 er tl lik çekin düzenlendiği, bu çeklerin ipotekte teminat altına alınan asıl borçlu şirket tarafından keşide ve ciro edilen çeklerden kaynaklı alacak kapsamında kaldığını dolayısıyla bu çekler ödenmediği sürece ipoteğin kaldırılamayacağını iddia etmektedir. Oysa ki, bu 2 adet çek, davalı bankaya dava dışı asıl borçlu olan ... şirketi tarafından ciro edilerek verilmediği sabittir. Çekler, yine dava dışı olan ama ipoteğe konu alacak borçla ilişkili olmayan ...Şirketi tarafından davalı bankadan kullanılan kredi borcunun ödenmesi için verildiği tüm dosya kapsamında sabittir.
 Bu durumda dava dışı olup ipoteğe konu borçla ilişkili olmayan bir şirket tarafından kendisinin kullandığı kredi borcunun ödenmesi uğruna verdiği çeklerin ödenmesinden ipotek veren ve asıl borçluyu sorumlu tutmanın hukuki bir dayanağı bulunmamaktadır. Kaldı ki, davalı banka tarafından iş bu davaya konu ipoteğin paraya çevrilmesi yoluyla yapılan İstanbul ... İcra müdürlüğünün ... Esas sayılı takibe yapılan itiraz nedeniyle İstanbul 5. İcra hukuk Mahkemesinin 2009/3409 Esasında kayıtlı olarak açılan icra emrine itiraz davasının yapılan yargılaması sonucunda mahkemece; ".... İhtarname içeriği ve ekleri de takip talebi incelendiğinde, alacaklının takip konusu alacağını veya rehin hakkının bir ilam ya da ilam niteliğindeki belge ile tespit edilmediği, ibraz edilen ipotek akit tablosunun kayıtsız şartsız bir para borcunu ihtiva etmediği, alacağın bankanın ciro yoluyla hamili olduğu ... Malatya Şubesi nezdindeki ... nolu hesap üzerinden 20/07/2007 tarihinde keşide edilmiş 60.000,00 er TL miktarlı iki adet çekten kaynaklandığı, bankanın bu çekler karşılığında ...
 
@@ -33,6 +35,8 @@ Asıl davada davacı davalının iş bu davaya açmakta kötü niyetli olduğunu
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl davada davalı birleşen davada davacı vekilinin, asıl ve birleşen davaya yönelik istinaf başvurusunun KABULÜ ile; İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 12/01/2021 tarih ve 2017/794 Esas - 2021/20 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/1457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941188300)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 26/01/2021 tarih 2014/1020 Esas - 2021/64 Karar sayılı kararında; "Dava, menfi tespit istemine ilişkindir. Somut olayda davacı taraf, yetkilisi bulunduğu şirketin 10/09/1997 tarihinde ...
 
@@ -48,6 +52,8 @@ Davacı tarafından davalı fon tarafından gönderilen 2007/94 sayılı dosyada
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 4. Asliye Ticaret Mahkemesi' nin 26/01/2021 tarih ve 2014/1020 Esas - 2021/64 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945288200)
 
 Davacı vekili dava dilekçesinde özetle; davalıların davacı banka ile dava dışı kişiler arasında imzalanan kredi sözleşmelerinden bir tanesinde müşterek borçlu ve müteselsil kefil olarak 165.000,00TL için imzası bulunan müteveffa ...'ün mirasçıları olduğu, davalıların yasal süre içinde mirastan feragat etmedikleri, davalıların kefalet limiti ve eklerinden dolayı sorumlu olduklarını, alacaklarının tahsili için başlattıkları icra takibinin davalıların itirazı üzerine durdurulduğunu belirtip, itirazın iptali ile icra inkar tazminatının davalılardan alınmasına karar verilmesini istemiştir.
 
@@ -69,6 +75,8 @@ hesaplanabileceği, bu oranın 31.12.2016 tarihine kadar değişmediği, 01.01.2
 Davacı istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945297200)
 
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkilleri hakkında başlattığı takibin haksız olduğunu; davacı ile dava dışı şirket arasında yapılan genel kredi sözleşmesi gereğince kullanılan kredi borcunun ödendiğini; dava dışı şirketin ve müvekkillerinin bu sözleşme nedeniyle borçlarının kalmadığını; davacının talebinin haksız olduğunu,; bu sebeple, davacının kötüniyet tazminatına mahkûm edilmesini ve davanın reddini istemiştir.
 
@@ -95,6 +103,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 45. HD 2023/1259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044695100)
+
 100% Kredi Geri Ödeme Senaryoları), ...’ın (Davalı ile) kredi sözleşmesini kurmaya karar vermesi ile Davacı simsarın faaliyetleri arasında nedensellik bağının bulunduğunu açıkça ispatladığı, o halde davacının simsarlık faaliyetini yerine getirmesi karşılığında sözleşmede belirlenen başarı primine hak kazandığı " yönünde görüş bildirilmiştir. Somut olay incelendiğinde; taraflar arasındaki sözleşmenin, davalının, güneş enerjisi yatırımı için yatırımcı/yatırım bulması veya finansman sağlaması amacıyla düzenlendiği, ortada iki aşamadan oluşan (hazırlık ve işin gerçekleşme aşaması) tek hizmetin bulunduğu, verilen hizmetler karşılığında aylık maktu ücrete ek olarak yapılan çalışmalar neticesinde yatırımcılardan ve finansal kuruluşlardan temin edilecek finansman üzerinden başarı primi de ödeneceği kararlaştırılmış olduğu anlaşılmıştır. Taraflar arasındaki sözleşme hükümleri incelendiğinde; sözleşmenin, karma nitelik taşıdığı, talebe konu alacağın, simsarlık alacağına ilişkin olduğu TBK 520.
 Maddesinde simsarlık sözleşmesi “simsarın taraflar arasında bir sözleşme kurulması imkânının hazırlanmasını veya kurulmasına aracılık etmeyi üstlendiği ve bu sözleşmenin kurulması hâlinde ücrete hak kazandığı sözleşmedir” şeklinde tanımlanmıştır. Mahkemenin gerekçesinde atıf yapılan Yargıtay Hukuk Genel Kurulunun 13.12.2018 tarihli ve 2017/13-621 E., 2018/1929 K. sayılı kararı'nda simsarın ücret alacağının doğumu için gerçekleşmesi gereken şartlar; " a) Simsarın aracılık ettiği asıl sözleşmenin iş sahibi (vekâlet veren) ile üçüncü kişi arasında kurulması gerekir. Bu şart, iş sahibinin, kendisine teklif olunan üçüncü kişilerle sözleşme yapmayı sebepsiz olarak reddetmesi hâlinde de gerçekleşmiş sayılmalıdır. Ücret alacağının doğumu için, bu sözleşmenin ifa edilmesi gerekli değildir. Taraflar, asıl akit kurulmamış olsa bile, ücret ödenmesini kararlaştırabilecekleri gibi ücretin, sözleşmenin ifa edilmesi durumunda ödeneceğini de kararlaştırabilirler.b) Asıl sözleşmenin kurulması ile simsarın faaliyeti arasında nedensellik ilişkisi bulunmalıdır. TBK bu şartı, "yaptığı faaliyet sonucunda" sözleriyle ifade etmiştir (m. 521/1).
 
@@ -110,6 +120,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Kayseri BAM 6. HD 2023/1093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909988600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkeme kararında; "...Mahkememizce dosya arasına getirtilen tüm kayıt ve belgeler, bilirkişi raporları, icra takip dosyaları ve Kayseri 3. Aile Mahkemesi'nin 2021/180 Esas sayılı dosyası bir bütün halinde değerlendirildiğinde; Kayseri 2.
 
 …
@@ -122,6 +134,8 @@ Sayılı dosyası ile haciz yoluyla tahsil edilen ...'ye ait kira alacağının 
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 13/12/2022 tarih ve 2021/211 E - 2022/894 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918269900)
 
 Davalılar vekili cevap dilekçesinde özetle; temerrüt ihtarının müvekkillerine tebliğ edilmediğini, temerrütün takip ile gerçekleştiğini, TBK'nun 586/1 hükmüne göre önce borçluya ihtarname gönderilmesi, borcun onun verilen süre içerisinde ödenmemesi üzerine daha sonra müteselsil kefile ikinci bir ihtarname gönderilmesi ve yasal işlemlere bundan sonra başlanması gerektiğini, davacının bu hükmün gereğini yerine getirmediğini, kanunda belirtilen makul süreyi borçlulara vermeden icra takibi yaptığını, takip talebinde yer alan işlemiş faiz oranının fahiş olduğunu bildirerek davanın reddini istemiştir.
 
@@ -141,6 +155,8 @@ Nakit alacak yönünden temlik alan davacı vekilinin istinaf başvurusunun HMK'
 
 ## İstanbul BAM 43. HD 2023/979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962322300)
+
 …
 
 : Dava; genel kredi sözleşmesinden kaynaklı başlatılan ilamsız icra takibine borçluların itirazının iptali davasıdır. İlk derece mahkemesince yukarıdaki gerekçelerle davanın kısmen kabulüne karar verilmiş, davacı vekili tarafından yasal süresi içinde yukarıdaki nedenler ile istinaf kanun yoluna başvurulmuştur. İstinafa gelen uyuşmazlık temelde; davacının takip miktarı kadar alacağı bulunup bulunmadığı noktasındadır. Davalı ... Tekstil A.Ş. ile davacı arasında Genel kredi sözleşmesi imzalandığı, diğer davalıların şirket ortağı oldukları ve sözleşmeyi müteselsil kefil sıfatıyla imzaladıkları anlaşılmaktadır. Davalılar haklarında İstanbul ... İcra Müdürlüğün ... Esas sayılı dosyası ile 151.804,20 TL asılı alacak, 790,65 TL faiz ve 39,53 TL BSMV olmak üzere 152.634.38 TL toplam alacak miktarı üzerinden başlatılan icra takibine davalılar tarafından 86.500,00 TL lik kısmi kabul edilip 66.134,38 TL'lik kısmına itirazda bulunmuşlar ve eldeki itirazın iptali davası açılmıştır.
@@ -150,6 +166,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910844800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacılar ... ve ... ile davalı banka arasında 20.11.2013 tarihli 750.000,00-TL kefalet limitli bir sözleşmenin imzalandığı, davacıların bu sözleşmede müşterek borçlu ve müteselsil kefilliklerinin bulunduğu, takibe konu edilen kredi sözleşmelerinde kefillik imzalarının bulunmadığı, davacıların imzasının bulunmadığı 2015 tarihli sözleşmenin 31. maddesinde belirtilen daha önce akdedilmiş olan 2013 tarihli sözleşmenin eki ve ayrılmaz parçasıdır ibaresinin davacıları kefil olarak sorumlu olmasına yeterli olmadığı, belirtilerek; davanın kabulüne karar verilmiştir.
 
@@ -174,6 +192,8 @@ Kabule göre de; İİK’nun 72/5. maddesi gereğince itirazın iptali davasınd
 İzmir 2.Asliye Ticaret Mahkemesince verilen 14.07.2020 gün ve 2020/125 E. 2020/441 K. sayılı kararının KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2023/894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924714600)
 
 Davalı ......... Turizm İnşaat Gıda San.
 

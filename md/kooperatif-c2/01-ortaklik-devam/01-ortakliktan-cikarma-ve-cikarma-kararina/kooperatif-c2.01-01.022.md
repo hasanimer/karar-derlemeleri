@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 16. HD 2009/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860997100)
+
 Davacı vekili, asıl davada müvekkilinin davalı kooperatif üyesi olduğunu, kooperatif tarafından müvekkiline gönderilen ihtarname ile borç bildirildiğini, ancak bu bildirimde gecikme faizinin 6.000,00-YTL fazla hesaplandığını ve birleşen davada ise haksız olarak kooperatif üyeliğinden ihraç edildiğini ileri sürerek, asıl davada 6.000,00-YTL gecikme faiz borcunun bulunmadığının tespitini ve birleşen davada ihraç kararının iptalini talep ve dava etmiştir. Davalı vekili, davacının istenilen meblağda borcunun bulunduğunu, bu nedenle davacının ihraç edildiğini savunarak, asıl ve birleşen davaların reddini istemiştir.
 
 …
@@ -31,6 +33,8 @@ Bu durumda, mahkemece bu husus araştırılarak, davacının borç durumunun aç
 
 ## Yargıtay 12. HD 2008/18417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71395800)
+
 Borçlu kooperatife gönderilen ödeme emri M.A.Caddesi ....Sokak No:. Güzeltepe/Gebze-Kocaeli adresi itibari ile Tebligat Kanununun 21.maddesine uygun olarak yapıldığı görülmüştür. Borçlunun tebligatın usulsüzlüğüne ilişkin şikayeti üzerine borçlu Kooperatifin ticaret sicilinden adresi sorulmuş, kayıtlı adresi ...Mahallesi ..Sokak No:..Güzeltepe/Gebze olarak belirtildiği görülmüştür. Mahkemece bu adrese tebligat çıkarılmadığından bahisle yukarıdaki adres itibari ile çıkarılan tebligatın usulsüz olduğu belirlenmiştir. Ancak, takibin kesinleşmesi üzerine 17.5.2007 tarihinde takipte borçlu adresi olan ve tebligat çıkartılan İnönü Mahallesi M.A.Caddesi ..Sokak No:. adresi itibari ile kooperatif çalışanının katılımı ile haciz işlemi yapıldığı, ayrıca kooperatif yetkilileri olan G.B., M. S. ve Y.Ö.'ün birlikte kooperatif adına hareket ederek dava açması için Beyoğlu ...Noterliğinden 24 Nisan 2007 tarihinde vekaletname verdikleri, vekaletnamedeki adresin haciz yapılan adresle aynı olduğu dikkate alındığında bu adres itibari ile yapılan tebligat usulüne uygun olup geçerlidir.
 
 …
@@ -39,6 +43,8 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 16. HD 2008/5088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16700500)
+
 Davacı vekili, asıl ve birleşen davada, konut imalatı işlerinde vereceği hizmet karşılığında müvekkilinin davalı kooperatife üye olduğunu, bu suretle kurada kendisine çıkan daireye bir kısım masraflar yaptığını, ancak daha sonra müvekkiline daire verilmediğini ileri sürerek, hizmet bedeli ile masraflarının karşılığının temerrüt faiziyle tahsilini talep ve dava etmiştir. Davalı kooperatif vekili, davacının yüklenici şirketin çalışanı olduğunu, şahsen talepte bulunulamayacağını savunmuştur. Mahkemece, fenni mesuliyet bedeli yüklenici firmaya ait olduğu, ancak statik projelerin bizzat davacı tarafından yapıldığı gerekçeleriyle, faydalı masraf ile proje bedeli istemlerinin 289,80 YTL ve 4.300,00 YTL üzerinden ve dava tarihinden itibaren temerrüt faiziyle davalıdan tahsiline, diğer istemlerin reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
 
 Dosya içeriğine, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin diğer temyiz itirazlarının reddi gerekmiştir. Ancak, mahkemece, davacının talep ettiği alacağın, yapılan hizmet karşılığı olduğu kabul edilmiş ve hizmetin miktarı yapıldıkları tarihe göre belirlenmiş ise de; dava dilekçesinde davacının hizmetleri karşılığı kooperatif üyesi olduğu iddia edilmiş, davalı kooperatifçe de davacının üyelikten ihraç edildiği savunulmuştur. Bu durumda, davacının ihraç edilen kooperatifin üyesi olduğu tarafların kabulünde olup, davanın bir eser veya hizmet sözleşmesi kapsamında değerlendirilmesi doğru değildir. İhraç edilen üye ile hesaplaşmanın nasıl yapılacağı 1163 sayılı Kooperatifler Kanunu'nun 17. maddesi ve tip ana sözleşmesinin 15. maddesinde belirtilmiştir. Buna göre kooperatiften ayrılan ortak, ödemiş olduğu aidatın tamamını değil, ayrıldığı yıl bilançosuna göre hesaplanacak olan masraf hissesinden düşüldükten sonra bakiyesinin iadesini talep hakkına sahiptir. Bu meblağ da bilançonun genel kurulca kabulü suretiyle kesinleşmesinden itibaren bir ay geçtikten sonra talep edilebilir.
@@ -46,9 +52,13 @@ Bu açıklamalar karşısında, davacının üyeliğe ne şekilde kabul edildiğ
 
 ## Yargıtay 15. HD 2008/3555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858821200)
+
 Dava dilekçesi davalı kooperatifin Ticaret Siciline bildirdiği .../405 Konya adresine 7201 sayılı Tebliğat Kanunu’nun 35. maddesine göre tebliğ edilmiştir. Bu nedenle mahkeme kararının da aynı adrese aynı yöntemle tebliğ gerekirken kooperatif başkanının adresine mahkeme kararının tebliğ olunması yasal olmadığından kararın Ticaret Sicilindeki adresine 35. maddesi uyarınca tebliğe çıkarılması ve temyiz süresinin de beklenilmesinden sonra dosyanın yeniden dairemize gönderilmesi bakımdan mahalline GERİ ÇEVRİLMESİNE, 02.06.2008 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 14. HD 2007/16062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850770700)
 
 Dava, kooperatifin tahsisi nedenine dayalı elatmanın önlenmesi ve ecrimisil tahsili istemlerine ilişkindir.
 
@@ -64,6 +74,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2006/10006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16020200)
+
 Davacı vekili, davalı kooperatif üyesi olan müvekkilinin, yönetim kurulunun 28.05.1998 tarihli kararı ile ihraç edildiğini, çıkarma kararının usulüne uygun müvekkiline tebliğ edilmediğini, noterden gönderilen ihtarnamede "şartları bir ay içinde yerine getirmediğiniz takdirde çıkışınız kesinleşmiş sayılacaktır" ibaresinin olduğunu, bu haliyle usulüne uygun çıkarma kararının olmadığını, ileri sürerek, müvekkilinin ortaklıktan çıkarılma kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davanın yasal süresi içinde açılmadığını savunarak davanın reddini istemiştir.
@@ -78,6 +90,8 @@ Davacı bu süre içerisinde borçlarını ödediğini ve taşımacılık faaliy
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/1698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859110300)
 
 Davacı yüklenici 11.07.2002 tarihinde açmış olduğu asıl davada 22.03.1996 tarihli sözleşme ile üstlendiği iş nedeniyle 1-13 nolu onaylanmış ve faturaya bağlanmış hakedişlerden toplam alacağı 631.124.339.266 TL. iken kendisine 536.500.000.000 TL. ödeme yapıldığını ileri sürerek eksik ödenen 94.624.339.266 TL.nın hakediş tarihlerinden itibaren işleyecek aylık %6 gecikme faizi ile birlikte tahsilini istemiş, 18.11.2002 tarihinde açtığı birleştirilen davasında ise işin kesin hesabı sonucu alacaklı olduğu miktarın 283.447.278.748 TL. olduğunu belirterek fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla şimdilik 20.000.000.000 TL.nın 03.03.2002 tarihinden itibaren aylık %6 akdi gecikme faizi ile tahsilini talep etmiştir.
 

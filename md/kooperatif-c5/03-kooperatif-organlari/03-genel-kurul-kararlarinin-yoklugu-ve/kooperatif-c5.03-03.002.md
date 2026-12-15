@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873170100)
+
 Davacı vekili; müvekkilinin davalı kooperatifin üyesi olduğunu, kooperatifin ana sözleşmesindeki amaçlarını gerçekleştirmesini sağlayan iştiraklerindeki sermayelerine tekabül eden hisselerinin ...
 
 …
@@ -36,6 +38,8 @@ Davalılar vekili; yönetim kurulunun ortaklıktan çıkarma kararları dışın
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/5774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838184600)
 
 Davacı vekili; 14.05.2013 tarihli sözleşme ile davalı şirketin tarafı olduğu sözleşmeler ile bunlardan kaynaklanan hakları davacı şirkete devretmeyi taahhüt ettiğini, ancak davacının sözleşmenin ifasını haksız ve hukuka aykırı şekilde yerine getirmediğini ve davalının zararına sebebiyet verdiğini ileri sürerek davalı şirketin 14.05.2013 tarihli sözleşmeden doğan yükümlülüklerini ifa borcunun aynen ifasına, sözleşmeden kaynaklanan yükümlülüklerin davalı tarafça yerine getirilmemesi nedeniyle şimdilik menfi zarar ve kâr kaybı dahil olmak üzere müspet zararları içeren asgari zarar olarak tespit edilen 30.000.- TL’nin, 14.05.2013 tarihinden itibaren işleyecek ticari temerrüt faiziyle birlikte davalıdan tahsiline, davalının sözleşmeye aykırılığı nedeniyle 20.000.-TL tutarında manevi tazminatın davalıdan tahsiline, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilin t
 
 ## Yargıtay 15. HD 2021/1758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662185100)
+
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olduğunu, davalı kooperatifin 16/03/2016 tarihinde yapılan olağan genel kurul toplantısına üyelerin çağrılmasının usulsüz olduğunu, bu nedenle ilk toplantıya yetersiz sayıda üye katıldığını, ikinci toplantıya ise sadece 83 üyenin katıldığını, toplantının 7 - 8 - 9 - 10 - 11 - 12 - 13 - 14 numaralı kararlarının oy çokluğuyla alınmasına rağmen oy birliğiyle alındığının tutanağa yazıldığını, müvekkilinin üyelikten çıkarılmasına ilişkin kararın ana sözleşmede belirtilen oy nisabıyla alınmadığını ileri sürerek, genel kurulda alınan kararların ve ihraç kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili; alınan kararların usulüne uygun olduğunu savunarak davanın reddini istemiştir.
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2020/4368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621499600)
+
 Davacı vekili, davalının, davacı kooperatifin eski üyesi olduğunu, istifadan önce ... 7. blok, 9 nolu bağımsız bölümün ferdîleştirme suretiyle davalıya verildiğini, istifa eden üyenin aldığı daireyi geri vermesi gerektiğini ileri sürerek söz konusu taşınmazın tapu kaydının iptali ile müvekkili adına tescilini ve müdahalenin men’ini talep etmiştir.
 
 Davalı vekili, kooperatif genel kurul kararında kesin hesap komisyonunca belirlenen daire başına düşen bakiye bedeli ödeyen üyelerin dairesini alarak üyelikten çıkarabilmesine karar verildiğini, müvekkilinin borcu kalmadığını savunarak davanın reddini istemiştir.
@@ -84,6 +92,8 @@ Hukuk Dairesince davalının istifasına dayanak yaptığı genel kurul kararın
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2020/3958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617155900)
 
 Davacı vekili; davalının, müvekkilinin eski ortağı olup kooperatifin 21/06/2015 tarihli genel kurulda alınan üye başına 9.500,00 TL'lik ödeme yapılması kararı üzerine 08/07/2015 tarihinde ... 4. Noterliğinin ihtarı ile istifa ederek ortaklıktan ayrıldığını, istifasından önce kooperatifin yaptırdığı ve tapusu da o dönemde kooperatife ait olan 1.blok 6 numaralı bağımsız bölümde tapuya kayıtlı dairenin tapusunun ferdileştirme suretiyle davalıya verildiğini ve halen davalının tasarruf ve faydalanması altında olduğunu, üyelikten istifa eden davalının dava konusu daireyi iade etmesi gerektiğini ancak iade etmediğini ileri sürerek davalı adına kayıtlı tapunun iptali ile müvekili adına tesciline, davalının müdahalesinin önlenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -98,6 +108,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Huku
 
 ## Yargıtay 23. HD 2020/2341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590733100)
+
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre; hakkındaki "görevi suistimal" nedeniyle mahkumiyet kararının kesinleştiği 26.02.2004 tarihinden sonra yönetim kurulu üyesi seçilme yeterliliğini yitiren ... tarafından genel kurulun toplantıya çağrılması ve toplantıda bu şahıs ile ...n yönetim kurulu üyesi olarak seçilmelerinin 22.04.2007 tarihli Genel Kurul'da alınan kararları mutlak butlanla batıl hale getirdiği ve alınan kararların ileriye dönük etkiye sahip olmadığının anlaşıldığı, zira her iki şahsın genel kurul toplantısı öncesi kesinleşen mahkumiyet kararı ile yönetim kuruluna seçilme yeterliliklerini kayıp ettikleri ve iptali istenen Genel Kurulu toplantıya çağırma yetkilerinin de ortadan kalkmış olduğu, bu yönde Kooperatif Kanunu 56.
 
 …
@@ -111,6 +123,8 @@ Eldeki davada, yönetim kurulu üyeleri hakkında mahkumiyet kararı verilmesi s
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl-birleşen davalarda davalı kooperatif vekilinin diğer temyiz itirazlarının reddine, (2) ve (3) numaralı bentlerde açıklanan nedenlerle, asıl ve birleşen davalarda davalı vekilinin temyiz itirazlarının kabulü ile asıl ve birleşen dava yönünden hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/5200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553475000)
 
 Davacı vekili, müvekkillerinin üyesi olduğu davalı kooperatifin üye aidatlarına ilişkin ana sözleşmeye, yasal düzenlemelere ve iyiniyet kurallarına aykırılık teşkil edecek boyutta aidat artışları yapıldığını, 20.01.2008 ve 25.01.2009 tarihli iki olağan genel kurul kararlarının iptali yönünde davalar açtıklarını, davalar halen devam ederken kooperatif yönetim kurulu olağanüstü genel kurul toplantısı yapılmasına karar verdiğini, toplantı gündemine kooperatifle ilgili görülen diğer davaların görüşüleceği hususunun da eklendiğini, toplantının 4. ve 5. maddelerinde görüşülen gündem maddelerinin, üyelere ek ödeme yüklemi getiren nitelikte kararları içerdiğini, dava konusu toplantının 4. ve 5. gündem maddelerinin kooperatifler kanunu'nun emredici hükmü olan 52. maddesine ve ilgili diğer hükümlerine aykırı alınmış olması nedenleriyle baştan itibaren bağlayıcılığının bulunmadığını, kararların mutlak butlanla batıl olduğunu ileri sürerek 08.08.2009 tarihli genel kurul kararlarının mutlak butlanla sakat olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -131,6 +145,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2019/4881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552819300)
+
 Davacı vekili, davalı kooperatifin 30.07.2009 tarihli genel kurul toplantısında kooperatif üyelerinin %7.50 hisse alarak hisselerini %12.50 çıkarmalarına ve bu hisse alımından sonra üyelerin çıkarılan maliyet doğrultusunda ödeme yapılmasına karar verildiğini, kararın noter kanalıyla davacıya 08.09.2008 tarihinde tebliğ olunduğunu ileri sürerek kanuna, anasözleşmeye aykırı olarak alınan kararların iptalini talep ve dava etmiştir. Islah dilekçesi ile iptali istenen kararın emredici nitelikte olan Kooperatifler Kanunu'nun 19. maddesindeki payın bölünmezliği ilkesine aykırı olduğunu, bu nedenle mutlak butlanla batıl olacağından genel kurula katılmaya, muhalefet şerhi koymaya gerek olmadan iptal davası açılabileceğini ileri sürerek, genel kurul kararının iptalini talep ve dava etmiştir.
 
 Davalı kooperatif temsilcileri, davacının toplantıya katılmadığını, bir ay içinde dava açılmadığını savunarak, davanın reddini istemişlerdir.
@@ -145,11 +161,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı kooperati
 
 ## Yargıtay 23. HD 2018/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409966000)
+
 Uyma kararı verilen mahkemece, iddia, savunma, benimsenen bilirkişi taporu ve tüm dosya kapsamına göre;
 Gölbaşı Belediye Başkanlığı'nca inşaatın % 95 seviyesinde tamamlandığı ve iskân raporu verilmediğinin bildirildiği, dava konusu genel kurul tarihinde ve halen davalı kooperatifin 44 ortağı olmasına karşın 22 villa inşa ettiği, her villaya 2 ortak düşecek şekilde dağıtım yapıldığı, gelinen aşamada mevzuata aykırılığın devam ettiği, davalı kooperatif anasözleşmesinin 6. maddesine göre kooperatifin amacının ortakların konut ihtiyacını karşılamak ve yaptırılan konutların mülkiyetini ortaklara aktarmak olduğu, yapı ruhsatı 28 konut inşaatı için alındığından önceki 6 adet inşaat dışında kalan 22 ikiz villanın 44 ortağa ayrı ayrı mülkiyetinin aktarılamayacağı, belediyece yapı ruhsatı ile ilgili yeni bir izin verilmediği, yalnızca 2009 yılında konutların yüzölçümü, elektrik proje değişiklikleri yapılarak yeni bir yapı ruhsatı alındığı, ancak konut sayısında bir değişiklik bulunmadığı, davacı ...'nun davadan feragat ettiğinin davacı vekilince bildirildiği gerekçesiyle, davacı ... tarafından açılan asıl davanın feragat nedeniyle reddine, diğer davacı ... tarafından açılan asıl davanın kabulüne, 08.02.2009 tarihli genel kurul kararının 6/C maddesinde altyapı gideri için toplanması öngörülen
 aidatın ayda 850,00 TL olarak belirlenmesine ilişkin kararın yok hükmünde olduğunun tespitine, iptaline; birleşen davada, davanın kabulüne, 08.02.2009 tarihli genel kurulun 6/A ve 6/C maddesindeki altyapı gideri için toplanması öngörülen aidatın ayda 850,00 TL olarak belirlenmesine ilişkin kararının yok hükmünde olduğunun tespiti ile iptaline, 6/E maddesinde alınan kararın iptaline dair verilen karar, asıl ve birleşen davada davalı vekilinin temyiz istemi üzerine, Dairemizin 05.10.2015 tarih ve 2014/9741 E., 2015/6287 K. sayılı ilamıyla, asıl davada davalı yerine, davacı ... lehine vekâlet ücretine hükmedilmesi, asıl davada butlanı gerektiren bir durum olmamasına rağmen, davacı ...'nun iptal istenen genel kurul toplantısına katılmaması nedeniyle, genel kurul kararınının iptalini isteyemeyeceğinden davanın usulden reddi yerine kabulüne karar verilmesi; birleşen davada ise, davalı kooperatifin inşaatların nevzuata uygun yapılıp bitirildiği iddiası üzerinde yeterli araştırma yapılmadan, eksik incelemeye dayalı hüküm kurulması doğrı görülmeyerek bozulmuştur.
 
 ## Yargıtay 23. HD 2017/2501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369034500)
 
 Davacılar, davalı kooperatifin inşaatının bittiğini, noter huzurunda kur'aların çekildiğini, birçok villanın da kullanılmakta olduğunu, 18.09.2011 tarihinde site yönetimine geçmek için site genel kurulunun toplandığını, yönetim kurulu oluşturularak faaliyetlerine kuruluş aşamalarından başlayarak gerekli işlemlerin tamamlandığını, 2013 yılından itibaren yasal olarak faaliyetine başladığını, 17.02.2013 tarihinde yapılan genel kurulda site yönetiminin iptal edilmesi hususunda karar alındığını, site genel kurulunca kurulan site yönetiminin kooperatif genel kurulunda iptalinin anasözleşme ve yasaya aykırı olduğunu, bu husustaki itirazlarının divan başkanlığınca tutanağa geçirilmediğini, 17.02.2013 tarihinde yapılan genel kurulda 2013 yılı tahmini bütçesi ve çalışma raporu genel kurula sunulmadan aidatların 200,00 TL olarak saptandığını, ancak kooperatifin inşaatlarının bitmiş olduğunu ve bu ödemelerin kooperatifin ana sözleşmesinde belirtilen amaç ve konusu dışında başka işler için kullanılabileceğini ileri sürerek, 17.02.2013 tarihinde davalı kooperatif yönetimince yapılan genel kurulda ...Site Yönetiminin iptali ve kaldırılması hakkındaki karar ile tahmini bütçe ve çalışma raporu
 sunulmadan alınan 200,00 TL aidat kararlarının iptaline karar verilmesini talep ve dava etmiştir.
@@ -168,6 +188,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davacı ... yararına BOZULMA
 
 ## Yargıtay 23. HD 2017/1453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353606700)
+
 Davacı, davalı kooperatifin 08.05.2011 tarihli genel kurulunda üye olmayan kişinin katiplik yaptığını, kooperatif yönetim kurulu üyeleri ve müdürünün anasözleşmeye aykırı olarak vekaleten oy kullandığını, genel kurula sunulan yönetim ve denetim kurulu raporlarının usule ve yasaya aykırı olduğunu, gündemde bulunmayan maddelerin görüşüldüğünü ve gündemin 6. maddesinin yasaya aykırı olarak gündeme alındığını, içeriğinin de anasözleşmeye aykırı olduğunu ileri sürerek, genel kurulda alınan tüm kararların iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının kararlara muhalefet şerhi koymadığını, ayrıca dava dilekçesinde belirtilen iddiaların gerçeği yansıtmadığını savunarak, davanın reddine karar verilmesini istemiştir.
@@ -183,6 +205,8 @@ Hüküm fıkrasında “Kalekent Konut Yapı Kooperatifi'nin 08.05.2011 tarihind
 SONUÇ: Yukarıda açıklanan nedenle, kararın (HÜKÜM) bölümünde geçen “iptaline” kelimesinin çıkarılarak “ tümden yok hükmünde olduğunun tespitine” ibresinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2017/1236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352837400)
 
 Davacı vekili, müvekkilinin kooperatif ortağı olup, koopretif genel kuırulunda ortaklardan birden çok aracı bulunanların sadece bir aracının çalıştırılması konusunda karar alındığını, kendisinin çalıştırılmayan iki aracı bulunduğunu, birden fazla aracı bulunan bazı ortakların araçlarının çalışmasına müsade edildiğini, kendisininin fazla araçlarının çalışmasına müsade edilmediğini, yönetim kurulunun farklı uygulamasından ötürü zarar gördüğünü belirterek 20.000,00 TL tazminatın tahsilini istemiş, ıslahla talebini 73.902,38 TL'ye yükselmiştir.
 
@@ -203,6 +227,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2016/3876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237706400)
+
 Davacı, davalı kooperatifin noter kurası ile belirlenen 30 üyesinden biri olduğunu, kooperatif üyesi olmayan 65 kişinin kooperatife usulsüz olarak üye kaydının yapıldığını, bu yolla genel kurulda oy çokluğu sağlandığını,...’nın 07.10.2005 tarihli yazısında kooperatifçe, konut inşaatı esnasında veya inşaatın tamamlanmasından sonra kooperatife ortak kaydedilmesinin mümkün olmadığının belirtildiğini, 30.06.2012 tarihinde yapılan 2011 yılı olağan genel kurul toplantısında divan başkanlığına seçilen ...ın kooperatifin gerçek üyesi olmadığını, genel kurulda görüşülen 5. maddedeki oylamanın usul ve yasaya aykırı olduğunu, ret oylarını kullanan kişilerin dışarıdan getirtildiğini, 6. maddenin de aynı şekilde oylandığını, toplantıda denetim kurulunun hazır bulunmadığını, oluşturulmasına karar verilen hesap tetkik komisyonu üyelerinin hak sahibi olmadıklarını, kooperatifin yalnızca 30 dairesinin ve 30 üyesinin olduğunu, gündem dışı karar da alındığını ileri sürerek, 30.06.2012 tarihinde yapılan 2011 yılı olağan genel kurul kararlarının iptalini talep ve dava etmiştir.
 
 Davalı kooperatif cevap dilekçesi sunmamıştır.
@@ -219,6 +245,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle fer'i müdahil ...'un temyiz itirazlar�
 
 ## Yargıtay 23. HD 2016/3696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238132600)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre; davacı taraf, dava dilekçesinin sonuç kısmının ikinci bendinde davalı kooperatif tarafından yapılan inşaatlar için altyapı dahil tüm maliyetlerin tespitinin kooperatife ödemiş olduğu tüm bedellerle ...nden alınan kredinin mevduat faiz getirisinin hesaplanmasının yapılmasını ve alacak-borç durumlarının tespitini, alacaklı olduklarının tespiti halinde avans faizi ile birlikte davalı kooperatiften tahsilini talep etmiş ise de; bu taleplerinin genel kurul kararının iptali ile birlikte görülemeyeceği, mahkemenin davalı kooperatifin denetim makamı olmadığı, bu taleplerin kooperatifin denetim makamlarına ait olduğu gerekçesiyle, bu talepler ile ilgili delillerin toplanması cihetine gitmeyerek davayı sadece genel kurul kararının iptali istemi olarak değerlendirip sonuçlandırma cihetine gitmiş, butlanın tespiti ve iptali talep edilen genel kurul kararlarının yasa, anasözleşme ve iyiniyet kurallarına aykırı olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -230,6 +258,8 @@ Somut uyuşmazlıkta dava konusu edilen gerek kooperatif genel kurul kararların
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davacılar vekilinin diğer temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile kararın gerekçesi değiştirilerek ONANMASINA …
 
 ## Yargıtay 23. HD 2016/1678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247597000)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, anasözleşmenin çağrı şeklini düzenleyen 28. maddesinde toplantı gününden en az 30 gün önce çağrı yapılması gerektiğinin düzenlendiğini, yine aynı hükümde birinci toplantıda çoğunluk sağlanamaması halinde ikinci toplantının birinci toplantıdan en az 7, en fazla 30 gün içinde yapılması gerektiğinin belirtildiğini, davalı kooperatif başkanlığının müvekkiline beslediği husumetin yasal zorunluluklara uymalarını engellemeyeceğini, davalı kooperatif tarafından toplantıya çağrılmadığını, genel kurul gündeminin bildirilmediğini, genel kurul tutanağının 5. maddesinde yönetim ve denetim kurullarının oybirliğiyle ibra edildiğinin belirtildiğini, burada hiç bir görüşme yapılmadığını, kooperatifle ilgili o kadar dava varken bunların gözardı edildiğini, davalı kooperatifin müvekkil ortağı hiç bilgilendirmediğini, toplantının usule tamamen aykırı olduğunu, birinci toplantıda katılanların yarısının bir fazlası çoğunluk yani 14 ortağın katılımının gerekeceğini, oysa kooperatifin doğrudan ikinci toplantıyı yaptığını ve yönetimin kendi yandaşı 8 kişi ile keyfi bir şekilde karar aldığını, bu sebeple genel kurulun yasaya, usule,
 anasözleşmeye aykırı olduğunu ileri sürerek, 29.06.2013 tarihli genel kurulun iptalini talep ve dava etmiştir.
@@ -247,6 +277,8 @@ SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 …
 
 ## Yargıtay 23. HD 2015/6941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119083800)
 
 Davacı vekili, müvekkilinin davalı kooperatifte sabit ödemeli ortak olduğunu, davalı kooperatifin 17.03.2013 tarihli genel kurulun 10. maddesi ile alınan kararın müvekkilinin belirtilen statüsünü ihlâl ettiğini ileri sürerek, anılan kararın iptaline karar verilmesini talep ve dava etmiştir.
 

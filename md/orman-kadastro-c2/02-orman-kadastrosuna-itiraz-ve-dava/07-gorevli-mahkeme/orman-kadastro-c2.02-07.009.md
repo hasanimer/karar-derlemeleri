@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2014/1826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/374732300)
+
 Davacı Bakanlığa izafeten Hazine, 29.09.2003 günlü asliye hukuk mahkemesine verdiği dava dilekçesinde; Alanya Tepe Mahallesi, 125 ada 5 sayılı parselin (imar uygulaması sonucu 1745, 1746, 1747, 1731, 1732, 1733, 1739 ve 1740 adaların), eylemli orman olduğu iddiası ile tapu kaydının iptalini ve orman niteliğiyle Hazine adına tescilini istemiş; asliye hukuk mahkemesince, dava konusu yerde 4999 sayılı Kanun hükümlerine göre orman kadastrosu yapıldığı ve davanın orman tahdidine itiraza dönüştüğü gerekçesiyle görevsizlik kararı verilip, dosya kadastro mahkemesine gönderilmiştir.
 
 …
@@ -36,6 +38,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2014/1283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378577600)
+
 Davacı, taşınmazın kesinleşen ... Devlet Ormanı içinde kaldığı iddiasıyla dava açmış ve Hazine de taşınmazın orman olduğu iddiasıyla davaya müdahale etmiştir.
 
 …
@@ -47,6 +51,8 @@ Kadastro mahkemesince, görevsizlik kararı verilmiş ve dosya asliye hukuk mahk
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada, çekişmeli taşınmazın (B) ile gösterilen kısmının orman tahdidi içinde kalan yerlerden olduğu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada ise çekişmeli taşınmazın (B1, B2, B3 ve B4) harfleri ile gösterilen kısımlarının orman sayılan ve (A) harfleri ile gösterilen kısmının orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2014/1165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107660900)
 
 Davacı Hazine vekili, 21/02/2011 havale tarihli dilekçesiyle; yörede 3402 sayılı Kanunun (5831 sayılı Kanunun 8. maddesi ile eklenen) Ek-4. maddesi uyarınca yapılan kullanım kadastrosu sırasında 6831 sayılı Kanunun 2/B maddesi niteliğiyle Hazine adına tesbit edilen .. Köyü 215 ada 5 parsel sayılı taşınmazın yüzölçümünün eksik ölçüldüğü, eksik ölçülen bölümün 89 parsel sayılı taşınmazda kaldığı iddiasıyla 89 parsel sayılı taşınmazın kadastro tesbitinin iptal edilerek Hazine adına tescil edilmesi istemiyle kadastro mahkemesinde dava açmıştır.
 
@@ -65,6 +71,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı Hazine vekilinin temyiz itirazl
 
 ## Yargıtay 20. HD 2014/1088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378569100)
+
 Davacı ... Yönetimi, 07/10/1994 tarihli dava dilekçesi ile ... İlçesi, ...
 
 …
@@ -81,6 +89,8 @@ Hükmüne uyulan bozma kararında özetle; "Yörede davanın devamı sırasında
 
 ## Yargıtay 20. HD 2014/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348185400)
+
 Kadastro mahkemesince, taşınmaza tutanak düzenlenmediği gerekçesiyle görevsizlik kararı verilerek dosya genel mahkemeye aktarılmış; asliye hukuk mahkemesince, taşınmazın kesinleşen orman sınırı içinde kaldığı belirlenerek davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -89,9 +99,13 @@ Kadastro mahkemesince, taşınmaza tutanak düzenlenmediği gerekçesiyle görev
 
 ## Yargıtay 17. HD 2013/16294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786421200)
+
 Somut olayda, Asliye Hukuk Mahkemes'ince, kadastro veya harita mühendisi aracılığıyla mahallinde keşif yapılması, 2/B çalışmalarının zemine uygulanması, bundan sonra dava konusu edilen yer hakkında tutanak düzenlenip düzenlenmediğinin belirlenmesi ve sonucuna göre bir karar verilmesi gerekirken, keşif yapılmadan ve kadastro çalışmaları zemine uygulanmadan Kadastro Mahkemesince görevsizlik kararı verilmesinin yerinde olmadığı nedeniyle görevsizlik kararı verilmiş isede, dosya kapsamından, davacı ile davalı arasındaki uyuşmazlık konusu taşınmazın 106 ada 37 parsel sayılı taşınmaz olmadığı, uyuşmazlık konusu taşınmazın,106 ada 37 parsel sayılı taşınmazın sınırında bulunan ve 1985-1986 yılında yapılan ve 1986 yılında ilan edilen 33 nolu orman kadastrosunca Devlet ormanlarının Orman Kadastrosu ve Orman Kanununun 2/B madde uygulama çalışmaları sırasında orman kadastrosuna göre Orman sınırları içerisinde kalan, ayrıca 2010 yılında 5831 sayılı yasanın 8.maddesi ile 3402 sayılı kanuna eklenen 4. madde uyarınca orman niteliği ile hazine adına çıkarılan 106 ada 37 parsel sayılı taşınmazın etrafında orman olarak bırakılan ve tespit tutanağı düzenlenmeyen taşınmaz olduğu anlaşılmıştır.
 
 ## Yargıtay 20. HD 2013/11320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561879400)
 
 Davacı ... Yönetimi, 379 sayılı parselin üzerinde 100-120 adet yaşlı kızılçam ağaçları bulunduğunu, memleket haritası, amenajman planı ve hava fotoğraflarında da orman alanında göründüğünü ileri sürerek, davalı adına olan tapunun iptali ve orman niteliği ile Hazine adına tescili istemiyle dava açmıştır.
 
@@ -106,10 +120,14 @@ Bu nedenle, mahkemece orman kadastrosuna itiraz davası yönünden ayırma karar
 
 ## Yargıtay 17. HD 2013/11310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791791100)
+
 Somut olayda, Bozyazı Asliye Hukuk Mahkemesi'nce,dava konusu taşınmazlar ile ilgili olarak 5381 sayılı yasanın 8. maddesi ile değişik 3402 sayılı yasanın Ek-4 maddesi uyarınca 6831 sayılı yasanın Orman Kanununun 2/B maddesine istinaden hazine adına orman sınırı dışına çıkarılan yerlerin fiili kullanım durumlarına göre kadastro çalışmalarının tamamlanarak, 425 ada 1 ve 2, 426 ada 1 parsel sayılı taşınmaz olarak kadastro tutanağı düzenlendiği gerekçesiyle kadastro mahkemesine görevsizlik kararı verilmiş ise de, 425 ada 1 ve 2, 426 ada 1 parsel sayılı taşınmazın bulunduğu yerin,06/03/2009 tarihli ... ve ...' a ait bilirkişi raporunda D ve E harfleri ile gösterilen, feragat nedeniyle reddine karar verilen, temyiz edilmemesi nedeniyle de kesinleşen , 6831 sayılı yasanın 2/b maddesi kapsamında kalan ve tutanağı düzenlenen yerlere ilişkin olduğu gibi, dava konusu olmadığıda anlaşılmış olup, aynı rapor ve krokide, A,B,C harfleri ile gösterilen dava konusu taşınmazların, (425 ada 1 ve 2, 426 ada 1 parsel sayılı taşınmazların küzey ve küzey doğusunda, 553 parsel sayılıtaşınmazın bulunduğu kısımda) 1971 yılında tapulama harici bırakıldığı, 5381 sayılı yasanın 8. maddesi ile değişik 3402
 sayılı yasanın Ek-4 maddesi uyarınca 6831 sayılı yasanın Orman Kanununun 2/B maddesine istinaden hazine adına orman sınırı dışına çıkarılan yerlerin fiili kullanım durumlarına göre kadastro çalışmalarının yapılmadığı ve kadastro tutanağının düzenlenmediği anlaşılmıştır.
 
 ## Yargıtay 20. HD 2013/11153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561523900)
 
 Davacı ..., ... Mevkiindeki tapulu 22 ada 16 parsel sayılı taşınmazının bir kısmının orman sınırları içinde kaldığı iddiasıyla, bu kısmın iadesi istemiyle dava açmıştır.
 
@@ -121,6 +139,8 @@ Davacı ..., ... Mevkiindeki tapulu 22 ada 16 parsel sayılı taşınmazının b
 
 ## Yargıtay 20. HD 2013/9637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572168400)
+
 Kadastro mahkemesince 3402 sayılı Kanunun 27. maddesi hükmü gözönünde bulundurularak, gerekli ilânlar yaptırıldıktan ve Orman Yönetimi de davaya müdahil olduktan sonra, dava çeşidi bakımından genel mahkemelerin görevli olduğu gerekçesiyle davanın görev yönünden reddine karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
 
 …
@@ -128,6 +148,8 @@ Kadastro mahkemesince 3402 sayılı Kanunun 27. maddesi hükmü gözönünde bul
 SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/8754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536426100)
 
 Davacı ... Yönetimi, ... Köyü, 649 parsel sayılı taşınmazın, yörede 1947 yılında yapılıp kesinleşen orman kadastro sınırları içinde kaldığını, davalılar adlarına olan tapu kaydının iptali ve orman niteliği ile Hazine adına tescilini, davalıların elatmanın önlenmesini ve taşınmaz üzerindeki yapıların kal'ini istemiştir.
 
@@ -141,6 +163,8 @@ Hükmüne uyulan bozma kararında özetle; ''Mahkemece 2/B madde uygulamasına i
 
 ## Yargıtay 20. HD 2013/5775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815146000)
+
 Davacı, kadastro mahkemesine verdiği dava dilekçesinde Yazıtepe Köyündeki taşınmazların kendi zilyetliğinde olduğu halde kısmen orman, kısmen de 2/B sahasında bırakıldığını iddia ederek, yapılan tesbitin iptalini ve taşınmazların adına tescilini istemiştir.
 
 Kadastro mahkemesince taşınmazlara tespit tutanağı düzenlenmediği gerekçesiyle görevsizlik kararı verilmesi üzerine, dosya sulh hukuk mahkemesine aktarılmış ve mahkemece; (A) harfi ile işaretli 16.682 m2 taşınmaza yönelik davanın kabulüne, taşınmazın davacı adına tapuya tesciline, (B, C, D, E, F ve G) harfleri ile işaretli taşınmazlar hakkındaki davanın reddine karar verilmiş; davalılar Orman Yönetimi ve Hazine tarafından (A) bölüme ilişkin olarak temyiz edilmesi üzerine, Yargıtay 20. Hukuk Dairesinin 16.12.2008 gün ve 2008/13107 - 17739 sayılı kararı ile hüküm bozulmuştur.
@@ -151,6 +175,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine ve Orman Yönetimi veki
 
 ## Yargıtay 20. HD 2013/5773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815136800)
+
 Davacılar vekili tarafından, orman kadastrosuna itiraz davasında, dava konusu taşınmazın tahdit dışında kaldığı ve eski tarihli belgelerin uygulanması sonucu da öncesi itibarıyla orman sayılmayan yerlerden olduğu gerekçesiyle davanın reddine karar verildiği halde, tapu iptali ve tescil yönünden bir karar verilmediği gerekçesiyle karar düzeltme isteğinde bulunulmuştur.
 
 Yeniden yapılan incelemede, mahkemece dava konusu taşınmazın orman tahdit hattı dışında kaldığı ve eski tarihli memleket haritası ile hava fotoğraflarının incelenmesi sonucu da öncesi itibarıyla orman sayılmayan yerlerden olduğu anlaşılarak, davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava konusu Bulanık Köyü 623 parselin 1988 yılında yapılan arazi kadastrosu sırasında tarla niteliği ile Hazine adına tescil edilmiş olduğu ve temyize konu dava, orman kadastrosuna itiraz olup, kadastro mahkemesinin görevi sadece taşınmazın orman niteliğinde olup olmadığını belirlemekten ibaret olduğu, tapu iptal ve tescil konusunda genel mahkemelerin görevli olduğu gözönünde bulundurularak, tapu iptali ve tescil yönünden görevsizlik kararı verilmesi gerekirken, verilmemesi ve daire kararında bu hususun da düzeltilmeyerek maddî hata yapıldığı anlaşılmakla, Daire kararının düzeltilmesine karar vermek gerekmiştir.
@@ -159,6 +185,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin karar düzeltme is
 
 ## Yargıtay 20. HD 2013/4154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526664900)
+
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 14.11.2002 gün ve 2002/ 7060-9150 sayılı kararında özetle; “Uzman bilirkişi raporu ve dosyaya getirtilen belgeler birlikte değerlendirildiğinde, çekişmeli taşınmazların bulunduğu yerde dava tarihinden önce kesinleşmiş bir orman kadastrosunun olup olmadığı anlaşılamamaktadır. Diğer taraftan, 3402 sayılı Kanunun 26. maddesi hükümlerine göre kadastro mahkemesinin kadastro tesbit tutanağı düzenlenen yerlere ilişkin davalarda görevli olduğu, fen elemanı bilirkişi krokisinde 1, 2 ve 3 rakamı ile gösterilen taşınmazlar için kadastro tesbit tutanağı düzenlenmediği, kadastro harici bırakıldığına göre, bu taşınmazlara ilişkin tescil davasında kadastro mahkemesi görevli değildir. Ancak, bu taşınmazlar dava sırasında yapılan 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığına göre, bu taşınmazlara ilişkin tescil davası aynı zamanda 2/B madde …
 
 …
@@ -166,6 +194,8 @@ Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 14.11.2002 gün ve 2002/ 7060-91
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA 11.04.2013 günü oy birliği ile karar verildi.
 
 ## Yargıtay 20. HD 2013/2799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482273600)
 
 Davacı, dava dilekçesinde sınırlarını bildirdiği Sarıyar Köyü, Körpeçay Mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunun iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece davanın kısmen kabulü ile 19/04/2007 tarihli krokide (B1) ile gösterilen 779 m² ve (B3) ile gösterilen 6598 m² yüzölçümündeki taşınmaz ile üzerindeki ahır, samanlık ve evlerin davacı adına tapuya tesciline, (B2) ile gösterilen 2221 m² bölümü hakkındaki tescil talebinin reddine, bu bölümün zilyedliğinin davacıya ait olduğunun tesbitine, (A1), (A2) ve (A3) işaretli yerler hakkındaki tescil talebinin reddine karar verilmiş; davalı ... Yönetimi, Hazine ve ...
 
@@ -179,6 +209,8 @@ Hükmüne uyulan bozma kararında “Dosyadaki bilgi ve belgelerden yargılaman�
 
 ## Yargıtay 20. HD 2013/2617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487022100)
+
 Davacı ... Yönetimi 20.04.2012 günlü dilekçesiyle, tapuda davalı adına kayıtlı .... Köyü 468 sayılı parselin ekli krokide gösterilen 544 m2 bölümün eski tarihli haritalarda orman olarak nitelendirildiği iddiasıyla, bu bölümün tapu kaydının iptali ve davalını elatmasının önlenmesini istemiş,....
 
 …
@@ -191,6 +223,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itiraz
 
 ## Yargıtay 20. HD 2013/808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814569300)
+
 Kadastro sırasında ... Köyü, ... Yeri Mevkii 1130 parsel sayılı 3645,00 m² yüzölçümündeki taşınmaz, tarla niteliğiyle 2012/13 esasında dava konusu olduğu, ancak; tüm aramalar rağmen, tutanak aslı bulunmadığı için tutanağın ihyası emredildiğinden, taşınmazın ... Kızı ... 'nin atalarından intikalen 20 yıldın fazla süreyle zilyetliğindeyken, 1963 yılında bedeli karşılığında oğlu ...'e satarak zilyetliğini devrettiği, Marmaris 1. Asliye Hukuk Mahkemesinin 1976/38 esasında dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle 30.08.2011 tarihinde tesbit tutanağı düzenlenmiştir. Marmaris 1. Asliye Hukuk Mahkemesinin 1976/38 esasına kayıtlı dosyada davacı ... tarafından, davalı sıfatıyla Orman Yönetimi, Hazine, Köy Tüzel Kişiliği, ..., ..., ... Tarım aleyhine 11.03.1978 tarihinde açtığı davada, sınırlarını ve mevkilerini bildirdiği beş parça taşınmazı annelerine aitken, kardeşleri ... ve ... ile birlikte annelerinden satın aldıkları, hep birlikte zilyet ettikleri üzerindeki ağaçları da kendilerinin diktiği, yararlarına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu, hakkı olmadığı halde, davalı ...
 Tarım'ın taşınmazlarına elattığı iddiasıyla, ... Tarım’ın elatmasının önlenmesi ve taşınmazların payları oranında adına tescili iddiasıyla açtığı tescil davasına, ..., ... ... ve ..., tescil davasına konu beş parça taşınmazın davacı ... ile birlikte diğer kardeşlerine ait olduğu, tüm mirasçılar adına tescili istemiyle davaya katılmış, tescil davasına konu taşınmazlar için 58, 969, 985, 986, 1016, 1023 ve 1130 parsel sayısı ile tutanak düzenlendiği gerekçesiyle görevsizlikle dava dosyası kadastro mahkemesine aktarılmıştır. Her bir parsel için davalar ayrıldıktan sonra, mahkemece, davacı ..., ..., ... ve ...'in davalarının kabulüyle, ... Köyü 1130 parsel sayılı taşınmazın fenci bilirkişi raporunda (A) harfi ile gösterilen 2.938,12 m²’lik ksımının 1/4'er hisse ile ..., ..., ..., ... adına kadastro tespit tutanağındaki vasıfla aynı ada ve parsel numarası ile tespit ve tapuya tesciline, ... ve diğerlerinin fazlaya ilişkin davalarının reddine, çekişmeli parselin Fen bilirkişi raporunda (B) işaretli bölümünün orman tahdit sınırı içerisinde kaldığı anlaşılmakla, tescil harici bırakılmasına karar verilmiş, hüküm davalılardan Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
 
@@ -199,6 +233,8 @@ Tarım'ın taşınmazlarına elattığı iddiasıyla, ... Tarım’ın elatması
 olmadığı, davacı ve davalı gerçek kişiler yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek, (B) bölümüne ilişkin davanın reddi, (A) bölümüne ilişkin davanın ise kabulü yolunda hüküm kurulmasında isabetsizlik yoktur. Ancak; 6831 sayılı Kanunun 11. maddesi uyarınca orman olduğu saptanan taşınmazın bu niteliğiyle Hazine adına tesciline karar verilmesi gerekirken, hüküm yerinde 2. bentde “fenci bilirkişi raporunda (B) harfi ile gösterilen kısmın orman tahdit sınırı içerisinde kaldığı anlaşılmakla tescil harici bırakılmasına,” denilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasında yer alan 2 numaralı bendin kaldırılarak, bunun yerine iki numaralı bent olarak “ 2-Fen Bilirkişi krokisinde (B) ile gösterilen 686,34 m² yüzölçümündeki bölümün orman niteliğiyle Hazine adına tapuya tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K’nun 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA 05/02/2012 günü oy birliğiyle karar verildi.
 
 ## Yargıtay 20. HD 2013/683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814355700)
 
 Mahkemece, davalı ... yönünden davanın husumet nedeni ile reddine, Orman Yönetimi ve Hazine yönünden davanın kabulüne, 106 ada 1 sayılı parselin çalılık olarak yapılan tespitinin iptaline, niteliğinin tarla olduğunun ve davacının zilyet ve tasarrufunda olduğunun tespitine karar verilmiş, hükmün davalı Hazine ve Orman Yönetimi tarafından temyizi üzerine Dairenin 08.03.2012 gün ve 2011/15024 - 2012/3396 sayılı kararı ile özetle; davacının kullanıcı olarak beyanlar hanesine şerh verilmesi, Hazine ve Orman Yönetimi kanunî hasım konumunda olduklarından yargılama giderleri ve vekâlet ücretinden sorumlu tutulmalarına yer olmadığı, yargılama giderlerinin davacı üzerinde bırakılması cümleleri yazılmak suretiyle hükmün düzeltilerek onanmasına karar verilmiştir.
 
@@ -212,6 +248,8 @@ Taşınmazın bulunduğu yörede arazi kadastrosu 1979 yılında yapılmış, da
 SONUÇ: Davalı ... Yönetimi vekilinin karar düzeltme isteminin kabulü ile Dairenin 08/03/2012 gün ve 2011/15024 - 2012/3396 sayılı düzeltilerek onama kararının KALDIRILMASINA …
 
 ## Yargıtay 20. HD 2013/295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/245703700)
 
 Davacı, dava dilekçesiyle... Köyünde 5304 sayılı Kanun ile değişik 3402 sayılı Kanun hükümlerine göre yapılan çalışmalarda orman alanlarının kısmî ilâna çıkartıldığını, adına 3458,54 m² olarak tespit edilen 167 ada 3 nolu parselin yüzölçümünün eksik yazıldığını, kalan ve zilyetliğinde bulunan taşınmazının 101 ada 1 nolu 218 hektar 2771,10 m² yüzölçümüyle tespit edilen orman parseli içerisinde bırakıldığını iddia ederek yapılan tespitin iptaliyle taşınmazın adına tescilini istemiştir. Mahkemece davanın kabulüne ve dava konusu 167 ada 3 nolu parselin kadastro tespitinin iptali ile 5297,606 m² olarak bahçe niteliğiyle davalı adına tapuya tesciline karar verilmiş; davalı ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/2021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984603400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 15/03/2021 2019/515 Esas - 2021/202 Karar sayılı kararı ile; " Mahkememizce celp edilen İstanbul .... İcra Müdürlüğünün ...
 
 …
@@ -49,6 +51,8 @@ Mahkemece, davacı vekilinin bilirkişi raporuna yapmış olduğu itirazların d
 
 ## İstanbul BAM 13. HD 2023/1970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984625600)
+
 Sonuç olarak davalıların eşlerinin kefaletlere verdikleri rızaların, dava konusu sözleşmeye hasren verilen rıza beyanları olduğu, mahkemece yapılan yorumun dosya içeriğine, usul ve yasaya uygun olmadığı, mahkemenin taraf delillerini toplamadığı ve değerlendirmediği anlaşılmakla; davacı vekilinin istinaf başvurusunun HMK' nın 353/1-a-6. maddesi gereğince kabulüne, mahkeme kararının kaldırılmasına, yukarıda belirtildiği şekilde işlem yapılarak oluşacak sonuca göre karar verilmek üzere dosyanın mahkemesine gönderilmesine karar verilmiştir.'' denilerek Mahkememizin kararının kaldırıldığı, dosyamızın Mahkememize iade edilerek Mahkememizin 2019/277 Esasına kaydı yapılmıştır.Mahkememizin 08/10/2020 tarihli celsesi 2 numaralı ara kararı gereğince, dosyamızda bilirkişi incelemesi yaptırılmasına karar verildiği, bilirkişinin 02/02/2021 tarihli raporunda özetle;
 
 …
@@ -62,6 +66,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2023/1965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977278700)
+
 Yine diğer bila tarihli, toplam 565.000,00 TL limitli genel kredi sözleşmesinin ekinde kefil sıfatıyla ve 680.000 TL limitle kefil olduğu, davalının imzasının bulunduğu, ATK'dan alınan rapora göre imzanın davalının eli ürünü olduğu, buna göre sözleşme tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunun 484.maddesi uyarınca müteselsil kefaletin geçerli olduğu anlaşılmaktadır.Davacı, genel kredi sözleşmelerinden doğan borcun ödenmemesi üzerine müteselsil kefil olan davalı aleyhine başlattığı icra takibine itiraz edilmesi üzerine eldeki davayı açmış olup dosya kapsamına göre, genel kredi sözleşmeleri kapsamında kullanılan kredi borçlarının ödenmemesi üzerine 22.10.2012 tarihi itibariyle kat edilerek borçluya kat ihtarının gönderildiği, kat ihtarının davalı borçluya 15.11.2012 tarihinde tebliğ edildiği, 03.11.2015 tarihinde de 1.971.388,00 TL asıl alacak, 3.025.850,72 TL işlemiş faiz, 151.292,54 TL gider vergisi ve 300,00 TL ihtiyati haciz vekalet ücreti olmak üzere toplam 5.148.831,26 TL alacak yönünden icra takibi başlatıldığı görülmektedir.
 Davacı vekili, 22.10.2012 tarihinde ödenen 54.000,00 TL üzerinden bilirkişi tarafından faiz hesaplanmamasının hatalı olduğunu istinaf sebebi olarak ileri sürmüş ise de, banka kayıtlarında bilirkişi tarafından yapılan incelemede bu ödemenin 22.10.2012 tarihinde yani hesap kat tarihinde yapıldığı tespit edilmiştir. Hesap kat tarihi itibariyle faiz hesaplandığından bu tutar için ayrıca faiz hesabı yapılmaması yerindedir. Zira artık hesabın yapıldığı o gün sonu itibariyle tüm hesap hareketleri kesilip o anda oluşmuş tüm ana para ve feriler asıl alacak olarak belirlenerek o günden sonra akdi faiz hesaplanır. Davacı vekili, temerrüt tarihine kadar %36 akdi faiz oranına göre takip tarihine kadar da %72 temerrüt faiz oranına göre hesaplanması gerektiğini, işleyecek temerrüt faiz oranının da %72 olduğundan bahisle kararı istinaf etmiştir.
 
@@ -71,6 +77,8 @@ Davacı tarafından borçluya tahsis edilen 25 çeşit farklı kredilere %17,75 
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Erzurum BAM 3. HD 2023/1963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967344900)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkil ...'ın ikametgah adresinin .....olduğunu, müvekkil ...'ın adresinin de .... olduğunu, davacı tarafından iş bu dava dosyasına davacı banka ile asıl borçlular arasında imzalanmış olan tüm sözleşmeler sunulduğunu, alacaklı banka tarafından borçlu ve kefillere gönderilmesi kanun gereği zorunlu olan hesap kat ihtarnamesi usulüne uygun düzenlenerek gönderilmediğini, davacı tarafın dava dilekçesinde taraflar arasında imzalanan protokolün 4.
 
@@ -91,6 +99,8 @@ Dosya içerisindeki bilgi ve belgelerin incelenmesinde; davacı banka ile dava d
 Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, mahkemece verilen hükmün HMK’nın 353/(1)-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/1831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972976200)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkilleri davalı şirketlerin 20 Eylül 2018 tarihinde İzmir 2.Asliye Ticaret Mahkemesi'nde 2018/1096 Esas sayılı ve 2018/1119 Esas sayılı konkordato talepli davaları açtığını, anılan mahkemece 20 Eylül 2018 tarihinden itibaren geçerli olacak şekilde müvekkilleri davalılar hakkında konkordato "geçici mehil" kararı verildiğini, davacı bankanın konkordato sebebiyle genel kredi sözleşmesini henüz vadesi gelip de ödenmeyen taksit bulunmadığı halde sona erdirdiğini ve İzmir 23.Noterliğinden 25/09/2018 tarihli 24861 yevmiye sayılı ihtarnamesiyle hesabı kat ederek kredinin ödenmesini de ihtar ettiğini, davacı bankanın konkordato geçici mehil süreci başladıktan sonra hesabı kat etmesi İİK 296. madde ve diğer yasa hükümlerine aykırı olduğundan ortada usulüne uygun olarak kat edilen bir hesap ve muaccel hale gelen bir alacak bulunmadığını, müvekkilinin İzmir 2.Asliye Ticaret Mahkemesi'nde 2018/1096 E. ve 2018/1119 Esas sayılı dosyalarında konkordato talepleri reddedilen davaların kararlarının İzmir 17.Hukuk Dairesi tarafından bozularak ortadan kaldırıldığını, yeniden düzenlenecek tensip kararı ile konkordato geçici mehil kararı alarak tüm
 takiplerin durdurulmasına dair tedbir kararı verileceğinden işbu davanın söz konusu konkordato davalarını beklemesi gerektiğini, bu nedenlerle davacı bankanın konkordato davası kesinleşmeden hesabı kat etmesinin İİK'nın 296. maddesi ve diğer yasa hükümlerine aykırı olduğunu bildirerek, davanın reddine, aksi halde İzmir 2.
@@ -120,6 +130,8 @@ Yukarıdaki açıklamalardan sonra somut olaya dönüldüğünde; İzmir 2. Asli
 
 ## İstanbul BAM 13. HD 2023/1831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972060000)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın asıl borçlu ve müteselsil kefillerden tahsili için başlatılan icra takibine itirazın iptali talebine ilişkindir.
 
 …
@@ -137,6 +149,8 @@ Mahkemece bu husus gözetilerek red edilen kısım yönünden davacı aleyhine v
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının ayrı ayrı 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983850900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile davalı ... İnşaat ...
 
@@ -163,6 +177,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2023/1802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982532900)
+
 Davalı vekili cevap dilekçesinde özetle; davaya konu kredi sözleşmesinin dava dışı .... Ltd.
 
 …
@@ -180,6 +196,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Hal böyle olunca, mahkemece davalının takip tarihi itibarıyla temerrüte düştüğü, temerrüt faizi işletilemeyeceği, davacının takipte ayrı işlemiş akdi faiz alacak kalemi talebi bulunmadığı gözetilerek hüküm kurulması gerekirken, bilirkişi raporundaki hesap kat tarihinden takip tarihine kadar işlemiş akdi faiz hesabı sonucu bulunan işlemiş akdi faiz miktarı işlemiş temerrüt faizi miktarı olarak esas alınmak suretiyle işlemiş temerrüt faizi miktarlarının ve buna bağlı olarak da BSMV miktarlarının hüküm altına alınması, HMK'nun 26. maddesi uyarınca talep aşımı niteliğinde olup usul ve yasaya aykırıdır.
 
 ## Ankara BAM 21. HD 2023/1788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981619400)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... İnş. Tic.
 

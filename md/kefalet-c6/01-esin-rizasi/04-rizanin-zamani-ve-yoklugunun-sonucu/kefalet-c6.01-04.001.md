@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919416300)
+
 …
 
 ...Alacaklı yanca bonoya dayalı kambiyo senetlerine mahsus haciz yolu ile takip yapıldığı, borçlunun icra mahkemesine başvurusunda; takibe dayanak bononun teminat senedi olduğunu ve eşinin rızası olmadan imzaladığından bonodaki kefaletin geçerli olmadığını ileri sürerek, takibin ve ödeme emrinin iptalini talep ettiği, ... 5. İcra Hukuk Mahkemesinin 21.03.2017 tarih ve 2016/303 E-2017/241 K. sayılı kararı ile takibe dayanak senedin teminat senedi olmadığı ve kambiyo senetlerinde Türk Borçlar Kanunun kefalete ilişkin hükümlerinin uygulanamayacağı, kefaletin geçerli olması için eş rızasının gerekmediği gerekçesi ile davanın reddine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine; ... Bölge Adliye Mahkemesi 22. Hukuk Dairesinin 14/02/2018 tarih ve 2017/2687 E-2018/279 K. sayılı kararı ile istinaf istemi kabul edilerek, ilk derece mahkemesi kararının HMK’nın 353/1/b/3 maddesi gereğince kaldırıldığı ve takibin davacı borçlu yönünden İİK 170/a/2. maddesi gereğince iptaline karar verildiği anlaşılmaktadır.
@@ -30,6 +32,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982048900)
 
 Davacı vekili dava dilekçesinde; dava dışı borçlu CEP Grosmarket Per. ve Topt. Hizm. Tic.
 
@@ -48,6 +52,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/1012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930842800)
+
 Davalı vekili cevap dilekçesinde; davalı bankanın alacağına istinaden tahsilde tekerrür olmamak kaydıyla borçlular aleyhine kambiyo senetlerine özgü haciz yoluyla icra takibine giriştiğini, takibe konu edilen bonoların tahsil edildiğinde borçtan mahsup edilmek üzere müvekkili bankaya teslim edildiğini, kambiyo senetlerinin illetten mücerret olduğunu, bu nedenle bonoların kredi sözleşmesiyle illiyet bağının bulunmadığını, 150.000,00 TL miktarlı bononun davacılardan ...
 
 …
@@ -60,6 +66,8 @@ nedeniyle taleple bağlı kalınacağından banka alacağının asıl alacak ve 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2020/5214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630521400)
 
 Davacı vekili, davacı ile dava dışı ... arasında Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi’nin akdedildiğini, davalının kredi sözleşmesini müşterek borçlu müteselsil kefil sıfatı ile imzaladığını, borcun ödenmemesi üzerine icra takibine geçildiğini, itiraz üzerine takibin durduğunu ileri sürerek, itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -74,9 +82,13 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 12. HD 2019/17365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551081600)
+
 6098 sayılı Türk Borçlar Kanunu’nun 584/1. maddesinde “Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır.” şeklinde yer alan düzenleme karşısında, icra takibine dayanak olan bono kefili sanığın dosya içerisinde mevcut nüfus kaydına göre takip konusu bononun düzenlenme tarihinde evli olduğu ve bononun düzenlenmesi öncesinde veya sonrasında eşinin rızasının alınıp alınmadığının tespit edilmemesi karşısında, sanığın bono kefilliğinin ve bu bono sebebiyle yapılan icra takibi ile verilen taahhüdün geçersiz olduğu cihetle, sanığın beraatine karar verilmesi gerektiği gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde, isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
 
 ## Yargıtay 11. HD 2019/4998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517153400)
 
 Davacı vekili, gerçek kişi davalılar ile bu dosyadan tefrik kararı verilen Alfa ... AŞ, Asya Akaryakıt .. AŞ, Fullgaz Petrol Ürünleri ....AŞ ve Arista Yatırım ...
 
@@ -96,6 +108,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ..., ...
 
 ## Yargıtay 19. HD 2016/5230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333058600)
+
 Mahkemece, davaya konu ipoteğin fekkine yönelik davalı tarafından davacı banka aleyhine açılan davanın yargılaması sonucunda, ... 10.
 
 …
@@ -106,6 +120,8 @@ Davalı tarafından ipotek verilmiş ve ipotek resmi senedinde davalının ayrı
 Mahkemece ortada geçerli bir kefalet bulunduğu gözetilmeksizin eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 ## Yargıtay 6. HD 2016/204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207794200)
 
 Dava, sözleşmenin garantörü aleyhine ödenmeyen kira bedellerinin tahsili amacıyla başlatılan icra takibine vaki itirazın kaldırılması istemine ilişkindir.
 
@@ -122,6 +138,8 @@ Takipde dayanılan ve karara esas alınan dava dışı ... ile davacı arasında
 SONUÇ:Yukarıda açıklanan nedenlerle davacılar vekilinin davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/5930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176163900)
 
 Alacaklı tarafından borçlu ...hakkında çeke dayalı olarak kambiyo senetlerine mahsus yolla takip başlatılmış, takibin kesinleşmesi üzerine yapılan haciz sırasında borçlu şirket yetkilisi ... 18.06.2014 tarihinde dosya borcuna ferileriyle birlikte icra kefili olduğunu bildirmiş ve tutanağı imzalamıştır. Borçlu şikayetinde, söz konusu kefaletin BK'nun 584. maddeye uygun olmadığını, eşin yazılı rızasının aranması gerektiğini ileri sürmüştür.
 
@@ -207,6 +225,8 @@ Somut olayda; taraflar arasındaki Genel Kredi Sözleşmeleri kapsamında, davac
 Yukarıda izah edilen sebeplerle davalının kefaleti nedeniyle sorumlu olduğu kabul edilip bilirkişi raporunda belirtilen eksikliklerin giderilerek yeniden denetime ve hüküm kurmaya elverişli bilirkişi raporu alınarak davalının davaya konu Genel Kredi Sözleşmesi kapsamında müşterek ve müteselsil kefil sıfatıyla sorumlu olduğu, .... İcra Müdürlüğünün 2015/463 Esas sayılı dosyası ile ipoteğin paraya çevrilmesi yoluyla kredi borcunun ne kadarlık kısmının sona erdiği, davalının kefil sıfatıyla borçlu olup olmadığı hususları değerlendirilerek karar verilmesi gerektiğinden İlk Derece Mahkemesi kararının kaldırılmasına dosyanın, yeniden karar verilmek üzere İlk Derece Mahkemesine gönderilmesi gerekmiş ve aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2025/1766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183159400)
 
 Dava, davalı banka nezdinde kullandırılan krediye dayalı icra takibinden sonra açılan menfi tespit ile istirdat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 

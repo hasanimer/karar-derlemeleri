@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2021/1374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682641200)
+
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle;müvekkillerinin ikamet yerlerinin ... ve ... olduğu için bu davayı görmeye yetkili mahkemelerin ... veya ... mahkemeleri olduğunu, bu nedenle yetki itirazında bulunduklarını, davacı banka tarafından 789.596,84 TL alacak için takip başlatıldığını müvekkillerinin bu tutarda borçlarının bulunmadığını, ayrıca aynı alacak için ipoteğin paraya çevrilmesi yolu ile takip başlatıldığını, bankaya 25 adet müşteri çeki verildiğini ve bir dizi ödemeler yapıldığını, bankanın bu çekleri hesaptan düşmediği, banka tarafından talep edilen faiz oranının çok yüksek olduğunu ve kabul edilemeyeceğini beyan ederek davanın reddini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 05/04/2021 tari
 
 ## İstanbul BAM 44. HD 2021/1287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695748200)
+
 İcra Hukuk Mahkemesinin 2013/939 E. (yeni 2014/804 E.) sayılı dosyasından Yargıtay kararı doğrultusunda kefilin tebliğe muttali olduğunu bildirdiği tarih (27.09.2013) tebliğ tarihi olarak kabul edildiğini, bu itibarla, borçlu tarafından 30.09.2013 tarihinde icra dosyasına yapılan itirazın geçerli hale geldiğini,davalı takibe haksız yere itiraz ettiğinden icra takibine devam edilebilmesi için bu davanın açılması zorunluluğu doğduğunu, davalının imza itirazının haksız ve hukuka aykırı olduğunu, davalı vekili dilekçe ile 06.03.2014 tarihinde müvekkil bankaya başvurularak 10.000,00,-TL ödeme yapması kaydıyla kefaletten ibra edilmesine ilişkin teklifte bulunulduğunu, davalının, imzanın sahteliği iddiasında samimi olsa idi müvekkili Bankaya ödeme teklifinde bulunmayacağının açık olduğunu, davalı/borçlunun borca, faizine ve fer "ilerine itirazı yerinde olmadığını beyan ederek, İstanbul ... İcra Müdürlüğü'nün ...
 E. sayılı dosyasından yürütülen icra takibine yönelik itirazın iptaline, takibin devamına, davalının takip tutarının % 20'sinden aşağı olmamak üzere icra inkâr tazminatı ödemeye mahkûm edilmesi ne, icra ve yargılama masrafları ile avukatlık ücretinin davalıya yükletilmesine karar verilmesi talep etmiştir.Davalı vekili cevap dilekçesinde; Takip dayanağı 01.05.2006 Tarihli Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesindeki imzanın müvekkiline ait olmadığını, Kredi sözleşmelerinde imzaların bizzat banka görevlileri tarafından huzurda alınması gerektiğinden ve imza müvekkiline ait olmadığından kredi sözleşmesinin verildiği Türkiye iş Bankasının Nişantaşı Şubesi yetkilileri ve dava dışı şirketin yetkilisi ... hakkında TCK 207.
 Maddesi gereğince Özel Belgede sahtecilik suçundan İstanbul Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğunu, Müvekkilinin 21.12.2006 tarihinde şirket ortaklığından ayrılmış olduğunu, Müvekkilinin Değeri 1 trilyonu aşan taşınmazına ilişkin satış gün belirlenmiş olması ve usulsüz tebligata ilişkin itirazımızın reddedilmiş olması nedeni ile davacı bankaya uzlaşma teklif ettiğini ve teklifinde ” hiçbir şekilde borcu ve kredi sözleşmesindeki imzayı kabul anlamına gelmemek üzere;
@@ -55,6 +59,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 44. HD 2021/1285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695745300)
+
 Bankası A.Ş. arasında akdedilen genel kredi sözleşmesi kapsamında anılan şirkete gayri nakdi kredi kullandırıldığı, davalıların taraflar arasında akdedilen genel kredi sözleşmelerinde müşterek borçlu müteselsil kefil sıfatlarının bulunduğu, davalıların kefalet limitinin 31.000,00 TL olduğu, asıl borçlu tarafından borcun ödenmemesi üzerine hesabın kat edilerek borcun ödenmesi için gönderilen ihtarnamenin her iki davalıya da tebliğ edilemediği, bu sebeple her iki davalının takip tarihi itibariyle temerrüte düştüğü, davalıların kefalet limitleri nazara alınarak takip tarihinden itibaren borç tamamen ödeninceye kadar % 47 nispetinde temerrüt faizi ve faizin % 5'i gider vergisinden sorumlu oldukları gerekçesiyle davanın kısmen kabulüne'' karar verilmiştir.Davacı vekili istinaf dilekçesinde; Genel Kredi Sözleşmesinin 46.maddesinin "Müşteri ve kefiller yukarıda sözü edilen hususların yerine getirilmesi için aşağıdaki adreslerinin, kanuni ikametgah kabul edildiğini beyan ve sözü geçen yere yapılacak tebliğlerin şahıslarına yapılmış sayılacağını kabul ederler. Müşteri ve kefiller bu ikametgahlarım değiştirgeler bile aynı şehirde derhal yeni ikametgah göstermeyi taahhüt ederler.
 Ancak yeni ikametgah ticaret siciline tescil ettirilip ayrıca Bankaya noterlik eliyle tebliğ edilmediği takdirde yukarıda sözü geçen ilk ikametgaha yapılacak tebliğlere Müşteri ve kefillerin itiraz hakkı olmayacaktır.'' hükmünü amir olduğunu, buna göre davalıların sözleşmede belirtilen adreslerine gönderilen ihtarname ile temerrüde düştüklerinin kabul edilmesi gerektiğini, İddiaları doğrultusunda kabul edilmesi gereken temerrüt tarihi itibariyle uygulanan % 55 akdi faiz oranına yine sözleşme hükmüne göre 25 puan eklenmesiyle uygulanması gereken temerrüt faiz oranının % 80 olduğunu, Mahkemece temerrüt başlangıç tarihi ile temerrüt faizi oranının yanlış hesaplandığını, verilen kararın hatalı olduğunu beyan ederek verilen kararın kaldırılmasına, yargılamaya devamla davanın kabulüne karar verilmesini talep etmiştir.
 
@@ -63,6 +69,8 @@ Ancak yeni ikametgah ticaret siciline tescil ettirilip ayrıca Bankaya noterlik 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 2. Asliye Ticaret Mahkemesi'nin 16/06/2017 tarih ve 2014/157 E- 2017/735 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talbinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711337000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Konkordato talep eden şahıslar ..., ..., ... yapılan yargılama değerlendirme sonucunda; Somut olayda gerçek kişiye sadece icra takiplerinden korunmak amacıyla konkordato tasdik kararı verilmesi, konkordatonun amacıyla bağdaşır nitelikte değildir. Türk Borçlar Kanunu’nun kefalete ilişkin hükümlerini ve icra ve İflas Kanununun menfi tespit davası hakkındaki bölümlerini işlevsiz hale getireceği açıktır.
 
@@ -91,6 +99,8 @@ Davacı vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi gere
 
 ## İstanbul BAM 12. HD 2021/1252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677128400)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağa dayalı takibe yönelik itirazın iptali istemine ilişkindir.
 
 Somut olayda; davacı banka ile dava dışı Bilin Gümrük Müşavirliği arasında 19.06.2015 ve 28.10.2016 tarihli genel kredi sözleşmeleri imzalandığı, davalının da her iki genel kredi sözleşmesini müteselsil kefil sıfatıyla imzaladığı, 28.10.2016 tarihli sözleşme gereğince asıl borçluya yıllık %29,76 akdi faiz oranıyla 09.08.2018 tarihinde 3.265.000-TL tutarlı ve 36 ay vadeli kredi kullandırıldığı, kredi geri ödemesinin yapılmaması nedeniyle hesabın 07.01.2019 tarihi itibariyle kat edildiği, kat ihtarının tebliğ tarihine göre davalının 15.01.2019 tarihi itibariyle temerrüde düştüğü, davacı tarafından dava ve takip talebinde ferileriyle birlikte toplam 4.209.615,82 TL alacak talep edildiği, mahkemece ise bilirkişi tarafından %44,46 temerrüt faiz oranı esas alınarak yapılan hesaplama sonucunda tespit edilen 3.406.653,42-TL asıl alacak, 22.220,71-TL işlemiş akdi faiz, 726.571,04-TL işlemiş temerrüt faizi, 36.328,55-TL BSMV, 1.056,72-TL ihtarname masrafı olmak üzere toplam 4.192.830,44-TL alacak üzerinden davanın kısmen kabulüne karar verildiği anlaşılmaktadır.İstinaf konusu uyuşmazlık, somut olayda uygulanması gereken temerrüt faizi oranına ilişkindir.
@@ -99,6 +109,8 @@ Dava ve takip dayanağı borç ise 28.10.2016 tarihli ikinci genel kredi sözle�
 Bu doğrultuda somut olayda Dairemizce %46,80 temerrüt faizi üzerinden yapılan hesaplamada (3.406.653,42x172 günx46,80/36000), temerrüt tarihi olan 15.01.2019 ile takip tarihi 05.07.2019 arasındaki temerrüt faizi tutarı davacı talebinden fazla olarak 761.727,71 TL olarak tespit edilmiştir. Davacı tarafından ise takip talebi ve davada bu miktardan az olmak üzere 742.557,11 TL temerrüt faizi talep edilmiş olmakla, taleple bağlılık kuralı gereğince bu tutar esas alınmalıdır. Bu durumda 3.406.653,42-TL asıl alacak, 22.220,71-TL işlemiş akdi faiz, 742.557,11-TL işlemiş temerrüt faizi, 37.127,86-TL BSMV ve 1.056,72-TL ihtarname masrafı olmak üzere toplam 4.209.615,82-TL üzerinden davanın tam kabulüne karar verilmesi gerekirken yazılı gerekçelerle kısmen kabulüne karar verilmesi isabetli değildir.
 
 ## İstanbul BAM 14. HD 2021/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690006300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava hukuki nitelik itibariyle dava dışı asıl borçlu şirketin davacı bankadan kullandığı kredi için davalının ... plakalı aracına konan rehnin kaldırılması talebi ile açılmış olan dava olup, banka şubesine yazılan müzekkere cevabında müşterisi ... Ltd.
 
@@ -156,6 +168,8 @@ sözleşmede bu oranın %100 ünün temerrüt faiz oranı olarak istenebileceği
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679439300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 11/06/2021 tarih ve 2021/317 D.İş Esas - 2021/338 D.İş Karar sayılı kararında; "Talep dilekçesi ile eklerinde sunulan bilgi ve belgelerin incelenmesinde, takibe itiraz edilmiş olduğu belirtilmiş olup, itiraz üzerine duran takibe devam edilebilmesi için itirazın iptali vs.dava açılması gerektiği ve esas bakan mahkemece ihtiyati haciz kararı verilebileceğinden, 2004 Sayılı İcra İflas Kanununun 257.maddesi koşulları oluşmadığından..."gerekçesi ile, İhtiyati haciz talebinin REDDİNE, karar verilmiş ve karara karşı ihtiyati haciz talep eden vekili tarafından istinaf başvurusunda bulunulmuştur.
 

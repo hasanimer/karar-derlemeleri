@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2017/3693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387318100)
+
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; şikayet olunanın aracın tamirini yapması nedeniyle araca kattığı ilave değerden dolayı hapis hakkının bulunduğu ve bu değer kadar kendisine öncelik tanınması gerektiği, ancak şikayet olunanın borç miktarının, sıra cetvelinde ödenmesine karar verilen miktarın altında olduğu, yapılacak ödeme miktarının şikayet olunanın alacağı ile sınırlı olması gerektiği gerekçesiyle şikayetin kısmen kabulü ile ...sayılı dosyasında düzenlenen 28.02.2013 tarihli sıra cetvelinde paylaştırılacak toplam tutarın 29.270,44 TL olduğunun tespitine, satış bedelinden 13.378,48 TL'nin...2012/18326 Esas sayılı dosyasına, 15.891,96 TL'nin ....
 Müdürlüğü'nün 2012/8961 Esas sayılı dosyasına ödenmesine dair verilen kararın şikayetçi vekilinin temyiz talebi üzerine Dairemizin 05.06.2014 tarihli kararı ile bozulduğu, Dairemizin bozma kararına karşın şikayet olunan vekili tarafından süresi içinde karar düzeltme yoluna başvurulduğu ve dairemizin 19.12.2014 tarihli ilamı ile dava konusu aracın tamirden önceki değerlerinin İcra ve İflas Kanunu'nun 128/a maddesine kıyasen tespiti ile gerek muhammen değer ve gerek satış değerleri oranlanarak belirlenecek artı değer üzerinden şikayet olunan alacağına öncelik vermek gerekirken, bütün bedel üzerinde öncelik verilmesinin doğru görülmediğinden bahisle karar düzeltme talebinin kabulüne karar verildiği görülmüştür. Bozma ilamına uyan mahkemece yapılan yargılama sonrasında dairemizin her .../...
 
@@ -31,6 +33,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itir
 
 ## Yargıtay 23. HD 2017/3664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387494700)
+
 Mahkemece, iddia,savunma ve tüm dosya kapsamına göre; şikayet olunan tarafça .... plaka sayılı aracın ödenmeyen yediemin ücretinin tahsili için açılan takip dosyasında düzenlenen 15.07.2014 tarihli sıra cetvelinde, takibin kira alacağından kaynaklanan hapis hakkı olması nedeniyle rüçhanlı alacak olarak birinci sırada yer aldığı, başkaca para kalmadığından MTV borcunun ödenmesine yer olmadığına karar verildiği, takibe konu alacağın aracın yediemin olarak bırakıldığı otoparkta muhafazasından kaynaklanan yediemin alacağı olup, yediemin ücretinin İİK'nın 138/2.maddesi gereğince öncelikle satış tutarından alınmasının doğru olduğu gerekçesiyle, şikayetin reddine dair verilen karar, şikayetçi vekilinin temyiz istemi üzerine, Dairemizin 12.05.2015 Tarih ve 2014/9793 E., 2015/3590 K. sayılı ilmıyla, şikayet tarihinde yürürlükte olan HMK'nın basit yargılama usulüne ilişkin 316. vd. madde hükümleri uyarınca yargılamanın yürütülmesi, şikayet olunan ...'a şikayet dilekçesi usulüne uygun olarak tebliğ edilip, taraf teşkilinin .../...
 
 …
@@ -38,6 +42,8 @@ Mahkemece, iddia,savunma ve tüm dosya kapsamına göre; şikayet olunan tarafç
 SONUÇ: Yukarıda, (1) numaralı bentte açıklanan nedenlerle, şikayet olunan ... vekilinin sair karar düzeltme sebeplerinin reddine, (2) numaralı bentte açıklanan sebeplerle, şikayet olunan ... vekilinin karar düzeltme isteminin KABULÜ ile Dairemizin 12.05.2015 tarih ve 2014/9793 E., 2015/3590 K. sayılı, bozma kararı kısmen kaldırılarak, yerel mahkeme kararının değişik gerekçeyle BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/322888700)
 
 Davacı, davalı avukatın ....10. Sulh Hukuk Mahkemesinde görülen asıl ve birleşen davada vekilleri sıfatıyla kendilerini temsil ettiğini, davanın lehlerine sonuçlandığını, icra dosyasında alacaklarının tahsil edildiğini, tahsil edilen 6786,92 TL den 2000 TL kısmi ödeme yapılsa da bakiyenin ödenmediğini, davalının kendilerini bilgilendirmediğini bu nedenle azlettiklerini ileri sürerek ödenmeyen 4105 TL nin ve bu süreçte yaşadıkları elem için toplam 3000 tl manevi tazminatın davalıdan tahsiline karar verilmesini istemişlerdir.
 
@@ -58,6 +64,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yarar
 
 ## Yargıtay 23. HD 2017/3242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386501400)
+
 Davacı vekili, davalının müvekkili kooperatifin üyesi iken ihraç edildiğini, ancak buna rağmen kendisine tahsis edilen daireyi kooperatife teslim etmediğini ileri sürerek, kooperatife ait daireye müdahalenin önlenmesini ve 300,00 TL ecrimisilin müvekkiline ödenmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin kooperatiften ihracına ilişkin kararın iptal edildiğini savunarak davanın reddini, karşılık davasında ise müvekkiline kur'a ile tahsis edilen ancak kooperatif adına tapuya kaydedilen dairenin tapu kaydının iptali ile müvekkili adına tapuya kayıt ve tescilini talep ve dava etmiştir.
@@ -70,6 +78,8 @@ Mahkemece bozma kararına uyularak yapılan yargılama sonunda iddia, savunma ve
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı-karşı davada davacının tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 1. HD 2017/2980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359065500)
 
 Davacı asıl davada, davalılar ile 8 parsel sayılı taşınmazdaki 2.kat dairenin satışı konusunda 05.09.2009 tarihli harici satış sözleşmesi düzenlendiğini ve satış bedelinin bir kısmının ödendiğini, ayrıca daireye faydalı ve zorunlu giderler yaptığını, ancak; taşınmazın daha sonra davalı ...’nin kızı ...’a devredildiğini ileri sürerek, sözleşmenin haksız feshi ve başka kişiye satış nedeniyle uğradığı zararın tahsiline karar verilmesini istemiştir.
 
@@ -87,6 +97,8 @@ olarak ödendiği tespit edilen bedel, dava tarihi esas alınarak uyarlanma yap�
 İncelemeye esas ilamın düzeltilerek onanmasına ilişkin 2015/10749 Esas …
 
 ## Yargıtay 13. HD 2017/2534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318562700)
 
 Davacı, davalı avukatın vekili sıfatıyla toplam 51.247,00 TL'yi tahsil ettiğini, ancak kendisine bir ödeme yapılmadığını, bu nedenle de davalı avukatı 28.09.2009 tarihinde azlettiğini ileri sürerek, davalı avukat tarafından tahsil edilen ancak kendisine ödenmeyen 51.247,00 TL'nin tahsiline karar verilmesini istemiştir.
 
@@ -107,6 +119,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz edilen kararın davacı yararı
 
 ## Yargıtay 1. HD 2017/1681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/356636300)
+
 Dava, çaplı taşınmaza el atmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
 
 …
@@ -124,6 +138,8 @@ Hal böyle olunca, 10.7.1940 tarih, 2/77 sayılı İçtihadı Birleştirme Karar
 Davalının temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/1397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319774900)
 
 Davacı vekili, davalı ... tarafından dava dışı vergi borçlusu.....’in borcu nedeniyle müvekkili bankaya 25.7.2011 tarihinde gönderilen 1. haciz ihbarnamesine dayalı olarak borçlunun müvekkili bankadaki vadesiz hesabındaki 357,38 TL , B Tipi Yatırım Fonu hesabındaki 5.178,19 TL’sına 26.7.2011 tarihinde haciz konulduğunu ,ancak haciz konulan mevduat üzerinde müvekkili bankanın 15.7.2011 tarihli tüketici kredisi ve teminat rehin sözleşmesi gereğince rehin hakları olduğundan bu durumu 23.9.2011 tarihinde davalı İdareye bildirerek durumun 6183 Sayılı AATUHK’nun 21 maddesi gereğince düzeltilmesini istediklerini, ancak İdare tarafından talebin 30.9.2011 tarihinde reddedildiğini belirterek borçlu olmadıklarının tespitine karar verilmesini talep etmiş; 16.1.2014 tarihli dilekçesi ile haciz baskısı ile 5.535,57 TL’sını 4.1.2012 tarihinde davalı İdareye ödendiklerini belirterek ödenen meblağın ödeme tarihinde itibaren işleyecek yasal faiziyle birlikte davalı İdareden istirdatını talep etmiştir.
 
@@ -143,6 +159,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin vekilinin temyiz itira
 
 ## Yargıtay 11. HD 2017/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318077800)
+
 Mahkemece uyulan Yargıtay bozma ilamı doğrultusunda; taraflar arasındaki ihtilaf, davalının ekstra navlun bedeli olarak belirttiği miktardan geriye kalan 3.000 Euro navlun borcunun ödenmediğine ilişkin olup, davacı-birleşen davalı, karşı tarafca düzenlenen adı geçen faturayı ticari defterlerine işleyerek fatura uyarınca da 3.000 EURO ödemiş olduğundan, artık bu fatura nedeniyle borçlu olmadığını ileri sürerek ödediği miktarın iadesini talep edemeyeceği gibi davacı tarafından 3.000 EURO ile ilgili düzenlenen iade faturasına da itiraz olunduğundan, bu konudaki talebin reddine, davalı -birleşen davada davacı navlun alacağının 3.000 EURO'luk kısmının ödenmediği de anlaşılmış olup, navlun ödenmediği sürece davalı-birleşen davada davacının taşınan emtia üzerinde hapis hakkı bulunduğundan, malın bedeline ilişkin talebin de reddine, ancak asıl davadaki davacı-birleşen davadaki davalı tarafından ekstra navlun ücreti bakiyesi ödenmediğinden, birleşen dava yönünden, davanın kabulüne karar vermek gerektiği anlaşılmakla, taktiren asıl davanın reddine, birleşen ...
 
 …
@@ -154,6 +172,8 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle asıl davada davacı-birleşen davada davalı vekilinin, birleşen davaya yönelik tüm, asıl davaya yönelik diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle asıl davada davacı- birleşen davada davalı vekilinin asıl davaya yönelik temyiz itirazının kabulü ile asıl davaya ilişkin hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/22574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330157500)
 
 Davacı, 10.07.2012 tarihli vekaletnameyle şirketleri ile davalı avukat arasında vekalet ilişkisi kurulduğunu, 21.11.2012 tarihinde ise diğer davalı ... ile danışmanlık hizmet teklifi ve ücret anlaşması imzalandığını, davalılara peşin 200.000 Euro+KDV avukatlık ücreti ödendiğini, ayrıca masraf avansı gönderildiğini ve davalıların uhdesinde 523.000,00 TL bakiye masraf avansı bulunduğunu, davalıların yürüttüğü işlemlerde gecikme ve eksiklikler olduğunu düşündüklerinden 01.02.2013 tarihinde gönderdikleri bildirim ile vekalet ilişkisini sona erdirdiklerini, davalılar uhdesinde bulunan 523.00,00 TL masraf avansı ile kendilerine ait bilgi ve belgelerin iadesinin talep edildiğini, davalıların masraf avansının iadesi için 1.804.000,00 Euro avukatlık ücreti ödenmesini talep ederek uhdelerinde bulunan 523.000,00 TL üzerinde hapis hakkı kullanıldığını bildirdiklerini, ancak aralarındaki sözleşme uyarınca davalının talep ettiği ilave ücrete hak kazanmadığını, ayrıca sözleşme ile hapis hakkının kullanılmasının yasaklandığını, bu nedenle davalılar uhdesinde bulunan 523.000,00 TL'nin iadesi amacıyla takip başlattıklarını ve itiraza uğradığını ileri sürerek itirazın iptaline ve inkar tazminatına
 karar verilmesini istemiştir.
@@ -172,6 +192,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itira
 
 ## Yargıtay 13. HD 2016/11475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229995400)
+
 Davacı avukatlar, davalı şirketin vekili sıfatıyla bir kısım icra takibi ve dava dosyalarını takip ettiklerini, vekalet ücretlerinin ödenmediğini, ücretin ödenmesi amacıyla davalıya ihtarname keşide ettiklerini, bunun üzerine vekillikten azlediklerini ileri sürerek fazlaya ilişkin haklarını sakları tutarak 10.000,00TL'nin ihtarnamenin tebliğ tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini istemişler, ıslah dilekçesi ile taleplerini 119.666,58TL'ye çıkartmışlardır.
 
 Davalı şirket, Bursa 1. Asliye Ticaret Mahkemesi'nin 2011/517 Değişik İş sayılı dosyasından davacılar tarafından çekilen 30.000,00TL teminat iadesinden haricen haberdar olunduğunu, 3 ay sonra davacılara ihtarname çekilmesi üzerine çekilen paranın 25.884,59TL'lik kısmının ödendiğini, ayrıca davacıların derdest dava açmaları sonucu gereksiz yere vekalet ücreti ödemek zorunda kalındığını, bu nedenlerle haklı olarak davacıların azledildiğini, savunarak, davanın reddini dilemiştir.
@@ -189,6 +211,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın BO
 
 ## Yargıtay 6. HD 2016/6679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/326416700)
+
 Dava iktisap ve konut ihtiyacı nedeniyle tahliye davası sonucu kesinleşen mahkeme kararı ile ilgili yargılamasının yenilenmesi istemine ilişkindir.
 
 …
@@ -204,6 +228,8 @@ Avukatlık Kanununun 39. maddesinde,''avukat kendisine tevdi olunan evrakı ,vek
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237549200)
 
 Mahkemece, dava konusu sıra cetvelinde, elde edilen tüm paranın ödenmesine karar verilen ...İcra Müdürlüğü'nün 2013/10960 esas sayılı dosyanın dava dışı alacaklısının alacağının yedemin ücretinden kaynaklandığı, bu ücretin tüm tarafları ilgilendiren masraflardan olduğu, bu nedenle öncelikle ödenmesinin yerinde olduğu gerekçesi ile şikayetin reddine karar verilmiştir.
 

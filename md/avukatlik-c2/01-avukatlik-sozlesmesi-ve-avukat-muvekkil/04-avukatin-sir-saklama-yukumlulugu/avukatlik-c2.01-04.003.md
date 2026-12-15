@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2012/12438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750173300)
+
 Davacı, 13/04/1999 tarihli avukatlık ücret sözleşmesi gereğince davalı şirketin vekili olarak tapu iptal tescil ve tazminat davaları açtığını, söz konusu davalar için 4.000,00 TL üzerinden karalaştırılan avukatlık ücretinin 2.000,00 TL’lik kısmının peşin ödendiğini, bakiye 2.000 TL’lik kısmının ise, sözleşme tarihindeki kur karşılığı üzerinden 9.523 DM’ye çevrildiğini, vekalet görevini özenle ve gereği gibi yerine getirmekte iken, 30.12.2004 tarihinde davalı tarafından haksız olarak azledildiğini, bakiye vekalet ücretinin ise ödenmediğini, tahsili için başlatmış olduğu icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davacı avukatın açılan davalarla ilgili kendilerine bilgi ve hesap vermediğini, vekaleti özenle yerine getirmediğini, azlin haklı olduğunu savunarak, davanın reddini dilemiştir.
@@ -41,6 +43,8 @@ SONUÇ: 1. bentte açıklanan nedenlerle temyiz edilen hükmün, temyiz eden dav
 
 ## Yargıtay 23. HD 2012/6231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551942400)
+
 Davacı vekili, davalı kooperatifin ortağı olan müvekkilinin sır saklama mecburiyetine aykırı davrandığı ve kooperatife ortak olurken kütlü pamuk ekeceğini beyan etmesine rağmen, Ziraat Odasınca düzenlenen çiftçilik belgesinde sera ve domates ektiğini beyan ettiği, pamuk üreticiliği yapmadığı ve böylece kooperatife karşı yanıltıcı beyanda bulunduğu gerekçesiyle ihracına karar verildiğini ileri sürerek, kooperatif yönetim kurulunun 21.01.2010 tarihli ve 19 no'lu ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -48,6 +52,8 @@ Davalı vekili, davanın reddini istemiştir.
 Mahkemece, davalı kooperatifin çıkarma sebeplerinden biri olarak dayandığı sır saklama mecburiyetine uymama gerekçesinin kooperatif anasözleşmesinin 16. maddesinde belirtilen ihraç sebebi olarak belirtilen nedenlerden hiçbirisine uymadığı, davacının yüken mektubunda teslimini taahhüt ettiği pamuk ürünlerini, davalı kooperatife üyeliğe kabul edildiği ilk yılın pamuk üretimi sezonunun geçmiş olması sebebiyle, ertesi dönem teslim ettiği, Ziraat Odasınca düzenlenen çiftçilik belgesinde de pamuk üretimi yaptığının belirtildiği, davalı kooperatifin çiftçiden yaş sebze, meyve ürünleri de aldığı gerekçesiyle davanın kabulüne, ihraç kararının iptaline dair verilen karar davalı vekilinin temyiz istemi üzerine Dairemizin 09.04.2012 tarih 2012/528 Esas 2012/2707 Karar sayılı ilamıyla onanmıştır.
 
 ## Yargıtay 4. CD 2011/21017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/43407500)
 
 Avukatın, müvekkilinin sırrını saklama yükümlülüğü üçüncü kişiler yanında mahkemelere, savcılıklara ve idari birimlere karşı da geçerlidir. Avukatlık meslek sırrı, avukatın mesleğini icra ederken öğrendiği, herkes tarafından bilinmeyen, açıklanması halinde vekil edenin maddi ya da manevi zarara uğrayacağı, üçüncü kişilerden gizlenen özel yaşama dair bilgilerdir. Avukatın mesleği ile bağlantılı olarak öğrendiği, vekil edene ait özel ilişkileri, sağlık bilgileri, mali durumu, kişisel bilgileri gibi gerektiğinde bulunduğu yer ya da adresi de sır kapsamına dahildir. Avukata yüklenen sır saklama yükümlülüğü, vekil edenin adli/idari merciler karşısında daha etkin, yerinde ve etraflıca iddiada bulunması veya savunma yapması ile doğrudan bağlantılıdır. Avukatın meslek sırrını koruması ise uluslararası antlaşmalar ve Anayasamızda güvence altına alınan özel yaşamın gizliliğinin sonucu olmanın yanında yerine getirilen kamu hizmetinin içeriği ve niteliği ile de ilgilidir.
 
@@ -57,6 +63,8 @@ gerekçesiyle reddedildiği gözetilerek sanığın Avukatlık Kanunu’nun 34. 
 …
 
 ## Yargıtay 17. HD 2010/4539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537730400)
 
 Davacı vekili, davalı şirkete trafik sigortalı aracın, müvekkiline ait araca çarparak hasar meydana getirdiğini, davalıya sigortalı aracın sürücüsünün olayda tamamen kusurlu olduğunu belirterek 5.000 TL hasar bedeli ile 2.500 TL değer kaybı ve kazanç kaybı toplamı 7.500 TL'nin dava tarihinden işleyecek faiziyle davalıdan tahsilini talep etmiştir.
 
@@ -79,6 +87,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle asıl ve birleşen davalar
 
 ## İstanbul BAM 13. HD 2026/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206621600)
+
 Dava, davalı işçinin hizmet sözleşmesindeki rekabet yasağı kaydına aykırı davrandığı iddiasına dayalı cezai şart alacak davasıdır.Mahkemece, davanın kısmen kabulüne, karar verilmiş ve karara karşı davacı vekili ile davalı vekili tarafından istinaf başvurusunda bulunulmuştur.Taraflar arasında 23/11/2015 tarihli ''İş Sözleşmesi'' başlıklı sözleşme imzalandığı, sözleşmenin “IX. ÖZEL ŞARTLAR" başlığı altındaki 10.maddesin de; “Çalışan, iş sözleşmesinin feshini izleyen 12 ay boyunca Marmara Bölgesinde bulunan il sınırları içinde işverenin faaliyet sahasında çalışan herhangi bir ticari işletmede/şirkette görev almamayı kabul ve taahhüt eder,'' hükmünün düzenlendiği tesbit edilmiştir.Yine davalının 06/10/2015 - 10/03/2017 tarihlerinde imzalamış olduğu ''rekabet yasağı ve sır saklama yükümü sözleşmesi '' başlıklı sözleşmenin 2.2. Maddesinde;'' İşçi, işten kendi isteği ile ayrıldığı veya sözleşmenin feshine sebebiyet vermesi halinde ....... 2 yıl süre ile, ...
 Bölgesinde; iş tanımına uyan işlerde ve Motor Galiştirme afanlarındaki tüm işlerde hiçbir şirket yahut şahıs işletmesinde faaliyet gösteremez, çalışamaz, danışmanlık vb. çalışmalar yapamaz ve bu şirketlere ortak olamaz, İşverenin rekâbel ilişkisi içerisinde olduğu şirketler ile menfaat ilişkisine giremez. İşbu hususları bildiğini ve rekabet yasağı sözleşmesini kabul ettiğini beyan ve taahhüt eder. Aksi halda; işverenin doğan lüm zararını tazmin etmekle yükümlüdür. Bu maddeye aykırı davranılması halinda, İşçi son brüt maaşının 12 aylık tutarı kadar tazminat ödemeyi taahhül eder,'' hükmü düzenlenmiştir. Dosyada bulunan davacı tarafından KAP'a yapılan bildirimlerden anlaşılacağı üzere davacı savunma sanayi müsteşarlığınca yapılan ihalede ... projesi kapsamında sözleşme yapmış daha sonra sözleşme fesih edilerek ilgili müsteşarlıkla dava dışı ... A.Ş ile sözleşme yapılmıştır. TBK.
 444 maddesi uyarınca, işçi, işverene karşı, sözleşmenin sona ermesinden sonra herhangi bir biçimde onunla rekabet etmekten, özellikle kendi hesabına rakip bir işletme açmaktan, başka bir rakip işletmede çalışmaktan veya bunların dışında, rakip işletmeyle başka türden bir menfaat ilişkisine girişmekten kaçınmayı yazılı olarak üstlenebilir.
@@ -92,6 +102,8 @@ Rekabet yasağı sözleşmesinin geçerli olabilmesi için, işveren tarafından
 Davacı ve davalının istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187453700)
 
 Davacı vekili dava dilekçesinde özetle; iflas halindeki davacı şirketin mal varlığı üzerinde tasarruf yetkisi bulunan ve bu mal varlığını yöneten, iflas halindeki şirketin alacaklıları ile şirket sahibinin menfaatlerini korumakla yükümlü bulunan davacı iflas idaresi tarafından, davacı şirketin davalı banka nezdinde bulunan hesaplarına ait hesap ekstreleri dökümlerine ihtiyaç duyulduğundan, 20/10/2023 tarihinde davalı bankanın KEP adresine başvuru yapıldığını, davalı bankanın 31/10/2023 tarihli yazı cevabı ile ibraz edilen vekaletnamede bankalardaki hesaplar hakkında bilgi ve belge talep etme ile ilgili özel yetki bulunmadığı gerekçesiyle reddedildiğini, bu durumun mevzuata aykırı olduğunu belirterek, davanın kabulü ile davalı banka ile olan davacı şirketin hesaplarına ait hesap ekstrelerinin verilmesi yönünde hüküm kurulmasına, yargılama giderleri ve vekalet ücretinin davalı taraftan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -117,6 +129,8 @@ Davalı banka vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gere�
 
 ## İstanbul BAM 43. HD 2025/912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155969000)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Davacı taraf, davalı ile aralarındaki sözleşmeye aykırı olarak rekabet yasağı sözleşmesinin ihlali iddiasından kaynaklı tazminat talep etmektedir. Davalı taraf süresi içerinde yetki itirazında bulunmuştur.
 
 …
@@ -129,6 +143,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 43. HD 2025/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118237800)
+
 Dava, haksız rekabet teşkil eden eylemlerin tespiti, önlenmesi ve bu eylemler sebebiyle uğranıldığı iddia olunan maddi ve manevi zararların tazmini istemi ile birlikte işçinin sır saklama ve rekabet yasağının ihlali nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -139,6 +155,8 @@ Davalı tarafın ticari sır niteliğinde herhangi bir bilgiyi kullanarak rekabe
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087884500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davacının maddi tazminat talebi yönünden yapılan değerlendirme sonucunda; sözleşmede yer alan ceza koşulunun zararla ilişkisini düzenleyen 6098 sayılı TBK'nın 180/2. maddesine göre, alacaklının uğradığı zarar, kararlaştırılan ceza tutarını aşıyorsa alacaklının, borçlunun kusuru bulunduğunu ispat etmedikçe aşan miktarı isteyemeyeceği, davalının gerçekleştirdiği kabul edilen haksız rekabetin esasen cezai şarta hükmedilmesinin de koşulu olduğu, rekabet yasağına aykırılık koşullarının haksız rekabet ile aynı mahiyette olduğundan ve davacı tarafça da, cezai şartın bir unsuru olan haksız rekabetin gerçekleşmesi durumunda cezai şartı aşan bir zararın varlığı ispat edilemediğine göre sadece cezai şart talep edebileceği kanaatine varılarak davacının maddi tazminat isteminin reddine, Hakimin takdir hakkını kullanarak 6098 sayılı TBK 182/son maddesini uygulamak suretiyle yapmış olduğu indirim miktarı vekalet ücretinin hesabında dikkate alınamayacağından reddolunan kısım üzerinden davalı lehine karşı vekalet ücretine hükmedilmemiştir.
 
@@ -155,6 +173,8 @@ Ayrıca iş akdi hangi sebeple sona ererse ersin işçi 2 yıl süreyle aynı i�
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı ve davalı vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/1200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050977800)
 
 …
 

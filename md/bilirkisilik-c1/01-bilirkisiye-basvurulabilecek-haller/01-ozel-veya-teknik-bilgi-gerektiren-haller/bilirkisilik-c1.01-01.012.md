@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2019/1833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499858600)
+
 Dava, eser sözleşmesinden kaynaklanan iş bedelinin tahsili için yürütülen icra takibine vakî itirazın iptâli davasıdır.
 
 …
@@ -35,6 +37,8 @@ Bu nedenlerle mahkemece yapılacak iş, HMK 266 ve devamı hükümlerine uygun s
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2019/1581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495517100)
 
 Dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir.
 
@@ -56,6 +60,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle taraflar yararı
 
 ## Yargıtay 15. HD 2019/993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484210300)
+
 Dava, eser sözleşmesinden kaynaklanmış olup, inşaatın %97,5 oranında bitirilmiş olması sebebiyle kesin kabulün yapılmasına engel olmadığının tesbiti ile kesin kabulün ifasına, ödenmeyen hakediş bedelinin tahsili ve teminat mektubuna yönelik muarazanın önlenmesi ve serbest bırakılması istemine ilişkindir.
 
 …
@@ -71,6 +77,8 @@ Eldeki davada, teminat mektubu ile ilgili davacı tarafa değeri üzerinden peş
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484857800)
 
 Davacı; müvekkili şirkete ait olan ... ve ... plakalı araçların davalıya “Filo Yönetimi Hizmet Sözleşmesi” ile kiraya verildiğini, araçların davalı şirketten geri teslim alınmasından sonra araçlarda hasarların meydana geldiğinin görüldüğünü, ... 1. Sulh Hukuk Mahkemesi'nin 2014/17 D.
 
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz 
 
 ## Yargıtay 15. HD 2019/626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479395400)
+
 Dava, eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup, mahkemece davanın Dairemizin bozma ilamına uyularak kısmen kabulüne dair verilen karar, davalı tarafından temyiz edilmiştir.
 
 …
@@ -108,6 +118,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itira
 
 ## Yargıtay 23. HD 2019/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490220600)
+
 Davacı vekili, ... İl Müdürlüğünün müvekkiline ihale ettiği işin malzeme montaj işçiliğinin yapılıp tamamlanması konusunda davalı ile 10.10.2008 tarihinde yüklenici taşeron sözleşmesi imzalandığını, müvekkilinin sözleşme kapsamında belirtilen edimini yerine getirmesine rağmen davalının sözleşme ile taahhüt ettiği edimini yerine getirmemesi nedeniyle ihalelerden men cezası aldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin uğradığı 15.000,00 TL müspet zararın davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin sözleşmeye uygun davrandığını ancak karşı tarafın sözleş mesel mükellefiyetlerini yerine getirmediğini için 04.09.2009 tarihli ihtarname ile sözleşmeyi haklı nedenle feshettiklerini savunarak davanın reddini istemiştir.
@@ -121,6 +133,8 @@ Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına 
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483657700)
 
 Davacı vekili, dava dışı... tarafından ... 1.
 
@@ -138,6 +152,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 1. HD 2018/15410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469416700)
+
 Davacı, mirasbırakan babası ......
 
 …
@@ -154,6 +170,8 @@ Bir kısım davalıların açıklanan nedenlerden ötürü yerinde görülen tem
 
 ## Yargıtay 17. HD 2018/12611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479057300)
+
 Davacı vekili, davacıya ait işyerinin "Ticari Risk Sigorta Poliçesi" ile davalı tarafından sigortalandığını, 23.10.2011'de meydana gelen depremde işyerinin hasar gördüğünü ve orta hasarlı yapı olarak tespit edildiğini, işyerinin güçlendirme bedelinin 177.790,18 TL. olarak saptandığını, davalıya yapılan başvuru üzerine DASK teminat limitleri ile poliçedeki deprem muafiyeti gözetilerek 535,00 TL. hasar bedeli hesap edilip ödendiğini, davalının gerçek zararı karşılamadığını, davacının en az 76.670,00 TL. talep hakkı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 70.000,00 TL. tazminatın deprem tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 06.03.2014 tarihli ıslah dilekçesiyle, taleplerini 112.715,00 TL'ye yükseltmiştir.
 
 Davalı vekili, poliçede bina bedeli için 151.000,00 TL. teminat verildiğini ve % 5 deprem muafiyeti bulunduğunu, açılan dosyada hesaplanan 565,00 TL. hasar bedelini davacıya ödediklerini, davacının işyerinde oluşan hasarın DASK teminatları kapsamında kaldığını ve bu limiti aşan hasardan davalının sorumlu tutulabileceğini belirterek davanın reddini savunmuştur.
@@ -167,6 +185,8 @@ Bu durumda mahkemece; davaya konu deprem tarihi olan 2011 yılı itibariyle, dav
 SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 24/12/2018 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2018/12276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476563200)
 
 Davacı vekili; müvekkili şirket tarafından Yangın Sigortası Poliçesi ile sigortalanan, ... Petrol Nakliye İnş. San.
 
@@ -184,6 +204,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2018/12144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521931500)
+
 Davacı vekili, müvekkili adına kayıtlı ve davalıya kasko sigortası ile sigortalı araçta 15/06/2006 tarihinde meydana gelen kazada toplam 16.115,30 TL hasar oluştuğunu, aracın kaza sonrası servise çekilmesi için de ayrıca 130,00 TL masraf edildiğini, davalı şirkete ödeme için yapılan müracaat üzerine davalı şirketin 08/09/2006 tarihli cevabında talebin kabul edilmediğini bildirdiğini, sigorta poliçesinde hangi hallerde ödeme yapılacağının tek tek yazıldığını belirterek kaza sonrası araçta meydana gelen 16.115,30 TL'nin olay tarihinden yasal faizi ile davalı taraftan alınarak davacıya ödenmesini talep etmiştir.
 
 Davalı vekili, sigortalı araçta meydana gelen hasarın iddia edilen yerde ve zamanda gerçekleşmesinin mümkün olmadığını, araçta meydana gelen hasarın kaza tarihinden önce meydana geldiğini, davacı tarafın (kazayla ilgili olarak) üzerine düşen mükellefiyeti yerine getirmediği belirtilerek davanın reddini savunmuştur.
@@ -200,6 +222,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz
 
 ## Yargıtay 17. HD 2018/10826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461796600)
+
 Davalı ... vekili, kazanın davacının sigortaladığı aracın neden olduğunu, bu nedenle tespit tutanağındaki kusur oranını kabul etmediklerini, açılan davanın reddini talep etmiştir.
 
 …
@@ -213,6 +237,8 @@ Somut olayda, davacının hasarının tespit edilmesi için 24/12/2010 tarihinde
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/10715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469506100)
 
 Davacı; davalının ...
 
@@ -228,6 +254,8 @@ Bozma nedenine göre, taraf vekillerinin sair temyiz itirazlarının şimdilik i
 
 ## Yargıtay 3. HD 2018/10395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470164000)
+
 Davacı; davalı idare nezdinde ... tesisat numarasında kayıtlı doğalgaz abonesi olduğunu, davalı şirket görevlisince 29.05.2014 tarihinde sayaç üzerinde okuma yapıldıktan birkaç gün sonra davacı işyerine gelen, davalı görevlilerinin “sayaçta oynama olduğunu ve sayaçta inceleme yapacaklarını" söyleyerek sayacı sökerek aldıklarını ve akabinde 776.453,67 TL bedelli kaçak gaz kullanım faturası düzenleyerek davacı şirkete gönderdiklerini, söktükleri sayacın yerine yeni sayaç taktıklarını, 17.06.2014 tarih ve 45703 kayıt numaralı dilekçeleri ile davalı idareden usulsüz olarak düzenlenen kaçak gaz kullanım faturasının iptalini talep ettiklerini ancak davalı idare görevlilerinin 18,06.2014 tarihinde gaz kesme işlemi için müvekkilinin işyerine geldiklerini, karşılıklı görüşme sonunda görevlilerin, son ödeme tarihi 25.06.2014 olan kaçak gaz kullanım fatura bedelinin 23.06.2014 tarihine kadar ödenmesi halinde gazı kesmeyeceklerini bildirdiklerini, üzerinde oynama olduğu iddia edilen sayacın söküldüğü anda üzerinde okuma yapılarak fatura düzenlendiğini, davalının müvekkilinin kusuru ile sayacın doğru tüketim kaydetmediğine ilişkin hiçbir belge ve kanıt sunmadığını, diğer taraftan sökülen
 sayacın yerine takılan yeni sayaç üzerinde yapılan okumalara bakılıp bir mukayese yapılmadan kaçak gaz faturası düzenlendiğini ileri sürerek gaz kesme işleminin tedbiren durdurulmasını, davacının kaçak gaz kullanımına ilişkin faturadan dolayı borçlu olmadığının tespiti ile söz konusu faturanın iptaline karar verilmesini talep ve dava etmiştir.Davalı; davacının ... nolu tesisat üzerinden doğalgaz kullanmak üzere 20.06.2011 tarihinde sözleşme yaparak doğalgaz kullanmaya başladığını, ... görevlilerinin 29.05.2014 tarihinde abonenin gaz kullanım mahallinde yaptıkları kontrolde, davacının tesisatında takılı olan ... numaralı sayacın kurşun mührüne müdahale ederek kaçak gaz kullanıldığı tespit edildiğinden bu konudaki mevzuat uygulanarak davacıya 776.453,67 TL tutarında kaçak doğalgaz faturası düzenlendiğini savunarak davanın reddini istemiştir.Mahkemece; 07.07.2015 tarihli bilirkişi kurulu raporu doğrultusunda davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -241,6 +269,8 @@ bilirkişi raporunda; Doğalgaz Piyasası Dağıtım ve Müşteri Hizmetleri Yö
 
 ## Yargıtay 3. HD 2018/10196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468909600)
+
 Davacı, dava dilekçesinde; 6686 nolu abone numarası ile elektrik enerjisi kullanmakta olduğunu, davalı şirketin, aleyhine kaçak elektrik kullandığı gerekçesiyle 991,54 TL ve 33.184,00 TL olmak üzere iki defa kaçak elektrik tahakkuku yaptığını, tahakkuk edilen borcun haksız ve hukuka aykırı olduğunu, dava konusu kaçak tahakkuk ile ortaya çıkan 39.641,00 TL meblağ ve bu meblağa işletilen faizler hususunda fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 9.000,00 TL borçlu olmadığının tespitini talep ve dava etmiştir. Davacı davasını ıslah ederek talebini 37.876, 59 TL’ye yükseltmiştir.
 
 …
@@ -251,6 +281,8 @@ HUMK'nun 275 ve devamı maddelerinde; "bilirkişilik" müessesesi düzenlenmiş 
 SONUÇ; Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/10045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461427700)
 
 Davacı vekili, davalıya ait otobüsün, davacıya ait fabrikada çalışan işçileri taşıyan servis minübüsüne çarpmasıyla oluşan kazada, davacının 2 işçisinin öldüğünü ve 22 işçisinin de yaralandığını, davacı fabrikasında çalışan diğer işçilerin ölüm ve yaralanma olayından etkilenip kazanın ertesi günü çalışamadığını, sonraki 1 hafta boyunca da verimli çalışma yapamadıklarını, davacının bu sebeplerle bir günlük kazancından mahrum kaldığını ve bir günlük masrafın zayi olduğunu, ölenlerin kendileri ve yakınları için de masraf yapmak durumunda kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 26.971,91 TL tazminatın kaza tarihinden işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -266,6 +298,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin an�
 
 ## Yargıtay 12. HD 2018/7912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449753700)
+
 Çekin keşide tarihinde tahrifat yapıldığı ve paraf imzasının da sahte olduğu yönündeki itirazların, çözümü özel ve teknik bilgiyi gerektirdiğinden HMK.'nun 266.maddesi uyarınca bilirkişi incelemesi yoluna gidilmelidir. Çek keşideci tarafından düzenlenmiş olduğundan, çek üzerindeki değişikliklerin de keşideci tarafından paraf edilmesi gerekir.
 
 İİK.'nun 170/3. maddesinde ise; inkar edilen imzanın borçluya ait olduğu anlaşıldığı takdirde itirazın reddedileceği hükme bağlanmıştır. Öte yandan, takibi başlatan ve icra dosyasına sunduğu çekteki imzaların borçluya ait olduğunu iddia eden alacaklı olup, bu iddiayı ispat külfeti de alacaklıya aittir (HGK.’nun, 26.04.2006 tarih ve 12-259/231 sayılı kararı). Bilirkişi raporunda yer alan belirsizliğin borçlu lehine yorumlanması zorunludur.
@@ -275,6 +309,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin an�
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2018/7017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467053400)
 
 Davacı vekili, davacının, "..." esas unsurlu tanınmış markaların sahibi olduğunu, anılan ibarenin, özgün bir ibare olup, ünlü bir tasarımcı tarafından tasarlandığını, davalı şirketin davacı markalarıyla iltibasa sebep olabilecek "..." ibareli marka tescil başvurusuna, iltibas ve tanınmışlık vakıasına dayanarak itiraz ettiklerini, yapılan itirazın nihai olarak ... tarafından reddedildiğini, kararın haksız ve hukuka aykırı olduğunu ileri sürerek, ... ...’nın 2014-M-16810 numaralı kararının iptalini, başvuruya konu markanın hükümsüzlüğü ile sicilden terkinini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2018/6068 E., 2022/6331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869151900)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; davacı hakkında verilen mahkumiyet kararından kaynaklanan memnu hakların iadesine karar verilmesiyle 1136 sayılı Kanunun 5/1-a maddesindeki engel halinin kalktığı, bununla birlikte, kesinleşmiş bir disiplin cezasıyla meslekten çıkarılmasına karar verilmesi nedeniyle aynı Kanunun 5/1-b maddesindeki engel halinin devam ettiği, ayrıca, 74. madde uyarınca da baro levhasından bir daha yazılmamak üzere silinmesine karar verildiğinin görüldüğü, bu durumda, davacının 1136 sayılı Kanunun 5/1-a maddesindeki engel halinin kalkması nedeniyle bu bendler kapsamında bir engel halden söz edilemeyeceği açık ise de, 5/1-b maddesi uyarınca ehliyetsizlik halinin devam ettiği anlaşıldığından tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -42,6 +44,8 @@ Yukarıda yer verilen açıklamalar ışığında, ilgili hakkında verilen memn
 
 ## Danıştay 8. D. 2022/6619 E., 2022/6161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926732800)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince verilen .. tarih ve E:...
 
 …
@@ -52,6 +56,8 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2022/6639 E., 2022/6159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919333000)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -61,6 +67,8 @@ Uyuşmazlıkta, davacı hakkında verilen "3 yıl süre ile işten çıkarma" ce
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2021/5268 E., 2022/5807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863551900)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:… , K:
 
@@ -83,6 +91,8 @@ Bu itibarla, temyiz yoluna başvurma hakkının tanınması ile meslekten çıka
 
 ## Danıştay 8. D. 2022/4758 E., 2022/4883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864969800)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; Av. … hakkında serbest meslek sahibi kişiler tarafından mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle dolandırıcılık suçundan … Ağır Ceza Mahkemesinin E…. sayı ile açılan ceza davası sonunda Mahkemece … tarih ve K…. sayılı karar ile, 5237 sayılı Türk Ceza Kanunu'nun 158/1-i ve 62. maddeleri gereğince neticeten 2 yıl 6 ay hapis ve adli para cezası ile cezalandırılmasına karar verildiği ve kararın …
@@ -97,6 +107,8 @@ Bu durumda, müdahilin tedbiren işten yasaklanmasına ilişkin karara karşı m
 
 ## Danıştay 8. D. 2022/4716 E., 2022/4882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864971800)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; davacı hakkında FETÖ/PDY silahlı terör örgütüne üye olmak suçundan yürütülen ceza kovuşturmasında, … Ağır Ceza Mahkemesi'nin … tarih ve E:…, K:… sayılı kararı ile ceza verilmesine yer olmadığına karar verildiği, kararın istinaf incelemesi sonucu ise … Bölge Adliye Mahkemesi ...
@@ -108,6 +120,8 @@ Uyuşmazlıkta, Türkiye Barolar Birliğinin dava konusu ısrar kararı üzerine
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2022/4688 E., 2022/4881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864831500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -121,11 +135,15 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2022/4619 E., 2022/4876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864832200)
+
 Uyuşmazlıkta, davacı avukatın meslekten çıkarma cezası ile cezalandırılmasına ve tedbiren işten yasaklanmasına dair Antalya Barosu Disiplin Kurulunca verilen karara karşı yapılan itirazın kabulü ile söz konusu kararın iki yıl süre ile işten çıkarma cezasına çevrilmek suretiyle düzeltilerek onanmasına ve davacının tedbiren işten yasaklanmasına ilişkin kararın kaldırılmasına yönelik Türkiye Barolar Birliği Disiplin Kurulu kararı ile bu kararın Adalet Bakanlığınca onaylanmasına ilişkin kararın davaya konu edildiği, 1136 sayılı Avukatlık Kanunu'nun "Disiplin cezaları" başlıklı 135. maddesinin 1. fıkrasının (4) numaralı bendinde, işten çıkarma cezasının, "avukatın veya avukatlık ortaklığının üç aydan az ve üç yıldan fazla olmamak üzere mesleki faaliyetlerin yasaklanması" olarak tanımlandığı, buna göre meslekten çıkarılma sonucunu doğuran disiplin cezası niteliğine sahip bulunmayan dava konusu işlem hakkında açılan davanın, 2577 sayılı Kanunun m.46/1-(c) kapsamında yer almadığı, öte yandan, avukatlık mesleği ticari faaliyet olarak da değerlendirilemeyeceğinden uyuşmazlığın 2577 sayılı Kanunun 46. maddesinin 1. fıkrasının (d) bendi kapsamında da bulunmadığı anlaşılmaktadır.
 
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2022/4696 E., 2022/4875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864831800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -139,6 +157,8 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2022/5474 E., 2022/4874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864970400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; … Ağır Ceza Mahkemesince davacı hakkında yürütülen ceza yargılaması neticesinde davacının silahlı terör örgütüne üye olma eyleminin sabit görüldüğü ve davacı hakkında ceza yargılaması ile birlikte disiplin kovuşturması yürütülmesine konu söz konusu eylemin, Avukatlık Kanunu bağlamında meslekten çıkarma cezasını gerektirdiği, davalı idarece davacının eylemi hakkında 1136 sayılı Kanun'un disiplin cezasına ilişkin hükümleri kapsamında değerlendirme yapılarak ve … Ağır Ceza Mahkemesinin … tarih ve K…. sayılı hükmün açıklanmasının geri bırakılması yolundaki kararı da dikkate alınmak suretiyle bir alt ceza ile cezalandırılmasına karar verildiği anlaşıldığından; davacının 1 yıl 11 ay süreyle işten çıkarma cezası ile cezalandırılmasına ilişkin dava konusu kararda hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -151,6 +171,8 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2022/4714 E., 2022/4873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864832000)
+
 Uyuşmazlıkta, davacı avukatın 10 ay süre ile işten çıkarma cezası ile cezalandırılmasına ilişkin İstanbul Barosu Disiplin Kurulu'nun kararına karşı yapılan itirazın reddine yönelik …
 
 …
@@ -161,6 +183,8 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2022/5404 E., 2022/4860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864972600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacı hakkında yapılan ceza yargılaması sonucunda ...
 
 …
@@ -170,6 +194,8 @@ Uyuşmazlıkta, davacı avukat hakkında verilen "1 yıl 6 ay süre ile işten �
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2020/6211 E., 2022/4700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850806400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacının kesinleşen FETÖ/PDY silahlı terör örgütüne üye olmak suçundan mahkum edildiği, disiplin kovuşturmasına konu eyleminin Avukatlık Kanununun 5/1(a) maddesinde sayılı suçlardan olduğu ve "5'inci maddenin (a) bendinde yazılı bir suçtan kesin olarak hüküm giyme halinde meslekten çıkarma cezası uygulanır." amir hükmü uyarınca tesis edilen dava konusu işlemde hukuka aykırılık görülmediği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -201,6 +227,8 @@ hakkındaki mahkümiyet kararının kaldırıldığı anlaşılmıştır. Bu iti
 
 ## Danıştay 8. D. 2022/4031 E., 2022/4428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845668400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacının disiplin soruşturmasına konu eylemi nedeniyle silahlı terör örgütüne üye olma suçundan cezalandırılması istemiyle ...
 
 …
@@ -210,6 +238,8 @@ Uyuşmazlıkta, "1 yıl 6 ay süre ile işten çıkarma" cezasının iptali iste
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2022/3579 E., 2022/4053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843241000)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -221,6 +251,8 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2022/4092 E., 2022/3914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835509800)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -230,6 +262,8 @@ Uyuşmazlıkta, "1 yıl 6 ay süre ile işten çıkarma" cezasının iptali iste
 Öte yandan, serbest meslek faaliyeti, sermayeden ziyade şahsi mesaiye, ilmi veya mesleki bilgiye veyahut ihtisasa dayanan ve ticari mahiyette olmayan işlerin işverene tabi olmaksızın şahsi sorumluluk altında kendi nam ve hesabına yapılması şeklinde tanımlanmakta olup, belirtilen tanımlamaya göre avukatlık mesleği ticari faaliyet olarak değerlendirilemeyeceğinden, bakılan davanın 2577 sayılı Kanunun 46. maddesinin 1. fıkrasının (d) bendi kapsamında da bulunmadığı anlaşılmaktadır.
 
 ## Danıştay 8. D. 2022/3367 E., 2022/3640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831730900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; ...
 

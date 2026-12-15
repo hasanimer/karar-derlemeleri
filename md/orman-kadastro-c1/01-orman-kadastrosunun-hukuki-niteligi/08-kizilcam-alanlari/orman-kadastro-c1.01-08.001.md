@@ -20,9 +20,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545001900)
+
 Dava konusu taşınmaz tapulu olduğundan, tapu sahiplerinin 10 yıl içinde orman kadastrosunu itiraz davası açması mümkündür. Bu konuda İksaş... A.Ş. tarafından açılan dava reddedilerek kesinleşmiştir. Bu kararı inceleyen Yargıtay 20. Hukuk Dairesinin kararında 1987 yılında geniş çevresi ile birlikte meşe ve kızılçam ağaçları ile kaplı olan taşınmazın 4885 sayılı yasa gereğince Devletleştirilmiş orman olduğunun kabulü gerekeceği gerekçesine de yer verilmiştir. 10 yıllık hak düşürücü süre dolduğundan dava açmayan tapu maliklerinin dava açma hakkı da kalmamıştır.
 
 ## Yargıtay 8. HD 2021/12315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730597900)
 
 Davacı ... İdaresi, taşınmazın Kemer Kadastro Mahkemesinin 17.07.2002 tarih ve 1994/1085 Esas, 2002/16 Karar sayılı ilamıyla tespit gibi "orman niteliğiyle" tesciline karar verilen 397 parsel sayılı taşınmaz içerisinde kaldığını ileri sürerek, orman niteliğiyle Hazine adına tesciline, davalıların müdahalesinin önlenmesine ve üzerindeki yapıların kaldırılmasına karar verilmesi istemiyle dava açmış; yargılama sırasında davacı ... İdaresi vekili, men'i müdahale ve kal talebi açısından davadan vazgeçtiklerini beyan etmiştir.
 
@@ -38,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı ... İdaresi vekilinin temyiz i
 
 ## Yargıtay 20. HD 2009/14730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895892400)
+
 Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda kurulan hüküm doğru değildir. Şöyle ki, davacı gerçek kişi sırasıyla ... ve ağaçlık olarak Hazine adına tesbit edilen 188 ada 1 ve 145ada 55 parsellere yönelik olarak zilyetliğe dayalı olarak kadastro tespitine itiraz davası açmış, mahkemece 24.07.2007 tarih 2006/349-499 sayılı karar ile özel mülkiyete konu olamayacak yerlerden olması nedeniyle çekişmeli 188 ada 1 parsele yönelik davanın reddi ile bu taşınmazın tesbit gibi tesciline, çekişmeli 145 ada 55 parsele yönelik olarak ise davanın kabulü yolunda hüküm kurulmuş, yukarıda tarih ve sayısı belirtilen bozma ilamı ile hüküm çekişmeli 145 ada 55 parsele yönelik olarak bozulmuştur.
 
 …
@@ -48,12 +54,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarının kabul
 
 ## Yargıtay 20. HD 2009/10230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895955300)
+
 Hükme esas alınan uzman orman bilirkişileri tarafından düzenlenen raporda bu dosyada davaya konu taşınmazın eski tarihli resmi belgelerde yeşil renkli makilik rumuzlu alanda kaldığı ve orman sayılmayan yerlerden olduğu açıklanmakta ise de orijinal memleket haritası üzerindeki taşınmazın konumu göz önüne alındığında memleket haritasında ibreli yapraklı ve maki rumuzlarının birlikte yer aldığı tamamen yeşile ... ormanlık alanların içinde bulunduğu, taşınmazın güney ve doğu hariç diğer yönlerden tahdit içindeki ormanlık alanlar ile çevrili olduğu, halen üzerinde 5 adet 80-100 yaşında kızılçam ağacının bulunduğu, memleket haritasında açık renkli alanda dahi ibreli ağaç rumuzunun yer aldığı anlaşılmakla çekişmeli taşınmazın orman sayılan yerlerden olduğunun kabul edilmesi gerektiği, doğal eğimin düşürülmesinin çekişmeli taşınmazın orman vasfını ortadan kaldırmayacağı, bitişikte aynı mahkemenin 2005/304E (Dairenin 2009/8295 E.) sayılı dosyasında başka bir gerçek kişi tarafından aynı nitelikte açılan davada taşınmazın eğiminin % 15 olduğunun ve üzerinde ... ve meşe ağaçlarının bulunduğunun belirtildiği, bu durumda çekişmeli taşınmazların tamamının tümüyle kuzeydeki 0.5 -10 metre rumuzlu
 ormanlık alanın devamı niteliğinde bulunduğu, orman sayılan yerlerden olduklarının kabulü gerektiği, ayrıca davacının 6831 Sayılı Yasanın 11/1 maddesinde anılan ve orman kadastrosuna itiraz davası açmanın koşulu olan "hak sahipliği"ni de kanıtlayamadığı anlaşıldığından çekişmeli taşınmazın orman sayılan yerlerden olması nedeni ile davanın tamamen reddine , dava dosyasının kadastro tesput tutanak aslı ile birleştirilmek ve tescil işlemi yapılmak üzere tapu sicil müdürlüğüne gönderilmesine karar verilmesi gerekirken aksine düşünceler ile davanın kısmen kabulü yolunda kurulan hüküm doğru değildir.
 
 SONUÇ: Yukarıda açıklanan nedenler ile davalı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/7413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900805500)
 
 Davacı adına tapuda kayıtlı olan 8579 m2 yüzölçümlü ... Köyü 1762 sayılı parselin yörede yapılan orman kadastrosu sırasında orman niteliğinde olması nedeniyle özel orman sınırları içine alınmışsa da, taşınmazların tarla niteliğinde olduğunu, orman niteliğini taşımadığını, özel orman kadastrosunun iptali ile 1762 nolu parsellerin orman sınırları dışına çıkarılmasını istemiştir. Mahkemece davanın kabulü ile çekişmeli 1762 nolu parselin orman niteliği taşımadığından ...
 

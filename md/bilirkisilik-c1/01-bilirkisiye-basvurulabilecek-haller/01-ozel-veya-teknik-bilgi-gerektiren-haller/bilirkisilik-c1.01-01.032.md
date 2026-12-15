@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2024/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038437300)
+
 Diğer taraftan, bilirkişinin ödemelerin mahsubunu TBK 100. madde göz önünde bulundurularak mahsup etmesi neticesinde bulduğu sonucun kabulünde bir isabetsizlik görülmemiştir. Dava dışı kredi kullanan şirket ile davacı banka arasında imzalanan kredi sözleşmesinde davalılar müteselsil kefil olarak yer almışlardır. Kredi tarihi olan 17.07.2018 tarihinde yürürlükte bulunan TBK'nın 583.maddesinde, kefalet sözleşmesinin yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçeri olmayacağı, kefilin sorumlu olduğu azami miktarın, kefalet tarihinin ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısı ile belirtmesinin şart olduğu düzenlenmiştir. Somut olayda, davalı kefilen kefil olduğu azami miktarı, kefalet tarihini, müteselsil kefil olduğu hususunu kendi el yazısını yazarak belirtmiş olduğu ve sözleşmedeki şekil şartının yerinde olduğu sonucuna ulaşılmıştır.
 Genel kredi sözleşmesinin 6.2 maddesinde yetkili madde ve uygulanacak hukuk başlığı ile sözleşmeden doğacak her türlü anlaşmazlıklarda anlaşmazlıkları çözümlemeye, İstanbul merkez mahkeme ve icra müdürlüklerinin yetkili olacağı düzenlenmiştir. Sözleşmedeki düzenleme kapsamında, davalı kefilin icra dairesinin yetkisine ve mahkemenin yetkisine itirazının yerinde olmadığı anlaşılmıştır . Davalı kefillere takip öncesinde gönderilen kat ihtarnamesinin tebliğ edilememesi üzerine, bilirkişi raporunda işlemiş faizden kefillerin sorumlu olmayacaklarına dair tespiti ve buna uygun mahkeme kabulü isabetli olmuştur. Uyuşmazlık konusu olan genel kredi sözleşmesidir. Bu kapsamda, HMK 266. maddesi gereğince bankacı bilirkişiden rapor alınmasında herhangi bir usulsuzluk mevcut değildir. HMK 266.madde de bilirkişiye başvurulması gereken haller başlığı ile 1.fıkrada, ancak genel bilgi veya tecrübeyle ya da hakimlik mesleğinin hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağı belirtilmiştir.
 
@@ -31,6 +33,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyar�
 
 ## İstanbul BAM 13. HD 2024/835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036091500)
+
 BİLİRKİŞİLİK YÖNETMELİĞİ- Madde 5 (2) Bilirkişi, raporunda çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar dışında açıklama yapamaz; hukuki nitelendirme ve değerlendirmelerde bulunamaz.
 (3) Genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz.Ayrıca yerel mahkemede alınan ilk raporda; ... kararları ile bağdaşmayan anlaşma hükümlerinin yerel mahkemece geçersiz olduğunun kabulü halinde; -Müvekkil şirketin ücretsiz olarak taşımış olduğu öğretmenlerin taşıma ücretlerinin ödenmesini davalıdan isteyebileceği, -Davalıya ödemiş oldukları komisyon bedellerinin geri ödemesinin talep edilebileceği, - Müvekkil şirketin davalıya yapmış olduğu indirim tutarının geri ödemesinin istenebileceğinin belirtildiğini, Bu sebeple mahkemece öncelikle yapılması gereken ek protokol ve sözleşme maddelerinin hangilerinin kanun ve yönetmeliklere aykırı olduğunun tespit edilmesi, akabinde davalının sebepsiz zenginleştiği miktarın belirlenmesi ve haklı davanın kabulüne karar verilmesi iken aksi kanaatle hiç bir inceleme yapılmadan, yalnızca basiretli tacir gibi davranma yükümlülüğü ve aksinin hakkın kötüye kullanımı olacağından bahisle davanın tümden reddinin usul ve yasaya aykırı olduğunu ve bozulması gerektiğini, …
 
@@ -39,6 +43,8 @@ BİLİRKİŞİLİK YÖNETMELİĞİ- Madde 5 (2) Bilirkişi, raporunda çözümü
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının İstanbul Anadolu 12. Asliye Ticaret Mahkemesi' nin 27/07/2021 tarih ve 2019/247 Esas - 2021/443 Karar sayılı " İstinaf Başvurusunun Reddine " ilişkin Ek Kararına yönelik istinaf başvurusunun KABULÜ ile; İstanbul Anadolu 12. Asliye Ticaret Mahkemesi' nin 27/07/2021 tarih ve 2019/247 Esas - 2021/443 Karar sayılı " İstinaf Başvurusunun Reddine " ilişkin Ek Kararının 6100 Sayılı HMK' nın 346/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048783500)
 
 Dava; ''nakliyat abonman poliçesi'' ne dayalı düzenlenen "nakliyat emtia sigorta poliçesi" kapsamında ödenen hasar bedelinin, davalı taşıyıcılardan rücuen tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -59,6 +65,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 43. HD 2024/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048810300)
+
 Kişiye KDV dahil olmak üzere 2 ayrı ödeme şeklinde 97.993,38 Euro olarak yapıldığı anlaşılmıştır. TTK 1472. Maddesi uyarınca sigortacının sigortalısının haklarına halefiyet hakkının gerçekleşebilmesi için sigortacının hukuken geçerli bir sigorta poliçesi teminatı kapsamında sigortacısına tazminat ödemiş olması ve sigortalının zarar sorumlusuna karşı dava hakkına sahip olması gerekir. Sigortacı; ancak sigortalısının meydana gelen zarardan dolayı üçüncü kişilere karşı dava hakkı varsa bu hakka ödediği bedel oranında halef olacaktır. Eldeki uyuşmazlıkta davacının TTK 1472 maddesi kapsamında halefiyet kuralı gereği rücu imkanı bulunmaktadır. Davacının iddiası sigortalı makinenin hasarlanmasına, sigortalı ile davalının yaptığı bakım servis sözleşme hükümlerine göre hizmetin eksik yapıldığı, kusurlu hizmet verildiği gerekçesiyle sigortalısının uğradığı ve tazmin ettiği zararın halefiyet kuralı gereği tahsili istemidir. Türk Medeni Kanunu’nun 6. Maddesi; “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür” hükmünü içermektedir.
 Yine HMK’nın 190/1. maddesine göre ise, ispat yükü, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Öte yandan ispat yüküyle ilgili kanunda açık bir hüküm bulunması halinde öncelikle ona bakılmalıdır. Eldeki uyuşmazlıkta sigortalı makinede meydana gelen hasarın davalının sözleşmeye aykırı davranışı veya kusuru ile meydana geldiğini ispat yükü davacı taraftadır.Dosyaya elektrik yüksek mühendisi profesör doktor ve ve makine yüksek mühendisi doktor bilirkişi heyetinden alınan kök ve ek raporlarda yangının çıkış sebebi ayrıntılı, denetime elverişli şekilde mahkeme dosyasına sunulmuştur. Davacı tarafın istinaf sebebi olarak ileri sürdüğü tüm hususlar bilirkişi kök raporuna itiraz dilekçesiyle ileri sürülmüş ve ek raporda tek tek karşılanmıştır. Dosyaya sunulan raporda tüm dosya içeriğinin göz önüne aldığı, davacı tarafça sunulan özel mütalanın da dikkate alındığı görülmektedir.
 
@@ -70,6 +78,8 @@ Ek raporda yangının çıkış sebebi olarak "Zira bilim ve teknikten uzak bu g
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024704300)
 
 Yerel mahkeme kararında belirtildiği şekilde, vekaletname metninde onay mekanizmasına ilişkin ibare olmamasının taraflar arasındaki hukuki ilişkinin temelini oluşturan sözleşme maddelerinin yok sayılması gerektiği anlamına gelmediğini, nitekim TBK'nın Vekalet İlişkileri başlıklı 502.1 maddesi; ''Vekâlet sözleşmesi, vekilin vekâlet verenin bir işini görmeyi veya işlemini yapmayı üstlendiği sözleşmedir.'' şeklinde olup, söz konusu hükmün vekilin vekil tayin edildiği konu özelinde vekalet verenin işini görmeyi üstlendiği ve bu hükmün doğal sonucu olarak vekalet veren müvekkilinin tabi olduğu sözleşme hükümlerine vekilin de tabi olduğu iddialarını kanıtlar nitelikte olduğunu, Mahkemece transferin geçerli olup olmadığının kontrolü amacıyla imza incelemesi yaptırılması gerekirken bu hususa ilişkin olarak dosyayı bilirkişiye göndermemesinin dahi dosya üzerinde eksik inceleme yapıldığının en açık göstergesi olduğunu, HMK'nın 266.maddesinin;"Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir." şeklinde olduğunu, Yargıtay içtihatlarında da çözümü teknik
 bilgiyi gerektiren konularda bilirkişi incelemesi yaptırılmaksızın kurulan hükmün bozulması gerektiğinin ifade edildiğini;
@@ -83,6 +93,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## İstanbul BAM 13. HD 2024/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022226800)
+
 Bilirkişi heyetinin aracı laboratuvar ortamında incelemeden, aracın elektrik - elektronik sistemlerini değerlendirmeden ve römork takılı olduğu ve olmadığı halde tetkik etmeden, sadece römorksuz olarak, adliye otoparkında haricen ve yüzeysel olarak yaptığı bir gözlemle rapor düzenlediğini, ekte bir kısmını ibraz ettikleri Yargıtay kararları gereğince böyle bir incelemenin bizzat araç üzerinde ve iddia olunan arızaya ilişkin hususların da değerlendirmeye alınarak römork takılı vaziyette bilgisayara bağlanarak ve elektrik - elektronik sistemleri değerlendirilerek yapılması gerektiğini, bu talepleri dikkate alınmaksızın salt dosya içindeki verilerle alınan raporların bu yönüyle maddi vakıayı HMK 266 vd ile bilirkişilik kanununa uygun, taraf ve Yargıtay denetimine elverişli ve duraksamaya yer bırakmayacak derecede değerlendirmediğini, Yerel mahkeme kararı hatalı olup araç ve araca takılı römorkun laboratuvar ortamında incelenerek bir rapor alınmak üzere düzeltilmesi gerektiğini, imalat hatası kabul edilse dahi araca imalattan sonra yapılan eklemeyle birlikte ortaya çıkan ve basit onarımla giderilebilecek arızalar nedeniyle misliyle değişim yoluna gidilemeyeceğini;
 
 Yerel mahkemenin kararın gerekçesini; "herhangi bir şarta ve sınırlamaya tabi olmaksızın ve ayıbın küçük, büyük veya orantılı olmasından bağımsız olarak satıcının tercih edilen seçimlik hakkı yerine getirmek zorunda olduğu " kabulüne dayandırdığını, davacının şikayetinin aracı satın aldıktan sonra ve üretici standartları dışında monte ettirdiği römork tertibatı ile birlikte ortaya çıktığını, bilirkişi heyetinin raporunda, araca davacının monte ettirdiği römork tertibatının araçtan sökülmesi yoluyla arızanın giderilebileceği yönünde görüş bildirdiğini, davacı tarafından montajı yapılan ilave donanımın sökülmesiyle, bir başka deyişle araç orijinaline çevrildiğinde şikayet olunan arıza giderilebilecekken aracın misliyle değişimine karar verilmesinin menfaatler dengesine aykırı ve orantısız olduğunu, diğer taraftan yine bilirkişi raporunda, donanımın sökülmesine yönelik onarımın basit bir işlem olduğu belirtilmiş iken, Yerel mahkemenin ifadesiyle "ayıbın küçük, büyük veya orantılı olup olmaması sonucu değiştirmeyeceği" kabulü hatalıdır.
@@ -94,6 +106,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvuruları
 
 ## İstanbul BAM 13. HD 2024/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015941400)
+
 TTK 1473’te, sigortacının “sigorta sözleşmesinde öngörülen miktar kadar sorumlu olacağı” belirtildiğini, bu kanun maddesinden hareketle, sigortacının, sigortalının kusurunu ve esasen sigortalının kendi verdiği zararı aşan ve diğer haksız fiil sorumlularının uhdesinde olması gereken bir tazminat tutarını sigortacının yüklenmesi gerektiği gibi bir sonuç çıkartılamayacağını; aksinin kabulünün kanuna ve gerekçeye aykırılık teşkil etmenin yanı sıra, kanunda veya poliçe genel şartlarında hiçbir şekilde sigortacıya yüklenmemiş yeni bir sorumluluk kaleminin ortaya çıkmasına sebebiyet vereceğini; teminata dahil edilmediğini ve primlendirilmemiş bir riziko sebebiyle sigortacının ödeme yapmaya mecbur bırakılmasının gerek sigorta hukuku temel prensipleri gerekse hakkaniyet ilkesi açısından kabul edilemeyeceğini,Dava konusu uyuşmazlığın, sorumluluk sigortalarının özel bir alanına dair olup özel ve teknik bilgi gerektirdiğini; hükme esas alınan birlikişi raporunu hazırlayan heyetin, dava konusu uyuşmazlığın gerektirdiği uzmanlık ve yetkinliğe sahip olmadığını, dava konusu uyuşmazlığın, Üçüncü Şahıs Mali Mesuliyet sigorta poliçesine dayanmakta olduğunu; uyuşmazlığın çözümü özel ve teknik sigorta
 hukuku bilgisi gerektirdiğini; söz konusu poliçe türünün, genel şartlar vasıtasıyla düzenlenmekte ve gerektiğinde tebliğler vasıtasıyla tadil edilmekte olduğunu; her ne kadar kaynağını ve çerçevesini TTK’dan alsa da, anlaşılması ve yorumlanmasının uzmanlık gerektirdiğini, Davacı lehine avans faizine hükmedilmesinin haksız ve hukuka aykırı olduğunu, davacının, avans faizi isteminin yasaya aykırı olduğunu; davaya konu uyuşmazlığın “haksız fiil”den kaynaklandığını; haksız fiilden kaynaklanan taleplerde uygulanacak faizin, yasal faiz olduğunu; bu nedenle, talep edilen avans faizi talebinin haksız ve hukuki mesnetten yoksun olduğunu, yine, davacı tarafın mahkeme kararları gereği yapmak zorunda kaldığı ödemeler incelendiğinde, tazminat bedellerinin yasal faiz işletilmek suretiyle hüküm altına alındığının anlaşıldığını; dolayısıyla, davacı tarafın avans faizi talebinin bu yönüyle de haksız ve mesnetsiz olduğunu, Dava konusu ve tarafları aynı olan İstanbul 12.Asliye Ticaret Mahkemesi 2016/1255 E.
 
@@ -102,6 +116,8 @@ hukuku bilgisi gerektirdiğini; söz konusu poliçe türünün, genel şartlar v
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2024/463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999813400)
 
 Davalı ... Sigorta vekili cevap dilekçesi ile davanın reddini savunmuştur.
 
@@ -114,6 +130,8 @@ Davalı ... Sigorta vekili cevap dilekçesi ile davanın reddini savunmuştur.
 Buna göre yukarıda anılan TBK 74 maddesi ile HMK 266. Maddeleri ve Yargıtay 17. Hukuk Dairesinin anılan kararları bir arada değerlendirildiğinde kusur oranlarının belirlenmesi konusunda mutlak rapor alınması zorunlu olmadığı gibi bu alınan raporların da herhangi bir şekilde bağlayıcılığı bulunmamaktadır, dosya arasındaki bilgilerden kazanın ne şekilde gerçekleştiği belirlenebiliyor ise kusur oranın hakim tarafından belirlenmesi gerekmektedir.
 
 ## İstanbul BAM 44. HD 2024/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008835300)
 
 Bilirkişi raporunda endüstriyel tasarım belgesine konu firmaların tasarımlarının yenilik ve ayırt edici niteliklere sahip olmadığı, “...” sabunundan yola çıkılan bir tasarım olması nedeniyle, başvuru tarihinde yenilik ve ayırt edicilik şartını karşılamadığı anlaşılmıştır. Bilirkişi raporu incelendiğinde Ek raporun 15.sayfasında görsellerin 1.4.2015, 2.12.2015 tarihlerinde dava dışı firmaların internet sitesinde yayınlanmış olması nedeniyle tüm tasarımların yenilik ve ayırt edicilik niteliklerini ortadan kaldırdığı bildirilmiştir. Türk Patent ve Marka Kurumundan celp edilen tasarım tescil belgesi, taraflarca sunulan tasarım belgeleri ile ... “...” Marka Tescil Belgesi, ... “... ” ibareli Marka Tescil Belgesi, ...com alışveriş sitesinde ürünün 1 Nisan 2015 tarihinde satışa konulduğunu gösterir belge, ürünün satışını gösterir 12.07.2016 tarihli fatura ,... A.Ş. Tarafından düzenlenen 12.07.2016 tarih ... sayılı, 14.07.2016 tarih ... sayılı, 22.07.2016 tarih ... sayılı, 01.12.2016 tarih ... sayılı faturalar ile 08.03.2016 tarih ve ... tarihli proforma fatura, .... Tic. A.Ş. İle ...
 A.Ş. ait ticaret sicil gazetesi, HMK 266. maddesi kapsamında bilimsel yöntemlerle hazırlanmış, denetim ve hukum kurmaya elverişli bilirkişi raporları ile hükmü dayanak alınan ek rapor içeriği dikkate alındığında; 2017/03920 nolu tasarımın başvuru tarihinde yeni ve ayırt edici nitelikte olmadığı anlaşıldığından bu tasarımın hükümsüzlüğü istemine ilişkin olarak olarak açılan asıl ve birleşen davaların KABÜLÜNE, ... tescil nolu tasarımın hükümsüzlüğü istemiyle açılan davada yargılama sırasında dava konusu tasarım iptal edildiğinden dava konusuz kalmakla bu tasarımın hükümsüzlüğü yönünden esasla ilgili bir karar verilmesine yer olmadığına, ... tescil nolu tasarımın hükümsüzlük şartları oluştuğundan ve tasarım hükümsüz kılındığında bu hak esasen hiç doğmamış gibi sonuç doğuracağından bu tescil belgesinden kaynaklı haklara dayalı olarak açılan tazminat davasının REDDİNE" karar verilmiştir.Davalı/Birleşen 2018/546 E. Sayılı dosya Davacısı ... Tic.
@@ -144,6 +162,8 @@ Bu durumda mahkemece Adli Tıp Kurumu Trafik İhtisas Dairesinden gerekirse İT�
 Davalı vekilinin istinaf başvurusunun kabulü ile .............. K. sayılı kararının HMK'nın 353/1-a,6 maddeleri gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010753200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; " ...
 

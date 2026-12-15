@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/1886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973510200)
+
 6102 sayılı Türk Ticaret Kanunu m.7/f.4-a’da, “Kapsam dahilindeki şirket ve kooperatiflerin ticaret sicilindeki kayıtlı son adreslerine ve sicil kayıtlarına göre şirkete veya kooperatifi temsil ve ilzama yetkilendirilmiş kişilere bir ihtar yollanır. Yapılacak ihtar, ilan edilmek üzere Türkiye Ticaret Sicili Gazetesi Müdürlüğüne aynı gün gönderilir.
 İlan, ihtarın ulaşmadığı durumlarda, ilan tarihinin otuzuncu günün akşamı itibarıyla, 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümleri yerine yapılmış tebligat yerine geçer.” denilmek suretiyle, ilgiliye ihtarın ulaşmadığı durumlarda, Türkiye Ticaret Sicili Gazetesindeki ilanının, ilan tarihinin otuzuncu günü itibariyle, 7201 sayılı Tebligat Kanununa uygun bir bildirim olduğu hususunun vurgulandığını; buna göre de, mezkur hüküm gereğince, davacının kendisine, müvekkili Müdürlük tarafından yapılan bildirimlern (ihtarın), dava konusu şirkete ulaşmamış dahi olsa, Türkiye Ticaret Sicili Gazetesindeki ilanının Tebligat Kanuna uygun bir bildirim olduğunun kabul edilmesi gerektiği ve re’sen terkin sürecinde bir eksiklik bulunmadığının tespiti gerektiğini, buna göre de, ilanın bulunması karşısında, müvekkilinin eksik bir işleminden bahsin dahi mümkün olmadığını, Aşağıda yer alan Yargıtay kararının da yukarıda açıklanan hususu ve müvekkili Müdürlük aleyhine yargılama giderleri ve vekâlet ücretine hükmedilemeyeceğini doğrulamakta olduğunu, "...dosya içinde yer alan ticaret sicil evrakında davalı müdürlüğün ihyası istenen şirketin sicil kayıtlarındaki adresine tebligat çıkarıldığı,
 tebligatın “Bu sokak yok” şerhi ile bila döndüğü, 07/10/2013 tarihli Ticaret Sicil Gazetesinde ilan yapıldığı ve 28/01/2014 tarihinde şirketin terkin edildiği anlaşılmaktadır. İhyası istenen şirkete gönderilen tebligat yapılamamış ise de 6102 sayılı TTK'nın geçici 7/4. maddesindeki usul dairesinde ilan tarihine göre tebliğ tarihi belirleneceğinden, dava konusu terkin işleminde usulsüzlük bulunmamakta olup, aksi gerekçe ile yazılı şekilde karar verilmesi doğru olmamış, kararın bozulması gerekmiştir." (Yargıtay 11. Hukuk Dairesinin 01.07.2020 tarihli, E. 2020/1551 K.
@@ -62,6 +64,8 @@ Davaya konu şirket hakkında verilen ihya kararları sınırlı olarak ek tasfi
 
 ## İstanbul BAM 13. HD 2023/1747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960938600)
+
 Sanayi ve Ticaret Anonim Şirketi'nin, davacıların ihya talebine konu ettikleri dosyada yargılama devam ederken, ticaret sicilden terkin edildiğini, tasfiye memuru olarak müvekkilleri ...'in atandığını; şirketin, usul ve yasaya uygun olarak, Ticaret Sicil Gazetesinde tescil ve ilanların yerine getirilmesi suretiyle terkin işlemi gerçekleştirildiğini;
 Tasfiyeye ilişkin ilgili belgelerin dilekçeleri ekinde yer aldığını, (Ek-1) bu halde, davacıların ihya talebine konu ettikleri davada, söz konusu şirketin dava ve taraf ehliyetine sahip olmadığının da açık olduğunu; hal böyle iken, davacıların yasal bir dayanağı olmayan ihya taleplerinin reddi gerektiğini, HMK’nın 115. maddesi uyarınca mahkemenin yargılamanın her aşamasında tarafların dava veya taraf ehliyetine sahip olup olmadıklarının gözetmesi gerektiğini ve buna göre hüküm kurması gerektiğini; bilindiği üzere, HMK’nın 114. maddesinde tarafların taraf ve dava ehliyetine sahip olmalarının dava şartı olarak sayıldığını; davacı tarafın dava dilekçesinde ilgili İş Mahkemesi davasıyla ilgili bilgi vermediğini; ilgili iş dava dosyasında yargılamanın devam ettiğinin belirtildiğini; şirketin dava devam ederken tüzel kişiliğinin son bulması halinde, şirketin taraf ehliyeti ortadan kalkacağı için davaya devam edilmesine imkan olmadığını; bu hususun kamu düzeni ile ilgili olup hakimin bu hususu re’sen göz önünde bulundurmasının zorunlu olduğunu; Yerel Mahkeme tarafından tasfiye olunan ...
 Sanayi ve Ticaret Anonim Şirketi adına hüküm kurulacak ise hatalı olacağını ve istinaf yargılaması neticesinde bozmayı gerektireceğini, Nitekim, Yargıtay 12. Hukuk Dairesi’nin 2016/26527 E.
@@ -78,6 +82,8 @@ Maddede özel dava şartı olan hukuki menfaat ile birlikte okunduğunda dava ş
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı tasfiye memurunun istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/1407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942668500)
 
 Davalı ... cevap vermemiştir.
 
@@ -112,6 +118,8 @@ Maddesinde sayılmayıp 30/12/2012 gün ve 28513 sayılı ... gazetede yayınlan
 
 ## İstanbul BAM 45. HD 2023/1299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947018700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacı tarafından davalı aleyhine açılan İstanbul Anadolu 3. ATM'nin 2006/219 esas sayılı dosyasında görülmekte olan davada davacının dava dışı S.S İstanbul Kimya Sanayicileri Toplu İş Yeri Yapı Kooperatifi aleyhine dava açtığı, dava devam ederken kooperatifin tasfiye olduğu, mahkemece davacıya kooperatifin ihyası için süre verdiği, davacı tarafından İstanbul 2.
 
 …
@@ -129,6 +137,8 @@ Bilirkişi heyeti tarafından düzenlenen 29/03/2019 tarihli ek raporunda özetl
 binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir.Yargıtay 11. Hukuk Dairesi'nin 27.12.2021 tarih ve 2021/9035 E. 2021/7367 K. sayılı ilamında da ''... Bölge Adliye Mahkemesi'nce verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nin 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nin 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına'' dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## İstanbul BAM 13. HD 2023/1108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914068900)
 
 Türk Ticaret Kanunu'nun geçici 7. maddesinde belirtilen şartların gerçekleşmesi halinde ticaret sicil müdürlüğü tarafından şirket veya kooperatifin sicil kaydı re'sen terkin edilmekle birlikte bu işlemden önce TTK'nın geçici 7/4-a maddesi uyarınca, kapsam dâhilindeki şirket ve kooperatiflerin ticaret sicilindeki kayıtlı son adreslerine, sicil kayıtlarına göre şirket veya kooperatifi temsil ve ilzama yetkilendirilmiş kişilere ve ilan edilmek üzere aynı gün Türkiye Ticaret Sicili Gazetesi Müdürlüğü'ne ihtar gönderilmesi gerekmektedir. Somut uyuşmazlıkta şirketin, 6102 sayılı TTK'nın geçici 7. maddesi kapsamında kaldığından bahisle davalı sicil müdürlüğünce 14.08.2015 tarihinde sicilden terkin edildiği ancak şirket ve temsilcilerine tebligat yapılmadığı anlaşılmıştır. Ayrıca TTK'nın geçici 7. maddesinde, belirtilen sınırlı hallere mühhasıran özel bir tasfiye yöntemi getirilmiş olup bu haller dışındaki durumlarda geçici 7. maddeye göre değil, TTK veya ilgili kanunlardaki tasfiye usulünü uygun tasfiye yapılması gerekir. Kanunun istisnai tasfiye usulüne (geçici 7. maddeye göre) tabi olacağını belirtmediği bir hal ikincil bir düzenleme ile de olsa geçici 7. madde kapsamına alınamaz.
 Davalı ... Sicil Müdürlüğünce ihyası istenen şirketin oda kaydının silinmesi nedeniyle re'sen terkin edilmesi kanunda sınırlı olarak sayılan hallerden olmadığından, yapılan terkin işleminin gerek şekil ve gerekse esas açısından hukuka uygun olmadığı ve geçici 7. madde kapsamında kabul edilemeyeceği, bu nedenle maddede düzenlenen 5 yıllık hak düşürücü sürenin somut dava yönünden uygulanmamasında bir isabetsizlik olmadığı gibi, Mahkemece davalı müdürlük tarafından usul ve yasaya aykırı işlem yapılmış olduğu kabul edilmiş ve şirketin sicil dosyası içeriğinden de yapılan işlemlerin usulsüz olduğu anlaşılmış olduğundan davanın açılmasına sebebiyet veren davalı müdürlük aleyhine yargılama gideri ve vekalet ücretine hükmedilmesinde bir isabetsizlik yoktur.
@@ -148,6 +158,8 @@ Her ne kadar Dairemizce, TTK'nın geçici 7. maddesi uyarınca ihyasına karar v
 
 ## İstanbul BAM 43. HD 2023/1080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972919300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda; "...6102 sayılı TTK'nın geçici 7. maddesinde; ilgili kanunlardaki tasfiye usulüne uyulmaksızın Anonim ve Limited Şirketler ile kooperatiflerin tasfiyeleri ve ticaret sicilinden kayıtlarının silinmesi hususu düzenlenmiş olup, yapılan bu düzenlemeye göre "adresin tespit edilememesi" tek başına ticaret sicil kaydının terkini sebebi olmayacağı, ticaret sicil müdürlüğü tarafından yapılan terkinin usulsüz olduğu, bu nedenle şirketin ihyası talebinin kabulü gerektiği kanaatine varılarak şirketin ihyasına, ek tasfiye sayılmayacağından tasfiye memuru atanmasına yer olmadığına, davacı tarafça açılan icra dosyası ile bağlı kalınması gerekmediğine, usulsüz terkin yapan ticaret sicil müdürlüğünün yargılama gideri ve masraflardan sorumlu olacağına kanaat getirilerek davanın kabulüne" dair karar verilmiştir.
 
 …
@@ -163,6 +175,8 @@ TTK'nın geçici 7/2. maddesine göre, davacı veya davalı sıfatıyla devam ed
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905694000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... Ltd. Şti ve SGK Başkanlığı’na husumet yönelterek İzmir 1.
 

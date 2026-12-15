@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938178600)
+
 Zira, bu tür tasarruflar payları oranında ortakları etkiler. Başka bir anlatımla, ortaklığın doğrudan doğruya zarar görmesi, ortakların dolaylı zararıdır. Ancak, ortak TTK’nın 309. ve 340.maddeleri uyarınca dolaylı zarar dolayısıyla açtığı davada hükmedilecek tazminatı kendisi adına değil, ortaklığa verilmesi yönünde talepte bulunabilir. İkinci durum ise doğrudan zarar halidir. Bu halde yöneticilerin veya denetçilerin eylemleri sonucunda ortakların ortaklığın zararından müstakil olarak gördükleri zararlar söz konusudur. Anılan zarar türünde ortaklığın zarar görüp görmemesinin bir önemi bulunmamaktadır. Esasen, bu zararın üçüncü kişinin gördüğü zarardan tek farkı, ortak olmanın sonucu olmasıdır. TTK'nın 336/5 maddesinde anlamını bulan bu dava türünde ise ortaklar talep ettiği tazminatın kendisi adına hükmedilmesini isteyebilirler. Öte yandan, kural olarak, yönetim kurulu kararları doğrudan dava edilemezler. İtiraz üzerine genel kurulda alınacak kararın, 1163 sayılı Kooperatifler Kanunu'nun 53. maddesi uyarınca dava edilmesi mümkündür.
 Fakat yönetim kurulu kararlarının doğrudan ortağın kişisel haklarını etkilemesi, onun zararına sonuçlar doğurması halinde doğrudan dava konusu edilebileceği, gerek öğretide ve gerek yargısal içtihatlarda kabul edilmektedir. Somut olayda, protokolün bir tarafı yönetim kurulu olup, davacının doğrudan dava hakkına neden olan bir yönetim kurulu kararı bulunmadığı gibi, yönetim kuruluna, müdahil kooperatif ile sözleşme yapılması konusunda yetki tanıyan genel kurul kararının iptali istemiyle herhangi bir dava açılmadığı, bu genel kurul kararının kesinleştiği, genel kurul kararı iptal ettirilmeden, yönetim kurulu kararının iptalinin de esasen istenemeyeceği 08.06.2010 tarihli ibralaşma protokolünün uygulanması sonrasında bir zarar doğması durumunda davacı ortağın doğrudan ya da dolaylı zararları ile ilgili yukarıda açıklanan ilkeler doğrultusunda yöneticiler ve kooperatif aleyhine tazminat davası açma hakkının bulunduğu kuşkusuz olup, henüz protokolün uygulanmadığı ve zararın ortaya çıkmadığı bir aşamada bu davanın açılması erken olup, davanın bu gerekçe ile de reddi gerekir..." şeklinde karar verilmiştir.
 
@@ -33,6 +35,8 @@ Yönetim kurulu kararının iptali yönünden kooperatifin hasım olarak göster
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879530300)
 
 İlk derece mahkemesince; "... Davalı kooperatif vekilinin mahkememizin 07/10/2022 tarihli ara kararı ile verilen ihtiyati tedbir kararına yapmış olduğu itirazın REDDİNE ..." şeklinde hüküm kurulmuştur.
 
@@ -52,6 +56,8 @@ Dosyanın incelemesinde; davalı kooperatifin 29/07/2022 tarihli Genel Kurulunun
 
 ## İstanbul BAM 45. HD 2022/1319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840068400)
+
 İptal edilebilir kararlar yönünden ise davanın 1 aylık hak düşürücü süre içerisinde açılması, red oyu kullanılması ve iptali talep edilen her bir madde bakımından muhalefet şerhinin sunulması gerekmektedir.1163 sayılı Kooperatif Kanunu'nun 53.maddesinde kooperatif genel kurul kararlarına karşı dava açabilecek kişiler; "1.Toplantıda hazır bulunup da kararlara aykırı kalarak keyfiyeti tutanağa geçirten veya oyunu kullanmasına haksız olarak müsaade edilmiyen yahut toplantıya çağrının usulü dairesinde yapılmadığını veyahut gündemin gereği gibi ilan veya tebliğ edilmediğini yahut da Genel Kurul toplantısına katılmaya yetkili olmıyan kimselerin karara katılmış bulunduklarını iddia eden pay sahipleri; 2. Yönetim Kurulu; 3. Kararların yerine getirilmesi Yönetim Kurulu üyeleri ile denetçilerin şahsi sorumluluklarını mucip olduğu takdirde bunların her biri" şeklinde sınırlı olarak sayılmıştır. Somut dosyada davacı ... Köyleri Sulama Kooperatifi Başkanı ... olarak gösterilmiştir.
 Davacı ...'in 11/06/2018 tarihinde yapılan kooperatif genel kurul tarihine kadar kooperatif başkanı olarak görev yaptığı, 11/06/2018 tarihli genel kurulda yönetim kurulu asil üyeleri olarak ..., ... ve ...'ın seçildikleri, dava tarihi itibariyle ...'in kooperatif başkanı olarak görevli olmadığı anlaşılmaktadır. Bu nedenle eldeki davanın kooperatif üyesi sıfatıyla açıldığı kabul edilmelidir. Genel kurul kararına karşı açılacak iptal davasında; davalı, kooperatif tüzel kişiliğidir. Kooperatif tüzel kişiliğini temsil yetkisi yönetim kuruluna ait olduğundan (KK m.55/11) kooperatif tüzel kişiliğini davada yönetim kurulu temsil eder. Yönetim kurulu bu görevini birlikte veya kedi içinde görevlendirdiği üye veya üyeler aracılığı ile asaleten yahut görevlendireceği avukat aracılığı ile vekaleten yerine getirir. Davanın yönetim veya denetim kurulu üyelerinin her biri tarafından açılması halinde de kooperatifi temsil yetkisi yönetim kuruluna aittir...
 
@@ -64,11 +70,15 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 45. HD 2022/1155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825399200)
+
 Somut olayda ihtiyati tedbire konu 12/03/2022 tarihli olağanüstü genel kurulu 9 nolu kararı, iş yeri tahsis belgeleri ve ferdileşme tapularının dağıtımına ilişkin olup alınan 9 nolu karar ile yönetim kuruluna bu hususta yetki verildiği, kararın oy çokluğu ile alındığı, ancak oy çokluğu bakımından toplantıya katılan kaç kişinin karara olumlu oy verdiği, kaç kişinin olumsuz oy verdiği, kaç kişinin çekimser kaldığı tutanağa yazılmadığı, davacının karşı muhalefet şerhini toplantı tutanağına eklettiği görülmüştür.
 Davalı kooperatif vekili, davaya konu 12/03/2022 tarihli genel kurulun 9. gündem maddesinin dayanağının öncesinde alınan 03/01/2015 tarihli genel kurulunun 6.6 maddesi olduğunu, buna göre proje tamamlandığında, her ortak kendi yerini seçmeli olarak talep edecek olup talep etme sırası, kooperatif sicil numarasına göre yapılacağını, bu taleplerin yönetim kurulunca karara bağlanacağının belirtildiğini, bu genel kurul kararının da itiraza uğramadığını, ayrıca üye olan her ortağın imzaladığı taahhütnamede de tarafların bu hususu kabul ettiğini, davacı tarafında iş bu taahhütnameyi imzaladığını, yönetim kurulunun 03/01/2015 tarihli genel kurul kararına göre hareket ederek işlemleri yürüteceğini belirterek ihtiyati tedbir kararına itiraz etmiştir. Bu itibarla tedbire konu 9 nolu gündem maddesi ve kararın alınış şekline ilişkin düzenlenen toplantı tutanağı incelendiğinde talep edilen tedbir için bu aşamada yaklaşık ispat koşulunun gerçekleştiği, iptali istenilen kararın uygulanması halinde eşitlik ilkesinin bozulabileceği ve ileride telafisi mümkün olmayan zararların doğabileceği gözetildiğinde mahkemece verilen ihtiyati tedbir kararında bir isabetsizlik görülmemiştir. HMK 392.
 Maddesinde, talep, resmi belgeye, başkaca kesin bir delile dayanıyor yahut durum ve koşullar gerektiriyorsa, teminat alınmamasına da karar verilebileceği düzenlemiş olmakla somut olayın özelliği, dosyadaki bilgi ve belgeler ile tedbirin niteliği göz önüne alındığında teminata hükmedilmemesinde bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 45. HD 2022/907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814247400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "İstanbul Ticaret Memurluğunca 18/12/1991 tarihinde tescil edilen davalı kooperatifin faaliyet ve amacının ortaklığın konut ihtiyacını karşılamak olarak belirlendiği 2009 yılına ait 13/06/2010 tarihli olağan genel kurul toplantısında "kooperatifin maddi imkansızlık sebebiyle konut yapamadığından dolayı taşınmazların arsa olarak veya hisseli durumda mevcut üyeler adına tahsisleri yapılabilmesi için yönetim kuruluna yetki verilmesi, yönetim kurulu üyelerinin ikisinin birlikte atacağı imzalar ile yetkili kılınmasına" karar verildiği genel kurul cetvelinde davacıların... ada, ... parselde belirtildiği 2010 yılına ait 29/05/2011 tarihli olağan genel kurul toplantısında aynı kararların yeniden alındığı davacıların ... ada, ... parselde cetvelde isimlerinin bulunduğu, 2010, 2011, 2013, 2014, 2015 yıllarına ait 11/06/2016 tarihli olağan genel kurul toplantısında yeni üye kaydı yapıldığı, davacılardan ...'nün sıra kaydının bulunmadığı, ...'nün ... ada,... nolu parselde genel kurul cetvelinde isminin bulunduğu anlaşılmıştır.
 
@@ -87,6 +97,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 17. HD 2022/505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753763300)
+
 Dava, kooperatif üyeliğinden ihraç kararına İlişkin yönetim kurulu kararının iptali istemine ilişkindir.
 
 …
@@ -98,6 +110,8 @@ Kooperatif Ana sözleşmesinin 14. maddesinde ise yönetim kurulu kararı ile or
 Aynı dairenin 04.10.2005 tarihli, 2004/11910 Esas, 2005/9191 Karar sayılı ilamında ise ancak ihtarın tebliğ edildiği ayın 30 gün çekmesi halinde ise ihtarın ortağın aleyhine hüküm doğurmadığından geçerli olacağına yer verilmiştir. Somut davada, yasanın emredici düzenlemesine aykırı olarak davacı ortağa gönderilen 13.10.2016 tarihli ihtarnamede 30 günlük süre verilmiş olması isabetsiz olmuştur.Ne var ki ihtarnamenin tebliğ edildiği 01.11.2016 tarihinde söz konusu ayın 30 gün olması nedeniyle tebligat bu anlamda geçerli kabul edilmiştir. Bir diğer önemli husus ise 6100 sayılı Hukuk Muhakemeleri Kanunun 204/1. fıkrasında yer alan, ilamlar ile düzenleme şeklindeki noter senetlerinin, sahteliği ispat olunmadıkça kesin delil sayılacağı düzenlemesidir. Mahkemece karara esas alınan, mahkeme kararına konu olay, davacının eşi ile ilgili davalı kooperatif tarafından verilen ihraç kararı ve iptali istemidir. Olaylar ve sebepler aynıdır.
 
 ## İstanbul BAM 45. HD 2022/295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737506600)
 
 Dava, 11/11/2012 tarihli kooperatif olağanüstü genel kurulu kararı uyarınca yapılan borçlandırma işlemi nedeniyle davalı aleyhine başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -116,12 +130,16 @@ binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235
 
 ## İstanbul BAM 45. HD 2021/608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660947400)
+
 Her ne kadar Cumhuriyet Başsavcılığı'nca düzenlendiği belirtilen raporun 7 nolu sayfasında davacının 2014 yılının Şubat ve Temmuz arası döneminde 4 aylık sürede asil yedek yönetim kurulu üyeliği ve 30.09.2016 tarihli Türkiye Ticaret Sicili Gazetesi'nde asil ve yedek yönetim kurulu üyesi belirtildiği, davacının genel kurul hazirun listelerinde imzası bulunduğu belirtilmiş ise de mali ve müşavir ... tarafından düzenlenen gerek kök gerekse ek raporda kooperatif yönetim kurulu karar defteri sunulmadığından davacının yedek asil üyeliğine seçildiğini ilişkin bir kararının bulunup bulunmadığının anlaşılamadığı belirtilmekle; bu haliyle öncelikle kooperatifin tüm kayıt ve defterleri, genel kurul ve yönetim kurulu kararları kooperatif tarafından davacıya yapılan ödemeye ilişkin banka kayıtları getirtilmek ve huzur hakkı talep edilen döneme ilişkin toplantılara katılıp katılmadığının, genel kurul kararları ve kooperatif ana sözleşmesinin de incelenmesi suretiyle ve davacı hakkında açılan ceza yargılamasına ilişkin dava dosyası da değerlendirilerek, kooperatif uygulamaları konusunda uzman bilirkişi heyetinden davacının icra takibine konu huzur hakkı talebinin yerinde olup olmadığının denetime
 elverişli hükme esas alınacak bilirkişi raporu ile karar bağlanması gerekmektedir. Anılan nedenlerle dairemizce, davacı vekilinin istinaf başvurusunun kabulüyle, HMK'nun 353/(1)-a.6. maddesi uyarınca, İlk Derece Mahkemesi kararının kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm tesis edilmiştir.
 
 H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın istinaf başvurusunun KABULÜNE,2- İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin, 2016/905 Esas, 2017/1342 Karar ve 14/12/2017 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650232800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilin davalı kooperatifin üyesi ve 30 nolu dairenin sahibi olduğunu, davalı kooperatifin 2007 yılı içerisinde, 2007 yılı sonuna doğru inşaatları bitirdiğini ve dairelerin üyelerine teslim ettiklerini, müvekkilinin dairesini başka bir kooperatif üyesinden üyelik hakkını devralmak suretiyle satım ve teslim aldığını, halen dairede müvekkilinin abisiyle birlikte oturduğunu, 2013 yılında kooperatifin üyelerine tapuları teslim ve tescil ettirmeye başladığını, tescil için gönderilen listede müvekkilinin adının da bulunduğunu, müvekkilinin tüm yükümlülüklerini yerine getirdiğini, 30/05/2009 tarihli yönetim kurulu üyelerinin imzaladığı belgeleri ile tüm borcun ödendiğinin yer aldığını, daha sonra doğacak aidat borçları ile ilgili de 5.000-TL avans ödemesi yaptığını, ancak müvekkiline tapu verilmediğini, kooperatif tarafından aidat borcu bulunduğunun bildirildiğini, noter kanalıyla aidat borcu bulunmadığını ve avans ödemesi yapıldığının da bildirilmesine rağmen tapu devrinin yapılmadığını belirterek İstanbul İli Başakşehir İlçesi...Nolu Parselde bulunan oturum nolu bağımsız bölümün tapu kaydının müvekkil adına tescilinin olmadığı taktirde şimdilik
 100.000,00-TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.

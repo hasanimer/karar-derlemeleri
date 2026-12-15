@@ -39,6 +39,8 @@ Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1071 E., 2024/2743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191179100)
+
 24/11/2020 tarih ve 31314 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 2021 yılı Avukatlık Asgari Ücret Tarifesi'nin "Genel Hükümler" başlığı altında düzenlenen "Tarifelerin üçüncü kısmına göre ücret" başlıklı 13. maddesinin iptali istenen 3. ve 4. fıkralarında; "...(3) Maddi tazminat istemli davanın kısmen reddi durumunda, karşı taraf vekili yararına bu Tarifenin üçüncü kısmına göre hükmedilecek ücret, davacı vekili lehine belirlenen ücreti geçemez.
 
 …
@@ -47,9 +49,13 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci 
 
 ## Danıştay 10. D. 2023/166 E., 2024/1040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082591100)
+
 DAVACININ_İDDİALARI : CMK Tarifesi ve Avukatlık Asgari Ücret Tarifesi adı altında iki ayrı tarifenin düzenlenmiş olmasının hukuki belirlilik ilkesine ve Anayasa'da güvence altına alınan kurallar ile hukuk devleti ilkesinin özüne aykırı olduğu, davaya konu Tarife'de yer alan ücretlerin Avukatlık Asgari Ücret Tarifesi'nin çok altında tespit edildiği, yine Tarife'deki ücretlerin baroların tavsiye niteliğinde yayınladıkları en az ücret çizelgelerinin de çok altında kaldığı, bir önceki yıla göre artış oranları yetersiz olduğundan Tarife'de belirlenen ücretlerin ekonomik koşullar karşısında eridiği ve bu durumun sürdürülemez bir hâl aldığı, ücretlerin brüt olarak belirlendiği ve yasal kesintiler yapıldıktan sonra avukatın elde ettiği kazancın daha da azaldığı hususlarının değerlendirilmediği, avukatın görevlendirildiği soruşturma veya kovuşturma aşamalarının ortalama süreleri, bu süreler zarfında avukatın yükümlülüğü gereği ortalama kaç dilekçe sunduğu, kaç duruşmaya girmesi gerektiği, temyiz yükümlülükleri ve benzeri hususların dikkate alınmadığı, bu durumun Anayasa'daki eşitlik ilkesi ve angarya yasağına aykırılık teşkil ettiği ileri sürülmektedir.
 
 ## Danıştay 4. D. 2020/2705 E., 2023/2422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937178600)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -65,6 +71,8 @@ Temyize konu … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve 
 
 ## Danıştay 4. D. 2020/2133 E., 2023/1400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920434800)
+
 3065 sayılı Katma Değer Vergisi Kanunu'nun 27. maddesinin 5. fıkrasında, "serbest meslek faaliyetleri için ilgili meslek teşekküllerince tespit edilmiş bir tarife varsa, hizmetin bedeli, bu tarifede gösterilen ücretten düşük olamayacağı" hükme bağlanmıştır.
 1136 sayılı Avukatlık Kanunu ve Avukatlık Asgari Ücret Tarifesinde de tarifede belirlenen ücretlerin altında avukatlık ücreti kararlaştırılamayacağı, aksine yapılan sözleşmelerin ücrete ilişkin hükümlerinin geçersiz olacağının düzenlendiği dikkate alındığında, serbest meslek teşekküllerince tespit edilmiş bir tarifenin olması ve hizmet bedelinin de tarifedeki bedelden düşük olması halinde katma değer vergisinin tarifedeki bedel üzerinden, hizmet bedelinin tarifedeki bedelden fazla olması halinde ise hizmet bedeli üzerinden hesaplanması gerektiği, davacının, anılan şirket ile aralarındaki Avukatlık sözleşmesine istinaden tahsil ettiği tutarların avukatlık asgari ücret tarifesinde belirlenen hadlerden düşük olduğu, bu tutar üzerinden eksik katma değer vergisi hesaplandığı, davacının tarifede belirlenen ücret üzerinden katma değer vergisi beyan etmesi gerektiği, yukarıda yer verilen kanun maddeleri gereğince serbest meslek faaliyetine ilişkin KDV nin kayıt ve beyan dışı bırakıldığı, dava konusu tarhiyatların bu kısmında hukuka aykırılık bulunmadığı anlaşılmıştır.
 
@@ -73,6 +81,8 @@ Temyize konu … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve 
 Anılan Vergi Dava Dairesi kararının, serbest meslek makbuzlarında yer alan brüt tutarların Avukatlık Asgari Ücret Tarifesi'ne göre hesaplanması gereken tutarlara uygun olmadığı gerekçesiyle yapılan tarhiyatlara ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 12. D. 2022/4878 E., 2022/5469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943265700)
 
 Davacı tarafından: Temyize konu kararın, maktu vekâlet ücretine hükmedilmesi yönünden hukuka aykırı olduğu ileri sürülmektedir.
 
@@ -91,9 +101,13 @@ Yukarıda özetlenen gerekçeyle 314.993,40-TL nakdi tazminat ödenmesi talebini
 
 ## Danıştay 10. D. 2019/10122 E., 2022/4134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985857600)
+
 1136 sayılı Avukatlık Kanunu'nun, 4667 sayılı Kanun ile değişik 2. maddesinde, avukatlığın amacının; hukuki münasabetlerin düzenlenmesini, her türlü hukuki mesele ve anlaşmazlıkların adalet ve hakkaniyete uygun olarak çözümlenmesini ve hukuk kurallarının tam olarak uygulanmasını her derecede yargı organları, hakemler, resmi ve özel kişi, kurul ve kurumlar nezdinde sağlamak olduğu; avukatın bu amaçla hukuki bilgi ve tecrübelerini adalet hizmetine ve kişilerin yararlanmasına tahsis edeceği; 164. maddesinde, avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade edeceği, yüzde yirmibeşi aşmamak üzere, dava veya hükmolunacak şeyin değeri yahut paranın belli bir yüzdesinin avukatlık ücreti olarak kararlaştırılabileceği, avukatlık asgari ücret tarifesi altında vekalet ücreti kararlaştırılamayacağı kurala bağlanmıştır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/198 E., 2022/1549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835770300)
 
 Davacı tarafından, dava konusu Tarife'de belirlenen miktarların çok düşük olduğuna dair iddialar ileri sürülmekte ise de; soruşturma ve kovuşturma makamlarınca yapılan görevlendirmenin ve yapılan hukuki yardımın kamusal yönü dikkate alındığında 5320 sayılı Kanun'un 5560 sayılı Kanun'la değişik 13. maddesinde, müdafi ve vekile ödenecek ücretin, avukatlık ücret tarifesinden ayrık olarak, Türkiye Barolar Birliğinin görüşü de alınarak Adalet ve Maliye Bakanlıkları tarafından birlikte belirleneceğinin açıkça hükme bağlandığı;
 
@@ -106,11 +120,15 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onuncu Dai
 
 ## Danıştay 10. D. 2016/2419 E., 2021/5553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756279700)
+
 DAVANIN KONUSU : 31/12/2015 tarih ve 29579 (3. Mükerrer) sayılı Resmî Gazete'de yayımlanan "Ceza Muhakemesi Kanunu Gereğince Görevlendirilen Müdafi ve Vekillere Yapılacak Ödemelere İlişkin 2016 Yılı Tarifesi" ile bu Tarifenin dayanağı olan "Ceza Muhakemesi Kanunu Gereğince Müdafi ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmelik"in 8. maddesinin 1. fıkrasının, 9. maddesinin ve 10. maddesinin 11. fıkrasının iptaline karar verilmesi ile bu düzenlemelerin yasal dayanağını oluşturan 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 13. maddesi hükmünün iptali için itiraz yoluyla Anayasa Mahkemesine başvurulması istenilmektedir.
 
 DAVACININ_İDDİALARI : Dava konusu Tarifede yer alan ücretlerin, Avukatlık Asgari Ücret Tarifesinin çok altında belirlendiği, 2016 yılı için Tarifedeki artış oranlarının yetersiz olup, Tarifede yer alan ücretlerin, her geçen yıl günümüzün ekonomik koşulları karşısında eridiği ve bu durumun sürdürülemez bir hal aldığı, Tarifede belirlenen ücretlerin brüt olduğu ve yasal kesintiler yapıldıktan sonra görev yapan avukatın eline geçen kazancın daha da azaldığına ilişkin hususların Tarife hazırlanırken değerlendirilmediği, dava konusu Tarifede belirlenen ücretlerin verilen emeğin karşılığı olmadığı, Anayasada yer alan eşitlik ilkesine ve angarya yasağına aykırılık teşkil ettiği, Tarife ile birlikte dayanağı Yönetmelik hükümlerinin de iptaline karar verilmesi ve ayrıca iptali istenen düzenlemelerin yasal dayanağı olan 5320 sayılı Kanun'un 13. maddesinin itiraz yoluyla Anayasa Mahkemesine başvurularak iptalinin istenilmesi gerektiği ileri sürülmektedir.
 
 ## Danıştay 12. D. 2018/3648 E., 2021/2651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683334600)
 
 DAVALI İDARELERİN SAVUNMASI : Davalı Cumhurbaşkanlığı (Mülga Başbakanlık) ile …
 
@@ -122,10 +140,14 @@ Bu durumda Kuruluş Yönetim Kurulunca belirlenen sözleşme ücretleri ve bu ü
 
 ## Danıştay 10. D. 2019/10711 E., 2021/1862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691140900)
+
 Adalet Bakanlığı tarafından, Avukatlık Kanunu'nun 164. maddesindeki "Avukatlık asgari ücret tarifesi altında vekalet ücreti kararlaştırılamaz." şeklindeki hükmün, yalnızca avukat ile iş sahibi arasındaki iç ilişkiyi düzenlediği, ceza muhakemesi kapsamında kamusal sorumluluğu bulunan müdafi görevlendirilmesi bakımından bu hükmün işlerlik kazanmasının söz konusu olmadığı, ceza muhakemesinde, kamu çıkarlarının korunması amaçlandığı için şüpheli veya sanık ile müdafi arasında özel hukuk anlamında temsil ilişkisi bulunmayıp, görevlendirilen müdafi kamusal bir görev üstlendiğinden, avukatlık ücret tarifesinden farklı ücret belirlenmesinde eşitlik ilkesine aykırı bir yön bulunmadığı, Ceza Muhakemesi Kanunu gereğince görevlendirilen müdafi ve vekil ücretlerinin belirlenmesinde Yİ-ÜFE, TÜFE ve yeniden değerleme oranlarının her yıl dikkate alındığı, 2018 yılı için bu oranlardan en yükseği yeniden değerleme oranı olduğundan, bu oranın uygulandığı, yargılama safhaları ile kişi sayısı bakımından müdafi ve vekilin emek ve mesaisini gözeten düzenlemelerin Ceza Muhakemesi Kanunu Gereğince Müdafi ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmelik'te yer
 aldığı, bütçe imkanları da dikkate alınarak hazırlanan Tarife'de hukuka aykırılık bulunmadığı savunulmaktadır.
 
 ## Danıştay 9. D. 2019/6864 E., 2020/6088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639627900)
 
 Kanun Hükmünde Kararnamenin belirtilen maddeleri, genel ve madde gerekçeleri birlikte değerlendirildiğinde; avukat olmasalar dahi hukuk birimi amirleri, muhakemat müdürleri ve hukuk müşavirleri tarafından takip edilip idareler lehine sonuçlanan davalarda, ilgili mevzuata göre hükmedilmesi gereken tutar üzerinden idareler lehine vekalet ücreti takdir edilmesi; "ilgili mevzuat" ifadesinden de Avukatlık Kanunu hükümleri uyarınca hazırlanan ve bütün hukuki yardımlarda avukat ile iş sahipleri arasında geçerli ücret sözleşmesi yapılmamış olan veya avukatlık ücretinin kanun gereği karşı tarafa yükletilmesi gereken durumlarda, Avukatlık Kanunu ve Tarife hükümleri uygulanacağını öngören Avukatlık Asgari Ücret Tarifesinin anlaşılması gerekmektedir.
 
@@ -138,6 +160,8 @@ ve yargılama sonunda Tarife hükümlerine göre belirlenen yasal vekâlet ücre
 Hâl böyle olunca, Avukatlık Kanunu'nun 165. maddesinde düzenlenen “ücret dolayısıyla müteselsil sorumluluk” hâllerinden olan "sulh veya her ne suretle olursa olsun taraflar arasında anlaşma ile sonuçlanan ve takipsiz bırakılan işlerde" karşı tarafın avukatı lehine her iki tarafın müteselsil olarak ödenmesinden sorumlu olacağı avukatlık ücreti kapsamına avukat ile iş sahibi arasında yapılan ücret sözleşmesine göre avukata ödenmesi gereken "akdi vekâlet ücretinin" dâhil olmadığı sonuç ve kanaatine varılmıştır.
 
 ## Yargıtay HGK 2020/955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638595700)
 
 Davacı vekili 15.06.2011 tarihli dava dilekçesinde; avukat olan müvekkilinin, davalıların vekili sıfatıyla Kadıköy 2. Asliye Hukuk Mahkemesinin 2001/1144 E., Kadıköy 2.
 
@@ -156,6 +180,8 @@ Avukatlık sözleşmesinin önemli bir unsuru olan avukatlık ücreti ise Avukat
 Davacı vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay HGK 2018/1464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457313400)
 
 Davalı, cevap dilekçesinde, kamulaştırmasız el atma davası için davacı ve davacının babası olan ....ile anlaştığını kazanılan kısım ve faizi üzerinden vekillerine %5 vekalet ücreti ödemeyi kabul ettiğini, dava sonuçlandığında paralarını almaları için kendilerine ihtarname çektiğini, ancak cevap gelmemesi üzerine tevdi mahalli tayini yoluna başvurduğunu, bu ihtara rağmen davacının icra yoluna başvurması üzerine, süresinde davacının hissesine düşen 158,326 TL’yı icra dosyasına yatırmakla birlikte kalan kısım yönünden itirazda bulunduğunu, bunların dışında davacının babası tarafından aynı dava ile ilgili olarak Mersin 5. İcra Müdürlüğünde başlattığı 2010/4777 E.
 
@@ -178,6 +204,8 @@ Davacı vekili müvekkilinin davalının vekili sıfatı ile açtığı Gaziante
 S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3’üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2017/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294662300)
 
 Davacı 15.01.2013 tarihli dava dilekçesinde 1964 tarihinden beri avukatlık yaptığını Belde-Pet:3 adı ile Samsun'da 25 yıl süreyle akaryakıt istasyonu kurup çalıştırmış olan müvekkillerinin her türlü idari, hukuki, adli ve icrai işlerini bu süre boyunca devamlı takip ettiğini, yirmiye yakın davalarını ilmi müktesebatıyla takip edip kazandığı halde tamamen kötü niyetle müvekkillerinin vekaletten haksız azlettiklerini, açmış olduğu avukatlık ücret alacağının tazmini davasında; mahalli mahkemenin haksız azli gerekçe göstermeden haklı saymak suretiyle haketmiş olduğu gerçek avukatlık ücretini bilirkişi raporuna rağmen kabul etmemesi, sebebiyle uğradığı maddi ve manevi zararını talep ettiğini; bu bağlamda Samsun 1.Asliye Hukuk Mahkemesinin (bundan sonra “mahkeme” olarak anılacaktır.) 2007/209 esasına kayıtlı dava ile haksız azil nedeniyle avukatlık ücretini tahsil edebilmek için dava ettiğini, her birisi resmi kayıtlara geçmiş olan belgelerini yaptığı hukuki hizmetlerle ilgili delillerini sunduğunu, mahkemenin aslı inkar ve tevil edilemeyecek şekilde muhkem olan azlin haksız olması halinde tarafına ödenmesi gereken avukatlık ücretini ve mahkeme masraflarını avukat bilirkişiye
 incelettirdiğini, bu bilirkişinin 10/4/2008 tarihli Avukatlık Asgari Ücret Tarifesine göre hesap yaparak mahkemeye rapor vereceği yerde, Anayasanın 9. maddesini ihlal ederek mahkemeye hukuki görüşler serdettiğini mahkemenin ise bu anayasal ihlale rıza gösterdiğini bir hakimin tümü ile hukuk alanına inhisar eden bir konuda avukattan görüş almasının hakimlik yetki ve sorumluluğunu tartışılır hale getirdiğini Yargıtay'ın birçok dairesinin bu tür sapmalar halinde verdiği sayısız içtihatlarında da hakimin hukuk alanına giren hususlarda bilirkişi raporu alarak hüküm kurması yolundaki kararlarını temelden bozduğunu, bunun için yetkisini kötüye kullanan bilirkişi hakkında savcılığa suç duyurusunda bulunduğunu, mahkemeye de avukat bilirkişiden rapor alınamayacağını beyan ettiğini, buna rağmen mahkeme borçlu çıkararak 17/3/2009 tarih 2007/209 esas ve 2009/106 sayılı kararı verdiğini, içtihatlara temelden aykırı olan bu kararı temyiz ettiğini Yargıtay 13.

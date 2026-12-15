@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883576000)
+
 Somut olayda uyuşmazlık 6098 sayılı Türk Borçlar Kanunu (TBK)’nun 01.07.2012 tarihinde yürürlüğe girmesi karşısında, icra takip tarihinden dava tarihine kadar olan dönemde uygulanacak faiz oranının belirlenmesinde aynı Kanunun 120/2. maddesindeki sınırlamanın mı uygulanması gerektiği yoksa davalı kooperatif genel kurulu tarafından belirlenen aylık %15 faiz oranının 01.07.2012 tarihine kadar mı uygulanması gerektiği noktasında toplanmaktadır. 6098 sayılı TBK’nın “Faiz” başlıklı 88. maddesi;“Faiz ödeme borcunda uygulanacak yıllık faiz oranı, sözleşmede kararlaştırılmamışsa faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir. Sözleşme ile kararlaştırılacak yıllık faiz oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde elli fazlasını aşamaz.” hükmüne haizdir. Aynı Kanun’un “Temerrüt Faizi” başlıklı 120. maddesi ise; “…Uygulanacak yıllık temerrüt faizi oranı, sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir. Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde yüz fazlasını aşamaz.
 Akdî faiz oranı kararlaştırılmakla birlikte sözleşmede temerrüt faizi kararlaştırılmamışsa ve yıllık akdî faiz oranı da birinci fıkrada belirtilen faiz oranından fazla ise, temerrüt faizi oranı hakkında akdî faiz oranı geçerli olur” düzenlemesini içermektedir. Değinilmesi gereken diğer iki düzenleme ise Türk Borçlar Kanunu’nun Yürürlüğü ve Uygulama Şekli Hakkındaki 6101 sayılı Kanun’un (Yürürlük Yasası) 1. ve 7. maddeleridir. Bu Kanunun “geçmişe etkili olmama kuralı” başlıklı 1. maddesi;“Türk Borçlar Kanununun yürürlüğe girdiği tarihten önceki fiil ve işlemlere, bunların hukuken bağlayıcı olup olmadıklarına ve sonuçlarına, bu fiil ve işlemler hangi kanun yürürlükte iken gerçekleşmişse, kural olarak o kanun hükümleri uygulanır. Ancak, Türk Borçlar Kanununun yürürlüğe girmesinden sonra bu fiil ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye, Türk Borçlar Kanunu hükümlerine tabidir” hükmünü içermektedir.
 
@@ -32,6 +34,8 @@ Aynı Kanun’un 7. maddesi;“Türk Borçlar Kanununun kamu düzenine ve genel 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2023/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881549600)
 
 Konut Yapı Kooperatifi üyeliğine, yönetim kurulu iki üyesinin tavsiyesi üzerine uygun görülerek, 25.06.1996 tarih ve 127 sayılı yönetim kurulu kararı ile kabul edildiği, kooperatif yönetim kurulunun 29.11.2006 tarih ve 15 nolu kararında; kooperatif üyesi iken ölen ...'ya ait hissenin verasetçisi olan eşi ... adına yapılmasına karar verildiği, davalı birleşen davacının kooperatif ortağı olduğu, murisi tarafından arsa sahipleri ... ve ...'ndan hisseleri devir aldığına dair herhangi bir üyelik hisse devir sözleşmesinin dosya kapsamında bulunmadığı, davalı birleşen davacının, kooperatif ortağı olduğu ve takipten önceki dönemlerde aidat ve emlak vergisi yükümlülüklerinin bir kısmını yerine getirdiği, aidat borcu olarak 12.260,00 TL, gecikme cezası olarak 15.181,16 TL, emlak vergisinin ödenmeyen kısmı sebebiyle gecikme cezası olarak 810,60 TL olmak üzere toplam 28.251,76 TL borç tespit edildiği, davalının makbuz mukabili ödemiş olduğu emlak vergisi ödemeleri olan 4.482,00 TL'den tahakkuk ettirilen 2.186,00 TL emlak vergisi borcunun mahsubundan sonra 2.296,00 TL alacaklı (gecikme zammı hariç) olduğu, buna göre emlak vergisi borcunun bulunmadığı ve toplam 28.251,76 TL'lik borçtan 2.296,00
 TL indirildiğinde, 25.955,76 TL borçlu olduğunun tespit edildiği, kooperatifin ticari defterlerinin HMK'nun 222. maddesi hükümlerine uygun olarak işlenmemiş olduğu, kooperatife ait kanuni ticari defter kayıtlarında, davalı-birleşen davacı yönünden 1998 yılından 02.01.2018 tarihine kadar herhangi bir aidat tahakkuku (borçlandırma) yapılmadığı, 2018 yılı için tasdik ettirilmiş olan yevmiye defterinin 17. sayfasında 02.01.2018 tarih ve 015 yevmiye maddesinde geçmiş yıl aidat borçlarının tümünün tahakkuk ettirilmiş olduğu, 2018 yılı yevmiye defterlerinin yazım işlemlerinin tamamlanmamış olduğu, bu durumun kooperatifin ticari defterlerinin HMK'nun 222. maddesi hükümlerine uygun olarak işlenmemiş olduğunu gösterdiği, aidat borçları için, davalı-birleşen davacıya herhangi bir ihtarnamenin gönderilmediği, muhasebenin temel kavramlarına uymadan, işlenmemiş olan kanuni ticari defterlerde, istenmiş olan aidat borcu ve gecikme zamlarının toplamının 35.764,52 TL olarak yanlış gösterildiği, istenebilecek aylık faizin %1,5'tan fazla olamayacağı, kooperatifin de aylık faiz olarak %1,5 faiz hesaplamış olduğu bildirilmiştir.
@@ -47,6 +51,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı birleşen dava
 …
 
 ## İzmir BAM 11. HD 2023/175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865736900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacının 11.04.2011 ile 16.06.2012 tarihleri arasında davalı kooperatifte yönetim kurulu üyesi olarak görev yaptığı, yönetim kurulunda yaptığı görev süresince talep edebileceği huzur hakkı miktarının 7.083,34-TL, ayrılma payı alacağının ise 11.437,26-TL olduğu, cevap süresinden sonra ileri sürülen zamanaşımı def'inin göz önüne alınamayacağı, belirtilerek; davacının davasının kısmen kabulü ile toplam 18.520,60-TL alacağın 22.05.2017 tarihinden işleyecek yasal faizi ile birlikte davalından tahsiline, fazlaya ilişkin talebin reddine karar verilmiştir.
 
@@ -68,6 +74,8 @@ Taraf vekillerinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1
 
 ## İstanbul BAM 45. HD 2022/1430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847842500)
+
 Mali müşavir bilirkişiden alınan raporda; kooperatifin 18/06/2011 tarihinde yapılan genel kurul toplantısında A-1 tipi işyerleri için 01/07/2011-30/06/2012 tarihleri arasında aidat miktarının 75,00 TL, 29/09/2012 tarihinde yapılan genel kurul toplantısında A-1 tipi işyerleri için 01/07/2012-30/06/2013 tarihleri arasında aidat miktarının 233,00 TL olarak belirlendiği ve %2 gecikme cezası alınmasına karar verildiği, diğer yıllarda aidat alınması yönünde bir karar olmadığı, kooperatif defterlerinde yapılan incelemede 2014/Kasım ayına kadar davalı tarafından aidat ödemelerinin yapıldığı ve bu tarih itibariyle davalının 151,00 TL borç bakiyesi devrettiği, genel kurul kararları gereği ve kanuni defterlere işlenmiş aidat borcunun 676,00 TL aidat (2014/Kasım 151,00 TL, 2014/Aralık 175,00 TL, 2015/Ocak 175,00 TL, 2015/Şubat 175,00 TL) + 276,15 TL g.zammı = 953,45 TL olduğu, genel kurul kararlarına uymadan davacı defterlerinde ise takip talebinde istenildiği gibi 5.051,00 TL aidat + 1.141,61 TL g.zammı = 6.192,61 TL aidat borcu olduğu, davalı tarafından icra dosyasına yapılan itiraz dilekçesinde 06/01/2017 tarihinde 3.kişi ... tarafından davalı adına yapılan 1.000,00 TL ödeme dikkate
 alındığında davalının 03/04/2017 tarihinde 913,00 TL alacaklı olduğu, TBK 120.maddesi gereğince kooperatif tarafından istenebilecek faiz oranının % 1,5'den fazla olamayacağı belirtilmiştir. Bilirkişi raporuna karşı davacı vekili sonraki genel kurullarda yeni aidat miktarı belirlenmediği takdirde eski genel kurullarda belirlenen aidat miktarının geçerli olduğunu, bilirkişi tarafından bu husus dikkate alınmadan hatalı hesaplama yapıldığını beyanla itiraz etmiş, davalı asil ise aidat borçları ödediğini bir kısım ödemeyi ise icra dosyasına yaptığını beyan ederek 24/03/2015 tarihinde 1.000,00 TL, 06/01/2017 tarihinde 1.175,00 TL, 02/03/2017 tarihinde 175,00 TL, 22/03/2017 tarihinde 175,00 TL ödemelere ilişkin dekontları ibraz etmiştir. Ayrıca icra müdürlüğüne yazılan müzekkereye verilen cevapta icra dosyasına 28/05/2018 tarihinde 2.000,00 TL, 06/07/2018 tarihinde 1.000,00 TL olmak üzere toplam 3.000,00 TL ödeme yapıldığı bildirilmiştir.
 
@@ -79,6 +87,8 @@ Tarafların itirazları üzerine düzenlenen 1. ek raporda; kök rapordaki gör�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 6. Asliye Ticaret Mahkemesinin 2018/382 E. 2019/717 K. Sayılı 10/07/2019 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2022/1261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826656200)
 
 Davacı vekili dava dilekçesinde özetle; davalının müflis durumuna düşen müvekkili kooperatifin önceden beri üyesi olduğunu, kooperatif genel kurulunca belirlenen aidatları zaman zaman ödediğini, zaman zaman ödemediğini, ancak 2004 yılı Nisan ayından kooperatifin iflas tarihi olan Ekim 2006 ayına kadar hiç aidat ödemediğini, iflas kararı ile birlikte aidat ödemelerinin ortadan kalktığını, davalının önceye ait aidat borçlarını ifaya kadar kararlaştırılan gecikme faizi ödeme yükümlülüğünün devam ettiğini, kooperatifin her yıl genel kurulunda o yıla ait aylık aidat ile ödenmemesi durumunda aylık yüzde kaç gecikme faizi alınacağının karara bağladığını, 2004 yılından bu yana aylık aidatların 500,00-TL'sinin ve aylık gecikme faiz oranının %10 olarak tespit edildiğini, bu nedenle fazlaya mütedair hakları saklı kalmak kaydıyla davalının Nisan 2004 ile Eylül 2006 tarihleri arası aidat olarak 10.000,00-TL’nin genel kurul kararı uyarınca aylık %10 gecikme zammı, yasal faizi, masraf ve vekalet ücretinin davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -98,6 +108,8 @@ Eldeki davada; davacı tarafından 25/04/2011 tarihinde açılan dava ile 2004 y
 
 ## İzmir BAM 17. HD 2022/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796123000)
+
 Davacı ... vekili Mahkememize verdiği 01/11/2021 tarihli dilekçesinde; müvekkilinin iş akdinin 25/03/2015 tarihinde sona erdirildiğini işçi alacaklarının tahsili amacıyla İzmir 3. İş Mahkemesinde dava açıldığını, Mahkemenin 27/05/2021 tarihli 2019/540 Esas 2021/302 Karar sayılı kararı ile müvekkilinin 59.384,56 TL işçilik alacağı olduğuna karar verildiği, ilamın İzmir 14. İcra Müd'nün 2017/16193 Esas sayılı dosyasında takibe konu edildiğini, günümüz tarihi itibariyle dosya borcunun 72.967,45 TL olduğunu belirtmiş, alacakların işçilik alacağı olduğu dikkate alınarak müdahale kararı verilmesini talep etmiştir.
 
 …
@@ -105,6 +117,8 @@ Davacı ... vekili Mahkememize verdiği 01/11/2021 tarihli dilekçesinde; müvek
 İstanbul Anadolu 1. ATM'nin 2020/685 sayılı dosyasının incelemesinde; davacının ... AŞ, davalıların ... AŞ, ile ... Kooperatifi, davanın taraflar arasında münakit Kadıköy 5. Noterliğinin 02455 yevmiye nolu 22/03/2019 tarihli düzenleme şeklinde arsa sahibinin tefriş işlerinin alt yüklenici tarafından yapılması karşılığında satış vaadi ve arsa devri karma inşaat sözleşmesinin temerrüt nedeni ile feshi ile sözleşmenin ifasından kaynaklı fazlaya ilişkin haklar saklı kalmak üzere 5.380.915,75 TL alacağın sözleşmenin yüklenicinin sorumluluğu başlıklı maddesinin C bendi gereği aylık %2 gecikme faizi ile birlikte tahsili davası olduğu, dosyanın halen derdest olup duruşma gününün 30/03/2022 günü saat 13:45 'e bırakıldığı belirlenmiştir.
 
 ## İstanbul BAM 45. HD 2022/1210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828819800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...
 
@@ -126,6 +140,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istin
 
 ## İzmir BAM 20. HD 2022/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789311300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı Tasfiye Halinde ...Kooperatifi’nin üyesi bulunduğunun tespitini ve bu tespitin kooperatif kayıtlarına düzeltilerek işlenmesine ayrıca mahkeme giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesini arz ve talep etmiştir.
 
 …
@@ -144,6 +160,8 @@ kaydının yapılabileceğinin ihtar edildiği; davacının söz konusu ihtar ü
 
 ## İstanbul BAM 17. HD 2022/954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803204100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı kooperatifin 1.700,00 TL aidat alacağı bulunduğu, kooperatifin ancak yasal faizin iki katını geçmemek üzere temerrüt faizi talep edebileceği gerekçesiyle davanın kısmen kabulü ile takibin davalının 1.700,00 TL aidat alacağı ve 51,35 Tl gecikme tazminatı olmak üzere toplam 1.751,35 TL alacak yönünden takibe itirazının iptali ile bu miktar yönünden takibin devamına, fazla talebin reddine, alacağın bilirkişi incelemesi ile belirlenmesi nedeniyle davacının icra tazminatı talebinin ise reddine karar verilmiştir.
 
 …
@@ -160,6 +178,8 @@ Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun yukarıda 4. madde de belirtilen nedenler ile KABULÜ ile, İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2016/499 Esas, 2018/962 Karar ve 15/10/2018 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765232100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalının davacı kooperatifin üyesi olarak kayıtlı olduğu, 02.06.2007, 22.06.2008 ve 04.12.2011 tarihli genel kurul kararlarında alınan aidat kararları gereği davacı kooperatife 4.960,00 TL aidat borcunun bulunduğu, belirlenen alacağa tahakkuk ettikleri dönemde geçerli olan kooperatif genel kurul kararlarında öngörülen temerrüd faizinin -yasal faiz oranının %100'ünü aşmamak koşuluyla-uygulanmasının gerektiği gerekçesiyle davanın 4.960,00 TL üzerinden kabulüne, 30,00-TL'nin 30/07/2007, 30,00-TL'nin 30/08/2007, 30,00-TL'nin 30/09/2007, 30,00-TL'nin 30/10/2007, 30,00-TL'nin 30/11/2007, 30,00-TL'nin 30/12/2007, 30,00-TL'nin 30/01/2008, 30,00-TL'nin 28/02/2008, 30,00-TL'nin 30/03/2008, 30,00-TL'nin 30/04/2008, 30,00-TL'nin 30/05/2008, 30,00-TL'nin 30/06/2008, 400,00-TL'nin 30/07/2008, 400,00-TL'nin 30/08/2008, 400,00-TL'nin 30/09/2008, 400,00-TL'nin 30/10/2008, 300,00-TL'nin 30/01/2012, 300,00-TL'nin 30/02/2012, 300,00-TL'nin 30/03/2012, 300,00-TL'nin 30/04/2012, 300,00-TL'nin 30/05/2012, 300,00-TL'nin 30/06/2012, 300,00-TL'nin 30/07/2012, 300,00-TL'nin 30/08/2012, 300,00-TL'nin 30/09/2012, 300,00-TL'nin

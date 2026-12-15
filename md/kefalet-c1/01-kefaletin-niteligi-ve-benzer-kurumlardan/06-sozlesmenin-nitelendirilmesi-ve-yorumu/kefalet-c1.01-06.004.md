@@ -49,6 +49,8 @@ içerisinde olduğuna dair beyanda bulunduğu görülmüş olup, taraflar arası
 
 ## İstanbul BAM 14. HD 2024/1333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072347300)
+
 …
 
 : Dava, davalı bankaca davalı aleyhine başlattığı kambiyo senedine özgü icra takibi nedeniyle davacının borçlu olmadığının tespiti ve yapılan ödemenin istirdatına ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın reddine karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.... sayılı dosyasının incelenmesinde; davalı banka tarafından borçlusu ...ve .... Şirketi olan 22.06.2012 düzenleme 03.08.2015 ödeme tarihli 78.400,00 TL bedelli bonoya dayalı olarak borçlu ve aval verenler, ..., ... ve ....aleyhine 77.400,00 TL'si asıl alacak olmak üzere toplam 78.216,49 TL'nin tahsili amacıyla takip başlatıldığı görülmüştür. Takip sonrası, süresinde icra mahkemesinde itiraz edilmediği gibi daha önce bir menfi tespit davası açılmamıştır.
@@ -67,6 +69,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddes
 
 ## İstanbul BAM 14. HD 2024/1309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071501400)
+
 Noterliğinde aynı nitelikte ihtarnameyi düzenleyerek gönderdiği, ihtarname sonrasında alacağın tahsili amacıyla davacı tarafça .... sayılı dosyasında davalılar hakkında icra takibi başlatıldığı, takip alacağı olarak 5.104.575,00 TL ana para, 139.628,00 TL işlemiş faiz, 6.786,49 TL ... olmak üzere toplam 5.380.555,02 TL gösterildiği, aynı talepte teminat mektupları toplamı olan 540.000,00 TL'nin depo edilmesinin talep edildiği, harca esas değerin 5.920.555,02 TL olarak belirtildiği davalıların itirazı üzerine, davacı vekili tarafından 17.04.2019 tarihinde İİK 67.maddesi gereğince itirazın iptali davasını açtığı, itirazın iptali davasının fazlaya ilişkin haklar saklı tutulmak kaydı ile 100.000,00 TL üzerinden kısmi dava olarak açıldığı, davacı vekili yargılama aşamasında 25.12.2019 tarihli ıslah dilekçesi ile takip talebinde alacak miktarlarının 5.920.555,02 TL olması ve banka alacağının takip tarihi itibariyle dava konusu olduğunu belirterek 5.820.555,02 TL bedel üzerinden ıslah ettiği anlaşılmıştır.
 Davalı borçluların icra takibine yapmış oldukları itirazlarına dair dilekçenin alacaklı borçluya tebliğine ilişkin dosyada tebligat parçasının bulunmaması ve ayrıca takip tarihi ve ıslah tarihi arasındaki geçen sürede dikkat edilerek ıslah tarihi itibariyle İİK'nın 67 maddesi gereğince hak düşürücü süre içerisinde ıslahın gerçekleştirilmiş olduğunun kabulü uygun görülmüştür (Yargıtay 6. Hukuk Dairesinin 2022/1274 Esas, 2023/2273 Karar ve 08.06.2023 tarihli emsal kararı).10.02.2020 tarihli bilirkişi raporunda; davalılarda....
 
@@ -78,6 +82,8 @@ davalıların bu sözleşmeleri müşterek borçlu müteselsil kefil olarak imza
 HÜKÜM:Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararın vekalet ücreti yönüden düzeltilmek üzere kaldırılmasına …
 
 ## Ankara BAM 21. HD 2024/1234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103374600)
 
 Davalı vekili cevap dilekçesinde özetle; zaman aşımı süresinin geçtiğini, davacının kefaletinin geçerli olduğunu bildirerek davanın reddini istemiştir.
 
@@ -101,6 +107,8 @@ sayfasında asıl borçlu ve kefilin imzasının bulunmadığı, iş bu ilk sayf
 
 ## İzmir BAM 11. HD 2024/1178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044783700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davaya konu kredinin imzalandığı 28/02/2012 tarihi itibarıyla somut uyuşmazlıkta uygulanması gereken 818 sayılı BK'nun kefaletin şekil şartlarına ilişkin 484.
 
 …
@@ -112,6 +120,8 @@ Somut olayda, kredinin imzalandığı 28/02/2012 tarihi itibarıyla somut uyuşm
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010022900)
 
 G E R E K Ç E: Dava, Faktoring Sözleşmesinden kaynaklanan icra takibine sözleşmede kefil olarak imzası bulunan davalıların itirazlarının iptali davasıdır.Mahkemece davanın reddine, davacı aleyhine kötüniyet tazminatına hükmedilmesine yer olmadığına karar verilmiş, karara karşı davacı vekili ile davalı ...mirasçısı dahili davalı ... istinaf kanun yoluna başvurmuşlardır. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davacı vekilinin istinaf talepleriyle ilgili yapılan incelemede; davacı ile dava dışı şirket arasında imzalanan 26/07/2013 tarihli Faktoring Sözleşmesinde davalılar ...’in kefil sıfatıyla imzalarının mevcut olduğu tespit edilmişse de, davalılar imza dışındaki kefalete ilişkin yazı ve rakamların kendileri tarafından yazılmadığını iddia ederek takibe itiraz etmişlerdir.Kefalet Sözleşmesinin imzalandığı tarihte yürürlükte olan 6098 sayılı TBK 583 maddesi uyarınca "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz.
 Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır. Kendi adına kefil olma konusunda özel yetki verilmesi ve diğer tarafa veya bir üçüncü kişiye kefil olma vaadinde bulunulması da aynı şekil koşullarına bağlıdır. Taraflar, yazılı şekle uyarak kefilin sorumluluğunu borcun belirli bir miktarıyla sınırlandırmayı kararlaştırabilirler. Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumluluğunu artıran değişiklikler, kefalet için öngörülen şekle uyulmadıkça hüküm doğurmaz." Türk Borçlar kanunu 12.maddesi uyarınca "Sözleşmelerin geçerliliği, kanunda aksi öngörülmedikçe, hiçbir şekle bağlı değildir. Kanunda sözleşmeler için öngörülen şekil, kural olarak geçerlilik şeklidir.
@@ -139,6 +149,8 @@ yönde emsal Yargıtay 15. Hukuk Dairesinin 2016/4073 Esas- 2018/1571 Karar say�
 Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014088300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı ... 04.06.2010 tarihli 40.000.000,00 TL limitli Genel Kredi Sözleşmesi imzalandığını, bu sözleşme gereğince davalı şirkete kredi hesabı açıldığını, kredi kullandırıldığını, ayrıca kredi borçlusu lehine EPDK'ya hitaben 14/03/2008 tarihli ... no'lu 412.800,00 TL bedelli teminat mektubu verildiğini, diğer davalıların da bu sözleşmenin müşterek ve müteselsil kefil olduklarını teminat mektubunun halen meri olup, sözleşme gereği komisyonların tahakkuk ettiğini, borçluların sair kredi borçlarını ödememeleri üzerine teminat mektubu bedelinin nakit blokesini talep etme zorunluluğunun doğduğunu, davalıların taahhüt ve yükümlülüklerini yerine getirmemeleri, devre komisyonlarının ödenmemesi üzerine alacaklarının tahsiline teminen Ankara 18.
 

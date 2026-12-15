@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/1482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072557000)
+
 Maddesinde; "Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır (...) Ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmaz." düzenlemesinin bulunduğu anlaşılmaktadır.
 İncelenen Ticaret Sicil Müdürlüğü kayıtlarına göre, davalının 15.11.2013 tarihinde, yani kredi sözleşmesinin imzalanmasından sonra şirket ortağı olduğu, kefalette eş rızasının gerekli olduğu sonucuna varılmıştır. Eş rıza belgesi aslı getirtilerek yaptırılan imza incelemesi sonucu alınan 03.08.2021 ve 21.12.2021 tarihli raporlara göre; inceleme konusu 23.08.2013 tarihli eş rıza belgesinde ...'a atfen atılmış imzanın, kişiye ait mevcut karşılaştırma imzalarına kıyasla, ...'un eli ürünü olmadığı, takliden atıldığı mütalaa edilmiştir. İtiraz üzerine alınan 17.05.2022 tarihli Adli Tıp Kurumu, Fizik İhtisas Dairesi raporuna göre de; inceleme konusu belgede ... adına atılı majiskül "..." harfi ve yatay çizgilerden oluşan imzanın teşhise götürecek önemli karakteristik materyal ve yazı unsuru içermeyen, tersimi basit, taklidi kolay imza olması nedeniyle söz konusu imzanın aidiyetinin, bu meyanda sorulduğu üzere ...'un eli ürünü olup olmadığının tespit edilemediği anlaşılmıştır.
 
@@ -32,6 +34,8 @@ Mahkememizce yapılan yargılama, toplanan taraf delilleri, hükme elverişli bu
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088252500)
 
 Dava; taraflarca akdedilen Borç Tasfiye Protokolün zorla imzalatılması nedeniyle uğranılan zararın tazmini istemine ilişkindir.
 
@@ -45,6 +49,8 @@ Davacı tarafın protokolün zorla imzalatıldığı yönündeki iddialarını i
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/1448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076357700)
 
 Davalı vekili cevap dilekçesinde özetle; Davacı bankanın müvekkilleri hakkında Gebze 4.
 
@@ -62,6 +68,8 @@ Somut olayda; Davacı ile davalı asıl borçlu ... arasında genel kredi sözle
 
 ## İstanbul BAM 43. HD 2024/1433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081485200)
+
 …
 
 : Dava, genel kredi sözleşmesi kapsamında kullandırılan krediden kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, davalı kefilin borçtan sorumlu olup olmadığı noktasındadır. Davacı banka ile dava dışı ... arasında 13/05/2008 tarihinde 150.000,00 TL limitli genel kredi sözleşmesi imzalanmış ve davalı bu sözleşmeye aynı tarihte 150.000,00 TL limit ile müteselsil kefil olmuştur.Davacı banka tarafından kredi borçlusu ve davalı muhatabına çekilen Kahramanmaraş ... Noterliğinin 26/08/2015 tarih ve ... YN'lu ihtarnamesi ile kredi hesabının kat edildiği ve kredi borcunun ödenmesi ihtar olunmuştur. Davacı takip alacaklısı tarafından, kredi borçlusu ve davalı takip borçlusu hakkında, İstanbul ... İcra Müdürlüğü'nün ...
@@ -76,6 +84,8 @@ Buna göre, likit bir alacaktan söz edilebilmesi için ya alacağın gerçek mi
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı ve davalı vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068511500)
 
 Sayılı ilamı ile davacı tarafın takip konusu genel kredi sözleşmesinden dolayı davalılardan bilirkişi tarafından tespit edilen miktar ve faiz oranı yönünden alacaklı olduğunu ispat ettiği anlaşılmakla, düzenlenen uzman bilirkişi raporunun da mahkememizce dosya kapsamına uygun olması ve denetime elverişli bulunması nedeniyle hükme esas alınarak davacı tarafın davalılardan takip konusu genel kredi sözleşmesinden dolayı davacı bankanın davalı borçlu hakkında başlattığı icra takibi kısmen haklı olup, bilirkişi tarafından tespit edilen alacak kalemleri doğrultusunda; davanın kısmen kabulü ile; davalıların İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı takip dosyasına yapmış olduğu itirazın kısmen ayrı ayrı iptali ile, takibin 31.983,84 TL asıl alacak, 653,06 TL işlemiş faiz, 32,65 TL BSMV, olmak üzere toplam 32.669,55 -TL üzerinden takip tarihinden borç tamamen ödeninceye kadar 19.421,42 TL matrah üzerinden %46,80 ve 12.570,40 TL matrah üzerinden %33 temerrüt faizi ile faizin %5 gider vergisi ile birlikte tahsilde tekerrür olmamak kaydıyla aynen devamına, fazlaya ilişkin istemin reddine, asıl alacak likit olduğundan asıl alacağın %20'si (6.396,76 TL) oranındaki icra inkar tazminatının davalılardan alınarak davacıya verilmesine karar verilmiştir. İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesinin 02/03/2023 tarihli 2021/333 E. 2023/361 K. Sayılı ilamı ile; "davalılar ... ve ...'in istinaf başvurularının HMK'nın 349/2. maddesi gereğince feragat nedeniyle reddine, Davalı ...'in istinaf başvurusu yönünden; Mahkemece alınan bankacı bilirkişi raporunda icra takibi ile talep edilen alacak kalemlerinin ayrıştırıldığı, asıl alacak içerisinde sekiz adet çekin ödenen yasal sorumluluk bedellerinin bulunduğu tespit edilmiştir.
@@ -94,6 +104,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 
 ## Ankara BAM 21. HD 2024/1192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091630100)
+
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... Şubesi ile dava dışı ... İnş.
 
 …
@@ -111,6 +123,8 @@ Tüm dosya kapsamı, istinaf nedenleri ve yasal mevzuat birlikte değerlendirild
 arasında tanzim olunan ve icra takibine konu edilen genel kredi sözleşmesi uyarınca davalı kefillerin sorumluluğunun bulunup bulunmadığı hususunda toplandığı görülmüştür.
 
 ## Ankara BAM 21. HD 2024/1189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090567700)
 
 Mahkemece; davalının icra idaresinin yetkisine itiraz ettiği ve ikametgahının Yahyalı olduğu, Yahyalı icra dairelerinin yetkili olduğundan, genel kredi sözleşmesinde yetkiye dair anlaşma maddesi dava dışı asıl borçlu tacir olmadığından ve geçerli olamayacağından, usule uygun bir takip bulunmadığından davanın usulden reddine karar verilmiştir.
 
@@ -133,6 +147,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi'nin 10/05/2022 tarih ve 2021/298 Esas 2022/35
 
 ## Ankara BAM 21. HD 2024/1153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095183900)
+
 Davalı vekili cevap dilekçesinde özetle; sözleşmelerin geçerli olduğunu, müvekkilinin takip konusu alacağını teşkil eden kalemlerin dayanağının 07/05/2010 tarihli genel kredi sözleşmesi olduğunu, davacının müteselsil kefil olduğu her iki genel kredi sözleşmesi için ayrı ayrı icra takibi başlatıldığını bildirerek davanın reddini istemiştir.
 
 …
@@ -149,6 +165,8 @@ Bu durumda mahkemece, dava konusu Ankara 23. İcra Müdürlüğünün 2015/414 s
 
 ## Ankara BAM 21. HD 2024/1123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083489700)
+
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin kefil olma iradelerinin bulunmadığını, sözleşmelerdeki imzalara itiraz ettiklerini, el yazılarının müvekkillerinin elinden çıkmadığını, ipotek verme iradesi ile işlem yaptıklarını, ipotek limitlerinin borçtan düşülmediğini, faiz oranlarının fahiş olduğunu, banka tarafından faize faiz işletildiğini bildirerek davanın reddine, % 20 oranında kötü niyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -162,6 +180,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Bu durumda, davalılar ... ve ...'in, genel kredi sözleşmesinin kefalet kısmındaki kefalet türünün kendi el yazıları ile yazılması gereken kısımlarında bu ibarenin yer almaması sebebi ile kefilliklerinin adi kefalet olduğunun kabulü gerekirken, Bölge Adliye Mahkemesince 6102 sayılı Kanun'un 7 nci maddesinde düzenlenen teselsül karinesi gereği müteselsil kefil olduklarının kabulü ile yazılı şekilde karar verilmesi doğru olmamış, kararın adı geçen davalılar yararına bozulması gerekmiştir." gerekçeleriyle bozulmak suretiyle dosya Dairemize gönderilmiş olup, Dairemizce usul ve yasaya uygun bulunan Yargıtay bozma ilamına uyulmasına karar verilmiştir.
 
 ## Erzurum BAM 1. HD 2024/1071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036202600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ...'ın Erzurum ili ... ilçesi ... Mah. ...Apt. Kat: .. / .../Erzurum adresindeki daire, hali hazırda Erzurum ili ...
 
@@ -186,6 +206,8 @@ Davacı vekilinin, Erzurum Asliye Ticaret Mahkemesi'nin 2021/310 Esas - 2021/409
 
 ## Erzurum BAM 3. HD 2024/1017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031287500)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı borçlu ... ... Teks. Nakl.
 
 …
@@ -204,6 +226,8 @@ Kefillerin sorumlu olduğu miktar açısından, kefalet sözleşmesinin kuruldu�
 kararının kaldırılmasına, yeniden hüküm kurularak aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2024/1016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044258100)
 
 …
 

@@ -51,6 +51,8 @@ HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kar
 
 ## Ankara BAM 21. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209844200)
+
 Davalılar cevap dilekçesinde özetle; Ankara Gayrimenkul Satış İcra Dairesi 2019/141 E. sayılı dosyadan ipoteğin paraya çevrilmesi yoluyla takip sebebiyle ipotekli gayrimenkulün satış aşamasında olduğunu, mükerrer takip ve mükerrer tahsilat durumu olduğundan davanın bu yönüyle de reddi gerektiğini, ipotek üst limitinin 700.000,00 TL olup bu bedelin gayrimenkul ipoteği ile teminat altına alındığını, geri kalan kredi borçlarından, kefil ...'ın şahsi sorumluluğu bulunmadığını, talep edilen işlemiş ve işleyecek faiz miktar ve oranının da haksız ve fahiş olduğunu, ayrıca ipotek sözleşmesinin teminat olarak verildiği kredi borcunun 700.000,00 TL olup işbu alacakla ilgili yasal takibe geçildiğini, taraflarınca bu takibe itiraz ve şikayet yoluna başvurulduğunu, yapılan takibin haksız ve mesnetsiz olduğunu, derdestlik söz konusu olduğundan alacaklının iki takipten birinden feragat etmemesi halinde mükerrer tahsil söz konusu olacağını savunarak davanın reddini istemişlerdir.
 
 …
@@ -71,6 +73,8 @@ Davalı kefilin Temerrüt tarihinin belirlenmesine ilişkin istinaf itirazının
 
 ## Ankara BAM 21. HD 2025/901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177478300)
+
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... şubesi ile davalı ... ...
 
 …
@@ -89,6 +93,8 @@ TBK'nun 586. maddesi uyarınca kefil, müteselsil kefil sıfatıyla veya bu anla
 
 ## İstanbul BAM 14. HD 2025/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160018100)
+
 Somut olayda davacı, genel kredi sözleşmesinden doğan borcun ödenmemesi üzerine müteselsil kefil olan davalılar ile asıl borçlu şirket aleyhine başlattığı icra takibine itiraz edilmesi üzerine eldeki davayı açmış olup dosya kapsamına göre, davacı ile dava dışı asıl borçlu arasındaki genel kredi sözleşmesine davalı...'ın müteselsil kefil olduğu, davalı müteselsil kefilin 300.000 TL limitle sözleşmeyi müteselsil kefil sıfatıyla imzaladığı, müteselsil kefil olduğu miktarın, müteselsil kefil ibaresinin ve kefalet tarihinin davalı müteselsil kefil... tarafından el yazısı ile yazıldığı ve imzalandığı, bu bilgilere göre TBK'nın 583/1 maddesine göre davalı...'ın müteselsil kefaletinin geçerli olduğu anlaşılmıştır. Ayrıca, davalının, müteselsil kefaletin tesis edildiği tarihte ticaret sicil kayıtlarına göre asıl borçlu davalı ...
 Şirketi'nin aynı zamanda ortağı olduğu, bu sebeple TBK'nın 584/3 maddesi uyarınca eş rızasına da gerek bulunmadığı anlaşıldığından, kefaletin geçersiz olduğu yönündeki istinaf sebepleri yerinde görülmemiştir.Türk Borçlar Kanunu'nun (TBK) 20 vd. maddelerinde düzenlenen genel işlem koşullarına ilişkin hükümler tacirler hakkında da geçerli olmakla birlikte genel işlem koşullarının TTK'nın 18/2 maddesinde düzenlenen her tacirin, ticaretine ait bütün faaliyetlerinde basiretli bir iş adamı gibi hareket etme yükümlülüğü ile birlikte değerlendirilmesi gerekir.Genel işlem koşulları, bir sözleşme yapılırken düzenleyenin, ileride çok sayıdaki benzer sözleşmede kullanmak amacıyla, önceden, tek başına hazırlayarak karşı tarafa sunduğu sözleşme hükümleridir. Buna göre bir sözleşmede genel işlem koşulları bulunması bu düzenlemeleri geçersiz kılmaz. Ancak sözleşme kapsamındaki karşı tarafın menfaatine aykırı genel işlem koşullarının geçerli olması, sözleşmenin yapılması sırasında düzenleyenin karşı tarafa, bu koşulların varlığı hakkında açıkça bilgi verip, bunların içeriğini öğrenme imkânı sağlamasına ve karşı tarafın da bu koşulları kabul etmesine bağlıdır.
 
@@ -97,6 +103,8 @@ Somut olayda davacı, genel kredi sözleşmesinden doğan borcun ödenmemesi üz
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı ... vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2025/802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160016500)
 
 Sözleşmenin niteliğine ve işin özelliğine yabancı olan genel işlem koşulları da yazılmamış sayılır.Somut olayda davalıların ortağı olduğu şirketin kullandığı ticari kredi sözleşmesini imzalayan davalıların şirketi adına bu krediyi kullandıkları, genel kredi sözleşmesindeki hüküm ve koşulların tüm bankacılık işlemlerinde yaygın olarak kullanıldığı gözetildiğinde ortağı ve yöneticisi oldukları şirket adına ticari kredi sözleşmesi imzalayan davalıların sözleşme şartlarını basiretli bir iş adamı gibi davranarak incelemiş olması gerekir. Bir diğer deyişle, sözleşmenin imzası öncesinde davalıların imzasını taşıyan sözleşme öncesi bilgilendirme formuna göre sözleşme öncesinde bilgilendirme yapılarak sözleşme içeriğini öğrenme imkanı sağlandığı,kefalete ilişkin hükümlerini okuyarak bilgilendirildiği, yükümlülüklerini anlayarak müzakere etmek suretiyle kabul ettiğini imzaları ile teyit ettikleri anlaşılmakla, davalı kefillerin sözleşme ve içeriğindeki genel işlem koşulu niteliğinde bulunan hükümler bakımından yeterince bilgilendirildiği anlaşılmaktadır. Bu sebeple aksi yöndeki davalılar vekilinin istinaf nedeni yerinde görülmemiştir. Davacı banka ile dava dışı ... Şti.
 18.09.2017 tarihinde 1.400.000 TL tutarlı genel kredi sözleşmesi imzalamış, davacı banka tarafından akdedilen genel kredi sözleşmesi kapsamında dava dışı borçlu şirkete ticari kredi kullandırılmıştır.Davalılar, bu sözleşmeye kredi limiti kadar müteselsilen kefil olmuşlardır.TBK'nın 583/1.maddesine göre kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır.
@@ -114,6 +122,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle;Davalılar vekilinin ileri sürdüğ
 
 ## Ankara BAM 21. HD 2025/769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158544000)
+
 Davalılar ... ..., ... ... ... ve ... ... vekili vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, kredi sözleşmelerinde temerrüt halinin bulunmadığını, kredi borçlusu hakkında konkordato talebiyle ilgili geçici mühletin verilmesiyle kredi sözleşmesinin sonlandırıldığını ve kefillere karşı takibe geçildiğini, borçlunun temerrüte düşmediğini, bu sebeple davanın reddine karar verilmesini istemiştir.
 
 …
@@ -126,12 +136,16 @@ Hal böyle olunca, mahkemece takip tarihi itibarıyla bilirkişi raporu ile tesp
 
 ## İstanbul BAM 13. HD 2024/918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036086900)
+
 DELİLLERİN DEĞERLENDİRİLMESİ: Dava; davacı ... Bankası A.Ş ile davalı şirket arasında imzalanan, diğer davalıların müşterek borçlu ve müşterek kefil olduğu GKS'den kaynaklanan alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine takibin davalı asıl borçlu ... San. Ve Tic. Ltd. Şti yönünden toplam: 24.807,26-TL üzerinden davalı müteselsil kefiller ... ve ... yönünden toplam: 67.408,15 TL. Üzerinden devamı talebiyle açılan itirazın iptali davasıdır. İlk derece mahkemesince yapılan yargılama sonucunda 24/01/2024 tarih ve 2021/850 Esas - 2024/43 Karar sayılı karar ile; " 1-İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında davalıların yaptığı itirazın kısmen iptali ile; (İstanbul ... İcra Müdürlüğünün ... sayılı takip dosyası ile tahsilde tekerrür etmemek kaydıyla) Takibin asıl borçlu ... San. Ve Tic. Ltd. Şti yönünden; 12.439,41 TL asıl alacak, 559,47 TL işlemiş faiz, 27,97 TL BSMV olmak üzere toplam 13.026,85 TL alacak üzerinden devamına; asıl alacağa takip tarihinden itibaren yıllık %43,20 oranında temerrüt faizi ve işleyecek faizin %5'i oranında BSMV uygulanmasına, fazlaya ilişkin istemin reddine, Takibin müteselsil kefil ... ve ... yönünden;
 34.059,85 TL asıl alacak, 30.245,14 TL işlemiş faiz, 1.535,59 TL BSMV (taleple bağlı kalınarak) olmak üzere toplam 65.840,58 TL alacak üzerinden devamına; asıl alacağa takip tarihinden itibaren yıllık %43,20 oranında temerrüt faizi ve işleyecek faizin %5'i oranında BSMV uygulanmasına, fazlaya ilişkin istemin reddine, 2-Likit alacağa vaki haksız itiraz nedeniyle, İİK'nın 67/2.maddesi uyarınca hükmedilen alacak miktarlarının %20 oranına tekabül eden 2.487,88 TL icra inkar tazminatının davalı ... San. Ve Tic. Ltd. Şti, 6.811,97 TL davalı ... ve ...'dan alınarak davacıya verilmesine, 3-Fazlaya ilişkin istemlerin reddine, " karar verilmiş ve karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur. 29906 Sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı kanunun 41. maddesi ile değişik HMK'nun 341/2 maddesi hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2024 yılı için HMK'nun 341/2. maddesindeki kesinlik sınırı 28.250,00-TL olmuştur. Davacı vekili dava dilekçesi ile;
 Davalıların icra takibine yapmış oldukları itirazın iptali ile TAKİBİN Davalılar ...- ... bakımından; 35.160,75 TL asıl alacak + 30.711,81 TL işlemiş faiz + 1.535,59 TL BSMV olmak üzere toplam 67.408,15TL. Üzerinden, Davalı ... San. ve Tic. Ltd. Şti. bakımından ise; 12.511,23 TL asıl alacak + 11.710,51 TL. işlemiş faiz + 585,52 TL. BSMV olmak üzere toplam: 24.807,26 TL. Üzerinden devamına karar verilmesini talep etmiştir. Yukarıda belirtilen alacak tutarları ve her bir davalı yönünden mahkemece kabul edilen miktarlar göz önüne alındığında, davacı vekili tarafından Davalılar ...- ... bakımından ret edilen ( 67.408,15 TL. - 65.840,58 TL = ) 1.567, 57 TL. Yönünden, Davalı ... San. ve Tic. Ltd. Şti. bakımından ise ret edilen ( 24.807,26 TL. - 13.026,85TL. = ) 11.780,41 TL. Yönünden istinafa geldiği, karar tarihi itibariyle davacı vekili tarafından istinafa konu edilen ret edilen miktarlar HMK'nun 341/2. maddesindeki kesinlik sınırı 28.250,00-TL . nin altında kaldığı için davacı vekilinin istinafa konu ettiği ret edilen miktarlar yönünden ilk derece mahkemesi kararı kesin niteliktedir.
 Miktar olarak kesin nitelikteki karar ile ilgili olarak yerel mahkemece karara karşı kanun yolunun açık olduğunun belirtilmesinin de sonuca bir etkisi bulunmamaktadır. Bu nedenle, davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 341. ve 352/1 maddeleri gereğince usulden reddine karar verilmesi gerektiği kanaatine varılmış ve aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2024/900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051542800)
 
 Dava, TBK'nin 592 maddesi uyarınca borçludan teminata alınan kıymetli evrakların zamanında icra takibine konu edilmeyerek , gerekli özen gösterilmeyip davacının zarara uğratılması nedeniyle takipte kesinleşen kredi borcu için teminat olarak verilen 4 adet çek bedeli kadar borçlu olmadığının tespitine ilişkindir.
 
@@ -149,6 +163,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun
 
 ## İzmir BAM 11. HD 2024/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008866800)
+
 Dava, kefalet sözleşmesi kapsamında ödenen tutarın asıl borçludan rücuen tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -161,6 +177,8 @@ bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahk
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930111300)
 
 Dava, davalıların imzaladığı ileri sürülen genel kredi sözleşmesi çerçevesinde, davalı asıl borçlu ve davalı kefiller hakkında başlatılan takibe yönelik itiraz sonucunda duran takibin devamı için açılan itirazın iptali davasıdır.
 

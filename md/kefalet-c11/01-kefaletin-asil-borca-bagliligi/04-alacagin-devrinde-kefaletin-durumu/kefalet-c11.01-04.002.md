@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/4022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202029000)
+
 Mahkemece, iddia, savunma ve dosya kapsamına göre; şikayet olunan alacaklının icra dosyasında takibin durdurulmasına karar verildiği, bu sebeple hacizlerin düşmediği, yapılan sıra cetvelinin usul ve yasaya uygun olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
 
 …
@@ -31,6 +33,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre; şikayet olunan alacaklın�
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile kararın şikayetçi yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/5246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103100400)
 
 Davacı C.. B.., 20.000,00 TL araç kredisi kullandığını, A.. A..'ın da müşterek borçlu müteselsil kefil olduğunu, asıl borçlu olarak kredi borcunun ödenmemesine karşın, kefil aleyhine icra takibi başlatılarak 14.06.2006 tarihinden bu yana maaş haczi yoluyla kesinti yapıldığını,davalı banka tarafından aynı kredi sözleşmesine dayanarak ve aynı borç için değişik tarihlerde kendisi aleyhine de birden fazla takip ve dava açıldığını,asıl borcun üzerinde alacak talep ve tahsil edildiğini ileri sürerek, Ankara 20.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda 1. ve 2.bentlerde açıklanan nedenlerle temyiz edilen hükmü
 
 ## Yargıtay 12. HD 2013/30495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54096500)
+
 Alacaklının kambiyo senetlerine özgü haciz yolu ile başlattığı takibe dayanak bonolarda temlik alacaklısı D.B. San. A.Ş. ( yeni ünvanı ile D.G. İnş. A.Ş.) de, borçlu ile birlikte müteselsil kefil konumundadır. Türk Borçlar Kanunu'nun 167.maddesinde; ( B.K’nun 146. maddesi) "... borçlulardan herbiri alacaklıya yapılan ifadan birbirlerine karşı paylarla sorumludurlar …
 
 …
@@ -60,12 +66,16 @@ hükmü yer almaktadır. Buna göre alacaklı finansal kiralama şirketine borcu
 
 ## Yargıtay 8. HD 2013/19279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440443000)
+
 Şikayete konu takip dosyası incelendiğinde; 31.03.2008 tarihli genel ticari kredi sözleşmesinin banka ile asıl borçlu ... arasında düzenlendiği, ...'un ise müşterek borçlu ve müteselsil kefil olduğu,17.10.2008 tarihli kredi sözleşmesinin limitinin arttırılması sırasında ise ... ve ...'in 86.250 TL miktarında borca müşterek borçlu ve müteselsil kefil oldukları, 2908 yevmiye nolu 31.03.2008 tarihli limit ipoteğinin asıl borçlunun bankadan kullandığı ve kullanacağı ticari kredinin, doğmuş-doğacak tüm borçların teminatı olarak verildiği, noterde düzenlenen 14.12.2011 tarihli temlikname ile, ticari kredi işlemlerinden kaynaklı asıl borçlu ... üzerindeki 86.480 TL alacak ve bunu teminat altına alan ipotekle birlikte ...'e temlik edildiği, Örnek 6 nolu icra emrinde, müşterek borçlu-müteselsil kefil ...'in anılan ticari kredi ilişkisi sonucu ödenen miktar nedeniyle rücuan alacak açıklamasının bulunduğu, şikayetçi borçlu ...'ın ise ipotek konusu taşınmazı ipotekli olarak satın alan 3. kişi olduğu anlaşılmaktadır. Görüldüğü üzere ipotekli takibi yapan ... takibe konu alacağın doğduğu kredi sözleşmelerinde müşterek borçlu müteselsil kefil sıfatı taşımaktadır.
 Bir başka anlatımla alacaklı olarak takibini yaptığı alacağın aynı zamanda borçlusu durumundadır. Kefaleti nedeniyle yapılan ödemeler nedeniyle diğer borçlulara ancak ilamsız takip yoluyla rücu edebilir. İpoteğin paraya çevrilmesi yolu ile takip yapma hakkı bulunmamaktadır. Bu nedenle şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçe ile istemin reddi isabetsizdir.
 
 SONUÇ: Şikayetçi borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2012/12421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628788900)
 
 Genel kredi sözleşmesi müşterek müteselsil kefili ve ipotek veren malik-takip borçlusu ...'ün, ... Day. Tük. Mal. Tur. İnş. Taş. Mob. İth. İhr. San. ve Tic. Ltd. Şti.nin Türkiye Vakıflar Bankası TAO'dan kullandığı ve kullanacağı kredilerin 400.000 TL'sinin teminatını teşkil etmek üzere kurulan teminat ipoteğine dayalı olarak, kredi sözleşmesi müşterek müteselsil borçlusu olup, alacağı 9.3.2010 tarihli noterden düzenlenmiş temlik senedi ile temlik alan ...
 (...) tarafından sadece şikayetçi ... aleyhinde ipoteğin paraya çevrilmesi yolu ile ilamlı takip başlatıldığı; şikayetçinin, takip alacaklısı tarafından T.Vakıflar Bankası TAO. lehine tesis edilmiş olan teminat ipoteğine istinaden temlik alacaklısı olduğu iddiası ile hakkında takibe geçildiğini, alacağın muaccel olmadığı, ödeme emri yerine icra emri düzenlendiği, kredi sözleşmesi gereği kefalet edilen belirli bir borcun bulunmadığından bahisle takibin iptalini talep etmesi üzerine mahkemece, davacının hesap kat ihtarına itiraz etmediği, alacaklının İİK.nun 150/ı maddesi gereğince ilamlı icra takibi yapma hakkının bulunduğu, alacağın temlikinin geçerli olup temlik alan ...'ün sözleşmede müşterek borçlu ve müteselsil kefil sıfatının bulunması nedeniyle, kendi payına düşen miktar yönünden davanın kısmen kabulüne karar verildiği görülmektedir.
@@ -75,6 +85,8 @@ Genel kredi sözleşmesi müşterek müteselsil kefili ve ipotek veren malik-tak
 Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.nun 366. ve 6100 sayılı HMK.nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK.nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2012/9521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58415800)
 
 Mahkemece verilen kararın borçlular vekili tarafından temyizi üzerine, Dairemizin 03.11.2011 tarih ve 2011/27928 E, 2011/21616 K. sayılı kararı ile uyuşmazlık konusu değerin 4.420,00 TL'yi geçmediğinden bahisle mahkeme kararının temyiz kabiliyetinin bulunmadığından temyiz dilekçesinin reddine karar verilmiş ise de, muhtıra ile talep edilen alacağın kesinlik sınırının çok üstünde olduğu dikkate alındığında Dairemizin ret kararının maddi hataya müstenit bulunduğu anlaşıldığından alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 03.11.2011 tarih ve 2011/27928 E, 2011/21616 K. sayılı ret kararının kaldırılmasına oybirliği ile karar verildikten sonra alacaklı vekilinin 11.07.2011 tarihli temyiz dilekçesinin incelenmesine geçildi:
 
@@ -86,6 +98,8 @@ Alacaklının genel haciz yolu ile başlattığı takipte dayanak kredi sözleş
 SONUÇ :Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2011/12789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816040700)
 
 Davacı ... vekili davalıların kefil olarak imzaladıkları Genel Kredi Taahhütnamesine dayalı borcun ödenmemesi üzerine hesabı kat ederek alacağın tahsili için icra takibine giriştiklerini ileri sürerek davalıların itirazlarının iptalini talep ve dava etmiştir.
 
@@ -105,6 +119,8 @@ SONUÇ : Yukarıda açıklanan nedenle hükmün davacı yararına BOZULMASINA �
 
 ## Yargıtay 14. HD 2011/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766669500)
+
 Dava, ipotek şerhinin kaldırılması istemine ilişkindir.
 
 Davalı ..., bayisi olan ... A.Ş.’nin bayilik sözleşmesini dava dışı ...
@@ -121,6 +137,8 @@ toplanan deliller ve tüm dosya içeriğine göre davalılardan Total A.Ş.’ni
 
 ## Yargıtay 19. HD 2010/8643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816289500)
+
 Davalı vekili, müvekkilinin ... ... Bankası’ndan temlik aldığını, alacağının ödenmediğini, sunulan protokolün sahte olduğunu bildirerek davanın reddini istemiştir.
 
 Mahkemece, yapılan yargılama sonunda, davalının temlikname tarihinde dava dışı kredi borçlusu ... Emniyet’in kullandığı kredi ile ilgili olarak dava dışı bankaya ödediği miktara karşılık kredi borçlusunun mallarının satımından dolayı alacağını fazlasıyla karşıladığı gerekçesiyle davanın kabulü ile davacının icra takip dosyasından dolayı borçlu olmadığının tespitine, takibin iptaline, kötüniyetli takip yapıldığında asıl alacağın %40’ı oranında kötüniyet tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -132,6 +150,8 @@ Alacağın temliki için üzerinde tasarruf edilebilen bir alacak hakkı bulunma
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2007/11760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74004300)
 
 Takip alacaklısı olan A. D.. takip konusu ipoteğin kredi sözleşmesi kefili olup, bu ipoteği İş Bankası’ndan kefili olduğu kredi sözleşmesine konu borcun 63.798,38 YTL’sini ödemek suretiyle noterde düzenlenen 21.12.2005 tarihli temlik sözleşmesi ile devraldığı anlaşılmıştır. İş Bankası kredi alacağına ilişkin olarak kredi borçlularına ve ipotek verene (dolayısı ile A. D..’ye de) 23.11.2005 tarihinde hesap kat ihtarı göndermiş ve hesabın 61.665,12 YTL olduğu ve ödenmesi istendiği belirtilmiştir. Görüldüğü gibi takip alacaklısı ihtardan sonra kendisinin de müteselsilen sorumlu olduğu borca ilişkin ödeme yaparak ipoteği temliken almıştır. İpotek, alacaklının alacağını, bir taşınmazın değeri ve değer parçası ile teminat altına alır. Yalnızca bir kişisel alacağı teminat altına aldığından teminat altına aldığı alacağa bağlı bir haktır. Alacak miktarı azılırsa ipotekli taşınmazın sorumluluğu da azalır. Alacak mevcut değilse tescil edilmiş ipotek alacaklıya herhangi bir güvence sağlamaz. Dolayısı ile rehinli alacaklının rehin hakkını kullanabilmesi için kişisel alacağını ispat etmesi gerekir. Somut olayımızda takip alacaklısı A.
 D.. müteselsil kefili olduğu borcu ödeyerek yani bu borcu ifa ederek borcun teminatı olan ipotek hakkını temlik almıştır. Bu ödediği borç da kendisinin de müteselsil sorumluluğu vardır. Bu sorumluluk miktarı saptanmadan temlik aldığı alacağın tamamı üzerinden takip yapması mümkün değildir. Zira, bu durumda takip alacaklısı sorumlu olduğu müteselsil borçlu konumundan alacaklı konuma geçmiş olmaktadır ve böylece kendisinin sorumlu olduğu borçtan kurtulmuş olmaktadır ki bu yasal olarak mümkün değildir. Alacaklının müteselsil borçlu sıfatı ile sorumlu olduğu miktarın saptanması yargılamayı gerektirir. Bu yargılama dar yetkili icra mahkemesinde yapılamaz. Mahkemece işin halli yargılamayı gerektirdiğinden şikayetin kabulü ile takibin iptaline karar vermek gerekirken aksine düşünce ile şikayetin reddi isabetsizdir.
@@ -211,6 +231,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## İstanbul BAM 12. HD 2025/1855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183917900)
+
 Dava dışı temlik eden banka ile dava dışı ...arasında düzenlenen kredi sözleşmesi kapsamında 63035963 sayılı BCH kredisi kaynaklı 36.304,22-TL, kredi kartı kaynaklı 672,57-TL borcun ödenmemesi üzerine hesabın 16/02/2007 tarihinde kat edilerek, bu tutarın asıl borçlu yanında müteselsil kefil olduğundan bahisle davacıdan da talep edildiği ve İstanbul 6. İcra Dairesi'nin... Esas sayılı (Eski Esas no: ... Esas) sayılı icra takibinin başlatıldığı ve davacının itirazı üzerine takibin durduğu, temlik eden banka tarafından açılan İstanbul 3. İHM'nin 2009/384 E. Sayılı davada davacının itirazının 56.658,70-TL üzerinden kaldırılmasına karar verildiği, davacı borçlunun temyizi üzerine, davacı borçlunun kat ihtarına itiraz etmesi nedeniyle borçluya gönderilen hesap özetinin İİK'nın 68. maddesinde belirtilen belgelerden olmadığı gerekçesiyle verilen bozma kararı üzerine mahkemece 22/02/2018 tarihinde itirazın kaldırılması davasının reddine karar verildiği ve kararın kesinleştiği anlaşılmaktadır. Davacı, dava dışı ...ile temlik eden banka arasındaki kredi sözleşmesi kapsamında kefilliğinin bulunmadığını belirterek borçlu olmadığının tespitine karar verilmesini talep etmektedir.
 Bu durumda uyuşmazlık, davacının temlik eden bankaya karşı kefil olarak sorumluluğunun bulunup bulunmadığı hususundan kaynaklanmaktadır.Taraflar arasındaki geçerli bir borç ilişkisi bulunduğunu ispat yükü temlik alan davalı üzerinde olup, davalının öncelikle davacının kefil olarak sorumluluk altında bulunduğunu yazılı delillerle kanıtlamak zorundadır. Yargılama sırasında bankaya ve temlik alan davalıya müzekkere yazılması ve bu hususta davalı tarafa kesin süre verilmesi sonucunda davacının kefil olarak imzasını havi 19/08/2004 tarihli 1201973-5 hesap nolu 35.000-TL limitli kredi kartına ilişkin sözleşme ibraz edilmiştir. Bahsi geçen sözleşme kredi kartı ile ilgili olup 63035963 sayılı BCH kredisini kapsayan davacının kefil olduğu başkaca kredi sözleşmesi ibraz edilmemiştir. Bu durumda ispat yükü üzerinde olan davalı alacaklı, dava dışı ...'dan olan BCH kredisi alacağından davacının sorumluluğunu gerektirir kefalet ilişkisini ispat edememiştir.
 Bilirkişi tarafından yapılan incelemede davacının kredi kartından kaynaklanan alacak nedeniyle kefalete dayalı 1.012,31-TL alacak tespit edilmiş olup, davalının kredi kartı sözleşmesindeki kefil sıfatından kaynaklanan sorumluluğu bu tutarla sınırlıdır. BCH kredisi kaynaklı kefalet ilişkisi davalı alacaklı tarafından ispat edilemediğinden mahkemece davacının davalı alacaklıya 59.468,97-TL yönünden borçlu olmadığının tespitine karar verilmesinde bir isabetsizlik bulunmamaktadır.
@@ -220,6 +242,8 @@ Bilirkişi tarafından yapılan incelemede davacının kredi kartından kaynakla
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2025/1840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151111600)
 
 Maddesinin birinci fıkrasının (f) bendinden,( TTK madde 4/-f: Bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemeler) 22.11.2001 tarihli ve 4721 sayılı Türk Medeni Kanunu'nun , rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ile 969. Maddelerinden,19.10.2005 tarihli ve 5411 sayılı Bankacılık Kanunundan, (142.
 Maddesinde düzenlenenler hariç),23.02.2006 tarihli ve 5464 sayılı Banka Kartları ve Kredi Kartları Kanunundan 21.11.2012 tarihli ve 6361 sayılı Finansal Kiralama, Faktoring Finansman ve Tasarruf Finansman Şirketleri Kanunun'dan 06.12.2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanunundan 20.06.2013 tarihli ve 6493 sayılı Ödeme ve Menkul Kıymet Mutabakat Sistemleri Ödeme Hizmetleri ve Elektronik Para Kuruluşları Hakkındaki Kanun'dan Kaynaklanan ve asliye ticaret mahkemesinin görev alanına giren ticari davalara ve ticari nitelikteki çekişmesiz yargı kapsamında gelecek işlere, on veya daha fazla asliye ticaret mahkemesi bulunan yerlerde 6 ve 7 numaralı, bu kapsamda İstanbul Anadolu'da on üç asliye ticaret mahkemesi bulunması nedeniyle 6 ve 7 numaralı, asliye ticaret mahkemeleri, bu hususlarda ihtisas mahkemesi olarak görevlendirilmiştir.Somut olayda, dava konusu uyuşmazlık; iptali talep edilen Beyoğlu ... Noterliğinin 23/10/2023 gün ve ... yevmiye no ile yapılan temlik (devir) sözleşmesinin taraflarının davalılar olduğu, davacının kefili olduğu dava dışı müflis Şirketlere kullandırılmış nakdi / gayri nakit kredilerden kaynaklanan alacağı ... A.Ş.

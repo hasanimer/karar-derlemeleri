@@ -56,6 +56,8 @@ Davacının bu kararlar nedeniyle yoksun kaldığı özlük haklarının iadesin
 
 ## Danıştay 5. D. 2024/5210 E., 2024/13994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173589900)
+
 Davacı tarafından; Adli Yargı Testinde yer alan 11 numaralı Ceza Hukuku sorusunun Türk Ceza Kanunu’nun emredici hükümlerine, doktrinde kesin olarak kabul edilen görüşlere, ÖSYM’nin Soruların Hazırlanması, Soru Havuzunun Oluşturulması ve Soruların Güvenliğinin Sağlanmasına İlişkin Yönetmeliğine açık bir şekilde aykırı olduğu; Bilirkişi Raporu içerisinde birbiriyle açık bir şekilde çelişen hukuki dayanaktan yoksun değerlendirmeler yapıldığı, sınava giren hiçbir aday tarafından öngörülmesine imkan bulunmayan varsayımsal ifadeler kullandığı, Kanun'un emredici hükümleri ile Rapor içerisinde açık bir şekilde belirtilip Bilirkişi tarafından da kabul edilen doktrinsel görüşlerin Rapor'un sonuç kısmında yok sayıldığı; Sınavın Ortak Alan Bilgisi Testinde yer alan 34., Genel Yetenek ve Genel Kültür Testinde yer alan 13., 15., 18., ve 24. soruların ise Soruların Hazırlanması, Soru Havuzunun Oluşturulması ve Soruların Güvenliğinin Sağlanmasına İlişkin Yönetmelik hükümlerine aykırı olduğu iddia edilmektedir.
 
 …
@@ -72,6 +74,8 @@ Davalı tarafından; sınav soruların hazırlık aşamasında, alanlarında yet
 
 ## Danıştay 2. D. 2023/6345 E., 2024/2906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092384700)
+
 Dosyadaki bilgi ve belgelerin incelenmesinden; Eskişehir Osmangazi Üniversitesi ... Daire Başkanlığında daire başkanı kadrosunda görev yapmakta olan davacının; hakkında yürütülen ceza kovuşturması neticesinde, ... Asliye Ceza Mahkemesinin ... günlü, E: ...; K:... sayılı kararıyla "Gerçeğe aykırı bilirkişilik" suçunu işlediğinden dolayı 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verildiği, sonrasında, ... Fakültesine tahsisli "mühendis" kadrosuna atanmasına ve 2547 sayılı Yükseköğretim Kanunu'nun 13/b-4 maddesi uyarınca Genel Sekreterlik bünyesinde "Dijital Dönüşümden Sorumlu Koordinatör" olarak görevlendirilmesine ilişkin Eskişehir Osmangazi Üniversitesinin ... günlü, E: -... sayılı işleminin tesis edilmesi üzerine bu işlemin iptali istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
 …
@@ -79,6 +83,8 @@ Dosyadaki bilgi ve belgelerin incelenmesinden; Eskişehir Osmangazi Üniversites
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... günlü, E:..., K:... sayılı kararın yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 5. D. 2019/865 E., 2023/9453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037535000)
 
 Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
 
@@ -100,6 +106,8 @@ Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve u
 
 ## Danıştay 10. D. 2014/707 E., 2016/2820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211496500)
+
 Davacı tarafından, anılan kararın hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -112,6 +120,8 @@ Açıklanan nedenlerle, temyiz isteminin kabulüyle, ...2. İdare Mahkemesinin .
 
 ## Yargıtay CGK 2025/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194485200)
+
 FETÖ/PDY terör örgütüne üyelik boyutunda irtibatı sabit olup örgüt üyeliğinden kesinleşmiş mahkûmiyet kararı olan sanığın İstanbul 18.
 Asliye Ceza Mahkemesinin 2015/51 Esas numaralı dosyasında; sanıkların savunmalarının alınması ve katılma taleplerinin karara bağlanması hususunda yargılamayı uzatmaya yönelik ara kararlar kurduğu, iddiaya konu olan gerçeğe aykırı bilirkişi raporu düzenlenip düzenlenmediği hususunun tespiti için bir eylemde bulunmadığı, bir sonraki duruşma tarihi 23.09.2016 olmasına rağmen idari izin kabul edilen ve arefe günü olan 04.07.2016 tarihinde öğleden sonra taraflara herhangi bir bildirimde bulunmadan re’sen celse açmak suretiyle sanıkların savunmalarını almadan yaptığı duruşmada 577 sayfadan oluşan kısa kararla davanın reddine karar verdiği, sanıklar hakkında daha önceden aynı konuyla ilgili olarak bilirkişilik görevini kötüye kullandıkları iddiasıyla açılmış bir dava veya verilen bir karar bulunmamasına karşılık daha önceden verilen kovuşturmaya yer olmadığına dair kararın kaldırılmasına yönelik kararın yok hükmünde olduğu gerekçesiyle CMK’nın 223/7. maddesine muhalefet ederek davanın reddine karar verdiği, gerekçeli kararda dava dosyası ile irtibatı olmadığı hâlde Kur’an-ı Kerim’den alıntı yaparak çeşitli ayet ve sureler yazdığı, dini içerikli kitaplardan ve Said-i Nursi ile ilgili
 olarak Risale-i Nur'lardan örnekler verdiği, kararında dava dosyasını "Kopuş Davası" olarak nitelediği, başta Cumhurbaşkanı ... olmak üzere karar tarihinde görevde bulunan Başbakan ve Bakanlar Kurulu üyeleri, yargı makamları ile ilgili olarak ithamlarda bulunduğu, Cumhurbaşkanı ...'ı "Deccal", ...’i "Mehdi", ... Parti'yi ise "Suç örgütü" olarak nitelendirdiği, MİT, BDDK gibi kurum ve kuruluşlar hakkında da benzer ithamlarda bulunduğu, o tarihteki Yargıtay Başkanı ..., İstanbul Cumhuriyet Başsavcısı ... ve Cumhurbaşkanı ...’ın avukatı olduğunu belirttiği kişiyi "Mahşerin üç atlısı" olarak nitelendirip çeşitli ithamlarda bulunduğu, FETÖ/PDY terör örgütü ile ilgili olarak ifadelere yer verdiği, kendisini "Biz" şeklinde niteleyerek FETÖ/PDY'nin bir parçası olduğunu kabul ettiği, Cumhurbaşkanı ... ve bir kısım üst düzey kamu görevlileri hakkında mevzuat hükümlerine aykırı bir şekilde suç duyurusunda bulunduğu, bu suretle zincirleme olarak icrai davranışla görevini kötüye kullandığı, …
@@ -121,6 +131,8 @@ olarak Risale-i Nur'lardan örnekler verdiği, kararında dava dosyasını "Kopu
 Yargıtay 5. Ceza Dairesinin usul ve kanuna uygun 14.01.2025 tarihli ve 19-2 sayılı sanık hakkında zincirleme olarak görevde yetkiyi kötüye kullanma suçundan kurulan mahkûmiyet hükmünün ONANMASINA …
 
 ## Yargıtay CGK 2025/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175474000)
 
 TCK'nın "Gerçeğe aykırı bilirkişilik veya tercümanlık" başlıklı 276. maddesinin birinci fıkrası suç tarihi itibarıyla; "Yargı mercileri veya suçtan dolayı kanunen soruşturma yapmak veya yemin altında tanık dinlemek yetkisine sahip bulunan kişi veya kurul tarafından görevlendirilen bilirkişinin gerçeğe aykırı mütalaada bulunması halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur." şeklinde düzenlenmiştir.
 
@@ -132,9 +144,13 @@ Antalya 8. Asliye Ceza Mahkemesinin 18.01.2021 tarihli ve 202-40 sayılı hükü
 
 ## Yargıtay CGK 2022/496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807178100)
+
 14/10/2007 tarihinde ... ...'ın ... .. köyündeki evinde eşinin de bulunduğu ortamda .. ve ekibi tarafından Enver adlı bir şahıs aracılığı ile tehdit edildiği ses kayıtları ile sabit olmasına rağmen bu hususu dikkate almadığı, ve harddiskte bulunan ses dosyalarının çözümü konusunda bu hususta yeterli teknik donanıma sahip olmayan ... isimli polis memuru görevlendirerek bu kişiye kendi istediği doğrultuda gerçeğe aykırı bilirkişi raporu hazırlattığı, …
 
 ## Yargıtay CGK 2017/402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382615900)
 
 Sanık hakkında Hâkimler ve Savcılar Kurulu nezdinde yürütülmekte olup soruşturma izni verilen dosyaya ilişkin açıklamalarda; kamuoyunda "Balyoz davası" olarak bilinen davada görevlendirilen bilirkişilerin gerçeğe aykırı rapor düzenledikleri iddiasıyla haklarında görevi kötüye kullanma suçundan açılan ve hâkimi olduğu mahkemede görülen davada sanığın, idarî izin kabul edilen 04.07.2016 günü dosyanın taraflarına herhangi bir bildirimde bulunmadan oturum açarak yaptığı duruşma sonunda usul hükümlerine aykırı olarak davanın reddine karar verdiği,577 sayfadan oluşan bu kararda dinî içerikli ibareler kullanıp söz konusu davayı "Kopuş davası" olarak nitelendirdiği, başta Cumhurbaşkanı olmak üzere mevcut Hükûmet, Başbakan ve Bakanlar Kurulu üyeleri, iktidar partisi ve yargı kurumlarıyla ilgili hakaret niteliği taşıyan isnat ve ithamlarda bulunduğu, Cumhurbaşkanı'nı "Deccal", Adalet ve Kalkınma Partisini suç örgütü, FETÖ/PDY silahlı terör örgütü kurucusu Fetullah Gülen'i ise "Mehdi" olarak tanımladığı, söz konusu silahlı terör örgütüyle ilgili olarak övgü içerikli ve propaganda niteliği taşıyan ifadelere yer verdiği, başta Cumhurbaşkanı olmak üzere yargı organları, Millî İstihbarat
 Teşkilâtı ve Hükûmet görevlileri gibi üst düzey kamu görevlileri hakkında kanuna aykırı şekilde Yargıtay Cumhuriyet Başsavcılığına ve Genelkurmay Başkanlığına suç duyurularında bulunup ilgili kurumlara müzekkereler yazdığı, bu kapsamda kararda ayrıca; "Türkiye Cumhuriyeti Genelkurmay Başkanlığı yetkililerinin bu suç duyurumuz doğrultusunda derhal olaya el koyarak ismi geçen herkesi derhal göz altına alması ve sonra da yapılması gerekenlerin sırayla yapılması ve bu bağlamda tüm yurda giriş ve çıkışların tutularak ismi geçen ya da geçmeyen tüm milletvekilleri, belediye başkanları, iş adamları, gazeteciler ve bilinebilen herkes emniyetçi, hâkim savcı kesimleri için de yurttan çıkışlarının engellenerek haklarında derhal soruşturma işlemlerinin ona göre yapılmasına özen gösterilmesine" şeklinde ifadelere yer vermek suretiyle gerçekleştirdiği iddia edilen hukuka aykırı eylemlerin içerikleri ile dosyanın geldiği aşamaların aktarıldığı, …
@@ -144,6 +160,8 @@ Teşkilâtı ve Hükûmet görevlileri gibi üst düzey kamu görevlileri hakkı
 Yargıtay 16. Ceza Dairesinin 18.07.2017 gün ve 14-14 sayılı kararı usul ve yasaya uygun olduğundan, İstanbul 27. Ağır Ceza Mahkemesinin 18.05.2017 gün ve 172-21 sayılı görevsizlik kararının KALDIRILMASINA …
 
 ## Yargıtay CGK 2016/83 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205523900)
 
 18.05.2009 tarihinde emniyet müdürlüğüne yapılan bir ihbarda “iflas ertelemeleri davalarında bilirkişilik ve kayyımlık yapan ..., ... ve ... isimli kişilerin şirket sahiplerinden yüklü miktarda rüşvet alarak gerçeğe aykırı bilirkişi raporu düzenlediklerinin” bildirilmesi üzerine ...
 Ceza Mahkemesinin ... gün ve 763 sayılı kararı ile ..., ..., ...'nın telefonlarının iletişimlerinin tespitine karar verildiği, bu karar uyarınca gerçekleştirilen telefon dinlemeleri esnasında sanık ...’in kullanımında olan ... numaralı telefonun sanık ... ile irtibatlı bulunduğunun belirlenmesi üzerine emniyet müdürlüğünce ... tarihli yazı ile ... isimli şahsın ... ile irtibatlı olduğu ve ... nolu telefonu kullandığı, söz konusu telefonun ... adına kayıtlı bulunduğu bilgisine yer verilerek bu telefonun da dinlemeye alınması için Cumhuriyet Başsavcılığından talepte bulunulduğu, Cumhuriyet Başsavcılığı tarafından aynı günlü yazı ile sulh ceza mahkemesine müracaat edilerek dinleme kararı verilmesinin istenildiği, ancak emniyet müdürlüğünce telefonun sanık ... tarafından kullanıldığı bildirilmesine rağmen Cumhuriyet Başsavcılığı talep yazısında telefonun kullanıcısının diğer sanık ... olarak gösterildiği, sulh ceza mahkemesince de ... gün ve 989 değişik iş sayı ile talebe konu diğer telefonlarla birlikte, aynı adliyede hâkim olarak görev yapan sanık ...’in kullandığı ...adına kayıtlı ... numaralı telefonun kullanıcısı ... olarak gösterilip iletişimin tespitine karar verildiği, bazı
@@ -155,6 +173,8 @@ b- Sanık ... hakkındaki hükmün ise; sanığın iletişimin tespiti kararı i
 
 ## Yargıtay CGK 2012/1771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52133000)
+
 Maddenin yedinci fıkrasında, rüşvet alan veya talebinde bulunan ya da bu konuda anlaşmaya varan kişinin; yargı görevi yapan, hakem, bilirkişi, noter veya yeminli mali müşavir olması, rüşvet suçu bakımından, suçun temel şekline nazaran daha ağır cezayı gerektiren bir nitelikli unsur olarak kabul edilerek önceki düzenlemeye paralel olarak verilecek cezanın üçte birden yarısına kadar artırılacağı öngörülmüştür. Rüşvet veren açısından bu hükmün uygulanamayacağı da açıktır.
 
 …
@@ -162,6 +182,8 @@ Maddenin yedinci fıkrasında, rüşvet alan veya talebinde bulunan ya da bu kon
 Yargıtay 5. Ceza Dairesinin 08.02.2012 gün ve 6-1 sayılı hükmünün ONANMASINA …
 
 ## Yargıtay CGK 2011/232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77200400)
 
 Davalı Hazine vekilinin 16.06.2006 tarihli cevap dilekçesinde özetle; milli emlak kayıtlarına göre dava konusu yerin değerinin 23.894 Lira olduğunu, bu nedenle davanın Asliye Hukuk Mahkemesinde açılması gerektiğini, öncelikle davanın görev yönünden reddine karar verilmesini istediği, …
 
@@ -188,9 +210,13 @@ Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri
 
 ## Yargıtay 5. CD 2026/1023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207998500)
+
 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin 07.11.2015 tarihli ve 29525 sayılı Resmi Gazete'de yayımlanan karar uyarınca tüm yurtta 20.07.2016 tarihinde göreve başladığı, bu itibarla sanık ... hakkında gerçeğe aykırı bilirkişilik veya tercümanlık suçundan 06.02.2025 tarihinde ilk kez verilen beraat hükmünün, 5271 sayılı Ceza Muhakemesi Kanunu'nun 272. maddesi uyarınca istinaf kanun yoluna tabi olduğu, aynı Kanun'un 264/1. maddesinde yer verilen; "Kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmaz" şeklindeki düzenleme de dikkate alınarak kanun yolu incelemesinin Bölge Adliye Mahkemesince yapılması gerektiği anlaşıldığından, dava dosyasının İNCELENMEKSİZİN İADESİNE 02.02.2026 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 5. CD 2025/14888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206151800)
 
 SUÇLAR : Suç işlemek amacıyla örgüt kurma ve bu amaçla kurulan örgüte üye olma, kamu görevlisinin resmi belgede sahteciliği, özel belgede sahtecilik, ikna suretiyle irtikap, yalan tanıklık, yalan yere yemin, rüşvet, nüfuz ticareti, gerçeğe aykırı bilirkişi raporu verme, 3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu'na (3628 sayılı Kanun) muhalefet …
 
@@ -199,6 +225,8 @@ SUÇLAR : Suç işlemek amacıyla örgüt kurma ve bu amaçla kurulan örgüte �
 Ulusal Yargı Ağı Bilişim Sistemi’nden temin olunan güncel nüfus kayıt örneklerine göre hükümlerden sonra sanıklardan ...'nin 24.08.2021, ...'nin 14.08.2022, ...'ın 12.05.2019, ...'ın 12.12.2019, ...'nun 28.11.2016, ...'nin 24.04.2023 tarihlerinde vefat ettiklerinin anlaşılması karşısında, Yargıtay Ceza Genel Kurulunun 02.10.2024 tarihli ve 2021/228 Esas, 2024/281 sayılı Kararı da gözetilerek, bu hususta bir karar verilmesi lüzumu ile ölümle ilgili ayrıca mahallinde araştırma yapılmasına gerek olmaksızın sanıklar hakkındaki kamu davalarının ölüm nedeniyle düşürülmesine karar verilmesi gerektiği anlaşıldığından ve katılan vekilinin temyiz istemi yerinde görüldüğünden, hükümlerin 1412 sayılı Kanun'un 321. maddesi uyarınca BOZULMASINA ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322/1. ve 5237 sayılı Türk Ceza Kanunu’nun 64/1 ile 5271 sayılı Kanun’un 223/8. madde ve fıkraları uyarınca …
 
 ## Yargıtay 1. HD 2025/4681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194490200)
 
 Davalı ... aşamalarda, taşınmazın özel mülkiyete konu edilemeyeceğini ve davacı yararına iktisap koşullarının oluşmadığını belirterek davanın reddini savunmuştur.
 
@@ -224,6 +252,8 @@ Davalı ... temsilcisinin işin esasına yönelik, davacılar vekilinin ise değ
 
 ## Yargıtay 6. HD 2025/2525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187605400)
+
 Ankara Cumhuriyet Başsavcılığı’nın 2022/262378 Soruşturma sayılı dosyasında şüpheli bilirkişilerin üzerilerine atılı TCK’nın 276. maddesinde düzenlenen gerçeğe aykırı bilirkişilik veya tercümanlık suçunun yasal unsurlarının oluşmadığından kovuşturma yapılmasına yer olmadığına karar verildiğinden yargılamanın yenilenmesini talep eden davacı vekilinin buna yönelik temyiz sebepleri yerinde görülmemiştir.
 
 …
@@ -231,6 +261,8 @@ Ankara Cumhuriyet Başsavcılığı’nın 2022/262378 Soruşturma sayılı dosy
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. CD 2024/12473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080443700)
 
 Silahlı terör örgütüne üye olma, silahlı terör örgütüne yardım etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya teşebbüs etme, Cumhurbaşkanına hakaret, suç delillerini yok etme, gizleme veya değiştirme, yasaklanan bilgileri temin etme, nitelikli dolandırıcılık, nitelikli resmi belgede sahtecilik, görevi kötüye kullanma, verileri hukuka aykırı olarak verme veya ele geçirme, hakaret, tehdit, soruşturmanın gizliliğini ihlal etme, yasaklanan bilgileri açıklama, gerçeğe aykırı bilirkişilik ve tercümanlık, kanunlara uymamaya tahrik suçlarının niteliği itibariyle bu suçlardan doğrudan doğruya zarar görmediği ve bu suçlar yönünden katılma ve hükümleri temyiz etme hakkı bulunmadığı, kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması, özel hayatın gizliliğini ihlal etme, kişisel verilerin kaydedilmesi, haberleşmenin gizliliğini ihlal etme, iftira ve suç uydurma suçları yönünden ise sanıklar hakkında on yıl veya daha az hapis cezasını veya adli para cezasını gerektiren bu suçlara yönelik ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının CMK'nın 286/2-g maddesi gereğince temyiz
 edilemez nitelikte olduğu;

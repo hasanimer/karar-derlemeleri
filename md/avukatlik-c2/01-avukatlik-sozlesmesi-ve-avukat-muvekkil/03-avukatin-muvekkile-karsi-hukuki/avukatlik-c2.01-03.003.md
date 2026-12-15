@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2015/34142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176293500)
+
 Davacı avukat olduğunu, davalının eşinin trafik kazasında vefat etmesi nedeniyle açılacak tazminat davalarını takip etmesi için 16.06.2009 tarihinde kendisine vekaletname verdiğini, 17.08.2009 tarihli yazılı ücret sözleşmesi yaptıklarını,bu vekaletnameye dayanarak .... Asliye Hukuk Mahkemesinin 2009/308 Esas sayılı dosyası ile de 90.000.00 TL değerinde manevi tazminat davası açtığını, .... Asliye Hukuk Mahkemesinin 2009/259 esas sayılı dosyası ile 90.000.00 TL değerinde maddi tazminat davası açtığını, tüm işleri yasalara uygun olarak takip ederken davalının hiçbir gerekçe göstermeden 03.09.2010 tarihinde kendisini haksız olarak azlettiğini, vekalet ücreti ve karşı vekalet ücreti olarak 63.140.00 TL alacağının bulunduğunu ileri sürerek şimdilik 10.000.00 TL'nın tahsiline ve davalının birleşen davanın reddine karar verilmesini istemiştir.
 
 Davalı, eşinin trafik kazasında vefat etmesi nedeniyle açılacak tazminat davalarında kendilerini temsil etmesi amacıyla avukat olan davacıya vekalet verdiğini, ancak vekalet sözleşmesi yapmadığını, sözleşme yapıldığı iddia edilen 17.08.2009 tarihinde ağır depresyon rahatsızlığının olduğunu ve sözleşme yapma yetisinin bulunmadığını, ayrıca davacının takip ettiği .... Asliye Ceza Mahkemesinin 2009/83 esas sayılı dosyasına bir kez dahi katılmadığını ve işlerini takip etmediği için haklı olarak azlettiğini,herhangi bir ücret talep edemeyeceğini savunarak davanın reddini dilemiştir.
@@ -38,6 +40,8 @@ Hal böyle olunca Asıl dava yönünden onama kararı verilmesi gerektiği ,bu k
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının (birleşen davacı) sair karar düzeltme isteğinin reddine, (2) nolu bentte açıklanan nedenlerle karar düzeltme talebinin kısmen kabulü ile Dairemizin 01.04.2014 tarih ve 2013/33210 Esas 2014/9829 Karar sayılı asıl davaya ilişkin bozma kararının kaldırılmasına …
 
 ## Yargıtay 13. HD 2015/16023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176000600)
 
 Davacı, Bodrum’da faaliyet gösteren bir şirket olduklarını, 2008 yılı Mart-Nisan aylarında şirketin maruz kaldığı bir dolandırıcılık eylemi nedeniyle tazminat davası açması ve suç duyurusunda bulunması için davalı avukata 2.4.2009 tarihinde vekaletname verip, 6.4.2009 tarihinde de 5.000 GBP ödediklerini, davalının talebi üzerine 17.6.2009 tarihinde 3.000 GBP daha ödediklerini, ancak aradan geçen uzun zamana rağmen davalının dava açmadığı gibi, ilgililer hakkında suç duyurusunda da bulunmadığını, davalının haklı olarak azledildiğini, bu durumda ödemiş oldukları paranın iade edilmesi gerektiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, davalının uhdesinde haksız olarak bulundurduğu 8.000 GBP’nin (dava tarihindeki kur üzerinden 18.710 TL’nin) yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -57,6 +61,8 @@ Bu durumda davacı, davalıya masraf ve ücrete mahsuben ödemiş olduğu miktar
 SONUÇ : 1. bentte açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/10930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177693600)
 
 Davacılar, davalıların vekili olarak... 2. İdare Mahkemesi'nin 2007/81 Esas sayılı dosyası ile maddi ve manevi tazminat davası açtıklarını, davanın 24/03/2009 tarihinde kabul yönünde karara bağlandığını, ancak henüz gerekçeli karar yazılmamışken azledildiklerini ve başka avukatlara vekaletname verildiğini, davalılar aleyhine ilamda yer alan vekalet ücretinin tahsili için...
 
@@ -83,6 +89,8 @@ SONUÇ : 1. bent gereğince, tarafların asıl davaya yönelik tüm temyiz itira
 
 ## Yargıtay 13. HD 2014/12985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103248300)
+
 Davalı, müvekkili olan davacının Ö..-K..l Elektrik İnş. Taah.
 
 …
@@ -101,6 +109,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2014/12805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103375900)
+
 Davacı, 15.000,00 Euro miktarındaki alacağının tahsili için avukat olan davalıya vekaletname verdiğini, davalının, talimatına aykırı olarak Şişli Asliye Hukuk Mahkemesinde sadece 5.000,00 Euronun tahsili istemiyle dava açtığını, ayrıca duruşmalara katılmayarak davanın uzamasına neden olduğunu, bu arada borçlunun bir başka alacaklısının, borçlunun hissedarı bulunduğu taşınmaza haciz koydurması nedeniyle gecikmeden dolayı alacağını tahsil edemez duruma geldiğini, davalıyı haklı olarak azlettiğini ileri sürerek, davalıya ödemiş olduğu 4.960,00 Euro ile 1.800,00 TL’nin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, azlin haksız olduğunu, kısmi dava açılmasının azil nedeni olamayacağını, davacının sunduğu belgelerin açık olmaması nedeniyle kısmi dava açtığını, bakiye miktar için davanın ıslahının her zaman mümkün olduğunu, ne var ki azil nedeniyle davayı ıslah edemediğini, mazeretleri nedeniyle davanın bazı celselerine katılmamış olmasının da, kusurlu bir davranış olarak kabul edilemeyeceğini savunarak, davanın reddini dilemiştir.
@@ -117,6 +127,8 @@ SONUÇ : Yukarda açıklanan nedenlerle temyiz edilen hükmün, temyiz eden dava
 
 ## Yargıtay 21. HD 2013/16768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827084500)
+
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -129,6 +141,8 @@ Sonuç itibariyle davacı harcını yatırmak suretiyle ıslah talebinde bulunmu
 Ancak başvurma harcı yatırılmadığından, bu durumda davacının ilk davada dava konusu etmediği manevi tazminat davasını ıslah yoluyla talep hakkının bulunmadığı ve bu talepte ek dava mahiyetinde görülmediği gözönüne alınarak, mahkemece bu kez davacının ayrıca dava açma hakkı bulunduğundan bahisle ıslah talebinin reddine ve bu nedenle de karşı tarafa Avukatlık Kanununa göre uygun vekalet ücreti takdir etmeli iken, sadece ıslah talebinin reddine karar verip, karşı tarafa vekalet ücretine hükmetmemesi hatalı olmuştur. Çünkü, ıslah hakkının bulunmamasına rağmen ortada sadece nispi harcı yatırılmış bir talep bulunmaktadır. Talep mahkemece reddedildiğine göre karşı tarafa yasaya uygun bir vekalet ücreti verilmeliydi. Açıklanan tüm bu nedenlerle kararın, davacının talebinin olumsuz bir kararla karşılandığından ve usulden reddedildiğinden karşı taraf lehine vekalet ücretine hükmedilmesi gerektiği yönünden bozulması düşüncesiyle, Yüksek Özel Daire sayın çoğunluğunun yerel mahkeme kararının onanmasına ilişkin görüşüne katılmıyorum. 23/09/2013 …
 
 ## Yargıtay 7. HD 2013/15576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103487800)
 
 Davacı, 01.07.1988-30.05.2004 tarihleri arasında koruma bekçisi olarak görev yaptığını, 28 aylık ücretinin ödenmediğini, işten ayrılmasında davalının kusurlu olduğunu ileri sürerek, kıdem ve kötüniyet tazminatı ile ücret alacaklarının tahsilini istemiştir.
 
@@ -148,6 +162,8 @@ Davacının kötüniyet tazminatı talebi reddedildiği halde davalı yararına 
 
 ## Yargıtay 13. HD 2012/6028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518936100)
+
 Davacı, avukat olarak davalıyı dava ve icra takiplerinde temsil ettiğini,ancak davalı tarafından kendisinin muvafakatı alınmadan bir başka vekil atandığını, ikinci bir vekil atanmasına muvafakatının olmadığını 12.07.2007 tarihinde bildirmekle avukatlık kanunun 172. maddesi gereğince vekalet ilişkisinin kendiliğinden sona erdiğini,aralarında yapılan vekalet ücretine ilişkin sözlü anlaşmaya göre,vekalet ücretinin dava değerinin %15'i olarak kararlaştırıldığını, buna göre takip ettiği davalar ve icra takipleri nedeniyle doğan alacağına karşılık fazlaya ilişkin haklarını saklı tutarak 12.000 TL vekalet ücreti alacağının 12.07.2007 tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, davacının takip ettiği dosyalar ve harcamalar konusunda bilgi vermediğini,güven sarsıcı işlemlerde bulunduğunu,... 1.
@@ -166,6 +182,8 @@ Aile Mahkemesinin 2006/164 esas sayılı dava dosyasına konu dava dilekçesinde
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentlerde açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620666100)
 
 Davacı, davalı tarafından verilen 7/1/2005 tarihli vekaletnameye istinaden, ... 23. Asliye Hukuk Mahkemesinin 2005/12 Esas sayılı ve bu dosya ile birleştirilen ...
 
@@ -188,6 +206,8 @@ Bu konuda davalı tarafından savunmada değinilen, “işlerin yoğunluğu”, 
 SONUÇ : Yukarda açıklanan nedenlerle temyiz edilen hükmün, temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/6003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831850900)
 
 Davacı, maliki olduğu taşınmazın satışı için davalıya 22.6.2004 tarihinde tam yetkili vekaletname verdiğini, daha sonra taşınmazın 22.7.2004 tarihinde davalının tevkil ettiği kişi tarafından satıldığını öğrendiğini, satış bedelinin bugüne kadar ödenmediğini belirterek 50.000,00 YTL'nın satış tarihinden itibaren yasal faiziyle tahsiline karar verilmesini istemiştir.
 

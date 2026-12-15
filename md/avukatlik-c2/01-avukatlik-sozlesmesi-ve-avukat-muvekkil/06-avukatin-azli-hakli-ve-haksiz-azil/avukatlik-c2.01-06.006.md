@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2007/10573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839110200)
+
 Davacı, davalı banka şubesi ile aralarında düzenlenen 26.05.1998 tarihli sözleşme ile avukatlık hizmetini yürütmekte iken 04.09.2002 tarihinde haksız olarak azledildiğini, davalının vekili sıfatıyla 2001 ve 2002 yıllarında başlatmış olduğu 135 adet icra takibinin bir kısmının taksitlendirildiğini, bunlardan tahakkuk eden 21.285.000.000 TL vekalet ücretinden 2.619.000.000 TL’nin ödenip, 18.666.000.000 TL’nin ödenmediğini, Avukatlık Kanununun değişik 164/son maddesi gereğince tamamen avukata ait olan karşı tarafa yüklenecek vekalet ücretinin %30’unun, Yasaya aykırı olarak banka tarafından kesildiğini ileri sürerek, adı geçen Yasanın 164/son maddesinin yürürlüğe girdiği tarihten sonra bankaca haksız olarak kesilen 2.134.000.000 TL ile, taksitlendirilen dosyalar nedeniyle ödenmeyen 18.666.000.000 TL ve ayrıca, haksız azil nedeniyle sonuçlandıramadığı dosyalardan da fazlaya ilişkin haklarını saklı tutarak, 15.000.000.000 TL olmak üzere toplam 35.800.000.000 TL’nin, 24.10.2003 tarihli ıslah dilekçesi ile de 52.932.290.308 TL’nin ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davacının bir kısım dosyalarda gerekli işlemleri yapmayarak görevini ihmal ettiğini, takipler hakkında Bankaya bilgi ve hesap da vermediğini, bu nedenle azlin haklı olduğunu savunarak, davanın reddini dilemiştir.
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle hükmün davalı lehine BO
 
 ## Yargıtay 13. HD 2007/6666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16106400)
+
 Davacı, davalı şirketin vekili sıfatıyla, şirket hakkında tarh edilen vergi ve cezaların terkini amacıyla, daha önce Adana Vergi Mahkemesi'nde açılan ve reddedilen davaların Danıştay'da temyiz ve takibini üstlendiğini, taraflar arasında 30.000 Doları peşin ödenmek suretiyle 300.000 Dolar üzerinden avukatlık ücret sözleşmesi düzenlendiğini, temyizi üzerine Adana Birinci Vergi Mahkemesi'nin dosyalarının Danıştay'a gittiğini, Yedinci Daire'ye giden davalar hakkında bozma kararı verildiğini, Üçüncü Daire'ye giden bazı davalar devam ederken davalının 4811 sayılı Kanun'dan yararlanmak amacıyla 25.03.2003 tarihinde vergi dairesine başvurması üzerine davaları takip etmesinin olanaksız hale geldiğini, bakiye 270.000 Dolar vekalet ücretinin ödenmediğini, tahsili için başlatmış olduğu icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, vekile ödenmesi öngörülen ücretin, yalnız taahhüt edilen sonuca bağlı tutulmuş olması nedeniyle vekalet ücret sözleşmesinin geçersiz olduğunu, Vergi Barışı Kanunu'ndan yararlanmak amacıyla davalardan vazgeçtiğinden, davacıya vekalet ücreti ödemekle yükümlü olmadığını, sözleşmenin 6. maddesindeki düzenlemenin de bu durumu kapsamadığını savunarak, davanın reddini dilemiştir.
@@ -59,6 +63,8 @@ Mahkemece, davacı avukatın, davalının vekili sıfatıyla 25.03.2003 tarihine
 S o n u ç: 1. bentte açıklanan nedenlerle temyiz edilen hükmün temyiz eden davalı yararına (BOZULMASINA)
 
 ## Yargıtay 13. HD 2007/3590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839573500)
 
 Davacı, davalının vekili sıfatıyla ... Asliye Hukuk Mahkemesinde (2002/311 Esas- 2002/730 Karar), 2002/703 Esas ve 2003/107 Esas sayılı davaları takip ettiğini, davalar nedeniyle Avukatlık Asgari Ücret Tarifesi gereğince hak etmiş olduğu vekalet ücretinin ödenmediğini, tahsili için başlatmış olduğu icra takibine itiraz edilmesi üzerine açtığı ... 4.
 
@@ -78,6 +84,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden dava
 
 ## Yargıtay 13. HD 2006/10371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847638400)
+
 Davacı, davalının vekili olarak ... 2. Asliye Hukuk Mahkemesinin 2002/1030 esas sayılı dava dosyası ile davalı adına kayıtlı taşınmazın 78.650.000.000 Tl.olan sertifika bedelinin artırılması için açtığı dava sonunda bedelin 132.200.868.750 TL. ya çıkartıldığını, aralarında yazılı bir sözleşme yapılmadığını, artırılan miktar olan 53.550.818.750 Tl. üzerinden %15 oranında vekalet ücretini hak ettiğini, peşin ödenen miktarın mahsubuyla 6.366.080.000 Tl. ücreti vekaletin ödenmesi gerekirken, davalının 22.1.2004 günü kendisini azlettiğini, bu miktarın davalıdan yasal faiziyle tahsilini talep etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın 1 nolu bent uyar
 
 ## Yargıtay 13. HD 2006/9472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846997700)
+
 Davacı, davalıların avukatı olduğunu vekalet görevini özenle yerine getirdiği halde azledildiğini, vekalet ücreti ödenmediği için yaptığı icra takibine davalıların itiraz ettiklerini öne sürerek, itirazın iptaline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini savunmuşlardır.
@@ -107,6 +117,8 @@ Davacı avukat, müvekkili olan davalılar adına yirmiüç adet taşınmazla il
 SONUÇ: Birinci bentte açıklanan nedenlerle davacının temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/6422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842305600)
 
 Davacı, davalının şirketlerinde sözleşmeli avukat olarak çalıştığını, görevi sona ermiş bulunmasına rağmen kendisine avans olarak verilen paradan uhtesinde kalan 16.208.544.023 Tl.nı iade etmediğini ileri sürerek bu paranın tahsiline karar verilmesini istemiştir.
 
@@ -123,6 +135,8 @@ Ağır Ceza Mahkemesinin 2002/261 esas sayılı dava dosyasının sonucu bekleni
 SONUÇ: Yukarıda birinci bentte belirtilen nedenle davacının diğer temyiz itirazlarının reddine, ikinci bentte belirtilen nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/4352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840920500)
 
 Temyiz ilamında belirtilen gerektirici nedenler karşısında ve özellikle davacının yaptığı masraflar karşılığı talep ettiği ve davalıdan tahsiline hükmedilen 200.000.000 liraya yönelik temyiz talebi bulunmadığından temyiz incelemesi dışında tutulup, bozma kapsamında olmadığı, bozmanın sadece vekalet ücreti alacağına münhasır olduğu, davalının 12.10.2004 tarihli cevap layıhası başlıklı dilekçesi ile azil sebebinin haklı ve ihtarnamede bildirilen sebep olduğunu bildirip, 10 günlük cevap süresinin duruşma gününe kadar uzatılmasını istediği, mahkemece süre uzatımı talebi hakkında olumlu veya olumsuz bir karar verilmediğinden süre uzatım talebinin kabul edilmemiş sayılmasına rağmen, davalının yasal cevap süresinden sonra verdiği 17.11.2004 ve 10.12.2004 tarihli cevap layıhası başlıklı layıhaları ile ihtarnamedeki azil sebebine ilaveten yeni azil sebepleri bildirdiği, davacı tarafından, sonradan verilen cevap layihalarının süresinde olmadığı, ilk cevap layıhasında belirtilen sebebin dışına çıkılıp savunmanın genişletilemiyeceği yolunda bir karşı koymasının olmadığı, sadece ihtarnamede belirtilen azil sebebinin değiştirilemiyeceğini bildirdiği, azilnamede azil sebebini hiç açıklamıyanın
 sonra dava açıldığında azil sebeplerini açıklıyabileceği veya azilnamede bildirdiği azil sebeplerine dava açıldığında ilaveten yeni sebepler bildirebileceği, bunu önleyici yasal bir engel bulunmadığı, nasıl itirazın iptali davasında borçlu davalının icra dosyasında yaptığı itirazla bağlı olmaksızın yeni sebepler ileri sürebiliyorsa, bu davada da davalının yeni ilave sebepler ileri sürebileceğinin kabulü gerektiği, zira azilnamede kendisi veya karşı taraf açısından sakınca gördüğünden açıklamayı uygun görmediği hususları dava açıldığında ileri sürebileceğinin kabulü gerektiği, aksinin kabulü davalının yargılamadaki savunmasını azilname ile sınırlandıracağı ve davalının anayasal ... olan savunma hakkının kısıtlanacağı sonucunu doğuracağı, Yargıtay ve dairemizin uzun süredir uygulamasının da savunmanın kısıtlanamıyacağı doğrultusunuda olduğu, ... ...'nın "Vekalet Sözleşmesi ve Kötüye Kullanılması" isimli eserinin tarihli baskısının 694. sayfadaki 13.
@@ -150,6 +164,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 12. HD 2025/1998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186197300)
+
 Davacı 10.000-TL olan talebini ıslah etmemiştir. Dolayısıyla henüz talep edilmeyen, başka bir davanın konusu olabilecek cezai şartın fahiş olup olmadığı, tenkis gerekip gerekmediği hususunda bir değerlendirme yapılmasına gerek bulunmamaktadır. Davacı vekilinin bu yöne ilişkin istinaf nedeni haklı bulunmuştur.Davacı vekili, maddi tazminat isteminin reddi hususunda ise bilirkişi ek raporunda davacının ayrıntılı mizanlarını sunmadığından ve dava dışı şirketin ticari kayıtları incelenmediğinden davacının müşterileri ile çalışıp çalışmadığının incelenmesi gerektiği beyanına dayanmaktadır. Fakat davacı, davalının eylemi nedeniyle maddi zarara uğradığını iddia etmekte ise de, yargılama boyunca bu iddiasını somutlaştırmamıştır. Örneğin davalının dava dışı şirkette işe başlamasından sonra davacının hangi müşterisini kaybettiği ve o şirketle çalışmaya başladığına ilişkin hiç bir beyanı yoktur. Davacı iddia yükünü yerine getirdikten sonra mahkemece iddianın doğruluğu hakkında araştırma yapılabilir.
 Yapılan incelemede satışların 2017 ve 2018 yıllarında artış gösterdiği belirlenmekle davacı cezai şartı aşan miktarda zarara uğradığını ispatlayamamıştır.TBK'nın 446/3. maddesinde işverenin, ceza koşulu ve doğabilecek ek zararlarının ödenmesi dışında, sözleşmede yazılı olarak açıkça saklı tutması koşuluyla, kendisinin ihlal veya tehdit edilen menfaatlerinin önemi ile işçinin davranışı haklı gösteriyorsa, yasağa aykırı davranışa son verilmesini de isteyebileceği kabul edilmiştir.Sözleşmede davacının rekabet yasağına aykırı hareketin men'ini talep etme hakkının mahfuz olduğu yazılıdır.
 
@@ -161,6 +177,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 4. Asliye T
 
 ## İstanbul BAM 12. HD 2025/1070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154481400)
+
 Öte yandan, ... şirketine yapılan ihracatın da üzerinde durulmalıdır. ... şirketine 28.3.2012 tarihli fatura ile 1 set termoform makinesi, poşetleme makinesi, vidalı hava kompresörü, kurutucu aksamlarından oluşan 182.800-euro ihracat faturası düzenlenmiştir.Fatura üzerinde bedelinin "peşin ödendiği" kaydı bulunmaktadır.İlk derece mahkemesince ... firmasının yapılan satışın ...'a yansıtılamayacağı gerekçesiyle davacı alacağı değerlendirilmiş ise de; asıl davada davalı ... şirketi vekilinin 170.000-euronun maliyetine satış yapıldığı iddiasına karşılık olmak üzere ;... şirketine de 170.000-euro bedel ile makine satıldığı iddiasına karşılık olmak üzere ... şirketinin davacının Suudi Arabistan'da kurulu şirketi olduğu ve makinenin 2010 tarihli sözleşme ile almayı vaad ettiği ve aldığı makineden birinin ... şirketine gönderildiğini ,üçüncü kişiye satış olmadığını ileri sürmüş,davacı tarafça bu iddiaya karşı çıkılmamıştır.
 2012 yılında ihtilafsız dönemde yapılan bu kaydın davacı şirket ortağının bilgisi dahilinde yapıldığı ;gönderilen malzeme bedeli 43.104,16 euro ve davada dikkate alınamayan 82.000-euro dikkate alındığında cari hesapda kayıtlı tüm faturalar ... faturası dahil olmak üzere ile ödeme miktarları birbirini doğrulamaktadır. ... şirketi faturasını birleşen davada teslim aldığı faturalar içerisinde göstermese de yargılama sırasında bu şirkete dair bir beyanda bulunmamıştır.... faturası ihtilafsız dönemde davacının cari hesaba kaydı ,gönderilen paranın mahsubu ve faturada ihracat bedelinin peşin alındığının yazılı olması,davacının Suudi Arabistanda ,ortadoğuda yatırımları bulunduğunun beyan edilmesi karşısında ... şirketine teslim edilen makinenin davacı şirketin cari hesabında değerlendirilmesi ,davacı şirketin gönderdiği havaleler nedeniyle bir alacağı olmadığının kabulü gerekmektedir.Birleşen davada davacı taraf ;davalı ...
 
@@ -170,6 +188,8 @@ yazılı şekilde karar verilmesi doğru görülmemiş ,birleşen davada davacı
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Birleşen davada davacı ... vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2025/838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131506000)
 
 İcra Dairesinin ... sayılı takip dosyasına davalı-borçlu tarafından yapılan itirazın kısmen iptaline, takibin 56.111,59 TL üzerinden devamına, fazlaya ilişkin talebin reddine, alacağın likit olmadığı nazara alınarak davalı aleyhine icra inkar tazminatına ve davacı aleyhine haksız takip tazminatına hükmedilmesine yer olmadığına karar verilmiştir.Sözkonusu kararı davalı vekili ile katılma yolu ile davacı istinaf etmiştir.Dairemizce yapılan istinaf incelemesi sonucunda ;" taraflar arasındaki adi ortaklığın 1 yıl sürdüğü anlaşılmaktadır.Mahkemece bilirkişi raporu alınmış ise de, adi ortaklığın devam ettiği dönemde, tarafların %50 ortak olacağı varsayımı ile rapor (tasfiye bilançosu) hazırlanmış, mahkemece, bu rapora göre karar verilmiştir. Oysa ki; taraflar arasındaki hukuki ilişkinin niteliği de gözetilerek, yukarıda açıklanan ilke ve usullere göre tasfiye bilançosu hazırlanıp,borç ve alacakların belirlenmesi gereklidir. Bu kapsamda, davacı defterlerinde, ortaklığın alacaklı olarak gözüktüğü dava dışı ... Kargo A.Ş ile ... Ltd.Şti'ne ait yasal defterleri de gerektiğinde incelenerek, Adi Ortaklık alacağı varsa onun da tasfiye hesabına katılması gereklidir.
 Yine bu kapsamda, davacının delil olarak sunduğu el yazılı belgelerin değerlendirmede dikkate alınması ile tasfiye bilançosuna etkisi tartışılarak, davacının verdiği 25.000,00 Dolarlık teminat senedinin akıbeti araştırılarak, demirbaşların tamamının satıldığı, 2015 yılı sonu itibarıyla demirbaş ve araç bulunmadığı bilirkişi raporu ile tespit edildiğinden, bunların değerlerinin tasfiyede dikkate alınıp alınmayacağının değerlendirilmesi gereklidir …

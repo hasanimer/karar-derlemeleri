@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2010/5185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773462800)
+
 Davacı, davalıların ... mahkemesindeki davasını takip edip sonuçlandırdığını icra aşamasında haksız olarak azledildiğini, 10.9.2001 tarihli ücret sözleşmesi gereğince hakettiği ücretin ödenmediğini, tahsili için yaptığı takibe de haksız itiraz edildiğini ileri sürerek, itirazın iptali ile % 40 inkar tazminatına karar verilmesini istemiştir.
 
 Davalılar, davacının ... mahkemesindeki davayı sonuçlandırdıktan sonra başkaca hukuki hizmet almak istemediklerinden vekalet ilişkisini sonlandırdıklarını, ortada tahsil edilmiş bir alacak bulunmadığından ücretin muaccel olmadığını, sözleşmenin geçersiz olduğunu savunarak davanın reddini dilemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan 1. bent gereğince davalı tarafın diğer temyiz 
 
 ## Yargıtay 10. HD 2010/2551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496089400)
+
 Davacı ..... Başkanlığı vekili, itirazın iptali ile icra inkâr tazminatı istemiştir.
 
 Mahkemece; yargılama aşamasında ödenen asıl alacak yönünden hüküm kurulmasına yer olmadığı, faiz tutarına ilişkin davanın kabulü, icra inkâr tazminatı isteminin reddi yönünde karar verilmiştir.
@@ -52,6 +56,8 @@ S O N U Ç : Hükmün birinci paragrafında yer alan “KISMEN” sözcüğünü
 
 ## Yargıtay 10. HD 2010/2151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509666200)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 …
@@ -63,6 +69,8 @@ Avukatlık Kanununun 164. maddesindeki; “Avukatlık ücreti, avukatın hukuki 
 SONUÇ: Hükmün, davacı Kurum aleyhine avukatlık ücreti hükmedilmesine ilişkin üç, dört, beş ve altıncı satırlarının tümünün silinerek hükümden çıkarılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 1. HD 2009/7601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78357300)
 
 Davacı, 4664 ada. Parsel sayılı taşınmazın paydaşı olup, yüklenici firma ile inşaat yapım sözleşmesi imzalandığını, inşaat işlerinde yardımcı olan ve çeşitli davalarda kendisini temsil eden Av. ve davalı oğlunun inşaat için alındığını düşündüğü sağlık kurulu raporunu kullanarak firma ile sözleşme yaptıkları aynı gün, aynı anda sözleşmede kendisine verilen. Nolu dükkan için bilgisi dışında davalı lehine gayrimenkul satış vaadi sözleşmesi yaptıklarını, aynı tarihde davalının babası .
 
@@ -89,6 +97,8 @@ Davalının, temyiz itirazları yerindedir. Kabulüyle, hükmün HUMK.'nun 428.m
 
 ## Yargıtay 13. HD 2008/3595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836127200)
+
 Davacı, davalı aleyhine açılan ... 5. Asliye Hukuk Mahkemesinin 2001/368 esas sayılı dava dosyasında davalının avukatı olarak görev yaptığını, yapılan yargılama sonunda 700.020,00 YTL için davalı lehine davanın reddine karar verildiğini, kararın kesinleştiğini, davalı ile ücret sözleşmesi düzenlemediklerini, davalının 2002 ve 2003 yıllarında vekalet ücretine mahsuben toplam 4.307,69 YTL ödediğini, davanın müddebihi olan 700.020,00 YTL üzerinden bakiye ücretinin tahsili için başlattığı icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile %40 icra inkar tazminatına karar verilmesini istemiştir.
 
 Davalı, davacı avukatı 30.9.2002 tarihinde vekil ettiklerini, yazılı sözleşme yapmadıklarını, davacının müddeabihin %10’u oranında ücret isteyemeyeceğini, aralarındaki vekalet aktinin kurulduğu tarihte yürürlükte bulunan Avukatlık Yasasının 164/4 maddesi gereğince müddeabihin %5’i oranında ücret istenebileceğini savunarak davanın reddini dilemiştir.
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 13. HD 2006/16411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843233700)
+
 Davacı, davalının avukatı olarak ... 8. Asliye Ticaret mahkemesinde 3. şahıs aleyhine 2001/1399 esas sayılı menfi tespit ve ipoteğin fekki davasını açıp, yargılamanın son aşamasına kadar takip ettiğini, açtığı bu davasının reddedildiğini ve mahkemece davalı lehine 92.115.000.000 Tl. vekalet ücreti takdir edildiğini, kendisi ile davalı müvekkili arasında yazılı ücret sözleşmesi bulunmadığından, bu miktarda vekalet ücretine hak kazandığını, kendisinin söz konusu davada verilen hüküm gereğince davalı müvekkili adına tahsil ettiği ve yedinde kalan harç parasının mahsubundan sonra kalan 71.103.000.000 TL. vekalet ücreti alacağı için davalı müvekkili aleyhine yaptığı icra takibine davalının haksız itirazda bulunduğunu belirterek; icra takibine itirazın iptaline takibin devamına ve %40 icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
 Davalı, taraflar arasında yazılı bir ücret sözleşmesi bulunmadığından davacının Avukatlık Yasasının 164/4 maddesi gereğince ancak tarifelerdeki Asgari ücreti isteyebileceğini, kendisinin davacıya bunun üzerinde ödeme yaptığını savunarak davanın reddini istemiştir.
@@ -115,6 +127,8 @@ Mahkemece de kabul edildiği üzere taraflar arasında vekalet ilişkisi bulundu
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, 2 numaralı bent uyarınca temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/14731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844075700)
 
 Davacılar, davalı kurum ile yaptıkları avukatlık sözleşmesi uyarınca icra takipleri ve buna bağlı davaları takip etmek için anlaştıkları ve sözleşmenin yenilenerek 2000 yılında da devam ederken davalının 31.12.2001 tarihi itibarıyla sözleşmeyi feshettiğini, feshin haksız olduğu gibi sözleşmeninde avukatlık kanununa aykırı hükümler taşıması nedeniyle batıl olduğunu bildirerek fazlaya ilişkin hakları saklı kalarak 1000 YTL vekalet ücreti alacağının tahsiline karar verilmesini talep etmiştir.
 
@@ -134,6 +148,8 @@ Taraflar arasındaki sözleşmenin 1.maddesi ile davacılar, İzmir ili ve ilçe
 SONUÇ: Yukarıda 1.bentte açıklanan nedenle tarafların sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle temyiz olunan kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/5252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842232900)
 
 Davacı, davalının İktisat Bankasındaki hesabında bulunan paranın, 16.3.2001 tarihinde bilgisi dışında kesilmesi nedeni ile 4.379.903.YTL.nın dava yolu ile geri alınmasında, 2.4.2001 tarihli vekaletle Avukatlığını yaptığını, dava dosyasında yargılamaya devam edip bilirkişi raporu alındıktan sonra 5.2.2002 tarihinde azledildiğini, 2.4.2001 tarihli ücret sözleşmesi gereğince kararlaştırılan ücret tutarı 340.000 YTL.nın KDV.si ile birlikte azil tarihinden itibaren yasal faizi ile ödetilmesini istemiştir.
 
@@ -155,6 +171,8 @@ SONUÇ: 1. bent gereği davacı ve davalının diğer temyiz itirazlarının red
 
 ## Yargıtay 3. HD 2005/7978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16446000)
+
 Davacı dilekçesinde, "sözleşmeli avukat" olarak davalı Bolu İl Özel İdaresinde görev yaptığını, davalı idarenin 2002 yılı içerisinde ödenen vekalet ücretinin, 657 sayılı Devlet Memurları Kanununun 311 sayılı KHK-1 maddesi ile değişik 146. maddesi ile öngörülen miktarı aşamayacağını ileri sürerek iadesini istediğini belirterek borcunun bulunmadığının tespitini istemiştir.
 
 Davalı idare davanın reddini talep etmiştir.
@@ -174,6 +192,8 @@ Mahkemece; 1136 sayılı Avukatlık Kanununun 164 son hükmü uyarınca dava son
 Bu itibarla yukarıda açıklanan esaslar göz önünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince (BOZULMASINA) ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## İstanbul BAM 44. HD 2026/262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194193100)
 
 Davalı vekili cevap dilekçesinde özetle;
 Davacı şirketin taraf olduğu toplam 35 adet dava ve hukuki iş müvekkili tarafından yaklaşık 2 yıl boyunca takip edildiğini, müvekkilinin avukatlığını üstlendiği önemli davalı, davacı şirket lehine sonuçlandığını, bu davalardan yaklaşık 20 milyon doları bulan davaları kazandığını, bu kazanımlara rağmen davacı yanın avukatlık ücret borcunu ödemediğini, lehe sonuçlanan davalardan elde edilecek mahkeme vekalet ücretlerine de el koymak için müvekkilini azlettiğini, müvekkilinin emeğini karşılıksız bıraktığını, müvekkilinin haksız azledilince, davacı yan tarafından 15/09/2008 tarihli sözleşme ile keşide edilerek müvekkiline verilen 183.000-TL tutardaki vekalet ücretine ilişkin bono 30/09/2009 tarihinde Şişli 7.İcra Müdürlüğü'nün... esas sayılı dosyası üzerinden icra takibine konulduğunu, davacı yanın itirazı ile Şişli 3.İcra Hukuk Mahkemesi'nin 2009/1663 esas 2010/1290 karar sayılı 24/11/2010 tarihli kararı ile red edildiğini, böylece avukatlık ücreti icra kanalı ile davacı yandan tahsil edildiğini, davacı yan dava dilekçesinde haksız ve gerçek dışı iddialar ortaya attığını, avukatlık ücretinin istirdadını sağlamaya çalıştığını, davacı yan dava dilekçesinin 2.bendinde müvekkili dosyaları
@@ -196,6 +216,8 @@ Asliye Hukuk Mahkemesinin 2019/528 esas 2020/118 karar sayılı ilamı ile davay
 Usûl ve yasaya uygun İstanbul 16. Asliye Ticaret Mahkemesi'nin 06/02/2024 tarih ve 2014/732 E., 2024/66 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173503700)
 
 Tarafların incelenen ticari defter ve kayıtlarına göre düzenlenen bilirkişi raporunda, karşılıklı olarak açık hesap şeklinde işleyen cari hesapta, dava tarihi itibariyle davalı-karşı davacının herhangi bir alacağının olmadığı, davacı-karşı davalının yapmış olduğu tüm ödemelerin ve davacı-karşı davalı adına düzenlenen vade farkı faturalarının cari hesaba kaydedildiği ve davacı-karşı davalı tarafından ödendiği tespit edilmiş olup, bu şekilde davacı-karşı davalının asıl borcunun sona erdiği, davalı-karşı davacı tarafından, cari hesaba kaydedilerek, davacı-karşı davalının yaptığı toplu ödemelerin kabulü ile kapatılan fatura alacakları yönünden TBK'nın 131/1 maddesi uyarınca, bu kez vadesinde ödeme yapılmadığından bahisle temerrüt faizi talep edilemeyeceği, kaldı ki faturaların vadeleri konusunda bir anlaşma ve bu vadelerde ödeme yapılmadığına ilişkin bir delil de sunulmadığı, ipoteğin temin ettiği herhangi bir açık hesap alacağı ve davacı-karşı davalı tarafından keşide edilmiş ve ödenmemiş kambiyo senedinin bulunmadığı, bu itibarla Mahkemece, asıl davanın kabulü ile ipoteğin terkinine karar verilmesinin isabetli olduğu, öte yandan Mahkemece, davacı-karşı davalının vekiline ödediği akdi
 vekalet ücretinin davalı-karşı davacıdan tahsili talebinin hatalı şekilde AAÜT'nin 16/2-c maddesi uyarınca değerlendirildiği ancak talebin dayanağının HMK'nın 239. maddesinin 1. fıkrası olduğu, dosya kapsamında davalı-karşı davacının kötü niyetli olduğunun ispatlanamadığı ve HMK'nın 329. maddesinin koşulları oluşmadığından davacı-karşı davalının, bu maddeye dayanan disiplin para cezası ile akdi vekalet ücretinin ödenmesi taleplerinin reddine karar verilmesinde de bir isabetsizlik olmadığı anlaşılmış, asıl ve birleşen (karşı) davada taraf vekillerinin istinaf başvuruları haksız bulunmuştur.Sonuç olarak, dava dosyası içerisindeki bilgi ve belgelere göre, asıl davada taraf vekillerinin ve birleşen (karşı) davada davacı (davalı karşı davacı) vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince esastan ayrı ayrı reddine dair aşağıdaki şekilde karar verilmiştir.

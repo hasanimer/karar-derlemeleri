@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/2080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613786300)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; iddia, savunma ve bilirkişi raporu doğrultusunda; davacının, davalı kooperatifin 122 nolu üyesi olduğu, hatta davalının 30.06.2007 ile 30.06.2009 tarihleri arasında kooperatif başkanlığı yaptığı, davacının kooperatif üyesi olmadığına dair bir savunmanın bulunmadığı gibi davacının üye olarak birtakım ödemelerinin de bulunduğu gözetilerek davacının taraf ehliyetinin bulunduğu, ancak dosyada tapu iptalinin şartlarının oluşmadığı, zira aidat borçlarının tamamını davacının ödemediği, tüm yükümlülüklerini yerine getirmediği gerekçesi ile ispatlayamayan davanın reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ Müdürlüğü'nden ve ayrıca kooperatifin tüm defter ve belgeleri kooperatifi
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-Bursa 1. Asliye Ticaret Mahkemesinin 2017/1337 Esas, 2019/713 Karar, 12/06/2019 tarihli kararının HMK 353/1a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406601000)
 
 Davalı vekili vermiş olduğu cevap dilekçesi ile, davacıların genel kurul kararlarının iptalini talep edebilmesi için iptalini istediği karara muhalefet etmesi ve keyfiyeti tutanağa yazdırması gerekmekte olduğunu, yani karara muhalefet ve keyfiyetin tutanağa geçirilmesi hususlarının Yargıtay kararlarından da görüleceği üzere yasa gereği şart olduğunu, davacının hiçbir kararda red oyu kullanmadığını, üstelik hiçbir kararın sonunda tutanağa muhalefet şerhini geçirmediğini, bu nedenle genel kurul kararlarının iptalini talep etme hakkı olmadığını, davacının iddialarının tamamen hayali ve kötü niyetli olduğunu, davacının genel kurul tutanağının 12.maddesinin gündemde yer almadığını iddia ettiğini, oysaki 12.maddedeki tüm kararların 10 gündem maddesinde geçen davalı kooperatifin 2012 yılı bütçesinde öngörülen gelirle ilgili olduğunu, yasal olarak bu gelirin sadece üyelerden tahsili mümkün olduğunu, bu maddedeki tüm kararların da üyelerden tahsil edilecek bedellere ilişkin olup, bu kararların doğrudan doğruya 10.maddede geçen bütçe ile ilgili olduğunun mutlak olduğunu, genel kurulun 12 nolu kararı ile sadece bu gelirin ne koşullarda ve ne miktarlarda üyelerden tahsil edileceğinin
 belirlendiğini, bütçede kabul edilen gelirlerin, hayali kaynaklardan davalı kooperatife gelemeyeceğine göre, bu öngörülen gelir için tek hukuki kaynağın da üye ödemeleri olduğuna göre, parasal bu yükümlülükler için gündem dışı iddiasının hiçbir yasal dayanağı ve mantığı olmadığını beyanla, öncelikle; davacının açmış olduğu genel kurul kararının iptali davası sebebiyle, davacılara kesin süre vererek, davalının muhtemel zararlarını karşılamak amacıyla davalı üyelerin uğrayacağı 3 aylık kira kaybı tutarı olan 300.000TLden aşağı kalmayacak bir teminatın davacılarca sunulmasının istenilmesine, davacıların genel kurul kararlarına red oyu vermemiş ve muhalefetlerinin sebeplerini açıklayan şerhler vermemiş olmaları sebebiyle davacıların davasının reddine, davanın esasına girilmesi ihtimalinde de davalı genel kurul kararlarının yasa ve ana sözleşmede öngörülen usul ve hükümlere uygun olması sebebiyle davacıların davasının reddine karar verilmesini talep etmiştir.

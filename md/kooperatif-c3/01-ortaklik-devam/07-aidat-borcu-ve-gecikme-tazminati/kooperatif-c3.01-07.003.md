@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2020/3739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615023500)
+
 Davacı vekili, müvekkili kooperatif üyesi olan davalının aidat ve sair borçlarını ödememesi nedeniyle takip yapıldığını, davalının haksız itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptali ile icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -33,6 +35,8 @@ Davadışı ...’ın üyelik hakkının tüm birikimleriyle davalı ...’a dev
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/2466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588832800)
 
 Davacı vekili, davalının davacıya olan üyelik aidatı ve sair alacaklara ilişkin borcunu ödemediğini ve kooperatife 19/06/2013 tarihi itibariyle 29.297,00 TL borçlu olduğunu, müvekkili kooperatifin bu alacağının tahsili amacı ile davalı aleyhine genel haciz yolu ile icra kovuşturmasına girişildiğini, davalının 25/06/2014 tarihinde borca itiraz ettiğini ve itirazı üzerine takibin durduğunu, müvekkiline ait defterler, belgeler ve kayıtlar üzerinde yapılacak olan bilirkişi incelemesi ile davalı-borçlunun müvekkiline borçlu olup olmadığı, bugüne kadar herhangi bir ödeme yapılıp yapılmadığının açıklığa kavuşacağını ileri sürerek, İzmir 12.
 
@@ -47,6 +51,8 @@ Mahkemece iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre; dava
 SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2020/1980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582106100)
 
 Davacı vekili, davalı aleyhinde ödenmeyen aidat borçlarının tahsili amacı ile icra takibi başlattıklarını, ancak davalının itirazı sonucu takibin durdurulduğunu ileri sürerek haksız itirazın iptali ile takibin devamına, davalı aleyhine %40 dan az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -65,6 +71,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle, davalı vekilinin di
 
 ## Yargıtay 23. HD 2020/1662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579592700)
+
 Davacı vekili, müvekkili kooperatifin üyesi olan davalının aidat ve işlemiş faiz borcu nedeniyle girişilen icra takibinin haksız itirazı nedeniyle durdurulduğunu ileri sürerek, itirazın iptaline ve icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı kooperatife karşı bütün yükümlülüklerini yerine getirip, tapuyu alan müvekkilinin, aidat borcunun bir kısmını, davacıyla yapılan sözleşme gereğince kooperatifin 36 dairesinin sıhhi tesisat yapma borcunu ifa ederek, bir kısmını ise nakit ödemelerde bulunmak suretiyle, yerine getirdiğini savunarak, asıl davanın reddini istemiş ve açtığı karşı davada, müvekkilinin aidat borcundan fazla miktarda malzemeli sıhhi tesisat işini yapması nedeniyle alacağı bulunduğunu iddia ederek, şimdilik 20.000,00 TL’nin yasal faiziyle tahsiline karar verilmesini talep ve karşı dava etmiştir.
@@ -78,6 +86,8 @@ Bozma ilamında belirtildiği üzere uyuşmazlık, kooperatif ile üyesi arasın
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle karşı davada davacı vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle asıl davada davalı vekilinin temyiz itirazlarının kabulü ile kararın “HÜKÜM” fıkrasının 1. paragrafında yer alan “asıl alacağa aylık %7 oranında gecikme zammı”ibaresi çıkartılarak yerine “asıl alacağa yıllık %18 oranını geçmemek kaydıyla faiz ” ibaresinin eklenerek hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2020/1381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585871700)
 
 Davacı Tasfiye Halinde SS... Konut Yapı Kooperatifi ile davalı ... arasındaki davadan dolayı ...21. Asliye Hukuk Hakimliğince verilen 15.03.2016 gün ve 2013/149 E.-2016/125 K. sayılı hükmü onayan 23.
 
@@ -101,6 +111,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme talep
 
 ## Yargıtay 23. HD 2020/1305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588329600)
+
 Davacı vekili, davalı kooperatifin Robert Koleji Mezunları Yapı Kooperatifinin isim değişikliği sonucu ve devir sonrası devam eden bir kooperatif olduğunu, 1988 tarihindeki genel kurul kararıyla ortaklığının ihracına ve ödemesinin iadesine karar verildiğini, kooperatife tekrar müracaatı üzerine kabul edildiğini ve 1992 yılına kadar ödemelerinin devam ettiğini, toplantılara katıldığını, 2011 yılında kooperatifin yönetiminin değiştiğini, önceki kayıtların imha edildiği gerekçesiyle ortaklığının bulunmadığının beyan edildiğini ve ortaklığa alınmadığını ileri sürerek, ihraç kararının iptaline bu talebinin kabul edilmemesi halinde kura ile tahsis edilen taşınmaz bedelinin tespiti ile kendisine ödenmesine, taşınmazın 3.
 
 …
@@ -118,6 +130,8 @@ Somut olayda, davacının kooperatife karşı aidat ödeme yükümlülüğünü 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle asıl davada davalı vekilinin temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, birleşen davada davalı vekilinin temyiz itirazlarının kabulü ile hükmün birleşen davada davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/1199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588267000)
 
 Davacı-karşı davalı vekili, davalının müvekkili kooperatif ortağı olduğunu, kooperatife ödemesi gereken parasal yükümlülükleri yerine getirmediğini, bu nedenle davalı aleyhine icra takibi başlattıklarını, davalının takibe itiraz ettiğini, itirazın haksız olduğunu ileri sürerek itirazın iptali ile icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -137,6 +151,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davacı-kar
 
 ## Yargıtay 23. HD 2019/5094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553022600)
+
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, dava konusu daire ile ilgili üyelik hakkının birleşen davada davacıların murisine ait olduğunu, kooperatif kayıtlarında yapılan usulsüzlük ile murislerinin babası olan ... ... adına kaydedildiği, her ne kadar bu üyelik ... tarafından ...’e devredilmiş ise de ... ... üye olmadığından bu devrin geçerli olmadığı gerekçesi ile asıl davanın reddine birleşen davda ise müdahale son bulduğundan buna ilişkin talep hakkında karar verilmesine yer olmadığına, 1000,00 TL ecrimisil tazminatının davalı ...’den alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -147,11 +163,15 @@ SONUÇ: Yukarıda açıklanna nedenlerle asıl dosyada davacı birleşen dosyada
 
 ## Yargıtay 15. HD 2019/2063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503438300)
+
 Dosya kapsamında bulunan 31.12.2007 tarihli SGK müfettiş soruşturma raporuna göre davalı tarafın taşeron olduğu sabit olup ve 10.03.2003 tarihli sözleşmenin 24. maddesinde de davalının sigortasız işçi çalıştıramayacağı belirtilmişse de davalı vekili, davacı kooperatifin müvekkili dışında başkalarına yaptırmış olduğu yol döşeme, bahçe düzenlenmesi, bahçe aydınlatma, su kuyuları, drenaj işleri, çatı izolasyonları işlerine ilişkin primleri de davalı müvekkilden istediği savunmasında bulunmuştur.Sözleşme konusu işlerin yapılmaya başladığı ve kaydının yapıldığı ya da yapılması gerektiği tarihten sözleşme konusu işlerin tamamlandığı ya da sözleşmenin herhangi bir şekilde sona erdirildiği tarihe kadar SSK ile ilgili tüm giderlerden yüklenici sorumlu olacağından, davacı iş sahibi bu dönemler arasında yükleniciye ait ve sorumluluğunda olduğu halde ödemediği ve kendisinin ödemek zorunda kaldığı SGK prim ve alacaklarını varsa gecikme zamlarıyla birlikte davalı yükleniciden tahsilini talep edebilir.
 Dosya kapsamında davalı yüklenicinin sözleşmeler uyarınca hangi tarihler arasında davacının inşaatlarında iş yaptığı, davalı yüklenicinin iş yaptığı dönemle ilgili olarak SGK'ya prim ya da gecikme zammı borcu bulunup bulunmadığı, varsa ödenip ödenmediği ve kimin tarafından ödendiği araştırılmamış, davacının sunduğu ödemelere ilişkin makbuzların davalı şirketle ilgili bulunmadığına yönelik itiraz bulunmasına rağmen bu husus da değerlendirilmemiş olması doğru olmamıştır.Bu durumda mahkemece; öncelikle davalı yüklenicinin sözleşmenin konusu olan işlerin yapımına hangi tarihte başlayıp hangi tarihte bitirdiği konusunda tarafların beyanı alınıp gerekirse bununla ilgili deliller de toplanarak çalışma süreleri tespit edildikten, davalı yüklenicinin davacı iş yeriyle ilgili SSK'da bulunan sicil dosyasına göre çalıştığı dönemle ilgili ödenmemiş SGK prim ve gecikme zammı olup olmadığı, miktarı, kim tarafından ödendiğinin dava dışı ilgili SGK Müdürlüğü'nden sorulup, saptandıktan sonra aralarında SGK emekli müfettişinin de bulunduğu bir bilirkişi heyeti oluşturularak; dosya kapsamı, toplanan delil ve belgeler ve davacının itiraz ettiği ödemelere ilişkin makbuzları da dikkate alarak
 sözleşmenin 24. maddesi gereğince davalı yüklenici sorumluluğunda olup davacı tarafından ödenen SGK primi ve gecikme zammı alacağı bulunup bulunmadığı ve miktarı konusunda, taraf itirazları da değerlendirilerek gerekçeli ve Yargıtay denetimine elverişli rapor alınıp değerlendirilerek sonucuna uygun bir karar verilmesi yerine eksik inceleme ve yanlış değerlendirme ile davanın kabulü doğru olmamış, kararın bozulması uygun bulunmuştur.SONUÇ:
 
 ## Yargıtay 23. HD 2019/1506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499649300)
 
 Davacı vekili, davalının 1994 yılında üyesi olduğu kooperatife aidat yükümlülüğünü yerine getirmediğini, davalı hakkında verilen ihraç kararlarının usulü eksiklikler nedeniyle mahkemece iptal edilmiş olsa da aynı dosyada alınan bilirkişi raporunda davalının 1999 yılından bu yana ödemelerini yapmadığının tespit edildiğini, ihtarnamelere rağmen davalı tarafça aidat ödemelerinin yapılmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ....000 TL. alacağın faiziyle tahsilini talep ve dava etmiştir.
 
@@ -168,6 +188,8 @@ Ortaklarından aidat toplayan kooperatifin genel kurullarında belirlenen aidat 
 SONUÇ:Yukarıda açıklanan nedenlerle davacı kooperatif vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/1437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509715400)
 
 Davacı vekili; davalının, Kooperatifin üyesi olduğunu, kooperatifte meskeni ile arsası bulunduğunu, davacı kooperatifin üyelerine içme suyu hizmeti, bahçelerin bakımı ve sulanması, arıtma tesisi ile tesisin çalışması için elektrik giderlerinin karşılanması, sulama suyu ve bakımı için gerekli hizmet ve masrafların karşılanması, aydınlatma hizmeti, çevre temizlik ve çöp toplama hizmeti vb sunduğunu, davacı kooperatifin belirtilen hizmetleri sunmak için işçi istihdam ettiğini, işçilerin ücret ve sigorta bedellerini ödediğini, belirtilen hizmetlerin sunulabilmesi için her yıl yaz döneminde yapılan genel kurullarda ödenecek aidat ve ek ödemelerin belirlendiğini, davacı kooperatifin tüm üyelerini ve davalıyı genel kurula davet ettiğini, alınan kararlardan bilgilendirildiğini, davalının Kasım 1994 tarihinden Mart 2014 tarihine kadar toplam ....552,55 TL olan aidat borcu ile genel kurul kararların gereğince belirlenen gecikme faizinden kaynaklanan borçlarını ödemediğini ileri sürerek ....552,55 TL. alacağın genel kurul kararlarınca belirlenen aylık gecikme faizlerinin de hesaplanarak işlemiş ve davadan sonra işleyecek gecikme faizleriyle birlikte davalıdan tahsiline karar verilmesini talep
 ve dava etmiştir.
@@ -188,6 +210,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 23. HD 2019/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478354500)
+
 Davacı vekili, müvekkilinin davalı kooperatife üye olduğunu, davalı kooperatife nakit ve ... karşılığı ödeme yaptığını, davalı kooperatifçe gönderilen 08.06.2011 ihtarmane ile 9.640,72 TL. ana para ve 88.062,71 TL. gecikme zammı olmak üzere toplamda 97.703,43 TL. borçlu olduğunun ihtar edildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla davalı kooperatife 60.000,00 TL. borçlu olmadığının tespitini talep etmiş, 22.12.2015 tarihli ıslah dilekçesi ile talebini 77.747,81 TL.ye çıkartarak bu miktarda borçlu bulunmadığının tespitini talep ve dava etmiştir.
 
 Davalı vekili, davaya cevap vermemiş, yargılama aşamasında davanın reddini istemiştir.
@@ -204,6 +228,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 23. HD 2018/4276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440287500)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, davalının aidat borcundan sorumlu olduğu gerekçesiyle davanın kabulü ile 29.045,00 TL asıl alacak, 28,65 TL işlemiş faiz olmak üzere toplam 29.073,65 TL'sine vaki itirazın iptaline, asıl alacak üzerinden hesaplanacak % 40 icra inkar tazminatının davalıdan tahsiline dair verilen kararın dairemizin 15.12.2014 tarih 2014/6601 Esas 2014/8149 Karar sayılı kararıyla davalının peşin ödemeli ortak olup olmadığı hususunun netleştirilmesi amacıyla bozulmuş olup mahkemece bozma ilamına uyularak yapılan yargılama neticesinde kooperatif üyesi davalının hissesini ...'ya devrettiği yönetim kurulu kararıyla da yeni üyenin ... olduğunun kabul edildiği, böylelikle müteveffa davalının üyeliğinin son bulması nedeniyle borçlarının da son bulduğu gerekçesiyle pasif husumet yokluğu nedeniyle dava dilekçesinin usulden reddine karar verilmiştir.
@@ -215,6 +241,8 @@ Kooperatif aidat alacağından devreden ortak ile devralan ortak kooperatife kar
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/2582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421611700)
 
 Davacı vekili, müvekkilinin uzun süre yöneticisiz kaldığını, yıllarca süren yargılama sonrası kooperatife tasfiye memuru atandığını, atanan tasfiye memurlarının 25.05.2011 tarihinde 2010 yılı olağan genel kurul toplantısını yapmak üzere ortakları davet ettiğini ve genel kurula sunulmak üzere tasfiye bütçesi hazırlandığını, yapılan genel kurul toplantısında, kooperatifin kapanışının yapılabilmesi için var olan borçları ödeyebilmek amacı ile daire tiplerine göre aidat ödenmesi gerektiğine karar verildiği, aidat alacağı nedeni ile davalı aleyhine icra takibi başlatıldığını, davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek, itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -229,6 +257,8 @@ Bu durumda, kooperatif aidat borcundan kaynaklı itirazın iptali talebini içer
 SONUÇ :Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410413800)
 
 Davacı vekili,takibe konu borçlunun müvekkili kooperatife 44 ve 56 nolu üyeliği nedeniyle birikmiş aidat borçlarının olduğunu,birikmiş aidat borçları nedeniyle davalı aleyhine takip yaptıklarını, davalının haksız ve mesnetsiz yaptığı itiraz nedeniyle takibin durduğunu ileri sürerek, itirazının iptalini ile alacağın % 40'ı oranında icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 

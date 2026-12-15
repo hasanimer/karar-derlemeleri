@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 16. HD 2016/2029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225613900)
+
 Fen bilirkişisinden veya bilirkişi kurulundan, tesis kadastrosunun, paftaların üretim yılı, üretim tekniği, altlığı ve ölçeği gibi hususları da açıklar tarzda hangi yöntem ve tekniklerle yapıldığı, uygulanan yöntemlerin hata paylarının ne olduğu, üretilen haritaların zeminle uyumsuz bulunması halinde farklılığın nereden ve hangi sebeplerden kaynaklandığı, sırasıyla tersimat hatası, hesap hatası, ölçü hatası ve sınırlandırma hatası bulunup bulunmadığı, uygulama kadastrosu sonucu tespit edilen yeni sınırların niteliğinin ne olduğu ve yönetmelik hükümlerine uygun olarak belirlenip belirlenmediği, uygulama kadastrosunda hata yapılmış ise doğru sınır ve haritanın nasıl olması gerektiği gibi hususlarda ve "ada raporu" ile "uygulama tutanağı ve haritasını" irdeler şekilde, teknik ve bilimsel verilere dayalı, gerekçelendirilmiş, denetlenebilir ve ayrıntılı rapor ve haritalar alınmalıdır.
 Raporun denetime elverişli olması için fen bilirkişisinden veya bilirkişi kurulundan, düzenleyecekleri haritalardan iki tanesinde hava fotoğrafı üzerinde, iki tanesinde ise ortofoto (yoksa uydu fotoğrafı) üzerinde ilk tesis kadastrosu paftası ve uygulama kadastrosu paftasını çakıştırması istenmeli; çakıştırmaların birer tanesinin ada bazında değerlendirme yapmaya elverişli geniş ölçekli olması, diğerinin ise çekişmeli taşınmaz ve çevresini gösterir şekilde daha dar ölçekli olması istenmelidir. Fen bilirkişi veya bilirkişi kurulu haritasında, uygulama kadastrosunda yanlışlık varsa, infazı kabil bir hükme esas olmak üzere doğru sınırların nasıl olması gerektiği de gösterilmelidir. Açıklanan yönteme uygun inceleme ve araştırma yapıldıktan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmeli; değerlendirme yapılırken uygulama kadastrosunun amacının mülkiyet ihtilaflarını çözmek olmadığı ve mülkiyet uyuşmazlıklarının uygulama kadastrosuna ilişkin davalarda tartışma konusu yapılamayacağı göz önünde bulundurulmalıdır. Somut olayda mahkemece, yapılan araştırma, inceleme ve uygulama ile alınan uzman bilirkişi raporları karar vermeye yeterli bulunmamaktadır.
 
 Eksik araştırma, inceleme ve uygulama ile yetersiz uzman bilirkişi raporları ile karar verilemeyeceğinden; üç kişiden oluşacak harita/jeodezi ve fotogrametri uzmanı bilirkişi kurulu, uzman jeoloji ve ziraatçi bilirkişiler ile yerel bilirkişiler ve taraf tanıkları hazır olduğu halde mahallinde yeniden keşif yapılmalıdır. Yapılacak keşifte; yukarıda açıklanan ilkeler ve gösterilen yöntemler uyarınca, taraflar arasındaki çekişmenin giderilmesi için gerekli şekilde araştırma, inceleme ve uygulama yapılmalı, uzman bilirkişiler ve bilirkişi kurulundan yöntemince düzenlenmiş ve hükme yeterli raporlar alınmalıdır. Bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek ulaşılacak sonuca göre bir karar verilmelidir.
 
 ## Yargıtay 12. CD 2016/1203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/154057700)
 
 2- 5271 sayılı CMK'nın 62, 63. ve 67. maddelerinde de bilirkişinin atanması, bilirkişi raporu ve uzman mütalaası alınmasına ilişkin düzenlemelere yer verilerek çözümü uzmanlığı özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşüne başvurulacağı, ancak hâkimlik mesleğinin gerektirdiği genel ve hukukî bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemeyeceği düzenlenmiştir, Bu kapsamda mahkemelerce önlerine gelen sorunların çözümü sırasında kimin kusurlu-kusursuz olduğunu, kusur var ise bunun asli-tali, taksir / bilinçli taksir veya olası kast hükümlerinin uygulanması konusunda bilirkişi incelemesi yaptırılmaması gerekmektedir.
 
@@ -38,6 +42,8 @@ Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gere�
 …
 
 ## Yargıtay 17. HD 2016/734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226724900)
 
 Davacılar vekili, davalı tarafa ait aracın, müvekkillerinin küçük kızı ....'e çarparak yaralanmasına sebebiyet verdiğini, küçük çocuğun sol ayak bileğinde kırıklar oluştuğunu ve mulul kaldığını davalı sürücünün olayda asli kusurlu olduğunu belirterek şimdilik 5.000 TL maddi (çalışma gücünün azalması sebebiyle) tazminatın tüm davalılardan, müvekkili ... için 10.000 TL, ... için 5.000 TL, ... için 5.000 TL manevi tazminatın sigorta şirketi dışındaki davalılardan olay tarihinden işleyecek avans faiziyle tahsilini talep etmiştir.
 
@@ -52,6 +58,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... vekilinin tüm, davacılar vekilinin sair temyiz itirazlarının reddine, 2 ve 3 nolu bentlerde açıklanan nedenlerle davacılar vekilinin temyiz itirazının kabulü ile hükmün davacı taraf lehine BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/15644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144413200)
 
 Davacı dava dilekçesinde; davalı kurum ile imzaladığı abonelik sözleşmesi gereği ........... numaralı telefon hattını kullandığını, 21.05.2013 - 01.06.2013 tarihleri arasında umre ziyareti için yurt dışında bulunduğu dönemde, fatura aşımı yapmadığı halde davalı kurum tarafından Haziran, Temmuz ve Ağustos ayları için toplam 11.362,00 TL fatura borcu taahhuk ettirildiğini, kaldı ki fatura aşımı durumunda dahi davalı şirketin tüketiciyi bilgilendirmekle yükümlü olduğunu, ancak davalı şirketin bu yükümlülüğünü de yerine getirmediğini belirterek, adına düzenlenen 11.362,00 TL tutarındaki faturaların iptalini talep etmiştir.
 
@@ -68,6 +76,8 @@ Bununla birlikte, dava konusu faturalarda davacının iddiasının aksine yurt d
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2015/14131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136116800)
 
 Dava, basın yoluyla kişilik haklarına saldırı iddiasına dayalı manevi tazminat istemine ilişkindir.
 
@@ -89,6 +99,8 @@ SONUÇ: Temyiz olunan kararın; yukarıda (1) nolu bentte gösterilen nedenlerle
 
 ## Yargıtay 13. HD 2014/22576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103019900)
+
 Davacı,11.05.2008 tarihinde dişindeki ağrı üzerine tedavi için davalıya başvurduğunu, davalının bir adet morfin iğnesi yaptığını,fenalaşıp çenesinin kilitlenerek normal fonksiyonunu göremediğini,davalının kas gevşetici yazarak başkaca bir tedavi uygulamadığını,bir hafta kas gevşeticiyi kullanmaya devam ettiğini ancak,hiç bir gelişme göstermemesi üzerine davalıya yeniden müracat ettiğini,davalının kas gevşetici kullanmaya devam etmesini önermesi üzerine ikna olmayarak Kocaeli S..
 
 …
@@ -105,6 +117,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına
 
 ## Yargıtay 1. HD 2014/17226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84818500)
+
 Mahkemece, davacı taşınmazının 1 m2 lik kısmına vaki davalıların elatmasının önlenmesine, 15-TL ecrimisil bedelinin tahsiline, ağaçların ve artezyen kuyusunun davalılara ait 825 parsel sayılı taşınmaz içinde kaldığı gerekçesiyle ağaçların yıkımı ve artezyen kuyusunun kapatılması taleplerinin reddine karar verilmiştir.
 
 …
@@ -117,9 +131,13 @@ Davacının anılan hususlara değinen temyiz itirazları yerindedir. Kabulü il
 
 ## Yargıtay 14. CD 2014/14665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/314998300)
+
 5271 sayılı Ceza Muhakemesi Kanununun 62 ilâ 73. maddeleri arasında bilirkişi incelemesine ilişkin hükümlere yer verilip, anılan Kanun'un 63'üncü maddesi uyarınca soruşturma evresinde Cumhuriyet savcısı veya hâkim, kovuşturma evresinde de mahkeme tarafından bilirkişi tayin edilebileceğinin, aynı Kanun'un 67'nci maddesinin son fıkrasında ise bilirkişi dışında "Cumhuriyet savcısı, katılan, vekili, şüpheli veya sanık müdafii veya kanunî temsilcisi tarafından, yargılama konusu olayla ilgili olarak veya bilirkişi raporunun hazırlanmasında değerlendirilmek üzere ya da bilirkişi raporu hakkında, uzmanından bilimsel mütalaa" alınabileceğinin belirtildiği, …
 
 ## Yargıtay 8. HD 2014/7692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98611800)
 
 Davacı H.. H.. temsilcisi, mülkiyeti davalılara ait olan ve parsel sayılı taşınmazların 3621 sayılı Kıyı Kanunu'na göre kıyı kenar çizgisi kapsamında kaldığını belirterek tapu kayıtlarının iptali ile tescil dışı bırakılmalarına karar verilmesini istemiştir.
 
@@ -139,6 +157,8 @@ Davalılar vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabul�
 
 ## Yargıtay 7. HD 2014/5938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97961400)
+
 Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
 
 İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine, özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacı tarafın tüm, davalı tarafın ise aşağıdaki bendin dışında kalan sair temyiz itirazları yerinde değildir.
@@ -148,6 +168,8 @@ Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine 
 SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı tarafın tüm, davalı tarafın ise sair temyiz itirazlarının REDDİNE, kararın (2) numaralı bentte açıklanan nedenlerle adı geçen davalı taraf yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/4562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115210100)
 
 Davacı vekili, müvekkilinin bilgi işlem sektöründe çalıştığını, ayrıca bilgisayar bakım, teknik hizmet ve yedek parça temin hizmeti verdiğini; 2001-2009 döneminde süregelen ekonomik kriz, istikrarsız kur politikası, Türk Lirası üzerinden alınan ihaleler için temin edilen malların bedelinin döviz olarak ödenmesi zorunluluğu, KDV alacaklarının geç tahsili gibi nedenlerle şirketin borca batık hale geldiğini; derdest davalardan gelecek paralar, 2008 yılında yatırım yapılan ONTOVESA yazılımından beklenen getiri, süregelen bakım ve onarım sözleşmelerinden elde edilecek hasılat, mevcut siparişler ve beklenen proje primlerinin tahsili ile borca batıklıktan kurtulabileceklerini ileri sürerek, iflasın bir yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -163,6 +185,8 @@ Oysa rayiç değer tesbiti varlıkların borçları karşılamaması iddiasına 
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2014/1563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/303934000)
 
 Davacı vekili, dava dilekçesinde mevki ve sınırlarını belirttiği taşınmazın 40 yılı aşkın süredir davacının zilyetliğinde olduğunu açıklayarak davacı adına tapuya tesciline karar verilmesini talep ve dava etmiştir. Davacı vekili 24.04.2009 tarihli dilekçesi ile; imar uygulaması ile dava konusu yerin 1068 ada 1 parsel olarak Hazine adına tescil edildiğini açıklayarak hazine adına olan tapu kaydının iptali ile vekil edeni adına tesciline karar verilmesini istemiştir.
 
@@ -182,6 +206,8 @@ taşınmazın imar planı içine alındığı 2009 yılına kadar geçen süreni
 Davalı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle usul ve yasaya aykırı bulunan hükmün HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2014/726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98533900)
 
 Davacı Hazine vekili, mevkii ve sınırlarını dava dilekçesinde gösterdiği tapusuz taşınmazın Devletin hüküm ve tasarrufu altında olup, hiç kimsenin zilyetlik ve tasarrufu altında bulunmadığını belirterek Hazine adına tesciline karar verilmesini istemiştir. Birleştirilen 2006/452 Esas ve 2006/454 Esas sayılı dava dosyalarında ise, davacılar A.. Ö.. ve L..
 
@@ -203,6 +229,8 @@ Davacı Hazine vekilinin temyiz itirazları açıklanan tüm bu nedenlerle yerin
 
 ## Yargıtay 11. HD 2013/16818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042153600)
+
 Davacı vekili, müvekkili lehine davalı Bankanın Merkez Şubesi nezdinde Alpha Bank AE Yunanistan tarafından 1.222.773 EURO tutarlı bir akreditif açıldığını, akreditifin yükleme vadesi ile ilgili şartlarda değişiklik yapıldığını, ancak amir banka tarafından değişikliğin 01.10.2007 günü davalı bankaya bildirmesine rağmen, davalının yükleme gününden 4 gün sonra 24.10.2007 tarihinde yeni yükleme gününü müvekkiline bildirdiğini, akreditif metninde yapılan bu değişikliğin tarafların tümü tarafından onaylanması gerektiği halde bunun yerine getirilmediğini, bildirilen vadede yükleme yapılamadığından akreditifin iptal edildiğini ve müvekkilinin bu işlemle ilgili olarak davalı bankaya 472,50 TL komisyon, yurt dışındaki şirkete 75.000 EURO depozito ödediğini, ayrıca amir firmanın müvekkiline verdiği 223.000 EURO avansı geri istediğini ve yine sözleşme gereği %25 cezai şart bedeli 305.693,25 Euro'nun istendiğini, müvekkilinin akreditiften kazanacağı 183.416 EURO'dan da mahrum kaldığını ileri sürerek, şimdilik 75.000 Euro maddi ve 50.000 EURO manevi tazminatın davalıdan tahsilini talep ve dava etmiş, ıslah yoluyla maddi tazminat talebini 325.000 EURO karşılığı 557.505 TL'na yükseltmiştir.
 
 Davalı vekili, müvekkilinin gerekli işlemleri zamanında yaptığını, olayda sorumluluğunun bulunmadığını savunarak, davanın reddini istemiştir.
@@ -220,11 +248,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 7. CD 2013/14183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068545200)
+
 Dava konusu kitaplar üzerinde soruşturma aşamasında yaptırılan inceleme sonucu düzenlenen 14/04/2009 tarihli bilirkişi raporunda, kitaplardan 35 adedinin bandrol taşıdıkları ancak orijinal olmadıklarının belirtildiği, mahkemece yetki verilen sanık müdafilerinin belirlediği kişinin uzman görüşü şeklindeki raporunda ise, kitapların orijinal ve bandrollü olduğunun tespit edildiği cihetle, mahkemece belirlenmemiş ve yemini yaptırılmamış uzman kişi raporunun hükme esas alınamayacağı gibi soruşturma aşamasında dinlenen yeminli bilirkişi raporu ile aralarında oluşan çelişkinin giderilmesi yönünden, mahkemece belirlenecek işin uzmanı bilirkişi heyetine dava konusu kitapların tevdi edilerek, Kültür Bakanlığının bildirdiği bandrol listeleri ile sanığın sunmuş olduğu faturalar da dikkate alınmak suretiyle inceleme yapılması suretiyle kitapların orijinal olup olmadıkları ve orijinal iseler üzerlerindeki bandrollerin uyumlu olup olmadığı hususunda yeniden rapor alındıktan sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeyle yazılı şekilde hüküm kurulması, …
 
 Yasaya aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/6877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610754400)
 
 Davacı vekili müvekkiline ait aracın davalıya trafik sigortalı aracın çarpması sonucu hasarlandığını, aracın sağ kapısı ile sağ arka stop lambasının zorunlu olarak değiştirildiğini, diğer kısımlarında kaporta onarımı yapılmak ve sağ tarafı komple boyanmak suretiyle onarımın yapıldığını, araçta değer kaybı meydana geldiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 1.500,00 TL değer kaybının 09.01.2012 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, 17.12.2012 havale tarihli dilekçesi ile talep sonucunu 10.000,00 TL’ye yükseltmiştir.
 

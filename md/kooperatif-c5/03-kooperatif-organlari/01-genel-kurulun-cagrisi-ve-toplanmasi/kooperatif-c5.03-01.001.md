@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 12. D. 2004/2238 E., 2007/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18295500)
+
 İsteğin Özeti: Türkiye Tarım Kredi Kooperatifleri Merkez Birliği Yönetim Kurulu üyesi olan davacının,bu görevinden alınarak yerine yedek yönetim kurulu üyesinin atanmasına dair ... günlü ve ... sayılı işlemin iptali istemiyle açtığı davada; davacının görevine herne kadar Türkiye Tarım Kredi Kooperatifleri Merkez Birliği Yönetim Kurulu'nca son verilmesi gerekmekte ise de; dokuz kişiden oluşan Merkez Birliği Yönetim Kurulu'nun aralarında davacının da bulunduğu altı üyesi hakkında "T.C.K.'nun 80. ve 240. maddeleri ile 1136 sayılı Kanunun Ek 2/2. maddelerini ihlal etmek" suçundan dolayı soruşturma ve kamu davası açıldığı, Merkez Birliği Yönetim Kurulu üyelerinin ekseriyetinin görevine son verilmesine ilişkin işletilmesi gereken yöntemin mevzuatta açık olmadığı,ancak;
 Merkez Birliği Yönetim organının boş bırakılamayacağı, Ana Sözleşmede yönetim kurulu üyeliklerinde boşalma olması halinde belirli koşullar altında Bakana atama yetkisi tanınmış bulunması nedeniyle, Bakanlıkça, genel kurulun toplantıya çağrılarak ilk genel kurula kadar yönetim kurulu üyeliklerine ve buna bağlı olarak da yönetim kurulu üyesi olan davacının yerine yedek üye atanması suretiyle tesis edilen işlemde mevzuata ve hukuka aykırılık bulunmadığı gerekçesiyle davanın reddi yolunda ... İdare Mahkemesince verilen ... günlü, E:..., K:... sayılı kararın dilekçede yazılı nedenlerle 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesi uyarınca temyizen incelenerek bozulması istenilmektedir.
 
@@ -29,6 +31,8 @@ Merkez Birliği Yönetim organının boş bırakılamayacağı, Ana Sözleşmede
 İdare ve Vergi Mahkemeleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür. ... İdare Mahkemesince verilen ... günlü, E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep de bulunmadığından temyiz isteminin reddi ile anılan kararın onanmasına …
 
 ## Yargıtay HGK 2025/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131868000)
 
 İlk Derece Mahkemesince verilen kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.
 
@@ -49,6 +53,8 @@ Eldeki davada davalı kooperatifin 12.10.1993 tarihinde tescil ve ilan edilerek 
 Kooperatife karşı aidat yükümlülüğü bulunan davacı ortağın uzun süre kooperatife uğramaması, aidat borcunun bulunup bulunmadığını takip etmemesi yani kooperatif ile ilişkisini kesmiş ve genel kurullara katılma yönünde de bir irade ortaya koymamış olması nedeniyle üyeliğinin sona erdiğini zımnen kabul ettiği, diğer bir anlatımla üyelik haklarından zımnen vazgeçerek eylemli olarak ortaklıktan çıkma iradesini yansıttığı anlamına gelir.
 
 ## Yargıtay HGK 2018/1714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470081900)
 
 Dava, kooperatif ortağı tarafından açılan menfi tespit istemine ilişkindir.
 
@@ -72,6 +78,8 @@ Bu durumda, kooperatif genel kurulu tarafından mevcut tüm ortakları kapsar ş
 S O N U Ç : Yukarıda açıklanan nedenlerle, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici Madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesi gereğince yapılan karar düzeltme incelemesi sonunda davalı vekilinin karar düzeltme isteminin kabulü ile Hukuk Genel Kurulunun 21.02.2018 tarih ve 2018/23-129 E., 2018/246 K. sayılı bozma kararının kaldırılmasına; yerel mahkeme direnme kararının yukarıda açıklanan gerekçe ve nedenlerle 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici Madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince usulden BOZULMASINA …
 
 ## Yargıtay HGK 2014/835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84060000)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davanın yasal süresi içinde açıldığı, yönetim kurulunun, kooperatife karşı özen ve sadakat yükümlülüğünün bulunduğu, 11.08.2008 tarihinde gerçekleştirilen genel kurul gündemi kapsamında, inşaat maliyetleriyle alakalı önceki tespit edilen bedele nispeten oluşan değişikliğin konutların tesliminden dört yıl sonra genel kurul gündemine getirilmesinin iyi niyet kurallarına aykırı olduğu, toplantının 3,4,5.maddeleri kapsamında görüşülen konuların, inşaat firmasının haksız kazanç sağlamasına sebep olacağı, çoğunluğun ortaklık menfaatinin korunmasını sağlamayan kararların yetkinin kötüye kullanılarak alınmış olduğu, azınlığın ve münferit ortakların meşru menfaatlerini zedeleyen kararların iyiniyet kurallarına aykırı olduğu, konut bedelinin tespitine ilave bedel talebine ilişkin alınan kararların ana sözleşmenin 61.maddesine aykırı olduğu, kooperatifler kanunu 42.maddesinin 7.bendi ile ana sözleşmenin 23.maddesinin 13.bendi çerçevesinde alınmış bir yetkilendirmeye dayanmadan yapılan bu işleme bağlı olarak teşekkül eden bilançonun da yerinde olmadığı gerekçesiyle, davanın kabulüne, 11/08/2008 tarihli genel kurul toplantısında alınan 3,4
 ve 5.gündem maddesi kapsamında alınan kararların iptaline karar verilmiştir.
@@ -99,6 +107,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2013/1401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76489000)
+
 Mahkemece davacının başka işyerinde çalıştığı 1.6.1997-15.6.1997 tarihleri arasındaki süre dışında 20.2.1993-11.12.2004 tarihleri arasında davalılara ait işyerinde kesintisiz çalıştığının tespitine bir kısım işçilik alacaklarının davalı işverenlerden tahsiline karar verilmiştir.
 
 …
@@ -115,6 +125,8 @@ eksik inceleme ile davanın kısmen kabulüne ilişkin kararda direnilmesi usul 
 SONUÇ: Davalı SGK ve SS İkinci Deryalar Konut Yapı Kooperatifi vekillerinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen değişik gerekçe ve nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2009/615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77115200)
 
 Davalı vekili, kooperatif amacının henüz gerçekleşmediğini, konut yapılamayan 54 ortağın bulunduğunu, alınan kararın Yasa ve anasözleşmeye uygun olduğunu savunarak davanın reddini istemiştir.
 
@@ -177,6 +189,8 @@ Somut olayda 2020, 2021, 2022 yıllarında davalı kooperatif genel kurul toplan
 
 ## Yargıtay 6. HD 2025/2805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176625100)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin davalı kooperatif üyesi olduklarını, ancak kooperatifin 27.08.2020 tarihinde yapmış olduğu genel kurula davacı ...'nun davet edilmediğini, diğer davacılar ... ve ...'e ise yapılan davetin kanun ve Anasözleşmeden yer alan usullere uyulmadan yapıldığını, davacı ...'nun kooperatifin genel kurul toplantısından tesadüfen haberdar olduğunu, usule uygun çağrı yapılması için bildirimde bulunduğunu, ancak bildirime cevap verilmediğini, 07.09.2020 tarih ihtarname ile genel kurul çağrısının yapılmamasının usulsüz olduğunu, toplantıda gündeme madde eklemek istediğini belirttiğini, ancak ihtarnameye bir cevap verilmediğini, davacılar ... ve ...'na gönderilen davetiyede 02.07.2020, 09.07.2020 ve 16.07.2020 tarihlerinde davacıların mazeret bildirmeden toplantıya gelmediklerinden olağan genel kurul toplantı kararının alınamadığı, bu sebeple genel kurula çağrının denetim kurulu tarafından yapıldığı iddialarının asılsız olduğunu, davacıların kooperatifinde katılmış olduğu son toplantının 28.06.2019 tarihli olduğunu, davalı kooperatif tarafından kötüniyetli olarak 2019 yılında yapılan genel kurul toplantısını yok sayılarak alınan kararları tescil
 ettirmeyerek kanuni sorumluluğun yerine getirilmediğini, sorumluluktan kurtulmak amaçlı karar defterinin bilinçli olarak kaybedildiğini, davacılar ... ile ... hakkında ilgili defterlerin kaybedildiği iddiaları ile suç duyurusunda bulunulsa da müvekkilleri lehine kovuşturmaya yer olmadığına karar verildiğini, dava konusu 27.08.2020 tarihli genel kurul toplantısının, yetkili organ olan 2019 yılı yönetim kurulu atlanmak suretiyle denetim kurulu adı altında yetkisiz kişiler tarafından çağrılarak yapıldığını, usulsüz olarak ..., ..., ... isimli kişilerin toplantıya katılarak oy kullandığı, Kooperatifler Kanununun 53. maddesine göre toplantıya yetkisiz olarak katılıp oy kullanmanın alınan kararların bozulması sonucunu doğuracağını açıkça belirttiğini, 27.08.2020 tarihli genel kurul toplantısında yönetim kurulu asil üyeliklerine ..., ..., ...'in seçildiğini, ancak ... ve ...'in kooperatif üye ve ortağı olmadığından seçilme şartlarını taşımadıklarını, aidatlar arttırılarak davacıların mağdur edildiğini belirterek dava konusu genel kurulda yönetim kurulu üyesi olarak seçilen ..., ... ve ...'in bu sıfatlarını kullanarak işlem yapmalarının tedbiren engellenmesine, 27.08.2020 tarihinde yapılan
 genel kurulunda alınan tüm kararların davacı ...'nun davet edilmemesi, davacılar ... ve davacı ... 'e yapılan davetin usulsüz yapıldığını belirterek davalı kooperatifin 27.08.2020 tarihli genel kurul toplantısında alınan kararların yokluğunun tespiti, aksi halde genel kurul kararının iptaline karar verilmesini talep etmiştir.
@@ -196,6 +210,8 @@ tüm üyelerce müzakere edildiği belirterek, davanın reddini istemiştir.
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/2227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160329200)
 
 Davacılar vekili dava dilekçesinde; davacıların kooperatif ortakları olduğunu, genel kurul toplantısının yapılmadığını, davalı kooperatife ihtarname gönderildiğini, buna rağmen yönetim kurulu veya denetim kurulu tarafından genel kurulun toplantıya çağrılmadığını belirterek dilekçe içeriğinde ayrıntıları belirtilen gündem maddelerini görüşmek üzere 1163 sayılı Kooperatifler Kanunu'nun 44. maddesi uyarınca genel kurulun toplantıya çağrılabilmesi için izin ve yetki verilmesini talep etmiştir.
 

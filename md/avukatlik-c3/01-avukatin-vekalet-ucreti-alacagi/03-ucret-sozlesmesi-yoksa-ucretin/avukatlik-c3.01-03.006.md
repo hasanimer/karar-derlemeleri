@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125719400)
+
 Davalı .... Şti.
 
 …
@@ -34,6 +36,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 610
 
 ## İstanbul BAM 18. HD 2022/1894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782879500)
+
 Dava, davacı şirketin ortağı olan davalının ortaklıktan ayrılma protokolüne göre davacı şirketin dava dışı avukata ödediği vekalet ücretinin protokol kapsamında davalının hissesine düşen miktarın rücuen tahsiline ilişkindir.
 
 Protokolün 6. maddesinde “şirket aleyhine açılmış olan ya da devir tarihinden önce ve devir tarihinden önceki döneme ilişkin olmak kaydıyla devir tarihinden sonra “şirket“ aleyhine açılması muhtemel işçilik alacağı, işe iade ve sair her türlü hukuk davalarının veya bu anlaşmazlıkların Sulh veya dava sonucu neticelendirilmesi durumunda üçüncü kişilerin yapılacak olan ödemelerden hisseleri oranında şahsen sorumlu olacaklarını “takip edenler" gayri kabili rücu kabul, beyan ve taahhüt etmişlerdir. Taraflar arasındaki protokol gereğince davalının ödemeyi üstlendiği şirket aleyhine açılması muhtemel işçilik alacaklarına ilişkin davalar da dahil olmak üzere devam eden davalarla birlikte devir tarihine kadar olan süreyle sınırlı ve kendi dönemleriyle ilgili olmak kaydıyla, hisseleri oranında şahsen sorumlu oldukları kabul edilmiştir. Dava dışı avukatın protokol kapsamında işçilik alacaklarına ilişkin takip ettiği davaların tespit edilerek, bu davalara ilişkin davacı şirketin sorumlu olduğu miktardan davalının hissesi oranında sorumlu olacağı miktarın tespiti gerektiğinden, dava dışı avukat ile şirket arasında yazılı avukatlık ücret sözleşmesi bulunup bulunmadığının tespiti gerekir.
@@ -45,6 +49,8 @@ H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Davacının istinaf
 
 ## İstanbul BAM 43. HD 2022/751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783503800)
+
 Sorumluluk sigortaları, TTK.nundaki mal/zarar sigortaları kısmında düzenlenmiş bulunduğundan mal/zarar sigortalarına ilişkin düzeniemelerin ilke olarak sorumluluk sigortalarında da uygulanabileceği düşünülebilirse de, sorumluluk sigortaları malvarlığının pasif kısmını sigorta güvencesi altına alınması amacı ile yapılan düzenlemeler olduğundan, mal sigortalarına ilişkin tüm hükümlerin bu tür sigortalarda aynen uygulanması olanaksızdır. Başka bir ifadeyle soıumluluk sigortası, bir aktif değer sigortası olmayıp, bir pasif sigortasıdır. Zira, bu tür sigorta ile sigorta ettirenin patrimuanındaki aktif değil, ileride ortaya çıkması muhtemel zararlar (borçlanma/ar) yani pasifler sigorta güvencesi altına alınmaktadır. Sorumluluk sigortasında rizikonun gerçekleşme anı Türk Ticaret Kanunu'nda ayrı bir hükümle düzenlenmemişse de rizikonun ihbar yükümlülüğü ile ilgili 1292 nci maddesinden yararlanılarak riziko gerçekleşme anını tesbit etmek mümkündür.
 Anılan maddeye göre, üçüncü şahsın sigortalıya karşı dava açması halinde sigortacıyı sigortalısının savunmasına yardıma zorunlu tutan sorumluluk sigortalarında sigortalının teb1igatı üzerine davayı öğrendiği tarihinin riziko tarihi olarak kabulü gerekir (Ulaş, Işıl, Uygulamalı Zarar Sigortaları Hukuku, Ankara 2012, s. 709 vd.). Bu açıklamalar ışığında, Ankara 18. Asliye Hukuk Mahkemesi'nin 2015/285 Esas, 2016/523 Karar sayılı dosyasında, davacının ..., davalının ... olduğu, vekalet sözleşmesinden kaynaklı tazminat davasında dava değerinin 1.378.099 Euro olup, dava tarihinin ise 02.01.2013 olduğu anlaşılmaktadır. Davalı sigorta şirketine poliçede öngörülen süre içerisinde gönderilen ihtarnamede, söz konusu dava nedeniyle sigortalının savunmasına yardımcı olması amacıyla alınan hizmet karşılığı avukatlık ücreti masrafının poliçe kapsamında ödenmesi istenmiş olmakla poliçede öngörülen riziko gerçekleştiğinden davacı sigortalının tazminat talep hakkı bulunduğunun kabulü gerektiğinden davalının bu yöndeki istinaf sebebi de yerinde değildir. Davalı sigorta şirketi, mesleki sorumluluk sigorta poliçesi kapsamında, davacı sigortalının yukarıda anılan Ankara 18.
 
@@ -55,6 +61,8 @@ Açıklanan bu nedenlerle, davalı vekilinin istinaf başvurusunun HMK'nin 353/(
 HÜKÜM: Yukarıda açıklanan nedenlerle: A-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/1440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711150700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının davasını 6100 sayılı HMK'nun 107. maddesi uyarınca açıkça belirsiz alacak davası olarak ikame ettiği, bedelin açık olduğu, belirsiz alacak davasının dinlenemeyeceğinden bahisle hukuki yarar yokluğundan davanın usulden reddine karar verilmiştir.
 

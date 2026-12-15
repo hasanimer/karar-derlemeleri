@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2022/1242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830235800)
+
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin genel kredi sözleşmesinde müteselsil kefil sıfatıyla sadece imzalarının bulunduğunu, kefaletin şekil koşullarına uygun olmadığını, sözleşmede yer alan kefilin sorumlu olduğu azami miktar, kefalet türü ve kefalet tarihi yazılarının müvekkillerinin eli ürünü olmadığını belirterek davanın reddini istemiştir.
 
 …
@@ -89,6 +91,8 @@ Hal böyle olunca, mahkemece davacının takip tarihi itibarıyla davalı ...'un
 
 ## Kayseri BAM 6. HD 2022/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730253600)
+
 Dava, ilamsız icra takibine yapılan itirazın iptali talebine ilişkindir.
 
 …
@@ -98,6 +102,8 @@ Ancak Davacının mahkemece kabul edilen 55.631,27 alacağın likit olduğunu bu
 Davacı vekili dava dilekçesinde icra inkar tazminatı talep ettiği, kabul edilen miktar yönünden kredi sözleşmesinden ve kredi kartından kaynaklanan alacaklar yerleşik Yargıtay kararları uyarınca likit kabul edildiğinden İİK'nun 67. maddesindeki %20'si oranında icra inkâr tazminatına hükmedilmesi gerekirken mahkemece icra inkar tazminatına hükm edilmemiş olması usul ve yasaya aykırı görülmüştür.Bu doğrultuda davacının istinaf talebinin kabulü gerekmekle birlikte bu husus yeniden yargılamayı gerektirmediğinden Kayseri 1.Asliye Ticaret Mahkemesinin 2020/422 Esas 2021/882 Karar sayılı ilamının kaldırılarak davacı banka yararına kabul edilen alacak miktarının yüzde yirmisi oranında icra inkar tazminatı hükm edilmek şeklinde yeniden hüküm kurmak gerekmiştir.HMK'nın 353/1-b-2 maddesi gereğince bu hususların düzeltilmesi suretiyle davacının istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının 6100 sayılı HMK 353/1-b.2 maddesi hükmü gereğince kaldırılarak bu yönden düzeltilmek suretiyle yeniden aşağıdaki şekilde hüküm kurulmasına karar verilmiştir.
 
 ## Sakarya BAM 7. HD 2022/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729847900)
 
 Davalı vekili cevap dilekçesinde özetle; davalı bankanın Karasu şubesi kredi müşterisi olan dava dışı... lehine davalı ...'n müşterek borçlu müteselsil kefalet ile genel kredi sözleşmesine istinaden kredi açılıp kullandırıldığını, kullandırılan iş bu kredilere ilişkin olarak mevcut kredi hesapları, dava dışı asıl kredi müşterisinin taksitlerini vadesinde ödemediği için genel kredi sözleşmesi hükümleri doğrultusunda 30/10/2009 tarihinde kat edildiğini ve alacağın muaccel hale geldiğini, hesabın kat edildiği ve borcun ödenmesi gerektiğini, aksi takdirde alacağın tahsili için yasal yollara başvurulacağı hususlarını içerir Karasu Noterliği'nin 07/10/2009 tarih ve 7549 yevmiye numaralı ihtarnamesinin muhataplara gönderildiğini, kredinin geri ödenmesindeki düzensizlik nedeni ile kredi hesapları kat edilen muhataplara usulüne uygun olarak tebliğ edilen ihtarnamede verilen süreye rağmen borcun ödenmemesi üzerine kredi müşterisi ve davacı ... kefili aleyhine takip başlatıldığını, davacı tarafın hukuki dayanaktan yoksun ve mesnetsiz taleplerinin reddinin gerektiğini, davacı tarafın davalı bankanın usule uygun şekilde yasal prosedürü takip ederek huzurdaki davaya konu taşınmazı satın
 aldığını, davacı tarafın taşınmazın tahliye safhasını uzatmak maksadıyla mahkemeyi yanıltmaya çalıştığını ve birtakım mesnetsiz iddialarda bulunduğunu, davacı tarafın taşınmazın tahliye safhasına gelindiği son aşamada haczedilmezlik iddiasında bulunduğunu, haczedilmezlik iddiasının İİK'da belirlenen süreye tabi olduğunu, davacı tarafın 03/07/2008 tarihli sözleşmenin birinci sayfasında yer alan kredi limiti hanesinin sonradan doldurulduğu iddialarının gerçekle bağdaşmayan soyut iddialardan öteye geçemeyeceğini ve reddinin gerektiğini, kredi lehtarı hanesinde yer alan yazı karakterinin gerek sözleşmenin kapak sayfasında yer alan yazı karakteri ile gerekse de sözleşmenin 51. sayfasındaki yazı karakteri ile birebir aynı olduğunu, davacı tarafın tüm bu iddialarının süresinde yapılmadığını, yasal dayanaktan yoksun ve kötü niyetli olduğunu, tüm bu nedenlerle; süresinde yapılmayan haczedilmezlik itirazlarının reddine, genel kredi sözleşmesinin hükümsüzlüğü ve istirdat taleplerinin reddine, hukuki dayanaktan yoksun davanın esastan reddine karar verilmesini talep ve beyan etmiştir.
@@ -143,6 +149,8 @@ Ankara 11. Asliye Ticaret Mahkemesi'nin 22/10/2019 tarih ve 2018/686 Esas 2019/8
 
 ## Adana BAM 9. HD 2021/1589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721806700)
+
 Davalı vekili cevap dilekçesinde özetle; şirkete kullandırılan kredinin teminatı olarak davacının kendisine ait taşınmazı ipotek verdiğini, davacının oğlunun şirketin borcuna kefil olduğunu ileri sürerek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -161,6 +169,8 @@ Dava, menfi tespit ve ipoteğin kaldırılması istemine ilişkindir.
 Davacının 30/03/2012 tarihli ipotek resmi senedinde ipotek limiti miktarı olan 380.000,00.TL için dava dışı şirket lehine müteselsil kefil olduğu anlaşılmaktadır. İşlem tarihi itibariyle olaya 818 sayılı Borçlar Kanunu'nun uygulanması gerekmekte olup, anılan yasanın 484.maddesi " kefaletin sıhati, tahriri şekle riayet etmeye ve kefilin mesul olacağı muayyen bir miktar iraesine mütevakkıftır." hükmünü içermektedir. Tapu kaydındaki resmi senette borç limiti belirlenerek ve yazılı olarak yapılmış olması nedeni ile kefalet gerekli şekil şartlarına haiz olduğundan geçerlidir.
 
 ## İzmir BAM 20. HD 2021/1109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696208400)
 
 Mahkemece, yukarıda yazılı gerekçelerle ihtiyati haciz kararı verildiği, itiraz üzerine ihtiyati hacze itirazın reddine dair ek karar verildiği ve bu ek karara karşı da karşı taraf/borçlular vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmaktadır.
 

@@ -53,6 +53,8 @@ Davacı vekilinin istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK
 
 ## İzmir BAM 20. HD 2023/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957994500)
+
 Davalı ... Şirketi vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili şirket tarafından Zorunlu Karayolu Mali Mesuliyet (Trafik) Sigorta poliçesi ile sigortalandığını, davadan önce başvuru yapılmadığından esasa girilmeksizin davanın reddine karar verilmesi gerektiğini, müvekkili şirketin sorumluluğunun sigorta poliçesindeki limitler ve sigortalının kusuru ile sınırlı olduğunu beyanla, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -75,6 +77,8 @@ Davacı vekilinin istinaf itirazlarının KABULÜNE; İzmir 4. Asliye Ticaret Ma
 
 ## İstanbul BAM 13. HD 2023/998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905964200)
+
 Davacı müvekkilinin, Vatandaşlık İşleri Genel Müdürlüğü tarafından 2017/2317 no ile nüfusa tescil edildiğini ve vatandaşlık verildiğini, müvekkili Afganistan kökenli olup Türkçe'nin anadili olmadığını, yeteri kadar Türkçe bilgisi olmadığını ve Türkiye'de eğitim görmediğini; Nisan 2019 basımı "Temel Arabuluculuk Eğitimi Katılımcı Kitabı" isimli kitabın 167. Sayfasında bulunan madde 6.6'da "Müzakerede Ortak Dil Yaratmak" başlıklı yazıda "Arabuluculuk sürecinde sadece aynı dili konuşmak yeterli değildir, aynı zamanda arabuluculuk masasında karşılıklı mesajların anlam kaybına uğramadan alınıp-verildiği ortak bir dil oluşturulmalı ve kullanılmalıdır.
 Arabulucu, tarafların arasındaki mesajların değişiminde adeta bir tercüman işlevi görmektedir ancak bu tercümanlık işini içinde bulunulan durumu bilerek, kişileri tanıyarak ve konuyu iyi kavrayarak yaparsa daha etkili olabilir." denildiğini;Burada bahsedilen her ne kadar yabancı dil olmasa bile aynı dili konuşanlar için dahi "Arabuluculukta Kullanılabilecek Müzakere Taktikleri Ve Arabulucunun Müdahale Yöntemleri" olarak sunulan çözümden çok uzak bir şekilde asgari düzeyde Türkçe konuşabilen, yazılanları tam olarak anlayamayan müvekkiline avukatsız ve tercümansız olarak son derece karmaşık hukuki terimler ve maddi sorumluluklar içeren arabuluculuk anlaşma belgesinin imzalatılmasının hatalı, kanuna ve kanunun ruhuna aykırı olduğunu; Eşitlik ilkesine aykırı olarak yürütülen arabuluculuk görüşmelerine ilişkin tutanağın hukuka aykırı olduğunu, Nisan 2019 basımı "Temel Arabuluculuk Eğitimi Katılımcı Kitabı" isimli kitabın 56. sayfasında, "EŞİTLİK" başlığı altında: "Eşitlik ilkesi gereği, taraflar, gerek arabulucuya başvururken gerekse süreç boyunca eşit haklara sahiptirler.
 Kendisini diger tarafla tam olarak esit hissetmeyen veya böyle muamele görmeyen bir tarafın anlaşmasından degil, mecburen bir sonuca katlanmasından söz edilebilir. Uyuşmazlık çözüm sürecinde eşit haklara sahip olma, silahların esitligi ilkesi olarak da ifade edilen, tarafların eşit hak ve imkânlara sahip olmasını gerektiren ve bir uyusmazlık hangi yolla çözülürse çözülsün gözetilmesi gereken bir ilkedir.
@@ -88,6 +92,8 @@ anlaşıldığını, yetersiz ve anadili Türkçe olmayan birisi için tercüman
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/1666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708053800)
 
 Dava, kasko sigorta poliçesinden kaynaklanan alacağın tahsili amacıyla sigortalı tarafından sigorta şirketi aleyhine başlatılan icra takibine vaki itirazın iptali davasıdır.
 

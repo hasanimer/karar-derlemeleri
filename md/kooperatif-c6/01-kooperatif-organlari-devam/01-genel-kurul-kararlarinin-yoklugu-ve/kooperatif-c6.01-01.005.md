@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114379200)
+
 Şirketinin ortaklarının ... ve ..., münferiden yetkilisinin ise ... olduğu, ...'nin davalı kooperatifin yönetim kurulu başkanı iken 03/12/2015 tarihli olağan genel kurul kararı ile yönetim kurulu yedek üyeliğine seçildiği, davacı tarafın geçersizliğini iddia ettiği 08/01/2016 tarihli protokolü ile 11/02/2016 tarihli sözleşmenin davalı şirket ortağı ve yetkilisi olan ...'nin kooperatif yönetim kurulu yedek üyesi olduğu tarihte imzalandığı anlaşılmıştır.1136 sayılı Kooperatifler yasasının Yönetim kurulunun üye sayısı ve temsil yetkisi başlıklı 55. Maddesinde:" Yönetim Kurulu kanun ve anasözleşme hükümleri içinde kooperatifin faaliyetini yöneten ve onu temsil eden icra organıdır. Yönetim Kurulu en az üç üyeden kurulur. Bunların ve yedeklerinin kooperatif ortağı olmaları şarttır..." düzenlemesi yer almaktadır.1136 sayılı Kooperatifler yasasının 56/3 maddesinde Kanun veya anasözleşmede gösterilecek diğer bir sebeple yönetim kurulu toplantı nisabının kaybedilmesi halinde, boşalan yönetim kurulu üyeliklerine denetim kurulu üyeleri tarafından gecikilmeksizin yeteri kadar yedek üye çağrılacağının düzenlenmiştir.1136 sayılı Kooperatifler yasasının 59/6.
 Maddesinde:" Yönetim Kurulu üyeleri ve kooperatif personeli ortaklık işlemleri dışında kendisi veya başkası namına, bizzat veya dolaylı olarak kooperatifle kooperatif konusuna giren bir ticari muamele yapamaz" hükmü düzenlenmiştir.03/12/2015 tarihli olağan genel kurul toplantısının 9. Maddesinde; " 2 yıl için 3 asıl, 3 yedek Yönetim Kurulu üyesinin seçimine geçildi. Verilen teklifler arasında Yönetim Kurulu asıl üyeliklerine: ...,..., ..., Yönetim kurulu Yedek üyeliklerine: ..., ..., ... oybirliği ile seçildiler." karar altına alınmıştır.Öncelikle sözleşmelerin yapıldığı tarihte kooperatifin yedek yönetim kurulu üyesi olduğu anlaşılan davalı şirket yetkilisi ...'nin Kooperatifler Kanununun 59. Maddesi kapsamında ifade edilen yönetim kurulu üyesi kapsamında olup olmadığının değerlendirilmesi gerekir. 1163 sayılı Kooperatifler Kanununun 59 maddesinde yönetim kurulu üyelerinin kooperatifle işlem yapma yasağı düzenlenmiştir.
 
@@ -32,6 +34,8 @@ Bu maddeye göre, "Yönetim kurulu üyesi, genel kuruldan izin almadan, şirketl
 Davalı, usulüne uygun ihtara rağmen inceleme gün ve saatinde ticari defterlerini hazır etmemiştir. Davalı defterlerini sunmayarak davacının ticari defter kayıtlarının dava tarihinde yürürlükte olan HMK'nın 222. maddeye göre lehine delil oluşturup oluşturmadığının tam olarak incelenebilmesine engel olduğundan sunulmayan ticari defterlerinde de davacının alacaklı olduğuna dair kayıtların mevcut olduğu halde sunulmadığının ve bunun sonucunda da davacı incelenen defter kayıtlarının davacı lehine delil oluşturduğunun kabulü gerekir.(Yargıtay 15. Hukuk Dairesinin 2016/2310 Esas 2017/2537 Karar sayılı ilamı). Davalı şirket, davacı kooperatife geçersiz olduğu kabul edilen sözleşmeler kapsamında hizmet verdiğini ispat edemediği gibi, TBK 529 maddesi hükmü kapsamında vekaletsiz iş görme hükümlerine göre bir alacağı bulunduğunu da iddia ve ispat edememiştir. Bu durumda davacının ticari defter kayıtları ile alacağını ispatlandığından Mahkemece davanın kabulüne karar verilmesi isabetli olmuştur.
 
 ## İstanbul BAM 17. HD 2025/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109297500)
 
 Asliye Ticaret Mahkemesinin 2016/79 Esas sayılı dosyasında görülen davada kooperatifin inşa ettiği tüm konutlara "davalıdır" şerhi konulması ve 2012 ile devamı yıllar için yapılan genel kurulların iptali istemli açılan davaların safahati ile ilgili ortaklara bilgi verildiği, herhangi bir oylama yapılmadığı, Gündemin 9. maddesi ile, İstanbul 11. Asliye Ticaret Mahkemesinin 2013/223 Esas sayılı davasında genel kurul kararlarının iptaline karar verildiği belirtilerek karar tarihinden sonra yapılan 14/06/2015 tarihli genel kurulda iptal edilen 30/06/2013 tarihli genel kurulda oylanan 5, 6, 7 ve 9 maddelerin yeniden okunarak oylandığı ve kabul edildiği konusunda genel kurula bilgi verildiği, Gündemin 10. maddesinin, dilek ve temennilere ilişkin olduğu, Genel kurul toplantısı sona ermeden muhalefet şerhi olup olmadığının sorulması üzerine ortaklardan ...'nın toplantının yapılmasına ve alınan tüm kararlara muhalif olduğunu ifade ederek bu hususun şerh edilmesini istediği ve şerh edildiğinin toplantı tutanağına yazıldığı anlaşılmıştır. Somut olayda, davalı kooperatifin 08/09/2019 tarihli genel kurulu kayıtlı 97 ortaktan 23 ortağın asaleten 15 ortağın ise vekaleten katılımı ile yapılmıştır.
 Davacılardan ..., ... ve ... hazirun cetvelinde yer almamakta olup diğer davacılardan ..., ..., ..., ..., ... ve ... genel kurul toplantısına asaleten katılmış olup diğer davacılar ise genel kurul toplantısında kendilerini bir vekil ile temsil ettirmiştir. Davalı kooperatif davacılardan ... ve ...'ın istifa suretiyle ortaklıklarının son bulduğunu, davacı ...'in ise kooperatife hiç üye olmadığını savunmuştur.
@@ -45,6 +49,8 @@ Ayrıca söz konusu iddialara dayanan davacıların, alınan kararlara muhalif k
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-İstanbul 20. Asliye Ticaret Mahkemesinin 2019/762 Esas, 2021/191 Karar sayılı 25/02/2021 tarihli kararının HMK'nun 353/1-a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100778100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, genel kurulda alınan 7 ve 8 no'lu kararlara ilişkin ret oyu verildiği ve geçerli bir muhalefet şerhinin bulunduğu hususu ispat edilemediğinden bu kararlara yönelik iptal isteminin reddine, 5 ve 6 no'lu kararların iptaline yönelik talepleri bakımından, davacıların kararlara ret oyu verip, maddelere ilişkin usulüne uygun muhalefet şerhleri bulunduğundan bu maddelerin iptalini talep edebilecekleri sonucuna ulaşılmakla birlikte alınan kararların kanun, ana sözleşme ve objektif iyiniyet kurallarına bir aykırılık bulunmadığı tespit edilmekle bu maddelere yönelik iptal talebinin reddine karar verilmiştir.
 
@@ -65,6 +71,8 @@ Maddelerine müvekkillerince red oyu verilmesine rağmen tutanağa oy birliği i
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin istinaf başvurusunun KISMEN KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/379 Esas - 2024/562 Karar sayılı 29/05/2024 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108285000)
 
 Davalı vekili cevap dilekçesinde özetle; davacı ...'nun diğer davacılar gibi 27/08/2020 tarihinde yapılması kararlaştırılan 2019 yılı olağan genel kuruluna Ana Sözleşmenin 28. maddesine uygun şekilde taahhütlü mektup gönderilmek suretiyle davet edildiğini, çağrı mektubunun davacının Mernis sisteminde kayıtlı ... Mah. ...
 
@@ -103,6 +111,8 @@ Hukuk Muhakemeleri Kanununun 389. maddesinde "Mevcut durumda meydana gelebilecek
 
 ## İstanbul BAM 45. HD 2024/1311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083708800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece '' Dava, kooperatif yönetim kurulu kararının iptali davasıdır.Taraflar arasındaki uyuşmazlık; davalı kooperatif yönetim kurulunun davacının payının artırılması talebinin reddine ilişkin kararının usulüne uygun olup olmadığı, kooperatif yönetim kurulu kararlarına karşı dava yolunun açık olup olmadığı, genel kurula müracaat imkanının bulunup bulunmadığı olarak tespit edilmiştir.Davacı ... tarafından İstanbul Anadolu 7. Asliye Ticaret Mahkemesinni 2017/1253 e sayılı dosyası ile açılan davasının mahkememiz esasına kayıtlı dosya ile birleştirilmesine karar verilmiştir.Davacı...tarafından İstanbul Anadolu 1.
 
 …
@@ -119,6 +129,8 @@ H Ü K Ü M:Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekilinin 
 
 ## Sakarya BAM 7. HD 2024/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069596000)
+
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Davanın KABULÜNE, davacılara ait ... - ... - ... plakalı araçlarının davalı Kooperatifin D1 yetki belgesinden düşürülmesi ve buna bağlı taşıt kartlarının iptal edilmesine yönelik davalı Kooperatifin 07/09/2022 tarihli işlemlerinin BUTLAN SEBEBİYLE İPTALİNE ...
 
 …
@@ -127,6 +139,8 @@ H Ü K Ü M:Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekilinin 
 Usûl ve şekil kurallarına uyularak alınmış olsa da genel kurul kararı içeriği yönünden konusu imkansız veya yasanın ya da ana sözleşmenin emredici hükümlerine, ahlaka, kamu düzenine, kişilik haklarına, anonim ortaklığın temel yapısına ve sermayenin korunmasına ilişkin hükümlere aykırı ise bâtıldır (..., Ortaklıklar Hukuku 1, İstanbul 2019, Güncellenmiş, Yeniden Yazılmış 14. Bası, s:595). 6102 sayılı TTK'nun 447. maddesinde butlana ilişkin özel düzenleme yapılmıştır.
 
 ## İstanbul BAM 17. HD 2024/954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067061900)
 
 1163 sayılı Kooperatifler Kanunu'nun 53. maddesi uyarınca, genel kurulda alınan kararların geçersiz olması (yokluk) hali, oyunu kullanmasına haksız yere izin verilmemesi, çağrılmama, çağrının usulsüzlüğü, gündemin gereği gibi ilan veya tebliğ edilmemesi veya toplantıya ve karara yetkili olmayan kimselerin iştirak etmesi iddiaları dışında yasaya, anasözleşmeye ve iyiniyet kurallarına aykırı olduğu ileri sürülerek iptalleri isteminde bulunabilmek için toplantıya katılan ortağın ret oyu kullanıp, alınan kararlara muhalif kalarak, keyfiyeti tutanağa geçirdikten sonra kararın iptali için toplantıyı kovalayan günden başlamak üzere bir ay içinde dava açması gerekmektedir. "...Bu madde (1163 sayılı Kanununun 53. maddesi) metninden de açıkça anlaşılacağı üzere, kooperatif genel kurul kararlarına karşı dava açabilecek pay sahipleri ve diğer kişilerin muhalefet ettikleri kararlara karşı muhalefet ettiklerini tutanağa geçirtmeleri yeterli olup, ayrıca birde muhalefet gerekçelerini yazdırmaları veya ayrı bir muhalefet şerhi içeren dilekçe vermeleri gibi bir zorunluluk aranmamaktadır.
 Kaldı ki, böyle bir şartın aranması hak arama özgürlüğünü zorlaştıracağında kuşku bulunmamaktadır..." (Yargıtay Hukuk Genel Kurulunun 2013/23-121 Esas 2013/1674 Karar sayılı ilamı). Buna göre muhalefet şerhinin mutlaka gerekçeli olması şart olmayıp muhalefet iradesinin tutanaktan anlaşılması yeterlidir.1163 sayılı Kooperatifler Kanununun 45/3 maddesi uyarınca, yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır. Kanunun 51/1. maddesine göre ise, kanun veya anasözleşmede aykırı hüküm bulunmadıkça, genel kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur. Somut olayda, ortaklar listesinde kayıtlı 465 ortaktan 183 ortağın asaleten 67 ortağın ise vekaleten olmak üzere toplam 250 ortağın genel kurul toplantısında hazır bulunduğu, iptale konu kararların oylanmasına geçmeden önce yeniden yapılan üye sayımında 154 üyenin/vekilin toplantıda hazır bulunduğunun tespit edildiği, iptale konu kararlar nitelikli nisap ile alınması gerekli kararlar olmadığından toplantı ve karar nisabının sağlandığı anlaşılmıştır.

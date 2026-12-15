@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2025/183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119422400)
+
 Davalı ... Altyapı İnş.
 
 …
@@ -45,6 +47,8 @@ Somut uyuşmazlık, taraflar arasındaki eser sözleşmesinden kaynaklanmakta ol
 
 ## İstanbul BAM 14. HD 2025/174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122337700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "...Taraflar arasında acentelik sözleşmesinin mevcut bulunduğu ve bu sözleşmenin olağan yolla davalı tarafından feshedilmiş olduğu ve bu feshin haklı bir nedene dayandığı hususunun davalı şirket tarafından ispat edilemediği ve bu kapsamda davacı acentenin denkleştirme tazminatına hak kazandığı, fesihten önce davacı acente tarafından sağlanan müşteri çevresi itibariyle davalı şirketin mutlaka menfaat sağlamasının şart olmadığı ve fakat bu çevreden objektif manada menfaat sağlanmasının mümkün olmasının denkleştirme tazminatı için gerekli ve yeter şart olması ve alınmış olan bilirkişi raporları ile davacının sözleşmenin cari son 5 yılı itibariyle 21.177,69 TL denkleştirme tazminatına hak kazandığı ve bu tazminatın ödenmesini sözleşmenin feshinden sonraki ilk 1 yıl içinde ödenmesinin talep edildiği ve ıslahın ise fesihten itibaren 5 yıl içinde yapılmış olması nedeniyle davanın kabulü ile, 21.177,69 TL denkleştirme tazminatının (2.500,00 TL'sine dava tarihi olan 01/09/2016, 18.677,69 TL'sine ise 11/12/2018 tarihinden itibaren yasal faiz yürütülmek suretiyle) davalıdan tahsili ile davacıya verilmesine karar vermek gerekmiştir..." gerekçesiyle davanın kabulü ile 21.177,69 TL denkleştirme
 tazminatının (2.500,00 TL'sine dava tarihi olan 01/09/2016, 18.677,69 TL'sine ise 11/12/2018 tarihinden itibaren yasal faiz yürütülmek suretiyle) davalıdan alınıp davacıya verilmesine, karar verilmiştir.
@@ -66,6 +70,8 @@ Arslan Kaya, Ticaret Kanunu Şerhi- Birinci Kitap Ticari İşletme- Yedinci Kıs
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 21. HD 2024/2327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108919800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin organize sanayi bölgesi içerisinde, tüm kuruluşların enerji kaynağı başta olmak üzere tüm alt yapı ihtiyaçlarını mal ve hizmet bölgesi içerisinden sağlamakla yükümlü kılındığını, olağan denetimler kapsamında OSB sınırları içerisinde katılımcı sıfatını taşıyan davalının sayaçsız ve izinsiz olarak artezyen pompası kullandığının tespit edilmesi üzerine durumun tutanak altına alındığını, 4562 sayılı Kanun'un 20. maddesi ile OSB Uygulama Yönetmeliği'nin 65. maddesinin beşinci fıkrasına göre davalının faaliyet konusuna giren iş ve işlemleri gerçekleştirebilmesinin ve bu anlamda menfaat sağlama amacıyla ihtiyaç duyduğu tüm alt yapı hizmetlerinden yararlanabilmesinin ancak OSB 'den temin vasıtasıyla mümkün olabileceğini, davalı şirketin kendisine yapılan bildirime rağmen, pompa marifetiyle sayaçsız ve izinsiz şekilde su alt yapı hizmetini kendi çabalarıyla temin etmeye aralıksız olarak devam ettiğini, geriye dönük iki yıl için kıyasen yapılan hesaplama ile gecikme cezaları dahil olarak 274.114,46 TL su hizmet bedeli + KDV ve 38.642,46 atıksu bedeli + KDV olmak üzere toplam 312.866,92 TL + KDV alacağı bulunması sebebiyle düzenlene faturanın
 davalıya tebliğ edilmesine rağmen ödemenin yapılmadığını ileri sürerek 322.564,80 TL'nin temerrüt tarihinden itibaren işleyecek ticari faizi birlikte davalıdan alınarak müvekkiline ödenmesine, arabuluculuk sürecinin olumsuz sonuçlanmış olması nedeniyle AAÜT 16/2-c gereğince müvekkili lehine arabuluculuk anlaşamama vekalet ücretine hükmedilmesine karar verilmesini talep ve dava etmiştir.
@@ -89,6 +95,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-a.6 maddesi uyarınca kab
 
 ## İstanbul BAM 13. HD 2024/2089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106570200)
+
 Şti. tarafından davacı adına tanzim edilen faturaların e-Fatura şeklinde usulüne uygun olarak düzenlediği, faturaların taraflar arasında bulunan ticari ilişki kapsamında “Sevkiyatsızlık ceza bedeli, ilave raf tahsis bedeli, lojistik iskontosu, fiyat indirim desteği, bilgi paylaşımı metrolink iskontosu” olarak tanzim edildiği, davalı yan tarafından tanzim iş bu faturalar davalının ticari defterlerinde kayıtlı olmasına karşın davacı yan tarafından noter kanalıyla itiraz edilerek kabul edilmeyerek kayıtlara alınmamış olup noter kanalı ile davalıya iade edildiği, bu kapsamda söz konusu faturaların muhteviyatının uygunluğu değerlendirilmesi uzmanlık alanına girmediğinden faturaların kabul edilip edilemeyeceği hususunda tarafınca değerlendirme yapılamadığı, faturaların uygunluğu açısından değerlendirmenin Sektörel Bilirkişi tarafından yapılması gerektiği belirtilmiştir.Davalı vekili bilirkişi raporuna karşı verdiği itirazlarını içerir beyan dilekçesinde;
 Bilirkişi raporunda tespit olunduğu, işbu dilekçesinde açıkladığı beyan ve itirazları kapsamında rapor alınmak üzere, perakende sektöründe uzman sektör bilirkişisi, ticari tedarik sözleşmeleri alanında uzman bilirkişi ve sayın mahkemece re'sen belirlenecek bilirkişilerden müteşekkil bilirkişi heyetinden yeni rapor alınmasını talep ettiği, mahkemece, mevcut delil durumu ve dosya kapsamı dikkate alınarak yeniden rapor alınması talebinin reddine karar verilerek istinafa konu kararın verildiği anlaşılmıştır.Dosya kapsamından; taraflar arasında mal alım satımına ilişkin Ticari Şartlar Anlaşması ile Taşıma Sözleşmesinin imzalandığı, ticari ilişkinin bu kapsamda yürütüldüğü, davalı tarafından davacı adına düzenlenen ... No'lu 19.530,00 TL tutarlı, sevkiyatsızlık ceza bedeli açıklamalı, 31.10.2017 tarihli fatura, ... No'lu 27.603,99 TL tutarlı, ilave raf tahsis bedeli, bigi paylaşımı/metrolink iskontosu açıklamalı 31.12.2017 tarihli fatura, ... No'lu 3.491,10 TL tutarlı, sevkiyatsızlık ceza bedeli açıklamalı 31.12.2017 tarihli fatura, ... No'lu 10.480,45 TL tutarlı, fiyat indirim desteği açıklamalı 31.12.2017 tarihli fatura, ...
 No'lu 16.715,58 TL tutarlı, ölçek ekonomisi iskontolu açıklamalı 31.12.2017 tarihli fatura,...
@@ -98,6 +106,8 @@ No'lu 16.715,58 TL tutarlı, ölçek ekonomisi iskontolu açıklamalı 31.12.201
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun KABULÜ ile; Bakırköy 2. Asliye Ticaret Mahkemesinin 29/04/2022 tarih ve 2020/738 Esas - 2022/416 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095568900)
 
 Poliçe dönemindeki her sigortalı için toplam ödenen tazminatın toplam net primine oranı esas alınarak, sigortalının gün esaslı toplam primine aşağıda belirtilen oranlarda ek prim uygulanır." ifadelerine yer verilmek suretiyle ... oranı endesli ek prim hakkı düzenlenmiştir.
 
@@ -110,6 +120,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KA
 
 ## İstanbul BAM 13. HD 2024/1827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091130500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 15/02/2022 tarih 2020/982 Esas- 2022/147 Karar sayılı kararında;"Dava, kamulaştırma nedeniyle davalı bankanın davacıya eksik ödenmiş olduğu faiz miktarının tahsiline ilişkin olup, taraflar arasındaki uyuşmazlığın; kamulaştırma kapsamında davalının davacıya ödemesi gereken faiz bedelinden eksik ödeme yapıp yapmadığı hususundadır. Gebze 1.Asliye Hukuk Mahkemesinin 2018/279 esas sayılı dosyasının Uyap üzerinden mahkememize gönderildiği, yapılan incelemede; davacısı Kocaeli Büyükşehir Belediye Başkanlığı, davalısı ... olan, Kamulaştırma (Bedel Tespiti ve Tescil) davasının kabulüne karar verildiği ve kesinleştiği anlaşılmıştır. ...
 
 …
@@ -119,6 +131,8 @@ Asliye Hukuk Mahkemesi'nin dosyası ve tüm dosya kapsamı ile birlikte değerle
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun kısmen KABULÜ ile; Bakırköy 4. Asliye Ticaret Mahkemesi'nin 15/02/2022 tarih ve 2020/982 Esas- 2022/147 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2024/1672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076728000)
 
 Dava, trafik kazasından kaynaklanan araç hasarı nedeniyle tazminat istemine ilişkindir.
 
@@ -134,6 +148,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacı vekili tarafından yapıla
 
 ## İstanbul BAM 14. HD 2024/1662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086165100)
+
 Maddesi kapsamında haksız rekabet olarak kabul edilmiştir. İlk derece mahkemesince yapılan yargılama sonucu, davacının faaliyetinin yukarıda belirtilen yasalar kapsamında izin veya ruhsata tabi bir taşıma hizmeti veya izin, ruhsata bağlı bir toplu taşıma hizmetine aracılık veya komisyon hizmeti şeklinde olduğunun delillere uygun şekilde belirlenmesi halinde, bu faaliyetin haksız rekabet oluşturacağı değerlendirilebilecektir. Ancak bu sonuca varılması için delillerin eksiksiz olarak toplanarak değerlendirilmesi ve davalının haksız rekabet olarak kabul edilen ... uygulamasının izin ve ruhsatla yapılan bir faaliyeti ihlal ettiğinin belirlemesi gerekmektedir. Şehir içi toplu taşıma işlemlerinin ne şekilde yapılacağının bir çok yasa ile belirlendiği ve bu işlemi yapabilecek kişilerde belirli şartlar arandığı anlaşılmaktadır.
 Ancak davalı istikrarlı şekilde, yapılan faaliyetin özellikle ticari taşıma alanında temel yasa olan 4925 sayılı Kanun'un 2.maddesi kapsamında gerçek kişilerin özel otomobilleriyle yapılan ve ticari olmayan taşımaları kapsamına girdiğini, bu nedenle faaliyetin 2918 sayılı Kanun ve 5216 sayılı Büyükşehir Belediyesi Kanun'u kapsamında izin veya ruhsata tabi bir faaliyet olmadığını savunmaktadır. Davalı bu savunmasına esas olmak üzere Antalya 1. İdare Mahkemesince verilen ve uygulamanın ruhsata tabi bir işlem olmadığına ilişkin idare mahkemesi kararını ve uygulamanın haksız rekabet oluşturmadığına ilişkin uzman görüşünü sunmuştur. Dosya kapsamındaki deliller ve uzman görüşündeki değerlendirmelere göre, mahkemece, aralarında şehir içi toplu taşıma konusunda uzmanların da bulunduğu bilirkişilerden oluşturulacak yeni bir bilirkişi kurulu eliyle yeni bir inceleme yapılması gerekir.
 
@@ -146,6 +162,8 @@ KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6 maddesi uyarın
 
 ## İstanbul BAM 14. HD 2024/1651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097482300)
+
 Sanayi ve Ticaret Ltd. Şti. Şirketinden ayrılması konusunda haklı koşulların meydana geldiği, 30.09.2023 tarihi itibariyle hesaplanan, davacı ortak ...'ın ayrılma akçesinin 77.669.250,10-TL olduğu, karşılık dava yönünden, ...'ın ... Sanayi ve Ticaret Ltd. Şti. Şirketinden çıkarılmasına ilişkin olup ...'ın katılmadığı genel kurul kararının kendisine tebliğ edildiğine ilişkin bir belgeye dosya kapsamında rastlanılmadığı belirtilmiştir.
 Davalı şirket vekili tarafından bilirkişi raporuna itiraz edilerek, bilirkişilerin uzmanlık alanlarına girmeyen hukuki konularda öğreti ve yargı kararları dayanak dahi gösterilmeksizin hatalı sonuçlara vardığını, bilirkişi incelemesi ile birleşen davanın konuları arasında farklılık bulunduğunun üzüntü ile tespit edildiğini, gerçekten birleşen davalardan bir tanesinin müdürün sorumluluğu, diğerinin ise haklı nedenle çıkma olmayıp haklı nedenle ortaklıktan çıkarılma olduğunu, her davanın amaç ve dayanaklarının birbirinden farklı olduğunu, çıkmada irade beyanı ortaktan geldiği hâlde, çıkarılmada talebin ortaklıktan veya diğer ortaklardan geldiğini, raporda eksik değerlendirme yapıldığını, rekabet yasağına ilişkin değerlendirmelerin eksik olduğunu, ortakların somut durumu bilmesi ve atama sırasında müdüre bu tür davranışlardan kaçınması gerektiği bildirilmemiş ise artık yazılı onay aranmadan müdürün rekabet yasağının zımni olarak ortadan kalktığının kabul edildiğini ve itiraz nedenlerini belirterek itirazları doğrultusunda dosyanın aynı bilirkişilere tevdi ile itirazlarını yanıtlayacak ve gerekçelendirilmiş tespitler içeren rapor düzenlenmesini talep etmiştir.
 Mahkemece, 07.02.2024 tarihli duruşmanın 2 nolu ara kararı ile itirazların reddine karar verilmiştir. Mahkeme tarafından, ayrılma akçesi olarak hesaplanan miktar üzerinden bakiye nispi harcın tamamlattırılması ile birlikte yukarıda yer verilen gerekçelere istinaden asıl dava yönünden gerçek kişiler hakkında açılan davanın pasif husumet yokluğu nedeniyle reddine, şirkete karşı açılan davanın kabulüne, birleşen davanın ise reddine karar verilmiştir. Asıl dava, TTK'nın 638/2.maddesinde; "Her ortak, haklı sebeplerin varlığında şirketten çıkmasına karar verilmesi için dava açabilir.
@@ -155,6 +173,8 @@ Mahkemece, 07.02.2024 tarihli duruşmanın 2 nolu ara kararı ile itirazların r
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 maddesi uyarınca, asıl davada davalı- birleşen davada davacı şirket vekilinin asıl ve birleşen davalara yönelik istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2024/1362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072068700)
 
 Şirketine kiralanmış olduğunu ve bu nedenle bu Davalıya sorumluluk atfedilemeyeceği yönünde değerlendirmeler yapılmış ise de; esasen dava konusu taşımaya esas teşkil eden havayolu taşıma senedi ile taşıması üstlenilmiş olan emtiaların tam zıyaa uğramış olması, sağlam alınan yükün teslim edilmemesi ve gerekli önlemlerin alınmaması sebebiyle ve yüke elverişsizlikten ve tespiti yapıldığını ve yapılacak sair sebeplerden dolayı Uçak Maliki de dahil Davalıların tamamı müştereken ve müteselsilen zarardan sorumlu durumda olduğunu, esasen sorumluluk hususu Gerekçeli Kararda da görüleceği üzere, ayrıntılı olarak somut deliller çerçevesinde ele alınmadığını ve yalnızca dava konusu ile ilgili herhangi bir uzmanlığı bulunmayan bilirkişi tarafından düzenlenen tek bir bilirkişi raporuna dayanılarak yasal düzenlemeler incelenmeksizin hüküm tesis edildiğini, Dava konusu uçak kazasının ve sorumluluk atfının yasal düzenlemeler çerçevesinde ele alınması halinde görüleceği üzere;
 2920 sayılı Türk Sivil Havacılık Kanunu'nun 133. maddesinde ''İşleten'' tanımına şu şekilde yer verilmiştir; '' İşleten, sivil hava aracını kendi adına bizzat kullanan veya yardımcıları marifeti ile kullanılmasını sağlayan gerçek ve tüzelkişilerdir. Bir sivil hava aracının kullanma hakkı doğrudan veya dolaylı olarak kendisinden elde edilmiş gerçek veya tüzelkişi, seferlerin kontrolünü elinde tutmakta ise, bu kişi işleten sayılır. Hava aracı maliki olarak sicile tescil edilmiş bulunan gerçek veya tüzel kişi, aksini ispat etmedikçe işleten sayılır.'' Söz konusu yasal düzenleme uyarınca, (2) numaralı Davalı ... Şirketinin söz konusu uçağın maliki bulunduğu hususu Gerekçeli Karar ve Bilirkişi Raporları ile dahi teyit edilmiş olduğundan; mevcut yasal düzenlemeler uyarınca Davalının aynı zamanda işleten sıfatını da haiz bulunduğu tartışmasız olduğunu, diğer taraftan, Türk Sivil Havacılık Kanunu'nun 134. maddesinde ‘’İşletenin Sorumluluğu’’ hususu bizzat düzenlendiğini ve '' Sivil hava aracının üçüncü kişilere verdiği zarardan, sivil hava aracının işleteni sorumludur.'' hükmüne yer verildiğini, Bu durumda, (2) numaralı Davalı ...

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/1034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207241200)
+
 Davalı ... vekili cevap dilekçesinde özetle; Davanın 1 yıllık hak düşürücü süre içerisinde açılmadığını ve usulden reddi gerektiğini, takibe konu olan alacak için başlattığı takibe borçlunun itiraz etmesi üzerine, bu itirazın kendisine bildirilmesinden itibaren 1 yıl içerisinde alacaklının mahkemeye başvurarak itirazın iptali davasını açması gerektiğini, dava konusu takipte yer alan borca ve fer'ilerine ise 29.07.2019 tarihinde itiraz ettiklerini, itiraz üzerine 30.07.2019 tarihinde icra müdürlüğünce takibin durdurulmasına karar verildiğini, ..., İcra Müdürlüğü'nün 2019/8401 Esas sayılı dosyası kapsamında bakıldığında, 30.07.2019 tarihinde durdurmasının yanı sıra, davacı banka tarafından 02.08.2019 tarihinde icra dosyasında talepte bulunduğunu, davacı bankanın 02.08.2019 tarihinde itirazdan ve takibin durdurulmasından haberdar olduğunu, borcun temelini oluşturan müvekkilinin kefaletinin Genel Kredi Sözleşmesinin ayrılmaz bir parçası olduğunu, sözleşme incelendiğinde genel işlem koşullarının, kefalete dair hükümlerinin ayrı ayrı açıklandığına ve kendilerince de kabul edildiğine dair bir beyanlarının bulunmadığını, ...
 
 …
@@ -141,6 +143,8 @@ Tüm bu tespitler ışığında; 07.04.2011 tarihli sözleşme kapsamında daval
 
 ## Adana BAM 9. HD 2026/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207446800)
+
 Davacı vekili dava dilekçesinde özetle; davalı .... ve ... ... arasında ... tarihinde imzalanmış olan Genel Kredi Sözleşmesini müvekkili ...'nün müteselsil kefil olarak imzaladığını, sözkonusu sözleşmelere istinaden şirket lehine krediler tesis edildiğini, ancak tesis edilen kredilere ilişkin geri ödemelerin yapılmaması nedeniyle davalı bankanın ... Noterliği'nden keşide ettiği ... tarih ve ... yevmiye numaralı ihtarnameyle ... ... ve kefil olan müvekkilini ihtar edildiğini, ihtarnameye rağmen borçların ödenmemesi üzerine ... İcra Müdürlüğü'nün ...
 
 …
@@ -246,6 +250,8 @@ Davacı bankaca her ne kadar müteselsil kefillerden gayri nakit alacağın depo
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209712600)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı ... Petrol Hizmetleri Sanayi ve Ticaret Limited Şirketi ile temlik veren dava dışı ... arasında 28.05.2004 tarihinde kredi sözleşmesi imzalandığını, davalılar ... ile ...'in sözleşmeye kefil sıfatı ile imza attığını, sözleşmeye istinaden dava dışı şirkete kredi kullandırıldığını, borçluların krediye ilişkin borçları ödemediğini, borçlulara ihtarname gönderildiğini, akabinde Ankara 20. İcra Müdürlüğü'nün 2016/3876 E.
 

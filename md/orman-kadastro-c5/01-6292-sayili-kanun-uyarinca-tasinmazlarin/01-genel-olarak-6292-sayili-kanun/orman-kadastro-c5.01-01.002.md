@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2021/13577 E., 2021/1640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674154700)
+
 İlk Derece Mahkemesi Kararının Özeti : … İdare Mahkemesinin temyize konu kararıyla; Danıştay (Kapatılan) Onyedinci Dairesinin 10/02/2016 gün ve E:2015/1079, K:2016/749 sayılı bozma kararına uyulmak suretiyle, aynı taşınmazın bir önceki dönemi için … İdare Mahkemesinin E…. sayılı dosyasından alınan 01/09/2015 tarihli ek bilirkişi raporu doğrultusunda, davacının işgalindeki taşınmazın 1.600,00 m² olduğu ve 7.965,56 TL ecrimisil getirebileceğinin anlaşılması karşısında, dava konusu işlemin 25.116,70 TL'ye ilişkin kısmının iptaline, 7.965,56 TL'ye ilişkin kısmı yönünden ise davanın reddine karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ Bu itibarla, İdare Mahkemesince dava konusu taşınmazın bulunduğu … Mahall
 
 ## Danıştay 2. D. 2021/13719 E., 2021/1587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673712500)
+
 İlk Derece Mahkemesi Kararının Özeti : ...
 
 …
@@ -58,6 +62,8 @@ Bu itibarla, İdare Mahkemesince dava konusu taşınmazın davacı tarafından 6
 
 ## Danıştay 8. D. 2019/4674 E., 2021/720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665757700)
+
 6292 sayılı Kanun'un 7. maddesinde, bedelsiz olarak iade edilecek taşınmazların nitelikleri açıkça ifade edilmiş olup; Kanunun lafzından, "Hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle Hazine tarafından açılan davalar sonucunda tapuları iptal edilen ve 2/A veya 2/B niteliğinde Hazine adına tescil edilen taşınmazların" iade kapsamında olduğu; orman vasfında olduğu gerekçesiyle tapuları iptal edilen ve orman vasfıyla Hazine adına tescil edilen taşınmazların (daha sonradan Hazine adına orman sınırları dışına çıkarılmış olsa dahi) ise, iade edilecek taşınmazlar arasında sayılmadığı anlaşılmaktadır.
 
 …
@@ -65,6 +71,8 @@ Bu itibarla, İdare Mahkemesince dava konusu taşınmazın davacı tarafından 6
 Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/3414 E., 2021/481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688947400)
 
 Davacılar tarafından, davalı idarenin dava konusu Yönetmeliği çıkarma yetkisi olmadığı, Mera Kanunu'nda orman içi yayla alanları da dahil olmak üzere detaylı düzenlemeler bulunduğu, bu düzenlemelerin yaylaların korunması amacına uygun olduğu, dava konusu Yönetmelik ile Mera Kanunu'ndaki yetkilerin amacını ve kapsamını aşacak şekilde davalı idareye geniş yetkiler verildiği, köylülerin faydalandığı yaylalarda bulunan evlere dava konusu Yönetmelik ile idarece hukuka aykırı şekilde el konulacağı ve kullanım için kira bedeli talep edileceği, bu evlerin yöre insanı olmayan, yaylacılık yapmayan kişilere de kiraya verilebilmesine imkan tanındığı, Köy Kanunu'na aykırı düzenleme yapıldığının ileri sürüldüğü;
 
@@ -77,6 +85,8 @@ Devletin; Anayasa'nın "Tarım Hayvancılık ve Üretim Dallarında Çalışanla
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci Dairesinin temyize konu 16/01/2019 tarih ve E:2013/8268, K:2019/130 sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2018/6969 E., 2020/4880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635197500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -91,11 +101,15 @@ Kooperatifi adına yapılan tescilin yolsuz tescil niteliğinde olduğu gerekçe
 
 ## Danıştay 8. D. 2015/3591 E., 2015/12315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149594300)
+
 Bu durumda, söz konusu taşınmazın davacıya bedelsiz olarak iade edilebilmesi için 6292 sayılı Yasada öngörülen şartları taşıyıp taşımadığının idari yargı yerince değerlendirilmesi gerektiğinden, uyuşmazlığın görüm ve çözümünün idari yargıya ait olduğu ve davanın görev yönünden reddine dair kararda hukuki isabet bulunmadığı sonucuna varılmıştır.
 
 Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Yargıtay HGK 2025/69 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128558200)
 
 14\. 6292 sayılı Kanun'un “2/A veya 2/B belirtmelerinin terkini ve iade edilecek taşınmazlar“ başlıklı 7. maddesinde Hazine adına orman sınırı dışına çıkarılan taşınmazlardan (2/A) veya (2/B) olduğu gerekçesiyle açılan davalar sonucunda tapuları iptal edilerek Hazine adına tescil edilen taşınmazların önceki kayıt maliklerine veya kanuni mirasçılarına (birinci fıkranın (b) bendindeki taşınmazlar açısından akdi halefler dahil) bedelsiz iade edilmesi hüküm altına alınmıştır.
 
@@ -104,6 +118,8 @@ Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulma
 Asıl davada davacı Kooperatif vekili, birleşen 2015/157 Esas sayılı dosyada davacılar vekili ve fer’î müdahil ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978170900)
 
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun tespiti ile bu hususun tapuya şerh verilmesini talep etmiştir.
 
@@ -123,6 +139,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2022/1884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870289200)
+
 Davacılar ... ve ... vekili ... Asliye Hukuk Mahkemesine sunduğu 20.07.1987 havale tarihli dava dilekçesinde; ... ilçesi ... köyü Akbük/Çubucak mevkiinde bulunan ve OTS sınırları ile çevrili dava konusu yaklaşık 12 dönüm yüzölçümündeki taşınmazı müvekkillerinin ½’şer oranda önceki zilyet ...’den satın aldıklarını, önceki zilyedin bu taşınmaza malik sıfatıyla ceddinden intikalen ve taksimen 40 yılı aşkın zamandan beri malik olduğunu ileri sürerek taşınmazın müvekkilleri adına ½’şer oranda tesciline karar verilmesini istemiş, davacı ...’un yargılamanın devamı sırasında 12.03.2005 tarihinde ölümü üzerine tüm mirasçıları tarafından dava takip edilmiştir.
 
 …
@@ -140,6 +158,8 @@ B bendinde (§21-33) gösterilen gerekçeyle birleştirilen davada davacılar ..
 
 ## Yargıtay HGK 2021/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720108000)
+
 Davalı Hazine vekili asıl ve birleşen davalara sunduğu cevap dilekçelerinde; dava konusu taşınmazın 2/B bloğu kapsamı dışında olan bölümü için kadastro tutanağı tanzim edilmediğini, öncelikle 3402 sayılı Kanun'un 26. maddesine göre davanın görev nedeniyle reddi gerektiğini, bir yerin orman sınırları dışına çıkarılması için idare zorlanamayacağından davacının dava açmakta hukukî yararı bulunmadığını belirterek davanın reddini savunmuştur.
 
 …
@@ -152,6 +172,8 @@ Tapu ve Kadastro Genel Müdürlüğü Kadastro Dairesi Başkanlığının "3402 
 Davalı Hazine vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2021/1144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713217800)
 
 Davacı vekili dava dilekçesinde; Kadastro Kanunu'nun Ek 4. maddesi uyarınca yapılan kadastro çalışmaları sırasında 200 m2 olarak tasarruf ettiği taşınmazının 124 ada 9 parsel numarası ile 150 m2 olarak eksik tespit edildiğini ileri sürerek eksik yapılan ölçümün iptaline karar verilmesini istemiştir.
 
@@ -168,6 +190,8 @@ Yukarıda da ifade edildiği üzere, kullanım kadastrosu sırasında taşınmaz
 Davalı ... vekili ile davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave gerekçe ve nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685817800)
 
 Davacı Hazine vekili dava dilekçesinde; çekişmeli 28205 ada 17 parsel sayılı taşınmazın bulunduğu bölgede 5831 sayılı Tapulama Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile 3402 sayılı Kadastro Kanunu'na eklenen Ek 4. maddesi uyarınca yapılan çalışmalarda kullanımsız, kayalık ve çalılık vasfında ve zilyetlikle veya başka suretle iktisap edilebilecek yerlerden olmadığı hâlde yasaya aykırı şekilde kullanıcısı varmış gibi zilyetliği bulunmayan davalı adına tespitinin yapıldığını ileri sürerek çekişmeli taşınmazda davalı adına olan kullanım/zilyetlik şerhinin iptaline karar verilmesini talep etmiştir.
 
@@ -186,6 +210,8 @@ Davalının temyiz itirazlarının kabulü ile direnme kararının Özel Daire b
 
 ## Yargıtay HGK 2015/2537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328491700)
+
 Mahkemece, davalının kabul beyanı nedeniyle davanın kabulüne karar verilmiş ise de 26.04.2012 tarihli 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9. maddesinin 2. bendi, "Hazine tarafından kişiler aleyhine açılan davaların durdurulacağı" hükmünü içermektedir. Hal böyle olunca anılan yasa maddesi uyarınca işlem yapılması zorunlu olduğundan, davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine yer olmadığı...)
 
 …
@@ -201,6 +227,8 @@ Bu yasal düzenlemeler ışığında somut olaya gelince; dava konusu taşınmaz
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2013/519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77329200)
 
 Mahkemece, öncesi orman olan taşınmazda sürdürülen zilyetliğin hüküm ifade etmeyeceği, orman kadastrosunun kesinleştiği 1990'dan sonra da hiç bir şekilde kullanım olmadığı gerekçesiyle davanın reddine karar verilmişse de, bu durum yukarıda açıklanan bulgularla çeliştiği gibi, aynı zamanda tespit gibi tescile de karar verildiği için davalılar lehine konulan kullanım şerhleri aynı biçimde korunmuş olmaktadır.
 
@@ -219,6 +247,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtl
 SONUÇ: Davacılar L. Y.ve A. C.vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Dairenin bozma kararında açıklanan nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2012/731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77441900)
 
 Mahkemece bozma kararına uyulmasına rağmen, bozmadan sonra 25.02.2009 tarihinde yürürlüğe giren 5841 sayılı yasanın 2.maddesi ile değiştirilen 3402 sayılı kanunun 12/3. maddesi gereğince 10 yıllık hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiştir.
 

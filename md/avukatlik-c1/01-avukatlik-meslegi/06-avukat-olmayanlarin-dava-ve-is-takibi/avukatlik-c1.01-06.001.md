@@ -37,6 +37,8 @@ Ulusal Yargı Ağı Bilişim Sistemi işlem kütüğünde yapılan incelemede Ci
 
 ## Danıştay 10. D. 2022/659 E., 2025/2024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169142700)
+
 DAVACININ_İDDİALARI :
 Davacı tarafından, subjektif ehliyetinin bulunduğu, dava konusu düzenlemede sadece hukuk fakültesi mezunlarının değil tüm fakülte mezunlarının veri koruma görevlisi sertifika sınavına katılabileceklerinin düzenlendiği, 6698 sayılı Kanunda yer alan veri işleme ilkelerinin her kişisel veri işleme faaliyeti için irdelenmesinin hukuki yönden bir incelemeyi gerektirdiği, dava konusu Belgelendirme Programının “Öğrenme Çıktıları” başlıklı 6.5. maddesi incelendiğinde, veri koruma görevlisi olarak ifade edilen kişilerin kişisel verilerin korunması hukuku ve Kişisel Verilerin Korunması Kanunu'na uyum alanında danışmanlık faaliyeti vermek üzere yetiştirilmeye çalışıldığının anlaşıldığı, Avukatlık Kanunu'nun 35. maddesinin avukatın tekel hakkını düzenlediği, hukuki konularda danışmanlık yapmanın sadece avukatların yapabileceği iş ve işlemlerden olduğu, kişisel verilerin korunması alanı hukuk alanı olarak değerlendirilir ve veri koruma görevlisinin uzmanlık alanı ve yapacağı işler hukuk alanı içinde kalacak olursa avukatlar haricinde kimsenin bu alanda danışmanlık hizmeti vermesinin mümkün olmayacağı, münhasır olarak avukatlara ait olan hukuki konularda danışmanlık yapma işinin Kurum tarafından
 yayınlanan düzenleyici işlem niteliğinde Program ile hukukçu bile olmayan 4 yıllık lisans mezunu herkese verilmeye çalışılmasının hukuka aykırı olduğu ileri sürülerek dava konusu düzenleyici işlemin iptali istenilmektedir.
@@ -47,6 +49,8 @@ Bu durumda, davalı idarenin hazırlayıp yürürlüğe koyma yetkisini haiz old
 
 ## Danıştay 10. D. 2022/817 E., 2025/2020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170105500)
+
 Davacı tarafından, dava konusu düzenlemelerin; Avukatlık Kanunu'nun 35. maddesinde düzenlenen avukatın tekel hakkına aykırılık teşkil ettiği, kişisel verilerin korunması alanının bir hukuk disiplini olduğu, münhasır olarak avukatlara ait olan hukuki konularda danışmanlık yapma işinin dava konusu Tebliğ ve Program ile hukukçu olmayan 4 yıllık lisans mezunu herkese verilmeye çalışılmasının hukuka aykırı olduğu savıyla açılan davanın, bu özelliği itibarıyla Baro üyelerinin ortak çıkarlarının ve meslek düzeninin korunması ile ilgili bulunduğu açıktır.
 
 …
@@ -55,11 +59,15 @@ Bu durumda, davalı idarenin hazırlayıp yürürlüğe koyma yetkisini haiz old
 
 ## Danıştay 10. D. 2020/4556 E., 2024/5279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149422400)
+
 DAVALININ SAVUNMASI :
 Davalı idare tarafından, usul yönünden, iptali talep edilen yazı ile yeni bir işlem tesis edilmediği, kesin ve yürütülmesi gereken bir işlem olmadığı; esas yönünden, Gümrük Kanunu’nun 211 ila 214. maddelerine istinaden gerçekleştirilen gümrük vergilerinin geri verilmesi veya kaldırılması işlemlerinin Kanun’un 225. maddesi kapsamında "eşyanın gümrükçe onaylanmış bir işlem ve kullanıma tabi tutulmasına ilişkin faaliyet" olmadığı, söz konusu başvurular ile dava açmaya gerek kalmaksızın ilgilinin durumunun idare tarafından bir kez daha gözden geçirilmesinin amaçlandığı, avukatların temsil yetkisi konusunda özel düzenleme niteliğinde bulunan 1136 sayılı Avukatlık Kanunu’nun 35. maddesinde, avukatların resmi dairelerdeki bütün işleri takip edebileceklerinin hükme bağlandığı ve buna göre de avukatların gümrük idarelerine geri verme veya kaldırma başvurusu yapmalarının mümkün olduğu, esasen dava konusu yazıyla, halihazırda avukatlar tarafından, Gümrük Yönetmeliğinin 502. maddesinin 1. fıkrasında 01/04/2020 tarihinde yapılan değişiklik öncesinde kâğıt ortamında sunulan formun, Geri Verme ve Kaldırma Talep Yönetimi Sisteminde (yalnızca bu sistemde kullanılmak üzere) BİLGE şifresi almak
 suretiyle elektronik olarak sunulabilmesinin sağlandığı, konu ile ilgili yeni bir tasarrufta bulunulmadığı, yapılan işlemin usule ve hukuka uygun olduğu savunulmaktadır.
 
 ## Danıştay 10. D. 2020/1062 E., 2024/2503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094271800)
 
 Öte yandan davacı tarafından, dava konusu düzenlemenin, 1136 sayılı Avukatlık Kanunu'nun 35. maddesinin ilk iki fıkrası ile 56. maddesinin altıncı fıkrasına aykırı olduğu ileri sürülmüş ise de; anılan Kanun'un 35. maddesi hükümlerinin avukatların hak ve yetkilerine yönelik genel düzenlemeler olduğu, özel kanun hükümleri (Türk Borçlar Kanunu, Hukuk Muhakemeleri Kanunu gibi) ile bu Kanundaki genel kurallara, vekaletnamede özel yetki aranması da dahil olmak üzere, istisnalar getirilebileceği açıktır. Kanun'un 56. maddesi ise vekaletnamenin yalnızca şekil ve üslubuna yönelik düzenleme yapma yetkisini içerdiğinden, davacının bu maddeye dayalı iddiası da yerinde görülmemiştir.
 
@@ -70,6 +78,8 @@ Kaldı ki, dava konusu düzenlemede yer alan "sigortalı veya hak sahiplerinin v
 DAVANIN REDDİNE gerekçede oy çokluğu …
 
 ## Danıştay 10. D. 2023/4578 E., 2023/4518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037254200)
 
 DAVANIN_KONUSU : Davacı şirket tarafından; esas sermayesi 250.000,00 TL'yi aşmasına rağmen sözleşmeli bir avukat bulundurmamak suretiyle 1136 sayılı Avukatlık Kanun'unun 35/3.maddesine muhalefet ettiğinden bahisle İzmir Cumhuriyet Başsavcılığı İdari Yaptırım Bürosunun …
 
@@ -87,9 +97,13 @@ Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik o
 
 ## Danıştay 2. D. 2022/2076 E., 2022/3528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923151000)
+
 Dosyanın incelenmesinden; uyuşmazlığın, davacı şirket tarafından 1136 sayılı Avukatlık Kanunu'nun 35. maddesinin üçüncü fıkrası gereği "şirkette sözleşmeli avukat bulundurmama" fiili nedeniyle Bursa Cumhuriyet Başsavcılığının 30/01/2020 günlü, İdari Yaptırım Defter No: ... ve İdari Yaptırım Karar No:... sayılı idari yaptırım kararı ile verilen 42.660,00 TL idari para cezasının ve 19,00 TL tebligat masrafının indirimli olarak 32.009,25 TL şeklinde ödenmesine ilişkin meblağın iadesi için Bursa Yeşil Vergi Dairesine yapılan düzeltme ve şikayet başvurusunun zımnen reddine ilişkin işlemin iptali, ödenen tutarın faiziyle iadesine karar verilmesine ilişkin istemden kaynaklandığı anlaşıldığından, bu davanın görüm ve çözümünde 2577 sayılı İdari Yargılama Usulü Kanun'unun 32/1. maddesi uyarınca işlemi tesis eden idari makamın bulunduğu Bursa idare Mahkemesinin yetkili olduğu sonucuna ulaşılmıştır.
 
 ## Danıştay 13. D. 2022/2404 E., 2022/3010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790070100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -101,6 +115,8 @@ Dosyanın incelenmesinden; uyuşmazlığın, davacı şirket tarafından 1136 sa
 
 ## Danıştay 8. D. 2019/145 E., 2022/2771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804050700)
+
 "Seri davalarda ücret" başlıklı 22. maddesi yönünden, seri davalarda ilk dilekçede harcanan çaba, gayret ve emek ile daha sonraki dilekçelerde harcanan çaba, gayret ve emeğin aynı olmadığı, kademelendirme yapılırken bu hususun dikkate alınmadığı, belirlenen kademelendirmenin adil olmadığı ve avukatlık ücretinin dava değerini aşmasına, davayı kaybeden taraf için ağır yükümlülükler getirmesine neden olduğu, bu tür davaların genelde kamuya karşı açılması karşısında Devletin ciddi bir mali yükün altına girmesinin kaçınılmaz olduğu iddia edilmiştir.
 
 2019 Yılı Avukatlık Asgari Ücret Tarifesi'nin "Avukatlık Ücret Tarifesi" bölümünde yer alan, Birinci Kısım, İkinci Bölümde yer alan 2. maddesinin (b) bendi yönünden, Borçlar Kanunu'nda düzenlenen hizmet sözleşmelerinde tarafların hizmet karşılığını serbestçe kararlaştırabilecekleri ve Avukatlık Kanunu'nda olduğu gibi ücret konusunda herhangi bir sınırlandırma bulunmadığı dikkate alındığında, düzenlemede yer alan "sürekli sözleşme ile çalışılan..." ibaresinin hizmet sözleşmesi niteliğini vurguladığından, Tarife ile ücret konusunda yapılan sınırlandırmanın sözleşme serbestisine aykırılık teşkil ettiği, ipotek tesisi veya fekki gibi işlemler Avukatlık Kanununun 35. maddesi kapsamında olmadığından bu işlemlerin vekaleten yürütülmesinde avukat ile temsil zorunluluğunun bulunmadığı, bankaların bu gibi işlemleri gayrimenkul finans kuruluşları ile bu kuruluşların da takip elemanı ve avukat aracılığı ile gerçekleştirdiği dikkate alındığında, tarifede öngörülen maktu ücretin bu işlemlerin tesisindeki maliyeti artıracağı ve finans kuruluşlarının avukat yerine takip elemanı ile çalışması sonucunu doğuracağı, bu durumun da tüketiciye yansıyan dosya masraflarını artıracağı belirtilmiştir.
@@ -110,6 +126,8 @@ Dosyanın incelenmesinden; uyuşmazlığın, davacı şirket tarafından 1136 sa
 b) Diğer maktu ücretlerdeki artış oranı yönünden ise DAVANIN REDDİNE …
 
 ## Danıştay 4. D. 2020/3402 E., 2022/2645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833956400)
 
 İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesince verilen … tarih ve E:… , K:
 
@@ -122,6 +140,8 @@ Somut olayda, davacının avukat olmayan şahsa verdiği vekâletnamede bu şahs
 
 ## Danıştay 8. D. 2018/2155 E., 2021/6046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743568800)
+
 Türkiye Barolar Birliği Uzlaşma Sağlama Yönetmeliği'nin Uygulanmasına İlişkin Yönergenin "Amaç" başlıklı 1. maddesinde, "Bu Yönerge, 1136 sayılı Avukatlık Kanunu’nun 35/A ve 182. maddelerine dayanılarak çıkarılan Türkiye Barolar Birliği Uzlaşma Sağlama Yönetmeliği’nin uygulanmasına ilişkin usul ve esasları belirlemek amacıyla düzenlenmiştir. Bu Yönergenin hükümleri ancak tarafların rıza göstermeleri şartıyla uygulanır. Yönergenin amacı, 1136 sayılı Kanunun 35/A maddesinin uygulanmasını, tarafların ortak iradesi şartıyla uzlaşma sağlama sürecini kolaylaştırmaktan ibarettir. Yönergenin hiçbir hükmü, 1136 sayılı Kanunun 35/A maddesine aykırı şekilde yorumlanamaz." düzenlemesi yer almış, "Tanımlar" başlıklı 4. maddesinin (c) bendinde, "Kolaylaştırıcı Avukat: Uzlaşma sağlama faaliyetindeki müzakere aşamasını kolaylaştırmak amacıyla Yönetmeliğin 14 üncü maddesinin birinci fıkrasının (c) bendindeki danışman niteliğinde hazır bulundurulan Baro Levhasına kayıtlı avukatı" ifade edeceği belirtilmiştir.
 
 …
@@ -129,6 +149,8 @@ Türkiye Barolar Birliği Uzlaşma Sağlama Yönetmeliği'nin Uygulanmasına İl
 Dava konusu Yönergenin 4. maddesinin (c) bendi hariç 4. maddesi, 13. maddesi, 17. maddesinin 1. fıkrası yönünden oybirliği ile DAVANIN REDDİNE …
 
 ## Danıştay 10. D. 2019/4887 E., 2021/1450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788545800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacı vekillerinin sunduğu belgeler ve UYAP üzerinde yapılan incelemede, davacının evinde evde çocuk bakımı işinde çalıştığını iddia eden ... tarafından ...
 
@@ -170,12 +192,16 @@ Davalı idarenin temyiz isteminin kabulüne, ... İdare Mahkemesinin … tarih v
 
 ## Danıştay 5. D. 2021/2370 E., 2021/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785908000)
+
 2577 sayılı İdari Yargılama Usulü Kanunu'nun 3. maddesinin birinci fıkrasında; idari davaların, Danıştay, idare mahkemesi ve vergi mahkemesi başkanlıklarına hitaben yazılmış imzalı dilekçelerle açılacağı; ikinci fıkrasında, dilekçelerde davanın konusu ve sebepleri ile dayandığı delillerin gösterileceği; üçüncü fıkrasında, dava konusu kararın ve belgelerin asılları veya örneklerinin dava dilekçesine ekleneceği, dilekçeler ile bunlara ekli evrakın örneklerinin karşı taraf sayısından bir fazla olacağı; 14. maddesinin ikinci fıkrasında, bölge idare, idare ve vergi mahkemelerinde dilekçeler, evrak bürosunca kaydedilerek ilgili mahkemelere havale olunacağı, dilekçe sahibine evrakın tarih ve sayısını gösterir ücretsiz bir alındı kâğıdı verileceği, aynı maddenin üçüncü fıkrasının (c) bendinde, dilekçelerin ehliyet hususu yönünden, aynı maddenin (g) bendinde, dilekçeler üzerinde bu Kanun'un 3. maddesine uygun olup olmadığı yönünden inceleme yapılacağı; 15. maddesinin birinci fıkrasının (d) bendinde, 3/g bendinde yazılı halde otuz gün içinde 3 ve 5 inci maddelere uygun şekilde yeniden düzenlenmek veya noksanları tamamlanmak yahut (c) bendinde yazılı hallerde, ehliyetli olan şahsın avukat
 olmayan vekili tarafından dava açılmış ise otuz gün içinde bizzat veya bir avukat vasıtasıyla dava açılmak üzere dilekçelerin reddine karar verileceği; 15. maddesinin beşinci fıkrasında, bu yönlerden dilekçenin reddedilmesi üzerine yeniden verilen dilekçelerde aynı yanlışlıklar yapıldığı takdirde davanın reddedileceği hükümlerine yer verilmiştir.
 
 Öte yandan 1136 sayılı Avukatlık Kanunu'nun 56. maddesinin 5. fıkrasında "Avukatlar veya avukatlık ortaklığı, başkasını tevkil etme yetkisini haiz oldukları bütün vekaletnamelerini kapsayacak şekilde bir başka avukata veya avukatlık ortaklığına vekaletname yerine geçen yetki belgesi verebilir. Bu yetki belgesi vekaletname hükmündedir." kuralına yer verilmiştir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1440 E., 2021/1177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705164700)
 
 Mevzuatımızdaki düzenlemelere göre, savunma hakkının kullanılabilmesi için avukatın yardımının şart olmadığı, Anayasa'nın 36. maddesinde, "Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir." kuralına yer verildiği, 1136 sayılı Avukatlık Kanunu'nun 35. maddesinde de, "Dava açmaya yeteneği olan herkes kendi davasına ait evrakı düzenleyebilir, davasını bizzat açabilir ve işini takip edebilir." denilmek suretiyle yukarıda değinilen hususa vurgu yapıldığı, …
 
@@ -186,6 +212,8 @@ Avukatlık Kanunu'nun 35. ve 63. maddeleri uyarınca birey, savunma hakkının k
 Dava konusu düzenlemelerin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Onuncu Dairesinin temyize konu 21/11/2019 tarih ve E:2019/7032 …
 
 ## Danıştay 10. D. 2014/924 E., 2016/92 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176586000)
 
 Dava; davacı şirketin sözleşmeli avukat çalıştırma zorunluluğuna uyulmadığından bahisle 1136 sayılı Kanun'un 35/3. maddesi uyarınca 52.098 TL idari para cezası ile cezalandırılmasına ilişkin …
 
@@ -203,6 +231,8 @@ Açıklanan nedenlerle, temyiz isteminin kabulüyle, … 1. İdare Mahkemesinin 
 
 ## Danıştay 4. D. 1997/4534 E., 1998/4547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17434700)
+
 'nun Düşüncesi : 27.11.1990 günlü vekaletname ile davacı ve ortağı tarafından …
 
 …
@@ -214,6 +244,8 @@ Siteler adresindeki işletme için vekil tayin edilen kişinin, daha sonra azled
 Bu nedenle, ... Vergi Mahkemesi'nin … günlü ve E:…, K:… sayılı kararının, işin esasının incelenerek yeniden karar verilmek üzere bozulmasına 25.11.1998 gününde oybirliğiyle karar verildi.
 
 ## Danıştay 4. D. 1990/4052 E., 1993/1116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17784900)
 
 2577 sayılı İdari Yargılama Usulü Kanununun 14.maddesinin 3 numaralı fıkrasında, dava dilekçelerinin maddede yedi bent halinde sayılan yönlerden sırasıyla inceleneceği belirtilmiş, fıkranın (C) bendinde ise dilekçenin ehliyet yönünden incelemeye tabi tutulacağı öngörüldükten sonra aynı Kanunun 15.maddesinin 1/d fıkrasında da, (c) bendinde yazılı hallerde ehliyetli olan şahsın avukat olmayan vekili tarafından dava açılmış ise otuzgün içinde bizzat veya bir avukat vasıtasıyla dava açılmak üzere dilekçenin reddine karar verileceği hükme bağlanmıştır.Bu hükümlerin amacı, idari davaya konu işlemin asıl muhatabı yerine avukat olmayan vekili tarafından dava açılması halinde, asıl muhatabın dava açma hakkının, bizzat veya bir avukat tarafından dava açılmasına olanak tanınması suretiyle, korunmasına yöneliktir. Bu amacın sağlanması hususunda kanun koyucunun gerçek ve tüzel kişiler ile kamu kurum ve kuruluşları arasında bir ayrım gözettiği de düşünülemez.
 
@@ -228,6 +260,8 @@ Ceza Dairesince 07.04.2014 tarih ve 3240-3863 sayı ile "...Avukat olan sanığ�
 
 ## Yargıtay HGK 2022/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858613800)
+
 Mahkemece, İcra emrinin borçluya 23/08/2013 tarihinde tebliğ edildiği, şikayet ve icranın geri bırakılması talebinin ise 06/09/2013 tarihinde ileri sürüldüğü gerekçesiyle talebinin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
 …
@@ -239,6 +273,8 @@ Avukatlık Kanunu’nun 35/A maddesine göre düzenlenen uzlaşma tutanağının
 Mahkemece, Avukatlık Kanunu'nun 35/A maddesinde dava açılmadan önce veya dava açılmış olup da, duruşma başlamadan önce yapılacak uzlaşma sonucunda düzenlenecek tutanakların ilam mahiyetinde olacağının öngörüldüğü, buna göre duruşma başladıktan ve hatta hüküm verildikten sonra yapılacak uzlaşma ve bunun sonucunda düzenlenecek tutanağın ilam mahiyetinde kabul edilemeyeceği, alacaklının ilamlı icra takibi ile ancak takip dayanağı ilam da hükmedilen nafakayı talep edebileceği, bakiyesi için ilamsız takip yapabileceği gerekçesiyle şikâyetin kabulü ile icra emrinin iptaline karar verilmiş …
 
 ## Yargıtay CGK 2022/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865599300)
 
 TCK'nın 6. maddesinin 1. fıkrasının (c) bendinde; "kamusal faaliyetin yürütülmesine atama veya seçilme yoluyla ya da herhangi bir surette sürekli, süreli veya geçici olarak katılan kişi" denilmek suretiyle kamu görevlisinin tanımının yapıldığı, maddenin gerekçesinde ise "...Kişinin kamu görevlisi sayılması için aranacak yegâne ölçüt, gördüğü işin bir kamusal faaliyet olmasıdır." denildikten sonra kamusal faaliyetin de;
 "Anayasa ve kanunlarda belirlenmiş olan usullere göre verilmiş olan bir siyasal kararla, bir hizmetin kamu adına yürütülmesidir." şeklinde tanımlandığı, TCK’nın 6. maddesinin 1. fıkrasının (c) bendindeki "kamu görevlisi" tanımında yer alan "katılan kişi" ibaresi ile madde gerekçesinde yer alan "kamusal faaliyet" kavramından hareketle, bir kimsenin "kamu görevlisi", yapılan faaliyetin de "kamusal faaliyet" sayılabilmesi için, kamu adına yürütülen bir hizmetin bulunması, bunun da Anayasa ve kanunlarda belirlenmiş usullere göre verilmiş bir siyasal karara dayalı olması ile ayrıca faaliyetin kamuya ait güç ve yetkilerin kullanılması suretiyle gerçekleştirilmesi gerektiği, vekâletnamede ahzu kabz yetkisi bulunan avukat olan sanığın mesleğinin icrası kapsamında icra takibi yapmak üzere mağdurdan senetleri alma işinin 1136 sayılı Avukatlık Kanunu'nun 35/1. maddesinde sayılan yalnız avukatların yapabileceği işler arasında sayılan “adli işlemleri takip etmek” kapsamında olduğu ve kanun koyucunun bu mesleğe olan güvenin ve kamu inancının korunması için ayrı statüde değerlendirerek TCK’nın 6/1-d maddesinde düzenlenen “yargı görevi yapan” tanımına avukatları da dahil ettiği, 1136 sayılı

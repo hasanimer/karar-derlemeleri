@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/4181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926471800)
+
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 İlk Derece Mahkemesi kararının (5) nolu bendindeki "6.073,83" ibaresinin silinerek yerine "3.036,92" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/4154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926459900)
 
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
@@ -60,6 +64,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 
 ## Yargıtay 10. HD 2023/4153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926455300)
+
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -78,6 +84,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 İlk Derece Mahkemesi kararının (5) nolu bendindeki "20,00 " ibaresinin silinerek yerine "2.040,00" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/4150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926453200)
 
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
@@ -98,6 +106,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 
 ## Yargıtay 10. HD 2023/4148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926449300)
+
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -116,6 +126,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 İlk Derece Mahkemesi kararının (5) nolu bendindeki "4.214,09 " ibaresinin silinerek yerine "2.107,05" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/4147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926445600)
 
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
@@ -136,6 +148,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 
 ## Yargıtay 10. HD 2023/4144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926443300)
+
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -155,6 +169,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 
 ## Yargıtay 10. HD 2023/4143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926404300)
+
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -173,6 +189,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 İlk Derece Mahkemesi kararının (5) nolu bendindeki "10.897,35 " ibaresinin silinerek yerine "5.448,68" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/4142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926401000)
 
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 

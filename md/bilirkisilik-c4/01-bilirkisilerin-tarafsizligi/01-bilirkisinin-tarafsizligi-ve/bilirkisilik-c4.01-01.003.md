@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2015/12876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155273700)
+
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ Temyiz olunan kararın, yukarıda yazılı nedenden dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/25888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99833200)
+
 Davacı vekili, iş aktinin davacı tarafından haklı nedenle feshedildiğini ileri sürerek kıdem tazminatı, ücret, yıllık izin ücreti, fazla mesai ücreti ve genel tatil ücreti alacaklarını istemiştir.
 
 …
@@ -59,15 +63,21 @@ SONUÇ: Temyiz olunan kararın yukarda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/6338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378356200)
+
 Taraflar arasında görülen dava sırasında davalı-karşı davacı tarafından 17.01.2014 havale tarihli dilekçe ile "...dosyada teknik bilgisine başvurulan bilirkişi ... 'ı reddettiği halde, ret talebinin hâkim tarafından reddedildiği, bilirkişinin, bilimsel görüşe rağmen karşı tarafın sunduğu yasal yönden geçersiz sarf belgelerini inceleme suretiyle rapor tanzim ettiği, bu raporun Hazine ve kendisinin hak kaybına neden olacağı, bilirkişi ... 'ın 30.05.2013 tarihli dilekçesindeki mufassal itiraz ve açıklamalarını hiçbir şekilde değerlendirmediği, dikkate almadığı, karşı tarafın kanun dışı organize edilen belgelerini de geçerli addettiğinden zararına sebebiyet verdiği, karşı tarafın sunduğu toplam 425 adet belgenin hukuken geçerli olup olmadığının incelenmediği, karşı dava yönünden alınacak raporun ... dışında 3 kişilik bir bilirkişi heyetinden alınması gerektiği, hâkimin taleplerini reddettiğinden tarafsızlığından şüphe duyduğu..." gerekçesiyle reddi hâkim yoluna başvurulmuştur.
 
 Reddedilen Hâkim ... ( ... )'in, talebin reddinin gerektiği yönündeki görüşü üzerine dosyayı inceleyen merci tarafından hâkimin reddi isteminin reddine karar verilmiş, merci kararı davalı-karşı davacı tarafından temyiz edilmiştir. Hakimin reddi için ileri sürülen sebepler işin esası yönünden temyiz sebebi olup, H.M.K.’nın 36. maddesinde tanımı yapılan sebeplerden değildir. Açıklanan nedenlerle yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 12. CD 2014/5813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/286141900)
+
 Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, sanık müdafinin, sanığın kusurunun olmadığına, kazaya tam kusurlu hareketi ile ölenin neden olduğuna, suçun unsurlarının gerçekleşmediğine, CMK'nın 231. maddesinin uygulanması gerektiğine ilişkin; katılanlar vekilinin de, eksik inceleme yapıldığına ve bilirkişilerin tarafsız olmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 10.03.2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 20. HD 2014/5792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389215400)
 
 Taraflar arasında görülen dava sırasında davacı-k.davalı 07.03.2013 havale tarihli dilekçe ile "...Hâkimin soy ismi ile davalı ...'nın soy isminin aynı olduğu, bunun ciddi anlamda güvensizlik doğurduğu, bilirkişi raporları ve ek raporlarının birbirini teyit ettiği, ancak, 19.08.2013 tarihli ek raporun sonuç bölümünde unutulan virgül nedeniyle 27.05.2013 tarihli asıl rapor ile aralarında çelişki olduğu intibaının uyandığı, bunun aynı bilirkişilerden ek rapor alınmak suretiyle çözülebileceği halde, hâkimin, davalı-karşı davacının talebi üzerine başka bilirkişi heyetini görevlendirdiğinden tarafsızlığından şüphe duyulduğu...” gerekçesiyle reddi hâkim yoluna başvurulmuştur.
 
@@ -77,6 +87,8 @@ Hâkimin reddi için ileri sürülen sebepler işin esası yönünden temyiz seb
 
 ## Yargıtay 20. HD 2013/6359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528247200)
+
 Taraflar arasında görülen menfi tespit davası sırasında davacı tarafından 04.10.2010 tarihli dilekçe ile "...Hâkimin davalı lehine hüküm tesis edilmesini makul ve mazur gösterecek bir görünümün oluşmasını sağlayacak şekilde yargılama yapması, dilekçelerinde talep ettiği araştırma istemlerinin yerine getirilmediği, bilirkişilere ilişkin itirazlarının görmezden gelindiğinden tarafsızlığından şüphe duyulduğu...” gerekçesiyle reddi hâkim yoluna başvurulmuştur.
 
 …
@@ -85,6 +97,8 @@ Taraflar arasında görülen menfi tespit davası sırasında davacı tarafında
 
 ## Yargıtay 20. HD 2013/3916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813865300)
+
 Taraflar arasında görülen kat mülkiyetinden kaynaklı dava sırasında davacı tarafından 14.11.2012 tarihli dilekçe ile "...Derdest davadan daha önce açılan başka bir davada, hâkimin kendisi hakkında suç duyurusunda bulunduğu ve aralarında husumet oluştuğunu belirtip tarafsız kalamayacağını beyan ettiği, kendisinin de HSYK'ya 07.05.2012 tarihli dilekçe ile şikayette bulunduğundan aralarında husumet oluştuğu, tarafların aralarındaki anlaşılan ve anlaşılmayan husuların tespitinin yapılmadığı, dosyanın bilirkişiye tevdi edildiği, delillerinin toplanmadığından hâkimin tarafsızlığından şüpheyi gerektiren önemli bir sebebin bulunduğu...” gerekçesiyle reddi hâkim yoluna başvurulmuştur.
 
 …
@@ -92,6 +106,8 @@ Taraflar arasında görülen kat mülkiyetinden kaynaklı dava sırasında davac
 Hâkimin reddi için ileri sürülen sebepler işin esası yönünden temyiz sebebi olup, H.Y.Y.’nın 36. maddesinde tanımı yapılan sebeplerden değildir. Açıklanan nedenlerle yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2012/1654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571625700)
 
 İzmir 2. Asliye Ticaret Mahkemesinin 2010/423 esas sayılı dosyasanıda dava 21.07.2010 tarihinde açılmış, duruşma hakimi ise HSYK'ya 24.11.2011 tarihli dilekçe ile şikayet edilmiştir. Yargılama devam ederken taraflardan birinin mahkeme hakimini şikayet etmesi HMK'nun 36/1-d maddesinde belirtilen "Davalı olmak" anlamında yorumlanamaz. Bu husus red nedeni olarak görülmemiştir. Daha önce Dokuz Eylül Üniversitesi Mühendislik bölümünce mütalaa ve rapor düzenlendikten sonra aynı üniversiteden bilirkişi listesinin istenmesi hakimin tarafsızlığını yitirdiğini göstermeyeceği gibi, bilirkişi raporlarına tarafların itiraz etme hakları vardır. Bilirkişi raporlarının duruşma hakimini bağlamayacağı da bilinmelidir. Bu yöne ilişkin itirazlar ise ret nedeni değil işin esası yönünden temyiz sebebi yapılabilecektir.
 
@@ -117,6 +133,8 @@ Usûl ve yasaya uygun ... .... Fikri Ve Sınai Haklar Hukuk Mahkemesi'nin .../03
 
 ## İstanbul BAM 44. HD 2026/547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203157300)
+
 Dava; 5846 Sayılı FSEK'e dayalı olarak maddi ve manevi tazminat istemlerine ilişkindir.
 
 …
@@ -126,6 +144,8 @@ Birliği üyesi olduğunu, tarafsız sayılamayacağını ileri sürmüşse de, 
 Fikri ve Sınai Haklar Hukuk Mahkemesi'nin 2013/174 Esas, 02/04/2015 tarihli kararına göre bilirkişilerce 02/04/2015 tarihi için tespit edilen 15.860,73 TL film bedelinin dava tarihine yakın olduğu ve bu bedel üzerinden FSEK 68.
 
 ## İstanbul BAM 13. HD 2025/1789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184207500)
 
 Davacılar şirketin feshini, mümkün olmaz ise şirketin dava tarihine en yakın tarihteki rayiç değerine göre ortaklık paylarını (ayrılma akçesini) almak suretiyle ortaklıktan çıkmak istediklerini, davacı şirket de davacıların ortaklıktan çıkma talebinin kabulü ile rayiç değere göre ortaklıktan çıkarılmalarını talep etmiştir.Taraflar arasında süregelen ihtilaf konuları ve tarafların dosyaya sunduğu beyanlar dikkate alındığında TTK m.531 anlamında haklı sebebin bulunduğu, davalı şirketin ticari faaliyetlerinin sürdüğü, bu çerçevede davalı şirketin yaşatılmasının ekonomik ve rasyonel olarak daha doğru olabileceği hususunun Sayın Mahkeme'nin takdirinde olduğu, Davanın konusu itibarıyla tarafların iddia ve savunmaları, talepleri dikkate alındığında, Sayın Mahkeme' nin davacıların ayrılma akçelerini alıp ortaklıktan ayrılmaları yönünde hüküm tesis etmesi halinde, davalı şirketin hesaplanan 411.502.134,15 TL rayiç değerine, marka değerleme uzmanı heyet üyeniz tarafından da hesaplanan 129.531.192,06 TL marka değeri ilave edilerek bulunan toplam 541.033.326,21 TL şirket değerinin ; ” davacılardan M.... ...' ün % 10 hissesinin 31.12.2018 tarihli rayiç değeri 54.103.332,62 TL, davacılardan
 Zühal ...' ün 706,067 hissesinin aynı tarihli rayiç değeri 36.086.922,86 TL olmak üzere toplam 90.190.255,48 hesaplanmıştır.Marka değeri dikkate alınmadan, sırf somut bilanço verilerine göre belirlenen 411.502.134,15 TL rayiç değerin davacı ortaklar yönünden aşağıdaki gibi toplam 68.597.405,76 TL olarak hesaplanmıştır.Yukarıda yapmış bulunduğumuz açıklamalar sonucunda, tüm bilgi ve belgelerin değerlendirilmesi ve 6100 sayılı HMK 'nın 266/c.2 hükmü uyarınca bilcümle hukuki takdir ve tavsif sadece Sayın Mahkemeye ait olmak üzere, kanaatimizi arz ederiz." şeklinde rapor tanzim etmiştir.
@@ -142,6 +162,8 @@ bilirkişi heyetinin tarafsızlığını yitirmesine rağmen Mahkemenin bilirki�
 Davacıların gerekçeli karara yönelik istinaf başvurusunun ve davalının ek karara yönelik istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161145000)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirketin diğer grup şirketler ile birlikte bir şirketler topluluğu oluşturduğunu, davacı ...'in şirketin Yönetim Kurulu Başkanı ... ile kardeş olduklarını,...Grup Şirketlerinin çok sayıda ülkeye ihracat yaptıklarını, büyük şirketler arasında yer aldıklarını, dava konusu 2020 yılına ilişkin olağan genel kurul toplantısının 17-03-2021 tarihinde yapıldığını, toplantıya ait ilânın 24-02-2021 tarihli Türkiye Ticaret Sicili Gazetesi'nde yayımlandığını, ayrıca 24-02-2021 tarihinde tüm pay sahiplerine usule uygun şekilde davet mektubu gönderildiğini, 2020 yılına ilişkin yönetim kurulu faaliyet raporunun, finansal tabloların, kâr dağıtımı teklif metninin 26-02-2021 tarihinden itibaren şirket merkezinde bulundurulmaya başlanıldığını, davacılar vekili tarafından 04-03-2021 tarihinde teslim alındığını, Bakanlık Temsilcisi'nin de toplantıya nezaret ettiğini, /0 100 nisap sağlandığını, davacıların taleplerinin dürüstlük kurallarına aykırı olduğunu, davacıların yönetim kuruluna itirazlarının aralarındaki husumetten kaynaklandığını, gündemin 2 inci maddesinde yönetim kurulu faaliyet raporu hakkında bir karar alınmadığını, genel kurul
 yönetmeliğinde faaliyet raporunun yalnızca “okunacağının” ve “müzakere iptalinin istenemeyeceğini, gündemin üçüncü maddesinde yer alan 2020 yılına ilişkin finansal tabloların müzakere ve tasdikinden sonraki dört numaralı gündem maddesine geçilmeden önce “bağımsız denetçi atanmasının” ve bağımsız denetçinin belirlenmesi” hususlarının gündeme eklendiğini,...
@@ -204,6 +226,8 @@ Davalılar vekillerinin ilk derece mahkemesi kararına ilişkin istinaf başvuru
 
 ## İstanbul BAM 45. HD 2024/260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017818400)
+
 Davalı şirket yetkilisinin anılan yasa hükmüne uygun olarak dinlenilmek üzere mahkemeye çağrılması için meşruhatlı davetiye çıkarılması, davetiyeye uyarak gelmesi halinde beyanı alındıktan sonra karar verilmesi gerekirken, bu hususun göz ardı edilmesi istinaf sebebi olarak ileri sürülmemiş olsa dahi re'sen nazara alınması gerektiğinden, kararın kaldırılmasına sebep teşkil etmektedir. (Yargıtay 6. Hukuk Dairesi 2022/3164 E. 2022/5114 K., 2023/2458 E. 2023/2797 K., Yargıtay 23. Hukuk Dairesi 2012/1111 E. 2012/3292 K., 2014/5506 E. 2015/4254 K.)Bilirkişi heyetinin reddi talebi yönünden;Davalı vekili bilirkişi ek raporunun sunulmasının ardından 17/05/2023 tarihli dilekçe ile bilirkişilerin reddini talep etmiş, mahkemenin 08/06/2023 tarihli ara kararıyla davalı tarafça ileri sürülen sebeplerin HMK'nın 36.maddesindeki red sebepleri kapsamında olmadığı gerekçesiyle bilirkişilerin reddi talebinin reddine karar verilmiştir. HMK'nın 272/4 maddesinde; "Görevden alınma, ret ve bilirkişinin kendisini reddetmesine yönelik talep, bilirkişiyi görevlendiren mahkemece dosya üzerinden incelenir ve karara bağlanır. Kabule ilişkin kararlar kesindir.
 Redde ilişkin kararlara karşı ise ancak esas hakkındaki kararla birlikte kanun yoluna başvurulabilir." hükmü gereği davalı vekili tarafından sunulan istinaf dilekçesinde ayrıca bu husus istinaf konusu yapılmıştır.HMK 272/1 maddesinde; "Hâkimler hakkındaki yasaklılık ve ret sebepleriyle ilgili kurallar, bilirkişiler bakımından da uygulanır. Ancak, bilirkişinin, aynı dava veya işte daha önceden tanık olarak dinlenmiş bulunması, bir ret sebebi teşkil etmez." hükmü yer almaktadır.HMK'nın 36.maddesinde, HMK'nın 272/1.maddesi atfıyla bilirkişiler yönünden de uygulanacak olan hakimin reddi sebepleri düzenlenmiştir. HMK'nın 36.maddesinde hakimin tarafsızlığından şüpheyi gerektiren önemli bir sebebin bulunması genel olarak hakimin reddi sebebi olarak kabul edilmiş, devamında örnek kabilinde hakimin reddi sebepleri gösterilmiş ise de bu sebepler Kanun'da sınırlı olarak sayılmamıştır. İstinaf dilekçesinde rapora karşı ileri sürülen itirazlar aynı zamanda bilirkişileri ret gerekçesi yapılmıştır.
 
@@ -216,6 +240,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin, if
 
 ## İstanbul BAM 13. HD 2024/158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003531700)
+
 Limited Şirketi’nin ortaklarının birinci dereceden yakını (kardeşi) olmasıdır. Sayın Mahkemeye bu durum arz edildiğini ve Anılan sebeple ...’nın işbu davadan reddi talep edildiğini ancak bu talebinin reddedilmesini de istinaf sebebi olarak ileri sürdüğünü, Somut olayda bilirkişi Mali Müşavir Sayın ...’nın birinci dereceden yakınlarının ortağı olduğu ... Ticaret Limited Şirketi hali hazırda müvekkili ...’ya borçlu olup, bu sebeple anılan bilirkişinin tarafsızlığı şüpheye düştüğünü, Zira birinci dereceden yakınlarının ortağı olduğu şirketin, müvekkili ...’ya borçlu bulunan ...’nın müvekkil ile davacı ... arasında süren ve müvekkili şirketin maddi menfaatine ilişkin işbu davada tarafsız ve objektif olmasının beklenemeyeceğini, nitekim bu hususun bilirkişinin raporunun tek taraflı ve hatalı değerlendirmelerinden de açıkça anlaşılmakta olduğunu, İleri sürerek istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının istinaf incelemesi sonucunda kaldırılmasına, davanın reddine, yargılama giderleri ve vekâlet ücretinin karşı tarafa yüklenmesine karar verilmesini talep etmiştir.
 
 …
@@ -223,6 +249,8 @@ Limited Şirketi’nin ortaklarının birinci dereceden yakını (kardeşi) olma
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/1397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846901100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Davacının sigortalısına ait iş yerinde davalı ... tarafından satışı ve montajı gerçekleştirilen klima tesisatından kaynaklanan nedenlerle çıkan yangına bağlı olarak hasar oluştuğu, eksperiz tarafından tespit edilen 66.392,70 TL tutarındaki hasar bedelinin 28.04.2017 tarihinde sigortalıya ödendiği ve dava- cının, sigortalının haklarına halef olduğu, davalı şirketin kadri maruf olarak değerlendirilen hasar bedelinin rücuen tazmininden sorumlu olduğu kanaatine varılmakla" davanın kabulü ile 66.392,70 TL rücu tazminatının ödeme tarihi olan 28/04/2017 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsil edilerek davacıya ödenmesine karar verilmiştir.
 
@@ -250,6 +278,8 @@ Davacı iş sahibi şirket olan ... Tic. A.Ş. cevap dilekçesiyle özetle; dava
 Somut olay bu bilgiler ışığında incelendiğinde davaya konu işin eksik yapılıp yapılmadığı, ayıplı olup olmadığı noktasında bilirkişi raporuna ve bilirkişilerin tarafsızlığına açıkça itiraz edilmiş olup ayıplara ilişkin delil tespiti yapılmış olmakla bu delil celp edilip incelenmeksizin araştırma yapılması hukuka aykırı olmakla ilgili dosyada belirtilen eksikliklerin ayıp olup olmadığı, ayıp ise gizli ayıp veya açık ayıp olup olmadığı belirlenmeli, kanunda öngörülen hallerden hangisinin hakkaniyete uygun olduğu göz önünde bulundurularak ayıbın hangi şekilde giderileceği ve ayıp ihbarı olup olmadığı araştırılarak sonucuna göre davalı iş sahibinin talep edebileceği tazminat miktarı belirlenmelidir. Bu delil hiç değerlendirilmediğinden kararın kaldırılması gerekmekte olup kararın sair yönleri bir bütün olarak değerlendirileceğinden toplanan delillere göre yeniden hüküm tesis edilmek üzere istinaf taleplerinin kabulü cihetine gidilmiştir.
 
 ## İstanbul BAM 13. HD 2018/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456563000)
 
 Davalı ... vekili cevap dilekçesi ile; takipte ve davada İstanbul Mahkeme ve İcra Dairlerinin yetkili olduğunu, müvekkilinin nakit blokaj rehni teminatı karşılığında davacı bankadan 6196085/35/1 no.lu kredi hesabı üzerinden nakit kredi kullandığı, bu krediyi 18/02/2015 tarihinde nakit blokaj serbest bırakılarak kredinin kapatıldığını, TBK 121 m. ile 3095 sayılı K’nun 3.
 

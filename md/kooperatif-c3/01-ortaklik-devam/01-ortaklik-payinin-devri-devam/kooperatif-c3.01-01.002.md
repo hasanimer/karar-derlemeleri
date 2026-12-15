@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/8473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162055100)
+
 Davacı vekili, davalı kooperatifin 29.03.2008 tarihli genel kurulunda, kazanılmış hakları ihlal edecek şekilde 05.06.2007 tarihli genel kurulda alınan gecikme cezalarının affına ilişkin kararın kaldırıldığını ve hakkında geçmişe dönük borç çıkarılan müvekkilinden toplam 19.635,00 TL tahsil edildiğini, bu meblağı ihtirazi kayıtla ödeyen müvekkilince, 29.03.2008 tarihli genel kurulda alınan kararın iptali istemiyle açılan dava sonucunda, genel kurulun ilgili maddesinin iptal edildiğini, böylelikle yapılan ödemenin dayanağı kalmadığını, müvekkilinin 01.08.2008 tarihinde kooperatif hissesini dava dışı ....'a devrettiğini, adı geçenin 19.635,00 TL'nin ödeme tarihinden itibaren işleyecek faizi ile birlikte iadesi için davalı kooperatife ihtar gönderdiğini, davalının bu ihtara karşı cevaben, ödemeyi müvekkiline yapacağını bildirdiğini, bunun üzerine, müvekkilince, 19.635,00 TL asıl alacak ve 7.543,07 TL işlemiş faiz olmak üzere toplam 27.178,07 TL'nin tahsili amacıyla davalı hakkında icra takibi başlatıldığını, davalının takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacının 05.06.2007 tarihli genel kurulda alınan gecikme cezalarının affına ilişkin karardan yararlanma hakkına sahip olmadığını, zira bu genel kurulda belirtilen tarihlere kadar anapara borcunu ödemediğini savunarak, davanın reddini ve %40 kötüniyet tazminatının tahsilini talep ve dava etmiştir.
@@ -38,6 +40,8 @@ incelenmesine yer olmadığına karar verilmiştir.
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer karar düzeltme itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin karar düzeltme itirazlarının kabulü ile Dairemizin 16.09.2014 tarih ve 2014/1989 E., 5675 K. sayılı bozma ilamının 1 numaralı bendinde yer alan "....davacının aktif dava ehliyeti bulunmadığı gözardı edilerek..." ibarelerinin ilamdan çıkarılmasına, yerine "...hukuki yarara ilişkin dava şartı noksanlığı bulunduğundan HMK'nın 114/1-h ve 115/2. maddeleri uyarınca davanın usulden reddine karar verilmesi gerekirken..." ibarelerinin eklenmesine, Dairemiz bozma ilamının bu şekilde DÜZELTİLMESİNE ve yerel mahkeme kararın anılan değişik gerekçe ile davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161543300)
 
 Davacı, davalı kooperatife yaptığı ödemeler ve belgelerle, kendisinin 200 m²'lik yani 2 paylı dükkan sahibi olmasına rağmen, bir paylı üye olarak kabul edildiğini, kendisinden az ödeme yapan ortaklara yerlerin hatalı tahsisinden zarar gördüğünü ileri sürerek, davalı kooperatifte iki paylı (200 m²'lik) üye olduğunun tespitini talep ve dava etmiştir.
 
@@ -60,6 +64,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının tüm temyiz itirazlarını
 
 ## Yargıtay 20. HD 2014/4641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107421700)
+
 Mahkemece; Aydıncık B.. B.. yönünden davanın reddine, davacı kooperatifin tescil talebinin reddine, tazminat isteminin kabulü ile davacı kooperatifin uğramış olduğu zarar ve arsa bedelinden oluşan toplam 1.712.399,16.-TL' tazminatın, dava tarihi olan 10/07/2008 tarihinden itibaren işleyecek kanunî faizi ile birlikte davalı M..
 
 …
@@ -72,6 +78,8 @@ Mevcut ve devam eden davalarda ise, çekişmeli taşınmazın 7/1-a maddesi kaps
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/3310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113623900)
 
 Davacı vekili, müvekkilinin kardeşi dava dışı Hayriye’nin diğer kardeşi Rasim’e devrettiği üyeliğe isabet eden dairenin kendisine verilmemesi üzerine, dönemin yönetim kurulu başkanı, dava dışı Yusuf’un, kendisine ait 10 no'lu dairenin üyeliğinin 12.08.1992 tarihinde noterde düzenleme şeklinde kooperatif üyelik hakkı devir ve temlik senedi ile müvekkiline devrettiğini, müvekkilince aidat ödemelerinin devam ettiğini, müvekkilinin açtığı dava sonunda üyeliğinin tesciline karar verilmesi üzerine, yönetimin 05.10.1995 tarihli kararı ile üyeliği kabul ettiğini, müvekkilinin üyeliğe kabulden önce ve sonra tüm aidatları ödediğini, davalının dairenin tapusunu vermediğini ileri sürerek, davalı üzerine olan tapu kaydının iptali ile davacı adına tescilini talep ve dava etmiştir.
 
@@ -92,6 +100,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 14. HD 2014/2099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105517200)
+
 Dava, ortaklığın giderilmesi isteğine ilişkindir.
 
 Davacı vekili SS. 200 No'lu Y. Havalimanı Kargo Terminali Lojistik Hizmetleri Motorlu Taşıyıcılar Kooperatifi Hissesinin satışı suretiyle ortaklığının giderilmesini istemiştir.
@@ -107,6 +117,8 @@ Bu nedenle adı geçen kooperatifin ana sözleşmesinin istenmesi, ortaklık pay
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109821800)
 
 Davacı vekili, müvekkillerinin, zemin kat 4 nolu kat irtifaklı dubleks meskenin 1/2'şer hisse ile maliki olduklarını, müvekkillerinin, bu taşınmazı kooperatif hisse devri yolu ile natamam şekilde aldıklarını, inşaatın tamamlanması konusunda davalı kooperatif ile protokol yaptıklarını, protokolde davalı şirketin, yüklenici olarak yer aldığını, 23.337,60 TL değerinde eksik ve ayıplı imalat olduğunu ileri sürerek, şimdilik 8.000,00 TL'nin davalılardan tahsiline karar verilmesini talep ve dava etmiş, 02.05.2012 tarihli ıslah dilekçesiyle de, talebini 32.190,00 TL'ye arttırmıştır.
 
@@ -124,6 +136,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı kooperati
 
 ## Yargıtay 14. HD 2013/15913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563855400)
+
 Davacı, dava konusu 3067 parsel sayılı taşınmazdaki iki adet su kaynağındaki kullanım hakkının % 67'sini dava dışı ... Konut Yapı Kooperatifinden devraldığını, dava konusu suda %8 oranında kullanma hakkına sahip olan davalının suyu kullanmasına engel olduğunu belirterek davalının suya elatmasının önlenmesini, 5.500 TL tazminatın da davalıdan tahsilini istemiştir.
 
 Davalı ... vekili, dava konusu 3067 parsel sayılı taşınmazdaki su kaynaklarının kullanılmasına ilişkin ..., ..., ..., ile birlikte 17.12.1992 tarihli protokol yapıldığını, protokolde davacının taraf olmadığını, davacı ile dava dışı ... Kooperatifi arasında yapılan sözleşmelerinin kendilerini bağlamayacağını, dava konusu suyun faydalı ihtiyaçlarına yettiğini ileri sürerek davanın reddini savunmuştur.
@@ -140,6 +154,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 13. HD 2013/14507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762481900)
+
 Davacı, kooperatife üye olmak için kooperatif hesabına 75.000,00 TL yatırdığını, aradan uzun zaman geçmesine rağmen aynı zamanda kooperatif yöneticisi olan davalının kooperatifin üzerine inşaat yapacağı arsasını verdiği taahhüde rağmen kooperatife devretmediği gibi yarı hissesini 3. bir şirkete devrettiğini, davalının 3.1.2011 tarihli sözleşme ile kendisine ait hisseyi devralmayı taahhüt ettiğini, bu taahhüdü de yerine getirmediğini ileri sürerek ödediği paranın davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı yapılan işlemlerin kooperatif yönetimininin iradesi olup hukuka uygun olduğunu, davacının üyeliğinin de devam ettiğini savunarak davanın reddini dilemiştir.
@@ -153,6 +169,8 @@ Dava, kooperatif hissesinin devralınmasına ilişkin 3.1.2011 tarihli taahhüt 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının ikinci bent kapsamı dışında kalan sair temyiz itirazlarının REDDİNE, ikinci bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2013/5740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255048200)
 
 Davacılar, miras bırakanları....'ın Sınırlı Sorumlu ....Kooperatifi'ndeki 69 numaralı bağımsız bölüm üyelik hakkı ve ortaklık payını noterde düzenlenen sözleşme ile satış suretiyle davalı ...'ye temlik ettiğini ,yapılan işlemin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek,tapu iptali ve tescil isteğinde bulunmuşlar;yargılama sırasında, sözleşmenin iptaline karar verilmesini istemişlerdir.
 
@@ -169,6 +187,8 @@ Davacıların temyiz itirazlarına gelince,davacılar 03.04.2008 havale tarihli 
 Ne var ki; anılan bu husus yeniden yargılamayı gerektirmediğinden, hükmün 9. paragrafında yer alan ''4.610,00 TL ücreti vekaletin davacıdan tahsili ile davalıya verilmesine,'' ibaresinin hüküm fıkrasından çıkartılmasına, davacılar ve davalının bu yöne ilişkin temyiz itirazlarının kabulü ile 6100 sayılı H.M.K.'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 436/2. (6100 sayılı HMK'nun 370/2. md.) maddesi uyarınca hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2013/4803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504063800)
 
 Davacı vekili, müvekkilinin davalı kooperatife ait 38 numaralı hisseyi 09.04.2007 tarihinde davalılardan ...'tan satın aldığını ve kooperatif yönetim kurulunun ....04.2007 tarihli kararı ile üyeliğe kabul edildiğini, ancak aynı hissenin davalı ... tarafından ikinci kez davalı ...'ye satıldığını, ... tarafından da diğer davalı ...'e satıldığını ve halen de ... tarafından işgal edildiğini ileri sürerek, müvekkilinin davalı kooperatifin üyesi olduğunun tespiti ile tüm davalıların hisseye olan muarazalarının giderilmesini talep ve dava etmiştir.
 
@@ -188,6 +208,8 @@ SONUÇ:Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı ... ... 
 
 ## Yargıtay 23. HD 2013/4142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493598100)
+
 Davacı vekili, davalı ...'nın ... nolu daireye isabet eden kooperatif ortaklığını 08.01.2008 tarihinde müvekkiline devrettiğini, bu devir işlemi sonrasında davalı ...'nin devrin iptali konusunda yaptığı başvuru üzerine hissesinin kayıtlardan silindiğini ileri sürerek, kooperatif işleminin iptal edilmesine, davalı kooperatifin ... nolu dairesine isabet eden hissesinin .../...'sinin müvekkili adına tesciline karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif ve davalı ... vekilleri, davanın reddini istemiştir.
@@ -203,6 +225,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre; davacı ve davalı ...'nın
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2013/4113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493506200)
 
 Davacı vekili, davalı kooperatifin müvekkillerine devrettiği taşınmazdaki Hazine payının davacılar tarafından satınalındığını ve Hazine'ye ecrimisil ödendiğini, payın alınmasının davalı kooperatifin yükümlülüğünde olduğunu ileri sürerek, 694.500,00 TL'nin davalı kooperatiften tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -224,6 +248,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 23. HD 2013/3990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490998700)
+
 Davacılar vekili asıl ve birleşen davalarda, müvekkili ...'in davalı kooperatiften ....02.2010 tarihinde ortaklıktan ihracına karar verildiğini ve davacının ortaklığını ....04.2010 tarihinde diğer davacı ...'e devrettiğini, davacının ihracı için, uygun süre içerisinde daire sahibi olması yönünde ihtar yapıldıktan sonra, ihtara uymaması halinde ihracına karar verilebileceğini, ihracın TMK'nun .... maddesinde belirtilen iyiniyet kurallarına aykırı olduğunu ileri sürerek, müvekkili ... hakkındaki ihraca ilişkin kararın iptaline, diğer müvekkili ...'in davalı kooperatif üyeliğinin tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, asıl ve birleşen davaların reddini talep etmiştir.
@@ -238,6 +264,8 @@ Kural olarak, kooperatif üyesinin üyeliği ve bağımsız bölümün ayrı ayr
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davada davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/3580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536101900)
 
 Davacı; davalının başkanı olduğu Konut Yapı Kooperatifindeki daire hissesini, bütün hak ve vecibeleriyle ... 3. Noterliğinin 27.05.2004 tarihli sözleşmesi ile kendisine devrettiğini, devraldığı daireye yaklaşık 20.000,00 TL masraf yaptığını, daha sonra davalının kooperatif yönetimindeki görevinden ayrıldığını, yeni yönetimin kendisinin kooperatif üyesi olmadığını bildirdiğini, davalı tarafından hile ve desise ile kandırılarak zarara uğratıldığını, dairenin şu andaki değeri kadar zararı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 7.000,00 TL’nin faizi ile birlikte davalıdan tahsilini istemiş, 12.10.2009 tarihli ıslah dilekçesi ile de talebini kooperatif hissesinin rayiç değeri olan 25.000,00 TL ye yükseltmiştir.
 
@@ -255,6 +283,8 @@ Hal böyle olunca, dava konusu kooperatif hissesinin noter aracılığı ile sat
 SONUÇ: Yukarıda açıklanan nedenle davacının temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/3513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489758200)
 
 Davacı vekili, müvekkilinin, davalı kooperatifin üyesi olduğunu, davalı tarafça ... .... Noterliği'nce düzenlenmiş olan 04.05.1995 tarih, 6499 yevmiye numaralı devir senedi ile kooperatifteki üyelik haklarını,...'a devir ettiği gerekçesiyle üyeliğin düştüğünün bildirildiğini, yönetim kurulunun 1995 yılında yapılan devir sözleşmesinin gereğini zamanında yerine getirmediğini, 08.06.2006 tarihli ihraç kararının mahkemece iptal edildiğini ileri sürerek, müvekkili hakkında yönetim kurulunca 02.....2011 tarih ve ... sayılı karar ile verilen kooperatif üyeliğinden ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 

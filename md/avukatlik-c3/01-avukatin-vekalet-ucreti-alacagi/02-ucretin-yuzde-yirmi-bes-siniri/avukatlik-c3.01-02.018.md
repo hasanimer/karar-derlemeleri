@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2020/2151 E., 2022/2054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865367900)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -35,6 +37,8 @@ Yargı kararları göz önüne alınarak hazırlanan ve 20/11/2021 günlü, 3166
 Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle ve mümkün olan süratle sonuçlandırılması, yargının görevidir.” şeklinde ifade edilen temel ilkeye işlerlik kazandırılması gerek Avukatlık Kanunu'ndaki vekalet ücretini avukatın emek ve mesaisine bağlayan ilke gerekse Avukatlık Asgari Ücret Tarifesi'nin yukarıda yer verilen hükmü birlikte değerlendirildiğinde, seri davalarda her bir dava için harcanan emek ve mesainin bağımsız açılan diğer davalar ile aynı olamayacağı, bu davalara ilişkin vekalet ücretinin, hakkaniyet ilke ve ölçüleri çerçevesinde, avukatın harcadığı emek ve mesaisi de göz önünde bulundurularak, adil ve kademeli bir şekilde düzenlenmesi ve böylece yargıya ve adalete erişimin önündeki engellerin kaldırılması amaçlanmıştır.
 
 ## Danıştay 2. D. 2020/1032 E., 2022/2053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865365100)
 
 DAVALI İDARELERİN SAVUNMALARI :
 
@@ -50,6 +54,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 2. D. 2020/2529 E., 2022/2052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861795000)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -63,6 +69,8 @@ Yargı kararları göz önüne alınarak hazırlanan ve 20/11/2021 günlü, 3166
 Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle ve mümkün olan süratle sonuçlandırılması, yargının görevidir.” şeklinde ifade edilen temel ilkeye işlerlik kazandırılması gerek Avukatlık Kanunu'ndaki vekalet ücretini avukatın emek ve mesaisine bağlayan ilke gerekse Avukatlık Asgari Ücret Tarifesi'nin yukarıda yer verilen hükmü birlikte değerlendirildiğinde, seri davalarda her bir dava için harcanan emek ve mesainin bağımsız açılan diğer davalar ile aynı olamayacağı, bu davalara ilişkin vekalet ücretinin, hakkaniyet ilke ve ölçüleri çerçevesinde, avukatın harcadığı emek ve mesaisi de göz önünde bulundurularak, adil ve kademeli bir şekilde düzenlenmesi ve böylece yargıya ve adalete erişimin önündeki engellerin kaldırılması amaçlanmıştır.
 
 ## Danıştay 2. D. 2020/2522 E., 2022/2051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858275700)
 
 DAVALI İDARELERİN SAVUNMALARI :
 
@@ -78,6 +86,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 2. D. 2020/2532 E., 2022/2046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861329000)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -91,6 +101,8 @@ Yargı kararları göz önüne alınarak hazırlanan ve 20/11/2021 günlü, 3166
 Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle ve mümkün olan süratle sonuçlandırılması, yargının görevidir.” şeklinde ifade edilen temel ilkeye işlerlik kazandırılması gerek Avukatlık Kanunu'ndaki vekalet ücretini avukatın emek ve mesaisine bağlayan ilke gerekse Avukatlık Asgari Ücret Tarifesi'nin yukarıda yer verilen hükmü birlikte değerlendirildiğinde, seri davalarda her bir dava için harcanan emek ve mesainin bağımsız açılan diğer davalar ile aynı olamayacağı, bu davalara ilişkin vekalet ücretinin, hakkaniyet ilke ve ölçüleri çerçevesinde, avukatın harcadığı emek ve mesaisi de göz önünde bulundurularak, adil ve kademeli bir şekilde düzenlenmesi ve böylece yargıya ve adalete erişimin önündeki engellerin kaldırılması amaçlanmıştır.
 
 ## Danıştay 2. D. 2021/14784 E., 2022/2037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937255000)
 
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
@@ -106,6 +118,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 2. D. 2021/16403 E., 2022/2014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937415100)
+
 Nitekim;
 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin, "Seri davalarda ücret" başlıklı 22. maddesinde ".... toplamda onbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmış dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %30’u oranında avukatlık ücretine hükmedilir....." yolunda yapılan düzenlemenin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesinin 30/05/2019 günlü, E:2019/145 sayılı kararıyla, "... seri davalarda harcanan emek ve çabanın oldukça üstünde avukatlık ücretine hükmedilerek taraflara ölçüsüz bir yükümlülük getirileceği, kademelendirmenin gerek dosya sayısı açısından, gerekse hükmedilecek ücretin oranı açısından başta usul ekonomisi olmak üzere, ... avukatın, hukuki yardımının karşılığı olan oran göz önüne alınarak makul bir şekilde yapılması gerekirken, seri davalarda ilk olarak 15'ten başlar şekilde ve tam ücretin %60'ı oranında
 avukatlık ücretine hükmedileceği şeklindeki düzenleme, hukuka ve hak arama özgürlüğüne aykırı olduğundan bu maddeye ilişkin yürütmenin durdurulması isteminin kabulüne" karar verilmiştir.
@@ -119,6 +133,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 1\. 06/06/1978 günlü, 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'a, 08/05/2020 günlü, 2506 sayılı Cumhurbaşkanı Kararı ile yürürlüğe konulan ve 09/05/2020 günlü, 31122 sayılı Resmi Gazete'de yayımlanan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslarda Değişiklik Yapılmasına Dair Esaslar'ın 2. maddesi ile eklenen Geçici 19. maddede yer alan, "Tarım ve Orman Bakanlığınca 2020 yılı içerisinde bu Esaslar kapsamında, Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) Başkanlığı tarafından doğrudan yapılacak merkezi yerleştirme sonuçlarına göre istihdam edilecek sözleşmeli personel alımlarında, hali hazırda kamu kurum ve kuruluşlarında görev yapmakta olanların ataması yapılmaz." hükmünün iptali istemi yönünden DAVANIN REDDİNE OYBİRLİĞİYLE …
 
 ## Danıştay 10. D. 2021/3588 E., 2022/227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780382600)
 
 24/11/2020 tarih ve 31314 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren ve Mahkeme kararı tarihi itibarıyla uyuşmazlığa uygulanan Avukatlık Asgari Ücret Tarifesi'nin 2. maddesinde, Tarifede yazılı avukatlık ücretinin, kesin hüküm elde edilinceye kadar olan dava, iş ve işlemlerin karşılığı olduğu; 21. maddesinde ise, avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan Tarifenin esas alınacağı kuralı getirilmiştir.
 
@@ -158,6 +174,8 @@ Temyiz olunan, Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemel
 
 ## Yargıtay 3. HD 2025/4394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176003400)
+
 Davacı vekili; avukat olan müvekkilinin, davalıya 21.12.2010 tarihli vekaletname ile aylık olarak şirket danışmanlığı yaptığını, davalı tarafından 20.09.2016 tarihli azilname ile haksız olarak vekaletten azledildiğini, davalı şirketle şifahi olarak akdedilen sözleşmeye göre müvekkilinin, asgari ücret üzerinden ücret alacağı, bunun yanında takip edeceği davalardan AAÜT uyarınca hak kazandığı vekalet ücretlerini ve dava bedellerinin %10'ununu kesin hüküm sonunda alacağının kararlaştırıldığını, müvekkilinin hakettiği vekalet ücretlerinin ödenmediğini belirterek, şimdilik 20.000,00 TL'nin davalıdan tahsilini istemiştir.
 
 …
@@ -175,6 +193,8 @@ Anılan Kanun'un 174. maddesinin ikinci fıkrası ise "Avukatın azli halinde ü
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/10433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100541900)
 
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram ikramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 

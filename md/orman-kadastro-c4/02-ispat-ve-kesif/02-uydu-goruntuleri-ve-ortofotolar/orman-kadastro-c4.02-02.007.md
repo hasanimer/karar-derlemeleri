@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2023/5921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992282600)
+
 İlk Derece Mahkemesince, bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davaların reddine karar verilmiştir.
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 
 ## Yargıtay 8. HD 2023/5890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985762800)
+
 Hal böyle olunca Bölge Adliye Mahkemesince tespit tarihinden 15-20-25 yıl öncesine ait farklı dönemlerde çekilmiş en az üç adet stereoskopik hava fotoğrafı tarihleri açıkça yazılmak suretiyle Harita Genel Müdürlüğünden getirtilerek dosya arasına konulmalı, aynı tarihler arasında düzenlenen fotoplan, fotometrik ve fotogrametrik paftalar, uydu fotoğrafları ile memleket haritaları temin edilmeli, bundan sonra mahallinde, yaşlı, tarafsız, yöreyi iyi bilen ve davada yararı bulunmayan şahıslar arasından seçilecek yerel bilirkişilerle, taraf tanıkları, 3 kişilik ziraat mühendisi bilirkişi kurulu, jeodezi ve fotogrametri mühendisi, orman mühendisi ve fen bilirkişinin katılımıyla yeniden keşif icra edilmeli, bu keşif sırasında dinlenecek yerel bilirkişi ve taraf tanıklarından, taşınmazın geçmişteki niteliğinin ne olduğu, evveliyatı itibariyle imar-ihya gerektiren yerlerden olup olmadığı, böyle yerlerden ise imar-ihyasının hangi tarihte tamamlandığı, kime ait olduğu, kimden nasıl intikal ettiği, hangi tarihten beri ne suretle tasarruf edildiği ve tamamı üzerinde zilyetliğin bulunup bulunmadığı hususları etraflıca sorulup maddi olaylara dayalı olarak açıklattırılmalı, yerel bilirkişi ve tanık
 beyanları arasında çelişki oluştuğu takdirde yöntemine uygun şekilde çelişkinin giderilmesine çalışılmalı; ziraat mühendisi ve orman mühendisi bilirkişiden, çekişmeli taşınmazın tarımsal niteliğini ve üzerindeki ağaçların adetlerini, yaşlarını, cinslerini ve konumlarını, toprak muhafaza karakteri gösterip göstermediğini, üzerinde sürdürülen zilyetliğin şeklini ve süresini, taşınmazın imar-ihya gerektiren yerlerden olması halinde imar-ihyaya konu olmaya başladığı ve imar-ihyanın tamamlandığı tarihi bildirir, dosyada mevcut önceki raporların da irdelenerek çelişkilerin giderildiği, komşu parsellerle karşılaştırmalı değerlendirmeyi içerir, somut verilere ve bilimsel esaslara dayanan, ayrıntılı ve gerekçeli rapor düzenlettirilmeli; jeodezi ve fotogrametri mühendisi bilirkişi kurulundan, gerek dosyada mevcut olan gerekse de yukarıda değinilen tarihlere ait hava ve uydu fotoğrafları üzerinde stereoskopik inceleme yaptırılmak suretiyle, dava konusu taşınmazın sınırlarını ve niteliğini, imar-ihyası tamamlanmış ise tamamlandığı tarihi ve üzerinde sürdürülen zilyetliğin başlangıcını, şeklini ve süresini belirtir şekilde, rapor düzenlemeleri ve istenilmeli; fen bilirkişisinden ise, keşfi
 izlemeye ve denetlemeye elverişli harita ve rapor alınmalı ve bundan sonra toplanmış ve toplanacak tüm deliller,birlikte değerlendirilerek eğer taşınmazlar imar planı kapsamında kalmış ise imar planının kapsamında kaldığı tarihe, eğer imar planı kapsamında değil ise tespit tarihine kadar 20 yıllık zilyetlikten kazanım süresinin davacı lehine oluşup oluşmadığı değerlendirilerek sonucuna göre bir karar verilmelidir.
@@ -49,6 +53,8 @@ izlemeye ve denetlemeye elverişli harita ve rapor alınmalı ve bundan sonra to
 Yukarıda (V.C.3.2) no.lu bentte açıklanan nedenlerle, asıl dosya davacısı-birleşen dosya davalısı ... vekilinin temyiz itirazları yerinde görüldüğünden temyiz olunan Bölge Adliye Mahkemesi kararının 1177 ada 293 ve 310 nolu parseller yönünden BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/5833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973720600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -67,6 +73,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının (temyiz edilmeyen 119 ada 20 ve 
 
 ## Yargıtay 8. HD 2023/5779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979669700)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabul kısmen reddine karar verilmiştir.
 
 …
@@ -82,6 +90,8 @@ Diğer yandan Mahkemece davaya konu beş adet taşınmaz yönünden davacı yara
 Davalı ... vekili ve davalı ... İdaresi vekilinin 1202, 1205, 1206, 1207 ve 1208 parsel ... taşınmazlar yönünden temyiz itirazlarının (V.C.3.2.) bentte açıklanan nedenlerle kabulü ile İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3.maddesi yollaması ile 1086 ... Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/5313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011006700)
 
 İlk Derece Mahkemesince, bozma ilamına uyularak yeniden yapılan yargılama sonunda, tüm davacıların davalarının reddine karar verilmiştir.
 
@@ -100,6 +110,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının, 6100 ... Kanunun Geçici 3 ünc
 
 ## Yargıtay 8. HD 2023/4983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985842300)
+
 Davacı vekili, dava dilekçesinde sınırlarını bildirdiği ... Kasabası, Merkez Mahallesi, ...Mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Türk Medenî Kanunu'nun 713. maddesi hükmüne göre müvekkili adına tescilini istemiştir.
 
 …
@@ -111,6 +123,8 @@ Davacı vekili, dava dilekçesinde sınırlarını bildirdiği ... Kasabası, Me
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulüyle, Yerel Mahkeme hükmünün 6100 ... HMK'nin Geçici 3. maddesi yollamasıyla uygulanacak olan 1086 ... HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/4937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010313500)
 
 İlk Derece Mahkemesince son bozmaya uyularak yeniden yapılan yargılama sonunda davanın kısmen kabul kısmen reddine karar verilmiştir.
 
@@ -128,6 +142,8 @@ Yukarıda V.C.3.b. numaralı bentte açıklanan nedenlerle; dava konusu 134 ada 
 
 ## Yargıtay 8. HD 2023/3917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982239500)
+
 İlk Derece Mahkemesi kararının davalı ... İdaresi vekili ve davalı Hazine vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurularının kısmen kabulü ile, 6100 ...
 
 …
@@ -143,6 +159,8 @@ Kanun uyarınca yapılan düzeltme işlemine ilişkin işe başlama, çalışma,
 Temyiz olunan Bölge Adliye Mahkemesi kararının 29.05.2019 havale tarihli ve karar eki sayılan bilirkişi kurulu ek raporu ve ekli kroki de a harfi ile gösterilen toplam yüzölçümü 15.923,99 m² olan taşınmaz kısmı yönünden BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/3753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981900800)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -164,6 +182,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 
 ## Yargıtay 8. HD 2023/3751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981871900)
+
 İlk Derece Mahkemesi kararının, birleşen davanın davacısı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -177,6 +197,8 @@ Kanun'un 31 inci maddesi uyarınca hakimin davayı aydınlatma görevi kapsamın
 
 ## Yargıtay 8. HD 2023/3424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981333500)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -188,6 +210,8 @@ Kanun'un 31 inci maddesi uyarınca hakimin davayı aydınlatma görevi kapsamın
 Asli müdahil Orman İdaresi vekilinin temyiz itirazlarının kabulü ile temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 ... Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/3208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918762800)
 
 Davacı ... vekili dava dilekçesinde; taşınmazın vekil edenine kayınpederi tarafından hediye edildiği ve davacının fiili kullanımında olduğu iddiasıyla dava açmıştır.
 
@@ -201,6 +225,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/3180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918760900)
+
 İlk Derece Mahkemesi kararının davacı ... vekili, davacı ... vekili, asli müdahil - davalı ... vekili, davacılar ... ve diğerleri vekili, davacı ... vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, davacı ... vekili Av. ..., davacı ... vekili Av. ..., davacılar ... ve diğerleri vekili Av. ..., davacı ... vekili Av. ...'ın istinaf başvurularının 6100 sayılı Hukuk Muhakemeleri Kanun'un (6100 sayılı Kanun) 353/(1)-b.1 maddesi uyarınca esastan reddine, müdahil davacı - davalı Hazinenin istinaf başvurusunun kabulü ile Antalya Kadastro Mahkemesinin 16.06.2020 tarih 2018/373 Esas 2020/60 Karar sayılı kararının 6100 sayılı Kanun'un 353/(1)-b.2 maddesi uyarınca kaldırılmasına ve yeniden hüküm tesisine şeklinde karar verilmiştir.
 
 …
@@ -213,6 +239,8 @@ konusu .... ili ... ilçesi ... Mahallesi 14151 ada 5, 6, 7, 8, 10, 11, 12, 30, 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 1. HD 2023/3168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917960900)
 
 Davacı dava dilekçesinde; ... Köyünde bulunan 18.000 m² miktarlı tarlayı 1970 yılında ... ... ve ... ... isimli şahıslardan köy senedi ile satın aldığını ve o zamandan beri kullandığını, taşınmazın kadastro çalışmaları sırasında 12.500 m²'lik kısmının tarla vasfı ile 123 ada 58 parsel numarası ile adına tespit ve tescil gördüğünü, zilyedi olmasına rağmen 5.500 m²'lik yerin dere yatağı olduğundan bahisle tespit harici olarak bırakıldığını, oysa bu taşınmazın tamamını satın aldığı tarihten beri kullandığın ileri sürerek adına kayıtlı 123 ada 58 parselin parçası olan 5.500m²lik bu yerin adına tesciline karar verilmesini talep etmiştir.
 

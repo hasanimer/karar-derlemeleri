@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894114400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; İstanbul 2.
 
 …
@@ -45,6 +47,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı ... vekilinin istinaf başvurus
 
 ## İstanbul BAM 12. HD 2023/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891902700)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili istemiyle başlatılan takibe yönelik itirazın iptali istemine ilişkindir.
 
 …
@@ -64,6 +68,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2023/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886006200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Dosyanın incelenmesinde İstanbul ...
 
 …
@@ -80,6 +86,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 43. HD 2023/248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876031300)
+
 …
 
 : Dava, icra takibine konu edilen alacak nedeniyle borçlu olunmadığının tespiti(menfi tespit) davasıdır. İstinafa gelen uyuşmazlık temelde, dava konusu kefaletin geçerli olup olmadığı ve davacı lehine kötüniyet tazminatına hükmedilmesinin gerekip gerekmediği, davalı lehine hükmedilecek vekalet ücretinin miktarı noktasındadır. Davalı takip alacaklısı tarafından, davacı takip borçlusu ve diğer sorumlular hakkında, İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında, "bireysel kredi borçlanma ve rehin sözleşmesi, ihtarname" sebebine dayalı olarak 13.164,20 TL asıl alacak, 424.691,33 TL işlemiş faiz ve 21.234,00 TL BSMV'nin tahsili istemiyle 31/05/2017 tarihli takip talebi ile ilamsız icra takibi başlatılmıştır. Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 72. maddesi uyarınca kredi sözleşmesindeki kefaletin geçersiz olduğu iddiasıyla davalıya borçlu olmadığının tespitine karar verilmesi istemiyle eldeki dava açılmıştır. Dava tüketici mahkemesine İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında borçlu olunmadığının tespiti istemli olarak açılmış, ancak mahkemenin sıfatı nedeniyle dava harçları ödenmemiştir.
@@ -90,6 +98,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı ve davalı vekillerinin istinaf başvurusunun ayrı ayrı KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860390500)
 
 Yargıtay’ın güncel içtihatlarının da bu yönde olduğunu, “takip dayanağı bononun düzenlenme tarihi itibari ile yürürlükte olup olayda uygulanması gereken 6102 sayılı Türk Ticaret Kanunu'nun 776/1-g maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için “… senedi düzenleyenin imzasını” ihtiva etmesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak öngörülmemiştir. TTK'nun 778. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 677. maddesi gereğince, şirketin münferit temsilcisinin şirket kaşesi dışında senet üzerine atmış olduğu imzanın kendisini sorumluluktan kurtaracağı düşünülemez. Yine, TTK'nun 778. maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 701. ve 702/1. maddeleri gereğince, keşideci şirket kaşesi üzerindeki imza dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. Aval için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekmez. Aval veren kimse, kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumlu olur.
 Özetle şirket temsilcisinin şahsen sorumlu olabilmesi için şirket kaşesi dışında ayrı bir imzasının bulunması yeterlidir. Her iki imzanın da kaşe üzerinde bulunması halinde ise yetkili temsilcinin sorumluluğundan bahsedilemez. Bir diğer ifade ile senetteki her iki imza da şirket kaşesi üzerine atılmışsa, burada artık aval olgusundan söz edilemez (Hukuk Genel Kurulu’nun 05.10.2011tarih, 2011/12-480 E. - 2011/598 K. sayılı kararı). Takibe konu 22.5.2017 tanzim, 23.5.2018 vade tarihli ve 2.000.000,00 TL bedelli bonoda düzenleyenin … A.Ş. olduğu ve ön yüzdeki düzenleyene ait iki imzanın da şirket kaşesi üzerinde olduğu, açıkta imzanın bulunmadığı görüldüğünden, imzanın şirket adına atıldığının kabulü gerekir. Dairemizin yerleşik içtihatları da bu yöndedir (21.01.2019 tarih ve 2018/9989 E. - 2019/579 K., 04.12.2017 tarih ve 2016/24481 E.- 2017/15073 K. Gibi).
@@ -103,6 +113,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz eden ... San
 
 ## Kayseri BAM 6. HD 2022/2311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828430200)
+
 İİK’nun 287. maddesine göre geçici mühlet kararıyla birlikte konkordatonun başarıya ulaşmasının mümkün olup olmadığının yakından incelenmesi ve İİK’nun 290. maddesinde sayılan görevleri ifa etmek üzere geçici konkordato komiseri görevlendirilmesine; komiser ücretinin şirket bünyesinden ödenmesine karar verilmesini; müvekkili şirket hakkında tensiben İİK’nun 297. maddenin ikinci fıkrasındaki hâller de dahil olmak üzere, müvekkili borçlu şirketin malvarlığının muhafazası için gerekli gördüğü bütün tedbirlerin alınmasını; bu kapsamda olmak üzere İİK’nun 294. müvekkili borçlu şirket aleyhine İİK'nun 206. maddesinin birinci sırasında yazılı alacaklar hariç olmak üzere 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'a göre yapılan takipler de dahil olmak üzere takip işlemleri yapılmasının yasaklanmasına ve evvelce başlamış takiplerin durdurulmasına, ihtiyatî tedbir ve ihtiyatî haciz kararlarının uygulanmasının yasaklanmasına, bir takip muamelesi ile kesilebilen zamanaşımı ve hak düşüren müddetlerin işlemesinin durdurulmasına tensiben karar verilmesini;
 İİK’nun 297. maddesine göre, müvekkili şirketin mühlet içinde komiserin nezareti altında işlerine devam edebileceğine; buna karşılık mahkemenin izni dışında mühlet kararından itibaren rehin tesis edemeyeceğine, kefil olamayacağına, taşınmaz ve işletmenin devamlı tesisatını kısmen dahi olsa devredemeyeceğine, takyit edemeyeceğine ve ivazsız tasarruflarda bulunamayacağına; aksine yapılan işlemlerin hükümsüz olduğuna karar verilmesine; geçici mühlet içerisinde İİK’nun 298. maddesine göre, konkordato komiserinin müvekkili şirketin mallarının defterinin tutulmasına ve mallarının kıymet takdirlerinin yaptırmasına karar verilmesine; müvekkilinin başka yerdeki malları bakımından değer tespit işlemlerinin o yer icra dairesi marifetiyle yaptırılabileceğine karar verilmesini;
 
@@ -111,6 +123,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz eden ... San
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 20/06/2022 tarih ve 2022/310 E - 2022/503 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla müdahil/alacaklı ... A.Ş. vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822799900)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -125,6 +139,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 16. HD 2022/1444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801658900)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 12.Asliye Ticaret Mahkemesi'nin 18.11.2019 tarih ve 2016/643 Esas - 2019/1077 Karar sayılı kararıyla; "... Davacının sözleşmenin asıl tarafı ...Ltd.Şti.
 
 …
@@ -136,6 +152,8 @@ Alacağının varlığına maddi hukuk kuralları çerçevesinde inanarak icra t
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 12.Asliye Ticaret Mahkemesi'nin 18/11/2019 tarih, 2016/643 E. - 2019/1077 K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/1423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833287400)
 
 Davalılar cevap dilekçesinde özetle; müvekkillerinin öngöremediği durumlar nedeniyle bir kısım ödemelerin aksadığını, ancak icra dosyasmda talep edilen kadar borçlarının bulunmadığını, çok az bir borcunun kaldığını, ödemeye ilişkin dekontların davacı bankadan talep edilmesi durumunda bu kadar borçlarının olmadığının ortaya çıkacağını belirterek davanın reddine karar verilmesi talep edilmiştir.
 

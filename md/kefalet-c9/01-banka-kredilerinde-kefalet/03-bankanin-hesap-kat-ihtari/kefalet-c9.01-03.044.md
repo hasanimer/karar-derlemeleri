@@ -55,6 +55,8 @@ Diğer taraftan ihtiyati haciz isteyen banka tarafından sunulan genel kredi sö
 
 ## İstanbul BAM 14. HD 2021/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653309300)
+
 Bankası Suluova Şubesi ile dava dışı ... arasında düzenlenen 13.09.2011 tarihli genel kredi sözleşmesine davacının 20.000 TL limitle kefil olduğu, bu kredi sözleşmesine dayalı olarak dava dışı borçluya kredi açılıp kullandırıldığı ve bu kredi cari hesabının 03.08.2012 tarihinde tamamen kapatıldığı tespit edilmiştir. Bu kredi kapandıktan sonra asıl borçlu ...'in yeni kredi kullanmak üzere banka ile görüştüğü, tamamen ayrı ve yeni bir kredi kullandığı, son kullanılan kredi ile ilgili ayrı bir genel kredi sözleşmesi imzalandığı ve bu son sözleşmede davacının herhangi bir kefaletinin bulunmadığı belirlenmiştir. Buna rağmen davalı banka şubesinin sistem üzerinde takip aşamasına geçerken hesap kat ihtarında davacının da kefilmiş gibi gösterilerek ihtar gönderdiği tespit edilmiştir. Bilirkişi ek raporunda tekrar vurgulandığı üzere davalı banka hukuk müşavirliği tarafından Suluova Şubesi yetkililerine gönderilen e-posta yazısında, kredi borçlusunun kullandığı son kredi nedeniyle davacının kefalet borcunun bulunmadığının, kendisi hakkında takip yapılmaması gerektiğinin bildirildiği tespitleri yapılmıştır.
 İlk derece mahkemesince talimat yoluyla alınan kök ve ek raporlardaki tespitler doğrultusunda davacının menfi tespit talebi kabul edilmiştir. Dosya kapsamındaki delillere, talimat yoluyla alınan bilirkişi kök ve ek raporlarındaki tespitlere ve bankanın kendi kayıtları ile iç yazışma içeriklerine göre; davacının 20.000 TL limitle kefili olduğu kredinin tamamen ödenmek suretiyle kapatıldığı, asıl kredi borçlusunun daha sonra yeni bir kredi sözleşmesi imzalamak suretiyle kullandığı kredileri ödememesi üzerine düzenlenen hesap kat ihtarının, asıl borçlu ile birlikte, bu kredi sözleşmesinde kefaleti bulunmadığı halde davacıya da tebliğ edildiği anlaşılmaktadır. Davacının kefili olduğu kredi sözleşmesi kapsamında kullandırılan kredi tamamen kapatılmış olup, ihtara konu kredi borcu bütünüyle ayrı bir kredi sözleşmesine ilişkin olduğundan, davacının ihtara konu borçtan sorumlu olmadığı yönündeki ilk derece mahkemesi gerekçeleri isabetlidir.
 
@@ -85,6 +87,8 @@ Bankacılık alanında uzman bilirkişiden Dairemizce alınan ikinci ek rapor de
 
 ## İstanbul BAM 16. HD 2021/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640781200)
+
 …
 
 :Asıl ve birleşen dava, bankacılık işleminden kaynaklanan itirazın iptali davasıdır. Davacı taraf, hem asıl davaya hem birleşen davaya konu icra takiplerinde "kredi üyelik sözleşmesi, ihtarname ve hesap özeti" şeklinde dayanak göstermiştir. Yargılama sırasında birden çok bilirkişi raporu alınmış olup mahkemece en son alınan rapor hükme esas alınarak yazılı şekilde hüküm kurulduğu görülmüştür. İtirazın iptali davaları takibe sıkı sıkıya bağlı davalardır. İtirazın iptali davalarının görülmesi için gereken koşullardan bir tanesi de takip tarihi itibariyle alacağın muaccel olmasıdır. Yine itirazın iptali davalarında haklılık durumu takip tarihi itibariyle değerlendirilmelidir. Her ne kadar davacı banka tarafından hesabın kat edilmesiyle birlikte alacak muaccel hale gelmekte ise de, davacı banka tarafından davalı tarafa gönderilen hesap kat ihtarnamesinde borcun ödenmesi için 3 günlük atıfet tanındığı görülmüştür. Bu durumda atıfet süresi boyunca muacceliyet ertelenmiş sayılır. Somut olayda davacı tarafça davalı ve dava dışı ... gönderilen Beyoğlu ....
@@ -93,6 +97,8 @@ Noterliği'nin 21/02/2014 tarihli ve ... yevmiye numaralı ihtarnamesinin asıl 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davanın davalı vekilinin istinaf talebinin KABULÜNE, 2-Kocaeli 1.Asliye Ticaret Mahkemesi'nin 05/10/2017 gün, 2014/1346 Esas, 2017/648 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2021/303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650236600)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, TBK 586. maddesi uyarınca, alacağın teslime bağlı olmayan taşınır rehni veya alacak rehni ile teminat altına alınması halinde rehin takibi yapılmadan evvel kefile başvurulamayacağı gibi benimsenen 19/02/2018 tarihli bilirkişi raporunda, dava tarihi itibarıyla davacının bankaya borcunun olmadığı zira rehin takip dosyasında yapılan tahsilatlarla borcun kapatıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -108,6 +114,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜNE; ilk derece mahkemesinin karar
 
 ## İstanbul BAM 14. HD 2021/101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632958800)
+
 HD, T:25/10/2017 2016/13404 E, 2017/7265 K sayılı ilamı) 05.07.2012 tarihli ve 10.04.2013 tarihli kredi sözleşmeleri açısından açısından sözleşmelerde yer alan kefalet düzenlemesinin geçersizliğine ilişkin istinaf başvurularının irdelenmesinde; 6098 sayılı TBK'da kefalete ilişkin yeni düzenlemeler getirilmiş olup, bu kapsamda eşlerden biri, mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilecektir. Bu düzenlemenin uygulamada yarattığı sorunlar nedeniyle TBK'nın 584. maddesine 28.3.2013 tarihli 6455 sayılı Kanun ile 3. fıkra eklenmiştir.
 Buna göre, ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından, işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkarlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmayacaktır (Yargıtay 11. HD, 17/02/2016 tarih, 2016/970 E. 2016/1578 K sayılı ilamı).
 
@@ -120,6 +128,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madd
 
 ## İstanbul BAM 14. HD 2021/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632962000)
+
 Bununla birlikte 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı TTK'nın 8/1.maddesinde, ticari işlerde faiz oranının serbestçe belirleneceği hükme bağlanmış, aynı maddenin 3. fıkrasında ise tüketicinin korunmasına ilişkin hükümler saklı tutulmuş, başkaca bir istisna getirilmemiştir. TTK'nın 9. maddesinde ticari işlerde kanuni anapara ile temerrüt faizi hakkında ilgili mevzuat hükümlerinin uygulanacağı hükme bağlanmış olup bu hali ile TBK'nın 88 ve 120. maddeleri hükümlerinin ticari işlerde uygulanmayacağının kabulü gerektiğinden, sözleşmede belirtilen oranda akdi ve temerrüt faizi talep edilebilecek olmakla; her bir borçlu yönünden ayrı ayrı temerrüt tarihine kadar akdi faiz, bu tarihten sonra genel kredi sözleşmesine göre kararlaştırılan temerrüt faizi uygulanmak üzere faiz borcunun kefiller yönünden farklılaştırılarak hesaplanmış olması esastır. Dosyanın incelenmesinde kat ihtarının tebliğ tarihi hem asıl borçlu hem de kefil açısından 06.10.2015 tarihi olmakla, kat ihtarında, tebliğden itibaren 24 saat verildiğinden 08.10.2015 tarihi her iki borçlu açısından da temerrüt tarihi olarak kabul edilmelidir.
 
 Dolayısıyla bu tarih itibariyle sözleşmede yer alan temerrüt faizi oranı işletilmek suretiyle faiz hesabı yapılması gerekmekte olup ilk derece mahkemesince kök raporda her iki borçlu açısından takip tarihi esas alınarak takip tarihine kadar akdi faiz, takip tarihinden sonra sözleşmede belirlenen temerrüt faizi işletilmek suretiyle hesaplama yapılmış olsa da 28.05.2015 tarihli ek raporda, kat tarihinden temerrüt tarihi olan 08.10.2015 tarihine kadar % 24,24 akdi faiz oranı işletilmek suretiyle hesaplama yapılmış, temerrüt tarihinden sonra davalı asıl borçlu tarafından yapılan ödemeyi davacının asıl borçtan mahsup etmiş olduğu gözetilerek temerrüt tarihinden takip tarihine kadar olan süreç için kredi sözleşmesinin 11. maddesi gereği akdi faiz oranının % 50 fazlası üzerinden % 36, 36 oranında temerrüt faizi talep edilebileceği nazara alınarak hesaplama yapılmak suretiyle sonuca ulaşılmasında herhangi bir hukuka aykırılık görülmediğinden, davalılar vekilinin bu yöndeki istinaf başvurusunun reddi gerekmektedir.Kefalet sözleşmesinin şekli şartları zaman itibarı ile uygulanması gereken TBK'nın 583. maddesinde düzenlenmiştir.
@@ -131,6 +141,8 @@ HÜKÜM Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1.maddes
 
 ## İstanbul BAM 13. HD 2021/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630495000)
+
 De kefalet imzası bulunmadığından borçlardan davacının sorumlu olmadığı belirtildiği halde dosya içerisinde davacının kefil olarak imzasının bulunduğu 04/04/2008 Tarihli Bussines Card Sözleşmesi dışında başkaca kredi kartı sözleşmesinin olmadığı, ayrıca kat ihtarında belirtilen 191807 nolu kredinin ve 1214-336763 nolu kredinin hangi kredi sözleşmesine istinaden hangi tarihte çekildiği, buna göre davacının sorumluluğunun tam olarak tesbit edilmediği ve bilirkişi raporunun denetime elverişli ve hüküm kurmaya yeterli olmadığı anlaşılmıştır.HMK'nın 31. maddesinde hakimin davayı aydınlatma görevi düzenlenmiştir. Maddeye göre hakim uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda maddi ve hukuki açıdan belirsiz yahut çelişkili gördüğü hususlarda taraflara açıklama yaptırabileceği gibi soru sorabilecek ve delil gösterilmesini isteyebilecektir. 6100 sayılı HMK' nın 31.maddesi kapsamında hakimin davayı aydınlatma yükümlülüğü dahilinde, mahkemece davalı banka ile dava dışı ...
 Şti. arasında imzalanan tüm Genel Kredi Sözleşmeleri, şirket kredi kartı sözleşmesinin tam nüshaları, kat ihtarında belirtilen 191807 nolu kredinin ve 1214-336763 nolu kredinin hangi kredi sözleşmesine istinaden hangi tarihte çekildiğine dair kayıt ve belgeler ve hesap özetleri getirtilerek ve mahkemece dosyanın bankacı bilirkişiye tevdi edilerek ve bilirkişiye davalı davalı banka kayıtları da inceletilmek suretiyle denetime elverişli yeni bir rapor alınmak suretiyle istirdadı gereken alacağının olup olmadığı duraksamaya yol açmayacak şekilde belirlenmesi gerekirken, eksik inceleme ile karar verilmesi yerinde görülmemiştir. 28/07/2020 tarih 31199 sayılı Resmi Gazete'de yayınlanan 7251 Sayılı Kanun ile değişik HMK.nın 3531-a-6 mad. uyarınca; Mahkemece, uyuşmazlığın çözümünde etkili olabilecek ölçüde önemli delillerin toplanmamış veya değerlendirilmemiş olması ya da talebin önemli bir kısmı hakkında karar verilmemesi halini de bu madde kapsamında değerlendirmek gerekecektir.
 
@@ -139,6 +151,8 @@ De kefalet imzası bulunmadığından borçlardan davacının sorumlu olmadığ�
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 23/10/2018 tarih ve 2016/1279 Esas - 2018/1007 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/64 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625234200)
 
 İflas sayılı dosyasında iflas masasına alacaklarının kaydı için 21.02.2014 tarihinde müracaat edildiğini, icra dosyasında yapılan kapak hesabında 20.02.2014 tarihi itibariyle müflis şirketin müvekkili bankaya toplam 5.153.489,67 TL borçlu olduğunun görüldüğünü, bu miktar alacakları yönünden iflas masasına alacak kaydı yapıldığını, Müflis şirketin imzaladığı genel kredi sözleşmesi hükümlerine göre; kredi kaynaklı tüm uyuşmazlık ve davaların çözümünde banka defter ve kayıtları esas alınmak zorunda olduğunu, kredi sözleşmesinde tarafların delil sözleşmesi akdettiklerini, bu nedenle münhasıran banka kayıtları dikkate alınarak dava tarihi itibariyle müflis şirketin borçluluk durumunun araştırılması sözleşmesel ve yasal zorunluluk olduğunu,Davacı iflas idaresinin, müflis şirketin borçlarını ödediği yönündeki iddialarının gerçek dışı olduğunu, davacının yanıltıcı olarak icra takip tarihinden öncesine ait 2006, 2007 yıllarına ilişkin ekstreler ibraz ettiğini, ancak ortada icra takibine konu ve kesinleşen borç olduğunu, müflis şirketin icra takip tarihi olan 04.11.2010 tarihinden bugüne kadar ipotek alacağına mahsuben icra dosyasına herhangi bir ödeme yapmadığını, belirterek davanın reddine
 karar verilemesini talep etmiştir.İlk Derece Mahkemesince;Dosyada mevcut 13.04.2017 havale tarihli bilirkişi raporu hükme esas alınarak; her ne kadar ipotek tesis edilirken, kullandırılan kredi borcu ödenmişse de;
@@ -152,12 +166,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 13. HD 2020/1438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616195000)
+
 Bu taktirde borcun belirlenmesi ve borçlulara sağlanan her türlü imkan, geçmişe dönük olarak ortadan kalkacak ve Banka, Borçlular'la imzalanan kredi sözleşmelerinin hükümleri doğrultusunda ve/veya işbu protokol şartlarında hesaplanacak alacağı için dilediği hukuki işlemi başlatmakta serbest olacaktır,'' hükmü düzenlenmiştir.Somut davada, 22/12/2015 tarihli protokoldeki borcunda ödenmediğinden davacı banka tarafından Ankara ... Noterliğinden çekilen 16/06/2016 tarih ve ... yevmiye nolu kat ihtarı ile de GKS.den kaynaklı borcun ödenmesi talep edilip hesabın kat edildiği ve borcun ödenmemesi üzerine GKS. Den kaynaklı borcun tahsili talebiyle davaya konu icra takibinin yapıldığı ve takip talebinde borcun sebebinin kredi üyelik sözleşmesi olduğunun belirtildiği anlaşılmakla, protokol öncesi GKS. hükümlerine göre borcun belirlenip neticesine göre karar vermek gerekmektedir.
 Borcun dayanağı GKS. de yukarıdaki açıklamalar doğrultusunda geçerli bir kefalet sözleşmesi olmadığından her iki davalınında kefil olarak sorumluluğunun bulunmadığı anlaşılmış olup mahkemece her iki davalı hakkında da davanın reddine karar verilmesi gerekirken protokole göre davalılardan ... yönünden davanın kısmen kabulüne karar verilmesi yerinde görülmemiştir.Davalılar vekilinin ret edilen miktar ve dava yönünden kötüniyet tazminatına hükmedilmediğine yönelik istinaf sebebi incelendiğinde,Dosya kapsamı itibariyle davacı tarafından icra takibinin kötüniyetli yapıldığı ispatlanamadığından ve şartları oluşmadığından mahkemece kötüniyet tazminat talebinin reddine karar verilmesi yerinde görülmüştür.Sonuç itibariyle, davalılar vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararının HMK 353/1-b2 maddesi uyarınca kaldırılarak Dairemizce yeniden hüküm kurulmak suretiyle; davanın reddine, davacı tarafından icra takibinin kötüniyetli yapıldığı ispatlanamadığından ve şartları oluşmadığından davalıların kötüniyet tazminat talebinin reddine, kabule göre davacı vekilinin istinaf talebinin reddine karar vermek gerekmiş aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davacının istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/1189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612128600)
 
 Davalı ... davaya cevap vermemiştir.
 

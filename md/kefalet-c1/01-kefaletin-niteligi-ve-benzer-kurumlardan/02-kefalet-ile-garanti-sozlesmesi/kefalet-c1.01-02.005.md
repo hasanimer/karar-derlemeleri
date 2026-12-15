@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785401200)
+
 Mahkemece, kefalet ve garanti sözleşmelerinin temel amaçlarının esas itibariyle asıl borç ilişkisinin tarafı olmayan üçüncü kişilerce, alacaklıya şahsi teminat verilmesi olduğu, davacının alacağına dayanak 03/06/2014 ve 20/05/2015 tarihli sözleşmelerin, kişisel teminat amacı ile verilmediği, söz konusu belgelerde davacı avukatın üçüncü kişi iflas masası yararına vekillik görevini eda etmesinin ve vekalet ücretinin ise davalılar tarafından ödenmesinin kararlaştırıldığı, bu nedenle alacağa dayanak belgelerin üçüncü kişi yararına sözleşme niteliğinde olduğu, davacı avukatın 14/01/2019 tarihli istifa dilekçesinin işleme konulmadığı ve davacının vekil olarak çalışmaya devam ettiği, ancak 04/02/2019 tarihli fevkalede alacaklılar toplantısı ile görev dağılımı yapılarak davacı avukatın 2014/678 Esas sayılı dosyasını takip etme imkanının ortadan kaldırıldığı, bu kararın azil niteliğinde olduğu, davacının haklı nedenle azledildiğinin ispatlanamaması nedeniyle Avukatlık Yasası'nın 174. maddesi uyarınca ücrete hak kazanacağı, davacının ücretinden mahsup edilecek ödemenin varlığının ispatlanamadığı, davalıların depo emri tebliğine rağmen borcu ödemediği gerekçesiyle davalıların iflasına karar
 verilmiştir.
 
@@ -40,6 +42,8 @@ TBK'nın 175/1 fıkrası; "Taraflardan biri, koşulun gerçekleşmesine dürüst
 
 ## İstanbul BAM 13. HD 2022/174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725045500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 17/01/2019 tarih ve 2015/1014 Esas - 2019/31 Karar sayılı kararında; "....Buna göre davalı şirketin kendi isteği ile teminat mektubunun süresinin uzatılmasını talep ettiği, davacı bankaca süre uzatım yazısının düzenlenmesinden ve davalı şirkete ve muhatap şirkete bildirilmesinden sonra ve muhatap ...
 
 …
@@ -56,6 +60,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## İstanbul BAM 14. HD 2021/1664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722300200) ⚠ Bedesten künyesindeki karar tarihi (23.12.2021) metindeki hüküm tarihiyle (16.09.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davalı yanın bir kısım ticari defterleri usulüne uygun tutulmuş olmasına rağmen bir kısmı tutulmamakla ticari defterler kendi içinde bütünlük arz edecek nitelikte olduğundan, uyuşmazlığa esas bazı yıllara ilişkin olarak ticari defterlerin usulüne uygun tutulmaması somut olaya ilişkin incelenen tüm davalı defterlerini sahibi aleyhine delil teşkil edecek niteliğe getirecektir. Bahsi geçen bu sebeple davalı vekilinin bu yöndeki istinaf başvurusunun reddi gerekir. Usulüne uygun tutulan ticari defterler ancak karşı taraf için delil teşkil eder; yani usulüne uygun tutulmayan defterler sahibi aleyhine delil oluştururken (lehine delil olarak kullanılamazken), usulüne uygun tutulan defterler, sahibi lehine delil olarak kullanılabilir. Sonuç olarak, az yukarıda bahsi geçen bilirkişi raporunda tespit edildiği üzere davacının davalıdan takip ve dava tarihi itibariyle 384.143,47 TL alacağı olduğu yönünde değerlendirmenin doğru olduğu kanaatine varılmıştır. Az yukarıda bahsi geçen protokolde kefilin sorumlu olduğu miktarın limitinin yazılı belirtilmemiş olduğu görülmektedir. O halde somut olayda geçerli bir kefalet sözleşmesinin varlığından bahsetmek mümkün olmayacaktır.
 TBK'nın 598. maddesi gereğince kefalette, kefilin sorumluluğu asıl borcun geçerli oluşuna ve devamına bağlı iken, bir tür üçüncü kişinin fiilini taahhüt niteliğini taşıyan garanti sözleşmesi, bağımsızlık ilkesi gereğince bu koşullara tabi tutulmamıştır. Bu farklı hüküm ve sonuçlardan anlaşılacağı üzere, garanti veren kişinin sorumluluğu, kefalet veren kimsenin sorumluluğundan çok daha ağır koşullara tabi tutulmuştur (Yargıtay 19 HD nin 2013/19331 esas 2014/15934 karar sayılı ilamı). Belirtilen ilkeler çerçevesinde somut protokol incelendiğinde; davalının kefil niteliği ile sözleşmeyi imzalamadığı, asıl amacın ortak ve yöneticileri oldukları şirketin üçüncü kişi yararın yaptığı sözleşme ile yüklendiği edimi garanti etmek olduğu, icra takibinde de sadece ipotek veren sıfatıyla taraf gösterildiği anlaşılmaktadır. Dosya kapsamında kısmi ödemenin bulunduğu anlaşılmakla, ödeme dava açıldıktan sonra cari hesaba yapılmıştır.
 
@@ -65,6 +71,8 @@ Yine, asıl ve birleşen davalara ilişkin hükümlerin ferilerini düzenleyen m
 HÜKÜM: Yukarıda açıklanan gerekçeyle; Davacı vekilinin ileri sürdüğü istinaf nedenleri yerinde görülmemekle birlikte HMK'nın 353/1.b.2. maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının, gerekçesi ve hükümdeki yazım hataları resen düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 35. HD 2021/1502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662477700)
 
 …
 
@@ -94,6 +102,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 12. HD 2020/900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596204000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 254.000-TL nakit alacak için %15 teminat karşılığı davalıların menkul ile gayrimenkul malları ile üçüncü şahıslardaki hak ve alacaklarının haczi caiz olan kısmının ihtiyaten haczine, 4.060-TL gayrinakdi alacaklara yönelik talep edilen ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -104,6 +114,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden ... vekilinin istinaf başvurusunun KABULÜNE, İstanbul 19. Asliye Ticaret Mahkemesi'nin 2019/966 D.İş-2019/966 Karar sayılı ve 16/03/2020 tarihli ek kararın 353(1)b-2 maddesi gereği KALDIRILMASINA; "İhtiyati hacze itirazın KABULÜNE …
 
 ## İstanbul BAM 14. HD 2020/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577363800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda; davacı ... Bankası A.Ş.'nin garanti veren, davalı ...
 
@@ -119,6 +131,8 @@ Bankanın taahhüdü lehtarın borcunun geçerliliğine ve varlığına bağlı 
 Yargıtay HGK'nun 04.07.2001 tarihli, 2001/19-534 E- 2001/ 583 K sayılı kararı). Teminat mektupları kesin teminat mektubu, geçici teminat mektubu, avans teminat mektubu gibi çeşitli türlere ayrılmaktadır. Ancak tüm bu teminat mektubu türleri için yukarıdaki hukuki niteleme geçerlidir. Avans teminat mektubunun amacı, iş sahibinin işin süresinde bitirilmesi için yükleniciye avans olarak verdiği miktarın geri alınmasını garanti altına almak üzere düzenlenir. Yani, avans teminat mektuplarının konusu, müteahhide veya imalatçıya verilecek avansları bir bankanın garanti etmesiyle ilgilidir (Prof. Dr. Seza Reisoğlu, Banka Teminat Mektupları ve Kontrgarantiler, Ankara 2003, s.144 vd.). Tedarikçi veya müteahhit tarafından yapılan hakediş bedelleri, daha önce alınan avansa mahsup edilerek avans karşılığının ifa edilmesi amaçlanır. Avans karşılığında müteahhidin hiç hakediş düzenlememesi, işi yapmaması gibi durumlarda, teminat mektubu nakde çevrilerek avans verenin alacağına kavuşması sağlanır.
 
 ## İstanbul BAM 17. HD 2019/1577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527835400)
 
 Davalılar vekili cevap dilekçesinde özetle:" Her bir müvekkil şirket hakkında iflas taleplerinin ayrı ayrı değerlendirilmesi gerektiğini, şirketlerin iki farklı tüzel kişiliğe haiz olduğunu, bu şirketlerin aynı borçlu lehine farklı garanti sözleşmeleriyle garanti vermeleri iflas davalarının birIikte açılmasına gerekçe yapılamayacağını, dava bakımından muhafaza tedbiri alınmasına gerek olmadığını, muhafaza tedbiri alınması gerektiği kanaatinde olunması halinde, teminat istenmesinin zaruri olduğunu, ayrıca "Ödemelerin tatil edilmesi sebebine dayalı olarak iflas talepli dava ikamesi için aranan ön koşul davacının alacaklı olması gerektiğini, bankanın müvekkil şirketlerden alacaklı olduğu iddiasının tek dayanağı garanti sözleşmeleri olduğuna göre öncelikle davacı bankanın bu sözleşmeler uyarınca müvekkil şirketlerden alacaklı bulunmasının hukuken mümkün olup olmadığı hususunun değerlendirilmesi gerektiğini, davacı bankanın müvekkil şirketlerden alacaklı olduğu iddiasını dayandırdığı garanti sözleşmesi, kefalet sözleşmesi mahiyetinde olduğu ve bu sözleşmelerin amacı kefalete yönelik olup müvekkil şirketlerin iradesi kefalet amacına yönelik olup sözleşmelerdeki taahhütleri kefalet
 olduğunu, geçerli bir kefalet sözleşmesi kurulmadığından davanın reddine, yargılama giderleri ve vekalet ücretinin davacı yana tahmiline karar verilmesini talep etmiştir.

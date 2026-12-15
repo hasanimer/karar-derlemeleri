@@ -42,6 +42,8 @@ mevkiinde bulunan Kooperatife ait satılacak arazi için asgari taban fiyatı te
 
 ## Danıştay 10. D. 2024/1553 E., 2024/2321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134580300)
+
 Davacı ... vekili Av. ... tarafından, müvekkilinin üyesi olduğu ... Sahil Köyü Konut Yapı Kooperatifine ilişkin denetim görevinin yerine getirilmediğinden bahisle oluştuğu ileri sürülen zararlara karşılık 10.000,00 TL manevi tazminatın başvuru tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle Çevre, Şehircilik ve İklim Değişikliği Bakanlığına karşı açılan davada, Ankara 25. İdare Mahkemesince verilen, uyuşmazlığın görüm ve çözümünde Antalya İdare Mahkemesinin yetkili olduğuna ilişkin 08/03/2023 tarih ve E:2023/320, K:2023/316 sayılı karar ile Antalya 5.
 
 …
@@ -50,11 +52,15 @@ Davacı ... vekili Av. ... tarafından, müvekkilinin üyesi olduğu ... Sahil K
 
 ## Danıştay 10. D. 2020/3768 E., 2024/1897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080017800)
+
 Bakanlıkça onaylı bitki koruma ürünlerinin toptan veya perakende olarak satılması ve depolanması ile bu ürünleri toptan veya perakende satacak ve depolayacakların uyması gereken esasları belirlemek amacıyla çıkarılan ve 13/02/2019 tarih ve 30685 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Bitki Koruma Ürünlerinin Toptan ve Perakende Satılması ile Depolanması Hakkında Yönetmeliğin, 15/02/2020 tarih ve 31040 sayılı Resmi Gazete'de yayımlanan Yönetmelikle değişik 4. maddesinin 1. fıkrasının (ç) bendinde, "Bayi"nin, bitki koruma ürünlerini perakende satan, izin belgesi sahibi gerçek ve tüzel kişiler ile kamu kurumları ve kamu kurumu niteliğindeki kuruluşlar, birlikler ve kooperatifleri ifade edeceği;
 (d) bendinde, "Bitki koruma ürünü"nün, kullanıcıya farklı formlarda sunulan, bitki ve bitkisel ürünleri zararlı organizmalara karşı koruyan veya bu organizmaların etkilerini önleyen, bitki besleme amaçlı olanlar dışında bitki gelişimini etkileyen, koruyuculara ilişkin özel bir düzenleme kapsamında bulunmayan ancak bitkisel ürünleri koruyucu olarak kullanılan, bitki ve bitki kısımlarının istenmeyen gelişmelerini kontrol eden veya önleyen, istenmeyen bitkileri yok eden, bir veya daha fazla aktif madde veya maddeleri içeren, sinerji yaratan veya güvenilirliği artıran maddeler gibi bileşenleri içeren preparatları ifade edeceği; (m) bendinde, "Perakende satış"ın, bitki koruma ürünlerinin, tüketicinin ihtiyaçları oranında yapılan satış şeklini ifade edeceği; (p) bendinde, "Sorumlu yönetici"nin, bitki koruma ürünlerinin, toptan veya perakende satışının yapıldığı yerlerde bu Yönetmelik hükümlerine uygun satış yapılmasından işveren ile birlikte sorumlu olan ve bu Yönetmeliğin 12 nci maddesinin birinci fıkrasında belirtilen unvanlara sahip olan, Bakanlıkça yapılan sınavda başarılı olmuş kişiyi ifade edeceği;
 (s) bendinde, "Toptancı"nın, bitki koruma ürünlerinin, toplu olarak ve büyük miktarlarda satışını yapan izin belgesi sahibi gerçek ve tüzel kişiler ile kamu kurumları ve kamu kurumu niteliğindeki kuruluşlar, birlikler ve kooperatifleri ifade edeceği belirtilmiş; "Bayi veya toptancı izin belgesi almak için başvuru yapabilecekler" başlıklı 12. maddesinde, "(1) Türkiye Cumhuriyeti vatandaşı olmak koşulu ile;
 
 ## Danıştay 10. D. 2022/1388 E., 2023/2972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018943400)
 
 DAVANIN KONUSU : Kayseri Bilirkişilik Bölge Kuruluna bağlı bilirkişi olarak görev yapan davacı hakkında ... Ağır Ceza Mahkemesi’nde “Görevi Kötüye Kullanma, Resmi Belgede Sahtecilik, Zimmet ve Kooperatif Yöneticilerinin Kamu Kurumları Zararına Dolandırıcılık” suçlarından dava açıldığından bahisle başlatılan disiplin soruşturması neticesinde 6754 sayılı Bilirkişilik Kanunu'nun 13. maddesinin 1. fıkrasının (c) bendi ile Bilirkişilik Yönetmeliği'nin 48. maddesinin 1. fıkrasının (c) bendi uyarınca bilirkişilik sicil ve listesinden çıkartılmasına ve UYAP ekranında aktif olan rolünün pasifleştirilmesine ilişkin ... tarih ve ... sayılı Kayseri Bilirkişilik Bölge Kurulu kararı ile bu karara karşı yapılan itirazın reddine dair ... tarih ve ... sayılı kararın iptali istenilmektedir.
 
@@ -63,6 +69,8 @@ DAVANIN KONUSU : Kayseri Bilirkişilik Bölge Kuruluna bağlı bilirkişi olarak
 Dava konusu işlemlerin iptaline ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 3. D. 1996/2861 E., 1997/1175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18239300)
 
 İstemin Özeti : Davacı adına yönetim kurulu üyesi olduğu kooperatifin 1994/Eylül dönemine ilişkin gelir (stopaj) vergisi, damga vergisi ve gecikme faizi borçlarının tahsili amacıyla düzenlenen ödeme emrine karşı açılan davayı; mahkemelerince verilen 28.12.1995 günlü ara kararı üzerine Manisa Ticaret Sicili Müdürlüğünden alınan 17.1.1996 gün ve …
 
@@ -92,15 +100,21 @@ Açıklanan nedenlerle temyiz isteminin kabulü ile … Mahkemesinin … gün ve
 
 ## Danıştay Vergi Dava Daireleri Kurulu 1996/101 E., 1997/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17538200)
+
 Dosyadaki belgelerin incelenmesinden; 30.6.1992 tarihinde yapılan olağan genel kurul toplantısında yönetim kurulunun eski üyeleri yerine yeni üyeler seçildiği, bu üyelerin 6.7.1992 tarihinde yaptığı toplantıda kooperatifi temsileyetkili kişilerin kimler olduğu saptanarak bu hususun, 1163 sayılı Yasanın 61 inci maddesi uyarınca ticaret siciline bildirilmiş olduğu, ticaret sicil memurluğunun dosyada bulunan 7.7.1992 tarih ve 613 sayılı yazısıyla kanıtlıdır. Genel kurul toplantısının ve yönetim kurulu seçiminin yapıldığı 30.6.1992 gününde, bir önceki yönetim kurulu başkan ve üyelerinin temsil yetkisinin sona ermiş olduğunda kuşku bulunmadığından, tüzel kişilik adına bu tarihten sonra yapılacak tüm bildirimlerin kooperatifi temsile yetkililer tarafından yerine getirilmesi gerekmektedir. Öte yandan Vergi Usul Kanununun yöneticilerin sorumluluğuna ilişkin 10 uncu maddesinde de yöneticilerin, yönetimde bulundukları dönemler itibarıyla vergi ile ilgili ödevlerin yerine getirilmesinden sorumlu tutulmaları esası benimsenmiştir.
 
 Genel Kurulun yapıldığı toplantı tarihinden sonra tüzel kişiliğin yasal temsilcileri olan yeni yönetim kurulu tarafından istihkaklardan kesilen vergiler nedeniyle herhangi bir beyanname verilmemiştir. Yasal temsilcilik görevi 30.6.1992 tarihinde sona ermiş bulunan yönetim kurulu eski başkanı tarafından, görev süresinin sona ermesinden sonra verilen beyannamenin, kooperatif tüzel kişiliğini bağlayıcı nitelik taşımadığı açıktır. Bu nedenle usulüne uygun olarak tahakkuk ettiği halde vadesinde ödenmeyen bir kamu alacağının varlığından söz edilemeyeceğinden, ödeme emrinin iptali yolundaki ısrar kararında hukuka aykırılık bulunmamaktadır.
 
 ## Yargıtay HGK 2023/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920492400)
+
 Bir adet bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, borçlu icra mahkemesine başvurusunda; Kooperatifin yönetim kurulu üyelerinden herhangi ikisinin imzasıyla temsil edildiğini ancak senette tek imza olduğunu ileri sürerek takibin iptalini istediği, ilk derece mahkemesince; davanın kabulüne, takibin iptali ile tazminata hükmedildiği, kararın alacaklı tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesi'nce ilk derece mahkemesi kararının kaldırılmasına, takibin durdurulmasına, yönetim kurulunun 15.05.2018 tarihli kararında taraflar arasındaki sözleşmeye atıf yapılarak, teminat senedi verilmesinin kabulüne oy birliğiyle karar verildiği, kararın altında tüm yönetim kurulu üyelerinin imzalarının bulunduğu, bu durumda alacaklının kötü niyetli veya ağır kusurlu olduğunun kabul edilemeyeceği nedeniyle koşulları oluşmadığından tazminata hükmedilmesine yer olmadığına karar verildiği, kararın borçlu tarafından tazminatın kaldırılması nedeniyle, alacaklı tarafından ise itirazın reddi gerektiği nedeniyle temyiz edildiği anlaşılmıştır.
 
 ## Yargıtay HGK 2022/29 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752461300)
 
 Davacı vekili; davalılardan ...’ın S.S.
 
@@ -113,6 +127,8 @@ Davalılar vekili; davanın müvekkillerine yöneltilemeyeceğini, müvekkilleri
 30\. 1163 sayılı Kooperatifler Kanunu’nun 62/3. maddesi “Yönetim Kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar” şeklindedir. Aynı Kanun’un 99/1. maddesi; “Davaların niteliği ve muhakeme usulü” başlığı altında “Bu kanunda düzenlenen hususlardan doğan hukuk davaları, tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılır” hükmünü içermektedir. Anılan hükümler gereği eldeki davanın ticarî dava olarak nitelendirilmesi ve ticaret mahkemesinde görülmesi gerekir.
 
 ## Yargıtay HGK 2020/832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638379400)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin S.S.
 
@@ -127,6 +143,8 @@ Davacılar vekili dava dilekçesinde; müvekkillerinin S.S.
 Bir kısım davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421424200)
 
 Dava itirazın iptali istemine ilişkindir.
 
@@ -150,6 +168,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay HGK 2018/1149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427688000)
+
 Davalı ... vekili, davacının kendi payı üzerinde inşaat yapılmamasının müvekkilinin kusurundan kaynaklanmadığını, müvekkilinin gerekli girişimleri yapmasına rağmen ilgili kurumlarca inşaata izin verilmediğini, davacının sözleşmenin ifası için İstanbul 7. Asliye Hukuk Mahkeme'sinde açtığı davanın derdest olduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -172,6 +192,8 @@ Somut olayda, davacı ile davalı ... diğer davalı kooperatifteki bir paya bir
 
 ## Yargıtay HGK 2016/121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185559000)
+
 Davalı vekili, davanın süresinde açılmadığını, davacının ileri sürdüğü 40.000,00 TL'lik senet ile ilgili kayıt bulunmadığını, davacının iddialarının soyut olduğunu savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, 2003 yılındaki kooperatif yöneticileri tarafından imzalanan 30.06.2003 tarihli belge ile davacının geçmiş dönem alacağının 20.000,00 TL olarak belirlendiği, ayrıca 1.700,00 TL de müdür maaşı ödeneceğinin kararlaştırıldığı, davalı kooperatif tarafından davacıya müdürlük maaşının ödendiği hususu iddia edilmediğinden, davacının 20.000,00 TL önceki dönem alacağı ve 11.446,67 TL müdürlük maaşı alacağı olmak üzere kooperatiften toplam 31.446,67 TL alacaklı olduğu, bu alacağının kooperatife olan aidat borçlarından mahsup edilmesi gerektiği, davacının hesaplanan muaccel alacağının, borcundan fazla olduğu hususu da dikkate alındığında çıkartılan ihtarların gerçek borcu yansıtmadığı gerekçesiyle davanın kabulüne, 07.12.2007 tarih ve 27 sayılı ihraç kararının iptaline karar verilmiştir.
@@ -189,6 +211,8 @@ Davacı vekili; müvekkilinin aidat yükümlülüklerini yerine getirmediğinden
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen ilave ve Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2014/33 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84054800)
 
 Davalılar A.M. T.
 
@@ -208,6 +232,8 @@ S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile; direnme ka
 
 ## Yargıtay HGK 2013/1700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77450000)
+
 Davalılar Y. E.., N.
 
 …
@@ -224,6 +250,8 @@ S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme ka
 
 ## Yargıtay HGK 2006/776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77159100)
+
 Davalı A.. kendi adına, diğer davalı M. vekili sıfatı ile usulsüz işlem yapmadıklarını, ceza mahkemesinde beraat etmiş olduklarını savunarak, davanın reddini istemiştir.
 
 …
@@ -238,9 +266,13 @@ Mahkeme gerekçesinde belirtildiği üzere, her ne kadar ceza mahkemesinin maddi
 
 ## Yargıtay 6. HD 2025/4309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199237200)
+
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; 19.06.2009 tarihinde açılan ilk davada şimdilik 70.000,00 tl talep ediyoruz denilmek suretiyle kısmi dava olarak açıldığı, fazlaya ilişkin hakların saklı tutulduğu, uyuşmazlığın kooperatif yöneticilerinin haksız eylem ve davranışları nedeniyle neden oldukları zarardan kaynaklandığı dolayısıyla ilk dava tarihi itibariyle alacağın tüm yönünden alacağın muaccel olması nedeniyle zamanaşımının kesildiği dolayısıyla ıslah tarihi itibariyle zamanaşımı süresinin dolduğunun kabulü mümkün olmadığından, yukarıda açıklandığı üzere 24.05.2019 tarihli İçtihadı Birleştirme Kararı karşısında ıslahla miktar artırımı ek dava sayılmadığı ve dava dilekçesindeki miktarın düzeltilmesi niteliğinde olduğu kabul edildiği için, artırılan kısım için dahi zamanaşımının ilk dava tarihine göre belirlenmesi gerekirken, ıslah tarihinin zamanaşımı başlangıcına esas alınması yerinde değildir. Dava tarihi esas alındığında ıslah ile artırılan kısım için zamanaşımı süresi dolmamıştır.
 
 ## Yargıtay 6. HD 2025/3468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182158400)
 
 Davacılar vekili dava dilekçesinde; davacıların davalı kooperatifin 2003 hesap döneminde yönetim kurulu üyesi olduklarını, kooperatifin nakliyesiyle görevli bulunduğu ... İçki Fabrikasından, ....
 

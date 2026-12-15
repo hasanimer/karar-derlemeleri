@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/2176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892555100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -43,6 +45,8 @@ Kooperatifine 06.11.1986 tarihinden itibaren üye olduğu, 1995 yılı Ağustos 
 Açıklanan sebeplerle davacı ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924541600)
 
 Davacı vekili; müvekkilinin terkin halindeki davalı kooperatiften protokol ve genel kurul kararına dayalı olarak 2004 yılında taşınmaz satın aldığını ancak davalı kooperatifin, söz konusu taşınmazın tapu devrini yapmayarak müvekkilini mağdur ettiğini, bu nedenle davalı aleyhine tapu iptali ve tescili davası açtıklarını ileri sürerek terkin halindeki davalı kooperatifin ihyasını talep ve dava etmiştir.
 
@@ -68,6 +72,8 @@ Bu durumda Mahkemece kooperatifin ek tasfiye işlemlerinin yapılabilmesi için 
 
 ## Yargıtay 6. HD 2023/1699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910711700)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -90,6 +96,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936515100)
+
 Davacı vekili dava dilekçesinde; ... Metal İnşaat ve Makina San. Tic.
 
 …
@@ -106,6 +114,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920381200)
+
 Davacı vekili; davalı kooperatifin diğer davalı şirket ile 25.02.2004 tarihinde satış vaadi ve kat karşılığı inşaat sözleşmesi imzaladığını, bu sözleşmeye göre yüklenici davalı şirketin edimine karşılık 37 adet dairenin davalı şirkete verileceğini, bu 37 daireden biri olan davaya konu 62 nolu bağımsız bölümü davacının, davalı şirketten 30.01.2006 tarihinde noterden düzenleme şeklindeki gayrımenkul satış vaadi sözleşmesi ile satın aldığını, satış bedelini de peşin olarak ödediğini, ancak davalı kooperatifin muvazaalı olarak söz konusu bağımsız bölümü 29.01.2007 tarihinde davalı kooperatifin denetçisinin kızı olan diğer davalı ...'e devrettiğini, kooperatif yöneticilerinin ceza aldığını ileri sürerek, söz konusu taşınmazın davacı adına tescilini, mümkün olmadığı takdirde değerinin tespiti ile bedelinin davacı şirkete ödenmesini talep ve dava etmiş, 08.01.2013 tarihli ıslah dilekçesi ile dava konusu olan taşınmazın değeri olan 200.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -117,6 +127,8 @@ Davalı S.S. Yeşiltepe Konut Yapı Kooperatifi vekili; davacı ile davalı koop
 Yargıtay ilamında benimsenen gerektirici sebeplere, davacı şirketin derdest bir davası varken 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) geçici 7 nci maddesinin ikinci fıkrası uyarınca usulsüz terkin edilmesinden sonra verilen ihyası ile yeniden sicile tesciline dair kararın geriye dönük sonuç doğuracak olmasına ve davacı şirketin taraf sıfatını hiç kaybetmemiş bulunmasına göre davalı S.S. Yeşiltepe Konut Yapı Kooperatifi vekilinin 1086 sayılı Kanun’un 440 ıncı maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteminin reddi gerekir.
 
 ## Yargıtay 6. HD 2022/4632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819068200)
 
 Davacı vekili, ... ve ... Sahil Yapı Kooperatifi ferdileşme süreci sonunda site yönetimine geçerek kooperatifin tasfiye edildiğini, kooperatife ait taşınmaz yönünden tasfiye işlemlerinin unutulduğunu ileri sürerek kooperatifin ihyasına karar verilmesini talep ve dava etmiştir.
 
@@ -138,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 20. Huku
 
 ## Yargıtay 11. HD 2022/2351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758661100)
+
 Davalı ... ve ... cevap dilekçesi sunmamıştır.
 
 …
@@ -147,6 +161,8 @@ Somut olayda, şirketin sicilden re'sen terkin edildiği tarih olan 27.06.2014 t
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2022/2156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750376700)
 
 Davacı vekili, müvekkilinin ihyasını talep ettiği şirkette, 10/05/1990-05/09/1993 arası işçi olarak çalıştığını, müvekkilinin işçilik alacağının tahsili için İstanbul 20. İş Mahkemesinin 2015/165 esasına kayden açtığı dava sırasında söz konusu şirketin tasfiyesinin sonuçlandığı bilgisine ulaşıldığını, mahkemece şirketin ihyası davası açmak üzere süre verildiğini belirterek İstanbul Ticaret Sicil Müdürlüğünün ... 32.03 sicil numarasında kayıtlı Tasfiye Halinde Metroteks Tekstil Tic. ve San.
 
@@ -170,6 +186,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı tasfiye memuru ...'in temyiz ist
 
 ## Yargıtay 6. HD 2022/1778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750619300)
+
 Davacı vekili, davalı kooperatifin üyesi olduğunu, davalı kooperatifin diğer davalı arsa sahipleri ile arsa payı karşılığı inşaat sözleşmesi imzaladığını, 19,27,29 ve 32 no.lu bağımsız bölümlerin kooperatifçe kendisine tahsis edildiğini, bu bağımsız bölümlerin davalı arsa sahipleri adına kayıtlı olduğunu ileri sürerek davalılar adına olan tapu kaydının iptali ile davacı müvekkili adına tescilini talep ve dava etmiştir.
 
 Davalı kooperatif davaya cevap vermemiş, diğer davalılar vekilleri yüklenici kooperatifin sözleşmeden kaynaklı edimlerini yerine getirmediğini, yüklenicinin halefi konumundaki davacının bu nedenle tapu iptali tescil talep edemeyeceğini savunarak davanın reddini istemişlerdir.
@@ -185,6 +203,8 @@ Bilindiği üzere kooperatifin ticaret sicilinden silinmesi işlemi kurucu deği
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739754300)
 
 Davacı vekili; ...
 
@@ -210,6 +230,8 @@ Davya konu yargılama sırasında davalı kooperatifin terkin edildiğinin öğr
 
 ## Yargıtay 6. HD 2022/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744481500)
+
 Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatifin 6102 sayılı TTK'nın Geçici 7. maddesine göre ticaret sicilinden terkin edildiğini, davalı kooperatifin adına kayıtlı taşınmazları olduğunu ve yaptığı inşaat için iskan ruhsatı alamadığını, davacının hak ve hissesinin tapudan devredilmediğini, bu nedenle kooperatifin tasfiyesinin eksik olduğunu ileri sürerek S.S. ... Ve Konut Yapı Kooperatifinin yeniden ihyasına ve Ticaret Siciline tescil edilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı Ticaret Sicil Müdürlüğü vekili; terkin işlemlerinin usulüne uygun olduğunu, yasal hasım olduklarını savunarak davanın reddini istemiştir. Davalı ... vekili, müvekkilinin kooperatifin son tasfiye kurulu üyesi ve temsilcisi olmadığını kendisine husumet yöneltilemeyeceğini, hak düşürücü sürenin geçtiğini savunarak davanın reddini istemiştir.
@@ -228,6 +250,8 @@ SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 6. HD 2021/2362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714900600)
+
 Davacı vekili; müvekkilinin .... Tarımsal Kalkınma Kooperatifi aleyhine açtığı hizmet tespiti davasında verilen kararın kooperatife tebliğ edilemediğini, mahkemece kooperatif hakkında ihya davası açılması için taraflarına süre verildiğini ileri sürerek, TTK'nın geçici 7. maddesi uyarınca ticaret sicilinden re'sen terkin edilen kooperatifin ihyasına karar verilmesini talep ve dava etmiştir.
 
 Davalı taraf cevap dilekçesi vermemiştir.
@@ -242,6 +266,8 @@ Her ne kadar TTK’nın geçici 7. maddesinin 2. fıkrası gereğince, davacı v
 
 ## Yargıtay 6. HD 2021/2073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712410000)
+
 Davacı vekili, kooperatif üyesi olan müvekkilinin kooperatifin tasfiyesi amacıyla açtığı davada kooperatifin sicilden terkin edilmesi nedeniyle tasfiye işlemi yapılamadığını ileri sürerek, .... Tarımsal Kalkınma Kooperatifinin ihyasına karar verilmesini talep ve dava etmiştir.
 
 Mahkemece, davanın kabulü ile kooperatifin ihyasına, yargılama giderlerinin davalı ... Sicil Müdürlüğünden alınmasına dair verilen karar, davalı ...
@@ -253,6 +279,8 @@ Somut olayda; Gaziantep Bölge Adliye Mahkemesi 11 Hukuk Dairesince Sınırlı S
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle, davalının tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle re'sen Gaziantep Bölge Adliye Mahkemesi 11.Hukuk Dairesi kararının hüküm kısmının 3 numaralı bendinde yer alan ''Nizip 2.Asliye Hukuk Mahkemesinin 2016/378 Esas sayılı dava dosyası ile sınırlı olmak üzere'' cümlesinin çıkartılmasına ve kararın HMK'nın 370/2. maddesi uyarınca bu şekilde re'sen DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2021/1886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701762000)
 
 Davacılar vekili, ... Arsa ve Konut Yapı Kooperatifinin tasfiye işlemlerinin eksik bırakılarak anılan kooperatifin ticaret sicilinden terkinine karar verildiğini, İzmir-Yeşilyurt'ta yapılacak 26 bağımsız bölümden bodrum kat 14 no.lu bağımsız bölümün müvekkilleri adına tescili için açılan İzmir 3. Asliye Ticaret Mahkemesinde 2016/572 E. sayılı dava dosyasında mahkemece anılan kooperatifin ihyası için kendilerine süre verildiğini ileri sürerek sicilden terkin edilmiş olan ...
 
@@ -272,6 +300,8 @@ Bu durumda gerek davadan önce ölmesi nedeniyle hakkındaki dava taraf ehliyeti
 SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararına ilişkin tarafların temyiz itirazlarının reddine, (2.) bentte açıklanan nedenlerle, İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 05.03.2019 tarih ve 2019/6 Esas, 2019/348 Karar sayılı ilamının hüküm fıkrasından 1 ve 2. bentlerin tamamen çıkartılmasına, 3. bentte harç ve vekalet ücretinin takdir edildiği 6. bentte 13.00 TL'nin kelimesinden sonra, 7. bentte vekalet ücretinin kelimesinden sonra gelmek üzere "ilerde kooperatiften tahsil edilmek üzere" kelime dizininin eklenmesine 8. 9. bendin karardan çıkartılmasına kararın düzeltilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2021/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655792000)
 
 Dava, muvazaa nedeniyle iptal istemine ilişkindir.
 

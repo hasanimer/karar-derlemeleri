@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153422700)
+
 Davalılar bu sözleşmeyi 20.000.000 TL limitle müteselsil kefil olarak imzalamışlardır. Dava konusu sözleşmelerde, TBK'nın 183. maddesine uygun olarak kefillerin sorumlu oldukları miktarın, kefalet tarihinin ve türünün el yazısı ile yazıldığı ve kefalet sözleşmesinin geçerli olduğu belirlenmiştir. Diğer yandan, TBK'nın 586. maddesine göre kefile başvuru için gereken şartların da sağlandığı anlaşılmaktadır. Esasen bu yönlere ilişkin istinaf başvurusu bulunmamakla birlikte kefaletin geçerliliği bakılından Dairemizce re'sen inceleme yapılmıştır. Eldeki davada verilen ihtiyati hacze itiraz eden borçlular vekilince itiraz edilmiştir. Dairemizin 03.01.2020 tarih ve 2019/2558-1738 E.K sayılı kararında, borçlu/ davalı ...
 Şirketi tarafından banka lehine 24.800.000 TL ipotek verildiği, akit tablosunda ipotek güvencesi verilen borçlara ilişkin kısıtlamaya yer verilmediği, bu kapsamda verilen ipoteğin sadece asıl borçlunun borcunun teminatı altına almadığı, aynı zamanda ipotek veren borçlunun borcunun da ipotek limiti içinde bulunduğu belirlenmiş ve İİK'nın 45. maddesine aykırı takip nedeniyle verilen ihtiyati haczin kaldırılmasına karar verilmiştir.Bu durumda İİK'nnı 45. maddesi uyarınca kefil aleyhine ipotek dışında takip yapılması nedeniyle, bu hususun yeniden değerlendirilmesi gerekmektedir. İstinaf başvurusunda, ipoteğin sadece asıl borçlunun borcunu teminen verildiği ve kefalet borcunu kapsamadığı ileri sürülmemiştir.Bu durumda,Dairemizin yukarıda belirtilen kararındaki tespit ve gerekçelerin geçerliliğini koruduğu anlaşılmaktadır. İİK'nın 45. maddesi hükmüne göre, rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı, yalnız rehinin paraya çevrilmesi yoluyla takip yapabilir.
 TBK'nın 586. maddesi uyarınca da kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir.
@@ -53,6 +55,8 @@ Türk Borçlar Kanunu'nun 587/2. maddesinde de ''Borçluyla birlikte veya kendi 
 
 ## Adana BAM 9. HD 2025/459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128554600)
+
 Davalılar vekili tarafından verilen istinaf dilekçesi ile; müvekillerinin murisi ... 04/07/2018 tarihinde vefat ettiğini, ... ayakkabıcılık San.
 
 …
@@ -68,6 +72,8 @@ Noterliği'nden16/09/2019 tarihli ... yevmiye numaralı ihtarname gönderilerek 
 kabulüne karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, bir kısım davalılar vekilinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2025/256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125690400)
 
 7.) Zarar görenin tatmin edilmesine yönelik olan bu iki hukuksal kavramdan halefiyetin, alacaklı ve kendi borcunu ifa ederek alacaklıyı tatmin eden kişi arasında; rücûnun ise ifada bulunarak alacaklıyı tatmin eden kişi ile borçlu arasında kurulduğunu,Borçlar Kanununda, kefile de halefiyet ve rücu haklarının tanınmış olduğunu; kefil alacaklıya yaptığı ödeme oranında, alacağa bağlı haklara halef olduğu gibi, malvarlığında meydana gelen azalma sebebiyle esas borçluya rücu da edebileceğini,Yine bu kapsamda Borçlar Kanun'nun 167. ve 587.
 Maddelerine binaen müteselsil borçlu ve kefillerin kendisine düşen paydan fazla ödeme yaptığı takdirde, asıl borçlu haricinde diğer müteselsil borçlu ve kefillere payları oranında rücû etmelerinin mümkün olduğunu,Niza konusu takipte de, davalı takibin sebebi olarak müteselsil borca binaen yapmış olduğunu beyan ettiği ödemenin kendi payını aşan kısmını davacı müvekkilinden istediğini, kefil ile esas borçlu arasındaki hukuki ilişkiden doğan istem ve defiler, rücunun şartlarından olan alacaklıya ödeme yapılması, rücu edilebilecek alacak kalemleri, borçlu olunan paranın ve sorumlu olunan paya düşen borcun miktarı noktalarının tetkik edilmesinin gerektiğini; hükümde ve hükme esas alınan raporlarda bu hususların gereği gibi değerlendirilmediğini, Bilirkişi raporlarında ve hükümde incelenmeyen beyan ve itirazlarının üç ana başlık altında toplandığını, bu üç başlığın kısaca şöyle olduğunu, İç İlişkinin Halefiyete Dayalı Rücu Hakkını Engelleyici Etkisi, Borcun İfa Edilmesi, Rücu Edilebilecek Alacak Kalemleri.
@@ -87,6 +93,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun K
 
 ## Sakarya BAM 7. HD 2024/1401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098043000)
+
 Davacı vekilinin dava dilekçesinde özetle; davacı bankanın kredi borçlularından davalı şirketin iflası açıldığını, iflas masasının tasfiye işlemlerinin yürütüldüğünü, davacı bankanın müflisten olan alacaklarının iflas masasına kaydı için iflas müdürlüğüne başvurduklarını, alacaklarının gecikme cezalarıyla birlikte 36.101,25 + 3.020.072,39-USD + 561.694,59-EURO olmak üzere toplam 27.673.733,80-TL kısmının iflas tarihinden itibaren işleyecek gecikme cezası ile birlikte sıra cetveline kesin alacak kaydedilmesini talep ettiklerini, iflas idaresinin alacak kayıt taleplerini ibraz edilen belgelere talep edilen alacağın ispata yeterli olmayacağından yargı denetimini gerektirir nitelikte bulunduğundan bahisle reddine karar verildiğini, iflas idaresinin kararının hiçbir objektif kritere dayanmadığını ve açık olmadığını beyan ederek davanın kabulü ile, fazlaya ilişkin hakları ve sıra cetveline kaydedilen diğer alacaklıların alacaklarına veya sıralarına karşı itiraz hakları saklı kalmak ve tahsilde tekerrür olmamak kaydıyla, iflas müdürlüğünde reddedilen alacaklarının tamamının masaya ve sırat cetveline kayıt kabul ile davacının iflas tarihi itibariyle müflis masadan olan alacaklarının
 36.101,25 + 3.020.072,39-USD + 561.694,59-EURO olmak üzere toplam 27.673.733,80-TL'nin iflas tarihinden itibaren işleyecek gecikme cezası ile birlikte sıra cetveline kesin olarak, İİK'nın 197. maddesi gereğince sıra cetvelinde şarta muallak alacak olarak kaydedilmesine, karar verilmesini talep ve dava etmiştir.
 
@@ -104,6 +112,8 @@ Kocaeli 1. ATM'nin 2019/564 esas sayılı dosyası ile davalı şirket hakkında
 Tarafların hak ve alacaklarının tespiti için bankacı bilirkişi tarafından banka kayıtları üzerinde inceleme yaptırılmıştır.
 
 ## İstanbul BAM 12. HD 2024/1337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073425700)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan takibe davalı müteselsil kefillerin vaki itirazın iptali istemine ilişkindir.
 
@@ -126,6 +136,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... ve katılma yoluyla davac�
 
 ## İstanbul BAM 13. HD 2024/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049152800)
+
 Dava, genel kredi sözleşmesi kapsamında açılan çek hesabına bağlı olarak verilen çek karnesinden iade edilmediği iddia edilen çeklerin bankaca ödenecek yasal sorumluluk bedeli ile sözleşme uyarınca verilen teminat mektubu bedelinin depo edilmesi talebine ilişkindir.
 
 …
@@ -139,6 +151,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı ... A.Ş ve davalılar ...
 
 ## İstanbul BAM 13. HD 2024/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038381500)
+
 Ancak Kurum bu halefiyet hakkını, kefaleti ile kullandırılan kredi tamamen kapatılmadığı ve kredi verenin yararlanıcı ve/veya risk grubu üzerindeki alacağını tamamen tahsil ettiğini bildirmediği sürece kullanmayacağını beyan ve taahhüt eder." düzenlemesini içermektedir. Porotokolün B bölümünde hazine kefaletlerine ilişkin kredi veren kurum ile fon arasındaki ilişkiler düzenlenmiştir. Bu bölümde özkaynak destekli kefaletlere ilişkin yukarıdakine benzer bir halefiyet hükmü bulunmamaktadır. Protokolün C bölümünde Kurum ile kredi veren arasındaki portföy garanti sistemi düzenlenmiş, Protokolün D bölümünde ise Kurum kefaletleri ile kullandırılan kredilerin tazmin, takip ve tahsilat süreçlerine ilişkin Kurum ve kredi veren arasındaki ilişkiler kararlaştırılmıştır. Bu bölümün 4 üncü maddesi ve alt maddelerinde hazine destekli kefaletlerde tazmin, takip ve tahsilat süreçlerine ilişkin genel usul ve esaslar düzenlenmiş olup, davalı yanın istinaf sebebi olarak ileri sürdüğü;
 4.2.1. maddedeki “Kurumun kullandırılan kredilerin temerrüdü halinde, kurumdan alacağı dahil kanuni takip işlemleri kredi veren tarafından yürütülür.” düzenlemesi ile 4.2.3. maddedeki “Kurumun kredi verene karşı kefaletinin tazmininden doğan alacağı tamamen tahsil edilinceye kadar yararlanıcı ve kefilleri aleyhine başlatılmış bulunan kanuni takibi sürdürmek kredi verenin yükümlülüğündedir.” düzenlemeleri hazine destekli kefaletler için geçerlidir. Oysa anılan bölümün 5 inci ana maddesi ve alt maddelerinde düzenlenen özkaynak destekli kefaletlerde tazmin, takip ve tahsilat süreçlerine ilişkin genel usul ve esaslar arasında, kredi veren kurum olan bankaya Fonun kefaletinin tazmininden doğan alacağı tamamen tahsil edilinceye kadar kredi lehdarı ve kefiller aleyhine başlatılmış bulunan kanuni takibi sürdürmek yükümlülüğü yüklenmemiştir.
 
@@ -150,6 +164,8 @@ Yapılan tüm bu saptamalar çerçevesinde, ... tarafından kefil olunan dava ko
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl davada davalı ... Bankası A.Ş'nin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027860000)
 
 Müteselsil kefil, kendi payından fazla ödediği kısım için diğer müteselsil kefile ancak onun payı oranında rücu edebileceğinden somut olayda payından fazlasına ilişkin borcu ödeyen kefil, aksine anlaşma olmadıkça toplam kefalet miktarındaki payı oranında rücu hakkına sahiptir. Ödeme planının asil ve kefillere tebliğ edildiği, ihtar gönderildiği, borcun muaccel olduğu ve sözleşmenin 115. Maddesine göre davacının ticari defterlerinin münhasır delil sayıldığı, bilirkişi raporunda da davacının yaptığı ödemenin sabit olduğu, davalının da müteselsil kefil olduğu, davalının, kefile müracaat şartlarının oluşmadığı yönündeki istinaf sebebi yerinde bulunmadığı ancak davacının TTK 7.
 Maddesine göre diğer kefillere müracaat ederken ana para dışındaki faize ilişkin alacağı isteyebilmesi için ihtar göndermesi gerektiği, ihtar gönderilmediği için asıl alacak dışında istemde bulunamayacağı, buna göre faize yönelik istinaf isteminin kabulünün gerektiği anlaşılmıştır.HMK'nın 298/2. hükmünün yargılama giderlerine ilişkin olmadığı, kısa karar ile ifade edilen kısmın dava konusunun esasına ilişkin olup, yargılama giderlerine ilişkin kısmın sonradan gerekçeli karar ile karar altına alınabileceği bu nedenle bu konudaki istinaf isteminin reddinin gerektiği anlaşılmıştır.Davalı vekilince, alacağın likit ve bilinebilir olmadığı gerekçesiyle mahkemece icra inkar tazminatına hükmedilmesine itiraz etmiş, yapılan incelemede, takip konusu alacakların nevi olarak belli ve bilinebilir olduğu, icra inkar tazminatına hükmedilmesinde bir isabetsizlik bulunmadığı kanaatine varılmıştır.Tüm bu nedenlerle davalının istinaf başvurusunun 6100 sayılı HMK 353/1-b/2. maddesi gereğince kısmen kabulüne, mahkeme kararının kaldırılmasına, davanın kısmen kabulüne karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.

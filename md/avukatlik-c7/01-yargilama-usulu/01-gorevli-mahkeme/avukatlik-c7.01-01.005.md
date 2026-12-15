@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2022/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813305600)
+
 Davalı vekilinin davaya cevap dilekçesinde; tarafların, 23.06.2021 tarihli sözleşme niteliğindeki uzlaşma tutanağı ile dava konusu hakkında anlaştıklarını, söz konusu sözleşmenin 5.3. maddesine göre ilgili uyuşmazlıklarda Ankara mahkemelerinin yetkili kılındığını, HMK Madde 17'e göre "tacirler veya kamu tüzel kişileri, aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında, bir veya birden fazla mahkemeyi sözleşmeyle yetkili kılabilirler.
 
 …
@@ -67,6 +69,8 @@ HMK'nun 353/1.a-3 maddesi uyarınca Antalya 2. Asliye Ticaret Mahkemesi'nin ... 
 
 ## Gaziantep BAM 17. HD 2021/1205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678565000)
+
 Mahkeme tarafından görevsizlik veya yetkisizlik kararı verildikten sonra yapılacak işlemler HMK 20 ve devamı maddelerinde düzenlenmiştir. Mahkemeler tarafından verilen görevsizlik/yetkisizlik kararlarından sonra iki olasılık bulunmaktadır: taraflarca süresi içinde yapılan gönderme istemi üzerine dosya görevli/yetkili mahkemeye gönderilerek davaya yeni mahkemede devam edecektir. Ya da, süresi içinde gönderme istemi olmadığında, ilk mahkeme tarafından verilen ek karar ile "davanın açılmamış sayılmasına" karar verilecektir. Doktrin ve uygulamada kabul edildiği üzere; görevsizlik veya yetkisizlik kararından sonra, süresi içinde talep edilmesi ile dosyanın görevli veya yetkili mahkemeye gönderilmesi halinde, devam edilen dava yeni bir dava olmayıp açılan davanın devamı niteliğindedir. Nitekim, görevli/yetkili mahkemede yeniden harç alınmaması, zamanaşımı veya hak düşürücü sürelerin görevsiz mahkemede davanın açıldığı zamana göre dikkate alınması, görevsiz mahkemece konulan ihtiyati tedbir ve ihtiyati haciz kararlarının devam etmesi vb. tüm uygulamalar, bu nedenden kaynaklanmaktadır.
 Avukat da, müvekkilinden görevsiz mahkemedeki hizmeti için ayrı, görevli mahkemedeki hizmeti için ayrı bir vekalet ücreti isteyemeyecektir. Zira, 1136 sayılı Avukatlık Kanunu'nun 171. maddesine göre; avukat, üzerine aldığı işi kanun hükümlerine göre ve yazılı sözleşme olmasa bile sonuna kadar takip eder esası kabul edilmiştir. Görevsizlik/yetkisizlik kararı ile gönderilen dosyanın devam dosyası olması karşısında, işin sonu gelmediği için ayrı bir vekalet ücreti talep edilemesi de mümkün değildir.
 
@@ -78,6 +82,8 @@ Bu durumda da, görevsizlik ya da yetkisizlik kararından sonra, süresi içinde
 Davalı ....... vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 17. HD 2021/879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670075000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, davacı tarafından konut satış sözleşmesinden kaynaklanan alacağın tahsili için açılan davanın davacı lehine sonuçlandığı, davacının İstanbul ... İcra Müdürlüğünün ... esas sayılı takip dosyası üzerinden davalı aleyhine ilamlı icra takibine geçtiği,davalı tarafından ilama müstenit alacağın ödenmediği ve dosyada tehiri icra kararının da bulunmadığı, şirket yetkilisinin İİK'nın 177/4 ncü maddesi uyarınca dinlenmek üzere duruşmaya davet edilmesine rağmen gelmediği, davalı şirketin İİK'nın 177/4 ncü maddesi hükümlerine göre iflâsına karar verilmesi gerektiği gerekçesi ile davanın kabulüne davalı şirketin iflasına karar verilmiştir.
 
@@ -93,6 +99,8 @@ Esas sayılı dosyasında, davacı alacaklı tarafından borçlu davalı aleyhin
 Maddesine aykırılık teşkil etmediği, kaldı ki, davalının sonraki duruşmalara katıldığı, borçlu şirket temsilcisinin dinlenmesi için davetiyenin de usulüne uygun olarak tebliğ edildiği, ancak temsilcinin duruşmaya gelmediği, İİK’nın 177/1-4. maddesi uyarınca, ilama dayalı alacak icra emri ile istenildiği halde ödenmemiş ise takip alacaklısının, borçlunun iflasını talep edebileceği, bu kapsamda açılan iflas davalarında usule ilişkin İİK’nın 181. maddesinde 158. maddeye atıf yapılmadığından, davalıya ayrıca depo emri tebliğine gerek bulunmadığı, mahkemece davacı vekiline 30.03.2021 tarihli duruşmada dava dilekçesini açıklattığı, davacı vekilinin İİK'nun 177/1-4 maddesine dayandıklarını bildirdiği, davalının borcunu ödemediği, davalı tarafça tehir-i icra talebine ilişkin her hangi bir evrak ibraz edilmediği, 14 İcra Hukuk Mahkemesinin 2021/483 Esas sayılı dosyasında faiz konusunda ilama aykırı icra emrinin iptalinin talep edildiği, iflas için yasanın aradığı koşulların somut olayda gerçekleştiği anlaşılmakla mahkemece, İİK'nın 177/1-4 bendi gereğince borçlu şirketin iflasına karar verilmesi yerindedir.
 
 ## İzmir BAM 11. HD 2021/774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665717000)
 
 Davalılar ..... ve ..... vekili, müvekkili .....'nin olayda kusur bulunmadığını, diğer sürücü davalı .....lı'nın kusurlu olduğunu, müvekkilinin hızlı olduğu iddialarının doğru olmadığını savunarak davanın reddini istemiştir.
 
@@ -111,12 +119,16 @@ A.Ş'den % 70 kusuruna göre belirlenen tazminattan % 20 oranında hakkaniyet in
 
 ## İstanbul BAM 44. HD 2021/587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662387700)
+
 Bir davanın ticari dava sayılması için kural olarak, mutlak ticari davalar arasında yer alması yada her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.Takibe konu yediemin ücret sözleşmesi 6098 Sayılı TBK'nun 561.maddesinde düzenlenmiş "saklama sözleşmesi" olup, davacı şirketin ticari işletmesi ile ilgili olduğu dosya kapsamı ile sabit olduğundan, Yargıtay Hukuk Genel Kurulunun 30.06.2020 tarih ve 2019/4-231 Esas - 2020/487 Karar sayılı kararında belirtilen, sadece bir tarafın ticari işletmesi ile ilgili olması halinde ticari dava sayılması gereken davalar kapsamındadır.6102 Sayılı Türk Ticaret Kanunu'nun 5. maddesi;“(1) Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari (Değişik ibare: 26/06/2012-6335 S.K/2.md.) davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir.
 (3) (Değişik fıkra:26/06/2012-6335 S.K./2.md.) Asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır." hükümlerini havidir.6102 Sayılı Türk Ticaret Kanunu'nun 4/1-c ve son maddesi ile 5/1-3 maddesindeki düzenleme karşısında davaya Bakırköy 4. Asliye Ticaret Mahkemesi'nce bakılması gerekirken görevsizlik kararı verilmesi doğru olmadığından, davacı vekilinin istinaf talebinin kabulüne, Bakırköy 4. Asliye Ticaret Mahkemesi'nin 28/09/2020 tarih ve 2019/360 Esas- 2020/492 Karar sayılı kararının HMK 353/1-a/3 maddesi uyarınca KALDIRILMASINA, dosyanın esasına girilerek yargılaması yapılmak üzere Bakırköy 4. Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2-Bakırköy 4. Asliye Ticaret Mahkemesi'nin 28/09/2020 tarih ve 2019/360 E. 2020/492 K. sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/3 hükmü gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 46. HD 2021/586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646266200)
 
 Dava; davalı şirketler arasındaki organik bağın tespiti ile vekalet ücreti alacağı istemiyle başlatılan takipten her iki şirketinde sorumlu olduğu tespiti, tüzel kişilik perdesinin kaldırılması ve alacağın davalılardan müştereken ve müteselsilen tahsili istemine ilişkindir.
 
@@ -130,6 +142,8 @@ Bu maddeye göre bir davanın ticari dava sayılabilmesi için tarafların her i
 
 ## İstanbul BAM 12. HD 2021/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639467700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, sözleşme serbestisi ilkesi çerçevesi içerisinde, davalı yanca haczedilen bir kısım menkullerin davacıya ait depoda günlüğü 65- TL'den saklandığı,taraflar arasındaki uyuşmazlığa Adalet Bakanlığı'nın depo ve garajlara ilişkin yönetmeliğinin değil, sözleşme hükümlerinin uygulanmasının gerektiği, sözleşmede günlük ücretin 65-TL üzerinden davalı tarafından ödeneceği kararlaştırıldığı, davalı tarafça saklama süresi için belirtilen ücretin 1.500-TL'lik kısmın ödendiği, bakiye kısmın ise ödenmediği gerekçesiyle davanın kabulüne, davalının itirazının iptaline, takibin devamına,likit alacağa itiraz nedeniyle icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
 
 …
@@ -140,6 +154,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2020/1343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619234500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya ve deliller birlikte değerlendirildiğinde İstanbul 10.
 
 …
@@ -147,6 +163,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 KARAR : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.a.3. maddesi uyarınca, görevsizlik kararını veren İlk Derece Mahkemesinin görevli olduğu anlaşılmakla, ilk derece mahkemesinin istinafa konu görevsizlik karanın KALDIRILMASINA, 2-Davanın yeniden görülmesi için dosyanın, kararı veren ilk derece mahkemesine gönderilmesine, 3-Davacı tarafından yatırılan istinaf peşin karar harcının, ilk derece mahkemesi tarafından, talep halinde davacıya iadesine,4-İstinaf başvurusu için yapılan yargılama giderlerinin, ilk derece mahkemesince, esas hükümle birlikte yargılama giderleri içinde değerlendirilmesine,5-Gerekçeli kararın ilk derece mahkemesince taraf vekillerine tebliğine dair;HMK'nın 353/1.a maddesi uyarınca dosya üzerinde yapılan inceleme sonucunda, 03.12.2020 tarihinde oybirliğiyle ve kesin olarak karar verildi.
 
 ## İstanbul BAM 14. HD 2019/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478458400)
 
 Davacı vekili, müvekkili ile dava dışı ... San. ve Tic. Ltd.
 

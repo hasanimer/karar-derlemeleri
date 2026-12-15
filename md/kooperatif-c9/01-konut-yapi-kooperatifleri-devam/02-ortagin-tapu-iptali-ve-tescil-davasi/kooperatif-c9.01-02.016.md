@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/1278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092174300)
+
 Normal ödemesini yapıp konut sahibi olan üyelerle eşit miktarda ödemesi bulunduğu tespit edilen, ancak kendisine konut tahsis ve teslimi yapılamayan ortağın, ödemesi eksik olmayan diğer üyelere verilen emsal bir konutun dava tarihi itibariyle rayiç değerini talep edebileceği, hiç ödemesi yok ise konut karşılığı tazminat isteminin reddi gerektiğinin kabulü gerekir.
 Eksik ödemesi olan bir üyenin ise, konut karşılığı tazminat talep hakkı olup, alacağının hesaplanma şekli Dairemizin yerleşik uygulamalarında aşağıdaki gibi formüle edilmiştir: a-Önce ortaklara tahsis edilen konutun dava değeri itibariyle rayiç değeri hesaplanmalıdır.b-Davalı kooperatife normal ödentilerini gerçekleştiren bir ortağın ödemelerinin ödeme yaptıkları tarihler itibariyle toplam ödemeleri dava tarihine kadar (toptan eşya fiyat endeksi "TEFE" artış ortalama rakamları esas alınarak) taşınarak güncel değeri bulunmalıdır. c-Bundan sonra yukarıda (a) maddesinde bulunan değerden (b) maddesinde bulunan değer çıkarılarak kooperatife normal ödeme yapan bir ortağın bu ödemelerine karşı ne miktarda yararlanma elde ettiği ortaya çıkarılmalıdır. d-Bunu takiben eksik ödeme yapan davacı ortağın ödentileri (b) maddesindeki ilkelere göre dava tarihine taşınarak eksik ödeme miktarı güncelleştirilmelidir. e- Bu hesaplamalardan sonra normal ödentilerini gerçekleştiren bir ortağın yukarıda (b) maddesinde bulunan ödemelerinin güncel değerinin karşılığı yine yukarıda (c) maddesinde bulunan bir yararlanmayı sağladığına göre davacının (d) maddesinde eksik ödemelerinin güncel değerinin ne
 miktarda yararlanması gerektiği orantı kurallarına göre belirlenmelidir. Yani sonuç olarak (d) maddesinde bulunan miktar (c) maddesinde bulunan değerle çarpıldıktan sonra bulunan rakamın (b) maddesinde bulunan miktara bölünmesi sonucu bulunacak miktarın (d) maddesinde bulunan davacı ödemelerinin güncel değerinin ilave edilmesi sonucu bulunacak miktar davacı ortağın davalı kooperatiften talep etmesi mümkün olan zarar tutarıdır..." (Yargıtay 6. Hukuk Dairesinin 2023/1415 Esas 2024/2062 Karar sayılı ilamı).
@@ -45,6 +47,8 @@ HMK'nın 359/3 maddesi uyarınca; dosya kapsamındaki yazı, belge ve bilgilere,
 Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065189000)
 
 İLK DERECE MAHKEMESİ KARARI Davacı tarafından, davalı ... aleyhine açılan davada İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 2020/26 E.
 
@@ -75,6 +79,8 @@ Davacının 17/05/2012 tarihinde kooperatif üyeliğinden istifa ettiği, 01/03/
 
 ## İstanbul BAM 45. HD 2024/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029927200)
+
 1163 sayılı Kooperatifler Kanunu'nun 99/1.maddesinde, bu kanunda düzenlenen hususlardan doğan hukuk davalarının tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılacağı hükmü yer almaktadır. Dava, kooperatif üyesi olduğunun tespiti talep edildiği için görevli mahkeme 1163 sayılı yasanın 99.maddesi uyarınca Asliye Ticaret Mahkemesi olup davalı vekilinin görev yönünden itirazları yerinde görülmemiştir. 6100 sayılı HMK'nın 111.maddesinde; "(1) Davacı, aynı davalıya karşı birden fazla talebini, aralarında aslilik-ferîlik ilişkisi kurmak suretiyle, aynı dava dilekçesinde ileri sürebilir. Bunun için, talepler arasında hukuki veya ekonomik bir bağlantının bulunması şarttır. (2) Mahkeme, davacının asli talebinin esastan reddine karar vermedikçe, fer’î talebini inceleyemez ve hükme bağlayamaz." düzenlemesi yer almaktadır. Terditli dava; davacının aynı davalıya karşı birden fazla talebini aralarında aslilik-ferilik ilişkisi kurmak suretiyle aynı dava dilekçesinde ileri sürdüğü, asıl talebinin kabul görmemesi halinde yardımcı talebi yönünden karar verilmesini istediği dava türüdür.
 Davacı ilk önce asıl talebi hakkında karar verilmesini ister, yardımcı talebini ise asıl talebin reddedilmesi ihtimali için yapar (Medeni Usul Hukuku El Kitabı, Prof. Dr.Baki Kuru, Av.Burak Aydın, Cilt I, s.416). Terditli davada, mahkeme öncelikle asıl talebi inceleyecek ve bir kanaate varacaktır. Mahkeme asıl talebin esastan reddi gerektiği konusunda bir kanaate varmadan fer'i talebi incelemeye başlayamaz ve hükme bağlayamaz. Yani, fer'i talebin incelenip hükme bağlanması, asli talebin mahkemece esastan eddedilmesi gerektiği konusundaki kanaatin oluşumuna bağlıdır. Ancak mahkemenin bu kanaatini bir ara kararıyla açıklaması gerekmez; bu süreç tamamen hakimin ya da mahkemenin karar verme sürecinde bir kesit olup, herhangi bir kararla taraflara özellikle duyurulmasına gerek yoktur. Çünkü hakim, her iki taleple ilgili tahkikat aşamasını ortak bir biçimde bir arada yürütür ve delilleri birlikte değerlendirerek bir karara varır.
 
@@ -96,6 +102,8 @@ Maddesi uyarınca ihtiyati tedbir istemini içeren davanın dava şartı yokluğ
 
 ## Sakarya BAM 1. HD 2024/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005796700)
+
 Davalı vekili cevap dilekçesinde özetle; davalı müvekkilinin davacıdan, 31 Ocak 2019 tarih itibari ile 2.142.972,00 TL alacaklı olduğunu, iş bu alacağının 1.900.000,00 TL'lik kısmını tahsil edebilmek için kooperatif yöneticilerinin arsa ile ödeme teklifini kabul etmek zorunda kaldığının ortada olduğunu, davalı müvekkilinin son derece iyi niyetle hareket eden bir şirketi olduğunu, tapu satış tarih itibari ile arsalar için takdir edilen 1.900.000,00 TL satış bedeli piyasa rayiç bedelinin üzerinde bir rakam olduğunu, yapılacak keşif ve bilirkişi incelemesi ile arsaların tapu satış tarihindeki gerçek değerinin 1.900.000,00 TL'nin altında olduğu görüleceğini, davacı kooperatif ihtiyati tedbir talebinde bulunur iken dahi kötü niyetle hareket ettiğini, kasten dava dilekçesinde 50.000,00 TL gibi dava konusu gayrimenkullerin değeri ile orantısız bir değer gösterdiğini, taşınmazların devir tarihinden itibaren yaklaşık 3 yıl süre geçmiş olmasına rağmen, davalı şirketin taşınmazlar üzerinde satış dahil herhangi bir tasarrufta bulunmadığını ihtiyati tedbir talebinin hukuksal dayanağı bulunmadığını, beyanla tensip ile konulan ihtiyati tedbirin kaldırılmasına, haksız ve mesnetsiz olarak açılan
 davanın reddine, yargılama giderleri ile vekalet ücretinin karşı taraftan tahsiline karar verilmesini talep etmiştir.
 
@@ -106,6 +114,8 @@ Her ne kadar davalı taraf savunmasında taraflar arasında bulunan akaryakıt s
 Tüm dosyadaki deliller ve kayıtlar değerlendirildiğinde, kooperatif adına kayıtlı bulunan dava konusu taşınmazların sadece yönetim kurulu kararına dayalı olarak satışının gerçekleştirilmesi, atıf yapılan genel kurul kararında böyle bir kararın yer almaması, tescile dayanak olan hukuki işlemin geçerli olmaması nedeniyle TMK 1023 vd maddelerine göre yolsuz tescilin söz konusu olduğu ve davalı şirketin ilk el konumunda olması nedeniyle de TMK 1023.maddenin iyiniyet korumasından yararlanamayacağı anlaşılmış, mahkemece dosya içeriğine toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsiz bulunmamasına göre davanın kabulü yönünde karar verilmesinde bir isabetsizlik bulunmadığından davalı vekilinin istinaf talebinin HMK'nın 353/1.b.1 maddesi uyarınca esastan reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## Kayseri BAM 6. HD 2024/342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992252100)
 
 Dava kooperatif genel kurulu kararı uyarınca oluşturulan komisyon tarafından yapılan keşin maliyet hesabı doğrultusunda davalıdan talep edilen alacağa ilişkindir.
 
@@ -119,6 +129,8 @@ Hukuk Dairesi'nin 20/01/2022 tarih ve 2021/6310 E - 2022/185 K sayılı ilamınd
 
 ## İstanbul BAM 45. HD 2024/273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013570700)
+
 Bilindiği üzere, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) yürürlüğe girdiği 01.11.2011 tarihinden sonra 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun (TTK) 5. maddesinde 6335 sayılı Kanun ile değişiklik yapılmış ve ticaret mahkemeleri ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki iş bölümü ilişkisi olmaktan çıkarılıp görev ilişkisine dönüştürülmüştür. Büyükçekmece 4. Asliye Hukuk Mahkemesi'nce yapılan yargılama sonucunda davanın kooperatif hissesinin satışı nedeniyle açılan tapu iptal ve tescil talebine ilişkin olduğu yönünde tespit yapılmış ise de, bu tespitin dosya kapsamına göre yerinde olmadığı anlaşılmaktadır. Davaya konu uyuşmazlıkta, davacı vekilince sunulan dava dilekçesinde, davalı kooperatif adına kayıtlı uyuşmazlık konusu olan bağımsız bölümün diğer davalı ile yapılan harici taşınmaz satış sözleşmesi ile devralındığı ve davalı ... 'ın taşınmaz hissesini davacıya satmayı ve kooperatiften tapuyu alarak davacıya devir ve tescil etmeyi teklif ettiği belirtilerek işbu bağımsız bölümün davacı adına kayıt ve tesciline karar verilmesi talep edilmiştir.
 Her ne kadar, davalı kooperatif vekili tarafından sunulan cevap dilekçesinde, davacının üyelik hakkının devraldığı iddia edildiği belirtilmiş ise de , sunulan dava dilekçesinde ve dosya içerisinde yer alan beyan dilekçelerinde davacının, kooperatif üyeliğinin devrine ilişkin herhangi bir talebin ve iddiasının bulunmadığı, tapu iptal ve tescil talebinin davalı ... ile davacı arasında düzenlenen 19.10.2010 tarihli harici taşınmaz satış sözleşmesine dayandığı anlaşılmakla, konu davada görevli mahkemenin Asliye Hukuk Mahkemesi olduğu anlaşılmaktadır. Bu durumda yapılan mahkemenin görevsizliği nedeniyle 6100 sayılı HMK'nin 114/1.c ve 115 maddeleri uyarınca davanın usulden reddi yerine yazılı olduğu biçimde işin esası hakkında karar verilmiş olması yerinde değildir.
 
@@ -127,6 +139,8 @@ Her ne kadar, davalı kooperatif vekili tarafından sunulan cevap dilekçesinde,
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun sair istinaf sebepler incelenmeksizin KABULÜ ile Bakırköy 1. Asliye Ticaret Mahkemesi'nin, 2017/950 Esas, 2020/783 Karar sayılı ve 20/10/2020 tarihli kararının 6100 sayılı HMK'nin 353/1.a.3 bendi uyarınca KALDIRILMASINA2-Dairemizin kararı doğrultusunda işlem yapılması için dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 45. HD 2024/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008150300)
 
 Dava, kooperatif üyeliğinden kaynaklı üyeliğe isabet eden dairenin tapu iptal tescili, olmadığı takdirde muadil dairenin tescili, o da olmazsa dairenin rayiç bedeline yönelik alacak ve kira kaybından doğan tazminat istemine ilişkindir.
 

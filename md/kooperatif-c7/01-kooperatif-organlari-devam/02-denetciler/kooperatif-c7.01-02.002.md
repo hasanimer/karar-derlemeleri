@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2019/726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483606600)
+
 Davacı vekili, müvekkili kooperatifin üyelerinin ihtiyaçlarını görmek amacıyla varlığını idame ettirmekte olduğunu bu amaçla üyelerden aidat topladığını, 11.05.2003 tarihli genel kurul kararında aidat bedellerini ödemeyenler hakkında ... takibi başlatılacağına ilişkin karar alındığını, davalının aidat borcu, elektrik kabloları, alt yapı masrafları, su kuyusu masrafı, taşınmazın arsasının kepçe ile temizlenmesi masraflarını ödemediğini, 4.320,00 TL asıl alacak, 71,22 TL işlemiş faiz olmak üzere toplam 4.391,22 TL'nin tahsili için ... takibi başlattıklarını, davalının haksız olarak borca itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamını davalının %20 ... inkâr tazminatına mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının dava konusu tüm taleplerinin zaman aşımına uğradığını, müvekkilinin davacı kooperatife herhangi bir borcu bulunmadığını, 04.05.2001 tarihli noter ihtarnamesi ile kooperatif üyeliğinden istifa ettiğini, artık kooperatifin istifayı kabul etmesinin veya tapunun iadesi şartına bağlanmasının mümkün olmadığını savunarak davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2018/2274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416606500)
+
 Davacı vekili, davalıların kooperatif eski yöneticileri olduklarını, kooperatifteki eksik ve hatalı imalatların yapımı konusunda dava dışı ... Ltd. şirketi ile anlaştıklarını, yapılacak iş için yükleniciye 27.906,00 TL tutarında çek ve bono verilmesine rağmen işin yarım bırakılması nedeniyle, kooperatifin 4.949,20 TL. zarara uğradığını, ayrıca ... isimli yükleniciye de bir kısım işlerin yapımı karşılığında 45.913,00 TL tutarında senet verildiğini, işin 12.950,54 TL'lik bölümünün yapılarak yarım bırakıldığını, kooperatifin 32.952,45 TL zarara uğratıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 37.901,65 TL'nin davalılardan tahsilini talep ve dava etmiş, 27.04.2007 tarihli ıslah dilekçesi ile dava tarihinden itibaren faiz isteminde bulunmuştur.
 
 Davalı ... vekili, yüklenicilere fazladan bir ödeme yapılmadığını, 1.000,00 TL dışında peşin ödeme de yapılmadığını, yükleniciye verilen 4 adet toplam 11.200,00 TL’lik çekin geri alındığını savunarak, davanın reddini istemiştir.Davalı ... vekili, yüklenici firmaya fazla ödeme yapılmadığını, 1.000,00 TL dışında peşin ödemede bulunulmadığını, yarım kalmış bir iş varsa sorumlusunun yeni yönetim olduğunu, savunarak, davanın reddini istemiştir.Davalı ..., davaya cevap vermemiştir.Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davalıların davacı kooperatifi toplam 28.361,65 TL zarara uğrattığı gerekçesiyle, bu miktarın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müteselsilen tahsiline dair kararın dairemizin 28.05.2012 tarihli ilamıyla bozulduğu bozma ilamına uyan mahkemece yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre davanın kısmen kabulü ile 4.949,20 TL alacağın davalılardan müteselsilen alınarak davacı tarafa ödenmesine, fazlaya ilişkin talebin reddine karar verilmiştir.Kararı, davacı vekili temyiz etmiştir.Mahkemece bilirkişi raporlarında zararın ortaya çıkmasında her iki tarafın da kusurlu olduğu
@@ -48,6 +52,8 @@ bildirilmesine rağmen zararın ortaya çıkmasındaki tüm kusur davacıda oldu
 Öte yandan denetçilerin davayı kooperatifi temsilen açmalarına rağmen karar başlığında davacı taraf olarak temsilcilerin gösterilmesi isabetsiz olmuştur.SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 20.03.2018 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2017/2157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367865700)
 
 Davacılar, 24.07.2010 tarihli genel kurulun, anasözleşmenin 33. maddesine göre yeterli nisap sağlanmadan toplanıp karar alındığı gerekçesiyle tescil edilmediğini, kooperatifin tasfiye halinde olması nedeniyle nisabı aranmayacağını ileri sürerek, Ticaret Sicil Memurluğu’nun tescil talebinin reddine ilişkin kararın iptali ile tescil taleplerinin kabulüne karar verilmesini talep ve dava etmişlerdir.
 
@@ -70,6 +76,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı kooperatif temsilcilerinin kar
 
 ## Yargıtay 23. HD 2016/3434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237785900)
+
 Davalılar ... ve ... vekili, davacıların dava ehliyeti olmadığını, bu nedenle davanın usulden reddinin gerektiğini, müvekkillerinin, 1998 yılı öncesine ait dönemdeki çalışmalarına ilişkin genel kurulda ibra edildiklerini savunarak, davanın reddini istemiştir.
 
 …
@@ -83,6 +91,8 @@ Bu durumda mahkemece, herhangi bir mal ve hizmet alımı olmaksızın ödeme tar
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/2809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231161800)
 
 Davacı vekili, 2050 sayılı ..... Kooperatifi ile ..... sayılı ..... Kooperatifi'nin birleşerek müvekkili kooperatifin unvanını aldığını, davalılardan ....'nun 2050 sayılı ...
 
@@ -100,9 +110,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekili il
 
 ## Yargıtay 23. HD 2016/1770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247467400)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla uygulanması gereken dava tarihinde yürürlükte bulunan 6762 sayılı TTK'nın 341. maddesi yönetim ve denetim kurulunun sorumluluğu ile ilgili davaların açılma şartlarını belirlemiştir. Bunlardan ilki genel kurulca dava açılmasına karar verilmesi; ikincisi ise, davanın kooperatif denetçileri tarafından açılmasıdır.
 
 ## Yargıtay 23. HD 2016/883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/167613700)
 
 Davacı vekili, müvekkilinin dava dışı S.S.Konut Yapı Kooperatifi'nin üyesi olduğunu, 04.10.1998 tarihinden beri adı geçen kooperatifin yönetim ve denetim kurulu üyesi olarak görev yapan davalıların, kooperatif genel kurulunda, yüklenici firma ile gizli olarak yaptıkları arsa payı karşılığı inşaat sözleşmesinin, yeterince tartışmaya açmadan kabul edilmesini sağladıklarını, bu sözleşme ile kooperatifin mevcut sosyal tesisi yıkılarak, yeni bir sosyal tesis yapılmasının öngörüldüğünü, ancak sözleşme hükümlerinin kooperatifin aleyhine olduğunu, davalıların bu durumu genel kuruldan gizlediklerini, yüklenici firmaya sözleşme karşılığı olarak verilecek arsanın değerinin alt ve üst sınırları genel kurulca belirlenmeden ihaleye çıkıldığını, bu durumun yasaya aykırı olduğunu, davalıların genel kurulda % 53 oranında kooperatife verileceği açıklanan arsayı daha düşük bir miktarda yükleniciye verdiklerini, kooperatifin 20.200,000,00 TL zarara uğratıldığını, her bir kooperatif üyesinin ise bu sözleşme nedeniyle yaklaşık 74.888,88 TL zarara uğradığını, ayrıca davalıların müşavirlik ve mühendislik firmaları ile muvazaalı sözleşmeler yaparak, iskân ruhsatı alınmamış konutların iskân ruhsatlarının
 alınacağı vaadi ile üyelerden 2.000,00'er TL para topladıklarını, oysaki bu konutların henüz iskân aşamasına gelmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 15.000,00 TL'nin davalılardan müştereken ve müteselsilen tahsilini, iskan ruhsatı alınacağı vaadi üyelerden toplanan 2.000,00 TL yönünden müvekkilinin borçlu bulunmadığının tespitini talep ve dava etmiştir.
@@ -124,6 +138,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 4. HD 2015/15364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398840300)
+
 Dava, haksız şikayet nedeniyle manevi tazminat istemine ilişkindir.
 
 …
@@ -139,6 +155,8 @@ Yukarıda yapılan açıklamalar ışığında; eldeki davada, davalının şika
 SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle davalı yararına BOZULMASINA; bozma nedenine göre davacılar ... ve ...'in temyiz itirazlarının incelenmesine yer olmadığına ve davalıdan peşin alınan harcın istek halinde geri verilmesine 28/12/2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 8. HD 2015/12919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/154429600)
 
 Davacı 3. kişi vekili, müvekkilinin adresinde 03.04.2013 tarihinde 2 adet asansör ve beyinlerinin haczedildiğini, kooperatif tüzel kişiliğinin borcundan dolayı, kat maliklerinin ortak kullanım alanı olan ve 634 sayılı Kat Mülkiyeti Yasası'na göre kooperatif üyesi bile olmayan bağımsız bölüm maliklerine ait bir malın haczedilmesinin hukuken ve fiilen mümkün olmadığını, İcra Müdürlüğü tarafından icra edilen haciz tutanağında, borç miktarının 2.983,38 TL olmasına rağmen 2 adet asansörün haczedilmesi ve muhafaza altına alınmasının hatalı olduğunu iddia ederek 03.04.2013 tarihinde haczedilen mahcuzların site yönetimine aidiyetine, bu mahcuzlar üzerindeki hacizlerin kaldırılmasına, muhafaza altına alınan mahcuzların yediemin olarak müvekkiline teslimine karar verilmesini talep ve dava etmiştir.
 
@@ -156,6 +174,8 @@ Mahkemece, borçluya yöntemince çıkartılacak açıklamalı davetiye ile dava
 SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181192900)
 
 Davacı vekili, ... tarafından hasar bedeli olarak müvekkili kooperatife ödenmek üzere gönderilen 6.018,00 TL'nin, o tarihte yönetim kurulu başkanı olan davalı N.. P.. ile bir önceki yıl kooperatif yönetiminde olup, görev süresi sona erdiği ve bir daha seçilmediği için kooperatifi temsile yetkisi bulunmayan diğer davalı tarafından bankadan tahsil edildiğini, davalıların bu parayı kooperatif hesaplarına yatırmayarak zimmetlerine geçirdiklerini ileri sürerek, 6.018,00 TL'nin bankadan çekildiği tarihten itibaren yasal faizi ile birlikte davalılardan tahsilini istemiştir.
 
@@ -180,6 +200,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı N.. P.. ve
 
 ## Yargıtay 23. HD 2015/7353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161660500)
+
 Davalı ....., ...., .... ve ... vekili, indirimli tapu harcından yararlanılabilecek süre 30.06.2009 tarihinde dolmasına rağmen, davacının tapu harcını eksik olarak 24.06.2009 tarihinde ...
 
 …
@@ -194,6 +216,8 @@ Ortakların dava açma hakları da doğrudan doğruya zarar ve dolaylı zarar du
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132719400)
 
 Davalı vekili, davaların reddini istemiştir.
 

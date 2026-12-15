@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109297500)
+
 Asliye Ticaret Mahkemesinde görülen 18.06.2017 tarihli genel kurul kararlarının iptali davasında alınan raporda bilirkişi kurulunun tespitine göre), 195 ve 105 olduğu, dava konusu genel kurul tarihinde ise ortaklar defteri kayıtlarına göre kooperatilin 97 ortağının olduğu, bu azalmanın davalı kooperatifin, tapusunu alan ortaklardan kooperatiften istifa ettiğine dair dilekçe alınmasından ve alınan dilekçelerin yönetim kurulu kararına bağlanarak kayıtlara intikal ettirilmesinden kaynaklandığı, davalı kooperatif tasfiye halinde olup tasfiye halindeki kooperatiflerin toplantı nisabı olmadığından seçimlerin ve kararların oy çokluğuyla alınması yeterli olduğu, buna göre nisabın sağlandığı, ortaklar defterinde isimleri yer almayan davacılar ..., ... ve ...'in ortak olduğu ve olumsuz oy kullandığı kabul edilse dahi seçimlerin ve kararların sonucunun değişmeyeceği, genel kurul tutanağına toplantının yapılmasına ve alınan kararlara muhalif olduğu ifadesini geçirten tek davacının ... olduğu, ancak onun da kararlara muhalif kalma sebeplerini tutanağa geçirmediği, dolayısıyla davacıların iptal davası açma şartını yerine getirmediği, genel kurul gündeminin birleşik 6. maddesinde "..., ...,..."
 adlı kişilerin seçildiği belirtilmesine karşın görevlerinin ne olduğu belirtilmemiş ise de, İstanbul Ticaret Sicili Müdürlüğü'nün gündemin ve cümlenin gelişinden görevin yönetim kurulu üyeliği ve (anasözleşmenin 86. maddesi hükmü çerçevesinde) tasfiye memurluğu olduğunu belirleyerek 11/10/2019 tarihli 9928 sayılı Türkiye Ticaret Sicili Gazetesinde tescil ve ilan ettiğini, bu şekilde bu eksikliğin giderildiği, değerlendirilmesi gereken tek kararın tasfiye bütçesinin "istifa eden ortaklardan aidat alınmadan" kabul edilmesi hakkındaki gündemin 7. maddesine ilişkin olduğu, bu ifadenin Kooperatifler Kanununun 81. maddesinde yer alan "Amacına ulaşarak dağılma sürecine girmiş olan kooperatiflerden çıkan veya çıkarılan ortağın konutu veya işyeri çıkma veya çıkarılma sebebiyle geri alınamaz; ancak, bu eski ortaklar daha sonra oluşabilecek tasfiye masraflarına katılırlar." yönündeki hüküm ile ortakların hak ve vecibelerde eşitliği hükmünü içeren Kooperatifler Kanununun 23.
 
@@ -37,6 +39,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin is
 
 ## İstanbul BAM 45. HD 2025/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110060000)
+
 Davacının istifa tarihine kadar 129,480,00 TL ödediği ve bu ödemenin muaccel olacağı 30/08/2013 tarihi itibariyle talep edilebileceği hususunun Yargıtay incelemesinden geçerek kesinleştiği, davacının bu karara müsteniden 25/05/2017 tarihinde yaptığı takiple alacağını talep ettiği, davalı kooperatif vekilinin ise geri yapılacak ödemelerin kooperatif varlıklarını tehlikeye düşürecek olması nedeniyle 3 yıla kadar ertelendiğini ve erteleme kararının 21/10/2017 tarihli genel kurulda alındığını öne sürerek itiraz ettiği, ancak davalı kooperatifin 2012 yılı bilançosuna göre 30/08/2013 itibariyle davacıya geri ödeme yapması halinde kooperatifin mevcut varlıklarının tehlikeye düşecek olduğunu ispatlaması ve bu hususta da karar alması halinde 3 yıla kadar ödeme erteleme kararının haklı ve yerinde olabileceği, bu nedenle 2013 yılı genel kurulunda alınan kararın incelenmesi gerektiği, Kooperatifler Kanunu'nun 17/2 maddesi uyarınca davalı kooperatifin 06/07/2013 tarihli olağan genel kurul toplantısının 10 nolu gündem maddesinde ''2012 bütçe dönemleri içerisinde çıkan ve çıkarılan ortağa yapılacak iade ödemelerin kooperatifimizin mevcudiyetini tehlikeye sokacak, kooperatifimizin amacını
 tehlikeye sokacak kooperatifimizin amacına ulaşmasını engelleyecek ve bütçenin bu ödemeleri yapamayacak durumda olması dolayısıyla bu ödemelerin Kooperatifler kanununun 17/2. maddesi uyarınca 3 yıla kadar ertelenmesi" kararı aldığı, 129.480,00 TL'nin davacıya geri ödenmesi halinde davalı kooperatifin varlıklarının tehlikeye düşecek olup olmadığı ve dolayısıyla kooperatifin faaliyet amacını engelleyebilecek nitelikte bir ödeme olup olmayacağı hususunun değerlendirilmesi bakımından davalı kooperatifin ticari defterlerinin incelenmesi istenmiş ise de, davalı kooperatifin 2012 yılı ticari defterlerinin İstanbul Anadolu 26.
 
@@ -46,6 +50,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istina
 
 ## İzmir BAM 11. HD 2025/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107530100)
+
 Dosyaya getirtilen tapu kayıtlarına göre, ... İli, ... İlçesi, ... Mahallesi, ... ada, 1 parselde yer alan E bloktaki 18 nolu bağımsız bölüm numaralı taşınmazın, 26.08.2004 tarihinde, kat irtifakı tesis edilmek suretiyle ... Kooperatifi adına tescil edildikten sonra, 06.12.2007 tarihinde ferdileşme yoluyla ... adına tescil edildiği, işbu taşınmazın 12.06.2017 tarihinde ise davalı ... isimli şahısa satışının yapılmış olduğu görülmüştür. Kooperatif adına kayıtlı olan konutun, ferdileşme yoluyla ... adına tescil edilmesinden, davalı ...'ın, davacı kooperatife ortak olduğunun anlaşıldığı, 03.03.2016 tarihinde Karşıyaka 2. İcra Müdürlüğü'nün 2016/3693 sayılı dosyası üzerinden, ... aleyhine icra takibi başlatılarak 29.600,00 TL asıl alacak yönünden takibe girişildiği, işbu alacağın, 08.03.2015 tarihinde yapılan genel kurul toplantısında gündemin 11. maddesinde alınan seviye farkı kararı ile gündemin 16. maddesinde alınan aidat kararına dayandığı görülmüştür.
 
 …
@@ -53,6 +59,8 @@ Dosyaya getirtilen tapu kayıtlarına göre, ... İli, ... İlçesi, ... Mahalle
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2025/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111149400)
 
 Davalı vekili cevap dilekçesinde özetle; davacıların iddialarının tamamının yargılamayı gerektirdiğini, tedbir talebinin yersiz olduğunu; davacılardan ... hakkında işbu davadan önceki bir tarihte kooperatif temsilcisi seçilmesine ilişkin kooperatif genel kurul kararının iptali yönünde Ayvacık Asliye Hukuk Mahkemesinin 2019/286 E.sayılı dosyası ile dava açıldığını, aynı zamanda Ticaret Bakanlığı tarafından da inceleme başlatıldığını, anılan dava dosyasının bekletici mesele yapılması gerektiğini, davacıların iptali istenen karar için muhalefet şerhi vermediklerini, muhalefet şerhi aranmayan hallere ilişkin şartların da bulunmadığını, davacıların Koop.
 
@@ -75,6 +83,8 @@ Davacı ... vekilinin istinaf itirazlarının KABULÜ ile; Karşıyaka Asliye Ti
 
 ## Adana BAM 9. HD 2025/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105847300)
+
 Davalı ... Başkanlığı vekilinin cevap dilekçesinde özetle; müvekkili Belediye'ye karşı açılan işbu davanın taraflarına yönetilmesinin mümkün olmayacağından husumet yönünden reddinin gerektiğini, zamanaşımı yönünden ise Yönetim Kurulu üyelerinin şirkete karşı açacakları tazminat davalarının 26 BK 126/4 uyarınca 5 yıllık zamanaşımı süresine tabi olduğunu ve bu sürenin geçmiş olduğunu belirterek zamanaşımı ve husumet yönünden davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -95,6 +105,8 @@ Bu durumda; genel kurul, yönetim kurulu ve denetçiler yetkileri sınırlandır
 
 ## Kayseri BAM 6. HD 2024/2400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094489500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından açılmış olan davayı kabul etmediklerini, davacının haksız davasının reddini istediklerini, davacı kooperatifin ana sözleşmede değişikliğe giderek 61/e maddesinde konutların tamamının yapımı tamamlanmadan önce kendisine konutu tahsis edilmiş ve tamamlanmış olan ortağın kat mülkiyeti tapusunu alarak ayrılmak istemesi halinde kesin maliyet bedelinin belirlenerek tapusunun verilebileceğinin belirtildiğini ve bu kapsamında da yapımı tamamlanan konutların 2010, 2011 ve 2012 yıllarında yapılan genel kurullarda alınan kararlar ile kesin maliyet bedellerinin çıkarılıp üyelere tebliği ve ödenmesi halinde tapularını alarak ilişiklerinin kesilebileceği yönünde genel kurul kararları alındığını, müvekkilinin de buna dayanarak kesin maliyet bedelini ödediğini ve tapusunu aldığını, bu durumda yukarıda belirtilen yasada aranan şartların sağlandığı ve bu kapsamda müvekkilinden kesin maliyet talep edilemeyeceğini, hatta müvekkilinin kooperatif ile ilişiği kesildiği ve üyeliğinin sona erdiğinin açık olduğunu, bu sebeple aidat alacağının talep edilmesinin mümkün bulunmadığını, davacı kooperatifin yıllar sonra aidat alacakları ödenmediğinden
 bahisle dava açmasının kötüniyetli olduğunu, zira aidat borcu olup ödemeyen kooperatif üyelerine kooperatifin ihraç prosedürünü uygulayabileceğini, davacının ise aidat ödenmesi noktasında eldeki dava açılana kadar bir talepte bulunmadığı gibi ödenmediğinden bahisle ihraç prosedürünü de uygulamadığını, kooperatifin de kesin maliyeti ödeyen üyeye tapusunu verdikten sonra üyeliğinin sona erdiğini zımnen kabul edip bu yönde hareket ettiğini, davacının davasını kesinlikle kabul etmemekle birlikte müvekkilinin tapuyu aldıktan sonra davacı kooperatif tarafından hazirunlarda müvekkilinin ismine yer verilmediği ve genel kurullara davet edilmediği için aidat alacağının müvekkili nezdinde muaccel olmadığını, genel kurullarda alınan aidat kararlarından müvekkili hazirunlarda yer almadığı için haberdar olduğu şeklinde yorumlanarak aidat hesabı yapılamayacağını, Yargıtay 23.
 
@@ -108,6 +120,8 @@ Sayılı sayılı ilamında üyeliğinin devam ettiği sürece üyenin parasal y
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 16/09/2024 tarih ve 2024/430 E - 2024/825 K sayılı kararın KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/1880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072347700)
 
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
@@ -124,6 +138,8 @@ Maddede dörtten az olmamak üzere ortakların en az 1/10'u tarafından genel ku
 HMK'nın 353/1-a.6 md. gereğince, Kayseri 2. Asliye Ticaret Mahkemesi'nin istinafa konu edilen 11/06/2024 tarih ve 2022/4 E - 2024/596 K sayılı kararın KALDIRILMASINA …
 
 ## İzmir BAM 4. HD 2024/1830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065338400)
 
 Davalı vekili cevap dilekçesinde özetle;davacı tarafından 13/07/2021 tarihli ... İli ...
 
@@ -161,6 +177,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uy
 Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/1808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068472000)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Davalının müvekkili kooperatifin üyesi olduğunu ve kooperatiften ferdileşme suretiyle taşınmaz temin ettiğini, kooperatifin halen tasfiye sürecine giremediğini, 10 yıldan fazla süredir kooperatife üye olan kişilere ve 15 yıl önce arsasını kat karşılığı devreden arsa sahiplerine konutunu teslim edemediğini, kooperatifin iflasa sürüklendiğini, mağdur üyelerin bir araya gelerek konutların yapımı ve teslimi ile önceki dönemlere ait borçların ödenmesi için çabaladıklarını, kooperatiften taşınmaz temin eden üyelerden kesin maliyet bedelinin alınmadığının anlaşıldığını, buna ilişkin Asliye Ticaret Mahkemelerinde 160'dan fazla dava açıldığını ve davaların kabulüne karar verildiğini, davalının 2003 yılı ocak ayından 2023 yılı nisan ayına kadar ödemesi gereken aidat borcunun hesaplanmasını davalının kooperatiften temin ettiği ... ili ...
 

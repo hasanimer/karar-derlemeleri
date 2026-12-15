@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785215900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, davacı kooperatifin takip tarihi itibarıyla 4.371,57 TL aidat ve 1.755,95 TL gecikme faizi olarak toplam 6.127,52 TL alacağının bulunduğu gerekçesiyle davanın kabulü ile davalının takibe itirazının iptaline, taleple bağlı kalınarak takibin toplam 6.209,91 TL alacak yönünden devamına, 6.209,91 TL asıl alacağın % 20'si tutarında icra tazminatına hükmedilmesine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Açıklanan nedenler ile davalı vekilinin istinaf başvurusunun kabulü ile kar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 5. Asliye Ticaret Mahkemesi 2018/378 Esas, 2018/1452 Karar ve 20/12/2018 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782628500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " Davacı Kooperatifin her üç dosyada da Kooperatif aidat alacağının icra takibine konu edildiği görüldüğünden uzman bilirkişi tarafından kooperatifin aidat isteme hakkı bulunup bulunmadığı, bulunuyor ise taleplerin yerinde olup olmadığı yönünde inceleme yaptırılarak, davacı tarafın aidat istemekle haklı bulunduğu ve aylara göre saptanan alacak karşısında davalı itirazları yerinde bulunmayarak iptali gerektiği, her ne kadar davacı tarafça inkar tazminatı istenmiş ise de davalı tarafın kooperatifin geriye dönük aidatları topladığı buna hakkı olmadığı düşüncesiyle inkarda bulunduğu anlaşıldığından yargılama sonucu subuta erdiği " gerekçesiyle asıl ve birleşen davaların kabulü ile davalının takip dosyalarına yaptığı itirazların iptaline, asıl alacaklara takip tarihindeki ticari avans faizin uygulanmasına, icra inkar tazminatı taleplerin reddine karar verilmiştir.
 
@@ -48,6 +52,8 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davalı vekilinin istina
 
 ## İstanbul BAM 45. HD 2022/681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786456700)
+
 Kooperatif ana sözleşmesinin 24/2. maddesi ''Ortak sayısı 1000'i geçtiğinde her ortak en çok 9 olmak üzere 1'den fazla ortağı temsil edebilir.'', 33. maddesinin 1. fıkrası "Genel kurulun toplanabilmesi ve gündemdeki konuları görüşebilmesi için, kooperatife kayıtlı ortaklardan genel kurula katılma hakkına sahip olanların en az 1/4'ünün şahsen veya temsilen toplantıda hazır bulunması şarttır. İlk ve müteakip toplantılarda da aynı nisap aranır. Genel kurulda kararlar, ortaklar cetvelinde imzası bulunanların yarıdan fazlasının oyu ile alınır.'', 42/3 maddesi "Yönetim kurulunun asil ve yedek üyeleri, genel kurulda en çok oyu alanlar arasından sıra ile belirlenir. Oylarda eşitlik halinde kuraya başvurulur.", denetim kurulu seçimine ilişkin 52.maddesinin 2.fıkrası "Bu ana sözleşmenin 4.maddesinin 3 üncü ve 4 üncü fıkraları hükümleri denetim kurulu üye seçimlerinde de uygulanır." hükümlerini içermektedir. Kooperatif ana sözleşmesinde, 1163 sayılı yasanın 48.maddesine paralel bir düzenleme mevcut değildir.
 Yönetim kurulu ve denetim kurulu seçimlerinde ana sözleşmenin 24/2 maddesinin esas alınması ise Kanunun 48. maddesindeki organ seçimlerinde her ortağın en fazla bir ortağı temsil edebileceği hükmüne aykırı olup, bu durumda uygulanacak düzenleme anasözleşmenin 24/2 maddesi değil, 1163 sayılı Kanunun 48.maddesidir. Yönetim kurulu ve denetim kurulu seçimlerinde toplantı ve karar nisabının bu hüküm esas alınarak değerlendirilmesi gerekmektedir. Yargıtay 23. Hukuk Dairesinin 2014/10664 E. 2015/6310 K. sayılı 06/10/2015 tarihli ilamı; "...Somut olayda, kayıtlı 3799 ortaktan 210 asaleten, 891 vekaleten olmak üzere toplam 1101 ortağın katılımı ile toplantıya başlandığı anlaşılmakla birlikte, iptali istenen 8 nolu maddeden bir önceki gündem maddesi olan 7 nolu maddenin görüşülmesine 1093 sayıda ortağın katıldığı, bir sonraki gündem maddesi olan dava konusu 8 nolu maddenin görüşülmesi sırasında ayrı bir sayım yapılmadığı ve çekimser oy kullanıldığı tespitine yer verilmediği, dolayısıyla diğerlerinin toplantı salonunu terk ettiği anlaşıldığından, dava konusu 8 nolu gündem maddesinin görüşülmesine asaleten ve vekaleten toplam 1093 ortağın katıldığının kabulü gerekir.
 
@@ -60,6 +66,8 @@ Aksini iddia eden davacının bunu ispatlaması gerekir ise de, davacı tarafça
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787370100)
 
 Dava, kooperatif üyeliğinden ayrıldığının tespiti ile ortaklıktan çıkma payının ödenmesi istemine ilişkindir.
 
@@ -76,6 +84,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2022/661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771557900)
+
 İlk defa bildirilen adres, adres kayıt sistemindeki adres olsa dahi, tebliğ evrakının Kanunun 10. maddesine göre normal bir şekilde çıkarılması, Kanunun 20 ve 21. maddesinin birinci fıkrası ile Tebligat Yönetmeliğinin 29. maddesince muhatap lehine olan araştırmalar yapılarak tebligatın kendisine ulaşması ve bilgilendirme işlemlerinin yerine getirilmesi gerekir. Tebligat Kanununun 21. maddesinin birinci fıkrasına göre kendisine tebligat yapılacak kimse veya onun adına tebligatı almaya kanunla yetkili kılınanlardan hiç birisi gösterilen adreste bulunmaz veya tebellüğden çekinirse tebliğ memuru tebliğ olunacak evrakı o yerin muhtar veya ihtiyar heyeti azasından birine yada memuruna imza karşılığı teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine bildirir. İhbarnamenin kapıya yapıştırıldığı tarih tebliğ tarihi sayılır.
 Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 30. maddesinin birinci fıkrası uyarınca, adres kayıt sistemindeki yerleşim yeri adresine meşruhat verilerek çıkarılan tebligatlar hariç olmak üzere, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbirinin gösterilen adreste sürekli olarak bulunmaması durumunda tebliğ memurunun, adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti veya meclisi üyeleri, kolluk amir ve memurlarından araştırarak beyanlarını tebliğ mazbatasına yazıp imzalatması, imzadan çekinmeleri halinde bu durumu yazarak imzalaması gerekeceği; ikinci fıkrasında muhatap ölmüşse veya gösterilen adresten sürekli olarak ayrılmış ve yeni adresi de tebliğ memurunca tespit edilememişse tebligat evrakının, tebligatı çıkaran mercie geri gönderileceği belirtilmiştir. Davalı kooperatif tarafında Beyoğlu ...
 
@@ -90,6 +100,8 @@ Davacı tarafından bu ihtarnamenin tebliği üzerine, ihraç kararına esas te�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786653300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Davaya konu "15 nolu dairenin bir başkası adına haksız ve kötü niyetli olarak tescili" olayını da içeren davacı ...
 
@@ -107,6 +119,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı ... vekilinin
 
 ## İstanbul BAM 45. HD 2022/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776540000)
+
 Davaya konu uyuşmazlıkta; icra takibi dayanağını 01.10.2007 vade tarihli alacağın oluşturduğu belirtilmiş olup bu döneme ilişkin alacağın mevcut olup olmadığı, alacağın bulunması halinde davacının sorumlu tutulduğu miktarın bilirkişi raporunda açıklığa kavuşturulması gerekmektedir. Yukarıda belirtilmiş olduğu üzere davalı kooperatifin 25.06.2006 tarihli genel kurul toplantısının 13. Gündem maddesi kapsamında daire başına ödenecek toplam tutarın 13.900 TL olarak belirtildiği ve bu haliyle davacının yaptığı ödemenin tenzili ile bakiye 8.900 TL'lik borcu kaldığı belirtilmiş ise de, takipteki vade tarihi nazara alınmak suretiyle davacının kooperatif aidat borcu varlığının hiçbir şüpheye mahal bırakılmaksızın tespit edilmesi gerekmektedir. İş bu nedenle, davalı kooperatifin 25.06.2006 tarihli genel kurul toplantısına ait tüm belgelerin eksiksiz olarak dosya arasına alınarak takibe konu ödeme emrinde belirtilen'' 8.900,00 TL'lik 01.10.2007 vade tarihli diğer alacak (kooperatif 150 no'lu üyelik alacağı) alacağın hangi alacak kalemlerine dayandığı da araştırılarak davacının menfi tespit davası açmasında haklılık durum ve oranının incelenmesi gerekmektedir.
 Aynı zamanda, dosyaya ibraz edilen İstanbul Anadolu 3. İcra Hukuk Mahkemesi'nin 2017/738 esas, 2018/661 karar sayılı ilamı ile İstanbul Bölge Adliye Mahkemesi 20. Hukuk dairesinin 2019/696 esas 2019/2391 karar sayılı ilamı incelendiğinde, uyuşmazlığa konu takip dosyasında usulsüz tebliğ şikayeti iddiasının yerinde olduğu ve Tebligat Kanununun 32. Maddesi gereğince davacının usulsüz tebliğden haber olduğu 16.06.2017 tarihine göre tebliğ tarihi tespitine karar verildiği anlaşılmaktadır. Bu haliyle davacı vekilinin davanın konusuz kaldığı yönündeki beyanının karşılanmasına yönelik anılan iş bu dava dosyası incelenmek suretiyle varılacak sonuç çerçevesinde karar ihdası yoluna gidilmelidir.
 
@@ -117,6 +131,8 @@ Kötü niyet tazminatı yönünden yapılan inceleme: Davacı (borçlu ) lehine 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ve davalının tarafın istinaf başvurusunun KABULÜNE,2-İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2017/733 Esas, 2018/943 Karar sayılı ve 19/09/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781730900)
 
 Dava, kooperatif aidat borcundan kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -143,6 +159,8 @@ Davacı tarafça, iki adet makbuz dışındaki diğer ödemelerin banka havalesi
 Birleşen davada davalılar vekillerinin istinaf taleplerinin KABULÜ ile, Konya ..Asliye Ticaret Mahkemesi'nin 10/07/2019 tarih, ... Esas- .... Karar sayılı KARARININ KALDIRILMASINA …
 
 ## Adana BAM 5. HD 2021/1861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690387400)
 
 İlk Derece Mahkemesince davanın reddine karar verildiği görülmüştür.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 5. HD 2024/1797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105479300)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 …
@@ -36,6 +38,8 @@ Dava, sözleşmeden kaynaklı alacak istemine ilişkindir.
 
 ## İstanbul BAM 13. HD 2024/1687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084735700)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 18/11/2021 tarih ve 2021/410 Esas- 2021/901 Karar sayılı kararında; "Mahkememizce yapılan yargılama sonrasında 21/02/2019 tarih, 2014/848 Esas, 2019/144 K sayılı kararla davanın kısmen kabulüne karar verilmiş, verilen karar taraf vekillerince istinaf edilmiştir. İstanbul BAM 13.
 
 …
@@ -49,6 +53,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun k
 
 ## İstanbul BAM 45. HD 2024/1655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101200000)
+
 Zira dava konusu zarar miktarı olan 2.738.767,95 YTL'nin bankanın iflasına ne şekilde etkili olduğunun özel ve teknik bilgiyi gerektirmesi nedeniyle ancak bu konuda uzman bilirkişi heyetinden rapor alınarak tespit ettirilmesi gerektiği açıktır.
 Ayrıca dosyada yer alan 03/08/2009 tarihli bilirkişi heyet raporunda; zararın bazen her biri tek başına zararı meydana getirmeye elverişli birden fazla fiilin meydana gelmesi ile oluşabileceği, bu takdirde "yarışan illiyet" (...) söz konusu olacağı, bazen de her biri tek başına sonucu doğurmaya elverişli olmayan birden fazla sebebin bir araya gelmesi sonucu da ortaya çıkabileceği, bu takdirde "ortak illiyetten" (...) bahsedileceği, bankanın iflası veya Fona devrinin çoğu zaman tek bir karar veya işlemle değil, birbirini izleyen karar ve işlemlerin sonucunda meydana geldiği, bazı işlem ve kararlar tek tek ele alındığında bunların Bankanın iflasına veya Fon'a devrine sebep olmaları mümkün değil ise de bu karar ve işlemler dolayısıyla meydana gelen zararlar toplandığında bankanın Fona devrine neden olabileceği, bu nedenle bankanın Fona devrine neden olan zarar verici olay tek başına değil, diğer zarar verici fiil ve işlemlerle birlikte değerlendirilmesi gerektiği ayrıntılı olarak açıklanmıştır.Yargıtay Hukuk Genel Kurulu'nun 2022/3-508 E.
 2023/226 K. sayılı ilamında belirtildiği üzere bilirkişi raporu mahkemenin uyuşmazlığı çözerken kullandığı kanıtlardan biri olup hakim, bilirkişinin oy ve görüşünü öteki kanıtlarla birlikte serbestçe değerlendirir. Bilirkişi incelemesi sonucu alınan görüş bir takdiri delil olduğundan hakim gerekçelerini açıkça ortaya koymak suretiyle bilirkişi raporunun aksine de karar verebilir (Murat Atalı/İbrahim Ermenek/Ersin Erdoğan; Medeni Usul Hukuku, Ankara 2019, s.536). Hakimin bu konudaki takdir hakkını rasyonel esaslara göre kullanması yeterlidir. (İlhan E.
@@ -58,6 +64,8 @@ Ayrıca dosyada yer alan 03/08/2009 tarihli bilirkişi heyet raporunda; zararın
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 1. Asliye Ticaret Mahkemesi'nin 2002/1367 E. 2022/1049 K. sayılı ve 22/12/2022 karar tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2024/1403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068940400)
 
 İspat yükü üzerinde bulunan davacı, yukarıda da açıklandığı üzere öncelikle çeklerin yetkili hamili olduğunu ve çekin rızası dışında elinden çıktığını, sonrasında ise davalının çeki iktisapta kötüniyetli veya ağır kusurlu olduğunu kanıtlamak zorundadır. İncelenen soruşturma dosyası içeriğine göre çeklerin davacının elinden rızası dışında çıktığı anlaşılmaktadır. 25.000-TL bedelli çekte davacı lehdardır. Çek üzerinde davacı kaşesi üzerine atılmış bir imza bulunmakta ise de, davacı vekilince bu imzanın sahte olduğu ileri sürülerekAnadolu 10. İcra Hukuk Mahkemesinde dava açıldığı bildirilmiş, ancak mahkemece bu dosyanın akıbeti araştırılmamıştır. 6.000-TL bedelli çekte ise davacı lehtar veya ciranta olarak yer almamaktadır.
 Bu durumda her iki çek bakımından davacının yetkili hamil olup olmadığının tespiti gerekmekte olup, davacının ticari defter ve kayıtları üzerinde bilirkişi incelemesi yaptırılarak, çeklerin davacının ticari defterlerine kayıtlı olup olmadığı, kayıtlı ise ne suretle yansıtıldığı tespit edilerek, davacının yetkili hamil olup olmadığı açıklığa kavuşturulmalıdır.Yine 6361 sayılı yasanın 9/2. maddesi; faktoring şirketinin, BDDK tarafından belirlenen usul ve esaslar çerçevesinde, kambiyo senetlerine dayalı olsa bile, bir mal veya hizmet satışından doğmuş fatura ile tevsik edilemeyen alacaklar ile yine BDDK tarafından belirlenen usul ve esaslar çerçevesinde tevsik edilemeyen mal veya hizmet satışına bağlı doğacak alacakları devir alamayacaklarını ve tahsilini üstlenemeyeceklerini öngörmektedir. Bu nedenle faktoring şirketleri ancak gerçek ve fatura ile tevsik olunan mal veya hizmet satışına dayalı olan alacakları devralabilirler.
@@ -81,6 +89,8 @@ Uyuşmazlığın çözümü bakımından davacıya ait antepfıstığı ağaçla
 
 ## Kayseri BAM 4. HD 2024/1166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087742100)
+
 Davalı ... vekili tarafından sunulan cevap dilekçesinde özetle:; davacı ile müvekkilinin arasında herhangi bir yazılı sözleşme olmadığını, müvekkili ile davacı şirketin cam balkon, tente ve çelik kapalı alan işlerinin yapılması hususunda anlaştıklarını, müvekkilinin 2015 yılında söz konusu işleri eksiksiz olarak tamamlamış olduğunu, bu işler karşılığında müvekkiline verilen 2 adet 10.000,00-TL tutarındaki bonoların ödenmediğini, 18/11/2016 yılında davacının talebi üzerine işletmesindeki cam balkon ve tentelerin bakımlarının yapıldığını, arızaların giderildiğini ve tutanak altına alındığını, işlerin tesliminden 4 yıl sonra gerçekleşen fırtına sebebiyle meydana gelen zarardan müvekkilinin sorumlu tutulamayacağını, delil tespiti yapan bilirkişi raporunu dayanarak yapılan işlerin ayıplı olduğunun kabul edilemeyeceğini, müvekkilinin olayda herhangi bir kusurunun bulunmadığını, oluşan zararın sebebinin doğal afet olduğunu, tesisin bulunduğu konum itibariyle bu tür fırtınalardan etkilenme ihtimalinin olduğunu, 15/01/2019 tarihindeki fırtınanın gerçek şiddetinin belirlenmesinin gerektiğini, 2 yıllık zaman aşımı süresinin dolduğunu beyanla müvekkili aleyhinde açılan davanın reddine karar
 verilmesini talep etmiştir.
 
@@ -98,6 +108,8 @@ Kayseri 1. Asliye Ticaret Mahkemesi'nin 06/06/2022 gün ve 2019/760 E. 2022/451 
 
 ## İstanbul BAM 14. HD 2024/1037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049568900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...davalı ...' nin duruşmada davacının toplantıda hazır bulunmadığına ilişkin ikrarı ve cevap dilekçesinde kararı tek başına aldığına ilişkin anlatımı, HMK md.
 
 …
@@ -109,6 +121,8 @@ HMK'nın 208. 211. ve 217. maddelerine göre imza incelemesi yapılması gerekme
 HÜKÜM: Yukarıda açıklanan gerekçelerle;Davalılar vekili tarafından ileri sürülmüş olan istinaf başvuru nedenleri yerinde görülmemekle birlikte, HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca ilk derece mahkemesinin istinafa konu kararının resen düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 16. HD 2024/1012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037218000)
 
 …
 
@@ -145,6 +159,8 @@ Davacı vekilinin istinaf başvurularının kabulü ile; 6100 sayılı HMK’nı
 
 ## İstanbul BAM 43. HD 2024/894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050405800)
+
 …
 
 : Dava, taraflar arasında düzenlenen "... Yat Poliçesi" kapsamında davacıya yapılan eksik ödemenin tahsili için başlatılan ilamsız icra takibine yönelik itirazın iptali istemidir. İlk derece mahkemesince dosyaya toplanan deliller ile davanın kabulüne karar verilmiş, davalı tarafça istinaf yasa yoluna başvurulmuştur. İstinafa gelen uyuşmazlık temelde davacının hasar gören teknesine takılan parça sebebiyle "kıymet kazanma tenzili" uygulanmasının poliçe kapsamında mümkün olup olmadığı noktasındadır. Davacı tarafça davalı hakkında İstanbul Anadolu ... İcra müdürlüğünün ... E. Dosyası ile " ... nolu ... Yat Poliçesi eksik ödenen tazminat bedeli " borcun sebebi gösterilerek 1.923, 00 USD alacağın tahsili istemiyle ilamsız icra takibi başlatıldığı, davalının itirazı üzerine takibin durduğu ve eldeki itirazın iptali davası açıldığı görülmektedir.Davacı ile sigortalısı arasında 04/08/2016-2017 tarihlerini kapsar ... isimli tekne için ... Yat Poliçesinin 02/08/2016 tarihinde tanzim edildiği anlaşılmaktadır.
@@ -161,6 +177,8 @@ Mal sigortalarında zararın giderilmesi ve kapsamı konularında, her poliçeni
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037258900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 06/10/2021 tarih 2018/723 Esas - 2021/655 Karar sayılı kararında; "Dava, İİK m.67'de düzenlenen itirazın iptali davasıdır. Davacı vekili, davacı ile davalı arasında araç satışı ilişkisi olduğunu, davacı tarafından davalıya filo indirimi kapsamında piyasa fiyatlarının altında araç satıldığını, davalının bu araçları belirli bir süre ve belirli bir kilometreye erişmeden önce 3.
 

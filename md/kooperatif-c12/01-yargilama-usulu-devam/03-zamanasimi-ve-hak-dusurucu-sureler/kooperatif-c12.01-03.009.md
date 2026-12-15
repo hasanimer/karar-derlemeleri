@@ -38,6 +38,8 @@ Alacaklı, dava veya def’i yoluyla mahkemeye veya hakeme başvurmuşsa, icra t
 
 ## Ankara BAM 27. HD 2025/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118032700)
+
 Davalı ... A.Ş vekili dilekçesinde özetle; öncelikle alacak miktarının net olarak bildirilmesine rağmen davanın belirsiz alacak davası olarak açıldığını, bu nedenle davanın hukuki yarar yokluğundan reddini talep ettiklerini, davaya konu 60657 ada, 2 parselde bulunan 17050 m2'lik arsayı ...nin tahsis almış olduğunu, inşaat projesinin hazırlatılarak yapı ruhsatının alındığını, ihaleye çıkan arsaya en uygun teklifi ...
 
 …
@@ -54,6 +56,8 @@ sayılı kararının HMK’nın 353/1-a. 6 maddesi gereğince kaldırılmasına 
 
 ## İstanbul BAM 45. HD 2025/169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122643800)
+
 Maddesi ile kabul edilen "kooperatif ortaklarının geriye dönük tüm borçları hakkında %2 faiz oranı uygulanması kararı " dikkate alınarak aylık %2 gecikme faizi uygulanmamış ise de TBK 120/2 maddesindeki sınırlamaya dikkat edilmediği görülmüştür. Ancak bu husus davacı tarafça istinaf konusu yapılmadığından eleştiri konusu yapılmıştır. Ayrıca aidat borçları yönünden ilgili dönemlere ait genel kurullarda farklı oranlarda gecikme faizi alınmasına karar verilmiş ise de en son 10/10/2021 tarihli Genel Kurul'da geriye dönük tüm borçlar hakkında %2 oranında faiz uygulanmasına karar verilmekle, söz konusu genel kurul kararı iptal edilmedikçe tüm ortakları ve davalı kooperatif yönetimini de bağlayacağından davalı kooperatifin bu yöndeki istinaf nedeni yerinde görülmemiştir.Belirtilen yasal düzenlemeler ve açıklamalar doğrultusunda somut olay değerlendirildiğinde; daire bedeli yönünden, karar defterinde herhangi bir vade belirlenmemekle birlikte davacının parasal yükümlülüklerini yerine getirmesi için Kartal 4. Noterliği'nin 11/03/2020 tarihli birinci ihtarnamesi haricinde TBK'nın 117. maddesi hükmüne uygun temerrüt ihtarı gönderildiği davalı tarafça ispatlanamamıştır.
 Davalı kooperatif vekili birinci ihtarnamenin 27/07/2020 tebliğ edildiğini ileri sürmüştür. Buna göre, hükme esas alınan bilirkişi raporundaki hesaplamaya yönelik davacı tarafın istinafı bulunmadığı gözetilerek davalı lehine olacak şekilde davacı tarafça yapılan tüm ödemeler daire bedelinden düşülmesi durumunda hatta 26.06.2016 tarihli, 2015 Yılı Olağan Genel Kurul'da, geçmiş borcu olan ortakların temmuz 2016 tarihine kadar geçmiş dönem borçlarından doğan faiz alacaklarının silinmesine karar verilmekle söz konusu karar iptal edilmediği sürece bağlayıcı olduğu göz ardı edildiğinde bile davalı kooperatifin ( 55.000 - 29.650) 25.350,00 TL daire bedeli, birinci ihtarnamenin tebliğ tarihinden takip tarihine kadar (27/07/2020 -14/01/2021 tarihleri arası 5 ay 19 gün) 2.858,10 TL daire bedelinden kaynaklanan işlemiş faiz, 6.750,00 TL aidat bedeli, 6.777,00 TL aidat bedelinden kaynaklanan işlemiş faiz alacağı hesaplanmıştır.
 
@@ -65,6 +69,8 @@ Dilekçelerin karşılıklı verilmesinden sonra iddia veya savunma genişletile
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1- Davacı vekilinin istinaf başvurusunun HMK 353/1.b-1 bendi uyarınca esastan REDDİNE,2- Davalı vekilinin istinaf başvurusunun hükmedilen kötüniyet tazminatı yönünden KISMEN KABULÜ İLE, HMK'nın 353/1-b.2 bendi uyarınca İstanbul Anadolu 8. Asliye Ticaret Mahkemesinin 2021/754 Esas - 2023/976 Karar ve 27/12/2023 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 45. HD 2025/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112704700)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; kooperatif üyeliğinin tespiti, tapu iptali ve tesciline ilişkin davada, Bakırköy 2. ATM'nin 2016/664 E., 2017/53 K. sayılı ilamı ile davacının davalı kooperatif üyeliğinin tespitine karar verildiği, iş bu karara karşı karar düzeltme yoluna gidildiği ve Yargıtay 23.
 
@@ -120,6 +126,8 @@ Anayasa Mahkemesi somut norm denetimi sonucunda 22/06/2023 tarih, 2023/33 E. ve 
 
 ## Sakarya BAM 7. HD 2024/1393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074754300)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; terkin işleminin hukuka uygun şekilde gerçekleştirildiğini belirterek davanın reddini talep etmiştir.
 
 …
@@ -131,6 +139,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; terkin işleminin
 Tüm bu açıklamalara göre; 6102 sayılı Kanun'un geçici 7 nci maddesinin ikinci fıkrasına göre, davacı veya davalı sıfatıyla devam eden davaları bulunan şirket veya kooperatiflere bu madde hükümlerinin uygulanmayacağının düzenlendiği, dava kavramı içerisinde icra takip dosyalarının da bulunduğu, davaya konu ihya talebinin 6102 sayılı Kanun'un geçici 7 nci maddesinde öngörülen hak düşürücü süreye tabi olmadığı, davanın niteliği gereği ihya kararının amacının usulsüz terkin işleminin iptali olduğu, bu nedenle ihya ile birlikte tasfiye memuru atanmasına gerek bulunmadığı, ilk derece mahkemesi kararının usul ve yasaya uygun olduğu anlaşılmakla, davalı vekilinin istinaf isteminin reddi gerekmiştir.
 
 ## Adana BAM 9. HD 2024/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050873400)
 
 Davalı ... Naranciye ve Tarım Ürün S.S Üretim ve Paz.
 
@@ -151,6 +161,8 @@ Dava, Tazminat-Kayıt Kabul talebine ilişkindir.
 Davacı şirket, davaya konu talebini, davalı kooperatif yönünden satış sözleşmesine, davalı kiracı müflis şirket yönünden ise kira sözleşmesine dayandırmıştır. Davacı şirketin, aralarındaki satış sözleşmesine dayanarak, davalı kooperatifin bu sözleşmeye konu edimini yerine getirmediği iddiasıyla tazminat istemesi mümkündür. Gerek, davacı şirket ile davalı kooperatif arasındaki satış sözleşmesi tarihi ve dava tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 125.maddesi ve gerekse karar tarihinde yürürlükte bulunan 6098 sayılı Türk Borçlar Kanunu'nun 146.maddesi uyarınca, satış sözleşmesinden doğan alacaklar 10 yıllık zamanaşımı süresine tabi olup, davacının 12.06.2008 tarihinden itibaren 10 yıllık zamanaşımı süresi geçmeden 10.01.2011 tarihinde eldeki davayı açtığı tespit edilmiştir. Bu sebeple, davalı kooperatif vekilinin, husumet ve zamanaşımına ilişkin istinaf sebepleri yerinde görülmemiştir.
 
 ## Sakarya BAM 7. HD 2024/1366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074851300)
 
 Davalı S.S 142 Nolu Hisareyn Otobüscüleri ve Minibüsçüleri Motorlu Taşıyıcılar Kooperatif vekili cevap dilekçesinde özetle; Davacı vekilince iddaa edilen hususların haksız ve gerçek dışı olduğunu, öncelikli davacı vekilinin talep etmiş olduğu ileride artırılmak üzere 1.000,00 TL'nin 23.06.2003 tarihinden itibaren işleyecek reeskont faizi ile birlikte davalılardan tahsili talebinin zamanaşımına uğradığını, TTK m.
 

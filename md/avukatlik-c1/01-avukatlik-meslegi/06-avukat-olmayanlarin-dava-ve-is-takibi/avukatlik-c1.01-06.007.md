@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2026/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196998400)
+
 Davacılar vekili, istinaf başvuru dilekçesinde özetle;
 TMK'nın 736. maddesine göre iştira (geri alım) hakkına dayalı tapu iptali ve tescil davasında görevin asliye hukuk mahkemesine ait olduğunu, mahkemenin kabulünün aksine 28.09.2018 tarihli Uzlaşma Ve Borç Tasfiye Protokolünün geçersizliğinin iddia edilmediğini, Protokolün dava ve cevaba cevap dilekçesi kapsamında yorumlandığını, dilekçede sözleşmenin 2. maddesine atıf yapılarak buradaki hüküm gereğince devir sözleşmesinde belirtilen taşınmazların teminat olarak davalı bankaya tapuda 02.10.2018 tarihinde devredildiğine ilişkin beyanda bulunulduğunu, Protokolün 3. maddesinin ikinci paragrafına atıf yapılarak "...Anılan taşınmazlara ilişkin iştira hakkının kullanılacağı en son tarih olan 24.09.2020 tarihine kadar İİK.m.135 gereğince banka tarafından tahliye ettirilmeyerek borçluların kullanımında kalması hususunda mutabakata varmışlardır..." hükmü ile teminat olarak devredilen taşınmazların müvekkillerinin kullanımında olacağının sözleşmede düzenleneceğinin ileri sürüldüğünü, ayrıca Protokolün 6. maddesine atıf yaparak iştira hakkının kullanılması halinde ...'ın göstereceği kişiye taşınmazların devir edileceğinin yazıldığını, sürekli şekilde Protokolün inanç sözleşmesi niteliğinde
 olduğunun belirtilerek, bunun da şahsi hakka dayalı inanç sözleşmesi olarak kabul edilebileceğinin belirtildiğini, Dava konusu sözleşmede .... ve ......'nın inanan, bankanın ise inanılan olduğunu, sözleşmenin amacının ise bankaya olan borçların ödenmesi hâlinde bankaya devredilen taşınmazların sözleşme kapsamındaki geri alım hakkı çerçevesinde 24.09.2020 tarihinde geri verilmesi olduğunu, protokolün yerine getirilmesi hâlinde taşınmazların geri verilmesi gerektiğini, TBK'nın 237/2. maddesi gereği resmî nitelikte düzenlenmeyen, TBK'nın 238 ve TMK'nın 736. maddeleri gereği geri alım hakkı tapuya işlenmeyen ve bu hâliyle tescile esas olamayacak protokolün ancak şahsi hakka dayalı inanç sözleşmesi olarak kabul edilebileceğini, mahkemenin ise davacıların protokolü kabul etmediğini var saydığını, bu gerekçenin temelsiz olduğunu ve davalının dahi mahkeme gerekçesindeki kabulü savunmadığını,Davacıların iddiasının, protokolün resmî belge niteliğinde olmaması nedeniyle taşınmaz devrine esas alınamayacağı yönünde olduğunu, belgenin yukarıda belirtilen kanun hükümleri ve Tapu Kanunu 26. maddesine göre resmî belge olmadığını, tapuyu geçiren sözleşmelerin resmî şekilde yapılmasının geçerlilik
@@ -41,6 +43,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacılar vekilinin istinaf başvurusunun
 
 ## Sakarya BAM 7. HD 2025/1615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177529100)
+
 Davalılar vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının aynı zamanda münferit yetkili müdür olması sebebiyle bu davayı açmakta aktif husumetinin ve hukuki yararının bulunmadığını, ileri sürülen sebeplerin gerçeğe uygun olmadığını belirterek davanın reddine, karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ Diğer yandan; ilk derece mahkemesince taraflar arasındaki protokolün 1136 say
 Bu nedenle, anılan protokolün 2.7. maddesinin yukarıda açıklandığı üzere şarta bağlı bir sulh sözleşmesi olduğu ve eldeki davanın konusuz kalıp kalmadığının belirlenmesi için şartın gerçekleşip gerçekleşmediğinin belirlenmesi gerektiği sonucuna varılmaktadır.
 
 ## İzmir BAM 20. HD 2025/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147189100)
 
 Davacı vekili dava dilekçesinde özetle; davalılardan ...'nın maliki olduğu , davalı ... Sigortanın sigortacısı olduğu ... plakalı aracın, karşıdan karşıya geçen müvekkiline çarpması nedeni ile müvekkilinin yaralandığını, cismani zarar nedeni ile HMK 107.gereğince fazlaya ilişkin hakları saklı kalmak kaydı ile müvekkilinin ... için 100,00 TL geçici iş göremezlik, 100,00 TL sürekli iş göremezlik, 100,00 TL tedavi gideri ( ulaşım gideri dahil), 100,00 TL bakıcı gideri olmak üzere 400,00 TL maddi zararın davalı sürücü ve işleten ... yönünden kaza tarihinden itibaren davalı ... yönünden temerrüt tarihinden itibaren işleyecek yasal faizi ile tahsiline, 40.000,00 TL manevi zararın davalı ...'dan kaza tarihinden itibaren yasal faizi ile birlikte tahsiline,900,00 TL arabuluculuk taraf vekalet ücretinin yargılama gideri olarak davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -82,6 +88,8 @@ Mahkemece davanın maddi tazminat ve manevi tazminat talepleri yönünden kısme
 
 ## İstanbul BAM 12. HD 2025/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117095900)
+
 16/11/2017 tarihinde davacıyla aynı iş kolunda faaliyet gösteren davalı şirketi ortak olarak kurdukları; dava dışı ... 'ın 19/02/2013-27/10/2017 tarihleri arasında davacı şirkette "Operasyon Direktörü" olarak çalıştığı; dava dışı ...'un da 06/02/2014-07/12/2017 tarihleri arasında davacı şirkette "Saha Sorumlusu" olarak çalıştığı; her ikisinin de kendi isteğiyle işten ayrıldıkları ve akabinde davalı gerçek kişiler marifetiyle davalı şirkette çalışmaya başladıkları iddia edilmiştir.Eldeki davada davacı vekili, davalıların haksız rekabet teşkil edecek eylemleri olarak, gerçek kişi davalıların işten ayrıldıktan çok kısa bir süre sonra aynı alanda faaliyet gösteren davalı şirketi kurduklarını; ticari sır niteliğindeki müşteri listelerini haksız bir şekilde ele geçirmeye çalışarak çalışanları ayarttıklarını ve bu bilgileri temin ettiklerini; davalı şirket ana sözleşmesinin amaç ve konusunun kendi ana sözleşmesiyle aynı olduğunu; müvekkilinin müşterilerine onu kötüleyici e-postalar göndererek onları ayartmaya çalıştıklarını ileri sürmüştür.Buna göre gerçek kişi davalıların davacı şirketteki işten ayrıldıktan sonra davacı şirketle aynı alanda faaliyet gösteren davalı şirketi kurmaları
 TTK'nın 54/2'de tanımlanmış ve 55. maddede sınırlayıcı bir şekilde sayılmamış haksız rekabet hallerine girmez.Zira özel sektörde bir gerçek veya tüzel kişi organizasyonlarında çalışan kişilerin, çalıştıkları iş alanı onların meslekleri olup, mesleklerindeki sahip oldukları bilgiyi,daimi olarak çalıştıkları organizasyonda kullanmalarını beklemek, yani başka bir yerde çalışmalarını engellemek çalışma hürriyetine aykırı olacaktır. Bu nedenle iddia edilen eylem haksız rekabet teşkil etmeyecektir.Davalıların, haksız bir şekilde davacının müşteri bilgilerini ele geçirdikleri ve davacının çalışanlarını ayartmak suretiyle müşteri bilgilerini ele geçirmeye çalıştıkları iddiası da ispatlanamamıştır.
 
@@ -95,6 +103,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2024/1024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040727100)
+
 Dava; 17/01/2022 tarihli sipariş teklif formu ve 23/01/2023 tarihli uzlaşma protokolü kapsamında, davacının davalıdan bakiye satış bedeli alacağının tahsili istemine ilişkindir.
 
 …
@@ -105,6 +115,8 @@ uyarınca kaldırılmasına, dosyanın mahkemesine iadesine karar vermek gerekmi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 19. Asliye Ticaret Mahkemesi'nin 14/12/2023 tarih ve 2023/347 Esas - 2023/819 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 4. HD 2024/543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002223100)
 
 Dava, banka ve kredi kurumları aracı kılınarak dolandırıcılık eyleminden kaynaklanan zararın tahsili için başlatılan ilamsız icra takibine itirazın iptali isteğine ilişkin olup davanın kabulüne karar verilmiştir.
 
@@ -122,6 +134,8 @@ Dava, banka ve kredi kurumları aracı kılınarak dolandırıcılık eyleminden
 
 ## İstanbul BAM 44. HD 2024/23 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989997200)
+
 Bankası Hadımköy Şubesine başvurulduğu bankaca "keşidecinin bankadaki imzaları ile çek üzerindeki imzası tutmadığından işlem yapılamadığı" açıklaması olduğu yine ciro silsilesinden dava dışı ... şirketinin cirosu üzerinde ciro iptal işleminin yapıldığı ve aynı tarihte karşılıksız çekler hesabına virman edilmiş olduğu dava konusu çekin temsil yetkisi bulunmayan azil edilen ticari vekil tarafından temsil yetkisi sona erdiği ve ilan tarihinden sonra düzenlendiğinden söz konusu çekin davacı borçlu yönünden hükümsüz olduğu temsile dayanan hükümsüzlük defi mutlak defilerden olduğundan davalı cirantalara karşı da ileri sürülebileceği, davalıya çekin ileri tarihli keşide edildiği iddiasında olup bu durumun keşidecinin taahhüdünün geçerliliği yönünden önem arz ettiği bu hususta senede karşı senetle ispat kuralı ve yargıtay içtihatı gereği ileri tarihli çek keşide edilmesi olgusunun senet yahut kesin deliller ile ispatı aranacak olup bu yönde davacı yanca sunulan belgelerin değerlendirilmesi hususunda ise takdiri mahkemede olduğu belirtilmiştir. 04/10/2019 tarihli bilirkişi heyet raporunda;
 Dava konusu çekin ileri tarihli olduğunun davalılar tarafından delillerle ispatlanması gerektiği, ispat edilemediği için davalı ...’nün vekaletten azledildikten sonra çek’in keşide edildiğinin kabul edilmesi gerektiği, çekin keşide tarihinin vekalet azlinden sonraki tarihi taşıması, azlin Noterden yapılması ve gazetede ilan edilmesi ile çekin yetkisiz temsilci eli ile tanzim edilmiş olduğunun anlaşılması nedeniyle çek’in ‘’yetkisiz temsilci tarafından keşide edilmiş çek’’ olarak yorumlanması gerektiği ve bu nedenle davacının sorumlu tutulamayacağı, davacının çek nedeniyle sorumlu olmaktan kurtulsa dahi imzaların bağımsızlığı ilkesi uyarınca, çek üzerinde imzası bulunan (avalist, ciranta gibi) diğer kişilerin sorumluluklarının devam edeceği belirtilmiştir. Somut olayda, toplanan tüm deliller, bilirkişi raporu birlikte değerlendirildiğinde, davacı tarafından 12.03.2015 tarihli ve Büyükçekmece ... Noterliğin ... yev. numarası ile davalılardan ...’ye çek düzenleme konusunda vekalet verildiği, davacı tarafından 14/10/2015 tarihli Büyükçekmece Noterliğinin ...
 
@@ -131,6 +145,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı ... Tic. Ltd. 
 
 ## İstanbul BAM 16. HD 2023/1753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969588300)
+
 Davada temsil konusu incelendiğinde ise, HMK'nin 71. maddesi gereği dava ehliyeti bulunan herkes, davasını kendisi veya tayin ettiği vekil aracılığıyla açabilir ve takip edebilir. Temsilci davanın tarafı olmayıp taraf adına hareket eden kişidir. HMK'nın 52. maddesi gereği tüzel kişiler ise yetkili organları tarafından temsil edilebilecek olup, iradi temsil olarak adlandırılan vekil aracılığı ile temsilde ise davanın tarafı seçtiği bir vekil aracılığı ile dava açabilir ve davayı takip edebilir. Kendisine vekalet verilecek kişiler 1136 sayılı Avukatlık Kanunu'nun 35. maddesi gereği baroda kayıtlı avukatlardır. Vekil ile takip edilen davalarda geçerli bir vekâletname bulunması ve bu geçerli vekâletnamenin mahkemeye verilmesi de dava şartı olup, dava şartlarının bulunup bulunmadığı yargılamanın her aşamasında hakim tarafından kendiliğinden gözetilir, dava şartının noksan olduğu anlaşıldığında, hakim davayı usulden reddetmekle yükümlüdür. Bu açıklamalar ışığında somut olaya bakıldığında;
 
 …
@@ -138,6 +154,8 @@ Davada temsil konusu incelendiğinde ise, HMK'nin 71. maddesi gereği dava ehliy
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin KABULÜNE,2-İstanbul 3.Fikri ve Sınai Haklar Hukuk Mahkemesi'nin 03/03/2023 tarih ve 2021/332 Esas - 2023/39 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780456900)
 
 Değişik ifadeyle, ihtiyati tedbire karar verebilmek için iddia olunan vakıanın subutu yönünde gerçeğe yakın bir ispatın başarılması yeterlidir.TTK'nın 630. maddesinin II. fıkrasında; “Her ortak, haklı sebeplerin varlığında, yöneticilerin yönetim hakkının ve temsil yetkilerinin kaldırılmasını veya sınırlandırılmasını mahkemeden isteyebilir.” Aynı maddenin III. Fıkrasında ise; “Yöneticinin, özen ve bağlılık yükümü ile diğer kanunlardan ve şirket sözleşmesinden doğan yükümlülüklerini ağır bir şekilde ihlal etmesi veya şirketin iyi yönetimi için gerekli yeteneği kaybetmesi haklı sebep olarak kabul olunur.” denilmektedir. Somut olayda davacılar bir kısmı önceki müdür ... döneminde meydana gelen olaylar nedeniyle davalı müdürün azlini talep etmiş ve derdest dava içerisinde şirket müdürünün yönetim yetkisinin kısıtlanarak şirkete kayyım atanmasını talep etmişlerdir.
 Bu kapsamda önceki müdürün vefatından sonra taraflar arasında uyuşmazlıkların çözümü konusunda, taraf avukatlarının katılımıyla protokol düzenlendiği ve protokoldeki şartlarla davalının müdürlüğüne muvafakat edildiğini, ancak davalının müdür olarak atanmasına ilişkin olağan üstü genel kurulun tescil ve ilanından sonra protokolün davalı tarafından imzalanmadığı ve davalının hile ile diğer ortakların iradesini fesata uğrattığı ileri sürülmüştür. Davacı tarafından sunulan deliller arasında imzasız şekilde Avukatlık Kanunu'nun 35/A maddesi uyarınca düzenlenen uzlaşma tutanağı başlıklı belge bulunmaktadır. Belgenin tarafları şirket ve şirket ortaklarıdır. Belgede Bakırköy 7.Asliye Ticaret Mahkemesinin 2020/958 Esas sayılı dosyasında davacıların payına düşen ayrılma payının şirket değerinin belirlenerek ödenmesi konusunda tarafların mutabakata vardığı, şirketin belirlenen gayrimenkul ve menkulleri üzerinde yapılacak ekspertiz incelemesi sonucu bulunacak bedelin % 30'unun fesih davasından feragatten itibaren 3 ay içerisinde davacılara ödeneceği belirlenmiştir. Belge imzasız olup, bu belge şirketteki davacıların ayrılma akçesinin belirlenmesine ilişkindir.
@@ -148,6 +166,8 @@ Davalının müdürlüğe seçilmesinden önceki döneme ilişkin bu işlemler T
 HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 ve 391/3. Maddeleri uyarınca davalı vekilinin istinaf başvurusunun kabulüyle, istinafa konu ilk derece mahkemesi ara kararının kaldırılarak tedbir hakkında Dairemizce yeniden karar verilmesine kurulmasına, bu doğrultuda; 1-İlk derece mahkemesinin 24.03.2022 tarihli şirkete denetim ve onay kayyımı atanmasına ilişkin ara kararının kaldırılmasına …
 
 ## İstanbul BAM 17. HD 2021/1440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711150700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının davasını 6100 sayılı HMK'nun 107. maddesi uyarınca açıkça belirsiz alacak davası olarak ikame ettiği, bedelin açık olduğu, belirsiz alacak davasının dinlenemeyeceğinden bahisle hukuki yarar yokluğundan davanın usulden reddine karar verilmiştir.
 
@@ -166,6 +186,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 45. HD 2021/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664604300)
+
 İLK DERECE MAHKEMESİ KARARI İstanbul 5. Asliye Ticaret Mahkemesinin 2014/176 E.
 
 …
@@ -182,6 +204,8 @@ başvurulması üzerine Yargıtay 8. Hukuk Dairesi'nin 16/03/2016 tarihli 2016/3
 hakkının kısıtlandığına ilişkin davalı vekilinin itirazları değerlendirildiğinde ise; İstanbul 11. İcra Hukuk Mahkemesinin 12/01/2015 tarihli 2014/837 E. 2015/9 K. sayılı kararı ile, müflis şirket iflas idare memurları Av. ..., Av. ... ve Av....'un görevlerine İİK 227/2 maddesi uyarınca son verilmesine ve yerlerine yedek adaylar arasında bulunan Av...., Av. ... ve Av. ...'ın atanmasına karar verildiği, bilirkişi raporunun 02/04/2015 tarihinde Av. ...'a tebliği üzerine, ilgilinin iflas idare memurluğu görevinin sona erdiğini belirterek ve mahkeme kararını sunarak raporu iade ettiği, bunun üzerine bilirkişi raporunun yeni atanan iflas idare memurlarına tebliğ edildiği belirlenmekle savunma hakkının kısıtlanmadığı tespit edilmiştir. Açıklanan nedenlerle, dosya kapsamına göre ilk derece mahkemesi kararının gerekçesinde dayanılan delillerle, delillerin tartışılması sonucu ulaşılan maddi olay ve hukuki değerlendirme usul ve yasaya uygun olup resen yapılan incelemede kamu düzenine aykırı herhangi bir husus tespit edilemediğinden, davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.1 maddesi uyarınca esastan reddine karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## İstanbul BAM 13. HD 2020/1048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600518200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 28/11/2019 tarih 2017/483 Esas - 2019/1051 Karar sayılı kararında;" Davalı yanın; yetkili mahkemenin Kazakistan Mahkemeleri olduğuna dair yetki itirazı; tarafların dayandığı sözleşmedeki yetkili mahkemeye ilişkin yetki şartı mahkemenin belirli olması şartına uygun olarak düzenlenmediğinden ve muğlak bulunduğundan yerinde görülmeyen yabancı mahkeme yetki itirazının reddine karar verilmiştir. Bu kapsamda yine davalılar vekillerinin mahkememizi yetkili kılan mevzuat bulunmadığı gerekçesine dayalı yetki itirazları ''davacı yanın adresi itibariyle HMK 10 ve BK 89 gereğince mahkememiz yetkili olduğundan' reddine karar verilmiştir.
 

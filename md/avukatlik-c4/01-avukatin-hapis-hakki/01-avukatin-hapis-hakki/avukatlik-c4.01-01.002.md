@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/3122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985396600)
+
 Davacı vekili; müvekkilinin ... Barosuna kayıtlı avukat olup, davalının ... 44.
 
 …
@@ -34,6 +36,8 @@ Nitekim, Avukatlık Kanununun 34 üncü maddesinde, “Avukatlar, yüklendikleri
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964628000)
 
 2\.
 
@@ -53,6 +57,8 @@ Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885375400)
+
 Davacı vekili 19.02.2020 tarihli ıslah dilekçesiyle; 117.700 TL olan talebini 6.290 TL artırarak 123.990 TL nin 26.03.2016 tarihinden bu yana işleyecek yasal faizi birlikte tahsili talep etmiştir.
 
 …
@@ -64,6 +70,8 @@ Davacı vekili 19.02.2020 tarihli ıslah dilekçesiyle; 117.700 TL olan talebini
 Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885100200)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davacı/karşı davalının davasının kısmen kabulüne ve davalı/karşı davacının davasının kısmen kabulüne karar verilmiştir.
 
@@ -85,6 +93,8 @@ O halde mahkemece, davalı/karşı davacı avukatın yaptığı tahsilatlardan d
 
 ## Yargıtay 12. HD 2021/8149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699487600)
+
 Davacı üçüncü kişi vekili, haciz yapılan binanın borçlu tarafından kiralandığını, kira bedelinin ödenmediğini, kira alacaklarına mahsuben restorantta bulunan malların 22/01/2018 tarihli fatura ile borçludan satın alındığını, ayrıca haczedilen mallar üzerinde müvekkilinin kira alacağı nedeni ile öncelikli hapis hakkı bulunduğunu ileri sürerek davanın kabulü ile hacizlerin kaldırılmasına karar verilmesini talep etmiştir.
 
 Davalı alacaklı vekili, borçlu ile üçüncü kişi arasında muvazaalı işlemler yapıldığını, davanın reddine karar verilmesi gerektiğini savunmuştur.
@@ -96,6 +106,8 @@ Mahkemece, davacı üçüncü kişi ile borçlu arasında kiracı kiralayan ili�
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2021/4997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668986700)
 
 Davacı ... vekili asıl davada davalıların paydaş malik oldukları 239, 241, 244 ve 245 parsel sayılı taşınmazlardan vekil edeninin dava dışı paydaş olan kişilerden 16.05.2003 tarihinde tapudan paylar satın aldığını, daha sonra da anılan taşınmazlara değişik tür ve sayıda meyve ağaçları dikerek yetiştirdiğini, ancak taşınmazlarda paydaş malik olan davalılardan ...’ın müvekkiline karşı Tokat 1.
 
@@ -113,6 +125,8 @@ SONUÇ: Asıl davanın davacısı -birleşen davanın davalısı vekilinin yukar
 
 ## Yargıtay 8. HD 2021/4240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671499600)
+
 Davacılar vekili, dava konusu taşınmazın müvekkillerinin murisi ...’e ait olduğunu, davalının taşınmazı işgal ettiğini ve müvekkilerine ait tek katlı evin üzerine katlar ilave ettiğini belirterek, dava konusu arsa ve üzerindeki bir katlı eve el atılmasının önlenmesini, 18.04.2009-17.04.2014 tarihleri için 2.000 TL ecrimisil ödenmesini talep etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -126,6 +140,8 @@ Somut olayda, dava konusu 34266 ada 5 parsel sayılı taşınmazın tapu kaydın
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 2018/5332 Esas, 2020/5574 Karar tarihli bozma ilamının kaldırılmasına …
 
 ## Yargıtay 8. HD 2021/2627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680907500)
 
 Mahkemece, asıl davanın kısmen kabulü ile fen bilirkişi raporlarında A harfi ile gösterilen 105 m2’lik alana yapılan bina nedeniyle müdahalenin önlenmesine, kal talebinin ise reddine, birleşen davada, davalı Suphi'ye karşı açılan davanın kısmen kabulüyle fen bilirkişi raporunda gösterilen 125 m2’lik alana yapılan bina nedeniyle müdahalenin önlenmesine, yıkım talebinin ise reddine, açılan davanın konusuz kaldığı gerekçesiyle davalılar Hasan ve Mehmet yönünden de karar verilmesine yer olmadığına karar verilmiştir. Hükme karşı asıl ve birleşen davada davacılar vekili tarafından istinaf talebinde bulunulmuş, Gaziantep Bölge Adliye Mahkemesi 1.
 
@@ -141,6 +157,8 @@ tescil konusunda olumlu olumsuz bir karar verilmesi, davalılar tarafından arz 
 SONUÇ: Asıl ve birleşen dava davacılar vekilinin temyiz itirazlarının yukarıda açıklanan nedenlerle kabulü ile Bölge Adliye Mahkemesi kararının 6100 sayılı HMK’nin 371. maddesi uyarıca BOZULMASINA …
 
 ## Yargıtay 8. HD 2021/1270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660095700)
 
 Davacılar vekili, davalıların 10 yıldan uzun bir zamandan beri kendilerinden daireyi boşaltmalarının istendiğinin belirtilerek işgale son vermedikleri belirterek davalıların dava konusu taşınmaza yaptıkları haksız el atmanın önlenmesini, ecrimisil olarak 30.000 TL'nin dava tarihinden itibaren yasal faizi ile birlikte ödenmesine karar verilmesini talep ve dava etmiştir. Davacılar vekili, 08.06.2010 tarihli duruşmadaki beyanında taleplerini 5 yıllık 12.04.2005 tarihinden itibaren aylık 500,00 TL den 30.000,00 TL olarak istediğini belirterek açıklamıştır. Davacılar vekili talebini, 19.10.2010 ile 19.04.2012 tarihleri arası dönem olarak belirterek 13.934 TL olarak ıslah etmiştir.
 
@@ -164,6 +182,8 @@ SONUÇ: Yukarıda (1) numaralı bentte yazılı nedenle davacılar vekilinin tav
 
 ## Yargıtay 3. HD 2020/5292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618521500)
+
 Davacı, avukat olan davalı ile ... 1.
 
 …
@@ -183,6 +203,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün davacı y
 
 ## Yargıtay 3. HD 2020/4763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610886200)
+
 Mahkemece, asıl davada, bozma üzerine ölü davalı ...'in İstanbul 11 İcra ...nün 2004/14882 sayılı icra takibine yaptığı itirazın kısmen iptali ile 15.599,23 TL'si asıl alacak, bakiyesi işlemiş faiz olmak üzere toplam 18.100,26 TL'nin asıl alacağa takip tarihinden itibaren % 30 oranını aşmamak suretiyle yasal faiz işletilmek suretiyle ölü davalı mirasçıları, dahili davalılar ...,... 'den alınıp davacıya verilecek şekilde itirazın iptali ile takibin bu şekilde devamına, asıl alacak üzerinden hesaplanacak % 20 icra inkar tazminatı 3.625,00 TL’nin dahili davalılardan alınıp davacıya verilmesine, fazlaya yönelik talebin reddine; birleşen dosyadaki davanın reddine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
 
 …
@@ -195,6 +217,8 @@ O halde mahkemece, tarafların iddia ve savunmaları ile yargılama sırasında 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/3193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582542600)
 
 Davalı, davacının takibini yaptığı icra dosyasından uzun yıllar tahsilat yapmadığını, borçlunun maaş haczinin en başta koyulması mümkünken bunu da yapmadığını, dosyaya para girdiğine dair bilgi vermediğini, hapis hakkını kullanırken bildirmediğini ve kendi alacağına oranlayarak kullanmadığını, hangi alacaklarına istinaden kullanıldığına dair de bilgi verilmediğini bu nedenle azlin haklı olduğunu savunarak, aralarında bir sözleşme olmadığını da belirterek davanın reddini dilemiştir.
 
@@ -209,6 +233,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle temyiz olunan kararın dav
 
 ## Yargıtay 8. HD 2020/2067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586364800)
+
 Davacı üçüncü kişi vekili,Turhal İcra Müdürlüğü tarafından 28/08/2013 tarihinde İİK’nin 270. maddesi gereğince borçlunun borcundan dolayı müvekkiline ait taşınır mallara hapis hakkı uygulandığını, 04/09/2013 tarihinde de rehnin paraya çevrilmesi yolu ile icra takibine geçildiğini,16/03/2015 tarihinde satış istenmiş olup, İİK’nin 150. maddesi gereğince istihkak iddiasında bulunduklarını, İcra Müdürlüğü tarafından İİK’nin 96. maddesinde herhangi bir atıf bulunmadığından talebin reddine karar verildiğini, İcra Müdürlüğünce verilen bu kararın yasal dayanağı olmadığını açıklayarak, kararın iptaline karar verilmesini talep etmiştir.
 
 …
@@ -220,10 +246,14 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı üçüncü kişi vekilinin temy
 
 ## Yargıtay 15. HD 2020/1743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588745900)
+
 Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına ve özellikle bozmadan önceki ilk kararda icra inkâr tazminatına hükmedilmemiş ve avukatlık ücreti takip tarihindeki ve dava tarihindeki kur üzerinden ve harcı yatırılan değere göre karar tarihindeki tarife gereğince hesaplanmış olup, davacının ilk karara yönelik temyizinin bulunmaması sebebi ile bu yönlerden davalı yararına usulü kazanılmış hak oluştuğunun anlaşılmasına ve davalının hapis hakkını kullanarak iplikleri teslim etmekten kaçındığı tarih itibari ile davacının da bozmadan sonra mahsubunu kabul ettiği miktardaki yüklenicinin bakiye iş bedeli alacağı muaccel hale gelmiş olup, mahkemenin bu miktar karşılığı takip tarihi itibari ile hesapladığı USD kuru üzerinden yüklenici alacağını iş sahibi alacağından mahsup etmesinde isabetsizlik bulunmadığının anlaşılmasına göre davacının yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye 10,00 TL
 temyiz ilam harcının temyiz eden davacıdan alınmasına, karar düzeltme yolu kapalı olmak üzere 22.06.2020 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2019/12842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560642500)
 
 Davacı, davalının kendisine ... 3. Noterliğince düzenlenen 03/02/2010 tarih ve 000572 yevmiye nolu vekaletname verdiğini, davalının icra ve dava dosyalarında vekillik görevini özenle yerine getirdiğini, dosyalarla ilgili bilgileri e-posta ve iadeli taahhütlü posta yoluyla davalıya bildirdiğini, davalının azil tarihine kadar takip edilen işlerle ilgili olarak çok cüzi miktarda ödeme yaptığını, bu durum üzerine 19/09/2012 tarihli taahhütlü mektupla dosyalarla ilgili bilgileri özetleyerek ödenmesi gereken vekalet ücretlerinin ödenmesini talep ettiğini, ...
 

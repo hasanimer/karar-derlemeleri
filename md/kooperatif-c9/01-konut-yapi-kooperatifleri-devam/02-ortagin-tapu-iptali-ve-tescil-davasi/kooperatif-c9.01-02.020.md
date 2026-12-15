@@ -34,6 +34,8 @@ kooperatif hazirun listesinde 75 ortak bulunduğunun tespit edildiğini rapor et
 
 ## İstanbul BAM 45. HD 2021/232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643672900)
+
 Zira dava konusu daire ile ilgili olarak davacı ve dava dışı ... ile ...ın üyeliklerinin tespit edilemediği bilir kişi heyet raporunda belirtilmiş, ancak bu kişilerin üyeliklerinin bulunduğuna dair düzenlenen sened örnekleri dosyaya ibraz edilmiş ve mahkemece ...ün 07.04.2002 tarihli Hazirun cetvelinde ismi bulunduğundan bahisle davacının iş bu üyeliği muntazam silsileli devir yolu le edindiği kabul edilmiştir. Öncelikle bu devirlerin muntazam silsile yoluyla devredildiği husunda tekrar tüm kayıtlar (üye kayıt defterleri, yönetim kurulu kararları, olağan genel kurul karaları ve hazirun cetvelleri gibi) incelenmek suretiyle belirsizlikten uzak, somut verilerle kanıtlanması gerekmektedir.Davacı tarafça sunulan dava dilekçesinde, davaya konu konutu malik sıfatıyla kullandığı iddiasında da bulunulmuş ve bu hususun elektrik, su, doğal gaz faturaları, davacının yapmış olduğu kira kontratları ve ödediği kira beyannameleri ile de sabit olduğu belirtilmiştir.
 Gerek Büyükçekmece Belediyesinden ve gerekse ilgili kurumlardan ödenen vergiler ve faturalarla ilgili herhangi bir bilgi ve belge istenilmemesi de bir eksiklik olarak görülmekle bu eksikliğin tamamlanması ve ayrıca davacının birden fazla üyeliğinin bulunduğu iddiası dikkate alınarak davaya konu taşınmaz üyeliğinden kaynaklı ve genel kurul kararları doğrultusunda yaptığı ödemelerin olup olmadığının da incelenmesi gerekmektedir.Bilirkişi heyet raporu yönünden yapılan inceleme ayrıca yukarıda belirtilen eksikliler dışında Davalılardan Öz Gürtepe...Koop. Hangi tarihte ferdileşmeye geçtiği, ortaklara daire tahsisine ilişkin alınan yönetim kurulu ve genel kurul kararlarının da irdelenmesi gerektiği, ortaklar arasındaki eşitlik ilkesi uyarınca davacının tüm borçlarını kooperatife karşı yerine getirip getirmediğinin de denetlenip raporda belirtilmesi gerekmektedir.Tapu siciline güven ilkesi:
 Hukukumuzda, diğer çağdaş hukuk sistemlerinde olduğu gibi kişilerin huzur ve güven içerisinde alışverişte bulunmaları satın aldıkları şeylerin ileride kendilerinden alınabileceği endişelerini taşımamaları, dolayısıyla toplum düzenini sağlamak düşüncesiyle, alan kişinin iyi niyetinin korunması ilkesi kabul edilmiştir.
@@ -47,10 +49,14 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı ve davacı tar
 
 ## İstanbul BAM 17. HD 2020/1579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585541500)
+
 Sağlıklı bir toplantı olduğu kanısında değilim, ancak yetki ve sorumluluk iş bu rapora dayanak Ticaret Sicil Memurluğundadır “ ifadeleri kullanılmıştır.Davacıların şüpheli, kooperatifin yeni yöneticilerinin müşteki olduğu, İstanbul Anadolu Cumhuriyet Başsavcılığı’nın 2013/154587 soruşturma nolu, 2013/88013 Karar ve 11.12.2013 tarihli kararı ile, eski yönetimde bulunan şüphelilerin kooperatife ait defter ve belgeleri teslim etmediklerini iddia ettikleri, şüphelilerin ise yeni yönetimdekilerin kooperatifin şahsından olan aidat ve alacaklarından feragat ederek sonrasında hukuki talep ve tahsil olanaklarını ortadan kaldırmayı amaçladıkları, kooperatife karşı genel kurulun iptali için dava açtıklarını beyan ettikleri, kooperatifin defter ve belgelerin vermeme sebebinin tasfiye halindeki kooperatifi koruma amacından kaynaklandığından görevi suistimal ve ihmal gibi bir durumun bulunmadığını beyan ettikleri, suçu işlediklerine dair somut bir delil bulunmadığı gerekçesiyle kavuşturmaya yer olmadığına dair karar verilmiştir.İstanbul Anadolu 45.Asliye Ceza Mahkemesinin 2014/1031 Esas, 2015/467 Karar ve 14.05.2015 tarihli kararı ile davacıların sanık olarak yargılandığı resmî belgede
 sahtecilik suçu nedeni ile açılan kamu davası sonucunda, dosya kapsamı gözetildiğinde söz konusu genel kurul kararının sicile tescil edilmediği, sanıkların ticaret sicile göre halen kooperatif yöneticisi olarak gözüktükleri ve bu yönde ticaret sicilden almış oldukları belgeye istinaden suça konu imza sirkülerini düzenledikleri, sanıkların sahtecilik kastı ile hareket ettikleri yönünde yeterli delil bulunmadığı gerekçesiyle beraat kararı verilmiştir.İstanbul 35. Asliye Ticaret Mahkemesinin 2014/66 Esas, 2014/166 Karar ve 12.06.2014 tarihli kararı, davalı kooperatif tarafından, davalı İTO Ticaret Sicil Müdürlüğü aleyhine açılan ticaret sicil memurunun kararına itiraz davasıdır.
 
 ## İstanbul BAM 2. HD 2020/1536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618314600)
 
 Dava, davacı kooperatifin yaptığı taşınmaz bağışının genel kurul kararı olmadan ve bedelsiz yapılması nedeniyle yolsuz tescil niteliğinde olduğu iddiasıyla açılan tapu iptali ve tescil istemine ilişkindir.
 
@@ -60,9 +66,13 @@ Nispi ticari davalar ise, tarafların tacir sıfatına haiz olduğu ve her iki t
 
 ## İstanbul BAM 13. HD 2020/596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579113500)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; yapı konut kooperatif üyeliğinden kaynaklanan tapu iptal ve tescil ile ihtiyati tedbir talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nin 21/06/2019 tarih ve 678 sayılı kararı ile düzenlenen iş bölümünün Ortak Hükümler bölümünün 3. maddesine göre; "Asıl davayla ilgili ihtiyati haciz ve ihtiyati tedbir taleplerine ilişkin kararların inceleme görevi, asıl davaya bakacak olan daireye aittir." hükmü ile 17. Hukuk Dairesi iş bölümü 1.bendine göre; 1163 sayılı Kooperatifler Kanunu’ndan kaynaklanan davalar sonucu verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 17.Hukuk Dairesi'ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi'ne gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2019/1055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509575100)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, dosyaya sunulan belge ve kayıtlarla birlikte bilirkişi heyetinin düzenlemiş olduğu 23/01/2012 tarihli bilirkişi raporlarında, davacıların davalı ...Yapı Kooperatifi ortağı oldukları, davacıların diğer davalılar ile herhangi bir akdi ilişkilerinin bulunmadığı, davalı...yönünden tescil ve alacak taleplerinin davanın erken açılması nedeniyle henüz doğurmadığına ilişkin beyanın yeterli görülerek hükme esas alındığı, her ne kadar yargılama aşamasında İstanbul Anadolu 9.
 
@@ -82,6 +92,8 @@ Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi genel 
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacılar vekilinin aşağıdaki bendin kapsamı dışındaki diğer istinaf nedenlerinin REDDİNE,2-Davacılar vekilinin davalılar yararına hükmedilen vekalet ücretine ilişkin istinaf başvurusunun KABULÜNE,3-Bakırköy 5. Asliye Ticaret Mahkemesinin 2010/598 Esas, 2017/1231 Karar ve 27/12/2017 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/1583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441781900)
 
 Davacı vekili, 05.02.2007 tarihli dava dilekçesinde, müvekkilinin davalı kooperatife üye olduğunu, ... nolu dairelerin sahibi bulunduğunu, inşaatların sona erip bağımsız bölümlerin sahiplerine teslim edildiğini, davalı kooperatifin kat irtifakı kurup , üyelerin bir kısmına tapuda tescil işlemleri yapılarak bağımsız bölüm tapularının kendisine verildiğini, müvekkilinin davalı kooperatife olan tüm borçlarını eksiksiz ödemesine rağmen sahibi olduğu dairelerin tapuda adına tescil edilmediğini ,ihtarnameler ve şifahi görüşmelerin sonuç vermediğini iddia ederek, kooperatifte müvekkilinin sahibi olduğu ... nolu dairelerin tapuda müvekkili adına tesciline ve bağımsız bölüm tapularının verilmesine karar verilmesini talep ve dava etmiştir.
 

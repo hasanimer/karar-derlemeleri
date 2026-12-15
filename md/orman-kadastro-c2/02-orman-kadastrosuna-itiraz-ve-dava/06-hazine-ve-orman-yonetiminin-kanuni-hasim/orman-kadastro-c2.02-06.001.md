@@ -41,6 +41,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının yuka
 
 ## Yargıtay HGK 2023/1032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978378500)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun tespiti ile bu hususun tapuya şerh verilmesini talep etmiştir.
 
 …
@@ -74,6 +76,8 @@ Davacı ... vekili ile davalı ... ve arkadaşlarının temyiz itirazlarının k
 
 ## Yargıtay 8. HD 2025/7057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196853000)
+
 Davacılar dava dilekçesinde özetle; ... ili ... ilçesi ... köyü ... (...) mevkiinde bulunan doğusu çalılık, batısı ... varislerinin tasarrufundaki tarla, kuzeyi çalılık ve güneyi ... - ... yolu ile çevrili yaklaşık 4160 m² büyüklüğündeki tarla ile ... ili ... ilçesi ... köyü ...
 
 …
@@ -96,6 +100,8 @@ tescil harici bırakılma durumuna ilişkin yeterli araştırma yapılmadığı 
 
 ## Yargıtay 8. HD 2025/6883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190476300)
+
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -114,6 +120,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/6495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190351300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -130,6 +138,8 @@ Bozma ilamında özetle; "... Köyü Tüzel Kişiliği'ne de dava yöneltilmiş 
 Davacı ... İdaresi, davalılar Hazine, ... ve İl Tarım Müdürlüğü Mera Komisyon Başkanlığı vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/6294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190095400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -150,6 +160,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/6290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180536500)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın reddine, birleşen davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -168,6 +180,8 @@ Yukarıda (2) no.lu bentte açıklanan nedenlerle; davacı-birleşen dosya daval
 
 ## Yargıtay 8. HD 2025/6280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198382500)
+
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne ve kısmen reddine karar verilmiştir.
 
 …
@@ -181,6 +195,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemes
 …
 
 ## Yargıtay 8. HD 2025/4195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173815400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -196,6 +212,8 @@ Davalı Hazine vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi 
 
 ## Yargıtay 8. HD 2025/4148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173340900)
+
 Hükmüne uyulan bozma ilamında; taşınmazın malik hanesinin boş olması nedeniyle, 3402 sayılı Kadastro Kanunu'nun (3402 sayılı Kanun) 30/2. maddesi gereğince kanuni hasım durumunda bulunan Hazine ve köy tüzel kişiliğinin bağlı bulunduğu İlçe Belediye Başkanlığının davadan haberdar edilerek, tespit tutanağında adı geçen davalı ile birlikte diğer tarafların gösterecekleri delillerle İlk Derece Mahkemesince re'sen lüzum görülen diğer deliller de toplanıp dava konusu taşınmazların gerçek niteliğinin belirlenmesi, orman sayılmayan yerlerden olduğu belirlenen taşınmaz hakkında evveliyatının mera olduğuna dair ifadeler bulunduğundan taşınmazın mera olup olmadığı hususunun da tereddüde mahal vermeyecek şekilde tespit edilmesi, ondan sonra toplanmış ve toplanacak deliller çerçevesinde oluşacak sonuca göre bir hüküm kurulması gerektiği hususlarına değinilmiştir.
 
 …
@@ -203,6 +221,8 @@ Hükmüne uyulan bozma ilamında; taşınmazın malik hanesinin boş olması ned
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/3723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169841700)
 
 İlk Derece Mahkemesince, davanın kısmen kabulüne, 125 ada 70, 72, 73, 74, 76, 77, 78 ve 79 sayılı parsellerin kadastro tespit tutanaklarının iptali ile orman vasfıyla Hazine adına tapuya tescillerine, geriye kalan dava konusu parsellerin ise davalılar adına tapuya tescillerine dair verilen kararın, davacı ... İdaresi ile davalılardan ..., ..., ..., ............-..., ..., ... tarafından temyiz edilmesi üzerine, Daire’nin 28.02.2022 tarihli, 2021/8922 Esas ve 2022/1693 Karar sayılı kararıyla bozulmasına karar verilmiştir.
 
@@ -215,6 +235,8 @@ Hükmüne uyulan bozma ilamında; “Eldeki davada, 3402 sayılı Kanun’un 30/
 …
 
 ## Yargıtay 8. HD 2025/2841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167749900)
 
 İlk Derece Mahkemesince bozmaya uyularak yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -237,6 +259,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İlk Derece Mahkemesi kararının ONANM
 
 ## Yargıtay 8. HD 2025/2840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168137800)
+
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -254,6 +278,8 @@ Başkanlığı, Buca Belediye Başkanlığı ve Orman İdaresine de yöneltmesi 
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un geçici 3. maddesi yollaması ile 1086 sayılı Kanun'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/1624 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154357900)
 
 İlk Derece Mahkemesi kararının, davalı Hazine vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve esas hakkında yeniden hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.
 

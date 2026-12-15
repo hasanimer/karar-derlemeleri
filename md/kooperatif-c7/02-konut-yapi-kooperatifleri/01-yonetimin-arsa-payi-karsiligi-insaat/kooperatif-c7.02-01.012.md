@@ -32,6 +32,8 @@ olmadığını iddia ederek, davalı kooperatifin davacımn üyelikten ihracına
 
 ## İzmir BAM 20. HD 2023/1332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939957100)
+
 Davalı vekili cevap dilekçesi ile özetle; davanın toplantıyı izleyen 1 aylık süre içerisinde açılması gerektiğini, davanın yasal süre içerisinde açılmadığını, üyelik sıfatları bulunmamasına rağmen davacılara toplantı gün ve saatinin iadeli taahhütlü mektupla bildirildiğini, davacılara verdikleri taahhütlerde bildirdikleri ve daha önceki genel kurul davetlerinin yapıldığı adreslerine davetiye gönderildiğini, davacılardan ... adına da kooperatif kayıtlarına göre önceki tüm bildirimlerin bu adrese yapıldığını, bu davacıya da usulüne uygun davet yapıldığını, ihtarname içeriğini kabul anlamına gelmemek üzere davacılar vekili tarafından gönderilen İzmir 21.
 
 …
@@ -62,6 +64,8 @@ Davacılar vekilinin istinaf itirazlarının yukarıda açıklanan gerekçelerle
 
 ## İstanbul BAM 45. HD 2023/1110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916815000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Hukuk Muhakemeleri Kanunu'nun 389/1. maddesi "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." hükmünü içermektedir.
 
 …
@@ -79,6 +83,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin 
 
 ## Bursa BAM 5. HD 2023/1101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940695000)
+
 İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu sonucunda, davalı kooperatifin, diğer davalı toprak sahibi ile imzalamış olduğu gayrımenkul satış vaadi ve kat karşılığı inşaat sözleşmesi uyarınca edimlerini yerine getirdiği, sözleşmede kendisine bırakılması kararlaştırılan dairelerin tapu devrini talep hakkının doğduğu, davacının ise davalı kooperatife karşı yükümlülüklerini yerine getirdiği için ve davalı kooperatifin diğer üyelere daire devrini sağladığı için üyelere eşit davranma yükümlülüğü doğrultusunda davacıya düşen dairenin tapusun devirle yükümlü hale geldiği ve uygulamada davalı kooperatifin talebi üzerine dairelerin tapu devirlerinin doğrudan toprak sahibi tarafından üyelere yapıldığı, davalı kooperatifte taşınmazın davacıya devrinden sorumlu olduğu için vekalet ücreti ve yargılama giderlerinden sorumlu olduğu gerekçesiyle davanın kabulüne tapu iptali ile davacı adına tesciline karar verilmiştir.
 
 …
@@ -91,6 +97,8 @@ Dosya kapsamına, kararın dayandığı delillerle, yasaya uygun gerektirici ned
 gerektiği, davalı kooperatifin davacı ortağa karşı dava konusu taşınmazın tapuda devrinden sorumlu olduğu, yargılamada davanın reddi istendiğinden HMK m.312 hükmünde düzenlenen şartlarının somut olayda gerçekleşmediği anlaşılmakla; davalı aleyhine yargılama gideri ve vekalet ücretine hükmedilmesinde usul ve yasaya aykırılık görülmemiştir.
 
 ## Ankara BAM 27. HD 2023/589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906852200)
 
 Davacı vekili; müvekkili ile davalılar arasında ... parsel sayılı taşınmaz (imardan önce ... ada) üzerine bina inşa edilmek üzere Yenimahalle 3. Noterliği’nin 17/08/1994 tarih ve 37974 yevmiye nolu, aynı noterliğin 23/08/1994 tarih ve 38984 yevmiye nolu kat karşılığı inşaat sözleşmeleri akdedildiğini ve sözleşmelerin tapuya şerh edildiğini, davalılardan ...… Ltd. Şti’nin müvekkili ile kat karşılığı inşaat sözleşmesi yapan arsa sahiplerinden daha sonra hisse satın alan şirket olup, satın alma nedeni ile sözleşmelere halef olduğunu, inşaatın bitme aşamasına gelmesine rağmen davalıların sözleşme gereğince vermeleri gereken tapu ferağlarını vermemeleri nedeniyle diğer arsa sahipleri aleyhine Ankara 7.
 
@@ -109,6 +117,8 @@ yönünden aktif husumet yokluğundan reddine, bunlar dışında kalan davacıla
 
 ## İstanbul BAM 45. HD 2023/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881867200)
+
 01.2007 tarih ve 01 sayılı yönetim kurulu kararı ile davacı ile birlikte dava dışı üyeler hakkında aidat borçlarını ve gecikme cezalarını ödemeleri konusunda düzenlenen edilen 1. ve 2. ihtarnamenin kendilerine tebliğine rağmen yasal sorumluluklarını yerine getirmedikleri belirtilerek yönetim kurulunca ihraç kararının oy birliğiyle alındığı, 15.01.2007 tarih ve 02 sayılı yönetim kurulu kararı ile davalı kooperatifin 2006 hesaplayayım genel kurulunun toplantıda yeterli çoğunluk sağlanamaması nedeniyle 04.03.2007 tarihine ertelenmesine karar verildiği genel kurulda görüşülecek genel kurul gündeminin 8. maddesinde Sanayi ve Ticaret Bakanlığı Teşkilatlandırma Genel Müdürlüğü'nün talimatlarının görüşülüp karara bağlanması, 9. maddesinde hakkında düşme kararı verilip tebligat yapılması durumunun görüşülmesi, 11. maddede geç ödenen aylıklara uygulanacak aylık %5 faiz oranının tespiti ile hakkında düşme kararı verilen veya istifa eden üyelere yapılacak iade ödemelerinin 1163 sayılı kanuna göre 36 ay sonra yapılmasının görüşülmesi şeklinde belirlenmiştir.
 Dosyaya ibraz edilen genel kurul tutanakları ve hazirun cetveline göre davacının 17.03.2007 tarihinde yapılan 2006 hesap yılı genel kurulu ile 01.10.2007 tarihinde davacının ihracına tarihine kadar alınan olağanüstü genel kurul toplantısına ve bundan sonra yapılan olağan ve olağanüstü genel kurul toplantılarının davacının çağrılmamış olduğunun hazirun cetveli kayıtlarından tespit edildiği belirtilmiştir. Bakırköy 9.
 
@@ -124,6 +134,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 45. HD 2023/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883495900)
+
 İptale konu 6. maddede okunan raporlar ile bilanço gelir gider farkı hesapları müzakereye açılmış, ortaklardan ..., yıl içinde yapılan faaliyetlerle alakalı olarak kat karşılığı verilecek arsa miktarlarının faaliyet raporlarında yer almadığını, ayrıca 2014 yılında yapılan sözleşmede m2 miktarlarının net olarak belirlenmemesinden rahatsız olduğunu belirtmesi üzerine yönetim kurulu başkanı ....n, yapılan iş ve işlemler konusunda yönetim kurulu olarak genel kurula bilgi verdiklerini ve bu şekilde karar alındığını belirttiği ve yapılan görüşmelerden sonra raporlar ayrı ayrı oylamaya sunulduğu, yönetim kurulu yıllık çalışma raporu, denetim kurulu raporu, bilanço ve gelir gider farkı hesapları 22 ret oyuna karşılık 69 kabul oyu ile oy çokluğu ile kabul edildiği karara bağlanmıştır. Yönetim kurulu yıllık çalışma raporunda, hukuki faaliyetler başlıklı bölümde;
 Bakırköy 2.Asliye Ticaret Mahkemesinin 2014/1005 esas sayılı dosyasında; kooperatifin 17/06/2014 tarihli genel kurul kararının kat arşılığı inşaat sözleşmesinde müteahhit ile yapılan anlaşma kapsamında kooperatif üyelerinin kaç daire alacağının belirlendiği ancak müteahhide verilecek arsa payı oranının belirlenmediği gerekçesi ile iptaline karar verildiği, temyiz üzerine kooperatif lehine bozulduğu, karar düzeltme aşamasında olduğu belirtilmiştir. Her ne kadar mahkemece, yönetim ve denetim faaliyet raporlarında kat karşılığı inşaat sözleşmesindeki kararlaştırılan oranların değişip değişmediği, üyelere verilecek bağımsız bölümlerin 62 m2 den 86 m2 çıkarıldığı konusunda üyelere bilgi verilmediğinden bahisle genel kurul 6. maddesinin iptaline karar verilmiş ise de; daire metrekarelerinin tevhid ve imar çalışmaları sonrasında artacağı, inşaatın yapılacağı alanda imar çalışmasın nihayeti sonrasında dairelerin metrekaresinin nihai miktarının belli olacağı ve bu hususun davalı kooperatifin inisiyatifinde olan bir durum olmadığının kabulü gerekmektedir.
 
@@ -132,6 +144,8 @@ Bakırköy 2.Asliye Ticaret Mahkemesinin 2014/1005 esas sayılı dosyasında; ko
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere, 1-Davalı tarafın istinaf başvurusunun KABULÜ ile, 6100 sayılı HMK'nun 353/1.b.2 bendi uyarınca Bakırköy 6. Asliye Ticaret Mahkemesinin 2017/678 E. 2019/848 K. sayılı 21/09/2019 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 15. HD 2022/1945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842628200)
 
 Mahallesi, ... ada, ... parsel adresinde hafriyat çalışmalarına engel olan ... nolu trafo merkezinin deplase edilmesi işleminin ...'a hiç bir mali ve hukuki külfet getirilmeden tüm masrafların müşteri tarafından karşılanarak gerçekleştirileceği, yapılacak işin toplam tutarının KDV hariç 87.136,00 TL olduğu, yerle ilgili olarak 100.000,00 TL, tesis içinse 87.136,00 TL olmak üzere toplam 187.136,00 TL süresiz teminat mektubu alınacağı düzenlenmiş, devamında; trafonun BEDAŞ'ın uygulamakla yükümlü olduğu şartnamelerine uygun müşteri tarafından hazırlanan ve ... tarafından onaylanacak inşaat ile ... tarafından onaylanacak elektrik projesine göre müşteri tarafından tesis edileceği düzenlenmiş, mevcut trafo merkezinin demontajının genel kurallara uygun olarak yıkılması/sökülmesi, molozun kaldırılması ve molozun Belediyelerce gösterilecek döküm yerine nakliyesi işlerinin müşteri tarafından yapılacağı, talep sahibi tarafından davalı ... şirketi tarafından onaylanacak projeye uygun olarak trafo merkezi tesis edileceği, taşınmaz üzerinde yeni tesis edilecek trafo merkezi için 99 yıllığı 1 TL'den 99 yıllık kira kontratı düzenleneceği ve tapuya ...
 Genel Müdürlüğü lehine 99 yıllığı 1 TL'den kira şerhi konulacağı, tapuya ... Genel Müdürlüğü lehine 99 yıllık kira şerhi konulmadan deplase işlemlerine başlanamayacağı, deplase işlemlerinin yapılması esnasında ortaya çıkabilecek her türlü vergi, resim harç ile tüm giderlerin .../... Genel Müdürlüğü'ne hiçbir mali külfet getirmeden müşteri tarafından karşılanacağı belirtilmiştir. Görüldüğü üzere; davalı ... ile arsa sahibi ... Yapı Kooperatifi arasında akdedilen 06/10/2016 tarihli prokokolde dava konusu ... sayılı trafo merkezinin deplase işlemlerinin yapılması esnasında ortaya çıkabilecek her türlü vergi, resim harç ile tüm giderlerin .../... Genel Müdürlüğü'ne hiçbir mali külfet getirmeden arsa sahibi kooperatif tarafından karşılanacağı düzenlenmiştir. Bu protokol gereğince dava dışı arsa sahibi ... Yapı Kooperatifi deplase işleminin gerçekleştirilmesi için yapılan masrafların kendisi tarafından karşılanacağını kabul ve taahhüt etmiştir. Bu işlemlerden sonra davacı ile dava dışı arsa sahibi ...

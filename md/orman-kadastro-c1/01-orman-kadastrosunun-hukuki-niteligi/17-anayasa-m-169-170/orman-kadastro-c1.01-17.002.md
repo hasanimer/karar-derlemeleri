@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/170 E., 2022/6777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817794100)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; Dava konusu 09.05.2010 onay tarihli 1/1000 ölçekli Eyüp 1.
 
 …
@@ -36,6 +38,8 @@ Davanın yukarıda süre aşımı nedeniyle reddine ilişkin İdare Mahkemesi ka
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2534 E., 2022/795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755149000)
+
 Davacı şirkete 31/12/2016 tarihine kadar orman izni verilmesi üzerine, maden işletme ruhsatı süresinin 25/04/2025 tarihi olmasına rağmen, 31/12/2016 tarihine kadar orman izni verilmesinin hukuka aykırı olduğu, izin süresinin ruhsat süresinden kısa olamayacağı ve bu durumun mevzuata aykırı olduğu iddiaları ile bakılan davanın açıldığının anlaşıldığı; davalı idare tarafından ise; davacının ruhsat süresinin 25/04/2025 tarihi sonuna kadar olduğu ve idarelerince bu süre dikkate alınarak izinlerin verildiği, bu sınır içinde kalmak şartı ile ne zamana kadar izin verileceği konusunda ise takdir hakkına sahip oldukları, ruhsat süresi kadar izin verilmesi konusunda zorlayıcı dava açılmasının mümkün olmadığı, izin süresinin bitim tarihi olan 31/12/2016 tarihinde tekrardan idarelerine başvurularak izin temdidi talebinde bulunulabileceği, yapılmış olan işlemin takdir yetkileri içinde olduğu ve hukuka aykırı bir yönünün bulunmadığının belirtildiği; ayrıca, izin verilen alanın aynı zamanda Çilingöz Yaban Hayatı Geliştirme Sahası içerisinde bulunduğu, bu nedenle de izin verilirken insan ile tabiat arasında denge kurarak tabii kaynakları tüketmeden, gelecek nesillerin ihtiyaçlarının karşılanmasına
 ve kalkınmasına imkan verecek ama aynı zamanda ekonomik faaliyetlerle ekolojik sisteme zarar vermeyecek şekilde belirleme yapıldığı ve Anayasal bir görev olan ormanların korunması sebebiyle hassasiyet gösterildiğinin belirtildiği, …
 
@@ -49,6 +53,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2016/6417 E., 2021/9125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685715300)
+
 …
 
 -15.06.2009 onanlı 1/100.000 ölçekli İstanbul İl Çevre Düzeni Planı’nda orman alanlarının koruma altında olduğu ile ilgili, "Ormanların geliştirilmesi ve sınırlarının korunması Anayasa’nın 169. maddesi ile güvence altına alınmış ve 6831 sayılı Orman Kanunu ile de gerekli düzenlemeler yapıldığı, buna ilave olarak 1/100.000 ölçekli İstanbul Çevre Düzeni Planı’nda orman alanlarının korunması amacıyla kadastral çalışmalarının tamamlanması, muhafaza ormanı statüsünün kazandırılması, ormana yönelik gelişme baskısının engellenmesi, orman içi rekreasyon alanlarının düzenlenmesi, orman alanlarında gerçekleştirilen madencilik faaliyetlerinin çevresel etkilerinin en az düzeye indirilmesi, orman vasfını kaybettiği için orman dışına çıkarılan alanları için çevresel sürdürülebilirlik ve alanların niteliğine göre uygun plan kararlarının geliştirilmesi" şeklinde kararlar alındığı,
@@ -60,6 +66,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 Dava konusu Toplu Konut İdaresi Başkanlığı (TOKİ) tarafından hazırlanan, Çevre ve Şehircilik Bakanlığı tarafından 19.01.2016 tarihinde onaylanan İstanbul İli, Sarıyer İlçesi, (… ada …, …, …, … parsel, … ada … parsel, … ada …,… parsel, … ada … parsel sayılı taşınmazlar ve çevresindeki alanı kapsayan) Ayazağa Gecekondu Önleme Bölgesi, 1/100.000 ölçekli İÇDP-17092,2 plan işlem numaralı İstanbul İli Çevre Düzeni Planı değişikliği, 1/5.000 ölçekli NİP-17063 plan işlem numaralı Nazım İmar Planı ve 1/1.000 ölçekli ... plan işlem numaralı Uygulama İmar Planının İPTALİNE …
 
 ## Danıştay 10. D. 2016/394 E., 2021/6536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746393400)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -73,6 +81,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/229 E., 2021/730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692756700)
+
 Anayasa'nın 169. maddesi ile ormanların özel olarak koruma altına alındığı dikkate alınmak suretiyle, 6831 sayılı Kanun'un bir bütün olarak değerlendirilmesinden; Devlet ormanları üzerinde izin verilebilecek bina ve tesislerin hangi kamu hizmetlerine ilişkin olduğunun kanunla belirlenmesi gerektiğinin açık olduğu; nitekim bu kamu hizmetlerine dayanak Kanun maddesi ve dava konusu Yönetmelik maddelerinde belirtildiği gibi ancak Devlet ormanları üzerinde bulunması veya yapılmasında kamu yararı ve zaruret hali bulunması durumunda izin verilebileceği;
 
 …
@@ -80,6 +90,8 @@ Anayasa'nın 169. maddesi ile ormanların özel olarak koruma altına alındığ
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci Dairesinin temyize konu 28/03/2019 tarih ve E:2015/9230, K:2019/2328 sayılı kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2488 E., 2021/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692678200)
 
 Anayasa'nın 169,170 ve 171. maddeleri ve 6831 sayılı Orman Kanunu hükümlerinin (dava açıldığı tarihteki hali) bir bütün olarak irdelenmesinden; bütün ormanların gözetiminin Devlete ait olduğu; Devlet ormanlarının kanuna göre, Devletçe yönetilip işletileceği; ormanlara zarar verebilecek hiçbir faaliyet ve eyleme müsaade edilemeyeceği ve orman köylülerinin korunmasının Anayasa'nın amir hükmü olduğu; Devlet ormanlarından elde edilen ürünlerin piyasa satışlarında açık artırmanın esas olduğu; kamu kurum ve kuruluşlarının ihtiyaçları ile lüzum ve fayda görülen veya acele olarak satış yapılmasını gerektiren hallerde, her türlü orman ürününün piyasa fiyatı üzerinden tahsisen satılabileceği, ancak buna ilişkin kuralların, Bakanlar Kurulunca belirleneceği;
 Devlet ormanlarından çıkarılacak yakacak odun gibi yıllık üretim programına alınmamış orman ürünlerinin toplayıp çıkarmaları için, orman köylerini kalkındırma kooperatiflerine veya işyerindeki ya da civarındaki köylülere ilanen duyurulmak suretiyle ve tarife bedelini ödemeleri şartıyla izin verileceği; bu kapsamda orman köylülerinin ve bu köylülerin oluşturduğu kalkınma kooperatiflerinin korunması ve kalkındırılması amacıyla 6831 sayılı Orman Kanunu'nun 40. maddesinde, belirtilen işlerin orman köylerini kalkındırma kooperatiflerine ve orman köylülerine gördürülmesi kuralının getirildiği; ayrıca hangi hallerde maddede geçen hizmet alımlarının orman köylerini kalkındırma kooperatiflerinden ve orman köylülerinden yapılmayabileceğinin de sayıldığı, bu hâlde bile maddede sayılan işlerin, işyerine civar olmayan orman köylerini kalkındırma kooperatiflerine veya köylülere yaptırılabileceğinin kurala bağlandığının görüldüğü, …
@@ -104,6 +116,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2022/1670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860574300)
+
 Davacı vekili dava dilekçesinde; ... ilçesi ... beldesi ... Mahallesi ... mevkii sınırları içerisinde bulunan 305 ada 1 parsel sayılı taşınmazın davalılar adına tapuya tescil edildiğini, dava konusu parsel üzerinde 4999 sayılı Kanun’un 4. maddesi ile eklenen 6831 sayılı Orman Kanunu’nun 9/son maddesi uyarınca düzeltme işlemi yapıldığını, yapılan işleme itiraz edilmesi üzerine ...
 
 …
@@ -119,6 +133,8 @@ Davalılar ... ve ... vekili cevap dilekçesinde; davalıların taşınmaz üzer
 Davacı ... Müdürlüğüne İzafeten Orman İşletme Müdürlüğü vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanması gereken 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737194900)
 
 Davacı vekili dava dilekçesinde; davalı hakkında 11.04.2010 tarihinde 6831 sayılı Kanun’a muhalefet etme suçundan dolayı suç tutanağı düzenlenerek hakkında kamu davası açıldığını, davanın derdest olduğunu, ceza mahkemesinde alınan bilirkişi raporu ile idare tarafından hesaplanan tazminat raporu arasında farklılık doğduğunu, eksik hesaplama yapıldığından ceza mahkemesi tarafından alınan bilirkişi raporunun müvekkili idare tarafından kabul edilmediğini, anılan raporun kesin delil olmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 26.826,09TL maddi zararın suç tarihi olan 11.04.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -136,6 +152,8 @@ Davalının temyiz itirazlarının kabulü ile direnme kararının Özel Daire b
 
 ## Yargıtay HGK 2021/1471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729447400)
+
 Davacılar vekili dava dilekçesinde; dava konusu 331 ada 57 ve 63 parsel sayılı taşınmazların müvekkillerinin ve öncesinde mirasbırakanlarının yaklaşık 70-80 yıldır nizasız fasılasız zilyetliklerinde bulunduğunu ancak kadastro çalışmaları sırasında davalı Hazine adına tespit edildiğini ileri sürerek Hazine adına olan tapu kayıtlarının iptali ile müvekkilleri adına 1/2'şer hisseli olarak tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
 …
@@ -152,6 +170,8 @@ Davalı Hazine vekilinin temyiz itirazlarının reddi ile direnme kararının yu
 
 ## Yargıtay HGK 2020/179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602255400)
+
 Davacılar ... ve arkadaşları vekili 01.06.2010 tarihli dava dilekçesinde; Artvin ili Ardanuç ilçesi Anaçlı köyünde yapılan kadastro çalışmalarında müvekkillerine ait birbirine komşu, fiili kullanım sınırları belirgin, bir kısmı tarım arazisi, bir kısmı içerisinde dut, kiraz, erik, ayva, japon hurması, armut, elma, ceviz gibi çeşitli meyvelerin olduğu meyve bahçeleri olan arazilerinin tek parsel olarak 102 ada 1 parsel numarasıyla orman içerisinde tespit edildiğini ileri sürerek davaya konu taşınmazların fiili kullanım durumlarıyla sınırlarının ve yüzölçümlerinin hangi davacıya ait olduğu tespit edilerek ve 102 ada 1 numaralı orman parseli içerisinden çıkarılarak mevcut tapunun iptali ile her bir parseli kendi maliki olan müvekkili adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -164,6 +184,8 @@ Davalılar Orman İdaresi vekili ve Hazine vekili temyiz itirazlarının kabulü
 
 ## Yargıtay HGK 2020/90 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602216900)
+
 Davacı ... İdaresi vekili 04.07.2013 tarihli dava dilekçesinde; çekişme konusu Amasya ili Merkez ilçesi Bulduklu köyü Çağbağları mevkiinde kain 107 ada 18 parsel ( eski 596), 107 ada 19 parsel (eski 595), 105 ada 108 parsel (eski 574), 105 ada 114 parsel (eski 591), 105 ada 122 parsel (eski 588), 105 ada 124 parsel (eski 590) ve 105 ada 160 parsel (eski 592) sayılı taşınmazların 64 nolu orman komisyonu tarafından yapılan çalışmalar neticesinde orman tahdit sınırları içerisinde kaldığını, komisyon kararı itirazsız olarak kesinleştiğinden çekişmeli yerlerin orman vasfında olduklarını ileri sürerek taşınmazların orman tahdit sınırları içerisinde kalan kısımlarının tespit edilerek tapu kayıtlarının iptali ile bu kısımlara müdahalenin önlenmesine, orman vasfı ile Hazine adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -175,6 +197,8 @@ Yukarıda da ifade edildiği üzere, Anayasa'nın 169. maddesinin koruyucu hükm
 Davacı ... idaresi vekili ve davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave gerekçe ve nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/1507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76596500)
 
 Mahkemece, yukarıda açıklanan hukuki düzenlemelere aykırı olarak üstün zilyetliğin kimde olduğu, taraflar hakka dayanıyorlarsa bu hakkın niteliği üzerinde durulmadan taşınmazın orman niteliğinde olduğundan bahisle davanın reddine karar verilmiş olması doğru olmamıştır. Yapılacak iş; taraflara delillerini bildirmeleri için süre vermek, delilleri toplayıp değerlendirmek, üstün hakkın kimde olduğunu tespit etmek ve sonucuna göre karar vermek olmalıdır.
 
@@ -194,6 +218,8 @@ SONUÇ : Davacılar Hasan,Şefika,Resul vekili ve davacı Yaşar temyiz itirazla
 
 ## Yargıtay HGK 2012/378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53250700)
+
 Davacı HAZİNE, davaya konu taşınmazların kıraç, (ekilip sürülmeyen yer) taşlık ve kayalık niteliğinde, tarım arazisi niteliği bulunmayan,devletin hüküm ve tasarrufu altında yerlerden olduğunu ileri sürerek hazine adına tescili istemiyle dava açmıştır. Davalı S. VAKFI vekili, çekişmeli taşınmazların bulunduğu yerlerin M.S.397 tarihinde manastır olarak kurulduğunu, Osmanlı Devleti zamanında vakıf statüsünü ve ardından da tüzel kişilik kazandığını, dava konusu parseller üzerinde davalı vakfın yüzlerce yıllık mülkiyet ve zilyetliğinin olduğunu ve tarım arazisi niteliğine uygun olarak kullanıldığını, taşınmaz malların davacı ya da üçüncü kişilerle bir ilgisinin olmadığını, 1936 yılında vakıf yönetimi tarafından Vakıflar Genel Müdürlüğü'ne bildirildiğini, (böyle bir bildirim yapıldığına dair evrak ibraz edilmemiştir).
 
 …
@@ -212,6 +238,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2009/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76993700)
+
 Anayasanın 169.maddesindeki “devlet ormanların korunması ve sahaların genişletilmesi için gerekli kanunları koyar ve tedbirleri alır. Yanan ormanların yerine yeni orman yetiştirilir, bu yerlerde başka çeşit tarım ve hayvancılık yapılamaz” ve “ormanlara zarar verecek hiçbir faaliyete ve eyleme müsaade edilemez” hükümleri karşısında yasa koyucunun bu yolun açılmasını amaçladığı düşünülemez. Aksi halde, 6831 Sayılı Yasanın 2/B maddesinin, ormanların bilinçli şekilde niteliğinin kaybettirilmesine, tahribatına ve yok edilmesine izin veriyormuş gibi bir sonuca ulaşılır ki, bunu kabul etmek olanaksızdır. Suç teşkil edecek biçimde zorlama yolu ile ormanın niteliğinin yok edilmesi, yasalarla korunamaz.
 
 …
@@ -219,6 +247,8 @@ Anayasanın 169.maddesindeki “devlet ormanların korunması ve sahaların geni
 Müdahil Hazine vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay 8. HD 2025/3579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168606700)
 
 İlk Derece Mahkemesi kararının, davacı ve asli müdahil Hazine vekili ile davalı ... vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -236,6 +266,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 8. HD 2024/7273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141138400)
+
 Davacı vekili Avukat ...'ın temyiz dilekçesinden özetle; 101 ada 1 parsel sayılı taşınmazın orman olmadığını tapu kapsamında kaldığını, dava konusu diğer parseller için verilen ret kararlarınında yanlış olduğundan bahisle kararın incelenerek bozulmasını talep etmiştir.
 
 …
@@ -248,6 +280,8 @@ Ayrıca 13.07.1945 tarihinde yürürlüğe giren 4785 sayılı Devletleştirme K
 Yukarıda (2) no.lu bentte açıklanan nedenlerle, dahili davalılar ..., ..., ... ile davalılar ..., ..., ..., ..., ..., ..., ..., ...'in 101 ada 9 parsel, 101 da 8 parselin 05.04.2021 tarihli fen bilirkişinin raporuna ekli krokide gösterilen 3429,68 metrekarelik kısmına yönelen temyiz itirazlarının kabulü ile; temyiz olunan İlk Derece Mahkemesi kararının bu parseller yönünden 6100 sayılı Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 sayılı Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/6119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101164900)
 
 Davacı ... İdaresi vekili dava dilekçesinde, çekişmeli Bursa ili, ... ilçesi, ... Mahallesi/köyü, 10040 ada 1226 parsel sayılı taşınmazın ekli krokide belirtilen kısmının orman alanında kalmasına rağmen davalı adına tapuya kayıtlı olduğunu öne sürerek çekişmeli taşınmazın orman sınırları içinde kalan alanına dair tapu kaydının iptali ile orman vasfı ile Hazine adına tesciline, orman alanına dair mevcut tapu kaydında yer alan şerhin terkinine karar verilmesini istemiştir.
 

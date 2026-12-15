@@ -25,6 +25,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2020/2491 E., 2021/310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647658500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -37,6 +39,8 @@ gerektiğinde bilirkişi yardımına başvurulacağı, keşif sırasında, yapı
 2\. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158456800)
 
 Davacılar vekili; müvekkillerinden ...'ın hem kendi adına asaleten hem de yetkilisi ve ortağı olduğu şirketlere ilişkin olmak üzere 2010 yılında davalı avukat ile vekâlet ilişkisi kurduğunu, 01.07.2010 tarihinde taraflar arasında Hukuk Müşavirliği sözleşmesi akdedildiğini, müvekkilleri ile davalı arasında kurulan son vekâlet ilişkisinin 16.06.2016 tarihli güncellenmiş vekâletnameye dayandığını, müvekkilleri ile davalı arasındaki vekâlet ilişkisinin 07.04.2018 tarihinde sona erdiğini, davalı avukatın takibinde bulunan tüm dosyalara bu tarih itibariyle istifa dilekçesi sunduğunu, eldeki davaya konu dosyalar hakkında gerekli hukuki inceleme ve işlemler yapıldığında 1136 sayılı Kanun ve 6098 sayılı Türk Borçlar Kanunu'nda (6098 sayılı Kanun) yer alan sadakat ve özen yükümlülüğünün açıkça ihlal edildiğinin görüleceğini, davalı tanıkları ... ve ...'nin davalı avukat bünyesinde çalışan personeller olduğunu, bu nedenle beyanlarına itibar edilemeyeceğini, davaya konu edilen davalı avukat tarafından takip edilen dosyalarda davalı avukatın özensiz davranışları nedeniyle müvekkillerinin zarara uğradığını, uyuşmazlık hakimlik mesleğinin getirdiği hukuki bilgi ile çözümlenmesi gerekirken
 bilirkişi incelemesine başvurulmasının da hatalı olduğunu, Derece Mahkemelerinin kabul ve değerlendirmelerinin hatalı olduğunu ileri sürerek; kararın bozulmasını istemiştir.
@@ -51,6 +55,8 @@ isabetsizlik bulunmamasına göre, davacılar vekilinin temyiz itirazlarının r
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041123200)
 
 Davacı vekili dava dilekçesinde; müvekkili bankanın müşterisi ... ... Loj. ve Dış Tic. Ltd.
 
@@ -70,6 +76,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2023/2361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982015700)
+
 Davacı; 15.05.1991 tarihli sözleşmeyle davalıya ait olan 1172 ada 20 parseldeki 115 m² yüz ölçümlü taşınmazı 3.500.000,00 bedel ödeyerek satın aldığını, davalının tapunun hisseli olması nedeniyle tapular açıldığında hakkından feragat edeceğini aksi halde tüm masrafları ödeyeceğini taahhüt etttiğini, taşınmaz üzerine ev yaptığını, ... bulunduğu yerin tapuda bir başka kişi adına kaydedilmesi nedeniyle arsanın devrinin gerçekleşmediğini ileri sürerek; taşınmazın dava tarihi itibari ile tespit edilecek rayiç bedelinin yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -87,6 +95,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 1. HD 2022/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762127000)
+
 Davacı, maliki olduğu 160 ada 369 parsel sayılı taşınmazın İstanbul 10. İcra Müdürlüğünün 2000/689 takip sayılı dosyasından alınan talimatla Kartal 5. İcra Müdürlüğünün 2000/1508 takip sayılı dosyası ile davalı ....
 
 …
@@ -102,6 +112,8 @@ Dairenin (IV./2.) numaralı paragrafta açıklanan ve hükmüne uyulan bozma kar
 Açıklanan nedenlerle; davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 1. HD 2020/1988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645715800)
 
 Dava, inançlı işlem hukuksal nedenine dayalı tapu iptali ve tescil olmazsa bedel isteğine ilişkindir.
 
@@ -119,10 +131,14 @@ Ancak genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği huk
 
 ## Yargıtay 19. CD 2019/11711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551236000)
+
 Dosya kapsamına göre, kabahatliye ait iş yerinde yapılan teftiş neticesinde müfettişler tarafından işçilerin fazla çalışma ücretlerinin eksik yatırıldığından bahisle ... Çalışma ve İş Kurumu İl Müdürlüğünce tanzim edilen idari yaptırım kararına karşı yapılan başvuru üzerine Hakimlik tarafından anılan olaya ilişkin olarak bilirkişi raporu aldırılması üzerine İstanbul 1. Sulh Ceza Hakimliğinin 09/01/2019 tarihli kararı ile "bilirkişi raporunda fazla mesai yaptırıldığı, fazla mesai ücretinin ödenmediği iddia edilen işçilerinin tümünün ifadesinin alınmadığı, sadece 11 işçinin ifadesine başvurulduğu, alınan ifadelerin incelenmesinden şube bazında haftalık çalışma sürelerinin belirlendiği ve ücret bordrolarında tahakkuk ettirilen sürelerden daha fazla sürelerle fazla çalışma yapıldığı ve fazla mesai ücretlerinin eksik ödendiği kanaatine ulaşıldığı, buna karşın bilirkişi raporunun sonuç kısmında...
 Çalışma ve İş Kurumu İl Müdürlüğü tarafından uygulanan idari para cezasının yasa ve usule aykırı olduğu, idari para cezasının soyut iddialara dayalı olduğu ve mesnetsiz olduğu yönündeki itirazların yerinde olduğundan bahsedildiği, bu haliyle bilirkişi raporunda çelişki bulunduğu ve bilirkişi raporunun bağlayıcı olmadığı" gerekçe gösterilerek itirazın reddine karar verildiğinin anlaşılması karşısında, her ne kadar hukuki nitelendirme hakime ait olup, bilirkişi raporunun bağlayıcı bir niteliği bulunmamakta ise de, anılan Hakimliğin 09/01/2019 tarihli kararında bilirkişi raporunun açıklama kısmı ile sonuç kısmı arasında çelişki olduğu hususu gerekçe olarak gösterilerek kabahatlinin itirazının reddine dair karar verildiği cihetle, bu husustaki çelişkinin giderilmesi amacıyla dosyanın bir bilirkişiye tevdii edilerek yeni bir bilirkişi raporu aldırılması gerektiği gözetilmeden, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla, gereği görüşülüp düşünüldü;
 
 ## Yargıtay 9. HD 2018/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406478700)
 
 Yerel mahkemece, davanın kabulüne karar verilmiştir.
 
@@ -147,6 +163,8 @@ Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/8278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134636200)
+
 Davacı vekili, müvekkilinin "M." markasına yaptığı yüksek miktarlı yatırımlar sebebiyle ayırdedicilik kazandırdığını, anılan markayı davalıdan çok daha önce kullandığını, bu itibarla marka üzerinde kazanılmış ve gerçek hakkının bulunduğunu, kullanımının engellenemeyeceğini, davalının ise bu ibareyi marka olarak tescil ettirdiğini "M." ibaresini marka olarak kullandığını, ancak hakkında kullanılmama nedeniyle hükümsüzlük davası açılan M. markasına dayanıp çeşitli ihtarnameler göndererek "M." markasını kullanmamasını müvekkilinden istediğini, davalının dayandığı 2007/4 E. ve 2011/211 E. sayılı davalarda kararların kesinleşmediğini "Tıp, tıbbi" gibi anlamlarına gelen ibarelerin kimsenin tekeline verilemeyeceğini, herkesin kullanımına açık olduğunu ileri sürerek müvekkili fiillerinin davalı adına tescilli "M." ve "M." markalarına tecavüz teşkil etmediğinin tespitini talep ve dava etmiştir.
 
 Davalı- karşı davacı vekili, "M." ve "M." ve "M." markalarının 44/1. sınıf hizmetlerde müvekkili adına tescilli olduğunu, davacının daha önceden "Medicana" ibareli marka başvurularının bu sınıf yönünden reddedildiğini savunarak davanın reddini istemiş, karşı davada da, davalının müvekkilinin markalarını kullandığını ileri sürerek müvekkilinin marka haklarına tecavüz fiillerinin durdurulmasını, bu markaların, davacı/karşı davalı tarafından kullanılmasının önlenmesini, tecavüzün giderilmesini, M. markasının/ ibaresinin "444 M." şeklinde kullanılmasının da aynı şekilde durdurulmasını ve önlenmesini, kararın ilanını talep ve dava etmiştir.
@@ -162,6 +180,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı- karşı davalı vekilinin asıl davaya yönelik tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan asıl davaya ilişkin hükmün ONANMASINA …
 
 ## Yargıtay 12. CD 2011/2377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922585700)
 
 Sanığın idaresindeki kamyonet ile meskun mahalde ölene çarparak taksirle öldürme suçunu işlemekten ibaret eyleminde, gerçekleşen netice öngörülebilir ise de, fail tarafından öngörülmüş olmasına karşın, failin şansına veya başka etkenlere güvenerek hareketini sürdürdüğüne ilişkin herhangi bir bilgi ve belirleme bulunmadığı gibi hukuki konularda bilirkişiye başvurulamayacağı nazara alınmaksızın hukuki değerlendirmeye ait bir konuda bilirkişinin eylemin bilinçli taksirle işlendiği yönündeki görüşüne dayanılarak sanık hakkında 765 sayılı TCK’nın 45/son maddesi uygulanmak suretiyle fazla ceza tayini, …
 

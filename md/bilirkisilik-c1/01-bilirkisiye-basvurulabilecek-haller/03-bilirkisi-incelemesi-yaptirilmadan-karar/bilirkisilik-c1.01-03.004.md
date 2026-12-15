@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/1694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185282200)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacıya herhangi bir borcu bulunmadığını, faturaların noterden gönderilen ihtarname ile davacıya iade edildiğini, icra inkar tazminatı şartlarının oluşmadığını belirterek davanın reddini ve davacının kötü niyet tazminatına mahkum edilmesini savunmuştur.
 
 …
@@ -39,6 +41,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul 18. Asliye Ticaret
 
 ## Adana BAM 3. HD 2025/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126754100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kabulü ile; 86.487,00 TL sürekli iş göremezlik maddi tazminatının, 6.321,00 TL'sine dava tarihi olan 23/02/2017 tarihinden itibaren, 80.166,00 TL'sine ıslah tarihi olan 16/10/2024 tarihinden itibaren, 635,00 TL geçici iş göremezlik maddi tazminatının, 317,00 TL'sine dava tarihi olan 23/02/2017 tarihinden itibaren, 318,00 TL'sine ıslah tarihi olan 16/10/2024 tarihinden itibaren (toplam 87.122,00 TL'ye) işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -51,6 +55,8 @@ Dosyanın incelenmesinde, daha önceki kaldırma kararında da belirtildiği üz
 Makine Mühendisliği öğretim görevlilerinden alınan kusur raporuna göre kazanın oluşumunda davalı araç sürücüsünün seyir halinde iken parktan çıkan yayaların çıkış yaptıkları yoldan karşıya geçin ve yolun ortasına kadar gelen yayaya çarpmış olması nedeni ile% 40 kusurlu olarak kabulünde bir yanlışlık bulunmaması, hükme esas alınan aktüer bilirkişi raporunda kalıcı iş göremezlik zararının Yargıtay içtihatlarına uygun şekilde TRH 2010 yaşam tablosu ve prograsif rant yöntemi kullanılmak sureti ile yapılmış olması, yine yerleşik içtihatlar gereğince karara en yakın (rapor) tarihindeki verilere göre hesaplamanın yerinde olması nedeni ile geçici iş göremezlik zararını bu tedavi gideri teminatı kapsamında karar verilmiş olması nazara alındığında teminat limitlerine dikkat ederek karar verildiği, yine ATK rapor ücreti dahil her türlü yargılama giderlerinden haklılık durumuna göre davalının sorumlu olduğu anlaşılmakla davalı ve davacı vekilinin istinaf başvurusunun bu sebepler yönünden esastan reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 16. HD 2025/491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132528300)
 
 G E R E K Ç E:Asıl dava, marka hakkına tecavüzün ve haksız rekabetin tespiti, önlenmesi ve kaldırılması, karşı dava ise marka hükümsüzlüğü davasıdır. Mahkemece asıl ve karşı davaların reddine karar verilmiş, karara karşı her iki taraf vekili de istinaf yargı yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davacı-karşı davalının asıl davayla ilgili istinaf talepleri incelendiğinde; davacı adına tescilli "..." markasının esas unsurunun "..." ibaresi olduğu, diğer ibarelerin tanımlayıcı nitelikte oldukları, davalının iş yerlerinde ve internet ortamında "..." ibaresini kullandığını kabul ettiği, bilirkişi raporları ile de internet üzerinde yapılan incelemeler ile "..." ibaresini kullandığının tespit edildiği, davalının "..." şeklindeki kullanımında da esas unsurun "..." ibaresi olduğu, "..." ibaresinin ise tanımlayıcı nitelikte ve davacının markasında yer alan "..." ibaresinin kısaltması olduğu, davalının bu ibareyi davacının markasını tescilli olduğu 43. sınıfta yer alan "yiyecek ve içecek sağlanması hizmetleri" için kullandığı tespit edilmiştir.
 
@@ -111,6 +117,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Tekirdağ BAM 4. HD 2025/62 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113606900)
+
 Davalı vekilinin 06.12.2024 tarihli süresinde bulunan istinaf dilekçesinde özetle; cevap dilekçesi, ikinci cevap dilekçesi, bilirkişi raporuna itirazları, yargılama aşamalarındaki yazılı ve sözlü beyanlarını aynen tekrar ile, mahallinde keşif icra edilerek yeni bir inceleme yapılmamasının hatalı olduğunu, sözleşmenin araştırma- geliştirme işi - faaliyeti olup eser (istisna) akdi unsurlarını taşıdığından ve/ veya satım ve/ veya istisna karışımı karma akit olduğunu, bu nedenle tanıklarının dinlenilmesi gerektiğini, keşif icra edilse ve tanıklar dinlenseydi işin ve sözleşmenin esasının anlaşılabileceğini, somut duruma uygun tespit ve değerlendirme yapılmadığını, teknik işleri …
 
 …
@@ -120,6 +128,8 @@ Somut kesin deliller varken ve mahkeme hakimi kesin deliller ile bağlı iken ha
 
 ## İstanbul BAM 12. HD 2024/1241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063698100)
+
 ATM'nin 2014/99 esas sayılı dosyası kapsamındaki raporlar da dikkate alınmak suretiyle, dosyanın mali müşavir ve bankacılık işlemlerinde uzman bilirkişi heyetine tevdi edilerek sanığın uhdesine geçirdiği iddia olunan meblağın miktarı yönünden çelişkiye mahal bırakmayacak şekilde yeniden bilirkişi raporu alınması zorunluluğu, Kanuna aykırı ve istinaf başvurusunda bulunan sanık ...müdafi ve katılan vekilinin istinaf nedenleri bu sebeple yerinde görülmüş olduğundan CMK'nın 280/1-e ve 289/1-e maddeleri uyarınca diğer yönleri incelenmeksizin hükmün öncelikle bu sebepten dolayı bozulmasına karar verilmiş,BAM kaldırma kararından sonra dava mahkemenin 2023/432 esas sayısına kayıt edilmiş, bilirkişi raporunda ; ... nolu hesabından ...'ın ıslak imzalı talimatı ile alman lisesi mutemeti ...'e verdiği talimat neticesinde Alman Lisesi hesaplarına aktarılmayan tutar 920.170-euro ... nolu euro hesabından ise 333.045 euro nakit çekim yapıldığı,TL hesaptan ise 901.400-TL çekildiği tespitlerine yer verilmiştir.
 Dava dosyamızda ise ; ilk derece mahkemesince alınan kök ve ek bilirkişi raporunda ... nolu hesaptan 917.370 euro ,... nolu hesapdan 314.545 euro ,TL hesaptan da 879.400- TL nakit çekim yapıldığı hesaplanmış, ancak davacı talebi olan 769.400-TL ile bağlı sayılmıştır. Esasen davalı banka vekili;ilk derece mahkemesinin 19.10.2016 tarihli müzekkeresine verdiği cevapta; liste halinde her üç hesaptan yapılan nakit çekim tutarlarını mahkemeye sunmuş incelenmesinde davalı banka tarafından bildirilen tutarların aynen ceza dava dosyasında son alınan bilirkişi raporunda birebir tespit edildiği anlaşılmaktadır. Euro hesaplardan çekilen miktara, TL hesaptan taleple bağlı kalınarak verilen karar davacı vekili tarafından istinaf edilmediğinden bu tutarların aşılması mümkün değildir. Ceza davasında alınan bilirkişi raporunun bir sureti dosya içerisine konulmuştur. Federal Almanya Büyükelçilik bünyesinde bulunan ilköğretim okulunun eğitim öğretim hizmetlerinin 2008 yılından sonra davacı temlik alan okul tarafından verildiği ; bu nedenle temlik alan davacı tarafından bu hizmetin verilmesi aşamasında;
 
@@ -128,6 +138,8 @@ Dava dosyamızda ise ; ilk derece mahkemesince alınan kök ve ek bilirkişi rap
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul 3. Asliye Ticaret Mahkemesi'nin 2014/99 Esas-2017/296 Karar sayılı ve 04/04/2017 tarihli kararının HMK'nın 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın kısmen kabulüne …
 
 ## İzmir BAM 20. HD 2024/1073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058021700)
 
 Davacı vekili dava dilekçesinde özetle; davalı ...'ın sürücüsü ve ...
 
@@ -151,6 +163,8 @@ Davacı vekilinin istinaf itirazlarının KABULÜ ile, İzmir 1. Asliye Ticaret 
 
 ## İstanbul BAM 8. HD 2024/807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028511400)
+
 Sigorta A.Ş’nin ise İMM sigorta şirketi olduğu anlaşılmakla sıralı sorumluluk esasına göre, ihtiyari mali mesuliyet sigortacısına, ancak zorunlu mali sorumluluk sigortası limitinin üzerinde bir zararın tespiti halinde, limitin üzerinde kalan kısım yönünden başvurulabileceğinden müştereken ve müteselsilen bir sorumluluk halinin söz konusu olmadığı gözetilerek karar verilmesi gerektiği'' gerekçesiyle, kararın HMK 353/1.a-6 maddesi gereğince kaldırılmasına karar verilmiş, Kaldırma kararı sonrasında mahkemece yapılan yargılama sonucunda;''... İstanbul Bölge adliye mahkemesi 8.
 Hukuk Dairesi'nin 23/02/2023 tarih ve 2021/2332 Esas 2023/340 Karar sayılı kaldırma ilamında belirtilen hususların tespiti açısından keşif ve bilirkişi incelemesi yapılmasına karar verildiği, davacı vekiline bilirkişi ücretini yatırması için 21/09/2023 tarihli duruşmada kesin süre verildiği, davacı vekilinin 05/10/2023 tarihli dilekçesi ile bilirkişi ücretini yatırması hususunda ek süre talep ettiği, 06/10/2023 tarihli ara karar ile ek süre verildiği, ara kararın davacı vekiline 11/10/2023 tarihinde tebliğ edildiği halde davacı tarafça kesin süre içerisinde keşif ve bilirkişi ücretinin yatırılmadığı, davacının iddalarının tespiti için keşif ve bilirkişi incelemesi yapılması zorunlu olmakla davacının keşif ve bilirkişi ücretini yatırmaması nedeniyle davasını ispatlayamadığı' gerekçesiyle, AÇILAN DAVANIN REDDİNE, karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 
@@ -159,6 +173,8 @@ Hukuk Dairesi'nin 23/02/2023 tarih ve 2021/2332 Esas 2023/340 Karar sayılı kal
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, Bakırköy 2. Asliye Ticaret Mahkemesi'nin 14/12/2023 tarih ve 2023/234 Esas 2023/1280 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009366300)
 
 Davalı vekili cevap dilekçesinde özetle; davacının dava dilekçesinde ki beyanlarını kabul etmediklerini, her ne kadar müvekkili şirket kayıtlarında bu tutarın, davacının da aralarında bulunduğu tüm ortakları kapsamakta ise de, davacı ve diğer ortaklara müteaddit defalar açıklandığı üzere, söz konusu rakamın, Vergi Usul Kanunu’nun 6736 ve 7143 sayılı Kanunlar’ın gereği olarak hesaplara geçirilen, ancak kâr dağıtımı kararıyla pay sahiplerine dağıtılabilen, sermaye artırımında kullanılabilen ya da tasfiye bakiyesi olarak ortaklara dağıtılabilen bir tutar olduğunu, somut olayda bu kanunun sınırlı olarak imkan verdiği olgulardan hiçbirisinin, söz konusu olmadığını, genel kurul kar dağıtımına sermaye artırımına veya azaltımına ya da tasfiyeye karar verilmediğini, alacağın niteliği ve işlemin özü gereği, bu tutarın, şirketten icra ya da dava yolu ile talep edilebilecek bir tutar olmadığını, davacı ve küçük oğlu olan ortaklarının, şirkete bir çok dava açarak şirketi zarara uğratmak gayreti içerisine girdiklerini, davacının dilekçesinde belirttiği 22.03.2021 tarihli 150.000,00.-TL bedelli ödemenin, davacının dava dilekçesinde belirttiği taşınmazının kentsel dönüşüme girmesi neticesinde
 müteahhit firmaya ödemek zorunda kaldığı bedelin yaşlı ve ortakların annesi olması hasebiyle ortaklardan alacaklar hesabına kaydedilen; kar payı amacı gütmeyen bir ödeme olduğunu, mahkemece atanacak uzman bilirkişi kurulunda, muhasebeci bilirkişinin yanısıra, hesap uzmanlığı kökenli bir yeminli mali müşavirin görevlendirilmesi halinde, davacı tarafın hiçbir alacağının bulunmadığı, söz konusu kaydın muhasebe standartlarının bir gereği olarak kayıtlara yansıtıldığının tespit edileceğini bu sebeple; huzurdaki davanın Gebze Asliye Ticaret Mahkemesi'nin 2021/137 Esas sayılı dosyası ile birleştirilmesine, davacının müvekkili şirketten alacaklı olmadığının tespitine, bilançoda ve ticari defterlerde vergi yeniden yapılandırma yasası uyarınca şirket kayıtlarında yer alan tutarların gerçek alacak miktarlarını temsil etmediği gözetilerek haksız olan davanın reddine, temerrüd ve ödeme şartları oluşmadığından faiz talebinin reddine, alacağın likit olmaması ve bu anlamda takibe itirazın haksız olmaması nedeniyle icra inkar tazminatı talebinin reddine karar verilmesini talep etmiştir.
@@ -187,6 +203,8 @@ Yargıtay'a göre de, Şirket ortaklar kurulu TTK.nın bu konudaki düzenlemeler
 
 ## İstanbul BAM 46. HD 2023/2491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966889800)
+
 Dava, davacının keşidecisi olduğu bonoya dayalı olarak başlatılan kambiyo senetlerine özgü icra takibi nedeniyle, davacı yanın davalı yana borçlu olmadığının tespitine ilişkin menfi tespit davasıdır.
 
 …
@@ -199,6 +217,8 @@ H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Davalının istinaf
 
 ## İstanbul BAM 43. HD 2023/1466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047803100)
+
 HMK 31. madde hakimin davayı aydınlatma yükümlülüğü olup uyuşmazlığın temeli kredi sözleşmesinin bu kapsamda taraflarca sunulmasa dahi davacı bankadan müzekkere yoluyla celbi gerekip bilirkişi incelemesi için de temini zorunlu olan kredi sözleşmesinin dosyaya kazandırılarak rapor düzenlenmesinde engel bir hal olmayıp yukarıda anılı gerekçe ile iddia ve savunmanın genişletilmesi yasağı kapsamında ve yine taraflarca hazırlanma ilkesine aykırı düşmeyen usulü işlemlerin süresinde yapılmadığı itirazı yerinde görülmemiştir.
 Davalı şirket bakımından taraflar arasında imzalanan icra takibine ve davaya konu genel kredi sözleşmesinin 9.21.maddesindeki düzenlemeden gayri nakdi alacağın depo talebinden sorumlu olacağı anlaşılmakla davalı vekilince depo kararı verilen çeklerin bir kısmının davacı banka tarafından takipten önce ödendiği bir kısmı için de icra hukuk mahkemelerinde çekteki keşideci imzasının şirket yetkili temsilcisine ait olmadığı iddiası ile dava açıldığı ve sonuçlandığı savunmasında bulunulmuş ise de ilk derece mahkemesince hükme esas alınan 18/07/2019 tarihli bilirkişi raporunda gayrinakdi depo kararı verilecek çeklerin ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... olduğu, belirtilmiştir. Kaldı ki davacı bankanın hesap kat ihtarnamesinde belirttiği asıl alacak bedeline davalı şirket tarafından keşide edilen çeklerden ... seri no.lu çek hamili tarafından ibrazı neticesi 22/04/2015 tarihinde 1.200,00-TL olarak hamiline ödenmesi nedeniyle, ödeme tarihinden ihtar tarihine kadar işlemiş faizi ile birlikte 1.408,92 TL olduğu tespit edilmiştir. Dolayısıyla bu çek depo kararında belirtilen çeklerden değildir.
 Gayri nakdi kredi sözleşmesi yani bankaların karşılıksız çıkan her bir çek yaprağı için kanunen belirli bir miktar ödeme yapmak zorunda olması şeklindeki düzenleme ile bankaların, gerçekten kredibilitesi olan kişilere çek hesabı açmaları hususunda özen göstermelerinin temin edilmesi ve piyasada çek ile işlem yapan kişilerin, çeki bankaya ibraz ettiklerinde en azından belirli bir miktar ödeme alacaklarını bilmelerinin sağlanması suretiyle çeke olan güvenin artırılması amaçlanmıştır.
@@ -208,6 +228,8 @@ Gayri nakdi kredi sözleşmesi yani bankaların karşılıksız çıkan her bir 
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davalı kefiler vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2023/1447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971434900)
 
 Çek keşideci tarafından düzenlenmiş olduğundan, çek üzerindeki çıkıntı ve değişikliklerin keşideci tarafından paraf edilmesi ya da imzalanması gerekir" şeklindeki kararı uyarınca, keşide tarihindeki değişikliğin sahteliğinin bilirkişi incelemesi ile saptanması zorunludur.Yargıtay Hukuk Genel Kurulu'nun 13/06/2018 tarihli 2017/19-1630 Esas ve 2018/1186 Karar sayılı kararında belirtildiği üzere; bir çekin keşide tarihinin değiştirildiği iddiasında, ibraz süresi belirlenirken değişiklikten önceki keşide tarihi esas alınır. Eldeki davada, davaya konu çekin keşide tarihinin sahte parafla değiştirildiği ve gerçek keşide tarihine göre de süresinde ibraz edilmediği iddia edilmiş olup tahrifatlı olduğu sübuta eren ve süresinde ibraz edilmeyen çek kambiyo vasfını kaybedeceğinden bu iddialara yönelik araştırma yapılması gerekirken araştırma yapılmadığı delillerin değerlendirilmediği anlaşılmakla, davacı vekilinin sair istinaf sebeplerinin incelenmeksizin İstanbul Anadolu 7.
 Asliye Ticaret Mahkemesi kararının 6100 Sayılı HMK'nın 353/1-a/6. hükmü uyarınca kaldırılmasına, davacı vekilinin cevaba cevap dilekçesinde, davacının eşi ...'in müvekkili adına vekaletle hareket ettiğini, ...'in imzasının incelenmesi gerektiğini ileri sürdüğü gözetilerek, bankadan davacının eşi ...'in verdiği vekaletname aslının celp edilerek, davacı ve eşinin usulünce imza örneklerinin alınarak ve çekin keşide tarihinden önce ve sonraya ilişkin imzalarının bulunduğu belge asılları toplanarak yöntemince imza incelemesi yapıldıktan sonra inceleme ve değerlendirme yapılmak üzere dosyanın mahkemesine gönderilmesine karar vermek gerekmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154585800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 30/11/2021 tarih ve 2020/510 Esas - 2021/789 sayılı kararında;"Dava; menfi tespit istemine ilişkindir.Taraflar arasındaki uyuşmazlık konularının; davacıların, davalı bankanın Gebze ...
 
 …
@@ -39,6 +41,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 610
 
 ## İstanbul BAM 13. HD 2025/761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152145100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 28/06/2022 tarihli, 2021/620 Esas - 2022/495 Karar sayılı kararında;"Dava, genel kredi sözleşmeleri kapsamındaki kefaletin TBK 601. Maddesi kapsamında sonlandırılması talebidir.Uyap üzerinden gönderilen İstanbul Anadolu 2.Asliye Ticaret Mahkemesinin 2018/485 esas sayılı dosyası incelendiğinde; dava dışı asıl borçlu ...
 
 …
@@ -54,6 +58,8 @@ Bu hususlar dikkate alınarak Mahkemece davanın reddine karar verilmesi isabetl
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Tarafların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153086400)
 
 Sanayi ve Ticaret A.Ş. olan şirketle davalı banka arasında 11.12.2014 tarihinde 300.000 TL limitli, 16.11.2015 tarihinde 500.000 TL limitli kredi sözleşmesi imzalandığı ve davacı ...'ın hissesini devrettiği dava dışı ...'un anılan sözleşmelere ilişkin kefaletnameyi aynı limitle müteselsil kefil sıfatıyla imzaladığı, davalı banka tarafından dava dışı ... Sanayi ve Ticaret A.Ş.'ne 02.05.2016 ve 09.05.2016 tarihlerinde iki ayrı kredili mevduat hesabı kredisi kullandırıldığı ve ayrıca 5350-9195740-351 numaralı hesaptan 26.05.2016-22.09.2016-05.10.2016 tarihlerinde çek karnesi tevdii edildiği görülmektedir. Kefalet sözleşmesi alacaklı ile kefil arasında kurulan ve alacaklıya kişisel güvence sağlayan bağımsız nitelikte bir borç ilişkisidir. Kefil, asıl borçlunun borcunu alacaklıya karşı ifa edememesi tehlikesini kişisel olarak üstlenmektedir. Ayrıca kredi sözleşmeleri karşılıklı taahhütleri içerdiğinden kefil veya kefiller tek yanlı olarak bildirdikleri irade beyanı ile kefaletten vazgeçemez.Kefil olunan şirketin ortaklığından ayrılmak tek başına kefaleti son erdiren bir sebep olmayıp,bu şekilde bir bildirim, akdin diğer tarafınca açıkça kabul edilmedikçe sonuç doğurmaz.
 Kefiller kefalet limiti kapsamında asıl borçlunun borcundan ve ayrıca kendi temerrüdünün sonuçlarından sorumludur. Kefilin imzasını taşıyan bankacılık hizmetleri sözleşmesinden kaynaklanan borcun bir noktada ödenmiş olması kefilin, kefalet sorumluluğunu; daha sonra aynı sözleşmeye dayalı olarak kullandırılan krediler yönünden sona erdirmez. Ancak banka tarafından yeni bir sözleşme düzenlenerek kredi kullandırılması halinde şayet yeni sözleşmede ilk sözlemeye kefalet eden kefilin imzası bulunmaz ve ilk sözleşmede yeni imzalanan sözleşmeye atıfta bulunulmaz ise bu yeni kullandırılan krediden dolayı borcu ödenerek kapatılan ilk sözleşmeye kefalet eden kefilin sorumluluğundan söz edilemez.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu'nun 72. maddesi uyarınca dava konusu bononun dava dışı ... İnşaat Sanayi ve Ticaret Ltd.
@@ -86,6 +92,8 @@ Davalı kefilin 15/03/2016 düzenleme tarihli Genel Kredi Sözleşmesini müşte
 
 ## İstanbul BAM 43. HD 2025/275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132024400)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Tüm dosya ve deliller birlikte değerlendirildiğinde açılan dava, itirazın iptali davası olup davacı banka genel kredi sözleşmesinden kaynaklı 13/08/2018 vade tarihli 3 adet rotatif kredi alacağının tahsilini talep etmektedir.Davacı banka ile ... ve....Şti arasında 02/05/2014 tarihinde genel kredi sözleşmesi imzalandığı, bu sözleşmeyi ....A.Ş. ... ve davalı ...'ın müteselsil kefil olarak imzaladıkları fakat daha sonra davacı banka ile dava dışı ... ve ...Şti arasında 22/03/2017 tarihli genel kredi sözleşmesi imzalandığı, bu sözleşmede davalı ...'ın ne borçlu ne de müteselsil kefil olarak imzasının bulunmadığı, icra takibine dayanak yapılan genel kredi sözleşmesinin 22/03/2017 tarihli olup zaten kullandırılan rotatif kredilerin bu genel kredi sözleşmesinden kaynaklandığı, her iki genel kredi sözleşmesi arasında bağlantı olmadığının ihtiyati haciz kararına itirazı istemini inceleyen İstanbul BAM 13.HD'nin 2019/2130-1541 E-K sayılı ilamında da tespit edilmiş olduğu, 22/03/2017 tarihli genel kredi sözleşmesinde davalının müteselsil kefil olarak
 irade beyanı ve imzası olmadığından bu kredi sözleşmesine dayanan kredilerden de sorumlu tutulması hukuken mümkün olmayıp açılan itirazın iptali davasının reddine ayrıca davacı bankanın kötüniyetle davrandığı hususları ispat edilemediğinden kötüniyet tazminatı talebinin de reddine," karar verilmiştir.
 
@@ -103,6 +111,8 @@ Davacı tarafça kredinin önceki tarihili sözleşmelere dayanılarak kullandı
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı ve davalı vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2025/233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134650000)
 
 Davalı vekili cevap dilekçesinde özetle; davaya konu edilen ödemenin tarihinin 18/04/2018 olduğunu, bu haliyle zamanaşımı ve hak düşürücü süreler geçmiş olup davanın usulden reddi gerektiğini, sözkonusu kredilerin ticari krediler olduğunu, davanın haksız, kötü niyetli ve hukuki dayanaktan yoksun olup reddi gerektiğini, davacı ...'nin ... Tic.
 
@@ -125,6 +135,8 @@ Ltd.Şti lehine genel kredi sözleşmelerine müteselsil kefil olmasından başk
 Davacı vekilinin İzmir 2. Asliye Ticaret Mahkemesi'nin 2021/328 Esas - 2022/327 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/2035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099591600)
 
 Bankası'na borçlu olmadıklarının tespit edilmesini istediğini, oysa ki davacıların, dava dışı şirket ile müvekkili banka arasında arasında akdedilen kredi sözleşmesine kefil olan davacıların borçlu olduğu hususunun açık ve bariz şekilde net olduğunu, İlk derece mahkemesi tarafından tesis edilen kararın hukuka aykırı olduğunu; Müvekkili banka ile borçlu ... İnş. San. Ve Dış. Tic. Ltd. Şti arasında imzalanan Genel Kredi Sözleşmesinin 14. kefalet başlıklı maddesinin ''C'' bendinde; ''Kefil, müşterinin bu sözleşmeden doğan borçları baki kaldıkça kefaletin devam edeceğini müteselsil kefaleten işbu sözleşme sebebiyle doğmuş borçları kapsadığı gibi ileride doğması muhtemel borçları da kapsayacağını ve kefaletten kurtulmasının, ancak bankanın vereceği ibraname ile mümkün olacağını kabul taahhüt eder.'' denildiğini, genel kredi sözleşmesine kefil sıfatıyla imza atan davacılar sözleşmenin 14. maddesi ile ileride doğacak muhtemel borçlardan sorumluluğu kabul ettiğini, keza davacılardan ... bir dönem borçlu şirketin ortaklığını da yapmış olup basiretli bir tacir olarak sayılarak imzaladığı sözleşme şartları ile hukuken bağlı sayılması gerektiğini;
 Davacı müteselsil kefillerin sözleşme hükümlerini kabul ve taahhüt ettiğini beyan ettiğini, sözleşme uyarınca müvekkili bankanın, dava dışı ... İnşaat San ve Dış Tic. Ltd. Şti. lehine açılan kredi limitini; müşterinin talebi üzerine uygun göreceği kredi türünde, uygun göreceği şekilde kullandırdığını, müşteriye kullandırılan tüm nakdi/gayrinakdi krediler genel olarak sözleşmede yer alan kredi işlemlerini kapsadığı gibi, ileride banka tarafından uygulamaya konulan/konulacak diğer kredileri de kapsadığını, dava dışı ... İnşaat San ve Dış Tic. Ltd. Şti.'nin kullandığı krediyi ve borcun tamamını ödemiş olmasının sözleşmenin feshi ve hesabın tasfiyesi niteliğinde olmadığını, nitekim sözleşme hükümleri ve kefalet yine geçerliliğini korumuş olup ve dava dışı ... İnşaat San ve Dış Tic. Ltd. Şti.'ye bu sözleşmeye dayanarak belirlenen limit dahilinde, müvekkil bankaca tekrar kredi kullandırıldığını;

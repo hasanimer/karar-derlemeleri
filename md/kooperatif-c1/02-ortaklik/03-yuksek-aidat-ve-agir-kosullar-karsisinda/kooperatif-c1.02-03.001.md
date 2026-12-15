@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200860000)
+
 4\.
 
 …
@@ -36,6 +38,8 @@ Kooperatif ortakları bakımından geçerli olan ve öğretide açık kapı ilke
 Kooperatiflerde ortaklık sıfatını kazanan herkesin, açık kapı ilkesi gereğince kooperatiften çıkma hakkı olduğu gibi ana sözleşmede açıkça belirtilmiş olan nedenlerle ortağın çıkarılmasına (ihracına) karar verilmesi de mümkündür. Bir ortağın ortaklık sıfatı, çıkma hakkının kullanılması suretiyle ortağın kendi isteği üzerine ayrılması (Kooperatifler Kanunu md. 10), ortağın ölümü (md. 14/I), ortaklık payının başkasına devredilmesi (md. 14/III), ortaklık sıfatının bir görev veya hizmetin yerine getirilmesine bağlı olması hâlinde bu görev veya hizmetin sona ermesi (md. 15), ortağın kooperatif ana sözleşmesinde gösterilen sebeplerle ortaklıktan çıkarılması (md. 16) ve ortağın parasal yükümlülüklerini yerine getirmemesi sebebiyle ihracı (md. 27) hâllerinde sona ermektedir.
 
 ## Yargıtay HGK 2025/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131868000)
 
 İlk Derece Mahkemesince verilen kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.
 
@@ -56,6 +60,8 @@ Kooperatif ortakları bakımından geçerli olan ve öğretide açık kapı ilke
 Kooperatiflerde ortaklık sıfatını kazanan herkesin, açık kapı ilkesi gereğince kooperatiften çıkma hakkı olduğu gibi ana sözleşmede açıkça belirtilmiş olan nedenlerle ortağın çıkarılmasına (ihracına) karar verilmesi de mümkündür. Bir ortağın ortaklık sıfatı, çıkma hakkının kullanılması suretiyle ortağın kendi isteği üzerine ayrılması (1163 sayılı Kanun m. 10), ortağın ölümü (m. 14/I), ortaklık payının başkasına devredilmesi (m. 14/III), ortaklık sıfatının bir görev veya hizmetin yerine getirilmesine bağlı olması hâlinde bu görev veya hizmetin sona ermesi (m. 15), ortağın kooperatif ana sözleşmesinde gösterilen sebeplerle ortaklıktan çıkarılması (m. 16) ve ortağın parasal yükümlülüklerini yerine getirmemesi sebebiyle ihracı (m. 27) hâllerinde sona ermektedir.
 
 ## Yargıtay HGK 2025/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123682000)
 
 İlk Derece Mahkemesince verilen kararın davacı vekili ve katılma yoluyla davalı ... vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -85,6 +91,8 @@ B) bendinde (§1-20) belirtilen nedenlerle davacı vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2024/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094819800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, davalı kooperatifin 711 nolu ortağı ve kurucu üyesi olduğunu, ancak kooperatif yönetim kurulunun 17.07.2009 tarihli, 607 sayılı kararıyla aidat borcunu ödemediği ve kooperatifte çalıştıracağı aracın ruhsatını vermediği gerekçesiyle müvekkilinin Kanun’a, ana sözleşmeye ve Yargıtay uygulamalarına aykırı şekilde ortaklıktan çıkarıldığını, parasal yükümlülüklerin yerine getirilmesi konusunda davalı kooperatifin iki haklı ihtar gönderme şartını yerine getirmeden ihraç kararı verdiğini, haksız ve usule aykırı olarak verilen ihraç kararının müvekkiline tebliğ edilmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin ortaklıktan çıkarılmasına (üyeliğinin düşürülmesine) dair davalı kooperatif yönetim kurulunun 17.07.2009 tarihli işleminin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -101,6 +109,8 @@ Kooperatif ortakları bakımından geçerli olan ve öğretide "açık kapı ilk
 Kooperatiflerde ortaklık sıfatını kazanan herkesin, açık kapı ilkesi gereğince kooperatiften çıkma hakkı olduğu gibi ana sözleşmede açıkça belirtilmiş olan nedenlerle ortağın çıkarılmasına (ihracına) karar verilmesi de mümkündür. Bir ortağın ortaklık sıfatı, çıkma hakkının kullanılması suretiyle ortağın kendi isteği üzerine ayrılması (1163 sayılı Kanun m. 10), ortağın ölümü (1163 sayılı Kanun m. 14/I), ortaklık payının başkasına devredilmesi (1163 sayılı Kanun m. 14/III), ortaklık sıfatının bir görev veya hizmetin yerine getirilmesine bağlı olması hâlinde bu görev veya hizmetin sona ermesi (1163 sayılı Kanun m. 15), ortağın kooperatif ana sözleşmesinde gösterilen sebeplerle ortaklıktan çıkarılması (1163 sayılı Kanun m. 16) ve ortağın parasal yükümlülüklerini yerine getirmemesi sebebiyle ihracı (1163 sayılı Kanun m. 27) hâllerinde sona ermektedir.
 
 ## Yargıtay HGK 2023/1045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976255100)
 
 Davalı vekili cevap dilekçesinde; davacının kendi belirlediği kesin maliyet bedeli alacağının müvekkili tarafından ödenip kat mülkiyeti tapusu alınmasına rağmen 21.04.2019 tarihli genel kurul kararını dayanak göstererek yeniden kesin maliyet bedeli istemesinin haksız ve hukuka aykırı olduğunu, kooperatife olan borcunu ödeyerek 2011 yılında kat mülkiyeti tapusunu alan müvekkilinin kooperatifle ilişiğinin kesildiğini, zira müvekkilinin 2011 yılında tapuyu almasından sonra kooperatif tarafından yapılan genel kurul toplantıları ile hazirun listesinde adının bulunmadığını ve genel kurula da davet edilmediğini, davacı tarafından 21.03.2011 tarihinde daire kesin maliyetlerinin tespit edildiğine dair evrakın, 02.06.2011 tarihinde de taahhütname ve ilişik kesme belgesinin müvekkiline verildiğini, anılan belgelerden de anlaşılacağı üzere müvekkilinin belirlenen kooperatif kesin maliyet bedelini ödemesi sonucu tarafların birbirini ibra ettiğini, yapı kooperatifleri ana sözleşmesinin ortakların şahsi sorumlulukları başlıklı 20 nci maddesinde her ortağın kooperatifin borçlarına karşı taahhüt ettiği pay tutarı kadar sorumlu olduğu ve kooperatiften ilişkisi kesilen ortağın sorumluluğunun
 ayrıldığı tarihten itibaren iki yıl devam edeceğinin düzenlendiği, kooperatifle 2011 yılında ilişkisi kesilen müvekkiline bu kadar yıl sonra yeniden borç çıkarılmasının hukuka aykırı olduğunu ve davacının talebinin zamanaşımına uğradığını, davacı kooperatifin eşitlik ilkesine aykırı davrandığını belirterek davanın usulden, aksi hâlde esastan reddini savunmuştur.
@@ -119,6 +129,8 @@ Kötü amaçlı olarak ortaklıktan çıkarılmaların önüne geçilmesi ve ort
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919426900)
 
 İlk Derece Mahkemesince verilen kararın davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince davacılar vekilinin istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına, davanın kabulü ile davacıların murisi ...'ın kooperatife üye olduğunun tespitine karar verilmiştir.
 
@@ -142,6 +154,8 @@ B bendinde (§4-32) gösterilen gerekçelerle, davalı vekilinin temyiz itirazla
 
 ## Yargıtay HGK 2023/88 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897427300)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, davalı kooperatifin üyesi iken hukuka aykırı bir şekilde üyelikten çıkarıldığını, birinci ve ikinci ihtarnamelerle yapılan çıkarma işleminin yasanın aradığı şekil koşullarına uygun olmadığını, müvekkilinin borcunun hatalı hesaplandığını, birinci ve ikinci ihtarnamelerde belirtilen borç miktarlarının birbirinden farklı olup birinci ihtarname müvekkiline tebliğ edilmeden ikinci ihtarnamenin gönderildiğini, ikinci ihtarname tebliğ edilmeden de üyelikten çıkarma kararının tebliğe çıkarıldığını, müvekkilinin adresinin ... ...
 
 …
@@ -162,6 +176,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660799800)
+
 Davacı vekili 28.12.2012 harç tarihli dava dilekçesinde; müvekkilinin davalı kooperatifin ortağı iken 25.09.2010 tarihli yönetim kurulu kararı ile ihraç edildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla, 18.000TL çıkma payı alacağının temerrüt faizi ile davalıdan tahsiline ve bakiye alacağın tespitine karar verilmesini talep etmiştir.
 
 …
@@ -178,6 +194,8 @@ Kooperatif ortaklığından çıkarılma nedenleri ve esasları ise Kanun’un 1
 Ortaklığın sona ermesine kadar yatırılmayan bir kısım aidat asıllarının tekrar yatırtılması durumunda, bunların da yine iade kapsamında geri verilmesi gerekeceğinden, bunların iade aşamasında, kooperatife ödetilmesinde davalının hukuki yararının bulunmadığı kabul edilmelidir. Temerrüt faizi, iade kapsamında olmadığı için faizin ödetilmesine ilişkin davalının hukuki yararının bulanabileceği akla gelebilirse de, temerrüt faizi asıl alacağın istenebilirliğine ve ayakta olmasına bağlı fer'i nitelikte bir borçtur. Yeri gelmiş iken, uygulamada bu madde ile sıklıkla karıştırılan 27. maddenin son cümlesindeki “…Ortaklığın düşmesi alakalının, anasözleşme veya diğer suretlerle doğmuş borçlarının yok olmasını gerektirmez.” şeklindeki düzenlemeye de değinmekte yarar bulunmaktadır. Anılan hüküm yapı kooperatiflerinin dışında kredi ve mal veren kooperatifleri için uygulanacak hüküm olup, ortaklık sıfatı ile ve bağından doğmayan ödemeler 27/son cümle uyarınca bu kuraldan etkilenmeyecektir.
 
 ## Yargıtay 13. HD 2011/3852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754032100)
 
 Davacı, davalının 19.9.1996 tarihli noterde düzenlenen taahhütname ile S.S ... Konut Yapı Koop. A Blok Zemin Kat 2 nolu dairesinin tüm peşinat ve aidatlarını, kooperatif inşaatının bitimi ve anahtar teslimine kadar olan her türlü ödemelerini eksiksiz yerine getireceğini taahhüt ettiğini, taahhütlerini yerine getirmediğinden kooperatif yönetim kurulu kararı ile üyelikten çıkartıldığını ileri sürerek, 40.000,00 YTL daire bedeli ile 20.000 DM cezai şartın tahsiline karar verilmesini istemiştir.
 

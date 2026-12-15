@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2014/655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105692100)
+
 Kooperatifin Ticaret Sicilinden silinmesi işlemi kurucu değil, açıklayıcı nitelik taşır. 1163 Sayılı Kooperatifler Kanunu'nun 98. maddesinin yollamasıyla uygulanması gereken mülga 6762 Sayılı Türk Ticaret Kanunu'nun 224 ve 445. maddeleri uyarınca tasfiye memurları alacaklıların haklarını korumak zorunda olduklarından kooperatifin ticaret sicilinden silinmesi mücerret tüzel kişiliği sona erdirmez. Tüzel kişiliğin sona erebilmesi için tasfiye işlemlerinin eksiksiz tamamlanması, tasfiyesi gereken hususlarda bir eksikliğin kalmaması gerekir. Gerçek durumu yansıttığı ölçüde ticaret sicili hüküm doğurur. Tasfiyenin gerçek anlamda eksiksiz tamamlanmadığı durumlarda tüzel kişiliğin sona erdiği kabul edilemez. Kooperatifin ticaret sicilinden terkin edilmesinden sonra alacak borç ortaya çıkarsa alacaklılar veya ortaklar tasfiye kurulu ile ticaret siciline husumet tevcih ederek ticaret sicilindeki terkin işleminin iptâlini ve kooperatife yeniden tüzel kişilik kazandırılmasını isteyebilirler. Bu durumda açılacak ihya davasının sonucunun beklenmesi ve davaya kooperatif tüzel kişiliğinin huzuru ile devam edilmesi gerekir.
 
 O halde mahkemece yapılacak iş; davacı alacaklıya, tasfiye kurulu ile ticaret sicili hakkında, kooperatifin sicilinden silinmesi işleminin iptali ile ihyasının sağlanması konusunda dava açmak üzere mehil vermek, dava açıldığı takdirde sonucunu beklemek, dava açılmaz ya da açılan dava reddedilirse eldeki itirazın iptâli davasını şimdiki gibi dava şartı noksanlığı nedeniyle usulden reddetmek, dava açılır ve kabul edilerek kooperatifin ihyasına karar verilirse kooperatif tüzel kişiliğinin huzuru ile davaya devam olunarak işin esasını incelemek ve toplanacak deliller çerçevesinde sonucuna uygun karar vermek olmalıdır. Mahkemece eksik inceleme ve hatalı değerlendirme ile yazılı şekilde davanın usulden reddi doğru olmamış, kararın bozulması gerekmiştir.
@@ -29,6 +31,8 @@ O halde mahkemece yapılacak iş; davacı alacaklıya, tasfiye kurulu ile ticare
 SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2013/165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100814300)
 
 Davalı S.. Kooperatifi, 1163 Sayılı Kooperatifler Kanunu'na tabî bir “Yapı” kooperatifidir. 1163 Sayılı Yasa’nın 55/1. maddesi gereğince, kooperatif yönetim kurulu, kanun ve ana sözleşme hükümleri içinde kooperatif faaliyetlerini yöneten ve onu temsil eden icra organıdır. Buna göre, kooperatifi yönetim kurulu temsil eder. Kooperatifi temsile yetkili yönetim kurulu ve dolayısıyla şahıslar, kooperatif namına onun amacının gerektirdiği bütün hukuki işlemleri yapabilir. 1163 Sayılı Kanun’un 59/1. maddesinde öngörülen bu kurala göre, temsil yetkisi kooperatifin amacı ile sınırlıdır. Aynı Yasanın 4/1. maddesinin 2. bendi gereğince, kooperatifin amacı ve çalışma koşullarının ana sözleşmesinde gösterilmesi; 3/1. maddesi uyarınca da, ana sözleşmesinin kooperatif merkezinin bulunduğu yer ticaret siciline tescil ve ilânı zorunludur. O halde, temsile yetkili yönetim organının, dolayısıyla temsile yetkili kişilerin, kooperatifin amacı ve çalışma alanı ile sınırlı işlemleri geçerli olur ve bu hukuki işlemler, kooperatifin tüzel kişiliğini bağlar. Çünkü, kooperatifin amaç ve konu dışında fiil ehliyeti yoktur.
 Yönetim organının temsil yetkisinin sınırlarını aşarak hukuki işlem yaptığını ve dolayısıyla tüzel kişiliğini bağlayıcı olmadığını kooperatif, her türlü yasal delil ile kanıtlayabilir. Nitekim Yargıtay uygulaması da bu yöndedir (Y.H.G.K.’nın 19.03.2008 gün, 2008/19-267 Esas ve 2008/253 Karar sayılı; Y.15. HD’nin 21.02.2007 tarih, 2006/4471 Esas 2007/1079 Karar sayılı ilâmları).
@@ -41,6 +45,8 @@ SONUÇ:Yukarıda 1. bentte belirtilen nedenlerle temyiz eden asli müdahillerin 
 
 ## Yargıtay 17. HD 2012/15118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792874600)
+
 Dava, davacının kooperatif üyeliğinden çıkması nedeniyle ödediği aidatların iadesi istemine ilişkindir.
 
 …
@@ -48,6 +54,8 @@ Dava, davacının kooperatif üyeliğinden çıkması nedeniyle ödediği aidatl
 TMK'nın 51. maddesinde “Tüzel kişinin yerleşim yeri, kuruluş belgesinde başka bir hüküm bulunmadıkça işlerinin yönetildiği yerdir.” hükmüne yer verilmiştir.Bu durumda kooperatifin kuruluş adresi ana sözleşme ve ... Ticaret Odası Ticaret Sicil Memurluğu'nun 29.05.2012 tarihli cevabı yazısına göre Sincan 'dır. Kaldı ki kooperatifin işlerinin yürütüldüğü adresin Sincan/... olduğu 30.06.2008, 30.06.2007, 27.06.2005, 09.06.2002 tarihli olağan genel kurul toplantılarından da anlaşılmaktadır. Bu durumda uyuşmazlığın, Sincan Asliye Ticaret Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 23. HD 2012/1074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529303800)
 
 Davacı vekili, müvekkilinin davalı kooperatif hakkında ilamsız icra takibi yaptığını, tasfiye kurulunca takibe 16.02.2009 tarihinde itiraz edildiğini, ... 1. Asliye Hukuk Mahkemesinde itirazın iptali davası görülürken kooperatifin tasfiye edilerek sicilden terkin edildiğini kooperatifin ihyası için süre verildiğini ileri sürerek kooperatifin ihyasına ve yeniden ticaret siline tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -62,6 +70,8 @@ Davanın kabulü ile kooperatifin ihyasına hükmedilmesi ile yetinilmesi gereki
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı tasfiye kurulu üyesi ...' in diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazının kabulü ile kararın “HÜKÜM” bölümünün ilk paragrafında yer alan “ve yeniden Ticaret Siciline Tesciline" ibaresinin hüküm fıkrasından çıkarılarak, kararın bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 21. HD 2007/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78016500)
 
 Davacı, ilk prim kesintisinin yapıldığı tarihten itibaren tarım Bağ-Kur sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
 
@@ -80,6 +90,8 @@ Yapılacak iş; davacının hangi tarihten itibaren İskilip Ziraat Odasına, Ku
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## İstanbul BAM 17. HD 2026/296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198154600)
 
 Davalı ....... ...Kooperatifi vekilinin cevap dilekçesinde özetle; Davalı kooperatif mevcut yönetiminin 2009 yılında göreve geldiğini, eski yönetim tarafından kooperatife ait belge ve kayıtların yeni yönetime tam olarak teslim edilmediğini, mevcut kayıtlarda davacının devir sözleşmesi yaptığının beyan edildiğini ancak ... adına tahsise ilişkin bir kaydın bulunmadığını, davacının hissesini devraldığını beyan ettiği ...'in halen davalı kooperatif üyesi olarak göründüğünü, ancak bahse konu B2 Blok ...numaralı daire için kendisine verilen herhangi bir daire tahsis belgesi ve bu daireye ilişkin bir ödemenin bulunmadığını, Bakırköy 40.
 
@@ -109,6 +121,8 @@ Tüzel kişiliğin kazanılması ve sorumluluğu başlıklı aynı kanunun 7. Ma
 
 ## İstanbul BAM 45. HD 2023/1754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978222500)
+
 İcra Müdürlüğü ... Nolu İcra dosyası hes. ile takip edilen dava dışı ... Enerji şirketinin alacağına kaydedilerek, kooperatifin alacaklı olduğu ... borcunun 1.205.918.00 TL usulsüzce azaltılmak suretiyle kooperatifin zarara uğratıldığı, kooperatif ana sözleşmesinin amaçlar ve faaliyetler başlıklı 6/6 maddesinde kooperatifin ancak finans kuruluşlarından kredi alabileceği, Kooperatif Ana sözleşmesinde ve dosyaya ibraz edilen genel kurul kararlarında kooperatifin özel kişilerden elden borçlanmaya olanak sağlayan bir düzenlemenin olmadığı, Kooperatif yönetim kurulu başkanı olan ...
 2012 ve 2013 hesap yılında kooperatif İle arasında borç alma ve verme İşlemlerinin yapılmış olması 2014 hesap yılında 03.09.2014 tarih 16 sayılı alınan yönetim kurulu kararı ile (bu kararı sadece ... imzalamamıştır) ... borç para alınması ve borcun kooperatifin çekleri ile geri ödenmesi yönündeki alınan karar hükümsüz (BATIL) olduğu gibi yasa ve ana sözleşmeye aykırı olarak 2012 yılından yeni yönetim kurulunun seçilmesine kadar yani 16.09.2014 tarihine kadar geçen sürede kooperatifle arasında süregelen usulsüz alacak borç ilişkisinin çek ve senet verilme ödeme kapama ve muhasebe işlemleri ile kooperatifin zarara uğratılmış olması nedeniyle bu mali işlemlerden ...'un kooperatif başkanı olarak, diğer davalılarında başkanının yanında yönetim kurulu üyesi sıfatıyla üzerine düşen görevleri basiretli bir şekilde yerine getirmeyerek kooperatif tüzel kişiliğinin zarara uğramasına sebebiyet verdiklerinden şahsen sorumluluklarının bulunacağı, yeni TTK'nun 553'üncü maddesine göre yönetim kurulu üyeleri, Kanun ve ana sözleşmeden doğan yükümlülüklerini ihlâl ettikleri takdirde, kusurlarının bulunmadığını ispatlamadıkça, hem şirkete hem pay sahiplerine hem de şirket alacaklılarına karşı
 verdikleri zarardan sorumlu olmaları sebebiyle davalılardan ...'ırı ...
@@ -127,6 +141,8 @@ Davacı/ borçlu kooperatifin ana sözleşmesi gereği ancak finans kuruluşlar�
 
 ## İstanbul BAM 17. HD 2022/978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803317300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece tüm dosya kapsamına göre; davacıların avukatlık sözleşmesinden kaynaklanan alacaklarının tahsiline yönelik dava açması ve işlemlerinin yürütülüp sonuçlanması gerektiğinden davayı açmakta hukuki yararlarının bulunduğundan bahisle davanın kabulüne, eski tasfiye memurlarının ek tasfiye işlemlerini yapması için tasfiye memuru olarak atanmalarına, keyfiyetin tescil ve ilanına karar verilmiş, karar tasfiye memurları vekili tarafından istinaf edilmiştir. Dairemiz, 07/07/2020 tarih, 2020/56 E.
 
 …
@@ -136,6 +152,8 @@ Davacı tarafça dosyaya sunulan 15/11/2018 tarihli avukatlık hizmet sözleşme
 
 ## İstanbul BAM 17. HD 2022/883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783347200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; İstanbul Anadolu 2. Asliye Ticaret Mahkemesinin 2018/301 Esas sayılı ve İstanbul Anadolu 15.Asliye Hukuk Mahkemesinin 2017/491 Esas sayılı dosyasının derdest olduğu, davacının anılan dosyalarda taraf olduğu gerekçesi ile Esas davanın ve birleşen İstanbul Anadolu 12.Asliye Ticaret Mahkemesinin 2020/566 Esas sayılı davasının kabulü ile İstanbul Ticaret Sicil Müdürlüğü'nün ... sırasında kayıtlı iken terkin edilen Tasfiye Halinde ...
 
 …
@@ -144,6 +162,8 @@ Sİ VE HUKUKİ NİTELENDİRME: Dava, 6102 sayılı TTK'nun 547. maddesinde düze
 HMK'nun Hukukun uygulanması başlıklı 33. maddesi (1) "Hâkim, Türk hukukunu resen uygular" Hükmün tamamlanması başlıklı 305/A- (Ek:22/7/2020-7251/27 md.) "(1) Taraflardan her biri, nihaî kararın tebliğinden itibaren bir ay içinde, yargılamada ileri sürülmesine veya kendiliğinden hükme geçirilmesi gerekli olmasına rağmen hakkında tamamen veya kısmen karar verilmeyen hususlarda, ek karar verilmesini isteyebilir. Bu karara karşı kanun yoluna başvurulabilir." hükmünü düzenlemiştir. HMK'nin 33. maddesine göre, olayları açıklamak taraflara, hukuki niteleme hakime aittir. Somut uyuşmazlıkta, mahkemece davalı kooperatifin ihyasına karar verildiği, hükümde TTK'nun 547. Maddesi gereğince ek tasfiye işlemlerini yapmaları için son tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak ataması gerekirken unutulduğu, eksikliğin davacı vekilinin talebi ile ek kararla giderildiği, HMK'nun 305/A maddesindeki düzenleme gözönüne alındığında mahkemece tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla, tasfiye memuru ... vekilinin istinaf başvurusunun reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2022/748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787356000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece " ... denetçiler kooperatif genel kurulunca seçilir. Tüm denetçilerin istifası nedeniyle denetim organından yoksun kalan kooperatif için, yönetim kurulunun genel kurulu toplantıya çağırarak denetçi seçilmesini sağlaması gerekir.
 
@@ -165,6 +185,8 @@ Dolayısıyla yönetim kurulu veya denetim kurulu üyeliğinin belirli bir süre
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2021/1810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694976300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :Davanın kısmen kabul kısmen reddi ile kapatılan Kayseri 5.İcra Dairesi'nin ...
 

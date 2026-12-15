@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/2728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088474000)
+
 Davacı vekili; müvekkilinin 115 ada 19 parselde kayıtlı ... Villa Park sitesi içerisinde bulunan N2 numaralı bağımsız bölümü, dava dışı ...
 
 …
@@ -37,6 +39,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 13. HD 2010/11692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17031500)
+
 Davacı, davalının babasının adına kayıtlı olup harici taksim ile davalıya isabet eden tapulu taşınmazı 15.09.2003 tarihli harici satım sözleşmesi ile 10.000,00 TL'ye satın alıp zilyetliğinin tarafına verildiğini, tapusunun tarafına devir edilmediğini ileri sürerek, ödediği bedelin denkleştirici adalet ve rayiç bedeline göre tespiti ile şimdilik 40.000,00 TL'nin tahsiline karar verilmesini istemiş, ıslah dilekçesi ile talebini 43.218,00 TL'ye çıkartmıştır.
 
 Davalı, diğer mirasçılarla anlaşıp yargı kararı ile taksime gidilmesi gerektiğini savunmuştur. Mahkemece, davacının satım tarihinde ödediği bedelin denkleştirici adalet ilkesi gereğince belirlenen bedelinden hakkaniyet ilkesi gereğince belirlenen ecrimisil bedeli düşülmek kaydıyla belirlenen 15.609,00 TL'nin tahsiline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -51,6 +55,8 @@ Sonuç: Yukarıda bir nolu bentte açıklanan nedenlerle davacının sair temyiz
 
 ## İstanbul BAM 13. HD 2025/746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144885600)
+
 Noterliğinin 23/12/2010 tarih ve ... yevmiye numaralı ihtarnamesinde söz konusu yatırım ve demirbaş bedelinin 50.582,71 TL + KDV kısmının kabul ettiğini ancak bu tutarın ödemediğini, rekabet kurulunun 12/03/2009 tarihinde akaryakıt sektörü ile aldığı karar ile 18/09/2005 tarihinden önce yapılmış olan ve süresi 5 yılı aşan sözleşmelerin rekabet kurulu tarafından uygulanan azami hadde indirme ilkesi gereğince 18/09/2010 tarihine kadar tebliğde yer alan muafiyetten yararlanabileceği, bu tarihten sonra muafiyet koşullarının ortadan kalkacağı,18/09/2005 tarihinden sonra yapılan sözleşmelerin süreleri ne olursa olsun, yapıldıkları tarihten itibaren ilk 5 yıllık süre boyunca muafiyetten yararlanılabileceğine, 5 yılı aşan süreler bakımından tebliğde belirtilen muafiyet koşullarının ortadan kalkacağının bildirildiğini, İskenderun 3.
 Noterliğinin 19/07/2010 tarih ve ... yevmiye numaralı ve 11/10/2010 tarih ve ... yevmiye numaralı ihtarnameleri ile bayilik anlaşması ve protokollerin 18/09/2010 tarihinden sonra davalı tarafça müvekkiline kullandırılmayarak sonlandırıldığını, davalının kiraya vereni bulunduğu gayrimenkul üzerinden müvekkili şirket lehine tesis edilen hukuksal tasarruf hakkı için ödenen peşin kira bedelinin geçersiz kılınan süresine (işlememiş süre) tekabül eden kısmı olan 891.542,10 TL'sinin denkleştirici adalet ilkesine göre tahsili ve sabit yatırımların işlememiş süreye isabet eden kısmı olan 233.483,90 TL.nin 18.09.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte müvekkili şirkete ödenmesi, aksi halde davalı hakkında ipoteğin paraya çevrilmesi yolu ile takip başlatılacağı hususunun davalıya ihtar edildiğini, davalının ihtara rağmen borcu ödemekten imtina etmesi üzerine ... sayılı dosyasından davalı aleyhine takip başlatıldığını, davalının haksız olarak takibe itiraz etmesi sebebiyle takibin durduğunu, davalı tarafın yetki itirazının yerinde olmadığını, bayilik sözleşmesinin 24.maddesi ile kira sözleşmesinin 9.maddesinde yetkili icra dairelerinin ve mahkemelerinin İstanbul icra
 daireleri ve mahkemeleri olduğunun belirlendiğini, davalı tarafın derdestlik itirazının yerinde olmadığını, İstanbul 2.
@@ -62,6 +68,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Taraf vekillerinin istinaf başvurusu
 …
 
 ## İstanbul BAM 43. HD 2025/80 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122742900)
 
 …
 

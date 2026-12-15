@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2013/196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77199300)
+
 Davalılar vekili savunmasında, ihtarnamenin tebliğ edilmediğini ve ödemelerin dikkate alınmadığını beyan ederek davanın reddini istemiştir.
 
 Mahkemece, davacının ödenmeyen kira alacağını talep edebileceği gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -33,6 +35,8 @@ Mahkemece, davacının ödenmeyen kira alacağını talep edebileceği gerekçes
 Bahsi geçen hüküm gereğince davalı-ipotek borçlusu ...’nun söz konusu ipoteği kendi borcu nedeniyle de verdiği, dolayısı ile borçtan şahsen sorumlu olduğu hususunda tereddüt etmemek gerekmektedir.
 
 ## Yargıtay HGK 2006/613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77039300)
 
 Davalı Fon vekili, Bankacılık Düzenleme ve Denetleme Kurulu'nun 27.10.2000 gün ve 86 sayılı kararı ile temettü hariç ortaklık hakları Fon'a devredilen ....A.Ş.ne ait kaynakların hakim ortaklarca kendi lehlerine kullanılarak bankanın 452.672.000.00.000.TL. miktarın Bankalar Kanunu'nun 15/7-b maddesi uyarınca Fon alacağına dönüştüğünü ve Yasa Yayıncılık A.Ş.nin asıl borçlulara kefil lduğunu; 6183 sayılı Yasa'nın 57 nci maddesi uyarınca kefilin, asıl borçlunun tabi olduğu takip usulyle takip edileceğini bildirerek davanın reddi gerektiğini savunmuştur.
 
@@ -95,6 +99,8 @@ Konkordato talep eden ... konkordato başvurusunda diğer şirketlere müteselsi
 
 ## Yargıtay 11. HD 2025/4792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177090400)
+
 Davacı vekili dava dilekçesinde; davalı şirket, müvekkili banka ile imzalanan genel kredi sözleşmesine istinaden kullanmış olduğu kredi borçlarını zamanında ödemediği için hesapların kat edildiğini, anılan sözleşmeyi diğer davalının müteselsil kefil olarak imzaladığını, müteselsil kefilin diğer davalı şirketin ortak ve yetkilisi olması nedeniyle eş rızasına gerek bulunmadığını; sözleşme kapsamında davalı şirkete taksitli ticari kredi kullandırıldığını borçların geri ödemesinin aksaması üzerine hesaplar kat edilerek borçlulara ihtarnamenin keşide edilmesine rağmen herhangi bir ödeme yapılmaması üzerine İstanbul Anadolu 21. İcra Müdürlüğü'nün 2019/23351 E. sayılı icra dosyası üzerinden takibe geçildiğini, itirazın haksız olduğunu, tahsilde tekerrür olmamak kaydıyla davalılar hakkında genel haciz yolu ile takip yapıldığını, şirket hakkında İstanbul 10.
 
 …
@@ -118,6 +124,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 6. HD 2025/4374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200083000)
+
 Temyizen incelenen Bölge Adliye Mahkemesi kararının bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı, ve özellikle İİK’nın “İlam Mahiyetini Haiz Belgeler” başlıklı 38. maddesi son cümlesi uyarınca icra kefaletlerinin müteselsil kefalet hükmünde olduğu, TBK'nın 596. maddesine göre borcu ödeyen müteselsil kefil, alacaklının yerine geçeceğinden kararın usul ve yasaya uygun bulunduğu anlaşılmakla; şikayet olunan ... vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 …
@@ -125,6 +133,8 @@ Temyizen incelenen Bölge Adliye Mahkemesi kararının bozmaya uygun olduğu, ka
 Şikayet olunan vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101199200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin genel kredi sözleşmesinden kaynaklanan alacağının tahsili için başlatılan icra takibine davalıların haksız olarak itiraz ettiğini ileri sürerek davalıların icra takibine itirazının iptaline, %20 oranında icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -144,6 +154,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz istemlerinin
 
 ## Yargıtay 11. HD 2024/5946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075509400)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile davalı borçlular arasında 08.02.2011 tarihli ve 09.02.2016 tarihli genel kredi sözleşmeleri imzalandığını, davalı borçlular ..., ... ve ...'ın bu sözleşmelerde müteselsil kefil olarak imzalarının bulunduğunu, kredi taksitlerinin geri ödemesinde gecikmeler oluştuğunu ve hesabın kat edilerek Ankara 51. Noterliğinin 28.06.2018 tarihli, 20476 yevmiye numaralı ihtarnamesi ile Ankara 51. Noterliğinin 02.07.2018 tarihli ve 23524 yevmiye numaralı ihtarnamesinin keşide edildiğini, ihtarnamelere davalı borçluların cevap vermemeleri ve ödeme yapılmaması üzerine Ankara 30.
 
 …
@@ -160,6 +172,8 @@ Grup...AŞ ile davalı kefiller ... ve ...'e ise tebliğ edilemeyerek 30.06.2018
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092585500)
 
 Davacı vekili; davalı ...'nın davacı Üniversite bünyesinde araştırma görevlisi olarak çalışırken 10.04.2009 tarihinde Hamburg Üniversitesine YÖK doktora bursu programı kapsamında doktora eğitimi alması amacıyla görevlendirildiğini, 10.10.2015 tarihi itibariyle yasal görev süresinin dolan davalının görev süresinin uzatılması talebinin YÖK tarafından uygun görülmediğini, davalının süresi içerisinde görev yerine dönmemiş olması sebebiyle 03.11.2015 tarihi itibariyle görevinden çekilmiş sayılmasına, kadrosu ile ilişiğinin kesilmesine, yurt dışına çıkarken imzaladığı yüklenme senedi ve müteselsil kefalet senedi hükümlerine göre işlem yapılmasına karar verildiğini belirterek; davalı ...'dan 226.748,94 TL ile 135.987,34 Euro'nun tahsilini, kefalet senedinde müteselsil kefil olarak imzası bulunan diğer davalılar Mehmet ... ve ....'ın kefalet miktarı olan 16.505,00 Euro'dan sorumlu olduklarını ileri sürerek, belirtilen tutardaki alacağın faiziyle birlikte davalılardan tahsilini istemiştir.
 
@@ -181,6 +195,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2024/1093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084466800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile dava dışı ... G.menkul A.Ş arasında 12.12.2012 tarihli Gayrimenkul Satış Vaadi ve İnşaat Yapım Sözleşmesi imzalandığını, davalı şirketin de sözleşmeye müşterek borçlu müteselsil kefil sıfatıyla imza attığını, ... A.Ş.’nin sahip olduğu arsa üzerine yapılacak inşaattan 70 no.lu bağımsız bölümü satın aldığını, taşınmaz bedelinin tamamen ödendiğini, taşınmazın sözleşme uyarınca teslim edilmesi gereken tarihte tamamlanıp teslim edilmemesi nedeniyle sözleşmeye dayalı cezai şartın tahsili için başlattığı iflas yoluyla takibe dayalı itirazının haksız olduğu gerekçesiyle itirazın kaldırılarak davalının iflasına karar verilmesini talep etmiştir.
 
 …
@@ -199,6 +215,8 @@ Bu durumda mahkemece, iflas yoluyla adi takibte itirazın kaldırılması ve ifl
 
 ## Yargıtay 11. HD 2023/3227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940533100)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile ile dava dışı borçlu ... Gıda Mad. Loj.
 
 …
@@ -214,6 +232,8 @@ Bu durumda, dava konusu senet ile davalıya "müşterek müteselsil borçlu ve m
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981225900)
 
 Davacı; davalı şirket ile aralarında 01.04.2002 tarihinde başlayan kira sözleşmesinin 01.03.2011 tarihinde 11 yıl süreli olarak yenilendiğini, davalılar ... ve ...'in sözleşmede kefil olarak imzalarının bulunduğunu, davalı şirketçe sözleşmenin haksız olarak feshedilerek anahtarın notere bırakıldığı 2014 yılı Mayıs ayından sonra kira bedeli ödenmediğini, 21.05.2014 tarihinde kiralanana gidildiğinde halen davalıya ait eşyaların bulunduğunun ve tam olarak boşaltılmadığının belirlendiğini, fiili tahliye tarihi olan 30.08.2014 tarihine kadar kiracının kira bedelinin ödenmesinden sorumlu olduğunu, davalı tarafça kiralananın hor kullanıldığının ve kullanım amacına uygun tadilat yapılıp eski hale getirilmeksizin tahliye edildiğini, bir kısım demirbaşların ise eksik olduğunu, 02.06.2015 tarihinde delil tespiti yaptırılarak zararın ödenmesine yönelik 13.07.2014 tarihli ihtar gönderildiği halde davalı tarafça ödeme yapılmadığını ileri sürerek;
 01.05.2014 tarihinden kiralananın gerçek anlamda tahliye edildiği 30.08.2014 tarihine kadar geçen süre için muaccel olan kira alacaklarına karşılık şimdilik 1.000 USD'nin, tadilat süresi olan 150 güne karşılık şimdilik 1.000 USD'nin ve tadilattan sonra yeniden kiraya verilmeye ilişkin kira kaybı bakımından şimdilik 1.000 USD'nin her bir aylık kira bakımından muaccel hale geldiği günden itibaren Devlet Bankaları bir yıl vadeli USD mevduat hesabına ödenen en yüksek faiz oranına göre hesaplanacak faizi ile birlikte, proje harici imalatların kaldırılması ve projeye uygun hale getirilmesine yönelik imalat ve tadilat masrafına karşılık şimdilik 1.000,00 TL'nin kira sözleşmesinin fesih tarihinden itibaren avans faizi ile birlikte, demirbaş jeneratör bedeli ve iki adet su deposunun bedeline istinaden şimdilik 2.000,00 TL'nin sözleşmenin haksız olarak feshi tarihinden itibaren ticari avans faizi ile birlikte davalılardan tahsiline karar verilmesini istemiş;

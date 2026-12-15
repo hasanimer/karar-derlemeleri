@@ -46,6 +46,8 @@ Bu durumda başvurucunun murisine verilen tapunun 743 sayılı mülga Kanun ile 
 
 ## Danıştay 8. D. 2022/187 E., 2025/7425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192573600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen...tarih ve E:..., K:... sayılı kararda; tescil tarihi itibarıyla kayıt maliki olan davacı şirketin 6292 sayılı Kanun'un yürürlüğe girdiği tarih olan 26/04/2012 tarihinden itibaren iki yıl içerisinde davalı idareye taşınmazın devrine yönelik bir başvurusunun bulunmadığı, 22/04/2014 tarihinde -süresinde- yapılan devre yönelik talebin ise 14/06/2012 tarihinde taşınmazın 2.285,83 m2'lik kısmını devralan dava dışı ...
 
 …
@@ -58,6 +60,8 @@ Orman vasfıyla tapuda Hazine adına tescil edilen ve taşınmaz orman niteliği
 
 ## Danıştay 6. D. 2022/207 E., 2024/7818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134521700)
+
 İLGİLİ MEVZUAT: T.C Anayasasının 35. maddesinde, herkesin mülkiyet ve miras haklarına sahip olduğu, bu hakların ancak kamu yararı amacıyla kanunla sınırlanabileceği, mülkiyet hakkının kullanılmasının toplum yararına aykırı olamayacağı; 63. maddesinde, Devletin tarih, kültür ve tabiat varlıklarının ve değerlerinin korunmasını sağlayacağı, bu amaçla destekleyici ve teşvik edici tedbirleri alacağı, bu varlıklar ve değerlerden özel mülkiyet konusu olanlara getirilecek sınırlamalar ve bu nedenle hak sahiplerine yapılacak yardımlar ve tanınacak muafiyetlerin kanunla düzenleneceği; 169. maddesinin 1. fıkrasında, Devletin, ormanların korunması ve sahaların genişletilmesi için gerekli kanunları koyacağı ve tedbirleri alacağı, bütün ormanların gözetiminin Devlete ait olduğu; 3. fıkrasında, ormanlara zarar verebilecek hiçbir faaliyet ve eyleme izin verilemeyeceği hükme bağlanmıştır.
 
 …
@@ -65,6 +69,8 @@ Orman vasfıyla tapuda Hazine adına tescil edilen ve taşınmaz orman niteliği
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 8. D. 2022/5885 E., 2023/6296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047987000)
 
 Yukarıda söz edilen 6292 sayılı Kanun'un 7. maddesi uyarınca bir taşınmazın iade edilebilecek taşınmazlardan olabilmesi için ilk önce; ilgililer adına tapu ve kadastro veya imar mevzuatına göre oluşturulmuş bir tapunun olması ve bu tapunun hukuken geçerli ve usulüne uygun olarak oluşturulmuş olması gerekmektedir. Zira Türk Medeni Kanunu'nun kabul ettiği sisteme göre tapuya tescilin geçerli olabilmesi ve mülkiyet hakkının doğması için geçerli bir hukuksal nedene dayanması zorunludur. Geçerli bir hukuksal nedene dayanmayan tesciller, yolsuz tescil niteliğinde olup, sahibine mülkiyet hakkı kazandırmaz. Daha sonra ise usulüne uygun olarak tapusu düzenlenmiş olan taşınmazların, Hazine adına orman sınırları dışına çıkarılarak tapu kütüğüne 2/A veya 2/B belirtmesinin konulması gerekmektedir. Belirtilen şartları taşıyan taşınmaz sahipleri, tapularında bulunan bu şerhin idarece kaldırılması istemiyle başvuruda bulunmaları üzerine idarece bu belirtmeler kaldırılır.
 
@@ -74,6 +80,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin reddiyle ... İdare Mahkeme
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/694 E., 2021/2107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726637300)
+
 6831 sayılı Kanun'un 2. maddesinin (B) bendine göre Hazine adına orman sınırları dışına çıkarılan ve çıkarılacak yerlerin değerlendirilmesine ilişkin esas ve usullerin belirlenmesi amacıyla hazırlanan, 345 Sıra Nolu Milli Emlak Genel Tebliği'nin "İade edilecek taşınmazlar" başlığını taşıyan 10. maddesinin 1. fıkrasının (b) bendinde; özel kanunları gereğince Devlet tarafından kişilere satılan, dağıtılan, trampa edilen, bedelli veya bedelsiz olarak devredilen veya iskânen verilen ya da özelleştirme suretiyle satılanlar ile hisseleri devredilen özel hukuk tüzel kişileri adına kayıtlı olan (karşılığında daha önce taşınmaz verilen ya da bedel ödenenler ile mahkemelerce verilen kararlara göre tazminat ödenenler hariç), taşınmazlardan açılan davalar sonucunda mahkemelerce kişiler adına olan tapuları iptal edilerek; orman vasfıyla tapuda Hazine adına tescil edilen ve daha sonra Hazine adına orman sınırları dışına çıkarılan veya doğrudan Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu gerekçesiyle Hazine adına tapuya tescil edilenlerin ilgililerine iade edileceği kuralına yer verildiği;
 
 …
@@ -82,6 +90,8 @@ Davanın yukarıda açıklanan gerekçeyle reddine ilişkin Danıştay Sekizinci
 
 ## Danıştay 6. D. 2018/4553 E., 2020/7187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629280500)
+
 Bu itibarla tek yanlı irade beyanıyla tapu siciline şerh verilmesine dayalı idarenin işlemi nedeniyle önümüzdeki uyuşmazlık idari yargının görev alanındadır. Ancak, idarece öncelikli olarak adli yargı yerlerinde genel hükümler doğrultusunda uyuşmazlık konusu yerin orman sınırları içinde, Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunun belirlenmesiyle tapu kayıtlarının iptali ve uygun bir tazminat verilmesi halinde davacının mağduriyetinin giderilebileceği göz önüne alındığında; davacının taşınmazları üzerindeki kısıtlılık durumunun "kamulaştırmasız el konulmasından" veya "taşınmaza idari tasarruflarla el atılmasından" kaynaklanmayıp, Anayasa ve Orman Kanunundan kaynaklandığı göz önünde bulundurularak karar verilmesi gerekmektedir.
 
 …
@@ -89,6 +99,8 @@ Bu itibarla tek yanlı irade beyanıyla tapu siciline şerh verilmesine dayalı 
 Davanın yukarıda özetlenen gerekçeyle davanın görev yönünden reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu …Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2013/9073 E., 2020/2277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677083500)
 
 Davalı idarenin savunmasında, Çevre Düzeni Planlarının uygulama imar planları gibi değerlendirilmemesi gerektiği, nitekim 3194 sayılı İmar Kanunu' nun 8. maddesinin (f) bendi uyarınca Kentsel asgari standartların, Bakanlıkça belirlenen esaslar doğrultusunda çevre düzeni planı ile belirlenebileceği, uygulamaya ilişkin kararların, yörenin koşulları, parselin bulunduğu bölgenin genel özellikleri, yapının niteliği ve ihtiyacı, erişilebilirlik, sürdürülebilirlik, çevreye etkisi dikkate alınarak ve ölçüleri verilerek Bakanlıkça belirlenen esaslara göre uygulama İmar planında belirleneceği bu çerçevede çevre düzeni planı kararları doğrultusunda uygulama yapılamamakta olup; mevzuat gereği 1/25.000 ölçekli Çevre Düzeni Planı ile nitelikli tarım alanlarının imara açılmasının söz konusu olmadığı, yerleşim alanlarının yasal, doğal ve yapay eşikler göz önüne alınarak, ilgili kurum ve kuruluşların görüşleri, Bakanlığın uygun görüşü doğrultusunda alt ölçekli plan çalışmalarında kesinleşeceği ileri sürülmüştür.
 
@@ -101,6 +113,8 @@ Dava dilekçesinde EK-3 olarak örneği sunulan iki plan değişikliği kararın
 Diğer açılardan DAVANIN REDDİNE …
 
 ## Yargıtay HGK 2021/1607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737194900)
 
 Davacı vekili dava dilekçesinde; davalı hakkında 11.04.2010 tarihinde 6831 sayılı Kanun’a muhalefet etme suçundan dolayı suç tutanağı düzenlenerek hakkında kamu davası açıldığını, davanın derdest olduğunu, ceza mahkemesinde alınan bilirkişi raporu ile idare tarafından hesaplanan tazminat raporu arasında farklılık doğduğunu, eksik hesaplama yapıldığından ceza mahkemesi tarafından alınan bilirkişi raporunun müvekkili idare tarafından kabul edilmediğini, anılan raporun kesin delil olmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 26.826,09TL maddi zararın suç tarihi olan 11.04.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -117,6 +131,8 @@ Davalı vekili cevap dilekçesinde; ceza davasının kesinleşmediğini, kışla
 Davalının temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686789000)
 
 Davacı dava dilekçesinde; tapulama çalışmalarında dava konusu 162 parsel sayılı ve 44.800 m2 yüzölçümündeki taşınmazın adına tespit ve tescil edildiğini, bölgede yapılan orman kadastro çalışmalarında çekişmeli taşınmazın 17.750 m2’lik kısmının orman sınırları içerisine alındığını, taşınmazın evveliyatının Nisan 1325 tarihli ve 37 ile 05.10.1967 tarihli ve 10 numaralı tapu kayıtlarına dayandığını, taşınmazı otlakiye olarak kullandığını ileri sürerek kadastro tutanağının iptali ile dava konusu taşınmazın orman alanına dahil edilmiş olan 17.750 m2 yerin adına tesciline karar verilmesini istemiştir.
 
@@ -135,6 +151,8 @@ Davalı ... İdaresi vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2020/895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638617500)
+
 Davacı ...Ş. vekili 24.02.2014 tarihli dava dilekçesinde; iktisap nedeni orman kadastrosu olarak belirtilen çekişme konusu Pendik ilçesi Ballıca Köyü 232, 233, 234 parsel sayılı özel orman niteliğindeki taşınmazların orman idaresinin talebi doğrultusunda 12.11.1990 tarihli ve 7990 yevmiye numaralı resmi senet ile tapu kütüğüne tescil edildiğini, kayıt maliki ...’in mirasçılarına intikali yapıldıktan sonra aynı gün ve aynı yevmiye numaralı senet ile önceki ismi "...
 
 …
@@ -151,6 +169,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2016/965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274513600)
+
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
 
 …
@@ -163,6 +183,8 @@ Nihayet tapu kaydına bağlanan ve böylece davacılar adına mülkiyet hakkı o
 
 ## Yargıtay HGK 2014/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84216800)
+
 Yerel mahkemece bilirkişi raporları esas alınarak davanın reddine karar verilmiş; Orman Yönetimi vekilinin temyizi üzerine, Dairemizin 23/11/2011 gün ve 2011/14470 - 13206 sayılı kararı ile özetle; taşınmazın üç yönden devlet ormanına, bir yönden de denize sınır olması nedeniyle orman bütünlüğü içinde yer aldığı, Asliye hukuk mahkemesin 1979/64 esas sayılı dosyasında Orman Yönetimi taraf olmadığı için yönetimi bağlamayacağı ve tescil kararının infaz edilmediği belirtilerek taşınmazın orman bütünlüğü içinde olduğu gözetilerek davanın reddine karar verilmesi gerekirken, özel mülkiyete açılmasını sağlayacak biçimde kabulü yolunda hüküm kurulmasının usul ve yasaya aykırı olduğu gerekçesiyle hüküm bozulmuştur.
 
 …
@@ -174,6 +196,8 @@ Tescil kararları inşaî - ihdasi (kurucu - yenilik doğurucu) kararlar olup, m
 Bu nedenlerle, davalılar vekilinin karar düzeltme talebinin kabulü ile davanın reddine dair yerel mahkeme kararının onanması gerektiği görüşünde olduğumuzdan …
 
 ## Yargıtay HGK 2006/665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77083000)
 
 Mahkemece; kesinleşmiş orman kadastro haritasının eski tarihli memleket haritası, hava fotoğrafı ve amenajman planının uygulamasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli taşınmazın orman sayılmayan yerlerden olduğunun belirlendiği, davacı yararına tesbit gününe kadar kazandırıcı zamanaşımı zilyetliği koşullarının oluştuğu gerekçesiyle davanın kabulüne karar verilmiştir.
 

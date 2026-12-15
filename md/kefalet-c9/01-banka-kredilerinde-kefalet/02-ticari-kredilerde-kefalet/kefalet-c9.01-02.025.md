@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917857700)
+
 …
 
 : Dava, kredi sözleşmesi kapsamında kullandırılan krediden kaynaklanan alacağın kefillerden tahsili davasıdır.İstinafa gelen uyuşmazlık temelde, eldeki uyuşmazlıkta Türk Mahkemelerinin yargı yetkisinin bulunup bulunmadığı noktasındadır.Türk mahkemelerinin milletlerarası yetkisi 5718 sayılı Milletlerarası Özel Hukuk Ve Usul Hukuku Hakkında Kanun'un 40. Maddesinde düzenlenmiştir. Bu maddeye göre, Türk mahkemelerinin milletlerarası yetkisini, iç hukukun yer itibariyle yetki kuralları tayin eder. MÖHUK'un 47/1. Maddesine göre, yer itibariyle yetkinin münhasır yetki esasına göre tayin edilmediği hâllerde, taraflar, aralarındaki yabancılık unsuru taşıyan ve borç ilişkilerinden doğan uyuşmazlığın yabancı bir devletin mahkemesinde görülmesi konusunda anlaşabilirler. Anlaşma, yazılı delille ispat edilmesi hâlinde geçerli olur.
@@ -35,6 +37,8 @@ Esasen kredi ve kefalet sözleşmeleri hukuken ayrı sözleşmeler olsalar da so
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889658300)
 
 Davalılar vekili cevap dilekçesinde özetle; davanın hukuka aykırı olduğunu, ... Tic.
 
@@ -54,6 +58,8 @@ Davalılar vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 4. Asliye 
 
 ## İzmir BAM 17. HD 2023/645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884020600)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için yapılan icra takibine kefilin vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -66,6 +72,8 @@ Hukuk Dairesi'nin 17.04.2019 tarih ve 2017/5273 Esas 2019/2644 Karar sayılı il
 İzmir 1. Asliye Ticaret Mahkemesi'nin 11/04/2019 tarih ve 2017/423 Esas 2019/335 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892587300)
 
 Davalı vekili cevap dilekçesinde özetle; dava dilekçesinin usulüne uygun tebliğ edilmemiş olduğunu, icra dosyasına yapmış oldukları itirazlarında davacıya herhangi bir borcun bulunmadığını, müvekkilinin kefil olarak imzası bulunan kredi sözleşmesinin icra dosyasında bulunmadığından kredi sözleşmesine ilişkin itiraz haklarını saklı tuttuklarını, davacı bankanın kredi kullandırdığı ...'e müvekkilinin kefil olduğunu ve asıl borçlu ile müştereken ve müteselsilen kefaletini gösterir müvekkilininin imzasını taşıyan genel kredi sözleşmesini tüm sayfalan ile birlikte dosyaya ibraz etmediğini, taraflar arasında imzalanan sözleşmede kefalet için bir sürenin belirlenip belirlenmediği, müvekkilinin kefil olduğu iddia edilen kredi limiti sözleşmede belirtilmediğini, fotokopisi sunulan sözleşmenin okunamayan en son sayfasında genel kredi sözleşmesi limitinin artırılması başlıklı(ek 2/5) belgenin altında iki ayrı imza bulunduğu, her iki imzanın da müvekkiline ait olmadığını, dava konusu sözleşmede müvekkilinin sorumlu olduğu miktarın belirtilip belirtilmediğinin çok büyük önem taşıdığını, kefalet sözleşmesinin geçerli olabilmesi için kefalet limitinin açıkça belirlenmesi ve müvekkilin eli ürünü
 olmasının gerektiğini, asıl kredi borçlusunun ödeme gücünün bulunup bulunmadığının araştırılmasını, aleyhinde takip yapılıp yapılmadığı gibi hususların da tespitinin gerektiğini, dava konusu kredi sözleşmesinde asıl borçluya kullandırılan ilk kredinin miktarının belirlenmesinin davada esas konu olduğunu, genel kredi sözleşmesinin limitinin artırılması başlıklı(ek 2/5) belgenin altındaki imzaların kimlere ait olduğunu davacının kanıtlamak zorunda olduğunu, müvekkilinin bu belgede imzasının olmadığını ve limitin artırılması yönünde herhangi bir taahhüt belgesini imzalamadığını, müvekkilinin iddiasının genel kredi sözleşmesine değil asıl borçlunun kullandığı bireysel krediye kefil olduğunu ve bu kredinin de borçlu tarafından süresinde ödendiğini, bu nedenle davacı bankanın boş kredi sözleşmesine 50.000,00 YTL bedeli sonradan boş yerleri doldurmak suretiyle yazmasının müvekkilinin kefaletinin limitinin bu olduğunu kanıtlamadığını, bu nedenle kredi sözleşmesinin düzenlendiği 25.01.2007 tarihinde kredi borçlusu ...’e verilen kredi limitinin (kredi limit artırımları yapılmadan önce) davacı bankadan müzekkere ile sorularak belirlenmesini, müvekkilinin varsa gerçek kefalet borcunu ortaya
@@ -86,6 +94,8 @@ Maddesinde ''müşteri bankaya yapmış olduğu talep doğrultusunda, kendisine 
 anlaşıldığından, davacının istinaf nedenleri yerinde görülmemiştir.
 
 ## İzmir BAM 20. HD 2023/640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887794300)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin dava dışı ...’a kefil olduklarını, ...'ın İzmir 3.
 
@@ -108,6 +118,8 @@ Davalı ... vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 5. Asliye
 
 ## İstanbul BAM 43. HD 2023/622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912982900)
+
 …
 
 : Dava, genel kredi sözleşmesinden kaynaklı başlatılan ilamsız icra takibinde takip tarihine kadar işletilen ve takip tarihinden sonra işletilecek temerrüt faizi ve bsmv'ne yönelik kefil borçluların itirazının iptali istemidir. İlk derece mahkemesince yukarıdaki gerekçelerle davanın kabulüne karar verilmiş, davalılar vekili tarafından yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinafa gelen uyuşmazlık temelde davalı yararına vekalet ücretine ve yargılama giderine hükmedilmemesinin yerinde olup olmadığı, davacı yararına verilen icra inkar tazminatının yerinde olup olmadığı noktalarında toplanmaktadır.
@@ -128,6 +140,8 @@ ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin
 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun 1/1. Maddesinde “Tarımsal üretimin, esnaf ve sanatkârların desteklenmesi amacıyla, kamu sermayeli bankalar tarafından yürütülen faiz destekli kredi ve kar payı destekli fon kullandırılması” uygulamalarından söz etmekte olup TBK’nun 584/3 maddesine göre belirtilen kanun kapsamında kullanılacak krediler için verilecek kefaletlerde eşin rızası aranmayacaktır.
 
 ## Ankara BAM 21. HD 2023/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889560900)
 
 Davalı şirket cevap dilekçesinde özetle; davacıya olan borç miktarının karara bağlandığını, davacı vekiliyle borç tasfiye sözleşmesi imzalanarak taksitleri düzenli olarak ödediğini, davacıya 22.000,00 TL ödeme yaptığını, borç tasfiye sözleşmesinden sonra dava açılmasının davacının kötüniyetli olduğunu gösterdiğini bildirerek davanın reddini istemiştir.
 
@@ -153,6 +167,8 @@ Hal böyle olunca, mahkemece davalılar ... ve ...'in kefil olarak imzasının b
 
 ## İzmir BAM 20. HD 2023/517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878919700)
+
 Davalı ... vekili cevap dilekçesinde özetle; müvekkili aleyhine haksız olarak icra takibi başlatıldığını, müvekkilinin, dava dışı borçlu .... A.Ş. ile imzalanan genel kredi sözleşmelerine hiçbir zaman kefil olmadığını, dava dışı ...
 
 …
@@ -166,6 +182,8 @@ Mahkemece yapılan yargılama sonucunda; yukarıda yazılı gerekçelerle davan�
 Davalıların dosya içerisinde mevcut 27.03.2012 tarihli genel kredi sözleşmelerinden doğan sorumlulukları, sözleşmeyi kefil olarak imzaladıkları tarih itibariyle 818 S.BK hükümlerine tabidir. Mahkemece alınan ve hükme de esas alınan bankacı bilirkişinin kök ve ek raporlarında, banka kayıtlarında yapılan incelemeler ve hesap özetlerine göre, takibe ve davaya konu ... kredi (KMH) ve ticari kredi kart (... kart) borçlarının dayanağının 27.03.2012 tarihli genel kredi sözleşmesi olduğu belirlenmiştir. Bu nedenle, davalıların sorumluluğu bu genel kredi sözleşmesinden doğmakta olup, kefaletin geçerlilik koşulları bakımından, anılan sözleşme imzalanırken yürürlükte olmayan 6098 S.TBK hükümlerinin uygulanması gerektiğine dair itirazlar yerinde görülmemiş, hükme esas alınabilir nitelikte ve denetime elverişli bulunan bilirkişi kök ve ek raporlarına göre hüküm kurulmasında bir isabetsizlik görülmemiştir.
 
 ## İzmir BAM 20. HD 2023/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897430500)
 
 Davalı vekili cevap dilekçesinde özetle; dava dışı asıl borçlu ...'nun kullanmış olduğu kredinin 2015 yılında kapandığını, müvekkilinin kefil sıfatı ile ödemekle yükümlü olduğu kredinin bakiye borcunun bulunmadığını, müvekkilinin kredi sözleşmesi ile kefil olduğu tutardan fazla miktardan kefillik limitinin aşan tutardan sorumlu tutulduğunu, müvekkilinin bankaya hiçbir şekilde borcu olmadığını beyan ederek, davanın reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa yüklenilmesine, davacı aleyhine %20 kötü niyet tazminatına hükmedilmesi gerektiğini savunmuştur.
 
@@ -182,6 +200,8 @@ Bu durumda mahkemece yapılması gereken 2013 ve 2014 tarihli genel kredi sözle
 Davalı vekilinin istinaf itirazlarının KABULÜ ile, İzmir 3. Asliye Ticaret Mahkemesi'nin 10/01/2019 tarihli 2017/627 Esas ve 2019/10 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885561300)
 
 Davalılar vekili cevap dilekçesinde özetle; 2017 tarihli genel kredi sözleşmesinin taksitlerinin ödendiğini, 2018 yılında yapılan genel kredi sözleşmesinin ise 1. veya 2. taksitlerinin ödendiğini, ilk kredi sözleşmesi tutarının ödenmiş olduğunu, yenilenen ikinci kredi sözleşmesinde müvekkilleri ...'un kefil olmadığını, yalnızca... ve şirketin kefaleti bulunduğunu, faiz oranının fahiş olduğunu belirterek davanın reddini, %20 oranında kötü niyet tazminatına karar verilmesini istemiştir.
 

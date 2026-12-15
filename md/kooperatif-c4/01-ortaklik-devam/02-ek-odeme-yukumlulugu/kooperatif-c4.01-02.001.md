@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 9. D. 1996/2719 E., 1997/2745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17551900)
+
 İstemin Özeti : Yükümlü kooperatif adına 1994 yılı için tahakkuk ettirilen ve vadesinde ödenmeyerek kesinleşen emlak vergisi ile ek gayrimenkul vergisinin tahsili amacıyla düzenlenip tebliğ edilen ödeme emrinin iptali istemiyle açılan davayı;
 1319 sayılı Emlak Vergisi Kanununun 10.maddesine göre 4.6.1994 tarihinde 1994 genel beyan dönemi için verilen emlak (bina) vergisi beyannamesi üzerine düzenlenen tahakkuk fişinin, beyannamenin vergi dairesine verildiğini gösteren bir belge olduğu ve aynı zamanda dört yılın emlak vergisini de gösterdiği, beyannamenin verildiği gün düzenlenen tahakkuk fişinin aynı günde beyannameyi getirene verileceği, uyuşmazlıkta düzenlenen tahakkuk fişine karşı 4.6.1994 tarihinden itibaren 30 gün içinde dava açılması gerekirken yasal süre içinde dava açılmadığının görüldüğü, ayrıca yapı kooperatifi inşa edilen ve ortaklar adına 24.3.1994 tarihinde tapuları verilen konutların 16.12.1993 tarihinde oturma izin belgeleri alındığından 1994 genel beyan döneminde yapı kooperatifi tarafından emlak vergisi beyannamesinin verilerek ek vergi dahil ihtilaflı yıl emlak vergisinin ödenmesi gerektiği, 6183 sayılı Yasanın 55.maddesine istinaden düzenlenen ödeme emrinin yerinde olduğu gerekçesi ile reddederek ödeme emrini onayan …
 
@@ -38,6 +40,8 @@ Açıklanan nedenlerle temyiz isteminin kısmen kabulüyle emlak vergisine yöne
 
 ## Danıştay 3. D. 1992/523 E., 1992/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18137000)
+
 Mükerrer alacağı bilinen verginin salınmamış olması vergi sorumlusunun beyan dışı bıraktığı verginin geç ödendiği gerçeğini ortadan kaldırmıyacağından; davacı kooperatifin zamanında tevkif etmediği ve beyan ederek ödemediği vergilerden dolayı; vergi salınmadan gecikme faizi uygulanmasında kanuna aykırılık bulunmadığından; vergi mahkemesince ikmalen, re'sen veya idarece vergi salınmadan gecikme faizi uygulanamayacağı gerekçesiyle gecikme faizinin terkinine karar verilmesinde yasal isabet bulunmadığı cihetle vergi dairesince yapılan itirazı reddederek sözü edilen mahkeme kararını onayan …
 
 …
@@ -47,6 +51,8 @@ Bölge İdare Mahemesi kararında hukuka uyarlık görülmemiştir.
 Açıklanan nedenlerle Danıştay Başsavcısı tarafından yapılan temyiz isteminin kabulü ile … Bölge İdare Mahkemesinin … gün … sayılı kararının; 2577 sayılı İdari Yargılama Usulü Kanununun 51.maddesi uyarınca kanun yararına ve hükmün hukuki sonuçlarına etkili olmamak koşulu ile bozulmasına karar verildi.
 
 ## Yargıtay HGK 2025/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123682000)
 
 İlk Derece Mahkemesince verilen kararın davacı vekili ve katılma yoluyla davalı ... vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -106,6 +112,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/5069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112656100)
+
 İlk Derece Mahkemesi kararına karşı davalı tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
 
 …
@@ -115,6 +123,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle, Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesi kararına ilişkin davalının tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085883300)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı kooperatif üyesi olduğunu, davalı kooperatifin 18.06.2022 tarihli olağanüstü genel kurulunda görüşülen 4. maddenin ek ödeme yükümlülüğü getirdiğini ve bunun için yasada aranan ¾ çoğunluğun sağlanmadığını, alınan genel kurul kararlarının kanun ve anasözleşmeye aykırı olduğunu ileri sürerek, 18.06.2022 tarihli olağanüstü genel kurul kararlarının iptalini talep etmiştir.
 
@@ -131,6 +141,8 @@ Davalı vekili cevap dilekçesinde; davacının 4. maddeye red oyu kullanıp tut
 SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının REDDİNE, (2) no.lu bentte açıklanan nedenlerle davalı vekilinin ilk derece mahkemesi kararı ile bu karara karşı yapılan istinaf başvurusunun esastan reddine ilişkin kararın usul ve yasaya aykırı olması nedeniyle HMK'nun 373/1. maddesi gereğince Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi kararı KALDIRILARAK; Sivas 3. Asliye Hukuk Mahkemesi’nin 30.11.2022 tarih ve 2022/413 Esas …
 
 ## Yargıtay 6. HD 2024/612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006528500)
 
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin ortağı olduğunu, 22.07.2018 tarihli genel kurul toplantısında alınan ara ödeme kararının gündemde yer almadığı gibi tüm ortakların da genel kurulda asaleten veya vekaleten temsil olunmadıklarını, bu nedenle toplantı ve karar nisabının da uygun olmadığını, gündemin 7.maddesinin görüşülmesi sırasında alınan ara ödeme kararının 1163 sayılı Kooperatifler Kanunun 23. maddesinde düzenlenen eşit işlem ilkesine aykırı olduğu gibi iyi niyet esaslarına da aykırı olduğunu, genel kurulda çoğunluktaki üyelerin azınlığı ekonomik külfet altına sokmak istemekten çekinmediğini ve imar barışı için gerekli giderlerin azınlık tarafından da karşılanması yolunda karar alarak MK'nun 2.maddesine aykırı davranıldığını, 7143 sayılı Yasanın 16. maddesi ile 3194 sayılı İmar Kanununa geçici 16. madde eklenmesi hakkındaki kanunun getirdiği ekonomik külfetin, kooperatif ortağının ödemekle yükümlü olduğu tapu harç ve sair giderlerden olmadığını, bedel olarak da fahiş olduğunu, gündemde de olmadığı halde karar altına alınan bu hususun 1163 Sayılı Kooperatifler Kanununun 1. ve 23. maddelerine, eşit işlem ilkesine aykırı olduğu gibi, MK 2. maddesi
 kapsamında iyi niyet ve dürüstlük esaslarına da açıkça aykırı olduğunu ileri sürerek, ruhsata aykırı uygulamaları olmayan kendisi ve aynı konumdaki azınlık lehine, genel kurulun 7. maddesinde alınan kararın iptaline karar verilmesini talep etmiştir.
@@ -151,12 +163,16 @@ Toplantıda davacının doğrudan şahsını ilgilendiren bir karar alınmadığ
 
 ## Yargıtay 15. HD 2021/788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652291800)
+
 Hâkim de bu raporla o konudaki özel ve teknik bilgi ihtiyacını giderebilmeli ve raporun hukuka uygunluğunu denetlemelidir.Somut olayda, hakkında iflasın 1 yıl süreyle ertelenmesine karar verilen davacı kooperatif, erteleme süresi sonunda koşulların devam ettiğini ve iyileşme ihtimalinin kuvvetli olduğunu ileri sürerek, erteleme süresinin 1 yıl daha uzatılmasını talep etmektedir.
 19.09.2014 tarihli ihtiyati tedbir kararı ile 19.07.2018 tarihli bilirkişi raporu arasında geçen süre zarfında; davacının iyileştirme projesinin asli unsurlarını teşkil eden, devam eden inşaatların tamamlanması ile kooperatif hissesine düşen 19 bağımsız bölümün satılması suretiyle elde edilecek gelire ilişkin kaynağın mevcut koşullarda (inşaatın halen su basmanı seviyesinde olması ve tapu kaydındaki takyidatlar) sağlanması olasılığı bulunmadığı ayrıca ortaklardan alınacak %10’luk ek ödeme ile sağlanacak kaynağa ilişkin kararın da ortaklarca kabul edilmeyip aleyhine davalar açılmış olması nedenleriyle proje gereklerinin yerine getirilemeyeceğinin açık olduğu anlaşılmıştır.Bu durumda mahkemece, iyileştirme projesinin asli unsurlarını gerçekleştirme ihtimali bulunmayan davacı kooperatifin erteleme süresinin uzatılması talebinin reddi ile borca batık olduğu husunda tartışma bulunmayan kooperatifin iflasına karar verilmesi gerekirken yanılgılı gerekçelerle yazılı şekilde hüküm kurulması doğru olmamıştır.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, müdahiller ... A.Ş. ve ... vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/3127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617022000)
 
 Davacılar vekili, davalı kooperatifin 01.06.2014 tarihinde yapılan genel kurulunda alınan bir takım kararlara karşı müvekkillerinin aleyhte oy kullandıklarını ve muhalefet şerhi verdiklerini, alınan kararların anasözleşme ile kooperatif kanunu hükümlerine aykırı olduğunu ileri sürerek, genel kurulda alınan tüm kararların iptalini talep ve dava etmiştir.
 
@@ -178,6 +194,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 17. H
 
 ## Yargıtay 23. HD 2020/2574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592441500)
+
 Davacı vekili; müvekkilinin davalı kooperatifin üyesi olduğunu, 2006 yılında bütün inşaatların tamamlanarak üyelere teslim edildiğini, 09/06/2009 tarihinde ferdileştirme yapıldığını, müvekkiline ait dairenin davalı kooperatif adına tescil edildiğinin görüldüğünü, müvekkilinin ve üç arkadaşının dışında bütün üyelere tapusunun verildiğini, yapılan işlemin kooperatifler kanunu ve ana sözleşmeye aykırı olduğunu, davaya konu dairenin yaklaşık 5 yıl önce teslim edildiğini ve tahsisinin yapıldığını, müvekkilinin esaslı tamirat ve tadilat yaptığını ve kullanmaya devam ettiğini, elektrik ve su aboneliğinin müvekkili adına yapıldığını, müvekkilinin ödemesi gereken hukuken geçerli bir borcu olmadığını ileri sürerek söz konusu dairenin tapusunun iptali ile davacı adına tescilini talep ve dava etmiştir.
 
 Davalı kooperatif vekili; davacının ödemesi gereken aidat borcunun çok büyük bir kısmının halen ödemediğini, davacının diğer kooperatif üyelerinin ödediği aidat parasının yarısı kadar dahi aidat ödemediğini savunarak davanın reddini istemiştir.
@@ -194,6 +212,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2020/1178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588450500)
+
 Davacı vekili, kooperatif ortağı olan davalı hakkında ödemekle yükümlü bulunduğu ortak gider aidatı ve faizleri için takip başlattıklarını, davalı hakkında başlatılan takipte mevcut kalemlerin davalının üyeliği süresince işlemiş alacaklar olduğunu, takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptaline ve icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının kötü niyetli olduğunu, müvekkilinin 16/04/2012 tarihli noter aracılığı ile istifasını kooparatife gönderdiğini, istifasının daha sonra kabul edildiğini, takip konusu kalemlerin kendi üyeliği süresinde oluşmadığını, kooperatifin üyeler arasında ayrımcılık yaptığını savunarak davanın reddi ile kötü niyet tazminatına hükmedilmesini istemiştir.
@@ -207,6 +227,8 @@ Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; dava
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/5134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462010100)
 
 Davalı; davanın reddini savunmuştur.
 
@@ -224,6 +246,8 @@ SONUÇ:Yukarıda (1) no'lu bentte açıklanan nedenlerle davacı vekilinin diğe
 
 ## Yargıtay 12. HD 2017/9960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/357762800)
+
 Borçlu ... Konut Yapı Kooperatifi Ana Sözleşmesinin 20. maddesinde ortakların şahsi sorumlulukları düzenlenmiş olup, her ortağın kooperatifin borçlarına karşı, taahhüt ettiği pay tutarı kadar sorumlu olacağı kararlaştırılmış ise de, somut olayda takip, kooperatif aleyhinde yapılmış olup, şikayetçiler hakkında başlatılmış ve kesinleşmiş bir takip olmadığından, takibin borçlusu olmayan şikayetçilerin taşınmazlarının haczi mümkün değildir. Zira, İİK'nun 78. maddesi gereğince alacaklı, ancak, takip borçlusunun malları ile hak ve alacaklarının haczini isteyebilir.
 
 …
@@ -231,6 +255,8 @@ Borçlu ... Konut Yapı Kooperatifi Ana Sözleşmesinin 20. maddesinde ortaklar�
 SONUÇ : Şikayetçilerin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/23039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/282437500)
 
 1163 sayılı Koopetatifler Kanunu'nun 31. maddesine göre; "Anasözleşme, ortakları ek ödemelerle yükümlendirebilir. Ancak, ek ödemelerin yalnız bilanço açıklarını kapatmada kullanılması şarttır. Ek ödeme yükleme sınırsız olabileceği gibi, belirli miktarlarla veya iş hacmi ile veya paylarla orantılı olarak sınırlandırılabilir. Kooperatifin iflası halinde ek ödemeleri isteme hakkı iflas idaresinindir." Aynı Kanunun 33. maddesinde ise; "Ortakları şahsen sorumlu bulunan veya ek ödemelerle yükümlü olan bir kooperatifin iflası halinde, iflas idaresi sıra cetvelini düzenlemekle beraber ortaklardan her birinin payına düşen borcun ödenmesini kendilerinden ister. Tahsil olunamıyan meblağlar diğer ortaklar arasında bölüşülür. Aktif bakiyesi pay cetvellerinin kesin olarak tespiti üzerine geri verilir. Ortakların birbirlerine rücu hakları saklıdır. Ortakların geçici olarak tespit olunan borçlarıyla pay cetveli aleyhine İcra ve İflas Kanunu hükümlerine göre itiraz hakları vardır" düzenlemesine yer verilmiştir.
 

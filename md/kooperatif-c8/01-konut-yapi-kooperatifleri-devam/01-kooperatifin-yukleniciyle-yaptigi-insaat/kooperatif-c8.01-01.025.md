@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2019/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466016000)
+
 Dava , ince inşaat işleri yapım işini konu alan yazılı eser sözleşmesi kapsamında hakediş ve ek işler bedeli ile kesinti bedeli alacağının tahsili talebine ilişkin olup; mahkemece, davanın kısmen kabulüne dair verilen karar taraf vekillerince süresinde ve usulünce istinaf edilmiştir.
 
 …
@@ -39,6 +41,8 @@ Gerek işin teslimi sırasında ve gerekse sonradan yaptırılan tesbit ve alın
 
 ## İstanbul BAM 15. HD 2018/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417882000)
+
 Davacı vekili, davalı ... kooperatifinin inşa ettiği sitenin pencere-pvc vs. işlerini kooperatife üye yapılarak karşılığında bir daire verilmesi kararlaştırıldığı halde, davalı kooperatifin daireyi teslim etmediğini belirterek, üyesi bulunduğu kooperatif dairesinin teslimine, olmadığı takdirde bedelinin ödenmesine, teslim tarihinden itibaren mahrum kaldığı kar kaybının (zararın) tahsilini talep etmiştir.
 
 Davalı kooperatif vekili, zaman aşımı itirazında bulunarak, davacının kooperatife ait üyelik aidatlarını ödemediğini, bu nedenle kooperatif üyeliğinden ihraç edildiğini, ancak üyeliğin ihracına ilişkin kararın iptal edildiğini, bunun davacının aidatlarını ödediği anlamına gelmediğini belirterek haksız olarak açılan davanın reddini talep etmiştir.
@@ -52,6 +56,8 @@ Tüm dosya kapsamından; taraflar arasında, davacı yüklenici tarafından, dav
 Kocaeli 1. Asliye Ticaret Mahkemesi'nin 25/04/2017 Tarih, 2014/787 Esas, 2017/270 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402609100)
 
 Dava, davalı kooperatifin 01/06/2014 tarihinde yapılan 2013 yılı olağan genel kurul toplantısında alınan bütün kararların iptaline ilişkindir.
 
@@ -71,6 +77,8 @@ Sonuç olarak yukarıda yapılan açıklamalar ışığında ilk derece mahkemes
 
 ## İstanbul BAM 17. HD 2018/158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394932500)
+
 Davacılar, 31.05.2015 tarihli genel kurulun 8.gündem maddesi ile alınmış kararın iptalini talep etmiş, davalı kooperatif, genel kurul kararının kanun, ana sözleşme ve iyi niyet kurallarına uygun olduğu savunmasında bulunmuş, mahkemece davanın reddine karar verilmiştr.
 
 …
@@ -82,6 +90,8 @@ Dosya kapsamına göre, genel kurul gündeminin 8.maddesi, kooperatif ile yükle
 Sonuç olarak yukarıda yapılan açıklamalar ışığında, iptali istenen 31.05.2015 tarihli genel kurulun 8.gündem maddesi ile alınmış kararın kanuna, ana sözleşmeye ve objektif iyiniyet kurallarına aykırılığının davacılarca ispatlanamadığı, bu nedenle ilk derece mahkemesinin davanın reddine ilişkin kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından …
 
 ## İstanbul BAM 37. HD 2018/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424525800)
 
 Dava, ipoteğin kaldırılması istemine ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2009/15076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840123200)
+
 Davacı, davalının başka bir avukatı tarafından, ... 1. ... Mahkemesinin 2002/839 E.
 
 …
@@ -38,6 +40,8 @@ O halde dava konusu olayda hapis hakkının, Avukatlık Kanunu ve meslek kuralla
 SONUÇ: 1. bent gereğince davacının temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen hükmün, temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/5950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16818000)
 
 Davacı şirket, davalı avukatın şirketin vekili sıfatıyla üçüncü kişiden olan ipotek alacaklarının tahsili için İstanbul Dokuzuncu İcra Müdürlüğü'nün 1996/7243 E. sayılı takip dosyası üzerinden takip başlattığını, icra dosyasına üçüncü kişi tarafından çeşitli tarihlerde olmak üzere toplam 17.000,00 Dolar karşılığının yatırılmış olmasına ve bu paraların davalı tarafından da çekilmiş olmasına rağmen, şirkete ödenmediğini, ödenmeyen bedelin tahsili için başlatmış oldukları icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -58,6 +62,8 @@ S o n u ç: 1. bent gereğince davalının temyiz itirazlarının reddine, temyi
 
 ## Yargıtay 13. HD 2008/6231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835545600)
+
 Davalı, davacı ile aralarında ortaklık olmadığını, ayrı barolara kayıtlı ve müstakil çalıştıklarını davacı ile aralarında fiili bir ... ortaklığı olduğunu, 2000 yılında birlikte açıp sonuçlandırdıkları davalardan sonra yine aynı işçilerin alacakları ile ilgili 2002/992-1804 esaslarda kayıtlı davaları yine birlikte üstlenip açtıklarını, ancak davacının 15.8.2002 tarihinden itibaren dosyalar ve vekil eden işçilerle ilgilenmeyip, fiilen çekildiğini, bu safhada kendisine müstakil vekalet verildiğini, ve davacının azil edildiğini, ek davaları da kendisinin açtığını, ek davalarda davacının hiçbir emek ve mesaisinin olmadığını, buna rağmen davacıya 87.865.000.000 lira olarak fazla ödeme yaptığını bildirip davanın reddini savunmuştur.
 
 Mahkemece, davacının ... ... Mahkemesinde 2002/992-1804 esas sayılı asıl davalarda ortak oldukları ve davalı tarafından tahsil edilen vekalet ücretlerinden davacı payına 166.434.313.770 lira düştüğü, bundan davalıca ödenen miktarın tahsili ile bakiye 78.569.134 lira alacağı kaldığı taleple bağlı kalınarak 55.000.000.000 liranın 14.11.2003 tarihinden faiziyle tahsiline, davacının açılan ek davalarla ilgili fazlaya ilişkin talebinin reddine karar verilmiş; hüküm, her iki tarafça temyiz edilmiştir.
@@ -72,6 +78,8 @@ Kaldı ki davalı, 2002 yılında açılan davalardan sonra davacının bu daval
 SONUÇ: 1. bent gereği tarafların sair temyiz itirazlarının reddine, 2.bent gereği kararın temyiz eden taraflar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/7446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842503800)
 
 Davacı, 24.1.2003 tarihli sözleşme ile davalının vekilliğini üstlendiğini, ... 3.Asliye Hukuk Mahkemesinin 2003/98 E. sayılı dosyası ile davalının eşi ... aleyhine boşanma davası açtığını, ancak davayı takip ettiği sırada 2.6.2003 tarihinde davalı tarafından haksız olarak azledildiğini ileri sürerek, sözleşme gereğince kararlaştırılan 75.000.000.000 TL vekalet ücreti alacağının azil tarihinden itibaren faizi ile birlikte ödetilmesine karar verilmesini istemiştir.
 
@@ -91,9 +99,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davac
 
 ## Yargıtay 19. HD 2006/12381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890229200)
+
 Av.Yasasının 36/I, 38/b maddesi hükümlerine göre aralarında menfaat çatışması bulunan davacı ve davalının aynı vekille temsili yasak olduğundan Avukatlık Yasasının, meslek kurallarını içeren 36/I maddesine göre, geçerli bir feragatten sözedilemez. Bu nedenle öncelikle davacıya kararın bir örneği de tebliğ edilerek karar düzeltme talebinden vazgeçme yönünden bizzat veya başka bir vekille talepte bulunma olanağı sağlanarak tanınacak süreden sonra karar düzeltme yönünden bir karar verilmek üzere dosyanın mahalli mahkemesine ÇEVRİLMESİNE, 25.12.2006 gününde oybirliğiyle karar verildi.
 
 ## Ankara BAM 23. HD 2024/120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984975700)
 
 İlk derece mahkemesince “…her iki çekte de davacının ciro silsilesine göre yetkili hamil konumunda olduğu, davaya konu her iki çekin müflis şirket ticari defterlerinde kayıtlı olduğu, söz konusu çeklerin düzenlenme sebebinin defterlerde ...'ya ortaklar cari hesabına borç olarak gözüktüğü, söz konusu kayıtlar nedeni ile çeklerin iflastan çok önce düzenlendiği ve şirket kayıtlarına girdiği, şirket kayıtlarında her ne kadar çeklerin iade edildiğine yönelik bir kayıt bulunmakta ise de, bilindiği gibi çekin bir kıymetli evrak olduğu, çek asıllarının davacı elinde bulunduğu, kıymetli evrak aslı iade edilmediği sürece defterlerde iade yazmasının yetkili hamil yönünden herhangi bir öneminin bulunmadığı anlaşılmış olup tüm bu hususlar birlikte değerlendirildiğinde, davaya konu çeklerin yetkili hamil elinde bulunması ve söz konusu çeklerin müflis şirket kayıtlarında da yer alması nedeni ile mahkememizde davacının davalıdan 1.000.000,00-TL alacaklı olduğu yönünde kanaat…” oluştuğu gerekçesiyle davanın kabulüne ve Ankara 21.
 
@@ -102,6 +114,8 @@ Av.Yasasının 36/I, 38/b maddesi hükümlerine göre aralarında menfaat çatı
 Avukatlık Kanunu'nun 34'üncü maddesine göre "Avukatlar, yüklendikleri görevleri bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve Türkiye Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlüdürler.
 
 ## Ankara BAM 23. HD 2023/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883184200)
 
 İlk derece mahkemesince istemciler .... Şti, ....
 
@@ -114,6 +128,8 @@ Avukatlık Kanunu'nun 34'üncü maddesine göre "Avukatlar, yüklendikleri göre
 Avukatlık Kanunu'nun 3'üncü maddesinde de ifade edildiği biçimde avukat hukuk fakültesi mezunu olup, meslek stajını tamamlamıştır. Bu ilkeler ve birikim karşısında “hakim tarafından yanıltıldığı” yönündeki savunmasına itibar edilemez.
 
 ## İstanbul BAM 17. HD 2022/1448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838356100)
 
 Dava, Uçak Kiralama Sözleşmesine aykırılık iddiasına dayanan yoksun kalınan kar, müsbet zarar ve manevi tazminatın tahsili istemine ilişkindir.
 
@@ -143,6 +159,8 @@ Avukatlık Kanunu'nun 34'üncü maddesine göre "Avukatlar, yüklendikleri göre
 Avukatlık Kanunu'nun 3'üncü maddesinde de ifade edildiği biçimde avukat hukuk fakültesi mezunu olup, meslek stajını tamamlamıştır. Bu ilkeler ve birikim karşısında hakim tarafından yanıltıldığı yönündeki savunmasına itibar edilemez.
 
 ## İstanbul BAM 44. HD 2021/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644177400)
 
 Avukatın, müvekkili nam ve hesabına tahsil etmiş olduğu alacak ve değerlerden, ücret ve masraf alacağından fazla bir miktarını “hapis hakkı” adı altında elinde tutması, bu hakkın yasaya konuluş amacına aykırı olduğu gibi, avukatlık meslek kurallarına da aykırı olduğu. aynı şekilde hapis hakkını kullanan avukatın, müvekkilin nam ve hesabına tahsil ettiği alacakları geciktirmeksizin iş sahibine bildirmesi, hangi işten dolayı ve ne miktarda ücret ve masraf alacağı olduğunu açıklaması ve konu ile ilgili karşı tarafı bilgilendirdikten ve gerektiği durumlarda yapılacak hesaplaşmadan sonra, alacağı oranında hapis hakkını kullanmasının gerektiği, bu durumun avukatın müvekkiline hesap verme yükümlülüğünün de tabii bir sonucu olduğu, yine Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri görevleri, bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve Türkiye Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlüdürler.” hükmü, Türkiye Barolar Birliği Meslek Kurallarının 43. maddesinde de, “Müvekkil adına alınan paralar ve başkaca değerler
 geciktirilmeksizin müvekkile duyurulur ve verilir.” hükmü bulunduğu, öte yandan avukat, ancak muaccel olan vekalet ücreti alacakları yönünden hapis hakkını kullanabileceği, yasada avukatlık ücretinin ne zaman muaccel olacağı konusunda açık bir hüküm bulunmamakla beraber, Avukatlık Kanunu'nun 171/1 maddesinde düzenlenen “Avukat üzerine aldığı işi kanun hükümlerine göre ve yazılı sözleşme olmasa bile sonuna kadar takip eder” ve Avukatlık Asgari Ücret Tarifesi'nin 2. maddesinde düzenlenen “ ücreti, kesin hüküm elde edilinceye kadar olan dava, iş ve işlemler ücreti karşılığıdır” hükümleri gereğince vekalet ücreti alacağının, üstlenilen işin bitmesi ile muaccel hale geldiğinin kabulü gerektiği, bu kabule göre avukat, aksine sözleşme yoksa, işi sonuna kadar takip edip sonuçlandırmadan ücretini isteyemeyeceği gibi bu noktada hapis hakkını da kullanamayacağı, somut olayda; davalının İstanbul ...

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2021/2971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671528000)
+
 Davacı vekili davada, müvekkili Sefine Denizcilik ile davalı arasında 27/09/2012 tarihinde acil durum müdahale gemisi yapımına ilişkin sözleşme düzenlendiğini, sözleşme süresinin 750 takvim günü, işe başlama tarihinin 02/10/2012 ve iş bitim tarihinin de 21/10/2014 olarak belirlendiğini, ancak sözleşmenin 25.maddesinde bu sürenin uzamasına neden olabilecek haller ve şartların ayrıca gösterildiğini, sözleşme gereğince davalı tarafından bir proje kontrol heyeti oluşturulduğunu, proje kontrol heyetinin davalı adına gemi inşaa sürecini takip ve denetlemeye, yapılması gereken iş ve işlemleri onaylamaya yetkili kılındığını, buna göre yapılacak işin proje kontrol heyetinin onaylamasından sonra yapımına başlanmasının kabul edildiğini; imalatın 26/08/2015 tarihinde neticelenerek 30/11/2015 tarihinde geçici kabulünün yapıldığını, sözleşme konusu işin tesliminde yaşanan gecikmenin sözleşmenin 25.maddesinde yer verilen süre uzatımını gerekli kılan haller ve şartlardan kaynaklandığını, müvekkilinin bu kapsamda davalıdan müteaddit defalar süre uzatım talebinde bulunduğunu, imalat sonunda sözleşme konusu malı teslim alan davalının haksız ve hukuka aykırı şekilde malın tesliminde gecikme olduğu
 gerekçesi ile müvekkilinin hak edişinden günlük on binde 2 esası ile 328 gün üzerinden 2.042.784 Euro ceza kesintisi yaparak eksik ödemede bulunduğunu, sözleşmede azami ceza süresi 150 gün olmasına karşın davalının bu sürenin üzerinde ceza uygulamasının usul ve yasaya da aykırı olduğunu, davalının ileri sürdüğü gecikmelerden dolayı sözleşmeye uygun şekilde yazılı ihtarname göndermediğini, bazı durumlarda da süresinden önce ihtar çekme yoluna gidildiğini; davalı tarafından yapılan geçici kabul sırasında ceza-i şarta ilişkin itirazi kayıt şerhinin düşülmeden geminin teslim alındığını, sözleşme konusu işin tesliminde yaşanan gecikmenin sözleşmenin 25.maddesinde yazılı olan süre uzatımı verebilecek haller ve şartlar kapsamında kaldığını, zira proje kontrol heyetinin onayına sunulan işlerin onaylarının süresi içerisinde verilmediğini, bazı durumlarda da proje kontrol heyetinin onayına sunulmasına gerek olmamasına karşın proje kontrol heyetinin kendi onayına tabi olduğu iddiası nedeni ile gecikmeler yaşandığını, işin yapımı sırasında mücbir sebepten, doğal afet/fırtına sebebiyle oluşan hasarın giderilmesinden kaynaklanan gecikmeler olduğunu, hava muhalefeti nedeni ile bazı günler
 çalışılamadığını, geminin deneme seyrinin davalı tarafından yarım bırakılmış olmasından dolayı da gecikme olduğunu, gemi geçici kabule 26/08/2015 tarihinde hazır olmasına karşın davalının bu tarihi 14/09/2015 olarak kabul ederek yanlış süre hesabı yaptığını, bu nedenlerle geminin tesliminde gecikme olduğundan bahisle ceza kesintisi yapılmasının usulsüz olmasından dolayı davalıya 02/12/2015 tarihinde ceza-i şart kesintisi yapılmaması konusunda müracaatta bulunulduğunu, ancak bu talebin kabul edilmeyerek davalının hak ediş bedelinden haksız olarak kesinti yapıldığını ileri sürerek, ödenmeyen 2.042.784 Euro'nun 07/12/2015 tarihinden itibaren 3095 sayılı Yasa'nın 4/a maddesi gereğince işleyecek faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
@@ -45,6 +47,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2021/1365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646355000)
+
 Davalı vekili, Borçlar Kanunu’nun 76. maddesi ve 88. maddelerinin davacıya uygulanamayacağını, takip kesinleştiğinden sözleşme hükümleri uygulanacağından haksız ve yersiz açılan davanın reddini talep etmiştir.
 
 Mahkemece yapılan yargılama, toplanan deliller ve benimsenen bilirkişi raporuna göre, davacıya iadesi gereken miktarın Nazilli 1. İcra Müdürlüğü'nün 2009/2339 esas sayılı dosyasında 7.358,14 TL, Nazilli 1.
@@ -57,6 +61,8 @@ Mahkemece yapılacak iş, her bir icra dosyası ile ilgili icra takiplerinde ist
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/6709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624378900)
 
 Davacı, ... Eczanesi'nin mesul müdürü olduğunu, 01/05/2012 tarihinden itibaren davalı kurum tarafından, alacaklarından farklı tarih ve miktarlarda kesinti yapıldığını, ancak bu kesintilere ilişkin tebligat yapılmadığını, gerekçesinin bildirilmediğini, kesinti işlemlerine ilişkin Protokol hükümlerine uyulmadığını ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla 500 TL kesintinin kesinti tarihinden işleyecek ticari faiziyle tarafına iadesini talep etmiş, davacı ıslah talebiyle alacağını 6.242,55 TL'ye yükseltmiştir.
 
@@ -78,6 +84,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereği
 
 ## Yargıtay 3. HD 2020/3868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585766700)
+
 Davacı; eczacı olduğunu, SGK Alo 170 ihbar hattını arayan bir kişinin dava dışı ...
 
 …
@@ -98,6 +106,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 373/1 maddesi u
 
 ## Yargıtay 3. HD 2020/2452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600566500)
+
 Davacı, davalı ile aralarında, SGK hastalarına sağlık hizmeti sunulması yönünde 2012 tarihli sözleşme imzalandığını, bu sözleşme uyarınca sağlık hizmetine ilişkin faturaları her ay davalı tarafa sunduğunu, davalı tarafın yaptığı incelemeler sonucunda, 2013 Mart ve Nisan dönemi faturalarında çift taraflı konka ameliyatı yapılan ancak bunun sadece tek taraflı konka bölümü fatura edilen hastaların faturalarını mevzuata aykırı bulduğunu, bu nedenle toplam 14,394.65 TL kesinti yapıldığını, yapılan kesintinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir .
 
 Davalı, davanın reddini istemiştir.
@@ -111,6 +121,8 @@ Bu durumda, mahkemece; konusunda uzman bilirkişi kurulundan ( içinde kulak bur
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2020/1041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646527700)
 
 Davacı, davalı kurumun ... nolu elektrik abonesi olup hakkında kaçak elektrik tespit tutanağı tanzim edilerek 11.713,00 TL kaçak tahakkuku ve 64.953,80 TL kaçak ek tahakkuku yapıldığını, söz konusu tahakkukların hukuka aykırı olduğunu ileri sürerek, fazladan hesaplanan 7.808,00 TL kaçak tahakkuku ile tümden haksız şekilde hesaplanan 64.953,80 TL ek kaçak tahakkukundan dolayı sorumlu olmadığının tespiti ile söz konusu fazla ve yersiz tahakkukların iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -128,6 +140,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı tarafın sair te
 
 ## Yargıtay 16. HD 2020/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586329600)
+
 Davacı ..., İlçesi ... Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz bölümü hakkında, irsen intikal, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, adına tescili istemiyle Hazine ve ... Köyü Tüzel Kişiliği aleyhine dava açmıştır.
 
 …
@@ -142,6 +156,8 @@ kurulundan, taşınmaz bölümünün toprak yapısını ve niteliğini, zirai du
 
 ## Yargıtay 17. HD 2020/326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581222500)
+
 Davacı vekili, davalıya ait olup şirketleri nezdinde trafik sigortalı aracın yaptığı tek taraflı kazada malul kalan 3. kişiye 35.612,38 TL. tazminat ödediklerini, davaya konu kazanın davalının kusuruyla meydana geldiğini, 3. kişiye ödenen bedelin rücuen tahsili için başlatılan icra takibine davalının itiraz ettiğini belirterek davalının itirazının iptalini ve %20 icra inkar tazminatının davalıdan tahsilini talep etmiştir.
 
 …
@@ -154,17 +170,23 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davalı ...'nun temyiz itirazlarının 
 
 ## Yargıtay 7. CD 2019/15862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500626000)
+
 17/10/2012 tarihli raporu ibraz eden ve raporu hükme esas alınan teknik bilirkişi ...'in uzmanlık alanının ne olduğunun dosya kapsamından anlaşılamaması karşısında, konusunda uzman bir bilirkişiden suça konu şalların Türk malı olup olmadığının tespiti, yabancı menşeili olması ve fatura ibrazı halinde ithaline kadar gidilerek menşei araştırması yapılıp sonucuna göre sanıkların hukuki durumunun tayini ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi, …
 
 Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. CD 2019/10431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554847200)
+
 Olay günü müştekinin oğlu olan mağdurun, şüphelinin genel müdür olarak görev yaptığı otelde bulunan havuza girdikten sonra ayağının bir cam parçasına temas ettiği ve dosya kapsamında bulunan geçici doktor raporuna göre basit tıbbi müdahale ile giderilebilir şekilde yaralandığı, müştekinin şikayeti doğrultusunda başlanan soruşturma kapsamında aldırılan 09/10/2018 tarihli bilirkişi raporundaki kusur tespitine istinaden şüpheli hakkında kovuşturmaya yer olmadığına karar verildiği, bu karar karşı süresi içinde yapılan itirazın merci tarafından reddedildiği olayda, incelenen dosya kapsamında bulunan ve verilen kovuşturmaya yer olmadığına dair karar ile bu karara karşı itirazın reddine ilişkin karara dayanak gösterilen 09/10/2018 tarihli raporunu düzenleyen bilirkişinin uzmanlık alanının açıkça belirtilmediği, meydana gelen olayda yaralandığı anlaşılan mağdurun yaralanmasına ilişkin kesin raporun aldırılmadığı, bununla beraber soruşturmaya konu suçun CMK'nın 253. maddesi uyarınca uzlaştırmaya tabi olduğunun gözetilmediği anlaşılmakla, …
 
 Kanun yararına bozma talebine dayanılarak düzenlenen ihbarnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Alanya 1. Sulh Ceza Hakimliğinin 10.04.2019 gün ve 2018/3518 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/8690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562405300)
 
 Davacı, davalı kurum nezdinde ''...'' sözleşme numarası ile su abonesi olduğunu, 2010 Kasım ayında artezyen kuyusunun sayacının arızalanması nedeniyle sayaç değişimi yapılarak tarafına 15/12/2010 son ödeme tarihli 9.487,00 TL tutarında fatura düzenlendiğini, bu faturaya itiraz etmesine rağmen itirazı kabul edilmeyerek söz konusu bedeli ödemesinin istenildiğini,daha sonra davalı kurum tarafından gönderilen 11.12.2011 tarihli yazı ile yapılan hesaplamanın hatalı olduğu gerekçesiyle tarafına 12.521,10 TL'lik borç çıkarıldığını ve bu miktarı ödemesinin istenildiğini, davalının hesap yönteminin hatalı olduğunu, zira, sayacın arızalanması ile yeni sayaç takılması arasında 15 günlük süre bulunduğunu, davalının ancak bu süre için fark talep edebileceğini ileri sürerek, tüm tazminat talep hakları saklı kalmak üzere şimdilik davalıya 12.521,10 TL borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -183,6 +205,8 @@ Bu itibarla mahkemece, alanında uzman ayrı bir 3’lü bilirkişi heyetinden (
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428.maddesi gereğince davalı vekili yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/8015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541278400)
 
 Davacı vekili, davacıya ait konutun davalı şirket tarafından sigortalı olduğunu, gerçekleşen hırsızlık olayı sonucu davacının oluşan zararı için kısmi ödeme yapıldığını belirterek ödenmeyen 7.621,00 TL'lik hasar bedelinin temerrüt tarihinden işleyecek reeskont faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -204,6 +228,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların
 
 ## Yargıtay 19. CD 2019/5028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547452700)
+
 Müstehcenlik suçundan sanığın, TCK'nun 226/4. maddesi uyarınca cezalandırılmasına karar verilmiş ise de, uzmanlık alanı ve bu konudaki eğitimi anlaşılamayan bilirkişi tarafından düzenlenen raporun içeriğinin TCK'nun 226. maddesinin 1., 3. ve 4. fıkralarının değerlendirilmesi bakımından yeterli olmadığının anlaşılması karşısında, yeniden bilirkişi incelemesi yaptırılarak, rapordaki belirlemeye göre sanık hakkında TCK'nun 226. maddesinin 1., 3. veya 4. fıkralarından hangisinin uygulanacağı tartışılarak karar verilmesi gerektiği gözetilmeden, sanık hakkında eksik kovuşturma sonucunda TCK'nun 226/4. maddesinden hüküm kurulması, …
 
 …
@@ -211,6 +237,8 @@ Müstehcenlik suçundan sanığın, TCK'nun 226/4. maddesi uyarınca cezalandır
 Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye kısmen uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/4604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551225400)
 
 Davacı vekili, taraflar arasında düzenlenen toplu konut inşaatı işini konu alan sözleşmenin dışında, davalı belediyenin bilgisi ve isteği doğrultusunda yapılan bir takım alt yapı imalatlarının bedellerinin müvekkiline ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 596.899,00 TL’nin davalıdan tahsilini talep ve dava etmiştir.
 
@@ -229,6 +257,8 @@ Bu durumda, mahkemece, öncelikle davacı şirket tarafından açılan iflas ert
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477869900)
 
 Davacı, abonesi olduğu davalı ...Ş. tarafından çırçır fabrikasına elektrik enerjisi sağlandığını, davalı şirket tarafından iç çarpanın hatalı okunması nedeni ile 23.433,60 TL fark tahakkuku yapıldığını, davaya konu sayacın kullanılmadığını, yeni bir elektrik sayaç tesisatının kurulduğunu belirterek ek tahakkuk bedelinden borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 

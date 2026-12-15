@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863787700)
+
 Taraflar arasındaki uyuşmazlık, zararın meydana gelmesinde tarafların kusur durumunun, zararın miktarının ve zararın sigorta kapsamında olup olmadığının tespitinden ibarettir. Her ne kadar mahkemece, keşif yapılıp bilirkişi raporu alınmış ise de; bilirkişi heyetindeki güvenlik konusundaki uzman, sivil savunma uzmanı olup, uzmanlık alanı konunun aydınlatılmasına uygun değildir. Mahkemece güvenlik alanında uzman bilirkişiden rapor alınması gerekmektedir.
 Dava konusu hırsızlık olayının meydana gelmesinde davalı tarafın kusur durumu, dava dışı sigortalının müterafik kusurunun bulunup bulunmadığının tespitine ilişkin olarak, olayın meydana geldiği sitenin büyüklüğü, yerleşim planı da gözetilerek, site ile davalı arasında yapılan sözleşme ve görev yapılacak yerlere ilişkin kroki ve başkaca belge varsa temin edilerek gerekli olduğu taktirde ilgili belediyeden geniş çaplı yerleşim planı da celbedilerek, davalı tarafından hırsızlığa karşı yeterli güvenlik önlemi alınıp alınmadığının, güvenlik uzmanı bilirkişinin katılımı ile mahallinde yapılacak keşif ve sigorta uzmanı ile tekstil mühendisinden oluşan bilirkişi heyetinden alınacak heyet raporu ile usulünce tespiti, hükme esas alınan bilirkişi raporuna yönelik itirazların giderilmesi, tüm taraf delillerinin ve poliçedeki muafiyet şartlarının birlikte değerlendirilmesi sureti ile hasıl olacak sonuca uygun karar verilmesi gerekmektedir. Mahkemece, güvenlik konusunda uzman olmayan sivil savunma uzmanından alınan yetersiz araştırmaya dayalı rapor esas alınarak, davanın reddine karar verilmesi hatalı olmuştur.
 
@@ -30,6 +32,8 @@ Dava konusu hırsızlık olayının meydana gelmesinde davalı tarafın kusur du
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesinin 2017/409 E. 2019/501 K. Sayılı 09/05/2019 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/54 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854609000)
 
 Dava, davacı şirkete ait market niteliğindeki iş yerinde meydana gelen yangın olayı nedeniyle zarar gören demirbaş, emtia ve diğer sigortalı olduğu iddia edilen malzemelere ilişkin ödenmeyen sigorta bedelinin tahsili istemine ilişkindir.
 
@@ -44,6 +48,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2023/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850595600)
+
 Diğer anlatımla ayıp, bir malda ya da eserde sözleşme ya da yasa hükümlerine göre normal olarak bulunması gereken niteliklerin bulunmaması ya da bulunmaması gereken bozuklukların bulunmasıdır. Ancak, kasten sakladığı bozukluklarla, usulüne uygun yapılan gözden geçirmede fark edilemeyecek ayıplar için yüklenicinin sorumluluğu devam eder. Eğer, meydana getirilen eserin, teslim alındığı sırada usulüne uygun yapılan gözden geçirme ile var olan bozukluğu görülmemişse, ortada gizli bir ayıbın olduğu kabul edilir. Açık ayıplar, eserin tesliminden sonra, işlerin olağan akışına göre imkân bulunur bulunmaz bizzat yapılan veya uzmanına yaptırılan gözden geçirme sonucu saptanınca, uygun sürede (TBK M. 474); gizli ayıplar da ortaya çıkar çıkmaz, gecikmeksizin yükleniciye bildirilmelidir. Ayıp bildirimi süresinde yapılmadığı takdirde iş sahibi bu ayıbı örtülü olarak kabul etmiş sayılır. Eksik işler bedeli ise ihbar koşuluna ve ihbar süresine bağlı olmaksızın teslim tarihinden itibaren kural olarak beş yıllık zamanaşımı süresinde (TBK M. 147) talep edilebilir. Ancak eksikler için bedel hesabında teslimden itibaren geçecek makul süre dikkate alınarak değerlendirme yapılması gerekir.
 Eğer eser iş sahibinin beklediği amacı karşılamıyorsa kural olarak ayıplı yapıldığı kabul edilir. Ayıp ihbarının yazılı olarak yapılması zorunlu olmayıp süresinde ayıp ihbarının yapıldığı her türlü delille ve tanık beyanıyla dahi kanıtlanabilir.Somut olayda; davacının hak kazandığı iş bedelinin hesabında, eserin teslim tarihindeki mahalli piyasa rayiçlerine göre değerinin belirlenmesi gerekmekte iken salt asgari tarife bedelleri üzerinden değerlendirme yapılarak sonuca gidilmesi; yine işin ayıplı olup olmadığının çelişkiye mahal vermeksizin tespiti ile ayıp ihbarının süresinde yapılıp yapılmadığı değerlendirilmeksizin hüküm kurulması yerinde olmamıştır.
 
@@ -52,6 +58,8 @@ Bu nedenle taraflar arasında yazılı bir sözleşme bulunmadığı göz önün
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 8. Asliye Ticaret Mahkemesinin 2017/380 E. 2019/391 K. Sayılı 16/04/2019 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 17. HD 2022/2255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838209700)
 
 Davalı ....... Demir ve Çelik A.Ş.
 
@@ -110,6 +118,8 @@ Ayrıca, hâkimin, gerekiyorsa raporu veren bilirkişinin sözlü açıklamalard
 
 ## İstanbul BAM 12. HD 2022/1824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845582200)
+
 Bu protokol öncesinde düzenlenmiş olan toplantı tutanağında; süresi protokolde belirlenmek üzere şirketin durum raporlarının yönetim kuruluna sunulmasından sonra şirket hisselerinin devrinin gerçekleştirileceği, protokolün en geç 22.03.2017 tarihine kadar hazırlanacağı ve protokolde hisse devrine kadarki şirket değerlemesine ilişkin usullerin belirleneceği kararlaştırılmıştır.
 30.03.2017 tarihli protokolde ise; genel kurula müteakip davalıların önereceği şirketlerin piyasa değerini tespit edecek kişi veya firmanın görevlendirileceği, gerekli müzakerelerden sonra hisse devredecek ve devralacaklar arasında mutabakat sağlandığında pay defterlerinin yeniden düzenleneceği, protokol öncesinde şirket yönetim kurulunun şirket ve şahıslara ait olduğunu beyan ettiği varlık ve oluşumların doğru olduğunun kabul edildiği, izahı zor veya imkansız farklılıklar çıkması halinde pay devrinin yeniden müzakere edileceği, pay dağılımının %50 ... varisleri, %30 ... ve %20 ... şeklinde olacağı, değerleme sonucunda oluşan kıymet üzerinden yine mutabakat sağlandığında ayrılmak isteyen ortakların ayrılabileceği, ayrılmak isteyen olduğunda yukarıda yazılı oranlara sadık kalacak şekilde yeni hisse oluşumunun konuşulup tekrar karara bağlanacağı kararlaştırılmıştır.
 Toplantı tutanağı ile 30.03.2017 tarihli protokol hükümlerinin birlikte değerlendirilmesi sonucunda tarafların; şirketin değerlemesinin yapılması, değerleme sonucunda gerekli müzakereler sonrasında taraflar arasında mutabakat sağlanması halinde pay defterinin yeniden düzenlenmesi, şirket varlıkları hakkında izahı zor veya mümkün olmayan farklılık çıkması halinde pay devrinin yeniden müzakere edilmesi, ayrılmak isteyen ortak olması halinde de yine mutabakat sağlanarak belirtilen oranlara sadık kalınarak yeni hisse yapılanmasının konuşularak tekrar karara bağlanması hususlarında anlaştıkları açıktır. Protokolde davalıların hisse devri yapacağına dair kabul veya taahhüdü bulunmamakta olup, ancak şirket değerlemesi sonrasında mutabık kalınması halinde devir yapılacağı hüküm altına alınmakla, protokolün bedelsiz hisse devir sözleşmesi olarak kabulü mümkün değildir.
@@ -135,6 +145,8 @@ Dosyada alınan adli tıp raporunun davalıya 20/12/2019 tarihinde tebliğ edild
 
 ## Ankara BAM 22. HD 2022/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854344900)
+
 Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, promosyon ve kıyafet alımından kaynaklanan davaya konu toplam 2.507,50 TL tutarında 2 adet faturanın her iki şirketin defterlerinde kayıtlı olduğu, söz konusu faturalar bakımından davacının davalıdan alacaklı olduğu, taraflar arasında düzenlenen 29.09.2014 tarihli bayilik sözleşmesi ve aynı tarihli protokol hükümleri gereğince yukarıda açıklanan icra dosyası ve diğer delillere göre davalının mücbir sebep savunmasının haklı olmadığı, davalının asgari ürün alım taahhüdünü yerine getiremediği, sözleşme ve protokol hükümlerine aykırı davrandığı, bu sebeple davacının sözleşmeyi feshinin haklı nedene dayandığı, sözleşmenin 23 ve 24. maddelerinde açık hüküm nedeniyle davacının davalı taraftan 58.100 USD cezai şart alacağı talep hakkının bulunduğu belirtilerek davanın kabulüne karar verilmiştir.
 
 …
@@ -147,12 +159,16 @@ Davacı ve davalı kayıtlarında iş bu davada talep edilen 2 adet fatura alaca
 
 ## İstanbul BAM 14. HD 2022/1714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848542200)
+
 Mahkemece gerekçeli kararda sadece bilirkişi raporu tekrar edilmiş, davacı tarafından bilirkişi raporuna yöneltilen itirazlar gerekçeli kararda değerlendirilmemiş ve bu itirazlar ara kararla da karşılanmamıştır. Sadece bilirkişi raporunun özetlenerek gerekçeli karar oluşturulması HMK'nın 297. maddesine uygun değildir. Bu durumda, davacının, payları devir alan şirketin ...'a yapılan bildirim tarihinden kısa süre önce yetersiz sermaye ile kurulduğu ve SPK tarafından satış sürecinde, yönetim kurulu üyelerinin ...'a yaptığı duyurularda satış süreci ile ilgili eksik ve yanıltıcı bilgi verildiğine ilişkin tespitlerin yönetim kurulu üyeleri açısından kusur oluşturup oluşturmadığına ilişkin davacı vekilinin rapora yönelik itirazlarının karşılanması gerekir.
 Mahkemece, rapora yönelik itirazların değerlendirilmesi amacıyla sermaye piyasaları konusunda uzmanlıkları bulunan bir bilirkişi kurulu oluşturularak, idari para cezaları ile davacı iddialarının değerlendirilmesi gerekirken, yetersiz bilirkişi raporu esas alınarak ve davacı vekilinin rapora yönelik ciddi itirazlarının değerlendirilmeden karar verilmesi, rapora yönelik itirazların gerekçeli kararda da değerlendirilmemesi nedeniyle kararın kaldırılması gerekmiştir. Açıklanan bu gerekçeyle, HMK'nın 353/1.a.6 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, tarafların esasa ilişkin istinaf nedenleri incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına dair aşağıdaki karar verilmiştir.
 
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2022/1429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814982100)
 
 Aksi kararlaştırılmadıkça, prim veya peşinat ödenmediği takdirde poliçe teslim edilmiş olsa dahi sigortacının sorumluluğu başlamaz." şeklinde olduğu ve davacı tarafından sigortalısının prim ödeme borcunu yerine getirdiğine dair dekontun sunulmadığına yönelik istinaf sebebi ilk kez istinaf aşamasında ileri sürülmüş olduğundan 6100 sayılı HMK'nın 357/1. maddesi uyarınca bu istinaf sebebi hakkında değerlendirme yapılmamıştır.Mahkemece taraf delillerinin ibrazı sağlanarak, bilirkişi incelemesi yaptırılmış, 3 ayrı rapor alınarak istinafa konu karar verilmiştir. HMK'nın 282 maddesinde "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir." yasal düzenlemesi yer almaktadır.
 Davalı tarafça ileri sürülen ve yukarıda açıklanan sebep dışında kalan tüm istinaf sebepleri yargılama aşamasında sunulan cevap, itiraz ve beyan dilekçeleri ile de ileri sürülmüş, ilk derece mahkemesince alınan bilirkişi raporlarında bu iddialar ve itirazlar değerlendirilmiş, gerekçeli kararda davalının faiz başlangıç tarihinin taşımacıya yazılı istem tarihi olduğuna yönelik istinaf sebebi ile, davacının sigortalısına ödediği poliçedeki %10 ilave bedelin tazminat hesabında dikkate alınamayacağına dair istinaf sebebi dışında her bir savunma sebebi hakkında ne şekilde değerlendirme yapıldığı açıklanmıştır. Dava, sigortacının TTK'nın 1472. maddesine göre, kanuni halefiyet hakkına dayanarak açtığı rücuen tazminat talebine ilişkin olduğuna göre, 6102 sayılı TTK'nın 1472. maddesi uyarınca sigortalısının zararını karşılayarak haklarına halef olan davacı sigorta şirketinin, sigorta tazminatını sigortalısına ödediği tarihten itibaren temerrüt faizi isteyebileceğinin kabulü gerekmektedir.
@@ -162,6 +178,8 @@ Davalı tarafça ileri sürülen ve yukarıda açıklanan sebep dışında kalan
 HÜKÜM: Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KISMEN KABULÜ ile; İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 11/02/2020 tarih ve 2018/16 Esas - 2020/122 Karar sayılı kararının HMK'nın 353/1-b2 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 5. HD 2022/1425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824117000)
 
 Davalı vekili cevap dilekçesinde özetle; davalı, davacı tarafınca sunulan fason sözleşmesini kabul etmediğini, hukuken böyle bir sözleşme varsa bile zaman aşımına uğradığını, karşı tarafa sunulan sözleşmenin on yıl öncesinin tarihine haiz olmakla sözleşmenin sadece 1 yıllık süreli olduğu sözleşmenin 1.
 

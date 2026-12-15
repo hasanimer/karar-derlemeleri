@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963022000)
+
 Davacı vekili dava dilekçesinde; müvekkili adına kayıtlı taşınmazın kültür ve sanat merkezi olarak kullanılması amacıyla davalı ... lehine 49 yıl süreyle irtifak hakkı tesisinin Maliye Bakanlığının oluru ile uygun görülmesi üzerine 25.04.1996 tarihinde tapuya tescil edildiğini, daha sonra sözleşmenin Hazine Taşınmazlarının İdaresi Hakkında Yönetmeliğin geçici 2 nci maddesine istinaden güncellenerek yeni irtifak hakkı sözleşmesinin 15.05.2009 tarihinde tapuya tescil edildiğini, ancak Defterdarlık Uzmanları Denetim Koordinatörlüğünün hazırladığı 30.05.2014 tarihli ve 2014/10 numaralı inceleme raporuna göre irtifak hakkı kurulan taşınmaz üzerine davalı tarafından izin alınmadan sözleşmeye aykırı olarak yapılar yapıldığını, aykırılıkların giderilmesi yönünde davalıdan talepte bulunulmasına rağmen yapıların sökülmediğini, irtifak şerhinin terkini talebinin de davalı tarafça kabul edilmediğini, irtifak hakkı sözleşmesinin 4 ve 5 inci maddelerinin davalı tarafça ihlâl edilmesi sebebiyle sözleşmenin feshedildiğini ileri sürerek dava konusu taşınmazın tapu kaydındaki irtifak şerhinin terkini ile sözleşmenin feshinden kaynaklanan tazminatın temerrüt tarihinden itibaren yasal faiziyle
 birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -33,6 +35,8 @@ birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846590700)
 
 Davacı Hazine vekili dava dilekçesinde; ... ilçesi, ... Mevki, ...
 
@@ -50,6 +54,8 @@ Davacı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2010/318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16895100) ⚠ Bedesten künyesindeki karar tarihi (19.06.2010) metindeki hüküm tarihiyle (16.06.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı, kadastro tespiti sonucunda dava dışı üçüncü kişi adına tespit görüp kesinleşen ve tapuya kayıt edilen taşınmazı, tapu siciline güvenerek satın aldığını, daha sonra Orman Genel Müdürlüğü tarafından açılan tapu iptali ve tescil davası sonunda tapusunun iptal edildiğini belirterek uğradığı zararın ödetilmesini istemiştir.
 
 …
@@ -61,6 +67,8 @@ Mahkemece yapılan inceleme sonunda 26.06.2008 düzenleme 26.06.2008 havale tari
 İstikrarlı Yargıtay uygulamasında da kıyı kenar çizgisi içerisinde kaldığı ya da evveli orman olduğu gerekçesiyle açılan tapu iptali ve tescil davaları sonunda kaydın iptali ile Hazine adına tescile karar verilmesi nedeniyle mülkiyet haklarından mahrum kalanlar tarafından Devlet aleyhine açılan davaların, adli yargı yerinde görülüp çözümlenmesi gerektiği kabul edilmektedir.
 
 ## Yargıtay 8. HD 2026/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201191900)
 
 Davacı Hazine vekili dava dilekçesinde; dava konusu 1 73... parsel sayılı taşınmazın tamamının kıyı kenar çizgisinde ve 3. derece doğal sit alanı içerisinde kaldığı iddiasına dayanarak, davalı adına verilen zilyetlik şerhinin iptalini talep etmiştir.
 
@@ -81,6 +89,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1. 
 
 ## Yargıtay 8. HD 2025/1440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141368900)
+
 Samsun Bölge Adliye Mahkemesinin 01.03.2019 tarihli ve 2018/1915 Esas, 2019/420 Karar sayılı ilamında, İlk Derece Mahkemesince kıyı kenar çizgisine ilişkin harita ile ilan ve tebliğine ilişkin belgelerin getirtilmesi, taşınmazın yörede yapılan tesis kadastrosunda neden tescil harici bırakıldığının belirlenmesi, taşınmazın sınırında orman niteliği belirlenen 77 parsel bulunduğu ve yörede orman tahdidi yapıldığı anlaşılmasına rağmen taşınmazın öncesi itibarıyla orman sayılan yerlerden olup olmadığı hususunda orman bilirkişisinden rapor alınması, orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneği, hava fotoğrafları getirtilerek mahalli bilirkişiler, taraf tanıkları, önceki keşifte görev almamış bir orman, bir jeodezi ve fotogrametri mühendisi, bir fen bilirkişi, bir jeoloji bilirkişi ve üç ziraat mühendisinden oluşturulacak bilirkişi kurulu huzuruyla yapılacak keşifle imar, ihya ve zilyetlik hususunun ve komşu parsel dayanağı kayıt ve belgeler yerel bilirkişi ve tanıklar eliyle uygulanarak çekişmeli taşınmaz yönünü ne ve kimin
 yeri olarak okuduğunun belirlenmesi gerektiği gerekçesiyle davalı vekilinin istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına karar verilmiştir.
 
@@ -89,6 +99,8 @@ yeri olarak okuduğunun belirlenmesi gerektiği gerekçesiyle davalı vekilinin 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2024/9582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121507700)
 
 Davacı vekili dava dilekçesinde özetle; davacının Antalya ili, ..., Mahmutseydi köyü, 546 ada 3 parsel, 524 ada 38 parsel ve 539 ada 2 ve 5 parsellerde kayıtlı taşınmazların müstakilen sahibi olduğunu, davacı adına tescilin yapıldığı tarihte tapu kaydında herhangi bir orman şerhinin bulunmadığını, dava dışı Orman Genel Müdürlüğünün söz konusu taşınmazların devlet ormanı sınırları içinde kaldığı iddiasıyla davacıya karşı tapu iptal davası açtığını, bu dava neticesinde davacı adına olan tapu kayıtlarının iptal edildiğini ve bu alanların orman vasfıyla Hazineye intikal ettiğini, davacıya bu işlem neticesinde herhangi bir bedelin ödenmediğini, davacının mülkiyet hakkına tecavüz edildiğini ileri sürerek davacının uğradığı zarara karşılık olarak şimdilik 10.000,00 TL'nin taşınmazların iptaline ilişkin mahkeme kararının kesinleşme tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -108,6 +120,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 1. HD 2024/6061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092708800)
+
 Davacı ... vekili dava dilekçesinde; dilekçe ekindeki aplikasyon krokisinde 1 numara ile gösterilen taşınmaz bölümünün kadastro çalışmaları sırasında tescil harici bırakıldığını, oysa bu yerin 1989 yılından beri müvekkilinin zilyetliğinde olduğunu, üzerinde 3 katlı bir evi bulunduğunu, evin elektrik ve su abonelikleri olup emlak vergilerinin de düzenli olarak ödendiğini ileri sürerek taşınmazın müvekkili adına tesciline ve taşınmaz üzerinde bulunan muhdesatın müvekkiline ait olduğunun tespitine karar verilmesini istemiştir.
 
 …
@@ -124,6 +138,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesi karar
 
 ## Yargıtay 1. HD 2024/6041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106551400)
+
 Davalı Hazine vekili davanın reddini istemiştir.
 
 …
@@ -136,6 +152,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile; dava konusu .... 
 Davacı ..., davacılar ....in ve müşterekleri vekili, davacı ... vekili, davacı ... ve davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün 6100 sayılı Kanun'un geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 7. HD 2024/2471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052043400)
 
 Davacılar vekili; ortaklığın giderilmesine konu 1 parsel sayılı taşınmazda bulunan üç katlı betonarme binanın müvekkili ... tarafından, iki katlı betonarme binanın ise müvekkili ... tarafından inşa edildiğini ileri sürerek muhdesatın mülkiyetinin müvekkillerine ait olduğunun tespiti ve tapuya gerekli şerhlerin düşülmesine karar verilmesini istemiştir …
 
@@ -153,6 +171,8 @@ Davacılar vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve 
 
 ## Yargıtay 1. HD 2023/5806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984641900)
+
 Davacı dava dilekçesinde, ... köyünde yapılan kadastro çalışmaları sonucu 182 ada 109 parsel sayılı taşınmazın bağ vasfı ile Hazine adına tespit ve tescil edildiğini oysa taşınmazın atalarından intikal ettiğini ileri sürerek irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu kaydının …
 
 …
@@ -168,6 +188,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, d
 Davalı Hazine vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının HMK’nın 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 1. HD 2023/4720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969558300)
 
 Davacı vekili dava dilekçesinde; Burdur İli, Yeşilova İlçesi, Doğanbaba Köyü çalışma alanında bulunan 187 ada 26 parsel ve 182 ada 83 parsel sayılı taşınmazların davacının ataları tarafından kullanıldığını, mirasçılar arasında yapılan rızai taksimle davacıya düştüğünü ve taşınmazın 20 yılı aşkın süredir davacı tarafından kullanıldığını, ancak kadastro tespiti sırasında davalı Hazine adına tespit ve tescil edildiğini belirterek tapu kayıtlarının iptali ile davacı adına tescilini talep etmiştir.
 
@@ -185,6 +207,8 @@ Davalı Hazine vekilinin temyiz itirazının reddi ile Bölge Adliye Mahkemesi k
 
 ## Yargıtay 1. HD 2023/4211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954785700)
+
 Davacı; Burdur ili, Yeşilova ilçesi, Doğanbaba köyü, Balıklarağzı-Ova mevkii, 185 ada 59 parsel sayılı taşınmazın irsen intikal ve taksim yoluyla kendisine intikal ettiğini kadastro tutanaklarının beyanlar hanesinde lehine kullanıcı şerhi verilmesine rağmen kadastro çalışmaları sırasında taşınmazın hatalı olarak Hazine adına tespit edildiğini, çekişmeli taşınmazı 20 yılı aşkın süredir nizasız, fasılasız malik sıfatıyla kullandığını ileri sürerek tapu iptali ve taşınmazın adına tescilini talep etmiştir.
 
 …
@@ -201,6 +225,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunu'nun 370 i
 
 ## Yargıtay 5. HD 2023/3710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896858600)
+
 Davalı Hazine vekili cevap dilekçesinde özetle; kıyıların Devletin hüküm ve tasarrufu altında olduğunu, idareye uzlaşmaya ilişkin başvuruda bulunulmadığını, davanın usulden reddi gerektiğini, davacı tarafın tazminat talep edebilmesi için tapu kaydının iptal edilmesi gerektiğini, dava konusu taşınmazın tapu kaydının iptal edilmediğini, tapu kaydının hâlen davacı adına kayıtlı olduğunu, hâl böyle iken davacının mal varlığında herhangi bir azalma olmadığını ve bu nedenle zarar meydana gelmediğinden davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -212,6 +238,8 @@ Davacı vekili temyiz dilekçesinde özetle; taşınmazda kıyı kenar şerhi ol
 Tapu sicilinin tutulmasından doğan Devletin sorumluluğu bir kusursuz sorumluluk hali olduğundan, sorumluluğun ortadan kalkması için illiyet bağının kesildiğinin kanıtlanması gerekir. Burada zararın doğduğu anın tespiti illiyet bağının kesilip kesilmemesi yönünden önem arz etmektedir. Zira davacının tapu kaydındaki “kıyı kenar çizgisi” şerhini görerek ve bilerek taşınmazı satın almış olmasının zararın oluşumuna katkısının bulunup bulunmaması, devletin sorumluluğunun tespiti açısından önemlidir. Bir taşınmazın orman tahdidi ya da kıyı kenar çizgisi içinde kalmış olması ve bu hususların kesinleşmesi ile birlikte talep hakkının doğduğu kabul edilmektedir. Bu sınırlar içinde kalan tapunun iptal edilmiş olması şartı aranmamaktadır. Yani zarar Devletin tapu verdiği bir taşınmazın kıyı kenar çizgisi sınırlarına alınmasıyla doğmuş olmaktadır. Zarar doğduktan sonra bu tür bir taşınmazı satın alan davacının zararın doğumunda bir katkısının olduğundan söz edilemez. Zira davacı taşınmazı satın almadan evvel zarar oluşmuştur. Ancak tapu iptal edilmeği için bu tür tapu devrinin önünde bir engel de bulunmamaktadır.
 
 ## Yargıtay 8. HD 2023/3424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981333500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -229,6 +257,8 @@ taşınmazlardan eylemli orman niteliğinde olan taşınmaz veya taşınmaz kıs
 Asli müdahil Orman İdaresi vekilinin temyiz itirazlarının kabulü ile temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 ... Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/3419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930331400)
 
 Davalı ...; dava konusu taşınmazların muris dedeleri ...'dan intikal ettiğini, taşınmazlar üzerindeki dikililerin muris dedeleri ... tarafından dikildiğini, ancak dedelerinin vefatından sonra taşınmazların davacılar tarafından benimsendiğini, tarafınca ortaklığın giderilmesi davası açtığını, davayı yavaşlatmak için hiçbir haklı gerekçe olmadan davacıların iş bu davayı açtığını belirterek davanın reddini istemiştir.
 

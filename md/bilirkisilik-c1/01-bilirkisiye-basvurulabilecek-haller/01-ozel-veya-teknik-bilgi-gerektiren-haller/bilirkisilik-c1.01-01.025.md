@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2011/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810342900)
+
 Mahkemece, 20.03.2008 tarihli bilirkişi raporunda şirketin rayiç değerlere göre 1.219.768.74.-TL öz varlığa sahip olduğu, kaydi değerler üzerinden hazırlanmış 31.03.2006 tarihli bilançoda şirketin borca batık olduğunun tespit edildiği, geçen zaman içerisinde şirketin mali durumunda iyileşme olduğundan söz edilemeyeceği gerekçesiyle iflasın ertelenmesi talebinin reddine, şirketin iflasına karar verilmiş, hüküm iflasın ertelenmesini talep eden vekili ve müdahil ... Katılım Bankası A.Ş. vekili tarafından temyiz edilmiştir.
 
 …
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz eden müdahil ... Katılım Bank
 
 ## Yargıtay 3. HD 2010/17578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967531900)
+
 Mahkemece, bozmaya uyularak yeniden yapılan yargılama sonucunda, alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince süresinde temyiz edilmiştir.
 
 …
@@ -47,6 +51,8 @@ HUMK'nun 275 ve müteakip maddeleri gereğince, çözümü özel ve teknik bilgi
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 21. HD 2010/13251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831609100)
 
 Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -66,6 +72,8 @@ SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/11311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794311200)
+
 Davacı vekili, davalının işleteni ve sürücüsü olduğu aracın müvekkili şirkete kasko sigortalı araca çarparak hasar verdiğini, araçta meydana gelen hasar bedelinin sigortalıya ödendiğini belirterek, 6.874 TL tazminatın ödeme tarihinden işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı duruşmalara katılmamış, savunma yapmamıştır.
@@ -80,6 +88,8 @@ SONUÇ; Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin di
 
 ## Yargıtay 9. CD 2010/11099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168401400)
+
 Sanığın kusurlu olup olmadığı hususu, hakim tarafından belirlenmesi gereken hukuki bir konu olmakla birlikte, kusurun dayanağını oluşturan sebeplerin uzmanlığı, özel veya teknik bilgiyi gerektirdiği durumlarda bilirkişi görüşünün alınması gerektiği, somut olayda; kontrolsüz kavşağa geliş hızıyla yaklaşan motorlu araç sürücüsü sanık ile dönel kavşakta bulunan bisiklet sürücüsünün tanık ifadelerine göre ters istikamete dönerek sanığın kullandığı otomobilin sol önünden çarpıştıkları şeklinde gelişen somut olayın diğer özellikleri de gözetildiğinde, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözülmesi olanaklı bir konu olmadığı gözetilerek, dosyanın tekrar Adli Tıp Kurumu veya üniversiteden teknik bilirkişi kuruluna tevdi edilip tartışma konusu husus da açıklığa kavuşturulacak şekilde yeniden bilirkişi raporu aldırıldıktan sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
 
 …
@@ -87,6 +97,8 @@ Sanığın kusurlu olup olmadığı hususu, hakim tarafından belirlenmesi gerek
 Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2010/7652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968330800)
 
 Davacı, hissedar olduğu taşınmazın bir kısmına davalı tarafından 1992 yılında el atılarak ve asfalt dökülerek kamulaştırmasız el atıldığını, herhangi bir bedel ödenmediğini ileri sürerek 01.01.2000-26.09.2006 dönemi için 6.300 TL ecrimisilin tahsilini istemiş, 24.09.2008 ıslah dilekçesi ile talebinin 39.558,51 TL'ye çıkarmıştır.
 
@@ -106,6 +118,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2010/7178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814020300)
+
 Hukuk Usulü Muhakemeleri Kanunu’nun 275 inci maddesine göre ancak çözümü özel ve teknik bilgiyi gerektiren hallerde bilirkişinin mütalaasına başvurulabilir. Şikâyet haciz tarihleri ile ilgili olup, bu husus hakimin genel ve hukuki bilgi ile çözebileceği ihtilaflardandır. Herhangi bir hesaplamanın gerekmediği ve doğrudan İcra hukuku bilgisi ile çözülebilecek uyuşmazlık bakımından, konu ile ilgisi olmayan mali müşavir bilirkişiden rapor alınması yasaya açıkça aykırıdır.
 
 …
@@ -113,6 +127,8 @@ Hukuk Usulü Muhakemeleri Kanunu’nun 275 inci maddesine göre ancak çözümü
 SONUÇ: Yukarıda açıklanan nedenle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2010/6261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768530100)
 
 Dava; tapu kaydının iptali ve tescil, birleştirilen dosya ve vakıflar idaresi tarafından açılan davaya müdahil olarak katılan ... davası ise tapu iptali (ve yayla olarak özel siciline işlenmesi) isteğine ilişkindir.
 
@@ -127,6 +143,8 @@ Kabule göre de; HUMK'nun 275. ve devamı maddeleri gereğince çözümü özel 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/4911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018934100)
 
 Davacı vekili, müvekkili tarafından Evim Sigorta Poliçesi ile sigortalı konutun, davalıların gerekli özeni göstermeden yaptıkları tadilat nedeniyle zarar gördüğünü ileri sürerek, sigortalılarına ödedikleri 69.223 YTL’nın ödeme tarihinden itibaren faizi ile davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -143,6 +161,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle taraf vekillerinin sair
 
 ## Yargıtay 19. HD 2010/4357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812236900)
+
 Davacı vekili müvekkili ile davalı arasında 8.9.2006 tarihinde 82.990,-EUR bedelli koruma rölesi siparişi teklifinin imzalandığını ve bununla müvekkili şirketin genel şartlarının davalı tarafından kabul edildiğini, davalının genel şartların dışına çıkarak ödemeyi 30 gün vadeli yapacağını bildirmesi üzerine fiyata 1.540,-EUR ilave edildiğini, verilen çekin vadesinde ödenmediğini, ilave vadeler istendiğini ve bu nedenle davalıya vade farkı faturası düzenlendiğini, davalının bu faturayı iade ettiğini ileri sürerek mal ve vade farkı faturalarına dayalı olarak girişilen takibe vaki itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili sözleşmeye göre 8 ila 10 hafta olan teslim süresinin davacı yanca geçirildiğini, bu nedenle vade farkı istenemeyeceğini, malzeme bedelinden bakiye 21.010,-EUR kaldığının davacının da kabulünde olduğunu ileri sürerek davanın reddi gerektiğini savunmuş; malların geç teslimi nedeniyle müvekkilinin bu mallara ilişkin olarak Ürdün’deki bir şirketle yaptığı sözleşmeyi süresinde ifa edemediğini, ilave nakliye ve montaj masrafına katlanmak zorunda kaldığını ileri sürerek şimdilik 6.000,-TL alacağın 23.11.2006 tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmesini karşı dava olarak talep etmiştir.
@@ -154,6 +174,8 @@ Mahkemece yapılan yargılamaya, toplanan delillere ve alınan bilirkişi raporu
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/4337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537952700)
 
 Davacı vekili, davalı şirkete kasko sigortalı müvekkiline ait aracın trafik kazasında ağır şekilde hasarlandığını, davalı şirketin ihbara rağmen hasar bedelinin ödemediğini belirterek şimdilik 400,00 TL'nin olay tarihden ya da dava tarihinden işleyecek ticari faizle davalıdan tahsilini talep etmiştir.
 
@@ -171,11 +193,15 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... şirketi vekil
 
 ## Yargıtay 7. HD 2010/4192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795125200)
+
 Dava, derneğin kendiliğinden sona erdiğinin tespiti istemine ilişkindir.
 
 İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere HUMK.nun 275. maddesi gereğince çözümü özel veya teknik bilgiyi gerektiren hallerde bilirkişi görüşüne başvurulması gerektiği halde eldeki davanın çözümü bu şekilde özel ve tenkik bilgi gerektirmemesine rağmen mahkemece bilirkişi raporu alınması yoluna gidilmiş olması usule aykırı ise de, bu durumun sonuca etkili bulunmamasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...
 
 ## Yargıtay 11. HD 2010/3689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016729400)
 
 Davacı vekili, müvekkilinin Moritanya ’da mukim müşterisine sattığı maya emtiasının davalı aracılığıyla taşındığını, müvekkili tarafından talep edilmesi üzerine tarafların konşimentoda “Dakar in transit to Moritanya” ibaresinin yer alması konusunda anlaştıklarını, davalının bu malları taşıttığı MSC. firmasının konşimentoda anılan ibareye yer vermemesi nedeniyle ithalatçı tarafından uzun bir süre transit ihracatının gerçekleştirilmediğini ve fazladan ödediği (2.634,69) ABD Doları’nın müvekkiline ödenmesi gereken mal bedelinden düşülerek ödeme yapıldığını ileri sürerek, (3.467,25) YTL’nın temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -190,6 +216,8 @@ Ayrıca mahkemece bu amaçla davacının defter ve kayıtları incelenmişse de 
 SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) no’lu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/1870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009003300)
 
 Davacı vekili, müvekkiline ait işyerinin davalıya "İşyerim Paket Sigorta Poliçesi" ile sigortalı olduğu dönemde meydana gelen hırsızlık olayı sonucunda oluşan zararın ödenmediğini ileri sürerek, şimdilik 20.000,00 TL'nın temerrüt faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiş, ıslahla istemini 26.670,93 TL'na çıkartmıştır.
 
@@ -208,6 +236,8 @@ Dava, işyeri paket sigorta poliçesine dayalı alacak istemine ilişkindir.
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenle, davalı vekilinin tüm temyiz itirazlarının REDDİNE, 2 nolu bentte açıklanan nedenle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/1857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792452600)
 
 Davacı vekili, müvekkiline ait aracın (ambülans) sürücü/davalı (kurum görevlisi) ...'nin sevk ve idaresinde iken, diğer davalıların işleteni, sürücüsü ve trafik sigortacısı oldukları araçla meydana gelen trafik kazasında hasarlandığını ve hasarın tespit ettirildiğini ileri sürerek, 4.134,50.TL.nın kaza tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -231,6 +261,8 @@ SONUÇ; Yukarıdaki bentlerde açıklanan nedenlerle, davalılar ... ile davalı
 
 ## Yargıtay 17. HD 2010/1270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495742300)
+
 Davacı vekili, davalıların işleteni ve sürücüsü olduğu aracın müvekkili şirkete kasko sigortalı araçta hasara neden olduğunu ve hasar bedelinin sigortalılarına ödendiğini ileri sürerek,bakiye 3.584,00 TL.'nın ödeme tarihinden itibaren reeskont faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili, davanın reddini savunmuş, diğer davalı cevap vermemiştir.
@@ -246,6 +278,8 @@ HUMK.'nun 275.maddesi hükmünce, çözümü özel ve teknik bilgiyi gerektiren 
 SONUÇ;Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008497000)
 
 Davacı vekili, asıl ve birleşen davada müvekkili şirkete sigortalı işyerinin, davalıların maliki ve kiracısı bulunduğu daireden sızan pis sular nedeniyle uğradığı (2.316) YTL hasar bedelinin sigorta ettirene ödendiğini ileri sürerek, anılan meblağın temerrüt faiziyle birlikte davalılardan müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -263,6 +297,8 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle davalı ... vekilini
 
 ## Yargıtay 19. HD 2010/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811088300)
+
 Davacı vekili, müvekkili şirketin davalı şirket adına yapmış olduğu gümrükleme işlemlerine ait hizmeti nedeniyle alacaklı olduğunu ileri sürerek, başlatılan takibe davalının yaptığı itirazın iptalini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin Dahilde İşleme Rejimine göre, yurtdışından geçici ithal ile getirdikleri malzemeleri işleyerek tekrar ihraç ettiklerini, geçici ithal işlemi sırasında tahakkuk eden gümrük vergisini teminat olarak Gümrük İdaresine yatırdıklarını, malzemeyi işleyip ihraç ettiklerinde Gümrük İdaresince yatırılan teminatların davacıya verilen yetkiye dayanarak geri alınması gerektiği halde, teminatların çözülmediğini belirterek, davanın reddi gerektiğini savunmuştur.
@@ -274,6 +310,8 @@ HUMK’nun 275.maddesi uyarınca “ Mahkeme, çözümü özel veya teknik bilgi
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2009/12521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850581400)
 
 Davalı, rödovans ödemesinin çek ve nakitle yapıldığını, trafo ve pano’nun kendileri tarafından götürüldüğünü, orman idaresi tarafından talep edilmediğinden 2006 yılı ödemesinin yapılmadığını, davanın reddini savunmuştur.
 
@@ -288,6 +326,8 @@ Bir davada davanın çözümünün özel ve teknik bilgiyi gerektirmesi halinde 
 SONUÇ: Tarafların temyiz itirazlarının kabulü ile kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2009/8204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866481600)
 
 Davacı, fazla hakları saklı kalmak kaydıyla şimdilik 1.000.00 TL. tedavi giderinin 03.01.2005 tarihinden itibaren faiziyle birlikte tahsiline karar verilmesini istemiştir.
 
@@ -308,6 +348,8 @@ Hukukçu bilirkişinin verdiği rapor dikkate alınarak yazılı şekilde karar 
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/7029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870363500)
 
 Davacı vekili dava dilekçesinde, müvekkili şirkete kasko sigortalı araca, davalıların maliki ve sürücüsü oldukları aracın tam kusurlu çarparak hasar verdiğini ileri sürerek, 11.150TL tazminatın ödeme tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir.
 

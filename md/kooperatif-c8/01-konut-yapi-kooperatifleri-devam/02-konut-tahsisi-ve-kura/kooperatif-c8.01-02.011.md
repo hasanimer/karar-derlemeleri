@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2011/7499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58495800) ⚠ Bedesten künyesindeki karar tarihi (26.04.2011) metindeki hüküm tarihiyle (21.04.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Takip borçlusunun borcundan dolayı tapuda henüz yapı kooperatifi üzerine kayıtlı bulunan taşınmazların haczine yönelik icra müdürlüğü işlemi, bir hakkın yerine getirilmemesi ile ilgili olup İİK.nun 16/2.maddesi gereği şikayet süreye tabi değildir. Somut olayda 3.şahıs SS ........ Konut Yapı Kooperatifi vekili, Mersin 2.İcra Müdürlüğü'nün 16.1.2002 tarih ve 2002/233 talimat sayılı yazısı üzerine, Mersin 4.Bölge Tapu Sicil Müdürlüğünce, SS ....... Konut Yapı Kooperatifi'nden borçlu ...... adına tahsis edilecek Mezitli Köyü parselde kurulu kat irtifakına göre C Blok (....) nolu mesken vasıflı ve halen tapuda müvekkili kooperatif adına kayıtlı bağımsız bölüm üzerine konulan haczin kaldırılmasını istemiştir. Dosyaya sunulu tapu kaydından bahsi geçen taşınmaza borçlu ..... ın borcu nedeni ile 16.1.2002 tarihinde haciz konulduğu, bu haczin 26.4.2006 ve 14.1.2008 tarihlerinde yenilendiği, haciz tarihlerinde taşınmazın şikayetçi SS. ..... Konut Yapı Kooperatifi adına kayıtlı olduğu görülmektedir.
 Bu durumda taşınmaz maliki olan şikayetçi kooperatifin şikayetinin kabulü ile taşınmaz üzerindeki haczin kaldırılmasına karar verilmesi gerekirken, taşınmazın intikalinin sadece tapuda yapılacak işlemle mümkün olabileceği gözardı edilerek, kura zaptına itibar edilip, haciz uygulamasının usul ve yasaya uygun olduğu gerekçesi ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2011/3005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692849000)
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve 11. Hukuk Dairesi'nin uyulan bozma ilamı doğrultusunda, asıl davanın kabulüne birleşen davanın reddine, karar verilmiştir.
 
@@ -40,6 +44,8 @@ Yapı kooperatifi ortaklığında asıl amaç, ödenen aidatlar karşılığınd
 Daire çoğunluğunca; birleşen dosya davacısı ...'e üyelik nedeniyle yapılan tahsisin 10.12.1997 tarihinde, asıl davada davacılarının murisi ...'a yapılan tahsisin ise 21.08.1998 tarihinde yapıldığından, 1997 tarihli tahsise öncelik tanınarak asıl davanın reddine …
 
 ## Yargıtay 11. HD 2011/2861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017974600)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı iken ortaklıktan ihraç edildiğini, ihraç işleminin mahkemece iptaline karar verildiğini, bu durumda müvekkilinin halen davalı kooperatifin ortağı olduğunu, ancak davalı tarafından kendisine bir yer tahsisi yapılmadığı gibi ödemede de bulunulmadığını, bu nedenle müvekkilinin zarara uğradığını ileri sürerek, 35.000,00 TL tazminatın yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -59,6 +65,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2011/2695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685121700)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, kur'a çekimine çağrılmadığını, kendisine konut da verilmediğini ileri sürerek, davacıya daire tahsisine, olmazsa fazlaya ilişkin hakları saklı kalmak kaydıyla 40.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın zamanaşımına uğradığını, davacının ne şekilde kooperatif üyesi olduğunun belli olmadığını, kooperatifin kuruluşundan beri davacının genel kurullarda ismi ve imzasının bulunmadığını savunarak, davanın reddini istemiştir.
@@ -77,6 +85,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2011/1628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764135800)
+
 Dava, Borçlar Yasası'nın 355 ve devamı maddelerinde tanımlanan eser sözleşmesinden kaynaklanan maddi giderim istemine ilişkindir.
 
 …
@@ -88,6 +98,8 @@ Yukarıdan beri yapılan açıklamalar ışığında konu ele alınıp somut ola
 SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden davalı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/1316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560260200)
 
 Davacı vekili asıl ve birleşen davada, müvekkilinin ... Yapı Kooperatifinin ortağı olup, tüm borçlarını ödediğini, kooperatif ile yapılan 01.05.1998 tarihli protokol gereğince kooperatif bünyesinde yer alan H Blok 3 nolu dairenin müvekkiline tahsis edildiğini, davacının yurt dışına gidip ardından Erzincan’a yerleştiğinden daireye yerleşmediğini, bunu fırsat bilen davalı ...'ın müvekkiline ait daireyi işgal edip, dört yıldan beri fiilen kullandığını ileri sürerek, davalının müvekkiline ait daireye müdahalesinin men’ine, fuzuli işgal nedeni ile dört yıllık toplam 7.800, TL ecri misil tazminatının faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekili ile davalı ... vekilini
 
 ## Yargıtay 11. HD 2011/1232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014291800)
+
 Davacı vekili, müvekkiline yönetim kurulunun 10.03.2000 tarihli kararıyla A bl.7 nolu dairenin tahsis edildiğini, bu yerin davalı arsa maliki Kevser tarafından davalı ...’ye tapuda 03.11.2003 tarihinde devredildiğini, davalı ...’nin daha önceden edimlerini yerine getirmemesinden dolayı kooperatif ortaklığından ihraç edildiğini ileri sürerek, A bl 7 nolu bağımsız bölümün tapu kaydının iptaliyle davacı adına tesciline, bu mümkün olmazsa 13.590 YTL ödemenin munzam zararıyla birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
 Davalı ... vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, davacının dava konusu yer hakkında kanundan veya sözleşmeden doğan hakkının bulunmadığını, kooperatif ile arasındaki hukuki ilişkiden dolayı ancak bu davalıya karşı talepte bulunabileceğini savunarak, davanın reddini istemiştir.
@@ -131,6 +145,8 @@ Bu itibarla mahkemece, davalı kooperatife ait defter ve belgeler, anılan sözl
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564743400)
 
 Davacı vekili; müvekkilinin 27.02.2002 tarihli sözleşme ile davalı kooperatife üye olduğunu, üyelik ödemelerini inşaatın demir işlerini yaparak yerine getirdiğini, yaptığı toplam ödemenin 10.927,00TL olduğunu, kendisine tahsis edilmesi gereken B Blok 9 No' lu dairenin ... isimli kişiye tahsis edildiğini öğrendiğini ileri sürerek, kendisine yeni bir daire tahsisini, mümkün olmadığı takdirde dairenin satıldığı miktarın güncel değeri olan 20.000,00TL'nin 01.06.2007 tarihinden itibaren işleyecek yasal faiziyle ödenmesini, iddia ve talep etmiştir.
 
@@ -154,6 +170,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı temsilcisinin temyiz itirazlar
 
 ## Yargıtay 3. HD 2010/20751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971749200)
+
 Davalı, yapı kooperatifi mevcut olmakla site yönetimine geçilemeyeceği, eksiklikler nedeniyle ve kat mülkiyeti kurulmadığından alınan kararın uygun olmadığını savunularak davanın reddini dilemiştir.
 
 Mahkemece, KMK 17. maddesi uyarınca kat mülkiyeti kurularak yapının 2/3 kısmı kullanılmaya başlanmadığından KMK uygulanamayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir, …
@@ -166,6 +184,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 11. HD 2010/12123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043855900)
+
 Dava, konut tahsis edilmeyen kooperatif ortağının terditli olarak bağımsız bölüm tahsisi veya bedelinin tazmini istemlerine ilişkindir.
 
 Taraflar arasında çekişmesiz olduğu üzere davacıya tahsis edilen bodrum kattaki yerin mimari projede konuta ilişkin bağımsız bölüm olarak belirlenmediği sabit olup, davacının bu yer için tapu tescil talebinde bulunması yerinde değil ise de, davacının kademeli talebinin ikinci kısmını oluşturan alacak talebi de bulunduğu halde bu isteme ilişkin değerlendirme yapılmaksızın asıl davanın tümden reddi şeklinde hüküm kurulması doğru olmamıştır.
@@ -175,6 +195,8 @@ Bu durumda, mahkemece davacının alacak talebi değerlendirilerek, kooperatif o
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı-karşı davalı vekilinin temyiz itirazlarının kabulü ile kararın davacı-karşı davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/11000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034772300)
 
 Davacı vekili, müvekkilinin davalının ortağı olduğunu, 1996 yılından 2003 yılına kadar düzenli şekilde aidat ödediğini, kendisine yönetim kurulu kararı ile tahsis edilen konutun teslim edilmediğini, bu konutun bulunduğu bloğun yapımından imar mevzuatı nedeniyle vazgeçildiğini, eşdeğer konut da verilmediğini ileri sürerek tahsis edilen konutun, olmadığı takdirde eşdeğer konut tahsisine karar verilmesini istemiş, ıslah isteminde bulunarak 32.152.00 YTL tazminatın tahsiline hükmedilmesini talep ve dava etmiştir.
 
@@ -195,6 +217,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 11. HD 2010/7602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024409000)
+
 Davacı vekili, davalının müvekkili kooperatifin ortağı olduğunu, aidat borcunun tahsili için başlatılan takibe davalının haksız ve kötüniyetli olarak itiraz ettiğini ileri sürerek, davalının itirazın iptali ile % 40 oranında icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin ortaklıktan istifa ettiğini, bu nedenle aidat borcunun bulunmadığını savunarak, davanın reddini istemiştir.
@@ -208,6 +232,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2010/5550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020790000)
 
 Davacı vekili, müvekkilinin davalı kooperatifin yaptırdığı binanın 17 nolu dairesine ilişkin ortaklığı davalı...’den devraldığını, ancak davalı kooperatif tarafından bu dairenin davalı ... ...’e satılarak tapuda adına kayıt ve tescil edildiğini, oysa bu dairenin müvekkiline tahsis edildiğini ileri sürerek, dairenin davalı adına olan tapu kaydının ipt... ile müvekkili adına tescilini, olmadığı takdirde 70.000 YTL’nın temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -224,6 +250,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2010/5388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018849000)
 
 Davacı vekili, asıl davada, taraflar arasındaki 24.09.1999 tarihli sözleşme ile davacı kooperatifin 84 ortağı için toplam 96.000.000.000 TL bedelli 8148 m2 arsa tahsisi alındığını, her ortak için avans olarak KDV dahil 1.105.000.000 TL ödeneceğinin ve bakiye borcun da 11 ayda eşit taksitler ile ödenmesinin kararlaştırıldığını, taksitli ödemelere memur maaş artışlarının yansıtılacağının ve geciken ödemeler için 6183 Sayılı Yasa'nın 51. maddesinde öngörülen gecikme zammının uygulanacağının kararlaştırıldığını, arsaların 09.12.1998 ve 25.01.1999 tarihli protokoller ile TOKİ tarafından davalıya tahsis edildiğini, gerek bu protokoller ve gerekse davacı ile davalı arasındaki 24.09.1999 tarihli arsa tahsis protokolü gereğince arsaların TOKİ'den devralındığı şartlarda davacıya tahsis edilmesi gerekir iken daha kısa vadeli ve m2 bazında daha yüksek bedelle tahsis yapıldığını, KDV alınmasına ilişkin sözleşme maddesinin de mahkemece iptal edilmesi üzerine davalının TOKİ'den KDV iadesi aldığını ancak müvekkiline iade etmediğini, ayrıca geciken ödemelerden ötürü fahiş oranda faiz uygulanmak suretiyle haksız kazanç elde edildiğini ileri sürerek, ıslah ile birlikte 14.661.953.371 TL KDV iadesi,
 32.225.157.897 TL fazla alınan faizden kaynaklanan alacak, 2.000.000.000 TL arsa satış bedeli farkı ve 2.000.000.000 TL taksitlendirmeden kaynaklanan farkın faizi ile birlikte davalıdan tahsilini talep etmiş; birleşen Ankara Asliye 2.
@@ -246,6 +274,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 15. HD 2010/4261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774824800)
+
 Uyuşmazlığa sözleşme kapsamında ve öncelikle asıl dava konusu men'i müdahale ve ecrimisil istekleri yönünden bakıldığında; gerçekten de taraflar arasındaki akdi ilişki ifa ile sonuçlanmamış, altı adet dairenin tapuları arsa sahiplerine verilmemiştir. Arsa sahiplerinin sözleşme öncesinden beri ... parsel üzerinde bulunup daha sonra bu parselin ifrazı sonucu ... parsel üzerinde kalan yerleri için sözleşmede özel bir düzenleme öngörülmüş ve üçüncü paragrafta bu yerin inşaat nedeniyle yıkılması gerekirse inşaatın bitimine kadar mal sahiplerine yüklenici kooperatif tarafından bir daire kiralanacağı ifade olunmuştur. Belirtilen paragrafın yazılışından anlaşılacağı üzere bu yer, inşaat nedeniyle yıkılırsa arsa sahiplerine kiralık bir daire tahsis edilecek, yıkılması gerekmezse inşaatın bitimine kadar oturmaya devam edeceklerdir. Oysa somut olayda inşaatın bitirilmesi ve tapularının arsa sahiplerine verilmesi koşulları henüz yerine getirilmiş değildir. Bu durumda mahkemece, asıl davanın …
 
 …
@@ -253,6 +283,8 @@ Uyuşmazlığa sözleşme kapsamında ve öncelikle asıl dava konusu men'i müd
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı-birleşen dava davacıları arsa sahiplerinin diğer temyiz itirazlarının reddine, 2. ve 3. bentler uyarınca hükmün davalı-birleşen dava davacıları arsa sahipleri yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2010/4057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643813200)
 
 Dava, taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
 

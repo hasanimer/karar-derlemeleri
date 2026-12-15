@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734268000)
+
 Davacı vekili dava dilekçesinde; tarafların 12.10.1983 tarihinde evlendiklerini, Antalya 2.
 
 …
@@ -41,6 +43,8 @@ Bu oranın, tasfiyeye konu taşınmazın dava tarihi itibari ile belirlenecek ol
 Davacı vekilinin temyiz itirazının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520395500)
 
 Davalı arsa sahibi savunmada bulunmamıştır.
 
@@ -66,6 +70,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2019/499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520363200)
+
 Davacı, 24.06.1985 tarihli tapu tahsis belgesi ile kendisine tapuda Hazine adına kayıtlı 221 pafta, 1212 ada, 5 parsel sayılı taşınmazdan 390 m2 yer tahsis edildiğini, daha sonra gecekondusunun bulunduğu alanda imar ıslah planı yapıldığını ancak tahsis bedelini ödemesine rağmen taşınmazın adına tescilinin yapılmadığını belirterek davalı Hazine adına olan tapu kaydının iptali adına tesciline, uygun görülmediği takdirde “davalı hesabına yatırılan bedelin günümüz rayiç bedeline uyarlanarak tespitine, tespit edilen miktarın ödeme tarihinden itibaren yasal faizi ile birlikte tahsiline” karar verilmesini istemiştir.
 
 Davalı Hazine vekili, taşınmazın 13.02.2008 tarihli revizyon uygulama imar planında İSKİ Dere Koruma Kuşağı ve Yeşil Alanında kaldığını, tescilinin mümkün bulunmadığını, davalı idareye husumet yöneltilemeyeceğini, davacıya tahsis edilen taşınmaza karşılık başka bir yer verilmesi gerektiğini, davanın reddini savunmuştur.
@@ -89,6 +95,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay 7. HD 2025/4675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185643600)
+
 Davacılar vekili dava dilekçesinde; bir kısım davalıların murisi ... ... ile müvekkillerin murisi ... arasında 22.12.1975 tarihinde imzalanan satış senedi ile satış tarihinde tapuda kaydı bulunmayan ve daha sonra 20 58... parsel numarası ile tescil olunan taşınmazların müvekkilleri adına devredilmediğini, bu taşınmazların 36 yıldır nizasız ve fasılasız şekilde müvekkillerinin zilyetliğinde bulunduğunu, kayıt maliki ... ...'in 20 yılı aşkın süre önce vefat ettiğini, dava konusu taşınmazların bir süre önce ... ... mirasçıları tarafından diğer davalı ...'e satıldığını ileri sürerek; dava konusu taşınmazdaki davalı tarafa ait hissenin iptali ile müvekkilleri adına tescilini, bu taleplerinin kabul edilmemesi halinde taşınmaz değerinin ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -110,6 +118,8 @@ altına alınmasının doğru görülmediği” gerekçesiyle karar bozulmuş; d
 Davacılar vekili ve asli müdahil vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 7. HD 2024/5745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119608200)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
 
@@ -135,6 +145,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/4279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144071000)
+
 Davalı vekili, davaların reddini istemiştir.
 
 …
@@ -150,6 +162,8 @@ Davacılar; davalının "protokol" başlıklı adi yazılı, henüz inşa edilme
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060974200)
 
 Davacılar vekili; davacılar ile davalı İCK Yapı arasında 27.05.2011 tarihli "Protokol" başlıklı sözleşmenin düzenlendiğini, sözleşmeye göre davalı şirket tarafından yapılacak binalardan her bir daire için o dönemde 257.500,00 TL değer biçilerek 2 adet dairenin 515.000,00 TL karşılığında davacılara satıldığını ve satış bedelinin 25.05.2011 tarihinde nakten ödendiğini, dairelerden 1. sırada yazılı olan Çankaya Lodumu (..........., Köyü) mahallesinde bulunan dairenin davacılardan ...'ye Eylül 2015'de teslim edildiğini ve tapu kaydının da 03.04.2016 tarihinde devredildiğini, sözleşmede 2. sırada yazılı olan Alacaatlı mevkiinde yapılacak binadaki dairenin 2016 yılında teslim edileceği taahhüt edilmesine rağmen halen teslim edilmediğini, davalıların bu daireyi 3. kişiye sattıklarını ve bu suretle haksız kazanç sağladıklarını, Ankara 24.
 
@@ -167,6 +181,8 @@ tek bir daire karşılığı ödenen bedelin 257.500,00-TL olduğu dikkate alın
 İlk Derece Mahkemesi kararının yukarıda yazılı gerekçeyle davacı ... lehine BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/6197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109358800)
 
 Davacılar vekili dava dilekçesinde müvekkillerine ait tapu tahsis belgelerine dayalı olarak tapu iptal ve tescil talebinde bulunmuş, 09.01.2015 tarihli ıslah dilekçesi ve 04.03.2015 tarihli ıslah harcı ile ilgili dilekçesi ile de tapu iptal ve tescil talebinin kabul görülmemesi durumunda davacılar ... ve ... yönünden kendilerine tahsis edilen yerlerin kıymetleri takdir edilerek bu bedelin davalı ... Başkanlığından tahsilini talep etmiştir.
 
@@ -186,6 +202,8 @@ Davacılar vekilinin temyiz itirazlarının kabulüyle temyiz olunan Bölge Adli
 
 ## Yargıtay 3. HD 2023/2361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982015700)
+
 Davacı; 15.05.1991 tarihli sözleşmeyle davalıya ait olan 1172 ada 20 parseldeki 115 m² yüz ölçümlü taşınmazı 3.500.000,00 bedel ödeyerek satın aldığını, davalının tapunun hisseli olması nedeniyle tapular açıldığında hakkından feragat edeceğini aksi halde tüm masrafları ödeyeceğini taahhüt etttiğini, taşınmaz üzerine ev yaptığını, ... bulunduğu yerin tapuda bir başka kişi adına kaydedilmesi nedeniyle arsanın devrinin gerçekleşmediğini ileri sürerek; taşınmazın dava tarihi itibari ile tespit edilecek rayiç bedelinin yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -203,9 +221,13 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2023/1966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967883000)
+
 Sebepsiz zenginleşmeye konu taşınmaz satış bedelinin denkleştirici adalet ilkesi uyarınca ifanın imkansız hale geldiği tarihteki güncel değerinin belirlenmesinde, taşınmazın rayiç değerinin hesaplamaya dahil edilmeyeceğine dair Dairemiz ilamının usul ve kanuna uygun olduğu, Mahkemece verilen direnme kararının yerinde olmadığı anlaşıldığından dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
 
 ## Yargıtay 3. HD 2023/1538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964766100)
 
 Davacı vekili; davalı belediyenin müvekkilinin murisi ...'a encümen kararı ile belediyeye ait gayrimenkulü satıp parasını aldığını, gerek murisin sağlığında gerekse ölümünden sonra mirasçılarının başvurusuna rağmen tapu devri yapılmadığı gibi tahsil edilen paranın da geri ödenmediğini ileri sürerek, taşınmazın dava tarihindeki değerinin ilk ödeme günündeki alım gücüne ulaştırılmış değerinin tahsilini, bu kabul görmezse belediyeye ödenmiş paranın denkleştirilmiş adalet ilkesi gereği güncellenmiş değerinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte fazlaya ilişkin haklarını saklı tutmak kaydıyla şimdilik 1.000 TL'sinin davalıdan tahsil edilmesini istemiş, 05.04.2018 tarihli ıslah dilekçesi ile, bilirkişi tarafından tapu devri yapılmayan taşınmazın dava tarihindeki değeri olarak belirlenen 905.579,44 TL'nin dava tarihinden itibaren işleyecek olan yasal faizi ile birlikte davalı belediyeden tahsiline, işbu talepleri mahkemece kabul görmez ise; davacının murisince davalı belediyeye ödenmiş olan paranın denkleştirici adalet ilkesi gereğince ilk ödeme günündeki alım gücüne ulaştırılması için güncelleme hesabı yapılarak belirlenecek olan bedelin dava tarihinden itibaren
 işleyecek olan yasal faizi ile birlikte davalı belediyeden tahsilini istemiştir.
@@ -224,6 +246,8 @@ hüküm fıkrasının (V) numaralı bendinin (6) numaralı alt bendi ve (VI) num
 
 ## Yargıtay 3. HD 2023/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893464400)
+
 Davacı vekili; davalıdan 28.08.2006 tarihinde Ankara ili Keçiören ilçesi Şehit Kubilay Mahallesinde bulunan 34359 ada 2 parsel sayılı taşınmaz üzerinde kat irtifakı kurulmuş mesken niteliğindeki 4 numaralı bağımsız bölümü 55.000 TL'ye satın aldığını, arsa sahipleri ile yüklenici ... arasında 18.04.2005 tarihinde arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, 31.06.2006 tarihinde bağımsız bölümlerin paylaşımına dair ek sözleşme yapıldığını, yüklenicinin süresinde teslim şartını yerine getirmediğini, dava dışı yüklenicinin 4 numaralı bağımsız bölümü ...'e, davalı ...'in de 28.08.2016 tarihinde kendisine satmış olduğunu, daha sonra arsa sahiplerinin yüklenici aleyhine Ankara 14.
 
 …
@@ -239,6 +263,8 @@ Mahkemece, davacının dava konusu 4 numaralı bağımsız bölümü davalıdan 
 Mahkemenin açıklanan bu ilkeler doğrultusunda inceleme ve araştırma yaparak, taşınmazın devrinin imkansız olduğu tarihteki rayiç değerinin tespit edilerek sonucuna uygun bir karar vermesi gerekirken, geçersiz satışlarda uygulanan denkleştirici adalet ilkesine göre hesaplama yapan bilirkişi raporunu esas almak suretiyle yazılı şekilde karar vermiş olması usul ve yasaya aykırı olup, bozulması gerekirken zuhulen onandığı yeniden yapılan inceleme sonucu anlaşıldığından, davacılar vekilinin karar düzeltme isteği kabul edilerek, Dairemizin önceki onama kararı kaldırılmış, mahkeme kararı açıklanan bu gerekçeyle bozulmuştur...
 
 ## Yargıtay 3. HD 2023/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884905100)
 
 Davacılar; davalı ile imzaladıkları 03.06.1986 tarihli harici taşınmaz satış sözleşmesi uyarınca, toplam 105.000.000 TL ödeyerek davaya konu 15 nolu daireyi satın aldıklarını, ancak halen zilyetliklerinde bulunan işbu dairenin tapusunun davalı tarafından verilmediğini ileri sürerek; öncelikle dava konusu taşınmazın tapu kaydının iptali ile adlarına kayıt ve tescilini, olmadığı takdirde fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik, ödedikleri 105.000 TL'nin denkleştirici adalet ilkesine göre ulaşacağı miktarın davalıdan tahsilini talep etmişler; 19.04.2021 tarihli dilekçe ile taleplerini 1.497.131,06 TL olarak belirlemişlerdir.
 
@@ -257,6 +283,8 @@ Mahkemece; taraflar arasında düzenlenen 03.06.1986 tarihli harici taşınmaz s
 Ancak, mahkemece hükme esas alınan ve denkleştirici adalete göre hesaplama yapılan ikinci raporun yukarıda ifade edilen tüm ekonomik etkenlerin ortalaması alınmak suretiyle belirlenmediği, sadece Türkiye İstatistik Kurumu Fiyat Endeksi, Cumhuriyet altını ve Amerikan dolarına göre hesaplandığı anlaşılmakla, söz konusu raporun hükme esas alınamayacağı kuşkusuzdur.
 
 ## Yargıtay 3. HD 2022/8070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834399300)
 
 Davacılar; davalı ile aralarında ... vadisi 4. ve 5. etaplar kentsel dönüşüm projesi kapsamında kadastro arsa sözleşmesi akdedildiğini, yapılan sözleşme gereği her bir 400 metrekare arsaya bir daire verileceğinden kendilerine ait 500 metrekare arsanın iki daire almaya yetmemesi sebebiyle davalı belediyeye 300 metrekare arsa bedelini ödeyerek arsa yüz ölçümünü 800 metrekareye çıkardıklarını, 2006 yılı itibariyle 93.000 TL ödeme yaptıklarını, ancak projenin uygulanamadığını, bunun üzerine davalı aleyhine kamulaştırmasız el atma davası açtıklarını, açılan davada sahibi oldukları 500 metrekarenin bedeline hükmedildiğini, verilen kararın kesinleştiğini, ancak 300 metrekare arsa bedelinin kendilerine ödenmediğini, 300 metrekare arsa bedelinin dava tarihindeki değerinin davalıdan tahsilinin gerektiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 93.000 TL’nin 2006 yılından itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; ıslah ile taleplerini 552.000 TL’ye yükseltmişlerdir.
 

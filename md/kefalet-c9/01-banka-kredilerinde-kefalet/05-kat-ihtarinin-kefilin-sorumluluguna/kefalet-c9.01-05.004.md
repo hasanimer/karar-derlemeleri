@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2026/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196457600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka tarafından davalı ... Grup Tütün Mamülleri Pazarlama Gıda Nakliyat Turizm İnşaat Sanayi ve Ticaret Limited Şirketi'ne kredi kartı, kredi tesis ve ek hesap tahsis edilerek kullandırıldığını, tesis edilen kredi/kredi kartı ve ek hesap sonucu 30/09/2013 tarihinde davalı şirket ile müvekkili banka arasında Kredi Genel Sözleşmeleri düzenlendiğini ve davalı şirkete iletildiğini, düzenlenen Genel Kredi Sözleşmesi'nin "Kredi Türleri ve Kredi Limitinin Kapsamı" başlıklı 3.
 
 …
@@ -58,6 +60,8 @@ Kefile hesap kat ihtarı tebliğ edilemediğinde veya iade döndüğünde ise ke
 
 ## İstanbul BAM 13. HD 2026/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192618100)
+
 Hükme esas alınan bilirkişiler ..., Prof. Dr. ...ve Dr. ... tarafından sunulan 04/09/2021 tarihli raporda yapılan hesaplamalar sonucu davacı tarafın takip tarihindeki alacağının 287.121,58 USD asıl alacak ve 52.912,08 USD faiz olmak üzere toplam 340.033,66 USD olduğunun hesaplandığı görülmüştür. Davalı kefiller sözleşme kapsamında kullanılan kredileri geri ödemediğinden hesabın kat edildiği ve temerrüte düşürüldükleri, kefaletin usulüne uygun olduğu ve borcun ödenmediği, borca karşılık verilen ... isimli geminin satışından elde edilen net satış gelirinin borçtan düşülmesi gerektiği anlaşıldığından bilirkişi tarafından tespit edilen değerler üzerinden davanın kısmen kabulüne, davalı tarafça likit ve bilinebilir borca ödeme yapılmadığı halde haksız olarak itiraz edildiğinden icra inkar tazminatı ödenmesine karar verilmiştir. Birleşen dava, Genel Kredi Sözleşmesi'nden kaynaklanan alacağın tahsili için yapılan icra takibine itirazın iptali istemine ilişkindir.
 Davacı banka ile dava dışı ... arasında 07.11.2007 tarihinde 5.000.000,00 USD bedelli Genel Kredi Sözleşmesi imzalandığı, kredi geri ödemesinin aksaması üzerine davacı tarafça ihtar gönderildiği ancak ihtara cevap verilmediği gibi borcunda ödenmediği, bakiye borç miktarının ödenmesi için borçlular hakkında İstanbul Anadolu 11. İcra Dairesi'nin ... sayılı dosyasından icra takibi başlatıldığı, davalıların borca itiraz ettikleri ve davacı tarafça da işbu itirazın iptali davası açılmıştır.Hükme esas alınan bilirkişiler ..., Prof. Dr. ... ve Dr. ... tarafından sunulan 04/09/2021 tarihli raporda yapılan hesaplamalar sonucu davacı tarafın takip tarihindeki alacağının 1.427.952,64 USD asıl alacak ve 269.575,50 USD faiz olmak üzere toplam 1.697.528,14 USD olduğunun hesaplandığı görülmüştür.
 Davalı kefiller sözleşme kapsamında kullanılan kredileri geri ödemediğinden hesabın kat edildiği ve temerrüte düşürüldükleri, kefaletin usulüne uygun olduğu ve borcun ödenmediği, borca karşılık verilen ..., ... ve... isimli gemilerin satışından elde edilen net satış gelirinin borçtan düşülmesi gerektiği anlaşıldığından bilirkişi tarafından tespit edilen değerler üzerinden taleple bağlı kalınarak davanın kabulüne, davalı tarafça likit ve bilinebilir borca ödeme yapılmadığı halde haksız olarak itiraz edildiğinden icra inkar tazminatı ödenmesine karar verilmiştir.Yargılama devam ederken davalı tarafça davacı taraf aleyhine İstanbul 17. Aslİye Ticaret Mahkemesi'nde kredi borcuna karşılık verilen gemilerin düşük bedelle satılarak zarara uğratıldıklarından bahisle tazminat talep edilmiş ise de, bu davada verilecek bir kararın mahkememizde kurulacak hükmü değiştirmeyeceği anlaşıldığından bekletici mesele yapılmamıştır." gerekçesi ile, ''Asıl Davada, …
@@ -67,6 +71,8 @@ Davalı kefiller sözleşme kapsamında kullanılan kredileri geri ödemediğind
 Davalıların asıl ve birleşen davada verilen karara yönelik istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193224500)
 
 Mahkemece; Yapılan yargılama sonucunda müflis şirketin kendi kullandığı kredilerden dolayı davacı bankaya iflas tarihi itibariyle 2.616.544,55 TL. , kefalet sorumluluğundan dolayı ise 1.052.757,16 TL. alacağı yönünden kayıt kabul talebinin yerinde olduğu gerekçesi ile davanın kısmen kabulüne ile davacının 3.669.301,71 TL alacağının davalının iflas masasına kayıt ve kabulüne, fazlaya ilişkin istemin reddine karar verilmiştir.
 
@@ -81,6 +87,8 @@ müvekkili Banka aleyhine vekalet ücretine hükmedilmemesi gerektiğini ileri s
 
 ## İstanbul BAM 13. HD 2026/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196602900)
+
 Bu açıklama ışığında somut olaya dönüldüğünde, dava konusu genel kredi ve kefalet sözleşmesinin 05/02/1997 tarihli olduğu, genel kredi ve kefalet sözleşmelerinin limitlerinin arttırılmasına yönelik ek sözleşmelerin ise 03/04/1997 ve 06/05/1997 tarihli oldukları, kredi hesabının 04/11/1997 tarihinde kat edildiği ve alacağın muaccel hale geldiği, bu tarih itibariyle alacağın genel zamanaşımı süresi olan on yıllık zamanaşımı süresine tabi olduğu, 23/12/1997 tarihinde kredi lehdarı ve kefiller aleyhine ilamsız takip başlatıldığı ve zamanaşımı süresinin kesildiği, alacağın Fon'a devredilerek Fon alacağı haline geldiği 08/04/2002 tarihi itibariyle henüz on yıllık zamanaşımı süresi dolmadığı gibi, mülga 4389 Sayılı Yasaya eklenen ek madde 3'ün yürürlük tarihi olan 26/12/2003 tarihi itibariyle de on yıllık zamanaşımı süresinin henüz dolmamış bulunduğu, buna göre zamanaşımı süresinin 26/12/2003 tarihi itibariyle yirmi yıla uzamış olduğu, zamanaşımının kesildiği 23/12/1997 tarihinden itibaren hesaplanacak yirmi yıllık zamanaşımı süresinin 23/12/2017 tarihinde dolacağı, ne varki alacaklı vekili tarafından yukarıda izah edildiği üzere dava konusu takip dosyasında yapılan her işlem ile
 zamanaşımının kesileceği nazara alındığında, henüz zamanaşımı süresi dolmadan 01/06/2016 tarihli son yenileme işlemi ile zamanaşımının tekrar kesildiği, davacının dava tarihi itibariyle zamanaşımı süresinin dolduğuna yönelik istinaf sebebinin yerinde olmadığı anlaşılmıştır. Davacının dava dilekçesinde, takipte talep edilen temerrüt faiz oranına yönelik bir talebinin bulunmadığı, sadece davalının kefil sıfatıyla yalnızca kefalet limiti ile sorumlu olabileceğinin ileri sürüldüğü, açıldığı tarih itibariyle basit yargılama usulüne tabi davada iddianın genişletilmesi yasağının dava dilekçesinin ibrazı ile başlayacağı, buna göre davacı tarafından ilk kez bilirkişi raporuna itiraz dilekçesinde ileri sürülen takipte talep edilen faiz oranının fahiş olduğuna yönelik itirazının, karşı tarafın açık muvafakatı bulunmaması ve ıslah yoluna da gidilmemiş olması karşısında dinlenemeyeceği, aksi yöndeki istinaf sebebinin yerinde olmadığı anlaşılmıştır.
 Taraflar arasındaki kefalet sözleşmesinin bağıtlandığı tarihi itibariyle yürürlükte bulunan 818 Sayılı BK'nun 490 maddesi uyarınca kefilin kefalet limiti ile sorumluluğu asıl borç ile borçlunun kusur ve temerrüdünün yasal neticeleri bakımından geçerli olup, kefilin kendi temerrüdünün hukuki sonuçları doğrudan kefalet sözleşmesinden kaynaklanmakta olup, kefalet limiti ile sınırlı değildir. Dosyaya mübrez kat ihtarı kapsamından, kat ihtarının davalı kefile 10/11/1997 tarihinde tebliğ edildiği, 24 saatlik sürenin dolması ile birlikte davalı kefilin 12/11/1997 tarihinde temerrüde düştüğü anlaşılmıştır. Bu durumda davalı kefilin kendi temerrüdünün hukuki sonuçları bakımından sorumluluğu kefalet limiti ile sınırlı olmayıp, kefalet limitinin ödenmesi ile borcun sona ereceğine yönelik istinaf sebebi yerinde bulunmamıştır.
@@ -91,6 +99,8 @@ Mahkemece hükme esas alınan bilirkişi raporunda da asıl alacağın davalı k
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/2137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188601000)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılmış icra takibine kefillerin itirazının iptali istemine ilişkindir.
 
@@ -104,6 +114,8 @@ Davalılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca 
 
 ## İstanbul BAM 14. HD 2025/1960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187530700)
+
 Dosya içerisinde bulunan 12.01.2010 tarihli genel kredi sözleşmesinde davalı kefiller ... ile ...'nun 1.725.000 TLEuro limitle sözleşmeye müteselsil kefil olduğu görülmüştür. 04.01.2011 tarihli kefalet sözleşmesinde artırılan limit bakımından kefil olan ...'nun 5.750.000 TL limitle kefil olduğu anlaşılmıştır. Dosyada bulunan 04.01.2011 tarihli genel kredi sözleşmesinde ise ...'nun 11.500.000 TL limitle kefil olduğu görülmektedir. Genel kredi sözleşmesinden kaynaklı borcun ödenmemesi üzerine banka tarafından davalı ... ve ...'a gönderilen 12.01.2012 tarihli kat ihtarının ...'na 17.01.2012 tarihinde tebliğ edildiği, ...'ın ise taşınması nedeniyle tebligat yapılamadığı, 09.03.2012 tarihli kat ihtarının 16.03.2012 tarihinde ...'na tebliğ edildiği, 12.03.2012 tarihli kat ihtarının ise ...'a tebliğ edilemediği, ...'na 16.03.2012 tarihinde tebliğ edildiği anlaşılmıştır.İmzalanan kefalet sözleşmesinin sözleşme tarihinde yürürlükte bulunan TBK'nın 484.maddesine göre yazılı şekilde yapıldığı ve kefilin sorumlu olacağı belirli bir miktarın gösterildiği bu nedenle kefilin sorumlu olduğu anlaşılmıştır.
 Mahkemece kefalet sözleşmesi üzerinde inceleme yapılarak sözleşmenin geçerli olduğu kabul edilmiştir. Kefil ...'a kat ihtarının tebliğ edilmediği, kefil yönünden aşağıda açıklanacağı üzere İİK'nın 68/b maddesinin uygulanamayacağı ve bu kefilin temerrüdünün ancak takiple başlayacağı anlaşılmıştır. Bu itibarla kat ihtarı takip öncesi tebliğ edilmeyen borçlu yönünden kefilin temerrüdünün takiple başladığının kabulü yerindedir.İlk derece mahkemesince kaldırma kararı öncesi alınan bilirkişi raporunda ...'ın 3.450.000 TL limitle kefaletinin bulunduğu belirlenmiştir. ...'nun kefalet limiti ise 24.804.925 TL'dir. Dava konusu kredi sözleşmelerinin tarihi itibariyle yürürlükte bulunan 818 sayılı BK'nun 490.maddesi (6098 sayılı TBK'nun 589/1.md.) gereği kefil, kefalet limiti ve kendi temerrüdünün sonuçlarından sorumludur. Kefil asıl borçlunun, asıl borcu ile temerrüt faizi borcundan kefalet limiti kadar sorumludur. Ancak kendi temerrüdü oluştu ise bu aşamadan sonra limit ile sınırlı olmaksızın kendi sorumluluğu başlar.
 
@@ -116,6 +128,8 @@ Kefil, takipten önce temerrüde düşürülmemişse hesap kat tarihinden takip 
 HÜKÜM:Yukarıda açıklanan nedenlerle;Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 hükmü uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının faiz oranı yönünden düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 14. HD 2025/1827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184649000)
 
 Davacı vekili, dava dilekçesinde özetle; borçlu şirket ile akdedilen genel kredi sözleşmesine istinaden kredi kullandırıldığını, gerçek kişi davalıların kredi sözleşmesini müşterek borçlu ve müteselsil kefil olarak imzaladığını, borcun ödenmemesi üzerine hesabın kat edilerek ihtar gönderildiğini, ihtara rağmen borcun ödenmemesi üzerine İstanbul Anadolu 22. İcra Müdürlüğünün ...
 
@@ -150,6 +164,8 @@ Asıl borçlu . .. yönünden, hesap kat ihtarnamesi asıl borçlu . .. genel kr
 
 ## İstanbul BAM 43. HD 2025/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184932900)
+
 …
 
 : Dava, genel kredi sözleşmesinden kaynaklanan kredi alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, ...'ın taşıt kredileri ve ticari kredi kartı nedeniyle sorumlu olup olmadığı ve bilirkişi raporunun yeterli olup olmadığı noktasındadır.Davacı banka ile dava dışı ... Pencere ve Kapı Sist. Ltd. Şti. arasında 14/04/2015 tarihinde imzalanan genel kredi sözleşmesine 27/11/2015 tarihli limit artırımı sonucunda davalı ... 1.000.000,00 TL limitle, davalı ... ise 2.000.000,00 TL müteselsil kefil olmuştur.Davacı banka tarafından, kredi borçlusu ve kefillere çekilen ihtarname ile hesabın kat edildiği; muaccel hale gelen kredi alacağının ödenmesi gerektiği ihtar edilmiştir.Davacı takip alacaklısı tarafından, davalı takip borçluları hakkında, İstanbul 8. İcra Müdürlüğünün...
@@ -162,6 +178,8 @@ Bu nedenle, ilk derece mahkemesince davalı ... taşıt kredilerinden sorumlu tu
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174731500)
 
 Davacı vekili dava dilekçesinde özetle; İstanbul 7. İcra Müdürlüğü'nün ...
 

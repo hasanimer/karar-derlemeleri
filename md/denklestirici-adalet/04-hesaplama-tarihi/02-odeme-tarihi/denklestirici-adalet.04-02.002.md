@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/4147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200428300)
+
 Davacı vekili, müflis şirket ile gayrimenkul satış vaadi sözleşmesi imzalandığını ve satın alınan taşınmazın satış bedelinin 169.720,00 USD olarak ödendiğini, dairenin müvekkiline teslim edilmediğini, sadece sözleşme gereğince davalıya ait masraflar da müvekkilince karşılanmak suretiyle kat irtifak tapusunun alındığını, gecikilen her ay için 190,00 USD gecikme cezası kararlaştırıldığını, 169.720,00 USD anapara alacağı, 8.170,00 USD gecikme tazminatı alacağı ve 22.492,00 USD iflas tarihine kadarki işlemiş faiz alacağı olmak üzere toplam 200.382,00 USD alacakların masaya yazdırılmaları talebinin reddedildiğini ileri sürerek, 200.382,00 USD alacağın davalı müflisin iflas masasına kayıt ve kabulüne karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının iflas masasına yaptığı başvuruda ödediği miktarın iadesini istemekle seçimlik hakkını sözleşmenin feshi yönünde kullanmış olduğundan ayrıca gecikme tazminatı talep edemeyeceğini, müflis şirketin temerrüte düşürülmemesi sebebiyle faiz isteminin de yerinde olmadığını savunarak, davanın reddini istemiştir.
@@ -39,6 +41,8 @@ Sebepsiz zenginleşme dava tarihinde yürürlükte bulunan 818 sayılı BK'nın 
 SONUÇ: Yukarıda açıklanan nedenlerle, müflis davalı şirket iflas idaresi vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/2900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141640600)
 
 Davacı vekili dava dilekçesinde, kardeş olan tarafların, davaya konu taşınmazda hisse sahibi olduklarını, davalının hissesini 10.08.1973 tarihli harici gayrimenkul satış sözleşmesiyle 60.000 TL'ye müvekkiline sattığını, satış tarihinden itibaren müvekkilinin taşınmazı tek başına kullandığını, davalının, dava tarihi itibariyle taşınmazın ferağını vermeyeceğini bildirdiğini, müvekkilinin 1973 yılında ödediği satış parasının denkleştirici adalet ilkesi gereğince dava tarihi itibariyle ulaşacağı alım gücünün tespit edilerek davalıdan tahsili için eldeki davayı açtıklarını belirterek; fazlaya ilişkin talep haklarını saklı tutup, 25.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 11.02.2014 tarihli ıslah dilekçesiyle talebini 86.503,51 TL artırarak 111.503,51 TL'ye yükseltmiştir.
 
@@ -62,6 +66,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2014/16951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88599500)
+
 Davacı vekili dava dilekçesinde; davacı kooperatife, davalı belediye tarafından Çankaya İlçesi, Beytepe Mahallesi, ... parselden arsa tahsis edildiğini; ancak, daha sonra Belediye Encümeninin 01.08.2002 tarih ve 3432 sayılı kararı ile tahsis kararının iptal edildiğini; encümen kararının iptali talebi ile açılan davanın Ankara 6. İdare Mahkemesinin 26.03.2004 tarih ve 2002/1721 Esas, 2004/403 Karar sayılı ilamıyla reddedildiğini, Danıştay 8.
 
 …
@@ -84,6 +90,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 8. HD 2013/1154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410067300)
+
 Davacı, ... Köyü 2091 ada 6 parsel sayılı taşınmazı 28.07.1999 tarihli muhtarlık senedi ile davalıdan satın aldığını, anne bir, babaları ayrı kardeşi olan davalıya bu taşınmazda ölünceye kadar oturmasına da izin verdiğini, kadastro çalışmaları sırasında ilgisi kalmadığı halde davalı adına tespit gördüğünü ileri sürerek, tapu kaydının iptaline karar verilmesini istemiştir.
 
 Davalı ...’ün tebligat yapılamadan 15.10.2010 tarihinde vefat etmesi üzerine mirasçısı ...’e dava yöneltilmiş, adı geçen davalının vekili davanın reddini savunmuştur.
@@ -102,6 +110,8 @@ Açıklanan nedenle davalı vekilinin temyiz itirazlarının kabulü ile hükmü
 
 ## Yargıtay 3. HD 2012/22181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521905300)
+
 Geçerli bir sebebe dayanmaksızın bir kişinin mal varlığından diğerinin mal varlığına kayan değerlerin eksiksiz iadesi denkleştirici adalet düşüncesine dayanır. Denkleştirici adalet ilkesi ise, haklı bir sebep olmaksızın başkasının mal varlığından istifade ederek kendi mal varlığını artıran kişinin elde ettiği bu kazanımı geri verme zorunda olduğunu ve gerçek bir eski hale getirme yükümlülüğü bulunduğunu ifade eder.
 
 Bilindiği gibi ülkemizde yaşanan enflasyon uzun yıllar boyu yüksek oranlarda seyretmiş ve paranın değeri (alım gücü) de bununla ters orantılı olarak devamlı düşmüştür. Belli bir miktar paranın aradan geçen zamana bağlı olarak iade günündeki alım gücünün farklı ve çok daha az olduğu bir gerçektir.Uygulanan idare hukuku esaslarına göre yapılan bu sözleşme gereğince, davacının akit tarihinde verdiği paranın aynı miktarda iadesine karar verilmesi, gerçek hayatta büyük sıkıntılara, tutarsızlıklara, adalete karşı var olması gereken güvenin sarsılmasına neden olmuş, kamu vicdanında haklı eleştiri konusu yapılmıştır. Hukuk kuralları, gerçek hayata uygun olduğu, toplumun adalet ihtiyacına cevap verebildiği sürece hayatiyetini devam ettirip, saygınlık sağlar ve hukuk kuralı olma özelliğini korur. O nedenle hukuk kuralları gerçek hayata uygun olarak yorumlanıp uygulanmalıdır.Taraflar arasındaki hukuksal ilişki haksız iktisap kuralları uyarınca tasfiye edilirken denkleştirici adalet kuralı hiç bir zaman göz ardı edilmemelidir. Bu husus hem hakkaniyetin hem gerçek adaletin bir gereğidir.
@@ -110,6 +120,8 @@ Bu bakımdan iadeye karar verilirken satış bedeli olarak verilen paranın alı
 Bunun dışında denkleştirici adalet kuralı gereğince davacının ödediği paranın çeşitli ekonomik etkenler nedeniyle azalan alım gücünün, enflasyon, tüketici eşya fiyat endeksi, altın ve döviz kurlarındaki artışlar, memur maaş ve işçi ücretlerindeki artışlar vs. ortalamaları alınarak ödediği tarihten dava tarihine kadar ulaşacağı alım gücünün değerinin ne olabileceği konusunda uzman bilirkişi kurulundan nedenlerini açıklayıcı denetime elverişli rapor alınarak kanun gereğince karşılanamayan zararı bulunduğu takdirde tahsiline karar verilmelidir.Belirtilen nedenlerle yeterli inceleme yapılmadan mahkemece yazılı şekilde karar verilmesi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2011/18212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474143600)
 
 Davacı, davalıdan 15.12.1989 tarihli harici gayrimenkul satış sözleşmesi ile taşınmaz aldığını, davalının taşınmazın bedeli olan üç milyon iki yüz elli lirayı nakden ve tamamen aldığını ancak taşınmazın tapuda satışını vermediğini, ... olduğu satış bedeli ile kabul edilen senelik beş milyon tazminatı da ödemediğini, bu nedenlerle ileride doğacak hakları saklı kalmak kaydıyla 3.250,00TL'nin alındığı tarihten itibaren işleyecek yasal faizi ile birlikte ve senelik 5.000,00TL tazminat bedelinden 16.750,00TL tazminatın hesaplanacak yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -131,6 +143,8 @@ SONUÇ: Yukarıda (1) nolu bentte yazılı nedenlerle davalının tüm,davacın�
 
 ## Yargıtay 3. HD 2010/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83977100)
+
 Davacı, hakkında 4.100 TL'lik alacak için icra takibi yapıldığını, davalının takibi kötüniyetle temlik aldığını, 38 parsel nolu 4. Kattaki 11 nolu bağımsız bölümünün haczedilerek 4.300 TL düşük bir bedelle alacağa mahsuben alındığını, takibin devamı sırasında açmış olduğu menfi tesbit davası sonucu takibe konu esas alacaktan 1.500 TL borcunun bulunmadığına karar verilip kesinleştiğini, 1.500 TLnin borcunun %38,5 ine tekabül ettiğini, satılan dairenin dava tarihindeki rayiç değerinin 80,000 TL civarında bulunduğunu, bu daire nedeniyle 30,800 TL zararının doğduğunu ileri sürerek, fazlaya ilişkin hakkı saklı kalmak üzere 30.800 TL tazminatın davalıdan tahisiline karar verilmesini istemiştir.
 
 Davalı , savunmaında taşınmazın ihale yoluyla satıldığı 26.6.2000 tarihinde 1.032,000 TL daha alacağı bulunduğunu bildirerek, davanın reddini dilemiştir.
@@ -146,6 +160,8 @@ Dairemizin bozma ilamındaki esas ve gerekçe gözetilerek, bilirkişi kurulunda
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2009/3345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829584300)
 
 Davacı, davalı Belediyenin başlatmış olduğu proje kapsamında satın aldığı konutta 11.7.2003 tarihinden itibaren oturmaya başladığını, 5.11.2003 tarihinde binada kalorifer sisteminin çalışması ile aşırı bir gürültüye maruz kaldıklarını, 7.11.2003 tarihinde davalıya ayıp ihbarında bulunmasına rağmen sonuç alamadığını ileri sürerek, ayıplı konutun davalıya iade edilerek, ... olduğu satış bedelinin faizi ile birlikte tahsiline, bunun mümkün olmaması halinde ise konutun ayıpsız yenisi ile değiştirilmesine ya da ayıp oranında satış bedelinin tenziline karar verilmesini istemiştir.
 
@@ -164,6 +180,8 @@ denetimine elverişli rapor alınarak belirlenmeli, bu yolla belirlenecek miktar
 SONUÇ: 1. bent gereğince davalının tüm, davacının diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/1206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838359300)
 
 Davacı, murisi ..., 1.5.1998 tarihli peşin ödemeli konut tahsis sözleşmesi ile, ... ... ilçesi 3 parselde kayıtlı 8 no’lu daireyi kendisi adına vekaleten, aynı taşınmazın 12 no’lu dairesini de kendisi adına asaleten davalı şirketten satın aldığını, ...12.10.2001 tarihinde vefatı ile tek mirasçısının kendisinin kaldığını, satış bedeli olarak her iki taşınmaz için toplam 74.000 Dolar satış bedeli ile 635.000.000 TL komisyon ödendiğini, ancak bugüne kadar taşınmazlar fiilen teslim edilmediği gibi, tapuda tescil işlemlerinin de yapılmadığını ileri sürerek, söz konusu taşınmazların adına tesciline, tescilin mümkün olmaması halinde ise 74.000 Dolar ile 635.000.000 TL’nin ödeme tarihlerinden itibaren en yüksek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, 8.7.2005 tarihli dilekçe ile de, tapunun adına tescili isteminden vazgeçtiğini bildirerek, ödenen bedelin faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -196,6 +214,8 @@ Eldeki davada geçersiz sözleşme uyarınca ödenen bedelin ödeme tarihlerinde
 
 ## Sakarya BAM 7. HD 2022/595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747323900)
+
 Davalı vekili cevap dilekçesinde özetle; davacının davalı ... Turizm’e ait 2005 model ... plakalı minibüsü ve P plakayı 2013 yılında 80.000,00-TL’ye satın aldığını, işbu sözleşme çerçevesinde 71.000,00-TL'nin peşin ödendiğini, bakiye miktarın da daha sonra davalı ...
 
 …
@@ -211,6 +231,8 @@ Davacı vekili cevap dilekçesinde özetle; yerel mahkeme kararındaki haksızl�
 Geçersiz satış sözleşmesi gereğince diğerinin mal varlığına kayan değerlerin iadesi "denkleştirici adalet" düşüncesine dayanmaktadır. Denkleştirici adalet ilkesi ise haklı bir sebebe dayanmadan başkasının mal varlığından istifade ederek, kendi mal varlığını arttıran kişinin elde ettiği kazanımı geri verme zorunda olduğunu ve gerçek bir eski hale getirme yükümlülüğünü ifade eder. Şu durumda hukuken geçersiz sözleşmeler sebepsiz zenginleşme kuralları uyarınca tasfiye edilirken, denkleştirici adalet kuralı hiç bir zaman göz ardı edilmemelidir. Bu hususta hakkaniyetin ve adaletin bir gereğidir. Bu bakımdan iadeye karar verilirken satış bedeli olarak verilen paranın alım gücünün ilk ödeme tarihindeki alım gücüne ulaştırılması ve bu şekilde iadeye karar verilmesi uygun olacaktır.
 
 ## İstanbul BAM 13. HD 2019/1395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535176600)
 
 Parselde kayıtlı olan otel,benzin istasyonu ve arsa üzerine 29/06/2006 tarihinde ... A.Ş. Lehine 70.000,00 TL. Bedelle 35 yıl müddetle intifa hakkı kurulduğu, intifa hakkının ...A.Ş. Adına verildiği görülmekte isede şirket ünvanının .... Olarak değiştirildiği sicil kaydından anlaşılmıştır.Davacı taraf Beyoğlu ... Noterliği'nin 05/08/2011 tarih ve ... yevmiye nolu ihtarnamesi ile işleticilik ilişkisinin sona erdiği 01/04/2011 tarihi itibariyle sözleşmenin hukuken ve fiilen ifası imkansız kalan süresi için ödenen yatırım bedelinin iadesi hakkı doğduğunu, fazlaya ilişkin hakları saklı kalmak kaydıyla bedellerin kullanılmayacak döneme ilişkin kısmı olan 85.992,00 TL.+ KDV. Ödemenin yapıldığı tarihten 01/04/2011 tarihine kadar güncellenmiş olup bu miktarın 169.131,00 TL.+ KDV.
 Olduğunu,bu tutarın muaccel olduğu 01/04/2011 tarihinden ödeme tarihine kadar işleyecek temerrüt faizi ile birlikte ödenmesi ihtar edilmiş olup,ihtarname davalının adresine götürüldüğü,adres kapalı olduğu için mahalle muhtarlığına tebliğ edildiği görülmüştür.Yargıtay 19 Hukuk Dairesi'nin 2015/5936 Esas,2016/1131 Karar sayılı içtihadı ve yerleşik içtihatlarına göre, Denkleştirici adalet ilkesi, haklı bir sebep olmaksızın başkasının mal varlığından istifade ederek kendi mal varlığını artıran kişinin elde ettiği bu kazanımı geri verme ve eski hale getirme yükümlülüğü bulunduğunu ifade eder.

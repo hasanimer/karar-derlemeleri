@@ -36,6 +36,8 @@ Daire Başkanlığı'nın 11/03/2015 tarih, 2012/3043 esas ve 2015/961 karar say
 
 ## İstanbul BAM 44. HD 2021/1601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712129200)
+
 Yerel mahkemenin davaya konu icra takibi ile davacıdan talep edilen borcun finansal kiralama sözleşmesinden kaynaklanmadığına dair tespiti tamamen hatalı ve hukuka aykırı olduğu, T.C. İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı dosyasından talep edilen bedelin, davaya cevap dilekçesinde açıkça ortaya konulduğu üzere, taraflar arasında akdedilen ve davacının müteselsil kefil olarak imzaladığı finansal kiralama sözleşmesine konu aracın Motorlu Taşıt Vergi borcu ve yine sözleşmeye ilişkin noterlik masrafından oluştuğu, sözleşmeye aykırı olarak oluşturulmuş bir borcun söz onusu olmadığı, 2- Nitekim dosyada mübrez bilirkişi raporunda, dava dışı kiracı şirketin MTV borcu ve noterlik masrafı nedeniyle müvekkili şirkete takip tarihi itibariyle 1.328,31-TL borcunun bulunduğu ve finansal kiralama sözleşmesinin Kefalet Başlıklı 16.
 Maddesi uyarınca kiracının ödemekle yükümlü olduğu her türlü masraf için müşterek borçlu müteselsil kefilin sorumlu olacağının bilirkişi tarafından da tespit edildiği, 3- Kiracının devrini almaktan imtina ettiği finansal kiralama sözleşmesine konu araç için müvekkil tarafından ödenen MTV ve bu borcun kiracı ve kefillerine bildirilmesi adına yapılan noterlik masrafının, finansal kiralama sözleşmesinin 10.
 

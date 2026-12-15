@@ -38,6 +38,8 @@ Ankara 6. İcra Müdürlüğünün 2013/5160 esas sayılı dosyasında incelenme
 
 ## İstanbul BAM 45. HD 2024/1320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082128000)
+
 Makbuzların matbaa yazı karakterleri tutmadığı, davacının 3.000.000 TL ödemeli 04.10.1994 Tarihli Makbuz No:...'nin Kooperatif Makbuzlarındaki karşılığı 8.000.000 TL ödemeli (... adına) 25.08.1994 Tarihli Makbuz No:..., davacının 3.000.000 TL ödemeli 07.11.1994 Tarihli Makbuz No:...'nin Kooperatif Makbuzlarındaki karşılığı 10.000.000 TL ödemeli (... adına) 23.09.1994 Tarihli Makbuz No:..., davacının 4.000,000 TL ödemeli 14.12.1994 Tarihli Makbuz No:...'nin Kooperatif Makbuzlarındakı karşılığı 3.000.000 TL ödemeli (... adına) 26.10.1994 Tarihli Makbuz No:... olduğu, kooperatif makbuzlarında tahsilâtların ... tarafından Kooperatif kaşesi altında yapıldığı belirgin olduğu, fakat davacının elindeki makbuzlardati Kooperatif kaşesi altında tahsilâtın kimin tarafından yapıldığı ve kooperatif kaşesi üzerindeki imzanın kime ait olduğu belli olmadığı, yine davacı tarafından “... Konut Yapı Koop” kaşe ve imzalı adi bir belge sureti sunulduğu, okunaksız bir şekilde kaşe olup, Boğaziçi kaşeli ve imzalı olduğu değerlendirilen dosyada suret görüldüğü, 100.000.000 TL tutarın ... tarafından ödendiği yazılı olduğu, aslının incelenmesinde takdir mahkemeye ait olduğu tespiti yapılmıştır.
 Her ne kadar davacı tarafından ödeme yapıldığına ilişkin olarak sunulan makbuzların davalı kooperatif kayıtlarında yer almadığı gibi makbuz numaraların, kooperatif makbuz numaralarından ve içeriğinden farklı olsa da davacı vekili, tahsilâtları o dönemin kooperatif yetkilisi ...'nın yaptığını ve kaşe üzerindeki imzalarında ona ait olduğunu iddia etmiştir. 1163 sayılı Kooperatifler Kanunun 59/3. maddesinde; “ Yönetime veya temsile yetkili şahısların kooperatife ait görevlerini yürütmeleri esnasında meydana getirdikleri haksız fiillerden doğan zararlardan kooperatif sorumludur “, 62/3. fıkrada ise, “ Yönetim kurulu üyeleri ve kooperatif memurları , kendi kusurlarından ileri gelen zararlardan sorumludurlar “ hükmüne yer verilmiştir. Aynı yasanın 98. maddesi yollaması ile dava tarihi itibarı ile yürürlükte bulunan, 6762 sayılı TTK ‘nın 336. madddesi uyarınca, genel olarak yönetim kurulu üyeleri kooperatif adına yapmış oldukları sözleşme ve işlerden dolayı şahsen sorumlu değildir.
 
@@ -47,6 +49,8 @@ Her ne kadar 100.000.000 TL( eski para) ödemeye ilişkin belge aslı sunulmamı
 Buna göre dosyaya ibraz edilen belgelerin 1994 yılında düzenlendiği, ödemelerin o yıl içerisinde yapıldığı, davanın açıldığı tarih itibariyle 10 yıllık zamanaşımı süresi dolduğundan, haksız fiil hükümleri uyarınca ödemeden kaynaklı tazminat talebinin zamanaşımı nedeniyle reddine karar verilmesi gerektiği" gerekçesiyle ilk derece mahkemesinin kararı her ne kadar sonuç itibariyle doğru ise de tazminat talebi yönünden gerekçenin açıklanan nedenlerle yerinde olmadığından gerekçe yönünden hükmün düzeltilmesine karar verilmiştir.
 
 ## İstanbul BAM 45. HD 2024/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083803600)
 
 Kooperatif ana sözleşmesinin 39. maddesinde de bu hususlar tekrarlanmıştır.Somut olayda 14/04/2019 tarihli olağan genel kurulda alınan kararların iptali için 07/05/2019 tarihinde bir aylık hak düşürücü süre içerisinde dava açılmıştır.Davalı kooperatifin 14/04/2019 tarihli 2018 yılı olağan genel kurul toplantısında 9 no.lu gündem maddesinin b bendinde;"-3194 Sayılı İmar Kanununa eklenen geçici 16. madde kapsamında yapı kayıt belgesi başvurusu yapılması oylamaya sunuldu. Yapılan oylama sonucunda 3194 sayılı İmar Kanununa eklenen geçici 16.madde kapsamında yapı kayıt belgesi başvurusu yapılmasına ve bu başvuru için yönetim kurulunun sınırsız yetkili olmasına oybirliği ile karar verildi. -Tüm kooperatif ortakları tarafından 3194 Sayılı İmar Kanununa eklenen geçici 16. madde kapsamında yapı kayıt belgesi başvurusu yapılması için gerekli tutarın toplanması ve ortaklara sahip oldukları dairelerin metre karelerine bağlı olarak tüm kooperatif ortaklarının eşit olarak ödemesini ve ödemenin 15 Haziran 2019 tarihine kadar kooperatifin yeni açılacak banka hesabına yatırılarak bu tutar kooperatifin başka hiçbir gider ödemesinde kullanılmamasını ... ve ... tarafından önerildi.
 Divan başkanı bu öneriyi oylamaya sundu. Yapılan oylama neticesinde bu öneri 114 (YüzOnDört) kabul, 55 (ElliBeş) red oyu ile oy çokluğu ile kabul edildi." şeklinde karar alınmıştır.Toplantı tutanağında bu maddenin devamında; "Gündemin bu maddesinde 3194 sayılı İmar Kanuna eklenen geçici 16.madde kapsamında yapı kayıt belgesi başvurusu yapılması için kooperatif ortaklarından toplanacak olan tutarın birleşme protokolü 6.maddesi gereğince sadece 380 yüklenici kooperatif ortaklarınca ödenmesi, 128 arsa sahibi ortağı tarafından bu ödemelerin yapılmaması hukuki ve mahkemelerce tescil edilmiş yasal bir zorunluluktur. Alınan karar birleşme protokolüne aykırıdır. Bu bağlamda söz konusu bedelin tüm ortaklardan toplanması kararına dava açma hakkımız saklı kalmak şartı ile şerh koyuyoruz.
@@ -59,6 +63,8 @@ Kooperatifine bütün aktif ve pasifleri ile birlikte devrolunduğu, Sözleşmen
 H Ü K Ü M:Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075237000)
 
 Dava, kooperatif aidat alacağının tahsili için başlatılan ilamsız icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -75,6 +81,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı asillerin ist
 
 ## İstanbul BAM 45. HD 2024/1123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071061100)
+
 O halde, davalı kooperatifin defter ve kayıtları üzerinde usulüne uygun inceleme yapılarak, gerekirse ödeme yapılan dönemin kooperatif yöneticisi ,... ile davalı kooperatifin banka hesapları incelerek, davalı kooperatifin gerek üyelerinden gerekse alacaklısı olduğu dava dışı şahıs ve kurumlardan alacaklarını ne şekilde tahsil ettiği, tüm ödemelerin davalı kooperatif hesabına yapılıp yapılmadığı, ... hesabına, kooperatif alacaklarına ilişkin dava konusu alacak dışında ödemeler yapılıp yapılmadığı araştırılarak hasıl olacak sonuca göre söz konusu ödemenin kooperatif adına yapıldığı tespit edilmesi durumda, davacılarca yapılan ödemelerin hangi borca istinaden ( aidat borcu ve faizden kaynaklanıyorsa hangi döneme ilişkin oldukları, yada aidat harici hangi alacağa ilişkin) yapıldığı davalı vekilince açıklattırılarak, söz konusu döneme ilişkin genel kurul kararları ve ödeme belgeleri ve davalı kooperatif defter ve kayıtları üzerinde inceleme yapılarak söz konusu borca ilişkin diğer ortaklardan da tahsil edilip edilmediğini, dolayısı ile eşitliğe aykırı hareket edilip edilmediği araştırılarak sonucuna göre karar verilmelidir.
 Kabule göre de davalının ıslaha karşı zamanaşımı itirazının ıslah tarihi itibariyle 5 yıllık zamanaşımı süresi dolmadığından reddine karar verilmiş ise de TBK 147/3 (818 Sayılı BK’nın 126/4. Maddesi ) maddesinde düzenlenen 5 yıllık zamanaşımı süresi, bir ortalık sözleşmesinden doğan ve ortakların birbirleriyle veya kendileri ile arasındaki alacaklar için geçerlidir. Somut olayda dava konusu alacak ise davacılarce ileri sürülen sebebe göre, herhangi bir kooperatif borcundan kaynaklanmayan, sebepsiz zenginleşme hükümleri uyarınca haksız yere ödenen bedele ilişkin olup zamanaşımı süresi yönünden uygulanması gereken Türk Borçlar Kanunu'nun 82. Maddesidir. TBK 82.
 
@@ -83,6 +91,8 @@ Maddesinde, sebepsiz zenginleşmeden doğan istem hakkı, hak sahibinin geri ist
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 7. Asliye Ticaret Mahkemesi'nin, 2018/1262 Esas, 2021/338 Karar ve 17/03/2021 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 bendi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049645700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı davalıdan cari hesap alacağı bulunduğunu belirterek takipte bulunmuş, itiraz üzerine itirazın iptaline karar verilmesini talep etmiştir. Taraflar arasındaki imzalanan taşıma hizmeti sözleşmesinin tahakkuk ve ödeme başlıklı 5. maddesinde' ödemelerin davalı şirketin hesabına veya davalı şirketçe bildirilen bankaya yapılmak sureti ile gerçekleşeceğine ilişkin'' sözleşme maddesi yer almaktadır.
 
@@ -100,6 +110,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyar
 
 ## Kayseri BAM 6. HD 2024/889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025544000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkeme kararında; "... Yargılama sonunda tüm dosya kapsamına göre; Kooperatifler Kanunu'nun geçici 11.
 
 …
@@ -114,6 +126,8 @@ Maddesinde: dönemsel edimlerden biri için, alacaklı tarafından çekince beli
 H.D 2024/583 Esas 2024/705 Karar, 2024/584 Esas 2024/710 Karar, 2024/142 Esas 2024/224 Karar, : 2023/2395 Esas 2024/31 Karar, 2023/2396 Esas 2024/88 Karar...)Dairemizin benzer olaylarda verdiği karardaki tespitler dikkate alındığında; davacı kooperatifin 28.02.2011 - 31.05.2022 tarihleri arasını kapsar şekilde davalıdan aidat alacağı talep edebileceği sabit olup mahkemece Dairemizin istikrar buluna kararları doğrultusunda 28.12.2023 tarihli ek rapor aldırılmıştır. Rapor incelendiğinde;
 
 ## İstanbul BAM 45. HD 2024/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037443200)
 
 Dava kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -132,6 +146,8 @@ Genel kurulca açık yetki verilmedikçe ya da benimsenmedikçe, 1163 sayılı K
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KISMEN KABULÜ ile İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 2018/1168 E. 2020/60 K. Sayılı 05/02/2020 tarihli kararının 6100 sayılı HMK'nun 353/1.b.2 maddesi uyarınca KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 45. HD 2024/381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014814300)
 
 Dava kooperatif genel kurul kararının iptali istemine ilişkindir.
 

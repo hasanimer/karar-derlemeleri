@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2026/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196457600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka tarafından davalı ... Grup Tütün Mamülleri Pazarlama Gıda Nakliyat Turizm İnşaat Sanayi ve Ticaret Limited Şirketi'ne kredi kartı, kredi tesis ve ek hesap tahsis edilerek kullandırıldığını, tesis edilen kredi/kredi kartı ve ek hesap sonucu 30/09/2013 tarihinde davalı şirket ile müvekkili banka arasında Kredi Genel Sözleşmeleri düzenlendiğini ve davalı şirkete iletildiğini, düzenlenen Genel Kredi Sözleşmesi'nin "Kredi Türleri ve Kredi Limitinin Kapsamı" başlıklı 3.
 
 …
@@ -47,6 +49,8 @@ Hal böyle olunca, davacı alacaklı bankanın doğrudan müteselsil kefile baş
 Ankara 8. Asliye Ticaret Mahkemesi'nin 07/02/2023 tarih ve 2022/201 Esas 2023/63 Karar sayılı kararının davalı ... ... hakkında dava yönünden HMK'nın 353/(1)-b.2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2026/128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192693800)
 
 Davalı vekili istinaf dilekçesinde özetle;-Dava konusu şirketin, kağıt üzerinde tarafınca kurulmuş gözükse de aslında abisi...'e ait olduğunu, şirketi abisine devretmek istediğinde de abisinin borcu olduğunu söyleyerek şirketi üzerine almayacağını söylediği için şirket devredilemediğini, Şirketin ticari işleriyle herhangi bir alakası olmadığını, İstanbul 14. Asliye Ceza Mahkemesi'nin 2017/342 EB.
 
@@ -79,6 +83,8 @@ Açıklanan nedenlerle; ilk derece mahkemesi kararı usul ve yasaya uygun bulund
 
 ## İstanbul BAM 3. HD 2025/2648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178827200)
+
 Yapılan teknik inceleme ve değerlendirmeler sonucunda;
 Taraflar arasındaki teknik uyuşmazlığın; davalının kendi bilgisi ve onayı olmaksızın düzenlendiğini belirttiği sözleşmenin geçerli olup olmadığı ile, sözleşmenin geçerli olarak kabul edilmesi halinde davalının cayma bedeli faturalarından sorumlu olup olmadığının tespit edilmesi noktalarında toplandığı; sözleşmenin doğru ve geçerli olarak kabul edilmesi halinde, takdiri sayın Mahkemede olmak üzere, davalının sözleşmenin nasıl feshedileceğine dair sözleşmede açıkça tanımlanan usuller dışında tedarikçi değişikliğine giderek feshetmesinin sözleşmenin ilgili maddesi gereği cezai koşul doğuran bir eylem olarak değerlendirilmesi gerektiği; cezai koşul faturalarının, sözleşmede tanımlandığı şekilde, dönem faturalarının toplamı olarak doğru şekilde tahakkuk ettirildiği, dayanak olan dönem faturalarının da sözleşmede tanımlanan yönteme göre hesaplanmış aktif enerji bedeli birim fiyatı ile tahakkuk ettirilmiş doğru ve geçerli faturalar olduğu; dava konusu faturalardan ... no.lu tesisat için düzenlenen reaktif enerji bedeli faturasının yalnızca bu tesisat için uygun değerlerde kompanzasyon yapılmadığını gösterdiği ve bu bedelin davalı-alıcıya tahakkuk ettirilmesinin sözleşmeye uygun olduğu
 yönünde görüş ve kanaate varılmıştır. Davalı ...’ nın Kefaleti Yönünden; Taraflar arasında akdedilen 20.03.2021 tarihli sözleşmenin 13.sayfasının kefaletname bölümünde;
@@ -95,6 +101,8 @@ Kefalet, sözleşmesi incelendiği ise; bahse konu sözleşmenin kefil tarafınd
 Dava konusu faturalardan 3 tanesinin sözleşmenin davalı-alıcı tarafından tedarikçi değişikliğine gidilmesi sebebiyle fesih edilmesinden kaynaklı olarak, yine sözleşmede belirlenen usulle tahakkuk ettirilmiş cezai şart faturaları olduğu anlaşılmaktadır. Dolayısıyla, sözleşmede feshin nasıl olacağı açıkça belirlenmiş olmakla, davalı tarafın sözleşmeyi bitim tarihinden önce üstelik yazılı bildirim yapmaksızın feshetmesinin sözleşmenin ilgili hükümlerine aykırılık teşkil ettiği kesin olarak anlaşılmaktadır. Bu durumda, kefalet konusundaki hukuki değerlendirmeler sayın Mahkemenin takdirinde olmak üzere, teknik açıdan doğru ve geçerli olarak kabul edilmesi gerektiği kanaatine varılan sözleşmenin nasıl feshedileceğine dair sözleşmede açıkça tanımlanan usuller dışında tedarikçi değişikliğine giderek feshetmesinin sözleşmenin ilgili maddesi gereği cezai koşul doğuran bir eylem olarak değerlendirilmesi gerektiği yönünde görüş ve kanaate varılmış olur. Taraflar arasındaki sözleşmenin 7.1 maddesinde gecikme durumunda aylık %.5 oranında faiz uygulanmasının da kararlaştırıldığı görülmektedir.
 
 ## Kayseri BAM 6. HD 2025/2234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181491200)
 
 Davalılar ...ve ...vekili cevap dilekçesinde özetle; müvekkillerinin davacı bankaya bu tutarda borcunun bulunmadığını, kefiller açısından Borçlar Kanunu'na göre geçerli kefalet olmadığını, davacı bankanın asıl borçlu ile olan iş ve işlemlerinde, kefillerin durumlarını ağırlaştıran işlemler yaptığını, bu işlemler için müvekkillerinden ve eşlerinden usulüne uygun rıza alınmaması nedeniyle müvekkillerinin borçtan sorumlu tutulamayacağını, hesabın kat edilmediğini, borcun muaccel hale gelmediğini, davacı tarafından dava dilekçesinde dile getirildiği üzere, asıl borçlu şirket tarafından 4 adet GKS imzalandığını, her bir kredinin borcunun, yeni çekilen kredi tutarından kapatıldığını, dolayısıyla GKS'lere konu borcun sona erdiğini, alacaklının bildirim yükümlülüğünü yerine getirmediğini, temerrüt faizi işletilmesi için gerekli şartların oluşmadığını, talep edilen faizin hukuka aykırı olduğunu beyan ederek davanın reddine, davacı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -116,6 +124,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 03/06/2025 tari
 
 ## İstanbul BAM 12. HD 2025/2172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186582100)
+
 Dava, kredi faiz oranının fahiş olması nedeniyle fazladan tahsil edilen tutarın istirdatı talebine ilişkindir.
 
 …
@@ -128,6 +138,8 @@ Bank'ın kredi evraklarını Arşivde yerinde incelenmiş olup davadışı asıl
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174678800)
 
 Davalılar cevap dilekçesinde özetle; davacı banka ile Genel Kredi ve Teminat Sözleşmesinin imzalandığını, sözlemeye istinaden bankaya ... adına kayıtlı bulunan ... ili ... ilçesi ... Mah. ... ada 5 parselde kayıtlı 18 nolu bağımsız mesken ipotek olarak verildiğini, ipotek çözümlenmeden banka tarafından müvekkilleri aleyhine ....
 
@@ -149,6 +161,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 İcra Müdürlüğü'nün 2019/7209 Esas sayılı dosyasında paraya çevrilen ipotek bedelinden, dava tarihinden sonra 11/09/2020 tarihinde davacıya ödenen 205.767,25.TL'nin infaz sırasında dikkate alınması gerektiği ve bu haliyle davanın kısmen kabul kısmen reddine dair ilk derece mahkemesince verilen kararın usul ve yasaya aykırı bir yön bulunmadığı, davacı vekilinin istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 12. HD 2025/2073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186673200)
 
 GEREĞİ DÜŞÜNÜLDÜ : Davacı alacaklı bankanın genel kredi sözleşmesi ve kat ihtarına dayalı ihtiyati haciz talebi asıl borçlu bakımından kabul edilerek asıl borçlu ... Ecza Deposu AŞ yönünden ihtiyati haciz talebinin kat edilen ihtara dayalı olarak toplam 21.137.500-TL üzerinden kabulüne; kefiller , ...
 İlaç Sanayi Ve Ticaret AŞ, ... ... yönünden TBK'nın 586. maddesi uyarınca ihtarın sonuçsuz kalması şartının gerçekleştiğine ilişkin asıl borçluya çıkartılan ihtarnamenin tebligat şerhinin sunulmadığı, bu haliyle müteselsil kefil hakkında başvuru koşullarının oluşmadığı, mahkemenin ihtiyati haciz talebini değerlendirmek üzere belge toplamak zorunda olmayıp kendisine sunulan belgeler ile değerlendirme yapılacağı gerekçesi ile red edilmiştir.İhtiyati haciz isteyen alacaklı vekili; ihtiyati hacze başvuru esnasında UYAP üzerinden gönderilen evrak sayısında kısıtlama olduğu ve dilekçe ekinde en fazla 5 adet ek gönderilebildiği Mahkemenizin bilgileri dahilinde olduğunu, başvuru dilekçesi ekinde kredi sözleşmelerine (2 adet), ticaret sicil kayıtlarına (2 adet) ve ihtarname suretine (1 adet) yer verildiğini, kısıtlamaya takılan ihtarname tebliğ şerhleri ve borçlular hakkında icra takibi başlatıldığını gösterir UYAP ekran görüntüsüne ise, vekaletname ekinde yer verilmek durumunda kalındığını, hal böyle olunca esasen davanın açılış anında dosyaya sunulan tebliğ şerhlerinin mahkemenin gözünden kaçtığının anlaşıldığını, yalnızca UYAP üzerinden yapılacak bir incelemede görülebilecek olan bu
@@ -175,6 +189,8 @@ Kredi hesabının kat edilmesi, kredi sözleşmesinden kaynaklanan alacağın mu
 
 ## İstanbul BAM 12. HD 2025/1958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183950400)
+
 Dava; genel kredi sözleşmesi nedeniyle oluşan kredi kartı, kredili mevduat hesabı ve taksitli ticari kredi bakiyesinin tahsili için davalılar aleyhine başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 Davalı ... terekesinin iflas hükümlerine tasfiyesine karar verildiğinden elde ki dava kayıt kabule dönüşmüştür. Mahkemece: terekenin tasfiyesine alınan karar neticesi beklenilmiş yargılamaya tereke temsilcisi huzurunda devam edildiği anlaşılmakla bu yolda usulü bir eksiklik bulunmamaktadır. Terekenin iflâs hükümlerine göre tasfiye edilmesinde, doğrudan doğruya iflâs hükümleri uygulanır. Zira, terekenin iflâs hükümlerine göre tasfiyesini düzenleyen 180 madde de " Reddolunan mirasların tasfiyesi sekizinci bap hükümlerine göre ait olduğu mahkemece yapılır."düzenlenmiştir.Terekenin tasfiye edilmesinde, sulh hukuk mahkemesi yetkili olduğundan, tasfiye memurlarının yaptığı işlemlere karşı başvuruda bulunmak; sıra cetveline karşı yapılan itirazları incelemek, iflâs usulü ile tasfiyenin son bulduğuna karar vermek konusunda yetkili mercii sulh hukuk mahkemesidir.
@@ -186,6 +202,8 @@ banka kayıt ve defterleriyle ispatlandığı anlaşıldığından aksi yöndeki
 Davalı ...Tereke İdare Memuru vekilinin istinaf başvurusunun HMK nın 353(1)/b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188378300)
 
 İİK'nın 257. maddesi uyarınca ihtiyati haciz kararı verilebilmesi için alacağın muaccel ve rehinle temin edilmemiş olması gerekmektedir.İİK'nın 265.maddesine göre, ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı itiraz edilebilecektir.İİK'nun 50. maddesinin birinci fıkrasına göre; HMK'nın yetkiye ilişkin hükümleri, para ve teminat alacaklarına dayalı takiplerde kıyas yolu ile uygulanır. Konusu para ve teminat alacaklarına ilişkin davalarda yetki, genel yetki kuralına göre çözümlenir. HMK’nun 6. maddesine göre genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir.HMK’nun yetki sözleşmesini düzenleyen 17. maddesinde ise; "Tacirler veya kamu tüzel kişileri, aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında, bir veya birden fazla mahkemeyi sözleşmeyle yetkili kılabilirler. Taraflarca aksi kararlaştırılmadıkça, dava, sadece sözleşmeyle belirlenen bu mahkemelerde açılır" düzenlemesine yer verilmiştir. Görüldüğü üzere, yetki sözleşmesi düzenleyebilecek şahıslar sadece tacirler veya kamu tüzel kişileri olarak belirlenmiştir.
 Söz konusu düzenleme uyarınca yetki sözleşmesi yapılmasında, tarafların tacir veya kamu tüzel kişisi olmasının aranmasıdır. Diğer bir anlatımla, maddedeki tacirden anlatılmak istenen, işin ticari nitelikte olması değil, tarafların kanunlarda tacir olarak tanımlanan kişiler olmasıdır. Ancak TTK'nın "Teselsül karinesi" başlıklı 7. maddesine göre: İki veya daha fazla kişi, içlerinden yalnız biri veya hepsi için ticari niteliği haiz bir iş dolayısıyla, diğer bir kimseye karşı birlikte borç altına girerse, kanunda veya sözleşmede aksi öngörülmemişse müteselsilen sorumlu olurlar. Ticari borçlara kefalet hâlinde, hem asıl borçlu ile kefil, hem de kefiller arasındaki ilişkilerde de birinci fıkra hükmü geçerli olur.

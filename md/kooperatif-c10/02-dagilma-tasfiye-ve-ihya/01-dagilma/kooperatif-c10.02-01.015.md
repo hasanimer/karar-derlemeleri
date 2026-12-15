@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627398100)
+
 İptal davası şartlarından birisi, alınan kararlara, karşı oy verilmiş olması ve alınmış bulunan kararın altında muhalefet şerhinin tutanağa geçirilmiş olması şartıdır. Konut Yapı Kooperatifi Tip Anasözleşmesinin 38. maddesinde aynı şekilde genel kurul kararlarının iptali düzenlenmiştir.Davacının iptalini talep ettiği gündemin 4. maddesinde, yönetim ve denetim kurulu üyelerinin ibrası ile ilgili olup davacının 1 red oyuna karşı yönetim ve denetim kurulu üyeleri oy çokluğu ile ibra edilmiştir. Bilirkişi raporunda ayrıntılı şekilde belirtildiği üzere yıllık çalışma raporunun yönetmeliklere uygun hazırlanmadığı ve raporda kendisi ile ilgili yanıltıcı bilgi verilmesi nedenlerinin iptal nedeni olmadığı, Yargıtay uygulamalarının da bu yönde olması nedeniyle davacı vekilinin reddedilen gündem maddesine dair istinaf başvurusunun isabetli olmadığı kanaatine varılmıştır. İptali istenen 5-c maddesi ise yukarıda ayrıntılı şekilde yer verildiği üzere, anasözleşme değişikliği yapılması için yönetime yetki verilmesi oylaması sonucunda verilen yetkiye dairdir. Kararda, anasözleşme değişikliği için gerekli işlemleri yapmak için yönetim kuruluna oy çokluğu ile yetki verildiği belirtilmiştir.
 1163 sayılı Kooperatifler Kanunun beşinci bölümünde, kooperatif organları üst başlığı altında genel kurul, 42. maddede yetkileri düzenlenmiştir. 42/2. fıkrada, genel kurulun devir ve temlik edemeyeceği yetkileri arasında “1”.sırada, anasözleşme değiştirmeye yer verilmiştir.Somut davada, anasözleşmenin değişikliği için gerekli işlemleri yapmak üzere yönetim kuruluna yetki verilmiştir.Anasözleşmeyi değiştirmek yetkisi devir ve temlik edilmemiştir. 1163 sayılı KK’nun 51/2. fıkrada, kooperatifin dağılması veya diğer bir kooperatifle birleşmesi ve anasözleşmenin değiştirilmesi kararlarında fiilen kullanılan oyların 2/3 ü çoğunluğu gerekli olduğu, anasözleşmede, bu kararların alınması için oy çoğunluğu hakkında daha ağır hükümler konabileceği belirtilmiştir.
 
@@ -30,6 +32,8 @@ Yasanın düzenlemesi emredici niteliktedir. Ağırlaştırılmış nisapta kabu
 Gündemin 7. maddesinde yer verilen ihraç işlemi yapılması ise yasa ve anasözleşme ile sınırlandırılmış bir yetki olup bu yetkinin genel kurul kararı ile genişletilmesi mümkün olmadığından, kanuna ve anasözleşmeye uygun düşmeyen gündemin 5-c ve 7. maddelerinin iptali kararında bir isabetsizlik olmadığı kanaatine varılmıştır.Açıklanan nedenlerle ve özellikle 1163 sayılı Kooperatifler Kanunu ve yukarıda belirtilen TTK ‘nın ilgili hükümleri gereğince, mahkeme tarafından bilirkişi raporu kapsamında genel kurulda alınan ve dava konusu yapılan gündem maddelerinin iptali talebinin kısmen kabulünde usul ve yasaya aykırılık bulunmadığı kanaatine varıldığından, davacı vekili ve davalı vekilinin istinaf başvurusunun reddine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2021/150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640884400)
 
 Kooperatif üyeliği istifa, ihraç, devir ve ölüm hallerinde sona ermektedir. Yargıtay 11. Hukuk Dairesinin 1993/3491-5528 E.K sayılı 16/09/1993 tarihli ilamında; ortağın çıkma bildirimi yapmaksızın yatırdığı paranın iadesi ile üye olmadığının tespiti talebini, çıkma iradesinin açıklanması şeklinde yorumlamış, Yargıtay 11. Hukuk Dairesinin 1977/5265-5401 E.K sayılı 08/12/1977 tarihli ve 1993/5683-200 E.K sayılı 19/01/1993 tarihli ilamlarında ise; kooperatiften çıkmanın, çıkma kararı ile olabileceği gibi buna yönelik eylem ve işlemlerin yapılmasıyla da gerçekleşebileceği, bu bağlamda ortağın yatırdığı aidatları geri almasının kooperatiften çıkma anlamına geleceği kabul edilmiştir. Davalı ..., İstanbul 3. Tüketici Mahkemesine 21/03/2005 tarihinde açtığı davada, daire devir sözleşmesi kapsamında satın aldığı dairenin kendisine sözleşme gereğince halen teslim edilmemesi nedeniyle dairenin bedelinin ödenmesi talebini aynı zamanda davalı kooperatife de yöneltmiş olduğundan, bu talebin çıkma iradesi mahiyetinde olduğunun kabulü gerekmekte ve İstanbul 3.
 Tüketici Mahkemesi dosyası kapsamında dava dilekçesi tebliğ edilemediğinden cevap dilekçesinin verildiği 09/08/2005 tarihinde, davalının kooperatif üyeliğinden çıktığının kabulü gerekmektedir. Davalının 30/04/1997 tarihinden 09/08/2005 tarihine kadar kooperatif üyesi olduğu sabit olup, taşınmaz tahsis edilmediğinden ve açmış olduğu dava neticesinde ödediği bedelin iadesine karar verildiğinden, bu durumda belirtilen tarihler arasında inşaat finansmanı ve alt yapı giderlerinden değil sadece kooperatifin genel gider kalemlerinden sorumludur. İlk derece mahkemesince bilirkişi heyetinden alınan kök raporda özetle; davalının 30/04/1997 tarihinde 53 nolu yönetim kurulu kararıyla ve devir suretiyle kooperatif ortağı olduğu, davalının istifa niteliğindeki beyanları ile İstanbul 3.
@@ -41,6 +45,8 @@ Tüketici Mahkemesinden verilen ve kesinleşen karara göre davalının kooperat
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.2 bendi gereğince KABULÜ ile Bakırköy 1. Asliye Ticaret Mahkemesinin 2014/386 E. 2017/817 K. sayılı 20/11/2017 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 17. HD 2020/1924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601827200)
 
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili davasıdır.
 
@@ -63,6 +69,8 @@ Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca ... Müdürlüğünce 24/0
 Türk Ticaret Kanunu'nun Geçici 7. maddesinin 15. bendine göre, "Ticaret sicilinden kaydı silinen şirket veya kooperatifin alacaklıları ile hukuki menfaatleri bulunanlar haklı sebeplere dayanarak silinme tarihinden itibaren beş yıl içinde mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebilir." İhyası talep edilen şirket adına kayıtlı taşınmaz bulunduğundan davacının işbu davayı açmakta hukuki yararının bulunduğu anlaşılmıştır.
 
 ## İstanbul BAM 17. HD 2020/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575384100)
 
 …
 
@@ -109,6 +117,8 @@ Bu durumda; davacı kooperatif yönetim kurulu başkanına kooperatifi idare ve 
 
 ## İstanbul BAM 17. HD 2019/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496407400)
+
 İLK DERECE MAHKEMESİ KARARI;İlk derece mahkemesince, davacının 8588,36 TL takipten doğan istirdat alacağı ve 4,501,47 TL aidat iade alacağı bulunduğu gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -125,6 +135,8 @@ Davacının bu tarihten itibaren kooperatife aidat ödeme yükümlülüğü de s
 olduğu aidatları geri isteme hakkına sahip olduğu, buna göre, davacının istifasından sonraki tarih olan Temmuz 2011'den itibaren aidat alacağı yönünden davacının icra takibinde bulunduğu Kadıköy ....İcra müdürlüğünün.... esas sayılı dosyaya yaptığı 8.588,36 TL'lik ödemeyi istirdaten talep edebileceği, bunun dışında ayrıca 140 no.lu ortaklık için ödenen 3.786,00 TL ve 149 no.lu ortaklık için ödenen 3786,01 TL toplamı 7.572,01 TL aidat parasından, düşülecek 3.070,54 TL genel gider payının mahsubuyla 4.501,47 TL aidat iade alacağı bulunduğu tespiti yapılmıştır. İstanbul Anadolu 3. Asliye Ticaret Mahkemesi 2014/1072 E. 2014/618 K.sayılı davada kabulüne karar verilen kısım yine istifadan sonra ödenmek zorunda kalınan miktar olduğundan, incelemesi yapılan dosyada kabulüne karar verilen 4.501,47 TL'nin istifa öncesi yapılan ödemelere ilişkin olması nedeniyle mükerrer tahsilata sebep olunacağına dair iddia yerinde görülmemiştir.Sonuç olarak yukarıda yapılan açıklamalar ışığında, ilk derece mahkemesince verilen karar, esas ve usul yönünden hukuka uygun olduğundan, davalı vekilinin istinaf başvurusunun HMK 353.1.b.1 maddesi gereğince esastan reddine dair aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2018/1606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444079100)
 
 Davacı vekili, 14.12.2015 tarihli dava dilekçesinde, Kocaeli İli İzmit İlçesinde faaliyet gösteren davalı kalkınma kooperatifinin 1163 sayılı Kooperatifler Kanunu kapsamında 04.09.1995 tarihli ana sözleşmeye istinaden T.C Tarım ve Köyişleri Bakanlığı’nın onayları ile kurulduğunu, kooperatif ortakları ve yönetim kurulu üyelerinin imzaları ile tanzim edilmiş kooperatifin feshi talepli dilekçenin İl Müdürlüğüne sunulduğunu, dilekçede kooperatifin en son 2013 yılında toplantı yaptığı, 2014 yılındaki genel kurul toplantısına katılan olmadığı için divan teşekkülünün dahi sağlanamadığı , Kooperatif ortak ilişkisi kalmadığı belirtilerek kooperatifin kapatılmasının talep edildiğini, Kooperatifler Kanunun 90. maddesi gereğince düzenlenen 25.09.2014 tarihli raporda, kooperatif ortakları ile yapılan görüşmelerden ,kooperatifin 2004 yılında kırsal alanda sosyal destek projesi kapsamında uyguladığı süt sığırcılığı projesi süresince sadece ilk yıllarda faal olduğu , kooperatifin daha sonraki yıllarda herhangi bir faaliyette bulunmadığı gibi bundan sonrada bir çalışma yapamayacaklarını. bu nedenle fesih talebinde bulunduklarını, anlaşılacağı üzere 2013 yılında yapılan genel kurul toplantısından bu
 yana kooperatif genel kurul toplantılarını gerçekleştiremediğini ve herhangi bir faaliyette bulunmadığını , Kooperatifler Kanunun 81. maddesinde kooperatifin dağılma nedenleri arasında amacına ulaşma imkanı bulunmadığının ilgili Bakanlıkça tespiti halinde mahkemeden alacağı kararla dağılacağının düzenlendiğini, yasanın 98. maddesi ile TTK ‘ daki A.Ş lere atıf yapıldığını, A.Ş nin sona erme ve tasfiye başlıklı 529 ve 530. maddeler ile kooperatif ana sözleşmesinin 111. maddesi incelendiğinde dağılma sebeplerinin gerçekleştiğinin açık olduğunu iddia ederek, kooperatifin feshine ve tasfiye işlemleri için kooperatife tasfiye heyeti atanmasına karar verilmesini talep ve dava etmiştir.
@@ -146,6 +158,8 @@ Dosya kapsamından ve özellikle Kocaeli Ticaret Sicil Müdürlüğünün 05.10.
 Taraflar arasında, kooperatifin geçici madde ile sicilden re’sen terkin edilerek tüzel kişiliğinin sona erdiği, ancak hakkında başlatılan icra takip dosyası nedeni ile tasfiyenin gerçek anlamda gerçekleşmediği ve davacı bakanlık tarafından Kooperatifler Kanununa göre iş bu davanın açıldığı , mahkemenin kooperatifin TTK 547 maddesini gözeterek ihya kararı vermiş olması konularında herhangi bir uyuşmazlık yoktur. Uyuşmazlık, yargılama giderlerinden davacının sorumlu olup olmadığıdır.
 
 ## İstanbul BAM 17. HD 2018/642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/399154000)
 
 Davacı kooperatifin 48 no.lu ortağı olan davalı, genel kurul kararlan doğrultusunda ödenmesi gereken parasal ödemeleri yapmaması nedeniyle, aleyhine İstanbul... İcra Müdürlüğünün...
 

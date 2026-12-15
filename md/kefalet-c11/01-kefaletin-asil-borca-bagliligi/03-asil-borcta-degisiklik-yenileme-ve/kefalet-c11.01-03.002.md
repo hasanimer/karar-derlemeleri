@@ -80,6 +80,8 @@ Finansal Yeniden Yapılandırma Başvuru Tarihi olan 10/06/2020 itibariyle Alaca
 
 ## Sakarya BAM 7. HD 2026/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204129900)
+
 Davacı vekili dava dilekçesinde özetle; Türkiye İş Bankası Maltepe Şubesi ile Amasyalı Yapı İnşaat San. ve Tic. Ltd Şti. arasında 15.12.2009 tarihinde ... referans numarası ile 830.980,00.-TL için Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalanarak Krediler kullandırıldığını; davacı, eşi ... ve oğlu ...'nın söz konusu sözleşmeye kefil olarak imza attığını, faiz oranlarının tek haneli yıllık rakamlara düşmesi nedeniyle alacaklı bankanın borç muaccel olmadan kredilerin ivedi geri ödenmesini talep ettiğini, devamında müvekkiline ve diğer borçlulara Kartal 11.nci noterliğinin 27.08.2010 gün ... yevmiyeli numaralı ihtarnamesi ile Türkiye İş Bankasına olan borçların ödenmesini istediğini, alacaklı İş Bankasının kötü niyetli olduğunu, Kadıköy 2.
 
 …
@@ -114,6 +116,8 @@ Bu durumda her ne kadar mahkemece, takip konusu borcun ilk krediden (1002 nolu h
 
 ## İstanbul BAM 14. HD 2025/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188504200)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkili davacı tarafından davalı ...'in müşterek ve müteselsil kefaletiyle ...Şti. lehine açılan ve kullandırıları kredi hesaplarının 30.04.2019 tarihi itibariyle kapatıldığını, kredi hesaplarının kapatıldığı ve borcun ödenmesi gerektiği hususlarını içeren ihtarın Gebze... Noterliğinin 02.05.2019 tarih ve ... yevmiye numaralı ihtarnamesi ve ekinde hesap özeti ile borçlulara tebliğ edildiğini ancak ödeme yapılmadığını, borçlular ... ve ...Şti.aleyhine İstanbul 34.
 
 …
@@ -133,6 +137,8 @@ HMK'nın 353/1.b.2. maddesi uyarınca davalı vekilinin istinaf başvurusunun k�
 
 ## İstanbul BAM 43. HD 2025/2037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191142300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince ihtiyati haciz talebi hakkında yapılan inceleme ve değerlendirme sonunda, "Mahkememizin 19/11/2024 tarihli ara kararı ile ihtiyati haciz kararının değerlendirildiği ve BAM 43 HD'nin 2025/81 esas 2025/84 karar sayılı ilamı ile İstinaf incelemesinden geçtiği ve mevcut koşullarla bu aşamada bir değişiklik olmadığı görülmekle yeniden talep edilen ihtiyati haciz talebenin reddine şeklinde Mahkememizin 14/10/2025 tarihli celsesinde karar verildiği, İİK 257 ve 258.maddeleri gereğince ihtiyati haciz talebinde bulunanın talep dilekçesindeki iddiaları, belge asıllarının ibraz edilmediği, şu aşamada yaklaşık ispat koşulunun oluşmaması nedeniyle ihtiyati haciz isteminin reddine, ..." karar verilmiştir.
 
 …
@@ -145,6 +151,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 İhtiyati haciz talep eden davacı ... A.Ş. vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/1489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179989700)
 
 Dava, genel kredi sözleşmesi kapsamında alacağın tahsili istemi ile yapılan takibe vaki itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davacının davasının kısmen kabulüne fazlaya ilişkin talebin reddine karar verilmiştir.
 
@@ -159,6 +167,8 @@ sözleşmesi ve ödeme planında geçerli taksitlere uyulmadığı taktirde icra
 
 ## İstanbul BAM 12. HD 2025/1407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176297400)
+
 Kredilerin Sınıflandırılması ve Bunlar İçin Ayrılacak Karşılıklara ilişkin Usul ve Esas Hakkında Yönetmeliğin 4. maddesi uyarınca '' Bankalar , yurt dışı şubeleri dahil, kredilerini yönetmelik esaslarına göre sınıflandırarak izlemek zorundadır.'' 17/03/2020 tarihli 8948 sayılı karar ile düzenlenen süreler bankaların kredilerini sınıflandırmasına yönelik bankalara getirilmiş süreler olup, genel kredi sözleşmesi ile krediden faydalanan borçlu ve kefillere yönelik bir düzenleme değildir.Davacı banka ile dava dışı şirket arasında 20/05/2013 tarihli 4.100.000-TL tutarlı genel kredi sözleşmesi imzalandığı, davalılar sözleşmede 4.100.000.-TL limitle sorumlu olmak üzere müteselsil kefil olarak yer aldıkları ,hükme esas alınan bilirkişi raporunda; bankanın ödenmeyen spot kredisinin kapatıldığı ve yeniden yapılandırıldığı kredinin 6 aylık % 12 akdi faiz oranı üzerinden takside bağlandığı, ,genel kredi sözleşmesinin 43.18 maddesine göre "kredili mevduat hesapları için uygulanan kredi faiz oranına 20 puan ilavesiyle" bulunacak faiz oranı üzerinden temerrüt faizi tatbik edileceği, buna göre temerrüt faiz oranının kredili mevduat faiz oranı olan %21,48'e 20 puan ilavesiyle % 41,48 olarak tespit
 edildiği,11.01.2021 kat tarihinde 173.503,98- TL(155.449,20 TL si asıl alacak ve 14.443,82-TL akdi faiz ,3610,96 BSMV) asıl alacak bulunduğu , davalıların 18/01/2021 tarihinde temerrüde düştükleri temerrüt tarihinden 22/06/2021 takip tarihine kadar yıllık % 41,48 TL faiz oranı üzerinden hesaplanan temerrüt faizinin ilavesi sonucunda takip tarihi itibariyle davacı bankanın davalılardan 173.503,98- TL asıl alacak, 31.692,90- TL işlemiş faiz, 1.584,64- TL gider vergisi, 730,67 -ihtar masrafı, 132,62 TL faiz ve 6,63 TL gider vergisi olmak üzere toplam 207.651,44 TL alacak talep edebileceği hesaplanmıştır.Bilirkişi raporu denetlenebilir ve hüküm vermeye elverişlidir.
 
@@ -169,6 +179,8 @@ Bilirkişi raporunda kredinin türü spot kredi olmasına ve Haziran 2020 tarihi
 Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149813900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı ... firması arasında imzalanan Genel Kredi Sözleşmeleri ve Limit Artırımı Sözleşmelerine istinaden adı geçen şirkete TL ve döviz kredileri açıldığını ve kullandırıldığını, davalıların ise bu sözleşmeyi müşterek borçlu müteselsil kefil sıfatıyla imzalayarak borcun sorumluluğunu üstlendiklerini, kredi borcunun ödenmemesi sebebiyle hesabın kat edilerek davalılar hakkında İskenderun İcra Müdürlüğü'nün 2019/... esas sayılı dosyası ile icra takibi başlatıldığını, davalı-borçluların takip konusu alacağa itiraz ettiklerini, davalı-borçlunun kullanmış olduğu kredileri sözleşmede kararlaştırılmış olduğu halde ödemediğini, davalı-borçluların ödeme emrini tebliğ aldıklarını ve müvekkili bankaya böyle bir borçları olmadığından bahisle borca ve takibe itiraz ettiklerini, davalı-borçluların faiz ve faiz oranına itirazının hukuki dayanaktan yoksun olup takibi sürüncemede bırakmaya yönelik olduğunu, tüm bu nedenlerle davalı-borçluların İskenderun İcra Müdürlüğü'nün 2019/... esas sayılı dosyasına yapılan itirazlarının iptaline, takibin takip talebindeki şartlar dahilinde devamına, davalı borçluların takip talebindeki şartlar
 dahilinde takip tarihi itibariyle 11.387.723,64.TL borçtan sorumlu olduğunun tespitine, davalıların takip talebindeki şartlar dahilinde işleyecek faiz ve ferilerinden sorumlu olduğunun tespitine, davalıların itirazlarının kötü niyetli ve takibi sürüncemede bırakmaya yönelik olması nedeniyle dava konusu alacağın % 20'sinden az olmamak üzere icra-inkar tazminatı ödemelerine karar verilmesini talep ve dava etmiştir.

@@ -112,6 +112,8 @@ Bilirkişi raporları arasında çelişki bulunması halinde, mahkemece; çeliş
 
 ## Ankara BAM 26. HD 2026/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206121800)
+
 Davacı vekili dava dilekçesinde; 12.02.2013 tarihinde davalı ... adına kayıtlı, davalı sürücü ... idaresinde bulunan aracın direksiyon hakimiyetini kaybederek yaya olarak kaldırımda bulunan davacıya çarptığını, meydana gelen kaza sonucu davacının yaralandığını, kazaya neden olan aracın zorunlu mali sorumluluk sigortası tespit edilemediği için davanın ... aleyhine açıldığını, davacının günlerce yoğun bakımda tedavi gördüğünü, maddi ve manevi olarak yıprandığını, ceza mahkemesindeki yargılamada davacıya kusur izafe edilmediğini belirterek fazlaya ilişkin hakları saklı kalmak üzere 3.000,00-TL maddi tazminatının tüm davalılardan, 10.000,00-TL manevi tazminatın ise ... dışındaki davalılardan tahsiline karar verilmesini talep etmiş, yargılama aşamasında maddi tazminat taleplerini, 75.857,38-TL olarak ıslah etmiştir.
 
 Davalı ... vekili cevap dilekçesinde, davacının başvuru yapması üzerine %10 maluliyet oranına göre 26.07.2013 tarihinde 13.603,00-TL ödendiğini, davacının yeniden aldığı rapor ile maluliyetinin %15 olduğunu belirterek tekrar başvurduğunu, %15 maluliyet oranına göre 06.05.2014 tarihinde 7.084,00-TL. ödendiğini ve ibraname alındığını, davalının başka borcu kalmadığını, ödeme tarihine göre hesaplama yapılması gerektiğini, davacının maluliyetine ilişkin raporun Adli Tıp Kurumundan alınmasını, SGK tarafından rücuya tabi olarak bağlanan bir gelir var ise mahsup edilmesi gerektiğini, sorumluluklarının kusur oranı ve poliçe limiti ile sınırlı olduğunu, reeskont faizi talebinin haksız olduğunu belirterek davanın reddini savunmuştur.
@@ -133,6 +135,8 @@ Olay tarihinde, davalı ...'ün sevk ve idaresindeki aracın, direksiyon hakimiy
 Davalı ... vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206735300)
 
 Davalı vekili cevap dilekçesinde; ticari davalarda arabuluculuğa başvuru dava şartı olup, davacının arabuluculuğa başvuruda bulunmadığının tespiti halinde dava şartı yokluğundan davanın reddi gerektiğini, davanın zamanaşımı sebebiyle esastan reddi gerektiğini, davacıların müvekkili şirkete eksik evrak ile başvuru yaptığını, başvuru neticesinde 2023 T 46769/1 sayılı hasar dosyası açıldığını ancak müvekkili şirket tarafından istenilen belgeler iletilmeden huzurda görülen davanın açıldığını, dosyanın kusur tespiti yönünden Trafik İhtisas Dairesi’ne gönderilmesini, davacının iyileşme süresi dikkate alınarak maluliyet oranının ve kaza ile illiyet bağının belirlenebilmesi amacıyla Adli Tıp Kurumu 3.
 
@@ -196,6 +200,8 @@ Antalya 2. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 27/05/2025
 
 ## Ankara BAM 23. HD 2026/570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202201100)
+
 Davacı vekili özetle: Davalının müvekkili kooperatifin ortağı olduğunu, 2013 yılı Mart ayı dahil ödemediği aidat borçları ve işlemiş faizler sebebiyle davalı aleyhine icra takibi başlatıldığını, istenilen asıl alacak miktarının 23.573,00 TL, işlemiş faiz miktarının ise 14.152,45 TL olduğunu, genel kurul kararlarına istinaden istenilen faiz tutarının TBK'nun 120/2 maddesi uyarınca yıllık %18 oranında faiz uygulandığında tutarının 4.245,74 TL olduğunu, açılan icra takibi ile zamanaşımı süresinin kesildiğini, davalının 2013 yılı Nisan ayı da dahil olmak üzere dava tarihine kadar işleyen aidatlarının da hiçbirini ödemediğini ileri sürerek, 23.573,00 TL asıl alacağın ve 17/04/2013 olan takip tarihine kadar işlemiş faiz tutarı 4.245,74 TL faizin ve ayrıca asıl alacağa takip tarihinden itibaren uygulanacak yıllık %18 faizin davalıdan tahsili ile davacı kooperatife ödenmesini talep etmiştir.
 
 Davalı özetle:Bahse konu alacakların zamanaşımına uğradığını, mahkemenin yetkisiz olduğunu savunmuştur.
@@ -216,6 +222,8 @@ Ankara 2. Asliye Ticaret Mahkemesi'nin 2018/311E., 2021/86K. sayılı 11/02/2021
 
 ## Ankara BAM 26. HD 2026/511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203160000)
+
 Bu durumda, mahkemece öncelilikle kazanın meydana geldiği yolun yapım, bakım, onarım, işletim ve gözetiminden sorumlu olan kurum ve kuruluş usulünce yapılacak araştırma sonucunda tespit edilmesini müteakip, olaya ilişkin maddi olgular ile daha önce düzenlenmiş raporlar, tarafların beyan ve itirazları da dikkate alınmak sureti ile dosyanın İTÜ ya da Karayolları Fen Heyetinde görevli alanında uzman bilirkişilerden oluşacak bilirkişi kuruluna tevdi ile tarafların iddia savunmaları çerçevesinde kusur raporları arasındaki çelişkiyi giderecek şekilde olayın oluşumunda tarafların yüzdelik şekilde kusur oranlarını gösterir kusur bilirkişi raporu alınmak suretiyle çelişkinin giderilmesi ve varılacak sonuç çerçevesinde karar verilmesi gerekirken eksik inceleme ile karar verilmiş olması doğru görülmemiştir.
 
 …
@@ -223,6 +231,8 @@ Bu durumda, mahkemece öncelilikle kazanın meydana geldiği yolun yapım, bakı
 Asıl davada davacılar vekili, davalı ... Sigorta AŞ vekili, davalı Karayolları Genel Müdürlüğü vekili ve davalılar ..., ..., ... vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2026/461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208365600)
 
 Davalı ... .... Ltd.
 

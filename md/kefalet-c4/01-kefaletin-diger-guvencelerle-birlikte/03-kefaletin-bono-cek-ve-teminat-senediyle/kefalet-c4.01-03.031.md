@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2022/612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760847000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın Mersin Şubesi ile kredi borçlusu davalı ... Şirketi arasında imzalanan Genel Kredi Sözleşmesi'ne diğer davalılar ... ve ...'in müşterek borçlu/müteselsil kefil olarak imza attığını, imzalanan Genel Kredi Sözleşmeleri'ne istinaden borçluya çek karnesi, teminat mektubu, akreditif kredisi, KMH hesabı kredilerinin açılıp kullandırıldığını, davalıların yükümlülüklerini yerine getirmemeleri üzerine davalılara ihtar çekildiğini, buna rağmen yine de ödeme yapılmadığını, alacağın 1.086.627,10.USD tutarındaki kısmı akreditif kredisinden kaynaklanan alacaklarının 1.827.200,00.TL, 100.000,00.Euro, 1.086.627,10.USD tutarındaki kısmının henüz nakde dönmemiş gayri nakdi kredilerden kaynaklandığını, borçlular aleyhine Mersin 6.
 
 …
@@ -44,6 +46,8 @@ Somut olayda ilk derece mahkemesi heyetinin çoğunluğu tarafından, kefiller �
 
 ## İstanbul BAM 16. HD 2022/546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742455700)
+
 …
 
 : Dava, finansal kiralama konusu malın iadesi davasıdır. Mahkemece, asıl borçlu şirket yönünden davanın kabulüne, kefil olan davalılar yönünden ise davanın reddine karar verilmiş, kararı davalı ... vekili istinaf etmiştir. Davalı ... vekilinin istinaf talebi vekalet ücretine yöneliktir. Davalı ... finansal kiralama sözleşmesinde kefil olup, davacı taraf yargılama sırasında 21/06/2019 tarihinde davalı kefiller yönünden davasından feragat etmiştir. Bilindiği üzere feragat yapıldığı anda hüküm ifade eder. Davalı ... ise feragat yapıldığı sırada yani 21/06/2019 tarihinde kendisini vekil ile temsil ettirmemektedir. Dosyanın incelenmesinde ...'in avukatına verdiği vekaletnamenin 11/10/2019 tarihli olduğu ve bu vekaletnamenin UYAP sistemine 02/12/2019 da dosyaya kaydedildiği anlaşılmıştır. Her ne kadar mahkemece feragat üzerine bir karar verilmemiş ise de, asıl borçlu davalı yönünden dava devam etmektedir. Dolayısıyla mahkemenin davalı ... lehine vekalet ücretine hükmetmemesi usul ve yasaya uygundur. Açıklanan bu hususlar gözetildiğinde davalı ... vekilinin istinaf talepleri yerinde değildir.
@@ -52,6 +56,8 @@ Ne var ki dosya istinaf incelemesi için Dairemizde beklediği sırada davalıla
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... vekilinin istinaf talebinin HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772815700) ⚠ Bedesten künyesindeki karar tarihi (21.04.2022) metindeki hüküm tarihiyle (22.04.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Grup şirketleri arasında hisse satımına dayalı sözleşmeye değil, davacının taraf olmadığı 11/11/2010 tarihinde imzalanan protokole kefil olmuşlardır. Sonuç olarak; davacıların sözkonusu protokolün tarafı olmadıkları, sözleşmelerin nisbiliği ilkesi gereği sözkonusu protokole dayanarak davacıların protokolü kefil sıfatıyla imzalayan davalılardan hak talep etmelerinin mümkün olmadığı, davacılar vekilinin eldeki davada yer alan tüm taleplerini ilk grup davalılar ile arasındaki hisse satım sözleşmesine ve Fon'a yaptığı ödemeye dayandırmış olduğu, ikinci grup davalıların ise TMSF ile .../... grup arasındaki protokolü kefil sıfatı ile imzaladıkları görülmekle; davacıların, ikinci grup davalılara karşı açtıkları davanın reddedilmesinde hukuka aykırılık yoktur. Bahsi geçen sebeple davacı vekilinin bu yöndeki istinaf başvurusunun esastan reddi gerekmiştir. Dava dilekçesinde yer alan üçüncü talep yönünden ilk derece mahkemesi davanın reddine karar vermiş olmakla, bu karara karşı davacılar vekilinin istinaf başvurusunun incelenmesinde:
 Davacı vekilinin üçüncü grup davalılara ilişkin dava dilekçesindeki taleplerinin irdelenmesi noktasında, davacı vekilinin ... hisselerinin .../... grubuna devrinden sonra banka ortağı ve hakim hissedar olan davalıların BK'nın 51/2 maddesi gereğince ödenen meblağın yarısından sorumlu olduklarını, müteselsil kefil sıfatındaki davalıların kredi borcunun tamamından sorumlu olduklarına ilişkin talep ayrık tutularak ve tahsilde tekerrür olmamak üzere hisse devrinden sonra ...'ın hâkim hissedarı olan davalılar ..., ... A.Ş., ... A.Ş. , ... A.Ş., ... A.Ş., ... A.Ş., ..., ..., ... A.Ş.' nin müvekkilleri tarafından ödenen 28.000.000 USD tutarın yarısı olan 14.000.000 USD' den sorumlu olduklarını belirterek alacak talep ettiği anlaşılmaktadır. Somut uyuşmazlıkta, davacıların hakimiyetinde olan bankanın hisse satış sözleşmesi ile el değiştirdiği ve davalılara geçtiği, sonrasında bankaya TMSF tarafından el konulduğu ihtilaf konusu değildir. TMSF davada taraf değildir. Davacının, dava dilekçesindeki üçüncü talebinin hukuki sebebi, yönetici ve/veya hakim ortak sorumluluğudur. Dava dilekçesinde davalılar üç gruba ayrılmış olmakla; davalı ... A.Ş., davalı ...
@@ -83,6 +89,8 @@ Yargılama aşamasında alınan bilirkişi heyeti kök raporunda, 12/11/2010 tar
 
 ## İstanbul BAM 14. HD 2022/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769681200) ⚠ Bedesten künyesindeki karar tarihi (31.03.2022) metindeki hüküm tarihiyle (01.04.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...davacı şirket ile davalı şirket arasında 15/10/2005 tarihinde Bayrampaşa ilçesinde bulunan davalı şirkete ait yerdeki demirbaş listesi, ticaret unvanı, marka ve logoların satımına ilişkin protokol yapıldığı, bu protokolün 7/1. maddesine göre protokol tarihinden önce vuku bulan hukuki, cezai, vergi ve sair kamu borçları ile bu kapsam dışında kalan sair borçların davalı şirkete ait olaaağının belirtildiği, 7/3. maddesinde davalı şirketin mevcut personelinin bütün kıdem ve ihbar tazminatları sair yasal hak ve alacaklarının tamamı ile davalı şirkete ait olduğunun belirlendiği, bu hak ve alacaklardan davacı şirketin hiç bir şekilde sorumlu olmayacağının düzenlendiği, 8.2. madddesinde protokole riayetsizlik halinde protokolün 4.1. maddesinde belirlenen değer üzerinden %10 cezai şart ödeneceğinin kararlaştırıldığı, bu protokol çerçevesinde davacı şirketin uğradığı zararın hem davalı şirketten hem de protokolde imzası bulunan davalı şirket ortaklarının talep hakkının bulunduğu, davalı şirketin tasfiye nedeniyle ticaret sicil kaydının sonlandırıldığı, İstanbul 5.
 
 …
@@ -102,6 +110,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1.madd
 
 ## İstanbul BAM 44. HD 2022/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732968100)
+
 Maliye Bakanlığı Vergi Dairesi Başkanlığı Defterdarlığı İstanbul Vergi Dairesi’ne toplamda 14.759,46.-TL tutarında ödeme yapıldığı görülmektedir.” denilerek açıkça bu durumun belirtildiği, bu halde alacakların muacceliyet tarihleri dikkate alındığında hem davacıların murisi hem de davacılar yönünden zamanaşımı itirazının yerinde olmadığı, yukarıda yapılan açıklamalar ve dilekçelerdede de belirttikleri üzere, bilirkişi raporu doğrultusunda oluşturulan Yerel Mahkeme kararının kaldırılmasına karar verilmesi gerektiği, yukarıda sayılan nedenlerle ve re’sen belirecek sebeplerden ötürü, itirazlarının kabulü ile yasa ve hukuka aykırı Yerel Mahkemenin 28.02.2018 tarihli kararının kaldırılmasına karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İstanbul 7. Asliye Ticaret Mahkemesinin 2015/1092 Esas sayılı dosyası, 09/03/2017 tarihli birleştirme kararı ile iş bu dosyasının birleştirildiği, asıl dava dosyasında, davalı ile dava dışı ...
 A.Ş. arasında 26.04.2004 tarihli bir Finansal Kiralama Sözleşmesi akdedildiği, davacıların mirasçısı olduğu ...’in ise müteselsil kefil sıfatıyla işbu sözleşmeyi imzaladığı, Borçlar Kanunu’nun 598. maddesi gereğince, muris ...’in kefaletinin, 10 yıllık sürenin dolduğu 26/04/2014 tarihinde sona erdiği, bu nedenle davacıların de kefil olarak herhangi bir sorumluluklarının bulunmadığı, kefaletin bu tarihte sona ermesine rağmen, davalı taralından müvekkilleri aleyhine 11/09/2015 tarihinde icra takibi başlatıldığı, ayrıca davalı tarafından ihtarname gönderilmeden ve temerrüt koşulu gerçekleştirilmeden icra takibi başlatıldığı, temerrüt koşulu gerçekleşmediği için davalının faiz de talep edemeyeceğini, icra takip dayanağı olarak gösterilen belgelerdeki toplam tutarın 14.759,46 TL olduğu, ancak davalı tarafından 15.576,08 TL’lik bir asıl alacak tutan üzerinden takibe geçildiği, sonuç olarak İstanbul ... İcra Müdürlüğü’nün ...
 
@@ -110,6 +120,8 @@ A.Ş. arasında 26.04.2004 tarihli bir Finansal Kiralama Sözleşmesi akdedildi�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 13. Asliye Ticaret Mahkemesi'nin 28/02/2018 tarih ve 2015/1009 E., 2018/127 K. sayılı kararına karşı davalı-birleşen dosya davacı Dünya Varlık Yönetim Anonim Şirketi vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731792200)
 
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece, davacı banka tarafından genel kredi sözleşmesinin asıl borçlusu aleyhine ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinde asıl borçlu şirket tarafından açılan dava sonucunda İstanbul 19. İcra Hukuk Mahkemesi kararının Yargıtay 12.
 
@@ -123,6 +135,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalılar vekilinin istina
 
 ## İstanbul BAM 12. HD 2022/238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731782700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, ipotek sebebiyle İstanbul ...İcra Dairesinin ... esas sayılı dosyası ile ipoteğin paraya çevrilmesi yolu ile takip başlatıldığı, davacı bankanın icra takip tarihi itibariyle toplam 859.783,92- TL alacağının bulunduğunun hesaplandığı, davacı bankanın takipten önce ve sonra bir kısım tahsilatlar yaptığı, itirazın iptali davasının da 741.291,21 TL nakit ve 9.390-TL gayrinakit alacak için açıldığı, taleple bağlı kalınarak nakit alacak yönünden 741.291,21 TL için itirazın iptali gerektiği (müteselsil kefiller bakımından), gayrinakit alacağın icra takibinden sonra davalılar tarafından ödendiği, bu kapsamda nakit alacak bakımından itirazın iptaline, gayrinakit alacak yönünden ise davanın reddine,asıl borçlu bakımından ipotek limiti olan 620.000-TL düşülerek davacı nakit alacağın 121.291,21-TL olduğu, davalı şirket için davanın taleple bağlı kalınarak kabulüne, gayrinakti krediler ile ilgili karar verilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -133,6 +147,8 @@ Eldeki davada, genel kredi sözleşmeleri gereğince davalı asıl borçlu depo 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 10. Asliye Ticaret Mahkemesi'nin 22/05/2019 Tarih 2017/373 Esas 2019/429 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; '' Davanın KISMEN KABULÜNE …
 
 ## İstanbul BAM 44. HD 2022/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736067700)
 
 20/7/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen Olağanüstü Hal Kapsamında Yürürlüğe Konulan KHK'ler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17/8/2016 tarihinden önce başlatılan icra ve iflas takipleri ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğü'ne yöneltilen davalarda mahkemelerce, 15/8/2016 tarihli ve 670 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararnamenin 5 inci maddesi uyarınca dava şartı yokluğu nedeniyle red kararı verilir Bu kararlar duruşma günü beklenmeksizin dosya üzerinden kesin olarak verilir ve davacılara resen tebliğ edilir. Tarafların yaptığı yargılama giderleri kendi üzerlerinde bırakılır.
 20/7/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen Olağanüstü Hal Kapsamında Yürürlüğe Konulan KHK'ler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler veya kapatılma ya da resen terkin üzerine Maliye Bakanlığı ile Vakıflar Genel Müdürlüğü aleyhine 17/8/2016 tarihi dahil bu tarihten sonra açılan davalar ile icra ve iflas takipleri hakkında 670 sayılı Kanun Hükmünde Kararnamenin 5 inci maddesi gereğince dava veya takip şartının bulunmaması nedeniyle davanın reddine veya takibin düşmesine karar verilir." hükmünü içerdiğini, bu madde hükmü gereğince, OHAL kapsamında kapatılan kurum ve kuruluşlara karşı dava açılamayacağı, her ne suretle açılan davalarda dava şartı yokluğu nedeniyle davanın reddine karar verilmesi gerektiği açıkça hüküm altına alındığından, ... A.Ş' ne karşı açılan davanın da dava şartı yokluğu nedeniyle reddine karar verilmesi gerektiğini, 2- Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2017/857 Esas sayılı dosyasında yargılama devam ederken davalı ... Tic.
@@ -145,6 +161,8 @@ Keşidecisi dava dışı ..., kefili davacı, lehtarı davalı olan, 14/02/2012 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf isteminin KABULÜ ile, 2- Bakırköy 7. Asliye Ticaret Mahkemesi'nin 21/06/2021 tarih ve 2017/857 E. 2021/645 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2022/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728494400)
 
 Davalı ... cevap dilekçesinde özetle; davalı ...'ın müvekkiline olan kredi borçlarına karşılık dava konusu çeki verdiğini, dava konusu çekin bankaya temlik cirosu ile verildiğini, hamilin kötü niyeti olduğu kanıtlanmadıkça keşideci ile lehdar arasındaki şahsi defilerin iyi niyetli hamile karşı ileri sürülmesinin mümkün olmadığını beyanla, davacı tarafça açılan davanın reddine ve % 20 den aşağı olmamak üzere inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 

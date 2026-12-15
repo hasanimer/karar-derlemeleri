@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/1107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159801700)
+
 Dava, yaralamalı trafik kazası nedeniyle sigorta şirketi tarafından ödenen tazminat bedelinin rücuen tahsili için yapılan takibe itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -35,6 +37,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş.
 
 ## Adana BAM 9. HD 2025/646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134900600)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 Davacı vekili, müvekkili şirket nezdinde sigortalı olan emtiaların Türkiye'den İngiltere'ye taşınması işinin davalı taşıyıcı tarafından yerine getirildiğini, ancak eşyaların taşıma sırasında zarara uğradığını ve zararın müvekkili sigorta şirketi tarafından karşılandığını, işbu zararın davalıdan tahsili amacıyla başlatılan icra takibine de haksız olarak itiraz edildiğini belirterek itirazın iptali ile takibin devamına karar verilmesini talep etmiş, davalı ise zamanaşımı definde bulunarak davanın reddine karar verilmesini talep etmiş olup, neticede mahkemece yazılı gerekçeyle davanın zamanaşımı sebebiyle reddine karar verilmiştir. İşbu karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
@@ -47,6 +51,8 @@ Bilindiği gibi CMR Konvansiyonu'nun 32/1. maddesinde, bu sözleşme gereğince 
 
 ## İstanbul BAM 9. HD 2025/386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127165000)
+
 İlk derece mahkemesi davaya konu icra takibi ile zamanaşının kesildiğini görmezden gelerek yasaya ve yerleşik içtihatlara aykırı bir karar verdiğini, İlk derece mahkemesi tarafından icra takibine yapılan itirazın iptali davası olduğu unutularak ya da görmezden gelinerek verilen "Davacının davasının zamanaşımı nedeniyle usulden reddine" kararının ortadan kaldırılarak davanın esasına girilmesi gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuan tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. ZMMS Genel Şartları C-8 maddesine göre ve 2918 sayılı KTK'nın 109/4. maddesinde "Motorlu araç kazalarında tazminat yükümlülerinin birbirlerine karşı rücu hakları, kendi yükümlülüklerini tam olarak yerine getirdikleri ve rücu edilecek kimseyi öğrendikleri günden başlayarak iki yılda zamanaşımına uğrar" hükmü yer almaktadır.
 Yine 6102 sayılı TTK'nın 1420.maddesinde "Sigorta sözleşmesinden doğan bütün istemler, alacağın muaccel olduğu tarihten başlayarak iki yıl ve 1482 nci madde hükmü saklı kalmak üzere, sigorta tazminatına ve sigorta bedeline ilişkin istemler her hâlde rizikonun gerçekleştiği tarihten itibaren altı yıl geçmekle zamanaşımına uğrar" hükmü yer almaktadır. TBK'nın 154. maddesi zamanaşımını kesen haller sayılmıştır. Hükme göre, borçlunun borcunu ikrar etmesi, faiz ödemesi, kısmi ifada bulunması, rehin vermesi veya kefil göstermesi, alacaklının dava veya defi yoluyla hakeme veya mahkemeye başvurması, icra takibinde bulunması ve iflas masasına başvurması hallerinde zamanaşımı kesilir. Zamanaşımının kesilmesiyle, yeni bir süre başlar.
 
@@ -57,6 +63,8 @@ Aynı Kanun'un 156. maddesi, zamanaşımının kesilmesi halinde yeni bir süren
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127168700)
 
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuan tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -71,6 +79,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## Ankara BAM 21. HD 2025/78 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123079400)
+
 Davalılar; asıl borçlu şirketin, davacı bankaya ödenmemiş borcu bulunmadığını, iddia edilen hususların gerçek olmadığını, davaya konu borcu kabul anlamına gelmemekle birlikte alacağın zamanaşımına uğradığını, şirketin faaliyet gösterdiği adresin Ankara Kazan ilçesi olması nedeniyle yetki itirazında bulunduklarını savunarak davanın reddini istemiştir.
 
 …
@@ -84,6 +94,8 @@ Mahkemece; tüm dosya kapsamı, toplanan deliller, bilirkişi kök ve ek raporun
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086081500)
 
 Canbolat: Def’i ve İtiraz Arasındaki Farklar ve İleri Sürülmesinin Hukuki Sonuçları, EÜHF Dergisi, Cilt:III, Sayı:1, Kayseri 2008, s.255 vd.). TBK'nın 161.maddesine göre davalı tarafından zamanaşımı def'i ileri sürülmedikçe, o hak ve alacak için yasanın öngördüğü zamanaşımı süresi dolmuş olsa bile hakim bunu kendiliğinden göz önüne alamaz TBK'nın 146.maddesinde kanunda aksine bir hüküm bulunmadıkça, her alacağın on yıllık zamanaşımına tabi olduğu, 147/1-1.maddesinde ise kira bedelleri, anapara faizleri ve ücret gibi diğer dönemsel edimler hakkında beş yıllık zamanaşımının uygulanacağı düzenlenmiştir. TBK'nın 147/1-1.maddesinde yazılı “diğer dönemsel edimler” şeklinde ifade edilen dönemsel edim, aynı borç ilişkisi gereğince borçlunun düzenli devrelerde ifa etmeye yükümlü olduğu edimler olarak tanımlanmakta olup, süresi açısından edim türleri arasında yer alan dönemsel edimde, borç zaman içinde düzenli veya düzensiz aralıklar ile tekrar tekrar ifa edilmektedir. (Yargıtay4.
 Hukuk Dairesi'nin 2021/19628 Esas ve 2021/9282 Karar sayılı kararı)TBK'nın 149/1.maddesinde zamanaşımının, alacağın muaccel olmasıyla işlemeye başlayacağı, 150.maddesinde ömür boyunca gelir ve benzeri dönemsel edimlerde, alacağın tamamı için zamanaşımının ifa edilmemiş ilk dönemsel edimin muaccel olduğu günde işlemeye başlayacağı, alacağın tamamının zamanaşımına uğraması halinde ifa edilmemiş dönemsel edimlerin de zamanaşımına uğrayacağı düzenlenmiştir. Öğreti ve uygulamada kısmi davada dava edilmeyen alacak kesimi için fazlaya ilişkin hakkın saklı tutulmuş olmasının zamanaşımını kesmeyeceği kabul edilmektedir (Kuru, s.1541 vd.; Pekcanıtez, s. 1008).
@@ -100,6 +112,8 @@ Davacı adına kayıtlı taşınmaz üzerinde , davalının davacıya sözleşme
 KARAR:Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092855900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Hırsılık olayının meydana geldiği, zararın 229.407,70 TL olduğu dosya kapsamındaki bilgi ve belgelere göre sabittir. Taraflar arasındaki esas uyuşmazlık hırsızlık olayının olmaması için poliçede belirlenen nitelikte önlemin alınıp alınmadığıdır.
 
@@ -124,6 +138,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin isti
 
 ## İstanbul BAM 13. HD 2024/1280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048065000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 08/12/2023 tarih 2023/891 Esas - 2023/1108 Karar sayılı kararında;
 " Söz konusu alacağın CMR Konvansiyonu'na (Emtiaların Karayolunda Uluslararası Nakliyatı İçin Mukavele Sözleşmesi) dayandığı, bu tür alacakların 1 (bir) yıllık zaman aşımına tabi olduğu, zaman aşımı süresinin sözleşmenin akdedildiği tarihten sonraki 3 (üç) aylık dönemin sonunda başladığı, taraflar arasındaki sözleşme tarihinin 03/08/2021 olduğu dikkate alındığında zaman aşımı süresinin 03/11/2021 tarihinde işlemeye başladığı ve 03/11/2022 tarihinde dolduğu, bu tarih öncesinde davacı tarafça takip başlatılmış ise de söz konusu takibin yabancı para cinsinden başlatılması nedeniyle geçerli bir takip olmadığı gerekçesiyle davacının davasının reddine karar verilmiş ve davacı tarafından daha sonra başlatılan takibin zaman aşımı geçtikten sonra başlatılmış olması, zaman aşımı süresi içerisinde başlatılan takibin geçerli bir takip olmaması nedeniyle zaman aşımının kesilmesinin söz konusu olmadığı kabul edilmiş ve davalı tarafça cevap dilekçesinde zaman aşımı definde bulunulduğunun tespiti karşısında davanın reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur."gerekçesi ile, davanın zamanaşımı nedeniyle reddine, karar verilmiş ve karara karşı davacı ve davalı vekili tarafından
 istinaf başvurusunda bulunulmuştur.
@@ -146,6 +162,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 13. HD 2024/685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026107800)
+
 TBK’nun 598. maddesi ile getirilen 10 yıllık süre hak düşürücü süre olup zamanaşımı süresi olmadığı, 10 yıllık sürenin gerçekleşmesi ile birlikte kefilin yükümlülüğünün kendiliğinden yasa gereği ortadan kalkacağı, hakimin bu süreyi re’sen gözeteceği, buna göre mahkemece, 6101 sayılı Kanunun 5/2. Maddesi ile TBK. 598/3 maddesinin birlikte değerlendirilerek davaya konu icra takip tarihi itibariyle davacı kefil yönünden 10 yıllık hak düşürücü sürenin dolup dolmadığının değerlendirilerek sonucuna göre karar verilmesi gerekirken eksik inceleme ile karar verilmesi yerinde görülmemiştir.Açıklanan nedenlerle, taraf vekillerinin istinaf başvurusunun kabulü ile, ilk derece mahkemesi kararının HMK'nın 353/1-a.6 maddesi uyarınca kaldırılmasına, yukarıdaki açıklamalar doğrultusunda dosyanın davanın yeniden görülmesi için mahkemesine iadesine karar verilmesi gerektiği kanaatine varılarak, aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun KABULÜ ile;İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nin 19/10/2021 tarih ve 2021/355 Esas - 2021/806 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA
@@ -153,6 +171,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun K
 …
 
 ## İstanbul BAM 45. HD 2024/526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029913000)
 
 Dava, Feke Asliye Hukuk Mahkemesinin 2020/15 Esas 2020/157 Karar sayılı ilamı uyarınca iş kazası nedeniyle ödenen bedelin ihtarnamenin tebliği tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen rücuen tazmini istemine ilişkindir.
 

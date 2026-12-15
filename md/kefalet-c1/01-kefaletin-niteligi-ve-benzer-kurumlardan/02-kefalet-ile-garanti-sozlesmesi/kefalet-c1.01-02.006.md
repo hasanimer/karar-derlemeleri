@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 19. HD 2019/820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489010500)
+
 …
 
 : Taraflar arasında davacının bankadan alacağı temlik aldığı hususunda uyuşmazlık yoktur. Uyuşmazlık, temlik eden ile davalı arasında yapılan 28/12/1994 tarihli garanti sözleşmesinin kefalet akdi olarak değerlendirilip değerlendirilemeyeceği, garantör konumunda bulunan davalının dava dışı kredi kartı borçlusunun borçlarından dolayı sorumluluğunun bulunup bulunmadığı ve miktarı hususundadır. İlk derece mahkemesince, İİK.'nun 67. Maddesine dayalı olarak açılan itirazın iptali davasına dayanak icra dosyası celp edilmiş, 28/12/1994 tarihli garanti sözleşmesi, banka kayıtları dosya arasına alınarak tarafların iddia ve savunmaları kapsamında bilirkişi raporu alınmıştır.İlk derece mahkemesince, " ... Davalı “Garanti Sözleşmesi” başlıklı, içeriğinde kredi limiti bulunmayan bir belgeyi garantör sıfatı ile imzalamıştır. Davalının garanti sözleşmesini imzalamasında kişisel çıkar veya menfaati bulunduğu hususu davacı tarafından iddia ve ispat edilemediğinden sözleşmenin kefalet sözleşmesi niteliğinde olduğu anlaşılmıştır. Davalının kefaletinin geçerli olabilmesi için sözleşmenin yazılı şekilde yapılması, kefilin sorumlu olacağı muayyen miktarın (limitin) gösterilmesi zorunludur.

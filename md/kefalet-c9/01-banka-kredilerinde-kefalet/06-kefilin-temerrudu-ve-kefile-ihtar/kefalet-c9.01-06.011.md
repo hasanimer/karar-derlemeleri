@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/1412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985060800)
+
 Dava; genel kredi sözleşmesinden kaynaklı başlatılan ilamsız icra takibine borçluların itirazının iptali davasıdır.
 
 …
@@ -35,6 +37,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davalılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950100400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı .... Şti arasında 06.09.2017 tarihinde GKS imzalandığını, diğer davalılar ... ve ...’in işbu sözleşmeyi müteselsil kefil olarak imzaladıklarını, kredi borcunun ödenmemesi üzerine hesabın 02.01.2019 tarihinde noter ihtarı ile kat edildiğini, kat tarihindeki nakit alacak toplamının 265.606,59 TL, depo edilmesi gereken çek yaprağı blokaj bedelinin 16.000,00 TL olduğunun davalılar bildirildiğini ve alacağın tahsili için Ankara 12. İcra Müdürlüğünün 2019/9655 sayılı dosası ile icra takibi başlatıldığını, davalıların borca itiraz etmeleri nedeniyle takibin durduğunu, davalıların itirazının haksız ve kötü niyetli olduğunu, dava tarihi itibariyle depo edilmesi gereken çek blokaj bedelinin 8.120,00 TL olduğunu belirterek, davalıların itirazının iptaline ve %20 oranında icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -50,6 +54,8 @@ rağmen gerek bilirkişi raporunda gerekse gerekçeli kararda gayrinakit alacağ
 
 ## İstanbul BAM 13. HD 2023/1028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919475500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/11/2020 tarih 2020/74 Esas - 2020/538 Karar sayılı kararında;"Dava, İİK m.67'de düzenlenen itirazın iptali davasıdır. Mahkememizin 08/05/2019 tarih 2016/286 Esas ve 2019/444 Karar sayılı kararı ile; "İhtilaf, davacının davalıdan alacaklı olup olmadığı varsa miktarının tespiti noktalarında toplanmaktadır.
 
 …
@@ -62,6 +68,8 @@ Tic AŞ (Yeni unvan ... AŞ) arasında Genel Kredi Sözleşmeleri akdedildiği v
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacının istinaf başvurusunun usulen KABULÜ ile; İstanbul 1 Asliye Ticaret Mahkemesi'nin 25/11/2020 tarih ve 2020/74 Esas - 2020/538 Karar sayılı kararının HMK'nın 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915562200)
 
 Davalılar davaya cevap vermemiştir.
 
@@ -82,6 +90,8 @@ Davacı banka tarafından 06.12.2019 tarihinde davalı asıl borçlu ve mütesel
 Ancak dairemizce dava konusu 1061 nolu kredi ile ilgili yapılan hesaplamada, bankacı bilirkişinin 18/12/2020 tarihli raporunda 1061 no'lu 50.000,00 TL bedelli krediye yönelik olarak yapılan hesaplamada temerrüt tarihi itibariyle bulunan işlemiş faizin kapitalize edilerek asıl alacağın bulunduğu, davacı yanca yapılan takipte ise 1061 no'lu kredi yönünden işlemiş faizin kapitalize edilmeden işlemiş faizin ayrıca talep edildiği anlaşılmakla Dairemizce bu kredi yönünden re'sen yapılan hesaplamaya göre bulunan 2.359,81 TL işlemiş faiz ile 117,99 TL %5 BSMV'nin bankacı bilirkişinin yaptığı hesaplamada toplam işlemiş faizin 8.030,18 TL, %5 BSMV'nin 425,03 TL hesaplandığı anlaşılmakla, alacak kalemine eklenmesi sonucu (8.030,18 TL + 2.359,81 TL + 117,99 TL ) davacı bankanın davalılardan takip tarihi itibariyle 466.139,94 TL asıl alacak, 10.389,99 TL işlemiş faiz, 543,02 TL %5 BSMV, 450,86 TL masraf olmak üzere toplam 477.523,81 TL alacaklı olduğu anlaşılmıştır. Davacı vekilinin istinaf başvurusunun bu nedenle kısmen kabul edilmiştir. Sair hesaplamalarda hata bulunmadığından istinaf istemleri red edilmiştir.
 
 ## Adana BAM 9. HD 2023/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962553900)
 
 Davalı vekili cevap dilekçesinde özetle; hesap kat ihtarnamesinin müvekkiline usulüne uygun şekilde tebliğ edilmediğini, takibin mükerrer olduğunu, ödeme emrindeki mevcut faiz oranlarını kabul etmediklerini, banka ve sigorta muameleleri vergisinin müvekkillerinden tahsil edilemeyeceğini belirterek açılan davanın reddine, %20'den aşağı olmayacak kötü niyet tazminatının davacıdan tahsili ile müvekkillerine ödenmesine karar verilmesini talep etmiştir.
 
@@ -127,6 +137,8 @@ Hukuk Dairesinin 17/12/2018 tarih 2017/1029 Esas 2018/6660 Karar ve 05/02/2018 t
 
 ## Bursa BAM 5. HD 2023/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931276600)
+
 Davalı vekili cevap dilekçesi ile; müvekkili yönünden usulüne uygun hesap kat ihtarnamesi ve muaccel hale gelen borcun bulunmadığını, dolayısıyla temerrütün gerçekleşmediğini belirterek haksız ve mesnetsiz davanın reddine, davacının kötü niyet tazminatı ödemesine karar verilmesini talep etmiştir.
 
 …
@@ -144,6 +156,8 @@ Bu kapsamda, dava konusu edilen kredi alacaklarına davalının müteselsil kefa
 Öte yandan, mahkemece reddedilen miktar 32,51-TL olup bu miktar HMK'nın 341 maddesi gereği karar tarihi itibariyle kesinlik sınırınını altında kalmaktadır. Bu sebeple reddedilen miktara ilişkin vekalet ücreti yönünden kararın kesin nitelikli olması sebebiyle davalı vekilinin bu yöndeki istinaf başvurusunun usulden reddi gerektiği anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2023/344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877719900)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin dava konusu kredi alacağı yönünden ipotek veren sıfatıyla hukuki sorumluluğunun ipotekli taşınmazın icra vasıtası ile satılması nedeni ile hukuken sona erdiğini, her ne kadar müvekkilinin ipotek senedinin 2. maddesi gereğince iptek meblağı kadar sorumlu olduğu ileri sürülmüş ise de, söz konusu senedin geçerli bir kefaleti içermediğini bildirerek davanın reddini istemiştir.
 

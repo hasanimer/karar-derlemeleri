@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2022/788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747263200)
+
 Davacı vekili, davalılardan ...’in müvekkili kooperatifin ortağı olduğunu, konut amaçlı olarak inşa edilen ve kendisine bu amaç doğrultusunda teslim edilen konutunu iş yeri amaçlı olarak diğer davalı ... Huzurevine kiraya verdiğini, konutun amaç dışı kullanılmasının ve bunun için tadilatlar yapılmasının anasözleşme ve genel kurul kararlarına aykırı olduğunu ileri sürerek, müdahalenin men' ini talep ve dava etmiştir.
 
 Davalı ... davaya cevap vermemiş, aşamalardaki beyanında kendisini dışında konutunu huzur evi olarak kiraya veren başka yerler de olduğunu savunarak davanın reddini istemiştir.
@@ -44,6 +46,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 17. H
 
 ## Yargıtay 6. HD 2022/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760293300) ⚠ Bedesten künyesindeki karar tarihi (03.02.2022) metindeki hüküm tarihiyle (20.01.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı kooperatif vekili; müvekkilinin 21.04.2019 tarihli genel kurulunda alınan karar uyarınca önceden yapılan kesin maliyet hesaplarının iptaline karar verildiğini ileri sürerek davalıya tahsis edilen taşınmazın tapu iptali ve tescili, olmadığı taktirde yeniden yapılan maliyet hesabına göre davalıdan talep edilen bedeli davalının ödememesi nedeniyle ıslah talebi doğrultusunda 216.516,00 TL’nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -60,6 +64,8 @@ Bu gerekçeler doğrultusunda kanuna aykırı olarak düzenlenen ana sözleşme 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının kabulü ile; Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin istinaf başvurusunun esastan reddine dair kararının KALDIRILARAK …
 
 ## Yargıtay 9. HD 2021/1960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638422800)
 
 Davacı vekili, iş sözleşmesine emeklilik sebebiyle son verildiğini ileri sürerek kıdem tazminatı ile diğer bir kısım işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -78,6 +84,8 @@ SONUÇ: Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/4478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624802400)
+
 Davacı vekili, davalı kooperatifin 13.05.2012 tarihli genel kurul toplantısında üyelerin aldatıldığını, müvekkili tarafından genel kurula sunulan raporların okunmadığını, ayıplı olarak teslim alınan binaların yıkılması gerekirken istinad duvarı yapılmasına karar verilmesinin yasaya aykırı olduğunu ileri sürerek, genel kurul kararlarının tümünün iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, soyut iddialarla genel kurul kararlarının iptali davası açılamayacağını savunarak, davanın reddine karar verilmesini istemiştir.
@@ -89,6 +97,8 @@ Dava kooperatif genel kurulunda alınan birtakım kararların iptaline ilişkind
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davacılar vekilinin tüm, davalılar vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte gösterilen sebeple davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/3958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617155900)
 
 Davacı vekili; davalının, müvekkilinin eski ortağı olup kooperatifin 21/06/2015 tarihli genel kurulda alınan üye başına 9.500,00 TL'lik ödeme yapılması kararı üzerine 08/07/2015 tarihinde ... 4. Noterliğinin ihtarı ile istifa ederek ortaklıktan ayrıldığını, istifasından önce kooperatifin yaptırdığı ve tapusu da o dönemde kooperatife ait olan 1.blok 6 numaralı bağımsız bölümde tapuya kayıtlı dairenin tapusunun ferdileştirme suretiyle davalıya verildiğini ve halen davalının tasarruf ve faydalanması altında olduğunu, üyelikten istifa eden davalının dava konusu daireyi iade etmesi gerektiğini ancak iade etmediğini ileri sürerek davalı adına kayıtlı tapunun iptali ile müvekili adına tesciline, davalının müdahalesinin önlenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -103,6 +113,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Huku
 
 ## Yargıtay 20. HD 2020/2538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595436700)
+
 Mahkemece, Hazine hakkındaki davanın reddine, ...Kaloriferli Evler Konut Yapı Kooperatifi aleyhine açılan davanın kabulüne karar verilmiş; hüküm, davacılar vekili ile davalı kooperatif vekilince temyiz edilmiş, Yargıtay 5. Hukuk Dairesinin 18/03/2014 tarih, 2014/1911-7402 E.K. sayılı karar ile hükmün bozulmasına karar verilmiştir.
 
 …
@@ -114,6 +126,8 @@ Dairesinden istenip, dava konusu taşınmazın, emsal taşınmazlara göre üst�
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı Hazine ve davalı ...Kaloriferli Evler Konut Yapı Kooperatifinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 22. HD 2019/20458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554063400)
 
 Davacı vekili, davalı işçinin 10.08.1990 tarihinde kooperatifte çalışmaya başladığını, emeklilik hakkını elde etmesi nedeniyle kooperatif tarafından iş sözleşmesinin sona erdirildiğini ve kendisine kıdem tazminatı ödemesi yapıldığını, ancak kıdem tazminatı hesaplanırken hizmet süresinin hatalı tespit edildiğini, kamu kurumlarında çalıştığı sürenin de birlikte çalıştığı süreye eklenip davalıya 39.172 TL fazla ödeme yapıldığını beyan ederek yapılan fazla ödemenin sebepsiz zenginleşme hükümleri gereğince davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -130,6 +144,8 @@ Dairesi’nin 26.03.2014 tarih 2013/7886 esas 2014/1879 karar sayılı ilamı il
 
 ## Yargıtay 15. HD 2019/2299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518965600)
+
 Dava, kat karşılığı inşaat sözleşmesinden kaynaklanan sözleşmenin feshi, birleşen dava fesih ve maddi tazminat istemine ilişkindir.
 
 …
@@ -139,6 +155,8 @@ Kararın bu sebeple bozulması gerekir ise de; düşülen bu yanlışlığın gi
 Yukarıda 1. bentte yazılı nedenlerle birleşen dosya davacısının ve davalı ...’ın sair temyiz itirazlarının reddine, 2. bentte yazılı nedenlerle kabulü ile kararın hüküm bölümünün B fıkrasının 1. bendinden sonra gelmek üzere “Davacı kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre hesaplanan 1.980,00 TL vekâlet ücretinin davalıdan alınarak davacıya verilmesine” ve “Davalı kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre hesaplanan 1.980,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine” cümlelerinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 5766 sayılı Kanun'un 11. maddesi ile yapılan değişiklik gereğince Harçlar Kanunu 42/2-d maddesi uyarınca alınması gereken 176,60 TL Yargıtay başvurma harcının temyiz eden davalı ...'tan, 176,60 TL Yargıtay başvurma harcının temyiz eden birleşen dosya davacısından alınmasına, ödedikleri temyiz peşin harçlarının istek halinde temyiz eden davalı ... ile birleşen dosya davacısına iadesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 15.05.2019 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 10. HD 2019/1346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500503800)
 
 Mahkemece, ilamında belirtildiği şekilde asıl ve birleşen davaların reddine karar verilmiştir.
 
@@ -156,6 +174,8 @@ SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 8. HD 2018/16281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451966200)
+
 Davacı ... vekili, evlilik birliği içinde tarafların birlikte katkıları ile edindikleri bir adet mesken ve bir adet kooperatif hissesinin, davalı eski eş ... tarafından muvazaalı olarak mal kaçırmak amacıyla davalılar ... ve ...'e devredildiğini, söz konusu malvarlıklarının edinilmesinde müvekkillinin katkısı bulunduğunu açıklayarak, fazlaya ilişkin haklarını saklı tutmak suretiyle davalılar adına olan tapu ve kooperatif kayıtlarının 1/2'sinin iptali ile davacı adına tesciline karar verilmesini istemiş, harca esas değeri 10.000,00 TL olarak bildirmiş, usulüne uygun harcını yatırdıkları 16.05.2013 tarihli ıslah dilekçesinde ise, mesken yönünden davalı ... adına olan tapu kaydının 1/2'sinin iptali ile davacı adına tescili, bu talep mümkün görülmediği takdirde şimdilik 25.000,00 TL, kooperatif hissesi için davalı ...'e devrinden davalı ...'un elde ettiği gelir yönünden bedelin 1/2'si olarak şimdilik 30.000,00 TL'nin faizleriyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... ve davalı ... cevap dilekçelerinde, diğer davalı ... ile aralarındaki alım satım ilişkisinin gerçek olduğunu belirterek, davanın reddini savunmuşlardır.
@@ -172,6 +192,8 @@ Konut Yapı Kooperatifinin ilk kurulduğu tarihten itibaren tüm bilgi ve belgel
 SONUÇ: 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla uygulanacak olan 1086 Sayılı HUMK'nin 442. maddesi gereğince, davalı ... vekilinin 2061 parseldeki 6 nolu bağımsız bölüme ilişkin karar düzeltme isteğinin kabulü ile Daire'nin 04.10.2016 tarih, 2015/988 Esas-2016/13089 Karar sayılı bozma ilamındaki, davalı ... vekilinin sair temyiz itirazlarının reddine ilişkin bölümünün 2061 parseldeki 6 nolu bağımsız bölüme yönelik olarak kaldırılmasına …
 
 ## Yargıtay 23. HD 2018/5338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462341800)
 
 Davacı vekili; davalının müvekkili Kooperatife üye olduğunu, ... Mezitli 127 ada, 1 parselde kayıtlı C-2 Blok 11. Kat 21 nolu dairenin davalı adına tahsis edildiğini, 31.02.2001 tarihinden önce görev yapan yöneticilerin kooperatif adına usulsüz senet ve borçlandıkları nedeniyle tapulara konulan hacizlerin fekki için üyelere tapu iptal ve tescil davaları açılması önerildiği bu kapsamda davalı tarafından açılan ...
 
@@ -194,6 +216,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, (1) no'lu bentte açıklanan nedenlerl
 
 ## Yargıtay 14. HD 2018/5129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432734500)
+
 Davacı vekili, davacı yüklenici kooperatif ile dava dışı arsa sahipleri Hanife Kökçe ve diğerleri arasında yapılan 10.11.1995 tarihli 38261 yevmiye numaralı arsa payı karşılığı inşaat sözleşmesi gereğince dava konusu 6730 ada 7 parsel sayılı taşınmaz üzerindeki A Blok 13 no'lu dairenin davacı kooperatife düştüğünü, davalının haksız olarak işgal ettiğini ileri sürerek, elatmanın önlenmesi ve ecrimisil istemiyle dava açmıştır.
 
 Davalı, dava konusu daireyi ihbar olunan ...'tan kiraladığını belirterek, davanın reddini savunmuştur.
@@ -205,6 +229,8 @@ Ne var ki; mahkemece haksız işgal tazminatının davalının temerrüde düşt
 SONUÇ: Yukarıda (1). bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2). bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408647800)
 
 Taraflar arasında imzalanan 20.03.2010 tarihli sözleşmede iş bedeli götürü olarak kararlaştırılmıştır. İş bedelinin götürü olarak kararlaştırıldığı durumlarda, yüklenicinin hakettiği iş bedelinin ya da iş sahibinin yaptığı ödemenin fazla olup olmadığının belirlenmesi için gerçekleştirilen imalâtın eksik ve kusurlar da dikkate alınarak tüm işe oranının tespiti, bulunacak bu oranın toplam iş bedeline uygulanarak hakedilen bedelin saptanması ve bulunacak bu rakamdan kanıtlanan ödemeler düşülerek sonuca gidilmesi gerekmekte iken hükme esas alınan bilirkişi kurulu raporunda, bilirkişilerin eksik ve ayıplı işlerin giderim bedelini 2010 yılı serbest piyasa rayiçlerine göre 71.670,55 TL hesapladıkları anlaşılmıştır. Mahkemece asıl davada, davalı iş sahibi tarafından yapılan ödemeler 320.429,00 TL kabul edilmiş ise de; bu ödemenin içinde birleşen 2013/1 Esas sayılı davada iptâli istenen ..... 14. İcra Müdürlüğü'nün 2012/6950 Esas sayılı icra dosyasında davacı yüklenici tarafından takibe konulan 28.000,00 TL bedelli kooperatif senedi ile ..... 3.
 İcra Müdürlüğü 2012/7460 Esas sayılı icra dosyasında takibe konulan iki adet toplam bedeli 57.000,00 TL olan kooperatif senetlerinin de dahil edildiği anlaşılmış ise de taraf beyanları ve bilirkişi raporundan senet bedellerinin ödenmediği anlaşıldığından davalı iş sahibi ödemesi olarak kabul edilip, yüklenicinin iş bedeli alacağından düşülmesi doğru olmamıştır.

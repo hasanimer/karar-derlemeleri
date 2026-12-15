@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2013/1535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254643300)
+
 Davacı dava dilekçesinde, 17.06.1974 tarihli gayrimenkul satış vaadi sözleşmesi ile 22 parsel üzerinde bulunan evin hususi parselasyonla ayrılmış alt katını davalı babasından satın alıp, bedelini ödediğini, bu sözleşmeye dayanarak davalı babası aleyhine tapu iptal ve tescil davası açtığını; mahkemece; satışı yapılan bölümün taşınmaz niteliğinde olmayıp, muhdesat niteliğinde bulunduğu ve sözleşmenin gerçek anlamda satış vaadi sözleşmesi olarak kabul edilmesinin mümkün olmadığı gerekçeleri ile davanın reddine karar verildiğini belirterek; sözleşmedeki satış bedelinin dava tarihindeki değerinin belirlenerek davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı, davanın reddini savunmuştur.
@@ -34,6 +36,8 @@ Ancak; dosya içeriğinden davalının 18.10.2011 günü yargılama devam ederke
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 8. HD 2010/3921 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542744400)
 
 Davacılar vekili dava dilekçesinde; ... ve ... mirasçılarının ..., ..., ..., ..., ... ile ... ve ... olduğunu, ... oğlu ..., ..., ... ve ...’ın öldüklerini, mirasçı olarak davacı ve davalıların kaldığını, ...’ın 1958 yılında çocuksuz öldüğünü, mirasçılarının kardeşleri ... ve ... olduğunu, ...’ın Tarım Kredi Kooperatifine 500 lira borçlandığını, sağlığında bu borcunun ödenmesi için kardeşi ... ... ile anlaştığını, ...’e ait ve Toprak Tevzi Komisyonunca kendisine verilen 32 sayılı parselden ... tarafından Tarım Kredi Kooperatifine ödenecek 500 liralık borcun ödenmesi karşılığında 5 dönüm yerin ...’e verildiğini, böylece yapılan anlaşma sonucu borcun ... ... tarafından kapatıldığını, 5 dönüm yer üzerinde ...’in zilyet ve tasarrufu bulunduğunu, ölümünden sonra davacı durumunda bulunan ...’in mirasçılarının kullanımına geçtiğini, anlaşmanın 1958 yılında yapıldığını, bu güne kadar 5 dönümlük yerin tapusunun davalılar tarafından verilmediğini, 1958 yılındaki sözleşmede bedel olarak 500 lira yazılı bulunduğunu, 5 dönümlük yerin karşılığı olduğunu açıklayarak, öncelikle tapu iptali ve tescil, olmadığı taktirde 1958 yılından bu yana paranın (500 TL nin) kazandığı tahmini değer gözönüne
 alınarak fazlaya ilişkin hakları saklı kalmak koşuluyla 50.000 YTL nin davalılardan yasal faiziyle birlikte tahsiline karar verilmesini istemiştir.
@@ -56,6 +60,8 @@ Davacılar vekili ile Ali ... mirasçıları ve ... ... mirasçıları vekilleri
 
 ## Yargıtay 13. HD 2010/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773133500)
+
 Davacılar asıl davada, murisleri ...'ın davalı ...'a ait taşınmazlardaki hisselerini noterde yapılan 10.05.2001 tarihli satış vaadi sözleşmesi ile satın alıp bedelini ödediğini, ancak davalı ...'ın tapuyu devretmediği gibi hisselerinide başkasına satarak devrettiğini, dava tarihi itibariyle raiç değerinin 3000 TL olduğunu ileri sürerek davalının hisselerinin tapuda ferağa icbar edilmesini, adlarına tescilini, olmaz ise dava tarihi itibariyle bedeli olan 3000,00 TL nın tahsilini istemişler, birleşen davada ise taşınmazdaki davalı ...'a ait hisseleri davalı ...'in satın aldığını ileri sürerek davalı ... adına olan tapu kaydının iptali ile adlarına tescilini talep etmişlerdir.
 
 Davalılar davanın reddini dilemeşlerdir.
@@ -69,6 +75,8 @@ Dava konusu 393 ada 1 ve 2 parsel numaralı taşınmazlardaki davalı ...'a ait 
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; davacıların ...'e yönelik temyiz itirazlarının reddine, (2)numaralı bent uyarınca temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/12290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841886200)
 
 Davacı ... mirasçıları, murislerinin arsa sahibi ve yüklenici olan davalı murisleri ... ...’ndan 26.7.1993 tarihinde tapu ile daire satın aldığını, tapuda orman şerhinin bulunmadığını, ancak 2 yıl sonra 16.1.1995 tarihinde orman şerhi konduğunu, sulh ceza mahkemesinde aleyhine dava açıldığını, taşımazın orman içinde kaldığını bu şekilde öğrendiklerini, tapuda aleniyet ilkesinin olduğunu, davalı belediyelerin ruhsat vermekle, orman idaresi ile hazinenin orman olduğu şerhini tapuya bildirmemekle kusurlu olduğunu, tapuda orman şerhinin alım tarihinden çok sonra konduğunu, taşınmazın müsaderesine karar verildiğini, tapulu evini kaybettiğini ileri sürerek 10.000,00 YTL manevi, 35.000,00 YTL maddi tazminatın tahsilini istemiştir.
 
@@ -87,6 +95,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerden dolayı Belediyelere yönelik
 
 ## Yargıtay 13. HD 2008/9630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836560000)
+
 Davacı, davalıların müşterek miras bırakanları ... ... parsel nolu tapulu taşınmazını 29.06 1990 tarihli resmi satış sözleşmesi ile kendisine sattığını ,Bodrum 1. Asliye Hukuk Mahkemesinde ,satışın iptali için açılan tapu iptali ve tescili davasında murisin satış tarihinde hukuki ehliyeti bulunmadığından satışın iptaline,dava konusu edilen taşınmazın murisin mirasçıları olan davalılar adına miras hisseleri oranında tapuya tesbit ve tesciline karar verildiğini,anılan ilamın Yargıtay denetiminden geçerek 11.4.2002 tarihinde kesinleştiğini ,iptal edilen satış nedeniyle davalılar murisine ödediği bedelin davalılardan tahsili gerektiğini ileri sürerek ,taşınmazın keşfen belirlenen rayiç değeri olarak fazla hakları saklı kalmak kaydıyla şimdilik 520.000 YTL nin faizi ile tahsiline karar verilmesini istemiştir.
 
 Davalılar,davanın reddini dilemişlerdir.
@@ -102,6 +112,8 @@ SONUÇ : Yukarıda birinci bentte belirtilen nedenlerle davalıların sair temyi
 
 ## Yargıtay 2. HD 2008/6612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79875400)
+
 Mirasbırakanın davalıya temlik ettiği herhangi bir taşınmazı bulunmamaktadır. Toplanan delillerden davanın konusunu oluşturan tenkise tabi 6 nolu taşınmaz bölümünün üçüncü kişiden alındığı ancak bedelinin mirasbırakan tarafından ödendiği anlaşılmaktadır. Açıklanan nedenlerle tenkis hesabının da bedele hasren yapılması gerekmektedir.
 
 Mirasbırakan 16.01.2004’de ölmüştür. Davalının taşınmazı alırken mirasbırakan tarafından verilen paranın tespiti bu tarihten mirasın açıldığı tarihe kadar geçen süre içerisinde paranın satın alma gücündeki değişikliklerin denkleştirici adalet ilkesi de göz önüne alınarak hesaplanması, bulunacak değerin tenkis hesabına esas alınması zorunludur.(HGK. 30.11.2005 gün 2005/2-581 esas-672 sayılı kararı) Bu itibarla yukarıda açıklanan ilkeler doğrultusunda araştırma yapılmaksızın yazılı şekilde karar verilmesi doğru görülmemiştir.
@@ -111,6 +123,8 @@ SONUÇ. Temyiz edilen hükmün yukarıda 2. bentte gösterilen nedenlerle BOZULM
 …
 
 ## Yargıtay 13. HD 2007/1206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838359300)
 
 Davacı, murisi ..., 1.5.1998 tarihli peşin ödemeli konut tahsis sözleşmesi ile, ... ... ilçesi 3 parselde kayıtlı 8 no’lu daireyi kendisi adına vekaleten, aynı taşınmazın 12 no’lu dairesini de kendisi adına asaleten davalı şirketten satın aldığını, ...12.10.2001 tarihinde vefatı ile tek mirasçısının kendisinin kaldığını, satış bedeli olarak her iki taşınmaz için toplam 74.000 Dolar satış bedeli ile 635.000.000 TL komisyon ödendiğini, ancak bugüne kadar taşınmazlar fiilen teslim edilmediği gibi, tapuda tescil işlemlerinin de yapılmadığını ileri sürerek, söz konusu taşınmazların adına tesciline, tescilin mümkün olmaması halinde ise 74.000 Dolar ile 635.000.000 TL’nin ödeme tarihlerinden itibaren en yüksek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, 8.7.2005 tarihli dilekçe ile de, tapunun adına tescili isteminden vazgeçtiğini bildirerek, ödenen bedelin faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -126,6 +140,8 @@ Davacı da davada 74.000 Doların iadesini talep etmek suretiyle bu şekilde ist
 SONUÇ : Yukarda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## İstanbul BAM 37. HD 2024/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002572000)
 
 K A R A R Malkara Asliye Hukuk Mahkemesince, "...işbu dava tarihinin 01/09/2021 tarihinden sonra olduğu ve yukarıda açıklandığı üzere Tekirdağ Asliye Ticaret Mahkemesinin yargı çevresinin ise Tekirdağ ili mülki sınırları olarak belirlenmesine karar verildiği ve faaliyete de 01/09/2021 tarihinden itibaren geçtiğinden Asliye Ticaret Mahkemesi sıfatıyla bakılması gereken iş bu dosyanın Tekirdağ Asliye Ticaret Mahkemesine görevsizlik ile gönderilmesine..." denilmek suretiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "...dava ve satış vaadi sözleşmesine konu taşınmazın mesken niteliği ile davalı kooperatif adına tapuda kayıtlı olduğu dosyada mevcut tapu kaydından anlaşılmaktadır. Davacı ile davalı kooperatif arasında dava konusu mesken niteliğindeki taşınmaza ilişkin satış vaadi sözleşmesi akdedildiği, satış vaadi sözleşmesinin usul ve yasaya uygun şekilde noterde resmi şekilde düzenlendiği sabittir. Davacının davalı kooperatifin ortağı ve üyesi olduğu iddia edilmemiş, buna ilişkin belge, bilgi ve kayıt sunulmamıştır.
 Davacı ile davalı kooperatif arasında ortaklık ve üyelik ilişkisi bulunmadığından uyuşmazlığın 1163 sayılı Kooperatifler Kanunun 99.maddesine göre ticari dava olduğunun ve uyuşmazlığın çözümünde asliye ticaret mahkemesinin görevli olduğunun kabulü ile mümkün değildir. Davacı ile davalı kooperatif arasında imzalanan gayrimenkul satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil davasında görevli mahkeme genel mahkeme olup asliye hukuk mahkemesidir. Davaya bakmaya Malkara Asliye Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir. Dava, davacıların murisi ile davalılar arasında yapıldığı iddia olunan kat karşılığı inşaat sözleşmesine istinaden davacının murisine kura ile bırakılacak 3 adet bağımsız bölümden teslim edilen 2 adet taşınmaz haricinde kalan 1 adet taşınmazın tapusunun devredilmediği gerekçesiyle davalı kooperatifin elinde kalan 3 numaralı bağımsız bölümün tapusunu iptali ile mümkün olmadığı takdirde tazminat ve ayrıca, kura çekme imkanı kalmadığından 3 numaralı bağımsız bölümün diğer taşınmazlara göre değerinin düşük olması halinde denkleştirici adalet ilkesine göre tespit edilecek değer farkının tahsili istemine ilişkindir.

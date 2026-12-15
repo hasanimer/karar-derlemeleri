@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. CD 2015/982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110810400)
+
 Sanık hakkında, ayni yerle ilgili 2011/79 esas sayılı dosyanın yargılaması sonucunda yerin orman sayılan yerlerden olduğunun tespiti ile mahkumiyetine karar verilmiş olmasına; mahallinde yapılan keşif sonucu düzenlenen bilirkişi raporlarında, dava konusu yerin 219 ada 1 nolu 2/B parseli içinde kaldığının belirtilmesine karşılık dosya içerisinde 2/B çalışmalarının başlangıç ve ilan tarihleri ile ilgili bir belge bulunmamasına göre orman işletmesinden 2/B çalışmasının hangi tarihte başlayıp hangi tarihte ilan edildiğinin tespitinden sonra, suç tarihinin 2/B çalışmalarının ilan tarihinden önce olması halinde sanığın suç kastının yokluğundan bahsedilemeyeceği, bu durumda yapılan keşif sonucu düzenlenen fen bilirkişi raporunda yerin 1946 tarihli orman kadastrosuna göre orman içinde kaldığının bildirilmesine karşılık orman mühendisi bilirkişinin raporunda memleket, amenejman haritaları ile hava fotoğraflarına göre yerin orman sayılmayan yerlerden olduğunun bildirilip 1946 tarihli orman kadastrosunun tatbik edilmediğinin; ayni yerle ilgili sanık hakkında daha önce mahkumiyet kararı verildiğinin dikkate alınarak bilirkişi raporları arasındaki çelişkilerin giderilmesi, gerekirse farklı
 bilirkişiler vasıtasıyla mahallinde yeniden keşif yapılması ile sonucuna göre bir hüküm tesisi gerektiğinin gözetilmeden eksik inceleme ile yazılı şekilde karar verilmesi, …
 
 Bozmayı gerektirmiş katılan idare vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1.maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184161500)
 
 Davacı vekili, müvekkilinin lokantasının işyeri sigorta poliçesi ile davalı tarafından sigortalandığını, 01.11.2006 tarihli sel su baskını ile lokantadaki demirbaşların, stoktaki yiyeceğin, içeceğin ve binanın zarar gördüğünü, fatura ve benzeri evrakın okunamayacak duruma geldiğini, toplam zarar 60.083,17 TL olduğu halde yalnız 17.248,00 TL ödeme yapıldığını ileri sürerek, 42.835 TL tazminatın olay tarihinden itibaren reeskont faiziyle tahsilini talep ve dava etmiştir.
 
@@ -42,6 +46,8 @@ Hükmüne uyulan bozma ilamında; "... ilk bilirkişi raporunda bina ve demirba�
 Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, bozma ile kesinleşen hususlarda yeniden inceleme yapılmasının mümkün olmamasına ve kararda yazılı diğer gerekçelere göre davacı vekilinin ve davalı sigorta şirketi vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 17. HD 2015/389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183774700)
 
 Davacı vekili; müvekkilinin işyerinin davalı şirkete işyeri sigorta poliçesiyle sigortalı olduğunu, yoğun yağmur nedeniyle meydana gelen heyalan, çökme, ve zemin yürümesi neticesinde işyerinde hasar meydana geldiğini, davalı şirkete yapılan ihbara rağmen hasar ödemesi yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL'nin dava tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsilini talep etmiştir. Davacı vekili daha sonra verdiği ıslah dilekçesiyle talebini 336.720,00 TL olarak ıslah etmiştir.
 
@@ -59,6 +65,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı 
 
 ## Yargıtay 13. HD 2014/36836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103399800)
+
 Davacılar, davalı ile paşdaş oldukları taşınmazın satılması için davalıya vekaletname verdiklerini, satım bedelinden payları olarak 29850 TL gönderildiğini, yaptıkları araştırmada satım bedelinin daha fazla olduğunu tesbit ettiklerini, vekilin görevini suistimal ettiğini ileri sürerek fazlaya dair haklarını saklı tutarak 30150 TL'nın faizi ile tahsiline karar verilmesini istemişlerdir.
 
 Davalı, davanın reddini dilemiştir.
@@ -73,6 +81,8 @@ SONUÇ:Birinci bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. CD 2014/19850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/104900500)
+
 Sanığın, katılanın borçlu olarak gözüktüğü 05.02.2007 düzenleme 07.04.2008 vade tarihli 50.000,00 YTL bedelli senedi borçlu yerine imza atmak suretiyle sahte olarak düzenleyip icra takibine koyduğunun iddia ve kabul edildiği olayda; soruşturma aşamasında grafoloji uzmanı tarafından düzenlenen ve hükme esas alınan 21.10.2008 tarihli raporda suça konu senet üzerindeki borçlu imzaları ile yazıların katılanın eli ürünü olmadığının tespit edilmesine karşın, Mersin 3.
 İcra Hukuk Mahkemesinin 2008/674 Esas sayılı dosyasında belge inceleme uzmanınca düzenlenen 17.07.2009 tarihli raporda ''borçlu imzalarının genel formasyonu, başlangıçtaki “V” tarzındaki figürün yapılışı, devam eden dairesel hareket, imzaların ebadı doğrultu ve bitiş bakımından benzerlikler saptanmasına rağmen gerek inceleme gerekse mukayeseye konu imzaların basit tersimli olmaları nedeniyle katılanın eli ürünü olup olmadığı konusunda ileri bir tespite gidilemediği'' hususunun belirtildiği, yine yargılama sırasında Adli Tıp Kurumu Fizik İhtisas Dairesince düzenlenen 02.11.2010 günlü raporda da ''katılana atfen atılan imzaların teşhise götürecek önemli karakteristik materyal içermeyen, basit tersimli gramalardan ibaret imzalar olması nedeniyle aidiyetinin tespit edilemediğinin'' bildirilmesi karşısında; gerçeğin şüpheye yer bırakmayacak şekilde belirlenebilmesi ve 21.10.2008 tarihli rapor ile diğer raporlar arasındaki çelişkinin giderilmesi amacıyla, Üniversitelerin Güzel Sanatlar Fakültesi'nden seçilecek grafoloji ve sahtecilik konusunda uzman bilirkişiler aracılığı ile yeniden rapor aldırılıp raporlar arasındaki çelişkilerin giderilmeye çalışılması ve sonucuna göre sanığın hukuki
 durumunun belirlenmesi gerektiği gözetilmeden, hangi bilirkişi raporuna hangi nedenle üstünlük tanındığı da karar yerinde tartışılmadan eksik incelemeyle yazılı şekilde hüküm kurulması,
@@ -84,6 +94,8 @@ durumunun belirlenmesi gerektiği gözetilmeden, hangi bilirkişi raporuna hangi
 Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/16356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102066500)
 
 Davacı vekili, müvekkilinin boru imalatı ile uğraştığını, aspest ihtiyacını yurt dışından karşıladığını, şirket merkezlerinin Erzincan'da olduğu için gümrük işlemlerinin Mersin'deki kişiler aracılığı ile yaptığını, bu kapsamda davalılardan Z.. Ö.. ile anlaştığını ve onun ortağı olduğu B. D.
 
@@ -101,6 +113,8 @@ Dolayısıyla ilk bilirkişi taraflar arasındaki ilişkiyi belirleyememişken, 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar Z.. Ö.. ve İ.. Ö.. vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalılar Z.. Ö.. ve İ.. Ö.. vekilinin temyiz itirazlarının kabulü ile yerel mahkeme kararının mümeyyiz davalılar Z.. Ö.. ve İ.. Ö.. yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/16093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106773600)
 
 Davacı vekili, müvekiline ait aracın, davalılardan H.. E..’in maliki, H.. İ..’nın sevk ve idaresindeki aracın asli kusurlu olarak çarpması sonucu hasarlandığını belirtip, fazlaya ilişki hakları saklı kalmak üzere 10.370,00 TL tazminatın kaza tarihinden işleyecek yasal faiziyle davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -122,6 +136,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 17. HD 2014/15712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106502500)
+
 Davacılar vekili; davalılarının sürücüsü ve işleteni olduğu aracın ile müvekkilinin kullandığı motosiklete çarpması neticesinde müvekkili T.. S..'ın kemik kırıkları olacak şekilde yaralandığını, yaralanma sebebiyle uzun süre istirahat raporu verildiğini, kaza sebebiyle acı ve sıkıntılar çektiğini, kazanın meydana gelmesinde davalıların tam kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ıslah neticesinde 10.000,00 TL maddi, 25.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsilini talep etmiştir. Davacı vekili daha sonra ıslah dilekçesi ile maddi tazminat talebini 15.266,40 TL olarak ıslah etmiştir.
 
 Davalılar vekili; davacının dikkatsiz ve tedbirsiz bir şekilde müvekkile ait sağ şeritte araçlarına çarptığını, davacının ehliyeti olmadığını, hiç fren yapmadığını, kazanın meydana gelmesinde davacının kusurlu olduğunu, kaza yerinde İski ve İgdaş ekiplerinin çalışma yaptığını, davacının tedavi masraflarını karşıladıklarını, davacının şikayetçi olmamak ve tazminat davası açmamak için müvekkillerinden fahiş paralar istediğini belirterek davanın reddini talep etmiştir.
@@ -136,6 +152,8 @@ SONUÇ: Yukarıda (1) numaralı bette açıklanan nedenlerle davalılar vekilini
 
 ## Yargıtay 3. HD 2014/14614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88345300)
+
 Davacı vekili dava dilekçesinde; davalının işlettiği benzin istasyonuna ait su borcu nedeniyle başlatılan takibe haksız şekilde itiraz edildiğini ileri sürerek itirazın iptalini ve davalının %40 inkâr tazminatı ile yükümlü tutulmasını istemiştir.
 
 Davalı vekili cevap dilekçesinde; benzin istasyonunda su sayacı bulunmadığını davacı belediye idarecilerinin kişisel ve siyasal sâiklerle davalıya fazla bedel tahakkuk ettirdiğini, fiyatlandırmanın herhangi bir ölçüsünün olmadığını diğer istasyonlara daha düşük faturalar düzenlendiğini ifade ederek davanın reddini istemiştir.
@@ -147,6 +165,8 @@ Bu durumda, mahkemece; öncelikle uyuşmazlığın kaynağının ne olduğu tesp
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, tarafların temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 1. HD 2014/14592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84515100)
 
 Dava, çaplı taşınmaza elatmanın önlenmesi ve yıkım isteklerine ilişkindir.
 
@@ -161,6 +181,8 @@ Hâl böyle olunca; yerinde yeniden keşif yapılarak 3 harita mühendisi bilirk
 Davalılar Hüseyin ve İ.. U..'nun temyiz itirazları açıklanan nedenden ötürü yerindedir. Kabulü ile hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 14. HD 2014/13432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105855800)
 
 Dava, komşuluk hukukundan kaynaklanan maddi tazminat isteğine ilişkindir.
 
@@ -178,6 +200,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 1. HD 2014/12857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84168300)
+
 Dava, çaplı taşınmaza elatmanın önlenmesi, yıkım isteklerine ilişkindir.
 
 Mahkemece, davanın kabulüne ilişkin olarak verilen karar Dairece "...davalıların murisi D.
@@ -189,6 +213,8 @@ Hal böyle olunca; öncelikle davalıların imardan önce hak sahibi olup olmad�
 Tarafların temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 7. HD 2014/12436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98139100)
 
 Dava, davacı kuruma ait iş makinesinin davalı işçinin kullanımında iken meydana gelen kaza sonucunda hasara uğraması nedeniyle tazminat istemine ilişkindir.
 
@@ -211,6 +237,8 @@ SONUÇ; Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/11766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88235400)
+
 Davacı vekili dava dilekçesinde; davacı ile davalı arasında taşınmaz satım sözleşmesi yapıldığını, davacının davalıya 5.000.00 TL ödediğini, inşaat için ise 7.500.00 TL masraf yaptığını, önce davacının sonra davalının tespit yaptırdığını, başlatılan icra takibine itiraz edildiğini belirterek, itirazın iptaline ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; davanın reddini istemiştir.
@@ -227,11 +255,15 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 12. CD 2014/10639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285916800)
+
 Sanığın idaresindeki hayvan yemi yüklü kamyonetle meskun mahalde, gündüz vakti, çift yönlü 14.5 metre genişlikteki düz yolda seyrederken, seyrine göre sol taraftan koşarak yola giren 9 yaşındaki çocuğa, kendi şeridinde sol ön teker ve şoför mahalli kısmından çarptığı, çarpmadan sonra 7 metre fren izinin tespit edildiği olayda; hükme esas alınan 04.04.2013 tarihli bilirkişi raporunun oluşa ve dosya kapsamına uygun olduğu ve sanığa kusur izafe edilmemesinde bir isabetsizlik görülmediği kusur belirlemesinin de hakimin yetkisinde olduğu anlaşılmakla, bilirkişi raporları arasındaki çelişkinin giderilmediği gerekçesi ile bozma öneren düşünceye iştirak edilmemiştir.
 
 Yapılan yargılama sonunda yüklenen suç açısından failin taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle beraate ilişkin hükmün isteme aykırı olarak ONANMASINA …
 
 ## Yargıtay 3. HD 2014/9959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88434400)
 
 Davacı vekili dilekçesinde; davacıların oğlu Gökhan'ın olay tarihinde topunun ağaca takılması üzerine evin damına çıkıp, kornişle düşürmeye çalışırken geçen yüksek gerilim hattına değmesi sonucu akıma kapılarak öldüğünü, olayın meydana gelmesinde davalıların sorumluluklarının bulunduğunu belirterek, 50.000'er TL manevi, 1000'er TL maddi tazminatın davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -253,6 +285,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2014/9477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88318300)
+
 Davacı vekili, müvekkilinin 861510 sayılı tesisatın elektrik abonesi olduğunu, davalının talebi üzerine iş yerinde 01.01.2008 tarihinde sayaç değişikliğinin yapıldığını, ancak davalı tarafından gerekli düzeltme ve ayar yapılmadığından her ay fazla ödemede bulunulduğunu, bu durumun fark edilmesiyle fazla ödenen bedelin iadesi için 05.06.2009 tarihinde davalıya yazılı başvuru üzerine gerekli ayarların yapıldığını ancak fazla ödenen bedellerin iade edilmediğini öne sürerek, müvekkilinden fazla alınan 4.000,00 TL'nin işleyecek faiziyle birlikte davalıdan tahsil edilmesine karar verilmesini talep etmiş, daha sonra ıslah dilekçesi ile toplam talebini 5.440,50 TL'ye yükseltmiştir.
 
 Davalı vekili, 26558 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren EPMHY yapılan değişiklik ile 9 kW üzeri müşterilerin (mesken hariç) 01.01.2008 tarihine kadar ölçü sistemlerine aktif-indüktüf rekatif-kapasitif reaktif ölçü yapan sistemi kurmalarının ve abone şübesine müracaat etmelerinin gerektiğini, uymadıkları takdirde yönetmelik gereği o dönemde çektiği aktif tüketimin 0.9 katı kadar reaktif enerji bedeli tahakkuk edeceğinin 2007 yılı içinde sözleşme gücü 9 kW üzerinde olan tüm müşterilere tebliğ edildiğini, davacının 04.06.2009 tarihine kadar herhangi bir başvurusunun bulunmadığından yönetmelik hükümlerinden yararlanamadığını, 01.01.2008 tarihi itibariyle tahakkuk ettirilen reaktif bedellerin iade edilemeyeceğini, davacının sorumluluğunu yasal süre içinde yerine getirmediğinden olaya kendi kusuruyla sebep verdiğini savunmuştur.
@@ -269,6 +303,8 @@ O halde, mahkemece öncelikle dosyanın önceki bilirkişiler dışında oluştu
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 4. HD 2014/9053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94695200)
 
 Dava, kurum zararının ödetilmesi istemine ilişkindir.
 

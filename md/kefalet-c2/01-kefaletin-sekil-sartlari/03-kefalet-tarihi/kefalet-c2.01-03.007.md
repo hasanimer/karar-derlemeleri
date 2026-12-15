@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2023/1539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957769000)
+
 Davalı ...'a usulüne uygun olarak dava dilekçesi tebliğ edilmesine rağmen cevap dilekçesi sunmadığı görülmüştür.
 
 …
@@ -46,6 +48,8 @@ bırakmak suretiyle vefat ettiği, anılan mirasçıların İzmir 11. Sulh Hukuk
 
 ## İstanbul BAM 13. HD 2023/1440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941152200)
+
 Hukuk Dairesi'nin 2019/2291 E. 2020/903 K. Sayılı, 11.06.2020 tarihli kararı) (12. HD. 01.07.2020 T. E: 2019/14593, K:
 6059 sayılı ilamı);Davacının teminat senedi iddialarına cevap, ikinci cevap ve beyan dilekçesinde ayrıntılı olarak belirttiklerinden bahisle tekrara düşmemek adına yeniden yer vermediklerini ve itirazlarını aynen tekrar ettiklerini bildirdiklerini, bononun teminat amaçlı verildiğinin kabul edilebilmesi için, neyin teminatı olarak verildiğinin ya bononun önündeki veya arkasındaki yazılar veya ayrı bir belge (İİK'nun 169/a maddesinde öngörülen) ile kanıtlanması gerektiğini, davacı tarafından bu iddia için dosyaya sunulmuş herhangi bir delil bulunmadığını, bu hususta Yargıtay Hukuk Genel Kurulu'nun 28.03.2018 tarih E:2017/12-1140, K:563 kararında da belirtildiğini;Bu karardan anlaşılacağı üzere, bono üzerinde "teminat" ibaresi bulunsa dahi, senedin teminat senedi olarak kabul edilmesinin mümkün olmadığını, kayıtsız şartsız bir borç ödeme ikrarına havi kambiyo senedi olan bononun ödeme için alındığına dair beyandan yola çıkarak, taraflarınca yapılmayan bir beyanın anlaşılamayan bir şekilde kendilerine atfedilerek, teminat olduğu yorumu ile dava konusu olan bononun teminat niteliğini haiz olduğunun kabul edilerek davanın kabulüne karar verilmesinin usul ve yasaya aykırı olduğunu, Yerel
 mahkemenin kararında, 14/10/2020 tarihli ATK raporunu dayanak göstererek "...davacı ile davalı banka arasında düzenlenen kefalet sözleşmesinde, davacının kefil sıfatıyla imzası bulunmakta ise de kefil olunan miktarın ve kefalet tarihinin kefilin kendi el yazısıyla yazılıp imzalanmadığı,.." gerekçesi ile davanın kabulüne karar verdiğini, ancak kararın bu yönüyle de hukuka aykırı olduğunu, 14/10/2020 tarihli ATK raporuna taraflarınca itiraz edildiğini, ancak Mahkeme tarafından itirazlarının dikkate alınmadığını;Bahsi geçen raporun hükme esas alınmaya elverişli olmadığını, takibe konu bononun aslı incelenmeden, yalnızca kredi sözleşmesi ve davacıya ait imza örneklerinin aslı değil fotokopileri ve davaya konu evrak asıllarından 6 yıl sonra alınmış imza örneklerinin incelendiğini, denetime elverişli bir rapordan bahsedilebilmesi için davacının dava konusu belgelerin tanzim tarihlerine yakın tarihlere ait imza ve yazı asıllarının incelenmesi gerektiğini, rapor tanzim edilirken herhangi bir yazı örneğinin dahi aslının incelenmediğini, yalnızca fotokopilerde bulunan imzalar üzerinden davacı yanın yazısının sıhhati hakkında yorumda bulunulduğunu, bu hususun dahi Mahkeme tarafından yeterli
@@ -56,6 +60,8 @@ inceleme yapılmadan hukuka aykırı şekilde karar verildiğini ortaya koyar ni
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943883000)
 
 Dava, kefil olan davacının genel kredi sözleşmesinden dolayı borçlu olmadığının tespiti istemine ilişkindir.
 
@@ -72,6 +78,8 @@ Kat ihtarnamesi ile kat tarihi itibariyle 456.676,25-TL nakit 24.510-TL gayrinak
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul 12. Asliye Ticaret Mahkemesi'nin 2017/940 Esas - 2020/227 Karar sayılı 02/03/2020 tarihli kararının, HMK'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulü ile …
 
 ## Ankara BAM 21. HD 2023/1245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946786300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalının, dava dışı ... ile birlikte dava dışı asıl borçlu ...'nın ... Şubesi'nde kullanmış oldukları krediye birlikte kefil olduklarını, asıl kredi borçlusu ...'nın kredi ödemelerini yapmaması üzerine ...'nın Kayseri 5.
 
@@ -91,6 +99,8 @@ Kayseri 1. Asliye Ticaret Mahkemesi'nin 29/03/2021 tarih ve 2020/250 Esas 2021/3
 
 ## İstanbul BAM 16. HD 2023/1046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915089200)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 12.Asliye Ticaret Mahkemesi'nin 29/06/2021 tarih ve 2018/514 Esas - 2021/426 Karar sayılı kararıyla; "...Kefaletin şartları TBK m.583'te düzenlenmiş olup, buna göre; kefalet sözleşmesinin yazılı şekilde yapılması, kefalet sorumluluk miktarı, kefil olunan borcun geçerli bir borç olması, kefilin fiil ehliyetinin bulunması, kefaletin türü, tarihi ve limitinin kefilin el yazısı ile yazılması ve TBK m.584 uyarınca kefil evli ise kefalete ilişkin eş rızasının bulunması gerekmektedir.
 
 …
@@ -103,6 +113,8 @@ A.Ş arasında 04/10/2012 tarihli faktoring sözleşmesi bulunduğu, davalının
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967712400)
 
 Asıl borçlu ve kefilin kredi alacaklarını belirlenen ödeme vadelerinde ödememesi üzerine banka tarafından kredi hesaplarının 30/09/2016 tarihinde kat edildiği, asıl borçluya çıkarılan kat ihtarının bila ikmal iade edildiği, ihtarnamenin asıl borçlunun sözleşmedeki yasal ikametgahına çıkarıldığı, tebliğ şerhinden asıl borçlunun adresten taşınmış olması nedeniyle 04/03/2016 tarihinde tebligat iade edildiği, Taraflar arasında imzalanan sözleşmenin 13/2-a maddesi ve İİK 86/b maddesi gereğince hesap kat ihtarının asıl borçluya ulaştığı tarih itibarıyla tebliğ edilmiş sayılması gerektiği ve İhtarnamede verilen 24 saatlik mehil sonu 08/10/2016 tarihinde asıl borçlu yönünden temerrüt oluştuğu, kefile ise ihtarnamenin 06/10/2016 tarihinde tebliğ edilerek 08/10/2016 tarihinde temerrüte düşürüldüğü anlaşılmıştır.Takip talebinde; çek depo bedeli 82.920,00 TL'nin depo edilmesinin sadece asıl borçlu ... A.Ş.'den talep edildiği, dava dilekçesinde ise 54 adet çek bedeli olan 71.110,00 TL alacağın deposunun talep edildiği, kefil ...'dan bu konuda herhangi bir talepte bulunulmadığı görülmektedir. Kefalet sözleşmesinin geçerliliği için tamamının el yazısı ile yazılmasının gerekli değildir.
 Sözleşmemin; yazılı şekilde yapılması, kefilin sorumlu olduğu tutar ile kefalet tarihinin belirtilmiş olması, kefilin sorumlu olduğu tutar, müteselsil kefil ibaresi ve kefalet tarihinin ise kefilin kendi el yazısı ile yazılmış olması gerekli ve yeterlidir. Yine davalı kefil asıl borçlu şirketin yönetim kurulu başkanı olması nedeniyle TBK 584. maddesi gereği eş rızası da gerekmemektedir. Davalı yargılama sırasında açıkça imza inkarında bulunmadığı gibi taraflar arasındaki sözleşme ilişkisi dosyaya sunulan sözleşme kapsamında yürütülmüş olup, bu sözleşmeye göre talepte bulunulmasına göre kefilin ilk defa istinaf aşamasında bu hususları ileri sürmesi Türk Medeni Kanunun 2. maddesinde anlamını bulan dürüstlük kuralı ve bu kuralın usul hukukundaki görünümü olan 6100 sayılı HMK'nın 29. maddesinde düzenlenen dürüst davranma ve doğruyu söyleme yükümlülüğüne aykırı olduğu gibi dinlenebilir de değildir. (Emsal Yargıtay 7. HD. 2022/7455 E-. 2023/1911 K.
@@ -117,6 +129,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davalılar vekilinin is
 
 ## İstanbul BAM 13. HD 2023/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887478000)
+
 Kanunda öngörülen istisnalar dışında, karşı taraf, kanuni karinenin aksini ispat edebilir.” şeklinde düzenlemelere yer verilmiştir. Sözkonusu ispat yükünün kime ait olduğunu belirleme görevi, davanın taraflarına değil, mahkemeye aittir. İspat yüküne ilişkin bu genel kural menfi tespit davaları için de geçerlidir. Yani, menfi tespit davalarında da, tarafların sıfatları değişik olmakla beraber, ispat yükü bakımından bir değişiklik olmayıp, bu genel kural uygulanır. Bu davalarda da bir vakıadan kendi lehine haklar çıkaran (iddia eden) taraf, o vakıayı ispat etmelidir. Menfi tespit davasında borçlu ya borçlanma iradesinin bulunmadığını ya da borçlanma iradesi bulunmakla birlikte daha sonra ödeme gibi bir nedenle düştüğünü ileri sürebilir. Borçlu, borcun varlığını inkar ediyorsa, bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşer. Borçlu varlığını kabul ettiği borcun ödeme gibi bir nedenle düştüğünü ileri sürüyorsa, bu durumda doğal olarak ispat yükü kendisine düşecektir.
 Görülmektedir ki, menfi tespit davasında kural olarak, hukuki ilişkinin varlığını ispat yükü davalı/alacaklıdadır ve alacaklı hukuki ilişkinin (borcun) varlığını kanıtlamak durumundadır.6098 Sayılı Türk Borçlar Kanunun 581 vd. maddelerinde kefalet detaylı ve sıkı şekil kurallarına bağlı olarak düzenlenmiştir. TBK'nun 583. maddesine göre kefalet sözleşmesinin geçerli olabilmesi için; yazılı olması, kefilin sorumlu olduğu azami miktarın, kefalet tarihinin müteselsil kefalet varsa bunu belirtmesi ve tüm bunların kefilin el yazısı ile yazılması gerekir. TBK'nun 584.Maddesi gereğince ise kefilin evli olması durumunda eşinin en geç sözleşmenin kurulması anında açıkça yazılı rızasının bulunması gerekmektedir. Tüm bu şartlar kefalet sözleşmesi için geçerlilik şartı olup herhangi bir eksikliğin bulunması durumunda geçerli bir kefalet sözleşmesinden bahsetmek mümkün olmayacaktır.
 
@@ -128,6 +142,8 @@ Aynı yasanın 584/2.maddesi gereğince kefilin sorumluluğun artmasına ilişki
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887794300)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin dava dışı ...’a kefil olduklarını, ...'ın İzmir 3.
 
@@ -149,6 +165,8 @@ Davalı müteselsil kefil bakımından genel kredi sözleşmesinin 11/a-xiii mad
 Davalı ... vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 5. Asliye Ticaret Mahkemesi'nin 2019/188 Esas - 2020/236 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2023/473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914942200)
 
 Davacı vekili dava dilekçesi ile; Müvekkili banka ile dava dışı icra takip borçlusu ...
 

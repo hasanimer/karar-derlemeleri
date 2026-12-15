@@ -31,6 +31,8 @@ Sermaye şirketleri ile kooperatiflerin, aktiflerin muhtemel satış fiyatları 
 
 ## Danıştay 4. D. 2021/1064 E., 2023/4768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019743200)
+
 Bölge İdare Mahkemesi kararının özeti: Bölge İdare Mahkemesince; kooperatifin 25/09/2011 tarihli olağanüstü genel kurul toplantısında tasfiye kararı alındığı, …
 
 …
@@ -69,6 +71,8 @@ Sözü edilen yasa kurallarında, idari yargıda istinaf başvurusunu inceleyen 
 
 ## Danıştay 4. D. 2019/2390 E., 2022/5622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863827300)
+
 İlk Derece Mahkemesi kararının özeti: …. Vergi Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; Mahkemelerince yapılan ara kararına açıklama yapılmadan dosyaya sunulan bilgi ve belgelerin incelenmesinden tasfiye halindeki kooperatif hakkında gayrimenkul ve trafik tescil kayıtlarına ilişkin araştırma yapıldığı ancak banka mevduatı konusunda herhangi bir araştırmanın yapılmadan dava konusu ödeme emrinin düzenlendiğinin anlaşıldığı olayda, asıl borçlu kooperatif hakkında malvarlığı araştırmaları sonuçlandırılmadan amme alacağının kooperatiften tahsili imkanı kalmadığı hususu ortaya konulamayacağından dava konusu ödeme emrinde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -82,6 +86,8 @@ Sözü edilen yasa kurallarında, idari yargıda istinaf başvurusunu inceleyen 
 Temyize konu … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2018/1396 E., 2022/3911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846519500)
 
 İlk Derece Mahkemesi kararının özeti: …
 Vergi Mahkemesince verilen … tarih ve E:.., K:… sayılı kararda; dava konusu 86 sayılı ödeme emrinin dayanağı ihbarnamelerin şirket ortağı sıfatıyla ... 'a tebliğ edildiği, ancak 09/02/2011 tarihinde alınan ortaklar kurulu kararıyla o tarihe kadar şirket müdürü olan ...'ın şirket müdürlüğü yetkilerinin iptaline karar verildiği ve 10/02/2011 tarihinde hisselerinin tamamınız ...'a devredildiği ve buna ilişkin ilanın 16/02/2011 tarih ve 7753 sayılı Ticaret Sicil Gazetesinde yapıldığı görüldüğünden, ortaklık ve şirket yönetiminden ayrılan kişiye 19/02/2011 tarihinde yapılan tebligatın usulüne uygun olmadığı ve ödeme emrinin bu kısmında hukuka uygunluk bulunmadığı; dava konusu diğer 66 sayılı ödeme emri içeriği 2012/21-33 ve 2012/7 sayılı ihbarnamelerin daire ilan panosuna asılarak 29/12/2012 tarihinde ilan edildiği, ayrıca kanuni sınırı aşan miktarlı 2012/22, 23, 24, 25, 26, 28 ve 32 sayılı ihbarnamelerin yerel gazetede ilan edilerek ilan yoluyla tebliğinin sağlandığı tespit edilmişse de, ilanen tebliğ aşamasında ilan yazısının bir suretinin mükellefin bilinen son adresinin bağlı bulunduğu muhtarlığa gönderilmediği anlaşıldığından, davacı şirketin en son adresinin bağlı bulunduğu
@@ -99,6 +105,8 @@ Temyize konu … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve 
 
 ## Danıştay 4. D. 2019/3521 E., 2022/2592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816984500)
+
 Somut olayda, anılan kooperatifin kanuni temsilcisi sıfatıyla yapımını gerçekleştirdiği ve devrini yaptığı taşınmazların arsa sahipleri ile üyelere devirlerinin tasfiye döneminde yapıldığı dolayısıyla vergiyi doğuran olayın tasfiye döneminde gerçekleştiğine dair tespitlerin yer verildiği raporlar doğrultusunda tarhiyatların önerildiği ve cezaların kesildiği görülmektedir. Tasfiye memurlarının, tasfiye döneminde vergiyi doğuran olayın olup olmadığı, matrahın yanlış veya eksik hesaplanması veyahut da vergi istisna ve muafiyetlerinin bulunup bulunmadığına ilişkin kanuna aykırı bir yorumla hareket edilmesinden, dolayısıyla kooperatifin vergisel yükümlülüklerinin yerine getirilmemesinden sorumlu olacağı, bu sorumluluğun tasfiye esnasında hatalı işlemler nedeniyle tasfiye sonucu kalan kârın eksik hesaplanması halinde de devam edeceği tabiidir. Aksi durumda tasfiye döneminde matrahın hukuka uygun olarak hesaplamayan veya tasfiye işlemlerinin doğru şekilde yapılması durumunda kârlılık oluşabilecekken gerekli şekilde yapılmamasından tasfiye memurunun fiilen hiçbir şekilde sorumlu olmaması sonucu doğar.
 
 Bu itibarla, her ne kadar tasfiye memurunun sorumluluğunun tasfiye dönemi ve tasfiye sonucu dağıtılan tutarla sınırlı olduğu, davacının tasfiye memuru olduğu yapı kooperatifi olan ... Konut Yapı Kooperatifi'nin tasfiyesi sonucu dönem sonu bilanço kayıtlarına göre 122,62 TL net dönem zararı açıklandığı ve kâr dağıtımı yapılmadığından davacının tasfiye memuru sıfatıyla sorumluluğu bulunmadığı gerekçesiyle davanın kabulüne karar verilmiş ise de; tasfiye döneminde söz konusu vergilendirme ile ilgili kooperatifin faaliyetlerini tasfiye memuru olarak yürüten davacının Kurumlar Vergisi Kanunu'nun 17/9. maddesi kapsamında sorumluluğu bulunup bulunmadığının ancak anılan raporlar incelendikten sonra bu döneme ilişkin vergisel ödevleri kapsamında maliyet, hasılat ve matrah; tasfiye işlemleri ile kar-zarar hesaplamasının mevzuat hükümleri doğrultusunda yapılıp yapılmadığı hususunun anılan raporlar incelenerek değerlendirilmesine göre belirlenmesi gerektiğinden söz konusu vergi inceleme raporu incelenerek ilgili dönemde vergi matrahı teşkil edecek herhangi bir kârlılığının olup olmadığının tespit edilmesi gerekmektedir.
@@ -111,6 +119,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve 
 
 ## Danıştay 6. D. 2019/149 E., 2022/2567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763543200)
+
 Bakılan davada, İdare Mahkemesince, uyuşmazlığa konu taşınmazın davalı idare adına tescil edileceğine ilişkin hüküm kurulamayacağından temyize konu kararda, hüküm fıkrasında yer alan uyuşmazlığa konu "Antalya-Aksu-... Mahallesi-... Ada-... Parsel sayılı taşınmazda davacı (tasfiye halinde) Sınırlı Sorumlu ... Konut Yapı Kooperatifi'ne ait 38.87 metrekarelik pay sahipliği kaydının iptali ile 38.87 metrekarelik payın davalı ... Anonim Şirketi adına tesciline" ilişkin ibarenin hüküm fıkrasından çıkartılması gerekmektedir.
 
 …
@@ -119,11 +129,15 @@ Bakılan davada, İdare Mahkemesince, uyuşmazlığa konu taşınmazın davalı 
 
 ## Danıştay 3. D. 2019/5847 E., 2020/4507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618441100)
+
 İstemin Özeti: Davacı adına, ...
 Kooperatifinin 2010, 2011 ve 2012 yıllarının muhtelif dönemlerine ilişkin gelir stopaj vergisi, vergi ziyaı cezası, özel usulsüzlük cezası ve gecikme faizinden oluşan kamu alacağının tahsili amacıyla kanuni temsilci sıfatıyla düzenlenen 10/01/2014 tarih ve 1 takip numaralı ödeme emrini; tasfiye edilerek tüzel kişiliği ticaret sicilinden silinen kooperatifin ilgili yıllara yönelik hesaplarının incelenmesi sonucu vergi inceleme raporlarının düzenlendiği, kooperatif adına önerilen vergi ve cezalar için tarhiyat öncesi uzlaşmaya varıldığı, ancak uzlaşılan miktarların ödenmemesi üzerine tasfiye memuru olduğundan bahisle davacı adına ödeme emri düzenlendiği olayda, asıl borçlu kooperatifin tasfiye dönemine ait tarh edilen vergilerin ve kesilen cezaların tasfiye memuru olan davacı adına yapılması ve kesinleştirilmesi, tasfiyeden önceki döneme ilişkin olarak ise kanuni temsilcilerden biri adına yapılması ve kesinleştirilmesi gerekirken, bu yapılmadan vergi inceleme raporunda kooperatif adına önerilen ve sonrasında da uzlaşmaya sonucu kesinleştirilen vergi ve cezaların tahsili amacıyla düzenlenen ödeme emrinde hukuka uygunluk bulunmadığı gerekçesiyle iptal eden ...
 Vergi Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararına karşı yapılan temyiz başvurusunu aynı hukuksal nedenler ve gerekçeyle reddeden Danıştay Üçüncü Dairesinin 13/03/2019 tarih ve E:2015/5500, K:2019/1689 sayılı kararının; davacının tasfiye memuru olarak adı geçen kooperatifin tasfiyeye girdiği 23/03/2011 tarihinden sonraki vergi borçlarından sorumlu olduğu, tasfiye memurunun sorumluluğunun tasfiyenin tescil edildiği 03/05/2012 tarihine kadar devam ettiği, 213 sayılı Vergi Usul Kanunu uyarınca tasfiyeye giren şirket adına tarhiyat yapılacağı, ancak ödenmemesi halinde vergi ve cezaların sorumlu kişilerden aranacağı, tasfiye tarihi olan 23/03/2011 tarihinden sonra doğan vergiler için davanın reddi gerektiği, bu tarihten önce kanuni temsilciye gidilebileceği kabul edilse dahi davacının bu dönemde de kooperatif başkanı, dolayısıyla kanuni temsilci olduğu ileri sürülerek düzeltilmesi istenmiştir.
 
 ## Danıştay 4. D. 2014/6443 E., 2016/73 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166382700)
 
 Dava dosyasının incelenmesinden, dava konusu vergi ceza ihbarnamelerinin Tasfiye Halinde Sınırlı Sorumlu .... Konut Yapı Kooperatifi adına düzenlendiği ve söz konusu ihbarnamelere karşı açılan davada ...Vergi Mahkemesince dava dilekçesinin, "davanın tasfiye memuru tarafından Kooperatif adına açılması gerekirken kendi adına açıldığı" gerekçesi ile 2577 sayılı yasanın 15'inci maddesinin 1/(d) bendine göre kararın bildirim tarihinden itibaren otuz (30) gün içinde belirtilen noksanlıklar tamamlanarak yeniden dava açılmak üzere reddine karar verildiği, bu karar üzerine dava dilekçesinin yenilendiği, ancak yenilenen dava dilekçesinde de aynı yanlışlığın tekrarlandığı gerekçesi ile bu kez 2577 sayılı Yasanın 15'inci maddesinin 5'inci bendi uyarınca davanın reddine karar verildiği anlaşılmıştır.
 
@@ -132,6 +146,8 @@ Dava dosyasının incelenmesinden, dava konusu vergi ceza ihbarnamelerinin Tasfi
 Bu nedenle, temyiz isteminin kabulüne ve ...Vergi Mahkemesinin ... günlü ve E:..., K:... sayılı kararının bozulmasına …
 
 ## Danıştay 3. D. 1997/753 E., 1998/2841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17455900)
 
 TASFİYE HALİNDEKİ KOOPERATİFİN ÜYELERİNE DAĞITTIĞI MEVDUAT FAİZLERİNEDENİYLE K.V.K.NUN 7/16.MADDESİNDEKİ MUAFİYET KOŞULLARINI KAYBETTİĞİNDEN SÖZ EDİLEMEYECEĞİ HK.
 
@@ -148,6 +164,8 @@ Dayandığı hukuki ve kanuni nedenlerle gerekçesi yukarıda açıklanan Vergi 
 
 ## Yargıtay HGK 2025/835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200860000)
+
 4\.
 
 …
@@ -161,6 +179,8 @@ Türk Ticaret Kanunu’nun 480/3. maddesinde, pay sahiplerinin sermaye olarak ş
 Sermaye şirketi ortaklığı ile kooperatif ortaklığı aynı olmayıp, kooperatiflerde ortakların amacı karşılıklı yardım ve dayanışma ile kooperatifin amacını gerçekleştirmek iken, sermaye şirketlerinde asıl amaç kâr ve kazanç elde etmektir. Bu nedenle kooperatif ortağının kendisine konut verilmemesi nedeniyle isteyebileceği tazminatın iflas masasına kaydı mümkün alacaklardan olduğunun kabulü gerekir.
 
 ## Yargıtay HGK 2025/72 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131829600)
 
 1\.
 
@@ -186,6 +206,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2019/1370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579508800)
+
 Davalı vekili, taşınmazın müvekkilinin kişisel malı olduğunu, davacının katkısı bulunmadığını ileri sürerek yersiz açılan davanın reddine karar verilmesini savunmuştur.
 
 Mahkemece, taşınmazın davalı adına tescili işleminin “gizli bağış” niteliğinde olduğu ve bağıştan rücu koşullarının gerçekleşmediği görüşünden hareketle davanın reddine karar verilmiştir. Hüküm, davacı vekili tarafından dilekçesinde yazılı nedenlerle bozma istekli olarak temyiz edilmiştir.
@@ -207,6 +229,8 @@ Tasfiyeye konu taşınmazın kooperatif üyeliği yoluyla edinilmesi hâlinde, k
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2014/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84018000)
 
 Davalı vekili, müvekkili kooperatifçe inşa edilen konutların tamamlandığını, şerefiye bedellerinin belirlenerek 1988 yılında çekilen kur'a sonucu konutların ortaklara verildiğini, ortaklar arasında mutlak eşitliğin sağlandığını, arsa maliklerine ödenen paraların genel kurul kararına dayanarak alındığını, genel kurul kararlarına karşı dava açılmadığını, tazminat isteminin yersiz olduğunu savunarak, davanın reddini istemiştir.
 

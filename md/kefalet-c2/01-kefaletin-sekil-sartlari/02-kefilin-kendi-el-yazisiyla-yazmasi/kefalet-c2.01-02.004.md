@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/2137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179810100)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 Davayı kabul anlamına gelmemek şartı ile asıl borcun muaccel olması, alacaklı veya borçlunun önceden süre içeren bildirimde bulunmasına bağlıysa kefalet borcu için bu süre, bildirimin kefile yapıldığı tarihte işlemeye başlayacağı, müvekkiline yapılmış herhangi bir kat ihtarı tebligatı ya da hesapların kat edildiğine dair bir bildiri evrakı bulunmadığını, her ne kadar dosyaya sunulan ihtarnamelerde müvekkili adı yazsa da müvekkiline gönderilmiş ya da tebliğ edilmiş herhangi bir evrak bulunmadığını, alacaklının borçlu hakkında Kayseri Gayrimenkul İcra Müdürlüğünün ... esas sayılı dosyasından "ipoteğin paraya çevrilmesi" yolu ile takip başlattığı, borçlu adına kayıtlı bulunan taşınmazları satışa çıkardığı, ayrıca borçlunun adına kayıtlı bulunan bir çok taşınmaz bulunduğu, dolayısı ile alacaklının alacağını fazlası ile tahsil etme imkanı bulunduğunu, asıl borçlu hakkında kesin aciz vesikası alınmadığı, borçlunun konkardato da talep etmediği, asıl borcun tahsilinin de imkansız hale gelmediği dikkate alındığında müvekkili hakkında icra takibi başlatılması ve eldeki davanın açılmasının usul ve yasaya aykırı olduğunu, kefalet sözleşmesinin şekil şartları TBK’nın 583. maddesinde;
@@ -32,6 +34,8 @@ Davayı kabul anlamına gelmemek şartı ile asıl borcun muaccel olması, alaca
 Kayseri 2.Asliye Ticaret Mahkemesi'nin 18/03/2025 tarih ve 2023/504 Esas 2025/271Karar sayılı ilamına karşı davacı vekili ile davalı vekilinin yapmış olduğu istinaf başvurularının HMK'nın 353/1-b,1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/2060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188504200)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili davacı tarafından davalı ...'in müşterek ve müteselsil kefaletiyle ...Şti. lehine açılan ve kullandırıları kredi hesaplarının 30.04.2019 tarihi itibariyle kapatıldığını, kredi hesaplarının kapatıldığı ve borcun ödenmesi gerektiği hususlarını içeren ihtarın Gebze... Noterliğinin 02.05.2019 tarih ve ... yevmiye numaralı ihtarnamesi ve ekinde hesap özeti ile borçlulara tebliğ edildiğini ancak ödeme yapılmadığını, borçlular ... ve ...Şti.aleyhine İstanbul 34.
 
@@ -52,6 +56,8 @@ HMK'nın 353/1.b.2. maddesi uyarınca davalı vekilinin istinaf başvurusunun k�
 
 ## İzmir BAM 11. HD 2025/1729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184644700)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine itirazın iptali ve icra inkar tazminatı istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -63,6 +69,8 @@ Davacı tarafça, dava dışı .... Şti. ile imzalanan genel kredi sözleşmesi
 Yazı ile rakam arasında uyumsuzluk bulunması halinde yazıya itibar edilmesi gerektiğine dair Yargıtay uygulamasının kambiyo senetlerine özgü bir husus olup, dava konusu genel kredi sözleşmesindeki "625.000,00" rakamı davalının el yazısı ile yazılmıştır. Kefalete ilişkin eş rızasında da kefalet tutarı 625.000,00 TL olarak gösterilmiştir. Genel kredi sözleşmesinin 29. sayfasındaki kefalet beyanında rakamla "625.000,00 TL" yazılmış iken yazı ile "altıyüzyirmibeştürklirası" yazısının maddi hataya dayalı olduğu, aksinin iddia edilmesinin hakkın kötüye kullanılması niteliğinde ve ticari hayatın olağan akışına aykırı olduğu anlaşılmaktadır. İlk derece mahkemesince alınan denetime elverişli ve dosya kapsamına uygun bilirkişi raporu doğrultusunda tespit edilen alacak tutarı üzerinden davanın kısmen kabulüne karar verilmesi gerekirken, aksi yönde karar verilmesinin isabetli olmadığı kanaatine varılmıştır. Davacı vekilinin istinaf itirazları yerindedir.
 
 ## İstanbul BAM 14. HD 2025/1586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179928400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile dava dışı borçlu ... Gıda İth. İhr.
 
@@ -83,6 +91,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, her iki taraf vekillerinin istinaf başvur
 
 ## İstanbul BAM 13. HD 2025/1576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170377800)
+
 A.Ş. ile 150.000,00 TL ve 300.000,00 TL limitli Genel Kredi Sözleşmesi imzaladığı, Kefiller ... ... ve ...'in müteselsil kefil sıfatı ile, sözleşme limitleri ile sınırlı olmak üzere sözleşmeleri imzaladıkları, 6098 Sayılı BK'nın 583 ve 584'ncü maddeleri açısından yapılan değerlendirmede, kefaletlerin geçerli olduğunun anlaşıldığı,Borcun ödenmemesi üzerine; 26.04.2018 Tarihinde Banka'nın 24.04.2018 tarihinde hesabı kat ettiğini belirterek T.C. Beyoğlu 47. Noterliği vasıtası ile ...
 Yevmiye Numaralı ihtarnameyi keşide ettiği, ödeme için 1 gün süre verdiği, 28.04.2018 tarihinde ihtarnamenin kefillere tebliğ edildiği, asıl borçluya keşide edilen ihtarnamenin ise adreste tanınmıyor ibaresi ile iade edildiği, ancak asıl borçlu müşteri'nin (Orta Asya ...) adresinin sözleşmede okunamadığı, 14.07.2017 tarihli Türkiye Ticaret Sicili Gazetesi'nde belirtilen adrese keşide edildiğinin görüldüğü, bu nedenle ihtarnamenin 30.04.2018 tarihinde tebliğ edilmiş sayılması gerektiği, 30.04.2018 tarihinde kefiller açısından sürenin dolduğu (29.04.2018 tarihinin hafta sonu tatili olması nedeniyle), ancak ödeme yapılmadığı, gün sonundan itibaren kefiller açısından temerrüdün oluştuğu kanaatine varıldığı, asıl borçlu açısından ise sürenin 02.05.2018 tarihinde (01.05.2018 tarihinin resmi tatil olması nedeniyle) dolduğu, ancak ödeme yapılmadığı, 06.05.2019 tarihinde davacının İstanbul Anadolu 9.İcra Dairesi'nin ... numaralı icra dosyasında;
 142.447,42 TL alacak için, tahsilde tekerrür olmamak kaydıyla takip yapıldığı anlaşılmıştır.Uyuşmazlık konusunda bankacı bilirkişiden rapor aldırılmıştır.Bankacı bilirkişice, davacı bankanın 6 adet kredi kullandırdığı, kullandırılan krediler ile ilgili hesap kat tarihi itibarı ile 99.730,00 TL kredi anapara alacağının bulunduğu, bu alacak tutarına faiz ve BSMV ilavesi ile hesap kat tarihi itibarı ile asıl alacak tutarının 100.937,01 TL olduğu, asıl borçlu, gerekse kefillerin her ikisine yapılan ihtarın tebliğ tarihlerinin farklı oluşu nedeniyle;
@@ -98,6 +108,8 @@ TBK'nın 584 üncü maddesi gereğince, eşlerden biri mahkemece verilmiş bir a
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İSTANBUL ANADOLU 6. ASLİYE TİCARET MAHKEMESİ'nin 07/10/2021 tarih ve 2020/343 Esas - 2021/1047 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184705500)
 
 DELİLLER: İstanbul 28. İcra Dairesinin...
 Esas sayılı dosyası celp edilip incelendiğinde; davacının, davalılar hakkında Faktoring Sözleşmesinden kaynaklı, 1.256.985,00 TL asıl alacak, 22.780,70 TL işlemiş faiz olmak üzere toplam 1.279.765,70-TL. alacak için 21/09/2022 tarihinde, asıl alacak tutarına takip tarihinden itibaren işleyecek avans faizi ile birlikte tahsili amacıyla ilamsız icra takibi yaptığı, 26/09/2022 tarihinde davalıların, icra dairesinin yetkisine, borca, işlemiş faize ve tüm fer’ilerine itirazı nedeniyle takibin durdurulduğu, itirazın süresinde olduğu ve davacı tarafından takibin devamının sağlanması amacıyla İİK. 67. maddesinde belirtilen 1 yıllık hak düşürücü süre içinde, 279.592,75-TL. üzerinden itirazın iptali davasının açıldığı anlaşılmıştır.Taraflar arasında imzalanan 21/10/2015 tarihli Faktoring Sözleşme incelendiğinde; azami faktoring hacmi 1.000.000,00 TL olacak şekilde davacı ile davalı şirket arasında sözleşme imzalandığı, davalı ...'ın da sözleşmeyi kefil olarak imzaladığı, sözleşmede İstanbul Mahkemelerinin ve icra dairelerinin yetkili olacağının kararlaştırıldığı, 30/11/2020 tarihinde taraflar arasında ek sözleşme yapıldığı, faktoring hacminin 4.000.000,00 TL'ye çıkartıldığı tespit
@@ -119,6 +131,8 @@ San. ve Tic. Ltd. Şti. olan ... Bankası/Harput-Elazığ Şb. 20.08.2022 tarihl
 
 ## Ankara BAM 21. HD 2025/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184734000)
+
 Davalılar vekili cevap dilekçesinde özetle; kefillerin gayri nakdi risklerin deposundan sorumlu tutulabilmesi için taraflar arasında düzenlenen sözleşmede buna dair açık hüküm olması gerektiğini, taraflar arasında akdedilen sözleşmede ise davacının gayri nakdi bedel yönünden kefillerden depo talebinde bulunabileceğine dair açık bir hükmün mevcut olmadığını, talep edilen alacak miktarı kadar davacıya borçları bulunmadığını, kefile başvuru koşullarının oluşmadığını bildirerek davanın reddini istemiştir.
 
 …
@@ -132,6 +146,8 @@ dolayısıyla 11.11.2009 tarihli gks'de ... ve ...'nın kefaletine rastlanmadı�
 Nakit alacak yönünden temlik eden - gayri nakit alacak yönünden davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175442200)
 
 Dava; genel kredi sözleşmesinden kaynaklı davalı hakkında başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

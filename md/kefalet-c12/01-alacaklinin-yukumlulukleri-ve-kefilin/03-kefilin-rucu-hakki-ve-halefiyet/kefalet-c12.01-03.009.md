@@ -40,6 +40,8 @@ Bununla birlikte, her ne kadar mahkemece davacı ... lehine takibe konu asıl al
 
 ## İstanbul BAM 14. HD 2020/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600241900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...
 
 …
@@ -52,6 +54,8 @@ Bu noktada kefilin icra dosyasına kefaletinden kaynaklı olarak kendisine rücu
 
 ## İstanbul BAM 12. HD 2020/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573635200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, dekont suretlerinden hesaplarda yapılan kesintilerin teminat için olduğu açıklamasına yer verildiği, talep eden tarafından kredi borcunun ödenerek son bulduğuna dair yaklaşık ispat koşulu sağlayıcı delil sunulmadığı gerekçesiyle ihtiyati haczi talebinin reddine karar verilmiştir.
 
 …
@@ -63,6 +67,8 @@ Asıl borçlunun bir anonim şirket olduğu, ortakları bilinmemekte ise de ; ih
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati haciz isteyenler vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512409400)
 
 167\. maddesinde düzenlenen müteselsil borçlular arasındaki rücu ilişkisinin özel bir düzenlemesi olan TBK. 587. maddesinin uygulanmasının gerektiği; davacının asıl borcun tamamından dava dışı alacaklı bankaya karşı sorumlu bulunduğundan payından fazla yaptığı ödemeyi diğer müteselsil kefillere hisseleri için onlara rücu hakkına haiz bulunduğu; somut olayda; davacının yapmış olduğu bu ödemeler sebebiyle kefillerden, davalı ...'e iç ilişkide \[HMK.26.maddesi uyarınca taleple bağlılık ilkesi dikkate alınarak, başka türlü kararlaştırılmadığından müteselsil kefillerin, iç ilişkide eşit paylı sorumlulukları bulunduğu kabul edilerek] 1/4 oranında halefiyet prensiplerine dayalı rücu hakkının bulunduğu; davacının, asıl borçlu şirketin Vakıfbank'a olan kredi borçları sebebiyle toplamda 1.171.117,97 USD ödeme yaptığı; ödenen bu bedelin 1/4'ünün 292.779,47 USD' ye tekabül ettiği; davacının, alacağını tahsil için davalı/borçlu aleyhine icra takibi yapmaya ve takibi itiraz üzerine işbu davayı açmakta haklı ve hukuki yararının bulunduğu görülmekle; davacı tarafından davalı aleyhine açılan davanın sübut bulduğundan kısmen kabulü ile İstanbul Anadolu 20.
 İcra Müdürlüğü'nün 2016/1606 sayılı takip dosyasında, davalının, 292.779,47 USD (Amerikan Doları)'nin, fiili ödeme günündeki T.C.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008803300)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda davanın reddine karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ Açıklanan sebeplerle;Davacı vekilinin temyiz itirazlarının kabulü ile temy
 
 ## Yargıtay 4. CD 2023/25487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985120600)
+
 Somut olayda; sanık hakkında ... isimli geminin söküm işlemlerinin insan ve çevre sağlığı açısından tehdit teşkil ettiği iddiasıyla açılan davada beraat kararı verilmişse de; dosya dahilinde sanığa yüklenen suçun oluşup oluşmadığının ve alıcı ortamın tespiti ile suça konu atık veya artıkların, toprakta, suda veya havada kalıcı etki bırakıp bırakmadığı yönünden dosyanın üniversitelerin makine mühendisliği, kimya mühendisliği, metalurji ve malzeme mühendisliği ile çevre mühendisliği bölümlerinde çalışan öğretim üyesi bilirkişilerden oluşacak heyete tevdii edilerek, suç tarihi itibarıyla yürürlükte olan yönetmelikler ve ekleri ile birebir bağlantı kurmak suretiyle ve Yargıtay denetimine imkân sağlayacak nitelikte bilirkişi raporu alındıktan sonra tüm dosya içeriğine göre sanığın, yüklenen eylemden kast ya da taksir şeklindeki kusurluluk türlerinden sorumlu olup olmadığı tartışılarak sonucuna göre hukuki durumunun belirlenmesi gerekirken soruşturma aşamasında alınan tek kişilik bilirkişi raporuna dayanılarak yetersiz gerekçe ve eksik inceleme ile beraat kararı verilmesi hukuka aykırı bulunmuştur.
 
 …
@@ -49,6 +53,8 @@ Somut olayda; sanık hakkında ... isimli geminin söküm işlemlerinin insan ve
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına yönelik katılan vekilinin temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/12363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118767600)
 
 Davacı vekili dava dilekçesinde; plakası ve sürücüsü tespit edilemeyen bir aracın 21.01.2017 tarihinde sebebiyet verdiği trafik kazası sonucunda müvekkilinin yaralandığını ve malul kaldığını, plakası tespit edilemeyen aracın sürücüsünün kolluk kuvvetlerinin tüm aramalarına rağmen bulunamadığını, meçhul sürücünün önünde seyreden motosikletin arkasında takip mesafesini koruyarak nizami şekilde seyretmesi gerekirken virajlı ve tek şeride düşen yolda önünde seyreden müvekkiline ait motosikleti sıkıştırması sonucu kazanın meydana geldiğini, müvekkilinin kusuru olmadığını, kaza tespit tutanağında yer alan krokide yolun tek şeride düştüğünün tam olarak anlaşılmadığını, kaza sonucunda müvekkilinin ayağında kırık meydana geldiğini, davalıya başvuru yapılmasına rağmen zararın giderilmediğini belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 500,00 TL geçici iş göremezlik tazminatı, 4.000,00 TL sürekli iş göremezlik tazminatı ve 500,00 TL bakıcı gideri olmak üzere toplam 5.000,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş; 26.07.2019 tarihli ıslah dilekçesi ile dava değerini 147.759,19 TL'ye yükseltmiştir.
 
@@ -67,6 +73,8 @@ Somut olayda, kazaya ilişkin kaza tespit tutanağında plakası tespit edilemey
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 10. HD 2023/453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946713300)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -88,6 +96,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/9004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816753500) ⚠ Bedesten künyesindeki karar tarihi (17.06.2022) metindeki hüküm tarihiyle (16.06.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili, davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 40.000,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, talebin reddini savunmuştur.
@@ -106,6 +116,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 6. HD 2022/2808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790114300)
+
 Davalı vekili cevap dilekçesinde; davalının MV BUA CEMENT isimli geminin donatanı olan Reefer Marine SA adlı şirketin acentesi olmadığını, acentelik ilişkisinin kurulması için sözleşme yapılmasının zorunlu olduğunu, davalının Reefer Marine SA şirketinin tamir ve bakım acentesi olmadığını, davacının “Standart hükümler ve başlıklar” isimli sözleşmeye dayandığını, bu sözleşmenin donatanı temsile yetkili kişiler tarafından imzalanmaması nedeniyle sözleşmenin resmi olarak var olmadığını, taraflar arasındaki uyuşmazlığın davacının temerrüdünden kaynaklandığını, dava konusu davacı tarafından düzenlenen faturanın tebliğ edilmemesi nedeniyle gemi donatanının temerrüde düşürülmediğini beyan ederek davanın reddini savunmuştur.
 
 …
@@ -117,6 +129,8 @@ HMK 267.maddesinde bilirkişi sayısı düzenlemekte olup anılan maddede; kural
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/2005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782160100)
 
 Davacı vekili, müvekkilinin 1982 yılından beri çevre koruma teknolojileri alanında faaliyet gösteren Türkiye' nin ilk firmalarından biri olduğunu, yurt dışında bu alandaki önde gelen şirketlerle lisans ve know-how anlaşmaları yapmak suretiyle, gelişmiş arıtma teknolojileri transferleri de yaparak projeler ürettiğini, başta enerji olmak üzere inşaat, metal gibi sektörlerde de Avrupa Standartlarına hizmet verdiğini, "Artaş Yapı+şekil" markasını 05/02/2013 tarihinde 19,36 ve 42. sınıflarda tescil ettirdiğini, davalı, müvekilinin 30 yıldır kullandığı ticaret unvanından doğan hakkını tescil ettirdiği marka vasıtası ile ihlal ettiğini ileri sürerek davalı adına 2010/38141 no ile tescilli "Artaş Yapı+şekil" markasının 42.sınıftaki tescilinden" Bilimsel ve sınai inceleme, araştırma hizmetleri, mühendislik hizmetleri, bilgisayar hizmetleri, proje hizmetleri, inşaat mühendislik ve mimarlıkla ilgili proje hizmetleri" nin çıkarılmasını talep ve dava etmiştir.
 
@@ -135,6 +149,8 @@ Davalı vekili cevap dilekçesi sunmamıştır.
 Usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına hükmedilmesi gerekirken aksi yöndeki çoğunluk görüşüne katılmıyoruz.
 
 ## Yargıtay 9. HD 2022/1479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735942500)
 
 Davacı vekili, davacının davalı Belediyede 28.05.2003 tarihinden 6111 sayılı Kanun ile devir tarihi olan 05/11/2011 tarihine kadar itfaiye eri olarak çalıştığını, yirmi dört saat esasına göre çalıştığı halde fazla çalışma ücretlerinin ödenmediğini belirterek bir kısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
 
@@ -157,6 +173,8 @@ SONUÇ: Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/7102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696645900)
+
 Davacı; 30/04/2007 tarihinde davalıdan araç satın aldığını, 2008 haziran ayında kaporta ve sağ çamurluk boyasında beyaz renkli benek benek dökülme oluştuğunu ve giderek arttığını, 16/08/2008 ve 31/10/2008 tarihlerinde durumun davalıya bildirdiği halde sorunun giderilmediğini, oluşan dökülmelerin üretim hatasından kaynaklandığını bildirerek aracın ayıpsız misli ile değişimine karar verilmesini, bu mümkün olmadığı takdirde bedelinin tahsiline karar verilmesini talep etmiştir.
 
 Davalılar; davanın reddini dilemişlerdir.
@@ -177,6 +195,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2021/4671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683349800)
+
 Davacılar vekili, tarafların paydaş maliki oldukları dava konusu 1869, 364, 468, 1859, 424, 329, 2550 ve 204 parsel sayılı taşınmazları davalının Eylül 2005 tarihinden itibaren tek başına kullandığını, davalının kendisine yapılan uyarılara rağmen haksız elatmayı sürdürdüğünü belirterek, elatmanın önlenmesini ve geriye dönük 5 yıllık 20.000 TL ecrimisilin tahsilini talep etmiştir.
 
 Davalı, taşınmazlara elatması olmadığını, 424, 329 ve 2550 parsel sayılı taşınmazların mirasbırakan tarafından dava dışı ...’e haricen satıldığını ve yıllardır bu kişi tarafından kullanıldığını, 468 parsel sayılı taşınmazın yeşil alan olup kullanılmadığını, 364 parsel sayılı taşınmazın kuru arazi olup kullanılmadığını, 204 parsel sayılı taşınmazın sulak arazi olup emlak vergisi, sulama masraflarının icar parasıyla zor karşılandığını, bu araziden gelir elde etmediğini, 1869 parsel sayılı taşınmazda kendi payına düşen yeri kullandığını, belirterek davanın reddini savunmuştur.
@@ -195,11 +215,15 @@ SONUÇ: Açıklanan nedenlerle, tarafların yukarıda 2. ve 3. bentte belirtilen
 
 ## Yargıtay 2. CD 2019/18624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568253500)
+
 Soruşturma aşamasında tutulan 10.07.2014 tarihli CD izleme ve tespit tutanağında, görüntülerdeki şahısların sanık ... ve suça sürüklenen çocuk ... olduğunun tespit edildiğinin belirtilmesi karşısında; sanığın ve suça sürüklenen çocuğun bilirkişi marifeti ile çekilen fotoğraflarının, kamera görüntüleri ile birlikte Emniyet Genel Müdürlüğü veya Jandarma Komutanlığı Kriminal Dairesi Başkanlığına gönderilip, olaya ilişkin görüntülerin bulunduğu CD üzerinde, olanaklı ise görüntü iyileştirmesi de yapılmak suretiyle, bu görüntüler ile sanık ve suça sürüklenen çocuğun fotoğrafları arasında karşılaştırma yapıldıktan sonra tüm deliller birlikte değerlendirilerek sanığın ve suça sürüklenen çocuğun hukuki durumlarının takdir ve tayini gerekirken, CD görüntülerine ilişkin tek bir bilirkişi tarafından tanzim edilen rapora itibar edilerek eksik inceleme ve kovuşturma sonucu yazılı şekilde hüküm kurulması, …
 
 Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495500700)
 
 Davalı vekili; davacının geri kazanım ürünlerini tesis dışına çıkardığı kantar kayıtları ile sabit olduğu, davacı şirketin müvekkili şirketten alacağı bulunmadığını beyanla davanın reddini savunmuştur.
 
@@ -215,6 +239,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. CD 2018/10728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456908500)
+
 Sanığın idaresindeki araç ile karşıdan karşıya geçmekte olan katılana çarparak basit tıbbi müdahale ile giderilemeyecek ve hayat fonksiyonlarını orta (3) derecede etkileyecek nitelikte kemik kırığına neden olacak şekilde yaralanmasına sebebiyet verdiği olayda, mahkemece her ne kadar sanığa %50 kusur izafe eden 06/09/2013 tarihli tek kişilik bilirkişi raporuna dayanılarak beraat hükmü kurulmuş ise de, dosya içindeki Adli Tıp Kurumu Trafik İhtisas Dairesi heyet raporunda sanığa atfı kabil kusur bulunmadığının belirtilmesi karşısında, trafik ihtisas dairesi heyet raporu ile bilirkişi raporu arasındaki çelişkinin giderilmesi amacıyla Karayolları Genel Müdürlüğünden veya teknik üniversitelerin öğretim görevlilerinden oluşan bir heyetten veya İTÜ Trafik Kürsüsünde görevli bilirkişilerden kusur durumunu bildirir rapor aldırılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması, …
 
 …
@@ -222,6 +248,8 @@ Sanığın idaresindeki araç ile karşıdan karşıya geçmekte olan katılana 
 Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 9. HD 2018/8868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423793700)
 
 Davacı, iş akdinin haksız olarak feshedildiğini iddia ederek kıdem ve ihbar tazminatı, fazla çalışma ücreti, ulusal bayram ve genel tatil ücreti alacaklarının tahsilini talep etmiştir.
 
@@ -239,6 +267,8 @@ Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/5060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462934600)
+
 Mahkemece verilen ilk karar davacının çek keşide tarihinden önceki zamana ait imza örnekleri getirtilerek imza incelemesi yapılması gerekçesi ile bozulmuş, bozmaya uyan mahkemece dava konusu iki adet çekte davacı keşideciye atfen atılı imzaların davacı eli ürünü olup olmadığı yönünden ... Kurumu Fizik İhtisas Dairesine gönderilmiştir.Bu kurum tarafından davacının 2009 yılına yakın ve tercihen bu tarihten önce daha fazla samimi imza örneği gerektiği gerekçesi ile ön rapor verilmiştir.Mahkemece adli tıpça istenen belgeler toplandıktan sonra dosyanın yeniden ... kurumuna gönderilmesi gerekirken dava konusu iki çekten biri için üç kişilik grafoloji uzmanı bilirkişiye tevdi edilmiş ancak bunlardan ....'a yeminli görev tevdii yapılmamış, ikisi yeminli biri yeminsiz kuruldan rapor alınmış ancak dava konusu diğer çek için bu kere tek kişilik bilirkişiden rapor alınmıştır. Mahkemece yapılan bu tahkikat şekli hukuki güvenlik ilkesine aykırı olmuş yerel mahkeme kararının bu gerekçe ile bozulması gerekirken Dairemizce onanmıştır.Bu yüzden davalı vekilinin karar düzeltme talebiyle dosyanın yeniden incelenmesinde bu hususlar saptanmış ve Dairemizin 22.02.2017 tarih ve 2016/7444 E.
 2017/1382 K.sayılı onama kararının kaldırılarak yerel mahkeme kararının yukarıdaki gerekçe ile bozulması gerekmiştir.
 
@@ -248,11 +278,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme talebi
 
 ## Yargıtay 16. HD 2018/2391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421508500)
+
 Mahkemece; davacı lehine zilyetlikle edinim koşullarının oluştuğu gerekçesi ile yazılı şekilde hüküm kurulmuş ise de, tek kişilik bilirkişi raporu ile yetinilmiş, taşınmazın niteliği ve taşınmaz üzerinde ekonomik amaca uygun zilyetlik olup olmadığı kesin olarak belirlenmemiştir. Bu şekilde eksik araştırma ve inceleme ile hüküm kurulamaz. Doğru sonuca varılabilmesi için mahallinde yaşlı, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan, komşu köylerde ikamet eden, elverdiğince yaşlı şahıslar arasından seçilecek yerel bilirkişiler, aynı yönteme göre tespit edilecek taraf tanıkları ve fen bilirkişisi, 3 kişilik ziraat mühendisleri kurulu huzuruyla yeniden keşif yapılmalıdır.
 Keşif sırasında yerel bilirkişiler ve tanıklardan taşınmazın öncesinin ne olduğu, taşınmazın öncesinde mera olup olmadığı, bitişik mera parselinden ne suretle ayrıldığı, mera parseli ile arada ayırıcı unsur bulunup bulunmadığı, komşu mera parselinin kadim mera olup olmadığı, sorulup saptanmalı, bilirkişi ve tanık sözleri komşu parsel tutanak ve dayanakları ile denetlenmeli, dinlenen bilirkişi ve tanık beyanları arasında çelişki doğduğu takdirde gerektiğinde yüzleştirme yapılmak suretiyle giderilmeye çalışılmalı, ziraatçi bilirkişi kurulundan taşınmazın eğimi, niteliği, toprak yapısı, bitki örtüsü ve özellikle çekişmeli taşınmaz ile komşu mera parseli arasında doğal ya da yapay ayırıcı unsur olup olmadığı, mera parselinden nasıl ayrıldığı, öncesinin kamu orta malı niteliğinde mera olup olmadığı hususlarını içeren, çekişmeli taşınmaz ile komşu parselleri karşılaştırılmalı olarak değerlendiren, bilimsel verilere dayalı, önceki zirai bilirkişi raporunu da irdeleyen ayrıntılı ve gerekçeli rapor alınmalı; raporda belirtilen hususların somutlaştırılması için, taşınmazı tüm yönleriyle gösterecek şekilde çektirilecek fotoğraflar üzerinde çekişmeli taşınmaz kabaca işaretlettirilmeli ve keşfe
 katılacak fen bilirkişisinden keşif ve uygulamaları izleyip denetlemeye olanak veren, ayrıntılı ve çekişmeli taşınmaz ile komşu mera parselinin konumlarını yan kesit krokisi ile gösterip açıklayan rapor alınmalı, taşınmazların kadim mera olduğunun tespit edilmesi halinde zilyetlikle iktisap edilemeyeceği hususu da göz önünde bulundurularak, tüm deliller birlikte değerlendirilip sonucuna göre karar verilmelidir.
 
 ## Yargıtay 16. HD 2017/6479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389060800)
 
 Mahkemece davalı tarafın tutunduğu tapu kaydının çekişme konusu taşınmaza sınırları itibariyle uyduğu, taşınmazın tapu kaydının miktar fazlası üzerinde ise davalı taraf yararına zilyetlikle mülk edinme şartlarının gerçekleştiği kabul edilmek suretiyle hüküm kurulmuş ise de; yapılan araştırma, inceleme ve uygulama karar için yeterli bulunmamaktadır. Davalı tarafın dayanak yaptığı 10.10.1958 tarih 20 sıra numaralı tapu kaydı mahalline yeterli şekilde uygulanıp kapsamı belirlenmemiş, keşfi takip edecek şekilde fen bilirkişisi tarafından hudutları gösterir şekilde rapor ibraz edilmemiş, mahkemece taşınmaz başında yapılan keşifte davanın niteliği gereği menfaati bulunmayan komşu köylerden belirlenecek bilirkişilerin dinlenmesi gerekirken komşu köyden dinlenip taşınmaz hakkında bilgisi olmadığını belirten tek bilirkişinin ve tutanak bilirkişilerinin dinlenilmesi ile yetinilmiştir. Ayrıca taşınmazın niteliğini ve sınırlarını belirleme maksadıyla hava fotoğraflarından yararlanılmamıştır. Dava konusu taşınmazın mera olduğu iddia edildiğine göre de mahallinde yapılacak keşifte yöntemince mera araştırması yapılması gerekmektedir.
 Sağlıklı sonuca varılabilmesi için, öncelikle davalı tarafın dayandığı tapu kaydının dayanağı belgeler, tedavülleri varsa dayanağı olan ilam ya da harita ile kadastro sırasında revizyon görüp görmediği araştırılarak varsa revizyon gördüğü parsellerin tutanakları ve kesinleşmeleri halinde kadastroca oluşan tapu kayıtları getirtilmeli, yine çekişmeli taşınmaza ait tespitten geriye doğru 15-20-25 yıl öncesine ait stereoskopik hava fotoğrafları getirtilerek dosya keşfe hazır hale getirilmelidir.

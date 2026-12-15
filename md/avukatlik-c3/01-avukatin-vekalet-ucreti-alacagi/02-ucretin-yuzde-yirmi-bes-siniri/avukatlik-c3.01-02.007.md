@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/855 E., 2025/2053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194506700)
+
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
 …
@@ -36,6 +38,8 @@ Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyize konu Daire kararının, dava konusu Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin beşinci cümlesinde yer alan "... ve hastanın bilgileri tedavi olacağı özel hastaneye, Muayene Bilgi Yönetim Sistemi (MBYS) üzerinden Bakanlıkça belirlenen form ile gönderilir." ibaresi yönünden davanın reddine ilişkin kısmının bozulması gerektiği oyuyla …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/853 E., 2025/2052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194506600)
 
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
@@ -52,6 +56,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyiz
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/851 E., 2025/2051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190407500)
+
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
 …
@@ -66,6 +72,8 @@ Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyize konu Daire kararının, dava konusu Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin beşinci cümlesinde yer alan "... ve hastanın bilgileri tedavi olacağı özel hastaneye, Muayene Bilgi Yönetim Sistemi (MBYS) üzerinden Bakanlıkça belirlenen form ile gönderilir." ibaresi yönünden davanın reddine ilişkin kısmının bozulması gerektiği oyuyla …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/847 E., 2025/2050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190405400)
 
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
@@ -82,6 +90,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyiz
 
 ## Danıştay 8. D. 2023/866 E., 2023/5732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047115000)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -95,6 +105,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının yukarıda açıklandığı şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 8. D. 2023/383 E., 2023/5731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047068100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -110,6 +122,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 8. D. 2023/381 E., 2023/5729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047988800)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -123,6 +137,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda açıklandığı şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 8. D. 2023/380 E., 2023/5728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047067800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -138,6 +154,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 8. D. 2023/379 E., 2023/5727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044780300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -151,6 +169,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda açıklandığı şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 8. D. 2023/377 E., 2023/5725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044421500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -166,6 +186,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 8. D. 2023/376 E., 2023/5724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044780200)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -180,6 +202,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 8. D. 2023/375 E., 2023/5723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044675000)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -193,6 +217,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda açıklandığı şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 8. D. 2023/373 E., 2023/5722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044674900)
 
 İlk Derece Mahkemesi kararının özeti: ...
 

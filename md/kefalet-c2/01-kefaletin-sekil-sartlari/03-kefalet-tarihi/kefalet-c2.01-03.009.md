@@ -37,6 +37,8 @@ Ankara 2. İcra Müdürlüğünün 2016/5512 sayılı icra takip dayanağı gene
 
 ## Adana BAM 9. HD 2021/1640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718086700)
+
 Davacı vekili, müvekkilinin dava dışı 3.şahıs ... ...'e, davalı bankanın Adana/Yavuzlar şubesinden kullanacağı tarımsal kredi için kefil olduğunu, tarımsal kredi olduğu için şartların daha iyi olduğunu düşünen müvekkilinin, davalı banka tarafından gerekli açıklamalar yapılmadan ve sonuçlarının ne olacağı hatırlatılmadan, iradesi sakatlanarak ve yanıltılarak müteselsil kefil yaptırıldığını, Adana İli, Seyhan İlçesi, ...Mah., ...Parselde adına kayıtlı olan taşınmazı üzerine ipotek konulduğunu, 03/07/2015 tarihinde yapılan bu işlemlerden sonra aynı gün dava dışı ... ...'e banka tarafından 81.000,00.TL tutarında kredi kullandırıldığını, en son Mayıs ayında başka bir sözleşme nedeniyle yapılmış olan fazla ödemelerin bu krediye aktarıldığını, ve 81.000,00.TL'lik kredinin geri ödemesinin tamamlandığını, müvekkilinin banka şubesine gittiği ve ipoteğin kaldırılmasını talep ettiğini, 126.900,00.TL'lık kredi borcunun ödenmesi halinde ipoteğin kaldırılacağının söylendiğini, kefillik nedeniyle müvekkilinin bakiye borcunun 101.730,00.TL'lik olduğunu yazılı olarak bildirildiğini, asıl borcun sona erdiğinde kefaletin de sona erdiğini, 25/05/2015 tarihli Genel Kredi Sözleşmesi'nde imzasının
 olmaması nedeniyle ipotek dayanağının bulunmadığı, dava dışı 3.kişinin ipotek edilmiş taşınmazları bulunduğundan öncelikle bu taşınmazların paraya çevrilmesinin gerektiğini, müvekkilinin borçlu olmadığının tespitine, müvekkili adına kayıtlı Adana İli, Seyhan İlçesi, ...
 
@@ -54,6 +56,8 @@ Sözleşme ve kefalet tarihi itibariyle uygulanması gereken 6098 sayılı TBK'n
 anlaşılmıştır.
 
 ## İstanbul BAM 16. HD 2021/1301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665071500)
 
 …
 
@@ -98,6 +102,8 @@ faiz alacağı 75,67 TL, BSMV 3,78 TL, temerrüt tarihinden 10.03.2018 takip tal
 
 ## İzmir BAM 11. HD 2021/927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675029800)
+
 İhtiyati haciz talebine dayanak bonoda keşide tarihi 18.08.2017 tarihi olup, kefiller için alınan imzaların üstünde kefalet tarihinin 18.05.2017 olarak belirtilmesi bononun kambiyo senedi vasfını ortadan kaldırmaz. Bonoda ve genel kredi sözleşmesinde talebe dayanak bononun teminat senedi olarak verildiğine dair herhangi bir ibare bulunmadığı gibi bu bononun teminat senedi olarak verildiğine yönelik herhangi bir yazılı delil de sunulmamıştır. Bonoların teminat senedi niteliğinde olması, kambiyo senedi vasfını ortadan kaldırmadığı gibi, bu şekilde düzenlenen teminat senetlerine dayanılarak ihtiyati haciz istenilebilecektir. Bono yönünden alacağın muaccel olması için kat ihtarının yapılması da gerekmemektedir. İİK'nın 45. maddesi yollamasıyla aynı yasanın 167. maddesi uyarınca alacağın rehinle teminat altına alınması, kambiyo senetlerine mahsus haciz yoluyla takip yapılmasına da engel teşkil etmez. İİK'nın 167.maddesi gereğince alacağı emre muharrer senede müstenit olan bankanın alacağı rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus icra takibinde bulunabilecektir.
 İhtiyati hacze itiraz sebepleri olarak bildirilen bu itirazlar İİK.265. maddesinde sınırlı olarak belirtilen itiraz sebepleri arasında olmadığı gibi söz konusu itirazların açılacak ayrı bir davada yargılama konusunu oluşturabileceği, kambiyo senedi vasfını haiz bononun illetten mücerret olması ve vadesinin geçmiş olması nedeniyle ihtiyati haciz için yaklaşık ispat koşulunun yerine getirildiği anlaşılmakla ; ihtiyati haciz talep tarihi itibarıyla alacak muaccel olup rehinle de teminat altına alınmadığından İİK'nın 257/1. maddesindeki ihtiyati haciz şartları bulunmaktadır. İİK'nın 257/2. maddesinde muaccel olmayan olan alacaklar için belirlenen koşullar da aranmayacağından açıklanan sebeplerle, ilk derece mahkemesince ihtiyati hacze itiraz eden borçlular ..., ... ve ...'un itirazlarının reddine karar verilmesinde bir isabetsizlik bulunmadığından itiraz eden borçlular vekilinin istinaf itirazları yerinde değildir.
 
@@ -119,6 +125,8 @@ Ayrıca sözleşmede şartlarına aykırılık bulunmamakta olduğu gibi, ayrıc
 
 ## Trabzon BAM 4. HD 2020/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702284500)
+
 Davacı vekili dava dilekçesinde özetle; davalı aleyhine, dava dışı .... San. Tic.
 
 …
@@ -139,6 +147,8 @@ Dava konusu kredi ilişkisinde kredi kullandıran davacı banka, kredi müşteri
 
 ## İstanbul BAM 12. HD 2019/1122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528395500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk derece mahkemesince yapılan yargılama sonucunda, davalının Ticari Kredi Kartı borcu hariç diğer borçlara kefaletinin sona erdiği, zira davacının diğer ticari kredilerden dolayı kefillikten istifa ettiği gerekçesiyle davanın kısmen kabulüne,davalının ticari kredi kartı borcuna ilişkin itirazın iptali ile takibin devamına karar verilmiştir.
 
 …
@@ -148,6 +158,8 @@ Dosya kapsamında mevcut bilirkişi raporları denetime ve hüküm kurmaya elver
 İlk derece mahkemesince alınan bilirkişi raporları yeterince denetime açık olmadığından, 03.07.2019 tarihli bilirkişi raporu Dairemizce denetime açık ve hüküm kurmaya elverişli nitelikte görülmüştür.
 
 ## İstanbul BAM 12. HD 2019/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497389900)
 
 …
 
@@ -163,6 +175,8 @@ Ancak bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması veya
 HÜKÜM: Yukarıda açıklanan nedenlerle;İtiraz eden borçlu .... vekilinin istinaf başvurusunun KISMEN KABULÜNE, İstanbul 15.Asliye Ticaret Mahkemesi’nin 2018/1146 D.İş 2018/1146 K. sayılı 04.02.2019 tarihli ek kararının HMK 353(1)b-2 maddesi uyarınca adı geçen borçlu yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2018/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435781900)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece, taraflar arasında bağıtlanan bila tarihli ve 1 yıl süreli "Acentelik Sözleşmesi" gereğince davalının davalı şirketin acentesi olarak faaliyet gösterdiği, sözleşmenin 21.maddesi gereğince davalı ...'in bu sözleşmeyi müteselsil kefil sıfatıyla imzaladığı ancak sözleşmede kefalet limiti bulunmadığından TBK 583.maddesi gereğince kefaletinin geçerli olmadığı ve bu nedenle borçtan sorumlu tutulamayacağı, davacının davalı yana ait cari hesap özeti ve iptal edilen poliçelerden dolayı davalı acenteden takip tarihi itibariyle 45.258,76- TL tutarında alacaklı olduğu, sözleşme kapsamında verilen 3.000-TL tutarlı teminat mektubunun dava açıldıktan sonra nakde çevrildiği ve davalı şirketin borcunun 42.995,34 -TL'ne düştüğü belirlenmiş ise de, bu tahsilatla borç tamamen sona ermediğine bu durumun nihai infaz aşamasında icra müdürlüğüncce dikkate alınması gerektiği, takip tarihi itibariyle davacının davalı acenteden 45.258,76 -TL tutarında alacaklı olduğu belirlendiğinden takip dosyasındaki itirazının bu miktar üzerinden iptaline, davacı alacağı likit olup, davalı itirazında haksız bulunduğundan İ.İ.K.nun 67/2. maddesi hükmü gereğince takdiren tespit edilen miktarın % 20'si oranında

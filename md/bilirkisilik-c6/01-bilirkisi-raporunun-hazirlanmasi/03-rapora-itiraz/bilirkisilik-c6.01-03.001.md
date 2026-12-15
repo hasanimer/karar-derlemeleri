@@ -40,6 +40,8 @@ Somut olayda başvurucu, tıbbi müdahaleden önce olası riskler hakkında bilg
 
 ## Danıştay 7. D. 2023/1845 E., 2025/2087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195717600)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -51,6 +53,8 @@ DANIŞTAY TETKİK HÂKİMİ ...'NIN DÜŞÜNCESİ : Vergi tekniği raporunda bel
 2.... Bölge İdare Mahkemesi ...Vergi Dava Dairesinin... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/4963 E., 2023/1235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987418500)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesinin; davacılar yakınının ölüm olayında davalı idarenin hizmet kusurunun bulunduğu gerekçesiyle dava dilekçesinde talep edilen tazminat miktarları ile sınırlı olarak davanın kabulü ile 40.000,00 TL maddi, 75.000,00 TL manevi tazminatın davanın açıldığı tarih olan 23/07/2014 tarihinden itibaren işletilecek yasal faiziyle birlikte davacılara ödenmesine karar verilmiştir.
 
@@ -82,6 +86,8 @@ Davanın kabulüne ilişkin … İdare Mahkemesinin … tarih ve E:…, K:… sa
 
 ## Danıştay 6. D. 2022/1326 E., 2022/7448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807446700)
+
 İlk Derece Mahkemesi kararının özeti: Davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 14/01/2014 tarih ve E:2013/8808, K:2014/68 sayılı kararıyla bozulması üzerine bozma kararına uyularak davanın kısmen kabulü ile 74.487,23-TL maddi tazminatın ve 4.000,00-TL manevi tazminatın davalı Çevre, Şehircilik ve İklim Değişikliği Bakanlığından, 74.487,23-TL maddi tazminatın ve 4.000,00-TL manevi tazminatın davalı İstanbul Büyükşehir Belediye Başkanlığından, 74.487,23-TL maddi tazminatın ve 4.000,00-TL manevi tazminatın davalı Avcılar Belediye Başkanlığından olmak üzere toplam 223.461,69-TL maddi tazminatın ve 12.000,00-TL manevi tazminatın dava tarihinden itibaren hesaplanacak yasal faiziyle birlikte davalı idarelerden alınarak davacıya ödenmesine karar verilmiştir.
 
 …
@@ -104,6 +110,8 @@ Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:
 
 ## Danıştay 10. D. 2019/5573 E., 2022/4067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877056400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili düzenlenen bilirkişi raporunda davacıda meydana gelen maluliyetin her türlü özene rağmen oluşabilen herhangi bir tıbbi ihmal veya kusur izafe edilemeyen komplikasyon olduğu belirtildiğinden davalı idareye atfı kabil bir kusur bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -118,6 +126,8 @@ Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2019/10080 E., 2021/5215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731950500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosya kapsamının, olaya yönelik olarak Adli Tıp Kurumu 1.
 
 …
@@ -129,6 +139,8 @@ Bu itibarla, İstanbul Üniversitesi Tıp Fakültesi Kadın Hastalıkları ve Do
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/658 E., 2021/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661180900)
 
 Davalı yanında müdahil tarafından, Mahkemece davanın ihbar edilmemesi nedeniyle davaya ilişkin bilgi, belge ve bilirkişi raporuna itirazlarını sunma olanağının olmadığı, dolayısıyla adil yargılanma hakkının ihlal edildiği, davadan, davalı idareye Bilgi Edinme Kanunu kapsamında yapılan başvuru sonucunda verilen cevaptan haberdar olunduğu, aynı şekilde duruşma gününün, Kanuna aykırı şekilde duruşma tarihinden en az 30 gün önce verilmediği ve duruşma gününün, 22/10/2020 tarihli müdahale isteminin kabulüne dair kararla bildirildiği ve bu kararın 28/10/2020 tarihinde tebliğ edildiği, 1 haftalık sürenin duruşmaya hazırlanmak için yeterli olmaması nedeniyle duruşmanın ertelenmesinin talep edildiği, ancak erteleme talebi kabul edilmeyerek, kendilerinin yokluğunda karar verildiği, bilirkişi raporunda jeolojik yönden eksik olduğu ileri sürülen derin sondajlara, hidrojeolojik kesitlere yönelik bilgilerin, jeolojik-hidrojeolojik etüt raporunun 29. sayfasında yer aldığı, aynı şekilde jeotermal akışkanın kimyasal özelliklerine yer verilmediği tespitine karşın, hidrojeolojik değerlendirme raporunun eki su analizi sonuçları kısmında proje kapsamında alınan numunelerin analizinin yapıldığı ve deney
 sonuçlarının PTD'de yer aldığı ve elde edilen değerlerin, bilirkişi raporunda dikkate alınmadığı belirtilen Orman ve Su İşleri Bakanlığı Su Yönetimi Genel Müdürlüğünün … tarih ve … sayılı yazısındaki değerlerin altında kaldığı, MT raporlarının ise uluslararası standartlarda hazırlandığı, jeofizik mühendisi tarafından ileri sürülen ruhsat alanının dışında konturlama yapıldığı yönündeki değerlendirmenin hatalı olduğu, nitekim, yapısal bütünlük içerisinde yorumlanması amacıyla ruhsat alanının dışında da konturlama yapıldığı, ziraat mühendisi tarafından dava konusu projenin tarım arazilerinden hangisinin kapsamında yer aldığının belirtilmediği, sadece tarım arazilerinin genel özelliklerinden bahsedildiği, dolayısıyla ziraat mühendisliği bakımından dava konusu kararın hangi yönleriyle uygun olmadığının somut bir biçimde ortaya konulamadığı, kaldı ki projenin bulunduğu alanın, kuru marjinal tarım arazisi niteliğinde olduğu ve bu alanda jeotermal kaynak arama çalışması yapılmasına hukuken bir engel bulunmadığı, aynı zamanda proje alanının, Manisa Büyük Ova koruma alanı dışında kaldığı, bilirkişilerce jeotermal yatırımların olası risklerinden bahsedilerek soyut değerlendirmelerde
@@ -144,6 +156,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 10. D. 2019/6368 E., 2020/6967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669589000)
+
 TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, bilirkişi raporuna itiraz süresinin dolması beklenmeden karar verildiği, bilirkişi heyetinde sadece bir kişinin kadın doğum uzmanı olduğu, küçüğün fiziksel muayenesi yapılarak sağlık durumunun idarenin kusuruyla ilgisinin olup olmadığı hususunda değerlendirme yapılması gerektiği, davacıların hizmetten genel olarak faydalanamama nedeniyle ilk yatıştan sonra taburcu olduğu, Hasta Hakları Kurulu kararının da bu yönde olduğu, Adli Tıp Raporunda keyfi bir taburculuk olarak değerlendirildiği, yetersiz raporun hükme esas alınamayacağı, objektif hazırlanmadığı, ebenin NST çıktısını almadığı hususunun göz ardı edildiği, bu raporun disiplin soruşturması neticesinde düzenlenen rapor ile çeliştiği, ebenin nöbetçi veya başka bir doktoru çağırmadan bebeği saatlerce doğumda beklettiği, bebeğin mekonyum nedeniyle solunum yapamaz halde doğduğu, acil olarak başka hastaneye sevk edildiği, engelli kalmasına neden olunduğu, Adli Tıp Genel Kurulundan rapor alınması gerektiği, kalp atışında düşme olan bebeğin sezaryena alınması gerekirken normal yoldan doğurtulduğu, NST yapılmadığı için de bebekteki sorunun anlaşılamadığı ileri sürülmektedir.
 
 …
@@ -151,6 +165,8 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, bilirkişi raporuna iti
 Yukarıda özetlenen gerekçeyle davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2015/3192 E., 2020/4218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635510300)
 
 Davacılar tarafından; herhangi bir kusurunun bulunmadığı olaydan sonra iş gücü kaybı yaşadığı, hükmedilen tazminat miktarının yetersiz olduğu ve maddi zarar yönünden yaptırılan bilirkişi incelemesi sonucunda alınan rapora, tedavi giderleri ile bakım giderlerinin dahil edilmediği ve emeklilikte herhangi bir zararının olmayacağı belirtilmesine rağmen gerekçelendirilmediği iddialarıyla itiraz ettikleri, rapora itirazın sonucuna göre ıslah hakkını kullanacaklarını belirtmelerine rağmen, Mahkemece itiraz hususunun karara bağlanmadığı, ıslah hakkının engellendiği, manevi tazminatın düşük olduğu, Mahkeme kararının aleyhine olan kısmının bozulması gerektiği ileri sürülmektedir.
 
@@ -167,6 +183,8 @@ DÜŞÜNCESİ : Temyiz isteminin kabulü ile Mahkeme aşamasında davacının bi
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Yargıtay HGK 2019/86 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498879400)
 
 Davalılar vekili, davacının aktif dava ehliyetini ispatlaması gerektiğini, müvekkili tarafından yapılan çevirinin tamamen farklı olduğunu savunarak davanın reddini istemiştir.
 
@@ -196,6 +214,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2017/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343023000)
+
 Davacı vekili müvekkili ile davalı arasında akdedilen asıl ve ek sözleşmeler gereği davalıya ait arsa üzerinde inşaat yaparak teslim ettiğini, bağımsız bölümlerin kullanılmaya başlandığını ancak davalı yanca bedelin bir kısmının ödenmediğini ileri sürerek davalı tarafından yapılan feshin haksızlığının ve geçersizliğinin tespitine, hak ediş bedellerinden bakiye 1.744.650,73 TL alacaklarından, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla şimdilik 60.000,-TL alacağın işlemiş ve işleyecek reeskont faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -212,6 +232,8 @@ Bu durumda Ağır Ceza Mahkemesinde yargılaması sürdürülen davanın sonucun
 SONUÇ: Davalı-karşı davacı kooperatif vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen ilave nedenlerden dolayı 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86945400)
 
 Davalı H.. Y.. vekili, kusuru, hasarı kabul etmediğini, davacının olayda kırmızı ışık ihlali yaptığını, davacı aleyhinde mahkemenin 2008/1700 Esas sayılı dosyası ile dava açtıklarını dosyaların birleştirilmesi gerektiğini belirterek davanın reddini savunmuştur.
 
@@ -236,6 +258,8 @@ Somut olayda; yerel mahkeme tarafından da bidayette, dava konusu uyuşmazlığ�
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2010/461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76921300)
 
 Mahkemece benimsenen delil tespiti dosyasındaki bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiş ise de, yapılan araştırma ve soruşturma, toplanan deliller hüküm vermeye yeterli değildir.
 

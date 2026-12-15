@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2017/4344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386942700)
+
 Dairemizin hükmüne uyulan bozma ilâmının 3. bendinde altı taraflarca imzalanmış tutanakta gösterilen senetlerin iş sahibince yükleniciye yapılmış ödemeler olarak kabulü gerektiğine işaret edilmiştir. Davalı iş sahibi vekilinin 10.06.2011 havale tarihli dilekçesine ekli 20.06.2005 tarihi ile başlayıp 30.12.2005 tarihi ile biten ek 1 teslim tutanağında tarafların imzası bulunmakta ise de .... ...... ... ... Yapı Kooperatifi Senet Teslim Tutanağı başlığı altında 1. sayfa olduğu anlaşılan ve 15.06.2007 tarihiden 28.02.2008 tarihine kadar ... ... ... ... Malzeme San. Tic. Ltd. Şti. ile ... ... 'a ait senetlerle ilgili teslim tutanağı altında imza bulunmamakta, bunun devamındaki yine altında ek 2 yazılı ve sayfa 2 olduğu anlaşılan ... ... ... Yapı Kooperatifi Senet Teslim Tutanağı altında tarafların imzasının bulunduğu anlaşılmaktadır.
 Dairemizin hükmüne uyulan bozma ilâmı gereğince altında tarafların ve yetkililerin imzası olan teslim tutanaklarındaki senetlerin iş sahibince yükleniciye yapılmış ödemeler olarak kabulü yerinde ise de tarafların imzasının taşımayan ve az yukarıda içerikleri belirtilen senet keşidecileri ile senetlerin tanzim tarihlerinin, ilk ve son keşide tarihleri yazılı senetlerdeki ödemelerin yükleniciye yapılmış ödeme olarak kabulü doğru olmamıştır. Her ne kadar hükme esas alınan bilirkişi raporunda ... 15. İcra Müdürlüğü'nün 2009/15108 Esas sayılı dosyasında yapılan icra takibi nedeniyle yükleniciye yapılan 20.000,00 TL ödeme toplam ödeme miktarına dahil edilmemiş ise de ödeme yapılan senet keşidecileri davalı iş sahibi kooperatif yetkilileri olduğundan bunların da iş sahibince yükleniciye yapılmış ödeme olarak kabulü gerekmektedir. Yine bozma ilâmı sonrası alınan bilirkişi raporunda 31.607,87 TL asgari işçilik prim borcu hesaplanıp, bu miktarın toplam ödeme içine dahil edilmediği belirtilmiş, davacının alınan bilirkişi raporuna karşı verdiği 25.05.2015 tarihli dilekçesindeki itirazları değerlendirilmek üzere ek rapor alınmamıştır.
 
@@ -30,6 +32,8 @@ Bu halde mahkemece bozmadan sonra oluşturulan ve hükme esas raporu düzenleyen
 SONUÇ: Yukarıda 1. bentte açıklanan sebeplerle davacının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/4328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386707300)
 
 Mahkemece aldırılan raporun, sözleşme ve eklerini yeterince incelemediği, savunmada ileri sürülen hususları araştırıp karşılamadığı, ... İşleri Genel Şartnamesi, ... İşleri Genel Teknik Şartnamesi gibi sözleşme ekleri arasında sayılmayan esaslar dikkate alınarak hazırlandığı, metraj ve birim fiyatlar yönünden yapılan hesaplamanın Yargıtay denetimine elverişli olmadığı anlaşıldığından hükme esas alınması hatalı olmuştur.
 
@@ -40,6 +44,8 @@ Bu durumda mahkemece yapılacak iş; HMK 281/3. maddesine göre talimat yolu ile
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüne, kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/3419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367617200)
 
 Mahkemece, mahallinde keşif yapılmak sureti ile bilirkişi kurulundan 13.06.2013 havale tarihli rapor alınmıştır.
 
@@ -53,6 +59,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı-karşı davalının d
 
 ## Yargıtay 15. HD 2017/3334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367522000)
+
 Dava, eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup mahkemece davanın reddine dair verilen karar, davacı tarafından temyiz edilmiştir.
 
 Davacı davasında davalının 08.09.2013 tarihli sözleşme ile tek katlı galvanizli çelik ev yapımı işini üstlendiğini, nakden ve üçüncü kişilere onun adına yapılan ödemelerle birlikte toplam 134.321,03 TL ödemeye rağmen işi terkettiğini, mahkemede 21.01.2014 tarihinde yaptırdıkları tespitte yapılan imalâtın bedelinin 50.000,00 TL olarak tespit edildiğini, yapılan ödemeye göre fazla ödeme olarak davalıdan 85.000,00 TL alacaklı olduklarını belirterek bu bedelin davalıdan tahsiline karar verilmesini talep etmiş, mahkemece alınan bilirkişi raporuna göre eksik işlerin tüm işe oranının %40 olup, gerçekleşen imalâtın eksiklikleri düşüldükten sonra %60 oranında olduğu bu oranın 125.000,00 TL götürü bedele uygulandığında hak edilen imalât bedelinin 75.000,00 TL olduğu davalıya yapıldığı kabul edilen 75.000,00 TL ödeme düşüldükten sonra fazla ödenen iş bedelinin kalmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -65,6 +73,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına 
 
 ## Yargıtay 15. HD 2017/2887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353736400)
+
 Yine birleşen 2006/262 Esas sayılı dosya ile ilgili olarak İstanbul Teknik Üniversitesi öğretim üyeleri tarafından düzenlenen inceleme raporunda hemşire misafirhanesinin betonarme taşıyıcı sistemindeki çatlaklar (ayıplar) nedeniyle güçlendirme yapılmasına gerek olmadığı belirtilmişse de, bu mevcut ayıpların eserin reddine gerektirecek nitelikte olmadığı manasında olup ayıpların giderim bedeli ve nefaset indirimi yapılmasını engellemediğinden bu rapor üzerine yüklenici tarafından giderilen ayıplar dışında kalan ayıplar yönünden iş sahibi nefaset indirimi ile giderim bedelini talep etmekte haklıdır. Bilirkişilerce bu hususlar üzerinde durulmadan görüş bildirilmiştir. Bu durumda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 281/3. maddesi hükmünce gerçeğin ortaya çıkması için mahkeme gerekli gördüğü takdirde yeniden görevlendireceği bilirkişiler aracılığıyla tekrar inceleme yaptırmalıdır.
 
 O halde mahkemece yapılması gereken iş, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 281/3. maddesi uyarınca gerçeğin ortaya çıkması için yeniden oluşturulacak konusunda uzman bilirkişi kurulundan sözleşme ve dosyadaki mevcut deliller, tutanak ve tüm belgeler birlikte değerlendirilmek suretiyle taraflar arasındaki kesin hesabı denetime elverişli bir biçimde yeniden çıkartmak, davalı iş sahibinin buna göre fazla ödemesi olup olmadığını, varsa bunun nelerden kaynaklandığı ve miktarını belirlemek, taraf itirazları olduğunda bunları cevaplandırmak üzere gerektiğinde ek rapor almak, birleşen 2006/262 Esas sayılı dosyada nefaset bedeli ve giderilmeyen ayıpların giderim bedeli konusunda da yine gerekçeli ve denetime elverişli rapor alınıp değerlendirilmek suretiyle asıl ve birleşen 2004/168 ve 2006/262 Esas sayılı davalarda sonucuna uygun hüküm kurmaktan ibarettir.
@@ -74,6 +84,8 @@ O halde mahkemece yapılması gereken iş, 6100 sayılı Hukuk Muhakemeleri Kanu
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. bent uyarınca taraf vekillerinin temyiz itirazlarının kabulüyle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/1330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319836300)
 
 Davacı, taraflar arasında konusu "Evrenseki Liman Yürüyüş Yolu, Rıhtım ve Taş Duvar Yapımı İşi" olan sözleşme bulunduğunu, sözleşmenin haksız olarak feshedildiğini belirterek sözleşmenin haksız olarak feshedildiğinin tespitine, teminat mektubunun iadesine, haksız fesih nedeniyle uğranılan zarar ve yapılan iş nedeniyle 100.000,00 TL alacağın tahsiline karar verilmesini istemiş, ıslah dilekçesiyle alacak talebini 489.029,13 TL'ye çıkartmış, davalı, Kömürcüler Deresi Taşkın tesisinin ... tarafından Evrenseki Belediyesi'ne devredildiğini, ...'den izin alınmadan tesiste değişiklik yapılamayacağını ancak yapılan bu iş için ...'den izin alınmadığını, Evrenseki Belediyesinin kapanmış olması nedeniyle Manavgat Belediyesi ile yeni devir sözleşmesi yapılması gerektiği ve 15 Mayıs-15 Ekim tarihleri arasında inşaat yasağı olduğundan mücbir sebep ile sözleşmenin feshedildiğini, belediyeye yüklenebilecek kusurun bulunmadığını belirterek davanın reddini savunmuş, mahkemece sözleşmenin haksız feshedildiğinin tespitine, 86.000,00 TL bedelli teminat mektubunun iadesine, 489.029,13 TL alacağın 08.07.2014 tarihinden itibaren yasal faiziyle davalıdan tahsiline karar verilmiştir.
 
@@ -89,6 +101,8 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin diğer temyiz 
 
 ## Yargıtay 15. HD 2017/778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318199800)
+
 Mahkemece yapılan yargılama sürecinde mahallinde keşif yapılmak suretiyle; İTÜ Makina Mühendisliği öğretim üyelerinden oluşan bilirkişi heyetinden 08.11.2013 tarihli birinci bilirkişi raporu ve yine mahallinde keşif yapılmak suretiyle ... Üniversitesi öğretim üyelerinden oluşan heyetten 17.07.2014 tarihli ikinci bilirkişi raporu alınmış, öncelikle davanın zamanaşımı nediyle reddine karar verilmiş Dairemizin işin esasının incelenmesi gerektiği yönündeki bozmasına uyularak yeniden yargılama yapılmış ve bozmadan sonra ikinci bilirkişi raporunun hükme elverişli olduğu gerekçesi ile bu rapora göre hüküm oluşturulmuştur.
 
 …
@@ -103,6 +117,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2017/120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/317883200)
+
 Davacı vekili dava dilekçesinde, davalının IL 6659310-... nolu sözleşme ile ...’ye abone olduğunu, abonelikten doğan borçlarını ödemediğini, davalının müvekkili şirkete 95.558,51 borçlu olduğunu ileri sürerek asıl alacak için Tarifeler Yönetmeliği gereği dava tarihinden itibaren .../.../2010 tarihine kadar aylık %..., .../.../2010 tarihinden sonrası için aylık %....40 oranında gecikme cezası ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı idarenin abonesi olduğunu, müvekkili şirketin işlerinin bozulması sebebi ile borçlarını ödeyemediğini, borçların yapılandırıldığını, müvekkili şirketin davacıya senet verdiğini, senetlerin bir kısmının ödendiğini, senet dışı abonelik borçları için davacının müvekkili şirket aleyhinde takip başlattığını, halen bir kısım senetlerin davacının uhdesinde olduğunu, talep edilen alacağın hangi dönemlere ait olduğunun belli olmadığını, mükerrer tahsilatın söz konusu olduğunu belirterek davanın reddini istemiştir.
@@ -116,6 +132,8 @@ Hal böyle olunca, mahkemece öncelikle dosyanın daha önceki bilirkişi dış�
 SONUÇ:Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davacı yararına, BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/4930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225641000)
 
 Dava, haksız fiil nedeniyle tazminat istemine ilişkindir.
 
@@ -133,6 +151,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 3. HD 2016/3608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/206480100)
+
 Davacı vekili, dava dilekçesinde; davalı belediyeye herhangi bir su aboneliği borçlarının olmadığı halde, davalı tarafından haksız olarak 22/03/2010 tarihli 27.579,73 TL bedelli su faturası tahakkuk ettirildiğini ileri sürerek; müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, cevap dilekçesinde; davanın reddini istemiştir.
@@ -148,6 +168,8 @@ Hal böyle olunca, mahkamece; öncelikle anılan abonelikteki dava konusu tahakk
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 6. HD 2016/3589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209445100)
 
 Dava, hor kullanma bedeli ve erken tahliye nedeniyle mahrum kalınan kira alacağının tahsili istemlerine ilişkindir.
 
@@ -165,6 +187,8 @@ Bu nedenle delil tespiti yoluyla alınan bilirkişi raporuna itiraz etmemiş ola
 SONUÇ:Yukarıda (1),(2) ve (3) No'lu bentlerde açıklanan nedenlerle davalıların temyiz itirazlarını kabulü ile açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/3520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220904600)
 
 Davacı vekili, müvekkili ile davalı şirket arasında 13.12.2007 tarihli yazılım kullanma lisans sözleşmesi, uygulama danışmanlığı sözleşmesi ve yazılım standart destek sözleşmesi başlıklı 3 ayrı sözleşmenin imzalandığını, bu sözleşmelerde öngörülen yükümlülüklerin müvekkili tarafından yerine getirildiğini, davalının ise söz konusu yazılımı kullanamadığını belirterek sözleşmelerde belirlenen ücreti tam olarak ödemediğini, bu bedelin tahsili için başlatılan icra takibine de haksız olarak itiraz ettiğini ileri sürerek, icra takibine yapılan itirazın iptaline ve icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -185,6 +209,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı birleşen 
 
 ## Yargıtay 15. HD 2016/2344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225667500)
+
 Yargılama sırasında hazırlanan bilirkişi raporu ile hakem yargılaması sırasında düzenlenen bilirkişi raporları karşılaştırıldığında; 180 metre üzerinde karotlu - karotsuz delgi imalâtı bakımında yargılama sırasında alınan bilirkişi raporunda sözleşmenin 6.3. maddesi gereğince hesaplanan fiyat farkı hariç 6.240.431,19 € (Fiyat farkı dahil 7.882.288,64 €) yüklenici alacağı tespit edilmişken, hakem yargılaması sırasında bu rakam yine sözleşmenin 6.3. maddesi gereğince hesaplanan fiyat farkı hariç 5.727.889,00 € (Fiyat farkı dahil 8.454.364,16 €) olarak hesaplanmıştır. Benzer şekilde, derivasyon tünelleri çıkış kazısı imalâtları yönünden yargılama sırasında sözleşmenin 6.3. maddesi gereğince hesaplanan fiyat farkı hariç 5.837.351,44 € (Fiyat farkı dahil 6.698.360,78 €) yüklenici alacağı tespit edilmişken, hakem yargılaması sırasında bu rakam yine sözleşmenin 6.3. maddesi gereğince hesaplanan fiyat farkı hariç 7.018.348,00 € (Fiyat farkı dahil 10.359.081,64 €) olarak belirlenmiştir.
 Diğer taraftan, yargılama sırasında alınan bilirkişi raporunda sözleşmenin 6.3. maddesinde gösterilen fiyat farkı hariç 2.350.542,39 € (Fiyat farkı dahil 2.968.970,09 €) yüklenici alacağı tespit edilen dolu savak giriş yapılarına ilişkin kazı imalâtı ile 412.700,98 € (Fiyat farkı dahil 521.282,61 €) yüklenici alacağı tespit edilen daimi site imalâtı bakımından hakem yargılaması sırasında alınan bilirkişi raporunda yüklenici alacağının bulunmadığı yönünde görüş bildirilmiştir.
 
@@ -195,6 +221,8 @@ Dava konusu edilen yamaç temizliği imalâtı ile GR 3-4 ortak ulaşım tüneli
 Bu durumda, davacı yüklenici tarafın 180,00 metre üzeri delgi imalâtlarını konu alan talebinin, bu imalâtların dâhil olduğu hakedişlere yüklenici tarafından, sözleşme eki Bayındırlık İşleri Genel Şartnamesi'nin 39. maddesine uygun şekilde bir ihtirazî kayıt ileri sürülmemiş olması nedeniyle reddine karar verilmesi gerekir. Mahkemece bu husus üzerinde durulmadan karar verilmiş olduğundan, kararın bu yönden bozulması gerekir. Bu nedenlerle, mahalli mahkeme kararının 180,00 metre üzeri delgi imalâtları yönünden bozma ilâmında gösterilen nedenle bozulmasına dair çoğunluk görüşüne iştirak edemiyorum.
 
 ## Yargıtay 15. HD 2016/2250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225604400)
 
 Dava, eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup, mahkemece davanın reddine dair verilen karar, davacı tarafından temyiz edilmiştir.
 
@@ -207,6 +235,8 @@ Davacı davasında kendilerinin dava dışı ... Belediyesi ile aralarında düz
 SONUÇ : Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2016/2095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194716600)
 
 Dava, eser sözleşmesinden kaynaklanmakta olup, hakedişlerden haksız olarak kesildiği iddia edilen bedellerin iadesi ve sözleşme dışı yapılan ek işlerin tahsili istemine ilişkindir.
 

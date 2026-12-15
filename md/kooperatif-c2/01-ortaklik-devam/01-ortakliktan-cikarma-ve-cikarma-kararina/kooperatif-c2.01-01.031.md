@@ -48,6 +48,8 @@ Maddesi ve ana sözleşmenin 14/2 maddesi gereğice yönetim kurulu tarafından 
 
 ## İzmir BAM 11. HD 2023/1712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966157100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davaya konu 11.05.2019 tarihli genel kurul toplantısına ilişkin çağrı yazısının davacıya 04/04/2019 tarihinde tebliğ edildiği, ancak davacının 11/05/2019 tarihli genel kurul toplantısına katılmadığı ve karara muhalif kalarak keyfiyeti tutanağa geçirmediği gerekçesiyle Kooperatifler Kanunu'nun 53. madde kapsamında davaya konu genel kurul toplantısının iptaline yönelik talep yönünden davanın dava şartı yokluğu nedeniyle; tapu iptali ve tescil talebi yönünden ise ferdi mülkiyete geçilerek tapuların ortaklara devredildiği ve ortaklıktan doğan parasal yükümlülüklerin de noksansız yerine getirilmiş olması gerektiği, ancak davacının dava tarihi itibariyle üyelikten doğan yükümlülüklerin yerine getirilmemiş olması ve davalı kooperatif tarafından ferdi mülkiyete geçilmediği gerekçesiyle yasal şartları oluşmayan davanın reddine karar verilmiştir.
 
 …
@@ -61,6 +63,8 @@ Eldeki davada, davacının taleplerinden birinin kooperatif genel kurul kararın
 İzmir 6.Asliye Ticaret Mahkemesinin 08.12.2022 tarih 2019/953 E. - 2022/858 K. sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965777100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalı ...ne sözlü olarak başvuru yaptığını, üyelikten çıkarıldığının belirtildiğini, müvekkilinin Ortaca 1.
 
@@ -82,6 +86,8 @@ Bu açıklamalara göre; eldeki davada davacının kooperatif üyeliğinden ihra
 
 ## Kayseri BAM 1. HD 2023/1492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962288700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Kayseri 9. Asliye Hukuk Mahkemesince; "Tüm dosya kapsamı birlikte değerlendirildiğinde; Yukarıda açıklandığı üzere dava kooperatif üyeliğinden kaynaklanan el atmanın önlenmesi ve ecrimisil isteğine ilişkin olup davaya bakmakla görevli mahkemenin asliye ticaret mahkemesi olduğu (bkz aynı yönde Kayseri BAM 6.
 
 …
@@ -89,6 +95,8 @@ Bu açıklamalara göre; eldeki davada davacının kooperatif üyeliğinden ihra
 Dosya kapsamına göre taraflar arasındaki uyuşmazlık; ... ili ... ilçesi ... Mah. ...Mevkii ... pafta ... ada ... parselde kayıtlı ve dava dışı kooperatifçe inşa ettirilen binadaki ... nolu dairenin davacının murisi ...'e tahsis edildiği, sonrasında muris ...'in kooperatif üyeliğinden ihraç edildiği ve ... numaralı dairenin davalı ...'ya tahsis edildiği, davacının murisinin ihracı sonrası Kayseri 2. Asliye Ticaret Mahkemesi'nce dava dışı ... Yapı Kooperatifi ile ihraca yönelik davanın devam etmesi nedeniyle ihraç kararı kesinleşmeden davalının taşınmazı işgal ettiğinden bahisle davalının taşınmazael atmasının önlenmesini ve ecrimisil ödenmesini talep edip edemeyeceği noktasında toplanmakta olup eldeki dava, TTK’da düzenlenen mutlak ticari davalardan olmadığı gibi, tarafların tacir olmadığı da gözetildiğinde, her iki tarafın ticari işletmesiyle ilgili de olmadığından nispi ticari dava da değildir. Bu nedenle, davaya bakmakla görevli mahkeme Asliye Ticaret Mahkemesi değil, 6100 sayılı HMK’nun 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesidir.
 
 ## Sakarya BAM 7. HD 2023/1437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937302000)
 
 Davalı vekili cevap dilekçesinde özetle; davacının 08.03.2012 tarihli yönetim kurulu kararı uyarınca kooperatif eski üyelerinden ...’den üyelik hakkını devir ve teslim alarak kooperatife üye yapıldığını, davacının üye olduktan sonra hiç aidat ödemesi yapmadığını, davacının dava dilekçesinde peşin satış ile daire teslim aldığı başkaca borcunun bulunmadığını söylenmiş ise de; bu hususun kabulünün mümkün olmadığını, zira kooperatife üye olunurken yönetim tarafından bir miktar peşinat alınmakta olup, kooperatif devam ettiği sürece de her üye için aidat borcu tahakkuk ettirildiğini, üyelik sırasında alınan peşinatın aidat ile bir ilgisinin bulunmadığını, aidat borcunun kooperatifin üyeler adına yapmış olduğu iş ve işlemler için geçerli olup, genel kurullarda belirlenen aidat miktarlarını davacının ödemediğini, aidat borcu ödeme yükümlülüğünün kooperatifin tasfiye edilmesine kadar devam edeceğini, Kooperatifler Kanunu 31. maddesinde ana sözleşmenin ortakları ek ödemelerle yükümlendirebileceğinin belirtildiğini, Kooperatif Ana Sözleşmesi’nin 21. maddesinde; ortakların taahhüt ve tediye ettikleri ortaklık payları dışında, kooperatif amaçlarının gerçekleşmesini sağlamak üzere genel kurulca
 kararlaştırılacak miktardaki, arsa, altyapı, inşaat ve benzeri gider taksitlerini ödemek zorunda olduğunun düzenlendiğini, kanuni düzenlemeler uyarınca genel kurullarda belirlenen miktarda aidatların tüm üyeler için tahakkuk ettirilerek tahsil yoluna gidildiğini, ancak davacının hiç aidat ödemesi yapmadığının tespit edildiğini, bu nedenle aleyhinde Gebze 4.
@@ -121,6 +129,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İzmir BAM 11. HD 2023/1378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942968000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:
 Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının davalı kooperatifin üyesi olduğu, kooperatif tarafından davalının ihracına ilişkin olarak 28.05.2012 tarih 2011/4 sıra nolu ve 28.05.2012 tarih 2012/8 sıra nolu yönetim kurulu kararı alındığı, ihraca dayanak alınan ihtarnamelerin usulüne uygun olarak tebliğ edilmediği, usulsüz ihtarname sebebiyle ihraç kararı alınmasının mümkün olmadığı, ayrıca ihtarnamelerde belirtilen davacı borcunun davacının gerçek borcunu yansıtmadığı, bu yönü ile ihtarnamenin usulsüz olduğu, ayrıca bilirkişi raporunun dosya kapsamına uygun olduğu, kooperatifin üye aidatlarının temini yönünden acil ihtiyacının bulunmadığı, kooperatifin amacını gerçekleştirmek bakımından ağır parasal ihtiyaçlarının bulunmadığı, ayrıca aidat alacakları içinde icra takibi ile aidat alacaklarının temini mümkün olduğu anlaşıldığından, davalı kooperatifin davacıyı ihraç etmesi yerinde görülmediğinden; davanın kabulüne, davacının, davalı kooperatifin 28/05/2012 tarih, 2011/4 sıra nolu 28/05/2012 tarih, 2012/8 karar sayılı iptal kararlarının iptaline, davacının davalı kooperatifin ortağı olduğunun tespitine karar verilmiştir.
 
@@ -138,6 +148,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 17. HD 2023/1338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975155400)
+
 Dava, kooperatif ortaklığından ihraç kararının iptali istemine ilişkindir.
 
 …
@@ -152,6 +164,8 @@ Uyuşmazlık, davacının, ihracına yönelik davalı kooperatif yönetim kurulu
 
 ## İstanbul BAM 17. HD 2023/1313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982828200)
+
 Dava, kooperatif üyesi olduğundan bahisle adına tahsis edildiği iddia edilen dava konusu taşınmazın tapusunun iptali ile davacı adına tescili, olmadığı taktirde bedelinin faizi ile tahsili istemine ilişkindir.
 
 …
@@ -164,6 +178,8 @@ davacıya da bağımsız bölüm vermekle yükümlü olduğu, davacı 7 nolu vil
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun REDDİNE,2-Davalı kooperatif vekilinin yapmış olduğu istinaf başvurusunun yukarıda belirtilen nedenlerle KABULÜ ile, İstanbul 18. Asliye Ticaret Mahkemesinin 2022/67 Esas, 2022/169 Karar ve 03/03/2022 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/1261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946985000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... 03.03.2017 tarih ve 2017/8 sayılı yönetim kurulu kararı ile davacının Beyoğlu ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898468000)
+
 TTK'nın 547. maddesine dayalı ihya davalarında davalı taraf, şirket veya kooperatifin en son tasfiye memuru veya tasfiye kurulu ile yasal hasım konumunda bulunan ticaret sicili müdürlükleridir.Somut olayda, ihyası talep olunan ... Ltd. Şti'nin sicil kayıtları incelendiğinde, şirketin şirketin tasfiyesinin sona erdiği 10.10.2019 tarihinde tescil edildiğinden sicil kaydının terkin edildiği, şirket yetkilisinin ve tasfiye memurunun ... olduğu anlaşılmıştır. Bir şirket veya kooperatifin ihyası davasında davacı taraf, şirket ortaklarından herhangi biri, şirket veya kooperatifin en son yetkilileri, o şirkette veya kooperatifte daha önce çalışmış bulunan herhangi bir işçi, şirket veya kooperatiften alacağı bulunan herhangi bir gerçek veya tüzel kişi alacaklı, özetle hukuki menfaati bulunan herhangi bir kişi olabilir. Bu nedenle davacının aktif dava ehliyeti bulunduğu kabul edilmelidir.Alınan Ticaret Sicil Müdürlüğü yazısından ve şirket sicil dosyası kapsamından; ihyası istenilen şirketin tasfiye edilerek sicil kaydının terkin edildiği anlaşılmıştır.
 Davacı tarafından açılmış olan tespit davası nedeniyle davacının bu davayı açmakta hukuki yararının ve taraf olma ehliyetinin bulunduğu kabul edilmiştir. H.M.K.'nın 326-(1) maddesi uyarınca; kanunda yazılı haller dışında, yargı giderleri davada haksız çıkan taraftan alınmasına karar verilir. Tasfiye sürecinde tasfiyenin eksiksiz yapılmasından tasfiye memuru sorumludur. Şirketin tasfiyesinden evvel şirket aleyhinde açılan dava sonuçlanmadan tasfiyenin sonlandırılması nedeniyle tasfiyenin tam olarak tamamlandığı kabul edilemez ve açıklanan neden ile HMK 326 gereği davalı tasfiye memuru aleyhine yargı giderine hükmedilmesi yoluna gitmek gerekmiştir.Ticaret sicili müdürlükleri, ihya davalarında yasal hasım konumunda olduğundan, sicilden terkin işlemlerini yasa ve tüzük hükümlerine uygun yapmış olan sicil müdürlüğü yargılama giderlerinden sorumlu tutulamaz. Yargıtayın emsal kararları bu yöndedir (Yargıtay 11.Hukuk Dairesinin 2005/13309 E.2007/837 K. Sayılı kararı; Yargıtay11.Hukuk Dairesinin 2016 / 2926 Esas 2016 / 3585 Karar ve 04.04.2016 tarihli kararı).
 
@@ -30,6 +32,8 @@ Davacı tarafından açılmış olan tespit davası nedeniyle davacının bu dav
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-Davalı tasfiye memuru ...'ün istinaf başvurusunun KISMEN KABULÜNE; İstanbul 19. Asliye Ticaret Mahkemesi'nin 19/08/2022 tarih ve 2022/504 Esas - 2022/663 Karar sayılı kararının 6100 Sayılı HMK'nun 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2023/869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951985100)
 
 Dava, kooperatiflerin ihyası istemine ilişkindir.
 
@@ -40,6 +44,8 @@ Davacı vekili dava dilekçesinde, müvekkili tarafından ... 3.Asliye Hukuk Mah
 Yukarıdaki açıklamalar ışığında dosyanın incelenmesinde, davacı tarafından açılan ve görülmekte olan irtifak kamulaştırma bedelinin tespiti ile bu hakkın davacı adına tapuya kayıt ve tescili talepli davanın yargılamasında mahkemece dava konusu taşınmazın malik sıfatıyla paydaşlarından olan kooperatifin ihyası hususunda süre verilmesi üzerine kooperatifin ihyasını talep etmekte hukuki yararının bulunduğu, kooperatifin malvarlığının eksik tasfiye edildiği ve aleyhine görülmekte olan davanın niteliği göz önüne alındığında ilk derece mahkemesince kooperatifin ihyasına karar verilmesinde isabetsizlik bulunmadığı gibi, tasfiye memuru olup istinaf başvurusunda bulunan davalının ilk derece mahkemesinde yapılan yargılamada sağlık sorunları nedeniyle tasfiye memurluğu yapamayacağına yönelik bir beyanı olmadığı gibi, ilk olarak istinaf dilekçesinde belirttiği sağlık sorunları olduğu iddiasına yönelik somut bir belgede sunulmadığından ilk derece mahkemesince tasfiye memuru olarak atanmasında da usul ve yasaya aykırı bir yön görülmemiştir.
 
 ## Ankara BAM 21. HD 2023/588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897787600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili kurumun sigortalılarından ...'nın, .... Ltd, Şti.'nin alt işveren olduğunu, asıl işveren olan ...'in yapımını üstlendiği ... Projesinde inşaat sıva ustası olarak çalışmakta iken 10.05 2013 tarihinde yüksekten düşmek suretiyle iş kazası geçirerek malul kalması neticesinde kurum tarafından sigortalıya ödenen ilk PSD ile tedavi giderinden kaynaklı kurum zararının rücuen tahsili istemiyle taraflarınca, ....
 
@@ -64,9 +70,13 @@ Bu nedenle, en son tasfiye memuru olan davalı ...'a dava yöneltilmesinde bir u
 
 ## Ankara BAM 23. HD 2023/518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875831700)
+
 İhyası sağlandığında tasfiye haline dönen kooperatifi, 1163 sayılı Kooperatifler Kanununun 98. maddesi yollamasıyla ihya davasının açıldığı tarihte yürürlükte bulunan 6762 sayılı Türk Ticaret Kanununun 450 ve 219/1. maddeleri uyarınca davalarda temsil yetkisi tasfiye memurlarına aittir. 1163 sayılı Kooperatifler Kanununun 81. maddesinin 3. fıkrasına göre mahkemece ve genel kurulca tasfiye memurları seçilmediği takdirde tasfiye işlemlerini yönetim kurulu yapar.
 
 ## Adana BAM 9. HD 2023/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895043400)
 
 Davalı ... tarafından verilen cevap dilekçesi ile; davacı tarafından ödenen amme alacağının asıl borçlusunun tasfiye edilen SS.... Konut Yapı Kooperatifinin olduğu, dolayısıyla davanın anılan yasa hükmü uyarınca asıl amme borçlusu olan SS....
 
@@ -109,6 +119,8 @@ Davalılar ..., ... ve ...'ın istinaf başvuru taleplerinin ESASTAN REDDİNE �
 
 ## İzmir BAM 4. HD 2022/1921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812362500)
+
 Davalılar vekili cevap dilekçesinde özetle; davayı ve davacının iddialarını kabul etmemek kaydıyla aktif husumet ehliyeti yokluğu nedeniyle davanın reddine karar verilmesini talep ettiklerini, davacı şirket 6102 Sayılı Türk Ticaret Kanunun geçici 7.maddesi uyarınca .... Müdürlüğü tarafından ihtar 08/04/2014 tarih 8623 sayılı Türkiye Ticaret Sicili Gazetesinde yayınlanan ilana rağmen süresi içerisinde bildirilmediğinden 31/10/2014 tarihinden itibaren sicilden resen silindiği ve tescil edildiğinin ilan edildiğini, bu surette hukuk alemindeki varlığı sona eren münfesih şirketin yargılamanın tarafı olmak ehliyetinin bulunmadığı, Afyon 2.
 
 …
@@ -120,6 +132,8 @@ Davalılar vekili cevap dilekçesinde özetle; davayı ve davacının iddiaları
 Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf isteminin 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828138400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ...'nin 03/10/2008 tarihinde doğum nedeniyle hak kazandığı, annelik iş göremezlik ödemesini, Sosyal Güvenlik Kurumundan alamamış olması nedeniyle; İzmir 12. İş Mahkemesinde açmış olduğu annelik iş görmezlik ödemesinin talebi konulu davasında, müvekkilin işçi olarak hizmetinin tespiti için davanın kabulüne karar verildiğini, ancak Yargıtay'ın müvekkilin SGK'dan talep ettiği ödemeyle ilgili olarak hizmet cetveline göre; yanında işçisi olarak sigortalı çalıştığı tüm kişilerin de davaya davalı olarak dahilini gerekli görerek, ilk derece mahkemesinin kararını sadece usul yönünden bozduğunu, SGK'dan doğum nedeniyle annelik iş görmezlik ödemesinin talep edildiği döneme ilişkin SGK kayıtlarında sigortalı olarak gözüktüğü davaya dahili gereken işverenlerden bir tanesinin ...
 
@@ -141,6 +155,8 @@ Davacı vekilinin istinaf itirazlarının kamu düzeni yönünden ESASTAN KABUL�
 
 ## İzmir BAM 20. HD 2022/1454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810618100)
+
 Davacı vekili dava dilekçesinde özetle; İzmir 2. Asliye Ticaret Mahkemesi’nin 2014/1670 Esas 2015/388 K. sayılı 14.04.2015 tarihli kararı ile dava konusu ... Kooperatifinin Kuşadası 3.
 
 …
@@ -158,6 +174,8 @@ TTK’nın geçici 7. maddesinin 2. fıkrası “davacı veya davalı sıfatıyl
 Bu durumda; mahkemece hakkında açılmış dava varken terkin işlemi yapılması aynı yasanın geçici 7. maddesine aykırı olup, esasen tasfiyesi de yapılmadığından ve yapılacak tasfiye işlemi de yasaya uygun olmayacağından yalnızca taraf teşkilinin sağlanması bakımından tasfiye memuru da atanmasına gerek olmadan ihya kararı verilmesi gerekirken bu husus gözetilmeksizin davanın hak düşürücü süreden reddine karar verilmesi doğru olmamış, hükmün bu nedenle kaldırılması gerekmiş ise de, anılan yanlışlığın giderilmesi yeniden yargılamayı gerektirmeyeceğinden Dairemizce yerel mahkeme kararının davacı lehine kaldırılmasına, hakkında derdest dava bulunan kooperatifin sicil kaydını resen terkin eden .... müdürlüğünün dava açılmasına sebebiyet vermesi nedeniyle yargılama giderleri ile vekalet ücretinden sorumlu tutulması gerekmesine rağmen davacının dava dilekçesinde yargılama gideri ve vekalet ücreti talebi olmadığından bu yöndeki giderlerin de davacı üzerinde bırakılmasına yönelik olarak HMK'nun 353/1-b-2 maddesi uyarınca aşağıda yazılı şekilde karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2022/1436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816362500)
 
 Limited Şirketinin terkin işlemi hukuka uygun değildir. Bu nedenle dava konusu ihyası istenen şirketin terkin işleminin hukuka uygun olmadığı açıktır. İlk derece mahkemesince, ihyası istenen şirketin TTK'nın geçici 7.maddesi uyarınca usulüne uygun terkin edilmediğinden şirkete tasfiye memuru atanmaksızın şirketin ihyasına karar verilmiştir. Kaldı ki silinme sebebine göre de tasfiyeye tabi tutulmasına gerek olmadığından davalının istinaf başvurusunun esastan reddine karar vermek gerekmiştir (Yargıtay 11. Hukuk Dairesi'nin 20/11/2017 tarih ve 2016/8629 esas 2017/6341 karar sayılı emsal içtihatı). ..."denilerek Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca ticaret sicil kaydından terkin için şirkete ve şirketin temsilcisine öncelikle tebliğ edilmesi gerektiği, şirkete ve şirketin temsilcisine tebliğ edilmeksizin doğrudan ticaret sicil gazetesindeki ilan sureti ile yapılan ihtaratın usulüne uygun olmadığı, bu yüzden şirketin ihyasının gerektiği ifade edilmiştir. İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi'nin 30/12/2021 tarih 2021/1769 Esas 2021/1662 Karar sayılı ilamında;
 "...Mahkemece davanın Hak düşürücü süre nedeniyle davanı reddine karar verilmiş, karara karşı davacı vekili istinaf yasa yoluna başvurmuştur. TTK'nın geçici 7. maddesi uyarınca, 01.07.2015 tarihine kadar sayılan halleri tespit edilen ya da bildirilen şirketlerin tasfiyeleri, ilgili kanunlardaki tasfiye usulüne uyulmaksızın bu madde uyarınca yapılır. TTK'nın geçici 7. maddesinde belirtilen şartların gerçekleşmesi halinde ticaret sicil memurluğu tarafından şirketin sicil kaydı terkin edilir. Terkin edilmeden önce, TTK'nın geçici 7/4-a maddesi uyarınca, kapsam dâhilindeki şirket ve kooperatiflerin ticaret sicilindeki kayıtlı son adreslerine ve sicil kayıtlarına göre şirket veya kooperatifi temsil ve ilzama yetkilendirilmiş kişilere bir ihtar yollanır. Yapılacak ihtar, ilan edilmek üzere Türkiye Ticaret Sicili Gazetesi Müdürlüğüne aynı gün gönderilir. TTK'nın geçici 7/2. maddesine göre, davacı veya davalı sıfatıyla devam eden davaları bulunan şirket veya kooperatiflere bu madde hükümleri uygulanmaz.
@@ -190,6 +208,8 @@ Dairemizce Yargıtay bozma ilamına uyma kararı verilmiş, dava tarihi itibariy
 326 uyarınca yargılama gideri ve vekalet ücretine hükmedilmesine dair, usuli kazanılmış haklar gözetilmek suretiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2022/978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803317300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece tüm dosya kapsamına göre; davacıların avukatlık sözleşmesinden kaynaklanan alacaklarının tahsiline yönelik dava açması ve işlemlerinin yürütülüp sonuçlanması gerektiğinden davayı açmakta hukuki yararlarının bulunduğundan bahisle davanın kabulüne, eski tasfiye memurlarının ek tasfiye işlemlerini yapması için tasfiye memuru olarak atanmalarına, keyfiyetin tescil ve ilanına karar verilmiş, karar tasfiye memurları vekili tarafından istinaf edilmiştir. Dairemiz, 07/07/2020 tarih, 2020/56 E.
 

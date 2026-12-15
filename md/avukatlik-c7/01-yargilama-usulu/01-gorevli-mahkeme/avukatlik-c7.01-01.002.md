@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477597600)
+
 Davacı avukat asıl ve birleşen davalar ile, davalıların murisi ile aralarında imzalanmış olan vekalet sözleşmesi nedeniyle izale-i şuyu davalarını takip ettiğini, vekalet ücretinin tahsili için davalılara karşı başlattığı icra takiplerine itiraz edildiğini, yapılan itirazların iptaline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -36,6 +38,8 @@ Bu durumda mahkemece, verilecek ara kararla davaya tüketici mahkemesi sıfatıy
 SONUÇ: Temyiz edilen kararın (1) no’lu bentte açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 22. HD 2018/20261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477096200)
 
 Davacı vekili, müvekkilinin davalı işveren nezdindeki Hukuk Müşavirliği'nde 07.01.2003 tarihinden 31.07.2007 tarihine kadar sözleşmeli avukat olarak çalıştığını, müvekkilin görev yaptığı süre içerisinde dava ve icra takiplerinden dolayı karşı tarafa yükletilen avukatlık ücretlerinin yasaya aykırı olarak Hukuk Müşavirliği, İnsan Kaynakları, Teftiş ve Muhasebe Müdürlüğü personeli arasında %60 lık kısmının üç avukat, kalan %40 lık kısmının da bu belirtilen ünitelerde çalışanlar arasında paylaştırıldığını, müvekkiline çalıştığı süre boyunca takip ettiği davalardan doğan karşı tarafa yükletilen avukatlık ücretinden dolayı herhangi bir ödeme yapılmadığını, 1136 Sayılı Avukatlık Kanunu'na göre davayı takip eden avukata ücret tarifesine uygun olarak, görev yapılan süre içerisinde doğan ve karşı tarafa yükletilen vekalet ücretlerinin davayı takip eden avukata ait olacağı aleni olmakla birlikte müvekkilinin takip ettiği davalardaki ücretlerinin müvekkili dışında avukatlar ile avukat olmayan kişiler arasında paylaştırıldığından bahisle, ... l. ve 2.
 
@@ -52,6 +56,8 @@ Davalı vekili, aradaki ilişki vekalet sözleşmesinden kaynaklandığından ö
 Temyiz olunan kararın, yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/11836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503199900)
 
 Davalı ...vekili, davanın reddine karar verilmesini savunmuştur.
 
@@ -73,6 +79,8 @@ Avukatlık Asgari Ücret Tarifesi 3. maddesinde; "Yargı yerlerince avukata ait 
 
 ## Yargıtay 13. HD 2018/3117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412143200)
+
 Davacılar murisleri İsmet'in, davalıların cebri tescil davasını avukat olarak takip ettiğini ancak haksız olarak azledildiğini, ücret sözleşmesi ile kararlaştırılan vekalet ücretinin de ödenmediğini ileri sürerek, toplam 20.000 TL. vekalet ücreti ile 20.000 TL. manevi tazminatın faizi ile ödetilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -91,6 +99,8 @@ SONUÇ: Yukarıda açıklanan 1. bent gereğince temyiz olunan kararın BOZULMAS
 
 ## Yargıtay 13. HD 2017/9384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372341300)
+
 Davacı, avukat olan davalının, avukatlık hizmeti alacağı olduğundan bahisle, aleyhine icra takibi başlattığını, ancak böyle bir borcunun olmadığını ileri sürerek, davalıya borçlu olmadığının tespitini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -105,11 +115,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2017/7302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/345568200)
+
 Dava tarihinde yürürlükte bulunan 6100 sayılı HMK'nun 2. ve 4. maddelerine göre, vakfa ilişkin davalar miktarına bakılmaksızın asliye hukuk mahkemesinde görülür. Davada, vakıf senedine göre ödenmeyen avukatlık ücreti yardımının faizi ile davalıdan tahsili istenildiğinden, mahkemece karardan sonra dosyaya sunulan "protokol" başlıklı 06.04.2017 tarihli sulh sözleşmesi de dikkate alınarak işin esası hakkında bir karar verilmesi gerekirken görevsizlik kararı verilmesi doğru görülmemiştir.
 
 SONUÇ: Temyiz edilen hükmün şimdilik diğer yönleri incelenmeksizin yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın Geçici 3. maddesi ve 1086 sayılı HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/6764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350549600)
 
 Davacı, davalı ile yapılan ücret sözleşmesi gereğince avukatlığını yaptığını, davalarını takip ettiğini ancak haksız olarak azledildiğini ve vekalet ücretinin ödenmediğini ileri sürerek, fazla hakları saklı kalarak 20.000 TL. vekalet ücretinin avans faizi ile ödetilmesini istemiştir.
 
@@ -129,11 +143,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen kararın BOZULM
 
 ## Yargıtay 20. HD 2017/3305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325932300)
+
 Davacı, taraflar arasında düzenlenen satış vaadi sözleşmesinden kaynaklanan tazminat, tapu iptal ve tescil ile bedelinin iadesine karar verilmesini istemiştir.
 
 ... 20. Asliye Ticaret Mahkemesince, davacıların serbest avukat olarak faaliyette bulundukları, 1136 sayılı Avukatlık Kanununun 1. maddesinde avukatlığın kamu hizmeti ve serbest bir meslek olduğu, bu nedenle avukat olan davacılar tacir konumunda olmadıkları, dolayısı ile dava, davacıların ticari işletmesi ile ilgili olmadığından ortada TTK'nın 4. maddesi kapsamında bir ticari davadan söz edilmesi mümkün olmadığı gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 11. HD 2017/1355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/322044700)
 
 Davacı vekili, davacının kuaför dükkanını içindeki demirbaş malzemeler ile birlikte davalıdan 72.000,00 TL karşılığında 22/03/2012 tarihinde devraldığını, 72.000,00 TL bedelin, mecurun kiracılık haklarının ve işletme haklarının devrine ilişkin hava parasını ve dükkanda bulunan ve dükkan ile birlikte devrolunan demirbaş malzemelerin ve taşınır eşyaların değerini oluşturduğunu, müvekkilinin davalıya her biri 2.000,00 TL bedelli ilki 22/04/2012 ödeme tarihli olmak üzere her ayın 22'sinde ödenecek 36 adet senet verdiğini, anılan dükkanın kiralayanı olan ...’in ihtarname çekerek kira sözleşmesine göre kiracı ...'in kiralayanın yazılı onayı olmadan kira sözleşmesini ve kiralananı devretme hakkının bulunmadığını, derhal mecurun boşaltılması gerektiğini bildirdiğini, davalıya verilen senetlerden dükkanda bulunan mallara karşılık gelenler dışında kalan ve kiralananın yani kira sözleşmesinin ve dükkanın işletme hakkının devrine ilişkin olanların bedelsiz kalacağını, müvekkilinin senetlerden toplam 22.000,00 TL bedelli 11 adedini ödeyeceğini, ancak geriye kalan ve bedelsiz kaldığı açık olan toplam 50.000,00 TL bedelli 25 adet senedi ödemesi halinde müvekkilinin büyük zarara uğrayacağını,
 davalının bu senetleri tahsil etmesi halinde haksız kazanç sağlayacağını ileri sürerek; toplam 36 senetten toplam 50.000,00 TL bedelli olan 25 adedinin iptallerine, bu senetler için müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
@@ -152,6 +170,8 @@ SONUÇ: Yukarida (1) nolu benttte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 12. HD 2016/22636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279009200)
+
 Alacaklı tarafından borçlu aleyhine Avukatlık Ücret Sözleşmesine dayalı olarak genel haciz yoluyla başlatılan ilamsız takipte, borçlunun borca itirazı üzerine alacaklı tarafından itirazın kaldırılması talebiyle icra mahkemesine başvurulmuş, mahkemece; icra takibinin konusunun Avukatlık vekalet ücreti olup, Avukatlık Ücret Sözleşmesinin, İİK.nun 68. maddesi kapsamında belge türünden olmadığı ve bu sözleşmeye dayalı alacaklara ilişkin inceleme görevinin tüketici mahkemelerinin görevi dahilinde olduğu gerekçesiyle dava dilekçesinin görev nedeni ile reddine, yasal süresinde yapılacak talep halinde dosyanın görevli ve yetkili ... Tüketici Mahkemesine gönderilmesine karar verildiği anlaşılmaktadır.
 
 …
@@ -159,6 +179,8 @@ Alacaklı tarafından borçlu aleyhine Avukatlık Ücret Sözleşmesine dayalı 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2016/17816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/275894500)
 
 Davacı, davalı avukata işçilik alacaklarının tahsili amacıyla vekaletname verdiğini, davalının açtığı davada özen borcuna aykırı davranarak zarara uğradığını ileri sürerek fazlaya ilşkin hakları saklı kalmak kaydıyla toplamda 11.997,00 TL maddi tazminatın faizi ile ödetilmesine karar verilmesini istemiştir.
 
@@ -173,6 +195,8 @@ Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başı
 SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararındaki gerekçenin değiştirilerek hükmün ONANMASINA …
 
 ## Yargıtay 4. HD 2016/10462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/271209600)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -192,6 +216,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/9235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217916700)
+
 Davacı, davalıların murislerine ait dükkanın aidat borçları nedeniyle kat mülkiyeti kanunu 25.madde uyarınca diğer kat maliklerinin açtığı mülkiyetin devri davasında avukat olarak görev yaptığını, avukatlık ücret sözleşmesinde ücret olarak dükkanın 240 aylık kira parasının %25'inin ödeneceğinin kararlaştırıldığını, davanın kazanıldığı halde ücretin ödenmediğini, alacağın tahsili için başlattığı icra takibine itiraz edildiğini ileri sürerek itirazın iptaline, %20 icra inkar tazminatına karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -204,6 +230,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/7972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/240149600)
+
 Dava, avukat olan davacının, avukatlık ücret sözleşmesinden kaynaklanan alacağının tahsili istemine ilişkindir.
 
 …
@@ -213,6 +241,8 @@ Dava, avukat olan davacının, avukatlık ücret sözleşmesinden kaynaklanan al
 Bir hukukî işlemin sadece 6502 sayılı Kanunda düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada, avukat olan davacı, avukatlık ücret sözleşmesinden kaynaklanan alacağının tahsili isteminde bulunmuştur. Davalılar, ticari amaçla hareket ettiğinden, 6502 sayılı Kanun anlamında tüketici olmayıp, taraflar arasında tüketici ilişkisi bulunmamaktadır. Bu itibarla taraflar arasındaki ilişki 6502 sayılı Kanun kapsamı dışında kaldığından uyuşmazlığın dava tarihinde yürürlükte bulunan HMK'nın 2. maddesi uyarınca genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 13. HD 2016/7922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224063700)
 
 Davacı, dava dışı işveren şirkette avukat olarak aylık ücretle bordrolu olarak çalışmakta iken, işveren şirketle hissedar ve adres birlikteliği olan ve grup şirket olarak adlandırılan davalı şirketin kendisinden kendi işlerini de takip etmesini istemesi üzerine genel vekaletname çıkartılarak davalı şirkete icra takibi, dava açılması ve bu işlerin takibi gibi bir çok konuda avukatlık hizmeti verdiğini, işvereni şirket tarafından iş akdi feshedilip azledilmesi üzerine davalı şirketin vekalet ücretini ödemediğini ileri sürerek, 28.417,00 TL vekalet ücretinin azilname tarihinden itibaren işleyecek yasal faizi ile birlikte davalı şirketten tahsiline karar verilmesini istemiştir.
 
@@ -225,6 +255,8 @@ Eldeki davada, davacı avukat davalı şirketin vekalet ücretinin ödenmediğin
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/30309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177566500)
 
 Davacı, davalıdan vekalet ücreti alacağının tahsili için icra takibi başlattığını, itiraz üzerine takibin durduğunu, itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
@@ -239,11 +271,15 @@ SONUÇ: Yukarıda açıklanan gerekçeler ile hükmün davalı yararına BOZULMA
 
 ## Yargıtay 4. HD 2015/11719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139397700) ⚠ Bedesten künyesindeki karar tarihi (19.10.2015) metindeki hüküm tarihiyle (16.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Bir hukuki işlemin 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için, yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut olayda, davacının avukat olduğu, davaya konu alacağın Avukatlık Kanunu'nun 164 ve 165. maddelerinden kaynaklanan bir alacağa dayandığı anlaşılmaktadır. Bu durumda 6502 sayılı Kanun'un tüketiciler için benimsediği hükümlerin somut olayda uygulanamayacağı gözetilmeden, davaya Tüketici Mahkemesi tarafından bakılması gerektiğinden bahisle görevsizlik kararı verilmesi doğru olmayıp bozmayı gerektirmiştir.
 
 SONUÇ : Temyiz olunan kararın açıklanan nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 16/10/2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 14. HD 2014/5046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352612100)
 
 Dava ortaklığın taksim suretiyle giderilmesi isteğine ilişkindir.
 
@@ -259,6 +295,8 @@ SONUÇ: Yukarıda yazılı nedenlerle hüküm sonucuna “5- AAÜT uyarınca tak
 
 ## Yargıtay 9. HD 2013/4251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434817900)
+
 Davacı, davalının avukatlığını yaptığını, davalının avukatlığını yapması nedeniyle değişik mahkemelerde değişik dosyalarına davalının vekili sıfatı ile duruşmalara katıldığını, bu duruşmalar sonrasında mahkeme kararlarında kendisine vekalet ücreti taktir edildiğini, davalı şirket ile arasındaki vekillik ilişkisinin sona erdiğini, bu nedenle Mahkeme kararlarında geçen vekalet ücretlerinin tahsili için ... 1. İcra Müdürlüğünün 2007/1260 E.
 
 …
@@ -273,6 +311,8 @@ Sonuç: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/14838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790646300)
+
 Dava, borçlu aleyhine yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 Keşan Asliye Hukuk Mahkemesince, itirazın iptali davasına konu edilen icra takibine dayanak olan alacağın Kat Mülkiyeti Kanunu'nun 20/b maddesinden kaynaklanmış olduğu ,6100 sayılı HMK'nin 4/c maddesine göre Kat Mülkiyeti Kanunu ile ilgili davalar açısından Sulh Hukuk Mahkemesinin görevli olduğundan bahisle görevsizlik kararı verilmiştir.
@@ -282,6 +322,8 @@ Keşan Sulh Hukuk Mahkemesi ise, davacının takip ettiği alacağın doğrudan 
 Somut olayda, davacının dava dışı ... Sitesi yönetiminin vekilliğini yaptığı, vekalet ücretini tahsil edemediğinden ... Sitesinde bağımsız bölüm maliki olan davalıdan arsa payı oranında vekalet ücreti talep ettiği anlaşıldığından 6100 sayılı HMK’nın 2/1 maddesi uyarınca uyuşmazlığın Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 14. HD 2012/9277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539746600)
 
 Dava, tapu kaydında isim düzeltilmesi istemine ilişkindir.
 
@@ -296,6 +338,8 @@ Vekalet ücretinin hangi esaslara göre belirleneceği de yine, 4667 sayılı Av
 SONUÇ: Yukarıda açıklanan nedenlerle, yerel mahkeme kararının hüküm fıkrasına 4. fıkra olarak "Davalı kendisini vekil ile temsil ettirdiği anlaşıldığından Avukatlık Asgari Ücret Tarifesine göre hesap edilen 550 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine" cümlesinin yazılarak hükmün düzeltilmesine ve hükmün DÜZELTİLMİŞ BU ŞEKLİYLE ONANMASINA …
 
 ## Yargıtay 14. HD 2012/5143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695218200)
 
 Dava, Türk Medeni Kanununun 724 ve devamı maddeleri gereğince taşkın inşaat nedeniyle tapu iptali ve tescil isteğine ilişkindir.
 

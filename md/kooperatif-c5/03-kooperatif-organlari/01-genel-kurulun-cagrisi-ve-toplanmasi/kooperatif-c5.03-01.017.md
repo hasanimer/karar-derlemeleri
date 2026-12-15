@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2023/843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899866900)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın müvekkili kooperatifin yapılan her genel kurulu sonrasında iptal talebi ile yapay nedenler yaratıp bunlara dayanarak dava açmayı alışkanlık haline getirdiğini, bu davanın da bu alışkanlığının son görünümü olduğunu, kooperatif genel kurulu başkanlık divanı oluşumunda katip üyelik için bir aday bulunamadığını, Bakanlık temsilcilerinin onayı, genel kurulun da oy birliği ile aldığı kararla katip üyeliğe ...'ın seçildiğini, bu seçimin kanuna aykırı bir yönünün bulunmadığını, davacı tarafın bu karardaki oylamada vekili ... aracılığı ile muhalif oy kullanmamış olup, olumlu oy kullandığını, bu nedenle bu kararın aleyhinde iptal talebinde bulunmasının mümkün olmadığını, yönetim kurulunun ibrasına ilişkin kararların yasa ve ana sözleşmenin öngördüğü şekil ve sayı ile alındığını, dava dilekçesinde ne şekilde yapıldığı anlaşılamayan hesaplamanın çelişkili olduğunu, 22 oydan bir kez daha 3 oy düşülmesinin mantıklı açıklamasının olmadığını, yönetimin ibrası ile ilgili oylamaya, kanun ve sözleşmeye uygun olarak yönetim kurulunun hiçbir şekilde katılmadığını, genel kurulca yönetimin ibra edildiğini, bununla birlikte bilançonun da oylanıp ibra
 edildiğini, davacı tarafın şekilci değerlendirmesinin yersiz olduğunu, davacının iptal kararının geçmişe yönelik uygulanacağına ilişkin hatalı değerlendirmesi kabul edilirse kooperatiflerde bir genel kurul kararının iptali halinde o genel kurul sonrası yapılan tüm işlemlerin, sözleşmelerin, uygulamaların ortadan kalkmasının, geçersiz olmasının gerektiğini, ki böyle bir değerlendirmenin yerinde olmadığını, genel kurulda usulsüz davranışlar olmadığını, aksine davacının vekili tarafından genel kurul düzeninin sürekli olarak bozulduğunu, yönetim kurulunun, denetim kurulu raporlarını genel kurula huzur ve düzen içinde tam olarak aktaramadığını, her şeye rağmen genel kurulun yasa ve ana sözleşmeye uygun şekilde yapılıp tamamlandığını, mahkemenin talebi halinde müvekkilinin genel kurul CD kaydını dosyaya arz etmeye hazır olduğunu beyanla, davanın reddine karar verilmesini talep etmiştir.
 
@@ -49,6 +51,8 @@ Davalı vekilinin istinaf itirazlarının KABULÜNE; Karşıyaka Asliye Ticaret 
 
 ## İstanbul BAM 45. HD 2023/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883616700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''Tapu Sicil Müdürlüğüne yazılan müzekkere cevabında dava konusu olan Beylikdüzü ... Mahallesi, ... parselde kayıtlı ... Blok ... nolu bağımsız bölümün ... Konut Yapı Kooperatifi Birliğine tescilli olduğu anlaşılmaktadır. Davacının tapu iptal ve tescil talebinde bulunduğu taşınmaza ilişkin kooperatif üyeliğinin bulunduğu iddia edilmiş ise de mevcut belgelere göre davacının kooperatif ortağı olup olmadığı, ibraz edilen belgelere göre üyeliğinin bulunup bulunmadığının tespitine ilişkin genel kurul toplantıları, hazirun cetvelleri, ve yapılan ödemelere ilişkin belgeler değerlendirildiğinde davacının 2006-2007-2008-2009-2010-2011-2012 ve 2013 yılı genel kurul toplantılarına çağrılmış olmasına rağmen hiçbir genel kurul toplantısına iştirak etmediği, davacı tarafından ibraz edilen tahsis belgesinde B2 blok 18 numaralı dairenin yapılan değişiklikle 50 numaralı daire olduğu, davacı tarafından ibraz edilen tahsis belgesi üyelik senedi ve taahhütname başlıklı belgeleri B.çekmece 5.
 Asliye Hukuk Mahkemesinin 2013/73 Esas sayılı dosyasından kooperatif kaşesi altındaki imzanın yapılan imza incelemesinde Adli Tıp Kurumu tarafından düzenlenen raporda imzanın ... eli ürünü olmadığı, dava konusu dairenin davalı ... Yönetim Kurulunun 03/04/2009 tarih, 20 sayılı kararı ile 46 daire arasında kooperatif ortağı sıfatı ile dava ihbar olunan ... Konut Yapı Kooperatifine tahsis edildiği, ... ve ... kule tarafından davalılar ... Sınai Ürünler Ltd Şti ve Gürpınar Belediyesi hazine aleyhine B.çekmece 3. Asliye Hukuk Mahkemesinin 2007/181-71 sayılı kararı ile ... Ada, ... parsel sayılı taşınmaz üzerindeki binalardan B2 bloktaki tüm dairelerin bulunduğu bir kısım bağımsız bölümün tapu kayıtlarının iptali ile ... Kule adına tapuya tesciline karar verilmiş olduğu anlaşılmaktadır. Davacının tapu tescil talebinde bulunması için ... Yapı Kooperatifine üyeliğinin bulunması ve üyeliğe ilişkin tüm yükümlülüklerine yerine getirmiş olması gerekir.
 Davacı tarafından ibraz edilen üyelik senedi, taahhütname ve tahsis belgesi altındaki imzaların kooperatif yöneticisi ... eli ürünü olmadığı tespit edilmiş olup, her ne kadar hazirun cetvelinde ismi bulunmakta ise de bu durum kooperatife üyeliği göstermemektedir. Ayrıca davacı tarafından yatırılan ödemelerin kooperatife yapılmadığı, davacının ortaklık sözleşmesini yurt dışındaki ... firması ile imzalamış olduğu, bu firmaya yaptığı ödemelerin kooperatif adına yapılmış bir ödeme olmadığı, bu firmanın da bu parayı kooperatife aktardığına dair delil olmadığı göz önüne alınarak davacının üyeliği ispatlanamadığından davanın reddine" dair karar verilmiştir.
@@ -58,6 +62,8 @@ Davacı tarafından ibraz edilen üyelik senedi, taahhütname ve tahsis belgesi 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE, 2-Bakırköy 3. Asliye Ticaret Mahkemesi'nin, 2014/1145 Esas, 2019/575 Karar sayılı ve 15/05/2019tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881150500)
 
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin ortağı olarak, 14/02/2016 tarihinde yapılan genel kurul toplantısına katılıp, gündemin 4, 5, 6, 7, 8 ve 9. maddelerinde alınan kararlarda olumsuz oy kullandıklarını, davalı kooperatif tarafından, ... İlçesi ... Ada ...
 
@@ -85,6 +91,8 @@ Asliye Ticaret Mahkemesinin 2015/1045 E 2015/1061 Karar sayılı kararı ile dav
 
 ## İstanbul BAM 45. HD 2023/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881867200)
+
 01.2007 tarih ve 01 sayılı yönetim kurulu kararı ile davacı ile birlikte dava dışı üyeler hakkında aidat borçlarını ve gecikme cezalarını ödemeleri konusunda düzenlenen edilen 1. ve 2. ihtarnamenin kendilerine tebliğine rağmen yasal sorumluluklarını yerine getirmedikleri belirtilerek yönetim kurulunca ihraç kararının oy birliğiyle alındığı, 15.01.2007 tarih ve 02 sayılı yönetim kurulu kararı ile davalı kooperatifin 2006 hesaplayayım genel kurulunun toplantıda yeterli çoğunluk sağlanamaması nedeniyle 04.03.2007 tarihine ertelenmesine karar verildiği genel kurulda görüşülecek genel kurul gündeminin 8. maddesinde Sanayi ve Ticaret Bakanlığı Teşkilatlandırma Genel Müdürlüğü'nün talimatlarının görüşülüp karara bağlanması, 9. maddesinde hakkında düşme kararı verilip tebligat yapılması durumunun görüşülmesi, 11. maddede geç ödenen aylıklara uygulanacak aylık %5 faiz oranının tespiti ile hakkında düşme kararı verilen veya istifa eden üyelere yapılacak iade ödemelerinin 1163 sayılı kanuna göre 36 ay sonra yapılmasının görüşülmesi şeklinde belirlenmiştir.
 Dosyaya ibraz edilen genel kurul tutanakları ve hazirun cetveline göre davacının 17.03.2007 tarihinde yapılan 2006 hesap yılı genel kurulu ile 01.10.2007 tarihinde davacının ihracına tarihine kadar alınan olağanüstü genel kurul toplantısına ve bundan sonra yapılan olağan ve olağanüstü genel kurul toplantılarının davacının çağrılmamış olduğunun hazirun cetveli kayıtlarından tespit edildiği belirtilmiştir. Bakırköy 9.
 
@@ -96,6 +104,8 @@ Kat ... no lu) tapu iptali ancak akçeli yükümlülüklerin tümünü yerine ge
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE,2-Bakırköy 5. Asliye Ticaret Mahkemesi'nin 2015/1167 Esas, 2018/1039 Karar sayılı ve 19/09/2018 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877174400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...ATK raporu ile davacının 18/07/2009 tarihinde gerçekleştirilen ve davalı kooperatifin 2008 yılına ait olağan genel kurul toplantısına katılmamış olduğu ancak katılmış gibi gösterildiği, imzasının taklit edildiği belirlenmiş olup belirlenen bu durum genel kurul toplantısını yoklukla malul hale getirdiği gerekçesiyle" davanın kabulü ile davalı Tasfiye Halinde Sınırlı Sorumlu ... Yapı Kooperatifinin 18/07/2009 tarihli genel kurulunda alınan kararların yoklukla malul olduklarının tespitine, davacının denetim kurulu yedek üyeliği sıfatını kazanmadığının tespitine karar verilmiştir.
 
@@ -114,6 +124,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davalı tarafın istina
 
 ## İstanbul BAM 17. HD 2023/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870404600)
+
 …
 
 : Dava; kooperatif üyelik aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Dosya kapsamından, davacı kooperatifin 9.020,00 TL aidat, 731,88 TL işlemiş faiz olmak üzere toplam 9.751,88 TL alacağın ödenmesi için İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında icra takibi başlattığı, davalının borcu olmadığı gerekçesiyle takibe yasal süresinde itiraz etmesi üzerine itirazın iptali ve takibin devamı için eldeki davanın açıldığı anlaşılmaktadır. Mahkemece, davalının takibe itirazının kısmen iptali ile takibin 7.500,00 TL alacak ve 731,88 TL işlemiş faiz yönünden devamına, fazlaya ilişkin istemin reddine, 7.500,00 TL asıl alacağın % 20'si tutarında icra tazminatına hükmedilmesine karar verilmiş, davalı vekili hükmü istinaf etmiştir. İstinaf konusu edilen uyuşmazlık davalının kooperatif üyeliğini devredip devretmediği, davacı kooperatifin davalıdan aidat alacağı bulunup bulunmadığı ve varsa miktarı ile, icra tazminatı şartlarının oluşup oluşmadığı noktasında toplanmaktadır.
@@ -128,6 +140,8 @@ Davalı vekili, müvekkilinin kooperatifin kendisine tahsis ettiği daireyi satt
 ifade etmektedir. Genel kurul kararları iptal edilinceye kadar geçerli olup aidat alınmasına ilişkin 2014 yılında Genel kurul kararının başka bir genel kurul kararı ile kaldırıldığı ya da iptal edildiğine dair dosyada herhangi bir bilgi ve belge bulunmamaktadır. Bu nedenle davalının kooperatifin aidat alacağı bulunmadığı yönündeki savunması yerinde görülmemiştir. Diğer taraftan son bilirkişi raporunun 2014 yılı genel kurulunun aidat alınmasına ilişkin 6. ve 15 nolu maddelerine uygun şekilde düzenlendiği, önceki bilirkişi ek raporunda aidat alacağının hatalı düzenlendiği anlaşıldığında mahkemece son bilirkişi raporuna göre karar verilmesinde isabetsizlik bulunmamaktadır. Ayrıca kooperatif genel kurulu kararında takip konusu alacağın miktarının borçlu davalı tarafından bilinebilmesi için gerekli bütün unsurların bulunduğu, genel kurul kararına göre borçlu davalının borç tutarını tahkik ve tayin etmesi mümkün bulunduğundan mahkemece icra tazminatına hükmedilmesi de yerindedir. Açıklanan nedenlerle ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davalı vekilinin istinaf başvurusunun HMK'nun 353/1.b.1 maddesi gereğince esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 21. HD 2023/175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874638900)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkili ...
 
@@ -153,6 +167,8 @@ B)1-Davacılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gere
 
 ## İstanbul BAM 17. HD 2023/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853023800)
+
 Dava; kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali istemine ilişkindir.
 
 …
@@ -165,6 +181,8 @@ konusunda uzman bir bilirkişi ya da bilirkişi kurulu aracılığıyla, önceli
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istinaf başvurularının esasa ilişkin sebepler incelenmeksizin ayrı ayrı KABULÜNE,2-Bakırköy 2. Asliye Ticaret Mahkemesinin 2017/619 Esas, 2019/172 Karar ve 25/02/2019 tarihli kararının HMK 353/1a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/2763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842819900)
 
 Noterliği kanalı ile gönderdiği ... tarihli ve ... yevmiye no'lu istifaname ile hiç göreve asaleten başlamadan istifa etmesi üzerine yedek üçüncü üyeyi çağırması gereken yönetim kurulunun toplantıya alınmayan ve oy kullandırılmayan ...’ı yedek üçüncü sıradan çağırmak yerine ...’ün sanki istifasını geri alması mümkünmüş gibi onu tekrar yönetime başkan sıfatıyla aldığını, böylelikle yönetimi tekrar üç kişiye tamamladıklarını, oysa bu işlemin kanuna aykırı olup istifa eden, istifası kabul edilen yöneticinin yerine artık sırasıyla yedeklerin çağrılması gerekli olduğunu, bunun bilincinde olarak 31/10/2020 (07/11/2020) tarihinde yapılması gerekli genel kurul için eksilen yönetim kurulu üyelerinin yerine kalan görev süresini tamamlamak üzere yönetim kurulu üyeleri için seçim yapılması maddesini koyduklarını, ancak bu ve bundan sonraki birkaç genel kurulu karar ve girişimi pandemi sebebiyle bu tür toplantıların ertelenmesinden dolayı yapılamadığını, böylelikle yönetim kurulunun varsayılan kanuni süresi dolduğunu, ancak bunun farkında olmayan eski yöneticiler ve istifasını kendi kendisine geçersiz sayan ...'ün klasik genel kurul maddeleri ile ihtarname gereği gündeme alınması gerekli
 maddeleri birkaç kez yenileyerek genel kurul kararı almışlarsa da 17/07/2021 tarihinde yapılan genel kurula kadar genel kurul toplantısı gerçekleştirmenin mümkün olmadığını, 2019’da seçilen yönetim kurulunun eski yönetimden çektiği ihtara rağmen usulünce devir ve teslim ile kooperatif defter, belge ve hesaplarını devralamadıkları için yönetimi tamamlayıp bu uğurda gerekli iş ve işlemleri yapmayı planladıkları için eksik üyeli yönetim kurulu için faaliyet raporu hazırlayamadıklarını, zaten masrafları da ceplerinden karşılayıp hiçbir akçeli işe girişmediklerini, 17/07/2021 günü ise bu nedenlerle 3. maddede ve 4. maddede herhangi bir şey okunmadığını ve tartışılmadığını, bu nedenle karar alınmadığı için bu maddelerle ile ilgili bir diyeceklerinin olmadığını, ancak yedekten çağrılması gerekli 3. yedek konumundaki müvekkili ...’ın yedekten asil listeye çağrılması gerekirken çağrılmamış olması ve elindeki tüm delillere rağmen bir maddi hata bahane edilerek hiç genel kurula alınmamış olmasını dikkat çekici bulduklarını, gündemin 5. maddesinin ibra maddesi olduğunu, bu maddede alınan karar aynen "Yönetim kurulu yapılan oylamada 16 ret oyuna karşılık oy çokluğu ile ibra edilmedi.

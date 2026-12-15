@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2018/208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405082700)
+
 Davacı vekili dilekçesinde özetle, ...mahallesi, Karataş mevkii, 6591 ada 13 parselde kayıtlı 10 katlı iki dükkanı ve iki deposu bulunan on yedi daireli kat mülkiyeti tesis edilen kargir apartman vasfındaki 2/38 arsa paylı 246 m² yüz ölçümlü, 2. kat-8 numaralı bağımsız bölüm, 2. kat-9 numaralı bağımsız bölüm, 3.kat-10 numaralı bağımsız bölüm, 3. kat-11 numaralı bağımsız bölüm, 6. kat-17 numaralı bağımsız bölüm, çatı katı-21 numaralı bağımsız bölüm olarak kayıtlı taşınmazlarda ortaklığın satış suretiyle giderilmesini talep etmişlerdir.
 
 Mahkemece, 634 sayılı Kanunun 54/2 maddesi gereğince bağımsız bölüm maliklerinin belirtilen ve tespit edilen bedeller ile satın almasına ve bedel ödenince, ortaklığın bu şekilde giderilmesine, taşınmazların bedellerinin 2. kat, 8 numaralı bağımsız bölümün davacılara isabet eden arsa payı değeri 11.476,56.-TL -9 numaralı bağımsız bölümün davacılara isabet eden arsa payı değeri 11.476,56.-TL, 3. kat-10 numaralı bağımsız bölümün davacılara isabet eden arsa payı değeri 11.476,56.-TL, 11 numaralı bağımsız bölümün davacılara isabet eden arsa payı değeri 11.476,56.-TL, 6. kat-17 numaralı bağımsız bölümün davacılara isabet eden arsa payı değeri 11.476,56.-TL çatı katı 21 numaralı bağımsız bölümün davacılara isabet eden arsa payı değeri 11.476,56.-TL olarak tespitine karar verilmiş, 634 sayılı Kanunun 54/2 maddesi gereğince bağımsız bölüm maliklerinin belirtilen ve tespit edilen yukarıdaki bedeller ile satın alınmasına ve bedel ödenince ortaklığın bu şekilde giderilmesine, 634 sayılı Kanunun 54/3 maddesi gereğince mahkemenin kesinleşen kararının tebliğinden başlayarak bir ay içinde tespit edilen bedel bağımsız bölüm maliklerince ödenmez veya 6 ay içinde ödenmek üzere banka mektubu veya
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı ...'in temyiz itirazlarının 
 
 ## Yargıtay 19. CD 2017/6727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360628800)
+
 2004 sayılı İcra ve İflas Kanunu’nun 16. Babında düzenlenen icra ceza suçları için özel yargılama usullerinin kabul edilmiş olması ve 5237 sayılı CMK ve 6100 sayılı HMK’da düzenlenen usul hükümlerinin niteliklerine göre bu suçlarda birlikte uygulama alanı bulması ve 6100 sayılı HMK’nın 94. maddesinin 2. fıkrasının “Hakim, tayin ettiği sürenin kesin olduğuna karar verebilir. Aksi halde, belirlenen süreyi geçirmiş olan taraf yeniden süre isteyebilir. Bu şekilde verilecek ikinci süre kesindir ve yeniden süre verilemez.” hükmü karşısında, 24/04/2014 tarihli celsede bilirkişi ücretinin yatırılması için şikayetçi tarafa 2 haftalık süre verilmesi ve 25/09/2014 tarihli sonraki celsede verilen süre içerisinde bilirkişi ücreti masrafının yatırılmaması şeklindeki hatalı gerekçe ile yargılamaya devamla sanıkların hukuki durumunun tespiti gerekirken yazılı şekilde şikayet hakkının düşürülmesine karar verilmesi, …
 
 …
@@ -43,12 +47,16 @@ Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde g�
 
 ## Yargıtay 2. CD 2017/3102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/334445000)
+
 Sanık hakkında kuruma kaydı olmayan sayaç ile elektrik kullanıldığına dair tutanak düzenlendiğinin anlaşılması karşısında, kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alınarak, sanığın tüketim miktarının belirlenmesini engelleyecek şekilde sayaca müdahale edip etmediğinin tespiti açısından; sanığın tutanağa konu yerde hangi tarihler arasında oturduğu ve sayacın hangi tarihte takıldığı, muhtarlık kayıtları ile varsa telefon ve su aboneliğine ilişkin belgeler getirtilerek, zabıta araştırması, sanık ve gerekirse tanıklardan da sorulmak suretiyle abonesiz kullanım süresi saptandıktan sonra, mahallinde bilirkişi aracılığıyla yeniden keşif yapılarak, kurulu güç ile tutanak tarihinde saptanan sayaçtaki tüketim miktarının, sayacın takıldığı tarihe göre karşılaştırılması yapılıp, uyumlu olup olmadığına dair bilirkişiden ek rapor alınarak, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği belirlendikten sonra suçun sabit olduğunun tespiti halinde;
 02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, katılan kurumun uğradığı gerçek zararın, vergisiz ve cezasız olarak normal tarifeye göre bilirkişiye hesaplattırılmasının ardından, mahkemece ödeme için makul bir süre de belirlenerek sanığa “katılan kurumun bilirkişi tarafından belirlenen zararını verilen süre içerisinde gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme ve araştırma sonucu yetersiz bilirkişi raporuna dayanılarak yazılı şekilde hüküm kurulması, …
 
 Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332597100)
 
 Davacı ... ... İnş. San.
 
@@ -71,6 +79,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin k
 
 ## Yargıtay 22. CD 2016/8099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238693700)
+
 Sanığın 18/09/2014 tarihli savunmasında cezalı tahakkuk bedelini ödediğini beyan ederek kendisine katılan şirket tarafından verilen 10/06/2014 tarihli “Borcu Yoktur Belgesi”ni ibraz ettiği, bu belgede ödeme miktarının belirtilmediği ve el yazısıyla “abonenin kaçak borcu ödenmiştir” şerhi düşüldüğü anlaşılmakla;
 02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan şirketin zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın tahakkuk ettirilen kaçak bedeline ilişkin olarak ödeme yapıp yapmadığının katılan şirketten sorulması ve katılan şirketin uğradığı gerçek zararın, vergisiz ve cezasız olarak normal tarifeye göre bilirkişiye hesaplattırılmasının ardından, sanığın ödeme yaptığının tespiti halinde; ödenen miktarın bilirkişinin tespit edeceği miktarı karşılaması halinde ceza verilmesine yer olmadığına dair karar verilip verilmeyeceğinin tartışılması gerektiği, ödeme yapılmadığının tespiti ya da ödenen miktarın bilirkişinin tespit edeceği miktarı karşılamaması halinde ise; mahkemece ödeme için makul bir süre de belirlenerek sanığa “katılan şirketin bilirkişi tarafından belirlenen zararını
 verilen süre içerisinde gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde hüküm kurulması, …
@@ -78,6 +88,8 @@ verilen süre içerisinde gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. 
 Bozmayı gerektirmiş, katılan ... ... Dağıtım A.Ş. vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/11054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128629800)
 
 Davacı vekili, rögar kapaklarının tam yerleştirilememesi, bu kısımlarda yolda çökme olması ve uyarı işaretlerinin bulunmaması nedeni ile yaşanan tek taraflı trafik kazasında davacının aracının hasarlandığını, hasar bedelinin belirlenmesi amacıyla alınan tespit raporunun icraya konulduğunu,davalının itirazı üzerine takibin durduğunu belirterek takibe yapılan itirazın iptali ile davalının icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -94,6 +106,8 @@ Yukarıdaki açıklamalar ışığında kaza tespit tutanağında yer almayan lo
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddi ile kararın yukarıda izah edilen şekilde gerekçesi değiştirilerek ONANMASINA …
 
 ## Yargıtay 23. HD 2015/734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202955400)
 
 Davacı vekili, taraflar arasında 14.03.2005 tarihinde adi yazılı şekilde arsa payı karşılığı inşaat sözleşmesi imzalandığını, davalı yüklenicinin sözleşmedeki şartları ve edimleri gereği gibi yerine getirmediğini, teslimattan sonra binada sarkma ve çatlamalar olduğunu, yüklenici tarafından teraslarda yapılan izolasyonun projesine uygun olmadığını, daire zeminine ve komşu daire duvarına yapılması gereken ses ve ısı yalıtımının yapılmadığını, çatıda ısı ve su izolasyonu yapılmadığını, zemin suyunun önlenmesi için drenaj yapılmadığını, bodrumun zemin suyundan korunması için izolasyon yapılmadığını, bodrum kapısının yapılmadığını, yatak odasına dolap yapılmadığını, daire içi kapılar ve merdivenin sözleşmeye uygun olmadığını, davacıya ait komşu arsanın inşaat atıklarından tesviye edilmediğini, binanın giriş ve çıkış merdivenlerine limonluk yapılmadığını, binada mantolama usulüyle ses ve ısı yalıtımı yapılmadığını, cephe boyalarının yenilenmesi gerektiğini, yağmur oluklarının sözleşmeye uygun yapılmadığını, çatıda ısı ve su izolasyonu yapılmadığını, daire kapılarının istenilen vasıfta olmadığını, teras ve çatı sahasının bir ark içinde toplanarak rögara bağlanmak üzere süzgecin
 dondurulması gerekirken yapılmadığının ortaya çıktığını, eksik iş ve ayıplı imalatın giderilmesi için davalıya gönderilen ihtarnamenin sonuçsuz kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere eksik iş ve ayıplı imalat bedeli toplamı 69.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -115,6 +129,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 12. HD 2014/31290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86946400)
+
 Mahkemece borçluya bilirkişi masrafını yatırması için verilen süre, HMK 324. Maddesine göre delil ikame avansı niteliğindedir. Bu madde uyarınca ise kendisine delil avansı yatırması için süre verilen taraf, avans yükümlülüğünü yerine getirmez ise o delilden vazgeçmiş sayılır.
 
 Borçlunun icra mahkemesine başvurusu İİK'nun 169. maddesi kapsamında borca itiraz olup borca itirazın incelenmesi usulü aynı kanunun 169/a maddesinde gösterilmiş olup, mahkemece, borçlunun sunduğu ödeme belgelerinin değerlendirilerek bir karar verilmesi gerekir. Çözümü özel veya teknik bir bilgi gerektirmediğinden bilirkişi incelemesi yapılmasını zorunlu kılacak bir durum yoktur.
@@ -124,6 +140,8 @@ Borçlunun icra mahkemesine başvurusu İİK'nun 169. maddesi kapsamında borca 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 9. HD 2013/29522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448029500)
 
 Mahkemece, davanın reddine karar verilmiştir.
 
@@ -146,6 +164,8 @@ Türk Yargı sistemine göre hakim kendiliğinden bir davayı inceleyip, uyuşma
 Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 22. HD 2013/10720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548498100)
 
 Davacı, davalıya ait işyerinde 18.06.2003 tarihinde çalışmaya başladığını, ilk yıl asgari ücretle çalıştıktan sonra kısım sorumlusu olduğunu, beş yıl bu görevi yürütmesinden sonra son iki yıl bakımcı olarak çalıştığını, davalı işveren tarafından yüksek kıdem tazminatlarından sıyrılmak için sigorta kayıtlarına giriş çıkış işlemi yapılmak istendiğini, bunu kabul etmeyince de davalı firma müdürünün kendisini bakımcılıktan alarak vasıfsız işçi yaptığını, buna itirazı üzerine davalının kendisini 11.07.2011 tarihinde işten çıkardığını ve tazminatları ile ücretlerinin ödenmediğini ileri sürerek kıdem ve ihbar tazminatları, ücret alacağı, fazla mesai ücreti, genel tatil ücreti, hafta sonu ücreti ve yıllık izin ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -171,6 +191,8 @@ Sonuç:Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA �
 
 ## Yargıtay 19. HD 2013/3591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806433200)
+
 Mahkemece, toplanan delillere göre davacı tarafa HMK 114. ve 115. maddeleri gereğince avansın tamamlanması için kesin süre verildiği, verilen süreden sonra avansın yatırıldığı, bu durumun dava şartı olduğu gerekçesiyle davanın usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -180,6 +202,8 @@ Bilirkişi incelemesi için gerekli masraflar 6100 sayılı HMK'nun 324. maddesi
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 18. HD 2013/399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247272400)
 
 Davacı vekili dava dilekçesinde, ortaklığın satış yoluyla giderilmesini istemiştir. Mahkemece ortaklığın kat mülkiyeti kurularak giderilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -193,6 +217,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 5. HD 2013/390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/240573300)
+
 Mahkemece davanın reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
 
 2942 sayılı Kanununun 10. maddesine göre, mahallinde gerekli keşifler yapıldıktan ve bilirkişi raporundaki eksikliklerin de ek rapor alınarak giderilmesinden sonra hakim tarafların ve bilirkişilerin rapor veya raporları ile beyanlarından yararlanarak adil ve hakkaniyete uygun bir kamulaştırma bedeli tespit eder. Bu bedelin mahkemece yapılacak davetiye ve ilanda belirtilen bankaya yatırılması ve yatırıldığına dair makbuzun ibraz edilmesi için idareye 15 günlük süre verilir. Gereken hallerde bu süre bir defaya mahsus olmak üzere mahkemece uzatılır.
@@ -205,11 +231,15 @@ Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıkla
 
 ## Yargıtay 12. HD 2012/28015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57599700)
+
 Somut olaya bakıldığında, mahkemece 25.10.2011 tarihli celse ara kararında, şikayetçi borçlu belediyeye bilirkişi ücretini yatırması için kesin süre verildiği ve verilen süre içerisinde bilirkişi ücreti yatırılmadığından ispatlanamayan davanın reddine karar verilmiş ise de, ara kararının verildiği 2.10.2011 tarihi itibariyle 6100 Sayılı HMK yürürlüğe girmiş olup, derhal uygulanırlık ilkesi uyarınca somut olayda da uygulanması gerekmektedir.
 
 Bu durumda mahkemece HMK'nun 120. maddesi gereği bilirkişi ücretini de kapsayacak şekilde gider avansı tarifesinde belirlenen tutarı yatırması için şikayetçi borçluya kesin süre verilmesi, verilecek süre içerisinde gider avansının yatırılmaması durumunda ise HMK'nun 115. maddesinin 2. fıkrası gereğince davanın usulden reddine karar verilmesi gerekirken yazılı gerekçe ile davanın esastan reddi yönünde hüküm tesisi isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 22. HD 2012/14635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82215600)
 
 Davacı, kıdem ve ihbar tazminatı, yıllık ücretli izin ve bayram tatili alacaklarının ödetilmesine karar verilmesini istemiştir.
 
@@ -226,6 +256,8 @@ Davacıya bilirkişi ücretini yatırması için verilen süre avans gideri ile 
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/2374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526491300)
 
 Mahkemece, 30.07.2010 tarihli ara kararı oluşturularak; bilirkişi kurulu aracılığıyla inceleme yaptırılabilmesi için üç kişilik bilirkişi kurulu ücreti olarak toplam 450,00 TL ücret takdiri ile davacı tarafça 20 gün içerisinde mahkeme veznesine depo edilmesine, belirtilen süre içerisinde depo ettirilmemesi halinde bilirkişi raporu delilinden vazgeçmiş sayılacağının ihtarına karar verilmiş ve ara kararı gereğinin yerine getirilmemiş olması sebebiyle de davanın davacı tarafça ispat olunamadığı gerekçe gösterilerek dava reddedilmiştir.
 

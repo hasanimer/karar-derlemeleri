@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2011/2896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819730900)
+
 Kadastro sırasında Karakaya Köyü 109 ada 1 ve 2 parsel sayılı 2084.64 ve 4409.62 m2 yüzölçümündeki taşınmazlar, 6831 Sayıyı Orman Yasası uyarınca orman kadastro komisyonunca tahdidi yapılarak 2/B niteliğiyle Hazine adına orman sınırları dışına çıkarılan yerlerden olması nedeniyle tarla niteliğiyle Hazine adına tespit edilmiştir. Davacı ... Yönetimi taşınmazların kısmen kesinleşmiş orman tahdidi içerisinde kaldığı iddiasıyla dava açmıştır. Kadastro Mahkemesince orman kadastrosunun kesinleştiği gerekçesiyle görevsizlik kararı verilmiştir. Asliye Hukuk Mahkemesince yapılan yargılama neticesinde davanın kabulüne, 109 ada 1 parsel sayılı taşınmazın içinde kalıp kadastro bilirkişileri ..., ... ve orman bilirkişisi ...
 05/05/2010 havale tarihli raporlarına ekli krokide 1 D harfiyle gösterilen 215.68 m2'lik kısım ile 1 C harfi ile gösterilen 693.90 m2'lik kısımları ile 109 ada 2 parsel sayılı taşınmazın içinde kalıp ekli krokide 2 D harfiyle gösterilen 522.39 m2 lik kısım ile 2 E harfi ile gösterilen 1547.78 m2'lik kısımlarının kesinleşen orman kadastrosuna göre orman sınırları içinde kaldığı belirlendiğinden tapu kaydının iptali ile bu kısımların 109 ada 125 sayılı orman parseline eklenmek suretiyle TAPUYA KAYIT VE TESCİLİNE, karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
 
@@ -30,6 +32,8 @@ Kadastro sırasında Karakaya Köyü 109 ada 1 ve 2 parsel sayılı 2084.64 ve 4
 tarihinde yürürlüğe giren 6099 Sayılı Yasanın 16. maddesi ile getirilen 3402 Sayılı Yasanın 36/A maddesinde “Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dahil, yargılama giderine hükmolunmaz” ve 17. maddesi ile eklenen geçici 11. maddesine göre; “bu Kanunun 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekâlet ücreti dâhil yargılama giderleri için de uygulanır.” hükmü gereğince davalı aleyhine yargılama giderleri ve vekalet ücretine hükmedilmesi doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 4 ve 4 (sıralamaya göre 5). bentlerinin kaldırılarak, bunun yerine “6099 Sayılı Yasa ile getirilen 3402 sayılı yasanın 36/A maddesi gereğince yargılama giderlerinin davacı üzerinde bırakılmasına, davacı lehine vekalet ücreti takdirine yer olmadığına” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA …
 
 ## Yargıtay 20. HD 2011/1342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819369600)
 
 Davacı Hazine; 175 ada 2 parsel sayılı taşınmazın bir bölümünün 6831 Sayılı Yasanın 2/B madde uygulaması ile orman rejimi dışına çıkarıldığı iddiasıyla açtığı davanın kesin hüküm nedeniyle reddine ilişkin Mahkemenin 07.07.2005 gün ve 2004/313 - 2005/183 sayılı kararı, Hazine tarafından temyiz edilmiş, Yargıtay 20. Hukuk Dairesinin 28.12.2006 gün ve 2006/10681 -18510 sayılı kararı ile, aynı parsel hakkında Orman Yönetimi tarafından açılan tapu iptal tescil davasının halen derdest olduğu, iki dava arasında hukuki ve fiili irtibat bulunduğu, davaların birleştirilmesi gereğine değinilerek bozulmuştur. Davalar 2007/223 esaslı dosya üzerinde birleştirilmiş, Mahkemece, çekişmeli ...
 
@@ -42,6 +46,8 @@ mahkememizin görevsiz olduğu kanaatine varılmakla mahkememizin görevsizliği
 
 ## Yargıtay 20. HD 2010/16375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823183000)
+
 Kadastro sırasında ... Köyü 126 ada 48 parsel sayılı taşınmaz, tespit tutanağı düzenlenmeksizin ada ve parsel numarası verilerek 3402 Sayılı Yasanın 22/son maddesi gereğince ve 2/B şerhi verilerek tapu kütüğüne aktarılmıştır. Davacı ... Yönetimi, taşınmazın kısmen kesinleşen orman parseli içinde kaldığı iddiasıyla kadastro mahkemesine dava açmış, kadastro mahkemesi görevsizlik kararı vermiştir. Sulh Hukuk Mahkemesince davanın kabulü ile 06.05.2010 tarihli ... bilirkişi raporunda (B) işaretli 2275,34 m2 bölümün tapu kaydının iptaliyle 148 ada 1 sayılı orman parseli ile birleştirilerek Hazine adına tapuya tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
 
 …
@@ -49,6 +55,8 @@ Kadastro sırasında ... Köyü 126 ada 48 parsel sayılı taşınmaz, tespit tu
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın temyize konu (B) bölümünün 1942 yılında 3116 Sayılı Yasaya göre yapılan orman tahdidinde orman sınırları içinde kaldığı, 1979 yılında 1744 Sayılı Yasa gereğince yapılan aplikasyon ve 2. madde uygulamasında orman sınırları içinde bırakıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2010/14328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821038600)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin bozma kararında özetle “...uyuşmazlık kesinleşen tahdide göre çözüleceğinden 6831 Sayılı Yasanın 11. maddesinde belirtilen 6 aylık askı süresinin geçtiği anlaşılmaktadır. 6831 Sayılı Yasanın 11. maddesinde orman kadastro komisyonlarınca düzenlenen tutanakların askı suretiyle ilanının ilgililere şahsen yapılan tebliğ hükmünde olduğu, tutanak ve kararlara karşı ilgililerin 6 ay içinde Kadastro Mahkemesine itiraz edebileceği belirtilmiş olup, yasanın bu açık hükmü karşısında öncelikle kamu düzenine ilişkin olan görev konusu mahkemece resen göz önüne alınarak davanın görev yönünden reddine karar verilmesi...” gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın görev yönünden reddine karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
 
@@ -58,6 +66,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2010/12993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824008300)
+
 Her ne kadar; Orman Yönetimi, çekişmeli taşınmazların orman vasfı ile adına tescili talebi ile davaya müdahil olmuşsa da, çekişmeli taşınmazlar tapuda davacı ... paydaşları adına kayıtlıdır. Orman Yönetiminin davası tapu iptali tescil davası niteliğinde olup tüm tapu malikleri davaya dahil edilmeden 364 parsel sayılı taşınmazın tapu kaydının iptali ile orman vasfı ile Hazine adına tesciline karar verilemeyeceği gibi; kadastro mahkemesi bu davaya bakmakla da görevli değildir. Mahkemece, Orman Yönetiminin davası yönünden görevsizlik kararı verilmesi gerekirken işin esasına girilerek 364 parselin orman vasfı ile Hazine adına 361 ve 372 parsellere yönelik 2/B madde uygulamasının iptali ile taşınmazların tarım arazisi vasfı ile tahdit dışına çıkarılmasına karar verilmesi usul ve yasaya aykırıdır.
 
 …
@@ -66,6 +76,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; Hazine ve Orman Yönetiminin temyiz it
 
 ## Yargıtay 20. HD 2010/12078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821985000)
+
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 30.09.2009 tarih 2009/ 12868-13641 sayılı bozma kararında özetle; “Davacılar vekili kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların orman sayılan yerlerden olmadığı halde ... Köyünde yapılan orman kadastrosu sırasında orman sınırları içine alındığını bildirerek dava açmıştır. ... Köyünde 6831 Sayılı Yasa hükümlerine göre yapılan orman kadastrosu 03.06.2005 tarihinde ilan edilmiştir. Yapılan keşif sonrasında çekişmeli taşınmazların tamamının ... (...) köyü kadastro sınırları içinde kaldığı ve ... (...) Köyünde yapılan orman kadastrosu sırasında orman sınırları içine alındığı halen Karatepe Devlet ormanı sınırları içinde orman alanı olduğu belirlenmiştir. Çekişmeli taşınmazların bulunduğu ... (...) Köyünde orman kadastrosu 20.04.1990 tarihinde ilan edilerek 20.10.1990 tarihinde kesinleşmiştir. 6831 Sayılı Yasanın 11. maddesinin 1. fıkrası gereğince “Orman kadastro komisyonlarınca düzenlenen tutanakların askı suretiyle ilanı, ilgililere şahsen yapılan tebliğ hükmündedir.
 Tutanak, harita ve kararlara karşı askı tarihinden itibaren altı ay içinde kadastro mahkemelerine, kadastro mahkemesi olmayan yerlerde kadastro davalarına bakmakla görevli mahkemeye müracaatla sınırlamaya ve 2 nci maddeye göre orman sınırları dışına çıkarma işlemlerine ..., ... ve hak sahibi gerçek ve tüzel kişiler itiraz edebilir. Bu müddet içinde itiraz olmaz ise komisyon kararları kesinleşir. Bu süre hak düşürücü süredir. Ancak, tapulu gayrimenkullerde tapu sahiplerinin, on yıllık süre içerisinde dava açma hakları mahfuzdur.” Davacılar kazandırıcı zamanaşımı zilyetliğine dayanmış olduklarından gösterilen 6 aylık yasal süre içinde dava açmaları gerekir. Davacılar bu süre geçtikten sonra 17.11.2005 tarihinde dava açmışlar. 6831 Sayılı Yasanın 11. maddesinde gösterilen süreler hak düşürücü süre niteliğinde olup, mahkemece öncelikle gözetilmesi ve bu nedenle mahkemece davanın 6 aylık yasal süre geçtikten sonra açılmış olması nedeni ile görev yönünden reddine karar verilmesi gerektiği ” gereğine değinilmiştir. Mahkemece bozma kararına uyulduktan sonra mahkemenin görevsizliğine dosyanın görevli ve yetkili Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş ; hüküm davalı ...
 Yönetimi vekili tarafından vekalet ücretine yönelik olarak temyiz edilmiştir .
@@ -73,6 +85,8 @@ Yönetimi vekili tarafından vekalet ücretine yönelik olarak temyiz edilmişti
 İncelenen dosya kapsamına göre, mahkemece mahkemenin görevsizliğine, dosyanın görevli ve yetkili Serik Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. Mahkemenin görevsizliğine dair verilen kararlarda nihai karar niteliğinde bulunduğundan kendisini vekille temsil ettiren davalı ... Yönetimi yararına vekalet ücreti taktir edilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına “ harç ve yargılama giderlerinin görevli mahkemece değerlendirilmesine; davalı ... Yönetimi yararına 3402 Sayılı Yasanın 31/3. maddesi gereğince tayin ve taktir olunan 150.- YTL vekalet ücretinin davacıdan alınarak davalı ... Yönetimine verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA …
 
 ## Yargıtay 20. HD 2010/10553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820261600)
 
 …
 
@@ -84,6 +98,8 @@ gerekir. Başka anlatımla; orman sınırlaması yapılarak orman sınırları i
 Yukarıda açıklanan nedenlerle; Yerel Mahkemenin 24/07/2009 tarihli kararının hüküm fıkrasının birinci, ikinci, üçüncü, dördüncü, beşinci ve altıncı (1., 2., 3., 4., 5., 6.) bentleri tamamen hükümden çıkarılarak bunların yerine (davacı şirketin davasının reddine, yargılama giderlerinin davacı üzerinde bırakılmasına, yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen takdiren 620.00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine) cümlesi yazılmak suretiyle DÜZELTİLMESİNE ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA ve Yargıtay'da yapılan murafaa sırasında kendisini avukatla temsil ettiren davalı ... vekili için yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 750.00.- TL vekalet ücretinin davacıdan alınarak davalı ... Yönetimine verilmesine …
 
 ## Yargıtay 20. HD 2010/7744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823556400)
 
 Davacı ... Yönetimi, 24.05.1963 tarihli dilekçesinde sınırlarını bildirdiği ...Köyü Kargılı Yavan Mevkinde bulunan 600 dekar yüzölçümündeki yere davalı ... ...’ın açma yaparak el attığının 30.05.1957 günlü suç zaptı ile belgelendirildiği, ... ... aleyhine eylemi nedeniyle
 
@@ -104,6 +120,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı ... Yönetiminin temyiz itirazl
 
 ## Yargıtay 20. HD 2010/7511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822996700)
+
 Davacı Orman Yönetimi, 09/03/2007 tarihinde kadastro mahkemesinde açtığı davada ... Beldesi ... Mahallesinde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesine göre yapılan orman kadastro çalışmaları sonucunda ...
 
 …
@@ -117,6 +135,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetimi ve Hazinenin t
 
 ## Yargıtay 20. HD 2010/4946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821547100)
+
 Davacı ... ve ... ..., Meydancık Beldesinde ... (...) mahallesi ... mevkiinde bulunan maliki oldukları taşınmazı ve miras bırakanları ... ...' ün 10.02.1970 tarihinde ... ... ile ... ...'ten satın aldığını, eklemeli zilyetliklerinin 70 yılın üzerinde oldruğunu ancak taşınmaz üzerinde yatılı bölge okulu inşaatına başlanması nedeniyle Hazine adına idari yoldan Ekim 1998 tarih 2 numaralı tapu oluşturulduğundan haberdar olduklarını ileri sürerek, Hazine adına olan tapu kaydının iptali ve adlarına tescili istemiyle 02/11/2000 tarihinde ... Asliye Hukuk Mahkemesinde dava açmışlardır.
 
 …
@@ -129,6 +149,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2010/1806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820488300)
+
 Kadastro sırasında ... Köyü 101 ada 1 parsel sayılı 2630 hektar 1414,89 m2 yüzölçümlü taşınmaz, orman niteliği ile Hazine adına tespit edilmiştir. Davacı, sahibi olduğu 4 dönümlük yerin orman parseli içinde bırakıldığı iddiasıyla Kadastro Mahkemesine dava açmıştır. Kadastro Mahkemesi, 3402 Sayılı Yasanın 26. Maddesi gereğince dava ilan süresinden sonra açıldığından görevsizlik kararı vererek dosyayı Asliye Hukuk Mahkemesine göndermiştir. Mahkemece, dava konusu taşınmazın orman sayılan yerlerden olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
 
 …
@@ -136,6 +158,8 @@ Kadastro sırasında ... Köyü 101 ada 1 parsel sayılı 2630 hektar 1414,89 m2
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman tahdidi içinde kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2010/1295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821010600)
 
 …
 
@@ -147,6 +171,8 @@ Hukuk Dairesinin 1981/14055 -1983-2334 sayılı ilamı ile "müdahil gerçek ki�
 dayandığı gerekçeye ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, davalı ... vekili ile müdahil ... ile Orman Yönetiminin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2009/18229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893790900)
 
 Davacı ..., ... Köyünde sınırlarını dava dilekçelerinde bildirdiği taşınmazın zilyedi olduğunu, yörede ilk kez yapılan ve 24.01.1993 tarihinde ilan edilen orman kadastrosu sırasında, öncesi tamamen ... alanı olan taşınmazın orman kadastro komisyonunca orman sayılıp 2/B madde uygulaması ile Hazine adına orman dışına çıkarılmasının doğru olmadığını belirterek işlemin iptali, taşınmazın orman sınırı dışına çıkarılarak adına tescili istemiyle Kadastro Mahkemesinde dava açmış, yargılama sırasında ... 02.05.2002 tarihli dilekçeyi harçlandırarak, çekişmeli taşınmazı davacıdan satın aldığını ve halen taşınmaza kendisinin zilyet olduğunu belirterek, taşınmazın orman sınırı dışına çıkarılması talebiyle davaya katılmıştır.
 
@@ -163,12 +189,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ve katılan gerçek kişinin t
 
 ## Yargıtay 20. HD 2009/8738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894847000)
+
 2859 Sayılı Yasanın 5. maddesi gereğince yenileme tespitlerine yapılacak itirazlar ve komisyon kararlarına karşı açılacak davalar 3402 Sayılı Yasa hükümlerine göre kadastro mahkemelerinde çözümlenir. Yine aynı yasanın 4. maddesi gereğince “yenileme yalnız teknik çalışmaları kapsar. Tapu siciline geçmiş veya geçmemiş mülkiyet ve mülkiyete ilişkin haklar inceleme konusu yapılamaz...”denilmektedir. Somut olayda, dava yenileme tespitine karşı askı süresi içinde açıldığından, 5. madde gereğince davaya bakma görevi kadastro mahkemesine ait olup dava görevli mahkemede incelenmiştir.4. madde hükmüne göre kadastro mahkemesinin görevi, teknik çalışmaları kapsayan yenileme işleminin yasaya ve yönetmeliğe uygun yapılıp yapılmadığını belirlemek suretiyle sadece bu konuda davanın esası hakkında bir karar vermekten ibarettir. Paftaların yenilenmesine itiraz davalarında tapu siciline geçmiş veya geçmemiş mülkiyet ve mülkiyete ilişkin haklar inceleme konusu yapılamaz.
 Bu hükümler gözönüne alındığında mahkemece yenileme işleminin yasa ve yönetmeliği uygun yapıldığı kabul edildiğine göre dosyanın uzman fenni bilirkişiye verilerek çekişmeli 134 ada 208 parselin yenileme kadastro çapına göre 17, 18 ve 19 numaralı orman tahdit noktalarına göre kesinleşen orman kadastro sınırları içinde kalan bölümünün yüzölçümünün belirlenmesi ile bu bölümleri yönelik olarak mahkemece görevsizlik kararı verilmesi gerekirken aksine düşünceler ile kurulan hüküm doğru değildir.
 
 SONUÇ: Yukarıda açıklanan nedenler ile davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2009/7702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894248600)
 
 …
 
@@ -181,6 +211,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetiminin temyiz itirazların
 
 ## Yargıtay 20. HD 2009/3762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895783000)
+
 Davacı ... Yönetimi, yapılan kadastro çalışmasında orman olarak Hazine adına tesbit edilen 216 ada 51, 215 ada 35 ve 206 ada 43 parsel sayılı taşınmazlar arasında kalan yolların orman sayılan yerlerden olduğu halde, orman sınırları dışında ve tesbit harici bırakıldığını ileri sürerek, tesbitin iptali ile orman niteliği ile Hazine adına tescili istemiyle orman kadastrosuna itiraz etmiştir. Mahkemece davanın reddine, dava konusu yolların tesbit gibi paftalarında yol olarak gösterilmesine karar verilmiş, hüküm davacı ...
 
 …
@@ -192,6 +224,8 @@ Dosya kapsamından Yomra Kadastro ve Sulh Hukuk Mahkemelerince ayrı ayrı göre
 SONUÇ: Yukarıda açıklanan nedenlerle davacı Hazinenin karar düzeltme isteminin kabulüne, Dairenin 26/12/2008 gün ve 2008/14400 - 18606 sayılı bozma kararının kaldırılmasına …
 
 ## Yargıtay 20. HD 2009/3578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893859200)
 
 Davacılar vekili ... Köyünde müvekkillerine ait 318 sayılı parselin bir bölümünün 24.04.2006 tarihinde ilan edilen orman kadastrosu sırasında orman sınırı içine alındığını bildirerek sınırlandırmanın iptalini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
 

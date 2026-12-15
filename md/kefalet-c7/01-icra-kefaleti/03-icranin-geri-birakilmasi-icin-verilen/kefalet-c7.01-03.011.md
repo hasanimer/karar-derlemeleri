@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784238200)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 17.05.2022 tarihli ek kararında; "... Yargıtay 11.
 
 …
@@ -35,6 +37,8 @@ Yukarıda açıklanan gerekçelerle, alacaklı vekilinin istinaf başvurusunun k
 KARAR: Gerekçesi yukarıda açıklanan nedenlerle; İİK'nın 265/5 ve HMK'nın 353/1.b.2. maddeleri uyarınca alacaklı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin ihtiyati hacze itirazın kabulüne dair istinafa konu 17.05.2022 tarihli ek kararının kaldırılmasına …
 
 ## İstanbul BAM 44. HD 2022/941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786465500)
 
 9-f.1b.2 ve f.2) ve BDDK'nın Faktoring İşlemlerinde Uygulanacak Usul ve Esaslar Hakkında Yönetmeliği'ne (m.4-f.1 ve m.9) aykırı olduğunu, ... Derneği Tüzüğü'ne göre, dernek yönetim kurulunun factoring şirketi ile söz konusu sözleşmeyi imzalama yetkisi olmadığından, davacının davasının dayanağı olan faktoring sözleşmesi kanuna aykırı olup müvekkili derneğin bu sözleşmenin tarafı olması hukuken mümkün değildir. 6361 sayılı Finansal Kiralama, Factoring ve Finansman Şirketleri Kanunu ( m.
 9-f.1b.2 ve f.2) ve BDDK'nın Faktoring İşlemlerinde Uygulanacak Usul ve Esaslar Hakkında Yönetmeliği (m.4-f.1 ve m.9) emredici hükümleri dairesinde; finansal garantisi olmayan, tacir olmayan, ... ile davacının kanundan doğan sözleşme yasağı olduğunu, davacının davasının reddine dair yer verilen haklı gerekçelere ilaveten " davacının müvekkili ... ile factoring sözleşmesi ve dolayısıyla factoring işlemi yapamayacağı gerekçesi"nin de eklenmesi gerektiğini, 2-Davacının kötü niyetli olarak hareket ettiği ispatlanmasına rağmen, takip konusu alacağın asgari % 20'si oranında tazminat ödemesine karar verilmesi gerekirken bu yöndeki talebin reddine karar verilmesinin usul ve yasaya aykırı olduğunu, istinaf başvurusun kabulü ile "davacının davalı ...'ne takip konusu alacağın asgari% 20'si oranında tazminat ödemesine" karar verilmesini, hükmün bu şekilde düzeltilerek onanmasını talep emiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Karar aleyhine davacı vekili ile davalı ... vekili istinaf yasa yoluna başvurmuştur.
@@ -65,6 +69,8 @@ Depolama hizmetleri için ürününü ... depoya teslim eden, Veya ... ... işle
 ki dava konusu 25.04.2014 tarihli genel kredi sözleşmesinden doğan kredi alacağının tahsili için başlatılan dava konusu Ankara 8. İcra Müdürlüğü'nün 2017/1527 Esas sayılı icra takip dosyasında davacı bankaca tahsilat yapılıp yapılmadığı ilk derece mahkemesince araştırılmış değildir. Şayet bu dosyada davacı bankaca tahsil edilen bir alacak varsa eldeki dava konusu zarar esasen dava konusu ...'lerin de teminat olarak verildiği kredinin ödenmemesinden doğduğundan, varsa tahsilat miktarınca doğan zarar ortadan kalkacağından bu hususun ilk derece mahkemesince araştırılmaksızın eksik inceleme ile karar verilmesi doğru görülmemiştir. Bu durumda işbu takip dosyasında tahsil edilen bir alacak var ise HMK'nın 353/1-b-3. Maddesi gereği araştırılıp sonucuna göre gerekirse zarar miktarının yeniden belirlenmesi için ek rapor alınması amacıyla HMK'nın 356. Maddesi gereği duruşma açılarak yapılacak yargılama sonucunda bir karar verilmesi gerektiği, bu aşamada davacı vekilinin istinaf sebeplerinin incelenmesine yer olmadığı görüşünde olduğumdan sayın çoğunluğun davacı bankanın 5330 sayılı Kanunun 25. Maddesi anlamında mudi olarak kabul edilemeyeceğinden davanın reddine dair kararına katılmıyorum.
 
 ## İstanbul BAM 14. HD 2022/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731923100) ⚠ Bedesten künyesindeki karar tarihi (25.02.2022) metindeki hüküm tarihiyle (24.02.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Aslı dava, davacı şirket ile davalı şirket arasında imzalanın sözleşme uyarınca davalıya ödenen 1 Milyon USD teminat bedelinin tahsili, birleşen 2010/313 E sayılı dava, asıl davaya konu 1 Milyon USD teminat bedelinin sözleşme kefili olduğu ileri sürülen ... Şirketinden tahsilde tekerrür olmamak kaydıyla tahsiline, ayrıca mahrum kalınan kara ilişkin fazlaya ilişkin haklar saklı kalmak kaydıyla davalılardan 1 Milyon TL nin tahsili, birleşen 2013/598 E sayılı dava, davalı gerçek kişilerin tarafı olduğu 26.02.2019 tarihli protokol hükümleri uyarınca, davalıların üçüncü şahıs lehine borca katıldıkları ve kefil oldukları iddiası ile ... Pazarlama nın davacı şirkete karşı olan borçlarından sorumlu oldukları bedel ile davacı gerçek kişinin ... Pazarlama şirketine verdiği borçtan da aynı nedenle sorumlu oldukları iddiasına dayalı alacak istemine ilişkindir. İlk derece mahkemesince yapılan yargılama soncunda asıl davanın kabulüne, birleşen 2010/313 E sayılı davada davalı ... A.Ş hakkında davanın reddine, davalı ...
 A.Ş yönünden davanın kabulüne, birleşen 2013/598 E sayılı davada davanın reddine karar verilmiş; bu karara karşı, birleşen davalarda davacılar vekilince, birleşen 2013/598 E sayılı davada davalı gerçek kişiler vekilince istinaf başvurusunda bulunulmuş; ayrıca asıl ve birleşen davada davalı ... A.Ş vekilince katılma yoluyla istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Asıl ve birleşen 2010/313 E sayılı davalar yönünden davalı ... A.Ş vekilinin katılma yoluyla istinaf başvurusunun değerlendirilmesinde,Asıl davada davacı ... Ltd. Şti nin davalı ... A.Ş hakkında açtığı davanın kabul ile sonuçlandığı, davacı ...Paz... Ltd. Şti vekilince asıl davada kurulan hükme karşı istinaf başvurusu bulunmadığı anlaşılmaktadır. Yine birleşen İstanbul Anadolu 5. ATM 2010/313 E sayılı davasında davacı ... Ltd. Şti tarından davalılar ... A.Ş ve ... A.Ş hasım gösterilerek açılan davada, ... A.Ş yönünden davanın kabul edildiği, diğer davalı ... A.Ş yönünden davanın reddine karar verildiği, davacı ... Ltd.
@@ -112,6 +118,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Bursa BAM 5. HD 2022/136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816840100)
+
 Mahkemece 2011/772 D.iş E-K sayılı karar ile Borçluların taşınır ve taşınmaz malları ile 3.kişilerdeki hak ve alacakları üzerine borca yetecek miktarda 530.379,00-TL tutarında İhtiyati haciz konulmasına, fazlaya ilişkin istemin reddine, karar verilmiştir.
 
 …
@@ -123,6 +131,8 @@ Dava; ihtiyati hacze itiraz istemine ilişkindir.
 Somut olayda ; İpotekin asıl borçlu ...nin kredi borcuna karşılık verildiği ve itiraz eden diğer kefillerin kefalet borcunu teminat altına almadığı anlaşılmaktadır. Kefilin ipotek teminatından faydalanabilmesi için kefilin kefaleti için verilmiş olması gerekir. Bu hususta dosya kapsamında sunulan bir ipotek belgesi mevcut değildir. Bununla birlikte TBK'586/1 maddesinde belirtildiği üzere alacaklı asıl borçluya kat ihtarı tebliğ edildiğinden ve sonuçsuz kaldığından kefile karşı takibe gidebilir. Alacaklının asıl borçluya müracaat edip rehinleri paraya çevirtmeden önce müteselsil kefil sıfatıyla bir borcun ifasını üstlenen kimseye karşı takip başlatabilir. Hesabın kat edilmesi ile alacak muaccel hale geldiğinden kat ihtarının tebliğinin temerrüdün sonuçlarını doğuracağından borçlu davalı tarafından yapılan itirazın yerinde olmadığı anlaşılmış, mahkemece verilen kararın usul ve yasaya uygun olduğu nazara alınarak davalı borçluların istinaf başvurusunun esastan reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Kayseri BAM 6. HD 2022/106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721885500)
 
 DAVALILAR VEKİLİ TARAFINDAN İLK DERECE MAHKEMESİNE SUNULAN CEVAP DİLEKÇESİNDEN ÖZETLE: Davalıların usulüne uygun kefaletlerinin alınmadığını, davalılara usulüne uygun ihtarname gönderilmediğini, banka tarafından alınan ipotek için Kayseri Gayrımenkul Satış İcra Dairesi'nin ...
 
@@ -136,6 +146,8 @@ Bağımsız Bölüm sayılı dükkana cinsindeki taşınmaz üzerine asıl borç
 Kayseri 1.Asliye Ticaret Mahkemesi 'nin 21/06/2021tarih ve 2020/757 Esas 2021/603Karar sayılı ilamına karşı davacı vekilinin yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/67 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723248800)
 
 Asıl borçluya gönderilen ihtar, borçlunun temerrüdünün yanı sıra, TBK’nın 586. maddesinde öngörülen müteselsil kefilin takibi koşullarının gerçekleşmesi bakımından da gerekli bir unsurdur. Bu itibarla, ilk derece mahkemesince yukarıda da açıklandığı üzere, kat ihtarının alacağı muaccel hale getirdiği ve ayrıca ihtarın tebliğinin gerekmediği, TBK'nın 586. maddesine göre de asıl kredi borçlusuna gönderilen kat ihtarnamesinin sonuçsuz kalması halinde müteselsil kefiller hakkında da ihtiyati haciz talep edilebileceği ve İİK'nın 257. madde koşullarının oluştuğu nazara alınarak borçlu kefiller yönünden de ihtiyati haciz kararı verilebileceği gerekçesiyle verilen karar isabetli olup, borçlu kefiller vekilinin aksi yöndeki istinafı yerinde görülmemiştir.
 İlk derece mahkemesince daha önce talep üzerine asıl kredi borçlusu şirket aleyhine aynı alacağa ilişkin ihtiyati haciz kararı verildiği, iş bu kararda %15 teminat karşılığı ihtiyati haciz kararı verilmiş olduğu, istinafa konu karara dayanak ihtiyati haciz kararının ise aynı kredi borcunun müteselsil kefillerine ilişkin olarak verildiği, verilen kararda daha önce asıl kredi borçlusu şirket aleyhine verilen ihtiyati haciz kararında hükmedilen % 15 teminat tutarı da dikkate alınarak %5 teminat tutarıyla ihtiyati haciz kararı verildiği anlaşılmakta olup mahkemece daha önce yatıralan teminat tutarı dikkate alınarak ve gerekçesi belirtilerek bu kez kefiller hakkında verilen aynı alacağa ilişkin ihtiyati haciz kararında %5 teminata hükmedilmesinde usul ve yasaya aykırılık görülmemiştir. Borçlu kefillerden ...'un kredi sözleşmesindeki kefalete ilişkin imzasına yönelik itirazı İİK'nın 265. maddesi kapsamında ihtiyati hacze itiraz aşamasında incelenebilecek itirazlardan olmayıp, esasa ilişkin davada değerlendirileceğinden, bu borçlu yönünden bu yöndeki istinaf nedeni de yerinde değildir.
@@ -167,6 +179,8 @@ Bu durumda mahkemece davalı banka ile ... arasında davacının kefaletini içe
 2-6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince ANTALYA 1. ASLİYE TİCARET MAHKEMESİ'nin 16/01/2020 tarih ve ... Esas - ... Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2021/1793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713826300)
 
 Davacı vekili; Müvekkili banka ile dava dışı asıl borçlu .... arasında imzalanan Genel kredi sözleşmesinde, davalıların müteselsil kefil olduğunu ve kullandırılan kredi geri ödemelerinin yerine getirilmemesi üzerine, hesabın kat edildiğini ve alacağın tahsili için İzmir 11. İcra Müdürlüğünün 2017/16259 sayılı dosyası ile takip başlatıldığını, borçluların faize ve ferilerine itirazı ile takibin durduğunu ileri sürerek, borçluların itirazın iptaline, takibin 6.100.727,98 TL nakit ve 86.395,00 TL gayri nakit alacak üzerinden devamına, %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 

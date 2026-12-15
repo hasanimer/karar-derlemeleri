@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068511500)
+
 Sayılı ilamı ile davacı tarafın takip konusu genel kredi sözleşmesinden dolayı davalılardan bilirkişi tarafından tespit edilen miktar ve faiz oranı yönünden alacaklı olduğunu ispat ettiği anlaşılmakla, düzenlenen uzman bilirkişi raporunun da mahkememizce dosya kapsamına uygun olması ve denetime elverişli bulunması nedeniyle hükme esas alınarak davacı tarafın davalılardan takip konusu genel kredi sözleşmesinden dolayı davacı bankanın davalı borçlu hakkında başlattığı icra takibi kısmen haklı olup, bilirkişi tarafından tespit edilen alacak kalemleri doğrultusunda; davanın kısmen kabulü ile; davalıların İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı takip dosyasına yapmış olduğu itirazın kısmen ayrı ayrı iptali ile, takibin 31.983,84 TL asıl alacak, 653,06 TL işlemiş faiz, 32,65 TL BSMV, olmak üzere toplam 32.669,55 -TL üzerinden takip tarihinden borç tamamen ödeninceye kadar 19.421,42 TL matrah üzerinden %46,80 ve 12.570,40 TL matrah üzerinden %33 temerrüt faizi ile faizin %5 gider vergisi ile birlikte tahsilde tekerrür olmamak kaydıyla aynen devamına, fazlaya ilişkin istemin reddine, asıl alacak likit olduğundan asıl alacağın %20'si (6.396,76 TL) oranındaki icra inkar tazminatının davalılardan alınarak davacıya verilmesine karar verilmiştir. İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesinin 02/03/2023 tarihli 2021/333 E. 2023/361 K. Sayılı ilamı ile; "davalılar ... ve ...'in istinaf başvurularının HMK'nın 349/2. maddesi gereğince feragat nedeniyle reddine, Davalı ...'in istinaf başvurusu yönünden; Mahkemece alınan bankacı bilirkişi raporunda icra takibi ile talep edilen alacak kalemlerinin ayrıştırıldığı, asıl alacak içerisinde sekiz adet çekin ödenen yasal sorumluluk bedellerinin bulunduğu tespit edilmiştir.
 Davalı vekili tarafından cevap dilekçesi ve bilirkişi raporuna itiraz dilekçesinde, davacı banka tarafından yasal sorumluluk bedelleri ödenen çeklerdeki keşideci imzasının asıl borçlu şirket yetkilisine ait olmadığı, bankanın çeklerdeki keşideci imzalarını kontrol etmesi gerektiği beyan edilmiştir.
@@ -47,6 +49,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 
 ## Ankara BAM 21. HD 2024/1034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080430500)
+
 Davalılar vekili cevap dilekçesinde özetle; genel kredi sözleşmesinin genel işlem koşullarına aykırı olduğunu, kredi hesabının haksız olarak kat edildiğini bildirerek davanın reddini istemiştir.
 
 …
@@ -69,6 +73,8 @@ Davalı şirket yönünden dava konusu icra takibi ile tahsili talep edilen alac
 
 ## İzmir BAM 11. HD 2024/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019502800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka ile dava dışı borçlu ... arasında genel kredi sözleşmesi ile krediler kullandırıldığı, davalı ...'ın 200.000,00-TL tutarlı kefalet sözleşmesi imzaladığı, kredi borcunun ödenmemesi üzerine hesap kat edilerek davalı ve dava dışı borçlu ...' karşı alacağın tahsili amacıyla 360.830,54-TL asıl alacak, 6.341,89-TL faiz, 317,09-TL BSMV olmak üzere toplam 367.489,52-TL bedel ile takip başlatıldığı, davalının kefalet limitinin 200.000,00 TL ile sınırlı olduğu belirtilerek; davacının davasının kısmen kabulüne fazlaya ilişkin talebin reddine, icra inkar tazminatı talebinin yasal koşulları oluşmadığından reddine, karar verilmiştir.
 
 …
@@ -87,6 +93,8 @@ Dava, banka kredisinin ödenmemesi nedeniyle gerçekleşen banka alacağının k
 
 ## İstanbul BAM 4. HD 2024/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997087200)
+
 Bu sebeple de takip (haciz) yaptıran kişinin takipte veya haciz işleminde kötü niyetli ve kusurlu olduğu olgusu gerçekleşmedikçe ve ağır bir zarar da doğmadıkça manevi tazminatla sorumlu tutulamaz.Davacı haksız icra takibinden dolayı manevi tazminat talep etmişse de Yerel mahkeme dosyasında mevcut bilgi ve belgelerden; Taraflar arasında sahte imzalarla davacının müşterek borçlu ve müteselsil kefil sıfatıyla olduğu, davacının açmış olduğu menfi tespit davasının kabul edildiği, bu doğrultuda davalıların icra takibi yapmasında kötü niyetli ve ağır kusurlu olduğu anlaşıldığından davalı vekilinin istinaf sebepleri yerinde görülmemiştir.Manevi tazminatın miktarı yönünden yapılan incelemede, 6098 sayılı TBK’nın 58. maddesi hükmüne göre hâkimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir.
 Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22/06/1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararının gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan sebepleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.Somut olayda; Olayın meydana geliş biçimi, davalının eylemi, eylemin davacı üzerindeki etkisi, olay tarihi, tarafların sosyal ve ekonomik durumları, paranın olay tarihindeki alım gücü ve yukarıdaki ilkeler nazara alındığında davacı yararına hükmedilen manevi tazminat miktarı yerindedir. Manevi tazminatın miktarına ilişkin istinaf istemi bu sebeple yerinde değildir.
 
@@ -95,6 +103,8 @@ Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun et
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 10. Asliye Ticaret Mahkemesi'nin 14/04/2022 tarih, 2018/275 Esas - 2022/271 Karar sayılı kararına yönelik taraf vekilleri tarafından yapılan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044038700)
 
 …
 
@@ -105,6 +115,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2024/339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010223900)
 
 …
 
@@ -118,6 +130,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvu
 
 ## İstanbul BAM 13. HD 2024/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998398300)
+
 Her ne kadar Mahkemece genel kredi sözleşmesine ilave edilen madde hükmüne dayanılarak yazılı şekilde hüküm kurulmuş olsa bile, genel kredi sözleşmesinde imzası bulunan, fakat kredi kartı sözleşmesinde imzası bulunmayan kefili, sorumluluk altına sokacak biçimde yorumlanamaz…” Yargıtay 19. H.D. E:2015/17113 K:2016/6759 Tarih:18.04.2016 içtihadı;
 "...Taraflar arasında imzalanan taahhütnamenin .. maddesinde kefilin sorumlulugunun bu taahhütnameye dayanılarak açılan hesap ve krediler ile sınırlandırıldığı, dava dısı sirkete verilen kredi kartına iliskin biz card hamili sözlesmesinde davacının imzasının bulunmadığı, hesap ekstrelerinden kartın taahhütnameden önce kullandırılmaya baslandığı, davacının kredi kartı borçlarından sorumlu olmadığı..." Borcun asıl borçludan tahsil edilmesi yoluna gidilmeden kefil hakkında da takibe başlanmasının yasalarla ve hakkaniyetle bağdaşmadığını, davacının borcun asıl borçludan tahsil edilmesi yoluna gidilmeden kefil hakkında da takibe başlanmasının hem Medeni Kanun'un dürüstlük ilkesine hem de Borçlar Kanunu'nun kefalete ilişkin hükümlerine aykırı olduğunu, borcun asıl borçludan tahsil edilmesi yoluna gidilmeden müvekkil aleyhine başlatılan icra takibinin kötü niyetli olduğunu, TBK madde 590/2 “Bütün kefalet türlerinde kefil, ayni güvence karsılıgında hâkimden, mevcut rehinler paraya çevrilinceye ve borçlu aleyhine yapılan takip sonucunda kesin aciz belgesi alınıncaya veya konkordato kararına kadar kendisine karsı yöneltilen takibin durdurulmasına karar verilmesini isteyebilir.” şeklindeki
 hüküm uyarınca da asıl borçlu aleyhine başlatılmış bir takip olması ve bu takip sonucunda kesin aciz vesikası alınmış olması gerektiğini, Yargıtay 12. H.D E:2009/8090 K:2009/15409 Tarih:10.07.2009 içtihadının; “…Somut olayda alacaklı banka, asıl borçlu aleyhine icra takibi yapıp, takip semeresiz kalmadıkça kefillerden borcun ifasını isteyemez. Yasanın bu hükmü emredici nitelikte olup, mahkemece re’sen dikkate alınması zorunludur.
@@ -130,6 +144,8 @@ Asliye Ticaret Mahkemesince verilen 2017/938 E. ve 2021/313 K. sayılı, 19/04/2
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'in istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016805700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...Düzenlenen bilirkişi raporu ile ; Davacı ... Bankası A.Ş. tarafından, dava dışı ...
 
@@ -150,6 +166,8 @@ HÜKÜM: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istina
 
 ## İstanbul BAM 13. HD 2024/131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989725100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 23/03/2021 tarih 2017/72 Esas - 2021/402 Karar sayılı kararında; "Dava, İİK'nun 67/1 maddesinde düzenlenen itirazın iptali davasıdır. Mahkememizce; tarafların aktif ve pasif dava ehliyetleri denetlenip uyuşmazlık konuları resen belirlenerek; taraf vekillerinin vermiş olduğu dilekçeler, tarafların ibraz ettiği tüm deliller, banka kayıtları, sicil kayıtları, ihtarnameler, İstanbul Anadolu ...
 
 …
@@ -165,6 +183,8 @@ Takip konusu kredi de asıl borçlu ile imzalanan 04/11/2011 tarihli Genel Kredi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992882600)
 
 Davalılar ... ve ... Müh.
 

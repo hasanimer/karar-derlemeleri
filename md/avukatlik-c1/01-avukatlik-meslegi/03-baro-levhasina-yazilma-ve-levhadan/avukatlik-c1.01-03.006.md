@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2021/1751 E., 2023/2791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998476800)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; davacı hakkında yapılan yargılama sonunda "ceza verilmesine yer olmadığına" kararı verilmiş olduğu, hakkında Avukatlık Kanunu'nun 5/1-a maddesinde yazılı cezalardan birini gerektiren suçtan dolayı herhangi bir soruşturma/kovuşturma bulunmadığı, hakkında verilmiş olan ceza verilmesine yer olmadığına ve bir yıl süre ile denetimli serbestlik altında tutulmasına kararlarının da Avukatlık Kanunu'nun 5/1-a maddesinde yazılı cezalardan birini gerektiren suçtan dolayı mahkumiyet kapsamında değerlendirilemeyeceğinden baro levhasına yazılma talebinin reddine ilişkin dava konusu işlemde hukuka uyarlık görülmediği gerekçesiyle dava konusu işlemin iptalin karar verilmiştir.
@@ -33,6 +35,8 @@ Bölge İdare Mahkemesi kararının özeti: Davacı hakkında yapılan yargılam
 (X)- Davacı hakkında açılan ceza davası sonunda mahkemece, davacının eylemleri sabit görülerek hakkında etkin pişmanlık hükümleri uygulandığı ve ceza verilmesine yer olmadığına dair karar verildiği, davacının 1136 sayılı Kanun'un 5/1-a maddesinde sayılı suçlardan birini işlediğinin sabit olduğu, etkin pişmanlıktan faydalanmasının suç vasfını ortadan kaldırmayacağı, bu sebeple davacının stajının kesintiye uğramasının haklı bir nedene dayanmadığı kanaatine varıldığından davacının stajını Avukatlık Kanunu'nun 23. maddesine uygun bir şekilde tamamlamadığı sonucuna varılmıştır. Bu durumda, davacının baro levhasına yazılma talebinin reddine ilişkin dava konusu işlemde hukuka aykırılık bulunmamaktadır. Açıklanan nedenlerle, dava konusu işlemin iptali yönündeki Ankara 9. İdare Mahkemesi kararına yönelik istinaf isteminin kabulüne ve kararın kaldırılarak davanın reddine ilişkin temyize konu Bölge İdare Mahkemesi kararının onanması gerektiği görüşüyle aksi yöndeki çoğunluk kararına katılmıyorum.
 
 ## Danıştay 8. D. 2021/5972 E., 2023/1505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912920100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -50,6 +54,8 @@ tarihte ilgili hakkında henüz ceza soruşturması devam ettiğinden isnat edil
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3000 E., 2023/1257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022569800)
+
 Anayasa'nın 135. maddesinde hukuki yapısı ve amacı düzenlenen ve yine Anayasa'nın 123. maddesinde öngörülen idarenin bütünlüğü ilkesi içerisinde hizmet yerinden yönetim kuruluşu olarak yer alan kamu kurumu niteliğindeki meslek kuruluşu olan Türkiye Barolar Birliğince üyelerine verilen avukat kimliğinin resmi niteliğe sahip olduğundan ve meslek mensubunu tanıtması açısından yurt çapında geçerli olduğunda kuşku bulunmadığı, …
 
 Kaldı ki, 1136 sayılı Kanun'un 9. ve Avukatlık Kanunu Yönetmeliği'nin 13. maddesine dayanılarak hazırlanan Avukatlık Kimlik Kartı ve Barokart Sistemine Entegre Akıllı Kart Basım Yönergesi'nde yer alan düzenlemeler uyarınca Türkiye Barolar Birliği tarafından tek tip basılan avukat kimlik kartlarında, Yönetmelik'te tespit edilmesi zorunlu olduğu belirlenen bilgilerin ayrıntılı olarak yer aldığı, bir başka anlatımla, avukat kimlikleri hazırlanırken ilgililerinin nüfus cüzdanlarında yer alan bilgilerin esas alındığı ve bu bilgilere yer verildiği, mevcut hali ile avukat kimliklerinin sadece bir meslek grubunun ve ilişkili olduğu kişilerin yeterli bilgiye sahip olabildiği belge niteliğinde olmadığı, aynı zamanda Yönetmelik maddesinde öngörülen detaylı bilgileri de içeren ve ayırt edici özellikleri tespit edilebilir nitelikte kimlik belgeleri olduğunun açık olduğu, …
@@ -59,6 +65,8 @@ Kaldı ki, 1136 sayılı Kanun'un 9. ve Avukatlık Kanunu Yönetmeliği'nin 13. 
 Dava konusu Halk ... Genel Müdürlüğü işleminin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Sekizinci ve Onuncu Daireleri Müşterek Kurulunun temyize konu 12/04/2022 tarih ve E:2021/7211 …
 
 ## Danıştay 8. D. 2021/4922 E., 2023/974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919928400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; … hakkında DHKP-C Terör Örgütü üyeliği suçundan açılan kamu davası sonucunda ...
 
@@ -72,6 +80,8 @@ Anılan mevzuat hükümlerinden de anlaşılacağı üzere; hakkında bazı suç
 
 ## Danıştay 8. D. 2021/4920 E., 2023/968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923328100)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -83,6 +93,8 @@ Anılan mevzuat hükümlerinden de anlaşılacağı üzere; hakkında bazı suç
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 5. D. 2019/6201 E., 2022/8745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906022300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:…, İstinaf No:… sayılı kararında; Mahkemelerinin … tarih ve E:…, K:… sayılı kararının, davacı vekili Av. …'in bizzat imzasına 31/01/2019 tarihinde tebliğ edildiği, verilen istinaf dilekçesinin ise 19/03/2019 tarihli olduğu ve aynı tarihte Mahkeme kayıtlarına girdiği, 31/01/2019 tarihinde tebliğ edilen Mahkemeleri kararına karşı, 30 günlük istinaf süresi (en geç 04/03/2019) geçirildikten sonra istinaf yoluna başvurulduğu anlaşıldığından, 2577 sayılı Kanun'un 48/6.maddesi uyarınca istinaf isteminin süresinde olmadığı sonucuna varılmıştır.
 
@@ -100,6 +112,8 @@ sayılı kararının tebliğinin davacı vekilinin elektronik tebligat adresine 
 
 ## Danıştay 8. D. 2020/5989 E., 2022/6652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938491800)
+
 DAVALI İDARELERİN SAVUNMASI :
 
 …
@@ -113,6 +127,8 @@ Verilen süre içinde eksiklik giderilemezse baronun tüzel kişiliğine Birlik 
 1.02.09.2020 tarih ve 31232 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Türkiye Barolar Birliği Avukatlık Kanunu Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik ile 19.06.2002 tarih ve 24790 sayılı Resmi Gazete’de yayımlanan Türkiye Barolar Birliği Avukatlık Kanunu Yönetmeliği’nin 28, 29, 30, 31, 32. maddelerinin iptali istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 8. D. 2020/6550 E., 2022/6643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985913800)
 
 DAVALI İDARELERİN SAVUNMASI :
 
@@ -131,6 +147,8 @@ sayılı Avukatlık Kanunu’nun 77. maddesinin sözüne ve ruhuna uygun olduğu
 
 ## Danıştay 8. D. 2022/3334 E., 2022/6448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921141300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -142,6 +160,8 @@ sayılı Avukatlık Kanunu’nun 77. maddesinin sözüne ve ruhuna uygun olduğu
 2\. ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2021/1680 E., 2022/6336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879123900)
 
 Adli yardım bürosunun eşit temsil esas alınarak oluşturulacağına yönelik yasal düzenlemenin dava konusu Yönetmelik değişikliği ile "mutlak eşitlik" olarak değerlendirilerek düzenleme yapıldığı, baroların üye sayılarıyla orantılı olarak nispi eşitliğe uygun düşmeyen söz konusu düzenlemenin Anayasanın 10. maddesinde öngörülen eşitlik ilkesine aykırı olduğu, büroya bir nolu barodan başlamak üzere her ay sıra ile dönüşümlü olarak sorumlu yönetim kurulu üyesinin başkanlık edeceğine yönelik düzenlemenin, adli yardım merkezinin işleyişi düşünüldüğünde, her gün düzenli olarak alınması gereken kararların bulunması, dosyaların tek işlemle kapanmayıp dava dosyası devam ettiği müddetçe açık kalması, birden fazla başkanın mevcudiyetinin kargaşaya yol açabilecek nitelikte olması nedenleriyle idarenin devamlılığı ilkesine aykırılık oluşturduğu; adli yardım isteminin reddi halinde, birden fazla baronun bulunduğu illerde istemde bulunanın başvuru tarihinde büro yönetimine başkanlık eden sorumlu yönetim kurulu üyesinin bağlı bulunduğu baronun başkanına başvuru yapabileceğine yönelik düzenlemenin, farklı baro başkanları tarafından verilecek kararların uygulama birliğini ortadan kaldırabileceği ve
 adli yardım başvurucuları için farklı kararların ortaya çıkmasına neden olacağından idarenin devamlılığı ilkesinin zarar göreceği belirtilmiştir.
@@ -155,6 +175,8 @@ b- 3. maddesi ile aynı Yönetmeliğin 5. maddesine eklenen 5. fıkra yönünden
 
 ## Danıştay 8. D. 2020/7195 E., 2022/6335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879102100)
+
 6\. maddesiyle 9. maddeye eklenen son fıkrası ''Birden fazla baronun bulunduğu illerde adli yardım bürosuna ilişkin birinci fıkranın (c) bendinde belirtilen giderler barolarca eşit karşılanır.'' …
 
 7\. maddesiyle değiştirilen yönetmeliğin 10. maddesinin 2/b fıkrası '' Her (5.000) nüfus için (1) puan eklenerek adli yardım ödenek puanı saptanır. Birden fazla baronun bulunduğu illerde adli yardım ödenek puanı, nüfusa göre hesaplanan sayının o ilde levhaya kayıtlı toplam avukat sayısına bölündükten sonra elde edilen rakamın her baronun üye sayısına çarpımı ile saptanır.'' şeklindeki düzenlemelerin iptali istenilmektedir.
@@ -167,6 +189,8 @@ c- 5. maddesi ile aynı Yönetmeliğin 7. maddesine eklenen 6. fıkra yönünden
 
 ## Danıştay 8. D. 2021/7772 E., 2022/6070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914467300)
+
 …
 
 ...Birliğinin İddiaları: İlgili hakkında her ne kadar ceza kovuşturması mevcut ise de 1136 sayılı Kanunun 5. maddesi uyarınca mahkumiyet kararı söz konusu olmadığından ilgilinin avukatlığa engel halinin bulunmadığı, levhaya yazılma talebinin kovuşturma sonucuna kadar bekletilip bekletilmemesi hususunda ise idarenin takdir hakkının bulunduğu, somut olayda tedbir mahiyetinde olan bekletme kararı verilmesini zorlayan bir değerlendirme yapılması mümkün olmadığından suçsuzluk karinesi de dikkate alınarak ilgilinin baro levhasına yazılma talebinin kabul edilmesine yönelik işlemde hukuka aykırılık bulunmadığı ileri sürülmüştür.
@@ -176,6 +200,8 @@ c- 5. maddesi ile aynı Yönetmeliğin 7. maddesine eklenen 6. fıkra yönünden
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2020/7544 E., 2022/4952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913548200)
 
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -191,6 +217,8 @@ Uyuşmazlıkta, "tedbiren işten yasaklama" kararının iptaline karar verilmesi
 
 ## Danıştay 8. D. 2022/4775 E., 2022/4878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863341300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -202,6 +230,8 @@ Türkiye Barolar Birliğinin İddiaları: Avukatlık Kanununun 5/3. maddesinde d
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2022/4702 E., 2022/4863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864002900)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararında; dava dosyasında mevcut bilgi ve belgeler ile UYAP kayıtlarının incelenmesinden, müdahil … FETÖ/PDY silahlı terör örgütüne üye olma suçundan … Ağır Ceza Mahkemesinin E:… sayılı dosyasından görülen ceza davasının derdest olduğunun görüldüğü, 1136 sayılı Kanunun 5/1-a maddesinde yazılı cezalardan birini gerektiren suçlardan kovuşturma altında bulunması halinde kovuşturma sonuna kadar bekletilmesine karar verileceği yolundaki hükümle idareye takdir hakkı verilmiş ise de; idareye tanınan takdir yetkisi kullanımının kamu yararı ve hizmet gerekleriyle sınırlı olduğu, idarenin takdir yetkisinin bu açıdan yargı denetimine tabi bulunduğu, buna göre, müdahil … 'a isnat edilen fiilin niteliği ile baro levhasına yazılması akabinde yürütülecek hizmetin önemi ve özelliği de dikkate alındığında, ceza kovuşturmasının sonucunun beklenmesi gerektiği kuşkusuz olduğundan adı geçenin bu aşamada staj listesine yazılmasına ilişkin dava konusu ısrar kararında hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -217,6 +247,8 @@ Ankara Barosu Başkanlığının İddiaları: İlgili hakkında verilmiş herhan
 
 ## Danıştay 2. D. 2021/18414 E., 2022/3801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839492200)
+
 657 sayılı Devlet Memurları Kanunu'nun "Tesis edilen sınıflar" başlıklı 36. maddesinin (V) numaralı bendinde; hukuk hizmetlerini yürüten avukatlık yetkisine sahip olan kurum personelinin, genel idare hizmetleri sınıfı ve diğer sınıflar dışında tutularak avukatlık hizmetleri sınıfı içinde olduğu belirlenmiş; avukatlık hizmetleri sınıfının özel kanunlarına göre avukatlık ruhsatına sahip, baroya kayıtlı ve kurumlarını yargı mercilerinde temsil yetkisini haiz olan memurları kapsayacağı hükme bağlanmıştır.
 
 …
@@ -224,6 +256,8 @@ Ankara Barosu Başkanlığının İddiaları: İlgili hakkında verilmiş herhan
 … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 8. D. 2019/7452 E., 2022/3158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798835800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacı hakkında ...
 
@@ -237,6 +271,8 @@ KARŞI TARAFIN SAVUNMASI : Davacının istinaf denetiminden geçerek kesinleşen
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2271 E., 2022/2793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943396400)
+
 1136 sayılı Avukatlık Kanunu'nun "Uzlaşma sağlama" başlıklı 35/A maddesi ve Türkiye Barolar Birliği Uzlaşma Sağlama Yönetmeliği'ne dayanılarak çıkarılan dava konusu Yönerge bir bütün olarak incelendiğinde, Türkiye Barolar Birliği Uzlaşma Sağlama Yönetmeliği'nin 14/c maddesi ile tarafların uygun bulması halinde, uzlaşma konusuyla ilgili olarak teknik personel veya danışmanların görüşmelerde hazır bulundurulabileceği düzenlemesi kapsamında Yönerge'de, uzlaşma sağlama faaliyetindeki müzakere aşamasını kolaylaştırmak amacıyla Yönetmelik'in 14. maddesinin birinci fıkrasının (c) bendindeki danışman niteliğinde hazır bulundurulan Baro Levhasına kayıtlı avukatı ifade eden kolaylaştırıcı avukat tanımına yer verildiği, Yönerge'nin 14. maddesinde, uzlaşma sağlama görüşmelerini kolaylaştırmak amacıyla tarafların kendi ortak iradeleri ile Baro Levhasına kayıtlı avukatlardan kolaylaştırıcı avukat belirleyebilecekleri ve Barolar tarafından kolaylaştırıcı avukat kütüğü oluşturulacağına ilişkin düzenlemeye yer verildiği, Yönerge'nin 17 ve devamı maddelerinde ise, kolaylaştırıcı avukat kütüğü ve bu kütüğe kayıt olmak için gerekli niteliklerin belirlendiği, kolaylaştırıcı avukatın görevlendirilme
 şekli ile kolaylaştırıcı avukat için taraflarca baroya ödenecek ücretin Türkiye Barolar Birliğince belirleneceğine ilişkin düzenlemeye yer verildiği, bu suretle Kanun'da yer almayan kolaylaştırıcı avukat tanımına Yönetmelik'te belirtilen danışman ifadesinden yola çıkarak yer verildiği ve dava konusu Yönerge ile kolaylaştırıcı avukata ilişkin ayrıntılı düzenleme yapılarak yeni bir alternatif uyuşmazlık çözüm yöntemi ihdas edildiğinin anlaşıldığı, Kanun'da düzenlenmeyen bir alanda, Yönerge ile düzenleme yapılmasında üst hukuk normuna uyarlık olmadığından, konuya ilişkin münhasır yasal düzenlemeye ihtiyaç duyulduğu, …
 
@@ -245,6 +281,8 @@ KARŞI TARAFIN SAVUNMASI : Davacının istinaf denetiminden geçerek kesinleşen
 Yukarıda özetlenen gerekçeyle dava konusu düzenlemelerin kısmen iptaline …
 
 ## Danıştay 8. D. 2022/2115 E., 2022/2758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788237700)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -255,6 +293,8 @@ Türkiye Barolar Birliğinin İddiaları: Dava konusu işlemin yasal mevzuata uy
 Dava İhbar Edilen ...'in İddiaları: Anayasa Mahkemesinin 28.12.2021 tarih ve 2018/12948 Başvuru Numaralı ... ve Diğerleri kararında kamudaki görevinden çıkarılan hukukçuların baro levhasına/staj listesine yazılmalarına ilişkin verilen kararların mahkemelerce iptal edilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği yönünde karar verildiği, söz konusu hak ihlali kararına dayanak oluşturan nedenler ile temyiz başvurusunun konusunun aynı mahiyette olduğu belirtilerek temyize konu kararın bozulması gerektiği ileri sürülmüştür.
 
 ## Danıştay 8. D. 2019/6199 E., 2022/1323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777954500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 

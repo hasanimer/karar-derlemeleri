@@ -47,6 +47,8 @@ Dosya kapsamında Alınan bilirkişi raporlarında ; genel kurulun 9 numaralı k
 
 ## İstanbul BAM 45. HD 2023/1694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978337100)
+
 1163 sayılı Kooperatifler Kanunu'nun 42. maddesinde genel kurulun devir ve terk edemeyeceği yetkileri; "1.Anasözleşmeyi değiştirmek, 2.Yönetim Kurulu ve Denetçiler Kurulu üyeleriyle gerektiğinde tasfiye kurulunu seçmek, 3.İşletme hesabiyle bilanço ve gerektiğinde gelir gider farkının bölüşülmesi hakkında karar almak, 4.Yönetim ve denetçiler kurullarını ibra etmek, 5.Kanun veya anasözleşme ile Genel Kurula tanınmış olan konular hakkında karar vermek, 6.Gayrimenkul alımında ve satımında takip edilecek usul ile alınacak gayrimenkulün niteliğini, yerine ve azami fiyatını, satılacak gayrimenkulün asgari fiyatını belirlemek, 7.İmalat ve inşaat işlerinin yaptırılma yöntemini belirlemek, 8.Yapı kooperatiflerinde; kooperatifin ortak sayısı ile yapılacak konut veya işyeri sayısını tesbit etmek" olarak sayılmıştır. Yapı kooperatiflerinde , ortak sayısı ile yapılacak ortak veya iş yeri sayısını belirlemek genel kurulunun devir ve terk edemeyeceği yetkiler arasındadır. Yönetim kurulu ancak genel kurulunca belirlenen sayı kadar ortak alabilecektir (K.K. M. 8/3). Yönetim kurulunun, genel kurulca belirlenen sayının üzerinde ortak kaydetmesi halinde cezai sorumluluk öngörülmüştür (K.K. Ek m.
 2/1) (bkz. Mahmut Coşkun, Kooperatifler Hukuku, shf:619) Ortaklara gönderilen davet mektubunda yazılı hususlar nazara alındığında, yeni alınacak ortaklardan ne kadar alınacağı, ne şekilde tahsil edileceği ve azami üye sayısının kaç olacağı hususları yönetim kurulu yetkisinde bırakılamayacağından iptali gerekmekle, aksi yöndeki istinaf sebeplerinin reddine karar vermek gerekmiştir. HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, İlk Derece Mahkemesi kararının gerekçesinde dayanılan delillerle, delillerin tartışılması sonucu maddi olay ve hukuki değerlendirmede usul ve yasaya aykırı bir yön bulunmamasına, HMK m. 355/1 gereği incelemenin istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılıp, re'sen gözetilmesi gereken, kamu düzenine herhangi bir aykırılığın da bulunmadığı, kararın usul ve esas yönünden hukuka uygun olduğunun anlaşılmasına göre; davalı vekilinin istinaf itirazları yerinde görülmediğinden HMK m.
 
@@ -55,6 +57,8 @@ Dosya kapsamında Alınan bilirkişi raporlarında ; genel kurulun 9 numaralı k
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/1643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966938900)
 
 Dava, kooperatif ortağı olmadığının tespiti istemine ilişkindir.
 
@@ -68,6 +72,8 @@ Bu başvuruda, anasözleşmenin tüm hükümlerinin ve getirilen yükümlülükl
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/1608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960940000)
 
 Dava, davalı kooperatifin 21/01/2018 tarihli genel kurulunda alınan kararların mutlak butlanla batıl olduğunun tespitine karar verilmesi istemine ilişkindir.
 
@@ -85,6 +91,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2023/1579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959943000)
+
 2005 yılı olağan genel kurulunda; toplantının 09/04/2006 tarihinde yapılarak 3 no.lu gündem maddesinde yönetim kurulu ve denetim kurulu faaliyet raporları okunarak oybirliği ile kabul edildiği, 6 no.lu gündem maddesinde yönetim kurulu ve denetim kurulu üyelerinin ayrı ayrı ibralarına karar verildiği, 7 no.lu gündem maddesinde kooperatife ait sosyal tesislerin satışının görüşüldüğü, bir kısım kooperatif üyelerinin sosyal tesislerin satışını istemediği yapılan görüşmeler neticesinde sosyal tesislerdeki dükkanların ihale yöntemi ile üye kaydederek satılmasına oy çokluğu ile karar verildiği, sosyal tesislerdeki 66 işyerinden; -1. kısımda bulunan 25,00 m²'liklerin en az 30,000,00 TL, 50,00 m²'liklerin en az 50.000,00 TL ve 100,00 m²'liklerin en az 80.000,00 TL, - 2. kısımda bulunan 25,00 m²'liklerin en az 20.000,00 TL, 50,00 m²'liklerin en az 35.000,00 TL ve 90,00 m²'liklerin en az 70.000,00 TL'lik bedelle açık artırma yolu ile ihale edilerek ve ortak kaydedilerek satılması konusunda yönetim kuruluna yetki verilmesine oy birliği ile karar verildiği, Genel Kurulun 10 nolu gündem maddesinde, yönetim kuruluna ...'ın başkan, ... ..., ..., ..., ... ve ...'ün üye olarak, denetim kuruluna ise
 ..., ... ve ...'in üye olarak 09/04/2006-29/03/2008 tarih aralığı için seçildiği belirtilmiştir.2006 yılı olağan genel kurulunda; toplantının 15/04/2007 tarihinde yapıldığı sosyal tesislerin satışı yönünde hazırlıkların yapıldığı ancak üye ...'in talebi ile satışa tedbir konulduğu belirtilmiştir. 2007 yılı olağan genel kurulunda; toplantının 30/03/2008 tarihinde yapıldığı, bilanço ve gelir gider tablolarının oy çokluğu ile kabulüne karar verildiği, yönetim kurulu ve denetim kurulunun oy çokluğu ile ibra edildiği, yönetim kuruluna ...'ın başkan, ... ..., ..., ..., ... ve ...'ün üye olarak, denetim kuruluna ise ..., ... ve ...'nin üye olarak 31/03/2008-17/04/2010 tarih aralığı için seçildiği belirtilmiştir.2008 yılı olağan genel kurulunda; toplantının 15/03/2009 tarihinde yapıldığı, bilanço ve gelir gider tablolarının oy çokluğu ile kabulüne karar verildiği, yönetim kurulu ve denetim kurulunun oy çokluğu ile ibra edildiği belirtilmiştir.
 
@@ -93,6 +101,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Asıl dava yönünden;a-Davacı vekilinin, davalılar ..., ... ve ... vekilinin, davalı ... vekilinin, davalı ... vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 1. Asliye Ticaret Mahkemesinin 2014/652 E. 2019/798 K. Sayılı ve 11/07/2019 karar tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca asıl dava yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2023/1338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975155400)
 
 Dava, kooperatif ortaklığından ihraç kararının iptali istemine ilişkindir.
 
@@ -108,6 +118,8 @@ Uyuşmazlık, davacının, ihracına yönelik davalı kooperatif yönetim kurulu
 
 ## İstanbul BAM 45. HD 2023/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949463100)
+
 269 no.lu ortak olarak davacı ...'in, 270 no.lu ortak olarak davalı ...'in yer aldığı,Ancak 18/04/2012, 25/04/2013 ve 30/04/2014 tarihli Hazirun Cetvellerinde ise ... no.lu ortak ...'dan sonra 270 no.lu ...'in yer aldığı, 269 no.lu ortağın bulunmadığı yani dava ...'in yer almadığı tespit edilmiştir. Mahkemece bu kayıt karara esas alınmış ise de, söz konu kayda karşı davalı vekili yargılama aşamasında sunduğu beyan ile davacının 269 no.lu ortaklık kaydının E Caddesi 40 no.lu bölüme ilişkin olduğunu ifade etmiş ve bu bölüme ilişkin noter devir senedinin örneğini ibraz etmiştir. Kadıköy ... Noterliği'nin 01/04/2011 tarih ve ... yevmiye no.lu kooperatif hisse devir sözleşmesi ile; davacı ...'in kooperatifteki 269 no.lu üyelik hak ve hissesinin tamamını, (bu üyelik hakkına isabet eden ... caddesi ... hak ve hisselerini) bütün aktif ve pasifi ile birlikte (bütün hak ve vecibeleriyle) devir alan ...'ya 15.000 TL (Binbeşbin Türk Lirası) bedelle devrettiğini beyan etmiştir.
 İkinci bilirkişi raporunun düzenlendiği sırada noter devir sözleşmesi dosyaya sunulmadığından, 269 no.lu ortaklığın dava konusu işyerlerine ilişkin olduğu değerlendirilmiş, son bilirkişi raporunda ise bu hususta bir değerlendirme yapılmamıştır. Davacının 269 no.lu üyeliğinin hangi işyerine ilişkin olduğunun kesin olarak tespit edilmesi, davalı vekili tarafından sunulan Kadıköy ... Noterliği'nin 01/04/2011 tarih ve ... yevmiye no.lu kooperatif hisse devir sözleşmesinin kooperatif kayıtları ile karşılaştırılarak, E caddesi 40 no.lu işyerine ilişkin olup olmadığının tereddüte mahal vermeyecek biçimde belirlenmesi gerekmektedir. Yine kooperatif kayıtlarının sadece 2007 yılına kadar incelendiği, bu tarihten sonra kayıtlarda bir inceleme yapılmadığı, sonraki kooperatif aidatlarının kim tarafından ödendiği yönünde bir inceleme olmadığı da anlaşılmaktadır.
 
@@ -116,6 +128,8 @@ Bu durumda Mahkemece gerek davacıya ait 269 no.lu ortaklık yönünden, gerekse
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı ... vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 2022/600 E. 2023/17 K. sayılı 17/01/2023 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2023/1269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968302100)
 
 Blok, .... Kat ... numaralı daireyi devir eden ...'in, 2002 yılında kooperatif üyeliğine kabul edilmiş olduğu, üyelik ve daire tahsisi ile ilgili belgeleri bizzat davalılardan kooperatif yönetim kurulu başkanı ...'in imzalamış olduğu, ...'in .. blok .... Kat ... numaralı daire ile ilgili olarak hakkını ...'a devretmiş olması sebebiyle tek mirasçı durumunda bulunan davacının kooperatif ortağı durumunda olduğunun kabul edilmesi gerektiği, davaya konu gayrimenkulün değerinin, dava tarihi itibarı ile 260.000,00 TL olabileceği, halen davalı ... adına tapuda kayıtlı bulunan bağımsız bölüm tapu kaydının iptali ve davacı adına tesciline karar verilmesi hususunun adı geçen tapu malikinin iyi niyetli olmadığının tespitine bağlı olarak mahkemenin takdirinde bulunduğu bildirilmiştir.
 Mahkemece ek karar ile, davalı ... vekilinin istinaf isteminin reddine karar verilip ek karara karşı davalı ... veya vekilinin istinaf başvurusunda bulunmaması sebebiyle sadece davalı kooperatif vekilinin istinaf istemi incelenmiş olup buna göre uyuşmazlığın davacının, davalı kooperatifin üyesi olup olmadığı hususunda toplandığı anlaşılmakla Mahkemenin, davacının, kooperatif üyesi olduğunun tespitine yönelik kararının usul ve yasaya uygun olup olmadığı aşağıdaki şekilde incelenmiştir. Somut olayda, davacının murisinin, dava konusu taşınmaza isabet eden kooperatif hissesinin devralındığını belirttiği dava dışı ...'in kooperatif üyesi olduğuna yönelik bir itirazı bulunmayan davalı kooperatif, dava konusu taşınmazın dava dışı ...'e tahsis edilmediği ve adı geçen kişi tarafından dava konusu taşınmaza bir ödemenin yapılmadığından bahisle ...'in dava konusu taşınmaz üzerinde bir hak sahipliğinin bulunmadığını ileri sürmektedir. Davalı kooperatifin işbu iddiası, bir başka anlatımla, ...'in, hak sahibi olmadığı dava konusu daireye karşılık gelen kooperatif hissesinin devrinin ve dolayısıyla davacının da buna bağlı olarak kooperatif üyesi olmasının mümkün olmayacağı anlamına gelmektedir.

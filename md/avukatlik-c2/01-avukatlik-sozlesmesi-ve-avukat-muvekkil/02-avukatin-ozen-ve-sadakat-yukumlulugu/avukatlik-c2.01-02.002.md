@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2009/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76870900)
+
 Davalı, dayanılan sözleşmede sözleşmeye konu taşınmazların satılması halinde 330.000 USD ödeneceğinin öngörüldüğünü, taşınmazların satılmadığını, vekillik görevi devam ederken ve alacak muaccel olmadan ihtarname gönderip talepte bulunduğunu, davacının hukuki bilgisizliği nedeniyle kendisine vekaleten yanlış davalar açtığını ve kaybettiğini, azlin haklı olduğunu, davacının talepte bulunamayacağını savunarak davanın reddini dilemiştir.
 
 Mahkemece, taraflar arasındaki sözleşmede, sözleşmeye konu taşınmazların satılmasından sonra davacı avukata sözleşme tarihine kadar ifa ettiği işler karşılığı olarak 330.000 USD ödeneceğinin kararlaştırıldığı, davalı Kooperatif Genel Kurul’unun 14.1.2007 tarihli oturumda taşınmazların satımını gayrı muayyen süre ile ertelediği ve böylece B.K. 154. maddesi hükmü çerçevesinde alacağın muaccel hale geldiği, azlin haksız olduğu gerekçe gösterilerek davanın kabulüne karar verilmiş; davalının temyizi üzerine Dairemizce onanmış; bu kez davalı karar düzeltme isteminde bulunmuştur.
@@ -37,6 +39,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2007/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16086600)
+
 Davalı, söz konusu çekin kendisine icra takibi için verildiğini, borçlular için icra takibi yaptığını, ancak haczi kabil malları olmadığını, davacının icra masraflarını dahi vermediğini, Cumhuriyet Başsavcılığına şikayetin bizzat davacı tarafından yapılacağını şikayette bulunulsa dahi kişilerin ekonomik sebeplerle hapis cezası almasının engellenmiş olması nedeniyle istenilen sonuca ulaşılmayacağını savunarak davanın reddini dilemiş; sonradan verdiği dilekçe ile de zamanaşımı definde bulunmuştur.
 
 Mahkemece, davalının süresinde yapılmayan zamanaşımı savunmasının reddiyle, tahsilde tekerrür olmamak koşulu ile 4.219.270.834 TL. maddi tazminatın dava tarihinden yasal faizi ile davalıdan tahsili ile davacıya verilmesine ziyade maddi tazminat ile koşulları oluşmayan manevi tazminatı istemlerinin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -50,6 +54,8 @@ Vekalet sözleşmesi, sonucu itibariyle bir güven ilişkisi olduğundan vekalet
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2007/73 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16023700)
 
 Davalılar, davacının davalı şirkete karşı açtığı 2001/891 esas sayılı dava dosyasına gerekli ilgiyi göstermeyip sürüncemede bıraktığını, sonradan açtığı 2001/1167 esas sayılı dava dosyasının da zamansız açılması nedeniyle reddedildiğini, davacının azledilmesinin özensizlik, ihmal ve kendi kusuru gibi haklı nedenlere dayandığını savunarak davanın reddini dilemişlerdir.
 
@@ -82,6 +88,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 1. HD 2025/4250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187174300)
+
 Davacı; maliki olduğu 4652 parsel sayılı taşınmazdaki 1 numaralı bağımsız bölümün satışı için .......Şirketi sahibi ...'yu .......... Noterliğinin 10.10.2019 tarihli ve ... yevmiye numaralı vekaletnamesi ile vekil tayin ettiğini, vekilin vekalet görevini kötüye kullanarak dava konusu taşınmazı kardeşi olan diğer davalı ...’a temlik ettiğini, 18.12.2019 tarihinde ...............Bankası lehine 500.000,00 TL bedelli ipotek tesis edildiğini, vekil ...........’i 11.08.2020 tarihinde azlettiğini, gerçek bir satış olmadığını, kendisine herhangi bir ödeme yapılmadığını, bedelin çok düşük olduğunu, sadakat ve özen yükümlülüğünün yerine getirilmediğini ileri sürerek tapu kaydının iptali ile adına tesciline, olmazsa taşınmazın gerçek bedelinin faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -102,6 +110,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye
 
 ## Yargıtay 1. HD 2025/1875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149395400)
+
 Vekâletin kapsamı sözleşmede açıkça gösterilmemişse, görülecek işin niteliğine göre belirlenir. (TBK'nın 504/1.maddesi) Sözleşmede vekaletin nasıl yerine getirileceği hakkında açık bir hüküm bulunmasa veya yapılan işlem dış temsil yetkisinin sınırları içerisinde kalsa dahi vekilin bu yükümlülüğü daima mevcuttur. Hatta malik tarafından vekilin bir taşınmazın satışında, dilediği bedelle dilediği kimseye satış yapabileceği şeklinde yetkili kılınması, satacağı kimseyi dahi belirtmesi, ona dürüstlük kuralını, sadakat ve özen borcunu göz ardı etmek suretiyle makul sayılacak ölçüler dışına çıkarak satış yapma hakkını vermez. Vekil edenin yararı ile bağdaşmayacak bir eylem veya işlem yapan vekil değinilen maddenin son fıkrası uyarınca sorumlu olur. Bu sorumluluk mülga Borçlar Kanunu'nda daha hafif olan işçinin sorumluluğuna kıyasen belirlenirken, TBK'da benzer alanda iş ve hizmetleri üslenen basiretli bir vekilin sorumluluğu esas alınarak daha da ağırlaştırılmıştır.
 
 …
@@ -109,6 +119,8 @@ Vekâletin kapsamı sözleşmede açıkça gösterilmemişse, görülecek işin 
 a)Davacılar vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesinin birleştirilen davanın reddine dair kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122779000)
 
 Davalı ... vekili; müvekkilinin gerekli dikkat ve özeni göstererek her aşamada hasta yakınlarına bilgi verdiğini, davacıya yapılan işlemin başarılı olarak sonuçlanmasına rağmen bacaktaki doku kaybı nedeniyle hastanın durumu iyiye gitmediğini, meydana gelen sonuç yönünden müvekkilin kusurunun bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -131,6 +143,8 @@ Vekil, vekalet görevine konu işi görürken yöneldiği sonucun elde edilmemes
 
 ## Yargıtay 7. HD 2024/3089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050128500)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın kabulüne, karşı davanın reddine karar verilmiştir.
 
 …
@@ -152,6 +166,8 @@ Davalılar-karşı davacılar vekilinin yerinde görülmeyen tüm temyiz itirazl
 
 ## Yargıtay 7. HD 2023/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896504400)
+
 1\.
 
 …
@@ -170,6 +186,8 @@ Vekil bu yükümlülüğünü yerine getirmediği, özellikle vekâleti kasten v
 Davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2019/4956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562956400)
 
 Dava, vekalet görevinin kötüye kullanılması hukuksal nedenine dayalı tapu iptal ve tescil, olmadığı takdirde bedel isteğine ilişkindir.
 
@@ -197,6 +215,8 @@ Davalılar ... ve ...’in yerinde bulunan temyiz itirazlarının kabulü ile, h
 
 ## Yargıtay 13. HD 2019/4484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511267200)
+
 Davacı, avukat olduğunu, davalının 22.3.2010 tarihinden itibaren vekilliğini üstlendiğini, davalı ile 26.3.2012 tarihli ücret sözleşmesi imzalandığını, bu kapsamda davalının davalarını takip etmeye başladığını, davalının 3.6.2013 tarihinde haksız yere vekillikten azlettiğini, ....... sayılı dosyası nedeniyle ilamda hükmedilen 2.400,00 TL ücrete hak kazandığını, ayrıca davalının maliki olduğu un fabrikasını yağan yağmur neticesinde su basması sonucu uğradığı zararın tazmini amacıyla ..... sayılı dosyası ile tazminat davası açtığını, sözleşemeye göre tazminat davasından elde edilecek toplam bedelin net %5'inin vekalet ücreti olarak ödeneceğinin kararlaştırıldığını, bu dosya nedeniyle tarafına sözleşme gereği 254.709,67 TL ve tarifeye göre 85.114,19 TL ücretin ödenmesi gerektiğini ileri sürerek; toplam 339.853,86 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, azlin haklı nedene dayandığını savunarak davanın reddini dilemiştir.
@@ -218,6 +238,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle HMK 373/1. maddesi gereğ
 
 ## Yargıtay 13. HD 2016/23029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280359200)
+
 Davacı, alacaklı olduğu senedi icra yoluyla tahsil etmesi için davalılardan ...'a vekalet verdiğini, ... 5.İcra Müdürlüğünün 2008/6494 sayılı dosyasından icra takibine başlanıldığını, verdiği tevkil yetkisine istinaden diğer davalının da yetkilendirilmesi üzerine işi birlikte takip etmeye başladıklarını, takibe dayanak belgenin bono olduğunu ve davalı avukatların 3 yıllık süre içerisinde işlem yapmadıklarından takip borçlusunun ... 5.İcra Hukuk Hakimliğinin 2012/248 esas sayılı dosyasından açtığı takibin iptaline ilişkin dava kabul edilerek Yargıtayca da onandığını, davalıların kusurları neticesinde alacağın tahsil etme imkanının kalmadığını belirterek 30.000,00 TL'nin 20/06/2008 tarihinden itibaren başlayacak ticari faiziyle birlikte davalılardan tahsilini talep etmiştir.
 
 …
@@ -236,6 +258,8 @@ Ancak, mahkemece, takip konusu alacağın tahsil edilebilirliği hususu üzerind
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz olunan kararın davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/26510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175910200)
 
 Davacı,avukat olarak davalının vekaletini üstlenerek... Asliye Hukuk Mahkemesinin 2006/28 esas sayılı dosyasında davalıyı temsil ettiğini ve davanın sonuçlanmasından sonra ilamda hükmedilen vekalet ücretinin karşı taraftan tahsiline dönük olarak davalı adına icra takibi yaptığını,bu icra takibi sonrasında davalı tarafından haksız olarak azledildiğini ve vekalet ücretinin ödenmediğini ileri sürerek;15.550 TL akdi vekalet ücreti, 8.250 TL yasal vekalet ücreti ile 1.006 TL icra dosya vekalet ücreti olmak üzere toplam 24.756 TL'nin azil tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2026/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200927200)
+
 Dava; davacının davalı bankaya konkordato mühletinden önce tahsil amacıyla verildiğini iddia ettiği çeklerin, davacı şirket hakkında konkordato dosyasında geçici mühlet kararı verilmesinden sonra ve geçici mühlet hükümlerine aykırı olarak tahsil edilip kredi borcuna mahsup edildiklerinden bahisle bedellerinin tahsiline karar verilmesi talebine ilişkindir.
 
 …
@@ -32,6 +34,8 @@ verildiğinin kabul edildiği 23. ana ve alt maddeleri uyarınca dava konusu çe
 Davacı tarafından dava konusu çeklerin konkordato talebinden önce davacının kullandığı ve geçici mühlet tarihinden önce muaccel olan kredi alacağına ilişkin temlik cirosu ile devredilmesi sebebiyle davalı bankaca mehil içerisinde tahsil edilerek kredi alacağına mahsup edilmesi usul ve yasaya uygun olup, Mahkemece davanın reddine karar verilmesi gerekirken aksinin kabulü yerinde olmamış ve davalı vekilinin istinaf sebepleri yerinde görülmüştür. Sonuç olarak, davalının istinaf başvurusunun kabulü ile mahkemece deliller toplanılmış olup, yeniden yargılama yapılmasını gerektirir bir husus bulunmadığından HMK'nın 353/1-b2 maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına, Dairemizce esas hakkında yeniden hüküm kurulmasına karar verilmiştir.
 
 ## Ankara BAM 21. HD 2026/495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206889300)
 
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -64,6 +68,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalılar vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 46. HD 2026/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198675600)
+
 İcra Müdürlüğünün... sayılı dosyası icra takibi başlatıldığı, dava dışı bankaya yazılan yazı cevabında kredi çekenin hesabına 3.kişi tarafında borç ödemesi yapılmasının mümkün olduğunun belirtildiği, Mahkemesince de isabetli olarak; bu olaydaki gibi dava dışı bankanın kredi borçlusunun hesabından otomatik olarak tahsil edip borcunu alması üzerine borca mahsup edildiğinden davacıyı mutlak surette alacaklıya ödeme şeklinde bir yükümlülüğe sokmanın yasanın amacına aykırı bir yorum olduğu değerlendirmesi ile davacı ödemelerinin, kredi borcuna mahsuben yapıldığı sonucuna varılmasında usul ve yasaya aykırı bir yön bulunmadığı görülmüştür.Dava dilekçesi ve ekindeki belgelerden, hesap kat ihtarnamesinden; kredi borçlusunun davalı ... olduğu, davalı ... ve davalı ...'nin ise müşterek borçlu müteselsil kefil oldukları anlaşıldığından rücu ödemesinin ve takiplerin tarafları oldukları, davacının üç takibinden ikisinin borçlu kredi çeken şirket hakkında olduğu, üçüncü takibin ise TBK 587.maddesi gereğince borçlu kefil şirketle birlikte diğer kefil ...'a yöneltiği her üç takibin de ödenen 200.000 TL için tahsilde tekerrrür olmamak kaydıyla açıldığı, derdestliğin söz konusu olmadığı anlaşılmış
 olup kredinin borçlusu ve kefili olan davalıların, ipotek veren davacıya karşı müştereken ve müteselsilen sorumlu oldukları anlaşılmış, bilirkişi raporundaki hesaplamalara göre karar verilmiş olmasında isabetsizlik görülmemiş, davacının, banka ile yaptığı protokol uyarınca dava konusu toplam 200.000,00 TL ödemeyi dekont açıklamaları ile de davalıların borçlu ve kefili oldukları kredi borcuna mahsuben yaptığı, davalıların, kullanılan kredinin 413.000,- TL sini ipotek borçlusu davacıya "ödünç" olarak verdiğini ve bu ödemelerin ödünce istinaden yapıldığı savunmasını usulüne uygun olarak ispat edemediklerine dair İlk Derece Mahkemesinin kararında usul ve yasaya aykırılık görülmediğinden davalıların tüm istinaf başvurularının reddine karar vermek gerekmiştir.
 
@@ -76,6 +82,8 @@ Bu itibarla; davalıların istinaf talebinin dosyadaki yazılara, kararın dayan
 .. sayılı İİK m. 302/IV'e göre; "Oylamada sadece konkordato projesinden etkilenen alacaklılar oy kullanabilir. .. ncı maddenin birinci sırasında yazılı imtiyazlı alacakların alacaklıları ve borçlunun eşi ve çocuğu ile kendisinin ve evlilik bağı ortadan kalkmış olsa dahi eşinin anası, babası ve kardeşi alacak ve alacaklı çoğunluğunun hesabında dikkate alınmaz." Bu maddeye göre alacaklılar toplantısında kimlerin oy kullanabileceği, alacaklı çoğunluğunun hesabında kimlerin hesaba katılmayacağı sınırlı sayı ilkesine göre belirlenmiştir. Oy kullanamayacak ya da alacaklı çoğunluğu hesabında dikkate alınmayacaklar arasında borçludan alacaklı olan kefiller sayılmamıştır. Hem alacaklı hem de kefil olan kişilerin de alacaklılar toplantısında korunmaya değer alacağının bulunması nedeniyle davacı . . alacaklıları arasında bu şirketin borçlarına kefil bulunan davacı . . de bulunması oylamanın geçerliliğine olumsuz bir etki yapmaz. Bu nedenle bu konudaki istinaf talep kabul edilmemiştir.
 
 ## Ankara BAM 21. HD 2026/340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199758000)
 
 Davalılar vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, müvekkillerince takibe haklı olarak itiraz edildiği, davacının dava dilekçesinde davalı ...'nın kefalet limitinin 5.000.000,00 TL olduğu belirtilerek kefalet limiti ile sınırlı olarak itirazın iptali talep edilmiş ise de takip talebinde kefalet limiti ile ilgili herhangi bir sınırlama yapılmadığını, bu nedenle takibe haklı olarak itiraz edildiğini, müvekkili ...'nın yalnızca 28.09.2012 tarihli Genel Kredi Sözleşmesi'ni kefil olarak imzaladığını, bu sözleşme uyarınca kullanılan kredinin büyük kısmının ödendiğini, ödenmeyen kısmının 2.932.273,47 TL olduğunu, sonraki tarihli sözleşmeden kaynaklı herhangi bir sorumluluğu bulunmadığını, müvekkili ... yönünden kefil olduğu kredi sözleşmesinden kalan miktarın dışındaki talebin haksız ve kötü niyetli olduğunı, talep edilen %50 temerrüt faizinin fahiş olduğunu, borçlu şirkete yapılan tebligatın usulsüz olduğunu, bu nedenlerle davanın reddini istemiştir.
 
@@ -98,6 +106,8 @@ Taraf vekillerinin istinaf başvurularının ayrı ayrı HMK'nın 353/(1)-b.1 ma
 
 ## İstanbul BAM 43. HD 2026/336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201304300)
+
 A.Ş.'nin davalıdan olan alacağını 08/04/2002 tarihinde ...'ye temlik ettiği, ...'ninde %75,025 hissesine sahip oluğu ... A.Ş.'ye aynı alacağı 13 Mart 2006 tarihinde temlik ettiği dosyadaki belgelerden anlaşılmaktadır. Aynı kanunun 143/4 maddesinde de "Fonun en az yüzde yirmi hissedar olduğu varlık yönetim şirketleri, Fondan devraldığı alacaklarla ilgili olarak bu Kanunun 132 nci maddesinin sekizinci fıkrası ve 138 inci maddesinin beşinci fıkrasında Fona tanınan hak ve yetkileri kullanır." denilmektedir. Alacak ... ye devredilmiş olmakla fon alacağı niteliğini kazandığından 20 yıllık zamanaşımına tabi olduğunda duraksama bulunmamaktadır.
 Dava konusu alacak ...'den temlik alınan fon alacağı olması nedeniyle 5411 sayılı yasanın geçici 11.maddesi yollamasıyla 4389 sayılı yasaya 5020 sayılı yasaya eklenen ek 3.madde ve 5411 sayılı yasanın 141.maddesi uyarınca, zamanaşımı süresinin 20 yıl olarak uygulanması gerekmekte olup bu süre alacağın muaccel olduğu tarihten başlayacaktır.Muacceliyetin hesabın kat edilmesi ile gerçekleştiği ve mülga 4389 sayılı kanuna eklenen ve 26/12/2003 tarihinde yürürlüğe giren ek 3 maddeyle söz konusu maddenin yürürlüğe girdiği, 26/12/2003 tarihinde henüz 10 yılını doldurmamış tüm fon alacaklarına ilişkin zamanaşımı süresi 20 yıla uzadığından alacağın 07/07/1998 hesabın kat tarihinde muaccel hale geldiği anlaşılmakla takip tarihi olan 04/06/2013 tarihine kadar 20 yıllık zamanaşımı süresi geçmemiştir. Bu durumda davalı vekilinin bu yöne ilişkin istinaf talebi yerinde değildir. (Yargıtay 19. Hukuk dairesinin 2017/5273 Esas, 2019/2644 Karar, Yargıtay 22. Hukuk dairesinin 2017/11921 Esas, 2018/17436 Karar) Davalı taraf sözleşmeler üzerindeki imzalarını inkar etmiştir. Dosyaya sunulan asıl ve ...'ler ve kredi limitleri aşağıdaki şekildedir:
 
@@ -106,6 +116,8 @@ Dava konusu alacak ...'den temlik alınan fon alacağı olması nedeniyle 5411 s
 Davacı ve davalı vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196149600)
 
 Davacı vekili tarafından süresinde istinaf yoluna başvurulmuş olup, istinaf dilekçesinde özetle; müvekkili şirketin davalı finansal kiralama şirketinden iş makinesi ve hidrolik kırıcı kiraladığını, kira ödemelerinin büyük kısmının yapılmasına ve iade edilen makinenin piyasa değerinin çok altında bir bedelle satılarak borca mahsup edilmesine rağmen davalı tarafından mükerrer ve haksız icra takipleri başlatıldığını, yerel mahkemenin eksik inceleme ve yetersiz bilirkişi raporuna dayanarak davanın reddine karar verdiğini, sözleşmenin rıza dışında ağırlaştırılarak yenilendiğini, dövizle sözleşme yasağına ve pandemi koşullarına riayet edilmediğini, ödemelerin mahsup edilme şeklinin hatalı olduğunu, faturası kesilmeyen alacaklar için KDV ve faiz talep edilmesinin usulsüz olduğunu, senet tutarları ile ödeme planının uyuşmadığını ve kefillerin sorumluluğunu aşan taleplerde bulunulduğunu belirterek; usul ve yasaya aykırı olan ilk derece mahkemesi kararının kaldırılmasını, tehiri icra taleplerinin kabulünü ve davanın tüm talepler doğrultusunda kabulüne karar verilmesini talep etmiştir.
 
@@ -126,6 +138,8 @@ Ancak hükme esas alınan bilirkişi raporunun mali müşavir bilirkişi tarafı
 
 ## İstanbul BAM 44. HD 2026/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195953900)
+
 Şti. arasındaki temel ilişkiden doğan defilerin davalı ... şirketine karşı ileri sürülemeyeceğini açıklanmışsa da;13/12/2012 tarihinde yürürlüğe giren 6361 Sayılı Yasadan önce imzalanan faktoring sözleşmesinden kaynaklanan uyuşmazlığın 2006 tarihli Finansal Kiralama Faktoring ve Finansman Şirketlerinin Kuruluşu ve Faaliyet Esasları Hakkında yönetmelik hükümleri uygulanarak çözümlenmesi gerektiği, faktoring ilişkisinin üçlü tarafından biri olan davacıların temel ilişkiden doğan defileri faktoring şirketine karşı sürebileceği kanaatine varılmıştır.
 
 Dosya kapsamında bulunan İstanbul 16. Noterliğinin 03 Mart 2009 tarihli ... yevmiye numaralı ihtarnamesi ile, takip alacaklısı ... ... A.Ş.'nin davacılar ... ve ... ile dava dışı ... A.Ş. Aleyhine hesap kat ihtarı keşide ettiği, ihtara göre... Çağlayan Şubesi'nin 26/12/2008 tarihli ve 25.418,00 TL meblağlı çekin ödenmediğini hesabın kat edildiğini, 24 saat içerisinde işlemiş gecikme faizi, % 5 BSMV ve icra takip masrafları ile birlikte 33.500 TL'nın ödenmesinin ihtar olunduğu anlaşılmıştır.Davalı ... şirketi ile dava dışı ... A.Ş. arasında 03.07.2008 tarihli Faktoring sözleşmesi akdedildiği, davacıların faktoring sözleşmesinde, dava dışı ... A.Ş.'nin 150.000.-TL'lık borcuna müşterek müteselsil borçlu/müteselsil kefiller olarak imza attıkları, dava dışı ....A.Ş.nin keşidecisi davalı ....Ltd.Şti. olan 25.418.-TL tutarlı 26.12.2008 vadeli çeki ciro ederek davalı ... ...
@@ -133,6 +147,8 @@ A.Ş.'ye alacağını temlik ettiği, 26.12.2008 vadeli ve 25.418.-TL. tutarlı 
 tarafça nakit olarak 2009 yılında 9.000,00 TL ve 4.000,00 TL elden nakit olarak gönderildiği beyan edilmiş ise de, dava dosyasına bu ödemelere ait belge sunulmadığı, buna göre 2.903,41 TL yönünden davanın reddi, kalan kısım yönünden davanın kabulü gerekirken, davanın reddine karar verilmesi yerinde görülmemiştir.Davanın İstanbul 11. İcra Müdürlüğü'nün ... Esas sayılı icra dosyasından dolayı borçlu bulunmadığının tespiti ve ödenen bedellerin istirdadı talepli açıldığı, davalı ....Ltd.Şti.'nin takipte alacaklı olmadığı, mahkemece taraf sıfatı dava şartı olmakla resen gözetilerek, bu davalı yönünden açılan davanın pasif husumet yokluğundan reddi gerekirken yazılı şekilde karar verilmesinin yerinde olmadığı anlaşılmıştır.Yukarıda yapılan açıklamalar doğrultusunda, davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK 353/1-b/2 maddesi gereğince KISMEN kabulüne, mahkeme kararının kaldırılmasına, yeniden hüküm kurulmasına karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## Adana BAM 9. HD 2026/264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195066200)
 
 Davacı vekili dava dilekçesi ile; müvekkilinin davacı bankanın .../... şubesi ile kredili müşterisi dava dışı ... A.Ş. firması arasında imzalanan kredi genel sözleşmeleri ve limit artırım sözleşmelerine istinaden, şirkete nakdi-gayrinakdi krediler açıldığını ve kullandırıldığını, söz konusu kredi sözleşmelerini davalının müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, şirketin kullandırılan kredileri geri ödenmemesi üzerine kredi hesabı ... tarihi itibariyle kat edilerek muaccel hale gelen 219.962,48.TL alacağının ödenmesi için noter kanalı ile tüm borçlulara ihtarname gönderildiğini ve borçlulara bildirildiğini, muaccel hale gelen banka alacağından dolayı ... Asliye Ticaret Mahkemesi'nin
 
@@ -157,6 +173,8 @@ Somut olayda, davacı bankanın ... Şubesi ile dava dışı ... arasında 50.00
 ... Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas, ... Karar, ... Harç nolu, Harç Tahsil Müzekkeresinin İPTALİNE …
 
 ## İstanbul BAM 14. HD 2026/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196998400)
 
 Davacılar vekili, istinaf başvuru dilekçesinde özetle;
 TMK'nın 736. maddesine göre iştira (geri alım) hakkına dayalı tapu iptali ve tescil davasında görevin asliye hukuk mahkemesine ait olduğunu, mahkemenin kabulünün aksine 28.09.2018 tarihli Uzlaşma Ve Borç Tasfiye Protokolünün geçersizliğinin iddia edilmediğini, Protokolün dava ve cevaba cevap dilekçesi kapsamında yorumlandığını, dilekçede sözleşmenin 2. maddesine atıf yapılarak buradaki hüküm gereğince devir sözleşmesinde belirtilen taşınmazların teminat olarak davalı bankaya tapuda 02.10.2018 tarihinde devredildiğine ilişkin beyanda bulunulduğunu, Protokolün 3. maddesinin ikinci paragrafına atıf yapılarak "...Anılan taşınmazlara ilişkin iştira hakkının kullanılacağı en son tarih olan 24.09.2020 tarihine kadar İİK.m.135 gereğince banka tarafından tahliye ettirilmeyerek borçluların kullanımında kalması hususunda mutabakata varmışlardır..." hükmü ile teminat olarak devredilen taşınmazların müvekkillerinin kullanımında olacağının sözleşmede düzenleneceğinin ileri sürüldüğünü, ayrıca Protokolün 6. maddesine atıf yaparak iştira hakkının kullanılması halinde ...'ın göstereceği kişiye taşınmazların devir edileceğinin yazıldığını, sürekli şekilde Protokolün inanç sözleşmesi niteliğinde

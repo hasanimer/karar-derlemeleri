@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2020/7993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637470100)
+
 Davacılar; ablalarının eski eşi, aynı zamanda teyzelerinin oğlu olan davalıya ait taşınmazı 1996 yılında şifahi olarak yapılan anlaşma ile 50.000 Alman Markı ödeyerek satın aldıklarını, taşınmazdaki binanın birinci katını davacı ...'ın, ikinci katını ise davacı ...'un kullandığını, evin eksik kalan kısımlarını kendi imkanları ile yaptırdıklarını, davalıya güvendikleri için tapuda adlarına tescil işlemini gerçekleştirmediklerini, ancak davalının kendilerine karşı Bucak 1.
 
 …
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı tarafın tüm, d
 
 ## Yargıtay 3. HD 2016/4835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213805600)
+
 Davacılar vekili (asıl dava) dilekçesinde; dava konusu 188 parsel sayılı taşınmazın ½ payının, davacıların murisi olan ...'ı evlat edinen ...'ın eşi ... adına kayıtlı iken, davalılardan ...'ın geçersiz vekaletname ile...e kendi adına tapuya tescil ettirdiğini, daha sonra da arkadaşı olan diğer davalı ... adına devrettiğini, açılan tapu iptali ve tescil davası sonucunda, davanın davacılar lehine sonuçlanıp kesinleştiğini; fakat, taşınmazın dava dışı Arsa Ofisi Genel Müdürlüğü tarafından kamulaştırılmış olması nedeniyle tapuda işlem yapılamadığını; kamulaştırma bedelinin davalılar tarafından alındığını, kamulaştırma bedeline yasal faiz talep edilerek tahsilinin istenmesi halinde zararlarının karşılanmayacağını; bu nedenle, taşınmazın sanayi bölgesinde olduğu ve şu anki değerinin 88.000 TL.nin üzerinde olması gözetilerek, munzam zarar alacağı olarak; fazlaya ilişkin hak saklı kalmak üzere 88.000 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalılar vekili cevap dilekçesinde; davanın bir yıllık zamanaşımı süresi geçtikten sonra açıldığını, esas yönünden de davanın reddini istemişlerdir.
@@ -50,6 +54,8 @@ Mahkemece, taşınmazın dava tarihindeki değeri esas alınarak davanın kabul�
 Dosyadaki yazılara, kararın bozmaya uygun olmasına ve özellikle temyiz edenin sıfatı ile temyiz dilekçesinde belirtilen nedenlerle bağlı kalınarak yapılan inceleme sonucunda hükümde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2015/2189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140640500)
 
 Davacılar vekili dilekçesinde; dava konusu ...... parsel sayılı taşınmazın ½ payının, müvekkillerinin murisi İ. D. adına kayıtlı iken, davalılardan S. D. 'ın geçersiz vekaletname ile İ.
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 23. HD 2014/6247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117931900)
+
 Mahkemece, iddia, savunma benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, asıl davada davalı-karşı davada davacı H..
 
 …
@@ -87,6 +95,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada dava
 
 ## Yargıtay 1. HD 2011/7698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78921500)
+
 Davacı, kayden maliki bulunduğu 14 parsel sayılı taşınmaz üzerindeki binaya, daha önce oturmasına rıza verdiği davalının çıkmamak suretiyle müdahale ettiğini ileri sürerek, elatmanın önlenmesi isteğinde bulunmuştur. Davalı, çekişmeli bina katını kendisinin yaptığını, masraflara ilişkin dava açtığını, her iki davanın birleştirilerek görülmesi gerektiğini bedelinin ödenmesi şartıyla ancak elatmanın önlenmesine karar verilmesi gerektiğini bildirip, davanın reddini savunmuştur.
 
 Mahkemece, davanın kabulüne dair karar, Dairece; “…elatmanın önlenmesi isteğinin kabul edilmesinin doğru olduğu, davalının taşınmaza zorunlu ve faydalı masraflar yaptığı gözetilerek davalı lehine hapis hakkı tanınması gerektiği gerekçesiyle…” bozulmuştur. Bozmadan sonra davalı tarafından açılan itirazın iptali davasının eldeki dava ile birleştirilmesine karar verilmiş, hükmüne uyulan bozma ilamı gereğince asıl ve birleşen davaların kısmen kabulüne karar verilmiştir.
@@ -98,6 +108,8 @@ Hak ve nesafet kuralları, denkleştirici adalet ilkeleri gözetildiğinde, dava
 Hal böyle olunca; davalı ( k.davacı ) vekilinin bu yöne değinen temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nedenlerle HUMK.'nun 428.maddesi gereğince BOZULMASINA …
 
 ## İstanbul BAM 43. HD 2020/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601842900)
 
 Benzer uygulama dava açıldığı tarihte yürürlükte bulunan 5411 sayılı Bankacılık Kanunu'nun 62. maddesinde de yer almaktadır ( Yargıtay 11 HD, 07/10/2019 tarih, 2018/4989 -2019/6258 E.K sayılı ilamı). Buna göre, anılan bedele yönelik zamanaşımı sürecini başlatan hesap sahibi işlemlerine ve bankaca hesap sahiplerine tebligat yapıldığına dair belge ibraz edilemediğinden davalının zamanaşımına yönelik istinaf sebebi yerinde değildir.Uyuşmazlık, davalı bankanın davacılar adına bloke edilen tutardan mı yoksa bu tutarın denkleştirici adalet kuralı gereğince, dava tarihi itibariyle belirlenecek güncel değerinden mi sorumlu tutulup tutulmadığı noktasında toplanmaktadır.Dosya kapsamında yer alan İstanbul Bayrampaşa Tapu Sicil Muhafızlığı tarafından Beden Terbiyesi Genel Müdürlüğü İstanbul Bölge Başkanlığına ve ...Bankası Bayrampaşa Şube Müdürlüğüne gönderilen ... yevmiye nolu 05.12.1978 tarihli yazılarda, sözkonusu taşınmazların Eyüp 1.
 Asliye Hukuk Hakimliğinin 04.04.1973 tarih ve 1973/35 esas sayılı kararı uyarınca, idare adına istimlakına karar verilen taşınmazların tescil edildiğini, ancak taşınmaz malikleri itiraz olduğundan davalı olan taşınmazlar hakkında Eyüp Tapulama Hakimliğinin 1976/27 Esas sayılı davanın devam ettiği, bloke edilen istimlak bedelinin ilerde mahkemece tayin ve tespit edilecek maliklerine ödenmek üzere bankada bloke durdurulması bildirilmiştir.Eyüp 1.Asliye Hukuk Mahkemesi'nin 14/07/1995 tarih, 1985/68 Esas ve 1995/450 karar sayılı ilamı ile kamulaştırılan taşınmazların maliklerinin davacıların olduğunun tespit edildiği, kararın temyiz ve karar düzeltme safhalarından geçmek suretiyle 29.01.1999 tarihinde kesinleştiği görülmüştür.O halde, davalı banka nezdinde bloke edilen kamulaştırma bedelinin ileride hak sahiplerine ödenmesi, devam eden Tapulama Hakimliğinin 1976/27 Esas sayılı dava sonucuna göre belirleneceği hususu davalı bankanın bilgisi dahilinde olduğuna göre, davalı banka yönünden; dava konusu bloke konulan kamulaştırma bedeli yukarıda anılan dava sonuçlanınca hak sahibine ödenecek bir emanet ve aynı zamanda ileride belirlenecek hak sahiplerine ödemekle yükümlü olduğu bir borç

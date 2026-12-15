@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/10711 E., 2021/1862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691140900)
+
 Davacı tarafından, dava konusu Tarifede belirlenen miktarların çok düşük olduğu, Avukatlık Asgari Ücret Tarifesi'nin çok altında bir artış yapıldığı, belirlenen ücretlerin verilen emeklerin karşılığı olmadığı, Anayasa'da yer alan eşitlik ilkesine ve angarya yasağına aykırı olduğuna dair iddialar ileri sürülmekte ise de; soruşturma ve kovuşturma makamlarınca yapılan görevlendirmenin ve yapılan hukuki yardımın kamusal yönü dikkate alınarak; 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un, 5560 sayılı Kanunla değişik 13'üncü maddesinde de; "(1) Ceza Muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafi ve vekile, avukatlık ücret tarifesinden ayrık olarak, Türkiye Barolar Birliğinin görüşü de alınarak Adalet ve Maliye Bakanlıkları tarafından birlikte tespit edilecek ücret, Adalet Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir.
 
 …
@@ -30,6 +32,8 @@ Her ne kadar davacı tarafından, dava konusu Tarifede belirlenen miktarların, 
 Tarifede, soruşturma ve sulh ceza hakimliklerinde takip edilen işler yönünden ayrı ayrı ücretin belirlenmiş olmasında dayanağı mevzuata aykırılık görülmemiştir.
 
 ## Danıştay 13. D. 2015/918 E., 2021/301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643755800)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce verilen kararda; dava konusu ihalenin ...
 
@@ -45,6 +49,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki .... İdare Mahkemesi'
 
 ## Danıştay 13. D. 2016/4353 E., 2021/70 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643325500)
+
 İhalelere Yönelik Başvurular Hakkında Tebliğ'in 11. maddesinin üçüncü fıkrasında, 1136 sayılı Avukatlık Kanunu'nun 27. maddesinde yer alan düzenleme uyarınca baro pulu eksikliği hususu düzenlenmekle birlikte, baro pulu eksikliği durumunda 4734 sayılı Kanun'un 54. maddesinde yer alan "kurumun bildirim yapma zorunluğunun bulunmadığı" hükmünün uygulanamayacağı, zira bu hükmün 4734 sayılı Kanun'un 54. maddesinde belirtilen hususlara ilişkin olduğu açıktır.
 
 Diğer taraftan, davalı idarenin baro pulu eksikliğini www.ihale.gov.tr internet adresinde yayınlamak suretiyle, söz konusu eksikliğin giderilmesi için başvuru sahibine başvuru süresinin sonuna kadar süre tanındığı anlaşılmakta ise de; 1136 sayılı Avukatlık Kanunu'nda yer alan hüküm uyarınca baro vekâlet pulu noksanlığının tamamlanması gerektiğinin ilgili avukatın bilgisine ulaşmasının sağlanması konusunda yalnızca davalı idarenin internet sitesinde ilan yapılmasının, ilgili Kanun'un aradığı bildirim yükümlülüğünün tam olarak yerine getirildiği şeklinde değerlendirilmesi mümkün değildir.
@@ -57,6 +63,8 @@ DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 10. D. 2020/5032 E., 2020/5578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722633100)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 51. maddesinde, dava ehliyetinin, medenî hakları kullanma ehliyetine göre belirlendiği, 72. maddesinde, davanın vekil aracılığıyla açılması ve takip edilmesinde, kanunlardaki özel hükümler saklı kalmak üzere, Borçlar Kanununun temsile ilişkin hükümlerinin uygulanacağı, 76 ve 77. maddelerinde, avukatın, açtığı veya takip ettiği dava ve işlerde, noter tarafından onaylanan ya da düzenlenen vekâletname aslını veya avukat tarafından onaylanmış aslına uygun örneğini, dava yahut takip dosyasına konulmak üzere ibraz etmek zorunda olduğu, vekâletnamesinin aslını veya onaylı örneğini vermeyen avukatın dava açamayacağı ve yargılamayla ilgili hiçbir işlem yapamayacağı, şu kadar ki gecikmesinde zarar doğabilecek hâllerde mahkemenin, vereceği kesin süre içinde vekâletnamesini getirmek koşuluyla avukatın dava açmasına veya usul işlemlerini yapmasına izin verilebileceği, bu süre içinde vekâletname verilmez veya asıl taraf yapılan işlemleri kabul ettiğini dilekçeyle mahkemeye bildirmez ise davanın açılmamış veya gerçekleştirilen işlemlerin yapılmamış sayılacağı hüküm altına alınmıştır.
 
 4721 sayılı Türk Medeni Kanunu'nun 28. maddesinde, kişiliğin ölüm ile sona ereceği, 6098 sayılı Türk Borçlar Kanunu'nun 513. maddesinin 1. fıkrasında da, sözleşmeden veya işin niteliğinden aksi anlaşılmadıkça vekilin veya vekâlet verenin ölümü, ehliyetini kaybetmesi ya da iflası ile vekalet sözleşmesinin kendiliğinden sona ereceği hükme bağlanmıştır.
@@ -64,6 +72,8 @@ DAVA KONUSU İŞLEMİN İPTALİNE …
 1136 sayılı Avukatlık Kanunu'nun "İşi sonuna kadar takip etme zorunluluğu ve başkasını tevkil" başlıklı 171. maddesinin 2. fıkrasında, avukata verilen vekaletnamede başkasını tevkile yetki tanınmış ise, yazılı sözleşmede aksine açık bir hüküm olmadıkça, işi başka bir avukatla birlikte veya başka bir avukata vererek takip ettirebileceği, vekaletnamede, bunun düzenlendiği tarihten sonra açılacak veya takip edilecek bütün dava ve işlerde vekalete ve başkasını tevkile genel şekilde yetki verilmişse, avukatın, bu tarihten sonraki dava ve işlerde müvekkilinden ayrıca vekalet almaya lüzum kalmaksızın işi başka bir avukatla birlikte veya başka bir avukata vererek takip ettirebileceği hükmüne yer verilmiştir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/1027 E., 2020/2808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789849100)
 
 Davacı tarafından, çocukla şahsi münasebetlere ilişkin ilam borçlusunun rızaen bu yükümlülüğünü yerine getirdiği durumlarda da borçlunun vekalet ücreti ile sorumlu tutulmasına sebebiyet verildiği iddia edilerek bu düzenlemenin iptaline karar verilmesi istenilmiş ise de; çocuk tesliminde icra takibinin sadece tarafların rıza göstermemesi durumunda yapıldığı, tarafların rızaen bu yükümlülüğünü yerine getirdiği durumlarda icra takibi yapılmayacağı ve avukatlık ücreti borcu doğmayacağı dikkate alındığında, davalı Türkiye Barolar Birliği tarafından, takdir yetkisi çerçevesinde, avukatın emeği gözetilmek suretiyle ve maktu olarak belirlenen ücrette orantısızlık ve hukuka aykırılık görülmediği;
 
@@ -78,6 +88,8 @@ Dava konusu Tarife'nin "Genel Hükümler" bölümünde yer alan 14. maddesinin 4
 
 ## Danıştay 15. D. 2017/2392 E., 2018/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/399581300)
+
 Dosyanın incelenmesinden, 22/05/2014 günlü, 29007 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren "Sağlık Meslek Mensupları ile Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş ve Görev Tanımlarına İlişkin Yönetmelik"in ekinde yer alan Sağlık Meslek Mensuplarının İş ve Görev Tanımları başlıklı EK-1'in, Tıbbi Görüntüleme Teknisyeni/Teknikeri başlıklı maddesinin (g) bendi ile bünyesinde Röntgen/Tıbbi Görüntüleme Teknisyeni/Teknikeri olarak istihdam edilen personele verilen görevlerden "Hekim eşliğinde radyoopak madde enjeksiyonu yapar" düzenlemesinin iptali istemiyle açılan davada, Danıştay Onbeşinci Dairesinin 08/09/2015 günlü, E:2015/299, K:2015/4870 sayılı kararıyla; davacının 18/08/2015 günlü dilekçesiyle davadan feragat edildiği gerekçesiyle karar verilmesine yer olmadığına, karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesinin 15. maddesi uyarınca ...-TL avukatlık ücretinin davacıdan alınarak davalı idareye verilmesine karar verildiği, bu kararın davalı idarece vekalet ücreti yönünden bozulması istemiyle temyizi üzerine Danıştay İdari Dava Daireleri Kurulu'nun 23.02.2017 gün ve E:2016/1081, K:2017/820 sayılı kararıyla, feragat nedeniyle karar
 verilmesine yer olmadığına karar verilen davada, Avukatlık Asgari Ücret Tarifesinde "... Danıştay'da ilk derece görülen davalarda, birinci savunma dilekçesi süresinin bitimine kadar anlaşmazlığın feragat ile ortadan kalkması halinde tarifede yazılı ücretin yarısına, diğer durumlarda tamamına hükmedileceği açıkça belirlenmişken, davalı idarenin birinci savunma dilekçesi vermesi için 2577 sayılı Yasa'da belirlenen otuz günlük sürenin bitiminden çok sonra, 18/08/2015 tarihinde verilen feragat dilekçesi üzerine verilen kararda avukatlık ücretinin tamamına hükmedilmesi gerekirken yarısına hükmedilmesinde hukuki isabet görülmemiştir. " gerekçesiyle bozulduğu anlaşılmıştır.
 
@@ -89,11 +101,15 @@ Tarifede, Danıştay'da ilk derece görülen davalarda, birinci savunma dilekçe
 
 ## Danıştay 13. D. 2011/3787 E., 2012/1286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45412700)
+
 Buna göre, dava dilekçesinin tebliği üzerine, süresinde savunma veren davalı idare lehine, yukarıda yer verilen kurallar dikkate alınarak, anlaşmazlığın cevap verme sürelerinin bitimine kadar feragat nedeniyle ortadan kalkması nedeniyle tarifede yazılı ücretin yarısı oranında avukatlık ücretine hükmedilmesi gerekirken, kararda avukatlık ücretine ilişkin olarak hüküm kurulmamasında hukuka uyarlık bulunmamaktadır.
 
 Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca temyiz isteminin kabulüne, … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının avukatlık ücreti yönünden bozulmasına …
 
 ## Danıştay 8. D. 2008/11035 E., 2011/1750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18462200)
 
 Diğer taraftan 5490 sayılı Nüfus Hizmetleri Yasasının 9.maddesinde; "Nüfus kayıtları ve bu kayıtların tutulmasına dayanak olan belgeler gizlidir. Bunlar, yetkili ve sorumlu memurlar ile teftiş ve denetim yetkisi olanlar dışında kimse tarafından görülüp incelenemez. Mahkemeler bu hükmün dışındadır." hükmüne yerilmiş olup aynı Yasanın "Nüfus kayıt örneğini almaya yetkili olanlar" başlıklı 44.maddesinin 1.fıkrasında; nüfus kayıt örneklerini nufüs müdürlüklerinden doğrudan almaya yetkili kişiler sayma suretiyle belirlenmiş ve fıkranın "g" bendinde;kaydın sahipleri veya bunların eşleri ile veli, vasi, alt ve üst soyları ya da bu kişilere ait vekillik belgesini ibraz edenlere yer verilmiş maddenin devamında ise; birinci fıkranın (g) bendinde sayılan kişiler dışında kalan üçüncü şahıslar medenî hal bilgisi dışında bir kişinin nüfus kaydına ilişkin örnek veya bilgi alamazlar hükmüne yer verilmiştir.
 
@@ -107,6 +123,8 @@ Açıklanan nedenlerle, davanın reddine …
 
 ## Danıştay 3. D. 2009/3140 E., 2011/14 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18446200)
+
 2008 yılında uygulanmak üzere 13.12.2007 tarih ve 26729 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesinin ikinci kısım, birinci bölüm (4) nolu alt bendinin yürürlükten kaldırılmasına ilişkin 23.5.2008 tarih ve 26884 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesinde Değişiklik Yapılmasına Dair Tarifenin 3 üncü maddesinin iptali ve yürütmenin durdurulması istemiyle açılan davada, Danıştay Sekizinci Dairesince 30.10.2008 gününde verilen E:2008/6855 sayılı yürütmenin durdurulması isteminin reddine ilişkin karara yönelik itiraz üzerine Danıştay İdari Dava Daireleri Kurulunca 28.5.2009 gününde verilen itiraz No:2008/1402 sayılı kararla Sekizinci Daire Kararının kaldırılması ve tarife değişikliğinin yürütülmesinin durdurulmasına karar verildiği anlaşıldığından, vergi mahkemelerinde takip edilen dava ve işler için maktu avukatlık ücretine hükmedilmesi gerekirken taraflar vekili lehine nispi vekalet ücretine hükmedilmesinde isabet görülmemiştir …
 
 …
@@ -114,6 +132,8 @@ Açıklanan nedenlerle, davanın reddine …
 Açıklanan nedenlerle vergi dairesi temyiz isteminin kısmen reddi ile ... Vergi Mahkemesinin … gün ve E:…, K:… sayılı kararının, tarhiyatın kaldırılmasına ilişkin hüküm fıkrasının onanmasına …
 
 ## Danıştay 10. D. 2005/3719 E., 2007/4316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18343700)
 
 Düşüncesi : Bakılan uyuşmazlıkta; davacılar yakınının …
 
@@ -133,6 +153,8 @@ Açıklanan nedenlerde; davacılardan …'nin temyiz isteminin kabulü ile ... �
 
 ## Danıştay 13. D. 2007/2232 E., 2007/2480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18314000)
+
 Türkiye Barolar Birliği'nce düzenlenen ve 04.12.2005 tarih, 26013 sayılı Resmî Gazete'de yayımlanan Avukatlık Asgari Ücret Tarifesinin 14.maddesinde; idare mahkemelerinde davaya cevap verme sürelerinin bitimine kadar anlaşmazlığın feragat ya da kabul nedenleriyle ortadan kalkması veya bu nedenlerle reddine karar verilmesi durumunda tarifede yazılı ücretin yarısına, diğer durumlarda tamamına hükmedileceği, 12. maddesinde de, Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukukî yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücretinin Tarifenin üçüncü kısmına göre belirleneceği kurala bağlanmıştır. Bu düzenleme uyarınca, davacı tarafından davaya cevap verme sürelerinin bitiminden sonra feragat dilekçesi verilmesi nedeniyle Mahkemece karar verilmesine yer olmadığına karar verildiğinden, davalı lehine konusu para veya para ile değerlendirilen hukukî yardım için Tarifenin üçüncü kısmına göre ücretin tamamı tutarında avukatlık ücretine hükmedilmesi ve bu tutarı davalı sayısına paylaştırması gerekirken bu hususta Tarifenin ikinci kısmına göre avukatlık ücretine hükmedilmesinde isabet görülmemiştir.
 
 ## Yargıtay İBK 05.10.2018 tarihli, 2017/6 E., 2018/9 K.
@@ -150,6 +172,8 @@ Azadan \*\*\* ve \*\*\* Beyefendiler izaleişüyu davaları sulh mahkemelerinde 
 Sulh Hakimleri Kanununun yirminci maddesinde tarafeynin akraba ve ehibbalarının ücretsiz olarak vekalet edecekleri tasrih ve takyit edilmiş iken muntazaman dava vekilleri cemiyetleri teşekkül eden mahallerde dava vekili ikamesini tecviz eden kanunu mezkürun doksan dördüncü maddesi ücret hakkında sakit olmasına ve muahharan neşir olunan Avukatlık Kanununun mesaii masrufeye nazaran mevaddı hukukiyede mahkumunbihin miktarı nazarı itibara alınarak ücreti vekaletin takdiri lüzumunu müş'ir olan onuncu maddesi ahkamı da mutlak bulunmasına mebni izaleişüyu davalarında sarahati kanuniye dairesinde avukatlar için ücreti vekalet takdiri lazım geleceği on bir reyi muhalife mukabil yirmi iki reyle ve mevcudun üçte ikisinin ittifakiyle karargir olmuştur. 29 kanunuevvel 1926.
 
 ## Yargıtay HGK 2025/752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200900000)
 
 Davacılar; serbest avukat olarak çalıştıklarını, bazı taşınmazlarının imar planında kamu hizmeti alanı olarak ayrılmış ve uzun zamandır kamulaştırmasının yapılmamış olmasıyla ilgili hukuki ihtilâfın çözümlenmesi için davalı şirketin kendilerini vekil kıldıklarını, dava süreciyle ilgili hukuki yardımın yanı sıra şehir planlamacısıyla da görüşmeler sağlandığını, bu kapsamda avukatlık ücret sözleşmesi imzalanarak İzmir 9.
 
@@ -169,6 +193,8 @@ Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2025/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152352000)
+
 5\.
 
 …
@@ -185,6 +211,8 @@ Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde; davacı a
 
 ## Yargıtay HGK 2022/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858613800)
+
 Mahkemece, İcra emrinin borçluya 23/08/2013 tarihinde tebliğ edildiği, şikayet ve icranın geri bırakılması talebinin ise 06/09/2013 tarihinde ileri sürüldüğü gerekçesiyle talebinin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
 …
@@ -198,6 +226,8 @@ Avukatların girişimi ile taraflar arasında dava dışı bir uzlaşma sağlan�
 Mahkemece, Avukatlık Kanunu'nun 35/A maddesinde dava açılmadan önce veya dava açılmış olup da, duruşma başlamadan önce yapılacak uzlaşma sonucunda düzenlenecek tutanakların ilam mahiyetinde olacağının öngörüldüğü, buna göre duruşma başladıktan ve hatta hüküm verildikten sonra yapılacak uzlaşma ve bunun sonucunda düzenlenecek tutanağın ilam mahiyetinde kabul edilemeyeceği, alacaklının ilamlı icra takibi ile ancak takip dayanağı ilam da hükmedilen nafakayı talep edebileceği, bakiyesi için ilamsız takip yapabileceği gerekçesiyle şikâyetin kabulü ile icra emrinin iptaline karar verilmiş …
 
 ## Yargıtay HGK 2022/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792529800)
 
 Davacı dava dilekçesinde; ...Kozmetik ve Dış Ticaret Ltd.
 

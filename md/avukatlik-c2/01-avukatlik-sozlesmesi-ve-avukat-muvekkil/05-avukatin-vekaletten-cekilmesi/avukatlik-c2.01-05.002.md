@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/4211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117453700)
+
 Davacı vekili asıl davada; Maltepe İlçesi, ... Mahallesi, 263 Ada, 29 Parsel sayılı müvekkilinin hissedar olduğu taşınmaza ilişkin olarak davalı şirket ile 17.01.2005 tarihinde Düzenleme Şeklinde Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi imzalandığını, taraflar arasındaki paylaşımın %50 oranında eşit olacağının kararlaştırıldığını, Kartal 3. Noterliğinde 24.03.2006 tarihli kat irtifakı kurulmak üzere bağımsız bölüm listesi hazırlandığını, ....
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6
 
 ## Yargıtay 3. HD 2024/2333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089259300)
+
 Davacı vekili; müvekkili ile davalılar arasında 10.04.2006 tarihli avukatlık ücret sözleşmesi imzalandığını, avukatlık ücret sözleşmesinde açıklandığı üzere vekaletin kapsamında ... San. ve Tic. Ltd.
 
 …
@@ -51,9 +55,13 @@ Yargıtay 9. Hukuk Dairesinin 30.06.2014 tarihli ve 2012/30298 E., 2014/22321 K.
 
 ## Yargıtay 3. HD 2024/1812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087034500)
+
 Karar düzeltme yoluyla incelenen kararda, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile onama kararında da açıklandığı üzere Mahkemece bozma ilamına uygun olarak araştırma yapıldığı, avukatın bazı dosyaların takibi için başka avukata muvafakat vermesinin kendisi tarafından takip edilen tüm dosyaları kapsamayacağı bu nedenle izni ve muvafakatı alınmaksızın başka bir avukat tarafından dosyalara vekalet sunulması nedeniyle vekilin istifasının haklı olduğu, haklı istifa nedeniyle vekilin takip ettiği tüm dosyalar için vekalet ücretine hak kazandığı, hesaplamanın doğru bir şekilde yapıldığının anlaşılmasına göre davalı-karşı davacı vekilinin karar düzeltme taleplerinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2024/1602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020412100)
 
 Mahkemece 05.03.2013 tarih, 2011/348 E. ve 2013/58 K. sayılı kararı ile asıl davanın kısmen kabulüne, birleşen davanın kabulüne karar verilmiş, davalılar vekilince temyiz edilmiştir.
 
@@ -71,6 +79,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/1595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086498600)
+
 Yukarıda belirtilen kanun hükümleri doğrultusunda, temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere ve özellikle davacı avukatın istifasının haklı olduğuna ilişkin kabulün yerinde olup, davalılar adına vekâlet görevini yürüttüğü davadan artık el çekmiş olması sebebiyle 1136 sayılı Kanun’un 164/son maddesi hükmü uyarınca akdi vekâlet ücreti ile karşı yan vekâlet ücretine hak kazandığının, bu sebeple davanın dayanağı olan Adalar Asliye Hukuk Mahkemesi kararının kesinleşmesinin beklenmesine gerek bulunmadığının, kaldı ki Uyap’tan yapılan sorgulamada söz konusu Mahkemece, davanın kısmen kabulüne dair verilen kararın, derecattan geçmek suretiyle 08.3.2023 tarihinde kesinleştiğinin anlaşılmasına göre usul ve kanuna uygun bulunduğundan, davalılar vekilinin temyiz itirazlarının reddi ile kararın onanması gerekmiştir.
 
 …
@@ -79,11 +89,15 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022662600)
+
 2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan incelemede; davalı ...’nin yargılamada Av. ...tarafından temsil edilirken, adı geçen avukatın İlk Derece Mahkemesine sunduğu 24.5.2019 tarihli dilekçesi ile davalı şirketin vekilliğinden istifa ettiğini belirterek vekillikten çekilme dilekçesinin davalı asile tebliğini talep ettiği, bunun üzerine Mahkemece, 7201 sayılı Tebligat Kanunu’nun 10 uncu maddesi uyarınca gönderilen tebligatın, davalı şirketin belirtilen adresten taşındığı şerhi düşülerek 22.6.2019 tarihinde bila tebliğ iade edildiği; adı geçen avukat tarafından yeniden tebligat yapılmasının istenmesi üzerine Mahkemece, davalı şirkete tekrar Tebligat Kanunu'nun 10 uncu maddesine göre çıkarılan tebligatın ise 17.7.2019 tarihinde aynı şekilde bila tebliğ iade edildiği; bu durumda, vekillikten çekilme dilekçesinin davalı asile usulüne uygun şekilde tebliğinin sağlanamadığı ve 1136 sayılı Avukatlık Kanunu'nun 41 inci maddesinin birinci fıkrası uyarınca adı geçen avukatın vekalet görevinin halen devam ettiği anlaşılmıştır.
 
 Bu itibarla Mahkemece, davalı şirketi yargılamada temsil eden Av. ...ün 24.5.2019 tarihli vekillikten çekilme dilekçesinin, 7201 sayılı Tebligat Kanunu'nun 35 inci maddesi uyarınca ticaret sicilinde kayıtlı adresi itibariyle davalı şirkete tebliğinin sağlanarak, yasal temyiz süresinin dolması da beklendikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi gerekir.
 
 ## Yargıtay 3. HD 2024/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999767100)
 
 Davacı vekili; davacının avukat olduğunu, taraflar arasında 25.09.2007 tarihli avukatlık sözleşmesi imzalandığını, sözleşmenin 2 nci maddesine göre, davalının taraf olduğu Ermenek Barajı, Fırtına Hes İnşaatı ve Ankara Hipodrom işlerine ilişkin dava dosyalarında davalıya hukuki yardımda bulunmayı ve ayrıca sürekli hukuki danışmanlık hizmeti vermeyi üstlendiğini, genel hukuki danışmanlık hizmetlerine karşılık olarak aylık net 2.000,00 TL ile sözleşmenin 2 nci maddesinde belirtilen dava dosyalarından dolayı da, kazanılan değer üzerinden sözleşmede kademeli olarak gösterilen oranlarda ayrıca ücret ödeneceğinin kararlaştırıldığını, taraflar arasında aylık ücretin yıllık artışı hususunda bir mutabakata varılamadığını, davalı şirketin bir süre sonra aylık danışmanlık ücretlerini ödemediğini, buna rağmen müvekkilinin vekalet görevine devam ettiğini, ancak davalı tarafından haksız bir şekilde başarısızlıkla suçlandığını, hak ettiği ücretler de ödenmediğinden 23.11.2009 tarihli ihtarla sözleşmeyi feshederek haklı olarak istifa ettiğini, haklı istifa nedeniyle aylık ve kademeli olarak ödenmesi gereken ücret ve ayrıca karşı taraf vekalet ücretlerinin ödenmesi gerektiğini ileri sürerek, fazlaya
 ilişkin hakları saklı kalmak kaydıyla şimdilik 150.000,00 TL'nin 23.11.2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
@@ -102,6 +116,8 @@ Vekalet ücretine konu Ankara 1. Asliye Ticaret Mahkemesinin 2008/507 Esas sayı
 
 ## Yargıtay 5. HD 2023/11093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010274400)
+
 Mahkemece bozmaya uyularak yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
 
 …
@@ -109,6 +125,8 @@ Mahkemece bozmaya uyularak yapılan yargılama sonucunda davanın kabulüne kara
 7201 sayılı Tebligat Kanunu’nun 11 inci, 1136 sayılı Avukatlık Kanunu’nun (1136 sayılı Kanun) 41 inci ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun)’nun 73, 81, 82 ve 83 üncü maddeleri gereğince vekil ile takip edilen işlerde tebligatın vekile yapılması zorunludur.
 
 ## Yargıtay 4. HD 2023/8526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007896600)
 
 Davalı ...Ş. vekili cevap dilekçesinde; poliçe gereğince müvekkili şirketin manevi zararlardan sorumlu olmadığını, davacı tarafın dava açılmadan önce müvekkili şirkete müracaat ederek delil örneklerini vermediğinden müvekkili şirketin temerrüde düşmediği gibi hasarda dahi haberdar olmadığını, davanın kabulü halinde mahkeme masrafı ve vekalet ücreti ve harçtan limiti ile orantılı olarak sorumlu olacağını belirterek, gerek faiz gerek masraf ve vekalet ücreti yönünden gerekse esas yönünden davanın reddini savunmuştur.
 
@@ -128,6 +146,8 @@ Yargılama gideri olan vekalet ücretine hükmedilmesi için bir duruşmaya kat�
 
 ## Yargıtay 6. HD 2023/3371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982913300)
+
 Yetki belgesine dayanak vekalet ilişkisinde vekil tayin edilmiş olan avukatın istifa etmesinin ilgili vekaletnameye dayanılarak verilen yetki belgesini de menfi yönde etkileyeceği aşikardır. Dosyaya vekaletname sunulmak suretiyle davacı tarafın yargılamada yeni bir vekille temsil edildiği de gözetilerek istifa etmiş vekilin yetkilendirdiği avukata yapılan tebligatın usulsüz olduğu dikkate alınarak ek kararın kaldırılarak davacı vekilinin istinaf itirazlarının incelenmesi gerekirken, ek kararın yönelik istinaf başvurusunun esastan reddine karar verilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir.
 
 …
@@ -135,6 +155,8 @@ Yetki belgesine dayanak vekalet ilişkisinde vekil tayin edilmiş olan avukatın
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; dosyada vekil tayin edilen ve daha sonra istifa eden Av. ... tarafından Av. ... adına 11.12.2019 tarihli yetki belgesi düzenlenmiştir. Av. ...'ın vekaletnamesinde tevkil yetkisi bulunmaktadır. Tevkil yetkisi bulunan avukat tarafından başka bir avukata verilen yetki belgesi Avukatlık Kanunu 56/5 maddeye göre vekaletname hükmünde olduğundan yetki belgesini düzenleyen vekil istifa etmiş olsa da kendisi ayrıca vekillikten çekilmediği için gerekçeli kararın tebliğ edildiği tarihte Av. ...'ın vekilliği devam etmektedir. Bu durumda 25.12.2022 tarihinde kendisine yapılan tebliğ geçerli olup istinaf kanun yolu süresi başlamıştır. Diğer vekil tarafından istinaf süresi geçtikten sonra 15.02.2023 tarihinde istinaf talebinde bulunulmuş olduğundan ilk derece mahkemesince istinaf talebinin süreden reddedilmesi ve bölge adliye mahkemesince de ek karara yönelik istinaf başvurusunun esastan reddine karar verilmesi isabetli olmuştur.
 
 ## Yargıtay 3. HD 2023/2851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981287300)
 
 Davacı; davalı şirketin vekili olarak ... 3. İcra Müdürlüğüne ait 2008/6399 E. sayılı icra dosyasını takip etmekte iken, davalı şirket tarafından muvafakati alınmadan başka bir avukatın vekil tayin edildiğini, bu durumda gerek akdi gerekse yasal vekalet ücretine hak kazandığını; ancak, 18.02.2011 tarihli ihtarla talep etmesine rağmen ücret alacaklarının ödenmediğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere şimdilik 6.500,00 TL akdi, 1.500,00 TL karşı taraf vekalet ücreti olmak üzere toplam 8.000,00 TL vekalet ücreti alacağının tahsiline karar verilmesini talep etmiştir.
 
@@ -152,10 +174,14 @@ Davacı tarafın yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul
 
 ## Yargıtay 11. HD 2023/2566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933189800)
+
 2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; Mahkemenin asıl kararının, tavzih isteminin reddine dair 03.12.2012 tarihli ek kararının ve davacı vekilinin temyiz dilekçesinin, temyiz yoluna başvurmayan davalı asıla, aynı tebliğ mazbatasıyla 14.01.2021 tarihinde tebliğ edildiği anlaşılmıştır. Ancak dosya arasında bulunan vekaletnameden, davalı şirketin, ..., ..., ...ve ... isimli Avukatlara vekalet verdiği, adı geçen Avukatlardan... ve ...'ın mahkemeye hitaben sundukları dilekçelerle, vekillik görevinden istifa etiklerini bildirdikleri ve istifa dilekçelerinin davalı asıla tebliğ edildiği ancak dosya arasında ve UYAP ile oluşturulan elektronik ortamda, aynı vekaletnameyle vekil olarak tayin edilen diğer Avukatlar'ın vekillikten çekildiklerine veyahut istifa ettiklerine dair bir beyanları bulunmadığı gibi davalı tarafından vekillikten azlediklerine ilişkin bir belgenin de yer almadığı, bu hale göre, ...ve ... isimli Avukatların vekillik görevlerinin halen devam ettiği anlaşılmaktadır.
 7201 sayılı Tebligat Kanunu'nun (7201 sayılı Kanun) 11 inci maddesine göre, vekille takip edilen işlerde tebligatın vekile yapılması gerekli olup Mahkemece davalıya yapılan tebligat usule aykırıdır.
 
 ## Yargıtay 3. HD 2023/1947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968057900)
 
 Davalı vekili, vekalet ilişkisini sona erdiren istifanın haklı nedene dayanmadığını beyanla davanın reddini dilemiştir.
 
@@ -174,9 +200,13 @@ Karar düzeltme istemlerinin kabulü ile Dairemizin 07.11.2022 tarihli ve 2022/7
 
 ## Yargıtay 3. HD 2023/1444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964742700)
+
 Aynı konunun düzenlendiği Avukatlık Kanunu'nun 41 inci maddesinde de; belli bir işi takipten veya savunmadan isteğiyle çekilen avukatların, o işe ait vekalet görevinin istifa dilekçesinin müvekkiline tebliğinden itibaren iki hafta süre ile devam edeceği, vekilin; vekaletten çekilmesi halinde, masrafı vekile ait olmak üzere mahkemece, çekilmenin vekil edene açıkça bildirilmesi gerektiği hükme bağlanmıştır.
 
 ## Yargıtay 4. HD 2022/15736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874383300)
 
 Hükmüne uyulan Dairemizin 10/11/2021 gün 2021/6293 E. 2021/8560 K. sayılı ilamında;
 
@@ -191,15 +221,21 @@ Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendiril
 
 ## Yargıtay 2. HD 2022/9672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852510200)
+
 Belli bir işi takipten veya savunmadan isteği ile çekilen avukatın o işe ait vekalet görevi, durumu müvekkiline tebliğden itibaren on beş ... süre ile devam eder ( 1136 s. Avukatlık Kanunu m. 41/1). İstifa eden vekilin vekâlet görevi, istifanın müvekkiline tebliğinden itibaren iki hafta süreyle devam eder (HMK m. 82-1). Somut olayda davalı erkek vekilinin çekilme dilekçesi erkeğe 22.05.2022 tarihinde tebliğ edilmiştir. Tebliğ tarihine kadar yasanın emredici hükmüne göre vekilin vekâlet görevinin devam ettiğinin kabulü gerekmektedir. Davalı erkeğin temyiz isteğinin incelenmesinde; mahkeme kararının davalının yasal temsilcisine 14.03.2022 tarihinde tebliğ edildiği, yasal temsilcinin hükmü temyiz etmediği, davalı erkeğin 05.05.2022 tarihli dilekçesi ve aynı tarihli temyize ilişkin dilekçesinde mahkeme kararından haberdar olmadığını beyan ettiği, HMK 361/1 maddesi gereğince yasal temyiz süresinin iki hafta olduğu, bu nedenle temyiz dilekçesinin son temyiz tarihinden sonra verilmiş olduğu anlaşılmakla, temyiz dilekçesinin süresinde olmadığından reddine karar vermek gerekmiştir.
 
 ## Yargıtay 8. HD 2022/2193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746761600)
 
 Bilindiği üzere, 7201 sayılı Tebligat Kanunu'nun 11, Avukatlık Kanunu'nun 41. maddesi gereğince vekil ile takip edilen işlerde tebligatın vekile yapılması zorunludur. Yine, Tebligat Kanunu'nun 17. maddesi; “belli bir yerde devamlı olarak meslek veya sanatını icra edenler, o yerde bulunmadıkları takdirde tebliğ aynı yerdeki daimi memur veya müstahdemlerinden birine, meslek veya sanatını evinde icra edenlerin memur ve müstahdemlerinden biri bulunmadığı takdirde aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır” düzenlemesini içermektedir. Davalılar vekiline yapılan gerekçeli karar tebliğin bahsedilen usullere aykırı olarak yapıldığı anlaşıldığından, davalılar vekilinin temyiz dilekçesinin süreden reddine ilişkin ek kararının KALDIRILMASINA karar verilerek, davalılar vekili ile müdahil Belediye vekillinin temyiz itirazlarının incelenmesine geçildi.
 
 Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2022/1660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742655900)
 
 Davalılar, asıl ve birleşen davacılar ..., ... ve ... tarafından açılan davalara yönelik olarak cevaplarında; danışman ... ile yapılan sözleşmenin geçersiz olduğunu, davacı avukatların da ...’ın talimatıyla iş yapmaları nedeniyle talep haklarının bulunmadığını, “proje-1” kapsamında danışmanın oluşturduğu avukat ekibin şirketin haklarını elde edebilmesi adına açılan davalarda görevlerini yerine getirmediklerini, menfaatlerine aykırı olarak duruşma sırasında feragat beyanında bulunduklarını, feragat beyanı her ne kadar sonuç doğurmasa da bu durumun güven ilişkisini zedelediğini, derdest üç davanın ikisinde karar verilip diğerinin tefrik edilmesinin menfaatlerine aykırı olduğunu, tefrik edilen dosya nedeniyle yargılamanın uzadığını, ipoteğin bankaya başvuru yoluyla kaldırılması mümkün iken dava yoluna gidilmesinin masraflı olduğunu, avukatların özen borcunu yerine getirmediklerini, bu nedenle azil yoluna başvurduklarını, avukatın istifasının da haklı nedene dayanmadığını savunarak davanın reddini dilemiş, karşı davalarında; davacı-karşı davalıların müvekkillerinin menfaatine aykırı şekilde hareket ettiklerini, davacı-karşı davalıların yaptıkları işlemlerden dolayı maddi ve manevi
 zararlarının doğduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00TL maddi tazminat, her bir davalı için 5.000,00’er TL manevi tazminatın davacı- karşı davalılardan tahsiline karar verilmesini istemişlerdir.
@@ -218,9 +254,13 @@ Bu nedenle, bu kalem yönünden davanın reddine karar verilmesi gerekirken …
 
 ## Yargıtay 11. HD 2022/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742105000)
+
 7201 sayılı Tebligat Kanunu’nun 11. maddesi “Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Vekil birden çok ise bunlardan birine tebligat yapılması yeterlidir. Eğer tebligat birden fazla vekile yapılmış ise, bunlardan ilkine yapılan tebliğ tarihi asıl tebliğ tarihi sayılır...” düzenlemesini havi olup, Av. ...’ın vekillikten çekildiğine ya da azledildiğine dair bir bilgi belge bulunmadığından, Av. ...’a yapılan tebligat ile temyiz süresi ihya edilemeyeceği iÇin süresinde yapılmış bir temyiz istemi bulunmadığından temyiz isteminin süre yönünden reddine karar vermek gerekmiştir.
 
 ## Yargıtay 12. HD 2021/10800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716925600)
 
 Bölge Adliye Mahkemesi davalı/alacaklının Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, borçlunun icra mahkemesine başvurusunda takibe konu bononun teminat amacıyla verildiğinden bahisle takibin iptalini talep ettiği,mahkemece,davanın kabulü ile takibin iptaline karar verildiği, ilk derece mahkemesi kararına karşın alacaklı yanca istinaf kanun yoluna başvurulması üzerine Bölge Adliye Mahkemesin’ce takibe konu bononun teminat olarak verildiğinin açık olduğundan mahkemece şikayetin kabulü ile takibin iptaline dair karar verilmesinde bir isabetsizlik olmadığı, ancak borçlunun vekilinin istifa ettiğinden lehine vekalet ücretine hükmedilmesinin usulsüz olduğu gerekçesine yer verilerek “ ilk derece mahkemesi kararının kaldırılması ile şikayetin kabulü ve takibin iptaline, borçlu/davacı lehine yeniden vekalet ücretine hükmedildiği görülmüştür.
 
@@ -229,6 +269,8 @@ Bölge Adliye Mahkemesi davalı/alacaklının Alacaklı tarafından başlatılan
 İİK'nin 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nin 370/4 maddesi uyarınca gerekçe/hüküm çelişkisi giderilerek ve gerekçesinin DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2021/5188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698745900)
 
 Dava, iş kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir.
 

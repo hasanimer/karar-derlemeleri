@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/10580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701720300)
+
 Davacı; elektrik abonesi olduğu davalı şirketin gerçeğe aykırı olarak hakkında kaçak elektrik kullanım tespit tutanağı düzenlediğini, sonrasında da bu tutanağa istinaden 1.548,28 TL kaçak elektrik kullanım bedeli tahakkuk ettirdiğini ileri sürerek; fazlaya ilişkin hakkı saklı kalmak üzere, şimdilik 10 TL’lik kısım yönünden davalı şirkete borçlu olmadığının tespitini talep etmiş; 16/06/2020 tarihli ıslah dilekçesi ile talebini 1.548,28 TL’ye artırmıştır.
 
 Davalı şirket; abonesi olan davacının kaçak elektrik kullandığının tespit edilmesi üzerine durumun tutanağa bağlandığını, ayrıca kaçak elektrik kullanımının fotoğraflanarak tutanak ekine eklendiğini, kaçak tutanağının aksini iddia eden davacının bu hususu ispatlaması gerektiğini savunarak, davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle Adalet Bakanlığının 
 
 ## Yargıtay 12. HD 2021/6295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668265000)
+
 Somut olayda 08.01.2020 tarihli bilirkişi raporu, 16.03.2020 tarihinde alacaklıya tebliğ edilmiş olup , 6100 sayılı HMK'nun 281/1 maddesinde öngörülen 2 haftalık süre, 7226 sayılı bazı kanunlarda değişiklik yapılmasına dair kanunun geçici 1/b maddesi gereğince durma süresinin sona erdiği 15.06.2020 tarihini takip eden günden itibaren işlemeye başladığı halde mahkemece, yasal iki haftalık itiraz süresi beklenmeden 19.06.2020 günü davanın esası hakkında karar verildiği görülmüştür.
 
 O halde mahkemece; 6100 sayılı Hukuk Muhakemeleri Kanununun 281/1 maddesi uyarınca; tarafların iki hafta içinde rapora itiraz edebileceklerine ilişkin hüküm gözardı edilerek ve HMK 27. maddeye aykırı olarak savunma hakkı kısıtlanarak karar verilmesi isabetsiz olup hükmün yukarıdaki nedenlerle Dairemizce bozulması gerekirken, sehven onandığı anlaşılmakla alacaklının karar düzeltme isteminin kabulü gerekmiştir.
@@ -44,6 +48,8 @@ O halde mahkemece; 6100 sayılı Hukuk Muhakemeleri Kanununun 281/1 maddesi uyar
 SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 23.12.2020 tarihli ve 2020/8643 Esas – 2020/11185 Karar sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 3. HD 2021/5318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672429400)
 
 Davacı; denetimler sırasında davalının, inşaatta, abone olmadan ana şebeke hattından direk hat çekerek kaçak su kullandığının tespit edilğini ve 21/04/2017 tarihli kaçak su tutanağını düzenlediğini, kaçak su tutanağına istinaden tahakkuk ettirilen su borcunun davalıya ihtar edilmesine rağmen ödenmediği için davalı hakkında takip başlattığını ileri sürerek, takibe vaki itirazın iptalini talep etmiştir.
 
@@ -58,6 +64,8 @@ O halde ilk derece mahkemesince kaçak su kullanım bedeli hesabı konusunda uzm
 SONUÇ : Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi uyarınca, temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 14. HD 2021/2970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670987600)
 
 Dava, ortaklığın giderilmesi istemine ilişkindir.
 
@@ -75,6 +83,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 3. HD 2021/2848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657874100)
+
 Davacı; elektrik abonesi olduğunu, kültür balıkçılığı ile iştigal ettiğini, kaçak elektrik kullanmadığını, davalı şirketi 22/01/2007 tarihli yazı ekinde tebliğ edilen kaçak tespit tutanağını kabul etmediğini belirterek bu tutanak esas alınarak hesaplanan 35.487,13 TL kaçak tahakkukundan borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -88,6 +98,8 @@ Hukuk Muhakemeleri Kanunu'nun 281/3.maddesi uyarınca, mahkemece gerçeğin orta
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2021/2089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719017000)
 
 Davacı yüklenici vekili, müvekkili ile davalı arasında düzenlenen 13.06.2008 tarihli sözleşme ile Merkez Efendi Devlet Hastanesi Ek Bina İnşaatının yapımı işinin kararlaştırıldığını, işe başladıktan kısa bir süre sonra taşınmazın Sosyal Güvenlik Kurumuna ait olduğu belirtilerek inşaatın durdurulduğunu, sözleşmesinin feshinde müvekkilinin bir kusuru bulunmayıp, davalının kusurundan dolayı zarara uğradıklarını ileri sürerek, yapmış olduğu masraflar ile kâr kaybı da dahil olmak üzere fazlaya ilişkin hakları saklı kalmak kaydıyla 200.000,00 TL maddi ve 10.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -105,6 +117,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin tüm, daval
 
 ## Yargıtay 15. HD 2021/1018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653354100)
+
 Davacı iş sahibi vekili dava dilekçesinde; davalı yüklenicinin 14.05.2012 tarihli sözleşme uyarınca depremde hasar gören iş merkezinin bodrum katına kadar olan katların yıkımı ve enkazının kaldırılması işini üstlendiğini, ancak davalının yıkım işlemini gerçekleştirirken sözleşmeye aykırı şekilde bodrum katına zarar verdiğini, yaptırılan tespit sonucu zarar miktarının belli olduğunu, söz konusu zararın tahsili için icra takibi başlatıldığını, ancak davalının haksız şekilde takibe itiraz ettiğini belirterek yapılan itirazın iptalini, takibin devamını ve icra inkar tazminatının tahsilini talep etmiştir.
 
 Davalı yüklenici; davanın reddini savunmuştur.Mahkemece davanın kısmen kabulüne dair verilen kararın Dairemizce eksik inceleme gerekçesiyle bozulması üzerine bozma ilamına uyularak yeniden yapılan yargılama sonucu davanın reddine karar verilmiştir.Karar davacı vekilince temyiz edilmiştir.
@@ -114,6 +128,8 @@ Uyuşmazlığın çözümü mesleki ve teknik bilgiyi gerektirmesi halinde hakim
 Eksik inceleme ve yanlış değerlendirme sonucu verilen karar doğru olmamış, bozulması uygun görülmüştür.SONUÇ : Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638765000)
 
 Davalı vekili, sermaye artırımının kanunlara uygun olarak yapıldığını, şirketin ilk kuruluşunda müdür olarak ...'un tek başına yetkili olduğunu, ...'un rahatsızlığı nedeni ile belli zamanlarda şirkette bulunamayacağını düşünerek davacıyı kendisi ile beraber yetkilendirilmesini sağladığını, davacının işçi iken kendisine bedelsiz hisse verildiğini, davacının yurt dışından yapılan tahsilatları şirkete ödemediğini, bu nedenle müdürlük yetkilerinin elinden alındığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -133,6 +149,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kab
 
 ## Yargıtay 3. HD 2021/646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648964100)
+
 Davacı; maliki olduğu tırın, 01/02/2015 tarihinde çalışanı olan sürücünün sevk ve idaresindeyken davalı idareye ait yön levhalarından birisinin üzerine düşmesi nedeniyle hasar gördüğünü, araç sürücüsünün kusursuz olduğunu, mahkeme kanalıyla yaptırdığı tespit sonucunda alınan bilirkişi raporuyla tamir bedeli, araç değer kaybı, mevcut nakliye işinin tamamlanamaması nedeniyle uğradığı kazanç kaybı ve aracın tamir için nakliye edilmesi nedeniyle ödenilen bedel olmak üzere zararının toplam 92.211,86 TL olarak tespit edildiğini, ayrıca taşımacılık sektöründe faaliyet göstermesi nedeniyle aracı tamir süresi olan 57 gün boyunca çalıştıramadığından kazanç kaybına uğradığı gibi çalıştıramadığı sürücü nedeniyle de gider yapmak zorunda kaldığını, davalı idarenin tespit sonrasında alınan bilirkişi raporuna itiraz etmediğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, tamir bedeli, araç değer kaybı, nakliye işinin tamamlanamaması nedeniyle oluşan kazanç kaybı, aracın nakliyesi için ödenilen bedel, tespit giderleri ve aracın tamir süresince çalıştırılmaması nedeniyle uğranılan kazanç kaybı için şimdilik 250’er TL olmak üzere toplam 1.500 TL’nin olay tarihinden işleyecek yasal faizi
 ile birlikte davalıdan tahsilini talep etmiş; 17/07/2017 tarihli ıslah dilekçesi ile tazminat talebini 111.581,54 TL’ye artırmıştır.
 
@@ -150,6 +168,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373 üncü madde
 
 ## Yargıtay 23. HD 2021/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631103700)
+
 Davacı vekili, davalı kooperatifçe yazıhane kirasını ödemesi şartıyla 26.05.2010 tarihinde ortaklığa kabul edildiğini, müvekkilinin altı aylık kira bedeli olan 1.840,00 TL ödediğini 02.07.2010 tarihinden 04.07.2011 tarihine kadar kooperatifi üyesi olarak taşımacılık yaptığını, ancak 19.06.2011 tarihli kooperatif genel kuruluna çağrılmaması üzerine kendisinin üyelikten çıkartıldığını anladığını, 04.07.2011 tarihinden itibaren çalışamadığını, bu nedenle 24.000,00 TL zararının bulunduğunu, ileri sürerek müvekkilinin kooperatif üyeliğinin 1 Temmuz 2010 tarihinden itibaren devamına ve 25.840,00 TL tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalılar, davada husumetin bulunmadığını, talebin zamanaşımına uğradığını, davacının usulüne uygun olarak ortaklığa alınmadığını, davacının üye olmadığını bildiği halde çalışmaya devam ettiğini, davacı tarafından istenen zarar miktarının çok yüksek olduğunu, savunarak davanın reddini istemişlerdir.
@@ -166,6 +186,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 15. HD 2021/116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634933900)
+
 Dava, davacının eser sözleşmesinden kaynaklanan iş bedelinin tahsili için giriştiği icra takibine vaki itirazın iptâli, takibin devamı talebine ilişkin olup, bozma ilamına uyularak yapılan yargılama neticesinde mahkemece davanın kısmen kabulüne karar verilmiş, karar taraf vekillerince temyiz edilmiştir.
 
 …
@@ -181,6 +203,8 @@ Bu durumda mahkemece alınan ek rapor ile ikinci kök ve ek rapor bozma ilamına
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenler kararın temyiz eden taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/5601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618695000)
 
 Davacı, 30.04.2011 tarihinde ... marka otomobili sıfır ve orijinal olarak yetkili satıcısı davalı ...’den 31.400,00 TL bedelle satın aldığını, 14.01.2013 tarihinde oto test merkezine ve Ankara ... 2. el araç test merkezine götürerek rapor aldığında aracın kendisine gizli ayıplı olarak satılmış olduğunu öğrendiğini ileri sürerek davaya konu aracın davalılara iadesi ile ödemiş olduğu 31.400,00TL’nin 30.04.2011 tarihinden itibaren avans faiziyle birlikte davalılardan müşterek ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -199,6 +223,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle temyiz edilen hükmün temyiz 
 
 ## Yargıtay 11. HD 2020/4103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629707100)
+
 Davalılar vekili, kredi sözleşmesini kabul etmediklerini; zira böyle bir sözleşmenin davalılar tarafından imzalanmadığını; kesinlikle davacı tarafça var olduğu iddia edilen kredi sözleşmesi üzerindeki imzaların davalılara ait olmadığını belirterek davanın reddini talep etmiştir.
 
 Mahkemece, davanın kısmen kabulüne karar verilmiş, hükmün taraf vekillerince temyiz edilmesi üzerine Yargıtay 19. Hukuk Dairesinin 2016/11402 E.
@@ -210,6 +236,8 @@ Asıl davada ise mahkemece bozma ilamına uyulmuş ise de bozma gereği tam olar
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/4094 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618639400)
 
 Davacı vekili, davalıya ait 2014/07663 sayılı “kapı ve pencere kollarında kol hareketine göre ses çıkaran mekanizma” olarak tanımlanan 1. istemi bağımsız, 2-3 istemler arası 1. isteme bağlı olarak düzenlenmiş 3 istemden oluşan faydalı modelde bağımsız istem ile ortaya atılan unsurların koruma talep edilen esas unsurların tamamını barındırması gerektiğini, dosyaya sunulan 2011 ve 2012 yıllarında basılmış FSB kataloğu ile dava konusu faydalı modelden önce yapılan patent ve faydalı model başvurularının incelenmesinden, dava konusu 2014/07763 sayılı faydalı modelin bağımsız istemi olan 1. istemin yenilik kriterini ortadan kaldırdığını, diğer istemler; 1. isteme bağlı olarak oluşturulduğundan ana istemin hükümsüz olması durumunda ona bağlı olan diğer istemlerin de hükümsüz kalacağını ileri sürerek davalı adına tescilli faydalı modelin hükümsüzlüğünü talep ve dava etmiştir.
 
@@ -229,6 +257,8 @@ Sonuç olarak, bilirkişiler kurulunun 25.01.2017 tarihli raporu, dosya içeriğ
 
 ## Yargıtay 3. HD 2020/3701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620752900)
+
 Davalı, cevap dilekçesinde özetle; protokolün ilaçların gerçek hastaya ulaşmasını sağlamayı amaçladığını, davacı kurumun dayattığı bu protokolün 6098 sayılı Türk Borçlar Kanunu uyarınca genel işlem koşulu niteliğinde olduğunu, eczacının gelen reçeteyi veya sağlık raporunu kurum sistemine girdikten sonra sistemde beliren talimata uymak zorunda olduğunu, hal böyleyken bir kusur veya eksiği olmadığını, kurumun işleminin doktor ve hastaların her dediğini doğru kabul ederek ilacı veren eczacıyı ağır bir şekilde suçlamak olduğunu belirterek davanın reddini istemiştir.
 
 …
@@ -242,6 +272,8 @@ O halde mahkemece, aralarında Sayıştay Denetçisinin de bulunduğu uzman bili
 SONUÇ: Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabulü ile temyiz edilen kararın her iki taraf yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/3614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619739800)
 
 Bozma ilamına uyularak yapılan yargılama neticesinde bozma öncesinde hukukçu bilirkişiden alınan rapor doğrultusunda, davacıya ait eczanede tespit edilen ilaçların fiilen reçete sahiplerince alındığı, kurumun bu nedenle herhangi bir zararının olmadığı, bu husustan dolayı davacının kuruma herhangi bir borcunun bulunmadığı, yapılan fesih işleminin cezai şart uygulamasının ve uyarı cezasının haksız olduğu sonuç ve kanaatine varıldığı gerekçesiyle davanın kabulüne, davalı kurum tarafından davacıya tebliğ edilen 05/11/2013 tarihli 17,93 TL kurum zararı, 18.604,65 TL cezai şartın tahsiline ilişkin ceza ile uyarı cezasının iptaline, sözleşmenin 2 yıl süre ile feshine karar verilmiş ise de, davalının bilirkişi raporuna itirazları karşılanmaksızın, hükme esas almaya yeterli olmayan ve sadece hukukçu bilirkişi tarafından düzenlenen rapora göre karar verilmiş olması doğru görülmemiştir.
 Mahkemece, eczacı, SGK uzmanı ve hukukçudan oluşan 3 kişilik bir bilirkişi heyetinden tarafların iddia ve savunmalarının ve davalının bilirkişi raporuna itirazlarının değerlendirildiği gerekçeli, denetime elverişli bir rapor alınarak hasıl olacak sonuca göre bir karar verilmesi gerekirken, açıklanan hususları içermeyen bilirkişi raporu hükme esas alınmak suretiyle yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.

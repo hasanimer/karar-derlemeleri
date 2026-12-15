@@ -37,6 +37,8 @@ Bozma kararına uyan Mahkeme, bilirkişi incelemesi yaptırmıştır. İki akade
 
 ## Danıştay 3. D. 2022/3479 E., 2023/1326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913014200)
+
 Dava konusu istem: Davacı adına, kooperatif hissesi devrinden elde ettiği değer değer artış kazancını beyan etmediği yolunda tespitler içeren vergi tekniği raporunu done alan takdir komisyonu kararına istinaden 2010 yılı için re'sen salınan bir kat vergi ziyaı cezalı gelir vergisinin kaldırılması istemine ilişkindir.
 
 …
@@ -69,6 +71,8 @@ Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2018/1312 E., 2022/8406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891353600)
+
 Yönetmeliğin 15. maddesinin 8. fıkrası yönünden; dava konusu Yönetmelikle, toplu taşımaya ilişkin olarak idarece araçların çalışma şekil ve şartları ile teknik özellikleri yönüyle değişiklikler getirdiği, araçlarda aranan yaş şartı ve asgari donanımların belirli bir maliyeti gerektirdiği, bu maliyetin tek bir kişi tarafından karşılanamaması durumunda ortak almak suretiyle maliyet giderinin paylaşılabileceği, ortaklığın kabul edilmemesine yönelik düzenlemeye ilişkin yasal veya kamusal yarar yönüyle idarece bir açıklama getirilmediği, düzenlemenin mal edinme ve çalışma hürriyetine aykırılık teşkil ettiği sonucuna varıldığından, Yönetmeliğin 15. maddesinin 8. fıkrasında bahsi geçen "Miras yoluyla devir haricinde ortaklık kabul edilmez" hükmünde hukuka uyarlık bulunmadığı;
 Yönetmeliğin 18. maddesinin 1. fıkrası yönünden; kooperatiflere ortak olma, üyelikten çıkma, kooperatif ortaklığının devri şartlarının 1163 sayılı Kooperatifler Kanununda düzenlendiği, dava konusu düzenlemede ise, aracı alanın, bu alımla birlikte ticari taşıma hakkı ve varsa kooperatifteki üyelik hakkının da yeni sahibi olacağı yönünde karar alınmak suretiyle, kooperatif ortaklığı (üyeliği) yönüyle, Kanun'da yer almayan bir düzenlemeye yer verildiği, bir kooperatif üyesi olan bir kişinin ticari taşıma hakkını satması durumunda, devralan kişinin salt aracı devir almasıyla bu kooperatife üye olamayacağı, 1163 sayılı Kanunun ilgili hükümleri uyarınca devralan kişinin ortaklık niteliklerini taşıması gerektiği gibi kooperatif yönetim kurulunca ortaklığa kabul kararı verilmesi gerektiği, dolayısıyla, düzenlemenin "ve varsa kooperatifteki üyelik hakkının da yeni sahibi olur." kısmında hukuka uyarlık bulunmadığı, fıkranın diğer kısımlarında ise hukuka aykırılık bulunmadığı; Yönetmeliğin 18. maddesinin 4. fıkrası yönünden; anılan düzenlemeyle, icra yolu ile satışlarda;
 
@@ -77,6 +81,8 @@ Yönetmeliğin 18. maddesinin 1. fıkrası yönünden; kooperatiflere ortak olma
 …Bölge İdare Mahkemesi … İdari Dava Dairesinin …gün ve E:…, K:…sayılı kararının davaya konu Tekirdağ Büyükşehir Belediyesi Toplu Ulaşım Sistemi Yönetmeliğinin 6. maddesinin 4. fıkrasının (a) bendi yönünden oyçokluğuyla, 7. maddesinin 2. fıkrasının (a), (b), (c) ve (ç) bentleri, 8. maddesinin 6. fıkrası yönünden oybirliğiyle temyize konu kararın BOZULMASINA …
 
 ## Danıştay 3. D. 2019/7010 E., 2022/1369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757410300)
 
 Dava konusu istem: Davacının murisinin sahibi olduğu kooperatif hissesini devretmek suretiyle elde ettiği değer artış kazancını kayıt ve beyan dışı bıraktığı yönünde tespitler içeren vergi inceleme raporuna dayanılarak adına mirasçı sıfatıyla 2012 yılı için re'sen salınan gelir vergisinin kaldırılması istemine ilişkindir.
 
@@ -89,6 +95,8 @@ Dava konusu istem: Davacının murisinin sahibi olduğu kooperatif hissesini dev
 Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/18136 E., 2022/551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752728200)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; dava konusu alanda yapılan 1/1000 ölçekli imar planının dayanağı olan Ankara Büyükşehir Belediye Meclisi'nin 1/5000 ölçekli nazım imar planı değişikliğine ilişkin ...tarih ve ...sayılı karar yönünden Beytepe Mahallesi ...Arsa ve Konut Yapı Kooperatifine ait alanlarda yapılan 1/1000 ölçekli imar planının dayanağı olan 1/5000 ölçekli imar planı değişikliğine dair Belediye Meclisi'nin ... tarih ve ... sayılı kararının iptali istemiyle bakılan davanın açıldığı anlaşılmakta ise de;
 Şehir Plancılar Odası Ankara Şubesi tarafından aynı kararın iptali istemiyle ...İdare Mahkemesi'nin E:...sayılı dosyasında açılan davanın Mahkemenin ...tarih ve K:...sayılı kararı ile reddine karar verildiği, Şehir Plancılar Odası Ankara Şubesi tarafından dava konusu ...tarih ve ...sayılı kararı ile değişikliği yapılan 1/5000 ölçekli nazım imar planının tamamına yönelik olarak ''dava konusu plan değişikliklerinin 2023 Başkent Ankara Nazım İmar Planı ilke hedeflerini bozacak nitelikte olmadığı, şehircilik ilkeleriyle planlama esaslarına uygun olduğu, planların kademeli birlikteliği ilkesine ve imar mevzuatına aykırı olmadığı, öngörülen plan notlarıyla birlikte değerlendirildiğinde farklı topografik özelliklere sahip olan alanda yapılaşmayı kolaylaştıran bir özellik arz ettiği, bilirkişilerce saptanmış olup, plan değişikliğine esas olan alanda daha önce yapılan plan değişikliklerine karşı açılan davalarda mahkemelerce iptal kararları verildiği, dava konusu plan değişikliğinin anılan iptal kararlarının gereklerini yerine getirmediği, plan değişikliğinde şehircilik ilkelerine riayet edilmeyip kamu yararı gözetilmediği,'' iddialarıyla istinaf yoluna başvurulması üzerine anılan belediye
@@ -105,6 +113,8 @@ Davacı tarafından, dava konusu ...Arsa ve Konut Yapı Kooperatifine ait parsel
 
 ## Danıştay 3. D. 2018/5176 E., 2022/385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750507500)
+
 İlk Derece Mahkemesi kararının özeti: Davacının; hissesini devrettiği kişinin ifadesinin alınmadığı, ortağı olduğu kooperatif nezdinde araştırma yapılarak gerçek satış bedelinin belirlenmesi gerekirken başka bir kooperatife ait güzergah üzerinden emsal bedel belirlendiği, alım yaptığı tutarın araştırılmayarak kooperatife ortak olduğu sırada ödediği bedelin maliyet olarak dikkate alındığı, kooperatife ödenen üyelik aidatlarının maliyetin belirlenmesinde ihmal edildiği, tüm bu hususların araştırılmamasının gerçek gelirin vergilendirilmesi ilkesiyle bağdaşmayacağı gerekçesiyle cezalı vergi kaldırılmıştır.
 
 …
@@ -112,6 +122,8 @@ Davacı tarafından, dava konusu ...Arsa ve Konut Yapı Kooperatifine ait parsel
 Temyize konu Vergi Dava Dairesi kararının ONANMASINA …
 
 ## Danıştay 13. D. 2016/3107 E., 2017/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343708600)
 
 33\. maddesinde, "Yönetim Kurulu, Kurumun maksat ve gayesinin tahakkuk ettirilmesi ve mevcutlarının işletilmesi ve nemalandırılması maksadiyle: a) Menkul ve gayrimenkul mallar iktisap ve her türlü esham ve tahvilat mubayaa etmeye, b) Lüzumlu ve faideli gördüğü takdirde her nevi şirketleri kurmaya ve gerek bunlara ve gerekse kurulmuş bulunanlara iştirake ve bunların hisse senetlerini veya ortak paylarını satın almaya, c) Lüzumunda uhdesinde bulunan her türlü menkul ve gayrimenkul mallarla, satın aldığı hisse senetlerini, tahvil veya ortaklık paylarını satmaya veya başkalarına devretmeye veya bunları rehin veya ipotek etmeye, d) Her nevi karşılıklı veya karşılıksız istikrazlarda bulunmaya, e) Lüzumunda Kurum alacaklarını teminen kendi lehine rehin ve ipotek tesis etmeye, f) Kurumun daimi üyelerine mesken inşaatı için gayrimenkul ipoteği karşılığında 20 seneye kadar vadeli ve faizli krediler açmaya, g) Kurumun daimi üyelerine veya bunların kuracakları kooperatiflere ait arsalar üzerinde meskenler inşa etmeye ve bunları peşin veya ipotek karşılığında 20 seneye kadar vade ve faizli taksitle, kendilerine satmaya, h) (Değişik :
 26/6/1996 - 4148/9 md.) Daimi üyeleri mesken sahibi yapmak maksadıyla, Konut Ön Biriktirim Fonu kurmaya, arsalar almaya ve bu arsalar üzerinde meskenler inşa etmeye veya bu maksatla mubayaa edeceği gayrimenkulleri, peşin veya ipotek karşılığında 20 seneye kadar vade ve faizli taksitle kendilerine satmaya, i) Ordu pazarları, ordu evleri, ordu gazinoları, ordu talebe yurtları ve bu gibi, Kurumun daimi üyelerinin her türlü sosyal ihtiyaçlarını karşılamak için gerekli teşebbüslerde bulunmaya, k) Lüzum hasıl olursa, özel okullar açmaya ve daimi üyelerin tahsil çağındaki çocuklarının da tahsillerinin temini için yurt içi, yurt dışı tahsil ve staj bursları vermeye, l) Mevcutlarından bir kısmını, iktisaben inkişafa mazhar olan en uygun yerlerde ve en fazla varidat temin edecek şekilde satın alınacak veya yaptırılacak gayrimenkullere tahsis etmeye, m) Daimi üyelere borç vermek maksadiyle ikraz fonu tahsis etmeye yetkilidir.";
@@ -138,6 +150,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2020/258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602237100)
+
 4\.
 
 …
@@ -150,6 +164,8 @@ Senedin bedelsiz olduğu ve bunun yetkili hamil ... tarafından bilinmesine rağ
 Sulh Ceza Mahkemesinin 2005/852 E. sayılı dosyası üzerinden yapılan yargılama boyunca sanık ..., ... ile aralarındaki kooperatif hisse devrine ilişkin anlaşma çerçevesinde senedi aldığını savunmuş, mahkemece sanık ...’in mahkûmiyetine, diğer sanık ...’ın ise senedin bedelsiz olduğunu bilebilecek durumda olmadığının ispatlandığı gerekçesiyle beraatine karar verilmiştir. Söz konusu karar eldeki davanın davacıları olan katılanlar tarafından temyiz edilmiş ise de temyiz incelemesi sırasında dava zamanaşımına uğramıştır. Özel Daire bozma kararında ceza davasının beraatle sonuçlandığı yönündeki açıklama bu yönden eksik ise de bu durum neticeye etki etmeyecektir. Davacıların iddialarına karşılık davalı ... ise ... ile aralarındaki kooperatif üyelik hakkı devrine ilişkin noter senedini, kooperatif ile aralarındaki yazışmaları delil olarak sunmuş ve aşamalarda değişmeyen savunmasını desteklemiştir.
 
 ## Yargıtay HGK 2018/1149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427688000)
 
 Davalı ... vekili, davacının kendi payı üzerinde inşaat yapılmamasının müvekkilinin kusurundan kaynaklanmadığını, müvekkilinin gerekli girişimleri yapmasına rağmen ilgili kurumlarca inşaata izin verilmediğini, davacının sözleşmenin ifası için İstanbul 7. Asliye Hukuk Mahkeme'sinde açtığı davanın derdest olduğunu savunarak, davanın reddini istemiştir.
 
@@ -170,6 +186,8 @@ Hemen belirtmek gerekir ki 1163 sayılı Kooperatifler Kanunu’nun 19’uncu ma
 Ancak Kooperatifler Kanunu’nda ve Kooperatif Anasözleşmesinde bir pay için birden fazla kişinin ortak olması hâlinde bu kişilerle kooperatif arasındaki ilişkinin nasıl yürütüleceği konusunda açık hüküm bulunmamaktadır. Bu durumda, 1163 sayılı Kanunun 98’inci maddesi atfıyla 6102 sayılı Türk Ticaret Kanununun (TTK) anonim şirketlere ilişkin 432’nci maddesinin birinci fıkrasının uygulanması gerekmektedir. TTK’nun 432’inci maddesinin birinci fıkrası “Bir pay, birden çok kişinin ortak mülkiyetindeyse, bunlar içlerinden birini veya üçüncü bir kişiyi, genel kurulda paydan doğan haklarını kullanması için temsilci olarak atayabilirler.” şeklinde düzenleme içermektedir. Buna göre ortaklık payı kooperatife karşı bölünemeyeceğinden, bir paya birden fazla kişi ortak olmuş ise bunlar kooperatife karşı haklarını ortak bir temsilci aracılığıyla kullanabileceklerdir. Ortak bir temsilci tayin etmedikleri takdirde kooperatifçe bunlardan birine yapılacak bildirim hepsi için geçerli olacaktır.
 
 ## Yargıtay HGK 2016/1005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289501700)
 
 Mahkemece; tapu iptali ve tescil isteminin reddine karar verilmiştir.
 
@@ -195,6 +213,8 @@ SONUÇ: Davacı banka vekilinin temyiz itirazlarının kabulü ile direnme karar
 
 ## Yargıtay HGK 2014/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84021900)
+
 Dava, gecikme tazminatı istemine ilişkindir.
 
 …
@@ -206,6 +226,8 @@ Görüşmeler sırasında; davalı/karşı davacıların arsa maliki olarak dava
 S O N U Ç : Davalı/karşı davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6100 Sayılı Hukuk Muhakemeleri Kanununun geçici 3.maddesinin atfı dikkate alınarak HUMK.nun 429.maddesi gereğince usulden BOZULMASINA …
 
 ## Yargıtay HGK 2014/118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84045400)
 
 Davalı vekili, müvekkili kooperatifin 24.06.2006 tarihinde yapılan olağan genel kurulunda, 2005 yılına kadar yönetim kurul başkanlığı yapan davacının iş ve işlemlerinin denetlenmesi sonucu kooperatifi zarara uğrattığının tespit edildiğini, bu genel kurulda davacının zimmeti kabul ettiğini, 23.09.2006 günü gerçekleştirilen olağanüstü genel kurulda davacının oyçokluğu ile ihracına karar verildiğini, 24.06.2006 tarihinde yapılan olağan genel kurul toplantısında usulsüzlük olayları nedeniyle genel kurulun onayı olmadıkça davacı R.. Ç..'in payını başkasına devretmemesi yönünde karar alındığını savunarak her iki davanın reddini talep etmiştir.
 
@@ -222,6 +244,8 @@ Hal böyle olunca, mahkemece işin esasına girilerek R.. Ç..’ten kooperatift
 SONUÇ: Birleşen dava davacısı M.. Ç.. vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/1055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77592700)
 
 Davalı vekili, davacının talebinin zamanaşımına uğradığını, 30.12.1988 tarihli yönetim kurulu kararıyla davacıya zaten bir hisse daha tahsis edildiğini, davacının yatırdığı paranın iki hisse için yeterli olmadığını savunarak, davanın reddini talep etmiştir.
 
@@ -256,6 +280,8 @@ Davacı dava dışı ...’dan hissesini ve tüm üyelik haklarını ... 1. Note
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/4498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200568100)
 
 Davacı vekili dava dilekçesinde; davalı kooperatife ait E blok, 5 no.lu dairenin 07.06.2006 tarihli protokol ile inşaat malzemesi karşılığında diğer davalı ...’ye satıldığını, ...’nin 09.10.2006 tarihli sözleşme ile bu daireyi kooperatif yetkililerinin bilgisi dahilinde 80.000,00 TL karşılığında müvekkiline sattığını ve kooperatif üyeliğini müvekkiline devrettiğini, davacının kooperatife başvurduğunu ve üyeliğe kabul edildiğini, ancak dava konusu dairenin tapusunun davalılardan ...’a verildiğini ileri sürerek müvekkilinin kooperatif üyesi olduğunun tespitine, E blok, 5 no.lu dairenin tapusunun iptali ile müvekkili adına tesciline, tapu tescili mümkün olmadığı takdirde bedelinin tahsili talep etmiş, ıslah dilekçesiyle 135.000,00 TL’nin yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 

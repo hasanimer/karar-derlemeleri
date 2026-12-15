@@ -110,6 +110,8 @@ Aldatmanın öğrenildiği tarihten itibaren bir yıllık hak düşürücü sür
 
 ## İstanbul BAM 13. HD 2026/282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196518700)
+
 ŞTİ.arasında imzalanan 01/10/2012 tarihli Borca Katılma Sözleşmesindeki (her iki Borca Katılma Sözleşmesi birlikte kısaca “Borca Katılma Sözleşmeleri” olarak anılacaktır) tüm borç ve yükümlülüklerine, özellikle, Borca Katılma Sözleşmeleri eki Ek-1 deki ödeme planlarına eksiksiz ve kusursuz olarak uyması kayıt ve şartıyla ..., Borca Katılma Sözleşmeleri eki Ek-) ödeme planlarında belirlenen taksitlerden en sonuncusunun ödeme tarihinden itibaren 5 (beş) yıl süresince, Bayilik Sözleşmesi'ni tek taraflı olarak, haklı bir sebep olmaksızın feshetmeyeceğini ve Ana Sözleşme eki EK-1 deki bayilik bölgesini ...'nin gelir kaybına neden olacak biçimde değiştirmeyeceğini kabul ve beyan eder." hükmü ve 01/10/2015 tarihli "Bayilik Sözleşmesi"nin 9.14. Maddesindeki "İşbu sözleşmenin yürürlüğe girdiği tarihte, laraflar arasında varsa daha önce akdedilmiş olan Bayilik sözleşmesi geçersiz hale gelecektir.
 Ancak işbu sözleşmenin imzalanmış olması, tarafların, geçersiz kılınan sözleşmeden kaynaklanan hak ve alacaklarını orladan kaldırmayacağı gibi, ...'nin varsa ŞİRKET'e olan borçlarının, yenilenmesi veya ertelenmesi anlamına da gelmez." hükmü uyarınca davalının taraflar arasındaki sözleşmeyi son ödeme tarihi dikkate alındığında 20/10/2022 tarihinden önce feshetmemeyi taahhüt ettiğini, buna rağmen geçerli bir sebep olmaksızın sözleşmeyi süresinden önce feshederek davacının zarara uğradığını ileri sürmüştür. Ancak taraflar arasındaki 01/10/2015 tarihli "Bayilik Sözleşmesi"nin 8.2 maddesindeki "ŞİRKET, 7 (yedi) gün öncesinden yazılı olarak ihbar etmek kaydıyla dilediği zaman sözleşmeyi tek taraflı ve tazminatsız olarak fesih yetkisini de haizdir.
 
@@ -146,6 +148,8 @@ Borca Katılma" TBK'nun 201. maddesinde düzenlenmiş olup buna göre borca kat�
 Borca katılma ile birlikte borçlu duruma gelen davacı ile davalı şirket ve dava dışı ... arasında müteselsil borçluluk doğar. Zira TBK'nun 162/1 maddesinde, birden çok borçludan her birinin, alacaklıya karşı borcun tamamından sorumlu olmayı kabul ettiğini bildirmesi halinde müteselsil borçluluğun doğacağı düzenlenmiştir. TBK'nun 167. maddesi ise "(1) Aksi kararlaştırılmadıkça veya borçlular arasındaki hukuki ilişkinin niteliğinden anlaşılmadıkça, borçlulardan her biri, alacaklıya yapılan ifadan, birbirlerine karşı eşit paylarla sorumludurlar. (2) Kendisine düşen paydan fazla ifada bulunan borçlunun, ödediği fazla miktarı diğer borçlulardan isteme hakkı vardır. Bu durumda borçlu, her bir borçluya ancak payı oranında rücu edebilir." şeklinde düzenlenmiş olup buna göre davacının alacaklı olup olmadığının değerlendirilmesi gerekir.
 
 ## İstanbul BAM 45. HD 2025/1049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178807000)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili aleyhine İstanbul 2. İcra Dairesinin ...
 

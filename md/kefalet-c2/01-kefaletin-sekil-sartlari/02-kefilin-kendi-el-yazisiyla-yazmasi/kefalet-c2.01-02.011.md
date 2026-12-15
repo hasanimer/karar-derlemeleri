@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654240000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; toplanan deliller ve alınan bilirkişi raporu doğrultusunda, kredi kartı alacağı için 12.486,68-TL asıl alacak, 723,73-TL işlemiş faiz ve 36,19-TLbsmv üzerinden iptaline ve asıl alacağa takipte belirlenen oranda faiz uygulanmasına, işlemiş faiz yönünden borçlu ...'in tamamından, diğer borçluların 692,26-TL'sinden, 36,19-TL bsmvnin borçlu ...'in tamamından diğer borçluların 34,61-TL'sinden olmak üzere müteselsil sorumlu olduğuna, taksitli ticari kredi için 7.807,67-TL asıl alacak, 555,18-TL işlemiş faiz 27,76-TL bsmv üzerinden takibin devamına, takip tarihinden itibaren asıl alacağa takip tarihinden itibaren takipte belirlenen oranda faiz uygulanmasına,asıl alacak için borçluların müteselsil sorumlu olduğu, 555,18-TL işlemiş faizin tamamından borçlu ...'in tamamından, diğer borçluların 531,04-TL'sinden, 27,76-TL bsmv'nin davalı ...'in tamamından, diğer borçluların 26,55-TL sinden sorumlu olduğuna, toplam 20.294,35-TL nin % 20'si oranında icra inkar tazminatının davalılardan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -75,6 +77,8 @@ Davacı ... davalı vekilinin istinaf başvurularının ayrı ayrı ESASTAN REDD
 
 ## İstanbul BAM 14. HD 2021/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632962000)
+
 Bununla birlikte 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı TTK'nın 8/1.maddesinde, ticari işlerde faiz oranının serbestçe belirleneceği hükme bağlanmış, aynı maddenin 3. fıkrasında ise tüketicinin korunmasına ilişkin hükümler saklı tutulmuş, başkaca bir istisna getirilmemiştir. TTK'nın 9. maddesinde ticari işlerde kanuni anapara ile temerrüt faizi hakkında ilgili mevzuat hükümlerinin uygulanacağı hükme bağlanmış olup bu hali ile TBK'nın 88 ve 120. maddeleri hükümlerinin ticari işlerde uygulanmayacağının kabulü gerektiğinden, sözleşmede belirtilen oranda akdi ve temerrüt faizi talep edilebilecek olmakla; her bir borçlu yönünden ayrı ayrı temerrüt tarihine kadar akdi faiz, bu tarihten sonra genel kredi sözleşmesine göre kararlaştırılan temerrüt faizi uygulanmak üzere faiz borcunun kefiller yönünden farklılaştırılarak hesaplanmış olması esastır. Dosyanın incelenmesinde kat ihtarının tebliğ tarihi hem asıl borçlu hem de kefil açısından 06.10.2015 tarihi olmakla, kat ihtarında, tebliğden itibaren 24 saat verildiğinden 08.10.2015 tarihi her iki borçlu açısından da temerrüt tarihi olarak kabul edilmelidir.
 
 Dolayısıyla bu tarih itibariyle sözleşmede yer alan temerrüt faizi oranı işletilmek suretiyle faiz hesabı yapılması gerekmekte olup ilk derece mahkemesince kök raporda her iki borçlu açısından takip tarihi esas alınarak takip tarihine kadar akdi faiz, takip tarihinden sonra sözleşmede belirlenen temerrüt faizi işletilmek suretiyle hesaplama yapılmış olsa da 28.05.2015 tarihli ek raporda, kat tarihinden temerrüt tarihi olan 08.10.2015 tarihine kadar % 24,24 akdi faiz oranı işletilmek suretiyle hesaplama yapılmış, temerrüt tarihinden sonra davalı asıl borçlu tarafından yapılan ödemeyi davacının asıl borçtan mahsup etmiş olduğu gözetilerek temerrüt tarihinden takip tarihine kadar olan süreç için kredi sözleşmesinin 11. maddesi gereği akdi faiz oranının % 50 fazlası üzerinden % 36, 36 oranında temerrüt faizi talep edilebileceği nazara alınarak hesaplama yapılmak suretiyle sonuca ulaşılmasında herhangi bir hukuka aykırılık görülmediğinden, davalılar vekilinin bu yöndeki istinaf başvurusunun reddi gerekmektedir.Kefalet sözleşmesinin şekli şartları zaman itibarı ile uygulanması gereken TBK'nın 583. maddesinde düzenlenmiştir.
@@ -85,6 +89,8 @@ Buna göre sözleşmenin yazılı olarak yapılması, kefilin sorumlu olacağı 
 HÜKÜM Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1.maddesi uyarınca davalılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2020/1363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618542300)
 
 Dava, genel kredi sözleşmesine dayalı takibe yönelik itirazın iptali istemine ilişkindir.
 
@@ -112,6 +118,8 @@ Genel Kurulunun 04/04/2018 tarih, 2017/19-812 Esas 2018/756 Karar sayılı içti
 
 ## İstanbul BAM 13. HD 2020/1299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614191300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 19/09/2018 tarih 2016/302 Esas - 2018/887 Karar sayılı kararında;"Davalı taraf kredi sözleşmesinde ki miktar, ad, soyad ve adresin sonradan doldurulduğunu, kefalet sözleşmesinin 6098 Sayılı Kanunun 583. md aykırı olarak doldurulduğunu, evli olan kişinin eşinin rızası olmadan kefaletin geçerli olmayacağını, borcun muaccel olmadığını, borcun zaman aşımına uğradığını iddia etmiş ise de; bankacı bilirkişi vasıtası ile banka kayıtlarında, kredi sözleşmesinde ve ekinde ki belgelerde yapılan inceleme neticesinde düzenlenen rapor ve mahkememizce yapılan değerlendirmeler ile taraflar arasındaki Genel Kredi Sözleşmesinde vade tarihi bulunmadığından zamanaşımı süresinin hesap kat tarihinden itibaren başlamakta olduğu, zamanaşımı süresi takibe konu alacağa ilişkin zaman aşımı süresinin10 yıl olduğu göz önünde bulundurularak davalı tarafın zamanaşımı definin reddine ara karar ile karar verilmiştir.
 
 …
@@ -126,6 +134,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının ve davalının istinaf
 
 ## İstanbul BAM 17. HD 2020/793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577383400)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, savunma, bilirkişi raporu doğrultusunda, davanın kısmen kabulüne 7.230.496,30 TL 'nin masaya kayıt ve kabulüne karar verilmiştir.
 
 …
@@ -139,6 +149,8 @@ Davacı banka tarafından imzalanan sözleşmenin l. ve son 23. 24. sayfaların�
 
 ## İstanbul BAM 13. HD 2020/341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577297500)
+
 Sözleşmenin TBK' nın 583. maddesindeki şartlara sahip olmadığı için müvekkil ... için hüküm ifade etmeyeceğini,Sözleşmenin 24. sayfasında müteselsil kefalet başlığı altında "kefilin beyanı" kısmındaki el yazısının müvekkiline ait olmadığını, TBK' nın 583. maddesinde kefalet sözleşmesinin, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçerli olmayacağını, kefilin sorumlu olduğu azami miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şartı arandığını, Kanunun öngördüğü şekil şartlarına sahip olmayan sözleşme işbu sebeple ... için hüküm doğurmayacağını, celbi talep edilen evraklar ile sözleşmedeki el yazısının incelemesi yapıldığında müvekkili ...' e ait olmadığının net bir şekilde görüleceğini,kefalete ilişkin şekil şartlarına haiz olmayan sözleşme hükümleri ... hakkında hüküm doğurmayacağından, ... aleyhine başlatılacak her türlü icra takibi ve dava için HMK' nın 6. maddesinde düzenlenen hükümler geçerli olduğunu, yerleşim yeri Keşan olan müvekkili hakkında başlatılacak her türlü
 icra takibi ve açılacak dava için Keşan Mahkemeleri ve icra dairelerinin yetkili olduğunu, işbu sebeple icra takibinin başlatıldığı icra dairesinin ve mahkemenin yetkisine itiraz ettiğini, müvekkili şirketin ticaret sicilindeki adresinin keşan olduğunu müvekkili davacı bankanın keşan şubesi'nin müşterisi olduğunu, iddia olunan borcun doğumu ve ifa yerinin keşan olduğunu, sözleşme çerçevesinde dahi iddia olunan borcun ifa yerinin keşan olduğunu, şirketin hakkında başlatılacak icra takiplerinde ve açılacak davalarda keşan icra daireleri ve mahkemelerinin yetkili olduğunu, iddia olunun borç muaccel hale dahi gelmeden takibin başlatıldığını, icra takibinin bu yönüyle de hukuka ayrıkılık teşkil ettiğini,temerrüt şartlarının gerçekleşmediğini zira TBK' nın 117. maddesinin açık olduğunu kanuni şartları gerçekleşmeden keyfiyete bağlı olarak işletilen temerrüt faizinin hukuka aykırı olduğunu,Kötüniyetli bankaya, tahsil edilmesi için senetler verildiğini, vadeleri geldiğinde senet borçluları tarafından ödemelerinin yapıldığını, nihayetinde iddia olunan borç tutarının afaki ve farazi olduğunu, bu nedenlerle davanın reddi ile davacı aleyhine % 40 tan aşağı olmamak üzere kötü niyet tazminatına
 hükmedilmesine karar verilmesini talep etmiştir.
@@ -148,6 +160,8 @@ hükmedilmesine karar verilmesini talep etmiştir.
 HÜKÜM: Yukarıda açıklanan nedenlerle; Davalıların istinaf başvurularının KABULÜ ile; 1-İstanbul 7. Asliye Ticaret Mahkemesi'nin 08/05/2018 tarih ve 2016/423 Esas, 2018/443 Karar sayılı kararının HMK' nın 353/1-a6 maddesi uyarınca KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 44. HD 2020/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602844400)
 
 Esas sayılı dosyaya konu edilen borca yapmış olduğu itirazı yerinde olmayıp iptali gerektiğini, cari hesap şeklinde yürüyen borç ilişkilerinde hesabın herhangi bir tarihte sıfırlanması sözleşmeyi sona erdirmeyecek olup, halen geçerliliğini koruyan sözleşme uyarınca kefaletin her ne suretle olursa olsun doğmuş doğacak tüm riski kapsadığı ve kefilin bankaya kefillikten vazgeçtiğine dair herhangi bir bildirimde bulunmadığı için yerel mahkeme kararı yerinde olmadığını kararın kaldırılmasını talep ettiği görülmüştür. Dava, davalılardan kefil ...'a yönelik başlatılan takipte, itiraz üzerine açılan itirazın iptali davasıdır. İlk derece mahkemesince davanın reddine karar verilmiştir. Bu karara karşı davacı taraf vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur. İstinaf incelemesi, 6100 Sayılı HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru sebepleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.
 Uyuşmazlık, tefrik edilen davalı ...'nin kullandığı krediye kefil olan davalının borcunun dayanağının hangi sözleşme olduğu, takip konusu borcun 2009 yılındaki kredi sözleşmesinden veya 2014 yılındaki kredi sözleşmesinden mi kaynaklı olduğu, davalının kefaletinin geçerli olup olmadığı, 2009 tarihli sözleşmenin çerçeve sözleşme mahiyetinde olup olmadığı, borcun hangi döneme ait olduğu, kredi sözleşmelerinin birbirinden bağımsız olup olmadığı veya birbirinin eki niteliğinde olup olmadığı hususlarında olduğu anlaşılmıştır. 6098 TBK'nun 583/1.maddesine göre; "Kefalet sözleşmesi yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azami miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır." Anılan kanun hükmü uyarında, kefilin sorumlu olacağı azami borç miktarı ile kefalet tarihinin de kefil tarafından kendi el yazısı ile yazılması bir geçerlilik şartıdır.

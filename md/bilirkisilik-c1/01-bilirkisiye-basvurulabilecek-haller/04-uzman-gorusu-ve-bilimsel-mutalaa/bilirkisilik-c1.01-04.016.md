@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/1769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179025800)
+
 Darbeyi sol ön tampondan aldım" olarak geçtiği,Mahkemece İTÜ makine mühendisi ...'dan alınan 29.07.2020 tarihli bilirkişi raporunda; kazanın meydana gelmesinde, davacı sürücünün, tali yoldan ana yola çıkmadan evvel mutlaka durması, ana yoldan gelip bulunduğu sokağa dönüş yapan sigortalı aracın geçişini beklemesi ve bu aracın geçişinden sonra tali yoldan ana yola çıkış yapmaya çalışması gerekirken bu kurallara ve kavşaklarda geçiş önceliği kuralına uymaması nedeniyle %75 oranında, davalı şirkete sigortalı araç sürücüsünün ise, tali yola dönüş yaptığı esnada geniş kavisle manevra yapması gerekirken dar kavisle dönüş yaparak tali yoldan çıkış yapan davacı aracına sol ön kısımlarına sürtme şeklinde çarpmış olması nedeniyle %25 oranında kusurlu olduğu, davacının, aracındaki hasar miktarına göre pert total işlemi yapılması gerektiği, aracın ikinci el rayiç değerinin 3.750 Euro, hasarlı hali ile sovtaj değerinin ise 3.250 Euro olduğu, buna göre davacının gerçek zararının 500 Euro olduğu kanaatine varıldığının bildirildiği, davacı tarafça bilirkişi raporuna itiraz edilmesi üzerine mahkemece İTÜ Otomotiv anabilim dalı öğretim üyesi ...'tan alınan 20.08.2021 tarihli raporda da; dosya
 kapsamındaki araçlara ait hasar fotoğrafları irdelendiğinde kaza anında her iki aracın da hareket halinde olduğu, davacı tarafça sunulan uzman görüşünde davalıya sigortalı araç sürücüsünün tamamen kusurlu olduğuna yer verilmekle birlikte davacının olaya etkisinden bahsedilmemesi nedeniyle uzman görüşteki kanaate katılmanın mümkün olmadığı, ancak iki aracın da hareket halinde olduğunun kabulü ile bilirkişi ... tarafından hazırlanan raporun uygun bulunduğu, bu hali ile davaya konu kazanın meydana gelmesinde davacının asli, davalıya sigortalı araç sürücüsünün ise tali kusurlu olduğu, dosya kapsamına göre davacının aracının yurt dışındaki piyasa değerinin 3.820 Euro olduğu, hasar onarım bedelinin ise 5.935,55 Euro olması karşısında onarımın ekonomik olmadığı, aracın onarımının yapıldığına dair herhangi bir tespitin de bulunmadığı, her ne kadar ilk bilirkişi raporunda sovtaj değeri 3.250 Euro olarak kabul edilmiş ise de, yurt dışında bu tip araçların onarımının yüksek maliyetli olması sebebiyle sovtaj değerlerinin düşük olduğu, buna göre davacınını aracının sovtaj değerinin 2.500 Euro olduğu ve davacının zararının da 1.320 Euro olduğu kanaatine varıldığı bildirilmiş, ilk derece
 mahkemesince 20.08.2021 tarihli rapor hükme esas alınmıştır.
@@ -33,6 +35,8 @@ Tüm dosya kapsamı itibariyle, dosya içerisindeki bilgi ve belgelere, mahkemen
 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185457600)
 
 Davalı vekili cevap dilekçesinde özetle; davalı-karşı davacının davacı-karşı davalı şirketi geliştirip %98 hissesine sahip olduğunu ancak sonrasında hisselerinin bir kısmını ...'e devretmek mecburiyetinde kaldığını, davacı tarafın iddialarının doğru olmadığını, davalı-karşı davacının 4 Kasım 2015 tarihindeki olağan genel kurul toplantısında ibra edildiğini, bu nedenle 11 Mart 2017 tarihli olağan genel kurul toplantısında alınan kararların geçerli olmadığını ve davacının aktif husumet ehliyeti olmadığını, davacıya yapılan ödemelerin davacının mesul müdürlüğü ve şirketin sorumlu veteriner hekimliği vazifesini ifa etmesi nedeniyle yapılan ödemeler olduğunu, davalı-karşı davacının zimmetine para geçirmediğini, bu nedenlerle asıl davanın reddine karar verilmesini talep etmiştir.
 
@@ -55,6 +59,8 @@ Davacı karşı davalı ve davalı karşı davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 17. HD 2025/1698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185256900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, hakkında konkordato talep edilen borçlu ... Gayrimenkul A.Ş.'den alacaklı olduğunu, müvekkil şirketin alacağı daha yüksek olmasına rağmen ... Gayrimenkul A.Ş.'nin daha önceki konkordato projesinde alacak miktarının 19.723.160,34 TL olarak gösterildiğini, müvekkili şirkete ...
 
 …
@@ -67,6 +73,8 @@ Prof. Dr. ...'ye ait Uzman Görüşü; "Bilirkişi kurulu tarafından düzenlene
 Davacı vekili ve borçlu vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-İstanbul 2. Asliye Ticaret Mahkemesinin 2024/444 Esas, 2025/578 Karar sayılı ve 12/09/2025 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185752400)
 
 Davacı vekili dava dilekçesinde özetle;
 Müvekkilinin 2013/05767 sayılı tasarım tescili, 2014/58631 sayılı I-...+ sekil marka tescili, 2015/67297 sayılı I ... sekil marka tescili, 2014/106180 sayılı I-... marka tescili, 2012/97933 sayılı I-... marka ve tasarım tescillerinin sahibi olduğunu, davalının ise ... marka ve çakmak tasarımına sahip olduğunu, ancak haklarını kötüye kullandığını ve müvekkilinin üretimlerine engel olmak için ihlal iddiaları ileri sürdüğünü, çakmakların içine konulduğu kutunun 6X8 ve 8X8 olması üzerinden de tasarımsal hak iddia ettiğini, bu şekilde dizim formunun hakka aykırılık yarattığını bu tarz kullanımların kendisine ait ve huzurdaki davaya konu 2007 61737 sayılı sekil markası ve 2011/03137 sayılı tasarımlara /dava konusu olan tescilin tecavüz yarattığını iddia ettiğini, (oysa ürünlerde kullanılan markalar ve ürünlerin kendi formları farklı olmasına rağmen ayrıca ürünlerin teknik tasarımlarının farklı olduğu hususunun Ankara 4.FSHHM'nin 2014/483 esas sayılı dosyası ile sabit olduğunu, 2007/61737 sayılı marka ve 2011/03137 sayılı çoklu tasarımlar için her iki rapor arasındaki teknik çelişkiye ilişkin müvekkilinin ticari faaliyetlerine zarar verme ihtimali gözetilerek davalının haksız tescillerine
@@ -91,6 +99,8 @@ Usûl ve yasaya uygun İstanbul 1. Fikri ve Sınai Haklar Hukuk Mahkemesi'nin 06
 
 ## İstanbul BAM 16. HD 2025/1681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187044200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin TPMK nezdinde tescilli 2012/00013, 2007/02964, 2010/02286, 2008/03435 tescil numaralı oyuncak ürünlerinin endüstriyel tasarım haklarının sahibi olduğunu, davalı tarafın http://masplastik.net/ adresli web sitesinde, https://www...net/ hesabında ve sair adreslerinde müvekkilinin tescilli endüstriyel tasarımlarını taşıyan ürünlerin imalatını, pazarlamasını ve tanıtımını yaptığının tespit edildiğini ileri sürerek, davaya konu endüstriyel tasarıma tecavüzün, tescil süresi dolan tasarımlar yönünden haksız rekabetin tespitine, durdurulmasına, kaldırılmasına, şimdilik 10.000-TL maddi tazminatın dava tarihinden itibaren işleyecek reeskont avans faizi ile davalıdan alınarak müvekkiline ödenmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -109,6 +119,8 @@ rekabetin tespitini, durdurulmasını, önlenmesini talep ettiği, dolayısıyla
 Davacı-karşı davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/1671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184621600)
 
 Davalı ... vekili cevap dilekçesinde; dava açmadan önce davacılar tarafından yapılan başvuru sonucunda müvekkili tarafından 24.06.2022 tarihinde 307.092,00-TL tazminat ödendiğini, yapılan bu ödeme ile davacıların zararının karşılandığı ve müvekkilinin sorumluluğunun kalmadığını dosyadaki davacılar dışında Hanak Sulh Hukuk Mahkemesi 2021/322 E. - 2021/346 K. sayılı kararı ile vesayet altına alınan, müteveffanın çocukları ...
 
@@ -131,6 +143,8 @@ Mahkemece davanın kısmen kabul, kısmen reddine karar verilmiş, karara karş�
 Davalı ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2025/1626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154314700)
 
 Buna göre hesaplanan kaçak tüketim bedeli: 70.988,40 kWh x 2,780099 TL/ kWh x 1,5 =296.032,17 TL olarak hesaplanmıştır." şeklinde görüş bildirmiştir.Bilirkişi ilk ek raporunda " Davacı ve davalı taraflarca ek rapor talep edilmesine karşın, yukarıda beyan edilen 98.5S1.98 TL tutarlı fatura ödeme dekontu ve kaçak tespiti tarihinden önceki son 90 günlük elektrik faturaları dosyada bulunmadığından geriye dönük normal tüketim hesabı yapılmamıştır. Ek rapor talebine karşın bu belgeler dosyaya sunulmadan geriye dönük normal tüketim hesabının yapılamayacağı" yönünde görüş bildirmiş, iknici ek raporda ise "Davalının sunduğu belgeler incelenmiş olup, 31.01.2022 tarihinden itibaren davacının tüketim kWh miktarının ciddi oranda azaldığı görülmüş olup eksik normal tüketim bedelinin de hesaplanması gerekmektedir. Bu durumda eksik normal elektrik tüketimi 62,60x0,6x87x21— 68.622,12 kWh olarak hesaplanmıştır. Bu değerden 40.759 kWh ödenmiş elektrik tüketimin düşülmesi gereklidir. 68.622,12- 40.759— 27.863,12 kWh eksik tüketimdir. Bedeli ise, 27.863,12 kWh x 2,780099 TL/ kWh — 77.462,23 TL dir.
 Davacının 08.08.2022 son ödeme tarihli kaçak elektrik tüketiminden 296.032,17 TL ve eksik elektrik tüketimden 77.462,23 TL borcu bulunduğu hesaplanmış olup, davacının 98.551,98 TL ödeme yaptığı dikkate alınırsa, toplam borcunun 274.942,42 TL olduğu hesaplanmıştır." görüşünü bildirmiştir.Birleşen dosya davacısı tarafından sunulan Elektrik Mühendisi ... tarafından sunulan uzman görüşünde " 90 gün x 70 kW x 0,6 x 21 saat = 79.380 kWh karşılığı kaçak tüketim miktarı, 87 gün x 70 kW x 0,6 x 21saat = 76.734 kWh ek tüketim miktarı, hesaplanır... pastane olarak kullanılan ticarethanede,kaçak elektrik kullanımının sabit olduğu, video görüntüleri ile kaçak bağlantının, kayıt altına alındığı, Dağıtım Şirketinin, kaçak tespit süreci ve tahakkukun, EPDK yönetmeliklerine uygun olduğu, Tutanağın okunaklı, anlaşılır ve imzalı olarak ,yönetmeliğe uygun olduğu, Kullanılan birim fiyatların kaçak tarihindeki EPDK ulusal tarifeye uygun olduğu görülmüştür.

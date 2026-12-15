@@ -38,6 +38,8 @@ Bu itibarla, davanın reddine karar verilmesi gerektiği oyu ile anılan düzenl
 
 ## Danıştay 6. D. 2022/8007 E., 2023/2771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987249400)
+
 Yukarıda yer verilen mevzuat hükümlerinin değerlendirilmesinden; bilirkişinin görevini yerine getirirken tarafsız olması gerektiği vurgulanarak, bilirkişiye tarafsız davranacağına dair yemin ettirileceği hususunun yanı sıra kamu görevlilerinin görevli bulundukları kurumlar ile ilgili dava ve işlerde görev alamayacakları hususunun da düzenlendiği anlaşılmaktadır. Bütün bu düzenlemeler ile bilirkişilerin tarafsız, objektif ve her türlü etkiden uzak şekilde görevlerini ifa etmeleri ve bu şekilde uyuşmazlığın çözümüne katkı sağlayacak teknik ve uzmanlık görüşü içeren raporun hazırlanmasının sağlanması amaçlanmaktadır.
 
 …
@@ -45,6 +47,8 @@ Yukarıda yer verilen mevzuat hükümlerinin değerlendirilmesinden; bilirkişin
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 5. D. 2021/3823 E., 2023/1749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890559600)
 
 Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savunulmaktadır.
 
@@ -58,6 +62,8 @@ Davalı İdarenin Savunmasının Özeti: Temyiz isteminin reddi gerektiği savun
 
 ## Danıştay 7. D. 1998/240 E., 1999/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17380100)
+
 İthal edilen eşyalar için hangi vergi oranlarının uygulanacağı, söz konusu eşyaların dahil bulunduğu tarife ve istatistik pozisyonunun belirlenmesine bağlıdır. Bu belirleme ise, Gümrük Giriş Tarife İzahnamesindeki açıklamalar dikkate alınmak suretiyle yapılmalıdır. Eşyanın nitelikleri itibarıyla hangi pozisyonda yer alacağı, hakim tarafından, teknik bilgi eksikliği nedeniyle belirlenemez ise, bu durumda, bilirkişilik müessesesine başvurulmalıdır. 2577 sayılı İdari Yargılama Usulü Kanununun 31'inci maddesiyle atıfta bulunulan Hukuk Usulü Muhakemeleri Kanununun 275'inci maddesinde, bilirkişi incelemesine, dava ile ilgili olup, çözümü hakim tarafından bilinmeyen özel ve teknik bilginin gerekli olduğu hallerde başvurulacağı; 276'ncı maddesinde, iki tarafın ittifak edememeleri halinde bilirkişinin hakim tarafından seçileceği, hakimin lüzum görmesi halinde, bilirkişinin beyan ettiği veya edeceği oy ve mütalaanın tarafsız olduğu veya olacağı yolunda bilirkişiye yemin ettirilebileceği; 277'nci maddesinde, hakimler için geçerli olan sebeplere binaen bilirkişilerin de reddolunabileceği;
 283'üncü maddesinde, raporun taraflara tebliğinden itibaren bir hafta içinde bilirkişi raporuna itiraz edilebileceği; 286'ncı maddesinde de, hakimin delilleri serbestçe takdir edeceği yolundaki genel ilkeye paralel olarak, bilirkişi raporunun hakimi bağlamayacağı hükmüne yer verilmiştir.
 
@@ -67,6 +73,8 @@ Açıklanan nedenlerle, temyiz isteminin kabulüne; yukarıda belirtilen şekild
 
 ## Yargıtay CGK 2025/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207601500)
+
 Bölge Adliye Mahkemelerince incelemelerine konu hükümlerde somut olayda yer verildiği şekilde bilirkişiye usulüne uygun yemin yaptırılması, mağdurenin vasisi aracılığıyla davaya katılımı hususunda bir karar verilmesi gerekliliği ve eksik araştırma ile hüküm kurulduğunun tespit edilmesi hâlinde CMK m. 2 80... uyarınca bozma kararı verilemeyeceği, duruşma açılarak bu eksikliklerin giderilmesi gerektiği dikkate alındığında; Adana Bölge Adliye Mahkemesi 8. Ceza Dairesince verilen 08.01.2019 tarihli ve 4674-33 sayılı bozma kararı ile bu karara istinaden tesis edilen ... 4. Ağır Ceza Mahkemesinin 11.07.2019 tarihli ve 37-461 sayılı mahkûmiyet hükmü ve söz konusu bozma kararına dayanılarak verilen Adana Bölge Adliye Mahkemesi 12. Ceza Dairesinin 10.01.2020 tarihli ve 2304-36 sayılı kararı ile ... 4. Ağır Ceza Mahkemesinin 30.12.2021 tarihli ve 257-527 sayılı direnme kararının hukuka açık ve ağır aykırılıkla malul olduğu gerekçesiyle hükümsüz, işbu nitelikteki karar (ve hükümleri) konu edinildiği Yargıtay (Kapatılan) 14. Ceza Dairesinin 08.04.2021 tarihli ve 4131-2872 sayılı bozma ve Yargıtay 9.
 Ceza Dairesinin 20.09.2022 tarihli ve 6527-7968 sayılı yerinde görülmeyen direnme kararının Ceza Genel Kuruluna gönderilmesine dair kararlarının hukuki değerden yoksun sayılmalarına, …
 
@@ -75,6 +83,8 @@ Ceza Dairesinin 20.09.2022 tarihli ve 6527-7968 sayılı yerinde görülmeyen di
 2- ... 4. Ağır Ceza Mahkemesinin 30.12.2021 tarihli ve 257-527 sayılı direnme kararına konu hükmün, ... 4. Ağır Ceza Mahkemesince verilen 28.11.2017 tarihli ve 302-430 sayılı hükümle ilgili olarak, gerekiyorsa CMK'nın 280/2. maddesi de gözetilmek suretiyle Adana Bölge Adliye Mahkemesi ilgili Ceza Dairesince istinaf incelemesi yapılıp hüküm kurulması gerektiğinin gözetilmemesi isabetsizliğinden diğer yönleri incelenmeksizin BOZULMASINA …
 
 ## Yargıtay HGK 2022/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870258700)
 
 Davacı vekili dava dilekçesinde; dava dışı ...Dekor İnşaat Taahhüt Tic. Ltd.
 
@@ -96,6 +106,8 @@ Uzman görüşünün yalnız başına bir delil olmayıp, hâkimin hüküm verme
 
 ## Yargıtay CGK 2018/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431778800)
+
 Sanıklar ... ve ... hakkında, mala zarar verme suçundan cezalandırılmaları istemiyle açılan kamu davası üzerine yapılan yargılama sonucunda, Honaz (Kapatılan) Asliye Ceza Mahkemesince sanıkların mala zarar verme suçundan TCK'nun 151/1, 29/1, 62 ve 51/1. maddeleri uyarınca 2 ay 15 gün hapis cezası ile cezalandırılmalarına ve ertelemeye karar verildiği, karar tarihinden sonra Honaz Asliye Ceza Mahkemesinin kapatılması nedeniyle incelemeye konu dosyanın, bu mahkemeye ait işlerin devredildiği Denizli 8. Asliye Ceza Mahkemesine aktarılarak karar tarihi aynı kalmak üzere 2010/558 esas ve 2011/634 karar numarasını aldığı, hükümlerin sanıklar müdafi tarafından temyiz edilmesi üzerine Özel Dairece sair temyiz itirazlarının reddine karar verilip raporları hükme esas alınan bilirkişilere yemin yaptırılmaması nedeniyle bozulmasının ardından dosyanın gönderildiği Denizli 8.
 Asliye Ceza Mahkemesince bozma ilamı doğrultusunda herhangi bir işlem yapılmadan ve temyiz talebi de bulunmadığı hâlde temyiz formu düzenlenerek dosyanın sehven gönderilmesi üzerine Özel Dairece aynı olayla ilgili olarak mükerrer temyiz incelemesi yapılıp, hükümlerin bu kez, sanıkların beraatlerine karar verilmesi gerektiği gerekçesiyle bozulduğu, Yargıtay Cumhuriyet Başsavcılığının ise sanıklara atılı mala zarar verme suçunun yasal unsurlarının oluştuğu düşüncesiyle Özel Dairenin ikinci bozma kararına karşı itiraz kanun yoluna başvurduğu anlaşılmaktadır.
 
@@ -104,6 +116,8 @@ Asliye Ceza Mahkemesince bozma ilamı doğrultusunda herhangi bir işlem yapılm
 Hukuki değerden yoksun bulunan Yargıtay 15. Ceza Dairesinin 29.05.2014 tarihli ve 23021-10751 sayılı bozma kararının KALDIRILMASINA …
 
 ## Yargıtay HGK 2016/174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232481500)
 
 Mahkemece, ortaklığın aynen taksim suretiyle giderilmesine karar verilmiştir.
 
@@ -127,6 +141,8 @@ Sanık hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı a
 
 ## Yargıtay 2. CD 2025/20328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195474900)
+
 5271 sayılı Kanun'un 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır." ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.
 Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir." şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz nedenlerinin "somut delil bulunmamasına rağmen mahkûmiyet kararı verildiğine, şüpheden sanık yararlanır ilkesi gereğince beraat kararı verilmesi gerektiğine, suçun şikâyete bağlı olduğuna ve şikayetçinin şikayetinin olmaması nedeni ile düşme kararı verilmesi gerektiğine, 5237 sayılı Türk Ceza Kanunu'nun 61. maddesinde belirtilen usule aykırı şekilde hesaplama yapılarak sonuç cezanın hatalı şekilde hesaplandığına, iddianamede anlatılan olay ile sevk maddelerinin örtüşmediğine, şartları oluştuğu halde takdiri indirim nedeninin uygulanmadığına, aynı Kanun'un 63. maddesi gereğince tutuklulukta geçen sürenin cezadan düşürülmediğine, sanığın savunması alınırken iddianame ve ekleri okunmayarak savunma hakkının kısıtlandığına, kısa karar ile gerekçeli karar arasında fark olduğuna, sanığın yokluğunda toplanan delillere karşı savunmasının alınmadığına, sanığın son duruşmada hazır edilmediğine, tanık ve bilirkişilere usulünce yemin ettirilmediğine, son sözün sanığa veya vekiline verilmediğine, lehe hükümler talebinin karşılanmadığına" ilişkin olduğu belirlenerek yapılan
 incelemede;
@@ -136,6 +152,8 @@ incelemede;
 Sanık hakkında kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf başvurusunun esastan reddi kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle 5271 sayılı Kanun'un 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN Tebliğnameye uygun olarak ONANMASINA …
 
 ## Yargıtay 7. CD 2023/6141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985908100)
 
 Mahkemece, Hukukî Süreç başlığı altında (2) numaralı paragrafta bilgilerine yer verilen Yargıtay bozma ilâmına uyulmasına karar verildiği belirlenmiştir.
 
@@ -149,6 +167,8 @@ Gerekçe bölümünde açıklanan nedenlerle Batman 1. Asliye Ceza Mahkemesinin,
 
 ## Yargıtay 8. CD 2023/3574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901650500)
+
 Mahkemece mahallinde teknik bilirkişi marifetiyle keşif yapılarak, sanığın, katılana ait taşınmaza tecavüzünün bulunup bulunmadığı kesin biçimde saptanarak sonucuna göre sanığın hukuki durumunun tayin ve tespit olunması gerekirken, soruşturma sırasında aldırılan yeminsiz bilirkişi raporuna dayanılarak eksik araştırmayla yazılı şekilde mahkumiyet hükmü kurulması nedeniyle sanık hakkında kurulan hüküm hukuka aykırı bulunmuştur.
 
 …
@@ -157,15 +177,21 @@ Gerekçe bölümünde açıklanan nedenle Gölköy Asliye Ceza Mahkemesinin, 23.
 
 ## Yargıtay 4. CD 2022/9328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758191600)
+
 Sanık ... hakkında 6136 sayılı Kanuna aykırılık suçundan kurulan hükümde, suça konu tüfeğin 6136 sayılı Kanun kapsamında yasak niteliği haiz olup olmadığının tespiti hususunda Adli Tıp Kurumu, Emniyet Kriminal veya Jandarma Kriminal Laboratuvarı Müdürlüğü'nden alınacak rapor ile kesin olarak saptandıktan sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, polis memurları tarafından düzenlenen yeminsiz bilirkişi raporuna dayanılarak eksik araştırmayla yazılı şekilde hüküm kurulması, …
 
 Kanuna aykırı ve sanık ...'in temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 8. CD 2021/15786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666964000)
+
 Sanığın evinde yapılan aramada ele geçen sikke, pipo ve pipo parçasının üniversitelerin arkeoloji ve sanat tarihi kürsülerine mensup öğretim üyelerinden oluşan bilirkişi kuruluna incelettirilerek 2863 sayılı Kanun kapsamında korunması gerekli taşınır kültür varlıkları, tasnif ve tescile tabi, bildirim zorunluluğuna tabi eserlerden olup olmadıklarının tespit edilmesi ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerekliyken, bu hususa uyulmaksızın jandarma tarafından dinlenilen, yeminsiz bilirkişi tarafından düzenlenen raporun hükme esas alınarak karar verilmesi, …
 
 ## Yargıtay 6. CD 2021/7438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658009400)
 
 5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, sanığın olay tarihinde İstanbul’da olmadığı, son celsede tercüman bilirkişiye yemin ettirilmediği, adli tıp raporunun tercüman hazır edilmeksizin hazırlandığı, parmak izi raporu beklenilmeksizin hüküm kurulduğu ve sanığın TCK’nın 62. maddesinden yararlanması gerektiği sebeplerine yönelik olarak yapılan incelemede;
 
@@ -175,6 +201,8 @@ Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında hırsızlık su
 
 ## Yargıtay 19. CD 2020/2304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580393900)
+
 Dosya kapsamı ve sanığın ikrarı ile suça konu sigaraların bandrolsüz olduğuna ilişkin tereddüt olmadığının anlaşılması karşısında; suçun sübutu ve nitelendirilmesi açısından etkisi olmadığı halde bilirkişi listesinde yer almayan ve usulüne uygun yemin yaptırılmayan bilirkişiye rapor düzenletilmesi sonuca etkili görülmediğinden tebliğnamedeki 1 numaralı görüşe iştirak edilmemiştir.
 
 …
@@ -183,11 +211,15 @@ Kanuna aykırı ve katılan vekili ile sanığın temyiz nedenleri bu itibarla y
 
 ## Yargıtay 8. CD 2020/1274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581470700)
+
 Sanığın katılana ait parsele tecavüzünün bulunup bulunmadığı hususunda, suça konu taşınmazın tapu ve kadastro kayıtları getirtilip mahallinde teknik ve mahalli bilirkişi marifetiyle keşif yapıldıktan sonra tecavüzün bulunup bulunmadığı hususu tartışılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken soruşturma sırasında aldırılan yeminsiz bilirkişi raporuna dayanılarak eksik araştırma ile yazılı şekilde beraat kararı verilmesi, …
 
 Yasaya aykırı, katılanın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 22. HD 2019/21255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546229000)
 
 Davacı, kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının tahsilini talep etmiştir.
 
@@ -206,6 +238,8 @@ Mahkemece, yapılan yargılama sonucunda yazılı gerekçeyle davanın kısmen k
 Sonuç: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA …
 
 ## Yargıtay 22. HD 2019/11408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522287800)
 
 Davacı vekili, müvekkilinin iş sözleşmesinin haksız nedenle işverence sona erdirildiğini iddia ederek kıdem ve ihbar tazminatı ile fazla çalışma, yıllık izin, ulusal bayram ve genel tatil, hafta tatili alacaklarının davalıdan tahsilini talep etmiştir.
 
@@ -226,6 +260,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA …
 
 ## Yargıtay 8. CD 2019/3983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505573600)
+
 Suça konu ...köyü 141 no'lu parselin tapu kayıtları getirtilerek tapuda mera olarak kayıtlı olduğunun tespiti halinde mahallinde teknik bilirkişiler marifetiyle keşif yapılarak sanığın kullandığı yerin mera parselinin içinde kalıp kalmadığının tespiti ile sanığın hukuki durumunun buna göre takdir ve tayini gerekirken soruşturma aşamasında yeminsiz bilirkişiden alınan rapor ile yetinilerek eksik araştırmayla yazılı şekilde karar verilmesi, …
 
 …
@@ -233,6 +269,8 @@ Suça konu ...köyü 141 no'lu parselin tapu kayıtları getirtilerek tapuda mer
 Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. CD 2019/3981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505569000) ⚠ Bedesten künyesindeki karar tarihi (20.03.2019) metindeki hüküm tarihiyle (13.03.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Suça konu ...köyü 186 Ada 1 nolu parselin tapu kayıtları getirtilerek incelenmesi tapuda yayla olarak kayıtlı ise mahallinde teknik bilirkişiler marifetiyle keşif yapılarak sanığın kullandığı yerin yayla parselinin içinde kalıp kalmadığının tespiti ile hukuki durumunun takdir ve tayini gerekirken soruşturma aşamasında yeminsiz bilirkişiden alınan rapor ile yetinilerek eksik araştırma ile yazılı şekilde karar verilmesi, …
 
@@ -242,17 +280,23 @@ Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş 
 
 ## Yargıtay 14. CD 2019/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482602200)
+
 Her ne kadar mahkemece mağdure ... tarafından sunulan ve usule uygun yemin yaptırılmayan bilirkişi aracılığı ile dökümü yaptırılan ses kaydı hükme esas alınmış ise de; dosyadaki diğer delillerin de, mahkemece değerlendirildiği ve anılan delil dışındaki kanıtların da somut olayda sanığın mahkûmiyeti için yeterli olduğu nazara alındığında, bahsedilen delile gerekçede yer verilerek ve hükme esas alınması sonuca etkili olmadığından bu husus bozma nedeni yapılmamıştır.
 
 5271 sayılı CMK'nın 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafiin temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede, Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde vaki istinaf başvurusunun esastan reddine dair kurulan hükme yönelik temyiz sebepleri yerinde görülmediğinden …
 
 ## Yargıtay 8. CD 2018/14898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477344600)
+
 Suça konu silahların sağlam ve atışa elverişli olup olmadığının tespiti hususunda Polis Kriminal Laboratuvarı, Jandarma Kriminal Laboratuvarı veya Adli Tıp Kurumu Başkanlığı gibi uzman kurum ve kuruluşlardan ya da kişilerden CMK.nun 63 vd. maddelerine göre rapor alınması gerektiği gözetilmeden, konusunda uzman olduğu anlaşılamayan polis memuru yeminsiz bilirkişinin yetersiz raporuna itibar edilerek eksik inceleme ile yazılı biçimde hüküm kurulması, …
 
 Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. CD 2018/10190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440384000)
 
 Oluşa göre, suça sürüklenen çocuk ..., başka bir soruşturma kapsamındaki hırsızlık eyleminde teşebbüs aşamasında yakalanmış, üzerinde bulunan çantadan, kutu içinde bir adet uydu alıcısı çıkmış, suça sürüklenen çocuk bu uydu alıcısını bir dükkanın önünden boş kutu olduğunu düşündüğü için aldığını savunmuş, suça konu uydu alıcısını aldığı dükkanı kolluk görevlilerine göstermiştir, müşteki, kolluk tarafından olay kendisine bildirilene kadar hırsızlık olayını fark etmemiştir, 04.03.2014 tarihli olay yerine ait görüntüler tutanak haline getirilmiş ancak suça konu uydu alıcısının olduğu yer işaretlenirken, uydu alıcısının alındığı yer yerine sevhen çantanın çalındığı yer ibaresi yazıldığı anlaşılmış, her ne kadar müştekinin dükkanından uydu alıcısı çalındığına dair soruşturma başlatılmışsa da, müştekinin daha sonra dava dosyasına sunamadığı güvenlik kamera kayıtlarını incelemesi ve dükkanını kontrol etmesi sonucunda ayrıca bir adet mp5 cihazın da çalındığını beyan etmiştir. Kovuşturma aşamasında keşif yapılmış, keşfe katılan mahkeme heyetiyle birlikte bilirkişi listesinde var olup olmadığı bilinmeyen bilirkişininde yemin ederek tutanağını usule uygun olarak imzalamıştır.
 Hakimin tüm dosya kapsamını değerlendirerek hüküm kuruduğu anlaşılmakla bu hususları içeren tebliğnamede bozma isteyen görüşlere iştirak edilmemiştir.
@@ -263,17 +307,23 @@ Suça sürüklenen çocuk ... müdafiinin, lehe hükümlerin uygulanması talebi
 
 ## Yargıtay 8. CD 2017/8990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354916800)
+
 Suça konu silahın sağlam, atışa elverişli ve 6136 sayılı Yasa kapsamında yasak niteliğe haiz olup olmadığının tespiti hususunda usulüne uygun bilirkişi raporu alınmadan, soruşturma evresinde yeminsiz bilirkişiye düzenlettirilen rapor ile talimat üzerine de 05.12.2012 tarihli duruşmadaki yeminli bilirkişinin sağlam ve atışa elverişlilik hususunda bir görüş içermeyen, sadece fiziki incelemeyle yetinilerek silahın aynı silah olduğuna ve değerine ilişkin beyanları hükme dayanak yapılarak eksik araştırma ile yazılı biçimde hüküm kurulması, …
 
 Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. CD 2016/12371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210350400)
+
 UYAP kayıtları üzerinden yapılan incelemede kamera kayıtlarının çözümünü yapmakla görevlendirilen bilirkişiye 9.6.2014 tarihinde yemin yaptırıldığı, bilirkişiye yemin yaptırılmamış olsa dahi sanığın kamera görüntülerindeki kişinin kendisi olduğunu kabul ettiği, bu görüntülere göre de sanığın üzerine atılı suçu işlediği anlaşıldığından, tebliğnamenin bozma düşüncesine iştirak edilmemiştir.
 
 Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA …
 
 ## Yargıtay 20. HD 2016/12103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281723600)
 
 Dava, Kamulaştırma Kanunu gereğince ilçe idare kurulu tarafından isimleri belirlenen listedeki bilirkişilere yemin verdirilmesi istemine ilişkindir.
 

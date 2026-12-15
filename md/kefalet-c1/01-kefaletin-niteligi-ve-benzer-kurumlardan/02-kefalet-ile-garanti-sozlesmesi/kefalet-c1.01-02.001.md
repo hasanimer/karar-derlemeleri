@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773477600)
+
 Davacı vekili dava dilekçesinde; BDDK kararı ile ...T.A.Ş.’nin tüm aktif ve pasifleri ile ... Bankası A.Ş. bünyesinde birleştirildiğini, davalı borçluların ...T.A.Ş. ...
 
 …
@@ -38,6 +40,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2020/290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602087800)
+
 4\.
 
 …
@@ -54,6 +58,8 @@ Buna karşılık kefil olunan gayrinakdi kredi nedeniyle asıl borçlunun yükü
 Gerçekten davalı banka ile asıl borçlu arasında imzalanan kredi kartı sözleşmesi dava konusu genel nakdi ve gayrinakdi kredi sözleşmesinden ayrı bir sözleşme olup, davacının kredi kartı sözleşmesine kefaleti bulunmamaktadır. Bu hususun aksi davalı banka tarafından da iddia ve ispat edilmemiştir.
 
 ## Yargıtay HGK 2019/608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520435400)
 
 Davalı vekili; davacının kefalet sözleşmesi başlığını taşıyan belgeyi zorlama ile BK 110. md hükümleri içinde değerlendirerek "başkasının fiilini taahhüt" nedeniyle alacak davası açtığını, belgenin hem kefalet sözleşmesi hem de BK 110. madde açısından hukuki olarak geçersiz olduğunu, her iki sözleşmenin de yasal unsurlarını taşımadığını, belgede gerek süre gerekse miktar sınırlamasının olmadığını, kefalet sözleşmesi açısından geçersiz olduğunu, çünkü kanunda öngörülen "belli bir miktar" şartını taşımadığını, davacının dayandığı BK 110. madde hükümlerinin dava konusu olayda uygulanamaz olduğunu, bununla ilgili Yargıtay Hukuk Genel Kurulu Kararı bulunduğunu, Kefalet Sözleşmesi başlıklı belgenin boyutları belli olmayan bir edim garantisi şeklinde olduğunu, bunun uygun ve müvekkilinin sorumluluğunu gerektirecek bir belge olmadığını savunarak davanın reddini istemiştir.
 
@@ -77,6 +83,8 @@ Yukarıda (II) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz 
 
 ## Yargıtay HGK 2008/718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16748000)
+
 Mahkemece iddia, savunma, sözleşmeler, bilirkişiler raporları, toplanan delillere göre, davalıların sözleşmeye göre bulundukları taahhüt kefalet olduğundan BK.nun 484.maddesi gereğince sözleşmede kefalet limiti de gösterilmemiş bulunduğundan davalıların davacı bankaya borçlu bulunması söz konusu olmayacağından sübuta ermeyen davanın ve şartları oluşmayan davalı yanın tazminat isteminin reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -92,10 +100,14 @@ Bu farklı hüküm ve sonuçlardan anlaşılacağı üzere, garanti veren kişin
 
 ## Yargıtay HGK 2001/583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16285600)
+
 Ana kıstasların dava konusu sözleşmeye uygulanmasına gelince; yukarıda da değinildiği üzere Davalının garanti beyanı kredi kartı sözleşmesinin hemen altına alınmış ve bu beyanın başlangıcında da kredi sözleşmesine yollama yapılarak bu sözleşmeden doğan ve doğacak borçlar için davalıdan teminat beyanı alınmış olmakla, garanti beyanı asli unsur olmaktan çıkmış, feri nitelik yani kefalet amacına yönelik olduğu intibaı borçluya verilmiş bulunmaktadır. Keza, bu beyanın genel anlamından teminat verenin bağımsız bir borç değil, kredi kartı müşterisi asıl borçlunun sorumluluğu yüklenilmiş olmakla, ikinci ana kıstas bakımından da bir garanti sözleşmesinin varlığından söz edilemez. Diğer bir ana kıstas olan, teminat veren kimsenin bu sözleşmeyi yapmakta menfaati olduğu belirlenemediği gibi, bu husus davacı bankaca da ileri sürülüp kanıtlanabilmiş değildir. Nihayet, kişiye yönelik teminat verme amacı gerek sözleşme, gerekse garanti beyanından açıkça anlaşılmaktadır. Zira, verilen teminat, kredi sözleşmesinin müşterisi ve asıl borçlusu Hüseyin isimli kişinin borçlarım karşılamaya yöneliktir. Bağımsız ve objektif bir amaca yönelik teminat verilmiş değildir.
 O halde, tüm an" kıstasların uygulanması sonucu davalının garanti beyanı adı altındaki beyanlarının bir garanti sözleşmesi amacı ile değil, kefalet amacı ile verildiği sonucu ortaya çıkmaktadır. BK.nun 18. maddesi uyarınca da davalının bu iradesinin bir kefalet amacına yönelik olduğunun kabulü gerekir. Hiçbir menfaati olmayan, ticari bir gaye gütmeyen, sadece dostane ilişkiler nedeniyle tüketime yönelik banka kredi kartı kullanmasına imkan tanımak için verilen teminatın amacına aykırı olarak yorumlanması yasanın yukarıda anılan hükmüne aykırılık teşkil eder. Nitekim İsviçre Federal Mahkemesi de 17 Kasım 1987 de verdiği bir kararda gerçek kişiler tarafından verilen garantilerin daha ziyade kefalet olarak görünmeleri gerektiğini ifade etmiştir (Bkz. Jdt 1988 1 189 Yargıtay Kararları Işığında Kredi Kartları Prof. Dr. ..., Ticaret Hukuku ve Yargıtay Kararları Sempozyumu XIII. 1996 sh: 297).
 
 ## Yargıtay 11. HD 2024/7222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089321500)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin yüksek teknolojili makineleri üreten bir firma olduğunu, müvekkili şirket ile davalı bayii ... Teknik Dizayn Ltd. Şti. ve onun alt bayii olan davalı ... firması arasında 30.06.2015 tarihli bayiilik sözleşmesi imzalandığını, asıl bayii olan davalı ...
 
@@ -116,6 +128,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz istemlerin
 
 ## Yargıtay 6. HD 2024/4812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121174900)
+
 İlk Derece Mahkemesince, davalılardan Adım Makine İmalat Limited Şirketi'nin dava tarihinden sonra sicilden terkin edildiği ve bu davalı yönünden davadan feragat edilerek ihya davası açılmadığı için bu davalı yönünden davanın pasif husumet yokluğu yönünden usulden reddine, taraflar arasında imzalanan sözleşmenin kefaleti aşar şekilde garanti sözleşmesi niteliğine haiz olmadığı, kefalet sözleşmesi kapsamında değerlendirmesi gerekeceği ancak sözleşmenin imzalandığı tarih itibariyle yürürlükte olan BK 818 sayılı Yasa hükümleri göz önüne alındığında yasal şartları taşımadığından davalı Merkez Teknik Hırdavat Ticaret Limited Şirketinin sözleşme kapsamında bir sorumluluğu bulunmadığından anılan davalı yönünden davanın reddine karar verilmiştir.
 
 …
@@ -127,6 +141,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz istemlerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054614800)
 
 Davalı vekili cevap dilekçesinde; Davacı tarafından dava dışı ... şirketine kesildiği iddia olunan faturalar bedeli toplamı 160.064,49 TL nin ödenmemiş olması gerekçe gösterilmek suretiyle, müvekkili aleyhine garantör olduğu iddiasıyla, Denizli 2. Noterliğinin 07.06.2017 tarih ve 14523 yevmiye numarası ile haksız ve hukuka aykırı biçimde keşide olunan ödeme ihtarına cevaben, cevap metni ile itirazların bildirildiğini, ihtara cevap metninin davacı vekiline 20.06.2017 tarihinde tebliğ olunduğunu, ihtar ve ihtara cevap sonrası, davacı tarafından, müvekkili şirketle birlikte dava dışı ...
 
@@ -143,6 +159,8 @@ Kefalet sözleşmesi 6098 sayılı Kanun'un 581 ve 603 maddeleri arasında düze
 
 ## Yargıtay 11. HD 2019/5469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548795900)
+
 Davalı banka vekili, tazmini istenilen teminat mektuplarının dava dışı Argün Gıda ve Unlu Mamüller Ltd. Şti.'nin dava dışı Yeni Çağdaş İhtiyaç Maddeleri Ticaret Ltd.
 
 …
@@ -156,6 +174,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kab
 
 ## Yargıtay 19. HD 2018/552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409266000)
+
 Davalı vekili, davacının kredi kartını kullanan ...'ın imzalamış olduğu sözleşmede kefil olduğunu, sözleşmeye ek olarak davacının imzaladığı garanti taahhütnamesi ile limitle bağlı olmaksızın kefilliği kabul ettiğini, sözleşmenin, yapıldığı tarihte yürürlükte olan hükümlere uygun olduğunu, zamanaşımının 20 yıl olduğunu belirterek, davanın reddini talep etmiştir.
 
 Mahkemece yapılan yargılama, toplanan delillere ve benimsenen bilirkişi raporlarına göre; alacaklı tarafın öncelikle asıl borçluyu takip ederek yapılan işlemin semeresiz kalması halinde kefile yönelmesi gerektiği, dosyada mevcut takip dosyasına göre borçlu ile birlikte doğrudan davacı kefil hakkında da icra takibi başlatıldığı, ilgili yasal şartın yerine getirilmediğinin anlaşıldığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -167,6 +187,8 @@ Davalı ile dava dışı ... arasında düzenlenen kredi kartı üyelik sözleş
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün gerekçesi düzeltilerek ONANMASINA …
 
 ## Yargıtay 11. HD 2017/5574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377640600)
 
 Davacı vekili, turizm acenteliği ve yatırım alanında faaliyette bulunan müvekkili ile davalı ve dava dışı ... Tic. Ltd.
 
@@ -187,6 +209,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 11. HD 2014/8141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101908800)
+
 Davacı vekili, davalının müvekkili şirketin acenteliğini yürütmekte olduğunu, yapacağı her türlü acentelik faaliyetlerinden dolayı müvekkilinin muteber ve kati delil teşkil eden defter ve kayıtlarından doğan ve doğacak bilimum borçlarının ve yükümlülüklerinin tamamından sorumlu olduğunu, davalıların söz konusu acentelik sözleşmesinin eki olan Beyoğlu 43. Noterliği'nin 09/09/2008 tarih, ... yevmiye numaralı Garanti Sözleşmesi uyarınca, acentenin doğacak tüm borçlarına garantör olduklarını ve acentelik faaliyetlerinden doğacak borç ve yükümlülüklerden sorumlu olacaklarını kabul ve imza ettiklerini, davalı C.Sigorta Aracılık Hizmetleri-Ö..
 
 …
@@ -204,6 +228,8 @@ Tarafların imzasını taşıyan 09.09.2008 tarihli sözleşme 818 sayılı BK'n
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davacı vekilinin sair, davalı Ö.. C.. Aracılık Hizmetleri-Ö.. C.. vekilinin tüm temyiz itirazlarının REDDINE, (2) nolu bentte açıklanan nedenle davacı vekilinin temyiz itirazının kabulü ile hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/1404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111099600)
 
 Davacı vekili, müvekkilleri arsa sahipleri ile davalı şirket arasında arsa payı karşılığı inşaat sözleşmesi yapıldığını, davalı M..
 

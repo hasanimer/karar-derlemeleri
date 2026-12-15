@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2026/741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203087500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 01.12.2006-01.08.2022 tarihleri arasında kesintisiz olarak konfeksiyon makine ustası olarak çalıştığını, aylık ücretlerinin asgari ücret üzerinden gösterildiğini, yıllık ücretli izinlerin hepsinin kullandırılmış gibi imzasının alındığını, iş sözleşmesini haklı nedenlerle feshettiğini, ödenmeyen ücret alacakları olduğunu iddia ederek kıdem tazminatı, yıllık ücretli izin, asgari geçim indirimi alacağı, fazla çalışma ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -43,6 +45,8 @@ Ayrıca hükme esas alınan bilirkişi raporunda; yıllık ücretli izin defteri
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/8091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204014400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin sendika üyesi olduğunu, toplu iş sözleşmesinden yararlandığını, 2015 yılından iş sözleşmesinin haksız bir şekilde feshedildiği 12.05.2020 tarihine kadar önce muavin daha sonra şoför olarak çalıştığını, açtıkları işe iade davasında davanın kabulüne karar verildiğini ve kararın kesinleştiğini, müvekkilinin 06.40-20.30/21.00 saatleri arasında çalıştığını, nöbetçi yazıldığı haftalarda saat 00.30'a kadar çalıştığını, davalının müvekkiline çalışmasının 08.30'da başlayıp 17.30'da sona erdiğini gösteren, her işçi için aylık hazırlanan imza föylerini imzalattığını, müvekkilinin bunların ne kadarında imzası olduğunu bilmediğini, imzalamaması hâlinde işten çıkartılacağı yönünde tehditle karşılaştığı için bu belgeleri imzaladığını, davacının iş sözleşmesi feshedilmeden tehdit edildiğini sendika temsilcisine bildirdiğini, şoför olarak çalıştırıldığı dönemde toplu iş sözleşmesinden kaynaklanan sorumluluk tazminatının ödenmediğini, müvekkilinin sadece 42 gün yıllık ücretli izin kullandğını, haftada 6 gün çalıştığını, ayda bir kez pazar günleri çalıştığını, dinî bayramların ilk günü hariç ulusal bayram ve genel tatil günlerinde çalıştığını, iş
 güvencesi tazminatı alacağı bulunduğunu ileri sürerek kıdem tazminatı, ihbar tazminatı, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil, yıllık ücretli izin ile toplu iş sözleşmesinden kaynaklanan ödenmeyen ek kazançların ve iş güvencesi tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -69,6 +73,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/4221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173158800)
+
 Davacı vekili dava dilekçesinde; ZMMS poliçesi bulunmayan araç sürücüsünün asli kusurlu olduğu 06.07.2021 tarihli trafik kazasında motosiklet sürücüsü olan davacının yaralanarak malul kaldığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak davası olarak şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile tahsilini talep etmiştir.
 
 …
@@ -85,6 +91,8 @@ Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 12. CD 2024/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020620600)
+
 Buna göre; taksirle işlenen suçlardan dolayı kusurluluk değerlendirmesinin mahkeme hâkimi tarafından yapılabileceği, bilirkişi raporlarının mahkemeyi bağlayıcı değil, delilleri değerlendirme vasıtalarından biri olduğu, mahkemelerin gerekçelerini açıklamak suretiyle bilirkişi raporlarına itibar edip etmeme hususunda takdir ve değerlendirme hakkını haiz bulunduğu, bilirkişi tarafından kusurluluk konusunda yapılan değerlendirmenin hâkimi bağlayıcı bir yönünün bulunmadığı, meydana gelen olay nedeniyle şüphelinin kusur durumunun mahkemesince takdir ve değerlendirilmesi gerektiği gözetilmeden, kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın kabulü yerine yazılı şekilde reddine karar verilmesi Kanun’a aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
 
 …
@@ -92,6 +100,8 @@ Buna göre; taksirle işlenen suçlardan dolayı kusurluluk değerlendirmesinin 
 Kozan Sulh Ceza Hâkimliğinin 03/04/2023 tarihli ve 2023/539 değişik iş sayılı kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985504300)
 
 Davacı vekili; müvekkillerinin oğlu ...'in 05.01.2013 tarihinde davalıya ait ...adlı ... yerinden torpil diye adlandırılan patlayıcı maddeyi satın aldığını, küçük ...'in davalıdan aldığı torpili evinin önünde patlatmak istediğini, torpil maddesinden birini ateşlediğini ve uzağa fırlattığını, diğer torpilin yanmadığını bunun üzerine ...'in torpilin düştüğü yere gittiğini, torpili yerden almadan tekrar kibrit ile ateşlediğini, torpili ateşledikten sonra kalkmaya fırsat bulamadan torpilin patladığını, patlama sonucu ...'in sol gözünü kaybettiğini, müvekkillerin oğlu ...'in olay tarihinde 13 yaşında olduğunu, proteknik maddelerin kırtasiyelerde satışının yasak olduğunu, davalının bu satış yasağına uymadığını, 13 yaşındaki küçüğe patlayıcı madde satarak dava konusu olayın meydana gelmesine sebebiyet verdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 60.000,00 TL maddi tazminat ile manevi üzüntülerinin bir nebze olsun giderilebilmesi için 40.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -109,6 +119,8 @@ Yukarıda açıklanan sebeplerle mevcut durum itibariyle bilirkişi raporu alın
 
 ## Yargıtay 12. CD 2023/2249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915344300)
+
 Her ne kadar soruşturma ve kovuşturma aşamasında alınan bilirkişi raporlarında, sanık ...'e asıl işveren sorumlusu olarak saha ve yol güvenliğini, aydınlatmayı ve trafik güvenliğini yeteri kadar sağlanıp sağlanmadığını kontrol etmeyen veya ettirmediğinden kusur izafe edilmiş ise de, mahkeme hakiminin bilirkişi raporu ile bağlı olmadığı ve taksirle işlenen suçlardan dolayı kusurluluk değerlendirmesinin mahkeme hakimi tarafından da yapılmasının yerinde olacağı, bilirkişi raporlarının mahkemeyi bağlayıcı değil, delilleri değerlendirme vasıtalarından biri olduğu, mahkemelerin gerekçelerini açıklamak suretiyle bilirkişi raporlarına itibar edip etmeme hususunda takdir ve değerlendirme hakkına haiz bulunduğu, buna göre Ankara parkları, yeşil alanları, piknik alanları, mezarlıkları, barajları bitkisel, yapısal, tesisat, elektrik, bakım onarım işi bünyesinde muhtelif bölgelerde bulunan park, refüj ve yan bantların bakım onarım işinin sanığın genel müdürü olduğu ... Ankara Altınpark işletmeleri LTD. ŞTİ. tarafından alt yüklenici ... İnşaat Peyzaj Nakliye San. ve Tic. LTD.
 ŞTİ. şirketine verildiği, sürücü ...'in sevk ve idaresindeki araçla, olay yerine orta refüj düzenlemesi için yola taşacak şekilde bırakılmış 4-5 metre yükseklikteki toprak yığına çarptığı, sanığın asıl işveren ...'nın genel müdürü olarak organizasyon şemasına göre yetki ve sorumluluğu devrettiği birçok müdürlüğün (personelin) bulunduğu, sanığın Ankara sınırları içerisinde yapılan tüm işleri kontrol etmesi ve denetimi altında tutmasının mümkün bulunmadığının anlaşıldığı ayrıca ... tarafından ihale ile (alt) yüklenici ... İnşaat Peyzaj Nakliye Sanayi ve Ticaret Ltd. Şti.'ye verilmiş olduğu, sözleşme, idari ve teknik şartnamede yüklenicinin sorumluluk alanlarında bulunan ve can ve mal kaybına veya yaralanmalara sebep olacak her türlü onarımı veya imalatları ivedilikle ve herhangi bir uyarı beklemeden yapacak olduğu ile iş sağlığı ve iş güvenliği önlemlerini de almakla yükümlü olduğu hususlarına yer verildiği dikkate alındığında; Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesinin, 28.01.2021 gün ve 2019/5351 E.
 2021/164 K. sayılı kararı ile yüklenebilecek kusur bulunmadığından sanık ... hakkında beraat kararı verilmesinde isabetsizlik bulunmadığı anlaşılmış ve hükümde hukuka aykırılık bulunmamış olup, katılanlar vekilinin sanığın kusurlu olduğuna, beraatine karar verilmesinin hakkaniyete uygun olmadığına ilişkin temyiz sebepleri yerinde görülmemiştir.
@@ -118,6 +130,8 @@ Her ne kadar soruşturma ve kovuşturma aşamasında alınan bilirkişi raporlar
 Gerekçe bölümünde açıklanan nedenlerle, Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesinin, 28.01.2021 gün ve 2019/5351 E. 2021/164 K. sayılı kararında katılanlar vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun’un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302 nci maddesinin birinci fıkrası gereği, Tebliğnameye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 6. HD 2022/4875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846181600)
 
 Davacı şirket vekili, davacının inşaat sektöründe havalandırma, ısıtma, soğutma ve yangın sistemleri kurulması gibi genellikle üstyapı projelerinde faaliyet gösterdiğini, ekonomik durgunluktan ve döviz kurundaki artışlardan olumsuz etkilendiğini, kısa vadede borçlarını ödemede zora düştüğünü ileri sürerek, konkordato geçici mühleti verilmesini ve akabinde konkordatonun tasdikini talep ve dava etmiştir.
 
@@ -132,6 +146,8 @@ HMK'nın 266/1. maddesi "Mahkeme, çözümü hukuk dışında, özel veya teknik
 SONUÇ: Yukarıda açıklanan nedenlerle, Ankara Bölge Adliye Mahkemesi 23.Hukuk Dairesi kararı usul ve yasaya aykırı görüldüğünden BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737605200)
 
 Davacı vekili, davalının, kendisine ait kredi kartı kullanılarak internet bankacılığı yoluyla toplam 2.337,55 TL fatura bedelinin haksız olarak kartından tahsil edildiği iddiası ile bu bedelin iadesi için Tüketici Hakem Heyeti Başkanlığı'na başvurduğunu, hakem heyeti tarafından talebin kabul edilerek bedelin iadesine karar verildiğini, bankanın gerçekleşen işlemde kusurunun bulunmadığını, bu kararın hatalı olduğunu belirterek hakem heyeti kararının itirazen incelenerek iptalini talep ve dava etmiştir.
 
@@ -153,6 +169,8 @@ SONUÇ : Yukarıda belirtelen nedenlerle Adalet Bakanlığı'nın 6100 sayılı 
 
 ## Yargıtay 3. HD 2021/11192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716086500)
+
 Davalı, davanın reddini dilemiştir.
 
 İlk derece mahkemesince; taraflar arasında 07/06/2018 tarihli kömür ısınma amaçlı tip-1 (alt ışıl işlem değeri en az 6200kcal/kg) mal alımına ilişkin sözleşme imzalandığı, sözleşmeye konu 2.476 ton kömürün davalıya teslim edildiği, teknik şartnameye göre kömürün alt ısıl değerinin( kuru bazda) 6200kcal/kg, kül oranının en az %18, kükürt oranının en çok %1, toplam nem miktarının (orjinalde) %11 olması gerektiği, mahkemece alınan numune alt ışıl işlem değerinin (kuru bazda) 2616 cal/g, kükürt değerinin %4,83, nem miktarının %2,01 ve kül değerinin birim orjinal bazda % 53,53 olduğu, kömürün nem oranında bir sorun bulunmadığı, diğer teknik özelliklerin teknik şartnamede belirtilen özellikleri taşımadığı, kömürün uygun depolanmaması halinde nem değerinde sıkıntılar çıkacağı ve bunun da kömürün kendiliğinden yanmasına sebep olacağı, 16/10/2019 havale tarihli bilirkişi raporunda da kül ve kükürt miktarının depolama şartlarından etkilenmeyeceğinin belirtildiği, yine 07/08/2019 havale tarihli bilirkişi raporunda mahkemece alınan kömür numunesinin yerli kömür özelliği gösterdiğinin belirtildiği, sözleşmeye konu edimlerin teknik şartname ve sözleşmeye uygun ifa edilmediği gerekçesiyle,
@@ -170,6 +188,8 @@ Ne var ki, yargılama sırasındaki rapor ile delil tespiti dosyasındaki rapor,
 SONUÇ: Yukarıda birinci bentte açılanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi gereğince temyiz olunan bölge adliye mahkemesi kararının kaldırılmasına …
 
 ## Yargıtay 3. HD 2021/9358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694558500)
 
 Davalılar; davacının ayıp ihbar yükümlülüğünü yerine getirmediğini, ayrıca herhangi bir ayıp ya da eksik işin de bulunmadığını savunarak, davanın reddini dilemişlerdir.
 
@@ -193,11 +213,15 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların sair temyi
 
 ## Yargıtay 12. CD 2021/3572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666376200)
+
 Hakimin bilirkişi raporunda belirtilen kusurla bağlı olmadığı, kusur tayinini kendisinin yapması mümkün ise de dosyadaki bilgi ve belgelerden sanığın katılanların iddia ettiği yerden çıkış yaparak kazaya sebep olduğuna ilişkin kesin ve inandırıcı delil bulunmadığı ve şüpheden sanık yararlanır ilkesi göz önünde bulundurularak sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi, …
 
 Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/7792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625933800)
 
 Davacı; asıl dava dilekçesinde; davalı kurum ile yapılan sözleşme kapsamında sağlık hizmeti verdiğini, kurum tarafından 27 hasta bakımından hastanın yatarak tedavi görmediği halde yatış gösterilerek kuruma fatura edildiği iddiasıyla aleyhine toplamda 216.000 TL tutarında cezai işlem düzenlendiğini, ve 223.539,84 TL tutarında kesinti uyguladığını, kurum işlemine konu tedavilerin hastaların geçireceği operasyonlar öncesinde tespit edilen riskler doğrultusunda gerçekleştirildiğini, operasyon sırasında ya da sonrasında yapılmadığını ve paket ücretine dahil olmadığını, bu nedenle ayrıca fatura edildiğini, 27 adet hasta için açıkça kuruma açıklama yapılmasına rağmen savunmasının dikkate alınmadığını belirterek, kurumun kesinti işleminin iptalini istemiştir.
 

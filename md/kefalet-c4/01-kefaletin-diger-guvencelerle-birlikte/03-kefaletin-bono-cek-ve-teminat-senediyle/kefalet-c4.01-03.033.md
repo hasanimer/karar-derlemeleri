@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/1601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712129200)
+
 İİK 72/5. maddesinde davanın borçlu lehine hükme bağlanması halinde borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verileceği ve takdir edilecek zararın, haksızlığı anlaşılan takip konusu alacağın "yüzde yirmisinden" aşağı olamayacağının düzenlendiği, mahkeme gerekçesinde asıl borçlunun finansal kiralama sözleşmesinden kaynaklanan borcu bulunmamasına rağ- men finansal kiralama konusu malın satın alınmaması nedeniyle sözleşmeye aykırı şekilde borç oluşturularak davacı ve dava dışı asıl borçlu ile kefiller hakkında takip başlattığı belirlenmiş ve davalıya borçlu olmadıklarının tespit edildiği, 2- Nitekim davalının sunduğu belgelerden borcun, aracın 2013 senesine ait MTV ve bunu tahsil etmek için yapılan işlemlere ait olduğu anlaşıldığı, oysa Beyoğlu ...
 Noterliği'nin 15/08/2005 tarihli, ... yev. no ile tasdik edilen ve yürürlüğe giren finansal kiralama sözleşmesinin 4 yıllık olup borcun tahakkuk ettirildiği 2013 senesinde çoktan sona ermiş olduğu,, satın alma opsiyonunun da kullanılmadığı, bu hususların tacir olan davalı kiralayan tarafından da çok iyi bilindiği, ayrıca davalının bizzat sunduğu cari işlemler bakiye raporunda da 30/03/2010 tarihi itibarı ile bakiyenin -0- olduğunun gözüktüğü, 3- Burada kiralama şirketince hataen yapılan bir işlemin söz konusu olmadığı, kiralama şirketinin, sözleşme sona ermesine, asıl borçlu satın alma opsiyonunu kullanmamasına rağmen ve üstelik kendi sundukları raporlarda dahi sözleşme hitamından sonra -2010 itibarı ile- kiralayanın borcu -0- gözükmesine rağmen;
 
@@ -54,6 +56,8 @@ Bu itibarla, mahkemece protokole konu şirketin ...................... kredi kar
 
 ## İzmir BAM 22. HD 2021/1251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686452800)
+
 Davacı vekili, müvekkilinin 76 yaşında olup uzun zamandır alzheimer hastası olduğunu, ayırtım gücüne sahip olmayan bir çocuktan farksız olduğunu, 11.04.2013 tarihinde ... isimli şahsın (davacının oğlu ...'ün arkadaşı) davalı kooperatiften 160.000,00 TL tutarında kredi aldığını, 17.04.2013 tarihinde ... ve annesinin ...'nin bu borcu için kefil olduğunu, aynı zamanda müvekkiline ait olan... ili ... ilçesi ... Mahallesi ... ada ... parselde kayıtlı taşınmaz üzerine borçlu ...'ın kullandığı ve kullanacağı tüm krediler için 80.000,00 TL ipotek hakkı tesis edildiğini, ...'ın kredi borcunu ödememesi üzerine 05.12.2013 tarihinde İzmir 27.
 
 …
@@ -75,6 +79,8 @@ Dava; davacı kefil tarafından davalı kooperatife karşı dava dışı koopera
 …
 
 ## İstanbul BAM 12. HD 2021/1251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677233100) ⚠ Bedesten künyesindeki karar tarihi (02.09.2021) metindeki hüküm tarihiyle (01.09.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağa dayalı takibe yönelik itirazın iptali istemine ilişkindir.
 
@@ -110,6 +116,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Adana BAM 9. HD 2021/1156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695926000)
+
 Davalı vekili cevap dilekçesi ile; davacı tarafın takip dayanağı yapılan senedin teminat senedi olduğuna ilişkin iddiasının soyut bir iddia olduğunu, somut hiçbir delile dayandırılmadığını, davacı tarafın iddiasını yazılı delil ile ileri sürmesi gerektiğini, takip dayanağı yapılan senedin, T.T.K 776/b maddesinde öngörülen kayıtsız şartsız bir bedeli ödeme vaadi taşıdığını ve bu nedenle davacının davasının reddi gerektiğini, takip dayanağı yapılan senet ile davacı tarafın ilşkilendirmeye çalıştığı Genel Kredi Sözleşmesine bakıldığında davalı tarafın genel kredi sözleşmesinde kefil, takip dayanağı yapılan senette ise avalist olduğunu bu nedenle dava tarafın iddialarını kabul etmediklerini davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -132,6 +140,8 @@ Dairemizce alınan ... tarihli bilirkişi ek raporu ile; ... İnş. ve Tic. A.Ş
 
 ## İstanbul BAM 14. HD 2021/1125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686045200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı birlikte değerlendirildiğinde:araflar arasındaki kredi ilişkisi nedeniyle davalı tarafın elinde bulunan tedavüldeki çek yaprakları ile ilgili sorumluluk miktarından kaynaklanan 27.690 TL Gayri Nakdi kredi borcunun depo edilmesi talebine ilişkin davadır. Davacı bankanın Gayrettepe Ticari Merkez Şubesi tarafından ...
 
 …
@@ -144,6 +154,8 @@ Somut olay açısından, az yukarıda bahsi geçen kefalet sözleşmesinde kefal
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalılar vekilinin istinaf başvurusunun kısmen kabulü ile HMK'nın 353/1.b.2. maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2021/1105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672172000)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece, asıl borçluya kat ihtarı tebliğ edilmeden evvel kefile tebligat yapıldığı, bu nedenle davalının usulüne uygun temerrüte düşürülmediği, takipte istenen temerrüt faizinin haksız olduğu, davacının takip tarihine kadar akdi faize hak kazandığı, bu miktarın da asıl alacağa eklendiği, davalının sadece ödenmeyen asıl alacak ve ihtiyati hacizle ilgili masraf kalemi yönünden takipten sorumlu olacağı, bu durumda davacı bankanın temerrüt faizine hak kazanamayacağı, kredi sözleşmesinden kaynaklanan alacakların likit olduğundan bu miktar üzerinden inkar tazminatına hükmedildiği gerekçesiyle davanın kısmen kabulüne, takibin 1.341.651,01-TL asıl alacak, 606-TL ihtiyati haciz vekalet ücreti toplamı 1.342.257,01 TL üzerinden ve sadece asıl alacağa takip tarihinden itibaren ve takip talebinde istenen faiz cins ve oranında faiz uygulanmak suretiyle devamına, asıl alacağın % 20'si oranında icra inkar tazminatının davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
@@ -158,6 +170,8 @@ Her ne kadar mahkemece alınan bilirkişi raporu ile Dairemizce alınan bilirki�
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul Anadolu 7.Asliye Ticaret Mahkemesi'nin 24/12/2020 Tarih 2019/102 Esas 2020/725 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA;"Davanın KISMEN KABULÜNE; Davalının İstanbul Anadolu ...İcra Müdürlüğünün ... esas sayılı takibine yönelik itirazının KISMEN İPTALİNE; takibin 1.341.651 …
 
 ## İstanbul BAM 43. HD 2021/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686735100)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece toplanan deliller ve alınan en son alınan bilirkişi raporuna göre, davalı şirket ile banka arasında imzalanan 12/09/2010 tarihli ve 2.000.000 TL bedelli genel kredi sözleşmesine ve limit artımı ile birlikte toplam 2.550.000,00 TL tutarlı sözleşmeye diğer davalının müteselsil kefil olduğu, banka tarafından bu sözleşmeler kapsamında beş ayrı proje bazında 2.400.000 TL kredi kullandırıldığı,kredi geri ödemesinin 12 ay eşit taksitte 2.706.767,37 TL olarak yapılacağının kararlaştırıldığı, takipte istenen alacağın 29.000 TL'sinin çek yaprağı sorumluluk bedelinden kaynaklandığı ancak hangi hesaptan verilen hangi seri numaralı çek yapraklarının blokesinin istendiğinin belgeledirilmediği, bu nedenle çek yaprakları ile ilgili talebinin yerinde görülmediği, hesap kat tarihi itibarıyla henüz vadesi gelmemiş taksitlerin içinde ana paradan ayrı olarak faizin ve gider vergisinin bulunduğu, banka tarafından vadesi gelmeyen taksitler yönünden de, ana para dışında fer'ilerinin de istendiği, oysa vadesi gelmeyen taksitler yönünden faiz ve fer'ilerinin istenemeyeceği, bu durumda vadesi gelmeyen taksitlerin ana paraları dikkate alındığında takip tarihi itibarıyla bankanın 1.839.241,37 TL
@@ -174,6 +188,8 @@ Henüz vadesi gelmeyen taksitler yönünden kar payı ve gider vergisinin istene
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685219400)
 
 Taraflar arasında imzalanan Borç Tasfiye Sözleşmesindeki ödeme planına uyulmaması ve bu surette sözleşmenin ihlal edilmesi nedeniyle yine aynı sözleşmenin 6.maddesi uyarınca artık davalı bankanın alacağını genel kredi sözleşmesi hükümlerine göre isteyebilecek olmasına göre, banka alacağının tespitinde genel kredi sözleşmesindeki akdi ve temerrüt faiz oranlarının esas alınması gerekir. Ancak taraflar arasındaki borç tasfiye sözleşmesi, 22/01/2013 tarihli kat ihtarına konu borcun tasfiyesine yönelik olduğu gibi İstanbul ... İcra Dairesinin ... esas sayılı dosyasında da 22/01/2013 tarihli kat ihtarına konu Dövize Endeksli USD ve Euro Taşıt Kredisinden kaynaklanan alacağın tahsili istenmiştir. Anılan icra takibinde, genel kredi sözleşmesine göre belirlenen yıllık % 90 oranından daha az oran üzerinden faiz isteminde bulunulduğu görülmektedir. Nitekim takip konusu USD endeksli krediler için kat ihtarı tarihi 22/01/2013'ten, 02/07/2013 tarihleri arasında ve takip tarihi olan 03/07/2013 ve sonrasında yıllık %48, Euro Dövize Endeksli Taşıt kredisi için ise yıllık % 22 oranında temerrüt faizi talep edilmiştir.
 Bu durumda banka alacağının tespitinde, takip konusu krediler yönünden 22/01/2013 tarihine kadar genel kredi sözleşmesindeki faiz oranları, bu tarihten sonra ise taleple bağlılık ilkesi gereğince, icra takibinde istenen faiz oranlarının uygulanması gerekir. Başka bir anlatımla davalı bankanın ihtiyati haciz isteminde bulunduğu 26/06/2013 tarihi itibarıyla alacağı tespit edilirken, 22/01/2013 tarihine kadar genel kredi sözleşmesine göre belirlenen akdi ve temerrüt faiz oranlarının uygulanması gerekmekte olup, sadece takip konusu yapılan krediler bakımından 22/01/2013 tarihine kadar genel kredi sözleşmesindeki faiz oranları, bu tarihten sonra ise icra takibinde talep ettiği faiz oranlarını aşmayacak şekilde faiz uygulaması yapılmak suretiyle hesaplama yapılması gerekirken mahkemece, banka alacağının tespitinde borç tasfiye sözleşmesindeki miktar ve bu sözleşmedeki yıllık % 15 olarak belirlenen faizin % 50 fazlası olan % 22.5 oranında faiz uygulanmak suretiyle hesaplama içerin ikinci rapora itibar edilerek karar verilmesi doğru görülmemiştir.

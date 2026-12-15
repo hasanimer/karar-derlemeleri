@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 9. D. 2005/622 E., 2006/3714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17276300)
+
 İstemin Özeti : Marangozluk yapan davacının, inşaat ruhsatı olmayan konut yapı kooperatifine düzenlediği faturalarda katma değer vergisi hesaplamadığından bahisle 1999/Haziran, Aralık, 2000/Aralık, 2001/Haziran, Ağustos, Eylül, Aralık dönemleri için re'sen tarh edilen vergi ziyaı cezalı katma değer vergisinin kaldırılması istemiyle açılan davayı; 3065 sayılı Katma Değer Vergisi Kanununun 1.1.1998 tarihinden geçerli olmak üzere 29.7.1998 tarihinden itibaren yürürlüğe giren geçici 15. maddesinde, bu Kanunun yayımlandığı tarihten önce bina inşaat ruhsatı alınmış olan inşaatlara ilişkin olarak; konut yapı kooperatiflerine yapılan inşaat taahhüt işleri ile sadece 150m²yi aşmayan konutlara münhasır olmak üzere kanunla kurulmuş sosyal güvenlik kuruluşları ve belediyelere yapılan inşaat taahhüt işlerinin katma değer vergisinden müstesna olduğunun belirtildiği, olayda, arsa sahipleri ile ... Kooperatifi arasında 27.1.1995 tarihinde kat karşılığı inşaat sözleşmesi imzalandığı, inşaat ruhsatlarının 13.12.1995 ve 25.7.1996 tarihli olduğu, ruhsatlarda yapı sahibinin adı bölümünde arsa sahiplerinin isimleri ile kooperatif başkanının isminin yazdığı, yapı müteahhidinin adı bölümünde ise ...
 Kooperatifi adının yazdığının tespit edildiği, yukarıda anılan Kanunun ilgili hükmü ile bu Kanunun yayımlandığı tarihten önce bina inşaat ruhsatı alınmış olan inşaatlara ilişkin olarak konut yapı kooperatifine yapılan inşaat taahhüt işlerinin istisna kapsamında bulunduğu kuralının getirildiği, inşaat ruhsatının konut yapı kooperatifi adına alınmasının koşullar arasında sayılmadığı, istisnadan yararlanabilmek için, Kanunun yayımı tarihinden önce inşaata ruhsat alınmasının icap ettiği, olayda da, inşaat ruhsatlarının Kanunun yayımı tarihinden önce 13.12.1995 ve 25.7.1996 tarihlerinde alındığı, bu nedenle yapılan cezalı tarhiyatta isabet görülmediği gerekçesiyle kabul eden …
 
@@ -34,6 +36,8 @@ Dayandığı hukuki ve kanuni nedenlerle gerekçesi yukarıda açıklanan Vergi 
 
 ## Yargıtay 23. HD 2015/4978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203690200)
+
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; ... 6.
 
 …
@@ -46,9 +50,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davalarda davacı v
 
 ## Yargıtay 4. HD 2013/4988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/265033300)
+
 Uyuşmazlık Kooperatif Hukuku'nun uygulanmasından ve bu maksatla ihraç kararlarının değerlendirilmesi ile ilgili olduğuna göre, temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 23.Hukuk Dairesine aittir. Ne var ki aynı dairece de görevsizilik kararı verildiğinden dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmektedir.
 
 ## Yargıtay 23. HD 2013/4559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/494201200)
 
 1163 sayılı Kooperatifler Kanunu’nun kuruluş amacı dikkate alındığında üye olan davalı-karşı davacının istifa tarihine kadar doğan borçlarından sorumlu olduğunun kabulü gerekmektedir.
 Bu durumda davalı-karşı davacının ileri sürdüğü tapu iptal talebi ile çıkma payı taleplerinin ayı ayrı davaların konusu olduğu, öncelikler çıkma payı ile ilgili talebin değerlendirilmesi bundan sonra oluşan duruma göre gerekirse kooperatif tarafından tapu iptal tescil davası açılabileceği, zira dosyadaki belgelerden davacıya isabet eden dairenin tapusunun ....09.2008 tarihinde davalı adına tescil edildiği, asıl davanın 03.06.2010’da alacak davası, birleşen davanın da ....08.2010’da üyelikten istifanın tespiti davası olarak açıldığı anlaşıldığından ve asıl davada davalı üyeden aidat borcu yanında genel kurullarda alınan kararlar gereği hesap edilen faiz borcu da talep edildiğinden ve genel kurullarda gecikme halinde alınması kararlaştırılan gecikme zammı temerrüt faizi niteliğinde olduğu, 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı TBK'nın 120/.... maddesine göre sözleşme ile kararlaştırılarak yıllık temerrüt faiz oranı .... fıkrada belirlenen yıllık faiz oranının %100 fazlasını aşamayacak olup 6100 sayılı Kanun'un .... maddesine göre, TBK'nın temerrüt faizine ilişkin 120. maddesi görülmekte olan davalarda da uygulanacağından, anlatılan gerekçelerle yerinde olmayan Dairemizin
@@ -58,6 +66,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle asıl dava davac
 
 ## Yargıtay 17. HD 2013/3096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548348300)
+
 Dava, tapu iptali ve tescili istemine ilişkindir.
 
 …
@@ -65,6 +75,8 @@ Dava, tapu iptali ve tescili istemine ilişkindir.
 Somut olayda, davacı ... Ağaç işleri Konut Yapı Kooperatif Başkanlığı, 25.03.1963 de tespiti kesinleşen ve bilahare davacı ile davalılara intikal eden dava konusu taşınmazlarda mükerrer kayıtların bulunduğunu ileri sürerek, tapularının iptali ile ... ada 1 ve ... ada 1 parsel sayılı taşınmazlar ile birlikte tapuya tescilini isteyerek,mülkiyet hakkına yönelik olarak tapu iptali ve tescili isteminde bulunmuştur. Her ne kadar yargılama sırasında davalı olduğundan söz ederek kadastro yenileme çalışması yapılmış ise de ,dava mülkiyete dayalı olarak açılmış olup, yenileme çalışmasına yönelik bir itiraz söz konusu değildir. Bu durumda uyuşmazlığın Kayseri Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 23. HD 2012/5064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551036900)
 
 Davacı vekili, müvekkilinin davalıların yönetim kurulu üyesi olduğu dava dışı.... Konut Yapı Kooperatifi'nden, düzenlenen bir protokol ile daire satın aldığını, protokolün davalı ... tarafından imzalandığını ve müvekkilinin 06.07.1999 tarihli yönetim kurulu kararı ile dava dışı kooperatif üyesi olduğunu, müvekkilinin üzerine düşen tüm edimleri yerine getirmesine rağmen, kendisine taahhüt edilen taşınmazın teslim edilmediğini, bu nedenle cezai şartın tahsili için kooperatif aleyhine ... 2.
 
@@ -82,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2012/3934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/43412800)
+
 Davacı vekili, müvekkilinin davalı kooperatifçe inşa edilen konutlardan C Blok zemin kat 4 nolu dairenin 2.250,00 TL bedelle satın alarak yönetim kurulunca kooperatife şartlı ortak olarak kabul edildiğini, sözleşmeyle kararlaştırılan miktarı kooperatifin hesabına yatırdığını, yönetim kurulunca müvekkilinin anılan daire için ortaklığa kabul edilmesine rağmen yeni yönetimin müvekkilinin ortaklığını kabul etmediğini, satılan daireyi sözleşmedeki şartlarda müvekkiline teslim etmediğini ileri sürerek, müvekkilinin ortaklığının tespitine, dairenin tapu kaydının iptali ile müvekkili adına tesciline, olmadığı takdirde dairenin rayiç bedeli karşılığı şimdilik 10.000,00 TL’nin temerrüt faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının, müvekkili kooperatifin ortağı olmadığını, kooperatife aidat ödemediğini, kooperatifle davacı arasında geçerli bir ortaklık ilişkisi bulunmadığı gibi taşınmazın da davacıya satılmadığını savunarak, davanın reddini istemiştir.
@@ -98,6 +112,8 @@ Davacıya daire tahsis edildiğinin anlaşılması halinde, davacının, koopera
 S o n u ç: Yukarıda (1) (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına (BOZULMASINA)
 
 ## Yargıtay 23. HD 2012/2574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534343300)
 
 Davacı vekili, müvekkilinin, davalı kooperatif ortaklarından...'in ortaklık payını 23.11.2004 tarihinde tüm aktif ve pasifiyle birlikte devir aldığını, davalı kooperatifin yönetim kurulunun 24.01.2004 tarihli kararıyla pay devrinin onaylanarak müvekkilinin ortaklığa kabul edilmesine rağmen müvekkilinin dairesinin teslim edilmediğini ileri sürerek, müvekkilinin kooperatifin ortağı olduğunun tespitine, 99 numaralı parsel üzerinde inşa edilen C blok 5 numaralı dairenin müvekkiline teslimine, teslim mümkün olmadığı takdirde dairenin dava tarihindeki değerinin tespiti ve tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -121,6 +137,8 @@ SONUÇ: Yukarıda (1), (2), (3) numaralı bentlerde açıklanan nedenlerle daval
 
 ## Yargıtay 23. HD 2012/2361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533016200)
+
 Davalı vekili, davacılar ile müvekkili kooperatif arasında geçerli bir sözleşme bulunmadığını, davacının ödemelerinin kooperatif kayıt ve defterlerinde görünmediğini, önceki yönetim kurulunun yaptığı usulsüzlükler nedeniyle yargılandıklarını savunarak, davanın reddini istemiştir.
 
 …
@@ -133,6 +151,8 @@ Her iki davacı dava konusu konut üzerinde tahsis hakkına sahip olduğunu beli
 SONUÇ: Yukarıda (1), (2), (3), (4) numaralı bentlerde açıklanan nedenlerle esas ve birleşen davada davalı vekilinin ve feri müdahiller vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533022500)
 
 Davalı vekili, davacılar ile müvekkili kooperatif arasında geçerli bir sözleşme bulunmadığını, davacının ödemelerinin kooperatif kayıt ve defterlerinde görünmediğini, önceki yönetim kurulunun yaptığı usulsüzlükler nedeniyle yargılandıklarını savunarak, davanın reddini istemiştir.
 
@@ -153,6 +173,8 @@ Dairemize intikal dosyalardan davalı kooperatife yönelik benzer iddialarla ço
 SONUÇ: Yukarıda (1), (2), (3), (4) ve (5) numaralı bentlerde açıklanan nedenlerle asıl ve birleşen davada davalı kooperatif ve birleşen davanın davacısı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/2163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532553000)
 
 Davacı vekili, müvekkilinin, davalı kooperatif tarafından inşa edilen A blok 1 numaralı işevi için yönetim kurulu kararıyla kooperatife peşin ödemeli ortak olarak alındığını, bedeli peşin ödediğini, işevinin tamamlanmış haliyle teslim edilmesi gerekirken teslim edilmediğini ileri sürerek, müvekkilinin kooperatifin ortağı olduğunun tespitine, diğer ortakların varsa işevi üzerindeki müdahalelerinin önlenmesine, aksi halde rayiç değeri karşılığı şimdilik 5.600,00 TL' nin tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -175,6 +197,8 @@ Dava konusu yer, bağımsız bölüm niteliğinde olmayan, tüm ortakların kull
 SONUÇ: Yukarıda (1), (2), (3), numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/2162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532547400)
 
 Davacı vekili, müvekkilinin, davalı kooperatif tarafından inşa edilen dairelerden B blok G-6 numaralı daire için yönetim kurulu kararıyla kooperatife peşin ödemeli ortak olduğunu, dairenin tamamlanmış haliyle teslim edilmesi gerekirken teslim edilmediğini ileri sürerek, müvekkilinin kooperatifin ortağı olduğunun tespitine, diğer ortakların varsa daire üzerindeki müdahalelerinin önlenmesine, aksi halde dairenin değeri karşılığı şimdilik 10.100,00 TL' nin tahsiline karar verilmesini talep ve dava etmiştir.
 

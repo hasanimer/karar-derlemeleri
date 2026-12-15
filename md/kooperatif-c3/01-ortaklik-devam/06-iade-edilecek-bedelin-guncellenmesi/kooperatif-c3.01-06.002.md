@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/1569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531481900)
+
 Davacı vekili, asıl ve birleşen davada, müvekkilinin arsa sahipleri ile yaptığı sözleşme uyarınca toplam 44 konut ürettiğini, 22 adedini davalının da aralarında bulunduğu ortaklarına dağıttığını, davalının ortaklığı devam ederken kendisine 3'ncü kat 13 numaralı konutun tahsis edildiğini, 26.06.2004 tarihli genel kurul öncesinde inşaatın bitirilmesi hususunda görüşmeler yapıldığını, kararlaştırılan ödentiler karşılığında tapu devirlerinin yapıldığını, o tarihteki yönetimce başka ödentiler talep edilmeyeceği yönünde ibranameler verildiğini, ortakların yapması öngörülen ödentilerin miktar ve değerlerinin anılan genel kurulda onaylandığını, 16.10.2004 tarihli olağanüstü genel kurulda ayrılan ortakların ödemesi gerekli ödentilerin tespit edildiğini, ibranamenin danışıklı olduğunu, istifanın yükümlülüklerden kaçma amacını taşıdığını, açıklanan genel kurulda belirlenen aidatların tahsili için yapılan icra takibinin itirazla durduğunu ileri sürerek, asıl davada, itirazın iptaline, takibin devamına, % 40 inkar tazminatına, birleşen davada, 16.000,00 TL'nin faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin üzerine düşen tüm borçları ödediğini, sonrasında, tapuda taşınmaz mülkiyetinin devredildiğini, tüm borçlardan ibra edildiğini, son taksitin de ödendiğini, bir borcunun bulunmadığını savunarak, davanın reddini istemiştir.
@@ -38,6 +40,8 @@ olmamıştır.
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/2861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017974600)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı iken ortaklıktan ihraç edildiğini, ihraç işleminin mahkemece iptaline karar verildiğini, bu durumda müvekkilinin halen davalı kooperatifin ortağı olduğunu, ancak davalı tarafından kendisine bir yer tahsisi yapılmadığı gibi ödemede de bulunulmadığını, bu nedenle müvekkilinin zarara uğradığını ileri sürerek, 35.000,00 TL tazminatın yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -56,6 +60,8 @@ Bu veriler ortaya çıkarıldıktan sonra (4) numaralı bentte bulunan miktar (3
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/1519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014463400)
 
 Davacı vekili, müvekkilinin 27.05.1998 tarihinde davalı kooperatiften daire satış sözleşmesiyle bir daire satın alarak ortak olduğunu, aldığı bodrum kattaki 1 nolu kuzey yönündeki dairenin 1991 yılında tamamlanarak kendisine teslim edildiğini, bu tarihten itibaren de bu yerde ikamet ettiğini, müvekkilinin sözleşme gereği tüm borçlarını ödediğini ancak dairenin tapuda müvekkili adına tescil işlemlerinin haksız olarak yaptırılmadığını ileri sürerek, anılan konutun müvekkili adına tapuya tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -78,6 +84,8 @@ SONUÇ: Yukarda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 16. HD 2009/5193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862284300)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, tüm ödemelerini yerine getirdiğini, ancak müvekkiline kurada isabet eden bağımsız bölümün teslim edilmediğini ileri sürerek, bağımsız bölümün teslimini, başkasına verilmiş ise tahliyesini, belirlenecek kira bedeli ile 70.000,00-YTL zararın temerrüt faiziyle tahsilini talep ve dava etmiştir. Davalı vekili, davanın zamanaşımı nedeniyle reddinin gerektiğini, davacının üye olmadığını ve dairenin başkasına tahsisli olduğunu savunarak, davanın reddini istemiştir. Mahkemece, davacının durumuna göre yalnızca 3.698,76-YTL tazminat isteyebileceği gerekçesiyle, davanın kısmen kabulüne, anılan meblağın temerrüt faiziyle davalıdan tahsiline, diğer istemlerin reddine karar verilmiş; hüküm davacı vekilince temyiz edilmiştir.
 
 Dava, kooperatif üyeliğine dayalı konut veya tazminat ile kira istemlerine ilişkin olup, yukarıda yazılı şekilde davanın kısmen kabulüne karar verilmiş ise de; davacının iddiaları yeterince değerlendirilmediğinden buna göre verilen kararda isabetsiz bulunmamaktadır. Davacının, hakkında verilen ihraç kararının iptali için açtığı davada alınan bilirkişi raporu ile mahkemece alınan iki ayrı rapor ve ek raporda, davacının normal bir kooperatif üyesi olduğu varsayılarak, buna göre bilirkişi raporu düzenlenmiş ve buna göre davacının kooperatiften alabileceği tazminat miktarı belirlenmiştir. Davacı ise peşin ödemeli üye olduğunu iddia etmektedir. Daha önce görülen ihraç iptali davasında, davacının ihracına ilişkin karar iptal edilmiş, ancak davacının peşin üye olup olmadığı açıklığa kavuşturulmamıştır. Bu nedenle mahkemece, öncelikle kooperatif genel kurul kararları ve genel uygulama araştırılarak, davacının peşin üye olup olmadığının açıklığa kavuşturulması ve durumun buna göre değerlendirilmesi gerekir.
@@ -85,6 +93,8 @@ Davacının peşin ödemeli üye olduğu sonucuna varılması halinde, önce dav
 Eksik incelemeye dayalı olarak yazılı şekilde hüküm kurulmuş olması isabetsiz temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, Yargıtay duruşması için belirlenen 625.00 TL. vekalet ücretinin davalıdan alınarak duruşmada kendisini vekille temsil ettiren davacıya verilmesine, sair nedenlerin incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz eden tarafa iadesine, 21.07.2009 gününde oybirliğiyle karar verildi.
 
 ## İstanbul BAM 17. HD 2025/1312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182408300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalılardan ... Ltd. Şti.
 
@@ -116,6 +126,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜNE,2-Bakırköy 5. Asliye Ticaret
 
 ## İstanbul BAM 17. HD 2024/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103743700)
+
 Kaldı ki Dairemizin kaldırma kararında da, davacının, davalı kooperatifin üyesi olduğu hususunda uyuşmazlığın bulunmadığı tespiti de yapılmıştır. Bu nedenle davacının kooperatif üyesi olmadığına yönelik davalı kooperatif vekilinin itirazlarına itibar edilmemiştir.Uyuşmazlık, davacının tapu iptali ve tescil talebinin yerinde olup olmadığı, dava konusu bağımsız bölümün davacı adına tesciline yönelik şartların bulunup bulunmadığı noktasında toplanmaktadır. Dairemizin kaldırma kararından önce Mahkeme verilen kararda 04/11/2010 tarihli bilirkişi raporu hükme esas alınmıştır.
 Bu raporda, düzenli olarak ödemelerini yapan ortağın ödediği toplam miktar ile davacının tespit edilen ödemelerinin hem dava hem de rapor tarihi itibariyle güncel değerinin hesaplandığı, yine ayrıca davalı kooperatifin 21/06/1998 tarihinde yapılan genel kurulunda davacının B Blok, 1. bodrum kat, ... nolu bağımsız bölüm için 357.246.000 TL ek ödeme yapması şartıyla üyeliğinin devam etmesine karar verilmesi sebebiyle bu miktarın da hem dava hem de rapor tarihi itibariyle güncel değerinin hesaplandığı, sonuç olarak davacının, düzenli ödeme yapan ortağa göre eksik ödediği miktar ile genel kurul kararı gereği belirlenen miktar toplanmak suretiyle davacının borçlu olduğu miktar tespit edilmiştir. Mahkemenin 24/02/2011 tarihli celsesinde ise, bilirkişi raporu tarihi itibariyle davacının güncellenerek tespit edilen 28.118,60 TL aidat bedelini depo etmesine karar verilmesi üzerine davacı tarafından 04/03/2011 tarihinde 28.118,60 TL Mahkeme veznesine depo edilmiştir.
 Yapılan yargılama neticesinde ise davacının tapu iptal tescil talebi kabul edilerek depo edilen bedelin de davalı kooperatife ödenmesine karar verilmiştir.Yapı kooperatiflerinde bir ortağın tapu iptali ve tescil talebinde bulunabilmesi için kooperatife karşı parasal yükümlülüklerini eksiksiz olarak yerine getirmesi gerekir. Kural olarak kooperatife borcu bulunan yani parasal yükümlülüklerini tam olarak yerine getirmeyen ortakların böyle bir hakkı bulunmamaktadır.
@@ -125,6 +137,8 @@ Mahkemenin 19/11/2013 tarihli celsesinde, kooperatife ait başlangıçtan itibar
 
 ## Kayseri BAM 6. HD 2023/1723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945169500)
+
 Maddesinde 30.09.2014 tarihli konut kesin maliyet bedeli hesaplarında yer alan maliyet bedelleri dışında 30.09.2014 tarihinden 31.12.2018 tarihine kadar inşaat maliyet bedellerinin artışına neden olan fiilen gerçekleşmiş her türlü gider ile birlikte gerçekleşmiş olan genel yönetim giderlerini karşılamak üzere tüm ortakların 15,05.2019 tarihine kadar 5.000 TL ödeme yapmaları, söz konusu giderlerle ilgili yönetim kurulu tarafından güncellenmiş hesapların kooperatifin internet sitesinde yayınlanmasına ya da taahhütlü mektup ile ortakların bitgitendirilmesinden 1 ay sonra başlamak üzere 10 eşit taksitler halinde ortakların katan ödemeleri yapmalarına oy birliği ile karar alındığını, genel kurul kararının iptaline yönelik herhangi bir dava açılmadığını, ana sözleşmenin 61, Maddesinde belirtildiği şekilde yönetim kurulunun 08.01.2020 tarihli ... sayılı karar ile oluşturulan 3 kişilik teknik heyet görevlendirilerek teknik heyet rapor tanzim tarihi ve imzaların doğruluğu bakımdan güncellenen maliyet hesaplarının Kayseri 1.
 Noterliğinin ... tarih ve ... yevmiye numarası ile tasdik edildiğini her ortağa çıkanlan hesapların 26.06.2020 tarihinde PTT ile taahhütlü olarak gönderildiğini, tebliğden sonra itiraz olmadığını ve çıkartılan kesin maliyet bedellerinin kesinleştiğini, davalıya 145.061,20 T£, güncellenmiş kesin hesap bedelini ve bu bedelin Beç ödenmesi halinde aynı genel kurulun 14/b maddesinde karara bağlanan aylık 941,5 oranında gecikme cezasını davalının ödemediğini, 26.6.2016 tarihli genel kurulun 15. Maddesi kapsamında aylık 500 TL kira ödemesi gerektiğini, 18.06.2017 tarihli genel kurulun 9, Gündem maddesinde konutlarını erken alan ortakların ödeyecekleri kira bedelinin 750 TL olarak belirlendiğini, 14.04.2019 tarikli genel kurulun 13.
 
@@ -133,6 +147,8 @@ davalıdan tahsiline karar verilmesini Mahkemeden talep etmiştir.
 
 ## İstanbul BAM 45. HD 2022/1545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854356000)
+
 Konut Yapı Kooperatifine bu konuda dilekçe vermemesi nedeni ile halihazırda tapusu verilmeyen kooperatif hissesinin müvekkil adına tescili, tescile karar verilmediği takdirde, kooperatife ödenen tüm bedeller dikkate alınarak ödenen bu bedelin güncellenerek, güncellenen bu hali ile bu bedelin reeskont faizi ile birlikte müvekkile iadesine karar verilmesini talep ettiklerini belirterek, haricen satışı yapılan Çatalca İlçesi ... Köyü ... Pafta, ... ada, ... parsel de kayıtlı ... Konut Yapı Kooperatifi 5 nolu villaya ait ortaklık senedinin iptaline ile ortaklık senedinin müvekkile devrini, dava konusu ortaklık hissesinin 3 kişilere devrinin önlenmesi için tedbir kararı verilmesini, ortaklık senedenin devrine karar verilmediği takdirde müvekkilin ödediği 690.158.57 TL güncellenerek bu bedellerin ödeme tarihlerinden reeskont faizi ile tahsilini talep ve dava etmiştir. Mahkemenin 07/07/2022 tarihli ara kararı ile; talep eden vekilinin ihtiyati tedbir talebinin kabulü ile, Çatalca İlçesi ... Köyü ... Pafta, ... ada, ... parsel de kayıtlı ...
 Yapı Kooperatifi 5 nolu villaya ait kooperatif ortaklık senedinin 3.kişilere devredilmesinin önlenmesi yönünden dava değeri olarak bildirilen bedelin % 15 oranında 103.523,79 TL teminatın yatırılması şartıyla HMK 389 maddesi uyarınca ihtiyati tedbir konulmasına karar verilmiştir. Davalı vekilince verilen ihtiyati tedbir kararına itiraz edilmiş olup mahkemenin 20/09/2022 tarihli ara kararı ile " Davacı beyanlarına göre davalının 09/03/2010 tarihinde dava konusu kooperatifteki hisseyi satmaya karar verdiği iddiasında bulunulduğu, bu hususta taraflar arasında aynı tarihli Kooperatif Hisse Devir Sözleşmesi yapıldığı, sözleşmede davalının devir bedelini nakden ve tamamen aldığının belirtildiği, her ne kadar davalı tarafın imzası yok ise de sözleşme tarihinden sonraki kooperatife yapılan ödemelere ilişkin sunulan banka dekont suretleri sunulduğu anlaşılmakla; HMK 389. Madde kapsamında halen davalı uhdesinde bulunan Çatalca İlçesi ... Köyü ... Pafta, ... ada, ... parsel de kayıtlı ...
 
@@ -140,6 +156,8 @@ Konut Yapı Kooperatifi 5 nolu villaya ait ortaklık senedinin 3.kişilere devre
 Davalı vekili tarafından ihtiyati tedbire yönelik itirazın reddine dair karar istinaf edilmiş olup, itiraz nedeni olarak dava konusu hisselere yönelik kooperatif bünyesinde ferdileşme işlemi yapılmadığını, kooperatif tasfiye edilmediği için ara karar uyarınca tedbir konulması mümkün olmadığı gibi konulan tedbir kararı hukuka aykırı olduğunu, yaklaşık ispat şartı gerçekleşmediğini, teminat miktarı muhtemel zararları karşılayacak oranda ve miktarda olmadığını belirterek ihtiyati tedbir kararının kaldırılmasını talep emiştir. Geçici hukuki korumaların bir türü olan ihtiyati tedbirin şartları 6100 sayılı HMK'nun 389 uncu maddesinde düzenlenmiş olup, anılan düzenleme "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." hükmünü haizdir.
 
 ## Kayseri BAM 6. HD 2022/84 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720168000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...
 

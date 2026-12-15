@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998704700)
+
 İlk derece mahkemesince 24.09.2020 tarihli duruşmada, karşı davanın arabuluculuğa başvurulmadan açılmış olduğu gerekçesiyle eldeki davadan tefriki ile yeni bir esas numarasına kaydedilmesine karar verilmiştir.
 
 …
@@ -44,6 +46,8 @@ Davalının istinaf sebeplerinin HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN RE
 
 ## İstanbul BAM 45. HD 2024/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007902600)
+
 Dava, “ İşyeri Sigorta Poliçesi “ kapsamında sigortalı işyerinde meydana gelen hırsızlık sonucu ödenen hasar bedelinin rücuen tahsili amacı ile başlatılan icra takibine karşı itirazın iptali davasıdır.
 
 …
@@ -58,6 +62,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davalı vekilinin isti
 
 ## İzmir BAM 11. HD 2023/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944410900)
+
 Dava, davacı kooperatifin eski yöneticilerinin kişisel sorumluluğuna dayalı tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -66,6 +72,8 @@ Dava, davacı kooperatifin eski yöneticilerinin kişisel sorumluluğuna dayalı
 İlk derece mahkemesince alınan 07.11.2017 tarihli bilirkişi asıl raporunda davacı kooperatifin yasal defterlerinde kayıtlı 23.10.2012 tarihli KDV dahil 17.700,00 TL tutarlı ve 25.12.2012 tarihli KDV dahil 64.900,00 TL tutarlı toplam 82.600,00 TL'lik fatura bedelinin dava dışı yükleniciye ödenmesi gereken iş bedeli olduğu esas alınarak, yükleniciye 07.09.2012-29.12.2012 tarihleri arasında 52.500,00 TL ve 05.01.2013-09.03.2013 tarihleri arasında 37.860,00 TL olmak üzere toplam 90.360,00 TL ödeme yapıldığı, böylece davalı yöneticilerin görevde olduğu dönemde dava dışı yükleniciye 7.760,00 TL fazla ödeme yapıldığı tespit edilmiş ve davacı vekili ile davalı ...'nin itirazları 25.11.2019 tarihli ek raporla giderilmiş olduğundan olduğundan, ilk derece mahkemesince 7.760,00 TL'nin davalılardan tahsiline karar verilmesi gerekirken, öncelikle dava dışı yükleniciye başvurulmadığından bahisle davanın reddine karar verilmesi isabetli olmamıştır. Davacı vekilinin istinaf sebebi yerindedir.
 
 ## İstanbul BAM 45. HD 2023/882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918618700)
 
 Dava, kooperatif aidat alacağının ve gecikme faizini tahsili amacı ile başlatılan icra takibine vaki kısmı itirazın iptali istemine ilişkindir.
 
@@ -84,12 +92,16 @@ binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235
 
 ## İstanbul BAM 15. HD 2023/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899197600)
+
 Davacı kooperatif, davalı yana verilen site elektrik işinin işin %25' lik kısmının eksik yapıldığını, eksik iş bedelinin 21.858,00TL olduğunun tespit edildiğini, davalı yanca eksik bırakılan işin 3. şahıslara yaptırılmak zorunda kalındığını ileri sürerek davalı yana fazladan ödenen iş bedelinin iadesini talep etmiş, davalı ise zamanaşımı itirazında bulunmuş, Dairemizce zamanaşımı başlangıcının tespiti için davalı yanın davacı kooperatife ait site içerisine alınmadığı yönündeki iddianın araştırılması için tanık dinlenmesi gerektiği belirtilerek mahkeme kararı kaldırılmıştır. Mahkemece Dairemizin kaldırma kararı doğrultusunda duruşmada dinlenen davalı tanığı ... beyanında; kendisinin elektrikçi olduğunu, davalı ile davacıya ait evin elektrik tesisatının yapımı konusunda birlikte çalışma yapma konusunda anlaştıklarını, 2010 yılı yaz ayında davalı ile davacı kooperatife gittiklerinde site yönetimince siteye alınmadıklarını, siteye ait konutların yapımına başlandığında site sakinlerince elektrik işlerinin yapımı için bu kez kendisiyle anlaşma yaptıklarını, anlaştıkları site sakinlerinin evlerine ait elektrik işlerini kendisinin yaptığını ifade etmiştir.
 
 Yapılan bu açıklamalar ışığında somut olayda, mahkemece Dairemizin kaldırma kararı doğrultusunda dinlenen davalı tanığının beyanları esas alınmak suretiyle davacı kooperatifin 2010 yılı yaz sezonunda davalıyı siteye almamakla davalı yönünden ifanın imkansız hale geldiği, dolayısıyla davacının eylemli olarak sözleşmeyi fesih iradesini ortaya koyduğu, zamanaşımı süresinin davalı yönünden ifanın imkansız hale geldiği 2010 yılı yaz sezonundan itibaren başlayacağı, TBK'nın 147/6. maddesinde düzenlenen 5 yıllık zamanaşımı süresinin icra takip tarihi olan 29/02/2016 tarihi itibariyle dolduğu gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmesi dosya kapsamına göre usul ve yasaya uygun olmuştur.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar
 verilmesi gerekmiştir.
 
 ## İstanbul BAM 17. HD 2023/289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875950700)
 
 Dava, dava dışı sigortalıya ödenen bedelin rücuen tahsili istemine ilişkindir.
 
@@ -105,6 +117,8 @@ sorumlu olduğu, davacı ...
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1b-1 bendi gereğince REDDİNE, 2-Davacı vekilinin istinaf başvurusunun yukarıda belirtilen nedenlerle KISMEN KABULÜ ile, Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/355 Esas, 2019/625 Karar ve 21/05/2019 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2023/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879539900)
 
 Davacılar vekili, müvekkillerinin Bursa İli, Nilüfer İlçesi, Görükle- Kurtuluş Mahallesi, 5765 ada, 4 parselde kayıtlı taşınmazın M1 Blok 1 ve 2 nolu taşınmazın malikleri olduğunu, ilgili taşınmazın tasfiye halindeki S.S. ...
 
@@ -128,6 +142,8 @@ Dosya kapsamı uyarınca davacıların kooperatif üyesi olduğu, davalı kooper
 
 ## İstanbul BAM 45. HD 2023/187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879255600)
+
 Dava, kooperatif aidat borcunun tahsili amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -147,6 +163,8 @@ tasfiye kurulunu seçmek, 10-Kanun ve ana sözleşme ile genel kurula tanınmı�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere,1-Davacı tarafın istinaf başvurusunun kabulü ile, 6100 sayılı HMK'nun 353/1.b.2 bendi uyarınca Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/405 E. 2019/655 K. sayılı 28/05/2019 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İzmir BAM 20. HD 2023/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868057800)
 
 Davalı cevap dilekçesinde özetle; davacı kooperatifin üyesi olmadığını, kooperatifin yaptığı konutlardan birini sonradan satın aldığını, hiçbir zaman da üyesi olmadığını, bu nedenle görevin Asliye Hukuk Mahkemelerine ait olduğunu, davacı tarafından aynı sebeple kendisine karşı açılan davanın İzmir 6.
 

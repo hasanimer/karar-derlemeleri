@@ -36,6 +36,8 @@ Zira aval, sadece kambiyo senedine ilişkin bir teminat olması, avalin teminat 
 
 ## Yargıtay HGK 2021/57 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660712700)
+
 İcra kefaletleri, üçüncü şahısların kefil sıfatıyla, icra dairesi önünde, borçlunun takibe konu olan borcunu kısmen ya da tamamen ödemeyi üstlenmelerini öngören kefaletlerdir. İcra kefaletleri, esasen bir borçlar hukuku kurumu olan ve Borçlar Kanunu’nda düzenlemeye kavuşturulmuş bulunan kefalet sözleşmelerinin, icra hukukunda kazandığı görünümdür. Bu nedenle hakkında özel düzenleme bulunmayan konularda icra kefaletlerine de Borçlar Kanunu’nun kefalete ilişkin hükümleri niteliğine uygun düştüğü ölçüde uygulanır (Tanrıver, S.: İlamlı İcra Takibinin Dayanakları ve İcranın İadesi, Ankara 1996, s. 128).
 
 İİK’nın 38. maddesine göre icra dairesindeki kefaletler ilam niteliğindedir. Belirtilen maddede icra kefaletlerinin müteselsil kefalet niteliği taşıdığı açıkça hükme bağlanmıştır. İcra daireleri huzurunda yapılan kefaletler, icra edilebilirlik açısından ilamlarla aynı hukuki rejime tabi tutulmuştur. İcra kefaletlerinin icrası diğer mahkeme ilamlarının icrasından herhangi bir farklılık göstermez (Tanrıver, s. 132). İcra kefilinin sorumluluğunun başlayabilmesi için kefile icra emri tebliği gerekir. İcra emri tebliğ edilmeden kefile karşı takip işlemi yapılamaz.
@@ -45,6 +47,8 @@ Zira aval, sadece kambiyo senedine ilişkin bir teminat olması, avalin teminat 
 Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının değişik gerekçe ve nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2017/1012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348447600)
 
 Yerel Mahkemece ...'ın takibin dayanağı olan bonolara kefil sıfatıyla imza koyduğu, bu yapılırken eşi olan diğer borçlu ...'ın yazılı rızasını alınmadığı; yasanın öngördüğü şartın yokluğu nedeniyle şikayetçi-borçlu ...’ın geçerli bir kefaleti bulunmadığı ve borçtan da sorumlu olmadığı gerekçesiyle şikayetin kabulü ile şikayet eden-borçlu hakkındaki takibin İcra ve İflas Kanunu'nun 169/a maddesi gereğince durdurulmasına karar verilmiştir.
 
@@ -59,6 +63,8 @@ Her ne kadar Türk Borçlar Kanunu'nun 603 üncü maddesinin gerekçesinde “ma
 SONUÇ: Şikayet olunan-alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985479000)
 
 İlk Derece Mahkemesi kararının davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
 
@@ -82,6 +88,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2021/4649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681149400)
+
 Davacı vekili, davacının İstikbal, Bellona, Mondi marka ürünleri üretici Boytaş A.Ş.’den alarak Ege Bölgesi’nde bayileri aracığı ile pazarlayan Ege Bölgesi bayisi olduğunu, dava dışı borçlu Fors Mobilya Dayanıklı Tüketim Malları İnşaat Taahhüt San. ve Tic. Ltd. Şti.'nin davacı şirketten aldığı Bellona marka mobilya ürünleri Karşıyaka ve Çiğli’deki mağazalarında sattığını, taraflar arasında varılan mutabakat gereği davalı ...’in üzerine kayıtlı Donanmacı Mahallesi ...ada ... parselde kayıtlı mesken niteliğindeki 5 no’lu bağımsız bölüm taşınmazı üzerine dava dışı Fors Mobilya Dayanıklı Tüketim Malları İnşaat Taahhüt San. ve Ticaret Ltd.
 
 …
@@ -92,9 +100,13 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabul
 
 ## Yargıtay 19. HD 2020/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586513700)
+
 Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre ve özellikle takip dosyası içinde yer alan 20.05.2013 tarihli borç kabulü sözleşmesi takipte takip edilen tüm borç için bütün borçlularca imzalanmış olmasına göre, davacıların takip talebinde kendilerinden istenilen borç yönünden borcu kabul ettikleri, diğer borçluların borcu yönünden ise davacıların beyanlarının icra kefaleti veya borcu üstlenme niteliğinde olabileceği, ancak beyan tarihinde yürürlükte bulunan 6098 sayılı TBK'nun 603. maddesi göz önüne alındığında geçerlilik için şekil şartlarına tabi olduğu ve bu şekil şartları bulunmadığından davacıları bağlamayacak olmasına göre, Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, 20,80 TL harç ve takdiren 450,00 TL para cezasının karar düzeltme isteyen davalıdan alınarak Hazineye gelir kaydedilmesine, 18.06.2020 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 12. HD 2015/7575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179842600)
 
 Kefalet tarihi itibari ile 818 sayılı Borçlar Kanunu'nun kefalete ilişkin hükümleri yürürlükte olduğundan bu durumda kefaletle ilgili olarak bu kanun hükümleri uygulanır. Kefaletten sonra yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun kefalete ilişkin hükümleri, 6101 sayılı TBK'nun Yürürlüğü ve Uygulama şekli hakkındaki Kanununun 1. maddesine göre, bu yasanın yürürlüğe girdikten sonraki fiil ve işlemlere uygulanacağından somut olayda uygulanması mümkün değildir. Dairemizin yerleşik içtihatlarında da "..Kefalet sözleşmesi 818 sayılı BK yürürlükte iken bu yasaya uygun olarak kurulduğundan 6098 sayılı TBK'nun 583. maddesindeki düzenlemeden dolayı geçersiz sayılamaz." denmektedir.
 
@@ -103,6 +115,8 @@ Kefalet tarihi itibari ile 818 sayılı Borçlar Kanunu'nun kefalete ilişkin h�
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2014/5199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/347816100)
 
 Davacı vekili; . arasında genel kredi sözleşmesi imzalandığını, davalıların sözleşmelerde müşterek borçlu müteselsil kefil olduğunu, asıl borçlu şirket tarafından kullanılan krediden doğan borcun ödenmediği, dava tarihi itibari ile kefillerin borcunun 2.025,69 TL asıl alacak, 16.618,90 TL faiz, 830,94 TL 4,26 TL masraf olmak üzere toplam 19.479,78 TL bulunduğu iddia edilerek alacaklarının dava tarihinden itibaren işleyecek %112,5 temerrüt faizi %5 gider vergisi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesi istenmiştir.
 
@@ -115,6 +129,8 @@ Mahkemece Dairemiz bozma kararına uyularak yapılan inceleme sonucunda iddia, s
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2014/4190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370317500)
 
 Davacı vekili; müvekkili ile davalının dava dışı ...'nın T.
 
@@ -175,6 +191,8 @@ Anılan hüküm 11/04/2013 tarihli ve 28615 sayılı Resmi Gazete'de yayımlanan
 
 ## İstanbul BAM 13. HD 2025/1461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178149800)
+
 Davacı vekili dava dilekçesinde özetle; davacı ile davalılar arasında 20/09/2012 tarihinde ... ... Sanayi ve Ticaret A.Ş Sermaye Payları Alım -SAtım Sözleşmesi imzalandığını, imzalanan sözleşmeye göre davacı ... ...
 
 …
@@ -191,6 +209,8 @@ Davalıların istinaf başvurusunun KABULÜ İLE,İstanbul 7. Asliye Ticaret Mah
 
 ## İstanbul BAM 44. HD 2024/1905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089478600)
+
 Noterliği 06/07/2011 tarihli imza sirkülerinde de açıkça görüleceği üzere aynı zamanda sözleşmeyi şirket yetkilisi sıfatı ile imzalayan davacı ...'ın da borçlu şirketi temsile yetkili Yönetim Kurulu başkanı ve şirketin ortağı olduğunu, ticari işlerde kanunen müteselsil kefalet karinesi mevcut olup aksi belirtilmedikçe davacının müşterek ve müteselsilen sorumlu olması kanunen zorunlu unsur olup, TTK 7 maddesi özel bir düzenleme olup, ticari işlerde verilen kefaleti düzenlemekte ve bu hükmü ile TBK 583 mad ve TBK 603 maddeleri burada uygulama alanı bulamadığını, ticari işlerde müteselsil kefaletin esas olduğunu, tarafların aynı anda takip edilmesinde usule aykırılık bulunmadığını, Tüketici Kanununda verilen garanti adi kefalet sayılmalı hükmü tüketiciyi korumak için getirilmiş özel bir hüküm ise aynı şekilde TTK 7. madde de ticari hayatın korunması için konulmuş özel bir hüküm olduğunu, sözleşmede iddiaların aksine davacı kefil olduğu tutarı el yazısı ile yazdığını, bu yazının tam üzerinde de müşterek ve müteselsil kefil olarak imzaladığı yazdığını, sözleşme içeriğinde de kefaletin müşterek ve müteselsil kefalet sıfatıyla olduğu yazdığını, belirtilen yasa hükmünde kefaletin
 geçerlilik şartları bu şekilde öngörülmüş ise de, 6102 sayılı TTK.nın 7.maddesinde ticari teselsül karinesi düzenlendiğini, buna göre, “(1) İki veya daha fazla kişi, içlerinden yalnız biri veya hepsi için ticari niteliği haciz bir iş dolayısıyla, diğer bir kimseye karşı birlikte borç altına girerse, kanunda veya sözleşmede aksi öngörülmemiş ise müteselsilen sorumlu olurlar.
 
@@ -199,6 +219,8 @@ geçerlilik şartları bu şekilde öngörülmüş ise de, 6102 sayılı TTK.nı
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminde bulunmamış sayılması ile, davacı vekilinin istinaf başvurusunun KABULÜNE, 2- İstanbul 20. Asliye Ticaret Mahkemesinin 09/12/2021 tarih, 2020/452 E., 2021/873 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/1528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718095000)
 
 Bundan sonra sözleşmenin geçersizliğinin ileri sürülmesi Türk Medeni Kanunu'nun 2. maddesine aykırı olacağı gibi, davacı, davalıdan geçersiz sözleşmeye dayanarak tapu mülkiyetini üzerine almasını ve devir için verilen teminat senedinin iptalini isteyemez. Çünkü, söz konusu senet, dava dışı kişi tarafından davalıya yapacağı ödemelerin, mülkiyet devri gerçekleşmezse geri tahsilini teminat altına almak için verilmiştir. Davacı, yapılan ödemeleri ve mülkiyeti iade etmeden senedin kendisine geri verilmesini isteyemez. Bu durumda, senedin teminat fonksiyonu devam ettiğinden, menfi tespit talebi yerinde değildir. Bu sebeple, senet alacaklısı davalı hakkındaki davanın esastan reddine karar verilmiş olması isabetlidir. Davacının kefalette eş rızasına ilişkin istinaf isteminde ise, Aval hususu incelenmelidir. Buna göre Aval, poliçe, çek ve bonoya özgü bir tür kambiyo taahhüdüdür (Öztan, F.: Kıymetli Evrak Hukuku, Ankara 2012, s.168; Pulaşlı, H.: Kıymetli Evrak Hukukunun Esasları, Ankara 2015, s. 175).
 Hemen belirtilmelidir ki, kambiyo senetleri bakımından kendine özgü bir teminat türü olarak aval müessesesi kabul edildiğinden, bono üzerinde "kefil" yazıyor olması, bu taahhüdü kefalet haline dönüştürmez. Bono üzerine "kefil" ibaresi konulsa dahi bu, aval olarak nitelendirilir ve aval veren, bononun diğer borçlusu ile birlikte müteselsilen sorumlu olur. Aval 6102 Sayılı Türk Ticaret Kanununun (TTK) 700 ila 702 nci maddelerinde düzenlenmiştir. Kanunda avalin tanımı yapılmamış; sadece aval ile poliçedeki bedelin ödenmesinin teminat altına alındığı belirtilmiştir (TTK.m.700). Aval, senedin ödeneceğine dair güvence verilmek sureti ile kambiyo senetlerine tedavül kolaylığı sağlamaktır. Belirtilmelidir ki aval -bir geçerlik şartı olarak- senet (veya alonj) üzerinde bulunmalıdır. Zira yukarıda da vurgulandığı gibi kambiyo senedinden doğan sorumluluğun temini gayesi, doğal olarak bu teminatın esas alacakla birlikte devredilmesini gerektirir; kambiyo senedini ciro yoluyla devralacak kimsenin de bunu görebilmesi lazımdır (Sengir, T.: Aval Hukuku, Ankara 1967, s.10). Kambiyo senedi dışında verilmiş bir teminatın, aval olarak nitelendirilmesi mümkün değildir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2007/4245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888233200)
+
 Davalı vekili, davacının otelinin hizmet standartını tutturamaması nedeniyle müşterilerin şikayeti sonucu reklamasyon bedeli ödenmek durumunda kalındığını bildirerek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, toplanan delillere ve bilirkişi raporlarına göre, davalı tarafından reklamasyon bedeli ödenmesinde tarafların % 50' şer oranında kusurlu oldukları gerekçeleriyle davanın kısmen kabulüne, 1.530.769.005 TL' nin takip tarihinden itibaren faizi ile takip giderleriyle birlikte tahsiline imkan verecek tarzda davalının itirazının iptaline, takibin bu miktar üzerinden devamına, davalının takas mahsup talebinde bulunabileceği muaccel alacağının bulunması ve davacı alacağının yargılama sonunda ortaya çıkması nedeniyle alacak likit sayılmadığından davacı yararına inkar tazminatı takdirine yer olmadığına, fazla istemin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -33,6 +35,8 @@ Dava konusu uyuşmazlığın çözümü açısından yargılama sırasında üç
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/3884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889408500)
 
 Davalı vekili, davacının alacağının en geç 02.11.1996 tarihinde zamanaşımına uğradığını, zamanaşımı itirazının delil olarak gösterilen dosyada da yapıldığını bildirerek davanın reddi gerektiğini savunmuştur.
 
@@ -47,6 +51,8 @@ Gecikme zammı, faiz niteliğinde olup, gecikme zammına ayrıca faiz yürütül
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebeplerle davalı yararına, (3) nolu bentte açıklanan nedenlerle davacı yararına hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2007/2748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78094000)
 
 Davacı, kayden maliki olduğu .. ve .... parsel sayılı taşınmazların yakınında bulunan taş ocağının davalılar tarafından işletildiğini, taş ocağından çıkan birikmiş tozların taşınmazlarına bırakılmak suretiyle müdahale edildiği gibi, oluşan tozlar nedeniyle yeterli ürün alamadığını ileri sürerek elatmanın önlenmesi, hesaplanacak ecrimisil ile değer kaybı nedeniyle uğranılan 20.000,00 YTL tazminatın tahsiline karar verilmesini istemiştir.
 
@@ -64,6 +70,8 @@ Gerçekten de, mahkemece yapılan araştırma ve inceleme sonunda davacının za
 
 ## Yargıtay 17. HD 2007/1835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871011600)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 10.569.00.YTL'sı hasar bedelinin sigortalıya ödendiğini belirterek davalı aracın trafik sigortasından tahsil edilen 4000.YTL'nin mahsubu ile bakiye 6.569.00.YTL'nin ödeme tarihinden işleyecek reeskont faizi ile davalılardan müşterek ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... vekili kaza tesbit tutanağında belirtilen kusuru ve hasar miktarını kabul etmediğini davanın reddini istemiştir.
@@ -79,6 +87,8 @@ Kaza tesbit tutanağında davalı sürücünün 8/8 oranında kusurlu olduğu, k
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenle davacı vekilinin sair temyiz itirazlarının reddine (2) numaralı bentde açıklanan nedenle hükmün davalı lehine BOZULMASINA ve peşin alınan harcın istek halinde temyiz edene geri verilmesine 29.5.2007 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2006/8681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873233500)
 
 Davacı vekili, davalı ... adına kayıtlı, davalı ... idaresinde bulunan ... plakalı araç ile müvekkiline ait ... plakalı aracına çarpması nedeniyle aracında 17.599.652.816TL'sı maddi zarar meydana geldiğini, davalıya ait aracın sigorta şirketi tarafından 2.000.000.000TL'sı ödendiğini belirterek 15.599.652.816TL'sı hasar bedelinin kaza tarihinden işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -96,6 +106,8 @@ Sonuç: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 19. HD 2006/5965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891023400)
+
 Davalı ... 13.6.1996 tarihli genel kredi sözleşmesinin kendisi tarafından ...Elekt.Tic.A.Ş.adına imzalandığını, kendisinin kefaleti bulunmadığını, daha sonraki tarihleri taşıyan ek sözleşmelerdeki imzaların da kendisine ait olmadığını, davalı şirketin çift imza ile temsil edildiğini, yapılacak inceleme sonunda adı geçen şirkete kredi kullandırılmadığının ortaya çıkacağını, faiz oranının fahiş olduğunu, yapılan ödemelerin dikkate alınmadığını, teminat mektuplarıyla ilgili risk gerçekleşmediğini, mektup tutarı üzerinden faiz istenemeyeceğini bildirerek davanın reddi gerektiğini savunmuştur.
 
 …
@@ -111,6 +123,8 @@ Yargılama sırasında dosyaya sunulan bilirkişi raporlarında temerrüt faiz o
 SONUÇ: Yukarıda (1) nolu bentte gösterilen nedenlerle davacı vekili ile davalı ... vekilinin diğer temyiz itirazlarının reddine, hükmün (2) nolu bentte açıklanan nedenlerle davacı yararına, (3) nolu bentte belirtilen nedenlerle davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 16. HD 2006/2493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16500300)
 
 Mahkemece çekişmeli taşınmazların tarım arazisi niteliğinde bulunduğu, kamu yararına tahsis edilen, Devletin hüküm ve tasarrufu altında bulunan veya yasalar gereğince Devlete intikal eden yerlerden olmadığı, zilyetlikle mülk edinme şartlarının davacı taraf yararına gerçekleştiği kabul edilmek sureti ile hüküm kurulmuş ise de; yapılan araştırma.inceleme ve uygulama karar için yeterli bulunmamaktadır. Çekişmeli taşınmazlar öncesi orman olup bu niteliklerini kaybettiklerinden bahisle ve 6831 sayılı Yasa'nın 2/B maddesi gereğince orman dışına çıkarılan yerlerden oldukları gerekçesiyle Hazine adına tespit edilmiş; davacı, kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece hükme esas alınan orman bilirkişisi Abdullah'ın 23.01.2005 tarihli raporu kendi içerisinde çelişkili olduğu gibi Orman Kadastro Komisyonu tarafından düzenlenen harita ve mazbataları da uygun düşmemektedir. Orman Kadastro Komisyonu çalışmaları ile hükme esas alınan bilirkişi raporunun çeliştiği açıktır. Bu çelişki giderilmeden hüküm kurulması doğru değildir.
 Sağlıklı sonuca varılabilmesi için öncelikle çekişmeli taşınmazlara komşu tüm parsellerin tutanak ve dayanağı olan belgelerle Orman Kadastro Komisyonu tarafından düzenlenen orman tahdidi ve 2/B maddesi uygulaması ile ilgili tüm harita ve belgeler celbedilip dosya ikmal edildikten sonra mahallinde yerel ve uzman orman mühendisleri kurulu aracılığı ile keşif icra edilmelidir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2011/17400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045462300)
+
 Davacı vekili; davalıların 12/10/2000 tarihli Zirai Kredi Sözleşmesi ve İkraz sözleşmesi ile zirai kredi kullandıklarını, davalılardan ...'ın asıl borçlu, diğer davalıların müşterek borçlu ve müteselsil kefil olduğu (3.600) TL kredinin ödenmediğini ileri sürerek, şimdilik vade tarihi itibariyle (5.809,71) TL'na ulaşan borcun vade tarihinden itibaren işleyecek değişken oranlı zirai kredi faizi, yine değişken oranlı temerüt faizi ve BSMV ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiş, yargılama sırasında alacak talebini (7.041,82) TL olarak ıslah etmiştir.
 
 …
@@ -39,6 +41,8 @@ yapılandırılan borçların yapılandırma koşullarında tamamen ödenmesi ş
 SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle davacı vekilinin, (3) numaralı bente açıklanan nedenle mümeyyiz davalıların temyiz itirazlarının kabulü ile kararın davacı ve mümeyyiz davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/6401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026552600)
 
 Davacı vekili, müvekkilinin üyelik müracaatında düzenlenen protokol başlıklı belgeye göre 2236 ada B blok 13 nolu 105 m2’lik dairenin 90.000.000.-TL bedelle 24 ay içerisinde verileceğinin taahhüt edildiğini, müvekkilinin taahhüdü olan 90.000.000.-TL’nı yatırmasına rağmen davalının belirlenen yerden daire veremeyeceklerini kendisine başka bir yerden daire vereceklerini belirtip 1995 yılında 65.000.000.-TL daha inşaatlar aksadığı için ek ödeme aldıklarını, davalının yöneticilerinin 101 daire olacak yere fazla üye aldıklarını ve müvekkilinin dairesini vermeyerek mağdur ettiklerini ileri sürerek, özellikleri protokol ile belirlenen bir dairenin veya emsal bedelin belirlenerek davalıdan alınıp müvekkiline verilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 16. HD 2011/6356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796143200)
+
 6762 sayılı Türk Ticaret Kanunu’nun 136. maddesinde ticaret şirketlerinin nev’ilerinin; kolektif, komandit, anonim, limited ve kooperatif şirketlerinden ibaret olduğu belirtilmiştir. Yukarıda sayılan ticaret şirketleri yönünden Türk Ticaret Kanunu’ndaki düzenleme incelendiğinde, bunlar için ‘ticareti terk’ değil, bunun yerine infisah ve tasfiyelerinin öngörüldüğü, diğer bir anlatımla Türk Ticaret Kanunu’nun 136. maddesinde sayılan şirketlerde ticareti terk değil, ortaklık ilişkisinin sona erdirildiği kabul edilmektedir.Anılan şirketlerin her biri için infisah ve tasfiye yolu ayrı ayrı gösterilmiştir. ‘İnfisah’, ortaklıklar hukukunda iki manada kullanılmaktadır. Geniş manada; irade ve irade dışı fesih hallerini ve dar manada da; irade dışı yani kendiliğinden sona ermeyi ifade etmektedir. TTK'nun 439. maddesinde infisah eden şirketin tasfiyeye gireceği hükme bağlanmıştır.
 Tasfiye sürecinde ticaret şirketinin alacak ve borçları belirlenir, alacakları tahsil edilip, borçları ödendikten sonra varsa kalan mevcudu, esas mukavelede aksine bir hüküm olmadıkça, pay sahipleri arasında ödedikleri sermaye ve paylara bağlı olan imtiyaz hakları nispetinde dağıtılır, tasfiyenin sona ermesi üzerine şirkete ait ticaret unvanının sicilden terkini tasfiye memurları tarafından sicil memurluğundan talep olunur. İş bu talep üzerine terkin keyfiyeti tescil ve ilan olunmakla ticaret şirketinin tüzel kişiliği sona ermiş olur. Terkin işlemi için tasfiye bilançosu ile birlikte başvurulduğundan ve zaten tasfiye sonucu ticaret şirketinin herhangi bir mal varlığı da kalmadığından tasfiye memurunun ya da şirket yetkilisinin İİK’nun 44. maddesine göre mal beyanında da bulunması söz konusu olmayacaktır. Terkin işleminden sonra ticaret şirketinden alacağı bulunduğunu iddia eden bir alacaklı, bu alacağını ancak terkin edilen ticaret şirketini yasaya göre ihyasını sağlamak suretiyle tahsil edebilecektir.
 
@@ -66,6 +72,8 @@ Tasfiye sürecinde ticaret şirketinin alacak ve borçları belirlenir, alacakla
 Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK’nun 366. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 21. HD 2011/4271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521341900)
 
 Davacı, murisinin davalı işveren nezdinde 1.3.1994-31.10.1994 tarihleri arası çalıştığının tespitine karar verilmesini istemiştir.
 
@@ -80,6 +88,8 @@ Mahkemece, davanın kabulüne karar verilmiştir.
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564427000)
 
 Davacı vekili, davalı kooperatifin 19/04/2004 tarihinden itibaren genel kurul toplantılarını yapmadığını ileri sürerek kooperatifin feshine ve tasfiye memuru atanmasına karar verilmesini talep ve dava etmiştir.
 
@@ -97,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalıların temyiz itirazlarının k
 
 ## Yargıtay 12. HD 2010/13287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66805400)
+
 1163 Sayılı Kooperatifler Kanununun 19/son maddesi hükmüne göre, kooperatif ortağının alacaklıları, ancak ortağın faiz ve gelir gider farklarından hissesine düşen miktarı ve kooperatifin dağılması halinde ortağa ödenecek payı haczettirebilirler. Ferdi münasebete geçilmedikçe ve kooperatif herhangi bir şekilde dağılmadıkça, ortağın kooperatif payının haczi mümkün değildir.
 
 …
@@ -104,6 +116,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalıların temyiz itirazlarının k
 SONUÇ : Şikayetçi borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 14. HD 2010/8449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769224500)
 
 Dava, taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil, ikinci kademedeki ve ıslah yoluyla artırılan istek satış vaadine konu taşınmaz bedelinin tahsili istemlerine ilişkindir.
 
@@ -123,11 +137,15 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BOZ
 
 ## Yargıtay 15. HD 2010/6442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779418100)
+
 Davacı ve karşı davalı kooperatif tarafından sözleşmenin feshine dair bir irade beyanı davalı yükleniciye ulaşmış değildir. Taraflar 15.12.2000 tarihinde biraraya gelerek kooperatif inşaatının kesin hesabının çıkarılması için heyet oluşturmuşlar, çıkan hesapları her iki tarafın kabul etmiş sayılacağı ve hiçbir şekilde sonuca itiraz etmeyecekleri kabul edilerek tarafların ortak iradesi ile işe son verilmiştir. Kooperatif tarafından sözleşmenin haksız olarak feshedilmesi sözkonusu olmadığından davacının cezaî şart isteminin reddi gerekirken ödemelerin geç yapılması nedeniyle imalât tutarının %15'i tutarında 60.150,00 TL cezaî şart alacağının tahsiline karar verilmesi doğru olmamış, kararın açıklanan bu nedenlerle bozulması gerekmiştir.
 
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı ve karşı davacı yüklenicinin tüm, davacı ve karşı davalı kooperatifin ise diğer temyiz itirazlarının reddine; 2. bent uyarınca hükmün temyiz eden davacı ve karşı davalı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/4453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017398600)
 
 Davacı, ortağı bulunduğu davalı kooperatifin inşaat işlerinin davı dışı S.S.Köksal Yapı Kooperatifi’ne verildiğini, bir süre sonra sözleşmenin feshedildiğini ve davalı ile anılan yüklenici arasındaki davaların halen devam ettiğini, davalı kooperatifçe ihaleye gidilmeden yine dava dışı Yıldırımcan Ltd.Şti. ile çok daha aleyhe şartlar içeren yeni bir sözleşme imzalandığını, dava konusu 18.08.2007 tarihli olağanüstü genel kurul toplantısının 4. gündem maddesi ile davalı kooperatifçe S.S.Köksal Yapı Kooperatifi aleyhine açılmış ve açılacak tüm davalardan kazanılmış ve kazanılacak bedellerin Yıldırımcan Ltd.Şti.’ne devrine karar verilerek hukuka ve yasaya aykırı davranıldığını ileri sürerek, alınan kararın iptalini talep ve dava etmiştir.
 
@@ -149,11 +167,15 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle davacı yanında mü
 
 ## Yargıtay 16. HD 2010/3500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782353000)
+
 6762 sayılı Türk Ticaret Kanunu'nun 136. maddesinde ticaret şirketlerinin nev'ilerinin; kollektif, komandit, anonim, limited ve kooperatif şirketlerinden ibaret olduğu belirtilmiş olup, anılan yasa incelendiğinde yukarıda sayılan şirketler yönünden ticareti terk hususu değil, bunun yerine infisah ve tasfiyelerinin öngörüldüğü, eş anlatımla bu şirketlerde ticareti terk yerine ortaklık ilişkisi sona erdirildiğinden ve tasfiyeleri sonrasında kayıtlı olduğu ticaret sicil memurluğunda terkin işlemi sırasında İİK'nun 44. maddesine göre mal beyanında bulunma yükümlülükleri olmadığından, sözü edilen şirket yetkilileri için ticareti terk suçunun işlenmesinin mümkün olmaması nedeniyle Yargıtay C. Başsavcılığının bozma istemine iştirak edilememiştir.
 
 Açıklanan gerekçelerle sanıkların beraatleri yerine farklı gerekçelerle beraatlerine karar verilmesi isabetsiz ise de gerekçesi yanlış fakat sonucu itibariyle doğru olan hükmün isteme aykırı olarak ONANMASINA …
 
 ## Yargıtay 16. HD 2010/2686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783025900)
 
 Biçiminde düzenlenmiş olup, bunun yanında ayrıca aynı Yasa’nın 18. maddesindeki, “Ticaret şirketleriyle, gayesin e varmak için ticari bir işletme işleten dernekler ve kendi kuruluş kanunları gereğince hususi hukuk hükümleri dairesinde idare edilmek veya ticari şekilde işletilmek üzere devlet, vilayet, belediye gibi amme hükmi şahısları tarafından kurulan teşekkül ve müesseseler dahi tacir sayılırlar.” Hükmü ile de diğer tacir sayılanlar gösterilmiş, anılan Kanun’un 136. maddesinde de ticaret şirketlerinin nev’ilerinin; kolektif, komandit, anonim, limited ve kooperatif şirketlerinden ibaret olduğu belirtilmiştir. Yukarıda sayılan ticaret şirketleri yönünden Türk Ticaret Kanunu’ndaki düzenleme incelendiğinde, bunlar için ticareti terk hususu değil, bunun yerine infisah ve tasfiyeleri öngörüldüğü anlaşılmaktadır. Eş anlatımla Türk Ticaret Kanunu’nun 136. maddesinde sayılan şirketlerde ticareti terk değil, ortaklık ilişkisi sona erdirilmektedir.
 
@@ -162,6 +184,8 @@ Anılan şirketlerin her biri için infisah ve tasfiye yolu ayrı ayrı gösteri
 Açıklamalar çerçevesinde somut olaya dönüldüğünde, İcra ve İflas Kanunu’nun 44. maddesi ile getirilen mal beyanında bulunma yükümlülüğü bulunduğunu söylemek kanunu zorlama olacaktır. Hal böyle olunca, Türk Ticaret Kanunu’nun 136. maddesinde sayılan kolektif, komandit, anonim, limited ve kooperatif şirketlerinin müdür veya yetkilileri için İcra ve İflas Kanunu’nun 337/a maddesinde yaptırıma bağlanan ticareti terk suçunun işlenmesi mümkün olmadığı gözetilmeden sanığın beraati yerine cezalandırılmasına karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/1898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773942800)
 
 Davacı SS ... Konut Yapı Kooperatifi ile davalı ... Mob.İnş.Taah.Turz. ve Tic.A.Ş., Birleşen 2004/716 Esas sayılı davada davacı ...
 
@@ -174,6 +198,8 @@ Yanlışlıkla onandığı bu defa yapılan incelemede anlaşılmakla davacı ko
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacı-k.davalı kooperatifin diğer karar düzeltme istemlerinin reddine, 2. bent uyarınca kabulüyle, Dairemizin 05.06.2009 gün ve 2009/1329 Esas, 2009/3373 Karar sayılı onama ilâmının kaldırılarak mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 14. HD 2009/14636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849950700)
 
 Davacı idare, davalı kooperatif adına kayıtlı 95 parsel sayılı taşınmazın 11.12.1998 tarihinde kooperatif üyeleri adına hisseli tescil edildiğini, bu işlemin kooperatifin amacının üyelerine konut edindirme olması karşısında hatalı olduğu gibi tapuda tarla niteliğinde kayıtlı taşınmazın hisselere ayrılmasının da yasaya aykırı olduğunu ileri sürerek kooperatif üyesi davalılar adına oluşan tapunun iptali ile taşınmazın yeniden kooperatif üzerine tescilini talep etmiştir.
 
@@ -192,6 +218,8 @@ Eldeki davada ticaret sicili memurluğu yazısından kooperatifin sicilden terki
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/4807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855034400)
 
 Davacı-karşı davalı SS. Gölbaşak Konut Yapı Kooperatifi, yanlar arasındaki Ankara 18. Noterliğince doğrudan düzenlenen 16.12.2003 tarihli ve 50083 yevmiye numaralı arsa payı karşılığı inşaat sözleşmesinin davalı-karşı davacı SS Anayön Konut Yapı Kooperatifinin haksız feshi sebebiyle uğradığı öne sürülen 45.000,00 TL menfi zarar ve 1.000,00 TL müsbet zararın tazminini talep etmiş, 13.04.2007 tarihli ıslah dilekçesi ile de menfi zarar kapsamında 57.441,00 TL’nin tahsilini istemiştir.
 
@@ -212,6 +240,8 @@ O halde 07.03.2007 tarihli bilirkişi kurulu raporunda gösterilen yüklenici ko
 SONUÇ:Yukarıda (1.) bendde belirtilen nedenlerle davacı-karşı davalı SS Gölbaşak Konut Yapı Kooperatif vekilinin sair temyiz itirazlarının reddine, (2.) bendde açıklanan sebeplerle diğer temyiz itirazlarının kabulü ile kararın anılan kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 16. HD 2009/3679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867091800)
 
 Davacı vekili, müvekkili kooperatifin önceki yönetimi tarafından usul ve yasaya aykırı olarak alınan yönetim kurulu kararları ile davalıların kooperatife üye yapıldığını ileri sürerek, davalıların üyeliklerine ilişkin yönetim kurulu kararların iptalini, davalıların üye olmadıklarının tespitini, taşınmazlara el atmanın önlenmesini, kooperatife teslimini ve haksız kullanım nedeniyle belirlenen ecri misil miktarının temerrüt faiziyle davalılardan tahsilini talep ve dava etmiştir. Davalı ... vekili, müvekkilinin usulüne uygun olarak kooperatif üyesi olduğunu, üyeliğinin devam ettiğini ve kooperatif ile aralarındaki işlemlerin yasal olduğunu savunmuştur. Davalı ... , kendisine başka ödeme yapılmayacağının bildirildiğini, diğer masraflar için ödemeler yaptığını savunmuştur.
 

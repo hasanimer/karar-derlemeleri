@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2024/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007652900)
+
 Davalı vekili cevap dilekçesinde özetle; kredi sözleşmesinin tüketici kredisi olmayıp ticari kredi olduğunu, tarafların da tacir olması ve işin ticari işletme ile ilgili olarak çekilen kredi sözleşmesine dayandığının sabit olduğu, bu nedenle davanın tüketici mahkemelerinde değil, asliye ticaret mahkemelerinin görevli olduğunu, taraflar arasında imzalanan genel kredi sözleşmesi ile davacının müvekkilinden kullandığı kredinin teminatı olarak banka nezdinde bulunan tüm alacakları, mevduat ve bloke hesapları, emekli olması halinde emekli maaşları üzerinde hapis, mahsup ve takas etme yetkisini, müvekkili bankaya verdiğini, müvekkili bankanın bu yetkiyi kullandığını, bu sebeple davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -63,6 +65,8 @@ Antalya 1. Asliye Ticaret Mahkemesi'nin 23/05/2021 tarih ve ... Esas - ... Karar
 
 ## İstanbul BAM 12. HD 2024/385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013240100)
+
 Esas sayılı dosyasında ise Business Kart ve Esnek kredi kaynaklı 7.827,45-TL asıl alacak, 6.121,31-TL işlemiş faiz, 306,06-TL BSMV, 380,50-TL masraf olmak üzere toplam 14.635,32.-TL üzerinden üzerinden icra takibi başlatıldığı, davalının her iki icra takibine itirazı üzerine asıl davada 2018/37209 Esas sayılı, birleşen davada ise 2018/37208 Esas sayılı dosyası yönünden davalının itirazının iptali talep edilmiştir.Davacı banka tarafından asıl dava ile ilgili 2018/37209 Esas sayılı takibe konu alacağa uygulanan takip öncesi faizin oranının düşük olduğu, ayrıca genel kredi sözleşmesinin 11. maddesindeki açık düzenleme nedeniyle temerrüt faizinin hesabın kat edildiği tarihten itibaren uygulanması gerektiği ileri sürülmüştür.Genel Kredi Sözleşmesi'nin “Temerrüt” başlıklı 11/b. maddesi;
 “...Müşteri, temerrüt halinde, belli vadeli borçlarda bu vade tarihinden; hesap kapatma (hesap kesme, kat etme) ihbar ile muaccel hale gelen hesaplarda hesap kapatma tarihinden; bu sözleşmedeki özel hükümler gereği ihbarsız (kendiliğinden) muaccel hale gelen borçlarda ise bu borcun kendiliğinden muaccel hale geldiği tarihten itibaren, bunların Banka'ya bu Sözleşme koşullarında tamamen geri ödeyeceği tarihlere kadar geçecek günler için, kullandığı tüm kredilere Banka'ca uygulanan kredi faiz oranlarından muacceliyet tarihi itibariyle en yüksek olan kredi faiz oranına, bu oranın % 50 (yüzdeelli) ilavesi ile bulunacak oranda temerrüt faizi tatbik edileceği.. taahhüt eder..." şeklindedir.Davacı vekili ,sözleşmenin bu hükmü nedeniyle hesabın kat edildiği tarihten itibaren temerrüt faizi uygulanması gerektiği ileri sürülmüş ise de 6102 sayılı TTK’nın 7/1 maddesine göre; kefile, taahhüt veya ödemenin yapılmadığı veya yerine getirilmediği ihbar edilmeden temerrüt faizi yürütülemez. Dolayısıyla asıl borçlunun borcunu ödemediği müteselsil kefile ihbar edilmedikçe, oluşan temerrüt faizinden müteselsil kefil sorumlu tutulamaz.
 Diğer taraftan taraflar arasındaki sözleşmede temerrüt faizine esas faizin bankaca fiilen uygulanan en yüksek faizin esas alınacağı düzenlenmiştir. Ne var ki davacı banka tarafından daha yüksek oranda faiz uygulandığına dair herhangi bir delil ibraz edilmemiştir.
@@ -72,6 +76,8 @@ Diğer taraftan taraflar arasındaki sözleşmede temerrüt faizine esas faizin 
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 6. Asliye Ticaret Mahkemesi'nin 2019/134 Esas - 2021/12 Karar sayılı 13/01/2021 tarihli kararının, HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; I-"Asıl davanın kısmen kabulü ile; 1-Nakit alacak yönünden; İstanbul.... İcra Dairesi'nin ... Esas sayılı takip dosyasına davalı tarafından yapılan itirazın 2.950 …
 
 ## İstanbul BAM 13. HD 2024/367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005961800)
 
 Dava; genel kredi ve kefalet sözleşmelerine dayalı kredi alacaklarının tahsili amacıyla, davalı kefil aleyhine başlatılan takibe vaki itirazın iptali istemine ilişkin olup, mahkemece davanın kısmen kabulüne karar verilmiş, karara karşı taraf vekilleri tarafından istinaf kanun yoluna başvurulmuştur.
 
@@ -86,6 +92,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 12. HD 2024/343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005999400)
+
 …
 
 : Dava, ödenmeyen taşıt kredisi, gayrinakdi kredi depo bedeli ile kasko poliçe bedelinin tahsili için yapılan icra takibine vaki itirazın iptali talebine ilişkindir. Davacı ile asıl borçlu şirket arasında 1.10.2015 tarihli 1.000.000-TL limitli GKS düzenlendiği, davalı ...'ün yasal koşulları taşıyan müteselsil kefaleti olduğu, sözleşme gereği davalı şirkete 16.10.2015 tarihinde aylık %1.39 yıllık %16.68 faiz oranlı 36 ay vadeli 170.000-TL taksitli ticari (2. El) kredi (Taşıt Kredisi) kullandırıldığı, sözleşmenin 9.8. maddesi gereği Taşıt kredisinin ... " borçlunun nakden veya bankanın usulleri çerçevesinde düzenleyeceği keşide çekini teslim almak suretiyle ya da kredi tutarının yazılı talimatına istinaden 3. kişiye havale edilmesi veya keşide çekinin 3. kişiye teslimi şeklinde kullandırılabileceği ; bankanın kredi tutarını sözleşme gereği davalı borçlu hesabına yatırılmasında sözleşmeye aykırılık olmadığı; sözleşmenin 10.8 md gereği " Motorlu nakil Vasıtası Rehninde ...
@@ -98,6 +106,8 @@ Sözleşmenin 10.9 maddesi uyarınca müteselsil kefillerin müşteri lehine aç
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010716100)
 
 Dava konusu takip kefalete ilişkin olmayıp, rehinin paraya çevrilmesine ilişkindir.
 
@@ -112,6 +122,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 43. HD 2024/307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047457300)
+
 Bilirkişi raporunda davalı şirketin, davacı banka İle 05/10/2016 tarihinde imzalamış olduğu Üye İşyeri Sözleşmesi'nden sonra, İlk işlem tarihi 03/11/2016 gece yarısına doğru Saat 23.02 de olmak üzere, davacı banrka tarafından tahsis edilmiş olan sanal POS üzerinden, işyerinde kredi kart kabul etmeye başladığı ve işlem bedellerinin davalı şirketin davacı bankanın Beyoğlu Şubesi nezdindeki no.lu döviz tevdiat hesabına Euro döviz cinsinden alacak kaydedilerek davalı şirkete ödendiği, ilki 18/04/2016 tarihi olmak üzere, davacının işyerinde ( Sanal POS 'unda ) gerçekleşen ve kredi kartı ile yapılmış olan mesafeli işlemlerle ilgili olarak, kart sahiplerinin itirazları üzerine, kart sahibi bankalar tarafından chargebacklerin) gelmeye başladığı, 95 adette toplam Euro 204.108,03 tutarındaki işlemlerin davacı bankaya chargeback olarak geri gelmiş olduğu, davalı şirkete ait mevduat hesabının müsait olmaması ( bakiyesinin yetersiz olması ) nedeniyle, davalı şirkete ait işyerinde, sanal POS üzerinden yapılmış olan kredi kartı ile mesafeli işlemlerden kaynaklanan 204.108,03 Euronun davalı şirketten tahsil edilememiş olduğu ve davacı bankada 204.108,03 Euro tutarında maddi zarar meydana gelmiş
 olduğu belirtilmiştir. 5464 sayılı Banka Kartları ve Kredi Kartları Kanununun 32. maddesine göre,kart numarası bildirilmek sureti ile üye işyerinden telefon, elektronik ortam, sipariş formu veya diğer iletişim araçları yoluyla yapılan işlemlerden doğacak anlaşmazlıklarda ispat yükü üye işyerine aittir. Somut olayda taraflar arasında Üye İşyeri Sözleşmesi ve Genel Kredi Sözleşmesi tanzim edildiği, davalı üye iş yerine pos cihazı bağlandığı, pos cihazından itirazlı işlemlerin mail-order yöntemiyle gerçekleştirildiği, tele order/mail order yöntemiyle yapılan satışlardan doğan ihtilaflarda işlemler kartsız ve şifresiz yapıldığı için üye iş yerinin doğrudan sorumlu olduğu, davalı üye işyerinin 5464 sayılı Kanunun 32 maddesine göre ispat yükümlülüğünü yerine getiremediği,banka tarafından yapılan harcama belgeleri davalı üye işyerinden istenildiği halde davalı tarafından ibraz edilmediği anlaşılmaktadır.
 
@@ -124,6 +136,8 @@ Buna göre asıl alacak hesap kat tarihi itibari ile belirlendikten sonra hesap 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı banka vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004571900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/05/2021 tarih 2020/326 Esas 2021/399 Karar sayılı kararında; "......Davalılar cevap dilekçelerinde her ne kadar dava dışı ...Tic Ltd. Şti hakkında İstanbul Anadolu 2.
 
@@ -160,6 +174,8 @@ Davanın istihkak davasına ilişkin yasal süreç tamamlanmadan açıldığı, 
 
 ## İstanbul BAM 17. HD 2024/180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996267600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davanın kabulüne, 26.688,00-TL fatura bedelinin 20/05/2018 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, gecikme cezası bedeli olan 11.300,00-TL'nin davalı ... Ticaret Ltd.
 
 …
@@ -176,6 +192,8 @@ Sözleşmenin Danışmanlık ve Hizmet Bedelinin Ödenmesi başlıklı 3/C madde
 sözleşmeyi tek taraflı fesih etmesi ile birlikte, bu sözleşme kapsamında hak ettiği bedeller, yaptığı harcamalar ile uğradığı zarar, ziyan ve kar mahrumiyeti bedellerini Müşteri'den tazmin etme hakkı doğmuş olacaktır. Böyle bir durumda Müşteri ayrıca yukarıda 3-C maddesinde belirtilen hizmet bedelinin % 50 (yüzde elli) oranında gecikme cezası ödeyeceğini kabul, beyan ve taahhüt eder." hükmünün yer aldığı, davacı şirket tarafından Beyoğlu ...Noterliği tarafından düzenlenen 15/05/2018 tarih ve ... yevmiye numaralı ihtarname ile hizmet bedelinin 3 gün içinde ödenmesinin davalı şirkete ihtar edildiği, ihtarnamenin davalı şirkete 16/05/2018 tarihinde tebliğ edilmiş olmasına rağmen 3 gün içinde ödeme yapılmadığı anlaşılmış, davalı şirketin 20/05/2018 tarihi itibariyle temerrüde düştüğü ve sözleşmenin 3.4.maddesi gereğince davacı şirketin cezai şarta hak kazandığı bu nedenle 22.600,00 TL'nin %50'si olan 11.300,00 TL cezai şartın davalı şirketten tahsiline karar verilmesinde hukuka aykırı bir yön görülmemiştir. Açıklanan nedenler ile davalılar vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun 353/1b-1 bendi gereğince esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 53. HD 2024/177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007901100)
 
 Mahkemece yapılan imza incelemesi neticesinde kefalet sözleşmesinde bulunan imzaların davalılara ait olmadığı gerekçesiyle davanın reddine karar verilmiş, karar davalı vekilince istinaf edilmiştir. Davacı vekili istinafında, davalıların icra takibine konu kefalet şerhindeki imzalara İİK 62/5. Maddesinde belirtildiği gibi ayrıca ve açıkça itiraz etmediklerinden borcu konu kefalet şerhini kabul ettiklerini belirtmiştir. Davaya konu takipte , takip dayanağı olarak cari hesap alacağı gösterildiği, kefalet sözleşmesi dayanak yapıladığı için İİK 62/5. Maddesi uygulama yeri bulunmamaktadır. Davalı vekilinin bu yöndeki istinafı yerinde görülmemiştir. Davacı vekili diğer bir istinaf itirazı olarak, mahkemece kötüniyet tazminatına hükmedilmesinin hatalı olduğunu belirtmiştir. Dosyada bulunan 19.03.2014 tarihli "müşterek müteselsil kefalet şerhi" yazılı davaya konu kefalet sözlemesinde, davacının imzasının bulunmadığı gibi ilgili kefalet sözleşmesi takibe konu yapılmadığı hususu dikkate alındığında, davacının kötüniyetli olduğu ispatlanmamış olduğundan, mahkemenin kötüniyet tazminatına hükmetmesi hatalı olmuştur.
 Davalı vekilinin bu yöndeki istinaf itirazları kabul edilerek, kararın kötüniyet tazminatının reddine dair yeniden hüküm kurulmasına karar vermek gerekmiştir. Davacı vekili diğer bir istinaf itirazı olarak kefalet metnindeki yazıların da incelenmesi gerektiğini, sadece imzaların incelendiğini belirtmiştir. 6098 sayılı Türk Borçlar Kanununun şekil başlıklı 583.maddesi " Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947379400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Davacı sigorta şirketinin davalı şirket hakkında İstanbul Anadolu ...
 
 …
@@ -32,6 +34,8 @@ Buna göre, borçlu borcunu ikrar etmişse, özellikle faiz ödemiş veya kısme
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekiliniN istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 11. HD 2023/1486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950640300)
 
 Davalılar ..., ..., ..., ... ve ... vekili, müvekkilleri ile davacı banka arasındaki ilişkinin hizmet ilişkisi olarak değerlendirildiğinde BK'nun 60. maddesi uyarınca 1 ve 10 yıllık zaman aşımı sürelerinin geçerli olacağını, davaya konu şirkete açılan kredilerin tamamının 1997 yılı içinde kullandırıldığını ve dava zamanaşımı sürelerinin geçtiğini, davacı bankanın dava açabilmesi için genel kurul kararı gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ Davalılar ..., ..., ..., ... ve ... vekilinin istinaf başvurusunun KABULÜ ile
 
 ## İstanbul BAM 9. HD 2023/1224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916156800)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, kasko sigorta poliçesi gereği sigortalısına ödeme yapan davacının ödediği bedelin, 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesine göre kazaya kusuruyla sebebiyet verdiği iddia edilen aracın işleteninden rücuen tahsili istemine ilişkindir. İlk Derece Mahkemesince KTK'nın 109. maddesinde düzenlenen zamanaşımı süresi geçtiği gerekçesiyle davanın reddine karar verilmiştir. Yargıtay'ın 17.01.1972 gün ve 1970/2 Esas 1972/1 Karar sayılı İçtihadı Birleştirme Kararında, bu tür rücu davalarında, sigortacının tabi olduğu zamanaşımının, sigorta ettirenin aynı zarar sorumlusu aleyhine açabileceği davanın zamanaşımına tabi ve aynı tarihte başlayacağı kabul edilmiştir. Dolayısıyla sigortacı, sigorta ettiren bakımından işlemeye başlayan zamanaşımı süresinden geriye kalan süre içinde rücu davasını açmak durumunda olup, sigortalısına yaptığı ödeme ile zamanaşımı kesilmez ve kendisi için yeni baştan işlemeye başlamaz.
 KTK'nın 109/2.maddesine göre "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar. Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uzun bir zaman aşımı süresi öngörmüş bulunursa, bu süre, maddi tazminat talepleri için de geçerlidir." TBK'nın 154. maddesi zamanaşımını kesen haller sayılmıştır. Hükme göre, borçlunun borcunu ikrar etmesi, faiz ödemesi, kısmi ifada bulunması, rehin vermesi veya kefil göstermesi, alacaklının dava veya defi yoluyla hakeme veya mahkemeye başvurması, icra takibinde bulunması ve iflas masasına başvurması hallerinde zamanaşımı kesilir. Zamanaşımının kesilmesiyle, yeni bir süre başlar.
 
@@ -62,6 +68,8 @@ Bu durumda İlk Derece Mahkemesince ödeme belgesi ve ilgili icra dosyası getir
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/1028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919475500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/11/2020 tarih 2020/74 Esas - 2020/538 Karar sayılı kararında;"Dava, İİK m.67'de düzenlenen itirazın iptali davasıdır. Mahkememizin 08/05/2019 tarih 2016/286 Esas ve 2019/444 Karar sayılı kararı ile; "İhtilaf, davacının davalıdan alacaklı olup olmadığı varsa miktarının tespiti noktalarında toplanmaktadır.
 
@@ -79,6 +87,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacının istinaf ba�
 
 ## İstanbul BAM 43. HD 2023/866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947694700)
+
 …
 
 : Dava, uluslararası karayolu taşımasına konu yükün alıcısına hasarlı teslim edilmesi nedeniyle sigortalısının uğradığı zararı tazmin eden sigorta şirketinin, ödediği zarar tutarını taşıyıcıdan rücuen tahsili istemiyle başlatılan icra takibine vaki itirazın davasıdır.İlk derece mahkemesince yapılan yargılama sonucunda; davanın zamanaşımı nedeniyle reddine karar verilmiş; bu karara karşı, davacı vekilince, yasal süreleri içinde istinaf başvurusunda bulunulmuştur. İstinafa gelen uyuşmazlık temelde, davanın zamanaşımına uğrayıp uğramadığı noktasındadır.Davaya esas İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasının incelenmesinde takip talebinin 13/03/2015 olduğu, alacaklının ...A.Ş., borçlunun ...
@@ -94,6 +104,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 43. HD 2023/426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889093500)
+
 …
 
 : Dava, açık hesaptan kaynaklanan alacağın tahsili davasıdır.İstinafa gelen uyuşmazlık temelde, iddia olunan alacağın zamanaşımına uğrayıp uğramadığı noktasındadır.Davacı tarafça, cari hesap ilişkisi kapsamında ve tarafların mutabakatı ile son halini alan cari hesap borcunun ödenmesi için eldeki alacak davası açılmıştır. Davalı tarafça diğer savunmaların yanı sıra zamanaşımı defi ileri sürülmüştür.Dava dilekçesindeki anlatımlara göre taraflar arasındaki ilişkinin 2006 yılında başladığı anlaşılmaktadır. Yine davacı tarafça sunulan döküme göre, borç doğuran işlemlerin 2006-2007-2008 yıllarında gerçekleştiği görülmektedir.6098 sayılı Türk Borçlar Kanunu(TBK)'nun 146. Maddesine göre, Kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir. 818 sayılı Borçlar Kanunu'nun 125. Maddesinde de aynı düzenleme mevcuttur.Davacının dökümündeki borç doğuran işlemlerin 2006-2007-2008 yıllarında gerçekleşmiş olup, dava tarihi itibariyle bu alacaklar zamanaşımına uğramıştır.TBK'nın 154.
@@ -103,6 +115,8 @@ Bu haliyle iddia olunan alacak zamanaşımına uğramış olup mahkemece bu nede
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2022/2443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849751900)
 
 Davacı vekili dava dilekçesinde özetle, 09.05.2007 tarihinde davalıya zorunlu mali sorumluluk sigorta poliçesi ile sigortalı dava dışı ...’nın sevk ve idaresindeki ... plakalı aracı ile davacının sevk ve idaresindeki ... plakalı araca çarpması sonucu davacının yaralandığını, malul kaldığını, davalı ... şirketince davadan önce 26.05.2015 tarihinde 15.794,61 TL ödenmesine rağmen ödemenin yetersiz olduğunu belirterek, HMK’nun 107. maddesi gereğince fazlaya ilişkin hakları saklı tutularak şimdilik 100,00 TL geçici, 1.900,00 TL sürekli işgöremezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 03.02.2020 tarihli bedel arttırım dilekçesi ile sürekli işgöremezlik talebini 16.603,31 TL’ye, geçici işgöremezlik talebini 989,52 TL’ye yükseltmiştir.
 
@@ -126,6 +140,8 @@ Kabule göre de davacının davalıya başvurusu sırasında sunduğu 20.03.2015
 
 ## İstanbul BAM 14. HD 2022/1211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811839200)
+
 Dava, dava konusu iki adet çek nedeniyle sebepsiz zenginleştiği ileri sürülen keşideciye karşı TTK'nın 732.maddesi uyarınca açılmış alacak davasıdır. İlk derece mahkemesince yapılan yargılama sonucunda davanın reddine, karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. TTK'nın 732/1. maddesinde, zamanaşımı sebebiyle veya poliçeden doğan hakların korunması için gerekli olan işlemlerin yapılmasının ihmal edilmiş olması dolasıyla, düzenleyenin veya kabul edenin poliçeden doğan yükümlülükleri düşmüş bile olsa, bunlar poliçenin hamiline karşı, onun zararına zenginleşmiş olabilecekleri kadar borçlu kalırlar. Keşidecisi davalı ... Ltd. Şti. olan, 19.06.2010 keşide tarihli, 55.000 TL bedelli çek ile 22.05.2010 keşide tarihli, 60.000 TL bedelli çekler dava dışı ... Ltd. Şti. emrine ciro edilmiştir. Çekler, lehtar cirosu ile dava dışı ..., onun cirosuyla ..., onun cirosuyla ...'ya ciro edilmiştir. Çeklerde, davacının cirosu bulunmamaktadır.
 Çeklerin süresinde ... tarafından ibraz edildiği, karşılıksız işleminin yapıldığı anlaşılmıştır. Yetkili hamil olduğu anlaşılan ... tarafından dava konusu bir adet çekin Bakırköy ... İcra Müdürlüğünün ... Esas sayılı dosyasında takibe konu edildiği anlaşılmıştır. Keşideci tarafından Bakırköy 3. Asliye Ticaret Mahkemesinin 2014/378 Esas sayılı dosyasında çek cirantaları ..., ... ve ... aleyhine, 09.06.2010 tarihinde menfi tespit davası açılarak, bu dosyada Bakırköy ... İcra Müdürlüğünün ... Esas sayılı dosyasında takibe konu edilen 60.000 TL bedelli çek yönünden davalılara borçlu olmadığının tespiti talep edilmiştir. Birleştirilen Bakırköy 4.Asliye Ticaret Mahkemesinin 2010/187 Esas sayılı dosyası ise 25.06.2010 tarihinde açılmış, bu davada ise 55.000 TL bedelli çekin ... tarafından ibraz edildiği henüz takibe konu edilmediği belirtilerek, menfi tespit talep edilmiş, her iki dava birleştirilmiştir.
 
@@ -137,6 +153,8 @@ Somut olayda, davacı tarafından yapılmış bir takip, açılmış bir dava ve
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2021/1201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695870100)
 
 Şti. ve ... ve ... oldukları, ihtarnamenin konusunun, 27.03.1998 tarihli taşıt kredisi borçlanma sözleşmesine istinaden bankadan alınan taşıt kredi sözleşmesinin eki niteliğindeki geri ödeme planında gösterilen Temmuz/ Ağustos/ Eylül 1998 aylarına ilişkin taksitlerin ödenmemesinden kaynaklı olarak oluşan muacceliyet sebebiyle ihtarnamenin tebliğinden itibaren üç gün içerisinde 2.560.882.467 TL'nin faiz ve ferileri ile birlikte ödenmesinin talep edildiği, söz konusu ihtarnamenin tüm taraflara tebliğ edildiğine ilişkin tebliğ şerhini içerir onaylı suretin bulunduğu, yine dosya içerisinde 27.03.1998, 27.08.1998, 27.09.1998 tarihlerini ilişkin taksit miktarlarını gösterir geri ödeme planının olduğu anlaşılmaktadır.Davaya esas İstanbul .... İcra Müdürlüğünün ... esas sayılı dosyası incelendiğinde; alacaklının ... Bankası A.Ş., borçlunun ... Şti. ve ... ve ... olduğu, ödeme emrinin 24.03.2017 tarihinde düzenlendiği görülmektedir.Davaya esas kredi sözleşmesi 27.03.1998 tarihinde imzalanmakla, imzalandığı tarihte yürürlükte bulunan 818 sayılı Borçlar Kanunu’nda gerçek kişi kefillerin kefaletlerinden sorumlu olacakları süre yönünden bir zaman sınırlaması öngörülmemiştir.
 Ancak 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu (TBK)’nun 598. maddesinin üçüncü fıkrası ile gerçek kişilerin kefaletinin kefalet tarihini takip eden 10 yılın sonunda kendiliğinden sona ereceği düzenlenmiştir. Yine 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 5. maddesinin ikinci fıkrasında, Türk Borçlar Kanunu ile hak düşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olduğunda başlangıç tarihi itibariyle bu süre dolmuşsa, hak sahiplerinin Türk Borçlar Kanununun yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanacakları, ancak, bu ek sürenin, Türk Borçlar Kanununda öngörülen süreden daha uzun olamayacağı öngörülmüştür.Somut olayda 6098 sy TBK yürürlüğe girmeden önce kredi hesabı kat edilmiş ve asıl dava davanın davacısı kredi alacağı muaccel olmuştur. Bu durumda işleyecek zaman aşımı süresi 818 sy BK 125 maddesindeki 10 yıllık süre olup, TBK'nın 146 maddesindeki süre ile aynıdır.

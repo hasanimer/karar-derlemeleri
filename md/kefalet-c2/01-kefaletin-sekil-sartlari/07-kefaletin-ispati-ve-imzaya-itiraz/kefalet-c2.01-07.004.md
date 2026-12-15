@@ -101,6 +101,8 @@ Alacağı temlik eden davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1
 
 ## İstanbul BAM 44. HD 2026/688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208862400)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesin kararıyla;...Davacımızda zaten icra takibine konu edilen senetler sebebiyle davalı tarafa borçlu olduğunu, önceden aldığı bu borcu ödemek için ve senet bedellerine karşı bu paraları ödediğini iddia etmektedir. Ortada icra takibine konan 8 senet, bu senetlerin vade tarihlerine uyumlu olarak yapılan ve tam senet bedellerine eşit bir ödeme söz konusu olup; artık bu ödemelerin icra takibine konu senetlere ilişkin olmadığının; taraflar arasındaki 2. ve 3.
 
 …
@@ -115,6 +117,8 @@ Madde deki karine dikkate alınarak davacının ödeme iddiasını ispatlayıp i
 İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 25/12/2023 tarih, 2023/366 E. 2023/940 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2026/480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200716200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı tarafça, davacı banka ile dava dışı ...Şirketi arasında genel kredi sözleşmesinin imza altına alındığı, davalı .... ( ... ) ' ın söz konusu sözleşmeyi müşterek borçlu müteselsil kefil sıfatı ile imzaladığı,sözleşmeden kaynaklanan borcun ödenmediğinden bahisle davalı ...
 
@@ -136,6 +140,8 @@ taksitlerin ödenmemesi halinde taraflar arasındaki sözleşmeye göre geriye k
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205045900)
 
 Davalı ... cevap dilekçesinde; kendisinin ve eşinin hisse sahibi olduğu şirketin davacı banka ile imzaladığı sözleşmeyi müteselsil kefil sıfatıyla imzalamasının eşinin baskısı ile olduğunu, imzayı baskı altında attığını, rızasının olmadığı hususunda davacının bilgi sahibi olduğunu, ihtarnamede hangi tarihli sözleşme gereğince sorumlu olduğunun belirtilmediğini, ihtarname konusunun anlaşılabilir olmadığını, tarihi belirtilmemiş sözleşmede kefaletinin devam etmediğini, kefalet ilişkisinin ilk çekilen kredi dışında yenilenmediğini, son 3 yıl içinde banka nezdinde herhangi bir belge imzalamadığını, borçlu olmadığını belirterek davanın reddi ile %20'den az olmamak üzere kötü niyet tazminatına hükmedilmesini istemiştir.
 
@@ -159,6 +165,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## İstanbul BAM 44. HD 2026/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202206800)
+
 Sahtecilik def'inin mutlak bir def'i olup, herkese karşı ileri sürülebileceği yapılan inceleme ile takibe konu bonolardaki imzasının davacıya ait olmadığının tespit edildiği, davalı alacaklının davacının bonolardan sorumlu tutulması gerektiğini ispat edemediği bu nedenlerle menfi tespit talebinin kabulü kararının dosya kapsamı ve hukuka uygun olduğu anlaşılmıştır.Davalı tarafça soruşturma dosyasının sonucunun beklenmesi gerektiği ileri sürülmüş ise de, hukuki işlem niteliğindeki bononun sahteliğine ilişkin bilirkişi raporu bulunması nedeniyle, soruşturma dosyasının beklenilmesinin sonuca etkili olmadığı bu konudaki istinaf isteminin reddi gerektiği anlaşılmıştır.Öte yandan, mahkemece davalının kötüniyetli olduğu ispat edildiğinden kötü niyet tazminat talebinin kabulüne karar verilmiş, davalı vekili kötüniyet tazminatı talebinin kabulüne kararına karşı istinaf talep etmiştir.2004 Sayılı İcra ve İflas Kanunu'nun 72. maddesi uyarınca menfi tespit davası açan borçlunun tazminat isteme hakkı vardır. Anılan maddenin 5. fıkrası aynen; “Dava borçlu lehine hükme bağlanırsa derhal takip durur.
 İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir. Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın yüzde yirmisinden aşağı olamaz.” hükmünü içermektedir.Madde metninden de açıkça anlaşıldığı üzere menfi tespit davası açmak zorunda bırakılan borçlunun tazminat talep edebilmesi için gerekli koşullar; bu yönde bir talep olması, borçluya karşı icra takibi yapılmış bulunması ile takibin haksız ve kötüniyetli olmasıdır.
 
@@ -171,6 +179,8 @@ Bakırköy 4. Asliye Ticaret Mahkemesi'nin 25/10/2023 tarih, 2022/897 E., 2023/8
 …
 
 ## İstanbul BAM 44. HD 2026/406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199439800)
 
 Hukuk Dairesi’nin 2023/4484 E., 2023/4518 K. sayılı ilamıyla reddedildiği anlaşılmıştır.Mahkemece, davanın kabulüne, davacının takip nedeniyle borçlu olmadığının tespitine, 227.698,30 TL’nin ödeme tarihi 04.10.2021’den itibaren avans faiziyle davacıya iadesine şartları oluşmadığından kötüniyet tazminatı talebinin reddine karar verilmiş, taraf vekilleri istinaf talep etmiştir.Dosya kapsamına göre,uyuşmazlığın, davacının icra dosyasında düzenlenen kefalet tutanağına dayalı olarak borçlu olup olmadığının tespiti ile bu kapsamda yapılan ödemelerin istirdadının mümkün olup olmadığı noktasında toplandığı, davacı tarafından, Bakırköy 2. İcra Müdürlüğü’nün... sayılı dosyasında 21.07.2017 tarihli icra kefalet tutanağı ile 226.575,79 TL yönünden kefil olduğu, ancak bu kefaletin TBK’nın 583. maddesinde öngörülen şekil şartlarını taşımadığı sabittir. İİK'nun 38. maddesi uyarınca icra dairesindeki kefaletler, müteselsil kefalet niteliğinde olup, ilamların icrası hakkındaki hükümlere tâbidir.
 Buna göre, ilamlı icra takibine konu edilebilmesi, bir diğer ifade ile icra kefiline icra emri tebliğ edilebilmesi için, icra kefaletinin yasada öngörülen şekil şartlarına uygun olarak yapılmış olması gerekir.Bu nedenle, TBK m.583’te düzenlenen şekil şartlarının mahkemece re’sen dikkate alınması gereken geçerlilik şartı olarak düzenlendiği, TBK m.12/2 gereği geçerlilik şartlarındaki eksikliğin hükümsüzlük sonucunu doğuracağı bu nedenle taraf beyan ve kabulleri ile hükümsüzlük sonucunun bertaraf edilemeyeceği açıktır. "Kefalet sözleşmesinin şekle aykırılık nedeniyle hükümsüzlüğünü hâkimin re’sen göz önünde tutması gerekir (Tandoğan, s. 741). Alacaklı kesin hükümsüz bir kefalet sözleşmesine dayanarak kefilden ifa talebinde bulunamayacağı gibi, kefilin yapacağı ifanın hükümsüzlüğü düzeltici etkisi de olmaz. Alacaklı ifa talebini dava yolu ile ileri sürerse, hâkim kefil tarafından ileri sürülmese bile şekle aykırılığı görevi gereği göz önünde tutar.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 19. HD 2020/1846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615929400)
+
 Dairemizce TBK’nun 598. maddesi ile getirilen 10 yıllık sürenin bir zamanaşımı süresi olmadığı, dolayısıyla kesilmesinin veya durmasının söz konusu olamayacağı, 10 yıllık sürenin gerçekleşmesi ile birlikte kefilin yükümlülüğünün kendiliğinden yasa gereği ortadan kalkacağı, hakimin bu süreyi re’sen gözeteceği, sözleşme tarihi olan 05.04.2000’den itibaren kefilin kefalet akdinden dolayı sorumlu olacağı 10 yıllık sürenin sona erdiği, bu sebeple ilk derece mahkemesinin 10 yıllık süreyi esas alarak davayı reddetmesinin yerinde olduğu, ancak bu sürenin zamanaşımı süresi olmayıp, kefilin borçtan sorumlu tutulabileceği süre olduğu gerekçesiyle davacının istinaf taleplerinin reddine ve şahsi kefile karşı 10 yıllık sürenin geçmiş olması nedeniyle davanın reddine yönelik dairemizce kurulan hüküm temyiz incelemesi sonucu bozulmuştur. Yargıtay bozma ilamında, "....05.04.2000 tarihli İşbirliği Sözleşmesi davalı ... tarafından adi kefil olarak imzalanmıştır. Sözleşmenin imzalandığı tarihte yürürlükte bulunan 818 sayılı Borçlar Kanunu’nda gerçek kişi kefillerin kefaletlerinden sorumlu olacakları süre yönünden bir zaman sınırlaması öngörülmemiştir.
 Ancak 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu’nun 598. maddesinin üçüncü fıkrası ile gerçek kişilerin kefaletinin kefalet tarihini takip eden 10 yılın sonunda kendiliğinden sona ereceği düzenlenmiştir. Yine 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 5. maddesinin ikinci fıkrasında, Türk Borçlar Kanunu ile hak düşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olduğunda başlangıç tarihi itibariyle bu süre dolmuşsa, hak sahiplerinin Türk Borçlar Kanununun yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanacakları, ancak, bu ek sürenin, Türk Borçlar Kanununda öngörülen süreden daha uzun olamayacağı öngörülmüştür. Somut olayda davalının 05.04.2000 tarihli adi kefaletinin üzerinden 10 yıl geçmekle 05.04.2010 tarihinde kefaleti kendiliğinden sona ermiş ise de, 6101 sayılı Yürürlük Kanunu gereğince 01.07.2012 tarihinden itibaren 01.07.2013 tarihine kadar kefalet sorumluluğu uzatılmıştır.
 
@@ -32,6 +34,8 @@ Maddesi gereği 1.500.000,00 USD'ye davalının şahsi kefil olduğu ve bu tarih
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacının istinaf talebinin KISMEN KABULÜNE, İstanbul 7. Asliye Ticaret Mahkemesinin 21/12/2016 tarihli, 2014/1152 Esas, 2016/872 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/1052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579349700)
 
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; "...İtibar edilen bilirkişi raporu ve uzman görüşlerinde de belirtildiği üzere; 6098 sayılı Türk Borçlar Kanununun 598/3 maddesindeki düzenlemeyle kefalet sözleşmelerinde getirilen 10 yıllık azami süre, yürürlük kanununun 5/2 ve 6. maddelerinde göre 818 sayılı Borçlar Kanunun zamanında düzenlenen sözleşmelere de uygulanır. Dava konusu kefalet sözleşmesi 31/05/2005 tarihinde yapıldığına ve 6098 saylı yasanın yürürlüğe girmesinden sonra kefalet süresinin uzatılması söz konusu olmadığına göre, 31/05/2015 tarihinde sözleşmenin geçerlilik süresi dolmuştur.
 
@@ -46,6 +50,8 @@ Takibin 6098 Sayılı Yasa'nın yürürlüğe girdiği 01/07/2012 tarihinden iti
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585372800)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; bilirkişi kurulunun; sektördeki belli başlı kamu ve özel bankaların ticari kredilerin erken kapatılması esnasında %5 ve %8 arasında değişen oranlarda erken kapama komisyonu uyguladıkları beyanla kredinin kapatıldığı tarihteki ana para tutarındaki %5 oranında erken kapama komisyonu tahakkuk ettirilebileceği görüşünün ifade etmiş olmakla beraber; bankanın davalı borçlu şirkete gönderdiği yazıda erken kapama tutarı üzerinden alınacak komisyon tutarını 656.387,00 USD olarak bildirmiş olması karşısında komisyon oranının banka tarafından (656.387x100/20.575.000) %3,19 olarak uyguladığının anlaşıldığı, davalılardan .....A.Ş., ....A.Ş.,... ...A.Ş.ile ...
 
@@ -63,6 +69,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davalılar ... A.Ş., .... A.Ş., .
 
 ## İstanbul BAM 16. HD 2020/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570205500)
+
 …
 
 : Dava, bankacılık işleminden kaynaklanan itirazın iptali davasıdır.Davalı taraf, davaya konu borcun üçüncü şahıs tarafından dış üstlenme ile üstlenildiğini, dolayısıyla BK'nun 198.maddesi uyarınca müvekkilinin kefalet sorumluluğunun sona erdiğini ileri sürmüş ise de, dosyada örneği bulunan protokolün TBK'nun 198.maddesi kapsamında davalının sorumluluğunu ortadan kaldıracak niteliğinin bulunmadığı görüldüğünden, davalının bu yöndeki istinaf talepleri yerinde değildir. Davalı, ayrıca kararın gerekçesiz olduğunu ileri sürmüş ise de, mahkeme kararının gerekçesi bulunduğundan bu yöne ilişkin istinaf talebi yerinde değildir. Ayrıca dava konusu alacak bankacılık işleminden kaynaklandığından likit olup davalı aleyhine icra inkar tazminatına hükmedilmesi doğrudur. Yine uyuşmazlık, ticari nitelikteki kredi sözleşmesinden kaynaklandığından sözleşmede öngörülen faiz oranının uygulanmasında bir isabetsizlik bulunmadığından bu yönlere ilişkin istinaf talepleri yerinde değildir. Ne var ki davalı, dava dışı şirkete kullandırılan kredi sözleşmesini kefil olarak imzalamıştır. Sözleşmedeki kefalet limiti 80.000,00 TL'dir.
@@ -72,6 +80,8 @@ Davalı takipte temerrüde düştüğünden takip sonrası dönem için temerrü
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul Anadolu 4.Asliye Ticaret Mahkemesi'nin 07/03/2017 gün, 2015/91 Esas, 2017/237 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2020/213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600286500)
 
 Kefilin, sorumlu olduğu azami miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır." Anılan kanun hükmü uyarında, kefilin sorumlu olacağı azami borç miktarı ile kefalet tarihinin de kefil tarafından kendi el yazısı ile yazılması bir geçerlilik şartıdır. Kefalet sözleşmesi 6098 sayılı Türk Borçlar Kanununun (TBK) 581 ila 603 üncü maddeleri arasında düzenlenmiştir. Kefalet sözleşmesi Türk Borçlar Kanunu'nun 581 inci maddesinde “kefilin alacaklıya karşı, borçlunun borcunu ifa etmemesinin sonuçlarından kişisel olarak sorumlu olmayı üstlendiği sözleşme” şeklinde tanımlanmıştır. Kanunda yer alan bu tanıma göre kefalet sözleşmesi, alacaklı ile kefil arasında kurulan ve alacaklıya kişisel güvence sağlayan bağımsız nitelikte bir borç ilişkisidir. Kefalet sözleşmesi kişisel bir teminat sözleşmesidir. Diğer sözleşmeler gibi kefil ile alacaklının karşılıklı ve birbirine uygun iradelerinin birleşmesi ile meydana gelir. Bu sözleşme ile kefil, asıl borçlunun borcunu alacaklıya karşı ifa edememesi tehlikesini kişisel olarak üstlenmektedir.
 Kişisel (şahsi) teminat sözleşmesinin alt kavramını oluşturan kefalet sözleşmesinin temel amacı, esas itibariyle asıl borç ilişkisinin tarafı olmayan üçüncü kişilerce, alacaklıya şahsi teminat (güvence) verilmesidir. BK’nun 492 nci maddesi gereğince kefilin sorumluluğu, asıl borcun geçerli oluşuna ve devamına bağlıdır (Hukuk Genel Kurulu’nun 4.7.2001 gün ve E:2001/19-534, K:2001/583 sayılı ilamı). Türk hukuk öğretisinde de, kefilin borcunun, fer’i (bağımlı) bir borç olduğu benimsenmiş; asıl borcun varlığına ve geçerliliğine bağlı olduğu vurgulanmıştır. Kefalet borcu, temin ettiği asıl borcun feri olup, asıl borç herhangi bir sebeple düşerse, kefil de borçtan kurtulabilir. Kefil, kanunun kendisine tanıdığı bu ve diğer hakları kullanmaya yetkilidir. Asıl borç tediye (ödeme) ile vesair surette düşerse, kefalet gibi feri haklar da düşer.
@@ -88,6 +98,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## İstanbul BAM 12. HD 2019/948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512755000)
+
 Dava, akaryakıt bayilik sözleşmesinin haksız feshedildiği ve asgari alım taahhüdüne aykırı davranıldığı iddiasına dayalı cezai şart ve kâr kaybı alacağının tahsili istemine ilişkindir.
 
 …
@@ -100,6 +112,8 @@ O halde 07.06.2004 tarihli Akaryakıt Bayilik Sözleşmesine İlişkin Zeyilname
 HÜKÜM: Yukarıda açıklanan nedenlerle;Davacı vekili ile davalı şirket vekilinin istinaf başvurularının HMK 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487421900)
 
 Dava, genel kredi sözleşmelerine kefaletten kaynaklanan alacağın tahsili amacıyla açılmış alacak davasıdır.
 
@@ -116,6 +130,8 @@ Türk Borçlar Kanunu' nun yürürlüğe girdiği 01.07.2012 tarihinden önce ke
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 19. HD 2018/1738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443549400)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı ... Tic. A.Ş.
 
@@ -134,6 +150,8 @@ Taraflar arasındaki tespit edilen uyuşmazlık, istinaf sebepleri ile Yargıtay
 
 ## İstanbul BAM 12. HD 2018/925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479513100)
+
 …
 
 : Uyuşmazlık alacaklı banka ile ...... Tic. Ltd. Şti. arasında akdedilen 23.10.2014,16/02/2016, 11/07/2017 tarihli 3 adet Genel Kredi Sözleşmelerine müteselsil kefil olan ihtiyati haciz talep edilen borçluların, hesabın kat edilmesine rağmen borcun ödenmemesi üzerine ihtiyati haciz istemine ilişkindir.Alacaklı vekili 3 adet sözleşmenin aslında tek bir çerçeve sözleşmesi olduğunu borçluların kefalet limitine kadar sorumlu olduklarını ileri sürmektedir.
@@ -143,6 +161,8 @@ karşılayan ..... ve ..... yönünden istemin kabulune; diğer borçlular yön�
 HÜKÜM :Yukarıda açıklanan nedenlerle: Alacaklı vekilinin istinaf başvurusunun KISMEN KABULÜNE; "1-Borçlular .... yönünden istinaf başvurusunun HMK 353(1)b-1 maddesi gereği ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396056400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece 05/10/2017 tarihli ek karar ile; her ne kadar itiraz edenler vekili GKS ve ihtarnameye itirazlarını belirtmiş ise de yargılamayı gerektirdiği, İİK 265 Mad.belirtilen ihtiyati haciz kararına yapılabilecek tahdidi itirazlar içinde yer almadığı gerekçesiyle şartları taşımayan itirazın reddine karar verilmiştir.
 

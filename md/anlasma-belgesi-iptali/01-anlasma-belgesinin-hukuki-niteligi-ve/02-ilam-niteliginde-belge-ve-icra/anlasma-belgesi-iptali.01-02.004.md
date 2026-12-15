@@ -78,6 +78,8 @@ Bu durumda Yerel Mahkeme tarafından dava değeri davacı tarafa açıklattırı
 
 ## Sakarya BAM 3. HD 2026/818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203472400)
+
 Davacı vekili dava dilekçesinde, davacı şirkete ait 67 ... plakalı araç ile 22.08.2024 tarihli kazada, davalı ruhsat sahibi ...'a ait, diğer davalı ...'ın sürücüsü olduğu 54 ... plakalı ticari aracın çarpması nedeniyle aracın ağır hasar gördüğünü, değer kaybı meydana geldiğini, kazanın meydana gelmesinde davalı araç sürücüsünün %100 kusurlu olduğunu beyan ederek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 95.000,00 TL maddi tazminatın fatura tarihi olan 03.09.2024 tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesinde, zamanaşımı, görev ve yetki itirazları bulunduğunu beyan ederek davanın usul ve esastan reddini talep etmiştir.
@@ -96,6 +98,8 @@ Dava, trafik kazası nedeniyle araç değer kaybı ve araç mahrumiyet bedeli is
 
 ## Ankara BAM 26. HD 2026/567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205051600)
+
 Davalı vekili cevap dilekçesinde, davacının avukat ile temsil edildiği bir arabuluculuk süreci sonunda imzalanan anlaşma tutanağının iptali için dava açmakta hukuki yararının bulunmadığını ve davanın bu nedenle dava şartı yokluğundan usulden reddi gerektiğini, İstanbul Bölge Adliye Mahkemesi'nin 2022/1021 E. sayılı kararına göre avukat yardımından yararlanan bir kişinin gabin iddiasında bulunamayacağını, ayrıca gabin ve hatanın aynı davada ileri sürülemeyeceğini, esasa ilişkin olarak ise davacının avukatının imzasını taşıyan usulüne uygun bir anlaşma belgesinin gabin veya hataya konu olmasının mümkün olmadığını, Yargıtay 4.
 
 …
@@ -103,6 +107,8 @@ Davalı vekili cevap dilekçesinde, davacının avukat ile temsil edildiği bir 
 Yukarındaki açıklamalar, taraflarca imzalanan sözleşmeler açısından geçerli olup, 6325 Sayılı Yasa Kapsamında yapılan arabuluculuk görüşmesi sonucunda varılan anlaşma kapsamında uygulanıp uygulanmayacağı ayrıca değerlendirilmesi gerekir. İlk derece mahkemesi kararında da, açıklandığı üzere bu kapsamda tanzim edilen anlaşmaların da TBK'nın sözleşme hükümlerine tabi olduğu Yargısal içtihatlar ile kabul edilmiş ise de, 6325 Sayılı Yasanın 18/5 maddesinde "Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz" denildiğinden, söz konusu düzenleme 2918 Sayılı Yasanın 111. maddesinden sonra, arabuluculuk alternatif çözüm yolu için özel olarak yasa ile kabul edildiğinden, diğer kanunlarda yapılan düzenlemeler açısından istinai hallere yer verilmediğinden, KTK'nın 111. maddesinin, arabuluculuk yolu ile yapılan anlaşmalarda uygulanma imkanı bulunmamaktadır.
 
 ## İzmir BAM 11. HD 2026/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201850000)
 
 Davalı ....'e dava dilekçesi tebliğ edilmesine rağmen cevap dilekçesi sunmamış, duruşmalara katılmamış, vekille kendisini temsil ettirmemiş, dava yokluğunda karara bağlanmıştır.
 
@@ -117,6 +123,8 @@ esasa ilişkin başkaca hususlar incelenmeksizin kaldırılmasına karar vermek 
 Muğla 1. Asliye Ticaret Mahkemesince verilen 12/04/2023 gün ve 2021/1720 Esas - 2023/247 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2026/232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192973100)
 
 Davalı ... vekili cevap dilekçesinde özetle; Sarıoğlan Mahkemelerinin yetkili olması nedeni ile yetki itirazları ve zamanaşımı defilerinin olduğunu, davacı ..., ... tarihinde, saat 15.00 sıralarında, sevk ve idaresindeki ... plakalı araç ile kendisinden beklenen dikkat ve özen yükümlülüğüne riayet etmeyerek davalıya ait ... plakalı araca çarparak kazaya sebebiyet vermiş olduğunu, öncelikle davacı tarafın söz konusu haksız davasına dayanak olarak kaza tespit tutanağında ve Kayseri 1.Ağır Ceza Mahkemesi 2019/397 E. 2020/21 K.
 
@@ -143,6 +151,8 @@ Somut uyuşmazlıkta; dava açılmadan önce zorunlu arabuluculuk yoluna başvur
 …
 
 ## İstanbul BAM 8. HD 2026/26 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188160000)
 
 36 gereğince aldatma nedeniyle müvekkili şirketin iradesi sakatlandığından geçersiz olduğu ve müvekkilini bağlayıcı nitelikte olmadığı, davalının maluliyetinin bulunmadığına dair belgelerin davalı tarafça sunulmamış olmasının kasti bir davranış olduğu, müvekkili şirketin anlaşma tutanağı ile bağlı olmamasına rağmen Lüleburgaz Sulh Hukuk Mahkemesi tarafından söz konusu arabuluculuk tutanağına icra edilebilirlik şerhi işlenmesine ilişkin talep neticesinde verilen kararın İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi'nin 18.05.2022 tarihli 2022/1196 Esas ve 2022/1033 Karar sayılı ilamı ile kaldırıldığı, arabuluculuk tutanağının artık ilam niteliği taşımadığı hususlarına ilişkindir.Dava, arabuluculuk anlaşma tutanağının aldatma hukuki sebebine dayalı iradenin fesada uğratılması nedeniyle iptali ve anlaşma gereğince ödenen vekalet ücretinin iadesi istemine ilişkindir.6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18. maddesinin beşinci fıkrasında; "(Ek:
 12/10/2017-7036/24 md.) Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz." düzenlemesine yer verilmiştir.Bu düzenlemeyle kanun koyucu arabuluculuk anlaşma belgesindeki anlaşmanın iptal edilmesine ilişkin bir yasak getirmemiş olup hükmün amacı, arabuluculuk anlaşma belgesinin geçerli olması hâlinde aynı konularda dava açılamayacağının düzenlenmesidir. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 3. maddesinde “Taraflar, arabulucuya başvurmak, süreci devam ettirmek, sonuçlandırmak veya bu süreçten vazgeçmek konusunda serbesttirler.” düzenlemesine yer verilerek, arabulucuya başvurunun, sürecin devamının ve sonlanmasının iradiliğinden bahsedilmektedir. Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği m. 5/1'e göre taraflar bu sürecin içine zorla dahil edilemezler. İradilik ilkesi ihlal edilen arabuluculuk görüşmeleri ve bu doğrultuda düzenlenen tutanaklar, taraflardan birinin gabine uğramasına sebebiyet vereceği veya zarar uğratacağından arabuluculuk kurumunun kötüniyetle kullanılmasının önüne geçmek açısından bu maddeler kanun koyucu tarafından düzenlenmiştir.
@@ -189,6 +199,8 @@ Yukarıdaki tüm açıklamalar uyarınca davalı sigorta şirketinin sürücü v
 anlaşılmakla her ne kadar rapor tarihindeki güncel asgari ücrete göre yapılan hesaplamada davacıların tazminat alacakları sigorta şirketi tarafından yapılan ödemenin güncellenmiş hali ile mahsup edilmesi sonrası davacı anne için 1.1167.470,96.-TL ve davacı baba için 673.911,57.-TL ise de, davacıların davalı sigorta şirketi ile ihtiyari ara buluculukta anlaşma yapıldığı sırası davacıların gerçek tazminat alacakları toplamı sigorta şirketinin sorumlu olduğu 360.000,00.-TL poliçe limitinin altında olduğundan artık sigorta şirketi ile ihtiyari ara buluculuk aşamasında yapılan anlaşmanın diğer davalılara da sirayet etmesi gerektiği gözetilerek maddi tazminat davasının tüm davalılar yönünden reddine karar verilmesi gerekirken hatalı değerlendirme ile davalı sürücü yönünden kabulüne karar verilmesi doğru olmadığından davalılar vekillerinin bu yöndeki istinaf isteminin kabulü gerekmiştir.
 
 ## İstanbul BAM 43. HD 2025/1415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182907000)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, ".. Mahkememizce ön inceleme duruşması ile uyuşmazlık "Tarafların eşit oranda hisse ile ortak oldukları şirketlerine davacı yanın yapmış olduğu giderlerin ve kar payının tahsili iddiasına dayalı alacak davası olduğu, uyuşmazlığın, ödenen bu tutarların iadesi ve kar payı iddiasında haklı olunup olunmadığı" olarak belirlenerek tahkikat aşamasına geçilmiş, davacı vekilinin celsedeki beyanları nedeniyle davalılardan ...
 

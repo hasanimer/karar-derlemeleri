@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2021/4959 E., 2022/3780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931015400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen …
 
 …
@@ -36,6 +38,8 @@ katılmaktan yasaklama kararının hukuki dayanağının bulunmadığı anlaşı
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…
 
 ## Yargıtay 9. HD 2025/10450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194202200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı işyerinde 26.08.2013 tarihinden 13.05.2021 tarihine kadar kesintisiz şekilde olmak üzere gündüz fabrika işçisi, gece ve pazar günleri ise bekçi olarak çalıştığını, davacının işten çıkışının Sosyal Güvenlik Kurumuna 05.01.2021 tarihinde bildirilmiş olmasına karşın13.05.2021 tarihine kadar fiilen çalışmaya devam ettiğini, 13.05.2021 tarihinde davalı işyeri temsilcisi ... 'nin boğazını sıkmak suretiyle davacıyı işyerinden kovduğunu, davacının işçilik tazminat ve ücret alacaklarının ödenmediğini, davalı işyeri yetkilisinin işçilik alacaklarından kurtulabilmek için ihtiyari arabuluculuğa başvurduğunu, davacıya Devlet desteği ödenebilmesi için imza atması gerektiğini söyleyerek imza attırdığını, ancak gerçekte 5.400,00 TL karşılığında davacıya tüm talep haklarından feragat ettirildiğinin anlaşıldığını, davacının arabulucuyu hiç görmediğini, kendisi dışarıda bekletilerek sadece imza için içeri alındığını, iradesinin fesada uğratıldığını söz konusu ihtiyari arabuluculuk anlaşma belgesinin usulüne uygun olmayıp dava açma yasağının somut durumda uygulanma alanı olmadığını ileri sürerek kıdem ve ihbar tazminatları ile fazla çalışma, ulusal
 bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -60,6 +64,8 @@ Yukarıda yapılan açıklamalar dikkate alındığında İlk Derece Mahkemesinc
 
 ## Yargıtay 9. HD 2025/7047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173418500)
+
 Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelenir. Mahkemece alacak davası ile ilgili hükümden ayrı olarak anlaşma belgesinin geçersizliğinin tespitine (anlaşma belgesinin iptaline) ilişkin hüküm kurulması sonucu değiştirmez. Kesinlik, ön soruna göre belirlenemeyeceğinden kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir.
 
 Somut uyuşmazlıkta, iş sözleşmesinin haklı bir neden olmaksızın sonlandırıldığını ileri süren davacı; ihtiyari arabuluculuk tutanağının iptali ile kıdem tazminatı, ihbar tazminatı, ücret, yıllık izin, fazla çalışma, ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir. İlk Derece Mahkemesince; 05.08.2022 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işbu alacak davasında ön sorun olarak incelenip anlaşma belgesinin geçersiz olduğu sonucuna varılmasından sonra alacak davasının dava şartı arabuluculuğa başvurulmaması nedeniyle reddine karar verilmiştir.
@@ -71,6 +77,8 @@ Bu durumda kararın miktar itibarıyla kesin olup olmadığının tespiti bakım
 \- 6325 sayılı Kanun'un 18/5 açık hükmü nedeniyle, arabuluculuk anlaşma tutanağına bağlanan konularda sahtecilik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kimse öncelikle müstakil bir arabuluculuk anlaşma tutanağının iptali davası açmalı, eğer tutanağın iptaline karar verilir ve bu karar kesinleşirse ancak bu kesinleşmeden sonra arabuluculuk anlaşma tutanağına konu hususlarda dava açılabilmelidir.
 
 ## Yargıtay 9. HD 2025/2879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134914200)
 
 Davacı vekili dava dilekçesinde; davacının davalı işyerinde işini layıkıyla yaptığını, işten ayrılışının emeklilik koduyla Sosyal Güvenlik Kurumuna bildirildiğini, davalı işverenin tüm işçilerin hizmet dökümlerinin sisteme yüklenmesine dair işçilere kısa mesaj yolladığını, akabinde davalı işyerinde, kamuoyunda EYT ismi ile bilinen düzenleme kapsamında, emekliliğe hak kazananların insan kaynaklarına yönlendirildiğini, işverenin söz konusu düzenleme kapsamında emekliliğe hak kazananlarla çalışmak istemediğinin işveren yetkililerince çeşitli zamanlarda işyerinde söylendiğini, bunun üzerine davacının emeklilik nedeniyle iş sözleşmesinin sonlandırılmasına dair dilekçeye imza attığını, müvekkili gibi birçok işçinin bulunduğunu ve işverenin bu işçilerle ihtiyari arabuluculuk süreci yürüterek bir kısım alacakları ödediğini, iş sözleşmesi sonlandırılan bazı işçilere ek menfaat sağlandığını; ancak müvekkili işçinin de içinde bulunduğu bir işçi grubuna bu ek menfaatin sağlanmadığını, bu durumun işyeri uygulamalarına ve işverenin eşit davranma borcuna aykırılık oluşturduğunu, taraflar arasında yürütülen ihtiyari arabuluculuk sürecinin de usulüne uygun olmayıp müvekkilinin iradesinin fesada
 uğratıldığını; ayrıca ihtiyari arabuluculuk süreci sonunda ödenen kıdem ve ihbar tazminatlarının da miktaren eksik olduğunu iddia ederek taraflar arasında yürütülmüş ihtiyari arabuluculuk süreci sonunda imzalanan anlaşma tutanağının iptali ile ek menfaat ile kıdem ve ihbar tazminatı farklarının davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -89,6 +97,8 @@ Bir diğer değerlendirilmesi gereken husus ise davacının fark kıdem ve ihbar
 
 ## Yargıtay 9. HD 2024/14956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101213500)
+
 Davacı Şirket vekili dava dilekçesinde; başvurucular ..., ..., ... ve ... tarafından kıdem tazminatı, ihbar tazminatı, yıllık ücretli izin alacağı, ücret alacağı, fazla çalışma ücreti, hafta tatili ücreti, asgari geçim indirimi, ulusal bayram ve genel tatil ücreti olmak üzere işçilik alacaklarının müvekkili Şirketten tahsili talebi ile arabuluculuk başvurusunda bulunulduğunu, arabuluculuk sürecinin arabulucu U.E. tarafından 10.11.2020 tarihinde başlatıldığını, müvekkili Şirketin arabuluculuk toplantısına davet edilmediğini, arabuluculuğa uygun şekilde davet edilmeyen müvekkili Şirket hakkında yürütülen sürecin geçerli kabul edilemeyeceğini, arabuluculuk toplantısının yapıldığı ifade edilen S.M'nin uyuşmazlıklar için müvekkili Şirketçe yetkilendirilmediğini iddia ederek arabuluculuk tutanaklarının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -105,6 +115,8 @@ Uyuşmazlık, davalı işçiler arasında mecburi ya da ihtiyari dava arkadaşl�
 
 ## Yargıtay 9. HD 2024/7970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043307300)
+
 Davalı vekili cevap dilekçesinde; davacının müvekkili ... Taşımacılık Ltd.
 
 …
@@ -116,6 +128,8 @@ Davalı vekili cevap dilekçesinde; davacının müvekkili ... Taşımacılık L
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2024/867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017756600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 500 civarında işçi ile birlikte "Maden Açık Ocak İşletmesi Hanönü Mahellesi ... Caddesi No: 26/A Hanönü/Kastamonu" adresinde bulunan maden ocağında ... Şirketi ile organik bağı olan diğer davalı Bayat Şirketi nezdinde sigortalı olarak çalışmakta iken işveren tarafından 31.12.2021 tarihinde ... sözleşmesinin haksız şekilde sonlandırıldığını, davalı işverenin müvekkili ile birlikte 500'e yakın çalışandan işçilik alacaklarını eksik ödemek istemesi ya da hiç ödemek istememesi nedeniyle ibraname almaya çalıştığını, davacının ihtarnameler ile davalı Şirketlerden alacağını talep etmesine rağmen ödeme yapılmadığını belirterek öncelikli olarak davalı ...
 
@@ -138,6 +152,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 9. HD 2024/863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017736600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 500 civarında işçi ile birlikte "Maden Açık ..." adresinde bulunan maden ocağında ... Şirketi nezdinde sigortalı olarak çalışmakta iken işveren tarafından 31.12.2021 tarihinde ... sözleşmesinin haksız şekilde sonlandırıldığını, davalı işverenin müvekkili ile birlikte 500'e yakın çalışandan işçilik alacaklarını eksik ödemek istemesi ya da hiç ödemek istememesi nedeniyle ibraname almaya çalıştığını, davacının ihtarnameler ile davalı Şirketlerden alacağını talep etmesine rağmen ödeme yapılmadığını belirterek öncelikli olarak davalı ...
 
 …
@@ -159,6 +175,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2023/6703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918169600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 01.12.2009 tarihinde IT sistem kontrolörü olarak davalı işyerinde çalışmaya başladığını, 15.04.2021 tarihine kadar çalışmasının devam ettiğini, davalı işverenin davacıyı işten çıkmaya zorladığını, tüm ... ... çalışanlara zam yapmasına rağmen davacının ücret zammından yararlandırılmadığını, davalı Şirketin davacıyı işten ayrılmaya zorlamak için 05.03.2021 tarihinde ücretsiz izne çıkardığını, bu sırada davacı yerine başka bir kişinin işe alındığını, davacının ücretsiz izin süresinin 17.05.2021 tarihine kadar uzatıldığını, davacının pandemi sürecinde ekonomik zorluk yaşaması sebebiyle davalı işverenin talebini kabul ederek tazminatlarını almak suretiyle 15.04.2021 tarihi itibarıyla işten ayrıldığını, davacının son ücretinin brüt 10.139,00 TL olduğunu ileri sürerek nisan ayı ücretinin, ücret zammı tutarlarının, fazla çalışma ücretinin, hafta tatili ücretinin ve ... ... ve genel tatil ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -184,6 +202,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ...
 
 ## İzmir BAM 11. HD 2026/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201850000)
+
 Davalı ....'e dava dilekçesi tebliğ edilmesine rağmen cevap dilekçesi sunmamış, duruşmalara katılmamış, vekille kendisini temsil ettirmemiş, dava yokluğunda karara bağlanmıştır.
 
 …
@@ -197,6 +217,8 @@ esasa ilişkin başkaca hususlar incelenmeksizin kaldırılmasına karar vermek 
 Muğla 1. Asliye Ticaret Mahkemesince verilen 12/04/2023 gün ve 2021/1720 Esas - 2023/247 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205136100)
 
 Davacı dava dilekçesinde özetle; 09/10/2015 tarihinde devrettiği ... Plastik Doğrama Oto Sanayi Ltd. Şti.'nin devir bedelini, davalı ...'den devralacağı ...
 

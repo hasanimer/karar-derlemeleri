@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/50 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849159600)
+
 Dava, genel kredi sözleşmesi ve üye işyeri sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibinde vâki itirazın iptali istemine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ hesaplandığı, ilk derece mahkemesince bu miktarı aşan tutarda 24.377,50-TL 
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul Anadolu 5.Asliye Ticaret Mahkemesi'nin 27/12/2017 Tarih 2013/416 Esas 2017/1251 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA;"Davanın kısmen kabulü ve davalının davaya konu İstanbul Anadolu 4.İcra Dairesinin 2013/1272 esas sayılı icra dosyasına yaptığı itirazın kısmen iptali ile takibin 149.957 …
 
 ## İzmir BAM 20. HD 2023/49 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849359500)
 
 Davacı vekili 10/10/2022 tarihli dilekçesi ile;
 İzmir 27.İcra Müdürlüğünün 2022/760 Esas sayılı dosyasında ipoteğin paraya çevrilmesi yolu ile yapılan takip ile tahsilde tekerrür etmemek üzere açılan İzmir 1.İcra Müdürlüğünün 2022/905 Esas sayılı genel haciz yolu ile yapılan takibe, davalılar ... ve ...'ün yaptığı itirazlar neticesinde davanın açıldığını, borçluların itirazlarında müvekkili banka alacağının ipotekle güvence altına alındığını, ipotekle temin edilmiş alacaklarda hem ipotek takibi hem de adi takip yapılamayacağı iddiasında bulunduklarını, İzmir 27.İcra Müdürlüğünün 2022/760 Esas sayılı ipoteğin paraya çevrilmesi yolu ile yapılan takipte müvekkili bankanın ipotek limitinin 840.000,00 TL olduğunu, aynı icra dosyasında alınan güncel 10/10/2022 tarihli dosya hesabına göre müvekkili bankanın alacağının 1.061.180,40 TL olduğunu, 221.180,40 TL lik kısmı yönünden müvekkili banka alacağının güvence altında bulunmadığını, ipotekli taşınmazın kıymet takdir raporu ile belirlenen değerinin 2.100.000,00 TL olduğunu, taşınmazın ihale bedelinin %50 sinin dahi satılması halinde müvekkili bankanın alacağı limitin 840.000,00 TL olduğundan arta kalan 221.180,40 TL nin tahsilinin imkansız hale geleceğini, müvekkili bankanın alacaklısı
@@ -63,6 +67,8 @@ Dosyaya kazandırılan ipotek senedi ve eklerinin incelenmesinde; dava dışı .
 
 ## Ankara BAM 21. HD 2023/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864529000)
+
 Davalılar vekili cevap dilekçesinde özetle; davacı banka tarafından davalılar hakkında yapılmış olan icra takibinin sadece Ankara 5.
 
 …
@@ -78,6 +84,8 @@ Maddesinde düzenlenen nakit depo edilmesi ve ek teminat verilmesi de dahil mü�
 İstinafa başvuran davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2023/24 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847389100)
 
 Davalı vekili cevap dilekçesinde özetle; asıl borçlu .... yılında ..... kullandığı kredi için kefil olduğunu, çekmiş olduğu kredi ile traktör aldığını, kefil olduğu ... tarihli kredi sözleşmesine konu borcunu ödediğini, ancak .... daha sonra kendisinin bilgisi ve izni dışında ve herhangi bir imza olmaksızın söz konusu kefalete dayanarak bankadan farklı tarihlerde birçok kez kredi kullandığını ve kredi borçlarını ödeyememiş olduğunu adına açılan icra takiplerinden öğrendiğini, söz konusu icra takiplerinde kredi sözleşmelerinin örneği bulunmadığı gibi takibe konu kredi alacaklarının hangi tarihte kredi sözleşmesine ilişkin olduğunun da belirtilmediğini, gerek icra dosyalarında gerekse itirazın iptali dava dosyalarında kredi alacakları ile ilgili hiçbir belge bulunmadığını, takibe konu kredi alacaklarının hangi sözleşmeye ilişkin olduğunun icra takibine konu alacakların ne tür bir krediden ve hangi tarihli kredi sözleşmesine dayandığı ve buna ilişkin belgelerin icra dosyalarında bulunmadığını belirterek sözleşme ve eklerinin hesap hareketlerinin dosyaya sunulması gerektiğini belirterek davacının haksız davasının reddine, davacı aleyhine kötüniyet tazminatına hükmedilmesine, yargılama
 gideri ve vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
@@ -96,6 +104,8 @@ Genel Kredi Sözleşmesi; ileride birden fazla kredi ilişkisine girmek isteyen 
 
 ## Kayseri BAM 6. HD 2022/2119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822801600)
+
 Esas sayılı icra dosyasında da 35.365,92 TL üzerinden ipotekli ilamlı takip başlattığı, ipoteğin paraya çevrilmesi suretiyle başlatılan takip sonucu taşınmazın 14.07.2014 tarihinde 180.450 TL bedelle davalıya satıldığı, satış bedelinden dosya borcu olan 57.000 TL'nin düşüldükten sonra taşınmazın 08.10.2014 tarihinde davalı adına tescil edildiği, kalan 95.675,50 TL'nin davacıya iade edildiği dosya kapsamından anlaşılmaktadır.Somut olayda davacı hakkında 02.02.2009 tarihli kredi sözleşmesinden kaynaklı borç için hem kefil sıfatıyla (Ankara 9. İcra Müdürlüğünün ... Esas) hemde ipotek veren sıfatıyla (Ankara 22. İcra Müdürlüğünün ... Esas) takip yapılmış olunup kesinleşen Ankara 8. Asliye Ticaret Mahkemesinin 2011/387 Esas 2014/202 Karar sayılı ilamı doğrultusunda davacının ilamsız takip tarihi itibariyle 3.852,12 TL asıl alacak, 995,77 İşlemiş faiz 324,72 TL masraf olmak üzere toplam 5.172,61 TL borcu bulunduğu, bu borcun taşınmazın satış tarihi itibariyle 37.110,99 TL'ye ulaştığı, Ankara 22. İcra Müdürlüğünün ...
 Esas sayılı icra dosyasında bu meblağın satış miktarından düşülüp kalan 143.339,01 TL'nin (180.450-37.110,99) davacıya iade edilmesi gerekirken davacıya 95.675,50 TL ödendiği başka bir deyişle davacıdan 47.663,51 TL fazladan tahsil edildiği anlaşılmaktadır.Davacı takibe konu borcun kaynaklandığı sözleşmede müteselsil kefil ve aynı zamanda borçlu lehine ipotek veren konumundadır.Kefaletin imzalandığı ve takibin yapıldığı tarih itibariyle yürürlükte bulunan 818 sayılı BK'nın 487. maddesinde;
 
@@ -107,6 +117,8 @@ Kefil, borçlu ile beraber müteselsil kefil ve müşterek müteselsil borçlu s
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 08/06/2022 tarih ve 2021/912 E - 2022/458 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/1849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844625200)
 
 Netice olarak asıl alacak miktarı ipotek limiti içerisinde kaldığından,2007 yılında imzalanan ipotek sözleşmesinin 818 sayılı BK nun 483 ve devamı maddelerine uygun olduğu gerekçesi ile davacının asıl alacaktan davacının borçlu olduğu, sadece takipten önce temerrüt gerçekleşmediğinden takipteki işlemiş faiz ve bu faizin BSMV'si kadar borçlu olmadığının tespitine'' karar verilmiştir.Dairemizin 2020/378 Esas, 2021/569 Karar sayılı kararı ile; ''...Davacı ile davalı banka arasında imzalanan ipotek sözleşmesinde, davacıya ait Kocaeli, İzmit, ... Mevkiindeki ... parsel sayılı taşınmaz 120.000,00 TL bedel ile ipotek verilmiştir. İpotek senedinin 5. maddesinde, ipotek limiti miktarınca borçtan müşterek ve müteselsil borçlu ve müteselsil kefil olarak sorumlu olduğunu kabul etmiş olup, 818 sayılı Borçlar Kanunu'nun 484.maddesine göre davacının kefil olarak sorumlu olduğu ve sorumluluğun ipotek limiti ile sınırlı olduğu anlaşılmıştır. Davacının aksi yöndeki iddiaları yerinde görülmemiştir. 818 Sayılı Borçlar Kanunu'nun “müteselsil kefalet” başlığını taşıyan 487. maddesinde aynen;
 “Kefil, borçlu ile beraber müteselsil kefil ve müşterek müteselsil borçlu sıfatı ile veya bu gibi diğer bir sıfatla borcun ifasını deruhte etmiş ise alacaklı asıl borçluya müracaat ve rehinleri nakde tahvil ettirmeden evvel kefil aleyhinde takibat icra edebilir. Bu babın hükümleri, bu nevi kefalete de tatbik olunur. 2004 sayılı İcra ve İflas Kanunu'nun “rehin ve ipotekle temin edilmiş alacaklar” başlığını taşıyan 45.maddesi ise; “Rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı yalnız rehinin paraya çevrilmesi yoluyla takip yapabilir. Ancak rehinin tutarı borcu ödemeye yetmezse alacaklı kalan alacağını iflas veya haciz yoluyla takip edebilir. (Değişik fıkra: 21/02/2007-5582 S.K./1.mad) 2499 Sayılı Sermaye Piyasası Kanununun 38/A maddesinin birinci fıkrasında tanımlanan konut finansmanından kaynaklanan rehinle temin edilmiş alacaklar ile Toplu Konut İdaresi Başkanlığının rehinle temin edilmiş alacaklarının takibinde, rehnin paraya çevrilmesi yoluyla takip yapılabilir veya haciz yoluna başvurulabilir.
@@ -148,6 +160,8 @@ Kabule göre de, TBK'nın 599. maddesinde düzenlenen kefaletten dönme hükmün
 2-6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince ANTALYA 4. ASLİYE TİCARET MAHKEMESİnin 14/07/2020 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/1671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855427100)
 
 Davalılar ... ve ... vekili cevap dilekçesinde özetle; davalı şirketin bankadan kredi kullandığını, şirketin gayri resmi ortağı ve davacının eşi olan ... sebebiyle davacının şirkete kefil olduğunu, dava dışı ...'in uygulamaları nedeniyle şirketin battığını, davacının şirketin kullandığı krediyi kefaleten ödediğini, kefaleten ödenen bedel için davacının asıl borçlu şirkete rücu etme imkanı bulunduğunu, müvekkillerine rücu edemeyeceğini bildirerek davanın reddini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2019/7010 E., 2022/522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760103000)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:… , K:
 
 … sayılı kararda; serbest avukatlık yapan davacının, tutuklu yargılanan ... isimli kişinin şikayeti üzerine Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü tarafından kovuşturma izni verilmesinden sonra yapılan yargılama neticesinde, … Ağır Ceza Mahkemesi'nin … tarih ve E:… K:… sayılı kararıyla "Basit Dolandırıcılık" suçundan 10 Ay hapis ve 1.000-TL adli para cezası ile cezalandırılmasına ve Ceza Muhakemeleri Kanunu'nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın itiraz edilmeden 27.04.2017 tarihinde kesinleştiği, davacının bahse konu davadaki suçu 28.11.2007 kesinleşme tarihli 1 yıl süreli işten çıkarma cezasının olduğu dönemde 25.04.2008 tarihinde işlediği, işten yasaklı olduğu dönemde avukatlık yapmaya devam ettiği, 5 yıllık dönem içerisinde 1136 sayılı Kanun'un 6. kısmındaki kurallara aykırı davrandığının açık olduğu anlaşıldığından dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -35,6 +37,8 @@ Türkiye Barolar Birliğinin Savunması: Ceza yargılaması sonucunda hükmün a
 … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2019/6067 E., 2022/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749757500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -51,6 +55,8 @@ Usule ilişkin olarak, dava konusu işlem, ilgilinin 3 yıl süre ile işten ç�
 
 ## Danıştay 8. D. 2019/628 E., 2021/7145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746128500)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; … Ağır Ceza Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla davacının zimmet suçundan 1 yıl 4 ay 20 gün hapis cezası ile cezalandırıldığı ve hükmün açıklanmasının geriye bırakılmasına karar verildiği, bu kararın 5721 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesine göre hiçbir hukuki sonuç doğurmayacağı, 1136 sayılı Avukatlık Kanunu'nun 5/(a) maddesinde avukatlık mesleğine kabul edilememe şartı olarak mahkumiyetin arandığı, idarelerin hükmün açıklanmasının geriye bırakılması kararını mahkumiyet olarak görüp 1136 sayılı Avukatlık Kanunu'nun 5. maddesi kapsamında değerlendirmesine imkan bulunmadığı, bu nedenle dava konusu işlemlerde hukuka uyarlık bulunmadığı, öte yandan, davacının disiplin cezasına konu eyleminin sadece … Ağır Ceza Mahkemesi kararı esas alınmadan, usulüne uygun yapılacak bir disiplin soruşturması ile araştırılıp belirtilen eylemin disiplin cezasını gerektirecek nitelikte bulunması halinde eylemine uyan disiplin cezası ile cezalandırılabileceğinin de açık olduğu gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -62,6 +68,8 @@ Usule ilişkin olarak, dava konusu işlem, ilgilinin 3 yıl süre ile işten ç�
 ... Barosu Başkanlığının İddiaları: Avukatlığa kabule engel bir suçtan kesinleşmiş mahkumiyet kararı bulunan kişiler hakkında verilebilecek olan meslekten çıkarma cezasının, somut olayda verilen hükmün açıklanmasının geri bırakılması kararı da dikkate alınmak suretiyle bir başka disiplin cezası olan işten çıkarma cezası olarak tayin edildiği, disiplin soruşturmasının ... Ağır Ceza Mahkemesi kararı esas alınarak yapılmadığı, disiplin yargılamasına konu eylem aynı zamanda ceza yargılamasına da konu olduğu ve yapılan yargılamada derhal beraat kararı verilmesi gereken hallerde öncelikli olarak beraat kararı verilmesi gerekirken hükmün açıklanmasının geri bırakılması kararı verildiğinden, hüküm sonucu itibariyle ceza hukuku alanında bir sonuç doğurmayacak ise de ceza yargılamasına göre daha dar ve sınırlı bir soruşturma ve yargılama alanı olan disiplin yargılamasında da hiçbir sonuç doğurmayacağını söylemenin hukuken olanaklı olmadığı, ceza yargılamasında hükmün açıklanmasının geri bırakılması kararı verilmesinin, aynı eylemden dolayı disiplin yargılamasında cezasızlık sebebi sayılamayacağı, tesis edilen işlemin hukuka uygun olduğu ileri sürülmüştür.
 
 ## Danıştay 5. D. 2021/7624 E., 2021/2956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700231700)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -80,9 +88,13 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin İdar
 
 ## Danıştay 8. D. 2017/6153 E., 2021/2851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685568300)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E: ..., K: ... sayılı kararda; anılan avukatın altı ay süreyle işten çıkarma cezası ile cezalandırılmasına yönelik kararın, TBB Disiplin Kurulunca, avukat hakkındaki hükmün açıklanmasının geri bırakılmasına konu zimmet suçunun avukatlığa engel suçlardan olması nedeniyle eylemin niteliği ve ağırlığı gözetilerek Bakanlığın eylem ile ceza arasında adaletli bir denge sağlanamadığı gerekçesiyle yeniden incelenmek üzere geri gönderme kararındaki gerekçeler dikkate alınmak suretiyle değerlendirilme yapılması gerekirken, anılan karara uyulmayarak Türkiye Barolar Birliği Disiplin Kurulunun ... tarih ve E: ..., K: ... sayılı kararı ile ilk kararında ısrar edilmesine ilişkin dava konusu kararda hukuka uyarlılık bulunmadığı gerekçesi ile dava konusu işlemin iptaline karar verilmiştir.
 
 ## Danıştay 8. D. 2017/7150 E., 2020/5945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645855800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; davacının, Ankara Barosuna kayıtlı avukat iken kasten adam öldürmeye tam teşebbüs suçu ile yargılanarak 7 yıl 6 ay hapis cezası ile tecziye edildiği, bu ceza nedeniyle Ankara Barosu Disiplin Kurulu Başkanlığınca "süresiz meslekten çıkarma" disiplin cezasının verildiği, usulüne uygun olarak davacı vasisine tebliğ edilen disiplin cezasına itiraz edilmeyerek kesinleştiği, anılan cezaya karşı yargı yoluna da başvurulmadığı, Avukatlık Kanunu'nda, verilmiş ve kesinleşmiş disiplin cezalarının sonradan ortadan kaldırılmasını sağlayacak bir mevzuat hükmü bulunmadığı gözetildiğinde bu cezaların ancak yargı kararıyla veya af yasalarıyla ortadan kaldırılabileceğinin açık olduğu, öte yandan … Ağır Ceza Mahkemesi'nin …
 D.İş sayılı dosyasında verilen "yasaklanmış haklarının bulunmadığı" yönündeki kararın da disiplin cezasının ortadan kaldırılmasını sağlamayacağı dikkate alındığında, davacının meslekten çıkarma cezasıyla cezalandırılmasına ilişkin Ankara Barosu Disiplin Kurulu kararının kaldırılması yolunda yapılan başvurunun reddine ilişkin dava konusu işlemlerde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -96,6 +108,8 @@ Baro Disiplin Kurullarının kesinleşmiş kararlarına karşı ancak idari yarg
 (X)- Dava, Ankara Barosuna kayıtlı avukat iken kasten öldürmeye tam teşebbüs suçu sebebiyle … Ağır Ceza Mahkemesi'nin … tarih ve E:… K:… sayılı kararıyla 7 yıl 6 ay hapis cezası ile cezalandırılan ve bu ceza nedeniyle Ankara Barosu Disiplin Kurulu Başkanlığı'nın … tarih ve E:… K:… sayılı kararıyla hakkında meslekten çıkarma cezası verilen davacı tarafından; meslekten çıkarma cezasının kaldırılması için yapılan başvurunun reddedilmesine ilişkin Ankara Barosu Disiplin Kurulu'nun … tarih ve E:… D.iş K:… D.İş sayılı kararının, bu karara yapılan itirazın reddine ilişkin … tarih ve E:… K:2015/139 sayılı Türkiye Barolar Birliği Disiplin Kurulu kararının ve bu kararı onaylayan … Olur tarihli ve 2121 sayılı Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü işleminin iptaline karar verilmesi istemiyle açılmıştır.
 
 ## Yargıtay 4. HD 2020/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593232900)
 
 Dava, meslek kuruluşu tarafından verilen disiplin cezası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -119,6 +133,8 @@ Somut davada, davacı hakkında yürütülen disiplin kovuşturması Avukatlık 
 SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle davalılar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... yönünden BOZULMASINA …
 
 ## Yargıtay 22. HD 2012/16710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83910700)
 
 Davacı vekili, davalı Z. T.'ün davacı şirketin büyük hissedarı ve yönetim kurulu başkanı olan E.
 

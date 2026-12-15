@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744195400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Dava, davacının ortaklıktan çıkarılmasına ilişkin 03/10/2019 gün ve 42 sayılı kooperatif yönetim kurulu kararının iptali istemine ilişkin olup, uyuşmazlık ... sitesinde konut maliki olmayan davacının ortaklıktan çıkarılma şartlarının gerçekleşip gerçekleşmediğine ilişkindir.
 
 …
@@ -43,10 +45,14 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 17. HD 2022/306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740749600)
+
 309/2. fıkrada, feragat ve kabulün hüküm ifade etmesinin karşı tarafın veya mahkemenin muvafakatına bağlı olmadığı, 310. maddede, feragat ve kabulün hüküm kesinleşinceye kadar her zaman yapılabileceği, 311. maddenin ilk fıkrasında, feragat ve kabulün kesin hüküm gibi hukuki sonuç doğuracağı belirtilmiştir.Hiç kimse kendi lehine olan bir davayı açmaya zorlanamayacağı gibi, davacı da, açmış olduğu bir davayı sonuna kadar takip etmeye zorlanamaz. Bunun doğal sonucu olarak davacı davadan feragat ederek açmış olduğu davayı sona erdirebilir. Ne var ki iflasın ertelenmesi talebinin niteliği gereğince feragat hükmünün uygulanması mümkün değildir.Çünkü, 6102 sayılı TTK ‘nun 374 vd maddelerinde şirket yönetim kurulunun görev ve yetkilerine yer verilmiştir. 376. maddede, “ Sermayenin kaybı, borca batık olma durumu “ üst başlığı ile “ Çağrı ve bildirim yükümü “ düzenlenmiştir.
 376/3. fıkrada, şirketin borca batık durumda bulunduğu şüphesini uyandıran işaretler varsa, yönetim kurulunun aktiflerin hem işletmenin devamlılığı esasına göre hem de muhtemel satış fiyatları üzerinden bir ara bilanço düzenleneceği, bu bilançodan aktiflerin şirket alacaklarının alacaklarını karşılamaya yetmediğinin anlaşılması halinde yönetim kurulunun bu durumu şirket merkezinin bulunduğu yer asliye ticaret mahkemesine bildirileceği ve şirketin iflasını isteyeceği, mahkemeye bilirkişi incelemesi için yapılmış başvurunun İflas bildirimi olarak kabul olunacağı belirtilmiştir.Dava tarihinde yürürlükte bulunan 2004 sayılı İcra ve İflas Kanunun 179. maddesinde, sermaye şirketleri ve kooperatiflerin iflası düzenlenmiştir.Maddede, şirket veya kooperatifin mali durumunun iyileştirilmesinin mümkün olduğuna dair bir iyileştirme projesinin mahkemeye sunularak iflasın ertelenmesinin istenebileceği belirtilmiştir.Yasal düzenleme kapsamında, İflas erteleme talebinde zorunluluk bulunmadığı açıktır. Çünkü taraf talebi gerekmektedir. Ne var ki bu talep için öncelikle şirketin borca batıklık durumu nedeniyle mahkemeye bildirim yükümlülüğü yasal zorunluluktur.
 
 ## İstanbul BAM 17. HD 2022/190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733103300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, kooperatif yönetim kuruluna arsa sahiplerine ödeme yapma yetkisi veren genel kurul kararının bağlayıcı olduğu, kooperatifin bu genel kurul kararına istinaden davalılardan olan alacağını davacıya temlik ettiği, kooperatifin borcunun 1.183.593,00 TL olduğu halde fazla hesaplandığı ve buna göre her bir üyenin borcunun 5.717,84 olması gerektiği, temlik tarihinden takip tarihine kadar alacağa faiz işletilmesi gerektiği gerekçesiyle asıl ve birleşen davanın kısmen kabulü ile asıl ve birleşen davada takibin 5.717,84 TL asıl alacak ve 84,34 TL işlemiş faiz yönünden iptali ile takibin devamına, davacının icra tazminatı talebinin reddine karar karar verilmiştir.
 
@@ -58,6 +64,8 @@ Dosya kapsamından, dava dışı kooperatifin 11/11/2012 tarihli 2012 yılı ola
 Yine aynı nedene dayalı olarak başka bir ortak hakkında açılan uyuşmazlığa ilişkin Yargıtay 23 HD'nin 2015/8206 Esas, 2017/2325 Karar sayılı kararında belirtildiği üzere genel kurul kararının iptaline ilişkin herhangi bir iddia ve ispat mevcut olmadığı için verilen bu yetkiye istinaden yapılan temliklerin de geçersizliğinden bahsedilemez. Geçerli bir yetkiye dayanarak verilen temlik geçerli olduğundan, mahkemece davalıların takibe itirazının 5.717,84 TL asıl alacak yönünden iptaline karar verilmesinde isabetsizlik bulunmamaktadır. Diğer taraftan alacağın genel kurul kararı ile doğduğu gözetildiğinde, davalının işlemiş faize itirazı da yerinde görülmemiştir. Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davalı vekilinin asıl ve birleşen dava yönünden istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## Kayseri BAM 6. HD 2022/162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730387500)
 
 Davalı vekili cevap dilekçesinde özetle; dava dilekçesinde de bahsedildiği üzere davalının davacı kooperatiften A1 Blok 26 nolu direyi o dönem rayiçlerine göre dairenin ederi kadar para ödeyerek tapusunu adına tescil ettirdiğini, hukuki olmayan kesin hesaba dayanarak da herhangi bir icra takibine geçilemeyeceğinin aşikar olduğunu, kooperatif yönetim kurulu tarafından yaptırılan kesin hesapta sadece hesap bilgisi olarak geçen sayılardan başka bir açıklama ne genel kurulda ne de kesin hesap bilirkişi raporunda ortaya konmadığını savunarak davanın reddine, yargılama gideri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -77,6 +85,8 @@ Maddeye göre kesin hesap maliyetinin kesinleşip kesinleşmediği, davaya konu 
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMES'nin istinafa konu edilen 21/10/2021 tarih ve 2020/15 Esas - 2021/933 sayılı kararın KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723457600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "....Mahkememizce yapılan yargılama sonucunda; davacı kooperatif tarafından davalı hakkında 21/06/2015 tarihli genel kurul toplantısının 7. maddesi gereği belirlenen bedelin ödenmesi için takip yapılmış olduğu ve davalının itirazı üzerine mahkememizde dava açıldığı anlaşılmakla, her ne kadar toplanan delliller sonucu alınan bilirkişi raporunda, davacı kooperatifin dava konusu alacağı talep etme hakkının 18/11/2018 tarihli genel kurulun 6. gündem maddesi dikkate alınarak hukuki dayanağı olmadığı belirtilmiş ise de, Ankara Bölge Adliye Mahkemesi 23.
 
@@ -98,6 +108,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ' nin istinafa konu edilen 21/10/2021 tar
 
 ## İstanbul BAM 45. HD 2022/115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726779800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... Davalının, davacı kooperatifin ortağı olduğu, davacı kooperatifin 26/10/2005 tarihli yönetim kurulu kararı ile ...'e ait ...
 
 …
@@ -116,6 +128,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın istin
 …
 
 ## İstanbul BAM 17. HD 2022/112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727296800)
 
 Dava; kooperatif üyeliğinin tespiti ile tahsis ve tapu işlemlerinin yürütülmesi istemine ilişkindir.
 

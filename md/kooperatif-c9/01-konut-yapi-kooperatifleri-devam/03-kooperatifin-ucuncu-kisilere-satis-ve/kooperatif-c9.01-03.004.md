@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822369900)
+
 Aile Mahkemesi'nin 2021/1236 sayılı dosyasında zina sebebiyle ikametine boşanma davası sonuçlanmadan kooperatif hisselerini devredemeyeceğini alenen beyan etmiş olduğundan söz konusu hisselerini devrinin dava dışı 3. kişilere dolanlı yollar ile devredilme ihtimalinin bulunduğu ve bu nedenle teminatsız veya mahkemece uygun görülecek teminat karşılığında davalı adına tescili şirket hisselerinin 3. kişilere devrinin engellenmesine yönelik tedbir kararı verilmesini veya aksi kanaat halinde davalıdır şerhinin tesisine karar verilmesi talep edilmiştir. HMK'nin 355. ve 357. maddeleri gereğince istinaf dilekçesinde belirtilen sebeplerle bağlı olarak ve kamu düzenine aykırılık hususları da gözetilerek yapılan inceleme neticesinde;
 Uyuşmazlık, davalılardan ... adına tescilli kooperatif hisselerinin üçüncü kişilere devrinin engelleyecek mahiyette ihtiyati tedbir konulması talebinin reddine dair verilen mahkeme kararının yasaya uygun olup olmadığı noktasında toplanmıştır.6100 Sayılı HMK'unu 390. maddesi uyarınca "tedbir talep eden taraf dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır. 6100 Sayılı HMK'nin 389. maddesi "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." şeklinde düzenlenmiştir. Bu hüküm dikkate alındığında, mevcut durumun değişmesi hâlinde, hakkın elde edilmesinin önemli ölçüde zorlaşması, hakkın elde edilmesinin tamamen imkânsız hâle gelmesi, gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğması tehlikesi varsa, ihtiyati tedbir sebebi var kabul edilecektir.
 Hâkim kararında somut sebep gösteremiyor, bunu en azından açıklayacak veya asgari ölçüde ikna edecek delil değerlendirmesi yapamıyor, yaklaşık ispat ölçüsünü yakalayamıyorsa tedbire karar vermemelidir.
@@ -33,6 +35,8 @@ Ancak bu da hiçbir zaman tam bir ispat seviyesinde ispat şartına dönüşmeme
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784825000)
 
 İLK DERECE MAHKEMESİ KARARI VE EK KARARI Mahkemece, davalının davacı kooperatife 13.850,00 TL aidat borcu bulunduğu, takibin dayanağı olarak gösterilen genel kurulda ödemelerini geciktiren üyelerden aylık %3 (yıllık % 36) faiz alınmasına karar verildiği, 6098 sayılı TBK 120/2. maddesine göre sözleşme ile kararlaştırılacak yıllık temerrüt faiz oranının, yasal faiz oranının yüzde yüz fazlasını aşamayacağı, takip tarihinde yıllık yasal temerrüt faizinin % 9 olduğu, buna göre davacının 13.850,00 TL ana para, 4.850,81 TL işlemiş faiz olmak üzere toplam 18.700,81 TL alacaklı olduğu, alacağın likit olduğu gerekçesiyle davanın kısmen kabulü ile takibin 13.850,00 TL asıl alacak, 4.850,81 TL işlemiş faiz olmak üzere toplam 18.700,81 TL alacak üzerinden devamına, asıl alacağa takipten itibaren yıllık % 18 faiz yürütülmesine, alacağın % 20'si tutarında icra tazminatına hükmedilmesine karar verilmiştir.
 
@@ -87,6 +91,8 @@ c)Tedbirin kaldırılmasına dair kararın İlk Derece Mahkemesince yerine GETİ
 
 ## İstanbul BAM 45. HD 2021/583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668225000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " Kooperatifin ticari kayıtları incelendiğinde ana sözleşmede, kooperatifin süresinin 20 yıl olarak belirlendiği, kooperatifin 25.07.1996 tarihinde kurulduğu, 20 yıllık sürenin 25.07.2016 tarihinde dolduğu, ancak dosyada alınan bilirkişi raporlarından da belirlendiği üzere davalı kooperatifin nihai amacının henüz gerçekleşmediği, davacının istifa beyanını noter vasıtası ile 16.06.2014 tarihinde davalı kooperatife bildirdiği, KK'nun 13.maddesi gereği istifa beyanının kooperatifin kabulüne bağlı olmadığı, kooperatif ana sözleşmesinde çıkmaya ilişkin yasal düzenlemenin dışında ayrıca bir düzenleme bulunmadığı, davacının kendisine tahsis edilen taşınmazı üçüncü şahsa sattığı, 3. şahsın kooperatifin üyesi olmadığı, ortağın çıkma hakkının kullanılması halinde davacının kooperatiften elde ettiği menfaatleri yani bağımsız bölümü iade etmesi ve hesaplaşması sonucu ortaya çıkan tutarın iadesini kabul ve talep etmesi gerektiği, davacının tapuyu üçüncü şahsa devrettiği için bağımsız bölümü kooperatife devretmesinin mümkün olmadığı, kooperatifin amacına ulaşmadığı ve dağılma sürecininde söz konusu olmadığı, mahkememizin 2016/583-528 esas ve karar sayılı
 dosyasında davalı kooperatifin ...Ltd.Şti'ye 1.366.025,32TL ödemesine karar verildiği, kooperatifin mali yükümlülüklerinin devam ettiği, davacının çıkma hakkının kabul edilmesi halinde davacının sebepsiz olarak zenginleşeceği ve çıkma hakkının kullanılmasının dürüstlük kuralına aykırı olacağı, bir hakkın (çıkma hakkı) kötüye kullanılmasının hukuk düzenince korunmayacağı, bu sebeplerle davacının çıkma hakkını kullanamayacağı ve genel kurul kararı ile alınan tüm aidat borçlarından sorumlu olduğu, dava tarihi olan 06.01.2015 tarihinde 5.400 TL olan aidat borçlarından sorumlu olacağı kanaatine varılmakla " davanın reddine karar verilmiştir.
 
@@ -107,6 +113,8 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istina
 
 ## İstanbul BAM 17. HD 2021/558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654594200)
+
 Asliye Ticaret Mahkemesinin 2011/34 Esas sayılı dosyasındaki dava konusu taşınmazın iş bu davada dava konusu edilen 222 ada 18 nolu 23704 metrekare miktarlı taşınmaz olduğu, kooperatifin 15/07/2005 tarihli genel kurul kararı gereğince davalı şirkete satıldığı iddiasında bulunulduğu, aynı iddialara dayanılmış olduğu, mahkemece taraflar arasındaki satış işleminin birkaç gün içinde yapılmış satış işlemi olmadığı, 2001 yılından başlayan bir geçmişinin olduğunun anlaşıldığı, tarafların satış için birçok görüşmeler yaptığı, davacı kooperatifin genel kurulunun yasaya uygun şekilde aldığı karar ile satışı gerçekleştirdiğinin anlaşıldığı, diğer yandan davacı kooperatif ile ilk alıcı şirket arasında fiili bağlantınında saptandığı, davacı vekilinin asıl davada genel kurul tutanağındaki başkan ve yazmanlara ait imzaların kendilerine ait olmayıp sahte olduğunu, 12/03/2003 tarihli yapılan genel kurul hazirun cetvelindeki tüm imzaların sahte olduğunu, vekaletnamede satan olarak görünen kooperatife ait imzalarında sahte olduğunu ileri sürmüş ise de bu hususların daha önce ileri sürülmemiş olması, resmi belgeye dayalı olması, davacı kooperatif tarafından daha sonradan benimsenmiş olması nedeniyle
 yerinde görülmediği, bu hususta inceleme ve araştırma yapılmasına gerek görülmediği, sonuç olarak, dava konusu taşınmazın davacı tarafından davalı ... Şirketine ve davalı ...
 
@@ -118,6 +126,8 @@ Hukuk Dairesinin 2015/5778 Esas, 2016/4852 Karar ve 03/11/2016 tarihli ilamı il
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:1-Bakırköy 4. Asliye Ticaret Mahkemesinin 2020/348 Esas, 2020/701 Karar ve 17/11/2020 tarihli kararı usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf başvurularının 6100 sayılı Hukuk Muhakemeleri Kanunun 353/1b-1 bendi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649702600)
 
 Dava; kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
@@ -133,6 +143,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: 1-İstanbul Anadolu 7. As
 
 ## İstanbul BAM 45. HD 2021/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654320600)
+
 Mah. ... ada ... parselde mukim 759,20 m2 parsellerinde bulunan arsalarda mevcut binaların bağımsız bölümlerinde üzerinde arsa payı ve bu arsa payına bağlı olarak kat mülkiyeti tesis edildiğini fakat hali hazırda kendi mülkiyetinde bulunan bu tapuları ortaklarına devretmediğini, şu an için bu bağımsız bölümlerin mülkiyeti, kooperatif tüzel kişiliği uhdesinde olduğunu fakat, kooperatif yönetimince ortaklara ilgili kat mülkiyeti tapularının dağıtımına başlanması halinde müvekkil için telafisi çok güç ve hatta imkansız sonuçlar doğacağını, bu nedenle mahkeme tarafından yapılacak yargılama neticesinde muarazanın giderilmesinin mümkün olması halinde ise müvekkilin arsa payı denkleştirilmeye tabi tutulacağından ve müvekkilin arsa payında değişiklik olacağından ötürü bu denkleştirmenin de sağlıklı olması açısından yargılama sonuçlanıncaya kadar davalı kooperatif uhdesinde bulunan taşınmazların ortaklara ya da başkaca 3. kişilere devrinin tedbiren engellenmesi ve imar barışından yararlanmak sureti ile kat mülkiyetine geçiş sürecinin yargılama nihayete erene kadar tedbiren olduğu yerde durdurulmasına karar verilmesi, muarazanın tespitinde ve bu muarazanın giderilmesine karar verilmesini
 talep etmiştir.Mahkemenin 15/02/2021 tarihli ara kararı ile davacının ihtiyati tedbir talebinin yargılamayı gerektirmesi nedeniyle ve HMK 389 maddesindeki şartlar oluşmadığından bu aşamada reddine karar verilmiştir.Davacı vekili tarafından dava dilekçesindeki nedenler tekrarlanarak istinaf yasa yoluna başvurulmuştur.Talep, davalı kooperatif bünyesinde bulunan kat mülkiyeti tesis edilen bağımsız bölümlerin, Kooperatif Kanunu 23. Maddesinden kaynaklanan eşitlik ilkesine aykırılık iddiasına dayalı kooperatif ortaklarına devrinin ihtiyati tedbir yolu ile durdurulması istemine ilişkindir.
 
@@ -140,6 +152,8 @@ HMK'nın 389. maddesinde, ihtiyati tedbirin şartları düzenlenmiş olup, 1. f�
 Buradaki ispatın ölçüsü, “yaklaşık ispat” kuralına göre belirlenir.Somut olayda; davalı kooperatifin imar barışından yararlamak sureti ile mevcut parseller üzerinde bulunan yapılarda, kat mülkiyeti tesis etmek amacı ile 10/03/2019 tarihinde genel kurul kararı alındığı, alınan genel kurul kararının, her bir blokun bulunduğu imar parselinde münferit olacak şekilde kat mülkiyeti tesis edeceği dolayısıyla Kooperatif Kanununun 23. Maddesindeki eşitlik ilkesine aykırı olduğu iddiası ile tüm bağımsız bölümlerin ortaklara devrinin önlenmesi amacıyla ihtiyati tedbir kararı verilmesi talep edilmiştir. Bu aşamada dosyaya herhangi bir delil sunulmamış, koopretif kayıtları incelememiştir. Bu nedenle davacının, iddialarının ispatlamasının yargılama sonucu belirlenebileceği, bu aşamada yaklaşık ispat koşulu gereçekleşmediği görülmekle, mahkemece verilen ihtiyati tedbir talebinin reddine dair verilen kararın yerinde olduğu anlaşılmıştır. Sonuç olarak, mahkemece verilen karar usul ve yasaya uygun bulunduğundan ihtiyati tedbir talep eden davacı şirket vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiş olup, aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2021/54 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631714500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " davalının 22/05/2008 tarih ve 56 nolu Yönetim Kurulu Kararı ile kooperatif üyeliğine kabul edildiği, ... nolu dairenin tapusunun davalıya verildiği, kooperatif kayıtlarında davalının üyeliğini 3.şahsa devrettiğine dair herhangi bilgi veya belgenin bulunmadığı, ancak davalı tarafça dosyaya sunulan 02/05/2011 tarih ve 33 numaralı Yönetim Kurulu Kararında "üyelerimizden ...'un üyelik hakkının ...'e devrine oy birliği ile karar verilmiştir" ifadesinin bulunduğu, uyuşmazlığın verilmiş olan bu yönetim kurulu kararının kooperatif kayıtlarına işlenmemesinden kaynaklandığının anlaşıldığı, buna göre kooperatif kayıtlarının gereği gibi düzenlenmemiş olmasından davalının sorumlu tutulamayacağı kanaati ile 02/05/2011 tarihinde üyeliğini yönetim kurulu kararı ile 3.bir şahsa devrettiği anlaşılan ve o tarihe kadar kooperatife borcu bulunmayan davalıya karşı açılmış olan davanın reddine " karar verilmiştir.
 
