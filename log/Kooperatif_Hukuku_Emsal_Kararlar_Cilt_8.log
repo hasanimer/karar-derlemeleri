@@ -1,0 +1,49 @@
+Dosya        : Kooperatif_Hukuku_Emsal_Kararlar_Cilt_8.pdf
+Sayfa        : 447 (incelenen: 3–447) | Üretici: LibreOffice 24.2 | Başlık: Kooperatif Hukukuna İlişkin Emsal Kararlar – Cilt VIII
+Metin        : sayfa başına ortanca 3082 karakter; yalnız görselden oluşan sayfa: 0/445
+Yer imi      : 3 (ilki s. 3: §5. KONUT YAPI KOOPERATİFLERİ (devam))
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×445
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §5. KONUT YAPI KOOPERATİFLERİ (devam)
+      13b → 2 [yer imi] |      3 | s.3: II. KOOPERATİFİN YÜKLENİCİYLE YAPTIĞI İNŞAAT SÖZLEŞMESİ
+    11.5b → 3 |    582 | s.3: Yargıtay 15. HD 2019/2014 K.:
+Paragraf     : satır sonu boşluk %82, sağ kenara dayanan %83 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kooperatif_Hukuku_Emsal_Kararlar_Cilt_8/Kooperatif_Hukuku_Emsal_Kararlar_Cilt_8.md (1.5 MB)
+Sayfa aralığı: 3–447
+Başlıklar    : h1: 1, h2: 2, h3: 582 | paragraf: 3130 | liste maddesi: 0 | aralıktaki yer imi: 3
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 445, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×445
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–447
+Karakter (boşluksuz) : PDF 1231185 | MD 1231185
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 445 satır / 5236 karakter
+  üst/altbilgi: 'Sayfa # / #'×445
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kooperatif-c8
+KONU: 3  KUNYE: 582  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 183
+dosya: 41  bayt: 1579607  en büyük dosya: 40588
+tür: aym=2  bam=139  danistay=20  yargitay=421
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 11 değişiklik, 7 kayıt

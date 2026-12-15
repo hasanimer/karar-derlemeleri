@@ -6,6 +6,14 @@ Kullanım:
   python3 yapi.py --dogrula  üretilmiş ağacı denetler, log/yapi.log yazar; hata varsa sıfırdan farklı çıkar
   python3 yapi.py --help     kullanımı yazar, hiçbir şey üretmez
 
+Artımlı üretim (KARAR_ARTIMLI=1): ara/<ad>/<ad>.md girdisi olmayan derleme, depodaki üretilmiş verisinden
+  (veri/kararlar/<kod>.jsonl.gz, dizin/konular.tsv, veri/manifest.json, log/<ad>.log) okunur. Böylece
+  yalnız yeni derlemelerin PDF'i indirilip dönüştürülür. Bu derlemelerin metni zaten maskelidir; id ve es
+  depodakidir (maskesiz metnin özeti), künye ayrıştırması yeniden yapılıp kayıttakiyle karşılaştırılır.
+  Eski metin ve künye korunur. JSONL içinde tekrar
+  alanları (tekrar_sira/sayisi/konular) yeni derlemelerle paylaşılan metinler yüzünden değişebilir.
+  log/<ad>.log bu derlemeler için yeniden yazılmaz.
+
 Elle düzeltme dosyaları (isteğe bağlı, ikisi de günlüğe yazılır):
   ek/<ad>.basliklar.tsv  "<başlık metni><SEKME><konu|kunye|yabanci|alt|govde>": bir başlığın sınıfını değiştirir
                          (yabanci: künye, yabancı mahkeme ya da hakem kararı olarak çözülür)
@@ -43,8 +51,8 @@ import unicodedata
 KOK = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(KOK, "araclar"))
 import bedesten_bagla  # noqa: E402  (yalnız standart kitaplık; Bedesten bağlantıları metadata'dan okunur)
-SURUM_TARIHI = "2026-12-14"          # sabit; saatten okunmaz
-SURUM = "2026.11.30"
+SURUM_TARIHI = "2026-12-15"          # sabit; saatten okunmaz
+SURUM = "2026.12.15"
 SEMA = 1
 DEPO = "hasanimer/karar-derlemeleri"
 DERLEYEN = "Av. Hakan Dimdik"
@@ -59,6 +67,7 @@ TAVAN = 48000        # kuyruk birleştirme tavanı
 KUYRUK = 8000
 SAR_SINIR = 1200     # yumuşak satır kırma (karakter)
 DIZIN_TAVAN = 48000  # 00-icindekiler*.md
+DERLEMELER_DIZIN_TAVAN = 40000
 YIL_ALT = 1900       # bundan küçük ya da sürüm yılından büyük yıl "yil_supheli" sayılır
 BOS_BASLIK = "(boş başlık; kararlar sonraki başlıkta)"
 
@@ -124,6 +133,7 @@ def sha16(s):
 
 # ----------------------------------------------------------------------------- başlık sınıflayıcı
 
+KURUL = re.compile(r"^(Genel Kurul(?= \d{4}/)|TBB Disiplin Kurulu|[^\W\d_]+ Bilirkişilik Bölge Kurulu)\b")
 COURT = re.compile(r"^(Yarg[ıi]?tay|YİBK|HGK|İBK|\d+\. ?HD|Danıştay|AYM|Anayasa Mahkemesi|Uyuşmazlık Mahkemesi"
                    r"|Hukuk Bölümü|\S+( \S+)? BAM\b|\S+( \S+){0,2} \d+\.? ?(HD|Asliye|Sulh|İcra|Tüketici|İş|Aile)\b)")
 ALT_RE = re.compile(r"^(Orijinal metin|Türkçe çevirisi|İngilizce çevirisi)")
@@ -140,7 +150,7 @@ def siniflandir(duzey, t, karar_acik, yabanci_kunye, gecersiz_kil=None):
         return gecersiz_kil[t], 0
     if duzey <= 2:
         return "KONU", 1
-    if COURT.search(t):
+    if COURT.search(t) or KURUL.match(t):
         return "KUNYE", 2
     if karar_acik and ALT_RE.search(t):
         return "ALT", 3
@@ -252,6 +262,10 @@ def kunye_coz(kunye, yabanci=False, yabanci_olabilir=False):
     if m:
         r["tur"], r["mahkeme"] = "yargitay", "Yargıtay"
         r["daire"] = _daire(s[m.end():], _D_YARGITAY)
+    elif KURUL.match(s):
+        r["tur"], r["mahkeme"] = "kurul", KURUL.match(s).group(1)
+        if r["mahkeme"] == "Genel Kurul":
+            bayrak.append("kurum_belirsiz")
     elif s.startswith("Danıştay"):
         r["tur"], r["mahkeme"] = "danistay", "Danıştay"
         r["daire"] = _daire(s[len("Danıştay"):], _D_DANISTAY)
@@ -358,7 +372,7 @@ def _yabanci(s, r):
 
 def _anahtar(r):
     daire = r["daire"].replace(".", "").replace(" ", "")
-    if r["tur"] in ("bam", "ilk-derece", "yabanci"):
+    if r["tur"] in ("bam", "ilk-derece", "kurul", "yabanci"):
         birim = slug((r["mahkeme"] + " " + daire).strip())
     else:
         birim = slug(daire) if daire else ""
@@ -382,6 +396,7 @@ def tsv_oku(yol, baslikli=True):
 
 
 def defter_oku():
+    artimli = os.environ.get("KARAR_ARTIMLI") == "1"
     sat = tsv_oku(os.path.join(KOK, "derlemeler.tsv"))
     if sat[0] != REG_SUTUN:
         raise YapiHatasi(f"derlemeler.tsv başlık satırı beklenen gibi değil: {sat[0]}")
@@ -390,6 +405,8 @@ def defter_oku():
     seri_kaynak = {}
     for ad, v in kaynak.items():
         # Faiz_14_Cilt_KLASOR -> faiz, Imar_Ihya_5_Cilt_KLASOR -> imar-ihya (cilt sayısından önceki kısım)
+        if not ad.endswith("_KLASOR"):
+            continue
         seri_kaynak[re.split(r"_\d", F(ad))[0].replace("_", "-")] = v
     D, kodlar, adlar = [], set(), set()
     for s in sat[1:]:
@@ -408,8 +425,15 @@ def defter_oku():
         if d["durum"] not in ("guncel", "eski-surum"):
             raise YapiHatasi(f"{d['kod']}: durum guncel ya da eski-surum olmalı")
         d["girdi"] = os.path.join(KOK, "ara", d["ad"], d["ad"] + ".md")
+        d["kaynak"] = "ara"
         if not os.path.isfile(d["girdi"]):
-            raise YapiHatasi(f"{d['kod']}: girdi yok: ara/{d['ad']}/{d['ad']}.md")
+            if artimli and \
+                    os.path.isfile(os.path.join(KOK, "veri", "kararlar", d["kod"] + ".jsonl.gz")):
+                d["kaynak"] = "veri"
+            else:
+                raise YapiHatasi(f"{d['kod']}: girdi yok: ara/{d['ad']}/{d['ad']}.md"
+                                 + ("" if artimli else
+                                    " (yalnız yeni derlemeleri dönüştürdüyseniz KARAR_ARTIMLI=1 verin)"))
         if d["ad"] not in indir:
             raise YapiHatasi(f"{d['kod']}: indir.tsv içinde Drive kimliği yok")
         d["drive"] = indir[d["ad"]]
@@ -420,7 +444,7 @@ def defter_oku():
         d["kaynak_pdf"] = f"https://drive.google.com/file/d/{d['drive']}/view"
         d["paylasim"] = f"https://x.com/hakandimdik/status/{d['gonderi']}"
         d["dogrulama"] = dogrulama_sonucu(d["ad"])
-        d["tam_ad"] = d["baslik"] if (not d["surum"] or d["baslik"].endswith(d["surum"])) \
+        d["tam_ad"] = d["baslik"] if (not d["surum"] or d["baslik"].partition(":")[0].endswith(d["surum"])) \
             else f"{d['baslik']} ({d['surum']})"
         d["atif"] = f'{DERLEYEN}, "{d["tam_ad"]}", X (@hakandimdik), {SURUM_TARIHI[:4]}'
         D.append(d)
@@ -431,7 +455,7 @@ def defter_oku():
         if d["yerine"] and d["yerine"] not in kodlar:
             raise YapiHatasi(f"{d['kod']}: yerine={d['yerine']} diye bir kod yok")
     ara = os.path.join(KOK, "ara")
-    for ad in sorted(os.listdir(ara)):
+    for ad in (sorted(os.listdir(ara)) if os.path.isdir(ara) else []):
         if os.path.isdir(os.path.join(ara, ad)) and ad not in adlar:
             raise YapiHatasi(f"ara/{ad} için derlemeler.tsv içinde satır yok")
     return D
@@ -634,10 +658,24 @@ def maske_eksikleri(bulunan):
                   if (es, bul) not in bulunan)
 
 
+def _numarala(n, bolum, yol, konu, derinlik):
+    en = 3 if len(n.cocuklar) > 99 else 2
+    for j, c in enumerate(n.cocuklar, 1):
+        c.no = str(j).zfill(en)
+        c.bolum = (bolum + "-" if bolum else "") + c.no
+        c.dizin = c.no + "-" + slug(NUMARALAYICI.sub("", c.baslik))
+        c.yol = yol + c.dizin + "/"
+        c.konu = konu + [c.baslik]
+        c.derinlik = derinlik + 1
+        _numarala(c, c.bolum, c.yol, c.konu, c.derinlik)
+
+
 def oku(d):
     """Bir derlemeyi okur: KONU ağacı, belge sırasıyla kayıtlar, sınıflayıcı günlüğü.
     id ve es maskelenmemiş metinden hesaplanır; ek/maske.tsv ardından uygulanır."""
     kod = d["kod"]
+    if d.get("kaynak") == "veri":
+        return oku_veri(d)
     with open(d["girdi"], encoding="utf-8", newline="") as f:
         ham = f.read()
     if "\r" in ham:
@@ -700,17 +738,7 @@ def oku(d):
         else:
             (acik.paragraflar if acik is not None else _notlar(yigin, kokd, kod, i)).append(s.strip())
     # numaralama, yollar
-    def numarala(n, bolum, yol, konu, derinlik):
-        en = 3 if len(n.cocuklar) > 99 else 2
-        for j, c in enumerate(n.cocuklar, 1):
-            c.no = str(j).zfill(en)
-            c.bolum = (bolum + "-" if bolum else "") + c.no
-            c.dizin = c.no + "-" + slug(NUMARALAYICI.sub("", c.baslik))
-            c.yol = yol + c.dizin + "/"
-            c.konu = konu + [c.baslik]
-            c.derinlik = derinlik + 1
-            numarala(c, c.bolum, c.yol, c.konu, c.derinlik)
-    numarala(kokd, "", f"md/{kod}/", [], 0)
+    _numarala(kokd, "", f"md/{kod}/", [], 0)
     # kayıtlar: metin, es, id
     gorulen = collections.Counter()
     idler = set()
@@ -753,6 +781,152 @@ def oku(d):
     maske_bulunan, maske_sayi, maske_kayit = maskele(tum)
     M = Model()
     M.maske_bulunan, M.maske_sayi, M.maske_kayit = maske_bulunan, maske_sayi, maske_kayit
+    M.d, M.sayfa, M.kok, M.dugumler, M.kayitlar, M.tum, M.gunluk, M.say = \
+        d, sayfa, kokd, dugumler, kayitlar, tum, gunluk, say
+    M.yamalar = yamalar
+    return M
+
+
+_VERI = {}           # artımlı kip: depodaki üretilmiş verinin anlık görüntüsü (uret() veri/'yi silmeden önce alınır)
+_KUNYE_ALAN = ("tur", "mahkeme", "daire", "esas", "karar", "kararlar", "basvuru", "tarih", "yil", "not", "bayrak")
+
+
+def _veri_ham(d):
+    """(konular.tsv satırları, sayfa, sıkıştırılmış JSONL baytları); ilk çağrıda belleğe alınır."""
+    kod = d["kod"]
+    if "konular" not in _VERI:
+        konular = collections.defaultdict(list)
+        with open(os.path.join(KOK, "dizin", "konular.tsv"), encoding="utf-8", newline="") as f:
+            sat = f.read().split("\n")
+        if sat[0].split("\t") != TSV_KONU:
+            raise YapiHatasi("artımlı: dizin/konular.tsv başlık satırı beklenen gibi değil")
+        for x in sat[1:]:
+            if x:
+                c = x.split("\t")
+                konular[c[0]].append(c)
+        with open(os.path.join(KOK, "veri", "manifest.json"), encoding="utf-8") as f:
+            manifest = {x["kod"]: x for x in json.load(f)["derlemeler"]}
+        _VERI.update(konular=konular, manifest=manifest, jsonl={})
+    derleme = _VERI["manifest"].get(kod)
+    if derleme is None or not _VERI["konular"].get(kod):
+        raise YapiHatasi(f"artımlı: {kod} veri/manifest.json ya da dizin/konular.tsv içinde yok")
+    if derleme["surum"] != (d["surum"] or None):
+        raise YapiHatasi(f"artımlı: {kod} için {d['ad']} kaynak girdisi gerekli; verideki sürüm farklı")
+    jsonl = _VERI["jsonl"]
+    if kod not in jsonl:
+        with open(os.path.join(KOK, "veri", "kararlar", kod + ".jsonl.gz"), "rb") as f:
+            jsonl[kod] = f.read()
+        if hashlib.sha256(jsonl[kod]).hexdigest() != derleme["sha256"]:
+            raise YapiHatasi(f"artımlı: {kod} kaynak verisi manifest ile tutmuyor")
+    return _VERI["konular"][kod], derleme["sayfa"], jsonl[kod]
+
+
+def _gunluk_ozet(d):
+    """log/<ad>.log '=== yapi' bölümlerinden: (yamalar, sınıflayıcı günlüğü, sınıf sayıları, maske sayıları)."""
+    yol = os.path.join(KOK, "log", d["ad"] + ".log")
+    try:
+        with open(yol, encoding="utf-8") as f:
+            sat = f.read().split("\n")
+    except OSError:
+        raise YapiHatasi(f"artımlı: {d['kod']}: log/{d['ad']}.log yok")
+    bolum, yamalar, gunluk, say, maske = None, [], [], None, None
+    for x in sat:
+        if x.startswith("=== yapi"):
+            bolum = x
+            continue
+        if bolum is None or not x or x.startswith("#") or x == "(yok)":
+            continue
+        if bolum == "=== yapi satirlar":
+            no, eski, yeni = x.split("\t")
+            yamalar.append((int(no), eski, yeni))
+        elif bolum == "=== yapi basliklar":
+            s_, L, sinif, kural, t = x.split("\t", 4)
+            gunluk.append((int(s_), int(L), sinif, int(kural), t))
+        elif bolum == "=== yapi":
+            m = re.fullmatch(r"KONU: (\d+)  KUNYE: (\d+)  ALT: (\d+)  GOVDE: (\d+)", x)
+            if m:
+                say = collections.Counter(dict(zip(("KONU", "KUNYE", "ALT", "GOVDE"), map(int, m.groups()))))
+            m = re.fullmatch(r"KVKK maskesi \(ek/maske\.tsv\): (\d+) değişiklik, (\d+) kayıt", x)
+            if m:
+                maske = (int(m.group(1)), int(m.group(2)))
+    if say is None or maske is None:
+        raise YapiHatasi(f"artımlı: {d['kod']}: log/{d['ad']}.log '=== yapi' bölümü eksik")
+    return yamalar, gunluk, say, maske
+
+
+def oku_veri(d):
+    """Artımlı kip: girdisi (ara/) olmayan derlemeyi depodaki üretilmiş verisinden oku() ile aynı modele kurar.
+    Metin zaten maskelidir. Ek maskeleme gerekirse özgün girdi istenir."""
+    kod = d["kod"]
+    konu_sat, sayfa, gzb = _veri_ham(d)
+    kokd = Dugum(0, "", None, 0)
+    bolumden, dugumler = {"": kokd}, []
+    for c in konu_sat:                 # kod duzey bolum yol baslik ara karar dosya bayt ust (ön-sıra)
+        ust = bolumden.get(c[9])
+        if ust is None:
+            raise YapiHatasi(f"artımlı: {kod}: konular.tsv {c[2]} üst bölümü ({c[9]}) yok")
+        n = Dugum(int(c[1]), c[4], ust, 0)
+        ust.cocuklar.append(n)
+        dugumler.append(n)
+        bolumden[c[2]] = n
+    _numarala(kokd, "", f"md/{kod}/", [], 0)
+    for n, c in zip(dugumler, konu_sat):
+        if n.bolum != c[2] or str(n.derinlik) != c[1] or (c[3] and n.yol != c[3]):
+            raise YapiHatasi(f"artımlı: {kod}: konu ağacı konular.tsv ile tutmuyor ({c[2]})")
+    with gzip.open(io.BytesIO(gzb), "rt", encoding="utf-8", newline="\n") as f:
+        kayitlar_ham = [json.loads(x) for x in f if x.strip()]
+    tum, kayitlar = [], []
+    for o in kayitlar_ham:
+        n = bolumden.get(o["bolum"])
+        if n is None or n is kokd:
+            raise YapiHatasi(f"artımlı: {kod}: {o['id']} bölümü ({o['bolum']}) konu ağacında yok")
+        par = o["metin"].split("\n\n") if o["metin"] else []
+        if o["tur"] == "konu-notu":
+            if n.not_kaydi is not None or n.kayitlar:
+                raise YapiHatasi(f"artımlı: {kod}: {o['id']} konu notu sırası beklenmedik")
+            k = Kayit(None, n, False, 0)
+            n.notlar = par
+            k.paragraflar = n.notlar
+            k.tur = "konu-notu"
+            n.not_kaydi = k
+        else:
+            k = Kayit(o["kunye"], n, o["tur"] == "yabanci", 0)
+            k.paragraflar = par
+            k.alt_var = any(p.startswith("### ") for p in par)
+            for yabanci in (k.yabanci, not k.yabanci):
+                r = kunye_coz(o["kunye"], yabanci=yabanci, yabanci_olabilir=d["yabanci_kunye"])
+                if all((r[a] or None) == o[a] if a not in ("kararlar", "yil", "bayrak") else r[a] == o[a]
+                       for a in _KUNYE_ALAN) and r["anahtarlar"][0] == o["anahtar"]:
+                    break
+            else:
+                raise YapiHatasi(f"artımlı: {kod}: {o['id']} künyesi yeniden ayrıştırılınca kayıttakiyle tutmuyor")
+            k.yabanci, k.k, k.tur = yabanci, r, r["tur"]
+            n.kayitlar.append(k)
+            kayitlar.append(k)
+        k.sira, k.id, k.es, k.metin = o["sira"], o["id"], o["es"], o["metin"]
+        tum.append(k)
+    sira = [k for n in dugumler for k in ([n.not_kaydi] if n.not_kaydi else []) + n.kayitlar]
+    if sira != tum:
+        raise YapiHatasi(f"artımlı: {kod}: kayıt sırası ağacın ön-sıra gezintisiyle tutmuyor")
+    for j, k in enumerate(tum, 1):
+        k.konum = j
+    for n, c in zip(dugumler, konu_sat):
+        if str(len(n.kayitlar)) != c[6]:
+            raise YapiHatasi(f"artımlı: {kod}: {n.bolum} karar sayısı konular.tsv ile tutmuyor")
+    yamalar, gunluk, say, (m_sayi, m_kayit) = _gunluk_ozet(d)
+    if say["KUNYE"] != len(kayitlar) or say["KONU"] != len(dugumler):
+        raise YapiHatasi(f"artımlı: {kod}: log/{d['ad']}.log sayıları veriyle tutmuyor")
+    # maske: önceden uygulanmış satırlar metinde artık yok; bu derlemenin es değerlerine ait her satır
+    # 'bulunmuş' sayılır. Metinde hâlâ geçen bir eşleşme varsa üretimi durdur.
+    bulunan, sayi, kayit = maskele(tum)
+    if sayi:
+        raise YapiHatasi(f"{kod}: maskeli veride açık eşleşme var. Yeni maske için özgün ara/ girdisi gerekli.")
+    maske = maske_oku()
+    for k in tum:
+        for bul, _, _ in maske.get(k.es, ()):
+            bulunan.add((k.es, bul))
+    M = Model()
+    M.maske_bulunan, M.maske_sayi, M.maske_kayit = bulunan, m_sayi, m_kayit
     M.d, M.sayfa, M.kok, M.dugumler, M.kayitlar, M.tum, M.gunluk, M.say = \
         d, sayfa, kokd, dugumler, kayitlar, tum, gunluk, say
     M.yamalar = yamalar
@@ -838,6 +1012,38 @@ def on_bilgi(d, n, parca, sira, karar_sayisi, onceki, sonraki):
     return "\n".join(fm) + "\n"
 
 
+DOSYA_SINIR = 49500   # md/ parça dosyası tavanı (bağlantı satırları hariç); bkz. --dogrula 2
+
+
+class Devam:
+    """Dosya sınırını aşan bir kararın paragraf sınırından kesilmiş parçası. İlk parça '## künye' ile başlar;
+    sonrakiler başlıksız sürer (gidiş-dönüşte önceki karara eklenir)."""
+    __slots__ = ("kayit", "blok", "ilk", "kunye", "id", "sira", "paragraflar")
+
+    def __init__(self, kayit, blok, ilk):
+        self.kayit, self.blok, self.ilk = kayit, blok, ilk
+        self.kunye = kayit.kunye if ilk else None
+        self.id = kayit.id if ilk else None
+        self.sira = kayit.sira
+        self.paragraflar = True
+
+
+def devam_bol(k):
+    birim = [] if k.kunye is None else ["## " + k.kunye + "\n\n"]
+    birim += [sar(p) + "\n\n" for p in k.paragraflar]
+    assert "".join(birim) == k.blok
+    out, simdi, boy = [], [], 0
+    for x in birim:
+        bx = len(x.encode("utf-8"))
+        if simdi and boy + bx > HEDEF and not (len(simdi) == 1 and simdi[0].startswith("## ")):
+            out.append("".join(simdi))
+            simdi, boy = [], 0
+        simdi.append(x)
+        boy += bx
+    out.append("".join(simdi))
+    return [Devam(k, b, j == 0) for j, b in enumerate(out)]
+
+
 def paketle(n, d):
     """Bir yaprağın (düğümün kendi kararları) dosyalara dağıtımı: [[kayıt, ...], ...]."""
     birimler, bekleyen = [], []
@@ -853,6 +1059,19 @@ def paketle(n, d):
     if not birimler:
         return []
     bas = len(("# " + n.baslik + "\n\n" + bildirim(d, n, "0000/0000", "000000-000000") + "\n\n").encode("utf-8"))
+    # tek başına dosya sınırını (49.500 bayt) aşan karar paragraf sınırından ardışık dosyalara bölünür
+    ad0 = f"{d['kod']}.{n.bolum}.0000.md"
+    fm0 = len(on_bilgi(d, n, "0000/0000", "000000-000000", 9999, ad0, ad0).encode("utf-8"))
+    yeni = []
+    for b in birimler:
+        k = b[-1]
+        if k.kunye is not None and fm0 + bas + sum(len(x.blok.encode("utf-8")) for x in b) > DOSYA_SINIR:
+            parcalar = devam_bol(k)
+            yeni.append(b[:-1] + [parcalar[0]])
+            yeni.extend([x] for x in parcalar[1:])
+        else:
+            yeni.append(b)
+    birimler = yeni
     dosyalar, simdi, boy = [], [], bas
     for b in birimler:
         bb = sum(len(k.blok.encode("utf-8")) for k in b)
@@ -917,7 +1136,11 @@ def parcalari_yaz(M, kok, baglantilar=None, uyarilar=None):
             satir = sum(p.count("\n") for p in parcalar) + 1
             goreli = n.yol + adlar[j]
             for k in kayitlar:
-                k.dosya, k.satir = goreli, satir
+                if isinstance(k, Devam):
+                    if k.ilk:
+                        k.kayit.dosya, k.kayit.satir = goreli, satir
+                else:
+                    k.dosya, k.satir = goreli, satir
                 blok = baglantili_blok(k, baglantilar, uyarilar)
                 parcalar.append(blok)
                 satir += blok.count("\n")
@@ -1074,7 +1297,7 @@ SON_CUMLE = (f"Bu metinler Av. Hakan Dimdik'in derlemelerinden seçme alıntıla
 
 def hukuki_dogruluk(S):
     return f"""- Metinler derleyenin seçtiği ALINTILARDIR, kararın tamamı değildir. Tek başına `…` satırı atlanmış metni, metin içindeki `...` gizlenmiş adı gösterir.{S.get('maske_cumle', '')}
-- Künyelerin çoğunda esas numarası ve tarih yoktur (yalnız %{S['esas_yuzde']}'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
+- Çoğu künyede esas ve tarih yoktur (yalnız %{S['esas_yuzde']}'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
 - Alıntıdan kararın sonucu (onama, bozma) çıkmıyorsa sonucu bilmediğinizi söyleyin.
 - Altında metin olmayan künyeye ({binlik(S['metinsiz'])} tane) kaynak metin koymamıştır (çoğu art arda sıralanmış seri karar); önceki ya da sonraki metni onlara mal etmeyin.
 - Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %{S['tekrar_yuzde']}'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
@@ -1087,18 +1310,19 @@ def hukuki_dogruluk(S):
 """
 
 
-def agents_md(S):
+def agents_md(S, kisa_dizin=False):
     # 2. adımdaki `cut -f1,3,5,7,8` ve sütun adları dizin şemasıyla birlikte değişmeli
     assert [TSV_KONU[i - 1] for i in (1, 3, 4, 5, 7, 8)] == ["kod", "bolum", "yol", "baslik", "karar", "dosya"]
+    dizin_tanimi = "alanlara göre içindekiler bağlantıları" if kisa_dizin else "hukuk alanına göre, ana bölümleriyle"
     return f"""# Karar Derlemeleri: yapay zekâ araçları için kılavuz
 
 ## Bu depo nedir
-Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı {S['derleme']} emsal karar derlemesinin Markdown çevirisi: {binlik(S['sayfa'])} sayfa, yaklaşık {S['bin']} bin karar alıntısı. Seçim, tasnif ve başlıklar derleyenin emeğidir; depo yalnız biçim dönüştürür. İndirme tarihi {S['tarih_tr']}'dır; sonraki kararlar ve mevzuat değişiklikleri burada yoktur.
+Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı {S['derleme']} emsal karar derlemesinin Markdown çevirisi: {binlik(S['sayfa'])} sayfa, yaklaşık {S['bin']} bin karar alıntısı. Seçim, tasnif ve başlıklar derleyenin emeğidir; depo yalnız biçim dönüştürür. Son güncelleme {S['tarih_tr']}. Sonraki kararlar ve mevzuat değişiklikleri kapsam dışıdır.
 
 ## Yerleşim
-- `dizin/derlemeler.md`: {S['derleme']} derleme, hukuk alanına göre, ana bölümleriyle. İlk okunacak dosya.
+- `dizin/derlemeler.md`: {S['derleme']} derleme, {dizin_tanimi}. İlk okunacak dosya.
 - `md/<kod>/00-icindekiler.md`: bir derlemenin konu başlıkları, karar ve dosya sayılarıyla.{S['iki_duzey']}
-- `md/<kod>/<NN-konu>/…/<kod>.<bölüm>.<NNN>.md`: metin. Her dosya tek konudur, en çok {S['kb']} KB'tır, tek seferde okunur. `#` konu başlığı, `##` karar künyesi; künyenin altındaki paragraflar o karardan alıntıdır. Paragraf sınırı boş satırdır.
+- `md/<kod>/<NN-konu>/…/<kod>.<bölüm>.<NNN>.md`: metin. Her dosya tek konudur, en çok {S['kb']} KB. `#` konu başlığı, `##` karar künyesi; künyenin altındaki paragraflar o karardan alıntıdır. Paragraf sınırı boş satırdır.
 - `dizin/konular.tsv`: bütün konu başlıkları. `ara` sütunu sadeleştirilmiş (küçük harf, ASCII) konu yoludur.
 - `dizin/kararlar/<kod>.tsv`: her künye numarası için bir satır (mahkeme, daire, karar no, yıl, dosya, satır). `anahtar` sütunu `<tür>|<birim>|k<karar no>` biçimindedir (ör. `3hd`, `hgk`, `istanbul-bam-12hd`).
 - `veri/kararlar/<kod>.jsonl.gz`: aynı içerik kayıt kayıt (RAG ve analiz için). Önce `veri/README.md` dosyasını okuyun; kararları ayıklamak için `md/` altını ayrıştırmayın.
@@ -1176,7 +1400,7 @@ def veri_readme(S, D, ist):
         ("konu", "[str]", "Kökten yaprağa konu başlıkları, derleyenin yazdığı gibi."),
         ("konu_yolu", "str", "`konu` alanının ` > ` ile birleştirilmişi."),
         ("sira", "int", "Derleme içinde 1'den başlayan karar sırası (belge sırası). `konu-notu` kaydı karar değildir, sırası 0'dır. Sürüme özgüdür."),
-        ("tur", "str", "`yargitay`, `bam`, `danistay`, `aym`, `uyusmazlik`, `ilk-derece`, `yabanci`, `konu-notu`."),
+        ("tur", "str", "`yargitay`, `bam`, `danistay`, `aym`, `uyusmazlik`, `ilk-derece`, `kurul`, `yabanci`, `konu-notu`."),
         ("kunye", "str|null", "Başlık, kaynakta yazdığı gibi. Hiç değiştirilmez. Konu notunda null."),
         ("mahkeme", "str|null", "`Yargıtay`, `<Şehir> BAM`, `Danıştay`, `AYM`, `Uyuşmazlık Mahkemesi`, ilk derece mahkemesinin adı; yabancı kararlarda parantez dışındaki ilk virgüle kadarki metin."),
         ("daire", "str|null", "`3. HD`, `HGK`, `İBK`, `13. D.`, `İDDK`, `Birinci Bölüm` vb.; künyede yoksa null."),
@@ -1188,7 +1412,7 @@ def veri_readme(S, D, ist):
         ("yil", "int|null", f"Tarihin, yoksa karar, başvuru ya da esas numarasının yılı. Yaklaşıktır. {YIL_ALT}'den küçük ya da sürüm yılından büyük çıkarsa (yazım hatası) null olur ve `yil_supheli` bayrağı konur."),
         ("not", "str|null", "Künyenin sonundaki parantez içi derleyen notu."),
         ("anahtar", "str|null", "ASCII arama anahtarı: `<tur>|<birim>|<no>`, ör. `yargitay|3hd|k2018/6854`."),
-        ("bayrak", "[str]", "Ayrıştırma uyarıları: `cok_karar`, `k_eki_yok`, `yil_yok`, `karar_no_yok`, `dipnot`, `yazim`, `mahkeme_cikarim`, `yil_supheli`."),
+        ("bayrak", "[str]", "Ayrıştırma uyarıları: `cok_karar`, `k_eki_yok`, `yil_yok`, `karar_no_yok`, `dipnot`, `yazim`, `mahkeme_cikarim`, `yil_supheli`, `kurum_belirsiz`."),
         ("metin", "str", "Alıntı. Paragraflar `\\n\\n` ile ayrılır; Markdown işaretleri (`**kalın**`) korunur; `### …` ile başlayan paragraf FIDIC'teki özgün metin/çeviri ara başlığıdır. Metinsiz künyede boş dizgi."),
         ("metin_var", "bool", "Metin boş değilse true."),
         ("kisaltma_var", "bool", "Yalnız `…` olan bir paragraf (atlanmış metin) varsa true."),
@@ -1307,7 +1531,7 @@ README_UST = """# Karar Derlemeleri (Markdown)
 
 Bu depodaki emsal karar derlemelerinin tamamını Av. Hakan Dimdik hazırlamış ve X hesabında herkesin yararlanması için paylaşmıştır. Kararların seçimi, konulara göre tasnifi ve başlıklandırılması onun emeğidir. Bu depo yalnızca biçim dönüştürür: PDF'leri, başlık hiyerarşisini koruyarak Markdown'a çevirir; arama, not alma (Obsidian) ve yapay zekâ araçlarına yükleme kolaylaşsın diye.
 
-**{derleme} derleme · {sayfa} sayfa · yaklaşık {bin} bin karar künyesi.** İndirme ve dönüştürme tarihi: {tarih_tr}.
+**{derleme} derleme · {sayfa} sayfa · yaklaşık {bin} bin karar künyesi.** Son güncelleme {tarih_tr}.
 """
 
 README_DOGRULAMA = """## Dönüştürme ve doğrulama
@@ -1336,7 +1560,7 @@ Her dosyanın yoklama, dönüştürme ve doğrulama çıktısı `log/<ad>.log` i
 
 Resmî kaynaklar kararları anonimleştirerek yayımlar ve alıntılardaki adların çoğu zaten `...` ile gizlidir. Bu depoda ayrıca, derlemede açık kalmış gerçek kişi adları (taraflar, yakınları, tanıklar, bilirkişiler, vekiller), kişiye ait araç plakaları, konut adresleri ve telefon numaraları `...` ile maskelenmiştir. Akademisyen, hâkim ve kurum adları ile Anayasa Mahkemesi ve AİHM'in kendi yayımladığı başvuru adları maskelenmez.
 
-Trafik Kazaları serisinin 32 cildinde otomatik tarama ve örnek denetimi yapıldı. Önceki derlemelerde otomatik tarama ve okuyucu denetimi uygulandı. Gözden kaçan bilgiler olabilir. Adınızın ya da sizi tanıtan bir bilginin geçtiğini düşünüyorsanız dosya yolunu ve satırı belirterek **info@hasanimer.com** adresine yazın; başvurular 6698 sayılı KVKK m. 13 uyarınca en geç 30 gün içinde (pratikte en kısa sürede) sonuçlandırılır ve kayıt maskelenir. Maskeli adları başka kaynaklardan bulmaya ya da kişileri yeniden tanınır kılmaya çalışmayın.
+Trafik Kazaları serisinin 32 cildinde ve 15 Aralık’ta eklenen 54 dosyada otomatik tarama ve örnek denetimi yapıldı. Önceki derlemelerde otomatik tarama ve okuyucu denetimi uygulandı. Gözden kaçan bilgiler olabilir. Adınızın ya da sizi tanıtan bir bilginin geçtiğini düşünüyorsanız dosya yolunu ve satırı belirterek **info@hasanimer.com** adresine yazın; başvurular 6698 sayılı KVKK m. 13 uyarınca en geç 30 gün içinde (pratikte en kısa sürede) sonuçlandırılır ve kayıt maskelenir. Maskeli adları başka kaynaklardan bulmaya ya da kişileri yeniden tanınır kılmaya çalışmayın.
 
 ### KVKK ve üretken yapay zekâ kullanım kuralları
 
@@ -1369,6 +1593,8 @@ ls pdf/*.pdf | xargs -P 4 -n 1 ./cevir.sh
 python3 yapi.py && python3 yapi.py --dogrula
 python3 araclar/cilt.py            # isteğe bağlı: yükleme ciltleri (yukle/)
 ```
+
+Yalnız yeni dosyalar dönüştürüldüyse hem üretim hem doğrulama komutunda `KARAR_ARTIMLI=1` kullanın. Bu kip eski metinleri manifest ile doğrulanan maskeli JSONL verisinden okur. Eski metinlere yeni bir maske uygulamak için özgün girdi ve ilgili maske kuralları gerekir. Yalnızca yeni dosyaların kurallarını içeren bir listeyi eski PDF’lerin tam üretimi için kullanmayın.
 
 KVKK maskesi `ek/maske.tsv` dosyasındadır. Dosya maskelenen değerlerin kendisini içerdiği için depoda tutulmaz; `yapi.py` bu dosya olmadan çalışmaz.
 
@@ -1429,13 +1655,17 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 
 # ----------------------------------------------------------------------------- dizin/derlemeler.md
 
-def derlemeler_md(S, D, modeller, ist):
+def derlemeler_md(S, D, modeller, ist, kisa=False):
     out = ["# Karar Derlemeleri: derleme ve konu dizini",
            f"Derleyen: {DERLEYEN_FM}. {S['derleme']} derleme · {binlik(S['sayfa'])} sayfa · "
            f"{binlik(ist['karar'])} karar alıntısı · {binlik(ist['dosya'])} dosya.",
            f"Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; künyelerin çoğunda esas numarası "
            f"ve tarih yoktur. Kullanmadan önce resmî kaynaktan doğrulayın. Kılavuz: [AGENTS.md](../AGENTS.md).",
            ""]
+    if kisa:
+        out += ["Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını açın.", ""]
+    alanlar = list(dict.fromkeys(d["alan"] for d in D))
+    D = sorted(D, key=lambda d: alanlar.index(d["alan"]))
     alan = None
     i = 0
     while i < len(D):
@@ -1450,9 +1680,10 @@ def derlemeler_md(S, D, modeller, ist):
             out.append(f"### {ad} ({len(grup)} cilt)")
             for x in grup:
                 m = modeller[x["kod"]]
-                ust = "; ".join(c["baslik"] for c in m["ust"])
+                ust = x["kisa"].partition(": ")[2] if kisa else "; ".join(c["baslik"] for c in m["ust"])
+                ust = " " + ust if ust else ""
                 # Ciltlerin boyutları ve dosya sayıları içindekilerde ve README'de bulunur.
-                out.append(f"- [{x['surum'] or x['kod']}](../md/{x['kod']}/00-icindekiler.md) {ust} — "
+                out.append(f"- [{x['surum'] or x['kod']}](../md/{x['kod']}/00-icindekiler.md){ust} — "
                            f"{binlik(m['karar'])} karar")
             out.append("")
             i += len(grup)
@@ -1464,8 +1695,9 @@ def derlemeler_md(S, D, modeller, ist):
         if d["durum"] == "eski-surum":
             s += f" · ESKİ SÜRÜM, güncel hâli: {d['yerine']}"
         out.append(s)
-        for c in m["ust"]:
-            out.append(f"- {c['no']} {c['baslik']} — {binlik(c['karar'])} karar")
+        if not kisa:
+            for c in m["ust"]:
+                out.append(f"- {c['no']} {c['baslik']} — {binlik(c['karar'])} karar")
         out.append("")
         i += 1
     return "\n".join(out).rstrip("\n") + "\n"
@@ -1647,7 +1879,7 @@ def uret(kok, sessiz=False):
         if "00-icindekiler.md" != ",".join(ic_dosyalar):
             iki_duzey.append(kod)
         enbuyuk_dosya = max([enbuyuk_dosya] + M.boyutlar)
-        if asil:
+        if asil and d["kaynak"] == "ara":
             gunluk_yaz(M, tekrar)
         bilgi(f"  {kod}: {len(M.kayitlar)} karar, {M.dosya_sayisi} dosya")
         del M
@@ -1708,7 +1940,11 @@ def uret(kok, sessiz=False):
         S["ornek_atif"] = (f'{k0.kunye} — {DERLEYEN}, "{k0_baslik(D)}" ({o0["surum"]}), {kisa_yol}; {k0.dosya}')
 
     yaz(kok, "dizin/konular.tsv", "\n".join(konu_sat) + "\n")
-    yaz(kok, "dizin/derlemeler.md", derlemeler_md(S, D, modeller, ist))
+    derleme_dizini = derlemeler_md(S, D, modeller, ist)
+    kisa_dizin = len(derleme_dizini.encode("utf-8")) > DERLEMELER_DIZIN_TAVAN
+    if kisa_dizin:
+        derleme_dizini = derlemeler_md(S, D, modeller, ist, kisa=True)
+    yaz(kok, "dizin/derlemeler.md", derleme_dizini)
     manifest = {"surum": SURUM, "sema": SEMA, "depo": DEPO, "derleyen": DERLEYEN, "haklar": HAKLAR, "uyari": UYARI,
                 "toplam": {"derleme": len(D), "kayit": ist["kayit"], "metinli": ist["metinli"],
                            "farkli_metin": ist["farkli"]},
@@ -1723,7 +1959,7 @@ def uret(kok, sessiz=False):
             secim.append(s)
     yaz(kok, "veri/ornek.jsonl", "\n".join(secim) + "\n")
     yaz(kok, "veri/README.md", veri_readme(S, D, ist))
-    yaz(kok, "AGENTS.md", agents_md(S))
+    yaz(kok, "AGENTS.md", agents_md(S, kisa_dizin=kisa_dizin))
     yaz(kok, "CLAUDE.md", "@AGENTS.md\n")
     yaz(kok, "llms.txt", llms_txt())
     yaz(kok, "TALIMAT.txt", talimat_txt())
@@ -1748,9 +1984,10 @@ def agac_ozeti(kok):
     """Üretilen bütün dosyaların sha256'sı: {göreli yol: özet}."""
     oz = {}
     for alt in ("md", "dizin", "veri"):
-        for dp, dn, fn in os.walk(os.path.join(kok, alt)):
-            if alt == "veri":
-                dn[:] = [d for d in dn if d != "bedesten"]   # elle/araçla tutulur, üretilmez
+        taban = os.path.join(kok, alt)
+        for dp, dn, fn in os.walk(taban):
+            if alt == "veri" and dp == taban and "bedesten" in dn:
+                dn.remove("bedesten")
             dn.sort()
             for f in sorted(fn):
                 p = os.path.join(dp, f)
@@ -1858,8 +2095,8 @@ def dogrula():
         c["harf"] = sum(len(x[1]) + len(x[2]) for x in a)
         sinif_say[d["kod"]] = c
         toplam.update(c)
-    denetim(1, "gidiş-dönüş: parça dosyalarından kurulan (sınıf, başlık, boşluksuz gövde) dizisi = ara/ "
-            "(NFC, ek/<ad>.satirlar.tsv düzeltmeleri ve ek/maske.tsv maskesi uygulanmış girdi)", once)
+    denetim(1, "gidiş-dönüş: parça dosyalarından kurulan (sınıf, başlık, boşluksuz gövde) dizisi = girdi "
+            "(işlenmiş ara/ kaynağı veya depodaki JSONL)", once)
     rapor.append(f"    karşılaştırmadan önce girdide değiştirilen satır: {len(yama_rapor)}"
                  + ("" if yama_rapor else " (yok)"))
     rapor.extend(yama_rapor)
@@ -1881,7 +2118,10 @@ def dogrula():
     icindekiler_boy = []
     for dp, dn, fn in os.walk(os.path.join(KOK, "md")):
         dn.sort()
-        if len(dn) + len(fn) > 150:
+        if dp == os.path.join(KOK, "md"):
+            if set(dn) != {d["kod"] for d in D} or fn:
+                hata("6 md/ kökündeki dizinler derlemeler.tsv ile tutmuyor")
+        elif len(dn) + len(fn) > 150:
             kalabalik += 1
             hata(f"6 {os.path.relpath(dp, KOK)}: {len(dn) + len(fn)} girdi (> 150)")
         en_kalabalik = max(en_kalabalik, len(dn) + len(fn))
@@ -1901,7 +2141,7 @@ def dogrula():
             v_bag = v
             if not f.startswith("00-icindekiler"):   # sınır bağlantı satırları hariç ölçülür
                 v = "\n".join(bedesten_bagla.ayikla(v.decode("utf-8").split("\n"))[0]).encode("utf-8")
-            if len(v) > 49500:
+            if len(v) > DOSYA_SINIR:
                 hata(f"2 {g}: {len(v)} bayt (> 49.500)")
             if f.startswith("00-icindekiler"):
                 icindekiler_boy.append(len(v))
@@ -1927,7 +2167,7 @@ def dogrula():
                     hata(f"2 {os.path.relpath(os.path.join(dp, f), KOK)}: {b} bayt (> 45 MB)")
     md_boy.sort()
     denetim("2/6", "boyut ve ad sınırları (md/ dosya <= 49.500 bayt, gövde satırı <= 1.300, dizin/veri <= 45 MB, "
-            "adlar [a-z0-9._-], yol <= 200, dizin <= 150 girdi)", once)
+            "adlar [a-z0-9._-], yol <= 200, md/ kökü defterle aynı, alt dizinler <= 150 girdi)", once)
     if md_boy:
         rapor.append(f"    parça dosyası {len(md_boy)}  toplam {sum(md_boy)} bayt  ortanca {md_boy[len(md_boy) // 2]}"
                      f"  en büyük {md_boy[-1]}  en küçük {md_boy[0]}  en uzun gövde satırı {en_uzun_satir}"
@@ -2035,7 +2275,7 @@ def dogrula():
 
     # --- 7. kılavuz boyutları
     once = len(hatalar)
-    sinirlar = [("AGENTS.md", 6500, "bayt"), ("dizin/derlemeler.md", 40000, "bayt"), ("llms.txt", 2000, "bayt"),
+    sinirlar = [("AGENTS.md", 6500, "bayt"), ("dizin/derlemeler.md", DERLEMELER_DIZIN_TAVAN, "bayt"), ("llms.txt", 2000, "bayt"),
                 ("veri/ornek.jsonl", 400000, "bayt"), ("TALIMAT.txt", 1400, "karakter")]
     olcum = []
     for ad, sinir, birim in sinirlar:
@@ -2106,8 +2346,10 @@ def dogrula():
             if bul in govde:
                 hata(f"9 {kod}: ek/maske.tsv satır {sno} (es {es}) "
                      f"{dosya}:{satir} bloğunda kalmış: {kimlik}")
-    denetim(9, "KVKK maskesi: ek/maske.tsv'nin her satırı o es değerli bir kayıtta bulundu; maskelenen dizgi o "
+    denetim(9, "KVKK maskesi: kurallar kaynak kayıtlarla eşleşiyor; maskelenen dizgi "
             "kayıtların md/ bloğunda ve JSONL metninde yok", once)
+    if any(d["kaynak"] == "veri" for d in D):
+        rapor.append("    JSONL girdisinde kural eşleşmesi, maskesiz metin yerine es değerinden denetlendi.")
     rapor.append(f"    maskeli es değerli kayıt {len(maske_kayitlari)}  (değişiklik sayıları 1. denetimin altında)")
 
     metin = ["yapi.py --dogrula", f"sürüm {SURUM}", ""] + [x for x in rapor if x] + [""]

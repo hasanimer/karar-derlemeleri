@@ -1,0 +1,50 @@
+Dosya        : Orman_Kadastrosu_v2_Cilt_III_Ozel_Alanlar_ve_Uygulama_Kadastrosu.pdf
+Sayfa        : 1483 (incelenen: 3–1483) | Üretici: LibreOffice 24.2 | Başlık: Orman Kadastrosuna İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 3026 karakter; yalnız görselden oluşan sayfa: 0/1481
+Yer imi      : 22 (ilki s. 3: §4. ÖZEL NİTELİKLİ ALANLAR)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×1481
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      3 | s.3: §4. ÖZEL NİTELİKLİ ALANLAR
+      13b → 2 [yer imi] |     20 | s.3: I. ORMAN İÇİ AÇIKLIKLAR (6831 m. 17/2)
+    11.5b → 3 |   2530 | s.3: Yargıtay HGK 2026/36 K.:
+Paragraf     : satır sonu boşluk %81, sağ kenara dayanan %81 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Orman_Kadastrosu_v2_Cilt_III_Ozel_Alanlar_ve_Uygulama_Kadastrosu/Orman_Kadastrosu_v2_Cilt_III_Ozel_Alanlar_ve_Uygulama_Kadastrosu.md (4.9 MB)
+Sayfa aralığı: 3–1483
+Başlıklar    : h1: 2, h2: 20, h3: 2530 | paragraf: 10648 | liste maddesi: 0 | aralıktaki yer imi: 22
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 1481, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×1481
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–1483
+Karakter (boşluksuz) : PDF 3854877 | MD 3854877
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 1481 satır / 19633 karakter
+  üst/altbilgi: 'Sayfa # / #'×1481
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: orman-kadastro-c3
+KONU: 22  KUNYE: 2530  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 27
+dosya: 131  bayt: 4992808  en büyük dosya: 44756
+tür: aym=118  bam=19  danistay=75  yargitay=2318
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 57 değişiklik, 48 kayıt

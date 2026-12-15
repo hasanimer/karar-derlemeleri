@@ -1,0 +1,49 @@
+Dosya        : Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_5.pdf
+Sayfa        : 80 (incelenen: 3–80) | Üretici: LibreOffice 24.2 | Başlık: Bilirkişilik Hukukuna İlişkin Emsal Kararlar – Cilt V
+Metin        : sayfa başına ortanca 3253 karakter; yalnız görselden oluşan sayfa: 0/78
+Yer imi      : 5 (ilki s. 3: §5. BİLİRKİŞİYE İTİRAZ, ÇEKİLME VE RET)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×78
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §5. BİLİRKİŞİYE İTİRAZ, ÇEKİLME VE RET
+      13b → 2 [yer imi] |      4 | s.3: I. BİLİRKİŞİNİN SEÇİMİNE İTİRAZ
+    11.5b → 3 |     86 | s.3: Danıştay 8. D. 2024/4198 E., 2025/3642 K.:
+Paragraf     : satır sonu boşluk %86, sağ kenara dayanan %86 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_5/Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_5.md (0.3 MB)
+Sayfa aralığı: 3–80
+Başlıklar    : h1: 1, h2: 4, h3: 86 | paragraf: 436 | liste maddesi: 0 | aralıktaki yer imi: 5
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 78, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×78
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–80
+Karakter (boşluksuz) : PDF 218467 | MD 218467
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 78 satır / 773 karakter
+  üst/altbilgi: 'Sayfa # / #'×78
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: bilirkisilik-c5
+KONU: 5  KUNYE: 86  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 6
+dosya: 8  bayt: 279839  en büyük dosya: 42689
+tür: aym=1  bam=44  danistay=8  yargitay=33
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 2 değişiklik, 1 kayıt

@@ -1,0 +1,50 @@
+Dosya        : Avukatlik_Hukuku_Emsal_Kararlar_Cilt_2.pdf
+Sayfa        : 1049 (incelenen: 3–1049) | Üretici: LibreOffice 24.2 | Başlık: Avukatlık Hukukuna İlişkin Emsal Kararlar – Cilt II
+Metin        : sayfa başına ortanca 3040 karakter; yalnız görselden oluşan sayfa: 0/1047
+Yer imi      : 8 (ilki s. 3: §2. AVUKATLIK SÖZLEŞMESİ VE AVUKAT-MÜVEKKİL İLİŞKİ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×1047
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: §2. AVUKATLIK SÖZLEŞMESİ VE AVUKAT-MÜVEKKİL
+      13b → 2 [yer imi] |      7 | s.3: I. AVUKATLIK SÖZLEŞMESİNİN ŞEKLİ VE İSPATI
+    11.5b → 3 |    964 | s.3: AYM 19.11.2025 tarihli, 2024/59933 Başvuru No.:
+Paragraf     : satır sonu boşluk %77, sağ kenara dayanan %78 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Avukatlik_Hukuku_Emsal_Kararlar_Cilt_2/Avukatlik_Hukuku_Emsal_Kararlar_Cilt_2.md (3.6 MB)
+Sayfa aralığı: 3–1049
+Başlıklar    : h1: 1, h2: 7, h3: 964 | paragraf: 9494 | liste maddesi: 0 | aralıktaki yer imi: 8
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 1047, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×1047
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–1049
+Karakter (boşluksuz) : PDF 2837312 | MD 2837312
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 1047 satır / 13557 karakter
+  üst/altbilgi: 'Sayfa # / #'×1047
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: avukatlik-c2
+KONU: 8  KUNYE: 964  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 34
+dosya: 99  bayt: 3680934  en büyük dosya: 44269
+tür: aym=9  bam=83  danistay=34  kurul=437  yargitay=401
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 15 değişiklik, 14 kayıt

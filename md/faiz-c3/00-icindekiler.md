@@ -9,7 +9,7 @@ karar_sayisi: 2099
 dosya_sayisi: 102
 kaynak_pdf: "https://drive.google.com/file/d/1F1jlVbDWdl_98L6NgkfYg_t3wPIbFUQk/view"
 paylasim: "https://x.com/hakandimdik/status/2129139910045020279"
-surum_tarihi: "2026-12-14"
+surum_tarihi: "2026-12-15"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
