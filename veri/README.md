@@ -1,10 +1,10 @@
 # Karar Derlemeleri: kayıt veri kümesi
 
-**English abstract.** 283,130 records from 161 Turkish case-law compilations prepared and shared by attorney Hakan Dimdik (x.com/hakandimdik): one JSON object per cited decision (court heading as written, parsed court / chamber / decision number where present, topic path, and the excerpt chosen by the compiler). The texts are selected excerpts, not full decisions; most headings carry no docket number or date. Publication in this repository is with the compiler's permission. Rights in the compilations belong to the compiler; attribution is required. Verify every decision in the official sources before relying on it.
+**English abstract.** 301,647 records from 180 Turkish case-law compilations prepared and shared by attorney Hakan Dimdik (x.com/hakandimdik): one JSON object per cited decision (court heading as written, parsed court / chamber / decision number where present, topic path, and the excerpt chosen by the compiler). The texts are selected excerpts, not full decisions; most headings carry no docket number or date. Publication in this repository is with the compiler's permission. Rights in the compilations belong to the compiler; attribution is required. Verify every decision in the official sources before relying on it.
 
 ## Toplamlar
 
-Sürüm `2026.12.15`, şema `1`. 161 derleme · 283.130 kayıt (283.130 karar künyesi, 0 konu notu) · metinli 281.865 · farklı metin 231.280 · metinsiz künye 1.265. Sıkıştırılmış toplam 169,1 MB. Dosya başına sayılar ve SHA-256 özetleri `manifest.json` içindedir; `ornek.jsonl` biçimi görmek için küçük bir örnektir.
+Sürüm `2026.12.15`, şema `1`. 180 derleme · 301.647 kayıt (301.386 karar künyesi, 261 konu notu) · metinli 300.382 · farklı metin 243.465 · metinsiz künye 1.265. Sıkıştırılmış toplam 189,0 MB. Dosya başına sayılar ve SHA-256 özetleri `manifest.json` içindedir; `ornek.jsonl` biçimi görmek için küçük bir örnektir.
 
 ## Yükleme
 
@@ -84,35 +84,35 @@ Her satır bir JSON nesnesidir; anahtarlar bu sıradadır. Bir anahtarın adı y
 
 ## Önerilen süzgeç
 
-`tur != 'konu-notu' and metin_var and tekrar_sira == 0` → 231.280 satır: her farklı alıntı bir kez. Aynı metin başka künyelerin ya da konuların altında da geçiyorsa `tekrar_sayisi` ve `tekrar_konular` bunu gösterir; hiçbir kayıt silinmemiştir.
+`tur != 'konu-notu' and metin_var and tekrar_sira == 0` → 243.219 satır: her farklı alıntı bir kez. Aynı metin başka künyelerin ya da konuların altında da geçiyorsa `tekrar_sayisi` ve `tekrar_konular` bunu gösterir; hiçbir kayıt silinmemiştir.
 
 ## Gömme (embedding) önerisi
 
 - Gömülecek metin: `derleme + ' — ' + konu_yolu + '\n' + kunye + '\n' + metin`.
-- Kayıtlar doğal parçalardır: metin ortancası 1,8 KB, %99'u 6,6 KB'ın altındadır, en büyüğü 62,5 KB'tır.
+- Kayıtlar doğal parçalardır: metin ortancası 1,8 KB, %99'u 7,1 KB'ın altındadır, en büyüğü 62,5 KB'tır.
 - 512 belirteçlik modellerde `\n\n` üzerinden bölün ve bağlam satırını (derleme, konu yolu, künye) her parçada yineleyin.
 - Yalnız `…` olan paragrafları atmayın; derleyenin metin atladığını gösterir.
 
 ## Bilinen sınırlar
 
 - Metinler seçme alıntıdır; kararın sonucu (onama, bozma) çoğu zaman alıntıdan anlaşılmaz.
-- Esas numarası yazan künye oranı %6,0, tarih yazan künye oranı %0,8; çoğunda ikisi de yoktur. `yil` çoğunlukla karar numarasından türetilir, yaklaşıktır.
+- Esas numarası yazan künye oranı %5,7, tarih yazan künye oranı %0,9; çoğunda ikisi de yoktur. `yil` çoğunlukla karar numarasından türetilir, yaklaşıktır.
 - `mahkeme`, `daire`, `karar` gibi alanlar künyeden düzenli ifadeyle çıkarılmıştır; eksik olan tahmin edilmez, şüpheli durumlar `bayrak` alanındadır. Asıl olan `kunye` alanıdır.
 - 1.265 künyenin altında metin yoktur (`metin_var` false); kaynak o künyenin altına metin koymamıştır. En çok *Dava Şartı Arabuluculuk Cilt 2* derlemesindedir (1.105 künye); orada bunların 992 tanesi, art arda gelen 2 ile 46 künyelik 157 dizi hâlindedir (seri kararlar), yalnız 113 tanesi tek başınadır. Dizideki kararların hangi komşu alıntıyı paylaştığını kaynak söylemez; bu yüzden hiçbir metin kopyalanmamış, hiçbir grup çıkarılmamıştır. Önceki ya da sonraki kaydın metnini onlara mal etmeyin.
-- `konu-notu` türündeki kayıt karar değildir: bir konu başlığı ile ilk künye arasındaki metindir, `sira` değeri 0'dır, `kunye` null'dır. Bu sürümde 0 tane vardır.
+- `konu-notu` türündeki kayıt karar değildir: bir konu başlığı ile ilk künye arasındaki metindir, `sira` değeri 0'dır, `kunye` null'dır. Bu sürümde 261 tane vardır.
 - Sıra: bir derlemenin belge sırası `sira` alanıdır (JSONL satırları da bu sıradadır). Dosya yolundan sıralarken bir başlığın kendi dosyaları alt dizinlerinden önce gelir; düz alfabetik yol sıralaması bu sırayı vermez.
 - Metin Unicode NFC biçimine getirilmiştir (dönüştürücü çıktısındaki birkaç ayrık harf+işaret çifti birleşik harfe çevrilir); bunun dışında künye ve metin kaynaktaki gibidir. Tek istisna: dönüştürücünün düz satır olarak çıkardığı 3 başlık satırı elle düzeltilmiştir (`- Yargıtay 8. HD 2017/15084 K.:` → `#### Yargıtay 8. HD 2017/15084 K.`; `A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ` → `### A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ`; `B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR` → `### B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR`).
-- Kayıtların yaklaşık %18'i başka bir kayıtla aynı metni taşır; künye sayısı bağımsız karar sayısı değildir.
+- Kayıtların yaklaşık %19'i başka bir kayıtla aynı metni taşır; künye sayısı bağımsız karar sayısı değildir.
 - Paragraf sınırları PDF dönüştürmesinden gelir, sezgiseldir. PDF sayfa numarası tutulmaz.
 - `ESKİ SÜRÜM` durumundaki derleme (`arsa-payi-ilk`) güncel hâliyle (`arsa-payi`) örtüşür.
 
 ## Hukuki doğruluk (sistem istemine yapıştırmak için)
 
 - Metinler derleyenin seçtiği ALINTILARDIR, kararın tamamı değildir. Tek başına `…` satırı atlanmış metni, metin içindeki `...` gizlenmiş adı gösterir. Kişisel veriler ayrıca (KVKK) `...` ile maskelendi; `id` ve `es` maskesiz metinden hesaplanır.
-- Çoğu künyede esas ve tarih yoktur (yalnız %6,0'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
+- Çoğu künyede esas ve tarih yoktur (yalnız %5,7'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
 - Alıntıdan kararın sonucu (onama, bozma) çıkmıyorsa sonucu bilmediğinizi söyleyin.
 - Altında metin olmayan künyeye (1.265 tane) kaynak metin koymamıştır (çoğu art arda sıralanmış seri karar); önceki ya da sonraki metni onlara mal etmeyin.
-- Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %18'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
+- Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %19'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
 - Konu başlıkları derleyenin tasnifidir, mahkemenin cümlesi değildir.
 - `[UYAP – Kararın tam metni]` bağlantısı eşleştirilmiş metadata'dır. Sonunda `⚠` varsa Bedesten künye tarihi hüküm tarihine uymuyor: metni bu künyenin tam metni saymayın, uyarıyı aktarın.
 - Merciin düzeyini her zaman belirtin (İBK, HGK, daire, BAM, ilk derece, yabancı/hakem). Çelişen alıntılar varsa ikisini de gösterin, yeni tarihliyi belirtin.

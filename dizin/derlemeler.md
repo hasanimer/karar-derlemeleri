@@ -1,5 +1,5 @@
 # Karar Derlemeleri: derleme ve konu dizini
-Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 161 derleme · 179.607 sayfa · 283.130 karar alıntısı · 17.244 dosya.
+Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 180 derleme · 198.157 sayfa · 301.386 karar alıntısı · 19.374 dosya.
 Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce resmî kaynaktan doğrulayın. Kılavuz: [AGENTS.md](../AGENTS.md).
 
 Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını açın.
@@ -268,6 +268,29 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 
 ### Arabuluculuk Süreci Sonunda Düzenlenen Anlaşma Belgesinin İptaline İlişkin Emsal Karar — [md/anlasma-belgesi-iptali/](../md/anlasma-belgesi-iptali/00-icindekiler.md)
 556 s. · 598 karar · 62 dosya · 2,0 MB · sürüm: –
+
+### Kurumsal Tahkim (8 cilt)
+- [Cilt I](../md/kurumsal-tahkim-c1/00-icindekiler.md) Kurumsal Tahkim Kuralları — 0 karar
+- [Cilt II](../md/kurumsal-tahkim-c2/00-icindekiler.md) Tahkim Sözleşmesi ve Tahkime Elverişlilik — 2.050 karar
+- [Cilt III](../md/kurumsal-tahkim-c3/00-icindekiler.md) Hakemler ve Hakem Kurulu — 360 karar
+- [Cilt IV](../md/kurumsal-tahkim-c4/00-icindekiler.md) Tahkim Yargılaması — 1.050 karar
+- [Cilt V](../md/kurumsal-tahkim-c5/00-icindekiler.md) Geçici Hukuki Koruma ve Mahkemenin Yardımı — 305 karar
+- [Cilt VI](../md/kurumsal-tahkim-c6/00-icindekiler.md) Tahkim İtirazı, Hakem Kararı ve İptal — 3.939 karar
+- [Cilt VII](../md/kurumsal-tahkim-c7/00-icindekiler.md) Tanıma ve Tenfiz — 751 karar
+- [Cilt VIII](../md/kurumsal-tahkim-c8/00-icindekiler.md) Kurumsal Tahkim Uygulaması ve Uyuşmazlık Türlerine Göre Tahkim — 725 karar
+
+### Yatırım Tahkimi (11 cilt)
+- [Cilt I](../md/yatirim-tahkimi-c1/00-icindekiler.md) Hukuki Çerçeve — 576 karar
+- [Cilt II](../md/yatirim-tahkimi-c2/00-icindekiler.md) Yetki — 1.152 karar
+- [Cilt III](../md/yatirim-tahkimi-c3/00-icindekiler.md) Ön Şartlar ve Kabul Edilebilirlik — 799 karar
+- [Cilt IV](../md/yatirim-tahkimi-c4/00-icindekiler.md) Yatırımın Korunmasına İlişkin Standartlar — 2.023 karar
+- [Cilt V](../md/yatirim-tahkimi-c5/00-icindekiler.md) Devletin Sorumluluğu ve Savunmaları — 274 karar
+- [Cilt VI](../md/yatirim-tahkimi-c6/00-icindekiler.md) Tazminat — 984 karar
+- [Cilt VII](../md/yatirim-tahkimi-c7/00-icindekiler.md) Yargılama Usulü — 2.062 karar
+- [Cilt VIII](../md/yatirim-tahkimi-c8/00-icindekiler.md) Avrupa Birliği Hukuku ve Yatırım Tahkimi — 312 karar
+- [Cilt IX](../md/yatirim-tahkimi-c9/00-icindekiler.md) İptal ve Diğer Kanun Yolları — 581 karar
+- [Cilt X](../md/yatirim-tahkimi-c10/00-icindekiler.md) Tanıma, Tenfiz ve Devlet Bağışıklığı — 286 karar
+- [Cilt XI](../md/yatirim-tahkimi-c11/00-icindekiler.md) Türkiye'yi İlgilendiren Davalar — 27 karar
 
 ## Avukatlık hukuku
 

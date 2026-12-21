@@ -303,7 +303,7 @@ Değerlendirme bölümünde açıklanan nedenlerle davalı vekilinin temyiz itir
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119784300)
 
-Davacı vekili dava dilekçesinde; davalı ... şirketi tarafından karayolları motorlu araçlar zorunlu mali sorumluluk sigortası (ZMSS) poliçesi ile teminat altına alınan aracın 08.06.2019 tarihinde karıştığı kaza sonucunda yaya olan davacıların oğlunun vefat ettiğini belirterek fazlaya ilişkin haklarını saklı tutarak şimdilik 2.550,00'şer TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, talebini Kasser yönünden 38.356,95 TL'ye, yönünden 58.445,34 TL'ye artırmıştır.
+Davacı vekili dava dilekçesinde; davalı ... şirketi tarafından karayolları motorlu araçlar zorunlu mali sorumluluk sigortası (ZMSS) poliçesi ile teminat altına alınan aracın 08.06.2019 tarihinde karıştığı kaza sonucunda yaya olan davacıların oğlunun vefat ettiğini belirterek fazlaya ilişkin haklarını saklı tutarak şimdilik 2.550,00'şer TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, talebini ... yönünden 38.356,95 TL'ye, yönünden 58.445,34 TL'ye artırmıştır.
 
 …
 

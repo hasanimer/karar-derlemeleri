@@ -209,7 +209,7 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143187600)
 
-Davacı vekili dilekçesinde; müvekkilinin, davalının murisi H.. T..'a ait taşınmazı 30.03.1973 tarihli köy senedi ile satın aldığını ve satış bedelini muris Hatice'ye ödediğini, müvekkilinin satın aldığı taşınmazın kadastro çalışmaları sırasında muris Hatice'nin babası adına tescil edilmesi nedeniyle tapuda devredilemediğini, bu nedenle ortaklığın giderilmesi için davalı tarafından dava açıldığını, ancak davalının davadan vazgeçmesi nedeniyle ifanın imkansız hale geldiğini ileri sürerek; müvekkilinin ödediği satış bedelinin denkleştirici adalet ilkesi gereğince dava tarihinde ulaştığı değerden şimdilik 12.000 TL nin faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davacı vekili dilekçesinde; müvekkilinin, davalının murisi H.. T..'a ait taşınmazı 30.03.1973 tarihli köy senedi ile satın aldığını ve satış bedelini muris ...'ye ödediğini, müvekkilinin satın aldığı taşınmazın kadastro çalışmaları sırasında muris ...'nin babası adına tescil edilmesi nedeniyle tapuda devredilemediğini, bu nedenle ortaklığın giderilmesi için davalı tarafından dava açıldığını, ancak davalının davadan vazgeçmesi nedeniyle ifanın imkansız hale geldiğini ileri sürerek; müvekkilinin ödediği satış bedelinin denkleştirici adalet ilkesi gereğince dava tarihinde ulaştığı değerden şimdilik 12.000 TL nin faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde, davanın zamanaşımına uğradığını, esas yönünden ise taşınmazın birden çok paydaşı bulunması nedeni ile davacıya devredilemediğini savunarak, davanın reddini dilemiştir.
 

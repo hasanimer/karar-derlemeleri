@@ -287,7 +287,7 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle ek kararın kaldırılm
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838267600)
 
-Davacı vekili; müvekkili ile davalılarla arasında görülen tahkim davasında verilen kararın 6100 sayılı HMK'nın 439. maddesi ve ilgili diğer maddeleri gereğince iptali gerektiğini ileri sürmüş, tahkim süresi sona erdikten sonra verildiğini, tahkim süresinin uzatılmasına ilişkin Herisler'in talebinin mahkeme tarafından reddedilmesinden ve dolayısıyla tahkim yargılamasının sona ererek hakem heyetinin yetkisinin ortadan kalkmasından sonra verilen çoğunluk kararının HMK 439/2-c maddesi gereğince iptali gerektiğini, ayrıca dava dilekçesinde yazılı diğer hususlar yönünden de kararın iptal edilmesi gerektiğini ileri sürmüştür.
+Davacı vekili; müvekkili ile davalılarla arasında görülen tahkim davasında verilen kararın 6100 sayılı HMK'nın 439. maddesi ve ilgili diğer maddeleri gereğince iptali gerektiğini ileri sürmüş, tahkim süresi sona erdikten sonra verildiğini, tahkim süresinin uzatılmasına ilişkin ...'in talebinin mahkeme tarafından reddedilmesinden ve dolayısıyla tahkim yargılamasının sona ererek hakem heyetinin yetkisinin ortadan kalkmasından sonra verilen çoğunluk kararının HMK 439/2-c maddesi gereğince iptali gerektiğini, ayrıca dava dilekçesinde yazılı diğer hususlar yönünden de kararın iptal edilmesi gerektiğini ileri sürmüştür.
 
 Davalılar vekili; Tahkim davasının süresinin uzatılmasının, ICC Kuralları'na tabi olduğunu, bu sebeple İstanbul 1.
 
