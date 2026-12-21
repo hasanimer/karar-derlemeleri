@@ -1,0 +1,73 @@
+Dosya        : Yatirim_Tahkimi_Emsal_Kararlar_Cilt_XI.pdf
+Sayfa        : 33 (incelenen: 3–33) | Üretici: LibreOffice 24.2 | Başlık: Yatırım Tahkimine İlişkin Emsal Kararlar – Cilt XI
+Metin        : sayfa başına ortanca 3386 karakter; yalnız görselden oluşan sayfa: 0/31
+Yer imi      : 7 (ilki s. 3: §11. TÜRKİYE'Yİ İLGİLENDİREN DAVALAR)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×31
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §11. TÜRKİYE'Yİ İLGİLENDİREN DAVALAR
+      13b → 2 [yer imi] |      4 | s.3: I. TÜRKİYE'NİN DAVALI OLDUĞU DAVALAR
+      12b → 3 [yer imi] |      3 | s.3: C. HAKEM KARARLARI
+    11.5b → 4 |     53 | s.3: Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case
+Paragraf     : satır sonu boşluk %85, sağ kenara dayanan %84 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Yatirim_Tahkimi_Emsal_Kararlar_Cilt_XI/Yatirim_Tahkimi_Emsal_Kararlar_Cilt_XI.md (0.1 MB)
+Sayfa aralığı: 3–33
+Başlıklar    : h1: 1, h2: 3, h3: 3, h4: 27 | paragraf: 172 | liste maddesi: 0 | aralıktaki yer imi: 7
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 31, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×31
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–33
+Karakter (boşluksuz) : PDF 87072 | MD 87072
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 31 satır / 303 karakter
+  üst/altbilgi: 'Sayfa # / #'×31
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+13	4	KUNYE	7	Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case No. ARB/18/46, Award of the Tribunal (March 3, 2023) \[İngilizce]
+31	4	KUNYE	7	Cascade Investments NV v. Republic of Turkey, ICSID Case No. ARB/18/4, Excerpts of the Award (September 20, 2021) \[İngilizce]
+47	4	KUNYE	7	Garanti Koza LLP v. Turkmenistan, ICSID Case No. ARB/11/20, Award (December 19, 2016) \[İngilizce]
+63	4	KUNYE	7	İçkale İnşaat Limited Şirketi v. Turkmenistan, ICSID Case No. ARB/10/24, Award (March 8, 2016) \[İngilizce]
+79	4	KUNYE	7	Adem Dogan v. Turkmenistan, ICSID Case No. ARB/09/9, Decision on annulment (January 15, 2016) \[İngilizce]
+95	4	KUNYE	7	Tulip Real Estate and Development Netherlands B.V. v. Republic of Turkey, ICSID Case No. ARB/11/28, Decision on annulment (December 30, 2015) \[İngilizce]
+101	4	KUNYE	7	Kılıç İnşaat İthalat İhracat Sanayi ve Ticaret Anonim Şirketi v. Turkmenistan, ICSID Case No. ARB/10/1, Decision on annulment (July 14, 2015) \[İngilizce]
+117	4	KUNYE	7	Alapli Elektrik B.V. v. Republic of Turkey, ICSID Case No. ARB/08/13, Decision on Annulment (July 10, 2014) \[İngilizce]
+133	4	KUNYE	7	Tulip Real Estate and Development Netherlands B.V. v. Republic of Turkey, ICSID Case No. ARB/11/28, award shall be addressed in writing to the Secretary-General of ICSID and shall (a) identify the (July 3, 2014) \[İngilizce]
+149	4	KUNYE	7	Tulip Real Estate and Development Netherlands B.V. v. Republic of Turkey, ICSID Case No. ARB/11/28, AWARD (March 10, 2014) \[İngilizce]
+165	4	KUNYE	7	Garanti Koza LLP v. Turkmenistan, ICSID Case No. ARB/11/20, Dissenting Opinion (July 3, 2013) \[İngilizce]
+183	4	KUNYE	7	Libananco Holdings Co. Limited v. Republic of Turkey, ICSID Case No. ARB/06/8, Excerpts of Decision on Annulment (May 22, 2013) \[İngilizce]
+201	4	KUNYE	7	Alapli Elektrik B.V. v. Republic of Turkey, ICSID Case No. ARB/08/13, Excerpts of Award (July 12, 2012) \[İngilizce]
+217	4	KUNYE	7	Libananco Holdings Co. Limited v. Republic of Turkey, ICSID Case No. ARB/06/8, Award (September 2, 2011) \[İngilizce]
+233	4	KUNYE	7	Saba Fakes v. Republic of Turkey, ICSID Case No. ARB/07/20, AWARD (July 14, 2010) \[İngilizce]
+239	4	KUNYE	7	Libananco Holdings Co. Limited v. Republic of Turkey, ICSID Case No. ARB/06/8, Decision on preliminary issues dated: 23 june 2008 (June 23, 2008) \[İngilizce]
+255	4	KUNYE	7	PSEG Global Inc. and Konya Ilgin Elektrik Üretim ve Ticaret Limited Sirketi v. Republic of Turkey, ICSID Case No. ARB/02/5, Award (January 19, 2007) \[İngilizce]
+271	4	KUNYE	7	PSEG Global Inc. and Konya Ilgin Elektrik Üretim ve Ticaret Limited Sirketi v. Republic of Turkey, ICSID Case No. ARB/02/5, Decision on Jurisdiction (Attached to the Award) (June 4, 2004) \[İngilizce]
+291	4	KUNYE	7	Akgün İnşaat Makina Sanayii ve Dış Ticaret Ltd. Şti. v. The Federal Democratic Republic of Ethiopia, Final Award (Save as to Costs) (August 29, 2025) \[İngilizce]
+307	4	KUNYE	7	Jak Sukyas v. Romania, Partial Award on Jurisdiction (November 6, 2024) \[İngilizce]
+323	4	KUNYE	7	Karkey Karadeniz Elektrik Uretim A.S. v. Islamic Republic of Pakistan, ICSID Case No. ARB/13/1, Decision on the stay of enforcement of the award (February 22, 2018) \[İngilizce]
+343	4	KUNYE	7	Karkey Karadeniz Elektrik Uretim A.S. v. Islamic Republic of Pakistan, ICSID Case No. ARB/13/1, AWARD (August 22, 2017) \[İngilizce]
+355	4	KUNYE	7	Ömer Dede and Serdar Elhüseyni v. Romania, ICSID Case No. ARB/10/22, Award of the Tribunal (September 5, 2013) \[İngilizce]
+375	4	KUNYE	7	ATA Construction, Industrial and Trading Company v. Hashemite Kingdom of Jordan, ICSID Case No. ARB/08/2, Award (May 18, 2010) \[İngilizce]
+=== yapi
+kod: yatirim-tahkimi-c11
+KONU: 7  KUNYE: 27  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 1
+dosya: 4  bayt: 108878  en büyük dosya: 40867
+tür: bam=3  yabanci=24
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

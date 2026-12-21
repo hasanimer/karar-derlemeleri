@@ -1,0 +1,248 @@
+Dosya        : Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_II.pdf
+Sayfa        : 1746 (incelenen: 4–1746) | Üretici: LibreOffice 24.2 | Başlık: Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi – Cilt II
+Metin        : sayfa başına ortanca 3132 karakter; yalnız görselden oluşan sayfa: 0/1743
+Yer imi      : 64 (ilki s. 4: §1. TAHKİM SÖZLEŞMESİ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×1743
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.4: §1. TAHKİM SÖZLEŞMESİ
+      13b → 2 [yer imi] |     34 | s.4: I. TAHKİM SÖZLEŞMESİNİN NİTELİĞİ VE ASIL SÖZLEŞMEDEN
+      12b → 3 [yer imi] |     36 | s.4: A. TÜRK MAHKEME KARARLARI
+    11.5b → 4 |   2242 | s.4: AYM 05.02.2025 tarihli, 2019/30936 Başvuru No.:
+Paragraf     : satır sonu boşluk %83, sağ kenara dayanan %84 → kip: space
+Örneklem (15 sayfa): 0 görsel, 1 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 4 )
+Yazıldı      : ara/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_II/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_II.md (6.0 MB)
+Sayfa aralığı: 4–1746
+Başlıklar    : h1: 2, h2: 26, h3: 36, h4: 2178 | paragraf: 11467 | liste maddesi: 0 | aralıktaki yer imi: 64
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 1743, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×1743
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 4–1746
+Karakter (boşluksuz) : PDF 4802056 | MD 4802056
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 1743 satır / 23304 karakter
+  üst/altbilgi: 'Sayfa # / #'×1743
+PDF'te olup MD'de olmayan : 4 yer, 40 karakter
+MD'de olup PDF'te olmayan : 4 yer, 40 karakter
+Tek karakter farkı        : 0
+  EKSİK [10] …HükümleriİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …anlaşmasıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …HükümleriİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …gilihükümİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …12–TahkimSözleşmesininEtkisive▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …)m.6–TahkimSözleşmesiveyaŞartı▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …eşmesininEtkisiveTahkimeİtiraz▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …hilEtme;m.15–ÇokTaraflıDavalar▶(2026değ.) (yer değiştirmiş)
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0017
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+603	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Nijerya Federal Cumhuriyeti v Process & Industrial Developments Ltd \[2023] EWHC 2638 (Comm), 23.10.2023
+607	4	ALT	0	*Orijinal metin (İngilizce*)
+611	4	ALT	0	*Türkçe çevirisi*
+615	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), National Iranian Oil Company v Crescent Petroleum Company International Ltd \[2016] EWHC 510 (Comm)
+619	4	ALT	0	*Orijinal metin (İngilizce*)
+623	4	ALT	0	*Türkçe çevirisi*
+627	4	KUNYE	7	ABD Yüksek Mahkemesi, Buckeye Check Cashing, Inc. v. Cardegna, 546 U.S. 440 (2006), 21.02.2006
+631	4	ALT	0	*Orijinal metin (İngilizce*)
+635	4	ALT	0	*Türkçe çevirisi*
+639	4	KUNYE	7	ABD Yüksek Mahkemesi, Prima Paint Corp. v. Flood & Conklin Mfg. Co., 388 U.S. 395 (1967), 12.06.1967
+643	4	ALT	0	*Orijinal metin (İngilizce*)
+647	4	ALT	0	*Türkçe çevirisi*
+3341	4	KUNYE	7	ABD New York Güney Bölgesi Federal Mahkemesi, GT Commodities LLC v. IXM S.A., 24 Civ. 8499 (LGS), 05.08.2025 (CISG-online No. 7553)
+3345	4	ALT	0	*Orijinal metin (İngilizce*)
+3349	4	ALT	0	*Türkçe çevirisi*
+3353	4	KUNYE	7	Almanya, Bayerisches Oberstes Landesgericht (Bavarian Yüksek Mahkemesi), 26.06.2024, 101 Sch 116/23 e (CISG-online 7048)
+3357	4	ALT	0	*Orijinal metin (Almanca*)
+3361	4	ALT	0	*Türkçe çevirisi*
+4717	4	KUNYE	7	Almanya, Bundesgerichtshof (Almanya Federal Yüksek Mahkemesi), 26.11.2020, I ZR 245/19 (CISG-online 5488)
+4721	4	ALT	0	*Orijinal metin (Almanca*)
+4725	4	ALT	0	*Türkçe çevirisi*
+4729	4	KUNYE	7	Almanya, Kammergericht (Berlin İstinaf Mahkemesi), 13.10.2016, 20 Sch 3/16 (CISG- online 2878)
+4733	4	ALT	0	*Orijinal metin (Almanca*)
+4741	4	ALT	0	*Türkçe çevirisi*
+4745	4	KUNYE	7	DIFC İlk Derece Mahkemesi, International Electromechanical Services Co LLC v Al Fattan Engineering LLC ve Al Fattan Properties LLC \[2012] DIFC CFI 004, 14.10.2012
+4747	4	ALT	0	*Orijinal metin (İngilizce*)
+4751	4	ALT	0	*Türkçe çevirisi*
+4755	4	KUNYE	7	Malezya Yüksek Mahkemesi, Mersing Construction & Engineering Sdn Bhd v Kejuruteraan Bintai Kindenko Sdn Bhd \[2011] 3 MLJ 264
+4757	4	ALT	0	*Orijinal metin (İngilizce*)
+4761	4	ALT	0	*Türkçe çevirisi*
+4765	4	KUNYE	7	Almanya, Oberlandesgericht Hamburg (Hamburg İstinaf Mahkemesi), 18.12.2009, 11 Sch 5/09 (CISG-online 2447)
+4769	4	ALT	0	*Orijinal metin (Almanca*)
+4773	4	ALT	0	*Türkçe çevirisi*
+4777	4	KUNYE	7	Almanya, Landgericht Hamburg (Hamburg Asliye Mahkemesi), 19.06.1997, 302 O 223/95 (CISG-online 283)
+4781	4	ALT	0	*Orijinal metin (Almanca*)
+4785	4	ALT	0	*Türkçe çevirisi*
+4791	4	KUNYE	7	Hollanda Süt Ürünleri Ticaret Birliği (Gemzu) MPC Şartları Uyarınca Kurulan Hakem Heyeti, 06.01.2025 (CISG-online 8068)
+4795	4	ALT	0	*Orijinal metin (İngilizce*)
+4799	4	ALT	0	*Türkçe çevirisi*
+4803	4	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), V 75/2007 (Final award), 19.06.2008 (CISG-online 3446)
+4807	4	ALT	0	*Orijinal metin (İngilizce*)
+4811	4	ALT	0	*Türkçe çevirisi*
+8411	4	KUNYE	7	Singapur Yüksek Mahkemesi, HKL Group Co Ltd v Rizq International Holdings Pte Ltd \[2013] SGHCR 5, 19.02.2013
+8415	4	ALT	0	*Orijinal metin (İngilizce*)
+8419	4	ALT	0	*Türkçe çevirisi*
+11771	4	KUNYE	7	Tallinn İstinaf Mahkemesi (Tallinna Ringkonnakohus), Tesman Ehitus OÜ v Saaremaa vald, 16.02.2024
+11773	4	ALT	0	*Orijinal metin (Estonca*)
+11777	4	ALT	0	*Türkçe çevirisi*
+11781	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Mozambik Cumhuriyeti v Privinvest Shipbuilding SAL (Holding) \[2023] UKSC 32, 20.09.2023
+11785	4	ALT	0	*Orijinal metin (İngilizce*)
+11789	4	ALT	0	*Türkçe çevirisi*
+11793	4	KUNYE	7	Almanya, Oberlandesgericht Frankfurt am Main (Frankfurt am Main İstinaf Mahkemesi), 07.09.2020, 26 Sch 2/20 (CISG-online 5441)
+11797	4	ALT	0	*Orijinal metin (Almanca*)
+11801	4	ALT	0	*Türkçe çevirisi*
+11805	4	KUNYE	7	İrlanda Yüksek Mahkemesi (High Court), Narooma Ltd v Health Service Executive \[2020] IEHC 315, 26.06.2020 (CISG-online No. 7176)
+11809	4	ALT	0	*Orijinal metin (İngilizce*)
+11813	4	ALT	0	*Türkçe çevirisi*
+11817	4	KUNYE	7	Almanya, Oberlandesgericht München (Münih İstinaf Mahkemesi), 16.08.2017, 34 SchH 14/16 (CISG-online 2900)
+11821	4	ALT	0	*Orijinal metin (Almanca*)
+11825	4	ALT	0	*Türkçe çevirisi*
+11829	4	KUNYE	7	Almanya, Oberlandesgericht München (Münih İstinaf Mahkemesi), 24.11.2016, 34 SchH 5/16 (CISG-online 2792)
+11833	4	ALT	0	*Orijinal metin (Almanca*)
+11837	4	ALT	0	*Türkçe çevirisi*
+11841	4	KUNYE	7	ABD Yüksek Mahkemesi, Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U.S. 1 (1983), 23.02.1983
+11845	4	ALT	0	*Orijinal metin (İngilizce*)
+11849	4	ALT	0	*Türkçe çevirisi*
+13333	4	KUNYE	7	ABD Yüksek Mahkemesi, GE Energy Power Conversion France SAS v. Outokumpu Stainless USA, LLC, 590 U.S. 432 (2020), 01.06.2020
+13337	4	ALT	0	*Orijinal metin (İngilizce*)
+13341	4	ALT	0	*Türkçe çevirisi*
+13347	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Dallah Real Estate and Tourism Holding Co v Pakistan Hükümeti Din İşleri Bakanlığı \[2010] UKSC 46, 03.11.2010
+13351	4	ALT	0	*Orijinal metin (İngilizce*)
+13355	4	ALT	0	*Türkçe çevirisi*
+13359	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Stellar Shipping Co LLC v Hudson Shipping Lines \[2010] EWHC 2985 (Comm)
+13363	4	ALT	0	*Orijinal metin (İngilizce*)
+13369	4	ALT	0	*Türkçe çevirisi*
+13375	4	KUNYE	7	ABD Yüksek Mahkemesi, Arthur Andersen LLP v. Carlisle, 556 U.S. 624 (2009), 04.05.2009
+13379	4	ALT	0	*Orijinal metin (İngilizce*)
+13383	4	ALT	0	*Türkçe çevirisi*
+14327	4	KUNYE	7	ABD Yüksek Mahkemesi, Kindred Nursing Centers L. P. v. Clark, 581 U.S. 246 (2017)
+14331	4	ALT	0	*Orijinal metin (İngilizce*)
+14335	4	ALT	0	*Türkçe çevirisi*
+15245	4	KUNYE	7	ABD Yüksek Mahkemesi, Morgan v. Sundance, Inc., 596 U.S. 411 (2022), 23.05.2022
+15249	4	ALT	0	*Orijinal metin (İngilizce*)
+15253	4	ALT	0	*Türkçe çevirisi*
+17385	4	KUNYE	7	Almanya, Oberlandesgericht Hamburg (Hamburg İstinaf Mahkemesi), 14.03.2024, 6 Sch 5/23 (CISG-online 7471)
+17389	4	ALT	0	*Orijinal metin (Almanca*)
+17393	4	ALT	0	*Türkçe çevirisi*
+17397	4	KUNYE	7	Singapur Temyiz Mahkemesi, Anupam Mittal v Westbridge Ventures II Investment Holdings \[2023] SGCA 1, 06.01.2023
+17401	4	ALT	0	*Orijinal metin (İngilizce*)
+17405	4	ALT	0	*Türkçe çevirisi*
+17409	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Kabab-Ji SAL (Lübnan) v Kout Food Group (Kuveyt) \[2021] UKSC 48, 27.10.2021
+17413	4	ALT	0	*Orijinal metin (İngilizce*)
+17417	4	ALT	0	*Türkçe çevirisi*
+17421	4	KUNYE	7	Almanya, Oberlandesgericht Karlsruhe (Karlsruhe İstinaf Mahkemesi), 08.10.2021, 10 Sch 4/18 (CISG-online 6361)
+17425	4	ALT	0	*Orijinal metin (Almanca*)
+17429	4	ALT	0	*Türkçe çevirisi*
+17433	4	KUNYE	7	Almanya, Bundesgerichtshof (Almanya Federal Yüksek Mahkemesi), 11.05.2017, I ZB 75/16 (CISG-online 2872)
+17437	4	ALT	0	*Orijinal metin (Almanca*)
+17441	4	ALT	0	*Türkçe çevirisi*
+17445	4	KUNYE	7	Singapur Yüksek Mahkemesi (High Court), BCY v BCZ \[2016] SGHC 249, 09.11.2016
+17449	4	ALT	0	*Orijinal metin (İngilizce*)
+17453	4	ALT	0	*Türkçe çevirisi*
+17457	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Sulamérica Cia Nacional de Seguros S.A. v Enesa Engenharia S.A. \[2012] EWCA Civ 638, 16.05.2012
+17461	4	ALT	0	*Orijinal metin (İngilizce*)
+17465	4	ALT	0	*Türkçe çevirisi*
+18511	4	KUNYE	7	Kenya Yüksek Mahkemesi (Ticaret ve Vergi Dairesi), Kenya Hospital Association t/a The Nairobi Hospital v Opticom (K) Ltd \[2025] KEHC 11069 (KLR), 24.07.2025
+18513	4	ALT	0	*Orijinal metin (İngilizce*)
+18517	4	ALT	0	*Türkçe çevirisi*
+18521	4	KUNYE	7	Kerala Yüksek Mahkemesi, Marymatha Infrastructure Pvt Ltd v Roads & Bridges Development Corporation of Kerala Ltd, WP(C) No. 12353 of 2021, 21.06.2024
+18523	4	ALT	0	*Orijinal metin (İngilizce*)
+18527	4	ALT	0	*Türkçe çevirisi*
+18531	4	ALT	0	*Orijinal metin (İngilizce*)
+18535	4	ALT	0	*Türkçe çevirisi*
+18539	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, SA National Roads Agency SOC Ltd v Fountain Civil Engineering (Pty) Ltd \[2021] ZASCA 118, 20.09.2021
+18541	4	ALT	0	*Orijinal metin (İngilizce*)
+18545	4	ALT	0	*Türkçe çevirisi*
+18549	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Republic of Sierra Leone v SL Mining Ltd \[2021] EWHC 286 (Comm)
+18553	4	ALT	0	*Orijinal metin (İngilizce*)
+18557	4	ALT	0	*Türkçe çevirisi*
+18561	4	KUNYE	7	Polonya Yüksek Mahkemesi (Sąd Najwyższy), IV CSK 443/14, 19.03.2015
+18563	4	ALT	0	*Orijinal metin (Lehçe*)
+18567	4	ALT	0	*Türkçe çevirisi*
+18571	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Al-Waddan Hotel Ltd v Man Enterprise SAL (Offshore) \[2015] EWHC 4796 (TCC), 12.12.2014
+18573	4	ALT	0	*Orijinal metin (İngilizce*)
+18577	4	ALT	0	*Türkçe çevirisi*
+18583	4	ALT	0	*Orijinal metin (Rumence*)
+18587	4	ALT	0	*Türkçe çevirisi*
+18591	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Emirates Trading Agency LLC v Prime Mineral Exports Private Ltd \[2014] EWHC 2104 (Comm), 01.07.2014
+18595	4	ALT	0	*Orijinal metin (İngilizce*)
+18599	4	ALT	0	*Türkçe çevirisi*
+18603	4	KUNYE	7	Singapur Temyiz Mahkemesi, International Research Corp PLC v Lufthansa Systems Asia Pacific Pte Ltd \[2013] SGCA 55, 18.10.2013
+18607	4	ALT	0	*Orijinal metin (İngilizce*)
+18611	4	ALT	0	*Türkçe çevirisi*
+18615	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Man Enterprise SAL v Al- Waddan Hotel Ltd \[2013] EWHC 2356 (TCC), 23.05.2013
+18617	4	ALT	0	*Orijinal metin (İngilizce*)
+18621	4	ALT	0	*Türkçe çevirisi*
+18627	4	KUNYE	7	ICC, Cardno ME Limited v Central Bank of Iraq, ICC Dava No. 26290/AYZ/ELU, nihai hakem kararı, 26.02.2023
+18629	4	ALT	0	*Orijinal metin (İngilizce*)
+18633	4	ALT	0	*Türkçe çevirisi*
+18637	4	KUNYE	7	Kahire Bölgesel Uluslararası Ticari Tahkim Merkezi (CRCICA), Consolidated Contractors International Co. S.A.L. ve Orascom Construction Industries Co. S.A.E. v Golden Pyramids Plaza Co. S.A.E., CRCICA Dava No. 467/2006, hakem kararı, 17.12.2014
+18639	4	ALT	0	*Orijinal metin (İngilizce*)
+18643	4	ALT	0	*Türkçe çevirisi*
+18647	4	KUNYE	7	Rusya Federasyonu Ticaret ve Sanayi Odası Uluslararası Ticari Tahkim Mahkemesi (ICAC), 18/2007, 08.02.2008 (CISG-online 2102)
+18651	4	ALT	0	*Orijinal metin (İngilizce*)
+18655	4	ALT	0	*Türkçe çevirisi*
+21279	4	KUNYE	7	ABD Yüksek Mahkemesi, Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., 473 U.S. 614 (1985), 02.07.1985
+21283	4	ALT	0	*Orijinal metin (İngilizce*)
+21287	4	ALT	0	*Türkçe çevirisi*
+21291	4	KUNYE	7	ABD Yüksek Mahkemesi, Scherk v. Alberto-Culver Co., 417 U.S. 506 (1974), 17.06.1974
+21295	4	ALT	0	*Orijinal metin (İngilizce*)
+21299	4	ALT	0	*Türkçe çevirisi*
+22227	4	KUNYE	7	ABD Yüksek Mahkemesi, Southwest Airlines Co. v. Saxon, 596 U.S. 450 (2022)
+22231	4	ALT	0	*Orijinal metin (İngilizce*)
+22235	4	ALT	0	*Türkçe çevirisi*
+22239	4	KUNYE	7	ABD Yüksek Mahkemesi, New Prime Inc. v. Oliveira, 586 U.S. 105 (2019)
+22243	4	ALT	0	*Orijinal metin (İngilizce*)
+22247	4	ALT	0	*Türkçe çevirisi*
+22453	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Soleymani v Nifty Gateway LLC \[2022] EWCA Civ 1297
+22457	4	ALT	0	*Orijinal metin (İngilizce*)
+22461	4	ALT	0	*Türkçe çevirisi*
+22465	4	KUNYE	7	Avrupa Birliği Adalet Divanı, Asturcom Telecomunicaciones SL v Cristina Rodríguez Nogueira, C-40/08, 06.10.2009
+22469	4	ALT	0	*Orijinal metin (İngilizce*)
+22473	4	ALT	0	*Türkçe çevirisi*
+22477	4	KUNYE	7	Avrupa Birliği Adalet Divanı, Elisa María Mostaza Claro v Centro Móvil Milenium SL, C-168/05, 26.10.2006
+22481	4	ALT	0	*Orijinal metin (İngilizce*)
+22485	4	ALT	0	*Türkçe çevirisi*
+24071	4	KUNYE	7	Privy Council (Cayman Adaları), FamilyMart China Holding Co Ltd v Ting Chuan (Cayman Islands) Holding Corporation \[2023] UKPC 33
+24075	4	ALT	0	*Orijinal metin (İngilizce*)
+24079	4	ALT	0	*Türkçe çevirisi*
+24083	4	KUNYE	7	Singapur Temyiz Mahkemesi, Tomolugen Holdings Ltd v Silica Investors Ltd \[2015] SGCA 57, 26.10.2015
+24087	4	ALT	0	*Orijinal metin (İngilizce*)
+24091	4	ALT	0	*Türkçe çevirisi*
+24095	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Fulham Football Club (1987) Ltd v Richards \[2011] EWCA Civ 855, 21.07.2011
+24099	4	ALT	0	*Orijinal metin (İngilizce*)
+24103	4	ALT	0	*Türkçe çevirisi*
+24841	4	KUNYE	7	Avrupa İnsan Hakları Mahkemesi, Stran Greek Refineries ve Stratis Andreadis v Yunanistan, Başvuru No. 13427/87, 09.12.1994
+24845	4	ALT	0	*Orijinal metin (İngilizce*)
+24849	4	ALT	0	*Türkçe çevirisi*
+26521	4	KUNYE	7	Privy Council (Britanya Virjin Adaları), Sian Participation Corp v Halimeda International Ltd \[2024] UKPC 16
+26525	4	ALT	0	*Orijinal metin (İngilizce*)
+26529	4	ALT	0	*Türkçe çevirisi*
+26533	4	KUNYE	7	Singapur Temyiz Mahkemesi, Larsen Oil and Gas Pte Ltd v Petroprod Ltd \[2011] SGCA 21, 11.05.2011
+26537	4	ALT	0	*Orijinal metin (İngilizce*)
+26541	4	ALT	0	*Türkçe çevirisi*
+27397	4	KUNYE	7	Avrupa İnsan Hakları Mahkemesi, Mutu ve Pechstein v İsviçre, Başvuru No. 40575/10 ve 67474/10, 02.10.2018
+27401	4	ALT	0	*Orijinal metin (Fransızca*)
+27407	4	ALT	0	*Türkçe çevirisi*
+27413	4	KUNYE	7	Avrupa İnsan Hakları Mahkemesi, Suovaniemi ve Diğerleri v Finlandiya (kabul edilebilirlik kararı), Başvuru No. 31737/96, 23.02.1999
+27417	4	ALT	0	*Orijinal metin (İngilizce*)
+27421	4	ALT	0	*Türkçe çevirisi*
+=== yapi
+kod: kurumsal-tahkim-c2
+KONU: 64  KUNYE: 2050  ALT: 128  GOVDE: 0
+metinsiz künye: 0  konu notu: 9  tekrar (tekrar_sira > 0): 1346
+dosya: 187  bayt: 6191934  en büyük dosya: 47381
+tür: aym=26  bam=650  danistay=54  uyusmazlik=8  yabanci=63  yargitay=1249
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

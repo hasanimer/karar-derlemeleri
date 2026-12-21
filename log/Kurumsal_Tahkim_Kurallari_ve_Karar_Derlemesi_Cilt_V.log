@@ -1,0 +1,77 @@
+Dosya        : Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_V.pdf
+Sayfa        : 252 (incelenen: 3–252) | Üretici: LibreOffice 24.2 | Başlık: Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi – Cilt V
+Metin        : sayfa başına ortanca 3194 karakter; yalnız görselden oluşan sayfa: 0/250
+Yer imi      : 16 (ilki s. 3: §1. GEÇİCİ HUKUKİ KORUMA VE MAHKEMENİN YARDIMI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×250
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: §1. GEÇİCİ HUKUKİ KORUMA VE MAHKEMENİN
+      13b → 2 [yer imi] |     12 | s.3: I. MAHKEMECE İHTİYATİ TEDBİR VERİLMESİ
+      12b → 3 [yer imi] |      7 | s.3: A. TÜRK MAHKEME KARARLARI
+    11.5b → 4 |    327 | s.3: Yargıtay HGK 2023/1040 K.:
+Paragraf     : satır sonu boşluk %85, sağ kenara dayanan %86 → kip: space
+Örneklem (15 sayfa): 0 görsel, 1 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_V/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_V.md (0.9 MB)
+Sayfa aralığı: 3–252
+Başlıklar    : h1: 1, h2: 8, h3: 7, h4: 321 | paragraf: 1468 | liste maddesi: 0 | aralıktaki yer imi: 16
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 250, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×250
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–252
+Karakter (boşluksuz) : PDF 700669 | MD 700669
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 250 satır / 2896 karakter
+  üst/altbilgi: 'Sayfa # / #'×250
+PDF'te olup MD'de olmayan : 2 yer, 19 karakter
+MD'de olup PDF'te olmayan : 2 yer, 19 karakter
+Tek karakter farkı        : 0
+  EKSİK [10] …ÖnlemleriİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [9] …dbirleriTBBTahkimMerkeziTahkim▶Kuralları (yer değiştirmiş)
+  FAZLA [10] …7–GeçiciHukukiKorumaTedbirleri▶(2026değ.) (yer değiştirmiş)
+  FAZLA [9] …26–GeçiciHukukiKorumaÖnlemleri▶Kuralları (yer değiştirmiş)
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0054
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+1129	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Cetelem SA v Roust Holdings Ltd \[2005] EWCA Civ 618
+1133	4	ALT	0	*Orijinal metin (İngilizce*)
+1137	4	ALT	0	*Türkçe çevirisi*
+2535	4	KUNYE	7	Singapur Yüksek Mahkemesi, CVG v CVH \[2022] SGHC 249
+2539	4	ALT	0	*Orijinal metin (İngilizce*)
+2545	4	ALT	0	*Türkçe çevirisi*
+2947	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, UniCredit Bank GmbH v RusChemAlliance LLC \[2024] UKSC 30, 18.09.2024
+2951	4	ALT	0	*Orijinal metin (İngilizce*)
+2955	4	ALT	0	*Türkçe çevirisi*
+2959	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Deutsche Bank AG v RusChemAlliance LLC \[2023] EWCA Civ 1144
+2963	4	ALT	0	*Orijinal metin (İngilizce*)
+2967	4	ALT	0	*Türkçe çevirisi*
+2971	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, AES Ust-Kamenogorsk Hydropower Plant LLP v Ust-Kamenogorsk Hydropower Plant JSC \[2013] UKSC 35, 12.06.2013
+2975	4	ALT	0	*Orijinal metin (İngilizce*)
+2979	4	ALT	0	*Türkçe çevirisi*
+2983	4	KUNYE	7	Avrupa Birliği Adalet Divanı, Allianz SpA v West Tankers Inc., C-185/07, 10.02.2009
+2987	4	ALT	0	*Orijinal metin (İngilizce*)
+2991	4	ALT	0	*Türkçe çevirisi*
+3593	4	KUNYE	7	ABD Yüksek Mahkemesi, ZF Automotive US, Inc. v. Luxshare, Ltd., 596 U.S. 619 (2022), 13.06.2022
+3597	4	ALT	0	*Orijinal metin (İngilizce*)
+3601	4	ALT	0	*Türkçe çevirisi*
+3605	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, A and B v C, D and E \[2020] EWCA Civ 409, 19.03.2020
+3609	4	ALT	0	*Orijinal metin (İngilizce*)
+3613	4	ALT	0	*Türkçe çevirisi*
+=== yapi
+kod: kurumsal-tahkim-c5
+KONU: 16  KUNYE: 305  ALT: 16  GOVDE: 0
+metinsiz künye: 0  konu notu: 6  tekrar (tekrar_sira > 0): 187
+dosya: 33  bayt: 901397  en büyük dosya: 41472
+tür: bam=235  yabanci=8  yargitay=62
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

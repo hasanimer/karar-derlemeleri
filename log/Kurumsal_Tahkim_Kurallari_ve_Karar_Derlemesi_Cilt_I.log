@@ -1,0 +1,860 @@
+Dosya        : Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_I.pdf
+Sayfa        : 271 (incelenen: 6–271) | Üretici: LibreOffice 24.2 | Başlık: Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi – Cilt I
+Metin        : sayfa başına ortanca 2944 karakter; yalnız görselden oluşan sayfa: 0/266
+Yer imi      : 113 (ilki s. 6: A. İSTANBUL TAHKİM MERKEZİ (ISTAC))
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×266
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      9 | s.6: A. İSTANBUL TAHKİM MERKEZİ (ISTAC)
+      13b → 2 [yer imi] |     32 | s.7: İstanbul Tahkim Merkezi Tahkim Kuralları
+      12b → 3 [yer imi] |     79 | s.7: Bölüm I – BAŞLANGIÇ HÜKÜMLERİ
+    11.5b → 4 |    746 | s.7: Madde 1 – İstanbul Tahkim Merkezi ve TahkimDivanı
+Paragraf     : satır sonu boşluk %62, sağ kenara dayanan %63 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : s. 59 yan yana metin blokları içeriyor (tablo ya da sütun); bu sayfaları gözle denetle
+Sonuç        : UYGUN
+=== convert (start-page 6 )
+Yazıldı      : ara/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_I/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_I.md (0.8 MB)
+Sayfa aralığı: 6–271
+Başlıklar    : h1: 7, h2: 27, h3: 79, h4: 732 | paragraf: 3605 | liste maddesi: 2 | aralıktaki yer imi: 113
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 266, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×266
+UYARI        : s. 59 yan yana metin blokları içeriyor; okuma sırası bozulmuş olabilir
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 6–271
+Karakter (boşluksuz) : PDF 642174 | MD 642174
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 266 satır / 3094 karakter
+  üst/altbilgi: 'Sayfa # / #'×266
+PDF'te olup MD'de olmayan : 6 yer, 145 karakter
+MD'de olup PDF'te olmayan : 6 yer, 145 karakter
+Tek karakter farkı        : 0
+  EKSİK [26] …2.492.400+1.000.000.000'ıGEÇEN▶TUTARIN%0,036'sınıntoplamı
+  EKSİK [25] …0001.322.400+75.000.000'uGEÇEN▶TUTARIN%0,36'sınıntoplamı
+  EKSİK [24] …0.000722.400+25.000.000'uGEÇEN▶TUTARIN%1,2'sinintoplamı
+  EKSİK [24] …001.772.400+200.000.000'uGEÇEN▶TUTARIN%0,09'ununtoplamı
+  EKSİK [23] …000.00050.400+1.000.000'uGEÇEN▶TUTARIN%4,8'inintoplamı
+  EKSİK [23] …00.000242.400+5.000.000'uGEÇEN▶TUTARIN%2,4'ününtoplamı
+  FAZLA [26] ….000.000.000'ıGEÇENTUTARIN%0,0▶36'sınıntoplamıTUTARIN%0,0
+  FAZLA [25] …00+75.000.000'uGEÇENTUTARIN%0,▶36'sınıntoplamıTUTARIN%0,
+  FAZLA [24] ….000+25.000.000'uGEÇENTUTARIN%▶1,2'sinintoplamıTUTARIN%
+  FAZLA [24] …0+200.000.000'uGEÇENTUTARIN%0,▶09'ununtoplamıTUTARIN%0,
+  FAZLA [23] …4.000+1.000.000'uGEÇENTUTARIN%▶4,8'inintoplamıTUTARIN%
+  FAZLA [23] …4.000+5.000.000'uGEÇENTUTARIN%▶2,4'ününtoplamıTUTARIN%
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0452
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+11	3	KONU	0	Bölüm I – BAŞLANGIÇ HÜKÜMLERİ
+13	4	GOVDE	0	Madde 1 – İstanbul Tahkim Merkezi ve TahkimDivanı
+21	4	GOVDE	0	Madde 2 – Uygulama Alanı
+31	4	GOVDE	0	Madde 3 – Tanımlar
+45	4	GOVDE	0	Madde 4 – Dilekçeler ve Yazılı Beyanlar
+51	4	GOVDE	0	Madde 5 – Tebligat
+59	4	GOVDE	0	Madde 6 – Süreler
+67	3	KONU	0	Bölüm II – TAHKİM YARGILAMASININ BAŞLAMASI
+69	4	GOVDE	0	Madde 7 – Tahkim Talebi
+99	4	GOVDE	0	Madde 8 – Tahkim Talebine Cevap ve Karşı Dava
+133	4	GOVDE	0	Madde 9 – Tahkim Anlaşmasının Hükümleri
+139	4	GOVDE	0	Madde 10 – Birden Fazla Sözleşme
+143	4	GOVDE	0	Madde 11 – Davaların Birleştirilmesi
+157	3	KONU	0	Bölüm III – TEK HAKEM ve HAKEM KURULU
+159	4	GOVDE	0	Madde 12 – Hakemlerin Tarafsızlığı ve Bağımsızlığı
+169	4	GOVDE	0	Madde 13 – Hakemlerin Sayısı
+175	4	GOVDE	0	Madde 14 – Hakemlerin Seçilmesi
+187	4	GOVDE	0	Madde 15 – Hakemlerin Tayini
+191	4	GOVDE	0	Madde 16 – Hakemlerin Reddi
+201	4	GOVDE	0	Madde 17 – Hakemlerin Değiştirilmesi
+211	3	KONU	0	Bölüm IV – TAHKİM YARGILAMASI
+213	4	GOVDE	0	Madde 18 – Dosyanın Tek Hakem veya HakemKuruluna Havalesi
+217	4	GOVDE	0	Madde 19 – Adil Yargılanma Hakkı
+221	4	GOVDE	0	Madde 20 – Usul Ekonomisi
+225	4	GOVDE	0	Madde 21 – Gizlilik
+229	4	GOVDE	0	Madde 22 – Usul Kuralları
+235	4	GOVDE	0	Madde 23 – Tahkim Yeri
+241	4	GOVDE	0	Madde 24 – Tahkim Dili
+249	4	GOVDE	0	Madde 25 – Uyuşmazlığın Esasına Uygulanacak
+257	4	GOVDE	0	Madde 26 – Görev Belgesi
+281	4	GOVDE	0	Madde 27 – Usuli Zaman Çizelgesi
+289	4	GOVDE	0	Madde 28 – Yeni Talep Sonucu
+293	4	GOVDE	0	Madde 29 – Tahkikat ve Deliller
+305	4	GOVDE	0	Madde 30 – Duruşmalar
+317	4	GOVDE	0	Madde 31 – Geçici Hukuki Koruma Önlemleri
+327	4	GOVDE	0	Madde 32 – Tahkikatın Sona Ermesi
+333	3	KONU	0	Bölüm V – KARAR
+335	4	GOVDE	0	Madde 33 – Tahkim Süresi
+341	4	GOVDE	0	Madde 34 – Kararın Verilmesi
+361	4	GOVDE	0	Madde 35 – Kararın İçeriği
+363	4	GOVDE	0	Madde 36 – Kararın Tevdii ve Tebliği
+373	4	GOVDE	0	Madde 37 – Kararın Düzeltilmesi, Yorumlanması veTamamlanması
+389	4	GOVDE	0	Madde 38 – Sulh
+393	4	GOVDE	0	Madde 39 – Yargılamanın Sona Ermesi
+407	4	GOVDE	0	Madde 40 – İtiraz Hakkının Kaybı
+417	3	KONU	0	Bölüm VI – MASRAFLAR
+419	4	GOVDE	0	Madde 41 – Yargılama Masrafları
+437	4	GOVDE	0	Madde 42 – Yargılama Masrafları İçin Avans Yatırılması
+455	3	KONU	0	Bölüm VII – SON HÜKÜMLER
+457	4	GOVDE	0	Madde 43 – Sürelerin Değiştirilmesi
+463	4	GOVDE	0	Madde 44 – Sorumluluğun Sınırlandırılması
+467	4	GOVDE	0	Madde 45 – Yürürlük
+485	4	GOVDE	0	Madde 1 – Uygulama Alanı
+497	4	GOVDE	0	Madde 2 – Tahkim Yargılamasının Başlaması
+531	4	GOVDE	0	Madde 3 – Tek Hakemin Seçilmesi ve Tayini
+537	4	GOVDE	0	Madde 4 – Usuli Zaman Çizelgesi
+541	4	GOVDE	0	Madde 5 – Tahkikat
+549	4	GOVDE	0	Madde 6 – Duruşma
+555	4	GOVDE	0	Madde 7 – Tahkim Süresi
+561	4	GOVDE	0	Madde 8 – Karar
+567	4	GOVDE	0	Madde 9 – Son Hükümler
+583	4	GOVDE	0	Madde 1 – Uygulama Alanı
+591	4	GOVDE	0	Madde 2 – Başvuru
+635	4	GOVDE	0	Madde 3 – Acil Durum Hakeminin Tayini
+637	4	GOVDE	0	Madde 4 – Acil Durum Hakeminin Reddi
+643	4	GOVDE	0	Madde 5 – Geçici Hukuki Koruma Yargılamasının Yeri
+649	4	GOVDE	0	Madde 6 – Geçici Hukuki Koruma Yargılaması
+663	4	GOVDE	0	Madde 7 – Geçici Hukuki Koruma Kararı
+689	4	GOVDE	0	Madde 8 – Geçici Hukuki Koruma Yargılaması
+703	4	GOVDE	0	Madde 9 – Son Hükümler
+715	3	KONU	0	Bölüm I – BAŞLANGIÇ HÜKÜMLERİ
+717	4	GOVDE	0	Madde 1 – Amaç
+729	3	KONU	0	Bölüm II – DİVAN
+731	4	GOVDE	0	Madde 2 – Tanımlar
+733	4	GOVDE	0	Madde 3 – Görevi
+741	4	GOVDE	0	Madde 4 – Yapısı
+755	4	GOVDE	0	Madde 5 – Toplanması ve Karar Alması
+769	4	GOVDE	0	Madde 6 – Gizlilik
+777	3	KONU	0	Bölüm III – SEKRETARYA
+779	4	GOVDE	0	Madde 7 – Yapısı
+785	4	GOVDE	0	Madde 8 – Görevi
+797	4	GOVDE	0	Madde 9 – Yürürlük
+803	4	GOVDE	0	Madde 1 – Amaç
+807	4	GOVDE	0	Madde 2 – Tanımlar
+817	4	GOVDE	0	Madde 3 – Başvuru Harcı ve Avans
+835	4	GOVDE	0	Madde 4 – Hakem Ücreti ve Masraflar
+853	4	GOVDE	0	Madde 5 – Tayin Makamı
+857	4	GOVDE	0	Madde 6 – Vergi ve Mükellefiyetler
+863	4	GOVDE	0	Madde 7 – Yürürlük ve Tarifeler
+873	4	GOVDE	0	*İstanbul Tahkim Merkezi Başvuru Harcı ve İdari Masraf Tarifesi*
+893	4	GOVDE	0	*İstanbul Tahkim Merkezi Hakem Ücret Tarifesi*\*
+917	4	GOVDE	0	Madde 1 – İstanbul Tahkim Merkezi Arabuluculuk-tahkim Kuralları
+919	4	GOVDE	0	*Amaç*
+923	4	GOVDE	0	Madde 2 – Uygulama Alanı
+933	4	GOVDE	0	Madde 3 – Arabuluculuk-Tahkim Anlaşmasının Yapılma Zamanı
+943	4	GOVDE	0	Madde 4 – Arabuluculuk Süreci, Arabuluculuk Sürecinde Anlaşmaya Varılmaması ve Tahkim Yargılamasının Başlatılması
+959	4	GOVDE	0	Madde 5 – Arabulucu’nun Hakem Olarak Görev Yapması
+967	4	GOVDE	0	Madde 6 – Gizlilik ve Arabuluculuk Sürecinde Elde Edilen Bilgi ve Belgelerin Tahkim Yargılamasında Kullanılamaması
+985	4	KONU	6	*ÖRNEK TAHKİM ŞARTI*
+993	4	GOVDE	0	*Acil Durum Hakemi Kuralları Uygulanmaksızın İTOTAM Tahkimi*
+999	3	KONU	6	BÖLÜM I GENEL HÜKÜMLER
+1001	4	GOVDE	0	Madde 1 – Uygulama Alanı
+1005	4	GOVDE	0	Madde 2 – Tanımlar
+1009	4	GOVDE	0	Madde 3 – Dilekçeler ve Yazılı Bildirimler
+1013	4	GOVDE	0	Madde 4 – Tebligat
+1019	4	GOVDE	0	Madde 5 – Süreler
+1029	3	KONU	6	BÖLÜM II TAHKİM SÖZLEŞMESİ VEYA ŞARTI
+1031	4	GOVDE	0	Madde 6 – Tahkim Sözleşmesi veya Şartı
+1039	3	KONU	6	BÖLÜM III TAHKİM YARGILAMASININ BAŞLAMASI
+1041	4	GOVDE	0	Madde 7 – Tahkim Talebi
+1047	4	GOVDE	0	Madde 8 – Talebin İçeriği
+1069	4	GOVDE	0	Madde 9 – Tahkim Talebinin Tebliği
+1073	4	GOVDE	0	Madde 10 – Talebe Cevap
+1095	4	GOVDE	0	Madde 11 – Masraf Avansının Yatırılması
+1099	4	GOVDE	0	Madde 12 – Tahkim Sözleşmesinin Etkisi ve Tahkime İtiraz
+1109	4	GOVDE	0	Madde 13 – Karşı Dava
+1113	4	GOVDE	0	Madde 14 – Davaya Dâhil Etme
+1127	4	GOVDE	0	Madde 15 – Çok Taraflı Davalar
+1135	4	GOVDE	0	Madde 16 – Birden Fazla Sözleşme
+1139	4	GOVDE	0	Madde 17 – Davaların Birleştirilmesi
+1143	3	KONU	6	BÖLÜM IV HAKEM KURULU
+1145	4	GOVDE	0	Madde 18 – Hakemin Tarafsızlığı ve Bağımsızlığı
+1159	4	GOVDE	0	Madde 19 – Üçüncü Kişi Tarafından Finansman Sağlanması
+1163	4	GOVDE	0	Madde 20 – Hakemlerin Sayısı ve Seçilmesi
+1175	4	GOVDE	0	Madde 21 – Tarafların Birden Çok Olması
+1181	4	GOVDE	0	Madde 22 – Hakemlerin Reddi
+1191	4	GOVDE	0	Madde 23 – Hakemlerin Değiştirilmesi
+1203	4	GOVDE	0	Madde 24 – Dosyanın Hakem Kuruluna Gönderilmesi
+1207	3	KONU	6	BÖLÜM V TAHKİM YARGILAMASI
+1209	4	GOVDE	0	Madde 25 – Yargılamaya İlişkin Usul Kurallarının Belirlenmesi
+1213	4	GOVDE	0	Madde 26 – Taraflara Eşit Davranma ve Hukuki Dinlenilme Hakkı
+1217	4	GOVDE	0	Madde 27 – Tahkim Yeri
+1223	4	GOVDE	0	Madde 28 – Tahkim Dili
+1231	4	GOVDE	0	Madde 29 – Uygulanacak Hukuk Kuralları
+1239	4	GOVDE	0	Madde 30 – Tarafların Temsili
+1245	4	GOVDE	0	Madde 31 – Yargılamanın Yürütülmesi
+1257	4	GOVDE	0	Madde 32 – Dava Yönetim Toplantısı ve Usuli Zaman Çizelgesi
+1267	4	GOVDE	0	Madde 33 – Dava Konusu Olayların Tespiti
+1275	4	GOVDE	0	Madde 34 – Tanıkların Dinlenilmesi
+1283	4	GOVDE	0	Madde 35 – Bilirkişi, Keşif ve Uzman Görüşü
+1291	4	GOVDE	0	Madde 36 – Ek Delil Sunulması
+1299	4	GOVDE	0	Madde 37 – Geçici Hukuki Koruma Tedbirleri
+1319	4	GOVDE	0	Madde 38 – Basit Hukuk Uyuşmazlıkları
+1327	4	GOVDE	0	Madde 39 – Dosya Üzerinden Karar Verme
+1331	4	GOVDE	0	Madde 40 – Duruşmalar
+1349	4	GOVDE	0	Madde 41 – Tahkikatın Sona Ermesi
+1353	4	GOVDE	0	Madde 42 – Sulh
+1357	3	KONU	0	BÖLÜM VI TAHKİM SÜRESİ ve HAKEM KARARI
+1361	4	GOVDE	0	Madde 43 – Tahkim Süresi
+1369	4	GOVDE	0	Madde 44 – Hakem Kararı
+1373	4	GOVDE	0	Madde 45 – Nihai Hakem Kararının İçeriği
+1391	4	GOVDE	0	Madde 46 – Nihai Hakem Kararının Verilmesi
+1401	4	GOVDE	0	Madde 47 – Kararın Tebliğ Edilmesi
+1413	4	GOVDE	0	Madde 48 – Nihai Hakem Kararının Düzeltilmesi, Yorumu ve Tamamlanması
+1427	4	GOVDE	0	Madde 49 – Kararın Bağlayıcılığı ve İcra Edilebilir Nitelikte Olması
+1435	3	KONU	6	BÖLÜM VII TAHKİM GİDERLERİ
+1437	4	GOVDE	0	Madde 50 – Tahkim Giderlerinin Kapsamı
+1447	4	GOVDE	0	Madde 51 – Tahkim Giderleri için Avans Verilmesi
+1463	3	KONU	6	BÖLÜM VIII SON HÜKÜMLER
+1465	4	GOVDE	0	Madde 52 – İtiraz Hakkının Kaybedilmesi
+1469	4	GOVDE	0	Madde 53 – Ticari Sırların Korunması ve Gizlilik
+1475	4	GOVDE	0	Madde 54 – Hakem Kararının Aleniliği
+1479	4	GOVDE	0	Madde 55 – Sorumsuzluğun Sınırları
+1483	4	GOVDE	0	Madde 56 – Genel Kural
+1487	3	KONU	6	BÖLÜM IX YÜRÜRLÜK
+1489	4	GOVDE	0	Madde 57 – Yürürlük
+1501	3	KONU	0	BÖLÜM I AMAÇ ve TANIMLAR
+1503	4	GOVDE	0	Madde 1 – Amaç
+1507	4	GOVDE	0	Madde 2 – Tanımlar
+1525	3	KONU	6	BÖLÜM II TAHKİM DİVANI
+1527	4	GOVDE	0	Madde 3 – Tahkim Divanı
+1531	4	GOVDE	0	Madde 4 – Divanın Yapısı ve Üyelerin Atanması
+1551	4	GOVDE	0	Madde 5 – Divanın Toplanması ve Karar Alması
+1565	4	GOVDE	0	Madde 6 – Divanın Görevleri
+1611	4	GOVDE	0	Madde 7 – Çalışmaların Gizliliği
+1617	3	KONU	6	BÖLÜM III HAKEMLER
+1619	4	GOVDE	0	Madde 8 – Hakemlerin Niteliklerinin Divan Tarafından Belirlenmesi
+1623	4	GOVDE	0	Madde 9 – Hakemlik ile Bağdaşmayacak Haller
+1629	4	GOVDE	0	Madde 10 – Danışma Kurullarının Belirlenmesi
+1639	4	GOVDE	0	Madde 11 – Hakemlerin, Acil Durum Hakeminin, Hakem- Bilirkişilerin, Danışma Kurulu Üyelerinin Divan Tarafından Atanmasında İzlenecek Usul
+1649	3	KONU	6	BÖLÜM IV SEKRETERLİK
+1651	4	GOVDE	0	Madde 12 – Genel Sekreter ve Genel Sekreter Yardımcısı
+1659	4	GOVDE	0	Madde 13 – Sekreterlik Çalışma İlkesi
+1663	4	GOVDE	0	Madde 14 – Sekreterlik Biriminin Görevleri
+1685	3	KONU	6	BÖLÜM V SON HÜKÜMLER
+1687	4	GOVDE	0	Madde 15 – Yürürlük
+1693	4	GOVDE	0	Madde 1 – Konu ve Kapsam
+1703	4	GOVDE	0	Madde 2 – Hakemlik Ücretinin Kapsadığı İşler
+1709	4	GOVDE	0	Madde 3 – Başkanın Ücreti
+1713	4	GOVDE	0	Madde 4 – Ücretin Ödenmeyeceği Durumlar ve Kısmen Ödeneceği Haller
+1733	4	GOVDE	0	Madde 5 – Davanın Konusuz Kalması, Feragat ve Sulhte Ücret
+1737	4	GOVDE	0	Madde 6 – Kısmi Kararda Hakem Ücreti
+1741	4	GOVDE	0	Madde 7 – Hakem Kararlarına Karşı Açılacak İptal Davası Sonucunda Hakemin Davaya Yeniden Bakması Halinde Ücret
+1761	4	GOVDE	0	Madde 8 – Masraf Avansı
+1777	4	GOVDE	0	Madde 9 – Ücretin Hak Edilme Zamanı
+1781	4	GOVDE	0	Madde 10 – Hakem Ücretinin Paylaşımı
+1785	4	GOVDE	0	Madde 11 – Ücret Tarifesi
+1789	4	GOVDE	0	Madde 12 – İTO veya İtotam Tarafından Atama
+1793	4	GOVDE	0	Madde 13 – Yürürlük
+1797	4	GOVDE	0	*İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi (İTOTAM) İdari Masraf Tarifesi (18.02.2026 itibariyle yürürlüğe girmiştir*)
+1817	4	GOVDE	0	*İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi (İTOTAM) Hakem Ücret Tarifesi (18.02.2026 itibariyle yürürlüğe girmiştir*)
+1841	4	GOVDE	0	Madde 1 – Kuralların Uygulanması
+1865	4	GOVDE	0	Madde 2 – Acil Durum Hakeminin Atanması ve Dosyanın Kendisine Gönderilmesi
+1869	4	GOVDE	0	Madde 3 – Acil Durum Hakeminin Reddi
+1873	4	GOVDE	0	Madde 4 – Acil Durum Yargılama Usulü
+1877	4	GOVDE	0	Madde 5 – Karar
+1881	4	GOVDE	0	Madde 6 – Acil Durum Yargılama Usulü Masrafları
+1889	4	GOVDE	0	*Basit Hukuk Uyuşmazlıklarına İlişkin Tahkim Kuralları*
+1915	3	KONU	0	Birinci Bölüm: Amaç, Kapsam, Dayanak, Tanımlar ve Saklı Tutulan Hükümler
+1917	4	GOVDE	0	Madde 1 – Amaç
+1921	4	GOVDE	0	Madde 2 – Kapsam
+1927	4	GOVDE	0	Madde 3 – Dayanak
+1931	4	GOVDE	0	Madde 4 – Tanımlar
+1947	4	GOVDE	0	Madde 5 – Saklı Tutulan Hükümler
+1951	3	KONU	0	İkinci Bölüm : Hakemlerde Aranacak Nitelikler, Yasak ve Yükümlülükler
+1953	4	GOVDE	0	Madde 6 – Hakemlerde Aranacak Nitelikler
+1971	4	GOVDE	0	Madde 7 – Yasak ve Yükümlülükler
+1979	3	KONU	0	Üçüncü Bölüm : Listenin Tanzimi
+1981	4	GOVDE	0	Madde 8 – Listenin Tanzimi ve Görev Süreleri
+1999	4	GOVDE	0	Madde 9 – Meclisin Tasdik Yetkisi
+2009	4	GOVDE	0	Madde 10 – Hakem veya Hakem Heyeti
+2023	4	GOVDE	0	Madde 11 – Tahkime Başvurma
+2043	4	GOVDE	0	Madde 12 – Hakemin Reddi ve Hakemlikten Çekilme
+2053	4	GOVDE	0	Madde 13 – Duruşmaya Hazırlık ve Tahkikat
+2063	4	GOVDE	0	Madde 14 – Savunma ve Dava Dosyasını İnceleme Hakkı
+2077	4	GOVDE	0	Madde 15 – Hakem Huzurunda Duruşma
+2089	4	GOVDE	0	Madde 16 – Tahkim Yeri
+2093	4	GOVDE	0	Madde 17 – Gizlilik
+2097	4	GOVDE	0	Madde 18 – Tahkim Müddeti
+2107	4	GOVDE	0	Madde 19 – Hakem veya Hakem Heyetinin Kararı
+2133	4	GOVDE	0	Madde 20 – Hakem veya Hakem Heyeti Kararının Tebliği
+2139	4	GOVDE	0	Madde 21 – Hakem veya Hakem Heyeti Kararının Temyizi ve Yargılamanın İadesi
+2145	3	KONU	0	Dördüncü Bölüm: Uzlaştırma
+2147	4	GOVDE	0	Madde 22 – Uzlaştırmaya Başvurma
+2165	4	GOVDE	0	Madde 23 – Uzlaştırıcının Atanması
+2175	4	GOVDE	0	Madde 24 – Ücret ve Masraflar
+2181	4	GOVDE	0	Madde 25 – Uzlaştırma Usulü
+2197	3	KONU	0	Beşinci Bölüm: Tahkim ve Uzlaştırma Gider ve Ücretleri
+2199	4	GOVDE	0	Madde 26 – Genel Hükümler
+2211	4	GOVDE	0	Madde 27 – Uzlaştırma ve Tahkim Hizmet Ücreti
+2231	4	GOVDE	0	Madde 28 – Uzlaştırıcı ve Hakem Ücretleri
+2241	3	KONU	0	Altıncı Bölüm: Çeşitli ve Son Hükümler
+2243	4	GOVDE	0	Madde 29 – Bildirim Hükümleri
+2249	4	GOVDE	0	Madde 30 – Yürürlükten Kaldırılan Yönetmelik ve Esaslar
+2253	4	GOVDE	0	Madde 31 – Yürürlük
+2257	4	GOVDE	0	Madde 32 – Yürütme
+2309	4	GOVDE	0	Madde 1 – Amaç
+2313	4	GOVDE	0	Madde 2 – Tanımlar
+2331	4	GOVDE	0	Madde 3 – Tahkim Divanı
+2341	4	GOVDE	0	Madde 4 – Tahkim Anlaşması
+2349	4	GOVDE	0	Madde 5 – Tahkim Talebi
+2355	4	GOVDE	0	Madde 6 – Talebin Kapsamı
+2375	4	GOVDE	0	Madde 7 – Karşı Tarafa Tebliğ
+2379	4	GOVDE	0	Madde 8 – Cevap Dilekçesi
+2397	4	GOVDE	0	Madde 9 – Cevap Süresinin Uzatılması
+2401	4	GOVDE	0	Madde 10 – Karşılık Dava
+2407	4	GOVDE	0	Madde 11 – Cevap ve Karşılık Dava Dilekçesinin Tebliği
+2411	4	GOVDE	0	Madde 12 – İkinci Cevap ve Süreleri
+2421	4	GOVDE	0	Madde 13 – Tebligat
+2425	4	GOVDE	0	Madde 14 – Sürelerin Başlaması ve Sona Ermesi
+2431	4	GOVDE	0	Madde 15 – Hakemlerin Sayısı
+2439	4	GOVDE	0	Madde 16 – Hakemlerin Seçimi
+2453	4	GOVDE	0	Madde 17 – Divan Tarafından Seçilecek Hakemler
+2459	4	GOVDE	0	Madde 18 – Dava Arkadaşlığı
+2465	4	GOVDE	0	Madde 19 – Hakemlerin Tarafsızlığı
+2471	4	GOVDE	0	Madde 20 – Hakemlerin Reddi
+2475	4	GOVDE	0	Madde 21 – Ret Usulü
+2485	4	GOVDE	0	Madde 22 – Yeni Hakem Atanması
+2495	4	GOVDE	0	Madde 23 – Dosyanın Hakem veya Hakem Heyetine Tevdii
+2499	4	GOVDE	0	Madde 24 – Tahkim Yeri
+2505	4	GOVDE	0	Madde 25 – Tahkim Dili
+2513	4	GOVDE	0	Madde 26 – Usule Uygulanacak Kurallar
+2525	4	GOVDE	0	Madde 27 – Esasa Uygulanacak Kurallar
+2531	4	GOVDE	0	Madde 28 – Görev Belgesi
+2557	4	GOVDE	0	Madde 29 – Davanın Genişletilmesi veya Değiştirilmesi
+2561	4	GOVDE	0	Madde 30 – İnceleme
+2565	4	GOVDE	0	Madde 31 – Duruşma
+2577	4	GOVDE	0	Madde 32 – Bilirkişi, Keşif, Tanık
+2589	4	GOVDE	0	Madde 33 – Gizlilik
+2595	4	GOVDE	0	Madde 34 – Ek Delil
+2599	4	GOVDE	0	Madde 35 – Geçici Koruma Tedbirleri
+2609	4	GOVDE	0	Madde 36 – Karar Verme Süresi
+2613	4	GOVDE	0	Madde 37 – Kararın Verilmesi ve Kapsamı
+2635	4	GOVDE	0	Madde 38 – Giderler
+2639	4	GOVDE	0	Madde 39 – Kararın Divana Sunulması
+2643	4	GOVDE	0	Madde 40 – Kararın İcrası
+2647	4	GOVDE	0	Madde 41 – Sulh
+2651	4	GOVDE	0	Madde 42 – Kararın Tebliği
+2657	4	GOVDE	0	Madde 43 – Kararın Düzeltilmesi, Yorumu ve Tamamlanması
+2669	4	GOVDE	0	Madde 44 – Tahkim Giderlerinin Kapsamı
+2675	4	GOVDE	0	Madde 45 – Sorumsuzluk
+2679	4	GOVDE	0	Madde 46 – Ekler
+2687	4	GOVDE	0	Madde 1 – Amaç
+2691	4	GOVDE	0	Madde 2 – Tanımlar
+2713	4	GOVDE	0	Madde 3 – TOBB Tahkim Örgütü
+2717	4	GOVDE	0	Madde 4 – Divan
+2721	4	GOVDE	0	Madde 5 – Divanın Teşekkülü
+2727	4	GOVDE	0	Madde 6 – Divan Üyeliğinin Sona Ermesi
+2751	4	GOVDE	0	Madde 7 – Divan Başkan ve Yardımcılarının Seçilmesi
+2757	4	GOVDE	0	Madde 8 – Divanın Görevleri
+2793	4	GOVDE	0	Madde 9 – Divan Toplantıları ve Yeri
+2801	4	GOVDE	0	Madde 10 – Divanın Toplantı ve Karar Nisabı
+2809	4	GOVDE	0	Madde 11 – Komite
+2813	4	GOVDE	0	Madde 12 – Komitenin Görevleri
+2823	4	GOVDE	0	Madde 13 – Tahkim Komitesinin Toplantıları
+2827	4	GOVDE	0	Madde 14 – Komitenin Toplantı ve Karar Nisabı
+2839	4	GOVDE	0	Madde 15 – Acele Hallerde Karar Verme Yetkisi
+2843	4	GOVDE	0	Madde 16 – Hakem Listeleri
+2847	4	GOVDE	0	Madde 17 – Sekretarya
+2851	4	GOVDE	0	Madde 18 – Sekretaryanın Görevleri
+2873	4	GOVDE	0	Madde 19 – Divan ve Komite Giderlerinin Karşılanması
+2881	4	GOVDE	0	Madde 20 – Gizlilik
+3071	3	KONU	0	BİRİNCİ BÖLÜM – Başlangıç Hükümleri
+3073	4	GOVDE	0	Madde 1 – Amaç
+3077	4	GOVDE	0	Madde 2 – Tanımlar
+3103	4	GOVDE	0	Madde 3 – Uygulama Alanı
+3111	4	GOVDE	0	Madde 4 – Divan
+3129	4	GOVDE	0	Madde 5 – Sekretarya
+3133	4	GOVDE	0	Madde 6 – Hakem Listesi
+3137	4	GOVDE	0	Madde 7 – Tahkim Yüksek Hakemi
+3145	3	KONU	0	İKİNCİ BÖLÜM – Başlangıç Aşaması
+3147	4	GOVDE	0	Madde 8 – Tahkim Anlaşması
+3157	4	GOVDE	0	Madde 9 – Yazışmalar ve Tebligatlar
+3165	4	GOVDE	0	Madde 10 – Tahkim Talebi
+3191	4	GOVDE	0	Madde 11 – Tahkim Talebine Cevap ve Karşı Dava
+3215	4	GOVDE	0	Madde 12 – Davaya Dahil Etme
+3219	4	GOVDE	0	Madde 13 – Çok Taraflı Davalar
+3223	4	GOVDE	0	Madde 14 – Birden Fazla Sözleşme
+3227	4	GOVDE	0	Madde 15 – Davaların Birleştirilmesi
+3245	3	KONU	0	ÜÇÜNCÜ BÖLÜM – Hakemler
+3247	4	GOVDE	0	Madde 16 – Hakemlerin Sayısı
+3253	4	GOVDE	0	Madde 17 – Hakemin Seçilmesi ve Tayini
+3267	4	GOVDE	0	Madde 18 – Hakemlerin Tarafsızlığı ve Bağımsızlığı
+3275	4	GOVDE	0	Madde 19 – Hakemlerin Reddi
+3285	4	GOVDE	0	Madde 20 – Hakemlerin Değiştirilmesi
+3299	3	KONU	0	DÖRDÜNCÜ BÖLÜM – Tahkim Yargılaması Esas ve Usulleri
+3301	4	GOVDE	0	Madde 21 – Dosyanın Hakem ya da Hakem Kuruluna Havalesi
+3307	4	GOVDE	0	Madde 22 – Tahkim Yargılamasına Hakim Olan İlkeler
+3321	4	GOVDE	0	Madde 23 – Tahkim Yeri
+3331	4	GOVDE	0	Madde 24 – Tahkim Dili
+3339	4	GOVDE	0	Madde 25 – Usule Uygulanacak Kurallar
+3343	4	GOVDE	0	Madde 26 – Uyuşmazlığın Esasına Uygulanacak Hukuk
+3351	4	GOVDE	0	Madde 27 – Usuli Zaman Çizelgesi
+3357	4	GOVDE	0	Madde 28 – İddianın ve Savunmanın Genişletilmesi
+3361	4	GOVDE	0	Madde 29 – Vakıaların Tespiti ve Tahkikat
+3377	4	GOVDE	0	Madde 30 – Duruşma
+3393	4	GOVDE	0	Madde 31 – Geçici Koruma Tedbirleri
+3401	4	GOVDE	0	Madde 32 – Acil Durum Hakemi
+3445	4	GOVDE	0	Madde 33 – Tahkikatın Sona Ermesi
+3451	4	GOVDE	0	Madde 34 – Tahkim Süresi
+3457	3	KONU	0	BEŞİNCİ BÖLÜM – Karar
+3459	4	GOVDE	0	Madde 35 – Karar
+3467	4	GOVDE	0	Madde 36 – Kararın Kapsamı
+3485	4	GOVDE	0	Madde 37 – Kararın Divan Tarafından Şeklen İncelenmesi
+3489	4	GOVDE	0	Madde 38 – Kararın Tebliği
+3495	4	GOVDE	0	Madde 39 – Kararın Düzeltilmesi, Tamamlanması ve Yorumlanması
+3503	4	GOVDE	0	Madde 40 – Sulh
+3507	4	GOVDE	0	Madde 41 – Tahkim Yargılamasının Sona Ermesi
+3517	4	GOVDE	0	Madde 42 – İtiraz Hakkından Feragat
+3521	4	GOVDE	0	Madde 43 – Yargılama Giderleri
+3545	4	GOVDE	0	Madde 44 – Başvuru Harcı ve Avans
+3557	4	GOVDE	0	Madde 45 – Masrafların Paylaştırılması
+3563	3	KONU	0	ALTINCI BÖLÜM – Son Hükümler
+3565	4	GOVDE	0	Madde 46 – Sorumluluğun Sınırlandırılması
+3569	4	GOVDE	0	Madde 47 – Diğer Hükümler
+3573	4	GOVDE	0	Madde 48 – Yürürlük
+3583	4	GOVDE	0	Madde 1 – Türkiye Barolar Birliği Tahkim Merkezi ve Tahkim Divanı
+3591	4	GOVDE	0	Madde 2 – Uygulama Alanı
+3603	4	GOVDE	0	Madde 3 – Tanımlar
+3629	4	GOVDE	0	Madde 4 – Dilekçeler ve Yazılı Beyanlar
+3637	4	GOVDE	0	Madde 5 – Tebligat ve Süreler
+3651	4	GOVDE	0	Madde 6 – Dava Dilekçesi
+3679	4	GOVDE	0	Madde 7 – Cevap Dilekçesi
+3717	4	GOVDE	0	Madde 8 – Tahkim Anlaşmasına İtiraz
+3723	4	GOVDE	0	Madde 9 – Birden Çok Sözleşme Olması
+3727	4	GOVDE	0	Madde 10 – Davaların Birleştirilmesi
+3751	4	GOVDE	0	Madde 11 – Hakemlerin Tarafsızlığı ve Bağımsızlığı
+3761	4	GOVDE	0	Madde 12 – Hakem Sayısı
+3765	4	GOVDE	0	Madde 13 – Hakemlerin Seçimi
+3775	4	GOVDE	0	Madde 14 – Hakemlerin Reddi
+3785	4	GOVDE	0	Madde 15 – Hakemlerin Değiştirilmesi
+3795	4	GOVDE	0	Madde 16 – Dosyanın Hakem / Hakem Heyetine Havalesi ve Usul Ekonomisi
+3801	4	GOVDE	0	Madde 17 – Gizlilik
+3805	4	GOVDE	0	Madde 18 – Tahkim Yeri
+3811	4	GOVDE	0	Madde 19 – Tahkim Dili
+3817	4	GOVDE	0	Madde 20 – Uyuşmazlığın Esasına Uygulanacak Hukuk
+3823	4	GOVDE	0	Madde 21 – Görev Belgesi
+3853	4	GOVDE	0	Madde 22 – Usuli Zaman Çizelgesi
+3859	4	GOVDE	0	Madde 23 – Yeni Talep Sonucu
+3863	4	GOVDE	0	Madde 24 – Tahkikat ve Deliller
+3873	4	GOVDE	0	Madde 25 – Duruşmalar
+3887	4	GOVDE	0	Madde 26 – Geçici Hukuki Koruma Önlemleri
+3895	4	GOVDE	0	Madde 27 – Tahkikatın Sona Ermesi
+3903	4	GOVDE	0	Madde 28 – Tahkim Süresi
+3909	4	GOVDE	0	Madde 29 – Kararın Verilmesi
+3917	4	GOVDE	0	Madde 30 – Kararın İçeriği
+3939	4	GOVDE	0	Madde 31 – Kararın Tevdii ve Tebliği
+3951	4	GOVDE	0	Madde 32 – Sulh ve Arabuluculuk
+3957	4	GOVDE	0	Madde 33 – Yargılamanın Sona Ermesi
+3971	4	GOVDE	0	Madde 34 – İtiraz Hakkının Kaybı
+3985	4	GOVDE	0	Madde 35 – Yargılama Giderleri
+4007	4	GOVDE	0	Madde 36 – Yargılama Masrafları İçin Avans Yatırılması
+4023	4	GOVDE	0	Madde 37 – Sürelerin Değiştirilmesi
+4029	4	GOVDE	0	Madde 38 – Sorumluluğun Sınırlandırılması
+4033	4	GOVDE	0	Madde 39 – Geçiş Hükümleri
+4037	4	GOVDE	0	Madde 40 – Yürürlük
+4045	4	GOVDE	0	Madde 1 – Amaç
+4049	4	GOVDE	0	Madde 2 – Tanımlar
+4081	4	GOVDE	0	Madde 3 – Başvuru Ücreti ve Avans
+4097	4	GOVDE	0	Madde 4 – Hakem Ücreti ve Masraflar
+4113	4	GOVDE	0	Madde 5 – Tayin Makamı, Hakem Kararı Tespiti ve Duruşma Ücreti
+4121	4	GOVDE	0	Madde 6 – Vergi ve Mükellefiyetler
+4127	4	GOVDE	0	Madde 7 – Tarifeler
+4157	4	GOVDE	0	Madde 8 – Yürürlük
+4165	4	GOVDE	0	*Kabul Tarihi :Y.K/07.08.2023/2023-1543*
+4169	4	GOVDE	0	Madde 1 – Kuruluş
+4173	4	GOVDE	0	Madde 2 – Amaç
+4177	4	GOVDE	0	Madde 3 – Tanımlar
+4211	4	GOVDE	0	Madde 4 – Görevler
+4217	4	GOVDE	0	Madde 5 – Yapı
+4223	4	GOVDE	0	Madde 6 – Görevi
+4239	4	GOVDE	0	Madde 7 – Yapısı
+4253	4	GOVDE	0	Madde 8 – Toplantılar
+4263	4	GOVDE	0	Madde 9 – Görevi
+4271	4	GOVDE	0	Madde 10 – Yapısı
+4281	4	GOVDE	0	Madde 11 – Toplantılar ve Gizlilik
+4297	4	GOVDE	0	Madde 12 – Genel Sekreterlik ve Genel Sekreter Yardımcısı
+4311	4	GOVDE	0	Madde 13 – Sekretarya
+4323	4	GOVDE	0	Madde 14 – Bütçe
+4329	4	GOVDE	0	Madde 15 – Masraflar ve Ücret
+4337	4	GOVDE	0	Madde 16 – Gizlilik
+4341	4	GOVDE	0	Madde 17 – Geçiş Hükümleri
+4345	4	GOVDE	0	Madde 18 – Yürürlük
+4357	3	KONU	6	GİRİŞ HÜKÜMLERİ
+4359	4	GOVDE	0	Madde 1 – Uygulama Alanı
+4367	4	GOVDE	0	Madde 2 – Tanımlar
+4383	4	GOVDE	0	Madde 3 – Yazılı Yazışmalar
+4395	4	GOVDE	0	Madde 4 – Süreler
+4403	3	KONU	6	TAHKİMİN BAŞLATILMASI
+4405	4	GOVDE	0	Madde 5 – Tahkim Talebi
+4435	4	GOVDE	0	Madde 6 – Tahkim Talebine Cevap; Karşı Talepler
+4471	4	GOVDE	0	Madde 7 – Tahkim Sözleşmesinin Etkisi
+4493	3	KONU	6	ÇOK TARAFLILIK, BİRDEN FAZLA SÖZLEŞME VE BİRLEŞTİRME
+4495	4	GOVDE	0	Madde 8 – Davaya Dahil Etme
+4527	4	GOVDE	0	Madde 9 – Birden Fazla Taraf Arasındaki Talepler
+4535	4	GOVDE	0	Madde 10 – Birden Fazla Sözleşme
+4539	4	GOVDE	0	Madde 11 – Tahkimlerin Birleştirilmesi
+4553	3	KONU	6	HAKEM KURULU
+4555	4	GOVDE	0	Madde 12 – Genel Hükümler
+4577	4	GOVDE	0	Madde 13 – Hakem Kurulunun Oluşturulması
+4605	4	GOVDE	0	Madde 14 – Hakemlerin Atanması ve Onaylanması
+4625	4	GOVDE	0	Madde 15 – Hakemlerin Reddi
+4633	4	GOVDE	0	Madde 16 – Hakemlerin Değiştirilmesi
+4645	3	KONU	6	TAHKİM YARGILAMASI
+4647	4	GOVDE	0	Madde 17 – Dosyanın Hakem Kuruluna İletilmesi
+4651	4	GOVDE	0	Madde 18 – Tarafların Temsili
+4659	4	GOVDE	0	Madde 19 – Tahkim Yeri
+4667	4	GOVDE	0	Madde 20 – Yargılamaya Uygulanacak Kurallar
+4671	4	GOVDE	0	Madde 21 – Tahkimin Dili
+4675	4	GOVDE	0	Madde 22 – Uygulanacak Hukuk Kuralları
+4683	4	GOVDE	0	Madde 23 – Tahkimin Yürütülmesi
+4695	4	GOVDE	0	Madde 24 – Dava Yönetimi Toplantısı; Usul Takvimi
+4707	4	GOVDE	0	Madde 25 – Yeni Talepler
+4711	4	GOVDE	0	Madde 26 – Davanın Olgularının Belirlenmesi
+4723	4	GOVDE	0	Madde 27 – Duruşmalar
+4733	4	GOVDE	0	Madde 28 – Yargılamanın Sona Erdirilmesi ve Karar Taslaklarının Sunulma Tarihi
+4743	4	GOVDE	0	Madde 29 – Geçici ve Koruyucu Önlemler
+4749	4	GOVDE	0	Madde 30 – Erken Karar
+4759	4	GOVDE	0	Madde 31 – Acil Durum Hakemi
+4763	4	GOVDE	0	Madde 32 – Hızlandırılmış Usul
+4767	4	GOVDE	0	Madde 33 – Çok Hızlandırılmış Tahkim
+4771	3	KONU	6	HAKEM KARARLARI
+4773	4	GOVDE	0	Madde 34 – Nihai Karar İçin Süre
+4781	4	GOVDE	0	Madde 35 – Hakem Kararının Verilmesi
+4789	4	GOVDE	0	Madde 36 – Sulh Kararı
+4793	4	GOVDE	0	Madde 37 – Hakem Kararının Divan Tarafından İncelenmesi
+4801	4	GOVDE	0	Madde 38 – Hakem Kararının İmzalanması, Tebliği, Tevdii ve İcra Edilebilirliği
+4823	4	GOVDE	0	Madde 39 – Hakem Kararının Düzeltilmesi ve Yorumlanması; Ek Karar; Hakem Kararlarının Hakem Kuruluna Geri Gönderilmesi
+4835	3	KONU	6	MASRAFLAR
+4837	4	GOVDE	0	Madde 40 – Tahkim Masraflarını Karşılayacak Avans
+4869	4	GOVDE	0	Madde 41 – Tahkim Masraflarına İlişkin Karar
+4883	3	KONU	6	ÇEŞİTLİ HÜKÜMLER
+4885	4	GOVDE	0	Madde 42 – Feragat
+4889	4	GOVDE	0	Madde 43 – Divan Kararlarının Gerekçeleri
+4895	4	GOVDE	0	Madde 44 – Hakem Kurulu Sekreteri
+4901	4	GOVDE	0	Madde 45 – Sorumluluğun Sınırlandırılması
+4905	4	GOVDE	0	Madde 46 – Genel Kural
+4909	4	GOVDE	0	Madde 47 – Uygulanacak Hukuk ve Uyuşmazlıkların Çözümü
+4913	4	GOVDE	0	Madde 48 – Asıl Metin
+4917	3	KONU	6	EK I – MİLLETLERARASI TAHKİM DİVANI STATÜSÜ
+4919	4	GOVDE	0	Madde 1 – Görev ve Bağımsızlık
+4931	4	GOVDE	0	Madde 2 – Gizlilik
+4935	4	GOVDE	0	Madde 3 – Divan’ın Oluşumu
+4939	4	GOVDE	0	Madde 4 – Atama
+4953	4	GOVDE	0	Madde 5 – Görevden Uzaklaştırma
+4957	4	GOVDE	0	Madde 6 – Değiştirme
+4963	4	GOVDE	0	Madde 7 – Divan Oturumları
+4967	4	GOVDE	0	Madde 8 – Acil Kararlar
+4971	4	GOVDE	0	Madde 9 – Komiteler
+4977	4	GOVDE	0	Madde 10 – Özel Komiteler
+4993	4	GOVDE	0	Madde 11 – Tek Üyeli Komiteler
+4997	4	GOVDE	0	Madde 12 – Divan Genel Kurulu
+5005	4	GOVDE	0	Madde 13 – Büro
+5009	4	GOVDE	0	Madde 14 – Sekretarya
+5013	4	GOVDE	0	Madde 15 – Tahkim Kurallarının Değiştirilmesi
+5017	4	GOVDE	0	Madde 16
+5021	3	KONU	6	EK II – MİLLETLERARASI TAHKİM DİVANI İÇ TÜZÜĞÜ
+5023	4	GOVDE	0	Madde 1 – Divan’ın Çalışmalarına İlişkin Bilgilere Erişim
+5045	4	GOVDE	0	Madde 2 – Divan Üyelerinin ve Sekretaryanın ICC Tahkimine Katılması
+5051	4	GOVDE	0	Madde 3 – Oluşum, Toplantı Yeter Sayısı ve Karar Alma
+5071	4	GOVDE	0	Madde 4 – Divan Sekretaryası
+5079	4	GOVDE	0	Madde 5 – Belgelerin Saklanması
+5087	3	KONU	6	EK III – TAHKİM MASRAFLARI VE ÜCRETLERİ
+5089	4	GOVDE	0	Madde 1 – Ücret Tarifesi
+5097	4	GOVDE	0	Madde 2 – Başvuru Ücreti
+5101	4	GOVDE	0	Madde 3 – Geçici Avans
+5105	4	GOVDE	0	Madde 4 – Masraf Avansı
+5117	4	GOVDE	0	Madde 5 – Hakem Kuruluna Ücret Avansı
+5121	4	GOVDE	0	Madde 6 – Hakem Kurulunun Ücret ve Giderleri ile ICC İdari Giderleri
+5153	4	GOVDE	0	Madde 7 – Hakem Kurulu Sekreterinin Ücret ve Giderleri
+5157	3	KONU	6	EK IV – ACİL DURUM HAKEMİNE İLİŞKİN HÜKÜMLER
+5159	4	GOVDE	0	Madde 1 – Acil Önlemler İçin Başvuru
+5209	4	GOVDE	0	Madde 2 – Acil Durum Hakeminin Atanması; Dosyanın İletilmesi
+5223	4	GOVDE	0	Madde 3 – Acil Durum Hakeminin Reddi
+5229	4	GOVDE	0	Madde 4 – Acil Durum Hakemi Yargılamasının Yeri
+5235	4	GOVDE	0	Madde 5 – Yargılama
+5241	4	GOVDE	0	Madde 6 – Ara Karar
+5273	4	GOVDE	0	Madde 7 – Ön Ara Kararlar
+5283	4	GOVDE	0	Madde 8 – Acil Durum Hakemi Yargılamasının Masrafları
+5295	4	GOVDE	0	Madde 9 – Ulusal Mahkemelere Başvuru
+5299	4	GOVDE	0	Madde 10 – Genel Kural
+5305	3	KONU	6	EK V – HIZLANDIRILMIŞ USULE İLİŞKİN HÜKÜMLER
+5307	4	GOVDE	0	Madde 1 – Hızlandırılmış Usule İlişkin Hükümlerin Uygulanması
+5339	4	GOVDE	0	Madde 2 – Hakem Kurulunun Oluşturulması
+5345	4	GOVDE	0	Madde 3 – Yargılama
+5353	4	GOVDE	0	Madde 4 – Hakem Kararı
+5357	4	GOVDE	0	Madde 5 – Genel Kural
+5361	3	KONU	6	EK VI – ÇOK HIZLANDIRILMIŞ TAHKİME İLİŞKİN HÜKÜMLER
+5363	4	GOVDE	0	Madde 1 – Çok Hızlandırılmış Tahkime İlişkin Hükümlerin Uygulanması
+5373	4	GOVDE	0	Madde 2 – Tahkim Talebi ve Dava Dilekçesi; Cevap ve Savunma Dilekçesi; Karşı Talep; ve Karşı Talebe Cevap
+5441	4	GOVDE	0	Madde 3 – Davaya Dahil Etme ve Birleştirme
+5447	4	GOVDE	0	Madde 4 – Tek Hakem
+5453	4	GOVDE	0	Madde 5 – Tek Hakemin Reddi
+5457	4	GOVDE	0	Madde 6 – Yargılamanın Yürütülmesi
+5465	4	GOVDE	0	Madde 7 – Hakem Kararı
+5477	4	GOVDE	0	Madde 8 – Genel Kural
+5481	3	KONU	6	ÜCRET TARİFESİ
+5485	4	GOVDE	0	Madde 1
+5489	4	GOVDE	0	Madde 2
+5493	4	GOVDE	0	Madde 3
+5499	4	GOVDE	0	Madde 1 – Uygulanacak Ölçekler
+5507	4	GOVDE	0	Madde 2 – Başvuru Ücreti
+5511	4	GOVDE	0	Madde 3 – Acil Durum Hakemi Yargılamasının Ücretleri
+5517	4	GOVDE	0	Madde 4 – Banka Teminatı Eşik Tutarı
+5521	4	GOVDE	0	Madde 5 – İdari Gider ve Hakem Ücreti Ölçekleri
+5583	4	GOVDE	0	Madde 6 – İdari Gider ve Hakem Ücreti Ölçekleri – Hızlandırılmış Usule İlişkin Hükümler ve Çok Hızlandırılmış Tahkime İlişkin Hükümler
+5647	4	GOVDE	0	Madde 1 – Uygulanacak Ölçekler
+5655	4	GOVDE	0	Madde 2 – Başvuru Ücreti
+5659	4	GOVDE	0	Madde 3 – Eşik Tutarı – Hızlandırılmış Usule İlişkin Hükümler
+5669	4	GOVDE	0	Madde 4 – Acil Durum Hakemi Yargılamasının Ücretleri
+5675	4	GOVDE	0	Madde 5 – Banka Teminatı Eşik Tutarı
+5679	4	GOVDE	0	Madde 6 – İdari Gider ve Hakem Ücreti Ölçekleri
+5743	4	GOVDE	0	Madde 7 – İdari Gider ve Hakem Ücreti Ölçekleri – Hızlandırılmış Usule İlişkin Hükümler ve Çok Hızlandırılmış Tahkime İlişkin Hükümler
+5811	3	KONU	0	Introductory Provisions
+5813	4	GOVDE	0	Article 1 – Scope of Application
+5821	4	GOVDE	0	Article 2 – Definitions
+5837	4	GOVDE	0	Article 3 – Written Communications
+5849	4	GOVDE	0	Article 4 – Time Limits
+5857	3	KONU	0	Commencing the Arbitration
+5859	4	GOVDE	0	Article 5 – Request for Arbitration
+5889	4	GOVDE	0	Article 6 – Answer to the Request; Counterclaims
+5925	4	GOVDE	0	Article 7 – Effect of the Arbitration Agreement
+5947	3	KONU	0	Multiple Parties, Multiple Contracts and Consolidation
+5949	4	GOVDE	0	Article 8 – Joinder of Additional Parties
+5981	4	GOVDE	0	Article 9 – Claims Between Multiple Parties
+5989	4	GOVDE	0	Article 10 – Multiple Contracts
+5993	4	GOVDE	0	Article 11 – Consolidation of Arbitrations
+6007	3	KONU	0	The Arbitral Tribunal
+6009	4	GOVDE	0	Article 12 – General Provisions
+6031	4	GOVDE	0	Article 13 – Constitution of the Arbitral Tribunal
+6059	4	GOVDE	0	Article 14 – Appointment and Confirmation of the Arbitrators
+6079	4	GOVDE	0	Article 15 – Challenge of Arbitrators
+6087	4	GOVDE	0	Article 16 – Replacement of Arbitrators
+6099	3	KONU	0	The Arbitral Proceedings
+6101	4	GOVDE	0	Article 17 – Transmission of the File to the Arbitral Tribunal
+6105	4	GOVDE	0	Article 18 – Party Representation
+6113	4	GOVDE	0	Article 19 – Place of the Arbitration
+6121	4	GOVDE	0	Article 20 – Rules Governing the Proceedings
+6125	4	GOVDE	0	Article 21 – Language of the Arbitration
+6129	4	GOVDE	0	Article 22 – Applicable Rules of Law
+6137	4	GOVDE	0	Article 23 – Conduct of the Arbitration
+6149	4	GOVDE	0	Article 24 – Case Management Conference; Procedural Timetable
+6161	4	GOVDE	0	Article 25 – New Claims
+6165	4	GOVDE	0	Article 26 – Establishing the Facts of the Case
+6177	4	GOVDE	0	Article 27 – Hearings
+6187	4	GOVDE	0	Article 28 – Closing of the Proceedings and Date for Submission of Draft Awards
+6197	4	GOVDE	0	Article 29 – Conservatory and Interim Measures
+6203	4	GOVDE	0	Article 30 – Early Determination
+6213	4	GOVDE	0	Article 31 – Emergency Arbitrator
+6217	4	GOVDE	0	Article 32 – Expedited Procedure
+6221	4	GOVDE	0	Article 33 – Highly Expedited Arbitration
+6225	3	KONU	0	Awards
+6227	4	GOVDE	0	Article 34 – Time Limit for the Final Award
+6235	4	GOVDE	0	Article 35 – Making of the Award
+6243	4	GOVDE	0	Article 36 – Award by Consent
+6247	4	GOVDE	0	Article 37 – Scrutiny of the Award by the Court
+6255	4	GOVDE	0	Article 38 – Signature, Notification, Deposit and Enforceability of the Award
+6277	4	GOVDE	0	Article 39 – Correction and Interpretation of the Award; Additional Award; Remission of Awards
+6289	3	KONU	0	Costs
+6291	4	GOVDE	0	Article 40 – Advance to Cover the Costs of the Arbitration
+6323	4	GOVDE	0	Article 41 – Decision as to the Costs of the Arbitration
+6337	3	KONU	0	Miscellaneous
+6339	4	GOVDE	0	Article 42 – Waiver
+6343	4	GOVDE	0	Article 43 – Reasons for Court Decisions
+6349	4	GOVDE	0	Article 44 – Tribunal Secretary
+6355	4	GOVDE	0	Article 45 – Limitation of Liability
+6359	4	GOVDE	0	Article 46 – General Rule
+6363	4	GOVDE	0	Article 47 – Governing Law and Settlement of Disputes
+6367	4	GOVDE	0	Article 48 – Original Text
+6371	3	KONU	0	Appendix I – Statutes of the International Court of Arbitration
+6373	4	GOVDE	0	Article 1 – Function and Independence
+6385	4	GOVDE	0	Article 2 – Confidentiality
+6389	4	GOVDE	0	Article 3 – Composition of the Court
+6393	4	GOVDE	0	Article 4 – Appointment
+6407	4	GOVDE	0	Article 5 – Suspension
+6411	4	GOVDE	0	Article 6 – Replacement
+6417	4	GOVDE	0	Article 7 – Court Sessions
+6421	4	GOVDE	0	Article 8 – Urgent Decisions
+6425	4	GOVDE	0	Article 9 – Committees
+6431	4	GOVDE	0	Article 10 – Special Committees
+6447	4	GOVDE	0	Article 11 – Single-Member Committees
+6451	4	GOVDE	0	Article 12 – Plenary of the Court
+6459	4	GOVDE	0	Article 13 – Bureau
+6463	4	GOVDE	0	Article 14 – Secretariat
+6467	4	GOVDE	0	Article 15 – Modification of the Rules of Arbitration
+6471	4	GOVDE	0	Article 16
+6475	3	KONU	0	Appendix II – Internal Rules of the International Court of Arbitration
+6477	4	GOVDE	0	Article 1 – Access to Information Regarding the Work of the Court
+6499	4	GOVDE	0	Article 2 – Participation of Members of the Court and the Secretariat in ICC Arbitration
+6505	4	GOVDE	0	Article 3 – Constitution, Quorum and Decision-Making
+6525	4	GOVDE	0	Article 4 – Court Secretariat
+6533	4	GOVDE	0	Article 5 – Document Retention
+6541	3	KONU	0	Appendix III – Arbitration Costs and Fees
+6543	4	GOVDE	0	Article 1 – Schedule of Fees
+6551	4	GOVDE	0	Article 2 – Filing Fee
+6555	4	GOVDE	0	Article 3 – Provisional Advance
+6559	4	GOVDE	0	Article 4 – Advance on Costs
+6571	4	GOVDE	0	Article 5 – Advances on Fees to the Arbitral Tribunal
+6575	4	GOVDE	0	Article 6 – Arbitral Tribunal’s Fees and Expenses and ICC Administrative Expenses
+6607	4	GOVDE	0	Article 7 – Tribunal Secretary’s Fees and Expenses
+6611	3	KONU	0	Appendix IV – Emergency Arbitrator Provisions
+6613	4	GOVDE	0	Article 1 – Application for Emergency Measures
+6663	4	GOVDE	0	Article 2 – Appointment of the Emergency Arbitrator; Transmission of the File
+6677	4	GOVDE	0	Article 3 – Challenge of an Emergency Arbitrator
+6683	4	GOVDE	0	Article 4 – Place of the Emergency Arbitrator Proceedings
+6689	4	GOVDE	0	Article 5 – Proceedings
+6695	4	GOVDE	0	Article 6 – Order
+6727	4	GOVDE	0	Article 7 – Preliminary Orders
+6737	4	GOVDE	0	Article 8 – Costs of the Emergency Arbitrator Proceedings
+6749	4	GOVDE	0	Article 9 – Applications to National Courts
+6753	4	GOVDE	0	Article 10 – General Rule
+6759	3	KONU	0	Appendix V – Expedited Procedure Provisions
+6761	4	GOVDE	0	Article 1 – Application of the Expedited Procedure Provisions
+6793	4	GOVDE	0	Article 2 – Constitution of the Arbitral Tribunal
+6799	4	GOVDE	0	Article 3 – Proceedings
+6807	4	GOVDE	0	Article 4 – Award
+6811	4	GOVDE	0	Article 5 – General Rule
+6815	3	KONU	0	Appendix VI – Highly Expedited Arbitration Provisions
+6817	4	GOVDE	0	Article 1 – Application of the Highly Expedited Arbitration Provisions
+6827	4	GOVDE	0	Article 2 – Request and Statement of Claim; Answer and Statement of Defence; Counterclaim; and Reply to Counterclaim
+6895	4	GOVDE	0	Article 3 – Joinder and Consolidation
+6901	4	GOVDE	0	Article 4 – Sole Arbitrator
+6907	4	GOVDE	0	Article 5 – Challenge to a Sole Arbitrator
+6911	4	GOVDE	0	Article 6 – Conduct of the Proceedings
+6919	4	GOVDE	0	Article 7 – Award
+6931	4	GOVDE	0	Article 8 – General Rule
+6935	3	KONU	0	Schedule of Fees
+6939	4	GOVDE	0	Article 1
+6943	4	GOVDE	0	Article 2
+6947	4	GOVDE	0	Article 3
+6953	4	GOVDE	0	Article 1 – Applicable Scales
+6961	4	GOVDE	0	Article 2 – Filing Fee
+6965	4	GOVDE	0	Article 3 – Fees of the Emergency Arbitrator Proceedings
+6971	4	GOVDE	0	Article 4 – Bank Guarantee Threshold Amount
+6975	4	GOVDE	0	Article 5 – Scales of Administrative Expenses and Arbitrator’s Fees
+7037	4	GOVDE	0	Article 6 – Scales of Administrative Expenses and Arbitrator’s Fees – Expedited Procedure Provisions and Highly Expedited Arbitration Provisions
+7101	4	GOVDE	0	Article 1 – Applicable scales
+7109	4	GOVDE	0	Article 2 – Filing fee
+7113	4	GOVDE	0	Article 3 – Threshold Amount – Expedited Procedure Provisions
+7123	4	GOVDE	0	Article 4 – Fees of the Emergency Arbitrator Proceedings
+7129	4	GOVDE	0	Article 5 – Bank Guarantee Threshold Amount
+7133	4	GOVDE	0	Article 6 – Scales of Administrative Expenses and Arbitrator’s Fees
+7197	4	GOVDE	0	Article 7 – Scales of Administrative Expenses and Arbitrator’s Fees – Expedited Procedure Provisions and Highly Expedited Arbitration Provisions
+7263	4	KONU	0	Tahkim Şartları
+7267	4	GOVDE	0	*Standart ICC Tahkim Şartı*
+7277	4	GOVDE	0	*Acil Durum Hakemi Olmaksızın ICC Tahkimi*
+7283	4	GOVDE	0	*Hızlandırılmış Tahkim*
+7297	4	GOVDE	0	*Çok Hızlandırılmış Tahkim*
+7305	4	GOVDE	0	*Hakem Kararlarının Yayımlanmamasını Öngören Standart ICC Tahkim Şartı*
+7309	4	GOVDE	0	*Kademeli Şartlar*
+7319	4	KONU	0	Arbitration Clauses
+7323	4	GOVDE	0	*Standard ICC Arbitration Clause*
+7333	4	GOVDE	0	*ICC Arbitration Without Emergency Arbitrator*
+7339	4	GOVDE	0	*Expedited Arbitration*
+7353	4	GOVDE	0	*Highly Expedited Arbitration*
+7361	4	GOVDE	0	*Standard ICC Arbitration Clause Without Publication of Awards*
+7365	4	GOVDE	0	*Multi-Tiered Clauses*
+7379	4	GOVDE	0	*Giriş*
+7383	4	KONU	0	Madde 1 – Tahkim Talebi
+7411	4	KONU	0	Madde 2 – Tahkim Talebine Cevap
+7437	4	KONU	0	Madde 3 – LCIA Divanı ve Yazman
+7445	4	KONU	0	Madde 4 – Yazışmalar ve Süreler
+7461	4	KONU	0	Madde 5 – Hakem Kurulu’nun Oluşturulması
+7485	4	KONU	0	Madde 6 – Hakemlerin ve Tarafların Milliyeti
+7493	4	KONU	0	Madde 7 – Tarafların ve Diğer Kişilerin Aday Göstermesi
+7501	4	KONU	0	Madde 8 – Üç veya Daha Fazla Taraf
+7507	4	KONU	0	Madde 9A – Hakem Kurulu’nun Hızlandırılmış Usulde Oluşturulması
+7519	4	KONU	0	Madde 9B – Acil Durum Hakemi
+7555	4	KONU	0	Madde 9C – İkame Hakemin Hızlandırılmış Usulde Atanması
+7563	4	KONU	0	Madde 10 – Hakemin Atamasının İptali ve Hakemin Reddi
+7579	4	KONU	0	Madde 11 – Hakem Adayı Gösterilmesi ve Değiştirilmesi
+7587	4	KONU	0	Madde 12 – Çoğunluğun Müzakereye Devam Etme Yetkisi
+7597	4	KONU	0	Madde 13 – Taraflar ve Hakem Kurulu Arasındaki Yazışmalar
+7609	4	KONU	0	Madde 14 – Yargılamanın Yürütülmesi
+7647	4	KONU	0	Madde 14A – Hakem Kurulu Sekreteri
+7675	4	KONU	0	Madde 15 – Tahkimin Yazılı Aşaması
+7711	4	KONU	0	Madde 16 – Tahkim Yeri, Duruşma Yer(ler)i ve Uygulanacak Hukuk
+7723	4	KONU	0	Madde 17 – Tahkim Dil(ler)i
+7735	4	KONU	0	Madde 18 – Tarafların Yetkili Temsilcileri
+7749	4	KONU	0	Madde 19 – Duruşma(lar)
+7759	4	KONU	0	Madde 20 – Tanıklar
+7779	4	KONU	0	Madde 21 – Hakem Kurulu Bilirkişisi
+7793	4	KONU	0	Madde 22 – Ek Yetkiler
+7829	4	KONU	0	Madde 22A – Tahkimlerin Birleştirilmesine / Eşzamanlı Yürütülmesine Karar Verme Yetkisi
+7845	4	KONU	0	Madde 23 – Yetki ve Salahiyet
+7857	4	KONU	0	Madde 24 – Masraf Avansı
+7877	4	KONU	0	Madde 24A – Uyum
+7885	4	KONU	0	Madde 25 – Geçici ve Koruyucu Tedbirler
+7903	4	KONU	0	Madde 26 – Hakem Karar(lar)ı
+7923	4	KONU	0	Madde 27 – Hakem Karar(lar)ının Düzeltilmesi ve İlave Hakem Karar(lar)ı
+7935	4	KONU	0	Madde 28 – Tahkim Masrafları ve Hukuki Masraflar
+7949	4	KONU	0	Madde 29 – LCIA Divanı’nın Tespitleri ve Kararları
+7955	4	KONU	0	Madde 30 – Gizlilik
+7963	4	KONU	0	Madde 30A – Verilerin Korunması
+7975	4	KONU	0	Madde 31 – Sorumluluğun Sınırlandırılması ve Yetki Hükmü
+7985	4	KONU	0	Madde 32 – Genel Kurallar
+7993	4	GOVDE	0	*Dizin (alfabetik sırada*)
+7999	4	GOVDE	0	*Tarafların Yetkili Temsilcileri İçin Genel Yönergeler*
+8017	4	GOVDE	0	*Önerilen Tahkim Şartları*
+8019	4	GOVDE	0	*Gelecekteki Uyuşmazlıklar*
+8033	4	GOVDE	0	*Mevcut Uyuşmazlıklar*
+8047	4	GOVDE	0	*Önerilen Tahkim Şartlarında Yapılacak Değişiklikler*
+8051	4	GOVDE	0	*Notlar*
+8055	4	GOVDE	0	*Masraf Çizelgesi (yürürlük tarihi 1 Aralık 2023*)
+8079	4	GOVDE	0	*LCIA Divanı tarafından belirlenecek saatlik tarifeler*
+8161	4	KONU	0	Article 1 – Request for Arbitration
+8189	4	KONU	0	Article 2 – Response
+8215	4	KONU	0	Article 3 – LCIA Court and Registrar
+8223	4	KONU	0	Article 4 – Written Communications and Periods of Time
+8241	4	KONU	0	Article 5 – Formation of Arbitral Tribunal
+8265	4	KONU	0	Article 6 – Nationality of Arbitrators and Parties
+8273	4	KONU	0	Article 7 – Party and Other Nominations
+8281	4	KONU	0	Article 8 – Three or More Parties
+8287	4	KONU	0	Article 9A – Expedited Formation of Arbitral Tribunal
+8295	4	KONU	0	Article 9B – Emergency Arbitrator
+8335	4	KONU	0	Article 9C – Expedited Appointment of Replacement Arbitrator
+8343	4	KONU	0	Article 10 – Revocation and Challenges
+8361	4	KONU	0	Article 11 – Nomination and Replacement
+8369	4	KONU	0	Article 12 – Majority Power to Continue Deliberations
+8377	4	KONU	0	Article 13 – Communications between Parties and Arbitral Tribunal
+8389	4	KONU	0	Article 14 – Conduct of Proceedings
+8427	4	KONU	0	Article 14A – Tribunal Secretary
+8453	4	KONU	0	Article 15 – Written Stage of the Arbitration
+8485	4	KONU	0	Article 16 – Seat of Arbitration, Place(s) of Hearing and Applicable Law
+8497	4	KONU	0	Article 17 – Language(s) of Arbitration
+8509	4	KONU	0	Article 18 – Authorised Representatives of a Party
+8523	4	KONU	0	Article 19 – Hearing(s)
+8535	4	KONU	0	Article 20 – Witnesses
+8555	4	KONU	0	Article 21 – Expert to Arbitral Tribunal
+8567	4	KONU	0	Article 22 – Additional Powers
+8603	4	KONU	0	Article 22A – Power to Order Consolidation/Concurrent Conduct of Arbitrations
+8619	4	KONU	0	Article 23 – Jurisdiction and Authority
+8631	4	KONU	0	Article 24 – Advance Payment for Costs
+8649	4	KONU	0	Article 24A – Compliance
+8657	4	KONU	0	Article 25 – Interim and Conservatory Measures
+8675	4	KONU	0	Article 26 – Award(s)
+8695	4	KONU	0	Article 27 – Correction of Award(s) and Additional Award(s)
+8707	4	KONU	0	Article 28 – Arbitration Costs and Legal Costs
+8721	4	KONU	0	Article 29 – Determinations and Decisions by LCIA Court
+8727	4	KONU	0	Article 30 – Confidentiality
+8735	4	KONU	0	Article 30A – Data Protection
+8747	4	KONU	0	Article 31 – Limitation of Liability and Jurisdiction Clause
+8755	4	KONU	0	Article 32 – General Rules
+8767	4	GOVDE	0	*General Guidelines for the Authorised Representatives of the Parties*
+8785	4	GOVDE	0	*Future Disputes*
+8799	4	GOVDE	0	*Existing Disputes*
+8825	4	GOVDE	0	*Counsel £285 per hour*
+8829	4	GOVDE	0	*Hourly rates to be set by the LCIA Court*
+=== yapi
+kod: kurumsal-tahkim-c1
+KONU: 192  KUNYE: 0  ALT: 0  GOVDE: 653
+metinsiz künye: 0  konu notu: 178  tekrar (tekrar_sira > 0): 0
+dosya: 178  bayt: 982959  en büyük dosya: 25490
+tür: 
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt
