@@ -1,0 +1,152 @@
+Dosya        : Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_VIII.pdf
+Sayfa        : 611 (incelenen: 3–611) | Üretici: LibreOffice 24.2 | Başlık: Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi – Cilt VIII
+Metin        : sayfa başına ortanca 3152 karakter; yalnız görselden oluşan sayfa: 0/609
+Yer imi      : 30 (ilki s. 3: §1. KURUMSAL TAHKİM UYGULAMASI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×609
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: §1. KURUMSAL TAHKİM UYGULAMASI
+      13b → 2 [yer imi] |     18 | s.3: I. İSTANBUL TAHKİM MERKEZİ (ISTAC)
+      12b → 3 [yer imi] |     11 | s.210: A. TÜRK MAHKEME KARARLARI
+    11.5b → 4 |    828 | s.3: AYM 01.07.2015 tarihli, 2015/6 E., 2015/63 K.:
+Paragraf     : satır sonu boşluk %84, sağ kenara dayanan %84 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_VIII/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_VIII.md (2.1 MB)
+Sayfa aralığı: 3–611
+Başlıklar    : h1: 2, h2: 17, h3: 11, h4: 795 | paragraf: 3841 | liste maddesi: 0 | aralıktaki yer imi: 30
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 609, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×609
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–611
+Karakter (boşluksuz) : PDF 1670955 | MD 1670955
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 609 satır / 7204 karakter
+  üst/altbilgi: 'Sayfa # / #'×609
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+3057	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Pearl Petroleum Company Ltd ve diğerleri v Kürdistan Bölgesel Yönetimi (Irak) \[2015] EWHC 3361 (Comm), 30.10.2015
+3061	4	ALT	0	*Orijinal metin (İngilizce*)
+3069	4	ALT	0	*Türkçe çevirisi*
+4233	4	KUNYE	7	Singapur Temyiz Mahkemesi, Insigma Technology Co Ltd v Alstom Technology Ltd \[2009] SGCA 24, 02.06.2009
+4237	4	ALT	0	*Orijinal metin (İngilizce*)
+4241	4	ALT	0	*Türkçe çevirisi*
+4249	4	KUNYE	7	Singapur Yüksek Mahkemesi (Genel Daire), DSQ v DSR \[2026] SGHC 67, 31.03.2026
+4251	4	ALT	0	*Orijinal metin (İngilizce*)
+4255	4	ALT	0	*Türkçe çevirisi*
+4259	4	KUNYE	7	Kenya İstinaf Mahkemesi, National Irrigation Authority v Satom SA, Civil Appeal E933 of 2023, \[2025] KECA 1472 (KLR), 12.09.2025
+4261	4	ALT	0	*Orijinal metin (İngilizce*)
+4265	4	ALT	0	*Türkçe çevirisi*
+4269	4	KUNYE	7	Bombay Yüksek Mahkemesi, Capacite Infraprojects Ltd v T. Bhimjyani Realty Pvt Ltd, 2023:BHC-OS:8307
+4271	4	ALT	0	*Orijinal metin (İngilizce*)
+4275	4	ALT	0	*Türkçe çevirisi*
+4279	4	ALT	0	*Orijinal metin (İngilizce*)
+4283	4	ALT	0	*Türkçe çevirisi*
+4287	4	KUNYE	7	Paris İstinaf Mahkemesi (Pôle 5 – Chambre 16), RG n° 20/17978, 31.05.2022
+4289	4	ALT	0	*Orijinal metin (Fransızca*)
+4293	4	ALT	0	*Türkçe çevirisi*
+4297	4	KUNYE	7	Singapur Temyiz Mahkemesi, BTN ve BTO v BTP ve BTQ \[2020] SGCA 105, 23.10.2020
+4299	4	ALT	0	*Orijinal metin (İngilizce*)
+4303	4	ALT	0	*Türkçe çevirisi*
+4307	4	KUNYE	7	Gana Yüksek Mahkemesi, Tieso Ghana Ltd v Euroget De-Invest SA \[2019] GHASC 38, Civil Appeal No. J4/34/2019, 24.07.2019
+4309	4	ALT	0	*Orijinal metin (İngilizce*)
+4313	4	ALT	0	*Türkçe çevirisi*
+4317	4	KUNYE	7	Namibya Yüksek Mahkemesi, Zillion Investment Holding (Pty) Ltd v SalzGossow (Pty) Ltd, SA 17/2017, \[2019] NASC 10, 17.04.2019
+4319	4	ALT	0	*Orijinal metin (İngilizce*)
+4323	4	ALT	0	*Türkçe çevirisi*
+4327	4	KUNYE	7	Singapur Temyiz Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation \[2015] SGCA 30
+4329	4	ALT	0	*Orijinal metin (İngilizce*)
+4333	4	ALT	0	*Türkçe çevirisi*
+4337	4	ALT	0	*Orijinal metin (İngilizce*)
+4341	4	ALT	0	*Türkçe çevirisi*
+4345	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Peterborough City Council v Enterprise Managed Services Ltd \[2014] EWHC 3193 (TCC), 10.10.2014
+4347	4	ALT	0	*Orijinal metin (İngilizce*)
+4351	4	ALT	0	*Türkçe çevirisi*
+4355	4	KUNYE	7	İsviçre Federal Mahkemesi, 1. Hukuk Dairesi, 4A_124/2014, 07.07.2014
+4361	4	ALT	0	*Türkçe çevirisi*
+4371	4	ALT	0	*Türkçe çevirisi*
+4375	4	KUNYE	7	Singapur Temyiz Mahkemesi, CRW Joint Operation v PT Perusahaan Gas Negara (Persero) TBK \[2011] SGCA 33
+4377	4	ALT	0	*Orijinal metin (İngilizce*)
+4381	4	ALT	0	*Türkçe çevirisi*
+4385	4	KUNYE	7	Filipinler Yüksek Mahkemesi, Hutama-RSEA Joint Operations, Inc. v Citra Metro Manila Tollways Corporation, G.R. No. 180640, 24.04.2009: *Orijinal metin (İngilizce*)
+4389	4	ALT	0	*Türkçe çevirisi*
+4393	4	ALT	0	*Orijinal metin (İngilizce*)
+4397	4	ALT	0	*Türkçe çevirisi*
+4401	4	ALT	0	*Orijinal metin (İngilizce*)
+4405	4	ALT	0	*Türkçe çevirisi*
+4411	4	KUNYE	7	ICC, Acciona Construcción S.A. ve diğerleri v Municipio del Distrito Metropolitano de Quito, ICC Dava No. 28376/AJP, nihai hakem kararı, 26.02.2026
+4413	4	ALT	0	*Orijinal metin (İspanyolca*)
+4417	4	ALT	0	*Türkçe çevirisi*
+4421	4	KUNYE	7	ICC, Micheletti Company Limited v Ministry of Youth and Sports of Ghana, ICC Dava No. 27732/CPB, kısmi hakem kararı, 08.03.2024
+4423	4	ALT	0	*Orijinal metin (İngilizce*)
+4427	4	ALT	0	*Türkçe çevirisi*
+4431	4	KUNYE	7	ICC, JV Copri Construction Enterprises W.L.L. ve diğerleri v Albanian Road Authority, ICC Dava No. 23998/MHM/HBH (C-24011/MHM/HBH), nihai hakem kararı, 01.09.2020
+4433	4	ALT	0	*Orijinal metin (İngilizce*)
+4437	4	ALT	0	*Türkçe çevirisi*
+4441	4	KUNYE	7	ICC, Grupo Unidos por el Canal S.A. ve diğerleri v Autoridad del Canal de Panamá (V – avans ödemeleri), ICC Dava No. 22588/ASM/JPA, nihai hakem kararı, 10.12.2018
+4443	4	ALT	0	*Orijinal metin (İngilizce*)
+4447	4	ALT	0	*Türkçe çevirisi*
+4451	4	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Ministry of Communications and Transport of Bosnia and Herzegovina, PCA Dava No. 2014-25, nihai hakem kararı, 24.07.2017
+4453	4	ALT	0	*Orijinal metin (İngilizce*)
+4457	4	ALT	0	*Türkçe çevirisi*
+4461	4	KUNYE	7	Romanya Ticaret ve Sanayi Odası nezdindeki Uluslararası Ticari Tahkim Divanı, Strabag AG ve Straco Grup SRL v Compania Naţională de Administrare a Infrastructurii Rutiere S.A., Dosya No. 173/2016, hakem kararı, 25.04.2017
+4463	4	ALT	0	*Orijinal metin (Rumence*)
+4467	4	ALT	0	*Türkçe çevirisi*
+8035	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Caresse Navigation Ltd v Zurich Assurances Maroc (The Channel Ranger) \[2014] EWCA Civ 1366
+8039	4	ALT	0	*Orijinal metin (İngilizce*)
+8043	4	ALT	0	*Türkçe çevirisi*
+8047	4	KUNYE	7	ABD Yüksek Mahkemesi, Vimar Seguros y Reaseguros, S.A. v. M/V Sky Reefer, 515 U.S. 528 (1995), 19.06.1995
+8051	4	ALT	0	*Orijinal metin (İngilizce*)
+8055	4	ALT	0	*Türkçe çevirisi*
+9025	4	KUNYE	7	Avrupa Birliği Adalet Divanı, Moldova Cumhuriyeti v Komstroy LLC, C-741/19, 02.09.2021
+9029	4	ALT	0	*Orijinal metin (İngilizce*)
+9033	4	ALT	0	*Türkçe çevirisi*
+9037	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Micula v Romanya \[2020] UKSC 5, 19.02.2020
+9041	4	ALT	0	*Orijinal metin (İngilizce*)
+9045	4	ALT	0	*Türkçe çevirisi*
+9049	4	KUNYE	7	Avrupa Birliği Adalet Divanı, Slowakische Republik v Achmea BV, C-284/16, 06.03.2018
+9053	4	ALT	0	*Orijinal metin (İngilizce*)
+9059	4	ALT	0	*Türkçe çevirisi*
+9067	4	KUNYE	7	ICSID, Tulip Real Estate and Development Netherlands B.V. v Türkiye Cumhuriyeti, ICSID Case No. ARB/11/28, İptal Komitesi kararı, 30.12.2015
+9075	4	ALT	0	*Orijinal metin (İngilizce*)
+9079	4	ALT	0	*Türkçe çevirisi*
+9083	4	KUNYE	7	ICSID, Kılıç İnşaat İthalat İhracat Sanayi ve Ticaret Anonim Şirketi v Türkmenistan, ICSID Case No. ARB/10/1, hakem kararı, 02.07.2013
+9089	4	ALT	0	*Orijinal metin (İngilizce*)
+9093	4	ALT	0	*Türkçe çevirisi*
+9097	4	KUNYE	7	ICSID, Saba Fakes v Türkiye Cumhuriyeti, ICSID Case No. ARB/07/20, hakem kararı, 14.07.2010
+9103	4	ALT	0	*Orijinal metin (İngilizce*)
+9107	4	ALT	0	*Türkçe çevirisi*
+9111	4	KUNYE	7	ICSID, Cementownia “Nowa Huta” S.A. v Türkiye Cumhuriyeti, ICSID Case No. ARB(AF)/06/2, hakem kararı, 17.09.2009
+9117	4	ALT	0	*Orijinal metin (İngilizce*)
+9121	4	ALT	0	*Türkçe çevirisi*
+9125	4	KUNYE	7	ICSID, Bayındır İnşaat Turizm Ticaret ve Sanayi A.Ş. v Pakistan İslam Cumhuriyeti, ICSID Case No. ARB/03/29, yetki kararı, 14.11.2005
+9131	4	ALT	0	*Orijinal metin (İngilizce*)
+9135	4	ALT	0	*Türkçe çevirisi*
+9139	4	KUNYE	7	ICSID, PSEG Global Inc. ve diğerleri v Türkiye Cumhuriyeti, ICSID Case No. ARB/02/5, yetki kararı, 04.06.2004
+9145	4	ALT	0	*Orijinal metin (İngilizce*)
+9149	4	ALT	0	*Türkçe çevirisi*
+9153	4	KUNYE	7	ICSID, Salini Costruttori S.p.A. ve Italstrade S.p.A. v Fas Krallığı, ICSID Case No. ARB/00/4, yetki kararı, 23.07.2001
+9163	4	ALT	0	*Türkçe çevirisi*
+=== yapi
+kod: kurumsal-tahkim-c8
+KONU: 30  KUNYE: 725  ALT: 70  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 483
+dosya: 66  bayt: 2150034  en büyük dosya: 42480
+tür: aym=5  bam=237  danistay=17  uyusmazlik=1  yabanci=32  yargitay=433
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 12 değişiklik, 9 kayıt

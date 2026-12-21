@@ -1,0 +1,107 @@
+Dosya        : Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_III.pdf
+Sayfa        : 336 (incelenen: 3–336) | Üretici: LibreOffice 24.2 | Başlık: Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi – Cilt III
+Metin        : sayfa başına ortanca 3133 karakter; yalnız görselden oluşan sayfa: 0/334
+Yer imi      : 34 (ilki s. 3: §1. HAKEMLER VE HAKEM KURULU)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×334
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §1. HAKEMLER VE HAKEM KURULU
+      13b → 2 [yer imi] |     21 | s.3: I. HAKEM SAYISI
+      12b → 3 [yer imi] |     14 | s.26: A. TÜRK MAHKEME KARARLARI
+    11.5b → 4 |    393 | s.3: Yargıtay HGK 2026/262 K.:
+Paragraf     : satır sonu boşluk %84, sağ kenara dayanan %85 → kip: space
+Örneklem (15 sayfa): 0 görsel, 1 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_III/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_III.md (1.1 MB)
+Sayfa aralığı: 3–336
+Başlıklar    : h1: 1, h2: 19, h3: 14, h4: 384 | paragraf: 2141 | liste maddesi: 0 | aralıktaki yer imi: 34
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 334, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×334
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–336
+Karakter (boşluksuz) : PDF 908383 | MD 908383
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 334 satır / 3904 karakter
+  üst/altbilgi: 'Sayfa # / #'×334
+PDF'te olup MD'de olmayan : 11 yer, 106 karakter
+MD'de olup PDF'te olmayan : 11 yer, 106 karakter
+Tek karakter farkı        : 188
+  EKSİK [10] …rinSayısıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …rinTayiniİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …rinTayiniİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …ımsızlığıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …ımsızlığıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …dırılmasıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …tirilmesiİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [9] …fsızlığıTBBTahkimMerkeziTahkim▶Kuralları (yer değiştirmiş)
+  EKSİK [9] …fsızlığıTBBTahkimMerkeziTahkim▶Kuralları (yer değiştirmiş)
+  EKSİK [9] …umsuzlukTBBTahkimMerkeziTahkim▶Kuralları (yer değiştirmiş)
+  EKSİK [9] …AtanmasıTBBTahkimMerkeziTahkim▶Kuralları (yer değiştirmiş)
+  FAZLA [10] …20–HakemlerinSayısıveSeçilmesi▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …m.21–TaraflarınBirdenÇokOlması▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …20–HakemlerinSayısıveSeçilmesi▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …eminTarafsızlığıveBağımsızlığı▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …eminTarafsızlığıveBağımsızlığı▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …ğ.)m.55–SorumsuzluğunSınırları▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …)m.23–HakemlerinDeğiştirilmesi▶(2026değ.) (yer değiştirmiş)
+  FAZLA [9] …erinTarafsızlığıveBağımsızlığı▶Kuralları (yer değiştirmiş)
+  FAZLA [9] …erinTarafsızlığıveBağımsızlığı▶Kuralları (yer değiştirmiş)
+  FAZLA [9] …–SorumluluğunSınırlandırılması▶Kuralları (yer değiştirmiş)
+  FAZLA [9] …ım.15–HakemlerinDeğiştirilmesi▶Kuralları (yer değiştirmiş)
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0440
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+369	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Jivraj v Hashwani \[2011] UKSC 40, 27.07.2011
+373	4	ALT	0	*Orijinal metin (İngilizce*)
+377	4	ALT	0	*Türkçe çevirisi*
+1529	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Jivraj v Hashwani \[2011] UKSC 40, 27.07.2011
+1533	4	ALT	0	*Orijinal metin (İngilizce*)
+1537	4	ALT	0	*Türkçe çevirisi*
+2673	4	KUNYE	7	Kanada British Columbia Yüksek Mahkemesi, Fotmer Corporation, S.A. v. Tilray Brands, Inc., 2023 BCSC 1323, 27.06.2023 (CISG-online No. 6425)
+2677	4	ALT	0	*Orijinal metin (İngilizce*)
+2681	4	ALT	0	*Türkçe çevirisi*
+2685	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Halliburton Company v Chubb Bermuda Insurance Ltd \[2020] UKSC 48, 27.11.2020
+2689	4	ALT	0	*Orijinal metin (İngilizce*)
+2693	4	ALT	0	*Türkçe çevirisi*
+2697	4	KUNYE	7	ABD Yüksek Mahkemesi, Commonwealth Coatings Corp. v. Continental Casualty Co., 393 U.S. 145 (1968)
+2701	4	ALT	0	*Orijinal metin (İngilizce*)
+2705	4	ALT	0	*Türkçe çevirisi*
+3383	4	KUNYE	7	Singapur Temyiz Mahkemesi, DJO v DJP \[2025] SGCA(I) 2
+3387	4	ALT	0	*Orijinal metin (İngilizce*)
+3393	4	ALT	0	*Türkçe çevirisi*
+3399	4	KUNYE	7	Kanada British Columbia Yüksek Mahkemesi, Fotmer Corporation, S.A. v. Tilray Brands, Inc., 2023 BCSC 1323, 27.06.2023 (CISG-online No. 6425)
+3403	4	ALT	0	*Orijinal metin (İngilizce*)
+3407	4	ALT	0	*Türkçe çevirisi*
+3411	4	KUNYE	7	Avrupa İnsan Hakları Mahkemesi, BEG S.p.A. v İtalya, Başvuru No. 5312/11, 20.05.2021
+3415	4	ALT	0	*Orijinal metin (İngilizce*)
+3421	4	ALT	0	*Türkçe çevirisi*
+3427	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), W Ltd v M SDN BHD \[2016] EWHC 422 (Comm)
+3431	4	ALT	0	*Orijinal metin (İngilizce*)
+3439	4	ALT	0	*Türkçe çevirisi*
+3739	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Cofely Ltd v Bingham \[2016] EWHC 240 (Comm)
+3743	4	ALT	0	*Orijinal metin (İngilizce*)
+3751	4	ALT	0	*Türkçe çevirisi*
+4543	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), P v Q \[2017] EWHC 194 (Comm)
+4547	4	ALT	0	*Orijinal metin (İngilizce*)
+4551	4	ALT	0	*Türkçe çevirisi*
+4677	4	KUNYE	7	Avrupa İnsan Hakları Mahkemesi, Ali Rıza ve Diğerleri v Türkiye, Başvuru No. 30226/10 ve diğer 4 başvuru, 28.01.2020
+4681	4	ALT	0	*Orijinal metin (İngilizce*)
+4687	4	ALT	0	*Türkçe çevirisi*
+=== yapi
+kod: kurumsal-tahkim-c3
+KONU: 34  KUNYE: 360  ALT: 24  GOVDE: 0
+metinsiz künye: 0  konu notu: 15  tekrar (tekrar_sira > 0): 155
+dosya: 50  bayt: 1181820  en büyük dosya: 47034
+tür: aym=3  bam=95  danistay=8  ilk-derece=1  uyusmazlik=2  yabanci=12  yargitay=239
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 12 değişiklik, 10 kayıt

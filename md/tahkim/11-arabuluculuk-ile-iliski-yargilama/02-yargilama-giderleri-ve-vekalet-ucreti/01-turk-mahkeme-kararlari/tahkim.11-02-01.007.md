@@ -65,7 +65,7 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenle davacı 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103843300)
 
-Davacılar vekili dava dilekçesinde; zorunlu trafik sigortası olmayan motosikletin, davacıların desteğinin sürücüsü olduğu bisiklet ile çarpmasıyla oluşan 19.05.2021 tarihli trafik kazası sonucunda gerçekleşen ölüm nedeniyle davacıların destekten yoksun kaldıklarını iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı ... için 5.000,00 TL, davacı Kamil için 3.000,00 TL ve ...için 3.000,00 TL olmak üzere toplam 11.000,00 TL tazminatın avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle taleplerini toplam 189.783,67 TL'ye yükseltmiştir.
+Davacılar vekili dava dilekçesinde; zorunlu trafik sigortası olmayan motosikletin, davacıların desteğinin sürücüsü olduğu bisiklet ile çarpmasıyla oluşan 19.05.2021 tarihli trafik kazası sonucunda gerçekleşen ölüm nedeniyle davacıların destekten yoksun kaldıklarını iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı ... için 5.000,00 TL, davacı ... için 3.000,00 TL ve ...için 3.000,00 TL olmak üzere toplam 11.000,00 TL tazminatın avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle taleplerini toplam 189.783,67 TL'ye yükseltmiştir.
 
 …
 

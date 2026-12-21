@@ -180,7 +180,7 @@ SONUÇ : Borçlu vekilinin temyiz isteminin kabulü ile Mahkeme kararının yuka
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043594500)
 
-Davacı vekili, müvekkili şirket ile Hüseyin, Nusret ve ... arasında Mün'akid 16.10.2007 tarihli ortaklık sözleşmesi ve 29.02.2008 tarihli Ortaklık Ek Sözleşmesinin "L. İhtilaflar " maddesinin 2.
+Davacı vekili, müvekkili şirket ile ..., ... ve ... arasında Mün'akid 16.10.2007 tarihli ortaklık sözleşmesi ve 29.02.2008 tarihli Ortaklık Ek Sözleşmesinin "L. İhtilaflar " maddesinin 2.
 
 …
 

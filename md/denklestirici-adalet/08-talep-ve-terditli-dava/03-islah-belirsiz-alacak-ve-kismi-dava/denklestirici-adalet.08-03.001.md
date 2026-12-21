@@ -124,7 +124,7 @@ Davacılar; davalı ile imzaladıkları 03.06.1986 tarihli harici taşınmaz sat
 
 …
 
-Davalı; davaya konu edilen 03.06.1986 tarihli taşınmaz satış sözleşmesinin geçersiz olması nedeniyle, tapu iptal ve tescil talebinde bulunulamayacağını, yine davacılardan Ömer'in taşınmazdaki hissesini üçüncü şahsa sattığını, alıcı sıfatını kaybettiğinden alacak isteminde de bulunamayacağını savunarak, davanın reddini istemiştir.
+Davalı; davaya konu edilen 03.06.1986 tarihli taşınmaz satış sözleşmesinin geçersiz olması nedeniyle, tapu iptal ve tescil talebinde bulunulamayacağını, yine davacılardan ...'in taşınmazdaki hissesini üçüncü şahsa sattığını, alıcı sıfatını kaybettiğinden alacak isteminde de bulunamayacağını savunarak, davanın reddini istemiştir.
 
 …
 

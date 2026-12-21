@@ -125,7 +125,7 @@ SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yuk
 
 Davacı vekili, müvekkili banka bünyesinde birleştirilen Toprakbank A.Ş. ile dava dışı Vemaş Giyim San. ve Tic. Ltd. Şti. arasında genel kredi sözleşmesi imzalandığını, davalıların sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, kredi borçlarının ödenmemesi üzerine hesabın kat edildilip, icra takibi başlattıklarını, takibe haksız yere itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
-Davalılar Hüseyin ve Rıdvan vekili; davanın 15 yıl öncesine dayanan bir kredi ilişkisinden kaynaklandığını, müvekkillerinin krediye 1998 yılında kefil olduğunu, alacağın zamanaşımına uğradığını, teminat altına alınan borcun icra yoluyla satışa çıkarılan menkuller ödenerek borçlarının kapandığını, faiz talebinin fahiş ve dayanaktan yoksun olduğunu, ihtarnamenin müvekkillerine tebliğ edilmediğini, savunarak davanın reddine karar verilmesini talep etmiştir.
+Davalılar ... ve ... vekili; davanın 15 yıl öncesine dayanan bir kredi ilişkisinden kaynaklandığını, müvekkillerinin krediye 1998 yılında kefil olduğunu, alacağın zamanaşımına uğradığını, teminat altına alınan borcun icra yoluyla satışa çıkarılan menkuller ödenerek borçlarının kapandığını, faiz talebinin fahiş ve dayanaktan yoksun olduğunu, ihtarnamenin müvekkillerine tebliğ edilmediğini, savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
 

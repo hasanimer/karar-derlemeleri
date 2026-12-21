@@ -1,0 +1,213 @@
+---
+derleme: "Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi — Cilt VI"
+kod: kurumsal-tahkim-c6
+surum: "Cilt VI"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "§6. TAHKİMLE BAĞLANTILI DAVALARDA YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ"
+  - "I. TAHKİM İTİRAZI ÜZERİNE VERİLEN KARARLARDA YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ"
+bolum: "06-01"
+parca: "9/12"
+sira: "3893-3908"
+karar_sayisi: 16
+onceki: "kurumsal-tahkim-c6.06-01.008.md"
+sonraki: "kurumsal-tahkim-c6.06-01.010.md"
+kaynak_pdf: "https://drive.google.com/file/d/1WOEFwWqJ_DUD58RPUPN-SQ_69IFOu2EU/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# I. TAHKİM İTİRAZI ÜZERİNE VERİLEN KARARLARDA YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ
+
+> Av. Hakan Dimdik, "Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi — Cilt VI" › §6. TAHKİMLE BAĞLANTILI DAVALARDA YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › I. TAHKİM İTİRAZI ÜZERİNE VERİLEN KARARLARDA YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ · parça 9/12 · sıra 3893-3908. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+## Yargıtay 13. HD 2014/23087 K.
+
+Davacı avukat, davalı G.. A..’nin (GTİ), Türkiye Odalar ve Borsalar Birliği (TOBB) Tahkim Divanında görülmüş olan, P.. Ofisi…A.Ş. tarafından GTİ aleyhine açılan 2010/1 numaralı tahkim davasında, GTİ tarafından S..…A.Ş. aleyhine açılan 2010/2 numaralı tahkim davasında ve Setur…A.Ş. tarafından GTİ aleyhine açılan 2010/2 numaralı tahkim davasına ilişkin karşı davada, sahibi olduğu Çekinmez Hukuk Bürosundan avukatlık hizmeti aldığını, hukuk bürosu olarak, davalı şirketi tahkim davalarında başarı ile temsil ederek, söz konusu davaların GTİ lehine sonuçlanmasını sağladıklarını, taraflar arasında yazılı ücret sözleşmesi bulunmadığından, Avukatlık Kanununun (AK) 164.
+
+…
+
+Mahkemece, 4.6.2013 tarihli bilirkişi raporu hükme esas alınarak, “taraflar arasındaki sözleşmede her ne kadar dava ve işlerin, konularının içeriklerine göre taraflarca değerlendirilerek, karşılıklı mutabık kalınması halinde ayrıca ücretlendirileceği belirtilmiş ise de, tahkim davaları için ücret belirlenmemesinde, davacı avukatın bir kusurunun bulunmadığı, davacının, söz konusu her iki tahkim davası yönünden vermiş olduğu hukuki yardım için Avukatlık Yasasının 164/4. maddesi gereğince ücrete hak kazandığı, anılan yasada, ücretin müddeabihin %10 ile %20'si arasındaki bir oranda belirlenmesi gerektiği belirtilmişse de, davacının talebinin %10 taban miktardan olduğu, buna göre yapılan hesaplamada, davacının tahkim davaları nedeniyle, 1.456.035 TL ve 1.478.23,00 Euro ( TL karşılığında toplam 4.725.738,90 TL) vekalet ücreti alacağının bulunduğu” belirtilmek suretiyle, davanın kabulüne, takibe yapılan itirazın iptaline, asıl alacak (1.456.035 TL ve 1.478.23,00 Euro) üzerinden hesaplanacak %20 inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm, davalı şirket tarafından temyiz edilmiştir.
+
+…
+
+O halde somut olayda da, taraflar arasındaki sözleşme ilişkisi bütün olarak değerlendirip, dava konusu uyuşmazlığın da, sözleşmenin 2.2.maddesindeki özel düzenleme esas alınarak çözümlenmesi gereklidir. Hemen belirtmek gerekir ki, söz konusu tahkim davalarını takip edip sonuçlandıran davacı avukatın, vekalet ücretine hak kazandığı tartışmasızdır. Ne var ki, gerek danışmanlık sözleşmesinin gerekse bu sözleşmenin 2.2.maddesindeki özel düzenlemenin gereğini yerine getirmeyen, davalı müvekkiline ücret konusunda bilgi ve hesap verip, olası bir mutabakat sağlamayan davacının, edimlerini ve vekalet sözleşmesinden kaynaklanan yükümlülüklerini yerine getirmemiş olmasının, kendi lehine sonuçlar doğurması kabul edilemeyeceğinden, mahkemece, söz konusu tahkim davalarında davacı avukatın, davalıya sağladığı hukuki yardım nedeniyle sarf etmiş olduğu emek ve mesaisine karşılık, hak ve nesafete göre alması gereken vekalet ücreti tespit edilip, tespit edilecek bu miktar üzerinden hüküm kurulması gerekirken, yazılı şekilde hüküm tesisi, usul ve yasaya aykırı olup, bozmayı gerektirir.
+
+…
+
+SONUÇ : 1. bentte açıklanan nedenlerle, temyiz edilen hükmün BOZULMASINA …
+
+## Yargıtay 17. HD 2014/2534 K.
+
+Davacı vekili başvuru dilekçesinde, davacıya ait evin 23.11.2011 tarihinde Van’da meydana gelen depremde hasar görerek yıkıldığını, sigorta şirketine yapılan başvuruya rağmen ödemenin yapılmadığını belirterek 80.850 TL. tazminatın hasar tarihinden işleyecek faizi ile tahsilini talep etmiştir.
+
+Davalı vekili, olay tarihini kapsayan poliçenin bulunmadığını, davanın reddini savunmuştur.
+
+…
+
+Dava konusu olayda davacının zararı, sigorta şirketine ihbar etmesinden sonra sigorta şirketi tarafından yapılan görevlendirme üzerine ekspertiz çalışması yapılmış, 16.5.2012 tarihinde ekspertiz raporu düzenlenmiştir. Davalı sigorta şirketi raporun düzenlendiği tarih itibariyle hasar miktarını öğrenmiş ve raporlara itiraz olmadığı için tazminat miktarı kesinleşmiş olup sigorta şirketinin tazmin borcu doğmuştur. Davalının temerrüt tarihi ise poliçe genel şartlarının B-4maddesine göre eksper raporunun düzenlendiği tarihinden bir ay sonraki tarih olup bu tarihten itibaren temerrüt faizinden sorumlu tutulması gerekirken yazılı şekilde dava tarihinden itibaren faiz uygulanması doğru değil bozma nedenidir.2-5684 sayılı Sigortacılık Kanunu'nun 30/17. maddesi “Talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti, Avukatlık Asgarî Ücret Tarifesinde belirlenen vekalet ücretinin beşte biridir” hükmünü, karar tarihindeki Avukatlık Asgari Ücret Tarifesi'nin “Tahkimde Ücret” başlıklı 16. maddesi ise “Hakem önünde yapılan her türlü hukuki yardımlarda da bu Tarife hükümleri uygulanır” hükmünü içermektedir.
+Davacının talebi yönünden tam kabul sözkonusu olduğu ve Sigortacılık Kanunu'nun 30/17. maddesinin kısmen veya tamamen reddedilen talep bakımından davalı lehine hükmedilecek vekalet ücreti için uygulanması gerektiği gözönüne alınarak AAÜT'nin 12. maddesi gereğince tam nispi vekalet ücretine hükmedilmesi gerekirken, 1/5 oranında vekalet ücretine hükmedilmesi de doğru görülmemiştir.
+
+…
+
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile Sigorta Tahkim Komisyonu tarafından verilen kararın 4. bendindeki "dava tarihinden işleyecek kanuni faizi ile" ibaresinin çıkartılarak yerine "temerrüt tarihi olan 17.06.2012 tarihinden itibaren işleyecek kanuni faizi ile" ibaresinin yazılmasına, 2 numaralı bentte açıklanan nedenlerle tahkim komisyonu kararının 5.bendinde yazılı "Sigortacılık Kanunu'nun m.30/f.17 hükmü uyarınca takdiren 1.243 TL. avukatlık ücretinin" ibaresinin çıkartılarak yerine "8.518 TL. vekalet ücretinin" ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA …
+
+## Yargıtay 17. HD 2013/14603 K.
+
+Davacı vekili, müvekkillerinin murisi ...'ın sürücüsü olduğu aracın karıştığı 15.02.2012 tarihli kazada murisin vefat ettiğini ileri sürerek, ıslah dilekçesi ile eş ... için 111.267,85 TL, çocuk ... için 3.969,06 TL olmak üzere toplam 115.236,91 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
+
+Davalı vekili, müteveffanın sigortalı aracın sürücüsü olduğunu, %100 kusuruyla kazanın meydana geldiğini, tazminatın teminat kapsamında olmadığını savunarak talebin reddini istemiştir.
+
+…
+
+Mahkemece 30.04.2013 tarihli ek karar ile 6100 sayılı HMK'nın 439/1 maddesi gereğince Hakem kararlarına karşı yalnızca iptal davası açılabileceği gerekçesiyle temyiz talebinin reddine karar verilmiş ise de; bu karar usul ve yasaya uygun değildir.
+
+…
+
+5684 sayılı Sigortacılık Kanunu'nun 30/17. maddesi “Talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti, Avukatlık Asgarî Ücret Tarifesinde belirlenen vekalet ücretinin beşte biridir” hükmü ile talebin kısmen ya da tamamen reddi halinde davacı aleyhine hükmedilecek vekalet ücreti yönünden düzenleme getirilmiş olup, davacı lehine hükmolunacak vekalet ücretinin karar tarihindeki Avukatlık Asgari Ücret Tarifesi'nin “Tahkimde Ücret” başlıklı 16. maddesinde düzenlenen “Hakem önünde yapılan her türlü hukuki yardımlarda da bu Tarife hükümleri uygulanır” hükmü göz önüne alınarak AAÜT'nin 12. maddesi gereğince tam nispi vekalet ücreti olması gerekirken, 1/5 oranında vekalet ücretine hükmedilmesi ve ihtiyari dava arkadaşı davacılar ... ve ... lehine hükmolunan tazminat miktarları üzerinden ayrı ayrı vekalet ücretine hükmolunması gerekirken tek vekalet ücretine hükmolunması bozma nedeni ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK'nın geçici 3/II. maddesi delaletiyle 1086 sayılı HMUK'nın 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+
+…
+
+Açıklanan yasal düzenlemeler, bilimsel görüşler ve yargı kararları karşısında davalının temyiz itirazının kabulü ile uyuşmazlık hakem kurulu kararının davalı yararına bozulmasına karar verilmesi gerekirken davalının temyiz itirazının reddi ile uyuşmalık hakem kurulu kararının onanmasına ilişkin sayın çoğunluk görüşüne karşıyım.
+
+## Yargıtay 15. HD 2011/2149 K.
+
+Hakem kararının bozulması üzerine yeni seçilen hakemlerin bakacakları dava, eski hakemlerde açılmış olan davanın devamıdır. Bu durum dikkate alınarak yargılama giderlerinden olan vekâlet ücretinin Avukatlık Asgari Ücret Tarifesi uyarınca hakemlerce hüküm altına alınması gerekir. Daire'mizin 25.11.2008 tarihli bozma ilâmı üzerine seçilen hakem heyetince görülen davanın, bozma ilâmından önceki hakem heyetinde görülen davanın devamı olduğu dikkate alınmaksızın, sanki iki ayrı dava varmışcasına bozma ilâmından önceki hakem heyetince verilen karar için de ayrı bir vekâlet ücretine hükmedilmesi de usul ve yasaya aykırı olmuştur.
+
+Kararın bu nedenlerle bozulması gerekir ise de, bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK'nın 438/VII. maddesi uyarınca hakem kararının düzeltilerek onanması uygun bulunmuştur.
+
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı yüklenici iş ortaklığının sair temyiz itirazlarının reddine, 2. bent uyarınca hakem kararının hüküm fıkrasının 10. bendi ile 13. bendinin karardan çıkartılmasına, 3. bentte açıklanan nedenlerle hakem kararının hüküm fıkrasının 12. bendinin karardan çıkartılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
+
+## Yargıtay 15. HD 2009/6133 K.
+
+Bu durumda hakemlerce yüklenicinin kâr kaybına ilişkin zarar tutarı olarak talep ettiği reddedilen 341.908,06 TL üzerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince davada kendisini vekille temsil ettiren davalı ve birleşen dosyada davacı iş sahibi yararına vekâlet ücreti takdir edilmesi gerekir. Çünkü hakemler yargılama gideri ve bu arada avukatlık ücretine de hükmetmekle mükelleftir (HUMK.m.530/III). Hakem kararlarında da yargılama giderleri davada haksız çıkan tarafa yükletilir (HUMK.m.417/I.). Bu sebeple davalı ve birleşen dosyada davacı iş sahibi yararına avukatlık ücretine hükmedilmemiş olması doğru olmamış ve kararın belirtilen nedenle bozulması gerekmiş ise de, düşülen bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+
+SONUÇ:Yukarıda 1. bendde yazılı nedenlerle davalı ve birleşen davada davacı iş sahibinin sair temyiz itirazlarının reddine, 2. bendde açıklanan sebeplerle hakem kararının hüküm fıkrasına 7. bent olarak “yüklenici şirketin reddedilen kâr kaybı istemi olan 341.908,06 TL üzerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 21.176,32 TL vekâlet ücretinin davacı ve birleşen dosyada davalı yükleniciden alınarak davalı ve birleşen dosyada davalı iş sahibine verilmesine” cümlesinin yazılmasına ve kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
+
+## Yargıtay 15. HD 2006/5373 K.
+
+Dosyadaki bilgilere, toplanan delillere, sözleşme ve yasa hükümlerine, hakemlerce yapılan yargılama sonucunda verilen kararda bir isabetsizlik bulunmamasına göre davalı idarenin tüm, davacı yüklenicinin ise aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiştir.
+
+Hakem heyetince 29.03.2006 tarihinde oyçokluğu ile tesis edilen kararda dava şartlarından olan davacının dava ehliyetinin bulunmaması nedeniyle davanın reddine karar verilmiş, davada talep edilen miktar üzerinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca davalı yararına nispî vekalet ücretine hükmedilmiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 7. maddesi uyarınca davanın dinlenebilmesi için kanunlarda öngörülen şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde davanın görüldüğü mahkemeye göre tarifenin 2. kısmının 2. bölümünde yazılı miktarları geçmemek üzere 3. kısımda yazılı Avukatlık ücretine hükmolunur. Dava aktif dava husumeti yönünden reddedildiğine göre tarifenin yukarıda zikredilen hükmü gereği davalı yararına 400 milyon TL (400,00 YTL) maktu vekalet ücretine hükmedilmesi gerekirken nispî vekalet ücretine hükmedilmesi doğru olmamış, hakem kararı bu nedenle bozmayı gerektirmiştir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK.nun 438/VII. maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
+
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı idarenin tüm, davacı yüklenici şirketin ise diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle 29.03.2006 günlü hakem kurulu kararının 2.bendinde yer alan “100.914 YTL” rakamının hüküm fıkrasından çıkartılmasına, yerine “400,00 YTL” rakamının yazılmasına, hakem kararının düzeltilmiş bu şekli ile ONANMASINA …
+
+## İstanbul BAM 43. HD 2026/1059 K.
+
+İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " HMK madde 84 ve devamı maddelerde düzenlenen teminat, hukuki nitelik açısından HMK madde 114/1-ğ’de açıkça belirtildiği gibi bir ilk itiraz değil dava şartıdır. Dava şartları mahkeme tarafından esas hakkında incelemeye girişmeden önce araştırılır ve dava şartlarının varlığı tespit edildikten sonra esas hakkında tahkikata başlanılır.
+
+…
+
+Ayrıca, yabancı mahkeme kararlarının tanınmasına ve tenfizine ilişkin davalar eda davası değil, tespit davası niteliğinde olup, hakem kararlarının tenfizi davalarında nispi harç alınacağına dair bir düzenleme de bulunmadığından, maktu haç alınması ve davacı yararına maktu vekalet ücretine hükmedilmesi gerekir.(Yargıtay 11. HD'nin 30.06.2025 Tarih ve 2024/6571 E. - 2025/4681 K. sayılı kararı; Yargıtay 11. HD'nin 12/03/2023 Tarih ve 2023/137 E. - 2024/2004 K. sayılı kararı; Yargıtay 11. HD'nin 17.01.2024 Tarih ve 2022/3968 E. - 2024/365 K. sayılı kararı). Bu hususlar nazara alınarak davalının lehine hükmedilmesi muhtemel vekalet ücreti, davalının yapması muhtemel kanun yolu giderleri ve bu aşamaya kadar yaptığı giderleri karşılayacak şekilde HMK'nın 87. maddesine uyarınca yabancılık teminatının takdir edilmesi gerekir. İlk derece mahkemesince anılan bu hususlar gözetilmeksizin yabancılık teminatının belirlenmesi ve sonucunda teminatın yatırılmaması nedeniyle davanın dava şartı yokluğu nedeniyle reddine karar verilmesi doğru görülmemiştir.
+
+…
+
+Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
+
+## İstanbul BAM 45. HD 2026/953 K.
+
+Davalı vekili cevap dilekçesinde özetle; davacı tarafından dava dilekçesinde sadece davacının alacağından söz edildiğini, aynı Hakem Heyeti tarafından verilen davalı alacaklarından bahsedilmediğini, Hakem Heyeti kararında davalının da alacağına karar verildiğini, bu alacak kalemlerinin takas ve mahsubunun gerekeceğinin açık olduğunu, İstanbul Anadolu 16. İcra Hukuk Mahkemesinin 2016/901 Esas sayılı dosyasında takas mahsup davası açıldığını, alınan bilirkişi raporunda dava tarihi itibariyle işlemiş faiz ve masraflar da dahil olmak üzere davacının 599.465,02 TL bakiye alacağı kaldığının belirlendiğini, davanın devam ettiğini, bu davanın sonucunun beklenmesi gerektiğini, …
+
+…
+
+İstanbul 16. İcra Hukuk Mahkemesinin 2016/901 Esas 2022/744 Karar sayılı dosyası incelendiğinde ise her iki icra dosyasındaki alacakların takas mahsup istemi tarihi itibariyle hesaplanması gerektiğinden hesap bilirkişisince sunulan 28.09.2022 tarihli bilirkişi raporunda; dava tarihi itibari ile Hakem Heyeti kararında belirtilen ve yasa gereği takas edilemeyecek olan ilam vekalet ücretleri dışında kalan alacaklar yönünden yapılan karşılaştırma sonucunda davacının takas beyanında bulunduğu dava tarihi temel alındığında, davacının takasa konu edilebilecek toplam takas alacaklarının 1.602.175,31 TL olduğu, buna karşın davalının, yine takas beyanını ileri sürdüğü dava tarihindeki alacağının 1.002.710,29 TL olduğu, buna göre takas tarihinde davacının, davalıdan 599.465,02 TL alacaklı kaldığı sonucuna varılmıştır.
+
+## Ankara BAM 35. HD 2026/659 K.
+
+Davalı vekili cevap dilekçesinde; davalıya ait ... plakalı özel amaçlı (kamyon-kurtarıcı) ... şahıs şirketi üzerinden ticari olarak işlettiğini, 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre, tüketici, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi, mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade ettiğini, 6502 sayılı Kanun'un 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngördüğünü, görevli mahkemenin Asliye Ticaret Mahkemesi olduğunu bildirerek, öncelikle davanın tüketici işlemi olmaması sebebiyle davanın görevsizlik nedeniyle reddine, sayın Mahkeme aksi kanaatte ise haksız ve hukuka aykırı davanın reddi ile yapılan takibin haksız ve kötü niyetli olduğu gözönünde bulundurularak davacı aleyhine %20’den aşağı olmamak üzere kötü niyet tazminatına karar
+verilmesini talep etmiştir.
+
+…
+
+Mahkemece, davacı tarafın davaya konu aracı (G) sınıfı sürücü belgesi ile kullanılması gerektiğini ileri sürerek eldeki davayı açtığı, Mahkemece davaya konu aracın hangi tür sürücü belgesi ile kullanılabileceği konusunda Ankara İl Emniyet Müdürlüğüne müzekkere yazıldığı, anılan kurumdan gelen 18/12/2024 tarihli yazı ile davaya konu ... plakalı aracın (C) sınıfı sürücü belgesi ile kullanılabileceğinin belirtildiği, 13/03/2025 tarihli bilirkişi raporunda da davaya konu "özel amaçlı kurtarıcı" tescilli aracın (C) sınıfı sürücü belgesi ile kullanılabileceği dava konusu kazada araç sürücüsü ...'nın sürücü belgesinin (C) sınıfı olduğunun beyan edildiği, sigortalı aracın davaya konu kaza tarihindeki sürücüsü ...'nın sürücü belgesi yeterliliğine sahip olduğu, ZMMS genel şartlarına aykırılık bulunmadığı gerekçesiyle; "1-Davanın reddine, 2-Koşulları oluşmadığından davalı tarafın kötü niyet tazminatı isteminin reddine," karar verilmiştir.
+
+…
+
+Davacı ... Sigorta Şirketi vekili istinaf dilekçesinde; yerel mahkeme tarafından hükme esas alınan bilirkişi raporunda, dava konusu araca ilişkin olarak yalnızca İl Emniyet Müdürlüğü tarafından sunulan 18/12/2024 tarihli yazı dikkate alınarak değerlendirme yapıldığını, araç ağırlığı bakımından (C) sınıfı sürücü belgesinin yeterli olduğunun ifade edildiği, ne var ki, ilgili yazıda sadece idari bir tespit yapılmış olduğunu, söz konusu aracın gerçek, güncel ve fiilî ağırlığına yönelik herhangi bir bilimsel inceleme veya teknik ölçüm gerçekleştirilmediğini, buna ek olarak, Mahkemece davalı lehine vekalet ücretine hükmedilmiş olmasının da usul ve esas yönünden hatalı olduğunu ileri sürerek, kararın kaldırılmasını istemiştir.
+
+…
+
+Karayolları Trafik Yönetmeliğinin 75. maddesinde sürücü belgelerinin sınıfları düzenlenmiş olup, 85. maddesinde ise, “Araçların Sürülmesinde Yetki Durumu” düzenlenmiştir. Anılan madde uyarınca çekicinin (C) sınıfı ehliyetle kullanılabileceği, ret vekalet ücretinde bir hata bulunmadığı anlaşılmakla kararın usul ve esas yönünden hukuka uygun olmasına göre, davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
+
+…
+
+Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
+
+## Ankara BAM 35. HD 2026/528 K.
+
+Davacı vekili dava dilekçesinde; 19/08/2022 tarihinde davacı tarafından ZMMS poliçesi ile sigortalı olan, davalıya ait ve dava dışı ...’nın yönetimindeki minibüsün seyri sırasında dava dışı ... Grup Müh. Ltd.
+
+…
+
+Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
+
+…
+
+Mahkemece, davanın kısmen kabulü ile, davalı borçlunun Ankara 2. Genel İcra Müdürlüğü'nün 2024/5101 Esas sayılı icra takibine yaptığı 30/01/2024 tarihli itirazının 59.000,00 TL'lik bölümünün iptali ile takibin 59.000,00 TL asıl alacak ve 2.348,27 TL işlemiş faizi yönünden devamına, takipten sonra asıl alacağa 3095 sayılı Kanun'un 2/2. maddesinde belirtilen şekilde değişen oranlarda avans faizi uygulanmasına, fazlaya ilişkin itirazın iptali isteminin reddine karar verilmiş, karar davacı vekili ve davalı vekili tarafından süresi içinde ayrı ayrı istinaf edilmiştir.
+
+…
+
+Yukarıda belirtilen hukuki ve fiili durumlar ışığında, tahkim yargılamasında yapılan yargılama giderleri ve sair masraftan davalının sorumlu olduğu da nazara alınarak mahkemece, yargılama giderinin yapılmasına davacının kendi kusuruyla sebebiyet vermesi hali dışında yargılama gideri, vekalet ücreti, faiz vs. giderlerini de rücu edilebileceğinin gözetilmesi gerektiği nazara alınarak davaya konu icra dosyasında ödemeye esas kapak hesabı alınarak bilirkişiden ek rapor alınmasıyla sonucuna göre karar verilmesi gerekirken yazılı şekilde eksik inceleme ile karar verilmesi yerinde görülmemiştir.
+
+## Ankara BAM 31. HD 2026/259 K.
+
+Davacı vekili; Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
+
+…
+
+Taraf vekillerinin iş bu kararı istinafı üzerine Ankara BAM 31. HD nin 20/11/2025 tarih ve 2025/73E. 2025/1007K.Sayılı ilamıyla;" Taraflar arasında 09/10/2018 tarihinde hidroelektrik santralin bir kısım bölümlerinin yapımına dair sözleşme imzalanmıştır. Sözleşmenin 18.2 maddesinde taraflar arasındaki uyuşmazlıkların Viyana federal Ekonomik Ticaret Odası Tahkim kurallarına göre çözümleneceği düzenlemesine yer verilmiş, söz konusu bu hüküm de dava şartı olarak öngörülmüştür. Davalı yüklenici tahkim şartı doğrultusunda tahkime başvurmuş, Viyana Tahkim Merkezince yetkisizlik kararı verilerek, davacı iş sahibi lehine yargılama giderlerine hükmedilmiş, karar 23/04/2024 tarihinde kesinleşmiştir. Davacı iş bu kararın tanıma ve tenfizi istemiyle iş bu davayı açmıştır.
+
+## İstanbul BAM 8. HD 2026/191 K.
+
+Sigortası (...) Genel Şartlarının "zarar görenlerin haklarının saklı tutulması ve sigortacının sigortalıya rücu hakkı" başlıklı B.4/f bendinde "Bedeni hasara neden olan trafik kazalarında sigortalının veya eylemlerinden sorumlu olduğu kişilerin, tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere, olay yerini terk etmesi veya kaza tutanağı, alkol raporu vb. kazanın oluş koşullarına ilişkin gereken belgelerin düzenlenmesi yükümlülüğüne aykırı davranması halinde" düzenlemesine yer verilmiş olup, düzenleme ile olay yerini terk etmenin münhasıran rücu sebebi olduğu hüküm altına alınmıştır.Dairemizin artık yerleşik hale gelen uygulamaları da bu yöndedir.Somut olayda, sigortalı araç sürücüsünün kazadan sonra olay yerinden ayrıldığı, görevli polis memurları tarafından tutulan tutanakta da sigortalı araç sürücüsünün olay yerini terk ettiği yönünde tespit bulunduğu, davalı tarafça resmi belge niteliğindeki tutanağın aksinin dosya kapsamındaki bilgi ve belgelerle ispat edilemediği, olay yerini can güvenliği sebebiyle terk ettiğini iddia eden araç sürücüsünün bu iddiasını yalnızca ceza yargılamasında soruşturma
+aşamasındaki ifadesinde beyan ettiği, ancak bir delil sunmadığı, kovuşturma aşamasındaki beyanında ise bu hususa değinmediği, bu suretle sürücünün olay yerini terk ettiğinin sabit olduğu anlaşılmış olup, ilk derece mahkemesinin bu husustaki kabulü yerinde bulunmuştur.Ancak, hak sahibinin zararını karşılayan davacı sigorta şirketinin, rücuya esas ödemenin Sigorta Tahkim Komisyonu kararına dayanması hâlinde; hüküm altına alınan tazminat ile bu tazminata Sigorta Tahkim Komisyonu kararının kesinleştiği tarihe kadar işleyecek faiz, dava için yapılan yargılama gideri ve vekâlet ücreti ile davacı aleyhine ödetme kararı alan üçüncü kişinin hüküm kesinleşmeden önce alacağını tahsil amacıyla kararı icraya koymuş olması durumunda hükmün kesinleşmesine kadar yapılan icra giderleri, avukatlık ücreti ve aynı güne kadar gerçekleşen faizin toplamından davalının payına düşen kısmın iadesini isteyebileceği; eldeki davada ise rücuya dayanak yapılan Sigorta Tahkim Komisyonu kararının 15.10.2018 tarihinde kesinleştiği, takibin ilamın kesinleşmesinden önce 14.08.2018 tarihinde yapıldığı ve icra dosyasına ödemenin 02.11.2018 tarihinde gerçekleştirildiği gözetildiğinde, davanın kısmen kabulü hâlinde
+11.745,46 TL üzerinden yukarıda belirtilen tarih aralığındaki icra giderleri, avukatlık ücreti ve aynı güne kadar gerçekleşen faizin toplamı belirlenerek karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde karar verilmesi hatalı olmuştur.Açıklanan nedenle; davalı vekilinin istinaf başvuru sebepleri şimdilik incelenmeksizin, davacı vekilinin istinaf başvurusunun kabulü ile kararın HMK'nın 353/1-a/6. maddesi uyarınca kararının kaldırılmasına, dosyanın yukarıda belirtilen şekilde işlem yapılmak üzere mahkemesine gönderilmesine karar verilmesi gerekmiştir.
+
+…
+
+1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle kabulü ile, İstanbul 2. Asliye Ticaret Mahkemesi'nin 28/12/2021 tarih, 2019/481 Esas, 2021/961 Karar sayılı kararının HMK'nın 353/1-a/6.maddesi hükmü uyarınca kaldırılmasına …
+
+## Ankara BAM 26. HD 2026/61 K.
+
+Yukarıda açıklanan nedenlerle, davacı vekilinin istinaf başvurusunun kabulüne, uyuşmazlığın çözümünde etkili deliller toplanılmadan ve değerlendirilmeden karar verilmiş olması nedeniyle ilk derece mahkemesi kararının HMK'nın 353/1-a-6 maddesi gereğince kaldırılmasına, öncelikle eldeki davada rücuya konu edilmemekle birlikte, aynı ilamın infazına yönelik Ankara 15. İcra Müdürlüğü'nün 2019/6097 E. dosyası, dosyaya kazandırılarak ve davacının birleşen davaya konu Ankara 27. İcra Müdürlüğü dosyasındaki alacağa yönelik olarak, Ankara 13. İcra Hukuk Mahkemesi kararı gereğince yaptığı ödemeler de dosyaya kazandırılmak suretiyle, özellikle İtiraz Hakem Heyeti kararında hüküm altına alınan ve her iki icra dosyasında da mükerrer ödendiği iddia edilen yargılama giderinin Ankara 15 İcra Dosyasında, davacı tarafından ödenip ödenmediği, ödenmiş ise söz konusu dosya çerçevesinde rücuya konu edilip edilmediği, henüz söz konusu dosya çerçevesinde rücuya konu edilmemiş ise ve Ankara 27.
+İcra Müdürlüğü dosyada ödenmiş ise, söz konusu dosya üzerinden rücuen talep edilmemiş olması durumda, bu dosyada da yapılan ödeme mevcut ise rücu edip edilmeyeceğinin de değerlendirildiği ve birleşen davada rücuya konu edilen alacak kalemleri yönünden taraf itirazlarını karşılar şekilde rapor alınarak, sonucuna göre olumlu olumsuz bir karar verilmesi için dosyanın ilk derece mahkemesine gönderilmesine, kaldırıma sebebine göre davacının sair istinaf sebeplerinin şimdilik incelenmesine yer olmadığına karar vermek gerekmiştir.
+
+…
+
+Asıl ve birleşen dosyada davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
+
+## İstanbul BAM 43. HD 2025/1853 K.
+
+Davalı cevap dilekçesinde özetle, Davalının süresinde sonra sunduğu cevap dilekçesinde özetle; 6100 Sayılı Kanununun 6. maddesi uyarınca genel yetkili mahkemenin davalının gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğunu, dava yetkisiz mahkemede açıldığından ve yerleşim yeri Büyükçekmece ilçesi olduğu için davanın yetkili mahkemeye gönderilmesini öncelikle talep ettiğini, Kuveyt uyruklu bir iş adamı olduğunu ve ... ...
+
+…
+
+Dosya arasında bulunan Cumhurbaşkanlığı İdari İşler Başkanlığı Hukuk ve Mevzuat Genel Müdürlüğü'nün 11.10.2019 tarihli ve 166740 sayılı yazısı ile söz konusu tahkim davasında uyuşmazlık konusu yapılan hususların, Kurumlarının görev alanına girmesi ve her türlü bilgi ve belgenin Kurumlarında bulunması sebebiyle; TMSF'nin asli işlev üstlenmesi, daha önce yürütülen bu tür tahkim süreçlerindeki uygulamalar dikkate alınarak yerli veya yabancı avukatlık ortaklıklarından hizmet satın alınması, söz konusu tahkim davasına ilişkin yargılama giderleri ve davanın takibine yönelik yapılacak tüm harcama ve ödeme işlemlerinin TMSF tarafından gerçekleştirilmesi, davanın 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi ve ilgili mevzuat hükümleri çerçevesinde Cumhurbaşkanlığı Hukuk ve Mevzuat Genel Müdürlüğü koordinatörlüğünde TMSF ve hizmet satın alınmasına ihtiyaç duyulması halinde hizmet satın alınacak avukat ve/veya avukatlık ortaklıklarınca birlikte yürütülmesinin uygun görüldüğünün" bildirildiğine dair yazı bulunmaktadır.
+Görevlendirme yazısı kapsamında kamu tüzel kişiliğine haiz, idarî ve mali özerkliğe sahip bir kuruluş olan TMSF'nin eldeki uyuşmazlıkta Türkiye Cumhuriyeti adına yetkilendirildiği, bu uyuşmazlıkla ilgili taraf sıfatının TMSF'ye ait olduğu anlaşıldığından davacının istinaf isteminin kabulüne karar vermek gerekmiştir.
+
+…
+
+Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
+
+## Kayseri BAM 6. HD 2025/1298 K.
+
+Davacı vekili dava dilekçesinde özetle; Müvekkili şirket ile tedarikçi davalı şirket arasında 17/07/2019 tarihli ... numaralı sözleşmenin akdedildiğini, müvekkilinin sözleşme doğrultusunda 1.997.169,21 Euro tutarında ödeme yaptığını, ancak davalının mal tesliminden kaçındığını bunun üzerine Moskova Tahkim Mahkemesi'ne başvurulduğunu ve Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararı ile davalının 641.997,08 EUR ve 200.000 Rus Rublesini ödemesine karar verildiğini, kararın kesinleştiğini ileri sürerek, Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
+
+Davalı vekili cevap dilekçesinde özetle;
+Türkiye ile Rusya arasında mütekabiliyet olmayıp, Rusya devletinde bulunan bir hakem kurulunda veya mahkemede alınan kararın Türkiye'de tenfizi mümkün olmayıp, bu nedenle davanın reddi gerektiğini, kabul anlamına gelmemekle beraber, Rusya ile Türkiye arasında mütekabiliyet olduğu kabul edilse dahi, MÖHUK ve ilgili diğer mevzuat hükümleri gereği kararın Türkiye'de tanıma ve tenfize konu edilebilmesi için Rusya ülkesinde Türkiye'de bulunan Asliye Ticaret Mahkemesi ile eş değer bir mahkeme tarafından verilmiş bir karar olması gerektiğini, aynı zamanda kararın tenfize konu edilebilecek bir karar olduğu kabul edilse dahi, müvekkilinin hukuki dinlenme hakkının ihlal edildiğini, tenfize konu edilen kararın Rusya ülkesinde dava aşamalarında müvekkili tarafın usule uygun haberdar edilmediğini, bu nedenle de reddini gerektiğini, kaldı ki tanıma ve tenfize konu kararın usulen tenfize konu edilebilecek bir karar olduğu kabul edilse dahi, davacı taraf ile müvekkili firma arasında sadece malzeme tedarik sözleşmesi olduğu ve müvekkili firmaya tedarik edilen malzeme bedelinin ödendiğini, bedeli ödenen malzemelerin kısmen müvekkili firmaca davacı firmaya teslim edildiğini, ancak kararda belirtilen
+tutarın davacı firmaca ödendiği halde müvekkili firmaca bu malların teslim edilmediği, bu sebeple bu bedelin ödenmesine dair haksız ve hukuka aykırı karar verildiğini, usulsüz olarak yürütülen bu süreç sonunda müvekkili firma yönünde kararın usulsüz olarak kesinleştirildiğini bildirerek davanın reddine karar verilmesini istemiştir.
+
+…
+
+Re'sen incelenecek hususlarda tenfiz engeli bulunmadığı; hakem kararının özel hukuka ilişkin tahkim sözleşmesine konu olabilecek bir uyuşmazlık olduğu ve kararın kamu düzenini ilgilendirir bir yönü bulunmadığı; taraflarca ispatı gereken hususlarda ise tenfiz engeli bulunduğuna yönelik bir delil sunulamadığı anlaşılmaktadır. Tahkim kararının kesin karar olduğu, hakem kararının maddi ve hukuki olgular yönünden yeniden gözden geçirilmesinin mümkün olmadığı gözetilerek davanın kabulüne karar verilmiş olup Yargıtay Hukuk Genel Kurulu'nun 27/06/2019 tarih 2017/19-930 Esas 2019/812 Karar sayılı ilamından da anlaşılacağı üzere, yabancı hakem kararlarının tanınması ve tenfizine ilişkin davalar maktu harca tabi olduğu gözetilerek maktu harç ve maktu vekalet ücreti takdir edilmiş...." gerekçesiyle Davanın KABULÜ ile Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararının aynen TANIMASINA VE TENFİZİNE, karar verilmiştir.
+
+…
+
+KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/03/2025 tarih ve 2024/1059 E. - 2025/307 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
+
+## Konya BAM 3. HD 2025/635 K.
+
+İlk derece mahkemesinin kararı ile; "...Yukarıda yapılan açıklamalar, amir kanun hükümleri, bilirkişi raporları ve tüm dosya kapsamı bir bütün olarak değerlendirildiğinde davacı ile davalı arasında 27/10/2017 Başlangıç ve 27/10/2018 Bitiş tarihli ... numaralı Kobi Sorumluluk Poliçesi akdedildiği, 12/11/2017 tarihinde meydana gelen iş kazası neticesinde davacının iş yerinde çalışan dava dışı ...'ın yaralandığı, iş kazasının davalı sigorta şirketine ihbar edildiği, SGK tarafından dava dışı işçiye ödenen tazminatın rücusu talebiyle SGK tarafından davacı hakkında T.C. Konya....
+
+…
+
+Söz konusu sigorta poliçesinin 5. Sayfasında Hukuksal Koruma sigorta Konusu başlıklı kısımda; “Hukuksal Koruma Teminatı ile; sigortalının bireysel sorumluluk teminatına giren bir hasar sebebiyle kendisine karşı açılan bir dava neticesinde meydana gelecek hukuksal koruma sorunlarının halledilmesine yönelik harcamalar temin eder. Vekalet ücreti, dava masrafları, danışmanlık ücreti, hakem ücreti, teminat akçesi, icra masrafı, temyiz, karar düzeltme, ihtarmame ücretleri, tespit masrafları ve dilekçe yazımı ile ilgili oluşabilecek harcamalar, yukarda belirtilen limit dahilinde temin edilir.” denilmiştir.

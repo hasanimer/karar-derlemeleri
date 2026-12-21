@@ -1,0 +1,151 @@
+---
+derleme: "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV"
+kod: yatirim-tahkimi-c4
+surum: "Cilt IV"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "§4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR"
+  - "III. SÜRÜNEN KAMULAŞTIRMA"
+  - "C. HAKEM KARARLARI"
+bolum: "01-03-02"
+parca: "4/5"
+sira: "324-332"
+karar_sayisi: 9
+onceki: "yatirim-tahkimi-c4.01-03-02.003.md"
+sonraki: "yatirim-tahkimi-c4.01-03-02.005.md"
+kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# C. HAKEM KARARLARI
+
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › III. SÜRÜNEN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 4/5 · sıra 324-332. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+## Churchill Mining Plc and Planet Mining Pty Ltd, formerly ARB/12/14 v. Republic of Indonesia, ICSID Case No. ARB/12/14 and 12/40, Award (December 6, 2016) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C2261/
+
+DC9572_En.pdf
+
+2\. On the law .............................................................................................................. 46 2.1. Burden and standard of proof ........................................................................... 46 2.2. The Claimants’ theories on authorization must be rejected ............................. 47 2.3. A finding of forgery requires the dismissal of the claims .................................. 49 2.4. The exploitation upgrades are null and void .................................................... 50 2.5. The Claimants’ legal theories must be rejected ............................................... 52 Estoppel ............................................................................................................ 52 Acquiescence ................................................................................................... 53 Legitimate expectations .................................................................................... 53 Unjust enrichment .............................................................................................
+53 Internationally wrongful composite act ............................................................. 54 2.6. The Claimants are not good faith investors and failed to exercise due diligence ..... 54 The Claimants’ Position ................................................................................................. 56 1. On the facts ........................................................................................................... 56 1.1. The issuance of the disputed documents was authorized .................................... 56 Survey Licenses ............................................................................................... 57 Exploration Licenses ........................................................................................ 59 Payment Requests ........................................................................................... 60 Cooperation and Legality Letters ..................................................................... 60 Borrow-for-Use Recommendations ..................................................................
+61 Technical Considerations ................................................................................. 61 Re-Enactment Decrees .................................................................................... 62 1.2. The copy and paste signatures on the Gunter Documents could have been generated inside the Regency ............................................................................... 64 2. On the law .............................................................................................................. 64 2.1. Burden and standard of proof ................................................................................ 64 2.2. Adverse inferences ................................................................................................ 65 2.3. Authorized licenses would prove the validity of all other disputed documents ..... 71 2.4. Good faith and bad faith authorization .................................................................. 71 2.5. The Tribunal should reject Indonesia’s accusations against Mr. ... and Indonesia is estopped from further accusing Churchill.......................................... 72 2.6.
+Legal consequences of a finding of forgery ........................................................... 73 Estoppel ............................................................................................................ 77 Acquiescence ................................................................................................... 78 Legitimate expectations / FET .......................................................................... 78 Unjust enrichment ............................................................................................. 79 Internationally wrongful composite act ............................................................. 79 V. Analysis ................................................................................................... 80 …
+
+## Churchill Mining Plc and Planet Mining Pty Ltd, formerly ARB/12/40 v. Republic of Indonesia, ICSID Case No. ARB/12/40 and 12/14, Award (December 6, 2016) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C2723/
+
+DC9573_En.pdf
+
+2\. On the law .............................................................................................................. 46 2.1. Burden and standard of proof ........................................................................... 46 2.2. The Claimants’ theories on authorization must be rejected ............................. 47 2.3. A finding of forgery requires the dismissal of the claims .................................. 49 2.4. The exploitation upgrades are null and void .................................................... 50 2.5. The Claimants’ legal theories must be rejected ............................................... 52 Estoppel ............................................................................................................ 52 Acquiescence ................................................................................................... 53 Legitimate expectations .................................................................................... 53 Unjust enrichment .............................................................................................
+53 Internationally wrongful composite act ............................................................. 54 2.6. The Claimants are not good faith investors and failed to exercise due diligence ..... 54 The Claimants’ Position ................................................................................................. 56 1. On the facts ........................................................................................................... 56 1.1. The issuance of the disputed documents was authorized .................................... 56 Survey Licenses ............................................................................................... 57 Exploration Licenses ........................................................................................ 59 Payment Requests ........................................................................................... 60 Cooperation and Legality Letters ..................................................................... 60 Borrow-for-Use Recommendations ..................................................................
+61 Technical Considerations ................................................................................. 61 Re-Enactment Decrees .................................................................................... 62 1.2. The copy and paste signatures on the Gunter Documents could have been generated inside the Regency ............................................................................... 64 2. On the law .............................................................................................................. 64 2.1. Burden and standard of proof ................................................................................ 64 2.2. Adverse inferences ................................................................................................ 65 2.3. Authorized licenses would prove the validity of all other disputed documents ..... 71 2.4. Good faith and bad faith authorization .................................................................. 71 2.5. The Tribunal should reject Indonesia’s accusations against Mr. ... and Indonesia is estopped from further accusing Churchill.......................................... 72 2.6.
+Legal consequences of a finding of forgery ........................................................... 73 Estoppel ............................................................................................................ 77 Acquiescence ................................................................................................... 78 Legitimate expectations / FET .......................................................................... 78 Unjust enrichment ............................................................................................. 79 Internationally wrongful composite act ............................................................. 79 V. Analysis ................................................................................................... 80 …
+
+## Aaron C.Berkowitz, Brett E. Berkowitz and Trevor B. Berkowitz v. Republic of Costa Rica, ICSID Case No. UNCT/13/2, Interim Award of the Tribunal (October 25, 2016) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3164/
+
+DC9153_En.pdf
+
+94\. The Claimants claim an amount in damages of ₡18,780,543,990, equivalent to US$36,543,000, on the basis of a 28 May 2008 exchange rate, this being the Claimants asserted “appropriate valuation date for the creeping expropriation claims”. The amounts claimed are itemised in the Claimants’ pleadings and evidenced on a property-by-property basis.
+
+…
+
+122\. Addressing the Claimants argument that the Respondent’s conduct constitutes a continuing breach of the CAFTA, or amounts to a composite act (or series of composite acts, in respect of each individual property), that straddles the CAFTA’s entry into force on 1 January 2009, the Respondent contends that this “does not place the expropriation after CAFTA’s entry into force because the culmination of those acts occurred before January 1, 2009”. In this regard, the Respondent cites to Article 15(1) of the ILC State Responsibility Articles as well as arbitral 91 jurisprudence. Addressing the Claimants’ assertion that the Respondent’s failures both to pay compensation promptly and to pay adequate compensation are what causes the alleged expropriations to “continue”, the Respondent contends that the argument is without merit: If the alleged breach of expropriation occurs before there is an obligation under CAFTA to provide “prompt, adequate and effective compensation,” then there can be no continuing obligation to provide that compensation, the failure of which could constitute a breach. …
+Prior to January 1, 2009, Costa Rica had no treaty obligation not to expropriate Claimants’ property without paying prompt, adequate and effective compensation. Thus, even if Costa Rica expropriated Claimants’ properties before January 1, 2009, it had no treaty obligation to pay compensation then. That obligation cannot arise after CAFTA’s entry into force with respect to property expropriated prior to that date, because there can be no continuance of an obligation that never existed. In other words, an uncompensated expropriation that occurred before CAFTA entered into force is not a breach of CAFTA. Since all of the alleged illegal expropriations occurred at the latest by some point in 2008 – before there was any obligation under CAFTA – there can be no continuing breach of those obligations today.
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3164/
+
+DC9153_Sp.pdf
+
+94\. Las Demandantes reclaman un monto en concepto de daños de CRC 18.780.543.990, equivalente a USD 36.543.000, sobre la base de un tipo de cambio al día 28 de mayo 2008, que, según las Demandantes, es la “fecha de valuación apropiada para las reclamaciones de expropiación indirecta” \[Traducción del Tribunal]. Los montos reclamados se encuentran desglosados en los escritos de las Demandantes y consignados por propiedad.
+
+…
+
+122\. En cuanto al argumento de las Demandantes de que la conducta de la Demandada constituye una violación continua del CAFTA, o representa un acto compuesto (o una serie de actos compuestos, con respecto a cada propiedad individual), que comprende la entrada en vigor del CAFTA el 1 de enero de 2009, la Demandada alega que esto “no ubica la expropiación después de la entrada en vigor del CAFTA, dado que el perfeccionamiento de esos actos tuvo lugar con anterioridad al día 1 de enero de 2009”. \[Traducción del Tribunal] En este aspecto, la Demandada cita el Artículo 15(1) de los Artículos de la CDI sobre Responsabilidad del Estado, al igual que jurisprudencia arbitral. Con respecto a la afirmación de las Demandantes de que el hecho de que la Demandada no haya pagado ni una indemnización pronta ni una indemnización adecuada es lo que hace que las supuestas expropiaciones “continúen”, la Demandada alega que el argumento carece de fundamento:
+Si la presunta violación, es decir, la expropiación, ocurre antes de que exista una obligación en virtud del CAFTA de realizar un “pago pronto, adecuado y efectivo de una indemnización”, entonces no puede haber una obligación permanente de otorgar dicha indemnización, cuyo incumplimiento podría constituir una violación. … Con anterioridad al día 1 de enero de 2009, Costa Rica no tenía obligación alguna en virtud del tratado de no expropiar la propiedad de las Demandantes sin el pago pronto, adecuado y efectivo de una indemnización. Por consiguiente, incluso si Costa Rica hubiera expropiado las propiedades de las Demandantes antes del 1 de enero de 2009, no tenía obligación alguna en virtud del tratado de pagar indemnización. Dicha obligación no puede surgir con posterioridad a la entrada en vigor del CAFTA con respecto a propiedad expropiada antes de esa fecha, dado que una obligación que nunca existió no puede continuar. En otras palabras, una expropiación sin compensación que tuvo lugar antes de que el CAFTA entrara en vigor no constituye una violación del CAFTA.
+Puesto que todas las supuestas expropiaciones ilegales ocurrieron, como máximo, a más tardar, en la misma época del 2008 – antes de que hubiera alguna obligación en virtud del CAFTA – no puede haber violación permanente de tales obligaciones en la actualidad. \[Traducción del Tribunal]
+
+## Crystallex International Corporation v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/11/2, Laudo (April 4, 2016) \[İspanyolca]
+
+Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw7195.pdf
+
+667\. La jurisprudencia arbitral ha identificado varios tipos y formas de expropiación945. En general, se considera que la expropiación “directa” ocurre cuando la inversión del inversor se toma mediante transferencia formal de título o confiscación absoluta. En cambio, en la expropiación “indirecta”, el estado, mediante una acción o serie de acciones, priva al inversor del goce o los beneficios de su inversión, si bien el propietario original conserva el título sobre los bienes o los derechos946. Por otra parte, la expresión “expropiación progresiva” (creeping expropriation) hace referencia a una forma específica de expropiación resultante de una serie de medidas adoptadas en el tiempo que, en su conjunto, tienen un efecto expropiatorio, a diferencia de una sola medida o grupo de medidas que se toman en un cierto momento.
+
+668\. En primer lugar, el Tribunal analizará si las acciones de Venezuela constituyeron una expropiación indirecta y, en particular, progresiva. 944 TBI, Artículo VII(1) (énfasis agregado). 945 Tal como advirtiera el tribunal de Tecmed en referencia a las medidas “equivalentes a la expropiación”, las distinciones en este sentido no siempre están bien definidas. Véase Técnicas Medioambientales Tecmed S.A. c. México, Caso CIADI N.° ARB(AF)/00/2, Laudo, 29 de mayo de 2003, An. CLA-39, párr. 114 (“Generalmente, se entiende que la expresión ‘equivalente a la expropiación’ o ‘tantamount to expropriation’ que se encuentra en el Acuerdo y en otros tratados internacionales referentes a la protección al inversor extranjero alude a la llamada ‘expropiación indirecta’ o ‘creeping’, así como a la expropiación de facto aludida más arriba. Si bien estas distintas formas de expropiación tampoco se prestan a una definición clara o unívoca, se reconoce generalmente que se traducen a través de conducta o actos que no explicitan en sí mismos el objetivo de privar al sujeto pasivo de sus derechos o bienes, pero que en los hechos operan tal privación.
+No necesariamente una expropiación de esta naturaleza tiene que manifestarse de forma gradual o creciente—en ese sentido el término creeping alude a un solo tipo de expropiación indirecta—y puede manifestarse a través de un sólo y único acto, o a través de actos muy próximos en el tiempo o simultáneos. Por ese motivo, deben diferenciarse los conceptos de creeping expropriation y expropiación de facto, por más que corrientemente se los englobe bajo la noción más amplia de ‘expropiación indirecta’, y que ambas formas de expropiación puedan configurarse a través de una amplia variedad de actos o medidas cuyo examen circunstanciado en cada caso concreto sólo permitirá concluir si alguna de tales formas se encuentra o no presente”, notas al pie internas omitidas). 946 Véase Andrew Newcombe y Lluís Paradell, Law and Practice of Investment Treaties: Standards of Treatment (Kluwer Law International 2009), An. RLA-103, An. RLA-159, págs. 323-327, con más referencias.
+
+## Mesa Power Group, LLC v. Government of Canada, PCA Case No. 2012-17, Award (March 24, 2016) \[İngilizce]
+
+Mahkemenin resmî sitesi: https://pca-cpa.org/en/cases/51/
+
+275\. The Claimant is also wrong, so says the Respondent, in its argument that the 3 June 2011 Direction and the award of the FIT Contracts on 4 July 2011 “are part of a composite act which commenced long before” those dates, with the result that the requirements of Article 1120(1) would be met. The Respondent points to the Commentary on Article 15 of the Articles on State Responsibility for Internationally Wrongful Acts of the International Law Commission (“ILC Articles”), pursuant to which what is relevant is the time when the alleged wrongful act occurred. In the case of a composite act, a “claim” only arises when “sufficient” events taken together have occurred to constitute the allegedly wrongful act. It is only when six months have elapsed since this date that a claim can be submitted to arbitration. By filing its claim merely three months after the disputed award of the FIT Contracts, the Claimant failed to fulfil the requirements of Article 1120(1), even if the measures complained of were considered as a composite act.
+
+## Detroit International Bridge Company v. Government of Canada, PCA Case No. 2012- 25, Award on Jurisdiction (April 2, 2015) \[İngilizce]
+
+Mahkemenin resmî sitesi: https://www.international.gc.ca/trade-agreements-accords-
+
+commerciaux/topics-domaines/disp-diff/gov.aspx?lang=eng
+
+260\. According to DIBC, three different types of acts can affect the operation of the limitation period. The simplest is the one-time act, where the respondent engages in a discrete act at a particular time and place. Next is the continuing act, where the wrongful conduct takes place over time and continues to harm the claimant while the conduct continues. The third is a composite act, where a series of acts taken together comprises the wrongful conduct.198 …
+
+…
+
+284\. Even if the enactment of the IBTA were independently actionable, that would not prevent the IBTA from being considered part of a composite claim that includes later acts. A composite act is comprised of a series of events. In this case the composite act is the IBTA, the 2010 Ministerial Order, and the BSTA. These three events combine to form their own, composite measure: Canada’s creation of a legally discriminatory approval regime that discriminates against the American-owned Ambassador Bridge and its New Span, and in favor of the Canadian-owned NITC/DRIC.226 …
+
+285\. The various actions by Canada that comprise this composite act are inherently interrelated: the IBTA creates new barriers that, as applied under the 2010 Ministerial Order, impose unlawful restrictions on the New Span; the BSTA then exempts the NITC/DRIC from those same barriers (as well as numerous other regulatory requirements), thus creating a discriminatory legal regime. These actions together form a composite act of discrimination and inequitable treatment. Because the last action within the composite set of acts (the passage of the BSTA in 2012) occurred well within the limitations period, the portion of the claim challenging the IBTA is timely because the IBTA forms a part of this composite act.227 224 DIBC’s Rejoinder Memorial on Jurisdiction, ¶ 202. 225 DIBC’s Rejoinder Memorial on Jurisdiction, ¶ 204. 226 DIBC’s Rejoinder Memorial on Jurisdiction, ¶ 206. 227 DIBC’s Rejoinder Memorial on Jurisdiction, ¶ 207. 83/99 d. The correct date for measuring the timeliness of the IBTA portion of the New Span Claim is the date of DIBC’s Notice of Arbitration …
+
+…
+
+290\. In summary, Canada argues that the Arbitral Tribunal does not have jurisdiction to hear DIBC’s claim in this case because DIBC has failed to comply with the waiver requirements set forth in NAFTA Article 1121 and that, in any event, DIBC’s claims are not admissible because they are untimely. Accordingly, in order to decide whether it has jurisdiction over Canada, the Arbitral Tribunal will analyze (A) the conditions set forth in NAFTA Article 1121; and (B) whether DIBC has complied with those conditions. The issue of whether DIBC\`s claims are timely will only be addressed if the Tribunal decides that DIBC has complied with Article 1121.
+
+## Vigotop Limited v. Hungary, ICSID Case No. ARB/11/22, AWARD (October 1, 2014) \[İngilizce]
+
+Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw4047.pdf
+
+210\. Claimant relies on the concept of a “creeping expropriation” and submits that the Tribunal must examine each of Respondent’s acts against the broader chronology of events. Claimant submits that Respondent’s actions destroyed Claimant’s legitimate investment-backed expectations and that their cumulative effect constituted an expropriation.205 …
+
+…
+
+262\. Claimant submits that an indirect expropriation may manifest itself as a “creeping expropriation,” whereby the investor’s rights are devalued by virtue of a number of acts or omissions of a host State that cumulatively destroy the investment.275 Claimant refers to the case of Biwater Gauff v. Tanzania in which the tribunal affirmed that it should consider “the effect of individual, isolated, acts complained of, as well \[…] the cumulative effect of a series of individual acts, in so far as such a cumulative effect might be to deprive the investor in whole or in material part of the use or economic benefit of its assets.”276 …
+
+…
+
+270\. In relation to creeping expropriation, Respondent refers to the case of Generation Ukraine v. Ukraine in which the tribunal stated that creeping expropriation “is a form of indirect expropriation with a distinctive temporal quality in the sense that it encapsulates the situation whereby a series of acts attributable to the State over a period of time culminate in the expropriatory taking of such property.”286 …
+
+## OAO Tatneft v. Ukraine, PCA Case No. 2008-8, Award on the Merits (July 29, 2014) \[İngilizce]
+
+Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw8622.pdf
+
+444\. The Claimant argues that the Respondent committed a creeping expropriation or an expropriation through a composite act by pointing to the series of actions and omissions of the executive and judicial branches of the Respondent in assisting with the takeover of the refinery on 19 October 2007 and with the allegedly unlawful management of Ukrtatnafta, which eventually led to the loss of the Claimant’s investment in the Company, following events allegedly form part of such a composite act: the 26 September 2007 court decisions that paved the way for the alleged Kremenchug seizure; the participation of the Respondent in the seizure and its actions to protect the raiders thereafter; the court decisions reinstating Mr. ...; the initiation of the Prosecutor and the acceptance of the court of the time-barred claim in Case 32/1; the initiation of the Prosecutor and the acceptance of the court of the time-barred application to reopen Cases 28/198 and 28/199, respectively; and the 699 Specifically, the 699 Transcript ( IS March 2013), 95:16-25 to 95:1-2.
+131 PCA 118005 court decisions in Cases 17/178, 28/198, and 28/199 that resulted in the invalidation of the title of the Claimant, AmRuz, and Seagroup to their the Ukrtatnafta shares.700 …
+
+## Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Liability (December 14, 2012) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C300/DC2778_En.pdf
+
+342\. As a preliminary matter, the Tribunal wishes to address Ecuador's allegation that Burlington "radically changed" its case at the hearing by endorsing a creeping expropriation theory. According to Ecuador, Burlington "brought up an entirely new case premised on a 'creeping expropriation' theory." While Burlington did place greater emphasis on a creeping expropriation theory from the hearing onwards, the record does not support Ecuador's allegation that this was a "new" theory. Already in the Supplemental Memorial on Liability, Burlington alleged that Ecuador's measures "both individually and in the aggregate" (emphasis added) constituted an expropriation of its investment. Burlington's reference to measures "in the aggregate" encompasses, albeit with a different label, the creeping expropriation theory favored from the hearing on.
+
+343\. In its post-hearing brief, Burlington continued to allege that Ecuador's measures individually, and all of them collectively, were expropriatory – again, as at the hearing, with an emphasis on a collective approach. Hence, while Burlington shifted the Tr. 246:5-13. Tr. 217:16-18. Tr. 217:18. Tr. 217:18-218:2. RPHB, ¶ 5. Id. CSM, ¶ 80 (with similar allegations at ¶¶ 86, 98). emphasis of its case, it does not appear that it has changed its case at the hearing. Furthermore, Ecuador has had the opportunity to refute Burlington's creeping expropriation theory and has in fact availed itself of such opportunity.
+
+…
+
+348\. Accordingly, the Tribunal will first analyze each of the challenged measures individually. In particular, the Tribunal will successively examine (i) Law 42 (both at 50% and 99%), (ii) the coactiva proceedings, (iii) the physical occupation of the Blocks, and (iv) the caducidad decrees. In the event that none of these measures individually were found to be expropriatory, it would then consider their cumulative effect. 3.2. Were the application of Law 42 and the failure to absorb its effects measures tantamount to expropriation?
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C300/DC2778_Sp.pdf
+
+342\. Como cuestión preliminar, el Tribunal desea abordar la alegación de Ecuador de que Burlington "cambió radicalmente" su caso en la audiencia al invocar una teoría de expropiación progresiva. Según Ecuador, Burlington "planteó un caso radicalmente nuevo basado en la teoría de la 'expropiación progresiva'". Si bien Burlington puso mayor énfasis en la teoría de una expropiación progresiva a partir de la audiencia, el expediente no respalda la afirmación de Ecuador de que esta era una teoría "nueva". Ya en el Memorial Complementario sobre Responsabilidad, Burlington alegó que las medidas de Ecuador “tanto de manera individual como conjunta" (énfasis agregado) constituyeron la expropiación de su inversión. Al mencionar las medidas de manera "conjunta", Burlington a, aunque con un término diferente, la teoría de una expropiación progresiva invocada a partir de la audiencia.
+
+…
+
+343\. En su Memorial Posterior a la Audiencia, Burlington volvió a alegar que las medidas de Ecuador analizadas de manera individual y conjunta, constituyeron una expropiación; y, al igual que en la audiencia, con un énfasis en el enfoque colectivo. Por lo tanto, si bien Burlington cambió el énfasis de su caso, no parece haber cambiado su caso en la audiencia. Asimismo, Ecuador tuvo la oportunidad de desestimar la teoría de la expropiación progresiva de Burlington y, de hecho, se valió de esa oportunidad.
+
+…
+
+348\. Por consiguiente, el Tribunal analizará primero cada una de las medidas impugnadas de manera individual. En particular, el Tribunal analizará de manera sucesiva (i) la Ley 42 (con una alícuota del 50% y del 99%), (ii) los juicios de coactivas, (iii) la ocupación física de los Bloques y (iv) los decretos de caducidad. En el caso de que se concluya que ninguna de estas medidas fue expropiatoria de individualmente, el Tribunal considerará su efecto acumulado. 3.2. ¿Fueron la aplicación de la Ley 42 y la falta de absorción de sus efectos medidas equivalentes a la expropiación?

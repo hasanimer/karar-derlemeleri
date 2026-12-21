@@ -97,7 +97,7 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacı vekilinin te
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793453700)
 
-Davacı vekili, müvekkillerinin murisi ...'ın sürücüsü olduğu aracın karıştığı 15.02.2012 tarihli kazada murisin vefat ettiğini ileri sürerek, ıslah dilekçesi ile eş ... için 111.267,85 TL, çocuk İsmail için 3.969,06 TL olmak üzere toplam 115.236,91 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davacı vekili, müvekkillerinin murisi ...'ın sürücüsü olduğu aracın karıştığı 15.02.2012 tarihli kazada murisin vefat ettiğini ileri sürerek, ıslah dilekçesi ile eş ... için 111.267,85 TL, çocuk ... için 3.969,06 TL olmak üzere toplam 115.236,91 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, müteveffanın sigortalı aracın sürücüsü olduğunu, %100 kusuruyla kazanın meydana geldiğini, tazminatın teminat kapsamında olmadığını savunarak talebin reddini istemiştir.
 
@@ -107,7 +107,7 @@ Mahkemece 30.04.2013 tarihli ek karar ile 6100 sayılı HMK'nın 439/1 maddesi g
 
 …
 
-5684 sayılı Sigortacılık Kanunu'nun 30/17. maddesi “Talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti, Avukatlık Asgarî Ücret Tarifesinde belirlenen vekalet ücretinin beşte biridir” hükmü ile talebin kısmen ya da tamamen reddi halinde davacı aleyhine hükmedilecek vekalet ücreti yönünden düzenleme getirilmiş olup, davacı lehine hükmolunacak vekalet ücretinin karar tarihindeki Avukatlık Asgari Ücret Tarifesi'nin “Tahkimde Ücret” başlıklı 16. maddesinde düzenlenen “Hakem önünde yapılan her türlü hukuki yardımlarda da bu Tarife hükümleri uygulanır” hükmü göz önüne alınarak AAÜT'nin 12. maddesi gereğince tam nispi vekalet ücreti olması gerekirken, 1/5 oranında vekalet ücretine hükmedilmesi ve ihtiyari dava arkadaşı davacılar İsmail ve ... lehine hükmolunan tazminat miktarları üzerinden ayrı ayrı vekalet ücretine hükmolunması gerekirken tek vekalet ücretine hükmolunması bozma nedeni ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK'nın geçici 3/II. maddesi delaletiyle 1086 sayılı HMUK'nın 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+5684 sayılı Sigortacılık Kanunu'nun 30/17. maddesi “Talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti, Avukatlık Asgarî Ücret Tarifesinde belirlenen vekalet ücretinin beşte biridir” hükmü ile talebin kısmen ya da tamamen reddi halinde davacı aleyhine hükmedilecek vekalet ücreti yönünden düzenleme getirilmiş olup, davacı lehine hükmolunacak vekalet ücretinin karar tarihindeki Avukatlık Asgari Ücret Tarifesi'nin “Tahkimde Ücret” başlıklı 16. maddesinde düzenlenen “Hakem önünde yapılan her türlü hukuki yardımlarda da bu Tarife hükümleri uygulanır” hükmü göz önüne alınarak AAÜT'nin 12. maddesi gereğince tam nispi vekalet ücreti olması gerekirken, 1/5 oranında vekalet ücretine hükmedilmesi ve ihtiyari dava arkadaşı davacılar ... ve ... lehine hükmolunan tazminat miktarları üzerinden ayrı ayrı vekalet ücretine hükmolunması gerekirken tek vekalet ücretine hükmolunması bozma nedeni ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK'nın geçici 3/II. maddesi delaletiyle 1086 sayılı HMUK'nın 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
 
 …
 

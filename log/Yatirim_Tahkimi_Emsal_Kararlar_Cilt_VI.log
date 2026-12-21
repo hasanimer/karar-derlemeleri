@@ -1,0 +1,1298 @@
+Dosya        : Yatirim_Tahkimi_Emsal_Kararlar_Cilt_VI.pdf
+Sayfa        : 1177 (incelenen: 3–1177) | Üretici: LibreOffice 24.2 | Başlık: Yatırım Tahkimine İlişkin Emsal Kararlar – Cilt VI
+Metin        : sayfa başına ortanca 3371 karakter; yalnız görselden oluşan sayfa: 0/1175
+Yer imi      : 27 (ilki s. 3: §6. TAZMİNAT)
+İçindekiler  : s. 200, 234, 384 — 16 satır atılacak
+Üst/altbilgi (atılacak): 'Sayfa # / #'×1175
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §6. TAZMİNAT
+      13b → 2 [yer imi] |     10 | s.3: I. TAM TAZMİNAT İLKESİ
+      12b → 3 [yer imi] |     17 | s.3: B. YABANCI MAHKEME KARARLARI
+    11.5b → 4 |   2544 | s.3: Republic of Kazakhstan v. World Wide Minerals Ltd and anothe
+Paragraf     : satır sonu boşluk %85, sağ kenara dayanan %84 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Yatirim_Tahkimi_Emsal_Kararlar_Cilt_VI/Yatirim_Tahkimi_Emsal_Kararlar_Cilt_VI.md (4.1 MB)
+Sayfa aralığı: 3–1177
+Başlıklar    : h1: 1, h2: 9, h3: 17, h4: 1248 | paragraf: 6619 | liste maddesi: 1 | aralıktaki yer imi: 27
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 1175, --drop 0, içindekiler 16, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×1175
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–1177
+Karakter (boşluksuz) : PDF 3382624 | MD 3382624
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 1175 satır / 15349 karakter, içindekiler 16 satır / 1628 karakter
+  üst/altbilgi: 'Sayfa # / #'×1175
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+13	4	KUNYE	7	Republic of Kazakhstan v. World Wide Minerals Ltd and another, High Court of Justice of England and Wales (Commercial Court), \[2020] EWHC 3068 (Comm), Judgment (September 15, 2020) \[İngilizce]
+23	4	KUNYE	7	Crystallex International Corporation v. Bolivarian Republic of Venezuela, United States District Court for the District of Columbia, No. 1:16-cv-00661, Memorandum Opinion (March 25, 2017) \[İngilizce]
+35	4	KUNYE	7	Freeport-McMoRan Inc. v. Republic of Peru, ICSID Case No. ARB/20/8, Decision on Interpretation (October 8, 2026) \[İngilizce]
+45	4	ALT	0	*Asıl metin (İspanyolca*)
+57	4	KUNYE	7	Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Award on the Remitted Issue - redacted (September 30, 2026) \[İngilizce]
+67	4	KUNYE	7	EP Wind Project (Rom) Six Ltd. v. Romania, ICSID Case No. ARB/20/15, Award on Quantum (September 14, 2026) \[İngilizce]
+73	4	KUNYE	7	SMM Cerro Verde Netherlands B.V. v. Republic of Peru, ICSID Case No. ARB/20/14, REDACTED Award of the Tribunal (August 31, 2026) \[İngilizce]
+81	4	ALT	0	*Asıl metin (İspanyolca*)
+89	4	KUNYE	7	Liberty Seguros Compañía de Seguros y Reaseguros v. Venezuela, Award (July 30, 2026) \[İngilizce]
+95	4	KUNYE	7	Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Award (Redacted) (July 27, 2026) \[İngilizce]
+107	4	ALT	0	*Asıl metin (İspanyolca*)
+119	4	KUNYE	7	Emergofin B.V. and Velbay Holdings Ltd. v. Ukraine, ICSID Case No. ARB/16/35, Award (May 1, 2026) \[İngilizce]
+141	4	KUNYE	7	Cavalum SGPS, S.A. v. Kingdom of Spain, ICSID Case No. ARB/15/34, Decision on Annulment (December 23, 2025) \[İngilizce]
+149	4	KUNYE	7	Veolia Propreté SAS v. Italian Republic, ICSID Case No. ARB/18/20, Award of the Tribunal (September 26, 2025) \[İngilizce]
+165	4	KUNYE	7	Akgün İnşaat Makina Sanayii ve Dış Ticaret Ltd. Şti. v. The Federal Democratic Republic of Ethiopia, Final Award (Save as to Costs) (August 29, 2025) \[İngilizce]
+185	4	KUNYE	7	Lupaka Gold Corp. v. Republic of Peru, ICSID Case No. ARB/20/46, Award Redacted (June 30, 2025) \[İngilizce]
+197	4	ALT	0	*Asıl metin (İspanyolca*)
+209	4	KUNYE	7	Junefield Gold Investments Limited v. The Republic of Ecuador, PCA Case No. 2023- 35, Partial Award on Jurisdiction (June 2, 2025) \[İngilizce]
+215	4	KUNYE	7	AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
+233	4	ALT	0	*Asıl metin (İspanyolca*)
+255	4	KUNYE	7	Webuild S.p.A. (formerly Salini Impregilo S.p.A.) v. Argentine Republic, ICSID Case No. ARB/15/39, Award of the Tribunal (April 28, 2025) \[İngilizce]
+267	4	ALT	0	*Asıl metin (İspanyolca*)
+283	4	KUNYE	7	Energía y Renovación Holding, S.A. v. Republic of Guatemala, ICSID Case No. ARB/21/56, Award of the Tribunal (March 31, 2025) \[İspanyolca]
+291	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Annulment (January 22, 2025) \[İngilizce]
+303	4	ALT	0	*Asıl metin (İspanyolca*)
+319	4	KUNYE	7	Interconexión Eléctrica S.A. E.S.P. v. Republic of Chile, ICSID Case No. ARB/21/27, Award (December 13, 2024) \[İspanyolca]
+335	4	KUNYE	7	DCM Energy GmbH & Co. Solar 1 KG and others v. Kingdom of Spain, ICSID Case No. ARB/17/41, Decision on Jurisdiction, Liability and Quantum Principles (September 30, 2024) \[İngilizce]
+345	4	KUNYE	7	Eco Oro Minerals Corp. v. Republic of Colombia, ICSID Case No. ARB/16/41, Award, Dissenting Opinion and Declaration on Costs (Redacted) (July 15, 2024) \[İngilizce]
+361	4	ALT	0	*Asıl metin (İspanyolca*)
+377	4	KUNYE	7	Angel Samuel Seda and others v. Republic of Colombia, ICSID Case No. ARB/19/6, Award (June 27, 2024) \[İngilizce]
+389	4	ALT	0	*Asıl metin (İspanyolca*)
+401	4	KUNYE	7	B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Final Award (June 21, 2024) \[İngilizce]
+413	4	ALT	0	*Asıl metin (İspanyolca*)
+425	4	KUNYE	7	South32 SA Investments Limited v. Republic of Colombia, ICSID Case No. ARB/20/9, Award (June 21, 2024) \[İngilizce]
+441	4	ALT	0	*Asıl metin (İspanyolca*)
+461	4	KUNYE	7	Freeport-McMoRan Inc. v. Republic of Peru, ICSID Case No. ARB/20/8, Award of the Tribunal (May 17, 2024) \[İngilizce]
+473	4	ALT	0	*Asıl metin (İspanyolca*)
+485	4	KUNYE	7	Sociedad Aeroportuaria Kuntur Wasi S.A. and Corporación América S.A. v. Republic of Peru, ICSID Case No. ARB/18/27, Award of the Tribunal (May 9, 2024) \[İngilizce]
+493	4	ALT	0	*Asıl metin (İspanyolca*)
+501	4	KUNYE	7	Glencore International A.G., C. I. Prodeco S.A., and Sociedad Portuaria Puerto Nuevo S.A. v. Republic of Colombia, ICSID Case No. ARB/19/22, Award of the Tribunal (April 19, 2024) \[İngilizce]
+517	4	ALT	0	*Asıl metin (İspanyolca*)
+533	4	KUNYE	7	West African Aquaculture Ltd, Kurt Lennart Hansson and Martje Bolt Hansson v. Republic of The Gambia, ICSID Case No. ARB/18/10, Award and Dissenting Opinion by arbitrator Pierre Mayer (March 25, 2024) \[İngilizce]
+547	4	KUNYE	7	Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Final Award (October 6, 2023) \[İngilizce]
+555	4	ALT	0	*Asıl metin (İspanyolca*)
+563	4	KUNYE	7	IC Power Ltd and Kenon Holdings Ltd v. Republic of Peru, ICSID Case No. ARB/19/19, Award (October 3, 2023) \[İngilizce]
+581	4	ALT	0	*Asıl metin (İspanyolca*)
+597	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Award (September 8, 2023) \[İngilizce]
+609	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Laudo (September 8, 2023) \[İspanyolca]
+621	4	KUNYE	7	Iskandar Safa and Akram Safa v. Hellenic Republic, ICSID Case No. ARB/16/20, Excerpts of Award (June 30, 2023) \[İngilizce]
+629	4	KUNYE	7	Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Award Redacted (June 20, 2023) \[İngilizce]
+635	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, AWARD (May 22, 2023) \[İngilizce]
+645	4	KUNYE	7	Infracapital F1 S.à r.l. and Infracapital Solar B.V. v. Kingdom of Spain, ICSID Case No. ARB/16/18, Award (May 2, 2023) \[İngilizce]
+651	4	KUNYE	7	Naftogaz and others v. Russian Federation, PCA Case No. 2017-16, Final Award (April 12, 2023) \[İngilizce]
+657	4	KUNYE	7	Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, Decision on the kingdom of spain’s application for annulment (March 20, 2023) \[İngilizce]
+663	4	KUNYE	7	The Lopez-Goyne Family Trust and others v. Republic of Nicaragua, ICSID Case No. ARB/17/44, Award of the Tribunal (March 1, 2023) \[İngilizce]
+671	4	ALT	0	*Asıl metin (İspanyolca*)
+679	4	KUNYE	7	Gramercy Funds Management LLC and Gramercy Peru Holdings LLC v. Republic of Peru, ICSID Case No. UNCT/18/2, REDACTED Award (December 6, 2022) \[İngilizce]
+697	4	KUNYE	7	Venezuela US, S.R.L. v. The Bolivarian Republic of Venezuela, PCA Case No. 2013-34, Final Award Eng (November 4, 2022) \[İngilizce]
+705	4	KUNYE	7	Venezuela US, S.R.L. v. The Bolivarian Republic of Venezuela, PCA Case No. 2013-34, Final Award Spa (November 4, 2022) \[İspanyolca]
+711	4	KUNYE	7	Cavalum SGPS, S.A. v. Kingdom of Spain, ICSID Case No. ARB/15/34, Award (September 29, 2022) \[İngilizce]
+725	4	KUNYE	7	Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on jurisdiction, liability and principles of quantum (September 14, 2022) \[İngilizce]
+739	4	KUNYE	7	Dominion Minerals Corp. v. Republic of Panama, ICSID Case No. ARB/16/13, Decision on Stay of Enforcement & Rule 41(5) (July 21, 2022) \[İngilizce]
+751	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, Decision on jurisdiction, liability and the principles of quantum (February 11, 2022) \[İngilizce]
+761	4	KUNYE	7	Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, Decisión sobre anulación (December 21, 2021) \[İspanyolca]
+767	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (November 5, 2021) \[İngilizce]
+781	4	ALT	0	*Asıl metin (İspanyolca*)
+797	4	KUNYE	7	Lion Mexico Consolidated L.P. v. United Mexican States, ICSID Case No. ARB(AF)/15/2, Award of the Tribunal (September 20, 2021) \[İngilizce]
+815	4	ALT	0	*Asıl metin (İspanyolca*)
+835	4	KUNYE	7	Infracapital F1 S.à r.l. and Infracapital Solar B.V. v. Kingdom of Spain, ICSID Case No. ARB/16/18, Decision on Jurisdiction, Liability and Directions on Quantum (September 13, 2021) \[İngilizce]
+843	4	KUNYE	7	Chevron and TexPet v. Ecuador (II), Partial Award on Threshold Issues of Track III (June 30, 2021) \[İngilizce]
+857	4	KUNYE	7	OOO Manolium-Processing v. The Republic of Belarus, PCA Case No. 2018-06, Final Award (Redacted) (June 22, 2021) \[İngilizce]
+863	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Annulment (May 28, 2021) \[İngilizce]
+871	4	KUNYE	7	Sodexo Pass International SAS v. Hungary, ICSID Case No. ARB/14/20, Excerpts of Decision on Annulment (May 7, 2021) \[İngilizce]
+879	4	KUNYE	7	Olympic Entertainment Group AS v. Ukraine, PCA Case No. 2019-18, Award (April 15, 2021) \[İngilizce]
+897	4	KUNYE	7	BayWa r.e. AG v. Kingdom of Spain, ICSID Case No. ARB/15/16, Award of the Tribunal (January 25, 2021) \[İngilizce]
+905	4	ALT	0	*Asıl metin (İspanyolca*)
+913	4	KUNYE	7	ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, AWARD (September 14, 2020) \[İngilizce]
+931	4	KUNYE	7	(DS)2, S.A., Peter de Sutter and Kristof de Sutter v. Republic of Madagascar, ICSID Case No. ARB/17/18, Award (Redacted) (April 17, 2020) \[Fransızca]
+945	4	KUNYE	7	Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, Decision on jurisdiction, liability and directions on quantum (March 9, 2020) \[İngilizce]
+955	4	KUNYE	7	Consutel Group S.p.A. in liquidazione c. République algérienne démocratique et populaire, Affaire CPA No. 2017-33, Sentence Finale (February 3, 2020) \[Fransızca]
+961	4	KUNYE	7	Magyar Farming Company Ltd, Kintyre Kft and Inicia Zrt v. Hungary, ICSID Case No. ARB/17/27, Award of the Tribunal (November 13, 2019) \[İngilizce]
+975	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Award (September 27, 2019) \[İngilizce]
+983	4	ALT	0	*Asıl metin (İspanyolca*)
+991	4	KUNYE	7	OperaFund Eco-Invest SICAV PLC and Schwab Holding AG v. Kingdom of Spain, ICSID Case No. ARB/15/36, Award of the Tribunal (September 6, 2019) \[İngilizce]
+1003	4	ALT	0	*Asıl metin (İspanyolca*)
+1015	4	KUNYE	7	9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Award (May 31, 2019) \[İngilizce]
+1023	4	KUNYE	7	CEF Energia B.V. v. Italian Republic, SCC Case No. V 2015/158, Award (January 16, 2019) \[İngilizce]
+1035	4	KUNYE	7	William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Government of Canada, PCA Case No. 2009-04, Award on Damages (January 10, 2019) \[İngilizce]
+1045	4	KUNYE	7	Mobil Investments Canada Inc. v. Canada, ICSID Case No. ARB/15/6, Procedural Order No. 9 (December 11, 2018) \[İngilizce]
+1061	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
+1067	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Laudo con Concurrencia y Disidencia (November 22, 2018) \[İspanyolca]
+1073	4	KUNYE	7	Foresight Luxembourg Solar 1 S.à r.l. and others v. Kingdom of Spain, SCC Case No. V 2015/150, Final Award and Partial Dissenting Opinion of Arbitrator Raúl Vinuesa (November 14, 2018) \[İngilizce]
+1087	4	KUNYE	7	Chevron and TexPet v. Ecuador (II), Decision on the Respondent's Request for Interpretation under Article 35 of the UNCITRAL (November 6, 2018) \[İngilizce]
+1093	4	KUNYE	7	David Aven et al. v. Republic of Costa Rica, ICSID Case No. UNCT/15/3, Award of the Tribunal (September 18, 2018) \[İngilizce]
+1105	4	KUNYE	7	Hela Schwarz GmbH v. People's Republic of China, ICSID Case No. ARB/17/19, Procedural Order No. 2 (August 10, 2018) \[İngilizce]
+1113	4	KUNYE	7	Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Award (June 15, 2018) \[İngilizce]
+1119	4	KUNYE	7	Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, AWARD (May 16, 2018) \[İngilizce]
+1135	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Award (November 30, 2017) \[İngilizce]
+1153	4	ALT	0	*Asıl metin (İspanyolca*)
+1173	4	KUNYE	7	Saint-Gobain Performance Plastics Europe v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/13, Award (November 3, 2017) \[İngilizce]
+1181	4	KUNYE	7	Caratube International Oil Company LLP and Devincci Salah Hourani v. Republic of Kazakhstan, ICSID Case No. ARB/13/13, Award of the Tribunal (September 27, 2017) \[İngilizce]
+1193	4	KUNYE	7	Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, LAUDO (July 25, 2017) \[İspanyolca]
+1207	4	KUNYE	7	Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Award of the Tribunal (July 21, 2017) \[İngilizce]
+1231	4	ALT	0	*Asıl metin (İspanyolca*)
+1259	4	KUNYE	7	Eiser Infrastructure Limited and Energia Solar Luxembourg S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/36, Final Award (May 4, 2017) \[İngilizce]
+1273	4	KUNYE	7	Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Final Award (February 10, 2017) \[İngilizce]
+1281	4	KUNYE	7	Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Counterclaims (February 7, 2017) \[İngilizce]
+1287	4	ALT	0	*Asıl metin (İspanyolca*)
+1293	4	KUNYE	7	Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
+1303	4	KUNYE	7	Getma International and others v. Republic of Guinea, ICSID Case No. ARB/11/29, Award of the Tribunal (August 16, 2016) \[Fransızca]
+1313	4	KUNYE	7	Dunkeld International Investment Ltd v. The Government of Belize, PCA Case No. 2010-13, Award (June 28, 2016) \[İngilizce]
+1331	4	KUNYE	7	Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Partial Final Award (May 6, 2016) \[İngilizce]
+1347	4	KUNYE	7	Crystallex International Corporation v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/11/2, Laudo (April 4, 2016) \[İspanyolca]
+1367	4	KUNYE	7	Mobil Exploration and Development Argentina Inc. Suc. Argentina y Mobil Argentina Sociedad Anónima c. República Argentina, Caso CIADI N.º ARB/04/16, Laudo (February 25, 2016) \[İspanyolca]
+1379	4	KUNYE	7	Tenaris S.A. and Talta - Trading e Marketing Sociedade Unipessoal Lda. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/11/26, Award of the Tribunal (January 29, 2016) \[İngilizce]
+1391	4	ALT	0	*Asıl metin (İspanyolca*)
+1403	4	KUNYE	7	Adem Dogan v. Turkmenistan, ICSID Case No. ARB/09/9, Decision on annulment (January 15, 2016) \[İngilizce]
+1417	4	KUNYE	7	Joseph Houben v. Republic of Burundi, ICSID Case No. ARB/13/7, Award of the Tribunal (January 12, 2016) \[Fransızca]
+1425	4	KUNYE	7	Hrvatska Elektroprivreda d.d. v. Republic of Slovenia, ICSID Case No. ARB/05/24, Award of the Tribunal (December 17, 2015) \[İngilizce]
+1433	4	KUNYE	7	Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Award (March 13, 2015) \[İngilizce]
+1447	4	ALT	0	*Asıl metin (İspanyolca*)
+1461	4	KUNYE	7	Khan Resources Inc. and others v. Government of Mongolia, PCA Case No. 2011-09, Award on the Merits (March 2, 2015) \[İngilizce]
+1471	4	KUNYE	7	British Caribbean Bank Ltd v. The Government of Belize, PCA Case No. 2010-18, Order No. 12 (February 20, 2015) \[İngilizce]
+1477	4	KUNYE	7	Daimler Financial Services AG v. Argentine Republic, ICSID Case No. ARB/05/1, Decision on Annulment (January 7, 2015) \[İngilizce]
+1485	4	ALT	0	*Asıl metin (İspanyolca*)
+1493	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, AWARD (September 22, 2014) \[İngilizce]
+1499	4	KUNYE	7	OAO Tatneft v. Ukraine, PCA Case No. 2008-8, Award on the Merits (July 29, 2014) \[İngilizce]
+1507	4	KUNYE	7	Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
+1523	4	ALT	0	*Asıl metin (İspanyolca*)
+1529	4	KUNYE	7	AES Corporation and Tau Power B.V. v. Republic of Kazakhstan, ICSID Case No. ARB/10/16, Award (November 1, 2013) \[İngilizce]
+1535	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Jurisdiction and Merits (September 3, 2013) \[İngilizce]
+1547	4	ALT	0	*Asıl metin (İspanyolca*)
+1561	4	KUNYE	7	Convial Callao S.A. and CCI - Compañía de Concesiones de Infraestructura S.A. v. Republic of Peru, ICSID Case No. ARB/10/2, LAUDO FINAL (May 21, 2013) \[İspanyolca]
+1573	4	KUNYE	7	The Rompetrol Group N.V. v. Romania, ICSID Case No. ARB/06/3, Award of the Tribunal (May 6, 2013) \[İngilizce]
+1579	4	KUNYE	7	Franck Charles Arif v. Republic of Moldova, ICSID Case No. ARB/11/23, Award of the Tribunal (April 8, 2013) \[İngilizce]
+1589	4	KUNYE	7	Achmea B.V. (formerly Eureko B.V.) v. The Slovak Republic, PCA Case No. 2008-13, Final Award (December 7, 2012) \[İngilizce]
+1595	4	KUNYE	7	Bureau Veritas, Inspection, Valuation, Assessment and Control, BIVAC B.V. v. Republic of Paraguay, ICSID Case No. ARB/07/9, Further Decision on Objections to Jurisdiction (October 9, 2012) \[İngilizce]
+1601	4	ALT	0	*Asıl metin (İspanyolca*)
+1607	4	KUNYE	7	Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Award (October 5, 2012) \[İngilizce]
+1627	4	ALT	0	*Asıl metin (İspanyolca*)
+1649	4	KUNYE	7	Railroad Development Corporation v. Republic of Guatemala, ICSID Case No. ARB/07/23, Award (June 29, 2012) \[İngilizce]
+1659	4	KUNYE	7	Mobil Investments Canada Inc. and Murphy Oil Corporation v. Canada, ICSID Case No. ARB(AF)/07/4, Decision on Liability and on Principles of Quantum (May 22, 2012) \[İngilizce]
+1673	4	KUNYE	7	Reinhard Hans Unglaube v. Republic of Costa Rica, ICSID Case No. ARB/09/20, AWARD (May 16, 2012) \[İngilizce]
+1679	4	KUNYE	7	Spyridon Roussalis v. Romania, ICSID Case No. ARB/06/1, Award (December 7, 2011) \[İngilizce]
+1689	4	KUNYE	7	Continental Casualty Company v. Argentine Republic, ICSID Case No. ARB/03/9, Decision on Annulment (September 16, 2011) \[İngilizce]
+1695	4	ALT	0	*Asıl metin (İspanyolca*)
+1701	4	KUNYE	7	ATA Construction, Industrial and Trading Company v. Hashemite Kingdom of Jordan, ICSID Case No. ARB/08/2, Award (May 18, 2010) \[İngilizce]
+1715	4	KUNYE	7	Ron Fuchs v. Georgia, ICSID Case No. ARB/07/15, Award (March 3, 2010) \[İngilizce]
+1725	4	KUNYE	7	Ioannis Kardassopoulos v. Georgia, ICSID Case No. ARB/05/18, Award (March 3, 2010) \[İngilizce]
+1735	4	KUNYE	7	EDF (Services) Limited v. Romania, ICSID Case No. ARB/05/13, Award (October 8, 2009) \[İngilizce]
+1741	4	KUNYE	7	Bernardus Henricus Funnekotter and others v. Republic of Zimbabwe, ICSID Case No. ARB/05/6, AWARD (April 22, 2009) \[İngilizce]
+1751	4	KUNYE	7	Duke Energy Electroquil Partners and Electroquil S.A. v. Republic of Ecuador, ICSID Case No. ARB/04/19, Award (August 18, 2008) \[İngilizce]
+1761	4	KUNYE	7	Biwater Gauff (Tanzania) Limited v. United Republic of Tanzania, ICSID Case No. ARB/05/22, Award (July 24, 2008) \[İngilizce]
+1773	4	KUNYE	7	OKO Pankki Oyj and others v. Republic of Estonia, ICSID Case No. ARB/04/6, Award (November 19, 2007) \[İngilizce]
+1783	4	KUNYE	7	Sempra Energy International v. Argentine Republic, ICSID Case No. ARB/02/16, Award of the Tribunal (September 28, 2007) \[İngilizce]
+1789	4	ALT	0	*Asıl metin (İspanyolca*)
+1797	4	KUNYE	7	Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Decision on Provisional Measures (August 17, 2007) \[İngilizce]
+1811	4	ALT	0	*Asıl metin (İspanyolca*)
+1829	4	KUNYE	7	LG&E Energy Corp., LG&E Capital Corp. and LG&E International Inc. v. Argentine Republic, ICSID Case No. ARB/02/1, Award (July 25, 2007) \[İngilizce]
+1839	4	ALT	0	*Asıl metin (İspanyolca*)
+1849	4	KUNYE	7	PSEG Global Inc. and Konya Ilgin Elektrik Üretim ve Ticaret Limited Sirketi v. Republic of Turkey, ICSID Case No. ARB/02/5, Award (January 19, 2007) \[İngilizce]
+1855	4	KUNYE	7	ADC Affiliate Limited and ADC & ADMC Management Limited v. Republic of Hungary, ICSID Case No. ARB/03/16, Award (October 2, 2006) \[İngilizce]
+1873	4	KUNYE	7	Inceysa Vallisoletana, S.L. v. Republic of El Salvador, ICSID Case No. ARB/03/26, Award (English translation) (August 2, 2006) \[İngilizce]
+1879	4	KUNYE	7	AIG Capital Partners, Inc. and CJSC Tema Real Estate Company v. Republic of Kazakhstan, ICSID Case No. ARB/01/6, Award. 7 October 2003 (October 7, 2003) \[İngilizce]
+1885	4	KUNYE	7	S.D. Myers, Inc. v. Government of Canada, NAFTA/UNCITRAL, Final Award (December 30, 2002) \[İngilizce]
+1895	4	KUNYE	7	S.D. Myers, Inc. v. Government of Canada, NAFTA/UNCITRAL, Separate Opinion by Dr. Bryan Schwartz (November 12, 2000) \[İngilizce]
+1903	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, Concurring and Dissenting Opinion of Judge Charles N. Brower (September 22, 2014) \[İngilizce]
+1915	4	KUNYE	7	JSC Commercial Bank Privatbank v. Igor Valeryevich Kolomoisky and others, High Court of Justice of England and Wales (Chancery Division), \[2025] EWHC 1987 (Ch), Judgment (July 30, 2025) \[İngilizce]
+1921	4	KUNYE	7	William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Attorney General of Canada, Ontario Superior Court of Justice, 2022 ONSC 6583, Reasons for Decision (November 24, 2022) \[İngilizce]
+1927	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, United States District Court for the District of Columbia, No. 1:14-cv-02014, Memorandum Opinion (November 20, 2015) \[İngilizce]
+1939	4	KUNYE	7	Liberty Seguros Compañía de Seguros y Reaseguros v. Venezuela, Award (July 30, 2026) \[İngilizce]
+1955	4	KUNYE	7	Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Award (Redacted) (July 27, 2026) \[İngilizce]
+1963	4	ALT	0	*Asıl metin (İspanyolca*)
+1971	4	KUNYE	7	Windstream Energy LLC v. Government of Canada (II), PCA Case No. 2021-26, Award (Corrected) (Public Version) (April 20, 2026) \[İngilizce]
+1981	4	KUNYE	7	Veolia Propreté SAS v. Italian Republic, ICSID Case No. ARB/18/20, Award of the Tribunal (September 26, 2025) \[İngilizce]
+1989	4	KUNYE	7	Akgün İnşaat Makina Sanayii ve Dış Ticaret Ltd. Şti. v. The Federal Democratic Republic of Ethiopia, Final Award (Save as to Costs) (August 29, 2025) \[İngilizce]
+2005	4	KUNYE	7	AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
+2011	4	ALT	0	*Asıl metin (İspanyolca*)
+2017	4	KUNYE	7	Webuild S.p.A. (formerly Salini Impregilo S.p.A.) v. Argentine Republic, ICSID Case No. ARB/15/39, Award of the Tribunal (April 28, 2025) \[İngilizce]
+2035	4	ALT	0	*Asıl metin (İspanyolca*)
+2055	4	KUNYE	7	Energía y Renovación Holding, S.A. v. Republic of Guatemala, ICSID Case No. ARB/21/56, Award of the Tribunal (March 31, 2025) \[İspanyolca]
+2065	4	KUNYE	7	EP Wind Project (Rom) Six Ltd. v. Romania, ICSID Case No. ARB/20/15, Decision on Jurisdiction, Liability and Principles of Quantum (March 17, 2025) \[İngilizce]
+2073	4	KUNYE	7	Interconexión Eléctrica S.A. E.S.P. v. Republic of Chile, ICSID Case No. ARB/21/27, Award (December 13, 2024) \[İspanyolca]
+2083	4	KUNYE	7	DCM Energy GmbH & Co. Solar 1 KG and others v. Kingdom of Spain, ICSID Case No. ARB/17/41, Decision on Jurisdiction, Liability and Quantum Principles (September 30, 2024) \[İngilizce]
+2097	4	KUNYE	7	Eco Oro Minerals Corp. v. Republic of Colombia, ICSID Case No. ARB/16/41, Award, Dissenting Opinion and Declaration on Costs (Redacted) (July 15, 2024) \[İngilizce]
+2105	4	ALT	0	*Asıl metin (İspanyolca*)
+2113	4	KUNYE	7	Angel Samuel Seda and others v. Republic of Colombia, ICSID Case No. ARB/19/6, Award (June 27, 2024) \[İngilizce]
+2127	4	ALT	0	*Asıl metin (İspanyolca*)
+2143	4	KUNYE	7	B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Final Award (June 21, 2024) \[İngilizce]
+2153	4	ALT	0	*Asıl metin (İspanyolca*)
+2165	4	KUNYE	7	Sociedad Aeroportuaria Kuntur Wasi S.A. and Corporación América S.A. v. Republic of Peru, ICSID Case No. ARB/18/27, Award of the Tribunal (May 9, 2024) \[İngilizce]
+2179	4	ALT	0	*Asıl metin (İspanyolca*)
+2195	4	KUNYE	7	Glencore International A.G., C. I. Prodeco S.A., and Sociedad Portuaria Puerto Nuevo S.A. v. Republic of Colombia, ICSID Case No. ARB/19/22, Award of the Tribunal (April 19, 2024) \[İngilizce]
+2205	4	ALT	0	*Asıl metin (İspanyolca*)
+2217	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, AWARD (February 20, 2024) \[İngilizce]
+2223	4	KUNYE	7	Latin American Regional Aviation Holding S. de R.L. v. Oriental Republic of Uruguay, ICSID Case No. ARB/19/16, Award of the Tribunal (February 13, 2024) \[İspanyolca]
+2237	4	KUNYE	7	Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Final Award (October 6, 2023) \[İngilizce]
+2245	4	ALT	0	*Asıl metin (İspanyolca*)
+2253	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Award (September 8, 2023) \[İngilizce]
+2267	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Laudo (September 8, 2023) \[İspanyolca]
+2281	4	KUNYE	7	Rand Investments Ltd. and others v. Republic of Serbia, ICSID Case No. ARB/18/8, REDACTED Award (June 29, 2023) \[İngilizce]
+2295	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, AWARD (May 22, 2023) \[İngilizce]
+2305	4	KUNYE	7	Naftogaz and others v. Russian Federation, PCA Case No. 2017-16, Final Award (April 12, 2023) \[İngilizce]
+2317	4	KUNYE	7	Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case No. ARB/18/46, Award of the Tribunal (March 3, 2023) \[İngilizce]
+2333	4	KUNYE	7	The Lopez-Goyne Family Trust and others v. Republic of Nicaragua, ICSID Case No. ARB/17/44, Award of the Tribunal (March 1, 2023) \[İngilizce]
+2345	4	ALT	0	*Asıl metin (İspanyolca*)
+2357	4	KUNYE	7	Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on jurisdiction, liability and principles of quantum (September 14, 2022) \[İngilizce]
+2371	4	KUNYE	7	Scholz Holding GmbH v. Kingdom of Morocco, ICSID Case No. ARB/19/2, Award of the Tribunal (August 1, 2022) \[Fransızca]
+2379	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, Decision on jurisdiction, liability and principles of reparation (July 11, 2022) \[İngilizce]
+2395	4	KUNYE	7	InfraRed Environmental Infrastructure GP Limited and others v. Kingdom of Spain, ICSID Case No. ARB/14/12, Decision on Annulment (June 10, 2022) \[İngilizce]
+2405	4	ALT	0	*Asıl metin (İspanyolca*)
+2417	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, Decision on jurisdiction, liability and the principles of quantum (February 11, 2022) \[İngilizce]
+2427	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Award of the Tribunal (November 5, 2021) \[İngilizce]
+2443	4	ALT	0	*Asıl metin (İspanyolca*)
+2463	4	KUNYE	7	Olympic Entertainment Group AS v. Ukraine, PCA Case No. 2019-18, Award (April 15, 2021) \[İngilizce]
+2473	4	KUNYE	7	B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Annex II-B to Procedural Order No. 10 (March 26, 2021) \[İngilizce]
+2481	4	KUNYE	7	Eurus Energy Holdings Corporation v. Kingdom of Spain, ICSID Case No. ARB/16/4, Decision on Jurisdiction and Liability (March 17, 2021) \[İngilizce]
+2497	4	ALT	0	*Asıl metin (İspanyolca*)
+2513	4	KUNYE	7	BayWa r.e. AG v. Kingdom of Spain, ICSID Case No. ARB/15/16, Award of the Tribunal (January 25, 2021) \[İngilizce]
+2529	4	ALT	0	*Asıl metin (İspanyolca*)
+2545	4	KUNYE	7	ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, AWARD (September 14, 2020) \[İngilizce]
+2561	4	KUNYE	7	(DS)2, S.A., Peter de Sutter and Kristof de Sutter v. Republic of Madagascar, ICSID Case No. ARB/17/18, Award (Redacted) (April 17, 2020) \[Fransızca]
+2573	4	KUNYE	7	Grenada Private Power Limited and WRB Enterprises, Inc. v. Grenada, ICSID Case No. ARB/17/13, AWARD (March 19, 2020) \[İngilizce]
+2583	4	KUNYE	7	Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, Decision on jurisdiction, liability and directions on quantum (March 9, 2020) \[İngilizce]
+2589	4	KUNYE	7	Consutel Group S.p.A. in liquidazione c. République algérienne démocratique et populaire, Affaire CPA No. 2017-33, Sentence Finale (February 3, 2020) \[Fransızca]
+2601	4	KUNYE	7	OperaFund Eco-Invest SICAV PLC and Schwab Holding AG v. Kingdom of Spain, ICSID Case No. ARB/15/36, Award of the Tribunal (September 6, 2019) \[İngilizce]
+2621	4	ALT	0	*Asıl metin (İspanyolca*)
+2645	4	KUNYE	7	9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Award (May 31, 2019) \[İngilizce]
+2655	4	KUNYE	7	CEF Energia B.V. v. Italian Republic, SCC Case No. V 2015/158, Award (January 16, 2019) \[İngilizce]
+2665	4	KUNYE	7	William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Government of Canada, PCA Case No. 2009-04, Award on Damages (January 10, 2019) \[İngilizce]
+2679	4	KUNYE	7	RREEF Infrastructure (G.P.) Limited and RREEF Pan-European Infrastructure Two Lux S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/30, Decision on Responsibility and on the Principles of Quantum (November 30, 2018) \[İngilizce]
+2689	4	ALT	0	*Asıl metin (İspanyolca*)
+2701	4	KUNYE	7	Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, Decision on the respondent's request for a supplementary decision (November 29, 2018) \[İngilizce]
+2715	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
+2733	4	KUNYE	7	Foresight Luxembourg Solar 1 S.à r.l. and others v. Kingdom of Spain, SCC Case No. V 2015/150, Final Award and Partial Dissenting Opinion of Arbitrator Raúl Vinuesa (November 14, 2018) \[İngilizce]
+2755	4	KUNYE	7	David Aven et al. v. Republic of Costa Rica, ICSID Case No. UNCT/15/3, Award of the Tribunal (September 18, 2018) \[İngilizce]
+2767	4	KUNYE	7	Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Award (June 15, 2018) \[İngilizce]
+2785	4	KUNYE	7	Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, AWARD (May 16, 2018) \[İngilizce]
+2807	4	KUNYE	7	Novenergia II – Energy & Environment (SCA), SICAR v. Kingdom of Spain, SCC Case No. 2015/063, Final Award (February 15, 2018) \[İngilizce]
+2819	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Award (November 30, 2017) \[İngilizce]
+2837	4	ALT	0	*Asıl metin (İspanyolca*)
+2857	4	KUNYE	7	Caratube International Oil Company LLP and Devincci Salah Hourani v. Republic of Kazakhstan, ICSID Case No. ARB/13/13, Award of the Tribunal (September 27, 2017) \[İngilizce]
+2873	4	KUNYE	7	Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Award of the Tribunal (July 21, 2017) \[İngilizce]
+2889	4	ALT	0	*Asıl metin (İspanyolca*)
+2905	4	KUNYE	7	PL Holdings S.à.r.l. v. Republic of Poland, SCC Arbitration No. V 2014/163, Partial Award (June 28, 2017) \[İngilizce]
+2917	4	KUNYE	7	Eiser Infrastructure Limited and Energia Solar Luxembourg S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/36, Final Award (May 4, 2017) \[İngilizce]
+2929	4	KUNYE	7	Venezuela Holdings B.V. and others v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/27, Decision on Annulment (March 9, 2017) \[İngilizce]
+2937	4	ALT	0	*Asıl metin (İspanyolca*)
+2945	4	KUNYE	7	Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Reconsideration and Award (February 7, 2017) \[İngilizce]
+2957	4	ALT	0	*Asıl metin (İspanyolca*)
+2971	4	KUNYE	7	Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Decision on Annulment (December 27, 2016) \[İngilizce]
+2983	4	ALT	0	*Asıl metin (İspanyolca*)
+2997	4	KUNYE	7	Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
+3005	4	KUNYE	7	Getma International and others v. Republic of Guinea, ICSID Case No. ARB/11/29, Award of the Tribunal (August 16, 2016) \[Fransızca]
+3011	4	KUNYE	7	Dunkeld International Investment Ltd v. The Government of Belize, PCA Case No. 2010-13, Award (June 28, 2016) \[İngilizce]
+3017	4	KUNYE	7	Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Partial Final Award (May 6, 2016) \[İngilizce]
+3029	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Second Expert Valuation Report of Prof. Graham Davis and the Brattle Group (April 13, 2016) \[İngilizce]
+3061	4	KUNYE	7	Crystallex International Corporation v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/11/2, Laudo (April 4, 2016) \[İspanyolca]
+3073	4	KUNYE	7	Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Decision on Stay (February 29, 2016) \[İngilizce]
+3081	4	KUNYE	7	EDF International S.A., SAUR International S.A. and León Participaciones Argentinas S.A. v. Argentine Republic, ICSID Case No. ARB/03/23, Decision on Annulment (February 5, 2016) \[İngilizce]
+3087	4	ALT	0	*Asıl metin (İspanyolca*)
+3093	4	KUNYE	7	Tenaris S.A. and Talta - Trading e Marketing Sociedade Unipessoal Lda. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/11/26, Award of the Tribunal (January 29, 2016) \[İngilizce]
+3113	4	ALT	0	*Asıl metin (İspanyolca*)
+3137	4	KUNYE	7	Adel A Hamadi Al Tamimi v. Sultanate of Oman, ICSID Case No. ARB/11/33, Award (November 3, 2015) \[İngilizce]
+3145	4	KUNYE	7	Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Award (March 13, 2015) \[İngilizce]
+3161	4	ALT	0	*Asıl metin (İspanyolca*)
+3179	4	KUNYE	7	Khan Resources Inc. and others v. Government of Mongolia, PCA Case No. 2011-09, Award on the Merits (March 2, 2015) \[İngilizce]
+3185	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, Decision regarding the claimant’s and the respondent’s requests for corrections (December 15, 2014) \[İngilizce]
+3203	4	KUNYE	7	Venezuela Holdings B.V. and others v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/27, Award of the Tribunal (October 9, 2014) \[İngilizce]
+3213	4	ALT	0	*Asıl metin (İspanyolca*)
+3223	4	KUNYE	7	Vigotop Limited v. Hungary, ICSID Case No. ARB/11/22, AWARD (October 1, 2014) \[İngilizce]
+3229	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, AWARD (September 22, 2014) \[İngilizce]
+3245	4	KUNYE	7	OAO Tatneft v. Ukraine, PCA Case No. 2008-8, Award on the Merits (July 29, 2014) \[İngilizce]
+3263	4	KUNYE	7	Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
+3277	4	KUNYE	7	TECO Guatemala Holdings, LLC v. Republic of Guatemala, ICSID Case No. ARB/10/23, Award of the Tribunal (December 19, 2013) \[İngilizce]
+3291	4	ALT	0	*Asıl metin (İspanyolca*)
+3315	4	ALT	0	*Asıl metin (İspanyolca*)
+3325	4	KUNYE	7	Franck Charles Arif v. Republic of Moldova, ICSID Case No. ARB/11/23, Award of the Tribunal (April 8, 2013) \[İngilizce]
+3339	4	KUNYE	7	Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Award (October 5, 2012) \[İngilizce]
+3353	4	ALT	0	*Asıl metin (İspanyolca*)
+3367	4	KUNYE	7	Swisslion DOO Skopje v. Macedonia, former Yugoslav Republic of, ICSID Case No. ARB/09/16, Award (July 6, 2012) \[İngilizce]
+3381	4	KUNYE	7	Caratube International Oil Company LLP v. Republic of Kazakhstan, ICSID Case No. ARB/08/12, Award (June 5, 2012) \[İngilizce]
+3393	4	KUNYE	7	Impregilo S.p.A. v. Argentine Republic, ICSID Case No. ARB/07/17, Concurring and Dissenting Opinion of Judge Charles N. Brower (June 21, 2011) \[İngilizce]
+3399	4	ALT	0	*Asıl metin (İspanyolca*)
+3405	4	KUNYE	7	Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Decision on Liability (December 27, 2010) \[İngilizce]
+3415	4	ALT	0	*Asıl metin (İspanyolca*)
+3425	4	KUNYE	7	Talsud, S.A. v. United Mexican States, ICSID Case No. ARB(AF)/04/4, Award (June 16, 2010) \[İngilizce]
+3431	4	ALT	0	*Asıl metin (İspanyolca*)
+3437	4	KUNYE	7	Gemplus, S.A., SLP, S.A. and Gemplus Industrial, S.A. de C.V. v. United Mexican States, ICSID Case No. ARB(AF)/04/3, Award (June 16, 2010) \[İngilizce]
+3443	4	ALT	0	*Asıl metin (İspanyolca*)
+3449	4	KUNYE	7	Ron Fuchs v. Georgia, ICSID Case No. ARB/07/15, Award (March 3, 2010) \[İngilizce]
+3459	4	KUNYE	7	Ioannis Kardassopoulos v. Georgia, ICSID Case No. ARB/05/18, Award (March 3, 2010) \[İngilizce]
+3469	4	KUNYE	7	Glamis Gold, Ltd. v. United States of America, NAFTA/UNCITRAL, Award (June 8, 2009) \[İngilizce]
+3489	4	KUNYE	7	Biwater Gauff (Tanzania) Limited v. United Republic of Tanzania, ICSID Case No. ARB/05/22, Award (July 24, 2008) \[İngilizce]
+3497	4	KUNYE	7	Sempra Energy International v. Argentine Republic, ICSID Case No. ARB/02/16, Award of the Tribunal (September 28, 2007) \[İngilizce]
+3503	4	ALT	0	*Asıl metin (İspanyolca*)
+3509	4	KUNYE	7	Parkerings-Compagniet AS v. Republic of Lithuania, ICSID Case No. ARB/05/8, Award (September 11, 2007) \[İngilizce]
+3517	4	KUNYE	7	ADC Affiliate Limited and ADC & ADMC Management Limited v. Republic of Hungary, ICSID Case No. ARB/03/16, Award (October 2, 2006) \[İngilizce]
+3527	4	KUNYE	7	CMS Gas Transmission Company v. Argentine Republic, ICSID Case No. ARB/01/8, Award of the Tribunal (May 12, 2005) \[İngilizce]
+3541	4	ALT	0	*Asıl metin (İspanyolca*)
+3555	4	KUNYE	7	Técnicas Medioambientales Tecmed, S.A. v. United Mexican States, ICSID Case No. ARB(AF)/00/2, Award of the Tribunal (May 29, 2003) \[İngilizce]
+3569	4	ALT	0	*Asıl metin (İspanyolca*)
+3585	4	KUNYE	7	Wena Hotels Limited v. Arab Republic of Egypt, ICSID Case No. ARB/98/4, Award (December 8, 2000) \[İngilizce]
+3593	4	KUNYE	7	Southern Pacific Properties (Middle East) Limited v. Arab Republic of Egypt, ICSID Case No. ARB/84/3, Award of the Tribunal (May 20, 1992) \[İngilizce]
+3603	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, Quantum Dissenting Opinion of Judge O. Thomas Johnson \[İngilizce]
+3615	4	KUNYE	7	JSC Commercial Bank Privatbank v. Igor Valeryevich Kolomoisky and others, High Court of Justice of England and Wales (Chancery Division), \[2025] EWHC 1987 (Ch), Judgment (July 30, 2025) \[İngilizce]
+3621	4	KUNYE	7	Republic of Kazakhstan v. World Wide Minerals Ltd and another, High Court of Justice of England and Wales (Commercial Court), \[2020] EWHC 3068 (Comm), Judgment (September 15, 2020) \[İngilizce]
+3635	4	KUNYE	7	Mobil Cerro Negro Ltd v. Petroleos De Venezuela SA, High Court of Justice of England and Wales (Commercial Court), \[2008] EWHC 532 (Comm), Judgment (March 18, 2008) \[İngilizce]
+3643	4	KUNYE	7	Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Award (Redacted) (July 27, 2026) \[İngilizce]
+3657	4	ALT	0	*Asıl metin (İspanyolca*)
+3673	4	KUNYE	7	BA Desarrollos LLC v. Argentine Republic, ICSID Case No. ARB/23/32, Procedural Order No. 16 (May 20, 2026) \[İngilizce]
+3691	4	ALT	0	*Asıl metin (İspanyolca*)
+3711	4	KUNYE	7	Mainstream Renewable Power Ltd and others v. Federal Republic of Germany, ICSID Case No. ARB/21/26, Award (May 13, 2026) \[İngilizce]
+3727	4	KUNYE	7	Windstream Energy LLC v. Government of Canada (II), PCA Case No. 2021-26, Award (Corrected) (Public Version) (April 20, 2026) \[İngilizce]
+3737	4	KUNYE	7	Veolia Propreté SAS v. Italian Republic, ICSID Case No. ARB/18/20, Award of the Tribunal (September 26, 2025) \[İngilizce]
+3759	4	KUNYE	7	Akgün İnşaat Makina Sanayii ve Dış Ticaret Ltd. Şti. v. The Federal Democratic Republic of Ethiopia, Final Award (Save as to Costs) (August 29, 2025) \[İngilizce]
+3783	4	KUNYE	7	Lupaka Gold Corp. v. Republic of Peru, ICSID Case No. ARB/20/46, Award Redacted (June 30, 2025) \[İngilizce]
+3791	4	ALT	0	*Asıl metin (İspanyolca*)
+3799	4	KUNYE	7	AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
+3809	4	ALT	0	*Asıl metin (İspanyolca*)
+3819	4	KUNYE	7	Energía y Renovación Holding, S.A. v. Republic of Guatemala, ICSID Case No. ARB/21/56, Award of the Tribunal (March 31, 2025) \[İspanyolca]
+3827	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Annulment (January 22, 2025) \[İngilizce]
+3839	4	ALT	0	*Asıl metin (İspanyolca*)
+3855	4	KUNYE	7	Eco Oro Minerals Corp. v. Republic of Colombia, ICSID Case No. ARB/16/41, Award, Dissenting Opinion and Declaration on Costs (Redacted) (July 15, 2024) \[İngilizce]
+3869	4	ALT	0	*Asıl metin (İspanyolca*)
+3885	4	KUNYE	7	Red Eagle Exploration Limited v. Republic of Colombia, ICSID Case No. ARB/18/12, Award of the Tribunal (February 28, 2024) \[İngilizce]
+3899	4	ALT	0	*Asıl metin (İspanyolca*)
+3915	4	KUNYE	7	Latin American Regional Aviation Holding S. de R.L. v. Oriental Republic of Uruguay, ICSID Case No. ARB/19/16, Award of the Tribunal (February 13, 2024) \[İspanyolca]
+3933	4	KUNYE	7	Latam Hydro LLC and CH Mamacocha S.R.L. v. Republic of Peru, ICSID Case No. ARB/19/28, Award and Dissenting Opinion (December 20, 2023) \[İngilizce]
+3941	4	ALT	0	*Asıl metin (İspanyolca*)
+3949	4	KUNYE	7	Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Final Award (October 6, 2023) \[İngilizce]
+3961	4	ALT	0	*Asıl metin (İspanyolca*)
+3973	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Award (September 8, 2023) \[İngilizce]
+3985	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Laudo (September 8, 2023) \[İspanyolca]
+3997	4	KUNYE	7	Rand Investments Ltd. and others v. Republic of Serbia, ICSID Case No. ARB/18/8, REDACTED Award (June 29, 2023) \[İngilizce]
+4015	4	KUNYE	7	Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Award Redacted (June 20, 2023) \[İngilizce]
+4025	4	KUNYE	7	Naftogaz and others v. Russian Federation, PCA Case No. 2017-16, Final Award (April 12, 2023) \[İngilizce]
+4037	4	KUNYE	7	Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case No. ARB/18/46, Award of the Tribunal (March 3, 2023) \[İngilizce]
+4053	4	KUNYE	7	The Lopez-Goyne Family Trust and others v. Republic of Nicaragua, ICSID Case No. ARB/17/44, Award of the Tribunal (March 1, 2023) \[İngilizce]
+4065	4	ALT	0	*Asıl metin (İspanyolca*)
+4077	4	KUNYE	7	Gramercy Funds Management LLC and Gramercy Peru Holdings LLC v. Republic of Peru, ICSID Case No. UNCT/18/2, REDACTED Award (December 6, 2022) \[İngilizce]
+4091	4	KUNYE	7	Omega Engineering LLC and Oscar Rivera v. Republic of Panama, ICSID Case No. ARB/16/42, Award of the Tribunal (October 14, 2022) \[İngilizce]
+4103	4	KUNYE	7	Cavalum SGPS, S.A. v. Kingdom of Spain, ICSID Case No. ARB/15/34, Award (September 29, 2022) \[İngilizce]
+4109	4	KUNYE	7	Dominion Minerals Corp. v. Republic of Panama, ICSID Case No. ARB/16/13, Decision on Stay of Enforcement & Rule 41(5) (July 21, 2022) \[İngilizce]
+4121	4	KUNYE	7	Banco Bilbao Vizcaya Argentaria S.A. v. Plurinational State of Bolivia, ICSID Case No. ARB(AF)/18/5, Award of the Tribunal (July 12, 2022) \[İspanyolca]
+4129	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, Decision on jurisdiction, liability and principles of reparation (July 11, 2022) \[İngilizce]
+4141	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, Decision on jurisdiction, liability and the principles of quantum (February 11, 2022) \[İngilizce]
+4151	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Award of the Tribunal (November 5, 2021) \[İngilizce]
+4159	4	ALT	0	*Asıl metin (İspanyolca*)
+4167	4	KUNYE	7	Lion Mexico Consolidated L.P. v. United Mexican States, ICSID Case No. ARB(AF)/15/2, Award of the Tribunal (September 20, 2021) \[İngilizce]
+4179	4	ALT	0	*Asıl metin (İspanyolca*)
+4201	4	KUNYE	7	OOO Manolium-Processing v. The Republic of Belarus, PCA Case No. 2018-06, Final Award (Redacted) (June 22, 2021) \[İngilizce]
+4217	4	KUNYE	7	Olympic Entertainment Group AS v. Ukraine, PCA Case No. 2019-18, Award (April 15, 2021) \[İngilizce]
+4227	4	KUNYE	7	B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Annex II-B to Procedural Order No. 10 (March 26, 2021) \[İngilizce]
+4239	4	KUNYE	7	Red Eagle Exploration Limited v. Republic of Colombia, ICSID Case No. ARB/18/12, Procedural Order No. 2 (January 18, 2021) \[İngilizce]
+4253	4	KUNYE	7	ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, AWARD (September 14, 2020) \[İngilizce]
+4271	4	KUNYE	7	Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, AWARD (August 5, 2020) \[İngilizce]
+4281	4	KUNYE	7	(DS)2, S.A., Peter de Sutter and Kristof de Sutter v. Republic of Madagascar, ICSID Case No. ARB/17/18, Award (Redacted) (April 17, 2020) \[Fransızca]
+4289	4	KUNYE	7	Grenada Private Power Limited and WRB Enterprises, Inc. v. Grenada, ICSID Case No. ARB/17/13, AWARD (March 19, 2020) \[İngilizce]
+4303	4	KUNYE	7	Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, Decision on jurisdiction, liability and directions on quantum (March 9, 2020) \[İngilizce]
+4315	4	KUNYE	7	Rand Investments Ltd. and others v. Republic of Serbia, ICSID Case No. ARB/18/8, Procedural Order No. 6 (January 13, 2020) \[İngilizce]
+4323	4	KUNYE	7	Magyar Farming Company Ltd, Kintyre Kft and Inicia Zrt v. Hungary, ICSID Case No. ARB/17/27, Award of the Tribunal (November 13, 2019) \[İngilizce]
+4339	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Award (September 27, 2019) \[İngilizce]
+4347	4	ALT	0	*Asıl metin (İspanyolca*)
+4355	4	KUNYE	7	United Utilities (Tallinn) B.V. and Aktsiaselts Tallinna Vesi v. Republic of Estonia, ICSID Case No. ARB/14/24, Award of the Tribunal (June 21, 2019) \[İngilizce]
+4363	4	KUNYE	7	9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Award (May 31, 2019) \[İngilizce]
+4373	4	KUNYE	7	Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Decision on Annulment (May 29, 2019) \[İngilizce]
+4383	4	ALT	0	*Asıl metin (İspanyolca*)
+4395	4	KUNYE	7	William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Government of Canada, PCA Case No. 2009-04, Award on Damages (January 10, 2019) \[İngilizce]
+4405	4	KUNYE	7	RREEF Infrastructure (G.P.) Limited and RREEF Pan-European Infrastructure Two Lux S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/30, Decision on Responsibility and on the Principles of Quantum (November 30, 2018) \[İngilizce]
+4417	4	ALT	0	*Asıl metin (İspanyolca*)
+4433	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
+4451	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Laudo con Concurrencia y Disidencia (November 22, 2018) \[İspanyolca]
+4463	4	KUNYE	7	David Aven et al. v. Republic of Costa Rica, ICSID Case No. UNCT/15/3, Award of the Tribunal (September 18, 2018) \[İngilizce]
+4475	4	KUNYE	7	Georg Gavrilović and Gavrilović d.o.o. v. Republic of Croatia, ICSID Case No. ARB/12/39, Award (July 25, 2018) \[İngilizce]
+4487	4	KUNYE	7	Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Award (June 15, 2018) \[İngilizce]
+4499	4	KUNYE	7	Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, AWARD (May 16, 2018) \[İngilizce]
+4517	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Award (November 30, 2017) \[İngilizce]
+4529	4	ALT	0	*Asıl metin (İspanyolca*)
+4541	4	KUNYE	7	Caratube International Oil Company LLP and Devincci Salah Hourani v. Republic of Kazakhstan, ICSID Case No. ARB/13/13, Award of the Tribunal (September 27, 2017) \[İngilizce]
+4553	4	KUNYE	7	Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, LAUDO (July 25, 2017) \[İspanyolca]
+4571	4	KUNYE	7	Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Award of the Tribunal (July 21, 2017) \[İngilizce]
+4583	4	ALT	0	*Asıl metin (İspanyolca*)
+4595	4	KUNYE	7	PL Holdings S.à.r.l. v. Republic of Poland, SCC Arbitration No. V 2014/163, Partial Award (June 28, 2017) \[İngilizce]
+4613	4	KUNYE	7	Aaron C.Berkowitz, Brett E. Berkowitz and Trevor B. Berkowitz v. Republic of Costa Rica, ICSID Case No. UNCT/13/2, Interim Award of the Tribunal (May 30, 2017) \[İngilizce]
+4629	4	ALT	0	*Asıl metin (İspanyolca*)
+4645	4	KUNYE	7	Eiser Infrastructure Limited and Energia Solar Luxembourg S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/36, Final Award (May 4, 2017) \[İngilizce]
+4659	4	KUNYE	7	Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Final Award (February 10, 2017) \[İngilizce]
+4665	4	KUNYE	7	Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Reconsideration and Award (February 7, 2017) \[İngilizce]
+4675	4	ALT	0	*Asıl metin (İspanyolca*)
+4685	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Interim Decision (January 17, 2017) \[İngilizce]
+4697	4	KUNYE	7	Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Decision on Annulment (December 27, 2016) \[İngilizce]
+4703	4	ALT	0	*Asıl metin (İspanyolca*)
+4709	4	KUNYE	7	Tenaris S.A. and Talta - Trading e Marketing Sociedade Unipessoal Lda. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/23, Award (December 12, 2016) \[İspanyolca]
+4721	4	KUNYE	7	Aaron C.Berkowitz, Brett E. Berkowitz and Trevor B. Berkowitz v. Republic of Costa Rica, ICSID Case No. UNCT/13/2, Interim Award of the Tribunal (October 25, 2016) \[İngilizce]
+4737	4	ALT	0	*Asıl metin (İspanyolca*)
+4753	4	KUNYE	7	Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
+4767	4	KUNYE	7	Dunkeld International Investment Ltd v. The Government of Belize, PCA Case No. 2010-13, Award (June 28, 2016) \[İngilizce]
+4775	4	KUNYE	7	Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Partial Final Award (May 6, 2016) \[İngilizce]
+4795	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Second Expert Valuation Report of Prof. Graham Davis and the Brattle Group (April 13, 2016) \[İngilizce]
+4819	4	KUNYE	7	TECO Guatemala Holdings, LLC v. Republic of Guatemala, ICSID Case No. ARB/10/23, Decision on Annulment (April 5, 2016) \[İngilizce]
+4827	4	ALT	0	*Asıl metin (İspanyolca*)
+4835	4	KUNYE	7	Crystallex International Corporation v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/11/2, Award of the Tribunal \[İngilizce]
+4843	4	KUNYE	7	Mobil Exploration and Development Argentina Inc. Suc. Argentina y Mobil Argentina Sociedad Anónima c. República Argentina, Caso CIADI N.º ARB/04/16, Laudo (February 25, 2016) \[İspanyolca]
+4857	4	KUNYE	7	EDF International S.A., SAUR International S.A. and León Participaciones Argentinas S.A. v. Argentine Republic, ICSID Case No. ARB/03/23, Decision on Annulment (February 5, 2016) \[İngilizce]
+4863	4	ALT	0	*Asıl metin (İspanyolca*)
+4869	4	KUNYE	7	Tenaris S.A. and Talta - Trading e Marketing Sociedade Unipessoal Lda. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/11/26, Award of the Tribunal (January 29, 2016) \[İngilizce]
+4887	4	ALT	0	*Asıl metin (İspanyolca*)
+4907	4	KUNYE	7	Adem Dogan v. Turkmenistan, ICSID Case No. ARB/09/9, Decision on annulment (January 15, 2016) \[İngilizce]
+4917	4	KUNYE	7	Joseph Houben v. Republic of Burundi, ICSID Case No. ARB/13/7, Award of the Tribunal (January 12, 2016) \[Fransızca]
+4925	4	KUNYE	7	Adel A Hamadi Al Tamimi v. Sultanate of Oman, ICSID Case No. ARB/11/33, Award (November 3, 2015) \[İngilizce]
+4937	4	KUNYE	7	Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Award (March 13, 2015) \[İngilizce]
+4953	4	ALT	0	*Asıl metin (İspanyolca*)
+4971	4	KUNYE	7	OI European Group B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/11/25, Award of the Tribunal (March 10, 2015) \[İspanyolca]
+4983	4	KUNYE	7	Khan Resources Inc. and others v. Government of Mongolia, PCA Case No. 2011-09, Award on the Merits (March 2, 2015) \[İngilizce]
+4993	4	KUNYE	7	Vigotop Limited v. Hungary, ICSID Case No. ARB/11/22, AWARD (October 1, 2014) \[İngilizce]
+5003	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, AWARD (September 22, 2014) \[İngilizce]
+5021	4	KUNYE	7	OAO Tatneft v. Ukraine, PCA Case No. 2008-8, Award on the Merits (July 29, 2014) \[İngilizce]
+5037	4	KUNYE	7	Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
+5053	4	ALT	0	*Asıl metin (İspanyolca*)
+5059	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Jurisdiction and Merits (September 3, 2013) \[İngilizce]
+5071	4	ALT	0	*Asıl metin (İspanyolca*)
+5085	4	KUNYE	7	Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Award (October 5, 2012) \[İngilizce]
+5099	4	ALT	0	*Asıl metin (İspanyolca*)
+5117	4	KUNYE	7	Railroad Development Corporation v. Republic of Guatemala, ICSID Case No. ARB/07/23, Award (June 29, 2012) \[İngilizce]
+5131	4	KUNYE	7	Antoine Goetz and others v. Republic of Burundi, ICSID Case No. ARB/01/2, Award (June 21, 2012) \[Fransızca]
+5137	4	KUNYE	7	Caratube International Oil Company LLP v. Republic of Kazakhstan, ICSID Case No. ARB/08/12, Award (June 5, 2012) \[İngilizce]
+5147	4	KUNYE	7	Reinhard Hans Unglaube v. Republic of Costa Rica, ICSID Case No. ARB/09/20, LAUDO (May 16, 2012) \[İspanyolca]
+5159	4	KUNYE	7	Tza Yap Shum v. República del Perú, Caso CIADI No. ARB/07/6, Laudo (July 7, 2011) \[İspanyolca]
+5169	4	KUNYE	7	Togo Electricité and GDF-Suez Energie Services v. Republic of Togo, ICSID Case No. ARB/06/7, Award (August 10, 2010) \[Fransızca]
+5175	4	KUNYE	7	Piero Foresti, Laura de Carli and others v. Republic of South Africa, ICSID Case No. ARB(AF)/07/1, Award of the Tribunal (August 4, 2010) \[İngilizce]
+5185	4	KUNYE	7	Merrill & Ring Forestry L.P. v. Canada, ICSID Case No. UNCT/07/1, Award of the Tribunal (March 31, 2010) \[İngilizce]
+5193	4	KUNYE	7	Ron Fuchs v. Georgia, ICSID Case No. ARB/07/15, Award (March 3, 2010) \[İngilizce]
+5203	4	KUNYE	7	Ioannis Kardassopoulos v. Georgia, ICSID Case No. ARB/05/18, Award (March 3, 2010) \[İngilizce]
+5213	4	KUNYE	7	Glamis Gold, Ltd. v. United States of America, NAFTA/UNCITRAL, Award (June 8, 2009) \[İngilizce]
+5225	4	KUNYE	7	Duke Energy International Peru Investments No. 1 Ltd. v. Republic of Peru, ICSID Case No. ARB/03/28, AWARD (August 18, 2008) \[İngilizce]
+5231	4	KUNYE	7	Biwater Gauff (Tanzania) Limited v. United Republic of Tanzania, ICSID Case No. ARB/05/22, Award (July 24, 2008) \[İngilizce]
+5241	4	KUNYE	7	OKO Pankki Oyj and others v. Republic of Estonia, ICSID Case No. ARB/04/6, Award (November 19, 2007) \[İngilizce]
+5247	4	KUNYE	7	Sempra Energy International v. Argentine Republic, ICSID Case No. ARB/02/16, Award of the Tribunal (September 28, 2007) \[İngilizce]
+5255	4	ALT	0	*Asıl metin (İspanyolca*)
+5265	4	KUNYE	7	Parkerings-Compagniet AS v. Republic of Lithuania, ICSID Case No. ARB/05/8, Award (September 11, 2007) \[İngilizce]
+5273	4	KUNYE	7	PSEG Global Inc. and Konya Ilgin Elektrik Üretim ve Ticaret Limited Sirketi v. Republic of Turkey, ICSID Case No. ARB/02/5, Award (January 19, 2007) \[İngilizce]
+5291	4	KUNYE	7	Fireman's Fund Insurance Company v. United Mexican States, ICSID Case No. ARB(AF)/02/1, Award (redacted version) (July 17, 2006) \[İngilizce]
+5297	4	ALT	0	*Asıl metin (İspanyolca*)
+5303	4	KUNYE	7	Azurix Corp. v. Argentine Republic, ICSID Case No. ARB/01/12, Award (July 14, 2006) \[İngilizce]
+5315	4	ALT	0	*Asıl metin (İspanyolca*)
+5329	4	KUNYE	7	CMS Gas Transmission Company v. Argentine Republic, ICSID Case No. ARB/01/8, Award of the Tribunal (May 12, 2005) \[İngilizce]
+5337	4	ALT	0	*Asıl metin (İspanyolca*)
+5347	4	KUNYE	7	Alex Genin and others v. Republic of Estonia, ICSID Case No. ARB/99/2, Award of the Tribunal (June 25, 2001) \[İngilizce]
+5357	4	KUNYE	7	S.D. Myers, Inc. v. Government of Canada, NAFTA/UNCITRAL, Partial Award (November 13, 2000) \[İngilizce]
+5367	4	KUNYE	7	S.D. Myers, Inc. v. Government of Canada, NAFTA/UNCITRAL, Separate Opinion by Dr. Bryan Schwartz (November 12, 2000) \[İngilizce]
+5377	4	KUNYE	7	Metalclad Corporation v. United Mexican States, ICSID Case No. ARB(AF)/97/1, Award of the Tribunal (August 30, 2000) \[İngilizce]
+5385	4	ALT	0	*Asıl metin (İspanyolca*)
+5397	4	KUNYE	7	Saluka Investments B.V. v. The Czech Republic, Partial Award (June 7, 2000) \[İngilizce]
+5403	4	KUNYE	7	Compañia del Desarrollo de Santa Elena S.A. v. Republic of Costa Rica, ICSID Case No. ARB/96/1, Award of the Tribunal (February 17, 2000) \[İngilizce]
+5415	4	KUNYE	7	Antoine Goetz and others v. Republic of Burundi, ICSID Case No. ARB/95/3, Award (February 10, 1999) \[Fransızca]
+5421	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, Concurring and Dissenting Opinion of Judge Charles N. Brower (September 22, 2014) \[İngilizce]
+5435	4	KUNYE	7	William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Attorney General of Canada, Ontario Superior Court of Justice, 2022 ONSC 6583, Reasons for Decision (November 24, 2022) \[İngilizce]
+5443	4	KUNYE	7	OJSC Ukrnafta v. Carpatsky Petroleum Corp., United States Court of Appeals for the Fifth Circuit, No. 19-20011, Opinion (April 28, 2020) \[İngilizce]
+5453	4	KUNYE	7	Karaha Bodas Co LLC v. Perusahaan Pertamban, United States Court of Appeals for the Fifth Circuit, No. 02-20042, Opinion (March 23, 2004) \[İngilizce]
+5461	4	KUNYE	7	Karaha Bodas Co v. Perusahaan Pertamban, United States Court of Appeals for the Fifth Circuit, No. 03-20602, Opinion (March 23, 2004) \[İngilizce]
+5471	4	KUNYE	7	EP Wind Project (Rom) Six Ltd. v. Romania, ICSID Case No. ARB/20/15, Award on Quantum (September 14, 2026) \[İngilizce]
+5481	4	KUNYE	7	Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Award (Redacted) (July 27, 2026) \[İngilizce]
+5499	4	ALT	0	*Asıl metin (İspanyolca*)
+5519	4	KUNYE	7	Niko Resources (Bangladesh) Ltd. v. Bangladesh Petroleum Exploration & Production Company Limited ("Bapex"), ICSID Case No. ARB/10/11, Award (December 18, 2025) \[İngilizce]
+5533	4	KUNYE	7	Hela Schwarz GmbH v. People's Republic of China, ICSID Case No. ARB/17/19, Award of the Tribunal (December 10, 2025) \[İngilizce]
+5545	4	KUNYE	7	Veolia Propreté SAS v. Italian Republic, ICSID Case No. ARB/18/20, Award of the Tribunal (September 26, 2025) \[İngilizce]
+5561	4	KUNYE	7	Akgün İnşaat Makina Sanayii ve Dış Ticaret Ltd. Şti. v. The Federal Democratic Republic of Ethiopia, Final Award (Save as to Costs) (August 29, 2025) \[İngilizce]
+5579	4	KUNYE	7	AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
+5591	4	ALT	0	*Asıl metin (İspanyolca*)
+5605	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Annulment (January 22, 2025) \[İngilizce]
+5613	4	ALT	0	*Asıl metin (İspanyolca*)
+5621	4	KUNYE	7	Interconexión Eléctrica S.A. E.S.P. v. Republic of Chile, ICSID Case No. ARB/21/27, Award (December 13, 2024) \[İspanyolca]
+5633	4	KUNYE	7	DCM Energy GmbH & Co. Solar 1 KG and others v. Kingdom of Spain, ICSID Case No. ARB/17/41, Decision on Jurisdiction, Liability and Quantum Principles (September 30, 2024) \[İngilizce]
+5647	4	KUNYE	7	Vercara, LLC (formerly Security Services, LLC, formerly Neustar, Inc.) v. Republic of Colombia, ICSID Case No. ARB/20/7, Award of the Tribunal (September 20, 2024) \[İngilizce]
+5661	4	ALT	0	*Asıl metin (İspanyolca*)
+5677	4	KUNYE	7	Eco Oro Minerals Corp. v. Republic of Colombia, ICSID Case No. ARB/16/41, Award, Dissenting Opinion and Declaration on Costs (Redacted) (July 15, 2024) \[İngilizce]
+5689	4	ALT	0	*Asıl metin (İspanyolca*)
+5701	4	KUNYE	7	West African Aquaculture Ltd, Kurt Lennart Hansson and Martje Bolt Hansson v. Republic of The Gambia, ICSID Case No. ARB/18/10, Award and Dissenting Opinion by arbitrator Pierre Mayer (March 25, 2024) \[İngilizce]
+5713	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, AWARD (February 20, 2024) \[İngilizce]
+5719	4	KUNYE	7	Latin American Regional Aviation Holding S. de R.L. v. Oriental Republic of Uruguay, ICSID Case No. ARB/19/16, Award of the Tribunal (February 13, 2024) \[İspanyolca]
+5731	4	KUNYE	7	Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Procedural Order No. 11 (December 19, 2023) \[İngilizce]
+5749	4	KUNYE	7	Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Final Award (October 6, 2023) \[İngilizce]
+5761	4	ALT	0	*Asıl metin (İspanyolca*)
+5773	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Award (September 8, 2023) \[İngilizce]
+5789	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Laudo (September 8, 2023) \[İspanyolca]
+5795	4	KUNYE	7	Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case No. ARB/18/46, Award of the Tribunal (March 3, 2023) \[İngilizce]
+5807	4	KUNYE	7	Gramercy Funds Management LLC and Gramercy Peru Holdings LLC v. Republic of Peru, ICSID Case No. UNCT/18/2, REDACTED Award (December 6, 2022) \[İngilizce]
+5819	4	KUNYE	7	Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on jurisdiction, liability and principles of quantum (September 14, 2022) \[İngilizce]
+5835	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, Decision on jurisdiction, liability and principles of reparation (July 11, 2022) \[İngilizce]
+5853	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (November 5, 2021) \[İngilizce]
+5869	4	ALT	0	*Asıl metin (İspanyolca*)
+5885	4	KUNYE	7	Infracapital F1 S.à r.l. and Infracapital Solar B.V. v. Kingdom of Spain, ICSID Case No. ARB/16/18, Decision on Jurisdiction, Liability and Directions on Quantum (September 13, 2021) \[İngilizce]
+5895	4	KUNYE	7	Chevron and TexPet v. Ecuador (II), Partial Award on Threshold Issues of Track III (June 30, 2021) \[İngilizce]
+5905	4	KUNYE	7	OOO Manolium-Processing v. The Republic of Belarus, PCA Case No. 2018-06, Final Award (Redacted) (June 22, 2021) \[İngilizce]
+5911	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Annulment (May 28, 2021) \[İngilizce]
+5921	4	KUNYE	7	B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Annex II-B to Procedural Order No. 10 (March 26, 2021) \[İngilizce]
+5933	4	KUNYE	7	Eurus Energy Holdings Corporation v. Kingdom of Spain, ICSID Case No. ARB/16/4, Decision on Jurisdiction and Liability (March 17, 2021) \[İngilizce]
+5945	4	ALT	0	*Asıl metin (İspanyolca*)
+5961	4	KUNYE	7	BayWa r.e. AG v. Kingdom of Spain, ICSID Case No. ARB/15/16, Award of the Tribunal (January 25, 2021) \[İngilizce]
+5973	4	ALT	0	*Asıl metin (İspanyolca*)
+5989	4	KUNYE	7	Red Eagle Exploration Limited v. Republic of Colombia, ICSID Case No. ARB/18/12, Procedural Order No. 2 (January 18, 2021) \[İngilizce]
+6005	4	KUNYE	7	Eskosol S.p.A. in liquidazione v. Italian Republic, ICSID Case No. ARB/15/50, Award of the Tribunal (September 4, 2020) \[İngilizce]
+6013	4	KUNYE	7	Bridgestone Licensing Services, Inc. and Bridgestone Americas, Inc. v. Republic of Panama, ICSID Case No. ARB/16/34, Award of the Tribunal (August 14, 2020) \[İngilizce]
+6021	4	KUNYE	7	Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Liability (February 28, 2020) \[İngilizce]
+6035	4	KUNYE	7	Niko Resources (Bangladesh) Ltd. v. Bangladesh Petroleum Exploration & Production Company Limited ("Bapex"), ICSID Case No. ARB/10/11, Decision on Liability (February 28, 2020) \[İngilizce]
+6049	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Award (September 27, 2019) \[İngilizce]
+6059	4	ALT	0	*Asıl metin (İspanyolca*)
+6071	4	KUNYE	7	OperaFund Eco-Invest SICAV PLC and Schwab Holding AG v. Kingdom of Spain, ICSID Case No. ARB/15/36, Award of the Tribunal (September 6, 2019) \[İngilizce]
+6089	4	ALT	0	*Asıl metin (İspanyolca*)
+6109	4	KUNYE	7	Michael Ballantine and Lisa Ballantine v. The Dominican Republic, PCA Case No. 2016-17, Laudo (September 3, 2019) \[İspanyolca]
+6119	4	KUNYE	7	9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Award (May 31, 2019) \[İngilizce]
+6127	4	KUNYE	7	William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Government of Canada, PCA Case No. 2009-04, Award on Damages (January 10, 2019) \[İngilizce]
+6141	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
+6159	4	KUNYE	7	Foresight Luxembourg Solar 1 S.à r.l. and others v. Kingdom of Spain, SCC Case No. V 2015/150, Final Award and Partial Dissenting Opinion of Arbitrator Raúl Vinuesa (November 14, 2018) \[İngilizce]
+6171	4	KUNYE	7	Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Award (June 15, 2018) \[İngilizce]
+6185	4	KUNYE	7	Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, AWARD (May 16, 2018) \[İngilizce]
+6195	4	KUNYE	7	Novenergia II – Energy & Environment (SCA), SICAR v. Kingdom of Spain, SCC Case No. 2015/063, Final Award (February 15, 2018) \[İngilizce]
+6203	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Award (November 30, 2017) \[İngilizce]
+6219	4	ALT	0	*Asıl metin (İspanyolca*)
+6239	4	KUNYE	7	Caratube International Oil Company LLP and Devincci Salah Hourani v. Republic of Kazakhstan, ICSID Case No. ARB/13/13, Award of the Tribunal (September 27, 2017) \[İngilizce]
+6251	4	KUNYE	7	Eiser Infrastructure Limited and Energia Solar Luxembourg S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/36, Final Award (May 4, 2017) \[İngilizce]
+6261	4	KUNYE	7	Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Reconsideration and Award (February 7, 2017) \[İngilizce]
+6275	4	ALT	0	*Asıl metin (İspanyolca*)
+6293	4	KUNYE	7	Supervision y Control S.A. v. Republic of Costa Rica, ICSID Case No. ARB/12/4, AWARD (January 18, 2017) \[İngilizce]
+6313	4	KUNYE	7	Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
+6323	4	KUNYE	7	Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Partial Final Award (May 6, 2016) \[İngilizce]
+6333	4	KUNYE	7	TECO Guatemala Holdings, LLC v. Republic of Guatemala, ICSID Case No. ARB/10/23, Decision on Annulment (April 5, 2016) \[İngilizce]
+6341	4	ALT	0	*Asıl metin (İspanyolca*)
+6349	4	KUNYE	7	Crystallex International Corporation v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/11/2, Laudo (April 4, 2016) \[İspanyolca]
+6357	4	KUNYE	7	Joseph Houben v. Republic of Burundi, ICSID Case No. ARB/13/7, Award of the Tribunal (January 12, 2016) \[Fransızca]
+6365	4	KUNYE	7	Hrvatska Elektroprivreda d.d. v. Republic of Slovenia, ICSID Case No. ARB/05/24, Award of the Tribunal (December 17, 2015) \[İngilizce]
+6375	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, AWARD (September 22, 2014) \[İngilizce]
+6385	4	KUNYE	7	Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
+6399	4	KUNYE	7	AES Corporation and Tau Power B.V. v. Republic of Kazakhstan, ICSID Case No. ARB/10/16, Award (November 1, 2013) \[İngilizce]
+6409	4	KUNYE	7	The Rompetrol Group N.V. v. Romania, ICSID Case No. ARB/06/3, Award of the Tribunal (May 6, 2013) \[İngilizce]
+6419	4	KUNYE	7	Ambiente Ufficio S.p.A. and others v. Argentine Republic, ICSID Case No. ARB/08/9, Dissenting Opinion (May 2, 2013) \[İngilizce]
+6427	4	ALT	0	*Asıl metin (İspanyolca*)
+6437	4	KUNYE	7	Franck Charles Arif v. Republic of Moldova, ICSID Case No. ARB/11/23, Award of the Tribunal (April 8, 2013) \[İngilizce]
+6447	4	KUNYE	7	Deutsche Bank AG v. Democratic Socialist Republic of Sri Lanka, ICSID Case No. ARB/09/2, AWARD (October 31, 2012) \[İngilizce]
+6461	4	KUNYE	7	Railroad Development Corporation v. Republic of Guatemala, ICSID Case No. ARB/07/23, Award (June 29, 2012) \[İngilizce]
+6475	4	KUNYE	7	Caratube International Oil Company LLP v. Republic of Kazakhstan, ICSID Case No. ARB/08/12, Award (June 5, 2012) \[İngilizce]
+6483	4	KUNYE	7	Mobil Investments Canada Inc. and Murphy Oil Corporation v. Canada, ICSID Case No. ARB(AF)/07/4, Decision on Liability and on Principles of Quantum (May 22, 2012) \[İngilizce]
+6495	4	KUNYE	7	Spyridon Roussalis v. Romania, ICSID Case No. ARB/06/1, Award (December 7, 2011) \[İngilizce]
+6509	4	KUNYE	7	Ron Fuchs v. Georgia, ICSID Case No. ARB/07/15, Award (March 3, 2010) \[İngilizce]
+6519	4	KUNYE	7	Ioannis Kardassopoulos v. Georgia, ICSID Case No. ARB/05/18, Award (March 3, 2010) \[İngilizce]
+6529	4	KUNYE	7	Inmaris Perestroika Sailing Maritime Services GmbH and others v. Ukraine, ICSID Case No. ARB/08/8, Excerpts of Award (March 1, 2010) \[İngilizce]
+6539	4	KUNYE	7	Duke Energy Electroquil Partners and Electroquil S.A. v. Republic of Ecuador, ICSID Case No. ARB/04/19, Award (August 18, 2008) \[İngilizce]
+6551	4	KUNYE	7	Parkerings-Compagniet AS v. Republic of Lithuania, ICSID Case No. ARB/05/8, Award (September 11, 2007) \[İngilizce]
+6557	4	KUNYE	7	LG&E Energy Corp., LG&E Capital Corp. and LG&E International Inc. v. Argentine Republic, ICSID Case No. ARB/02/1, Award (July 25, 2007) \[İngilizce]
+6569	4	ALT	0	*Asıl metin (İspanyolca*)
+6583	4	KUNYE	7	PSEG Global Inc. and Konya Ilgin Elektrik Üretim ve Ticaret Limited Sirketi v. Republic of Turkey, ICSID Case No. ARB/02/5, Award (January 19, 2007) \[İngilizce]
+6595	4	KUNYE	7	Autopista Concesionada de Venezuela, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/00/5, Award of the Tribunal (September 23, 2003) \[İngilizce]
+6605	4	ALT	0	*Asıl metin (İspanyolca*)
+6619	4	KUNYE	7	Marvin Roy Feldman Karpa v. United Mexican States, ICSID Case No. ARB(AF)/99/1, Award of the Tribunal (December 16, 2002) \[İngilizce]
+6629	4	ALT	0	*Asıl metin (İspanyolca*)
+6639	4	KUNYE	7	Middle East Cement Shipping and Handling Co. S.A. v. Arab Republic of Egypt, ICSID Case No. ARB/99/6, Award of the Tribunal (April 12, 2002) \[İngilizce]
+6653	4	KUNYE	7	Wena Hotels Limited v. Arab Republic of Egypt, ICSID Case No. ARB/98/4, Award (December 8, 2000) \[İngilizce]
+6661	4	KUNYE	7	Metalclad Corporation v. United Mexican States, ICSID Case No. ARB(AF)/97/1, Award of the Tribunal (August 30, 2000) \[İngilizce]
+6669	4	ALT	0	*Asıl metin (İspanyolca*)
+6683	4	KUNYE	7	JSC Commercial Bank Privatbank v. Igor Valeryevich Kolomoisky and others, High Court of Justice of England and Wales (Chancery Division), \[2025] EWHC 1987 (Ch), Judgment (July 30, 2025) \[İngilizce]
+6695	4	KUNYE	7	Crystallex International Corporation v. Bolivarian Republic of Venezuela, United States District Court for the District of Columbia, No. 1:16-cv-00661, Memorandum Opinion (March 25, 2017) \[İngilizce]
+6711	4	KUNYE	7	SMM Cerro Verde Netherlands B.V. v. Republic of Peru, ICSID Case No. ARB/20/14, REDACTED Award of the Tribunal (August 31, 2026) \[İngilizce]
+6723	4	KUNYE	7	Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Award (Redacted) (July 27, 2026) \[İngilizce]
+6735	4	ALT	0	*Asıl metin (İspanyolca*)
+6747	4	KUNYE	7	Continental Gold Inc. v. Republic of Colombia, ICSID Case No. ARB/24/25, Procedural Order No. 10 (June 1, 2026) \[İngilizce]
+6755	4	ALT	0	*Asıl metin (İspanyolca*)
+6763	4	KUNYE	7	Mainstream Renewable Power Ltd and others v. Federal Republic of Germany, ICSID Case No. ARB/21/26, Award (May 13, 2026) \[İngilizce]
+6779	4	KUNYE	7	Windstream Energy LLC v. Government of Canada (II), PCA Case No. 2021-26, Award (Corrected) (Public Version) (April 20, 2026) \[İngilizce]
+6795	4	KUNYE	7	ExxonMobil Petroleum & Chemical BV v. Kingdom of the Netherlands, ICSID Case No. ARB/24/44, Procedural Order No. 6 (February 4, 2026) \[İngilizce]
+6811	4	KUNYE	7	DCM Energy GmbH & Co. Solar 1 KG and others v. Kingdom of Spain, ICSID Case No. ARB/17/41, Award (September 8, 2025) \[İngilizce]
+6823	4	KUNYE	7	Lupaka Gold Corp. v. Republic of Peru, ICSID Case No. ARB/20/46, Award Redacted (June 30, 2025) \[İngilizce]
+6837	4	ALT	0	*Asıl metin (İspanyolca*)
+6853	4	KUNYE	7	AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
+6867	4	ALT	0	*Asıl metin (İspanyolca*)
+6885	4	KUNYE	7	Webuild S.p.A. (formerly Salini Impregilo S.p.A.) v. Argentine Republic, ICSID Case No. ARB/15/39, Award of the Tribunal (April 28, 2025) \[İngilizce]
+6907	4	ALT	0	*Asıl metin (İspanyolca*)
+6933	4	KUNYE	7	EP Wind Project (Rom) Six Ltd. v. Romania, ICSID Case No. ARB/20/15, Decision on Jurisdiction, Liability and Principles of Quantum (March 17, 2025) \[İngilizce]
+6943	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Annulment (January 22, 2025) \[İngilizce]
+6953	4	ALT	0	*Asıl metin (İspanyolca*)
+6965	4	KUNYE	7	Interconexión Eléctrica S.A. E.S.P. v. Republic of Chile, ICSID Case No. ARB/21/27, Award (December 13, 2024) \[İspanyolca]
+6981	4	KUNYE	7	DCM Energy GmbH & Co. Solar 1 KG and others v. Kingdom of Spain, ICSID Case No. ARB/17/41, Decision on Jurisdiction, Liability and Quantum Principles (September 30, 2024) \[İngilizce]
+7003	4	KUNYE	7	Eco Oro Minerals Corp. v. Republic of Colombia, ICSID Case No. ARB/16/41, Award, Dissenting Opinion and Declaration on Costs (Redacted) (July 15, 2024) \[İngilizce]
+7015	4	ALT	0	*Asıl metin (İspanyolca*)
+7031	4	KUNYE	7	Angel Samuel Seda and others v. Republic of Colombia, ICSID Case No. ARB/19/6, Award (June 27, 2024) \[İngilizce]
+7051	4	ALT	0	*Asıl metin (İspanyolca*)
+7075	4	KUNYE	7	B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Final Award (June 21, 2024) \[İngilizce]
+7091	4	ALT	0	*Asıl metin (İspanyolca*)
+7107	4	KUNYE	7	Sociedad Aeroportuaria Kuntur Wasi S.A. and Corporación América S.A. v. Republic of Peru, ICSID Case No. ARB/18/27, Award of the Tribunal (May 9, 2024) \[İngilizce]
+7123	4	ALT	0	*Asıl metin (İspanyolca*)
+7139	4	KUNYE	7	Glencore International A.G., C. I. Prodeco S.A., and Sociedad Portuaria Puerto Nuevo S.A. v. Republic of Colombia, ICSID Case No. ARB/19/22, Award of the Tribunal (April 19, 2024) \[İngilizce]
+7151	4	ALT	0	*Asıl metin (İspanyolca*)
+7163	4	KUNYE	7	West African Aquaculture Ltd, Kurt Lennart Hansson and Martje Bolt Hansson v. Republic of The Gambia, ICSID Case No. ARB/18/10, Award and Dissenting Opinion by arbitrator Pierre Mayer (March 25, 2024) \[İngilizce]
+7179	4	KUNYE	7	EBL (Genossenschaft Elektra Baselland) and Tubo Sol PE2 S.L. v. Kingdom of Spain, ICSID Case No. ARB/18/42, Award dated 11 January 2024 and the English version of the Partial Dissenting Opinion of Mr. Bo G.H (January 11, 2024) \[İngilizce]
+7195	4	KUNYE	7	Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Final Award (October 6, 2023) \[İngilizce]
+7213	4	ALT	0	*Asıl metin (İspanyolca*)
+7233	4	KUNYE	7	IC Power Ltd and Kenon Holdings Ltd v. Republic of Peru, ICSID Case No. ARB/19/19, Award (October 3, 2023) \[İngilizce]
+7259	4	ALT	0	*Asıl metin (İspanyolca*)
+7287	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Award (September 8, 2023) \[İngilizce]
+7305	4	KUNYE	7	Rand Investments Ltd. and others v. Republic of Serbia, ICSID Case No. ARB/18/8, REDACTED Award (June 29, 2023) \[İngilizce]
+7321	4	KUNYE	7	Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Award Redacted (June 20, 2023) \[İngilizce]
+7339	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, AWARD (May 22, 2023) \[İngilizce]
+7349	4	KUNYE	7	Infracapital F1 S.à r.l. and Infracapital Solar B.V. v. Kingdom of Spain, ICSID Case No. ARB/16/18, Award (May 2, 2023) \[İngilizce]
+7363	4	KUNYE	7	Case No, Award (April 12, 2023) \[İngilizce]
+7369	4	KUNYE	7	Naftogaz and others v. Russian Federation, PCA Case No. 2017-16, Final Award (April 12, 2023) \[İngilizce]
+7383	4	KUNYE	7	Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case No. ARB/18/46, Award of the Tribunal (March 3, 2023) \[İngilizce]
+7399	4	KUNYE	7	The Lopez-Goyne Family Trust and others v. Republic of Nicaragua, ICSID Case No. ARB/17/44, Award of the Tribunal (March 1, 2023) \[İngilizce]
+7413	4	ALT	0	*Asıl metin (İspanyolca*)
+7429	4	KUNYE	7	Cavalum SGPS, S.A. v. Kingdom of Spain, ICSID Case No. ARB/15/34, Award (September 29, 2022) \[İngilizce]
+7439	4	KUNYE	7	Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on jurisdiction, liability and principles of quantum (September 14, 2022) \[İngilizce]
+7449	4	KUNYE	7	Banco Bilbao Vizcaya Argentaria S.A. v. Plurinational State of Bolivia, ICSID Case No. ARB(AF)/18/5, Award of the Tribunal (July 12, 2022) \[İspanyolca]
+7469	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, Decision on jurisdiction, liability and principles of reparation (July 11, 2022) \[İngilizce]
+7481	4	KUNYE	7	InfraRed Environmental Infrastructure GP Limited and others v. Kingdom of Spain, ICSID Case No. ARB/14/12, Decision on Annulment (June 10, 2022) \[İngilizce]
+7489	4	ALT	0	*Asıl metin (İspanyolca*)
+7497	4	KUNYE	7	Cube Infrastructure Fund SICAV and others v. Kingdom of Spain, ICSID Case No. ARB/15/20, Decision on annulment (March 28, 2022) \[İngilizce]
+7503	4	KUNYE	7	NextEra Energy Global Holdings B.V. and NextEra Energy Spain Holdings B.V. v. Kingdom of Spain, ICSID Case No. ARB/14/11, Decision on annulment (March 18, 2022) \[İngilizce]
+7513	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, Decision on jurisdiction, liability and the principles of quantum (February 11, 2022) \[İngilizce]
+7523	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (November 5, 2021) \[İngilizce]
+7533	4	ALT	0	*Asıl metin (İspanyolca*)
+7545	4	KUNYE	7	Lion Mexico Consolidated L.P. v. United Mexican States, ICSID Case No. ARB(AF)/15/2, Award of the Tribunal (September 20, 2021) \[İngilizce]
+7561	4	ALT	0	*Asıl metin (İspanyolca*)
+7581	4	KUNYE	7	Infracapital F1 S.à r.l. and Infracapital Solar B.V. v. Kingdom of Spain, ICSID Case No. ARB/16/18, Decision on Jurisdiction, Liability and Directions on Quantum (September 13, 2021) \[İngilizce]
+7589	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Annulment (May 28, 2021) \[İngilizce]
+7597	4	KUNYE	7	Silver Ridge Power BV v. Italian Republic, ICSID Case No. ARB/15/37, Award (February 26, 2021) \[İngilizce]
+7615	4	KUNYE	7	Gabriel Resources Ltd. and Gabriel Resources (Jersey) v. Romania, ICSID Case No. ARB/15/31, Procedural Order No. 34 (October 22, 2020) \[İngilizce]
+7633	4	KUNYE	7	ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, AWARD (September 14, 2020) \[İngilizce]
+7649	4	KUNYE	7	Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Partial Award on Jurisdiction (July 15, 2020) \[İngilizce]
+7663	4	ALT	0	*Asıl metin (İspanyolca*)
+7679	4	KUNYE	7	Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, Decision on jurisdiction, liability and directions on quantum (March 9, 2020) \[İngilizce]
+7687	4	KUNYE	7	Magyar Farming Company Ltd, Kintyre Kft and Inicia Zrt v. Hungary, ICSID Case No. ARB/17/27, Award of the Tribunal (November 13, 2019) \[İngilizce]
+7715	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Award (September 27, 2019) \[İngilizce]
+7739	4	ALT	0	*Asıl metin (İspanyolca*)
+7767	4	KUNYE	7	OperaFund Eco-Invest SICAV PLC and Schwab Holding AG v. Kingdom of Spain, ICSID Case No. ARB/15/36, Award of the Tribunal (September 6, 2019) \[İngilizce]
+7783	4	ALT	0	*Asıl metin (İspanyolca*)
+7803	4	KUNYE	7	9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Award (May 31, 2019) \[İngilizce]
+7813	4	KUNYE	7	Eskosol S.p.A. in liquidazione v. Italian Republic, ICSID Case No. ARB/15/50, Decision on Termination Request and Intra-EU Objection (May 7, 2019) \[İngilizce]
+7827	4	KUNYE	7	Vattenfall AB and others v. Federal Republic of Germany, ICSID Case No. ARB/12/12, Recommendation on the Proposal to Disqualify the Tribunal (March 4, 2019) \[İngilizce]
+7837	4	KUNYE	7	William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Government of Canada, PCA Case No. 2009-04, Award on Damages (January 10, 2019) \[İngilizce]
+7847	4	KUNYE	7	RREEF Infrastructure (G.P.) Limited and RREEF Pan-European Infrastructure Two Lux S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/30, Decision on Responsibility and on the Principles of Quantum (November 30, 2018) \[İngilizce]
+7857	4	ALT	0	*Asıl metin (İspanyolca*)
+7869	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
+7883	4	KUNYE	7	David Aven et al. v. Republic of Costa Rica, ICSID Case No. UNCT/15/3, Award of the Tribunal (September 18, 2018) \[İngilizce]
+7899	4	KUNYE	7	Infinito Gold Ltd. v. Republic of Costa Rica, ICSID Case No. ARB/14/5, Procedural Order No. 6 - Annex B (September 17, 2018) \[İngilizce]
+7911	4	KUNYE	7	Vattenfall AB and others v. Federal Republic of Germany, ICSID Case No. ARB/12/12, Decision on the Achmea Issue (August 31, 2018) \[İngilizce]
+7929	4	KUNYE	7	Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Award (June 15, 2018) \[İngilizce]
+7941	4	KUNYE	7	Quiborax S.A. and Non-Metallic Minerals S.A. v. Plurinational State of Bolivia, ICSID Case No. ARB/06/2, Decision on Annulment (May 18, 2018) \[İspanyolca]
+7961	4	KUNYE	7	Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, AWARD (May 16, 2018) \[İngilizce]
+7975	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Award (November 30, 2017) \[İngilizce]
+7991	4	ALT	0	*Asıl metin (İspanyolca*)
+8007	4	KUNYE	7	PL Holdings S.à.r.l. v. Republic of Poland, SCC Arbitration No. V 2014/163, Final Award (September 28, 2017) \[İngilizce]
+8017	4	KUNYE	7	Caratube International Oil Company LLP and Devincci Salah Hourani v. Republic of Kazakhstan, ICSID Case No. ARB/13/13, Award of the Tribunal (September 27, 2017) \[İngilizce]
+8031	4	KUNYE	7	Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, LAUDO (July 25, 2017) \[İspanyolca]
+8037	4	KUNYE	7	PL Holdings S.à.r.l. v. Republic of Poland, SCC Arbitration No. V 2014/163, Partial Award (June 28, 2017) \[İngilizce]
+8047	4	KUNYE	7	Aaron C.Berkowitz, Brett E. Berkowitz and Trevor B. Berkowitz v. Republic of Costa Rica, ICSID Case No. UNCT/13/2, Interim Award of the Tribunal (May 30, 2017) \[İngilizce]
+8059	4	ALT	0	*Asıl metin (İspanyolca*)
+8071	4	KUNYE	7	Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Reconsideration and Award (February 7, 2017) \[İngilizce]
+8079	4	ALT	0	*Asıl metin (İspanyolca*)
+8089	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Interim Decision (January 17, 2017) \[İngilizce]
+8099	4	KUNYE	7	Tenaris S.A. and Talta - Trading e Marketing Sociedade Unipessoal Lda. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/23, Award (December 12, 2016) \[İspanyolca]
+8111	4	KUNYE	7	Aaron C.Berkowitz, Brett E. Berkowitz and Trevor B. Berkowitz v. Republic of Costa Rica, ICSID Case No. UNCT/13/2, Interim Award of the Tribunal (October 25, 2016) \[İngilizce]
+8123	4	ALT	0	*Asıl metin (İspanyolca*)
+8135	4	KUNYE	7	Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
+8151	4	KUNYE	7	Dunkeld International Investment Ltd v. The Government of Belize, PCA Case No. 2010-13, Award (June 28, 2016) \[İngilizce]
+8165	4	KUNYE	7	Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Partial Final Award (May 6, 2016) \[İngilizce]
+8183	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Second Expert Valuation Report of Prof. Graham Davis and the Brattle Group (April 13, 2016) \[İngilizce]
+8199	4	KUNYE	7	Crystallex International Corporation v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/11/2, Award of the Tribunal \[İngilizce]
+8207	4	KUNYE	7	Electrabel S.A. v. Hungary, ICSID Case No. ARB/07/19, Award of the Tribunal (November 25, 2015) \[İngilizce]
+8217	4	KUNYE	7	Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Award (March 13, 2015) \[İngilizce]
+8233	4	ALT	0	*Asıl metin (İspanyolca*)
+8251	4	KUNYE	7	Khan Resources Inc. and others v. Government of Mongolia, PCA Case No. 2011-09, Award on the Merits (March 2, 2015) \[İngilizce]
+8259	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, AWARD (September 22, 2014) \[İngilizce]
+8265	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Remaining Issues of Jurisdiction and on Liability (September 12, 2014) \[İngilizce]
+8271	4	ALT	0	*Asıl metin (İspanyolca*)
+8277	4	KUNYE	7	OAO Tatneft v. Ukraine, PCA Case No. 2008-8, Award on the Merits (July 29, 2014) \[İngilizce]
+8291	4	KUNYE	7	Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
+8301	4	KUNYE	7	Renée Rose Levy de Levi v. Republic of Peru, ICSID Case No. ARB/10/17, Award of the Tribunal (February 26, 2014) \[İngilizce]
+8309	4	ALT	0	*Asıl metin (İspanyolca*)
+8317	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Jurisdiction and Merits (September 3, 2013) \[İngilizce]
+8327	4	ALT	0	*Asıl metin (İspanyolca*)
+8341	4	KUNYE	7	Talsud, S.A. v. United Mexican States, ICSID Case No. ARB(AF)/04/4, Award (June 16, 2010) \[İngilizce]
+8347	4	ALT	0	*Asıl metin (İspanyolca*)
+8353	4	KUNYE	7	Gemplus, S.A., SLP, S.A. and Gemplus Industrial, S.A. de C.V. v. United Mexican States, ICSID Case No. ARB(AF)/04/3, Award (June 16, 2010) \[İngilizce]
+8359	4	ALT	0	*Asıl metin (İspanyolca*)
+8365	4	KUNYE	7	Ron Fuchs v. Georgia, ICSID Case No. ARB/07/15, Award (March 3, 2010) \[İngilizce]
+8375	4	KUNYE	7	Ioannis Kardassopoulos v. Georgia, ICSID Case No. ARB/05/18, Award (March 3, 2010) \[İngilizce]
+8385	4	KUNYE	7	Sempra Energy International v. Argentine Republic, ICSID Case No. ARB/02/16, Award of the Tribunal (September 28, 2007) \[İngilizce]
+8397	4	ALT	0	*Asıl metin (İspanyolca*)
+8415	4	KUNYE	7	Stabil LLC et al v. Russian Federation, United States District Court for the District of Columbia, No. 1:22-cv-00983, Memorandum Opinion (November 24, 2026) \[İngilizce]
+8423	4	KUNYE	7	NextEra v. Spain, Order of the United States District Court for the District of Columbia (October 13, 2026) \[İngilizce]
+8441	4	KUNYE	7	Von Pezold et al v. Republic of Zimbabwe, United States District Court for the District of Columbia, No. 1:21-cv-02004, Memorandum Opinion (July 24, 2026) \[İngilizce]
+8457	4	KUNYE	7	JSC Commercial Bank Privatbank v. Igor Valeryevich Kolomoisky and others, High Court of Justice of England and Wales (Chancery Division), \[2025] EWHC 1987 (Ch), Judgment (July 30, 2025) \[İngilizce]
+8463	4	KUNYE	7	Menzies Middle East and Africa SA v. Republic of Niger, United States District Court for the District of Columbia, No. 1:24-cv-00466, Memorandum Opinion (July 3, 2025) \[İngilizce]
+8473	4	KUNYE	7	JSC Dtek Krymenergo v. The Russian Federation, High Court of Justice of England and Wales (Commercial Court), \[2025] EWHC 1060 (Comm), Judgment (May 2, 2025) \[İngilizce]
+8479	4	KUNYE	7	Tradexim International Co. California v. Gavrilovic Holding Petrinja, United States District Court for the District of Columbia, No. 1:20-cv-03596, Memorandum Opinion (December 3, 2024) \[İngilizce]
+8491	4	KUNYE	7	Oi European Group B.V. v. Bolivarian Republic of Venezuela, United States District Court for the District of Delaware, No. 1:19-mc-00290, Opinion (March 23, 2023) \[İngilizce]
+8499	4	KUNYE	7	Northrop Grumman Ship Systems, Inc. v. The Ministry of Defense of the Republic of Venezuela, United States District Court for the District of Delaware, No. 1:20-mc- 00257, Opinion (March 23, 2023) \[İngilizce]
+8507	4	KUNYE	7	Acl1 Investments Ltd. et al v. Bolivarian Republic of Venezuela, United States District Court for the District of Delaware, No. 1:21-mc-00046, Opinion (March 23, 2023) \[İngilizce]
+8515	4	KUNYE	7	Rusoro Mining Limited v. Bolivarian Republic of Venezuela, United States District Court for the District of Delaware, No. 1:21-mc-00481, Opinion (March 23, 2023) \[İngilizce]
+8523	4	KUNYE	7	Tenaris S.A. et al v. Bolivarian Republic of Venezuela, United States District Court for the District of Columbia, No. 1:18-cv-01373, Memorandum Opinion (March 29, 2021) \[İngilizce]
+8533	4	KUNYE	7	Tenaris S.A. et al v. Bolivarian Republic of Venezuela, United States District Court for the District of Columbia, No. 1:18-cv-01371, Memorandum Opinion (June 17, 2020) \[İngilizce]
+8547	4	KUNYE	7	Teco Guatemala Holdings, LLC v. Republic of Guatemala, United States District Court for the District of Columbia, No. 1:17-cv-00102, Memorandum Opinion (October 1, 2019) \[İngilizce]
+8555	4	KUNYE	7	LLC Energoalliance v. Republic of Moldova, United States District Court for the District of Columbia, No. 1:14-cv-01921, Memorandum Opinion (August 23, 2019) \[İngilizce]
+8563	4	KUNYE	7	Oi European Group B.V. v. Bolivarian Republic of Venezuela, United States District Court for the District of Columbia, No. 1:16-cv-01533, Memorandum Opinion (May 21, 2019) \[İngilizce]
+8575	4	KUNYE	7	Republic of Poland v. PL Holdings S.à.r.l., Svea Court of Appeal, T 8538-17, T 12033- 17, Judgment (English translation) (February 22, 2019) \[İngilizce]
+8587	4	KUNYE	7	Duke Energy International Peru Investments No. 1 Ltd. v. Republic of Peru, United States District Court for the District of Columbia, No. 1:11-cv-01602, Memorandum Opinion (September 14, 2012) \[İngilizce]
+8613	4	KUNYE	7	Gabriel Resources Ltd. and Gabriel Resources (Jersey) v. Romania, ICSID Case No. ARB/15/31, Decision on Annulment (November 13, 2026) \[İngilizce]
+8625	4	KUNYE	7	Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Award on the Remitted Issue - redacted (September 30, 2026) \[İngilizce]
+8643	4	KUNYE	7	EP Wind Project (Rom) Six Ltd. v. Romania, ICSID Case No. ARB/20/15, Award on Quantum (September 14, 2026) \[İngilizce]
+8657	4	KUNYE	7	SMM Cerro Verde Netherlands B.V. v. Republic of Peru, ICSID Case No. ARB/20/14, REDACTED Award of the Tribunal (August 31, 2026) \[İngilizce]
+8679	4	ALT	0	*Asıl metin (İspanyolca*)
+8703	4	KUNYE	7	Liberty Seguros Compañía de Seguros y Reaseguros v. Venezuela, Award (July 30, 2026) \[İngilizce]
+8721	4	KUNYE	7	Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Award (Redacted) (July 27, 2026) \[İngilizce]
+8735	4	ALT	0	*Asıl metin (İspanyolca*)
+8751	4	KUNYE	7	Webuild S.p.A. (formerly Salini Impregilo S.p.A.) v. Argentine Republic, ICSID Case No. ARB/15/39, Decision on the Stay of Enforcement of the Award (July 3, 2026) \[İngilizce]
+8767	4	ALT	0	*Asıl metin (İspanyolca*)
+8783	4	KUNYE	7	JCDecaux SE v. Czech Republic, ICSID Case No. ARB/20/33, Award (June 5, 2026) \[İngilizce]
+8795	4	KUNYE	7	Silver Bull Resources, Inc. v. United Mexican States, ICSID Case No. ARB/23/24, Award (May 29, 2026) \[İngilizce]
+8809	4	ALT	0	*Asıl metin (İspanyolca*)
+8825	4	KUNYE	7	DCM Energy GmbH & Co. Solar 1 KG and others v. Kingdom of Spain, ICSID Case No. ARB/17/41, Complaint to Recognize and Enforce an Arbitral Award (January 20, 2026) \[İngilizce]
+8831	4	KUNYE	7	Hela Schwarz GmbH v. People's Republic of China, ICSID Case No. ARB/17/19, Award of the Tribunal (December 10, 2025) \[İngilizce]
+8845	4	KUNYE	7	Akgün İnşaat Makina Sanayii ve Dış Ticaret Ltd. Şti. v. The Federal Democratic Republic of Ethiopia, Decision on Requests for Correction and Interpretation of the Award (October 24, 2025) \[İngilizce]
+8857	4	KUNYE	7	Veolia Propreté SAS v. Italian Republic, ICSID Case No. ARB/18/20, Award of the Tribunal (September 26, 2025) \[İngilizce]
+8881	4	KUNYE	7	DCM Energy GmbH & Co. Solar 1 KG and others v. Kingdom of Spain, ICSID Case No. ARB/17/41, Award (September 8, 2025) \[İngilizce]
+8907	4	KUNYE	7	Akgün İnşaat Makina Sanayii ve Dış Ticaret Ltd. Şti. v. The Federal Democratic Republic of Ethiopia, Final Award (Save as to Costs) (August 29, 2025) \[İngilizce]
+8923	4	KUNYE	7	Spentech Engineering Limited v. United Arab Emirates, ICSID Case No. ARB/24/16, Award of the Tribunal (July 28, 2025) \[İngilizce]
+8933	4	KUNYE	7	Lupaka Gold Corp. v. Republic of Peru, ICSID Case No. ARB/20/46, Award Redacted (June 30, 2025) \[İngilizce]
+8951	4	ALT	0	*Asıl metin (İspanyolca*)
+8971	4	KUNYE	7	AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
+8983	4	ALT	0	*Asıl metin (İspanyolca*)
+8997	4	KUNYE	7	Webuild S.p.A. (formerly Salini Impregilo S.p.A.) v. Argentine Republic, ICSID Case No. ARB/15/39, Award of the Tribunal (April 28, 2025) \[İngilizce]
+9015	4	ALT	0	*Asıl metin (İspanyolca*)
+9039	4	KUNYE	7	Energía y Renovación Holding, S.A. v. Republic of Guatemala, ICSID Case No. ARB/21/56, Award of the Tribunal (March 31, 2025) \[İspanyolca]
+9047	4	KUNYE	7	Desarrollo Vial de los Andes S.A.C. v. Republic of Peru, ICSID Case No. ARB/20/18, Decision on Rectification of the Award (March 19, 2025) \[İspanyolca]
+9063	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Annulment (January 22, 2025) \[İngilizce]
+9071	4	ALT	0	*Asıl metin (İspanyolca*)
+9079	4	KUNYE	7	Discovery Global LLC v. Slovak Republic, ICSID Case No. ARB/21/51, Award of the Tribunal (January 17, 2025) \[İngilizce]
+9093	4	KUNYE	7	Odyssey Marine Exploration, Inc. v. United Mexican States, ICSID Case No. UNCT/20/1, Decision on the Interpretation of the Award (December 16, 2024) \[İngilizce]
+9107	4	ALT	0	*Asıl metin (İspanyolca*)
+9123	4	KUNYE	7	Interconexión Eléctrica S.A. E.S.P. v. Republic of Chile, ICSID Case No. ARB/21/27, Award (December 13, 2024) \[İspanyolca]
+9135	4	KUNYE	7	Desarrollo Vial de los Andes S.A.C. v. Republic of Peru, ICSID Case No. ARB/20/18, Award of the Tribunal (November 27, 2024) \[İspanyolca]
+9155	4	KUNYE	7	DCM Energy GmbH & Co. Solar 1 KG and others v. Kingdom of Spain, ICSID Case No. ARB/17/41, Decision on Jurisdiction, Liability and Quantum Principles (September 30, 2024) \[İngilizce]
+9167	4	KUNYE	7	Vercara, LLC (formerly Security Services, LLC, formerly Neustar, Inc.) v. Republic of Colombia, ICSID Case No. ARB/20/7, Award of the Tribunal (September 20, 2024) \[İngilizce]
+9177	4	ALT	0	*Asıl metin (İspanyolca*)
+9189	4	KUNYE	7	Eco Oro Minerals Corp. v. Republic of Colombia, ICSID Case No. ARB/16/41, Award, Dissenting Opinion and Declaration on Costs (Redacted) (July 15, 2024) \[İngilizce]
+9203	4	ALT	0	*Asıl metin (İspanyolca*)
+9219	4	KUNYE	7	B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Final Award (June 21, 2024) \[İngilizce]
+9227	4	ALT	0	*Asıl metin (İspanyolca*)
+9235	4	KUNYE	7	South32 SA Investments Limited v. Republic of Colombia, ICSID Case No. ARB/20/9, Award (June 21, 2024) \[İngilizce]
+9249	4	ALT	0	*Asıl metin (İspanyolca*)
+9265	4	KUNYE	7	Freeport-McMoRan Inc. v. Republic of Peru, ICSID Case No. ARB/20/8, Award of the Tribunal (May 17, 2024) \[İngilizce]
+9277	4	ALT	0	*Asıl metin (İspanyolca*)
+9289	4	KUNYE	7	Sociedad Aeroportuaria Kuntur Wasi S.A. and Corporación América S.A. v. Republic of Peru, ICSID Case No. ARB/18/27, Award of the Tribunal (May 9, 2024) \[İngilizce]
+9305	4	ALT	0	*Asıl metin (İspanyolca*)
+9321	4	KUNYE	7	Qatar National Bank (Q.P.S.C.) v. Republic of South Sudan and Bank of South Sudan, ICSID Case No. ARB/20/40, Excerpts of the Award (May 7, 2024) \[İngilizce]
+9329	4	KUNYE	7	IC Power Ltd and Kenon Holdings Ltd v. Republic of Peru, ICSID Case No. ARB/19/19, Decision on Rectification (May 3, 2024) \[İngilizce]
+9347	4	ALT	0	*Asıl metin (İspanyolca*)
+9367	4	KUNYE	7	Glencore International A.G., C. I. Prodeco S.A., and Sociedad Portuaria Puerto Nuevo S.A. v. Republic of Colombia, ICSID Case No. ARB/19/22, Award of the Tribunal (April 19, 2024) \[İngilizce]
+9385	4	ALT	0	*Asıl metin (İspanyolca*)
+9409	4	KUNYE	7	West African Aquaculture Ltd, Kurt Lennart Hansson and Martje Bolt Hansson v. Republic of The Gambia, ICSID Case No. ARB/18/10, Award and Dissenting Opinion by arbitrator Pierre Mayer (March 25, 2024) \[İngilizce]
+9419	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, AWARD (February 20, 2024) \[İngilizce]
+9433	4	KUNYE	7	EBL (Genossenschaft Elektra Baselland) and Tubo Sol PE2 S.L. v. Kingdom of Spain, ICSID Case No. ARB/18/42, Award dated 11 January 2024 and the English version of the Partial Dissenting Opinion of Mr. Bo G.H (January 11, 2024) \[İngilizce]
+9439	4	KUNYE	7	Latam Hydro LLC and CH Mamacocha S.R.L. v. Republic of Peru, ICSID Case No. ARB/19/28, Award and Dissenting Opinion (December 20, 2023) \[İngilizce]
+9451	4	ALT	0	*Asıl metin (İspanyolca*)
+9463	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Decision on Interpretation and Correction of the Award (November 6, 2023) \[İngilizce]
+9477	4	KUNYE	7	IC Power Ltd and Kenon Holdings Ltd v. Republic of Peru, ICSID Case No. ARB/19/19, Award (October 3, 2023) \[İngilizce]
+9491	4	ALT	0	*Asıl metin (İspanyolca*)
+9507	4	KUNYE	7	Kornikom EOOD v. Republic of Serbia, ICSID Case No. ARB/19/12, AWARD (September 20, 2023) \[İngilizce]
+9519	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Award (September 8, 2023) \[İngilizce]
+9539	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Laudo (September 8, 2023) \[İspanyolca]
+9555	4	KUNYE	7	Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Decision on Requests for Correction and Interpretation of the Award (September 1, 2023) \[İngilizce]
+9575	4	KUNYE	7	Coropi Holdings Limited, Kalemegdan Investments Limited and Erinn Bernard Broshko v. Republic of Serbia, ICSID Case No. ARB/22/14, Procedural Order No. 4 (August 21, 2023) \[İngilizce]
+9587	4	KUNYE	7	Iskandar Safa and Akram Safa v. Hellenic Republic, ICSID Case No. ARB/16/20, Excerpts of Award (June 30, 2023) \[İngilizce]
+9595	4	KUNYE	7	Rand Investments Ltd. and others v. Republic of Serbia, ICSID Case No. ARB/18/8, REDACTED Award (June 29, 2023) \[İngilizce]
+9607	4	KUNYE	7	Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Award Redacted (June 20, 2023) \[İngilizce]
+9625	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, AWARD (May 22, 2023) \[İngilizce]
+9637	4	KUNYE	7	Infracapital F1 S.à r.l. and Infracapital Solar B.V. v. Kingdom of Spain, ICSID Case No. ARB/16/18, Award (May 2, 2023) \[İngilizce]
+9653	4	KUNYE	7	Naftogaz and others v. Russian Federation, PCA Case No. 2017-16, Final Award (April 12, 2023) \[İngilizce]
+9665	4	KUNYE	7	Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case No. ARB/18/46, Award of the Tribunal (March 3, 2023) \[İngilizce]
+9675	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Decision on Stay of Enforcement (January 13, 2023) \[İngilizce]
+9689	4	ALT	0	*Asıl metin (İspanyolca*)
+9705	4	KUNYE	7	Gramercy Funds Management LLC and Gramercy Peru Holdings LLC v. Republic of Peru, ICSID Case No. UNCT/18/2, REDACTED Award (December 6, 2022) \[İngilizce]
+9723	4	KUNYE	7	Venezuela US, S.R.L. v. The Bolivarian Republic of Venezuela, PCA Case No. 2013-34, Final Award Eng (November 4, 2022) \[İngilizce]
+9733	4	KUNYE	7	Venezuela US, S.R.L. v. The Bolivarian Republic of Venezuela, PCA Case No. 2013-34, Final Award Spa (November 4, 2022) \[İspanyolca]
+9745	4	KUNYE	7	Cavalum SGPS, S.A. v. Kingdom of Spain, ICSID Case No. ARB/15/34, Award (September 29, 2022) \[İngilizce]
+9757	4	KUNYE	7	Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on jurisdiction, liability and principles of quantum (September 14, 2022) \[İngilizce]
+9771	4	KUNYE	7	Scholz Holding GmbH v. Kingdom of Morocco, ICSID Case No. ARB/19/2, Award of the Tribunal (August 1, 2022) \[Fransızca]
+9783	4	KUNYE	7	Banco Bilbao Vizcaya Argentaria S.A. v. Plurinational State of Bolivia, ICSID Case No. ARB(AF)/18/5, Award of the Tribunal (July 12, 2022) \[İspanyolca]
+9791	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, Decision on jurisdiction, liability and principles of reparation (July 11, 2022) \[İngilizce]
+9803	4	KUNYE	7	NextEra Energy Global Holdings B.V. and NextEra Energy Spain Holdings B.V. v. Kingdom of Spain, ICSID Case No. ARB/14/11, Decision on annulment (March 18, 2022) \[İngilizce]
+9815	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, Decision on jurisdiction, liability and the principles of quantum (February 11, 2022) \[İngilizce]
+9825	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (November 5, 2021) \[İngilizce]
+9845	4	ALT	0	*Asıl metin (İspanyolca*)
+9869	4	KUNYE	7	Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Award (September 24, 2021) \[İngilizce]
+9881	4	KUNYE	7	Lion Mexico Consolidated L.P. v. United Mexican States, ICSID Case No. ARB(AF)/15/2, Award of the Tribunal (September 20, 2021) \[İngilizce]
+9895	4	ALT	0	*Asıl metin (İspanyolca*)
+9911	4	KUNYE	7	OOO Manolium-Processing v. The Republic of Belarus, PCA Case No. 2018-06, Final Award (Redacted) (June 22, 2021) \[İngilizce]
+9917	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Annulment (May 28, 2021) \[İngilizce]
+9931	4	KUNYE	7	Olympic Entertainment Group AS v. Ukraine, PCA Case No. 2019-18, Award (April 15, 2021) \[İngilizce]
+9945	4	KUNYE	7	Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, Decision on stay of enforcement of the award (March 26, 2021) \[İngilizce]
+9953	4	KUNYE	7	Eugene Kazmin v. Republic of Latvia, ICSID Case No. ARB/17/5, AWARD (March 24, 2021) \[İngilizce]
+9963	4	KUNYE	7	Eurus Energy Holdings Corporation v. Kingdom of Spain, ICSID Case No. ARB/16/4, Decision on Jurisdiction and Liability (March 17, 2021) \[İngilizce]
+9979	4	ALT	0	*Asıl metin (İspanyolca*)
+9995	4	KUNYE	7	BayWa r.e. AG v. Kingdom of Spain, ICSID Case No. ARB/15/16, Award of the Tribunal (January 25, 2021) \[İngilizce]
+10011	4	ALT	0	*Asıl metin (İspanyolca*)
+10027	4	KUNYE	7	ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, AWARD (September 14, 2020) \[İngilizce]
+10041	4	KUNYE	7	Eskosol S.p.A. in liquidazione v. Italian Republic, ICSID Case No. ARB/15/50, Award of the Tribunal (September 4, 2020) \[İngilizce]
+10049	4	KUNYE	7	Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, AWARD (August 5, 2020) \[İngilizce]
+10061	4	KUNYE	7	TECO Guatemala Holdings, LLC v. Republic of Guatemala, ICSID Case No. ARB/10/23, Award of the Tribunal (May 13, 2020) \[İngilizce]
+10077	4	KUNYE	7	(DS)2, S.A., Peter de Sutter and Kristof de Sutter v. Republic of Madagascar, ICSID Case No. ARB/17/18, Award (Redacted) (April 17, 2020) \[Fransızca]
+10089	4	KUNYE	7	NextEra Energy Global Holdings B.V. and NextEra Energy Spain Holdings B.V. v. Kingdom of Spain, ICSID Case No. ARB/14/11, Decision on stay of enforcement of the award (April 6, 2020) \[İngilizce]
+10099	4	KUNYE	7	Grenada Private Power Limited and WRB Enterprises, Inc. v. Grenada, ICSID Case No. ARB/17/13, AWARD (March 19, 2020) \[İngilizce]
+10113	4	KUNYE	7	Ioan Micula, Viorel Micula and others v. Romania, ICSID Case No. ARB/14/29, AWARD (March 5, 2020) \[İngilizce]
+10127	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on the Stay of Enforcement of the Award (February 21, 2020) \[İngilizce]
+10141	4	KUNYE	7	Sodexo Pass International SAS v. Hungary, ICSID Case No. ARB/14/20, Decision on Continued of Stay of Enforcement (February 10, 2020) \[İngilizce]
+10155	4	KUNYE	7	Magyar Farming Company Ltd, Kintyre Kft and Inicia Zrt v. Hungary, ICSID Case No. ARB/17/27, Award of the Tribunal (November 13, 2019) \[İngilizce]
+10177	4	KUNYE	7	OperaFund Eco-Invest SICAV PLC and Schwab Holding AG v. Kingdom of Spain, ICSID Case No. ARB/15/36, Award of the Tribunal (September 6, 2019) \[İngilizce]
+10193	4	ALT	0	*Asıl metin (İspanyolca*)
+10213	4	KUNYE	7	Michael Ballantine and Lisa Ballantine v. The Dominican Republic, PCA Case No. 2016-17, Laudo (September 3, 2019) \[İspanyolca]
+10223	4	KUNYE	7	9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Award (May 31, 2019) \[İngilizce]
+10241	4	KUNYE	7	Mobil Exploration and Development Argentina Inc. Suc. Argentina and Mobil Argentina S.A. v. Argentine Republic, ICSID Case No. ARB/04/16, Decisión sobre la solicitud de anulación de la república argentina (May 8, 2019) \[İspanyolca]
+10247	4	KUNYE	7	CEF Energia B.V. v. Italian Republic, SCC Case No. V 2015/158, Award (January 16, 2019) \[İngilizce]
+10253	4	KUNYE	7	William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Government of Canada, PCA Case No. 2009-04, Award on Damages (January 10, 2019) \[İngilizce]
+10263	4	KUNYE	7	Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on Annulment (December 14, 2018) \[İngilizce]
+10271	4	ALT	0	*Asıl metin (İspanyolca*)
+10281	4	KUNYE	7	RREEF Infrastructure (G.P.) Limited and RREEF Pan-European Infrastructure Two Lux S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/30, Decision on Responsibility and on the Principles of Quantum (November 30, 2018) \[İngilizce]
+10289	4	ALT	0	*Asıl metin (İspanyolca*)
+10297	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
+10319	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Laudo con Concurrencia y Disidencia (November 22, 2018) \[İspanyolca]
+10341	4	KUNYE	7	Foresight Luxembourg Solar 1 S.à r.l. and others v. Kingdom of Spain, SCC Case No. V 2015/150, Final Award and Partial Dissenting Opinion of Arbitrator Raúl Vinuesa (November 14, 2018) \[İngilizce]
+10355	4	KUNYE	7	David Aven et al. v. Republic of Costa Rica, ICSID Case No. UNCT/15/3, Award of the Tribunal (September 18, 2018) \[İngilizce]
+10367	4	KUNYE	7	Lion Mexico Consolidated L.P. v. United Mexican States, ICSID Case No. ARB(AF)/15/2, Decision on Jurisdiction (July 30, 2018) \[İngilizce]
+10383	4	KUNYE	7	Georg Gavrilović and Gavrilović d.o.o. v. Republic of Croatia, ICSID Case No. ARB/12/39, Award (July 25, 2018) \[İngilizce]
+10397	4	KUNYE	7	Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Award (June 15, 2018) \[İngilizce]
+10409	4	KUNYE	7	Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, AWARD (May 16, 2018) \[İngilizce]
+10419	4	KUNYE	7	Antaris GmbH and Michael Göde v. The Czech Republic, PCA Case No. 2014-01, Award (May 2, 2018) \[İngilizce]
+10427	4	KUNYE	7	Novenergia II – Energy & Environment (SCA), SICAR v. Kingdom of Spain, SCC Case No. 2015/063, Final Award (February 15, 2018) \[İngilizce]
+10439	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Award (November 30, 2017) \[İngilizce]
+10457	4	ALT	0	*Asıl metin (İspanyolca*)
+10487	4	KUNYE	7	Saint-Gobain Performance Plastics Europe v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/13, Award (November 3, 2017) \[İngilizce]
+10503	4	KUNYE	7	PL Holdings S.à.r.l. v. Republic of Poland, SCC Arbitration No. V 2014/163, Final Award (September 28, 2017) \[İngilizce]
+10515	4	KUNYE	7	Caratube International Oil Company LLP and Devincci Salah Hourani v. Republic of Kazakhstan, ICSID Case No. ARB/13/13, Award of the Tribunal (September 27, 2017) \[İngilizce]
+10533	4	KUNYE	7	Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, LAUDO (July 25, 2017) \[İspanyolca]
+10541	4	KUNYE	7	Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Award of the Tribunal (July 21, 2017) \[İngilizce]
+10561	4	ALT	0	*Asıl metin (İspanyolca*)
+10585	4	KUNYE	7	PL Holdings S.à.r.l. v. Republic of Poland, SCC Arbitration No. V 2014/163, Partial Award (June 28, 2017) \[İngilizce]
+10603	4	KUNYE	7	Suez, Sociedad General de Aguas de Barcelona S.A. and Vivendi Universal S.A v. Argentine Republic, ICSID Case No. ARB/03/19, Decision on Annulment (May 5, 2017) \[İngilizce]
+10619	4	ALT	0	*Asıl metin (İspanyolca*)
+10637	4	KUNYE	7	Eiser Infrastructure Limited and Energia Solar Luxembourg S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/36, Final Award (May 4, 2017) \[İngilizce]
+10649	4	KUNYE	7	Marco Gavazzi and Stefano Gavazzi v. Romania, ICSID Case No. ARB/12/25, Dissenting Opinion with Regard to Quantum by Arbitrator Mauro Rubino- Sammartano (April 18, 2017) \[İngilizce]
+10659	4	KUNYE	7	Ansung Housing Co., Ltd. v. People's Republic of China, ICSID Case No. ARB/14/25, Award (March 9, 2017) \[İngilizce]
+10675	4	KUNYE	7	Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Final Award (February 10, 2017) \[İngilizce]
+10695	4	KUNYE	7	Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Reconsideration and Award (February 7, 2017) \[İngilizce]
+10703	4	ALT	0	*Asıl metin (İspanyolca*)
+10713	4	KUNYE	7	Saint-Gobain Performance Plastics Europe v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/13, Decision on Liability and the Principles of Quantum (December 30, 2016) \[İngilizce]
+10719	4	KUNYE	7	Garanti Koza LLP v. Turkmenistan, ICSID Case No. ARB/11/20, Award (December 19, 2016) \[İngilizce]
+10733	4	KUNYE	7	Urbaser S.A. and Consorcio de Aguas Bilbao Bizkaia, Bilbao Biskaia Ur Partzuergoa v. Argentine Republic, ICSID Case No. ARB/07/26, Award (December 8, 2016) \[İngilizce]
+10747	4	ALT	0	*Asıl metin (İspanyolca*)
+10761	4	KUNYE	7	Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
+10775	4	KUNYE	7	Standard Chartered Bank (Hong Kong) Limited v. Tanzania Electric Supply Company Limited, ICSID Case No. ARB/10/20, Award (September 12, 2016) \[İngilizce]
+10789	4	KUNYE	7	Murphy Exploration & Production Company – International v. Republic of Ecuador, PCA Case No. 2012-16, Procedural Order No. 4 (July 1, 2016) \[İngilizce]
+10799	4	KUNYE	7	Dunkeld International Investment Ltd v. The Government of Belize, PCA Case No. 2010-13, Award (June 28, 2016) \[İngilizce]
+10805	4	KUNYE	7	Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Partial Final Award (May 6, 2016) \[İngilizce]
+10823	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Second Expert Valuation Report of Prof. Graham Davis and the Brattle Group (April 13, 2016) \[İngilizce]
+10835	4	KUNYE	7	TECO Guatemala Holdings, LLC v. Republic of Guatemala, ICSID Case No. ARB/10/23, Decision on Annulment (April 5, 2016) \[İngilizce]
+10847	4	ALT	0	*Asıl metin (İspanyolca*)
+10863	4	KUNYE	7	Civil Action No. 16-661, Award was made, as well as pursuant to 9 U.S.C. § 203, which provides that any “proceeding (April 4, 2016) \[İngilizce]
+10869	4	KUNYE	7	Crystallex International Corporation v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/11/2, Laudo (April 4, 2016) \[İspanyolca]
+10887	4	KUNYE	7	Mobil Exploration and Development Argentina Inc. Suc. Argentina y Mobil Argentina Sociedad Anónima c. República Argentina, Caso CIADI N.º ARB/04/16, Laudo (February 25, 2016) \[İspanyolca]
+10903	4	KUNYE	7	Tenaris S.A. and Talta - Trading e Marketing Sociedade Unipessoal Lda. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/11/26, Award of the Tribunal (January 29, 2016) \[İngilizce]
+10927	4	ALT	0	*Asıl metin (İspanyolca*)
+10955	4	KUNYE	7	Hrvatska Elektroprivreda d.d. v. Republic of Slovenia, ICSID Case No. ARB/05/24, Award of the Tribunal (December 17, 2015) \[İngilizce]
+10983	4	KUNYE	7	Niko Resources (Bangladesh) Ltd. v. Bangladesh Petroleum Exploration & Production Company Limited ("Bapex"), ICSID Case No. ARB/10/11, Decision on Implementation of the Decision on the Payment Claim (September 14, 2015) \[İngilizce]
+10997	4	KUNYE	7	Pluspetrol Perú Corporation and others v. Perupetro S.A., ICSID Case No. ARB/12/28, LAUDO (May 21, 2015) \[İspanyolca]
+11007	4	KUNYE	7	Poštová banka, a.s. and ISTROKAPITAL SE v. Hellenic Republic, ICSID Case No. ARB/13/8, Award of the Tribunal (April 9, 2015) \[İngilizce]
+11019	4	KUNYE	7	Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Award (March 13, 2015) \[İngilizce]
+11033	4	ALT	0	*Asıl metin (İspanyolca*)
+11051	4	KUNYE	7	OI European Group B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/11/25, Award of the Tribunal (March 10, 2015) \[İspanyolca]
+11063	4	KUNYE	7	Khan Resources Inc. and others v. Government of Mongolia, PCA Case No. 2011-09, Award on the Merits (March 2, 2015) \[İngilizce]
+11077	4	KUNYE	7	HOCHTIEF Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/07/31, Decision on Liability (December 29, 2014) \[İngilizce]
+11095	4	KUNYE	7	Giovanni Alemanni and others v. Argentine Republic, ICSID Case No. ARB/07/8, Decision on Jurisdiction and Admissibility (November 17, 2014) \[İngilizce]
+11105	4	ALT	0	*Asıl metin (İspanyolca*)
+11115	4	KUNYE	7	Venezuela Holdings B.V. and others v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/27, Award of the Tribunal (October 9, 2014) \[İngilizce]
+11135	4	ALT	0	*Asıl metin (İspanyolca*)
+11157	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, AWARD (September 22, 2014) \[İngilizce]
+11167	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Remaining Issues of Jurisdiction and on Liability (September 12, 2014) \[İngilizce]
+11173	4	ALT	0	*Asıl metin (İspanyolca*)
+11197	4	KUNYE	7	Niko Resources (Bangladesh) Ltd. v. Bangladesh Petroleum Exploration & Production Company Limited ("Bapex"), ICSID Case No. ARB/10/11, Decision on the Payment Claim (September 11, 2014) \[İngilizce]
+11215	4	KUNYE	7	OAO Tatneft v. Ukraine, PCA Case No. 2008-8, Award on the Merits (July 29, 2014) \[İngilizce]
+11229	4	KUNYE	7	Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
+11245	4	KUNYE	7	Renée Rose Levy de Levi v. Republic of Peru, ICSID Case No. ARB/10/17, Award of the Tribunal (February 26, 2014) \[İngilizce]
+11253	4	ALT	0	*Asıl metin (İspanyolca*)
+11261	4	KUNYE	7	Standard Chartered Bank (Hong Kong) Limited v. Tanzania Electric Supply Company Limited, ICSID Case No. ARB/10/20, Decision on Jurisdiction and Liability (February 12, 2014) \[İngilizce]
+11271	4	KUNYE	7	Elsamex, S.A. v. Republic of Honduras, ICSID Case No. ARB/09/4, Decision on Elsamex S.A.'s Preliminary Objections (January 7, 2014) \[İspanyolca]
+11287	4	ALT	0	*Asıl metin (İspanyolca*)
+11301	4	KUNYE	7	AES Corporation and Tau Power B.V. v. Republic of Kazakhstan, ICSID Case No. ARB/10/16, Award (November 1, 2013) \[İngilizce]
+11311	4	KUNYE	7	Energoalliance Ltd. v. Republic of Moldova, Award (Unofficial English Translation) (October 23, 2013) \[İngilizce]
+11319	4	KUNYE	7	Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Decision on the Stay of Enforcement of the Award (September 30, 2013) \[İngilizce]
+11329	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Jurisdiction and Merits (September 3, 2013) \[İngilizce]
+11335	4	ALT	0	*Asıl metin (İspanyolca*)
+11341	4	KUNYE	7	Convial Callao S.A. and CCI - Compañía de Concesiones de Infraestructura S.A. v. Republic of Peru, ICSID Case No. ARB/10/2, LAUDO FINAL (May 21, 2013) \[İspanyolca]
+11351	4	KUNYE	7	Mobil Exploration and Development Argentina Inc. Suc. Argentina and Mobil Argentina S.A. v. Argentine Republic, ICSID Case No. ARB/04/16, Decision on Jurisdiction and Liability (April 10, 2013) \[İngilizce]
+11363	4	KUNYE	7	Franck Charles Arif v. Republic of Moldova, ICSID Case No. ARB/11/23, Award of the Tribunal (April 8, 2013) \[İngilizce]
+11381	4	KUNYE	7	Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Liability (December 14, 2012) \[İngilizce]
+11391	4	ALT	0	*Asıl metin (İspanyolca*)
+11401	4	KUNYE	7	Achmea B.V. (formerly Eureko B.V.) v. The Slovak Republic, PCA Case No. 2008-13, Final Award (December 7, 2012) \[İngilizce]
+11411	4	KUNYE	7	Elsamex, S.A. v. Republic of Honduras, ICSID Case No. ARB/09/4, Award (November 16, 2012) \[İspanyolca]
+11421	4	KUNYE	7	Bureau Veritas, Inspection, Valuation, Assessment and Control, BIVAC B.V. v. Republic of Paraguay, ICSID Case No. ARB/07/9, Further Decision on Objections to Jurisdiction (October 9, 2012) \[İngilizce]
+11439	4	ALT	0	*Asıl metin (İspanyolca*)
+11457	4	KUNYE	7	Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Award (October 5, 2012) \[İngilizce]
+11479	4	ALT	0	*Asıl metin (İspanyolca*)
+11505	4	KUNYE	7	Railroad Development Corporation v. Republic of Guatemala, ICSID Case No. ARB/07/23, Award (June 29, 2012) \[İngilizce]
+11519	4	KUNYE	7	Caratube International Oil Company LLP v. Republic of Kazakhstan, ICSID Case No. ARB/08/12, Award (June 5, 2012) \[İngilizce]
+11529	4	KUNYE	7	Reinhard Hans Unglaube v. Republic of Costa Rica, ICSID Case No. ARB/09/20, AWARD (May 16, 2012) \[İngilizce]
+11543	4	KUNYE	7	SGS Société Générale de Surveillance S.A. v. Republic of Paraguay, ICSID Case No. ARB/07/29, Award of the Tribunal (February 10, 2012) \[İngilizce]
+11557	4	ALT	0	*Asıl metin (İspanyolca*)
+11571	4	KUNYE	7	Continental Casualty Company v. Argentine Republic, ICSID Case No. ARB/03/9, Decision on Annulment (September 16, 2011) \[İngilizce]
+11577	4	ALT	0	*Asıl metin (İspanyolca*)
+11583	4	KUNYE	7	Abaclat and others v. Argentine Republic, ICSID Case No. ARB/07/5, Decision on Jurisdiction and Admissibility (August 4, 2011) \[İngilizce]
+11593	4	ALT	0	*Asıl metin (İspanyolca*)
+11603	4	KUNYE	7	Tza Yap Shum v. República del Perú, Caso CIADI No. ARB/07/6, Laudo (July 7, 2011) \[İspanyolca]
+11611	4	KUNYE	7	Impregilo S.p.A. v. Argentine Republic, ICSID Case No. ARB/07/17, Award (June 21, 2011) \[İngilizce]
+11617	4	ALT	0	*Asıl metin (İspanyolca*)
+11623	4	KUNYE	7	Alasdair Ross Anderson and others v. Republic of Costa Rica, ICSID Case No. ARB(AF)/07/3, AWARD (May 19, 2010) \[İngilizce]
+11631	4	KUNYE	7	Ron Fuchs v. Georgia, ICSID Case No. ARB/07/15, Award (March 3, 2010) \[İngilizce]
+11653	4	KUNYE	7	Ioannis Kardassopoulos v. Georgia, ICSID Case No. ARB/05/18, Award (March 3, 2010) \[İngilizce]
+11675	4	KUNYE	7	Bernardus Henricus Funnekotter and others v. Republic of Zimbabwe, ICSID Case No. ARB/05/6, AWARD (April 22, 2009) \[İngilizce]
+11683	4	KUNYE	7	Duke Energy International Peru Investments No. 1 Ltd. v. Republic of Peru, ICSID Case No. ARB/03/28, AWARD (August 18, 2008) \[İngilizce]
+11693	4	KUNYE	7	Duke Energy Electroquil Partners and Electroquil S.A. v. Republic of Ecuador, ICSID Case No. ARB/04/19, Award (August 18, 2008) \[İngilizce]
+11707	4	KUNYE	7	Desert Line Projects LLC v. Republic of Yemen, ICSID Case No. ARB/05/17, Award (February 6, 2008) \[İngilizce]
+11713	4	KUNYE	7	OKO Pankki Oyj and others v. Republic of Estonia, ICSID Case No. ARB/04/6, Award (November 19, 2007) \[İngilizce]
+11725	4	KUNYE	7	LG&E Energy Corp., LG&E Capital Corp. and LG&E International Inc. v. Argentine Republic, ICSID Case No. ARB/02/1, Award (July 25, 2007) \[İngilizce]
+11735	4	ALT	0	*Asıl metin (İspanyolca*)
+11745	4	KUNYE	7	PSEG Global Inc. and Konya Ilgin Elektrik Üretim ve Ticaret Limited Sirketi v. Republic of Turkey, ICSID Case No. ARB/02/5, Award (January 19, 2007) \[İngilizce]
+11759	4	KUNYE	7	ADC Affiliate Limited and ADC & ADMC Management Limited v. Republic of Hungary, ICSID Case No. ARB/03/16, Award (October 2, 2006) \[İngilizce]
+11767	4	KUNYE	7	Noble Ventures, Inc. v. Romania, ICSID Case No. ARB/01/11, Award (October 12, 2005) \[İngilizce]
+11773	4	KUNYE	7	AIG Capital Partners, Inc. and CJSC Tema Real Estate Company v. Republic of Kazakhstan, ICSID Case No. ARB/01/6, Award. 7 October 2003 (October 7, 2003) \[İngilizce]
+11779	4	KUNYE	7	Autopista Concesionada de Venezuela, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/00/5, Award of the Tribunal (September 23, 2003) \[İngilizce]
+11797	4	ALT	0	*Asıl metin (İspanyolca*)
+11819	4	KUNYE	7	Técnicas Medioambientales Tecmed, S.A. v. United Mexican States, ICSID Case No. ARB(AF)/00/2, Award of the Tribunal (May 29, 2003) \[İngilizce]
+11833	4	ALT	0	*Asıl metin (İspanyolca*)
+11849	4	KUNYE	7	Marvin Roy Feldman Karpa v. United Mexican States, ICSID Case No. ARB(AF)/99/1, Award of the Tribunal (December 16, 2002) \[İngilizce]
+11859	4	ALT	0	*Asıl metin (İspanyolca*)
+11873	4	KUNYE	7	Middle East Cement Shipping and Handling Co. S.A. v. Arab Republic of Egypt, ICSID Case No. ARB/99/6, Award of the Tribunal (April 12, 2002) \[İngilizce]
+11891	4	KUNYE	7	Wena Hotels Limited v. Arab Republic of Egypt, ICSID Case No. ARB/98/4, DECISION (February 5, 2002) \[İngilizce]
+11899	4	KUNYE	7	Wena Hotels Limited v. Arab Republic of Egypt, ICSID Case No. ARB/98/4, Award (December 8, 2000) \[İngilizce]
+11909	4	KUNYE	7	Compañia del Desarrollo de Santa Elena S.A. v. Republic of Costa Rica, ICSID Case No. ARB/96/1, Award of the Tribunal (February 17, 2000) \[İngilizce]
+11927	4	KUNYE	7	Southern Pacific Properties (Middle East) Limited v. Arab Republic of Egypt, ICSID Case No. ARB/84/3, Award of the Tribunal (May 20, 1992) \[İngilizce]
+11937	4	KUNYE	7	WM Mining Company, LLC v. Mongolia, ICSID Case No. ARB/21/8, Award of the Tribunal \[İngilizce]
+11947	4	KUNYE	7	The Federal Republic of Nigeria v. Jpmorgan Chase Bank N A, High Court of Justice of England and Wales (Commercial Court), \[2022] EWHC 1447 (Comm), Judgment (June 14, 2022) \[İngilizce]
+11961	4	KUNYE	7	Veolia Propreté SAS v. Italian Republic, ICSID Case No. ARB/18/20, Award of the Tribunal (September 26, 2025) \[İngilizce]
+11977	4	KUNYE	7	Lupaka Gold Corp. v. Republic of Peru, ICSID Case No. ARB/20/46, Award Redacted (June 30, 2025) \[İngilizce]
+11987	4	ALT	0	*Asıl metin (İspanyolca*)
+11999	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Award (September 8, 2023) \[İngilizce]
+12009	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Laudo (September 8, 2023) \[İspanyolca]
+12019	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (November 5, 2021) \[İngilizce]
+12029	4	ALT	0	*Asıl metin (İspanyolca*)
+12041	4	KUNYE	7	Chevron and TexPet v. Ecuador (II), Partial Award on Threshold Issues of Track III (June 30, 2021) \[İngilizce]
+12051	4	KUNYE	7	B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Annex II-B to Procedural Order No. 10 (March 26, 2021) \[İngilizce]
+12063	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Award (September 27, 2019) \[İngilizce]
+12077	4	ALT	0	*Asıl metin (İspanyolca*)
+12093	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
+12103	4	KUNYE	7	Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Award (November 30, 2017) \[İngilizce]
+12117	4	ALT	0	*Asıl metin (İspanyolca*)
+12133	4	KUNYE	7	Caratube International Oil Company LLP and Devincci Salah Hourani v. Republic of Kazakhstan, ICSID Case No. ARB/13/13, Award of the Tribunal (September 27, 2017) \[İngilizce]
+12141	4	KUNYE	7	Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Reconsideration and Award (February 7, 2017) \[İngilizce]
+12155	4	ALT	0	*Asıl metin (İspanyolca*)
+12169	4	KUNYE	7	Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
+12183	4	KUNYE	7	Impregilo S.p.A. v. Argentine Republic, ICSID Case No. ARB/07/17, Decision on Annulment (January 24, 2014) \[İngilizce]
+12189	4	ALT	0	*Asıl metin (İspanyolca*)
+12199	4	KUNYE	7	Riverside Coffee, LLC v. Republic of Nicaragua, ICSID Case No. ARB/21/16, Award of the Tribunal (October 17, 2025) \[İngilizce]
+12213	4	ALT	0	*Asıl metin (İspanyolca*)
+12229	4	KUNYE	7	Energía y Renovación Holding, S.A. v. Republic of Guatemala, ICSID Case No. ARB/21/56, Award of the Tribunal (March 31, 2025) \[İspanyolca]
+12239	4	KUNYE	7	ELA USA, Inc. v. The Republic of Estonia, PCA Case No. 2018-42, Award (February 21, 2025) \[İngilizce]
+12253	4	KUNYE	7	Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Award (December 19, 2024) \[İngilizce]
+12267	4	ALT	0	*Asıl metin (İspanyolca*)
+12283	4	KUNYE	7	Angel Samuel Seda and others v. Republic of Colombia, ICSID Case No. ARB/19/6, Award (June 27, 2024) \[İngilizce]
+12299	4	ALT	0	*Asıl metin (İspanyolca*)
+12319	4	KUNYE	7	Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Final Award (October 6, 2023) \[İngilizce]
+12331	4	ALT	0	*Asıl metin (İspanyolca*)
+12343	4	KUNYE	7	Iskandar Safa and Akram Safa v. Hellenic Republic, ICSID Case No. ARB/16/20, Excerpts of Award (June 30, 2023) \[İngilizce]
+12351	4	KUNYE	7	Tennant Energy, LLC v. Government of Canada, PCA Case No. 2018-54, Final Award (October 25, 2022) \[İngilizce]
+12361	4	KUNYE	7	Omega Engineering LLC and Oscar Rivera v. Republic of Panama, ICSID Case No. ARB/16/42, Award of the Tribunal (October 14, 2022) \[İngilizce]
+12375	4	KUNYE	7	BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Award (Redacted) (May 18, 2022) \[İngilizce]
+12391	4	KUNYE	7	Víctor Pey Casado and President Allende Foundation v. Republic of Chile, ICSID Case No. ARB/98/2, Decision on Annulment (January 8, 2020) \[İngilizce]
+12411	4	ALT	0	*Asıl metin (Fransızca*)
+12433	4	KUNYE	7	David Aven et al. v. Republic of Costa Rica, ICSID Case No. UNCT/15/3, Award of the Tribunal (September 18, 2018) \[İngilizce]
+12449	4	KUNYE	7	Caratube International Oil Company LLP and Devincci Salah Hourani v. Republic of Kazakhstan, ICSID Case No. ARB/13/13, Award of the Tribunal (September 27, 2017) \[İngilizce]
+12473	4	KUNYE	7	Getma International and others v. Republic of Guinea, ICSID Case No. ARB/11/29, Award of the Tribunal (August 16, 2016) \[Fransızca]
+12483	4	KUNYE	7	Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Decision on Provisional Measures (April 8, 2016) \[İngilizce]
+12497	4	ALT	0	*Asıl metin (İspanyolca*)
+12511	4	KUNYE	7	Menzies Middle East and Africa S.A. and Aviation Handling Services International Ltd. v. Republic of Senegal, ICSID Case No. ARB/15/21, Procedural Order No. 2 (December 2, 2015) \[Fransızca]
+12521	4	KUNYE	7	Adel A Hamadi Al Tamimi v. Sultanate of Oman, ICSID Case No. ARB/11/33, Award (November 3, 2015) \[İngilizce]
+12541	4	KUNYE	7	OI European Group B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/11/25, Award of the Tribunal (March 10, 2015) \[İspanyolca]
+12551	4	KUNYE	7	Renée Rose Levy de Levi v. Republic of Peru, ICSID Case No. ARB/10/17, Award of the Tribunal (February 26, 2014) \[İngilizce]
+12563	4	ALT	0	*Asıl metin (İspanyolca*)
+12579	4	KUNYE	7	The Rompetrol Group N.V. v. Romania, ICSID Case No. ARB/06/3, Award of the Tribunal (May 6, 2013) \[İngilizce]
+12593	4	KUNYE	7	Franck Charles Arif v. Republic of Moldova, ICSID Case No. ARB/11/23, Award of the Tribunal (April 8, 2013) \[İngilizce]
+12611	4	KUNYE	7	Caratube International Oil Company LLP v. Republic of Kazakhstan, ICSID Case No. ARB/08/12, Award (June 5, 2012) \[İngilizce]
+12621	4	KUNYE	7	Spyridon Roussalis v. Romania, ICSID Case No. ARB/06/1, Award (December 7, 2011) \[İngilizce]
+12633	4	KUNYE	7	Biwater Gauff (Tanzania) Limited v. United Republic of Tanzania, ICSID Case No. ARB/05/22, Concurring and Dissenting Opinion (Attached to the Award) (July 24, 2008) \[İngilizce]
+12639	4	KUNYE	7	Desert Line Projects LLC v. Republic of Yemen, ICSID Case No. ARB/05/17, Award (February 6, 2008) \[İngilizce]
+12659	4	KUNYE	7	Bundesgerichtshof, I ZB 64/24, Beschluss (March 27, 2025) \[Almanca]
+12667	4	KUNYE	7	The Republic of Ecuador v. Chevron Corporation and Texaco Petroleum Company, District Court of The Hague, C/09/477457 / HA ZA 14-1291, Judgment (English translation) (January 20, 2016) \[İngilizce]
+12679	4	KUNYE	7	Gabriel Resources Ltd. and Gabriel Resources (Jersey) v. Romania, ICSID Case No. ARB/15/31, Decision on Annulment (November 13, 2026) \[İngilizce]
+12697	4	KUNYE	7	Freeport-McMoRan Inc. v. Republic of Peru, ICSID Case No. ARB/20/8, Decision on Interpretation (October 8, 2026) \[İngilizce]
+12707	4	ALT	0	*Asıl metin (İspanyolca*)
+12719	4	KUNYE	7	RTI Rotalin Gas Trading AG and Rotalin Gaz Trading S.R.L. v. Republic of Moldova, ICSID Case No. ARB(AF)/22/4, Award (October 2, 2026) \[İngilizce]
+12735	4	KUNYE	7	Hiroshi Osumi v. Swiss Confederation, ICSID Case No. ARB/26/1, Procedural Order No. 3 (October 2, 2026) \[İngilizce]
+12753	4	KUNYE	7	Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Award on the Remitted Issue - redacted (September 30, 2026) \[İngilizce]
+12765	4	KUNYE	7	EP Wind Project (Rom) Six Ltd. v. Romania, ICSID Case No. ARB/20/15, Award on Quantum (September 14, 2026) \[İngilizce]
+12781	4	KUNYE	7	Mirian G. Dekanoidze and T.G. Trade LLC v. Georgia, ICSID Case No. ARB/23/45, Decision on Bifurcated Preliminary Objections (August 14, 2026) \[İngilizce]
+12795	4	KUNYE	7	Cyrus Capital Partners, L.P. and Contrarian Capital Management, LLC v. United Mexican States, ICSID Case No. ARB/23/33, Award (July 30, 2026) \[İngilizce]
+12811	4	KUNYE	7	Liberty Seguros Compañía de Seguros y Reaseguros v. Venezuela, Award (July 30, 2026) \[İngilizce]
+12825	4	KUNYE	7	Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Award (Redacted) (July 27, 2026) \[İngilizce]
+12841	4	ALT	0	*Asıl metin (İspanyolca*)
+12857	4	KUNYE	7	Continental Gold Inc. v. Republic of Colombia, ICSID Case No. ARB/24/25, Procedural Order No. 10 (June 1, 2026) \[İngilizce]
+12873	4	ALT	0	*Asıl metin (İspanyolca*)
+12889	4	KUNYE	7	Silver Bull Resources, Inc. v. United Mexican States, ICSID Case No. ARB/23/24, Award (May 29, 2026) \[İngilizce]
+12901	4	ALT	0	*Asıl metin (İspanyolca*)
+12917	4	KUNYE	7	Abdallah Andraous v. Kingdom of the Netherlands, ICSID Case No. UNCT/23/3, Award (May 20, 2026) \[İngilizce]
+12929	4	KUNYE	7	Sevilla Beheer and others v. Spain, Petition to Enforce Arbitral Award and Annulment Costs (May 20, 2026) \[İngilizce]
+12937	4	KUNYE	7	Mainstream Renewable Power Ltd and others v. Federal Republic of Germany, ICSID Case No. ARB/21/26, Award (May 13, 2026) \[İngilizce]
+12953	4	KUNYE	7	Windstream Energy LLC v. Government of Canada (II), PCA Case No. 2021-26, Award (Corrected) (Public Version) (April 20, 2026) \[İngilizce]
+12971	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, Decision on Annulment (February 18, 2026) \[İngilizce]
+12985	4	KUNYE	7	Chevron and TexPet v. Ecuador (II), Decision on Correction and Interpretation of Track III Award (February 5, 2026) \[İngilizce]
+12997	4	KUNYE	7	Cavalum SGPS, S.A. v. Kingdom of Spain, ICSID Case No. ARB/15/34, Decision on Annulment (December 23, 2025) \[İngilizce]
+13003	4	KUNYE	7	Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on Annulment (December 22, 2025) \[İngilizce]
+13013	4	KUNYE	7	Santiago Romero Barst and María Auxiliadora Rodríguez v. The Republic of Ecuador, PCA Case No. 2023-23, Award on Jurisdiction (December 3, 2025) \[İngilizce]
+13025	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Decision on Annulment (November 6, 2025) \[İngilizce]
+13033	4	ALT	0	*Asıl metin (İspanyolca*)
+13041	4	KUNYE	7	Riverside Coffee, LLC v. Republic of Nicaragua, ICSID Case No. ARB/21/16, Award of the Tribunal (October 17, 2025) \[İngilizce]
+13063	4	KUNYE	7	Veolia Propreté SAS v. Italian Republic, ICSID Case No. ARB/18/20, Award of the Tribunal (September 26, 2025) \[İngilizce]
+13075	4	KUNYE	7	Zeph Investments Pte. Ltd. v. The Commonwealth of Australia, PCA Case No. 2023-40, Award (September 26, 2025) \[İngilizce]
+13083	4	KUNYE	7	Lynton Trading Ltd c. República del Ecuador, Caso CPA No. 2023-20, Laudo Final (September 26, 2025) \[İspanyolca]
+13099	4	KUNYE	7	Spentech Engineering Limited v. United Arab Emirates, ICSID Case No. ARB/24/16, Award of the Tribunal (July 28, 2025) \[İngilizce]
+13109	4	KUNYE	7	Lupaka Gold Corp. v. Republic of Peru, ICSID Case No. ARB/20/46, Award Redacted (June 30, 2025) \[İngilizce]
+13127	4	ALT	0	*Asıl metin (İspanyolca*)
+13147	4	KUNYE	7	Energía y Renovación Holding, S.A. v. Republic of Guatemala, ICSID Case No. ARB/21/56, Decisión sobre la Solicitud de Rectificación de la Demandante (June 27, 2025) \[İspanyolca]
+13157	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, Decision on Annulment (June 11, 2025) \[İngilizce]
+13165	4	KUNYE	7	NiQuan Energy LLC and NiQuan Energy Trinidad Limited v. Republic of Trinidad and Tobago, ICSID Case No. ARB/24/17, Procedural Order No. 3 (June 2, 2025) \[İngilizce]
+13177	4	KUNYE	7	Junefield Gold Investments Limited v. The Republic of Ecuador, PCA Case No. 2023- 35, Partial Award on Jurisdiction (June 2, 2025) \[İngilizce]
+13187	4	KUNYE	7	AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
+13203	4	ALT	0	*Asıl metin (İspanyolca*)
+13221	4	KUNYE	7	Webuild S.p.A. (formerly Salini Impregilo S.p.A.) v. Argentine Republic, ICSID Case No. ARB/15/39, Award of the Tribunal (April 28, 2025) \[İngilizce]
+13239	4	ALT	0	*Asıl metin (İspanyolca*)
+13263	4	KUNYE	7	Pawlowski AG and Project Sever s.r.o. v. Czech Republic, ICSID Case No. ARB/17/11, Decision on Annulment (March 7, 2025) \[İngilizce]
+13273	4	KUNYE	7	ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Annulment (January 22, 2025) \[İngilizce]
+13281	4	ALT	0	*Asıl metin (İspanyolca*)
+13289	4	KUNYE	7	Discovery Global LLC v. Slovak Republic, ICSID Case No. ARB/21/51, Award of the Tribunal (January 17, 2025) \[İngilizce]
+13301	4	KUNYE	7	Lao Holdings N.V. v. Lao People’s Democratic Republic, ICSID Case No. ARB(AF)/16/2, Decision on Jurisdiction, Admissibility and Liability (December 20, 2024) \[İngilizce]
+13309	4	KUNYE	7	Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Award (December 19, 2024) \[İngilizce]
+13321	4	ALT	0	*Asıl metin (İspanyolca*)
+13333	4	KUNYE	7	Interconexión Eléctrica S.A. E.S.P. v. Republic of Chile, ICSID Case No. ARB/21/27, Award (December 13, 2024) \[İspanyolca]
+13347	4	KUNYE	7	Desarrollo Vial de los Andes S.A.C. v. Republic of Peru, ICSID Case No. ARB/20/18, Award of the Tribunal (November 27, 2024) \[İspanyolca]
+13359	4	KUNYE	7	South32 SA Investments Limited v. Republic of Colombia, ICSID Case No. ARB/20/9, Award (June 21, 2024) \[İngilizce]
+13367	4	ALT	0	*Asıl metin (İspanyolca*)
+13375	4	KUNYE	7	Montauk Metals Inc. (formerly known as Galway Gold Inc.) v. Republic of Colombia, ICSID Case No. ARB/18/13, Award (June 7, 2024) \[İngilizce]
+13383	4	ALT	0	*Asıl metin (İspanyolca*)
+13391	4	KUNYE	7	Freeport-McMoRan Inc. v. Republic of Peru, ICSID Case No. ARB/20/8, Award of the Tribunal (May 17, 2024) \[İngilizce]
+13405	4	ALT	0	*Asıl metin (İspanyolca*)
+13421	4	KUNYE	7	Qatar National Bank (Q.P.S.C.) v. Republic of South Sudan and Bank of South Sudan, ICSID Case No. ARB/20/40, Excerpts of the Award (May 7, 2024) \[İngilizce]
+13433	4	KUNYE	7	Glencore International A.G., C. I. Prodeco S.A., and Sociedad Portuaria Puerto Nuevo S.A. v. Republic of Colombia, ICSID Case No. ARB/19/22, Award of the Tribunal (April 19, 2024) \[İngilizce]
+13445	4	ALT	0	*Asıl metin (İspanyolca*)
+13457	4	KUNYE	7	West African Aquaculture Ltd, Kurt Lennart Hansson and Martje Bolt Hansson v. Republic of The Gambia, ICSID Case No. ARB/18/10, Award and Dissenting Opinion by arbitrator Pierre Mayer (March 25, 2024) \[İngilizce]
+13475	4	KUNYE	7	LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, AWARD (February 20, 2024) \[İngilizce]
+13497	4	KUNYE	7	Watkins Holdings S.à r.l. and others v. Kingdom of Spain, ICSID Case No. ARB/15/44, Decision on claimants’ rule 41(5) application for dismissal of respondent’s request for revision of the award (January 22, 2024) \[İngilizce]
+13507	4	KUNYE	7	EBL (Genossenschaft Elektra Baselland) and Tubo Sol PE2 S.L. v. Kingdom of Spain, ICSID Case No. ARB/18/42, Award dated 11 January 2024 and the English version of the Partial Dissenting Opinion of Mr. Bo G.H (January 11, 2024) \[İngilizce]
+13521	4	KUNYE	7	Latam Hydro LLC and CH Mamacocha S.R.L. v. Republic of Peru, ICSID Case No. ARB/19/28, Award and Dissenting Opinion (December 20, 2023) \[İngilizce]
+13537	4	ALT	0	*Asıl metin (İspanyolca*)
+13557	4	KUNYE	7	Orazul International España Holdings S.L. v. Argentine Republic, ICSID Case No. ARB/19/25, Award of the Tribunal (December 14, 2023) \[İngilizce]
+13571	4	ALT	0	*Asıl metin (İspanyolca*)
+13587	4	KUNYE	7	Kornikom EOOD v. Republic of Serbia, ICSID Case No. ARB/19/12, AWARD (September 20, 2023) \[İngilizce]
+13599	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Award (September 8, 2023) \[İngilizce]
+13607	4	KUNYE	7	Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Laudo (September 8, 2023) \[İspanyolca]
+13615	4	KUNYE	7	ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on annulment (July 31, 2023) \[İngilizce]
+13627	4	KUNYE	7	Edmond Khudyan and Arin Capital & Investment Corp. v. Republic of Armenia, ICSID Case No. ARB/17/36, Decision on Annulment (excerpts) (July 21, 2023) \[İngilizce]
+13637	4	KUNYE	7	Rand Investments Ltd. and others v. Republic of Serbia, ICSID Case No. ARB/18/8, REDACTED Award (June 29, 2023) \[İngilizce]
+13653	4	KUNYE	7	Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Award Redacted (June 20, 2023) \[İngilizce]
+13667	4	KUNYE	7	Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, AWARD (May 22, 2023) \[İngilizce]
+13677	4	KUNYE	7	Infracapital F1 S.à r.l. and Infracapital Solar B.V. v. Kingdom of Spain, ICSID Case No. ARB/16/18, Award (May 2, 2023) \[İngilizce]
+13693	4	KUNYE	7	Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, Decision on the kingdom of spain’s application for annulment (March 20, 2023) \[İngilizce]
+13699	4	KUNYE	7	Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case No. ARB/18/46, Award of the Tribunal (March 3, 2023) \[İngilizce]
+13719	4	KUNYE	7	The Lopez-Goyne Family Trust and others v. Republic of Nicaragua, ICSID Case No. ARB/17/44, Award of the Tribunal (March 1, 2023) \[İngilizce]
+13735	4	ALT	0	*Asıl metin (İspanyolca*)
+13751	4	KUNYE	7	Samson Wu v. Republic of Panama, ICSID Case No. ARB/22/5, Resolución del tribunal dejando constancia de la terminación del procedimiento (February 13, 2023) \[İspanyolca]
+13763	4	KUNYE	7	Gramercy Funds Management LLC and Gramercy Peru Holdings LLC v. Republic of Peru, ICSID Case No. UNCT/18/2, REDACTED Award (December 6, 2022) \[İngilizce]
+13777	4	KUNYE	7	Lone Pine Resources Inc. v. Canada, ICSID Case No. UNCT/15/2, Award of the Tribunal (November 21, 2022) \[İngilizce]
+13787	4	ALT	0	*Asıl metin (Fransızca*)
+13799	4	KUNYE	7	9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Decision on Annulment (November 17, 2022) \[İngilizce]
+13807	4	KUNYE	7	Venezuela US, S.R.L. v. The Bolivarian Republic of Venezuela, PCA Case No. 2013-34, Final Award Eng (November 4, 2022) \[İngilizce]
+13817	4	KUNYE	7	Venezuela US, S.R.L. v. The Bolivarian Republic of Venezuela, PCA Case No. 2013-34, Final Award Spa (November 4, 2022) \[İspanyolca]
+13833	4	KUNYE	7	Bacilio Amorrortu v. The Republic of Peru, PCA Case No. 2020-11, Final Award on Costs (October 25, 2022) \[İngilizce]
+13847	4	KUNYE	7	Bacilio Amorrortu v. The Republic of Peru, PCA Case No. 2020-11, Laudo Final sobre Costas (October 25, 2022) \[İspanyolca]
+13859	4	KUNYE	7	Tennant Energy, LLC v. Government of Canada, PCA Case No. 2018-54, Final Award (October 25, 2022) \[İngilizce]
+13875	4	KUNYE	7	Omega Engineering LLC and Oscar Rivera v. Republic of Panama, ICSID Case No. ARB/16/42, Award of the Tribunal (October 14, 2022) \[İngilizce]
+13891	4	KUNYE	7	InfraRed Environmental Infrastructure GP Limited and others v. Kingdom of Spain, ICSID Case No. ARB/14/12, Decision on Annulment (June 10, 2022) \[İngilizce]
+13903	4	ALT	0	*Asıl metin (İspanyolca*)
+13919	4	KUNYE	7	BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Award (Redacted) (May 18, 2022) \[İngilizce]
+13933	4	KUNYE	7	Cube Infrastructure Fund SICAV and others v. Kingdom of Spain, ICSID Case No. ARB/15/20, Decision on annulment (March 28, 2022) \[İngilizce]
+13943	4	KUNYE	7	NextEra Energy Global Holdings B.V. and NextEra Energy Spain Holdings B.V. v. Kingdom of Spain, ICSID Case No. ARB/14/11, Decision on annulment (March 18, 2022) \[İngilizce]
+13953	4	KUNYE	7	Winshear Gold Corp. v. United Republic of Tanzania, ICSID Case No. ARB/20/25, Procedural Order No. 3 (November 19, 2021) \[İngilizce]
+13963	4	KUNYE	7	Orlandini-Agreda y Compañía Minera Orlandini Ltda. c. Estado Plurinacional de Bolivia, Caso CPA No. 2018-39, Procedural Order No. 15 (November 12, 2021) \[İngilizce]
+13973	4	KUNYE	7	Kimberly-Clark Dutch Holdings, B.V., Kimberly-Clark S.L.U., and Kimberly-Clark BVBA v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/18/3, Award of the Tribunal (November 5, 2021) \[İngilizce]
+13991	4	ALT	0	*Asıl metin (İspanyolca*)
+14011	4	KUNYE	7	Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Award of the Tribunal (November 5, 2021) \[İngilizce]
+14025	4	ALT	0	*Asıl metin (İspanyolca*)
+14041	4	KUNYE	7	Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Award (September 24, 2021) \[İngilizce]
+14053	4	KUNYE	7	Glencore International A.G. and C.I. Prodeco S.A. v. Republic of Colombia, ICSID Case No. ARB/16/6, Decision on Annulment (September 22, 2021) \[İngilizce]
+14067	4	ALT	0	*Asıl metin (İspanyolca*)
+14083	4	KUNYE	7	Lion Mexico Consolidated L.P. v. United Mexican States, ICSID Case No. ARB(AF)/15/2, Award of the Tribunal (September 20, 2021) \[İngilizce]
+14101	4	ALT	0	*Asıl metin (İspanyolca*)
+14121	4	KUNYE	7	MAKAE Europe SARL v. Kingdom of Saudi Arabia, ICSID Case No. ARB/17/42, AWARD (August 30, 2021) \[İngilizce]
+14151	4	KUNYE	7	OOO Manolium-Processing v. The Republic of Belarus, PCA Case No. 2018-06, Final Award (Redacted) (June 22, 2021) \[İngilizce]
+14159	4	KUNYE	7	Sodexo Pass International SAS v. Hungary, ICSID Case No. ARB/14/20, Excerpts of Decision on Annulment (May 7, 2021) \[İngilizce]
+14169	4	KUNYE	7	Olympic Entertainment Group AS v. Ukraine, PCA Case No. 2019-18, Award (April 15, 2021) \[İngilizce]
+14179	4	KUNYE	7	Eugene Kazmin v. Republic of Latvia, ICSID Case No. ARB/17/5, AWARD (March 24, 2021) \[İngilizce]
+14185	4	KUNYE	7	Silver Ridge Power BV v. Italian Republic, ICSID Case No. ARB/15/37, Award (February 26, 2021) \[İngilizce]
+14195	4	KUNYE	7	Interocean Oil Development Company and Interocean Oil Exploration Company v. Federal Republic of Nigeria, ICSID Case No. ARB/13/20, Award of the Tribunal (October 6, 2020) \[İngilizce]
+14211	4	KUNYE	7	Orascom TMT Investments S.à r.l. v. People's Democratic Republic of Algeria, ICSID Case No. ARB/12/35, Decision on Annulment (September 17, 2020) \[İngilizce]
+14225	4	ALT	0	*Asıl metin (Fransızca*)
+14241	4	KUNYE	7	ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, AWARD (September 14, 2020) \[İngilizce]
+14255	4	KUNYE	7	Eskosol S.p.A. in liquidazione v. Italian Republic, ICSID Case No. ARB/15/50, Award of the Tribunal (September 4, 2020) \[İngilizce]
+14271	4	KUNYE	7	Bridgestone Licensing Services, Inc. and Bridgestone Americas, Inc. v. Republic of Panama, ICSID Case No. ARB/16/34, Award of the Tribunal (August 14, 2020) \[İngilizce]
+14293	4	KUNYE	7	WalAm Energy LLC v. Republic of Kenya, ICSID Case No. ARB/15/7, AWARD (July 10, 2020) \[İngilizce]
+14303	4	KUNYE	7	Eiser Infrastructure Limited and Energía Solar Luxembourg S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/36, Decision on annulment (June 11, 2020) \[İngilizce]
+14313	4	ALT	0	*Asıl metin (İspanyolca*)
+14325	4	KUNYE	7	Joshua Dean Nelson v. United Mexican States, ICSID Case No. UNCT/17/1, Award of the Tribunal - Corrected (June 5, 2020) \[İngilizce]
+14337	4	ALT	0	*Asıl metin (İspanyolca*)
+14349	4	KUNYE	7	TECO Guatemala Holdings, LLC v. Republic of Guatemala, ICSID Case No. ARB/10/23, Award of the Tribunal (May 13, 2020) \[İngilizce]
+14363	4	KUNYE	7	SunReserve Luxco Holdings S.à r.l. and others v. Italian Republic, SCC Case No. V 2016/32, Award (March 25, 2020) \[İngilizce]
+14373	4	KUNYE	7	Ioan Micula, Viorel Micula and others v. Romania, ICSID Case No. ARB/14/29, AWARD (March 5, 2020) \[İngilizce]
+14385	4	KUNYE	7	Víctor Pey Casado and President Allende Foundation v. Republic of Chile, ICSID Case No. ARB/98/2, Decision on Annulment (January 8, 2020) \[İngilizce]
+14401	4	ALT	0	*Asıl metin (Fransızca*)
+14419	4	KUNYE	7	Magyar Farming Company Ltd, Kintyre Kft and Inicia Zrt v. Hungary, ICSID Case No. ARB/17/27, Award of the Tribunal (November 13, 2019) \[İngilizce]
+14433	4	KUNYE	7	OperaFund Eco-Invest SICAV PLC and Schwab Holding AG v. Kingdom of Spain, ICSID Case No. ARB/15/36, Award of the Tribunal (September 6, 2019) \[İngilizce]
+14445	4	ALT	0	*Asıl metin (İspanyolca*)
+14457	4	KUNYE	7	Michael Ballantine and Lisa Ballantine v. The Dominican Republic, PCA Case No. 2016-17, Laudo (September 3, 2019) \[İspanyolca]
+14463	4	KUNYE	7	Christian Doutremepuich and Antoine Doutremepuich v. The Republic of Mauritius, PCA Case No. 2018-37, Award on Jurisdiction (23 August 2019)(corrected on 3 October 2019) (August 23, 2019) \[İngilizce]
+14477	4	KUNYE	7	State General Reserve Fund of the Sultanate of Oman v. Republic of Bulgaria, ICSID Case No. ARB/15/43, Excerpts of Award (August 13, 2019) \[İngilizce]
+14491	4	KUNYE	7	Lao Holdings N.V. v. Lao People’s Democratic Republic, ICSID Case No. ARB(AF)/12/6, Award (August 6, 2019) \[İngilizce]
+14501	4	KUNYE	7	Rand Investments Ltd. and others v. Republic of Serbia, ICSID Case No. ARB/18/8, Procedural Order No. 3 (June 24, 2019) \[İngilizce]
+14513	4	KUNYE	7	9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Award (May 31, 2019) \[İngilizce]
+14519	4	KUNYE	7	RSM Production Corporation v. Saint Lucia, ICSID Case No. ARB/12/10, Decision on Annulment (April 29, 2019) \[İngilizce]
+14533	4	KUNYE	7	Italba Corporation v. Oriental Republic of Uruguay, ICSID Case No. ARB/16/9, Award (March 22, 2019) \[İngilizce]
+14545	4	ALT	0	*Asıl metin (İspanyolca*)
+14557	4	KUNYE	7	Churchill Mining Plc and Planet Mining Pty Ltd, formerly ARB/12/14 v. Republic of Indonesia, ICSID Case No. ARB/12/14 and 12/40, Decision on Annulment (March 18, 2019) \[İngilizce]
+14565	4	KUNYE	7	Churchill Mining Plc and Planet Mining Pty Ltd, formerly ARB/12/40 v. Republic of Indonesia, ICSID Case No. ARB/12/40 and 12/14, Decision on Annulment (March 18, 2019) \[İngilizce]
+14573	4	KUNYE	7	CEF Energia B.V. v. Italian Republic, SCC Case No. V 2015/158, Award (January 16, 2019) \[İngilizce]
+14579	4	KUNYE	7	Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on Annulment (December 14, 2018) \[İngilizce]
+14593	4	ALT	0	*Asıl metin (İspanyolca*)
+14607	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
+14619	4	KUNYE	7	South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Laudo con Concurrencia y Disidencia (November 22, 2018) \[İspanyolca]
+14635	4	KUNYE	7	David Aven et al. v. Republic of Costa Rica, ICSID Case No. UNCT/15/3, Award of the Tribunal (September 18, 2018) \[İngilizce]
+14653	4	KUNYE	7	Standard Chartered Bank (Hong Kong) Limited v. Tanzania Electric Supply Company Limited, ICSID Case No. ARB/10/20, Decision on Annulment (August 22, 2018) \[İngilizce]
+14667	4	KUNYE	7	Georg Gavrilović and Gavrilović d.o.o. v. Republic of Croatia, ICSID Case No. ARB/12/39, Award (July 25, 2018) \[İngilizce]
+14679	4	KUNYE	7	Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Award (June 15, 2018) \[İngilizce]
+14691	4	KUNYE	7	Veolia Propreté v. Arab Republic of Egypt, ICSID Case No. ARB/12/15, Award of the Tribunal (May 25, 2018) \[İngilizce]
+14703	4	KUNYE	7	Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, AWARD (May 16, 2018) \[İngilizce]
+14713	4	KUNYE	7	CEAC Holdings Limited v. Montenegro, ICSID Case No. ARB/14/8, Decision on Annulment (May 1, 2018) \[İngilizce]
+14729	4	KUNYE	7	Resolute Forest Products Inc. v. Government of Canada, PCA Case No. 2016-13, Decision on Jurisdiction and Admissibility (January 30, 2018) \[İngilizce]
+14735	4	KUNYE	7	Lighthouse Corporation Pty Ltd and Lighthouse Corporation Ltd, IBC v. Democratic Republic of Timor-Leste, ICSID Case No. ARB/15/2, Award (December 22, 2017) \[İngilizce]
+14753	4	KUNYE	7	Transban Investments Corp. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/24, Award arbitral tribunal (November 22, 2017) \[İngilizce]
+14769	4	KUNYE	7	Mr. Jürgen Wirtgen Mr. Stefan Wirtgen Mrs. Gisela Wirtgen JSW Solar (zwei) GmbH & Co. KG v. The Czech Republic, PCA Case No. 2014-03, Final award arbitral tribunal (October 11, 2017) \[İngilizce]
+14779	4	KUNYE	7	PL Holdings S.à.r.l. v. Republic of Poland, SCC Arbitration No. V 2014/163, Final Award (September 28, 2017) \[İngilizce]
+14787	4	KUNYE	7	Caratube International Oil Company LLP and Devincci Salah Hourani v. Republic of Kazakhstan, ICSID Case No. ARB/13/13, Award of the Tribunal (September 27, 2017) \[İngilizce]
+14807	4	KUNYE	7	Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, LAUDO (July 25, 2017) \[İspanyolca]
+14817	4	KUNYE	7	Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Award of the Tribunal (July 21, 2017) \[İngilizce]
+14835	4	ALT	0	*Asıl metin (İspanyolca*)
+14855	4	KUNYE	7	PL Holdings S.à.r.l. v. Republic of Poland, SCC Arbitration No. V 2014/163, Partial Award (June 28, 2017) \[İngilizce]
+14863	4	KUNYE	7	Suez, Sociedad General de Aguas de Barcelona S.A. and Vivendi Universal S.A v. Argentine Republic, ICSID Case No. ARB/03/19, Decision on Annulment (May 5, 2017) \[İngilizce]
+14877	4	ALT	0	*Asıl metin (İspanyolca*)
+14895	4	KUNYE	7	Blue Bank International & Trust (Barbados) Ltd. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/20, AWARD (April 26, 2017) \[İngilizce]
+14905	4	KUNYE	7	Ansung Housing Co., Ltd. v. People's Republic of China, ICSID Case No. ARB/14/25, Award (March 9, 2017) \[İngilizce]
+14921	4	KUNYE	7	Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Reconsideration and Award (February 7, 2017) \[İngilizce]
+14929	4	ALT	0	*Asıl metin (İspanyolca*)
+14939	4	KUNYE	7	Urbaser S.A. and Consorcio de Aguas Bilbao Bizkaia, Bilbao Biskaia Ur Partzuergoa v. Argentine Republic, ICSID Case No. ARB/07/26, Award (December 8, 2016) \[İngilizce]
+14945	4	ALT	0	*Asıl metin (İspanyolca*)
+14951	4	KUNYE	7	The Renco Group, Inc. v. Republic of Peru, ICSID Case No. UNCT/13/1, Final Award (November 9, 2016) \[İngilizce]
+14961	4	ALT	0	*Asıl metin (İspanyolca*)
+14973	4	KUNYE	7	Philip Morris Asia Limited v. The Commonwealth of Australia, PCA Case No. 2012-12, Final Award Regarding Costs (November 6, 2016) \[İngilizce]
+14987	4	KUNYE	7	Poštová banka, a.s. and ISTROKAPITAL SE v. Hellenic Republic, ICSID Case No. ARB/13/8, Decision on Annulment (September 29, 2016) \[İngilizce]
+15007	4	KUNYE	7	Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
+15021	4	KUNYE	7	Standard Chartered Bank (Hong Kong) Limited v. Tanzania Electric Supply Company Limited, ICSID Case No. ARB/10/20, Award (September 12, 2016) \[İngilizce]
+15031	4	KUNYE	7	CEAC Holdings Limited v. Montenegro, ICSID Case No. ARB/14/8, Award of the Tribunal (July 26, 2016) \[İngilizce]
+15041	4	KUNYE	7	Kristian Almås and Geir Almås v. The Republic of Poland, PCA Case No. 2015-13, Award (June 27, 2016) \[İngilizce]
+15057	4	KUNYE	7	Corona Materials, LLC v. Dominican Republic, ICSID Case No. ARB(AF)/14/3, Award of the Tribunal (May 31, 2016) \[İngilizce]
+15071	4	ALT	0	*Asıl metin (İspanyolca*)
+15087	4	KUNYE	7	TECO Guatemala Holdings, LLC v. Republic of Guatemala, ICSID Case No. ARB/10/23, Decision on Annulment (April 5, 2016) \[İngilizce]
+15097	4	ALT	0	*Asıl metin (İspanyolca*)
+15109	4	KUNYE	7	Mesa Power Group, LLC v. Government of Canada, PCA Case No. 2012-17, Award (March 24, 2016) \[İngilizce]
+15117	4	KUNYE	7	Valle Verde Sociedad Financiera S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/18, Decision on provisional measures (January 25, 2016) \[İngilizce]
+15135	4	KUNYE	7	Tulip Real Estate and Development Netherlands B.V. v. Republic of Turkey, ICSID Case No. ARB/11/28, Decision on annulment (December 30, 2015) \[İngilizce]
+15147	4	KUNYE	7	Hrvatska Elektroprivreda d.d. v. Republic of Slovenia, ICSID Case No. ARB/05/24, Award of the Tribunal (December 17, 2015) \[İngilizce]
+15161	4	KUNYE	7	Giovanni Alemanni and others v. Argentine Republic, ICSID Case No. ARB/07/8, Order of the Tribunal Discontinuing the Proceeding (December 14, 2015) \[İngilizce]
+15171	4	ALT	0	*Asıl metin (İspanyolca*)
+15181	4	KUNYE	7	Guardian Fiduciary Trust, Ltd, f/k/a Capital Conservator Savings & Loan, Ltd v. Macedonia, former Yugoslav Republic of, ICSID Case No. ARB/12/31, AWARD (September 22, 2015) \[İngilizce]
+15187	4	KUNYE	7	Detroit International Bridge Company v. Government of Canada, PCA Case No. 2012- 25, Award on Costs (August 17, 2015) \[İngilizce]
+15209	4	KUNYE	7	PNG Sustainable Development Program Ltd. v. Independent State of Papua New Guinea, ICSID Case No. ARB/13/33, Award of the Tribunal (May 5, 2015) \[İngilizce]
+15227	4	KUNYE	7	Poštová banka, a.s. and ISTROKAPITAL SE v. Hellenic Republic, ICSID Case No. ARB/13/8, Award of the Tribunal (April 9, 2015) \[İngilizce]
+15241	4	KUNYE	7	Khan Resources Inc. and others v. Government of Mongolia, PCA Case No. 2011-09, Award on the Merits (March 2, 2015) \[İngilizce]
+15259	4	KUNYE	7	Renée Rose Levy de Levi and Gremcitel S.A. v. Republic of Peru, ICSID Case No. ARB/11/17, Award of the Tribunal (January 9, 2015) \[İngilizce]
+15271	4	ALT	0	*Asıl metin (İspanyolca*)
+15287	4	KUNYE	7	The PV Investors v. The Kingdom of Spain, PCA Case No. 2012-14, Preliminary Award on Jurisdiction (October 13, 2014) \[İngilizce]
+15299	4	KUNYE	7	The PV Investors v. The Kingdom of Spain, PCA Case No. 2012-14, Preliminary Award on Jurisdiction (October 13, 2014) \[İspanyolca]
+15315	4	KUNYE	7	Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, AWARD (September 22, 2014) \[İngilizce]
+15321	4	KUNYE	7	OAO Tatneft v. Ukraine, PCA Case No. 2008-8, Award on the Merits (July 29, 2014) \[İngilizce]
+15333	4	KUNYE	7	Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
+15341	4	KUNYE	7	Alapli Elektrik B.V. v. Republic of Turkey, ICSID Case No. ARB/08/13, Decision on Annulment (July 10, 2014) \[İngilizce]
+15355	4	KUNYE	7	David Minnotte and Robert Lewis v. Republic of Poland, ICSID Case No. ARB(AF)/10/1, Award of the Tribunal (May 16, 2014) \[İngilizce]
+15363	4	KUNYE	7	Tulip Real Estate and Development Netherlands B.V. v. Republic of Turkey, ICSID Case No. ARB/11/28, AWARD (March 10, 2014) \[İngilizce]
+15383	4	KUNYE	7	Caratube International Oil Company LLP v. Republic of Kazakhstan, ICSID Case No. ARB/08/12, Decision on the annulment application of caratube international oil company llp (February 21, 2014) \[İngilizce]
+15395	4	KUNYE	7	Impregilo S.p.A. v. Argentine Republic, ICSID Case No. ARB/07/17, Decision on Annulment (January 24, 2014) \[İngilizce]
+15403	4	ALT	0	*Asıl metin (İspanyolca*)
+15421	4	ALT	0	*Asıl metin (İspanyolca*)
+15431	4	KUNYE	7	AES Corporation and Tau Power B.V. v. Republic of Kazakhstan, ICSID Case No. ARB/10/16, Award (November 1, 2013) \[İngilizce]
+15439	4	KUNYE	7	Metal-Tech Ltd. v. Republic of Uzbekistan, ICSID Case No. ARB/10/3, AWARD (October 4, 2013) \[İngilizce]
+15445	4	KUNYE	7	The Rompetrol Group N.V. v. Romania, ICSID Case No. ARB/06/3, Award of the Tribunal (May 6, 2013) \[İngilizce]
+15457	4	KUNYE	7	Ambiente Ufficio S.p.A. and others v. Argentine Republic, ICSID Case No. ARB/08/9, Decision on Jurisdiction and Admissibility (February 8, 2013) \[İngilizce]
+15473	4	ALT	0	*Asıl metin (İspanyolca*)
+15491	4	KUNYE	7	Deutsche Bank AG v. Democratic Socialist Republic of Sri Lanka, ICSID Case No. ARB/09/2, AWARD (October 31, 2012) \[İngilizce]
+15509	4	KUNYE	7	Bosh International, Inc. and B&P, LTD Foreign Investments Enterprise v. Ukraine, ICSID Case No. ARB/08/11, Award (October 25, 2012) \[İngilizce]
+15517	4	KUNYE	7	AES Summit Generation Limited and AES-Tisza Erömü Kft. v. Hungary, ICSID Case No. ARB/07/22, Decision on Annulment (June 29, 2012) \[İngilizce]
+15527	4	KUNYE	7	Reinhard Hans Unglaube v. Republic of Costa Rica, ICSID Case No. ARB/09/20, AWARD (May 16, 2012) \[İngilizce]
+15533	4	KUNYE	7	Spyridon Roussalis v. Romania, ICSID Case No. ARB/06/1, Award (December 7, 2011) \[İngilizce]
+15545	4	KUNYE	7	Libananco Holdings Co. Limited v. Republic of Turkey, ICSID Case No. ARB/06/8, Award (September 2, 2011) \[İngilizce]
+15557	4	KUNYE	7	RSM Production Corporation v. Grenada, ICSID Case No. ARB/05/14, Order of the committee discontinuing the proceeding and decision on costs (April 28, 2011) \[İngilizce]
+15567	4	KUNYE	7	Malicorp Limited v. Arab Republic of Egypt, ICSID Case No. ARB/08/18, Award (February 7, 2011) \[İngilizce]
+15573	4	ALT	0	*Asıl metin (Fransızca*)
+15579	4	KUNYE	7	Togo Electricité and GDF-Suez Energie Services v. Republic of Togo, ICSID Case No. ARB/06/7, Award (August 10, 2010) \[Fransızca]
+15585	4	KUNYE	7	Piero Foresti, Laura de Carli and others v. Republic of South Africa, ICSID Case No. ARB(AF)/07/1, Award of the Tribunal (August 4, 2010) \[İngilizce]
+15601	4	KUNYE	7	Centurion Health Corporation v. Government of Canada, PCA Case No. 2019-21, Award (August 2, 2010) \[İngilizce]
+15609	4	KUNYE	7	Saba Fakes v. Republic of Turkey, ICSID Case No. ARB/07/20, AWARD (July 14, 2010) \[İngilizce]
+15621	4	KUNYE	7	Gustav F W Hamester GmbH & Co KG v. Republic of Ghana, ICSID Case No. ARB/07/24, AWARD (June 18, 2010) \[İngilizce]
+15629	4	KUNYE	7	Alasdair Ross Anderson and others v. Republic of Costa Rica, ICSID Case No. ARB(AF)/07/3, AWARD (May 19, 2010) \[İngilizce]
+15639	4	KUNYE	7	Merrill & Ring Forestry L.P. v. Canada, ICSID Case No. UNCT/07/1, Award of the Tribunal (March 31, 2010) \[İngilizce]
+15647	4	KUNYE	7	EDF (Services) Limited v. Romania, ICSID Case No. ARB/05/13, Award (October 8, 2009) \[İngilizce]
+15657	4	KUNYE	7	Phoenix Action Ltd v. Czech Republic, ICSID Case No. ARB/06/5, Award (April 15, 2009) \[İngilizce]
+15665	4	KUNYE	7	LESI, S.p.A. and Astaldi, S.p.A. v. People's Democratic Republic of Algeria, ICSID Case No. ARB/05/3, Award (November 12, 2008) \[Fransızca]
+15671	4	KUNYE	7	Duke Energy International Peru Investments No. 1 Ltd. v. Republic of Peru, ICSID Case No. ARB/03/28, AWARD (August 18, 2008) \[İngilizce]
+15683	4	KUNYE	7	Tokios Tokelės v. Ukraine, ICSID Case No. ARB/02/18, Award (July 26, 2007) \[İngilizce]
+15693	4	KUNYE	7	LG&E Energy Corp., LG&E Capital Corp. and LG&E International Inc. v. Argentine Republic, ICSID Case No. ARB/02/1, Award (July 25, 2007) \[İngilizce]
+15713	4	ALT	0	*Asıl metin (İspanyolca*)
+15735	4	KUNYE	7	PSEG Global Inc. and Konya Ilgin Elektrik Üretim ve Ticaret Limited Sirketi v. Republic of Turkey, ICSID Case No. ARB/02/5, Award (January 19, 2007) \[İngilizce]
+15743	4	KUNYE	7	Houston Industries Energy, Inc. and others v. Argentine Republic, ICSID Case No. ARB/98/1, Laudo i.las partes (August 24, 2001) \[İspanyolca]
+15751	4	KUNYE	7	Vento Motorcycles, Inc. v. United Mexican States, ICSID Case No. ARB(AF)/17/3, Award of the Tribunal \[İngilizce]
+15761	4	KUNYE	7	Itisaluna Iraq LLC and others v. Republic of Iraq, ICSID Case No. ARB/17/10, Award of the Tribunal \[İngilizce]
+15775	4	KUNYE	7	Chemtura Corporation v. Government of Canada, NAFTA/UNCITRAL, Award \[İngilizce]
+15789	4	KUNYE	7	Société Civile Immobilière de Gaëta v. République de Guinée, Affaire CIRDI No. ARB/12/36, Sentence (December 21, 2015) \[Fransızca]
+=== yapi
+kod: yatirim-tahkimi-c6
+KONU: 27  KUNYE: 984  ALT: 264  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 20
+dosya: 120  bayt: 4213541  en büyük dosya: 46542
+tür: yabanci=984
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

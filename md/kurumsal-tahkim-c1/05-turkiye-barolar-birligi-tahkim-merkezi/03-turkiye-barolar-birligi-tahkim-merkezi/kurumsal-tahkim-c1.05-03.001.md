@@ -1,0 +1,23 @@
+---
+derleme: "Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi — Cilt I"
+kod: kurumsal-tahkim-c1
+surum: "Cilt I"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "E. TÜRKİYE BAROLAR BİRLİĞİ TAHKİM MERKEZİ (TBB)"
+  - "Türkiye Barolar Birliği Tahkim Merkezi Yönergesi"
+bolum: "05-03"
+parca: "1/1"
+sira: ""
+karar_sayisi: 0
+kaynak_pdf: "https://drive.google.com/file/d/1zI034HiD51PYxiScR-21bZ0hTacabZHF/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# Türkiye Barolar Birliği Tahkim Merkezi Yönergesi
+
+> Av. Hakan Dimdik, "Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi — Cilt I" › E. TÜRKİYE BAROLAR BİRLİĞİ TAHKİM MERKEZİ (TBB) › Türkiye Barolar Birliği Tahkim Merkezi Yönergesi · parça 1/1. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+*Kabul Tarihi: Y.K/07.08.2023/2023-1543*
+
+*Kabul Tarihi :Y.K/07.08.2023/2023-1543*

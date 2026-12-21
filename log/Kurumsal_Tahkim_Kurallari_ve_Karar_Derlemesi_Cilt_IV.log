@@ -1,0 +1,195 @@
+Dosya        : Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_IV.pdf
+Sayfa        : 947 (incelenen: 4–947) | Üretici: LibreOffice 24.2 | Başlık: Kurumsal Tahkim Kuralları ve Tahkim Karar Derlemesi – Cilt IV
+Metin        : sayfa başına ortanca 3100 karakter; yalnız görselden oluşan sayfa: 0/944
+Yer imi      : 58 (ilki s. 4: §1. TAHKİM YARGILAMASININ YÜRÜTÜLMESİ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×944
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.4: §1. TAHKİM YARGILAMASININ YÜRÜTÜLMESİ
+      13b → 2 [yer imi] |     29 | s.4: I. YARGILAMA USULÜNÜN BELİRLENMESİ
+      12b → 3 [yer imi] |     28 | s.122: A. TÜRK MAHKEME KARARLARI
+    11.5b → 4 |   1165 | s.4: AYM 27.02.2025 tarihli, 2019/36068 Başvuru No.:
+Paragraf     : satır sonu boşluk %83, sağ kenara dayanan %83 → kip: space
+Örneklem (15 sayfa): 0 görsel, 1 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 4 )
+Yazıldı      : ara/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_IV/Kurumsal_Tahkim_Kurallari_ve_Karar_Derlemesi_Cilt_IV.md (3.2 MB)
+Sayfa aralığı: 4–947
+Başlıklar    : h1: 2, h2: 28, h3: 28, h4: 1130 | paragraf: 6621 | liste maddesi: 0 | aralıktaki yer imi: 58
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 944, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×944
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 4–947
+Karakter (boşluksuz) : PDF 2552576 | MD 2552576
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 944 satır / 11226 karakter
+  üst/altbilgi: 'Sayfa # / #'×944
+PDF'te olup MD'de olmayan : 16 yer, 158 karakter
+MD'de olup PDF'te olmayan : 18 yer, 158 karakter
+Tek karakter farkı        : 522
+  EKSİK [10] …KurallarıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …anmaHakkıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …anmaHakkıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …tirilmesiİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …aSözleşmeİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …gulanacakİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …gulanacakİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …gilihükümİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …eDelillerİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …iatanmasıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …–GizlilikİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  EKSİK [10] …tırılmasıİTOTAMTahkimKuralları▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …Belirlenmesi;m.31–Yargılamanın▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …avranmaveHukukiDinlenilmeHakkı▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …avranmaveHukukiDinlenilmeHakkı▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …nFazlaSözleşme;m.21–Tarafların▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …m.29–UygulanacakHukukKuralları▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …m.29–UygulanacakHukukKuralları▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …)m.38–BasitHukukUyuşmazlıkları▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …TanıklarınDinlenilmesi;m.36–Ek▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …5–Bilirkişi,KeşifveUzmanGörüşü▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …k;m.54–HakemKararınınAleniliği▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …m.50–TahkimGiderlerininKapsamı▶(2026değ.) (yer değiştirmiş)
+  FAZLA [10] …iTarafındanFinansmanSağlanması▶(2026değ.) (yer değiştirmiş)
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0328
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+3255	4	KUNYE	7	Singapur Temyiz Mahkemesi, China Machine New Energy Corp v Jaguar Energy Guatemala LLC \[2020] SGCA 12
+3259	4	ALT	0	*Orijinal metin (İngilizce*)
+3265	4	ALT	0	*Türkçe çevirisi*
+3271	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Lorand Shipping Ltd v Davof Trading (Africa) BV (The Ocean Glory) \[2014] EWHC 3521 (Comm)
+3275	4	ALT	0	*Orijinal metin (İngilizce*)
+3279	4	ALT	0	*Türkçe çevirisi*
+4103	4	KUNYE	7	ICC Uluslararası Tahkim Divanı, 23069/GR (Final award), 01.02.2021 (CISG-online 6665)
+4107	4	ALT	0	*Orijinal metin (İngilizce*)
+4115	4	ALT	0	*Türkçe çevirisi*
+4123	4	KUNYE	7	ICSID, Ayat Nizar Raja Sumrain ve diğerleri v Kuveyt Devleti, ICSID Case No. ARB/19/20, üçüncü kişinin davaya dahil edilmesi talebine ilişkin karar, 05.10.2020
+4129	4	ALT	0	*Orijinal metin (İngilizce*)
+4153	4	ALT	0	*Türkçe çevirisi*
+4199	4	KUNYE	7	ICSID (NAFTA m. 1126 Birleştirme Hakem Kurulu), First Majestic Silver Corp. v Meksika Birleşik Devletleri, ICSID Case No. ARB/21/14 ve ARB/23/28, birleştirme kararı, 28.07.2025
+4205	4	ALT	0	*Orijinal metin (İngilizce*)
+4225	4	ALT	0	*Türkçe çevirisi*
+4267	4	KUNYE	7	ABD Yüksek Mahkemesi, Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018), 21.05.2018
+4271	4	ALT	0	*Orijinal metin (İngilizce*)
+4275	4	ALT	0	*Türkçe çevirisi*
+4283	4	KUNYE	7	ABD Yüksek Mahkemesi, Lamps Plus, Inc. v. Varela, 587 U.S. 176 (2019), 24.04.2019
+4287	4	ALT	0	*Orijinal metin (İngilizce*)
+4291	4	ALT	0	*Türkçe çevirisi*
+4295	4	KUNYE	7	ABD Yüksek Mahkemesi, Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018), 21.05.2018
+4299	4	ALT	0	*Orijinal metin (İngilizce*)
+4303	4	ALT	0	*Türkçe çevirisi*
+4307	4	KUNYE	7	ABD Yüksek Mahkemesi, AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), 27.04.2011
+4311	4	ALT	0	*Orijinal metin (İngilizce*)
+4315	4	ALT	0	*Türkçe çevirisi*
+4319	4	KUNYE	7	ABD Yüksek Mahkemesi, Stolt-Nielsen S.A. v. AnimalFeeds International Corp., 559 U.S. 662 (2010), 27.04.2010
+4323	4	ALT	0	*Orijinal metin (İngilizce*)
+4327	4	ALT	0	*Türkçe çevirisi*
+5135	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Shashoua v Sharma \[2009] EWHC 957 (Comm)
+5139	4	ALT	0	*Orijinal metin (İngilizce*)
+5143	4	ALT	0	*Türkçe çevirisi*
+5147	4	KUNYE	7	Singapur Temyiz Mahkemesi, PT Garuda Indonesia v Birgen Air \[2002] SGCA 12, 06.03.2002
+5151	4	ALT	0	*Orijinal metin (İngilizce*)
+5155	4	ALT	0	*Türkçe çevirisi*
+6519	4	KUNYE	7	ICC Uluslararası Tahkim Divanı, ICC Dava No. 25432/FS (nihai hakem kararı), 02.04.2021 (Jus Mundi)
+6525	4	ALT	0	*Orijinal metin (İngilizce*)
+6529	4	ALT	0	*Türkçe çevirisi*
+6533	4	KUNYE	7	ICC Uluslararası Tahkim Divanı, 21196/FS, 01.11.2016 (CISG-online 5988)
+6541	4	ALT	0	*Türkçe çevirisi*
+6545	4	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-15/07, 17.08.2009 (CISG- online 2039)
+6553	4	ALT	0	*Türkçe çevirisi*
+6557	4	KUNYE	7	ICC Uluslararası Tahkim Divanı, ICC Dava No. 7094/CK/AER/ACS (hakem kararı), 31.01.2003 (Jus Mundi)
+6563	4	ALT	0	*Orijinal metin (İngilizce*)
+6567	4	ALT	0	*Türkçe çevirisi*
+6571	4	KUNYE	7	ICC Uluslararası Tahkim Divanı, 12097, 2003 (CISG-online 4985)
+6575	4	ALT	0	*Orijinal metin (İngilizce*)
+6579	4	ALT	0	*Türkçe çevirisi*
+6583	4	KUNYE	7	ICC Uluslararası Tahkim Divanı, 11333 (ara hakem kararı), 2002 (CISG-online 1420)
+6587	4	ALT	0	*Orijinal metin (İngilizce*)
+6591	4	ALT	0	*Türkçe çevirisi*
+6595	4	KUNYE	7	ICC Uluslararası Tahkim Divanı, 7399 (ara hakem kararı), 1993 (CISG-online 748)
+6599	4	ALT	0	*Orijinal metin (İngilizce*)
+6603	4	ALT	0	*Türkçe çevirisi*
+9349	4	KUNYE	7	Singapur Yüksek Mahkemesi, AQZ v ARA \[2015] SGHC 49, 13.02.2015
+9353	4	ALT	0	*Orijinal metin (İngilizce*)
+9357	4	ALT	0	*Türkçe çevirisi*
+9373	4	KUNYE	7	ICSID, ENCORE Investment Group Limited v Türkiye Cumhuriyeti, ICSID Case No. ARB/24/46, 2 No.lu Usul Kararı (Kural 41 itirazı), 29.12.2025
+9379	4	ALT	0	*Orijinal metin (İngilizce*)
+9383	4	ALT	0	*Türkçe çevirisi*
+9387	4	KUNYE	7	ICSID, Eurohold Bulgaria AD ve Euroins Insurance Group AD v Romanya, ICSID Case No. ARB/24/18, 3 No.lu Usul Kararı, 25.04.2025
+9393	4	ALT	0	*Orijinal metin (İngilizce*)
+9397	4	ALT	0	*Türkçe çevirisi*
+9401	4	KUNYE	7	ICSID, Global Trading Resource Corp. ve Globex International, Inc. v Ukrayna, ICSID Case No. ARB/09/11, hakem kararı, 01.12.2010
+9407	4	ALT	0	*Orijinal metin (İngilizce*)
+9411	4	ALT	0	*Türkçe çevirisi*
+9689	4	KUNYE	7	Singapur Temyiz Mahkemesi, CBS v CBP \[2021] SGCA 4
+9693	4	ALT	0	*Orijinal metin (İngilizce*)
+9699	4	ALT	0	*Türkçe çevirisi*
+9705	4	KUNYE	7	Falkland Adaları Yüksek Mahkemesi, A.G. Falkland Islands v Gordon Forbes Construction (Falklands) Ltd (No 2), 14.03.2003
+9707	4	ALT	0	*Orijinal metin (İngilizce*)
+9711	4	ALT	0	*Türkçe çevirisi*
+10543	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Secretariat Consulting Pte Ltd v A Company \[2021] EWCA Civ 6, 11.01.2021
+10547	4	ALT	0	*Orijinal metin (İngilizce*)
+10551	4	ALT	0	*Türkçe çevirisi*
+11309	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Glencore Agriculture BV v Conqueror Holdings Ltd \[2017] EWHC 2893 (Comm)
+11313	4	ALT	0	*Orijinal metin (İngilizce*)
+11319	4	ALT	0	*Türkçe çevirisi*
+11375	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, CZT v CZU \[2023] SGHC(I) 11
+11379	4	ALT	0	*Orijinal metin (İngilizce*)
+11383	4	ALT	0	*Türkçe çevirisi*
+11387	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Emmott v Michael Wilson & Partners Ltd \[2008] EWCA Civ 184
+11391	4	ALT	0	*Orijinal metin (İngilizce*)
+11401	4	ALT	0	*Türkçe çevirisi*
+14719	4	KUNYE	7	Singapur Temyiz Mahkemesi, BBA v BAZ \[2020] SGCA 53
+14723	4	ALT	0	*Orijinal metin (İngilizce*)
+14727	4	ALT	0	*Türkçe çevirisi*
+15447	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Essar Oilfields Services Ltd v Norscot Rig Management Pvt Ltd \[2016] EWHC 2361 (Comm), 15.09.2016
+15451	4	ALT	0	*Orijinal metin (İngilizce*)
+15455	4	ALT	0	*Türkçe çevirisi*
+15459	4	KUNYE	7	ABD Yüksek Mahkemesi, Green Tree Financial Corp.-Alabama v. Randolph, 531 U.S. 79 (2000)
+15463	4	ALT	0	*Orijinal metin (İngilizce*)
+15467	4	ALT	0	*Türkçe çevirisi*
+15473	4	KUNYE	7	ICSID, Libananco Holdings Co. Limited v Türkiye Cumhuriyeti, ICSID Case No. ARB/06/8, ön meselelere ilişkin karar, 23.06.2008
+15479	4	ALT	0	*Orijinal metin (İngilizce*)
+15483	4	ALT	0	*Türkçe çevirisi*
+15487	4	KUNYE	7	Hamburg Ticaret Odası Tahkim Mahkemesi, nihai hakem kararı (yargılama giderleri), 21.06.1996 (CISG-online 465)
+15491	4	ALT	0	*Orijinal metin (Almanca*)
+15495	4	ALT	0	*Türkçe çevirisi*
+15513	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, R (PACCAR Inc) v Competition Appeal Tribunal \[2023] UKSC 28, 26.07.2023
+15517	4	ALT	0	*Orijinal metin (İngilizce*)
+15521	4	ALT	0	*Türkçe çevirisi*
+15525	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Tenke Fungurume Mining S.A. v Katanga Contracting Services S.A.S. \[2021] EWHC 3301 (Comm), 07.12.2021
+15529	4	ALT	0	*Orijinal metin (İngilizce*)
+15537	4	ALT	0	*Türkçe çevirisi*
+15545	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Essar Oilfields Services Ltd v Norscot Rig Management Pvt Ltd \[2016] EWHC 2361 (Comm), 15.09.2016
+15549	4	ALT	0	*Orijinal metin (İngilizce*)
+15553	4	ALT	0	*Türkçe çevirisi*
+15557	4	KUNYE	7	Singapur Yüksek Mahkemesi, Re Vanguard Energy Pte Ltd \[2015] SGHC 156, 09.06.2015
+15561	4	ALT	0	*Orijinal metin (İngilizce*)
+15565	4	ALT	0	*Türkçe çevirisi*
+15571	4	KUNYE	7	ICSID, Dirk Herzig (Unionmatex Industrieanlagen GmbH iflas idarecisi) v Türkmenistan, ICSID Case No. ARB/18/35, yargılama giderleri için teminat talebine ilişkin karar, 27.01.2020
+15575	4	ALT	0	*Orijinal metin (İngilizce*)
+15583	4	ALT	0	*Türkçe çevirisi*
+15591	4	KUNYE	7	ICSID, Muhammet Çap & Sehil İnşaat Endüstri ve Ticaret Ltd. Şti. v Türkmenistan, ICSID Case No. ARB/12/6, 3 No.lu Usul Kararı, 12.06.2015
+15597	4	ALT	0	*Orijinal metin (İngilizce*)
+15605	4	ALT	0	*Türkçe çevirisi*
+15613	4	KUNYE	7	ICSID, RSM Production Corporation v Saint Lucia, ICSID Case No. ARB/12/10, yargılama giderleri için teminat talebine ilişkin karar, 13.08.2014
+15617	4	ALT	0	*Orijinal metin (İngilizce*)
+15621	4	ALT	0	*Türkçe çevirisi*
+=== yapi
+kod: kurumsal-tahkim-c4
+KONU: 58  KUNYE: 1050  ALT: 80  GOVDE: 0
+metinsiz künye: 0  konu notu: 25  tekrar (tekrar_sira > 0): 593
+dosya: 122  bayt: 3299089  en büyük dosya: 44759
+tür: aym=9  bam=181  danistay=2  yabanci=41  yargitay=817
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 21 değişiklik, 18 kayıt
