@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "5/29"
-sira: "1010-1015"
+sira: "1017-1022"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-08-02.004.md"
 sonraki: "yatirim-tahkimi-c4.01-08-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 5/29 · sıra 1010-1015. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 5/29 · sıra 1017-1022. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## ELA USA, Inc. v. The Republic of Estonia, PCA Case No. 2018-42, Award (February 21, 2025) \[İngilizce]
 

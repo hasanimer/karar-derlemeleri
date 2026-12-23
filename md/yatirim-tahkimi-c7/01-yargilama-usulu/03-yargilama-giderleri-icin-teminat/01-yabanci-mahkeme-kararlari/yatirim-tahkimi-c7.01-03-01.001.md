@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "1/1"
-sira: "371-379"
+sira: "391-399"
 karar_sayisi: 9
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › III. YARGILAMA GİDERLERİ İÇİN TEMİNAT › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 371-379. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › III. YARGILAMA GİDERLERİ İÇİN TEMİNAT › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 391-399. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Russian Federation v. Hulley Enterprises Limited and others, Court of Appeal of England and Wales (Civil Division), \[2026] EWCA Civ 1353, Judgment (October 22, 2026) \[İngilizce]
 

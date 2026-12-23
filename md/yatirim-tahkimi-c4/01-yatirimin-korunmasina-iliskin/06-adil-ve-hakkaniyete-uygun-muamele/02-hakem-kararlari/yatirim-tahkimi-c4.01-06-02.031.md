@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "31/42"
-sira: "713-717"
+sira: "718-722"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c4.01-06-02.030.md"
 sonraki: "yatirim-tahkimi-c4.01-06-02.032.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 31/42 · sıra 713-717. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 31/42 · sıra 718-722. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Rompetrol Group N.V. v. Romania, ICSID Case No. ARB/06/3, Award of the Tribunal (May 6, 2013) \[İngilizce]
 

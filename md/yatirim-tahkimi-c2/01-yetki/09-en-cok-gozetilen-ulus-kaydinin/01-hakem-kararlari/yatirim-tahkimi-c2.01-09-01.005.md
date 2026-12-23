@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-01"
 parca: "5/18"
-sira: "880-889"
+sira: "891-900"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c2.01-09-01.004.md"
 sonraki: "yatirim-tahkimi-c2.01-09-01.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 5/18 · sıra 880-889. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 5/18 · sıra 891-900. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Eskosol S.p.A. in liquidazione v. Italian Republic, ICSID Case No. ARB/15/50, Award of the Tribunal (September 4, 2020) \[İngilizce]
 

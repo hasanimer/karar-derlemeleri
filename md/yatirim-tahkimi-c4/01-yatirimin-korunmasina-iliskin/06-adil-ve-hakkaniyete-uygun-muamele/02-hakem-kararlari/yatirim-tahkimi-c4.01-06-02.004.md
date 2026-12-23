@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "4/42"
-sira: "556-559"
+sira: "557-560"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c4.01-06-02.003.md"
 sonraki: "yatirim-tahkimi-c4.01-06-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 4/42 · sıra 556-559. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 4/42 · sıra 557-560. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
 

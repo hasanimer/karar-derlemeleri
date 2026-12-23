@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "26/34"
-sira: "1990-1997"
+sira: "2031-2038"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c7.01-10-02.025.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.027.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 26/34 · sıra 1990-1997. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 26/34 · sıra 2031-2038. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Joshua Dean Nelson v. United Mexican States, ICSID Case No. UNCT/17/1, Procedural Order No. 2 (September 7, 2017) \[İngilizce]
 

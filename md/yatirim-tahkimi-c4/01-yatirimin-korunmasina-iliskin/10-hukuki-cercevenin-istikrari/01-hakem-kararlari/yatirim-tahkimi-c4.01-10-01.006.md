@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-01"
 parca: "6/6"
-sira: "1317-1320"
+sira: "1326-1329"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c4.01-10-01.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 6/6 · sıra 1317-1320. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 6/6 · sıra 1326-1329. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## EDF (Services) Limited v. Romania, ICSID Case No. ARB/05/13, Award (October 8, 2009) \[İngilizce]
 

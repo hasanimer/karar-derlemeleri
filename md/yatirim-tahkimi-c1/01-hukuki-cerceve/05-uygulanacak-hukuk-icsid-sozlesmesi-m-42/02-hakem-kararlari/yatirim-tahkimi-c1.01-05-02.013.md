@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "13/22"
-sira: "483-491"
-karar_sayisi: 9
+sira: "491-500"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c1.01-05-02.012.md"
 sonraki: "yatirim-tahkimi-c1.01-05-02.014.md"
 kaynak_pdf: "https://drive.google.com/file/d/1hHvLzE0zOpfCu3iBltAtdbHzATrCSiyU/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 13/22 · sıra 483-491. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 13/22 · sıra 491-500. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Eiser Infrastructure Limited and Energia Solar Luxembourg S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/36, Final Award (May 4, 2017) \[İngilizce]
 
@@ -34,7 +34,7 @@ CL-026, Electrabel v. Hungary, ¶ 5.60. 169 Cl. Reply, ¶ 369. Supra, ¶ 19. 170
 
 322\. This arbitration is being conducted in the framework of the ICSID Convention. Article 42(1) of the ICSID Convention provides: (1) The Tribunal shall decide a dispute in accordance with such rules of law as may be agreed by the parties. In the absence of such agreement, the Tribunal shall apply the law of the Contracting State party to the dispute (including its rules on the conflict of laws) and such rules of international law as may be applicable.
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/
 

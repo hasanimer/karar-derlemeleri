@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "8/19"
-sira: "849-860"
+sira: "861-872"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c6.01-09-02.007.md"
 sonraki: "yatirim-tahkimi-c6.01-09-02.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 8/19 · sıra 849-860. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 8/19 · sıra 861-872. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Gramercy Funds Management LLC and Gramercy Peru Holdings LLC v. Republic of Peru, ICSID Case No. UNCT/18/2, REDACTED Award (December 6, 2022) \[İngilizce]
 

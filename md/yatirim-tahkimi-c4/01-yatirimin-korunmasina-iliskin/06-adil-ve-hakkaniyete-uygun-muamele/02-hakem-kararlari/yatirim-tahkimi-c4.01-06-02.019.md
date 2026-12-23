@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "19/42"
-sira: "641-646"
+sira: "645-650"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-06-02.018.md"
 sonraki: "yatirim-tahkimi-c4.01-06-02.020.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 19/42 · sıra 641-646. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 19/42 · sıra 645-650. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## CEF Energia B.V. v. Italian Republic, SCC Case No. V 2015/158, Award (January 16, 2019) \[İngilizce]
 

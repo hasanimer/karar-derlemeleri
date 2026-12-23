@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-01"
 parca: "9/9"
-sira: "151-154"
-karar_sayisi: 4
+sira: "155-159"
+karar_sayisi: 5
 onceki: "yatirim-tahkimi-c9.01-02-01.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 9/9 · sıra 151-154. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 9/9 · sıra 155-159. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## M.C.I. Power Group, L.C. and New Turbine, Inc. v. Republic of Ecuador, ICSID Case No. ARB/03/6, Decision on the Application for Annulment (October 19, 2009) \[İngilizce]
 
@@ -76,7 +76,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 103\. The Tribunal explained in its Award that in the light of the fact that Mr. ... had not been prosecuted and, on the basis of the evidence before the tribunal, had not been subject to investigation by the Egyptian authorities, it could not share Egypt's view that the agreement with Mr. ... was illegal under Egyptian law (para. 116) and that Egypt failed to present any evidence that wouldrefute Wena's evidence that the contract was a legitimate agreement (para. 117). The Applicant's object is directed, therefore, not to any failure to state reasons, but to the merits of the reasons given by the Tribunal. As has been explained, such argument cannot be heard by this Committee in respect of the ground for annulment stated in Article 52(1)(e).
 
-**Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]:**
+## Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C127/
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "26/50"
-sira: "1226-1230"
+sira: "1253-1257"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c7.01-07-02.025.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.027.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 26/50 · sıra 1226-1230. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 26/50 · sıra 1253-1257. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Odyssey Marine Exploration, Inc. v. United Mexican States, ICSID Case No. UNCT/20/1, Procedural Order No. 3 (April 23, 2021) \[İngilizce]
 

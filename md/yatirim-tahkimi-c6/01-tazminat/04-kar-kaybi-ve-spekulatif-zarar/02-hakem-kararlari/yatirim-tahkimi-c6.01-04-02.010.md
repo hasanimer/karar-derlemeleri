@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "10/10"
-sira: "431-437"
+sira: "435-441"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c6.01-04-02.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › C. HAKEM KARARLARI · parça 10/10 · sıra 431-437. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › C. HAKEM KARARLARI · parça 10/10 · sıra 435-441. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## LG&E Energy Corp., LG&E Capital Corp. and LG&E International Inc. v. Argentine Republic, ICSID Case No. ARB/02/1, Award (July 25, 2007) \[İngilizce]
 

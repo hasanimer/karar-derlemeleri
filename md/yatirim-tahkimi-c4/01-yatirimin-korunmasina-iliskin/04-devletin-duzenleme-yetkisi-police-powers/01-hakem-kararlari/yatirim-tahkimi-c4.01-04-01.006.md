@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-01"
 parca: "6/9"
-sira: "374-381"
+sira: "375-382"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-04-01.005.md"
 sonraki: "yatirim-tahkimi-c4.01-04-01.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IV. DEVLETİN DÜZENLEME YETKİSİ (POLICE POWERS) › C. HAKEM KARARLARI · parça 6/9 · sıra 374-381. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IV. DEVLETİN DÜZENLEME YETKİSİ (POLICE POWERS) › C. HAKEM KARARLARI · parça 6/9 · sıra 375-382. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Hydro Energy 1 S.à r.l. and Hydroxana Sweden AB v. Kingdom of Spain, ICSID Case No. ARB/15/42, Decision on jurisdiction, liability and directions on quantum (March 9, 2020) \[İngilizce]
 

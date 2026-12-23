@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "8/17"
-sira: "1585-1596"
+sira: "1618-1629"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-08-02.007.md"
 sonraki: "yatirim-tahkimi-c7.01-08-02.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 8/17 · sıra 1585-1596. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 8/17 · sıra 1618-1629. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Aris Mining Corporation (formerly known as GCM Mining Corp. and Gran Colombia Gold Corp.) v. Republic of Colombia, ICSID Case No. ARB/18/23, Decision on the Bifurcated Jurisdictional Issue (November 23, 2020) \[İngilizce]
 

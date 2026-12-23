@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "15/25"
-sira: "264-271"
-karar_sayisi: 8
+sira: "280-288"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-02-02.014.md"
 sonraki: "yatirim-tahkimi-c7.01-02-02.016.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 15/25 · sıra 264-271. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 15/25 · sıra 280-288. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Murphy Exploration & Production Company – International v. The Republic of Ecuador, PCA Case No. 2012-16, Partial Final Award (May 6, 2016) \[İngilizce]
 
@@ -153,7 +153,7 @@ DC10469_En.pdf
 (King & Branson LLC) $260,00 69,20 $17 992,00 Branson, John (Parker Poe) $250,00 231,80 $57 950,00 Hutchins, Sarah F. (Parker Poe) $290,00 0,80 $232,00 Martin, Melissa J. (Parker Poe) $140,00 0,30 $42,00 Skinner, Kathryn (Parker Poe) $100,00 3,60 $360,00 General Litigation Support Sanford, Alex $550,00 9,60 $5 280,00 Molo, Steven (Mololamken) $550,00 2,00 $1 100,00 Kry, Robert (Mololamken) $550,00 5,20 $2 860,00 Melendez, Joel (Mololamken) $550,00 4,30 $2 365,00 Interpretation Deed under New York Law Wallace, Don .... $500,00 63,50 $31 750,00 Birch, Nicholas J. (Stewart & Stewart) 2014 $185,00 3,55 $656,75 Birch, Nicholas J.
 (Stewart & Stewart) 2015 $200,00 98,15 $19 630,00 Public International Law Support Paralegals Lagvilava, Tamari (Stewart & Stewart) $90,00 6,00 $540,00 Sub-total 1177,10 $684 007,75 Total in US$ Disbursements $4 350,00 Translators Fees $48 614,16 Air/Train Fares (Branson, David J.) $1 303,13 Ground Transportation/Parking (Branson, David J.) $21 844,84 Hotel & Expenses (Branson, David J.) $421,86 Office Supply/ Photocopying (Branson, David J.) $248,25 Telephone/Internet charges (Branson, David J.) $283,00 Visas (Branson, David J.) $58,56 Telephone Conference (Wallace, Don ....) $809,96 Travel (Parker Poe) $199,46 Meals (Parker Poe) $25,80 Photocopies and printing (Stewart & Stewart) $539,46 Westlaw (Stewart & Stewart) $78 698,48 Sub-total ICSID Case No. ARB(AF)/12/6 Lao PDR Costs from 28 June 2014 to 23 April 2015 Total in US$ GOL Expenses $5 000,00 GOL Personnel Travel $5 000,00 Sub-total $767 706,23 …
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Implementation of the Decision on the Payment Claim (September 14, 2015) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Implementation of the Decision on the Payment Claim (September 14, 2015) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

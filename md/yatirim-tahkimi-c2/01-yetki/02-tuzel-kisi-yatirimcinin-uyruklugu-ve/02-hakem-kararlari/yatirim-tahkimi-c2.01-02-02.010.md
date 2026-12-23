@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "10/18"
-sira: "146-154"
+sira: "149-157"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c2.01-02-02.009.md"
 sonraki: "yatirim-tahkimi-c2.01-02-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 10/18 · sıra 146-154. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 10/18 · sıra 149-157. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The PV Investors v. The Kingdom of Spain, PCA Case No. 2012-14, Preliminary Award on Jurisdiction (October 13, 2014) \[İngilizce]
 

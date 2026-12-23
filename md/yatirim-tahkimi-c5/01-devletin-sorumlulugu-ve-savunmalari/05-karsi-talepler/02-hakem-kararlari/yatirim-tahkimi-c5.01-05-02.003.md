@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "3/9"
-sira: "214-222"
+sira: "216-224"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c5.01-05-02.002.md"
 sonraki: "yatirim-tahkimi-c5.01-05-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 3/9 · sıra 214-222. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 3/9 · sıra 216-224. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Naturgy Energy Group, S.A. and Naturgy Electricidad Colombia, S.L. (formerly Gas Natural SDG, S.A. and Gas Natural Fenosa Electricidad Colombia, S.L.) v. Republic of Colombia, ICSID Case No. UNCT/18/1, LAUDO (March 12, 2021) \[İspanyolca]
 

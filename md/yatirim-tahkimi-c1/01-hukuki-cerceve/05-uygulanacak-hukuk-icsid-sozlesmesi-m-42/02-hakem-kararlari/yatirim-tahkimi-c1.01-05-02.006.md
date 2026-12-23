@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "6/22"
-sira: "415-427"
+sira: "420-432"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c1.01-05-02.005.md"
 sonraki: "yatirim-tahkimi-c1.01-05-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 6/22 · sıra 415-427. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 6/22 · sıra 420-432. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Lopez-Goyne Family Trust and others v. Republic of Nicaragua, ICSID Case No. ARB/17/44, Award of the Tribunal (March 1, 2023) \[İngilizce]
 

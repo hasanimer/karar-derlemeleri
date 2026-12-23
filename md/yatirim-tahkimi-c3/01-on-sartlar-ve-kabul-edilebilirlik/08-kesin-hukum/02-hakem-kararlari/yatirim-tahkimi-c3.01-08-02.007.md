@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "7/8"
-sira: "646-651"
+sira: "665-670"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c3.01-08-02.006.md"
 sonraki: "yatirim-tahkimi-c3.01-08-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VIII. KESİN HÜKÜM › C. HAKEM KARARLARI · parça 7/8 · sıra 646-651. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VIII. KESİN HÜKÜM › C. HAKEM KARARLARI · parça 7/8 · sıra 665-670. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Libananco Holdings Co. Limited v. Republic of Turkey, ICSID Case No. ARB/06/8, Award (September 2, 2011) \[İngilizce]
 

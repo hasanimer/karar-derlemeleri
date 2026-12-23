@@ -1,0 +1,198 @@
+---
+derleme: "Kira Hukuku Emsal Kararlar V8 — Cilt III"
+kod: kira-v8-c3
+surum: "V8 Cilt III"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER"
+  - "§8. KİRA SÖZLEŞMESİNİN SONA ERMESİ"
+  - "I. KİRA SÖZLEŞMESİ SONA ERDİKTEN SONRA KULLANIM VE ECRİMİSİL"
+bolum: "01-01-01"
+parca: "24/28"
+sira: "746-781"
+karar_sayisi: 36
+onceki: "kira-v8-c3.01-01-01.023.md"
+sonraki: "kira-v8-c3.01-01-01.025.md"
+kaynak_pdf: "https://drive.google.com/file/d/1547JPGjVLMPFnlkGL5b9DU7L77b8TZF8/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# I. KİRA SÖZLEŞMESİ SONA ERDİKTEN SONRA KULLANIM VE ECRİMİSİL
+
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt III" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §8. KİRA SÖZLEŞMESİNİN SONA ERMESİ › I. KİRA SÖZLEŞMESİ SONA ERDİKTEN SONRA KULLANIM VE ECRİMİSİL · parça 24/28 · sıra 746-781. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+## Yargıtay 8. HD 2012/10951 K.
+
+Her iki içtihadı birleştirmenin kapsamları birlikte değerlendirildiğinde, ... somut olayda haksız işgalci durumunda olmadığından ve iyi niyetli olduğundan kira alacağı niteliğinde ecrimisil ödemekle yükümlü değildir. Bu nedenle mahkemenin bu yöndeki görüşüne katılma olanağı bulunmamaktadır. Yukarıda açıklanan içtihadı birleştirme kararı uyarınca davacılar-davalıların istediği ecrimisil miktarı yönünden davanın reddine karar verilmesi gerekirken kabulüne karar verilmesi 1. sırada belirtilen içtihadı birleştirme kararına aykırı düşmektedir. Bundan ayrı, meni müdahale davasının değeri arsa paylarının toplamının değeri olmayıp satışa konu dairenin dava tarihindeki gerçek değeri davanın değerini oluşturmaktadır. Bu nedenle, arsa paylarının toplam değeri üzerinden hesaplanan yüksek miktardaki vekalet ücreti ve harca yönelik hüküm fıkrası usul ve kanuna aykırıdır. Dava tarihi itibariyle belirlenecek dairenin sürüm değeri esas alınarak vekalet ücreti ile nispi harcın hesaplanması gerekmektedir.
+
+## Yargıtay 3. HD 2012/10750 K.
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı tarafın tüm, davacı tarafın sair temyiz itirazları yerinde değildir.Ancak, ecrimisil kötüniyetli şagilin ödemekle yükümlü olduğu tazminat olup, en azı kira geliri, en çoğu ise tam kâr mahrumiyetidir.Kira esasına göre ecrimisil belirlenmesinde dava konusu taşınmazın niteliğine uygun (somut olayda arsa) emsal kira sözleşmelerinin ibrazı için taraflara süre verilmeli ve emsal sözleşmeler dosyaya celbedilmeli, keşif esnasında bilirkişilerce re'sen emsal araştırması yapılıp, rayiç belirlenip ve somut veriler toplanmalı bu dahi mümkün olmadığı taktirde haksız fiillerde olduğu gibi BK.nun 42/2. maddesi gereğince, hakim ecrimisil bedelini piyasa koşullarına göre takdir etmeli, davalı taşınmazı bizzat kullanmasının objektif değerini ödemeyi mahkum etmelidir. Takdir hakkını kullanırken son alınan bilirkişi raporunu da gözetmelidir.Somut olayda; önceki kesinleşen dosyada işgal edilen bina alanının 192.62 m2'lik kısmı için 2004 yılı için aylık 409 TL ecrimsil belirlenmiştir.
+Hükmü esas alınan bilirkişi raporunda ise, işgal edilen bina yeri (192.62 m2) ve tratuvar ve duvar çekilen ve çiçeklik yapılan yerler (128.50 m2) toplamı 320.12 m2'lik yer için 2004 yılı için aylık 500,00 TL ecrimisil belirlenmiştir. Sonradan işgal edilen 128.50 m2 'lik ve toplam (320.12 m2'lik) alan için emsal araştırması yapılmamış, rayiç belirlenmemiş, bilirkişilerce resen emsal araştırılmamış, rapor soyut ve genel ifadeleri yansıtmakta olup, hükme esas alınması doğru görülmemiş, mahkemece eksik inceleme ve araştırma ile hüküm kurulmuştur.Mahkemece; yukarıda bahsedilen ilkeler çerçevesinde deliller tam olarak toplanıp sonucuna göre karar verilmelidir. Bu nedenle hükmün bozulması gerekmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
+
+## Yargıtay 14. HD 2012/10539 K.
+
+Öte yandan HMK’nun “hükmün kapsamı” başlıklı 297.maddesine göre, verilen kararın hüküm bölümünde gerekçeye ait herhangi bir söz tekrar edilmeksizin taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarasıyla açık, şüphe ve tereddüt uyandırmayacak şekilde yazılması gerekir. Kanunun bu hükümdeki amacı, hükmün infazı sırasında tarafların yeni bazı uyuşmazlıklar içine düşmesini engellemektir. Davacı fazlaya ilişkin haklarını saklı tutarak ecrimisil talebinde bulunmuş olmasına rağmen bilirkişi raporunda alternatifli olarak belirtilen ecrimisil bedellerinden hangisinin hükme esas alındığı açıkça gösterilmemiştir. Ecrimisil kötüniyetli zilyedin ödemekle sorumlu bulunduğu tazminat olup en azı kira geliri en çoğu ise tam gelir yoksunluğudur. Davacının uğradığı zarar davalının haksız işgaline dayanan “yoksun kalınan gelir”, “kaybedilen kazanç” miktarıdır. Mahkemece bu kurallara göre davacının talep edebileceği tutar bilirkişi vasıtası ile yeniden hesaplatılarak, tazminatın nasıl belirlendiği ve taraflara düşen yükümlülüklerin neler olduğu gerekçeli ve açıkça gösterilerek hüküm altına alınmalıdır.
+
+## Yargıtay 5. HD 2012/9527 K.
+
+… Ecrimisile hükmedilebilmesi için öncelikle taşınmaza el atma tarihinin belirlenmesi ve taşınmazın bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içerisinde kiraya verilip verilmedikleri, veriliyor iseler nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sunulmak suretiyle tesbit edilmesi, varsa emsal kira sözleşmeleri ibraz ettirilerek yalnız bu yönden mahallinde keşif yapılıp alınacak rapor doğrultusunda hüküm kurulması gerektiği düşünülmeden, varsayıma dayanılarak ecrimisil hesabı yapan rapor esas alınmak suretiyle hüküm kurulması,
+
+Doğru görülmemiştir. …
+
+## Yargıtay 3. HD 2012/9408 K.
+
+... 4. Noterliği'nde 03.07.2006 tarih ve 10966 yevmiye numarasıyla düzenlenen gayrımenkul satış vaadi sözleşmesiyle; davalı ...'nın dava konusu arsa niteliğine haiz taşınmazdaki her türlü hak ve hisselerinin ½ hissesini adına ipka ederek geriye kalan ½ hissesini 5.000,00 TL bedelle davacı ...'e satmayı vaat ettiği ve satış bedelini aldığı anlaşılmaktadır.Dava tarihinden önce ... 3. Noterliğinin 04.03.2010 tarih ve ... numarasıyla davalı ... ve vekili tarafından davacıya "Müvekkilim ile ... ... ...Mah. ... Cad. ...deki binayı birlikte yapmış olup başlangıçta binanın tamamı müvekkilim üzerine olduğu için müvekkilimden adresi yazılı imzalı ve pullu ancak miktar kısmı açık olan ve tarihi olmayan iki senet almış bulunmaktasınız. Ancak müvekkilim sonradan bu binanın yarısını noterden size devretmiş ve borcunu ödemiş bulunmaktadır.
+Bu sebeple bu ihtarnamenin tebliği tarihinden itibaren 7 gün içinde bahse konu senedi iade etmenizi aksi takdirde dava açacağımızı ve bu uğurda sarfına mecbur kalınacak bilimum mahkeme masrafı ve avukatlık ücretini talep edeceğimizi ihtaren bildiriririz." içerikli ihtarname keşide edilmiştir.Davalı taraf dava dosyasına, dava konusu taşınmaza ait adına düzenlenen emlak vergisi beyannamelerini ve vergi ödemelerini sunmuştur.Davacı ile davalı arasında imzalanan 03.07.2006 tarihli gayrımenkul satış vaadi sözleşmesiyle davalının taşınmazın tamamı üzerindeki ½ hissesini davacıya satmayı vaat ettiği anlaşılmaktadır.
+Davalının sunduğu bütün bu deliller karşısında davacı taraf hissesinin ¾ 'e çıktığını ispatlayamamıştır.Ayrıca davacı ıslah dilekçesiyle; yapılan keşif sırasında taşınmazda davalının kullandığı konut dışında iki adet dükkanın bulunduğunun anlaşıldığını, davalı tarafça ikamet olunan daireye ilişkin dava tarihinden geriye doğru 5 yıllık ¾ oranında ecrimisil bedelinin 13.055,00 TL ve aynı dönem için dava konusu taşınmaz altında bulunan iki adet dükkan için davalı tarafça haksız olarak tahsil olunan ¼ kira farkının 12.926,08 TL olduğunun bilirkişi raporlarıyla belirlendiğini beyan ederek dava değerini 10.000,00 TL 'den 25.981,00 TL'ye ıslah etmiştir. Davacı dava dilekçesinde; davalının kullanımında olan taşınmaza ilişkin ecrimisil talebine, iki dükkanın getireceği ecrimisil bedelini de eklemek suretiyle iddiasını ıslah yoluyla genişletmiştir.
+HUMK.m.185/2 çerçevesinde davalının açıkça muvafakat etmesi hali dışında, bu alacak bölümü yönünden ıslah yoluyla davacı talebini artıramaz.Davalı vekilinin ise iddianın ıslah yoluyla genişletilmesine muvafakatı yoktur zira bu durumu 21.04.2011 tarihli dilekçesinde dile getirmiştir.Yukarıda açıklanan tüm bu nedenlerle davacının hissesinin ¾'e çıktığını ispatlayamaması, davalının da kabulüne göre davacının hissesinin ½ olduğu gözetilerek, sonucuna göre bir karar verilmesi gerekirken yanılgılı gerekçe ile hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
+
+## Yargıtay 6. HD 2012/8137 K.
+
+Davacı belediye ile davalı ... arasında imzalanan 1.1.1999 başlangıç tarihli bir yıl süreli kira sözleşmesiyle dava konusu ... Cafe ve Çay Bahçesi niteliğindeki taşınmaz kiraya verilmiştir. Davacı belediye tarafından süre bitimi sebebiyle tahliye istemiyle açılan davada 21.4.2003 gün ve 2002/ 1625 esas, 2003/ 702 karar sayılı ... 1. Sulh Hukuk Mahkemesi'nin kararı ile davalının tahliyesine karar verilmiştir. Kararın derecattan geçerek 29.4.2004 tarihinde kesinleştiği böylece kiralananın borçlar kanuna tabi olduğu ve taraflar arasındaki akdi ilişkinin sona erdiği anlaşılmıştır. Bu tarihten sonra yeni bir kira sözleşmesi akdedilmediğinden davalı dava konusu yerde faaliyetine fuzuli şagil olarak devam etmiştir. Bu husus büyük şehir belediye başkanlığının 7.2.2005 tarihli encümen kararının 14 üncü maddesinde de açıkça anlaşılmaktadır. Nitekim anılan encümen kararında davalı ...'ın dava konusu yerde faaliyetinin devamına,ecrimisil olarak belediyeye yaptığı ödemeye %15 oranında artış uygulanmasına karar verildiği de görülmektedir.HUMK. 74.maddesi uyarınca olayları açıklamak taraflara, hukuki niteleme ise hakime aittir.
+Dava dilekçesindeki anlatıma göre davalının fuzuli şagil olduğu dava konusu taşınmazdan tahliyesi istendiğine göre, uyuşmazlığın fuzuli işgal sebebiyle el atmanın önlenmesi olarak değerlendirilmesi gerekir. Davanın değeri 20625 TL olarak gösterildiğine göre mahkemece görev hususu nazara alınarak görevsizlik kararı verilmesi gerekirken, kira ilişkisinin varlığından sözedilerek yazılı gerekçeyle davanın reddine karar verilmesi doğru görülmemiştir. Hükmün bu nedenle bozulması gerekir.
+
+## Yargıtay 5. HD 2012/7982 K.
+
+… 1-Ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkideki diğer arsaların kiraya verilip verilmedikleri, veriliyor ise nasıl ve ne şekilde kiraya verildiklerinin, taraflardan delilleri sorulmak suretiyle tespit edilmesi; varsa emsal kira sözleşmeleri ibraz ettirilerek yalnız bu yönden mahallinde keşif yapılarak bilirkişi raporu sonucuna göre karar verilmesi gerektiği düşünülmeden, dava konusu taşınmazın bulunduğu yerden farklı bir taşınmaza ait kira sözleşmesini esas alarak ecrimisil bedeli tespit eden rapora göre eksik inceleme ile hüküm kurulması,
+
+2-Ecrimisil hesabı yapılırken kamulaştırmasız el atmaya konu ilk dava tarihi olan 18.08.2009 tarihinden geriye doğru 5 yılık ecrimisil bedelinin esas alınması gerekirken, işbu dava tarihinden geriye doğru 5 yıllık ecrimisil bedelinin hesaplanması, …
+
+## Yargıtay 1. HD 2012/7947 K.
+
+Kabule göre de; yukarıda açıklanan Yasanın öngördüğü (4721 sayılı Yasanın 194. maddesinde) düzenleme karşısında kayıtla bir ilgisi olmayan davalılar lehine aile konutu şerhi konulamayacağı gibi davalının bu yönde bir savunmasının da olmadığı gözardı edilerek davalı tarafından kullanılan konutun, "aile konutu" olduğundan bahisle davanın reddine ilişkin mahkeme gerekçesinin doğru olduğunu söyleyebilme olanağı olmadığı gibi davalının "tahliye ve ecrimisil isteğini içeren ihtarnamenin " tebliğinden itibaren fuzuli şagil durumuna düştüğü, bedelsiz kullanıma ilişkin muvafakatin geri alındığı, bu durumda ihtarnamenin tebliğinden dava tarihine kadar geçen süreçte ecrimisilden sorumlu tutulması gerektiğinin de gözardı edilmesi isabetsizdir.
+
+## Yargıtay 1. HD 2012/7826 K.
+
+Mahkemenin görevsizliğine ilişkin olarak verilen karar, dairece; “ Dosya içeriği ve toplanan delillerden; çekişme konusu bağımsız bölümün kayden davacıya ait olduğu davalıların kayıttan ve mülkiyetten kaynaklanan bir haklarının bulunmadığı ancak taşınmazı kullandıkları anlaşılmaktadır. Davacı çekişmeli taşınmazı 12.05.2008 tarihinde dava dışı, davalı ...’nın oğlu, davalı ...’nin kardeşi ...’den satın aldığı, dava açmadan önce davalıların kaydın önceki maliki ile aralarında kira sözleşmesi varsa ibraz edilmesi konusunda ihtarname çektiği, öngörülen sürede kiracılık ilişkisini gösteren bir belge gösterilmediğinden eldeki davayı açtığını ileri sürmüştür. Davalılar ise yargılama aşamasında 2007 ve 2009 yıllarında düzenlenen iki adet kira kontratı ibraz ederek taşınmazda kiracı olduklarını savunmuşlardır. Buna karşın davacı anılan kira sözleşmelerinin sonradan düzenlendiğini belirterek karşı çıkmış, bunun üzerine mahkemece ibraz edilen kira kontratlarının sıhhatlerinin görevli olan sulh hukuk mahkemesince değerlendirilmesi gerektiği gerekçesiyle davanın görev yönünden reddine karar verildiği görülmektedir.
+Hemen belirtilmelidir ki, davacı TMK'nın 683. maddesinden kaynaklanan mülkiyet hakkına dayalı olarak eldeki davayı açmış ve ibraz edilen kira kontratlarının eldeki davanın reddine dayanak yapılmak üzere sonradan düzenlendiğini iddia ettiğine göre, iddianın irdelenip değerlendirilmesinin eldeki dava içinde yapılması gerekeceği kuşkusuzdur. Gerçektende kira akitlerinin önceden düzenlendiğinin anlaşılması halinde davalıların taşınmazda haksız işgalci ( fuzuli şagil ) oldukları kabul edilemeyeceğinden davanın reddi gerekeceği, yok eğer hadise şeklinde yapılan inceleme ve araştırma sonunda, sonradan yapıldıklarının anlaşılması halinde, taşınmazı kullanımlarının hukuken haklı ve geçerli sebepleri olmayacağından ecrimisilin de belirlenerek, davanın kabulü gerekeceği de tartışmasızdır. Hal böyle olunca, mahkemece işin esasına girilerek gerekli incelemelerin yapılması gerekirken yanılgıya düşülerek yazılı olduğu üzere hüküm kurulmuş olması doğru değildir” gerekçesiyle bozulması üzerine bozma ilamına uyularak mahkemece, davanın kısmen kabulüne karar verilmiştir.
+
+## Yargıtay 5. HD 2012/6722 K.
+
+… 1-Ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkideki diğer arsaların kiraya verilip verilmedikleri, veriliyor iseler nasıl ve ne şekilde kiraya verildiklerinin taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmeleri ibraz ettirilerek yalnız bu yönden mahallinde keşif yapılarak bilirkişi raporu soncuna göre karar verilmesi gerektiği düşünülmeden, soyut ifadelerle ecrimisil bedeli tespit eden rapora göre eksik inceleme ile hüküm kurulması,
+
+2-Ecrimisil hesabı yapılırken davaya konu ... İmam Hatip Lisesi ve bahçesinin alanı nazara alınarak bedel tesbiti gerekirken, taşınmazların tümü üzerinden ecrimisile karar verilmesi,
+
+…
+
+## Yargıtay 1. HD 2012/5886 K.
+
+Bu durumda değinilen yasal düzenleme ve yargısal uygulamaya göre pay ve paydaş çoğunluğuna dayanmayan kira sözleşmelerine geçerlilik tanıma olanağı olmadığı gibi davalının dava dışı paydaş ile yaptığı kira sözleşmenin davacı paydaşı bağlamayacağı, davacı yanın davanın açıldığı tarihten geriye dönük 5 yıllık ecrimisil talep ettiği ve davalının da taşınmazların tamamının 2006 yılına kadar (2006 yılı dahil olmak üzere) kullandığı dosya kapsamı ile sabit olduğuna göre ecirmisil isteği bakımından davacının payı oranında bilimsel verilere uygun olarak belirlenecek ecrimisile karar verilmesi gerekirken davanın reddine karar verilmesi doğru değildir.
+
+## Yargıtay 3. HD 2012/5556 K.
+
+… Diğer yandan, ecrimisil kötüniyetli şagilin ödemekle yükümlü olduğu tazminat olup, en azı kira geliri, en çoğu ise tam kâr mahrumiyetidir.Kira esasına göre ecrimisil belirlenmesinde dava konusu taşınmazın niteliğine uygun emsal kira sözleşmelerinin ibrazı için taraflara süre verilmeli, emsal sözleşmeler celbedilmeli ve keşif esnasında bilirkişilerce re'sen emsal araştırması yapılıp, rayiç belirlenip somut veriler toplandıktan sonra ecrimisil istenen ilk dönem aylık kira parası belirlenip bu bedele sonraki dönemin ÜFE'nin tamamı yansıtılmak suretiyle sonraki dönemler ve toplam ecrimisil bedeline hükmolunmalıdır.
+
+Somut olayada; yukarıda açıklanan ilke ve esaslar dairesinde deliller tam olarak toplanmamış, hükme esas alınan bilirkişi raporu soyut ve genel ifadelere dayalı olup hüküm kurmaya elverişli değildir. Davalı tarafın bu yönlere ilişkin temyiz itirazlarının kabulu gerekmiştir. …
+
+## Yargıtay 5. HD 2012/5205 K.
+
+Dava konusu taşınmazın arsa niteliğinde olduğu anlaşıldığına göre, ecrimisil belirlenirken taşınmazın bulunduğu bölgedeki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, davacı tarafa emsal kira sözleşmeleri ibraz etmesi için süre verilmesi, emsal kira sözleşmelerinin ibrazı halinde davacının taşınmaza malik olduğu tarih dikkate alınarak ecrimisil bedelinin tesbiti için mahallinde yeniden oluşturulacak bilirkişi kurulu ile keşif yapılarak alınacak bilirkişi raporu doğrultusunda hüküm kurulması gerekirken, varsayıma dayanarak hesaplama yapan bilirkişi raporu esas alınarak karar verilmesi,…
+
+## Yargıtay 1. HD 2012/4800 K.
+
+Mahkeme kararındaki nitelendirmeye göre davacı, tarafından çekişmeli taşınmazın vekil aracılığı ile vekalet görevi kötüye kullanılarak diğer davalıya kiraya verildiği, kira sözleşmesinin Borçlar Kanunu 19.ve 20.maddeleri gereğince feshi gerektiği ileri sürülerek fuzuli işgal nedeniyle davalının taşınmazdan tahliyesi suretiyle elatmanın önlenmesi ve ecrimisil isteklerinde bulunulduğu, vekil eliyle gerçekleştirilen temliki tasarruflara yönelik olarak vekaletin hile ile alındığı ve kötüye kullanıldığı iddiası ile açılan tapu iptali ve tescil davaları (BK.386. vd.maddelerinden kaynaklanan davalar) sonucu verilen hüküm ve kararlar Dairemizin görev alanına girdiği, eldeki davada vekalet görevinin kötüye kullanılması suretiyle her hangi bir temlikte bulunulmadığı, diğer taraftan elatmanın önlenmesi isteği yönünden de uyuşmazlığın sözü edilen kira sözleşmesinin geçerli olup olmadığı noktasında toplandığı anlaşılmaktadır.
+
+## Yargıtay 1. HD 2012/3938 K.
+
+Öte yandan, taşınmazı haklı ve geçerli bir nedeni olmaksızın kullanan kişinin taşınmaz malikine ödemekle yükümlü olduğu en azı kira bedeli, en fazlası mahrum kalınan gelir kaybı olan haksız işgal tazminatı niteliğindeki ecrimisilden davalının sorumlu tutulması kural olarak doğrudur. Davalı taşınmazın müstakil maliki olmayıp paydaşıdır. Kendisinin dışında başkaca paydaşın ve onların hakkının varlığını bilen kişi konumunda olup taşınmazın tamamını kullanmasının haklı ve geçerli bir nedeni bulunmamaktadır. Öyle ise, anılan taşınmazın kiraya verilmesi halinde getireceği gelir belirlenerek davacının payına isabet eden bölüm bakımından ecrimisilin hüküm altına alınması gerekirken davalının tavuk çiftliği işletmesinden kaynaklanan sebeple elde ettiği kazanç üzerinden ecrimisile karar verilmiş olması isabetsizdir.
+
+## Yargıtay 3. HD 2012/3640 K.
+
+Ecrimisil başkasına ait taşınmazı, geçerli bir hukuki sebebe dayanmadan işgal edenin ödeyeceği tazminat olup en azı kira geliri, en çoğu ise tam gelir mahrumiyetidir.Davayacıya ait taşınmaza davalının elattığı tarafların kabulündedir. Uyuşmazlık, taşınmazın gelir getirip getirmeyeceği noktasındadır.Her ne kadar, dava taraflarca hazırlama ilkesine tabi ise de, kamulaştırmasız elatma nedeniyle ecrimisil davalarında kamulaştırma nedeniyle tazminat davalarındaki benzer usuller uygulanarak ecrimisil miktarı bilirkişilere hesaplatılmaktadır. (HGK'nun 2002/3-1060 Esas, 2002/1111 Karar.) Ecrimisile hükmedebilmek için davalının fiilen elatması gerekmediği gibi taşınmazın kullanma biçiminin de önemi yoktur.
+Böyle bir durumda taşınmazına haksız olarak elatılan kişinin tazminat davasındaki gibi zararına yol açılmış olması ya da sebepsiz zenginleşme isteminde ki gibi yoksullaşmış olması aranmaksızın mahkemece, haksız olarak zilyet olan kişiyi zorlayan bir yöntem izlenmeli ve haksız kullanım kazancının geri verilmesine karar verilmelidir.O halde mahkemece, re'sen vergi dairesi, vakıflar bölge müdürlüğü, belediye, il özel idaresi gibi kurumlardan o bölgede kiraya verilen arsalara ilişkin kira sözleşmeleri istenmeli, geldiği takdirde emsaller incelenmek suretiyle kira getirisi belirlenmeli, gelmediği takdirde ise bilirkişi tarafından o yöredeki rayiç araştırılarak getirebileceği asgari kira miktarı belirlenmelidir.Yukarıda yazılı ilkeler uyarınca, araştırma yapılmaksızın, ispat edilemediği gerekçesiyle davanın reddi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
+
+## Yargıtay 5. HD 2012/3564 K.
+
+Ecrimisil bedeli tayin edilebilmesi için el atma nedeniyle davacıların bu yeri kullanamamasından dolayı kazanç kaybına uğraması gerekmektedir. Bu itibarla, ecrimisil belirlenirken taşınmazın bulunduğu bölgedeki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan deliller sorulmak suretiyle tespit edilmesi, davacı tarafa emsal kira sözleşmeleri ibraz etmesi için süre verilmesi, emsal kira sözleşmelerinin ibrazı halinde ecrimisil bedelinin tesbiti için mahallinde yeni bilirkişi kurulu eşliğinde sadece ecrimisil yönünden keşif yapılarak alınacak rapor doğrultusunda hüküm kurulması gerekirken, varsayıma dayanarak hesaplama yapan bilirkişi raporu esas alınarak karar verilmesi,…
+
+## Yargıtay 3. HD 2012/3031 K.
+
+Mahkemenin kararına esas alınan birinci bilirkişi raporu yetersiz olup karar altına alınan 73.209,20 TL ecrimisil bedeli ile ikinci bilirkişi raporunda belirlenen 31.893,12 TL ecrimisil bedeli arasında büyük oranda fark bulunduğundan davacı ve davalı taraftan emsal kira bedeli sorulmak sureti ile her iki bilirkişi raporu arasındaki çelişkiyi giderir nitelikte ve denetime elverişli HUMK'nun 275, 276, 279, 282.maddelerine uygun üçüncü bilirkişi raporu alınmaması doğru görülmemiştir. Hakim bilirkişi raporları ile bağlı olmadığından gerektiğinde emsal araştırmak suretiyle bilirkişi raporları arasındaki çelişkinin giderilmesi gerekir.
+
+## Yargıtay 3. HD 2012/2769 K.
+
+Hükme esas alınan bilirkişi raporu ile murisin kiraya verilen iki taşınmazı yönünden ecrimisil hesabı yapılmıştır. Kiracı ... 'e kiraya verilen taşınmaz yönünden kira sözleşmesinin yapıldığı 15.03.2008 tarihinden davanın açıldığı 30.10.2009 tarihleri arasındaki ecrimisil bedelinin davacının hissesine düşen miktar belirlenmiştir. Muris ... 22.10.2008 tarihinde ölmüştür. Davacı, murisin ölümünden sonra ecrimisil isteyebileceğinden murisin ölüm tarihi olan 22.10.2008 ile dava tarihi 30.10.2009 tarihleri arasındaki ecrimisil hesabının yapılarak davacının hissesine düşen miktara hükmedilmesi gerekirken kiraya verildiği tarihten itibaren ecrimisil hesabının yapılmış olması bozmayı gerektirmiştir. Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
+
+## Yargıtay 3. HD 2012/1860 K.
+
+Özetlenen bu kararlar ve yerleşik uygulamada ecrimisilin belirlenmesinde, mahkemece kötüniyetli zilyedi hesap vermeye zorlayan bir yöntem izlenmesi, müşterek maliklerden diğeri ile yapılan, pay ve paydaş çoğunluğu ile yapılmayan kira sözleşmesinin davacı açısından bağlayıcı kabul edilmemesi doğrudur. Ancak, davalı kiracının davaya konu taşınmazı davacının oğlu ve taşınmazda hissedar olan dava dışı ... ile aralarında düzenledikleri kira sözleşmesine dayanarak kullanmasına davacının karşı çıkmayarak rıza gösterdiği, vasi tayin edilen ...’ın davalıya 26.9.2006 tarihinde ihtarname göndererek bu rızanın geri alındığı gözetilmeksizin öncesi için de ecrimisil tayini doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
+
+## Yargıtay 3. HD 2012/503 K.
+
+Ecrimisile konu edilen taşınmazda taraflar paydaştır.Paydaşlar (kural olarak) intifadan men edilmedikçe birbirlerinden ecrimisil isteyemezler.İntifadan men, yemin dahil her türlü delille ispatlanabilir. Mahkemece, hangi tarih itibariyle intifadan men'in gerçekleştiği araştırılmadan, satın alma tarihinden itibaren ecrimisile hükmedilmesi doğru görülmemiştir.Bundan ayrı olarak; HUMK.nun 275 ve devamı maddeleri gereğince çözümü özel ve teknik bilgiyi gerektiren hallerde hakim bilirkişinin oy ve görüşünün alınmasına karar verir.Hükme dayanak yapılan bilirkişi raporunda dava konusu taşınmazın nitelikleri belirtilmiş ise de, ecrimisil miktarının tespitine yarayan somut ve özel nedenler gösterilmemiştir. Bilirkişiler, raporlarını hazırlarken raporun dayanağı olan somut ve özel nedenleri göstermek zorundadır.
+Ancak bu şekilde hazırlanan rapor Yargıtay denetimine elverişli olur ve hükme dayanak yapılabilir.Mahkemece, emsal kira sözleşmeleri istenmeli, gerekirse re'sen temin edilerek mahallinde yeniden keşif yapılarak, emsalle karşılaştırılarak, emsallerin dava konusu yer ile ayrı ayrı (konumu, çevresi, yüzölçümü, kira başlangıç tarihleri, kira süreleri, kullanım şekli) tüm nitelikleri karşılaştırılmalı, emsal kira bedellerinin niçin somut emsal olup olmadığı belirtilmelidir.
+
+## Yargıtay 5. HD 2012/455 K.
+
+......larda ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkide ......ların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, v...... emsal kira sözleşmesinin ibraz ettirilerek yalnız bu yönden mahallinde keşif yapılıp alınacak rapora göre hüküm kurmak gerekirken, ecrimisil yönünden geçersiz rapora göre hüküm kurulması,…
+
+## Yargıtay 5. HD 2011/20329 K.
+
+Ecrimisil bedeli tayin edilebilmesi için el atma nedeniyle davacının bu yeri kullanamamasından dolayı kazanç kaybına uğraması gerekmektedir. Bu itibarla, ecrimisil belirlenirken taşınmazın bulunduğu bölgedeki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan deliller sorulmak suretiyle tespit edilmesi, davacı tarafa emsal kira sözleşmeleri ibraz etmesi için süre verilmesi, emsal kira sözleşmelerinin ibrazı halinde ecrimisil bedelinin tesbiti için mahallinde yeniden oluşturulacak bilirkişi kurulu ile keşif yapılarak alınacak bilirkişi raporu doğrultusunda hüküm kurulması gerekirken, varsayıma dayanarak hesaplama yapan bilirkişi raporu esas alınarak karar verilmesi,…
+
+## Yargıtay 5. HD 2011/20096 K.
+
+Dava konusu taşınmaz arsa niteliğindedir. Bu itibarla, ecrimisil bedeli belirlenirken taşınmazın bulunduğu bölgedeki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, davacı tarafa, emsal kira sözleşmeleri ibraz etmesi için süre verilmesi, emsal kira sözleşmelerinin ibrazı halinde ecrimisil bedelinin tespiti için yeniden oluşturulacak bilirkişi kurulu ile mahallinde keşif yapılarak alınacak bilirkişi raporu doğrultusunda hüküm kurulması gerekirken, net gelire göre hesaplama yapan bilirkişi raporu esas alınarak karar verilmesi,…
+
+## Yargıtay 3. HD 2011/19936 K.
+
+Dava konusu taşınmazda taraflar murislerinin ölümü ile iştirak halinde malik olup, kural olarak intifadan men edilmedikçe birbirlerinden ecrimisil isteyemezler. Ecrimisil istenen taşınmazın kiraya verilerek taşınmazdan hukuksal semereler elde edilmesi halinde ise intifadan men koşulu aranmaz.Somut olayda davalının ikrarından, keşifte dinlenen tanıkların beyanlarından, dava konusu 1.kattaki taşınmazda oturan kiracının ve tarafların annesinin beyanından; ecrimisil talebine konu 1.kattaki taşınmazı davalının kiraya verdiği ve kiraları aldığı sabittir.Mahkemece, dava konusu taşınmazın kirada olduğu dönem için davacıların ecrimisil talebinin kabul edilmesi gerekirken, yazılı gerekçelerle talebinin reddi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
+
+## Yargıtay 3. HD 2011/19232 K.
+
+Yerleşmiş Yargıtay uygulamalarına göre kira esasına göre ecrimisil belirlenirken, taraflara varsa benzer yerlerle ilgili emsallerini sunması için süre verilmeli, emsal sözleşmeler dosyaya celbedilmeli, keşif esnasında da bilirkişilerce re’sen emsal araştırılmalı ve rayiç kiralar belirlenerek somut veriler toplandıktan sonra ecrimisil istenen ilk dönem kira bedeli belirlenip bu bedele ÜFE’nin tamamının yansıtılması suretiyle sonraki dönem ve toplam ecrimisil bedeli belirlenmelidir.
+
+## Yargıtay 3. HD 2011/19020 K.
+
+… Bilindiği gibi, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere, ecrimisil; (diğer bir deyişle işgal tazminatı) hak sahibinin kötüniyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih 22/4 sayılı İnançları Birleştirme Kararında “...fuzuli işgalin kiraya benzetilemeyeceği, haksız bir eylem sayılması gerektiği....bir zarar meydana gelirse bunun tazmin ettirileceği,...Medeni Kanunun (eski) 908.maddesi anlamında zilyedin faydalanmasından ... bir istem olduğu...” vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri, en çoğu ise tam gelir yoksunluğu karşılığı zarardır.
+
+Somut olayda; davalının, kiraladığı zemin kattaki asma katlı dükkanı, (bina projesinde bağımsız bölüm olarak gösterilmeyen) bodrum katla ilişkilendirerek (ekonomik fayda sağlamak amacıyla) birlikte kullandığı; buna karşılık, davacıların bu kullanım nedeniyle bir zararının doğduğu anlaşılmaktadır. Mahkemece, davalı tarafından yararlanılan ve haksız olarak kullanılan bu yerin, bodrum kat olup projede sığınak olarak yer alan ortak kullanım alanında kaldığı, dışarıya çıkış kapısının bulunmadığı, kiraya verilme ve gelir sağlama olanağı bulunan yerlerden olmadığından bahisle, ecrimisil talebinin reddine karar verilmiştir. …
+
+## Yargıtay 3. HD 2011/19017 K.
+
+İlke olarak, kira geliri üzerinden ecrimisil belirlenmesinde; taşınmazın dava konusu ilk dönemde mevcut haliyle serbest koşullarda getirebileceği kira parasının emsaller de değerlendirilerek saptanması, sonraki dönemler için ise bulunan bu miktara ...... artış oranının tamamı yansıtılmak suretiyle bulunacak miktardan az olmamak koşuluyla hesaplanacak ecrimisilin hüküm altına alınması gerekir.
+
+## Yargıtay 5. HD 2011/17442 K.
+
+… Ecrimisil hesabı yapılırken emsal kira sözleşmesi getirtilmiş ise de taşınmazın niteliğine ve kullanım şekline uygun bir sözleşme olmadığı gözetilmeksizin sözü edilen kira sözleşmesi örnek alınarak genel deyimlerle ecrimisil hesabı yapan bilirkişi raporuna göre karar verilmiştir.
+
+Bu itibarla, dava konusu taşınmazın niteliğine ve kullanım şekline uygun emsal kira sözleşmeleri de ibraz edildikten sonra, davalı tarafından işgal edilen yıllar için ecrimisil hesabı yapılması için bilirkişi kurulundan ek rapor alınarak sonucuna göre karar verilmesi gerekirken, eksik inceleme ile hüküm kurulması, …
+
+## Yargıtay 5. HD 2011/17337 K.
+
+Dava konusu taşınmazın arsa niteliğinde olduğu anlaşıldığına göre, ecrimisil belirlenirken taşınmazın bulunduğu bölgedeki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, davacı tarafa emsal kira sözleşmeleri ibraz etmesi için süre verilmesi, emsal kira sözleşmelerinin ibrazı halinde davacının taşınmaza malik olduğu tarih dikkate alınarak ecrimisil bedelinin tesbiti için mahallinde yeniden oluşturulacak bilirkişi kurulu ile keşif yapılarak alınacak bilirkişi raporu doğrultusunda hüküm kurulması gerekirken, taşınmazın tarla olarak kabulü ile net çayır gelirine göre ecrimisil hesabı yapılan geçersiz bilirkişi raporunun hükme esas alınması,…
+
+## Yargıtay 5. HD 2011/17334 K.
+
+Ecrimisil bedeli tayin edilebilmesi için el atma nedeniyle davacının bu yeri kullanamamasından dolayı kazanç kaybına uğraması gerekmektedir. Bu itibarla, ecrimisil belirlenirken taşınmazın bulunduğu bölgedeki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, davacı tarafa, emsal kira sözleşmeleri ibraz etmesi için süre verilmesi, emsal kira sözleşmelerinin ibrazı halinde ecrimisil bedelinin tesbiti için yeniden oluşturulacak bilirkişi kurulu ile mahallinde keşif yapılarak alınacak bilirkişi raporu doğrultusunda hüküm kurulması gerekirken, varsayıma dayanarak hesaplama yapan bilirkişi raporu esas alınarak karar verilmesi,…
+
+## Yargıtay 3. HD 2011/16843 K.
+
+… Kira esasına göre ecrimisil belirlenmesinde dava konusu taşınmazın niteliğine uygun emsal kira sözleşmelerinin ibrazı için taraflara süre verilmeli ve emsal sözleşmeler celbedilmeli ve keşif esnasında bilirkişilerce re'sen emsal araştırması yapılıp, rayiç belirlenip somut veriler toplandıktan sonra ecrimisil istenen ilk dönem aylık kira parası belirlenip bu bedele sonraki dönemin ÜFE'nin tamamı yansıtılmak suretiyle sonraki dönemler ve toplam ecrimisile hükmolunur.
+
+Somut olayada; yukarıda açıklanan ilke ve esaslar daireisinde deliller tam olarak toplanmamış, hükme esas alınan bilirkişi raporu soyut ve genel ifadelere dayalı olup hüküm kurmaya elverişli değildir. Davalı tarafın bu yöne ilişkin temyiz itirazlarının kabulu gerekmiştir. …
+
+## Yargıtay 5. HD 2011/15439 K.
+
+Taşınmaz arsa vasfında olup, ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkiideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyor iseler nasıl ve ne şekilde kiralandıkları hususunun taraflardan delilleri sorulmak suretiyle tesbit edilmesi varsa emsal kira sözleşmeleri ibraz ettirilerek yalnız bu yönden mahallinde keşif yapılıp alınacak bilirkişi raporu doğrultusunda hüküm kurulması gerekirken, hatalı yönteme dayanarak hesaplama yapan bilirkişi kurulu raporuna göre ecrimisil bedelinin tespiti,…
+
+## Yargıtay 5. HD 2011/15436 K.
+
+Taşınmaz arsa vasfında olup, ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkiideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenilen süre içinde kiraya verilip verilmedikleri, veriliyor iseler nasıl ve ne şekilde kiralandıkları hususunun taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmeleri ibraz ettirilerek alınacak bilirkişi raporu doğrultusunda hüküm kurulması gerekirken, soyut ifadelerle aylık kira bedeli belirleyen rapora göre eksik inceleme ile karar verilmesi,…
+
+## Yargıtay 5. HD 2011/14131 K.
+
+… 1-Taşınmaz arsa vasfındadır. Ecrimisile hükmedilmesi için taşınmazın bulunduğu mevkiideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içerisinde kiraya verilip verilmedikleri, veriliyor iseler nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi varsa emsal kira sözleşmeleri ibraz ettirilerek yalnız bu yönden mahallinde keşif yapılıp bilirkişi raporu sonucuna göre hüküm kurmak gerektiğinin düşünülmemesi,
+
+2-Davalı ... harçtan muaf olmasına rağmen aleyhine harca hükmedilmesi,
+
+3-Davacı dava konusu taşınmazda 270/7277 pay sahibi olmasına rağmen, taşınmazın tamamına malikmişcesine ecrimisil bedeline hükmedilmesi,
+
+Doğru görülmemiştir. …
+
+## Yargıtay 5. HD 2011/13507 K.
+
+… 2-Her ne kadar mahkemece dava konusu taşınmazın niteliğinin tarla olarak kabulüyle tarımsal faliyetlerin engellendiği ispatlanamadığından ecrimisil talebi reddedilmişse de, dosya içindeki Arnavutköy Belediye Başkanlığının 21.01.2011 tarihli cevabi yazısına göre dava konusu taşınmazın niteliği arsadır. Ancak, ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkiideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmediği, veriliyor ise nasıl ve ne şekilde kiralandıkları, taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmeleri ibraz ettirilerek yanlız bu yönden mahallinde keşif yapılıp bilirkişi raporuna göre hüküm gerektiğinin düşünülmemesi,
+
+Doğru görülmemiştir. …

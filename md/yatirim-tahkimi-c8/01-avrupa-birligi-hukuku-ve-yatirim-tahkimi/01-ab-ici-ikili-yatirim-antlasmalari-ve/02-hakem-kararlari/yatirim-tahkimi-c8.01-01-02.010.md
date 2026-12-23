@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "10/13"
-sira: "92-97"
+sira: "96-101"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c8.01-01-02.009.md"
 sonraki: "yatirim-tahkimi-c8.01-01-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 10/13 · sıra 92-97. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 10/13 · sıra 96-101. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, Procedural Order No. 3 (October 9, 2019) \[İngilizce]
 

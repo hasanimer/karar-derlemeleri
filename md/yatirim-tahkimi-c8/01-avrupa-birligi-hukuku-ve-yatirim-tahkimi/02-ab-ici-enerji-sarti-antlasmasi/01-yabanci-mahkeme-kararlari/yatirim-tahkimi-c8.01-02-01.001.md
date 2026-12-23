@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-02-01"
 parca: "1/2"
-sira: "117-130"
+sira: "121-134"
 karar_sayisi: 14
 sonraki: "yatirim-tahkimi-c8.01-02-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › B. YABANCI MAHKEME KARARLARI · parça 1/2 · sıra 117-130. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › B. YABANCI MAHKEME KARARLARI · parça 1/2 · sıra 121-134. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## NextEra Energy v. Spain, Judgment of the High Court of Singapore, 2026 SGHC 43 (February 24, 2026) \[İngilizce]
 

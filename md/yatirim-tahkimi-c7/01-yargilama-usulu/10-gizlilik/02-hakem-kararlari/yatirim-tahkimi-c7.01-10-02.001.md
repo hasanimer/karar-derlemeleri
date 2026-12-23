@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "1/34"
-sira: "1738-1751"
+sira: "1774-1787"
 karar_sayisi: 14
 sonraki: "yatirim-tahkimi-c7.01-10-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 1/34 · sıra 1738-1751. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 1/34 · sıra 1774-1787. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Alberta Petroleum Marketing Commission v. United States of America, ICSID Case No. UNCT/23/4, Award (October 30, 2026) \[İngilizce]
 

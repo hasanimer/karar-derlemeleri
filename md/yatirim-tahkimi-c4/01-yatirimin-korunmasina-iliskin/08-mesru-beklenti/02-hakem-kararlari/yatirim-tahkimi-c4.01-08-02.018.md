@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "18/29"
-sira: "1087-1091"
+sira: "1095-1099"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c4.01-08-02.017.md"
 sonraki: "yatirim-tahkimi-c4.01-08-02.019.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 18/29 · sıra 1087-1091. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 18/29 · sıra 1095-1099. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Award (June 15, 2018) \[İngilizce]
 

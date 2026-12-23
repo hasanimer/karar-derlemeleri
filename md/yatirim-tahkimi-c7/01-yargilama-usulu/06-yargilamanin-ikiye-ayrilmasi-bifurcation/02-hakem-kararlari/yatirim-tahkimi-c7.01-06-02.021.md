@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "21/29"
-sira: "857-868"
-karar_sayisi: 12
+sira: "880-892"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-06-02.020.md"
 sonraki: "yatirim-tahkimi-c7.01-06-02.022.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 21/29 · sıra 857-868. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 21/29 · sıra 880-892. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Procedural Order No. 2 (March 6, 2019) \[İspanyolca]
 
@@ -102,7 +102,7 @@ The Claimants filed the First Witness Statement of David Anderson dated 5 May 20
 
 23\. On 23 May 2016, the Respondent submitted to the Tribunal that the Claimants had not filed any expert evidence with respect to the quantum along with the Memorial pleading. As a result, the Respondent requested the Tribunal to consider quantum in a separate phase of the proceeding, after a merits phase. On 26 May 2016, the Claimants indicated that while they were open to quantum being considered in a separate phase of the proceeding, they requested the Tribunal to defer its decision on the issue of quantum until a decision was made on possible bifurcation of jurisdiction from merits. The Tribunal agreed, and, on 6 June 2016, issued Procedural Order No. 3 (“PO No. 3”) modifying the procedural calendar accordingly.
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Procedural Order No. 3 (August 15, 2018) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Procedural Order No. 3 (August 15, 2018) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

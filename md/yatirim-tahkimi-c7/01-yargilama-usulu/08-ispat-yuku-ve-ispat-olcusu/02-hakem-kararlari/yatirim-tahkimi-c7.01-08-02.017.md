@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "17/17"
-sira: "1681-1684"
+sira: "1716-1719"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c7.01-08-02.016.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 17/17 · sıra 1681-1684. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 17/17 · sıra 1716-1719. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Amco Asia Corporation and others v. Republic of Indonesia, ICSID Case No. ARB/81/1, Decision on Jurisdiction (May 10, 1988) \[İngilizce]
 

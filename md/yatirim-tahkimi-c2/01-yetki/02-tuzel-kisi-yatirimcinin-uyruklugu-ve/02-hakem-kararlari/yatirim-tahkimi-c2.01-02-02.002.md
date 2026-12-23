@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "2/18"
-sira: "60-74"
+sira: "61-75"
 karar_sayisi: 15
 onceki: "yatirim-tahkimi-c2.01-02-02.001.md"
 sonraki: "yatirim-tahkimi-c2.01-02-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 2/18 · sıra 60-74. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 2/18 · sıra 61-75. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Annulment (January 22, 2025) \[İngilizce]
 

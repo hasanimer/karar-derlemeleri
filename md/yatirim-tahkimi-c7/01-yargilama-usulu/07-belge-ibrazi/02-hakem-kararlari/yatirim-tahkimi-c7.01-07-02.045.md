@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "45/50"
-sira: "1443-1452"
+sira: "1473-1482"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-07-02.044.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.046.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 45/50 · sıra 1443-1452. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 45/50 · sıra 1473-1482. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Apotex Holdings Inc. and Apotex Inc. v. United States of America, ICSID Case No. ARB(AF)/12/1, Procedural Order Concerning Production of Documents (July 5, 2013) \[İngilizce]
 

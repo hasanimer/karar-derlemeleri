@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "14/34"
-sira: "1880-1886"
-karar_sayisi: 7
+sira: "1917-1924"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c7.01-10-02.013.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.015.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 14/34 · sıra 1880-1886. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 14/34 · sıra 1917-1924. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Huawei Technologies Co., Ltd. v. Kingdom of Sweden, ICSID Case No. ARB/22/2, Procedural Order No. 2 (September 26, 2022) \[İngilizce]
 
@@ -39,7 +39,7 @@ Deemed as such by agreement of the Parties; ii.Confidential business information
 Within 30 days from such notice, the other Party may raise reasoned objections to the requested protection and: i. If no objections are raised, ICSID will publish the document at issue with the requested redactions. ii.If objections are raised, the Parties shall confer and seek to resolve the issue by agreement within 15 days. If the Parties reach an agreement, ICSID will publish the document at issue with the agreed redactions. The Parties shall cooperate in good faith in resolving any objections and it is the Tribunal’s expectation that disputes will only be referred to it in exceptional circumstances. iii.If objections remain unresolved, the disputed redaction requests and the objections thereto shall be submitted to the Tribunal in the form of the Transparency Schedule set out in Annex 2 to Procedural Order No. 2 (in both .docx and .pdf). iv.The Tribunal will then decide whether the identified information is to be protected and ICSID will publish the Award, decision or order with any redactions agreed by the Parties or decided by the Tribunal. 11.
 If the Parties agree to publish materials addressed in Sections B, E and F above, the Tribunal will give directions on the process to determine whether information contained in those materials must be protected from disclosure. ANNEX 2 OF PROCEDURAL ORDER NO.2 TRANSPARENCY SCHEDULE \[insert Party]’s Request \[1] Information sought to be protected Legal basis for protection Comments Reply by opposing Party Decision …
 
-**ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Recommendation in Respect of the Proposal for the Disqualification of Judge Dominique Hascher and Professor Diego Fernández Arroyo (September 16, 2022) \[İngilizce]:**
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Recommendation in Respect of the Proposal for the Disqualification of Judge Dominique Hascher and Professor Diego Fernández Arroyo (September 16, 2022) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/
 

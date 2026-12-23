@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "2/2"
-sira: "669-676"
+sira: "688-695"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c3.01-09-02.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IX. DERDESTLİK VE PARALEL YARGILAMALAR › C. HAKEM KARARLARI · parça 2/2 · sıra 669-676. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IX. DERDESTLİK VE PARALEL YARGILAMALAR › C. HAKEM KARARLARI · parça 2/2 · sıra 688-695. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Partial Award on Jurisdiction (July 15, 2020) \[İngilizce]
 

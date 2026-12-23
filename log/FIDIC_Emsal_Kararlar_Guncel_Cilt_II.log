@@ -1,0 +1,540 @@
+Dosya        : FIDIC_Emsal_Kararlar_Guncel_Cilt_II.pdf
+Sayfa        : 249 (incelenen: 3–249) | Üretici: LibreOffice 24.2 | Başlık: FIDIC Sözleşmelerine İlişkin Emsal Kararlar – Cilt II
+Metin        : sayfa başına ortanca 3398 karakter; yalnız görselden oluşan sayfa: 0/247
+Yer imi      : 20 (ilki s. 3: HAKEM KARARLARI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×247
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: HAKEM KARARLARI
+      13b → 2 [yer imi] |     22 | s.3: I. UYUŞMAZLIK KURULU (DAB/DAAB) KARARLARININ
+    11.5b → 3 |    716 | s.3: ICC, Acciona Construcción S.A. ve diğerleri v Municipio del 
+Paragraf     : satır sonu boşluk %89, sağ kenara dayanan %90 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/FIDIC_Emsal_Kararlar_Guncel_Cilt_II/FIDIC_Emsal_Kararlar_Guncel_Cilt_II.md (0.9 MB)
+Sayfa aralığı: 3–249
+Başlıklar    : h1: 1, h2: 19, h3: 491 | paragraf: 982 | liste maddesi: 0 | aralıktaki yer imi: 20
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 247, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×247
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–249
+Karakter (boşluksuz) : PDF 701230 | MD 701230
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 247 satır / 2860 karakter
+  üst/altbilgi: 'Sayfa # / #'×247
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+11	3	KUNYE	7	ICC, Acciona Construcción S.A. ve diğerleri v Municipio del Distrito Metropolitano de Quito, ICC Dava No. 28376/AJP, nihai hakem kararı, 26.02.2026 \[İspanyolca]
+13	3	ALT	0	*Orijinal metin (İspanyolca*)
+17	3	ALT	0	*Türkçe çevirisi*
+21	3	KUNYE	7	ICSID, Sacyr S.A. v Panama Cumhuriyeti, ICSID Dava No. UNCT/18/6, hakem kararı, 31.10.2025 \[İngilizce]
+23	3	ALT	0	*Orijinal metin (İngilizce*)
+35	3	ALT	0	*Türkçe çevirisi*
+47	3	KUNYE	7	ICC, JV Copri Construction Enterprises W.L.L. ve diğerleri v Albanian Road Authority, ICC Dava No. 23998/MHM/HBH (C-24011/MHM/HBH), nihai hakem kararı, 01.09.2020 \[İngilizce]
+49	3	ALT	0	*Orijinal metin (İngilizce*)
+53	3	ALT	0	*Türkçe çevirisi*
+57	3	KUNYE	7	ICC, Grupo Unidos por el Canal S.A. ve diğerleri v Autoridad del Canal de Panamá (V – avans ödemeleri), ICC Dava No. 22588/ASM/JPA, nihai hakem kararı, 10.12.2018 \[İngilizce]
+59	3	ALT	0	*Orijinal metin (İngilizce*)
+63	3	ALT	0	*Türkçe çevirisi*
+67	3	KUNYE	7	ICC, Grupo Unidos por el Canal S.A. ve diğerleri v Autoridad del Canal de Panamá (I – Pasifik Girişi Batardosu), ICC Dava No. 19962/ASM, nihai hakem kararı, 25.07.2017 \[İngilizce]
+69	3	ALT	0	*Orijinal metin (İngilizce*)
+73	3	ALT	0	*Türkçe çevirisi*
+77	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Ministry of Communications and Transport of Bosnia and Herzegovina, PCA Dava No. 2014-25, nihai hakem kararı, 24.07.2017 \[İngilizce]
+79	3	ALT	0	*Orijinal metin (İngilizce*)
+83	3	ALT	0	*Türkçe çevirisi*
+87	3	KUNYE	7	Romanya Ticaret ve Sanayi Odası nezdindeki Uluslararası Ticari Tahkim Divanı, Strabag AG ve Straco Grup SRL v Compania Naţională de Administrare a Infrastructurii Rutiere S.A., Dosya No. 173/2016, hakem kararı, 25.04.2017 \[Rumence]
+89	3	ALT	0	*Orijinal metin (Rumence*)
+93	3	ALT	0	*Türkçe çevirisi*
+97	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Bosna-Hersek İletişim ve Ulaştırma Bakanlığı, PCA Dava No. 2014-25, ön aşamaya ilişkin hakem kararı, 26.11.2015 \[İngilizce]
+99	3	ALT	0	*Orijinal metin (İngilizce*)
+107	3	ALT	0	*Türkçe çevirisi*
+115	3	KUNYE	7	ICSID, Salini Costruttori S.p.A. ve Italstrade S.p.A. v Ürdün Haşimi Krallığı, ICSID Dava No. ARB/02/13, 2002 \[İngilizce]
+117	3	ALT	0	*Orijinal metin (İngilizce*)
+121	3	ALT	0	*Türkçe çevirisi*
+127	3	KUNYE	7	ICC, Micheletti Company Limited v Ministry of Youth and Sports of Ghana, ICC Dava No. 27732/CPB, kısmi hakem kararı, 08.03.2024 \[İngilizce]
+129	3	ALT	0	*Orijinal metin (İngilizce*)
+133	3	ALT	0	*Türkçe çevirisi*
+137	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Bosna-Hersek İletişim ve Ulaştırma Bakanlığı, PCA Dava No. 2014-25, ön aşamaya ilişkin hakem kararı, 26.11.2015 \[İngilizce]
+139	3	ALT	0	*Orijinal metin (İngilizce*)
+143	3	ALT	0	*Türkçe çevirisi*
+149	3	KUNYE	7	Kigali Uluslararası Tahkim Merkezi (KIAC), Davacı v Davalı, nihai hakem kararı, 2025 \[İngilizce]
+151	3	ALT	0	*Orijinal metin (İngilizce*)
+163	3	ALT	0	*Türkçe çevirisi*
+175	3	KUNYE	7	ICC, Cardno Middle East Ltd v Central Bank of Iraq, ICC Dava No. 26290/AYZ/ELU, nihai hakem kararı, 26.02.2023 \[İngilizce]
+177	3	ALT	0	*Orijinal metin (İngilizce*)
+189	3	ALT	0	*Türkçe çevirisi*
+201	3	KUNYE	7	ICC, Serviam S.A. Sucursal Paraguay v Ministerio de Obras Públicas y Comunicaciones (Paraguay), ICC Dava No. 25027/JPA/AJP, nihai hakem kararı, 31.12.2022 \[İspanyolca]
+203	3	ALT	0	*Orijinal metin (İspanyolca*)
+207	3	ALT	0	*Türkçe çevirisi*
+211	3	KUNYE	7	Lübnan Tahkim ve Arabuluculuk Merkezi (LAMC), Davacı v Davalı, LAMC Dava No. 146/M, nihai hakem kararı, 28.02.2021 \[İngilizce]
+213	3	ALT	0	*Orijinal metin (İngilizce*)
+225	3	ALT	0	*Türkçe çevirisi*
+237	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+239	3	ALT	0	*Orijinal metin (İngilizce*)
+243	3	ALT	0	*Türkçe çevirisi*
+247	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+249	3	ALT	0	*Orijinal metin (İngilizce*)
+253	3	ALT	0	*Türkçe çevirisi*
+257	3	KUNYE	7	ICC, Grupo Unidos por el Canal S.A. ve diğerleri v Autoridad del Canal de Panamá (I – Pasifik Girişi Batardosu), ICC Dava No. 19962/ASM, nihai hakem kararı, 25.07.2017 \[İngilizce]
+259	3	ALT	0	*Orijinal metin (İngilizce*)
+263	3	ALT	0	*Türkçe çevirisi*
+267	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Bosna-Hersek İletişim ve Ulaştırma Bakanlığı, PCA Dava No. 2014-25, ön aşamaya ilişkin hakem kararı, 26.11.2015 \[İngilizce]
+269	3	ALT	0	*Orijinal metin (İngilizce*)
+283	3	ALT	0	*Türkçe çevirisi*
+295	0	KUNYE	7	Kahire Bölgesel Uluslararası Ticari Tahkim Merkezi (CRCICA), Consolidated Contractors International Co. S.A.L. ve Orascom Construction Industries Co. S.A.E. v Golden Pyramids Plaza Co. S.A.E., CRCICA Dava No. 467/2006, hakem kararı, 17.12.2014 \[İngilizce]
+297	3	ALT	0	*Orijinal metin (İngilizce*)
+301	3	ALT	0	*Türkçe çevirisi*
+305	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+307	3	ALT	0	*Orijinal metin (İngilizce*)
+319	3	ALT	0	*Türkçe çevirisi*
+333	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]
+335	3	ALT	0	*Orijinal metin (İngilizce*)
+339	3	ALT	0	*Türkçe çevirisi*
+343	3	KUNYE	7	ICSID, Salini Costruttori S.p.A. ve Italstrade S.p.A. v Ürdün Haşimi Krallığı, ICSID Dava No. ARB/02/13, 2002 \[İngilizce]
+345	3	ALT	0	*Orijinal metin (İngilizce*)
+357	3	ALT	0	*Türkçe çevirisi*
+371	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, nihai hakem kararı, 02.11.2025 \[İngilizce]
+373	3	ALT	0	*Orijinal metin (İngilizce*)
+385	3	ALT	0	*Türkçe çevirisi*
+397	3	KUNYE	7	ICC, Cardno Middle East Ltd v Central Bank of Iraq, ICC Dava No. 26290/AYZ/ELU, nihai hakem kararı, 26.02.2023 \[İngilizce]
+399	3	ALT	0	*Orijinal metin (İngilizce*)
+411	3	ALT	0	*Türkçe çevirisi*
+423	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, kısmi hakem kararı, 18.11.2022 \[İngilizce]
+425	3	ALT	0	*Orijinal metin (İngilizce*)
+437	3	ALT	0	*Türkçe çevirisi*
+449	3	KUNYE	7	Lübnan Tahkim ve Arabuluculuk Merkezi (LAMC), Davacı v Davalı, LAMC Dava No. 146/M, nihai hakem kararı, 28.02.2021 \[İngilizce]
+451	3	ALT	0	*Orijinal metin (İngilizce*)
+455	3	ALT	0	*Türkçe çevirisi*
+459	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+461	3	ALT	0	*Orijinal metin (İngilizce*)
+469	3	ALT	0	*Türkçe çevirisi*
+477	3	KUNYE	7	ICC, Grupo Unidos por el Canal S.A. ve diğerleri v Autoridad del Canal de Panamá (I – Pasifik Girişi Batardosu), ICC Dava No. 19962/ASM, nihai hakem kararı, 25.07.2017 \[İngilizce]
+479	3	ALT	0	*Orijinal metin (İngilizce*)
+491	3	ALT	0	*Türkçe çevirisi*
+503	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Bosna-Hersek İletişim ve Ulaştırma Bakanlığı, PCA Dava No. 2014-25, ön aşamaya ilişkin hakem kararı, 26.11.2015 \[İngilizce]
+505	3	ALT	0	*Orijinal metin (İngilizce*)
+509	3	ALT	0	*Türkçe çevirisi*
+513	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+515	3	ALT	0	*Orijinal metin (İngilizce*)
+527	3	ALT	0	*Türkçe çevirisi*
+539	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]
+541	3	ALT	0	*Orijinal metin (İngilizce*)
+545	3	ALT	0	*Türkçe çevirisi*
+549	3	KUNYE	7	ICSID, ATA Construction, Industrial and Trading Company v Ürdün Haşimi Krallığı, ICSID Dava No. ARB/08/2, yorum ve geçici tedbir talebine ilişkin karar, 07.03.2011 \[İngilizce]
+551	3	ALT	0	*Orijinal metin (İngilizce*)
+565	3	ALT	0	*Türkçe çevirisi*
+581	3	KUNYE	7	ICSID, ATA Construction, Industrial and Trading Company v Ürdün Haşimi Krallığı, ICSID Dava No. ARB/08/2, hakem kararı, 18.05.2010 \[İngilizce]
+583	3	ALT	0	*Orijinal metin (İngilizce*)
+595	3	ALT	0	*Türkçe çevirisi*
+607	3	KUNYE	7	ICC, Sonera Holding B.V. v Çukurova Holding A.Ş., ICC Dava No. 13856/AVH/EC/GZ, kısmi hakem kararı, 15.01.2007 \[İngilizce]
+609	3	ALT	0	*Orijinal metin (İngilizce*)
+613	3	ALT	0	*Türkçe çevirisi*
+617	3	KUNYE	7	ICC, CPConstruction Pioneers Baugesellschaft Anstalt v Gana Hükümeti, ICC Dava No. 12048/DB/EC, kısmi hakem kararı, 22.12.2003 \[İngilizce]
+619	3	ALT	0	*Orijinal metin (İngilizce*)
+633	3	ALT	0	*Türkçe çevirisi*
+645	3	KUNYE	7	Ad hoc Hakem Heyeti, Hochtief AG ve Consolidated Contractors Company Joint Venture v Lübnan Cumhuriyeti, kısmi hakem kararı (Kısım 1), 02.05.2002 \[İngilizce]
+647	3	ALT	0	*Orijinal metin (İngilizce*)
+655	3	ALT	0	*Türkçe çevirisi*
+665	3	KUNYE	7	ICSID, Sacyr S.A. v Panama Cumhuriyeti, ICSID Dava No. UNCT/18/6, hakem kararı, 31.10.2025 \[İngilizce]
+667	3	ALT	0	*Orijinal metin (İngilizce*)
+671	3	ALT	0	*Türkçe çevirisi*
+675	3	KUNYE	7	ICC, Cardno Middle East Ltd v Central Bank of Iraq, ICC Dava No. 26290/AYZ/ELU, nihai hakem kararı, 26.02.2023 \[İngilizce]
+677	3	ALT	0	*Orijinal metin (İngilizce*)
+685	3	ALT	0	*Türkçe çevirisi*
+693	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+695	3	ALT	0	*Orijinal metin (İngilizce*)
+707	3	ALT	0	*Türkçe çevirisi*
+719	3	KUNYE	7	ICSID, ATA Construction, Industrial and Trading Company v Ürdün Haşimi Krallığı, ICSID Dava No. ARB/08/2, yorum ve geçici tedbir talebine ilişkin karar, 07.03.2011 \[İngilizce]
+721	3	ALT	0	*Orijinal metin (İngilizce*)
+727	3	ALT	0	*Türkçe çevirisi*
+733	3	KUNYE	7	ICSID, ATA Construction, Industrial and Trading Company v Ürdün Haşimi Krallığı, ICSID Dava No. ARB/08/2, hakem kararı, 18.05.2010 \[İngilizce]
+735	3	ALT	0	*Orijinal metin (İngilizce*)
+747	3	ALT	0	*Türkçe çevirisi*
+759	3	KUNYE	7	ICSID, Bayındır İnşaat Turizm Ticaret ve Sanayi A.Ş. v Pakistan İslam Cumhuriyeti, ICSID Dava No. ARB/03/29, hakem kararı, 27.08.2009 \[İngilizce]
+761	3	ALT	0	*Orijinal metin (İngilizce*)
+765	3	ALT	0	*Türkçe çevirisi*
+769	3	KUNYE	7	ICC, CPConstruction Pioneers Baugesellschaft Anstalt v Gana Hükümeti, ICC Dava No. 12048/DB/EC, kısmi hakem kararı, 22.12.2003 \[İngilizce]
+771	3	ALT	0	*Orijinal metin (İngilizce*)
+779	3	ALT	0	*Türkçe çevirisi*
+789	3	KUNYE	7	Singapur Uluslararası Tahkim Merkezi (SIAC), JSC Power Machines v Vietnam Oil and Gas Group ve PetroVietnam Technical Service Corporation, SIAC Dava No. ARB274/19/AB, nihai hakem kararı, 30.11.2023 \[İngilizce]
+791	3	ALT	0	*Orijinal metin (İngilizce*)
+795	3	ALT	0	*Türkçe çevirisi*
+799	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+801	3	ALT	0	*Orijinal metin (İngilizce*)
+809	3	ALT	0	*Türkçe çevirisi*
+817	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+819	3	ALT	0	*Orijinal metin (İngilizce*)
+831	3	ALT	0	*Türkçe çevirisi*
+843	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+845	3	ALT	0	*Orijinal metin (İngilizce*)
+857	3	ALT	0	*Türkçe çevirisi*
+869	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Bosna-Hersek İletişim ve Ulaştırma Bakanlığı, PCA Dava No. 2014-25, ön aşamaya ilişkin hakem kararı, 26.11.2015 \[İngilizce]
+871	3	ALT	0	*Orijinal metin (İngilizce*)
+881	3	ALT	0	*Türkçe çevirisi*
+891	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+893	3	ALT	0	*Orijinal metin (İngilizce*)
+905	3	ALT	0	*Türkçe çevirisi*
+917	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]
+919	3	ALT	0	*Orijinal metin (İngilizce*)
+927	3	ALT	0	*Türkçe çevirisi*
+937	3	KUNYE	7	Ad hoc Hakem Heyeti, Hochtief AG ve Consolidated Contractors Company Joint Venture v Lübnan Cumhuriyeti, kısmi hakem kararı (Kısım 1), 02.05.2002 \[İngilizce]
+939	3	ALT	0	*Orijinal metin (İngilizce*)
+951	3	ALT	0	*Türkçe çevirisi*
+963	3	KUNYE	7	ICC, Impresa Castelli Costruzioni Edilizie S.p.A. v State of Kuwait, ICC Dava No. 5403/RP/BGD, hakem kararı, 24.07.1987 \[İngilizce]
+965	3	ALT	0	*Orijinal metin (İngilizce*)
+969	3	ALT	0	*Türkçe çevirisi*
+975	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, nihai hakem kararı, 02.11.2025 \[İngilizce]
+977	3	ALT	0	*Orijinal metin (İngilizce*)
+985	3	ALT	0	*Türkçe çevirisi*
+993	3	KUNYE	7	Lübnan Tahkim ve Arabuluculuk Merkezi (LAMC), Davacı v Davalı, LAMC Dava No. 146/M, nihai hakem kararı, 28.02.2021 \[İngilizce]
+995	3	ALT	0	*Orijinal metin (İngilizce*)
+1005	3	ALT	0	*Türkçe çevirisi*
+1013	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+1015	3	ALT	0	*Orijinal metin (İngilizce*)
+1019	3	ALT	0	*Türkçe çevirisi*
+1023	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+1025	3	ALT	0	*Orijinal metin (İngilizce*)
+1029	3	ALT	0	*Türkçe çevirisi*
+1033	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+1035	3	ALT	0	*Orijinal metin (İngilizce*)
+1039	3	ALT	0	*Türkçe çevirisi*
+1043	3	KUNYE	7	ICC, G.P. Zachariades Overseas Ltd v Arcapita Bank B.S.C., ICC Dava No. 17855/ARP/MD/TO, nihai hakem kararı, 21.10.2013 \[İngilizce]
+1045	3	ALT	0	*Orijinal metin (İngilizce*)
+1057	3	ALT	0	*Türkçe çevirisi*
+1071	3	KUNYE	7	Uluslararası Uyuşmazlık Çözüm Merkezi (ICDR), BSC v The Louis Berger Group, ICDR Dava No. 50-110-T-00415-11, nihai hakem kararı, 11.10.2013 \[İngilizce]
+1073	3	ALT	0	*Orijinal metin (İngilizce*)
+1077	3	ALT	0	*Türkçe çevirisi*
+1081	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+1083	3	ALT	0	*Orijinal metin (İngilizce*)
+1095	3	ALT	0	*Türkçe çevirisi*
+1107	3	KUNYE	7	Ad hoc Hakem Heyeti, Hochtief AG ve Consolidated Contractors Company Joint Venture v Lübnan Cumhuriyeti, kısmi hakem kararı (Kısım 1), 02.05.2002 \[İngilizce]
+1109	3	ALT	0	*Orijinal metin (İngilizce*)
+1117	3	ALT	0	*Türkçe çevirisi*
+1127	3	KUNYE	7	ICSID, Sacyr S.A. v Panama Cumhuriyeti, ICSID Dava No. UNCT/18/6, hakem kararı, 31.10.2025 \[İngilizce]
+1129	3	ALT	0	*Orijinal metin (İngilizce*)
+1137	3	ALT	0	*Türkçe çevirisi*
+1145	3	KUNYE	7	Lübnan Tahkim ve Arabuluculuk Merkezi (LAMC), Davacı v Davalı, LAMC Dava No. 146/M, nihai hakem kararı, 28.02.2021 \[İngilizce]
+1147	3	ALT	0	*Orijinal metin (İngilizce*)
+1161	3	ALT	0	*Türkçe çevirisi*
+1175	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+1177	3	ALT	0	*Orijinal metin (İngilizce*)
+1189	3	ALT	0	*Türkçe çevirisi*
+1201	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+1203	3	ALT	0	*Orijinal metin (İngilizce*)
+1207	3	ALT	0	*Türkçe çevirisi*
+1211	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]: *Orijinal metin (İngilizce*)
+1219	3	ALT	0	*Türkçe çevirisi*
+1229	3	KUNYE	7	Ad hoc Hakem Heyeti, Hochtief AG ve Consolidated Contractors Company Joint Venture v Lübnan Cumhuriyeti, kısmi hakem kararı (Kısım 1), 02.05.2002 \[İngilizce]
+1231	3	ALT	0	*Orijinal metin (İngilizce*)
+1239	3	ALT	0	*Türkçe çevirisi*
+1249	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, nihai hakem kararı, 02.11.2025 \[İngilizce]
+1251	3	ALT	0	*Orijinal metin (İngilizce*)
+1255	3	ALT	0	*Türkçe çevirisi*
+1259	3	KUNYE	7	Kigali Uluslararası Tahkim Merkezi (KIAC), Davacı v Davalı, nihai hakem kararı, 2025 \[İngilizce]
+1261	3	ALT	0	*Orijinal metin (İngilizce*)
+1271	3	ALT	0	*Türkçe çevirisi*
+1281	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Olive Group FZ-LLC v Afghanistan Civil Aviation Authority, PCA Dava No. 2021-34, nihai hakem kararı, 28.11.2023 \[İngilizce]
+1283	3	ALT	0	*Orijinal metin (İngilizce*)
+1291	3	ALT	0	*Türkçe çevirisi*
+1299	3	KUNYE	7	ICC, Cardno Middle East Ltd v Central Bank of Iraq, ICC Dava No. 26290/AYZ/ELU, nihai hakem kararı, 26.02.2023 \[İngilizce]
+1301	3	ALT	0	*Orijinal metin (İngilizce*)
+1305	3	ALT	0	*Türkçe çevirisi*
+1309	3	KUNYE	7	Lübnan Tahkim ve Arabuluculuk Merkezi (LAMC), Davacı v Davalı, LAMC Dava No. 146/M, nihai hakem kararı, 28.02.2021 \[İngilizce]
+1311	3	ALT	0	*Orijinal metin (İngilizce*)
+1323	3	ALT	0	*Türkçe çevirisi*
+1335	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+1337	3	ALT	0	*Orijinal metin (İngilizce*)
+1349	3	ALT	0	*Türkçe çevirisi*
+1361	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+1363	3	ALT	0	*Orijinal metin (İngilizce*)
+1369	3	ALT	0	*Türkçe çevirisi*
+1373	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), Noarco S.A. v Sociedad Aeroportuaria de la Costa S.A. (SACSA), hakem kararı, 18.04.2017 \[İspanyolca]
+1375	3	ALT	0	*Orijinal metin (İspanyolca*)
+1381	3	ALT	0	*Türkçe çevirisi*
+1387	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+1389	3	ALT	0	*Orijinal metin (İngilizce*)
+1401	3	ALT	0	*Türkçe çevirisi*
+1413	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+1415	3	ALT	0	*Orijinal metin (İngilizce*)
+1423	3	ALT	0	*Türkçe çevirisi*
+1431	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]
+1433	3	ALT	0	*Orijinal metin (İngilizce*)
+1441	3	ALT	0	*Türkçe çevirisi*
+1449	3	KUNYE	7	ICSID, Bayındır İnşaat Turizm Ticaret ve Sanayi A.Ş. v Pakistan İslam Cumhuriyeti, ICSID Dava No. ARB/03/29, hakem kararı, 27.08.2009 \[İngilizce]
+1451	3	ALT	0	*Orijinal metin (İngilizce*)
+1463	3	ALT	0	*Türkçe çevirisi*
+1475	3	KUNYE	7	Ad hoc Hakem Heyeti, Hochtief AG ve Consolidated Contractors Company Joint Venture v Lübnan Cumhuriyeti, kısmi hakem kararı (Kısım 1), 02.05.2002 \[İngilizce]
+1477	3	ALT	0	*Orijinal metin (İngilizce*)
+1489	3	ALT	0	*Türkçe çevirisi*
+1503	3	KUNYE	7	Kigali Uluslararası Tahkim Merkezi (KIAC), Davacı v Davalı, nihai hakem kararı, 2025 \[İngilizce]
+1505	3	ALT	0	*Orijinal metin (İngilizce*)
+1513	3	ALT	0	*Türkçe çevirisi*
+1521	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Olive Group FZ-LLC v Afghanistan Civil Aviation Authority, PCA Dava No. 2021-34, nihai hakem kararı, 28.11.2023 \[İngilizce]
+1523	3	ALT	0	*Orijinal metin (İngilizce*)
+1531	3	ALT	0	*Türkçe çevirisi*
+1539	3	KUNYE	7	Lübnan Tahkim ve Arabuluculuk Merkezi (LAMC), Davacı v Davalı, LAMC Dava No. 146/M, nihai hakem kararı, 28.02.2021 \[İngilizce]
+1541	3	ALT	0	*Orijinal metin (İngilizce*)
+1553	3	ALT	0	*Türkçe çevirisi*
+1565	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+1567	3	ALT	0	*Orijinal metin (İngilizce*)
+1575	3	ALT	0	*Türkçe çevirisi*
+1583	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+1585	3	ALT	0	*Orijinal metin (İngilizce*)
+1593	3	ALT	0	*Türkçe çevirisi*
+1601	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]
+1603	3	ALT	0	*Orijinal metin (İngilizce*)
+1611	3	ALT	0	*Türkçe çevirisi*
+1619	3	KUNYE	7	ICSID, Bayındır İnşaat Turizm Ticaret ve Sanayi A.Ş. v Pakistan İslam Cumhuriyeti, ICSID Dava No. ARB/03/29, hakem kararı, 27.08.2009 \[İngilizce]: *Orijinal metin (İngilizce*)
+1623	3	ALT	0	*Türkçe çevirisi*
+1627	3	KUNYE	7	Ad hoc Hakem Heyeti, Hochtief AG ve Consolidated Contractors Company Joint Venture v Lübnan Cumhuriyeti, kısmi hakem kararı (Kısım 1), 02.05.2002 \[İngilizce]
+1629	3	ALT	0	*Orijinal metin (İngilizce*)
+1637	3	ALT	0	*Türkçe çevirisi*
+1647	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, nihai hakem kararı, 02.11.2025 \[İngilizce]
+1649	3	ALT	0	*Orijinal metin (İngilizce*)
+1653	3	ALT	0	*Türkçe çevirisi*
+1657	3	KUNYE	7	ICSID, Sacyr S.A. v Panama Cumhuriyeti, ICSID Dava No. UNCT/18/6, hakem kararı, 31.10.2025 \[İngilizce]
+1659	3	ALT	0	*Orijinal metin (İngilizce*)
+1665	3	ALT	0	*Türkçe çevirisi*
+1669	3	KUNYE	7	Londra Uluslararası Tahkim Divanı (LCIA), Omega Construcciones Industriales v Comisión Federal de Electricidad, LCIA Dava No. 163471, nihai hakem kararı, 22.06.2020 \[İngilizce]
+1671	3	ALT	0	*Orijinal metin (İngilizce*)
+1677	3	ALT	0	*Türkçe çevirisi*
+1681	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+1683	3	ALT	0	*Orijinal metin (İngilizce*)
+1691	3	ALT	0	*Türkçe çevirisi*
+1699	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+1701	3	ALT	0	*Orijinal metin (İngilizce*)
+1705	3	ALT	0	*Türkçe çevirisi*
+1709	3	KUNYE	7	ICC, Grupo Unidos por el Canal S.A. ve diğerleri v Autoridad del Canal de Panamá (I – Pasifik Girişi Batardosu), ICC Dava No. 19962/ASM, nihai hakem kararı, 25.07.2017 \[İngilizce]
+1711	3	ALT	0	*Orijinal metin (İngilizce*)
+1725	3	ALT	0	*Türkçe çevirisi*
+1729	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+1731	3	ALT	0	*Orijinal metin (İngilizce*)
+1739	3	ALT	0	*Türkçe çevirisi*
+1749	3	KUNYE	7	Kigali Uluslararası Tahkim Merkezi (KIAC), Davacı v Davalı, nihai hakem kararı, 2025 \[İngilizce]
+1751	3	ALT	0	*Orijinal metin (İngilizce*)
+1759	3	ALT	0	*Türkçe çevirisi*
+1767	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Olive Group FZ-LLC v Afghanistan Civil Aviation Authority, PCA Dava No. 2021-34, nihai hakem kararı, 28.11.2023 \[İngilizce]
+1769	3	ALT	0	*Orijinal metin (İngilizce*)
+1777	3	ALT	0	*Türkçe çevirisi*
+1785	3	KUNYE	7	ICC, Cardno Middle East Ltd v Central Bank of Iraq, ICC Dava No. 26290/AYZ/ELU, nihai hakem kararı, 26.02.2023 \[İngilizce]
+1787	3	ALT	0	*Orijinal metin (İngilizce*)
+1799	3	ALT	0	*Türkçe çevirisi*
+1811	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+1813	3	ALT	0	*Orijinal metin (İngilizce*)
+1817	3	ALT	0	*Türkçe çevirisi*
+1821	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+1823	3	ALT	0	*Orijinal metin (İngilizce*)
+1835	3	ALT	0	*Türkçe çevirisi*
+1849	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+1851	3	ALT	0	*Orijinal metin (İngilizce*)
+1859	3	ALT	0	*Türkçe çevirisi*
+1867	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Bosna-Hersek İletişim ve Ulaştırma Bakanlığı, PCA Dava No. 2014-25, ön aşamaya ilişkin hakem kararı, 26.11.2015 \[İngilizce]
+1869	3	ALT	0	*Orijinal metin (İngilizce*)
+1877	3	ALT	0	*Türkçe çevirisi*
+1885	3	KUNYE	7	ICC, G.P. Zachariades Overseas Ltd v Arcapita Bank B.S.C., ICC Dava No. 17855/ARP/MD/TO, nihai hakem kararı, 21.10.2013 \[İngilizce]
+1887	3	ALT	0	*Orijinal metin (İngilizce*)
+1899	3	ALT	0	*Türkçe çevirisi*
+1913	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+1915	3	ALT	0	*Orijinal metin (İngilizce*)
+1923	3	ALT	0	*Türkçe çevirisi*
+1931	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]
+1933	3	ALT	0	*Orijinal metin (İngilizce*)
+1941	3	ALT	0	*Türkçe çevirisi*
+1949	3	KUNYE	7	ICC, CPConstruction Pioneers Baugesellschaft Anstalt v Gana Hükümeti, ICC Dava No. 12048/DB/EC, kısmi hakem kararı, 22.12.2003 \[İngilizce]
+1951	3	ALT	0	*Orijinal metin (İngilizce*)
+1959	3	ALT	0	*Türkçe çevirisi*
+1969	3	KUNYE	7	Kigali Uluslararası Tahkim Merkezi (KIAC), Davacı v Davalı, nihai hakem kararı, 2025 \[İngilizce]
+1971	3	ALT	0	*Orijinal metin (İngilizce*)
+1983	3	ALT	0	*Türkçe çevirisi*
+1997	3	KUNYE	7	Lübnan Tahkim ve Arabuluculuk Merkezi (LAMC), Davacı v Davalı, LAMC Dava No. 146/M, nihai hakem kararı, 28.02.2021 \[İngilizce]
+1999	3	ALT	0	*Orijinal metin (İngilizce*)
+2013	3	ALT	0	*Türkçe çevirisi*
+2025	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Co. S.A. v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, nihai hakem kararı, 25.11.2019 \[İngilizce]
+2027	3	ALT	0	*Orijinal metin (İngilizce*)
+2033	3	ALT	0	*Türkçe çevirisi*
+2039	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+2041	3	ALT	0	*Orijinal metin (İngilizce*)
+2049	3	ALT	0	*Türkçe çevirisi*
+2057	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+2059	3	ALT	0	*Orijinal metin (İngilizce*)
+2063	3	ALT	0	*Türkçe çevirisi*
+2067	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+2069	3	ALT	0	*Orijinal metin (İngilizce*)
+2077	3	ALT	0	*Türkçe çevirisi*
+2085	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Bosna-Hersek İletişim ve Ulaştırma Bakanlığı, PCA Dava No. 2014-25, ön aşamaya ilişkin hakem kararı, 26.11.2015 \[İngilizce]
+2087	3	ALT	0	*Orijinal metin (İngilizce*)
+2095	3	ALT	0	*Türkçe çevirisi*
+2103	3	KUNYE	7	ICC, G.P. Zachariades Overseas Ltd v Arcapita Bank B.S.C., ICC Dava No. 17855/ARP/MD/TO, nihai hakem kararı, 21.10.2013 \[İngilizce]
+2105	3	ALT	0	*Orijinal metin (İngilizce*)
+2109	3	ALT	0	*Türkçe çevirisi*
+2113	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+2115	3	ALT	0	*Orijinal metin (İngilizce*)
+2129	3	ALT	0	*Türkçe çevirisi*
+2143	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]
+2145	3	ALT	0	*Orijinal metin (İngilizce*)
+2157	3	ALT	0	*Türkçe çevirisi*
+2169	3	KUNYE	7	ICSID, Bayındır İnşaat Turizm Ticaret ve Sanayi A.Ş. v Pakistan İslam Cumhuriyeti, ICSID Dava No. ARB/03/29, hakem kararı, 27.08.2009 \[İngilizce]: *Orijinal metin (İngilizce*)
+2173	3	ALT	0	*Türkçe çevirisi*
+2179	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, nihai hakem kararı, 02.11.2025 \[İngilizce]
+2181	3	ALT	0	*Orijinal metin (İngilizce*)
+2185	3	ALT	0	*Türkçe çevirisi*
+2189	3	KUNYE	7	ICSID, Sacyr S.A. v Panama Cumhuriyeti, ICSID Dava No. UNCT/18/6, hakem kararı, 31.10.2025 \[İngilizce]
+2191	3	ALT	0	*Orijinal metin (İngilizce*)
+2199	3	ALT	0	*Türkçe çevirisi*
+2207	3	KUNYE	7	Kigali Uluslararası Tahkim Merkezi (KIAC), Davacı v Davalı, nihai hakem kararı, 2025 \[İngilizce]
+2209	3	ALT	0	*Orijinal metin (İngilizce*)
+2217	3	ALT	0	*Türkçe çevirisi*
+2225	3	KUNYE	7	ICC, JV Monteadriano – Engenharia e Construção S.A. / Sociedade de Construções Soares da Costa S.A. v Compania Naţională de Autostrăzi şi Drumuri Naţionale din România, ICC Dava No. 20632/MHM, nihai hakem kararı, 23.09.2016 \[İngilizce]
+2227	3	ALT	0	*Orijinal metin (İngilizce*)
+2231	3	ALT	0	*Türkçe çevirisi*
+2235	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+2237	3	ALT	0	*Orijinal metin (İngilizce*)
+2245	3	ALT	0	*Türkçe çevirisi*
+2255	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, nihai hakem kararı, 02.11.2025 \[İngilizce]
+2257	3	ALT	0	*Orijinal metin (İngilizce*)
+2265	3	ALT	0	*Türkçe çevirisi*
+2273	3	KUNYE	7	Kigali Uluslararası Tahkim Merkezi (KIAC), Davacı v Davalı, nihai hakem kararı, 2025 \[İngilizce]
+2275	3	ALT	0	*Orijinal metin (İngilizce*)
+2287	3	ALT	0	*Türkçe çevirisi*
+2299	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Mota-Engil Ingeniería y Construcción v Ministerio de Obras Públicas y Comunicaciones (Paraguay), PCA Dava No. 2020-14, nihai hakem kararı, 08.12.2023 \[İspanyolca]
+2301	3	ALT	0	*Orijinal metin (İspanyolca*)
+2305	3	ALT	0	*Türkçe çevirisi*
+2309	3	KUNYE	7	Lübnan Tahkim ve Arabuluculuk Merkezi (LAMC), Davacı v Davalı, LAMC Dava No. 146/M, nihai hakem kararı, 28.02.2021 \[İngilizce]
+2311	3	ALT	0	*Orijinal metin (İngilizce*)
+2323	3	ALT	0	*Türkçe çevirisi*
+2337	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+2339	3	ALT	0	*Orijinal metin (İngilizce*)
+2347	3	ALT	0	*Türkçe çevirisi*
+2355	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+2357	3	ALT	0	*Orijinal metin (İngilizce*)
+2365	3	ALT	0	*Türkçe çevirisi*
+2373	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+2375	3	ALT	0	*Orijinal metin (İngilizce*)
+2383	3	ALT	0	*Türkçe çevirisi*
+2391	3	KUNYE	7	ICSID, Bayındır İnşaat Turizm Ticaret ve Sanayi A.Ş. v Pakistan İslam Cumhuriyeti, ICSID Dava No. ARB/03/29, hakem kararı, 27.08.2009 \[İngilizce]
+2393	3	ALT	0	*Orijinal metin (İngilizce*)
+2397	3	ALT	0	*Türkçe çevirisi*
+2401	3	KUNYE	7	Ad hoc Hakem Heyeti, Hochtief AG ve Consolidated Contractors Company Joint Venture v Lübnan Cumhuriyeti, kısmi hakem kararı (Kısım 1), 02.05.2002 \[İngilizce]
+2403	3	ALT	0	*Orijinal metin (İngilizce*)
+2415	3	ALT	0	*Türkçe çevirisi*
+2429	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, nihai hakem kararı, 02.11.2025 \[İngilizce]
+2431	3	ALT	0	*Orijinal metin (İngilizce*)
+2435	3	ALT	0	*Türkçe çevirisi*
+2439	3	KUNYE	7	Kigali Uluslararası Tahkim Merkezi (KIAC), Davacı v Davalı, nihai hakem kararı, 2025 \[İngilizce]
+2441	3	ALT	0	*Orijinal metin (İngilizce*)
+2451	3	ALT	0	*Türkçe çevirisi*
+2461	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Constructora Makro S.A. de C.V. v Nicaragua Ulaştırma ve Altyapı Bakanlığı, PCA Dava No. 2020-46, hakem kararı, 22.12.2023 \[İngilizce]
+2463	3	ALT	0	*Orijinal metin (İngilizce*)
+2469	3	ALT	0	*Türkçe çevirisi*
+2475	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Co. Ltd. v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, kısmi nihai hakem kararı, 04.06.2019 \[İngilizce]
+2477	3	ALT	0	*Orijinal metin (İngilizce*)
+2481	3	ALT	0	*Türkçe çevirisi*
+2485	3	KUNYE	7	ICC, Archirodon Construction (Overseas) Company Ltd v General Company for Ports of Iraq, ICC Dava No. 21785/ZF/AYZ, hakem kararı (üzerinde anlaşılan olgular), 06.02.2019 \[İngilizce]
+2487	3	ALT	0	*Orijinal metin (İngilizce*)
+2491	3	ALT	0	*Türkçe çevirisi*
+2495	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]: *Orijinal metin (İngilizce*)
+2507	3	ALT	0	*Türkçe çevirisi*
+2519	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+2521	3	ALT	0	*Orijinal metin (İngilizce*)
+2525	3	ALT	0	*Türkçe çevirisi*
+2531	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Active Partners Group Limited v South Sudan, PCA Dava No. 2013/4, nihai hakem kararı, 27.01.2015 \[İngilizce]: *Orijinal metin (İngilizce*)
+2537	3	ALT	0	*Türkçe çevirisi*
+2545	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, nihai hakem kararı, 02.11.2025 \[İngilizce]
+2547	3	ALT	0	*Orijinal metin (İngilizce*)
+2555	3	ALT	0	*Türkçe çevirisi*
+2563	3	KUNYE	7	Kigali Uluslararası Tahkim Merkezi (KIAC), Davacı v Davalı, nihai hakem kararı, 2025 \[İngilizce]
+2565	3	ALT	0	*Orijinal metin (İngilizce*)
+2577	3	ALT	0	*Türkçe çevirisi*
+2591	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Olive Group FZ-LLC v Afghanistan Civil Aviation Authority, PCA Dava No. 2021-34, nihai hakem kararı, 28.11.2023 \[İngilizce]
+2593	3	ALT	0	*Orijinal metin (İngilizce*)
+2601	3	ALT	0	*Türkçe çevirisi*
+2609	3	KUNYE	7	ICC, UTL Global Projects Ltd, City Square Projects Ltd ve EPI v National Housing Development Authority of Sri Lanka, ICC Dava No. 26099/HTG/YMK, kısmi hakem kararı, 18.11.2022 \[İngilizce]
+2611	3	ALT	0	*Orijinal metin (İngilizce*)
+2615	3	ALT	0	*Türkçe çevirisi*
+2619	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+2621	3	ALT	0	*Orijinal metin (İngilizce*)
+2633	3	ALT	0	*Türkçe çevirisi*
+2645	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Consta Joint Venture v Chemin de Fer Djibouto- Ethiopien, PCA Dava No. 2013-32, nihai hakem kararı, 06.05.2016 \[İngilizce]
+2647	3	ALT	0	*Orijinal metin (İngilizce*)
+2655	3	ALT	0	*Türkçe çevirisi*
+2663	3	KUNYE	7	ICC, Konoike Construction Co. Ltd. v Ministry of Works, Tanzania National Roads Agency ve diğerleri, ICC Dava No. 18806/ARP/MD/TO, nihai hakem kararı, 10.02.2016 \[İngilizce]
+2665	3	ALT	0	*Orijinal metin (İngilizce*)
+2669	3	ALT	0	*Türkçe çevirisi*
+2673	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Bosna-Hersek İletişim ve Ulaştırma Bakanlığı, PCA Dava No. 2014-25, ön aşamaya ilişkin hakem kararı, 26.11.2015 \[İngilizce]
+2675	3	ALT	0	*Orijinal metin (İngilizce*)
+2679	3	ALT	0	*Türkçe çevirisi*
+2683	3	KUNYE	7	ICC, G.P. Zachariades Overseas Ltd v Arcapita Bank B.S.C., ICC Dava No. 17855/ARP/MD/TO, nihai hakem kararı, 21.10.2013 \[İngilizce]
+2685	3	ALT	0	*Orijinal metin (İngilizce*)
+2697	3	ALT	0	*Türkçe çevirisi*
+2709	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+2711	3	ALT	0	*Orijinal metin (İngilizce*)
+2723	3	ALT	0	*Türkçe çevirisi*
+2739	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]: *Orijinal metin (İngilizce*)
+2751	3	ALT	0	*Türkçe çevirisi*
+2763	3	KUNYE	7	ICSID, Bayındır İnşaat Turizm Ticaret ve Sanayi A.Ş. v Pakistan İslam Cumhuriyeti, ICSID Dava No. ARB/03/29, hakem kararı, 27.08.2009 \[İngilizce]
+2765	3	ALT	0	*Orijinal metin (İngilizce*)
+2771	3	ALT	0	*Türkçe çevirisi*
+2779	3	KUNYE	7	ICSID, Sacyr S.A. v Panama Cumhuriyeti, ICSID Dava No. UNCT/18/6, hakem kararı, 31.10.2025 \[İngilizce]
+2781	3	ALT	0	*Orijinal metin (İngilizce*)
+2785	3	ALT	0	*Türkçe çevirisi*
+2789	3	KUNYE	7	ICC, Cardno Middle East Ltd v Central Bank of Iraq, ICC Dava No. 26290/AYZ/ELU, nihai hakem kararı, 26.02.2023 \[İngilizce]
+2791	3	ALT	0	*Orijinal metin (İngilizce*)
+2803	3	ALT	0	*Türkçe çevirisi*
+2815	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), Consorcio Epic Quibdó v Fiduciaria La Previsora S.A., Rad. 123928, hakem kararı, 03.06.2022 \[İspanyolca]
+2817	3	ALT	0	*Orijinal metin (İspanyolca*)
+2821	3	ALT	0	*Türkçe çevirisi*
+2825	3	KUNYE	7	Santiago Ticaret Odası Tahkim ve Arabuluculuk Merkezi (CAM Santiago), Astaldi v SCMS ve SCMS v Astaldi, Dava No. 3584-19 ve 3586-19, hakem kararı, 30.12.2021 \[İngilizce]
+2827	3	ALT	0	*Orijinal metin (İngilizce*)
+2833	3	ALT	0	*Türkçe çevirisi*
+2837	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), Inval Ltda. v Servincluidos Ltda., Dosya No. 118090, hakem kararı, 31.08.2021 \[İspanyolca]
+2839	3	ALT	0	*Orijinal metin (İspanyolca*)
+2845	3	ALT	0	*Türkçe çevirisi*
+2851	3	KUNYE	7	Lübnan Tahkim ve Arabuluculuk Merkezi (LAMC), Davacı v Davalı, LAMC Dava No. 146/M, nihai hakem kararı, 28.02.2021 \[İngilizce]
+2853	3	ALT	0	*Orijinal metin (İngilizce*)
+2857	3	ALT	0	*Türkçe çevirisi*
+2861	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), Energoprojekt Oprema a.d. Beograd v Gazprom Transgaz, SCC Dava No. V2017/201, nihai hakem kararı, 24.04.2019 \[İngilizce]
+2863	3	ALT	0	*Orijinal metin (İngilizce*)
+2867	3	ALT	0	*Türkçe çevirisi*
+2871	3	KUNYE	7	ICC, Doosan Heavy Industries & Construction Co. Ltd v DIPCO ve KGLPI, ICC Dava No. 21880/ZF/AYZ, nihai hakem kararı, 15.01.2018 \[İngilizce]
+2873	3	ALT	0	*Orijinal metin (İngilizce*)
+2881	3	ALT	0	*Türkçe çevirisi*
+2889	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Strabag AG v Bosna-Hersek İletişim ve Ulaştırma Bakanlığı, PCA Dava No. 2014-25, ön aşamaya ilişkin hakem kararı, 26.11.2015 \[İngilizce]
+2891	3	ALT	0	*Orijinal metin (İngilizce*)
+2895	3	ALT	0	*Türkçe çevirisi*
+2899	3	KUNYE	7	ICC, Archirodon-Arab Contractors Joint Venture v Damietta International Port Company, ICC Dava No. 17071/VRO/AGF, nihai hakem kararı, 18.07.2013 \[İngilizce]
+2901	3	ALT	0	*Orijinal metin (İngilizce*)
+2913	3	ALT	0	*Türkçe çevirisi*
+2925	3	KUNYE	7	ICC, The Louis Berger Group Inc. / Black & Veatch Special Projects Corp. v Symbion Power, ICC Dava No. 16383/VRO, nihai hakem kararı, 24.10.2012 \[İngilizce]
+2927	3	ALT	0	*Orijinal metin (İngilizce*)
+2931	3	ALT	0	*Türkçe çevirisi*
+2935	3	KUNYE	7	ICC, Conproca S.A. de C.V. v Petróleos Mexicanos ve Pemex Refinación, ICC Dava No. 11760/KGA/CCO/JRF, sorumluluğa ilişkin hakem kararı, 17.12.2008 \[İngilizce]
+2937	3	ALT	0	*Orijinal metin (İngilizce*)
+2943	3	ALT	0	*Türkçe çevirisi*
+2949	3	KUNYE	7	ICSID, Sacyr S.A. v Panama Cumhuriyeti, ICSID Dava No. UNCT/18/6, hakem kararı, 31.10.2025 \[İngilizce]
+2951	3	ALT	0	*Orijinal metin (İngilizce*)
+2959	3	ALT	0	*Türkçe çevirisi*
+2967	3	KUNYE	7	Daimî Tahkim Divanı (PCA), Olive Group FZ-LLC v Afghanistan Civil Aviation Authority, PCA Dava No. 2021-34, nihai hakem kararı, 28.11.2023 \[İngilizce]
+2969	3	ALT	0	*Orijinal metin (İngilizce*)
+2981	3	ALT	0	*Türkçe çevirisi*
+=== yapi
+kod: fidic-c2
+KONU: 20  KUNYE: 166  ALT: 326  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 5
+dosya: 29  bayt: 889872  en büyük dosya: 45892
+tür: yabanci=166
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

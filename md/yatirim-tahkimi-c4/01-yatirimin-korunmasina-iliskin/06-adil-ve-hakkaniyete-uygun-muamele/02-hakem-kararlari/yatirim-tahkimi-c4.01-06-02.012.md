@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "12/42"
-sira: "592-602"
-karar_sayisi: 11
+sira: "593-604"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c4.01-06-02.011.md"
 sonraki: "yatirim-tahkimi-c4.01-06-02.013.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 12/42 · sıra 592-602. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 12/42 · sıra 593-604. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Lopez-Goyne Family Trust and others v. Republic of Nicaragua, ICSID Case No. ARB/17/44, Award of the Tribunal (March 1, 2023) \[İngilizce]
 
@@ -188,7 +188,7 @@ DS17576_Sp.pdf
 
 650\. Por lo tanto, España solicita que el Comité confirme que el Laudo no expuso “motivos suficientemente pertinentes” y que no hay pruebas en el Laudo de que el estándar de TJE no se relacione con la discriminación, inextricablemente ligada a la frustración de Memorial, ¶217. Memorial, ¶219. Memorial, ¶222. Memorial, ¶226. Memorial, ¶232. Memorial, ¶233. RL-0164: Amco Asia Corporation, et al. c. República de Indonesia, Caso CIADI No. ARB/81/1, Decisión sobre Solicitud de Anulación de fecha 16 de mayo de 1986, ¶43. 153 (Caso CIADI No. ARB/14/12)– Procedimiento de Anulación las expectativas legítimas, lo cual constituye una falta de motivación para la determinación del Tribunal de que España infringió las normas del TCE. b)Argumentos de InfraRed
 
-**Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]:**
+## Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C8193/
 

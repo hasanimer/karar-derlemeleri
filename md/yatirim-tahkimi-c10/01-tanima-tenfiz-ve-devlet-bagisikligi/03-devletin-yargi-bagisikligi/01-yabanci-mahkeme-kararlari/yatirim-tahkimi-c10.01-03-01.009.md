@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "9/9"
-sira: "250-257"
+sira: "252-259"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c10.01-03-01.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Tesw6aGdYVvsp2RaoOMJgrvzq0lS_iT-/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 9/9 · sıra 250-257. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 9/9 · sıra 252-259. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Infrastructure Services Luxembourg S.à.r.l. and others v. Kingdom of Spain, United States District Court for the District of Columbia, Civil Action No. 18-1753 (LLA), Order Lifting Stay \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "48/50"
-sira: "1475-1481"
+sira: "1505-1511"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c7.01-07-02.047.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.049.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 48/50 · sıra 1475-1481. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 48/50 · sıra 1505-1511. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Glamis Gold, Ltd. v. United States of America, NAFTA/UNCITRAL, Award (June 8, 2009) \[İngilizce]
 

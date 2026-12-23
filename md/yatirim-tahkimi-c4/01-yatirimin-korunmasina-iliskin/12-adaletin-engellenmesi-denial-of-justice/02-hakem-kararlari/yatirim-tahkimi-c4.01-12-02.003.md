@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-12-02"
 parca: "3/18"
-sira: "1485-1492"
+sira: "1496-1503"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-12-02.002.md"
 sonraki: "yatirim-tahkimi-c4.01-12-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 3/18 · sıra 1485-1492. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 3/18 · sıra 1496-1503. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Cyrus Capital Partners, L.P. and Contrarian Capital Management, LLC v. United Mexican States, ICSID Case No. ARB/23/33, Award (July 30, 2026) \[İngilizce]
 

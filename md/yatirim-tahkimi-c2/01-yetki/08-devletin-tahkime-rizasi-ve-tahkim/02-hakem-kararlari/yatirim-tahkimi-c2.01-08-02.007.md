@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "7/22"
-sira: "715-724"
+sira: "724-733"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c2.01-08-02.006.md"
 sonraki: "yatirim-tahkimi-c2.01-08-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 7/22 · sıra 715-724. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 7/22 · sıra 724-733. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Aris Mining Corporation (formerly known as GCM Mining Corp. and Gran Colombia Gold Corp.) v. Republic of Colombia, ICSID Case No. ARB/18/23, Decision on the Bifurcated Jurisdictional Issue (November 23, 2020) \[İngilizce]
 

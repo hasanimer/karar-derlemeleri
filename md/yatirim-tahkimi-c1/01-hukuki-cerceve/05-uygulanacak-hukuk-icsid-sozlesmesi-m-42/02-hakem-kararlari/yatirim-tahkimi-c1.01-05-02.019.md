@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "19/22"
-sira: "532-545"
+sira: "542-555"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c1.01-05-02.018.md"
 sonraki: "yatirim-tahkimi-c1.01-05-02.020.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 19/22 · sıra 532-545. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 19/22 · sıra 542-555. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## International Quantum Resources Limited, Frontier SPRL and Compagnie Minière de Sakania SPRL v. Democratic Republic of the Congo, ICSID Case No. ARB/10/21, Procedural Order No. 1 (July 1, 2011) \[İngilizce]
 

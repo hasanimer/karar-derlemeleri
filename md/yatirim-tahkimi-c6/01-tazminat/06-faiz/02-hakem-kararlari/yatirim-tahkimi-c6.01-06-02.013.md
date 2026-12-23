@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "13/24"
-sira: "653-658"
-karar_sayisi: 6
+sira: "660-666"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c6.01-06-02.012.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.014.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 13/24 · sıra 653-658. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 13/24 · sıra 660-666. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Antaris GmbH and Michael Göde v. The Czech Republic, PCA Case No. 2014-01, Award (May 2, 2018) \[İngilizce]
 
@@ -91,7 +91,7 @@ La tasa de financiamiento que propone la Demandada—obtenida como resultado de 
 
 716\. En conclusión, el Tribunal resuelve que, sobre el monto de indemnización otorgado, la Demandada pagará intereses compuestos a una tasa de 5% anual, capitalizados de forma trimestral, desde la fecha de publicación del Decreto Supremo 032, es decir, 25 de junio de 2011, hasta la fecha de pago.
 
-**FOR the District of Delaware Saint-gobain Performance Plastics Europe v. Bolivarian Republic of Venezuela; Petróleos de Venezuela, S.A., Civil Action No.:, judgment an arbitral award (“the Award”), dated November 3, 2017 (Yanos Decl., Ex. 1),1 and (November 3, 2017) \[İngilizce]:**
+## FOR the District of Delaware Saint-gobain Performance Plastics Europe v. Bolivarian Republic of Venezuela; Petróleos de Venezuela, S.A., Civil Action No.:, judgment an arbitral award (“the Award”), dated November 3, 2017 (Yanos Decl., Ex. 1),1 and (November 3, 2017) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw10610.pdf
 

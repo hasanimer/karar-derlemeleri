@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "9/10"
-sira: "418-430"
+sira: "422-434"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c6.01-04-02.008.md"
 sonraki: "yatirim-tahkimi-c6.01-04-02.010.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › C. HAKEM KARARLARI · parça 9/10 · sıra 418-430. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › C. HAKEM KARARLARI · parça 9/10 · sıra 422-434. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Rompetrol Group N.V. v. Romania, ICSID Case No. ARB/06/3, Award of the Tribunal (May 6, 2013) \[İngilizce]
 

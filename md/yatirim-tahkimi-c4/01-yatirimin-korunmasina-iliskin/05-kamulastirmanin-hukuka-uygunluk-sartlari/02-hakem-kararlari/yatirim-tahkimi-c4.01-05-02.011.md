@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "11/14"
-sira: "484-496"
+sira: "485-497"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c4.01-05-02.010.md"
 sonraki: "yatirim-tahkimi-c4.01-05-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › V. KAMULAŞTIRMANIN HUKUKA UYGUNLUK ŞARTLARI › C. HAKEM KARARLARI · parça 11/14 · sıra 484-496. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › V. KAMULAŞTIRMANIN HUKUKA UYGUNLUK ŞARTLARI › C. HAKEM KARARLARI · parça 11/14 · sıra 485-497. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Vigotop Limited v. Hungary, ICSID Case No. ARB/11/22, AWARD (October 1, 2014) \[İngilizce]
 

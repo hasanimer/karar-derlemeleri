@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "17/21"
-sira: "1121-1127"
+sira: "1133-1139"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c2.01-10-02.016.md"
 sonraki: "yatirim-tahkimi-c2.01-10-02.018.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 17/21 · sıra 1121-1127. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 17/21 · sıra 1133-1139. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Ioannis Kardassopoulos v. Georgia, ICSID Case No. ARB/05/18, Award (March 3, 2010) \[İngilizce]
 

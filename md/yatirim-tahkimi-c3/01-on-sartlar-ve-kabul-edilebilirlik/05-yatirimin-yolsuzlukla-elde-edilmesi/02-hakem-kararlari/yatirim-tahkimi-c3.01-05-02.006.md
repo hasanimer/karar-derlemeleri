@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "6/16"
-sira: "306-310"
+sira: "315-319"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c3.01-05-02.005.md"
 sonraki: "yatirim-tahkimi-c3.01-05-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 6/16 · sıra 306-310. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 6/16 · sıra 315-319. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Alicia Grace and others v. United Mexican States, ICSID Case No. UNCT/18/4, Procedural Order No. 8 (October 9, 2020) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "18/22"
-sira: "524-531"
+sira: "534-541"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c1.01-05-02.017.md"
 sonraki: "yatirim-tahkimi-c1.01-05-02.019.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 18/22 · sıra 524-531. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 18/22 · sıra 534-541. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Dissenting Opinion (October 5, 2012) \[İngilizce]
 

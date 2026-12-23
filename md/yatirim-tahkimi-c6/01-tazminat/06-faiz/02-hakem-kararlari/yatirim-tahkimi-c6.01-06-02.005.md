@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "5/24"
-sira: "579-585"
+sira: "585-591"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c6.01-06-02.004.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 5/24 · sıra 579-585. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 5/24 · sıra 585-591. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Eco Oro Minerals Corp. v. Republic of Colombia, ICSID Case No. ARB/16/41, Award, Dissenting Opinion and Declaration on Costs (Redacted) (July 15, 2024) \[İngilizce]
 

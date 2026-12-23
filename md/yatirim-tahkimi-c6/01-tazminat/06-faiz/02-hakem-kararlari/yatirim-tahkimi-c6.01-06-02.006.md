@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "6/24"
-sira: "586-593"
+sira: "592-599"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c6.01-06-02.005.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 6/24 · sıra 586-593. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 6/24 · sıra 592-599. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Glencore International A.G., C. I. Prodeco S.A., and Sociedad Portuaria Puerto Nuevo S.A. v. Republic of Colombia, ICSID Case No. ARB/19/22, Award of the Tribunal (April 19, 2024) \[İngilizce]
 

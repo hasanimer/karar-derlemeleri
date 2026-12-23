@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "10/11"
-sira: "577-586"
+sira: "596-605"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-07-02.009.md"
 sonraki: "yatirim-tahkimi-c3.01-07-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VII. SÜREÇ HAKKININ KÖTÜYE KULLANILMASI › C. HAKEM KARARLARI · parça 10/11 · sıra 577-586. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VII. SÜREÇ HAKKININ KÖTÜYE KULLANILMASI › C. HAKEM KARARLARI · parça 10/11 · sıra 596-605. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Philip Morris Asia Limited v. The Commonwealth of Australia, PCA Case No. 2012-12, Procedural Order No. 4 \[Redacted] (October 26, 2012) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "1/8"
-sira: "426-437"
+sira: "443-454"
 karar_sayisi: 12
 sonraki: "yatirim-tahkimi-c3.01-06-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › C. HAKEM KARARLARI · parça 1/8 · sıra 426-437. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › C. HAKEM KARARLARI · parça 1/8 · sıra 443-454. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Award (Redacted) (July 27, 2026) \[İngilizce]
 

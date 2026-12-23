@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "4/12"
-sira: "167-175"
+sira: "168-176"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c6.01-02-02.003.md"
 sonraki: "yatirim-tahkimi-c6.01-02-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 4/12 · sıra 167-175. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 4/12 · sıra 168-176. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Olympic Entertainment Group AS v. Ukraine, PCA Case No. 2019-18, Award (April 15, 2021) \[İngilizce]
 

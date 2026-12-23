@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "7/16"
-sira: "729-737"
-karar_sayisi: 9
+sira: "748-757"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-10-02.006.md"
 sonraki: "yatirim-tahkimi-c3.01-10-02.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 7/16 · sıra 729-737. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 7/16 · sıra 748-757. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Annulment (May 28, 2021) \[İngilizce]
 
@@ -57,7 +57,7 @@ Amended Respondents’ Reply on Corruption, paragraph 209. institution of legal 
 
 739\. The Tribunal concludes from these considerations that the Parties’ choice of the applicable law extends to the question whether Niko’s claim for damages against BAPEX for breach of the JVA is time-bared.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

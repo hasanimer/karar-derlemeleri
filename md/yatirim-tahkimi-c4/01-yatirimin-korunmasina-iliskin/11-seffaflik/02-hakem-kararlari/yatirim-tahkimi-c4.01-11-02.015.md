@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-11-02"
 parca: "15/19"
-sira: "1441-1446"
-karar_sayisi: 6
+sira: "1451-1457"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c4.01-11-02.014.md"
 sonraki: "yatirim-tahkimi-c4.01-11-02.016.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 15/19 · sıra 1441-1446. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 15/19 · sıra 1451-1457. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Carlos Rios and Francisco Javier Rios v. Republic of Chile, ICSID Case No. ARB/17/16, Procedural Order No. 2 (February 16, 2018) \[İspanyolca]
 
@@ -174,7 +174,7 @@ DC10436_Fr.pdf
 
 5\. En cas de désaccord sur le point de savoir si un certain document ou une certaine catégorie de documents est confidentiel ou protégé, le Tribunal prendra Ordonnance de procédure no.10 sa décision en application des critères exposés à l’article 7 du Règlement sur la transparence. Dans ce contexte, l’article 1(4) du Règlement sur la transparence précise que, dans l’exercice de son pouvoir discrétionnaire, le Tribunal tient compte de l’intérêt que le public porte à la transparence ainsi que de l’intérêt qu’ont les Parties de voir leur litige réglé équitablement et efficacement. En outre, selon l’article 1(6) du Règlement sur la transparence, le Tribunal doit veiller à ce que les objectifs de transparence priment sur tout comportement ayant pour effet de compromettre ces objectifs.
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/
 

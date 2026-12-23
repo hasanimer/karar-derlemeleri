@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "4/14"
-sira: "258-268"
-karar_sayisi: 11
+sira: "260-271"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c6.01-03-02.003.md"
 sonraki: "yatirim-tahkimi-c6.01-03-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › III. DİĞER DEĞERLEME YÖNTEMLERİ (PİYASA DEĞERİ, DEFTER DEĞERİ, YAPILAN HARCAMALAR) › C. HAKEM KARARLARI · parça 4/14 · sıra 258-268. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › III. DİĞER DEĞERLEME YÖNTEMLERİ (PİYASA DEĞERİ, DEFTER DEĞERİ, YAPILAN HARCAMALAR) › C. HAKEM KARARLARI · parça 4/14 · sıra 260-271. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case No. ARB/18/46, Award of the Tribunal (March 3, 2023) \[İngilizce]
 
@@ -188,7 +188,7 @@ DS16778_Sp.pdf
 
 778\. En el curso del procedimiento penal 137/2004, el Sr. ... presentó varios informes periciales que calculaban el valor contable de las acciones de Lion para sostener su alegación de que Lion no había sufrido daños como consecuencia de su comportamiento delictivo. El Demandado señala que, según estos informes, las acciones de Lion en las empresas Deudoras tienen un valor contable a diciembre de 2012 de USD 81,8 millones.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

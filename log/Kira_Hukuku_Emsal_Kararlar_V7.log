@@ -15,14 +15,14 @@ Paragraf     : satır sonu boşluk %100, sağ kenara dayanan %93 → kip: space
 Örneklem (15 sayfa): 0 görsel, 0 tablo
 Uyarılar     : yok
 Sonuç        : UYGUN
-=== convert (start-page 13 --split-level 2 --headings 12=0)
-Yazıldı      : md/Kira_Hukuku_Emsal_Kararlar_V7/Kira_Hukuku_Emsal_Kararlar_V7.md (19.9 MB)
+=== convert (start-page 13 --headings 12=0)
+Yazıldı      : ara/Kira_Hukuku_Emsal_Kararlar_V7/Kira_Hukuku_Emsal_Kararlar_V7.md (19.9 MB)
 Sayfa aralığı: 13–5668
 Başlıklar    : h1: 11, h2: 88, h3: 156, h4: 15024 | paragraf: 18814 | liste maddesi: 1 | aralıktaki yer imi: 294
 Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
 Atılan satır : üst/altbilgi 5656, --drop 0, içindekiler 0, döndürülmüş 0
   üst/altbilgi: 'Sayfa # / #'×5656
-Bölünmüş     : 88 dosya → md/Kira_Hukuku_Emsal_Kararlar_V7/bolumler
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
 === verify
 Karşılaştırma motoru: pdftotext -raw | sayfa 13–5668
 Karakter (boşluksuz) : PDF 15891567 | MD 15891567
@@ -96,7 +96,7 @@ Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başl�
 kod: kira
 KONU: 294  KUNYE: 14949  ALT: 0  GOVDE: 39
 metinsiz künye: 58  konu notu: 0  tekrar (tekrar_sira > 0): 1114
-dosya: 691  bayt: 21650975  en büyük dosya: 49314
+dosya: 691  bayt: 21650935  en büyük dosya: 49314
 tür: aym=2  bam=3273  yargitay=11674
 bayrak: cok_karar=1  dipnot=2  k_eki_yok=1  karar_no_yok=2  mahkeme_cikarim=5  yazim=5  yil_supheli=1  yil_yok=1
-KVKK maskesi (ek/maske.tsv): 226 değişiklik, 156 kayıt
+KVKK maskesi (ek/maske.tsv): 230 değişiklik, 158 kayıt

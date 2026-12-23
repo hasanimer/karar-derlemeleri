@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-12-02"
 parca: "18/18"
-sira: "1588-1590"
+sira: "1599-1601"
 karar_sayisi: 3
 onceki: "yatirim-tahkimi-c4.01-12-02.017.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 18/18 · sıra 1588-1590. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 18/18 · sıra 1599-1601. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Emilio Agustín Maffezini v. Kingdom of Spain, ICSID Case No. ARB/97/7, Decision on Jurisdiction (January 25, 2000) \[İngilizce]
 

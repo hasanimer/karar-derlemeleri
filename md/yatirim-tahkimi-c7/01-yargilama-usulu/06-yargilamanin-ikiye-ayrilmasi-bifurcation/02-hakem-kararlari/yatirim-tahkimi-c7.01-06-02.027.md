@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "27/29"
-sira: "936-954"
+sira: "960-978"
 karar_sayisi: 19
 onceki: "yatirim-tahkimi-c7.01-06-02.026.md"
 sonraki: "yatirim-tahkimi-c7.01-06-02.028.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 27/29 · sıra 936-954. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 27/29 · sıra 960-978. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Rafat Ali Rizvi v. Republic of Indonesia, ICSID Case No. ARB/11/13, Award on Jurisdiction (July 16, 2013) \[İngilizce]
 

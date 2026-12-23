@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-12-02"
 parca: "10/18"
-sira: "1531-1531"
+sira: "1542-1542"
 karar_sayisi: 1
 onceki: "yatirim-tahkimi-c4.01-12-02.009.md"
 sonraki: "yatirim-tahkimi-c4.01-12-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 10/18 · sıra 1531-1531. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 10/18 · sıra 1542-1542. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Infinito Gold Ltd. v. Republic of Costa Rica, ICSID Case No. ARB/14/5, Decision on Jurisdiction (December 4, 2017) \[İngilizce]
 

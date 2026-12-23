@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-16-02"
 parca: "8/13"
-sira: "1957-1967"
+sira: "1973-1983"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c4.01-16-02.007.md"
 sonraki: "yatirim-tahkimi-c4.01-16-02.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › C. HAKEM KARARLARI · parça 8/13 · sıra 1957-1967. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › C. HAKEM KARARLARI · parça 8/13 · sıra 1973-1983. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Rizzani de Eccher S.p.A., Obrascón Huarte Lain S.A. and Trevi S.p.A. v. State of Kuwait, ICSID Case No. ARB/17/8, Decision on Provisional Measures \[İngilizce]
 

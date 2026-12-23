@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "9/25"
-sira: "205-216"
-karar_sayisi: 12
+sira: "217-229"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-02-02.008.md"
 sonraki: "yatirim-tahkimi-c7.01-02-02.010.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 9/25 · sıra 205-216. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 9/25 · sıra 217-229. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Human Rights Defenders Inc., as assignee of Natale Palazzo, Rodolfo Scodeller and Antonio Basile v. Swiss Confederation, ICSID Case No. ARB/20/29, Order of Discontinuance (January 18, 2022) \[İngilizce]
 
@@ -175,7 +175,7 @@ DS21444_En.pdf
 
 40\. On 4 September 2015, BAPEX withdrew its 13 August 2015 request for provisional measures without any explanations.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "11/29"
-sira: "1039-1046"
+sira: "1046-1053"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-08-02.010.md"
 sonraki: "yatirim-tahkimi-c4.01-08-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 11/29 · sıra 1039-1046. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 11/29 · sıra 1046-1053. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Gramercy Funds Management LLC and Gramercy Peru Holdings LLC v. Republic of Peru, ICSID Case No. UNCT/18/2, REDACTED Award (December 6, 2022) \[İngilizce]
 

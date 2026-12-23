@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-15-02"
 parca: "4/20"
-sira: "1810-1816"
+sira: "1823-1829"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c4.01-15-02.003.md"
 sonraki: "yatirim-tahkimi-c4.01-15-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 4/20 · sıra 1810-1816. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 4/20 · sıra 1823-1829. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Red Eagle Exploration Limited v. Republic of Colombia, ICSID Case No. ARB/18/12, Award of the Tribunal (February 28, 2024) \[İngilizce]
 

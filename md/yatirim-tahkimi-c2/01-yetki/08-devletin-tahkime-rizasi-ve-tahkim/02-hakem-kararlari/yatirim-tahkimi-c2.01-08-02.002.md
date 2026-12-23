@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "2/22"
-sira: "665-678"
+sira: "673-686"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c2.01-08-02.001.md"
 sonraki: "yatirim-tahkimi-c2.01-08-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 2/22 · sıra 665-678. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 2/22 · sıra 673-686. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## LSG Building Solutions GmbH and others v. Romania, ICSID Case No. ARB/18/19, Decision on Annulment (February 18, 2026) \[İngilizce]
 

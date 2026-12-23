@@ -1,14 +1,14 @@
 kod	ad	baslik	kisa	alan	surum	durum	yerine	seri	sira	yabanci_kunye
 borclar-genel	Borclar_Genel_Hukuku_Emsal_Kararlar	Borçlar Genel Hukukuna İlişkin Emsal Kararlar	Borçlar Genel Hukuku	Borçlar ve sözleşmeler		guncel			1	0
 temel-ilkeler	Ozel_Hukukun_Temel_Ilkeleri_Emsal_Kararlar	Özel Hukukun Temel İlkelerine İlişkin Emsal Kararlar	Özel Hukukun Temel İlkeleri	Borçlar ve sözleşmeler		guncel			2	0
-kira	Kira_Hukuku_Emsal_Kararlar_V7	Kira Hukuku Emsal Kararlar	Kira Hukuku V7	Borçlar ve sözleşmeler	V7	guncel			3	0
+kira	Kira_Hukuku_Emsal_Kararlar_V7	Kira Hukuku Emsal Kararlar	Kira Hukuku V7	Borçlar ve sözleşmeler	V7	eski-surum	kira-v8-c1		3	0
 kira-tespit-vekalet	Kira_Tespit_Karsi_Vekalet_Ucreti_Emsal_Kararlar_v2	Kira Tespit Davasında Karşı Vekâlet Ücretine İlişkin Emsal Kararlar	Kira Tespitinde Karşı Vekâlet Ücreti	Borçlar ve sözleşmeler	V2	guncel			4	0
 adi-ortaklik	Adi_Ortaklik_Emsal_Kararlar	Adi Ortaklığa İlişkin Emsal Kararlar	Adi Ortaklık	Borçlar ve sözleşmeler		guncel			5	0
 arsa-payi	Arsa_Payi_Karsiligi_Insaat_ve_Kentsel_Donusum_Emsal_Kararlar	Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar	Arsa Payı Karşılığı İnşaat, Kentsel Dönüşüm	Borçlar ve sözleşmeler		guncel			6	0
 arsa-payi-ilk	Arsa_Payi_Karsiligi_Insaat_Emsal_Kararlar	Arsa Payı Karşılığı İnşaat Sözleşmesine İlişkin Emsal Kararlar	Arsa Payı Karşılığı İnşaat (ilk sürüm)	Borçlar ve sözleşmeler		eski-surum	arsa-payi		7	0
 yukleniciden-satin-alan	Yukleniciden_Bagimsiz_Bolum_Satin_Alanlar_Emsal_Kararlar	Yükleniciden Bağımsız Bölüm Satın Alanlara İlişkin Emsal Kararlar	Yükleniciden Bağımsız Bölüm Satın Alan	Borçlar ve sözleşmeler		guncel			8	0
-fidic	FIDIC_Emsal_Kararlar	FIDIC Sözleşmelerine İlişkin Emsal Kararlar	FIDIC Sözleşmeleri	Borçlar ve sözleşmeler		guncel			9	1
-cisg	CISG_Emsal_Kararlar_V1	CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar	CISG V1	Borçlar ve sözleşmeler	V1	guncel			10	0
+fidic	FIDIC_Emsal_Kararlar	FIDIC Sözleşmelerine İlişkin Emsal Kararlar	FIDIC Sözleşmeleri	Borçlar ve sözleşmeler		eski-surum	fidic-c1		9	1
+cisg	CISG_Emsal_Kararlar_V1	CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar	CISG V1	Borçlar ve sözleşmeler	V1	eski-surum	cisg-c1		10	0
 tasinir-satis	Tasinir_Satis_Sozlesmesi_Emsal_Kararlar	Taşınır Satış Sözleşmesine İlişkin Emsal Kararlar	Taşınır Satış Sözleşmesi	Borçlar ve sözleşmeler		guncel			11	0
 eser	Eser_Sozlesmesi_Emsal_Kararlar	Eser Sözleşmesine İlişkin Emsal Kararlar	Eser Sözleşmesi	Borçlar ve sözleşmeler		guncel			12	0
 muspet-menfi-zarar	Muspet_Menfi_Zarar_Emsal_Kararlar	Müspet ve Menfi Zarara İlişkin Emsal Kararlar	Müspet ve Menfi Zarar	Borçlar ve sözleşmeler		guncel			13	0
@@ -179,3 +179,32 @@ yatirim-tahkimi-c8	Yatirim_Tahkimi_Emsal_Kararlar_Cilt_VIII	Yatırım Tahkimine 
 yatirim-tahkimi-c9	Yatirim_Tahkimi_Emsal_Kararlar_Cilt_IX	Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX	Yatırım Tahkimi Cilt IX: İptal ve Diğer Kanun Yolları	Arabuluculuk ve tahkim	Cilt IX	guncel		yatirim-tahkimi	178	1
 yatirim-tahkimi-c10	Yatirim_Tahkimi_Emsal_Kararlar_Cilt_X	Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X	Yatırım Tahkimi Cilt X: Tanıma, Tenfiz ve Devlet Bağışıklığı	Arabuluculuk ve tahkim	Cilt X	guncel		yatirim-tahkimi	179	1
 yatirim-tahkimi-c11	Yatirim_Tahkimi_Emsal_Kararlar_Cilt_XI	Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt XI	Yatırım Tahkimi Cilt XI: Türkiye'yi İlgilendiren Davalar	Arabuluculuk ve tahkim	Cilt XI	guncel		yatirim-tahkimi	180	1
+kira-v8-c1	Kira_Hukuku_Emsal_Kararlar_Cilt_I	Kira Hukuku Emsal Kararlar V8 — Cilt I	Kira Hukuku V8 Cilt I: Türler, Taraflar, Süre ve Şekil	Borçlar ve sözleşmeler	V8 Cilt I	guncel		kira-hukuku-v	181	0
+kira-v8-c2	Kira_Hukuku_Emsal_Kararlar_Cilt_II	Kira Hukuku Emsal Kararlar V8 — Cilt II	Kira Hukuku V8 Cilt II: Konut ve Çatılı İşyeri, Bedel ve Yan Gider	Borçlar ve sözleşmeler	V8 Cilt II	guncel		kira-hukuku-v	182	0
+kira-v8-c3	Kira_Hukuku_Emsal_Kararlar_Cilt_III	Kira Hukuku Emsal Kararlar V8 — Cilt III	Kira Hukuku V8 Cilt III: Sona Erme ve İade	Borçlar ve sözleşmeler	V8 Cilt III	guncel		kira-hukuku-v	183	0
+kira-v8-c4	Kira_Hukuku_Emsal_Kararlar_Cilt_IV	Kira Hukuku Emsal Kararlar V8 — Cilt IV	Kira Hukuku V8 Cilt IV: Zamanaşımı, Tahliye Taahhüdü ve Özel Durumlar	Borçlar ve sözleşmeler	V8 Cilt IV	guncel		kira-hukuku-v	184	0
+kira-v8-c5	Kira_Hukuku_Emsal_Kararlar_Cilt_V	Kira Hukuku Emsal Kararlar V8 — Cilt V	Kira Hukuku V8 Cilt V: Alternatif Çözüm Yolları	Borçlar ve sözleşmeler	V8 Cilt V	guncel		kira-hukuku-v	185	0
+kira-v8-c6	Kira_Hukuku_Emsal_Kararlar_Cilt_VI	Kira Hukuku Emsal Kararlar V8 — Cilt VI	Kira Hukuku V8 Cilt VI: Görev, Yetki, Usul ve İspat	Borçlar ve sözleşmeler	V8 Cilt VI	guncel		kira-hukuku-v	186	0
+kira-v8-c7	Kira_Hukuku_Emsal_Kararlar_Cilt_VII	Kira Hukuku Emsal Kararlar V8 — Cilt VII	Kira Hukuku V8 Cilt VII: Vekâlet Ücreti, Kanun Yolları ve İcra	Borçlar ve sözleşmeler	V8 Cilt VII	guncel		kira-hukuku-v	187	0
+kira-v8-c8	Kira_Hukuku_Emsal_Kararlar_Cilt_VIII	Kira Hukuku Emsal Kararlar V8 — Cilt VIII	Kira Hukuku V8 Cilt VIII: Tahliye Davaları	Borçlar ve sözleşmeler	V8 Cilt VIII	guncel		kira-hukuku-v	188	0
+kira-v8-c9	Kira_Hukuku_Emsal_Kararlar_Cilt_IX	Kira Hukuku Emsal Kararlar V8 — Cilt IX	Kira Hukuku V8 Cilt IX: Tahliye Takipleri	Borçlar ve sözleşmeler	V8 Cilt IX	guncel		kira-hukuku-v	189	0
+kira-v8-c10	Kira_Hukuku_Emsal_Kararlar_Cilt_X	Kira Hukuku Emsal Kararlar V8 — Cilt X	Kira Hukuku V8 Cilt X: Kira Bedelinin Belirlenmesi	Borçlar ve sözleşmeler	V8 Cilt X	guncel		kira-hukuku-v	190	0
+kira-v8-c11	Kira_Hukuku_Emsal_Kararlar_Cilt_XI	Kira Hukuku Emsal Kararlar V8 — Cilt XI	Kira Hukuku V8 Cilt XI: Diğer Konular	Borçlar ve sözleşmeler	V8 Cilt XI	guncel		kira-hukuku-v	191	0
+kira-v8-c12	Kira_Hukuku_Emsal_Kararlar_Cilt_XII	Kira Hukuku Emsal Kararlar V8 — Cilt XII	Kira Hukuku V8 Cilt XII: Tazminatlar	Borçlar ve sözleşmeler	V8 Cilt XII	guncel		kira-hukuku-v	192	0
+kira-v8-c13	Kira_Hukuku_Emsal_Kararlar_Cilt_XIII	Kira Hukuku Emsal Kararlar V8 — Cilt XIII	Kira Hukuku V8 Cilt XIII: Ürün Kirası	Borçlar ve sözleşmeler	V8 Cilt XIII	guncel		kira-hukuku-v	193	0
+kira-v8-c14	Kira_Hukuku_Emsal_Kararlar_Cilt_XIV	Kira Hukuku Emsal Kararlar V8 — Cilt XIV	Kira Hukuku V8 Cilt XIV: 2886 sayılı Kanun ve Kamu Kiralamaları	Borçlar ve sözleşmeler	V8 Cilt XIV	guncel		kira-hukuku-v	194	0
+kira-v8-c15	Kira_Hukuku_Emsal_Kararlar_Cilt_XV	Kira Hukuku Emsal Kararlar V8 — Cilt XV	Kira Hukuku V8 Cilt XV: Taşınır Kirası	Borçlar ve sözleşmeler	V8 Cilt XV	guncel		kira-hukuku-v	195	0
+kira-v8-c16	Kira_Hukuku_Emsal_Kararlar_Cilt_XVI	Kira Hukuku Emsal Kararlar V8 — Cilt XVI	Kira Hukuku V8 Cilt XVI: Finansal Kiralama	Borçlar ve sözleşmeler	V8 Cilt XVI	guncel		kira-hukuku-v	196	0
+fidic-c1	FIDIC_Emsal_Kararlar_Guncel_Cilt_I	FIDIC Sözleşmelerine İlişkin Emsal Kararlar (Güncel) — Cilt I	FIDIC Güncel Cilt I: Türk Mahkemesi Kararları	Borçlar ve sözleşmeler	Güncel Cilt I	guncel		fidic-guncel	197	1
+fidic-c2	FIDIC_Emsal_Kararlar_Guncel_Cilt_II	FIDIC Sözleşmelerine İlişkin Emsal Kararlar (Güncel) — Cilt II	FIDIC Güncel Cilt II: Hakem Kararları	Borçlar ve sözleşmeler	Güncel Cilt II	guncel		fidic-guncel	198	1
+fidic-c3	FIDIC_Emsal_Kararlar_Guncel_Cilt_III	FIDIC Sözleşmelerine İlişkin Emsal Kararlar (Güncel) — Cilt III	FIDIC Güncel Cilt III: Yabancı Mahkeme Kararları	Borçlar ve sözleşmeler	Güncel Cilt III	guncel		fidic-guncel	199	1
+cisg-c1	CISG_Emsal_Kararlar_Guncel_Cilt_I	CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt I	CISG Güncel Cilt I: Türk Mahkemesi Kararları	Borçlar ve sözleşmeler	Güncel Cilt I	guncel		cisg-guncel	200	1
+cisg-c2	CISG_Emsal_Kararlar_Guncel_Cilt_II	CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt II	CISG Güncel Cilt II: Yabancı Mahkeme Kararları	Borçlar ve sözleşmeler	Güncel Cilt II	guncel		cisg-guncel	201	1
+cisg-c3	CISG_Emsal_Kararlar_Guncel_Cilt_III	CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt III	CISG Güncel Cilt III: Hakem Kararları	Borçlar ve sözleşmeler	Güncel Cilt III	guncel		cisg-guncel	202	1
+enerji-tahkimi-c1	Enerji_Tahkimi_Emsal_Kararlar_Cilt_I	Enerji Tahkimine İlişkin Emsal Kararlar — Cilt I	Enerji Tahkimi Cilt I: Enerji Şartı Antlaşması: Yetki ve Usul	Arabuluculuk ve tahkim	Cilt I	guncel		enerji-tahkimi	203	1
+enerji-tahkimi-c2	Enerji_Tahkimi_Emsal_Kararlar_Cilt_II	Enerji Tahkimine İlişkin Emsal Kararlar — Cilt II	Enerji Tahkimi Cilt II: Yatırımcının Korunması	Arabuluculuk ve tahkim	Cilt II	guncel		enerji-tahkimi	204	1
+enerji-tahkimi-c3	Enerji_Tahkimi_Emsal_Kararlar_Cilt_III	Enerji Tahkimine İlişkin Emsal Kararlar — Cilt III	Enerji Tahkimi Cilt III: Sektörel Uyuşmazlıklar	Arabuluculuk ve tahkim	Cilt III	guncel		enerji-tahkimi	205	1
+enerji-tahkimi-c4	Enerji_Tahkimi_Emsal_Kararlar_Cilt_IV	Enerji Tahkimine İlişkin Emsal Kararlar — Cilt IV	Enerji Tahkimi Cilt IV: Ticari Enerji Sözleşmelerinde Tahkim	Arabuluculuk ve tahkim	Cilt IV	guncel		enerji-tahkimi	206	1
+enerji-tahkimi-c5	Enerji_Tahkimi_Emsal_Kararlar_Cilt_V	Enerji Tahkimine İlişkin Emsal Kararlar — Cilt V	Enerji Tahkimi Cilt V: Tazminat	Arabuluculuk ve tahkim	Cilt V	guncel		enerji-tahkimi	207	1
+enerji-tahkimi-c6	Enerji_Tahkimi_Emsal_Kararlar_Cilt_VI	Enerji Tahkimine İlişkin Emsal Kararlar — Cilt VI	Enerji Tahkimi Cilt VI: Başvurular ve Tenfiz	Arabuluculuk ve tahkim	Cilt VI	guncel		enerji-tahkimi	208	1
+enerji-tahkimi-c7	Enerji_Tahkimi_Emsal_Kararlar_Cilt_VII	Enerji Tahkimine İlişkin Emsal Kararlar — Cilt VII	Enerji Tahkimi Cilt VII: Türk Kararları	Arabuluculuk ve tahkim	Cilt VII	guncel		enerji-tahkimi	209	1

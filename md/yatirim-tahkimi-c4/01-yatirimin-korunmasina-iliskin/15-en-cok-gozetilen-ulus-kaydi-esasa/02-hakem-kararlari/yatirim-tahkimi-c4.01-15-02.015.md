@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-15-02"
 parca: "15/20"
-sira: "1876-1877"
+sira: "1890-1891"
 karar_sayisi: 2
 onceki: "yatirim-tahkimi-c4.01-15-02.014.md"
 sonraki: "yatirim-tahkimi-c4.01-15-02.016.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 15/20 · sıra 1876-1877. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 15/20 · sıra 1890-1891. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## HOCHTIEF Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/07/31, Separate and Dissenting Opinion (October 24, 2011) \[İngilizce]
 

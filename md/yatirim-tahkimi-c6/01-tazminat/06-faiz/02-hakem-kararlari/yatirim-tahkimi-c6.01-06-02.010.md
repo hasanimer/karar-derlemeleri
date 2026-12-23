@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "10/24"
-sira: "621-629"
+sira: "627-635"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c6.01-06-02.009.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 10/24 · sıra 621-629. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 10/24 · sıra 627-635. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Olympic Entertainment Group AS v. Ukraine, PCA Case No. 2019-18, Award (April 15, 2021) \[İngilizce]
 

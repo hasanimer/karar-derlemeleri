@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "4/4"
-sira: "129-132"
+sira: "130-133"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c5.01-02-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1bb_hSdKXAqdOTI5S1gA4glPFd76Y_Xdw/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › II. ZORUNLULUK HÂLİ › C. HAKEM KARARLARI · parça 4/4 · sıra 129-132. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › II. ZORUNLULUK HÂLİ › C. HAKEM KARARLARI · parça 4/4 · sıra 130-133. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## LG&E Energy Corp., LG&E Capital Corp. and LG&E International Inc. v. Argentine Republic, ICSID Case No. ARB/02/1, Award (July 25, 2007) \[İngilizce]
 

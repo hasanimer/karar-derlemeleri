@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-14-01"
 parca: "8/10"
-sira: "1764-1769"
+sira: "1776-1781"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-14-01.007.md"
 sonraki: "yatirim-tahkimi-c4.01-14-01.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 8/10 · sıra 1764-1769. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 8/10 · sıra 1776-1781. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Railroad Development Corporation v. Republic of Guatemala, ICSID Case No. ARB/07/23, Award (June 29, 2012) \[İngilizce]
 

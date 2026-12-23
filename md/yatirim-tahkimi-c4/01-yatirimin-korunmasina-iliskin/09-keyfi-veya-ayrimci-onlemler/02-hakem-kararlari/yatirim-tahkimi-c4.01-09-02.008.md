@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "8/12"
-sira: "1226-1234"
+sira: "1234-1242"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c4.01-09-02.007.md"
 sonraki: "yatirim-tahkimi-c4.01-09-02.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IX. KEYFİ VEYA AYRIMCI ÖNLEMLER › C. HAKEM KARARLARI · parça 8/12 · sıra 1226-1234. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IX. KEYFİ VEYA AYRIMCI ÖNLEMLER › C. HAKEM KARARLARI · parça 8/12 · sıra 1234-1242. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Joshua Dean Nelson v. United Mexican States, ICSID Case No. UNCT/17/1, Award of the Tribunal - Corrected (June 5, 2020) \[İngilizce]
 

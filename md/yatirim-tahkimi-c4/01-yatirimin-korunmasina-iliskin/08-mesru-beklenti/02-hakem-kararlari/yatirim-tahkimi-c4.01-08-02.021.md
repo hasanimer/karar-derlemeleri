@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "21/29"
-sira: "1096-1101"
+sira: "1104-1109"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-08-02.020.md"
 sonraki: "yatirim-tahkimi-c4.01-08-02.022.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 21/29 · sıra 1096-1101. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 21/29 · sıra 1104-1109. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Award of the Tribunal (July 21, 2017) \[İngilizce]
 

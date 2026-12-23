@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "2/3"
-sira: "453-462"
+sira: "473-482"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-04-02.001.md"
 sonraki: "yatirim-tahkimi-c7.01-04-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IV. ÜÇÜNCÜ KİŞİ FİNANSMANI › C. HAKEM KARARLARI · parça 2/3 · sıra 453-462. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IV. ÜÇÜNCÜ KİŞİ FİNANSMANI › C. HAKEM KARARLARI · parça 2/3 · sıra 473-482. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Bacilio Amorrortu (USA) v. The Republic of Peru, PCA Case No. 2020-11, Partial Award on Jurisdiction (August 5, 2022) \[İngilizce]
 

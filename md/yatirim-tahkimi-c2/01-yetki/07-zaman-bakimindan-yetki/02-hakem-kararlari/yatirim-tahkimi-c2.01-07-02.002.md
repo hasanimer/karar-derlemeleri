@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "2/10"
-sira: "556-565"
+sira: "563-572"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c2.01-07-02.001.md"
 sonraki: "yatirim-tahkimi-c2.01-07-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 2/10 · sıra 556-565. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 2/10 · sıra 563-572. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Legacy Vulcan, LLC v. United Mexican States, ICSID Case No. ARB/19/1, Award (Redacted) (July 27, 2026) \[İngilizce]
 

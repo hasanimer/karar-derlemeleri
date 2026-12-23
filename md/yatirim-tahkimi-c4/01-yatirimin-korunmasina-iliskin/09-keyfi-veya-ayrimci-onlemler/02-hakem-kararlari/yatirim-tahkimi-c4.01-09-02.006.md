@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "6/12"
-sira: "1215-1218"
+sira: "1223-1226"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c4.01-09-02.005.md"
 sonraki: "yatirim-tahkimi-c4.01-09-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IX. KEYFİ VEYA AYRIMCI ÖNLEMLER › C. HAKEM KARARLARI · parça 6/12 · sıra 1215-1218. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IX. KEYFİ VEYA AYRIMCI ÖNLEMLER › C. HAKEM KARARLARI · parça 6/12 · sıra 1223-1226. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (November 5, 2021) \[İngilizce]
 

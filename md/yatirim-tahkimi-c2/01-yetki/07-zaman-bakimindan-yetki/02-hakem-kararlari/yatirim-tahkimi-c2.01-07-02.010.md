@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "10/10"
-sira: "633-636"
-karar_sayisi: 4
+sira: "640-644"
+karar_sayisi: 5
 onceki: "yatirim-tahkimi-c2.01-07-02.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 10/10 · sıra 633-636. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 10/10 · sıra 640-644. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Industria Nacional de Alimentos, S.A. and Indalsa Perú, S.A. (formerly Empresas Lucchetti, S.A. and Lucchetti Perú, S.A.) v. Republic of Peru, ICSID Case No. ARB/03/4, Award of the Tribunal (February 7, 2005) \[İngilizce]
 
@@ -64,7 +64,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 186\. On many occasions the critical date for the purpose of jurisdiction is whether the dispute arose before or after the entry into force of the relevant treaty. This is the situation specifically considered in Mondev, where events or conduct prior to that date were considered only for the purpose of establishing breaches subsequent to the entry into force of the treaty. Similarly, in Maffezini the Tribunal held that events before the critical date might be factors leading to the legal dispute after that date. The critical date in this case is not the incorporation date of the Project Company but again that of the entry into force of the Treaty. Every dispute affecting the investment arose in this case after the Treaty had entered into force.
 
-**Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]:**
+## Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw1346.pdf
 

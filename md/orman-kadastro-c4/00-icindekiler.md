@@ -9,7 +9,7 @@ karar_sayisi: 2012
 dosya_sayisi: 129
 kaynak_pdf: "https://drive.google.com/file/d/1c3mqlcCb7cDM4dn9t_lcbuODU9l3fXIZ/view"
 paylasim: "https://x.com/hakandimdik/status/2131146378420093431"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-15-02"
 parca: "2/20"
-sira: "1794-1800"
-karar_sayisi: 7
+sira: "1806-1813"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-15-02.001.md"
 sonraki: "yatirim-tahkimi-c4.01-15-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 2/20 · sıra 1794-1800. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 2/20 · sıra 1806-1813. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Hela Schwarz GmbH v. People's Republic of China, ICSID Case No. ARB/17/19, Award of the Tribunal (December 10, 2025) \[İngilizce]
 
@@ -167,7 +167,7 @@ DS20513_Sp.pdf
 
 420\. Por su parte, el Artículo 10.03 del Tratado establece lo siguiente: Artículo 10.03 Trato de nación más favorecida 1. Cada Parte otorgará a los inversionistas de la otra Parte un trato no menos favorable que el que otorgue, en circunstancias similares, a los inversionistas de cualquier otra Parte o de un país no Parte, en lo referente al establecimiento, adquisición, expansión, administración, conducción, operación, venta u otra disposición de inversiones. 2. Cada Parte otorgará a las inversiones de inversionistas de la otra Parte un trato no menos favorable que el que otorgue, en circunstancias similares, a las inversiones de inversionistas de cualquier otra Parte o de un país no Parte, en lo referente al establecimiento, adquisición, expansión, administración, conducción, operación, venta u otra disposición de inversiones.
 
-**Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]:**
+## Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/
 

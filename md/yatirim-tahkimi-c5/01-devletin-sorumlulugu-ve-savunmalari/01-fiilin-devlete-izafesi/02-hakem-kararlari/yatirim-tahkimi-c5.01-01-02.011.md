@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "11/12"
-sira: "84-93"
+sira: "85-94"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c5.01-01-02.010.md"
 sonraki: "yatirim-tahkimi-c5.01-01-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › I. FİİLİN DEVLETE İZAFESİ › C. HAKEM KARARLARI · parça 11/12 · sıra 84-93. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › I. FİİLİN DEVLETE İZAFESİ › C. HAKEM KARARLARI · parça 11/12 · sıra 85-94. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Duke Energy International Peru Investments No. 1 Ltd. v. Republic of Peru, ICSID Case No. ARB/03/28, AWARD (August 18, 2008) \[İngilizce]
 

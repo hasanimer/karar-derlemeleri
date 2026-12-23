@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "6/10"
-sira: "395-403"
+sira: "399-407"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c6.01-04-02.005.md"
 sonraki: "yatirim-tahkimi-c6.01-04-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › C. HAKEM KARARLARI · parça 6/10 · sıra 395-403. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › C. HAKEM KARARLARI · parça 6/10 · sıra 399-407. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## OperaFund Eco-Invest SICAV PLC and Schwab Holding AG v. Kingdom of Spain, ICSID Case No. ARB/15/36, Award of the Tribunal (September 6, 2019) \[İngilizce]
 

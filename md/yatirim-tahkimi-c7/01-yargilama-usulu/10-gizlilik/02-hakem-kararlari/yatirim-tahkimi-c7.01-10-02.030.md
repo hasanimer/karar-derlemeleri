@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "30/34"
-sira: "2021-2030"
+sira: "2062-2071"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-10-02.029.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.031.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 30/34 · sıra 2021-2030. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 30/34 · sıra 2062-2071. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Churchill Mining Plc and Planet Mining Pty Ltd, formerly ARB/12/14 v. Republic of Indonesia, ICSID Case No. ARB/12/14 and 12/40, Annex B to Procedural Order No. 16 (April 6, 2015) \[İngilizce]
 

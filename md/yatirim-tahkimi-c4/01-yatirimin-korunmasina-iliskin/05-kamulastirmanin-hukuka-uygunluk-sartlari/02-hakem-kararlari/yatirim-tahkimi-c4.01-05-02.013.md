@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "13/14"
-sira: "506-517"
+sira: "507-518"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c4.01-05-02.012.md"
 sonraki: "yatirim-tahkimi-c4.01-05-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › V. KAMULAŞTIRMANIN HUKUKA UYGUNLUK ŞARTLARI › C. HAKEM KARARLARI · parça 13/14 · sıra 506-517. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › V. KAMULAŞTIRMANIN HUKUKA UYGUNLUK ŞARTLARI › C. HAKEM KARARLARI · parça 13/14 · sıra 507-518. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Ioannis Kardassopoulos v. Georgia, ICSID Case No. ARB/05/18, Award (March 3, 2010) \[İngilizce]
 

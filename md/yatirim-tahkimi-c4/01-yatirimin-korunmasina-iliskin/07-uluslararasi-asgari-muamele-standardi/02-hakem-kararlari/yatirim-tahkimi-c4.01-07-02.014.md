@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "14/24"
-sira: "888-895"
-karar_sayisi: 8
+sira: "897-902"
+karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-07-02.013.md"
 sonraki: "yatirim-tahkimi-c4.01-07-02.015.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,38 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VII. ULUSLARARASI ASGARİ MUAMELE STANDARDI › C. HAKEM KARARLARI · parça 14/24 · sıra 888-895. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Georg Gavrilović and Gavrilović d.o.o. v. Republic of Croatia, ICSID Case No. ARB/12/39, Award (July 25, 2018) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3985/
-
-DS11355_En.pdf
-
-144\. Since the Purchase Agreement on 11 November 1991, the Claimants entered into negotiations on several occasions in an attempt to settle ownership of ... d.o.o.’s assets. The Respondent characterises its negotiation efforts with the Claimants as a “constructive discussion” lasting more than 10 years. During Claimants’ Memorial, § II.D.7(a). Letter from Mr ..., Chief of Mission of the Regional Mission in Central Europe, IFC, to Mr ... dated 20 May 1996 (C-0135); Fax from Mr ..., IFC, to Mr ... dated 11 June 1996 (C-0134). IFC 1996 Report (C-0061), Annex 3, Table 2; Smith Statement, ¶ 6; “The Austrian Chancellor Klima Does Not Want to Come to Croatia as Long as the ... Dispute is Not Resolved”, Večernji list, 21-22 June 1999 (C-0080) at p 1 (“Đuro ... has DEM 15 million of the World Bank frozen due to the lawsuit \[…] his arrangement with the World Bank from which he should draw credit tranches in two stages of DEM 15 million, that he would invest into further production development, has been put on ice.”).
-Letter to Mr ... from Mr ... and Mr ..., Bank der Österreichischen Postsparkasse Aktiengesellschaft dated July 5, 1996 (C-0139), p 1; seealso Claimants’ Memorial, ¶¶ 209-214 (listing lost financing opportunities due to lack of title). See Compass Lexecon Report, ¶¶ 28 et seq.; Fax to ... from Mr ... of Lißner Engineering Service dated 28 June 2006 (C-0145); Lißner 2006 Business Plan (C-0144); IFC 2002 Report (C-0142). Respondent’s Counter-Memorial, § II.E.2. ... Sr ..., ¶ 67. Respondent’s Counter-Memorial, ¶ 162. negotiation efforts beginning in 1996, the Respondent claims it went so far as to “recognise the validity of the Purchase Agreement, notwithstanding the numerous violations of the Bankruptcy Act and would, in addition, recognise the Second Claimant’s title to the new and old factories as assets essential to its meat producing activities.” A settlement agreement was drawn up, but never signed.
-
-…
-
-679\. As stated above, it was the work of Mr ..., a geodetic engineer, which formed the basis of identifying the Properties and plots which are the subject matter of the Claimants’ claim.
-
-…
-
-956\. Legitimate expectations founded on specific assurances or representations made by the State to the investor are protected. The reasonableness of an asserted expectation is to be determined objectively at the time the investment is made, with due regard to the circumstances of the case. Legitimate expectations with respect to consistency and Respondent’s PHB, ¶ 698. Respondent’s Counter-Memorial, ¶ 536-540. See, e.g., Eureko v Poland (CL-0047), ¶ 235, Toto v Lebanon (CL-0049), ¶ 152; MTD v Chile (CL-0050), ¶ 114. Tecmed v Mexico (CL-0041), ¶ 154. El Paso v Argentina (CL-0053), ¶ 348. See also EDF v Romania (CL-0048), ¶ 216. Marvin Roy Feldman Karpa v United Mexican States, ICSID Case No ARB(AF)/99/1, Award, 16 December 2002 (Feldman v Mexico) (CL-0085), ¶ 148: “The facts, and the reasonableness of the Claimant’s reliance in Metalclad, are thus quite different from the instant case. The assurances received by the investor from the Mexican government in Metalclad were definitive, unambiguous and repeated”; Methanex Corporation v United States of America, NAFTA/UNCITRAL, Award, 3 August 2005 (CL-0157), ¶ IV.D.10:
-“\[Methanex] did not enter the United States market because of special representations made to it. Hence this case is not like Revere, where specific commitments respecting restraints on certain future regulatory actions were made to induce investors to enter a market and then those commitments were not honoured”; Glamis Gold, Ltd. v United States of America, UNCITRAL, Award, 8 June 2009 (Glamis v USA) (CL-0095), ¶ 767: “There did not exist, therefore, the quasi-contractual inducement that the Tribunal has found is a prerequisite for consideration of a breach of Article 1105(1) based upon repudiated investor expectations”, and ¶ 620: “Merely not living up to expectations cannot be sufficient to find a breach of Article 1105 of the NAFTA. Instead, Article 1105(1) requires the evaluation of whether the State made any specific assurance or commitment to the investor so as to induce its expectations”; Mamidoil Jetoil Greek Petroleum Products Societe S.A. v Republic of Albania, ICSID Case No ARB/11/24, Award, 30 March 2015 (Mamidoil v Albania) (RL-0180), ¶¶ 643-644:
-“A representation, even by conduct, must therefore amount to a clear and identifiable commitment, which is attributable to the person who makes the representation, and which is reasonably conveyed to the addressee \[…] In the Tribunal’s view, this does not amount to specific representations and undertakings to assure the stability of the legal framework with specific reference to Claimant’s investment.” EDF v Romania (CL-0048), ¶¶ 217, 219. due process in State actions and relations may also be protected, although subject to qualifications. There is little utility in further consideration of this proposition in the abstract; it is a question to be considered by close reference to the factual and evidentiary matrix. ISSUE 5.2:CAN THERE BE A LEGITIMATE EXPECTATION IN RESPECT OF PROPERTY TO WHICH THE CLAIMANTS HAVE NO PROPERTY RIGHT OR CONTRACTUAL RIGHT? The Claimants’ Arguments …
-
-## Veolia Propreté v. Arab Republic of Egypt, ICSID Case No. ARB/12/15, Award of the Tribunal (May 25, 2018) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C2280/
-
-DS18680_En.pdf
-
-144\. In its Reply, the Claimant emphasises that, contrary to what the Respondent suggests and as explained in Glamis Gold v. United States, Article 3 does not require the Tribunal to identify and apply the minimum standard of treatment under customary international law. That would only be the case for treaties that expressly assimilate fair and equitable treatment with the minimum standard of treatment. In contrast, in treaties such as the France-Egypt BIT, the correct methodology for the application of the “standard autonome” of FET contained in the BIT would be that of treaty interpretation in accordance with the rules codified in Articles 31-33 of the Vienna Convention on the Law of Treaties. For the Claimant, fair and equitable treatment is “par nature un standard évolutif et flexible”, the content of which has been helpfully elucidated by the case law of arbitral tribunals.
-
-…
-
-153\. The Respondent likewise rejects the methodology of treaty interpretation advocated by the Claimant for Article 3(1) of the BIT, which would be “based on the false premise that there is one common and uniform notion of fair and equitable treatment”. Given that the Claimant’s interpretation would lead to an “ambiguous or obscure meaning” of the text of Article 3(1) of the BIT, recourse should be had to the travaux préparatoires of the France- Egypt BIT, which would instead support the Respondent’s view that the treaty refers to the minimum standard of treatment under customary international law. The Respondent points, in this connection, to the report of the French Minister of Foreign Affairs when the BIT was presented to the French Parliament, which expressed the understanding that Article 3 refers to the standard in general international law. The Respondent also argues, relying on the work of commentators, that France used as a model for the France-Egypt BIT the Draft Convention on the Protection of Foreign Property and Resolution of the Council of the OECD, the FET clause of which was meant to reflect the minimum standard of treatment.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VII. ULUSLARARASI ASGARİ MUAMELE STANDARDI › C. HAKEM KARARLARI · parça 14/24 · sıra 897-902. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Attorney General of Canada v. William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware, INC., Judgment and reasons table of contents (May 2, 2018) \[İngilizce]
 

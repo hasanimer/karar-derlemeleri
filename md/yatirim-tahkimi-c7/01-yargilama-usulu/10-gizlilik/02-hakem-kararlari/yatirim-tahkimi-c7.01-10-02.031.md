@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "31/34"
-sira: "2031-2036"
-karar_sayisi: 6
+sira: "2072-2079"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c7.01-10-02.030.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.032.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 31/34 · sıra 2031-2036. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 31/34 · sıra 2072-2079. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Abaclat and others v. Argentine Republic, ICSID Case No. ARB/07/5, Procedural Order No. 28 (June 9, 2014) \[İngilizce]
 
@@ -58,7 +58,7 @@ DC4573_En.pdf
 The Government of Canada (and its legal counsel) and ... Company (and its legal counsel). FROM: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 1. IN CONSIDERATION of being provided with materials in connection with the arbitration between ... and Company and the Government of Canada, over which claims for confidentiality have been advanced ("Confidential Information"), I hereby agree to maintain the confidentiality of such material. It shall not be copied or disclosed to any other person who has not signed a Confidentiality Undertaking nor shall the material so obtained be used by me for any purposes other than in connection with this proceeding. 2. I acknowledge that I am aware of the Confidentiality Order that has been agreed to by the Disputing Parties, a copy of which is attached to this Undertaking, and agree to be bound by it. 3. I will promptly return any Confidential Information received by me to the Disputing Party that provided me with such materials or the information recorded in those materials, at the conclusion of my involvement in these proceedings. 4.
 I acknowledge and agree that either of the Disputing Parties to this arbitration is entitled to relief to restrain breaches of this Confidentiality Order, to enforce the terms and provisions hereof in addition to any other remedy to which any Disputing Party to this arbitration may be entitled at law or in equity. 5. I agree to submit to the jurisdiction of the courts: a. For residents of Canada in the Province of Ontario; or b. For residents of the United States of America in the District of Columbia ; or c. For residents of another jurisdiction, at their choice   In the Province of Ontario   In the District of Columbia \[Please check one box] SIGNED, SEALED AND DELIVERED before a witness this \_\_\_\_\_\_\_\_ day of \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_20\_\_\_\_\_\_\_. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (Print Name) (Print Witness Name) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (Signature) (Witness Signature)
 
-**ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify a Majority of the Tribunal (May 5, 2014) \[İngilizce]:**
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify a Majority of the Tribunal (May 5, 2014) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC4492_En.pdf
 
@@ -70,7 +70,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 19\. Venezuela argumenta que los Árbitros Recusados infirieron que las alegaciones de las Demandantes relativas a las negociaciones sobre compensación eran ciertas, dado que la Demandada no presentó evidencia alguna de lo que había ocurrido durante el período crítico de las negociaciones. Venezuela alega que los Árbitros Recusados ignoraron el Acuerdo de Confidencialidad entre las partes en las negociaciones sobre compensación, puesto que la Demandada había comentado sobre negociaciones anteriores y, por lo tanto, los Árbitros Recusados asumieron que Venezuela no se sentía limitada por el Acuerdo de Confidencialidad y debería haber proporcionado evidencia adicional. Venezuela afirma que “mientras que, como una cuestión de derecho, nunca es apropiado inferir una negociación de mala fe por parte del Estado, como una cuestión de lógica, los Árbitros Recusados estaban obviamente equivocados en hacer una inferencia derivada de la supuesta falta de evidencia en este caso”.
 
-**Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]:**
+## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC7836_En.pdf
 

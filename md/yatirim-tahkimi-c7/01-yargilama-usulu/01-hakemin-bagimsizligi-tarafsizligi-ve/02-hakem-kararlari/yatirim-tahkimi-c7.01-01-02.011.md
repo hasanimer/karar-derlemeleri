@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "11/14"
-sira: "94-99"
-karar_sayisi: 6
+sira: "101-112"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-01-02.010.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.012.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,49 +19,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 11/14 · sıra 94-99. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 11/14 · sıra 101-112. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
-## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Decision on the Proposal to Disqualify Teresa Cheng (August 26, 2015) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC6612_En.pdf
-
-19\. The Respondent stated that it understands that the timetable established to consider the disqualification proposal was based on the late disclosure by Ms. ... of her relationship with the law firm representing Total in the present annulment proceeding. Nevertheless, Respondent asked the majority of the Committee to take the necessary time to consider and decide this delicate issue that affects the integrity of the proceedings, and even to evaluate the postponement of the hearing on annulment fixed for September 1 and 2, 2015. a.Grounds for the Disqualification Proposal and Application of the Procedure under the ICSID Convention to the disqualification of a member of the ad hoc Committee …
-
-…
-
-22\. Argentina emphasizes that, contrary to Claimant’s statements, the Disqualification Proposal was not filed for any tactical or dilatory reasons, but as a result of Ms. ... disclosures. The submission of disqualification proposals is not an exclusive practice of the Argentine Republic in the context of investment arbitration. Disqualification proposals submitted by Respondent have been based upon justified grounds, in such a way that in one of those cases the proposal was accepted and in the other the arbitrator resigned. Argentina also refers to the case of EDF International S.A., SAUR Internacional S.A. and León Participaciones Argentinas S.A. v. Argentine Republic, an annulment committee of which Ms. ... is also a member and in which the existence of a conflict of interest affecting one of the arbitrators of the tribunal has been extensively discussed.
-
-…
-
-89\. Second, it must be remembered that the procedure for disqualification is intended to ensure that arbitrators preserve the qualities of independence and impartiality not only at the time of appointment but throughout the proceeding.
-
-90\. Article 57 of the ICSID Convention is clear in stating that disqualification may be proposed when there is a manifest lack of the qualities required by paragraph (1) of Article 14. Therefore, it could not be argued that the drafters of the Convention only wanted to allow the procedure to be applicable to the disqualification of arbitrators and not annulment committee members, insofar as the latter must meet the same qualifications that the disqualification process seeks to protect. The majority of the Committee also notes that because there are no other proceedings in the ICSID system to disqualify annulment committees members, the existing procedure referred to in Articles 57, 58 and 14(1) of the ICSID Convention and Arbitration Rule 9 should apply.
-
-91\. Based on the above reasons, the majority of the Committee considers that there is indeed a procedure in the ICSID Convention that allows it to consider and decide the Disqualification Proposal filed by Argentina against Teresa Cheng and that the procedure is the same one as specified for the disqualification of arbitrators.
-
-### *Asıl metin (İspanyolca*)
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC6612_Sp.pdf
-
-19\. La Demandada manifestó que entiende que el calendario establecido para atender la propuesta de recusación se debe a la tardía revelación por parte de la Señora ... de sus relaciones con el estudio jurídico que representa a Total en el presente procedimiento de anulación. Sin embargo, la Demandada solicitó a la mayoría del Comité que tomara el tiempo necesario para considerar y decidir esta delicada cuestión que afecta la integridad del procedimiento, inclusive al punto de evaluar la postergación de la audiencia de anulación fijada para el 1 y 2 de septiembre de 2015. a.Las motivaciones de la Propuesta de Recusación y la Aplicación del Procedimiento del Convenio CIADI a la recusación de un miembro de comité ad hoc
-
-…
-
-22\. Argentina es enfática en afirmar que, contrario a lo alegado por la Demandante, la Propuesta de Recusación no obedece a ninguna finalidad táctica o dilatoria, sino que se refiere a la declaración de la Señora .... La presentación de propuestas de recusación no es una práctica exclusiva de la República Argentina en el contexto del arbitraje de inversión. Las propuestas que ha presentado la Demandada se han basado en motivos justificados, de modo que en uno de esos casos dicha propuesta fue aceptada y en otro el árbitro renunció. Argentina se refiere también al caso EDF International S.A., SAUR Internacional S.A. y León Participaciones Argentinas S.A. c. República Argentina, comité de anulación del que también hace parte la Señora ... y en el que se ha discutido extensamente la existencia de un conflicto de interés de uno de los árbitros del tribunal.
-
-…
-
-89\. En segundo lugar, debe recordarse que el procedimiento de recusación está previsto para garantizar que los árbitros preserven las cualidades de independencia e imparcialidad no solamente al momento de su designación sino a lo largo del proceso.
-
-…
-
-90\. El Artículo 57 del Convenio CIADI es claro al señalar que la propuesta de recusación se presentará por una carencia manifiesta de las cualidades exigidas por el apartado (1) del Artículo 14. Por lo tanto, no podría afirmarse que los redactores del Convenio tan sólo quisieron permitir que el procedimiento fuere aplicable a la recusación de árbitros y no a la de los integrantes de comités de anulación, en tanto que éstos últimos deben cumplir con las mismas calidades que el proceso de recusación busca proteger. La mayoría del Comité observa además que al no existir otro procedimiento en el sistema CIADI para recusar a miembros de comités de anulación, debe aplicarse el procedimiento existente al que se refieren los Artículos 57, 58 y 14(1) del Convenio CIADI y la Regla de Arbitraje 9.
-
-…
-
-91\. Por todo lo anterior, la mayoría del Comité considera que sí existe un procedimiento en el Convenio CIADI que le permita conocer y decidir sobre la Propuesta de Recusación contra Teresa Cheng formulada por Argentina y que el procedimiento es el mismo señalado para la recusación de los árbitros.
-
-**ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify a Majority of the Tribunal (July 1, 2015) \[İngilizce]:**
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify a Majority of the Tribunal (July 1, 2015) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC6172_En.pdf
 
@@ -136,7 +96,7 @@ El ala oeste se alquiló muy recientemente a Tory’s LLP, una importante firma 
 
 47\. Por las razones expuestas previamente, el Presidente resuelve lo siguiente: 1.Desestimar la propuesta de recusación del Sr. ... formulada por la Demandada de conformidad con el Artículo 57 del Convenio CIADI; 2.Rechazar la propuesta de recusación del Sr. ... formulada por la Demandada de conformidad con el Artículo 57 del Convenio CIADI por considerarla extemporánea. \[Firmado] \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Presidente del Consejo Administrativo del CIADI Dr. ...
 
-**Highbury International AVV, Compañía Minera de Bajo Caroní AVV, and Ramstein Trading Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/14/10, Decisión sobre la propuesta de recusación de la profesora brigitte stern (June 9, 2015) \[İspanyolca]:**
+## Highbury International AVV, Compañía Minera de Bajo Caroní AVV, and Ramstein Trading Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/14/10, Decisión sobre la propuesta de recusación de la profesora brigitte stern (June 9, 2015) \[İspanyolca]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw4328.pdf
 
@@ -152,7 +112,7 @@ Observaciones de la Profesora Stern a la Recusación, de 30 de enero de 2015, p.
 
 79\. En cuanto a la normativa aplicable, la única disposición con carácter obligatorio aplicable a la recusación de un árbitro en un procedimiento CIADI es el Artículo 57 del Convenio (en conjunción con el Articulo 14 (1) del Tratado y la Regla 6 (2) de las Reglas de Arbitraje). Sentado este principio, el Tribunal no puede desconocer la relevancia de las Directrices de la IBA: aunque su naturaleza jurídica sea la de meras recomendaciones elaboradas por una asociación internacional de abogados, las Partes las han invocado como si de Derecho positivo se tratara y es indudable que en el arbitraje internacional, incluyendo el de inversión, gozan de un alto nivel de aceptación.
 
-**ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify a Majority of the Tribunal (May 5, 2014) \[İngilizce]:**
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify a Majority of the Tribunal (May 5, 2014) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC4492_En.pdf
 
@@ -213,3 +173,63 @@ ARB/07/22), Decisión del comité ad hoc sobre la solicitud de anulación, 29 de
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C300/DC3972_En.pdf
 
 63\. Article 57 of the ICSID Convention allows a party to propose the disqualification of any member of a tribunal. It reads as follows: “A party may propose to a Commission or Tribunal the disqualification of any of its members on account of any fact indicating a manifest lack of the qualities required by paragraph (1) of Article 14. A party to arbitration proceedings may, in addition, propose the disqualification of an arbitrator on the ground that he was ineligible for appointment to the Tribunal under Section 2 of Chapter IV.”
+
+## Repsol, S.A. and Repsol Butano, S.A. v. Argentine Republic, ICSID Case No. ARB/12/38, Decision on the Proposal for Disqualification of Arbitrators Francisco Orrego Vicuña and Claus von Wobeser (December 13, 2013) \[İspanyolca]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C2684/
+
+DC4032_Sp.pdf
+
+3\. Explicaciones del Profesor Orrego Vicuña .................................................................................... 10 C. ARGUMENTOS DE LAS PARTES SOBRE LA PROPUESTA DE RECUSACIÓN DEL DR. CLAUS VON WOBESER Y EXPLICACIONES DEL ÁRBITRO .................................................. 11 1. Propuesta de recusación presentada por Argentina ........................................................................ 11 a) Nombramiento y propuestas de designación del Dr. von Wobeser en otros arbitrajes contra Argentina.................................................................................................................................
+
+............ 11 b) Vínculos entre el Dr. von Wobeser y los abogados de las Demandantes ................................... 12 2. Observaciones de las Demandantes ............................................................................................... 13 a) Nombramiento y propuestas de designación del Dr. von Wobeser en otros arbitrajes contra Argentina.................................................................................................................................
+
+............ 13 b) Vínculos entre el Dr. von Wobeser y los abogados de las Demandantes ................................... 14 3. Explicaciones del Dr. von Wobeser ............................................................................................... 14 D. DECISIÓN DEL PRESIDENTE ........................................................................................................ 15 1. Estándar legal aplicable ................................................................................................................. 15 2. Análisis ...................................................................................................................................
+
+....... 17 a) Propuesta de recusación del Profesor Orrego Vicuña ................................................................. 17 b) Propuesta de recusación del Dr. von Wobeser ............................................................................ 19 E. DECISIÓN ..............................................................................................................................
+
+............ 21 iii A.HISTORIA PROCESAL 1. El 3 de diciembre de 2012 Repsol S.A. y ... S.A. (“Demandantes”), dos compañías incorporadas en el Reino de España, presentaron ante el Centro Internacional de Arreglo de Diferencias relativas a Inversiones (“CIADI” o “Centro”) una Solicitud de Arbitraje en contra de la República Argentina (“Argentina”). 2. El 18 de diciembre de 2012 la Secretaria General del CIADI registró la Solicitud de Arbitraje de conformidad con el Artículo 36(3) del Convenio sobre Arreglo de Diferencias Relativas a Inversiones entre Estados y Nacionales de Otros Estados (“Convenio”). 3. Puesto que las Partes no lograron llegar a un acuerdo respecto al método de constitución del tribunal, el 19 de febrero de 2013 las Demandantes escogieron la fórmula prevista por el Artículo 37(2)(b) del Convenio. Las Demandantes designaron al Profesor Francisco Orrego Vicuña, nacional de la República de Chile, como árbitro y propusieron al Sr. ..., nacional de Canadá, como presidente del tribunal.
+
+## Universal Compression International Holdings, S.L.U. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/9, Order of the Tribunal Suspending the Proceeding (September 16, 2013) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C1021/
+
+DC3812_En.pdf
+
+7\. From November 4, 2010 through May 20, 2011, the proceeding was suspended following each party’s proposal for the disqualification of an arbitrator under Article 57 of the Convention. In accordance with the parties’ agreement, these proposals were treated as “a proposal relating to the majority of the members of the Tribunal” and, as such, decided by the Chairman of the ICSID Administrative Council in accordance with Article 58 of the Convention.
+
+8\. By communication of May 20, 2011, the parties’ were informed of the Chairman’s decision to reject the disqualifications proposal. The proceeding was thus resumed on that same date, in accordance with ICSID Arbitration Rule 9(6).
+
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Jurisdiction and Merits (September 3, 2013) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC3772_En.pdf
+
+69\. By letter dated 5 October 2011, the Respondent proposed the disqualification of Mr ... pursuant to Article 57 of the ICSID Convention.
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC3772_Sp.pdf
+
+69\. Mediante una carta de fecha 5 de octubre de 2011, la Demandada propuso la recusación del Sr. ... de conformidad con el Artículo 57 del Convenio del CIADI.
+
+## Opic Karimum Corporation v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/14, Award of the Tribunal (May 28, 2013) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C1101/
+
+DC4552_En.pdf
+
+8\. On 17 January, 2011, the Claimant proposed the disqualification of Professor .... On 4 February, 2011, the Respondent filed observations on the Claimant’s proposal for 1 disqualification. On 17 February, 2011, Professor ... filed observations on the Claimant’s proposal for disqualification.
+
+9\. On 5 May 2011, Professor ... and Professor ..., acting under Article 58 of the ICSID Convention, dismissed the proposal for the disqualification of Professor ... made by the Claimant.
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C1101/
+
+DC4552_Sp.pdf
+
+8\. El 17 de enero de 2011, la Demandante propuso la recusación del Profesor Philippe Sands. El 4 de febrero de 2011, la Demandada presentó sus observaciones sobre la propuesta de recusación planteada por la Demandante. El 17 de febrero de 2011, el Profesor Sands presentó sus observaciones sobre la propuesta de recusación planteada por la Demandante.
+
+…
+
+9\. El 5 de mayo de 2011, el Profesor Jones y el Profesor Tawil, actuando conforme al Artículo 58 del Convenio del CIADI, desestimaron la propuesta de recusación del Profesor Sands formulada por la Demandante.

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "13/21"
-sira: "1085-1097"
+sira: "1097-1109"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c2.01-10-02.012.md"
 sonraki: "yatirim-tahkimi-c2.01-10-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 13/21 · sıra 1085-1097. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 13/21 · sıra 1097-1109. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Gold Reserve Inc. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/09/1, AWARD (September 22, 2014) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "7/21"
-sira: "1039-1045"
+sira: "1051-1057"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c2.01-10-02.006.md"
 sonraki: "yatirim-tahkimi-c2.01-10-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 7/21 · sıra 1039-1045. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 7/21 · sıra 1051-1057. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Decision on Annulment (May 29, 2019) \[İngilizce]
 

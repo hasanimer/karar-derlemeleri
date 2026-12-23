@@ -9,7 +9,7 @@ karar_sayisi: 598
 dosya_sayisi: 62
 kaynak_pdf: "https://drive.google.com/file/d/16ze6OigGIIVjHrffyhjWBRMlW5XQpwqM/view"
 paylasim: "https://x.com/hakandimdik/status/2132393693604896924"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "16/31"
-sira: "200-211"
+sira: "204-215"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c1.01-04-02.015.md"
 sonraki: "yatirim-tahkimi-c1.01-04-02.017.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 16/31 · sıra 200-211. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 16/31 · sıra 204-215. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Government of Canada, PCA Case No. 2009-04, Award on Damages (January 10, 2019) \[İngilizce]
 

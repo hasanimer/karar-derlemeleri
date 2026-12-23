@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "8/18"
-sira: "128-138"
+sira: "131-141"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c2.01-02-02.007.md"
 sonraki: "yatirim-tahkimi-c2.01-02-02.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 8/18 · sıra 128-138. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 8/18 · sıra 131-141. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Blue Bank International & Trust (Barbados) Ltd. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/20, AWARD (April 26, 2017) \[İngilizce]
 

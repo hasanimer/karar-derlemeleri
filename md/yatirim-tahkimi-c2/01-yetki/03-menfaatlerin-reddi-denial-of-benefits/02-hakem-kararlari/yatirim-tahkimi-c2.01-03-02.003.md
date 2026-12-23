@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "3/6"
-sira: "242-250"
+sira: "247-255"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c2.01-03-02.002.md"
 sonraki: "yatirim-tahkimi-c2.01-03-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 3/6 · sıra 242-250. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 3/6 · sıra 247-255. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Red Eagle Exploration Limited v. Republic of Colombia, ICSID Case No. ARB/18/12, Award of the Tribunal (February 28, 2024) \[İngilizce]
 

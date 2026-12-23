@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-13-02"
 parca: "9/13"
-sira: "1650-1662"
+sira: "1661-1673"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c4.01-13-02.008.md"
 sonraki: "yatirim-tahkimi-c4.01-13-02.010.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIII. TAM KORUMA VE GÜVENLİK › C. HAKEM KARARLARI · parça 9/13 · sıra 1650-1662. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIII. TAM KORUMA VE GÜVENLİK › C. HAKEM KARARLARI · parça 9/13 · sıra 1661-1673. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mesa Power Group, LLC v. Government of Canada, PCA Case No. 2012-17, Award (March 24, 2016) \[İngilizce]
 

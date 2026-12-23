@@ -9,8 +9,8 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "8/9"
-sira: "237-249"
-karar_sayisi: 13
+sira: "238-251"
+karar_sayisi: 14
 onceki: "yatirim-tahkimi-c10.01-03-01.007.md"
 sonraki: "yatirim-tahkimi-c10.01-03-01.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Tesw6aGdYVvsp2RaoOMJgrvzq0lS_iT-/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 8/9 · sıra 237-249. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 8/9 · sıra 238-251. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Blue Ridge Investments, L.l.c. v. Republic of Argentina, United States Court of Appeals for the Second Circuit, No. 12-04139, Opinion (August 19, 2013) \[İngilizce]
 
@@ -91,7 +91,7 @@ Kararın tam metni: https://caselaw.nationalarchives.gov.uk/ewca/civ/2009/755
 Svenska Petroleum Exploration AB v. Government of the Republic of Lithuania \[2005] EWHC 9 (Comm), \[2005] 1 Lloyd’s Rep 515 is the other English case where a discretion to enforce has been exercised despite the (assumed) proof of a Convention defence. The Government of Lithuania had agreed to arbitration in Denmark under Lithuanian law. A final Danish award had been issued against the Government, which Svenska was seeking to enforce in England. There had been an issue in the arbitration as to whether the Government was a party to the relevant agreement, but under Lithuanian law the arbitrators had had full power to resolve their jurisdiction and the Government had fully participated in the arbitration. Nevertheless it now sought to argue in England that it was immune from execution under our State Immunity Act 1978. In order to make good that defence, it had to show that it had never agreed to arbitrate. Svenska applied to strike out summarily the Government’s application for sovereign immunity.
 Svenska said that the interim arbitration award which had resolved the question of jurisdiction, to the effect that the Government was a party to the agreement, had created an issue estoppel. Svenska also submitted that in any event the English court had a discretion to recognise the interim award even on the assumed hypothesis that the Government could show that it was not a party. Mr ... QC, acting as a deputy high court judge, held: (i) that in his discretion he would recognise the interim award, even though the issue of whether the Government had agreed to arbitrate was still pending and was assumed to be decided against the Government; (ii) that therefore the interim award was capable of creating an issue estoppel on that question; however (iii) an issue estoppel had to be “final and conclusive” as well as binding, and although it was binding, it was not “final and conclusive” because it could still be challenged in the Danish courts. Therefore Svenska’s application for summary judgment failed.
 
-**E.T.I. Euro Telecom International N.V. v. Republic of Bolivia and Empresa Nacional de Telecomunicaciones Entel S.A., United States District Court for the Southern District of New York, No. 08 Civ. 4247 (LTS)(FM), Memorandum Opinion and Order (December 8, 2008) \[İngilizce]:**
+## E.T.I. Euro Telecom International N.V. v. Republic of Bolivia and Empresa Nacional de Telecomunicaciones Entel S.A., United States District Court for the Southern District of New York, No. 08 Civ. 4247 (LTS)(FM), Memorandum Opinion and Order (December 8, 2008) \[İngilizce]
 
 Resmî kaynakta arama: https://www.courtlistener.com/?q=%2208-cv-
 

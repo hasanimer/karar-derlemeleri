@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-01"
 parca: "8/18"
-sira: "903-912"
+sira: "914-923"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c2.01-09-01.007.md"
 sonraki: "yatirim-tahkimi-c2.01-09-01.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 8/18 · sıra 903-912. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 8/18 · sıra 914-923. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, LAUDO (July 25, 2017) \[İspanyolca]
 

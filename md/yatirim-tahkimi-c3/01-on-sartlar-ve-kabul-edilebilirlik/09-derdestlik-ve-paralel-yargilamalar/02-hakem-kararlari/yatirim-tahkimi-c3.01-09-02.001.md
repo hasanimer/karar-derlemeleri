@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "1/2"
-sira: "657-668"
+sira: "676-687"
 karar_sayisi: 12
 sonraki: "yatirim-tahkimi-c3.01-09-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IX. DERDESTLİK VE PARALEL YARGILAMALAR › C. HAKEM KARARLARI · parça 1/2 · sıra 657-668. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IX. DERDESTLİK VE PARALEL YARGILAMALAR › C. HAKEM KARARLARI · parça 1/2 · sıra 676-687. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## ExxonMobil Petroleum & Chemical BV v. Kingdom of the Netherlands, ICSID Case No. ARB/24/44, Procedural Order No. 7 (November 20, 2026) \[İngilizce]
 

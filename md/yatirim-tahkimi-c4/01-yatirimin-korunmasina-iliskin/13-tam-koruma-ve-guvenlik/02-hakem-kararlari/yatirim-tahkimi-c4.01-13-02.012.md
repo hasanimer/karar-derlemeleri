@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-13-02"
 parca: "12/13"
-sira: "1684-1693"
+sira: "1695-1704"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c4.01-13-02.011.md"
 sonraki: "yatirim-tahkimi-c4.01-13-02.013.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIII. TAM KORUMA VE GÜVENLİK › C. HAKEM KARARLARI · parça 12/13 · sıra 1684-1693. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIII. TAM KORUMA VE GÜVENLİK › C. HAKEM KARARLARI · parça 12/13 · sıra 1695-1704. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Wintershall Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/04/14, Award (December 8, 2008) \[İngilizce]
 

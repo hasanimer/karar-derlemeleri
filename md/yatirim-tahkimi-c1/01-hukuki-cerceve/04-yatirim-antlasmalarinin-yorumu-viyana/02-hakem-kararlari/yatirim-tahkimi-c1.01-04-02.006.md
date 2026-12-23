@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "6/31"
-sira: "104-115"
+sira: "105-116"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c1.01-04-02.005.md"
 sonraki: "yatirim-tahkimi-c1.01-04-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 6/31 · sıra 104-115. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 6/31 · sıra 105-116. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Jak Sukyas v. Romania, Partial Award on Jurisdiction (November 6, 2024) \[İngilizce]
 

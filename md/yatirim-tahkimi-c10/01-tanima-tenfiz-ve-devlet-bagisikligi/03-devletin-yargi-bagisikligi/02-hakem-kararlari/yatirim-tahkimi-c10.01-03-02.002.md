@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "2/2"
-sira: "273-277"
+sira: "276-280"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c10.01-03-02.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Tesw6aGdYVvsp2RaoOMJgrvzq0lS_iT-/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › C. HAKEM KARARLARI · parça 2/2 · sıra 273-277. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › C. HAKEM KARARLARI · parça 2/2 · sıra 276-280. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## 1) AIG Capital Partners, Inc (2) CJSC Tema Real Estate Company Limited v. The Republic of Kazakhstan (1) ABN AMRO Mellon Global Securities Services B.V. (2) ABN AMRO Bank N.V., \[2005] EWHC 2239, Judgment) (July 27, 2005) \[İngilizce]
 

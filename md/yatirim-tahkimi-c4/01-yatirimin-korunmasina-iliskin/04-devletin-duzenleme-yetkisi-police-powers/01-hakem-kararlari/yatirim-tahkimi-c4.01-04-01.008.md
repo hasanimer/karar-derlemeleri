@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-01"
 parca: "8/9"
-sira: "387-396"
+sira: "388-397"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c4.01-04-01.007.md"
 sonraki: "yatirim-tahkimi-c4.01-04-01.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IV. DEVLETİN DÜZENLEME YETKİSİ (POLICE POWERS) › C. HAKEM KARARLARI · parça 8/9 · sıra 387-396. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IV. DEVLETİN DÜZENLEME YETKİSİ (POLICE POWERS) › C. HAKEM KARARLARI · parça 8/9 · sıra 388-397. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
 

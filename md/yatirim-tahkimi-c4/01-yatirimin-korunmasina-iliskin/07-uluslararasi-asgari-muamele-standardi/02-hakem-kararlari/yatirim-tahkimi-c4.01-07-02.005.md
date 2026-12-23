@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "5/24"
-sira: "829-833"
+sira: "834-838"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c4.01-07-02.004.md"
 sonraki: "yatirim-tahkimi-c4.01-07-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VII. ULUSLARARASI ASGARİ MUAMELE STANDARDI › C. HAKEM KARARLARI · parça 5/24 · sıra 829-833. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VII. ULUSLARARASI ASGARİ MUAMELE STANDARDI › C. HAKEM KARARLARI · parça 5/24 · sıra 834-838. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Award (December 19, 2024) \[İngilizce]
 

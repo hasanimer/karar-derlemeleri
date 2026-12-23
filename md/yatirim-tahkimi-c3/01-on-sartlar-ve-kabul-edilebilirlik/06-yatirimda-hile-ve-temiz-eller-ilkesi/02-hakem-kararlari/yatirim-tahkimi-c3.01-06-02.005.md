@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "5/8"
-sira: "455-459"
-karar_sayisi: 5
+sira: "472-477"
+karar_sayisi: 6
 onceki: "yatirim-tahkimi-c3.01-06-02.004.md"
 sonraki: "yatirim-tahkimi-c3.01-06-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › C. HAKEM KARARLARI · parça 5/8 · sıra 455-459. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › C. HAKEM KARARLARI · parça 5/8 · sıra 472-477. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
 
@@ -133,7 +133,7 @@ Los Dos Miembros no están preparados para concluir, sobre la base del análisis
 
 77\. Por los motivos que anteceden, los Dos Miembros: (1) Rechazan la solicitud de la Demandada de exhibición de los documentos relativos al empleo de la Sra. ... y de una audiencia para el interrogatorio de las personas que han prestado declaraciones para confirmar las explicaciones del Sr. ...; (2) Desestiman la Cuarta Propuesta de Recusación del Sr. ... de la Demandada; (3) Deciden que la Demandada deberá soportar las costas derivadas de la Cuarta Propuesta de Recusación y que se emitirá una orden al respecto en el laudo que dictará el Tribunal en el marco del presente procedimiento. Prof. ...Taek Shin Prof. ... QC
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/
 

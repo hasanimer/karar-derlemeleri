@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-04-01"
 parca: "1/1"
-sira: "354-357"
+sira: "358-361"
 karar_sayisi: 4
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 354-357. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 358-361. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Attorney General of Canada, Ontario Superior Court of Justice, 2022 ONSC 6583, Reasons for Decision (November 24, 2022) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "10/18"
-sira: "374-385"
+sira: "380-391"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c2.01-05-02.009.md"
 sonraki: "yatirim-tahkimi-c2.01-05-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 10/18 · sıra 374-385. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 10/18 · sıra 380-391. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Joseph Houben v. Republic of Burundi, ICSID Case No. ARB/13/7, Award of the Tribunal (January 12, 2016) \[Fransızca]
 

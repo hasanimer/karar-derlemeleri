@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "11/18"
-sira: "386-391"
+sira: "392-397"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c2.01-05-02.010.md"
 sonraki: "yatirim-tahkimi-c2.01-05-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 11/18 · sıra 386-391. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 11/18 · sıra 392-397. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## KT Asia Investment Group B.V. v. Republic of Kazakhstan, ICSID Case No. ARB/09/8, Award of the Tribunal (October 17, 2013) \[İngilizce]
 

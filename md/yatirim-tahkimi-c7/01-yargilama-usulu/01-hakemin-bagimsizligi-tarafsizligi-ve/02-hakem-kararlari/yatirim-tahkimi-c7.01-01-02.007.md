@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "7/14"
-sira: "63-73"
+sira: "64-74"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-01-02.006.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 7/14 · sıra 63-73. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 7/14 · sıra 64-74. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on Annulment (December 14, 2018) \[İngilizce]
 

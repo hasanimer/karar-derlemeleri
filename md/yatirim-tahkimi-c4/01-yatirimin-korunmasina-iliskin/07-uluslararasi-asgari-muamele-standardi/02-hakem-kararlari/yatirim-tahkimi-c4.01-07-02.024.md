@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "24/24"
-sira: "976-983"
+sira: "983-990"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-07-02.023.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VII. ULUSLARARASI ASGARİ MUAMELE STANDARDI › C. HAKEM KARARLARI · parça 24/24 · sıra 976-983. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VII. ULUSLARARASI ASGARİ MUAMELE STANDARDI › C. HAKEM KARARLARI · parça 24/24 · sıra 983-990. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Metalclad Corporation v. United Mexican States, ICSID Case No. ARB(AF)/97/1, Award of the Tribunal (August 30, 2000) \[İngilizce]
 

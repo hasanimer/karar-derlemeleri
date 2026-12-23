@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "3/14"
-sira: "424-429"
+sira: "425-430"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-05-02.002.md"
 sonraki: "yatirim-tahkimi-c4.01-05-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › V. KAMULAŞTIRMANIN HUKUKA UYGUNLUK ŞARTLARI › C. HAKEM KARARLARI · parça 3/14 · sıra 424-429. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › V. KAMULAŞTIRMANIN HUKUKA UYGUNLUK ŞARTLARI › C. HAKEM KARARLARI · parça 3/14 · sıra 425-430. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Montauk Metals Inc. (formerly known as Galway Gold Inc.) v. Republic of Colombia, ICSID Case No. ARB/18/13, Award (June 7, 2024) \[İngilizce]
 

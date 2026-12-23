@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "2/50"
-sira: "1010-1014"
+sira: "1035-1039"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c7.01-07-02.001.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 2/50 · sıra 1010-1014. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 2/50 · sıra 1035-1039. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Continental Gold Inc. v. Republic of Colombia, ICSID Case No. ARB/24/25, Procedural Order No. 12 (August 11, 2026) \[İngilizce]
 

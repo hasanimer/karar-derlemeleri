@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "14/42"
-sira: "610-613"
-karar_sayisi: 4
+sira: "612-616"
+karar_sayisi: 5
 onceki: "yatirim-tahkimi-c4.01-06-02.013.md"
 sonraki: "yatirim-tahkimi-c4.01-06-02.015.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 14/42 · sıra 610-613. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 14/42 · sıra 612-616. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Infracapital F1 S.à r.l. and Infracapital Solar B.V. v. Kingdom of Spain, ICSID Case No. ARB/16/18, Decision on Jurisdiction, Liability and Directions on Quantum (September 13, 2021) \[İngilizce]
 
@@ -53,7 +53,7 @@ The OperaFund v. Spain tribunal619 deemed that the legitimate expectations of st
 In light of the above, the Tribunal considers that the analysis of whether the changes introduced by Spain to the FIT regime under RD 1578/2008 to existing PV plants constitute an unreasonable change and violate the FET standard including the requirement to afford legal stability to investors, inevitably requires an analysis of the apparent “stability commitments”621 made by Spain to “existing installations”622 in the context of the legitimate expectations claim and the FET under the reasonableness standard, which is carried out below. 618 RL-0146, RWE Innogy GmbH and RWE Innogy Aersa S.A.U. v. Kingdom of Spain, ICSID Case No. ARB/14/34, Decision on Jurisdiction, Liability and certain issues of Quantum, 30 December 2019, ¶¶ 550-551. 619 CL-204, OperaFund Eco-Invest SICAV PLC and Schwab Holding AG v. Kingdom of Spain, ICSID Case No. ARB/15/36, Award, 6 September 2019, ¶ 513. 620 CL-122, Foresight Luxembourg Solar 1 S.À.R.L., Foresight Luxembourg Solar 2 S.À.R.L., Greentech Energy Systems A/S, GWM Renewable Energy I S.P.A., GWM Renewable Energy II S.P.A. v. Kingdom of Spain, SCC Arbitration V (2015/150), Final Award, 14 November 2018, ¶¶ 365 and 397-398. 621 Cl. Reply, ¶ 525. 622 Cl.
 Memorial ¶ 246. ICSID Case No. ARB/16/18 Decision on Jurisdiction, Liability and Directions on Quantum …
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

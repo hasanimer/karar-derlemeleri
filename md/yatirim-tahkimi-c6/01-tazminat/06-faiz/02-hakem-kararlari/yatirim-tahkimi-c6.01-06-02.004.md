@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "4/24"
-sira: "573-578"
+sira: "579-584"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c6.01-06-02.003.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 4/24 · sıra 573-578. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 4/24 · sıra 579-584. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Discovery Global LLC v. Slovak Republic, ICSID Case No. ARB/21/51, Award of the Tribunal (January 17, 2025) \[İngilizce]
 

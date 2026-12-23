@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "16/29"
-sira: "1073-1079"
+sira: "1081-1087"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c4.01-08-02.015.md"
 sonraki: "yatirim-tahkimi-c4.01-08-02.017.md"
@@ -19,17 +19,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 16/29 · sıra 1073-1079. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 16/29 · sıra 1081-1087. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
-## Stadtwerke München GmbH, RWE Innogy GmbH, and others v. Kingdom of Spain, ICSID Case No. ARB/15/1, AWARD (December 2, 2019) \[İngilizce]
-
-Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw11056.pdf
-
-15\. Spain has argued that the only legitimate expectation that the Claimants could have had was to obtain a “reasonable rate of return” on their investments. I do not agree.
-
-16\. Determining whether the FET standard in Article 10(1) of the ECT has been breached, including whether the legitimate expectations of investors have been frustrated, involves the balancing of the State’s regulatory interest in relation to the legitimate expectations of investors. In performing this balancing exercise, the economic effect of the measures challenged by the Claimants is but one of several factors to take into account to wit to be analyzed primarily in relation to the quantum of damages to be granted to investors. In 4 addition, the statements by and conduct of representatives of Spain mentioned above were not about a “reasonable return”, but rather about regulatory certainty and stability.
-
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

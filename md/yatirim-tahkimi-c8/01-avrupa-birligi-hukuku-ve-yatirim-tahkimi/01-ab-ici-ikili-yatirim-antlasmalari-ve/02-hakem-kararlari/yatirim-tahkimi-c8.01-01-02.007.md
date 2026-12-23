@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "7/13"
-sira: "73-78"
-karar_sayisi: 6
+sira: "75-81"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c8.01-01-02.006.md"
 sonraki: "yatirim-tahkimi-c8.01-01-02.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 7/13 · sıra 73-78. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 7/13 · sıra 75-81. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Infracapital F1 S.à r.l. and Infracapital Solar B.V. v. Kingdom of Spain, ICSID Case No. ARB/16/18, Decision on Jurisdiction, Liability and Directions on Quantum (September 13, 2021) \[İngilizce]
 
@@ -48,7 +48,7 @@ Spain tribunal,318 which concluded that “the Achmea Judgment does not take int
 Kingdom of Spain, SCC Arbitration V (2015/150), Final Award, 14 November 2018, ¶¶ 218-219. 316 CL-019, Charanne B.V. and Construction Investments S.A.R.L. v. Kingdom of Spain, SCC Case No. 062/2012, Final Award, 21 January 2016, ¶ 448. 317 CL-159, UP and C.D Holding Internationale v. Hungary, ICSID Case No. ARB/13/35, Award, 9 October 2018, ¶ 253. 318 CL-139, Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, Final Award, 16 May 2018, ¶ 679, and CL-137, Marfin Investment Group Holdings S.A., Alexandros Bakatselos and others v. Republic of Cyprus, ICSID Case No. ARB/13/27, Award, 26 July 2018, ¶ 592. 319 CL-122, Foresight Luxembourg Solar 1 S.À.R.L., Foresight Luxembourg Solar 2 S.À.R.L., Greentech Energy Systems A/S, GWM Renewable Energy I S.P.A., GWM Renewable Energy II S.P.A. v. Kingdom of Spain, SCC Arbitration V (2015/150), Final Award, 14 November 2018, ¶ 220. 320 CL-160, Vattenfall AB and others v. Federal Republic of Germany, ICSID Case No. ARB/12/12, Decision on the Achmea Issue, 31 August 2018, ¶¶ 162 and 213. 321 RL-0118, 22 Member States Declaration. 322 RL-0119, 5 Member States Declaration. ICSID Case No.
 ARB/16/18 Decision on Jurisdiction, Liability and Directions on Quantum …
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-02-01"
 parca: "1/1"
-sira: "103-105"
+sira: "104-106"
 karar_sayisi: 3
 kaynak_pdf: "https://drive.google.com/file/d/1bb_hSdKXAqdOTI5S1gA4glPFd76Y_Xdw/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › II. ZORUNLULUK HÂLİ › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 103-105. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › II. ZORUNLULUK HÂLİ › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 104-106. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Republic of Argentina v. AWG Group Ltd, United States Court of Appeals for the District of Columbia Circuit, No. 16-07134, Opinion (July 3, 2018) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-01"
 parca: "7/9"
-sira: "132-138"
+sira: "136-142"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c9.01-02-01.006.md"
 sonraki: "yatirim-tahkimi-c9.01-02-01.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 7/9 · sıra 132-138. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 7/9 · sıra 136-142. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## EDF International S.A., SAUR International S.A. and León Participaciones Argentinas S.A. v. Argentine Republic, ICSID Case No. ARB/03/23, Decision on Annulment (February 5, 2016) \[İngilizce]
 

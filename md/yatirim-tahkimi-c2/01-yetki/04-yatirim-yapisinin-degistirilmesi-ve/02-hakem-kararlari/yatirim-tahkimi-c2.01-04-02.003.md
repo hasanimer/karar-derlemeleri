@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "3/3"
-sira: "296-307"
+sira: "301-312"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c2.01-04-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IV. YATIRIM YAPISININ DEĞİŞTİRİLMESİ VE ANTLAŞMA ALIŞVERİŞİ (TREATY SHOPPING) › C. HAKEM KARARLARI · parça 3/3 · sıra 296-307. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IV. YATIRIM YAPISININ DEĞİŞTİRİLMESİ VE ANTLAŞMA ALIŞVERİŞİ (TREATY SHOPPING) › C. HAKEM KARARLARI · parça 3/3 · sıra 301-312. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## OI European Group B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/11/25, Award of the Tribunal (March 10, 2015) \[İspanyolca]
 

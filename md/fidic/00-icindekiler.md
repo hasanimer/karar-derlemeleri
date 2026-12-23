@@ -9,15 +9,15 @@ karar_sayisi: 103
 dosya_sayisi: 25
 kaynak_pdf: "https://drive.google.com/file/d/18QEEL-K2Je-kVvYl0EcKTBAzQxHJxer-/view"
 paylasim: "https://x.com/hakandimdik/status/2122564591293022527"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
-durum: "guncel"
+durum: "eski-surum"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 
 # FIDIC Sözleşmelerine İlişkin Emsal Kararlar
 
-> Av. Hakan Dimdik, "FIDIC Sözleşmelerine İlişkin Emsal Kararlar" · 97 sayfa · 103 karar · 25 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "FIDIC Sözleşmelerine İlişkin Emsal Kararlar" · 97 sayfa · 103 karar · 25 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın. ESKİ SÜRÜM; güncel hâli: [md/fidic-c1/](../fidic-c1/00-icindekiler.md).
 
 Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanın `sonraki` alanındadır. Bağlantısız başlıkların kendi kararı yoktur, kararlar alt başlıklarındadır.
 

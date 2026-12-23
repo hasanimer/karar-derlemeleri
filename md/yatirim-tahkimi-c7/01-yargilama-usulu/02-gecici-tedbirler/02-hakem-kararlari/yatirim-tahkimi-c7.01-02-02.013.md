@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "13/25"
-sira: "246-253"
+sira: "260-267"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c7.01-02-02.012.md"
 sonraki: "yatirim-tahkimi-c7.01-02-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 13/25 · sıra 246-253. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 13/25 · sıra 260-267. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Decision on Jurisdiction (June 29, 2018) \[İngilizce]
 

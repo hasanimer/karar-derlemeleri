@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "6/7"
-sira: "424-431"
-karar_sayisi: 8
+sira: "441-449"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c9.01-08-02.005.md"
 sonraki: "yatirim-tahkimi-c9.01-08-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,27 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 6/7 · sıra 424-431. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Decision on Annulment (December 27, 2016) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C961/DC9692_En.pdf
-
-114\. However, the Applicant had not requested a rectification in accordance with Article 49 ICSID Convention but a revision of the Award in accordance with Article 51 of the ICSID Convention, based on the fact that it had discovered, after the Award was rendered, that “the Tribunal’s determination of the final amount of compensation was based on an error in its review of the presentation of the Tidewater Parties’ expert.” In hindsight, Venezuela’s strategy not to seek a rectification seems understandable. It would not have led to the expected result, since the Tribunal has voluntarily corrected its ‘clerical error’ without any consequences for the outcome of the dispute.
-
-…
-
-119\. Therefore, the admissibility of either remedy depends on different prerequisites that are of equal value. They do not overlap and they do not exclude each other. The aggrieved party is free to pursue either or both remedies independently as long as the specific prerequisites are met. The fact that Venezuela lost its Revision Request does not de-legitimize its efforts to pursue the remedy of annulment.
-
-### *Asıl metin (İspanyolca*)
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C961/DC9692_Sp.pdf
-
-114\. Sin embargo, la Solicitante no ha pedido una rectificación de conformidad con el Artículo 49 del Convenio CIADI, sino una revisión del Laudo con arreglo al Artículo 51 del Convenio CIADI, en función del hecho de que había descubierto, luego del dictado del Laudo, que “la determinación por parte del Tribunal del monto definitivo en concepto de indemnización se basaba en un error en su revisión de la presentación del perito de las Partes Tidewater.” En retrospectiva, la estrategia de Venezuela de no solicitar una rectificación parece comprensible. No habría derivado en el resultado esperado, en tanto el Tribunal ha corregido voluntariamente su ‘error material’ sin consecuencias para el resultado de la controversia.
-
-…
-
-119\. En consecuencia, la admisibilidad de cualquiera de los dos recursos depende de distintos prerrequisitos que tienen igual valor. No se superponen y no se excluyen entre sí. La parte damnificada tiene la libertad de perseguir cualquiera de los dos recursos o ambos de manera independiente siempre que se cumplan los prerrequisitos específicos. El hecho de que Venezuela no prosperara en su Solicitud de Revisión no deslegitima sus esfuerzos para perseguir el recurso de anulación.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 6/7 · sıra 441-449. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Philip Morris Brands Sàrl, Philip Morris Products S.A. and Abal Hermanos S.A. v. Oriental Republic of Uruguay, ICSID Case No. ARB/10/7, Decision on the Rectification of the Award (September 26, 2016) \[İngilizce]
 
@@ -187,3 +167,30 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw9309.pdf
 
 162\. Article 52(1)(e) retains an important, and distinct, place in the scheme of the ICSID Convention. A supplementary decision or correction envisaged by Article 49(2) can only take place for unintentional omissions to decide any question put to the Tribunal.230 The failure to state reasons which is contemplated by Article 52(1)(e) of the ICSID Convention is not the failure to state correct or convincing reasons as this would otherwise draw an ad hoc committee into reviewing the substance of the arbitral tribunal's decision.231 …
+
+## M.C.I. Power Group, L.C. and New Turbine, Inc. v. Republic of Ecuador, ICSID Case No. ARB/03/6, Decision on the Application for Annulment (October 19, 2009) \[İngilizce]
+
+Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/ita0502.pdf
+
+68\. The Wena v. Egypt Committee also declared that Article 48(3) makes a distinction between the tribunal's duty to deal with every question submitted to it and the requirement that the award shall state the reasons upon which it is based: “The ground for annulment of Article 52(1)(e) only refers to the latter element. In case a Tribunal has omitted to decide a question in the award, a party may request the Tribunal to decide such question, in an additional proceeding pursuant to Article 49(2) which is distinct from an annulment proceeding under Article 52.” This explains why the tribunal must address all the parties’ “questions” (“pretensiones”) but is not required to comment on all arguments when they are of no relevance to the award. 116 112 MINE, supra note 15, para. 6.101, “The Tribunal either failed to consider them, or it did consider them but thought that Guinea's arguments should be rejected. But that did not free the Tribunal from its duty to give reasons for its rejection as an indispensable component of the statement of reasons on which its conclusion was based.” See also Klöckner (I), supra note 14, paras. 141, 151, 164; MINE, para. 6.108.
+The remedy in case of an omission to decide a question is not therefore always a request for the annulment of 113 Memorial, para. 60. 114 Wena v. Egypt, supra note 15, para. 101. See also, MINE, supra note 15, para. 6.99. 115 Klöckner (I), supra note 14, para. 131. 116 Wena v. Egypt, supra note 15, para. 100. 31 the award; there is another remedy in Article 49(2) of the Washington Convention when there is an omission or error that can be corrected without reconsideration of the tribunal's award.
+
+69\. According to Article 49(2) of the Washington Convention, a request for a supplementary decision or correction has to be made within 45 days of the date when the award was rendered. The relationship between the annulment proceedings and the proceedings for completion or correction of an award has been analyzed in the Amco I decision. The ad hoc Committee stated that the obligation set out in Article 48(3) of the Convention can find its sanction under Article 52(1)(e) while Article 49 offers a remedy for unintentional omissions to decide any question.117 In the present case, the Applicants did not initiate Article 49(2) proceedings, as pointed out by the Republic of Ecuador.118 Answering a question from the Committee as to why they had not asked the Tribunal to render a supplementary decision, the Applicants explained that the findings of the Tribunal were an insurmountable obstacle to an application under Article 49(2).119 …
+
+## Industria Nacional de Alimentos, S.A. and Indalsa Perú, S.A. (formerly Empresas Lucchetti, S.A. and Lucchetti Perú, S.A.) v. Republic of Peru, ICSID Case No. ARB/03/4, Decision on the Rectification of the Decision on Annulment of the Ad Hoc Committee (November 30, 2007) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C225/DC688_En.pdf
+
+2\. On 11 October 2007, Judge ..., co-counsel for the Republic of Peru, submitted, on behalf of the Republic of Peru, a Request for rectification of the Decision of the ad hoc Committee dated 5 September 2007 (the “Decision”), pursuant to Article 49(2) of the ICSID Convention and Rule 49 of the ICSID Arbitration Rules.
+
+3\. This Request related to a single error in the Decision. According to the Respondent, the error consisted of the misstatement on page 3 of the Decision of the affiliation of Judge ..., co-counsel for the Respondent. The Decision refers to “The Republic of Peru, represented by Mr. ... and Mr. ... (Embassy of Peru in Washington D.C.), and Judge ..., Mr. ..., Mr. ..., Mr. ..., Ms. ... and Mr. ... (Sidley Austin).” However, Judge ... submitted that, as a representative of the Republic of Peru, he acted independently and not as a member of the Sidley Austin legal team. Judge ... thus requested that the passage in question be corrected so as to read: “The Republic of Peru, represented by Mr. ... and Mr. ... (Embassy of Peru in Washington, D.C.).; Judge ... of Washington, D.C.; and Mr. ..., Mr. ..., Mr. ..., Ms. ... and Mr. ... (Sidley Austin).”
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C225/DC688_Sp.pdf
+
+2\. El 11 de octubre de 2007, el Juez Stephen M. ..., uno de los consejeros de la República del ..., presentó en representación de la República del ..., una Solicitud de rectificación de la Decisión del Comité ad hoc de fecha 5 de septiembre de 2007 (la “Decisión”), de conformidad con el Artículo 49(2) del Convenio del CIADI y la Regla 49 de las Reglas de Arbitraje del CIADI.
+
+…
+
+3\. Esta Solicitud se refiere a un único error en la Decisión. De acuerdo con la Demandada, el error consiste en la equivocada referencia en la página 3 de la Decisión, a la afiliación del Juez Schwebel, uno de consejeros de la Demandada. La Decisión hace referencia a “La República del ..., representada por el Sr. ... y el Sr. ... (Embajada de ... en Washington D.C.), y el Juez Stephen Schwebel; el Sr. ..., el Sr. ..., el Sr. ..., la Sra. ... y el Sr. ... (Sidley Austin).” Sin embargo, el Juez Schwebel manifestó que, como representante de la República del ..., actuó independientemente y no como miembro del equipo legal de Sidley Austin. El Juez Schwebel por ende solicitó que se corrigiera el pasaje en cuestión de manera que se lea: “La República del ..., representada por el Sr. ... y el Sr. ... (Embajada de ... en Washington D.C.).; el Juez Stephen M. ..., D.C.; y el Sr. ..., el Sr. ..., el Sr. ..., la Sra. ... y el Sr. ... (Sidley Austin).”

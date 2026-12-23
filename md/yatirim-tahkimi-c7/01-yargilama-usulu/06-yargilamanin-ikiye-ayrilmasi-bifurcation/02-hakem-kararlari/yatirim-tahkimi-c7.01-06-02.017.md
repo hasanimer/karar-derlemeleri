@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "17/29"
-sira: "812-822"
+sira: "834-844"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-06-02.016.md"
 sonraki: "yatirim-tahkimi-c7.01-06-02.018.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 17/29 · sıra 812-822. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 17/29 · sıra 834-844. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Peteris Pildegovics and SIA North Star v. Kingdom of Norway, ICSID Case No. ARB/20/11, Procedural Order No. 4 (June 30, 2021) \[İngilizce]
 

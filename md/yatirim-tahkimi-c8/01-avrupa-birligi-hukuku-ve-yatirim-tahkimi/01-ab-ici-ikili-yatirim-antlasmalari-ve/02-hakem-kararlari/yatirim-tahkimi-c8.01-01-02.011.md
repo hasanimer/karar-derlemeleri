@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "11/13"
-sira: "98-104"
+sira: "102-108"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c8.01-01-02.010.md"
 sonraki: "yatirim-tahkimi-c8.01-01-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 11/13 · sıra 98-104. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 11/13 · sıra 102-108. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## CEF Energia B.V. v. Italian Republic, SCC Case No. V 2015/158, Award (January 16, 2019) \[İngilizce]
 

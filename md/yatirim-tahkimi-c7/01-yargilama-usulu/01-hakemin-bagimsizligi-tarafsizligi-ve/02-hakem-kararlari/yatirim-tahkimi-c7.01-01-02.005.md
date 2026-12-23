@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "5/14"
-sira: "51-54"
+sira: "52-55"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c7.01-01-02.004.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 5/14 · sıra 51-54. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 5/14 · sıra 52-55. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Sapec, S.A. v. Kingdom of Spain, ICSID Case No. ARB/19/23, Decision on the proposal for disqualification of judge james spigelman (June 25, 2020) \[İngilizce]
 

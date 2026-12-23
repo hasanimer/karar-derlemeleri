@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "3/21"
-sira: "1006-1011"
+sira: "1017-1022"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c2.01-10-02.002.md"
 sonraki: "yatirim-tahkimi-c2.01-10-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 3/21 · sıra 1006-1011. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 3/21 · sıra 1017-1022. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Vercara, LLC (formerly Security Services, LLC, formerly Neustar, Inc.) v. Republic of Colombia, ICSID Case No. ARB/20/7, Award of the Tribunal (September 20, 2024) \[İngilizce]
 

@@ -1,0 +1,43 @@
+---
+derleme: "CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt III"
+kod: cisg-c3
+surum: "Güncel Cilt III"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "HAKEM KARARLARI"
+  - "XXXIV. KISIM KISIM TESLİMLİ SÖZLEŞMELER (CISG m. 73)"
+bolum: "01-22"
+parca: "1/1"
+sira: "196-196"
+karar_sayisi: 1
+kaynak_pdf: "https://drive.google.com/file/d/1LiDTX21rQDr4eBeKexoLZKATh_p7gvsv/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# XXXIV. KISIM KISIM TESLİMLİ SÖZLEŞMELER (CISG m. 73)
+
+> Av. Hakan Dimdik, "CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt III" › HAKEM KARARLARI › XXXIV. KISIM KISIM TESLİMLİ SÖZLEŞMELER (CISG m. 73) · parça 1/1 · sıra 196-196. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+## Netherlands Arbitration Institute, Case No. 2319, 15.10.2002 \[İngilizce]
+
+Kararın tam metni: https://www.unilex.info/cisg/case/836
+
+### *Orijinal metin (İngilizce*)
+
+129\. The question is thus whether Respondent did breach the contract when it indicated that it would refuse further deliveries and when it actually did so. By virtue of Article 73 (1) CISG incorporating a principle of severability of remedies regarding instalment contracts as the present Rijn Blend sales contracts, Article 39 (1) CISG is not applicable to the June 1998 lifting because the latter article assumes that delivery has been made. In the present case, no delivery had yet been made and Respondent merely indicated that it would refuse further deliveries. 130. Consequently, the issue whether notice could be given to K. BV does not arise.
+
+…
+
+135\. In the case of commodities to be delivered in several instalments as in the case at hand, there is in principle no reason to consider these as interdependent. Consequently, a lack of conformity with regard to one delivery does not amount to non-conformity for further deliveries unless the buyer has good grounds to conclude that further deliveries will also be non-conforming (article 73 (2) CISG). On the one hand, quality levels may differ from one delivery to another so that some future deliveries might have been acceptable to Respondent. On the other hand, the Tribunal is of the opinion that Respondent has sufficiently proven that there was a substantial likelihood that quality shortages might occur again in future deliveries and, consequently, that there were good grounds that future deliveries may be non-conforming because the Rijn Blend under the contracts were all to come from fields identified under the contracts which in sufficient probability had increased mercury levels. 136. In this respect, the Tribunal interprets article 71 CISG in combination with article 73 (2) CISG.
+Thus, Respondent's right to suspend performance of its obligation to take delivery of the Rijn Blend extended to deliveries to take place after June 1998. Since article 73 (2) CISG requires notification within a reasonable time and it has been accepted by both Claimants and Respondent that Claimants were informed in June 1998 of Respondent's decision to suspend performance also for deliveries to take place after June 1998, the Tribunal holds that Respondent notified Claimants within a reasonable time as to these further deliveries. Consequently, Respondent complied with its notice obligation in relation to these deliveries. Since Claimants did not rectify possible breaches regarding these further deliveries nor did they provide other adequate assurances of performance as required by article 71 (3) CISG, the Arbitral Tribunal has come to the conclusion that there was no breach by Respondent of its obligation to take delivery of these instalments and that Claimants cannot claim damages in relation thereto. 137.
+Thus, the issue arises whether Respondent gave immediate notice to Claimants regarding the June 1998 delivery as required by article 71 (3) CISG when they did so on June 11, 1998 by fax to K. BV (accePted to have been served on all Claimants, Statement of Claim, p. 8, footnote 16). Since the problems with the increased mercury levels in the Rijn Blend were known weil before that time, the Tribunal holds that the June 11, 1998 notification clearly was too late in order to enable Claimants to take whatever action they deemed fit to protect their Positions in relation to the June 1998 lifting to occur some days later. 138. Consequently, the question arises whether the notification to K. BV and the subsequent discussions and negotiations with K. BV amounted to a notification to Claimants. This may be so under any agency theory if it were established that K. BV acted in a capacity of express, implied or apparent agent of Claimants regarding the increased mercury level problem and its possible solutions.
+
+### *Türkçe çevirisi*
+
+129\. O hâlde soru, Davalının sonraki teslimleri reddedeceğini belirttiğinde ve fiilen reddettiğinde sözleşmeyi ihlal edip etmediğidir. Mevcut Rijn Blend satım sözleşmeleri gibi kısım kısım teslimli sözleşmeler bakımından başvurma yollarının bölünebilirliği ilkesini içeren CISG'nin 73 (1). maddesi uyarınca, CISG'nin 39 (1). maddesi Haziran 1998 yüklemesine uygulanamaz; çünkü bu madde teslimin yapılmış olduğunu varsaymaktadır. Somut olayda henüz teslim yapılmamıştı ve Davalı yalnızca sonraki teslimleri reddedeceğini belirtmişti. 130. Sonuç olarak bildirimin K. BV'ye yapılıp yapılamayacağı meselesi ortaya çıkmamaktadır.
+
+…
+
+135\. Somut olayda olduğu gibi birkaç kısım hâlinde teslim edilecek emtia söz konusu olduğunda, bunları birbirine bağlı saymak için ilke olarak bir neden yoktur. Sonuç olarak bir teslime ilişkin sözleşmeye aykırılık, alıcının sonraki teslimlerin de sözleşmeye aykırı olacağı sonucuna varmak için haklı sebepleri bulunmadıkça sonraki teslimler bakımından aykırılık oluşturmaz (CISG m. 73 (2)). Bir yandan kalite düzeyleri teslimden teslime farklılık gösterebilir; bu nedenle gelecekteki bazı teslimler Davalı için kabul edilebilir olabilirdi. Öte yandan Hakem Heyeti, Davalının gelecekteki teslimlerde kalite eksikliklerinin yeniden ortaya çıkması ihtimalinin yüksek olduğunu ve dolayısıyla gelecekteki teslimlerin sözleşmeye aykırı olabileceğine dair haklı sebepler bulunduğunu yeterince ispat ettiği görüşündedir; çünkü sözleşmeler kapsamındaki Rijn Blend'in tamamı, sözleşmelerde belirlenen ve yeterli olasılıkla yüksek cıva düzeylerine sahip sahalardan gelecekti. 136. Bu bakımdan Hakem Heyeti CISG'nin 71. maddesini CISG'nin 73 (2). maddesiyle birlikte yorumlamaktadır.
+Dolayısıyla Davalının Rijn Blend'i teslim alma borcunun ifasını durdurma hakkı, Haziran 1998'den sonra gerçekleşecek teslimleri de kapsamaktadır. CISG'nin 73 (2). maddesi makul süre içinde bildirim yapılmasını gerektirdiğinden ve Davalının ifayı Haziran 1998'den sonra gerçekleşecek teslimler için de durdurma kararının Haziran 1998'de Davacılara bildirildiği hem Davacılar hem de Davalı tarafından kabul edildiğinden, Hakem Heyeti Davalının bu sonraki teslimler bakımından Davacılara makul süre içinde bildirimde bulunduğuna karar vermektedir. Sonuç olarak Davalı bu teslimler bakımından bildirim yükümlülüğüne uymuştur. Davacılar bu sonraki teslimlere ilişkin olası ihlalleri gidermediğinden veya CISG'nin 71 (3). maddesinin gerektirdiği şekilde ifaya ilişkin başka yeterli güvence de vermediğinden, Hakem Heyeti Davalının bu kısımları teslim alma borcunu ihlal etmediği ve Davacıların bunlara ilişkin tazminat talep edemeyeceği sonucuna varmıştır. 137. Bu durumda Davalının, Haziran 1998 teslimi bakımından CISG'nin 71 (3). maddesinin gerektirdiği şekilde Davacılara derhal bildirimde bulunup bulunmadığı meselesi ortaya çıkmaktadır; Davalı bu bildirimi 11 Haziran 1998'de K.
+BV'ye faksla yapmıştır (tüm Davacılara tebliğ edilmiş sayıldığı kabul edilmiştir, Talep Dilekçesi, s. 8, dipnot 16). Rijn Blend'deki yüksek cıva düzeylerine ilişkin sorunlar bu tarihten çok önce bilindiğinden, Hakem Heyeti 11 Haziran 1998 tarihli bildirimin, Davacıların birkaç gün sonra gerçekleşecek Haziran 1998 yüklemesine ilişkin konumlarını korumak için uygun gördükleri her türlü önlemi almalarına imkân verecek bakımdan açıkça geç kaldığına karar vermektedir. 138. Sonuç olarak K. BV'ye yapılan bildirimin ve ardından K. BV ile yürütülen görüşme ve müzakerelerin Davacılara yapılmış bir bildirim niteliğinde olup olmadığı sorusu ortaya çıkmaktadır. K. BV'nin yüksek cıva düzeyi sorunu ve olası çözümleri bakımından Davacıların açık, örtülü veya görünüşte temsilcisi sıfatıyla hareket ettiği ispat edilirse, herhangi bir temsil teorisi uyarınca durum böyle olabilir.

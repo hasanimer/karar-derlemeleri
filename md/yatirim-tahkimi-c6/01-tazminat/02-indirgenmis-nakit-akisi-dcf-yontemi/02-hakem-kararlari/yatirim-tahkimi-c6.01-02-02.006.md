@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "6/12"
-sira: "183-189"
+sira: "184-190"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c6.01-02-02.005.md"
 sonraki: "yatirim-tahkimi-c6.01-02-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 6/12 · sıra 183-189. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 6/12 · sıra 184-190. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Foresight Luxembourg Solar 1 S.à r.l. and others v. Kingdom of Spain, SCC Case No. V 2015/150, Final Award and Partial Dissenting Opinion of Arbitrator Raúl Vinuesa (November 14, 2018) \[İngilizce]
 

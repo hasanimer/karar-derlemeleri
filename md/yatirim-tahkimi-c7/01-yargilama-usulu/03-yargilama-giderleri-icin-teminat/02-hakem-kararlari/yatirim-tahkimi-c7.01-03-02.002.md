@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "2/5"
-sira: "395-404"
+sira: "415-424"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-03-02.001.md"
 sonraki: "yatirim-tahkimi-c7.01-03-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › III. YARGILAMA GİDERLERİ İÇİN TEMİNAT › C. HAKEM KARARLARI · parça 2/5 · sıra 395-404. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › III. YARGILAMA GİDERLERİ İÇİN TEMİNAT › C. HAKEM KARARLARI · parça 2/5 · sıra 415-424. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Abdallah Andraous v. Kingdom of the Netherlands, ICSID Case No. UNCT/23/3, Procedural Order No. 3 (November 28, 2024) \[İngilizce]
 

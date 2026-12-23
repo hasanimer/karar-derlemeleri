@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "9/14"
-sira: "297-303"
+sira: "300-306"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c6.01-03-02.008.md"
 sonraki: "yatirim-tahkimi-c6.01-03-02.010.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › III. DİĞER DEĞERLEME YÖNTEMLERİ (PİYASA DEĞERİ, DEFTER DEĞERİ, YAPILAN HARCAMALAR) › C. HAKEM KARARLARI · parça 9/14 · sıra 297-303. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › III. DİĞER DEĞERLEME YÖNTEMLERİ (PİYASA DEĞERİ, DEFTER DEĞERİ, YAPILAN HARCAMALAR) › C. HAKEM KARARLARI · parça 9/14 · sıra 300-306. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Aaron C.Berkowitz, Brett E. Berkowitz and Trevor B. Berkowitz v. Republic of Costa Rica, ICSID Case No. UNCT/13/2, Interim Award of the Tribunal (May 30, 2017) \[İngilizce]
 

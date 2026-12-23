@@ -1,0 +1,54 @@
+Dosya        : Kira_Hukuku_Emsal_Kararlar_Cilt_II.pdf
+Sayfa        : 710 (incelenen: 3–710) | Üretici: LibreOffice 24.2 | Başlık: Kira Hukukuna İlişkin Emsal Kararlar - Cilt II
+Metin        : sayfa başına ortanca 3358 karakter; yalnız görselden oluşan sayfa: 0/708
+Yer imi      : 42 (ilki s. 3: BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİL)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×708
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL
+      13b → 2 [yer imi] |      3 | s.3: §5. KONUT VE ÇATILI İŞYERİ KİRASI HÜKÜMLERİ
+      12b → 3 [yer imi] |     15 | s.3: I. GENEL OLARAK
+    11.5b → 4 [yer imi] |   1494 | s.3: Yargıtay HGK 2022/11 K.:
+Paragraf     : satır sonu boşluk %91, sağ kenara dayanan %91 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kira_Hukuku_Emsal_Kararlar_Cilt_II/Kira_Hukuku_Emsal_Kararlar_Cilt_II.md (2.6 MB)
+Sayfa aralığı: 3–710
+Başlıklar    : h1: 1, h2: 3, h3: 14, h4: 1463 | paragraf: 2446 | liste maddesi: 1 | aralıktaki yer imi: 42
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 708, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×708
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–710
+Karakter (boşluksuz) : PDF 2048142 | MD 2048142
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 708 satır / 8392 karakter
+  üst/altbilgi: 'Sayfa # / #'×708
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+3935	5	KONU	0	*1. KİRA BEDELİNE İLİŞKİN TEMERRÜT FAİZİ YASAL FAİZ ORANININ YÜZDE YÜZ FAZLASINA KADAR OLABİLİR*
+3951	4	GOVDE	7	“Takibe dayanak kira sözleşmesi Hususi Şartlar Bölümü 4. maddesinde kira
+4163	5	KONU	0	*1. FAZLA YAPILAN ÖDEMELER TEAMÜL HÂLİNE GELMİŞ İSE GEÇERLİDİR*
+4177	5	KONU	0	*2. FAZLA YAPILAN ÖDEME KİRA SÖZLEŞMESİNİN TADİLİ ANLAMINA GELMEYECEĞİ*
+=== yapi
+kod: kira-v8-c2
+KONU: 42  KUNYE: 1438  ALT: 0  GOVDE: 1
+metinsiz künye: 1  konu notu: 0  tekrar (tekrar_sira > 0): 775
+dosya: 78  bayt: 2645743  en büyük dosya: 46492
+tür: bam=328  yargitay=1110
+bayrak: karar_no_yok=1
+KVKK maskesi (ek/maske.tsv): 20 değişiklik, 11 kayıt

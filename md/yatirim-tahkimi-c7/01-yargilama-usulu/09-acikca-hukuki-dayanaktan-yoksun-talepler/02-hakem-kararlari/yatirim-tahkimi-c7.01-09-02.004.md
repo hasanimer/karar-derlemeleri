@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "4/4"
-sira: "1715-1724"
+sira: "1751-1760"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-09-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IX. AÇIKÇA HUKUKİ DAYANAKTAN YOKSUN TALEPLER (KURAL 41(5)) › C. HAKEM KARARLARI · parça 4/4 · sıra 1715-1724. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IX. AÇIKÇA HUKUKİ DAYANAKTAN YOKSUN TALEPLER (KURAL 41(5)) › C. HAKEM KARARLARI · parça 4/4 · sıra 1751-1760. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## MOL Hungarian Oil and Gas Company Plc v. Republic of Croatia, ICSID Case No. ARB/13/32, Decision of the Tribunal on Preliminary Objections (December 2, 2014) \[İngilizce]
 

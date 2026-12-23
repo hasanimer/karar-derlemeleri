@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-14-01"
 parca: "6/10"
-sira: "1743-1749"
+sira: "1755-1761"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c4.01-14-01.005.md"
 sonraki: "yatirim-tahkimi-c4.01-14-01.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 6/10 · sıra 1743-1749. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 6/10 · sıra 1755-1761. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## RREEF Infrastructure (G.P.) Limited and RREEF Pan-European Infrastructure Two Lux S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/13/30, Decision on Responsibility and on the Principles of Quantum (November 30, 2018) \[İngilizce]
 

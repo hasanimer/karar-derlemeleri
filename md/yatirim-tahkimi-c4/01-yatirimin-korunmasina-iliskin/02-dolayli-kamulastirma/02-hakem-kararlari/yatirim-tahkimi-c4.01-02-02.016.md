@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "16/17"
-sira: "286-293"
+sira: "287-294"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-02-02.015.md"
 sonraki: "yatirim-tahkimi-c4.01-02-02.017.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › II. DOLAYLI KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 16/17 · sıra 286-293. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › II. DOLAYLI KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 16/17 · sıra 287-294. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Sempra Energy International v. Argentine Republic, ICSID Case No. ARB/02/16, Award of the Tribunal (September 28, 2007) \[İngilizce]
 

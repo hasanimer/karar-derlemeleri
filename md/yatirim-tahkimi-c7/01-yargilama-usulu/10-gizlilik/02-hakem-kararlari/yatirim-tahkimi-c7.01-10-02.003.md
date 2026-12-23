@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "3/34"
-sira: "1764-1777"
+sira: "1801-1814"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-10-02.002.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 3/34 · sıra 1764-1777. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 3/34 · sıra 1801-1814. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Orla Mining Ltd. v. Republic of Panama, ICSID Case No. ARB/24/27, Procedural Order No. 6 (January 12, 2026) \[İngilizce]
 

@@ -9,7 +9,7 @@ karar_sayisi: 1050
 dosya_sayisi: 122
 kaynak_pdf: "https://drive.google.com/file/d/1bUitlb6Csvp2c8zaNDHFKU0zhEoY_4VU/view"
 paylasim: "https://x.com/hakandimdik/status/2134933118775599580"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "kabul edilebilir"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

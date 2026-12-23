@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "3/5"
-sira: "558-563"
+sira: "576-581"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c9.01-09-02.002.md"
 sonraki: "yatirim-tahkimi-c9.01-09-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › C. HAKEM KARARLARI · parça 3/5 · sıra 558-563. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › C. HAKEM KARARLARI · parça 3/5 · sıra 576-581. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Sodexo Pass International SAS v. Hungary, ICSID Case No. ARB/14/20, Excerpts of Decision on Annulment (May 7, 2021) \[İngilizce]
 

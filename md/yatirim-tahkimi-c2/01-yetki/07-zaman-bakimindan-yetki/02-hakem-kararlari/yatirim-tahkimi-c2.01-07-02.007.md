@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "7/10"
-sira: "605-616"
+sira: "612-623"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c2.01-07-02.006.md"
 sonraki: "yatirim-tahkimi-c2.01-07-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 7/10 · sıra 605-616. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 7/10 · sıra 612-623. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Alapli Elektrik B.V. v. Republic of Turkey, ICSID Case No. ARB/08/13, Decision on Annulment (July 10, 2014) \[İngilizce]
 

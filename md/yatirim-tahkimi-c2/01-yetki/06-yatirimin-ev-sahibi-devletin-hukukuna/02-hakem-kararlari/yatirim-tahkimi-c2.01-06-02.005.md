@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "5/11"
-sira: "493-500"
+sira: "500-507"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c2.01-06-02.004.md"
 sonraki: "yatirim-tahkimi-c2.01-06-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VI. YATIRIMIN EV SAHİBİ DEVLETİN HUKUKUNA UYGUNLUĞU › C. HAKEM KARARLARI · parça 5/11 · sıra 493-500. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VI. YATIRIMIN EV SAHİBİ DEVLETİN HUKUKUNA UYGUNLUĞU › C. HAKEM KARARLARI · parça 5/11 · sıra 500-507. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Quiborax S.A. and Non-Metallic Minerals S.A. v. Plurinational State of Bolivia, ICSID Case No. ARB/06/2, Decision on Annulment (May 18, 2018) \[İspanyolca]
 

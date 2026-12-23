@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "4/5"
-sira: "414-424"
+sira: "434-444"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-03-02.003.md"
 sonraki: "yatirim-tahkimi-c7.01-03-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › III. YARGILAMA GİDERLERİ İÇİN TEMİNAT › C. HAKEM KARARLARI · parça 4/5 · sıra 414-424. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › III. YARGILAMA GİDERLERİ İÇİN TEMİNAT › C. HAKEM KARARLARI · parça 4/5 · sıra 434-444. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Eugene Kazmin v. Republic of Latvia, ICSID Case No. ARB/17/5, Procedural Order No. 6 \[İngilizce]
 

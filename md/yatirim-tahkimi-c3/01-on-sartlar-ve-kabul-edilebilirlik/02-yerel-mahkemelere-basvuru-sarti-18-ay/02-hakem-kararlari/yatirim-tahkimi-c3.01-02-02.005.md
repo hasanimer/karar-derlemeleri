@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "5/9"
-sira: "130-133"
+sira: "136-139"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c3.01-02-02.004.md"
 sonraki: "yatirim-tahkimi-c3.01-02-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 5/9 · sıra 130-133. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 5/9 · sıra 136-139. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Giovanni Alemanni and others v. Argentine Republic, ICSID Case No. ARB/07/8, Decision on Jurisdiction and Admissibility (November 17, 2014) \[İngilizce]
 

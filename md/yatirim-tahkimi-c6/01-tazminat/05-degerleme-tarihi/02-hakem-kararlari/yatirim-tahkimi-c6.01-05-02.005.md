@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "5/13"
-sira: "462-469"
+sira: "466-473"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c6.01-05-02.004.md"
 sonraki: "yatirim-tahkimi-c6.01-05-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 5/13 · sıra 462-469. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 5/13 · sıra 466-473. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## IC Power Ltd and Kenon Holdings Ltd v. Republic of Peru, ICSID Case No. ARB/19/19, Award (October 3, 2023) \[İngilizce]
 

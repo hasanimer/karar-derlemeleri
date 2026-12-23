@@ -9,7 +9,7 @@ karar_sayisi: 4947
 dosya_sayisi: 429
 kaynak_pdf: "https://drive.google.com/file/d/1AdjGy_4nSrFb9_RCZll9DD83jGJ22FqH/view"
 paylasim: "https://x.com/hakandimdik/status/2127430492542960010"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "kabul edilebilir"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

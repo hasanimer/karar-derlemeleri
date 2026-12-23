@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "19/21"
-sira: "148-157"
+sira: "149-158"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c4.01-01-02.018.md"
 sonraki: "yatirim-tahkimi-c4.01-01-02.020.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 19/21 · sıra 148-157. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 19/21 · sıra 149-158. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Fraport AG Frankfurt Airport Services Worldwide v. Republic of the Philippines, ICSID Case No. ARB/03/25, AWARD (August 16, 2007) \[İngilizce]
 

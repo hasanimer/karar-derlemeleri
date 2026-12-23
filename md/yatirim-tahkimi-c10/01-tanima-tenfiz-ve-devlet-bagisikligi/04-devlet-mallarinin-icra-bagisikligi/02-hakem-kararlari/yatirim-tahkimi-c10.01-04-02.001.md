@@ -9,17 +9,17 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "1/1"
-sira: "286-286"
-karar_sayisi: 1
+sira: "289-290"
+karar_sayisi: 2
 kaynak_pdf: "https://drive.google.com/file/d/1Tesw6aGdYVvsp2RaoOMJgrvzq0lS_iT-/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › IV. DEVLET MALLARININ İCRA BAĞIŞIKLIĞI › C. HAKEM KARARLARI · parça 1/1 · sıra 286-286. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › IV. DEVLET MALLARININ İCRA BAĞIŞIKLIĞI › C. HAKEM KARARLARI · parça 1/1 · sıra 289-290. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
-**HIGH Court of Australia Kiefel CJ Gageler, Gordon, Edelman, Steward, Gleeson and Jagot JJ Kingdom of Spain v. INFRASTRUCTURE SERVICES LUXEMBOURG S.À.R.L. & ANOR Kingdom of Spain v Infrastructure Services Luxembourg S.à.r.l., \[2023] HCA 11, ORDER (November 10, 2022) \[İngilizce]:**
+## HIGH Court of Australia Kiefel CJ Gageler, Gordon, Edelman, Steward, Gleeson and Jagot JJ Kingdom of Spain v. INFRASTRUCTURE SERVICES LUXEMBOURG S.À.R.L. & ANOR Kingdom of Spain v Infrastructure Services Luxembourg S.à.r.l., \[2023] HCA 11, ORDER (November 10, 2022) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw171352.pdf
 

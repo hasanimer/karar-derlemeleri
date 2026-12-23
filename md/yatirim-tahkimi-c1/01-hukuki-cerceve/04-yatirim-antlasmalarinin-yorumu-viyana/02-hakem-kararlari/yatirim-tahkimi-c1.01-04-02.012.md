@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "12/31"
-sira: "160-170"
-karar_sayisi: 11
+sira: "162-173"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c1.01-04-02.011.md"
 sonraki: "yatirim-tahkimi-c1.01-04-02.013.md"
 kaynak_pdf: "https://drive.google.com/file/d/1hHvLzE0zOpfCu3iBltAtdbHzATrCSiyU/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 12/31 · sıra 160-170. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 12/31 · sıra 162-173. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Kimberly-Clark Dutch Holdings, B.V., Kimberly-Clark S.L.U., and Kimberly-Clark BVBA v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/18/3, Award of the Tribunal (November 5, 2021) \[İngilizce]
 
@@ -88,7 +88,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 116\. Citing standard dictionary definitions, both Parties offered similar conceptions of the ordinary meaning of the term “control.” In the Claimant’s view, “consistent with the VCLT, the ‘ordinary meaning’ of ‘control’ is functional: to influence, have power over, direct, supervise, command, master, dominate, or watch over, another.”98 For the Respondent, “\[t]he Parties agree that the ordinary meaning of the term control is as is found in the dictionary definition, and that the definition of control of a business is to exercise ‘restraining or directing influence over’ that business or to have ‘power,’ ‘mastery,’ ‘direction,’ or ‘domination’ over it.”99 …
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

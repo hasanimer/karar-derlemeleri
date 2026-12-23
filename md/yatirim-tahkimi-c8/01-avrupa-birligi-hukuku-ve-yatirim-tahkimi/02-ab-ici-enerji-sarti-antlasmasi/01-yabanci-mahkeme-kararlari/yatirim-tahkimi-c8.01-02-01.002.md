@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-02-01"
 parca: "2/2"
-sira: "131-138"
+sira: "135-142"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c8.01-02-01.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › B. YABANCI MAHKEME KARARLARI · parça 2/2 · sıra 131-138. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › B. YABANCI MAHKEME KARARLARI · parça 2/2 · sıra 135-142. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Bundesgerichtshof, I ZB 16/21, Beschluss (November 17, 2021) \[Almanca]
 

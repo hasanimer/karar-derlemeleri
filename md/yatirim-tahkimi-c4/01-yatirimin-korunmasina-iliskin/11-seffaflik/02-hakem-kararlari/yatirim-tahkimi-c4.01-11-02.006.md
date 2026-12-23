@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-11-02"
 parca: "6/19"
-sira: "1367-1371"
+sira: "1376-1380"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c4.01-11-02.005.md"
 sonraki: "yatirim-tahkimi-c4.01-11-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 6/19 · sıra 1367-1371. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 6/19 · sıra 1376-1380. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Riverside Coffee, LLC v. Republic of Nicaragua, ICSID Case No. ARB/21/16, Procedural Order No. 10 (June 20, 2024) \[İngilizce]
 

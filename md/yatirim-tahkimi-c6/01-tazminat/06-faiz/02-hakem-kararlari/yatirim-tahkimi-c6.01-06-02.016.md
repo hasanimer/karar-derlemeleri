@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "16/24"
-sira: "674-680"
+sira: "682-688"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c6.01-06-02.015.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.017.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 16/24 · sıra 674-680. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 16/24 · sıra 682-688. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Dunkeld International Investment Ltd v. The Government of Belize, PCA Case No. 2010-13, Award (June 28, 2016) \[İngilizce]
 

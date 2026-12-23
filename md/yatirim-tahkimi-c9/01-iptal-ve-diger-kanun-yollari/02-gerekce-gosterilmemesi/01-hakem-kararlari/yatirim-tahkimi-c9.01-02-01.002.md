@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-01"
 parca: "2/9"
-sira: "97-104"
+sira: "100-107"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c9.01-02-01.001.md"
 sonraki: "yatirim-tahkimi-c9.01-02-01.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 2/9 · sıra 97-104. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 2/9 · sıra 100-107. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Watkins Holdings S.à r.l. and others v. Kingdom of Spain, ICSID Case No. ARB/15/44, Decision on claimants’ rule 41(5) application for dismissal of respondent’s request for revision of the award (January 22, 2024) \[İngilizce]
 

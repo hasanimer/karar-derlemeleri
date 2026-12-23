@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-08-01"
 parca: "1/1"
-sira: "1504-1519"
+sira: "1534-1549"
 karar_sayisi: 16
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 1504-1519. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 1534-1549. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Hulley Enterprises Limited and others v. The Russian Federation, High Court of Justice of England and Wales (Commercial Court), \[2026] EWHC 456 (Comm), Judgment (March 2, 2026) \[İngilizce]
 

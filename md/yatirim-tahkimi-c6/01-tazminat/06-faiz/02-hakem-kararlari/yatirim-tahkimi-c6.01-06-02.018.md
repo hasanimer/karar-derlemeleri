@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "18/24"
-sira: "688-694"
-karar_sayisi: 7
+sira: "697-704"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c6.01-06-02.017.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.019.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 18/24 · sıra 688-694. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 18/24 · sıra 697-704. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Khan Resources Inc. and others v. Government of Mongolia, PCA Case No. 2011-09, Award on the Merits (March 2, 2015) \[İngilizce]
 
@@ -149,7 +149,7 @@ Declarando sobre la admisibilidad en relación con la nueva reclamación contrac
 (iv) que dado que los Contratos de Participación no han sido violados, el Tratado no ha sido violado tampoco y que todas las reclamaciones de Perenco vinculadas al Tratado son por tanto desestimadas; (v) que la Ley 42 fue un ejercicio legítimo y en buena fe de las facultades impositivas soberanas del Ecuador, 84 (vi) que la promulgación del Ecuador de la Ley 42 y sus decretos de aplicación no constituye violación del Tratado y que todas las reclamaciones relacionadas de Perenco son por tanto desestimadas; (vii)que la institución del proceso de coactiva del Ecuador no constituye una violación del Tratado y que todas las reclamaciones relacionadas de Perenco son por tanto desestimadas; y (viii)que la toma de control de las operaciones en los Bloques 7 y 21 no constituye violación del Tratado y que todas las reclamaciones relacionadas de Perenco son por tanto desestimadas; e. Ordenando a Perenco el pago de todos los costos y gastos incurridos por el Ecuador en la defensa de la reclamación conforme al Artículo 5 (del Tratado), recientemente abandonado por Perenco; f.
 Ordenando a Perenco el pago de todos los costos y gastos del presente arbitraje, incluidos los honorarios legales y de peritos del Ecuador y otros costos del CIADI; y g. Ordenando a Perenco el pago de intereses a tasas comerciales adecuadas de capitalización sobre las sumas establecidas en el párrafo precedente desde la fecha de pago de las mismas hasta la fecha de su pago completo. Otorgando todo otro resarcimiento que el Tribunal Arbitral considere apropiado. h. V.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

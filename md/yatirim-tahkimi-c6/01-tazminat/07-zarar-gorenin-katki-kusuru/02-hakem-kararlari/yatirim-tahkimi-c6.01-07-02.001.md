@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "1/2"
-sira: "743-751"
+sira: "754-762"
 karar_sayisi: 9
 sonraki: "yatirim-tahkimi-c6.01-07-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VII. ZARAR GÖRENİN KATKI KUSURU › C. HAKEM KARARLARI · parça 1/2 · sıra 743-751. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VII. ZARAR GÖRENİN KATKI KUSURU › C. HAKEM KARARLARI · parça 1/2 · sıra 754-762. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Veolia Propreté SAS v. Italian Republic, ICSID Case No. ARB/18/20, Award of the Tribunal (September 26, 2025) \[İngilizce]
 

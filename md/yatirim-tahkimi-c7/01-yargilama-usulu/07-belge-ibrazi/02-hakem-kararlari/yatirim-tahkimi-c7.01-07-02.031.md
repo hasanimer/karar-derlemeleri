@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "31/50"
-sira: "1279-1292"
+sira: "1306-1319"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-07-02.030.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.032.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 31/50 · sıra 1279-1292. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 31/50 · sıra 1306-1319. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Rand Investments Ltd. and others v. Republic of Serbia, ICSID Case No. ARB/18/8, Procedural Order No. 4 (August 7, 2019) \[İngilizce]
 

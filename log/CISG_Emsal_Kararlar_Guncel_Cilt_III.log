@@ -1,0 +1,843 @@
+Dosya        : CISG_Emsal_Kararlar_Guncel_Cilt_III.pdf
+Sayfa        : 209 (incelenen: 3–209) | Üretici: LibreOffice 24.2 | Başlık: CISG Emsal Kararları – Cilt III
+Metin        : sayfa başına ortanca 3114 karakter; yalnız görselden oluşan sayfa: 0/207
+Yer imi      : 34 (ilki s. 3: HAKEM KARARLARI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×207
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: HAKEM KARARLARI
+      13b → 2 [yer imi] |     43 | s.3: I. UYGULAMA ALANI (CISG m. 1-5)
+    11.5b → 3 |   1064 | s.3: ICC Uluslararası Tahkim Divanı, ICC Dava No. 26625/HBH (niha
+Paragraf     : satır sonu boşluk %86, sağ kenara dayanan %87 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/CISG_Emsal_Kararlar_Guncel_Cilt_III/CISG_Emsal_Kararlar_Guncel_Cilt_III.md (0.7 MB)
+Sayfa aralığı: 3–209
+Başlıklar    : h1: 1, h2: 33, h3: 791 | paragraf: 899 | liste maddesi: 0 | aralıktaki yer imi: 34
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 207, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×207
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–209
+Karakter (boşluksuz) : PDF 529236 | MD 529236
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 207 satır / 2380 karakter
+  üst/altbilgi: 'Sayfa # / #'×207
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+11	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, ICC Dava No. 26625/HBH (nihai hakem kararı), 25.03.2025 (Jus Mundi) \[İngilizce]
+17	3	ALT	0	*Orijinal metin (İngilizce*)
+21	3	ALT	0	*Türkçe çevirisi*
+25	3	KUNYE	7	Hollanda Süt Ürünleri Ticaret Birliği (Gemzu) MPC Şartları Uyarınca Kurulan Hakem Heyeti, 06.01.2025 (CISG-online 8068) \[İngilizce]
+29	3	ALT	0	*Orijinal metin (İngilizce*)
+33	3	ALT	0	*Türkçe çevirisi*
+37	3	KUNYE	7	Viyana Uluslararası Tahkim Merkezi (VIAC), Ukrspecexport/Progress v. OTL Firearms, nihai hakem kararı, 30.10.2024 (Jus Mundi) \[İngilizce]
+41	3	ALT	0	*Orijinal metin (İngilizce*)
+45	3	ALT	0	*Türkçe çevirisi*
+49	3	KUNYE	7	Kore Ticari Tahkim Kurulu (KCAB), 23113-0014 (nihai hakem kararı), 20.05.2024 (CISG-online 7388) \[İngilizce]
+53	3	ALT	0	*İngilizce çevirisi (kararın aslı Korece*)
+57	3	ALT	0	*Türkçe çevirisi*
+61	3	KUNYE	7	Hollanda Süt Ürünleri Ticaret Birliği (Gemzu) MPC Şartları Uyarınca Kurulan Hakem Heyeti, 25.01.2024 (CISG-online 7987) \[İngilizce]
+65	3	ALT	0	*Orijinal metin (İngilizce*)
+69	3	ALT	0	*Türkçe çevirisi*
+73	3	KUNYE	7	Hollanda Süt Ürünleri Ticaret Birliği (Gemzu) MPC Şartları Uyarınca Kurulan Hakem Heyeti, 11.01.2024 (CISG-online 7969) \[İngilizce]
+77	3	ALT	0	*Orijinal metin (İngilizce*)
+81	3	ALT	0	*Türkçe çevirisi*
+85	3	KUNYE	7	Centro de Arbitraje y Mediación de la Cámara de Comercio de Santiago (CAM Santiago), 3568-18, 29.05.2023 (CISG-online 6903) \[İspanyolca]
+89	3	ALT	0	*Orijinal metin (İspanyolca*)
+93	3	ALT	0	*Türkçe çevirisi*
+97	3	KUNYE	7	Kahire Bölgesel Uluslararası Ticari Tahkim Merkezi (CRCICA), 1527/2021 (nihai hakem kararı), 19.02.2023 (CISG-online 6272) \[İngilizce]
+101	3	ALT	0	*Orijinal metin (İngilizce*)
+105	3	ALT	0	*Türkçe çevirisi*
+109	3	KUNYE	7	Ad hoc Hakem Heyeti, Stankoimport v. Reibel (II), nihai hakem kararı, 05.12.2021 (Jus Mundi) \[İngilizce]
+115	3	ALT	0	*Orijinal metin (İngilizce*)
+119	3	ALT	0	*Türkçe çevirisi*
+123	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, ICC Dava No. 25432/FS (nihai hakem kararı), 02.04.2021 (Jus Mundi) \[İngilizce]
+127	3	ALT	0	*Orijinal metin (İngilizce*)
+131	3	ALT	0	*Türkçe çevirisi*
+135	3	KUNYE	7	Hollanda Süt Ürünleri Ticaret Birliği (Gemzu) MPC Şartları Uyarınca Kurulan Hakem Heyeti, 13.08.2020 (CISG-online 7870) \[İngilizce]
+139	3	ALT	0	*Orijinal metin (İngilizce*)
+143	3	ALT	0	*Türkçe çevirisi*
+147	3	KUNYE	7	Hollanda Süt Ürünleri Ticaret Birliği (Gemzu) MPC Şartları Uyarınca Kurulan Hakem Heyeti, 13.09.2018 (CISG-online 7930) \[İngilizce]
+151	3	ALT	0	*Orijinal metin (İngilizce*)
+155	3	ALT	0	*Türkçe çevirisi*
+159	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 21196/FS, 01.11.2016 (CISG-online 5988) \[İngilizce]
+163	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+167	3	ALT	0	*Türkçe çevirisi*
+171	3	KUNYE	7	Küba Uluslararası Ticari Tahkim Mahkemesi, 21/2014, 12.12.2014 (CISG-online 2611) \[İspanyolca]
+175	3	ALT	0	*Orijinal metin (İspanyolca*)
+179	3	ALT	0	*Türkçe çevirisi*
+183	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, ICC Dava No. 16010/JRF (nihai hakem kararı), 27.09.2010 (Jus Mundi) \[İngilizce]
+189	3	ALT	0	*Orijinal metin (İngilizce*)
+193	3	ALT	0	*Türkçe çevirisi*
+197	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-5/09, 06.05.2010 (CISG- online 2358) \[İngilizce]
+201	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+205	3	ALT	0	*Türkçe çevirisi*
+209	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-23/08, 10.11.2009 (CISG- online 2354) \[İngilizce]
+213	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+217	3	ALT	0	*Türkçe çevirisi*
+221	3	KUNYE	7	Cenevre Ticaret ve Sanayi Odası, 300071-2007, 28.08.2009 (CISG-online 7472) \[İngilizce]
+225	3	ALT	0	*Orijinal metin (İngilizce*)
+229	3	ALT	0	*Türkçe çevirisi*
+233	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-15/07, 17.08.2009 (CISG- online 2039) \[İngilizce]
+237	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+241	3	ALT	0	*Türkçe çevirisi*
+245	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), 18.06.2009 (CISG- online 6297) \[İspanyolca]
+249	3	ALT	0	*Orijinal metin (İspanyolca*)
+253	3	ALT	0	*Türkçe çevirisi*
+257	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 15313/JEM/GZ (nihai hakem kararı), 16.01.2009 (CISG-online 4185) \[İngilizce]
+261	3	ALT	0	*Orijinal metin (İngilizce*)
+265	3	ALT	0	*Türkçe çevirisi*
+269	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-4/05, 15.07.2008 (CISG- online 1795) \[İngilizce]
+273	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+277	3	ALT	0	*Türkçe çevirisi*
+281	3	KUNYE	7	Rusya Federasyonu Ticaret ve Sanayi Odası Uluslararası Ticari Tahkim Mahkemesi (ICAC), 18/2007, 08.02.2008 (CISG-online 2102) \[İngilizce]
+285	3	ALT	0	*Orijinal metin (İngilizce*)
+289	3	ALT	0	*Türkçe çevirisi*
+293	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), 08.02.2008 (CISG- online 6151) \[İspanyolca]
+297	3	ALT	0	*Orijinal metin (İspanyolca*)
+301	3	ALT	0	*Türkçe çevirisi*
+305	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T -15/06, 28.01.2008 (CISG- online 2232) \[İngilizce]
+309	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+313	3	ALT	0	*Türkçe çevirisi*
+317	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-9/07, 23.01.2008 (CISG- online 1946) \[İngilizce]
+321	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+325	3	ALT	0	*Türkçe çevirisi*
+329	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-25/06, 13.11.2007 (CISG- online 1794) \[İngilizce]
+333	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+337	3	ALT	0	*Türkçe çevirisi*
+341	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-6/06, 31.07.2007 (CISG- online 2273) \[İngilizce]
+345	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+349	3	ALT	0	*Türkçe çevirisi*
+353	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), 15.05.2007 (CISG- online 6236) \[İspanyolca]
+357	3	ALT	0	*Orijinal metin (İspanyolca*)
+361	3	ALT	0	*Türkçe çevirisi*
+365	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-40/2003, 01.06.2005 (CISG- online 2275) \[İngilizce]
+369	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+373	3	ALT	0	*Türkçe çevirisi*
+377	3	KUNYE	7	Hollanda Tahkim Enstitüsü (NAI), Interim Award, 10.02.2005 (CISG-online 1621) \[İngilizce]
+381	3	ALT	0	*Orijinal metin (İngilizce*)
+385	3	ALT	0	*Türkçe çevirisi*
+389	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/2003/02, 03.12.2003 (CISG-online 1469) \[İngilizce]
+393	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+397	3	ALT	0	*Türkçe çevirisi*
+401	3	KUNYE	7	Yugoslavya Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-13/02, 09.05.2003 (CISG- online 1792) \[İngilizce]
+405	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+409	3	ALT	0	*Türkçe çevirisi*
+413	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2002/14], 18.12.2002 (CISG-online 1543) \[İngilizce]
+417	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+421	3	ALT	0	*Türkçe çevirisi*
+425	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/2002/08, 04.11.2002 (CISG-online 1541) \[İngilizce]
+429	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+433	3	ALT	0	*Türkçe çevirisi*
+437	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2002/10], 10.10.2002 (CISG-online 1540) \[İngilizce]
+441	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+445	3	ALT	0	*Türkçe çevirisi*
+449	3	KUNYE	7	Milano Tahkim Odası (CAM), Final award, 28.09.2001 (CISG-online 1582) \[İngilizce]
+453	3	ALT	0	*Orijinal metin (İngilizce*)
+457	3	ALT	0	*Türkçe çevirisi*
+461	3	KUNYE	7	Yugoslavya Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-16/99, 12.02.2001 (CISG- online 2036) \[İngilizce]
+465	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+469	3	ALT	0	*Türkçe çevirisi*
+473	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2000/15], 29.09.2000 (CISG-online 1592) \[İngilizce]
+477	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+481	3	ALT	0	*Türkçe çevirisi*
+485	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2000/02], 11.02.2000 (CISG-online 1529) \[İngilizce]
+489	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+493	3	ALT	0	*Türkçe çevirisi*
+497	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1999/26], 12.05.1999 (CISG-online 1659) \[İngilizce]
+501	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+505	3	ALT	0	*Türkçe çevirisi*
+509	3	KUNYE	7	Hamburg Dostane Tahkim Mahkemesi, 29.12.1998 (CISG-online 638) \[Almanca]
+513	3	ALT	0	*Orijinal metin (Almanca*)
+517	3	ALT	0	*İngilizce çevirisi*
+521	3	ALT	0	*Türkçe çevirisi*
+525	3	KUNYE	7	Rusya Federasyonu Ticaret ve Sanayi Odası Uluslararası Ticari Tahkim Mahkemesi (ICAC), 96/1998, 24.11.1998 (CISG-online 1525) \[İngilizce]
+529	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+533	3	ALT	0	*Türkçe çevirisi*
+537	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), 88/96, 17.06.1998 (CISG-online 2862) \[Almanca]
+541	3	ALT	0	*Orijinal metin (Almanca*)
+545	3	ALT	0	*Türkçe çevirisi*
+549	3	KUNYE	7	Viyana Tarım Ürünleri Borsası Tahkim Mahkemesi, S 2/97, 10.12.1997 (CISG-online 351) \[Almanca]
+553	3	ALT	0	*Orijinal metin (Almanca*)
+557	3	ALT	0	*İngilizce çevirisi*
+561	3	ALT	0	*Türkçe çevirisi*
+565	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1997/13, 22.05.1997 (CISG-online 1164) \[İngilizce]
+569	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+573	3	ALT	0	*Türkçe çevirisi*
+577	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1997/07], 23.04.1997 (CISG-online 1163) \[İngilizce]
+581	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+585	3	ALT	0	*Türkçe çevirisi*
+589	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 8611/HV/JK, 23.01.1997 (CISG-online 236) \[Almanca]
+593	3	ALT	0	*Orijinal metin (Almanca*)
+597	3	ALT	0	*Türkçe çevirisi*
+601	3	KUNYE	7	Hamburg Ticaret Odası Tahkim Mahkemesi, nihai hakem kararı (yargılama giderleri), 21.06.1996 (CISG-online 465) \[Almanca]
+605	3	ALT	0	*Orijinal metin (Almanca*)
+609	3	ALT	0	*Türkçe çevirisi*
+613	3	KUNYE	7	Bulgaristan Ticaret ve Sanayi Odası Tahkim Mahkemesi, 56/1995, 24.04.1996 (CISG- online 435) \[Almanca]
+617	3	ALT	0	*Almanca çevirisi (kararın aslı Almanca*)
+621	3	ALT	0	*Türkçe çevirisi*
+625	3	KUNYE	7	Hamburg Ticaret Odası Tahkim Mahkemesi, kısmi hakem kararı (esas), 21.03.1996 (CISG-online 187) \[Almanca]
+629	3	ALT	0	*Orijinal metin (Almanca*)
+633	3	ALT	0	*Türkçe çevirisi*
+637	3	KUNYE	7	Macaristan Ticaret ve Sanayi Odası Tahkim Mahkemesi, VB/94131, 05.12.1995 (CISG-online 163) \[Almanca]
+641	3	ALT	0	*Orijinal metin (Almanca*)
+645	3	ALT	0	*Türkçe çevirisi*
+649	3	KUNYE	7	Macaristan Ticaret ve Sanayi Odası Tahkim Mahkemesi, VB/94124, 17.11.1995 (CISG-online 250) \[Almanca]
+653	3	ALT	0	*Orijinal metin (Almanca*)
+657	3	ALT	0	*Türkçe çevirisi*
+661	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1995/07, 23.04.1995 (CISG-online 1031) \[İngilizce]
+665	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+669	3	ALT	0	*Türkçe çevirisi*
+673	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 7660 (nihai hakem kararı), 23.08.1994 (CISG-online 129) \[İngilizce]
+677	3	ALT	0	*Orijinal metin (İngilizce*)
+681	3	ALT	0	*Türkçe çevirisi*
+685	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 18203 (nihai hakem kararı), 2013 (CISG-online 2973) \[İngilizce]
+689	3	ALT	0	*Orijinal metin (İngilizce*)
+693	3	ALT	0	*Türkçe çevirisi*
+697	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 17326 (nihai hakem kararı), 2012 (CISG-online 2967) \[İngilizce]
+701	3	ALT	0	*Orijinal metin (İngilizce*)
+705	3	ALT	0	*Türkçe çevirisi*
+709	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2006/10], Eylül 2006 (CISG-online 1923) \[İngilizce]
+713	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+717	3	ALT	0	*Türkçe çevirisi*
+721	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 12097, 2003 (CISG-online 4985) \[İngilizce]
+725	3	ALT	0	*Orijinal metin (İngilizce*)
+729	3	ALT	0	*Türkçe çevirisi*
+733	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 11333 (ara hakem kararı), 2002 (CISG-online 1420) \[İngilizce]
+737	3	ALT	0	*Orijinal metin (İngilizce*)
+741	3	ALT	0	*Türkçe çevirisi*
+745	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2000/17], 2000 (CISG-online 1614) \[İngilizce]
+749	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+753	3	ALT	0	*Türkçe çevirisi*
+757	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 9887 (nihai hakem kararı), Ağustos 1999 (CISG- online 4973) \[İngilizce]
+761	3	ALT	0	*Orijinal metin (İngilizce*)
+765	3	ALT	0	*Türkçe çevirisi*
+769	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 9887 (ara hakem kararı), Aralık 1998 (CISG-online 4890) \[İngilizce]
+773	3	ALT	0	*Orijinal metin (İngilizce*)
+777	3	ALT	0	*Türkçe çevirisi*
+781	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 9117 (nihai hakem kararı), Mart 1998 (CISG-online 777) \[İngilizce]
+785	3	ALT	0	*Orijinal metin (İngilizce*)
+789	3	ALT	0	*Türkçe çevirisi*
+793	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 8817 (nihai hakem kararı), Aralık 1997 (CISG- online 750) \[İngilizce]
+797	3	ALT	0	*Orijinal metin (İngilizce*)
+801	3	ALT	0	*Türkçe çevirisi*
+805	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 8786 (nihai hakem kararı), Ocak 1997 (CISG-online 749) \[İngilizce]
+809	3	ALT	0	*Orijinal metin (İngilizce*)
+813	3	ALT	0	*Türkçe çevirisi*
+817	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 7645 (nihai hakem kararı), Mart 1995 (CISG-online 844) \[İngilizce]
+821	3	ALT	0	*Orijinal metin (İngilizce*)
+825	3	ALT	0	*Türkçe çevirisi*
+829	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 7399 (ara hakem kararı), 1993 (CISG-online 748) \[İngilizce]
+833	3	ALT	0	*Orijinal metin (İngilizce*)
+837	3	ALT	0	*Türkçe çevirisi*
+843	3	KUNYE	7	ICC International Court of Arbitration, YPF S.A. v. AES Uruguaiana Empreendimentos, S.A. et al., 20.04.2016, 16232/JRF/CA (Final Award) (CISG-online 6105) \[İspanyolca]
+847	3	ALT	0	*Orijinal metin (İspanyolca*)
+853	3	ALT	0	*Türkçe çevirisi*
+859	3	KUNYE	7	ICC Court of Arbitration, ICC Case No. 9978, 03.1999 \[İngilizce]
+863	3	ALT	0	*Orijinal metin (İngilizce*)
+867	3	ALT	0	*Türkçe çevirisi*
+871	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 9187 (nihai hakem kararı), Haziran 1999 (CISG- online 705) \[İngilizce]
+875	3	ALT	0	*Orijinal metin (İngilizce*)
+879	3	ALT	0	*Türkçe çevirisi*
+885	0	KUNYE	7	Международного коммерческого Арбитражного суда при ТПП Украины (International Commercial Arbitration Court at the Ukrainian Chamber of Commerce and Industry (ICAC)), Ukrainian Armor, LLC v. Brooklyn AC-DELCO, Inc., 01.08.2025, 449/2024 (CISG-online 8109) \[İngilizce]
+889	3	ALT	0	*Orijinal metin (İngilizce*)
+897	3	ALT	0	*Türkçe çevirisi*
+905	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), SCC Dava No. V 047/2012 (hakem kararı), 07.03.2014 (Jus Mundi) \[İngilizce]
+913	3	ALT	0	*Orijinal metin (İngilizce*)
+917	3	ALT	0	*Türkçe çevirisi*
+921	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-8/08, 28.01.2009 (CISG- online 1856) \[İngilizce]
+925	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+929	3	ALT	0	*Türkçe çevirisi*
+933	3	KUNYE	7	Ad hoc Hakem Heyeti, First Partial Final Award, 22.06.2007 (CISG-online 5804) \[İngilizce]
+937	3	ALT	0	*Orijinal metin (İngilizce*)
+941	3	ALT	0	*Türkçe çevirisi*
+945	3	KUNYE	7	Hollanda Tahkim Enstitüsü (NAI), 2319, 15.10.2002 (CISG-online 740) \[İngilizce]
+949	3	ALT	0	*Orijinal metin (İngilizce*)
+955	3	ALT	0	*Türkçe çevirisi*
+959	3	KUNYE	7	Netherlands Arbitration Institute, Case No. 2319, 15.10.2002 \[İngilizce]
+963	3	ALT	0	*Orijinal metin (İngilizce*)
+967	3	ALT	0	*Türkçe çevirisi*
+973	3	KUNYE	7	Centro de Arbitraje de México (Arbitration Center of Mexico), Fevisa Industrial, S.A. de C.V. v. MSK Covertech, Inc., 26.01.2023, CAM 129/2019 (Final Award) (CISG- online 7475) \[İngilizce]
+977	3	ALT	0	*Orijinal metin (İngilizce*)
+981	3	ALT	0	*Türkçe çevirisi*
+985	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 23069/GR (Final award), 01.02.2021 (CISG-online 6665) \[İngilizce]
+989	3	ALT	0	*Orijinal metin (İngilizce*)
+993	3	ALT	0	*Türkçe çevirisi*
+997	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), 08.06.2016 (CISG- online 6290) \[İspanyolca]
+1001	3	ALT	0	*Orijinal metin (İspanyolca*)
+1005	3	ALT	0	*Türkçe çevirisi*
+1011	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2005/14], 21.02.2005 (CISG-online 1706) \[İngilizce]
+1015	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1019	3	ALT	0	*Türkçe çevirisi*
+1025	3	KUNYE	7	Hollanda Tahkim Enstitüsü (NAI), NAI 5164 (Final Arbitral Award), 29.08.2024 (CISG-online 7779) \[İngilizce]
+1029	3	ALT	0	*Orijinal metin (İngilizce*)
+1033	3	ALT	0	*Türkçe çevirisi*
+1037	3	KUNYE	7	Arbitral Tribunal under the MPC Conditions of the Vereniging Gemeenschappelijk Zuivelsecretariaat (Gemzu, the Dutch Dairy Trade Association), 13.09.2021 (CISG- online 7948) \[İngilizce]
+1041	3	ALT	0	*Orijinal metin (İngilizce*)
+1045	3	ALT	0	*Türkçe çevirisi*
+1049	3	KUNYE	7	American Arbitration Association – International Centre for Dispute Resolution (AAA/ICDR), Tex-Isle Supply, Inc. v. Tecnotubi S.p.A. et al., 27.07.2021, 01-20-0015- 5404 (Partial Final Award) (CISG-online 6642) \[İngilizce]
+1053	3	ALT	0	*Orijinal metin (İngilizce*)
+1057	3	ALT	0	*Türkçe çevirisi*
+1061	3	KUNYE	7	Arbitral Tribunal under the MPC Conditions of the Vereniging Gemeenschappelijk Zuivelsecretariaat (Gemzu, the Dutch Dairy Trade Association), 20.08.2019 (CISG- online 7798) \[İngilizce]
+1065	3	ALT	0	*Orijinal metin (İngilizce*)
+1069	3	ALT	0	*Türkçe çevirisi*
+1073	3	KUNYE	7	Arbitral Tribunal under the MPC Conditions of the Vereniging Gemeenschappelijk Zuivelsecretariaat (Gemzu, the Dutch Dairy Trade Association), 04.09.2018 (CISG- online 7746) \[İngilizce]
+1077	3	ALT	0	*Orijinal metin (İngilizce*)
+1081	3	ALT	0	*Türkçe çevirisi*
+1087	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), R20222638 / \[2023] CIETAC BJ Award No. 2031, 02.08.2023 (CISG-online 7789) \[İngilizce]
+1091	3	ALT	0	*Orijinal metin (İngilizce*)
+1095	3	ALT	0	*Türkçe çevirisi*
+1099	3	KUNYE	7	İskandinav Açık Deniz ve Denizcilik Tahkim Derneği (NOMA), 30.03.2023 (CISG- online 6355) \[İngilizce]
+1103	3	ALT	0	*Orijinal metin (İngilizce*)
+1107	3	ALT	0	*Türkçe çevirisi*
+1111	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, ICC Dava No. 18133/CYK (nihai hakem kararı), 22.05.2014 (Jus Mundi) \[İngilizce]
+1115	3	ALT	0	*Orijinal metin (İngilizce*)
+1119	3	ALT	0	*Türkçe çevirisi*
+1123	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2008/02], 09.01.2008 (CISG-online 2056) \[İngilizce]
+1127	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1131	3	ALT	0	*Türkçe çevirisi*
+1135	3	KUNYE	7	Cali Ticaret Odası (Kolombiya), 09.10.2002 (CISG-online 5439) \[İspanyolca]
+1139	3	ALT	0	*Orijinal metin (İspanyolca*)
+1143	3	ALT	0	*Türkçe çevirisi*
+1147	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2002/02], 10.06.2002 (CISG-online 1528) \[İngilizce]
+1151	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1155	3	ALT	0	*Türkçe çevirisi*
+1159	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1998/11], 25.12.1998 (CISG-online 1135) \[İngilizce]
+1163	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1167	3	ALT	0	*Türkçe çevirisi*
+1171	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1997/28, 29.09.1997 (CISG-online 1894) \[İngilizce]
+1175	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1179	3	ALT	0	*Türkçe çevirisi*
+1183	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), 75 / \[CISG/1993/02], 01.04.1993 (CISG-online 1428) \[İngilizce]
+1187	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1191	3	ALT	0	*Türkçe çevirisi*
+1197	3	KUNYE	7	American Arbitration Association – International Centre for Dispute Resolution (AAA/ICDR), Tex-Isle Supply, Inc. v. Tecnotubi S.p.A. et al., 27.07.2021, 01-20-0015- 5404 (Partial Final Award) (CISG-online 6642) \[İngilizce]
+1201	3	ALT	0	*Orijinal metin (İngilizce*)
+1207	3	ALT	0	*Türkçe çevirisi*
+1213	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), 28.10.2008 (CISG- online 6164) \[İspanyolca]
+1217	3	ALT	0	*Orijinal metin (İspanyolca*)
+1221	3	ALT	0	*Türkçe çevirisi*
+1227	3	KUNYE	7	Amerikan Tahkim Derneği – Uluslararası Uyuşmazlık Çözüm Merkezi (AAA/ICDR), 01-20-0015-5404 (nihai hakem kararı), 31.05.2023 (CISG-online 6682) \[İngilizce]
+1231	3	ALT	0	*Orijinal metin (İngilizce*)
+1235	3	ALT	0	*Türkçe çevirisi*
+1239	3	KUNYE	7	Amerikan Tahkim Derneği – Uluslararası Uyuşmazlık Çözüm Merkezi (AAA/ICDR), 01-19-0003-0137, 11.12.2020 (CISG-online 5639) \[İngilizce]
+1243	3	ALT	0	*Orijinal metin (İngilizce*)
+1247	3	ALT	0	*Türkçe çevirisi*
+1251	3	KUNYE	7	Küba Uluslararası Ticari Tahkim Mahkemesi, 4/2014, 31.01.2014 (CISG-online 2613) \[İspanyolca]
+1255	3	ALT	0	*Orijinal metin (İspanyolca*)
+1259	3	ALT	0	*Türkçe çevirisi*
+1263	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), 05.04.2007 (CISG-online 1521) \[İngilizce]
+1267	3	ALT	0	*Orijinal metin (İngilizce*)
+1271	3	ALT	0	*Türkçe çevirisi*
+1275	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2006/09], 30.09.2006 (CISG-online 1922) \[İngilizce]
+1279	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1283	3	ALT	0	*Türkçe çevirisi*
+1287	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/2005/21, CISG/2005/23, 26.12.2005 (CISG-online 1744) \[İngilizce]
+1291	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1295	3	ALT	0	*Türkçe çevirisi*
+1299	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/2005/13, 22.08.2005 (CISG-online 1711) \[İngilizce]
+1303	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1307	3	ALT	0	*Türkçe çevirisi*
+1311	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2004/09], 25.05.2005 (CISG-online 1685) \[İngilizce]
+1315	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1319	3	ALT	0	*Türkçe çevirisi*
+1323	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2003/13], 08.07.2003 (CISG-online 1578) \[İngilizce]
+1327	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1331	3	ALT	0	*Türkçe çevirisi*
+1335	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/2002/25, 06.11.2002 (CISG-online 1570) \[İngilizce]
+1339	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1343	3	ALT	0	*Türkçe çevirisi*
+1347	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), G20010386, 28.05.2002 (CISG-online 1704) \[İngilizce]
+1351	3	ALT	0	*İngilizce çevirisi (kararın aslı Çince*)
+1355	3	ALT	0	*Türkçe çevirisi*
+1359	3	KUNYE	7	Yugoslavya Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-4/01, 10.05.2002 (CISG- online 1791) \[İngilizce]
+1363	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+1367	3	ALT	0	*Türkçe çevirisi*
+1371	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 20.12.1999 (CISG-online 1646) \[Almanca]
+1375	3	ALT	0	*Orijinal metin (Almanca*)
+1379	3	ALT	0	*İngilizce çevirisi*
+1383	3	ALT	0	*Türkçe çevirisi*
+1387	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1999/04, 06.01.1999 (CISG-online 1112) \[İngilizce]
+1391	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1395	3	ALT	0	*Türkçe çevirisi*
+1399	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1998/13, 23.01.1998 (CISG-online 1597) \[İngilizce]
+1403	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1407	3	ALT	0	*Türkçe çevirisi*
+1411	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1995/05, 22.03.1995 (CISG-online 1118) \[İngilizce]
+1415	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1419	3	ALT	0	*Türkçe çevirisi*
+1423	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1993/12], 26.10.1993 (CISG-online 1061) \[İngilizce]
+1427	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1431	3	ALT	0	*Türkçe çevirisi*
+1435	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1993/05, 25.02.1993 (CISG-online 1115) \[İngilizce]
+1439	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1443	3	ALT	0	*Türkçe çevirisi*
+1447	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1993/03, 09.01.1993 (CISG-online 1029) \[İngilizce]
+1451	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1455	3	ALT	0	*Türkçe çevirisi*
+1461	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2006/03], Aralık 2006 (CISG-online 1927) \[İngilizce]
+1465	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1469	3	ALT	0	*Türkçe çevirisi*
+1473	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 9474 (ara hakem kararı), Şubat 1999 (CISG-online 1079) \[İngilizce]
+1477	3	ALT	0	*Orijinal metin (İngilizce*)
+1481	3	ALT	0	*Türkçe çevirisi*
+1487	3	KUNYE	7	ICC Court of Arbitration, ICC Case No. 9978, 03.1999 \[İngilizce]
+1491	3	ALT	0	*Orijinal metin (İngilizce*)
+1495	3	ALT	0	*Türkçe çevirisi*
+1501	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), 03.10.2019 (CISG- online 6801) \[İspanyolca]
+1505	3	ALT	0	*Orijinal metin (İspanyolca*)
+1509	3	ALT	0	*Türkçe çevirisi*
+1513	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1997/35], 16.12.1997 (CISG-online 1662) \[İngilizce]
+1517	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1521	3	ALT	0	*Türkçe çevirisi*
+1527	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), V 2019/066, 30.04.2020 (CISG- online 5548) \[İngilizce]
+1531	3	ALT	0	*Orijinal metin (İngilizce*)
+1535	3	ALT	0	*Türkçe çevirisi*
+1539	3	KUNYE	7	ICC Court of Arbitration, ICC Case No. 9978, 03.1999 \[İngilizce]
+1543	3	ALT	0	*Orijinal metin (İngilizce*)
+1547	3	ALT	0	*Türkçe çevirisi*
+1551	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 9978 (nihai hakem kararı), Mart 1999 (CISG-online 708) \[İngilizce]
+1555	3	ALT	0	*Orijinal metin (İngilizce*)
+1559	3	ALT	0	*Türkçe çevirisi*
+1565	3	KUNYE	7	Centro de Arbitraje de México (Arbitration Center of Mexico), Fevisa Industrial, S.A. de C.V. v. MSK Covertech, Inc., 26.01.2023, CAM 129/2019 (Final Award) (CISG- online 7475) \[İngilizce]
+1569	3	ALT	0	*Orijinal metin (İngilizce*)
+1573	3	ALT	0	*Türkçe çevirisi*
+1577	3	KUNYE	7	Amerikan Tahkim Derneği – Uluslararası Uyuşmazlık Çözüm Merkezi (AAA/ICDR), 01-19-000-5581, 17.05.2021 (CISG-online 5794) \[İngilizce]
+1581	3	ALT	0	*Orijinal metin (İngilizce*)
+1585	3	ALT	0	*Türkçe çevirisi*
+1589	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CIETAC Dava No. SWM2010001 (hakem kararı), 31.08.2011 (Jus Mundi) \[İngilizce]
+1593	3	ALT	0	*İngilizce çevirisi (kararın aslı Çince*)
+1597	3	ALT	0	*Türkçe çevirisi*
+1601	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2002/28], 23.12.2002 (CISG-online 1573) \[İngilizce]
+1605	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1609	3	ALT	0	*Türkçe çevirisi*
+1613	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2002/16], 21.10.2002 (CISG-online 1557) \[İngilizce]
+1617	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1621	3	ALT	0	*Türkçe çevirisi*
+1625	3	KUNYE	7	Netherlands Arbitration Institute, Case No. 2319, 15.10.2002 \[İngilizce]
+1629	3	ALT	0	*Orijinal metin (İngilizce*)
+1637	3	ALT	0	*Türkçe çevirisi*
+1645	3	KUNYE	7	Rusya Federasyonu Ticaret ve Sanayi Odası Uluslararası Ticari Tahkim Mahkemesi (ICAC), 54/1999, 24.01.2000 (CISG-online 1042) \[İngilizce]
+1649	3	ALT	0	*Orijinal metin (İngilizce*)
+1653	3	ALT	0	*Türkçe çevirisi*
+1657	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), 05.06.1998 (CISG-online 379) \[İngilizce]
+1661	3	ALT	0	*Orijinal metin (İngilizce*)
+1665	3	ALT	0	*Türkçe çevirisi*
+1669	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1997/27, 08.09.1997 (CISG-online 1074) \[İngilizce]
+1673	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1677	3	ALT	0	*Türkçe çevirisi*
+1681	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1997/05], 11.04.1997 (CISG-online 1150) \[İngilizce]
+1685	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1689	3	ALT	0	*Türkçe çevirisi*
+1693	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1996/31, 16.07.1996 (CISG-online 1128) \[İngilizce]
+1697	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1701	3	ALT	0	*Türkçe çevirisi*
+1705	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1996/12], 08.03.1996 (CISG-online 1034) \[İngilizce]
+1709	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1713	3	ALT	0	*Türkçe çevirisi*
+1717	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1995/04], 10.03.1995 (CISG-online 1065) \[İngilizce]
+1721	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1725	3	ALT	0	*Türkçe çevirisi*
+1729	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1994/04], 30.03.1994 (CISG-online 1030) \[İngilizce]
+1733	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1737	3	ALT	0	*Türkçe çevirisi*
+1741	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2006/13], Ağustos 2006 (CISG-online 1920) \[İngilizce]
+1745	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1749	3	ALT	0	*Türkçe çevirisi*
+1753	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 8790, 2000 (CISG-online 1172) \[İngilizce]
+1757	3	ALT	0	*Orijinal metin (İngilizce*)
+1761	3	ALT	0	*Türkçe çevirisi*
+1765	3	KUNYE	7	Macaristan Ticaret ve Sanayi Odası Tahkim Mahkemesi, VB 99144, 2000 (CISG- online 1613) \[İngilizce]
+1769	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1773	3	ALT	0	*Türkçe çevirisi*
+1779	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1995/01], 23.02.1995 (CISG-online 568) \[İngilizce]
+1783	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1787	3	ALT	0	*Türkçe çevirisi*
+1791	3	KUNYE	7	Yugoslavya Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-3/92, 12.07.1994 (CISG- online 1984) \[İngilizce]
+1795	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+1799	3	ALT	0	*Türkçe çevirisi*
+1803	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 5713 (nihai hakem kararı), 1989 (CISG-online 3) \[İngilizce]
+1807	3	ALT	0	*Orijinal metin (İngilizce*)
+1811	3	ALT	0	*Türkçe çevirisi*
+1817	3	KUNYE	7	İsviçre Tahkim Merkezi, 500146-2022 (nihai hakem kararı), 21.09.2023 (CISG-online 7020) \[İngilizce]
+1821	3	ALT	0	*İngilizce çevirisi (kararın aslı İtalyanca*)
+1825	3	ALT	0	*Türkçe çevirisi*
+1829	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, ICC Dava No. 23757/FS (nihai hakem kararı), 30.08.2021 (Jus Mundi) \[İngilizce]
+1833	3	ALT	0	*Orijinal metin (İngilizce*)
+1837	3	ALT	0	*Türkçe çevirisi*
+1841	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), SCC Dava No. V011/2011 (hakem kararı), 15.05.2012 (Jus Mundi) \[İngilizce]
+1847	3	ALT	0	*Orijinal metin (İngilizce*)
+1851	3	ALT	0	*Türkçe çevirisi*
+1855	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-10/04, 06.11.2005 (CISG- online 2009) \[İngilizce]
+1859	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+1863	3	ALT	0	*Türkçe çevirisi*
+1867	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-15/04, 21.02.2005 (CISG- online 2038) \[İngilizce]
+1871	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+1875	3	ALT	0	*Türkçe çevirisi*
+1879	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-09/01, 23.02.2004 (CISG- online 2078) \[İngilizce]
+1883	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+1887	3	ALT	0	*Türkçe çevirisi*
+1891	3	KUNYE	7	Yugoslavya Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-18/01, 27.11.2002 (CISG- online 2037) \[İngilizce]
+1895	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+1899	3	ALT	0	*Türkçe çevirisi*
+1903	3	KUNYE	7	Netherlands Arbitration Institute, Case No. 2319, 15.10.2002 \[İngilizce]
+1907	3	ALT	0	*Orijinal metin (İngilizce*)
+1915	3	ALT	0	*Türkçe çevirisi*
+1925	0	KUNYE	7	Международного коммерческого Арбитражного суда при ТПП Украины (International Commercial Arbitration Court at the Ukrainian Chamber of Commerce and Industry (ICAC)), Ukrainian Armor, LLC v. Brooklyn AC-DELCO, Inc., 01.08.2025, 449/2024 (CISG-online 8109) \[İngilizce]
+1929	3	ALT	0	*Orijinal metin (İngilizce*)
+1933	3	ALT	0	*Türkçe çevirisi*
+1937	3	KUNYE	7	Shenzhen Uluslararası Tahkim Merkezi, \[SCIA Case ID No. 2023-21], 16.06.2023 (CISG-online 6919) \[İngilizce]
+1941	3	ALT	0	*İngilizce çevirisi (kararın aslı Çince*)
+1945	3	ALT	0	*Türkçe çevirisi*
+1949	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CIETAC Dava No. M20161221 (hakem kararı), 28.06.2018 (Jus Mundi) \[İngilizce]
+1955	3	ALT	0	*İngilizce çevirisi (kararın aslı Çince*)
+1959	3	ALT	0	*Türkçe çevirisi*
+1963	3	KUNYE	7	Medellín Ticaret Odası Uzlaştırma ve Tahkim Merkezi (Kolombiya), 01.04.2016 (CISG-online 6335) \[İspanyolca]
+1967	3	ALT	0	*Orijinal metin (İspanyolca*)
+1971	3	ALT	0	*Türkçe çevirisi*
+1975	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-13/05, 05.01.2007 (CISG- online 2233) \[İngilizce]
+1979	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+1983	3	ALT	0	*Türkçe çevirisi*
+1987	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), SCC Dava No. 111/2004 (nihai hakem kararı), 10.02.2006 (Jus Mundi) \[İngilizce]
+1991	3	ALT	0	*Orijinal metin (İngilizce*)
+1995	3	ALT	0	*Türkçe çevirisi*
+1999	3	KUNYE	7	ICC Court of Arbitration, ICC Case No. 9978, 03.1999 \[İngilizce]
+2003	3	ALT	0	*Orijinal metin (İngilizce*)
+2011	3	ALT	0	*Türkçe çevirisi*
+2019	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1998/04, 30.07.1998 (CISG-online 1380) \[İngilizce]
+2023	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2027	3	ALT	0	*Türkçe çevirisi*
+2031	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1997/16], 25.06.1997 (CISG-online 1896) \[İngilizce]
+2035	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2039	3	ALT	0	*Türkçe çevirisi*
+2043	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1996/52], 15.11.1996 (CISG-online 1148) \[İngilizce]
+2047	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2051	3	ALT	0	*Türkçe çevirisi*
+2057	3	KUNYE	7	ICC Court of Arbitration, ICC Case No. 9978, 03.1999 \[İngilizce]
+2061	3	ALT	0	*Orijinal metin (İngilizce*)
+2067	3	ALT	0	*Türkçe çevirisi*
+2075	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2005/10], 31.10.2005 (CISG-online 1715) \[İngilizce]
+2079	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2083	3	ALT	0	*Türkçe çevirisi*
+2089	3	KUNYE	7	Amerikan Tahkim Derneği – Uluslararası Uyuşmazlık Çözüm Merkezi (AAA/ICDR), 01-23-0000-9073 (Partial Final Award), 24.01.2024 (CISG-online 7289) \[İngilizce]
+2093	3	ALT	0	*Orijinal metin (İngilizce*)
+2097	3	ALT	0	*Türkçe çevirisi*
+2101	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CIETAC Dava No. G20220101 (nihai hakem kararı), 12.07.2022 (Jus Mundi) \[İngilizce]
+2105	3	ALT	0	*Orijinal metin (İngilizce*)
+2109	3	ALT	0	*Türkçe çevirisi*
+2113	3	KUNYE	7	Hollanda Tahkim Enstitüsü (NAI), NAI Dava No. 4917 (nihai hakem kararı), 10.06.2022 (Jus Mundi) \[İngilizce]
+2119	3	ALT	0	*Orijinal metin (İngilizce*)
+2123	3	ALT	0	*Türkçe çevirisi*
+2127	3	KUNYE	7	Nederlands Arbitrage Instituut (Netherlands Arbitration Institute), QMEA Chemical Solutions B.V. v. Romark Global Pharma LLC et al., 10.06.2022, 4917 (CISG-online 5975) \[İngilizce]
+2131	3	ALT	0	*Orijinal metin (İngilizce*)
+2139	3	ALT	0	*Türkçe çevirisi*
+2147	3	KUNYE	7	Şanghay Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (SHIAC), SG2013023, 13.06.2014 (CISG-online 2903) \[İngilizce]
+2151	3	ALT	0	*İngilizce çevirisi (kararın aslı Çince*)
+2155	3	ALT	0	*Türkçe çevirisi*
+2159	3	KUNYE	7	Küba Uluslararası Ticari Tahkim Mahkemesi, 25/2013, 23.12.2013 (CISG-online 5485) \[İspanyolca]
+2163	3	ALT	0	*Orijinal metin (İspanyolca*)
+2167	3	ALT	0	*Türkçe çevirisi*
+2171	3	KUNYE	7	Şanghay Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (SHIAC), \[2013] HMZCZ 411, 10.12.2013 (CISG-online 5244) \[İngilizce]
+2175	3	ALT	0	*İngilizce çevirisi (kararın aslı Çince*)
+2179	3	ALT	0	*Türkçe çevirisi*
+2183	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-18/07, 15.10.2008 (CISG- online 2268) \[İngilizce]
+2187	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2191	3	ALT	0	*Türkçe çevirisi*
+2195	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/2005/17, 02.09.2005 (CISG-online 1712) \[İngilizce]
+2199	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2203	3	ALT	0	*Türkçe çevirisi*
+2207	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2005/11], 12.08.2005 (CISG-online 1709) \[İngilizce]
+2211	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2215	3	ALT	0	*Türkçe çevirisi*
+2219	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2005/20], 20.07.2005 (CISG-online 1708) \[İngilizce]
+2223	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2227	3	ALT	0	*Türkçe çevirisi*
+2231	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-14/04, 21.02.2005 (CISG- online 2080) \[İngilizce]
+2235	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2239	3	ALT	0	*Türkçe çevirisi*
+2243	3	KUNYE	7	İskenderiye Uluslararası Tahkim Merkezi, 6/2003, 16.01.2005 (CISG-online 1745) \[İngilizce]
+2247	3	ALT	0	*Orijinal metin (İngilizce*)
+2251	3	ALT	0	*Türkçe çevirisi*
+2255	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-37/03, 27.05.2004 (CISG- online 2079) \[İngilizce]
+2259	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2263	3	ALT	0	*Türkçe çevirisi*
+2267	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2002/07], 13.09.2002 (CISG-online 1537) \[İngilizce]
+2271	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2275	3	ALT	0	*Türkçe çevirisi*
+2279	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2002/22], 09.09.2002 (CISG-online 1555) \[İngilizce]
+2283	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2287	3	ALT	0	*Türkçe çevirisi*
+2291	3	KUNYE	7	Yugoslavya Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-17/01, 12.04.2002 (CISG- online 1855) \[İngilizce]
+2295	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2299	3	ALT	0	*Türkçe çevirisi*
+2303	3	KUNYE	7	Yugoslavya Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-3/01, 24.09.2001 (CISG- online 1854) \[İngilizce]
+2307	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2311	3	ALT	0	*Türkçe çevirisi*
+2315	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1999/31, 30.06.1999 (CISG-online 1171) \[İngilizce]
+2319	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2323	3	ALT	0	*Türkçe çevirisi*
+2327	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1999/21, 08.04.1999 (CISG-online 1114) \[İngilizce]
+2331	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2335	3	ALT	0	*Türkçe çevirisi*
+2339	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1999/13, 25.03.1999 (CISG-online 1169) \[İngilizce]
+2343	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2347	3	ALT	0	*Türkçe çevirisi*
+2351	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1997/22], 21.07.1997 (CISG-online 1071) \[İngilizce]
+2355	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2359	3	ALT	0	*Türkçe çevirisi*
+2363	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1997/10, 30.04.1997 (CISG-online 1661) \[İngilizce]
+2367	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2371	3	ALT	0	*Türkçe çevirisi*
+2375	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1996/23], 14.05.1996 (CISG-online 1125) \[İngilizce]
+2379	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2383	3	ALT	0	*Türkçe çevirisi*
+2387	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1996/20, 30.04.1996 (CISG-online 1143) \[İngilizce]
+2391	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2395	3	ALT	0	*Türkçe çevirisi*
+2399	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1995/02], 04.01.1995 (CISG-online 1117) \[İngilizce]
+2403	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2407	3	ALT	0	*Türkçe çevirisi*
+2413	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-23/06-13, 15.09.2008 (CISG-online 2269) \[İngilizce]
+2417	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2421	3	ALT	0	*Türkçe çevirisi*
+2425	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1996/24, 16.05.1996 (CISG-online 1126) \[İngilizce]
+2429	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2433	3	ALT	0	*Türkçe çevirisi*
+2439	3	KUNYE	7	Netherlands Arbitration Institute, Case No. 2319, 15.10.2002 \[İngilizce]
+2443	3	ALT	0	*Orijinal metin (İngilizce*)
+2451	3	ALT	0	*Türkçe çevirisi*
+2459	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1996/11], 27.02.1996 (CISG-online 1033) \[İngilizce]
+2463	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2467	3	ALT	0	*Türkçe çevirisi*
+2471	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1996/05, 30.01.1996 (CISG-online 1120) \[İngilizce]
+2475	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2479	3	ALT	0	*Türkçe çevirisi*
+2485	3	KUNYE	7	Netherlands Arbitration Institute, Case No. 2319, 15.10.2002 \[İngilizce]
+2489	3	ALT	0	*Orijinal metin (İngilizce*)
+2497	3	ALT	0	*Türkçe çevirisi*
+2507	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 29621/ICA5, 02.04.2026 (CISG-online 8176) \[İngilizce]
+2511	3	ALT	0	*Orijinal metin (İngilizce*)
+2515	3	ALT	0	*Türkçe çevirisi*
+2519	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 25926/PDP (Final award), 23.02.2022 (CISG-online 6118) \[İngilizce]
+2523	3	ALT	0	*Orijinal metin (İngilizce*)
+2527	3	ALT	0	*Türkçe çevirisi*
+2531	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-8/06, 01.10.2007 (CISG- online 1793) \[İngilizce]
+2535	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2539	3	ALT	0	*Türkçe çevirisi*
+2543	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-22/05, 30.10.2006 (CISG- online 2081) \[İngilizce]
+2547	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2551	3	ALT	0	*Türkçe çevirisi*
+2555	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-12/04, 24.01.2006 (CISG- online 2274) \[İngilizce]
+2559	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2563	3	ALT	0	*Türkçe çevirisi*
+2567	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2003/12], 18.12.2003 (CISG-online 1609) \[İngilizce]
+2571	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2575	3	ALT	0	*Türkçe çevirisi*
+2579	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/2002/12, 26.07.2002 (CISG-online 1536) \[İngilizce]
+2583	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2587	3	ALT	0	*Türkçe çevirisi*
+2591	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1999/09, 12.02.1999 (CISG-online 1113) \[İngilizce]
+2595	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2599	3	ALT	0	*Türkçe çevirisi*
+2603	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1997/09], 24.04.1997 (CISG-online 1036) \[İngilizce]
+2607	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2611	3	ALT	0	*Türkçe çevirisi*
+2615	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1996/39, 16.08.1996 (CISG-online 1111) \[İngilizce]
+2619	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2623	3	ALT	0	*Türkçe çevirisi*
+2627	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1996/28], 12.07.1996 (CISG-online 1035) \[İngilizce]
+2631	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2635	3	ALT	0	*Türkçe çevirisi*
+2639	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1996/30, 12.07.1996 (CISG-online 1127) \[İngilizce]
+2643	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2647	3	ALT	0	*Türkçe çevirisi*
+2651	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1996/21], 02.05.1996 (CISG-online 1067) \[İngilizce]
+2655	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2659	3	ALT	0	*Türkçe çevirisi*
+2663	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1996/08, 12.02.1996 (CISG-online 1123) \[İngilizce]
+2667	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2671	3	ALT	0	*Türkçe çevirisi*
+2675	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1994/10, 05.09.1994 (CISG-online 1116) \[İngilizce]
+2679	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2683	3	ALT	0	*Türkçe çevirisi*
+2687	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1994/09], 11.08.1994 (CISG-online 1064) \[İngilizce]
+2691	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2695	3	ALT	0	*Türkçe çevirisi*
+2699	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1993/11], 07.08.1993 (CISG-online 1060) \[İngilizce]
+2703	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2707	3	ALT	0	*Türkçe çevirisi*
+2711	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 7585 (nihai hakem kararı), 1992 (CISG-online 105) \[İngilizce]
+2715	3	ALT	0	*Orijinal metin (İngilizce*)
+2719	3	ALT	0	*Türkçe çevirisi*
+2725	3	KUNYE	7	ICC International Court of Arbitration, YPF S.A. v. AES Uruguaiana Empreendimentos, S.A. et al., 20.04.2016, 16232/JRF/CA (Final Award) (CISG-online 6105) \[İspanyolca]
+2729	3	ALT	0	*Orijinal metin (İspanyolca*)
+2735	3	ALT	0	*Türkçe çevirisi*
+2739	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1996/41], 04.09.1996 (CISG-online 1068) \[İngilizce]
+2743	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2747	3	ALT	0	*Türkçe çevirisi*
+2751	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), CISG/1996/06, 05.02.1996 (CISG-online 1121) \[İngilizce]
+2755	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2759	3	ALT	0	*Türkçe çevirisi*
+2765	3	KUNYE	7	Bogota Ticaret Odası Tahkim ve Uzlaştırma Merkezi (Kolombiya), 28.09.2016 (CISG- online 6364) \[İspanyolca]
+2769	3	ALT	0	*Orijinal metin (İspanyolca*)
+2773	3	ALT	0	*Türkçe çevirisi*
+2779	3	KUNYE	7	Meksika Tahkim Merkezi, CAM Dava No. 129/2019 (nihai hakem kararı), 26.01.2023 (Jus Mundi) \[İngilizce]
+2785	3	ALT	0	*İngilizce çevirisi (kararın aslı İspanyolca*)
+2789	3	ALT	0	*Türkçe çevirisi*
+2793	3	KUNYE	7	Centro de Arbitraje de México (Arbitration Center of Mexico), Fevisa Industrial, S.A. de C.V. v. MSK Covertech, Inc., 26.01.2023, CAM 129/2019 (Final Award) (CISG- online 7475) \[İngilizce]
+2797	3	ALT	0	*Orijinal metin (İngilizce*)
+2801	3	ALT	0	*Türkçe çevirisi*
+2805	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, ICC Dava No. 16754/JRF/CA (nihai hakem kararı), 09.11.2011 (Jus Mundi) \[İngilizce]
+2811	3	ALT	0	*Orijinal metin (İngilizce*)
+2815	3	ALT	0	*Türkçe çevirisi*
+2819	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-6/08, 19.10.2009 (CISG- online 2265) \[İngilizce]
+2823	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2827	3	ALT	0	*Türkçe çevirisi*
+2831	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-7/08, 04.06.2009 (CISG- online 2266) \[İngilizce]
+2835	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2839	3	ALT	0	*Türkçe çevirisi*
+2843	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-16/07, 18.06.2008 (CISG- online 2231) \[İngilizce]
+2847	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2851	3	ALT	0	*Türkçe çevirisi*
+2855	3	KUNYE	7	Amerikan Tahkim Derneği – Uluslararası Uyuşmazlık Çözüm Merkezi (AAA/ICDR), 50181T 0036406 (nihai hakem kararı), 12.12.2007 (CISG-online 1647) \[İngilizce]
+2859	3	ALT	0	*Orijinal metin (İngilizce*)
+2863	3	ALT	0	*Türkçe çevirisi*
+2867	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-22/03, 15.01.2004 (CISG- online 2234) \[İngilizce]
+2871	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2875	3	ALT	0	*Türkçe çevirisi*
+2879	3	KUNYE	7	Sırbistan Ticaret Odası Dış Ticaret Tahkim Mahkemesi, T-19/99, 22.11.2000 (CISG- online 2235) \[İngilizce]
+2883	3	ALT	0	*İngilizce çevirisi (kararın aslı Sırpça*)
+2887	3	ALT	0	*Türkçe çevirisi*
+2891	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2005/24], Ekim 2005 (CISG-online 1914) \[İngilizce]
+2895	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+2899	3	ALT	0	*Türkçe çevirisi*
+2903	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 8908 (nihai hakem kararı), Aralık 1998 (CISG- online 751) \[İngilizce]
+2907	3	ALT	0	*Orijinal metin (İngilizce*)
+2911	3	ALT	0	*Türkçe çevirisi*
+2915	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 8769 (nihai hakem kararı), Aralık 1996 (CISG- online 775) \[İngilizce]
+2919	3	ALT	0	*Orijinal metin (İngilizce*)
+2923	3	ALT	0	*Türkçe çevirisi*
+2929	3	KUNYE	7	Ad hoc Hakem Heyeti, Gasum Oy v. Gazprom Export LLC, nihai hakem kararı, 14.11.2022 (Jus Mundi) \[İngilizce]
+2933	3	ALT	0	*Orijinal metin (İngilizce*)
+2937	3	ALT	0	*Türkçe çevirisi*
+2941	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), SCC Dava No. V007/2008 (nihai hakem kararı), 19.12.2012 (Jus Mundi) \[İngilizce]
+2947	3	ALT	0	*Orijinal metin (İngilizce*)
+2951	3	ALT	0	*Türkçe çevirisi*
+2955	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), SCC Dava No. V007/2008 (ayrı hakem kararı), 19.10.2010 (Jus Mundi) \[İngilizce]
+2961	3	ALT	0	*Orijinal metin (İngilizce*)
+2965	3	ALT	0	*Türkçe çevirisi*
+2969	3	KUNYE	7	Rusya Federasyonu Ticaret ve Sanayi Odası Uluslararası Ticari Tahkim Mahkemesi (ICAC), 13/2007, 13.05.2008 (CISG-online 2103) \[İngilizce]
+2973	3	ALT	0	*Orijinal metin (İngilizce*)
+2977	3	ALT	0	*Türkçe çevirisi*
+2981	3	KUNYE	7	Amerikan Tahkim Derneği – Uluslararası Uyuşmazlık Çözüm Merkezi (AAA/ICDR), ICDR Dava No. 50-181-T-00364-06 (ara hakem kararı), 23.10.2007 (Jus Mundi) \[İngilizce]
+2987	3	ALT	0	*Orijinal metin (İngilizce*)
+2991	3	ALT	0	*Türkçe çevirisi*
+2995	3	KUNYE	7	ICC Court of Arbitration, ICC Case No. 9978, 03.1999 \[İngilizce]
+2999	3	ALT	0	*Orijinal metin (İngilizce*)
+3005	3	ALT	0	*Türkçe çevirisi*
+3011	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1998/09], 15.12.1998 (CISG-online 1167) \[İngilizce]
+3015	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+3019	3	ALT	0	*Türkçe çevirisi*
+3023	3	KUNYE	7	Macaristan Ticaret ve Sanayi Odası Tahkim Mahkemesi, VB 96074, 10.12.1996 (CISG-online 774) \[İngilizce]
+3027	3	ALT	0	*Orijinal metin (İngilizce*)
+3031	3	ALT	0	*Türkçe çevirisi*
+3035	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/1994/08], 17.06.1994 (CISG-online 1063) \[İngilizce]
+3039	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+3043	3	ALT	0	*Türkçe çevirisi*
+3049	3	KUNYE	7	Polonya Ticaret Odası Tahkim Mahkemesi (SAKIG), SAKIG Dava No. SA 45/23 (hakem kararı), 26.01.2024 (Jus Mundi) \[İngilizce]
+3053	3	ALT	0	*Orijinal metin (İngilizce*)
+3057	3	ALT	0	*Türkçe çevirisi*
+3061	3	KUNYE	7	Ukrayna Ticaret ve Sanayi Odası Uluslararası Ticari Tahkim Mahkemesi, 15.02.2006 (CISG-online 1961) \[İngilizce]
+3065	3	ALT	0	*İngilizce çevirisi (kararın aslı Rusça*)
+3069	3	ALT	0	*Türkçe çevirisi*
+3075	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[2024] CIETAC Jing Arbitration Dava No. 2929, 01.11.2024 (CISG-online 7408) \[İngilizce]
+3079	3	ALT	0	*İngilizce çevirisi (kararın aslı Çince*)
+3083	3	ALT	0	*Türkçe çevirisi*
+3087	3	KUNYE	7	ICC Court of Arbitration, ICC Case No. 9978, 03.1999 \[İngilizce]
+3091	3	ALT	0	*Orijinal metin (İngilizce*)
+3101	3	ALT	0	*Türkçe çevirisi*
+3111	3	KUNYE	7	İran-ABD Talepler Mahkemesi, 429.370-1, 28.07.1989 (CISG-online 9) \[İngilizce]
+3115	3	ALT	0	*Orijinal metin (İngilizce*)
+3119	3	ALT	0	*Türkçe çevirisi*
+3125	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, ICC Dava No. 7094/CK/AER/ACS (hakem kararı), 31.01.2003 (Jus Mundi) \[İngilizce]
+3131	3	ALT	0	*Orijinal metin (İngilizce*)
+3135	3	ALT	0	*Türkçe çevirisi*
+3139	3	KUNYE	7	ICC Uluslararası Tahkim Divanı, 6281 (nihai hakem kararı), 26.08.1989 (CISG-online 8) \[İngilizce]
+3143	3	ALT	0	*Orijinal metin (İngilizce*)
+3147	3	ALT	0	*Türkçe çevirisi*
+3153	3	KUNYE	7	Centro de Arbitraje de México (Arbitration Center of Mexico), Fevisa Industrial, S.A. de C.V. v. MSK Covertech, Inc., 26.01.2023, CAM 129/2019 (Final Award) (CISG- online 7475) \[İngilizce]
+3157	3	ALT	0	*Orijinal metin (İngilizce*)
+3165	3	ALT	0	*Türkçe çevirisi*
+3173	3	KUNYE	7	ICC International Court of Arbitration, YPF S.A. v. AES Uruguaiana Empreendimentos, S.A. et al., 20.04.2016, 16232/JRF/CA (Final Award) (CISG-online 6105) \[İspanyolca]
+3177	3	ALT	0	*Orijinal metin (İspanyolca*)
+3181	3	ALT	0	*Türkçe çevirisi*
+3185	3	KUNYE	7	ICC International Court of Arbitration, TMCo Ltd. v. Green Light Energy Solutions R & D Corp., 20.01.2016, 20663/MHM (CISG-online 5453) \[İngilizce]
+3189	3	ALT	0	*Orijinal metin (İngilizce*)
+3193	3	ALT	0	*Türkçe çevirisi*
+3197	3	KUNYE	7	Netherlands Arbitration Institute, Case No. 2319, 15.10.2002 \[İngilizce]
+3201	3	ALT	0	*Orijinal metin (İngilizce*)
+3207	3	ALT	0	*Türkçe çevirisi*
+3213	3	KUNYE	7	Handelskammer Zürich (Chamber of Commerce Zurich), Soinco SACI et al. v. NKAP, 31.05.1996, ZHK 273/95 (CISG-online 1291) \[İngilizce]
+3217	3	ALT	0	*Orijinal metin (İngilizce*)
+3225	3	ALT	0	*Türkçe çevirisi*
+3235	3	KUNYE	7	Centro de Arbitraje de México (Arbitration Center of Mexico), Fevisa Industrial, S.A. de C.V. v. MSK Covertech, Inc., 26.01.2023, CAM 129/2019 (Final Award) (CISG- online 7475) \[İngilizce]
+3239	3	ALT	0	*Orijinal metin (İngilizce*)
+3245	3	ALT	0	*Türkçe çevirisi*
+3251	3	KUNYE	7	ICC International Court of Arbitration, YPF S.A. v. AES Uruguaiana Empreendimentos, S.A. et al., 20.04.2016, 16232/JRF/CA (Final Award) (CISG-online 6105) \[İspanyolca]
+3255	3	ALT	0	*Orijinal metin (İspanyolca*)
+3263	3	ALT	0	*Türkçe çevirisi*
+3271	3	KUNYE	7	Ukrayna Ticaret ve Sanayi Odası Uluslararası Ticari Tahkim Mahkemesi, 15.04.2004 (CISG-online 1103) \[İngilizce]
+3275	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+3279	3	ALT	0	*Türkçe çevirisi*
+3285	0	KUNYE	7	Международного коммерческого Арбитражного суда при ТПП Украины (International Commercial Arbitration Court at the Ukrainian Chamber of Commerce and Industry (ICAC)), Ukrainian Armor, LLC v. Brooklyn AC-DELCO, Inc., 01.08.2025, 449/2024 (CISG-online 8109) \[İngilizce]
+3289	3	ALT	0	*Orijinal metin (İngilizce*)
+3297	3	ALT	0	*Türkçe çevirisi*
+3305	3	KUNYE	7	Centro de Arbitraje de México (Arbitration Center of Mexico), Fevisa Industrial, S.A. de C.V. v. MSK Covertech, Inc., 26.01.2023, CAM 129/2019 (Final Award) (CISG- online 7475) \[İngilizce]
+3309	3	ALT	0	*Orijinal metin (İngilizce*)
+3317	3	ALT	0	*Türkçe çevirisi*
+3325	3	KUNYE	7	American Arbitration Association – International Centre for Dispute Resolution (AAA/ICDR), Tex-Isle Supply, Inc. v. Tecnotubi S.p.A. et al., 27.07.2021, 01-20-0015- 5404 (Partial Final Award) (CISG-online 6642) \[İngilizce]
+3329	3	ALT	0	*Orijinal metin (İngilizce*)
+3339	3	ALT	0	*Türkçe çevirisi*
+3347	3	KUNYE	7	Camera Arbitrale Milano (CAM) (Milan Chamber of Arbitration), Prada S.p.A. v. Caporicci USA Corp., 30.01.2019, ARB/17/00120 (Final Award) (CISG-online 5573) \[İngilizce]
+3351	3	ALT	0	*Orijinal metin (İngilizce*)
+3355	3	ALT	0	*Türkçe çevirisi*
+3359	0	KUNYE	7	Centro de Arbitraje y Conciliación Mercantil de la Cámara de Comercio de Bogotá (Center of Arbitration and Conciliation of the Chamber of Commerce Bogota), 3PL Logistics Solutions Colombia S.A.S. v. Virbac Colombia Ltda, 02.06.2016 (CISG- online 6349) \[İspanyolca]
+3363	3	ALT	0	*Orijinal metin (İspanyolca*)
+3367	3	ALT	0	*Türkçe çevirisi*
+3371	3	KUNYE	7	Stockholm Ticaret Odası Tahkim Enstitüsü (SCC), V 75/2007 (Final award), 19.06.2008 (CISG-online 3446) \[İngilizce]
+3375	3	ALT	0	*Orijinal metin (İngilizce*)
+3379	3	ALT	0	*Türkçe çevirisi*
+3383	3	KUNYE	7	中国国际经济贸易仲裁委员会(China International Economic & Trade Arbitration Commission (CIETAC)), 10.12.2007, M20060454 \[CISG/2007/01] (CISG-online 1932) \[İngilizce]
+3387	3	ALT	0	*Orijinal metin (İngilizce*)
+3395	3	ALT	0	*Türkçe çevirisi*
+3403	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2005/08], 24.02.2005 (CISG-online 1824) \[İngilizce]
+3407	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+3411	3	ALT	0	*Türkçe çevirisi*
+3415	3	KUNYE	7	Çin Uluslararası Ekonomik ve Ticari Tahkim Komisyonu (CIETAC), \[CISG/2002/15], 23.09.2002 (CISG-online 1538) \[İngilizce]
+3419	3	ALT	0	*İngilizce çevirisi (kararın aslı İngilizce*)
+3423	3	ALT	0	*Türkçe çevirisi*
+3427	3	KUNYE	7	ICC Court of Arbitration, ICC Case No. 7565/1994 \[İngilizce]
+3431	3	ALT	0	*Orijinal metin (İngilizce*)
+3443	3	ALT	0	*Türkçe çevirisi*
+=== yapi
+kod: cisg-c3
+KONU: 34  KUNYE: 264  ALT: 531  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 0
+dosya: 37  bayt: 688666  en büyük dosya: 47184
+tür: yabanci=264
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

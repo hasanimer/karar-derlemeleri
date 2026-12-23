@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "4/11"
-sira: "252-259"
+sira: "260-267"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c8.01-03-02.003.md"
 sonraki: "yatirim-tahkimi-c8.01-03-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 4/11 · sıra 252-259. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 4/11 · sıra 260-267. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Venezuela US, S.R.L. v. The Bolivarian Republic of Venezuela, PCA Case No. 2013-34, Final Award Eng (November 4, 2022) \[İngilizce]
 

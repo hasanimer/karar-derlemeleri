@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "1/2"
-sira: "207-222"
+sira: "214-229"
 karar_sayisi: 16
 sonraki: "yatirim-tahkimi-c8.01-03-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › B. YABANCI MAHKEME KARARLARI · parça 1/2 · sıra 207-222. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › B. YABANCI MAHKEME KARARLARI · parça 1/2 · sıra 214-229. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Operafund Eco-Invest Sicav Plc and others v. The Kingdom of Spain, Court of Appeal of England and Wales (Civil Division), \[2026] EWCA Civ 1392, Judgment (October 7, 2026) \[İngilizce]
 

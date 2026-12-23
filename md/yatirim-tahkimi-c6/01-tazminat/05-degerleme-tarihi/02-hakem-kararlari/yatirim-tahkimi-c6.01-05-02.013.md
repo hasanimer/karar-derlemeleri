@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "13/13"
-sira: "528-532"
+sira: "533-537"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c6.01-05-02.012.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 13/13 · sıra 528-532. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 13/13 · sıra 533-537. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Talsud, S.A. v. United Mexican States, ICSID Case No. ARB(AF)/04/4, Award (June 16, 2010) \[İngilizce]
 

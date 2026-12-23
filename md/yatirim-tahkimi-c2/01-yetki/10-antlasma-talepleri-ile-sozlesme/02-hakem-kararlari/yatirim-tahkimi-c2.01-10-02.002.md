@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "2/21"
-sira: "997-1005"
+sira: "1008-1016"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c2.01-10-02.001.md"
 sonraki: "yatirim-tahkimi-c2.01-10-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 2/21 · sıra 997-1005. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 2/21 · sıra 1008-1016. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Fernando Paiz Andrade and Anabella Schloesser de León de Paiz v. Republic of Honduras, ICSID Case No. ARB/23/43, Procedural Order No. 6 (July 31, 2025) \[İngilizce]
 

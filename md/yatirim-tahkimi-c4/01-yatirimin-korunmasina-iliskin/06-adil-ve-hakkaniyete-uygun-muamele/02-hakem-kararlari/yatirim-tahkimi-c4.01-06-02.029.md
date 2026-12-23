@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "29/42"
-sira: "698-705"
-karar_sayisi: 8
+sira: "702-710"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c4.01-06-02.028.md"
 sonraki: "yatirim-tahkimi-c4.01-06-02.030.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 29/42 · sıra 698-705. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 29/42 · sıra 702-710. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Remaining Issues of Jurisdiction and on Liability (September 12, 2014) \[İngilizce]
 
@@ -193,3 +193,15 @@ DC4012_Sp.pdf
 …
 
 443\. El estándar mínimo aplicable a este caso está definido de la siguiente manera en el artículo 10.5, párrafo 2, del CAFTA-RD: “Para mayor certeza, el párrafo 1 prescribe que el nivel mínimo de trato a los extranjeros según el derecho internacional consuetudinario es el nivel mínimo de trato que se le otorgará a las inversiones cubiertas. Los conceptos ‘trato justo y equitativo’ y ‘protección y seguridad plenas’ no requieren un tratamiento adicional o más allá de aquél exigido por ese nivel, y no crean derechos substantivos adicionales. La obligación en el párrafo 1 de otorgar: (a) ‘trato justo y equitativo’ incluye la obligación de no denegar justicia en procedimientos criminales, civiles o contencioso administrativos, de acuerdo con el principio del debido proceso incorporado en los principales sistemas legales del mundo; y (b) ‘protección y seguridad plenas’ exige a cada Parte otorgar el nivel de protección policial que es exigido por el derecho internacional consuetudinario”.
+
+## Sanum Investments Limited v. The Government of the Lao People’s Democratic Republic, PCA Case No. 2013-13, Award on Jurisdiction (December 13, 2013) \[İngilizce]
+
+Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw3322.pdf
+
+182\. The Claimant contests the Respondent’s attempt to restrict the term “protection” to “full protection and security.” It points out that the full protection and security standard obliges the State to provide the investor with access to justice, just as the fair and equitable treatment standard entitles the investor to have its claims adjudicated by an impartial decision maker.340 The Claimant further argues that this obligation gains particular significance when the investor brings claims for unfair treatment by the domestic courts; it is only by bringing its claims before an international tribunal that the investor will have access to the standard of justice required under the fair and equitable treatment standard.341 …
+
+…
+
+345\. Article 3(1) provides: Investments and activities associated with investments of investors of either Contracting State shall be accorded fair and equitable treatment and shall enjoy protection in the territory of the other Contracting State.
+
+346\. The Parties disagree as to whether the sentence “shall be accorded fair and equitable treatment and shall enjoy protection in the territory of the other Contracting State” refers to the standard of fair and equitable treatment and full protection and security or whether it extends to all protections provided in the Treaty, including access to international arbitration.

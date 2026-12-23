@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "5/50"
-sira: "1032-1040"
+sira: "1058-1066"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-07-02.004.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 5/50 · sıra 1032-1040. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 5/50 · sıra 1058-1066. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Woodhouse Investment Pte Ltd and West Cumbria Mining (Holdings) Limited v. United Kingdom, ICSID Case No. ARB/25/37, Procedural Order No. 3 (March 6, 2026) \[İngilizce]
 

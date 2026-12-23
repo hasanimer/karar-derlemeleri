@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-06-01"
 parca: "1/3"
-sira: "392-408"
+sira: "407-423"
 karar_sayisi: 17
 sonraki: "yatirim-tahkimi-c3.01-06-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › B. YABANCI MAHKEME KARARLARI · parça 1/3 · sıra 392-408. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › B. YABANCI MAHKEME KARARLARI · parça 1/3 · sıra 407-423. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yukos Capital Limited v. The Russian Federation, High Court of Justice of England and Wales (Commercial Court), \[2026] EWHC 1918 (Comm), Judgment (July 8, 2026) \[İngilizce]
 

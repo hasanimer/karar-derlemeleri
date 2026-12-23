@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-05-01"
 parca: "1/1"
-sira: "245-250"
+sira: "253-258"
 karar_sayisi: 6
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 245-250. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 253-258. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Eurus Energy Holdings Corporation v. Kingdom of Spain, United States District Court for the District of Columbia, No. 1:25-cv-01842, Memorandum Opinion (September 24, 2026) \[İngilizce]
 

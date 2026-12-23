@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-16-02"
 parca: "2/13"
-sira: "1916-1921"
+sira: "1930-1935"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-16-02.001.md"
 sonraki: "yatirim-tahkimi-c4.01-16-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › C. HAKEM KARARLARI · parça 2/13 · sıra 1916-1921. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › C. HAKEM KARARLARI · parça 2/13 · sıra 1930-1935. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Veolia Propreté SAS v. Italian Republic, ICSID Case No. ARB/18/20, Award of the Tribunal (September 26, 2025) \[İngilizce]
 

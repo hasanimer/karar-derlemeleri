@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "4/11"
-sira: "30-39"
+sira: "32-41"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-01-02.003.md"
 sonraki: "yatirim-tahkimi-c3.01-01-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 4/11 · sıra 30-39. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 4/11 · sıra 32-41. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (June 29, 2018) \[İngilizce]
 

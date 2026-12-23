@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "3/17"
-sira: "1535-1547"
+sira: "1566-1578"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-08-02.002.md"
 sonraki: "yatirim-tahkimi-c7.01-08-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 3/17 · sıra 1535-1547. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 3/17 · sıra 1566-1578. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## China Machinery Engineering Corporation v. Republic of Trinidad and Tobago, ICSID Case No. ARB/23/8, Procedural Order No. 4 and Annex (October 10, 2025) \[İngilizce]
 

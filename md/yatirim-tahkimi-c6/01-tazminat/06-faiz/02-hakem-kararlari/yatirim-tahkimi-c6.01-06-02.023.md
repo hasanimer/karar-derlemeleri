@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "23/24"
-sira: "725-734"
+sira: "736-745"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c6.01-06-02.022.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.024.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 23/24 · sıra 725-734. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 23/24 · sıra 736-745. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Duke Energy Electroquil Partners and Electroquil S.A. v. Republic of Ecuador, ICSID Case No. ARB/04/19, Award (August 18, 2008) \[İngilizce]
 

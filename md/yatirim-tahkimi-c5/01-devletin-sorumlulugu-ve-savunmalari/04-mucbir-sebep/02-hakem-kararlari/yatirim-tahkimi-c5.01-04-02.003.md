@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "3/4"
-sira: "176-182"
-karar_sayisi: 7
+sira: "177-184"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c5.01-04-02.002.md"
 sonraki: "yatirim-tahkimi-c5.01-04-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1bb_hSdKXAqdOTI5S1gA4glPFd76Y_Xdw/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › IV. MÜCBİR SEBEP › C. HAKEM KARARLARI · parça 3/4 · sıra 176-182. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › IV. MÜCBİR SEBEP › C. HAKEM KARARLARI · parça 3/4 · sıra 177-184. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Remaining Issues of Jurisdiction and on Liability (September 12, 2014) \[İngilizce]
 
@@ -40,7 +40,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 163\. El Tribunal respondió a las acciones tomadas por el tribunal de Coactivas de Petroecuador mediante carta del 5 de marzo de 2009 a las Partes. Con respecto a su carta del 24 de febrero de 2009, el Tribunal declaró que “desea\[ba] dejar en claro, a la luz del intercambio epistolar más reciente de las partes, que su solicitud del 24 de febrero de 2009 tenía y continúa teniendo la misma autoridad que una recomendación, según lo estipulado en el Artículo 47 del Convenio CIADI y la Regla 39 de Arbitraje del CIADI”. También confirmó la fecha para la audiencia sobre la solicitud- de medidas provisionales, el 19 de marzo de 2009, en las oficinas del Banco Mundial en París.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

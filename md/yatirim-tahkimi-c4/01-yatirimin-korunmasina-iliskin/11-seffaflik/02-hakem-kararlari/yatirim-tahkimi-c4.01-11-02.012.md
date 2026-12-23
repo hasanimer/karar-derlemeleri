@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-11-02"
 parca: "12/19"
-sira: "1415-1422"
-karar_sayisi: 8
+sira: "1424-1432"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c4.01-11-02.011.md"
 sonraki: "yatirim-tahkimi-c4.01-11-02.013.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 12/19 · sıra 1415-1422. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 12/19 · sıra 1424-1432. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, AWARD (September 14, 2020) \[İngilizce]
 
@@ -134,7 +134,7 @@ As explained above, Zones A, B, and C in Serbian law requires that the the Town 
 The fact that BD Agro owns construction land in Zones A, B and C is evident from: (i) the publicly accessible cadaster records;and (ii) the Regulation Plan for BD Agro Complex Zones A, B and C in the Suburb of Dobanovci, Municipality of Surčin of 2008 (the “Regulation Plan”), which is a publicly available document published in the official gazette of the city of Belgrade. For the sake of completeness, the Claimants note that the information about the land owned by BD Agro, including the size and location of its construction land, is also publicly available in other regulation plans, where they exist, and documents that Claimants’ letter to the Tribunal, 3 November 2019, pp. 5-9. Law on State Survey and Cadaster, Art. 62, CE-798. See also Claimants’ letter to the Tribunal, 3 November 2019, p. 5. General Regulation Plan for BD Agro Complex Zones A, B and C in the Suburb of Dobanovci, Municipality of Surčin of 2008, CE- 143. See also Claimants’ letter to the Tribunal, 3 November 2019, p. 5. are publicly accessible as a part of the court files related to BD Agro’s reorganization No.
 Reference Reasons for Designation Objections to Designation Tribunal’s Decision to Designatio n and bankruptcy (such as the Pre-pack Reorganization Plan and contemporaneous valuation reports). With respect to the information related to the JLL Valuation, the Claimants refer to the specific part of their response provided under Point 2 above. Claimant’s Reply, Respondent requests redaction Serbia’s proposal should be rejected DENIED. For the dated 4 October of the valuation of BD Agro’s because the information that Serbia reasons mentioned in the 2019, assets contained in paragraph proposes to redact is not confidential. accompanying PO to para. 272 272 of the Claimant’s Reply which the Tribunal for the same reasons noted refers, the information Generally: under point 1 hereunder. sought to be redacted is “…which were zoned as industrial and The Claimants hereby incorporate their not confidential. commercial land, response provided under the general …
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

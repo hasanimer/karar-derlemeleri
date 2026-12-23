@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-01"
 parca: "5/6"
-sira: "1309-1316"
+sira: "1318-1325"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-10-01.004.md"
 sonraki: "yatirim-tahkimi-c4.01-10-01.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 5/6 · sıra 1309-1316. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 5/6 · sıra 1318-1325. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Renée Rose Levy de Levi v. Republic of Peru, ICSID Case No. ARB/10/17, Award of the Tribunal (February 26, 2014) \[İngilizce]
 

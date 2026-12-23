@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "2/8"
-sira: "146-157"
+sira: "150-161"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c8.01-02-02.001.md"
 sonraki: "yatirim-tahkimi-c8.01-02-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › C. HAKEM KARARLARI · parça 2/8 · sıra 146-157. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › C. HAKEM KARARLARI · parça 2/8 · sıra 150-161. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on Annulment (December 22, 2025) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "16/34"
-sira: "1899-1906"
+sira: "1937-1944"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c7.01-10-02.015.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.017.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 16/34 · sıra 1899-1906. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 16/34 · sıra 1937-1944. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Vattenfall AB and others v. Federal Republic of Germany, ICSID Case No. ARB/12/12, Discontinuance Order (November 9, 2021) \[İngilizce]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "6/11"
-sira: "48-56"
-karar_sayisi: 9
+sira: "52-61"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-01-02.005.md"
 sonraki: "yatirim-tahkimi-c3.01-01-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 6/11 · sıra 48-56. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 6/11 · sıra 52-61. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Niko Resources (Bangladesh) Ltd. v. Bangladesh Petroleum Exploration & Production Company Limited ("Bapex"), ICSID Case No. ARB/10/11, Decision on Implementation of the Decision on the Payment Claim (September 14, 2015) \[İngilizce]
 
@@ -128,7 +128,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 385\. certificates of compliance do not deprive MIBAM of the authority to verify and control the concessionaire’s mining activities and that they do not determine in a final and irrevocable manner the concessionaire’s compliance with essential obligations. However, they cannot be ignored when evaluating the timely compliance of said obligations. The Tribunal accepts this position, and further notes that, with regard to extension requests, the six month period provided to the Administration is for the purpose of finally determining such compliance. As such, the value of the certificates of compliance is in creating a prima facie assumption of solvency. If the Administration wishes to terminate a concession or deny an extension on the grounds of insolvency, it must provide clear reasons for doing so within the six month period, and must comply with all due process rights. Alleged Breaches of Special Advantages Pursuant to the above, MIBAM retained the authority to determine whether Claimant was in …
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

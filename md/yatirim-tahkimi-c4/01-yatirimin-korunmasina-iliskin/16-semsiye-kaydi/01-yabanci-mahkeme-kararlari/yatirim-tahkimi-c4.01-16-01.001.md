@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-16-01"
 parca: "1/1"
-sira: "1909-1909"
+sira: "1923-1923"
 karar_sayisi: 1
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 1909-1909. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 1923-1923. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Swiss Federal Supreme Court (First Civil Law Court), 4A_34/2015, Swiss Federal Supreme Court Decision on Set-Aside of Award (English Translation Provided by swissarbitrationdecisions.com) (October 6, 2015) \[İngilizce]
 

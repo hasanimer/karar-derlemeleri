@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "2/5"
-sira: "168-182"
-karar_sayisi: 15
+sira: "173-188"
+karar_sayisi: 16
 onceki: "yatirim-tahkimi-c9.01-03-02.001.md"
 sonraki: "yatirim-tahkimi-c9.01-03-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › III. TEMEL USUL KURALLARINDAN CİDDİ SAPMA › C. HAKEM KARARLARI · parça 2/5 · sıra 168-182. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › III. TEMEL USUL KURALLARINDAN CİDDİ SAPMA › C. HAKEM KARARLARI · parça 2/5 · sıra 173-188. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## InfraRed Environmental Infrastructure GP Limited and others v. Kingdom of Spain, ICSID Case No. ARB/14/12, Decision on Annulment (June 10, 2022) \[İngilizce]
 
@@ -139,7 +139,7 @@ DS16758_Sp.pdf
 
 40\. En conclusión, el Comité determina que los Documentos Nuevos son prima facie relevantes para la resolución de las reclamaciones de quebrantamiento grave de una norma fundamental del procedimiento y la constitución incorrecta del tribunal de arbitraje y que las circunstancias actuales justifican su admisibilidad. 3.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

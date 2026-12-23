@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "23/50"
-sira: "1198-1208"
+sira: "1224-1234"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-07-02.022.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.024.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 23/50 · sıra 1198-1208. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 23/50 · sıra 1224-1234. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## South32 SA Investments Limited v. Republic of Colombia, ICSID Case No. ARB/20/9, Procedural Order No. 3 (January 10, 2022) \[İngilizce]
 

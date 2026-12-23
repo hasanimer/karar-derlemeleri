@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "18/34"
-sira: "1914-1917"
+sira: "1952-1955"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c7.01-10-02.017.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.019.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 18/34 · sıra 1914-1917. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 18/34 · sıra 1952-1955. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Procedural Order No. 11 (April 5, 2021) \[İngilizce]
 

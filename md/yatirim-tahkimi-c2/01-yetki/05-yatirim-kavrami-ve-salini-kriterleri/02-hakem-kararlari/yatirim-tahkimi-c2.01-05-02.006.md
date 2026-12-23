@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "6/18"
-sira: "340-349"
-karar_sayisi: 10
+sira: "345-355"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c2.01-05-02.005.md"
 sonraki: "yatirim-tahkimi-c2.01-05-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 6/18 · sıra 340-349. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 6/18 · sıra 345-355. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on jurisdiction, liability and principles of quantum (September 14, 2022) \[İngilizce]
 
@@ -137,7 +137,7 @@ Mahkemenin resmî sitesi: https://pca-cpa.org/en/cases/160/
 329\. S’agissant de l’existence d’une expropriation indirecte, aucun des actes ou omissions identifiés au paragraphe 307 ci-dessus ne fait référence à une décision souveraine pouvant avoir eu pour effet direct ou indirect de priver la Demanderesse de l’usage ou de la jouissance de son investissement. La Demanderesse a certes invoqué l’existence d’une expropriation indirecte résultant de l’exercice de pouvoirs souverains558, mais il suffit de se rapporter à ses écritures pour constater que les faits en question n’impliquent aucunement des actes relevant de l’exercice de prérogatives de puissance publique. Il en va ainsi de l’absence de plan de déploiement par Algérie 555 Consortium RFCC c/ Maroc, Aff. CIRDI No. ARB/00/6, Sentence Arbitrale, 22 décembre 2003, ¶ 65. 556 Salini Costruttori S.p.A. et Italstrade S.p.A. c/ Jordanie, Aff. CIRDI No. ARB/02/13, Décision sur la compétence, 9 novembre 2004, ¶ 155. Cf. Duplique (1er juillet 2019), ¶ 110. 557 Impregilo S.p.A. c/ Pakistan, Aff. CIRDI No. ARB/03/3, Décision sur la compétence, 22 avril 2005, ¶ 260. Voir Duplique (1er juillet 2019), ¶ 422. 558 Mémoire en Demande (15 mai 2018), ¶¶ 279 et 281. Réplique (16 avril 2019), ¶ 176. Aff.
 CPA No. 2017-33 Sentence Finale 76 de 111 Telecom559, du refus allégué de mettre en place une stratégie marketing560, du défaut de création d’un comité de pilotage561, du défaut d’assistance d’Algérie Télécom s’agissant du dédouanement des équipements562, des obstructions prétendues d’Algérie Télécom s’agissant des interventions des techniciens de Spec-Com pour le déploiement et raccordements des lignes563, du défaut de paiement de sommes dues à titre de raccordements564, ou encore de la rétention et utilisation par Algérie Télécom des équipements appartenant à Spec-Com après l’abandon du Projet FFTx565. L’ensemble de ces faits ressortent entièrement de la sphère contractuelle, et constituent des violations qui pourraient être reprochées à n’importe quel contractant privé566.
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "3/50"
-sira: "1015-1024"
-karar_sayisi: 10
+sira: "1040-1050"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-07-02.002.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 3/50 · sıra 1015-1024. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 3/50 · sıra 1040-1050. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## China Machinery Engineering Corporation v. Republic of Trinidad and Tobago, ICSID Case No. ARB/23/8, Procedural Order No. 6 (July 12, 2026) \[İngilizce]
 
@@ -108,7 +108,7 @@ Si Orla era capaz de evaluar y reportar la percepción comunitaria del Proyecto 
 
 23\. En este contexto, si Orla se negara a exhibir algún Documento solicitado bajo la excusa de que es privilegiado, el Tribunal debe ordenar que presente una lista de privilegio (privilege log) en la que, para cada Documento retenido, incluya, como mínimo, (i) una descripción detallada del Documento (incluidos los asuntos de los que trata), (ii) los remitentes y destinatarios del Documento, (iii) la fecha de elaboración del Documento, y (iv) la justificación de por qué el Documento es privilegiado (incluida la fuente normativa que justifica dicha retención sobre la base del privilegio). El Estado se reserva el derecho de (i) objetar a dicho log y solicitar que uno o varios Documentos listados sean exhibidos, y (ii) acudir al Tribunal en caso de que dicha exhibición sea insuficiente.
 
-**Chevron Bangladesh Block Twelve, Ltd. and Chevron Bangladesh Blocks Thirteen and Fourteen, Ltd. v. People’s Republic of Bangladesh and Bangladesh Oil Gas and Mineral Corporation, ICSID Case No. ARB/24/39, Procedural Order No. 3 (June 12, 2026) \[İngilizce]:**
+## Chevron Bangladesh Block Twelve, Ltd. and Chevron Bangladesh Blocks Thirteen and Fourteen, Ltd. v. People’s Republic of Bangladesh and Bangladesh Oil Gas and Mineral Corporation, ICSID Case No. ARB/24/39, Procedural Order No. 3 (June 12, 2026) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C12185/
 

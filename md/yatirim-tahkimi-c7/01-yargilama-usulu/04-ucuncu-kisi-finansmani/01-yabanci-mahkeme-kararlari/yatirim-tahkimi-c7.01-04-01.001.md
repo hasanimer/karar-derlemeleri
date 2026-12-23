@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-04-01"
 parca: "1/1"
-sira: "437-442"
+sira: "457-462"
 karar_sayisi: 6
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IV. ÜÇÜNCÜ KİŞİ FİNANSMANI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 437-442. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IV. ÜÇÜNCÜ KİŞİ FİNANSMANI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 457-462. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Oi European Group B.V. v. Bolivarian Republic of Venezuela, United States District Court for the District of Delaware, No. 1:19-mc-00290, Opinion (March 23, 2023) \[İngilizce]
 

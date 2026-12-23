@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "5/17"
-sira: "1556-1564"
+sira: "1587-1595"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-08-02.004.md"
 sonraki: "yatirim-tahkimi-c7.01-08-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 5/17 · sıra 1556-1564. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 5/17 · sıra 1587-1595. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Latin American Regional Aviation Holding S. de R.L. v. Oriental Republic of Uruguay, ICSID Case No. ARB/19/16, Award of the Tribunal (February 13, 2024) \[İspanyolca]
 

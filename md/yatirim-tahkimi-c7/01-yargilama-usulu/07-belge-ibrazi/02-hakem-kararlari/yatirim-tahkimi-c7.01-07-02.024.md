@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "24/50"
-sira: "1209-1219"
+sira: "1235-1245"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-07-02.023.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.025.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 24/50 · sıra 1209-1219. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 24/50 · sıra 1235-1245. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Procedural Order No. 16 - Annex (Second Privilege Log) (September 15, 2021) \[İngilizce]
 

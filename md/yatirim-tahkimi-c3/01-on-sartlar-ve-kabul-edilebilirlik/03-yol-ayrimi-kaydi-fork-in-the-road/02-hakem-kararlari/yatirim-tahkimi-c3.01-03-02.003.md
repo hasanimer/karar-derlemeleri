@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "3/4"
-sira: "185-197"
+sira: "191-203"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c3.01-03-02.002.md"
 sonraki: "yatirim-tahkimi-c3.01-03-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › III. YOL AYRIMI KAYDI (FORK IN THE ROAD) › C. HAKEM KARARLARI · parça 3/4 · sıra 185-197. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › III. YOL AYRIMI KAYDI (FORK IN THE ROAD) › C. HAKEM KARARLARI · parça 3/4 · sıra 191-203. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The PV Investors v. The Kingdom of Spain, PCA Case No. 2012-14, Preliminary Award on Jurisdiction (October 13, 2014) \[İngilizce]
 

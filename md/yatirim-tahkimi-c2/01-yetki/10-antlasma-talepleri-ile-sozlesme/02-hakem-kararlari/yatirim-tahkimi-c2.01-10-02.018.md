@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "18/21"
-sira: "1128-1133"
-karar_sayisi: 6
+sira: "1140-1146"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c2.01-10-02.017.md"
 sonraki: "yatirim-tahkimi-c2.01-10-02.019.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 18/21 · sıra 1128-1133. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 18/21 · sıra 1140-1146. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Decision on Jurisdiction (September 9, 2008) \[İngilizce]
 
@@ -61,7 +61,7 @@ Ellas afirman que se trata de una cuestión jurisdiccional (Tr., pág. 22). Para
 228\. En consecuencia el Tribunal considera que existen razones válidas por las cuales el arbitraje no puede tener lugar en Quito, y por lo tanto confirma la selección de Washington, D.C., como el lugar del arbitraje. Dicho esto, el Tribunal añade que a diferencia de otros tipos de arbitraje, el lugar del arbitraje en los procedimientos del 37 Grabación de audio de la primera sesión, minuto 15’44; punto 6 de las actas de la primera sesión del Tribunal de arbitraje, en que se lee: “Después de consultar con las partes, el Tribunal decidió que el lugar del arbitraje sería Washington, D.C., sin perjuicio de que el Tribunal celebre sesiones con las partes o sin ellas en cualquier otro lugar que estime conveniente”. 70 CIADI, no entraña consecuencias jurídicas, ya que el sistema del CIADI es autocontenido38. En especial, la selección del lugar del arbitraje no suscita la aplicación del derecho local sobre arbitraje, ni determina la jurisdicción de los tribunales locales como auxiliares y órganos de control del arbitraje.
 La determinación del lugar del arbitraje es un asunto de conveniencia, y a ese respecto el Tribunal observa que la representación de ambas partes incluye abogados de estudios jurídicos establecidos en Washington, D.C. Sea como fuere, el Tribunal no descarta la posibilidad de que, si corresponde, se celebren sesiones en cualquier otro lugar, incluido Quito.
 
-**Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on the Proposal for the Disqualification of a Member of the Arbitral Tribunal (October 22, 2007) \[İngilizce]:**
+## Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on the Proposal for the Disqualification of a Member of the Arbitral Tribunal (October 22, 2007) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C18/DC689_En.pdf
 

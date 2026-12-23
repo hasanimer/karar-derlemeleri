@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "24/34"
-sira: "1965-1977"
-karar_sayisi: 13
+sira: "2004-2017"
+karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-10-02.023.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.025.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 24/34 · sıra 1965-1977. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 24/34 · sıra 2004-2017. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Government of Canada, PCA Case No. 2009-04, Award on Damages (January 10, 2019) \[İngilizce]
 
@@ -59,7 +59,7 @@ DS13176_Sp.pdf
 3\. Ni las partes ni el Tribunal podrán poner a disposición del público documentos que contengan información que alguna de las partes haya identificado claramente como información confidencial. Para ello se seguirá el siguiente procedimiento: i. La parte que presente al Tribunal alguno de los documentos identificados en el numeral 1, deberá indicar si dicho documento contiene información confidencial que deba ser protegida y presentar una versión pública en un plazo de 30 días a partir de la fecha de su presentación, en la cual se teste la información que deba ser protegida. Transcurrido dicho plazo, sin que se haya presentado la versión pública, se entenderá que la comunicación presentada es de carácter público. De igual forma, la otra parte podrá identificar aquella información contenida en el escrito presentado por la otra parte que a su consideración contenga información confidencial que deba ser protegida, durante el mismo plazo de 30 días. ii.
 Para el caso del laudo, las decisiones y las órdenes procesales que emita el Tribunal, en un plazo de 30 días a partir de la fecha de su emisión, las partes identificarán la información que a su consideración deba ser protegida y buscarán llegar a un acuerdo sobre la información que deberá eliminarse en la versión pública, previo a que la decisión o el laudo sea publicado. Transcurrido dicho plazo, sin que alguna de las partes contendientes haya identificado la información susceptible de ser protegida, se entenderá que la decisión o laudo del Tribunal es de carácter público; y iii. Cualquier controversia entre las partes sobre la confidencialidad de cierta información incluida en alguno de los documentos identificados en el numeral 1 será resuelta por el Tribunal. La parte que presentó el documento deberá preparar una nueva versión pública en la cual se suprima, teste o incluya la información en controversia, según sea el caso, de conformidad con las instrucciones del Tribunal”. \[Signed] \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Dr. ... del Tribunal Fecha: 10 de enero de 2019
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Procedural Order No. 4 (December 19, 2018) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Procedural Order No. 4 (December 19, 2018) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

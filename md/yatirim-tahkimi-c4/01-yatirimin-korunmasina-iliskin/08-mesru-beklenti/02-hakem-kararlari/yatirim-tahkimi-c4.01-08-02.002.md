@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "2/29"
-sira: "993-998"
+sira: "1000-1005"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-08-02.001.md"
 sonraki: "yatirim-tahkimi-c4.01-08-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 2/29 · sıra 993-998. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 2/29 · sıra 1000-1005. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Banesco Holding Latinoamérica, S.A. and Banesco (Panamá), S.A. v. Republic of Panama, ICSID Case No. ARB/23/41, Award (May 5, 2026) \[İspanyolca]
 

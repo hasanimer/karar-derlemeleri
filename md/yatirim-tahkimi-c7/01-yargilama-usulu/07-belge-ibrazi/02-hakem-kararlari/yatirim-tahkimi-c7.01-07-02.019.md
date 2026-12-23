@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "19/50"
-sira: "1160-1166"
+sira: "1186-1192"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c7.01-07-02.018.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.020.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 19/50 · sıra 1160-1166. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 19/50 · sıra 1186-1192. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Theodore D. Einarsson and others v. Canada, ICSID Case No. UNCT/20/6, Procedural Order No. 2 - Annex B (July 29, 2023) \[İngilizce]
 

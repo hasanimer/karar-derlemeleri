@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "8/50"
-sira: "1057-1068"
+sira: "1083-1094"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-07-02.007.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 8/50 · sıra 1057-1068. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 8/50 · sıra 1083-1094. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Almaden Minerals Ltd. and Almadex Minerals Ltd. v. United Mexican States, ICSID Case No. ARB/24/23, Procedural Order No. 4 (September 11, 2025) \[İngilizce]
 

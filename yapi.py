@@ -16,7 +16,8 @@ Artımlı üretim (KARAR_ARTIMLI=1): ara/<ad>/<ad>.md girdisi olmayan derleme, d
 
 Elle düzeltme dosyaları (isteğe bağlı, ikisi de günlüğe yazılır):
   ek/<ad>.basliklar.tsv  "<başlık metni><SEKME><konu|kunye|yabanci|alt|govde>": bir başlığın sınıfını değiştirir
-                         (yabanci: künye, yabancı mahkeme ya da hakem kararı olarak çözülür)
+                         (yabanci: künye, yabancı mahkeme ya da hakem kararı olarak çözülür;
+                         konu:N başlığın düzeyini de N yapar, ör. "konu:5")
   ek/<ad>.satirlar.tsv   "<kaynak satırı, olduğu gibi><SEKME><yerine yazılacak satır>": dönüştürücü çıktısındaki
                          bir satırı sınıflandırmadan önce değiştirir; her satır kaynakta tam bir kez geçmelidir
   ek/maske.tsv           KVKK maskesi (DEPODA TUTULMAZ: maskelenen değerleri açık içerir; dosya yoksa yapi.py
@@ -51,8 +52,8 @@ import unicodedata
 KOK = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(KOK, "araclar"))
 import bedesten_bagla  # noqa: E402  (yalnız standart kitaplık; Bedesten bağlantıları metadata'dan okunur)
-SURUM_TARIHI = "2026-12-15"          # sabit; saatten okunmaz
-SURUM = "2026.12.15"
+SURUM_TARIHI = "2026-12-23"          # sabit; saatten okunmaz
+SURUM = "2026.12.23"
 SEMA = 1
 DEPO = "hasanimer/karar-derlemeleri"
 DERLEYEN = "Av. Hakan Dimdik"
@@ -140,6 +141,9 @@ ALT_RE = re.compile(r"^(Orijinal metin|Türkçe çevirisi|İngilizce çevirisi)"
 STRUCT = re.compile(r"^(§|KISIM\b|[IVXLC]+\. |[A-ZÇĞİÖŞÜ]\. |\d+\. |\*?[a-zçğıöşü][.)] )")
 KUNYE5 = re.compile(r"\d{4}/\d+\s*(E\b|K\b|Başvuru|sayılı)|B\.\s*No")
 BASLIK = re.compile(r"^(#{1,6}) (.*)$")
+# Dönüştürücü 250 karakterden uzun başlığı kalın paragrafa indirir. Yabancı künyeli derlemelerde bütünü kalın,
+# iki noktayla biten böyle bir satır uzun bir hakem/mahkeme künyesidir; gövdeye değil yeni karara yazılır.
+UZUN_KUNYE = re.compile(r"\*\*((?:(?!\*\*).){250,}):\*\*")
 NUMARALAYICI = re.compile(r"^(§\s*\d+\.?|KISIM\s+[IVXLC]+\s*[–-]?|[IVXLC]+\.|[A-ZÇĞİÖŞÜ]\.|\d+\.|\*?[a-zçğıöşü][.)])\s+")
 SINIFLAR = {"konu": "KONU", "kunye": "KUNYE", "yabanci": "YABANCI", "alt": "ALT", "govde": "GOVDE"}
 
@@ -506,17 +510,22 @@ class Model:
 
 
 def gecersiz_kil_oku(ad):
+    """ek/<ad>.basliklar.tsv: ({başlık: sınıf}, {başlık: düzey}). Dosya yoksa (None, {})."""
     yol = os.path.join(KOK, "ek", ad + ".basliklar.tsv")
     if not os.path.isfile(yol):
-        return None
-    g = {}
+        return None, {}
+    g, duzeyler = {}, {}
     for s in tsv_oku(yol):
         if s[0].startswith("#") or len(s) < 2:
+            continue
+        m = re.fullmatch(r"konu:([3-9])", s[1])
+        if m:
+            g[s[0]], duzeyler[s[0]] = "KONU", int(m.group(1))
             continue
         if s[1] not in SINIFLAR:
             raise YapiHatasi(f"ek/{ad}.basliklar.tsv: bilinmeyen sınıf {s[1]!r}")
         g[s[0]] = SINIFLAR[s[1]]
-    return g
+    return g, duzeyler
 
 
 def satir_yamalari_oku(ad):
@@ -658,12 +667,20 @@ def maske_eksikleri(bulunan):
                   if (es, bul) not in bulunan)
 
 
+def _yukseklik(n):
+    return 1 + max((_yukseklik(c) for c in n.cocuklar), default=-1)
+
+
 def _numarala(n, bolum, yol, konu, derinlik):
     en = 3 if len(n.cocuklar) > 99 else 2
     for j, c in enumerate(n.cocuklar, 1):
         c.no = str(j).zfill(en)
         c.bolum = (bolum + "-" if bolum else "") + c.no
         c.dizin = c.no + "-" + slug(NUMARALAYICI.sub("", c.baslik))
+        # en derindeki parça dosyasının yolu (<yol>/<kod>.<bölüm>.NNN.md) 200 karakteri aşacaksa dizin adı yalnız numaradır
+        alt = 3 * _yukseklik(c)
+        if len(yol + c.dizin) + 1 + alt + len(yol.split("/")[1]) + 1 + len(c.bolum) + alt + 7 > 195:
+            c.dizin = c.no
         c.yol = yol + c.dizin + "/"
         c.konu = konu + [c.baslik]
         c.derinlik = derinlik + 1
@@ -691,7 +708,7 @@ def oku(d):
             sayfa = int(m.group(1))
     if sayfa is None:
         raise YapiHatasi(f"{kod}: ön bilgide sayfa yok")
-    gk = gecersiz_kil_oku(d["ad"])
+    gk, duzeyler = gecersiz_kil_oku(d["ad"])
     yamalar = satir_yamalarini_uygula(d, satirlar, son + 1)
     kokd = Dugum(0, "", None, 0)
     yigin = [kokd]
@@ -703,8 +720,19 @@ def oku(d):
         if not s.strip():
             continue
         m = BASLIK.match(s) if s[0] == "#" else None
-        if m:
+        uzun = UZUN_KUNYE.fullmatch(s) if d["yabanci_kunye"] and not m else None
+        if uzun:
+            t = uzun.group(1).strip()
+            if yigin[-1] is kokd:
+                raise YapiHatasi(f"{kod}: konu başlığından önce karar (satır {i + 1})")
+            gunluk.append((i + 1, 0, "KUNYE", 7, t))
+            say["KUNYE"] += 1
+            acik = Kayit(t, yigin[-1], True, i + 1)
+            yigin[-1].kayitlar.append(acik)
+            kayitlar.append(acik)
+        elif m:
             L, t = len(m.group(1)), m.group(2).strip()
+            L = duzeyler.get(t, L)
             if "\t" in t:
                 raise YapiHatasi(f"{kod}: başlıkta sekme var (satır {i + 1})")
             sinif, kural = siniflandir(L, t, acik is not None, d["yabanci_kunye"], gk)
@@ -1181,6 +1209,10 @@ def dizin_satiri(n, girinti, taban):
     return f"{'  ' * girinti}- {ad} — {say}"
 
 
+def _dosyali(n):
+    return bool(n.dosyalar) or any(_dosyali(c) for c in n.cocuklar)
+
+
 def icindekiler_yaz(M, kok):
     d = M.d
     kod = d["kod"]
@@ -1221,11 +1253,22 @@ def icindekiler_yaz(M, kok):
             alt = f"00-icindekiler-{c.no}.md"
             ilk = agac(c, 0, 2)
             if any(g.cocuklar for g in c.cocuklar):
-                ilk[0] += f" · [tüm alt başlıklar]({alt})"
-                govde = (fm + f"# {d['baslik']}: {c.baslik}\n\n{not_}\n\n"
-                         f"[Derlemenin ana dizini](00-icindekiler.md). {aciklama}\n\n"
-                         + "\n".join(agac(c, 0)) + "\n")
-                dosyalar[alt] = govde
+                bas = (fm + f"# {d['baslik']}: {c.baslik}\n\n{not_}\n\n"
+                       f"[Derlemenin ana dizini](00-icindekiler.md). {aciklama}\n\n" + agac(c, 0, c.derinlik)[0] + "\n")
+                # bölümün dizini de sınırı aşarsa alt başlık sınırlarından parçalara ayrılır: -<NN>-1.md, -<NN>-2.md
+                parcalar = [bas]
+                for g in c.cocuklar:
+                    blok = "\n".join(agac(g, 1)) + "\n"
+                    if parcalar[-1] != bas and len((parcalar[-1] + blok).encode("utf-8")) > DIZIN_TAVAN:
+                        parcalar.append(bas)
+                    parcalar[-1] += blok
+                if len(parcalar) == 1:
+                    ilk[0] += f" · [tüm alt başlıklar]({alt})"
+                    dosyalar[alt] = parcalar[0]
+                else:
+                    adlar = [f"{alt[:-3]}-{j}.md" for j in range(1, len(parcalar) + 1)]
+                    ilk[0] += " · tüm alt başlıklar: " + ", ".join(f"[{j}]({a})" for j, a in enumerate(adlar, 1))
+                    dosyalar.update(zip(adlar, parcalar))
             satirlar.extend(ilk)
         dosyalar["00-icindekiler.md"] = (
             fm + f"# {d['baslik']}\n\n{not_}\n\n{aciklama} Bu dizinde ilk iki düzey vardır; her ana bölümün "
@@ -1843,7 +1886,7 @@ def uret(kok, sessiz=False):
         for n in M.dugumler:
             ara = " > ".join(" ".join(re.sub(r"[^a-z0-9]+", " ", F(NUMARALAYICI.sub("", t))).split())
                              for t in n.konu)
-            yol = n.yol if (n.dosyalar or n.cocuklar) else ""    # boş başlığın dizini yoktur
+            yol = n.yol if _dosyali(n) else ""    # altında hiç dosya olmayan başlığın dizini yoktur
             konu_sat.append("\t".join([kod, str(n.derinlik), n.bolum, yol, n.baslik, ara, str(len(n.kayitlar)),
                                        str(len(n.dosyalar)), str(n.bayt), n.ust.bolum if n.ust.duzey else ""]))
         modeller[kod] = {"sayfa": M.sayfa, "karar": len(M.kayitlar), "dosya": M.dosya_sayisi, "bayt": M.bayt,

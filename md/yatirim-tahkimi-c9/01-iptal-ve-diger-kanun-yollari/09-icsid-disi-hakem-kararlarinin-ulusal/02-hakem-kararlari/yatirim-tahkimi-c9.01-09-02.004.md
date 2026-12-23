@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "4/5"
-sira: "564-573"
+sira: "582-591"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c9.01-09-02.003.md"
 sonraki: "yatirim-tahkimi-c9.01-09-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › C. HAKEM KARARLARI · parça 4/5 · sıra 564-573. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › C. HAKEM KARARLARI · parça 4/5 · sıra 582-591. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Dunkeld International Investment Ltd v. The Government of Belize, PCA Case No. 2010-13, Award (June 28, 2016) \[İngilizce]
 

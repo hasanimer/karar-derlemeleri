@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "15/16"
-sira: "375-387"
+sira: "390-402"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c3.01-05-02.014.md"
 sonraki: "yatirim-tahkimi-c3.01-05-02.016.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 15/16 · sıra 375-387. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 15/16 · sıra 390-402. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## RSM Production Corporation v. Grenada, ICSID Case No. ARB/05/14, Decision on the Application of RSM Production Corporation for a Preliminary Ruling (December 7, 2009) \[İngilizce]
 

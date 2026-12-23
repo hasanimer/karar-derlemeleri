@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "15/16"
-sira: "790-798"
+sira: "811-819"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c3.01-10-02.014.md"
 sonraki: "yatirim-tahkimi-c3.01-10-02.016.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 15/16 · sıra 790-798. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 15/16 · sıra 811-819. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Decision on Provisional Measures (August 17, 2007) \[İngilizce]
 

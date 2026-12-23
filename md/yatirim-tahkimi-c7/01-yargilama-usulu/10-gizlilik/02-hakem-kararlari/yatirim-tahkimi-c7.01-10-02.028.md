@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "28/34"
-sira: "2006-2010"
+sira: "2047-2051"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c7.01-10-02.027.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.029.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 28/34 · sıra 2006-2010. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 28/34 · sıra 2047-2051. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mobil Investments Canada Inc. v. Canada, ICSID Case No. ARB/15/6, Procedural Order No. 6 (October 4, 2016) \[İngilizce]
 

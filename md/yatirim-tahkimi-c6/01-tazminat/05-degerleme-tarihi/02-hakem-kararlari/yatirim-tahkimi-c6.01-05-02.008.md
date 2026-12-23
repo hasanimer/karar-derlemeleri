@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "8/13"
-sira: "489-493"
-karar_sayisi: 5
+sira: "493-498"
+karar_sayisi: 6
 onceki: "yatirim-tahkimi-c6.01-05-02.007.md"
 sonraki: "yatirim-tahkimi-c6.01-05-02.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 8/13 · sıra 489-493. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 8/13 · sıra 493-498. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Magyar Farming Company Ltd, Kintyre Kft and Inicia Zrt v. Hungary, ICSID Case No. ARB/17/27, Award of the Tribunal (November 13, 2019) \[İngilizce]
 
@@ -41,7 +41,7 @@ DS13092_En.pdf
 
 428\. For these reasons, the Tribunal will not reduce the amount of compensation on the basis of the alleged lack of mitigation, with the result that the relevant requests for relief of the Respondent are dismissed.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on the continuation of the provisional stay of enforcement of the award (October 21, 2019) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on the continuation of the provisional stay of enforcement of the award (October 21, 2019) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw10889.pdf
 

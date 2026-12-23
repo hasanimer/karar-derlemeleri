@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "7/12"
-sira: "1219-1225"
+sira: "1227-1233"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c4.01-09-02.006.md"
 sonraki: "yatirim-tahkimi-c4.01-09-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IX. KEYFİ VEYA AYRIMCI ÖNLEMLER › C. HAKEM KARARLARI · parça 7/12 · sıra 1219-1225. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IX. KEYFİ VEYA AYRIMCI ÖNLEMLER › C. HAKEM KARARLARI · parça 7/12 · sıra 1227-1233. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Eurus Energy Holdings Corporation v. Kingdom of Spain, ICSID Case No. ARB/16/4, Decision on Jurisdiction and Liability (March 17, 2021) \[İngilizce]
 

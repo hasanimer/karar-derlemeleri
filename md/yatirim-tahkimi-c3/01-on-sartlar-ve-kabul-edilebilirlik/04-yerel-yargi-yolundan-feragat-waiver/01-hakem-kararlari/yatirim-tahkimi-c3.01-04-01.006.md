@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-01"
 parca: "6/6"
-sira: "244-247"
-karar_sayisi: 4
+sira: "251-255"
+karar_sayisi: 5
 onceki: "yatirim-tahkimi-c3.01-04-01.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 6/6 · sıra 244-247. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 6/6 · sıra 251-255. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Loewen Group, Inc. and Raymond L. Loewen v. United States of America, ICSID Case No. ARB(AF)/98/3, Opinion of richard b. bilder foley & lardner-bascom emeritus professor of law university of wisconsin-madison (January 5, 2001) \[İngilizce]
 
@@ -93,7 +93,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 75\. This ground of objection was not strongly pressed. In this case much turns on the circumstances in which the Mississippi proceedings came to be settled and that is a matter which must be dealt with at a hearing on the merits. 22 IX. THE RESPONDENT'S FOURTH GROUND OF OBJECTION:
 
-**Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]:**
+## Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw1346.pdf
 

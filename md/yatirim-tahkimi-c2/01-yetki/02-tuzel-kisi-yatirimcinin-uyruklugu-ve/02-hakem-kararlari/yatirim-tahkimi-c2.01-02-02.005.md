@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "5/18"
-sira: "103-111"
-karar_sayisi: 9
+sira: "104-113"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c2.01-02-02.004.md"
 sonraki: "yatirim-tahkimi-c2.01-02-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 5/18 · sıra 103-111. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 5/18 · sıra 104-113. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Vattenfall AB and others v. Federal Republic of Germany, ICSID Case No. ARB/12/12, Recommendation on the Second Proposal to Disqualify the Tribunal (July 6, 2020) \[İngilizce]
 
@@ -128,7 +128,7 @@ DS12972_Fr.pdf
 
 235\. Comme cela a déjà été expliqué ci-dessus lors de l’analyse sur le fondement de l’excès de pouvoir manifeste, le Comité estime que la Sentence n’est ni contradictoire ni incompréhensible, comme le prétend la Demanderesse. En particulier, concernant la compétence ratione personae au regard du Traité, étant donné que la formulation dans le Traité concernant la loi applicable aux critères de nationalité était ambiguë, le Tribunal a choisi de retenir le droit luxembourgeois (comme le soutenait la Demanderesse) pour conclure finalement que le terme siège social signifie siège réel. Le Tribunal a également examiné la question au regard du droit international (comme le soutenait la Défenderesse) pour voir s’il aboutirait à un résultat différent, et en a conclu que les mêmes critères s’appliqueraient en droit international qu’en droit luxembourgeois. L’analyse du Tribunal à cet égard est compréhensible, structurée logiquement ; son raisonnement se justifie et n’est pas contradictoire. De même, concernant la compétence ratione personae au titre de la Convention, la Sentence est suffisamment motivée et on peut suivre le raisonnement du Tribunal aisément.
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "7/9"
-sira: "141-146"
+sira: "147-152"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c3.01-02-02.006.md"
 sonraki: "yatirim-tahkimi-c3.01-02-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 7/9 · sıra 141-146. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 7/9 · sıra 147-152. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Abaclat and others v. Argentine Republic, ICSID Case No. ARB/07/5, Decision on Jurisdiction and Admissibility (August 4, 2011) \[İngilizce]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "12/14"
-sira: "100-112"
-karar_sayisi: 13
+sira: "113-124"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-01-02.011.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.013.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,67 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 12/14 · sıra 100-112. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Repsol, S.A. and Repsol Butano, S.A. v. Argentine Republic, ICSID Case No. ARB/12/38, Decision on the Proposal for Disqualification of Arbitrators Francisco Orrego Vicuña and Claus von Wobeser (December 13, 2013) \[İspanyolca]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C2684/
-
-DC4032_Sp.pdf
-
-3\. Explicaciones del Profesor Orrego Vicuña .................................................................................... 10 C. ARGUMENTOS DE LAS PARTES SOBRE LA PROPUESTA DE RECUSACIÓN DEL DR. CLAUS VON WOBESER Y EXPLICACIONES DEL ÁRBITRO .................................................. 11 1. Propuesta de recusación presentada por Argentina ........................................................................ 11 a) Nombramiento y propuestas de designación del Dr. von Wobeser en otros arbitrajes contra Argentina.................................................................................................................................
-
-............ 11 b) Vínculos entre el Dr. von Wobeser y los abogados de las Demandantes ................................... 12 2. Observaciones de las Demandantes ............................................................................................... 13 a) Nombramiento y propuestas de designación del Dr. von Wobeser en otros arbitrajes contra Argentina.................................................................................................................................
-
-............ 13 b) Vínculos entre el Dr. von Wobeser y los abogados de las Demandantes ................................... 14 3. Explicaciones del Dr. von Wobeser ............................................................................................... 14 D. DECISIÓN DEL PRESIDENTE ........................................................................................................ 15 1. Estándar legal aplicable ................................................................................................................. 15 2. Análisis ...................................................................................................................................
-
-....... 17 a) Propuesta de recusación del Profesor Orrego Vicuña ................................................................. 17 b) Propuesta de recusación del Dr. von Wobeser ............................................................................ 19 E. DECISIÓN ..............................................................................................................................
-
-............ 21 iii A.HISTORIA PROCESAL 1. El 3 de diciembre de 2012 Repsol S.A. y ... S.A. (“Demandantes”), dos compañías incorporadas en el Reino de España, presentaron ante el Centro Internacional de Arreglo de Diferencias relativas a Inversiones (“CIADI” o “Centro”) una Solicitud de Arbitraje en contra de la República Argentina (“Argentina”). 2. El 18 de diciembre de 2012 la Secretaria General del CIADI registró la Solicitud de Arbitraje de conformidad con el Artículo 36(3) del Convenio sobre Arreglo de Diferencias Relativas a Inversiones entre Estados y Nacionales de Otros Estados (“Convenio”). 3. Puesto que las Partes no lograron llegar a un acuerdo respecto al método de constitución del tribunal, el 19 de febrero de 2013 las Demandantes escogieron la fórmula prevista por el Artículo 37(2)(b) del Convenio. Las Demandantes designaron al Profesor Francisco Orrego Vicuña, nacional de la República de Chile, como árbitro y propusieron al Sr. ..., nacional de Canadá, como presidente del tribunal.
-
-## Universal Compression International Holdings, S.L.U. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/9, Order of the Tribunal Suspending the Proceeding (September 16, 2013) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C1021/
-
-DC3812_En.pdf
-
-7\. From November 4, 2010 through May 20, 2011, the proceeding was suspended following each party’s proposal for the disqualification of an arbitrator under Article 57 of the Convention. In accordance with the parties’ agreement, these proposals were treated as “a proposal relating to the majority of the members of the Tribunal” and, as such, decided by the Chairman of the ICSID Administrative Council in accordance with Article 58 of the Convention.
-
-8\. By communication of May 20, 2011, the parties’ were informed of the Chairman’s decision to reject the disqualifications proposal. The proceeding was thus resumed on that same date, in accordance with ICSID Arbitration Rule 9(6).
-
-## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on Jurisdiction and Merits (September 3, 2013) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC3772_En.pdf
-
-69\. By letter dated 5 October 2011, the Respondent proposed the disqualification of Mr ... pursuant to Article 57 of the ICSID Convention.
-
-### *Asıl metin (İspanyolca*)
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC3772_Sp.pdf
-
-69\. Mediante una carta de fecha 5 de octubre de 2011, la Demandada propuso la recusación del Sr. ... de conformidad con el Artículo 57 del Convenio del CIADI.
-
-## Opic Karimum Corporation v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/14, Award of the Tribunal (May 28, 2013) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C1101/
-
-DC4552_En.pdf
-
-8\. On 17 January, 2011, the Claimant proposed the disqualification of Professor .... On 4 February, 2011, the Respondent filed observations on the Claimant’s proposal for 1 disqualification. On 17 February, 2011, Professor ... filed observations on the Claimant’s proposal for disqualification.
-
-9\. On 5 May 2011, Professor ... and Professor ..., acting under Article 58 of the ICSID Convention, dismissed the proposal for the disqualification of Professor ... made by the Claimant.
-
-### *Asıl metin (İspanyolca*)
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C1101/
-
-DC4552_Sp.pdf
-
-8\. El 17 de enero de 2011, la Demandante propuso la recusación del Profesor Philippe Sands. El 4 de febrero de 2011, la Demandada presentó sus observaciones sobre la propuesta de recusación planteada por la Demandante. El 17 de febrero de 2011, el Profesor Sands presentó sus observaciones sobre la propuesta de recusación planteada por la Demandante.
-
-…
-
-9\. El 5 de mayo de 2011, el Profesor Jones y el Profesor Tawil, actuando conforme al Artículo 58 del Convenio del CIADI, desestimaron la propuesta de recusación del Profesor Sands formulada por la Demandante.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 12/14 · sıra 113-124. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Saint-Gobain Performance Plastics Europe v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/13, Decision on Claimant's Proposal to Disqualify an Arbitrator (February 27, 2013) \[İngilizce]
 
@@ -126,7 +66,7 @@ Les termes «clair» et «certain» correspond en anglais aux termes «obvious»
 
 61\. L’expression «dans les plus brefs délais» de l’article 9 du Règlement d’arbitrage n’est pas définie dans la Convention CIRDI ni dans le Règlement d’arbitrage. Seule une analyse des circonstances et des faits de chaque espèce permet de déterminer si la demande de récusation a été présentée dans les plus brefs délais. Les parties ont invoqué les Directives IBA.Il est rappelé ici que la présente décision est …
 
-**ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify L. Yves Fortier, Q.C., Arbitrator (February 27, 2012) \[İngilizce]:**
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify L. Yves Fortier, Q.C., Arbitrator (February 27, 2012) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC2451_En.pdf
 
@@ -234,3 +174,27 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 14\. The Tribunal thus decided to examine the Respondent‟s jurisdictional objections as a preliminary matter. Noting that the examination of these objections could not proceed without the Claimant putting forward evidence of his ownership of shares in Telsim, and that the Respondent had already submitted the gist of its legal arguments in support of its jurisdictional objections, the Tribunal set out the schedule for the filing of the Parties‟ written pleadings on the Respondent‟s Jurisdictional Objections. Pursuant to this schedule: a) On January 30, 2009, the Claimant filed his Memorial on the Respondent‟s Jurisdictional Objections (“Memorial”), together with supporting documents, as well as an Expert Opinion of Prof. ... and a Witness Statement of Mr. ....
 6 b) On April 30, 2009, the Respondent filed its Response to the Claimant‟s Memorial on the Respondent‟s Jurisdictional Objections (“Response”), together with supporting documents. c) On June 30, 2009, the Claimant filed his Reply to the Respondent‟s Response (“Reply”), together with supporting documents, as well as a Supplemental Expert Opinion of Prof. ..., a Legal Opinion of Prof. ..., a Witness Statement of Mr. ... and a second Witness Statement of Mr. .... d) On August 31, 2009, the Respondent filed its Rejoinder on the Claimant‟s Reply (“Rejoinder”), together with supporting documents, as well as an Expert Opinion of Dr. ... and a Legal Opinion of Prof. ....
+
+## Alpha Projektholding GmbH v. Ukraine, ICSID Case No. ARB/07/16, Decision on Proposal for Disqualification of an Arbitrator (March 19, 2010) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C108/DC1450_En.pdf
+
+77\. Rule 9(1) of the Arbitration Rules requires that a “party proposing the disqualification of an arbitrator pursuant to Article 57 of the Convention shall promptly, and in any event before the proceeding is declared closed, file its proposal with the Secretary-General, stating its reasons therefor” (emphasis added). Under Arbitration Rule 27, a party‟s failure contact potential choices for a co-arbitrator, to ascertain their suitability, availability and interest . . . .”); Redfern at 269, para. 4-82 (“In practice, a person approached by a party to act as a party-nominated arbitrator usually discloses any relevant facts informally to the prospective appointing party in the first instance.”). IBA Guidelines at 24. 27 promptly to state its objections and promptly to propose disqualification of an arbitrator results in the waiver of the right to object.
+
+78\. A number of ICSID challenge decisions have wrestled with the temporal dimension of this mandate of promptness. For example, the Suez Aguas Decision posited that, in the absence of an objective quantification of what is intended by the word “promptly,” the interests of an “orderly and fair arbitration proceeding” require that any disqualification proposal must be lodged “in a timely fashion” and “without delay.” The Suez Aguas Decision held that a delay of fifty-three days in filing a challenge failed to satisfy these demands. A challenge decision of more recent vintage is the November 6, 2009 decision on disqualification in CEMEX Caracas Investments B.V. and CEMEX Caracas II Investments B.V. v. Bolivarian Republic of Venezuela,where the observation was made: It is on a case by case basis that tribunals must decide whether or not a proposal for disqualification has been filed in a timely manner . . . . The sanction for the failure to object promptly is waiver of the right to make objection.” The Cemex Decision cites Azurix Corp v. Argentine Republic as considering a “delay of eight months as obviously too long” and CDC Group PLC v.
+Republic of Seychelles as “arriving at the same conclusion for a delay of 147 days.” The Schreuer COMMENTARY devises a formula for determining promptness in the following fashion: “Promptly means that the proposal to disqualify must be made as soon as the party concerned learns of the grounds for a possible disqualification.”
+
+79\. Here, the Two Other Members are confronted with a proposal for disqualification which, on the one hand, was lodged more than two years after the distribution of Dr. ...‟s curriculum vitae but, on the other hand, was allegedly filed within weeks of the Respondent gaining actual knowledge of the overlap in the education of Dr. ... and Dr. ... at para. 18. Suez Aguas Decision at para. 22. Suez Aguas Decision at para. 26. CEMEX Caracas Investments B.V. and CEMEX Caracas II Investments B.V. v. Bolivarian Republic of Venezuela, ICSID Case. No. ARB/08/15, Decision on Proposal for Disqualification of an Arbitrator, November 6, 2009 (“Cemex Decision”), at para. 36. Cemex Decision at para. 37 (citing Azurix Corp v. Argentine Republic, ICSID Case No. ARB/01/12, Decision on the Challenge to the President of the Tribunal, 25 February 2005 (unpublished) (reported in the Decision on Annulment, September 1, 2009, at para. 35) and CDC Group PLC v. Republic of Seychelles, ICSID Case No. ARB/02/14, Decision on Annulment, June 29, 2005, at para. 53). Schreuer C at 1200, para. 11. 28 Specht.
+The question before the Two Other Members is whether Respondent, in the absence of proof of actual knowledge, should be deemed to have had constructive knowledge of the shared educational experience at a much earlier time for purposes of the promptness analysis required under Rule 9(1).
+
+…
+
+82\. Accordingly, the Two Other Members choose to rely for their decision upon their analysis of the merits of Respondent‟s Proposal rather than upon an analysis of the proposal‟s timing. The Two Other Members thus decline to rule on the question whether Respondent‟s Proposal is time barred, although other arbitrators charged with resolving only this issue might reasonably reach the conclusion that it is. IV.
+
+## CEMEX Caracas Investments B.V. and CEMEX Caracas II Investments B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/08/15, Decision on Provisional Measures (March 3, 2010) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C420/DC1430_En.pdf
+
+11\. On 26 October 2009, Respondent proposed the disqualification of Mr. von Mehren. On 2 November 2009, Claimants filed observations to the Respondent’s proposed for disqualification.
+
+12\. On 6 November 2009, President Guillaume and Professor ...Saab, acting under Article 58 of the ICSID Convention, dismissed the proposal for the disqualification of Mr. von Mehren made by the Respondent.

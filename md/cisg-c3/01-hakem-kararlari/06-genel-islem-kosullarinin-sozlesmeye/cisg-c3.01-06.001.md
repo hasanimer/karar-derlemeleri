@@ -1,0 +1,87 @@
+---
+derleme: "CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt III"
+kod: cisg-c3
+surum: "Güncel Cilt III"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "HAKEM KARARLARI"
+  - "VIII. GENEL İŞLEM KOŞULLARININ SÖZLEŞMEYE DAHİL EDİLMESİ"
+bolum: "01-06"
+parca: "1/1"
+sira: "82-86"
+karar_sayisi: 5
+kaynak_pdf: "https://drive.google.com/file/d/1LiDTX21rQDr4eBeKexoLZKATh_p7gvsv/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# VIII. GENEL İŞLEM KOŞULLARININ SÖZLEŞMEYE DAHİL EDİLMESİ
+
+> Av. Hakan Dimdik, "CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt III" › HAKEM KARARLARI › VIII. GENEL İŞLEM KOŞULLARININ SÖZLEŞMEYE DAHİL EDİLMESİ · parça 1/1 · sıra 82-86. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+## Hollanda Tahkim Enstitüsü (NAI), NAI 5164 (Final Arbitral Award), 29.08.2024 (CISG-online 7779) \[İngilizce]
+
+CISG-online kaydı: https://cisg-online.org/search-for-cases?caseId=15696
+
+### *Orijinal metin (İngilizce*)
+
+32\. Under Dutch Law the United Nations Convention on Contracts for the International Sale of Goods (the «CISG») is applicable to the SPA, since the Netherlands is a contracting state to the CISG (Article 1(b) of the CISG). The CISG does not explicitly address the applicability of general terms and conditions. However, the CISG Advisory Council has adopted Opinion No. 13 Inclusion of Standard Terms («Opinion 13»), which is generally considered authoritative on this matter and is frequently cited in case law.3…
+
+### *Türkçe çevirisi*
+
+32\. Hollanda Hukuku uyarınca, Hollanda CISG'ye akit devlet olduğundan, Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Antlaşması ("CISG") SPA'ya uygulanır (CISG m. 1(b)). CISG genel işlem şartlarının uygulanabilirliğini açıkça düzenlememektedir. Ancak CISG Danışma Konseyi, bu konuda genel olarak otoriter kabul edilen ve içtihatta sıklıkla atıf yapılan 13 No'lu Standart Şartların Sözleşmeye Dahil Edilmesi Görüşü'nü ("Görüş 13") kabul etmiştir.3…
+
+## Arbitral Tribunal under the MPC Conditions of the Vereniging Gemeenschappelijk Zuivelsecretariaat (Gemzu, the Dutch Dairy Trade Association), 13.09.2021 (CISG- online 7948) \[İngilizce]
+
+CISG-online kaydı: https://cisg-online.org/search-for-cases?caseId=15866
+
+### *Orijinal metin (İngilizce*)
+
+4\. Defence of 4.1 contests the claim of and argues that there has never been a confirmation for the order of 4 trucks of butter. 4.2 claims that only uses purchase orders and never makes an order by e-mail, and thus there is no contract signed by parties and is not obliged to receive and pay for the trucks of butter. 4.3 in addition contested the jurisdiction of the Arbitral Tribunal, st,ating that there is no agreement for arbitration. 5 Competence of the Arbitral :Wribunal 5.1 The Arbitral Tribunal will assess whether it has competence in the presented dispute. 5.2 Based on the laws of the Netherlands, specifically article 1051 DCCP the Arbitral Tribunal shall have the power to decide on its own jurisdiction. The Arbitral Tribunal shall have jurisdiction if an agreement to arbitrate is proven in accordance with article 1021 DCCP. In this regard, a written document which provides for a choice for arbitration, and which was (implicitly) accepted by the opposing party suffices.
+5.2 The first question to be answered is if there is an agreement to arbitrate between and The question of whether there is an agreement to arbitrate first needs to be assessed in accordance with the Convention on the International Sale of Goods (CISG). The Arbitral Tribunal considers that CISG applies to contracts of sale of goods between parties whose places of business are in different states when the states are contracting states to the CISG. and ■■■■I both have their place of business in different .member states to the CISG, being the Netherlands and France. 5.3 Under the CISG interpretation rules apply in order to establish if standard terms are applicable. The CISG Advisory Council Opinion No. 13. states that standard terms are included in the contract where parties have expressly or impliedly agreed to their inclusion at the time of formation of the contract and the other party had reasonable opportunity to take notice of the standard terms. 5.4 The Arbitral Tribunal considers that and have entered into an agreement on 25 September 2018. An agreement is concluded by offer and acceptance. The Arbitral Tribunal finds that the e-mail 25 September 2018 at 10:
+17 hours of to ■■■■I qualifies as an offer which was accepted by ..... by e-mail of 25 September 2018 at 10:18 hours. 5.5 In addition the Arbitral Tribunal considers that in the e-mail of 25 September 2018 has referred to the applicability of the MPC Conditions and the MPC Arbitration Regulations. This is also confirmed by in its Sales Confirmation. The Arbitral Tribunal finds that the Sales Confirmation was not rejected by Moreover, ~lled~aid 22.000 kg of the butter in question. The request of ..... for to sign the framework agreement, can not be considered as an explicit rejection of the Page 5 of 8 applicability of the offer made on 25 September 2018 and the reference to the MPC Conditions. 5.6 Based on the above the Arbitral Tribunal considers that has had reasonable opportunity to take notice of the MPC Conditions and the Arbitral Regulations in which an agreement is constituted to arbitrate before the Arbitral Tribunal. has provided proof that the MPC Conditions, including the MPC Arbitration Regulations were sent to ■■■■■on 26 June 2018. This was before the conclusion of the agreement on 25 September 2018.
+The Arbitral Tribunal considers that the MPC Conditions and the MPC Arbitration Regulations shall apply and that therefore parties have an agreement to arbitrate as presented under article 15 of the MPC Conditions. The Arbitral Tribunal therefore has jurisdiction.
+
+### *Türkçe çevirisi*
+
+4\. …'nın savunması 4.1 … …'nın talebine itiraz etmekte ve 4 kamyon tereyağı siparişine ilişkin hiçbir zaman bir teyit bulunmadığını ileri sürmektedir. 4.2 …, yalnızca satın alma siparişleri kullandığını ve hiçbir zaman e-postayla sipariş vermediğini, dolayısıyla taraflarca imzalanmış bir sözleşme bulunmadığını ve …'nın tereyağı kamyonlarını teslim almak ve bedelini ödemekle yükümlü olmadığını iddia etmektedir. 4.3 … ayrıca bir tahkim anlaşması bulunmadığını belirterek Hakem Heyetinin yetkisine itiraz etmiştir. 5 Hakem Heyetinin Yetkisi 5.1 Hakem Heyeti sunulan uyuşmazlıkta yetkisi olup olmadığını değerlendirecektir. 5.2 Hollanda hukukuna, özellikle DCCP m. 1051'e dayanarak Hakem Heyeti kendi yetkisi hakkında karar verme yetkisine sahiptir. DCCP m. 1021'e uygun olarak bir tahkim anlaşması ispat edilirse Hakem Heyeti yetkili olacaktır. Bu bakımdan tahkim seçimi öngören ve karşı tarafça (zımnen) kabul edilen yazılı bir belge yeterlidir. 5.2 Cevaplanması gereken ilk soru … ile … arasında bir tahkim anlaşması bulunup bulunmadığıdır. Bir tahkim anlaşması bulunup bulunmadığı sorusu öncelikle Milletlerarası Mal Satımı Sözleşmesi'ne (CISG) uygun olarak değerlendirilmelidir.
+Hakem Heyeti, devletler CISG'ye akit devlet olduğunda işyerleri farklı devletlerde bulunan taraflar arasındaki mal satımı sözleşmelerine CISG'nin uygulandığını değerlendirmektedir. … ve … işyerlerini CISG'ye üye farklı devletlerde, yani Hollanda ve Fransa'da bulundurmaktadır. 5.3 CISG kapsamında standart şartların uygulanıp uygulanmadığını belirlemek için yorum kuralları uygulanır. CISG Danışma Konseyi 13 No.lu Görüşü, tarafların sözleşmenin kurulması sırasında standart şartların dahil edilmesini açıkça veya zımnen kabul etmiş olmaları ve karşı tarafın standart şartlardan haberdar olmak için makul bir imkâna sahip olması hâlinde standart şartların sözleşmeye dahil edileceğini belirtmektedir. 5.4 Hakem Heyeti, … ve …'nın 25 Eylül 2018'de bir anlaşma yaptıklarını değerlendirmektedir. Bir anlaşma icap ve kabulle kurulur. Hakem Heyeti, …'nın …'ya 25 Eylül 2018 saat 10:17 tarihli e-postasının, … tarafından 25 Eylül 2018 saat 10:18 tarihli e-postayla kabul edilen bir icap niteliğinde olduğunu tespit etmektedir. 5.5 Ayrıca Hakem Heyeti, …'nın 25 Eylül 2018 tarihli e-postada MPC Koşulları ve MPC Tahkim Yönetmeliğinin uygulanabilirliğine atıf yaptığını değerlendirmektedir.
+Bu, … tarafından Satış Teyidinde de doğrulanmıştır. Hakem Heyeti, Satış Teyidinin … tarafından reddedilmediğini tespit etmektedir. Ayrıca … söz konusu tereyağının 22.000 kg'ını teslim almış ve ödemiştir. …'nın …'dan çerçeve anlaşmayı imzalamasını talep etmesi, 25 Eylül 2018'de yapılan icabın ve MPC Koşullarına yapılan atfın uygulanabilirliğinin açıkça reddi olarak kabul edilemez. Sayfa 5 / 8 5.6 Yukarıdakilere dayanarak Hakem Heyeti, …'nın Hakem Heyeti önünde tahkim anlaşmasının oluşturulduğu MPC Koşulları ve Tahkim Yönetmeliğinden haberdar olmak için makul bir imkâna sahip olduğunu değerlendirmektedir. …, MPC Tahkim Yönetmeliği dahil MPC Koşullarının 26 Haziran 2018'de …'ya gönderildiğini ispat etmiştir. Bu, 25 Eylül 2018'de anlaşmanın yapılmasından önceydi. Hakem Heyeti, MPC Koşulları ve MPC Tahkim Yönetmeliğinin uygulanacağını ve dolayısıyla tarafların MPC Koşullarının 15. maddesi kapsamında sunulduğu şekilde bir tahkim anlaşmasına sahip olduklarını değerlendirmektedir. Bu nedenle Hakem Heyeti yetkilidir.
+
+## American Arbitration Association – International Centre for Dispute Resolution (AAA/ICDR), Tex-Isle Supply, Inc. v. Tecnotubi S.p.A. et al., 27.07.2021, 01-20-0015- 5404 (Partial Final Award) (CISG-online 6642) \[İngilizce]
+
+CISG-online kaydı: https://cisg-online.org/search-for-cases?caseId=14556
+
+### *Orijinal metin (İngilizce*)
+
+12\. The Toyota General Terms and Conditions for Purchase (“T&Cs”) are available at the above link. The first paragraph of the T&Cs defines the terms “Purchase Order” and “Contract” interchangeably as “Buyer’s Purchase Order form which is issued herewith and incorporated herein by reference … these General Terms and Conditions, and any other document(s) specifically made a part of this Purchase Order by Buyer.” Cl. Ex. 12, p. 1.
+
+### *Türkçe çevirisi*
+
+12\. Toyota Genel Satın Alma Hüküm ve Koşulları («GHK») yukarıdaki bağlantıda mevcuttur. GHK'nin ilk paragrafı «Satın Alma Siparişi» ve «Sözleşme» terimlerini birbirinin yerine «Alıcının bununla birlikte düzenlenen ve atıf yoluyla buraya dahil edilen Satın Alma Siparişi formu … bu Genel Hüküm ve Koşullar ve Alıcı tarafından özel olarak bu Satın Alma Siparişinin parçası kılınan diğer her türlü belge(ler)» olarak tanımlamaktadır. Davacının Delili 12, s. 1.
+
+## Arbitral Tribunal under the MPC Conditions of the Vereniging Gemeenschappelijk Zuivelsecretariaat (Gemzu, the Dutch Dairy Trade Association), 20.08.2019 (CISG- online 7798) \[İngilizce]
+
+CISG-online kaydı: https://cisg-online.org/search-for-cases?caseId=15715
+
+### *Orijinal metin (İngilizce*)
+
+3\. The motion to decline jurisdiction 3.1 has filed a motion to decline jurisdiction. The motion to decline jurisdiction is based in summary on the argument presented by ■■I that parties have not agreed to MPG-arbitration. 3.2 ■■■ argues that the Purchase Confirmations from ■■■ were not accepted by and that parties have concluded agreements by phone and that the Purchase Confirmations are sent after an agreement was entered in to by parties. 3.3 furthermore argues that there is no agreement for MPC Arbitration because ■■■I general terms and conditions are applicable. ■■I argues that its Sales Confirmations refer to its general terms and conditions and these general terms and conditions apply if and when these conditions deviate from the conditions set out in the MPC Conditions.
+More substantially has argued that under the Convention on - Sale of Goods (CISG) parties have neither agreed to any jurisdiction as set out in the general terms and conditions nor as set out in the MPC Conditions and therefore as there is a battle of the form the "knock out rule" brings about that neither the jurisdiction in the general terms of conditions of nor the MPC Conditions should apply, but Polish courts are competent.
+
+### *Türkçe çevirisi*
+
+3\. Yetkinin reddi talebi 3.1 … yetkinin reddi talebinde bulunmuştur. Yetkinin reddi talebi özetle …'nın tarafların MPG tahkimini kabul etmediklerine ilişkin argümanına dayanmaktadır. 3.2 …, …'dan gelen Satın Alma Teyitlerinin … tarafından kabul edilmediğini, tarafların anlaşmaları telefonla yaptıklarını ve Satın Alma Teyitlerinin taraflarca bir anlaşma yapıldıktan sonra gönderildiğini ileri sürmektedir. 3.3 … ayrıca …'nın genel hüküm ve koşulları uygulandığından MPC Tahkimi için bir anlaşma bulunmadığını ileri sürmektedir. …, Satış Teyitlerinin kendi genel hüküm ve koşullarına atıf yaptığını ve bu genel hüküm ve koşulların, MPC Koşullarında belirtilen koşullardan saptıkları hâllerde ve ölçüde uygulanacağını ileri sürmektedir. Daha esaslı olarak …, Mal Satımı Sözleşmesi (CISG) kapsamında tarafların ne genel hüküm ve koşullarda ne de MPC Koşullarında belirtilen herhangi bir yetkiyi kabul etmediklerini ve bu nedenle bir formlar çatışması bulunduğundan «eleme kuralı» (knock out rule) gereği ne …'nın genel hüküm ve koşullarındaki ne de MPC Koşullarındaki yetkinin uygulanması gerektiğini, Polonya mahkemelerinin yetkili olduğunu ileri sürmüştür.
+
+## Arbitral Tribunal under the MPC Conditions of the Vereniging Gemeenschappelijk Zuivelsecretariaat (Gemzu, the Dutch Dairy Trade Association), 04.09.2018 (CISG- online 7746) \[İngilizce]
+
+CISG-online kaydı: https://cisg-online.org/search-for-cases?caseId=15663
+
+### *Orijinal metin (İngilizce*)
+
+5\. Competence of the Arbitral Tribunal 5.1 Based on the laws of the Netherlands, specifically article 1051 DCCP the arbitral tribunal shall have the to decide on its own jurisdiction. The arbitral tribunal shall have jurisdiction if an agreement to arbitrate is proven in accordance with article 1021 DCCP. In that regard, it is sufficient that a written document refers to general conditions which provide for a choice for arbitration, which was (implicitly) accepted by the opposing party. 5.2 The first question to be answered is if there is an agreement to arbitrate between and ■■■ In this case the Contract S65011 and Contract S74099 both state that the MPC Conditions and the MPG Arbitration Regulation 2013 shall apply. The said contracts do not exclude the Convention on the International Sale of Goods (CISG). The Arbitral Tribunal considers that CISG applies to contracts of sale of goods between parties whose places of business are in different states when the states are contracting states to the CISG. ■■■ and both have \_its place of business in different member states to the GIGS, being the Netherlands and Italy.
+The question if there is an agreement to arbitrate therefore first needs to be assed in accordance with, the CISG. Under the CISG interpretation rules shall apply in order to establish if standard terms are applicable. The CISG Advisory Council Opinion No. 13. states that standard terms are included in the contract where parties have expressly or impliedly agreed to their inclusion at the time of formation of the contract and the other party had reasonable opportunity to take notice of the standard terms. 5.3 The Arbitral Tribunal considers that ■■I has had reasonable opportunity to take notice of the MPC Conditions and the Arbitral Regulations in which an agreement is constituted to arbitrate before the Arbitral Tribunal. ■■■ has provided the Arbitral Tribunal with a copy of the e-mails by which both contracts …
+
+### *Türkçe çevirisi*
+
+5\. Hakem Heyetinin Yetkisi 5.1 Hollanda hukukuna, özellikle DCCP m. 1051'e dayanarak hakem heyeti kendi yetkisi hakkında karar verme yetkisine sahiptir. DCCP m. 1021'e uygun olarak bir tahkim anlaşması ispat edilirse hakem heyeti yetkili olacaktır. Bu bakımdan yazılı bir belgenin, tahkim seçimi öngören ve karşı tarafça (zımnen) kabul edilen genel koşullara atıf yapması yeterlidir. 5.2 Cevaplanması gereken ilk soru … ile … arasında bir tahkim anlaşması bulunup bulunmadığıdır. Bu davada S65011 Sözleşmesi ve S74099 Sözleşmesinin her ikisi de MPC Koşulları ve MPG Tahkim Yönetmeliği 2013'ün uygulanacağını belirtmektedir. Söz konusu sözleşmeler Milletlerarası Mal Satımı Sözleşmesi'ni (CISG) hariç tutmamaktadır. Hakem Heyeti, devletler CISG'ye akit devlet olduğunda işyerleri farklı devletlerde bulunan taraflar arasındaki mal satımı sözleşmelerine CISG'nin uygulandığını değerlendirmektedir. … ve … işyerlerini CISG'ye üye farklı devletlerde, yani Hollanda ve İtalya'da bulundurmaktadır. Bu nedenle bir tahkim anlaşması bulunup bulunmadığı sorusu öncelikle CISG'ye uygun olarak değerlendirilmelidir.
+CISG kapsamında standart şartların uygulanıp uygulanmadığını belirlemek için yorum kuralları uygulanır. CISG Danışma Konseyi 13 No.lu Görüşü, tarafların sözleşmenin kurulması sırasında standart şartların dahil edilmesini açıkça veya zımnen kabul etmiş olmaları ve karşı tarafın standart şartlardan haberdar olmak için makul bir imkâna sahip olması hâlinde standart şartların sözleşmeye dahil edileceğini belirtmektedir. 5.3 Hakem Heyeti, …'nın Hakem Heyeti önünde tahkim anlaşmasının oluşturulduğu MPC Koşulları ve Tahkim Yönetmeliğinden haberdar olmak için makul bir imkâna sahip olduğunu değerlendirmektedir. … Hakem Heyetine her iki sözleşmenin … e-postaların bir suretini sunmuştur …

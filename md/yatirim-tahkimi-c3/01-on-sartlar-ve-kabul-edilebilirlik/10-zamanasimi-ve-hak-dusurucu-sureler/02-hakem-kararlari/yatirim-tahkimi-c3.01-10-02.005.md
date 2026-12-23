@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "5/16"
-sira: "712-721"
+sira: "731-740"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-10-02.004.md"
 sonraki: "yatirim-tahkimi-c3.01-10-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 5/16 · sıra 712-721. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 5/16 · sıra 731-740. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Red Eagle Exploration Limited v. Republic of Colombia, ICSID Case No. ARB/18/12, Award of the Tribunal (February 28, 2024) \[İngilizce]
 

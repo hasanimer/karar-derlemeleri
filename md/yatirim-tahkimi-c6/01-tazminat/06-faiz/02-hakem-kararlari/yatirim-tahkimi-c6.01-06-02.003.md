@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "3/24"
-sira: "566-572"
+sira: "572-578"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c6.01-06-02.002.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 3/24 · sıra 566-572. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 3/24 · sıra 572-578. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Spentech Engineering Limited v. United Arab Emirates, ICSID Case No. ARB/24/16, Award of the Tribunal (July 28, 2025) \[İngilizce]
 

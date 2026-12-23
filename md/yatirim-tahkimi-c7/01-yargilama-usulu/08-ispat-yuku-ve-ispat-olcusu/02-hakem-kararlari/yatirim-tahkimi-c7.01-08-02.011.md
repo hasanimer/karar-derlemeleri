@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "11/17"
-sira: "1619-1627"
-karar_sayisi: 9
+sira: "1653-1662"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-08-02.010.md"
 sonraki: "yatirim-tahkimi-c7.01-08-02.012.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 11/17 · sıra 1619-1627. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 11/17 · sıra 1653-1662. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, LAUDO (July 25, 2017) \[İspanyolca]
 
@@ -64,7 +64,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 73\. It follows that matters that are decisive for purposes of establishing jurisdiction, such as whether a particular claimant qualifies as an investor or whether an investment falls under the protection of the relevant treaty, must be proven and decided at the jurisdictional stage. In the present instance, the burden of proof that all the jurisdictional requirements of the case are met, insofar as they are contested by the Respondent, lies with the Claimant. 6 HAS THE RESPONDENT CONSENTED TO ARBITRATION (JURISDICTION RATIONE VOLUNTATIS)? 6.1 The Respondent’s position …
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/
 

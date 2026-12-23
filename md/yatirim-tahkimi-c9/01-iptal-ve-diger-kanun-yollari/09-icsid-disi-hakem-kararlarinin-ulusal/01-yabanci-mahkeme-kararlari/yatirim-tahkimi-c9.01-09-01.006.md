@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-09-01"
 parca: "6/6"
-sira: "527-536"
+sira: "545-554"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c9.01-09-01.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › B. YABANCI MAHKEME KARARLARI · parça 6/6 · sıra 527-536. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › B. YABANCI MAHKEME KARARLARI · parça 6/6 · sıra 545-554. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## LLC Komstroy v. Republic of Moldova, United States District Court for the District of Columbia, Case No. 14-cv-01921 (CRC), Opinion and Order \[İngilizce]
 

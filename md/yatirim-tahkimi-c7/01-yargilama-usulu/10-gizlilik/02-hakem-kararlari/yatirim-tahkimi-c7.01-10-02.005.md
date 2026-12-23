@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "5/34"
-sira: "1786-1799"
+sira: "1823-1836"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-10-02.004.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 5/34 · sıra 1786-1799. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 5/34 · sıra 1823-1836. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Peteris Pildegovics and SIA North Star v. Kingdom of Norway, ICSID Case No. ARB/20/11, Procedural Order No. 4 – Redfern Schedule (June 11, 2025) \[İngilizce]
 

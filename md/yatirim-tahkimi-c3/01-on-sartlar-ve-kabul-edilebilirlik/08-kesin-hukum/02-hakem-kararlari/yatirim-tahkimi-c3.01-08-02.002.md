@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "2/8"
-sira: "607-612"
+sira: "626-631"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c3.01-08-02.001.md"
 sonraki: "yatirim-tahkimi-c3.01-08-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VIII. KESİN HÜKÜM › C. HAKEM KARARLARI · parça 2/8 · sıra 607-612. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VIII. KESİN HÜKÜM › C. HAKEM KARARLARI · parça 2/8 · sıra 626-631. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Hela Schwarz GmbH v. People's Republic of China, ICSID Case No. ARB/17/19, Award of the Tribunal (December 10, 2025) \[İngilizce]
 

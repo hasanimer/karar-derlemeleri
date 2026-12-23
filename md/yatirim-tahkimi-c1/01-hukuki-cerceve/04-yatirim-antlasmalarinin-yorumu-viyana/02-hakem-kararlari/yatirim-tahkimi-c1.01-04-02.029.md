@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "29/31"
-sira: "337-345"
-karar_sayisi: 9
+sira: "341-350"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c1.01-04-02.028.md"
 sonraki: "yatirim-tahkimi-c1.01-04-02.030.md"
 kaynak_pdf: "https://drive.google.com/file/d/1hHvLzE0zOpfCu3iBltAtdbHzATrCSiyU/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 29/31 · sıra 337-345. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 29/31 · sıra 341-350. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Phoenix Action Ltd v. Czech Republic, ICSID Case No. ARB/06/5, Award (April 15, 2009) \[İngilizce]
 
@@ -128,7 +128,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 381\. El Profesor Burke-White también manifestó en la audiencia que, a su entender, la carta de presentación del Tratado al Congreso Argentino no decía “que fue ni self-judging ni no self-judging….este documento no se refiere a este tema”. Este perito también explicó que si bien él no tenía pruebas acerca de los debates internos dentro del Gobierno argentino en cuanto a la intención del Tratado, si había tales pruebas respecto de la intención del Gobierno de los Estados Unidos, y que teniendo en cuenta la “naturaleza recíproca del Tratado nosotros entendemos que tenemos que analizar esta intención mutua y también la interpretación discrecional del artículo XI”. Sin embargo, esto es nuevamente una interpretación contextual que no parece reunir los requisitos estrictos de los Artículos 31 y 32 de la Convención de Viena sobre el Derecho de los Tratados respecto de la interpretación de los tratados a la luz de su contexto, o el recurso a medios de interpretación complementarios.
 
-**Industria Nacional de Alimentos, S.A. and Indalsa Perú, S.A. (formerly Empresas Lucchetti, S.A. and Lucchetti Perú, S.A.) v. Republic of Peru, ICSID Case No. ARB/03/4, Dissenting Opinion (Attached to the Decision on Annulment) (September 5, 2007) \[İngilizce]:**
+## Industria Nacional de Alimentos, S.A. and Indalsa Perú, S.A. (formerly Empresas Lucchetti, S.A. and Lucchetti Perú, S.A.) v. Republic of Peru, ICSID Case No. ARB/03/4, Dissenting Opinion (Attached to the Decision on Annulment) (September 5, 2007) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C225/DC684_En.pdf
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "25/50"
-sira: "1220-1225"
-karar_sayisi: 6
+sira: "1246-1252"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c7.01-07-02.024.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.026.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 25/50 · sıra 1220-1225. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 25/50 · sıra 1246-1252. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Procedural Order No. 14 (June 10, 2021) \[İngilizce]
 
@@ -137,7 +137,7 @@ DS21444_En.pdf
 
 106\. The Respondents announced BAPEX’s intention to file requests for production of documents. The Claimant objected that a phase for document production had not been provided in the agreed programme and was inadmissible. The Tribunal examined with the Parties whether document production could be organised without causing delay to the procedure, affording both Parties the opportunity for such production. It was agreed that document production requests and responses to them be exchanged during the period immediately following the November 2020 Hearing and that any unresolved issues on document production could then be decided by the Tribunal together with the Decision on Heads of Recoverable Loss.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

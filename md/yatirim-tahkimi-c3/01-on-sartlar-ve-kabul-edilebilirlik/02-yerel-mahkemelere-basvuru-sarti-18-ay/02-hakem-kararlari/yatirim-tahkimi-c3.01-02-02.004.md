@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "4/9"
-sira: "125-129"
+sira: "131-135"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c3.01-02-02.003.md"
 sonraki: "yatirim-tahkimi-c3.01-02-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 4/9 · sıra 125-129. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 4/9 · sıra 131-135. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Philip Morris Brands Sàrl, Philip Morris Products S.A. and Abal Hermanos S.A. v. Oriental Republic of Uruguay, ICSID Case No. ARB/10/7, Award of the Tribunal (July 8, 2016) \[İngilizce]
 

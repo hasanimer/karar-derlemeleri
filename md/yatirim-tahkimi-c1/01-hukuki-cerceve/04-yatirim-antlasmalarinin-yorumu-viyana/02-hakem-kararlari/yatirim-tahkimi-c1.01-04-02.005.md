@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "5/31"
-sira: "95-103"
-karar_sayisi: 9
+sira: "95-104"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c1.01-04-02.004.md"
 sonraki: "yatirim-tahkimi-c1.01-04-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1hHvLzE0zOpfCu3iBltAtdbHzATrCSiyU/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 5/31 · sıra 95-103. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 5/31 · sıra 95-104. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
 
@@ -82,7 +82,7 @@ DS20474_En.pdf
 
 26\. The Applicants also observe that there is agreement among annulment committees that interpretation of Article 52(1) should be made “in the light of Articles 31, 32, and 33 of the Vienna Convention on the Law of Treaties (“VCLT”)” and therefore “in good faith, in accordance with the ordinary meaning of the terms of the treaty in their context and in the light of its object and purpose.”
 
-**Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]:**
+## Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "8/25"
-sira: "194-204"
-karar_sayisi: 11
+sira: "205-216"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-02-02.007.md"
 sonraki: "yatirim-tahkimi-c7.01-02-02.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 8/25 · sıra 194-204. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 8/25 · sıra 205-216. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## BRIF TRES d.o.o. Beograd and BRIF-TC d.o.o. Beograd v. Republic of Serbia, ICSID Case No. ARB/20/12, Award (Excerpts) (January 30, 2023) \[İngilizce]
 
@@ -186,7 +186,7 @@ DS18489_En.pdf
 
 126\. Notwithstanding this broad authority to order provisional measures, analysis of prima facie jurisdiction for the purpose of deciding on a request for provisional measures cannot be entirely detached from the specific measures under consideration. As noted by the tribunal in Pugachev v. Russia, “Claimant must prove, not only that this Tribunal has prima facie jurisdiction over the general dispute, but also that it has prima facie jurisdiction for the requested interim measures.”
 
-**Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]:**
+## Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C8193/
 

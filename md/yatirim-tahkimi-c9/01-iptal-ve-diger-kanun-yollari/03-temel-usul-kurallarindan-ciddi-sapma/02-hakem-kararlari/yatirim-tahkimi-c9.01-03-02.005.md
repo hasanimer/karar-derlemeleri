@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "5/5"
-sira: "212-213"
-karar_sayisi: 2
+sira: "219-221"
+karar_sayisi: 3
 onceki: "yatirim-tahkimi-c9.01-03-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › III. TEMEL USUL KURALLARINDAN CİDDİ SAPMA › C. HAKEM KARARLARI · parça 5/5 · sıra 212-213. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › III. TEMEL USUL KURALLARINDAN CİDDİ SAPMA › C. HAKEM KARARLARI · parça 5/5 · sıra 219-221. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Compañía de Aguas del Aconquija S.A. and Vivendi Universal S.A. v. Argentine Republic, ICSID Case No. ARB/97/3, Decision on Annulment (July 3, 2002) \[İngilizce]
 
@@ -54,7 +54,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 17\. Under Article 52(1) of the ICSID Convention, "(1) Either party may request annulment of the award by an application in writing addressed to the Secretary-General on one or more of the following grounds: (a) that the Tribunal was not properly constituted; (b) that the Tribunal has manifestly exceeded its powers; (c) that there was corruption on the part of a member of the Tribunal; (d) that there has been a serious departure from a fundamental rule of procedure; or (e) that the award has failed to state the reasons on which it is based." These grounds for annulment are enumerated exhaustively. The Request for annulment is based on three of these grounds. The Applicant contends that the Tribunal has manifestly exceeded its powers (1.b), that there has been a serious departure from a fundamental rule of procedure (l.d), and that the Award has failed to state the reasons on which it is based (1.e).
 
-**Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]:**
+## Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C127/
 

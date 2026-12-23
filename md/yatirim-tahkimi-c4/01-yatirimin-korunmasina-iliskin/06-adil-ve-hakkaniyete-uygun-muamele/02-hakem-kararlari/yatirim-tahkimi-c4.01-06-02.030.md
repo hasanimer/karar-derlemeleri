@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "30/42"
-sira: "706-712"
+sira: "711-717"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c4.01-06-02.029.md"
 sonraki: "yatirim-tahkimi-c4.01-06-02.031.md"
@@ -19,21 +19,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 30/42 · sıra 706-712. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 30/42 · sıra 711-717. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
-## Sanum Investments Limited v. The Government of the Lao People’s Democratic Republic, PCA Case No. 2013-13, Award on Jurisdiction (December 13, 2013) \[İngilizce]
-
-Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw3322.pdf
-
-182\. The Claimant contests the Respondent’s attempt to restrict the term “protection” to “full protection and security.” It points out that the full protection and security standard obliges the State to provide the investor with access to justice, just as the fair and equitable treatment standard entitles the investor to have its claims adjudicated by an impartial decision maker.340 The Claimant further argues that this obligation gains particular significance when the investor brings claims for unfair treatment by the domestic courts; it is only by bringing its claims before an international tribunal that the investor will have access to the standard of justice required under the fair and equitable treatment standard.341 …
-
-…
-
-345\. Article 3(1) provides: Investments and activities associated with investments of investors of either Contracting State shall be accorded fair and equitable treatment and shall enjoy protection in the territory of the other Contracting State.
-
-346\. The Parties disagree as to whether the sentence “shall be accorded fair and equitable treatment and shall enjoy protection in the territory of the other Contracting State” refers to the standard of fair and equitable treatment and full protection and security or whether it extends to all protections provided in the Treaty, including access to international arbitration.
-
-**Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]:**
+## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC7836_En.pdf
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "2/11"
-sira: "236-242"
-karar_sayisi: 7
+sira: "243-250"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c8.01-03-02.001.md"
 sonraki: "yatirim-tahkimi-c8.01-03-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 2/11 · sıra 236-242. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 2/11 · sıra 243-250. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Decision on Annulment (November 6, 2025) \[İngilizce]
 
@@ -123,7 +123,7 @@ DS19725_Sp.pdf
 A falta de críticas técnicas a la delimitación establecida en la Resolución 2090, que podrían demostrar que se diseñó arbitrariamente, es difícil concluir que no se trató de una norma bona fide. El Tribunal no ha recibido ninguna prueba en este sentido. b). La Sentencia C-035 En subsidio, si la Sentencia C-035 fuera considerada como la medida que cristalizó la destrucción del valor del Contrato de Opción, se podría argumentar que es una “circunstancia extraordinaria” semejante a la falta de buena fe que la Corte Constitucional cambiara su opinión sobre el régimen transitorio en un corto período de 5 años. La Demandante ha alegado que se trataba de una medida arbitraria. La contradicción parecería existir cuando se observa que dicha sentencia declaró inconstitucional el régimen transitorio de la Ley 1753 por violar el principio de precaución, y esto se compara con la Sentencia C-366 pronunciada cinco años antes, donde la misma Corte Constitucional consideró que la Ley 1382 (incluido el mismo régimen transitorio) era una de las varias alternativas regulatorias del Congreso y no era “particularmente lesiv\[a] de los valores Anexo CL-037, Bear Creek Mining Corporation c.
 República del Perú, Caso CIADI No. ARB/14/21, Laudo, 30 de noviembre de 2017, ¶ 350. Bank Melli Iran y Bank Saderat Iran c. El Reino de Baréin, Caso CPA No. 2017-25, 9 de noviembre de 2021, ¶¶ 652-690. Pese a que este caso no fue presentado como autoridad legal por ninguna de las Partes, el Tribunal lo encuentra útil para dar apoyo a su análisis.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, award to Antin (May 30, 2024) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, award to Antin (May 30, 2024) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw1826832.pdf
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "8/11"
-sira: "280-284"
-karar_sayisi: 5
+sira: "290-296"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c8.01-03-02.007.md"
 sonraki: "yatirim-tahkimi-c8.01-03-02.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 8/11 · sıra 280-284. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 8/11 · sıra 290-296. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Capital Financial Holdings Luxembourg S.A. v. Republic of Cameroon, ICSID Case No. ARB/15/18, Decision (October 25, 2019) \[Fransızca]
 
@@ -31,7 +31,7 @@ DS12972_Fr.pdf
 République de Turquie, Affaire CIRDI ARB/11/28, Décision sur la Demande en annulation, 30 décembre 2015, ¶ 56 (CL-162) (« Tulip ») (« flagrant, clair ou facilement reconnaissable ») ; Ioan Micula, Viorel Micula et autres c. Roumanie, Affaire CIRDI ARB/05/20, Décision sur la Demande en annulation, 26 février 2016, ¶ 123 (CL-164) (« Micula») (« évident, flagrant, clair ou facilement reconnaissable ») ; Total, ¶ 173 ; Adem Dogan c. République du Turkménistan, Affaire CIRDI ARB/09/9, Décision sur la Demande en annulation, 15 janvier 2016, ¶ 103 (« Dogan ») (CL-163) ; Antoine Abou Lahoud et Leila Bounafeh-Abou Lahoud c. République démocratique du Congo, Affaire CIRDI ARB/10/4, Décision sur la Demande en annulation de la République démocratique du Congo, 29 mars 2016, ¶ 128 (RL-139) (« Lahoud »); TECO, ¶¶ 77, 181. (Traduction libre de l’anglais dans la Note d’information du CIRDI où il est aussi spécifié que le terme anglais « obvious » a été traduit par « flagrant» et le terme anglais « evident » a été traduit par « évident».) Wena, ¶ 25. Vivendi I, ¶ 86.
 V. aussi Libananco, ¶ 102 (« While the term “manifest” would in itself seem to correspond to “obvious” or “evident,” it follows from the very nature of annulment as an exceptional measure that it should not be resorted to unless the tribunal’s act or its failure to act has had, or at least may have had, serious consequences for a party »). V. par exemple les affaires citées dans la Note d’information du CIRDI, p. 66, note de bas de page 155 : Klöckner Industrie-Anlagen GmbH et autres c. République Unie du Cameroun et Société Camerounaise des Engrais, Affaire CIRDI ARB/81/2, Décision sur l’annulation, 3 mai 1985, ¶ 52(e) (CL-113) (« Klöckner I ») (« les réponses \[du Tribunal] semblent tenables et non pas arbitraires ») ; Vivendi I, ¶ 86 (« clairement susceptible de faire une différence pour le résultat ») (traduction libre de l’anglais par le CIRDI dans la Note d’information du CIRDI) ; Soufraki, ¶ 40 …
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 
@@ -39,7 +39,7 @@ DS12973_En.pdf
 
 51\. By email of 10 April 2019, the Respondent (i) opposed the introduction of the Award on the Merits in RREEF v. Spain into the record; and (ii) requested leave to introduce the Amicus Brief filed by the European Commission in the Micula v. The Government of Romania, U.S. District Court, District of Columbia, Case No. 1:17-cv-02332-APM pending before the United States District Court of Columbia (“Amicus Brief of the European Union in Micula v. Romania”).
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on the continuation of the provisional stay of enforcement of the award (October 21, 2019) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on the continuation of the provisional stay of enforcement of the award (October 21, 2019) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw10889.pdf
 

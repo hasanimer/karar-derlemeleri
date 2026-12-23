@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "23/34"
-sira: "1953-1964"
-karar_sayisi: 12
+sira: "1991-2003"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-10-02.022.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.024.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 23/34 · sıra 1953-1964. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 23/34 · sıra 1991-2003. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Alicia Grace and others v. United Mexican States, ICSID Case No. UNCT/18/4, Procedural Order No. 3 (April 26, 2019) \[İngilizce]
 
@@ -162,7 +162,7 @@ Any records of any nature whatsoever, including without limitation pleadings, me
 
 159\. The Tribunals considered the need for a confidentiality regime and appropriate modalities. They noted that confidential documents from these Arbitrations had found their way into the hands of a third person and were used to support claims by unrelated persons in court proceedings against the party having produced the documents. The Tribunals found this undesirable and disruptive to the present proceedings and noted that the Respondents themselves were prepared to make commitments with the objective of preventing such leaks in the future. As no solution other than that adopted by the Tribunals in Procedural Order No 15 and quoted above had been agreed or proposed, the Tribunals concluded that “protection by regulating access to Confidential Information must be provided in some form”. The Tribunals also noted that the Parties had been able to agree on a specific Confidentiality Undertaking for the Respondents’ expert.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-01"
 parca: "1/6"
-sira: "1281-1284"
-karar_sayisi: 4
+sira: "1289-1293"
+karar_sayisi: 5
 sonraki: "yatirim-tahkimi-c4.01-10-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 1/6 · sıra 1281-1284. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 1/6 · sıra 1289-1293. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## AES Corporation v. Argentine Republic, ICSID Case No. ARB/02/17, Award of the Tribunal (May 31, 2025) \[İngilizce]
 
@@ -81,7 +81,7 @@ The Respondent’s argument that, in effect, even the time specific aspects of t
 
 515\. In sum, for the reasons set out above, the Respondent made an unambiguous commitment that EP Wind Romania would be entitled to earn two GCs per MWh of electricity produced until 2017, and one GC per MWh of electricity produced between 2018 and 2028. (ii) Claimant’s Reliance on a Commitment Relating to the Number of GCs …
 
-**Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]:**
+## Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/
 

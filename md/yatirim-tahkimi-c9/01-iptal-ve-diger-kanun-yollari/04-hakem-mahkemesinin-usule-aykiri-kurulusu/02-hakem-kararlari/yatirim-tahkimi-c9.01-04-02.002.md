@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "2/3"
-sira: "229-238"
+sira: "237-246"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c9.01-04-02.001.md"
 sonraki: "yatirim-tahkimi-c9.01-04-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IV. HAKEM MAHKEMESİNİN USULE AYKIRI KURULUŞU › C. HAKEM KARARLARI · parça 2/3 · sıra 229-238. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IV. HAKEM MAHKEMESİNİN USULE AYKIRI KURULUŞU › C. HAKEM KARARLARI · parça 2/3 · sıra 237-246. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on Annulment (December 14, 2018) \[İngilizce]
 

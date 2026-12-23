@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-09-01"
 parca: "4/6"
-sira: "490-506"
+sira: "508-524"
 karar_sayisi: 17
 onceki: "yatirim-tahkimi-c9.01-09-01.003.md"
 sonraki: "yatirim-tahkimi-c9.01-09-01.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › B. YABANCI MAHKEME KARARLARI · parça 4/6 · sıra 490-506. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › B. YABANCI MAHKEME KARARLARI · parça 4/6 · sıra 508-524. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Foresight Luxembourg Solar 1 S.à r.l. and others v. Kingdom of Spain, 19 Civ. 3171 (ER), Opinion & Order of the United States District Court for the Southern District of New York (April 10, 2019) \[İngilizce]
 

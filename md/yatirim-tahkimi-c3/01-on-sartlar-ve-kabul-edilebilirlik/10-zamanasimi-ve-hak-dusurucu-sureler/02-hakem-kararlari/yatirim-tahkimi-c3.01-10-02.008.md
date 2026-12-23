@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "8/16"
-sira: "738-747"
-karar_sayisi: 10
+sira: "758-768"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c3.01-10-02.007.md"
 sonraki: "yatirim-tahkimi-c3.01-10-02.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 8/16 · sıra 738-747. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 8/16 · sıra 758-768. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Víctor Pey Casado and President Allende Foundation v. Republic of Chile, ICSID Case No. ARB/98/2, Decision on Annulment (January 8, 2020) \[İngilizce]
 
@@ -35,7 +35,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 219\. À titre de résultat intermédiaire, M. ... a été indemnisé au titre de la perte de ses biens personnels. Les tribunaux chiliens ont rejeté la demande de restitution de la rotative Goss au motif qu’elle était prescrite lorsqu’elle a été présentée en 1995, soit 20 ans après le Décret n° 165. Le tribunal de première instance n’a nié ni l’existence ni l’effet du Décret n° 165. M. ... a soutenu devant le tribunal que le décret était « entaché de nullité Réplique sur l’Annulation, para. 136. Voir Sentence Initiale, paras. 73 ss., 207, 447, 588 ss. Décision Initiale sur l’Annulation, para. 348. Sentence après Nouvel Examen, paras. 56 ss., 141 ss., 196 ss. Requête en Annulation, paras. 262 ss. ; Mémoire sur l’Annulation, paras. 681 ss. ; Réplique sur l’Annulation, paras. 116, 135 s. et ao ; Tr. Jour 1 (12 mars 2019), pp. 11 ss., 48 ss. Tr. Jour 3 (14 mars 2019), pp. 5, 73. Contre-Mémoire sur l’Annulation, para. 46. Jugement de la Première Chambre civile de Santiago, 28 juillet 2008 (C-282). 46 de droit public, imprescriptible \[et] incurable, qui provoque son inexistence juridique ».
 Cet argument a été contesté par l’État, qui a fait valoir que le décret avait été adopté conformément aux dispositions constitutionnelles alors applicables, ce qui avait eu pour conséquence que la demande de M. ... était prescrite. Le tribunal a rejeté l’argument de M. ..., au motif que sa demande était prescrite en calculant les délais applicables à compter de l’adoption du Décret n° 165. En ce qui concerne l’indemnisation au titre des actions confisquées dans les sociétés chiliennes, en particulier El Clarín, les Demanderesses ont engagé la présente instance et ont informé les autorités chiliennes par lettre du 24 juin 1999 qu’elles avaient exercé la clause d’option irrévocable (« fork inthe road ») en ce sens et qu’elles renonçaient à leur demande fondée sur la Loi chilienne d’indemnisation n° 19.568, en date du 23 juillet 1998.
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

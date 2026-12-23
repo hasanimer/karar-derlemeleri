@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-04-01"
 parca: "1/1"
-sira: "157-162"
+sira: "158-163"
 karar_sayisi: 6
 kaynak_pdf: "https://drive.google.com/file/d/1bb_hSdKXAqdOTI5S1gA4glPFd76Y_Xdw/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › IV. MÜCBİR SEBEP › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 157-162. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › IV. MÜCBİR SEBEP › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 158-163. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## RSM Production Corporation v. Freshfields Bruckhaus Deringer US LLP and others, United States Court of Appeals for the District of Columbia Circuit, No. 11-7101, Opinion (June 22, 2012) \[İngilizce]
 

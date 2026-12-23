@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "20/21"
-sira: "158-163"
+sira: "159-164"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-01-02.019.md"
 sonraki: "yatirim-tahkimi-c4.01-01-02.021.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 20/21 · sıra 158-163. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 20/21 · sıra 159-164. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Técnicas Medioambientales Tecmed, S.A. v. United Mexican States, ICSID Case No. ARB(AF)/00/2, Award of the Tribunal (May 29, 2003) \[İngilizce]
 

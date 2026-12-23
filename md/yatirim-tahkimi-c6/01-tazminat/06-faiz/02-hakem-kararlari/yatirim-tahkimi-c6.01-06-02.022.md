@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "22/24"
-sira: "716-724"
+sira: "727-735"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c6.01-06-02.021.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.023.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 22/24 · sıra 716-724. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 22/24 · sıra 727-735. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Continental Casualty Company v. Argentine Republic, ICSID Case No. ARB/03/9, Decision on Annulment (September 16, 2011) \[İngilizce]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "7/17"
-sira: "1578-1584"
-karar_sayisi: 7
+sira: "1609-1617"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-08-02.006.md"
 sonraki: "yatirim-tahkimi-c7.01-08-02.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 7/17 · sıra 1578-1584. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 7/17 · sıra 1609-1617. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (November 5, 2021) \[İngilizce]
 
@@ -113,7 +113,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 123\. However, the Tribunal also recalls that under Rule 34 of the ICSID Arbitration Rules applicable in this case, it is the judge of the probative value of any evidence adduced. Given the fact-intensive nature of determining de facto control, as the B-Mex tribunal observed, such determinations “will typically, and logically, present a greater evidentiary challenge.”115 As will be considered infra, the evidence in this case presents particular challenges of assessment. c. Elements of de facto control …
 
-**Albaniabeg Ambient Sh.p.k, M. Angelo Novelli and Costruzioni S.r.l. v. Republic of Albania, ICSID Case No. ARB/14/26, Decision on the applicants’ request for the continuation of the provisional stay of enforcement of the award (August 10, 2021) \[İngilizce]:**
+## Albaniabeg Ambient Sh.p.k, M. Angelo Novelli and Costruzioni S.r.l. v. Republic of Albania, ICSID Case No. ARB/14/26, Decision on the applicants’ request for the continuation of the provisional stay of enforcement of the award (August 10, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw170017.pdf
 
@@ -125,7 +125,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 95\. As to the standard of proof, there is also some common ground between the Parties that there is no presumption in favour of granting a stay of enforcement. The Claimants accept, as explained by the ad hoc Committee in Cube Infrastructure v. Spain, that:163 … in assessing the circumstances asserted by each of the Parties, and in determining the appropriate standard of proof, there is no effective presumption either in favour or against continuation of a stay. Rather, and consistent with the view expressed by other, in particular more recent ad hoc Committees, the Committee must consider the specific facts and evidence relied on by Spain, and in so far as relevant by Cube and Demeter, whereby “the circumstances must be specific, and allegations of 161 RLA-0148, Sempra Energy v. Argentina, para. 27 162 See for example, RLA-0144, Kardassopoulos v. Georgia, para. 26; RLA-0149, Burlington v. Ecuador, para. 75; RLA-0148, Sempra Energy v. Argentina, para. 27. 163 Rejoinder to Opposition, para. 50; RLA-0139, Cube Infrastructure v. Spain, para. 127. 38 harm must be substantiated by ‘specific evidence and data’ that give rise to a ‘particularized fear of harm’”.
 
-**ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the continuation of the provisional stay of enforcement of the award (July 9, 2021) \[İngilizce]:**
+## ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the continuation of the provisional stay of enforcement of the award (July 9, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/180295.pdf
 

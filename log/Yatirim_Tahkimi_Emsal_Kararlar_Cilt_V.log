@@ -98,6 +98,7 @@ Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başl�
 725	4	ALT	0	*Asıl metin (İspanyolca*)
 733	4	KUNYE	7	Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Award of the Tribunal (July 21, 2017) \[İngilizce]
 743	4	ALT	0	*Asıl metin (İspanyolca*)
+755	0	KUNYE	7	BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]
 763	4	KUNYE	7	Eli Lilly and Company v. Canada, ICSID Case No. UNCT/14/2, Final Award (March 16, 2017) \[İngilizce]
 779	4	KUNYE	7	Garanti Koza LLP v. Turkmenistan, ICSID Case No. ARB/11/20, Award (December 19, 2016) \[İngilizce]
 793	4	KUNYE	7	Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
@@ -271,6 +272,7 @@ Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başl�
 2883	4	KUNYE	7	Windstream Energy LLC v. Government of Canada, PCA Case No. 2013-22, Award (September 27, 2016) \[İngilizce]
 2889	4	KUNYE	7	Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Decision on Remaining Issues of Jurisdiction and on Liability (September 12, 2014) \[İngilizce]
 2897	4	ALT	0	*Asıl metin (İspanyolca*)
+2907	0	KUNYE	7	Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]
 2915	4	KUNYE	7	Niko Resources (Bangladesh) Ltd. v. Bangladesh Petroleum Exploration & Production Company Limited ("Bapex"), ICSID Case No. ARB/10/11, Decision on the Payment Claim (September 11, 2014) \[İngilizce]
 2923	4	KUNYE	7	Convial Callao S.A. and CCI - Compañía de Concesiones de Infraestructura S.A. v. Republic of Peru, ICSID Case No. ARB/10/2, LAUDO FINAL (May 21, 2013) \[İspanyolca]
 2933	4	KUNYE	7	Elsamex, S.A. v. Republic of Honduras, ICSID Case No. ARB/09/4, Award (November 16, 2012) \[İspanyolca]
@@ -385,13 +387,14 @@ Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başl�
 4281	4	KUNYE	7	Saluka Investments B.V. v. The Czech Republic, Partial Award (June 7, 2000) \[İngilizce]
 4299	4	KUNYE	7	Southern Pacific Properties (Middle East) Limited v. Arab Republic of Egypt, ICSID Case No. ARB/84/3, Award of the Tribunal (May 20, 1992) \[İngilizce]
 4305	4	KUNYE	7	Amco Asia Corporation and others v. Republic of Indonesia, ICSID Case No. ARB/81/1, Decision on Jurisdiction (May 10, 1988) \[İngilizce]
+4319	0	KUNYE	7	Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]
 4333	4	KUNYE	7	Anglo American PLC v. Bolivarian Republic of Venezuela, ICSID Case No. ARB(AF)/14/1, Award of the Tribunal \[İngilizce]
 4353	4	KUNYE	7	Gardabani Holdings B.V. and Silk Road Holdings B.V. v. Georgia, ICSID Case No. ARB/17/29, Dissenting Opinion of Arbitrator Zachary Douglas \[İngilizce]
 === yapi
 kod: yatirim-tahkimi-c5
-KONU: 15  KUNYE: 274  ALT: 74  GOVDE: 0
+KONU: 15  KUNYE: 277  ALT: 74  GOVDE: 0
 metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 1
-dosya: 37  bayt: 1236742  en büyük dosya: 40484
-tür: yabanci=274
+dosya: 37  bayt: 1236736  en büyük dosya: 40484
+tür: yabanci=277
 bayrak: (yok)
 KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "1/2"
-sira: "346-357"
+sira: "360-371"
 karar_sayisi: 12
 sonraki: "yatirim-tahkimi-c9.01-07-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VII. KARARIN YENİDEN İNCELENMESİ (REVISION) › C. HAKEM KARARLARI · parça 1/2 · sıra 346-357. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VII. KARARIN YENİDEN İNCELENMESİ (REVISION) › C. HAKEM KARARLARI · parça 1/2 · sıra 360-371. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Espíritu Santo Holdings, LP and L1bre Holding, LLC v. United Mexican States, ICSID Case No. ARB/20/13, Procedural Order No. 2 (November 11, 2026) \[İngilizce]
 

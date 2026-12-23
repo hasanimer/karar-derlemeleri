@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "13/16"
-sira: "352-361"
-karar_sayisi: 10
+sira: "366-376"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c3.01-05-02.012.md"
 sonraki: "yatirim-tahkimi-c3.01-05-02.014.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 13/16 · sıra 352-361. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 13/16 · sıra 366-376. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Fraport AG Frankfurt Airport Services Worldwide v. Republic of the Philippines, ICSID Case No. ARB/11/12, AWARD (December 10, 2014) \[İngilizce]
 
@@ -65,7 +65,7 @@ Reply, ¶¶ 573 et seq. 196 Memorial, ¶ 503. 197 Memorial, ¶ 504. 198 Claimant
 441\. In summary, Claimant has not established that the Fidesz Government adopted a general policy against the realization of the Project in Hungary. However, Claimant has submitted conclusive evidence that the Fidesz Government was opposed to the implementation of the Project at Sukoró based on its new environmental and touristic policies. In the Tribunal’s view, after the Project Sponsors had certified Sukoró as the Project site, these new environmental and touristic policies constituted a public policy reason behind the termination of the Concession Contract because, as clearly stated in the – unanimously approved – Proposal for the revocation of Special Project Status, the new Government had determined that, “based on environmental and touristic consid- 521 Exhibit R-150. See ¶ 409 above. 522 Nagy, ¶ 31. 523 Exhibit R-156. See ¶ 410 above. 524 Fellegi II, ¶ 12. See ¶ 404 above. 525 Nagy, ¶ 13. See ¶ 406 above. Award Page -114- ICSID Case No. ARB/11/22 erations, \[the Project] shall not be implemented at Sukoró.”526 This would be sufficient to conclude that Respondent acted in its sovereign capacity when it terminated the Concession Contract.
 In addition, as stated before, the corruption concerns (although never proven) may also have played a role in the Government’s decision to terminate the Concession Contract, and if so, would also constitute a public policy reason for the contractual termination.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

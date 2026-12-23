@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "25/34"
-sira: "1978-1989"
-karar_sayisi: 12
+sira: "2018-2030"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-10-02.024.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.026.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 25/34 · sıra 1978-1989. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 25/34 · sıra 2018-2030. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Pawlowski AG and Project Sever s.r.o. v. Czech Republic, ICSID Case No. ARB/17/11, Procedural Order No. 2 (July 14, 2018) \[İngilizce]
 
@@ -120,7 +120,7 @@ DS11671_En.pdf
 12\. Thus, in reaching the decisions contained in this Order, the Tribunal has considered, where appropriate, Article 9.2 of the IBA Rules on the Taking of Evidence in International Arbitration, which provides: The Arbitral Tribunal shall, at the request of a Party or on its own motion, exclude from evidence or production any Document, statement, oral testimony or inspection for any of the following reasons: (a) lack of sufficient relevance to the case or materiality to its outcome; (b) legal impediment or privilege under the legal or ethical rules determined by the Arbitral Tribunal to be applicable; (c) unreasonable burden to produce the requested evidence; (d) loss or destruction of the Document that has been shown with reasonable likelihood to have occurred; (e) grounds of commercial or technical confidentiality that the Arbitral Tribunal determines to be compelling;
 (f) grounds of special political or institutional sensitivity (including evidence that has been classified as secret by a government or a public international institution) that the Arbitral Tribunal determines to be compelling; or (g) considerations of procedural economy, proportionality, fairness or equality of the Parties that the Arbitral Tribunal determines to be compelling.
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Procedural Order No. 2 (May 22, 2018) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Procedural Order No. 2 (May 22, 2018) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

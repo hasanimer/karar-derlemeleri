@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "5/6"
-sira: "262-269"
+sira: "267-274"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c2.01-03-02.004.md"
 sonraki: "yatirim-tahkimi-c2.01-03-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 5/6 · sıra 262-269. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 5/6 · sıra 267-274. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## EuroGas Inc. and Belmont Resources Inc. v. Slovak Republic, ICSID Case No. ARB/14/14, Award of the Tribunal (August 18, 2017) \[İngilizce]
 

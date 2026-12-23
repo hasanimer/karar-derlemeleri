@@ -9,7 +9,7 @@ karar_sayisi: 1695
 dosya_sayisi: 186
 kaynak_pdf: "https://drive.google.com/file/d/1FgSRuq9ovEgCQ2P0JlVCMtm6k12sOzdh/view"
 paylasim: "https://x.com/hakandimdik/status/2132112414170661069"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

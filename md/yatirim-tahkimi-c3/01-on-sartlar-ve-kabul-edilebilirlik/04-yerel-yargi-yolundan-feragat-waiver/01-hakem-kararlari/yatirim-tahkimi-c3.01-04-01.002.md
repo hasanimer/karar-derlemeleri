@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-01"
 parca: "2/6"
-sira: "205-217"
+sira: "212-224"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c3.01-04-01.001.md"
 sonraki: "yatirim-tahkimi-c3.01-04-01.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 2/6 · sıra 205-217. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 2/6 · sıra 212-224. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Vercara, LLC (formerly Security Services, LLC, formerly Neustar, Inc.) v. Republic of Colombia, ICSID Case No. ARB/20/7, Award of the Tribunal (September 20, 2024) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "1/3"
-sira: "443-452"
+sira: "463-472"
 karar_sayisi: 10
 sonraki: "yatirim-tahkimi-c7.01-04-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IV. ÜÇÜNCÜ KİŞİ FİNANSMANI › C. HAKEM KARARLARI · parça 1/3 · sıra 443-452. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IV. ÜÇÜNCÜ KİŞİ FİNANSMANI › C. HAKEM KARARLARI · parça 1/3 · sıra 463-472. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Lotus Proje Akaryakıt Enerji Madencilik Telekominikasyon İnşaat Sanayi Taah. Ve Tic. A.Ş. v. Turkmenistan, ICSID Case No. ARB/24/13, Order of Discontinuance (April 14, 2026) \[İngilizce]
 

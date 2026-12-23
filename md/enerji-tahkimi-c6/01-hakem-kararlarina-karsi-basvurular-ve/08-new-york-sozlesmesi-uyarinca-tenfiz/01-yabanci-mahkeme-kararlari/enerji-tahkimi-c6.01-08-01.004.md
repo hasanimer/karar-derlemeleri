@@ -1,0 +1,55 @@
+---
+derleme: "Enerji Tahkimine İlişkin Emsal Kararlar — Cilt VI"
+kod: enerji-tahkimi-c6
+surum: "Cilt VI"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "§6. HAKEM KARARLARINA KARŞI BAŞVURULAR VE TENFİZ"
+  - "VIII. NEW YORK SÖZLEŞMESİ UYARINCA TENFİZ"
+  - "B. YABANCI MAHKEME KARARLARI"
+bolum: "01-08-01"
+parca: "4/4"
+sira: "285-286"
+karar_sayisi: 2
+onceki: "enerji-tahkimi-c6.01-08-01.003.md"
+kaynak_pdf: "https://drive.google.com/file/d/1EAQD31cgwb2nizJNA7-vbQzNTPpJcOny/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# B. YABANCI MAHKEME KARARLARI
+
+> Av. Hakan Dimdik, "Enerji Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. HAKEM KARARLARINA KARŞI BAŞVURULAR VE TENFİZ › VIII. NEW YORK SÖZLEŞMESİ UYARINCA TENFİZ › B. YABANCI MAHKEME KARARLARI · parça 4/4 · sıra 285-286. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+## Hulley Enterprises Ltd. and others v. The Russian Federation, United States District Court for the District of Columbia, Civil Action No. 14-1996 (BAH), Memorandum and Order \[İngilizce]
+
+Resmî kaynakta arama: https://www.courtlistener.com/?q=%2214-
+
+1996%22&type=o&court=dcd
+
+When the most recent stay was lifted, the parties submitted supplemental briefing in support or opposition to respondent’s motion to dismiss for lack of subject matter jurisdiction, which motion asserted foreign sovereign immunity not exempted under the Foreign Sovereign Immunities Act (“FSIA”), 28 U.S.C. § 1602 et seq., and inapplicability of the Convention on the Recognition and Enforcement of Foreign Arbitral Awards of June 10, 1958 (“New York Convention”) to support the exercise of jurisdiction. See id. at \*1, 8. Respondent’s motion to dismiss was denied in November 2023, because the Court determined that the FSIA’s arbitration exception, see 28 U.S.C. § 1605(a)(6), applied and that the awards satisfied the prerequisites for the exercise of jurisdiction under the New York Convention. Id. at \*12, 28. Specifically, respondent failed to “persuasively rebut\[] the record evidence” demonstrating satisfaction of “the first prerequisite to meet the FSIA’s arbitration exception—i.e., establishing ‘the existence of an arbitration agreement.’” Id. at \*12 (quoting LLC SPC Stileks v. Republic of Moldova, 985 F.3d 871, 877 (D.C. Cir. 2021)).
+In making that determination, the Court expressed that, because the parties “chose to delegate questions related to jurisdiction under the ECT to the \[arbitral] \[t]ribunal,” that “\[t]ribunal’s determination that an arbitration agreement existed here is binding on this Court” and “\[d]e novo review is unnecessary.” Id. at \*12, 17.
+
+…
+
+Shareholders’ argument that the balance should instead tilt in their favor relies heavily on Landis, Belize, and the D.C. Circuit’s decision in Dellinger v. Mitchell, 442 F.2d 782 (D.C. Cir. 1971). See Shareholders’ Resp. at 3-7; Shareholders’ Reply at 3-4. Unlike in Landis and Belize, however, where proceedings were stayed pending non-binding resolution of similar issues in another district court or a foreign court, see Landis, 299 U.S. at 250-53; Belize, 688 F.3d at 727, the instant stay serves judicial economy by awaiting binding authority from the D.C. Circuit, which appears poised to address the legal question at the heart of respondent’s jurisdictional challenge— i.e., “whether, under Article 45(1) of the Energy Charter Treaty, provisional application of the Treaty is inconsistent with Russia’s constitution, laws, or regulations, particularly in light of the Russian Constitutional Court’s 2020 Clarification,” Per Curiam Order, Yukos, No. 25-7097, ECF No. 2174448 (D.C. Cir. May 21, 2026)—or to provide guidance on the applicability of issue preclusion in the context of this case, see Brief for United States as Amicus Curiae, Yukos, No. 25-7097, ECF No. 2184040 (D.C. Cir.
+July 20, 2026). Dellinger is also inapposite as it concerned a stay of a civil matter pending “final termination in the trial and appellate courts, including the United States Supreme Court, of all issues” in a related criminal case, 442 F.2d at 785 (citation omitted), without consideration of the fact that those appeals “may go on for years,” id. at 786, or the fact that the resolution of the issues in the criminal case “pending in another circuit” “would not be res judicata,” id. at 787. The likelihood that the D.C. Circuit will authoritatively resolve in Yukos the complex and novel questions pending before this Court in mere months puts far greater weight on the side of judicial economy than did the potential resolution of similar issues by courts of persuasive authority in Landis, Belize, and Dellinger. As for Shareholders’ argument that “any hope for ‘judicial economy’ is speculative at best” because “\[t]here is no guarantee that the D.C.
+Circuit’s opinion in \[Yukos] will resolve” those legal questions, Shareholders’ Resp. at 15, “a stay of the proceedings in one case is justifiable even where the parallel proceedings ‘may not settle every question of fact and law,’ but would settle some outstanding issues and simplify others,” Bridgeport Hosp. v. Sebelius, No. 09-cv-1344 (RWR), 2011 WL 862250, at \*1 (D.D.C. Mar. 10, 2011) (quoting Landis, 299 U.S. at 256). To be sure, as Shareholders’ observe, see Shareholders’ Resp. at 4, 8, the Supreme Court has cautioned that “\[o]nly in rare circumstances will a litigant in one cause be compelled to stand aside while a litigant in another settles the rule of law that will define the rights of both,” Landis, 299 U.S. at 255. Yet, regardless of whether these proceedings are stayed, a decision from the D.C. Circuit in Yukos regarding the jurisdictional question or the applicability of issue preclusion will “settle\[] the rule of law that will define the rights” of the parties here. Id.
+Thus, by entering a stay, the possibility is avoided that the Yukos decision would undercut an analysis of those same questions in this case and require subsequent motions for reconsideration or, if this case were on appeal, remand for renewed consideration. “These myriad considerations amply demonstrate that issuance of a stay would avoid potentially ‘fractured and disorderly’ and unnecessary litigation and best preserve judicial and parties’ resources.” Hulley I, 211 F. Supp. 3d at 285 (citation omitted).1 Shareholders alternatively request, if a stay is granted, that the Russian ... be ordered “to post security in the amount of $10.6 billion.” Shareholders’ Resp. at 17.
+As previously held in this case, however, “the authority and mechanisms to order the Russian ... to post security in the vast amount of billions of dollars, faces a significant obstacle when this Court has not resolved threshold jurisdictional issues under the FSIA or New York Convention,” and Shareholders’ “reliance on the New York Convention provision expressly authorizing a stay with posting of a bond is not applicable here since the Court is relying on its inherent authority to control its docket by issuing \[the instant] stay.” Hulley II, 502 F. Supp. 3d at 164 (citation omitted). Courts “generally have not required foreign sovereigns to post security because they are presumably solvent,” and Shareholders’ “contention that this presumption should not apply to the Russian ... because of its alleged failure to pay awards or sanctions in other cases is not so extreme as to warrant disregarding existing precedent.” Id. (internal quotation marks and citations omitted).
+
+Accordingly, upon consideration of Shareholders’ Motion to Expedite, ECF No. 324, Shareholders’ Response to Order to Show Cause, ECF No. 328, Respondent’s Response to Order Since the case is temporarily stayed and the reasons provided by Shareholders in support of their request to expedite proceedings mirror their reasons for opposing the stay, see Shareholders’’ Mot. to Expedite, Shareholders’ motion to expedite is denied as moot.
+
+## Novenergia II – Energy & Environment (SCA) v. Kingdom of Spain, United States District Court for the District of Columbia, Civil Action No. 18-cv-01148 (TSC), Memorandum Opinion \[İngilizce]
+
+Resmî kaynakta arama: https://www.courtlistener.com/?q=%2218-cv-
+
+01148%22&type=o&court=dcd
+
+The parties address whether a stay is warranted under the New York Convention, which permits staying actions to confirm arbitral awards while set-aside proceedings are ongoing in the originating country. New York Convention, art. VI, Jun. 7, 1959, 330 U.N.T.S. 38. A stay under the New York Convention would first require the court to determine jurisdiction, and here, jurisdiction turns on one of the ultimate issues—whether an agreement to arbitrate exists. Because the court has not yet ruled on this issue, its authority to issue a stay arises under its inherent powers. See Hulley Enters. Ltd., 211 F. Supp. 3d at 286 (issuing a stay under the court’s inherent powers before deciding subject-matter jurisdiction).
+
+However, the test for determining whether a stay is warranted under the New York Convention articulated in Europcar Italia, S.p.A. v. Maiellano Tours, Inc., 156 F.3d 310, 317 (2d Cir. 1998) is instructive. The widely-accepted Europcar test is on all fours with this case: whether to issue a stay when a foreign proceeding is ongoing in a foreign arbitral award matter. See Hulley Enters. Ltd., 211 F. Supp. 3d at 286–87 (finding the Europcar factors “apply forcefully” to parallel foreign proceedings). Therefore, the court will evaluate whether a stay is warranted under both its inherent authority and the Europcar factors.
+
+…
+
+In sum, Spain has met its burden to show a “pressing need” for a stay pending the outcome of the set aside proceedings in Sweden. However, in an effort to ensure that the proceedings are not unduly delayed, by separate order, the court will provide for prompt and regular review of the ongoing proceedings before the Svea Court of Appeal and, if Novenergia prevails in those proceedings, will promptly address the merits in this case. C. Adequate Security Novenergia argues that any stay should be conditioned on Spain posting bond for the full amount of the final award plus interest, pursuant to Article VI of the New York Convention. (Pet. Br. at 45.) As explained above, the court has not determined whether it has jurisdiction under the New York Convention, and therefore cannot order security under the Convention. Further, courts in this Circuit generally have not required foreign sovereigns to post security because they are “presumably . . . solvent and will comply with legitimate orders issued by courts in this country or in \[their home jurisdiction.]” DRC, Inc. v. Republic of Honduras, 774 F. Supp. 2d 66, 76 (D.D.C. 2011); see also Getma Int’l, 142 F. Supp. 3d at n.10; cf.
+Stati, 199 F. Supp. 3d at n.7 (not imposing security because parties anticipated relatively short stay). Therefore, at this time, the court will not require Spain to post bond.

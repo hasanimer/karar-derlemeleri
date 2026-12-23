@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "6/7"
-sira: "315-325"
-karar_sayisi: 11
+sira: "328-339"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c9.01-05-02.005.md"
 sonraki: "yatirim-tahkimi-c9.01-05-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 6/7 · sıra 315-325. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 6/7 · sıra 328-339. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Venezuela Holdings B.V. and others v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/27, Decision on Annulment (March 9, 2017) \[İngilizce]
 
@@ -188,7 +188,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 5\. Par la même correspondance, les Parties ont été notifiées, en application de l’article 52(5) de la Convention CIRDI et de l’article 54(2) du Règlement d’arbitrage, de la décision du Secrétaire général de suspendre à titre provisoire l’exécution de la Sentence.
 
-**Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Decision on the Request to Modify the Decision on the Stay of Enforcement of the Award (September 23, 2014) \[İngilizce]:**
+## Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Decision on the Request to Modify the Decision on the Stay of Enforcement of the Award (September 23, 2014) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C80/DC4892_En.pdf
 

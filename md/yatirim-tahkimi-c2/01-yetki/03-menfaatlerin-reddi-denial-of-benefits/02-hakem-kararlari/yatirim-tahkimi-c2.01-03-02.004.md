@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "4/6"
-sira: "251-261"
+sira: "256-266"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c2.01-03-02.003.md"
 sonraki: "yatirim-tahkimi-c2.01-03-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 4/6 · sıra 251-261. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 4/6 · sıra 256-266. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Aris Mining Corporation (formerly known as GCM Mining Corp. and Gran Colombia Gold Corp.) v. Republic of Colombia, ICSID Case No. ARB/18/23, Decision on the Bifurcated Jurisdictional Issue (November 23, 2020) \[İngilizce]
 

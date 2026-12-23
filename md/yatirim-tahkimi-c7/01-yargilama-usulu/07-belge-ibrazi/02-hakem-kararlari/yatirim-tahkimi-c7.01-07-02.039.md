@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "39/50"
-sira: "1381-1388"
+sira: "1411-1418"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c7.01-07-02.038.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.040.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 39/50 · sıra 1381-1388. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 39/50 · sıra 1411-1418. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Kristian Almås and Geir Almås v. The Republic of Poland, PCA Case No. 2015-13, Award (June 27, 2016) \[İngilizce]
 

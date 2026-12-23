@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "5/7"
-sira: "416-423"
-karar_sayisi: 8
+sira: "432-440"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c9.01-08-02.004.md"
 sonraki: "yatirim-tahkimi-c9.01-08-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,25 +19,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 5/7 · sıra 416-423. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 5/7 · sıra 432-440. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
-## Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Decision on Annulment (May 29, 2019) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C520/
-
-DS12192_En.pdf
-
-225\. The Claimants contend that Argentina had the remedy for this issue: it could have sought a supplementary decision under Article 49(2) of the ICSID Convention and Arbitration Rule 49, but it chose not to avail itself of that remedy, and it cannot now seek annulment under those same grounds here. c.The Committee’s Analysis …
-
-### *Asıl metin (İspanyolca*)
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C520/
-
-DS12192_Sp.pdf
-
-225\. Las Demandantes sostienen que Argentina contaba con un recurso para esta cuestión: podía haber procurado obtener una decisión suplementaria con arreglo al Artículo 49(2) del Convenio del CIADI, y la Regla 49 de las Reglas de Arbitraje del CIADI, pero optó por no hacer uso de ese recurso, y ahora no puede pretender la anulación bajo esas mismas causales en el marco del presente procedimiento. c.El Análisis del Comité
-
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on Rectification of the Award (January 29, 2019) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on Rectification of the Award (January 29, 2019) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw10891.pdf
 
@@ -201,3 +185,23 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 108\. Para concluir, el Tribunal opina que una decisión preliminar a un laudo CIADI (que no sea una resolución procesal o una decisión sobre medidas provisionales) no tiene efectos de cosa juzgada hasta tanto se incorpore en el laudo con arreglo al Artículo 48(3) del Convenio, pero no obstante obliga tanto a las partes como al tribunal. Por lo tanto, esas decisiones pueden reconsiderarse sólo en circunstancias excepcionales y muy limitadas. En ausencia de cualquier regla específica en el marco del CIADI, el enfoque más razonable consiste en aplicar por analogía el criterio de revisión dispuesto en el Artículo 51 del Convenio. Esto se debe principalmente a que, conforme al Artículo 51, en principio la facultad de revisión se le confía al tribunal que emitió la decisión litigiosa. Por el contrario, no parece apropiado recurrir al Artículo 52 por analogía, ya que la facultad de anular laudos recae en un órgano distinto del tribunal que emitió la decisión. Por ende, una analogía con las causales del Artículo 52 perturbaría la asignación de facultades dispuesta por el Convenio CIADI.
 Asimismo, consideraciones relativas a la eficacia del proceso de arreglo de diferencias y a la capacidad de gestión del procedimiento requieren la aplicación de límites estrictos de modo de evitar abrir las compuertas de las solicitudes de reconsideración.
+
+## Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Decision on Annulment (December 27, 2016) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C961/DC9692_En.pdf
+
+114\. However, the Applicant had not requested a rectification in accordance with Article 49 ICSID Convention but a revision of the Award in accordance with Article 51 of the ICSID Convention, based on the fact that it had discovered, after the Award was rendered, that “the Tribunal’s determination of the final amount of compensation was based on an error in its review of the presentation of the Tidewater Parties’ expert.” In hindsight, Venezuela’s strategy not to seek a rectification seems understandable. It would not have led to the expected result, since the Tribunal has voluntarily corrected its ‘clerical error’ without any consequences for the outcome of the dispute.
+
+…
+
+119\. Therefore, the admissibility of either remedy depends on different prerequisites that are of equal value. They do not overlap and they do not exclude each other. The aggrieved party is free to pursue either or both remedies independently as long as the specific prerequisites are met. The fact that Venezuela lost its Revision Request does not de-legitimize its efforts to pursue the remedy of annulment.
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C961/DC9692_Sp.pdf
+
+114\. Sin embargo, la Solicitante no ha pedido una rectificación de conformidad con el Artículo 49 del Convenio CIADI, sino una revisión del Laudo con arreglo al Artículo 51 del Convenio CIADI, en función del hecho de que había descubierto, luego del dictado del Laudo, que “la determinación por parte del Tribunal del monto definitivo en concepto de indemnización se basaba en un error en su revisión de la presentación del perito de las Partes Tidewater.” En retrospectiva, la estrategia de Venezuela de no solicitar una rectificación parece comprensible. No habría derivado en el resultado esperado, en tanto el Tribunal ha corregido voluntariamente su ‘error material’ sin consecuencias para el resultado de la controversia.
+
+…
+
+119\. En consecuencia, la admisibilidad de cualquiera de los dos recursos depende de distintos prerrequisitos que tienen igual valor. No se superponen y no se excluyen entre sí. La parte damnificada tiene la libertad de perseguir cualquiera de los dos recursos o ambos de manera independiente siempre que se cumplan los prerrequisitos específicos. El hecho de que Venezuela no prosperara en su Solicitud de Revisión no deslegitima sus esfuerzos para perseguir el recurso de anulación.

@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-09-01"
 parca: "2/6"
-sira: "457-471"
+sira: "475-489"
 karar_sayisi: 15
 onceki: "yatirim-tahkimi-c9.01-09-01.001.md"
 sonraki: "yatirim-tahkimi-c9.01-09-01.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › B. YABANCI MAHKEME KARARLARI · parça 2/6 · sıra 457-471. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › B. YABANCI MAHKEME KARARLARI · parça 2/6 · sıra 475-489. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Operafund Eco-Invest Sicav PLC and another v. Kingdom of Spain, High Court of Justice of England and Wales (Commercial Court), \[2024] EWHC 82 (Comm), Judgment (January 25, 2024) \[İngilizce]
 

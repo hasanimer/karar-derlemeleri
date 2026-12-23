@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-01"
 parca: "3/6"
-sira: "218-225"
+sira: "225-232"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c3.01-04-01.002.md"
 sonraki: "yatirim-tahkimi-c3.01-04-01.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 3/6 · sıra 218-225. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 3/6 · sıra 225-232. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## William Ralph Clayton, William Richard Clayton, Douglas Clayton, Daniel Clayton and Bilcon of Delaware Inc. v. Government of Canada, PCA Case No. 2009-04, Award on Damages (January 10, 2019) \[İngilizce]
 

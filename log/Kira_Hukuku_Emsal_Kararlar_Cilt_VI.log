@@ -1,0 +1,52 @@
+Dosya        : Kira_Hukuku_Emsal_Kararlar_Cilt_VI.pdf
+Sayfa        : 672 (incelenen: 4–672) | Üretici: LibreOffice 24.2 | Başlık: Kira Hukukuna İlişkin Emsal Kararlar - Cilt VI
+Metin        : sayfa başına ortanca 3196 karakter; yalnız görselden oluşan sayfa: 0/669
+Yer imi      : 40 (ilki s. 4: ÜÇÜNCÜ BÖLÜM: KİRA YARGILAMASI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×669
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.4: ÜÇÜNCÜ BÖLÜM: KİRA YARGILAMASI
+      13b → 2 [yer imi] |      6 | s.4: §1. GÖREV
+      12b → 3 [yer imi] |     32 | s.4: I. KİRA SÖZLEŞMESİNİN TÜRÜNE, KİRA SÖZLEŞMESİNİN TİCARÎ İŞ V
+    11.5b → 4 [yer imi] |   1612 | s.4: Yargıtay 3. HD 2025/5082 K.:
+Paragraf     : satır sonu boşluk %90, sağ kenara dayanan %90 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 4 )
+Yazıldı      : ara/Kira_Hukuku_Emsal_Kararlar_Cilt_VI/Kira_Hukuku_Emsal_Kararlar_Cilt_VI.md (2.3 MB)
+Sayfa aralığı: 4–672
+Başlıklar    : h1: 1, h2: 6, h3: 26, h4: 1594 | paragraf: 2503 | liste maddesi: 0 | aralıktaki yer imi: 40
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 669, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×669
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 4–672
+Karakter (boşluksuz) : PDF 1853093 | MD 1853092
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 669 satır / 7926 karakter
+  üst/altbilgi: 'Sayfa # / #'×669
+PDF'te olup MD'de olmayan : 1 yer, 1 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+  EKSİK [1] …kabirkatmalikininvekiracınıney▶-
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0001
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kira-v8-c6
+KONU: 40  KUNYE: 1587  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 972
+dosya: 75  bayt: 2388006  en büyük dosya: 43808
+tür: bam=496  yargitay=1091
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 25 değişiklik, 21 kayıt

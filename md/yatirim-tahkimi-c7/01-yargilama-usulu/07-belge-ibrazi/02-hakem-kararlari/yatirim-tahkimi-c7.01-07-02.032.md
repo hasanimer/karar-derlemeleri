@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "32/50"
-sira: "1293-1303"
-karar_sayisi: 11
+sira: "1320-1332"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-07-02.031.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.033.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 32/50 · sıra 1293-1303. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 32/50 · sıra 1320-1332. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Niko Resources (Bangladesh) Ltd. v. Bangladesh Petroleum Exploration & Production Company Limited ("Bapex"), ICSID Case No. ARB/10/11, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]
 
@@ -35,7 +35,7 @@ DS21438_En.pdf
 
 950\. At the end of the exchange that followed Procedural Order No 19, and the exchange described above in Section 8.4.2, the Respondents made a request for the Tribunals todraw adverse inferences from what they considered the Claimant’s incomplete compliance with the Tribunals document production orders. In their letter of 17 April 2017, the Respondents insisted that the Claimant’s responses to the document production requests were inadequate and requested “that the Tribunals draw all appropriate adverse inferences against Claimant”. They described three specific cases justifying such inferences.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 
@@ -137,7 +137,7 @@ DS13175_Sp.pdf
 
 5\. Por estas razones, el Tribunal considera que la extensión de la fecha límite para presentar la Réplica y la Dúplica está justificada para mantener la igualdad de trato de las Partes, y que una extensión de tres semanas sería razonable en vista de las preocupaciones planteadas por las Partes.
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Procedural Order No. 4 (December 19, 2018) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Procedural Order No. 4 (December 19, 2018) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

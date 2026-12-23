@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-11-02"
 parca: "2/19"
-sira: "1330-1339"
+sira: "1339-1348"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c4.01-11-02.001.md"
 sonraki: "yatirim-tahkimi-c4.01-11-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 2/19 · sıra 1330-1339. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 2/19 · sıra 1339-1348. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Juan Carlos Arguello and Ernesto Arguello v. Republic of Honduras, ICSID Case No. ARB/23/17, Procedural Order No. 3 (July 3, 2026) \[İspanyolca]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "13/14"
-sira: "113-120"
-karar_sayisi: 8
+sira: "125-136"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-01-02.012.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.014.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,31 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 13/14 · sıra 113-120. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Alpha Projektholding GmbH v. Ukraine, ICSID Case No. ARB/07/16, Decision on Proposal for Disqualification of an Arbitrator (March 19, 2010) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C108/DC1450_En.pdf
-
-77\. Rule 9(1) of the Arbitration Rules requires that a “party proposing the disqualification of an arbitrator pursuant to Article 57 of the Convention shall promptly, and in any event before the proceeding is declared closed, file its proposal with the Secretary-General, stating its reasons therefor” (emphasis added). Under Arbitration Rule 27, a party‟s failure contact potential choices for a co-arbitrator, to ascertain their suitability, availability and interest . . . .”); Redfern at 269, para. 4-82 (“In practice, a person approached by a party to act as a party-nominated arbitrator usually discloses any relevant facts informally to the prospective appointing party in the first instance.”). IBA Guidelines at 24. 27 promptly to state its objections and promptly to propose disqualification of an arbitrator results in the waiver of the right to object.
-
-78\. A number of ICSID challenge decisions have wrestled with the temporal dimension of this mandate of promptness. For example, the Suez Aguas Decision posited that, in the absence of an objective quantification of what is intended by the word “promptly,” the interests of an “orderly and fair arbitration proceeding” require that any disqualification proposal must be lodged “in a timely fashion” and “without delay.” The Suez Aguas Decision held that a delay of fifty-three days in filing a challenge failed to satisfy these demands. A challenge decision of more recent vintage is the November 6, 2009 decision on disqualification in CEMEX Caracas Investments B.V. and CEMEX Caracas II Investments B.V. v. Bolivarian Republic of Venezuela,where the observation was made: It is on a case by case basis that tribunals must decide whether or not a proposal for disqualification has been filed in a timely manner . . . . The sanction for the failure to object promptly is waiver of the right to make objection.” The Cemex Decision cites Azurix Corp v. Argentine Republic as considering a “delay of eight months as obviously too long” and CDC Group PLC v.
-Republic of Seychelles as “arriving at the same conclusion for a delay of 147 days.” The Schreuer COMMENTARY devises a formula for determining promptness in the following fashion: “Promptly means that the proposal to disqualify must be made as soon as the party concerned learns of the grounds for a possible disqualification.”
-
-79\. Here, the Two Other Members are confronted with a proposal for disqualification which, on the one hand, was lodged more than two years after the distribution of Dr. ...‟s curriculum vitae but, on the other hand, was allegedly filed within weeks of the Respondent gaining actual knowledge of the overlap in the education of Dr. ... and Dr. ... at para. 18. Suez Aguas Decision at para. 22. Suez Aguas Decision at para. 26. CEMEX Caracas Investments B.V. and CEMEX Caracas II Investments B.V. v. Bolivarian Republic of Venezuela, ICSID Case. No. ARB/08/15, Decision on Proposal for Disqualification of an Arbitrator, November 6, 2009 (“Cemex Decision”), at para. 36. Cemex Decision at para. 37 (citing Azurix Corp v. Argentine Republic, ICSID Case No. ARB/01/12, Decision on the Challenge to the President of the Tribunal, 25 February 2005 (unpublished) (reported in the Decision on Annulment, September 1, 2009, at para. 35) and CDC Group PLC v. Republic of Seychelles, ICSID Case No. ARB/02/14, Decision on Annulment, June 29, 2005, at para. 53). Schreuer C at 1200, para. 11. 28 Specht.
-The question before the Two Other Members is whether Respondent, in the absence of proof of actual knowledge, should be deemed to have had constructive knowledge of the shared educational experience at a much earlier time for purposes of the promptness analysis required under Rule 9(1).
-
-…
-
-82\. Accordingly, the Two Other Members choose to rely for their decision upon their analysis of the merits of Respondent‟s Proposal rather than upon an analysis of the proposal‟s timing. The Two Other Members thus decline to rule on the question whether Respondent‟s Proposal is time barred, although other arbitrators charged with resolving only this issue might reasonably reach the conclusion that it is. IV.
-
-## CEMEX Caracas Investments B.V. and CEMEX Caracas II Investments B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/08/15, Decision on Provisional Measures (March 3, 2010) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C420/DC1430_En.pdf
-
-11\. On 26 October 2009, Respondent proposed the disqualification of Mr. von Mehren. On 2 November 2009, Claimants filed observations to the Respondent’s proposed for disqualification.
-
-12\. On 6 November 2009, President Guillaume and Professor ...Saab, acting under Article 58 of the ICSID Convention, dismissed the proposal for the disqualification of Mr. von Mehren made by the Respondent.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 13/14 · sıra 125-136. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Rompetrol Group N.V. v. Romania, ICSID Case No. ARB/06/3, Decision on the Participation of a Counsel (January 14, 2010) \[İngilizce]
 
@@ -135,7 +111,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 18\. In summary, Mr ... reply is that: I never represented the Republic in the ICC arbitration, and the Republic has never been my client. Moreover, I never performed any work (or received any confidential information) in relation to the ICC arbitration. By assisting Fraport in the present proceeding against the Republic, I am therefore not violating any ethical duty.2 …
 
-**Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on the Proposal for the Disqualification of a Member of the Arbitral Tribunal (October 22, 2007) \[İngilizce]:**
+## Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on the Proposal for the Disqualification of a Member of the Arbitral Tribunal (October 22, 2007) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C18/DC689_En.pdf
 
@@ -168,3 +144,87 @@ Schreuer, The ICSID Convention: A Commentary (Cambridge, Cambridge University Pr
 …
 
 42\. Tras examinar cuidadosamente las diversas alegaciones contenidas en la Propuesta de Argentina, no encontramos prueba alguna que indique, del modo que fuere, que la profesora Gabrielle Kaufmann-Kohler no haya actuado en forma independiente o imparcial en los casos arriba identificados. Por lo tanto declaramos infundada la Propuesta de Argentina de recusarla. Compañía de Aguas del Aconquija S.A. and Vivendi Universal c. República Argentina (Caso CIADI No. ARB/97/3), Decisión acerca de la recusación del Presidente del Comité, párrafo 25.
+
+## Suez, Sociedad General de Aguas de Barcelona S.A. and Vivendi Universal S.A v. Argentine Republic, ICSID Case No. ARB/03/19, Decision on the Proposal for the Disqualification of a Member of the Arbitral Tribunal (October 22, 2007) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C19/DC693_En.pdf
+
+12\. On October 12, 2007, the Respondent filed with the Secretary of the Tribunal a Proposal (hereinafter “Respondent’s Proposal”) under Article 57 of the Convention and Rule 9 of the ICSID Arbitration Rules to disqualify Professor ...Kohler Decision on Jurisdiction, May 16, 2006. Order in response to a Petition for Participation as Amicus Curiae, March 17, 2006. as a member of the Tribunal “… by virtue of the objective existence of justified doubts with respect to her impartiality.” (para. 1) (“…en virtud de la existencia objetiva de dudas justificadas respecto de su imparcialidad.”) The alleged basis for this request arose out of the fact that Professor ...Kohler had been a member of an ICSID tribunal in the case of Compañía de Aguas del Aconquija S.A. and Vivendi Universal S.A. v. Argentine Republic, hereinafter referred to as the Aguas del Aconquija case, which had rendered an award against Argentina on August 20, 2007.
+
+…
+
+40\. Implicit in Article 57 and its requirement for a challenger to allege a fact indicating a manifest lack of the qualities required of an arbitrator by Article 14, is the requirement that such lack be proven by objective evidence and that the mere belief by the challenge of the contest arbitrator’s lack of independence or impartiality is not sufficient to disqualify the contested arbitrator.Previous ICSID decisions on challenges to arbitrators support our position. For example, the Challenge Decision in the SGS v. Pakistan case confirmed this view in the following terms: SGS Société Générale de Surveillance S.A. v. Islamic Republic of Pakistan (ICSID Case No. ARB/01/13). Decision on Claimant's Proposal to Disqualify Arbitrator of December 19, 2002, 8 ICSID Rep. 398 (2005) \[T]he party challenging an arbitrator must establish facts, of a kind or character as reasonably to give rise to the inference that the person challenged clearly may not be relied upon to exercise independent judgment in the particular case where the challenge is made.”
+
+41\. Two arbitrators in Amco Asia Corp. v. Indonesia held that mere appearance of partiality was not a sufficient ground for disqualification of the arbitrator. The challenging party must prove not only facts indicating the lack of independence, but also that the lack is ‘manifest’ or ‘highly probable’, not just ‘possible’ or ‘quasi-certain’. The decision on the challenge to the President of the annulment committee in Compañía de Aguas del Aconquija S.A. and Vivendi Universal v. Argentine Republic (ICSID Case No. ARB/97/3) took a similar approach in stating that that the challenging party shall rely on established facts and “not on any mere speculation or inference.” Indeed, the application of a subjective, self-judging standard instead of an objective would enable any party in arbitration who becomes discontented with the process for any reason to end it at any time at its sole discretion simply by claiming that an arbitrator is not independent or impartial, a result that would undermine and indeed destroy the system of investor-State arbitration that was so carefully established by the states that have agreed to the Convention. SGS Challenge Decision, page 5.
+ICSID Case ARB/81/1, Decision on the Proposal to Disqualify an Arbitrator (June 24, 1982) (unreported). Referred to in M.W. Tupman, “Challenge and Disqualification of Arbitrators in International Commercial Arsitration” 38 Int’l & Comp. L.Q. 44 (1989) p.44. The case is also referred to in C.H. Schreuer, The ICSID Convention: A Commentary (Cambridge, Cambridge University Press, 2001) p.1200 (§18). Ibid. p.45 (Decision at p.8). Compañía de Aguas del Aconquija S.A. and Vivendi Universal v. Argentine Republic (ICSID Case No. ARB/97/3), Decision on Challenge to the President of the Committee, para. 25.
+
+42\. After carefully examining the various allegations contained in Argentina’s Proposal, we find no evidence whatsoever that indicates in any way that Professor ...Kohler is not independent and impartial in the above-entitled cases. We therefore hold that the Proposal by Argentina to disqualify her is without foundation.
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C19/DC693_Sp.pdf
+
+12\. El 12 de octubre de 2007, la Demandada presentó al Secretario del Tribunal una propuesta (en lo sucesivo “Propuesta de la Demandada”) basada en el Artículo 57 del Convenio y en la Regla 9 de las Reglas de Arbitraje del CIADI, de recusación de la profesora Gabrielle Kaufmann-Kohler como miembro del Tribunal “… en virtud de la existencia objetiva de dudas justificadas respecto de su imparcialidad” (para. 1). El supuesto fundamento de esta solicitud surgió del hecho de que la profesora Kaufmann- Kohler había sido miembro de un tribunal del CIADI en el caso Compañía de Aguas del Aconquija S.A. y Vivendi Universal S.A. c. República Argentina (en lo sucesivo “caso Aguas del Aconquija”), que había dictado un laudo en contra de Argentina el 20 de agosto de 2007.
+
+…
+
+40\. Un requisito implícito en el Artículo 57 y en su exigencia de que la parte que recusa alegue un hecho que indique carencia manifiesta de las cualidades que el Artículo 14 exige de un árbitro, es que esa carencia se pruebe en forma objetiva, y que la mera creencia, por parte de quien formula la recusación, sobre la falta de independencia e imparcialidad del árbitro no basta para descalificar al árbitro recusado. Anteriores decisiones del CIADI sobre recusaciones de árbitros respaldan nuestra posición. Por ejemplo, en la Decisión sobre Recusación recaída en el caso SGS c. Pakistán se confirma esa opinión en los siguientes términos: \[L]a parte que recusa a un árbitro debe probar hechos que por su calidad o carácter permitan inferir razonablemente que evidentemente no puede confiarse en que la persona recusada haya de formular un juicio independiente en el caso concreto en que se efectúa la recusación” (traducción al castellano del Tribunal).
+
+…
+
+41\. Dos árbitros, en el caso Amco Asia Corp. c. Indonesia sostuvieron que la mera apariencia de parcialidad no era un fundamento suficiente para la recusación del árbitro. La parte que formula la recusación debe probar no sólo hechos que indiquen falta de independencia, sino también que ella es ‘manifiesta’ o ‘sumamente probable’, y no meramente ‘posible’ o ‘casi segura’. En la decisión sobre la recusación del presidente del comité de anulación en el caso Compañía de Aguas del Aconquija S.A. y Vivendi Universal c. República Argentina (Caso CIADI No. ARB/97/3) se adoptó un enfoque SGS Société Générale de Surveillance S.A. c. República Islámica de Pakistán (Caso CIADI No. ARB/01/13). Decisión acerca de la propuesta de la Demandante de descalificar al árbitro, del 19 de diciembre de 2002, 8 ICSID Rep. 398 (2005). Decisión sobre Recusación de SGS, página 5. Caso CIADI ARB/81/1, Decisión sobre la propuesta de recusación de un árbitro (24 de junio de 1982) (no compilada), al que se hace referencia en M.W. Tupman, “Challenge and Disqualification of Arbitrators in International Commercial Arsitration” 38 Int’l & Comp. L.Q. 44 (1989), pág. 44. El caso se menciona también en C.H.
+Schreuer, The ICSID Convention: A Commentary (Cambridge, Cambridge University Press, 2001), pág. 1200 (§18). Ídem, pág. 45 (Decisión, pág. 8). similar, al sostener que la parte que propone la recusación debe basarse en hechos comprobados, y “no meramente \[en] alguna especulación o inferencia”. De hecho, la aplicación de un estándar subjetivo, individual, en lugar de un estándar objetivo, permitiría a cualquiera de las partes de un arbitraje que por cualquier motivo no se sienta satisfecha con el proceso, poner fin a éste en forma discrecional, simplemente sosteniendo que un árbitro no es independiente o imparcial, lo que socavaría, y a decir verdad aniquilaría, el sistema de arbitraje entre inversionistas y Estados, tan cuidadosamente establecido por los Estados que acordaron el Convenio.
+
+…
+
+42\. Tras examinar cuidadosamente las diversas alegaciones contenidas en la Propuesta de Argentina, no encontramos prueba alguna que indique, del modo que fuere, que la profesora Gabrielle Kaufmann-Kohler no haya actuado en forma independiente o imparcial en los casos arriba identificados. Por lo tanto declaramos infundada la Propuesta de Argentina de recusarla. Compañía de Aguas del Aconquija S.A. and Vivendi Universal c. República Argentina (Caso CIADI No. ARB/97/3), Decisión acerca de la recusación del Presidente del Comité, párrafo 25.
+
+## Sempra Energy International v. Argentine Republic, ICSID Case No. ARB/02/16, Award of the Tribunal (September 28, 2007) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C8/DC694_En.pdf
+
+55\. By letter dated March 12, 2007, the Claimant objected to the Argentine Republic’s disqualification of the President of the Tribunal.
+
+…
+
+57\. By letter dated March 16, 2007, the Argentine Republic proposed the disqualification of all Members of the Tribunal in accordance to Article 57 of the ICSID Convention.
+
+58\. By letter of March 22, 2007, the Secretary of the Tribunal invited the Members of the Tribunal to provide explanations regarding the disqualification proposal, as envisaged in ICSID Arbitration Rule 9(3). By same letter, the Secretary of the Tribunal confirmed the suspension of the proceedings pursuant to ICSID Arbitration Rule 9(6).
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C8/DC694_Sp.pdf
+
+55\. Mediante carta fechada 12 de marzo de 2007, la Demandante objetó la recusación del Presidente del Tribunal planteada por la República Argentina.
+
+…
+
+57\. Mediante carta fechada 16 de marzo de 2007, la República Argentina propuso la recusación de todos los Miembros del Tribunal de conformidad con el Artículo 57 del Convenio del CIADI.
+
+…
+
+58\. Mediante carta del 22 de marzo de 2007, el Secretario del Tribunal invitó a los Miembros del Tribunal a ofrecer explicaciones en relación con la recusación propuesta, según lo previsto en la Regla 9(3) de las Reglas de Arbitraje del CIADI. Mediante la misma carta, el Secretario del Tribunal confirmó la suspensión del procedimiento conforme a lo establecido en la Regla 9(6) de las Reglas de Arbitraje del CIADI.
+
+## Saipem S.p.A. v. People's Republic of Bangladesh, ICSID Case No. ARB/05/7, Decision on Jurisdiction and Recommendation on Provisional Measures (March 21, 2007) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C52/DC529_En.pdf
+
+47\. By decision of 11 October 2005, Sir ... and Prof. ...Kohler dismissed Bangladesh’s Proposal for Disqualification of Prof. ... concluding that the latter met the requirement of independence and impartiality, or, in the words of Article 14(1) of the ICSID Convention, that he had the ability to “exercise independent judgement”.
+
+## Azurix Corp. v. Argentine Republic, ICSID Case No. ARB/01/12, Award (July 14, 2006) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C5/DC507_En.pdf
+
+33\. On November 29, 2004, the Respondent filed an application to disqualify the President of the Tribunal under Article 57 of the ICSID Convention. In accordance with Arbitration Rule 9(6), the proceedings were suspended. Pursuant to Article 58 of the Convention, the co-arbitrators issued a Decision dated February 25, 2005 on the Challenge to the President of the Tribunal declining the Respondent’s disqualification proposal, which was notified to the parties on March 11, 2005.
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C5/DC507_Sp.pdf
+
+33\. El 29 de noviembre de 2004, la Demandada presentó una solicitud de recusación del Presidente del Tribunal, al amparo de lo dispuesto en el Artículo 57 del Convenio del CIADI. De conformidad con la Regla 9(6) de las Reglas de Arbitraje, se suspendió el procedimiento. Conforme al Artículo 58 del Convenio, los dos co-árbitros pronunciaron una decisión de fecha 25 de febrero de 2005 sobre la recusación del Presidente del Tribunal, mediante la cual desestimaban la propuesta de recusación presentada por la Demandada; tal decisión se notificó a las partes el 11 de marzo de 2005.
+
+## Salini Costruttori S.p.A. and Italstrade S.p.A. v. Hashemite Kingdom of Jordan, ICSID Case No. ARB/02/13, Award (January 31, 2006) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C218/DC1673_En.pdf
+
+9\. The first session of the Tribunal was scheduled to be held on 12 May 2003, but, on 8 April 2003, the Claimants filed a proposal for the disqualification of Mr. ... as an arbitrator pursuant to Article 57 of the ICSID Convention. The remainder of the proceeding was, therefore, pursuant to ICSID Arbitration Rule 9(6), suspended pending a decision on the proposal. Mr. ... subsequently resigned his appointment and, on 28 May 2003, the Respondent appointed Sir ..., a national of the United Kingdom, to fill the vacancy created by the resignation of Mr. .... Upon the acceptance of the appointment by Sir ... on 3 June 2003, the Tribunal was reconstituted and the proceeding was deemed to have recommenced on that date pursuant to ICSID Arbitration Rule 12.

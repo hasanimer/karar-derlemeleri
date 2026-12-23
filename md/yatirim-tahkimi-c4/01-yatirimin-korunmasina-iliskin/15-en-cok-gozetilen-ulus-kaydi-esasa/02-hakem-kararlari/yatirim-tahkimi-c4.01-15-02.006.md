@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-15-02"
 parca: "6/20"
-sira: "1825-1832"
-karar_sayisi: 8
+sira: "1838-1846"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c4.01-15-02.005.md"
 sonraki: "yatirim-tahkimi-c4.01-15-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 6/20 · sıra 1825-1832. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 6/20 · sıra 1838-1846. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Naturgy Energy Group, S.A. and Naturgy Electricidad Colombia, S.L. (formerly Gas Natural SDG, S.A. and Gas Natural Fenosa Electricidad Colombia, S.L.) v. Republic of Colombia, ICSID Case No. UNCT/18/1, LAUDO (March 12, 2021) \[İspanyolca]
 
@@ -90,7 +90,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 417\. The Claimants argue that although the Sweden-Romania BIT does not specifically provide for the full protection and security of investments (“FPS”) made by investors of Contracting Parties, its Most-Favoured Nation Clause (“MFN Clause”) in Article 3(1) allows investors to invoke a substantive standard of protection contained in another investment protection treaty entered into by the host State with a third party. They therefore invoke (i) Article 4(1) of the Romania-Albania BIT, which provides that “investments by investors of either Contracting Party shall enjoy full protection and security;” and (ii) Article 3(1) of the Romania-Iran BIT, which provides that “\[i]investments of investors of either Contracting Party \[…] shall receive the host Contracting Party’s full legal protection \[…].”244 On the Claimants’ case, the Respondent violated its FPS obligations. Applicable Standard …
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

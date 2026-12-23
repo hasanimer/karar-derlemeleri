@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "17/18"
-sira: "212-222"
+sira: "216-226"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c2.01-02-02.016.md"
 sonraki: "yatirim-tahkimi-c2.01-02-02.018.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 17/18 · sıra 212-222. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 17/18 · sıra 216-226. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Enron Creditors Recovery Corporation (formerly Enron Corporation) and Ponderosa Assets, L.P. v. Argentine Republic, ICSID Case No. ARB/01/3, Decision on Jurisdiction (Ancillary Claim) (August 2, 2004) \[İngilizce]
 

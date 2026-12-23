@@ -1,0 +1,59 @@
+Dosya        : Enerji_Tahkimi_Emsal_Kararlar_Cilt_VII.pdf
+Sayfa        : 65 (incelenen: 3–65) | Üretici: LibreOffice 24.2 | Başlık: Enerji Tahkimine İlişkin Emsal Kararlar – Cilt VII
+Metin        : sayfa başına ortanca 3316 karakter; yalnız görselden oluşan sayfa: 0/63
+Yer imi      : 11 (ilki s. 3: §7. TÜRK KARARLARI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×63
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §7. TÜRK KARARLARI
+      13b → 2 [yer imi] |      7 | s.3: I. BOTAŞ VE DOĞALGAZ SÖZLEŞMELERİ
+      12b → 3 [yer imi] |      5 | s.3: A. TÜRK MAHKEMESİ KARARLARI
+    11.5b → 4 |     65 | s.3: Yargıtay 11. HD 2023/7729 K.:
+Paragraf     : satır sonu boşluk %86, sağ kenara dayanan %86 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Enerji_Tahkimi_Emsal_Kararlar_Cilt_VII/Enerji_Tahkimi_Emsal_Kararlar_Cilt_VII.md (0.2 MB)
+Sayfa aralığı: 3–65
+Başlıklar    : h1: 1, h2: 5, h3: 5, h4: 53 | paragraf: 342 | liste maddesi: 0 | aralıktaki yer imi: 11
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 63, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×63
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–65
+Karakter (boşluksuz) : PDF 179035 | MD 179035
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 63 satır / 623 karakter
+  üst/altbilgi: 'Sayfa # / #'×63
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+655	4	KUNYE	7	Westwater Resources, Inc. v. Republic of Türkiye, ICSID Case No. ARB/18/46, Award of the Tribunal (March 3, 2023) \[İngilizce]
+673	4	KUNYE	7	Karkey Karadeniz Elektrik Uretim A.S. v. Islamic Republic of Pakistan, ICSID Case No. ARB/13/1, Decision on the stay of enforcement of the award (February 22, 2018) \[İngilizce]
+693	4	KUNYE	7	Karkey Karadeniz Elektrik Uretim A.S. v. Islamic Republic of Pakistan, ICSID Case No. ARB/13/1, AWARD (August 22, 2017) \[İngilizce]
+705	4	KUNYE	7	Alapli Elektrik B.V. v. Republic of Turkey, ICSID Case No. ARB/08/13, Decision on Annulment (July 10, 2014) \[İngilizce]
+721	4	KUNYE	7	Libananco Holdings Co. Limited v. Republic of Turkey, ICSID Case No. ARB/06/8, Excerpts of Decision on Annulment (May 22, 2013) \[İngilizce]
+739	4	KUNYE	7	Alapli Elektrik B.V. v. Republic of Turkey, ICSID Case No. ARB/08/13, Excerpts of Award (July 12, 2012) \[İngilizce]
+755	4	KUNYE	7	Libananco Holdings Co. Limited v. Republic of Turkey, ICSID Case No. ARB/06/8, Award (September 2, 2011) \[İngilizce]
+771	4	KUNYE	7	Libananco Holdings Co. Limited v. Republic of Turkey, ICSID Case No. ARB/06/8, Decision on preliminary issues dated: 23 june 2008 (June 23, 2008) \[İngilizce]
+787	4	KUNYE	7	PSEG Global Inc. and Konya Ilgin Elektrik Üretim ve Ticaret Limited Sirketi v. Republic of Turkey, ICSID Case No. ARB/02/5, Award (January 19, 2007) \[İngilizce]
+803	4	KUNYE	7	PSEG Global Inc. and Konya Ilgin Elektrik Üretim ve Ticaret Limited Sirketi v. Republic of Turkey, ICSID Case No. ARB/02/5, Decision on Jurisdiction (Attached to the Award) (June 4, 2004) \[İngilizce]
+=== yapi
+kod: enerji-tahkimi-c7
+KONU: 11  KUNYE: 53  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 11
+dosya: 8  bayt: 228846  en büyük dosya: 45611
+tür: aym=2  bam=14  danistay=11  uyusmazlik=2  yabanci=10  yargitay=14
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

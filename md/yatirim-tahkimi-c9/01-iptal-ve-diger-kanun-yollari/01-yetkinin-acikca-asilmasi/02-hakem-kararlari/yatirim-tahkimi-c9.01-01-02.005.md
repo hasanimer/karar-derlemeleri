@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "5/10"
-sira: "33-41"
+sira: "35-43"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c9.01-01-02.004.md"
 sonraki: "yatirim-tahkimi-c9.01-01-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 5/10 · sıra 33-41. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 5/10 · sıra 35-43. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Blusun S.A., Jean-Pierre Lecorcier and Michael Stein v. Italian Republic, ICSID Case No. ARB/14/3, Decision on Annulment (April 13, 2020) \[İngilizce]
 

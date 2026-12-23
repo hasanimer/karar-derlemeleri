@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "11/24"
-sira: "630-641"
-karar_sayisi: 12
+sira: "636-648"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c6.01-06-02.010.md"
 sonraki: "yatirim-tahkimi-c6.01-06-02.012.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 11/24 · sıra 630-641. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › C. HAKEM KARARLARI · parça 11/24 · sıra 636-648. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## (DS)2, S.A., Peter de Sutter and Kristof de Sutter v. Republic of Madagascar, ICSID Case No. ARB/17/18, Award (Redacted) (April 17, 2020) \[Fransızca]
 
@@ -117,7 +117,7 @@ DS13092_En.pdf
 
 384\. For these reasons, the Claimants request the Tribunal to award full compensation for damages resulting from the Respondent’s unlawful expropriation of their leasehold rights in the amount of EUR 17,900,000, plus costs and expenses of these proceedings, as well as costs and expenses and of the litigation in Hungary in an amount of HUF 57,222,236, together with interest at 7.87% compounded semi-annually until the payment is made in full. Mazars Second ER, ¶¶ 7.3.2-7.3.3. Waguih Elie George Siag and Clorinda Vecchi v. The Arab Republic of Egypt, ICSID Case No. ARB/05/15, Award, 1 June 2009, CL-68, ¶ 593; Swisslion DOO Skopje v. The Former Yusgoslav Rpeublic of Macedonia, ICSID Case No. ARB/09/16, Award, 6 July 2012, RL-111, ¶¶ 344 and 350. C-Reply, ¶ 370; Mazars First ER, ¶ 3.6.4. B.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on the continuation of the provisional stay of enforcement of the award (October 21, 2019) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on the continuation of the provisional stay of enforcement of the award (October 21, 2019) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw10889.pdf
 

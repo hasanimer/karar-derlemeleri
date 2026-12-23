@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "22/50"
-sira: "1186-1197"
+sira: "1212-1223"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-07-02.021.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.023.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 22/50 · sıra 1186-1197. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 22/50 · sıra 1212-1223. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Espíritu Santo Holdings, LP and L1bre Holding, LLC v. United Mexican States, ICSID Case No. ARB/20/13, Procedural Order No. 4 (August 4, 2022) \[İngilizce]
 

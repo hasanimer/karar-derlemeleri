@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "12/34"
-sira: "1862-1871"
+sira: "1899-1908"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-10-02.011.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.013.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 12/34 · sıra 1862-1871. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 12/34 · sıra 1899-1908. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Lupaka Gold Corp. v. Republic of Peru, ICSID Case No. ARB/20/46, \[REDACTED] Procedural Order No. 6 (March 16, 2023) \[İngilizce]
 

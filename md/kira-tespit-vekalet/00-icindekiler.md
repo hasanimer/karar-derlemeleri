@@ -9,7 +9,7 @@ karar_sayisi: 456
 dosya_sayisi: 35
 kaynak_pdf: "https://drive.google.com/file/d/1sFaDRWqPDYW5khZomVemFFdS6B76U-fy/view"
 paylasim: "https://x.com/hakandimdik/status/2130741989939319276"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

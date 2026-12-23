@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "12/16"
-sira: "344-351"
-karar_sayisi: 8
+sira: "355-365"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c3.01-05-02.011.md"
 sonraki: "yatirim-tahkimi-c3.01-05-02.013.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 12/16 · sıra 344-351. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 12/16 · sıra 355-365. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Procedural Order No. 14 (July 29, 2016) \[İngilizce]
 
@@ -44,7 +44,7 @@ DC8612_En.pdf
 7\. The Tribunals also had proceeded to examine the issues concerning the liability for the blow-outs and heard evidence and argument on these issues in November 2015 and in February 2016. Before the Tribunals had issued their decision on liability and while the Parties were producing their submissions on the quantum of the resulting damage, BAPEX and Petrobangla served their requests concerning the avoidance of the JVA and the GPSA on grounds of corruption (the Corruption Claim). The Tribunals then decided to assign first priority to this claim and suspended the proceedings on liability. The Tribunals gave directions for the proceedings on the Corruption Claim. They nevertheless decided in the Third Decision on the Payment Claim that, in the circumstances, Petrobangla’s obligation to make payment for the gas delivered in the amounts previously determined, as it had been determined in the First Decision of 11 September 2014, continued to exist, and ordered immediate payment thereof. The decision was in the following terms:
 1.Petrobangla shall pay to Niko forthwith and free of any restrictions USD 25,312,747 and BDT 139,988,337, plus interest (a) in the amounts of USD 5,932,833 and BDT 49,849,961 and (b) as from 12 September 2014 at the rate of six month LIBOR +2% for the U.S. Dollar amounts and at 5% for the amounts in BDT, compounded annually; 2.This payment must be made immediately and is not subject to any contrary orders from the Courts in Bangladesh; 3.In view of the difficulties which have occurred in the past with respect to the payment of the amount owed to the Claimant, the 2 Tribunals remain seized of the matter until final settlement of this payment.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision Pertaining to the Exclusivity of the Tribunal's Jurisdiction (July 19, 2016) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision Pertaining to the Exclusivity of the Tribunal's Jurisdiction (July 19, 2016) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 
@@ -123,7 +123,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 132\. Le Tribunal arbitral comprend et prend en considération l’objectif légitime de l’État du Sénégal de lutter contre la corruption, la criminalité organisée et le blanchiment d’argent, ainsi que sa préoccupation d’assurer l’exécution de ses jugements pénaux, y compris les jugements de sa Cour Suprême. Par ailleurs, le Tribunal arbitral a l’obligation aux termes de la Convention et du Règlement d’arbitrage du CIRDI d’assurer l’égalité des parties et de garantir le droit de chacune d’elle d’avoir sa cause entendue équitablement et de pouvoir obtenir une résolution effective de son litige.
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Réplique de la République de Guinée au soutien de la Requête sur le fondement des articles 28(1) et 39(1) du Règlement d'arbitrage CIRDI (June 12, 2015) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Réplique de la République de Guinée au soutien de la Requête sur le fondement des articles 28(1) et 39(1) du Règlement d'arbitrage CIRDI (June 12, 2015) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/DC8457_Fr.pdf
 
@@ -143,7 +143,7 @@ DS11349_En.pdf
 175\. On 2 April 2015, the Claimants, ostensibly for the purpose of making submissions as to the appropriateness, or otherwise, of an oral hearing, made further substantive submissions to the Tribunal. Therein, they submit that: (a)the Respondent has not presented any evidence or testimony of any investigatory acts prior to April 2013 that could have alerted the Claimants to this existence of the investigation before this arbitration was commenced in December 2012; (b)the Respondent is wrong to say that the criminal investigation had to be completed within six months, as this deadline can be extended by one year, pursuant to Article 229(1) of the Croatian Criminal Procedure Act; (c)the Respondent’s allegation that the requested provisional measures are inappropriate because Croatia “has achieved stability of institutions guaranteeing democracy, the rule of law, and human rights” should be rejected.
 The Claimants refer to the latest Global Corruption Barometer by Transparency International, a global anti-corruption NGO, in which 70% of survey participants believe that the Croatian judiciary is “corrupt” or “extremely corrupt.” According to the Claimants, the poor state of the justice system in Croatia is further reflected in the Global Competitiveness Report 2014- ... & ... d.o.o. v Republic of Croatia (ICSID Case No. ARB/12/39) Decision on Claimants’ Request for Provisional Measures 2015 of the World Economic Forum, in which Croatia ranks 100th out of 144 countries in judicial independence, behind Bolivia – which was ordered to suspend criminal proceedings until completion of the arbitration in Quiborax - and Laos – which was ordered to suspend criminal proceedings by the tribunal in Lao Holdings.
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Requête de la République de Guinée (art. 28(1) et 39(1) Regl. CIRDI) (April 30, 2015) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Requête de la République de Guinée (art. 28(1) et 39(1) Regl. CIRDI) (April 30, 2015) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/DC8455_Fr.pdf
 

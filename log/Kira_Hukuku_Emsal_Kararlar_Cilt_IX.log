@@ -1,0 +1,66 @@
+Dosya        : Kira_Hukuku_Emsal_Kararlar_Cilt_IX.pdf
+Sayfa        : 629 (incelenen: 3–629) | Üretici: LibreOffice 24.2 | Başlık: Kira Hukukuna İlişkin Emsal Kararlar - Cilt IX
+Metin        : sayfa başına ortanca 3131 karakter; yalnız görselden oluşan sayfa: 0/627
+Yer imi      : 38 (ilki s. 3: DÖRDÜNCÜ BÖLÜM: TAHLİYE)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×627
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: DÖRDÜNCÜ BÖLÜM: TAHLİYE
+      13b → 2 [yer imi] |      1 | s.4: §2. TAHLİYE TAKİPLERİ
+      12b → 3 [yer imi] |      5 | s.4: I. ÖRNEK 13 İCRA TAKİBİ
+    11.5b → 4 [yer imi] |   1682 | s.4: Yargıtay HGK 2021/335 K.:
+Paragraf     : satır sonu boşluk %89, sağ kenara dayanan %89 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kira_Hukuku_Emsal_Kararlar_Cilt_IX/Kira_Hukuku_Emsal_Kararlar_Cilt_IX.md (2.1 MB)
+Sayfa aralığı: 3–629
+Başlıklar    : h1: 1, h2: 1, h3: 4, h4: 1668 | paragraf: 2556 | liste maddesi: 0 | aralıktaki yer imi: 38
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 627, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×627
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–629
+Karakter (boşluksuz) : PDF 1711236 | MD 1711236
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 627 satır / 7420 karakter
+  üst/altbilgi: 'Sayfa # / #'×627
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+2011	4	GOVDE	7	Süresi içinde ödeme emrine itiraz etmemiş olan borçlu, ödeme (ihtar) süresi içinde kira borcunu tamamen ödememiş ise alacaklı kiraya verenin talebi üzerine icra mahkemesi, borçlu kiracının tahliyesine karar verir.
+2013	4	GOVDE	7	İİK’nın 269/a maddesinin açık hükmüne göre ödeme emrine itiraz etmeyen borçlu icra mahkemesinde sadece ihtar süresi içinde ödeme yaptığını ileri sürebilir. Takibin kesinleşmesinden önce ödeme yaptığı iddiasını ileri süremez.
+2269	5	KONU	0	*1. Kira Sözleşmesine İtiraz*
+2293	5	KONU	0	*2. Borca ve Ödemeye İtiraz*
+2701	5	KONU	0	*3. Diğer Kararlar*
+2831	5	KONU	0	*1. İtirazın Kaldırılması*
+2833	6	KONU	0	a. İtirazın Kaldırılmasında Altı Aylık Süre
+2985	6	KONU	0	b. Kira Sözleşmesine İtiraz
+3043	6	KONU	0	c. Kira Bedeline ve Ödemeye İtiraz
+3659	6	KONU	0	d. Tahliye Kararı Verilebilmesi İçin Gereken Koşullar
+3831	6	KONU	0	e. Diğer Kararlar
+4017	5	KONU	0	*2. İtirazın İptali*
+4137	6	KONU	0	a. İTİRAZIN İPTALİ DAVASININ KONUSU TAKİPTEN TAHLİYE İSTENMLEİDİR
+4153	6	KONU	0	b. İTİRAZIN İPTALİNE İLİŞKİN İLAMA DAYALI İLÂMLI TAKİP AÇILMALIDIR
+5445	5	KONU	0	*1. İtirazın Kaldırılması*
+5613	5	KONU	0	*2. İtirazın İptali*
+=== yapi
+kod: kira-v8-c9
+KONU: 38  KUNYE: 1634  ALT: 0  GOVDE: 2
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 1123
+dosya: 71  bayt: 2210780  en büyük dosya: 45214
+tür: bam=194  yargitay=1440
+bayrak: karar_no_yok=1
+KVKK maskesi (ek/maske.tsv): 39 değişiklik, 24 kayıt

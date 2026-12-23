@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "6/13"
-sira: "68-72"
-karar_sayisi: 5
+sira: "69-74"
+karar_sayisi: 6
 onceki: "yatirim-tahkimi-c8.01-01-02.005.md"
 sonraki: "yatirim-tahkimi-c8.01-01-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 6/13 · sıra 68-72. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 6/13 · sıra 69-74. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## NextEra Energy Global Holdings B.V. and NextEra Energy Spain Holdings B.V. v. Kingdom of Spain, ICSID Case No. ARB/14/11, Decision on annulment (March 18, 2022) \[İngilizce]
 
@@ -109,7 +109,7 @@ DS16921_En.pdf
 
 137\. On 4 April 2018, pursuant to the Tribunal’s invitation, the Parties submitted a first round of comments on the Achmea Judgment (“Claimants’ First Submission re the ECJ Judgment” and “Respondent’s First Submission re the ECJ Judgment,” respectively). Together with their Submission, Claimants submitted Legal Authorities CL-217 and CL-218. In its First Submission, Respondent maintained that the Tribunal had no jurisdiction in the light of the Achmea Judgment and requested that all claims pending before this Tribunal be dismissed.
 
-**ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]:**
+## ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/180296.pdf
 

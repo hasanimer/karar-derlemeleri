@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "13/34"
-sira: "1872-1879"
+sira: "1909-1916"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c7.01-10-02.012.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 13/34 · sıra 1872-1879. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 13/34 · sıra 1909-1916. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Alicia Grace and others v. United Mexican States, ICSID Case No. UNCT/18/4, Annex C to Procedural Order No. 29 (November 21, 2022) \[İngilizce]
 

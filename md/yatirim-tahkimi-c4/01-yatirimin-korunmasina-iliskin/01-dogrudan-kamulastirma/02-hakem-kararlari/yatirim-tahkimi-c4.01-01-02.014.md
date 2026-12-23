@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "14/21"
-sira: "105-111"
-karar_sayisi: 7
+sira: "105-112"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-01-02.013.md"
 sonraki: "yatirim-tahkimi-c4.01-01-02.015.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 14/21 · sıra 105-111. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 14/21 · sıra 105-112. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Adel A Hamadi Al Tamimi v. Sultanate of Oman, ICSID Case No. ARB/11/33, Award (November 3, 2015) \[İngilizce]
 
@@ -154,3 +154,16 @@ DC4992_En.pdf
 
 164\. The Tribunal accordingly decides that the particular allegations made by the Respondent of fraud and deceit, not being allegations made against the Claimants themselves, and the allegations of negligence made against the Claimants, are not of such a nature as entirely to deprive the Claimants of the benefit of the protections of the U.S.- Poland BIT for their investment in this case. It will consider in the following paragraphs whether the facts underlying those allegations justify some or all of the conduct of the Respondent towards the Claimants’ investment. 53 (2)Question 4. Whether the Respondent directly or indirectly expropriated the Claimants’ investment (direct expropriation) or the value thereof (indirect expropriation) in violation of the U.S.-Poland BIT by: 4.1. Alleged pressure on Kredyt Bank to cease funding LFO’s line of credit, based on the Claimants’ allegation that this led to acceleration of the loan repayment and Kredyt Bank’s motion to institute LFO’s bankruptcy proceedings? 4.2. Alleged failure to supply blood plasma under the 1997 Fractionation Agreement?
 4.3 Alleged action by Respondent, through the Institute of Haematology inducing CSL to back out of the LFO Project?
+
+## Emmis International Holding, B.V., Emmis Radio Operating, B.V., and MEM Magyar Electronic Media Kereskedelmi és Szolgáltató Kft. v. Hungary, ICSID Case No. ARB/12/2, Award of the Tribunal (April 16, 2014) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C2000/
+
+DC4468_En.pdf
+
+122\. Claimants have presented a prima facie case of expropriation for purposes of the jurisdictional phase, and their claim has been mischaracterised by Hungary as a fair and equitable treatment claim. Hungary’s breach of rights arising out of or incorporated in the Broadcasting Agreement “was capable of amounting to an indirect expropriation of the Claimants’ investment under international law.” Claimants are not alleging a violation of the fair and equitable treatment standard under the Treaties.
+
+…
+
+142\. In the present case, it is a striking feature of the investor-state arbitration agreements in both Treaties that they limit the scope of disputes capable of submission to arbitration by an investor to expropriation claims only. Article 10 of the Netherlands BIT refers only to “\[a]ny dispute between either Contracting Party and the investor of the other Contracting Party concerning expropriation or nationalization of an investment.” Article 10 of the Switzerland BIT likewise permits disputes “concerning Article 6 of this Agreement” to be submitted as of right to an arbitral tribunal. Article 6 is the provision prohibiting “measures of expropriation, nationalization or any other measure having the same nature or the same effect against investments belonging International Bank for Reconstruction and Development, “Report of the Executive Directors on the Convention on the Settlement of Investment Disputes between States and Nationals of Other States” 18 March 1965, \[22]. to investors of the other Contracting Party.” Disputes concerning any other provision may be submitted to arbitration only with the consent of both disputing parties.
+Hungary gave no such consent in the case of the present dispute.

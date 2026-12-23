@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "20/21"
-sira: "1144-1149"
+sira: "1157-1162"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c2.01-10-02.019.md"
 sonraki: "yatirim-tahkimi-c2.01-10-02.021.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 20/21 · sıra 1144-1149. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 20/21 · sıra 1157-1162. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Enron Creditors Recovery Corporation (formerly Enron Corporation) and Ponderosa Assets, L.P. v. Argentine Republic, ICSID Case No. ARB/01/3, Decision on Jurisdiction (Ancillary Claim) (August 2, 2004) \[İngilizce]
 

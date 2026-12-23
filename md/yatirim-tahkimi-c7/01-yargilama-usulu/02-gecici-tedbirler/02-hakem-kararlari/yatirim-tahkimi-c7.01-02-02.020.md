@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "20/25"
-sira: "312-319"
-karar_sayisi: 8
+sira: "331-339"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-02-02.019.md"
 sonraki: "yatirim-tahkimi-c7.01-02-02.021.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 20/25 · sıra 312-319. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 20/25 · sıra 331-339. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Abaclat and others v. Argentine Republic, ICSID Case No. ARB/07/5, Procedural Order No. 11 (June 27, 2012) \[İngilizce]
 
@@ -142,7 +142,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 2\. Legal Issues Discussed in the Decision ........................................................................................ 5 (a) Whether SUNAT’s audit constituted an indirect expropriation of Tza’s investment (para. 95, 103, 113) ..............................................................................................................5 (b) Whether SUNAT’s imposition of interim measures constituted an indirect expropriation of Tza’s investment (para. 48-50) .............................................................5 (i) The Interim measures struck at the heart of TSG’s operations. (para. 152-170) .........5 (ii) SUNAT’s imposition of interim measures was arbitrary (para. 171-217) ...................6 (iii) SUNAT’s interim measures were ineffective (para. 219-222) .......................................7 (iv) TSG did not have recourse to effective due process (para. 223-240) ...........................7 (v) TSG did not act in bad faith and did not fail to mitigate its damages. (para.
 241- 251)........................................................................................................................................7 (c) What is the appropriate compensation for expropriation? (para. 252-292) ................8 (d) Which party should bare the costs of arbitration (293-302) ..........................................9 …
 
-**DES Différends Relatifs AUX Investissements International Quantum Resources Limited, Frontier SPRL et Compagnie Miniere de Sakania SPRL v. Republique Democratique DU Congo (affaire Cirdi Arb/10/21, Ordonnance de procedure no. 1 du 1er juillet 2011 dans la procédure entre (July 1, 2011) \[Fransızca]:**
+## DES Différends Relatifs AUX Investissements International Quantum Resources Limited, Frontier SPRL et Compagnie Miniere de Sakania SPRL v. Republique Democratique DU Congo (affaire Cirdi Arb/10/21, Ordonnance de procedure no. 1 du 1er juillet 2011 dans la procédure entre (July 1, 2011) \[Fransızca]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/ita0428.pdf
 

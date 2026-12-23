@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "6/21"
-sira: "1033-1038"
-karar_sayisi: 6
+sira: "1044-1050"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c2.01-10-02.005.md"
 sonraki: "yatirim-tahkimi-c2.01-10-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 6/21 · sıra 1033-1038. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 6/21 · sıra 1044-1050. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## SunReserve Luxco Holdings S.à r.l. and others v. Italian Republic, SCC Case No. V 2016/32, Award (March 25, 2020) \[İngilizce]
 
@@ -95,7 +95,7 @@ Hussein Nuaman Soufraki c. les Émirats Arabes Unis, Affaire CIRDI ARB/02/7, Dé
 233\. Plusieurs comités ad hoc ont expliqué que l’obligation de motiver une sentence implique que le lecteur doit pouvoir suivre et comprendre le raisonnement du tribunal ainsi que le résultat auquel il est parvenu. Une sentence peut être annulée pour défaut de motifs si aucun motif n’est indiqué ou bien si le raisonnement est tellement incohérent que les motifs se contredisent entre eux. Comme a remarqué le comité ad hoc dans l’affaire Occidental c. Équateur : Unreasoned awards can be annulled, because parties should be able to ascertain to what extent a tribunal’s findings are based on a correct Réplique, ¶ 82. Ibid., ¶ 83. Duplique, ¶220. Mémoire, ¶¶ 92-94 ; Réplique, ¶ 78 ; Contre-Mémoire, ¶¶ 280-284 ; Duplique, ¶¶ 226-228. V. par exemple les affaires citées dans la Note d’information du CIRDI, p. 61, note de bas de page 203 : MINE, ¶ 5.09 ; Vivendi I, ¶ 64 ; Wena, ¶ 81 ; Compagnie d’Exploitation du Chemin de Fer Transgabonais v. République gabonaise, Affaire CIRDI ARB/04/5, Décision sur la Demande en annulation, ¶ 88 ; El Paso, ¶ 220 ; Kılıç, ¶ 64 ; Iberdrola, ¶ 124 ; Joseph Charles Lemire c.
 Ukraine, Affaire CIRDI ARB/06/18, Décision sur la Demande en annulation, 8 juillet 2013, ¶ 277 (CL-157) ; Libananco, ¶ 192 ; Occidental, ¶ 66 ; Tulip, ¶¶ 98, 104 ; Total, ¶ 267 ; Dogan, ¶¶ 261-263 ; Micula, ¶¶ 136, 198 ; Lahoud, ¶ 131 ; TECO, ¶¶ 87, 124. interpretation of the law and on a proper evaluation of the facts. But as long as reasons have been stated, even if incorrect, unconvincing or nonexhaustive, the award cannot be annulled on this ground.
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

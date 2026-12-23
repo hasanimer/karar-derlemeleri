@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "4/4"
-sira: "198-199"
+sira: "204-205"
 karar_sayisi: 2
 onceki: "yatirim-tahkimi-c3.01-03-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › III. YOL AYRIMI KAYDI (FORK IN THE ROAD) › C. HAKEM KARARLARI · parça 4/4 · sıra 198-199. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › III. YOL AYRIMI KAYDI (FORK IN THE ROAD) › C. HAKEM KARARLARI · parça 4/4 · sıra 204-205. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Azurix Corp. v. Argentine Republic, ICSID Case No. ARB/01/12, Decision on Jurisdiction (December 8, 2003) \[İngilizce]
 

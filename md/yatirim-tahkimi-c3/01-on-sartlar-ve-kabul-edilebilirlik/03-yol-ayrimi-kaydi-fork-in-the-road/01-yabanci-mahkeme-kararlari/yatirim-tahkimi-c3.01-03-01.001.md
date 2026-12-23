@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "1/1"
-sira: "161-161"
+sira: "167-167"
 karar_sayisi: 1
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › III. YOL AYRIMI KAYDI (FORK IN THE ROAD) › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 161-161. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › III. YOL AYRIMI KAYDI (FORK IN THE ROAD) › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 167-167. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Ecuador v. Occidental Exploration Production Co, High Court of Justice of England and Wales (Commercial Court), \[2006] EWHC 345 (Comm), Judgment (December 16, 2005) \[İngilizce]
 
