@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "13/29"
-sira: "767-775"
+sira: "789-797"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-06-02.012.md"
 sonraki: "yatirim-tahkimi-c7.01-06-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 13/29 · sıra 767-775. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 13/29 · sıra 789-797. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Adria Group B.V. and Adria Group Holding B.V. v. Republic of Croatia, ICSID Case No. ARB/20/6, Decision on Intra-EU Jurisdictional Objection (October 31, 2023) \[İngilizce]
 

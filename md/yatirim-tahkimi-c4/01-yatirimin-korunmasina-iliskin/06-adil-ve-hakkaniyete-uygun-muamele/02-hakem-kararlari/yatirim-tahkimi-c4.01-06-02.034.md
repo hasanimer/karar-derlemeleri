@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "34/42"
-sira: "730-734"
+sira: "735-739"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c4.01-06-02.033.md"
 sonraki: "yatirim-tahkimi-c4.01-06-02.035.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 34/42 · sıra 730-734. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VI. ADİL VE HAKKANİYETE UYGUN MUAMELE › C. HAKEM KARARLARI · parça 34/42 · sıra 735-739. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## SGS Société Générale de Surveillance S.A. v. Republic of Paraguay, ICSID Case No. ARB/07/29, Award of the Tribunal (February 10, 2012) \[İngilizce]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "4/5"
-sira: "196-211"
-karar_sayisi: 16
+sira: "202-218"
+karar_sayisi: 17
 onceki: "yatirim-tahkimi-c9.01-03-02.003.md"
 sonraki: "yatirim-tahkimi-c9.01-03-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › III. TEMEL USUL KURALLARINDAN CİDDİ SAPMA › C. HAKEM KARARLARI · parça 4/5 · sıra 196-211. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › III. TEMEL USUL KURALLARINDAN CİDDİ SAPMA › C. HAKEM KARARLARI · parça 4/5 · sıra 202-218. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Adem Dogan v. Turkmenistan, ICSID Case No. ARB/09/9, Decision on annulment (January 15, 2016) \[İngilizce]
 
@@ -199,7 +199,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 2\. The Application was made within the time period provided in Article 52(2) of the Convention on the Settlement of Investment Disputes between States and Nationals of Other States 1965 (the ‘ICSID Convention’). In it, Fraport sought annulment of the Award on three grounds specified in Article 52(1), 2 namely that the Tribunal manifestly exceeded its powers (Article 52(1) (b)); that there was a serious departure from a fundamental rule of procedure (Article 52(1)(d)); and that the Award failed to state the reasons on which it is based (Article 52(1)(e)).
 
-**Industria Nacional de Alimentos, S.A. and Indalsa Perú, S.A. (formerly Empresas Lucchetti, S.A. and Lucchetti Perú, S.A.) v. Republic of Peru, ICSID Case No. ARB/03/4, Dissenting Opinion (Attached to the Decision on Annulment) (September 5, 2007) \[İngilizce]:**
+## Industria Nacional de Alimentos, S.A. and Indalsa Perú, S.A. (formerly Empresas Lucchetti, S.A. and Lucchetti Perú, S.A.) v. Republic of Peru, ICSID Case No. ARB/03/4, Dissenting Opinion (Attached to the Decision on Annulment) (September 5, 2007) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C225/DC684_En.pdf
 

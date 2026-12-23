@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-01"
 parca: "3/18"
-sira: "867-873"
+sira: "878-884"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c2.01-09-01.002.md"
 sonraki: "yatirim-tahkimi-c2.01-09-01.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 3/18 · sıra 867-873. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 3/18 · sıra 878-884. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mainstream Renewable Power Ltd and others v. Federal Republic of Germany, ICSID Case No. ARB/21/26, Procedural Order No. 8 (July 17, 2023) \[İngilizce]
 

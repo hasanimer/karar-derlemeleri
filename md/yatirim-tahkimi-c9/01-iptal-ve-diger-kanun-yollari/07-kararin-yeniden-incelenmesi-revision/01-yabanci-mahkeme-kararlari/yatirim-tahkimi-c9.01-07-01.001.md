@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-07-01"
 parca: "1/1"
-sira: "345-345"
+sira: "359-359"
 karar_sayisi: 1
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VII. KARARIN YENİDEN İNCELENMESİ (REVISION) › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 345-345. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VII. KARARIN YENİDEN İNCELENMESİ (REVISION) › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 359-359. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Standard Chartered Bank (Hong Kong) Limited and another v. Independent Power Tanzania Limited and others, High Court of Justice of England and Wales (Commercial Court), \[2015] EWHC 1640 (Comm), Judgment (June 9, 2015) \[İngilizce]
 

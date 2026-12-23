@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "11/12"
-sira: "222-230"
+sira: "224-232"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c6.01-02-02.010.md"
 sonraki: "yatirim-tahkimi-c6.01-02-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 11/12 · sıra 222-230. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 11/12 · sıra 224-232. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Gemplus, S.A., SLP, S.A. and Gemplus Industrial, S.A. de C.V. v. United Mexican States, ICSID Case No. ARB(AF)/04/3, Award (June 16, 2010) \[İngilizce]
 

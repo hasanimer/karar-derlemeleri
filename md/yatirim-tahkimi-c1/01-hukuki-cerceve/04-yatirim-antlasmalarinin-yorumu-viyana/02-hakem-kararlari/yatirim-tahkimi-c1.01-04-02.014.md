@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "14/31"
-sira: "180-188"
-karar_sayisi: 9
+sira: "183-192"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c1.01-04-02.013.md"
 sonraki: "yatirim-tahkimi-c1.01-04-02.015.md"
 kaynak_pdf: "https://drive.google.com/file/d/1hHvLzE0zOpfCu3iBltAtdbHzATrCSiyU/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 14/31 · sıra 180-188. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 14/31 · sıra 183-192. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## SunReserve Luxco Holdings S.à r.l. and others v. Italian Republic, SCC Case No. V 2016/32, Award (March 25, 2020) \[İngilizce]
 
@@ -177,7 +177,7 @@ Under Article 31 of the Vienna Convention, the "ordinary meaning" of treaty term
 
 29\. The tribunal in Trans-Global Petroleum v. Jordan examined the ordinary dictionary meaning of “manifestly” as well as the context provided by other provisions of the ICSID Convention and determined that: “…the ordinary meaning of the word \[manifestly] requires the respondent to establish its objection clearly and obviously, with relative ease and despatch.” In light of this, it considered that the standard under Rule 41(5) was “set high” and that although “\[the] exercise may not always be simple … \[and] thus be complicated; \[…] it should never be difficult.” (emphasis added)11 …
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "13/22"
-sira: "762-770"
+sira: "773-781"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c2.01-08-02.012.md"
 sonraki: "yatirim-tahkimi-c2.01-08-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 13/22 · sıra 762-770. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 13/22 · sıra 773-781. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Giovanni Alemanni and others v. Argentine Republic, ICSID Case No. ARB/07/8, Decision on Jurisdiction and Admissibility (November 17, 2014) \[İngilizce]
 

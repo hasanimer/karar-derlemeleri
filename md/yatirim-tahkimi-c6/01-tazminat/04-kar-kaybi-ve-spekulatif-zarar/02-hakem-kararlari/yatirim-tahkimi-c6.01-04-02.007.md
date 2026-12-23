@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "7/10"
-sira: "404-407"
+sira: "408-411"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c6.01-04-02.006.md"
 sonraki: "yatirim-tahkimi-c6.01-04-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › C. HAKEM KARARLARI · parça 7/10 · sıra 404-407. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IV. KÂR KAYBI VE SPEKÜLATİF ZARAR › C. HAKEM KARARLARI · parça 7/10 · sıra 408-411. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Award (November 30, 2017) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "10/29"
-sira: "736-746"
+sira: "758-768"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-06-02.009.md"
 sonraki: "yatirim-tahkimi-c7.01-06-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 10/29 · sıra 736-746. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 10/29 · sıra 758-768. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Fernando Paiz Andrade and Anabella Schloesser de León de Paiz v. Republic of Honduras, ICSID Case No. ARB/23/43, Procedural Order No. 3 (December 20, 2024) \[İngilizce]
 

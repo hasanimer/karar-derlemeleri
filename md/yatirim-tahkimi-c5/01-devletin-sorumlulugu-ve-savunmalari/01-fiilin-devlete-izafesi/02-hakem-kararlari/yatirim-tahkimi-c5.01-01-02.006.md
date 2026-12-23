@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "6/12"
-sira: "41-51"
-karar_sayisi: 11
+sira: "41-52"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c5.01-01-02.005.md"
 sonraki: "yatirim-tahkimi-c5.01-01-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1bb_hSdKXAqdOTI5S1gA4glPFd76Y_Xdw/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › I. FİİLİN DEVLETE İZAFESİ › C. HAKEM KARARLARI · parça 6/12 · sıra 41-51. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › I. FİİLİN DEVLETE İZAFESİ › C. HAKEM KARARLARI · parça 6/12 · sıra 41-52. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Procedural Order No. 8 (January 13, 2020) \[İngilizce]
 
@@ -129,7 +129,7 @@ DC10835_Sp.pdf
 701\. La Demandada afirma que sólo el comportamiento del Sr. ... en ejercicio de sus funciones es relevante en este caso a los fines de determinar la presunta responsabilidad del Estado Argentino. Sin embargo, alega que las Demandantes se basaron en comportamientos del Sr. ... realizados anteriores a su mandato, que son irrelevantes a los fines de determinar la responsabilidad internacional de Argentina. Los únicos actos del Sr. ... durante el período correspondiente al ejercicio de su cargo como funcionario invocados por las Demandantes como fundamento de su reclamo de TJE son que aquél se opuso a las solicitudes de aumentos tarifarios de las Aerolíneas y que instó a la realización de huelgas. Tal como se señalara supra, la Resp. CM ¶ 367. Resp. Rej. ¶ 323. Cl. Reply ¶ 200. Véase Comisión de Derecho Internacional, Proyecto de Artículos sobre Responsabilidad del Estado por Hechos Internacionalmente Ilícitos, noviembre de 2001, Suplemento No. 10 (A/56/10), capítulo IV.E.1: C-286. El Artículo IV establece: “1.
 (a) Se considerará hecho del Estado según el derecho internacional el comportamiento de todo órgano del Estado, ya sea que ejerza funciones legislativas, ejecutivas, judiciales o de otra índole, cualquiera que sea su posición en la organización del Estado y tanto si pertenece al gobierno central como a una división territorial del Estado. (b) Se entenderá que órgano incluye toda persona o entidad que tenga esa condición según el derecho interno del Estado”. Cl. Reply ¶¶ 202-203. Resp. CM ¶ 691, que cita la Decisión sobre Jurisdicción en ¶ 276. Resp. CM ¶ 692. 271 Teinver S.A., Transportes de Cercanías S.A. y Autobuses Urbanos del Sur S.A. c. La República Argentina (Caso CIADI No. ARB/09/1) Laudo Demandada asevera que las Demandantes no cumplieron con su carga de la prueba respecto de estos actos. La Demandada alega, asimismo, que las noticias periodísticas que especulan sobre las intenciones personales del Sr. ... no son atribuibles al Estado conforme al Artículo 4 del Proyecto de Artículos de la CDI.
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/
 

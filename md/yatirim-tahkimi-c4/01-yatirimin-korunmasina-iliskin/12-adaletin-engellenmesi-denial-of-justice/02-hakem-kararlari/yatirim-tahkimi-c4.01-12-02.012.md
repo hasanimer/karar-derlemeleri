@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-12-02"
 parca: "12/18"
-sira: "1537-1546"
+sira: "1548-1557"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c4.01-12-02.011.md"
 sonraki: "yatirim-tahkimi-c4.01-12-02.013.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 12/18 · sıra 1537-1546. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 12/18 · sıra 1548-1557. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Supervision y Control S.A. v. Republic of Costa Rica, ICSID Case No. ARB/12/4, AWARD (January 18, 2017) \[İngilizce]
 

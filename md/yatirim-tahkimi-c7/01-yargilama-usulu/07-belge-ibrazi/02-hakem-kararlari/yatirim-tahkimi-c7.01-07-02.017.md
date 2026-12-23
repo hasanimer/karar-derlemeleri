@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "17/50"
-sira: "1141-1151"
+sira: "1167-1177"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-07-02.016.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.018.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 17/50 · sıra 1141-1151. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 17/50 · sıra 1167-1177. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## TC Energy Corporation and TransCanada Pipelines Limited v. United States of America, ICSID Case No. ARB/21/63, Addendum to the Privilege Expert's Report (January 30, 2024) \[İngilizce]
 

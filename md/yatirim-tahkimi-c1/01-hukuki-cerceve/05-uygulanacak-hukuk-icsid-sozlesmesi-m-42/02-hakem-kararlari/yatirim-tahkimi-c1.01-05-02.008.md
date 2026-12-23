@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "8/22"
-sira: "437-442"
+sira: "444-449"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c1.01-05-02.007.md"
 sonraki: "yatirim-tahkimi-c1.01-05-02.009.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 8/22 · sıra 437-442. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 8/22 · sıra 444-449. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Silver Ridge Power BV v. Italian Republic, ICSID Case No. ARB/15/37, Award (February 26, 2021) \[İngilizce]
 

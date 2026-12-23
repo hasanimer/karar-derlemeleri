@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "18/25"
-sira: "291-303"
-karar_sayisi: 13
+sira: "309-322"
+karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-02-02.017.md"
 sonraki: "yatirim-tahkimi-c7.01-02-02.019.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 18/25 · sıra 291-303. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 18/25 · sıra 309-322. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Niko Resources (Bangladesh) Ltd. v. Bangladesh Petroleum Exploration & Production Company Limited ("Bapex"), ICSID Case No. ARB/10/11, Procedural Order No. 6 (May 1, 2014) \[İngilizce]
 
@@ -136,7 +136,7 @@ provision of security are not binding, are not convincing and were issued in cas
 92\. The Claimants have drawn the Committee’s attention to certain pending arbitral proceedings, in which the Republic has allegedly not complied with provisional measures. The Republic rejects the allegation. Although States are expected to comply See para. 76 supra. Claimants’ Request, paras. 42 – 48. Duke Energy Electroquil Partners and Electroquil S.A. v. Republic of Ecuador,ICSID Case No. ARB/04/19(“Electroquil”); See Doc. EEA 50. Acknowledged by Claimants: Transc. p. 87, l. 9 – 11. See Respondent’s Rejoinder, footnote 150, with a list of cases and chart in p. 104 of Ecuador’s Opening Memorial. Perenco Ecuador Limited v. Republic of Ecuador,ICSID Case No. ARB/08/6, Decision on Provisional Measures dated May 08, 2009 (“Perenco”),Doc. CAA 20, Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Procedural Order No. 1 concerning provisional measures dated June 29, 2009 (“Burlington”), Doc.
 CAA 4, Chevron Bangladesh Block Twelve, Ltd. and Chevron Bangladesh Decision on the Stay of Enforcement with provisional measures issued by investment tribunals, whether in individual cases a State has complied or not with such orders is irrelevant for the issue under discussion: whether the risk of non-enforcement of the Award in Ecuador has increased. Enforcement Outside Ecuador …
 
-**Hassan Awdi, Enterprise Business Consultants, Inc. and Alfa El Corporation v. Romania, ICSID Case No. ARB/10/13, Decision on the admissibility of the Respondent's third objection to jurisdiction and admissibility of Claimants’ claims (July 26, 2013) \[İngilizce]:**
+## Hassan Awdi, Enterprise Business Consultants, Inc. and Alfa El Corporation v. Romania, ICSID Case No. ARB/10/13, Decision on the admissibility of the Respondent's third objection to jurisdiction and admissibility of Claimants’ claims (July 26, 2013) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw4152_0.pdf
 

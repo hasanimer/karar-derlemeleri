@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-03"
 parca: "1/2"
-sira: "116-124"
+sira: "117-125"
 karar_sayisi: 9
 sonraki: "yatirim-tahkimi-c10.01-02-03.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Tesw6aGdYVvsp2RaoOMJgrvzq0lS_iT-/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › C. HAKEM KARARLARI · parça 1/2 · sıra 116-124. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › C. HAKEM KARARLARI · parça 1/2 · sıra 117-125. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Silver Bull Resources, Inc. v. United Mexican States, ICSID Case No. ARB/23/24, Award (May 29, 2026) \[İngilizce]
 

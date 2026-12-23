@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "18/18"
-sira: "223-227"
-karar_sayisi: 5
+sira: "227-232"
+karar_sayisi: 6
 onceki: "yatirim-tahkimi-c2.01-02-02.017.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 18/18 · sıra 223-227. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 18/18 · sıra 227-232. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Alex Genin and others v. Republic of Estonia, ICSID Case No. ARB/99/2, Award of the Tribunal (June 25, 2001) \[İngilizce]
 
@@ -88,7 +88,7 @@ Néanmoins la clause (b) de l'alinéa (2) de l'article 25 de la Convention rend 
 
 30\. Il est constant que, selon le droit sénégalais, la SOABI, société anonyme ayant son siège social à Dakar, possède la nationalité de la République du Sénégal, Etat contractant partie au différend soumis au Centre. La rédaction de la clause compromissoire, (ce, sans qu'il soit préjugé du mérite du moyen pris de ce que les parties n'ont pas consenti à soumettre le présent différend à la compétence du CIRDI), montre clairement que les parties ont été conscientes de ce fait et qu'elles ont voulu donner qualité à la SOABI pour être partie aux procédures d'arbitrage éventuelles visées par cette clause. Cette volonté s'est traduite par la formule suivante: "Les soussignés conviennent expressément que l'arbitrage sera soumis aux règles établies par la Convention pour le règlement des différends entre Etats et Ressortissants d'autres Etats, élaborée par la Banque Internationale pour la Reconstruction et le Développement dite "BIRD". A cet effet, le Gouvernement accepte de considérer comme remplie la condition de nationalité prescrite par l'article 25 de ladite convention "BIRD".
 
-**Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]:**
+## Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw1346.pdf
 

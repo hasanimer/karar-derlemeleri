@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "3/7"
-sira: "394-406"
-karar_sayisi: 13
+sira: "408-421"
+karar_sayisi: 14
 onceki: "yatirim-tahkimi-c9.01-08-02.002.md"
 sonraki: "yatirim-tahkimi-c9.01-08-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 3/7 · sıra 394-406. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 3/7 · sıra 408-421. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Watkins Holdings S.à r.l. and others v. Kingdom of Spain, ICSID Case No. ARB/15/44, Decision on claimants’ rule 41(5) application for dismissal of respondent’s request for revision of the award (January 22, 2024) \[İngilizce]
 
@@ -163,7 +163,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 203\. Con base en la decisión de rectificación de Enron c. Argentina257 – que falló que hay exceso de poder no solo cuando un tribunal no decide un asunto debidamente presentado y peticionado, sino también cuando decide un asunto no solicitado – la Demandante en Anulación concluye que 252 MdA, ¶ 118; Réplica de Anulación, ¶ 79; Tr. Día 1, 58:1-6. El Comité nota que la posición de la República no es del todo clara: mientras en el MdA (¶ 118) la fundamentación consistía en que el Tribunal había decidido algo que no había sido reclamado por Valores y Consorcio, en la Réplica de Anulación (¶¶ 79-81) Venezuela parecería restarle importancia a esto último para sostener que lo verdaderamente relevante era que el Tribunal había excedido el ámbito de jurisdicción que él mismo había delimitado; sin embargo, durante la Audiencia de Anulación retornó al primer argumento (Tr. Día 1, 58:1-6). El Comité observa que, a menudo, Venezuela mezcla ambas cuestiones, por lo que se hace difícil la comprensión de su postura. En los párrafos siguientes, el Comité intentará reflejar lo mejor posible los argumentos de la República. 253 MdA, ¶¶ 112-115; Réplica de Anulación, ¶¶ 82-84; Tr. Día 1, 56:6-57:22.
 254 Réplica de Anulación, ¶ 94. 255 MdA, ¶¶ 116-117 (el Comité resalta que, en el ¶ 116 del MdA, Venezuela cita el ¶ 587 del Laudo, pero se equivoca en la referencia de la nota al pie 136, ya que allí se consigna el ¶ 240 del Laudo); Réplica de Anulación, ¶¶ 89, 95. 256 Réplica de Anulación, ¶¶ 90-92; Tr. Día 1, 59:6-17. 257 Enron c. Argentina (Rectificación), ¶ 42 (RLA-239). Venezuela se apoya también en Occidental c. Ecuador, ¶ 50 (RLA-194) y Wena c. Egipto, ¶ 25 (CLA-109). Case 1:19-cv-00046-ACR-RMM Document 41-1 Filed 04/14/23 Page 66 of 125 46 la decisión del Tribunal constituye una extralimitación manifiesta de facultades258.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

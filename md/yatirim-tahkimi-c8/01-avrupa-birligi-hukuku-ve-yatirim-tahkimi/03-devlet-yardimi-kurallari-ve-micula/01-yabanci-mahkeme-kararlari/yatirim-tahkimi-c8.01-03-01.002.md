@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "2/2"
-sira: "223-228"
+sira: "230-235"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c8.01-03-01.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › B. YABANCI MAHKEME KARARLARI · parça 2/2 · sıra 223-228. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › B. YABANCI MAHKEME KARARLARI · parça 2/2 · sıra 230-235. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## European Food SA and others v. European Commission, General Court of the European Union, Case T-624/15, Judgment of the General Court (June 18, 2019) \[İngilizce]
 

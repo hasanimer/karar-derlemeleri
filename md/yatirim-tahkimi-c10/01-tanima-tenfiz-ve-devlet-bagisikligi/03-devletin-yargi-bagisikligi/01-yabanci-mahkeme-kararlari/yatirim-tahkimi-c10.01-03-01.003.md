@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "3/9"
-sira: "166-180"
+sira: "167-181"
 karar_sayisi: 15
 onceki: "yatirim-tahkimi-c10.01-03-01.002.md"
 sonraki: "yatirim-tahkimi-c10.01-03-01.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 3/9 · sıra 166-180. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 3/9 · sıra 167-181. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yukos Capital Limited v. Russian Federation, United States District Court for the District of Columbia, No. 1:22-cv-00798, Memorandum Opinion (June 11, 2025) \[İngilizce]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "16/22"
-sira: "507-516"
-karar_sayisi: 10
+sira: "516-526"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c1.01-05-02.015.md"
 sonraki: "yatirim-tahkimi-c1.01-05-02.017.md"
 kaynak_pdf: "https://drive.google.com/file/d/1hHvLzE0zOpfCu3iBltAtdbHzATrCSiyU/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 16/22 · sıra 507-516. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 16/22 · sıra 516-526. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
 
@@ -126,7 +126,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 En aras de apaciguar estas objeciones, el término 'arbitrarias' ha sustituido a la palabra 'inadmisibles'. Asimismo, se ha incluido un texto-protocolo (sección 2) en el cual el trato básico se define en mayor profundidad como aquel que contiene ya sea el trato nacional, o el trato de la nación más favorecida, dependiendo de cuál de los dos tratos es más favorable para el inversionista. Además de eso, el trato debe cumplir con el estándar mínimo del Derecho internacional para el trato de extranjeros \[Traducción del Tribunal]. La carta luego explica que el párrafo relativo al derecho aplicable fue agregado en respuesta a las “objeciones fundamentales” \[Traducción del Tribunal] al arbitraje internacional presentadas inicialmente por Venezuela, sobre la base de la doctrina Calvo. El texto acordado “puede considerarse algo así como una innovacion” \[Traducción del Tribunal]. La Exposición de Motivos presentada ante el Congreso venezolano persigue el mismo propósito: Tratamiento no inferior al mínimo exigido por el Derecho Internacional para el trato de nacionales extranjeros. Esto es, por definición, una obligación preexistente de las partes, independientemente del Convenio.
 Su inclusión expresa en el Protocolo que forma parte integrante del Convenio tiene, sin embargo, gran importancia porque precisa expresiones tales como ‘trato justo y equitativo’ y limita así la discrecionalidad de eventuales árbitros al examinar la conducta de cualquiera de las partes. La relación entre los Artículos 3 y 4 (2)
 
-**Hassan Awdi, Enterprise Business Consultants, Inc. and Alfa El Corporation v. Romania, ICSID Case No. ARB/10/13, Decision on the admissibility of the Respondent's third objection to jurisdiction and admissibility of Claimants’ claims (July 26, 2013) \[İngilizce]:**
+## Hassan Awdi, Enterprise Business Consultants, Inc. and Alfa El Corporation v. Romania, ICSID Case No. ARB/10/13, Decision on the admissibility of the Respondent's third objection to jurisdiction and admissibility of Claimants’ claims (July 26, 2013) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw4152_0.pdf
 

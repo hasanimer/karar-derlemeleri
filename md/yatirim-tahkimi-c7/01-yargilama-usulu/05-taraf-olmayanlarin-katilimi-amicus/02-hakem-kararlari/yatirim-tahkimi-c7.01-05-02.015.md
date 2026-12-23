@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "15/15"
-sira: "637-646"
+sira: "659-668"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-05-02.014.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 15/15 · sıra 637-646. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 15/15 · sıra 659-668. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Electrabel S.A. v. Hungary, ICSID Case No. ARB/07/19, Procedural Order No. 4 (April 28, 2009) \[İngilizce]
 

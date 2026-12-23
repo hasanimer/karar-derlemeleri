@@ -9,15 +9,15 @@ karar_sayisi: 14949
 dosya_sayisi: 691
 kaynak_pdf: "https://drive.google.com/file/d/1m2-_-6lDyG_3P3_cWJjBt7lU6FdOVm9W/view"
 paylasim: "https://x.com/hakandimdik/status/2124454352404320562"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
-durum: "guncel"
+durum: "eski-surum"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 
 # Kira Hukuku Emsal Kararlar: §1. GENEL (ADÎ) KİRA HÜKÜMLERİ
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar (V7)" · 5.668 sayfa · 14.949 karar · 691 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar (V7)" · 5.668 sayfa · 14.949 karar · 691 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın. ESKİ SÜRÜM; güncel hâli: [md/kira-v8-c1/](../kira-v8-c1/00-icindekiler.md).
 
 [Derlemenin ana dizini](00-icindekiler.md). Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanın `sonraki` alanındadır. Bağlantısız başlıkların kendi kararı yoktur, kararlar alt başlıklarındadır. "(boş başlık; kararlar sonraki başlıkta)" yazan başlığın altında kaynakta karar da alt başlık da yoktur; dizini yoktur.
 

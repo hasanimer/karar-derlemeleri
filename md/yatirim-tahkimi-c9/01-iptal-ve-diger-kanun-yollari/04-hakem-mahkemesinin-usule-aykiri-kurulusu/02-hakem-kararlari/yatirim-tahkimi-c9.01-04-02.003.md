@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "3/3"
-sira: "239-244"
+sira: "247-252"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c9.01-04-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IV. HAKEM MAHKEMESİNİN USULE AYKIRI KURULUŞU › C. HAKEM KARARLARI · parça 3/3 · sıra 239-244. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IV. HAKEM MAHKEMESİNİN USULE AYKIRI KURULUŞU › C. HAKEM KARARLARI · parça 3/3 · sıra 247-252. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Libananco Holdings Co. Limited v. Republic of Turkey, ICSID Case No. ARB/06/8, Excerpts of Decision on Annulment (May 22, 2013) \[İngilizce]
 

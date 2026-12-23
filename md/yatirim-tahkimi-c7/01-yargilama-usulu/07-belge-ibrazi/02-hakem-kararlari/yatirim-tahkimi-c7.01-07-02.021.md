@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "21/50"
-sira: "1177-1185"
+sira: "1203-1211"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-07-02.020.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.022.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 21/50 · sıra 1177-1185. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 21/50 · sıra 1203-1211. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Interconexión Eléctrica S.A. E.S.P. v. Republic of Chile, ICSID Case No. ARB/21/27, Procedural Order No. 4 (December 17, 2022) \[İspanyolca]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "7/9"
-sira: "251-262"
+sira: "253-264"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c5.01-05-02.006.md"
 sonraki: "yatirim-tahkimi-c5.01-05-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 7/9 · sıra 251-262. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 7/9 · sıra 253-264. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Elsamex, S.A. v. Republic of Honduras, ICSID Case No. ARB/09/4, Award (November 16, 2012) \[İspanyolca]
 

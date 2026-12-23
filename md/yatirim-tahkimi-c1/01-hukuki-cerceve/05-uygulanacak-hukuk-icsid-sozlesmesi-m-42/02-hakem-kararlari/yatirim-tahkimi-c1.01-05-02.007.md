@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "7/22"
-sira: "428-436"
-karar_sayisi: 9
+sira: "433-443"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c1.01-05-02.006.md"
 sonraki: "yatirim-tahkimi-c1.01-05-02.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1hHvLzE0zOpfCu3iBltAtdbHzATrCSiyU/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 7/22 · sıra 428-436. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 7/22 · sıra 433-443. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (November 5, 2021) \[İngilizce]
 
@@ -100,7 +100,7 @@ It is uncontroversial that EU law derives from international treaties and is the
 
 …
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 
@@ -133,7 +133,7 @@ DS21444_En.pdf
 
 53\. The hearing was held from 2 to 7 November 2015. In a note on the organisation of the hearing, the Tribunal had confirmed its principal objectives: … to determine BAPEX’s Request for Leave to Submit One Additional Pleading and Counterclaims, 25 September 2015 (B-CD.4). Summary Minutes of the Pre-Hearing Conference of 1 October 2015, paragraph 7. (i) the nature and content of the laws and standards which apply to Niko’s conduct of the drilling and the relief operations (the “Applicable Laws and Standards”); (ii) whether any breaches of these Applicable Laws and Standards occurred which caused or contributed to the blowouts and the damage caused by them (the “Breaches”). \[…] (iii) In addition, both Parties have raised issues concerning the rules governing Niko’s liability for any Breaches that may have occurred.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

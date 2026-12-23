@@ -9,7 +9,7 @@ karar_sayisi: 305
 dosya_sayisi: 33
 kaynak_pdf: "https://drive.google.com/file/d/1VGDFTViv85z8cj5yM61725b3j9watCVX/view"
 paylasim: "https://x.com/hakandimdik/status/2134933118775599580"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "kabul edilebilir"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

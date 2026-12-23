@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-12-02"
 parca: "17/18"
-sira: "1581-1587"
+sira: "1592-1598"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c4.01-12-02.016.md"
 sonraki: "yatirim-tahkimi-c4.01-12-02.018.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 17/18 · sıra 1581-1587. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XII. ADALETİN ENGELLENMESİ (DENIAL OF JUSTICE) › C. HAKEM KARARLARI · parça 17/18 · sıra 1592-1598. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Marvin Roy Feldman Karpa v. United Mexican States, ICSID Case No. ARB(AF)/99/1, Award of the Tribunal (December 16, 2002) \[İngilizce]
 

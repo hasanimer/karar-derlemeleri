@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "6/9"
-sira: "212-225"
+sira: "213-226"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c10.01-03-01.005.md"
 sonraki: "yatirim-tahkimi-c10.01-03-01.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 6/9 · sıra 212-225. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 6/9 · sıra 213-226. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Levy et al v. Republic of Guinea, United States District Court for the District of Columbia, No. 1:19-cv-02405, Memorandum Opinion (July 10, 2020) \[İngilizce]
 

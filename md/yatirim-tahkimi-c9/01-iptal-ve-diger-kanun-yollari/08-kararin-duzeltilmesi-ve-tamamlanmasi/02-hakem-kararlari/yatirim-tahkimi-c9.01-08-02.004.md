@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "4/7"
-sira: "407-415"
-karar_sayisi: 9
+sira: "422-431"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c9.01-08-02.003.md"
 sonraki: "yatirim-tahkimi-c9.01-08-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 4/7 · sıra 407-415. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 4/7 · sıra 422-431. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## TECO Guatemala Holdings, LLC v. Republic of Guatemala, ICSID Case No. ARB/10/23, Decision on Stay of Enforcement (May 17, 2021) \[İngilizce]
 
@@ -211,3 +211,19 @@ DS12712_Sp.pdf
 30\. El artículo 49(2) del Convenio del CIADI, citado anteriormente, requiere que una de las partes presente una solicitud para que cualquier error de escritura (clerical error), aritmético o similar del laudo sea rectificado por el Tribunal. La disposición no menciona que el Tribunal pueda realizar una rectificación de tal error por su propia iniciativa. Este no es el tema en el presente caso. La Demandada ha alegado un error en el cálculo de los montos listados en la columna 4 del cuadro del párrafo 785. Invoca el Artículo 49(2) y solicita al Tribunal que proceda con la rectificación del error. Sin embargo, si en la corrección del error del monto identificado por la Demandada el Tribunal encuentra que el mismo monto incluye otro error, el Tribunal no podría simplemente corregir el error invocado por la Demandada, sabiendo que existe otro error en el mismo monto y que tiene efecto en el Laudo.
 En el caso en que la parte solicitante haya identificado correctamente un error de escritura (clerical error), o aritmético en un monto, es deber del Tribunal no solo corregir el error invocado por la parte solicitante, sino otros errores en el mismo monto, de modo que todos los componentes erróneos del Laudo, relacionados con el mismo monto, sean corregidos. De lo contrario, el Tribunal estaría corrigiendo un error matemático en una cantidad, pero dejando en su lugar otro error matemático relacionado con la misma cantidad. Esto es parte del poder inherente de toma de decisiones del Tribunal que ejerce independientemente de la solicitud de la parte. Si esto se hace, como en el presente caso, el Tribunal debe proceder con la rectificación de tal manera que el resultado total del Laudo sea correcto.
 Por ejemplo, (1) si la parte solicitante identifica el error correctamente, pero declara que no puede hacer la corrección apropiada y proporcionar un número, el Tribunal debe proceder con la rectificación y determinar la solución; y (2) si la parte solicitante identifica el error correctamente y ofrece un número o monto rectificado y el Tribunal considera que efectivamente existe un error, pero que el cálculo realizado por la parte solicitante es incorrecto, el Tribunal, al tiempo que acepta el error, puede proceder a la rectificación en función de su propia evaluación de la solución correcta, que puede no ser la misma que ha sido presentada por la parte solicitante. Ambas situaciones pueden verse al considerar la Solicitud de la Demandada y las partes respectivas del Laudo.
+
+## Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Decision on Annulment (May 29, 2019) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C520/
+
+DS12192_En.pdf
+
+225\. The Claimants contend that Argentina had the remedy for this issue: it could have sought a supplementary decision under Article 49(2) of the ICSID Convention and Arbitration Rule 49, but it chose not to avail itself of that remedy, and it cannot now seek annulment under those same grounds here. c.The Committee’s Analysis …
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C520/
+
+DS12192_Sp.pdf
+
+225\. Las Demandantes sostienen que Argentina contaba con un recurso para esta cuestión: podía haber procurado obtener una decisión suplementaria con arreglo al Artículo 49(2) del Convenio del CIADI, y la Regla 49 de las Reglas de Arbitraje del CIADI, pero optó por no hacer uso de ese recurso, y ahora no puede pretender la anulación bajo esas mismas causales en el marco del presente procedimiento. c.El Análisis del Comité

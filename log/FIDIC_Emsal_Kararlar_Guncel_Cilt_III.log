@@ -1,0 +1,1150 @@
+Dosya        : FIDIC_Emsal_Kararlar_Guncel_Cilt_III.pdf
+Sayfa        : 444 (incelenen: 7–444) | Üretici: LibreOffice 24.2 | Başlık: FIDIC Sözleşmelerine İlişkin Emsal Kararlar – Cilt III
+Metin        : sayfa başına ortanca 3016 karakter; yalnız görselden oluşan sayfa: 0/438
+Yer imi      : 150 (ilki s. 7: YABANCI MAHKEME KARARLARI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×438
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.7: YABANCI MAHKEME KARARLARI
+      13b → 2 [yer imi] |     22 | s.7: I. UYUŞMAZLIK KURULU (DAB/DAAB) KARARLARININ
+      12b → 3 [yer imi] |    130 | s.7: 1. Birleşik Krallık
+    11.5b → 4 |   1517 | s.7: Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Honeywell In
+Paragraf     : satır sonu boşluk %84, sağ kenara dayanan %85 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 7 )
+Yazıldı      : ara/FIDIC_Emsal_Kararlar_Guncel_Cilt_III/FIDIC_Emsal_Kararlar_Guncel_Cilt_III.md (1.3 MB)
+Sayfa aralığı: 7–444
+Başlıklar    : h1: 1, h2: 19, h3: 130, h4: 1092 | paragraf: 2160 | liste maddesi: 0 | aralıktaki yer imi: 150
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 438, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×438
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 7–444
+Karakter (boşluksuz) : PDF 1030950 | MD 1030950
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 438 satır / 5160 karakter
+  üst/altbilgi: 'Sayfa # / #'×438
+PDF'te olup MD'de olmayan : 5 yer, 5 karakter
+MD'de olup PDF'te olmayan : 5 yer, 5 karakter
+Tek karakter farkı        : 15
+  EKSİK [1] …onClauses77and78oftheAgreement▶
+  EKSİK [1] …narbitrationawards.Section34of▶
+  EKSİK [1] …eResidentEngineer'sletterdated▶
+  EKSİK [1] …re,theContractoralsoreliedupon▶
+  EKSİK [1] …theContractors/Respondentswere▶
+  FAZLA [1] …pondentarguesthatthePetitioner▶
+  FAZLA [1] …ignoreandlosesightofParliament▶
+  FAZLA [1] …mLeaderwhowaspartoftheEngineer▶
+  FAZLA [1] …half,itreliedupontheTeamLeader▶
+  FAZLA [1] …hadapproachedthesaid„Engineers▶
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0024
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+13	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Honeywell International Middle East Ltd v Meydan Group LLC, \[2014] EWHC 1344 (TCC), 30.04.2014 \[İngilizce]
+17	4	ALT	0	*Orijinal metin (İngilizce*)
+21	4	ALT	0	*Türkçe çevirisi*
+27	4	KUNYE	7	Paris İstinaf Mahkemesi (Pôle 5 – Chambre 16), RG n° 20/17978, 31.05.2022 \[Fransızca]
+29	4	ALT	0	*Orijinal metin (Fransızca*)
+33	4	ALT	0	*Türkçe çevirisi*
+37	4	KUNYE	7	Paris İstinaf Mahkemesi (Pôle 5 – Chambre 16), Todini Costruzioni Generali S.p.A. v Ukravtodor, RG n° 18/21326, 09.03.2021 \[Fransızca]
+39	4	ALT	0	*Orijinal metin (Fransızca*)
+43	4	ALT	0	*Türkçe çevirisi*
+49	4	KUNYE	7	Güney Afrika Gauteng Yüksek Mahkemesi (Johannesburg), Stefanutti Stocks (Pty) Ltd v S8 Property (Pty) Ltd, Case No. 20088/2013, 23.10.2013 \[İngilizce]
+51	4	ALT	0	*Orijinal metin (İngilizce*)
+55	4	ALT	0	*Türkçe çevirisi*
+61	4	KUNYE	7	Madras Yüksek Mahkemesi, IJM-SCL JV v National Highways Authority of India, 07.01.2020 \[İngilizce]
+63	4	ALT	0	*Orijinal metin (İngilizce*)
+69	4	ALT	0	*Türkçe çevirisi*
+77	4	KUNYE	7	Delhi Yüksek Mahkemesi, Wapcos Ltd v Salma Dam Joint Venture, 14.11.2019 \[İngilizce]
+79	4	ALT	0	*Orijinal metin (İngilizce*)
+87	4	ALT	0	*Türkçe çevirisi*
+95	4	KUNYE	7	Madras Yüksek Mahkemesi, Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail Ltd, 08.09.2015 \[İngilizce]
+97	4	ALT	0	*Orijinal metin (İngilizce*)
+103	4	ALT	0	*Türkçe çevirisi*
+109	4	KUNYE	7	Andhra Pradesh Yüksek Mahkemesi, Kalyan Constructions v Kayson Constructions Company \[İngilizce]
+111	4	ALT	0	*Orijinal metin (İngilizce*)
+115	4	ALT	0	*Türkçe çevirisi*
+121	4	KUNYE	7	Ontario İstinaf Mahkemesi, Baffinland Iron Mines LP v Tower-EBC G.P./S.E.N.C., 2023 ONCA 245, 13.04.2023 \[İngilizce]
+123	4	ALT	0	*Orijinal metin (İngilizce*)
+131	4	ALT	0	*Türkçe çevirisi*
+139	4	KUNYE	7	Ontario Yüksek Adalet Mahkemesi, Baffinland Iron Mines LP v Tower-EBC G.P./S.E.N.C., 2022 ONSC 1900, 11.04.2022 \[İngilizce]
+141	4	ALT	0	*Orijinal metin (İngilizce*)
+147	4	ALT	0	*Türkçe çevirisi*
+155	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SogeaSatom SAS v National Irrigation Authority formerly National Irrigation Board, Commercial Case E320of2022, \[2023] KEHC 22767, 26.09.2023 \[İngilizce]
+157	4	ALT	0	*Orijinal metin (İngilizce*)
+165	4	ALT	0	*Türkçe çevirisi*
+173	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SBI International Holdings AG v Kenya National Highways Authority, Civil Case E968of2022, \[2023] KEHC 20793, 28.07.2023 \[İngilizce]
+175	4	ALT	0	*Orijinal metin (İngilizce*)
+185	4	ALT	0	*Türkçe çevirisi*
+197	4	KUNYE	7	Namibya Yüksek Mahkemesi, Zillion Investment Holding (Pty) Ltd v SalzGossow (Pty) Ltd, SA 17/2017, \[2019] NASC 10, 17.04.2019 \[İngilizce]
+199	4	ALT	0	*Orijinal metin (İngilizce*)
+203	4	ALT	0	*Türkçe çevirisi*
+207	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek Ana Daire), SalzGossow (Pty) Ltd v Zillion Investment Holdings (Pty) Ltd, A 44/2016, \[2017] NAHCMD 72, 09.03.2017 \[İngilizce]: *Orijinal metin (İngilizce*)
+211	4	ALT	0	*Türkçe çevirisi*
+215	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Roads Authority v Kuchling, APPEAL 188 of 2015, \[2016] NAHCMD 32, 22.02.2016 \[İngilizce]
+217	4	ALT	0	*Orijinal metin (İngilizce*)
+225	4	ALT	0	*Türkçe çevirisi*
+235	4	KUNYE	7	Singapur Temyiz Mahkemesi, BTN ve BTO v BTP ve BTQ \[2020] SGCA 105, 23.10.2020 \[İngilizce]
+237	4	ALT	0	*Orijinal metin (İngilizce*)
+241	4	ALT	0	*Türkçe çevirisi*
+245	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation (Indonesia), \[2014] SGHC 146, 16.07.2014 \[İngilizce]
+249	4	ALT	0	*Orijinal metin (İngilizce*)
+261	4	ALT	0	*Türkçe çevirisi*
+273	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation, \[2010] SGHC 202, 20.07.2010 \[İngilizce]
+277	4	ALT	0	*Orijinal metin (İngilizce*)
+285	4	ALT	0	*Türkçe çevirisi*
+293	4	KUNYE	7	Singapur Temyiz Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation \[2015] SGCA 30 \[İngilizce]
+295	4	ALT	0	*Orijinal metin (İngilizce*)
+301	4	ALT	0	*Türkçe çevirisi*
+307	4	KUNYE	7	Singapur Temyiz Mahkemesi, CRW Joint Operation v PT Perusahaan Gas Negara (Persero) TBK \[2011] SGCA 33 \[İngilizce]
+309	4	ALT	0	*Orijinal metin (İngilizce*)
+313	4	ALT	0	*Türkçe çevirisi*
+321	4	KUNYE	7	Ontario Yüksek Adalet Mahkemesi, Baffinland Iron Mines LP v Tower-EBC G.P./S.E.N.C., 2022 ONSC 1900, 11.04.2022 \[İngilizce]
+323	4	ALT	0	*Orijinal metin (İngilizce*)
+327	4	ALT	0	*Türkçe çevirisi*
+333	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), KTDA Power Company Limited v Jiangxi Water Hydropower Construction Company Ltd, Commercial Miscellaneous Application E615of2024, \[2025] KEHC 2255, 28.02.2025 \[İngilizce]
+335	4	ALT	0	*Orijinal metin (İngilizce*)
+347	4	ALT	0	*Türkçe çevirisi*
+361	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Namibian Electrical Services CC v PD Theron Associates, HCMDCIVACTCON 4238 of 2018, \[2022] NAHCMD 486, 16.09.2022 \[İngilizce]
+363	4	ALT	0	*Orijinal metin (İngilizce*)
+373	4	ALT	0	*Türkçe çevirisi*
+387	4	KUNYE	7	Yüksek Mahkeme (Ticaret Mahkemesi), Toucan Energy Holdings Ltd v Wirsol Energy Ltd, \[2021] EWHC 895 (Comm), 14.04.2021 \[İngilizce]
+389	4	ALT	0	*Orijinal metin (İngilizce*)
+393	4	ALT	0	*Türkçe çevirisi*
+397	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Al-Waddan Hotel Ltd v Man Enterprise SAL (Offshore) \[2015] EWHC 4796 (TCC), 12.12.2014 \[İngilizce]
+399	4	ALT	0	*Orijinal metin (İngilizce*)
+403	4	ALT	0	*Türkçe çevirisi*
+407	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Peterborough City Council v Enterprise Managed Services Ltd \[2014] EWHC 3193 (TCC), 10.10.2014 \[İngilizce]
+409	4	ALT	0	*Orijinal metin (İngilizce*)
+413	4	ALT	0	*Türkçe çevirisi*
+417	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Honeywell International Middle East Ltd v Meydan Group LLC, \[2014] EWHC 1344 (TCC), 30.04.2014 \[İngilizce]
+421	4	ALT	0	*Orijinal metin (İngilizce*)
+429	4	ALT	0	*Türkçe çevirisi*
+437	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Man Enterprise SAL v Al- Waddan Hotel Ltd \[2013] EWHC 2356 (TCC), 23.05.2013 \[İngilizce]
+439	4	ALT	0	*Orijinal metin (İngilizce*)
+443	4	ALT	0	*Türkçe çevirisi*
+449	4	KUNYE	7	Tallinn İstinaf Mahkemesi (Tallinna Ringkonnakohus), Tesman Ehitus OÜ v Saaremaa vald, 16.02.2024 \[Estonca]
+451	4	ALT	0	*Orijinal metin (Estonca*)
+455	4	ALT	0	*Türkçe çevirisi*
+461	4	KUNYE	7	Paris İstinaf Mahkemesi (Pôle 5 – Chambre 16), SEW Infrastructure Ltd v Ethiopian Roads Authority, 09.01.2024 \[Fransızca]
+463	4	ALT	0	*Orijinal metin (Fransızca*)
+469	4	ALT	0	*Türkçe çevirisi*
+477	4	KUNYE	7	Gana Yüksek Mahkemesi, Tieso Ghana Ltd v Euroget De-Invest SA \[2019] GHASC 38, Civil Appeal No. J4/34/2019, 24.07.2019 \[İngilizce]
+479	4	ALT	0	*Orijinal metin (İngilizce*)
+483	4	ALT	0	*Türkçe çevirisi*
+489	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Western Cape Dairesi), Umlazi Civils (Pty) Ltd v Concor Construction (Pty) Ltd, Case No. 20967/2021, 10.07.2023 \[İngilizce]
+491	4	ALT	0	*Orijinal metin (İngilizce*)
+499	4	ALT	0	*Türkçe çevirisi*
+507	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, SA National Roads Agency SOC Ltd v Fountain Civil Engineering (Pty) Ltd \[2021] ZASCA 118, 20.09.2021 \[İngilizce]: *Orijinal metin (İngilizce*)
+511	4	ALT	0	*Türkçe çevirisi*
+515	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Gauteng Dairesi, Johannesburg), Divine Inspiration Trading 130 (Pty) Ltd v Aveng Grinaker-LTA (Pty) Ltd, Case No. 2015/10455, 13.05.2016 \[İngilizce]
+517	4	ALT	0	*Orijinal metin (İngilizce*)
+525	4	ALT	0	*Türkçe çevirisi*
+531	4	KUNYE	7	Güney Afrika Gauteng Yüksek Mahkemesi (Johannesburg), Stefanutti Stocks (Pty) Ltd v S8 Property (Pty) Ltd, Case No. 20088/2013, 23.10.2013 \[İngilizce]
+533	4	ALT	0	*Orijinal metin (İngilizce*)
+541	4	ALT	0	*Türkçe çevirisi*
+551	4	KUNYE	7	Kerala Yüksek Mahkemesi, Marymatha Infrastructure Pvt Ltd v Roads & Bridges Development Corporation of Kerala Ltd, WP(C) No. 12353 of 2021, 21.06.2024 \[İngilizce]
+553	4	ALT	0	*Orijinal metin (İngilizce*)
+559	4	ALT	0	*Türkçe çevirisi*
+565	4	KUNYE	7	Delhi Yüksek Mahkemesi, Sojitz L T Consortium v Dedicated Freight Corridor, 18.01.2024 \[İngilizce]
+567	4	ALT	0	*Orijinal metin (İngilizce*)
+575	4	ALT	0	*Türkçe çevirisi*
+583	4	KUNYE	7	Jammu ve Keşmir Yüksek Mahkemesi, Union Territory Of J K v S P Singla Constructions Pvt Ltd, 02.02.2023 \[İngilizce]
+585	4	ALT	0	*Orijinal metin (İngilizce*)
+589	4	ALT	0	*Türkçe çevirisi*
+593	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]: *Orijinal metin (İngilizce*)
+599	4	ALT	0	*Türkçe çevirisi*
+605	4	KUNYE	7	Rajasthan Yüksek Mahkemesi (Jaipur), GCC JV AEC v Rajasthan Urban Infrastructure Development Project, 06.03.2020 \[İngilizce]
+607	4	ALT	0	*Orijinal metin (İngilizce*)
+617	4	ALT	0	*Türkçe çevirisi*
+627	4	KUNYE	7	Madras Yüksek Mahkemesi, IJM-SCL JV v National Highways Authority of India, 07.01.2020 \[İngilizce]
+629	4	ALT	0	*Orijinal metin (İngilizce*)
+637	4	ALT	0	*Türkçe çevirisi*
+645	4	KUNYE	7	Madras Yüksek Mahkemesi, Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail Ltd, 08.09.2015 \[İngilizce]
+647	4	ALT	0	*Orijinal metin (İngilizce*)
+659	4	ALT	0	*Türkçe çevirisi*
+671	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Hcc Ltd, 08.07.2014 \[İngilizce]
+673	4	ALT	0	*Orijinal metin (İngilizce*)
+685	4	ALT	0	*Türkçe çevirisi*
+697	4	KUNYE	7	Madras Yüksek Mahkemesi, Chennai Metro Rail Ltd v Lanco Infratech Ltd, 10.01.2014 \[İngilizce]
+699	4	ALT	0	*Orijinal metin (İngilizce*)
+713	4	ALT	0	*Türkçe çevirisi*
+727	4	KUNYE	7	Bombay Yüksek Mahkemesi, Capacite Infraprojects Ltd v T. Bhimjyani Realty Pvt Ltd, 2023:BHC-OS:8307 \[İngilizce]
+729	4	ALT	0	*Orijinal metin (İngilizce*)
+735	4	ALT	0	*Türkçe çevirisi*
+743	4	KUNYE	7	İsviçre Federal Mahkemesi, 1. Hukuk Dairesi, 4A_124/2014, 07.07.2014 \[İngilizce]
+745	4	ALT	0	*Orijinal metin (İngilizce*)
+751	4	ALT	0	*Türkçe çevirisi*
+765	4	KUNYE	7	Ontario Yüksek Adalet Mahkemesi, Baffinland Iron Mines LP v Tower-EBC G.P./S.E.N.C., 2022 ONSC 1900, 11.04.2022 \[İngilizce]
+767	4	ALT	0	*Orijinal metin (İngilizce*)
+773	4	ALT	0	*Türkçe çevirisi*
+781	4	KUNYE	7	Kenya İstinaf Mahkemesi, National Irrigation Authority v Satom SA, Civil Appeal E933 of 2023, \[2025] KECA 1472 (KLR), 12.09.2025 \[İngilizce]
+783	4	ALT	0	*Orijinal metin (İngilizce*)
+787	4	ALT	0	*Türkçe çevirisi*
+791	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SBI International Holdings AG v Kenya National Highways Authority, Commercial Case E968of2021, \[2025] KEHC 12434, 04.09.2025 \[İngilizce]
+793	4	ALT	0	*Orijinal metin (İngilizce*)
+807	4	ALT	0	*Türkçe çevirisi*
+821	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), KTDA Power Company Limited v Jiangxi Water Hydropower Construction Company Ltd, Commercial Miscellaneous Application E615of2024, \[2025] KEHC 2255, 28.02.2025 \[İngilizce]
+823	4	ALT	0	*Orijinal metin (İngilizce*)
+833	4	ALT	0	*Türkçe çevirisi*
+843	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), Strabag International GMBH v National Irrigation Authority, Formerly the National Irrigation Board) (Commercial Case E219of2023, \[2024] KEHC 3744, 19.04.2024 \[İngilizce]
+845	4	ALT	0	*Orijinal metin (İngilizce*)
+857	4	ALT	0	*Türkçe çevirisi*
+869	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SogeaSatom SAS v National Irrigation Authority formerly National Irrigation Board, Commercial Case E320of2022, \[2023] KEHC 22767, 26.09.2023 \[İngilizce]
+871	4	ALT	0	*Orijinal metin (İngilizce*)
+881	4	ALT	0	*Türkçe çevirisi*
+891	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SBI International Holdings AG v Kenya National Highways Authority, Civil Case E968of2022, \[2023] KEHC 20793, 28.07.2023 \[İngilizce]
+893	4	ALT	0	*Orijinal metin (İngilizce*)
+905	4	ALT	0	*Türkçe çevirisi*
+919	4	KUNYE	7	Mauritius Yüksek Mahkemesi, Minaco (Pty) Ltd v Laxmanbhai & Co, 2025 SCJ 21, 17.01.2025 \[İngilizce]
+921	4	ALT	0	*Orijinal metin (İngilizce*)
+927	4	ALT	0	*Türkçe çevirisi*
+935	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Namibian Electrical Services CC v PD Theron Associates, HCMDCIVACTCON 4238 of 2018, \[2022] NAHCMD 486, 16.09.2022 \[İngilizce]
+937	4	ALT	0	*Orijinal metin (İngilizce*)
+941	4	ALT	0	*Türkçe çevirisi*
+945	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Namibia Road Products and Services, Pty) Ltd v The Roads Authority of Namibia and Another (HCMDCIVMOTGEN 147 of 2020, \[2021] NAHCMD 485, 21.10.2021 \[İngilizce]
+947	4	ALT	0	*Orijinal metin (İngilizce*)
+951	4	ALT	0	*Türkçe çevirisi*
+955	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Velile Construction CC v Municipal Council Of Windhoek, HCMDCIVACTCON 2916 of 2019, \[2021] NAHCMD 463, 05.10.2021 \[İngilizce]
+957	4	ALT	0	*Orijinal metin (İngilizce*)
+963	4	ALT	0	*Türkçe çevirisi*
+969	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Roads Authority v Kuchling, APPEAL 188 of 2015, \[2016] NAHCMD 32, 22.02.2016 \[İngilizce]
+971	4	ALT	0	*Orijinal metin (İngilizce*)
+979	4	ALT	0	*Türkçe çevirisi*
+989	4	KUNYE	7	Polonya Yüksek Mahkemesi (Sąd Najwyższy), IV CSK 443/14, 19.03.2015 \[Lehçe]
+991	4	ALT	0	*Orijinal metin (Lehçe*)
+995	4	ALT	0	*Türkçe çevirisi*
+1003	4	ALT	0	*Orijinal metin (Rumence*)
+1007	4	ALT	0	*Türkçe çevirisi*
+1013	4	KUNYE	7	Singapur Yüksek Mahkemesi (Genel Daire), DSQ v DSR \[2026] SGHC 67, 31.03.2026 \[İngilizce]
+1015	4	ALT	0	*Orijinal metin (İngilizce*)
+1019	4	ALT	0	*Türkçe çevirisi*
+1023	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, CZT v CZU ve CZV (CZQ ve CZR v CZS), \[2023] SGHC(I) 16, 30.08.2023 \[İngilizce]
+1027	4	ALT	0	*Orijinal metin (İngilizce*)
+1035	4	ALT	0	*Türkçe çevirisi*
+1043	4	KUNYE	7	Singapur Yüksek Mahkemesi, Interna Contract SpA v Sinolanka Hotels & Spa (Private) Ltd (CNQ v CNR), \[2018] SGHC 157, 30.05.2018 \[İngilizce]
+1045	4	ALT	0	*Orijinal metin (İngilizce*)
+1049	4	ALT	0	*Türkçe çevirisi*
+1053	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation (Indonesia), \[2014] SGHC 146, 16.07.2014 \[İngilizce]
+1057	4	ALT	0	*Orijinal metin (İngilizce*)
+1069	4	ALT	0	*Türkçe çevirisi*
+1081	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation, \[2010] SGHC 202, 20.07.2010 \[İngilizce]
+1085	4	ALT	0	*Orijinal metin (İngilizce*)
+1091	4	ALT	0	*Türkçe çevirisi*
+1099	4	KUNYE	7	Tanzanya Yüksek Mahkemesi, Ms Jandu Plumbers Limited vs Ms Hodi, hotel Management) Company Limited (Misc Civil Cause 3 of 2020, \[2021] TZHC 5903, 20.08.2021 \[İngilizce]
+1101	4	ALT	0	*Orijinal metin (İngilizce*)
+1109	4	ALT	0	*Türkçe çevirisi*
+1119	4	KUNYE	7	Trinidad ve Tobago Yüksek Mahkemesi, National Gas Company of Trinidad and Tobago Ltd v SIS, Claim No. CV2019-05069, 07.12.2021 \[İngilizce]
+1121	4	ALT	0	*Orijinal metin (İngilizce*)
+1127	4	ALT	0	*Türkçe çevirisi*
+1137	4	KUNYE	7	DIFC İstinaf Mahkemesi, Ledger v Leeor, \[2022] DIFC CA 013, 14.10.2022 \[İngilizce]
+1139	4	ALT	0	*Orijinal metin (İngilizce*)
+1147	4	ALT	0	*Türkçe çevirisi*
+1155	4	KUNYE	7	DIFC İlk Derece Mahkemesi, International Electromechanical Services Co LLC v Al Fattan Engineering LLC ve Al Fattan Properties LLC \[2012] DIFC CFI 004, 14.10.2012 \[İngilizce]
+1157	4	ALT	0	*Orijinal metin (İngilizce*)
+1161	4	ALT	0	*Türkçe çevirisi*
+1167	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Enka İnşaat ve Sanayi A.Ş. v OOO Insurance Company Chubb, \[2020] UKSC 38, 09.10.2020 \[İngilizce]
+1169	4	ALT	0	*Orijinal metin (İngilizce*)
+1185	4	ALT	0	*Türkçe çevirisi*
+1201	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Honeywell International Middle East Ltd v Meydan Group LLC, \[2014] EWHC 1344 (TCC), 30.04.2014 \[İngilizce]
+1205	4	ALT	0	*Orijinal metin (İngilizce*)
+1219	4	ALT	0	*Türkçe çevirisi*
+1233	4	KUNYE	7	Lordlar Kamarası, Lesotho Highlands Development Authority v Impregilo SpA ve diğerleri, \[2005] UKHL 43, 30.06.2005 \[İngilizce]
+1235	4	ALT	0	*Orijinal metin (İngilizce*)
+1241	4	ALT	0	*Türkçe çevirisi*
+1249	4	KUNYE	7	Filipinler Yüksek Mahkemesi, Hutama-RSEA Joint Operations, Inc. v Citra Metro Manila Tollways Corporation, G.R. No. 180640, 24.04.2009 \[İngilizce]
+1251	4	ALT	0	*Orijinal metin (İngilizce*)
+1259	4	ALT	0	*Türkçe çevirisi*
+1269	4	KUNYE	7	Güney Afrika Gauteng Yüksek Mahkemesi (Johannesburg), Stefanutti Stocks (Pty) Ltd v S8 Property (Pty) Ltd, Case No. 20088/2013, 23.10.2013 \[İngilizce]
+1271	4	ALT	0	*Orijinal metin (İngilizce*)
+1275	4	ALT	0	*Türkçe çevirisi*
+1281	4	KUNYE	7	Gujarat Yüksek Mahkemesi, Sdb Diamond Bourse v Psp Project Ltd, 09.05.2024 \[İngilizce]
+1283	4	ALT	0	*Orijinal metin (İngilizce*)
+1287	4	ALT	0	*Türkçe çevirisi*
+1291	4	KUNYE	7	Bengaluru Şehir Hukuk Mahkemesi, Nitesh Residency Hotels Pvt Ltd v Ani Marbles Granites, 22.10.2021 \[İngilizce]
+1293	4	ALT	0	*Orijinal metin (İngilizce*)
+1305	4	ALT	0	*Türkçe çevirisi*
+1319	4	KUNYE	7	Delhi Yüksek Mahkemesi, Wapcos Ltd v Salma Dam Joint Venture, 14.11.2019 \[İngilizce]
+1321	4	ALT	0	*Orijinal metin (İngilizce*)
+1327	4	ALT	0	*Türkçe çevirisi*
+1333	4	KUNYE	7	Delhi Yüksek Mahkemesi, Indeen Bio Power Ltd v EFS Facilities Services (India) Pvt Ltd, 24.07.2019 \[İngilizce]
+1335	4	ALT	0	*Orijinal metin (İngilizce*)
+1349	4	ALT	0	*Türkçe çevirisi*
+1365	4	KUNYE	7	Madras Yüksek Mahkemesi, Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail Ltd, 08.09.2015 \[İngilizce]
+1367	4	ALT	0	*Orijinal metin (İngilizce*)
+1371	4	ALT	0	*Türkçe çevirisi*
+1375	4	KUNYE	7	Madras Yüksek Mahkemesi, Chennai Metro Rail Ltd v Lanco Infratech Ltd, 10.01.2014 \[İngilizce]
+1377	4	ALT	0	*Orijinal metin (İngilizce*)
+1391	4	ALT	0	*Türkçe çevirisi*
+1405	4	KUNYE	7	Andhra Pradesh Yüksek Mahkemesi, … v Progressive Construction Ltd, 11.11.2011 \[İngilizce]
+1407	4	ALT	0	*Orijinal metin (İngilizce*)
+1419	4	ALT	0	*Türkçe çevirisi*
+1433	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v You One Maharia J V Ors, 21.09.2010 \[İngilizce]
+1435	4	ALT	0	*Orijinal metin (İngilizce*)
+1443	4	ALT	0	*Türkçe çevirisi*
+1451	4	KUNYE	7	Hindistan mahkemesi, You One Engineering And Construction v National Highways Authority Of India, 10.03.2006 \[İngilizce]
+1453	4	ALT	0	*Orijinal metin (İngilizce*)
+1457	4	ALT	0	*Türkçe çevirisi*
+1461	4	KUNYE	7	Andhra Pradesh Yüksek Mahkemesi, Kalyan Constructions v Kayson Constructions Company \[İngilizce]
+1463	4	ALT	0	*Orijinal metin (İngilizce*)
+1471	4	ALT	0	*Türkçe çevirisi*
+1481	4	KUNYE	7	İsviçre Federal Mahkemesi, 1. Hukuk Dairesi, 4A_490/2016, 06.03.2017 \[İngilizce]
+1483	4	ALT	0	*Orijinal metin (İngilizce*)
+1495	4	ALT	0	*Türkçe çevirisi*
+1509	4	KUNYE	7	Ontario İstinaf Mahkemesi, Baffinland Iron Mines LP v Tower-EBC G.P./S.E.N.C., 2023 ONCA 245, 13.04.2023 \[İngilizce]
+1511	4	ALT	0	*Orijinal metin (İngilizce*)
+1521	4	ALT	0	*Türkçe çevirisi*
+1531	4	KUNYE	7	Ontario Yüksek Adalet Mahkemesi, Baffinland Iron Mines LP v Tower-EBC G.P./S.E.N.C., 2022 ONSC 1900, 11.04.2022 \[İngilizce]
+1533	4	ALT	0	*Orijinal metin (İngilizce*)
+1539	4	ALT	0	*Türkçe çevirisi*
+1547	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), Rosslyn Suites Limited v Bowman Associates, Commercial Case E445of2025, \[2025] KEHC 13436, 25.09.2025 \[İngilizce]
+1549	4	ALT	0	*Orijinal metin (İngilizce*)
+1557	4	ALT	0	*Türkçe çevirisi*
+1565	4	KUNYE	7	Kenya Yüksek Mahkemesi (Ticaret ve Vergi Dairesi), Kenya Hospital Association t/a The Nairobi Hospital v Opticom (K) Ltd \[2025] KEHC 11069 (KLR), 24.07.2025 \[İngilizce]
+1567	4	ALT	0	*Orijinal metin (İngilizce*)
+1571	4	ALT	0	*Türkçe çevirisi*
+1575	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), Strabag International GMBH v National Irrigation Authority, Formerly the National Irrigation Board) (Commercial Case E219of2023, \[2024] KEHC 3744, 19.04.2024 \[İngilizce]
+1577	4	ALT	0	*Orijinal metin (İngilizce*)
+1587	4	ALT	0	*Türkçe çevirisi*
+1597	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SogeaSatom SAS v National Irrigation Authority formerly National Irrigation Board, Commercial Case E320of2022, \[2023] KEHC 22767, 26.09.2023 \[İngilizce]
+1599	4	ALT	0	*Orijinal metin (İngilizce*)
+1607	4	ALT	0	*Türkçe çevirisi*
+1617	4	KUNYE	7	Malezya Yüksek Mahkemesi, Mersing Construction & Engineering Sdn Bhd v Kejuruteraan Bintai Kindenko Sdn Bhd \[2011] 3 MLJ 264 \[İngilizce]
+1619	4	ALT	0	*Orijinal metin (İngilizce*)
+1623	4	ALT	0	*Türkçe çevirisi*
+1629	4	KUNYE	7	Mauritius Yüksek Mahkemesi, Minaco (Pty) Ltd v Laxmanbhai & Co, 2025 SCJ 21, 17.01.2025 \[İngilizce]
+1631	4	ALT	0	*Orijinal metin (İngilizce*)
+1639	4	ALT	0	*Türkçe çevirisi*
+1649	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Velile Construction CC v Municipal Council Of Windhoek, HCMDCIVACTCON 2916 of 2019, \[2021] NAHCMD 463, 05.10.2021 \[İngilizce]
+1651	4	ALT	0	*Orijinal metin (İngilizce*)
+1663	4	ALT	0	*Türkçe çevirisi*
+1675	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Roads Authority v Kuchling, APPEAL 188 of 2015, \[2016] NAHCMD 32, 22.02.2016 \[İngilizce]
+1677	4	ALT	0	*Orijinal metin (İngilizce*)
+1685	4	ALT	0	*Türkçe çevirisi*
+1695	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, CZT v CZU ve CZV (CZQ ve CZR v CZS), \[2023] SGHC(I) 16, 30.08.2023 \[İngilizce]
+1699	4	ALT	0	*Orijinal metin (İngilizce*)
+1707	4	ALT	0	*Türkçe çevirisi*
+1715	4	KUNYE	7	Singapur Yüksek Mahkemesi, Interna Contract SpA v Sinolanka Hotels & Spa (Private) Ltd (CNQ v CNR), \[2018] SGHC 157, 30.05.2018 \[İngilizce]
+1717	4	ALT	0	*Orijinal metin (İngilizce*)
+1729	4	ALT	0	*Türkçe çevirisi*
+1741	4	KUNYE	7	Singapur Yüksek Mahkemesi, Kingdom of Lesotho v Swissbourgh Diamond Mines (Pty) Ltd ve diğerleri, \[2017] SGHC 195 \[İngilizce]
+1743	4	ALT	0	*Orijinal metin (İngilizce*)
+1751	4	ALT	0	*Türkçe çevirisi*
+1763	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation (Indonesia), \[2014] SGHC 146, 16.07.2014 \[İngilizce]
+1767	4	ALT	0	*Orijinal metin (İngilizce*)
+1775	4	ALT	0	*Türkçe çevirisi*
+1783	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation, \[2010] SGHC 202, 20.07.2010 \[İngilizce]
+1787	4	ALT	0	*Orijinal metin (İngilizce*)
+1793	4	ALT	0	*Türkçe çevirisi*
+1801	4	KUNYE	7	Trinidad ve Tobago İstinaf Mahkemesi, Constructora OAS S.A. v National Infrastructure Development Company Ltd, Civil Appeal No. P018 of 2023, 24.04.2026 \[İngilizce]
+1803	4	ALT	0	*Orijinal metin (İngilizce*)
+1807	4	ALT	0	*Türkçe çevirisi*
+1815	4	KUNYE	7	ABD Columbia Bölgesi Federal Mahkemesi, Entes Industrial Plants Construction and Erection Contracting Co. Inc. v Kırgız Cumhuriyeti \[İngilizce]
+1817	4	ALT	0	*Orijinal metin (İngilizce*)
+1825	4	ALT	0	*Türkçe çevirisi*
+1835	4	KUNYE	7	Bangladeş Yüksek Mahkemesi, Nazir-Basic Joint Venture ve diğerleri v Roads and Highways Department ve diğerleri, Arbitration Application No. 20 of 2012 \[İngilizce]
+1837	4	ALT	0	*Orijinal metin (İngilizce*)
+1845	4	ALT	0	*Türkçe çevirisi*
+1857	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Enka İnşaat ve Sanayi A.Ş. v OOO Insurance Company Chubb, \[2020] UKSC 38, 09.10.2020 \[İngilizce]
+1859	4	ALT	0	*Orijinal metin (İngilizce*)
+1869	4	ALT	0	*Türkçe çevirisi*
+1879	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Honeywell International Middle East Ltd v Meydan Group LLC, \[2014] EWHC 1344 (TCC), 30.04.2014 \[İngilizce]
+1883	4	ALT	0	*Orijinal metin (İngilizce*)
+1889	4	ALT	0	*Türkçe çevirisi*
+1895	4	KUNYE	7	Lordlar Kamarası, Lesotho Highlands Development Authority v Impregilo SpA ve diğerleri, \[2005] UKHL 43, 30.06.2005 \[İngilizce]
+1897	4	ALT	0	*Orijinal metin (İngilizce*)
+1917	4	ALT	0	*Türkçe çevirisi*
+1939	4	KUNYE	7	Paris İstinaf Mahkemesi (Pôle 5 – Chambre 16), SEW Infrastructure Ltd v Ethiopian Roads Authority, 09.01.2024 \[Fransızca]
+1941	4	ALT	0	*Orijinal metin (Fransızca*)
+1953	4	ALT	0	*Türkçe çevirisi*
+1967	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Western Cape Dairesi), Umlazi Civils (Pty) Ltd v Concor Construction (Pty) Ltd, Case No. 20967/2021, 10.07.2023 \[İngilizce]
+1969	4	ALT	0	*Orijinal metin (İngilizce*)
+1975	4	ALT	0	*Türkçe çevirisi*
+1981	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi, Eskom Holdings SOC Ltd ile ilgili ihale uyuşmazlığı, 05.11.2020 \[İngilizce]
+1983	4	ALT	0	*Orijinal metin (İngilizce*)
+1989	4	ALT	0	*Türkçe çevirisi*
+1995	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Eastern Cape, Port Elizabeth), WBHO / Pro Khaya JV v Nelson Mandela University, Case No. 2121/19, 01.10.2019 \[İngilizce]
+1997	4	ALT	0	*Orijinal metin (İngilizce*)
+2001	4	ALT	0	*Türkçe çevirisi*
+2005	4	KUNYE	7	Güney Afrika Gauteng Yüksek Mahkemesi (Johannesburg), Stefanutti Stocks (Pty) Ltd v S8 Property (Pty) Ltd, Case No. 20088/2013, 23.10.2013 \[İngilizce]
+2007	4	ALT	0	*Orijinal metin (İngilizce*)
+2011	4	ALT	0	*Türkçe çevirisi*
+2017	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v Hindustan Construction Co Ltd, 16.10.2025 \[İngilizce]
+2019	4	ALT	0	*Orijinal metin (İngilizce*)
+2029	4	ALT	0	*Türkçe çevirisi*
+2037	4	KUNYE	7	Madras Yüksek Mahkemesi, Chennai Metro Rail v Transtonnelstroy Limited, 31.01.2025 \[İngilizce]
+2039	4	ALT	0	*Orijinal metin (İngilizce*)
+2045	4	ALT	0	*Türkçe çevirisi*
+2051	4	KUNYE	7	Jammu ve Keşmir Yüksek Mahkemesi, Union Territory Of J K v S P Singla Constructions Pvt Ltd, 02.02.2023 \[İngilizce]
+2053	4	ALT	0	*Orijinal metin (İngilizce*)
+2057	4	ALT	0	*Türkçe çevirisi*
+2061	4	KUNYE	7	Bengaluru Şehir Hukuk Mahkemesi, Nitesh Residency Hotels Pvt Ltd v Ani Marbles Granites, 22.10.2021 \[İngilizce]
+2063	4	ALT	0	*Orijinal metin (İngilizce*)
+2077	4	ALT	0	*Türkçe çevirisi*
+2091	4	KUNYE	7	Bengaluru Şehir Hukuk Mahkemesi, Bengaluru Water Supply and Sewerage Board v Larsen & Toubro Ltd, 27.08.2021 \[İngilizce]
+2093	4	ALT	0	*Orijinal metin (İngilizce*)
+2107	4	ALT	0	*Türkçe çevirisi*
+2125	4	KUNYE	7	Delhi Yüksek Mahkemesi, Italian Thai Development Public Company Ltd v MCM Services Ltd, 27.05.2020 \[İngilizce]
+2127	4	ALT	0	*Orijinal metin (İngilizce*)
+2135	4	ALT	0	*Türkçe çevirisi*
+2143	4	KUNYE	7	Madras Yüksek Mahkemesi, IJM-SCL JV v National Highways Authority of India, 07.01.2020 \[İngilizce]
+2145	4	ALT	0	*Orijinal metin (İngilizce*)
+2159	4	ALT	0	*Türkçe çevirisi*
+2173	4	KUNYE	7	Delhi Yüksek Mahkemesi, Wapcos Ltd v Salma Dam Joint Venture, 14.11.2019 \[İngilizce]
+2175	4	ALT	0	*Orijinal metin (İngilizce*)
+2185	4	ALT	0	*Türkçe çevirisi*
+2195	4	KUNYE	7	Bombay Yüksek Mahkemesi, The Municipal Corporation Of Greater v Angerlehner Structural And Civil, 27.02.2019 \[İngilizce]
+2197	4	ALT	0	*Orijinal metin (İngilizce*)
+2207	4	ALT	0	*Türkçe çevirisi*
+2217	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Itd Sdb Jv, 31.10.2018 \[İngilizce]
+2219	4	ALT	0	*Orijinal metin (İngilizce*)
+2231	4	ALT	0	*Türkçe çevirisi*
+2243	4	KUNYE	7	Hindistan Yüksek Mahkemesi, National Highway Authority Of India v Progressivemvr Jv, 23.02.2018 \[İngilizce]
+2245	4	ALT	0	*Orijinal metin (İngilizce*)
+2253	4	ALT	0	*Türkçe çevirisi*
+2261	4	KUNYE	7	Bombay Yüksek Mahkemesi, Angerlehner Structurals And Civil v The Muncipal Corporation Of Greater, 31.03.2017 \[İngilizce]
+2263	4	ALT	0	*Orijinal metin (İngilizce*)
+2267	4	ALT	0	*Türkçe çevirisi*
+2271	4	KUNYE	7	Delhi Yüksek Mahkemesi, Hindustan Construction Co Ltd v National Highways Authority Of, 24.02.2016 \[İngilizce]
+2273	4	ALT	0	*Orijinal metin (İngilizce*)
+2279	4	ALT	0	*Türkçe çevirisi*
+2285	4	KUNYE	7	Delhi Yüksek Mahkemesi, Ntpc v Hindustan Construction Company, 06.07.2015 \[İngilizce]
+2287	4	ALT	0	*Orijinal metin (İngilizce*)
+2301	4	ALT	0	*Türkçe çevirisi*
+2315	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v Itd Cementation India Ltd, 24.04.2015 \[İngilizce]
+2317	4	ALT	0	*Orijinal metin (İngilizce*)
+2325	4	ALT	0	*Türkçe çevirisi*
+2333	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Hcc Ltd, 08.07.2014 \[İngilizce]
+2335	4	ALT	0	*Orijinal metin (İngilizce*)
+2343	4	ALT	0	*Türkçe çevirisi*
+2351	4	KUNYE	7	Madras Yüksek Mahkemesi, Chennai Metro Rail Ltd v Lanco Infratech Ltd, 10.01.2014 \[İngilizce]
+2353	4	ALT	0	*Orijinal metin (İngilizce*)
+2361	4	ALT	0	*Türkçe çevirisi*
+2369	4	KUNYE	7	Andhra Pradesh Yüksek Mahkemesi, … v Progressive Construction Ltd, 11.11.2011 \[İngilizce]
+2371	4	ALT	0	*Orijinal metin (İngilizce*)
+2379	4	ALT	0	*Türkçe çevirisi*
+2387	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v Unitech Ncc Joint Venture, 30.08.2010 \[İngilizce]
+2389	4	ALT	0	*Orijinal metin (İngilizce*)
+2397	4	ALT	0	*Türkçe çevirisi*
+2405	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority of India v Unitech-NCC JV, O.M.P. No. 362/2008, 08.03.2010 \[İngilizce]
+2407	4	ALT	0	*Orijinal metin (İngilizce*)
+2411	4	ALT	0	*Türkçe çevirisi*
+2415	4	KUNYE	7	Hindistan mahkemesi, National Highways Authority Of India v Som Datt Builders Ncc Nec Jv And Ors, 29.08.2007 \[İngilizce]
+2417	4	ALT	0	*Orijinal metin (İngilizce*)
+2425	4	ALT	0	*Türkçe çevirisi*
+2433	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority of India v Gammon Atlanta (JV) \[İngilizce]
+2435	4	ALT	0	*Orijinal metin (İngilizce*)
+2439	4	ALT	0	*Türkçe çevirisi*
+2443	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority of India v Som Datt Builders- NCC-NEC (JV) \[İngilizce]
+2445	4	ALT	0	*Orijinal metin (İngilizce*)
+2453	4	ALT	0	*Türkçe çevirisi*
+2463	4	KUNYE	7	Ontario Yüksek Adalet Mahkemesi, Baffinland Iron Mines LP v Tower-EBC G.P./S.E.N.C., 2022 ONSC 1900, 11.04.2022 \[İngilizce]
+2465	4	ALT	0	*Orijinal metin (İngilizce*)
+2473	4	ALT	0	*Türkçe çevirisi*
+2483	4	KUNYE	7	Mauritius Yüksek Mahkemesi, Minaco (Pty) Ltd v Laxmanbhai & Co, 2025 SCJ 21, 17.01.2025 \[İngilizce]
+2485	4	ALT	0	*Orijinal metin (İngilizce*)
+2489	4	ALT	0	*Türkçe çevirisi*
+2495	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Namibia Road Products and Services, Pty) Ltd v The Roads Authority of Namibia and Another (HCMDCIVMOTGEN 147 of 2020, \[2021] NAHCMD 485, 21.10.2021 \[İngilizce]
+2497	4	ALT	0	*Orijinal metin (İngilizce*)
+2511	4	ALT	0	*Türkçe çevirisi*
+2527	4	KUNYE	7	Romanya Yüksek Kasasyon ve Adalet Divanı, 2. Hukuk Dairesi, 335/2024 sayılı karar, 14.02.2024 \[Rumence]
+2529	4	ALT	0	*Orijinal metin (Rumence*)
+2533	4	ALT	0	*Türkçe çevirisi*
+2539	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, \[2025] SGHC(I) 15, 16.05.2025 \[İngilizce]
+2543	4	ALT	0	*Orijinal metin (İngilizce*)
+2559	4	ALT	0	*Türkçe çevirisi*
+2575	4	KUNYE	7	Singapur İstinaf Mahkemesi, DJP ve diğerleri v DJO, \[2025] SGCA(I) 2, 23.01.2025 \[İngilizce]
+2579	4	ALT	0	*Orijinal metin (İngilizce*)
+2583	4	ALT	0	*Türkçe çevirisi*
+2587	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, DJO v DJP ve diğerleri, \[2024] SGHC(I) 24 \[İngilizce]
+2591	4	ALT	0	*Orijinal metin (İngilizce*)
+2607	4	ALT	0	*Türkçe çevirisi*
+2623	4	KUNYE	7	Singapur Yüksek Mahkemesi, Interna Contract SpA v Sinolanka Hotels & Spa (Private) Ltd (CNQ v CNR), \[2018] SGHC 157, 30.05.2018 \[İngilizce]
+2625	4	ALT	0	*Orijinal metin (İngilizce*)
+2637	4	ALT	0	*Türkçe çevirisi*
+2649	4	KUNYE	7	Singapur Yüksek Mahkemesi, Kingdom of Lesotho v Swissbourgh Diamond Mines (Pty) Ltd ve diğerleri, \[2017] SGHC 195 \[İngilizce]
+2651	4	ALT	0	*Orijinal metin (İngilizce*)
+2661	4	ALT	0	*Türkçe çevirisi*
+2671	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation (Indonesia), \[2014] SGHC 146, 16.07.2014 \[İngilizce]
+2675	4	ALT	0	*Orijinal metin (İngilizce*)
+2681	4	ALT	0	*Türkçe çevirisi*
+2687	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation, \[2010] SGHC 202, 20.07.2010 \[İngilizce]
+2691	4	ALT	0	*Orijinal metin (İngilizce*)
+2699	4	ALT	0	*Türkçe çevirisi*
+2711	4	KUNYE	7	Tanzanya Yüksek Mahkemesi (Ticaret Dairesi), Bank of Tanzania v Galilea Company Ltd, Commercial Case No. 30499 of 2024, \[2025] TZHCComD 137, 20.06.2025 \[İngilizce]
+2713	4	ALT	0	*Orijinal metin (İngilizce*)
+2717	4	ALT	0	*Türkçe çevirisi*
+2723	4	KUNYE	7	Trinidad ve Tobago İstinaf Mahkemesi, Constructora OAS S.A. v National Infrastructure Development Company Ltd, Civil Appeal No. P018 of 2023, 24.04.2026 \[İngilizce]
+2725	4	ALT	0	*Orijinal metin (İngilizce*)
+2733	4	ALT	0	*Türkçe çevirisi*
+2741	4	KUNYE	7	Trinidad ve Tobago Yüksek Mahkemesi, National Gas Company of Trinidad and Tobago Ltd v SIS, Claim No. CV2019-05069, 07.12.2021 \[İngilizce]
+2743	4	ALT	0	*Orijinal metin (İngilizce*)
+2753	4	ALT	0	*Türkçe çevirisi*
+2769	4	KUNYE	7	DIFC Temyiz Mahkemesi, Panther Real Estate Development LLC v Modern Executive Systems Contracting LLC \[2022] DIFC CA 016 \[İngilizce]
+2771	4	ALT	0	*Orijinal metin (İngilizce*)
+2777	4	ALT	0	*Türkçe çevirisi*
+2785	4	KUNYE	7	DIFC İlk Derece Mahkemesi (Teknoloji ve İnşaat Dairesi), Five Real Estate Development LLC v Reem Emirates Aluminium LLC \[2020] DIFC TCD 009, 03.03.2023 \[İngilizce]
+2787	4	ALT	0	*Orijinal metin (İngilizce*)
+2793	4	ALT	0	*Türkçe çevirisi*
+2799	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), PBS Energo AS v Bester Generacion UK Ltd, \[2020] EWHC 223 (TCC), 03.02.2020 \[İngilizce]
+2803	4	ALT	0	*Orijinal metin (İngilizce*)
+2811	4	ALT	0	*Türkçe çevirisi*
+2819	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Obrascon Huarte Lain SA v HM Attorney General for Gibraltar, \[2014] EWHC 1028 (TCC), 16.04.2014 \[İngilizce]
+2823	4	ALT	0	*Orijinal metin (İngilizce*)
+2833	4	ALT	0	*Türkçe çevirisi*
+2845	4	KUNYE	7	Falkland Adaları Yüksek Mahkemesi, A.G. Falkland Islands v Gordon Forbes Construction (Falklands) Ltd (No 2), 14.03.2003 \[İngilizce]
+2847	4	ALT	0	*Orijinal metin (İngilizce*)
+2851	4	ALT	0	*Türkçe çevirisi*
+2857	4	KUNYE	7	Filipinler Yüksek Mahkemesi (Birinci Daire), Roxaco-Asia Hospitality Corporation v Gulf Canary Construction and Development, Inc. ve Asia United Insurance, Inc., G.R. Nos. 246250-51, 29.09.2025 \[İngilizce]
+2859	4	ALT	0	*Orijinal metin (İngilizce*)
+2869	4	ALT	0	*Türkçe çevirisi*
+2879	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Western Cape Dairesi), Umlazi Civils (Pty) Ltd v Concor Construction (Pty) Ltd, Case No. 20967/2021, 10.07.2023 \[İngilizce]
+2881	4	ALT	0	*Orijinal metin (İngilizce*)
+2885	4	ALT	0	*Türkçe çevirisi*
+2891	4	KUNYE	7	Madras Yüksek Mahkemesi, Chennai Metro Rail v Transtonnelstroy Limited, 31.01.2025 \[İngilizce]
+2893	4	ALT	0	*Orijinal metin (İngilizce*)
+2901	4	ALT	0	*Türkçe çevirisi*
+2909	4	KUNYE	7	Delhi Yüksek Mahkemesi, Sojitz L T Consortium v Dedicated Freight Corridor, 18.01.2024 \[İngilizce]
+2911	4	ALT	0	*Orijinal metin (İngilizce*)
+2917	4	ALT	0	*Türkçe çevirisi*
+2923	4	KUNYE	7	Jammu ve Keşmir Yüksek Mahkemesi, Union Territory Of J K v S P Singla Constructions Pvt Ltd, 02.02.2023 \[İngilizce]
+2925	4	ALT	0	*Orijinal metin (İngilizce*)
+2931	4	ALT	0	*Türkçe çevirisi*
+2937	4	KUNYE	7	Bengaluru Şehir Hukuk Mahkemesi, Bengaluru Water Supply and Sewerage Board v Larsen & Toubro Ltd, 27.08.2021 \[İngilizce]
+2939	4	ALT	0	*Orijinal metin (İngilizce*)
+2955	4	ALT	0	*Türkçe çevirisi*
+2969	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+2971	4	ALT	0	*Orijinal metin (İngilizce*)
+2983	4	ALT	0	*Türkçe çevirisi*
+2995	4	KUNYE	7	Rajasthan Yüksek Mahkemesi (Jaipur), GCC JV AEC v Rajasthan Urban Infrastructure Development Project, 06.03.2020 \[İngilizce]: *Orijinal metin (İngilizce*)
+3003	4	ALT	0	*Türkçe çevirisi*
+3011	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Sunway Construction Sdn Bhd, 22.01.2019 \[İngilizce]
+3013	4	ALT	0	*Orijinal metin (İngilizce*)
+3019	4	ALT	0	*Türkçe çevirisi*
+3025	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Itd Sdb Jv, 31.10.2018 \[İngilizce]
+3027	4	ALT	0	*Orijinal metin (İngilizce*)
+3037	4	ALT	0	*Türkçe çevirisi*
+3047	4	KUNYE	7	Hindistan Yüksek Mahkemesi, National Highway Authority Of India v Progressivemvr Jv, 23.02.2018 \[İngilizce]
+3049	4	ALT	0	*Orijinal metin (İngilizce*)
+3055	4	ALT	0	*Türkçe çevirisi*
+3061	4	KUNYE	7	Bombay Yüksek Mahkemesi, Angerlehner Structurals And Civil v The Muncipal Corporation Of Greater, 31.03.2017 \[İngilizce]
+3063	4	ALT	0	*Orijinal metin (İngilizce*)
+3067	4	ALT	0	*Türkçe çevirisi*
+3071	4	KUNYE	7	Madras Yüksek Mahkemesi, Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail Ltd, 08.09.2015 \[İngilizce]
+3073	4	ALT	0	*Orijinal metin (İngilizce*)
+3085	4	ALT	0	*Türkçe çevirisi*
+3097	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Hcc Ltd, 08.07.2014 \[İngilizce]
+3099	4	ALT	0	*Orijinal metin (İngilizce*)
+3111	4	ALT	0	*Türkçe çevirisi*
+3123	4	KUNYE	7	Kalküta Yüksek Mahkemesi, State of West Bengal v Afcons Pauling (India) Ltd, A.P. No. 346 of 2005, 10.09.2013 \[İngilizce]
+3125	4	ALT	0	*Orijinal metin (İngilizce*)
+3129	4	ALT	0	*Türkçe çevirisi*
+3133	4	KUNYE	7	Kalküta Yüksek Mahkemesi, State of West Bengal v Afcons Infrastructure Ltd, A.P. No. 331 of 2004, 07.07.2010 \[İngilizce]
+3135	4	ALT	0	*Orijinal metin (İngilizce*)
+3141	4	ALT	0	*Türkçe çevirisi*
+3147	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority of India v Som Datt Builders- NCC-NEC (JV) \[İngilizce]
+3149	4	ALT	0	*Orijinal metin (İngilizce*)
+3155	4	ALT	0	*Türkçe çevirisi*
+3163	4	KUNYE	7	Ontario Yüksek Adalet Mahkemesi, Baffinland Iron Mines LP v Tower-EBC G.P./S.E.N.C., 2022 ONSC 1900, 11.04.2022 \[İngilizce]
+3165	4	ALT	0	*Orijinal metin (İngilizce*)
+3171	4	ALT	0	*Türkçe çevirisi*
+3179	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), KTDA Power Company Limited v Jiangxi Water Hydropower Construction Company Ltd, Commercial Miscellaneous Application E615of2024, \[2025] KEHC 2255, 28.02.2025 \[İngilizce]
+3181	4	ALT	0	*Orijinal metin (İngilizce*)
+3191	4	ALT	0	*Türkçe çevirisi*
+3201	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SogeaSatom SAS v National Irrigation Authority formerly National Irrigation Board, Commercial Case E320of2022, \[2023] KEHC 22767, 26.09.2023 \[İngilizce]
+3203	4	ALT	0	*Orijinal metin (İngilizce*)
+3207	4	ALT	0	*Türkçe çevirisi*
+3211	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SBI International Holdings AG v Kenya National Highways Authority, Civil Case E968of2022, \[2023] KEHC 20793, 28.07.2023 \[İngilizce]
+3213	4	ALT	0	*Orijinal metin (İngilizce*)
+3217	4	ALT	0	*Türkçe çevirisi*
+3223	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Namibian Electrical Services CC v PD Theron Associates, HCMDCIVACTCON 4238 of 2018, \[2022] NAHCMD 486, 16.09.2022 \[İngilizce]
+3225	4	ALT	0	*Orijinal metin (İngilizce*)
+3229	4	ALT	0	*Türkçe çevirisi*
+3233	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Namibia Road Products and Services, Pty) Ltd v The Roads Authority of Namibia and Another (HCMDCIVMOTGEN 147 of 2020, \[2021] NAHCMD 485, 21.10.2021 \[İngilizce]
+3235	4	ALT	0	*Orijinal metin (İngilizce*)
+3239	4	ALT	0	*Türkçe çevirisi*
+3245	4	KUNYE	7	Privy Council, Uniform Building Contractors Ltd v Water and Sewerage Authority of Trinidad and Tobago, \[2026] UKPC 2, 22.01.2026 \[İngilizce]
+3249	4	ALT	0	*Orijinal metin (İngilizce*)
+3257	4	ALT	0	*Türkçe çevirisi*
+3265	4	KUNYE	7	Privy Council, Gordon Winter Company Ltd v NH International (Caribbean) Ltd (Trinidad ve Tobago), \[2025] UKPC 52, 30.10.2025 \[İngilizce]
+3267	4	ALT	0	*Orijinal metin (İngilizce*)
+3275	4	ALT	0	*Türkçe çevirisi*
+3283	4	KUNYE	7	Privy Council, Dipcon Engineering Services Ltd v Urban Development Corporation of Trinidad and Tobago Ltd (Trinidad ve Tobago) \[2025] UKPC 29, Privy Council Appeal No. 0114 of 2023, 25.06.2025 \[İngilizce]
+3285	4	ALT	0	*Orijinal metin (İngilizce*)
+3295	4	ALT	0	*Türkçe çevirisi*
+3307	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, \[2025] SGHC(I) 15, 16.05.2025 \[İngilizce]
+3311	4	ALT	0	*Orijinal metin (İngilizce*)
+3321	4	ALT	0	*Türkçe çevirisi*
+3331	4	KUNYE	7	Singapur İstinaf Mahkemesi, DJP ve diğerleri v DJO, \[2025] SGCA(I) 2, 23.01.2025 \[İngilizce]
+3335	4	ALT	0	*Orijinal metin (İngilizce*)
+3339	4	ALT	0	*Türkçe çevirisi*
+3343	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, CZT v CZU ve CZV (CZQ ve CZR v CZS), \[2023] SGHC(I) 16, 30.08.2023 \[İngilizce]
+3347	4	ALT	0	*Orijinal metin (İngilizce*)
+3351	4	ALT	0	*Türkçe çevirisi*
+3355	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation (Indonesia), \[2014] SGHC 146, 16.07.2014 \[İngilizce]
+3359	4	ALT	0	*Orijinal metin (İngilizce*)
+3365	4	ALT	0	*Türkçe çevirisi*
+3371	4	KUNYE	7	Singapur Yüksek Mahkemesi, PT Perusahaan Gas Negara (Persero) TBK v CRW Joint Operation, \[2010] SGHC 202, 20.07.2010 \[İngilizce]
+3375	4	ALT	0	*Orijinal metin (İngilizce*)
+3379	4	ALT	0	*Türkçe çevirisi*
+3385	4	KUNYE	7	Tanzanya Yüksek Mahkemesi, Ms Jandu Plumbers Limited vs Ms Hodi, hotel Management) Company Limited (Misc Civil Cause 3 of 2020, \[2021] TZHC 5903, 20.08.2021 \[İngilizce]
+3387	4	ALT	0	*Orijinal metin (İngilizce*)
+3395	4	ALT	0	*Türkçe çevirisi*
+3405	4	KUNYE	7	Trinidad ve Tobago İstinaf Mahkemesi, Constructora OAS S.A. v National Infrastructure Development Company Ltd, Civil Appeal No. P018 of 2023, 24.04.2026 \[İngilizce]
+3407	4	ALT	0	*Orijinal metin (İngilizce*)
+3413	4	ALT	0	*Türkçe çevirisi*
+3419	4	KUNYE	7	Trinidad ve Tobago Yüksek Mahkemesi, National Gas Company of Trinidad and Tobago Ltd v SIS, Claim No. CV2019-05069, 07.12.2021 \[İngilizce]: *Orijinal metin (İngilizce*)
+3423	4	ALT	0	*Türkçe çevirisi*
+3431	4	KUNYE	7	DIFC İlk Derece Mahkemesi, \[2012] DIFC CFI 025 \[İngilizce]
+3433	4	ALT	0	*Orijinal metin (İngilizce*)
+3437	4	ALT	0	*Türkçe çevirisi*
+3443	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Enka İnşaat ve Sanayi A.Ş. v OOO Insurance Company Chubb, \[2020] UKSC 38, 09.10.2020 \[İngilizce]
+3445	4	ALT	0	*Orijinal metin (İngilizce*)
+3449	4	ALT	0	*Türkçe çevirisi*
+3453	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Obrascon Huarte Lain SA v HM Attorney General for Gibraltar, \[2014] EWHC 1028 (TCC), 16.04.2014 \[İngilizce]
+3457	4	ALT	0	*Orijinal metin (İngilizce*)
+3461	4	ALT	0	*Türkçe çevirisi*
+3467	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (KwaZulu-Natal Dairesi, Pietermaritzburg), Fountain Civil Engineering (Pty) Ltd v Actophambili Roads (Pty) Ltd, Case No. AR401/2023, 10.08.2023 \[İngilizce]
+3469	4	ALT	0	*Orijinal metin (İngilizce*)
+3481	4	ALT	0	*Türkçe çevirisi*
+3493	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Western Cape Dairesi), Umlazi Civils (Pty) Ltd v Concor Construction (Pty) Ltd, Case No. 20967/2021, 10.07.2023 \[İngilizce]
+3495	4	ALT	0	*Orijinal metin (İngilizce*)
+3503	4	ALT	0	*Türkçe çevirisi*
+3511	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, Aveng (Africa) (Pty) Ltd ve Strabag International GmbH Joint Venture v South African National Roads Agency SOC Ltd, \[2020] ZASCA 146, 13.11.2020 \[İngilizce]
+3513	4	ALT	0	*Orijinal metin (İngilizce*)
+3519	4	ALT	0	*Türkçe çevirisi*
+3527	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+3529	4	ALT	0	*Orijinal metin (İngilizce*)
+3543	4	ALT	0	*Türkçe çevirisi*
+3557	4	KUNYE	7	Delhi Yüksek Mahkemesi, Italian Thai Development Public Company Ltd v MCM Services Ltd, 27.05.2020 \[İngilizce]
+3559	4	ALT	0	*Orijinal metin (İngilizce*)
+3563	4	ALT	0	*Türkçe çevirisi*
+3567	4	KUNYE	7	Madras Yüksek Mahkemesi, IJM-SCL JV v National Highways Authority of India, 07.01.2020 \[İngilizce]
+3569	4	ALT	0	*Orijinal metin (İngilizce*)
+3575	4	ALT	0	*Türkçe çevirisi*
+3583	4	KUNYE	7	Delhi Yüksek Mahkemesi, Gammon India Ltd v National Highways Authority of India, 02.07.2019 \[İngilizce]
+3585	4	ALT	0	*Orijinal metin (İngilizce*)
+3591	4	ALT	0	*Türkçe çevirisi*
+3597	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Itd Sdb Jv, 31.10.2018 \[İngilizce]
+3599	4	ALT	0	*Orijinal metin (İngilizce*)
+3607	4	ALT	0	*Türkçe çevirisi*
+3615	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Hcc Ltd, 08.07.2014 \[İngilizce]
+3617	4	ALT	0	*Orijinal metin (İngilizce*)
+3629	4	ALT	0	*Türkçe çevirisi*
+3641	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority of India v Unitech-NCC JV, O.M.P. No. 362/2008, 08.03.2010 \[İngilizce]
+3643	4	ALT	0	*Orijinal metin (İngilizce*)
+3647	4	ALT	0	*Türkçe çevirisi*
+3651	4	KUNYE	7	Hindistan mahkemesi, National Highways Authority Of India v Som Datt Builders Ncc Nec Jv And Ors, 29.08.2007 \[İngilizce]
+3653	4	ALT	0	*Orijinal metin (İngilizce*)
+3663	4	ALT	0	*Türkçe çevirisi*
+3675	4	KUNYE	7	Privy Council, Uniform Building Contractors Ltd v Water and Sewerage Authority of Trinidad and Tobago, \[2026] UKPC 2, 22.01.2026 \[İngilizce]
+3679	4	ALT	0	*Orijinal metin (İngilizce*)
+3695	4	ALT	0	*Türkçe çevirisi*
+3713	4	KUNYE	7	Trinidad ve Tobago Yüksek Mahkemesi, National Gas Company of Trinidad and Tobago Ltd v SIS, Claim No. CV2019-05069, 07.12.2021 \[İngilizce]
+3715	4	ALT	0	*Orijinal metin (İngilizce*)
+3723	4	ALT	0	*Türkçe çevirisi*
+3731	4	KUNYE	7	Trinidad ve Tobago Yüksek Mahkemesi, The National Gas Company of Trinidad and Tobago Limited v Super Industrial Services Limited, CV2019-05197, 07.12.2021 \[İngilizce]
+3733	4	ALT	0	*Orijinal metin (İngilizce*)
+3737	4	ALT	0	*Türkçe çevirisi*
+3741	4	KUNYE	7	Trinidad ve Tobago Yüksek Mahkemesi, ICS (Grenada) Ltd v NH International (Caribbean) Ltd \[2004] TTHC 6 \[İngilizce]
+3743	4	ALT	0	*Orijinal metin (İngilizce*)
+3747	4	ALT	0	*Türkçe çevirisi*
+3755	4	KUNYE	7	Filipinler Yüksek Mahkemesi (Birinci Daire), Department of Public Works and Highways v Italian-Thai Development Public Company Ltd, G.R. No. 235853, 13.07.2020 \[İngilizce]
+3757	4	ALT	0	*Orijinal metin (İngilizce*)
+3761	4	ALT	0	*Türkçe çevirisi*
+3767	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Western Cape Dairesi), Umlazi Civils (Pty) Ltd v Concor Construction (Pty) Ltd, Case No. 20967/2021, 10.07.2023 \[İngilizce]
+3769	4	ALT	0	*Orijinal metin (İngilizce*)
+3777	4	ALT	0	*Türkçe çevirisi*
+3785	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Gauteng Dairesi, Pretoria), Steenkampskraal Holdings Ltd ile ilgili dava, Case No. 10906/2013, 04.12.2018 \[İngilizce]
+3787	4	ALT	0	*Orijinal metin (İngilizce*)
+3791	4	ALT	0	*Türkçe çevirisi*
+3797	4	KUNYE	7	Madras Yüksek Mahkemesi, Chennai Metro Rail v Transtonnelstroy Limited, 31.01.2025 \[İngilizce]
+3799	4	ALT	0	*Orijinal metin (İngilizce*)
+3807	4	ALT	0	*Türkçe çevirisi*
+3815	4	KUNYE	7	Madras Yüksek Mahkemesi, IJM-SCL JV v National Highways Authority of India, 07.01.2020 \[İngilizce]
+3817	4	ALT	0	*Orijinal metin (İngilizce*)
+3821	4	ALT	0	*Türkçe çevirisi*
+3825	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Itd Sdb Jv, 31.10.2018 \[İngilizce]
+3827	4	ALT	0	*Orijinal metin (İngilizce*)
+3835	4	ALT	0	*Türkçe çevirisi*
+3843	4	KUNYE	7	Hindistan mahkemesi, National Highways Authority Of India v Som Datt Builders Ncc Nec Jv And Ors, 29.08.2007 \[İngilizce]
+3845	4	ALT	0	*Orijinal metin (İngilizce*)
+3855	4	ALT	0	*Türkçe çevirisi*
+3867	4	KUNYE	7	Privy Council, Uniform Building Contractors Ltd v Water and Sewerage Authority of Trinidad and Tobago, \[2026] UKPC 2, 22.01.2026 \[İngilizce]
+3871	4	ALT	0	*Orijinal metin (İngilizce*)
+3887	4	ALT	0	*Türkçe çevirisi*
+3905	4	KUNYE	7	Tanzanya Yüksek Mahkemesi (Ticaret Dairesi), JV Tangerm Construction Co Ltd & Technocombine Construction Ltd v Tanzania Ports Authority ve Attorney General, Commercial Case No. 117 of 2015, \[2022] TZHC 10479, 04.07.2022 \[İngilizce]
+3907	4	ALT	0	*Orijinal metin (İngilizce*)
+3915	4	ALT	0	*Türkçe çevirisi*
+3927	4	KUNYE	7	Bangladeş Yüksek Mahkemesi, Nazir-Basic Joint Venture ve diğerleri v Roads and Highways Department ve diğerleri, Arbitration Application No. 20 of 2012 \[İngilizce]
+3929	4	ALT	0	*Orijinal metin (İngilizce*)
+3933	4	ALT	0	*Türkçe çevirisi*
+3939	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), PBS Energo AS v Bester Generacion UK Ltd, \[2020] EWHC 223 (TCC), 03.02.2020 \[İngilizce]
+3943	4	ALT	0	*Orijinal metin (İngilizce*)
+3953	4	ALT	0	*Türkçe çevirisi*
+3963	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Honeywell International Middle East Ltd v Meydan Group LLC, \[2014] EWHC 1344 (TCC), 30.04.2014 \[İngilizce]
+3967	4	ALT	0	*Orijinal metin (İngilizce*)
+3975	4	ALT	0	*Türkçe çevirisi*
+3983	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Obrascon Huarte Lain SA v HM Attorney General for Gibraltar, \[2014] EWHC 1028 (TCC), 16.04.2014 \[İngilizce]
+3987	4	ALT	0	*Orijinal metin (İngilizce*)
+3999	4	ALT	0	*Türkçe çevirisi*
+4013	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v Hindustan Construction Co Ltd, 16.10.2025 \[İngilizce]
+4015	4	ALT	0	*Orijinal metin (İngilizce*)
+4025	4	ALT	0	*Türkçe çevirisi*
+4035	4	KUNYE	7	Kerala Yüksek Mahkemesi, Marymatha Infrastructure Private v State Of Kerala, 05.07.2024 \[İngilizce]
+4037	4	ALT	0	*Orijinal metin (İngilizce*)
+4041	4	ALT	0	*Türkçe çevirisi*
+4045	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+4047	4	ALT	0	*Orijinal metin (İngilizce*)
+4059	4	ALT	0	*Türkçe çevirisi*
+4071	4	KUNYE	7	Delhi Yüksek Mahkemesi, Italian Thai Development Public Company Ltd v MCM Services Ltd, 27.05.2020 \[İngilizce]
+4073	4	ALT	0	*Orijinal metin (İngilizce*)
+4083	4	ALT	0	*Türkçe çevirisi*
+4093	4	KUNYE	7	Delhi Yüksek Mahkemesi, Hindustan Construction Co Ltd v National Highways Authority Of, 24.02.2016 \[İngilizce]
+4095	4	ALT	0	*Orijinal metin (İngilizce*)
+4101	4	ALT	0	*Türkçe çevirisi*
+4107	4	KUNYE	7	Madras Yüksek Mahkemesi, Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail Ltd, 08.09.2015 \[İngilizce]
+4109	4	ALT	0	*Orijinal metin (İngilizce*)
+4117	4	ALT	0	*Türkçe çevirisi*
+4125	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Hcc Ltd, 08.07.2014 \[İngilizce]
+4127	4	ALT	0	*Orijinal metin (İngilizce*)
+4139	4	ALT	0	*Türkçe çevirisi*
+4153	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, DJO v DJP ve diğerleri, \[2024] SGHC(I) 24 \[İngilizce]
+4157	4	ALT	0	*Orijinal metin (İngilizce*)
+4161	4	ALT	0	*Türkçe çevirisi*
+4169	4	KUNYE	7	DIFC İlk Derece Mahkemesi (Teknoloji ve İnşaat Dairesi), Architeriors Interior Design (L.L.C) v Emirates National Investment Co (L.L.C) \[2024] DIFC TCD 001, 31.07.2025 \[İngilizce]
+4171	4	ALT	0	*Orijinal metin (İngilizce*)
+4175	4	ALT	0	*Türkçe çevirisi*
+4179	4	KUNYE	7	Yüksek Mahkeme (Ticaret Mahkemesi), Toucan Energy Holdings Ltd v Wirsol Energy Ltd, \[2021] EWHC 895 (Comm), 14.04.2021 \[İngilizce]
+4181	4	ALT	0	*Orijinal metin (İngilizce*)
+4197	4	ALT	0	*Türkçe çevirisi*
+4213	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), PBS Energo AS v Bester Generacion UK Ltd, \[2020] EWHC 223 (TCC), 03.02.2020 \[İngilizce]
+4217	4	ALT	0	*Orijinal metin (İngilizce*)
+4227	4	ALT	0	*Türkçe çevirisi*
+4237	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Obrascon Huarte Lain SA v HM Attorney General for Gibraltar, \[2014] EWHC 1028 (TCC), 16.04.2014 \[İngilizce]
+4241	4	ALT	0	*Orijinal metin (İngilizce*)
+4249	4	ALT	0	*Türkçe çevirisi*
+4259	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Western Cape Dairesi), Umlazi Civils (Pty) Ltd v Concor Construction (Pty) Ltd, Case No. 20967/2021, 10.07.2023 \[İngilizce]
+4261	4	ALT	0	*Orijinal metin (İngilizce*)
+4269	4	ALT	0	*Türkçe çevirisi*
+4279	4	KUNYE	7	Jammu ve Keşmir Yüksek Mahkemesi, Union Territory Of J K v S P Singla Constructions Pvt Ltd, 02.02.2023 \[İngilizce]
+4281	4	ALT	0	*Orijinal metin (İngilizce*)
+4289	4	ALT	0	*Türkçe çevirisi*
+4297	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+4299	4	ALT	0	*Orijinal metin (İngilizce*)
+4305	4	ALT	0	*Türkçe çevirisi*
+4311	4	KUNYE	7	Delhi Yüksek Mahkemesi, Indeen Bio Power Ltd v EFS Facilities Services (India) Pvt Ltd, 24.07.2019 \[İngilizce]
+4313	4	ALT	0	*Orijinal metin (İngilizce*)
+4319	4	ALT	0	*Türkçe çevirisi*
+4325	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Itd Sdb Jv, 31.10.2018 \[İngilizce]
+4327	4	ALT	0	*Orijinal metin (İngilizce*)
+4335	4	ALT	0	*Türkçe çevirisi*
+4345	4	KUNYE	7	Delhi Yüksek Mahkemesi, Gammon Constanzo JV v National Highways Authority of India, 04.04.1997 \[İngilizce]
+4347	4	ALT	0	*Orijinal metin (İngilizce*)
+4357	4	ALT	0	*Türkçe çevirisi*
+4367	4	KUNYE	7	Namibya Yüksek Mahkemesi (Windhoek), Namibian Electrical Services CC v PD Theron Associates, HCMDCIVACTCON 4238 of 2018, \[2022] NAHCMD 486, 16.09.2022 \[İngilizce]
+4369	4	ALT	0	*Orijinal metin (İngilizce*)
+4379	4	ALT	0	*Türkçe çevirisi*
+4393	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), PBS Energo AS v Bester Generacion UK Ltd, \[2020] EWHC 223 (TCC), 03.02.2020 \[İngilizce]
+4397	4	ALT	0	*Orijinal metin (İngilizce*)
+4415	4	ALT	0	*Türkçe çevirisi*
+4433	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Obrascon Huarte Lain SA v HM Attorney General for Gibraltar \[2015] EWCA Civ 712, 09.07.2015 \[İngilizce]
+4435	4	ALT	0	*Orijinal metin (İngilizce*)
+4439	4	ALT	0	*Türkçe çevirisi*
+4443	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Obrascon Huarte Lain SA v HM Attorney General for Gibraltar, \[2014] EWHC 1028 (TCC), 16.04.2014 \[İngilizce]
+4447	4	ALT	0	*Orijinal metin (İngilizce*)
+4451	4	ALT	0	*Türkçe çevirisi*
+4455	4	KUNYE	7	İngiltere ve Galler İstinaf Mahkemesi, Ove Arup & Partners International Ltd v Mirant Asia-Pacific Construction (Hong Kong) Ltd, \[2005] EWCA Civ 1585 \[İngilizce]
+4459	4	ALT	0	*Orijinal metin (İngilizce*)
+4463	4	ALT	0	*Türkçe çevirisi*
+4467	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Mirant Asia-Pacific Ltd v Ove Arup & Partners International Ltd, \[2004] EWHC 1750 (TCC), 21.07.2004 \[İngilizce]
+4471	4	ALT	0	*Orijinal metin (İngilizce*)
+4481	4	ALT	0	*Türkçe çevirisi*
+4493	4	KUNYE	7	Privy Council, Uniform Building Contractors Ltd v Water and Sewerage Authority of Trinidad and Tobago, \[2026] UKPC 2, 22.01.2026 \[İngilizce]
+4497	4	ALT	0	*Orijinal metin (İngilizce*)
+4505	4	ALT	0	*Türkçe çevirisi*
+4513	4	KUNYE	7	Privy Council, Water and Sewerage Authority of Trinidad and Tobago v Waterworks Ltd (Trinidad ve Tobago) \[2025] UKPC 9, 18.02.2025 \[İngilizce]
+4515	4	ALT	0	*Orijinal metin (İngilizce*)
+4519	4	ALT	0	*Türkçe çevirisi*
+4527	4	KUNYE	7	Yüksek Mahkeme (Ticaret Mahkemesi), Toucan Energy Holdings Ltd v Wirsol Energy Ltd, \[2021] EWHC 895 (Comm), 14.04.2021 \[İngilizce]
+4529	4	ALT	0	*Orijinal metin (İngilizce*)
+4541	4	ALT	0	*Türkçe çevirisi*
+4553	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), PBS Energo AS v Bester Generacion UK Ltd, \[2020] EWHC 223 (TCC), 03.02.2020 \[İngilizce]
+4557	4	ALT	0	*Orijinal metin (İngilizce*)
+4561	4	ALT	0	*Türkçe çevirisi*
+4565	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), J Murphy & Sons Ltd v Beckton Energy Ltd \[2016] EWHC 607 (TCC), 18.03.2016 \[İngilizce]
+4567	4	ALT	0	*Orijinal metin (İngilizce*)
+4573	4	ALT	0	*Türkçe çevirisi*
+4579	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Honeywell International Middle East Ltd v Meydan Group LLC, \[2014] EWHC 1344 (TCC), 30.04.2014 \[İngilizce]
+4583	4	ALT	0	*Orijinal metin (İngilizce*)
+4589	4	ALT	0	*Türkçe çevirisi*
+4595	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Doosan Babcock Ltd v Comercializadora de Equipos y Materiales Mabe Ltda \[2013] EWHC 3010 (TCC), 11.10.2013 \[İngilizce]
+4597	4	ALT	0	*Orijinal metin (İngilizce*)
+4601	4	ALT	0	*Türkçe çevirisi*
+4607	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, Aveng (Africa) (Pty) Ltd ve Strabag International GmbH Joint Venture v South African National Roads Agency SOC Ltd, \[2020] ZASCA 146, 13.11.2020 \[İngilizce]
+4609	4	ALT	0	*Orijinal metin (İngilizce*)
+4623	4	ALT	0	*Türkçe çevirisi*
+4637	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, Eskom Holdings SOC Ltd v Hitachi Power Africa (Pty) Ltd, \[2013] ZASCA 101, Case No. 139/2013, 12.09.2013 \[İngilizce]
+4639	4	ALT	0	*Orijinal metin (İngilizce*)
+4649	4	ALT	0	*Türkçe çevirisi*
+4661	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+4663	4	ALT	0	*Orijinal metin (İngilizce*)
+4677	4	ALT	0	*Türkçe çevirisi*
+4691	4	KUNYE	7	Delhi Yüksek Mahkemesi, Zillon Infraprojects Pvt Ltd v Alstom Systems India P Ltd Ors, 10.02.2017 \[İngilizce]
+4693	4	ALT	0	*Orijinal metin (İngilizce*)
+4701	4	ALT	0	*Türkçe çevirisi*
+4709	4	KUNYE	7	Madras Yüksek Mahkemesi, Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail Ltd, 08.09.2015 \[İngilizce]
+4711	4	ALT	0	*Orijinal metin (İngilizce*)
+4717	4	ALT	0	*Türkçe çevirisi*
+4725	4	KUNYE	7	Trinidad ve Tobago İstinaf Mahkemesi, Constructora OAS S.A. v National Infrastructure Development Company Ltd, Civil Appeal No. P018 of 2023, 24.04.2026 \[İngilizce]
+4727	4	ALT	0	*Orijinal metin (İngilizce*)
+4731	4	ALT	0	*Türkçe çevirisi*
+4737	4	KUNYE	7	Zimbabve Yüksek Mahkemesi, Zimbabwe Power Company v Intratrek Zimbabwe, 127 of 2023, \[2023] ZWSC 56, 01.12.2023 \[İngilizce]
+4739	4	ALT	0	*Orijinal metin (İngilizce*)
+4751	4	ALT	0	*Türkçe çevirisi*
+4767	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), PBS Energo AS v Bester Generacion UK Ltd, \[2020] EWHC 223 (TCC), 03.02.2020 \[İngilizce]
+4771	4	ALT	0	*Orijinal metin (İngilizce*)
+4783	4	ALT	0	*Türkçe çevirisi*
+4795	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Honeywell International Middle East Ltd v Meydan Group LLC, \[2014] EWHC 1344 (TCC), 30.04.2014 \[İngilizce]
+4799	4	ALT	0	*Orijinal metin (İngilizce*)
+4803	4	ALT	0	*Türkçe çevirisi*
+4807	4	KUNYE	7	Lordlar Kamarası, Lesotho Highlands Development Authority v Impregilo SpA ve diğerleri, \[2005] UKHL 43, 30.06.2005 \[İngilizce]
+4809	4	ALT	0	*Orijinal metin (İngilizce*)
+4813	4	ALT	0	*Türkçe çevirisi*
+4819	4	KUNYE	7	Paris İstinaf Mahkemesi (Pôle 5 – Chambre 16), SEW Infrastructure Ltd v Ethiopian Roads Authority, 09.01.2024 \[Fransızca]
+4821	4	ALT	0	*Orijinal metin (Fransızca*)
+4825	4	ALT	0	*Türkçe çevirisi*
+4831	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (KwaZulu-Natal Dairesi, Pietermaritzburg), Fountain Civil Engineering (Pty) Ltd v Actophambili Roads (Pty) Ltd, Case No. AR401/2023, 10.08.2023 \[İngilizce]
+4833	4	ALT	0	*Orijinal metin (İngilizce*)
+4845	4	ALT	0	*Türkçe çevirisi*
+4857	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Western Cape Dairesi), Umlazi Civils (Pty) Ltd v Concor Construction (Pty) Ltd, Case No. 20967/2021, 10.07.2023 \[İngilizce]
+4859	4	ALT	0	*Orijinal metin (İngilizce*)
+4869	4	ALT	0	*Türkçe çevirisi*
+4879	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Gauteng Dairesi, Pretoria), Lonerock Construction v South African National Roads Agency SOC Ltd \[2023] ZAGPPHC 2245, Dava No. 89831/2018, 27.06.2023 \[İngilizce]
+4881	4	ALT	0	*Orijinal metin (İngilizce*)
+4889	4	ALT	0	*Türkçe çevirisi*
+4897	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, Aveng (Africa) (Pty) Ltd ve Strabag International GmbH Joint Venture v South African National Roads Agency SOC Ltd, \[2020] ZASCA 146, 13.11.2020 \[İngilizce]
+4899	4	ALT	0	*Orijinal metin (İngilizce*)
+4903	4	ALT	0	*Türkçe çevirisi*
+4907	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, Eskom Holdings SOC Ltd v Hitachi Power Africa (Pty) Ltd, \[2013] ZASCA 101, Case No. 139/2013, 12.09.2013 \[İngilizce]
+4909	4	ALT	0	*Orijinal metin (İngilizce*)
+4913	4	ALT	0	*Türkçe çevirisi*
+4917	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Doğu Kap), Ndlambe Local Municipality v Quality Filtration Systems (Pty) Ltd, Case No. 3574/2022 \[İngilizce]
+4919	4	ALT	0	*Orijinal metin (İngilizce*)
+4923	4	ALT	0	*Türkçe çevirisi*
+4929	4	KUNYE	7	Gujarat Yüksek Mahkemesi, Sdb Diamond Bourse v Psp Project Ltd, 09.05.2024 \[İngilizce]
+4931	4	ALT	0	*Orijinal metin (İngilizce*)
+4939	4	ALT	0	*Türkçe çevirisi*
+4947	4	KUNYE	7	Delhi Yüksek Mahkemesi, Sojitz L T Consortium v Dedicated Freight Corridor, 18.01.2024 \[İngilizce]
+4949	4	ALT	0	*Orijinal metin (İngilizce*)
+4959	4	ALT	0	*Türkçe çevirisi*
+4969	4	KUNYE	7	Bombay Yüksek Mahkemesi (Ticari İstinaf Dairesi), Arabian Jacking Enterprises for Contracting & Trading Co v Municipal Corporation of Greater Mumbai, Commercial Appeal No. 49 of 2019, 03.08.2022 \[İngilizce]
+4971	4	ALT	0	*Orijinal metin (İngilizce*)
+4975	4	ALT	0	*Türkçe çevirisi*
+4979	4	KUNYE	7	Bengaluru Şehir Hukuk Mahkemesi, Bengaluru Water Supply and Sewerage Board v Larsen & Toubro Ltd, 27.08.2021 \[İngilizce]
+4981	4	ALT	0	*Orijinal metin (İngilizce*)
+4987	4	ALT	0	*Türkçe çevirisi*
+4993	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+4995	4	ALT	0	*Orijinal metin (İngilizce*)
+5009	4	ALT	0	*Türkçe çevirisi*
+5023	4	KUNYE	7	Delhi Yüksek Mahkemesi, Italian Thai Development Public Company Ltd v MCM Services Ltd, 27.05.2020 \[İngilizce]
+5025	4	ALT	0	*Orijinal metin (İngilizce*)
+5033	4	ALT	0	*Türkçe çevirisi*
+5041	4	KUNYE	7	Madras Yüksek Mahkemesi, IJM-SCL JV v National Highways Authority of India, 07.01.2020 \[İngilizce]
+5043	4	ALT	0	*Orijinal metin (İngilizce*)
+5051	4	ALT	0	*Türkçe çevirisi*
+5059	4	KUNYE	7	Delhi Yüksek Mahkemesi, Gammon India Ltd v National Highways Authority of India, 02.07.2019 \[İngilizce]
+5061	4	ALT	0	*Orijinal metin (İngilizce*)
+5071	4	ALT	0	*Türkçe çevirisi*
+5081	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Sunway Construction Sdn Bhd, 22.01.2019 \[İngilizce]
+5083	4	ALT	0	*Orijinal metin (İngilizce*)
+5093	4	ALT	0	*Türkçe çevirisi*
+5103	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Itd Sdb Jv, 31.10.2018 \[İngilizce]
+5105	4	ALT	0	*Orijinal metin (İngilizce*)
+5117	4	ALT	0	*Türkçe çevirisi*
+5129	4	KUNYE	7	Hindistan Yüksek Mahkemesi, National Highway Authority Of India v Progressivemvr Jv, 23.02.2018 \[İngilizce]
+5131	4	ALT	0	*Orijinal metin (İngilizce*)
+5135	4	ALT	0	*Türkçe çevirisi*
+5139	4	KUNYE	7	Bombay Yüksek Mahkemesi, Angerlehner Structurals And Civil v The Muncipal Corporation Of Greater, 31.03.2017 \[İngilizce]
+5141	4	ALT	0	*Orijinal metin (İngilizce*)
+5151	4	ALT	0	*Türkçe çevirisi*
+5161	4	KUNYE	7	Delhi Yüksek Mahkemesi, Zillon Infraprojects Pvt Ltd v Alstom Systems India P Ltd Ors, 10.02.2017 \[İngilizce]
+5163	4	ALT	0	*Orijinal metin (İngilizce*)
+5169	4	ALT	0	*Türkçe çevirisi*
+5175	4	KUNYE	7	Delhi Yüksek Mahkemesi, Hindustan Construction Co Ltd v National Highways Authority Of, 24.02.2016 \[İngilizce]
+5177	4	ALT	0	*Orijinal metin (İngilizce*)
+5181	4	ALT	0	*Türkçe çevirisi*
+5185	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Hcc Ltd, 08.07.2014 \[İngilizce]
+5187	4	ALT	0	*Orijinal metin (İngilizce*)
+5203	4	ALT	0	*Türkçe çevirisi*
+5219	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v Kmc Rk Sd Jv, 22.10.2013 \[İngilizce]
+5221	4	ALT	0	*Orijinal metin (İngilizce*)
+5229	4	ALT	0	*Türkçe çevirisi*
+5237	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority of India v Unitech-NCC JV, O.M.P. No. 362/2008, 08.03.2010 \[İngilizce]
+5239	4	ALT	0	*Orijinal metin (İngilizce*)
+5249	4	ALT	0	*Türkçe çevirisi*
+5261	4	KUNYE	7	Privy Council, Uniform Building Contractors Ltd v Water and Sewerage Authority of Trinidad and Tobago, \[2026] UKPC 2, 22.01.2026 \[İngilizce]
+5265	4	ALT	0	*Orijinal metin (İngilizce*)
+5273	4	ALT	0	*Türkçe çevirisi*
+5281	4	KUNYE	7	Privy Council, Estate Management and Business Development Company Ltd v Junior Sammy Contractors Ltd (Trinidad ve Tobago) \[2024] UKPC 33, 29.10.2024 \[İngilizce]: *Orijinal metin (İngilizce*)
+5287	4	ALT	0	*Türkçe çevirisi*
+5293	4	KUNYE	7	Privy Council, NH International (Caribbean) Ltd v National Insurance Property Development Company Ltd (Trinidad ve Tobago), \[2015] UKPC 37, 06.08.2015 \[İngilizce]
+5297	4	ALT	0	*Orijinal metin (İngilizce*)
+5307	4	ALT	0	*Türkçe çevirisi*
+5319	4	KUNYE	7	Braşov İstinaf Mahkemesi, 6/Ap sayılı karar, 04.02.2015 \[Rumence]
+5321	4	ALT	0	*Orijinal metin (Rumence*)
+5325	4	ALT	0	*Türkçe çevirisi*
+5329	4	KUNYE	7	Romanya Yüksek Adalet Divanı (Curtea Supremă de Justiţie), Ticaret Dairesi, 3827 sayılı karar (Dosya No. 2811/2002), 07.10.2003 \[Rumence]
+5331	4	ALT	0	*Orijinal metin (Rumence*)
+5335	4	ALT	0	*Türkçe çevirisi*
+5341	4	KUNYE	7	Trinidad ve Tobago İstinaf Mahkemesi, Constructora OAS S.A. v National Infrastructure Development Company Ltd, Civil Appeal No. P018 of 2023, 24.04.2026 \[İngilizce]
+5343	4	ALT	0	*Orijinal metin (İngilizce*)
+5353	4	ALT	0	*Türkçe çevirisi*
+5363	4	KUNYE	7	Trinidad ve Tobago Yüksek Mahkemesi, National Gas Company of Trinidad and Tobago Ltd v SIS, Claim No. CV2019-05069, 07.12.2021 \[İngilizce]
+5365	4	ALT	0	*Orijinal metin (İngilizce*)
+5377	4	ALT	0	*Türkçe çevirisi*
+5391	4	KUNYE	7	Yeni Zelanda Yüksek Mahkemesi, SPX Flow Technology New Zealand Ltd v Gas 1 Ltd \[2017] NZHC 2049 \[İngilizce]
+5393	4	ALT	0	*Orijinal metin (İngilizce*)
+5397	4	ALT	0	*Türkçe çevirisi*
+5405	4	KUNYE	7	Lordlar Kamarası, Lesotho Highlands Development Authority v Impregilo SpA ve diğerleri, \[2005] UKHL 43, 30.06.2005 \[İngilizce]
+5407	4	ALT	0	*Orijinal metin (İngilizce*)
+5411	4	ALT	0	*Türkçe çevirisi*
+5417	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Eastern Cape, Port Elizabeth), WBHO / Pro Khaya JV v Nelson Mandela University, Case No. 2121/19, 01.10.2019 \[İngilizce]
+5419	4	ALT	0	*Orijinal metin (İngilizce*)
+5431	4	ALT	0	*Türkçe çevirisi*
+5445	4	KUNYE	7	Madras Yüksek Mahkemesi, Chennai Metro Rail Ltd v Transtonnelstroy-Afcons JV, O.P. No. 569 ve 570/2017, 07.11.2025 \[İngilizce]
+5447	4	ALT	0	*Orijinal metin (İngilizce*)
+5451	4	ALT	0	*Türkçe çevirisi*
+5455	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v Hindustan Construction Co Ltd, 16.10.2025 \[İngilizce]
+5457	4	ALT	0	*Orijinal metin (İngilizce*)
+5465	4	ALT	0	*Türkçe çevirisi*
+5473	4	KUNYE	7	Madras Yüksek Mahkemesi, Chennai Metro Rail v Transtonnelstroy Limited, 31.01.2025 \[İngilizce]
+5475	4	ALT	0	*Orijinal metin (İngilizce*)
+5487	4	ALT	0	*Türkçe çevirisi*
+5499	4	KUNYE	7	Delhi Yüksek Mahkemesi, Sojitz L T Consortium v Dedicated Freight Corridor, 18.01.2024 \[İngilizce]
+5501	4	ALT	0	*Orijinal metin (İngilizce*)
+5505	4	ALT	0	*Türkçe çevirisi*
+5509	4	KUNYE	7	Bengaluru Şehir Hukuk Mahkemesi, Bengaluru Water Supply and Sewerage Board v Larsen & Toubro Ltd, 27.08.2021 \[İngilizce]
+5511	4	ALT	0	*Orijinal metin (İngilizce*)
+5523	4	ALT	0	*Türkçe çevirisi*
+5535	4	KUNYE	7	Delhi Yüksek Mahkemesi, Italian Thai Development Public Company Ltd v MCM Services Ltd, 27.05.2020 \[İngilizce]
+5537	4	ALT	0	*Orijinal metin (İngilizce*)
+5551	4	ALT	0	*Türkçe çevirisi*
+5565	4	KUNYE	7	Delhi Yüksek Mahkemesi, Gammon India Ltd v National Highways Authority of India, 02.07.2019 \[İngilizce]
+5567	4	ALT	0	*Orijinal metin (İngilizce*)
+5575	4	ALT	0	*Türkçe çevirisi*
+5583	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Sunway Construction Sdn Bhd, 22.01.2019 \[İngilizce]
+5585	4	ALT	0	*Orijinal metin (İngilizce*)
+5595	4	ALT	0	*Türkçe çevirisi*
+5605	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Itd Sdb Jv, 31.10.2018 \[İngilizce]
+5607	4	ALT	0	*Orijinal metin (İngilizce*)
+5613	4	ALT	0	*Türkçe çevirisi*
+5619	4	KUNYE	7	Hindistan Yüksek Mahkemesi, National Highway Authority Of India v Progressivemvr Jv, 23.02.2018 \[İngilizce]
+5621	4	ALT	0	*Orijinal metin (İngilizce*)
+5635	4	ALT	0	*Türkçe çevirisi*
+5649	4	KUNYE	7	Bombay Yüksek Mahkemesi, Angerlehner Structurals And Civil v The Muncipal Corporation Of Greater, 31.03.2017 \[İngilizce]
+5651	4	ALT	0	*Orijinal metin (İngilizce*)
+5665	4	ALT	0	*Türkçe çevirisi*
+5679	4	KUNYE	7	Delhi Yüksek Mahkemesi, Hindustan Construction Co Ltd v National Highways Authority Of, 24.02.2016 \[İngilizce]
+5681	4	ALT	0	*Orijinal metin (İngilizce*)
+5693	4	ALT	0	*Türkçe çevirisi*
+5705	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v Itd Cementation India Ltd, 24.04.2015 \[İngilizce]
+5707	4	ALT	0	*Orijinal metin (İngilizce*)
+5719	4	ALT	0	*Türkçe çevirisi*
+5731	4	KUNYE	7	Kalküta Yüksek Mahkemesi, Taisei Corporation v West Bengal State Electricity, 14.01.2015 \[İngilizce]
+5733	4	ALT	0	*Orijinal metin (İngilizce*)
+5745	4	ALT	0	*Türkçe çevirisi*
+5757	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of v Hcc Ltd, 08.07.2014 \[İngilizce]
+5759	4	ALT	0	*Orijinal metin (İngilizce*)
+5775	4	ALT	0	*Türkçe çevirisi*
+5791	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v Kmc Rk Sd Jv, 22.10.2013 \[İngilizce]
+5793	4	ALT	0	*Orijinal metin (İngilizce*)
+5803	4	ALT	0	*Türkçe çevirisi*
+5813	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority Of India v Unitech Ncc Joint Venture, 30.08.2010 \[İngilizce]
+5815	4	ALT	0	*Orijinal metin (İngilizce*)
+5819	4	ALT	0	*Türkçe çevirisi*
+5825	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority of India v Unitech-NCC JV, O.M.P. No. 362/2008, 08.03.2010 \[İngilizce]
+5827	4	ALT	0	*Orijinal metin (İngilizce*)
+5837	4	ALT	0	*Türkçe çevirisi*
+5847	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority of India v Gammon Atlanta (JV) \[İngilizce]
+5849	4	ALT	0	*Orijinal metin (İngilizce*)
+5853	4	ALT	0	*Türkçe çevirisi*
+5857	4	KUNYE	7	Delhi Yüksek Mahkemesi, National Highways Authority of India v Som Datt Builders- NCC-NEC (JV) \[İngilizce]
+5859	4	ALT	0	*Orijinal metin (İngilizce*)
+5865	4	ALT	0	*Türkçe çevirisi*
+5873	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, \[2025] SGHC(I) 15, 16.05.2025 \[İngilizce]
+5877	4	ALT	0	*Orijinal metin (İngilizce*)
+5887	4	ALT	0	*Türkçe çevirisi*
+5897	4	KUNYE	7	Singapur İstinaf Mahkemesi, DJP ve diğerleri v DJO, \[2025] SGCA(I) 2, 23.01.2025 \[İngilizce]
+5901	4	ALT	0	*Orijinal metin (İngilizce*)
+5907	4	ALT	0	*Türkçe çevirisi*
+5913	4	KUNYE	7	Singapur Uluslararası Ticaret Mahkemesi, DJO v DJP ve diğerleri, \[2024] SGHC(I) 24 \[İngilizce]
+5917	4	ALT	0	*Orijinal metin (İngilizce*)
+5927	4	ALT	0	*Türkçe çevirisi*
+5941	4	KUNYE	7	Yüksek Mahkeme (Ticaret Mahkemesi), Toucan Energy Holdings Ltd v Wirsol Energy Ltd, \[2021] EWHC 895 (Comm), 14.04.2021 \[İngilizce]
+5943	4	ALT	0	*Orijinal metin (İngilizce*)
+5955	4	ALT	0	*Türkçe çevirisi*
+5969	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, Aveng (Africa) (Pty) Ltd ve Strabag International GmbH Joint Venture v South African National Roads Agency SOC Ltd, \[2020] ZASCA 146, 13.11.2020 \[İngilizce]
+5971	4	ALT	0	*Orijinal metin (İngilizce*)
+5977	4	ALT	0	*Türkçe çevirisi*
+5983	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Western Cape Dairesi), ICT-Works (Pty) Ltd v City of Cape Town, Case No. 6582/2020 \[İngilizce]
+5985	4	ALT	0	*Orijinal metin (İngilizce*)
+5991	4	ALT	0	*Türkçe çevirisi*
+5999	4	KUNYE	7	Gujarat Yüksek Mahkemesi, Sdb Diamond Bourse v Psp Project Ltd, 09.05.2024 \[İngilizce]
+6001	4	ALT	0	*Orijinal metin (İngilizce*)
+6011	4	ALT	0	*Türkçe çevirisi*
+6021	4	KUNYE	7	Bengaluru Şehir Hukuk Mahkemesi, Nitesh Residency Hotels Pvt Ltd v Ani Marbles Granites, 22.10.2021 \[İngilizce]
+6023	4	ALT	0	*Orijinal metin (İngilizce*)
+6031	4	ALT	0	*Türkçe çevirisi*
+6039	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+6041	4	ALT	0	*Orijinal metin (İngilizce*)
+6049	4	ALT	0	*Türkçe çevirisi*
+6057	4	KUNYE	7	Delhi Yüksek Mahkemesi, Gammon India Ltd v National Highways Authority of India, 02.07.2019 \[İngilizce]
+6059	4	ALT	0	*Orijinal metin (İngilizce*)
+6069	4	ALT	0	*Türkçe çevirisi*
+6079	4	KUNYE	7	Madras Yüksek Mahkemesi, Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail Ltd, 08.09.2015 \[İngilizce]
+6081	4	ALT	0	*Orijinal metin (İngilizce*)
+6085	4	ALT	0	*Türkçe çevirisi*
+6093	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), PBS Energo AS v Bester Generacion UK Ltd, \[2020] EWHC 223 (TCC), 03.02.2020 \[İngilizce]
+6097	4	ALT	0	*Orijinal metin (İngilizce*)
+6105	4	ALT	0	*Türkçe çevirisi*
+6115	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, Aveng (Africa) (Pty) Ltd ve Strabag International GmbH Joint Venture v South African National Roads Agency SOC Ltd, \[2020] ZASCA 146, 13.11.2020 \[İngilizce]
+6117	4	ALT	0	*Orijinal metin (İngilizce*)
+6123	4	ALT	0	*Türkçe çevirisi*
+6131	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+6133	4	ALT	0	*Orijinal metin (İngilizce*)
+6143	4	ALT	0	*Türkçe çevirisi*
+6153	4	KUNYE	7	Delhi Yüksek Mahkemesi, Indeen Bio Power Ltd v EFS Facilities Services (India) Pvt Ltd, 24.07.2019 \[İngilizce]
+6155	4	ALT	0	*Orijinal metin (İngilizce*)
+6163	4	ALT	0	*Türkçe çevirisi*
+6171	4	KUNYE	7	Madras Yüksek Mahkemesi, Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail Ltd, 08.09.2015 \[İngilizce]
+6173	4	ALT	0	*Orijinal metin (İngilizce*)
+6177	4	ALT	0	*Türkçe çevirisi*
+6185	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), PBS Energo AS v Bester Generacion UK Ltd, \[2020] EWHC 223 (TCC), 03.02.2020 \[İngilizce]
+6189	4	ALT	0	*Orijinal metin (İngilizce*)
+6205	4	ALT	0	*Türkçe çevirisi*
+6221	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Honeywell International Middle East Ltd v Meydan Group LLC, \[2014] EWHC 1344 (TCC), 30.04.2014 \[İngilizce]
+6225	4	ALT	0	*Orijinal metin (İngilizce*)
+6231	4	ALT	0	*Türkçe çevirisi*
+6237	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Obrascon Huarte Lain SA v HM Attorney General for Gibraltar, \[2014] EWHC 1028 (TCC), 16.04.2014 \[İngilizce]
+6241	4	ALT	0	*Orijinal metin (İngilizce*)
+6251	4	ALT	0	*Türkçe çevirisi*
+6263	4	KUNYE	7	Paris İstinaf Mahkemesi (Pôle 5 – Chambre 16), SEW Infrastructure Ltd v Ethiopian Roads Authority, 09.01.2024 \[Fransızca]
+6265	4	ALT	0	*Orijinal metin (Fransızca*)
+6271	4	ALT	0	*Türkçe çevirisi*
+6279	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, Aveng (Africa) (Pty) Ltd ve Strabag International GmbH Joint Venture v South African National Roads Agency SOC Ltd, \[2020] ZASCA 146, 13.11.2020 \[İngilizce]
+6281	4	ALT	0	*Orijinal metin (İngilizce*)
+6289	4	ALT	0	*Türkçe çevirisi*
+6297	4	KUNYE	7	Güney Afrika Yüksek İstinaf Mahkemesi, Eskom Holdings SOC Ltd v Hitachi Power Africa (Pty) Ltd, \[2013] ZASCA 101, Case No. 139/2013, 12.09.2013 \[İngilizce]
+6299	4	ALT	0	*Orijinal metin (İngilizce*)
+6307	4	ALT	0	*Türkçe çevirisi*
+6317	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+6319	4	ALT	0	*Orijinal metin (İngilizce*)
+6331	4	ALT	0	*Türkçe çevirisi*
+6343	4	KUNYE	7	Delhi Yüksek Mahkemesi, Indeen Bio Power Ltd v EFS Facilities Services (India) Pvt Ltd, 24.07.2019 \[İngilizce]
+6345	4	ALT	0	*Orijinal metin (İngilizce*)
+6351	4	ALT	0	*Türkçe çevirisi*
+6357	4	KUNYE	7	Madras Yüksek Mahkemesi, Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail Ltd, 08.09.2015 \[İngilizce]
+6359	4	ALT	0	*Orijinal metin (İngilizce*)
+6371	4	ALT	0	*Türkçe çevirisi*
+6383	4	KUNYE	7	Hindistan mahkemesi, You One Engineering And Construction v National Highways Authority Of India, 10.03.2006 \[İngilizce]
+6385	4	ALT	0	*Orijinal metin (İngilizce*)
+6389	4	ALT	0	*Türkçe çevirisi*
+6395	4	KUNYE	7	Privy Council, NH International (Caribbean) Ltd v National Insurance Property Development Company Ltd (Trinidad ve Tobago), \[2015] UKPC 37, 06.08.2015 \[İngilizce]
+6399	4	ALT	0	*Orijinal metin (İngilizce*)
+6407	4	ALT	0	*Türkçe çevirisi*
+6417	4	KUNYE	7	Singapur Yüksek Mahkemesi, \[2017] SGHC 62, Originating Summons No 1249 of 2010 \[İngilizce]
+6421	4	ALT	0	*Orijinal metin (İngilizce*)
+6427	4	ALT	0	*Türkçe çevirisi*
+6435	4	KUNYE	7	Tanzanya Yüksek Mahkemesi, Ms Jandu Plumbers Limited vs Ms Hodi, hotel Management) Company Limited (Misc Civil Cause 3 of 2020, \[2021] TZHC 5903, 20.08.2021 \[İngilizce]
+6437	4	ALT	0	*Orijinal metin (İngilizce*)
+6441	4	ALT	0	*Türkçe çevirisi*
+6447	4	KUNYE	7	Trinidad ve Tobago İstinaf Mahkemesi, Constructora OAS S.A. v National Infrastructure Development Company Ltd, Civil Appeal No. P018 of 2023, 24.04.2026 \[İngilizce]
+6449	4	ALT	0	*Orijinal metin (İngilizce*)
+6463	4	ALT	0	*Türkçe çevirisi*
+6479	4	KUNYE	7	Zimbabve Yüksek Mahkemesi, Zimbabwe Power Company v Intratrek Zimbabwe, 127 of 2023, \[2023] ZWSC 56, 01.12.2023 \[İngilizce]
+6481	4	ALT	0	*Orijinal metin (İngilizce*)
+6493	4	ALT	0	*Türkçe çevirisi*
+6509	4	KUNYE	7	DIFC İstinaf Mahkemesi, Ledger v Leeor, \[2022] DIFC CA 013, 14.10.2022 \[İngilizce]
+6511	4	ALT	0	*Orijinal metin (İngilizce*)
+6515	4	ALT	0	*Türkçe çevirisi*
+6521	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Obrascon Huarte Lain SA v HM Attorney General for Gibraltar, \[2014] EWHC 1028 (TCC), 16.04.2014 \[İngilizce]
+6525	4	ALT	0	*Orijinal metin (İngilizce*)
+6529	4	ALT	0	*Türkçe çevirisi*
+6533	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Ove Arup & Partners International Ltd v Mirant Asia-Pacific Construction (Hong Kong) Ltd \[2003] EWCA Civ 1729, 02.12.2003 \[İngilizce]
+6535	4	ALT	0	*Orijinal metin (İngilizce*)
+6539	4	ALT	0	*Türkçe çevirisi*
+6543	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), Mirant Asia-Pacific Construction (Hong Kong) Ltd v Ove Arup & Partners International Ltd \[2003] EWHC 1304 (TCC), 11.06.2003 \[İngilizce]
+6545	4	ALT	0	*Orijinal metin (İngilizce*)
+6549	4	ALT	0	*Türkçe çevirisi*
+6553	4	KUNYE	7	Yüksek Mahkeme (Teknoloji ve İnşaat Mahkemesi), \[2000] EWHC Technology 64, 29.09.2000 \[İngilizce]
+6555	4	ALT	0	*Orijinal metin (İngilizce*)
+6559	4	ALT	0	*Türkçe çevirisi*
+6565	4	KUNYE	7	Güney Afrika Yüksek Mahkemesi (Gauteng Dairesi, Pretoria), Bosch Munitech (Pty) Ltd v Govan Mbeki Municipality, Case No. 33425/16, 06.06.2024 \[İngilizce]
+6567	4	ALT	0	*Orijinal metin (İngilizce*)
+6573	4	ALT	0	*Türkçe çevirisi*
+6581	4	KUNYE	7	Gujarat Yüksek Mahkemesi, Sdb Diamond Bourse v Psp Project Ltd, 09.05.2024 \[İngilizce]
+6583	4	ALT	0	*Orijinal metin (İngilizce*)
+6587	4	ALT	0	*Türkçe çevirisi*
+6591	4	KUNYE	7	Bengaluru Şehir Hukuk Mahkemesi, Nitesh Residency Hotels Pvt Ltd v Ani Marbles Granites, 22.10.2021 \[İngilizce]
+6593	4	ALT	0	*Orijinal metin (İngilizce*)
+6597	4	ALT	0	*Türkçe çevirisi*
+6601	4	KUNYE	7	Delhi Yüksek Mahkemesi, CRSC Research and Design Institute Group Co. Ltd v Dedicated Freight Corridor Corporation of India Ltd, 30.09.2020 \[İngilizce]
+6603	4	ALT	0	*Orijinal metin (İngilizce*)
+6613	4	ALT	0	*Türkçe çevirisi*
+6623	4	KUNYE	7	Delhi Yüksek Mahkemesi, Gammon India Ltd v National Highways Authority of India, 02.07.2019 \[İngilizce]
+6625	4	ALT	0	*Orijinal metin (İngilizce*)
+6629	4	ALT	0	*Türkçe çevirisi*
+6635	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), KTDA Power Company Limited v Jiangxi Water Hydropower Construction Company Ltd, Commercial Miscellaneous Application E615of2024, \[2025] KEHC 2255, 28.02.2025 \[İngilizce]
+6637	4	ALT	0	*Orijinal metin (İngilizce*)
+6645	4	ALT	0	*Türkçe çevirisi*
+6653	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SogeaSatom SAS v National Irrigation Authority formerly National Irrigation Board, Commercial Case E320of2022, \[2023] KEHC 22767, 26.09.2023 \[İngilizce]
+6655	4	ALT	0	*Orijinal metin (İngilizce*)
+6659	4	ALT	0	*Türkçe çevirisi*
+6663	4	KUNYE	7	Kenya Yüksek Mahkemesi (Nairobi, Ticaret Dairesi), SBI International Holdings AG v Kenya National Highways Authority, Civil Case E968of2022, \[2023] KEHC 20793, 28.07.2023 \[İngilizce]
+6665	4	ALT	0	*Orijinal metin (İngilizce*)
+6669	4	ALT	0	*Türkçe çevirisi*
+6675	4	KUNYE	7	Singapur İstinaf Mahkemesi, DJP ve diğerleri v DJO, \[2025] SGCA(I) 2, 23.01.2025 \[İngilizce]
+6679	4	ALT	0	*Orijinal metin (İngilizce*)
+6691	4	ALT	0	*Türkçe çevirisi*
+6703	4	KUNYE	7	Singapur Yüksek Mahkemesi, Interna Contract SpA v Sinolanka Hotels & Spa (Private) Ltd (CNQ v CNR), \[2018] SGHC 157, 30.05.2018 \[İngilizce]
+6705	4	ALT	0	*Orijinal metin (İngilizce*)
+6715	4	ALT	0	*Türkçe çevirisi*
+6727	4	KUNYE	7	Trinidad ve Tobago Yüksek Mahkemesi, National Gas Company of Trinidad and Tobago Ltd v SIS, Claim No. CV2019-05069, 07.12.2021 \[İngilizce]
+6729	4	ALT	0	*Orijinal metin (İngilizce*)
+6733	4	ALT	0	*Türkçe çevirisi*
+6741	4	KUNYE	7	Bombay Yüksek Mahkemesi, Angerlehner Structurals And Civil v The Muncipal Corporation Of Greater, 31.03.2017 \[İngilizce]
+6743	4	ALT	0	*Orijinal metin (İngilizce*)
+6747	4	ALT	0	*Türkçe çevirisi*
+6753	4	KUNYE	7	Kıbrıs Yüksek Mahkemesi (ikinci derece idari yargı), İdari Temyiz No. 123/2010, 17.07.2015 \[Yunanca]
+6755	4	ALT	0	*Orijinal metin (Yunanca*)
+6759	4	ALT	0	*Türkçe çevirisi*
+6763	4	KUNYE	7	Kıbrıs Yüksek Mahkemesi (iptal yargısı), 543/2008 ve 544/2008 sayılı birleşik davalar, 14.07.2010 \[Yunanca]
+6765	4	ALT	0	*Orijinal metin (Yunanca*)
+6771	4	ALT	0	*Türkçe çevirisi*
+6777	4	KUNYE	7	Kıbrıs Yüksek Mahkemesi, Dava No. 32/94, 07.02.1996, (1996) 4 ΑΑΔ 269 \[Yunanca]
+6779	4	ALT	0	*Orijinal metin (Yunanca*)
+6783	4	ALT	0	*Türkçe çevirisi*
+6789	4	KUNYE	7	Romanya Yüksek Kasasyon ve Adalet Divanı, İdari ve Mali Yargı Dairesi, 574/2024 sayılı karar, 01.02.2024 \[Rumence]
+6791	4	ALT	0	*Orijinal metin (Rumence*)
+6795	4	ALT	0	*Türkçe çevirisi*
+6801	4	KUNYE	7	Uganda Yüksek Mahkemesi (Hukuk Dairesi), Uganda Association of Consulting Engineers Ltd v Prime Minister of the Republic of Uganda ve diğerleri, Misc. Cause No. 182 of 2024, \[2025] UGHCCD 70, 13.06.2025 \[İngilizce]
+6803	4	ALT	0	*Orijinal metin (İngilizce*)
+6807	4	ALT	0	*Türkçe çevirisi*
+=== yapi
+kod: fidic-c3
+KONU: 150  KUNYE: 366  ALT: 726  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 21
+dosya: 135  bayt: 1405029  en büyük dosya: 46217
+tür: yabanci=366
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

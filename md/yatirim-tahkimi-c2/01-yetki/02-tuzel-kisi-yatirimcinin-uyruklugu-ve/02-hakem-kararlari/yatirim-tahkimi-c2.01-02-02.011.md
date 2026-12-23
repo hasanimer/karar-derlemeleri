@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "11/18"
-sira: "155-167"
+sira: "158-170"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c2.01-02-02.010.md"
 sonraki: "yatirim-tahkimi-c2.01-02-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 11/18 · sıra 155-167. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 11/18 · sıra 158-170. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Churchill Mining Plc and Planet Mining Pty Ltd, formerly ARB/12/14 v. Republic of Indonesia, ICSID Case No. ARB/12/14 and 12/40, Decision on Jurisdiction (February 24, 2014) \[İngilizce]
 

@@ -9,7 +9,7 @@ karar_sayisi: 759
 dosya_sayisi: 77
 kaynak_pdf: "https://drive.google.com/file/d/110D6xydiJ1p9mT2Eco7I40zph4NH-Iwo/view"
 paylasim: "https://x.com/hakandimdik/status/2131655273559572651"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

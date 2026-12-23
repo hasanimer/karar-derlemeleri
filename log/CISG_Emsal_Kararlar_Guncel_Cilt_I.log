@@ -1,0 +1,49 @@
+Dosya        : CISG_Emsal_Kararlar_Guncel_Cilt_I.pdf
+Sayfa        : 138 (incelenen: 3–138) | Üretici: LibreOffice 24.2 | Başlık: CISG Emsal Kararları – Cilt I
+Metin        : sayfa başına ortanca 3205 karakter; yalnız görselden oluşan sayfa: 0/136
+Yer imi      : 13 (ilki s. 3: TÜRK MAHKEMESİ KARARLARI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×136
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: TÜRK MAHKEMESİ KARARLARI
+      13b → 2 [yer imi] |     15 | s.3: I. CISG'NİN TÜRK HUKUKUNUN PARÇASI OLMASI, UYGULAMA
+    11.5b → 3 |    144 | s.3: Yargıtay HGK 2025/723 K.:
+Paragraf     : satır sonu boşluk %85, sağ kenara dayanan %86 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/CISG_Emsal_Kararlar_Guncel_Cilt_I/CISG_Emsal_Kararlar_Guncel_Cilt_I.md (0.5 MB)
+Sayfa aralığı: 3–138
+Başlıklar    : h1: 1, h2: 12, h3: 144 | paragraf: 777 | liste maddesi: 0 | aralıktaki yer imi: 13
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 136, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×136
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–138
+Karakter (boşluksuz) : PDF 371398 | MD 371398
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 136 satır / 1528 karakter
+  üst/altbilgi: 'Sayfa # / #'×136
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: cisg-c1
+KONU: 13  KUNYE: 144  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 32
+dosya: 18  bayt: 484273  en büyük dosya: 40494
+tür: aym=5  bam=48  danistay=3  ilk-derece=55  uyusmazlik=1  yargitay=32
+bayrak: mahkeme_cikarim=1
+KVKK maskesi (ek/maske.tsv): 8 değişiklik, 8 kayıt

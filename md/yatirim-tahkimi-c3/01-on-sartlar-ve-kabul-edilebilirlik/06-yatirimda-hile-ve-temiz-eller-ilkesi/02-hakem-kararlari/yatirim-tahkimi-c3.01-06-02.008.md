@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "8/8"
-sira: "480-485"
-karar_sayisi: 6
+sira: "498-504"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c3.01-06-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › C. HAKEM KARARLARI · parça 8/8 · sıra 480-485. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › C. HAKEM KARARLARI · parça 8/8 · sıra 498-504. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Gustav F W Hamester GmbH & Co KG v. Republic of Ghana, ICSID Case No. ARB/07/24, AWARD (June 18, 2010) \[İngilizce]
 
@@ -96,7 +96,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 101\. The evidence before the Tribunal does not satisfy it, even on a balance of probabilities, that SOF was guilty of fraudulent misrepresentation of the position in relation to the slag pile. Equally, the Tribunal is not satisfied that the management of CSR was guilty of fraudulent misrepresentation in relation to the slag pile. It follows that the Claimant could not succeed on grounds that included the existence of fraudulent misrepresentation even if, contrary to the Respondent’s contention, CSR and SOF were to be treated, for present purposes, as one and the same person because, when the SPA was negotiated and executed, SOF was the controlling shareholder in CSR.
 
-**Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]:**
+## Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw1346.pdf
 

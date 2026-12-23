@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "2/34"
-sira: "1752-1763"
-karar_sayisi: 12
+sira: "1788-1800"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-10-02.001.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 2/34 · sıra 1752-1763. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 2/34 · sıra 1788-1800. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Almaden Minerals Ltd. and Almadex Minerals Ltd. v. United Mexican States, ICSID Case No. ARB/24/23, Procedural Order No. 6 (June 24, 2026) \[İngilizce]
 
@@ -35,7 +35,7 @@ DS21921_En.pdf
 
 29\. The Confidentiality Guarantee reads as follows: “Cabe señalar que se obtuvo el consentimiento expreso de cada uno de los participantes para la utilización de la información en la integración de la presente Evaluación de Impacto Social, toda vez que se les garantizó el uso confidencial de sus datos.”
 
-**Chevron Bangladesh Block Twelve, Ltd. and Chevron Bangladesh Blocks Thirteen and Fourteen, Ltd. v. People’s Republic of Bangladesh and Bangladesh Oil Gas and Mineral Corporation, ICSID Case No. ARB/24/39, Procedural Order No. 3 (June 12, 2026) \[İngilizce]:**
+## Chevron Bangladesh Block Twelve, Ltd. and Chevron Bangladesh Blocks Thirteen and Fourteen, Ltd. v. People’s Republic of Bangladesh and Bangladesh Oil Gas and Mineral Corporation, ICSID Case No. ARB/24/39, Procedural Order No. 3 (June 12, 2026) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C12185/
 

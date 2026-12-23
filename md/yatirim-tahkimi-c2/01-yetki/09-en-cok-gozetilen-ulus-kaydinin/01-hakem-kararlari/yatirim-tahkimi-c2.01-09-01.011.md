@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-01"
 parca: "11/18"
-sira: "926-935"
+sira: "937-946"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c2.01-09-01.010.md"
 sonraki: "yatirim-tahkimi-c2.01-09-01.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 11/18 · sıra 926-935. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 11/18 · sıra 937-946. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Hulley Enterprises Limited (Cyprus) v. Russian Federation, PCA Case No. AA 226, Final Award (July 18, 2014) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "7/7"
-sira: "326-336"
+sira: "340-350"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c9.01-05-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 7/7 · sıra 326-336. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 7/7 · sıra 340-350. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Impregilo S.p.A. v. Argentine Republic, ICSID Case No. ARB/07/17, Decision on Annulment (January 24, 2014) \[İngilizce]
 

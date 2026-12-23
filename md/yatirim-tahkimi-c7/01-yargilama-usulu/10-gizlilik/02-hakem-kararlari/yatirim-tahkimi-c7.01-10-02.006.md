@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "6/34"
-sira: "1800-1811"
+sira: "1837-1848"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-10-02.005.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 6/34 · sıra 1800-1811. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 6/34 · sıra 1837-1848. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Naftiran Intertrade Co. (NICO) Limited v. Kingdom of Bahrain, ICSID Case No. ARB/22/34, Procedural Order No. 5 (February 21, 2025) \[İngilizce]
 

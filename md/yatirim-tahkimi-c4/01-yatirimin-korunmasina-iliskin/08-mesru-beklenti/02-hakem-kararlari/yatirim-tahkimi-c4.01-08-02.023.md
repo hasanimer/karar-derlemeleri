@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "23/29"
-sira: "1108-1122"
+sira: "1116-1130"
 karar_sayisi: 15
 onceki: "yatirim-tahkimi-c4.01-08-02.022.md"
 sonraki: "yatirim-tahkimi-c4.01-08-02.024.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 23/29 · sıra 1108-1122. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VIII. MEŞRU BEKLENTİ › C. HAKEM KARARLARI · parça 23/29 · sıra 1116-1130. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Peter A. Allard v. The Government of Barbados, PCA Case No. 2012-06, Award (June 27, 2016) \[İngilizce]
 

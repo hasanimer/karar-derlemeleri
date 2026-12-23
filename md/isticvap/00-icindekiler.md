@@ -9,7 +9,7 @@ karar_sayisi: 1046
 dosya_sayisi: 59
 kaynak_pdf: "https://drive.google.com/file/d/1n5n6JyyJlE7zrzI3yHCc6R_3vZXlV6nE/view"
 paylasim: "https://x.com/hakandimdik/status/2130573162257830168"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

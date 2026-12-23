@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-09-01"
 parca: "5/6"
-sira: "507-526"
+sira: "525-544"
 karar_sayisi: 20
 onceki: "yatirim-tahkimi-c9.01-09-01.004.md"
 sonraki: "yatirim-tahkimi-c9.01-09-01.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › B. YABANCI MAHKEME KARARLARI · parça 5/6 · sıra 507-526. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › B. YABANCI MAHKEME KARARLARI · parça 5/6 · sıra 525-544. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Republic of Ecuador v. Chevron Corporation and Texaco Petroleum Company, District Court of The Hague, C/09/477457 / HA ZA 14-1291, Judgment (English translation) (January 20, 2016) \[İngilizce]
 

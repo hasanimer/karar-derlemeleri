@@ -9,8 +9,8 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-06-01"
 parca: "3/3"
-sira: "421-425"
-karar_sayisi: 5
+sira: "437-442"
+karar_sayisi: 6
 onceki: "yatirim-tahkimi-c3.01-06-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › B. YABANCI MAHKEME KARARLARI · parça 3/3 · sıra 421-425. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › B. YABANCI MAHKEME KARARLARI · parça 3/3 · sıra 437-442. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Chevron Corporation v. Picone, United States District Court for the District of Maryland, No. 8:10-cv-02990, Memorandum Opinion (November 24, 2010) \[İngilizce]
 
@@ -30,7 +30,7 @@ According to Petitioners, Ecuadorian Plaintiffs now claim that the damage assess
 According to Petitioners, “Respondent’s report thus provides nothing more than a means to ‘launder’ Cabrera’s opinion—in order to place some distance between the ‘facts’ on which Rourke relies and their fraudulent origins.” (Doc. No. 1-1, at 16, Civ. Case. No. 10-2989). Respondent Picone is a medical doctor based in Chevy Chase, Maryland. Plaintiffs consulted him to offer an opinion in the Lago Agrio Litigation on the cost of delivering health care to the population in the former Concession area. Petitioners state that in Picone’s report, he concludes that the medical needs in the provinces “can be tied back to the long-standing environmental damages caused by Texaco’s oil exploitation” and that “\[d]eforestation due to the oil exploration has impacted the ability of people in the Concession to obtain their traditional medical treatment.” Petitioners aver that Picone offers no explanation or evidence to support his conclusions. Specifically, Petitioners allege that Picone “does not say why he thinks Texaco is guilty of ‘exploitation’ or how oil exploration has led to deforestation or a need for health care.” (Doc 1-1, at 17\[10-2990]).
 According to Petitioners, Respondent assumes facts that the Cabrera Report Advances, and thus they are “perpetuat\[ing] the fraud by placing distance between the assumed facts and their fraudulent origin.” Id. Chevron avers that they entitled to take discovery to determine how Respondent came to include the facts provided in their report. The parties will be undergoing an international treaty arbitration that Chevron has initiated in the Republic of Ecuador, under the U.S.-Ecuador Bilateral Investment Treaty. In this arbitration, Chevron claims that they will attempt to show the corruption between the Ecuador Plaintiffs and the government of Ecuador in the Lago Agrio litigation. Chevron alleges that the discovery requested will aid Chevron in demonstrating that the expert reports drafted by Rourke and Picone are derived from the fraudulent Cabrera report. Petitioners request that the Court enter an order pursuant to Federal Rules of Civil Procedure 26, 30, 34, and 45 and 18 U.S.C.§1782, granting it leave to subpoena Respondents.
 
-**In Re: Application To Issue A Subpoena for the Taking of A Deposition and the Production of Documents for Use in A Foreign Proceeding, United States District Court for the District of Columbia, No. 1:10-mc-00370, Memorandum Opinion (October 20, 2010) \[İngilizce]:**
+## In Re: Application To Issue A Subpoena for the Taking of A Deposition and the Production of Documents for Use in A Foreign Proceeding, United States District Court for the District of Columbia, No. 1:10-mc-00370, Memorandum Opinion (October 20, 2010) \[İngilizce]
 
 Kararın tam metni: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_10-mc-
 

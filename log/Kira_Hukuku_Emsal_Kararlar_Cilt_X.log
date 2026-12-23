@@ -1,0 +1,64 @@
+Dosya        : Kira_Hukuku_Emsal_Kararlar_Cilt_X.pdf
+Sayfa        : 682 (incelenen: 4–682) | Üretici: LibreOffice 24.2 | Başlık: Kira Hukukuna İlişkin Emsal Kararlar - Cilt X
+Metin        : sayfa başına ortanca 3221 karakter; yalnız görselden oluşan sayfa: 0/679
+Yer imi      : 87 (ilki s. 4: BEŞİNCİ BÖLÜM: KİRA BEDELİNİN BELİRLENMESİNE YÖNEL)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×679
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.4: BEŞİNCİ BÖLÜM: KİRA BEDELİNİN
+      13b → 2 [yer imi] |      6 | s.4: §1. KİRA BEDELİNİN SÖZLEŞMEDE BELİRLENMEMESİ
+      12b → 3 [yer imi] |     64 | s.56: I. COVID-19 SALGINI NEDENİYLE UYARLAMA
+       12 → 4 |     28 | s.299: Takibe dayanak ilamın incelenmesinde yargılama gideri ve vek
+    11.5b → 4 [yer imi] |   1780 | s.4: Yargıtay 20. HD 2017/1589 K.:
+Paragraf     : satır sonu boşluk %90, sağ kenara dayanan %91 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 4 )
+Yazıldı      : ara/Kira_Hukuku_Emsal_Kararlar_Cilt_X/Kira_Hukuku_Emsal_Kararlar_Cilt_X.md (2.3 MB)
+Sayfa aralığı: 4–682
+Başlıklar    : h1: 1, h2: 5, h3: 37, h4: 1628 | paragraf: 2370 | liste maddesi: 0 | aralıktaki yer imi: 87
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '12': 4, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 679, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×679
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 4–682
+Karakter (boşluksuz) : PDF 1831960 | MD 1831960
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 679 satır / 8046 karakter
+  üst/altbilgi: 'Sayfa # / #'×679
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+3521	4	GOVDE	7	Çünkü taraflar anlaşırlarsa mahkeme kararına gerek kalmadan hukuki sonuç doğar.
+3541	4	GOVDE	7	Kira tespit ilamları, kira alacakları yönünden eda hükmü içermediğinden, yargılama
+3853	5	KONU	0	*1. Tespit Edilen Bedelin Talep Tarihinde Ödenen Bedelden Az Olması Halinde Ödenen Bedele Hükmedilmelidir*
+3871	4	GOVDE	7	Muris ile davalı arasında imzalanan 15.08.2009 başlangıç tarihli ve üç yıl süreli aylık 800 TL bedelli, 01.01.2013 başlangıç tarihli ve dört yıl süreli aylık 900 TL bedelli kira sözleşmelerinin varlığı hususunda uyuşmazlık bulunmamaktadır. Yenileme
+4043	5	KONU	0	*1. Kira Tespit Davasında Aylık Kira Bedelinin Tespiti İstenmişse Harç Talep Edilen Aylık Kira Bedeli ile Mevcut Aylık Kira Bedeli Farkı Üzerinden Hesaplanarak Alınır*
+4051	4	GOVDE	7	Harçlar Kanununun 17. maddesine göre kira tespit davalarında aylık kira bedelinin
+4059	5	KONU	0	*2. Kira Tespit Davasında Yıllık Kira Bedelinin Tespiti İstenmişse Harç Talep Edilen Yıllık Kira Bedeli ile Mevcut Yıllık Kira Bedeli Farkı Üzerinden Hesaplanarak Alınır*
+4067	5	KONU	0	*1. Kira Tespit Davasında Vekâlet Ücreti Nisbî Olup Talep Edilen İle Mevcut Kiranın Yıllık Farkı Üzerinden Hesap Edilir*
+4075	4	GOVDE	7	Kira bedelinin tespiti davalarında; Avukatlık Asgari Ücret Tarifesi’nin 9 madde hükmü gereğince hükmedilen aylık brüt kira ile son dönem ödenen brüt kira farkının bir
+4077	3	GOVDE	7	yıllık tutarı üzerinden davacı yararına, davada talep edilen aylık brüt kira bedeli ile hüküm altına alınan aylık brüt kira bedeli farkının bir yıllık tutarı üzerinden
+4079	4	GOVDE	7	davalı yararına vekalet ücreti hesaplanması ve bu miktarların, Tarifenin ikinci kısmının ikinci bölümünde davanın görüldüğü mahkemeye göre belirlenmiş bulunan ücretten az olamayacağı dikkate alınarak sonucuna göre karar verilmesi gerekir.
+4087	4	GOVDE	7	Kira bedelinin tespiti davalarında vekalet ücreti hesaplanırken ödenen kira parası ile mahkemece tespit olunan kira parası arasındaki yıllık fark üzerinden (Avukatlık Asgari Ücret Tarifesinin 9.maddesi gereğince) vekalet ücreti hesaplanması
+4091	5	KONU	0	*2. Takdiri İndirim Yapılan Kısım İçin Vekâlet Ücretine Hükmedilmez*
+=== yapi
+kod: kira-v8-c10
+KONU: 87  KUNYE: 1576  ALT: 0  GOVDE: 8
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 1105
+dosya: 113  bayt: 2418509  en büyük dosya: 41923
+tür: bam=136  yargitay=1440
+bayrak: mahkeme_cikarim=2  yazim=1  yil_supheli=1
+KVKK maskesi (ek/maske.tsv): 19 değişiklik, 15 kayıt

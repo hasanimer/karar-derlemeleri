@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-05-01"
 parca: "1/2"
-sira: "248-262"
+sira: "256-270"
 karar_sayisi: 15
 sonraki: "yatirim-tahkimi-c3.01-05-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › B. YABANCI MAHKEME KARARLARI · parça 1/2 · sıra 248-262. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › B. YABANCI MAHKEME KARARLARI · parça 1/2 · sıra 256-270. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Hulley Enterprises Limited and others v. The Russian Federation, High Court of Justice of England and Wales (Commercial Court), \[2026] EWHC 456 (Comm), Judgment (March 2, 2026) \[İngilizce]
 

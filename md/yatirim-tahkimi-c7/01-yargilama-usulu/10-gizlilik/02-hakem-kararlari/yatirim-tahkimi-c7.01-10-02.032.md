@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "32/34"
-sira: "2037-2045"
+sira: "2080-2088"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-10-02.031.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.033.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 32/34 · sıra 2037-2045. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 32/34 · sıra 2080-2088. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Abaclat and others v. Argentine Republic, ICSID Case No. ARB/07/5, Procedural Order No. 13 (September 27, 2012) \[İngilizce]
 

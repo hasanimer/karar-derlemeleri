@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "4/13"
-sira: "457-461"
+sira: "461-465"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c6.01-05-02.003.md"
 sonraki: "yatirim-tahkimi-c6.01-05-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 4/13 · sıra 457-461. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 4/13 · sıra 461-465. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Sociedad Aeroportuaria Kuntur Wasi S.A. and Corporación América S.A. v. Republic of Peru, ICSID Case No. ARB/18/27, Award of the Tribunal (May 9, 2024) \[İngilizce]
 

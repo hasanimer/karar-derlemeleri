@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-15-02"
 parca: "11/20"
-sira: "1853-1860"
+sira: "1867-1874"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-15-02.010.md"
 sonraki: "yatirim-tahkimi-c4.01-15-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 11/20 · sıra 1853-1860. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 11/20 · sıra 1867-1874. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## EDF International S.A., SAUR International S.A. and León Participaciones Argentinas S.A. v. Argentine Republic, ICSID Case No. ARB/03/23, Decision on Annulment (February 5, 2016) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "3/5"
-sira: "183-195"
+sira: "189-201"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c9.01-03-02.002.md"
 sonraki: "yatirim-tahkimi-c9.01-03-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › III. TEMEL USUL KURALLARINDAN CİDDİ SAPMA › C. HAKEM KARARLARI · parça 3/5 · sıra 183-195. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › III. TEMEL USUL KURALLARINDAN CİDDİ SAPMA › C. HAKEM KARARLARI · parça 3/5 · sıra 189-201. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Decision on Annulment (May 29, 2019) \[İngilizce]
 

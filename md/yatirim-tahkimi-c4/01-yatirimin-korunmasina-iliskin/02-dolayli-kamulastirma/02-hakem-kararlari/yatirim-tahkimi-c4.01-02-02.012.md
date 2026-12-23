@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "12/17"
-sira: "251-260"
+sira: "252-261"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c4.01-02-02.011.md"
 sonraki: "yatirim-tahkimi-c4.01-02-02.013.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › II. DOLAYLI KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 12/17 · sıra 251-260. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › II. DOLAYLI KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 12/17 · sıra 252-261. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Tidewater Investment SRL and Tidewater Caribe, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/10/5, Award (March 13, 2015) \[İngilizce]
 

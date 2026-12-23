@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "1/3"
-sira: "216-228"
+sira: "224-236"
 karar_sayisi: 13
 sonraki: "yatirim-tahkimi-c9.01-04-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IV. HAKEM MAHKEMESİNİN USULE AYKIRI KURULUŞU › C. HAKEM KARARLARI · parça 1/3 · sıra 216-228. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IV. HAKEM MAHKEMESİNİN USULE AYKIRI KURULUŞU › C. HAKEM KARARLARI · parça 1/3 · sıra 224-236. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Gabriel Resources Ltd. and Gabriel Resources (Jersey) v. Romania, ICSID Case No. ARB/15/31, Decision on Annulment (November 13, 2026) \[İngilizce]
 

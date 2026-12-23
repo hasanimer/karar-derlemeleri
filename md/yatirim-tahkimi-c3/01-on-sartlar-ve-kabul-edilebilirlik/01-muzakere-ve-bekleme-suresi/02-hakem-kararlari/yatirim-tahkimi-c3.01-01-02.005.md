@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "5/11"
-sira: "40-47"
-karar_sayisi: 8
+sira: "42-51"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-01-02.004.md"
 sonraki: "yatirim-tahkimi-c3.01-01-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 5/11 · sıra 40-47. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 5/11 · sıra 42-51. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Blue Bank International & Trust (Barbados) Ltd. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/20, AWARD (April 26, 2017) \[İngilizce]
 
@@ -125,7 +125,7 @@ DC8393_En.pdf
 
 25\. In the First Decision on the Payment Claim, the Tribunals held that: (1) Petrobangla owes Niko USD 25’312’747 plus BDT 139’988’337 as per Niko’s invoices for gas delivered from November 2004 to April 2010; (2) Petrobangla must pay simple interest on Niko’s invoices at the rate of six month LIBOR +2% for the US Dollar amounts and at 5% for the amounts in BDT; interest is due on the amount of each invoice as from 45 days after delivery of the invoice but not before 14 May 2007 and until it is placed at Niko’s unrestricted disposition; (3) The claim for compound interest on the amount awarded under above item (1) and (2) is reserved; (4) The entitlement of BAPEX to payments under the GPSA is not affected by the present decision; (5) The Parties are invited to seek an amicable settlement with respect to the modalities for implementing the \[11 September 2014] decision and to report by no later than 30 September 2014; (6) Failing amicable settlement, any Party may seize the Tribunals for recommendations on provisional measures or a final decision concerning the outstanding amounts; (7) The decision on costs of the proceedings concerning the Payment Claim is reserved.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Third Decision on the Payment Claim (May 26, 2016) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Third Decision on the Payment Claim (May 26, 2016) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 
@@ -156,7 +156,7 @@ DC7672_En.pdf
 
 230\. With respect, the Tribunal is unable to agree with this reasoning. The logic, or the effect, of Article VII(2) of the BIT, as interpreted above, is to establish a time-limited priority for domestic litigation in relation to international arbitration as a method of dispute resolution, in the event that the dispute cannot be settled during the six-month negotiation (or “coolingoff”) period. The one-year period for domestic litigation starts from the end date of the sixmonth negotiation period, not from the start date of the negotiation period. If there is no “final award” during this one-year period, the investor may proceed to international arbitration. Certainly the State parties could have agreed to make domestic litigation merely an alternative to international arbitration, but this is not what they agreed in Article VII(2) of the BIT, properly interpreted.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Implementation of the Decision on the Payment Claim (September 14, 2015) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Implementation of the Decision on the Payment Claim (September 14, 2015) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

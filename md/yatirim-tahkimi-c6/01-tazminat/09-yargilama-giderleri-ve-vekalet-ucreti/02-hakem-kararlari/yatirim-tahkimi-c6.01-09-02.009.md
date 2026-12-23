@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "9/19"
-sira: "861-872"
-karar_sayisi: 12
+sira: "873-885"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c6.01-09-02.008.md"
 sonraki: "yatirim-tahkimi-c6.01-09-02.010.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 9/19 · sıra 861-872. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 9/19 · sıra 873-885. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## NextEra Energy Global Holdings B.V. and NextEra Energy Spain Holdings B.V. v. Kingdom of Spain, ICSID Case No. ARB/14/11, Decision on annulment (March 18, 2022) \[İngilizce]
 
@@ -225,7 +225,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 196\. Accordingly, the Respondent is awarded USD 9,284,686.00 in respect of its costs and expenses incurred in this case, calculated as follows: USD 10,662,039.00, minus USD 704,035.00, minus USD 137,000.00, minus USD 472,020.00, minus USD 64,298.00.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

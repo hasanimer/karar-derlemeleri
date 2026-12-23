@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "3/16"
-sira: "285-294"
+sira: "293-302"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-05-02.002.md"
 sonraki: "yatirim-tahkimi-c3.01-05-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 3/16 · sıra 285-294. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 3/16 · sıra 293-302. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Separate Opinion of J. Christopher Thomas KC (June 20, 2023) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "6/10"
-sira: "598-604"
+sira: "605-611"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c2.01-07-02.005.md"
 sonraki: "yatirim-tahkimi-c2.01-07-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 6/10 · sıra 598-604. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 6/10 · sıra 605-611. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Peter A. Allard v. The Government of Barbados, PCA Case No. 2012-06, Award (June 27, 2016) \[İngilizce]
 

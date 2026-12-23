@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-15-02"
 parca: "12/20"
-sira: "1861-1866"
+sira: "1875-1880"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-15-02.011.md"
 sonraki: "yatirim-tahkimi-c4.01-15-02.013.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 12/20 · sıra 1861-1866. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XV. EN ÇOK GÖZETİLEN ULUS KAYDI (ESASA İLİŞKİN) › C. HAKEM KARARLARI · parça 12/20 · sıra 1875-1880. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The PV Investors v. The Kingdom of Spain, PCA Case No. 2012-14, Preliminary Award on Jurisdiction (October 13, 2014) \[İngilizce]
 

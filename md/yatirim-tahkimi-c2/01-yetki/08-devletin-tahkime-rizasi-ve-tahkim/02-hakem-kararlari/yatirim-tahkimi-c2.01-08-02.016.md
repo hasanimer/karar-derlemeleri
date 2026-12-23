@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "16/22"
-sira: "787-793"
+sira: "798-804"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c2.01-08-02.015.md"
 sonraki: "yatirim-tahkimi-c2.01-08-02.017.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 16/22 · sıra 787-793. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 16/22 · sıra 798-804. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Deutsche Bank AG v. Democratic Socialist Republic of Sri Lanka, ICSID Case No. ARB/09/2, AWARD (October 31, 2012) \[İngilizce]
 

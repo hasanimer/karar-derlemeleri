@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-11-02"
 parca: "1/19"
-sira: "1322-1329"
+sira: "1331-1338"
 karar_sayisi: 8
 sonraki: "yatirim-tahkimi-c4.01-11-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 1/19 · sıra 1322-1329. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 1/19 · sıra 1331-1338. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Bank of Nova Scotia v. Republic of Peru, ICSID Case No. ARB/22/30, Procedural Order No. 8 (October 27, 2026) \[İngilizce]
 

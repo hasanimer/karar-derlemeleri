@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "6/11"
-sira: "267-270"
+sira: "277-280"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c8.01-03-02.005.md"
 sonraki: "yatirim-tahkimi-c8.01-03-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 6/11 · sıra 267-270. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 6/11 · sıra 277-280. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Eurus Energy Holdings Corporation v. Kingdom of Spain, ICSID Case No. ARB/16/4, Partial Dissent by Oscar M. Garibaldi (March 17, 2021) \[İngilizce]
 

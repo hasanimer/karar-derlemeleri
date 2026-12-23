@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "2/19"
-sira: "790-794"
+sira: "802-806"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c6.01-09-02.001.md"
 sonraki: "yatirim-tahkimi-c6.01-09-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 2/19 · sıra 790-794. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 2/19 · sıra 802-806. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mirian G. Dekanoidze and T.G. Trade LLC v. Georgia, ICSID Case No. ARB/23/45, Decision on Bifurcated Preliminary Objections (August 14, 2026) \[İngilizce]
 

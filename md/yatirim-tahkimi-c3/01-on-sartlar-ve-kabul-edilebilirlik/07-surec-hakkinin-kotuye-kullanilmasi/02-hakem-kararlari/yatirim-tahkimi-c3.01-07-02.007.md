@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "7/11"
-sira: "551-560"
+sira: "570-579"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-07-02.006.md"
 sonraki: "yatirim-tahkimi-c3.01-07-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VII. SÜREÇ HAKKININ KÖTÜYE KULLANILMASI › C. HAKEM KARARLARI · parça 7/11 · sıra 551-560. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VII. SÜREÇ HAKKININ KÖTÜYE KULLANILMASI › C. HAKEM KARARLARI · parça 7/11 · sıra 570-579. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Perenco Ecuador Limited v. Republic of Ecuador, ICSID Case No. ARB/08/6, Award (September 27, 2019) \[İngilizce]
 

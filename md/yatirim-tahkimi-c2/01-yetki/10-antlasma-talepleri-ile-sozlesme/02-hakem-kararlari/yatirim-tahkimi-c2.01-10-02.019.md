@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "19/21"
-sira: "1134-1143"
+sira: "1147-1156"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c2.01-10-02.018.md"
 sonraki: "yatirim-tahkimi-c2.01-10-02.020.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 19/21 · sıra 1134-1143. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › X. ANTLAŞMA TALEPLERİ İLE SÖZLEŞME TALEPLERİNİN AYRIMI › C. HAKEM KARARLARI · parça 19/21 · sıra 1147-1156. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Azurix Corp. v. Argentine Republic, ICSID Case No. ARB/01/12, Award (July 14, 2006) \[İngilizce]
 

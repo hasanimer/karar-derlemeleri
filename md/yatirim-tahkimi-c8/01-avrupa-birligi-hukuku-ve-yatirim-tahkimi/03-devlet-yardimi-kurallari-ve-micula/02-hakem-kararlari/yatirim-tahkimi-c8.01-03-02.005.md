@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "5/11"
-sira: "260-266"
-karar_sayisi: 7
+sira: "268-276"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c8.01-03-02.004.md"
 sonraki: "yatirim-tahkimi-c8.01-03-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 5/11 · sıra 260-266. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 5/11 · sıra 268-276. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, sentence two (“Such conditions…” in sentence two). Following the practice of “a large (February 11, 2022) \[İngilizce]
 
@@ -53,7 +53,7 @@ These are criteria necessary for a State Aid determination.176 9REN also notes t
 
 92\. 9REN also compares the EC Decision to the EC’s 2015 decision prohibiting Romania to pay an ICSID award. It notes that in the latter, the EC actually found that the measures underlying that award were incompatible State Aid measures, whereas in the former, no such finding is made.178 171 Id., ¶44. 172 Id., ¶44. 173 Id., ¶55. 174 Id., ¶¶55-56. 175 Id., ¶¶56-59. 176 Id., ¶¶59-61. 177 Id., ¶¶57-58. 178 Id., ¶61. 9REN Holding S.à.r.l v. Kingdom of Spain (ICSID Case No. ARB/15/15) – Annulment Proceeding Procedural Order No. 2 …
 
-**ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]:**
+## ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/180296.pdf
 
@@ -78,7 +78,7 @@ Intra-EU State Aid Disputes Should be Excluded from Arbitration Pursuant to Arti
 2017 in which it is stated that: “any compensation which an Arbitration Tribunal were to grant to an investor on the basis that Spain has modified the premium economic scheme by the notified scheme would constitute in and of itself State aid. However, the Arbitration Tribunals are not competent to authorize the granting of State aid. That is an exclusive competence of the Commission. If they award compensation, such as in Eiser v. Spain, or were to do so in the future, this compensation would be notifiable State aid pursuant to Article 108(3) TFEU and be subject to the standstill obligation. \[…] Finally, the Commission recalls that this Decision is part of Union Law, and as such also binding on Arbitration Tribunals, where they apply Union Law. The exclusive forum for challenging its validity are the European Courts.”184 The Achmea Judgment Spain draws significant support for its objection from the CJEU Achmea Judgment of 6 March 2018. As background to the Achmea Judgment, Spain cites to various EU authorities, including the Court’s judgment of 30 May 2006 in a case between Ireland and 179 Resp. C-Memorial, ¶ 79; R-0097, CJEU Opinion 1/91, 14 December 1991. 180 Resp.
 C-Memorial, ¶ 80. 181 Resp. C-Memorial, ¶¶ 82-95; RL-0060, Decision C(2017) 7384 of the European Commission, rendered on 10 November 2017, regarding the Support for Electricity generation from renewable energy sources, cogeneration and waste (S.A. 40348 (2015/NN). 182 Resp. C-Memorial, ¶ 86. 183 Resp. C-Memorial, ¶ 88. 184 Resp. C-Memorial, ¶¶ 89, 95. (Emphasis omitted). ICSID Case No. ARB/16/18 Decision on Jurisdiction, Liability and Directions on Quantum …
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

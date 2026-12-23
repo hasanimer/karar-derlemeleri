@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-01"
 parca: "18/18"
-sira: "979-982"
+sira: "990-993"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c2.01-09-01.017.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 18/18 · sıra 979-982. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IX. EN ÇOK GÖZETİLEN ULUS KAYDININ UYUŞMAZLIK ÇÖZÜM HÜKÜMLERİNE UYGULANMASI › C. HAKEM KARARLARI · parça 18/18 · sıra 990-993. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Emilio Agustín Maffezini v. Kingdom of Spain, ICSID Case No. ARB/97/7, Award of the Tribunal (November 13, 2000) \[İngilizce]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "10/22"
-sira: "454-461"
-karar_sayisi: 8
+sira: "461-469"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c1.01-05-02.009.md"
 sonraki: "yatirim-tahkimi-c1.01-05-02.011.md"
 kaynak_pdf: "https://drive.google.com/file/d/1hHvLzE0zOpfCu3iBltAtdbHzATrCSiyU/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 10/22 · sıra 454-461. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 10/22 · sıra 461-469. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Capital Financial Holdings Luxembourg S.A. v. Republic of Cameroon, ICSID Case No. ARB/15/18, Decision (October 25, 2019) \[Fransızca]
 
@@ -30,7 +30,7 @@ DS12972_Fr.pdf
 128\. L’article 48(3) de la Convention dispose que la sentence doit « répondre à tous les chefs de conclusions soumises au Tribunal et doit être motivée ». L’article 47(1)(i) du Règlement d’arbitrage CIRDI prévoit que la sentence contient « la décision du Tribunal sur toute question qui lui a été soumise, ainsi que les motifs sur lesquels la décision est fondée ». Ces dispositions ne spécifient pas les critères qui doivent être adoptés par un tribunal pour l’exposition des motifs dans la sentence. Soufraki, ¶ 86. V. aussi Enron Creditors Recovery Corporation (précédemment Enron Corporation) & Ponderosa Assets, L.P. c. République Argentine, Affaire CIRDI ARB/01/13, Décision du Comité ad hoc, 30 juillet 2010, ¶ 68 (CL-150). Ce dernier comité a reconnu que la distinction entre la non-application et l’application erronée du droit n’est pas toujours facile à faire : « there is a distinction between non-application of the applicable law (which is a ground for annulment), and an incorrect application of the applicable law (which is not), although this is a distinction that may not always be easy to draw » (notes de bas de page omises) (soulignement dans l’original).
 Occidental, ¶ 56 (notes de bas de page omises). El Paso Energy International Company c. République argentine, Affaire CIRDI ARB/03/15, Décision sur la Demande en annulation, 22 septembre 2014, ¶ 144 (CL-159) (« El Paso »).
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

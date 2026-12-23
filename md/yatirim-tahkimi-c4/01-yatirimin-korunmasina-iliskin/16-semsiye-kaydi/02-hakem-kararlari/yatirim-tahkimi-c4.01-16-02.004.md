@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-16-02"
 parca: "4/13"
-sira: "1928-1934"
-karar_sayisi: 7
+sira: "1942-1949"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-16-02.003.md"
 sonraki: "yatirim-tahkimi-c4.01-16-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › C. HAKEM KARARLARI · parça 4/13 · sıra 1928-1934. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › C. HAKEM KARARLARI · parça 4/13 · sıra 1942-1949. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Michael Anthony Lee-Chin v. Dominican Republic, ICSID Case No. UNCT/18/3, Final Award (October 6, 2023) \[İngilizce]
 
@@ -95,7 +95,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 269\. Accordingly, the Respondent has not entered into specific obligations with the Claimants or their investments that could be covered by the umbrella clause. Therefore, it has not breached the umbrella clause contained in Article 10(1) of the ECT.400 The Tribunal’s Analysis …
 
-**Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]:**
+## Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C8193/
 

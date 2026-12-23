@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "10/12"
-sira: "216-221"
+sira: "218-223"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c6.01-02-02.009.md"
 sonraki: "yatirim-tahkimi-c6.01-02-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 10/12 · sıra 216-221. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 10/12 · sıra 218-223. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Award (October 5, 2012) \[İngilizce]
 

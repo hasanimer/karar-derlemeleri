@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "2/9"
-sira: "204-213"
+sira: "206-215"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c5.01-05-02.001.md"
 sonraki: "yatirim-tahkimi-c5.01-05-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 2/9 · sıra 204-213. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 2/9 · sıra 206-215. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Edward Sukyas v. Romania, PCA Case No. 2020-54, Final Award (November 6, 2024) \[İngilizce]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "16/19"
-sira: "945-955"
-karar_sayisi: 11
+sira: "960-971"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c6.01-09-02.015.md"
 sonraki: "yatirim-tahkimi-c6.01-09-02.017.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 16/19 · sıra 945-955. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 16/19 · sıra 960-971. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The PV Investors v. The Kingdom of Spain, PCA Case No. 2012-14, Preliminary Award on Jurisdiction (October 13, 2014) \[İspanyolca]
 
@@ -143,7 +143,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 222\. i. Declarar sin lugar en todos sus extremos la Solicitud de Anulación del Laudo planteada por la República Argentina. ii. Declarar la terminación automática de la suspensión de la ejecución del Laudo, de conformidad con la Regla de Arbitraje CIADI 54(3). iii. Que cada parte sufragará sus propios costes legales y gastos incurridos en relación con este procedimiento de anulación. iv. Que la Solicitante, la República Argentina, correrá con los costes del procedimiento, que comprenden los honorarios y gastos de los Miembros del Comité, así como los costes derivados de la utilización del Centro. \[Firma] \[Firma] Sr. .... Teresa Cheng Miembro del Comité ad hoc Miembro del Comité ad hoc \[14 de enero de 2014] \[10 de enero de 2014] \[Firma] Sr. ... ad hoc \[16 de enero de 2014]
 
-**Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]:**
+## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC7836_En.pdf
 

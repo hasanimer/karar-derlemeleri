@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "1/18"
-sira: "49-59"
-karar_sayisi: 11
+sira: "49-60"
+karar_sayisi: 12
 sonraki: "yatirim-tahkimi-c2.01-02-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,9 +18,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 1/18 · sıra 49-59. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 1/18 · sıra 49-60. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
-**Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Annex to Procedural Order No. 9 – Decision on Honduras’s Document Production Requests (October 21, 2026) \[İngilizce]:**
+## Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Annex to Procedural Order No. 9 – Decision on Honduras’s Document Production Requests (October 21, 2026) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/
 

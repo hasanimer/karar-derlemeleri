@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "4/14"
-sira: "37-50"
+sira: "38-51"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-01-02.003.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 4/14 · sıra 37-50. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 4/14 · sıra 38-51. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Liberty Seguros Compañía de Seguros y Reaseguros v. Venezuela, Decision on the Challenge to Stephen Drymer (July 1, 2021) \[İngilizce]
 

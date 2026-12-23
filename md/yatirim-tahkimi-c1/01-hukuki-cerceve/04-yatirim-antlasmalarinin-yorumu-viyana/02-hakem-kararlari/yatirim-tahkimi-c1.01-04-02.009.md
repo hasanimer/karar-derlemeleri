@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "9/31"
-sira: "126-136"
+sira: "127-137"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c1.01-04-02.008.md"
 sonraki: "yatirim-tahkimi-c1.01-04-02.010.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 9/31 · sıra 126-136. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 9/31 · sıra 127-137. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Orazul International España Holdings S.L. v. Argentine Republic, ICSID Case No. ARB/19/25, Award of the Tribunal (December 14, 2023) \[İngilizce]
 

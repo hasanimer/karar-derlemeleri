@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "10/16"
-sira: "333-338"
-karar_sayisi: 6
+sira: "343-349"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c3.01-05-02.009.md"
 sonraki: "yatirim-tahkimi-c3.01-05-02.011.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 10/16 · sıra 333-338. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 10/16 · sıra 343-349. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Cortec Mining Kenya Limited, Cortec (Pty) Limited and Stirling Capital Limited v. Republic of Kenya, ICSID Case No. ARB/15/29, Procedural Order No. 5 (May 5, 2017) \[İngilizce]
 
@@ -38,7 +38,7 @@ These Documents custody, possession international Respondent as set record or re
 Committee and the 39 above and undertaking to Prosecutions regarding requested a bribe and Director of Public similarly reserve include documents in David Anderson's labels it an allegation Further, these Documents Prosecutions are their rights. the possession of the complaint against CS "without foundation" independent Ethics and Antiare relevant and material to Balala. (State's Counterthe Claimants' FET claim agencies, and are not Corruption Memorial, para 150). under the direction or Committee and the including because any failure by the State to control of the Director of Public Government. Prosecutions. The Claimants also properly investigate Mr claim that the Anderson's complaint will Accordingly, it is not solicitation of a bribe is be evidence of the State's in the State's power As noted above, the to compel those a violation of FET unreasonable, Tribunal does not agencies to produce (Claimants' Counterdiscriminatory and unfair accept the Memorial on treatment of the Claimants. any responsive Respondents internal Documents.
 Preliminary Objections arrangements (which para 203). are perfectly understandable in a After CS Balala's domestic context) to immunize documents request for a bribe from from production in CMK, David Anderson reported the incident to an international the Ethics and Anti- The Office of the Director of Public Prosecutions is established by Article 157 of the Constitution, while the Ethics and Anti-Corruption Commission is provided for under Article 79 of the Constitution. Article 249(2) of the Constitution. 1 2 3 4 5 6 7 No. Req. Documents or Category Relevance and Materiality According to Requesting Responses/ Reply to Tribunal's Decision Party of Documents Requested Party Objections to Objections to By Claimants Document Request Document Requests Reference to Comments Submissions Corruption Committee arbitration. (Claimants' Memorial of Claim, para 93). DPR 42 is GRANTED. b. Revocation of SML 351 by CS Balala …
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "12/29"
-sira: "757-766"
+sira: "779-788"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-06-02.011.md"
 sonraki: "yatirim-tahkimi-c7.01-06-02.013.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 12/29 · sıra 757-766. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 12/29 · sıra 779-788. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Suffolk (Mauritius) Limited, Mansfield (Mauritius) Limited and Silver Point Mauritius v. Portuguese Republic, ICSID Case No. ARB/22/28, Procedural Order No. 3 (March 1, 2024) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "13/15"
-sira: "609-619"
+sira: "631-641"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-05-02.012.md"
 sonraki: "yatirim-tahkimi-c7.01-05-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 13/15 · sıra 609-619. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 13/15 · sıra 631-641. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Infinito Gold Ltd. v. Republic of Costa Rica, ICSID Case No. ARB/14/5, Procedural Order No. 5 (February 22, 2018) \[İngilizce]
 

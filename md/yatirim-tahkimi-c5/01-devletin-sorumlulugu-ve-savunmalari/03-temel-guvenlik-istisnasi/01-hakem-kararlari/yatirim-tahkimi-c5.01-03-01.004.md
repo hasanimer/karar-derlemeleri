@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-01"
 parca: "4/4"
-sira: "152-156"
+sira: "153-157"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c5.01-03-01.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1bb_hSdKXAqdOTI5S1gA4glPFd76Y_Xdw/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › III. TEMEL GÜVENLİK İSTİSNASI › C. HAKEM KARARLARI · parça 4/4 · sıra 152-156. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › III. TEMEL GÜVENLİK İSTİSNASI › C. HAKEM KARARLARI · parça 4/4 · sıra 153-157. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Decision on Liability (December 27, 2010) \[İngilizce]
 

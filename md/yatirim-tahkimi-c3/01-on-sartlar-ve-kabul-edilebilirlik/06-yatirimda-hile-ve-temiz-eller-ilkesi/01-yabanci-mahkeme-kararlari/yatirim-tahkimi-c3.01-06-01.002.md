@@ -9,8 +9,8 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-06-01"
 parca: "2/3"
-sira: "409-420"
-karar_sayisi: 12
+sira: "424-436"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c3.01-06-01.001.md"
 sonraki: "yatirim-tahkimi-c3.01-06-01.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › B. YABANCI MAHKEME KARARLARI · parça 2/3 · sıra 409-420. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › B. YABANCI MAHKEME KARARLARI · parça 2/3 · sıra 424-436. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Stati et al v. Republic of Kazakhstan, United States District Court for the District of Columbia, No. 1:14-cv-01638, Memorandum Opinion (March 23, 2018) \[İngilizce]
 
@@ -76,7 +76,7 @@ In my respectful view the statement of the US Court that on a review of the Awar
 
 In the result, the decision of the US Court does not conclude the question of the consequences of the Tribunal’s reliance on the KMG Indicative Bid. That includes the question whether the Tribunal was misled because the KMG Indicative Bid was based on the allegedly fraudulent material and the Claimants knew that when they presented, not the fraudulent material, but the KMG Indicative Bid. 54.
 
-**OOO Promneftstroy and Yukos Finance B.V. v. Godfrey and others (Bankruptcy of Yukos Oil Company), Amsterdam Court of Appeal, Case Nos. 200.002.097/02 and 200.002.104/02, Judgment on the Recognition of the Russian Bankruptcy (Dutch) (May 9, 2017) \[Almanca]:**
+## OOO Promneftstroy and Yukos Finance B.V. v. Godfrey and others (Bankruptcy of Yukos Oil Company), Amsterdam Court of Appeal, Case Nos. 200.002.097/02 and 200.002.104/02, Judgment on the Recognition of the Russian Bankruptcy (Dutch) (May 9, 2017) \[Almanca]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw8800.pdf
 

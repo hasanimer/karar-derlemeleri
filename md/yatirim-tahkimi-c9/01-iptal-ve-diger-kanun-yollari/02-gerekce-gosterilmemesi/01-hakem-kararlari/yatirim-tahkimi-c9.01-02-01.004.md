@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-01"
 parca: "4/9"
-sira: "107-113"
-karar_sayisi: 7
+sira: "110-117"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c9.01-02-01.003.md"
 sonraki: "yatirim-tahkimi-c9.01-02-01.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 4/9 · sıra 107-113. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 4/9 · sıra 110-117. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## NextEra Energy Global Holdings B.V. and NextEra Energy Spain Holdings B.V. v. Kingdom of Spain, ICSID Case No. ARB/14/11, Decision on annulment (March 18, 2022) \[İngilizce]
 
@@ -72,7 +72,7 @@ Pero en ocasiones los tribunales deben compensar consideraciones conflictivas un
 
 236\. Por lo tanto, el Comité coincide con la observación del comité de EDF respecto de que “El Artículo 52(1)(e) faculta al comité para anular un laudo, si hubo una falta de expresión de motivos sobre los que se funda el laudo; pero no faculta al comité para anular un laudo por considerar que el razonamiento no es convincente”.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

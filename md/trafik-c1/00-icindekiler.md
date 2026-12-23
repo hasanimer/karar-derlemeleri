@@ -9,7 +9,7 @@ karar_sayisi: 644
 dosya_sayisi: 48
 kaynak_pdf: "https://drive.google.com/file/d/1nCrletFdAClPIyyxQVicXNF0jvS0WBww/view"
 paylasim: "https://x.com/hakandimdik/status/2131733708701102264"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

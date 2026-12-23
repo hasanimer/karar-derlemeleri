@@ -9,15 +9,15 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-06-01"
 parca: "1/1"
-sira: "533-550"
-karar_sayisi: 18
+sira: "538-556"
+karar_sayisi: 19
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 533-550. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VI. FAİZ › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 538-556. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Stabil LLC et al v. Russian Federation, United States District Court for the District of Columbia, No. 1:22-cv-00983, Memorandum Opinion (November 24, 2026) \[İngilizce]
 
@@ -218,7 +218,7 @@ Indeed, remand “frustrate\[s] the basic purposes of arbitration: to resolve di
 
 For the foregoing reasons, the Court will issue a contemporaneous ORDER this day denying Respondent’s Motion to Dismiss and setting the case for a status hearing. /s/ James E. Boasberg JAMES E. BOASBERG United States District Judge ...: September 14, 2012 …
 
-**E.T.I. Euro Telecom International N.V. v. Republic of Bolivia and Empresa Nacional de Telecomunicaciones Entel S.A., United States District Court for the Southern District of New York, No. 08 Civ. 4247 (LTS)(FM), Memorandum Opinion and Order (December 8, 2008) \[İngilizce]:**
+## E.T.I. Euro Telecom International N.V. v. Republic of Bolivia and Empresa Nacional de Telecomunicaciones Entel S.A., United States District Court for the Southern District of New York, No. 08 Civ. 4247 (LTS)(FM), Memorandum Opinion and Order (December 8, 2008) \[İngilizce]
 
 Resmî kaynakta arama: https://www.courtlistener.com/?q=%2208-cv-
 

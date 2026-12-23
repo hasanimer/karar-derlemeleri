@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "29/50"
-sira: "1246-1260"
+sira: "1273-1287"
 karar_sayisi: 15
 onceki: "yatirim-tahkimi-c7.01-07-02.028.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.030.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 29/50 · sıra 1246-1260. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 29/50 · sıra 1273-1287. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Tennant Energy, LLC v. Government of Canada, PCA Case No. 2018-54, Procedural Order No. 8 (redacted) (November 12, 2020) \[İngilizce]
 

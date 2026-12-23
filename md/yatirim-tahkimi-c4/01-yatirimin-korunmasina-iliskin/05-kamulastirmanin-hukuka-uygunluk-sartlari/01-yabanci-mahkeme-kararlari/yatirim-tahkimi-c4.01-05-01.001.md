@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-05-01"
 parca: "1/1"
-sira: "403-404"
+sira: "404-405"
 karar_sayisi: 2
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › V. KAMULAŞTIRMANIN HUKUKA UYGUNLUK ŞARTLARI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 403-404. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › V. KAMULAŞTIRMANIN HUKUKA UYGUNLUK ŞARTLARI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 404-405. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Ecuador v. Occidental Exploration Production Co, High Court of Justice of England and Wales (Commercial Court), \[2006] EWHC 345 (Comm), Judgment (December 16, 2005) \[İngilizce]
 

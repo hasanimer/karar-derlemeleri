@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "9/10"
-sira: "70-83"
+sira: "72-85"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c9.01-01-02.008.md"
 sonraki: "yatirim-tahkimi-c9.01-01-02.010.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 9/10 · sıra 70-83. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 9/10 · sıra 72-85. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Burlington Resources, Inc. v. Republic of Ecuador, ICSID Case No. ARB/08/5, Decision on Liability (December 14, 2012) \[İngilizce]
 

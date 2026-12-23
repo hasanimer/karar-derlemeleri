@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "10/17"
-sira: "1608-1618"
+sira: "1642-1652"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c7.01-08-02.009.md"
 sonraki: "yatirim-tahkimi-c7.01-08-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 10/17 · sıra 1608-1618. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 10/17 · sıra 1642-1652. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Casinos Austria International GmbH and Casinos Austria Aktiengesellschaft v. Argentine Republic, ICSID Case No. ARB/14/32, Dissenting Opinion (June 29, 2018) \[İngilizce]
 

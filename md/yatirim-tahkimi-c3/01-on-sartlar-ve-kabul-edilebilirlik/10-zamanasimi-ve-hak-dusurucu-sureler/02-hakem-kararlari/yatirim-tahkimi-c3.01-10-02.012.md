@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "12/16"
-sira: "768-774"
+sira: "789-795"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c3.01-10-02.011.md"
 sonraki: "yatirim-tahkimi-c3.01-10-02.013.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 12/16 · sıra 768-774. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 12/16 · sıra 789-795. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Peter A. Allard v. The Government of Barbados, PCA Case No. 2012-06, Award on Jurisdiction (June 13, 2014) \[İngilizce]
 

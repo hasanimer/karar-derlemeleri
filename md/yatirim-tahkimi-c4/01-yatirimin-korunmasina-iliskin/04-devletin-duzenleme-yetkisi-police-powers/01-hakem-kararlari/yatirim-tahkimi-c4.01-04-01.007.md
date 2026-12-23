@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-01"
 parca: "7/9"
-sira: "382-386"
+sira: "383-387"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c4.01-04-01.006.md"
 sonraki: "yatirim-tahkimi-c4.01-04-01.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IV. DEVLETİN DÜZENLEME YETKİSİ (POLICE POWERS) › C. HAKEM KARARLARI · parça 7/9 · sıra 382-386. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IV. DEVLETİN DÜZENLEME YETKİSİ (POLICE POWERS) › C. HAKEM KARARLARI · parça 7/9 · sıra 383-387. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Bear Creek Mining Corporation v. Republic of Peru, ICSID Case No. ARB/14/21, Award (November 30, 2017) \[İngilizce]
 

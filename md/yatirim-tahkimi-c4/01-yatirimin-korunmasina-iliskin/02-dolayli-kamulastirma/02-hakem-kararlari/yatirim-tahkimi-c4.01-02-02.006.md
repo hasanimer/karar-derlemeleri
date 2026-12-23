@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "6/17"
-sira: "211-218"
+sira: "212-219"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-02-02.005.md"
 sonraki: "yatirim-tahkimi-c4.01-02-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › II. DOLAYLI KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 6/17 · sıra 211-218. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › II. DOLAYLI KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 6/17 · sıra 212-219. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, Decisión sobre anulación (December 21, 2021) \[İspanyolca]
 

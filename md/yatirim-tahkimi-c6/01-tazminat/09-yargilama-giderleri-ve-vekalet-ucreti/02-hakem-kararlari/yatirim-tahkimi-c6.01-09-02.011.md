@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "11/19"
-sira: "886-895"
+sira: "899-908"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c6.01-09-02.010.md"
 sonraki: "yatirim-tahkimi-c6.01-09-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 11/19 · sıra 886-895. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 11/19 · sıra 899-908. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Víctor Pey Casado and President Allende Foundation v. Republic of Chile, ICSID Case No. ARB/98/2, Decision on Annulment (January 8, 2020) \[İngilizce]
 

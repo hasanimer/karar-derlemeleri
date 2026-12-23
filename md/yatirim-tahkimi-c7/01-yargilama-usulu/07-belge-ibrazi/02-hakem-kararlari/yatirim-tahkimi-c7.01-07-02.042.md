@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "42/50"
-sira: "1407-1414"
+sira: "1437-1444"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c7.01-07-02.041.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.043.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 42/50 · sıra 1407-1414. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 42/50 · sıra 1437-1444. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Veolia Propreté v. Arab Republic of Egypt, ICSID Case No. ARB/12/15, Decision on Jurisdiction (April 13, 2015) \[İngilizce]
 

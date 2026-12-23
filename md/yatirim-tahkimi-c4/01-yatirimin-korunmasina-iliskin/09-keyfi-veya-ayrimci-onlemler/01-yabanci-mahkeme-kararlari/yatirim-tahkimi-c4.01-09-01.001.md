@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-09-01"
 parca: "1/1"
-sira: "1175-1176"
+sira: "1183-1184"
 karar_sayisi: 2
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IX. KEYFİ VEYA AYRIMCI ÖNLEMLER › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 1175-1176. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › IX. KEYFİ VEYA AYRIMCI ÖNLEMLER › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 1183-1184. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Republic of Ecuador v. Chevron Corporation and Texaco Petroleum Company, District Court of The Hague, C/09/477457 / HA ZA 14-1291, Judgment (English translation) (January 20, 2016) \[İngilizce]
 

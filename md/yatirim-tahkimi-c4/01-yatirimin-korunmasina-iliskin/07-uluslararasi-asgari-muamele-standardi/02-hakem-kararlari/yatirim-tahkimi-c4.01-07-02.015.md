@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "15/24"
-sira: "896-901"
+sira: "903-908"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c4.01-07-02.014.md"
 sonraki: "yatirim-tahkimi-c4.01-07-02.016.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VII. ULUSLARARASI ASGARİ MUAMELE STANDARDI › C. HAKEM KARARLARI · parça 15/24 · sıra 896-901. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › VII. ULUSLARARASI ASGARİ MUAMELE STANDARDI › C. HAKEM KARARLARI · parça 15/24 · sıra 903-908. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Aaron C.Berkowitz, Brett E. Berkowitz and Trevor B. Berkowitz v. Republic of Costa Rica, ICSID Case No. UNCT/13/2, Interim Award of the Tribunal (May 30, 2017) \[İngilizce]
 

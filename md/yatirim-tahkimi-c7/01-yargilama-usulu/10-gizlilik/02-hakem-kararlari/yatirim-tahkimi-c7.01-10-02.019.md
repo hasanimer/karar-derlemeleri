@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "19/34"
-sira: "1918-1923"
+sira: "1956-1961"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c7.01-10-02.018.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.020.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 19/34 · sıra 1918-1923. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 19/34 · sıra 1956-1961. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## BayWa r.e. AG v. Kingdom of Spain, ICSID Case No. ARB/15/16, Award of the Tribunal (January 25, 2021) \[İngilizce]
 

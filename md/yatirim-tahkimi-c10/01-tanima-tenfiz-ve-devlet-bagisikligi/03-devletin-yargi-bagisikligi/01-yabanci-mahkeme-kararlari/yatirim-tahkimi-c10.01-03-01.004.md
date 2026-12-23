@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "4/9"
-sira: "181-198"
+sira: "182-199"
 karar_sayisi: 18
 onceki: "yatirim-tahkimi-c10.01-03-01.003.md"
 sonraki: "yatirim-tahkimi-c10.01-03-01.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 4/9 · sıra 181-198. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › B. YABANCI MAHKEME KARARLARI · parça 4/9 · sıra 182-199. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Stabil LLC et al v. Russian Federation, United States District Court for the District of Columbia, No. 1:22-cv-00983, Memorandum Order (December 12, 2024) \[İngilizce]
 

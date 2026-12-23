@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "6/18"
-sira: "112-121"
-karar_sayisi: 10
+sira: "114-124"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c2.01-02-02.005.md"
 sonraki: "yatirim-tahkimi-c2.01-02-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 6/18 · sıra 112-121. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 6/18 · sıra 114-124. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Vattenfall AB and others v. Federal Republic of Germany, ICSID Case No. ARB/12/12, Recommendation on the Proposal to Disqualify the Tribunal (March 4, 2019) \[İngilizce]
 
@@ -51,7 +51,7 @@ DS21438_En.pdf
 
 19\. The Claimant, the responding party in the Corruption Claim, is Niko Resources (Bangladesh) Ltd. (“Niko”), a company incorporated under the laws of Barbados. Certain allegations raised during the proceedings on the Corruption Claim also concern the parent company of the Claimant, Niko Resources Ltd. (“Niko Canada”), which is incorporated in Canada, although it is not itself a party to these proceedings.3 Niko Canada and its subsidiaries are referred to collectively in this Decision as the “Niko Group” or also as “Niko”.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

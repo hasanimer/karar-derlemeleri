@@ -9,15 +9,15 @@ karar_sayisi: 22
 dosya_sayisi: 9
 kaynak_pdf: "https://drive.google.com/file/d/11qXFVBAeykRHDVaQV-m0imZOUaLJ08Es/view"
 paylasim: "https://x.com/hakandimdik/status/2121496753039966621"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
-durum: "guncel"
+durum: "eski-surum"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 
 # CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar
 
-> Av. Hakan Dimdik, "CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (V1)" · 14 sayfa · 22 karar · 9 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (V1)" · 14 sayfa · 22 karar · 9 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın. ESKİ SÜRÜM; güncel hâli: [md/cisg-c1/](../cisg-c1/00-icindekiler.md).
 
 Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanın `sonraki` alanındadır. Bağlantısız başlıkların kendi kararı yoktur, kararlar alt başlıklarındadır.
 

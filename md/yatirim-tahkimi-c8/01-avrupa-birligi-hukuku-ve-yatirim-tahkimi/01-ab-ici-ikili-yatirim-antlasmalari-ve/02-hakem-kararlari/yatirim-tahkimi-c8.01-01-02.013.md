@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "13/13"
-sira: "114-116"
+sira: "118-120"
 karar_sayisi: 3
 onceki: "yatirim-tahkimi-c8.01-01-02.012.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 13/13 · sıra 114-116. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 13/13 · sıra 118-120. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The PV Investors v. The Kingdom of Spain, PCA Case No. 2012-14, Preliminary Award on Jurisdiction (October 13, 2014) \[İngilizce]
 

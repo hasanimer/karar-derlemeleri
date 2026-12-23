@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "13/19"
-sira: "911-921"
-karar_sayisi: 11
+sira: "924-935"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c6.01-09-02.012.md"
 sonraki: "yatirim-tahkimi-c6.01-09-02.014.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 13/19 · sıra 911-921. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 13/19 · sıra 924-935. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Lighthouse Corporation Pty Ltd and Lighthouse Corporation Ltd, IBC v. Democratic Republic of Timor-Leste, ICSID Case No. ARB/15/2, Award (December 22, 2017) \[İngilizce]
 
@@ -49,7 +49,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 185\. Consequently, it decides that the ICSID costs, including the fees and expenses of the Members of the Tribunal, shall be borne by the Claimant, Transban Investment Corp. Those costs total USD 738,188.97. The Claimant made all advances for the costs. Therefore, any balance left will be returned to the Claimant by the ICSID Secretariat.
 
-**FOR the District of Delaware Saint-gobain Performance Plastics Europe v. Bolivarian Republic of Venezuela; Petróleos de Venezuela, S.A., Civil Action No.:, judgment an arbitral award (“the Award”), dated November 3, 2017 (Yanos Decl., Ex. 1),1 and (November 3, 2017) \[İngilizce]:**
+## FOR the District of Delaware Saint-gobain Performance Plastics Europe v. Bolivarian Republic of Venezuela; Petróleos de Venezuela, S.A., Civil Action No.:, judgment an arbitral award (“the Award”), dated November 3, 2017 (Yanos Decl., Ex. 1),1 and (November 3, 2017) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw10610.pdf
 

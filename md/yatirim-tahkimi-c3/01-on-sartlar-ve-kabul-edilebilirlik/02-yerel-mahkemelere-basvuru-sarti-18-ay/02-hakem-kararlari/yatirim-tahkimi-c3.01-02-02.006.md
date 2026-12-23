@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "6/9"
-sira: "134-140"
+sira: "140-146"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c3.01-02-02.005.md"
 sonraki: "yatirim-tahkimi-c3.01-02-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 6/9 · sıra 134-140. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 6/9 · sıra 140-146. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Ambiente Ufficio S.p.A. and others v. Argentine Republic, ICSID Case No. ARB/08/9, Dissenting Opinion (May 2, 2013) \[İngilizce]
 

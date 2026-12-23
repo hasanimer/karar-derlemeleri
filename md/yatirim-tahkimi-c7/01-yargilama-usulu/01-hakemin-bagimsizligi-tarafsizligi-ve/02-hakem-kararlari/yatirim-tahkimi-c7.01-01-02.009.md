@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "9/14"
-sira: "81-89"
-karar_sayisi: 9
+sira: "83-94"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-01-02.008.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.010.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 9/14 · sıra 81-89. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 9/14 · sıra 83-94. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Víctor Pey Casado and President Allende Foundation v. Republic of Chile, ICSID Case No. ARB/98/2, Decision on the Proposal for Disqualification (February 21, 2017) \[İngilizce]
 
@@ -157,7 +157,7 @@ DC8694_En.pdf
 
 17\. On 23 April 2015, ICSID communicated to the Parties the calendar for written submissions on Claimant’s request for disqualification.
 
-**ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify L. Yves Fortier, Q.C., Arbitrator (July 26, 2016) \[İngilizce]:**
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify L. Yves Fortier, Q.C., Arbitrator (July 26, 2016) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC8652_En.pdf
 
@@ -194,7 +194,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 114\. Mediante una carta de fecha 19 de noviembre de 2013, la Secretaria General declaró suspendido el procedimiento hasta que se hubiera tomado una decisión con respecto a la propuesta de recusación del Juez Feliciano. En la misma fecha, los dos árbitros no recusados establecieron el calendario de presentaciones en materia de recusación.
 
-**Fábrica de Vidrios Los Andes, C.A. and Owens-Illinois de Venezuela, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/21, Reasoned Decision on the Proposal for Disqualification of Arbitrator L. Yves Fortier, Q.C. (March 28, 2016) \[İngilizce]:**
+## Fábrica de Vidrios Los Andes, C.A. and Owens-Illinois de Venezuela, C.A. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/12/21, Reasoned Decision on the Proposal for Disqualification of Arbitrator L. Yves Fortier, Q.C. (March 28, 2016) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C2381/
 
@@ -240,7 +240,7 @@ Un tercero razonable se reconfortaría aún más con el hecho de que la informac
 
 59\. Por los motivos expuestos previamente, los Dos Miembros: (1)Deciden rechazar la Propuesta de recusación del Sr. ... como árbitro formulada por la Demandada, tal como lo indica la carta del Secretariado de fecha 21 de marzo de 2016, y (2)Deciden que la Demandada debe ser responsable de los costos relacionados con la Propuesta y que se formulará una orden a tal efecto en el laudo que habrá de emitir el Tribunal en este procedimiento. \[Firmado] \[Firmado] \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Prof. ...Taek Shin Prof. ... QC
 
-**ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal for Disqualification of Arbitrator L. Yves Fortier, Q.C. (March 15, 2016) \[İngilizce]:**
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal for Disqualification of Arbitrator L. Yves Fortier, Q.C. (March 15, 2016) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC7692_En.pdf
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "7/7"
-sira: "432-437"
+sira: "450-455"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c9.01-08-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -18,34 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 7/7 · sıra 432-437. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## M.C.I. Power Group, L.C. and New Turbine, Inc. v. Republic of Ecuador, ICSID Case No. ARB/03/6, Decision on the Application for Annulment (October 19, 2009) \[İngilizce]
-
-Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/ita0502.pdf
-
-68\. The Wena v. Egypt Committee also declared that Article 48(3) makes a distinction between the tribunal's duty to deal with every question submitted to it and the requirement that the award shall state the reasons upon which it is based: “The ground for annulment of Article 52(1)(e) only refers to the latter element. In case a Tribunal has omitted to decide a question in the award, a party may request the Tribunal to decide such question, in an additional proceeding pursuant to Article 49(2) which is distinct from an annulment proceeding under Article 52.” This explains why the tribunal must address all the parties’ “questions” (“pretensiones”) but is not required to comment on all arguments when they are of no relevance to the award. 116 112 MINE, supra note 15, para. 6.101, “The Tribunal either failed to consider them, or it did consider them but thought that Guinea's arguments should be rejected. But that did not free the Tribunal from its duty to give reasons for its rejection as an indispensable component of the statement of reasons on which its conclusion was based.” See also Klöckner (I), supra note 14, paras. 141, 151, 164; MINE, para. 6.108.
-The remedy in case of an omission to decide a question is not therefore always a request for the annulment of 113 Memorial, para. 60. 114 Wena v. Egypt, supra note 15, para. 101. See also, MINE, supra note 15, para. 6.99. 115 Klöckner (I), supra note 14, para. 131. 116 Wena v. Egypt, supra note 15, para. 100. 31 the award; there is another remedy in Article 49(2) of the Washington Convention when there is an omission or error that can be corrected without reconsideration of the tribunal's award.
-
-69\. According to Article 49(2) of the Washington Convention, a request for a supplementary decision or correction has to be made within 45 days of the date when the award was rendered. The relationship between the annulment proceedings and the proceedings for completion or correction of an award has been analyzed in the Amco I decision. The ad hoc Committee stated that the obligation set out in Article 48(3) of the Convention can find its sanction under Article 52(1)(e) while Article 49 offers a remedy for unintentional omissions to decide any question.117 In the present case, the Applicants did not initiate Article 49(2) proceedings, as pointed out by the Republic of Ecuador.118 Answering a question from the Committee as to why they had not asked the Tribunal to render a supplementary decision, the Applicants explained that the findings of the Tribunal were an insurmountable obstacle to an application under Article 49(2).119 …
-
-**Industria Nacional de Alimentos, S.A. and Indalsa Perú, S.A. (formerly Empresas Lucchetti, S.A. and Lucchetti Perú, S.A.) v. Republic of Peru, ICSID Case No. ARB/03/4, Decision on the Rectification of the Decision on Annulment of the Ad Hoc Committee (November 30, 2007) \[İngilizce]:**
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C225/DC688_En.pdf
-
-2\. On 11 October 2007, Judge ..., co-counsel for the Republic of Peru, submitted, on behalf of the Republic of Peru, a Request for rectification of the Decision of the ad hoc Committee dated 5 September 2007 (the “Decision”), pursuant to Article 49(2) of the ICSID Convention and Rule 49 of the ICSID Arbitration Rules.
-
-3\. This Request related to a single error in the Decision. According to the Respondent, the error consisted of the misstatement on page 3 of the Decision of the affiliation of Judge ..., co-counsel for the Respondent. The Decision refers to “The Republic of Peru, represented by Mr. ... and Mr. ... (Embassy of Peru in Washington D.C.), and Judge ..., Mr. ..., Mr. ..., Mr. ..., Ms. ... and Mr. ... (Sidley Austin).” However, Judge ... submitted that, as a representative of the Republic of Peru, he acted independently and not as a member of the Sidley Austin legal team. Judge ... thus requested that the passage in question be corrected so as to read: “The Republic of Peru, represented by Mr. ... and Mr. ... (Embassy of Peru in Washington, D.C.).; Judge ... of Washington, D.C.; and Mr. ..., Mr. ..., Mr. ..., Ms. ... and Mr. ... (Sidley Austin).”
-
-### *Asıl metin (İspanyolca*)
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C225/DC688_Sp.pdf
-
-2\. El 11 de octubre de 2007, el Juez Stephen M. ..., uno de los consejeros de la República del ..., presentó en representación de la República del ..., una Solicitud de rectificación de la Decisión del Comité ad hoc de fecha 5 de septiembre de 2007 (la “Decisión”), de conformidad con el Artículo 49(2) del Convenio del CIADI y la Regla 49 de las Reglas de Arbitraje del CIADI.
-
-…
-
-3\. Esta Solicitud se refiere a un único error en la Decisión. De acuerdo con la Demandada, el error consiste en la equivocada referencia en la página 3 de la Decisión, a la afiliación del Juez Schwebel, uno de consejeros de la Demandada. La Decisión hace referencia a “La República del ..., representada por el Sr. ... y el Sr. ... (Embajada de ... en Washington D.C.), y el Juez Stephen Schwebel; el Sr. ..., el Sr. ..., el Sr. ..., la Sra. ... y el Sr. ... (Sidley Austin).” Sin embargo, el Juez Schwebel manifestó que, como representante de la República del ..., actuó independientemente y no como miembro del equipo legal de Sidley Austin. El Juez Schwebel por ende solicitó que se corrigiera el pasaje en cuestión de manera que se lea: “La República del ..., representada por el Sr. ... y el Sr. ... (Embajada de ... en Washington D.C.).; el Juez Stephen M. ..., D.C.; y el Sr. ..., el Sr. ..., el Sr. ..., la Sra. ... y el Sr. ... (Sidley Austin).”
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 7/7 · sıra 450-455. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Sociedad Anónima Eduardo Vieira v. Republic of Chile, ICSID Case No. ARB/04/7, Award (August 21, 2007) \[İspanyolca]
 
@@ -122,7 +95,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 15\. In sum, Claimant’s position is described in the Award as follows: Costa Rican law is applicable to the dispute, and is not inconsistent with international law (paragraph 61(iii)); the relevant rules of law require that compensation for expropriation be measured at the time of payment, without any diminution in value that may be due to the expropriatory acts (paragraph 75). As Claimant’s submissions in the arbitration (including the references cited in footnote 28 at paragraph 61(iii) of the Award2) and the assertions made in the context of its Request make clear, this is an accurate summary of Claimant’s stated position. As a result, there is no need to rectify paragraph 61(iii) of the Award.
 
-**Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]:**
+## Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C127/
 

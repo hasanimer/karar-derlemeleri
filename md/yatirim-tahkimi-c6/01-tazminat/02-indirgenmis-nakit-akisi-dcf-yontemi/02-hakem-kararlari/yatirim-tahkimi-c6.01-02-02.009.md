@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "9/12"
-sira: "207-215"
-karar_sayisi: 9
+sira: "208-217"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c6.01-02-02.008.md"
 sonraki: "yatirim-tahkimi-c6.01-02-02.010.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 9/12 · sıra 207-215. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › II. İNDİRGENMİŞ NAKİT AKIŞI (DCF) YÖNTEMİ › C. HAKEM KARARLARI · parça 9/12 · sıra 208-217. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Khan Resources Inc. and others v. Government of Mongolia, PCA Case No. 2011-09, Award on the Merits (March 2, 2015) \[İngilizce]
 
@@ -153,7 +153,7 @@ DC4012_Sp.pdf
 
 422\. Guatemala sostiene que la mejor referencia para establecer el valor de EEGSA en el escenario real es el precio pagado por EPM a EEGSA para adquirir las acciones de DECA II, pues dicho precio refleja el acuerdo alcanzado entre partes independientes en condiciones libres de mercado y está libre de los posibles errores derivados del método de DFC y de la falta de empresas que pudieran ser comparadas adecuadamente con EEGSA.
 
-**Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]:**
+## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC7836_En.pdf
 

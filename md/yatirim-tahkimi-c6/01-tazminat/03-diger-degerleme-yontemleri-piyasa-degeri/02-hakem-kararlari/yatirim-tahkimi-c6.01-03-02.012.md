@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "12/14"
-sira: "319-324"
-karar_sayisi: 6
+sira: "322-328"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c6.01-03-02.011.md"
 sonraki: "yatirim-tahkimi-c6.01-03-02.013.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › III. DİĞER DEĞERLEME YÖNTEMLERİ (PİYASA DEĞERİ, DEFTER DEĞERİ, YAPILAN HARCAMALAR) › C. HAKEM KARARLARI · parça 12/14 · sıra 319-324. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › III. DİĞER DEĞERLEME YÖNTEMLERİ (PİYASA DEĞERİ, DEFTER DEĞERİ, YAPILAN HARCAMALAR) › C. HAKEM KARARLARI · parça 12/14 · sıra 322-328. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Khan Resources Inc. and others v. Government of Mongolia, PCA Case No. 2011-09, Award on the Merits (March 2, 2015) \[İngilizce]
 
@@ -94,7 +94,7 @@ Kararın tam metni: https://pcacases.com/web/sendAttach/418
 
 1787\. By contrast to all of the other methods canvassed above, the Tribunal does have a measure of confidence in the comparable companies method as a means of determining Yukos’ value. While Professor ... stated at the Hearing that he had not performed an analysis sufficient to fully endorse the figure resulting from his corrections to Claimants’ comparable companies approach, he agreed that it “could be a useful valuation.”2378 The Tribunal for its part finds that the comparable companies method is, in the circumstances, the most tenable approach to determine Yukos’ value as of 21 November 2007, and therefore the starting point for the Tribunal’s further analysis.
 
-**Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]:**
+## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC7836_En.pdf
 

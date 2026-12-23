@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "16/18"
-sira: "427-435"
+sira: "433-441"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c2.01-05-02.015.md"
 sonraki: "yatirim-tahkimi-c2.01-05-02.017.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 16/18 · sıra 427-435. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 16/18 · sıra 433-441. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Desert Line Projects LLC v. Republic of Yemen, ICSID Case No. ARB/05/17, Award (February 6, 2008) \[İngilizce]
 

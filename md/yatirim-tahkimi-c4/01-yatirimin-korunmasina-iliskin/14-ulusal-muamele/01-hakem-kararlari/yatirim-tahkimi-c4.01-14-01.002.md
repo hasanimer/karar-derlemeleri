@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-14-01"
 parca: "2/10"
-sira: "1710-1719"
+sira: "1721-1730"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c4.01-14-01.001.md"
 sonraki: "yatirim-tahkimi-c4.01-14-01.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 2/10 · sıra 1710-1719. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 2/10 · sıra 1721-1730. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Windstream Energy LLC v. Government of Canada (II), PCA Case No. 2021-26, Award (Corrected) (Public Version) (April 20, 2026) \[İngilizce]
 

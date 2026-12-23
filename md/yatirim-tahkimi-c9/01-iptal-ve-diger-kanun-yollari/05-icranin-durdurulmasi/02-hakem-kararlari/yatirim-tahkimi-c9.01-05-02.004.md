@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "4/7"
-sira: "291-301"
-karar_sayisi: 11
+sira: "303-314"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c9.01-05-02.003.md"
 sonraki: "yatirim-tahkimi-c9.01-05-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 4/7 · sıra 291-301. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 4/7 · sıra 303-314. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## NextEra Energy Global Holdings B.V. and NextEra Energy Spain Holdings B.V. v. Kingdom of Spain, ICSID Case No. ARB/14/11, Decision terminating the stay of enforcement of the award (May 28, 2020) \[İngilizce]
 
@@ -142,7 +142,7 @@ DS13052_En.pdf
 
 2\. On 2 July 2019, Italba Corporation (the “Applicant”or“Italba”) filed with the International Centre for Settlement of Investment Disputes (“ICSID” or the “Centre”) an application for annulment of the Award rendered on 22 March 2019 in Italba Corporation v. the Oriental Republic of Uruguay (ICSID Case No. ARB/16/9) (the “Award”), accompanied by annexes 1 through 3 (the “Annulment Application”). The Annulment Application included a request for stay of enforcement of the Award pursuant to Article 52(5) of the ICSID Convention and Rule 54 of the Arbitration Rules. The Applicant requested the provisional stay of the enforcement of the Award, and that the stay be maintained until a decision in that respect could be rendered by the ad hoc Committee.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on the continuation of the provisional stay of enforcement of the award (October 21, 2019) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on the continuation of the provisional stay of enforcement of the award (October 21, 2019) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw10889.pdf
 

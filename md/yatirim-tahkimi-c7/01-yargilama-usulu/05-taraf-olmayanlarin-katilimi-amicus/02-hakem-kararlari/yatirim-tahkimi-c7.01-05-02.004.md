@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "4/15"
-sira: "502-511"
+sira: "522-531"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-05-02.003.md"
 sonraki: "yatirim-tahkimi-c7.01-05-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 4/15 · sıra 502-511. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 4/15 · sıra 522-531. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Eurohold Bulgaria AD and Euroins Insurance Group AD v. Romania, ICSID Case No. ARB/24/18, Procedural Order No. 3 (April 25, 2025) \[İngilizce]
 

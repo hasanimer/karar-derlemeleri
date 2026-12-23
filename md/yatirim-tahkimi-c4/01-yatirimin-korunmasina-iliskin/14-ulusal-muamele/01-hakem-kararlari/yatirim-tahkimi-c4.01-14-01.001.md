@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-14-01"
 parca: "1/10"
-sira: "1704-1709"
+sira: "1715-1720"
 karar_sayisi: 6
 sonraki: "yatirim-tahkimi-c4.01-14-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 1/10 · sıra 1704-1709. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 1/10 · sıra 1715-1720. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## RTI Rotalin Gas Trading AG and Rotalin Gaz Trading S.R.L. v. Republic of Moldova, ICSID Case No. ARB(AF)/22/4, Award (October 2, 2026) \[İngilizce]
 

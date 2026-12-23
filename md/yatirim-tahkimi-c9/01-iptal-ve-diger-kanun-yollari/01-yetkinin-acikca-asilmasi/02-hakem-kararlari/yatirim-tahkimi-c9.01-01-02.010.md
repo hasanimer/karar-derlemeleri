@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "10/10"
-sira: "84-86"
-karar_sayisi: 3
+sira: "86-89"
+karar_sayisi: 4
 onceki: "yatirim-tahkimi-c9.01-01-02.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 10/10 · sıra 84-86. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 10/10 · sıra 86-89. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Compañía de Aguas del Aconquija S.A. and Vivendi Universal S.A. v. Argentine Republic, ICSID Case No. ARB/97/3, Decision on Annulment (July 3, 2002) \[İngilizce]
 
@@ -80,7 +80,7 @@ Amco for rescission of the management contract on grounds of failed to evaluate 
 71). the amount of foreign equity capital invested by claimants was approximately The taking into consideration by the Tribunal of an administrative USS2.5 million; regulation issued by BKPM was not a failure to apply the applicable law (b) That the Arbitral Tribunal seriously departed from a fundamental rule of (para. 72). procedure in deciding not to consider the merits of all the grounds justifying the revocation of P.T. Amco's license; The holding of the Tribunal that P.T. Amco was denied a fair and (c) That the Arbitral Tribunal manifestly exceeded its powers, seriously departadequate hearing during the revocation procedures was not annulled by cd from a fundamcntal rule of procedure, and failed to statc the reasons upon any failure to apply the applicable law amounting to a manifest excess of which it based the Award in deciding that lndonesia violatcd due process in power or to state reasons (para. 79). revoking the invcstment llcense and therefore must compcnsate claimants; :
 The afirmation of the Tribunal of the "illegality of the revocation (d) That the Arbitral Tribunal failed to state the reasons upon which it based procedure whle, at the same time, conditioning the award of damages the Award in deciding that Indonesia incurred State responsibility for failure to upon the existence of substantive reasons" for the revocation, was not an afford adequate protection to a foreign investor; excess of powers by the Tribunal in applying and interpreting Indonesian (c) That the Arbitral Tribunal failed-to state the reasons upon which it based the Award in deciding that Indonesia shall compensate claimants in US dollars Law (para. 83). outside Indonesia, converted from rupiahs at the exchange rate prevailing as of The Tribunal's rulings on the assignment of management functions to : April 1, 1980." Aeropacific was not to be annulled for excess of powers or failure to state Derision, para. 4. reasons (para. 86).
 
-**Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]:**
+## Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C127/
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "9/11"
-sira: "73-80"
+sira: "78-85"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c3.01-01-02.008.md"
 sonraki: "yatirim-tahkimi-c3.01-01-02.010.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 9/11 · sıra 73-80. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 9/11 · sıra 78-85. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Decision on Liability (December 27, 2010) \[İngilizce]
 

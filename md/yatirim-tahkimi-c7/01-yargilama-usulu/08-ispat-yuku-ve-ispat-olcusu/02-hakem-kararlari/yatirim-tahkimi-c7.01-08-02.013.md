@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "13/17"
-sira: "1637-1650"
+sira: "1672-1685"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-08-02.012.md"
 sonraki: "yatirim-tahkimi-c7.01-08-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 13/17 · sıra 1637-1650. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 13/17 · sıra 1672-1685. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Adel A Hamadi Al Tamimi v. Sultanate of Oman, ICSID Case No. ARB/11/33, Award (November 3, 2015) \[İngilizce]
 

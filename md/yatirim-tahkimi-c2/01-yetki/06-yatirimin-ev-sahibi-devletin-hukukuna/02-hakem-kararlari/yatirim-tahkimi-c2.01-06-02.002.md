@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "2/11"
-sira: "467-475"
+sira: "474-482"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c2.01-06-02.001.md"
 sonraki: "yatirim-tahkimi-c2.01-06-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VI. YATIRIMIN EV SAHİBİ DEVLETİN HUKUKUNA UYGUNLUĞU › C. HAKEM KARARLARI · parça 2/11 · sıra 467-475. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VI. YATIRIMIN EV SAHİBİ DEVLETİN HUKUKUNA UYGUNLUĞU › C. HAKEM KARARLARI · parça 2/11 · sıra 474-482. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Orazul International España Holdings S.L. v. Argentine Republic, ICSID Case No. ARB/19/25, Award of the Tribunal (December 14, 2023) \[İngilizce]
 

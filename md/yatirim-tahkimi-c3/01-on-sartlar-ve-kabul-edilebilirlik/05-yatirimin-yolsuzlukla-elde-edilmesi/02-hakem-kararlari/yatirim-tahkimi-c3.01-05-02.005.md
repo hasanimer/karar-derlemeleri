@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "5/16"
-sira: "303-305"
+sira: "312-314"
 karar_sayisi: 3
 onceki: "yatirim-tahkimi-c3.01-05-02.004.md"
 sonraki: "yatirim-tahkimi-c3.01-05-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 5/16 · sıra 303-305. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 5/16 · sıra 312-314. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## B-Mex, LLC and others v. United Mexican States, ICSID Case No. ARB(AF)/16/3, Annex I to Procedural Order No. 10 (March 26, 2021) \[İngilizce]
 

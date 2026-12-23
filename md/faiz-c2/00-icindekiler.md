@@ -9,7 +9,7 @@ karar_sayisi: 2096
 dosya_sayisi: 91
 kaynak_pdf: "https://drive.google.com/file/d/1h6aHgqTM2CriMn0i0mIngRpNeFLMSMRr/view"
 paylasim: "https://x.com/hakandimdik/status/2129139910045020279"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

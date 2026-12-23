@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-01"
 parca: "2/6"
-sira: "1285-1292"
+sira: "1294-1301"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-10-01.001.md"
 sonraki: "yatirim-tahkimi-c4.01-10-01.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 2/6 · sıra 1285-1292. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 2/6 · sıra 1294-1301. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Freeport-McMoRan Inc. v. Republic of Peru, ICSID Case No. ARB/20/8, Award of the Tribunal (May 17, 2024) \[İngilizce]
 

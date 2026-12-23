@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "3/22"
-sira: "679-685"
-karar_sayisi: 7
+sira: "687-694"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c2.01-08-02.002.md"
 sonraki: "yatirim-tahkimi-c2.01-08-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 3/22 · sıra 679-685. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 3/22 · sıra 687-694. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## EP Wind Project (Rom) Six Ltd. v. Romania, ICSID Case No. ARB/20/15, Decision on Jurisdiction, Liability and Principles of Quantum (March 17, 2025) \[İngilizce]
 
@@ -43,7 +43,7 @@ The tribunal also held that, based on statements and declarations issued by the 
 
 377\. In sum, for the reasons set out above, this Tribunal rejects the objections raised by the Respondent, and finds that it has jurisdiction to hear the present case. 580 CL-98, Green Power K/S and SCE Solar Don ... APS v. Kingdom of Spain, SCC Case No. V2016/135, Award, dated 16 June 2022, ¶ 470. 581 See above, at ¶¶ 345-365. 582 See above, at ¶¶ 322-328. 583 See above, ¶¶ 368-370. 118 VI.
 
-**Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]:**
+## Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/
 

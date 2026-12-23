@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-11-02"
 parca: "19/19"
-sira: "1473-1479"
+sira: "1484-1490"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c4.01-11-02.018.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 19/19 · sıra 1473-1479. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 19/19 · sıra 1484-1490. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Order in Response to a Petition for Participation as Amicus Curiae (March 17, 2006) \[İngilizce]
 

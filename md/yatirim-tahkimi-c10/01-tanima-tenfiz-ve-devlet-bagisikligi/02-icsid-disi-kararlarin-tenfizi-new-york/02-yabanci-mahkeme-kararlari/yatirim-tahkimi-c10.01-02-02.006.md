@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-02-02"
 parca: "6/7"
-sira: "98-110"
+sira: "99-111"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c10.01-02-02.005.md"
 sonraki: "yatirim-tahkimi-c10.01-02-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › B. YABANCI MAHKEME KARARLARI · parça 6/7 · sıra 98-110. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › B. YABANCI MAHKEME KARARLARI · parça 6/7 · sıra 99-111. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Republic of Ecuador v. Chevron Corporation, United States Court of Appeals for the Second Circuit, No. 10-01020, Opinion (March 17, 2011) \[İngilizce]
 

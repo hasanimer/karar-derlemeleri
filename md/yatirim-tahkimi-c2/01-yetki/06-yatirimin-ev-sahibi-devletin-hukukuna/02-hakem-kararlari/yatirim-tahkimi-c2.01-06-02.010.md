@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "10/11"
-sira: "539-543"
+sira: "546-550"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c2.01-06-02.009.md"
 sonraki: "yatirim-tahkimi-c2.01-06-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VI. YATIRIMIN EV SAHİBİ DEVLETİN HUKUKUNA UYGUNLUĞU › C. HAKEM KARARLARI · parça 10/11 · sıra 539-543. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VI. YATIRIMIN EV SAHİBİ DEVLETİN HUKUKUNA UYGUNLUĞU › C. HAKEM KARARLARI · parça 10/11 · sıra 546-550. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Industria Nacional de Alimentos, S.A. and Indalsa Perú, S.A. (formerly Empresas Lucchetti, S.A. and Lucchetti Perú, S.A.) v. Republic of Peru, ICSID Case No. ARB/03/4, Decision on Annulment (September 5, 2007) \[İngilizce]
 

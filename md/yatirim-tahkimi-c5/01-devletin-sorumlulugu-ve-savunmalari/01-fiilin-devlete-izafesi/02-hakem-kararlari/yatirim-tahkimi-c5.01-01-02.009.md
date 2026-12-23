@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "9/12"
-sira: "71-76"
+sira: "72-77"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c5.01-01-02.008.md"
 sonraki: "yatirim-tahkimi-c5.01-01-02.010.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › I. FİİLİN DEVLETE İZAFESİ › C. HAKEM KARARLARI · parça 9/12 · sıra 71-76. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › I. FİİLİN DEVLETE İZAFESİ › C. HAKEM KARARLARI · parça 9/12 · sıra 72-77. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Franck Charles Arif v. Republic of Moldova, ICSID Case No. ARB/11/23, Award of the Tribunal (April 8, 2013) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "4/11"
-sira: "484-492"
+sira: "491-499"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c2.01-06-02.003.md"
 sonraki: "yatirim-tahkimi-c2.01-06-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VI. YATIRIMIN EV SAHİBİ DEVLETİN HUKUKUNA UYGUNLUĞU › C. HAKEM KARARLARI · parça 4/11 · sıra 484-492. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VI. YATIRIMIN EV SAHİBİ DEVLETİN HUKUKUNA UYGUNLUĞU › C. HAKEM KARARLARI · parça 4/11 · sıra 491-499. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Decision on Annulment (May 29, 2019) \[İngilizce]
 

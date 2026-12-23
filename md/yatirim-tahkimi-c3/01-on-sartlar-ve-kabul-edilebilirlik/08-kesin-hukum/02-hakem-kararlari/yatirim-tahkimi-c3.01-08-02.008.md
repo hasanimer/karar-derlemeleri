@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "8/8"
-sira: "652-654"
+sira: "671-673"
 karar_sayisi: 3
 onceki: "yatirim-tahkimi-c3.01-08-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VIII. KESİN HÜKÜM › C. HAKEM KARARLARI · parça 8/8 · sıra 652-654. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VIII. KESİN HÜKÜM › C. HAKEM KARARLARI · parça 8/8 · sıra 671-673. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Waste Management, Inc. v. United Mexican States, ICSID Case No. ARB(AF)/00/3, Decision of the Tribunal (December 14, 2001) \[İngilizce]
 

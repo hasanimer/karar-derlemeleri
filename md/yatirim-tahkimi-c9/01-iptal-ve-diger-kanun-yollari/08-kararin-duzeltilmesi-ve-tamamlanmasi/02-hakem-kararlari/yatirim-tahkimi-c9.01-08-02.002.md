@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "2/7"
-sira: "385-393"
+sira: "399-407"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c9.01-08-02.001.md"
 sonraki: "yatirim-tahkimi-c9.01-08-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 2/7 · sıra 385-393. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › VIII. KARARIN DÜZELTİLMESİ VE TAMAMLANMASI › C. HAKEM KARARLARI · parça 2/7 · sıra 399-407. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Interconexión Eléctrica S.A. E.S.P. v. Republic of Chile, ICSID Case No. ARB/21/27, Decision on Rectification of the Award (March 11, 2025) \[İspanyolca]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "4/8"
-sira: "168-178"
-karar_sayisi: 11
+sira: "172-183"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c8.01-02-02.003.md"
 sonraki: "yatirim-tahkimi-c8.01-02-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › C. HAKEM KARARLARI · parça 4/8 · sıra 168-178. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › C. HAKEM KARARLARI · parça 4/8 · sıra 172-183. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## 9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Decision on Annulment (November 17, 2022) \[İngilizce]
 
@@ -41,7 +41,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 229\. Accordingly, the Tribunal noted that: 205 Id., ¶ 229. 206 9REN Award, ¶ 146. 207 Id., ¶ 146. Case 1:19-cv-01871-TSC Document 45-1 Filed 12/01/22 Page 63 of 99 57 “The exclusion of intra-EU disputes from the scope of ECT would not be consistent with the plain language of the ECT or the ICSID Convention.”208 …
 
-**HIGH Court of Australia Kiefel CJ Gageler, Gordon, Edelman, Steward, Gleeson and Jagot JJ Kingdom of Spain v. INFRASTRUCTURE SERVICES LUXEMBOURG S.À.R.L. & ANOR Kingdom of Spain v Infrastructure Services Luxembourg S.à.r.l., \[2023] HCA 11, ORDER (November 10, 2022) \[İngilizce]:**
+## HIGH Court of Australia Kiefel CJ Gageler, Gordon, Edelman, Steward, Gleeson and Jagot JJ Kingdom of Spain v. INFRASTRUCTURE SERVICES LUXEMBOURG S.À.R.L. & ANOR Kingdom of Spain v Infrastructure Services Luxembourg S.à.r.l., \[2023] HCA 11, ORDER (November 10, 2022) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw171352.pdf
 

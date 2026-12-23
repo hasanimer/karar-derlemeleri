@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-13-02"
 parca: "4/13"
-sira: "1613-1617"
+sira: "1624-1628"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c4.01-13-02.003.md"
 sonraki: "yatirim-tahkimi-c4.01-13-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIII. TAM KORUMA VE GÜVENLİK › C. HAKEM KARARLARI · parça 4/13 · sıra 1613-1617. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIII. TAM KORUMA VE GÜVENLİK › C. HAKEM KARARLARI · parça 4/13 · sıra 1624-1628. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Orazul International España Holdings S.L. v. Argentine Republic, ICSID Case No. ARB/19/25, Award of the Tribunal (December 14, 2023) \[İngilizce]
 

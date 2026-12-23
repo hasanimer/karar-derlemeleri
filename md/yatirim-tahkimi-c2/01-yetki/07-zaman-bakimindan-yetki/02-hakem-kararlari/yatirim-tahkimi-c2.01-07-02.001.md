@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "1/10"
-sira: "552-555"
+sira: "559-562"
 karar_sayisi: 4
 sonraki: "yatirim-tahkimi-c2.01-07-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 1/10 · sıra 552-555. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 1/10 · sıra 559-562. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Juan Carlos Argüello and Ernesto Argüello v. Republic of Panama, ICSID Case No. ARB/25/39, Procedural Order No. 5 (September 23, 2026) \[İngilizce]
 

@@ -1,11 +1,11 @@
 # Karar Derlemeleri: yapay zekâ araçları için kılavuz
 
 ## Bu depo nedir
-Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı 180 emsal karar derlemesinin Markdown çevirisi: 198.157 sayfa, yaklaşık 301 bin karar alıntısı. Seçim, tasnif ve başlıklar derleyenin emeğidir; depo yalnız biçim dönüştürür. Son güncelleme 15.12.2026. Sonraki kararlar ve mevzuat değişiklikleri kapsam dışıdır.
+Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı 209 emsal karar derlemesinin Markdown çevirisi: 212.317 sayfa, yaklaşık 327 bin karar alıntısı. Seçim, tasnif ve başlıklar derleyenin emeğidir; depo yalnız biçim dönüştürür. Son güncelleme 23.12.2026. Sonraki kararlar ve mevzuat değişiklikleri kapsam dışıdır.
 
 ## Yerleşim
-- `dizin/derlemeler.md`: 180 derleme, alanlara göre içindekiler bağlantıları. İlk okunacak dosya.
-- `md/<kod>/00-icindekiler.md`: bir derlemenin konu başlıkları, karar ve dosya sayılarıyla. `kira` dizini iki düzeydir; alt başlıklar `00-icindekiler-<NN>.md` dosyalarındadır.
+- `dizin/derlemeler.md`: 209 derleme, alanlara göre içindekiler bağlantıları. İlk okunacak dosya.
+- `md/<kod>/00-icindekiler.md`: bir derlemenin konu başlıkları, karar ve dosya sayılarıyla. `kira`, `cisg-c2` dizini iki düzeydir; alt başlıklar `00-icindekiler-<NN>.md` dosyalarındadır.
 - `md/<kod>/<NN-konu>/…/<kod>.<bölüm>.<NNN>.md`: metin. Her dosya tek konudur, en çok 52 KB. `#` konu başlığı, `##` karar künyesi; künyenin altındaki paragraflar o karardan alıntıdır. Paragraf sınırı boş satırdır.
 - `dizin/konular.tsv`: bütün konu başlıkları. `ara` sütunu sadeleştirilmiş (küçük harf, ASCII) konu yoludur.
 - `dizin/kararlar/<kod>.tsv`: her künye numarası için bir satır (mahkeme, daire, karar no, yıl, dosya, satır). `anahtar` sütunu `<tür>|<birim>|k<karar no>` biçimindedir (ör. `3hd`, `hgk`, `istanbul-bam-12hd`).
@@ -13,7 +13,7 @@ Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı 180 ems
 - `araclar/ara.py`: Türkçe harfe duyarsız, tekrarları birleştiren arama.
 
 ## En az belirteçle nasıl bulunur
-1. Konu belliyse: `dizin/derlemeler.md` → ilgili `00-icindekiler.md` → dosya. Üç (`kira` için dört) okuma yeter.
+1. Konu belliyse: `dizin/derlemeler.md` → ilgili `00-icindekiler.md` → dosya. Üç (`kira`, `cisg-c2` için dört) okuma yeter.
 2. Kavram araması: `python3 araclar/ara.py "icra inkar tazminati" likit`. Seçenekler: `-b` yalnız künye ve konu başlığında, `-c` yalnız sayılar, `-d kira` derleme, `-m hgk` merci, `-y 2020-` yıl, `-h` hepsi. Başlıklarda: `rg -i 'gorevli mahkeme' dizin/konular.tsv | cut -f1,3,5,7,8` (kod, bölüm, başlık, karar, dosya sayısı; 4. sütun yol).
 3. Künye araması: `rg -w 'yargitay\|3hd\|k2018/6854' dizin/kararlar/`; yalnız numarayla `rg -w 'k2018/6854' dizin/kararlar/` (`-w` şart) ya da `python3 araclar/ara.py -b "HGK 2021/164 K."`. Satırdaki `dosya` ve `satir` ile yalnız o kararı okuyun.
 4. Ham `rg`: `rg -i` Türkçe harfleri eşlemez. `[iİıI]`, `[aâ]`, `['’]` sınıflarını yazın; önce `rg -c` ile sayın; çıktıyı `rg -o '.{0,150}DESEN.{0,150}' -m 5` ile sınırlayın.
@@ -29,10 +29,10 @@ Alıntıyı tırnak içinde, kelimesi kelimesine verin; özetliyorsanız özet o
 
 ## Hukuki doğruluk (zorunlu)
 - Metinler derleyenin seçtiği ALINTILARDIR, kararın tamamı değildir. Tek başına `…` satırı atlanmış metni, metin içindeki `...` gizlenmiş adı gösterir. Kişisel veriler ayrıca (KVKK) `...` ile maskelendi; `id` ve `es` maskesiz metinden hesaplanır.
-- Çoğu künyede esas ve tarih yoktur (yalnız %5,7'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
+- Çoğu künyede esas ve tarih yoktur (yalnız %5,3'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
 - Alıntıdan kararın sonucu (onama, bozma) çıkmıyorsa sonucu bilmediğinizi söyleyin.
-- Altında metin olmayan künyeye (1.265 tane) kaynak metin koymamıştır (çoğu art arda sıralanmış seri karar); önceki ya da sonraki metni onlara mal etmeyin.
-- Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %19'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
+- Altında metin olmayan künyeye (1.273 tane) kaynak metin koymamıştır (çoğu art arda sıralanmış seri karar); önceki ya da sonraki metni onlara mal etmeyin.
+- Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %22'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
 - Konu başlıkları derleyenin tasnifidir, mahkemenin cümlesi değildir.
 - `[UYAP – Kararın tam metni]` bağlantısı eşleştirilmiş metadata'dır. Sonunda `⚠` varsa Bedesten künye tarihi hüküm tarihine uymuyor: metni bu künyenin tam metni saymayın, uyarıyı aktarın.
 - Merciin düzeyini her zaman belirtin (İBK, HGK, daire, BAM, ilk derece, yabancı/hakem). Çelişen alıntılar varsa ikisini de gösterin, yeni tarihliyi belirtin.

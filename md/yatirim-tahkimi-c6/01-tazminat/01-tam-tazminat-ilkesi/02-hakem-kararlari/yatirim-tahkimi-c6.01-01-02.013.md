@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "13/15"
-sira: "107-114"
+sira: "108-115"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c6.01-01-02.012.md"
 sonraki: "yatirim-tahkimi-c6.01-01-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › I. TAM TAZMİNAT İLKESİ › C. HAKEM KARARLARI · parça 13/15 · sıra 107-114. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › I. TAM TAZMİNAT İLKESİ › C. HAKEM KARARLARI · parça 13/15 · sıra 108-115. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Bureau Veritas, Inspection, Valuation, Assessment and Control, BIVAC B.V. v. Republic of Paraguay, ICSID Case No. ARB/07/9, Further Decision on Objections to Jurisdiction (October 9, 2012) \[İngilizce]
 

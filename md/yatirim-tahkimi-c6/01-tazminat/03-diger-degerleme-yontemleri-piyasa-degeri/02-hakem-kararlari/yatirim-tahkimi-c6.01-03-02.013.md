@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "13/14"
-sira: "325-336"
+sira: "329-340"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c6.01-03-02.012.md"
 sonraki: "yatirim-tahkimi-c6.01-03-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › III. DİĞER DEĞERLEME YÖNTEMLERİ (PİYASA DEĞERİ, DEFTER DEĞERİ, YAPILAN HARCAMALAR) › C. HAKEM KARARLARI · parça 13/14 · sıra 325-336. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › III. DİĞER DEĞERLEME YÖNTEMLERİ (PİYASA DEĞERİ, DEFTER DEĞERİ, YAPILAN HARCAMALAR) › C. HAKEM KARARLARI · parça 13/14 · sıra 329-340. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Occidental Petroleum Corporation and Occidental Exploration and Production Company v. Republic of Ecuador, ICSID Case No. ARB/06/11, Award (October 5, 2012) \[İngilizce]
 

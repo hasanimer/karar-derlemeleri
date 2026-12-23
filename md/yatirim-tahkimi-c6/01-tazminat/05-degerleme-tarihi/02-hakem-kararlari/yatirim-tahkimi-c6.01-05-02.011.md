@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "11/13"
-sira: "511-519"
+sira: "516-524"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c6.01-05-02.010.md"
 sonraki: "yatirim-tahkimi-c6.01-05-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 11/13 · sıra 511-519. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 11/13 · sıra 516-524. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Interim Decision (January 17, 2017) \[İngilizce]
 

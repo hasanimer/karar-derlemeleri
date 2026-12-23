@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-07-01"
 parca: "1/1"
-sira: "742-742"
+sira: "753-753"
 karar_sayisi: 1
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VII. ZARAR GÖRENİN KATKI KUSURU › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 742-742. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VII. ZARAR GÖRENİN KATKI KUSURU › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 753-753. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Federal Republic of Nigeria v. Jpmorgan Chase Bank N A, High Court of Justice of England and Wales (Commercial Court), \[2022] EWHC 1447 (Comm), Judgment (June 14, 2022) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "11/15"
-sira: "580-593"
+sira: "602-615"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-05-02.010.md"
 sonraki: "yatirim-tahkimi-c7.01-05-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 11/15 · sıra 580-593. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 11/15 · sıra 602-615. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Cube Infrastructure Fund SICAV and others v. Kingdom of Spain, ICSID Case No. ARB/15/20, Decision on the european commission’s application for leave to intervene as a non-disputing party (April 2, 2020) \[İngilizce]
 

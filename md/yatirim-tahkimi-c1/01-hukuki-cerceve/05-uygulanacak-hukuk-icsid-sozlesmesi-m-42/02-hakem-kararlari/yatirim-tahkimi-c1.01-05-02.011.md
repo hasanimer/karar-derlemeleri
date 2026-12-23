@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "11/22"
-sira: "462-472"
+sira: "470-480"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c1.01-05-02.010.md"
 sonraki: "yatirim-tahkimi-c1.01-05-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 11/22 · sıra 462-472. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › V. UYGULANACAK HUKUK (ICSID SÖZLEŞMESİ m. 42) › C. HAKEM KARARLARI · parça 11/22 · sıra 470-480. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Churchill Mining Plc and Planet Mining Pty Ltd, formerly ARB/12/14 v. Republic of Indonesia, ICSID Case No. ARB/12/14 and 12/40, Decision on Annulment (March 18, 2019) \[İngilizce]
 

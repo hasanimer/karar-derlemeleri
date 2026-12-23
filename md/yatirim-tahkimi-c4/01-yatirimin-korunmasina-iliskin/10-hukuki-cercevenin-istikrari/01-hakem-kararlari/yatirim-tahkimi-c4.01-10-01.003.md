@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-01"
 parca: "3/6"
-sira: "1293-1302"
+sira: "1302-1311"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c4.01-10-01.002.md"
 sonraki: "yatirim-tahkimi-c4.01-10-01.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 3/6 · sıra 1293-1302. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › X. HUKUKİ ÇERÇEVENİN İSTİKRARI › C. HAKEM KARARLARI · parça 3/6 · sıra 1302-1311. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## BayWa r.e. AG v. Kingdom of Spain, ICSID Case No. ARB/15/16, Award of the Tribunal (January 25, 2021) \[İngilizce]
 

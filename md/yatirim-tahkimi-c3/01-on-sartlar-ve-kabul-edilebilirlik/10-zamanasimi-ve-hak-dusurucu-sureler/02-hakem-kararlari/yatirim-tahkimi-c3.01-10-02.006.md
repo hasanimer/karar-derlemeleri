@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "6/16"
-sira: "722-728"
+sira: "741-747"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c3.01-10-02.005.md"
 sonraki: "yatirim-tahkimi-c3.01-10-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 6/16 · sıra 722-728. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › X. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRELER › C. HAKEM KARARLARI · parça 6/16 · sıra 741-747. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Energía y Renovación Holding, S.A. v. Republic of Guatemala, ICSID Case No. ARB/21/56, Resolución Procesal No. 2 – Decisión sobre la solicitud de bifurcación (December 2, 2022) \[İspanyolca]
 

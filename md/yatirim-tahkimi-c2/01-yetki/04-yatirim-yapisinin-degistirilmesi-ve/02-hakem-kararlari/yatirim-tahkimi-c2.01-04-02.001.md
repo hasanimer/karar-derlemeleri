@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "1/3"
-sira: "277-287"
+sira: "282-292"
 karar_sayisi: 11
 sonraki: "yatirim-tahkimi-c2.01-04-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IV. YATIRIM YAPISININ DEĞİŞTİRİLMESİ VE ANTLAŞMA ALIŞVERİŞİ (TREATY SHOPPING) › C. HAKEM KARARLARI · parça 1/3 · sıra 277-287. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IV. YATIRIM YAPISININ DEĞİŞTİRİLMESİ VE ANTLAŞMA ALIŞVERİŞİ (TREATY SHOPPING) › C. HAKEM KARARLARI · parça 1/3 · sıra 282-292. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mirian G. Dekanoidze and T.G. Trade LLC v. Georgia, ICSID Case No. ARB/23/45, Decision on Bifurcated Preliminary Objections (August 14, 2026) \[İngilizce]
 

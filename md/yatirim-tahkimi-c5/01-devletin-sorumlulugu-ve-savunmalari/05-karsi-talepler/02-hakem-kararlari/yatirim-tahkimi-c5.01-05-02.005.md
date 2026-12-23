@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "5/9"
-sira: "232-240"
+sira: "234-242"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c5.01-05-02.004.md"
 sonraki: "yatirim-tahkimi-c5.01-05-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 5/9 · sıra 232-240. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 5/9 · sıra 234-242. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Urbaser S.A. and Consorcio de Aguas Bilbao Bizkaia, Bilbao Biskaia Ur Partzuergoa v. Argentine Republic, ICSID Case No. ARB/07/26, Award (December 8, 2016) \[İngilizce]
 

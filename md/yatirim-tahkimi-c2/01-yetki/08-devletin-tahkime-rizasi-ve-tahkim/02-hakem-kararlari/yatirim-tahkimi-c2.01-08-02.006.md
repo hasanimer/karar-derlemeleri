@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "6/22"
-sira: "703-714"
+sira: "712-723"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c2.01-08-02.005.md"
 sonraki: "yatirim-tahkimi-c2.01-08-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 6/22 · sıra 703-714. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 6/22 · sıra 712-723. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Cyprus Popular Bank Public Co. Ltd. v. Hellenic Republic, ICSID Case No. ARB/14/16, Excerpts of Decision on Annulment (November 30, 2022) \[İngilizce]
 

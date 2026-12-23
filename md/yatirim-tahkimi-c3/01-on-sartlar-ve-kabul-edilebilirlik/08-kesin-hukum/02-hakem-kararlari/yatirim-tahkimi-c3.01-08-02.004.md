@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "4/8"
-sira: "618-626"
+sira: "637-645"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c3.01-08-02.003.md"
 sonraki: "yatirim-tahkimi-c3.01-08-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VIII. KESİN HÜKÜM › C. HAKEM KARARLARI · parça 4/8 · sıra 618-626. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VIII. KESİN HÜKÜM › C. HAKEM KARARLARI · parça 4/8 · sıra 637-645. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Chevron and TexPet v. Ecuador (II), Partial Award on Threshold Issues of Track III (June 30, 2021) \[İngilizce]
 

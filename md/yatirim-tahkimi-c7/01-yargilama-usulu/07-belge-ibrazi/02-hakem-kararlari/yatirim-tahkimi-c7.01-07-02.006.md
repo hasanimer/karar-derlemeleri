@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "6/50"
-sira: "1041-1047"
+sira: "1067-1073"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c7.01-07-02.005.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.007.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 6/50 · sıra 1041-1047. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 6/50 · sıra 1067-1073. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Fotowatio Renewable Ventures S.L.U., FRV Solar Holdings III, S.L.U. and FRV Solar Holdings VI, S.L.U. v. United Mexican States, ICSID Case No. ARB/24/5, Procedural Order No. 5 (December 23, 2025) \[İngilizce]
 

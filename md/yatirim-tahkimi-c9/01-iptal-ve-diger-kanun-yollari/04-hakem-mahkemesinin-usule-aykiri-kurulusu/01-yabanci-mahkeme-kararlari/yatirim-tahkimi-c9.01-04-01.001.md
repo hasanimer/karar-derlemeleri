@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-04-01"
 parca: "1/1"
-sira: "214-215"
+sira: "222-223"
 karar_sayisi: 2
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IV. HAKEM MAHKEMESİNİN USULE AYKIRI KURULUŞU › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 214-215. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IV. HAKEM MAHKEMESİNİN USULE AYKIRI KURULUŞU › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 222-223. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Micula and others v. Romania, Supreme Court of the United Kingdom, \[2020] UKSC 5, Judgment (February 19, 2020) \[İngilizce]
 

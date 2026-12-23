@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "1/7"
-sira: "251-266"
+sira: "259-274"
 karar_sayisi: 16
 sonraki: "yatirim-tahkimi-c9.01-05-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 1/7 · sıra 251-266. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 1/7 · sıra 259-274. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Webuild S.p.A. (formerly Salini Impregilo S.p.A.) v. Argentine Republic, ICSID Case No. ARB/15/39, Decision on the Stay of Enforcement of the Award (July 3, 2026) \[İngilizce]
 

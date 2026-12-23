@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "2/14"
-sira: "18-29"
-karar_sayisi: 12
+sira: "18-30"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-01-02.001.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 2/14 · sıra 18-29. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 2/14 · sıra 18-30. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## InfraRed Infrastructure RAM GP Limited, InfraRed Infrastructure RAM LP and InfraRed Infrastructure RAM, S.L. v. Republic of Colombia, ICSID Case No. ARB/24/3, Procedural Order No. 3 (July 23, 2025) \[İspanyolca]
 
@@ -192,7 +192,7 @@ Argentine Republic (UNCITRAL), Decision on the Proposal for the Disqualification
 
 19\. The Respondent also relies on “international custom in arbitration practice” that requires “(1) impartiality and independence on the arbitrators; and (2) that they can be disqualified when there is reasonable doubt about the lack of those qualities.”17 Spain argues that “manifestly” in Article 57 of the ICSID Convention cannot be interpreted against “the international custom, reflected in international conventions, in the practitioners’ rules and in national legislations …\[that] guarantee the disqualification of the arbitrators when there is a justifiable and reasonable doubt about their independence or impartiality.”18 …
 
-**ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Recommendation in Respect of the Proposal for the Disqualification of Judge Dominique Hascher and Professor Diego Fernández Arroyo (September 16, 2022) \[İngilizce]:**
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Recommendation in Respect of the Proposal for the Disqualification of Judge Dominique Hascher and Professor Diego Fernández Arroyo (September 16, 2022) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/
 

@@ -1,5 +1,5 @@
 # Karar Derlemeleri: derleme ve konu dizini
-Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 180 derleme · 198.157 sayfa · 301.386 karar alıntısı · 19.374 dosya.
+Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 209 derleme · 212.317 sayfa · 326.623 karar alıntısı · 21.371 dosya.
 Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce resmî kaynaktan doğrulayın. Kılavuz: [AGENTS.md](../AGENTS.md).
 
 Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını açın.
@@ -13,7 +13,7 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 154 s. · 469 karar · 27 dosya · 0,5 MB · sürüm: –
 
 ### Kira Hukuku Emsal Kararlar — [md/kira/](../md/kira/00-icindekiler.md)
-5.668 s. · 14.949 karar · 691 dosya · 21,7 MB · sürüm: V7
+5.668 s. · 14.949 karar · 691 dosya · 21,7 MB · sürüm: V7 · ESKİ SÜRÜM, güncel hâli: kira-v8-c1
 
 ### Kira Tespit Davasında Karşı Vekâlet Ücretine İlişkin Emsal Kararlar — [md/kira-tespit-vekalet/](../md/kira-tespit-vekalet/00-icindekiler.md)
 324 s. · 456 karar · 35 dosya · 1,1 MB · sürüm: V2
@@ -31,10 +31,10 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 75 s. · 191 karar · 21 dosya · 0,2 MB · sürüm: –
 
 ### FIDIC Sözleşmelerine İlişkin Emsal Kararlar — [md/fidic/](../md/fidic/00-icindekiler.md)
-97 s. · 103 karar · 25 dosya · 0,3 MB · sürüm: –
+97 s. · 103 karar · 25 dosya · 0,3 MB · sürüm: – · ESKİ SÜRÜM, güncel hâli: fidic-c1
 
 ### CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar — [md/cisg/](../md/cisg/00-icindekiler.md)
-14 s. · 22 karar · 9 dosya · <0,1 MB · sürüm: V1
+14 s. · 22 karar · 9 dosya · <0,1 MB · sürüm: V1 · ESKİ SÜRÜM, güncel hâli: cisg-c1
 
 ### Taşınır Satış Sözleşmesine İlişkin Emsal Kararlar — [md/tasinir-satis/](../md/tasinir-satis/00-icindekiler.md)
 3.152 s. · 3.260 karar · 330 dosya · 12,0 MB · sürüm: –
@@ -89,6 +89,34 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 
 ### Denkleştirici Adalet İlkesine İlişkin Emsal Kararlar — [md/denklestirici-adalet/](../md/denklestirici-adalet/00-icindekiler.md)
 656 s. · 759 karar · 77 dosya · 2,3 MB · sürüm: –
+
+### Kira Hukuku (16 cilt)
+- [V8 Cilt I](../md/kira-v8-c1/00-icindekiler.md) Türler, Taraflar, Süre ve Şekil — 1.576 karar
+- [V8 Cilt II](../md/kira-v8-c2/00-icindekiler.md) Konut ve Çatılı İşyeri, Bedel ve Yan Gider — 1.438 karar
+- [V8 Cilt III](../md/kira-v8-c3/00-icindekiler.md) Sona Erme ve İade — 1.239 karar
+- [V8 Cilt IV](../md/kira-v8-c4/00-icindekiler.md) Zamanaşımı, Tahliye Taahhüdü ve Özel Durumlar — 889 karar
+- [V8 Cilt V](../md/kira-v8-c5/00-icindekiler.md) Alternatif Çözüm Yolları — 376 karar
+- [V8 Cilt VI](../md/kira-v8-c6/00-icindekiler.md) Görev, Yetki, Usul ve İspat — 1.587 karar
+- [V8 Cilt VII](../md/kira-v8-c7/00-icindekiler.md) Vekâlet Ücreti, Kanun Yolları ve İcra — 1.312 karar
+- [V8 Cilt VIII](../md/kira-v8-c8/00-icindekiler.md) Tahliye Davaları — 2.505 karar
+- [V8 Cilt IX](../md/kira-v8-c9/00-icindekiler.md) Tahliye Takipleri — 1.634 karar
+- [V8 Cilt X](../md/kira-v8-c10/00-icindekiler.md) Kira Bedelinin Belirlenmesi — 1.576 karar
+- [V8 Cilt XI](../md/kira-v8-c11/00-icindekiler.md) Diğer Konular — 1.942 karar
+- [V8 Cilt XII](../md/kira-v8-c12/00-icindekiler.md) Tazminatlar — 929 karar
+- [V8 Cilt XIII](../md/kira-v8-c13/00-icindekiler.md) Ürün Kirası — 402 karar
+- [V8 Cilt XIV](../md/kira-v8-c14/00-icindekiler.md) 2886 sayılı Kanun ve Kamu Kiralamaları — 736 karar
+- [V8 Cilt XV](../md/kira-v8-c15/00-icindekiler.md) Taşınır Kirası — 654 karar
+- [V8 Cilt XVI](../md/kira-v8-c16/00-icindekiler.md) Finansal Kiralama — 954 karar
+
+### FIDIC (3 cilt)
+- [Güncel Cilt I](../md/fidic-c1/00-icindekiler.md) Türk Mahkemesi Kararları — 49 karar
+- [Güncel Cilt II](../md/fidic-c2/00-icindekiler.md) Hakem Kararları — 166 karar
+- [Güncel Cilt III](../md/fidic-c3/00-icindekiler.md) Yabancı Mahkeme Kararları — 366 karar
+
+### CISG (3 cilt)
+- [Güncel Cilt I](../md/cisg-c1/00-icindekiler.md) Türk Mahkemesi Kararları — 144 karar
+- [Güncel Cilt II](../md/cisg-c2/00-icindekiler.md) Yabancı Mahkeme Kararları — 1.742 karar
+- [Güncel Cilt III](../md/cisg-c3/00-icindekiler.md) Hakem Kararları — 264 karar
 
 ## Taşınmaz ve eşya hukuku
 
@@ -280,17 +308,26 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 - [Cilt VIII](../md/kurumsal-tahkim-c8/00-icindekiler.md) Kurumsal Tahkim Uygulaması ve Uyuşmazlık Türlerine Göre Tahkim — 725 karar
 
 ### Yatırım Tahkimi (11 cilt)
-- [Cilt I](../md/yatirim-tahkimi-c1/00-icindekiler.md) Hukuki Çerçeve — 576 karar
-- [Cilt II](../md/yatirim-tahkimi-c2/00-icindekiler.md) Yetki — 1.152 karar
-- [Cilt III](../md/yatirim-tahkimi-c3/00-icindekiler.md) Ön Şartlar ve Kabul Edilebilirlik — 799 karar
-- [Cilt IV](../md/yatirim-tahkimi-c4/00-icindekiler.md) Yatırımın Korunmasına İlişkin Standartlar — 2.023 karar
-- [Cilt V](../md/yatirim-tahkimi-c5/00-icindekiler.md) Devletin Sorumluluğu ve Savunmaları — 274 karar
-- [Cilt VI](../md/yatirim-tahkimi-c6/00-icindekiler.md) Tazminat — 984 karar
-- [Cilt VII](../md/yatirim-tahkimi-c7/00-icindekiler.md) Yargılama Usulü — 2.062 karar
-- [Cilt VIII](../md/yatirim-tahkimi-c8/00-icindekiler.md) Avrupa Birliği Hukuku ve Yatırım Tahkimi — 312 karar
-- [Cilt IX](../md/yatirim-tahkimi-c9/00-icindekiler.md) İptal ve Diğer Kanun Yolları — 581 karar
-- [Cilt X](../md/yatirim-tahkimi-c10/00-icindekiler.md) Tanıma, Tenfiz ve Devlet Bağışıklığı — 286 karar
+- [Cilt I](../md/yatirim-tahkimi-c1/00-icindekiler.md) Hukuki Çerçeve — 587 karar
+- [Cilt II](../md/yatirim-tahkimi-c2/00-icindekiler.md) Yetki — 1.165 karar
+- [Cilt III](../md/yatirim-tahkimi-c3/00-icindekiler.md) Ön Şartlar ve Kabul Edilebilirlik — 820 karar
+- [Cilt IV](../md/yatirim-tahkimi-c4/00-icindekiler.md) Yatırımın Korunmasına İlişkin Standartlar — 2.039 karar
+- [Cilt V](../md/yatirim-tahkimi-c5/00-icindekiler.md) Devletin Sorumluluğu ve Savunmaları — 277 karar
+- [Cilt VI](../md/yatirim-tahkimi-c6/00-icindekiler.md) Tazminat — 1.000 karar
+- [Cilt VII](../md/yatirim-tahkimi-c7/00-icindekiler.md) Yargılama Usulü — 2.105 karar
+- [Cilt VIII](../md/yatirim-tahkimi-c8/00-icindekiler.md) Avrupa Birliği Hukuku ve Yatırım Tahkimi — 326 karar
+- [Cilt IX](../md/yatirim-tahkimi-c9/00-icindekiler.md) İptal ve Diğer Kanun Yolları — 599 karar
+- [Cilt X](../md/yatirim-tahkimi-c10/00-icindekiler.md) Tanıma, Tenfiz ve Devlet Bağışıklığı — 290 karar
 - [Cilt XI](../md/yatirim-tahkimi-c11/00-icindekiler.md) Türkiye'yi İlgilendiren Davalar — 27 karar
+
+### Enerji Tahkimi (7 cilt)
+- [Cilt I](../md/enerji-tahkimi-c1/00-icindekiler.md) Enerji Şartı Antlaşması: Yetki ve Usul — 483 karar
+- [Cilt II](../md/enerji-tahkimi-c2/00-icindekiler.md) Yatırımcının Korunması — 491 karar
+- [Cilt III](../md/enerji-tahkimi-c3/00-icindekiler.md) Sektörel Uyuşmazlıklar — 509 karar
+- [Cilt IV](../md/enerji-tahkimi-c4/00-icindekiler.md) Ticari Enerji Sözleşmelerinde Tahkim — 146 karar
+- [Cilt V](../md/enerji-tahkimi-c5/00-icindekiler.md) Tazminat — 411 karar
+- [Cilt VI](../md/enerji-tahkimi-c6/00-icindekiler.md) Başvurular ve Tenfiz — 505 karar
+- [Cilt VII](../md/enerji-tahkimi-c7/00-icindekiler.md) Türk Kararları — 53 karar
 
 ## Avukatlık hukuku
 

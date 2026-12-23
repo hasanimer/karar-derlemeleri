@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "23/29"
-sira: "880-896"
+sira: "904-920"
 karar_sayisi: 17
 onceki: "yatirim-tahkimi-c7.01-06-02.022.md"
 sonraki: "yatirim-tahkimi-c7.01-06-02.024.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 23/29 · sıra 880-896. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VI. YARGILAMANIN İKİYE AYRILMASI (BIFURCATION) › C. HAKEM KARARLARI · parça 23/29 · sıra 904-920. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Valores Mundiales, S.L. and Consorcio Andino, S.L. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/13/11, LAUDO (July 25, 2017) \[İspanyolca]
 

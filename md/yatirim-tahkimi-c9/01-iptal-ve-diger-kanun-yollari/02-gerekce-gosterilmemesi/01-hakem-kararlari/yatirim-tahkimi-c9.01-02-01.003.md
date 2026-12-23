@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-01"
 parca: "3/9"
-sira: "105-106"
+sira: "108-109"
 karar_sayisi: 2
 onceki: "yatirim-tahkimi-c9.01-02-01.002.md"
 sonraki: "yatirim-tahkimi-c9.01-02-01.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 3/9 · sıra 105-106. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › II. GEREKÇE GÖSTERİLMEMESİ › C. HAKEM KARARLARI · parça 3/9 · sıra 108-109. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## InfraRed Environmental Infrastructure GP Limited and others v. Kingdom of Spain, ICSID Case No. ARB/14/12, Decision on Annulment (June 10, 2022) \[İngilizce]
 

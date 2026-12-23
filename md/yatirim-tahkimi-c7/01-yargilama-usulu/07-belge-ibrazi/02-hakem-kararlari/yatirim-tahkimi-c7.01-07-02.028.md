@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "28/50"
-sira: "1240-1245"
+sira: "1267-1272"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c7.01-07-02.027.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.029.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 28/50 · sıra 1240-1245. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 28/50 · sıra 1267-1272. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Red Eagle Exploration Limited v. Republic of Colombia, ICSID Case No. ARB/18/12, Procedural Order No. 2 (January 18, 2021) \[İngilizce]
 

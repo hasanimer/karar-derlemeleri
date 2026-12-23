@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "11/11"
-sira: "306-312"
-karar_sayisi: 7
+sira: "319-326"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c8.01-03-02.010.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 11/11 · sıra 306-312. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › III. DEVLET YARDIMI KURALLARI VE MICULA › C. HAKEM KARARLARI · parça 11/11 · sıra 319-326. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Niko Resources (Bangladesh) Ltd. v. Bangladesh Petroleum Exploration & Production Company Limited ("Bapex"), ICSID Case No. ARB/10/11, Decision on Implementation of the Decision on the Payment Claim (September 14, 2015) \[İngilizce]
 
@@ -83,7 +83,7 @@ On 14 March 2000 the Prime Minister expressed the view that the provision of Sta
 
 419\. Moreover, the Czech Republic acted rather inconsistently in its overall communications with IPB and Saluka/Nomura. The MOU on which Nomura had negotiated with the Vicegovernor of the CNB in February and March 2000 was designed to lead to a mutually satisfactory solution still to be determined in detail. Before that could be achieved, however, the “Memorandum” was already aborted on the grounds that it did not specify any concrete steps that Nomura would take to address IPB’s problem. Furthermore, since mid- March 2000, the Minister of Finance had refused to meet Saluka’s/Nomura’s representatives because he had lost confidence in Nomura’s ability to develop a solution for IPB, but at the same time he kept the channel for communication formally open by appointing deputies to deal with Saluka/Nomura and IPB on the basis of a “soft mandate” off the Ministry’s premises.
 
-**Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]:**
+## Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw1346.pdf
 

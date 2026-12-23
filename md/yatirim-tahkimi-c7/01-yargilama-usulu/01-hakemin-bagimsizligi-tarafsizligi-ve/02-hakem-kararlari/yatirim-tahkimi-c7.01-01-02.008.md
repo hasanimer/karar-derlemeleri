@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "8/14"
-sira: "74-80"
-karar_sayisi: 7
+sira: "75-82"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c7.01-01-02.007.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 8/14 · sıra 74-80. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 8/14 · sıra 75-82. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Interocean Oil Development Company and Interocean Oil Exploration Company v. Federal Republic of Nigeria, ICSID Case No. ARB/13/20, Decision on the Proposal to Disqualify all Members of the Arbitral Tribunal (October 3, 2017) \[İngilizce]
 
@@ -217,7 +217,7 @@ HISTORIQUE DE LA PROCEDURE Le 21 février 2017, le Centre a transmis aux Parties
 
 40\. Les récusations demandées en l’espèce sont fondées sur l’argument selon lequel deux membres du Tribunal sont manifestement dépourvus des qualités requises par l’article 14, alinéa (1) de la Convention CIRDI. Il n’est par conséquent pas nécessaire d’examiner la récusation « pour le motif qu’\[un arbitre] ne remplissait pas les conditions fixées à la section 2 du chapitre IV pour la nomination au Tribunal arbitral. »
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/
 

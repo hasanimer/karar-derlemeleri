@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "8/22"
-sira: "725-733"
-karar_sayisi: 9
+sira: "734-744"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c2.01-08-02.007.md"
 sonraki: "yatirim-tahkimi-c2.01-08-02.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 8/22 · sıra 725-733. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VIII. DEVLETİN TAHKİME RIZASI VE TAHKİM TEKLİFİ › C. HAKEM KARARLARI · parça 8/22 · sıra 734-744. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Grenada Private Power Limited and WRB Enterprises, Inc. v. Grenada, ICSID Case No. ARB/17/13, AWARD (March 19, 2020) \[İngilizce]
 
@@ -70,7 +70,7 @@ Pursuant to Article 25 of the ICSID Convention, “\[w]hen the parties \[i.e. th
 
 224\. For these reasons, the 2019 Declarations cannot retroactively invalidate or render inapplicable the offer to arbitrate that the Claimants accepted through their request for arbitration. That being said, it remains to be seen whether, by the time of the commencement of these proceedings, Article 8 of the BIT had been overridden as a consequence of Hungary’s accession to the EU, pursuant to the conflict provisions of Article 30 of the VCLT. Pursuant to Article 31(3)(c) of the VCLT, treaties are to be interpreted in light of other rules of international law applicable between the parties. Pursuant to Article 38(1) of the ICJ Statute, this includes general principles of law; See also, Article 69(2) of the VCLT. c.Do the EU Treaties preclude the application of Article 8 of the BIT?
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 
@@ -147,7 +147,7 @@ DS21438_En.pdf
 
 573\. Concerning the first of these assumptions – the arbitration clause was not procured by corruption - the Tribunals found in their Decision on Jurisdiction that the arbitration clauses in the Agreements were proposed by Petrobangla. This has not been denied since then. Indeed, the Claimant has presented further argument and evidence to support the conclusion that the arbitration clauses were proposed by the Respondents and were not affected by the alleged corruption: From the beginning of the discussions concerning the JVA, the Parties were in agreement that any dispute was to be referred to ICSID arbitration. \[…] The record thus establishes that the Parties at all relevant points were agreed that any disputes under the JVA and the GPSA should be submitted to ICSID arbitration. Indeed, the record shows that it was the Respondent that proposed to consent to ICSID arbitration, based on their own models of the relevant agreements. The record further contains not the slightest suggestion that the consent to ICSID arbitration was affected by corruption.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

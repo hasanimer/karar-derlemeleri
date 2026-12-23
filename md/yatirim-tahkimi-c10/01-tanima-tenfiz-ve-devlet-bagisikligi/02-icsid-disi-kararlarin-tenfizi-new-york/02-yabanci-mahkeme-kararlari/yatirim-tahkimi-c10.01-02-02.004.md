@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-02-02"
 parca: "4/7"
-sira: "70-86"
+sira: "71-87"
 karar_sayisi: 17
 onceki: "yatirim-tahkimi-c10.01-02-02.003.md"
 sonraki: "yatirim-tahkimi-c10.01-02-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › B. YABANCI MAHKEME KARARLARI · parça 4/7 · sıra 70-86. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › B. YABANCI MAHKEME KARARLARI · parça 4/7 · sıra 71-87. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Tethyan Copper Company Pty Limited v. Islamic Republic of Pakistan, United States District Court for the District of Columbia, No. 1:19-cv-02424, Memorandum Opinion (March 10, 2022) \[İngilizce]
 

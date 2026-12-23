@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "7/10"
-sira: "50-61"
+sira: "52-63"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c9.01-01-02.006.md"
 sonraki: "yatirim-tahkimi-c9.01-01-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 7/10 · sıra 50-61. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 7/10 · sıra 52-63. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Venezuela Holdings B.V. and others v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/27, Decision on Annulment (March 9, 2017) \[İngilizce]
 

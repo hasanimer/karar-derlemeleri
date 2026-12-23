@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "3/13"
-sira: "45-50"
-karar_sayisi: 6
+sira: "45-51"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c8.01-01-02.002.md"
 sonraki: "yatirim-tahkimi-c8.01-01-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 3/13 · sıra 45-50. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › I. AB İÇİ İKİLİ YATIRIM ANTLAŞMALARI VE ACHMEA KARARI › C. HAKEM KARARLARI · parça 3/13 · sıra 45-51. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## DCM Energy GmbH & Co. Solar 1 KG and others v. Kingdom of Spain, ICSID Case No. ARB/17/41, Decision on Jurisdiction, Liability and Quantum Principles (September 30, 2024) \[İngilizce]
 
@@ -70,7 +70,7 @@ DS20989_En.pdf
 
 61\. On 21 March 2018, Romania submitted the judgment of the Court of Justice of the European Union (“CJEU”) in Case C-284/16 Slowakische Republik v. Achmea BV (the “Achmea Judgment”), which had been issued on 6 March 2018. Romania requested that the Tribunal reconsider its bifurcation decision in PO6 and “order a bifurcation of the proceedings on the specific consequences of the \[Achmea Judgment] for purposes of jurisdiction.” In its response of 10 April 10 2018, Nova objected to this request. The Tribunal addressed the issue in Procedural Order No. 11 of 20 April 2018, granting Romania’s request in part. Specifically, the Tribunal ordered that accelerated briefing of the consequences of the Achmea Judgment would proceed in parallel with the main briefing schedule.
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, award to Antin (May 30, 2024) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, award to Antin (May 30, 2024) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw1826832.pdf
 

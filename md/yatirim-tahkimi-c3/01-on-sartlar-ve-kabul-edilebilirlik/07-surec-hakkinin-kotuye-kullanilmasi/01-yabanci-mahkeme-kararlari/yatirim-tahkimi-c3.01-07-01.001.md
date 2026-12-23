@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-07-01"
 parca: "1/1"
-sira: "486-501"
+sira: "505-520"
 karar_sayisi: 16
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VII. SÜREÇ HAKKININ KÖTÜYE KULLANILMASI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 486-501. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VII. SÜREÇ HAKKININ KÖTÜYE KULLANILMASI › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 505-520. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yukos Capital Limited v. The Russian Federation, High Court of Justice of England and Wales (Commercial Court), \[2026] EWHC 1918 (Comm), Judgment (July 8, 2026) \[İngilizce]
 

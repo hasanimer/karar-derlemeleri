@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "5/5"
-sira: "574-581"
+sira: "592-599"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c9.01-09-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › C. HAKEM KARARLARI · parça 5/5 · sıra 574-581. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › IX. ICSID DIŞI HAKEM KARARLARININ ULUSAL MAHKEMELERDE İPTALİ › C. HAKEM KARARLARI · parça 5/5 · sıra 592-599. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Impregilo S.p.A. v. Argentine Republic, ICSID Case No. ARB/07/17, Concurring and Dissenting Opinion of Professor Brigitte Stern (June 21, 2011) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-01"
 parca: "4/6"
-sira: "226-235"
+sira: "233-242"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-04-01.003.md"
 sonraki: "yatirim-tahkimi-c3.01-04-01.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 4/6 · sıra 226-235. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 4/6 · sıra 233-242. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Detroit International Bridge Company v. Government of Canada, PCA Case No. 2012- 25, Award on Jurisdiction (April 2, 2015) \[İngilizce]
 

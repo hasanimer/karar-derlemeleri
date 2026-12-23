@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "41/50"
-sira: "1394-1406"
+sira: "1424-1436"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-07-02.040.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.042.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 41/50 · sıra 1394-1406. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 41/50 · sıra 1424-1436. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mobil Investments Canada Inc. v. Canada, ICSID Case No. ARB/15/6, Procedural Order No. 3 on the Production of Documents (February 10, 2016) \[İngilizce]
 

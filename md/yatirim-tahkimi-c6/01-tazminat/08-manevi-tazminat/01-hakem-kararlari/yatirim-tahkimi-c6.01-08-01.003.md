@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-01"
 parca: "3/3"
-sira: "773-781"
+sira: "785-793"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c6.01-08-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VIII. MANEVİ TAZMİNAT › C. HAKEM KARARLARI · parça 3/3 · sıra 773-781. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VIII. MANEVİ TAZMİNAT › C. HAKEM KARARLARI · parça 3/3 · sıra 785-793. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Adel A Hamadi Al Tamimi v. Sultanate of Oman, ICSID Case No. ARB/11/33, Award (November 3, 2015) \[İngilizce]
 

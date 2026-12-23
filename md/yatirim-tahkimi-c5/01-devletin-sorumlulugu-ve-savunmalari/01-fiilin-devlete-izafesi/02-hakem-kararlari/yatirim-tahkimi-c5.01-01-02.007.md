@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "7/12"
-sira: "52-61"
+sira: "53-62"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c5.01-01-02.006.md"
 sonraki: "yatirim-tahkimi-c5.01-01-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › I. FİİLİN DEVLETE İZAFESİ › C. HAKEM KARARLARI · parça 7/12 · sıra 52-61. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › I. FİİLİN DEVLETE İZAFESİ › C. HAKEM KARARLARI · parça 7/12 · sıra 53-62. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Kristian Almås and Geir Almås v. The Republic of Poland, PCA Case No. 2015-13, Award (June 27, 2016) \[İngilizce]
 

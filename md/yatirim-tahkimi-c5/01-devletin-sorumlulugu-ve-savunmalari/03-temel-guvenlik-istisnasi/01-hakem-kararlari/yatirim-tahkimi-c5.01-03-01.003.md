@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-01"
 parca: "3/4"
-sira: "146-151"
+sira: "147-152"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c5.01-03-01.002.md"
 sonraki: "yatirim-tahkimi-c5.01-03-01.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › III. TEMEL GÜVENLİK İSTİSNASI › C. HAKEM KARARLARI · parça 3/4 · sıra 146-151. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › III. TEMEL GÜVENLİK İSTİSNASI › C. HAKEM KARARLARI · parça 3/4 · sıra 147-152. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Angel Samuel Seda and others v. Republic of Colombia, ICSID Case No. ARB/19/6, Procedural Order No. 4 and dissenting opinion by arbitrator Hugo Perezcano Díaz (August 13, 2021) \[İngilizce]
 

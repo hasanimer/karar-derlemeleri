@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-17-01"
 parca: "1/1"
-sira: "2011-2013"
+sira: "2027-2029"
 karar_sayisi: 3
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVII. TRANSFER SERBESTİSİ › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 2011-2013. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVII. TRANSFER SERBESTİSİ › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 2027-2029. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## JSC Commercial Bank Privatbank v. Igor Valeryevich Kolomoisky and others, High Court of Justice of England and Wales (Chancery Division), \[2025] EWHC 1987 (Ch), Judgment (July 30, 2025) \[İngilizce]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "2/7"
-sira: "267-278"
-karar_sayisi: 12
+sira: "275-287"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c9.01-05-02.001.md"
 sonraki: "yatirim-tahkimi-c9.01-05-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 2/7 · sıra 267-278. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 2/7 · sıra 275-287. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Edmond Khudyan and Arin Capital & Investment Corp. v. Republic of Armenia, ICSID Case No. ARB/17/36, Decision on Annulment (excerpts) (July 21, 2023) \[İngilizce]
 
@@ -150,7 +150,7 @@ DS17681_Sp.pdf
 
 23\. El Comité observa que junto con su Réplica, Guatemala presentó la solicitud de continuidad de la suspensión de la ejecución en ese caso (REA-91) para probar que pagó ese laudo en forma voluntaria y que tiene una política general de cumplimiento de los laudos de inversión. TECO desea ahora presentar un Documento Nuevo en respuesta a esta cuestión.
 
-**Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]:**
+## Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C8193/
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "18/21"
-sira: "139-147"
+sira: "140-148"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c4.01-01-02.017.md"
 sonraki: "yatirim-tahkimi-c4.01-01-02.019.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 18/21 · sıra 139-147. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 18/21 · sıra 140-148. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Glamis Gold, Ltd. v. United States of America, NAFTA/UNCITRAL, Award (June 8, 2009) \[İngilizce]
 

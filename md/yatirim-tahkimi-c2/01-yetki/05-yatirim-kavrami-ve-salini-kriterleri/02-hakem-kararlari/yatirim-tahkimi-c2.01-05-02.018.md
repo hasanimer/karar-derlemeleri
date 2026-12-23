@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "18/18"
-sira: "447-449"
-karar_sayisi: 3
+sira: "453-456"
+karar_sayisi: 4
 onceki: "yatirim-tahkimi-c2.01-05-02.017.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 18/18 · sıra 447-449. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 18/18 · sıra 453-456. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Salini Costruttori S.p.A. and Italstrade S.p.A. v. Kingdom of Morocco, ICSID Case No. ARB/00/4, Decision on Jurisdiction (July 23, 2001) \[İngilizce]
 
@@ -37,7 +37,7 @@ ICSID Review, Foreign Investment Law Journal, vol. 14, n° 2, 1999, p. 308.), th
 
 58\. Consequently, the Tribunal considers that the contract concluded between ADM and the Italian companies constitutes an investment pursuant to Articles 1 and 8 of the Bilateral Treaty concluded between the Kingdom of Morocco and Italy on July 18, 1990 as well as Article 25 of the Washington Convention. b) On the grounds for the claims …
 
-**Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]:**
+## Mme Aurélia Antonietti Représentants de la Demanderesse M. Johannes Halonen Président ABCI Investments N.V. v. M. le Prof. Patrick Juillard Professeur Emérite à l’Université Paris 1 Panthéon Sorbonne Représentants de la Défenderesse M. Abdelkader Zhioua, Décision sur la compétence (June 26, 1969) \[Fransızca]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw1346.pdf
 

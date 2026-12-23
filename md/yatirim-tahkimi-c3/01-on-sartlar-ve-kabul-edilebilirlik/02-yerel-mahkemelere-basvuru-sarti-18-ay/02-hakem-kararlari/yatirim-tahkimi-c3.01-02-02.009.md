@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "9/9"
-sira: "154-160"
+sira: "160-166"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c3.01-02-02.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 9/9 · sıra 154-160. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › II. YEREL MAHKEMELERE BAŞVURU ŞARTI (18 AY KURALI) › C. HAKEM KARARLARI · parça 9/9 · sıra 160-166. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Gas Natural SDG, S.A. v. The Argentine Republic, ICSID Case No. ARB/03/10, Decision of the Tribunal on Preliminary Questions on Jurisdiction (June 17, 2005) \[İngilizce]
 

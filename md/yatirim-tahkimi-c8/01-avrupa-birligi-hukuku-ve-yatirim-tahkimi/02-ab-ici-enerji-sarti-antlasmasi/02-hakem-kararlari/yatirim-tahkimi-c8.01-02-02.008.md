@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "8/8"
-sira: "198-206"
+sira: "205-213"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c8.01-02-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › C. HAKEM KARARLARI · parça 8/8 · sıra 198-206. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › C. HAKEM KARARLARI · parça 8/8 · sıra 205-213. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain, ICSID Case No. ARB/14/1, AWARD (May 16, 2018) \[İngilizce]
 

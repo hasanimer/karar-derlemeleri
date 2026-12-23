@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "6/6"
-sira: "270-275"
+sira: "275-280"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c2.01-03-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 6/6 · sıra 270-275. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 6/6 · sıra 275-280. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mercuria Energy Group Limited v. Republic of Poland, SCC Case No. V 096/2008, Award on Jurisdiction (December 17, 2009) \[İngilizce]
 

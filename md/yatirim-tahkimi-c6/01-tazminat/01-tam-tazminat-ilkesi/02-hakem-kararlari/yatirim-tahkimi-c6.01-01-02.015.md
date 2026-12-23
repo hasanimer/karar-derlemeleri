@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "15/15"
-sira: "127-131"
+sira: "128-132"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c6.01-01-02.014.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › I. TAM TAZMİNAT İLKESİ › C. HAKEM KARARLARI · parça 15/15 · sıra 127-131. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › I. TAM TAZMİNAT İLKESİ › C. HAKEM KARARLARI · parça 15/15 · sıra 128-132. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Inceysa Vallisoletana, S.L. v. Republic of El Salvador, ICSID Case No. ARB/03/26, Award (English translation) (August 2, 2006) \[İngilizce]
 

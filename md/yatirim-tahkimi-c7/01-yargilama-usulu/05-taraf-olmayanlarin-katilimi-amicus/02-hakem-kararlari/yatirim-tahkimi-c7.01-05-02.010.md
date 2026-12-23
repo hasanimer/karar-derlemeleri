@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "10/15"
-sira: "567-579"
+sira: "589-601"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-05-02.009.md"
 sonraki: "yatirim-tahkimi-c7.01-05-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 10/15 · sıra 567-579. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 10/15 · sıra 589-601. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on Jurisdiction and Admissibility (April 19, 2021) \[İngilizce]
 

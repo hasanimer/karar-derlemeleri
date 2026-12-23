@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "9/15"
-sira: "560-566"
-karar_sayisi: 7
+sira: "580-588"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-05-02.008.md"
 sonraki: "yatirim-tahkimi-c7.01-05-02.010.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 9/15 · sıra 560-566. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 9/15 · sıra 580-588. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Angel Samuel Seda and others v. Republic of Colombia, ICSID Case No. ARB/19/6, Procedural Order No. 7 (December 1, 2021) \[İngilizce]
 
@@ -74,7 +74,7 @@ DS16921_En.pdf
 
 54\. On 24 July 2015, the European Commission (“EC”) filed an Application for Leave to Intervene as a Non-Disputing Party pursuant to ICSID Arbitration Rule 37(2) (“EC Application”). On that same date, the Tribunal invited the Parties to submit their observations on the EC Application; Respondent filed its observations on the EC Application on 30 July 2015, and Claimants filed their observations on 31 July 2015.
 
-**ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]:**
+## ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/180296.pdf
 
@@ -149,7 +149,7 @@ DS16746_Sp.pdf
 
 10\. En consecuencia, el Tribunal Arbitral rechaza la solicitud de la Demandada y mantiene el calendario establecido en la Resolución Procesal No. 14. En nombre del Tribunal, \[Firmado] \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Profesor Diego P. Fernández Arroyo Presidente del Tribunal Fecha: 4 de agosto de 2021 Sede del arbitraje: Toronto, Canadá
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

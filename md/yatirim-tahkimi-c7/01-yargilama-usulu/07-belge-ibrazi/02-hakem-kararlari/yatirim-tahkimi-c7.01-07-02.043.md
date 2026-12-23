@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "43/50"
-sira: "1415-1428"
+sira: "1445-1458"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-07-02.042.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.044.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 43/50 · sıra 1415-1428. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 43/50 · sıra 1445-1458. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Lone Pine Resources Inc. v. Canada, ICSID Case No. UNCT/15/2, Procedural Order on Two Disputed Issues (February 6, 2015) \[İngilizce]
 

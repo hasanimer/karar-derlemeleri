@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "17/18"
-sira: "436-446"
+sira: "442-452"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c2.01-05-02.016.md"
 sonraki: "yatirim-tahkimi-c2.01-05-02.018.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 17/18 · sıra 436-446. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 17/18 · sıra 442-452. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Pan American Energy LLC and BP Argentina Exploration Company v. Argentine Republic, ICSID Case No. ARB/03/13, Decision on preliminary objections (July 27, 2006) \[İngilizce]
 

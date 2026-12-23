@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-01"
 parca: "2/3"
-sira: "766-772"
-karar_sayisi: 7
+sira: "777-784"
+karar_sayisi: 8
 onceki: "yatirim-tahkimi-c6.01-08-01.001.md"
 sonraki: "yatirim-tahkimi-c6.01-08-01.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VIII. MANEVİ TAZMİNAT › C. HAKEM KARARLARI · parça 2/3 · sıra 766-772. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › VIII. MANEVİ TAZMİNAT › C. HAKEM KARARLARI · parça 2/3 · sıra 777-784. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Award (Redacted) (May 18, 2022) \[İngilizce]
 
@@ -121,7 +121,7 @@ If not, before which court or tribunal should this reparation be requested, assu
 
 998\. The Claimants reject the Respondent’s contention that this Tribunal does not have jurisdiction over the moral damages claim on the ground that the claim is not arbitrable under Kazakh law. The Respondent is confusing personal injury, on the one hand (which the Claimants are not claiming), and moral damages arising out of the investment, on the other hand. The Claimants’ request for moral damages is arbitrable because it is made in a dispute arising out of property rights and relating to a property, namely CIOC. The question of whether a legal entity can claim moral damages is not governed by Kazakh law, but by international law, which recognizes that legal entities can recover such damages (Claimants’ First Post-Hearing Brief, paras. 519-524; Claimants’ Reply Post-Hearing Brief, para. 330).
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Mémoire en Duplique de la République de Guinée (redacted per PO 10) (March 31, 2017) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/
 

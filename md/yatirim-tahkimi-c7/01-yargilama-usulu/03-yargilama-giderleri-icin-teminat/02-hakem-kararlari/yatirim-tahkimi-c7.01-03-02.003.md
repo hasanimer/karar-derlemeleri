@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "3/5"
-sira: "405-413"
+sira: "425-433"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-03-02.002.md"
 sonraki: "yatirim-tahkimi-c7.01-03-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › III. YARGILAMA GİDERLERİ İÇİN TEMİNAT › C. HAKEM KARARLARI · parça 3/5 · sıra 405-413. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › III. YARGILAMA GİDERLERİ İÇİN TEMİNAT › C. HAKEM KARARLARI · parça 3/5 · sıra 425-433. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Orlandini-Agreda y Compañía Minera Orlandini Ltda. c. Estado Plurinacional de Bolivia, Caso CPA No. 2018-39, Procedural Order No. 15 (November 12, 2021) \[İngilizce]
 

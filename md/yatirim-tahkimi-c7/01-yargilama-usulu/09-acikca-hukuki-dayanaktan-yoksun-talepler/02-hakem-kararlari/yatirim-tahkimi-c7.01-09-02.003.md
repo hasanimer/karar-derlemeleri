@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "3/4"
-sira: "1699-1714"
+sira: "1735-1750"
 karar_sayisi: 16
 onceki: "yatirim-tahkimi-c7.01-09-02.002.md"
 sonraki: "yatirim-tahkimi-c7.01-09-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IX. AÇIKÇA HUKUKİ DAYANAKTAN YOKSUN TALEPLER (KURAL 41(5)) › C. HAKEM KARARLARI · parça 3/4 · sıra 1699-1714. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IX. AÇIKÇA HUKUKİ DAYANAKTAN YOKSUN TALEPLER (KURAL 41(5)) › C. HAKEM KARARLARI · parça 3/4 · sıra 1735-1750. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mainstream Renewable Power Ltd and others v. Federal Republic of Germany, ICSID Case No. ARB/21/26, Procedural Order No. 3 (June 7, 2022) \[İngilizce]
 

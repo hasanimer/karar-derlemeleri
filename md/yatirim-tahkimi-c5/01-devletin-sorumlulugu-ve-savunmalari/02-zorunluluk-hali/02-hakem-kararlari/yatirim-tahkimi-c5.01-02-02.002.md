@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "2/4"
-sira: "115-122"
+sira: "116-123"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c5.01-02-02.001.md"
 sonraki: "yatirim-tahkimi-c5.01-02-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › II. ZORUNLULUK HÂLİ › C. HAKEM KARARLARI · parça 2/4 · sıra 115-122. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › II. ZORUNLULUK HÂLİ › C. HAKEM KARARLARI · parça 2/4 · sıra 116-123. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Signed Award with Concurring and Dissenting Opinions (November 22, 2018) \[İngilizce]
 

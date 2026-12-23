@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "5/8"
-sira: "179-183"
-karar_sayisi: 5
+sira: "184-190"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c8.01-02-02.004.md"
 sonraki: "yatirim-tahkimi-c8.01-02-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wNqWCyfExAhLVaLBZferS2DbYS18aheu/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › C. HAKEM KARARLARI · parça 5/8 · sıra 179-183. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VIII" › §8. AVRUPA BİRLİĞİ HUKUKU VE YATIRIM TAHKİMİ › II. AB İÇİ ENERJİ ŞARTI ANTLAŞMASI UYUŞMAZLIKLARI VE KOMSTROY KARARI › C. HAKEM KARARLARI · parça 5/8 · sıra 184-190. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Sevilla Beheer B.V. and others v. Kingdom of Spain, ICSID Case No. ARB/16/27, Decision on jurisdiction, liability and the principles of quantum (February 11, 2022) \[İngilizce]
 
@@ -68,7 +68,7 @@ Komstroy is irrelevant to its interpretation, is not binding upon this Tribunal 
 16\. In any event, even the above arguments were unsuccessful, the Claimants contend that Komstroy would remain irrelevant for the following reasons: a. In the event of a conflict (here between the ECT and the EU treaties according to the CJEU), Article 16 of the ECT applies and “the more favorable provision to the investor provides the relevant legal rule.”43 The Claimants emphasize that “no ECT tribunal has ever concluded that a less favorable rule of EU law with respect to dispute resolution could or would survive an application of ECT Article 16.”44 This conflict scenario has already been considered by the Tribunal and the Tribunal’s 39 DSG Claimants’ Response, ¶ 10. 40 DSG Claimants’ Response, ¶ 11. 41 DSG Claimants’ Response, ¶ 12. 42 DSG Claimants’ Response, ¶ 14. 43 DSG Claimants’ Response, ¶ 17. 44 DSG Claimants’ Response, ¶ 18. The Claimants cite SolEs Badajoz GmbH v. Kingdom of Spain (ICSID Case No. ARB/15/38), Award, 31 July 2019 (CL-216), ¶¶ 247-250; Masdar Solar & Wind Cooperatief U.A. v. Kingdom of Spain (ICSID Case No. ARB/14/1), Award, 16 May 2018 (CL-207), ¶ 332; Vattenfall AB et al. v. Federal Republic of Germany (ICSID Case No.
 ARB/12/12), Decision on the Achmea Issue, 31 August 2018 (CL-204), ¶¶ 202, 229. 8 finding that Article 16 ensures the exercise of its jurisdiction is res judicata.45 Komstroy does not even address Article 16 of the ECT.46 b. The tribunal in RREEF v Spain was faced with an almost identical question and, on the basis of Articles 26 and 16 of the ECT, rejected Spain’s attempt to rely on the Achmea decision to request that the tribunal reconsider its decision on the intra-EU jurisdictional objection.47 The Claimants suggest that this Tribunal should take the same approach.48 c. Lastly, leaving aside Article 16 of the ECT, the Claimants argue that “Komstroy still would remain irrelevant to this particular dispute because this Tribunal’s jurisdiction was established at the date the arbitration was commenced, which is March 19, 2015.”49 …
 
-**ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]:**
+## ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/180296.pdf
 
@@ -96,7 +96,7 @@ Claimants contend that Spain is wrong in arguing that Article 25 of the ECT expr
 support from the Eiser tribunal, Claimants dismiss Spain’s position that no disconnection clause is indeed necessary because of the “complete harmonisation” between the ECT and the EU.259 Claimants note that: (i) disconnection clauses have been widely used by the EU even before the ECT was negotiated; (ii) when no disconnection clause exists, a multilateral treaty applies between all the Contracting Parties; (iii) despite the EU’s experience with disconnection clauses, the ECT does not contain such clause for their inter se relationships, and therefore, it is unequivocal that the ECT applies to intra- EU disputes; and (iv) the tribunals in PV Investors, Masdar, and Electrabel have dismissed the proposition of an implicit disconnection clause contained in the ECT.260 Finally, Claimants note that the ECT must be interpreted in good faith. In that sense, there would have to be an express exclusion by the ECT Contracting Parties that would indicate a limit on intra-EU disputes.261 251 Cl. Rejoinder on Jurisdiction, ¶ 33. 252 Cl. Rejoinder on Jurisdiction, ¶ 33. 253 Cl. Reply, ¶ 61. 254 Cl. Reply, ¶ 61. 255 Cl. Reply, ¶ 62. 256 Cl. Reply, ¶ 62. 257 Cl. Reply, ¶ 62. 258 Cl. Reply, ¶ 63.
 259 Cl. Reply, ¶ 63; CL-029, Eiser Infrastructure Limited and Energía Solar Luxembourg S.à r.l. v. The Kingdom of Spain, ICSID Case No. ARB/13/36, Award, 4 May 2017, ¶ 201. 260 Cl. Reply, ¶¶ 64-71; CL-154, PV Investors v. Spain, PCA Case No. 2012-14, Preliminary Award on Jurisdiction, 13 October 2014, ¶ 183; CL-139, Masdar Solar & Wind Cooperatief U.A. v. The Kingdom of Spain, ICSID Case No. ARB/14/1, Final Award, 16 May 2018, ¶¶ 310-313; and CL-031, Electrabel S.A. v. The Republic of Hungary, ICSID Case No. ARB/07/19, Decision on Jurisdiction, Applicable Law and Liability, 30 November 2012, ¶ 5.37. 261 Cl. Reply, ¶ 72. ICSID Case No. ARB/16/18 Decision on Jurisdiction, Liability and Directions on Quantum …
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

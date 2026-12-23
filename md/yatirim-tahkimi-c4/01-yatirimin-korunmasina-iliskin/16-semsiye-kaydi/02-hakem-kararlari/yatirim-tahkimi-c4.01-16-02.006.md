@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-16-02"
 parca: "6/13"
-sira: "1941-1946"
-karar_sayisi: 6
+sira: "1956-1962"
+karar_sayisi: 7
 onceki: "yatirim-tahkimi-c4.01-16-02.005.md"
 sonraki: "yatirim-tahkimi-c4.01-16-02.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › C. HAKEM KARARLARI · parça 6/13 · sıra 1941-1946. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XVI. ŞEMSİYE KAYDI › C. HAKEM KARARLARI · parça 6/13 · sıra 1956-1962. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Ortiz Construcciones y Proyectos S.A. v. République Algérienne Démocratique et Populaire, Affaire CIRDI ARB/17/1, Sentence (April 29, 2020) \[Fransızca]
 
@@ -86,7 +86,7 @@ Cette question est en tout état de cause dénuée de pertinence en l’espèce 
 
 372\. Le Tribunal estime enfin, à titre tout aussi surabondant, que même à supposer (quod non) que la clause de respect des engagements puisse être susceptible de s’appliquer à des engagements contractuels souscrits par Algérie Télécom, elle resterait en l’espèce inefficace en raison de l’existence dans la Convention de Partenariat d’une clause d’arbitrage soumettant tout litige relatif à ce contrat à un arbitrage administré par la Chambre de Commerce et d’Industrie d’Alger606.
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 

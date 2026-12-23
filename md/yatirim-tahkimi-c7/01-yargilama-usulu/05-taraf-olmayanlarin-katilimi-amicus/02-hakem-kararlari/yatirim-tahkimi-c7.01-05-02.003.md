@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "3/15"
-sira: "492-501"
+sira: "512-521"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-05-02.002.md"
 sonraki: "yatirim-tahkimi-c7.01-05-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 3/15 · sıra 492-501. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › V. TARAF OLMAYANLARIN KATILIMI (AMICUS CURIAE) › C. HAKEM KARARLARI · parça 3/15 · sıra 512-521. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Klesch Group Holdings Limited, Klesch Refining Denmark A/S and Kalundborg Refinery A/S v. Kingdom of Denmark, ICSID Case No. ARB/23/48, Procedural Order No. 5 (December 18, 2025) \[İngilizce]
 

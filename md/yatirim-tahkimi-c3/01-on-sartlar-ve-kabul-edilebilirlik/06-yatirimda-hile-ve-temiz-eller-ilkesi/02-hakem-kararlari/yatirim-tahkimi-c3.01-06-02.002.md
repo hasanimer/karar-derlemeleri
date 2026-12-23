@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-06-02"
 parca: "2/8"
-sira: "438-444"
+sira: "455-461"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c3.01-06-02.001.md"
 sonraki: "yatirim-tahkimi-c3.01-06-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › C. HAKEM KARARLARI · parça 2/8 · sıra 438-444. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VI. YATIRIMDA HİLE VE TEMİZ ELLER İLKESİ › C. HAKEM KARARLARI · parça 2/8 · sıra 455-461. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Sea Search-Armada, LLC v. The Republic of Colombia, PCA Case No. 2023-37, Decisión sobre las Objeciones Preliminares de la Demandada al amparo del artículo 10.20.5 del TPA entre Colombia y los Estados Unidos de Amér (February 16, 2024) \[İspanyolca]
 

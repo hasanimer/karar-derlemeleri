@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "5/5"
-sira: "333-340"
+sira: "334-341"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-03-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › III. SÜRÜNEN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 5/5 · sıra 333-340. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › III. SÜRÜNEN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 5/5 · sıra 334-341. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Impregilo S.p.A. v. Argentine Republic, ICSID Case No. ARB/07/17, Concurring and Dissenting Opinion of Judge Charles N. Brower (June 21, 2011) \[İngilizce]
 

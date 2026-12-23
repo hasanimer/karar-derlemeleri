@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "7/18"
-sira: "350-356"
+sira: "356-362"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c2.01-05-02.006.md"
 sonraki: "yatirim-tahkimi-c2.01-05-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 7/18 · sıra 350-356. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 7/18 · sıra 356-362. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Standard Chartered Bank (Hong Kong) Limited v. United Republic of Tanzania, ICSID Case No. ARB/15/41, Award of the Tribunal (October 11, 2019) \[İngilizce]
 

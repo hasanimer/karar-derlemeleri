@@ -9,8 +9,8 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-07-01"
 parca: "2/2"
-sira: "992-1003"
-karar_sayisi: 12
+sira: "1016-1028"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c7.01-07-01.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › B. YABANCI MAHKEME KARARLARI · parça 2/2 · sıra 992-1003. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › B. YABANCI MAHKEME KARARLARI · parça 2/2 · sıra 1016-1028. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Republic of Ecuador, et al v. Douglas Mackay, et al, United States Court of Appeals for the Ninth Circuit, No. 12-15572, Opinion (January 31, 2014) \[İngilizce]
 
@@ -131,7 +131,7 @@ This distinction is perhaps best understood through an illustrative example. Con
 been hired or commissioned by the public figure to write a book extolling his virtues and rebutting his critics. Smith unquestionably presents a stronger claim of entitlement to the press privilege (which is not to say the privilege might not be overcome, depending on the circumstances). Jones, who was commissioned to write a book promoting a particular point of view regardless of what her investigations may reveal, either possesses no privilege at all or, if she possesses the privilege, holds one that is weaker and more easily overcome.4 The privilege is designed to support the press in its valuable public service of seeking out and revealing truthful information. An undertaking to publish matter in order to promote the interests of another, regardless of justification, does not serve the same public interest, regardless of whether the resultant work may prove to be one of high quality. It is not the policy of the law to exempt such undertakings from the obligation to produce information relevant to a dispute before a court of law. Applying these principles here, we believe that the district court’s findings adequately justified its denial of the press privilege.
 Although the court did not explicitly state a finding that Berlinger failed to show his independence, its findings that (1) Donziger “solicited Berlinger to create a documentary of the litigation from the perspective of his clients,” and (2) “Berlinger concededly removed at least one scene from the final version of Crude at their direction,” essentially assert that conclusion. It was reasonable for the court to conclude on the basis of these findings that Berlinger’s claim of privilege was overcome.
 
-**In Re: Application To Issue A Subpoena for the Taking of A Deposition and the Production of Documents for Use in A Foreign Proceeding, United States District Court for the District of Columbia, No. 1:10-mc-00370, Memorandum Opinion (October 20, 2010) \[İngilizce]:**
+## In Re: Application To Issue A Subpoena for the Taking of A Deposition and the Production of Documents for Use in A Foreign Proceeding, United States District Court for the District of Columbia, No. 1:10-mc-00370, Memorandum Opinion (October 20, 2010) \[İngilizce]
 
 Kararın tam metni: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_10-mc-
 

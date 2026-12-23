@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "21/34"
-sira: "1931-1942"
+sira: "1969-1980"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-10-02.020.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.022.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 21/34 · sıra 1931-1942. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 21/34 · sıra 1969-1980. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Elliott Associates, L.P. v. Republic of Korea, PCA Case No. 2018-51, Procedural Order No. 16 (August 7, 2020) \[İngilizce]
 

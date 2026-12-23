@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "7/16"
-sira: "311-320"
-karar_sayisi: 10
+sira: "320-330"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c3.01-05-02.006.md"
 sonraki: "yatirim-tahkimi-c3.01-05-02.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 7/16 · sıra 311-320. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 7/16 · sıra 320-330. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Lao Holdings N.V. v. Lao People’s Democratic Republic, ICSID Case No. ARB(AF)/12/6, Award (August 6, 2019) \[İngilizce]
 
@@ -96,7 +96,7 @@ But it is clear from the evidence now in the record that Niko, either directly o
 
 1431\. The Tribunals have examined the different facets of the corruption, as alleged by the Respondents, considering the Parties’ submissions and the evidence adduced in support thereof. 10.1Corruption “in kind” - the Canadian conviction (Toyota Landcruiser and travel expenses)
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

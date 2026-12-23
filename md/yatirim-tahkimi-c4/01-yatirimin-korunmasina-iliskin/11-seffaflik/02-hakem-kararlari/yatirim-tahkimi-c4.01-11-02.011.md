@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-11-02"
 parca: "11/19"
-sira: "1405-1414"
+sira: "1414-1423"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c4.01-11-02.010.md"
 sonraki: "yatirim-tahkimi-c4.01-11-02.012.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 11/19 · sıra 1405-1414. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XI. ŞEFFAFLIK › C. HAKEM KARARLARI · parça 11/19 · sıra 1414-1423. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Daniel W. Kappes and Kappes, Cassiday & Associates v. Republic of Guatemala, ICSID Case No. ARB/18/43, Procedural Order No. 7 (June 21, 2021) \[İngilizce]
 

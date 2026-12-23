@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "7/13"
-sira: "481-488"
+sira: "485-492"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c6.01-05-02.006.md"
 sonraki: "yatirim-tahkimi-c6.01-05-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 7/13 · sıra 481-488. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › V. DEĞERLEME TARİHİ › C. HAKEM KARARLARI · parça 7/13 · sıra 485-492. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Lion Mexico Consolidated L.P. v. United Mexican States, ICSID Case No. ARB(AF)/15/2, Award of the Tribunal (September 20, 2021) \[İngilizce]
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "10/14"
-sira: "90-93"
-karar_sayisi: 4
+sira: "95-100"
+karar_sayisi: 6
 onceki: "yatirim-tahkimi-c7.01-01-02.009.md"
 sonraki: "yatirim-tahkimi-c7.01-01-02.011.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 10/14 · sıra 90-93. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › I. HAKEMİN BAĞIMSIZLIĞI, TARAFSIZLIĞI VE REDDİ › C. HAKEM KARARLARI · parça 10/14 · sıra 95-100. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## İçkale İnşaat Limited Şirketi v. Turkmenistan, ICSID Case No. ARB/10/24, Award (March 8, 2016) \[İngilizce]
 
@@ -97,7 +97,7 @@ Aunque la misma UBS hubiese hecho la inversión en EDF, los Profesores Park y Re
 
 149\. Por último, los Profesores Park y Remón evaluaron si la omisión por parte de la Profesora Kaufmann-Kohler de informar acerca de su cargo como directora de UBS fue en sí causal suficiente de recusación. Concluyeron que no: Decisión sobre Recusación, párrs. 79-81. Decisión sobre Recusación, párr. 82. Decisión sobre Recusación, párr. 83. Decisión sobre Recusación, párr. 87. Decisión sobre Recusación, párr. 93. Decisión sobre Recusación, párr. 96. 56 Con respecto al supuesto incumplimiento del deber de informar, no podemos aceptar que esa omisión de dar a conocer que se es miembro del Directorio implique manifiesta falta de confianza en cuanto a la imparcialidad de criterio, que es el estándar que debe aplicarse en la presente recusación. Sea cual fuere el nivel de información que pueda requerir el Convenio del CIADI, la omisión de dar a conocer a las partes que se es integrante del Directorio no alcanza ese plano.
 
-**ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify L. Yves Fortier, Q.C., Arbitrator (December 15, 2015) \[İngilizce]:**
+## ConocoPhillips Petrozuata B.V., ConocoPhillips Hamaca B.V. and ConocoPhillips Gulf of Paria B.V. v. Bolivarian Republic of Venezuela, ICSID Case No. ARB/07/30, Decision on the Proposal to Disqualify L. Yves Fortier, Q.C., Arbitrator (December 15, 2015) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C259/DC7092_En.pdf
 
@@ -123,3 +123,43 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 14\. Proposal for Disqualification: On 21 December 2007, Electrabel filed a proposal for the disqualification of Professor ... as a member of the Tribunal. On 28 December 2007, Hungary filed observations on Electrabel’s proposal. On 1 January 2008, ICSID forwarded to the Parties and the Tribunal written comments by Professor ... made by letter dated 28 December 2007. Electrabel filed comments on Hungary’s observations on 8 January 2008; and Hungary filed further observations on Electrabel’s proposal on 14 January 2008. After considering these several written submissions, Electrabel’s proposal was rejected by the two other members of the Tribunal on 25 February 2008 in the form of a reasoned decision sent to the Parties.
 
 15\. No further proposal was made by any Party to disqualify any member of the Tribunal. (4)
+
+## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Decision on the Proposal to Disqualify Teresa Cheng (August 26, 2015) \[İngilizce]
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC6612_En.pdf
+
+19\. The Respondent stated that it understands that the timetable established to consider the disqualification proposal was based on the late disclosure by Ms. ... of her relationship with the law firm representing Total in the present annulment proceeding. Nevertheless, Respondent asked the majority of the Committee to take the necessary time to consider and decide this delicate issue that affects the integrity of the proceedings, and even to evaluate the postponement of the hearing on annulment fixed for September 1 and 2, 2015. a.Grounds for the Disqualification Proposal and Application of the Procedure under the ICSID Convention to the disqualification of a member of the ad hoc Committee …
+
+…
+
+22\. Argentina emphasizes that, contrary to Claimant’s statements, the Disqualification Proposal was not filed for any tactical or dilatory reasons, but as a result of Ms. ... disclosures. The submission of disqualification proposals is not an exclusive practice of the Argentine Republic in the context of investment arbitration. Disqualification proposals submitted by Respondent have been based upon justified grounds, in such a way that in one of those cases the proposal was accepted and in the other the arbitrator resigned. Argentina also refers to the case of EDF International S.A., SAUR Internacional S.A. and León Participaciones Argentinas S.A. v. Argentine Republic, an annulment committee of which Ms. ... is also a member and in which the existence of a conflict of interest affecting one of the arbitrators of the tribunal has been extensively discussed.
+
+…
+
+89\. Second, it must be remembered that the procedure for disqualification is intended to ensure that arbitrators preserve the qualities of independence and impartiality not only at the time of appointment but throughout the proceeding.
+
+90\. Article 57 of the ICSID Convention is clear in stating that disqualification may be proposed when there is a manifest lack of the qualities required by paragraph (1) of Article 14. Therefore, it could not be argued that the drafters of the Convention only wanted to allow the procedure to be applicable to the disqualification of arbitrators and not annulment committee members, insofar as the latter must meet the same qualifications that the disqualification process seeks to protect. The majority of the Committee also notes that because there are no other proceedings in the ICSID system to disqualify annulment committees members, the existing procedure referred to in Articles 57, 58 and 14(1) of the ICSID Convention and Arbitration Rule 9 should apply.
+
+91\. Based on the above reasons, the majority of the Committee considers that there is indeed a procedure in the ICSID Convention that allows it to consider and decide the Disqualification Proposal filed by Argentina against Teresa Cheng and that the procedure is the same one as specified for the disqualification of arbitrators.
+
+### *Asıl metin (İspanyolca*)
+
+Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC6612_Sp.pdf
+
+19\. La Demandada manifestó que entiende que el calendario establecido para atender la propuesta de recusación se debe a la tardía revelación por parte de la Señora ... de sus relaciones con el estudio jurídico que representa a Total en el presente procedimiento de anulación. Sin embargo, la Demandada solicitó a la mayoría del Comité que tomara el tiempo necesario para considerar y decidir esta delicada cuestión que afecta la integridad del procedimiento, inclusive al punto de evaluar la postergación de la audiencia de anulación fijada para el 1 y 2 de septiembre de 2015. a.Las motivaciones de la Propuesta de Recusación y la Aplicación del Procedimiento del Convenio CIADI a la recusación de un miembro de comité ad hoc
+
+…
+
+22\. Argentina es enfática en afirmar que, contrario a lo alegado por la Demandante, la Propuesta de Recusación no obedece a ninguna finalidad táctica o dilatoria, sino que se refiere a la declaración de la Señora .... La presentación de propuestas de recusación no es una práctica exclusiva de la República Argentina en el contexto del arbitraje de inversión. Las propuestas que ha presentado la Demandada se han basado en motivos justificados, de modo que en uno de esos casos dicha propuesta fue aceptada y en otro el árbitro renunció. Argentina se refiere también al caso EDF International S.A., SAUR Internacional S.A. y León Participaciones Argentinas S.A. c. República Argentina, comité de anulación del que también hace parte la Señora ... y en el que se ha discutido extensamente la existencia de un conflicto de interés de uno de los árbitros del tribunal.
+
+…
+
+89\. En segundo lugar, debe recordarse que el procedimiento de recusación está previsto para garantizar que los árbitros preserven las cualidades de independencia e imparcialidad no solamente al momento de su designación sino a lo largo del proceso.
+
+…
+
+90\. El Artículo 57 del Convenio CIADI es claro al señalar que la propuesta de recusación se presentará por una carencia manifiesta de las cualidades exigidas por el apartado (1) del Artículo 14. Por lo tanto, no podría afirmarse que los redactores del Convenio tan sólo quisieron permitir que el procedimiento fuere aplicable a la recusación de árbitros y no a la de los integrantes de comités de anulación, en tanto que éstos últimos deben cumplir con las mismas calidades que el proceso de recusación busca proteger. La mayoría del Comité observa además que al no existir otro procedimiento en el sistema CIADI para recusar a miembros de comités de anulación, debe aplicarse el procedimiento existente al que se refieren los Artículos 57, 58 y 14(1) del Convenio CIADI y la Regla de Arbitraje 9.
+
+…
+
+91\. Por todo lo anterior, la mayoría del Comité considera que sí existe un procedimiento en el Convenio CIADI que le permita conocer y decidir sobre la Propuesta de Recusación contra Teresa Cheng formulada por Argentina y que el procedimiento es el mismo señalado para la recusación de los árbitros.

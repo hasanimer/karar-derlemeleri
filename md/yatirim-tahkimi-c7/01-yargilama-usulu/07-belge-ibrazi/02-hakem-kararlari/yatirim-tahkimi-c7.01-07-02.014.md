@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "14/50"
-sira: "1110-1119"
+sira: "1136-1145"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-07-02.013.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.015.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 14/50 · sıra 1110-1119. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 14/50 · sıra 1136-1145. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Coeur Mining, Inc. v. United Mexican States, ICSID Case No. UNCT/22/1, Procedural Order No. 8 (October 29, 2024) \[İngilizce]
 

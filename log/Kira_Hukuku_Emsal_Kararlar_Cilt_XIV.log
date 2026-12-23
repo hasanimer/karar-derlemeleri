@@ -1,0 +1,52 @@
+Dosya        : Kira_Hukuku_Emsal_Kararlar_Cilt_XIV.pdf
+Sayfa        : 297 (incelenen: 3–297) | Üretici: LibreOffice 24.2 | Başlık: Kira Hukukuna İlişkin Emsal Kararlar - Cilt XIV
+Metin        : sayfa başına ortanca 3327 karakter; yalnız görselden oluşan sayfa: 0/295
+Yer imi      : 6 (ilki s. 3: DOKUZUNCU BÖLÜM: 2886 SAYILI DEVLET İHALE KANUNU’N)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×295
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: DOKUZUNCU BÖLÜM: 2886 SAYILI DEVLET İHALE
+      13b → 2 [yer imi] |      5 | s.3: §1. 2886 SAYILI DEVLET İHALE KANUNU’NA GÖRE KİRAYA
+      12b → 3 [yer imi] |      3 | s.3: KİRA SÜRESİ SONUNDA 2886 SAYILI KANUN’UN 75. MADDESİ UYARINC
+    11.5b → 4 |    736 | s.3: Yargıtay 3. HD 2025/778 K.:
+Paragraf     : satır sonu boşluk %93, sağ kenara dayanan %94 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kira_Hukuku_Emsal_Kararlar_Cilt_XIV/Kira_Hukuku_Emsal_Kararlar_Cilt_XIV.md (1.1 MB)
+Sayfa aralığı: 3–297
+Başlıklar    : h1: 1, h2: 3, h3: 2, h4: 736 | paragraf: 744 | liste maddesi: 0 | aralıktaki yer imi: 6
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 295, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×295
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–297
+Karakter (boşluksuz) : PDF 860759 | MD 860758
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 295 satır / 3436 karakter
+  üst/altbilgi: 'Sayfa # / #'×295
+PDF'te olup MD'de olmayan : 1 yer, 1 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+  EKSİK [1] …meninyenilendiğiintibaınınuyan▶-
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0001
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+19	3	KONU	0	KİRA SÜRESİ SONUNDA 2886 SAYILI KANUN’UN 75. MADDESİ UYARINCA MÜLKİ AMİRCE TAHLİYE VE TBK m. 339/2 HÜKMÜNÜN UYGULANMAMASI
+31	3	KONU	6	DİĞER KARARLAR
+=== yapi
+kod: kira-v8-c14
+KONU: 6  KUNYE: 736  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 733
+dosya: 30  bayt: 1111946  en büyük dosya: 42152
+tür: bam=52  danistay=2  yargitay=682
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 7 değişiklik, 5 kayıt

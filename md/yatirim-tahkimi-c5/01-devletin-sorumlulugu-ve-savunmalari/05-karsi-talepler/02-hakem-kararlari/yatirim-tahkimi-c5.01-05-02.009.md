@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "9/9"
-sira: "272-274"
-karar_sayisi: 3
+sira: "274-277"
+karar_sayisi: 4
 onceki: "yatirim-tahkimi-c5.01-05-02.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1bb_hSdKXAqdOTI5S1gA4glPFd76Y_Xdw/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 9/9 · sıra 272-274. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt V" › §5. DEVLETİN SORUMLULUĞU VE SAVUNMALARI › V. KARŞI TALEPLER › C. HAKEM KARARLARI · parça 9/9 · sıra 274-277. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Amco Asia Corporation and others v. Republic of Indonesia, ICSID Case No. ARB/81/1, Decision on Jurisdiction (May 10, 1988) \[İngilizce]
 
@@ -41,7 +41,7 @@ While agreeing that the new Tribunal must check that any new claims arise direct
 
 130\. Article 46 provides: 137. The Secretary General of ICSID has registered, on May 21 1987 and June "Except as the parties otherwise agree, the Tribunal shall, if requested by a 24 1987, two requests from Amco and Indonesia respectively, for the resubmission party, determine any incidental or additional claims or counterclaims arising of the dispute under Article 52(6) of the Convention. directly out of the subject matter of the dispute provided that they are within 138. In its Resubmission Request and in its Submissions of January 14 1988 on the scope of the consent of the parries and are otherwise within the jurisdiction of the Centre." the jurisdiction of this Tribunal, Indonesia has described itself as a Claimant, specifying in the latter document certain causes of action. Brief oral argument was …
 
-**Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]:**
+## Klöckner Industrie-Anlagen GmbH and others v. United Republic of Cameroon and Société Camerounaise des Engrais, ICSID Case No. ARB/81/2, Decision of the ad hoc Committee (English unofficial translation from the French original) (May 3, 1985) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C127/
 

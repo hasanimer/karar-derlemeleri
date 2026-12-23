@@ -1,0 +1,49 @@
+Dosya        : Kira_Hukuku_Emsal_Kararlar_Cilt_XVI.pdf
+Sayfa        : 440 (incelenen: 3–440) | Üretici: LibreOffice 24.2 | Başlık: Kira Hukukuna İlişkin Emsal Kararlar - Cilt XVI
+Metin        : sayfa başına ortanca 3458 karakter; yalnız görselden oluşan sayfa: 0/438
+Yer imi      : 6 (ilki s. 3: ON BİRİNCİ BÖLÜM: FİNANSAL KİRALAMA)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×438
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: ON BİRİNCİ BÖLÜM: FİNANSAL KİRALAMA
+      13b → 2 [yer imi] |      5 | s.3: §1. FİNANSAL KİRALAMA SÖZLEŞMESİ
+    11.5b → 3 |    954 | s.3: Yargıtay HGK 2022/1648 K.:
+Paragraf     : satır sonu boşluk %94, sağ kenara dayanan %94 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kira_Hukuku_Emsal_Kararlar_Cilt_XVI/Kira_Hukuku_Emsal_Kararlar_Cilt_XVI.md (1.6 MB)
+Sayfa aralığı: 3–440
+Başlıklar    : h1: 1, h2: 5, h3: 954 | paragraf: 1007 | liste maddesi: 0 | aralıktaki yer imi: 6
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 438, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×438
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–440
+Karakter (boşluksuz) : PDF 1320963 | MD 1320963
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 438 satır / 5152 karakter
+  üst/altbilgi: 'Sayfa # / #'×438
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kira-v8-c16
+KONU: 6  KUNYE: 954  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 914
+dosya: 44  bayt: 1686383  en büyük dosya: 40733
+tür: aym=1  bam=583  yargitay=370
+bayrak: karar_no_yok=2
+KVKK maskesi (ek/maske.tsv): 15 değişiklik, 11 kayıt

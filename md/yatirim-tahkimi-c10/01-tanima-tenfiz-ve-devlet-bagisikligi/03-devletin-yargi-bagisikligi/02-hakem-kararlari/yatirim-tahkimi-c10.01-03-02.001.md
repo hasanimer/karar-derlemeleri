@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "1/2"
-sira: "258-272"
-karar_sayisi: 15
+sira: "260-275"
+karar_sayisi: 16
 sonraki: "yatirim-tahkimi-c10.01-03-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Tesw6aGdYVvsp2RaoOMJgrvzq0lS_iT-/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › C. HAKEM KARARLARI · parça 1/2 · sıra 258-272. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › III. DEVLETİN YARGI BAĞIŞIKLIĞI › C. HAKEM KARARLARI · parça 1/2 · sıra 260-275. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Sevilla Beheer and others v. Spain, Petition to Enforce Arbitral Award and Annulment Costs (May 20, 2026) \[İngilizce]
 
@@ -104,7 +104,7 @@ DS18437_En.pdf
 
 59\. As a preliminary remark, the Tribunal notes that the jurisdiction of any arbitral tribunal should be based on the clear and unambiguous consent of both parties to have their dispute resolved by arbitration. This applies, in particular, in investment disputes where one of the parties is a sovereign State, which generally enjoys jurisdictional immunity from being sued in any kind of proceedings outside of its own State courts. Only where a State has waived its jurisdictional immunity by expressing its consent to have a dispute resolved by international arbitration in a clear and unambiguous manner does an arbitral tribunal have jurisdiction to decide on that dispute. The Tribunal will bear this in mind when conducting (ICSID Case No. ADM/21/1) AWARD its interpretation of the scope of the arbitration clause pursuant to Article 31 (and, if necessary, Article 32) of the Vienna Convention. The Ordinary Meaning of the Arbitration Clause in Article 13(3) of the Treaty …
 
-**HIGH Court of Australia Kiefel CJ Gageler, Gordon, Edelman, Steward, Gleeson and Jagot JJ Kingdom of Spain v. INFRASTRUCTURE SERVICES LUXEMBOURG S.À.R.L. & ANOR Kingdom of Spain v Infrastructure Services Luxembourg S.à.r.l., \[2023] HCA 11, ORDER (November 10, 2022) \[İngilizce]:**
+## HIGH Court of Australia Kiefel CJ Gageler, Gordon, Edelman, Steward, Gleeson and Jagot JJ Kingdom of Spain v. INFRASTRUCTURE SERVICES LUXEMBOURG S.À.R.L. & ANOR Kingdom of Spain v Infrastructure Services Luxembourg S.à.r.l., \[2023] HCA 11, ORDER (November 10, 2022) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw171352.pdf
 

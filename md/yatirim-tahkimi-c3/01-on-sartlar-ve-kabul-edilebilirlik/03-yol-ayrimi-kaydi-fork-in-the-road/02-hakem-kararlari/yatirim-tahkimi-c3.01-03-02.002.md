@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "2/4"
-sira: "174-184"
+sira: "180-190"
 karar_sayisi: 11
 onceki: "yatirim-tahkimi-c3.01-03-02.001.md"
 sonraki: "yatirim-tahkimi-c3.01-03-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › III. YOL AYRIMI KAYDI (FORK IN THE ROAD) › C. HAKEM KARARLARI · parça 2/4 · sıra 174-184. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › III. YOL AYRIMI KAYDI (FORK IN THE ROAD) › C. HAKEM KARARLARI · parça 2/4 · sıra 180-190. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Suffolk (Mauritius) Limited, Mansfield (Mauritius) Limited and Silver Point Mauritius v. Portuguese Republic, ICSID Case No. ARB/22/28, Procedural Order No. 3 (March 1, 2024) \[İngilizce]
 

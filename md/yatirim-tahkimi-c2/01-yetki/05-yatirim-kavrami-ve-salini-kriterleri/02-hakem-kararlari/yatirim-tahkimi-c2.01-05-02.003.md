@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "3/18"
-sira: "322-327"
+sira: "327-332"
 karar_sayisi: 6
 onceki: "yatirim-tahkimi-c2.01-05-02.002.md"
 sonraki: "yatirim-tahkimi-c2.01-05-02.004.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 3/18 · sıra 322-327. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › V. YATIRIM KAVRAMI VE SALINI KRİTERLERİ › C. HAKEM KARARLARI · parça 3/18 · sıra 327-332. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Webuild S.p.A. (formerly Salini Impregilo S.p.A.) v. Argentine Republic, ICSID Case No. ARB/15/39, Award of the Tribunal (April 28, 2025) \[İngilizce]
 

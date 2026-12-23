@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "3/7"
-sira: "279-290"
-karar_sayisi: 12
+sira: "288-302"
+karar_sayisi: 15
 onceki: "yatirim-tahkimi-c9.01-05-02.002.md"
 sonraki: "yatirim-tahkimi-c9.01-05-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 3/7 · sıra 279-290. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › V. İCRANIN DURDURULMASI › C. HAKEM KARARLARI · parça 3/7 · sıra 288-302. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## 9REN Holding S.à r.l. v. Kingdom of Spain, ICSID Case No. ARB/15/15, Procedural Order No. 2 (Decision on the Stay of Enforcement of the Award) (November 19, 2021) \[İngilizce]
 
@@ -62,7 +62,7 @@ DS16786_Sp.pdf
 
 17\. El 28 de abril de 2020, el Comité emitió la Resolución Procesal No. 1 en la que se dejó constancia de los acuerdos de las Partes y de las decisiones del Comité sobre cuestiones procesales. La Resolución Procesal No. 1 dispuso, inter alia, que las Reglas de Arbitraje aplicables serían aquellas en vigor desde el 10 de abril de 2006, que los idiomas del procedimiento serían español e inglés, y que el lugar del procedimiento sería Washington D.C., Estados Unidos de América. En lo que respecta a la Solicitud de Suspensión, la Resolución Procesal No. 1 estableció lo siguiente: Las Partes acordaron que las Demandadas en Anulación no se opondrían a la solicitud de una suspensión de la ejecución del Laudo planteada por la Solicitante a cambio de un cronograma acelerado en el Anexo A. El Comité considera que las circunstancias del caso exigen que la ejecución se suspenda de conformidad con el Artículo 52(5) del Convenio del CIADI, y por consiguiente, decide mantener la suspensión de la ejecución que se había instaurado de manera provisional conforme a la segunda oración del Artículo 52(5). \[Traducción del Comité]
 
-**Albaniabeg Ambient Sh.p.k, M. Angelo Novelli and Costruzioni S.r.l. v. Republic of Albania, ICSID Case No. ARB/14/26, Decision on the applicants’ request for the continuation of the provisional stay of enforcement of the award (August 10, 2021) \[İngilizce]:**
+## Albaniabeg Ambient Sh.p.k, M. Angelo Novelli and Costruzioni S.r.l. v. Republic of Albania, ICSID Case No. ARB/14/26, Decision on the applicants’ request for the continuation of the provisional stay of enforcement of the award (August 10, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw170017.pdf
 
@@ -81,7 +81,7 @@ An ICSID award is immediately payable by the award debtor, irrespective of wheth
 Though there is no jurisprudence on the exact test to be applied,17 ICSID case law indicates a strict approach which requires “the existence of particularized circumstances of an unusually acute nature that would flow from termination of the provisional stay, and in the Committee’s judgment, therefore require its continuation”.18 As demonstrated by the Hydro ICSID Case, a non-trivial risk of non-recoupment is insufficient.19 In that case, Albania suffered total losses estimated at almost EUR 1 billion and short-term recovery needs were estimated at approximately EUR 545 million.20 In submitting that the same approach should be applied in this case the Respondent argues that, though the Hydro ICSID annulment decision is not binding on this Committee, the Stay Application was brought by one of the companies which was a party to the Hydro ICSID case and “the people of Albania might well wonder what is going on if this Committee applies to the question before it a materially different test that was more favourable to the applicants and less favourable to Albania, when Albania has been refused a stay when it had placed before the committee evidence of funding difficulties there.”21 16
 Rebuttal Opposition, paras. 2.2-2.4; RLA-0148 Sempra Energy International v Argentine Republic, ICSID Case No. ARB/02/16, Decision on the Argentine Republic’s Request for a Continued Stay of Enforcement of the Award (Rule 54 of the ICSID Arbitration Rules), 5 March 2009 (“Sempra Energy v. Argentina”), para. 27; RLA-0146 Infrastructure Services Luxembourg S.a.r.l. and Energia Termosolar B.V. v Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on the Continuation of the Provisional Stay of Enforcement of the Award, 21 October 2019, (“Infrastructure Services v. Spain”), para. 67. 17 Tr. P. 35:13-35:15 (Mr ...). 18 C-0156, Hydro S.r.l. and others v. Republic of Albania, ICSID Case No. ARB/15/28, Decision on the Stay of Enforcement of the Award, 13 March 2020, para. 101. 19 Ibid, para. 134. 20 Tr. P. 34:15-34:19 (Mr ...). 21 Tr. Pp. 35:13-36:1 (Mr ...).
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 
@@ -91,7 +91,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 33\. On 21 October 2019, the Committee issued its Decision on the Continuation of the Provisional Stay of Enforcement of the Award. The Committee decided that the stay of enforcement should not be continued.
 
-**ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the continuation of the provisional stay of enforcement of the award (July 9, 2021) \[İngilizce]:**
+## ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the continuation of the provisional stay of enforcement of the award (July 9, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/180295.pdf
 

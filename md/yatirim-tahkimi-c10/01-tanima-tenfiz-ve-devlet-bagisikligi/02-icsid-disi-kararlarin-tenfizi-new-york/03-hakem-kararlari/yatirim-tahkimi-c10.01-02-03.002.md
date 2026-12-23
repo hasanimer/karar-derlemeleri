@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-03"
 parca: "2/2"
-sira: "125-134"
+sira: "126-135"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c10.01-02-03.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Tesw6aGdYVvsp2RaoOMJgrvzq0lS_iT-/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › C. HAKEM KARARLARI · parça 2/2 · sıra 125-134. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › C. HAKEM KARARLARI · parça 2/2 · sıra 126-135. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Antoine Abou Lahoud and Leila Bounafeh-Abou Lahoud v. Democratic Republic of the Congo, ICSID Case No. ARB/10/4, Decision on the Continuation of the Stay of Enforcement of the Award (September 30, 2014) \[Fransızca]
 

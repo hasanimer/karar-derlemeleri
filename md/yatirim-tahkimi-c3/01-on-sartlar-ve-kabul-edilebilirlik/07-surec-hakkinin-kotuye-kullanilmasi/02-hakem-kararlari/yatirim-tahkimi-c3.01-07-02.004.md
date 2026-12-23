@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "4/11"
-sira: "530-536"
+sira: "549-555"
 karar_sayisi: 7
 onceki: "yatirim-tahkimi-c3.01-07-02.003.md"
 sonraki: "yatirim-tahkimi-c3.01-07-02.005.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VII. SÜREÇ HAKKININ KÖTÜYE KULLANILMASI › C. HAKEM KARARLARI · parça 4/11 · sıra 530-536. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › VII. SÜREÇ HAKKININ KÖTÜYE KULLANILMASI › C. HAKEM KARARLARI · parça 4/11 · sıra 549-555. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Jak Sukyas v. Romania, Partial Award on Jurisdiction (November 6, 2024) \[İngilizce]
 

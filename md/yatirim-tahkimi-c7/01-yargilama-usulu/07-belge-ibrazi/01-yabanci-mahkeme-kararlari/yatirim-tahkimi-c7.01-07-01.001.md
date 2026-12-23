@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-07-01"
 parca: "1/2"
-sira: "974-991"
+sira: "998-1015"
 karar_sayisi: 18
 sonraki: "yatirim-tahkimi-c7.01-07-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › B. YABANCI MAHKEME KARARLARI · parça 1/2 · sıra 974-991. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › B. YABANCI MAHKEME KARARLARI · parça 1/2 · sıra 998-1015. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## The Kingdom of Bahrain v. Shehabi and another, Supreme Court of the United Kingdom, \[2026] UKSC 25, Judgment (July 27, 2026) \[İngilizce]
 

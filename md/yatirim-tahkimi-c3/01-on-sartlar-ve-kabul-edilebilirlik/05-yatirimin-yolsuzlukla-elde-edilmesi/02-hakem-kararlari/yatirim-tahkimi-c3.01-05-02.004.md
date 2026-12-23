@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-05-02"
 parca: "4/16"
-sira: "295-302"
-karar_sayisi: 8
+sira: "303-311"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c3.01-05-02.003.md"
 sonraki: "yatirim-tahkimi-c3.01-05-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 4/16 · sıra 295-302. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › V. YATIRIMIN YOLSUZLUKLA ELDE EDİLMESİ › C. HAKEM KARARLARI · parça 4/16 · sıra 303-311. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Glencore International A.G. and C.I. Prodeco S.A. v. Republic of Colombia, ICSID Case No. ARB/16/6, Decision on Annulment (September 22, 2021) \[İngilizce]
 
@@ -165,7 +165,7 @@ DS21444_En.pdf
 730\. The Respondents argued that the contractual choice of law in Article 13 of the JVA did not extend to the limitation of action and that in “international arbitration, tribunals typically do not apply municipal law to prescription, even when municipal law governs the issues on the merits”. The Respondents also argued that, “\[e]ven if these Tribunals were to look to Bangladeshi law as guidance in determining a prescription period”, the limitation periods would not apply, as such periods applied only to the Niko’s Counter-Memorial on the Corruption Claim, footnote 327. Niko’s Counter-Memorial on the Corruption Claim, paragraph 318. Niko’s Counter-Memorial on the Corruption Claim, paragraph 319. B. Cheng, General Principles of Law as Applied by International Courts and Tribunals, (1987), CLA-121, at 373, quoted at Niko’s Counter-Memorial on the Corruption Claim, 11 January 2017, paragraph 322, referring also to several judgments of the International Court of Justice. ... on Corruption, 22 February 2017, paragraph 207.
 Amended Respondents’ Reply on Corruption, paragraph 209. institution of legal action but not to a defence; and, so they argued, their reliance on corruption was a defence leading to the nullity of the agreements with Niko.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on Heads of Recoverable Loss (May 18, 2021) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

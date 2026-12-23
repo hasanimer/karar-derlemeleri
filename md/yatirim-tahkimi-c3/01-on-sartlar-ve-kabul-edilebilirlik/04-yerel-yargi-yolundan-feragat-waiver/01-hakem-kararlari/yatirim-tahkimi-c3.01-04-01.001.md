@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-01"
 parca: "1/6"
-sira: "200-204"
-karar_sayisi: 5
+sira: "206-211"
+karar_sayisi: 6
 sonraki: "yatirim-tahkimi-c3.01-04-01.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 1/6 · sıra 200-204. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › IV. YEREL YARGI YOLUNDAN FERAGAT (WAIVER) › C. HAKEM KARARLARI · parça 1/6 · sıra 206-211. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Cyrus Capital Partners, L.P. and Contrarian Capital Management, LLC v. United Mexican States, ICSID Case No. ARB/23/33, Award (July 30, 2026) \[İngilizce]
 
@@ -125,7 +125,7 @@ DS20978_Sp.pdf
 
 91\. Por consiguiente, el Tribunal concluye que, ya sea que las excepciones de la Demandada se examinen por separado o en su conjunto, la bifurcación no conduciría a un procedimiento más eficiente. VI.
 
-**Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]:**
+## Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "2/4"
-sira: "1691-1698"
-karar_sayisi: 8
+sira: "1726-1734"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-09-02.001.md"
 sonraki: "yatirim-tahkimi-c7.01-09-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IX. AÇIKÇA HUKUKİ DAYANAKTAN YOKSUN TALEPLER (KURAL 41(5)) › C. HAKEM KARARLARI · parça 2/4 · sıra 1691-1698. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › IX. AÇIKÇA HUKUKİ DAYANAKTAN YOKSUN TALEPLER (KURAL 41(5)) › C. HAKEM KARARLARI · parça 2/4 · sıra 1726-1734. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Eurohold Bulgaria AD and Euroins Insurance Group AD v. Romania, ICSID Case No. ARB/24/18, Procedural Order No. 3 (April 25, 2025) \[İngilizce]
 
@@ -33,7 +33,7 @@ DS20798_En.pdf
 
 24\. The Tribunal considers that the NDP Application cannot satisfy the requirements of these provisions. Rule 41 establishes an expedited procedure to address a claim that is said to be manifestly without legal merit. This is a threshold contention that the claim advanced is so utterly lacking in legal merit that it should be summarily dismissed before it even gets to an objection to jurisdiction or other challenge to competence. It is a summary procedure subject to tight pleading and decision-making constraints. While the Tribunal does not shut the door to the possibility of non-disputing party submissions in Rule 41 procedures, the expedited nature of Rule 41 proceedings requires that special attention is given, and rigour attached, to the requirements of Rule 67(2)–(7). Failing this, Rule 41 procedures would risk becoming an inequitable or tactical conduit for preliminary objections, requiring a claimant to establish a definitive basis to proceed in an expedited and truncated procedure.
 
-**Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]:**
+## Honduras Próspera Inc., St. John’s Bay Development Company LLC, and Próspera Arbitration Center LLC v. Republic of Honduras, ICSID Case No. ARB/23/2, Decision on Preliminary Objections Under Article 10.20.5 of CAFTA-DR (February 26, 2025) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/
 

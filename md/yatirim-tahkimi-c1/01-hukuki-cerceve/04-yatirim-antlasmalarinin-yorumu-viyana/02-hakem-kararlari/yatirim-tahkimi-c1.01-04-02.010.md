@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "10/31"
-sira: "137-148"
-karar_sayisi: 12
+sira: "138-150"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c1.01-04-02.009.md"
 sonraki: "yatirim-tahkimi-c1.01-04-02.011.md"
 kaynak_pdf: "https://drive.google.com/file/d/1hHvLzE0zOpfCu3iBltAtdbHzATrCSiyU/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 10/31 · sıra 137-148. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt I" › §1. HUKUKİ ÇERÇEVE › IV. YATIRIM ANTLAŞMALARININ YORUMU (VİYANA SÖZLEŞMESİ m. 31-32) › C. HAKEM KARARLARI · parça 10/31 · sıra 138-150. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Case No: CL-2021-000362, JUDGMENT (May 24, 2023) \[İngilizce]
 
@@ -158,7 +158,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 221\. The Vattenfall tribunal further held that: “When States enter into international legal obligations under a multilateral treaty, pacta sunt servanda and good faith require that the terms of that treaty have a single consistent meaning. States parties to a multilateral treaty are entitled to assume that the treaty means what it says, and that all States parties will be bound by the same terms. It cannot be the case that the same words in the same treaty provision have a different meaning depending on the legal obligations entered into by one State or another and depending on the parties to a particular dispute. The need for coherence, and for a single unified interpretation of each treaty provision, is reflected in the priority given to the text of the treaty itself over other contextual elements under Article 31 VCLT.”198 194 Id., ¶ 132. 195 Id., ¶ 133. 196 Id., ¶ 146, citing Electrabel v. Hungary, ¶ 4.120. 197 Id., ¶ 155. 198 Id., ¶ 156. Case 1:19-cv-01871-TSC Document 45-1 Filed 12/01/22 Page 61 of 99 …
 
-**HIGH Court of Australia Kiefel CJ Gageler, Gordon, Edelman, Steward, Gleeson and Jagot JJ Kingdom of Spain v. INFRASTRUCTURE SERVICES LUXEMBOURG S.À.R.L. & ANOR Kingdom of Spain v Infrastructure Services Luxembourg S.à.r.l., \[2023] HCA 11, ORDER (November 10, 2022) \[İngilizce]:**
+## HIGH Court of Australia Kiefel CJ Gageler, Gordon, Edelman, Steward, Gleeson and Jagot JJ Kingdom of Spain v. INFRASTRUCTURE SERVICES LUXEMBOURG S.À.R.L. & ANOR Kingdom of Spain v Infrastructure Services Luxembourg S.à.r.l., \[2023] HCA 11, ORDER (November 10, 2022) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw171352.pdf
 

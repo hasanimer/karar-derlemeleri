@@ -1,0 +1,351 @@
+---
+derleme: "CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt II"
+kod: cisg-c2
+surum: "Güncel Cilt II"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+alan: "Borçlar ve sözleşmeler"
+sayfa: 1603
+karar_sayisi: 1742
+dosya_sayisi: 395
+kaynak_pdf: "https://drive.google.com/file/d/1NFrvG_dx4IBgDuJTRmfhVD-jHYWZk_aO/view"
+paylasim: "https://x.com/hakandimdik/status/2135623631602417807"
+surum_tarihi: "2026-12-23"
+dogrulama: "tam eşleşme"
+durum: "guncel"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt II: YABANCI MAHKEME KARARLARI
+
+> Av. Hakan Dimdik, "CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (Güncel) — Cilt II (Güncel Cilt II)" · 1.603 sayfa · 1.742 karar · 395 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+[Derlemenin ana dizini](00-icindekiler.md). Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanın `sonraki` alanındadır. Bağlantısız başlıkların kendi kararı yoktur, kararlar alt başlıklarındadır.
+
+- YABANCI MAHKEME KARARLARI — alt başlıklarıyla 1.742 karar · 395 dosya
+  - I. UYGULAMA ALANI (CISG m. 1-5) — alt başlıklarıyla 481 karar · 51 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/01-abd/cisg-c2.01-01-01.001.md) — 135 karar · 7 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/02-almanya/cisg-c2.01-01-02.001.md) — 141 karar · 9 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/03-arjantin/cisg-c2.01-01-03.001.md) — 22 karar · 2 dosya
+    - [4. Avrupa Birliği](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/04-avrupa-birligi/cisg-c2.01-01-04.001.md) — 2 karar · 1 dosya
+    - [5. Avustralya](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/05-avustralya/cisg-c2.01-01-05.001.md) — 8 karar · 1 dosya
+    - [6. Avusturya](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/06-avusturya/cisg-c2.01-01-06.001.md) — 38 karar · 3 dosya
+    - [7. Belçika](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/07-belcika/cisg-c2.01-01-07.001.md) — 5 karar · 1 dosya
+    - [8. Birleşik Krallık](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/08-birlesik-krallik/cisg-c2.01-01-08.001.md) — 2 karar · 1 dosya
+    - [9. Çek Cumhuriyeti](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/09-cek-cumhuriyeti/cisg-c2.01-01-09.001.md) — 1 karar · 1 dosya
+    - [10. Çin](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/10-cin/cisg-c2.01-01-10.001.md) — 6 karar · 1 dosya
+    - [11. Estonya](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/11-estonya/cisg-c2.01-01-11.001.md) — 1 karar · 1 dosya
+    - [12. Finlandiya](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/12-finlandiya/cisg-c2.01-01-12.001.md) — 5 karar · 1 dosya
+    - [13. Fransa](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/13-fransa/cisg-c2.01-01-13.001.md) — 7 karar · 1 dosya
+    - [14. Hollanda](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/14-hollanda/cisg-c2.01-01-14.001.md) — 3 karar · 1 dosya
+    - [15. İspanya](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/15-ispanya/cisg-c2.01-01-15.001.md) — 10 karar · 1 dosya
+    - [16. İsveç](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/16-isvec/cisg-c2.01-01-16.001.md) — 1 karar · 1 dosya
+    - [17. İsviçre](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/17-isvicre/cisg-c2.01-01-17.001.md) — 64 karar · 4 dosya
+    - [18. İtalya](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/18-italya/cisg-c2.01-01-18.001.md) — 2 karar · 1 dosya
+    - [19. Kanada](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/19-kanada/cisg-c2.01-01-19.001.md) — 5 karar · 1 dosya
+    - [20. Küba](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/20-kuba/cisg-c2.01-01-20.001.md) — 1 karar · 1 dosya
+    - [21. Macaristan](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/21-macaristan/cisg-c2.01-01-21.001.md) — 1 karar · 1 dosya
+    - [22. Meksika](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/22-meksika/cisg-c2.01-01-22.001.md) — 3 karar · 1 dosya
+    - [23. Norveç](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/23-norvec/cisg-c2.01-01-23.001.md) — 1 karar · 1 dosya
+    - [24. Özbekistan](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/24-ozbekistan/cisg-c2.01-01-24.001.md) — 1 karar · 1 dosya
+    - [25. Peru](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/25-peru/cisg-c2.01-01-25.001.md) — 1 karar · 1 dosya
+    - [26. Sırbistan](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/26-sirbistan/cisg-c2.01-01-26.001.md) — 2 karar · 1 dosya
+    - [27. Sırbistan-Karadağ](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/27-sirbistan-karadag/cisg-c2.01-01-27.001.md) — 1 karar · 1 dosya
+    - [28. Şili](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/28-sili/cisg-c2.01-01-28.001.md) — 6 karar · 1 dosya
+    - [29. Uruguay](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/29-uruguay/cisg-c2.01-01-29.001.md) — 3 karar · 1 dosya
+    - [30. Vietnam](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/30-vietnam/cisg-c2.01-01-30.001.md) — 1 karar · 1 dosya
+    - [31. Yeni Zelanda](01-yabanci-mahkeme-kararlari/01-uygulama-alani-cisg-m-1-5/31-yeni-zelanda/cisg-c2.01-01-31.001.md) — 2 karar · 1 dosya
+  - II. SÖZLEŞMENİN UYGULANMASININ DIŞLANMASI (CISG m. 6) — alt başlıklarıyla 28 karar · 4 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/02-sozlesmenin-uygulanmasinin-dislanmasi/01-abd/cisg-c2.01-02-01.001.md) — 4 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/02-sozlesmenin-uygulanmasinin-dislanmasi/02-almanya/cisg-c2.01-02-02.001.md) — 16 karar · 1 dosya
+    - [3. Avusturya](01-yabanci-mahkeme-kararlari/02-sozlesmenin-uygulanmasinin-dislanmasi/03-avusturya/cisg-c2.01-02-03.001.md) — 3 karar · 1 dosya
+    - [4. İsviçre](01-yabanci-mahkeme-kararlari/02-sozlesmenin-uygulanmasinin-dislanmasi/04-isvicre/cisg-c2.01-02-04.001.md) — 5 karar · 1 dosya
+  - III. SÖZLEŞMENİN YORUMU VE BOŞLUK DOLDURMA (CISG m. 7) — alt başlıklarıyla 20 karar · 10 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/01-abd/cisg-c2.01-03-01.001.md) — 4 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/02-almanya/cisg-c2.01-03-02.001.md) — 7 karar · 1 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/03-arjantin/cisg-c2.01-03-03.001.md) — 1 karar · 1 dosya
+    - [4. Belçika](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/04-belcika/cisg-c2.01-03-04.001.md) — 1 karar · 1 dosya
+    - [5. Brezilya](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/05-brezilya/cisg-c2.01-03-05.001.md) — 1 karar · 1 dosya
+    - [6. Hollanda](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/06-hollanda/cisg-c2.01-03-06.001.md) — 1 karar · 1 dosya
+    - [7. İspanya](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/07-ispanya/cisg-c2.01-03-07.001.md) — 1 karar · 1 dosya
+    - [8. İsviçre](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/08-isvicre/cisg-c2.01-03-08.001.md) — 2 karar · 1 dosya
+    - [9. İtalya](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/09-italya/cisg-c2.01-03-09.001.md) — 1 karar · 1 dosya
+    - [10. Norveç](01-yabanci-mahkeme-kararlari/03-sozlesmenin-yorumu-ve-bosluk-doldurma/10-norvec/cisg-c2.01-03-10.001.md) — 1 karar · 1 dosya
+  - IV. TARAF BEYANLARININ VE DAVRANIŞLARININ YORUMU (CISG m. 8) — alt başlıklarıyla 42 karar · 10 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/04-taraf-beyanlarinin-ve-davranislarinin/01-abd/cisg-c2.01-04-01.001.md) — 6 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/04-taraf-beyanlarinin-ve-davranislarinin/02-almanya/cisg-c2.01-04-02.001.md) — 17 karar · 2 dosya
+    - [3. Avusturya](01-yabanci-mahkeme-kararlari/04-taraf-beyanlarinin-ve-davranislarinin/03-avusturya/cisg-c2.01-04-03.001.md) — 2 karar · 1 dosya
+    - [4. Finlandiya](01-yabanci-mahkeme-kararlari/04-taraf-beyanlarinin-ve-davranislarinin/04-finlandiya/cisg-c2.01-04-04.001.md) — 1 karar · 1 dosya
+    - [5. Hollanda](01-yabanci-mahkeme-kararlari/04-taraf-beyanlarinin-ve-davranislarinin/05-hollanda/cisg-c2.01-04-05.001.md) — 3 karar · 1 dosya
+    - [6. İsveç](01-yabanci-mahkeme-kararlari/04-taraf-beyanlarinin-ve-davranislarinin/06-isvec/cisg-c2.01-04-06.001.md) — 1 karar · 1 dosya
+    - [7. İsviçre](01-yabanci-mahkeme-kararlari/04-taraf-beyanlarinin-ve-davranislarinin/07-isvicre/cisg-c2.01-04-07.001.md) — 10 karar · 1 dosya
+    - [8. Singapur](01-yabanci-mahkeme-kararlari/04-taraf-beyanlarinin-ve-davranislarinin/08-singapur/cisg-c2.01-04-08.001.md) — 1 karar · 1 dosya
+    - [9. Yeni Zelanda](01-yabanci-mahkeme-kararlari/04-taraf-beyanlarinin-ve-davranislarinin/09-yeni-zelanda/cisg-c2.01-04-09.001.md) — 1 karar · 1 dosya
+  - V. ÖRF VE ADET VE TARAFLAR ARASINDAKİ UYGULAMALAR (CISG m. 9) — alt başlıklarıyla 15 karar · 6 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/05-orf-ve-adet-ve-taraflar-arasindaki/01-almanya/cisg-c2.01-05-01.001.md) — 5 karar · 1 dosya
+    - [2. Arjantin](01-yabanci-mahkeme-kararlari/05-orf-ve-adet-ve-taraflar-arasindaki/02-arjantin/cisg-c2.01-05-02.001.md) — 1 karar · 1 dosya
+    - [3. Avusturya](01-yabanci-mahkeme-kararlari/05-orf-ve-adet-ve-taraflar-arasindaki/03-avusturya/cisg-c2.01-05-03.001.md) — 3 karar · 1 dosya
+    - [4. Finlandiya](01-yabanci-mahkeme-kararlari/05-orf-ve-adet-ve-taraflar-arasindaki/04-finlandiya/cisg-c2.01-05-04.001.md) — 2 karar · 1 dosya
+    - [5. Hollanda](01-yabanci-mahkeme-kararlari/05-orf-ve-adet-ve-taraflar-arasindaki/05-hollanda/cisg-c2.01-05-05.001.md) — 1 karar · 1 dosya
+    - [6. İsviçre](01-yabanci-mahkeme-kararlari/05-orf-ve-adet-ve-taraflar-arasindaki/06-isvicre/cisg-c2.01-05-06.001.md) — 3 karar · 1 dosya
+  - VI. İŞYERİ (CISG m. 10) — alt başlıklarıyla 3 karar · 2 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/06-isyeri-cisg-m-10/01-abd/cisg-c2.01-06-01.001.md) — 2 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/06-isyeri-cisg-m-10/02-almanya/cisg-c2.01-06-02.001.md) — 1 karar · 1 dosya
+  - VII. ŞEKİL SERBESTİSİ VE YAZILI ŞEKİL (CISG m. 11-13, 96) — alt başlıklarıyla 15 karar · 10 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/01-abd/cisg-c2.01-07-01.001.md) — 5 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/02-almanya/cisg-c2.01-07-02.001.md) — 2 karar · 1 dosya
+    - [3. Avusturya](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/03-avusturya/cisg-c2.01-07-03.001.md) — 1 karar · 1 dosya
+    - [4. Belçika](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/04-belcika/cisg-c2.01-07-04.001.md) — 1 karar · 1 dosya
+    - [5. Çin](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/05-cin/cisg-c2.01-07-05.001.md) — 1 karar · 1 dosya
+    - [6. Hollanda](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/06-hollanda/cisg-c2.01-07-06.001.md) — 1 karar · 1 dosya
+    - [7. İspanya](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/07-ispanya/cisg-c2.01-07-07.001.md) — 1 karar · 1 dosya
+    - [8. İsviçre](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/08-isvicre/cisg-c2.01-07-08.001.md) — 1 karar · 1 dosya
+    - [9. Kolombiya](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/09-kolombiya/cisg-c2.01-07-09.001.md) — 1 karar · 1 dosya
+    - [10. Şili](01-yabanci-mahkeme-kararlari/07-sekil-serbestisi-ve-yazili-sekil-cisg-m/10-sili/cisg-c2.01-07-10.001.md) — 1 karar · 1 dosya
+  - VIII. GENEL İŞLEM KOŞULLARININ SÖZLEŞMEYE DAHİL EDİLMESİ — alt başlıklarıyla 105 karar · 20 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/01-abd/cisg-c2.01-08-01.001.md) — 12 karar · 2 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/02-almanya/cisg-c2.01-08-02.001.md) — 32 karar · 4 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/03-arjantin/cisg-c2.01-08-03.001.md) — 1 karar · 1 dosya
+    - [4. Avustralya](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/04-avustralya/cisg-c2.01-08-04.001.md) — 2 karar · 1 dosya
+    - [5. Avusturya](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/05-avusturya/cisg-c2.01-08-05.001.md) — 16 karar · 3 dosya
+    - [6. Fransa](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/06-fransa/cisg-c2.01-08-06.001.md) — 1 karar · 1 dosya
+    - [7. Hollanda](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/07-hollanda/cisg-c2.01-08-07.001.md) — 25 karar · 2 dosya
+    - [8. İspanya](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/08-ispanya/cisg-c2.01-08-08.001.md) — 3 karar · 1 dosya
+    - [9. İsveç](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/09-isvec/cisg-c2.01-08-09.001.md) — 1 karar · 1 dosya
+    - [10. İsviçre](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/10-isvicre/cisg-c2.01-08-10.001.md) — 8 karar · 2 dosya
+    - [11. Kanada](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/11-kanada/cisg-c2.01-08-11.001.md) — 3 karar · 1 dosya
+    - [12. Lihtenştayn](01-yabanci-mahkeme-kararlari/08-genel-islem-kosullarinin-sozlesmeye/12-lihtenstayn/cisg-c2.01-08-12.001.md) — 1 karar · 1 dosya
+  - IX. İCAP VE İCABIN GERİ ALINMASI (CISG m. 14-17) — alt başlıklarıyla 59 karar · 13 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/01-abd/cisg-c2.01-09-01.001.md) — 18 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/02-almanya/cisg-c2.01-09-02.001.md) — 21 karar · 2 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/03-arjantin/cisg-c2.01-09-03.001.md) — 1 karar · 1 dosya
+    - [4. Avustralya](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/04-avustralya/cisg-c2.01-09-04.001.md) — 1 karar · 1 dosya
+    - [5. Avusturya](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/05-avusturya/cisg-c2.01-09-05.001.md) — 3 karar · 1 dosya
+    - [6. Hollanda](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/06-hollanda/cisg-c2.01-09-06.001.md) — 1 karar · 1 dosya
+    - [7. İspanya](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/07-ispanya/cisg-c2.01-09-07.001.md) — 3 karar · 1 dosya
+    - [8. İsviçre](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/08-isvicre/cisg-c2.01-09-08.001.md) — 6 karar · 1 dosya
+    - [9. Kanada](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/09-kanada/cisg-c2.01-09-09.001.md) — 1 karar · 1 dosya
+    - [10. Şili](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/10-sili/cisg-c2.01-09-10.001.md) — 2 karar · 1 dosya
+    - [11. Tanzanya](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/11-tanzanya/cisg-c2.01-09-11.001.md) — 1 karar · 1 dosya
+    - [12. Yeni Zelanda](01-yabanci-mahkeme-kararlari/09-icap-ve-icabin-geri-alinmasi-cisg-m-14/12-yeni-zelanda/cisg-c2.01-09-12.001.md) — 1 karar · 1 dosya
+  - X. KABUL VE DEĞİŞTİRİLMİŞ KABUL (CISG m. 18-24) — alt başlıklarıyla 27 karar · 9 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/10-kabul-ve-degistirilmis-kabul-cisg-m-18/01-abd/cisg-c2.01-10-01.001.md) — 7 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/10-kabul-ve-degistirilmis-kabul-cisg-m-18/02-almanya/cisg-c2.01-10-02.001.md) — 8 karar · 1 dosya
+    - [3. Avusturya](01-yabanci-mahkeme-kararlari/10-kabul-ve-degistirilmis-kabul-cisg-m-18/03-avusturya/cisg-c2.01-10-03.001.md) — 4 karar · 1 dosya
+    - [4. Çin](01-yabanci-mahkeme-kararlari/10-kabul-ve-degistirilmis-kabul-cisg-m-18/04-cin/cisg-c2.01-10-04.001.md) — 1 karar · 1 dosya
+    - [5. Estonya](01-yabanci-mahkeme-kararlari/10-kabul-ve-degistirilmis-kabul-cisg-m-18/05-estonya/cisg-c2.01-10-05.001.md) — 2 karar · 1 dosya
+    - [6. İspanya](01-yabanci-mahkeme-kararlari/10-kabul-ve-degistirilmis-kabul-cisg-m-18/06-ispanya/cisg-c2.01-10-06.001.md) — 1 karar · 1 dosya
+    - [7. İsviçre](01-yabanci-mahkeme-kararlari/10-kabul-ve-degistirilmis-kabul-cisg-m-18/07-isvicre/cisg-c2.01-10-07.001.md) — 2 karar · 1 dosya
+    - [8. Singapur](01-yabanci-mahkeme-kararlari/10-kabul-ve-degistirilmis-kabul-cisg-m-18/08-singapur/cisg-c2.01-10-08.001.md) — 1 karar · 1 dosya
+    - [9. Şili](01-yabanci-mahkeme-kararlari/10-kabul-ve-degistirilmis-kabul-cisg-m-18/09-sili/cisg-c2.01-10-09.001.md) — 1 karar · 1 dosya
+  - XI. ESASLI SÖZLEŞMEYE AYKIRILIK (CISG m. 25) — alt başlıklarıyla 99 karar · 16 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/01-abd/cisg-c2.01-11-01.001.md) — 8 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/02-almanya/cisg-c2.01-11-02.001.md) — 40 karar · 3 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/03-arjantin/cisg-c2.01-11-03.001.md) — 1 karar · 1 dosya
+    - [4. Avusturya](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/04-avusturya/cisg-c2.01-11-04.001.md) — 8 karar · 1 dosya
+    - [5. Birleşik Krallık](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/05-birlesik-krallik/cisg-c2.01-11-05.001.md) — 1 karar · 1 dosya
+    - [6. Çin](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/06-cin/cisg-c2.01-11-06.001.md) — 3 karar · 1 dosya
+    - [7. Danimarka](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/07-danimarka/cisg-c2.01-11-07.001.md) — 1 karar · 1 dosya
+    - [8. Fransa](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/08-fransa/cisg-c2.01-11-08.001.md) — 2 karar · 1 dosya
+    - [9. Hollanda](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/09-hollanda/cisg-c2.01-11-09.001.md) — 2 karar · 1 dosya
+    - [10. İspanya](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/10-ispanya/cisg-c2.01-11-10.001.md) — 16 karar · 1 dosya
+    - [11. İsviçre](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/11-isvicre/cisg-c2.01-11-11.001.md) — 14 karar · 1 dosya
+    - [12. İtalya](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/12-italya/cisg-c2.01-11-12.001.md) — 1 karar · 1 dosya
+    - [13. Kanada](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/13-kanada/cisg-c2.01-11-13.001.md) — 1 karar · 1 dosya
+    - [14. Şili](01-yabanci-mahkeme-kararlari/11-esasli-sozlesmeye-aykirilik-cisg-m-25/14-sili/cisg-c2.01-11-14.001.md) — 1 karar · 1 dosya
+  - XII. SÖZLEŞMEDEN DÖNME BEYANI (CISG m. 26-27) — alt başlıklarıyla 9 karar · 5 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/12-sozlesmeden-donme-beyani-cisg-m-26-27/01-almanya/cisg-c2.01-12-01.001.md) — 3 karar · 1 dosya
+    - [2. Avusturya](01-yabanci-mahkeme-kararlari/12-sozlesmeden-donme-beyani-cisg-m-26-27/02-avusturya/cisg-c2.01-12-02.001.md) — 1 karar · 1 dosya
+    - [3. Belçika](01-yabanci-mahkeme-kararlari/12-sozlesmeden-donme-beyani-cisg-m-26-27/03-belcika/cisg-c2.01-12-03.001.md) — 1 karar · 1 dosya
+    - [4. Çin](01-yabanci-mahkeme-kararlari/12-sozlesmeden-donme-beyani-cisg-m-26-27/04-cin/cisg-c2.01-12-04.001.md) — 1 karar · 1 dosya
+    - [5. İspanya](01-yabanci-mahkeme-kararlari/12-sozlesmeden-donme-beyani-cisg-m-26-27/05-ispanya/cisg-c2.01-12-05.001.md) — 3 karar · 1 dosya
+  - XIII. AYNEN İFA DAVASI VE ULUSAL HUKUK (CISG m. 28) — alt başlıklarıyla 1 karar · 1 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/13-aynen-ifa-davasi-ve-ulusal-hukuk-cisg-m/01-abd/cisg-c2.01-13-01.001.md) — 1 karar · 1 dosya
+  - XIV. SÖZLEŞMENİN DEĞİŞTİRİLMESİ VE SONA ERDİRİLMESİ (CISG m. 29) — alt başlıklarıyla 4 karar · 2 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/14-sozlesmenin-degistirilmesi-ve-sona/01-almanya/cisg-c2.01-14-01.001.md) — 3 karar · 1 dosya
+    - [2. İsviçre](01-yabanci-mahkeme-kararlari/14-sozlesmenin-degistirilmesi-ve-sona/02-isvicre/cisg-c2.01-14-02.001.md) — 1 karar · 1 dosya
+  - XV. SATICININ TESLİM BORCU, TESLİM YERİ VE ZAMANI (CISG m. 30-34) — alt başlıklarıyla 26 karar · 8 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/15-saticinin-teslim-borcu-teslim-yeri-ve/01-abd/cisg-c2.01-15-01.001.md) — 1 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/15-saticinin-teslim-borcu-teslim-yeri-ve/02-almanya/cisg-c2.01-15-02.001.md) — 13 karar · 1 dosya
+    - [3. Avrupa Konseyi](01-yabanci-mahkeme-kararlari/15-saticinin-teslim-borcu-teslim-yeri-ve/03-avrupa-konseyi/cisg-c2.01-15-03.001.md) — 1 karar · 1 dosya
+    - [4. Avusturya](01-yabanci-mahkeme-kararlari/15-saticinin-teslim-borcu-teslim-yeri-ve/04-avusturya/cisg-c2.01-15-04.001.md) — 3 karar · 1 dosya
+    - [5. Çin](01-yabanci-mahkeme-kararlari/15-saticinin-teslim-borcu-teslim-yeri-ve/05-cin/cisg-c2.01-15-05.001.md) — 1 karar · 1 dosya
+    - [6. Estonya](01-yabanci-mahkeme-kararlari/15-saticinin-teslim-borcu-teslim-yeri-ve/06-estonya/cisg-c2.01-15-06.001.md) — 1 karar · 1 dosya
+    - [7. İspanya](01-yabanci-mahkeme-kararlari/15-saticinin-teslim-borcu-teslim-yeri-ve/07-ispanya/cisg-c2.01-15-07.001.md) — 2 karar · 1 dosya
+    - [8. İsviçre](01-yabanci-mahkeme-kararlari/15-saticinin-teslim-borcu-teslim-yeri-ve/08-isvicre/cisg-c2.01-15-08.001.md) — 4 karar · 1 dosya
+  - XVI. MALIN SÖZLEŞMEYE UYGUNLUĞU (CISG m. 35-37) — alt başlıklarıyla 140 karar · 24 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/01-abd/cisg-c2.01-16-01.001.md) — 6 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/02-almanya/cisg-c2.01-16-02.001.md) — 59 karar · 4 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/03-arjantin/cisg-c2.01-16-03.001.md) — 2 karar · 1 dosya
+    - [4. Avustralya](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/04-avustralya/cisg-c2.01-16-04.001.md) — 5 karar · 1 dosya
+    - [5. Avusturya](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/05-avusturya/cisg-c2.01-16-05.001.md) — 9 karar · 1 dosya
+    - [6. Belçika](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/06-belcika/cisg-c2.01-16-06.001.md) — 8 karar · 1 dosya
+    - [7. Birleşik Krallık](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/07-birlesik-krallik/cisg-c2.01-16-07.001.md) — 1 karar · 1 dosya
+    - [8. El Salvador](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/08-el-salvador/cisg-c2.01-16-08.001.md) — 2 karar · 1 dosya
+    - [9. Estonya](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/09-estonya/cisg-c2.01-16-09.001.md) — 1 karar · 1 dosya
+    - [10. Finlandiya](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/10-finlandiya/cisg-c2.01-16-10.001.md) — 2 karar · 1 dosya
+    - [11. Fransa](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/11-fransa/cisg-c2.01-16-11.001.md) — 4 karar · 1 dosya
+    - [12. Hollanda](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/12-hollanda/cisg-c2.01-16-12.001.md) — 2 karar · 1 dosya
+    - [13. İspanya](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/13-ispanya/cisg-c2.01-16-13.001.md) — 15 karar · 1 dosya
+    - [14. İsrail](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/14-israil/cisg-c2.01-16-14.001.md) — 2 karar · 1 dosya
+    - [15. İsviçre](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/15-isvicre/cisg-c2.01-16-15.001.md) — 14 karar · 1 dosya
+    - [16. İtalya](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/16-italya/cisg-c2.01-16-16.001.md) — 2 karar · 1 dosya
+    - [17. Meksika](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/17-meksika/cisg-c2.01-16-17.001.md) — 1 karar · 1 dosya
+    - [18. Rusya Federasyonu](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/18-rusya-federasyonu/cisg-c2.01-16-18.001.md) — 1 karar · 1 dosya
+    - [19. Singapur](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/19-singapur/cisg-c2.01-16-19.001.md) — 2 karar · 1 dosya
+    - [20. Uruguay](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/20-uruguay/cisg-c2.01-16-20.001.md) — 1 karar · 1 dosya
+    - [21. Yeni Zelanda](01-yabanci-mahkeme-kararlari/16-malin-sozlesmeye-uygunlugu-cisg-m-35-37/21-yeni-zelanda/cisg-c2.01-16-21.001.md) — 1 karar · 1 dosya
+  - XVII. MALIN MUAYENESİ (CISG m. 38) — alt başlıklarıyla 46 karar · 10 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/17-malin-muayenesi-cisg-m-38/01-abd/cisg-c2.01-17-01.001.md) — 2 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/17-malin-muayenesi-cisg-m-38/02-almanya/cisg-c2.01-17-02.001.md) — 26 karar · 2 dosya
+    - [3. Avusturya](01-yabanci-mahkeme-kararlari/17-malin-muayenesi-cisg-m-38/03-avusturya/cisg-c2.01-17-03.001.md) — 4 karar · 1 dosya
+    - [4. Belçika](01-yabanci-mahkeme-kararlari/17-malin-muayenesi-cisg-m-38/04-belcika/cisg-c2.01-17-04.001.md) — 3 karar · 1 dosya
+    - [5. Danimarka](01-yabanci-mahkeme-kararlari/17-malin-muayenesi-cisg-m-38/05-danimarka/cisg-c2.01-17-05.001.md) — 1 karar · 1 dosya
+    - [6. Fransa](01-yabanci-mahkeme-kararlari/17-malin-muayenesi-cisg-m-38/06-fransa/cisg-c2.01-17-06.001.md) — 1 karar · 1 dosya
+    - [7. Hollanda](01-yabanci-mahkeme-kararlari/17-malin-muayenesi-cisg-m-38/07-hollanda/cisg-c2.01-17-07.001.md) — 5 karar · 1 dosya
+    - [8. İspanya](01-yabanci-mahkeme-kararlari/17-malin-muayenesi-cisg-m-38/08-ispanya/cisg-c2.01-17-08.001.md) — 1 karar · 1 dosya
+    - [9. İsviçre](01-yabanci-mahkeme-kararlari/17-malin-muayenesi-cisg-m-38/09-isvicre/cisg-c2.01-17-09.001.md) — 3 karar · 1 dosya
+  - XVIII. AYIP İHBARI VE İHBAR SÜRESİ (CISG m. 39) — alt başlıklarıyla 79 karar · 14 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/01-abd/cisg-c2.01-18-01.001.md) — 3 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/02-almanya/cisg-c2.01-18-02.001.md) — 34 karar · 3 dosya
+    - [3. Avusturya](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/03-avusturya/cisg-c2.01-18-03.001.md) — 12 karar · 1 dosya
+    - [4. Belçika](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/04-belcika/cisg-c2.01-18-04.001.md) — 4 karar · 1 dosya
+    - [5. Danimarka](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/05-danimarka/cisg-c2.01-18-05.001.md) — 1 karar · 1 dosya
+    - [6. Fransa](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/06-fransa/cisg-c2.01-18-06.001.md) — 2 karar · 1 dosya
+    - [7. Hollanda](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/07-hollanda/cisg-c2.01-18-07.001.md) — 11 karar · 1 dosya
+    - [8. İspanya](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/08-ispanya/cisg-c2.01-18-08.001.md) — 3 karar · 1 dosya
+    - [9. İsviçre](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/09-isvicre/cisg-c2.01-18-09.001.md) — 6 karar · 1 dosya
+    - [10. Kanada](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/10-kanada/cisg-c2.01-18-10.001.md) — 1 karar · 1 dosya
+    - [11. Macaristan](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/11-macaristan/cisg-c2.01-18-11.001.md) — 1 karar · 1 dosya
+    - [12. Mısır](01-yabanci-mahkeme-kararlari/18-ayip-ihbari-ve-ihbar-suresi-cisg-m-39/12-misir/cisg-c2.01-18-12.001.md) — 1 karar · 1 dosya
+  - XIX. SATICININ AYIBI BİLMESİ (CISG m. 40) — alt başlıklarıyla 11 karar · 5 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/19-saticinin-ayibi-bilmesi-cisg-m-40/01-almanya/cisg-c2.01-19-01.001.md) — 3 karar · 1 dosya
+    - [2. Avusturya](01-yabanci-mahkeme-kararlari/19-saticinin-ayibi-bilmesi-cisg-m-40/02-avusturya/cisg-c2.01-19-02.001.md) — 4 karar · 1 dosya
+    - [3. Belçika](01-yabanci-mahkeme-kararlari/19-saticinin-ayibi-bilmesi-cisg-m-40/03-belcika/cisg-c2.01-19-03.001.md) — 2 karar · 1 dosya
+    - [4. Fransa](01-yabanci-mahkeme-kararlari/19-saticinin-ayibi-bilmesi-cisg-m-40/04-fransa/cisg-c2.01-19-04.001.md) — 1 karar · 1 dosya
+    - [5. Kanada](01-yabanci-mahkeme-kararlari/19-saticinin-ayibi-bilmesi-cisg-m-40/05-kanada/cisg-c2.01-19-05.001.md) — 1 karar · 1 dosya
+  - XX. ÜÇÜNCÜ KİŞİ HAKLARI VE FİKRÎ MÜLKİYET (CISG m. 41-43) — alt başlıklarıyla 8 karar · 5 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/20-ucuncu-kisi-haklari-ve-fikri-mulkiyet/01-abd/cisg-c2.01-20-01.001.md) — 1 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/20-ucuncu-kisi-haklari-ve-fikri-mulkiyet/02-almanya/cisg-c2.01-20-02.001.md) — 1 karar · 1 dosya
+    - [3. Avrupa Konseyi](01-yabanci-mahkeme-kararlari/20-ucuncu-kisi-haklari-ve-fikri-mulkiyet/03-avrupa-konseyi/cisg-c2.01-20-03.001.md) — 1 karar · 1 dosya
+    - [4. Avusturya](01-yabanci-mahkeme-kararlari/20-ucuncu-kisi-haklari-ve-fikri-mulkiyet/04-avusturya/cisg-c2.01-20-04.001.md) — 1 karar · 1 dosya
+    - [5. İsviçre](01-yabanci-mahkeme-kararlari/20-ucuncu-kisi-haklari-ve-fikri-mulkiyet/05-isvicre/cisg-c2.01-20-05.001.md) — 4 karar · 1 dosya
+  - XXI. İHBAR ETMEMENİN MAKUL MAZERETİ (CISG m. 44) — alt başlıklarıyla 2 karar · 2 dosya
+    - [1. Avusturya](01-yabanci-mahkeme-kararlari/21-ihbar-etmemenin-makul-mazereti-cisg-m-44/01-avusturya/cisg-c2.01-21-01.001.md) — 1 karar · 1 dosya
+    - [2. İsviçre](01-yabanci-mahkeme-kararlari/21-ihbar-etmemenin-makul-mazereti-cisg-m-44/02-isvicre/cisg-c2.01-21-02.001.md) — 1 karar · 1 dosya
+  - XXII. ALICININ AYNEN İFA, YENİ MAL VE ONARIM TALEBİ (CISG m. 46) — alt başlıklarıyla 43 karar · 11 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/01-abd/cisg-c2.01-22-01.001.md) — 7 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/02-almanya/cisg-c2.01-22-02.001.md) — 19 karar · 1 dosya
+    - [3. Avustralya](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/03-avustralya/cisg-c2.01-22-03.001.md) — 1 karar · 1 dosya
+    - [4. Avusturya](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/04-avusturya/cisg-c2.01-22-04.001.md) — 2 karar · 1 dosya
+    - [5. Belçika](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/05-belcika/cisg-c2.01-22-05.001.md) — 1 karar · 1 dosya
+    - [6. İspanya](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/06-ispanya/cisg-c2.01-22-06.001.md) — 4 karar · 1 dosya
+    - [7. İsviçre](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/07-isvicre/cisg-c2.01-22-07.001.md) — 5 karar · 1 dosya
+    - [8. Kanada](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/08-kanada/cisg-c2.01-22-08.001.md) — 1 karar · 1 dosya
+    - [9. Kolombiya](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/09-kolombiya/cisg-c2.01-22-09.001.md) — 1 karar · 1 dosya
+    - [10. Özbekistan](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/10-ozbekistan/cisg-c2.01-22-10.001.md) — 1 karar · 1 dosya
+    - [11. Yeni Zelanda](01-yabanci-mahkeme-kararlari/22-alicinin-aynen-ifa-yeni-mal-ve-onarim/11-yeni-zelanda/cisg-c2.01-22-11.001.md) — 1 karar · 1 dosya
+  - XXIII. EK SÜRE TAYİNİ (CISG m. 47, 63) — alt başlıklarıyla 2 karar · 1 dosya
+    - [1. İsviçre](01-yabanci-mahkeme-kararlari/23-ek-sure-tayini-cisg-m-47-63/01-isvicre/cisg-c2.01-23-01.001.md) — 2 karar · 1 dosya
+  - XXIV. SATICININ AYIBI GİDERME HAKKI (CISG m. 48) — alt başlıklarıyla 2 karar · 1 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/24-saticinin-ayibi-giderme-hakki-cisg-m-48/01-almanya/cisg-c2.01-24-01.001.md) — 2 karar · 1 dosya
+  - XXV. ALICININ SÖZLEŞMEDEN DÖNMESİ (CISG m. 49) — alt başlıklarıyla 16 karar · 8 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/25-alicinin-sozlesmeden-donmesi-cisg-m-49/01-almanya/cisg-c2.01-25-01.001.md) — 8 karar · 1 dosya
+    - [2. Avusturya](01-yabanci-mahkeme-kararlari/25-alicinin-sozlesmeden-donmesi-cisg-m-49/02-avusturya/cisg-c2.01-25-02.001.md) — 1 karar · 1 dosya
+    - [3. Belarus](01-yabanci-mahkeme-kararlari/25-alicinin-sozlesmeden-donmesi-cisg-m-49/03-belarus/cisg-c2.01-25-03.001.md) — 1 karar · 1 dosya
+    - [4. Belçika](01-yabanci-mahkeme-kararlari/25-alicinin-sozlesmeden-donmesi-cisg-m-49/04-belcika/cisg-c2.01-25-04.001.md) — 2 karar · 1 dosya
+    - [5. Estonya](01-yabanci-mahkeme-kararlari/25-alicinin-sozlesmeden-donmesi-cisg-m-49/05-estonya/cisg-c2.01-25-05.001.md) — 1 karar · 1 dosya
+    - [6. Hollanda](01-yabanci-mahkeme-kararlari/25-alicinin-sozlesmeden-donmesi-cisg-m-49/06-hollanda/cisg-c2.01-25-06.001.md) — 1 karar · 1 dosya
+    - [7. İspanya](01-yabanci-mahkeme-kararlari/25-alicinin-sozlesmeden-donmesi-cisg-m-49/07-ispanya/cisg-c2.01-25-07.001.md) — 1 karar · 1 dosya
+    - [8. İsviçre](01-yabanci-mahkeme-kararlari/25-alicinin-sozlesmeden-donmesi-cisg-m-49/08-isvicre/cisg-c2.01-25-08.001.md) — 1 karar · 1 dosya
+  - XXVI. BEDELİN İNDİRİLMESİ (CISG m. 50) — alt başlıklarıyla 4 karar · 3 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/26-bedelin-indirilmesi-cisg-m-50/01-almanya/cisg-c2.01-26-01.001.md) — 2 karar · 1 dosya
+    - [2. Avusturya](01-yabanci-mahkeme-kararlari/26-bedelin-indirilmesi-cisg-m-50/02-avusturya/cisg-c2.01-26-02.001.md) — 1 karar · 1 dosya
+    - [3. Hollanda](01-yabanci-mahkeme-kararlari/26-bedelin-indirilmesi-cisg-m-50/03-hollanda/cisg-c2.01-26-03.001.md) — 1 karar · 1 dosya
+  - XXVIII. BEDELİN ÖDENMESİ, ÖDEME YERİ VE ZAMANI (CISG m. 53- 59) — alt başlıklarıyla 106 karar · 23 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/01-abd/cisg-c2.01-27-01.001.md) — 4 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/02-almanya/cisg-c2.01-27-02.001.md) — 46 karar · 3 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/03-arjantin/cisg-c2.01-27-03.001.md) — 1 karar · 1 dosya
+    - [4. Avusturya](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/04-avusturya/cisg-c2.01-27-04.001.md) — 9 karar · 1 dosya
+    - [5. Belçika](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/05-belcika/cisg-c2.01-27-05.001.md) — 1 karar · 1 dosya
+    - [6. Bosna-Hersek](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/06-bosna-hersek/cisg-c2.01-27-06.001.md) — 1 karar · 1 dosya
+    - [7. Çin](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/07-cin/cisg-c2.01-27-07.001.md) — 2 karar · 1 dosya
+    - [8. Danimarka](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/08-danimarka/cisg-c2.01-27-08.001.md) — 1 karar · 1 dosya
+    - [9. Estonya](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/09-estonya/cisg-c2.01-27-09.001.md) — 2 karar · 1 dosya
+    - [10. Hollanda](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/10-hollanda/cisg-c2.01-27-10.001.md) — 3 karar · 1 dosya
+    - [11. İspanya](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/11-ispanya/cisg-c2.01-27-11.001.md) — 2 karar · 1 dosya
+    - [12. İsviçre](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/12-isvicre/cisg-c2.01-27-12.001.md) — 24 karar · 2 dosya
+    - [13. İtalya](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/13-italya/cisg-c2.01-27-13.001.md) — 2 karar · 1 dosya
+    - [14. Kanada](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/14-kanada/cisg-c2.01-27-14.001.md) — 1 karar · 1 dosya
+    - [15. Özbekistan](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/15-ozbekistan/cisg-c2.01-27-15.001.md) — 2 karar · 1 dosya
+    - [16. Sırbistan](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/16-sirbistan/cisg-c2.01-27-16.001.md) — 1 karar · 1 dosya
+    - [17. Slovakya](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/17-slovakya/cisg-c2.01-27-17.001.md) — 1 karar · 1 dosya
+    - [18. Şili](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/18-sili/cisg-c2.01-27-18.001.md) — 1 karar · 1 dosya
+    - [19. Uruguay](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/19-uruguay/cisg-c2.01-27-19.001.md) — 1 karar · 1 dosya
+    - [20. Yeni Zelanda](01-yabanci-mahkeme-kararlari/27-bedelin-odenmesi-odeme-yeri-ve-zamani/20-yeni-zelanda/cisg-c2.01-27-20.001.md) — 1 karar · 1 dosya
+  - XXX. SATICININ SÖZLEŞMEDEN DÖNMESİ (CISG m. 61-65) — alt başlıklarıyla 12 karar · 6 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/28-saticinin-sozlesmeden-donmesi-cisg-m-61/01-abd/cisg-c2.01-28-01.001.md) — 1 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/28-saticinin-sozlesmeden-donmesi-cisg-m-61/02-almanya/cisg-c2.01-28-02.001.md) — 6 karar · 1 dosya
+    - [3. Avusturya](01-yabanci-mahkeme-kararlari/28-saticinin-sozlesmeden-donmesi-cisg-m-61/03-avusturya/cisg-c2.01-28-03.001.md) — 1 karar · 1 dosya
+    - [4. Estonya](01-yabanci-mahkeme-kararlari/28-saticinin-sozlesmeden-donmesi-cisg-m-61/04-estonya/cisg-c2.01-28-04.001.md) — 1 karar · 1 dosya
+    - [5. Hollanda](01-yabanci-mahkeme-kararlari/28-saticinin-sozlesmeden-donmesi-cisg-m-61/05-hollanda/cisg-c2.01-28-05.001.md) — 1 karar · 1 dosya
+    - [6. İsviçre](01-yabanci-mahkeme-kararlari/28-saticinin-sozlesmeden-donmesi-cisg-m-61/06-isvicre/cisg-c2.01-28-06.001.md) — 2 karar · 1 dosya
+  - XXXI. HASARIN GEÇİŞİ (CISG m. 66-70) — alt başlıklarıyla 7 karar · 4 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/29-hasarin-gecisi-cisg-m-66-70/01-abd/cisg-c2.01-29-01.001.md) — 2 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/29-hasarin-gecisi-cisg-m-66-70/02-almanya/cisg-c2.01-29-02.001.md) — 2 karar · 1 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/29-hasarin-gecisi-cisg-m-66-70/03-arjantin/cisg-c2.01-29-03.001.md) — 2 karar · 1 dosya
+    - [4. İsviçre](01-yabanci-mahkeme-kararlari/29-hasarin-gecisi-cisg-m-66-70/04-isvicre/cisg-c2.01-29-04.001.md) — 1 karar · 1 dosya
+  - XXXII. İFANIN DURDURULMASI (CISG m. 71) — alt başlıklarıyla 7 karar · 4 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/30-ifanin-durdurulmasi-cisg-m-71/01-almanya/cisg-c2.01-30-01.001.md) — 3 karar · 1 dosya
+    - [2. Fransa](01-yabanci-mahkeme-kararlari/30-ifanin-durdurulmasi-cisg-m-71/02-fransa/cisg-c2.01-30-02.001.md) — 1 karar · 1 dosya
+    - [3. İsviçre](01-yabanci-mahkeme-kararlari/30-ifanin-durdurulmasi-cisg-m-71/03-isvicre/cisg-c2.01-30-03.001.md) — 2 karar · 1 dosya
+    - [4. Kanada](01-yabanci-mahkeme-kararlari/30-ifanin-durdurulmasi-cisg-m-71/04-kanada/cisg-c2.01-30-04.001.md) — 1 karar · 1 dosya
+  - XXXIII. ÖNCEDEN SÖZLEŞMEYE AYKIRILIK (CISG m. 72) — alt başlıklarıyla 4 karar · 2 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/31-onceden-sozlesmeye-aykirilik-cisg-m-72/01-almanya/cisg-c2.01-31-01.001.md) — 3 karar · 1 dosya
+    - [2. Arjantin](01-yabanci-mahkeme-kararlari/31-onceden-sozlesmeye-aykirilik-cisg-m-72/02-arjantin/cisg-c2.01-31-02.001.md) — 1 karar · 1 dosya
+  - XXXIV. KISIM KISIM TESLİMLİ SÖZLEŞMELER (CISG m. 73) — alt başlıklarıyla 1 karar · 1 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/32-kisim-kisim-teslimli-sozlesmeler-cisg-m/01-almanya/cisg-c2.01-32-01.001.md) — 1 karar · 1 dosya
+  - XXXV. TAZMİNAT VE ÖNGÖRÜLEBİLİRLİK (CISG m. 74) — alt başlıklarıyla 63 karar · 13 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/01-abd/cisg-c2.01-33-01.001.md) — 16 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/02-almanya/cisg-c2.01-33-02.001.md) — 20 karar · 2 dosya
+    - [3. Avustralya](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/03-avustralya/cisg-c2.01-33-03.001.md) — 1 karar · 1 dosya
+    - [4. Avusturya](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/04-avusturya/cisg-c2.01-33-04.001.md) — 2 karar · 1 dosya
+    - [5. Belçika](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/05-belcika/cisg-c2.01-33-05.001.md) — 3 karar · 1 dosya
+    - [6. Çin](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/06-cin/cisg-c2.01-33-06.001.md) — 2 karar · 1 dosya
+    - [7. Estonya](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/07-estonya/cisg-c2.01-33-07.001.md) — 1 karar · 1 dosya
+    - [8. Hollanda](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/08-hollanda/cisg-c2.01-33-08.001.md) — 6 karar · 1 dosya
+    - [9. İspanya](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/09-ispanya/cisg-c2.01-33-09.001.md) — 3 karar · 1 dosya
+    - [10. İsviçre](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/10-isvicre/cisg-c2.01-33-10.001.md) — 7 karar · 1 dosya
+    - [11. Singapur](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/11-singapur/cisg-c2.01-33-11.001.md) — 1 karar · 1 dosya
+    - [12. Şili](01-yabanci-mahkeme-kararlari/33-tazminat-ve-ongorulebilirlik-cisg-m-74/12-sili/cisg-c2.01-33-12.001.md) — 1 karar · 1 dosya
+  - XXXVI. YERİNE KOYMA ALIMI VE SATIMI, PİYASA FİYATI (CISG m. 75-76) — alt başlıklarıyla 13 karar · 8 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/34-yerine-koyma-alimi-ve-satimi-piyasa/01-abd/cisg-c2.01-34-01.001.md) — 1 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/34-yerine-koyma-alimi-ve-satimi-piyasa/02-almanya/cisg-c2.01-34-02.001.md) — 1 karar · 1 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/34-yerine-koyma-alimi-ve-satimi-piyasa/03-arjantin/cisg-c2.01-34-03.001.md) — 1 karar · 1 dosya
+    - [4. Avusturya](01-yabanci-mahkeme-kararlari/34-yerine-koyma-alimi-ve-satimi-piyasa/04-avusturya/cisg-c2.01-34-04.001.md) — 1 karar · 1 dosya
+    - [5. Estonya](01-yabanci-mahkeme-kararlari/34-yerine-koyma-alimi-ve-satimi-piyasa/05-estonya/cisg-c2.01-34-05.001.md) — 1 karar · 1 dosya
+    - [6. Hollanda](01-yabanci-mahkeme-kararlari/34-yerine-koyma-alimi-ve-satimi-piyasa/06-hollanda/cisg-c2.01-34-06.001.md) — 4 karar · 1 dosya
+    - [7. İspanya](01-yabanci-mahkeme-kararlari/34-yerine-koyma-alimi-ve-satimi-piyasa/07-ispanya/cisg-c2.01-34-07.001.md) — 1 karar · 1 dosya
+    - [8. İsviçre](01-yabanci-mahkeme-kararlari/34-yerine-koyma-alimi-ve-satimi-piyasa/08-isvicre/cisg-c2.01-34-08.001.md) — 3 karar · 1 dosya
+  - XXXVII. ZARARI AZALTMA YÜKÜMLÜLÜĞÜ (CISG m. 77) — alt başlıklarıyla 4 karar · 2 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/35-zarari-azaltma-yukumlulugu-cisg-m-77/01-almanya/cisg-c2.01-35-01.001.md) — 2 karar · 1 dosya
+    - [2. Hollanda](01-yabanci-mahkeme-kararlari/35-zarari-azaltma-yukumlulugu-cisg-m-77/02-hollanda/cisg-c2.01-35-02.001.md) — 2 karar · 1 dosya
+  - XXXVIII. FAİZ (CISG m. 78) — alt başlıklarıyla 33 karar · 10 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/01-abd/cisg-c2.01-36-01.001.md) — 6 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/02-almanya/cisg-c2.01-36-02.001.md) — 12 karar · 1 dosya
+    - [3. Arjantin](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/03-arjantin/cisg-c2.01-36-03.001.md) — 2 karar · 1 dosya
+    - [4. Avrupa Birliği](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/04-avrupa-birligi/cisg-c2.01-36-04.001.md) — 1 karar · 1 dosya
+    - [5. Avusturya](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/05-avusturya/cisg-c2.01-36-05.001.md) — 1 karar · 1 dosya
+    - [6. Belçika](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/06-belcika/cisg-c2.01-36-06.001.md) — 4 karar · 1 dosya
+    - [7. Hollanda](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/07-hollanda/cisg-c2.01-36-07.001.md) — 1 karar · 1 dosya
+    - [8. İsviçre](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/08-isvicre/cisg-c2.01-36-08.001.md) — 4 karar · 1 dosya
+    - [9. Macaristan](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/09-macaristan/cisg-c2.01-36-09.001.md) — 1 karar · 1 dosya
+    - [10. Sırbistan](01-yabanci-mahkeme-kararlari/36-faiz-cisg-m-78/10-sirbistan/cisg-c2.01-36-10.001.md) — 1 karar · 1 dosya
+  - XXXIX. SORUMLULUKTAN KURTULMA, MÜCBİR SEBEP VE AŞIRI İFA GÜÇLÜĞÜ (CISG m. 79) — alt başlıklarıyla 5 karar · 4 dosya
+    - [1. ABD](01-yabanci-mahkeme-kararlari/37-sorumluluktan-kurtulma-mucbir-sebep-ve/01-abd/cisg-c2.01-37-01.001.md) — 1 karar · 1 dosya
+    - [2. Almanya](01-yabanci-mahkeme-kararlari/37-sorumluluktan-kurtulma-mucbir-sebep-ve/02-almanya/cisg-c2.01-37-02.001.md) — 1 karar · 1 dosya
+    - [3. İspanya](01-yabanci-mahkeme-kararlari/37-sorumluluktan-kurtulma-mucbir-sebep-ve/03-ispanya/cisg-c2.01-37-03.001.md) — 2 karar · 1 dosya
+    - [4. İsviçre](01-yabanci-mahkeme-kararlari/37-sorumluluktan-kurtulma-mucbir-sebep-ve/04-isvicre/cisg-c2.01-37-04.001.md) — 1 karar · 1 dosya
+  - XLI. SÖZLEŞMEDEN DÖNMENİN SONUÇLARI VE İADE (CISG m. 81- 84) — alt başlıklarıyla 7 karar · 3 dosya
+    - [1. Almanya](01-yabanci-mahkeme-kararlari/38-sozlesmeden-donmenin-sonuclari-ve-iade/01-almanya/cisg-c2.01-38-01.001.md) — 2 karar · 1 dosya
+    - [2. Avusturya](01-yabanci-mahkeme-kararlari/38-sozlesmeden-donmenin-sonuclari-ve-iade/02-avusturya/cisg-c2.01-38-02.001.md) — 1 karar · 1 dosya
+    - [3. İsviçre](01-yabanci-mahkeme-kararlari/38-sozlesmeden-donmenin-sonuclari-ve-iade/03-isvicre/cisg-c2.01-38-03.001.md) — 4 karar · 1 dosya

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "14/15"
-sira: "115-126"
+sira: "116-127"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c6.01-01-02.013.md"
 sonraki: "yatirim-tahkimi-c6.01-01-02.015.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › I. TAM TAZMİNAT İLKESİ › C. HAKEM KARARLARI · parça 14/15 · sıra 115-126. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › I. TAM TAZMİNAT İLKESİ › C. HAKEM KARARLARI · parça 14/15 · sıra 116-127. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Ron Fuchs v. Georgia, ICSID Case No. ARB/07/15, Award (March 3, 2010) \[İngilizce]
 

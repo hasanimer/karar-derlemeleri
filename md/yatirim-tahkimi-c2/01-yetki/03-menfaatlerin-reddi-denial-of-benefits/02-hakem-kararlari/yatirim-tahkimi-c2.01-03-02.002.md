@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-03-02"
 parca: "2/6"
-sira: "238-241"
+sira: "243-246"
 karar_sayisi: 4
 onceki: "yatirim-tahkimi-c2.01-03-02.001.md"
 sonraki: "yatirim-tahkimi-c2.01-03-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 2/6 · sıra 238-241. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › C. HAKEM KARARLARI · parça 2/6 · sıra 243-246. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Lynton Trading Ltd c. República del Ecuador, Caso CPA No. 2023-20, Laudo Final (September 26, 2025) \[İspanyolca]
 

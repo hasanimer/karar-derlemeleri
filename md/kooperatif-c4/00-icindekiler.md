@@ -9,7 +9,7 @@ karar_sayisi: 469
 dosya_sayisi: 43
 kaynak_pdf: "https://drive.google.com/file/d/1A86jOmCO_nMJg05FI8nTARzCld_8ECH-/view"
 paylasim: "https://x.com/hakandimdik/status/2131761924899566043"
-surum_tarihi: "2026-12-15"
+surum_tarihi: "2026-12-23"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

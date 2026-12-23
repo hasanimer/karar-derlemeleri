@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "15/18"
-sira: "191-198"
-karar_sayisi: 8
+sira: "194-202"
+karar_sayisi: 9
 onceki: "yatirim-tahkimi-c2.01-02-02.014.md"
 sonraki: "yatirim-tahkimi-c2.01-02-02.016.md"
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 15/18 · sıra 191-198. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › II. TÜZEL KİŞİ YATIRIMCININ UYRUKLUĞU VE YABANCI KONTROL › C. HAKEM KARARLARI · parça 15/18 · sıra 194-202. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Government of the Province of East Kalimantan v. PT Kaltim Prima Coal and others, ICSID Case No. ARB/07/3, Award on Jurisdiction (December 28, 2009) \[İngilizce]
 
@@ -123,7 +123,7 @@ Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-doc
 
 80\. This said, how indirect can a shareholder be and still qualify as an investor for treaty purposes? Is there a limit and, if so, is it reached here? In other words, how many layers or corporations can there be between the direct shareholders and the indirect investor? MachalaPower is wholly and directly owned by Noble Energy International Ltd (registered in the Cayman Islands), which is wholly and directly owned by Samedan of North Africa, Inc. (registered in Delaware), which is in turn wholly and directly owned by Noble Energy (see form 10-K for 2005 at Exh. C-5 and Certificate of Ownership and Merger at Exh. C-201). Differently worded, there are two intermediate layers between MachalaPower and Noble Energy.
 
-**Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on the Proposal for the Disqualification of a Member of the Arbitral Tribunal (October 22, 2007) \[İngilizce]:**
+## Suez, Sociedad General de Aguas de Barcelona S.A. and Interagua Servicios Integrales de Agua S.A. v. Argentine Republic, ICSID Case No. ARB/03/17, Decision on the Proposal for the Disqualification of a Member of the Arbitral Tribunal (October 22, 2007) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C18/DC689_En.pdf
 

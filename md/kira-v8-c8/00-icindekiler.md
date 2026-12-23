@@ -1,0 +1,216 @@
+---
+derleme: "Kira Hukuku Emsal Kararlar V8 — Cilt VIII"
+kod: kira-v8-c8
+surum: "V8 Cilt VIII"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+alan: "Borçlar ve sözleşmeler"
+sayfa: 1038
+karar_sayisi: 2505
+dosya_sayisi: 170
+kaynak_pdf: "https://drive.google.com/file/d/1THcNJdXHX4b8MCVFcJ9r1XI8fpdnOlBH/view"
+paylasim: "https://x.com/hakandimdik/status/2135247645165646263"
+surum_tarihi: "2026-12-23"
+dogrulama: "tam eşleşme"
+durum: "guncel"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# Kira Hukuku Emsal Kararlar V8 — Cilt VIII
+
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt VIII (V8 Cilt VIII)" · 1.038 sayfa · 2.505 karar · 170 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanın `sonraki` alanındadır. Bağlantısız başlıkların kendi kararı yoktur, kararlar alt başlıklarındadır. "(boş başlık; kararlar sonraki başlıkta)" yazan başlığın altında kaynakta karar da alt başlık da yoktur; dizini yoktur.
+
+- DÖRDÜNCÜ BÖLÜM: TAHLİYE — alt başlıklarıyla 2.505 karar · 170 dosya
+  - §1. TAHLİYE DAVALARI — alt başlıklarıyla 2.505 karar · 170 dosya
+    - I. KİRA GENEL HÜKÜMLERİNDE DÜZENLENMİŞ TAHLİYE NEDENLERİ — alt başlıklarıyla 713 karar · 40 dosya
+      - [A. TEMERRÜT NEDENİYLE FESİH VE TAHLİYE](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/kira-v8-c8.01-01-01-01.001.md) — 9 karar · 1 dosya; alt başlıklarıyla 502 karar
+        - [*1. Yasal Düzenleme ve Uygulama Alanı*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/01/kira-v8-c8.01-01-01-01-01.001.md) — 24 karar · 1 dosya
+        - *2. Davanın Tarafları* — alt başlıklarıyla 29 karar · 2 dosya
+          - [a. Davacı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/02/01-davaci/kira-v8-c8.01-01-01-01-02-01.001.md) — 14 karar · 1 dosya
+          - [b. Davalı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/02/02-davali/kira-v8-c8.01-01-01-01-02-02.001.md) — 15 karar · 1 dosya
+        - *3. Davanın Koşulları* — alt başlıklarıyla 353 karar · 15 dosya
+          - [a. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/03/01-genel-olarak/kira-v8-c8.01-01-01-01-03-01.001.md) — 22 karar · 1 dosya
+          - b. Maddî Koşullar — alt başlıklarıyla 251 karar · 9 dosya
+            - [aa. Temerrüt Olgusu Teslimden Sonra Gerçekleşmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/03/02/01/kira-v8-c8.01-01-01-01-03-02-01.001.md) — 4 karar · 1 dosya
+            - bb. Temerrüt İhtarı Gönderilmelidir — alt başlıklarıyla 247 karar · 8 dosya
+              - [aaa. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/03/02/02/01/kira-v8-c8.01-01-01-01-03-02-02-01.001.md) — 26 karar · 1 dosya
+              - [bbb. Temerrüt İhtarında Süreye Yer Verilmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/03/02/02/02/kira-v8-c8.01-01-01-01-03-02-02-02.001.md) — 190 karar · 6 dosya
+              - [ccc. Temerrüt İhtarında Fesih ve Tahliye Niyeti Açık Olmalıdır](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/03/02/02/03/kira-v8-c8.01-01-01-01-03-02-02-03.001.md) — 31 karar · 1 dosya
+          - c. Usûlü Koşullar — alt başlıklarıyla 80 karar · 5 dosya
+            - [aa. Dava Açma Süresi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/03/03/01/kira-v8-c8.01-01-01-01-03-03-01.001.md) — 18 karar · 1 dosya
+            - aa. Tahliyeye Esas Temerrüt Gerçekleşmelidir — alt başlıklarıyla 61 karar · 3 dosya
+              - [aaa. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/03/03/02/01/kira-v8-c8.01-01-01-01-03-03-02-01.001.md) — 24 karar · 1 dosya
+              - [bbb. Yan Gider Borcunda Tahliyeye Esas Temerrüt](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/03/03/02/02/kira-v8-c8.01-01-01-01-03-03-02-02.001.md) — 37 karar · 2 dosya
+            - [bb. Dava Şartı Arabuluculuk](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/03/03/03/kira-v8-c8.01-01-01-01-03-03-03.001.md) — 1 karar · 1 dosya
+        - *5. İspat ve Deliller* — alt başlıklarıyla 87 karar · 4 dosya
+          - [a. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/04/01-genel-olarak/kira-v8-c8.01-01-01-01-04-01.001.md) — 21 karar · 1 dosya
+          - [b. Kira Sözleşmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/04/02-kira-sozlesmesi/kira-v8-c8.01-01-01-01-04-02.001.md) — 22 karar · 1 dosya
+          - [c. Temerrüt İhtarı ve Tebliğ Evrakı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/04/03/kira-v8-c8.01-01-01-01-04-03.001.md) — 25 karar · 1 dosya
+          - [d. Ödeme Belgeleri](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/01-temerrut-nedeniyle-fesih-ve-tahliye/04/04-odeme-belgeleri/kira-v8-c8.01-01-01-01-04-04.001.md) — 19 karar · 1 dosya
+      - [B. AKDE AYKIRILIK NEDENİYLE FESİH VE TAHLİYE DAVASI](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/kira-v8-c8.01-01-01-02.001.md) — 1 karar · 1 dosya; alt başlıklarıyla 189 karar
+        - [*1. Yasal Düzenleme ve Uygulama Alanı*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/01/kira-v8-c8.01-01-01-02-01.001.md) — 22 karar · 1 dosya
+        - *2. Davanın Tarafları* — alt başlıklarıyla 7 karar · 2 dosya
+          - [a. Davacı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/02/01-davaci/kira-v8-c8.01-01-01-02-02-01.001.md) — 3 karar · 1 dosya
+          - [b. Davalı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/02/02-davali/kira-v8-c8.01-01-01-02-02-02.001.md) — 4 karar · 1 dosya
+        - *3. Davanın Koşulları* — alt başlıklarıyla 75 karar · 7 dosya
+          - a. Maddî Koşullar — alt başlıklarıyla 68 karar · 6 dosya
+            - [aa. Akde Aykırılık Teşkil Eden Bir Davranış Bulunmalıdır](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/03/01/01/kira-v8-c8.01-01-01-02-03-01-01.001.md) — 21 karar · 1 dosya; alt başlıklarıyla 26 karar
+              - [aaa. KİRALANAN TAŞINMAZIN SÖZLEŞMEDE BELİRTİLEN ŞEKİLDE KULLANILMAMASI AKDE AYKIRILIK TEŞKİL EDER](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/03/01/01/01/kira-v8-c8.01-01-01-02-03-01-01-01.001.md) — 2 karar · 1 dosya
+              - [bbb. AKDE AYKIRI KULLANIMI KİRAYA VEREN TARAFINDAN ÖNCEDEN BİLİNİYOR OLDUĞU TANIKLA İSPAT EDİLEBİLİR](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/03/01/01/02/kira-v8-c8.01-01-01-02-03-01-01-02.001.md) — 2 karar · 1 dosya
+              - [ccc. AKDE AYKIRILIK KİŞİLİK HAKLARINA VE AİLE YÜKÜMLÜLÜKLERİNE AYKIRILIĞA SEBEBİYET VERMEMELİ](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/03/01/01/03/kira-v8-c8.01-01-01-02-03-01-01-03.001.md) — 1 karar · 1 dosya
+              - ddd. KİRACININ KİRA SÖZLEŞMESİ İLE KENDİSİNE BIRAKILAN ALANDAN FAZLA ALAN KULLANMASI — alt başlıklarıyla 0 karar · 0 dosya
+                - aaaa. Kiracının Kira Sözleşmesi ile Kendisine Bırakılan Alandan Fazla Alan Kullanması Akde Aykırılık Teşkil Etmez — (boş başlık; kararlar sonraki başlıkta)
+                - bbbb. Kiracının Kira Sözleşmesi ile Kendisine Bırakılan Alandan Fazla Alan Kullanması Akde Aykırılık Teşkil Eder — (boş başlık; kararlar sonraki başlıkta)
+            - [bb. Fesih İhtarı Gönderilmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/03/01/02/kira-v8-c8.01-01-01-02-03-01-02.001.md) — 19 karar · 1 dosya
+            - [cc. Konut ve Çatılı İşyeri Kirasında Fesih İhtarında Aykırılığa ve Aykırılığın En Az 30 Gün İçinde Giderilmesi Uyarısına Yer Verilmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/03/01/03/kira-v8-c8.01-01-01-02-03-01-03.001.md) — 23 karar · 1 dosya
+          - b. Usûlî Koşullar — alt başlıklarıyla 7 karar · 1 dosya
+            - [aa. Dava Açma Süresi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/03/02/01/kira-v8-c8.01-01-01-02-03-02-01.001.md) — 7 karar · 1 dosya
+            - cc. Dava Şartı Arabuluculuk — (boş başlık; kararlar sonraki başlıkta)
+        - *5. İspat ve Deliller* — alt başlıklarıyla 84 karar · 5 dosya
+          - [a. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/04/01-genel-olarak/kira-v8-c8.01-01-01-02-04-01.001.md) — 19 karar · 1 dosya
+          - [b. Kira Sözleşmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/04/02-kira-sozlesmesi/kira-v8-c8.01-01-01-02-04-02.001.md) — 14 karar · 1 dosya
+          - [c. Fesih İhtarı ve Tebliğ Evrakı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/04/03/kira-v8-c8.01-01-01-02-04-03.001.md) — 20 karar · 1 dosya
+          - [d. Keşif ve Bilirkişi İncelemesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/04/04/kira-v8-c8.01-01-01-02-04-04.001.md) — 17 karar · 1 dosya
+          - [e. Tanık](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/02-akde-aykirilik-nedeniyle-fesih-ve/04/05-tanik/kira-v8-c8.01-01-01-02-04-05.001.md) — 14 karar · 1 dosya
+      - [C. ÖNEMLİ SEBEPLER NEDENİYLE TAHLİYE](01-dorduncu-bolum-tahliye/01-tahliye-davalari/01-kira-genel-hukumlerinde-duzenlenmis/03-onemli-sebepler-nedeniyle-tahliye/kira-v8-c8.01-01-01-03.001.md) — 22 karar · 1 dosya
+    - II. KONUT VE ÇATILI İŞYERİ KİRASINA ÖZGÜ TAHLİYE NEDENLERİ — alt başlıklarıyla 1.658 karar · 124 dosya
+      - [A. GENEL OLARAK](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/01-genel-olarak/kira-v8-c8.01-01-02-01.001.md) — 13 karar · 1 dosya; alt başlıklarıyla 148 karar
+        - [*1. TAHLİYE DAVASINI AÇMA SÜRESİ (TBK m. 353*)](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/01-genel-olarak/01-1-tahliye-davasini-acma-suresi-tbk-m-353/kira-v8-c8.01-01-02-01-01.001.md) — 135 karar · 4 dosya
+      - [B. ON YILLIK UZAMA SÜRESİNİN SONA ERMESİNE DAYALI FESİH VE TAHLİYE](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/kira-v8-c8.01-01-02-02.001.md) — 20 karar · 1 dosya; alt başlıklarıyla 220 karar
+        - [*1. Yasal Düzenleme ve Uygulama Alanı*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/01/kira-v8-c8.01-01-02-02-01.001.md) — 12 karar · 1 dosya
+        - *2. Davanın Tarafları* — alt başlıklarıyla 11 karar · 3 dosya
+          - [a. Davacı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/02/01-davaci/kira-v8-c8.01-01-02-02-02-01.001.md) — 1 karar · 1 dosya
+          - [b. Davalı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/02/02-davali/kira-v8-c8.01-01-02-02-02-02.001.md) — 1 karar · 1 dosya
+          - [c. Taraf Teşkili](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/02/03/kira-v8-c8.01-01-02-02-02-03.001.md) — 9 karar · 1 dosya
+        - *3. Davanın Ön Koşulları* — alt başlıklarıyla 104 karar · 8 dosya
+          - a. Maddî Koşular — alt başlıklarıyla 70 karar · 5 dosya
+            - [aa. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/03/01/01/kira-v8-c8.01-01-02-02-03-01-01.001.md) — 14 karar · 1 dosya
+            - [bb. Taraflar Arasında Konut ve Çatılı İşyeri Kirası Bulunmalıdır](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/03/01/02/kira-v8-c8.01-01-02-02-03-01-02.001.md) — 13 karar · 1 dosya
+            - [cc. Kira Sözleşmesinin Süresinin Dolması Gerekir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/03/01/03/kira-v8-c8.01-01-02-02-03-01-03.001.md) — 14 karar · 1 dosya
+            - [dd. Belirli Süreli Sözleşmede On Yıllık Uzama Süresinin Dolması](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/03/01/04/kira-v8-c8.01-01-02-02-03-01-04.001.md) — 15 karar · 1 dosya
+            - [ee. Belirsiz Süreli Sözleşmede On Yıllık Sürenin Dolması](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/03/01/05/kira-v8-c8.01-01-02-02-03-01-05.001.md) — 14 karar · 1 dosya
+          - b. Usûlî Koşullar — alt başlıklarıyla 34 karar · 3 dosya
+            - [aa. En Geç Üç Ay Önce Yazılı Fesih Bildirimi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/03/02/01/kira-v8-c8.01-01-02-02-03-02-01.001.md) — 31 karar · 2 dosya
+            - [bb. Dava Şartı Arabuluculuk](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/03/02/02/kira-v8-c8.01-01-02-02-03-02-02.001.md) — 3 karar · 1 dosya
+        - [*4. Dava Açma Süresi*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/04/kira-v8-c8.01-01-02-02-04.001.md) — 20 karar · 1 dosya
+        - *5. İspat ve Deliller* — alt başlıklarıyla 53 karar · 3 dosya
+          - [a. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/05/01/kira-v8-c8.01-01-02-02-05-01.001.md) — 13 karar · 1 dosya
+          - [b. Kira Sözleşmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/05/02/kira-v8-c8.01-01-02-02-05-02.001.md) — 13 karar · 1 dosya
+          - [c. Yazılı Fesih Bildirimi ve Tebliğ Evrakı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/02-on-yillik-uzama-suresinin-sona-ermesine/05/03/kira-v8-c8.01-01-02-02-05-03.001.md) — 27 karar · 1 dosya
+      - [C. GEREKSİNİM/İHTİYAÇ NEDENİYLE TAHLİYE](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/kira-v8-c8.01-01-02-03.001.md) — 34 karar · 1 dosya; alt başlıklarıyla 287 karar
+        - [*1. Yasal Düzenleme ve Uygulama Alanı*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/01/kira-v8-c8.01-01-02-03-01.001.md) — 17 karar · 1 dosya
+        - *2. Davanın Tarafları* — alt başlıklarıyla 34 karar · 5 dosya
+          - [a. Davacı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/02/01/kira-v8-c8.01-01-02-03-02-01.001.md) — 19 karar · 1 dosya; alt başlıklarıyla 24 karar
+            - aa. ŞİRKETİN İHTİYACI — alt başlıklarıyla 4 karar · 2 dosya
+              - [aaa. Gerçek Kişi, Tüzel Kişi Olan Şirketin İhtiyacı İçin Tahliye Davası Açamaz](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/02/01/01/01/kira-v8-c8.01-01-02-03-02-01-01-01.001.md) — 2 karar · 1 dosya
+              - [bbb. Tüzel Kişi Kendi İhtiyacı İçin Tahliye Davası Açabilir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/02/01/01/02/kira-v8-c8.01-01-02-03-02-01-01-02.001.md) — 2 karar · 1 dosya
+            - [bb. ŞİRKET ORTAKLARININ YA DA MÜDÜRLERİNİN İHTİYACI İÇİN TAHLİYE DAVASI AÇAMAZ](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/02/01/02/kira-v8-c8.01-01-02-03-02-01-02.001.md) — 1 karar · 1 dosya
+          - [b. Davalı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/02/02-davali/kira-v8-c8.01-01-02-03-02-02.001.md) — 10 karar · 1 dosya
+        - *3. Davanın Ön Koşulları* — alt başlıklarıyla 79 karar · 7 dosya
+          - a. Maddî Koşullar — alt başlıklarıyla 60 karar · 6 dosya
+            - [aa. İhtiyaç](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/03/01/01/kira-v8-c8.01-01-02-03-03-01-01.001.md) — 54 karar · 2 dosya; alt başlıklarıyla 60 karar
+              - [aaa. İhtiyaç Sahibinin Kirada Olması İhtiyaç İçin Karine Teşkil Eder](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/03/01/01/01/kira-v8-c8.01-01-02-03-03-01-01-01.001.md) — 3 karar · 1 dosya
+              - [bbb. Nişanlı Olmak Başlıbaşına İhtiyacın Varlığı İçin Yeterli Değildir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/03/01/01/02/kira-v8-c8.01-01-02-03-03-01-01-02.001.md) — 1 karar · 1 dosya
+              - [ccc. Reşit Kişinin Ailesi ile İkâmet Etmesi Beklenemez](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/03/01/01/03/kira-v8-c8.01-01-02-03-03-01-01-03.001.md) — 1 karar · 1 dosya
+              - [ddd. İHTİYAÇ YARGILAMA SÜRESİNCE DEVAM ETMELİDİR](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/03/01/01/04/kira-v8-c8.01-01-02-03-03-01-01-04.001.md) — 1 karar · 1 dosya
+          - b. Usûlî Koşullar — alt başlıklarıyla 19 karar · 1 dosya
+            - [bb. Sözleşmede Öngörülmüş ise Fesih İhtarı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/03/02/01/kira-v8-c8.01-01-02-03-03-02-01.001.md) — 19 karar · 1 dosya
+        - [*4. Dava Açma Süresi*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/04-4-dava-acma-suresi/kira-v8-c8.01-01-02-03-04.001.md) — 36 karar · 2 dosya
+        - [*5. İspat ve Deliller*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/05/kira-v8-c8.01-01-02-03-05.001.md) — 1 karar · 1 dosya; alt başlıklarıyla 87 karar
+          - [a. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/05/01-genel-olarak/kira-v8-c8.01-01-02-03-05-01.001.md) — 13 karar · 1 dosya
+          - [b. Kira Sözleşmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/05/02/kira-v8-c8.01-01-02-03-05-02.001.md) — 13 karar · 1 dosya
+          - [c. Fesih İhtarı ve Tebliğ Evrakı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/05/03/kira-v8-c8.01-01-02-03-05-03.001.md) — 14 karar · 1 dosya
+          - [d. Dava Açılacağına Dair Gönderilen İhtar ve Tebliğ Evrakı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/05/04/kira-v8-c8.01-01-02-03-05-04.001.md) — 15 karar · 1 dosya
+          - [e. Tanık](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/03-gereksinim-ihtiyac-nedeniyle-tahliye/05/05-tanik/kira-v8-c8.01-01-02-03-05-05.001.md) — 31 karar · 1 dosya
+      - [D. YENİ MALİKİN GEREKİSİNİMİ/İHTİYACI NEDENİYLE TAHLİYE](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/kira-v8-c8.01-01-02-04.001.md) — 56 karar · 2 dosya; alt başlıklarıyla 247 karar
+        - [*1. Yasal Düzenleme ve Uygulama Alanı*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/01/kira-v8-c8.01-01-02-04-01.001.md) — 17 karar · 1 dosya
+        - [*2. Davanın Tarafları*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/02-2-davanin-taraflari/kira-v8-c8.01-01-02-04-02.001.md) — 26 karar · 1 dosya
+        - *3. Davanın Ön Koşulları* — alt başlıklarıyla 103 karar · 4 dosya
+          - [a. Maddî Koşullar](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/03/01-maddi-kosullar/kira-v8-c8.01-01-02-04-03-01.001.md) — 16 karar · 1 dosya
+          - b. Usulî Koşullar — alt başlıklarıyla 87 karar · 3 dosya
+            - [aa. Edinme İhtarı Gönderilmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/03/02/01/kira-v8-c8.01-01-02-04-03-02-01.001.md) — 87 karar · 3 dosya
+        - [*4. Dava Açma Süresi*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/04/kira-v8-c8.01-01-02-04-04.001.md) — 18 karar · 1 dosya; alt başlıklarıyla 26 karar
+          - [a. Yeni Mâlikin Süre Yönünden Seçimlik Hakkı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/04/01/kira-v8-c8.01-01-02-04-04-01.001.md) — 4 karar · 1 dosya
+          - [b. Yenî Malik Edinmeden İtibaren 6 Ay sonra Dava Açacak ise Bu Davayı Dönem Sonuna Kadar Açabilir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/04/02/kira-v8-c8.01-01-02-04-04-02.001.md) — 3 karar · 1 dosya
+          - [c. Yeni Mâlikin Altı Aylık Sürenin Dolmasından Önce Dava Açması Durumunda Dava Reddolsa da Altı Aylık Sürenin Dolmasından Sonra Açacağı Dava Derdestlik Teşkil Etmez](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/04/03/kira-v8-c8.01-01-02-04-04-03.001.md) — 1 karar · 1 dosya
+        - *5. İspat ve Deliller* — alt başlıklarıyla 19 karar · 2 dosya
+          - [a. Kira Sözleşmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/05/01-kira-sozlesmesi/kira-v8-c8.01-01-02-04-05-01.001.md) — 5 karar · 1 dosya
+          - [b. Edinme İhtarı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/04-yeni-malikin-gerekisinimi-ihtiyaci/05/02-edinme-ihtari/kira-v8-c8.01-01-02-04-05-02.001.md) — 14 karar · 1 dosya
+      - [E. YENİDEN İNŞA VE İMAR NEDENİYLE TAHLİYE DAVASI](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/kira-v8-c8.01-01-02-05.001.md) — 63 karar · 3 dosya; alt başlıklarıyla 326 karar
+        - [*1. Yasal Düzenleme ve Uygulama Alanı*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/01/kira-v8-c8.01-01-02-05-01.001.md) — 13 karar · 1 dosya
+        - *2. Davanın Tarafları* — alt başlıklarıyla 4 karar · 2 dosya
+          - [a. Davacı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/02/01-davaci/kira-v8-c8.01-01-02-05-02-01.001.md) — 1 karar · 1 dosya
+          - [b. Davalı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/02/02-davali/kira-v8-c8.01-01-02-05-02-02.001.md) — 3 karar · 1 dosya
+        - *3. Davanın Ön Koşulları* — alt başlıklarıyla 58 karar · 4 dosya
+          - a. Maddî Koşullar — alt başlıklarıyla 46 karar · 3 dosya
+            - [aa. Tadilatın Kiralananda Esaslı Onarım veya Değişiklik Yapması Gerekir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/03/01/01/kira-v8-c8.01-01-02-05-03-01-01.001.md) — 42 karar · 2 dosya
+            - [bb. Tadilatın Kiralananı Kullanıma Engel Yaratması Gerekir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/03/01/02/kira-v8-c8.01-01-02-05-03-01-02.001.md) — 4 karar · 1 dosya
+          - [b. Usûlî Koşullar](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/03/02/kira-v8-c8.01-01-02-05-03-02.001.md) — 12 karar · 1 dosya
+        - [*4. Dava Açma Süresi*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/04/kira-v8-c8.01-01-02-05-04.001.md) — 12 karar · 1 dosya
+        - *5. İspat ve Deliller* — alt başlıklarıyla 176 karar · 11 dosya
+          - [a. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/05/01/kira-v8-c8.01-01-02-05-05-01.001.md) — 12 karar · 1 dosya
+          - [b. Kira Sözleşmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/05/02/kira-v8-c8.01-01-02-05-05-02.001.md) — 6 karar · 1 dosya
+          - c. Proje — alt başlıklarıyla 112 karar · 6 dosya
+            - [aa. Yapı Ruhsatı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/05/03-proje/01/kira-v8-c8.01-01-02-05-05-03-01.001.md) — 43 karar · 3 dosya
+            - [bb. Diğer Kararlar](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/05/03-proje/02/kira-v8-c8.01-01-02-05-05-03-02.001.md) — 69 karar · 3 dosya
+          - [d. Keşif ve Bilirkişi İncelemesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/05-yeniden-insa-ve-imar-nedeniyle-tahliye/05/04/kira-v8-c8.01-01-02-05-05-04.001.md) — 46 karar · 3 dosya
+      - [F. TAHLİYE TAAHHÜDÜ NEDENİYLE TAHLİYE](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/kira-v8-c8.01-01-02-06.001.md) — 16 karar · 1 dosya; alt başlıklarıyla 136 karar
+        - [*1. Yasal Düzenleme ve Uygulama Alanı*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/01/kira-v8-c8.01-01-02-06-01.001.md) — 14 karar · 1 dosya
+        - *2. Davanın Tarafları* — alt başlıklarıyla 15 karar · 2 dosya
+          - [a. Davacı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/02/01-davaci/kira-v8-c8.01-01-02-06-02-01.001.md) — 13 karar · 1 dosya
+          - [b. Davalı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/02/02-davali/kira-v8-c8.01-01-02-06-02-02.001.md) — 2 karar · 1 dosya
+        - *3. Davanın Ön Koşulları* — alt başlıklarıyla 21 karar · 3 dosya
+          - a. Maddî Koşullar — alt başlıklarıyla 21 karar · 3 dosya
+            - [aa. Geçerli Bir Tahliye Taahhüdü Olmalıdır](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/03/01/01/kira-v8-c8.01-01-02-06-03-01-01.001.md) — 19 karar · 1 dosya
+            - [bb. Tahliye Taahhüdü Teslimden Sonra Verilmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/03/01/02/kira-v8-c8.01-01-02-06-03-01-02.001.md) — 1 karar · 1 dosya
+            - [cc. Sözleşmede Fesih İhbarı Koşulu Varsa Bu Koşul Yerine Getirilmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/03/01/03/kira-v8-c8.01-01-02-06-03-01-03.001.md) — 1 karar · 1 dosya
+          - b. Usûlî Koşullar — (boş başlık; kararlar sonraki başlıkta)
+        - [*4. Dava Açma Süresi*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/04-4-dava-acma-suresi/kira-v8-c8.01-01-02-06-04.001.md) — 24 karar · 1 dosya
+        - *5. İspat ve Deliller* — alt başlıklarıyla 46 karar · 3 dosya
+          - [a. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/05/01-genel-olarak/kira-v8-c8.01-01-02-06-05-01.001.md) — 19 karar · 1 dosya
+          - [b. Kira Sözleşmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/05/02-kira-sozlesmesi/kira-v8-c8.01-01-02-06-05-02.001.md) — 12 karar · 1 dosya
+          - [c. Tahliye Taahhütnâmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/06-tahliye-taahhudu-nedeniyle-tahliye/05/03/kira-v8-c8.01-01-02-06-05-03.001.md) — 15 karar · 1 dosya
+      - [G. İKİ HAKLI İHTAR NEDENİYLE TAHLİYE](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/kira-v8-c8.01-01-02-07.001.md) — 14 karar · 1 dosya; alt başlıklarıyla 277 karar
+        - [*1. Yasal Düzenleme ve Uygulama Alanı*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/01/kira-v8-c8.01-01-02-07-01.001.md) — 15 karar · 1 dosya
+        - *2. Davanın Tarafları* — alt başlıklarıyla 10 karar · 2 dosya
+          - [a. Davacı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/02/01-davaci/kira-v8-c8.01-01-02-07-02-01.001.md) — 6 karar · 1 dosya
+          - [b. Davalı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/02/02-davali/kira-v8-c8.01-01-02-07-02-02.001.md) — 4 karar · 1 dosya
+        - *3. Davanın Ön Koşulları* — alt başlıklarıyla 165 karar · 17 dosya
+          - a. Kira Sözleşmesi Haklı İhtarla Tahliyeye Uygun Olmalıdır — alt başlıklarıyla 35 karar · 2 dosya
+            - [aa. Kira Sözleşmesi Belirsiz Süreli Olmamalıdır](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/01/01/kira-v8-c8.01-01-02-07-03-01-01.001.md) — 5 karar · 1 dosya
+            - [bb. Kira Bedeli Bir Yılda En az İki Defa Ödenmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/01/02/kira-v8-c8.01-01-02-07-03-01-02.001.md) — 30 karar · 1 dosya
+          - [b. Kiracıya İki Haklı İhtar Tebliğ Edilmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/02/kira-v8-c8.01-01-02-07-03-02.001.md) — 16 karar · 1 dosya; alt başlıklarıyla 19 karar
+            - [aa. İHTARNÂMELERİN AYNI KİRA YILI İÇİNDEKİ AYLARLA İLGİLİ OLMASI GEREKİR](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/02/01/kira-v8-c8.01-01-02-07-03-02-01.001.md) — 1 karar · 1 dosya
+            - [bb. ÖDENMEMESİ NEDENİYLE HAKLI İHTAR GÖNDERİLEN KİRALARIN BULUNDUĞU KİRA YILI İÇİNDE İHTARNÂMENİN TEBLİĞ EDİLMESİ GEREKİR](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/02/02/kira-v8-c8.01-01-02-07-03-02-02.001.md) — 1 karar · 1 dosya
+            - [cc. ELEKTRONİK YOLLA YAPILAN TEBLİGAT TEBLİĞ TARİHİ SİSTEME DÜŞMEDEN İTİBAREN BEŞİNCİ GÜNÜN SONU OLACAĞINDAN BEŞ GÜN İÇİNDE KİRA BEDELİNİN ÖDENMESİ DURUMUNDA HAKLI İHTAR GERÇEKLEŞMİŞ OLMAZ](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/02/03/kira-v8-c8.01-01-02-07-03-02-03.001.md) — 1 karar · 1 dosya
+          - [c. İki Haklı İhtar Yazılı Olmalıdır](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/03/kira-v8-c8.01-01-02-07-03-03.001.md) — 23 karar · 1 dosya
+          - [d. Haklı İhtarlara Konu Kiralar Muaccel Olmalıdır](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/04/kira-v8-c8.01-01-02-07-03-04.001.md) — 32 karar · 1 dosya
+          - [e. Haklı İhtarlara Konu Kiraların Hangi Aylara Ait Olduğu Belirtilmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/05/kira-v8-c8.01-01-02-07-03-05.001.md) — 15 karar · 1 dosya
+          - [f. Haklı İhtarın Tebliğinden Önce Kira Bedelleri Ödenmemiş Olmalıdır](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/06/kira-v8-c8.01-01-02-07-03-06.001.md) — 14 karar · 1 dosya; alt başlıklarıyla 21 karar
+            - [aa. İHTARNÂMENİN TEBLİĞ EDİLMESİYLE BİRLİKTE HAKLI İHTAR GERÇEKLEŞİR, TEBLİĞDEN ÖNCE ÖDEME YAPILMASI DURUMUNDA HAKLI İHTAR OLUŞMAZ](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/06/01/kira-v8-c8.01-01-02-07-03-06-01.001.md) — 2 karar · 1 dosya
+            - [bb. İHTARNÂMENİN TEBLİĞİNDEN SONRA ÖDEME YAPILSA DA HAKLI İHTAR GERÇEKLEŞMİŞ OLUR](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/06/02/kira-v8-c8.01-01-02-07-03-06-02.001.md) — 4 karar · 1 dosya
+            - [cc. İHTARNAMENİN TEBLİĞİ İLE ÖDEME AYNI GÜNE DENK GELİYORSA VE HANGİSİNİN ÖNCE YAPILDIĞI TESPİT EDİLEMİYORSA HAKLI İHTAR OLUŞMAZ](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/06/03/kira-v8-c8.01-01-02-07-03-06-03.001.md) — 1 karar · 1 dosya
+          - [g. Haklı İhtarda Temerrüde Düşülen Kiraların Ödenmesi Uyarısına Yer Verilmelidir](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/07/kira-v8-c8.01-01-02-07-03-07.001.md) — 4 karar · 1 dosya; alt başlıklarıyla 6 karar
+            - aa. İHTARNÂMEDE 30 GÜNLÜK ÖDEME SÜRESİNE YER VERİLMESİNE GEREK VAR MIDIR? — alt başlıklarıyla 2 karar · 2 dosya
+              - [aaa. İhtarnâmede 30 Günlük Ödeme Süresine Yer Verilmesine Gerek Vardır](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/07/01/01/kira-v8-c8.01-01-02-07-03-07-01-01.001.md) — 1 karar · 1 dosya
+              - [bbb. İhtarnâmede 30 Günlük Ödeme Süresine Yer Verilmesine Gerek Yoktur](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/07/01/02/kira-v8-c8.01-01-02-07-03-07-01-02.001.md) — 1 karar · 1 dosya
+          - [h. İhtar Gönderme Tarihinde Birden Fazla Kira Borcu Muaccel ise Bu Aylar Bölünerek İki Haklı İhtar Oluşturulamaz](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/03/08/kira-v8-c8.01-01-02-07-03-08.001.md) — 14 karar · 1 dosya
+        - [*4. Dava Açma Süresi*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/04-4-dava-acma-suresi/kira-v8-c8.01-01-02-07-04.001.md) — 25 karar · 1 dosya
+        - *5. İspat ve Deliller* — alt başlıklarıyla 48 karar · 4 dosya
+          - [a. Genel Olarak](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/05/01-genel-olarak/kira-v8-c8.01-01-02-07-05-01.001.md) — 16 karar · 1 dosya
+          - [b. Kira Sözleşmesi](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/05/02-kira-sozlesmesi/kira-v8-c8.01-01-02-07-05-02.001.md) — 13 karar · 1 dosya
+          - [c. Haklı İhtar ve Tebliğ Evrakı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/05/03/kira-v8-c8.01-01-02-07-05-03.001.md) — 14 karar · 1 dosya
+          - [d. Ödeme Belgeleri](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/07-iki-hakli-ihtar-nedeniyle-tahliye/05/04-odeme-belgeleri/kira-v8-c8.01-01-02-07-05-04.001.md) — 5 karar · 1 dosya
+      - [H. KİRACININ YA DA BİRLİKTE YAŞADIĞI EŞİNİN AYNI İLÇEDE KONUTUNUN BULUNMASI NEDENİNE DAYALI TAHLİYE](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/08-kiracinin-ya-da-birlikte-yasadigi-esinin/kira-v8-c8.01-01-02-08.001.md) — 3 karar · 1 dosya; alt başlıklarıyla 17 karar
+        - [*1. Yasal Düzenleme ve Uygulama Alanı*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/08-kiracinin-ya-da-birlikte-yasadigi-esinin/01/kira-v8-c8.01-01-02-08-01.001.md) — 3 karar · 1 dosya
+        - *2. Davanın Tarafları* — alt başlıklarıyla 5 karar · 2 dosya
+          - [a. Davacı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/08-kiracinin-ya-da-birlikte-yasadigi-esinin/02/01-davaci/kira-v8-c8.01-01-02-08-02-01.001.md) — 1 karar · 1 dosya
+          - [b. Davalı](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/08-kiracinin-ya-da-birlikte-yasadigi-esinin/02/02-davali/kira-v8-c8.01-01-02-08-02-02.001.md) — 4 karar · 1 dosya
+        - [*3. Davanın Ön Koşulları*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/08-kiracinin-ya-da-birlikte-yasadigi-esinin/03/kira-v8-c8.01-01-02-08-03.001.md) — 3 karar · 1 dosya
+        - [*4. Dava Açma Süresi*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/08-kiracinin-ya-da-birlikte-yasadigi-esinin/04/kira-v8-c8.01-01-02-08-04.001.md) — 1 karar · 1 dosya
+        - [*5. İspat ve Deliller*](01-dorduncu-bolum-tahliye/01-tahliye-davalari/02-konut-ve-catili-isyeri-kirasina-ozgu/08-kiracinin-ya-da-birlikte-yasadigi-esinin/05/kira-v8-c8.01-01-02-08-05.001.md) — 2 karar · 1 dosya
+    - III. ÜRÜN KİRASINDA TAHLİYE — alt başlıklarıyla 133 karar · 5 dosya
+      - [A. ÜRÜN KİRASINDA TEMERRÜT](01-dorduncu-bolum-tahliye/01-tahliye-davalari/03-urun-kirasinda-tahliye/01-urun-kirasinda-temerrut/kira-v8-c8.01-01-03-01.001.md) — 26 karar · 1 dosya
+      - [B. DİĞER KARARLAR](01-dorduncu-bolum-tahliye/01-tahliye-davalari/03-urun-kirasinda-tahliye/02-diger-kararlar/kira-v8-c8.01-01-03-02.001.md) — 107 karar · 4 dosya
+    - [IV. KİRA DAVALARINDA TERDİTLİ TALEP](01-dorduncu-bolum-tahliye/01-tahliye-davalari/04-kira-davalarinda-terditli-talep/kira-v8-c8.01-01-04.001.md) — 1 karar · 1 dosya

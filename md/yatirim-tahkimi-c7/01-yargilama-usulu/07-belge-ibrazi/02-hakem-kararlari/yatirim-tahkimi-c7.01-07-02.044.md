@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "44/50"
-sira: "1429-1442"
+sira: "1459-1472"
 karar_sayisi: 14
 onceki: "yatirim-tahkimi-c7.01-07-02.043.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.045.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 44/50 · sıra 1429-1442. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 44/50 · sıra 1459-1472. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## South American Silver Limited v. The Plurinational State of Bolivia, PCA Case No. 2013-15, Orden Procesal No. 1 (May 27, 2014) \[İspanyolca]
 

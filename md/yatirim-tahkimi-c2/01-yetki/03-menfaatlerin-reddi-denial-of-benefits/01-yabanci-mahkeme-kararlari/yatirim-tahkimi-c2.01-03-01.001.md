@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-03-01"
 parca: "1/1"
-sira: "228-229"
+sira: "233-234"
 karar_sayisi: 2
 kaynak_pdf: "https://drive.google.com/file/d/1YTPJTplrv2ppPVckxVdAjJNeo7XrTKye/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 228-229. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › III. MENFAATLERİN REDDİ (DENIAL OF BENEFITS) › B. YABANCI MAHKEME KARARLARI · parça 1/1 · sıra 233-234. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yukos Capital Limited v. The Russian Federation, High Court of Justice of England and Wales (Commercial Court), \[2026] EWHC 1918 (Comm), Judgment (July 8, 2026) \[İngilizce]
 

@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-10-02"
 parca: "9/34"
-sira: "1828-1839"
+sira: "1865-1876"
 karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-10-02.008.md"
 sonraki: "yatirim-tahkimi-c7.01-10-02.010.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 9/34 · sıra 1828-1839. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › X. GİZLİLİK › C. HAKEM KARARLARI · parça 9/34 · sıra 1865-1876. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Silver Bull Resources, Inc. v. United Mexican States, ICSID Case No. ARB/23/24, Procedural Order No. 2 (March 11, 2024) \[İngilizce]
 

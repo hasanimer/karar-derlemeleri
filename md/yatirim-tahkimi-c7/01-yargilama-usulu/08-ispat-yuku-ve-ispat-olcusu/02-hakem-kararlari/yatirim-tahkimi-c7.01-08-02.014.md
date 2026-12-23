@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-08-02"
 parca: "14/17"
-sira: "1651-1660"
+sira: "1686-1695"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-08-02.013.md"
 sonraki: "yatirim-tahkimi-c7.01-08-02.015.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 14/17 · sıra 1651-1660. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VIII. İSPAT YÜKÜ VE İSPAT ÖLÇÜSÜ › C. HAKEM KARARLARI · parça 14/17 · sıra 1686-1695. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Caratube International Oil Company LLP v. Republic of Kazakhstan, ICSID Case No. ARB/08/12, Decision on the annulment application of caratube international oil company llp (February 21, 2014) \[İngilizce]
 

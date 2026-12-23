@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-14-01"
 parca: "5/10"
-sira: "1735-1742"
+sira: "1747-1754"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-14-01.004.md"
 sonraki: "yatirim-tahkimi-c4.01-14-01.006.md"
@@ -19,18 +19,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 5/10 · sıra 1735-1742. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › XIV. ULUSAL MUAMELE › C. HAKEM KARARLARI · parça 5/10 · sıra 1747-1754. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
-## Mathias Kruck and others v. Kingdom of Spain, ICSID Case No. ARB/15/23, Decision on jurisdiction, liability and principles of quantum (September 14, 2022) \[İngilizce]
-
-Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw170773.pdf
-
-122\. The Respondent argues that the reference in Article 10(1) of the ECT to “treatment no less favourable than that required by International Law” is a reference to the minimum standard of protection guaranteed under international law.178 The Respondent then concludes that “\[t]he maximum aspiration of the ECT is, therefore, national treatment, as this treatment 174 Resp. C-Mem., ¶¶ 1015, 1032, 1052; Resp. Rej., ¶¶ 1042, 1053. 175 Resp. C-Mem., ¶¶ 1038-1048. 176 Resp. C-Mem., ¶ 1020. 177 Resp. C-Mem., ¶ 1020. See also on these two phases Resp. C-Mem., ¶¶ 1021-1023; citing inter alia Craig Bamberger, “An Overview of the Energy Charter Treaty,” in Thomas W. Wälde The Energy Charter Treaty: An East-West Gateway for Investment and Trade, (Kluwer Law International, 1996) (RL-0078); Thomas W. Wälde, “Investment Arbitration Under the Energy Charter Treaty: From Dispute Settlement to Treaty Implementation,” (1996) 12 Transnational Dispute Management 4 (RL-0091); Thomas W. Wälde, “International Investment under the 1994 Energy Charter Treaty,” in The Energy Charter Treaty: An East-West Gateway for Investment and Trade (Kluwer Law International, 1996) (RL- 0077). 178 Resp. C-Mem., ¶ 1024.
-55 shall apply to foreign investments when it is more favourable”,179 as reflected in Article 10(7) of the ECT.180 …
-
-123\. Second, pursuant to Article 10(8) of the ECT, the guarantee of national treatment to investments that have already been made, in relation to matters of subsidies or state aid is subject to the conclusion of a supplementary treaty that has not been signed yet. There being no such treaty, the obligation of national treatment cannot apply in the case at hand because, according to the Respondent, the Claimants are requesting (in effect) the payment of subsidies or State aid for the production of electrical energy, contrary to EU law.181 The Respondent maintains that its view is also supported by Article 9 of the ECT and positions taken by the ECT Secretariat.182 …
-
-**Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]:**
+## Amec Foster Wheeler USA Corporation, Process Consultants, Inc., and Joint Venture Foster Wheeler USA Corporation and Process Consultants, Inc. v. Republic of Colombia, ICSID Case No. ARB/19/34, REDACTED Procedural Order No. 3 (May 31, 2022) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C8193/
 

@@ -1,0 +1,56 @@
+Dosya        : Kira_Hukuku_Emsal_Kararlar_Cilt_IV.pdf
+Sayfa        : 436 (incelenen: 3–436) | Üretici: LibreOffice 24.2 | Başlık: Kira Hukukuna İlişkin Emsal Kararlar - Cilt IV
+Metin        : sayfa başına ortanca 3268 karakter; yalnız görselden oluşan sayfa: 0/434
+Yer imi      : 37 (ilki s. 3: BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİL)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×434
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL
+      13b → 2 [yer imi] |     13 | s.3: §10. ZAMANAŞIMI
+      12b → 3 [yer imi] |     11 | s.3: I. KİRA ALACAĞINDA BEŞ YILLIK ZAMANAŞIMI
+    11.5b → 4 [yer imi] |    931 | s.3: Yargıtay İBK 2003/1 E., 2004/1 K.:
+Paragraf     : satır sonu boşluk %90, sağ kenara dayanan %90 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kira_Hukuku_Emsal_Kararlar_Cilt_IV/Kira_Hukuku_Emsal_Kararlar_Cilt_IV.md (1.6 MB)
+Sayfa aralığı: 3–436
+Başlıklar    : h1: 1, h2: 11, h3: 11, h4: 905 | paragraf: 1636 | liste maddesi: 0 | aralıktaki yer imi: 37
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 434, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×434
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–436
+Karakter (boşluksuz) : PDF 1238608 | MD 1238608
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 434 satır / 5104 karakter
+  üst/altbilgi: 'Sayfa # / #'×434
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+905	5	KONU	0	*1. Şartlı Tahliye Taahhütnamesi Geçerlidir ve İcra Takibi Açılabilir*
+913	4	GOVDE	7	Şartlı tahliye taahhüdü, eski Borçlar Kanununun 149, yeni Türk Borçlar Kanunu'nun
+917	4	GOVDE	7	Bu durumda; Mahkemece, 14.11.2022 tarihinde başlatılan icra takibine yapılan itirazın, şartın gerçekleşmemesi sebebiyle haklı olduğu anlaşıldığından, mahkemece
+1351	5	KONU	0	*1. DÜZENLEME TARİHİ BULUNMASA BİLE “İÇİNDE KİRACISI BULUNDUĞUM …” ŞEKLİNDE İBARE BULUNAN TAHLİYE TAAHHÜTNÂMESİ GEÇERLİDİR*
+1365	5	KONU	0	*2. KİRA SÖZLEŞMESİNDE TAHLİYE TAAHHÜTNAMESİNDEN SÖZ EDİLMESİ*
+1383	5	KONU	0	*3. KİRALANANIN TESLİMİNDEN ÖNCE KİRA SÖZLEŞMESİ İLE BİRLİKTE VERİLEN TAHLİYE TAAHHÜDÜ GEÇERSİZDİR*
+1509	5	KONU	0	*1. TARİHLERİ BOŞ TAHLİYE TAAHHÜDÜ VERİLMESİ DURUMUNDA KİRACININ SONUÇLARINA KATLANMASI GEREKTİĞİ*
+=== yapi
+kod: kira-v8-c4
+KONU: 37  KUNYE: 889  ALT: 0  GOVDE: 2
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 495
+dosya: 57  bayt: 1610217  en büyük dosya: 46311
+tür: aym=1  bam=132  yargitay=756
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 65 değişiklik, 23 kayıt

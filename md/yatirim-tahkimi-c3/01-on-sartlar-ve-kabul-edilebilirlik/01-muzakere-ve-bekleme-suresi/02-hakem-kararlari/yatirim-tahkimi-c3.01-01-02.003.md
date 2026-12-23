@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "3/11"
-sira: "22-29"
-karar_sayisi: 8
+sira: "22-31"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c3.01-01-02.002.md"
 sonraki: "yatirim-tahkimi-c3.01-01-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1IMFKAxjO0XFaQ8KuDUaV09ISVTRkttf1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 3/11 · sıra 22-29. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt III" › §3. ÖN ŞARTLAR VE KABUL EDİLEBİLİRLİK › I. MÜZAKERE VE BEKLEME SÜRESİ › C. HAKEM KARARLARI · parça 3/11 · sıra 22-31. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, AWARD (September 14, 2020) \[İngilizce]
 
@@ -105,7 +105,7 @@ Finally, it does not appear consistent with the need for orderly and cost-effect
 If it did so, the provision would have curious effects, including: - preventing the prosecution of a claim, and forcing the claimant to do nothing until six months have elapsed, even where further negotiations are obviously futile, or settlement obviously impossible for any reason; - forcing the claimant to recommence an arbitration started too soon, even if the six-month period has elapsed by the time the Arbitral Tribunal considers the matter. … In this case, the course of events amply demonstrated that any further delay on BGT’s part would not have served any useful purpose. By the time the Request for Arbitration was filed, a long process of negotiation and renegotiation had already failed, and the Republic’s position was entrenched – in particular by virtue of Minister Lowassa’s public statement of 13 May 2005, and the steps that had since been taken to deport City Water personnel, and take over its operations. It was therefore entirely reasonable for BGT to proceed to arbitration, rather than seeking to resolve the dispute through “local remedies or otherwise”.”29 (Emphasis added) 27 Ibid, para. 184. 28 Tr. H., p. 77:22-25. 29 Biwater Gauff (Tanzania) Ltd. v.
 United Republic of Tanzania, ICSID Case No. ARB/05/22, Award, 24 July 2008, paras. 343-347. The tribunal in Biwater v. Tanzania also recalled the reasoning in CMS v. Argentina on whether the State had suffered or would suffer prejudice. The Claimant has also made reference to Ronald S. Lauder v. The Czech …
 
-**CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]:**
+## CMC Muratori Cementisti CMC Di Ravenna SOC. Coop., CMC MuratoriCementisti CMC Di Ravenna SOC. Coop. A.R.L. Maputo Branch and CMC Africa Austral, LDA v. Republic of Mozambique, ICSID Case No. ARB/17/23, Award of the Tribunal (October 24, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C6507/
 
@@ -137,7 +137,7 @@ DS21438_En.pdf
 
 1339\. The Tribunals note that the FOU provides for a “negotiation period” and for the execution of the JVA. It does not call for a phase following the negotiations and prior to the conclusion of the JVA, as would be required if the Swiss Challenge method were applicable. As discussed above, Article 7.01 of the FOU, the only reference to the Swiss Challenge method in the FOU, does not prescribe that method; it simply indicates what shall happen with the confidentiality obligation in case that method were applied. The Tribunals conclude that it is reasonable to assume that the “negotiation period”, as understood in Article 5.05, makes no allowance for Swiss Challenge. Once agreement on the terms of the JVA were reached, as this was the case in August 2003, Article 5.05 of FOU would apply and it would not be admissible for BAPEX to “encourage, entertain, solicit or engage in negotiations or discussion with any party other then Niko with respect to this project” or to conclude a conflicting agreement.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Corruption Claim (redacted) (February 25, 2019) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

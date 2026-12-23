@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "13/50"
-sira: "1100-1109"
+sira: "1126-1135"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-07-02.012.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.014.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 13/50 · sıra 1100-1109. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 13/50 · sıra 1126-1135. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Finley Resources Inc., MWS Management Inc., and Prize Permanent Holdings, LLC v. United Mexican States, ICSID Case No. ARB/21/25, Decision on Jurisdiction and Liability (January 8, 2025) \[İngilizce]
 

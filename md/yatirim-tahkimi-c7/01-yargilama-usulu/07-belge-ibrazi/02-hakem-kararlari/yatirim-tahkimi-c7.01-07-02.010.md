@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "10/50"
-sira: "1074-1083"
+sira: "1100-1109"
 karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-07-02.009.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.011.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 10/50 · sıra 1074-1083. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 10/50 · sıra 1100-1109. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Ruby River Capital LLC v. Canada, ICSID Case No. ARB/23/5, Procedural Order No. 12 (May 20, 2025) \[İngilizce]
 

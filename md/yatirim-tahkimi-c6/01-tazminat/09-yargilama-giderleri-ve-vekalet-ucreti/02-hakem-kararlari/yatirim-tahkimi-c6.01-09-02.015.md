@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-09-02"
 parca: "15/19"
-sira: "933-944"
-karar_sayisi: 12
+sira: "947-959"
+karar_sayisi: 13
 onceki: "yatirim-tahkimi-c6.01-09-02.014.md"
 sonraki: "yatirim-tahkimi-c6.01-09-02.016.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 15/19 · sıra 933-944. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › IX. YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ › C. HAKEM KARARLARI · parça 15/19 · sıra 947-959. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mesa Power Group, LLC v. Government of Canada, PCA Case No. 2012-17, Award (March 24, 2016) \[İngilizce]
 
@@ -119,7 +119,7 @@ commerciaux/topics-domaines/disp-diff/gov.aspx?lang=eng
 
 48\. According to such provision, the costs of the arbitration shall in principle be borne by the unsuccessful party, unless the Tribunal finds it reasonable to allocate such costs in a different manner. In summary, an arbitral tribunal has near total discretion to allocate the costs of arbitration pursuant to Article 42(1) of the UNCITRAL Arbitration Rules.
 
-**BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Réplique de la République de Guinée au soutien de la Requête sur le fondement des articles 28(1) et 39(1) du Règlement d'arbitrage CIRDI (June 12, 2015) \[Fransızca]:**
+## BSG Resources Limited (in administration), BSG Resources (Guinea) Limited and BSG Resources (Guinea) SÀRL v. Republic of Guinea, ICSID Case No. ARB/14/22, Réplique de la République de Guinée au soutien de la Requête sur le fondement des articles 28(1) et 39(1) du Règlement d'arbitrage CIRDI (June 12, 2015) \[Fransızca]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3765/DC8457_Fr.pdf
 

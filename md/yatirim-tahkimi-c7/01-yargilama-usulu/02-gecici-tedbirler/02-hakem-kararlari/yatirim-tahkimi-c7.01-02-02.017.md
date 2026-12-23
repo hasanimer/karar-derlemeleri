@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "17/25"
-sira: "282-290"
-karar_sayisi: 9
+sira: "299-308"
+karar_sayisi: 10
 onceki: "yatirim-tahkimi-c7.01-02-02.016.md"
 sonraki: "yatirim-tahkimi-c7.01-02-02.018.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 17/25 · sıra 282-290. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 17/25 · sıra 299-308. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Fouad Alghanim & Sons Co. for General Trading & Contracting, W.L.L. and Fouad Mohammed Thunyan Alghanim v. Hashemite Kingdom of Jordan, ICSID Case No. ARB/13/38, Procedural Order No. 2 and dissent of Professor Kohen (November 24, 2014) \[İngilizce]
 
@@ -76,7 +76,7 @@ Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwar
 
 166\. Durante el desarrollo de la audiencia sobre medidas provisionales, la Demandante recibió del Ministerio de Minas y Petróleos una notificación de que el Estado había recalculado los montos adeudados por el Consorcio conforme a la Ley 42 para el período del 25 de abril de 2006 al 31 de diciembre de 2008 (incluyendo intereses), y ahora debía US$719.087.992 (de los cuales, en la presentación de la Demandante, Perenco debía presuntamente US$359.000.000). Esto incluía US$17.773.608 en intereses del 24 de agosto de 2006 al 19 de marzo de 2009.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision on the Payment Claim (September 11, 2014) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

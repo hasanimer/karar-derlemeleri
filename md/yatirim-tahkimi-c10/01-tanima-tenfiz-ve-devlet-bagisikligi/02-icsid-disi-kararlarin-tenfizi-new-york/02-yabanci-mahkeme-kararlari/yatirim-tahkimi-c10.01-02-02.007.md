@@ -9,7 +9,7 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-02-02"
 parca: "7/7"
-sira: "111-115"
+sira: "112-116"
 karar_sayisi: 5
 onceki: "yatirim-tahkimi-c10.01-02-02.006.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Tesw6aGdYVvsp2RaoOMJgrvzq0lS_iT-/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › B. YABANCI MAHKEME KARARLARI · parça 7/7 · sıra 111-115. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › B. YABANCI MAHKEME KARARLARI · parça 7/7 · sıra 112-116. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Novenergia II – Energy & Environment (SCA) v. Kingdom of Spain, United States District Court for the District of Columbia, Civil Action No. 18-cv-01148 (TSC), Memorandum Opinion \[İngilizce]
 

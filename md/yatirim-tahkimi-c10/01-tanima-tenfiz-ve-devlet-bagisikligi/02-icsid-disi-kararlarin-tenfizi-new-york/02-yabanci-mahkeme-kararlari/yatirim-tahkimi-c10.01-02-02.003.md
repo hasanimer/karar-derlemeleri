@@ -9,8 +9,8 @@ konu:
   - "B. YABANCI MAHKEME KARARLARI"
 bolum: "01-02-02"
 parca: "3/7"
-sira: "57-69"
-karar_sayisi: 13
+sira: "57-70"
+karar_sayisi: 14
 onceki: "yatirim-tahkimi-c10.01-02-02.002.md"
 sonraki: "yatirim-tahkimi-c10.01-02-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Tesw6aGdYVvsp2RaoOMJgrvzq0lS_iT-/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YABANCI MAHKEME KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › B. YABANCI MAHKEME KARARLARI · parça 3/7 · sıra 57-69. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt X" › §10. TANIMA, TENFİZ VE DEVLET BAĞIŞIKLIĞI › II. ICSID DIŞI KARARLARIN TENFİZİ (NEW YORK SÖZLEŞMESİ) › B. YABANCI MAHKEME KARARLARI · parça 3/7 · sıra 57-70. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Stabil LLC et al v. Russian Federation, United States District Court for the District of Columbia, No. 1:22-cv-00983, Memorandum Order (December 12, 2024) \[İngilizce]
 
@@ -133,7 +133,7 @@ Separately, Article V(2)(b) allows contracting nations to refuse enforcement of 
 
 For the foregoing reasons, the judgment of the district court is affirmed.
 
-**Kingdom of Spain v. Blasket Renewable Investments LLC, Amsterdam District Court (Summary Proceedings), Judgment (English Translation filed in Civil Action No. 1:21- cv-03249-RJL, US District Court for the District of Columbia) (March 15, 2023) \[İngilizce]:**
+## Kingdom of Spain v. Blasket Renewable Investments LLC, Amsterdam District Court (Summary Proceedings), Judgment (English Translation filed in Civil Action No. 1:21- cv-03249-RJL, US District Court for the District of Columbia) (March 15, 2023) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw171143.pdf
 

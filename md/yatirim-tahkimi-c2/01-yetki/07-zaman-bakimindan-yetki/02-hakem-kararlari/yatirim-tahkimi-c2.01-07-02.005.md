@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "5/10"
-sira: "585-597"
+sira: "592-604"
 karar_sayisi: 13
 onceki: "yatirim-tahkimi-c2.01-07-02.004.md"
 sonraki: "yatirim-tahkimi-c2.01-07-02.006.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 5/10 · sıra 585-597. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › VII. ZAMAN BAKIMINDAN YETKİ › C. HAKEM KARARLARI · parça 5/10 · sıra 592-604. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Mabco Constructions SA v. Republic of Kosovo, ICSID Case No. ARB/17/25, Decision on Jurisdiction and Dissenting Opinion (October 30, 2020) \[İngilizce]
 

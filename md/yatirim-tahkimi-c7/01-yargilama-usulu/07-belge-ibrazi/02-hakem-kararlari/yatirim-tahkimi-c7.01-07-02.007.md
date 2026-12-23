@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-07-02"
 parca: "7/50"
-sira: "1048-1056"
+sira: "1074-1082"
 karar_sayisi: 9
 onceki: "yatirim-tahkimi-c7.01-07-02.006.md"
 sonraki: "yatirim-tahkimi-c7.01-07-02.008.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 7/50 · sıra 1048-1056. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › VII. BELGE İBRAZI › C. HAKEM KARARLARI · parça 7/50 · sıra 1074-1082. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## José Alejandro Hernández Contreras v. Republic of Costa Rica, ICSID Case No. ARB(AF)/25/3, Procedural Order No. 2 (November 27, 2025) \[İspanyolca]
 

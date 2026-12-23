@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "12/15"
-sira: "97-106"
-karar_sayisi: 10
+sira: "97-107"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c6.01-01-02.011.md"
 sonraki: "yatirim-tahkimi-c6.01-01-02.013.md"
 kaynak_pdf: "https://drive.google.com/file/d/14luRcz8_zREYvYMzF30lFRHPfCTgnL1w/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › I. TAM TAZMİNAT İLKESİ › C. HAKEM KARARLARI · parça 12/15 · sıra 97-106. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VI" › §6. TAZMİNAT › I. TAM TAZMİNAT İLKESİ › C. HAKEM KARARLARI · parça 12/15 · sıra 97-107. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Daimler Financial Services AG v. Argentine Republic, ICSID Case No. ARB/05/1, Decision on Annulment (January 7, 2015) \[İngilizce]
 
@@ -72,7 +72,7 @@ Valuation Date …
 1774\. In this regard, the Tribunal finds it instructive to look to the ILC Articles on State Responsibility. Article 31 of the ILC Articles provides that “\[t]he responsible State is under an obligation to make full reparation for the injury caused.”2358 The official commentary to this provision notes that “\[o]ften two separate factors combine to cause damage,” before pointing out that: Although, in such cases, the injury in question was effectively caused by a combination of factors, only one of which is to be ascribed to the responsible State, international practice and the decisions of international tribunals do not support the reduction or attenuation of reparation for concurrent causes, except in cases of contributory fault. . . . Such a result should follow a fortiori in cases where the concurrent cause is not the act of another State . . . but of private individuals. . . . \[U]nless some part of the injury can be shown to 2356 Respondent’s Post-Hearing Brief ¶ 234. See also Counter-Memorial ¶ 1619; Rejoinder ¶ 1719. Claimants do not specifically address this point. 2357 Rejoinder ¶ 1719. 2358 Exh.
 R-1031. - 548 be severable in causal terms from that attributed to the responsible State, the latter is held responsible for all the consequences, not being too remote, of its wrongful conduct.2359 …
 
-**Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]:**
+## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC7836_En.pdf
 

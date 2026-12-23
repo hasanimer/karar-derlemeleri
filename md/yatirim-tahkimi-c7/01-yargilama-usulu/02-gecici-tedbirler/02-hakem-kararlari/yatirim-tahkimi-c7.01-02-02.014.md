@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-02-02"
 parca: "14/25"
-sira: "254-263"
-karar_sayisi: 10
+sira: "268-279"
+karar_sayisi: 12
 onceki: "yatirim-tahkimi-c7.01-02-02.013.md"
 sonraki: "yatirim-tahkimi-c7.01-02-02.015.md"
 kaynak_pdf: "https://drive.google.com/file/d/1_j0fj-rhvaYEoQ7etnp6afGwpO7neeal/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 14/25 · sıra 254-263. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt VII" › §7. YARGILAMA USULÜ › II. GEÇİCİ TEDBİRLER › C. HAKEM KARARLARI · parça 14/25 · sıra 268-279. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Teinver S.A., Transportes de Cercanías S.A. and Autobuses Urbanos del Sur S.A. v. Argentine Republic, ICSID Case No. ARB/09/1, Award of the Tribunal (July 21, 2017) \[İngilizce]
 
@@ -177,7 +177,7 @@ DC8612_En.pdf
 
 19\. For these reasons the Tribunals find it necessary and justified to render the present decision in the form of a Declaratory Decision concerning the jurisdictional issues and an order to the Respondents indicating the action the latter are required to take.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision Pertaining to the Exclusivity of the Tribunal's Jurisdiction (July 19, 2016) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Decision Pertaining to the Exclusivity of the Tribunal's Jurisdiction (July 19, 2016) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 
@@ -201,7 +201,7 @@ DC8393_En.pdf
 
 77\. In the First Decision on the Payment Claim, the Tribunals considered the history of the 2005 Injunction and its relevance for the present ICSID arbitration. They stated in particular; … Petrobangla and BAPEX, exercising rights and powers of the Government as described in the Preamble of the JVA and referred to in the GPSA, have agreed in the GPSA to submit all disputes with Niko to ICSID arbitration. \[…] 286 The jurisdiction of the present Tribunal \[recte: Tribunals] is exclusive with respect to the merits of the disputes validly brought before it. Since the Parties have not availed themselves of the possibility afforded under Rule 39 (6) of the ICSID Arbitration Rules to request provisional measures from judicial or other authorities, the Tribunal’s exclusive jurisdiction also extends to provisional measures. 287. By virtue of its ratification, the People’s Republic of Bangladesh and all of its organs, including the courts, are bound by the ICSID Convention and must give effect to awards rendered in ICSID arbitration.
 
-**Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Third Decision on the Payment Claim (May 26, 2016) \[İngilizce]:**
+## Niko Resources (Bangladesh) Ltd. v. Bangladesh Oil Gas and Mineral Corporation (Petrobangla), Bangladesh Petroleum Exploration and Production Company Limited (Bapex), ICSID Case No. ARB/10/18, Third Decision on the Payment Claim (May 26, 2016) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C3865/
 

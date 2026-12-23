@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "15/21"
-sira: "112-119"
+sira: "113-120"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c4.01-01-02.014.md"
 sonraki: "yatirim-tahkimi-c4.01-01-02.016.md"
@@ -19,22 +19,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 15/21 · sıra 112-119. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IV" › §4. YATIRIMIN KORUNMASINA İLİŞKİN STANDARTLAR › I. DOĞRUDAN KAMULAŞTIRMA › C. HAKEM KARARLARI · parça 15/21 · sıra 113-120. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
-## Emmis International Holding, B.V., Emmis Radio Operating, B.V., and MEM Magyar Electronic Media Kereskedelmi és Szolgáltató Kft. v. Hungary, ICSID Case No. ARB/12/2, Award of the Tribunal (April 16, 2014) \[İngilizce]
-
-Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C2000/
-
-DC4468_En.pdf
-
-122\. Claimants have presented a prima facie case of expropriation for purposes of the jurisdictional phase, and their claim has been mischaracterised by Hungary as a fair and equitable treatment claim. Hungary’s breach of rights arising out of or incorporated in the Broadcasting Agreement “was capable of amounting to an indirect expropriation of the Claimants’ investment under international law.” Claimants are not alleging a violation of the fair and equitable treatment standard under the Treaties.
-
-…
-
-142\. In the present case, it is a striking feature of the investor-state arbitration agreements in both Treaties that they limit the scope of disputes capable of submission to arbitration by an investor to expropriation claims only. Article 10 of the Netherlands BIT refers only to “\[a]ny dispute between either Contracting Party and the investor of the other Contracting Party concerning expropriation or nationalization of an investment.” Article 10 of the Switzerland BIT likewise permits disputes “concerning Article 6 of this Agreement” to be submitted as of right to an arbitral tribunal. Article 6 is the provision prohibiting “measures of expropriation, nationalization or any other measure having the same nature or the same effect against investments belonging International Bank for Reconstruction and Development, “Report of the Executive Directors on the Convention on the Settlement of Investment Disputes between States and Nationals of Other States” 18 March 1965, \[22]. to investors of the other Contracting Party.” Disputes concerning any other provision may be submitted to arbitration only with the consent of both disputing parties.
-Hungary gave no such consent in the case of the present dispute.
-
-**Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]:**
+## Total S.A. v. Argentine Republic, ICSID Case No. ARB/04/1, Award of the Tribunal, Dissenting Opinion of Mr. Henri Alvarez (reflected in paragraphs 218-224 of the Award) and Dissenting Opinion of Mr. Luis Herrera Marcano (reflected in paragraph 262 of the Award) (November 27, 2013) \[İngilizce]
 
 Kararın tam metni: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C30/DC7836_En.pdf
 

@@ -9,8 +9,8 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-01-02"
 parca: "4/10"
-sira: "24-32"
-karar_sayisi: 9
+sira: "24-34"
+karar_sayisi: 11
 onceki: "yatirim-tahkimi-c9.01-01-02.003.md"
 sonraki: "yatirim-tahkimi-c9.01-01-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Yve5hiUOpgbZfYx1-eW2S26ybmuP_kkZ/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 4/10 · sıra 24-32. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt IX" › §9. İPTAL VE DİĞER KANUN YOLLARI › I. YETKİNİN AÇIKÇA AŞILMASI › C. HAKEM KARARLARI · parça 4/10 · sıra 24-34. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## NextEra Energy Global Holdings B.V. and NextEra Energy Spain Holdings B.V. v. Kingdom of Spain, ICSID Case No. ARB/14/11, Decision on annulment (March 18, 2022) \[İngilizce]
 
@@ -50,7 +50,7 @@ DS19337_En.pdf
 
 (d)); and (iii) the Award has failed to state the reasons on which it is based (Article 52(1)(e)).
 
-**ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]:**
+## ESPF Beteiligungs GmbH, ESPF Nr. 2 Austria Beteiligungs GmbH, and InfraClass Energie 5 GmbH & Co. KG v. Italian Republic, ICSID Case No. ARB/16/5, Decision on the european commission’s application for leave to intervene as non-disputing party (October 13, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/180296.pdf
 
@@ -81,7 +81,7 @@ DS16786_Sp.pdf
 406\. En tercer lugar, resulta importante en este contexto ser particularmente claro sobre la naturaleza y el alcance de las facultades del Comité. El Artículo 52(1)(b) del Convenio del CIADI faculta al comité ad hoc para anular el laudo solo a causa de extralimitación manifiesta en las facultades. El Comité comparte la opinión del comité ad hoc en Duke Energy. A saber: Por lo tanto, un comité ad hoc no anulará el laudo si el pronunciamiento del tribunal sobre una cuestión de derecho es sostenible, incluso si el comité considera que es incorrecta como cuestión de derecho. La existencia de una extralimitación manifiesta en las facultades solo puede evaluarse por parte de un comité ad hoc en consideración de los elementos de hecho y de derecho sobre los cuales se funda la decisión y/o el laudo del tribunal de arbitraje en virtud de los escritos de las partes.
 Sin reabrir debates sobre cuestiones de hecho, un comité puede considerar los hechos del caso tal como figuraban en el expediente presentado al tribunal a fin de verificar si podía arribar a su solución, independientemente de lo cuestionable que sea. ¿La opinión del tribunal es tan insostenible que no puede fundarse en argumentos razonables? Una solución cuestionable no es susceptible de anulación, ya que la extralimitación en las facultades no sería, en ese caso, “manifiesta”. \[Traducción del Comité]
 
-**Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]:**
+## Infrastructure Services Luxembourg S.à.r.l. and Energia Termosolar B.V. (formerly Antin Infrastructure Services Luxembourg S.à.r.l. and Antin Energia Termosolar B.V.) v. Kingdom of Spain, ICSID Case No. ARB/13/31, Decision on annulment (July 30, 2021) \[İngilizce]
 
 Kararın tam metni (italaw): https://www.italaw.com/sites/default/files/case-documents/italaw16546.pdf
 

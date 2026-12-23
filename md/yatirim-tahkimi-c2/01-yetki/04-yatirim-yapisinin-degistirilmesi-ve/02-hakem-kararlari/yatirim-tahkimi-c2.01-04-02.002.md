@@ -9,7 +9,7 @@ konu:
   - "C. HAKEM KARARLARI"
 bolum: "01-04-02"
 parca: "2/3"
-sira: "288-295"
+sira: "293-300"
 karar_sayisi: 8
 onceki: "yatirim-tahkimi-c2.01-04-02.001.md"
 sonraki: "yatirim-tahkimi-c2.01-04-02.003.md"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. HAKEM KARARLARI
 
-> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IV. YATIRIM YAPISININ DEĞİŞTİRİLMESİ VE ANTLAŞMA ALIŞVERİŞİ (TREATY SHOPPING) › C. HAKEM KARARLARI · parça 2/3 · sıra 288-295. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Yatırım Tahkimine İlişkin Emsal Kararlar — Cilt II" › §2. YETKİ › IV. YATIRIM YAPISININ DEĞİŞTİRİLMESİ VE ANTLAŞMA ALIŞVERİŞİ (TREATY SHOPPING) › C. HAKEM KARARLARI · parça 2/3 · sıra 293-300. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Glencore Finance (Bermuda) Ltd v. The Plurinational State of Bolivia, PCA Case No. 2016-39, Laudo (September 8, 2023) \[İspanyolca]
 
